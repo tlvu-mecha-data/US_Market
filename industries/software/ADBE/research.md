@@ -10,7 +10,7 @@
 | Buy price (USD/share) | **$186** (20%-a-year price; the 30% MOS price is $226) |
 | Risk / margin of safety | medium / 30% |
 | ROE on start-of-year equity (5y avg) | 43.5% (inflated by buybacks: Adobe returns more than it earns) |
-| $ earned per $1 retained (5y) | n/a: nothing retained (paid out 134% of net income, FY2022–FY2026) |
+| $ earned per $1 retained (5y) | Company basis n/a (paid out 135% of net income, FY2022–FY2026) · per share **$0.135, fails $0.20** (see §2a) |
 
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
@@ -71,6 +71,54 @@ diluted shares ~365M.
 **Net read [Inference]:** the cash flow held (falsifiers 4, 8, 9 clean), but the growth leg weakened sharply: ARR growth
 guided to ~3% and Creativity flat. The thesis said it does not rely on growth, so the question is whether owner earnings
 per share keep rising with ~6–8% fewer shares a year while AI costs push on margins.
+
+## 2a. Retained earnings test, year by year (added 2026-12-17)
+
+**Short answer [Inference]:** Adobe kept none of its profit as a company. Over FY2022–FY2026 it earned $30.2B and spent
+$40.6B buying back its own shares, so it paid out $1.35 for every $1 earned. Earnings still rose 51% (FY2021 $4.8B →
+FY2026 $7.3B), so the growth came from the business itself (more subscribers, higher prices), not from reinvested profit.
+That part is excellent. But seen per share, where the buybacks are the reinvestment, every $1 of earnings per share
+added only **13.5 cents** of yearly EPS. That **fails the 20-cent rule**, because the shares were bought back at high prices.
+
+**Company basis** (USD m; [Fact] net income and repurchases from 10-K cash flow statements via SEC XBRL, FY2026 from the
+8-K of 2026-12-09; no dividends paid):
+
+| Fiscal year | Net income | Dividends | Buybacks | Kept (net income − payouts) | Paid out as % of earnings |
+|---|---:|---:|---:|---:|---:|
+| FY2021 (start) | 4,822 | 0 | 3,950 | 872 | 82% |
+| FY2022 | 4,756 | 0 | 6,550 | −1,794 | 138% |
+| FY2023 | 5,428 | 0 | 4,400 | 1,028 | 81% |
+| FY2024 | 5,560 | 0 | 9,500 | −3,940 | 171% |
+| FY2025 | 7,130 | 0 | 11,281 | −4,151 | 158% |
+| FY2026 | 7,293 | 0 | 8,845 | −1,552 | 121% |
+| **FY2022–FY2026** | **30,167** | **0** | **40,576** | **−10,409** | **135%** |
+
+- Earnings growth FY2021 → FY2026: **+$2,471M a year (+51%)**.
+- Money kept FY2021–FY2025 (the years that could fund FY2026's earnings): **−$7,985M**. Less than nothing was kept, so the
+  company-basis test can't be applied (you can't divide by a negative). The extra $10.4B came from cash and debt.
+- Equity fell from $14,797M (FY2021) to $12,161M (FY2026) [Fact]. That is why ROE looks so high (see the table at the top).
+
+**Per share basis** (USD; [Fact] diluted EPS and diluted shares from the same sources). With no dividends, all EPS is
+"kept" on the owners' behalf and spent on buybacks:
+
+| Fiscal year | Diluted EPS | Diluted shares (m) | EPS kept (no dividends) |
+|---|---:|---:|---:|
+| FY2021 (start) | 10.02 | 481.0 | 10.02 |
+| FY2022 | 10.10 | 470.9 | 10.10 |
+| FY2023 | 11.82 | 459.1 | 11.82 |
+| FY2024 | 12.36 | 449.7 | 12.36 |
+| FY2025 | 16.70 | 427.0 | 16.70 |
+| FY2026 | 18.27 | 399 | 18.27 |
+
+- EPS kept FY2021–FY2025: 10.02 + 10.10 + 11.82 + 12.36 + 16.70 = **$61.00**.
+- EPS gain FY2021 → FY2026: 18.27 − 10.02 = **$8.25**.
+- **$8.25 ÷ $61.00 = 13.5 cents per $1 kept → fails the 20-cent hurdle.** (Counting FY2022–FY2026 instead: 8.25 ÷ 69.25 = 11.9 cents.)
+- Shares fell 17% (481M → 399M), but part of the buybacks only cancels stock given to staff (SBC $2.1B in FY2026).
+
+**[Inference] What it means:** the business needs almost no capital, so the profit truly belongs to owners. Management chose
+buybacks, mostly at share prices well above today's (TODO: average buyback price per year from the 10-Ks), and those returned about 13%, below our 20% bar. At today's
+~11× earnings ($202 ÷ $18.27) buybacks earn far more per dollar. Not a red flag on its own, but the past record of
+capital allocation is only average.
 
 ## 3. Valuation
 
