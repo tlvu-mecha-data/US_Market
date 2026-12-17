@@ -160,3 +160,16 @@ Format:
 - What would prove me wrong: owner earnings >$850M in 2027 with Trumid integrated and fee declines slowing (raise buy price
   to ~$52–55); credit share falling 4 quarters running (cut growth to 7%).
 - Review on: after the FY2026 10-K (~February 2027) and after the Trumid closing (H1 2027).
+## 2026-12-17 — CBOE — Watch
+- Price: $364.22 (Webull close 2026-12-17)  Buy price: **$147**  Intrinsic value: $210 base (bear $154, bull $270); 20%-return price $163
+- Thesis: exclusive US licence for S&P 500 index options (SPX, extended to 2051 in Sept 2026) and owns VIX; index options are
+  ~2/3 of net revenue at ~$0.95 a contract vs ~$0.06 for options that trade everywhere. Net revenue +13.5% a year 2019–25,
+  EPS $3.34 → $10.42 (TTM $14.05), net cash, low capex. Retained test passes (company 56¢, per share 31–39¢), though the
+  growth came from SPX/0DTE, not from the acquisitions where much kept money went (crypto exchange written off 2022).
+- Management: CEO resigned 2023 over undisclosed relationships (board acted fast); Donohue (ex-CME CEO) since May 2025 is
+  selling or closing side businesses (Australia, Canada, listings, crypto) to focus on derivatives and data.
+- Why not now: 34× owner earnings (normalised $1.10B = average of FY2025 and record TTM, less acquisitions $100M/yr and
+  interest on ~$1.9B excess cash). Expected ~0–8% a year at today's price. Dearer than CME (29×).
+- What would prove me wrong: SPX volume falling several years running; a much bigger S&P royalty from 2027; a large deal
+  outside derivatives/data; rules restricting retail short-dated options; a new conduct or control issue.
+- Review on: after the FY2026 10-K (~late Feb 2027), or if the price falls below ~$230.
