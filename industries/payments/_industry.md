@@ -219,14 +219,9 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 |---|---|---|---|
 | V | **Watch** (deep dive 2026-12-17) | **$163** (intrinsic $233, price $419) | `V/` |
 | MA | **Watch** (deep dive 2026-12-17) | **$235** (intrinsic $336, price $643) | `MA/` |
-<<<<<<< HEAD
-| AXP | Deep dive suggested (next), financial valuation | — | not started |
+| AXP | **Too hard for now** (deep dive 2026-12-17): open AML orders from Fed/OCC (bank gate 1) | **$164 if the orders are cleared** (intrinsic $286, price $298) | `AXP/` |
 | PYPL | **Too hard** (deep dive 2026-12-17) | none (reference $29; intrinsic $52, price $54) | `PYPL/`, `portfolio/too_hard.md` |
 | EEFT, TOST | Watch, not now | — | this file |
-=======
-| AXP | **Too hard for now** (deep dive 2026-12-17): open AML orders from Fed/OCC (bank gate 1) | **$164 if the orders are cleared** (intrinsic $286, price $298) | `AXP/` |
-| PYPL, EEFT, TOST | Watch, not now | — | this file |
->>>>>>> origin/main
 | CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO | Too hard | — | `portfolio/too_hard.md` |
 
 ## Sources
