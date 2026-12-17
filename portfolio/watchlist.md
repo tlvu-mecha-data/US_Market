@@ -14,7 +14,7 @@ _Generated 2026-12-17 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [MA](../industries/payments/MA/research.md) | payments | tailwind | $645.35 | 2026-12-16 | $292.90 | **$205.03** | 214.8% above | -4.5% | 172.9% | — | EV/OE 47.7x | 2026-12-17 |
+|  | [MA](../industries/payments/MA/research.md) | payments | tailwind | $642.64 | 2026-12-16 | $292.90 | **$205.03** | 213.4% above | -4.5% | 172.9% | — | EV/OE 47.5x | 2026-12-17 |
 
 ✅ = price is at or below the buy price → reread the thesis, check the news, then decide.
 <!-- AUTO_TABLE:END -->

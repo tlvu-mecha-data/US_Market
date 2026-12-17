@@ -15,9 +15,9 @@ source: "SEC EDGAR companyfacts (10-K, FY2019–FY2025), pulled 2026-12-17. Net 
 notes: "Tool test on real data. Not researched yet: assumptions are placeholders marked [Guess]."
 
 market:
-  price: 645.35            # USD per share
+  price: 642.64  # USD per share
   price_date: "2026-12-16"
-  price_source: "MarketScreener real-time estimate, 2026-12-16 11:59 EST (test only)"
+  price_source: "Yahoo Finance daily close"
   diluted_shares_m: 906.0  # FY2025 weighted average diluted (SEC)
 
 # ---------------------- operating companies ----------------------

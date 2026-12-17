@@ -3,12 +3,15 @@
 
 Usage:
     python3 tools/prices.py set KO 62.15 2026-12-17 "Nasdaq close"   # write one price by hand
-    python3 tools/prices.py fetch KO MSFT                              # latest daily close from EODHD
+    python3 tools/prices.py fetch KO MSFT                              # latest daily close from Yahoo Finance
     python3 tools/prices.py fetch --all                                # every hold / watch / researching company
+    python3 tools/prices.py fetch --all --source eodhd                 # backup source
 
-fetch uses the EODHD end-of-day API (same provider as the Vietnam repo). It needs the environment variable
-EODHD_API_KEY (set in the cloud environment settings, never in the repo or chat) and eodhd.com allowed in the network
-settings. The free plan allows ~20 calls a day. [Untested: no key in the session that wrote this.]
+Default source: Yahoo Finance's public chart endpoint (query1.finance.yahoo.com, no key). It is unofficial and may
+change without notice; it is called once per ticker, slowly. While the market is open it returns the live price for
+today: this tool skips today's row until the regular session has closed, so only completed closes are written.
+Backup: EODHD end-of-day API (needs EODHD_API_KEY in the cloud environment settings, never in the repo or chat).
+Both hosts must be allowed in the environment's network settings.
 Stooq was tried first but now answers with a JavaScript bot check, which this repo does not get around.
 Then run `python3 tools/portfolio.py`.
 """
@@ -21,6 +24,7 @@ import os
 import pathlib
 import re
 import sys
+import time
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -43,6 +47,31 @@ def write_price(path: pathlib.Path, price: float, date: str, source: str) -> boo
         return False
     path.write_text(s, encoding="utf-8")
     return True
+
+
+def yahoo_close(ticker: str) -> tuple[float, str] | None:
+    sym = ticker.upper().replace(".", "-")
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=10d&interval=1d"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; us-market-research)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        res = json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
+    meta = res["meta"]
+    session_end = (meta.get("currentTradingPeriod") or {}).get("regular", {}).get("end", 0)
+    still_open = time.time() < session_end
+    off = meta.get("gmtoffset", 0)
+    rows = []
+    for t, c in zip(res.get("timestamp") or [], res["indicators"]["quote"][0].get("close") or []):
+        if c is None:
+            continue
+        day = dt.datetime.fromtimestamp(t + off, dt.timezone.utc).date().isoformat()
+        rows.append((day, c))
+    if still_open and rows:
+        today = dt.datetime.fromtimestamp(time.time() + off, dt.timezone.utc).date().isoformat()
+        rows = [x for x in rows if x[0] < today]
+    if not rows:
+        return None
+    day, close = rows[-1]
+    return round(float(close), 2), day
 
 
 def eodhd_close(ticker: str) -> tuple[float, str] | None:
@@ -83,6 +112,7 @@ def main() -> int:
     f = sub.add_parser("fetch")
     f.add_argument("tickers", nargs="*")
     f.add_argument("--all", action="store_true")
+    f.add_argument("--source", choices=["yahoo", "eodhd"], default="yahoo")
     a = ap.parse_args()
 
     if a.cmd == "set":
@@ -95,7 +125,8 @@ def main() -> int:
     tickers = active_tickers() if a.all else [t.upper() for t in a.tickers]
     for t in tickers:
         try:
-            got = eodhd_close(t)
+            got = yahoo_close(t) if a.source == "yahoo" else eodhd_close(t)
+            time.sleep(1)
         except Exception as e:  # noqa: BLE001
             print(f"  {t}: fetch failed ({e})")
             continue
@@ -104,7 +135,7 @@ def main() -> int:
             continue
         price, date = got
         p = find_yaml(t)
-        if p and write_price(p, price, date, "EODHD daily close"):
+        if p and write_price(p, price, date, f"{'Yahoo Finance' if a.source == 'yahoo' else 'EODHD'} daily close"):
             print(f"  {t}: ${price:,.2f} ({date}) → {p.relative_to(ROOT)}")
         else:
             print(f"  {t}: ${price:,.2f} ({date}) (no company folder, not written)")

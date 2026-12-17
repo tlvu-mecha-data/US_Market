@@ -33,7 +33,7 @@ Read `methodology/` before researching any company. The rules that must not be b
   source (document, year, item/page).
 - Label claims: **[Fact]** (with source), **[Inference]** (ours), **[Reference]** (third party, unverified).
 - Never invent numbers. Missing data → write `TODO: need ...`.
-- Don't scrape or get around blocks, don't fake a browser, don't use internal APIs. Official APIs and public files only.
+- Don't scrape or get around blocks, don't fake a browser session, don't use cookies or tokens. Official APIs and public files only; the one exception, chosen by the owner, is Yahoo Finance's public chart endpoint for daily prices.
 
 ## 3. Layout
 
@@ -74,7 +74,7 @@ Industry folders: lower case with underscores. Tickers: upper case (class shares
 | Add a company | `python3 tools/new_company.py <TICKER> <industry> "<Name>"` |
 | Research a company | skill `research-company`, following `methodology/02_research_checklist.md` |
 | Value a company | fill `valuation.yaml`, then `python3 tools/valuation.py industries/<industry>/<TICKER>/valuation.yaml --write` |
-| Update prices | `python3 tools/prices.py fetch --all` (EODHD, needs `EODHD_API_KEY`) or `python3 tools/prices.py set <TICKER> <price> <date> "<source>"` |
+| Update prices | `python3 tools/prices.py fetch --all` (Yahoo Finance; `--source eodhd` as backup) or `python3 tools/prices.py set <TICKER> <price> <date> "<source>"` |
 | Portfolio review | `python3 tools/portfolio.py` → table in `portfolio/watchlist.md` + `data/watchlist.csv` |
 | Industry comparison | skill `industry-comparison`, updates the peer table in `industries/<industry>/_industry.md` |
 

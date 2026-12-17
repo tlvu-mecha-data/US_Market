@@ -19,7 +19,7 @@
 | Pay, ownership, related parties | Proxy statement DEF 14A |
 | Insider trades | Form 4 on EDGAR |
 | Events, acquisitions, management changes | 8-K on EDGAR |
-| Share prices | EODHD end-of-day API via `tools/prices.py fetch` (needs `EODHD_API_KEY`) [untested], or a close price set by hand with `tools/prices.py set` |
+| Share prices | Yahoo Finance daily close via `tools/prices.py fetch` (public chart endpoint, unofficial, no key); backup EODHD (`--source eodhd`, needs `EODHD_API_KEY`); or `tools/prices.py set` by hand |
 
 ## XBRL tags most used (us-gaap)
 
@@ -46,4 +46,4 @@ Use only **annual** facts (`form: 10-K`, `fp: FY`, a full-year period). When a l
 - Cross-checks: net income matches the income statement; share count matches the latest cover page after splits and buybacks;
   D&A and capex from the cash flow statement.
 - Don't scrape sites that block bots, don't fake a browser, don't use internal APIs or tokens. Public files and official APIs only.
-- The cloud environment must allow `data.sec.gov` and `www.sec.gov` (and `eodhd.com` for prices).
+- The cloud environment must allow `data.sec.gov` and `www.sec.gov` (and `query1.finance.yahoo.com` for prices).

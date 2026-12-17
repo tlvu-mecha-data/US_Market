@@ -42,15 +42,15 @@ Normalized owner earnings: **12,464.3** (average of 3 years (2023–2025)).
 
 | Item | Value |
 |---|---|
-| Price (2026-12-16) | $645.35 |
+| Price (2026-12-16) | $642.64 |
 | Diluted shares (m) | 906.0 |
-| Market cap | 584,687 |
+| Market cap | 582,232 |
 | + Debt and leases | 19,833 |
 | − Excess cash | 10,242 |
 | + Minority interest | 9 |
 | − Non-operating assets | 0 |
-| **EV** | **594,287** |
-| **EV/OE** | **47.7x** (OE yield 2.1%) |
+| **EV** | **591,832** |
+| **EV/OE** | **47.5x** (OE yield 2.1%) |
 
 ## Assumptions
 
@@ -67,7 +67,7 @@ Normalized owner earnings: **12,464.3** (average of 3 years (2023–2025)).
 | After 30% margin of safety | $205.03 |
 | Highest price for 20% a year | $215.54 |
 | **Buy price** | **$205.03** |
-| Price now | $645.35: price is 214.8% above the buy price |
+| Price now | $642.64: price is 213.4% above the buy price |
 | Expected return at today's price | -4.5% |
 
 ## Sensitivity: highest price for 20% a year
