@@ -109,6 +109,18 @@ Format:
 - What would prove me wrong: owner earnings on full tax keep rising ≥15% a year through FY2028 with a flat share count,
   and the FTC case ends without forced changes that raise churn.
 - Review on: 2029-03-01 (after the FY2028 10-K), or sooner if the FTC case is settled or the price falls toward ~$15.
+
+## 2026-12-17 — CME — Watch
+- Price: $306.66 (2026-12-17 close)  Buy price: **$134**  Intrinsic value: $192 base (bear $156, bull $238); 20%-return price $150
+- Thesis: owner of the world's benchmark futures (US rates, S&P 500, WTI, gold, grains) with its own clearing house; open
+  positions can't move elsewhere. 53–66% operating margin, capex ~1.3% of revenue, pays out all profit (regular + yearly
+  variable dividend) while EPS ex one-offs grew 11% a year 2015–2025. Honest, conservative management; orderly CEO handover
+  (Fitzpatrick, March 2027).
+- Why not now: 29× owner earnings (normalised $3.89B, with collateral interest cut to $300M pre-tax and the OSTTRA gain
+  removed). Expected ~3–7% a year at today's price. Retained test n/a (nothing retained).
+- What would prove me wrong: FMX or crypto venues taking >10% of US rate futures open interest; several years of falling rate
+  per contract; forced shared clearing; a clearing loss that hits CME's own capital.
+- Review on: after the FY2026 10-K (~March 2027).
 ## 2026-12-17 — MCO and SPGI — Watch (deep dives as a pair)
 - Prices: MCO $465.82, SPGI $453.98 (Webull close 2026-12-17).
 - MCO: buy price **$152** (intrinsic $218, 30% MOS; 20%-return price $159). EV/OE 38.9×. Purest ratings business (~72% of

@@ -236,7 +236,7 @@ continuing insurance business is better than this test shows; it needs its own c
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| CME | Deep dive suggested (1st) | — | this file |
+| CME | **Watch** (deep dive 2026-12-17; intrinsic $192) | $134 | [CME/research.md](CME/research.md) |
 | MCO | **Watch** (deep dive 2026-12-17; EV/OE 39×, price ~3× buy price) | $152 | [research](MCO/research.md) |
 | SPGI | **Watch** (deep dive 2026-12-17; EV/OE 34×, price ~2.7× buy price; Mobility spun off Jul 2026, Capital IQ under review) | $169 | [research](SPGI/research.md) |
 | MSCI | Deep dive suggested | — | this file |
