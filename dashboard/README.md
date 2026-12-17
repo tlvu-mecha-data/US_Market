@@ -3,7 +3,7 @@
 A single static page that shows each quality company's current price against its buy price.
 
 ```bash
-python dashboard/build.py            # reads data/watchlist.csv (+ data/too_hard.csv if present)
+python dashboard/build.py            # reads data/watchlist.csv, portfolio/too_hard.md (+ data/too_hard.csv if present)
 python dashboard/build.py --sample   # fake rows, layout check only
 open dashboard/index.html
 ```
