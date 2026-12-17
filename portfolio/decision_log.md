@@ -44,3 +44,14 @@ Format:
 - What would prove me wrong: incentives rising faster than gross revenue for years while volume slows; volume growing slower
   than consumer spending; a goodwill write-down on the services buys.
 - Review on: 2027-02-15 (after the FY2026 10-K), or sooner if price falls below ~$270.
+
+## 2026-12-17 — AXP — Too hard (for now)
+- Price: $298.17 (2026-12-17 close)  Buy price if cleared: $164  Intrinsic value: $286 (base; ~$200–$340 by assumption)
+- Thesis: closed-loop network + premium card issuer; card members spend ~$25k a year, write-offs ~2%, ROE on start-of-year
+  common equity 36–38% since 2021, profitable in 2009 and 2020. Valued as a lender (P/B–ROE, two-stage earnings model).
+- Why Too hard: bank gate 1 — Fed and OCC anti-money-laundering cease-and-desist orders (8 Oct 2026, $350M fine) are open,
+  one year after a ~$230M DOJ/Fed sales-practices settlement. Murphy's rule: avoid companies with issues.
+- Biggest risk if owned: regulatory restrictions, 10% rate-cap law, premium card competition, Delta (13% of billings) in 2029.
+- What would prove me wrong: orders lifted quickly with no growth limits, and the stock falls toward $164 meanwhile.
+- Review on: 2027-10-01 (or the day an 8-K/10-K says the orders were terminated)
+
