@@ -44,3 +44,15 @@ Format:
 - What would prove me wrong: incentives rising faster than gross revenue for years while volume slows; volume growing slower
   than consumer spending; a goodwill write-down on the services buys.
 - Review on: 2027-02-15 (after the FY2026 10-K), or sooner if price falls below ~$270.
+
+## 2026-12-17 — EEFT — Too hard
+- Price: $67.39 (2026-12-17 close)  Buy price: none  Reference value: ~$48 base ($37–69 by assumption); $29 after 40% MOS; $14 for 20% a year
+- Thesis: three middle-man businesses (European tourist ATMs and currency conversion, prepaid vouchers, Ria remittances);
+  founder-run (CEO owns ~6.8%), honest-looking, ROE 22% but return on invested capital ~13%. Per-share earnings flat since
+  2019 despite $2.3B of buybacks; net income down 19% since 2019 on 60% more revenue. Cheap on P/E (11×) but ~18× owner
+  earnings after net debt, acquisitions and share pay.
+- Biggest risk: remittances (US remittance tax, immigration policy, digital rivals), DCC disappearing, less cash, travel shocks.
+- What would prove me wrong: remittance profit stabilises, digital lines keep growing 30%, and owner earnings per share rise
+  two years in a row.
+- Review on: 2028-03-01 (after the FY2027 10-K), or if the price falls below ~$29.
+

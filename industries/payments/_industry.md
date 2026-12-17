@@ -179,9 +179,10 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
   per-share retained test fails (11%). A takeover bid from Stripe and Advent ($60.50/share) was rejected and then dropped in
   August 2026 [Reference: Axios]. A "fair company at a cheap price", which is not our style; revisit if checkout growth returns
   for two years.
-- **Euronet (EEFT)** — honest-looking mid-sized business (ATMs, prepaid, Ria money transfer), ROE ~19–25% since 2022, 11x
-  earnings. But ATMs and cash remittance are on the losing side of the cash-to-digital shift. Revisit when we study money
-  transfer more closely.
+- **Euronet (EEFT)** — deep dive done 2026-12-17 (`EEFT/research.md`): **Too hard**. Honest founder-run business (ATMs,
+  prepaid, Ria money transfer), ROE ~22% but return on invested capital ~13%; per-share earnings flat since 2019 ($6.31 →
+  $6.14 TTM) despite $2.3B of buybacks, and remittance profit fell 28% in 9M 2026 (US remittance tax, immigration policy).
+  P/E 11× but ~18× owner earnings; reference value ~$48, $29 after a 40% margin of safety.
 - **Toast (TOST)** — restaurant POS with real software lock-in, first full profit in 2025 (ROE 22%), but only two profitable
   years and heavy dilution since IPO. Revisit after 2–3 more years of profit and falling share count.
 
@@ -215,7 +216,8 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 | V | **Watch** (deep dive 2026-12-17) | **$163** (intrinsic $233, price $419) | `V/` |
 | MA | **Watch** (deep dive 2026-12-17) | **$235** (intrinsic $336, price $643) | `MA/` |
 | AXP | Deep dive suggested (next), financial valuation | — | not started |
-| PYPL, EEFT, TOST | Watch, not now | — | this file |
+| PYPL, TOST | Watch, not now | — | this file |
+| EEFT | Too hard (deep dive 2026-12-17) | — | `EEFT/research.md` |
 | CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO | Too hard | — | `portfolio/too_hard.md` |
 
 ## Sources

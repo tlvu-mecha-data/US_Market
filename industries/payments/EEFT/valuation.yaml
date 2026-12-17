@@ -1,0 +1,188 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EEFT"
+name: "Euronet Worldwide, Inc."
+industry: "payments"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: too_hard           # researching | watch | hold | too_hard | rejected
+too_hard_reason: "unpredictable cash flow: all three businesses (ATMs/currency conversion, prepaid top-up, cash remittance) face structural and policy shifts; profit fell from $347M (2019) to $280M (TTM) while revenue rose 60%; retained earnings test fails per share since 2019"
+risk: high                 # high: earnings fell for 7 years, remittances hit by US policy, DCC by EU rules and multi-currency cards
+tailwind: tailwind         # payments industry call; Euronet's own businesses are closer to headwind (research.md section 2)
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + Euronet 10-K FY2025 (filed 2026-02-26), 10-Q Q3 2026 (filed 2026-11-04), 10-K FY2019 and FY2022 (segment history), DEF 14A 2026, 8-K earnings releases; Webull for price"
+notes: "Deep dive 2026-12-17. Too hard. Reference value only: intrinsic ~$48 base (range ~$37–69), after 40% MOS $29, highest price for 20% a year $14. Note: P/E 11x looks cheap but EV/owner earnings is ~18x after net debt, normal acquisitions, maintenance capex and SBC. Retained test per share 2019→2025: ~$0.02 per $1 (fail); 2015→2025: $0.12 (fail)."
+
+market:
+  price: 67.39             # USD per share, close 2026-12-17 (market closed when fetched)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 37.2   # 36.74m outstanding on 2026-11-04 (10-Q cover) + ~0.47m options/RSUs (Q3 2026 diluted − basic − 8.0m convertible shares). The $1B 2030 convertible (conversion price $127.04) and $33m 2049 notes ($188.73) are far out of the money, so they are counted as debt, not shares [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 470.5   # incl. revolver and current maturities (10-Q Q3 2026)
+  long_term_debt: 1706.2   # incl. $1,000m 2030 convertible notes and the €-notes
+  lease_liabilities: 142.1 # operating leases 51.6 current + 90.5 non-current
+  cash: 1868.1             # unrestricted cash 955.4 + ATM cash 912.7. ATM cash is Euronet's own cash in its ATMs, largely funded by the revolver; we count it against the debt that funds it and keep the interest in owner earnings [Inference]
+  short_term_investments: 0
+  operating_cash_needed: 440   # ~10% of TTM revenue: money transfer pre-funds payouts before agents pay in (10-K FY2025 Liquidity) [Guess]
+  minority_interest: 16.3
+  non_operating_assets: 0  # $89.4m convertible notes receivable ignored (conservative)
+
+# history: calendar fiscal years. net_income = attributable to Euronet (XBRL NetIncomeLoss).
+# buybacks_net = repurchases − proceeds from share issuance. Euronet pays no dividend.
+# capex = purchases of property and equipment + purchases of other long-term assets (software).
+# other_adjustments = − acquisitions (cash net of cash acquired, plus shares issued for acquisitions); Euronet partly grows by
+#   buying (methodology 03). One-off restructuring added back after tax where noted.
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+history:
+  - year: 2014
+    revenue: 1664.2
+    net_income: 101.6
+    dividends: 0
+    buybacks_net: 57.3
+    equity_end: 730.8
+    d_and_a: 71.5
+    capex: 69.1
+    sbc: 12.9
+    other_adjustments: -141.3    # Xe and others, cash 84.7 + stock 56.6
+  - year: 2015
+    revenue: 1772.3
+    net_income: 98.8
+    dividends: 0
+    buybacks_net: -1.7
+    equity_end: 824.6
+    d_and_a: 70.0
+    capex: 81.0
+    sbc: 12.8
+    other_adjustments: -157.1    # HiFX and others, cash 114.0 + stock 43.1; net income after a $41.4m FX loss
+  - year: 2016
+    revenue: 1958.6
+    net_income: 174.4
+    dividends: 0
+    buybacks_net: 73.3
+    equity_end: 899.5
+    d_and_a: 80.5
+    capex: 93.6
+    sbc: 15.0
+    other_adjustments: -55.9
+  - year: 2017
+    revenue: 2252.4
+    net_income: 156.8
+    dividends: 0
+    buybacks_net: -6.4
+    equity_end: 1198.5
+    d_and_a: 95.0
+    capex: 103.2
+    sbc: 15.6
+    other_adjustments: 0    # after $31.8m goodwill impairment and US tax reform charge
+  - year: 2018
+    revenue: 2536.6
+    net_income: 232.9
+    dividends: 0
+    buybacks_net: 160.8
+    equity_end: 1232.7
+    d_and_a: 106.0
+    capex: 121.0
+    sbc: 16.8
+    other_adjustments: -12.9
+  - year: 2019
+    revenue: 2750.1
+    net_income: 346.7
+    dividends: 0
+    buybacks_net: 61.4
+    equity_end: 1579.3
+    d_and_a: 111.7
+    capex: 138.6
+    sbc: 21.4
+    other_adjustments: -94.2    # pre-COVID peak
+  - year: 2020
+    revenue: 2482.7
+    net_income: -3.4
+    dividends: 0
+    buybacks_net: 225.7
+    equity_end: 1445.6
+    d_and_a: 127.0
+    capex: 105.4
+    sbc: 22.0
+    other_adjustments: -1.1    # COVID: travel, ATMs and DCC stopped
+  - year: 2021
+    revenue: 2995.5
+    net_income: 70.7
+    dividends: 0
+    buybacks_net: 222.1
+    equity_end: 1255.5
+    d_and_a: 135.8
+    capex: 100.0
+    sbc: 36.5
+    other_adjustments: 0    # COVID still hurting EFT (segment loss)
+  - year: 2022
+    revenue: 3358.8
+    net_income: 231.0
+    dividends: 0
+    buybacks_net: 170.1
+    equity_end: 1244.6
+    d_and_a: 135.9
+    capex: 112.0
+    sbc: 44.1
+    other_adjustments: -343.0    # Infinitium and others
+  - year: 2023
+    revenue: 3688.0
+    net_income: 279.7
+    dividends: 0
+    buybacks_net: 370.6
+    equity_end: 1249.9
+    d_and_a: 132.9
+    capex: 103.5
+    sbc: 53.7
+    other_adjustments: -1.3
+  - year: 2024
+    revenue: 3989.8
+    net_income: 306.0
+    dividends: 0
+    buybacks_net: 251.4
+    equity_end: 1228.7
+    d_and_a: 131.8
+    capex: 131.8
+    sbc: 43.9
+    other_adjustments: -91.6
+  - year: 2025
+    revenue: 4244.2
+    net_income: 309.5
+    dividends: 0
+    buybacks_net: 658.7
+    equity_end: 1307.5
+    d_and_a: 138.5
+    capex: 139.0
+    sbc: 55.1
+    other_adjustments: -165.4    # CoreCard paid in stock 204.7, net cash received 24.0 (−180.7); + restructuring 20.4 pre-tax ×0.75 = +15.3 added back
+  - year: 2026              # TTM to 30 Sep 2026
+    revenue: 4390.0
+    net_income: 280.0
+    dividends: 0
+    buybacks_net: 424.3
+    equity_end: 1284.0
+    d_and_a: 157.1
+    capex: 134.2
+    sbc: 62.5
+    other_adjustments: -165.8    # TTM: CoreCard 204.7 stock − 23.6 net cash in (−181.1); + restructuring +15.3
+
+assumptions:
+  normalized_owner_earnings: 191   # [Inference] average OE before acquisitions 2023, 2024, 2025, TTM (246, 282, 291, 256 → 269), minus 78 = average yearly acquisition spend 2016–2025 (cash + shares). 2020–21 (COVID, OE ~0–55) left out; a repeat would cut a year or two to near zero.
+  normalize_years: 4
+  maintenance_capex_factor: 0.85   # capex ran 0.8–1.0× D&A since 2020; D&A includes ~$22–35m/yr amortisation of bought intangibles [Guess]
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03                 # [Guess] revenue +6%/yr 2019–25 but owner earnings fell; digital lines +33% (2026 Q3 release) vs cash remittance, DCC and prepaid declining
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Inference] OE already deducts maintenance capex and normal acquisitions; Euronet paid out >100% of profit in buybacks 2016–TTM
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess] below Euronet's own 2017–19 range (~20x earnings) and in line with today's money-transfer peers (WU ~6x earnings, EEFT ~11x)
+  target_return: 0.20
+  margin_of_safety:                # blank → 40% (high risk)
+  buy_price_override:
