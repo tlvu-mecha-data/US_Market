@@ -1,0 +1,84 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BR"
+name: "Broadridge Financial Solutions, Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium: near-monopoly in US street-name proxy, sticky outsourcing contracts; but SEC Reg E-Delivery proposal, fee rules set by NYSE/SEC, grows partly by buying, crypto side bet
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + Broadridge 10-K FY2026 (filed 2026-08-04), 10-Ks FY2017/18/20/21/23/25 for one-offs, 10-Q Q1 FY2027 (filed 2026-11-03), 8-Ks 2026-08-04, 2026-11-03, 2026-12-08 (Investor Day), DEF 14A 2026; Webull for price and insider trades"
+notes: "Deep dive 2026-12-17. Fiscal year ends 30 June (FY2026 = Jul 2025-Jun 2026). Crypto (Canton Coin) gains removed. Retained test per share $0.24-0.31 per $1 (passes). Base case = organic growth, acquisitions not deducted; bear case deducts them."
+
+market:
+  price: 190.98            # USD per share, close 2026-12-17 (Webull snapshot after the close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 113.5  # 112.7m outstanding (Webull, after Q1 FY2027 buybacks) + ~0.8m option/RSU dilution (FY2026 diluted − basic) [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 3347      # senior notes + revolver, 10-Q Q1 FY2027 balance sheet
+  lease_liabilities: 263    # operating leases at 30 Jun 2026 (10-K FY2026) TODO: need 30 Sep 2026 figure
+  cash: 284
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Guess] 2% of revenue (repo default); cash swings with the proxy season
+  minority_interest: 0
+  non_operating_assets: 92  # [Guess] half of the $185m of Canton Coins at 30 Sep 2026 (10-Q note 8): 1.3bn of the 1.5bn coins are locked up to 2029 and the price is volatile. CNTN warrants/shares left out (TODO: need value)
+
+# history: fiscal years ending 30 June, labelled by the year they end in. net_income = GAAP net earnings.
+# dividends = cash dividends paid. buybacks_net = treasury stock purchases − option exercise proceeds.
+# d_and_a = "Depreciation and amortization" line of the cash flow statement (own PP&E and software; excludes acquired intangibles
+#   and "amortization of other assets" = deferred client conversion costs, which we leave as a cost).
+# capex = capital expenditures + software purchases and capitalised internal-use software.
+# other_adjustments = + 77% of amortisation of acquired intangibles and purchased IP (non-cash, after tax)
+#                     − after-tax non-operating gains: 2017 MAL investment $9.3m; 2018 securities $4.2m; 2020 JV sale $5.0m;
+#                       2021 acquisition-related financial instrument + investment $54.5m; 2022 investment $10.9m;
+#                       2026 Canton Coin/digital asset gains $227.0m + investment gain $7.3m, at 78% = $182.8m.
+#   Restructuring, real-estate and integration charges are LEFT IN as costs: Broadridge has had one nearly every year.
+# Acquisitions are not deducted per year; see assumptions.normalized_owner_earnings for how they are treated.
+history:
+  - {year: 2015, revenue: 2694, net_income: 287.1, dividends: 122.3, buybacks_net: 239.6, equity_end: 927.8, d_and_a: 49.3, capex: 66.0, sbc: 38.6, other_adjustments: 19.5}
+  - {year: 2016, revenue: 2897, net_income: 307.5, dividends: 138.2, buybacks_net: 95.0, equity_end: 1045.5, d_and_a: 52.6, capex: 75.5, sbc: 43.1, other_adjustments: 24.5}
+  - {year: 2017, revenue: 4143, net_income: 326.8, dividends: 152.2, buybacks_net: 281.9, equity_end: 1003.8, d_and_a: 68.6, capex: 113.7, sbc: 46.1, other_adjustments: 46.6}
+  - {year: 2018, revenue: 4330, net_income: 427.9, dividends: 165.8, buybacks_net: 225.1, equity_end: 1094.3, d_and_a: 82.1, capex: 97.9, sbc: 55.1, other_adjustments: 58.5}
+  - {year: 2019, revenue: 4362, net_income: 482.1, dividends: 211.2, buybacks_net: 366.7, equity_end: 1127.5, d_and_a: 85.2, capex: 72.6, sbc: 58.4, other_adjustments: 67.3}
+  - {year: 2020, revenue: 4529, net_income: 462.5, dividends: 241.0, buybacks_net: 27.5, equity_end: 1346.5, d_and_a: 73.8, capex: 98.7, sbc: 60.8, other_adjustments: 89.6}
+  - {year: 2021, revenue: 4994, net_income: 547.5, dividends: 261.7, buybacks_net: -13.8, equity_end: 1809.1, d_and_a: 67.4, capex: 100.7, sbc: 58.6, other_adjustments: 63.8}
+  - {year: 2022, revenue: 5709, net_income: 539.1, dividends: 290.7, buybacks_net: -37.4, equity_end: 1919.1, d_and_a: 82.4, capex: 73.1, sbc: 68.4, other_adjustments: 181.8}
+  - {year: 2023, revenue: 6061, net_income: 630.6, dividends: 331.0, buybacks_net: -18.8, equity_end: 2240.6, d_and_a: 84.4, capex: 75.2, sbc: 73.1, other_adjustments: 165.1}
+  - {year: 2024, revenue: 6507, net_income: 698.1, dividends: 368.2, buybacks_net: 413.0, equity_end: 2168.2, d_and_a: 119.8, capex: 113.0, sbc: 70.6, other_adjustments: 154.2}
+  - {year: 2025, revenue: 6889, net_income: 839.5, dividends: 402.3, buybacks_net: 72.6, equity_end: 2655.1, d_and_a: 130.7, capex: 114.9, sbc: 73.4, other_adjustments: 151.4}
+  - {year: 2026, revenue: 7477, net_income: 1124.3, dividends: 443.5, buybacks_net: 581.4, equity_end: 2840.5, d_and_a: 137.7, capex: 112.6, sbc: 93.9, other_adjustments: -26.0}
+
+assumptions:
+  normalized_owner_earnings: 1092  # [Inference] average of FY2026 (1,098) and TTM to 30 Sep 2026 (1,086). Each = net income + 77% of
+                                   # acquired-intangible amortisation − after-tax crypto/investment gains; maintenance capex = D&A.
+                                   # Acquisitions are NOT deducted here; instead growth below is ORGANIC only (acquisitions = optional use
+                                   # of cash, judged by the retained-earnings test, which they pass at 24-31c per $1). Why: deducting the
+                                   # 10-year average ($438m a year, incl. Itiviti $2.6B in FY2021) while crediting only ~2pts of growth
+                                   # values the deals at far less than they earned. That stricter case (OE $654m, growth 8%, exit 20x)
+                                   # gives intrinsic $83 and buy price $57 and is shown as the bear case in research.md section 6.
+  normalize_years: 2
+  maintenance_capex_factor: 1.0    # capex + software ($100-115m a year since FY2024) runs below D&A ($120-142m)
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06              # [Guess] ORGANIC: recurring revenue grew ~6%/yr organically (net new business ~3pts + internal ~3pts, 10-K FY2026);
+                                # FY2027-29 target 5-8% organic recurring (Investor Day 8 Dec 2026). Low end-ish because Reg E-Delivery and distribution fall.
+  growth_6_10:                  # blank → 4.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:            # use payout_ratio
+  payout_ratio: 0.90            # [Inference] organic growth needs little capital (capex + client conversion costs are already in OE); without
+                                # acquisitions ~90% could be paid out. BR paid out 71% on average (dividends + net buybacks), using the rest for deals
+  holding_years: 5
+  exit_ev_oe: 18                # [Guess] OE here is before acquisitions, so a bit below the 20x used for CME/MCO/SPGI (which deduct them);
+                                # BR's GAAP P/E ranged ~22x (2022 low) to ~35x (2021) over 2016-26, today 20x
+  target_return: 0.20
+  margin_of_safety:             # blank → 30% (medium risk)
+  buy_price_override:
