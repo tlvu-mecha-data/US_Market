@@ -15,7 +15,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `software` | Software (application and infrastructure) | tailwind | Operating | More work moves to cloud software and AI; recurring revenue. Risk: AI may cut seat-based pricing. |
 | `semiconductors` | Semiconductors and equipment | tailwind | Operating | AI data center build-out and more chips in everything. Strongly cyclical; export rules to China. |
 | `internet_platforms` | Internet platforms and interactive media | tailwind | Operating | Ad and commerce spend keeps moving online; network effects. Risk: antitrust and AI search. |
-| `payments` | Payments and card networks | tailwind | Operating | Cash keeps shifting to cards and digital payments worldwide. Risk: real-time bank payments, fee regulation. |
+| `payments` | Payments and card networks | tailwind | Operating | Confirmed 2026-12-17: cash keeps shifting to cards and digital, but the profit lands mostly at the networks (V, MA); processors are neutral at best. Risk: government instant-payment rails, fee rules, DOJ debit case. |
 | `financial_data_exchanges` | Exchanges, ratings and financial data | tailwind | Operating | Toll-road businesses that grow with markets and data use; high switching costs. |
 | `tech_hardware` | Technology hardware and components | neutral | Operating | Devices, networking gear and components; ecosystems and design wins give some moats, but product cycles and tariffs bite. |
 | `it_services` | IT services and consulting | neutral | Operating | Steady demand for IT work, but AI may shrink billable hours. |
