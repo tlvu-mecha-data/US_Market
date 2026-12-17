@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Market: buy price watch</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f7f7f5;
+  --surface-1: #ffffff;
+  --border: #e3e3e0;
+  --grid: #ececea;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --good: #0aac23;  --good-text: #006c10;  --good-tint: rgba(10,172,35,0.12);
+  --warning: #fbb315; --warning-text: #8a5a00;
+  --neutral: #9c9c9c;
+  --critical: #dc3c3d;
+  --mark: #257de0;       /* current price */
+  --value-mark: #191919; /* intrinsic value tick */
+  --guess-bg: #fff4d6; --guess-text: #7a5200;
+  --sample-bg: #fde8e8; --sample-text: #8f1d1d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e; --grid: #262626;
+    --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --good-text: #4cd463; --good-tint: rgba(10,172,35,0.22);
+    --warning-text: #fbb315; --neutral: #6b6b6b;
+    --mark: #338ced; --value-mark: #efefef;
+    --guess-bg: #3a2f12; --guess-text: #f2c766;
+    --sample-bg: #3d1a1a; --sample-text: #f4a3a3;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.viz-root { background: var(--surface-0); color: var(--text-primary); min-height: 100vh; padding: 24px; }
+.wrap { max-width: 1280px; margin: 0 auto; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+h2 { font-size: 16px; margin: 28px 0 8px; }
+.sub { color: var(--text-secondary); margin: 0 0 16px; }
+.banner { background: var(--sample-bg); color: var(--sample-text); padding: 10px 14px; border-radius: 8px; margin-bottom: 16px; font-weight: 600; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; cursor: pointer; text-align: left; font: inherit; color: inherit; }
+.tile[aria-pressed="true"] { outline: 2px solid var(--mark); }
+.tile .n { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .l { color: var(--text-secondary); }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+.filters input[type=search], .filters select { font: inherit; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-1); color: var(--text-primary); }
+.filters label { color: var(--text-secondary); display: inline-flex; gap: 6px; align-items: center; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 9px 8px; border-bottom: 1px solid var(--grid); text-align: left; vertical-align: middle; white-space: nowrap; }
+th { font-weight: 600; color: var(--text-secondary); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; cursor: pointer; user-select: none; }
+th[aria-sort="ascending"]::after { content: " \25B2"; }
+th[aria-sort="descending"]::after { content: " \25BC"; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: 0; }
+.tick { font-weight: 650; }
+.name { color: var(--text-secondary); font-size: 12px; max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+.status { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.z-buy .dot { background: var(--good); } .z-buy { color: var(--good-text); }
+.z-near .dot { background: var(--warning); } .z-near { color: var(--warning-text); }
+.z-wait .dot, .z-no_price .dot, .z-no_value .dot { background: var(--neutral); } .z-wait, .z-no_price, .z-no_value { color: var(--text-secondary); }
+.z-hold .dot { background: var(--mark); }
+.badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-secondary); margin-left: 4px; }
+.badge.guess { background: var(--guess-bg); color: var(--guess-text); border-color: transparent; }
+.bar { width: 160px; height: 22px; position: relative; }
+.bar svg { display: block; overflow: visible; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; color: var(--text-secondary); font-size: 12px; margin: 8px 2px 0; align-items: center; }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+.notes { white-space: normal; min-width: 200px; max-width: 320px; color: var(--text-secondary); font-size: 12px; }
+#tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.15); display: none; z-index: 10; font-variant-numeric: tabular-nums; }
+#tip b { display: block; margin-bottom: 2px; }
+.method { color: var(--text-secondary); font-size: 13px; max-width: 900px; }
+.empty { padding: 24px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <h1>Buy price watch</h1>
+  <p class="sub" id="sub"></p>
+  <div class="banner" id="sample" hidden>Sample data. These rows are fake and only show the layout. Run <code>python dashboard/build.py</code> once <code>data/watchlist.csv</code> exists.</div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="filters">
+    <input type="search" id="q" placeholder="Search ticker or name" aria-label="Search">
+    <select id="industry" aria-label="Industry"><option value="">All industries</option></select>
+    <select id="risk" aria-label="Risk"><option value="">Any risk</option><option>low</option><option>medium</option><option>high</option></select>
+    <label><input type="checkbox" id="tailwind"> Tailwind industries only</label>
+  </div>
+
+  <div class="card">
+    <table id="watch">
+      <thead><tr>
+        <th data-k="zone">Status</th>
+        <th data-k="ticker">Company</th>
+        <th data-k="industry">Industry</th>
+        <th data-k="price" class="num">Price</th>
+        <th data-k="buy_price" class="num">Buy price</th>
+        <th data-k="intrinsic_value" class="num">Value</th>
+        <th data-k="gap" class="num" title="How far the price is from the buy price">Gap</th>
+        <th data-k="gap">Price vs buy price</th>
+        <th data-k="roe_avg_5y" class="num" title="5-year average ROE on beginning-of-year equity">ROE</th>
+        <th data-k="retained_earnings_return" class="num" title="Earnings gained per $1 retained, per year (want 20%+)">Per $1 kept</th>
+        <th data-k="expected_return_at_price" class="num" title="Expected annual return if bought at today's price (target 20%)">Return now</th>
+        <th data-k="risk">Risk</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No companies match these filters.</div>
+  </div>
+  <div class="legend">
+    <span><svg width="26" height="10"><rect width="26" height="10" rx="2" fill="var(--good-tint)"/></svg>Buy zone (price at or under buy price)</span>
+    <span><svg width="4" height="14"><rect width="2" height="14" x="1" fill="var(--value-mark)"/></svg>Intrinsic value</span>
+    <span><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="var(--mark)" stroke="var(--surface-1)" stroke-width="2"/></svg>Current price</span>
+    <span><span class="badge guess">guess</span> inputs marked as guesses, check before acting</span>
+  </div>
+
+  <h2>Too hard pile and rejected</h2>
+  <div class="card">
+    <table id="hard">
+      <thead><tr><th>Pile</th><th>Company</th><th>Industry</th><th>Reason</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="empty" id="hard-empty" hidden>Nothing in the too hard pile yet.</div>
+  </div>
+
+  <h2>How to read this</h2>
+  <p class="method">
+    <b>Buy price</b> comes from each company's valuation file: the price that gives the 20% target annual return,
+    with the margin of safety for its risk level (30% by default; lower for low-risk, higher for high-risk).
+    <b>Buy zone</b> means today's price is at or below the buy price. <b>Near</b> means within <span id="band"></span> above it.
+    <b>ROE</b> uses equity at the start of the year. <b>Per $1 kept</b> is how much extra yearly profit each retained dollar produced; the bar is 20 cents.
+    <b>Return now</b> is the expected yearly return if bought at today's price. Tailwind industries are listed first. Hover a bar or company for its notes.
+  </p>
+<div id="tip" role="tooltip"></div>
+</div>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const ZONES = {
+  buy:      { label: "Buy zone", order: 0, icon: "\u2714" },
+  near:     { label: "Near",     order: 1, icon: "\u25B2" },
+  hold:     { label: "Holding",  order: 2, icon: "\u25CF" },
+  wait:     { label: "Wait",     order: 3, icon: "\u2013" },
+  no_price: { label: "No price", order: 4, icon: "?" },
+  no_value: { label: "Not valued", order: 5, icon: "?" },
+};
+const PILES = { too_hard: "Too hard", rejected: "Rejected" };
+const $ = (s) => document.querySelector(s);
+const money = (v) => v == null ? "\u2014" : "$" + v.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const pct = (v, d = 0) => v == null ? "\u2014" : (v * 100).toFixed(d) + "%";
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+// Holdings: keep status "hold" visible but zone them by price too.
+for (const r of DATA.rows) {
+  r._pile = PILES[r.zone] ? r.zone : null;
+  if (!r._pile && (r.status || "").toLowerCase() === "hold") r._holding = true;
+}
+const watch = DATA.rows.filter((r) => !r._pile);
+const hard = DATA.rows.filter((r) => r._pile);
+
+$("#sub").textContent = `Prices as of ${DATA.price_date || "unknown"}`
+  + (DATA.oldest_price_date && DATA.oldest_price_date !== DATA.price_date ? ` (oldest ${DATA.oldest_price_date})` : "")
+  + ` \u00B7 built ${DATA.built} from ${DATA.source} \u00B7 ${watch.length} companies watched`;
+$("#sample").hidden = !DATA.sample;
+$("#band").textContent = pct(DATA.near_band);
+
+const industries = [...new Set(watch.map((r) => r.industry).filter(Boolean))].sort();
+for (const i of industries) $("#industry").insertAdjacentHTML("beforeend", `<option>${esc(i)}</option>`);
+
+const state = { zone: null, sortKey: null, dir: 1 };
+
+function tiles() {
+  const defs = [["buy", "In buy zone"], ["near", `Within ${pct(DATA.near_band)} of buy price`], ["wait", "Waiting for price"], ["pile", "Too hard / rejected"]];
+  $("#tiles").innerHTML = defs.map(([z, l]) => {
+    const n = z === "pile" ? hard.length : watch.filter((r) => r.zone === z).length;
+    const pressed = state.zone === z;
+    return `<button class="tile" data-z="${z}" aria-pressed="${pressed}"><div class="n">${n}</div><div class="l">${esc(l)}</div></button>`;
+  }).join("");
+  for (const b of document.querySelectorAll(".tile")) b.onclick = () => {
+    const z = b.dataset.z;
+    if (z === "pile") { $("#hard").scrollIntoView({ behavior: "smooth" }); return; }
+    state.zone = state.zone === z ? null : z; render();
+  };
+}
+
+function bar(r) {
+  const W = 150, H = 22, y = H / 2;
+  const vals = [r.price, r.buy_price, r.intrinsic_value].filter((v) => v != null);
+  if (!vals.length || r.buy_price == null) return "";
+  const max = Math.max(...vals) * 1.08;
+  const x = (v) => (v / max) * W;
+  let s = `<svg width="${W}" height="${H}" aria-hidden="true">`;
+  s += `<rect x="0" y="${y - 4}" width="${W}" height="8" rx="4" fill="var(--grid)"/>`;
+  s += `<rect x="0" y="${y - 4}" width="${x(r.buy_price)}" height="8" rx="4" fill="var(--good-tint)"/>`;
+  s += `<rect x="${x(r.buy_price) - 1}" y="${y - 7}" width="2" height="14" fill="var(--good)"/>`;
+  if (r.intrinsic_value != null) s += `<rect x="${x(r.intrinsic_value) - 1}" y="${y - 7}" width="2" height="14" fill="var(--value-mark)"/>`;
+  if (r.price != null) s += `<circle cx="${x(r.price)}" cy="${y}" r="5.5" fill="var(--mark)" stroke="var(--surface-1)" stroke-width="2"/>`;
+  return s + "</svg>";
+}
+
+function gapText(r) {
+  if (r.gap == null) return "\u2014";
+  if (r.gap <= 0) return `${pct(-r.gap)} under`;
+  return `needs \u2212${pct(r.drop_needed)}`;
+}
+
+function sortRows(rows) {
+  const k = state.sortKey;
+  if (!k) {
+    // Default: best opportunities first, tailwind industries ahead of headwind.
+    return rows.sort((a, b) =>
+      (ZONES[a.zone]?.order ?? 9) - (ZONES[b.zone]?.order ?? 9)
+      || (b.tailwind - a.tailwind)
+      || ((a.gap ?? 9) - (b.gap ?? 9)));
+  }
+  return rows.sort((a, b) => {
+    let va = k === "zone" ? ZONES[a.zone]?.order : a[k], vb = k === "zone" ? ZONES[b.zone]?.order : b[k];
+    if (va == null) return 1; if (vb == null) return -1;
+    return (typeof va === "string" ? va.localeCompare(vb) : va - vb) * state.dir;
+  });
+}
+
+function render() {
+  tiles();
+  const q = $("#q").value.trim().toLowerCase(), ind = $("#industry").value, risk = $("#risk").value, tw = $("#tailwind").checked;
+  const rows = sortRows(watch.filter((r) =>
+    (!q || r.ticker.toLowerCase().includes(q) || (r.name || "").toLowerCase().includes(q))
+    && (!ind || r.industry === ind) && (!risk || r.risk === risk) && (!tw || r.tailwind)
+    && (!state.zone || r.zone === state.zone)));
+  $("#watch tbody").innerHTML = rows.map((r, i) => {
+    const z = ZONES[r.zone];
+    const ret = r.expected_return_at_price;
+    const rer = r.retained_earnings_return;
+    return `<tr data-i="${i}">
+      <td><span class="status z-${r.zone}"><span class="dot"></span>${z.icon} ${z.label}</span>${r._holding ? '<span class="badge">held</span>' : ""}</td>
+      <td title="${esc(r.notes)}"><div class="tick">${esc(r.ticker)}${r.is_guess ? '<span class="badge guess">guess</span>' : ""}</div><div class="name" title="${esc(r.name)}">${esc(r.name)}</div></td>
+      <td>${esc(r.industry)}${r.tailwind ? '<span class="badge">tailwind</span>' : ""}</td>
+      <td class="num">${money(r.price)}</td>
+      <td class="num"><b>${money(r.buy_price)}</b>${r.buy_price_derived ? '<span class="badge" title="Derived as value \u00D7 (1 \u2212 margin of safety)">derived</span>' : ""}</td>
+      <td class="num">${money(r.intrinsic_value)}</td>
+      <td class="num">${gapText(r)}</td>
+      <td class="bar">${bar(r)}</td>
+      <td class="num">${pct(r.roe_avg_5y)}</td>
+      <td class="num">${rer == null ? "\u2014" : (rer >= 0.2 ? "\u2714 " : "\u2716 ") + pct(rer)}</td>
+      <td class="num">${ret == null ? "\u2014" : (ret >= 0.2 ? "\u2714 " : "") + pct(ret, 1)}</td>
+      <td>${esc(r.risk || "\u2014")}${r.margin_of_safety != null ? `<span class="badge" title="Margin of safety">${pct(r.margin_of_safety)} MoS</span>` : ""}</td>
+    </tr>`;
+  }).join("");
+  $("#empty").hidden = rows.length > 0;
+  for (const tr of document.querySelectorAll("#watch tbody tr")) {
+    const r = rows[+tr.dataset.i];
+    const cell = tr.querySelector(".bar");
+    cell.onmousemove = (e) => showTip(e, r);
+    cell.onmouseleave = hideTip;
+  }
+  for (const th of document.querySelectorAll("#watch th")) {
+    th.setAttribute("aria-sort", th.dataset.k === state.sortKey && th.textContent !== "Price vs buy price" ? (state.dir > 0 ? "ascending" : "descending") : "none");
+  }
+}
+
+function showTip(e, r) {
+  const t = $("#tip");
+  t.innerHTML = `<b>${esc(r.ticker)} \u00B7 ${ZONES[r.zone].label}</b>
+    Price ${money(r.price)}<br>Buy price ${money(r.buy_price)}<br>Intrinsic value ${money(r.intrinsic_value)}<br>
+    ${r.gap == null ? "" : r.gap <= 0 ? `${pct(-r.gap, 1)} below buy price` : `Price must fall ${pct(r.drop_needed, 1)}`}
+    ${r.notes ? `<br><span style="color:var(--text-secondary);white-space:normal;display:inline-block;max-width:260px">${esc(r.notes)}</span>` : ""}
+    ${r.price_date ? `<br><span style="color:var(--text-secondary)">price ${esc(r.price_date)}</span>` : ""}`;
+  t.style.display = "block";
+  const x = Math.min(e.clientX + 14, window.innerWidth - t.offsetWidth - 8);
+  t.style.left = x + "px"; t.style.top = (e.clientY + 14) + "px";
+}
+function hideTip() { $("#tip").style.display = "none"; }
+
+function renderHard() {
+  hard.sort((a, b) => a.zone.localeCompare(b.zone) || a.ticker.localeCompare(b.ticker));
+  $("#hard tbody").innerHTML = hard.map((r) => `<tr>
+    <td>${PILES[r.zone]}</td>
+    <td title="${esc(r.notes)}"><div class="tick">${esc(r.ticker)}</div><div class="name">${esc(r.name)}</div></td>
+    <td>${esc(r.industry)}</td>
+    <td class="notes">${esc(r.too_hard_reason || r.notes)}</td></tr>`).join("");
+  $("#hard-empty").hidden = hard.length > 0;
+}
+
+for (const th of document.querySelectorAll("#watch th")) th.onclick = () => {
+  const k = th.dataset.k;
+  if (state.sortKey === k) state.dir = -state.dir; else { state.sortKey = k; state.dir = 1; }
+  render();
+};
+for (const id of ["#q", "#industry", "#risk", "#tailwind"]) $(id).oninput = render;
+render(); renderHard();
+</script>
+</body>
+</html>
