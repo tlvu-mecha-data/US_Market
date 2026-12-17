@@ -167,3 +167,66 @@ def industry_table() -> pd.DataFrame:
     df["sic_codes"] = df["sic_codes"].str.join(" ")
     df["source"] = "guess (Claude judgement, edit freely)"
     return df.sort_values(["too_hard_industry", "wind", "industry"], ascending=[True, False, True])
+
+
+# Repo folder names (industries/<folder>/<TICKER>/) used by tools/new_company.py.
+FOLDER = {
+    "agriculture": "materials", "metals_mining": "materials", "coal": "energy", "oil_gas_producers": "energy",
+    "oilfield_services": "energy", "construction_materials": "materials", "homebuilders": "homebuilders",
+    "infrastructure_construction": "building_construction", "specialty_contractors": "building_construction",
+    "food": "food_household", "beverages": "beverages", "tobacco": "food_household",
+    "apparel_textiles": "apparel_luxury", "wood_furniture": "building_construction", "paper_packaging": "materials",
+    "publishing_printing": "media_entertainment", "chemicals": "materials", "pharma_biotech": "pharma_biotech",
+    "household_personal_products": "food_household", "specialty_chemicals": "materials", "oil_refining": "energy",
+    "rubber_plastics": "materials", "footwear_leather": "apparel_luxury", "glass_cement": "materials",
+    "steel_metals": "materials", "metal_products": "industrial_machinery",
+    "engines_farm_machinery": "industrial_machinery", "construction_machinery": "industrial_machinery",
+    "industrial_machinery": "industrial_machinery", "computer_hardware": "tech_hardware",
+    "networking_peripherals": "tech_hardware", "hvac_industrial": "industrial_machinery",
+    "electrical_equipment": "electrical_equipment", "consumer_electronics_appliances": "tech_hardware",
+    "communications_equipment": "tech_hardware", "electronic_components": "tech_hardware",
+    "semiconductors": "semiconductors", "autos": "autos", "auto_parts_trucks": "autos",
+    "aerospace": "aerospace_defense", "defense": "aerospace_defense", "transport_equipment_other": "autos",
+    "defense_electronics": "aerospace_defense", "instruments": "industrial_machinery",
+    "medical_devices": "medical_devices", "misc_manufacturing": "industrial_machinery",
+    "railroads": "transportation", "trucking": "transportation", "shipping": "transportation",
+    "airlines": "transportation", "airport_services": "transportation", "pipelines": "energy",
+    "logistics": "transportation", "telecom": "telecom_cable", "broadcasting": "media_entertainment",
+    "cable": "telecom_cable", "communication_services": "telecom_cable", "utilities": "utilities",
+    "water_utilities": "utilities", "waste_management": "business_services", "distribution": "business_services",
+    "medical_distribution": "healthcare_services", "home_improvement_retail": "retail", "general_retail": "retail",
+    "grocery": "retail", "auto_retail": "retail", "apparel_retail": "retail", "home_electronics_retail": "retail",
+    "restaurants": "restaurants_leisure", "specialty_retail": "retail", "ecommerce": "retail", "banks": "banks",
+    "payments_fintech": "payments", "gse": "banks", "consumer_finance": "banks", "mortgage_finance": "banks",
+    "financial_services": "payments", "brokers_exchanges": "asset_managers_brokers",
+    "asset_managers": "asset_managers_brokers", "life_insurance": "insurance",
+    "health_insurance": "healthcare_services", "pc_insurance": "insurance", "specialty_insurance": "insurance",
+    "insurance_brokers": "insurance", "real_estate": "real_estate", "holding_companies": "conglomerates",
+    "spacs": "conglomerates", "reits_investors": "real_estate", "hotels_lodging": "restaurants_leisure",
+    "consumer_services": "business_services", "advertising": "media_entertainment",
+    "credit_data": "financial_data_exchanges", "business_services_rental": "business_services",
+    "staffing": "business_services", "internet_platforms": "internet_platforms", "it_services": "it_services",
+    "software": "software", "business_services": "business_services", "auto_services": "business_services",
+    "film_media": "media_entertainment", "entertainment": "media_entertainment",
+    "leisure_gaming": "restaurants_leisure", "physician_services": "healthcare_services",
+    "hospitals_care": "healthcare_services", "labs": "healthcare_services", "health_services": "healthcare_services",
+    "legal_services": "business_services", "education": "business_services",
+    "engineering_services": "business_services", "research_services": "life_science_tools",
+    "consulting": "business_services", "other": "conglomerates",
+}
+# Companies whose SEC code puts them in a misleading group.
+FOLDER_OVERRIDE = {
+    "V": "payments", "MA": "payments", "PYPL": "payments", "FI": "payments", "FIS": "payments", "GPN": "payments",
+    "FDS": "financial_data_exchanges", "MCO": "financial_data_exchanges", "SPGI": "financial_data_exchanges",
+    "MSCI": "financial_data_exchanges", "CBOE": "financial_data_exchanges", "ICE": "financial_data_exchanges",
+    "CME": "financial_data_exchanges", "NDAQ": "financial_data_exchanges", "VRSK": "financial_data_exchanges",
+    "TMO": "life_science_tools", "DHR": "life_science_tools", "MTD": "life_science_tools",
+    "A": "life_science_tools", "WAT": "life_science_tools", "IQV": "life_science_tools",
+    "KLAC": "semiconductors", "LRCX": "semiconductors", "AMAT": "semiconductors",
+    "BRK-B": "conglomerates", "AMZN": "internet_platforms", "NFLX": "media_entertainment",
+    "NKE": "apparel_luxury", "DECK": "apparel_luxury", "CTAS": "business_services",
+}
+
+
+def folder_for(ticker: str, slug: str) -> str:
+    return FOLDER_OVERRIDE.get(ticker, FOLDER.get(slug, "conglomerates"))

@@ -1,112 +1,112 @@
-industry,industry_name,wind,wind_label,too_hard_industry,kind,why,sic_codes,source,fail,pass,too_hard
-aerospace,Aerospace,2,strong tailwind,False,normal,"Plane backlog for a decade, aftermarket.",3720-3729,"guess (Claude judgement, edit freely)",6.0,0.0,1.0
-ecommerce,E-commerce,2,strong tailwind,False,normal,Online share keeps rising.,5961,"guess (Claude judgement, edit freely)",3.0,0.0,1.0
-electrical_equipment,Electrical equipment and grid,2,strong tailwind,False,normal,Grid upgrades and AI power demand.,3600-3629,"guess (Claude judgement, edit freely)",4.0,1.0,1.0
-internet_platforms,Internet platforms and data processing,2,strong tailwind,False,normal,"Digital ads, cloud, AI.",7370,"guess (Claude judgement, edit freely)",6.0,3.0,3.0
-payments_fintech,Payment and transaction services,2,strong tailwind,False,normal,Cash to digital payments shift.,6090-6099,"guess (Claude judgement, edit freely)",1.0,0.0,0.0
-semiconductors,Semiconductors,2,strong tailwind,False,normal,"AI, electrification, digitalization.",3674,"guess (Claude judgement, edit freely)",11.0,5.0,4.0
-specialty_contractors,"Specialty contractors (electrical, mechanical)",2,strong tailwind,False,normal,"Data center, grid and factory build out.",1700-1799,"guess (Claude judgement, edit freely)",2.0,2.0,0.0
-brokers_exchanges,"Brokers, exchanges and trading",1,tailwind,False,normal,"Rising retail investing, data fees.",6200-6221,"guess (Claude judgement, edit freely)",27.0,2.0,11.0
-business_services,"Business services (payments, security, other)",1,tailwind,False,normal,"Digital payments, outsourcing.",7380-7389 8700,"guess (Claude judgement, edit freely)",22.0,7.0,6.0
-business_services_rental,Equipment rental and business services,1,tailwind,False,normal,Infra and factory build out.,7330-7359,"guess (Claude judgement, edit freely)",4.0,1.0,3.0
-communications_equipment,Communications equipment,1,tailwind,False,normal,Data center and network upgrades.,3660-3669,"guess (Claude judgement, edit freely)",3.0,2.0,0.0
-computer_hardware,Computers and storage,1,tailwind,False,normal,AI servers and storage demand.,3570-3572,"guess (Claude judgement, edit freely)",6.0,3.0,0.0
-construction_materials,Construction materials (aggregates),1,tailwind,False,normal,Local quarry moats; infrastructure spending.,1400-1499,"guess (Claude judgement, edit freely)",3.0,0.0,0.0
-credit_data,Credit bureaus and data,1,tailwind,False,normal,Data moats.,7320-7329,"guess (Claude judgement, edit freely)",3.0,1.0,0.0
-defense,"Defense, ships and missiles",1,tailwind,False,normal,Rising defense budgets.,3730-3769,"guess (Claude judgement, edit freely)",5.0,1.0,0.0
-defense_electronics,Defense and navigation electronics,1,tailwind,False,normal,Rising defense budgets.,3812,"guess (Claude judgement, edit freely)",4.0,1.0,0.0
-electronic_components,Electronic components,1,tailwind,False,normal,Electrification and AI hardware.,3670-3673 3675-3699,"guess (Claude judgement, edit freely)",4.0,2.0,1.0
-engineering_services,Engineering and construction services,1,tailwind,False,normal,"Infra, grid and defense spending.",8711-8719,"guess (Claude judgement, edit freely)",1.0,0.0,0.0
-financial_services,"Other financial services (cards, exchanges)",1,tailwind,False,normal,"Digital payments, data and trading volumes.",6170-6199,"guess (Claude judgement, edit freely)",5.0,2.0,3.0
-health_services,Home health and other health services,1,tailwind,False,normal,Aging population.,8080-8099,"guess (Claude judgement, edit freely)",2.0,0.0,0.0
-hospitals_care,Hospitals and care facilities,1,tailwind,False,normal,Aging population; reimbursement risk.,8050-8069,"guess (Claude judgement, edit freely)",5.0,1.0,0.0
-hvac_industrial,HVAC and other machinery,1,tailwind,False,normal,"Data center cooling, efficiency upgrades.",3580-3599,"guess (Claude judgement, edit freely)",4.0,2.0,0.0
-infrastructure_construction,Heavy and infrastructure construction,1,tailwind,False,normal,"Grid, data center and public works build out.",1540-1629,"guess (Claude judgement, edit freely)",7.0,0.0,0.0
-instruments,Measurement and test instruments,1,tailwind,False,normal,"Automation, life science tools.",3820-3839,"guess (Claude judgement, edit freely)",15.0,6.0,3.0
-insurance_brokers,Insurance brokers,1,tailwind,False,normal,"Capital light, rising premiums.",6400-6499,"guess (Claude judgement, edit freely)",6.0,1.0,0.0
-medical_devices,Medical devices and supplies,1,tailwind,False,normal,Aging population.,3840-3851,"guess (Claude judgement, edit freely)",11.0,4.0,3.0
-medical_distribution,Medical and drug distribution,1,tailwind,False,normal,"Aging population, GLP-1 volume.",5047 5122,"guess (Claude judgement, edit freely)",5.0,0.0,0.0
-networking_peripherals,Networking and peripherals,1,tailwind,False,normal,Data center networking.,3575-3579,"guess (Claude judgement, edit freely)",2.0,4.0,0.0
-pc_insurance,Property and casualty insurance,1,tailwind,False,insurer,Firm pricing; float. Buffett's core.,6330-6339,"guess (Claude judgement, edit freely)",23.0,3.0,2.0
-physician_services,Physician and outpatient services,1,tailwind,False,normal,Aging population; reimbursement risk.,8000-8049,"guess (Claude judgement, edit freely)",0.0,0.0,1.0
-software,Software,1,tailwind,False,normal,Mission critical software; AI may cut seat counts.,7372,"guess (Claude judgement, edit freely)",18.0,6.0,4.0
-utilities,Electric and gas utilities,1,tailwind,False,normal,AI data center power demand; regulated returns.,4900-4939 4960-4999,"guess (Claude judgement, edit freely)",44.0,0.0,3.0
-waste_management,Waste management,1,tailwind,False,normal,"Landfill moats, steady price increases.",4950-4959,"guess (Claude judgement, edit freely)",4.0,0.0,0.0
-water_utilities,Water utilities,1,tailwind,False,normal,"Regulated, pipe replacement capex.",4940-4949,"guess (Claude judgement, edit freely)",2.0,0.0,0.0
-agriculture,Agriculture,0,neutral,False,normal,Crop and livestock prices swing.,100-999,"guess (Claude judgement, edit freely)",2.0,0.0,0.0
-airport_services,Airport and air services,0,neutral,False,normal,Travel cycle.,4580-4599,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-apparel_textiles,Apparel and textiles,0,neutral,False,normal,Fashion risk; brand dependent.,2200-2399,"guess (Claude judgement, edit freely)",4.0,2.0,0.0
-asset_managers,Asset managers,0,neutral,False,normal,Fee pressure vs. private markets growth.,6280-6299,"guess (Claude judgement, edit freely)",16.0,4.0,2.0
-auto_parts_trucks,Trucks and auto parts,0,neutral,False,normal,Cyclical; EV transition risk for parts.,3713-3716,"guess (Claude judgement, edit freely)",6.0,2.0,1.0
-auto_retail,Auto dealers and parts retail,0,neutral,False,normal,Aging car fleet helps parts retail.,5500-5599,"guess (Claude judgement, edit freely)",10.0,3.0,0.0
-auto_services,Auto services and rental,0,neutral,False,normal,Mixed.,7500-7599,"guess (Claude judgement, edit freely)",2.0,0.0,0.0
-banks,Banks,0,neutral,False,bank,"Leveraged; judge on ROE, credit losses and deposits.",6000-6036,"guess (Claude judgement, edit freely)",51.0,2.0,3.0
-beverages,Beverages,0,neutral,False,normal,"Strong brands, slow growth; GLP-1 and alcohol decline risk.",2080-2086,"guess (Claude judgement, edit freely)",6.0,1.0,0.0
-chemicals,Chemicals,0,neutral,False,normal,Cyclical; Chinese overcapacity.,2800-2829,"guess (Claude judgement, edit freely)",5.0,0.0,1.0
-communication_services,"Other communication services (towers, satellite)",0,neutral,False,normal,Data demand vs. tenant consolidation.,4890-4899,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-construction_machinery,Construction and mining machinery,0,neutral,False,normal,Cyclical; infra spending helps.,3530-3537,"guess (Claude judgement, edit freely)",7.0,1.0,0.0
-consulting,Management consulting and services,0,neutral,False,normal,AI disruption risk.,8740-8749,"guess (Claude judgement, edit freely)",2.0,2.0,0.0
-consumer_electronics_appliances,Appliances and consumer electronics,0,neutral,False,normal,"Competitive, cyclical.",3630-3659,"guess (Claude judgement, edit freely)",1.0,2.0,1.0
-consumer_finance,Consumer and commercial lenders,0,neutral,False,bank,Credit cycle.,6140-6159,"guess (Claude judgement, edit freely)",5.0,2.0,0.0
-consumer_services,Personal services,0,neutral,False,normal,Mixed.,7200-7299,"guess (Claude judgement, edit freely)",3.0,0.0,0.0
-distribution,Industrial and other distribution,0,neutral,False,normal,"Scale moats, cyclical.",5000-5046 5048-5121 5123-5199,"guess (Claude judgement, edit freely)",16.0,3.0,2.0
-engines_farm_machinery,Engines and farm machinery,0,neutral,False,normal,Farm and power cycle; power gen demand helps engines.,3510-3529,"guess (Claude judgement, edit freely)",3.0,1.0,0.0
-entertainment,Entertainment,0,neutral,False,normal,Mixed.,7830-7899,"guess (Claude judgement, edit freely)",1.0,1.0,0.0
-footwear_leather,Footwear and leather,0,neutral,False,normal,Brand dependent.,3100-3199,"guess (Claude judgement, edit freely)",1.0,0.0,0.0
-general_retail,Warehouse clubs and general merchandise,0,neutral,False,normal,Scale winners take share; department stores decline.,5300-5399,"guess (Claude judgement, edit freely)",5.0,5.0,0.0
-glass_cement,"Glass, cement and stone",0,neutral,False,normal,"Cyclical, local.",3200-3299,"guess (Claude judgement, edit freely)",3.0,0.0,2.0
-grocery,Grocery,0,neutral,False,normal,Thin margins.,5400-5499,"guess (Claude judgement, edit freely)",2.0,1.0,0.0
-health_insurance,Health insurers and managed care,0,neutral,False,insurer,Aging population vs. cost trend and policy risk.,6320-6329,"guess (Claude judgement, edit freely)",10.0,0.0,0.0
-home_improvement_retail,Home improvement retail,0,neutral,False,normal,Aging housing stock vs. housing turnover cycle.,5200-5299,"guess (Claude judgement, edit freely)",3.0,3.0,0.0
-homebuilders,Homebuilders,0,neutral,False,normal,US housing shortage vs. rate cycles.,1520-1531,"guess (Claude judgement, edit freely)",8.0,4.0,1.0
-hotels_lodging,Hotels and casinos,0,neutral,False,normal,"Travel cycle, asset light brands.",7000-7099,"guess (Claude judgement, edit freely)",11.0,0.0,1.0
-household_personal_products,Household and personal products,0,neutral,False,normal,"Brands with pricing power, slow growth.",2840-2844,"guess (Claude judgement, edit freely)",5.0,1.0,0.0
-industrial_machinery,Industrial machinery,0,neutral,False,normal,Reshoring helps; cyclical.,3540-3569,"guess (Claude judgement, edit freely)",13.0,4.0,1.0
-it_services,IT services,0,neutral,False,normal,AI disrupts outsourced coding.,7371 7373-7379,"guess (Claude judgement, edit freely)",10.0,5.0,4.0
-labs,Medical labs,0,neutral,False,normal,Reimbursement pressure.,8070-8079,"guess (Claude judgement, edit freely)",2.0,0.0,0.0
-legal_services,Legal services,0,neutral,False,normal,Mixed.,8100-8199,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-leisure_gaming,"Leisure, gaming and fitness",0,neutral,False,normal,Discretionary; online betting growth.,7900-7999,"guess (Claude judgement, edit freely)",8.0,0.0,2.0
-logistics,Logistics and travel services,0,neutral,False,normal,Freight cycle; online travel booking.,4700-4799,"guess (Claude judgement, edit freely)",3.0,3.0,0.0
-metal_products,Fabricated metal products,0,neutral,False,normal,Industrial cycle.,3400-3499,"guess (Claude judgement, edit freely)",8.0,4.0,2.0
-misc_manufacturing,Other manufacturing,0,neutral,False,normal,Mixed.,3860-3999,"guess (Claude judgement, edit freely)",4.0,0.0,0.0
-pipelines,Oil and products pipelines,0,neutral,False,normal,Toll road assets; volumes tied to oil output.,4610-4619,"guess (Claude judgement, edit freely)",2.0,0.0,1.0
-railroads,Railroads,0,neutral,False,normal,"Hard asset moat; slow volume growth, coal decline.",4011-4013,"guess (Claude judgement, edit freely)",3.0,0.0,0.0
-research_services,Research and testing services,0,neutral,False,normal,Biotech funding cycle.,8720-8739,"guess (Claude judgement, edit freely)",3.0,0.0,2.0
-restaurants,Restaurants,0,neutral,False,normal,"Brand winners, labor cost pressure.",5800-5899,"guess (Claude judgement, edit freely)",7.0,3.0,0.0
-rubber_plastics,Rubber and plastics,0,neutral,False,normal,Commodity inputs.,3000-3099,"guess (Claude judgement, edit freely)",5.0,3.0,0.0
-specialty_chemicals,Specialty chemicals and coatings,0,neutral,False,normal,"Niche pricing power, cyclical volumes.",2850-2899,"guess (Claude judgement, edit freely)",6.0,2.0,0.0
-specialty_insurance,Specialty and title insurance,0,neutral,False,insurer,Niche underwriting.,6350-6399,"guess (Claude judgement, edit freely)",9.0,1.0,0.0
-transport_equipment_other,Other transport equipment,0,neutral,False,normal,"RVs, motorcycles: discretionary cycle.",3790-3799,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-trucking,Trucking and ground transport,0,neutral,False,normal,"Freight cycle, competitive.",4100-4299,"guess (Claude judgement, edit freely)",3.0,1.0,1.0
-wood_furniture,Wood products and furniture,0,neutral,False,normal,Housing cycle.,2400-2599,"guess (Claude judgement, edit freely)",3.0,0.0,0.0
-advertising,Advertising agencies,-1,headwind,False,normal,AI and in-house ad tools.,7300-7319,"guess (Claude judgement, edit freely)",1.0,0.0,0.0
-apparel_retail,Apparel retail,-1,headwind,False,normal,"Fashion risk, online competition.",5600-5699,"guess (Claude judgement, edit freely)",5.0,2.0,0.0
-cable,Cable TV and broadband,-1,headwind,False,normal,"Cord cutting, fixed wireless competition.",4840-4849,"guess (Claude judgement, edit freely)",3.0,0.0,0.0
-film_media,Film and media content,-1,headwind,False,normal,Streaming economics still unclear.,7800-7829,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-food,Packaged food,-1,headwind,False,normal,"Volume pressure from GLP-1 drugs, private label.",2000-2079 2087-2099,"guess (Claude judgement, edit freely)",14.0,1.0,1.0
-home_electronics_retail,Home and electronics retail,-1,headwind,False,normal,Online competition.,5700-5799,"guess (Claude judgement, edit freely)",1.0,2.0,0.0
-paper_packaging,Paper and packaging,-1,headwind,False,normal,Mature; paper declining.,2600-2699,"guess (Claude judgement, edit freely)",7.0,1.0,1.0
-publishing_printing,Publishing and printing,-1,headwind,False,normal,Print in decline.,2700-2799,"guess (Claude judgement, edit freely)",2.0,0.0,0.0
-specialty_retail,Drug and specialty stores,-1,headwind,False,normal,Pharmacy reimbursement pressure; online.,5900-5939 5940-5960 5962-5999,"guess (Claude judgement, edit freely)",5.0,3.0,0.0
-staffing,Staffing,-1,headwind,False,normal,AI replaces routine white collar work.,7360-7369,"guess (Claude judgement, edit freely)",2.0,1.0,0.0
-telecom,Telecom carriers,-1,headwind,False,normal,"Saturated, capital heavy.",4810-4819 4820-4829,"guess (Claude judgement, edit freely)",4.0,0.0,1.0
-broadcasting,TV and radio broadcasting,-2,strong headwind,False,normal,"Cord cutting, ad shift to online.",4830-4839,"guess (Claude judgement, edit freely)",5.0,0.0,2.0
-tobacco,Tobacco,-2,strong headwind,False,normal,Smoking volumes fall every year.,2100-2199,"guess (Claude judgement, edit freely)",2.0,0.0,0.0
-pharma_biotech,Pharma and biotech,1,tailwind,True,normal,"Aging population, but results hinge on patents and trials.",2830-2836,"guess (Claude judgement, edit freely)",0.0,0.0,42.0
-education,Education,0,neutral,True,normal,Regulatory and AI disruption risk.,8200-8299,"guess (Claude judgement, edit freely)",0.0,0.0,5.0
-gse,Government sponsored lenders,0,neutral,True,bank,Policy risk dominates.,6111,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-holding_companies,Holding companies and SPACs,0,neutral,True,normal,Blank check or holding structure.,6700-6769,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-life_insurance,Life insurance,0,neutral,True,insurer,Opaque long-dated liabilities.,6310-6319,"guess (Claude judgement, edit freely)",0.0,0.0,14.0
-metals_mining,Metals mining,0,neutral,True,normal,Commodity price taker; results follow metal prices.,1000-1099,"guess (Claude judgement, edit freely)",0.0,0.0,4.0
-real_estate,Real estate services and developers,0,neutral,True,reit,Asset values and leverage drive results.,6500-6599,"guess (Claude judgement, edit freely)",0.0,0.0,6.0
-reits_investors,REITs and investment vehicles,0,neutral,True,reit,"Judge on FFO and asset values, not ROE.",6790-6799,"guess (Claude judgement, edit freely)",0.0,0.0,50.0
-spacs,Blank check companies,0,neutral,True,normal,No operating business.,6770,"guess (Claude judgement, edit freely)",0.0,0.0,0.0
-steel_metals,Steel and primary metals,0,neutral,True,normal,"Commodity, cyclical.",3300-3399,"guess (Claude judgement, edit freely)",0.0,0.0,11.0
-airlines,Airlines,-1,headwind,True,normal,"Buffett's classic too hard: capital heavy, price wars.",4512-4522,"guess (Claude judgement, edit freely)",0.0,0.0,7.0
-autos,Auto makers,-1,headwind,True,normal,"Capital heavy, EV and China price war.",3710-3711,"guess (Claude judgement, edit freely)",0.0,0.0,4.0
-mortgage_finance,Mortgage lenders,-1,headwind,True,bank,Rate and housing cycle.,6160-6169,"guess (Claude judgement, edit freely)",0.0,0.0,3.0
-oil_gas_producers,Oil and gas producers,-1,headwind,True,normal,Commodity price taker; long-run energy transition.,1311,"guess (Claude judgement, edit freely)",0.0,0.0,24.0
-oil_refining,Oil refining,-1,headwind,True,normal,Commodity spreads; transition risk.,2900-2999,"guess (Claude judgement, edit freely)",0.0,0.0,5.0
-oilfield_services,Oilfield services,-1,headwind,True,normal,"Cyclical, tied to drilling budgets.",1381-1389,"guess (Claude judgement, edit freely)",0.0,0.0,8.0
-shipping,Water transport,-1,headwind,True,normal,Commodity shipping rates.,4400-4499,"guess (Claude judgement, edit freely)",0.0,0.0,12.0
-coal,Coal,-2,strong headwind,True,normal,Structural decline in power generation use.,1220-1241,"guess (Claude judgement, edit freely)",0.0,0.0,3.0
+industry,industry_name,wind,wind_label,too_hard_industry,kind,why,sic_codes,source,folder,fail,pass,too_hard
+aerospace,Aerospace,2,strong tailwind,False,normal,"Plane backlog for a decade, aftermarket.",3720-3729,"guess (Claude judgement, edit freely)",aerospace_defense,6.0,0.0,1.0
+ecommerce,E-commerce,2,strong tailwind,False,normal,Online share keeps rising.,5961,"guess (Claude judgement, edit freely)",retail,3.0,0.0,1.0
+electrical_equipment,Electrical equipment and grid,2,strong tailwind,False,normal,Grid upgrades and AI power demand.,3600-3629,"guess (Claude judgement, edit freely)",electrical_equipment,4.0,1.0,1.0
+internet_platforms,Internet platforms and data processing,2,strong tailwind,False,normal,"Digital ads, cloud, AI.",7370,"guess (Claude judgement, edit freely)",internet_platforms,6.0,3.0,3.0
+payments_fintech,Payment and transaction services,2,strong tailwind,False,normal,Cash to digital payments shift.,6090-6099,"guess (Claude judgement, edit freely)",payments,1.0,0.0,0.0
+semiconductors,Semiconductors,2,strong tailwind,False,normal,"AI, electrification, digitalization.",3674,"guess (Claude judgement, edit freely)",semiconductors,11.0,5.0,4.0
+specialty_contractors,"Specialty contractors (electrical, mechanical)",2,strong tailwind,False,normal,"Data center, grid and factory build out.",1700-1799,"guess (Claude judgement, edit freely)",building_construction,2.0,2.0,0.0
+brokers_exchanges,"Brokers, exchanges and trading",1,tailwind,False,normal,"Rising retail investing, data fees.",6200-6221,"guess (Claude judgement, edit freely)",asset_managers_brokers,27.0,2.0,11.0
+business_services,"Business services (payments, security, other)",1,tailwind,False,normal,"Digital payments, outsourcing.",7380-7389 8700,"guess (Claude judgement, edit freely)",business_services,22.0,7.0,6.0
+business_services_rental,Equipment rental and business services,1,tailwind,False,normal,Infra and factory build out.,7330-7359,"guess (Claude judgement, edit freely)",business_services,4.0,1.0,3.0
+communications_equipment,Communications equipment,1,tailwind,False,normal,Data center and network upgrades.,3660-3669,"guess (Claude judgement, edit freely)",tech_hardware,3.0,2.0,0.0
+computer_hardware,Computers and storage,1,tailwind,False,normal,AI servers and storage demand.,3570-3572,"guess (Claude judgement, edit freely)",tech_hardware,6.0,3.0,0.0
+construction_materials,Construction materials (aggregates),1,tailwind,False,normal,Local quarry moats; infrastructure spending.,1400-1499,"guess (Claude judgement, edit freely)",materials,3.0,0.0,0.0
+credit_data,Credit bureaus and data,1,tailwind,False,normal,Data moats.,7320-7329,"guess (Claude judgement, edit freely)",financial_data_exchanges,3.0,1.0,0.0
+defense,"Defense, ships and missiles",1,tailwind,False,normal,Rising defense budgets.,3730-3769,"guess (Claude judgement, edit freely)",aerospace_defense,5.0,1.0,0.0
+defense_electronics,Defense and navigation electronics,1,tailwind,False,normal,Rising defense budgets.,3812,"guess (Claude judgement, edit freely)",aerospace_defense,4.0,1.0,0.0
+electronic_components,Electronic components,1,tailwind,False,normal,Electrification and AI hardware.,3670-3673 3675-3699,"guess (Claude judgement, edit freely)",tech_hardware,4.0,2.0,1.0
+engineering_services,Engineering and construction services,1,tailwind,False,normal,"Infra, grid and defense spending.",8711-8719,"guess (Claude judgement, edit freely)",business_services,1.0,0.0,0.0
+financial_services,"Other financial services (cards, exchanges)",1,tailwind,False,normal,"Digital payments, data and trading volumes.",6170-6199,"guess (Claude judgement, edit freely)",payments,5.0,2.0,3.0
+health_services,Home health and other health services,1,tailwind,False,normal,Aging population.,8080-8099,"guess (Claude judgement, edit freely)",healthcare_services,2.0,0.0,0.0
+hospitals_care,Hospitals and care facilities,1,tailwind,False,normal,Aging population; reimbursement risk.,8050-8069,"guess (Claude judgement, edit freely)",healthcare_services,5.0,1.0,0.0
+hvac_industrial,HVAC and other machinery,1,tailwind,False,normal,"Data center cooling, efficiency upgrades.",3580-3599,"guess (Claude judgement, edit freely)",industrial_machinery,4.0,2.0,0.0
+infrastructure_construction,Heavy and infrastructure construction,1,tailwind,False,normal,"Grid, data center and public works build out.",1540-1629,"guess (Claude judgement, edit freely)",building_construction,7.0,0.0,0.0
+instruments,Measurement and test instruments,1,tailwind,False,normal,"Automation, life science tools.",3820-3839,"guess (Claude judgement, edit freely)",industrial_machinery,15.0,6.0,3.0
+insurance_brokers,Insurance brokers,1,tailwind,False,normal,"Capital light, rising premiums.",6400-6499,"guess (Claude judgement, edit freely)",insurance,6.0,1.0,0.0
+medical_devices,Medical devices and supplies,1,tailwind,False,normal,Aging population.,3840-3851,"guess (Claude judgement, edit freely)",medical_devices,11.0,4.0,3.0
+medical_distribution,Medical and drug distribution,1,tailwind,False,normal,"Aging population, GLP-1 volume.",5047 5122,"guess (Claude judgement, edit freely)",healthcare_services,5.0,0.0,0.0
+networking_peripherals,Networking and peripherals,1,tailwind,False,normal,Data center networking.,3575-3579,"guess (Claude judgement, edit freely)",tech_hardware,2.0,4.0,0.0
+pc_insurance,Property and casualty insurance,1,tailwind,False,insurer,Firm pricing; float. Buffett's core.,6330-6339,"guess (Claude judgement, edit freely)",insurance,23.0,3.0,2.0
+physician_services,Physician and outpatient services,1,tailwind,False,normal,Aging population; reimbursement risk.,8000-8049,"guess (Claude judgement, edit freely)",healthcare_services,0.0,0.0,1.0
+software,Software,1,tailwind,False,normal,Mission critical software; AI may cut seat counts.,7372,"guess (Claude judgement, edit freely)",software,18.0,6.0,4.0
+utilities,Electric and gas utilities,1,tailwind,False,normal,AI data center power demand; regulated returns.,4900-4939 4960-4999,"guess (Claude judgement, edit freely)",utilities,44.0,0.0,3.0
+waste_management,Waste management,1,tailwind,False,normal,"Landfill moats, steady price increases.",4950-4959,"guess (Claude judgement, edit freely)",business_services,4.0,0.0,0.0
+water_utilities,Water utilities,1,tailwind,False,normal,"Regulated, pipe replacement capex.",4940-4949,"guess (Claude judgement, edit freely)",utilities,2.0,0.0,0.0
+agriculture,Agriculture,0,neutral,False,normal,Crop and livestock prices swing.,100-999,"guess (Claude judgement, edit freely)",materials,2.0,0.0,0.0
+airport_services,Airport and air services,0,neutral,False,normal,Travel cycle.,4580-4599,"guess (Claude judgement, edit freely)",transportation,0.0,0.0,0.0
+apparel_textiles,Apparel and textiles,0,neutral,False,normal,Fashion risk; brand dependent.,2200-2399,"guess (Claude judgement, edit freely)",apparel_luxury,4.0,2.0,0.0
+asset_managers,Asset managers,0,neutral,False,normal,Fee pressure vs. private markets growth.,6280-6299,"guess (Claude judgement, edit freely)",asset_managers_brokers,16.0,4.0,2.0
+auto_parts_trucks,Trucks and auto parts,0,neutral,False,normal,Cyclical; EV transition risk for parts.,3713-3716,"guess (Claude judgement, edit freely)",autos,6.0,2.0,1.0
+auto_retail,Auto dealers and parts retail,0,neutral,False,normal,Aging car fleet helps parts retail.,5500-5599,"guess (Claude judgement, edit freely)",retail,10.0,3.0,0.0
+auto_services,Auto services and rental,0,neutral,False,normal,Mixed.,7500-7599,"guess (Claude judgement, edit freely)",business_services,2.0,0.0,0.0
+banks,Banks,0,neutral,False,bank,"Leveraged; judge on ROE, credit losses and deposits.",6000-6036,"guess (Claude judgement, edit freely)",banks,51.0,2.0,3.0
+beverages,Beverages,0,neutral,False,normal,"Strong brands, slow growth; GLP-1 and alcohol decline risk.",2080-2086,"guess (Claude judgement, edit freely)",beverages,6.0,1.0,0.0
+chemicals,Chemicals,0,neutral,False,normal,Cyclical; Chinese overcapacity.,2800-2829,"guess (Claude judgement, edit freely)",materials,5.0,0.0,1.0
+communication_services,"Other communication services (towers, satellite)",0,neutral,False,normal,Data demand vs. tenant consolidation.,4890-4899,"guess (Claude judgement, edit freely)",telecom_cable,0.0,0.0,0.0
+construction_machinery,Construction and mining machinery,0,neutral,False,normal,Cyclical; infra spending helps.,3530-3537,"guess (Claude judgement, edit freely)",industrial_machinery,7.0,1.0,0.0
+consulting,Management consulting and services,0,neutral,False,normal,AI disruption risk.,8740-8749,"guess (Claude judgement, edit freely)",business_services,2.0,2.0,0.0
+consumer_electronics_appliances,Appliances and consumer electronics,0,neutral,False,normal,"Competitive, cyclical.",3630-3659,"guess (Claude judgement, edit freely)",tech_hardware,1.0,2.0,1.0
+consumer_finance,Consumer and commercial lenders,0,neutral,False,bank,Credit cycle.,6140-6159,"guess (Claude judgement, edit freely)",banks,5.0,2.0,0.0
+consumer_services,Personal services,0,neutral,False,normal,Mixed.,7200-7299,"guess (Claude judgement, edit freely)",business_services,3.0,0.0,0.0
+distribution,Industrial and other distribution,0,neutral,False,normal,"Scale moats, cyclical.",5000-5046 5048-5121 5123-5199,"guess (Claude judgement, edit freely)",business_services,16.0,3.0,2.0
+engines_farm_machinery,Engines and farm machinery,0,neutral,False,normal,Farm and power cycle; power gen demand helps engines.,3510-3529,"guess (Claude judgement, edit freely)",industrial_machinery,3.0,1.0,0.0
+entertainment,Entertainment,0,neutral,False,normal,Mixed.,7830-7899,"guess (Claude judgement, edit freely)",media_entertainment,1.0,1.0,0.0
+footwear_leather,Footwear and leather,0,neutral,False,normal,Brand dependent.,3100-3199,"guess (Claude judgement, edit freely)",apparel_luxury,1.0,0.0,0.0
+general_retail,Warehouse clubs and general merchandise,0,neutral,False,normal,Scale winners take share; department stores decline.,5300-5399,"guess (Claude judgement, edit freely)",retail,5.0,5.0,0.0
+glass_cement,"Glass, cement and stone",0,neutral,False,normal,"Cyclical, local.",3200-3299,"guess (Claude judgement, edit freely)",materials,3.0,0.0,2.0
+grocery,Grocery,0,neutral,False,normal,Thin margins.,5400-5499,"guess (Claude judgement, edit freely)",retail,2.0,1.0,0.0
+health_insurance,Health insurers and managed care,0,neutral,False,insurer,Aging population vs. cost trend and policy risk.,6320-6329,"guess (Claude judgement, edit freely)",healthcare_services,10.0,0.0,0.0
+home_improvement_retail,Home improvement retail,0,neutral,False,normal,Aging housing stock vs. housing turnover cycle.,5200-5299,"guess (Claude judgement, edit freely)",retail,3.0,3.0,0.0
+homebuilders,Homebuilders,0,neutral,False,normal,US housing shortage vs. rate cycles.,1520-1531,"guess (Claude judgement, edit freely)",homebuilders,8.0,4.0,1.0
+hotels_lodging,Hotels and casinos,0,neutral,False,normal,"Travel cycle, asset light brands.",7000-7099,"guess (Claude judgement, edit freely)",restaurants_leisure,11.0,0.0,1.0
+household_personal_products,Household and personal products,0,neutral,False,normal,"Brands with pricing power, slow growth.",2840-2844,"guess (Claude judgement, edit freely)",food_household,5.0,1.0,0.0
+industrial_machinery,Industrial machinery,0,neutral,False,normal,Reshoring helps; cyclical.,3540-3569,"guess (Claude judgement, edit freely)",industrial_machinery,13.0,4.0,1.0
+it_services,IT services,0,neutral,False,normal,AI disrupts outsourced coding.,7371 7373-7379,"guess (Claude judgement, edit freely)",it_services,10.0,5.0,4.0
+labs,Medical labs,0,neutral,False,normal,Reimbursement pressure.,8070-8079,"guess (Claude judgement, edit freely)",healthcare_services,2.0,0.0,0.0
+legal_services,Legal services,0,neutral,False,normal,Mixed.,8100-8199,"guess (Claude judgement, edit freely)",business_services,0.0,0.0,0.0
+leisure_gaming,"Leisure, gaming and fitness",0,neutral,False,normal,Discretionary; online betting growth.,7900-7999,"guess (Claude judgement, edit freely)",restaurants_leisure,8.0,0.0,2.0
+logistics,Logistics and travel services,0,neutral,False,normal,Freight cycle; online travel booking.,4700-4799,"guess (Claude judgement, edit freely)",transportation,3.0,3.0,0.0
+metal_products,Fabricated metal products,0,neutral,False,normal,Industrial cycle.,3400-3499,"guess (Claude judgement, edit freely)",industrial_machinery,8.0,4.0,2.0
+misc_manufacturing,Other manufacturing,0,neutral,False,normal,Mixed.,3860-3999,"guess (Claude judgement, edit freely)",industrial_machinery,4.0,0.0,0.0
+pipelines,Oil and products pipelines,0,neutral,False,normal,Toll road assets; volumes tied to oil output.,4610-4619,"guess (Claude judgement, edit freely)",energy,2.0,0.0,1.0
+railroads,Railroads,0,neutral,False,normal,"Hard asset moat; slow volume growth, coal decline.",4011-4013,"guess (Claude judgement, edit freely)",transportation,3.0,0.0,0.0
+research_services,Research and testing services,0,neutral,False,normal,Biotech funding cycle.,8720-8739,"guess (Claude judgement, edit freely)",life_science_tools,3.0,0.0,2.0
+restaurants,Restaurants,0,neutral,False,normal,"Brand winners, labor cost pressure.",5800-5899,"guess (Claude judgement, edit freely)",restaurants_leisure,7.0,3.0,0.0
+rubber_plastics,Rubber and plastics,0,neutral,False,normal,Commodity inputs.,3000-3099,"guess (Claude judgement, edit freely)",materials,5.0,3.0,0.0
+specialty_chemicals,Specialty chemicals and coatings,0,neutral,False,normal,"Niche pricing power, cyclical volumes.",2850-2899,"guess (Claude judgement, edit freely)",materials,6.0,2.0,0.0
+specialty_insurance,Specialty and title insurance,0,neutral,False,insurer,Niche underwriting.,6350-6399,"guess (Claude judgement, edit freely)",insurance,9.0,1.0,0.0
+transport_equipment_other,Other transport equipment,0,neutral,False,normal,"RVs, motorcycles: discretionary cycle.",3790-3799,"guess (Claude judgement, edit freely)",autos,0.0,0.0,0.0
+trucking,Trucking and ground transport,0,neutral,False,normal,"Freight cycle, competitive.",4100-4299,"guess (Claude judgement, edit freely)",transportation,3.0,1.0,1.0
+wood_furniture,Wood products and furniture,0,neutral,False,normal,Housing cycle.,2400-2599,"guess (Claude judgement, edit freely)",building_construction,3.0,0.0,0.0
+advertising,Advertising agencies,-1,headwind,False,normal,AI and in-house ad tools.,7300-7319,"guess (Claude judgement, edit freely)",media_entertainment,1.0,0.0,0.0
+apparel_retail,Apparel retail,-1,headwind,False,normal,"Fashion risk, online competition.",5600-5699,"guess (Claude judgement, edit freely)",retail,5.0,2.0,0.0
+cable,Cable TV and broadband,-1,headwind,False,normal,"Cord cutting, fixed wireless competition.",4840-4849,"guess (Claude judgement, edit freely)",telecom_cable,3.0,0.0,0.0
+film_media,Film and media content,-1,headwind,False,normal,Streaming economics still unclear.,7800-7829,"guess (Claude judgement, edit freely)",media_entertainment,0.0,0.0,0.0
+food,Packaged food,-1,headwind,False,normal,"Volume pressure from GLP-1 drugs, private label.",2000-2079 2087-2099,"guess (Claude judgement, edit freely)",food_household,14.0,1.0,1.0
+home_electronics_retail,Home and electronics retail,-1,headwind,False,normal,Online competition.,5700-5799,"guess (Claude judgement, edit freely)",retail,1.0,2.0,0.0
+paper_packaging,Paper and packaging,-1,headwind,False,normal,Mature; paper declining.,2600-2699,"guess (Claude judgement, edit freely)",materials,7.0,1.0,1.0
+publishing_printing,Publishing and printing,-1,headwind,False,normal,Print in decline.,2700-2799,"guess (Claude judgement, edit freely)",media_entertainment,2.0,0.0,0.0
+specialty_retail,Drug and specialty stores,-1,headwind,False,normal,Pharmacy reimbursement pressure; online.,5900-5939 5940-5960 5962-5999,"guess (Claude judgement, edit freely)",retail,5.0,3.0,0.0
+staffing,Staffing,-1,headwind,False,normal,AI replaces routine white collar work.,7360-7369,"guess (Claude judgement, edit freely)",business_services,2.0,1.0,0.0
+telecom,Telecom carriers,-1,headwind,False,normal,"Saturated, capital heavy.",4810-4819 4820-4829,"guess (Claude judgement, edit freely)",telecom_cable,4.0,0.0,1.0
+broadcasting,TV and radio broadcasting,-2,strong headwind,False,normal,"Cord cutting, ad shift to online.",4830-4839,"guess (Claude judgement, edit freely)",media_entertainment,5.0,0.0,2.0
+tobacco,Tobacco,-2,strong headwind,False,normal,Smoking volumes fall every year.,2100-2199,"guess (Claude judgement, edit freely)",food_household,2.0,0.0,0.0
+pharma_biotech,Pharma and biotech,1,tailwind,True,normal,"Aging population, but results hinge on patents and trials.",2830-2836,"guess (Claude judgement, edit freely)",pharma_biotech,0.0,0.0,42.0
+education,Education,0,neutral,True,normal,Regulatory and AI disruption risk.,8200-8299,"guess (Claude judgement, edit freely)",business_services,0.0,0.0,5.0
+gse,Government sponsored lenders,0,neutral,True,bank,Policy risk dominates.,6111,"guess (Claude judgement, edit freely)",banks,0.0,0.0,0.0
+holding_companies,Holding companies and SPACs,0,neutral,True,normal,Blank check or holding structure.,6700-6769,"guess (Claude judgement, edit freely)",conglomerates,0.0,0.0,0.0
+life_insurance,Life insurance,0,neutral,True,insurer,Opaque long-dated liabilities.,6310-6319,"guess (Claude judgement, edit freely)",insurance,0.0,0.0,14.0
+metals_mining,Metals mining,0,neutral,True,normal,Commodity price taker; results follow metal prices.,1000-1099,"guess (Claude judgement, edit freely)",materials,0.0,0.0,4.0
+real_estate,Real estate services and developers,0,neutral,True,reit,Asset values and leverage drive results.,6500-6599,"guess (Claude judgement, edit freely)",real_estate,0.0,0.0,6.0
+reits_investors,REITs and investment vehicles,0,neutral,True,reit,"Judge on FFO and asset values, not ROE.",6790-6799,"guess (Claude judgement, edit freely)",real_estate,0.0,0.0,50.0
+spacs,Blank check companies,0,neutral,True,normal,No operating business.,6770,"guess (Claude judgement, edit freely)",conglomerates,0.0,0.0,0.0
+steel_metals,Steel and primary metals,0,neutral,True,normal,"Commodity, cyclical.",3300-3399,"guess (Claude judgement, edit freely)",materials,0.0,0.0,11.0
+airlines,Airlines,-1,headwind,True,normal,"Buffett's classic too hard: capital heavy, price wars.",4512-4522,"guess (Claude judgement, edit freely)",transportation,0.0,0.0,7.0
+autos,Auto makers,-1,headwind,True,normal,"Capital heavy, EV and China price war.",3710-3711,"guess (Claude judgement, edit freely)",autos,0.0,0.0,4.0
+mortgage_finance,Mortgage lenders,-1,headwind,True,bank,Rate and housing cycle.,6160-6169,"guess (Claude judgement, edit freely)",banks,0.0,0.0,3.0
+oil_gas_producers,Oil and gas producers,-1,headwind,True,normal,Commodity price taker; long-run energy transition.,1311,"guess (Claude judgement, edit freely)",energy,0.0,0.0,24.0
+oil_refining,Oil refining,-1,headwind,True,normal,Commodity spreads; transition risk.,2900-2999,"guess (Claude judgement, edit freely)",energy,0.0,0.0,5.0
+oilfield_services,Oilfield services,-1,headwind,True,normal,"Cyclical, tied to drilling budgets.",1381-1389,"guess (Claude judgement, edit freely)",energy,0.0,0.0,8.0
+shipping,Water transport,-1,headwind,True,normal,Commodity shipping rates.,4400-4499,"guess (Claude judgement, edit freely)",transportation,0.0,0.0,12.0
+coal,Coal,-2,strong headwind,True,normal,Structural decline in power generation use.,1220-1241,"guess (Claude judgement, edit freely)",energy,0.0,0.0,3.0

@@ -128,12 +128,13 @@ def main(argv=None):
     issues = {r.ticker: r._asdict() for r in ki.itertuples(index=False)}
     df = pd.concat([df, df.apply(decide, axis=1, issues=issues)], axis=1)
     df["risk"] = df.apply(risk_level, axis=1)
+    df["industry_folder"] = [industries.folder_for(t, s) for t, s in zip(df["ticker"], df["industry"])]
     df["tailwind"] = np.where(df["wind"] >= 1, "yes", "no")
     df["screen_date"] = date.today().isoformat()
     df["notes"] = (df["reasons"].fillna("") + "; " + df["warnings"].fillna("")).str.strip("; ")
     df = df.sort_values(["status", "wind", "roe_avg_5y"], ascending=[True, False, False])
 
-    cols = ["ticker", "name", "status", "industry", "industry_name", "wind", "wind_label", "tailwind", "risk",
+    cols = ["ticker", "name", "status", "industry_folder", "industry", "industry_name", "wind", "wind_label", "tailwind", "risk",
             "reasons", "warnings", "notes", "roe_median", "roe_min", "roe_avg_5y", "roe_last", "roic_avg_5y",
             "retained_test", "retained_return", "retained_return_per_share", "payout_ratio",
             "total_payout_ratio", "loss_years", "net_debt_to_earnings", "fcf_conversion_5y",
@@ -147,6 +148,7 @@ def main(argv=None):
     df[df.status != "pass"].to_csv(DATA / "too_hard.csv", index=False, float_format="%.4g")
 
     ind = industries.industry_table()
+    ind["folder"] = ind["industry"].map(industries.FOLDER)
     counts = df.groupby("industry").status.value_counts().unstack(fill_value=0)
     ind = ind.merge(counts, left_on="industry", right_index=True, how="left").fillna(
         {c: 0 for c in counts.columns})
