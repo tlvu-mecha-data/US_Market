@@ -147,6 +147,7 @@ Format:
 - What would prove me wrong: Index retention < 94% or organic subscription growth < 5% for a year; another large ETF
   issuer switching index provider; leverage > 4×.
 - Review on: after the FY2026 10-K (Feb 2027), or if the price falls below ~$350.
+
 ## 2026-12-17 — TW — Watch
 - Price: $122.43 (2026-12-17 close)  Buy price: **$47**  Intrinsic value: $68 base (bear $53, bull $91); 20%-return price $54
 - Thesis: leading electronic venue for Treasuries, euro government bonds, swaps and now US high-grade credit (27.9% of TRACE,
