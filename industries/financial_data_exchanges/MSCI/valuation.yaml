@@ -1,0 +1,189 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MSCI"
+name: "MSCI Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # index franchise is very durable, but ~25% of revenue moves with stock markets, debt 3.2x EBITDA, one client (BlackRock) 10.8% of revenue
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + MSCI 10-K FY2025 (filed 2026-02-06), 10-Q Q3 2026 (filed 2026-10-20), Q3 2026 earnings release (8-K 2026-10-20), DEF 14A 2026, 8-Ks 2026 (BlackRock licence, officer changes); Webull for price and insider trades"
+notes: "Deep dive 2026-12-17. Retained test per share $0.26-0.28 per $1 (passes, helped by debt); on all capital incl. new debt ~$0.12. Equity negative since 2018 (debt-funded buybacks), so ROE (2017-18 only) is not meaningful; return on invested capital ~46%. Wonderful index business, very full price (EV/OE ~45x)."
+
+market:
+  price: 630.51            # USD per share, close 2026-12-17 (Webull, after hours)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 71.8   # 71.5m shares outstanding (Webull; 71.7m on 30 Sep 2026 less ~0.1m bought back to 19 Oct) + ~0.3m options/RSUs [Inference]; Q3 2026 diluted average 72.3m
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 6717     # carrying value; principal $6.8B (senior notes 2029-2036 + revolver)
+  lease_liabilities: 180   # long-term operating lease 149 + current portion ~31 [Inference: right-of-use assets 151]
+  cash: 261
+  short_term_investments: 0
+  operating_cash_needed: 250   # company says it keeps $225-275m of cash for operations (Q3 2026 8-K)
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: calendar fiscal years from SEC companyfacts. dividends = cash paid. buybacks_net = repurchases of stock
+#   (includes shares withheld for employee taxes; option proceeds are small, $2-16m a year, and left out).
+# d_and_a = depreciation of property + amortization of intangibles (acquired intangibles AND capitalized software).
+# capex = property capex + capitalized software ("Capex" in MSCI's own definition). maintenance_capex = all capex [Guess].
+# other_adjustments = − cash paid for acquisitions and equity stakes (RCA 2021, Burgiss stake 2020 and rest 2023,
+#   Fabric/Foxberry 2024, Compass/Vantager/PM Insights/First Street 2026) and one-offs removed:
+#   2023 −143 non-cash gain on revaluing the old Burgiss stake; 2025 +38 one-off tax charge (entity restructuring);
+#   TTM 2026 −88 one-off tax benefit (same restructuring) and +38 (Q4 2025 charge falls inside the TTM).
+# Equity has been negative since 2018 (debt-funded buybacks), so the tool's ROE is not meaningful.
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+history:
+  - year: 2016
+    revenue: 1151
+    net_income: 261
+    dividends: 96
+    buybacks_net: 775
+    equity_end: 318
+    d_and_a: 81
+    capex: 43
+    maintenance_capex: 43
+    sbc: 32
+    other_adjustments: 0
+  - year: 2017
+    revenue: 1274
+    net_income: 304
+    dividends: 120
+    buybacks_net: 151
+    equity_end: 401
+    d_and_a: 80
+    capex: 49
+    maintenance_capex: 49
+    sbc: 37
+    other_adjustments: 0
+  - year: 2018
+    revenue: 1434
+    net_income: 508
+    dividends: 171
+    buybacks_net: 950
+    equity_end: -166
+    d_and_a: 86
+    capex: 49
+    maintenance_capex: 49
+    sbc: 39
+    other_adjustments: 0
+  - year: 2019
+    revenue: 1558
+    net_income: 564
+    dividends: 223
+    buybacks_net: 292
+    equity_end: -77
+    d_and_a: 79
+    capex: 54
+    maintenance_capex: 54
+    sbc: 41
+    other_adjustments: -18
+  - year: 2020
+    revenue: 1695
+    net_income: 602
+    dividends: 246
+    buybacks_net: 779
+    equity_end: -443
+    d_and_a: 87
+    capex: 51
+    maintenance_capex: 51
+    sbc: 51
+    other_adjustments: -191
+  - year: 2021
+    revenue: 2044
+    net_income: 726
+    dividends: 302
+    buybacks_net: 198
+    equity_end: -163
+    d_and_a: 110
+    capex: 53
+    maintenance_capex: 53
+    sbc: 55
+    other_adjustments: -975
+  - year: 2022
+    revenue: 2249
+    net_income: 871
+    dividends: 373
+    buybacks_net: 1398
+    equity_end: -1008
+    d_and_a: 118
+    capex: 73
+    maintenance_capex: 73
+    sbc: 58
+    other_adjustments: 0
+  - year: 2023
+    revenue: 2529
+    net_income: 1149
+    dividends: 441
+    buybacks_net: 504
+    equity_end: -740
+    d_and_a: 135
+    capex: 91
+    maintenance_capex: 91
+    sbc: 72
+    other_adjustments: -870
+  - year: 2024
+    revenue: 2856
+    net_income: 1109
+    dividends: 509
+    buybacks_net: 885
+    equity_end: -940
+    d_and_a: 181
+    capex: 115
+    maintenance_capex: 115
+    sbc: 95
+    other_adjustments: -28
+  - year: 2025
+    revenue: 3134
+    net_income: 1202
+    dividends: 557
+    buybacks_net: 2484
+    equity_end: -2655
+    d_and_a: 193
+    capex: 130
+    maintenance_capex: 130
+    sbc: 111
+    other_adjustments: 38
+  - year: 2026              # TTM to 30 Sep 2026
+    revenue: 3432
+    net_income: 1384
+    dividends: 583
+    buybacks_net: 2043
+    equity_end: -3016
+    d_and_a: 198
+    capex: 160
+    maintenance_capex: 160
+    sbc: 126
+    other_adjustments: -225   # −175 acquisitions − 88 tax benefit + 38 tax charge
+
+assumptions:
+  normalized_owner_earnings: 1160  # [Inference] average of FY2025 (1,103 = net income 1,202 + one-off tax 38 + D&A 193 − capex 130
+                                   # − acquisitions 200) and FY2026E (1,206 = recurring net income ~1,371 [9M 1,099 + Q4 ~360 − 88 tax
+                                   # benefit] + D&A 200 − capex 165 − acquisitions 200). Acquisitions counted at $200m a year [Guess:
+                                   # 2016–TTM total ~$2.1B over 11 years incl. RCA $0.95B and Burgiss $0.9B]. Cash check: 2026 free cash
+                                   # flow guide $1,485–1,545m − SBC ~$130m − acquisitions $200m ≈ $1,185m. Averaging with 2025 takes part
+                                   # of the 2026 stock-market boost out of asset-based fees (ETF AUM +$346B from market gains in 9M 2026).
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.19
+  growth_1_5: 0.10              # [Guess] revenue +11.3%/yr 2015–25; total Run Rate +12.1% (Q3 2026), organic subscription Run Rate +8.7%;
+                                # EPS +22.7%/yr 2015–25 was boosted by debt-funded buybacks, which can't repeat at the same pace (debt already 3.2x EBITDA)
+  growth_6_10:                  # blank → 6.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95            # [Inference] OE already deducts capex and acquisitions; MSCI pays out >100% of profit (debt-funded buybacks)
+  holding_years: 5
+  exit_ev_oe: 22                # [Guess] same as Visa/Mastercard: more recurring than ratings (MCO/SPGI 20x), but fees move with markets
+  target_return: 0.20
+  margin_of_safety:             # blank → 30% (medium risk)
+  buy_price_override:
