@@ -10,6 +10,13 @@ adjusted by risk. ROE uses start-of-year equity; "$ per $1 retained" must be ≥
 <!-- AUTO_TABLE:START -->
 _Generated 2026-12-17 by `tools/portfolio.py`. Do not edit between the markers._
 
+### Holding
+
+| | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $202.45 | 2026-12-17 | $323.29 | **$185.83** | 8.9% above | 17.6% | 43.5% | — | EV/OE 9.8x | 2026-12-17 |
+|  | [GCT](../industries/transportation/GCT/research.md) | transportation | neutral | $66.46 | 2026-12-17 | $94.41 | **$50.79** | 30.9% above | 11.4% | 41.8% | 51.8% | EV/OE 13.0x | 2026-12-17 |
+
 ### Watch
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
@@ -17,6 +24,12 @@ _Generated 2026-12-17 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AXP](../industries/payments/AXP/research.md) | payments | tailwind | $298.17 | 2026-12-17 | $286.15 | **$163.80** | 82.0% above | 5.1% | 36.9% | 45.9% | P/B 5.85x | 2026-12-17 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $233.41 | **$163.39** | 156.4% above | 1.7% | 50.5% | — | EV/OE 37.0x | 2026-12-17 |
 |  | [MA](../industries/payments/MA/research.md) | payments | tailwind | $642.64 | 2026-12-16 | $335.99 | **$235.19** | 173.2% above | 0.3% | 189.9% | — | EV/OE 41.2x | 2026-12-17 |
+
+### Held or tracked without a buy price
+
+| Ticker | Industry | Status | Price | Price date | Why not valued |
+|---|---|---|---|---|---|
+| [REI](../industries/energy/REI/research.md) | energy | Holding | $0.96 | 2026-12-17 | Fails circle of competence and moat (owner's file §2, §4); held as a covered-call position to 2028-01-21, solvency checks only |
 
 ### Too hard / rejected (with a file)
 

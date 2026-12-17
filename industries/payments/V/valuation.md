@@ -27,7 +27,7 @@ Average ROE, last 5 years: **50.5%** (warning below 15%).
 
 Average payout (dividends + net buybacks) / net income: 102%.
 
-Retained earnings test 2021–2026: retained -261, net income grew 11,193 → **n/a**: the company kept only -0% of what it earned (below 10%), so there is too little retained money to test. Paying it out is fine.
+Retained earnings test 2021–2026: retained -261, net income grew 11,193 → **n/a**: the company paid out more than it earned (buybacks/dividends funded partly from cash or debt), so nothing was retained to test.
 
 ## Owner earnings by year
 

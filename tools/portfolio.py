@@ -27,7 +27,7 @@ STATUS_NAMES = {"hold": "Holding", "watch": "Watch", "researching": "Researching
 CSV_COLUMNS = ["ticker", "name", "industry", "tailwind", "roe_avg_5y", "bvps", "payout_ratio", "risk", "notes",
                "intrinsic_value", "buy_price", "price", "price_date", "status", "margin_of_safety",
                "expected_return_at_price", "retained_earnings_return", "too_hard_reason", "ev_oe", "pb",
-               "updated", "path"]
+               "updated", "path", "not_valued"]
 
 
 def collect() -> tuple[list[dict], list[str]]:
@@ -60,7 +60,7 @@ def collect() -> tuple[list[dict], list[str]]:
 def table(items: list[dict], errors: list[str]) -> str:
     L = [f"_Generated {dt.date.today().isoformat()} by `tools/portfolio.py`. Do not edit between the markers._\n"]
     for st in ("hold", "watch", "researching"):
-        grp = [x for x in items if x["status"] == st and "buy_price" in x]
+        grp = [x for x in items if x["status"] == st and x.get("buy_price") is not None]
         if not grp:
             continue
         grp.sort(key=lambda x: x["price"] / x["buy_price"] if x["buy_price"] > 0 else 9e9)
@@ -75,6 +75,14 @@ def table(items: list[dict], errors: list[str]) -> str:
                      f"{gap(x['price'], x['buy_price']).replace('price is ', '').replace(' the buy price', '')} | "
                      f"{pct(x.get('expected_return_at_price'))} | {pct(x.get('roe_avg'))} | "
                      f"{pct(x.get('retained_earnings_return'))} | {mult} | {x.get('updated') or '—'} |")
+        L.append("")
+    nv = [x for x in items if x["status"] in ("hold", "watch", "researching") and x.get("not_valued")]
+    if nv:
+        L.append("### Held or tracked without a buy price\n")
+        L.append("| Ticker | Industry | Status | Price | Price date | Why not valued |\n|---|---|---|---|---|---|")
+        for x in nv:
+            L.append(f"| [{x['ticker']}](../{x['path']}/research.md) | {x['industry']} | {STATUS_NAMES[x['status']]} | "
+                     f"{usd(x['price'])} | {x.get('price_date') or '—'} | {x['not_valued']} |")
         L.append("")
     other = [x for x in items if x["status"] in ("too_hard", "rejected")]
     if other:
