@@ -5,9 +5,9 @@
 | Industry | payments (closed-loop card network + card issuer + lender) |
 | Exchange | NYSE |
 | Updated | 2026-12-17 |
-| Status | **Too hard for now** — wonderful business, but it fails bank gate 1: open anti-money-laundering orders from the Fed and OCC (October 2026). Revisit when the orders are lifted. |
+| Status | **Watch** — wonderful business at a full price. Murphy chose Watch (2026-12-17) although it fails bank gate 1: open anti-money-laundering orders from the Fed and OCC (October 2026). |
 | Intrinsic value (USD/share) | **$286** base case (range ~$200–$340 by assumption, section 6) |
-| Buy price (USD/share) | **$164 if the orders are cleared** (price on 2026-12-17: $298.17) |
+| Buy price (USD/share) | **$164** (price on 2026-12-17: $298.17) |
 | Risk / margin of safety | Medium-high / 35% (30% default + 5 points: lender, open orders, rate-cap bill) |
 | ROE on start-of-year equity (5y avg) | **37%** (2022–TTM Q3 2026, common equity); 10-year average 32% incl. 14% in 2017 and 2020 |
 | $ earned per $1 retained (5y) | Company basis **$0.46** ✅ · per share **$0.16** ❌ (buybacks at 15–24× earnings drag it; section 4.2) |
@@ -40,10 +40,9 @@
   intrinsic value **$286** (two-stage earnings model: EPS $16.50 growing 9% then 6% then 3%, ROE 30%, 10% discount rate).
   After a 35% margin of safety $186; highest price for 20% a year $164. **Buy price $164.** At today's price we expect about
   **5% a year**. The stock is down ~22% from its high, but still far above our price.
-- **Decision:** our banks rule (`methodology/06_banks.md`, gate 1) says an **open consent order on anti-money-laundering =
-  Too hard**, however good the business. So AXP goes on the too hard pile with its buy price written down, to come back
-  to the day the Fed and OCC lift the orders (usually 2–4 years [Reference]). If Murphy prefers, the alternative is Watch at
-  $164 with the same numbers.
+- **Decision: Watch at $164.** Our banks rule (`methodology/06_banks.md`, gate 1) says an open anti-money-laundering order
+  means Too hard. Murphy chose Watch instead (2026-12-17): the business is excellent, the fines are small next to profit,
+  and the price is far above $164 anyway. Before buying, check the status of the orders first.
 
 ## 1. How the business makes money
 
@@ -366,10 +365,10 @@ laps, the rate-cap talk and weakness in card lenders (Capital One, Synchrony −
 
 ## 7. Decision and what would change it
 
-- **Decision: Too hard for now** (reason group: regulation / policy). Rule: `methodology/06_banks.md` gate 1. The buy price
-  ($164) and the full valuation stay here so the work is not lost.
-- **Look again when:** the Fed and OCC terminate the October 2026 orders (watch 8-Ks and the 10-K legal note), with no new
-  enforcement. Then move to **Watch at ~$164** (refresh numbers first).
+- **Decision: Watch, buy price $164** (Murphy's choice 2026-12-17, overriding bank gate 1, which would say Too hard while
+  the October 2026 AML orders are open).
+- **Before any buy:** check that the orders have not grown into growth limits or new penalties (8-Ks, 10-K legal note), and
+  refresh the numbers. Move to Too hard if regulators restrict the business or a new enforcement action appears.
 - **What would make it worse:** a growth restriction from regulators; a 10% rate cap becoming law; Delta not renewing in 2029;
   write-offs rising above 3% while the reserve ratio falls.
 - **What would make it better:** buybacks shifting to times when the stock is cheap; customer engagement costs growing slower
