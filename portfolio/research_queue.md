@@ -9,6 +9,6 @@ Order: tailwind industries first, then neutral, then headwind. Within an industr
 | 3 | ~~SPGI~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $169 | 2026-12-17 |
 | 4 | MSCI | financial_data_exchanges | tailwind | Index fees on passive funds, ROIC 42%, retained test 24–26% | 2026-12-17 |
 | 5 | TW | financial_data_exchanges | tailwind | Mid-cap grower: revenue +18%/yr, net cash, retained test 28% | 2026-12-17 |
-| 6 | CBOE | financial_data_exchanges | tailwind | Mid-cap: SPX/VIX monopoly, EPS +20%/yr, retained test 29% | 2026-12-17 |
+| 6 | ~~CBOE~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $147 | 2026-12-17 |
 | 7 | BR | financial_data_exchanges | tailwind | Proxy processing; best retained test in folder (30%), P/E 21× | 2026-12-17 |
 | later | FICO | financial_data_exchanges | tailwind | Policy shock Sept 2026 (FHFA); revisit after FY2027 H1 | 2026-12-17 |

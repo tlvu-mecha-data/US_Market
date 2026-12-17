@@ -1,0 +1,74 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CBOE"
+name: "Cboe Global Markets, Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium: SPX/VIX monopoly licensed to 2051, but profit swings with volatility, 0DTE retail boom may cool, new S&P fee from 2027 unknown, 3 CEOs since 2023, past acquisition write-offs
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + Cboe 10-K FY2025 (filed 2026-02-20), 10-Q Q3 2026 (filed 2026-10-30), Q3 2026 results release (8-K Ex. 99.1, 2026-10-30), 8-Ks 2023-09-19, 2026-01-26, 2026-09-29, 2026-12-07, DEF 14A 2026; Webull for price and insider trades"
+notes: "Deep dive 2026-12-17. Index options (SPX, VIX) are ~2/3 of net revenue and ~70% of segment profit. 2026 is a record year (index options ADV +28% 9M), so owner earnings are averaged FY2025 and TTM. Great business, price far above our buy price."
+
+market:
+  price: 364.22            # USD per share, close 2026-12-17 (Webull snapshot after the close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 104.3  # 104.04m outstanding (Webull) + ~0.25m dilutive awards (10-Q Q3 2026 diluted − basic) [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0       # 3.650% notes due January 2027 are in the total below
+  long_term_debt: 1444     # total debt $1,444.3m (10-Q Q3 2026)
+  lease_liabilities: 134   # operating leases $25.8m current + $108.0m non-current
+  cash: 2663               # cash and cash equivalents $2,662.6m (10-Q Q3 2026)
+  short_term_investments: 41  # financial investments: $2,761.2m cash + held-for-sale cash + investments − $2,662.6m cash − ~$57m Canada cash [Inference]
+  operating_cash_needed: 800  # [Guess] minimum regulatory capital $189m (10-Q Note 16) + clearing-house own resources in Europe + cash held abroad ($487m) + float for rebates and fees payable; the rest (~$1.9B) is excess
+  minority_interest: 0
+  non_operating_assets: 0  # minority investments (e.g. 8 Rivers? OCC stake) small; Cboe Canada sale proceeds (pending) not added. TODO: need list of minority investments with carrying values
+
+# history: calendar fiscal years. revenue = NET revenue (revenues less cost of revenues: rebates to traders, Section 31 fees,
+# index royalties); gross revenue is mostly pass-through. net_income = net income (ProfitLoss for 2016-2019 and 2022, which
+# lack the NetIncomeLoss tag). dividends = cash dividends paid; buybacks_net = share repurchases under the programme
+# (FY2017 has no repurchase line in XBRL: 0 [Inference]). d_and_a = depreciation and amortisation of own assets
+# (DepreciationDepletionAndAmortization − AmortizationOfIntangibleAssets).
+# other_adjustments = + 72% of amortisation of acquired intangibles (non-cash, 28% tax rate)
+#                     + impairments after tax (2017, 2019, 2022 ErisX/Cboe Digital goodwill $461m not tax-deductible, 2024, 2025)
+#                     − non-operating investment gains after tax (2025: $96.8m pre-tax) and the 2026 Cboe Australia sale gain ($71.5m, non-taxable)
+#                     − cash actually paid for acquisitions that year (2017 Bats $1,414m; 2020 EuroCCP/BIDS/MATCHNow $352m; 2021 Chi-X Asia/ErisX $152m; 2022 ErisX/NEO $708m).
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+history:
+  - {year: 2015, revenue: 562, net_income: 205.0, dividends: 73.4, buybacks_net: 132.2, equity_end: 259.7, d_and_a: 46.1, capex: 39.3, sbc: 12.2, other_adjustments: -2.9}
+  - {year: 2016, revenue: 566, net_income: 185.7, dividends: 78.5, buybacks_net: 60.5, equity_end: 317.9, d_and_a: 42.7, capex: 44.4, sbc: 14.5, other_adjustments: -13.1}
+  - {year: 2017, revenue: 996, net_income: 400.6, dividends: 118.1, buybacks_net: 0, equity_end: 3110.6, d_and_a: 49.3, capex: 37.5, sbc: 52.6, other_adjustments: -1299.3}
+  - {year: 2018, revenue: 1217, net_income: 425.2, dividends: 130.3, buybacks_net: 140.9, equity_end: 3241.0, d_and_a: 44.0, capex: 36.3, sbc: 35.1, other_adjustments: 115.2}
+  - {year: 2019, revenue: 1137, net_income: 370.8, dividends: 150.0, buybacks_net: 156.9, equity_end: 3355.6, d_and_a: 38.0, capex: 35.1, sbc: 21.8, other_adjustments: 113.1}
+  - {year: 2020, revenue: 1254, net_income: 468.2, dividends: 170.6, buybacks_net: 349.1, equity_end: 3348.9, d_and_a: 33.7, capex: 47.4, sbc: 21.7, other_adjustments: -261.6}
+  - {year: 2021, revenue: 1476, net_income: 529.0, dividends: 193.3, buybacks_net: 81.3, equity_end: 3604.8, d_and_a: 40.8, capex: 51.0, sbc: 26.6, other_adjustments: -60.3}
+  - {year: 2022, revenue: 1742, net_income: 235.0, dividends: 209.4, buybacks_net: 100.9, equity_end: 3465.3, d_and_a: 42.5, capex: 59.8, sbc: 30.7, other_adjustments: -178.8}
+  - {year: 2023, revenue: 1918, net_income: 761.4, dividends: 223.5, buybacks_net: 83.9, equity_end: 3985.0, d_and_a: 41.4, capex: 45.0, sbc: 41.3, other_adjustments: 84.0}
+  - {year: 2024, revenue: 2072, net_income: 764.9, dividends: 249.4, buybacks_net: 204.8, equity_end: 4279.6, d_and_a: 44.3, capex: 60.9, sbc: 41.8, other_adjustments: 128.9}
+  - {year: 2025, revenue: 2429, net_income: 1100.0, dividends: 284.3, buybacks_net: 66.7, equity_end: 5138.3, d_and_a: 52.2, capex: 71.0, sbc: 50.4, other_adjustments: 15.8}
+  - {year: 2026, revenue: 2844, net_income: 1480.5, dividends: 317.5, buybacks_net: 132.0, equity_end: 5926.5, d_and_a: 53.8, capex: 96.4, sbc: 55.2, other_adjustments: -6.3}   # TTM Q3 2026
+
+assumptions:
+  normalized_owner_earnings: 1100  # [Inference] average of FY2025 (~$980m) and TTM (~$1,266m) = ~$1,123m, trimmed ~2% for the new S&P licence fee from 2027 [Guess]. Each year = Cboe's adjusted earnings (FY2025 $1,121.7m; TTM $1,462.4m: these add back acquired-intangible amortisation after tax, impairments and one-off gains) − capex above own D&A ($19m; $43m) − acquisitions at $100m a year [Guess: 2018-25 average ex-Bats was ~$150m a year, much of it later written off; new management is selling, not buying] − interest earned on excess cash after tax (~$23m; ~$54m).
+  normalize_years: 2
+  maintenance_capex_factor: 1.0   # only for the tool's per-year table; capex has run above own D&A since 2020 (2026 guide $98-108m vs D&A $54-58m)
+  add_back_interest: false
+  tax_rate: 0.28                  # 2026 guide for adjusted earnings 27.5-29.5%
+  growth_1_5: 0.08                # [Guess] net revenue +13.5%/yr 2019-25 (part acquisitions, part the 0DTE/SPX boom); US listed options volume has grown ~10%/yr for 20 years. Trimmed because we start from record 2025-26 and from a base that is still volatile.
+  growth_6_10:                    # blank → (8% + 3%) / 2
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:              # needs little capital; use payout_ratio
+  payout_ratio: 0.90              # [Inference] OE already deducts capex and acquisitions; dividends ~22% of profit, the rest goes to buybacks or piles up as cash
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] same as CME: Cboe's P/E has ranged ~17x (2022) to ~28x over 2016-2026; SPX franchise as strong as CME's benchmarks, cash equities weaker
+  target_return: 0.20
+  margin_of_safety:               # blank → 30% (medium risk)
+  buy_price_override:
