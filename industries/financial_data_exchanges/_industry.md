@@ -242,7 +242,7 @@ continuing insurance business is better than this test shows; it needs its own c
 | MSCI | **Watch** (deep dive 2026-12-17; EV/OE 45×, price ~3.5× buy price; debt 3.2× EBITDA, BlackRock 10.8% of revenue) | $182 | [research](MSCI/research.md) |
 | TW | Deep dive suggested (mid-cap grower; filed under asset_managers_brokers in the industry map) | — | this file |
 | CBOE | Deep dive suggested (mid-cap grower) | — | this file |
-| BR | Deep dive suggested | — | this file |
+| BR | **Watch** (deep dive 2026-12-17; intrinsic $139) | $94 | [BR/research.md](BR/research.md) |
 | FICO | Watch, policy shock; deep dive after FY2027 H1 (filed under software in the map) | — | this file |
 | ICE, NDAQ, VRSK, MORN, MKTX | Watch, not now (MKTX filed under asset_managers_brokers) | — | this file |
 | EFX, TRU, FDS, MIAX | Too hard (MIAX filed under asset_managers_brokers) | — | `portfolio/too_hard.md` |

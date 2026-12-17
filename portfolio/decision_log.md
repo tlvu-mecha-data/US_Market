@@ -147,3 +147,18 @@ Format:
 - What would prove me wrong: Index retention < 94% or organic subscription growth < 5% for a year; another large ETF
   issuer switching index provider; leverage > 4×.
 - Review on: after the FY2026 10-K (Feb 2027), or if the price falls below ~$350.
+
+## 2026-12-17 — BR — Watch
+- Price: $190.98 (Webull close 2026-12-17)  Buy price: **$94**  Intrinsic value: $139 base (bear $83–108, bull $159); 20%-return price $94
+- Thesis: back office of US investing. Runs the street-name proxy process for almost every US broker and bank (fees set by
+  NYSE rules, paid by issuers), plus fund/issuer communications and trade processing (GTO). Recurring revenue +8%/yr (~6 pts
+  organic), ROE 30–44%, capex ~1.5% of revenue, per-share retained test $0.24–0.31 per $1 (passes). Targets met five 3-year
+  cycles in a row; CEO bought shares in the open market (Mar 2026).
+- Method: owner earnings $1,092M (FY2026/TTM avg, $227M Canton Coin crypto gains removed), acquisitions NOT deducted, growth
+  6% organic, exit 18×. Strict method (deduct 10-yr avg acquisitions $438M/yr) gives $57 — shown as a bear case.
+- Why not now: EV/OE 23× (OE yield 4.4%); ~5–9% a year expected at today's price.
+- Risks: SEC Regulation E-Delivery (proposed Jul 2026) cuts paper volume; NYSE proxy fee review; AI/competition in GTO;
+  acquisitions ($4.4B in 10 yrs); crypto side-bet (~$185M Canton Coins).
+- What would prove me wrong: organic recurring growth < 4% for two years; a cut to the proxy fee schedule; a > $2B deal at a
+  high price; more crypto on the balance sheet.
+- Review on: after the FY2027 Q2 10-Q (Feb 2027) and the final Reg E-Delivery rule, or if the price falls below ~$120.
