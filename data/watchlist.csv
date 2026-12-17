@@ -1,0 +1,2 @@
+ticker,name,industry,tailwind,roe_avg_5y,bvps,payout_ratio,risk,notes,intrinsic_value,buy_price,price,price_date,status,margin_of_safety,expected_return_at_price,retained_earnings_return,too_hard_reason,ev_oe,pb,updated,path
+MA,Mastercard Incorporated,payments,tailwind,1.7295,8.5397,0.9802,medium,Tool test on real data. Not researched yet: assumptions are placeholders marked [Guess].,292.8978,205.0285,645.3500,2026-12-16,researching,0.3000,-0.0455,,,47.6790,,2026-12-17,industries/payments/MA
