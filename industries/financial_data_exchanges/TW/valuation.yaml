@@ -1,0 +1,83 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TW"
+name: "Tradeweb Markets Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium: leading electronic bond/swap venue with net cash, but volume swings, dealer dependence, controlled by LSEG (89.9% of votes), a $1.97B acquisition (Trumid) to digest
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + TW 10-K FY2025 (filed 2026-02-05), 10-Q Q3 2026 (filed 2026-10-29), Q4 2025 and Q3 2026 earnings releases (8-K exhibits 99.1), Trumid 8-K (2026-10-19) and deal slides, DEF 14A 2026; Webull for price and insider trades"
+notes: "Deep dive 2026-12-17. Whole-business basis: shares include LSEG's 23.06m LLC units (Class C/D), net income incl. their share. Retained test per share 27c per $1 (2020-2025, core EPS) passes. Wonderful business; price well above buy price."
+
+market:
+  price: 122.43            # USD per share, close 2026-12-17 (Webull snapshot after the close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 233.4  # 232.13m at 30 Sep 2026 = Class A 112.14 + Class B 96.93 + Class C 18.00 + Class D 5.06 (C and D each carry one LLC unit exchangeable 1:1 for Class A) [Fact: 10-Q Q3 2026 balance sheet]
+                           # + ~0.5m dilution from options/RSUs (Q3 2026 diluted − basic) + 0.73m LLC units to Trumid managers at closing [Fact: 8-K 2026-10-19]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0         # no debt; $500m credit line undrawn
+  lease_liabilities: 149    # operating leases
+  cash: 2115
+  short_term_investments: 0
+  operating_cash_needed: 2115  # [Inference] $1,888m is committed to the Trumid purchase (closing H1 2027, funded from cash on hand) and the rest
+                               # (~$227m) is about what the broker-dealers and venues need as regulatory capital. So no excess cash; Trumid's
+                               # earnings are added to owner earnings instead. Cash earned before closing (~$0.5B) is left out [conservative].
+  minority_interest: 0      # the LLC units are counted in diluted_shares_m (fully exchanged), so the non-controlling interest is not added again
+  non_operating_assets: 400 # [Inference] Trumid tax assets $220m NPV (company figure, 7% discount) at 75% = 165; Canton Coins $207.5m at 50%
+                            # (1.3bn of 1.6bn coins restricted; crypto) = 104; minority stakes (Securitize, Digital Asset, Capitolis etc.) $270m
+                            # at 50% = 135. Tax receivable agreement liability ($317m, owed mostly to LSEG) and the deferred tax asset ($562m)
+                            # left out: the tax savings pay the TRA, so they roughly cancel.
+
+# history: calendar fiscal years, whole business. net_income = ProfitLoss (incl. the LLC units' share; that share is not taxed at
+#   Tradeweb level, so it overstates full-tax earnings by ~$25m a year). equity_end = total equity incl. non-controlling interests.
+# dividends = dividends paid + distributions to non-controlling interests (2019 incl. a $120m pre-IPO distribution; 2019 NCI distributions TODO).
+# buybacks_net = share repurchases + shares withheld for staff taxes (cash spent to keep the count down).
+# d_and_a = own depreciation and amortisation only = total D&A − "D&A related to acquisitions and the Refinitiv Transaction"
+#   (company figure 2024-TTM; amortisation of intangibles 2019-2023, which understates it slightly).
+# capex = capitalised software + equipment; maintenance_capex = all of it [Guess: conservative for a grower].
+# other_adjustments = + 76% of acquisition/Refinitiv-pushdown D&A (non-cash, after 24% tax)
+#                     − 76% of non-operating income (interest on cash, Canton Coin gains $271m in 2025, investment marks)
+#                     − cash paid for acquisitions (eSpeed 2021, Yieldbroker 2023, r8fin + ICD 2024).
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+history:
+  - {year: 2018, revenue: 684, net_income: 0, dividends: 0, buybacks_net: 0, equity_end: 4572, d_and_a: 0, capex: 0, maintenance_capex: 0, sbc: 0, other_adjustments: 0}   # equity only (start of 2019); TODO: need FY2018 lines from the 2019 10-K
+  - {year: 2019, revenue: 776, net_income: 173, dividends: 156, buybacks_net: 9, equity_end: 4593, d_and_a: 40, capex: 45, maintenance_capex: 45, sbc: 50, other_adjustments: 49}
+  - {year: 2020, revenue: 893, net_income: 218, dividends: 75, buybacks_net: 76, equity_end: 5019, d_and_a: 54, capex: 43, maintenance_capex: 43, sbc: 39, other_adjustments: 67}
+  - {year: 2021, revenue: 1076, net_income: 273, dividends: 76, buybacks_net: 147, equity_end: 5309, d_and_a: 68, capex: 51, maintenance_capex: 51, sbc: 52, other_adjustments: -138}
+  - {year: 2022, revenue: 1189, net_income: 360, dividends: 77, buybacks_net: 201, equity_end: 5546, d_and_a: 72, capex: 60, maintenance_capex: 60, sbc: 67, other_adjustments: 63}
+  - {year: 2023, revenue: 1338, net_income: 420, dividends: 88, buybacks_net: 87, equity_end: 5931, d_and_a: 77, capex: 62, maintenance_capex: 62, sbc: 65, other_adjustments: -20}
+  - {year: 2024, revenue: 1726, net_income: 570, dividends: 113, buybacks_net: 107, equity_end: 6399, d_and_a: 64, capex: 89, maintenance_capex: 89, sbc: 90, other_adjustments: -799}
+  - {year: 2025, revenue: 2052, net_income: 922, dividends: 127, buybacks_net: 154, equity_end: 7189, d_and_a: 74, capex: 103, maintenance_capex: 103, sbc: 104, other_adjustments: -124}
+  - {year: 2026, revenue: 2282, net_income: 1032, dividends: 139, buybacks_net: 637, equity_end: 7334, d_and_a: 85, capex: 118, maintenance_capex: 118, sbc: 110, other_adjustments: -116}   # TTM Q3 2026
+
+assumptions:
+  normalized_owner_earnings: 705   # [Inference] average of FY2025 (764) and TTM (853), each = Adjusted EBIT (company figure; keeps staff share pay
+                                   # as a cost, excludes interest income, crypto gains and deal amortisation) − capex above own D&A, taxed at 24% on
+                                   # the whole business; + Trumid 47 (standalone adj. EBITDA ~$30m + 70% of $60m synergies − ~$10m D&A [Guess], taxed
+                                   # 24%; company deal slides) − acquisitions 150 a year [Guess: TW spent $1.14B on deals 2019-2025, ~$160m a year,
+                                   # before Trumid]. The $65m a year of interest lost on the Trumid cash is already out (interest income excluded).
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.10              # [Guess] revenue +18.6%/yr 2020-25 incl. deals (~14% organic [Inference]); credit and swaps still moving from phone
+                                # to screen; trimmed because 2025-26 volumes were records (rates ADV +34% in Q3 2026)
+  growth_6_10:                  # blank → 6.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85            # [Inference] OE already deducts capex and normal acquisitions; the rest goes to buybacks and dividends
+  holding_years: 5
+  exit_ev_oe: 22                # [Guess] TW's adjusted P/E low since 2019 was ~25x (2022); we pick below that, same as V/MA, above CME/MCO (20x) for faster growth
+  target_return: 0.20
+  margin_of_safety:             # blank → 30% (medium risk)
+  buy_price_override:
