@@ -1,6 +1,6 @@
 # Railroads, trucking, airlines and logistics: companies
 
-Generated 2026-12-17 by `python3 -m screen.classify_all`. 161 companies on NYSE/Nasdaq. Wind (first pass): neutral.
+Generated 2026-12-17 by `python3 -m screen.classify_all`. 162 companies on NYSE/Nasdaq. Wind (first pass): neutral.
 
 Sorted biggest first by revenue (latest full year in SEC data; companies with no revenue tag are placed by public float, the market value held by outsiders at the last annual report). 'How' says whether the industry came from the SEC code or a hand fix. Profit < 0 means a loss.
 
@@ -205,6 +205,12 @@ Sorted biggest first by revenue (latest full year in SEC data; companies with no
 | Ticker | Name | Public float | Revenue | Net income | Note |
 |---|---|---|---|---|---|
 | AER | AerCap Holdings N.V. |  | $8.5B | $3.8B | hand: aircraft leasing; foreign filer |
+
+## Logistics (1)
+
+| Ticker | Name | Public float | Revenue | Net income | Note |
+|---|---|---|---|---|---|
+| GCT | GigaCloud Technology Inc | $513M | $1.3B | $137M | hand: Murphy's research: service revenue is mostly delivery and warehousing |
 
 ## Airport and air services (4)
 

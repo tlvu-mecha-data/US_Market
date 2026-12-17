@@ -1,6 +1,6 @@
 # Retail (discount, warehouse, home improvement, e-commerce): companies
 
-Generated 2026-12-17 by `python3 -m screen.classify_all`. 168 companies on NYSE/Nasdaq. Wind (first pass): neutral.
+Generated 2026-12-17 by `python3 -m screen.classify_all`. 167 companies on NYSE/Nasdaq. Wind (first pass): neutral.
 
 Sorted biggest first by revenue (latest full year in SEC data; companies with no revenue tag are placed by public float, the market value held by outsiders at the last annual report). 'How' says whether the industry came from the SEC code or a hand fix. Profit < 0 means a loss.
 
@@ -146,7 +146,7 @@ Sorted biggest first by revenue (latest full year in SEC data; companies with no
 | JEM | 707 Cayman Holdings Ltd. |  | $14M | -$5M | foreign filer |
 | DBGI | Digital Brands Group, Inc. | $40M | $7M | -$28M |  |
 
-## E-commerce (27)
+## E-commerce (26)
 
 | Ticker | Name | Public float | Revenue | Net income | Note |
 |---|---|---|---|---|---|
@@ -159,7 +159,6 @@ Sorted biggest first by revenue (latest full year in SEC data; companies with no
 | DDL | Dingdong (Cayman) Ltd |  | $3.5B | $33M | foreign filer |
 | PTRN | Pattern Group Inc. | $550M | $2.5B | $16M |  |
 | BZUN | Baozun Inc. |  | $1.4B | -$35M | foreign filer |
-| GCT | GigaCloud Technology Inc | $513M | $1.3B | $137M |  |
 | SFIX | Stitch Fix, Inc. |  | $1.3B | -$29M |  |
 | RVLV | Revolve Group, Inc. | $804M | $1.2B | $62M |  |
 | NXH | NEIGHBORHOOD INTELLIGENCE, INC. | $400M | $1.0B | -$85M |  |
