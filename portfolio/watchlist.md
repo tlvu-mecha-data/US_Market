@@ -10,6 +10,12 @@ adjusted by risk. ROE uses start-of-year equity; "$ per $1 retained" must be ≥
 <!-- AUTO_TABLE:START -->
 _Generated 2026-12-17 by `tools/portfolio.py`. Do not edit between the markers._
 
+### Holding
+
+| | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $202.45 | 2026-12-17 | $323.29 | **$185.83** | 8.9% above | 17.6% | 43.5% | — | EV/OE 9.8x | 2026-12-17 |
+
 ### Watch
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |

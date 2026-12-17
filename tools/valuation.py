@@ -133,7 +133,10 @@ def quality_md(q: dict, warnings: list[str]) -> list[str]:
     if t:
         L.append(f"\nRetained earnings test {t['from']}–{t['to']}: retained {num(t['retained'])}, "
                  f"net income grew {num(t['gain'])} → ")
-        if t["return"] is None:
+        if t["return"] is None and t["retained"] <= 0:
+            L[-1] += ("**n/a**: the company paid out more than it earned (buybacks/dividends funded partly from cash or debt), "
+                      "so nothing was retained to test.")
+        elif t["return"] is None:
             L[-1] += (f"**n/a**: the company kept only {pct(t['kept_share'], 0)} of what it earned "
                       "(below 10%), so there is too little retained money to test. Paying it out is fine.")
         else:
