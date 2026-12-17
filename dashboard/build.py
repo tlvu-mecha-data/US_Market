@@ -31,6 +31,7 @@ HERE = Path(__file__).resolve().parent
 
 DEFAULT_CSV = ROOT / "data" / "watchlist.csv"
 DEFAULT_TOO_HARD = ROOT / "data" / "too_hard.csv"
+REVIEWED_TOO_HARD = ROOT / "portfolio" / "too_hard.md"  # human-reviewed pile (markdown table)
 SAMPLE_CSV = HERE / "sample_watchlist.csv"
 TEMPLATE = HERE / "template.html"
 DEFAULT_OUT = HERE / "index.html"
@@ -142,8 +143,42 @@ def load_too_hard(path: Path, known: set[str]):
     return extra
 
 
+def load_too_hard_md(path: Path, known: set[str]):
+    """Human-reviewed too hard pile: the markdown table in portfolio/too_hard.md.
+
+    Columns: Ticker | Industry | Date | Reason group | Reason and evidence | What would make us look again.
+    A cell may hold several tickers ("PAYO, MQ, FLYW"); each gets its own row.
+    """
+    if not path.exists():
+        return []
+    extra = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 5 or cells[0].lower() == "ticker" or set(cells[0]) <= set("-: "):
+            continue
+        group, reason = cells[3], cells[4]
+        look_again = cells[5] if len(cells) > 5 else ""
+        for ticker in (t.strip().upper() for t in cells[0].split(",")):
+            if not ticker or ticker in known:
+                continue
+            known.add(ticker)
+            extra.append({
+                "ticker": ticker,
+                "name": "",
+                "industry": cells[1],
+                "too_hard_reason": f"{group}: {reason}" if group else reason,
+                "notes": f"Look again if: {look_again}" if look_again else "",
+                "zone": "too_hard",
+            })
+    return extra
+
+
 def build(csv_path: Path, out_path: Path, too_hard_path: Path | None, sample: bool):
     rows = load_rows(csv_path)
+    if not sample:
+        rows += load_too_hard_md(REVIEWED_TOO_HARD, {r["ticker"] for r in rows})
     if too_hard_path is not None:
         rows += load_too_hard(too_hard_path, {r["ticker"] for r in rows})
     price_dates = sorted({r.get("price_date") for r in rows if r.get("price_date")})

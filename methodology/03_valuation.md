@@ -102,6 +102,10 @@ Intrinsic value per share = book value per share × fair P/B
 - Sustainable ROE must reflect **credit quality through the cycle** (normalised charge-offs, reserve adequacy, unrealised losses
   on held-to-maturity securities). Deduct missing reserves from book value.
 - Return test: book value grows at ROE × retention, dividends are received, sell at `exit_pb`.
+- The one-stage formula assumes the company grows only at `terminal_growth` from today. For a high-ROE financial that still
+  grows fast (American Express), it undervalues the business. Then fill `eps_normalized` and `growth_1_5` (and optionally
+  `growth_6_10`): the tool discounts 10 years of earnings in two stages plus a terminal value, paying out each year what
+  growth does not need (payout = 1 − growth ÷ sustainable ROE), and shows the one-stage value as a cross-check.
 - Banks: run the gates in `06_banks.md` **before** valuing.
 
 ## 7. Relative valuation (supplement, not a substitute)
