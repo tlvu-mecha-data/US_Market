@@ -11,7 +11,7 @@ risk: medium               # medium: wonderful moat, but DOJ debit case, fee reg
 tailwind: tailwind
 updated: "2026-12-17"
 source: "SEC EDGAR companyfacts + Visa 10-K FY2026 (filed 2026-11-05), FY2024, FY2022, FY2020, FY2018 10-Ks; Webull for price and diluted shares history"
-notes: "Deep dive 2026-12-17. Retained test per share $0.21 per $1 (company basis n/a, pays out all). Wonderful business at a full price: buy price needs a ~50% fall (Visa last traded there in Oct 2022)."
+notes: "Deep dive 2026-12-17. Retained test per share $0.21 per $1 (company basis n/a, pays out all). Wonderful business at a full price: buy price needs a ~50% fall (Visa last came close in Oct 2022, ~$170)."
 
 market:
   price: 418.96            # USD per share, close 2026-12-16 (market open on 2026-12-17, so pre_close per repo rule)
