@@ -173,19 +173,21 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
    has owned it since 1991 [Reference], which is a useful check, not a reason.
    **Deep dive 2026-12-17 (`AXP/research.md`):** the business is as good as it looked (ROE 36–38%, survives a Wells Fargo
    style stress test easily), but the retained test per share is ~16% from any normal start year (30% only from the 2020
-   trough), and the Fed/OCC AML cease-and-desist orders of October 2026 are still open, so it fails bank gate 1 → **Too hard
-   for now**, buy price $164 kept for when the orders end.
+   trough), and the Fed/OCC AML cease-and-desist orders of October 2026 are still open, so it fails bank gate 1. Murphy chose
+   **Watch at $164** anyway (2026-12-17).
 
 ### Watch, not now
 
-- **PayPal (PYPL)** — cheap (10x earnings) and buying back ~5% of shares a year, but the moat is eroding: branded checkout grew
-  only ~2% in 2026 [Reference: PYMNTS, SiliconANGLE], the third CEO in three years (Enrique Lores since February 2026), and the
-  per-share retained test fails (11%). A takeover bid from Stripe and Advent ($60.50/share) was rejected and then dropped in
-  August 2026 [Reference: Axios]. A "fair company at a cheap price", which is not our style; revisit if checkout growth returns
-  for two years.
-- **Euronet (EEFT)** — honest-looking mid-sized business (ATMs, prepaid, Ria money transfer), ROE ~19–25% since 2022, 11x
-  earnings. But ATMs and cash remittance are on the losing side of the cash-to-digital shift. Revisit when we study money
-  transfer more closely.
+- **PayPal (PYPL)** — moved to **Too hard** after the deep dive (2026-12-17, `PYPL/research.md`). Cheap (P/E 10×, EV/owner
+  earnings 14×) but PayPal-branded revenue fell in 2026 as it paid big merchants to keep the button, growth moved to
+  low-margin Braintree, the per-share retained test fails ($0.09 per $1, 2021–TTM), and the new CEO (Enrique Lores, since
+  March 2026) is mid-turnaround with a new CFO coming in February 2027. Base intrinsic value $52 ≈ price; a reference buy
+  price would be $29. A Stripe/Advent approach (~$60.50/share) was rejected and dropped in August 2026 [Reference: Axios].
+  Revisit if branded checkout grows ≥5% for four straight quarters.
+- **Euronet (EEFT)** — deep dive done 2026-12-17 (`EEFT/research.md`): **Too hard**. Honest founder-run business (ATMs,
+  prepaid, Ria money transfer), ROE ~22% but return on invested capital ~13%; per-share earnings flat since 2019 ($6.31 →
+  $6.14 TTM) despite $2.3B of buybacks, and remittance profit fell 28% in 9M 2026 (US remittance tax, immigration policy).
+  P/E 11× but ~18× owner earnings; reference value ~$48, $29 after a 40% margin of safety.
 - **Toast (TOST)** — restaurant POS with real software lock-in, first full profit in 2025 (ROE 22%), but only two profitable
   years and heavy dilution since IPO. Revisit after 2–3 more years of profit and falling share count.
 
@@ -218,8 +220,10 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 |---|---|---|---|
 | V | **Watch** (deep dive 2026-12-17) | **$163** (intrinsic $233, price $419) | `V/` |
 | MA | **Watch** (deep dive 2026-12-17) | **$235** (intrinsic $336, price $643) | `MA/` |
-| AXP | **Too hard for now** (deep dive 2026-12-17): open AML orders from Fed/OCC (bank gate 1) | **$164 if the orders are cleared** (intrinsic $286, price $298) | `AXP/` |
-| PYPL, EEFT, TOST | Watch, not now | — | this file |
+| AXP | **Watch** (deep dive 2026-12-17; Murphy chose Watch despite open Fed/OCC AML orders) | **$164** (intrinsic $286, price $298) | `AXP/` |
+| PYPL | **Too hard** (deep dive 2026-12-17) | none (reference $29; intrinsic $52, price $54) | `PYPL/`, `portfolio/too_hard.md` |
+| TOST | Watch, not now | — | this file |
+| EEFT | **Too hard** (deep dive 2026-12-17) | none (reference $29; intrinsic $48, price $67) | `EEFT/`, `portfolio/too_hard.md` |
 | CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO | Too hard | — | `portfolio/too_hard.md` |
 
 ## Sources

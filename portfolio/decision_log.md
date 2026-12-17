@@ -55,3 +55,32 @@ Format:
 - What would prove me wrong: orders lifted quickly with no growth limits, and the stock falls toward $164 meanwhile.
 - Review on: 2027-10-01 (or the day an 8-K/10-K says the orders were terminated)
 
+## 2026-12-17 — PYPL — Too hard
+- Price: $54.24 (2026-12-17 close)  Buy price: none (reference $29)  Intrinsic value: $52 (base; $30–$79 by assumption)
+- Thesis: cheap (P/E 10×, EV/owner earnings 14×, buying back ~7% of shares a year) but the high-margin core, the PayPal
+  checkout button, is flat and paying merchants to stay while Apple Pay, Shop Pay and click-to-pay take share. Growth now
+  comes from low-margin processing (Braintree), Venmo and credit. Retained earnings test fails ($0.09 per $1 per share,
+  2021–TTM). Third CEO in three years; securities suits over branded-checkout statements. We can't estimate 2031 earnings
+  within a useful range (rule 2).
+- Biggest risk (of this call): missing a turnaround bought at 10× earnings — Stripe/Advent offered ~$60.50 in 2026.
+- What would prove me wrong: branded checkout growing ≥5% for four straight quarters with a stable take rate, TM$ ex-interest
+  growing ≥6%, new management meeting guidance for two years.
+- Review on: 2028-02-15 (after the FY2027 10-K), or sooner if branded checkout re-accelerates.
+
+## 2026-12-17 — EEFT — Too hard
+- Price: $67.39 (2026-12-17 close)  Buy price: none  Reference value: ~$48 base ($37–69 by assumption); $29 after 40% MOS; $14 for 20% a year
+- Thesis: three middle-man businesses (European tourist ATMs and currency conversion, prepaid vouchers, Ria remittances);
+  founder-run (CEO owns ~6.8%), honest-looking, ROE 22% but return on invested capital ~13%. Per-share earnings flat since
+  2019 despite $2.3B of buybacks; net income down 19% since 2019 on 60% more revenue. Cheap on P/E (11×) but ~18× owner
+  earnings after net debt, acquisitions and share pay.
+- Biggest risk: remittances (US remittance tax, immigration policy, digital rivals), DCC disappearing, less cash, travel shocks.
+- What would prove me wrong: remittance profit stabilises, digital lines keep growing 30%, and owner earnings per share rise
+  two years in a row.
+- Review on: 2028-03-01 (after the FY2027 10-K), or if the price falls below ~$29.
+
+## 2026-12-17 — AXP — Watch (changed from Too hard, same day)
+- Price: $298.17  Buy price: $164  Intrinsic value: $286
+- Murphy chose Watch over Too hard on the decision card: keep AXP on the buy price list despite the open Fed/OCC AML orders
+  (an override of bank gate 1). Check the orders' status before any buy; move to Too hard if regulators restrict growth.
+- Review on: 2027-10-01
+
