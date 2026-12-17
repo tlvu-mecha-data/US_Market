@@ -1,0 +1,9 @@
+ticker,name,industry,tailwind,roe_avg_5y,bvps,payout_ratio,risk,notes,intrinsic_value,buy_price,price,price_date,status,margin_of_safety,expected_return_at_price,retained_earnings_return,too_hard_reason
+SAMA,Sample Co A (fake),Software,yes,0.32,40.0,0.30,low,SAMPLE ROW - fake numbers for layout testing,210,157.5,150,2026-12-17,watch,0.25,0.22,0.28,
+SAMB,Sample Co B (fake),Payments,yes,0.40,25.0,0.25,low,SAMPLE ROW - fake numbers,300,225,240,2026-12-17,watch,0.25,0.18,0.31,
+SAMC,Sample Co C (fake),Retail,yes,0.28,60.0,0.35,medium,SAMPLE ROW - fake numbers,500,350,610,2026-12-17,watch,0.30,0.09,0.22,
+SAMD,Sample Co D (fake),Ratings & Data,yes,0.55,15.0,0.30,medium,SAMPLE ROW - fake numbers,420,294,455,2026-12-17,hold,0.30,0.12,0.40,
+SAME,Sample Co E (fake),Beverages,no,0.38,8.0,0.70,low,SAMPLE ROW - fake numbers,62,46.5,70,2026-12-17,watch,0.25,0.08,0.21,
+SAMF,Sample Co F (fake),Railroads,no,0.20,70.0,0.40,high,SAMPLE ROW - fake numbers,260,156,170,2026-12-17,watch,0.40,0.17,0.20,
+SAMG,Sample Co G (fake),Biotech,yes,,,,high,SAMPLE ROW - fake numbers,,,95,2026-12-17,too_hard,,,,Pipeline outcomes too hard to predict
+SAMH,Sample Co H (fake),Airlines,no,0.05,20.0,0.0,high,SAMPLE ROW - fake numbers,,,30,2026-12-17,rejected,,,0.03,Retained earnings earn under 20 cents per dollar
