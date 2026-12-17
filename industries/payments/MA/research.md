@@ -6,8 +6,8 @@
 | Exchange | NYSE (class A) |
 | Updated | 2026-12-17 |
 | Status | **Watch** — wonderful business, price far above our buy price |
-| Intrinsic value (USD/share) | **$336** base case (range $280–$543 by assumption, section 6) |
-| Buy price (USD/share) | **$235** (price on 2026-12-16: $642.64) |
+| Intrinsic value (USD/share) | **$352** base case (redone 2026-12-17; old range $280–$543 before the share-pay fix, section 6) |
+| Buy price (USD/share) | **$246** (was $235 before the share-pay fix; price on 2026-12-16: $642.64) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 190% (2022–TTM Q3 2026); equity is tiny, so read it as "needs no capital". Return on invested capital ~81% |
 | $ earned per $1 retained (5y) | Company basis: n/a (paid out 102% of profit). Per share: **$0.21** ✅ (range $0.17–$0.25 by start year) |
@@ -34,7 +34,7 @@
   UPI, Wero). Mastercard does **not** have Visa's class B mechanism that pays US litigation for class A owners, and it does
   not have Visa's DOJ debit case. Second risk: price — 41× owner earnings.
 - **Valuation and buy price:** normalised owner earnings $14.0B; EV/OE 41× (OE yield 2.4%). Base-case intrinsic value
-  $336, after a 30% margin of safety **$235**; highest price for 20% a year $270. **Buy price $235.** Price is ~2.7× that.
+  $352, after a 30% margin of safety **$246**; highest price for 20% a year $282. **Buy price $246.** Price is ~2.7× that.
   At today's price we expect ~0% a year if the multiple falls to 22×, ~6% if it stays at 30×. Not a buy; keep on the
   dashboard next to Visa.
 
@@ -361,9 +361,13 @@ From `valuation.md` (tool output) and sensitivity runs with the same tool.
 - **Assumptions:** owner-earnings growth 10% years 1–5 [Guess: below the 12–13% revenue history and the "low teens" target,
   for regulation and incentives; 1 point above Visa for the services mix], 6.5% years 6–10, 3% terminal, discount rate 10%,
   payout 95%, exit EV/OE 22× [Guess: same as Visa; below Mastercard's lowest P/E since 2019].
-- **Intrinsic value: $336/share** (base case). After a 30% margin of safety: **$235**.
-- **Highest price for 20% a year (5-year hold): $270.**
-- **Buy price: $235/share** (the lower of the two). Price on 2026-12-16: $642.64, i.e. 173% above the buy price.
+- **Intrinsic value: $352/share** (base case). After a 30% margin of safety: **$246**.
+- **Highest price for 20% a year (5-year hold): $282.**
+- **Buy price: $246/share** (the lower of the two). Price on 2026-12-16: $642.64, i.e. 161% above the buy price.
+> **Redone 2026-12-17:** the owner-earnings formula used to subtract staff share pay (SBC) a second time, although GAAP net
+> income already includes it. Fixed in `tools/valuation.py`; normalised owner earnings rose from $13.97B to $14.59B (+4%). Sensitivity tables further down in this section are from
+> the old run and too low; `valuation.md` has the new ones.
+
 
 How much the answer depends on our guesses (intrinsic value per share, same tool):
 
@@ -396,7 +400,7 @@ it last traded near $235–270 in 2020–2021 (low $192 in March 2020).
 
 ## 7. Decision and what would change it
 
-- **Decision: Watch, buy price $235.** Wonderful business, wrong price. Keep on the dashboard next to Visa.
+- **Decision: Watch, buy price $246** (was $235 before the share-pay fix). Wonderful business, wrong price. Keep on the dashboard next to Visa.
 - **Watch each quarter:** GDV growth (US and rest of world), cross-border growth, switched transactions, rebates and
   incentives as % of gross revenue (now ~39.6%), VAS growth, litigation provisions and new claims (UK collective actions,
   Block/Intuit, ACCC), acquisition spend and any write-down (Recorded Future, BVNK), buyback price vs our value, CCCA votes,

@@ -158,7 +158,7 @@ history:
     other_adjustments: 18  # TTM to 30 Sep 2026: strategic loss 88 added back (+70), acquisitions 122 (-52)
 
 assumptions:
-  normalized_owner_earnings: 3570   # [Inference] avg OE FY2025 (4,247), TTM (3,913) and FY2026 from guidance (GAAP EPS ~$5.07 -> ~3,755) = 3,972, minus 400 = ~half the 10-yr avg acquisition spend (0.9B/yr; none 2022-2025)
+  normalized_owner_earnings: 4558   # [Inference] avg OE FY2025 (5,249), TTM (4,890) and FY2026 from guidance (GAAP EPS ~$5.07 -> ~4,735, SBC ~980 assumed [Guess]) = 4,958, minus 400 (redone 2026-12-17: SBC no longer counted twice; was 3,570) = ~half the 10-yr avg acquisition spend (0.9B/yr; none 2022-2025)
   normalize_years: 2
   maintenance_capex_factor: 0.85    # capex ran 0.55-0.9x D&A since 2022 (D&A includes amortisation of bought intangibles) [Guess]
   add_back_interest: false

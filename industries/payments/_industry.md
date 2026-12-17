@@ -181,13 +181,13 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 - **PayPal (PYPL)** — moved to **Too hard** after the deep dive (2026-12-17, `PYPL/research.md`). Cheap (P/E 10×, EV/owner
   earnings 14×) but PayPal-branded revenue fell in 2026 as it paid big merchants to keep the button, growth moved to
   low-margin Braintree, the per-share retained test fails ($0.09 per $1, 2021–TTM), and the new CEO (Enrique Lores, since
-  March 2026) is mid-turnaround with a new CFO coming in February 2027. Base intrinsic value $52 ≈ price; a reference buy
-  price would be $29. A Stripe/Advent approach (~$60.50/share) was rejected and dropped in August 2026 [Reference: Axios].
+  March 2026) is mid-turnaround with a new CFO coming in February 2027. Base intrinsic value $68 (redone after the share-pay fix); a
+  reference buy price would be $38. A Stripe/Advent approach (~$60.50/share) was rejected and dropped in August 2026 [Reference: Axios].
   Revisit if branded checkout grows ≥5% for four straight quarters.
 - **Euronet (EEFT)** — deep dive done 2026-12-17 (`EEFT/research.md`): **Too hard**. Honest founder-run business (ATMs,
   prepaid, Ria money transfer), ROE ~22% but return on invested capital ~13%; per-share earnings flat since 2019 ($6.31 →
   $6.14 TTM) despite $2.3B of buybacks, and remittance profit fell 28% in 9M 2026 (US remittance tax, immigration policy).
-  P/E 11× but ~18× owner earnings; reference value ~$48, $29 after a 40% margin of safety.
+  P/E 11× but ~14× owner earnings; reference value ~$69 ≈ price, $41 after a 40% margin of safety, $24 for 20% a year (redone after the share-pay fix).
 - **Toast (TOST)** — restaurant POS with real software lock-in, first full profit in 2025 (ROE 22%), but only two profitable
   years and heavy dilution since IPO. Revisit after 2–3 more years of profit and falling share count.
 
@@ -218,12 +218,12 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| V | **Watch** (deep dive 2026-12-17) | **$163** (intrinsic $233, price $419) | `V/` |
-| MA | **Watch** (deep dive 2026-12-17) | **$235** (intrinsic $336, price $643) | `MA/` |
+| V | **Watch** (deep dive 2026-12-17) | **$171** (intrinsic $244, price $419; redone after the share-pay fix, was $163) | `V/` |
+| MA | **Watch** (deep dive 2026-12-17) | **$246** (intrinsic $352, price $643; redone after the share-pay fix, was $235) | `MA/` |
 | AXP | **Watch** (deep dive 2026-12-17; Murphy chose Watch despite open Fed/OCC AML orders) | **$164** (intrinsic $286, price $298) | `AXP/` |
-| PYPL | **Too hard** (deep dive 2026-12-17) | none (reference $29; intrinsic $52, price $54) | `PYPL/`, `portfolio/too_hard.md` |
+| PYPL | **Too hard** (deep dive 2026-12-17) | none (reference $38; intrinsic $68, price $54; redone after the share-pay fix) | `PYPL/`, `portfolio/too_hard.md` |
 | TOST | Watch, not now | — | this file |
-| EEFT | **Too hard** (deep dive 2026-12-17) | none (reference $29; intrinsic $48, price $67) | `EEFT/`, `portfolio/too_hard.md` |
+| EEFT | **Too hard** (deep dive 2026-12-17) | none (reference $24; intrinsic $69, price $67; redone after the share-pay fix) | `EEFT/`, `portfolio/too_hard.md` |
 | CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO | Too hard | — | `portfolio/too_hard.md` |
 
 ## Sources

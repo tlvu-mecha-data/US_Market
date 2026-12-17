@@ -6,8 +6,8 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-17 |
 | Status | **Too hard** — cheap, but we can't see what it will earn in 5–10 years |
-| Intrinsic value (USD/share) | $52 base case (bear $30, bull $79; section 6) — reference only |
-| Buy price (USD/share) | None (Too hard). Reference: **$29** if it ever left the pile (price on 2026-12-17: $54.24) |
+| Intrinsic value (USD/share) | $68 base case (redone 2026-12-17; old bear/bull $30/$79 before the share-pay fix; section 6) — reference only |
+| Buy price (USD/share) | None (Too hard). Reference: **$38** if it ever left the pile (was $29 before the share-pay fix; price on 2026-12-17: $54.24) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity (5y avg) | 20% (2022–TTM Q3 2026); 10-year 17%. Goodwill is ~55% of equity |
 | $ earned per $1 retained (5y) | Company basis: n/a (paid out 136% of profit). Per share: **$0.09** ❌ (range $0.09–$0.14 by start year) |
@@ -33,8 +33,8 @@
   where it needs to be, particularly in branded checkout"; Enrique Lores (ex-HP CEO) started March 2026; the heads of the
   consumer and small-business groups left in June 2026; the CFO leaves February 2027. Shareholders are suing over statements
   about branded checkout and the 2027 targets (Feb 2024–Feb 2026). [Fact: 8-Ks, 10-Q Q3 2026 Note 13]
-- **Valuation:** EV/OE 13.7× (owner earnings $3.6B, OE yield 7.3%), P/E 10×. Intrinsic value ~$52 base case ≈ today's price.
-  For 20% a year we would need ~$29; with a 40% margin of safety ~$31. Expected return at $54: ~5% a year.
+- **Valuation (redone 2026-12-17):** EV/OE 10.8× (owner earnings $4.6B, OE yield 9.3%), P/E 10×. Intrinsic value ~$68 base
+  case. For 20% a year we would need ~$38; with a 40% margin of safety ~$41. Expected return at $54: ~11% a year.
 - **Decision: Too hard.** Not because it is dishonest or about to fail — it has $13B of cash and investments, pays out more
   than it earns and is cutting costs — but because we cannot say what its checkout business will earn in 2031 within a range
   we trust. "Cheap" here is the market's correct price for a shrinking moat. Revisit if branded checkout grows again for two
@@ -344,8 +344,12 @@ From `valuation.md` (tool output) and runs of the same tool.
 - **Assumptions:** owner earnings growth 3% years 1–5, 2% years 6–10, 2% terminal [Guess: TM$ ex-interest +3% in Q3 2026,
   branded checkout ~flat, interest income falling, cost savings partly kept]; discount rate 10%; payout 95%; exit EV/OE 10×
   [Guess: today's multiple — no re-rating for a shrinking moat]; risk high → 40% margin of safety.
-- **Intrinsic value: $52/share** (base). After 40% margin: $31. **Highest price for 20% a year: $29.** Reference buy price
-  **$29** (the lower).
+- **Intrinsic value: $68/share** (base). After 40% margin: $41. **Highest price for 20% a year: $38.** Reference buy price
+  **$38** (the lower).
+> **Redone 2026-12-17:** the owner-earnings formula used to subtract staff share pay (SBC) a second time, although GAAP net
+> income already includes it. Fixed in `tools/valuation.py`; normalised owner earnings rose from $3.57B to $4.56B (+28%: PayPal's share pay is large, ~$1B a year). The decision (Too hard) does not change: it rests on the business, not the price. Sensitivity tables further down in this section are from
+> the old run and too low; `valuation.md` has the new ones.
+
 - Expected return at $54.24 (5 years, tool): **~4.7% a year.**
 
 | Case | Owner earnings / growth (1–5, 6–10, terminal) | Intrinsic value per share |

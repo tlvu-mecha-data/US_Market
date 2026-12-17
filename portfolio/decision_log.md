@@ -71,7 +71,7 @@ Format:
 - Price: $67.39 (2026-12-17 close)  Buy price: none  Reference value: ~$48 base ($37–69 by assumption); $29 after 40% MOS; $14 for 20% a year
 - Thesis: three middle-man businesses (European tourist ATMs and currency conversion, prepaid vouchers, Ria remittances);
   founder-run (CEO owns ~6.8%), honest-looking, ROE 22% but return on invested capital ~13%. Per-share earnings flat since
-  2019 despite $2.3B of buybacks; net income down 19% since 2019 on 60% more revenue. Cheap on P/E (11×) but ~18× owner
+  2019 despite $2.3B of buybacks; net income down 19% since 2019 on 60% more revenue. Cheap on P/E (11×) but ~14× owner
   earnings after net debt, acquisitions and share pay.
 - Biggest risk: remittances (US remittance tax, immigration policy, digital rivals), DCC disappearing, less cash, travel shocks.
 - What would prove me wrong: remittance profit stabilises, digital lines keep growing 30%, and owner earnings per share rise
@@ -83,4 +83,13 @@ Format:
 - Murphy chose Watch over Too hard on the decision card: keep AXP on the buy price list despite the open Fed/OCC AML orders
   (an override of bank gate 1). Check the orders' status before any buy; move to Too hard if regulators restrict growth.
 - Review on: 2027-10-01
+
+## 2026-12-17 — V, MA, PYPL, EEFT — Revalued after fixing the owner-earnings formula
+- Fix (Murphy asked for it): `tools/valuation.py` subtracted staff share pay (SBC) from GAAP net income, which already
+  includes it, so share pay was counted twice. Now counted once. Methodology 03 updated.
+- New buy prices: V $163 → **$171** (intrinsic $233 → $244); MA $235 → **$246** ($336 → $352). Reference only (Too hard):
+  PYPL $29 → $38 ($52 → $68); EEFT $14 → $24 ($48 → $69).
+- Not affected: AXP (valued on book value and EPS), ADBE and GCT (owner earnings already built from operating cash flow
+  minus capex minus SBC, which counts share pay once), REI (not valued).
+- Decisions unchanged: V and MA stay Watch (still ~2.5× the buy price); PYPL and EEFT stay Too hard (business reasons).
 
