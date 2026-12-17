@@ -21,3 +21,14 @@ Format:
 - Biggest risk: missing a processor turnaround (FISV, PYPL) bought cheap.
 - What would prove me wrong: a too-hard name earning >15% ROE on start equity for 3 years with clean conduct.
 - Review on: 2027-12-17
+
+## 2026-12-17 — V — Watch
+- Price: $418.96 (2026-12-16 close)  Buy price: $163  Intrinsic value: $233 (base; $207–$379 by assumption)
+- Thesis: the largest two-sided payment network (1.65× Mastercard by volume), never lends, 61–66% operating margin,
+  ROE on start-of-year equity 31% → 62%, EPS +17% a year for 10 years with all profit paid out. Wonderful business at a
+  full price (37× owner earnings, 2.7% OE yield).
+- Biggest risk: policy, not competitors: DOJ debit case (trial likely 2028), Credit Card Competition Act routing mandate,
+  merchant fee cases, and government instant-payment rails abroad (Pix/UPI-style). Second risk: overpaying.
+- What would prove me wrong: take rate falling for several years while client incentives rise; US volume growing slower
+  than US consumer spending; a DOJ remedy plus a routing law together.
+- Review on: 2027-11-15 (after the FY2027 10-K), or sooner if price falls below ~$190.

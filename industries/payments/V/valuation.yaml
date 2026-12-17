@@ -1,0 +1,177 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted (as-converted class A).
+
+ticker: "V"
+name: "Visa Inc."
+industry: "payments"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium: wonderful moat, but DOJ debit case, fee regulation and instant-payment rails abroad
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + Visa 10-K FY2026 (filed 2026-11-05), FY2024, FY2022, FY2020, FY2018 10-Ks; Webull for price and diluted shares history"
+notes: "Deep dive 2026-12-17. Retained test per share $0.21 per $1 (company basis n/a, pays out all). Wonderful business at a full price: buy price needs a ~50% fall (Visa last came close in Oct 2022, ~$170)."
+
+market:
+  price: 418.96            # USD per share, close 2026-12-16 (market open on 2026-12-17, so pre_close per repo rule)
+  price_date: "2026-12-16"
+  price_source: "Webull close"
+  diluted_shares_m: 1870.0 # as-converted class A at 30 Sep 2026 = 1,867 (10-K Note 15) + ~3 for options [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 2716    # current maturities of debt
+  long_term_debt: 19355
+  lease_liabilities: 884   # operating lease liability (XBRL)
+  cash: 12938              # excludes $628m restricted litigation escrow and $4,349m customer collateral
+  short_term_investments: 1145
+  operating_cash_needed: 918   # 2% of FY2026 net revenue [Guess]. Note: BioCatch ($2.4B cash) still to close.
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: equity_end = total equity (no minority interest at Visa). buybacks_net = repurchases − cash from employee plans.
+# capex = purchases of property, equipment and technology.
+# other_adjustments = + covered US interchange litigation charge after tax (funded by the class B conversion-rate
+#   mechanism, so class A owners do not bear it; see research.md 4.2)  − cash spent on acquisitions (Visa partly grows by buying).
+#   FY2016 excludes the $9.1B cash paid for Visa Europe (a one-off, transforming purchase, judged separately).
+history:
+  - year: 2015
+    revenue: 13880
+    net_income: 6328
+    dividends: 1177
+    buybacks_net: 2828
+    equity_end: 29842
+    d_and_a: 494
+    capex: 414
+    sbc: 187
+    other_adjustments: -93
+  - year: 2016
+    revenue: 15082
+    net_income: 5991
+    dividends: 1350
+    buybacks_net: 6892
+    equity_end: 32912
+    d_and_a: 502
+    capex: 523
+    sbc: 221
+    other_adjustments: 0
+  - year: 2017
+    revenue: 18358
+    net_income: 6699       # includes a large one-off deferred tax charge (tax 4,995 vs 2,505 next year)
+    dividends: 1579
+    buybacks_net: 6742
+    equity_end: 32760
+    d_and_a: 556
+    capex: 707
+    sbc: 235
+    other_adjustments: -302
+  - year: 2018
+    revenue: 20609
+    net_income: 10301
+    dividends: 1918
+    buybacks_net: 7028
+    equity_end: 34006
+    d_and_a: 613
+    capex: 718
+    sbc: 327
+    other_adjustments: 267   # +463 covered litigation after tax − 196 acquisitions
+  - year: 2019
+    revenue: 22977
+    net_income: 12080
+    dividends: 2269
+    buybacks_net: 8445
+    equity_end: 34684
+    d_and_a: 656
+    capex: 756
+    sbc: 407
+    other_adjustments: -412  # +287 covered litigation after tax − 699 acquisitions
+  - year: 2020
+    revenue: 21846
+    net_income: 10866
+    dividends: 2664
+    buybacks_net: 7924
+    equity_end: 36210
+    d_and_a: 767
+    capex: 736
+    sbc: 416
+    other_adjustments: -77
+  - year: 2021
+    revenue: 24105
+    net_income: 12311
+    dividends: 2798
+    buybacks_net: 8468
+    equity_end: 37589
+    d_and_a: 804
+    capex: 705
+    sbc: 542
+    other_adjustments: -75
+  - year: 2022
+    revenue: 29310
+    net_income: 14957
+    dividends: 3203
+    buybacks_net: 11393
+    equity_end: 35581
+    d_and_a: 861
+    capex: 970
+    sbc: 602
+    other_adjustments: -1278 # +670 covered litigation after tax − 1,948 acquisitions (Tink, Currencycloud)
+  - year: 2023
+    revenue: 32653
+    net_income: 17273
+    dividends: 3751
+    buybacks_net: 11841
+    equity_end: 38733
+    d_and_a: 943
+    capex: 1059
+    sbc: 765
+    other_adjustments: 707   # +906 covered litigation × (1 − 22%) [tax rate Guess]; no acquisitions
+  - year: 2024
+    revenue: 35926
+    net_income: 19743
+    dividends: 4217
+    buybacks_net: 16378
+    equity_end: 39137
+    d_and_a: 1034
+    capex: 1257
+    sbc: 850
+    other_adjustments: -806  # +109 covered litigation after tax − 915 acquisitions (Featurespace)
+  - year: 2025
+    revenue: 40000
+    net_income: 20058
+    dividends: 4634
+    buybacks_net: 17920
+    equity_end: 37909
+    d_and_a: 1220
+    capex: 1482
+    sbc: 897
+    other_adjustments: 837   # +2,210 covered litigation × 0.78 = 1,724 − 887 acquisitions
+  - year: 2026
+    revenue: 45903
+    net_income: 23504
+    dividends: 5112
+    buybacks_net: 20147
+    equity_end: 36111
+    d_and_a: 1403
+    capex: 1671
+    sbc: 928
+    other_adjustments: 545   # +1,602 covered litigation × 0.78 = 1,250 − 705 acquisitions (Prisma/Newpay)
+
+assumptions:
+  normalized_owner_earnings:
+  normalize_years: 2            # FY2025–FY2026. 3+ years understates a business growing ~10% a year; 1 year leans on a strong FY2026 (World Cup, Olympics) [Inference]
+  maintenance_capex_factor: 1.1 # capex has run ~1.1–1.2× D&A; most of it keeps VisaNet current [Guess]
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.09              # [Guess] net revenue grew 10.4%/yr FY2019–26 and 11.8%/yr FY2016–26; payments volume +8–10%/yr; trimmed for regulation and pricing pressure
+  growth_6_10:                  # blank → 6%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:            # Visa needs almost no capital; use payout_ratio
+  payout_ratio: 0.95            # [Inference] OE already deducts maintenance capex and acquisitions; Visa paid out 100–110% of net income FY2022–26
+  holding_years: 5
+  exit_ev_oe: 22                # [Guess] below Visa's lowest year-end P/E since 2019 (~25x in FY2022; low ~24x Oct 2022)
+  target_return: 0.20
+  margin_of_safety:             # blank → 30% (medium risk)
+  buy_price_override:

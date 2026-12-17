@@ -212,7 +212,7 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| V | Deep dive suggested (1) | — | not started |
+| V | **Watch** (deep dive 2026-12-17) | **$163** (intrinsic $233, price $419) | `V/` |
 | MA | Deep dive suggested (1) | — (tool test only) | `MA/` |
 | AXP | Deep dive suggested (2), financial valuation | — | not started |
 | PYPL, EEFT, TOST | Watch, not now | — | this file |
