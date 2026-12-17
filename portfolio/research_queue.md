@@ -5,5 +5,4 @@ Order: tailwind industries first, then neutral, then headwind. Within an industr
 
 | Priority | Ticker | Industry | Wind | Why it is in the queue | Added |
 |---|---|---|---|---|---|
-| 1 | MA | payments | tailwind | Visa's twin, faster growth; retained test per share 23%; replace tool-test assumptions | 2026-12-17 |
-| 2 | AXP | payments | tailwind | Closed loop, ROE 34-36% since 2021, passes both retained tests; value as financial | 2026-12-17 |
+| 1 | AXP | payments | tailwind | Closed loop, ROE 34-36% since 2021, passes both retained tests; value as financial | 2026-12-17 |
