@@ -74,7 +74,7 @@ Industry folders: lower case with underscores. Tickers: upper case (class shares
 | Add a company | `python3 tools/new_company.py <TICKER> <industry> "<Name>"` |
 | Research a company | skill `research-company`, following `methodology/02_research_checklist.md` |
 | Value a company | fill `valuation.yaml`, then `python3 tools/valuation.py industries/<industry>/<TICKER>/valuation.yaml --write` |
-| Update prices | `python3 tools/prices.py fetch --all` (Yahoo Finance; `--source eodhd` as backup) or `python3 tools/prices.py set <TICKER> <price> <date> "<source>"` |
+| Update prices | **Webull connector** (`mcp__Webull__get_stock_snapshot`, ≤100 tickers a call; during market hours use `pre_close`) → `python3 tools/prices.py set-many "Webull close"`; fallback `python3 tools/prices.py fetch --all` (Yahoo Finance) |
 | Portfolio review | `python3 tools/portfolio.py` → table in `portfolio/watchlist.md` + `data/watchlist.csv` |
 | Industry comparison | skill `industry-comparison`, updates the peer table in `industries/<industry>/_industry.md` |
 

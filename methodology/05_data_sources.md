@@ -19,7 +19,7 @@
 | Pay, ownership, related parties | Proxy statement DEF 14A |
 | Insider trades | Form 4 on EDGAR |
 | Events, acquisitions, management changes | 8-K on EDGAR |
-| Share prices | Yahoo Finance daily close via `tools/prices.py fetch` (public chart endpoint, unofficial, no key); backup EODHD (`--source eodhd`, needs `EODHD_API_KEY`); or `tools/prices.py set` by hand |
+| Share prices | Webull connector in Claude sessions (`get_stock_snapshot`, then `tools/prices.py set-many`); scripts: Yahoo Finance daily close via `tools/prices.py fetch` (public chart endpoint, unofficial, no key); backup EODHD (`--source eodhd`, needs `EODHD_API_KEY`); or `tools/prices.py set` by hand |
 
 ## XBRL tags most used (us-gaap)
 

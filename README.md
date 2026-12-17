@@ -67,7 +67,7 @@ Buy price      = min( Intrinsic value × (1 − Margin of safety) ; Price for 20
 
 - **SEC EDGAR** (free): XBRL company facts for 10+ years of financials; filings for reading. Needs `data.sec.gov` and
   `www.sec.gov` allowed in the cloud environment.
-- **Prices:** Yahoo Finance daily close (`tools/prices.py fetch`, needs `query1.finance.yahoo.com` allowed; unofficial endpoint), EODHD as backup, or set by hand with `tools/prices.py set`.
+- **Prices:** Webull connector (in Claude sessions) first; Yahoo Finance daily close (`tools/prices.py fetch`, needs `query1.finance.yahoo.com` allowed; unofficial endpoint), EODHD as backup, or set by hand with `tools/prices.py set`.
 
 Ask Claude directly, for example:
 - "Research KO" → skill `research-company`

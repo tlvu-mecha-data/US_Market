@@ -6,7 +6,9 @@ description: Regular review of the watchlist and holdings - update prices, check
 # Portfolio review
 
 1. List tickers with `status` watch or hold: `grep -l "status: \(watch\|hold\)" industries/*/*/valuation.yaml`.
-2. Update prices: `python3 tools/prices.py fetch --all`. If it fails, use a close price from a reliable public source with
+2. Update prices: Webull connector first — `mcp__Webull__get_stock_snapshot` with all tickers comma-separated (≤100 per call),
+   category US_STOCK; if `trade_status` is RTH (market open) use `pre_close`, else `close`, dated the last completed session;
+   pipe `TICKER PRICE DATE` lines into `python3 tools/prices.py set-many "Webull close"`. Fallback: `python3 tools/prices.py fetch --all` (Yahoo). If it fails, use a close price from a reliable public source with
    `python3 tools/prices.py set`, or say clearly that prices are stale.
 3. For each ticker, check for a **new 10-K / 10-Q / 8-K / proxy** since `updated` (EDGAR submissions). If there is one: read it,
    log it in `notes.md`, judge the effect on the thesis, update `valuation.yaml` (skill `valuation`).

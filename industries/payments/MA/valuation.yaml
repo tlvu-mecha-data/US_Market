@@ -17,7 +17,7 @@ notes: "Tool test on real data. Not researched yet: assumptions are placeholders
 market:
   price: 642.64  # USD per share
   price_date: "2026-12-16"
-  price_source: "Yahoo Finance daily close"
+  price_source: "Webull close"
   diluted_shares_m: 906.0  # FY2025 weighted average diluted (SEC)
 
 # ---------------------- operating companies ----------------------

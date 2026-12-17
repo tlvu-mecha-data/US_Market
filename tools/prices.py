@@ -2,12 +2,17 @@
 """Update share prices in valuation.yaml files.
 
 Usage:
-    python3 tools/prices.py set KO 62.15 2026-12-17 "Nasdaq close"   # write one price by hand
+    python3 tools/prices.py set KO 62.15 2026-12-17 "Webull close"   # write one price
+    printf "KO 62.15 2026-12-17\nMSFT 480.10 2026-12-17\n" | python3 tools/prices.py set-many "Webull close"
     python3 tools/prices.py fetch KO MSFT                              # latest daily close from Yahoo Finance
     python3 tools/prices.py fetch --all                                # every hold / watch / researching company
     python3 tools/prices.py fetch --all --source eodhd                 # backup source
 
-Default source: Yahoo Finance's public chart endpoint (query1.finance.yahoo.com, no key). It is unofficial and may
+Preferred source: the Webull connector (owner's brokerage) inside a Claude session. Python can't call it, so Claude
+reads closes with mcp__Webull__get_stock_snapshot (up to 100 symbols per call; while trade_status is RTH, use
+pre_close = yesterday's close) and writes them with `set` or `set-many`.
+
+Script source for fetch: Yahoo Finance's public chart endpoint (query1.finance.yahoo.com, no key). It is unofficial and may
 change without notice; it is called once per ticker, slowly. While the market is open it returns the live price for
 today: this tool skips today's row until the regular session has closed, so only completed closes are written.
 Backup: EODHD end-of-day API (needs EODHD_API_KEY in the cloud environment settings, never in the repo or chat).
@@ -109,6 +114,8 @@ def main() -> int:
     s.add_argument("price", type=float)
     s.add_argument("date")
     s.add_argument("source", nargs="?", default="manual")
+    sm = sub.add_parser("set-many", help="read 'TICKER PRICE DATE' lines from stdin")
+    sm.add_argument("source", nargs="?", default="manual")
     f = sub.add_parser("fetch")
     f.add_argument("tickers", nargs="*")
     f.add_argument("--all", action="store_true")
@@ -121,6 +128,22 @@ def main() -> int:
             print(f"No folder for {a.ticker}", file=sys.stderr)
             return 1
         return 0 if write_price(p, a.price, a.date, a.source) else 1
+
+    if a.cmd == "set-many":
+        bad = 0
+        for line in sys.stdin:
+            parts = line.split()
+            if len(parts) < 3:
+                continue
+            t, price, date = parts[0].upper(), float(parts[1]), parts[2]
+            p = find_yaml(t)
+            if p and write_price(p, price, date, a.source):
+                print(f"  {t}: ${price:,.2f} ({date}) → {p.relative_to(ROOT)}")
+            else:
+                print(f"  {t}: no company folder, not written")
+                bad += 1
+        print("\nNext: python3 tools/portfolio.py")
+        return 1 if bad else 0
 
     tickers = active_tickers() if a.all else [t.upper() for t in a.tickers]
     for t in tickers:
