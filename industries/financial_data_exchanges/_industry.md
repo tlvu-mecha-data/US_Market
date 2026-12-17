@@ -236,7 +236,7 @@ continuing insurance business is better than this test shows; it needs its own c
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| CME | Deep dive suggested (1st) | — | this file |
+| CME | **Watch** (deep dive 2026-12-17; intrinsic $192) | $134 | [CME/research.md](CME/research.md) |
 | MCO | Deep dive suggested (2nd) | — | this file |
 | SPGI | Deep dive suggested (with MCO) | — | this file |
 | MSCI | Deep dive suggested | — | this file |

@@ -1,0 +1,72 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CME"
+name: "CME Group Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium: near-monopoly products, but volume swings, part of profit tied to interest rates, new competitors (FMX, crypto perpetuals), Class B governance
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + CME 10-K FY2025 (filed 2026-02-26), 10-Q Q3 2026 (filed 2026-10-23), 10-Ks FY2019/21/22/23 for collateral interest, DEF 14A 2026, 8-Ks 2026; Webull for price and insider trades"
+notes: "Deep dive 2026-12-17. Pays out more than it earns (GAAP), so the retained test is n/a: EPS (ex one-offs) still grew 11%/yr 2015-25 with no retained money. Wonderful business, price above our buy price."
+
+market:
+  price: 306.66            # USD per share, close 2026-12-17 (Webull snapshot after the close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 357.0  # 356.3m outstanding (Webull, after Q3 buybacks) + ~0.7m restricted-stock dilution (Q3 2026 diluted − basic) [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 3425      # five fixed-rate notes, $3,450m par (10-Q Q3 2026)
+  lease_liabilities: 284    # operating leases at 31 Dec 2025 (10-K FY2025 lease note) TODO: need Q3 2026 figure
+  cash: 2199                # excludes ~$155B of clearing members' cash collateral (performance bonds), which is theirs, not CME's
+  short_term_investments: 131
+  operating_cash_needed: 2330  # [Inference] CFTC rules make each exchange and the clearing house hold capital of 1 year of expenses (~$2.4B a year) and liquid assets of 6 months; we treat all corporate cash as needed, so no excess cash
+  minority_interest: 0
+  non_operating_assets: 0   # the 27% stake in S&P Dow Jones Indices is valued through its earnings (in net income), not added again
+
+# history: calendar fiscal years. net_income = net income attributable to CME Group. dividends = cash dividends paid
+# (regular + annual variable/special). buybacks_net = share repurchases (none 2015-2024).
+# d_and_a = depreciation and amortisation of own assets (excludes amortisation of purchased intangibles, which is in other_adjustments).
+# other_adjustments = + 77% of amortisation of purchased intangibles (non-cash, from buying CBOT/NYMEX/NEX; after the tax effect, same as the industry study)
+#                     − after-tax one-offs (2017 US tax reform gain ~$2,420m; 2021 OSTTRA formation + building gains ~$327m; 2025 OSTTRA sale gain ~$234m)
+#                     − cash paid for acquisitions (2018 NEX $1,795m).
+# Interest kept on members' cash collateral is left in each year here; it is normalised in assumptions.
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+history:
+  - {year: 2015, revenue: 3327, net_income: 1247, dividends: 1343, buybacks_net: 0, equity_end: 20552, d_and_a: 129, capex: 114, sbc: 61, other_adjustments: 77}
+  - {year: 2016, revenue: 3595, net_income: 1534, dividends: 1787, buybacks_net: 0, equity_end: 20341, d_and_a: 129, capex: 92, sbc: 66, other_adjustments: 74}
+  - {year: 2017, revenue: 3645, net_income: 4063, dividends: 1994, buybacks_net: 0, equity_end: 22412, d_and_a: 113, capex: 82, sbc: 58, other_adjustments: -2347}
+  - {year: 2018, revenue: 4309, net_income: 1962, dividends: 2150, buybacks_net: 0, equity_end: 25919, d_and_a: 119, capex: 117, sbc: 97, other_adjustments: -1695}
+  - {year: 2019, revenue: 4868, net_income: 2117, dividends: 1696, buybacks_net: 0, equity_end: 26129, d_and_a: 159, capex: 246, sbc: 73, other_adjustments: 242}
+  - {year: 2020, revenue: 4884, net_income: 2106, dividends: 2110, buybacks_net: 0, equity_end: 26320, d_and_a: 153, capex: 198, sbc: 96, other_adjustments: 240}
+  - {year: 2021, revenue: 4690, net_income: 2637, dividends: 2189, buybacks_net: 0, equity_end: 27399, d_and_a: 148, capex: 127, sbc: 75, other_adjustments: -144}
+  - {year: 2022, revenue: 5019, net_income: 2691, dividends: 2634, buybacks_net: 0, equity_end: 26879, d_and_a: 135, capex: 90, sbc: 84, other_adjustments: 175}
+  - {year: 2023, revenue: 5579, net_income: 3226, dividends: 3236, buybacks_net: 0, equity_end: 26738, d_and_a: 126, capex: 76, sbc: 83, other_adjustments: 175}
+  - {year: 2024, revenue: 6130, net_income: 3526, dividends: 3584, buybacks_net: 0, equity_end: 26487, d_and_a: 115, capex: 94, sbc: 90, other_adjustments: 171}
+  - {year: 2025, revenue: 6521, net_income: 4072, dividends: 3933, buybacks_net: 266, equity_end: 28728, d_and_a: 108, capex: 84, sbc: 95, other_adjustments: -62}
+  - {year: 2026, revenue: 6972, net_income: 4416, dividends: 4086, buybacks_net: 2015, equity_end: 26560, d_and_a: 109, capex: 94, sbc: 100, other_adjustments: -62}   # TTM Q3 2026
+
+assumptions:
+  normalized_owner_earnings: 3890  # [Inference] average of FY2025 (3,745) and TTM (4,034). Each = net income + 77% of purchased-intangible amortisation − OSTTRA gain − acquisitions at the 10-year average ($180m/yr: NEX $1.8B in 2018 / 10) − interest kept on members' collateral above a normal $300m a year pre-tax [Guess] (it was $411m in 2025, $482m TTM, ~$0 in the zero-rate years 2020-21). Capex ≈ D&A, so no other adjustment.
+  normalize_years: 2
+  maintenance_capex_factor: 1.0  # capex ran below D&A in 2021-TTM ($76-94m vs $108-148m); 2026 guide $85m (10-K FY2025)
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.07              # [Guess] revenue +7.0%/yr 2015-25 (volume +7%/yr, rate per contract ~flat); EPS ex one-offs +11%/yr, helped by the NEX deal and rates. Trimmed: no help from rates or margins from here.
+  growth_6_10:                  # blank → 5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:            # needs almost no capital; use payout_ratio
+  payout_ratio: 0.95            # [Inference] OE already deducts capex and acquisitions; CME paid out 96-103% of net income 2020-2025
+  holding_years: 5
+  exit_ev_oe: 20                # [Guess] P/E ranged ~19x (2022 low) to ~27x (2019) over 2016-2026; we pick near the low end
+  target_return: 0.20
+  margin_of_safety:             # blank → 30% (medium risk)
+  buy_price_override:
