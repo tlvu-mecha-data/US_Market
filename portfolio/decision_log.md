@@ -134,6 +134,19 @@ Format:
 - What would prove me wrong: ratings losing share or a ratings scandal; MA ARR or Market Intelligence growth below ~5% (AI);
   another large share-funded deal (SPGI).
 - Review on: after the FY2026 10-Ks (Feb 2027), or if either price falls below ~$250.
+
+## 2026-12-17 — MSCI — Watch
+- Price: $630.51 (Webull close 2026-12-17)  Buy price: **$182**  Intrinsic value: $261 (30% MOS → $182; 20%-return price $194)
+- Thesis: owns the MSCI World / EM / ACWI benchmarks; licences + a slice of $2.9T of ETF assets; 55% operating margin,
+  95% subscription retention, revenue ×2.9 in ten years. Only big name in the industry that passes the per-share retained
+  test ($0.26–0.28), helped by debt (on all capital incl. new debt ~$0.12). Founder-CEO owns 3%.
+- Price: EV/OE 45× (OE yield 2.2%), dearest of CME/MCO/SPGI/MSCI. Normalised OE $1.16B (avg FY2025/FY2026E), growth 10%,
+  exit 22×, payout 95% [guesses].
+- Biggest risk: bear market cuts asset-based fees (~25% of revenue) while debt is 3.2× EBITDA; fee pressure from BlackRock
+  (10.8% of revenue, repriced to 2035); CEO succession (Fernandez 67, President retired 2026).
+- What would prove me wrong: Index retention < 94% or organic subscription growth < 5% for a year; another large ETF
+  issuer switching index provider; leverage > 4×.
+- Review on: after the FY2026 10-K (Feb 2027), or if the price falls below ~$350.
 ## 2026-12-17 — CBOE — Watch
 - Price: $364.22 (Webull close 2026-12-17)  Buy price: **$147**  Intrinsic value: $210 base (bear $154, bull $270); 20%-return price $163
 - Thesis: exclusive US licence for S&P 500 index options (SPX, extended to 2051 in Sept 2026) and owns VIX; index options are
