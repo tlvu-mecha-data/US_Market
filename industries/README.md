@@ -33,7 +33,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `apparel_luxury` | Apparel, footwear and luxury | neutral | Operating | Luxury brands keep pricing power; mass apparel fights fashion risk and tariffs. |
 | `autos` | Autos and parts | headwind | Operating | Costly shift to electric cars, tariffs, unions and Chinese competition. Dealers and parts retailers differ. |
 | `aerospace_defense` | Aerospace and defense | tailwind | Operating | Rising defense budgets and air travel growth; long-lived aftermarket revenue. |
-| `industrial_machinery` | Machinery (grid gear is in `electrical_equipment`) | tailwind | Operating | Electrification, grid upgrades and data center power demand. Cyclical. |
+| `industrial_machinery` | Machinery (grid gear is in `electrical_equipment`) | tailwind | Operating | Reshoring, automation and infrastructure spending. Cyclical. |
 | `electrical_equipment` | Electrical equipment and grid gear | tailwind | Operating | Grid upgrades, electrification and data center power demand; long backlogs. Cyclical with industrial capex. |
 | `transportation` | Railroads, trucking, airlines and logistics | neutral | Operating | Railroads are near-monopolies; trucking and airlines are brutal and cyclical. |
 | `building_construction` | Building products, construction and engineering | tailwind | Operating | Infrastructure spending, reshoring and housing shortage. Cyclical with housing and rates. |
