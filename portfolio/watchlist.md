@@ -14,12 +14,13 @@ _Generated 2026-12-17 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | [AXP](../industries/payments/AXP/research.md) | payments | tailwind | $298.17 | 2026-12-17 | $286.15 | **$163.80** | 82.0% above | 5.1% | 36.9% | 45.9% | P/B 5.85x | 2026-12-17 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $233.41 | **$163.39** | 156.4% above | 1.7% | 50.5% | — | EV/OE 37.0x | 2026-12-17 |
 |  | [MA](../industries/payments/MA/research.md) | payments | tailwind | $642.64 | 2026-12-16 | $335.99 | **$235.19** | 173.2% above | 0.3% | 189.9% | — | EV/OE 41.2x | 2026-12-17 |
 
 ### Too hard / rejected (with a file)
 
-[AXP](../industries/payments/AXP/research.md) (Too hard), [PYPL](../industries/payments/PYPL/research.md) (Too hard)
+[PYPL](../industries/payments/PYPL/research.md) (Too hard)
 
 ✅ = price is at or below the buy price → reread the thesis, check the news, then decide.
 <!-- AUTO_TABLE:END -->
