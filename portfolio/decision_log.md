@@ -55,8 +55,21 @@ Format:
 - What would prove me wrong: orders lifted quickly with no growth limits, and the stock falls toward $164 meanwhile.
 - Review on: 2027-10-01 (or the day an 8-K/10-K says the orders were terminated)
 
+## 2026-12-17 — PYPL — Too hard
+- Price: $54.24 (2026-12-17 close)  Buy price: none (reference $29)  Intrinsic value: $52 (base; $30–$79 by assumption)
+- Thesis: cheap (P/E 10×, EV/owner earnings 14×, buying back ~7% of shares a year) but the high-margin core, the PayPal
+  checkout button, is flat and paying merchants to stay while Apple Pay, Shop Pay and click-to-pay take share. Growth now
+  comes from low-margin processing (Braintree), Venmo and credit. Retained earnings test fails ($0.09 per $1 per share,
+  2021–TTM). Third CEO in three years; securities suits over branded-checkout statements. We can't estimate 2031 earnings
+  within a useful range (rule 2).
+- Biggest risk (of this call): missing a turnaround bought at 10× earnings — Stripe/Advent offered ~$60.50 in 2026.
+- What would prove me wrong: branded checkout growing ≥5% for four straight quarters with a stable take rate, TM$ ex-interest
+  growing ≥6%, new management meeting guidance for two years.
+- Review on: 2028-02-15 (after the FY2027 10-K), or sooner if branded checkout re-accelerates.
+
 ## 2026-12-17 — AXP — Watch (changed from Too hard, same day)
 - Price: $298.17  Buy price: $164  Intrinsic value: $286
 - Murphy chose Watch over Too hard on the decision card: keep AXP on the buy price list despite the open Fed/OCC AML orders
   (an override of bank gate 1). Check the orders' status before any buy; move to Too hard if regulators restrict growth.
 - Review on: 2027-10-01
+

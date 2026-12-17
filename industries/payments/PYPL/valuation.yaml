@@ -1,0 +1,176 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PYPL"
+name: "PayPal Holdings, Inc."
+industry: "payments"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: too_hard           # researching | watch | hold | too_hard | rejected
+too_hard_reason: "Can't predict earnings 5-10 years out: branded checkout (the profit engine) is stalling against Apple Pay, Shop Pay and card networks; 3rd CEO in 3 years mid-turnaround; retained earnings test fails ($0.09 per $1 per share, 2021-TTM); securities suits over 2027-target statements. Reference buy price only: $29."
+risk: high                 # high (40% MOS): eroding moat, management turnover, credit book, rate-sensitive interest income
+tailwind: tailwind         # industry is tailwind; PayPal's own position is a headwind [Inference]
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + PayPal 10-K FY2025 (filed 2026-02-03), 10-Q Q3 2026 (filed 2026-10-27), 8-Ks 2026, DEF 14A 2026; Webull price"
+notes: "Deep dive 2026-12-17. Too hard. Valuation kept as a reference so we know what price would matter if the business stabilises. Net income = NetIncomeLoss (no minority interest)."
+
+market:
+  price: 54.24             # USD per share, close 2026-12-17 (market closed when pulled)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 840.0  # 830.7m outstanding at 2026-10-21 (10-Q cover) + ~9m RSU dilution (Q3 diluted 858 vs basic 849) [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2533    # DebtCurrent (notes due within a year + other)
+  long_term_debt: 10939
+  lease_liabilities: 768   # operating lease liability
+  cash: 13337              # "cash, cash equivalents, and investments" excluding customer funds ($38.4B) and strategic investments (10-Q MD&A)
+  short_term_investments: 0   # included in cash above
+  operating_cash_needed: 3400 # ~10% of revenue: regulated subsidiaries must hold liquid assets; company says "not all of our cash is available" [Guess]
+  minority_interest: 0
+  non_operating_assets: 865   # strategic investments $1.73B at 50% (private stakes, marked through income) [Guess]
+
+# Yearly history. equity_end = total stockholders' equity at year end. ROE uses the PREVIOUS year's equity_end.
+# buybacks_net = repurchases minus proceeds from shares issued. other_adjustments = minus acquisitions (cash paid)
+# and minus/plus strategic investment gains/losses after 21% tax (not owner earnings).
+# capex = purchases of property and equipment (includes capitalised software).
+history:
+  - year: 2015
+    revenue: 9248
+    net_income: 1228
+    dividends: 0
+    buybacks_net: -75
+    equity_end: 13759
+    d_and_a: 608
+    capex: 722
+    sbc: 346
+    other_adjustments: 0
+  - year: 2016
+    revenue: 10842
+    net_income: 1401
+    dividends: 0
+    buybacks_net: 886
+    equity_end: 14712
+    d_and_a: 724
+    capex: 669
+    sbc: 438
+    other_adjustments: -19  # acquisitions 19
+  - year: 2017
+    revenue: 13094
+    net_income: 1795
+    dividends: 0
+    buybacks_net: 862
+    equity_end: 15994
+    d_and_a: 805
+    capex: 667
+    sbc: 733
+    other_adjustments: -323  # acquisitions 323 (TIO, Swift)
+  - year: 2018
+    revenue: 15451
+    net_income: 2057
+    dividends: 0
+    buybacks_net: 3376
+    equity_end: 15386
+    d_and_a: 776
+    capex: 823
+    sbc: 853
+    other_adjustments: -2193  # iZettle etc. 2,124; strategic gain 87 pre-tax
+  - year: 2019
+    revenue: 17772
+    net_income: 2459
+    dividends: 0
+    buybacks_net: 1273
+    equity_end: 16885
+    d_and_a: 912
+    capex: 704
+    sbc: 1021
+    other_adjustments: -234  # acquisitions 70; strategic gain 208
+  - year: 2020
+    revenue: 21454
+    net_income: 4202
+    dividends: 0
+    buybacks_net: 1498
+    equity_end: 20019
+    d_and_a: 1189
+    capex: 866
+    sbc: 1376
+    other_adjustments: -5121  # Honey 3,609; strategic gain 1,914 (mostly unrealised)
+  - year: 2021
+    revenue: 25371
+    net_income: 4169
+    dividends: 0
+    buybacks_net: 3211
+    equity_end: 21727
+    d_and_a: 1265
+    capex: 908
+    sbc: 1376
+    other_adjustments: -2799  # Paidy 2,763; strategic gain 46
+  - year: 2022
+    revenue: 27518
+    net_income: 2419
+    dividends: 0
+    buybacks_net: 4056
+    equity_end: 20274
+    d_and_a: 1317
+    capex: 706
+    sbc: 1261
+    other_adjustments: 240  # strategic loss 304 added back
+  - year: 2023
+    revenue: 29771
+    net_income: 4246
+    dividends: 0
+    buybacks_net: 4875
+    equity_end: 21051
+    d_and_a: 1072
+    capex: 623
+    sbc: 1475
+    other_adjustments: -159  # strategic gain 201
+  - year: 2024
+    revenue: 31797
+    net_income: 4147
+    dividends: 0
+    buybacks_net: 5952
+    equity_end: 20417
+    d_and_a: 1032
+    capex: 683
+    sbc: 1230
+    other_adjustments: 225  # strategic loss 285 added back
+  - year: 2025
+    revenue: 33172
+    net_income: 5233
+    dividends: 130
+    buybacks_net: 5935
+    equity_end: 20256
+    d_and_a: 963
+    capex: 852
+    sbc: 1002
+    other_adjustments: -128  # strategic gain 162
+  - year: 2026              # TTM to 30 Sep 2026 (FY2025 - 9M 2025 + 9M 2026)
+    revenue: 34295
+    net_income: 4727
+    dividends: 500
+    buybacks_net: 5951
+    equity_end: 19483
+    d_and_a: 969
+    capex: 794
+    sbc: 977
+    other_adjustments: 18  # TTM to 30 Sep 2026: strategic loss 88 added back (+70), acquisitions 122 (-52)
+
+assumptions:
+  normalized_owner_earnings: 3570   # [Inference] avg OE FY2025 (4,247), TTM (3,913) and FY2026 from guidance (GAAP EPS ~$5.07 -> ~3,755) = 3,972, minus 400 = ~half the 10-yr avg acquisition spend (0.9B/yr; none 2022-2025)
+  normalize_years: 2
+  maintenance_capex_factor: 0.85    # capex ran 0.55-0.9x D&A since 2022 (D&A includes amortisation of bought intangibles) [Guess]
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03              # [Guess] TM$ ex-interest +3% Q3 2026, branded checkout ~flat, interest on balances falling with rates, $1.5B cost programme partly reinvested
+  growth_6_10: 0.02
+  terminal_growth: 0.02         # [Guess] below the 3% default: share loss in checkout
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95            # [Inference] pays out >100% of profit in buybacks; OE already net of acquisitions
+  holding_years: 5
+  exit_ev_oe: 10                # [Guess] P/E 9-15x since 2024; a business losing share does not re-rate
+  target_return: 0.20
+  margin_of_safety:             # blank -> 40% (high risk)
+  buy_price_override:
