@@ -102,10 +102,12 @@ def quality(rows: list[dict], years: int = 5) -> dict:
         gain = g(window[-1], "net_income") - g(window[0], "net_income")
         earned = sum(g(r, "net_income") for r in window[:-1])
         # Below ~10% of earnings kept, the ratio is noise: the company paid out nearly everything.
-        meaningful = retained > 0 and earned > 0 and retained / earned >= 0.10
+        start_ni = g(window[0], "net_income")
+        meaningful = retained > 0 and earned > 0 and retained / earned >= 0.10 and start_ni > 0
         ret_test = {
             "from": window[0]["year"], "to": window[-1]["year"],
             "retained": retained, "gain": gain, "kept_share": retained / earned if earned > 0 else None,
+            "start_loss": start_ni <= 0,
             "return": gain / retained if meaningful else None,
         }
     return {"roe_rows": roe, "roe_avg": roe_avg, "roe_years": len(recent), "payout": payout, "retained_test": ret_test}
@@ -133,7 +135,9 @@ def quality_md(q: dict, warnings: list[str]) -> list[str]:
     if t:
         L.append(f"\nRetained earnings test {t['from']}–{t['to']}: retained {num(t['retained'])}, "
                  f"net income grew {num(t['gain'])} → ")
-        if t["return"] is None and t["retained"] <= 0:
+        if t["return"] is None and t.get("start_loss"):
+            L[-1] += "**n/a**: the window starts in a loss year, so the gain in earnings is not a fair measure."
+        elif t["return"] is None and t["retained"] <= 0:
             L[-1] += ("**n/a**: the company paid out more than it earned (buybacks/dividends funded partly from cash or debt), "
                       "so nothing was retained to test.")
         elif t["return"] is None:
@@ -434,8 +438,24 @@ def load(path: pathlib.Path) -> dict:
     return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
 
 
+def quality_only(data: dict) -> tuple[dict, str]:
+    """For a company held or tracked without a buy price (skip_valuation: "<reason>")."""
+    q = quality(data.get("history") or [])
+    warnings: list[str] = []
+    body = quality_md(q, warnings)
+    res = {"ticker": data.get("ticker"), "type": "not_valued", "price": float((data.get("market") or {}).get("price") or 0),
+           "roe_avg": q["roe_avg"], "payout": q["payout"],
+           "retained_earnings_return": (q["retained_test"] or {}).get("return"), "not_valued": data["skip_valuation"]}
+    L = [f"# {data.get('ticker')} — Not valued\n", f"Reason: {data['skip_valuation']}\n"]
+    if warnings:
+        L += ["> **Warnings:**"] + [f"> - {w}" for w in warnings] + [""]
+    return res, "\n".join(L + body)
+
+
 def value(path: pathlib.Path) -> tuple[dict, str]:
     data = load(path)
+    if data.get("skip_valuation"):
+        return quality_only(data)
     return value_financial(data) if data.get("type") == "financial" else value_operating(data)
 
 
