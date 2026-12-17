@@ -13,6 +13,9 @@ import pandas as pd
 
 # (sic_from, sic_to, slug, name, wind, too_hard, kind, why)
 RULES: list[tuple[int, int, str, str, int, bool, str, str]] = [
+    # Narrow codes first: the first matching rule wins.
+    (4922, 4922, "pipelines", "Natural gas pipelines and midstream", 0, False, "normal", "Toll road assets with long contracts."),
+    (6321, 6321, "accident_health_insurance", "Accident, health and supplemental insurance", 0, False, "insurer", "Steady premiums; long-dated claims."),
     (100, 999, "agriculture", "Agriculture", 0, False, "normal", "Crop and livestock prices swing."),
     (1000, 1099, "metals_mining", "Metals mining", 0, True, "normal", "Commodity price taker; results follow metal prices."),
     (1220, 1241, "coal", "Coal", -2, True, "normal", "Structural decline in power generation use."),
@@ -98,7 +101,7 @@ RULES: list[tuple[int, int, str, str, int, bool, str, str]] = [
     (6111, 6111, "gse", "Government sponsored lenders", 0, True, "bank", "Policy risk dominates."),
     (6140, 6159, "consumer_finance", "Consumer and commercial lenders", 0, False, "bank", "Credit cycle."),
     (6160, 6169, "mortgage_finance", "Mortgage lenders", -1, True, "bank", "Rate and housing cycle."),
-    (6170, 6199, "financial_services", "Other financial services (cards, exchanges)", 1, False, "normal", "Digital payments, data and trading volumes."),
+    (6170, 6199, "specialty_finance", "Specialty and consumer finance", 0, False, "bank", "Credit cycle."),
     (6200, 6221, "brokers_exchanges", "Brokers, exchanges and trading", 1, False, "normal", "Rising retail investing, data fees."),
     (6280, 6299, "asset_managers", "Asset managers", 0, False, "normal", "Fee pressure vs. private markets growth."),
     (6310, 6319, "life_insurance", "Life insurance", 0, True, "insurer", "Opaque long-dated liabilities."),
@@ -201,7 +204,7 @@ FOLDER = {
     "grocery": "retail", "auto_retail": "retail", "apparel_retail": "retail", "home_electronics_retail": "retail",
     "restaurants": "restaurants_leisure", "specialty_retail": "retail", "ecommerce": "retail", "banks": "banks",
     "payments_fintech": "payments", "gse": "banks", "consumer_finance": "banks", "mortgage_finance": "banks",
-    "financial_services": "payments", "brokers_exchanges": "asset_managers_brokers",
+    "financial_services": "payments", "specialty_finance": "banks", "accident_health_insurance": "insurance", "brokers_exchanges": "asset_managers_brokers",
     "asset_managers": "asset_managers_brokers", "life_insurance": "insurance",
     "health_insurance": "healthcare_services", "pc_insurance": "insurance", "specialty_insurance": "insurance",
     "insurance_brokers": "insurance", "real_estate": "real_estate", "holding_companies": "conglomerates",

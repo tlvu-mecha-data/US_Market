@@ -26,7 +26,7 @@ EXCHANGES = ["NYSE", "Nasdaq", "CBOE"]
 WIND_ORDER = {"tailwind": 0, "neutral": 1, "headwind": 2}
 
 # SIC codes that are not operating businesses (funds, SPACs, shells, trusts of securities).
-NON_OPERATING_SIC = {6770, 6722, 6726, 6799, 6798, 9995}
+NON_OPERATING_SIC = {0, 6221, 6770, 6722, 6726, 6799, 6798, 9995}
 # 6798 is REITs: those are operating real estate, handled below, not here.
 NON_OPERATING_SIC.discard(6798)
 
@@ -73,7 +73,8 @@ def classify() -> pd.DataFrame:
     t = sec_client.tickers()
     t = t[t.exchange.isin(EXCHANGES)].copy()
     # One row per company; keep every share class ticker in a column.
-    t["_rank"] = t.ticker.str.len() + t.ticker.str.contains(r"[-.]").astype(int) * 10
+    # SEC lists a company's main ticker first.
+    t["_rank"] = range(len(t))
     t = t.sort_values(["cik", "_rank"])
     classes = t.groupby("cik").ticker.apply(lambda s: " ".join(s))
     t = t.drop_duplicates("cik").drop(columns="_rank").set_index("cik")
@@ -109,7 +110,14 @@ def classify() -> pd.DataFrame:
 
     df = df.join(sizes(), on="cik")
     df["foreign_filer"] = df.annual_form.isin(["20-F", "40-F"])
-    df["size_key"] = df.public_float.fillna(df.revenue.fillna(0) / 3)
+    # Public float tags are often off by 1,000x; drop values that can't be right.
+    bad = (df.public_float > 5e12) | ((df.public_float > 100 * df.revenue) & (df.public_float > 5e10))
+    bad |= (df.public_float > 5e10) & (df.public_float > 1000 * df.net_income.abs())
+    df.loc[bad, "public_float"] = float("nan")
+    # Same for revenue tagged 1,000x too big.
+    bad_rev = (df.revenue > 1e11) & (df.net_income.abs() < df.revenue / 1000)
+    df.loc[bad_rev, "revenue"] = float("nan")
+    df["size_key"] = df.revenue.fillna(df.public_float / 3).fillna(0)
     return df.sort_values(["folder", "size_key"], ascending=[True, False])
 
 
@@ -126,8 +134,8 @@ def write(df: pd.DataFrame):
         lines = [f"# {f.folder_name}: companies", "",
                  f"Generated {today} by `python3 -m screen.classify_all`. {len(g)} companies on NYSE/Nasdaq. "
                  f"Wind (first pass): {f.wind}.", "",
-                 "Sorted biggest first by public float (market value held by outsiders, from the last annual report). "
-                 "Revenue and net income are the latest full year in SEC data. "
+                 "Sorted biggest first by revenue (latest full year in SEC data; companies with no revenue tag are "
+                 "placed by public float, the market value held by outsiders at the last annual report). "
                  "'How' says whether the industry came from the SEC code or a hand fix. "
                  "Profit < 0 means a loss.", ""]
         for sub, gg in sorted(g.groupby("sub_industry"), key=lambda x: -x[1].size_key.sum()):

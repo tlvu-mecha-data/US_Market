@@ -92,3 +92,169 @@ OC,building_construction,Building products,roofing and insulation
 BLDR,building_construction,Building products,building materials supplier
 ADP,software,Payroll and HR software,payroll and HR
 PAYX,software,Payroll and HR software,payroll and HR
+SOFI,banks,Specialty and consumer finance,online bank
+UPST,banks,Specialty and consumer finance,online lender
+EEFT,payments,Payment processors and fintech,money transfer and ATMs
+CRCL,payments,Payment processors and fintech,stablecoin issuer
+WU,payments,Payment processors and fintech,money transfer
+CPAY,payments,Payment processors and fintech,business payments
+FOUR,payments,Payment processors and fintech,payment processing
+FISV,payments,Payment processors and fintech,payment processing
+PAYO,payments,Payment processors and fintech,cross-border payments
+FLYW,payments,Payment processors and fintech,cross-border payments
+MQ,payments,Payment processors and fintech,card issuing platform
+RPAY,payments,Payment processors and fintech,payment processing
+BUR,asset_managers_brokers,Investment banks and advisers,litigation finance
+PWP,asset_managers_brokers,Investment banks and advisers,investment bank
+MSTR,unassigned,Crypto miners and bitcoin treasuries,bitcoin treasury company
+CLSK,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+HIVE,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+MARA,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+RIOT,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+IREN,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner and AI data centers
+CORZ,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner and AI data centers
+CIFR,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+HUT,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+WULF,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+BTBT,unassigned,Crypto miners and bitcoin treasuries,bitcoin miner
+BMNR,unassigned,Crypto miners and bitcoin treasuries,ether treasury company
+SBET,unassigned,Crypto miners and bitcoin treasuries,ether treasury company
+MELI,internet_platforms,E-commerce and cloud,Latin American e-commerce and payments
+BABA,internet_platforms,E-commerce and cloud,Chinese e-commerce and cloud
+PDD,internet_platforms,E-commerce and cloud,Chinese e-commerce
+CSGP,internet_platforms,Online marketplaces and travel,real estate listings and data
+Z,internet_platforms,Online marketplaces and travel,real estate listings
+RDDT,internet_platforms,Social media,social media
+CARG,internet_platforms,Online marketplaces and travel,car listings
+UPWK,internet_platforms,Online marketplaces and travel,freelance marketplace
+TEL,tech_hardware,Electronic components,connectors and sensors
+FAST,business_services,Industrial distribution,industrial distribution
+CDW,it_services,IT resellers and services,IT reseller
+ACN,it_services,IT consulting,IT consulting
+FICO,software,Application software,credit scores and decision software
+AKAM,software,Infrastructure software,content delivery and security
+DPZ,restaurants_leisure,Restaurants,pizza chain
+QXO,building_construction,Building products,building products distribution
+FTAI,aerospace_defense,Aerospace,jet engine leasing and parts
+ARMK,business_services,Food and facility services,food services
+HOG,autos,Motorcycles and recreational vehicles,motorcycles
+MCFT,restaurants_leisure,Leisure products,boats
+MBUU,restaurants_leisure,Leisure products,boats
+BC,restaurants_leisure,Leisure products,boats
+HAS,restaurants_leisure,Leisure products,toys
+MAT,restaurants_leisure,Leisure products,toys
+GBX,industrial_machinery,Rail cars,rail cars
+TRN,industrial_machinery,Rail cars,rail cars
+GRMN,tech_hardware,Consumer electronics,GPS and wearables
+ONTO,semiconductors,Chip equipment,chip inspection equipment
+BKR,energy,Oilfield services and equipment,oilfield services and LNG equipment
+FTI,energy,Oilfield services and equipment,subsea oil equipment
+COHR,tech_hardware,Optical components,lasers and optical networking
+TRMB,tech_hardware,Instruments,positioning hardware and software
+KEYS,tech_hardware,Instruments,electronic test equipment
+ZBRA,tech_hardware,Instruments,barcode and mobile computers
+AMCR,materials,Packaging,packaging
+BALL,materials,Packaging,cans
+CCK,materials,Packaging,cans
+BWXT,aerospace_defense,Defense,naval nuclear reactors
+PANW,software,Security software,network security
+FTNT,software,Security software,network security
+IBM,software,Infrastructure software,most profit from software and mainframes
+QCOM,semiconductors,Chip designers,phone and auto chips
+AYI,electrical_equipment,Power and grid equipment,lighting and building controls
+ENS,electrical_equipment,Power and grid equipment,industrial batteries
+QS,autos,Auto parts,EV batteries
+WDAY,software,Application software,HR and finance software
+ZS,software,Security software,cloud security
+VRSN,software,Infrastructure software,domain name registry
+IOT,software,Application software,fleet IoT software
+DOCS,software,Application software,doctor network software
+OTEX,software,Application software,content software
+PEGA,software,Application software,workflow software
+RNG,software,Application software,cloud phone software
+FIVN,software,Application software,contact center software
+GDDY,software,Infrastructure software,web domains and hosting
+ZM,software,Application software,video meetings
+DOCN,software,Infrastructure software,cloud hosting
+IONQ,tech_hardware,Quantum computing,quantum computers
+QBTS,tech_hardware,Quantum computing,quantum computers
+RGTI,tech_hardware,Quantum computing,quantum computers
+AFL,insurance,Accident and health insurance,supplemental insurance
+PFG,insurance,Life insurance and retirement,retirement and life insurance
+UNM,insurance,Accident and health insurance,disability insurance
+CNO,insurance,Life insurance and retirement,life and health insurance
+NTRA,life_science_tools,Diagnostics labs,genetic testing
+GH,life_science_tools,Diagnostics labs,cancer blood tests
+VCYT,life_science_tools,Diagnostics labs,genomic diagnostics
+GRAL,life_science_tools,Diagnostics labs,cancer blood tests
+TEM,life_science_tools,Diagnostics labs,AI and genetic testing
+HWM,aerospace_defense,Aerospace,jet engine parts
+GLW,tech_hardware,Electronic components,specialty glass and optical fiber
+CSL,building_construction,Building products,roofing
+JHX,building_construction,Building products,siding
+WMS,building_construction,Building products,drainage pipes
+MHK,building_construction,Building products,flooring
+TILE,building_construction,Building products,carpet tiles
+AIN,industrial_machinery,Industrial machinery,paper machine fabrics
+SHW,materials,Paints and coatings,paint maker with own stores
+FSLR,electrical_equipment,Solar,solar panels
+ENPH,electrical_equipment,Solar,solar inverters
+JKS,electrical_equipment,Solar,solar panels
+SEDG,electrical_equipment,Solar,solar inverters
+RUN,electrical_equipment,Solar,home solar
+VIAV,tech_hardware,Instruments,network test equipment
+OSIS,tech_hardware,Instruments,security scanners
+CEVA,semiconductors,Chip designers,chip IP licensing
+FLUT,restaurants_leisure,Betting and casinos,online betting
+DKNG,restaurants_leisure,Betting and casinos,online betting
+DJT,media_entertainment,Media and entertainment,social media
+NIQ,business_services,Research and data,consumer data
+RGLD,materials,Gold and metals royalties,gold royalties
+TKO,media_entertainment,Media and entertainment,UFC and WWE
+WMG,media_entertainment,Media and entertainment,music label
+GEO,business_services,Government services,prisons and detention
+GE,aerospace_defense,Aerospace,jet engines
+OTIS,industrial_machinery,Industrial machinery,elevators
+CTAS,business_services,Uniforms and facility services,uniform rental
+SE,internet_platforms,E-commerce and cloud,Southeast Asian e-commerce and games
+TCOM,internet_platforms,Online marketplaces and travel,online travel
+AER,transportation,Aircraft leasing,aircraft leasing
+GLP,energy,Fuel distribution,fuel distribution
+WKC,energy,Fuel distribution,fuel distribution
+ANDE,food_household,Agribusiness,grain trading
+LKQ,autos,Auto parts,auto parts distribution
+CAR,transportation,Car rental,car rental
+HTZ,transportation,Car rental,car rental
+R,transportation,Trucking and logistics,truck leasing and logistics
+IEP,conglomerates,Diversified holding companies,Icahn holding company
+HLF,food_household,Household and personal products,nutrition products
+NUS,food_household,Household and personal products,personal care products
+FTRE,life_science_tools,Drug trial services,clinical trial services
+AVTR,life_science_tools,Life science tools,lab supplies
+BRKR,life_science_tools,Life science tools,scientific instruments
+NOV,energy,Oilfield services and equipment,drilling equipment
+WFRD,energy,Oilfield services and equipment,oilfield services
+SLGN,materials,Packaging,packaging
+GEF,materials,Packaging,industrial packaging
+MKSI,semiconductors,Chip equipment,chip equipment parts
+RXT,it_services,IT services,cloud hosting services
+PLTK,media_entertainment,Video games,mobile games
+NTES,media_entertainment,Video games,video games
+GT,autos,Auto parts,tires
+NWL,food_household,Household and personal products,consumer products
+DOLE,food_household,Packaged food,fresh produce
+CXW,business_services,Government services,prisons and detention
+CSIQ,electrical_equipment,Solar,solar panels and storage
+ARRY,electrical_equipment,Solar,solar trackers
+FLNC,electrical_equipment,Power and grid equipment,battery storage
+WHR,building_construction,Home products and appliances,home appliances
+AOS,building_construction,Home products and appliances,water heaters
+ENR,food_household,Household and personal products,consumer batteries
+SPB,food_household,Household and personal products,consumer products
+OKE,energy,Natural gas pipelines and midstream,pipelines
+LNG,energy,Natural gas pipelines and midstream,LNG export
+CQP,energy,Natural gas pipelines and midstream,LNG export
+VG,energy,Natural gas pipelines and midstream,LNG export
+GDRX,internet_platforms,Online marketplaces and travel,drug price marketplace
+CARS,internet_platforms,Online marketplaces and travel,car listings
+NXT,electrical_equipment,Solar,solar trackers
