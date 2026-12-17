@@ -95,6 +95,9 @@ assumptions:
 #   exit_pb: 1.3
 #   discount_rate: 0.10
 #   terminal_growth: 0.03
+#   eps_normalized:             # optional: with growth_1_5, use a two-stage earnings model instead of one-stage P/B
+#   growth_1_5:                 # optional: EPS growth years 1–5 (for fast growers like AXP)
+#   growth_6_10:                # optional: blank → average of growth_1_5 and terminal_growth
 #   holding_years: 5
 #   target_return: 0.20
 #   margin_of_safety:

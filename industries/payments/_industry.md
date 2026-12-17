@@ -171,6 +171,10 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
    SBC; passes both retained tests (company 104%, per share 30%). But it is a lender: it borrows ~$56B and carries credit
    losses, so it must be valued like a bank (P/B and ROE, `methodology/06_banks.md`) and stress-tested for a recession. Buffett
    has owned it since 1991 [Reference], which is a useful check, not a reason.
+   **Deep dive 2026-12-17 (`AXP/research.md`):** the business is as good as it looked (ROE 36–38%, survives a Wells Fargo
+   style stress test easily), but the retained test per share is ~16% from any normal start year (30% only from the 2020
+   trough), and the Fed/OCC AML cease-and-desist orders of October 2026 are still open, so it fails bank gate 1 → **Too hard
+   for now**, buy price $164 kept for when the orders end.
 
 ### Watch, not now
 
@@ -215,9 +219,14 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 |---|---|---|---|
 | V | **Watch** (deep dive 2026-12-17) | **$163** (intrinsic $233, price $419) | `V/` |
 | MA | **Watch** (deep dive 2026-12-17) | **$235** (intrinsic $336, price $643) | `MA/` |
+<<<<<<< HEAD
 | AXP | Deep dive suggested (next), financial valuation | — | not started |
 | PYPL | **Too hard** (deep dive 2026-12-17) | none (reference $29; intrinsic $52, price $54) | `PYPL/`, `portfolio/too_hard.md` |
 | EEFT, TOST | Watch, not now | — | this file |
+=======
+| AXP | **Too hard for now** (deep dive 2026-12-17): open AML orders from Fed/OCC (bank gate 1) | **$164 if the orders are cleared** (intrinsic $286, price $298) | `AXP/` |
+| PYPL, EEFT, TOST | Watch, not now | — | this file |
+>>>>>>> origin/main
 | CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO | Too hard | — | `portfolio/too_hard.md` |
 
 ## Sources

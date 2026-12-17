@@ -351,8 +351,28 @@ def value_financial(data: dict) -> tuple[dict, str]:
     if r <= gt:
         raise ValueError("discount_rate must be above terminal_growth")
 
-    fair_pb = (roe - gt) / (r - gt)
-    iv = bvps * fair_pb
+    gordon_pb = (roe - gt) / (r - gt)
+    # Optional two-stage earnings model for financials that still grow fast (e.g. American Express):
+    # normalised EPS grows at growth_1_5 for 5 years, growth_6_10 for 5 more, then terminal_growth.
+    # Each year the company keeps only what growth needs (g / sustainable ROE) and pays out the rest.
+    eps0 = g(f, "eps_normalized")
+    g1 = g(f, "growth_1_5")
+    two_stage = eps0 is not None and g1 is not None
+    if two_stage:
+        eps0, g1 = float(eps0), float(g1)
+        g2 = float(g(f, "growth_6_10", (g1 + gt) / 2))
+        if max(g1, g2, gt) >= roe:
+            raise ValueError("growth must be below sustainable_roe")
+        iv, e = 0.0, eps0
+        for t in range(1, 11):
+            gr = g1 if t <= 5 else g2
+            e *= 1 + gr
+            iv += e * (1 - gr / roe) / (1 + r) ** t
+        iv += e * (1 + gt) * (1 - gt / roe) / (r - gt) / (1 + r) ** 10
+        fair_pb = iv / bvps
+    else:
+        fair_pb = gordon_pb
+        iv = bvps * fair_pb
     p_mos = iv * (1 - mos)
 
     def price_for(x: float, roe_=roe, pb_=exit_pb) -> float:
@@ -381,7 +401,13 @@ def value_financial(data: dict) -> tuple[dict, str]:
     body.append(f"| Book value per share | {usd(bvps)} → P/B {price / bvps:.2f}x |")
     body.append(f"| Sustainable ROE / retention | {pct(roe)} / {pct(keep, 0)} → book value growth {pct(roe * keep)} |")
     body.append(f"| Discount rate / terminal growth | {pct(r)} / {pct(gt)} |")
-    body.append(f"| Fair P/B | {fair_pb:.2f}x |")
+    if two_stage:
+        body.append(f"| Normalised EPS / growth yrs 1–5 / yrs 6–10 | {usd(eps0)} / {pct(g1)} / {pct(g2)} "
+                    f"(payout each year = 1 − growth ÷ ROE) |")
+        body.append(f"| Fair P/B (two-stage earnings model) | {fair_pb:.2f}x |")
+        body.append(f"| Cross-check: one-stage P/B = (ROE − g) / (r − g) | {gordon_pb:.2f}x → {usd(bvps * gordon_pb)} |")
+    else:
+        body.append(f"| Fair P/B | {fair_pb:.2f}x |")
     body.append(f"| Intrinsic value per share | {usd(iv)} |")
     body.append(f"| After {pct(mos, 0)} margin of safety | {usd(p_mos)} |")
     body.append(f"| Highest price for {pct(h, 0)} a year (hold {n} years, exit P/B {exit_pb:.2f}x) | {usd(p_ret)} |")

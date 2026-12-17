@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AXP"
+name: "American Express Company"
+industry: "payments"
+type: financial            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE). AXP lends: $233B of card balances and loans
+status: too_hard           # researching | watch | hold | too_hard | rejected
+too_hard_reason: "Bank gate 1 (methodology/06_banks.md): open anti-money-laundering cease-and-desist orders from the Fed and OCC (8 Oct 2026, $350M fine), after a $230M DOJ/Fed settlement on small-business sales practices (Jan 2025). Wonderful business; revisit when the orders are lifted. Buy price if cleared: $164."
+risk: medium               # lender (credit cycle) + open regulatory orders + 10% rate-cap bill → MOS raised to 35% below
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + AXP 10-K FY2025 (filed 2026-02-06), 10-Q Q3 2026 (filed 2026-10-23), Q3 2026 earnings release and supplement (8-K 2026-10-23), 8-K 2026-12-15 (credit statistics); Webull for price, statements and monthly prices"
+notes: "Deep dive 2026-12-17. ROE on start-of-year common equity 36-38% 2021-TTM. Retained test: company basis 46% (2021-TTM), per share 16-17% (buybacks at 15-24x earnings drag it; 30% only from the 2020 trough). Too hard until the AML orders end."
+
+market:
+  price: 298.17            # USD per share, close 2026-12-17 (Webull, after the close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 674    # Q3 2026 average diluted shares (earnings release); 671m outstanding at 30 Sep 2026
+
+# history: calendar fiscal years, COMMON shareholders only (AXP has $1.6B preferred shares, carried at ~$1,584m [Inference]).
+#   net_income = net income attributable to common shareholders (diluted, 10-K / Webull diluted_ni)
+#   dividends = cash dividends paid − preferred dividends (SEC PaymentsOfDividends, DividendsPreferredStock)
+#   buybacks_net = net stock repurchased (Webull cash flow "net stock issued/retired"; 2015 = gross repurchases, SEC)
+#   equity_end = total shareholders' equity − 1,584 preferred
+#   revenue = total revenues net of interest expense (the company's headline revenue line)
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+#   TTM net income includes the Q3 2026 GBTG sale gain net of restructuring (~$0.5B after tax; adjusted EPS $4.68 vs $5.42).
+history:
+  - {year: 2015, revenue: 32818, net_income: 5065, dividends: 1110, buybacks_net: 4500, equity_end: 19089}  # NI common = EPS 5.05 × 1,003m [Inference]
+  - {year: 2016, revenue: 35438, net_income: 5252, dividends: 1127, buybacks_net: 4321, equity_end: 18917}
+  - {year: 2017, revenue: 36878, net_income: 2646, dividends: 1170, buybacks_net: 4271, equity_end: 16677}  # after $2.6B US tax reform charge (adjusted EPS $5.92)
+  - {year: 2018, revenue: 40338, net_income: 6787, dividends: 1244, buybacks_net: 1598, equity_end: 20706}
+  - {year: 2019, revenue: 43556, net_income: 6631, dividends: 1341, buybacks_net: 4599, equity_end: 21487}
+  - {year: 2020, revenue: 36087, net_income: 3036, dividends: 1395, buybacks_net: 985, equity_end: 21400}   # COVID reserve build
+  - {year: 2021, revenue: 42380, net_income: 7917, dividends: 1377, buybacks_net: 7604, equity_end: 20593}  # reserve release
+  - {year: 2022, revenue: 52862, net_income: 7400, dividends: 1508, buybacks_net: 3446, equity_end: 23127}
+  - {year: 2023, revenue: 60515, net_income: 8252, dividends: 1722, buybacks_net: 3622, equity_end: 26473}
+  - {year: 2024, revenue: 65949, net_income: 9995, dividends: 1941, buybacks_net: 5920, equity_end: 28680}
+  - {year: 2025, revenue: 72229, net_income: 10701, dividends: 2213, buybacks_net: 5757, equity_end: 31890}
+  - {year: 2026, revenue: 77586, net_income: 12115, dividends: 2433, buybacks_net: 6697, equity_end: 34213}  # TTM Q3 2026
+
+# ---------------------- financial companies (type: financial) ----------------------
+financial:
+  bvps: 50.99               # common equity 34,213 / 671m shares at 30 Sep 2026 (company reports $51.02). No reserve shortfall: reserve 2.5% of card balances vs 2.1% write-offs
+  sustainable_roe: 0.30     # [Guess] through the cycle: 36-38% 2021-TTM in good credit, 14% in 2017 (tax) and 2020 (COVID); 10-yr avg 32%. Trimmed for rate-cap and competition risk
+  retention: 0.20           # [Fact] kept 19-21% of profit 2021-TTM after dividends and net buybacks (SEC/Webull)
+  eps_normalized: 16.50     # [Inference] adjusted TTM EPS $17.02 (GAAP $17.75 less GBTG gain), trimmed ~3% because Q3 2026 had a reserve release and write-offs are near record lows
+  growth_1_5: 0.09          # [Guess] EPS grew 11.8%/yr 2015-25, revenue 8.2%/yr; company aims for ~10% revenue growth. Trimmed for regulation and competition
+  growth_6_10:              # blank → 6%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 4.5              # [Guess] ≈ 13x year-5 earnings; AXP's year-end P/B 2016-2026 ranged 3.1-7.9x (median ~4.5x), P/E 11-24x
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # [Guess] 30% default + 5 points: a lender (credit cycle, 9x leverage), open regulatory orders, 10% rate-cap bill in Congress
