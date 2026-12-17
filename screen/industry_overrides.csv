@@ -1,0 +1,94 @@
+# Hand fixes where the SEC industry code misleads. Rule: put a company where most of its profit comes from.
+ticker,folder,sub_industry,reason
+AMZN,internet_platforms,E-commerce and cloud,most profit from AWS cloud and ads
+UBER,internet_platforms,Online marketplaces and travel,app-based marketplace
+ABNB,internet_platforms,Online marketplaces and travel,online travel marketplace
+BKNG,internet_platforms,Online marketplaces and travel,online travel marketplace
+EXPE,internet_platforms,Online marketplaces and travel,online travel marketplace
+DASH,internet_platforms,Online marketplaces and travel,app-based marketplace
+EBAY,internet_platforms,Online marketplaces and travel,online marketplace
+ETSY,internet_platforms,Online marketplaces and travel,online marketplace
+V,payments,Card networks,card network
+MA,payments,Card networks,card network
+AXP,payments,Card networks,card network and issuer
+PYPL,payments,Payment processors and fintech,digital payments
+FI,payments,Payment processors and fintech,payment processing
+FIS,payments,Payment processors and fintech,payment processing
+GPN,payments,Payment processors and fintech,payment processing
+XYZ,payments,Payment processors and fintech,digital payments (Square/Cash App)
+TOST,payments,Payment processors and fintech,restaurant payments
+AFRM,payments,Payment processors and fintech,buy now pay later
+SYF,banks,Consumer lenders,store card lender
+COIN,asset_managers_brokers,Brokers and trading platforms,crypto exchange and broker
+HOOD,asset_managers_brokers,Brokers and trading platforms,retail broker
+SPGI,financial_data_exchanges,Ratings and data,ratings and index data
+MCO,financial_data_exchanges,Ratings and data,credit ratings
+MSCI,financial_data_exchanges,Ratings and data,index and analytics data
+FDS,financial_data_exchanges,Ratings and data,financial data
+MORN,financial_data_exchanges,Ratings and data,fund data and ratings
+VRSK,financial_data_exchanges,Ratings and data,insurance data
+EFX,financial_data_exchanges,Ratings and data,credit bureau
+TRU,financial_data_exchanges,Ratings and data,credit bureau
+BR,financial_data_exchanges,Ratings and data,investor communications and fintech
+ICE,financial_data_exchanges,Exchanges,exchange and mortgage data
+CME,financial_data_exchanges,Exchanges,futures exchange
+NDAQ,financial_data_exchanges,Exchanges,exchange and fintech software
+CBOE,financial_data_exchanges,Exchanges,options exchange
+CVS,healthcare_services,Health insurers and pharmacy benefits,most profit from Aetna and Caremark
+DGX,life_science_tools,Diagnostics labs,diagnostic testing
+LH,life_science_tools,Diagnostics labs,diagnostic testing and drug trials
+TMO,life_science_tools,Life science tools,lab tools
+DHR,life_science_tools,Life science tools,lab tools and diagnostics
+A,life_science_tools,Life science tools,lab tools
+WAT,life_science_tools,Life science tools,lab tools
+MTD,life_science_tools,Life science tools,lab and industrial scales
+IQV,life_science_tools,Drug trial services,clinical trial services
+ILMN,life_science_tools,Life science tools,gene sequencing
+RVTY,life_science_tools,Life science tools,lab tools and diagnostics
+TECH,life_science_tools,Life science tools,lab reagents
+BIO,life_science_tools,Life science tools,lab tools
+CRL,life_science_tools,Drug trial services,preclinical research
+MEDP,life_science_tools,Drug trial services,clinical trial services
+ABT,medical_devices,Medical devices and supplies,most profit from devices and diagnostics
+LHX,aerospace_defense,Defense electronics,defense contractor
+GEV,electrical_equipment,Power and grid equipment,gas turbines and grid
+ETN,electrical_equipment,Power and grid equipment,electrical power management
+HUBB,electrical_equipment,Power and grid equipment,grid and electrical products
+VRT,electrical_equipment,Power and grid equipment,data center power and cooling
+NVT,electrical_equipment,Power and grid equipment,electrical enclosures
+KLAC,semiconductors,Chip equipment,chip equipment
+LRCX,semiconductors,Chip equipment,chip equipment
+AMAT,semiconductors,Chip equipment,chip equipment
+TER,semiconductors,Chip equipment,chip test equipment
+ENTG,semiconductors,Chip materials,chip materials
+RCL,restaurants_leisure,Cruise lines,cruise line
+CCL,restaurants_leisure,Cruise lines,cruise line
+NCLH,restaurants_leisure,Cruise lines,cruise line
+VIK,restaurants_leisure,Cruise lines,cruise line
+NKE,apparel_luxury,Footwear,footwear brand
+DECK,apparel_luxury,Footwear,footwear brand
+CROX,apparel_luxury,Footwear,footwear brand
+KMB,food_household,Household and personal products,tissues and diapers
+ECL,materials,Specialty chemicals,cleaning and water chemicals
+CPRT,business_services,Auctions and marketplaces,salvage car auctions
+FDX,transportation,Parcel delivery,parcel delivery
+UPS,transportation,Parcel delivery,parcel delivery
+DIS,media_entertainment,Media and entertainment,studios streaming and parks
+LYV,media_entertainment,Media and entertainment,live events and ticketing
+EA,media_entertainment,Video games,video games
+TTWO,media_entertainment,Video games,video games
+RBLX,media_entertainment,Video games,video games
+BRK-B,conglomerates,Diversified holding companies,Berkshire Hathaway
+L,conglomerates,Diversified holding companies,Loews holding company
+MMM,industrial_machinery,Diversified industrials,diversified industrial
+HON,industrial_machinery,Diversified industrials,diversified industrial
+ROP,software,Vertical software,most profit from niche software
+CARR,building_construction,Building products,HVAC for buildings
+TT,building_construction,Building products,HVAC for buildings
+JCI,building_construction,Building products,building controls and HVAC
+LII,building_construction,Building products,HVAC for homes
+MAS,building_construction,Building products,plumbing and paint
+OC,building_construction,Building products,roofing and insulation
+BLDR,building_construction,Building products,building materials supplier
+ADP,software,Payroll and HR software,payroll and HR
+PAYX,software,Payroll and HR software,payroll and HR
