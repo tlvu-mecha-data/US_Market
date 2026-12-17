@@ -188,13 +188,17 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
   prepaid, Ria money transfer), ROE ~22% but return on invested capital ~13%; per-share earnings flat since 2019 ($6.31 →
   $6.14 TTM) despite $2.3B of buybacks, and remittance profit fell 28% in 9M 2026 (US remittance tax, immigration policy).
   P/E 11× but ~14× owner earnings; reference value ~$69 ≈ price, $41 after a 40% margin of safety, $24 for 20% a year (redone after the share-pay fix).
-- **Toast (TOST)** — restaurant POS with real software lock-in, first full profit in 2025 (ROE 22%), but only two profitable
-  years and heavy dilution since IPO. Revisit after 2–3 more years of profit and falling share count.
+- **Toast (TOST)** — deep dive done 2026-12-17 (`TOST/research.md`): **Too hard** (too young). Restaurant POS with real
+  software lock-in, no debt, operating income $512M TTM (from $16M in 2024), but only two profit years, almost no tax paid
+  yet (old losses), and the FTC plus seven states sued it on 29 Oct 2026 over hidden fees and hard cancellation. Price
+  $32 = ~45× owner earnings; reference value ~$25 (bear $17, bull $36), $15 after a 40% margin of safety. Revisit after
+  FY2028 results and the FTC outcome.
 
 ### Too hard pile (reasons in `portfolio/too_hard.md`)
 
 | Ticker | Reason group | Short reason |
 |---|---|---|
+| TOST | unpredictable cash flow | Too young: two profit years, tax-free profit, FTC suit (Oct 2026) open; price assumes the bull case. |
 | CPAY | management | Federal courts found FleetCor (now Corpay) charged hidden fees and the CEO personally liable; $100M FTC settlement in Sept 2026. Great numbers (ROE 31%), untrustworthy treatment of customers. |
 | FISV | management / accounting | $6.45B goodwill write-off (Q3 2026), revenue falling, SEC and DOJ investigations into its 2025 guidance, securities class action. |
 | GPN | leverage / acquisitions | Serial debt-funded acquirer (Heartland, TSYS, now Worldpay); ROE 0–7% since 2020; $1.5B loss in 9M 2026; net leverage 3.5x. |
@@ -222,7 +226,7 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 | MA | **Watch** (deep dive 2026-12-17) | **$246** (intrinsic $352, price $643; redone after the share-pay fix, was $235) | `MA/` |
 | AXP | **Watch** (deep dive 2026-12-17; Murphy chose Watch despite open Fed/OCC AML orders) | **$164** (intrinsic $286, price $298) | `AXP/` |
 | PYPL | **Too hard** (deep dive 2026-12-17) | none (reference $38; intrinsic $68, price $54; redone after the share-pay fix) | `PYPL/`, `portfolio/too_hard.md` |
-| TOST | Watch, not now | — | this file |
+| TOST | **Too hard** (deep dive 2026-12-17) | none (reference $15; intrinsic $25, price $32) | `TOST/`, `portfolio/too_hard.md` |
 | EEFT | **Too hard** (deep dive 2026-12-17) | none (reference $24; intrinsic $69, price $67; redone after the share-pay fix) | `EEFT/`, `portfolio/too_hard.md` |
 | CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO | Too hard | — | `portfolio/too_hard.md` |
 
