@@ -5,7 +5,7 @@ software: {status: not_started, wind: tailwind, updated: null, best: null, sugge
 semiconductors: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 internet_platforms: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 payments: {status: done, wind: tailwind, updated: '2026-12-17', best: V, suggested: [V, MA, AXP]}  # PYPL deep dive 2026-12-17: too hard
-financial_data_exchanges: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
+financial_data_exchanges: {status: done, wind: tailwind, updated: '2026-12-17', best: CME, suggested: [CME, MCO, SPGI, MSCI, TW, CBOE, BR]}  # too hard: EFX, TRU, FDS, MIAX; FICO watch
 medical_devices: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 aerospace_defense: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 industrial_machinery: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}

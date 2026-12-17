@@ -93,3 +93,9 @@ Format:
   minus capex minus SBC, which counts share pay once), REI (not valued).
 - Decisions unchanged: V and MA stay Watch (still ~2.5× the buy price); PYPL and EEFT stay Too hard (business reasons).
 
+## 2026-12-17 — Exchanges, ratings and financial data — industry study
+- Tailwind confirmed for exchanges, ratings and indices; neutral for credit bureaus and scores; AI headwind for data terminals.
+- Deep dives suggested, big first: CME, MCO, SPGI, MSCI; then mid-size growers TW, CBOE, BR. FICO: watch after the Sept 2026
+  FHFA pricing change, revisit after FY2027 H1.
+- Too hard: EFX, TRU, FDS, MIAX. Watch, not now: ICE, NDAQ, VRSK, MORN, MKTX.
+- Details: `industries/financial_data_exchanges/_industry.md`.
