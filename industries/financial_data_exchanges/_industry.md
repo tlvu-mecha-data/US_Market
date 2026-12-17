@@ -241,7 +241,7 @@ continuing insurance business is better than this test shows; it needs its own c
 | SPGI | **Watch** (deep dive 2026-12-17; EV/OE 34×, price ~2.7× buy price; Mobility spun off Jul 2026, Capital IQ under review) | $169 | [research](SPGI/research.md) |
 | MSCI | **Watch** (deep dive 2026-12-17; EV/OE 45×, price ~3.5× buy price; debt 3.2× EBITDA, BlackRock 10.8% of revenue) | $182 | [research](MSCI/research.md) |
 | TW | **Watch** (deep dive 2026-12-17; EV/OE 40×, price ~2.6× buy price; Trumid purchase H1 2027, LSEG controls 89.9% of votes) | $47 | [research](TW/research.md) |
-| CBOE | Deep dive suggested (mid-cap grower) | — | this file |
+| CBOE | **Watch** (deep dive 2026-12-17; intrinsic $210, EV/OE 34×, price ~2.5× buy price; S&P licence extended to 2051) | $147 | [research](CBOE/research.md) |
 | BR | **Watch** (deep dive 2026-12-17; intrinsic $139) | $94 | [BR/research.md](BR/research.md) |
 | FICO | Watch, policy shock; deep dive after FY2027 H1 (filed under software in the map) | — | this file |
 | ICE, NDAQ, VRSK, MORN, MKTX | Watch, not now (MKTX filed under asset_managers_brokers) | — | this file |
