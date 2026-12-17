@@ -13,8 +13,9 @@ Owner earnings =  Net income attributable to the parent
                 + Depreciation and amortisation (cash flow statement)
                 − Maintenance capex
                 − Working capital increase needed to stand still (not for growth)
-                − Stock-based compensation (it is a real cost: shares given to staff instead of cash)
                 ± One-off items (gains on sales, impairments, legal settlements, tax one-offs)
+
+(Stock-based compensation is already deducted inside GAAP net income. Keep it there; see below.)
 ```
 
 ### Owner earnings must recur
@@ -32,7 +33,10 @@ Owner earnings =  Net income attributable to the parent
 
 ### Stock-based compensation is a cost
 - US GAAP expenses SBC in the income statement, but "adjusted" numbers add it back, and the cash flow statement adds it back too.
-  **We deduct it** in owner earnings (field `sbc`), and use **diluted** share count.
+  **We keep it as a cost.** Starting from GAAP net income it is already deducted, so do **not** subtract it again (the field
+  `sbc` is shown for information only). Starting from operating cash flow (which adds SBC back), subtract it. Never use
+  "adjusted" earnings that exclude it. Use the **diluted** share count.
+  (Fixed 2026-12-17: before that date the tool subtracted SBC from net income a second time; all valuations were redone.)
 - Buybacks that only offset SBC dilution are a staff cost, not a return to owners.
 
 ### Notes

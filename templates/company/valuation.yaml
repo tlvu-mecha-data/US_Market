@@ -35,7 +35,7 @@ balance_sheet:             # latest balance sheet
 # Yearly history, as long as possible (>= 6 years so ROE and the retained earnings test cover 5 years;
 # cyclicals: a full cycle). equity_end = total shareholders' equity at year end (parent only).
 # ROE uses the PREVIOUS year's equity_end as beginning-of-year equity.
-# buybacks_net = repurchases minus shares issued for cash (not SBC). sbc = stock-based compensation (cash flow statement).
+# buybacks_net = repurchases minus shares issued for cash (not SBC). sbc = stock-based compensation (cash flow statement); shown for information only, it is already a cost inside net income.
 history:
   - year: 2020
     revenue: 1000

@@ -161,7 +161,7 @@ history:
     other_adjustments: -1372  # BVNK (stablecoin infrastructure), August 2026
 
 assumptions:
-  normalized_owner_earnings: 13970  # [Inference] avg OE before acquisitions FY2025 (14,200) and TTM (16,136) = 15,168, minus 1,200 = avg yearly acquisition spend 2017–TTM (10-yr avg $1.22B). Using each year's actual buys (0 and 1.4B) would flatter it.
+  normalized_owner_earnings: 14585  # [Inference] avg OE before acquisitions FY2025 (14,797) and TTM (16,773) = 15,785, minus 1,200 (redone 2026-12-17: SBC no longer counted twice; was 13,970) = avg yearly acquisition spend 2017–TTM (10-yr avg $1.22B). Using each year's actual buys (0 and 1.4B) would flatter it.
   normalize_years: 2            # FY2025 and TTM Q3 2026
   maintenance_capex_factor: 1.15 # capex ran 1.0–1.5× D&A (1.24× over 2019–TTM); D&A includes amortisation of bought intangibles [Guess]
   add_back_interest: false

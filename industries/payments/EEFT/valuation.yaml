@@ -11,7 +11,7 @@ risk: high                 # high: earnings fell for 7 years, remittances hit by
 tailwind: tailwind         # payments industry call; Euronet's own businesses are closer to headwind (research.md section 2)
 updated: "2026-12-17"
 source: "SEC EDGAR companyfacts + Euronet 10-K FY2025 (filed 2026-02-26), 10-Q Q3 2026 (filed 2026-11-04), 10-K FY2019 and FY2022 (segment history), DEF 14A 2026, 8-K earnings releases; Webull for price"
-notes: "Deep dive 2026-12-17. Too hard. Reference value only: intrinsic ~$48 base (range ~$37–69), after 40% MOS $29, highest price for 20% a year $14. Note: P/E 11x looks cheap but EV/owner earnings is ~18x after net debt, normal acquisitions, maintenance capex and SBC. Retained test per share 2019→2025: ~$0.02 per $1 (fail); 2015→2025: $0.12 (fail)."
+notes: "Deep dive 2026-12-17. Too hard. Reference value only (redone 2026-12-17 after the share-pay fix): intrinsic ~$69 base, after 40% MOS $41, highest price for 20% a year $24. Note: P/E 11x looks cheap but EV/owner earnings is ~14x after net debt, normal acquisitions, maintenance capex and SBC. Retained test per share 2019→2025: ~$0.02 per $1 (fail); 2015→2025: $0.12 (fail)."
 
 market:
   price: 67.39             # USD per share, close 2026-12-17 (market closed when fetched)
@@ -170,7 +170,7 @@ history:
     other_adjustments: -165.8    # TTM: CoreCard 204.7 stock − 23.6 net cash in (−181.1); + restructuring +15.3
 
 assumptions:
-  normalized_owner_earnings: 191   # [Inference] average OE before acquisitions 2023, 2024, 2025, TTM (246, 282, 291, 256 → 269), minus 78 = average yearly acquisition spend 2016–2025 (cash + shares). 2020–21 (COVID, OE ~0–55) left out; a repeat would cut a year or two to near zero.
+  normalized_owner_earnings: 245   # [Inference] average OE before acquisitions 2023, 2024, 2025, TTM (300, 326, 346, 319 → 322), minus 78 (redone 2026-12-17: SBC no longer counted twice; was 191) = average yearly acquisition spend 2016–2025 (cash + shares). 2020–21 (COVID, OE ~0–55) left out; a repeat would cut a year or two to near zero.
   normalize_years: 4
   maintenance_capex_factor: 0.85   # capex ran 0.8–1.0× D&A since 2020; D&A includes ~$22–35m/yr amortisation of bought intangibles [Guess]
   add_back_interest: false

@@ -41,7 +41,7 @@ Funnel: stop as soon as you hit a reason for Too hard or Rejected. Don't waste t
 
 ## Step 4 — Financials and owner earnings
 
-- [ ] Owner earnings for 5–10 years (`03_valuation.md`): net income + D&A − maintenance capex − ΔWC − SBC ± one-offs.
+- [ ] Owner earnings for 5–10 years (`03_valuation.md`): net income + D&A − maintenance capex − ΔWC ± one-offs (SBC is already a cost inside GAAP net income; don't add it back, don't deduct it twice).
 - [ ] Earnings quality: one-off gains, "adjusted" vs GAAP gap, capitalised costs, pension assumptions.
 - [ ] Balance sheet: net debt / EBITDA, debt maturities, leases, off-balance-sheet items, can it survive 2 bad years?
 - [ ] Receivables, inventory, goodwill and "other assets" growing faster than revenue?

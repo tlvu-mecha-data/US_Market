@@ -167,11 +167,12 @@ def owner_earnings_row(row: dict, a: dict) -> dict:
     interest_at = 0.0
     if g(a, "add_back_interest", False):
         interest_at = g(row, "interest_expense", 0.0) * (1 - g(a, "tax_rate", 0.21))
-    oe = ni + da - mcapex - wc - sbc + other + interest_at
+    # SBC is NOT subtracted here: GAAP net income already includes it as an expense (it is shown for information only).
+    oe = ni + da - mcapex - wc + other + interest_at
     return {
         "year": row.get("year"), "revenue": g(row, "revenue"), "ni": ni, "da": da, "capex": capex,
         "mcapex": mcapex, "wc": wc, "sbc": sbc, "other": other + interest_at, "oe": oe,
-        "fcf": ni + da - capex - wc - sbc,
+        "fcf": ni + da - capex - wc,
     }
 
 
@@ -291,7 +292,7 @@ def value_operating(data: dict) -> tuple[dict, str]:
          f"(data as of {data.get('updated')}, source: {data.get('source', '—')}). Money in USD millions.\n"]
     body = quality_md(q, warnings)
     body.append("## Owner earnings by year\n")
-    body.append("| Year | Revenue | Net income | D&A | Capex | Maint. capex | ΔWC | SBC | Other adj. | **Owner earnings** | FCF (actual capex) |")
+    body.append("| Year | Revenue | Net income | D&A | Capex | Maint. capex | ΔWC | SBC (already in net income) | Other adj. | **Owner earnings** | FCF (actual capex) |")
     body.append("|---|---|---|---|---|---|---|---|---|---|---|")
     for x in rows:
         body.append(f"| {x['year']} | {num(x['revenue'])} | {num(x['ni'])} | {num(x['da'])} | {num(x['capex'])} | "

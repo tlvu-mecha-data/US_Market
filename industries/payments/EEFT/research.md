@@ -6,8 +6,8 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-17 |
 | Status | **Too hard** — fair business, earnings going nowhere, future hard to forecast |
-| Intrinsic value (USD/share) | ~$48 base case, for reference only (range ~$37–69 by assumption, section 6) |
-| Buy price (USD/share) | none (Too hard). For reference: $29 after a 40% margin of safety, $14 for 20% a year. Price 2026-12-17: $67.39 |
+| Intrinsic value (USD/share) | ~$69 base case, for reference only (redone 2026-12-17 after the share-pay fix; was $48) |
+| Buy price (USD/share) | none (Too hard). For reference: $41 after a 40% margin of safety, **$24** for 20% a year. Price 2026-12-17: $67.39 |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity (5y avg) | 22% (2022–TTM Q3 2026); 10-year average 18%, with −0.2% and 5% in 2020–21 |
 | $ earned per $1 retained | Company basis: n/a (paid out 131% of profit). Per share: **$0.02** since 2019, **$0.12** since 2015 ❌ (hurdle $0.20) |
@@ -36,8 +36,8 @@
   digital rivals (Remitly +29% revenue 2025, Wise) take share; tourists use multi-currency cards instead of DCC (named in
   the Q3 2026 10-Q); cash use keeps falling in Europe; a pandemic-type travel shock wipes out a year (2020: loss).
 - **Valuation:** the 11× P/E looks cheap, but after net debt, normal acquisitions, maintenance capex and share pay the
-  stock trades at ~18× normalised owner earnings ($191M). Base-case intrinsic value ~$48; with a 40% margin of safety $29;
-  20%-a-year price $14. Price $67.39.
+  stock trades at ~14× normalised owner earnings ($245M). Base-case intrinsic value ~$69 ≈ price; with a 40% margin of
+  safety $41; 20%-a-year price $24. Price $67.39.
 - **Decision: Too hard.** We cannot say within a reasonable range what Euronet will earn in 5–10 years (rule 2), and seven
   years of retained money produced almost no extra earnings per share (rule 5). Not a fraud or a disaster — just not
   predictable enough, and not cheap enough to make up for it.
@@ -235,9 +235,9 @@ seven years. [Inference]
 - Tax rate jumped to 34.7% in 9M 2026 (foreign rates, US deferred tax) from 26.8% [Fact: 10-Q].
 - Italian withholding tax dispute on agent payments: up to ~€18.4M plus interest, "reasonably possible" but not booked.
   Malaysian banknotes ($11M) lost in a third-party fire, expected to be recovered. [Fact: 10-Q Q3 2026 Note 16]
-- Owner earnings method note: the repo's formula deducts SBC from net income, and GAAP net income already includes SBC as
-  an expense, so share pay is effectively counted twice (also in the V and MA valuations). For Euronet it lowers normalised
-  OE by ~$54M (191 vs 245). Even without that, intrinsic value is ~$69 ≈ today's price (section 6). [Inference]
+- Owner earnings method note: the repo's formula used to deduct SBC from net income, which already includes SBC as an
+  expense, so share pay was counted twice. Fixed on 2026-12-17 (normalised OE $191M → $245M); the numbers here are the
+  corrected ones. [Inference]
 
 ### 4.3 Balance sheet (30 Sep 2026) [Fact: 10-Q Q3 2026]
 
@@ -285,16 +285,20 @@ seven years. [Inference]
 
 ## 6. Valuation (details: `valuation.md`)
 
-- Normalised owner earnings: **$191M** = average OE before acquisitions 2023, 2024, 2025, TTM ($269M) − $78M a year of
+- Normalised owner earnings: **$245M** = average OE before acquisitions 2023, 2024, 2025, TTM ($322M) − $78M a year of
   normal acquisitions [Inference]. 2020–21 left out (COVID); a repeat would cut a year or two to near zero.
 - EV now: market cap $2,507M (37.2M shares × $67.39) + debt and leases $2,319M − excess cash $1,428M + minority $16M =
-  **$3,414M → 18× OE** (OE yield 5.6%). The P/E of 11× is misleading: it ignores the net debt, the money spent on
+  **$3,414M → 14× OE** (OE yield 7.2%). The P/E of 11× is misleading: it ignores the net debt, the money spent on
   acquisitions and share pay.
 - Assumptions: growth 3% a year for 10 years, then 2.5% [Guess]; discount rate 10%; exit EV/OE 10× [Guess]; 85% of OE
   paid out; risk high → 40% margin of safety.
-- Intrinsic value: **~$48/share**; after 40% margin of safety **$29**; highest price for 20% a year **$14**.
-- Range: OE $160–245M and growth 1–5% gives intrinsic value **$37–69**, 20%-return price $7–24. Even the most generous
-  case (OE $245M, the SBC double-count removed) only reaches today's price.
+- Intrinsic value: **~$69/share**; after 40% margin of safety **$41**; highest price for 20% a year **$24**.
+> **Redone 2026-12-17:** the owner-earnings formula used to subtract staff share pay (SBC) a second time, although GAAP net
+> income already includes it. Fixed in `tools/valuation.py`; normalised owner earnings rose from $191M to $245M; EV/OE 13.9×. The decision (Too hard) does not change. Sensitivity tables further down in this section are from
+> the old run and too low; `valuation.md` has the new ones.
+
+- Range (old run, before the fix): OE $160–245M and growth 1–5% gave intrinsic value $37–69. With the corrected $245M,
+  the base case only reaches today's price, and 20% a year needs $24.
 - **No buy price** because the company is in the Too hard pile; the numbers above are a reference.
 
 ## 7. Decision and what would change it
@@ -304,7 +308,7 @@ seven years. [Inference]
   and retained money has not raised per-share earnings. It is not a bad or dishonest company, but it is not cheap enough
   to make up for the uncertainty.
 - **What would make us look again:** two years in a row of rising GAAP owner earnings per share with Cross-Border profit
-  stabilised (digital remittances offsetting the cash decline), **and** a price below ~$29 (our base value after a 40%
+  stabilised (digital remittances offsetting the cash decline), **and** a price below ~$41 (our base value after a 40%
   margin of safety). Or a split/sale of the businesses that leaves a simpler, better company (e.g. a stand-alone Ren /
   merchant acquiring business).
 - **What to watch:** Cross-Border transactions and revenue per transfer each quarter; DCC and ATM transaction trends in
