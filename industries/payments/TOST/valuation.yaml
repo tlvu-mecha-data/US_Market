@@ -1,0 +1,139 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TOST"
+name: "Toast, Inc."
+industry: "payments"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: too_hard           # researching | watch | hold | too_hard | rejected
+too_hard_reason: "Too young to predict: only two real profit years (2025, 2026); owner earnings in 2031 could be anywhere from ~$0.65B to ~$1.2B+ (value $17 to $36 a share) depending on how far US restaurant share and fintech take rate go; tax-free profits today (NOLs); FTC + 7 states sued in Oct 2026 over hidden fees, unwanted add-ons and hard cancellation (open, unquantified). Reference buy price only: $15."
+risk: high                 # high (40% MOS): young profit record, thin-margin payments are 80%+ of revenue, customers are small restaurants, open FTC suit
+tailwind: tailwind         # payments industry call; restaurant software move to cloud POS is a tailwind for Toast itself [Inference]
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + Toast 10-K FY2025 (filed 2026-02-18), 10-Q Q3 2026 (filed 2026-11-04), 8-K earnings releases Q4 2025 (2026-02-12) and Q3 2026 (2026-11-03), 8-Ks 2026-01-15, 2026-10-01, 2026-11-03 (officer changes), DEF 14A 2026; Webull for price"
+notes: "Deep dive 2026-12-17. Too hard (rule 2, too young). Valuation kept as a reference: intrinsic ~$25 (bear $17, bull $36), after 40% MOS ~$15, highest price for 20% a year ~$17. Net income is almost tax-free today (NOLs, valuation allowance); history rows below re-tax it at 23% through other_adjustments."
+
+market:
+  price: 32.31             # USD per share, close 2026-12-17 (Webull, market closed when pulled)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 594.0  # 519m class A + 62m class B outstanding on 2026-10-30 (10-Q cover) = 581m, + ~13m options/RSUs (Q3 2026 diluted 592 − basic 579) [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0       # no borrowings (10-Q Q3 2026 balance sheet)
+  long_term_debt: 0
+  lease_liabilities: 30    # operating leases, current + non-current (non-current $20m at FY2025; current part ~$10m) [Inference]
+  cash: 1203               # cash and cash equivalents; excludes $154m held on behalf of customers and $230m restricted cash
+  short_term_investments: 682  # marketable securities (available-for-sale debt)
+  operating_cash_needed: 600   # [Guess] accrued and other current liabilities ~$850m include money owed to restaurants in settlement; keep ~8% of revenue as working cash
+  minority_interest: 0
+  non_operating_assets: 150    # [Guess] value of tax losses: $928m federal NOLs + $70m credits at FY2025, partly used in 2026; tax saving ~$150m
+
+# Yearly history, calendar years. equity_end = total stockholders' equity at year end (negative before the 2021 IPO because
+# preferred stock sat outside equity). buybacks_net = repurchases − proceeds from option exercises/ESPP. No dividends ever.
+# capex = purchases of property and equipment + capitalised software ("capital expenditures" in the earnings release).
+# other_adjustments = re-tax profit at 23% (federal 21% + state) and remove non-operating items, because Toast pays almost
+#   no tax while it uses up old losses: 2024 +61 (warrant loss 49, restructuring 46, other income −13, normal tax);
+#   2025 −69; 2026 TTM −109 (see research.md section 6). Loss years left as reported.
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+history:
+  - year: 2019
+    revenue: 665
+    net_income: -209
+    dividends: 0
+    buybacks_net: 0
+    equity_end: -330
+    d_and_a: 7
+    capex: 9
+    sbc: 34
+    other_adjustments: 0
+  - year: 2020
+    revenue: 823
+    net_income: -248
+    dividends: 0
+    buybacks_net: 0
+    equity_end: -471
+    d_and_a: 27
+    capex: 28
+    sbc: 86
+    other_adjustments: 0      # COVID year; restaurant closures
+  - year: 2021
+    revenue: 1705
+    net_income: -487
+    dividends: 0
+    buybacks_net: -34        # excludes the IPO (Sept 2021) and conversion of preferred stock into equity
+    equity_end: 1091
+    d_and_a: 21
+    capex: 19
+    sbc: 140
+    other_adjustments: 0      # loss includes large warrant/convertible note fair-value charges before the IPO
+  - year: 2022
+    revenue: 2731
+    net_income: -275
+    dividends: 0
+    buybacks_net: -15
+    equity_end: 1098
+    d_and_a: 24
+    capex: 33
+    sbc: 228
+    other_adjustments: 0
+  - year: 2023
+    revenue: 3865
+    net_income: -246
+    dividends: 0
+    buybacks_net: -36
+    equity_end: 1194
+    d_and_a: 32
+    capex: 42
+    sbc: 277
+    other_adjustments: 0
+  - year: 2024
+    revenue: 4960
+    net_income: 19
+    dividends: 0
+    buybacks_net: -43        # repurchases 56 − proceeds 99
+    equity_end: 1545
+    d_and_a: 46
+    capex: 54
+    sbc: 253
+    other_adjustments: 61     # adjusted pretax 104 × (1 − 23%) = 80 vs reported 19
+  - year: 2025
+    revenue: 6153
+    net_income: 342
+    dividends: 0
+    buybacks_net: 26         # repurchases 107 − proceeds 81
+    equity_end: 2124
+    d_and_a: 64
+    capex: 53
+    sbc: 242
+    other_adjustments: -69    # adjusted pretax 355 × 0.77 = 273 vs reported 342 (tax was only $4m)
+  - year: 2026              # TTM to 30 Sep 2026
+    revenue: 7152
+    net_income: 550
+    dividends: 0
+    buybacks_net: 501        # repurchases 539 − proceeds 38
+    equity_end: 2287
+    d_and_a: 50
+    capex: 64
+    sbc: 214
+    other_adjustments: -109   # adjusted pretax 573 × 0.77 = 441 vs reported 550 (tax was only $20m)
+
+assumptions:
+  normalized_owner_earnings: 397   # [Inference] TTM tax-normalised net income 441 + D&A 50 − maintenance capex 55 (1.1× D&A) − interest income on cash after tax 39 (cash is subtracted from EV instead). Uses the latest 12 months only: a business growing ~25% is understated by an average of past years. SBC already expensed inside net income (not deducted again).
+  normalize_years: 1
+  maintenance_capex_factor: 1.1    # [Guess] capex is tiny (~1% of revenue); hardware given away to win customers is already expensed in cost of revenue
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.18                 # [Guess] recurring gross profit +26% in 2026, ARR +24%, locations +21%, plus operating leverage; slows as US restaurant share fills up
+  growth_6_10: 0.10                # [Guess]
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # [Guess] little capital needed, but growth eats cash in commissions, inventory and hardware subsidies; buybacks started 2024
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] a ~10% grower in year 5; below Visa/Mastercard (22x) because Toast is mainly a processor on top of their rails
+  target_return: 0.20
+  margin_of_safety:                # blank → 40% (high risk)
+  buy_price_override:
