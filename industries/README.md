@@ -17,6 +17,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `internet_platforms` | Internet platforms and interactive media | tailwind | Operating | Ad and commerce spend keeps moving online; network effects. Risk: antitrust and AI search. |
 | `payments` | Payments and card networks | tailwind | Operating | Cash keeps shifting to cards and digital payments worldwide. Risk: real-time bank payments, fee regulation. |
 | `financial_data_exchanges` | Exchanges, ratings and financial data | tailwind | Operating | Toll-road businesses that grow with markets and data use; high switching costs. |
+| `tech_hardware` | Technology hardware and components | neutral | Operating | Devices, networking gear and components; ecosystems and design wins give some moats, but product cycles and tariffs bite. |
 | `it_services` | IT services and consulting | neutral | Operating | Steady demand for IT work, but AI may shrink billable hours. |
 | `banks` | Banks | neutral | Financial | Grows with the economy; credit cycles and rate swings make earnings uneven. |
 | `insurance` | Insurance (P&C, life, reinsurance, brokers) | neutral | Financial | Float businesses: good only with underwriting discipline. Brokers are asset-light and steadier. |
@@ -32,7 +33,8 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `apparel_luxury` | Apparel, footwear and luxury | neutral | Operating | Luxury brands keep pricing power; mass apparel fights fashion risk and tariffs. |
 | `autos` | Autos and parts | headwind | Operating | Costly shift to electric cars, tariffs, unions and Chinese competition. Dealers and parts retailers differ. |
 | `aerospace_defense` | Aerospace and defense | tailwind | Operating | Rising defense budgets and air travel growth; long-lived aftermarket revenue. |
-| `industrial_machinery` | Machinery and electrical equipment | tailwind | Operating | Electrification, grid upgrades and data center power demand. Cyclical. |
+| `industrial_machinery` | Machinery (grid gear is in `electrical_equipment`) | tailwind | Operating | Electrification, grid upgrades and data center power demand. Cyclical. |
+| `electrical_equipment` | Electrical equipment and grid gear | tailwind | Operating | Grid upgrades, electrification and data center power demand; long backlogs. Cyclical with industrial capex. |
 | `transportation` | Railroads, trucking, airlines and logistics | neutral | Operating | Railroads are near-monopolies; trucking and airlines are brutal and cyclical. |
 | `building_construction` | Building products, construction and engineering | tailwind | Operating | Infrastructure spending, reshoring and housing shortage. Cyclical with housing and rates. |
 | `business_services` | Business services, waste and staffing | neutral | Operating | Waste and route-based services are steady local monopolies; staffing faces AI and cycles. |

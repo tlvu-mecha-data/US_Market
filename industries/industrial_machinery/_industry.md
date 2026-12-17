@@ -1,10 +1,10 @@
-# Industry: Machinery and electrical equipment
+# Industry: Machinery
 
 Wind: tailwind  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
 Updated: 2026-12-17
 Valuation type: Operating (EV / owner earnings)
 
-> Why tailwind: Electrification, grid upgrades and data center power demand. Cyclical. [Guess: first pass, confirm in the industry analysis]
+> Why tailwind: Reshoring, automation and infrastructure spending. Cyclical. [Guess: first pass, confirm in the industry analysis]
 
 ## 1. Industry economics
 
