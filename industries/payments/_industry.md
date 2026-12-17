@@ -173,8 +173,8 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
    has owned it since 1991 [Reference], which is a useful check, not a reason.
    **Deep dive 2026-12-17 (`AXP/research.md`):** the business is as good as it looked (ROE 36–38%, survives a Wells Fargo
    style stress test easily), but the retained test per share is ~16% from any normal start year (30% only from the 2020
-   trough), and the Fed/OCC AML cease-and-desist orders of October 2026 are still open, so it fails bank gate 1 → **Too hard
-   for now**, buy price $164 kept for when the orders end.
+   trough), and the Fed/OCC AML cease-and-desist orders of October 2026 are still open, so it fails bank gate 1. Murphy chose
+   **Watch at $164** anyway (2026-12-17).
 
 ### Watch, not now
 
@@ -218,7 +218,7 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 |---|---|---|---|
 | V | **Watch** (deep dive 2026-12-17) | **$163** (intrinsic $233, price $419) | `V/` |
 | MA | **Watch** (deep dive 2026-12-17) | **$235** (intrinsic $336, price $643) | `MA/` |
-| AXP | **Too hard for now** (deep dive 2026-12-17): open AML orders from Fed/OCC (bank gate 1) | **$164 if the orders are cleared** (intrinsic $286, price $298) | `AXP/` |
+| AXP | **Watch** (deep dive 2026-12-17; Murphy chose Watch despite open Fed/OCC AML orders) | **$164** (intrinsic $286, price $298) | `AXP/` |
 | PYPL, EEFT, TOST | Watch, not now | — | this file |
 | CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO | Too hard | — | `portfolio/too_hard.md` |
 

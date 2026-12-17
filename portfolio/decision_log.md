@@ -55,3 +55,8 @@ Format:
 - What would prove me wrong: orders lifted quickly with no growth limits, and the stock falls toward $164 meanwhile.
 - Review on: 2027-10-01 (or the day an 8-K/10-K says the orders were terminated)
 
+## 2026-12-17 — AXP — Watch (changed from Too hard, same day)
+- Price: $298.17  Buy price: $164  Intrinsic value: $286
+- Murphy chose Watch over Too hard on the decision card: keep AXP on the buy price list despite the open Fed/OCC AML orders
+  (an override of bank gate 1). Check the orders' status before any buy; move to Too hard if regulators restrict growth.
+- Review on: 2027-10-01
