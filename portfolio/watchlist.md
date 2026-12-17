@@ -24,6 +24,8 @@ _Generated 2026-12-17 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AXP](../industries/payments/AXP/research.md) | payments | tailwind | $298.17 | 2026-12-17 | $286.15 | **$163.80** | 82.0% above | 5.1% | 36.9% | 45.9% | P/B 5.85x | 2026-12-17 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
 |  | [MA](../industries/payments/MA/research.md) | payments | tailwind | $642.64 | 2026-12-16 | $351.54 | **$246.07** | 161.2% above | 1.2% | 189.9% | — | EV/OE 39.5x | 2026-12-17 |
+|  | [SPGI](../industries/financial_data_exchanges/SPGI/research.md) | financial_data_exchanges | tailwind | $453.98 | 2026-12-17 | $240.80 | **$168.56** | 169.3% above | 0.9% | 41.6% | — | EV/OE 33.7x | 2026-12-17 |
+|  | [MCO](../industries/financial_data_exchanges/MCO/research.md) | financial_data_exchanges | tailwind | $465.82 | 2026-12-17 | $217.82 | **$152.48** | 205.5% above | -2.2% | 63.3% | 35.7% | EV/OE 38.9x | 2026-12-17 |
 
 ### Held or tracked without a buy price
 

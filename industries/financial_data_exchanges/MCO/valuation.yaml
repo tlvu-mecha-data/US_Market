@@ -1,0 +1,185 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MCO"
+name: "Moody's Corporation"
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # legal duopoly in ratings, but issuance is cyclical (EPS −37% in 2022) and reputation risk (2008)
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + Moody's 10-K FY2025 (filed 2026-02-18), 10-Q Q3 2026 (filed 2026-10-21), Q3 2026 earnings release (8-K 2026-10-21), DEF 14A 2026; Webull for price"
+notes: "Deep dive 2026-12-17 (paired with SPGI). Retained test per share $0.12–0.17 per $1 (fails; buybacks at 25–35x earnings), company basis 36% (passes). Wonderful ratings business, full price."
+
+market:
+  price: 465.82            # USD per share, close 2026-12-17 (Webull, market closed)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 172.9  # 172.4m shares (Webull) + ~0.5m dilution from options/RSUs [Inference]; Q3 2026 diluted average 173.3m
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 568     # current portion of long-term debt
+  long_term_debt: 6343     # the €500m 2033 notes issued 12 Nov 2026 are left out: cash came in at the same time
+  lease_liabilities: 581   # operating lease liabilities (new New York headquarters added in 2026)
+  cash: 1513
+  short_term_investments: 108
+  operating_cash_needed: 164   # 2% of TTM revenue [Guess]; ~75% of cash sits outside the US (10-K FY2025)
+  minority_interest: 144
+  non_operating_assets: 0      # stakes in non-consolidated affiliates (~$0.8B book) left out [conservative]
+
+# history: calendar fiscal years from SEC companyfacts. net_income = attributable to Moody's.
+# buybacks_net = treasury shares bought − proceeds from stock plans. capex = capital additions.
+# maintenance_capex = all capex (Moody's capitalises software; we treat it all as needed to stand still) [Guess].
+# other_adjustments = − cash paid for acquisitions (Moody's grows partly by buying: BvD 2017, RMS 2021).
+# 2016 net income is after the $864m US settlement over pre-2008 ratings. Equity was negative until 2018 (buybacks).
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+#   TTM net income includes ~$210m after tax of gains on selling Learning Solutions and Regulatory Solutions [Inference:
+#   $296m pre-tax; company guides ~$1.18 per share for the year]. They are removed in the normalised figure below.
+history:
+  - year: 2016
+    revenue: 3604
+    net_income: 267
+    dividends: 285
+    buybacks_net: 667
+    equity_end: -1225
+    d_and_a: 127
+    capex: 115
+    maintenance_capex: 115
+    sbc: 98
+    other_adjustments: -81
+  - year: 2017
+    revenue: 4204
+    net_income: 1001
+    dividends: 290
+    buybacks_net: 151
+    equity_end: -328
+    d_and_a: 158
+    capex: 91
+    maintenance_capex: 91
+    sbc: 123
+    other_adjustments: -3511
+  - year: 2018
+    revenue: 4443
+    net_income: 1310
+    dividends: 337
+    buybacks_net: 165
+    equity_end: 459
+    d_and_a: 192
+    capex: 91
+    maintenance_capex: 91
+    sbc: 130
+    other_adjustments: -289
+  - year: 2019
+    revenue: 4829
+    net_income: 1422
+    dividends: 378
+    buybacks_net: 955
+    equity_end: 612
+    d_and_a: 200
+    capex: 69
+    maintenance_capex: 69
+    sbc: 136
+    other_adjustments: -162
+  - year: 2020
+    revenue: 5371
+    net_income: 1778
+    dividends: 420
+    buybacks_net: 464
+    equity_end: 1569
+    d_and_a: 220
+    capex: 103
+    maintenance_capex: 103
+    sbc: 154
+    other_adjustments: -897
+  - year: 2021
+    revenue: 6218
+    net_income: 2214
+    dividends: 463
+    buybacks_net: 726
+    equity_end: 2727
+    d_and_a: 257
+    capex: 139
+    maintenance_capex: 139
+    sbc: 175
+    other_adjustments: -2179
+  - year: 2022
+    revenue: 5468
+    net_income: 1374
+    dividends: 515
+    buybacks_net: 975
+    equity_end: 2519
+    d_and_a: 331
+    capex: 283
+    maintenance_capex: 283
+    sbc: 169
+    other_adjustments: -97
+  - year: 2023
+    revenue: 5916
+    net_income: 1607
+    dividends: 564
+    buybacks_net: 458
+    equity_end: 3318
+    d_and_a: 373
+    capex: 271
+    maintenance_capex: 271
+    sbc: 193
+    other_adjustments: -3
+  - year: 2024
+    revenue: 7088
+    net_income: 2058
+    dividends: 620
+    buybacks_net: 1239
+    equity_end: 3565
+    d_and_a: 431
+    capex: 317
+    maintenance_capex: 317
+    sbc: 220
+    other_adjustments: -221
+  - year: 2025
+    revenue: 7718
+    net_income: 2459
+    dividends: 701
+    buybacks_net: 1579
+    equity_end: 4054
+    d_and_a: 480
+    capex: 326
+    maintenance_capex: 326
+    sbc: 232
+    other_adjustments: -227
+  - year: 2026              # TTM to 30 Sep 2026
+    revenue: 8176
+    net_income: 2883
+    dividends: 710
+    buybacks_net: 2969
+    equity_end: 3268
+    d_and_a: 496
+    capex: 352
+    maintenance_capex: 352
+    sbc: 233
+    other_adjustments: -233   # −23 acquisitions − ~210 after-tax divestiture gains
+
+assumptions:
+  normalized_owner_earnings: 2230  # [Inference] average of FY2025 (2,163) and FY2026E (2,300). FY2026E = recurring net income 2,690
+                                   # (guided GAAP EPS $16.25 mid − $1.18 gains + $0.32 one-off tax reserve and duplicate rent; restructuring
+                                   # kept as a cost because Moody's restructures most years) × 174.5m shares + D&A 496 − recurring capex 360
+                                   # (guide $450m incl. $75–100m office moves) − acquisitions 450. Cash check: FCF guide $2.8B − SBC 0.23
+                                   # + office capex 0.09 − acquisitions 0.45 = 2.21B. Averaging with 2025 keeps us off a strong issuance year.
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08              # [Guess] revenue +8.3%/yr 2015–25, EPS +11.4%/yr (helped by buybacks); MA ARR +8%, rated issuance mid-single digits
+  growth_6_10:                  # blank → 5.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90            # [Inference] OE already deducts capex and acquisitions; Moody's paid out ~90% of profit 2023–TTM
+  holding_years: 5
+  exit_ev_oe: 20                # [Guess] below Visa/Mastercard (22x): ratings are cyclical; MCO's P/E fell to ~22x in 2018 and 2022 lows
+  target_return: 0.20
+  margin_of_safety:             # blank → 30% (medium risk)
+  buy_price_override:

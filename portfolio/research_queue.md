@@ -6,8 +6,8 @@ Order: tailwind industries first, then neutral, then headwind. Within an industr
 | Priority | Ticker | Industry | Wind | Why it is in the queue | Added |
 |---|---|---|---|---|---|
 | 1 | CME | financial_data_exchanges | tailwind | Best business in the folder: 62% margin, pays out all, EPS +14%/yr | 2026-12-17 |
-| 2 | MCO | financial_data_exchanges | tailwind | Ratings duopoly, 64% ratings margin; per-share retained test only 12–15% | 2026-12-17 |
-| 3 | SPGI | financial_data_exchanges | tailwind | Ratings twin of MCO plus indices; study with MCO | 2026-12-17 |
+| 2 | ~~MCO~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $152 | 2026-12-17 |
+| 3 | ~~SPGI~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $169 | 2026-12-17 |
 | 4 | MSCI | financial_data_exchanges | tailwind | Index fees on passive funds, ROIC 42%, retained test 24–26% | 2026-12-17 |
 | 5 | TW | financial_data_exchanges | tailwind | Mid-cap grower: revenue +18%/yr, net cash, retained test 28% | 2026-12-17 |
 | 6 | CBOE | financial_data_exchanges | tailwind | Mid-cap: SPX/VIX monopoly, EPS +20%/yr, retained test 29% | 2026-12-17 |

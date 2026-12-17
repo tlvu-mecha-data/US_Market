@@ -237,8 +237,8 @@ continuing insurance business is better than this test shows; it needs its own c
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
 | CME | Deep dive suggested (1st) | — | this file |
-| MCO | Deep dive suggested (2nd) | — | this file |
-| SPGI | Deep dive suggested (with MCO) | — | this file |
+| MCO | **Watch** (deep dive 2026-12-17; EV/OE 39×, price ~3× buy price) | $152 | [research](MCO/research.md) |
+| SPGI | **Watch** (deep dive 2026-12-17; EV/OE 34×, price ~2.7× buy price; Mobility spun off Jul 2026, Capital IQ under review) | $169 | [research](SPGI/research.md) |
 | MSCI | Deep dive suggested | — | this file |
 | TW | Deep dive suggested (mid-cap grower; filed under asset_managers_brokers in the industry map) | — | this file |
 | CBOE | Deep dive suggested (mid-cap grower) | — | this file |

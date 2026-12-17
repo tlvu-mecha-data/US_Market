@@ -109,3 +109,16 @@ Format:
 - What would prove me wrong: owner earnings on full tax keep rising ≥15% a year through FY2028 with a flat share count,
   and the FTC case ends without forced changes that raise churn.
 - Review on: 2029-03-01 (after the FY2028 10-K), or sooner if the FTC case is settled or the price falls toward ~$15.
+## 2026-12-17 — MCO and SPGI — Watch (deep dives as a pair)
+- Prices: MCO $465.82, SPGI $453.98 (Webull close 2026-12-17).
+- MCO: buy price **$152** (intrinsic $218, 30% MOS; 20%-return price $159). EV/OE 38.9×. Purest ratings business (~72% of
+  profit); Berkshire owns 13.9%. Per-share retained test $0.12–0.17 fails (buybacks at 25–40× earnings, MA acquisitions);
+  company basis $0.36 passes.
+- SPGI: buy price **$169** (intrinsic $241, 30% MOS; 20%-return price $172). EV/OE 33.7× after adding CME's 27% claim on
+  Indices. Ratings + S&P 500 indices + Platts + Capital IQ (under strategic review, AI risk). Mobility spun off 1 Jul 2026.
+  Per-share retained test $0.11–0.17 fails (IHS Markit share issue, buybacks).
+- Both: normalised owner earnings take ~3% off the strong 2026 issuance year; growth 8%, exit 20×, payout 90% [guesses].
+- Which first: whichever falls further below its buy price; today SPGI is closer (2.7× vs 3.1×).
+- What would prove me wrong: ratings losing share or a ratings scandal; MA ARR or Market Intelligence growth below ~5% (AI);
+  another large share-funded deal (SPGI).
+- Review on: after the FY2026 10-Ks (Feb 2027), or if either price falls below ~$250.

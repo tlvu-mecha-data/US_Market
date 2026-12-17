@@ -1,0 +1,188 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SPGI"
+name: "S&P Global Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # ratings duopoly + index franchise, but AI threat to Capital IQ (under strategic review) and issuance cycle
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + S&P Global 10-K FY2025 (filed 2026-02-11), 10-Q Q3 2026 (filed 2026-10-28), Q3 2026 earnings release (8-K 2026-10-27), 8-K 2026-07-02 (Mobility spin), 8-K 2026-11-18 (notes), DEF 14A 2026; Webull for price"
+notes: "Deep dive 2026-12-17 (paired with MCO). Mobility spun off 1 Jul 2026 (now MBGL). Retained test per share $0.11–0.17 per $1 (fails; IHS Markit share issue + buybacks at ~30x). More diversified than Moody's; more AI exposure."
+
+market:
+  price: 453.98            # USD per share, close 2026-12-17 (Webull, market closed); price history is adjusted for the spin
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 289.0  # 289.9m at 30 Sep 2026 − 1.3m extra shares delivered when the ASR closed 26 Oct + ~0.4m dilution [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2448    # includes $700m commercial paper and notes due within a year
+  long_term_debt: 10614    # the $2.0B of notes issued 18 Nov 2026 are left out: the cash came in at the same time
+  lease_liabilities: 521
+  cash: 2441               # cash, cash equivalents and restricted cash
+  short_term_investments: 0
+  operating_cash_needed: 300   # 2% of revenue [Guess]
+  minority_interest: 5468      # redeemable NCI 5,348 (CME Group's 27% of S&P Dow Jones Indices, carried at redemption value) + other NCI 120.
+                               # CME can make S&P buy it at fair value, so it is a real claim ahead of SPGI shareholders.
+  non_operating_assets: 0      # equity-method stakes ($624m book) left out [conservative]
+
+# history: calendar fiscal years from SEC companyfacts (as first reported, so FY2016–FY2025 include Mobility).
+# net_income = attributable to S&P Global (after CME's share of Indices). buybacks_net = repurchases − option proceeds.
+# FY2022 includes the IHS Markit merger (all-stock, ~$44B; equity jumped from $2.0B to $36.4B).
+# d_and_a is dominated by amortisation of IHS Markit intangibles (~$1.0B a year), which is not a cash cost, so
+# maintenance_capex = actual capex (not a multiple of D&A). other_adjustments = − acquisitions − the non-cash deferred-tax
+# credit on that amortisation (23%), so the add-back is after tax.
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026), net income incl. Mobility to 30 Jun 2026;
+#   it includes ~$315m after-tax gains on selling EDM/thinkFolio, Energy's geoscience software and a building.
+#   equity_end 19,710 is after distributing Mobility (~$11B of book equity) to shareholders on 1 Jul 2026.
+history:
+  - year: 2016
+    revenue: 5661
+    net_income: 2106
+    dividends: 380
+    buybacks_net: 1035
+    equity_end: 650
+    d_and_a: 181
+    capex: 115
+    maintenance_capex: 115
+    sbc: 76
+    other_adjustments: -199
+  - year: 2017
+    revenue: 6063
+    net_income: 1496
+    dividends: 421
+    buybacks_net: 926
+    equity_end: 709
+    d_and_a: 180
+    capex: 123
+    maintenance_capex: 123
+    sbc: 99
+    other_adjustments: -106
+  - year: 2018
+    revenue: 6258
+    net_income: 1958
+    dividends: 503
+    buybacks_net: 1626
+    equity_end: 628
+    d_and_a: 206
+    capex: 113
+    maintenance_capex: 113
+    sbc: 94
+    other_adjustments: -28
+  - year: 2019
+    revenue: 6699
+    net_income: 2123
+    dividends: 560
+    buybacks_net: 1200
+    equity_end: 479
+    d_and_a: 204
+    capex: 115
+    maintenance_capex: 115
+    sbc: 78
+    other_adjustments: -119
+  - year: 2020
+    revenue: 7442
+    net_income: 2339
+    dividends: 645
+    buybacks_net: 1148
+    equity_end: 509
+    d_and_a: 206
+    capex: 76
+    maintenance_capex: 76
+    sbc: 90
+    other_adjustments: -229
+  - year: 2021
+    revenue: 8297
+    net_income: 3024
+    dividends: 743
+    buybacks_net: -13
+    equity_end: 2032
+    d_and_a: 178
+    capex: 35
+    maintenance_capex: 35
+    sbc: 122
+    other_adjustments: -121
+  - year: 2022
+    revenue: 11181
+    net_income: 3248
+    dividends: 1024
+    buybacks_net: 11997
+    equity_end: 36388
+    d_and_a: 1013
+    capex: 89
+    maintenance_capex: 89
+    sbc: 214
+    other_adjustments: 2
+  - year: 2023
+    revenue: 12497
+    net_income: 2626
+    dividends: 1147
+    buybacks_net: 3288
+    equity_end: 34200
+    d_and_a: 1143
+    capex: 143
+    maintenance_capex: 143
+    sbc: 171
+    other_adjustments: -536
+  - year: 2024
+    revenue: 14208
+    net_income: 3852
+    dividends: 1134
+    buybacks_net: 3297
+    equity_end: 33159
+    d_and_a: 1173
+    capex: 124
+    maintenance_capex: 124
+    sbc: 247
+    other_adjustments: -553
+  - year: 2025
+    revenue: 15336
+    net_income: 4471
+    dividends: 1170
+    buybacks_net: 5001
+    equity_end: 31127
+    d_and_a: 1179
+    capex: 195
+    maintenance_capex: 195
+    sbc: 236
+    other_adjustments: -2269
+  - year: 2026              # TTM to 30 Sep 2026 (mixed: Mobility in Q4 2025 – Q2 2026)
+    revenue: 14990            # mixed: FY2025 15,336 − 9M 2025 as first reported 11,420 + 9M 2026 continuing 11,074. TODO: need FY2025 continuing revenue (FY2026 10-K)
+    net_income: 4986
+    dividends: 1146
+    buybacks_net: 6600
+    equity_end: 19710
+    d_and_a: 1219             # approximate (FY2025 total − 9M 2025 continuing + 9M 2026 continuing)
+    capex: 155
+    maintenance_capex: 155
+    sbc: 208
+    other_adjustments: -2695  # − acquisitions 2,181 (mostly With Intelligence, Nov 2025) − 315 after-tax gains − ~199 deferred-tax credit
+
+assumptions:
+  normalized_owner_earnings: 4400  # [Inference] FY2026E, continuing operations only (no Mobility). Income way: recurring net income 4,578
+                                   # (guided adjusted EPS $17.83 mid − $2.05 after-tax deal amortisation − $0.15 recurring severance and deal
+                                   # costs, × 293m shares) + amortisation after tax 600 + depreciation 115 − capex 160 (guide) − acquisitions
+                                   # 400/yr (10-yr average of cash deals ~$0.3B; With Intelligence $1.8B in 2025) = 4,733. Cash way: FCF after
+                                   # NCI ~4.9B − SBC 0.17 − acquisitions 0.4 = 4.33B. Midpoint 4,530, less ~3% because 2026 is a strong
+                                   # issuance year (same cushion as Moody's).
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.08              # [Guess] organic revenue +7.5–8.5% guided for 2026; ratings, indices and energy grow, Capital IQ slower
+  growth_6_10:                  # blank → 5.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90            # [Inference] OE already deducts capex and acquisitions; SPGI returned >100% of FCF 2023–2026
+  holding_years: 5
+  exit_ev_oe: 20                # [Guess] same as Moody's; SPGI's P/E low was ~25x in late 2022 and 2023 (GAAP EPS hit by deal amortisation)
+  target_return: 0.20
+  margin_of_safety:             # blank → 30% (medium risk)
+  buy_price_override:
