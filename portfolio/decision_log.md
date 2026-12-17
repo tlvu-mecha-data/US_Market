@@ -147,6 +147,19 @@ Format:
 - What would prove me wrong: Index retention < 94% or organic subscription growth < 5% for a year; another large ETF
   issuer switching index provider; leverage > 4×.
 - Review on: after the FY2026 10-K (Feb 2027), or if the price falls below ~$350.
+
+## 2026-12-17 — TW — Watch
+- Price: $122.43 (2026-12-17 close)  Buy price: **$47**  Intrinsic value: $68 base (bear $53, bull $91); 20%-return price $54
+- Thesis: leading electronic venue for Treasuries, euro government bonds, swaps and now US high-grade credit (27.9% of TRACE,
+  ahead of MarketAxess). Revenue +18.6% a year 2020–25, ~54% adjusted EBITDA margin, no debt, capex ~5% of revenue. Retained
+  test 27 cents per $1 per share (passes).
+- Why not now: 40× owner earnings (normalised $705M incl. Trumid, after $150M/yr acquisitions and 24% tax on the whole
+  business). Price needs ~20% a year growth for 5 years; expected ~0–1% a year at today's price.
+- Risks noted: record volumes may normalise; credit fees falling; Trumid bought at 19× synergised EBITDA; LSEG controls
+  89.9% of votes and may sell its stake.
+- What would prove me wrong: owner earnings >$850M in 2027 with Trumid integrated and fee declines slowing (raise buy price
+  to ~$52–55); credit share falling 4 quarters running (cut growth to 7%).
+- Review on: after the FY2026 10-K (~February 2027) and after the Trumid closing (H1 2027).
 ## 2026-12-17 — CBOE — Watch
 - Price: $364.22 (Webull close 2026-12-17)  Buy price: **$147**  Intrinsic value: $210 base (bear $154, bull $270); 20%-return price $163
 - Thesis: exclusive US licence for S&P 500 index options (SPX, extended to 2051 in Sept 2026) and owns VIX; index options are
