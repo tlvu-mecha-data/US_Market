@@ -93,3 +93,13 @@ Format:
   minus capex minus SBC, which counts share pay once), REI (not valued).
 - Decisions unchanged: V and MA stay Watch (still ~2.5× the buy price); PYPL and EEFT stay Too hard (business reasons).
 
+## 2026-12-17 — TOST — Too hard
+- Price: $32.31 (2026-12-17 close)  Buy price: none  Reference value: ~$25 base (bear $17, bull $36); $15 after 40% MOS; $17 for 20% a year
+- Thesis: restaurant operating system (POS, payroll, online ordering) with card processing on top; founder-run (founders ~41% of
+  votes, ~$1.7B of stock), no debt, operating income $512M TTM from $16M in 2024. Likely a real moat (switching costs).
+- Why Too hard: only two profit years; profit almost tax-free today; no recession tested; can't put 2031 earnings in a
+  reasonable range ($0.65B–$1.2B+ of owner earnings). FTC and seven states sued in Oct 2026 over fees and cancellation
+  (allegations, contested). CFO and CRO leave end 2026. At $32 the market already prices the bull case (~45× owner earnings).
+- What would prove me wrong: owner earnings on full tax keep rising ≥15% a year through FY2028 with a flat share count,
+  and the FTC case ends without forced changes that raise churn.
+- Review on: 2029-03-01 (after the FY2028 10-K), or sooner if the FTC case is settled or the price falls toward ~$15.
