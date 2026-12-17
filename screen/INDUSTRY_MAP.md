@@ -23,8 +23,8 @@ Method: start from the SEC industry code each company files under, then fix by h
 | [Real estate and REITs](../industries/real_estate/_companies.md) | neutral | 256 | 158 | 115 | CBRE, JLL, BEKE, WELL, AMT, CWK |
 | [Technology hardware and components](../industries/tech_hardware/_companies.md) | neutral | 196 | 81 | 61 | AAPL, DELL, CSCO, HPQ, HPE, JBL |
 | [Oil, gas and pipelines](../industries/energy/_companies.md) | neutral | 190 | 102 | 80 | CVX, MPC, PSX, VLO, COP, EPD |
-| [Retail (discount, warehouse, home improvement, e-commerce)](../industries/retail/_companies.md) | neutral | 168 | 100 | 62 | WMT, COST, JD, HD, KR, TGT |
-| [Railroads, trucking, airlines and logistics](../industries/transportation/_companies.md) | neutral | 161 | 84 | 36 | FDX, UPS, DAL, UAL, AAL, LUV |
+| [Retail (discount, warehouse, home improvement, e-commerce)](../industries/retail/_companies.md) | neutral | 167 | 99 | 62 | WMT, COST, JD, HD, KR, TGT |
+| [Railroads, trucking, airlines and logistics](../industries/transportation/_companies.md) | neutral | 162 | 85 | 36 | FDX, UPS, DAL, UAL, AAL, LUV |
 | [IT services and consulting](../industries/it_services/_companies.md) | neutral | 145 | 55 | 24 | ACN, CDW, CTSH, LDOS, KD, DXC |
 | [Restaurants, travel and leisure](../industries/restaurants_leisure/_companies.md) | neutral | 142 | 73 | 58 | SBUX, MCD, CCL, MAR, RCL, MGM |
 | [Insurance (P&C, life, reinsurance, brokers)](../industries/insurance/_companies.md) | neutral | 125 | 98 | 68 | PGR, MET, ALL, PRU, CB, TRV |

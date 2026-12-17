@@ -5024,7 +5024,6 @@ BZUN,BZUN,Baozun Inc.,retail,E-commerce,SEC industry code,5961,Retail-Catalog & 
 ARHS,ARHS,"Arhaus, Inc.",retail,Home and electronics retail,SEC industry code,5712,Retail-Furniture Stores,Nasdaq,1379222000,67256000,418228000,458900000,False,operating,1875444
 NGVC,NGVC,"Natural Grocers by Vitamin Cottage, Inc.",retail,Grocery,SEC industry code,5411,Retail-Grocery Stores,NYSE,1330836000,46444000,220011000,246859823,False,operating,1547459
 BKE,BKE,BUCKLE INC,retail,Apparel retail,SEC industry code,5651,Retail-Family Clothing Stores,NYSE,1297835000,209744000,424643000,1523351809,False,operating,885245
-GCT,GCT,GigaCloud Technology Inc,retail,E-commerce,SEC industry code,5961,Retail-Catalog & Mail-Order Houses,Nasdaq,1289897000,137372000,485799000,513000000,False,operating,1857816
 EZPW,EZPW,EZCORP INC,retail,Drug and specialty stores,SEC industry code,5900,Retail-Miscellaneous Retail,Nasdaq,1274280000,109613000,1025485000,1342000000,False,operating,876523
 SFIX,SFIX,"Stitch Fix, Inc.",retail,E-commerce,SEC industry code,5961,Retail-Catalog & Mail-Order Houses,Nasdaq,1267171000,-28739000,209340000,,False,operating,1576942
 RVLV,RVLV,"Revolve Group, Inc.",retail,E-commerce,SEC industry code,5961,Retail-Catalog & Mail-Order Houses,NYSE,1225682000,61709000,,804300000,False,operating,1746618
@@ -5769,6 +5768,7 @@ ULH,ULH,"UNIVERSAL LOGISTICS HOLDINGS, INC.",transportation,Trucking and ground 
 VTOL,VTOL,Bristow Group Inc.,transportation,Airlines,SEC industry code,4522,"Air Transportation, Nonscheduled",NYSE,1490512000,129074000,1059705000,816833000,False,operating,1525221
 TDW,TDW,TIDEWATER INC,transportation,Water transport,SEC industry code,4400,Water Transportation,NYSE,1352786000,333500000,1365388000,2100000000,False,operating,98222
 NMM,NMM,Navios Maritime Partners L.P.,transportation,Water transport,SEC industry code,4412,Deep Sea Foreign Transportation of  Freight,NYSE,1344143000,285334000,,,True,other,1415921
+GCT,GCT,GigaCloud Technology Inc,transportation,Logistics,hand: Murphy's research: service revenue is mostly delivery and warehousing,5961,Retail-Catalog & Mail-Order Houses,Nasdaq,1289897000,137372000,485799000,513000000,False,operating,1857816
 CVLG,CVLG,"COVENANT LOGISTICS GROUP, INC.",transportation,Trucking and ground transport,SEC industry code,4213,Trucking (No Local),NYSE,1164472000,7239000,403996000,399300000,False,operating,928658
 SBLK,SBLK,Star Bulk Carriers Corp.,transportation,Water transport,SEC industry code,4412,Deep Sea Foreign Transportation of  Freight,Nasdaq,1042499000,84174000,2449263000,,True,other,1386716
 DAC,DAC,Danaos Corp,transportation,Water transport,SEC industry code,4412,Deep Sea Foreign Transportation of  Freight,NYSE,1042456000,494614000,3795577000,,True,other,1369241
