@@ -225,6 +225,8 @@ FOLDER_OVERRIDE = {
     "KLAC": "semiconductors", "LRCX": "semiconductors", "AMAT": "semiconductors",
     "BRK-B": "conglomerates", "AMZN": "internet_platforms", "NFLX": "media_entertainment",
     "NKE": "apparel_luxury", "DECK": "apparel_luxury", "CTAS": "business_services",
+    "ETN": "electrical_equipment", "HUBB": "electrical_equipment", "VRT": "electrical_equipment",
+    "GEV": "electrical_equipment", "AYI": "electrical_equipment", "NVT": "electrical_equipment",
 }
 
 
