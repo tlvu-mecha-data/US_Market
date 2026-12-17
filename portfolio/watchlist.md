@@ -19,7 +19,7 @@ _Generated 2026-12-17 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Too hard / rejected (with a file)
 
-[AXP](../industries/payments/AXP/research.md) (Too hard)
+[AXP](../industries/payments/AXP/research.md) (Too hard), [PYPL](../industries/payments/PYPL/research.md) (Too hard)
 
 ✅ = price is at or below the buy price → reread the thesis, check the news, then decide.
 <!-- AUTO_TABLE:END -->
