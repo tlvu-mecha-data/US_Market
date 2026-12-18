@@ -170,6 +170,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ANET](../industries/tech_hardware/ANET/research.md) | tech_hardware | neutral | $219.67 | 2026-12-17 | $69.83 | **$48.88** | 349.4% above | -13.2% | 35.3% | 50.0% | EV/OE 84.6x | 2026-12-18 |
 |  | [AJG](../industries/insurance/AJG/research.md) | insurance | neutral | $275.30 | 2026-12-17 | $107.63 | **$56.33** | 388.7% above | -5.5% | 11.9% | 5.0% | EV/OE 36.2x | 2026-12-18 |
 |  | [MU](../industries/semiconductors/MU/research.md) | semiconductors | tailwind | $859.81 | 2026-12-17 | $305.01 | **$156.17** | 450.6% above | -23.2% | 37.1% | 383.9% | EV/OE 60.0x | 2026-12-18 |
+|  | [CSX](../industries/transportation/CSX/research.md) | transportation | neutral | $47.20 | 2026-12-17 | $16.18 | **$7.88** | 498.8% above | -6.0% | 28.2% | — | EV/OE 40.4x | 2026-12-18 |
 
 ### Held or tracked without a buy price
 

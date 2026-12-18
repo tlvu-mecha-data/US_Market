@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CSX"
+name: "CSX Corporation"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # eastern rail duopoly, steady business; new CEO (Sep 2025) mid-turnaround, merger pressure from Ancora; debt ~2.7x EBITDA. Standard 30%.
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; FY2025 revenue $14.09B, operating income $4.52B, EPS $1.54 (adj. $1.61) checked against CSX Q4/FY2025 release (investors.csx.com, Jan 2026) - match. Q3 2026 checked against Railway Age (Oct 2026). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the $3.5B one-off tax-reform gain. 2025 other_adjustments adds back the $164M goodwill impairment (Q3 2025). Maintenance capex = all capex (railroads must keep spending to keep the network)."
+
+market:
+  price: 47.20             # close 2026-12-17 (Webull pre_close, read 2026-12-18 ~11:09 ET; intraday $48.11)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1853   # Q3 2026 diluted weighted average (Webull); 1,843m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1702
+  long_term_debt: 17102
+  lease_liabilities: 0     # TODO: operating lease liability from 10-K FY2025 note (small next to $18.8B debt)
+  cash: 1223
+  short_term_investments: 382
+  operating_cash_needed: 300   # ~2% of TTM revenue (~$14.9B)
+  minority_interest: 6
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 11069, net_income: 1714, dividends: 680, buybacks_net: 1056, equity_end: 11679, d_and_a: 1301, capex: 2398, maintenance_capex: 2398, sbc: , interest_expense: 569, other_adjustments: 0}
+  - {year: 2017, revenue: 11408, net_income: 1965, dividends: 708, buybacks_net: 1970, equity_end: 14705, d_and_a: 1315, capex: 2040, maintenance_capex: 2040, sbc: , interest_expense: 533, other_adjustments: 0}
+  - {year: 2018, revenue: 12250, net_income: 3309, dividends: 751, buybacks_net: 4671, equity_end: 12563, d_and_a: 1331, capex: 1745, maintenance_capex: 1745, sbc: , interest_expense: 607, other_adjustments: 0}
+  - {year: 2019, revenue: 11940, net_income: 3331, dividends: 763, buybacks_net: 3373, equity_end: 11848, d_and_a: 1349, capex: 1657, maintenance_capex: 1657, sbc: , interest_expense: 689, other_adjustments: 0}
+  - {year: 2020, revenue: 10583, net_income: 2765, dividends: 797, buybacks_net: 867, equity_end: 13101, d_and_a: 1383, capex: 1626, maintenance_capex: 1626, sbc: , interest_expense: 737, other_adjustments: 0}
+  - {year: 2021, revenue: 12522, net_income: 3781, dividends: 839, buybacks_net: 2886, equity_end: 13490, d_and_a: 1420, capex: 1791, maintenance_capex: 1791, sbc: , interest_expense: 715, other_adjustments: 0}
+  - {year: 2022, revenue: 14853, net_income: 4166, dividends: 852, buybacks_net: 4731, equity_end: 12615, d_and_a: 1500, capex: 2133, maintenance_capex: 2133, sbc: , interest_expense: 700, other_adjustments: 0}
+  - {year: 2023, revenue: 14657, net_income: 3668, dividends: 882, buybacks_net: 3482, equity_end: 11980, d_and_a: 1607, capex: 2257, maintenance_capex: 2257, sbc: , interest_expense: 730, other_adjustments: 0}
+  - {year: 2024, revenue: 14540, net_income: 3470, dividends: 930, buybacks_net: 2237, equity_end: 12502, d_and_a: 1658, capex: 2529, maintenance_capex: 2529, sbc: , interest_expense: 747, other_adjustments: 0}
+  - {year: 2025, revenue: 14092, net_income: 2889, dividends: 972, buybacks_net: 1396, equity_end: 13155, d_and_a: 1680, capex: 2902, maintenance_capex: 2902, sbc: , interest_expense: 799, other_adjustments: 164}
+
+assumptions:
+  normalized_owner_earnings: 2600  # research.md section 6: FY2025 adj. NI 3,015 + D&A 1,680 - capex 2,902 (tunnel + hurricane rebuild) = 1,793;
+                                   # TTM to Q3 2026: NI 3,581 + D&A 1,643 - capex 2,389 = 2,835 (fuel surcharges + recovery year).
+                                   # 2,600 = between, leaning to TTM since the big projects are finished. SBC already inside net income.
+  normalize_years: 3
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.07                 # [Inference] price above inflation + modest volume + margin recovery toward 35-38% (analysts model ~300bp in 2027)
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.10          # [Fact-based] retained-earnings test 6-12c per $1 (research.md section 3)
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] well below today's ~40x; CSX P/E ranged ~15-25x over 2016-2025
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

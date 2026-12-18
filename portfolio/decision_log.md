@@ -1218,3 +1218,16 @@ Format:
 - What would prove me wrong: if 18% margins are the new normal, the 20%-price is still only ~$102 (exit 15x) or ~$115 (exit 18x).
 - Review on: fiscal 2026 results (mid-March 2027) or price near $100. Open: 10-K Items 1A/3, proxy.
 - Plain-English doc: https://claude.ai/artifact/UVfXXBnq57Eq8NxhQ6BfNQ
+
+## 2026-12-18 — CSX (CSX Corporation): Watch, buy price $8
+
+- Decision: **Watch**. Buy price $8 (intrinsic value $16 less 30% = $11; 20%-a-year price $7.88). Price $47.20 (Webull close
+  2026-12-17), expected return ~-6% a year, EV/OE 40.4x on $2.6B normal owner earnings. Generous case (OE = TTM net income
+  $3.6B, 9% growth, 26x exit): 20%-a-year price ~$22.50, ~+7%/yr.
+- Quality: eastern duopoly with NSC, never a loss. ROE 17-31% (2017-25), flattered by $26.7B buybacks (shares -35%) partly
+  debt-funded (debt $11.3B -> $18.8B). Fails the retained earnings test: 6c per $1 (10c per share) 2016-25; 8c/12c to TTM.
+- 2025 margin 32% (Baltimore tunnel + Helene rebuild, new CEO Steve Angel Sep 2025); 2026 recovery, Q3 margin 39%.
+- Main risks: price; UP-NSC merger creates a coast-to-coast rival (STB decision mid-2027+); no CSX merger partner (BNSF, CPKC
+  declined); NTSB probe of Dec 2025 conductor death.
+- Numbers: Webull, FY2025 checked against CSX's Q4/FY2025 release. Write-up `industries/transportation/CSX/research.md`.
+- Plain-English doc: https://claude.ai/artifact/49HgC8AdYKqfmQ5rcGdtGV
