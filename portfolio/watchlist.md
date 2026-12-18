@@ -21,6 +21,8 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $202.45 | 2026-12-17 | $264.15 | **$158.49** | 27.7% above | 15.0% | 38.3% | — | EV/OE 12.0x | 2026-12-18 |
+|  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $32.00 | 2026-12-17 | $39.99 | **$24.91** | 28.4% above | 13.2% | 16.6% | — | EV/OE 14.7x | 2026-12-18 |
+|  | [BKNG](../industries/internet_platforms/BKNG/research.md) | internet_platforms | tailwind | $148.21 | 2026-12-17 | $172.45 | **$112.77** | 31.4% above | 13.6% | 56.8% | — | EV/OE 17.1x | 2026-12-18 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
 |  | [CHKP](../industries/software/CHKP/research.md) | software | tailwind | $166.93 | 2026-12-17 | $147.28 | **$103.10** | 61.9% above | 5.4% | 28.9% | — | EV/OE 19.4x | 2026-12-18 |
@@ -39,6 +41,8 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GGG](../industries/industrial_machinery/GGG/research.md) | industrial_machinery | tailwind | $69.30 | 2026-12-17 | $48.69 | **$34.08** | 103.3% above | 4.0% | 26.1% | 14.3% | EV/OE 23.5x | 2026-12-18 |
 |  | [BR](../industries/financial_data_exchanges/BR/research.md) | financial_data_exchanges | tailwind | $190.98 | 2026-12-17 | $138.67 | **$93.62** | 104.0% above | 5.5% | 35.0% | 48.7% | EV/OE 22.9x | 2026-12-17 |
 |  | [MWA](../industries/industrial_machinery/MWA/research.md) | industrial_machinery | tailwind | $22.01 | 2026-12-17 | $17.54 | **$10.78** | 104.2% above | 2.4% | 17.3% | 52.6% | EV/OE 20.8x | 2026-12-18 |
+|  | [GOOGL](../industries/internet_platforms/GOOGL/research.md) | internet_platforms | tailwind | $279.92 | 2026-12-17 | $209.39 | **$136.20** | 105.5% above | 2.1% | 32.6% | 117.3% | EV/OE 29.8x | 2026-12-18 |
+|  | [MELI](../industries/internet_platforms/MELI/research.md) | internet_platforms | tailwind | $1,445.32 | 2026-12-17 | $1,344.33 | **$680.10** | 112.5% above | 4.9% | 39.7% | — | EV/OE 28.0x | 2026-12-18 |
 |  | [ADP](../industries/software/ADP/research.md) | software | tailwind | $306.51 | 2026-12-17 | $199.01 | **$143.99** | 112.9% above | 2.2% | 85.2% | — | EV/OE 26.7x | 2026-12-18 |
 |  | [ASML](../industries/semiconductors/ASML/research.md) | semiconductors | tailwind | $1,396.20 | 2026-12-17 | $921.84 | **$645.29** | 116.4% above | 3.5% | 59.0% | 117.3% | EV/OE 42.5x | 2026-12-18 |
 |  | [AWI](../industries/building_construction/AWI/research.md) | building_construction | tailwind | $176.81 | 2026-12-17 | $120.29 | **$81.42** | 117.2% above | 2.6% | 41.4% | — | EV/OE 23.7x | 2026-12-18 |
@@ -46,6 +50,8 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PAYC](../industries/software/PAYC/research.md) | software | tailwind | $238.79 | 2026-12-17 | $167.55 | **$109.30** | 118.5% above | 0.8% | 31.5% | 40.9% | EV/OE 28.3x | 2026-12-18 |
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |
+|  | [META](../industries/internet_platforms/META/research.md) | internet_platforms | tailwind | $703.80 | 2026-12-17 | $481.29 | **$308.10** | 128.4% above | 0.8% | 30.8% | 52.7% | EV/OE 30.4x | 2026-12-18 |
+|  | [EXPE](../industries/internet_platforms/EXPE/research.md) | internet_platforms | tailwind | $233.66 | 2026-12-17 | $205.86 | **$102.04** | 129.0% above | 3.5% | 43.3% | — | EV/OE 19.5x | 2026-12-18 |
 |  | [WEC](../industries/utilities/WEC/research.md) | utilities | tailwind | $114.16 | 2026-12-17 | $68.80 | **$48.16** | 137.1% above | 6.9% | 12.5% | 16.6% | P/B 2.58x | 2026-12-18 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
 |  | [CBOE](../industries/financial_data_exchanges/CBOE/research.md) | financial_data_exchanges | tailwind | $364.22 | 2026-12-17 | $210.46 | **$147.32** | 147.2% above | 0.5% | 20.4% | 56.2% | EV/OE 34.2x | 2026-12-17 |
@@ -69,6 +75,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CSL](../industries/building_construction/CSL/research.md) | building_construction | tailwind | $397.48 | 2026-12-17 | $241.13 | **$144.18** | 175.7% above | 0.6% | 30.7% | — | EV/OE 25.0x | 2026-12-18 |
 |  | [LECO](../industries/industrial_machinery/LECO/research.md) | industrial_machinery | tailwind | $256.41 | 2026-12-17 | $143.77 | **$90.54** | 183.2% above | -2.1% | 43.4% | 68.9% | EV/OE 28.0x | 2026-12-18 |
 |  | [VEEV](../industries/software/VEEV/research.md) | software | tailwind | $265.42 | 2026-12-17 | $133.63 | **$93.54** | 183.7% above | -7.2% | 16.1% | 18.7% | EV/OE 49.0x | 2026-12-18 |
+|  | [ABNB](../industries/internet_platforms/ABNB/research.md) | internet_platforms | tailwind | $182.45 | 2026-12-17 | $92.07 | **$63.99** | 185.1% above | -7.0% | 35.2% | — | EV/OE 44.3x | 2026-12-18 |
 |  | [ETN](../industries/electrical_equipment/ETN/research.md) | electrical_equipment | tailwind | $331.68 | 2026-12-17 | $179.98 | **$115.49** | 187.2% above | 0.8% | 18.1% | 118.6% | EV/OE 30.6x | 2026-12-18 |
 |  | [DE](../industries/industrial_machinery/DE/research.md) | industrial_machinery | tailwind | $613.52 | 2026-12-17 | $343.80 | **$206.28** | 197.4% above | -2.9% | 32.4% | -11.3% | EV/OE 28.7x | 2026-12-18 |
 |  | [FICO](../industries/financial_data_exchanges/FICO/research.md) | financial_data_exchanges | tailwind | $633.13 | 2026-12-17 | $409.95 | **$209.09** | 202.8% above | 3.5% | 64.3% | — | EV/OE 22.2x | 2026-12-18 |
@@ -82,6 +89,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CAT](../industries/industrial_machinery/CAT/research.md) | industrial_machinery | tailwind | $569.64 | 2026-12-17 | $275.47 | **$165.28** | 244.7% above | -6.0% | 49.7% | 133.9% | EV/OE 33.5x | 2026-12-18 |
 |  | [MSCI](../industries/financial_data_exchanges/MSCI/research.md) | financial_data_exchanges | tailwind | $630.51 | 2026-12-17 | $260.50 | **$182.35** | 245.8% above | -1.5% | 111.1% | — | EV/OE 45.0x | 2026-12-17 |
 |  | [PH](../industries/industrial_machinery/PH/research.md) | industrial_machinery | tailwind | $928.69 | 2026-12-17 | $440.32 | **$266.88** | 248.0% above | -4.9% | 24.5% | 37.5% | EV/OE 34.2x | 2026-12-18 |
+|  | [AMZN](../industries/internet_platforms/AMZN/research.md) | internet_platforms | tailwind | $259.43 | 2026-12-17 | $124.43 | **$73.28** | 254.0% above | -6.4% | 22.2% | 41.5% | EV/OE 44.4x | 2026-12-18 |
 |  | [HUBB](../industries/electrical_equipment/HUBB/research.md) | electrical_equipment | tailwind | $428.01 | 2026-12-17 | $235.07 | **$119.82** | 257.2% above | -1.2% | 26.6% | 31.2% | EV/OE 27.7x | 2026-12-18 |
 |  | [HEI](../industries/aerospace_defense/HEI/research.md) | aerospace_defense | tailwind | $344.27 | 2026-12-17 | $131.18 | **$91.83** | 274.9% above | -3.7% | 18.0% | 31.3% | EV/OE 50.9x | 2026-12-18 |
 |  | [STRL](../industries/building_construction/STRL/research.md) | building_construction | tailwind | $318.27 | 2026-12-17 | $143.04 | **$80.14** | 297.2% above | -10.9% | 32.0% | 46.2% | EV/OE 41.3x | 2026-12-18 |
@@ -96,7 +104,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Too hard / rejected (with a file)
 
-[EEFT](../industries/payments/EEFT/research.md) (Too hard), [PYPL](../industries/payments/PYPL/research.md) (Too hard), [TOST](../industries/payments/TOST/research.md) (Too hard)
+[YELP](../industries/internet_platforms/YELP/research.md) (Too hard), [EEFT](../industries/payments/EEFT/research.md) (Too hard), [PYPL](../industries/payments/PYPL/research.md) (Too hard), [TOST](../industries/payments/TOST/research.md) (Too hard)
 
 ✅ = price is at or below the buy price → reread the thesis, check the news, then decide.
 <!-- AUTO_TABLE:END -->

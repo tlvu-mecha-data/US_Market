@@ -596,3 +596,13 @@ Format:
 - Why only Watch: ~43× normal owner earnings (€11.5B on €40B normal sales); expected ~3.5% a year at today's price.
 - What would prove me wrong: 2027–28 sales holding near €45B at ~40% operating margin (buy toward ~$860).
 - Review on: FY2026 results and 2027 outlook (late Jan 2027), MATCH Act. Plain-English doc: https://claude.ai/artifact/UR7rW51fAfEYNPhE5Yxp2E
+
+## 2026-12-18 — Internet platforms: GOOGL, META, AMZN, BKNG, ABNB, MELI, EXPE, CARG — Watch; YELP — Too hard (industry study + lean deep dives, US_Market workspace)
+
+- Decision: eight on Watch. Buy prices: GOOGL $136, META $308, AMZN $73, BKNG $113, ABNB $64, MELI $680, EXPE $102, CARG $25
+  (prices 2026-12-17: $280, $704, $259, $148, $182, $1,445, $234, $32). YELP to the too hard pile (ad clicks shrinking to AI search).
+- Why: superb businesses, but the giants now spend 3–6x depreciation on AI data centres; even treating that as growth, they
+  are fully priced. Best value: Booking (~13.6%/yr expected) and CarGurus (~13%).
+- Biggest risks: AI capex earning poor returns; AI assistants bypassing travel sites and search; antitrust remedies (Google).
+- What would prove me wrong: capex falling back toward depreciation with margins intact → raise Big Tech owner earnings.
+- Review on: FY2026 10-Ks (Feb 2027).
