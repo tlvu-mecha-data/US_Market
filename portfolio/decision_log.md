@@ -437,6 +437,21 @@ Format:
 - What would prove me wrong: US growth steadying at 12%+ with stable instrument pricing through 2027.
 - Review on: FY2026 10-K (Feb 2027)
 
+## 2026-12-18 — HEI — Watch
+- Price: $344.27 HEI (Webull close 2026-12-17); HEI.A ~$252.65 (undated quote)  Buy price: **$92** (either class)  Intrinsic value: $131 (bear ~$102, bull ~$177); 20%-return price $109
+- Thesis: niche aerospace parts (FAA-approved replacement parts, 67% of sales) and defense/space electronics (33%); operating
+  margin 20–25% every year for 10 years incl. 2020; FY2026 sales $5.43B, op. income $1.34B (24.7%), EPS $6.45; ROE on start
+  equity 15–24%; family-run; net debt/EBITDA 1.4×.
+- Why only Watch: FY2026 is a record margin at an aftermarket boom (FSG organic growth slowed to 9% in Q4); ~18 cents of EPS per
+  $1 retained per share (just under the bar) because acquisitions are bought at full prices; P/E ~53×. Expected return about
+  −4% a year (HEI) and +2% (HEI.A).
+- Share class: same profits and dividends, Class A has 1/10 vote and trades ~27% cheaper → prefer HEI.A.
+- Method: EV/owner earnings. Normal unlevered OE ~$1.0B (HEICO's share) = 22.5% margin on FY2026 sales + ~$150m amortization,
+  21% tax, less 7.1% NCI; growth 9% then 6%, exit 25×, MOS 30%. FY2026 from 8-K/10-K; history from Webull (SEC data blocked).
+- What would prove me wrong: FSG growth ~10%+ after the boom with ~24% margins (normal OE ~$1.12B → buy ~$124). Lower on a big
+  expensive deal.
+- Review on: Q1 FY2027 results (late Feb 2027). Plain-English doc: https://claude.ai/artifact/6MWBnuAEtNVrfnfVG8XVRt
+
 ## 2026-12-18 — GE — Watch
 - Price: $331.85 (Webull close 2026-12-17)  Buy price: **$102**  Intrinsic value: $157 (bear ~$121, bull ~$194); 20%-return price $121
 - Thesis: biggest engine aftermarket (~50,000 commercial + 30,000 military engines; CES services $25.0B of $33.3B in FY2025, CES

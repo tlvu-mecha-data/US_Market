@@ -1,0 +1,114 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HEI"
+name: "HEICO Corporation"
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # great record and family management, but the aftermarket is at a boom, acquisitions at full prices, price far above value; MOS 30%
+tailwind: tailwind
+updated: "2026-12-18"
+source: "HEICO 8-K Q4 FY2026 earnings release (2026-12-15/16) and 10-K FY2026 (filed 2026-12-17) for FY2026; Webull annual statements FY2017-FY2025 (checked against the FY2025 10-K totals); Class A voting rights from the 10-K FY2019 Exhibit 4.1. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 31 October. Two share classes with identical economics (Common HEI: 1 vote; Class A HEI.A: 1/10 vote). Diluted share count covers both classes, so the per-share value applies to both; EV below uses the HEI price for every share and overstates market EV by ~$8B (Class A trades ~27% cheaper)."
+
+market:
+  price: 344.27            # USD per share, HEI (Common) close 2026-12-17 (Webull pre_close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 141.2  # FY2026 weighted-average diluted, both classes (8-K Q4 FY2026); 139.86m outstanding on 14 Dec 2026 (55.31m Common + 84.55m Class A)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 2441     # total debt $2,440.6m (8-K Q4 FY2026)
+  lease_liabilities: 0     # TODO: need operating lease liability from the 10-K FY2026 lease note
+  cash: 237
+  short_term_investments: 0
+  operating_cash_needed: 100    # ~2% of revenue
+  minority_interest: 0     # handled in normalized OE: owner earnings below are HEICO's share only (NCI took 7.1% of FY2026 net income; book value of redeemable NCI $684m)
+  non_operating_assets: 0
+
+# history: Webull annual statements FY2022-FY2025, 8-K Q4 FY2026 for FY2026. Net income = attributable to HEICO.
+# equity_end = HEICO shareholders' equity (excludes redeemable and other noncontrolling interests).
+# FY2026 equity_end is an ESTIMATE: total shareholders' equity incl. non-redeemable NCI $5,203.6m less ~$80m NCI.
+history:
+  - year: 2022
+    revenue: 2208
+    net_income: 352
+    dividends: 24
+    buybacks_net: 24
+    equity_end: 2606
+    d_and_a: 96
+    capex: 32
+    sbc:
+    interest_expense: 6
+    other_adjustments: 0
+  - year: 2023
+    revenue: 2968
+    net_income: 404
+    dividends: 27
+    buybacks_net: 8
+    equity_end: 3146
+    d_and_a: 130
+    capex: 49
+    sbc:
+    interest_expense: 73
+    other_adjustments: 0
+  - year: 2024
+    revenue: 3858
+    net_income: 514
+    dividends: 29
+    buybacks_net: 22
+    equity_end: 3637
+    d_and_a: 175
+    capex: 58
+    sbc:
+    interest_expense: 149
+    other_adjustments: 0
+  - year: 2025
+    revenue: 4485
+    net_income: 690
+    dividends: 32
+    buybacks_net: 9
+    equity_end: 4305
+    d_and_a: 196
+    capex: 73
+    sbc:
+    interest_expense: 130
+    other_adjustments: 0
+  - year: 2026
+    revenue: 5427
+    net_income: 910
+    dividends: 35
+    buybacks_net: 0        # TODO: shares withheld for option taxes not in the release
+    equity_end: 5124       # estimate, see above
+    d_and_a: 227
+    capex: 79
+    sbc:
+    interest_expense: 133
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 1000  # UNLEVERED, HEICO's share. Built in research.md §6: FY2026 revenue $5,427m x normal
+                                   # operating margin 22.5% (10-yr average 21.8%; FY2026 peak 24.7%) = $1,221m, plus
+                                   # ~$150m amortization of acquired intangibles (non-cash) = EBITA $1,371m x (1 - 21% tax)
+                                   # = $1,083m x (1 - 7.1% NCI share) = ~$1,006m. Capex ~ depreciation; SBC ($46m) already
+                                   # inside operating income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.09                 # [Guess] organic ~7% + small acquisitions; acquisitions treated as value-neutral (paid at full prices)
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # [Inference] ~40% of OE goes to acquisitions to keep growth near 9%
+  holding_years: 5
+  exit_ev_oe: 25                   # [Guess] premium franchise multiple on normal OE (HEICO has traded at 30-60x)
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
