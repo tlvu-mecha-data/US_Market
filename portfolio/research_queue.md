@@ -62,12 +62,23 @@ below are free for whichever worker runs out first (rule 5).
 | 24 | TDG | aerospace_defense | tailwind | Duet | queued | Provisional: sole-source aircraft parts, very high margins, heavy debt | 2026-12-18 |
 | 25 | HEI | aerospace_defense | tailwind | Duet | queued | Provisional, mid-size grower: replacement aircraft parts and electronics, family-run compounder | 2026-12-18 |
 | 26 | HWM | aerospace_defense | tailwind | Duet | queued | Provisional: jet engine castings and fasteners | 2026-12-18 |
-| 27 | (industry study) | medical_devices | tailwind | Duet | in progress | Ageing population, more procedures, regulatory moats. Study adds its own company rows (big names first, e.g. ISRG, SYK, BSX, ABT; then small/mid growers) | 2026-12-18 |
+| 27 | ~~(industry study)~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: tailwind confirmed, slower (GLP-1, ACA subsidies, Medicare bidding, China, tariffs). Best: ISRG, RMD. Deep dives rows 28–37; later INSP, TMDX, PODD, WST, EW; too hard BAX, BDX, ZBH. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
+| 28 | ISRG | medical_devices | tailwind | Duet | queued | Big, best business: robot + instruments every procedure, no debt; −31% from high | 2026-12-18 |
+| 29 | RMD | medical_devices | tailwind | Duet | queued | Big: ROE 16–26% every year, P/E 23; test the GLP-1 fear | 2026-12-18 |
+| 30 | SYK | medical_devices | tailwind | Duet | queued | Big: best acquirer, Mako robots; ROE 11–19% | 2026-12-18 |
+| 31 | ABT | medical_devices | tailwind | Duet | queued | Big: diversified, Libre sensors; exposed to Medicare bidding | 2026-12-18 |
+| 32 | BSX | medical_devices | tailwind | Duet | queued | Big: −55% after ablation competition and guidance cut; moat damaged or chance? | 2026-12-18 |
+| 33 | DXCM | medical_devices | tailwind | Duet | queued | Big: sensor razor-blade; check FDA quality record and 2027 Medicare bidding | 2026-12-18 |
+| 34 | LMAT | medical_devices | tailwind | Duet | queued | Small/mid, best candidate: vascular grafts, margins 12–18% every year, EPS +19%/yr, −33% | 2026-12-18 |
+| 35 | UFPT | medical_devices | tailwind | Duet | queued | Small/mid grower: device components, EPS +38%/yr; check customer concentration | 2026-12-18 |
+| 36 | IRMD | medical_devices | tailwind | Duet | queued | Small: MRI-safe pumps, no debt, margin 20–25%; set a watch price (P/E 51) | 2026-12-18 |
+| 37 | UTMD | medical_devices | tailwind | Duet | queued | Small: margin 31%, no debt, no growth; set a price | 2026-12-18 |
 | 40 | (industry study + all companies) | industrial_machinery | tailwind | US_Market | in progress | Reshoring, automation, infrastructure; cyclical, value on normal margins (CAT, DOV, then small/mid growers) | 2026-12-18 |
 | 41 | (industry study + all companies) | building_construction | tailwind | US_Market | queued | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
 | 42 | (industry study + all companies) | software | tailwind | US_Market | queued | Recurring revenue; AI may cut seat pricing. ADBE research already in the folder | 2026-12-18 |
 | 50 | (industry study) | internet_platforms | tailwind | — | queued | Free: next worker to run out takes it (rule 5) | 2026-12-18 |
 | 51 | (industry study) | semiconductors | tailwind | — | queued | Free: next worker to run out takes it (rule 5); strongly cyclical | 2026-12-18 |
+| later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | GEV | electrical_equipment | tailwind | Duet | later | Wait for FY2026 10-K (2025 profit was 60% tax benefit) | 2026-12-18 |
 | later | MOD | industrial_machinery | tailwind | US_Market | later | Now Modexus (data-centre cooling) after Nov 2026 spin-off; wait for a full year | 2026-12-18 |
 | later | CMS or SO | utilities | tailwind | Duet | later | Utilities study: one of them for comparison if NEE and WEC deep dives go well | 2026-12-18 |

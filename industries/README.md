@@ -22,7 +22,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `banks` | Banks | neutral | Financial | Grows with the economy; credit cycles and rate swings make earnings uneven. |
 | `insurance` | Insurance (P&C, life, reinsurance, brokers) | neutral | Financial | Float businesses: good only with underwriting discipline. Brokers are asset-light and steadier. |
 | `asset_managers_brokers` | Asset managers and brokers | neutral | Financial | Assets grow with markets; fee pressure from the shift to passive funds. |
-| `medical_devices` | Medical devices and equipment | tailwind | Operating | Ageing population and more procedures; regulatory moats. |
+| `medical_devices` | Medical devices and equipment | tailwind | Operating | Confirmed 2026-12-18, slower: ageing population and more procedures; regulatory moats; 2026 headwinds from GLP-1 drugs, ACA subsidies, Medicare bidding, China, tariffs. |
 | `pharma_biotech` | Pharma and biotech | neutral | Operating | Ageing and new drug classes help; patent cliffs and US drug price rules hurt. Often too hard. |
 | `healthcare_services` | Managed care, providers and distributors | neutral | Operating | Ageing raises demand, but Medicare and Medicaid policy can change margins fast. |
 | `life_science_tools` | Life science tools and diagnostics | neutral | Operating | Long-term growth in biologics; funding cycles in biotech and academia swing demand. |

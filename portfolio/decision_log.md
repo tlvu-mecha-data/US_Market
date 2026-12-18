@@ -285,6 +285,16 @@ Format:
   PLPC, FPS, GNRC. Too hard: FSLR, NXT, ENPH, SEDG, ARRY, RUN, SHLS, FLNC, BE, PLUG, FCEL, BLDP, NPWR, AMSC, EAF, VICR.
 - Details: `industries/electrical_equipment/_industry.md`.
 
+## 2026-12-18 — Medical devices industry study — tailwind confirmed (slower)
+- Ageing population and more procedures keep demand growing; FDA approval and surgeon training protect leaders. 2026 was weak:
+  GLP-1 drugs (fewer bariatric cases), ACA subsidy expiry, Medicare bidding for glucose monitors and pumps (from 2027), China
+  volume buying, tariffs. Group trades at a discount [Reference: EY/MD+DI 2026-12-11].
+- Best economics: razor-blade models (ISRG margin ≥21% for 10 years, RMD ROE 16–26%). Big acquirers (MDT, BDX, ZBH, BAX) earn
+  5–9% on equity.
+- Deep dives suggested (in order): ISRG, RMD, SYK, ABT, BSX, DXCM; small/mid LMAT, UFPT, IRMD, UTMD. Later: INSP, TMDX, PODD,
+  WST, EW. Too hard: BAX, BDX, ZBH. Numbers from Webull (SEC EDGAR not reachable); deep dives check them in the 10-K.
+- Details: `industries/medical_devices/_industry.md`.
+
 ## 2026-12-18 — HUBB — Watch
 - Price: $428.01 (Webull close 2026-12-17)  Buy price: **$120**  Intrinsic value: $235 on normal margins; after 35% MOS $153;
   20%-return price $120 (binds)
