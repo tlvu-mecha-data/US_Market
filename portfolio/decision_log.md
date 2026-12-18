@@ -1328,3 +1328,12 @@ Format:
 - Review on: Q4 2026 results (Feb 2027) or price below ~$500. Open: FY2025 10-K pension note, segment margin history.
 - Numbers: Webull, checked against the Q3 2026 8-K release (2026-10-28) and the 2026 proxy. Write-up `industries/materials/NEU/research.md`.
 - Plain-English doc: https://claude.ai/artifact/2iSykPLYhQaiTcqbsrViyw
+
+## 2026-12-18 — ARCO (Arcos Dorados): Watch, buy price $2.23
+- Price $6.39 (close 2026-12-17). Intrinsic value $8.39 (11% discount); 20%-a-year price $2.23 (lower than intrinsic less 40% = $5.03). Expected ~7%/yr in US dollars at today's price.
+- Why: McDonald's operator in 20 Latin American countries (2,582 restaurants); new MFA 2025-2044 (royalty 6%, 6.25% from 2035, 6.5% from 2040). ~9x normal profit (~$150m, $0.71), but ~65% of owner earnings goes into new restaurants and grows only ~6%/yr in dollars, so 20% a year needs a much lower price.
+- Quality: ROE on start equity 23-64% (2021-25) on small equity shrunk by currency losses; ~18% TTM. 2025 profit includes an $85.6m Brazil tax credit. Retained test borderline fail: 18c per $1 from 2019 (25c from weak 2018), ~12c counting +$0.5B debt.
+- Risk high (40% MOS): currencies (BRL 38% of sales, ARS, MXN) vs mostly dollar debt (net $684m, 1.3x EBITDA); Argentina inflation; one licence; Woods Staton controls the vote via 80m Class B shares. No dishonesty red flags.
+- What would prove me wrong: dollar profit growing 10%+/yr through the 2027-30 build-out (550-600 openings) with stable currencies.
+- Review on: FY2026 results (Mar 2027) and 20-F (Apr 2027), or price near $2-3.
+- Plain-English doc: https://claude.ai/artifact/KKSXt2iSypqGGZgLuby123

@@ -140,6 +140,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LECO](../industries/industrial_machinery/LECO/research.md) | industrial_machinery | tailwind | $256.41 | 2026-12-17 | $143.77 | **$90.54** | 183.2% above | -2.1% | 43.4% | 68.9% | EV/OE 28.0x | 2026-12-18 |
 |  | [VEEV](../industries/software/VEEV/research.md) | software | tailwind | $265.42 | 2026-12-17 | $133.63 | **$93.54** | 183.7% above | -7.2% | 16.1% | 18.7% | EV/OE 49.0x | 2026-12-18 |
 |  | [ABNB](../industries/internet_platforms/ABNB/research.md) | internet_platforms | tailwind | $182.45 | 2026-12-17 | $92.07 | **$63.99** | 185.1% above | -7.0% | 35.2% | — | EV/OE 44.3x | 2026-12-18 |
+|  | [ARCO](../industries/restaurants_leisure/ARCO/research.md) | restaurants_leisure | neutral | $6.39 | 2026-12-17 | $8.39 | **$2.23** | 186.9% above | 7.1% | 42.7% | — | EV/OE 12.2x | 2026-12-18 |
 |  | [TXN](../industries/semiconductors/TXN/research.md) | semiconductors | tailwind | $288.60 | 2026-12-18 | $143.55 | **$100.49** | 187.2% above | -2.4% | 43.9% | 11.3% | EV/OE 38.0x | 2026-12-18 |
 |  | [ETN](../industries/electrical_equipment/ETN/research.md) | electrical_equipment | tailwind | $331.68 | 2026-12-17 | $179.98 | **$115.49** | 187.2% above | 0.8% | 18.1% | 118.6% | EV/OE 30.6x | 2026-12-18 |
 |  | [AVGO](../industries/semiconductors/AVGO/research.md) | semiconductors | tailwind | $389.05 | 2026-12-17 | $224.28 | **$134.57** | 189.1% above | -1.7% | 44.5% | — | EV/OE 37.2x | 2026-12-18 |
