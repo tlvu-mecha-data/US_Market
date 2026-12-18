@@ -117,7 +117,7 @@ below are free for whichever worker runs out first (rule 5).
 | 61b | ~~CNI~~ | transportation | neutral | Duet | done | Done 2026-12-18: Watch, buy price $42 (intrinsic $60; price $118.01). Margins 35–42%, ROE 20–26%, never a loss; but retained test ~7c per $1, payout ~103% with debt doubled to C$22.8B, ~27.6× normal owner earnings (~2%/yr expected); labour (USW dispute, contract ends Dec 31) and tariff risk; reports in CAD (1.4449); review on Q4 2026 results (late Jan 2027) | 2026-12-18 |
 | 61c | CP | transportation | neutral | Duet | queued | Only Canada–US–Mexico railroad (CPKC); ROE 9% after KCS goodwill; trade-policy risk; reports in CAD | 2026-12-18 |
 | 61d | CSX | transportation | neutral | Duet | queued | Eastern duopoly; margin 38% to 32% in 2025; new CEO 2025 | 2026-12-18 |
-| 61e | ODFL | transportation | neutral | Duet | queued | Best LTL (margin 25%+, ROE 24–31%); tonnage turned Sep 2026; ~30x earnings | 2026-12-18 |
+| 61e | ODFL | transportation | neutral | Duet | in progress | Best LTL (margin 25%+, ROE 24–31%); tonnage turned Sep 2026; ~30x earnings | 2026-12-18 |
 | 61f | EXPD | transportation | neutral | Duet | queued | Asset-light forwarder, margin never below 10%, ROE 37%, shares -20% in 5y | 2026-12-18 |
 | 61g | JBHT | transportation | neutral | Duet | queued | Intermodal leader, steady 7–8% margin; dedicated weakening 2026 | 2026-12-18 |
 | 61h | SAIA | transportation | neutral | Duet | queued | Small/mid grower: revenue +12%/yr, Yellow terminals; ROE fell to 11% on capex; -36% from high | 2026-12-18 |
