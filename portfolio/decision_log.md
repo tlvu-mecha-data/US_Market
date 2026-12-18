@@ -1148,3 +1148,14 @@ Format:
 - Main risks: price; driver costs (Sep 16, 2026 warning, stock -10%, law-firm investigation only); UNP-NSC rail merger.
 - Numbers: Webull, FY2025 and Q3 2026 checked against company releases. Write-up `industries/transportation/JBHT/research.md`.
 - Plain-English doc: https://claude.ai/artifact/6EY5BXPT1vz4eVaA4zREos
+
+## 2026-12-18 — PM — Watch
+- Price: $178.92 (Webull close 2026-12-17)  Buy price: **$83**  Intrinsic value: $129; after 30% MOS $90; 20%-return price $83
+- Thesis: Marlboro outside the US plus smoke-free (IQOS, ZYN, VEEV ~42% of revenue); operating margin ~37–43%, capex ~4% of
+  sales; adjusted EPS ~6.5%/yr 2016–26e with flat share count. Equity negative, so ROE n/a; ~38% return on capital.
+- Why only Watch: normal unlevered OE ~$13.6B vs EV ~$321B = 23.6×. Expected ~4.6% a year (exit 17×), ~11% if 23.6× holds.
+- Quality: pays out ~95% of profit; counting the ~$20B new debt for Swedish Match as money put in, ~18c per $1 (2020–25).
+- Risk medium (30% MOS): net debt ~$41B (~2× EBITDA), currency, ZYN slowdown and Velo price war, FDA delays, Canada RBH.
+- What would prove me wrong: 9% growth and a 20× exit still give a 20%-price of only ~$109.
+- Review on: Q4 2026 results and 2027 guidance (early February 2027).
+- Plain-English doc: https://claude.ai/artifact/31RwVDERZdJqRjK6cBqvBE

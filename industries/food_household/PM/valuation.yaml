@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PM"
+name: "Philip Morris International Inc"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # very steady cash, but heavy debt (~2x EBITDA), negative equity, ~75% of profit outside the US in many currencies, tobacco regulation and lawsuits
+tailwind: headwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and Q3 2026 (scripts blocked from sec.gov); checked against PMI's Q3 2026 press release (pmi.com, 2026-10-21): Q3 revenue $11.4B, reported EPS $2.12, 9-month adjusted EPS $6.52 match Webull; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). 2026 guide (Oct 21, 2026): adjusted EPS $8.29-8.44 ($8.11-8.26 before currency), organic revenue +5-7%, operating cash ~$13.5B, capex $1.4-1.6B, no buybacks, net debt/EBITDA ~2.0x by year end. Smoke-free (IQOS, ZYN, VEEV) ~42% of 9M 2026 revenue. RBH (Canada) equity impairment $0.33/share in 2026."
+
+market:
+  price: 178.92            # close 2026-12-17 (Webull pre_close); 182.15 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1560   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5853    # notes payable 2,525 + current long-term debt 3,328
+  long_term_debt: 41709
+  lease_liabilities: 0     # TODO: need operating lease liability from the 10-K (well under 1% of EV)
+  cash: 6683
+  short_term_investments: 0
+  operating_cash_needed: 900   # ~2% of revenue
+  minority_interest: 1992      # book value; market value is higher (TODO)
+  non_operating_assets: 1975   # equity investments (after the RBH write-down)
+
+# history: Webull annual statements. net_income = reported net income attributable to PMI.
+# 2017 includes $1.6B US tax reform charge; 2024 includes a $2.3B write-down of the RBH (Canada) stake;
+# 2022 onward includes Swedish Match (ZYN), bought Nov 2022 for ~$16B with new debt.
+# Equity is negative every year (decades of buybacks and dividends above profit), so ROE has no meaning here.
+history:
+  - {year: 2020, revenue: 28694, net_income: 8056, dividends: 7364, buybacks_net: 0, equity_end: -12567, d_and_a: 981, capex: 602, sbc: , interest_expense: 618, other_adjustments: 0}
+  - {year: 2021, revenue: 31405, net_income: 9109, dividends: 7580, buybacks_net: 775, equity_end: -10106, d_and_a: 998, capex: 748, sbc: , interest_expense: 628, other_adjustments: 0}
+  - {year: 2022, revenue: 31762, net_income: 9048, dividends: 7812, buybacks_net: 209, equity_end: -8957, d_and_a: 1189, capex: 1077, sbc: , interest_expense: 588, other_adjustments: 0}
+  - {year: 2023, revenue: 35254, net_income: 7813, dividends: 7964, buybacks_net: 0, equity_end: -11225, d_and_a: 1398, capex: 1321, sbc: , interest_expense: 1061, other_adjustments: 0}
+  - {year: 2024, revenue: 37878, net_income: 7057, dividends: 8197, buybacks_net: 0, equity_end: -11750, d_and_a: 1787, capex: 1444, sbc: , interest_expense: 1143, other_adjustments: 0}
+  - {year: 2025, revenue: 40648, net_income: 11348, dividends: 8624, buybacks_net: 0, equity_end: -9994, d_and_a: 1996, capex: 1569, sbc: , interest_expense: 966, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 13600 # UNLEVERED. 2026 adjusted EPS guide midpoint $8.37 x 1,560m = $13.06B (excludes non-cash
+                                   # amortization of bought brands and the RBH write-down); less ~$0.15B for capex above
+                                   # depreciation that is upkeep; plus ~$0.7B after-tax net interest (~$0.9B a year). SBC included.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.07                 # [Inference] adjusted EPS +6.5%/yr 2016-2026e ($4.48 -> ~$8.37), no buybacks; 2026 guide +7.5-9.5% before currency
+  growth_6_10: 0.05                # [Inference] cigarettes keep shrinking ~1-2%/yr in volume; smoke-free growth slows as it matures
+  terminal_growth: 0.025
+  discount_rate: 0.10              # [Inference] steady cash but heavy debt, currencies, regulation
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact] dividend $6.40/yr x 1,560m = ~$10B vs ~$13.6B; rest pays down debt
+  holding_years: 5
+  exit_ev_oe: 17                   # [Inference] tobacco's long-run normal; today ~24x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
