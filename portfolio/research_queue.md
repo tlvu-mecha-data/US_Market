@@ -114,7 +114,7 @@ below are free for whichever worker runs out first (rule 5).
 | 60j | INGR | food_household | headwind | Duet | queued | Small/mid: steadier ingredients maker, ROE 15%, retained 25c; P/E 9.7, -29% from high; needs 35-40% MOS | 2026-12-18 |
 | 61 | ~~(industry study)~~ | transportation | neutral | Duet | done | Done 2026-12-18: neutral confirmed. Railroads best (margins 32–40%) but fail the 20-cent test (5–15c); LTL next; truckload, airlines too hard. None near a buy price. Picks below; watch not now: NSC (being bought by UNP), CHRW, UPS, FDX, FDXF, XPO, LSTR, KEX, TFII; too hard: HUBG (restatement, delisting notice), airlines, truckload, ARCB, CAR, HTZ. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
 | 61a | UNP | transportation | neutral | Duet | in progress | Best railroad margins (40%), ROE 43%; retained test 13–14c; NSC merger decision Q2 2027 | 2026-12-18 |
-| 61b | CNI | transportation | neutral | Duet | queued | Margins 38–40%, ROE 23%, cheapest railroad (~21x TTM); reports in CAD | 2026-12-18 |
+| 61b | CNI | transportation | neutral | Duet | in progress | Margins 38–40%, ROE 23%, cheapest railroad (~21x TTM); reports in CAD | 2026-12-18 |
 | 61c | CP | transportation | neutral | Duet | queued | Only Canada–US–Mexico railroad (CPKC); ROE 9% after KCS goodwill; trade-policy risk; reports in CAD | 2026-12-18 |
 | 61d | CSX | transportation | neutral | Duet | queued | Eastern duopoly; margin 38% to 32% in 2025; new CEO 2025 | 2026-12-18 |
 | 61e | ODFL | transportation | neutral | Duet | queued | Best LTL (margin 25%+, ROE 24–31%); tonnage turned Sep 2026; ~30x earnings | 2026-12-18 |
