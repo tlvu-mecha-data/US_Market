@@ -345,3 +345,16 @@ Format:
 - What would prove me wrong: adjusted ROE above 15% for two years without extra equity, or EPS growth above 10% → raise.
   Wisconsin ROE cut below 9.5%, ICC rejects the Illinois settlement, equity needs above $6B, or a data center cancels → lower.
 - Review on: FY2026 results (late Jan/early Feb 2027); ICC ruling on the Illinois settlement.
+## 2026-12-18 — ATO, AWR, CEG — Watch (utilities deep dives, US_Market workspace)
+
+- Decision: all three on Watch. Buy prices: ATO $66.14, AWR $32.92, CEG $62.86 (prices 2026-12-17: $162.72, $89.52,
+  $268.03). Valued with the earnings / P/B model (regulated returns follow book equity; CEG on normalised EPS $9.50).
+- Why: durable monopolies (CEG: low-cost nuclear), no red flag found, but returns capped near 10% on book (AWR ~14%), so at
+  today's 19–24x earnings the expected return is only ~4–7% a year (CEG negative on normalised earnings).
+- Retained earnings test: ATO $0.13, AWR $0.14 per $1 (fail, the utility reason); return on all new equity ATO 9%, AWR 15%.
+  CEG's history is too short and cyclical to judge.
+- Biggest risks: ATO funds growth with new shares (+4.6%/yr); AWR California regulation and Bear Valley wildfire; CEG profits
+  at a cyclical high and Calpine dilution.
+- What would prove me wrong: a market panic that halves utility prices (the only way these buy prices are reached), or
+  regulators allowing returns well above 10%.
+- Review on: after FY2026 10-Ks (Feb 2027).

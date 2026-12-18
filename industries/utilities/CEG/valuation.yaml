@@ -1,0 +1,46 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Utilities are valued with the earnings / P/B model (type financial): a regulator sets the return on book equity,
+# so value follows ROE on book, like a bank (industries/utilities/_industry.md section 2).
+
+ticker: "CEG"
+name: "Constellation Energy Corporation"
+industry: "utilities"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts; CEG 10-K FY2025; Q3 2026 results (8-K Nov 2026); Webull price"
+notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): n/m (spun off 2022, Calpine bought 2026). See research.md."
+
+market:
+  price: 268.03            # USD per share, close 2026-12-17 (Webull)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 354
+
+# history: SEC EDGAR companyfacts via industries/utilities/data/yearly_2026-12-18.csv.
+#   buybacks_net = buybacks - stock issued (negative = net new shares sold)
+history:
+  - {year: 2020, revenue: 17603, net_income: 589, dividends: 0, buybacks_net: 0, equity_end: 14676}
+  - {year: 2021, revenue: 19649, net_income: -205, dividends: 0, buybacks_net: 0, equity_end: 11219}
+  - {year: 2022, revenue: 24440, net_income: -160, dividends: 185, buybacks_net: 0, equity_end: 11018}
+  - {year: 2023, revenue: 24918, net_income: 1623, dividends: 366, buybacks_net: 992, equity_end: 10925}
+  - {year: 2024, revenue: 23568, net_income: 3749, dividends: 444, buybacks_net: 999, equity_end: 13166}
+  - {year: 2025, revenue: 25533, net_income: 2319, dividends: 486, buybacks_net: 400, equity_end: 14517}
+
+financial:
+  bvps: 92.93              # [Fact] latest book value per share (Webull, last 10-Q)
+  sustainable_roe: 0.11     # [Inference] see research.md section 4
+  retention: 0.5          # [Inference] share of profit kept (1 - dividend payout)
+  eps_normalized: 9.5      # [Inference] 2026 adjusted operating EPS guide $12.50-12.80, GAAP TTM $12.48; 2023-2025 GAAP EPS $5.01 / $11.89 / $7.40. Normalised at ~75% of 2026 because power prices and capacity prices are near a cyclical high
+  growth_1_5: 0.06            # [Guess] see research.md section 5
+  growth_6_10:                    # blank -> halfway to terminal
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.45             # [Guess] about 17x year-5 earnings (utilities' long-run average; 20x for water, 14x for CEG)
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.4
