@@ -1317,3 +1317,4 @@ Format:
   DD/IFF (break-ups, write-offs).
 - Numbers: Webull FY2020–FY2025/26 (SEC blocked from Duet); APD FY2026 from its 8-K. Study: `industries/materials/_chemicals.md`.
 - Plain-English doc: https://claude.ai/artifact/27bYbe3JugNh5WdCgaBKEh
+- 2026-12-18 update: Murphy asked to add Nvidia to the watch list. Status moved to **Watch**, buy price $47 (45% MOS). The red flags above still stand: recheck them before any buy.

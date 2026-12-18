@@ -6,9 +6,9 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-18 (Duet thread) |
 | Plain-English doc | https://claude.ai/artifact/Jvjf5WKQfmdJ18f2eFcDYf |
-| Status | **Too hard** (management / controls red flags + unpredictable earnings) |
+| Status | **Watch** at $47 (Murphy, 2026-12-18). Our view: too hard (management / controls red flags + unpredictable earnings) |
 | Intrinsic value (USD/share) | ~$85 on "normal" earnings [reference only] |
-| Buy price (USD/share) | none; reference $47 |
+| Buy price (USD/share) | $47 |
 | Risk / margin of safety | high / 45% |
 | ROE on start-of-year equity (5y avg) | 106% (FY2022–26); 151% FY2026 |
 | $ earned per $1 retained (5y) | $1.72 (FY2021→26), passes the $0.20 hurdle easily |
@@ -122,3 +122,5 @@ revenue jump in four years.
 **What would make us look again:** the board investigation and the material weaknesses closed with clean findings, no
 criminal case against the company, two clean 10-Qs on time, receivables growth back in line with sales, and a price near
 the $47–55 range (or a clearer read of normal earnings that raises it).
+
+**Update 2026-12-18:** Murphy asked to add Nvidia to the watch list, so it is on Watch at $47. The red flags in section 3 still stand; check them again before any buy.

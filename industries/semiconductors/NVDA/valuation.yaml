@@ -6,13 +6,13 @@ ticker: "NVDA"
 name: "NVIDIA Corporation"
 industry: "semiconductors"
 type: operating
-status: too_hard
-too_hard_reason: "Rule 7 red flags plus unpredictable earnings. Q3 FY2027 10-Q filed late (Dec 9, 2026) citing material weaknesses in internal control ('tone at the top' on self-reporting relationships); auditor's FY2026 control opinion no longer to be relied on; board investigation of CEO Jensen Huang's relationship with a former executive of Megaspeed (suspected chip diversion to China); grand jury subpoena, SEC, DOJ, Commerce and state probes; possible material export fines; 8 shareholder suits. Earnings are at a boom peak (revenue $27B FY2023 -> $362B TTM) and normal earnings can't be pinned down. Reference buy price only: $47 (intrinsic value $85 on normal earnings, 45% margin of safety)."
+status: watch              # Murphy moved it from too hard to Watch on 2026-12-18 ("Add to watch list"); red flags unresolved
+too_hard_reason: ""
 risk: high
 tailwind: tailwind
 updated: "2026-12-18"
 source: "Webull annual and quarterly statements FY2017-Q3 FY2027 (SEC data site blocked from this session for structured data); key Q3 FY2027 lines checked against the 10-Q (filed 2026-12-09); red flags from the 10-Q and NT 10-Q as reported by Reuters/CNBC via StockAnalysis and LetsDataScience [Reference]; Webull price"
-notes: "Deep dive 2026-12-18 (Duet thread). Too hard. Valuation kept only as a reference. TTM (Q4 FY26-Q3 FY27) revenue $361.8B, net income $226.3B incl. ~$28B after-tax investment gains; CFO $158.9B (70% of net income) as receivables rose $38.5B -> $81.0B."
+notes: "Deep dive 2026-12-18 (Duet thread). Our call was Too hard (CEO probe, material weaknesses in controls, late 10-Q, boom-peak earnings); Murphy put it on the watch list at the $47 reference buy price. Recheck the red flags before any buy. TTM (Q4 FY26-Q3 FY27) revenue $361.8B, net income $226.3B incl. ~$28B after-tax investment gains; CFO $158.9B (70% of net income) as receivables rose $38.5B -> $81.0B."
 
 market:
   price: 137.77            # Webull close 2026-12-17 (2026-12-18 intraday $135.98)
