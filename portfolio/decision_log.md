@@ -217,6 +217,7 @@ Format:
 - What would prove me wrong: per-share owner earnings +15%/yr for two years with debt below 2× EBITDA (raise buy price);
   another $5B+ acquisition or FinTech ARR growth below ~8% (cut it).
 - Review on: after the FY2026 10-K (~mid-Feb 2027).
+
 ## 2026-12-18 — ICE — Watch
 - Price: $173.97 (Webull close 2026-12-17)  Buy price: **$52**  Intrinsic value: $87 base (bear $47–67, bull $119); 20%-return price $52
 - Thesis: owns Brent crude and European TTF gas futures with their own clearing houses (74% segment margin), the NYSE, bond
