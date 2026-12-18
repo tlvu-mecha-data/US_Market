@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BWXT"
+name: "BWX Technologies"
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # sole Navy reactor supplier (very steady), but one customer, weak retained test, commercial nuclear timing, debt 2.2x EBITDA before sale proceeds; MOS 30%
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; checked against BWXT's Q3 2026 earnings release (Business Wire 2026-11-02) and Q3 2026 10-Q balance sheet (sec.gov). SEC EDGAR companyfacts not used from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Medical business sold to Nordic Capital for up to $800M, completed Dec 2026 (BWXT release 2026-12-01); upfront cash and tax not disclosed yet. Q3 2026: debt 2,022, cash 569, medical held-for-sale assets 700 / liabilities 46."
+
+market:
+  price: 133.09            # USD per share, close 2026-12-17 (Webull pre_close; intraday 2026-12-18 $135.44)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 92.0   # Q3 2026 weighted-average diluted (Webull); 91.6m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2022
+  lease_liabilities: 0     # TODO: operating leases from 10-K FY2025 (small)
+  cash: 569
+  short_term_investments: 0
+  operating_cash_needed: 75     # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 550     # [Inference] after-tax cash from the medical sale (price up to $800M, part may be contingent; minority stake kept). TODO: confirm in 10-K FY2026.
+
+# history: Webull annual statements. Net income = GAAP. dividends = cash paid. buybacks_net = net stock repurchased.
+history:
+  - {year: 2016, revenue: 1551, net_income: 183, dividends: 37, buybacks_net: 275, equity_end: 150, d_and_a: 51, capex: 53, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2017, revenue: 1688, net_income: 148, dividends: 42, buybacks_net: -17, equity_end: 285, d_and_a: 57, capex: 97, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2018, revenue: 1800, net_income: 227, dividends: 64, buybacks_net: 211, equity_end: 236, d_and_a: 60, capex: 109, sbc: , interest_expense: 30, other_adjustments: 0}
+  - {year: 2019, revenue: 1895, net_income: 244, dividends: 65, buybacks_net: 16, equity_end: 404, d_and_a: 62, capex: 182, sbc: , interest_expense: 30, other_adjustments: 0}
+  - {year: 2020, revenue: 2124, net_income: 279, dividends: 73, buybacks_net: 19, equity_end: 618, d_and_a: 61, capex: 255, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2021, revenue: 2124, net_income: 306, dividends: 80, buybacks_net: 224, equity_end: 637, d_and_a: 69, capex: 311, sbc: , interest_expense: 33, other_adjustments: 0}
+  - {year: 2022, revenue: 2233, net_income: 238, dividends: 81, buybacks_net: 20, equity_end: 748, d_and_a: 74, capex: 198, sbc: , interest_expense: 46, other_adjustments: 0}
+  - {year: 2023, revenue: 2496, net_income: 246, dividends: 85, buybacks_net: 0, equity_end: 933, d_and_a: 79, capex: 151, sbc: , interest_expense: 51, other_adjustments: 0}
+  - {year: 2024, revenue: 2704, net_income: 282, dividends: 88, buybacks_net: 20, equity_end: 1081, d_and_a: 86, capex: 154, sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2025, revenue: 3198, net_income: 329, dividends: 92, buybacks_net: 30, equity_end: 1232, d_and_a: 109, capex: 185, sbc: 30, interest_expense: 75, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 380   # UNLEVERED. Built in research.md §6: 2026 FCF guide $355m (midpoint) + after-tax
+                                   # interest ~$65m - SBC ~$40m = $380m. 2027 FCF guided flat to slightly up; the medical
+                                   # business sold was a cash user, so its loss should not lower this.
+                                   # Cross-check: 2026 adj. EBITDA $667m - capex ~$190m - tax ~$105m - SBC $40m = ~$330m
+                                   # before working-capital swings; FCF/NI 2023-25 ~0.86-0.90.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08                 # [Inference] backlog $8.56B (2.3x revenue), Columbia + Virginia reactor ramp, 2027 guide high single digit
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # [Fact-based] dividends ~25-30% of NI, small buybacks; rest went to capex and deals
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] BWXT usually traded ~20-30x earnings; 22x unlevered OE is the middle-low end
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

@@ -252,7 +252,7 @@ Micro caps and shells not studied.
 |---|---|---|---|
 | GE, HEI, TDG, GD, RTX, HWM | Deep dive queued (Duet) | | |
 | WWD | Watch (Duet deep dive 2026-12-18; filed in electrical_equipment) | $112 | [WWD/research.md](WWD/research.md) |
-| BWXT | Deep dive queued (Duet) | | |
+| BWXT | Watch (Duet deep dive 2026-12-18) | $50 | [BWXT/research.md](BWXT/research.md) |
 | LOAR, SARO, LMT, NOC | Later | | |
 | LHX, TDY, TXT, HII, AIR, DRS | Watch, not now | | |
 | BA, FTAI, KTOS, AVAV, ATRO, DCO, RKLB, JOBY, ACHR, BETA, LUNR, RDW, FLY, EVEX | Too hard | | |

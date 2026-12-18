@@ -478,6 +478,21 @@ Format:
   if insurance needs more capital or CPP disappoints.
 - Review on: FY2026 10-K and 2027 guidance (late Jan 2027). Plain-English doc: https://claude.ai/artifact/KHcFPAddUbN3eLpCNNwp3s
 
+## 2026-12-18 — BWXT — Watch
+- Price: $133.09 (Webull close 2026-12-17)  Buy price: **$50**  Intrinsic value: $72; after 30% MOS $50.32; 20%-return price $52.16
+- Thesis: only maker of US Navy submarine and carrier reactors (Government Ops 67% of sales, 18% margin); commercial nuclear
+  (CANDU work, Kinectrics, AP1000 qualification) 33% at 8%; operating margin 13–17% every year 2016–25; backlog $8.56B.
+- Retained test: ~8c per $1 on company totals 2020–25, ~11c per share 2016–25 (fails): money went into Navy plant (capex 3–4.5×
+  D&A 2019–21) and the ~$536m Kinectrics deal. ROE 30%+ only because equity is small.
+- Why only Watch: 35× normal owner earnings (~$380m unlevered); expected ~1%/yr at $133 even after a 45% fall from the high.
+  Growth slowing (26% → 10% in 2026 quarters), first US new-build order slipped to H1 2027 [Reference]. Medical business sold
+  for up to $800M (Dec 2026); upfront cash not yet disclosed.
+- Method: EV/owner earnings; growth 8% then 6%, payout 60%, exit 22×, MOS 30% (medium risk). Numbers from Webull, checked against
+  the Q3 2026 release and 10-Q.
+- What would prove me wrong: FCF rising well above $400m as plant spending eases and commercial new-build orders land (higher), or
+  Navy budget cuts / commercial charges (lower).
+- Review on: FY2026 10-K (late Feb 2027). Plain-English doc: https://claude.ai/artifact/R5SKwqcZn3tLjjZxUZaL5Q
+
 ## 2026-12-18 — GD — Watch
 - Price: $359.28 (Webull close 2026-12-17)  Buy price: **$200**  Intrinsic value: $305; after 30% MOS $213; 20%-return price $200
 - Thesis: four segments (submarines, Gulfstream, IT, combat vehicles); operating margin 10–14% every year 2016–25; ROE on start
