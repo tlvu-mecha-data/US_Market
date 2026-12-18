@@ -1084,3 +1084,13 @@ Format:
 - Review on: Eleventh Circuit ruling; FY2026 results (Feb 2027).
 - Numbers: Webull, FY2025 and Q3 2026 checked against KO 8-K releases and the 10-Q Q2 2026. Write-up `industries/beverages/KO/research.md`.
 - Plain-English doc: https://claude.ai/artifact/LDWP2GJqXGdsJWhxEtYUvg
+
+## 2026-12-18 — PG — Watch
+- Price: $171.90 (Webull close 2026-12-17)  Buy price: **$81**  Intrinsic value: $126; after 25% MOS $95; 20%-return price $81
+- Thesis: world's biggest household/personal care maker (Tide, Pampers, Gillette, Charmin, Crest); net margin 18–19%, ROE on
+  start equity 30–32% every year FY2021–26, no loss year; net debt ~$23.5B (~1x operating profit).
+- Why only Watch: normal unlevered OE ~$16.5B vs EV $440B = 26.7×. Expected ~3% a year (exit 20×), ~8% if 27× holds.
+- Quality: pays out ~96% of profit (dividends + buybacks), so the 20-cent test is n/a; dividend-only per share FY2017–26 ~18–21c.
+- Risk low (25% MOS): slow organic growth (+1–3%), ~$1.4B after-tax cost headwind FY2027, strong dollar, new CEO (Jejurikar).
+- What would prove me wrong: 7% growth and a 23× exit still give a 20%-price of only ~$100.
+- Review on: Q2 FY2027 results (late January 2027).

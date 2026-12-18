@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PG"
+name: "Procter & Gamble Co"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # 40+ leading brands (Tide, Pampers, Gillette, Charmin, Crest), ~$87B sales, no loss year in decades; risks are slow growth, commodity costs, strong dollar
+tailwind: headwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (year ends 30 June) and Q1 FY2027 (scripts blocked from sec.gov); checked against P&G's Q1 FY2027 8-K earnings release (Exhibit 99.1, read on sec.gov): sales $23.3B, diluted EPS $1.97, cash $15.4B, debt $38.9B all match Webull; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2027 outlook (Oct 22, 2026): organic sales +1% to +3%, core EPS $6.89-7.11 (flat to +3%), ~$1.4B after-tax commodity/energy/freight headwind, ~$2B restructuring over FY2026-27, >$10B dividends + ~$5B buybacks. New CEO Shailesh Jejurikar (Jan 2026). Thorne (supplements) bought effective Oct 1, 2026."
+
+market:
+  price: 171.90            # close 2026-12-17 (Webull pre_close); 174.68 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 2410   # Q1 FY2027 diluted average 2,407m (includes ESOP preferred shares that convert to common)
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026), before Thorne purchase on Oct 1"
+  short_term_debt: 17028
+  long_term_debt: 21897
+  lease_liabilities: 0     # TODO: need operating lease liability from the 10-K (roughly $1B, under 0.3% of EV)
+  cash: 15365
+  short_term_investments: 0
+  operating_cash_needed: 1750 # ~2% of revenue
+  minority_interest: 239
+  non_operating_assets: 0
+
+# history: Webull annual statements. net_income = net income from continuing operations attributable to P&G
+# (FY2017 excludes the $5.2B gain on selling beauty brands to Coty; FY2018 excludes a $0.6B discontinued loss).
+# FY2019 includes an $8.3B non-cash Gillette shaving write-down. FY2018 includes US tax reform charges.
+# buybacks_net = -(net stock issued/retired). interest = net non-operating interest. SBC (~$0.5-0.6B) already inside net income.
+history:
+  - {year: 2017, revenue: 65058, net_income: 10109, dividends: 7236, buybacks_net: 2731, equity_end: 55184, d_and_a: 2820, capex: 3384, sbc: , interest_expense: 294, other_adjustments: 0}
+  - {year: 2018, revenue: 66832, net_income: 10350, dividends: 7310, buybacks_net: 5827, equity_end: 52293, d_and_a: 2834, capex: 3717, sbc: , interest_expense: 259, other_adjustments: 0}
+  - {year: 2019, revenue: 67684, net_income: 3897, dividends: 7498, buybacks_net: 1679, equity_end: 47194, d_and_a: 2824, capex: 3347, sbc: , interest_expense: 289, other_adjustments: 0}
+  - {year: 2020, revenue: 70950, net_income: 13027, dividends: 7789, buybacks_net: 5427, equity_end: 46521, d_and_a: 3013, capex: 3073, sbc: , interest_expense: 310, other_adjustments: 0}
+  - {year: 2021, revenue: 76118, net_income: 14306, dividends: 8263, buybacks_net: 9365, equity_end: 46378, d_and_a: 2735, capex: 2787, sbc: , interest_expense: 388, other_adjustments: 0}
+  - {year: 2022, revenue: 80187, net_income: 14742, dividends: 8770, buybacks_net: 7998, equity_end: 46589, d_and_a: 2807, capex: 3156, sbc: , interest_expense: 433, other_adjustments: 0}
+  - {year: 2023, revenue: 82006, net_income: 14653, dividends: 8999, buybacks_net: 6084, equity_end: 46777, d_and_a: 2714, capex: 3062, sbc: , interest_expense: 449, other_adjustments: 0}
+  - {year: 2024, revenue: 84039, net_income: 14879, dividends: 9312, buybacks_net: 3101, equity_end: 50287, d_and_a: 2896, capex: 3322, sbc: , interest_expense: 452, other_adjustments: 0}
+  - {year: 2025, revenue: 84284, net_income: 15974, dividends: 9872, buybacks_net: 4793, equity_end: 52012, d_and_a: 2847, capex: 3773, sbc: , interest_expense: 438, other_adjustments: 0}
+  - {year: 2026, revenue: 87032, net_income: 16046, dividends: 10232, buybacks_net: 4121, equity_end: 54081, d_and_a: 3160, capex: 4409, sbc: , interest_expense: 447, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 16500 # UNLEVERED. Built in research.md section 6: FY2027 core EPS guide midpoint $7.00 x 2,410m
+                                   # = $16.9B core net income, less ~$0.3B for the restructuring P&G books almost every year
+                                   # = ~$16.6B; less ~$0.6B of capex above D&A that is upkeep (capex 4.5-5.5% of sales vs D&A ~3.6%);
+                                   # plus ~$0.5B after-tax net interest. SBC included.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05                 # [Inference] core EPS grew ~6.5%/yr FY2017-26 (incl. ~1.2%/yr from buybacks); organic sales +1-3% now; FY2027 flat to +3%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.09              # [Inference] lowest-risk business in the staples list; 9% instead of 10%
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Fact] FY2027 plan: >$10B dividends + ~$5B buybacks vs ~$16.6B normal profit
+  holding_years: 5
+  exit_ev_oe: 20                   # [Inference] staples leaders' long-run normal; today ~27x
+  target_return: 0.20
+  margin_of_safety: 0.25           # low risk
+  buy_price_override:
