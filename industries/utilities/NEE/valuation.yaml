@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NEE"
+name: "NextEra Energy, Inc."
+industry: "utilities"
+type: financial            # valued like a bank (P/B tied to ROE, two-stage EPS model): a regulated utility funds growth with debt and
+                           # new shares, so EV/owner earnings (capex 3-4x depreciation) does not work. See utilities _industry.md section 2.
+status: watch
+too_hard_reason: ""
+risk: medium               # 35% margin below: Florida utility is first class, but ~45% of profit is the renewables arm, the Dominion merger
+                           # adds a weaker regulator and ~25% more shares, hurricanes, and FPL's 2019-20 political-consultant scandal
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 (from 10-K; SEC EDGAR could not be reached from this session, FY2025 net income matches the utilities study's SEC pull), NEE Q3 2026 results (securities.io summary of the 22 Oct 2026 release), September 2026 investor presentation, Q3 2026 call, FPL rate settlement (NEE 8-K exhibit 99, 2025), Dominion merger release (17 May 2026)"
+notes: "Deep dive 2026-12-18 (Duet thread). GAAP net income is noisy (hedge gains/losses, XPLR, tax law): 2017 includes the tax-reform gain, 2018 the NEP deconsolidation gain, TTM 2026 $3.0B pre-tax hedge gains. We value on ADJUSTED EPS ($3.71 FY2025, ~$4.0 TTM and 2026 guidance top end $4.02). Dominion merger (0.8138 NEE per D share, D holders 25.5%) expected to close H2 2027; not in the base case except through lower exit P/B and ROE."
+
+market:
+  price: 81.33             # USD per share, close 2026-12-17 (Webull snapshot)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 2092   # 2,091.8m outstanding (Webull, latest), before ~716m new shares for Dominion
+
+# history: calendar years. net_income = GAAP net income attributable to NEE. equity_end = NEE shareholders' equity (excludes
+# noncontrolling interests: $11.9B at end-2025). dividends = cash paid. buybacks_net = −(net new shares issued for cash).
+# d_and_a and capex from the cash flow statement; capex = capital expenditures of FPL + NEER (independent power and other investments).
+history:
+  - {year: 2016, revenue: 16138, net_income: 2906, dividends: 1612, buybacks_net: -537, equity_end: 24341, d_and_a: 3428, capex: 8046, sbc: 0}
+  - {year: 2017, revenue: 17173, net_income: 5380, dividends: 1845, buybacks_net: -603, equity_end: 28236, d_and_a: 2638, capex: 8918, sbc: 0}
+  - {year: 2018, revenue: 16727, net_income: 6638, dividends: 2101, buybacks_net: -718, equity_end: 34144, d_and_a: 4147, capex: 10950, sbc: 0}
+  - {year: 2019, revenue: 19204, net_income: 3769, dividends: 2408, buybacks_net: -1494, equity_end: 37005, d_and_a: 4478, capex: 16177, sbc: 0}
+  - {year: 2020, revenue: 17997, net_income: 2919, dividends: 2743, buybacks_net: 92, equity_end: 36513, d_and_a: 4315, capex: 13699, sbc: 0}
+  - {year: 2021, revenue: 17069, net_income: 3573, dividends: 3024, buybacks_net: -14, equity_end: 37202, d_and_a: 4214, capex: 13591, sbc: 0}
+  - {year: 2022, revenue: 20956, net_income: 4147, dividends: 3352, buybacks_net: -1460, equity_end: 39229, d_and_a: 4790, capex: 18359, sbc: 0}
+  - {year: 2023, revenue: 28114, net_income: 7310, dividends: 3782, buybacks_net: -4514, equity_end: 47468, d_and_a: 6151, capex: 23467, sbc: 0}
+  - {year: 2024, revenue: 24753, net_income: 6946, dividends: 4235, buybacks_net: -48, equity_end: 50101, d_and_a: 5761, capex: 22264, sbc: 0}
+  - {year: 2025, revenue: 27412, net_income: 6835, dividends: 4680, buybacks_net: -2038, equity_end: 54608, d_and_a: 6941, capex: 23865, sbc: 0}
+
+financial:
+  bvps: 29.33              # Webull book value per share, latest quarter (30 Sep 2026); includes ~$2B after-tax hedge gains booked in 2026
+  sustainable_roe: 0.135   # [Inference] adjusted ROE on start-of-year equity 15.3% (2025) and ~15.4% TTM; FPL earns ~11.8% on its regulated
+                           # equity; trimmed for (1) the Dominion deal, paid in shares at ~19x Dominion's earnings, which adds goodwill and
+                           # lowers book ROE, and (2) renewables returns under pressure from the end of wind/solar tax credits
+  retention: 0.38          # [Fact] payout ~62% of adjusted EPS (2025 dividends $2.27 vs adjusted EPS $3.71 = 61%)
+  exit_pb: 2.2             # [Guess] today 2.8x; big regulated utilities' median ~2.0x (utilities study); merger goodwill will lower P/B.
+                           # 2.2x of year-5 book ~ 17-18x year-5 earnings
+  discount_rate: 0.10
+  terminal_growth: 0.03
+  eps_normalized: 4.0      # [Fact/Inference] TTM adjusted EPS $4.01 (3.71 − 3.17 + 3.47); 2026 guidance $3.92–4.02, targeting top end
+  growth_1_5: 0.07         # [Guess] company target 8%+ (9%+ with Dominion) through 2032; we take 7% for renewables and merger risk
+  growth_6_10: 0.05
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35

@@ -308,3 +308,17 @@ Format:
 - What would prove me wrong: margins staying above 15% through a slowdown (would raise normal earnings), or orders keep
   growing with book-to-bill above 1.0x for years.
 - Review on: 2027-05-15 (after Q2 FY2027 results)
+
+## 2026-12-18 — NEE — Watch
+- Price: $81.33 (Webull close 2026-12-17)  Buy price: **$32.50**  Intrinsic value: $50 (10% required return); 20%-return price $41
+- Thesis: Florida Power & Light is the best-run big US utility (earns ~11.8% on regulated equity, allowed 9.95–11.95%, rate deal
+  through 2029); NEER is the largest US renewables/battery builder (backlog 36.7 GW). 10-year GAAP ROE ~15% (5y 13.6%), EPS
+  +8.7% a year, book value per share +8.1% a year.
+- Why only Watch: a regulated utility by design; 14c of profit per $1 of new equity 2016→2025 (fails 20c); capex 3.4× D&A funded
+  by debt ($95.6B) and $12–17B of new shares through 2032; Dominion merger (all stock, D holders 25.5%, close H2 2027) adds a
+  weaker-growth utility at ~19× earnings. At $81 (20× adjusted EPS) ~4% a year on our case, ~10% on the company's 8% plan.
+- Method: P/B–ROE two-stage EPS model (type financial): adjusted EPS $4.00, growth 7% then 5%, ROE 13.5%, MOS 35%.
+- What would prove me wrong: merger closes on promised terms and combined adjusted EPS grows ≥9% for two years → raise. Heavy
+  Virginia/North Carolina conditions, equity needs above $17B, FPL earned ROE below 10.5%, or a new governance scandal → lower.
+- Review on: Virginia and South Carolina merger orders (Jan 2027), FY2026 results (late Jan 2027).
+
