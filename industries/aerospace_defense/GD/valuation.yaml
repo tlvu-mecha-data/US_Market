@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GD"
+name: "General Dynamics"
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # steady record, but fixed-price shipbuilding, submarines years late, Jan 2026 payout order, Gulfstream cycle; MOS 30%
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; checked against GD 8-K Ex. 99.1 Q4 and full year 2025 (sec.gov, 2026-01-28) and the Q3 2026 earnings release (2026-10-30). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Calendar fiscal year. Webull total debt FY2025 (8,405) includes finance leases; the 8-K shows 8,013. Q3 2026 (4 Oct 2026): debt 7,016, cash 4,388, net debt 2,628 (8-K)."
+
+market:
+  price: 359.28            # USD per share, close 2026-12-17 (Webull pre_close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 273.8  # Q3 2026 weighted-average diluted (Webull); 270.2m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (4 Oct 2026)"
+  short_term_debt: 756
+  long_term_debt: 6260
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 (roughly $1B+; not added)
+  cash: 4388
+  short_term_investments: 0
+  operating_cash_needed: 1100   # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income = GAAP incl. discontinued items. dividends = cash paid.
+# buybacks_net = net stock repurchased less issued (cash flow statement).
+history:
+  - {year: 2016, revenue: 30561, net_income: 2572, dividends: 911, buybacks_net: 1704, equity_end: 10301, d_and_a: 453, capex: 392, sbc: , interest_expense: 91, other_adjustments: 0}
+  - {year: 2017, revenue: 30973, net_income: 2912, dividends: 986, buybacks_net: 1395, equity_end: 11435, d_and_a: 441, capex: 428, sbc: , interest_expense: 103, other_adjustments: 0}
+  - {year: 2018, revenue: 36193, net_income: 3345, dividends: 1075, buybacks_net: 1633, equity_end: 11732, d_and_a: 763, capex: 690, sbc: , interest_expense: 356, other_adjustments: 0}
+  - {year: 2019, revenue: 39350, net_income: 3484, dividends: 1152, buybacks_net: 231, equity_end: 13978, d_and_a: 829, capex: 987, sbc: , interest_expense: 460, other_adjustments: 0}
+  - {year: 2020, revenue: 37925, net_income: 3167, dividends: 1240, buybacks_net: 587, equity_end: 15661, d_and_a: 878, capex: 967, sbc: , interest_expense: 477, other_adjustments: 0}
+  - {year: 2021, revenue: 38469, net_income: 3257, dividends: 1315, buybacks_net: 1828, equity_end: 17641, d_and_a: 890, capex: 887, sbc: , interest_expense: 424, other_adjustments: 0}
+  - {year: 2022, revenue: 39407, net_income: 3390, dividends: 1369, buybacks_net: 1229, equity_end: 18568, d_and_a: 884, capex: 1114, sbc: , interest_expense: 364, other_adjustments: 0}
+  - {year: 2023, revenue: 42272, net_income: 3315, dividends: 1428, buybacks_net: 434, equity_end: 21299, d_and_a: 863, capex: 904, sbc: , interest_expense: 343, other_adjustments: 0}
+  - {year: 2024, revenue: 47716, net_income: 3782, dividends: 1529, buybacks_net: 1501, equity_end: 22063, d_and_a: 886, capex: 916, sbc: , interest_expense: 324, other_adjustments: 0}
+  - {year: 2025, revenue: 52550, net_income: 4210, dividends: 1593, buybacks_net: 637, equity_end: 25622, d_and_a: 924, capex: 1161, sbc: , interest_expense: 314, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4700  # UNLEVERED. Built in research.md §6: TTM revenue to Q3 2026 $56,520m x normal operating
+                                   # margin 10.3% (FY2023-TTM 10.0-10.4%; older years higher before Marine grew) = $5,822m
+                                   # x (1 - 17.5% tax) = $4,803m; about 2% off for pension and lumpy customer advances.
+                                   # Capex above D&A is shipyard growth, much of it paid by the Navy; maintenance capex ~ D&A.
+                                   # SBC already inside operating income (TODO: amount from 10-K).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.175
+  growth_1_5: 0.07                 # [Inference] backlog $220B (~4x revenue), submarine work ramping, Gulfstream G300/G800 ramp
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # [Fact-based] FY2021-25 dividends + net buybacks + debt paydown ~ 80-90% of free cash flow
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] GD's usual range ~14-20x earnings
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

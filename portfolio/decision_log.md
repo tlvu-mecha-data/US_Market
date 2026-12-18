@@ -466,6 +466,19 @@ Format:
   if insurance needs more capital or CPP disappoints.
 - Review on: FY2026 10-K and 2027 guidance (late Jan 2027). Plain-English doc: https://claude.ai/artifact/KHcFPAddUbN3eLpCNNwp3s
 
+## 2026-12-18 — GD — Watch
+- Price: $359.28 (Webull close 2026-12-17)  Buy price: **$200**  Intrinsic value: $305; after 30% MOS $213; 20%-return price $200
+- Thesis: four segments (submarines, Gulfstream, IT, combat vehicles); operating margin 10–14% every year 2016–25; ROE on start
+  equity 18–30%; net debt $2.6B (Q3 2026); backlog $220B after Virginia/Columbia orders; dividend raised every year.
+- Retained test: 23c per $1 on company totals 2020–25 (pass), ~11c per share 2016–25 (buybacks at full prices; debt-funded CSRA).
+- Why only Watch: 21.7× normal owner earnings (~$4.7B unlevered); expected ~6%/yr at $359. Jan 2026 order can bar payouts — GD
+  not named so far, but submarines are ~4 years late on average; fixed-price shipbuilding; Gulfstream cycle.
+- Method: EV/owner earnings; growth 7% then 5%, payout 80%, exit 17×, MOS 30% (medium risk). Numbers from Webull, checked against
+  8-K FY2025 and Q3 2026 release (SEC data service blocked from Duet).
+- What would prove me wrong: Marine margins rising toward 9–10% with on-time deliveries (higher), or GD named under the order /
+  a big submarine charge (lower).
+- Review on: FY2026 10-K (late Jan 2027). Plain-English doc: https://claude.ai/artifact/6ZjtAKHUjKmbRDJP5ykTsG
+
 ## 2026-12-18 — TDG — Watch
 - Price: $1,251.89 (Webull close 2026-12-17)  Buy price: **$478**  Intrinsic value: $839; after 40% MOS $504; 20%-return price $478
 - Thesis: proprietary aircraft parts (~90% of sales), ~55% aftermarket; operating margin 34–47% every year FY2017–26; EBITDA as
