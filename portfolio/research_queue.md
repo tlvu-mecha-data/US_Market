@@ -48,7 +48,7 @@ below are free for whichever worker runs out first (rule 5).
 | 13 | ~~NEE~~ | utilities | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $32.50 (20%-a-year price $41); review after Dominion merger orders Jan 2027 | 2026-12-18 |
 | 11 | ~~ETN~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $115 | 2026-12-18 |
 | 14 | WEC | utilities | tailwind | Duet | in progress | Utilities study 2026-12-18: steadiest utility (ROE never below 10.8% in 10 years) | 2026-12-18 |
-| 15 | ATO | utilities | tailwind | Duet | queued | Utilities study 2026-12-18: mid-size gas grower (EPS +9%/yr), funds growth with new shares | 2026-12-18 |
+| 15 | ATO | utilities | tailwind | Duet | in progress | Utilities study 2026-12-18: mid-size gas grower (EPS +9%/yr), funds growth with new shares | 2026-12-18 |
 | 16 | AWR | utilities | tailwind | Duet | queued | Utilities study 2026-12-18: small water utility, ROE 14%, no dilution, military base contracts | 2026-12-18 |
 | 17 | VRT | electrical_equipment | tailwind | Duet | queued | Mid-size fast grower (data-centre power and cooling), short record; was waiting for HUBB/ETN | 2026-12-18 |
 | 18 | CEG | utilities | tailwind | Duet | queued | Cyclical low-cost nuclear producer; value on normalised earnings. Last utilities name | 2026-12-18 |
