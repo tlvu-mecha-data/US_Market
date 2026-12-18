@@ -523,3 +523,16 @@ Format:
   March cyberattack, October guide cut to 6.5–7% organic (US hips/knees, insurance denials, Europe, SAP roll-out).
 - What would prove me wrong: organic growth back to 8–10% with margin toward 28% and Inari earning its price (buy toward ~$195).
 - Review on: FY2026 results and 2027 guidance (late Jan 2027). Plain-English doc: https://claude.ai/artifact/EF8ujCJP7qCwvx9bNQg22d
+
+## 2026-12-18 — Software: MSFT, ADBE, INTU, CRM, ADP, PAYX, VEEV, CHKP, PAYC, PCTY — Watch (industry study + lean deep dives, US_Market workspace)
+
+- Decision: all ten on Watch. Buy prices: MSFT $269, ADBE $158, INTU $197, CRM $60, ADP $144, PAYX $59, VEEV $94, CHKP $103,
+  PAYC $109, PCTY $70 (prices 2026-12-17: $439, $202, $274, $159, $307, $108, $265, $167, $239, $174).
+- Why: best economics of any industry, but AI threatens seat-based apps and the 2026 sell-off reflects it. Adobe is the
+  closest to a buy (~15%/yr expected, P/E ~12), then Intuit (~12%) and Microsoft (~8%). 15 GAAP loss-makers or unpredictable
+  names to the too hard pile. Stock pay counted as a cost throughout.
+- Biggest risks: AI agents cutting seats and prices (ADBE, INTU, CRM); Microsoft's AI capex earning poor returns;
+  Salesforce's new $39B debt.
+- What would prove me wrong: Adobe and Intuit growing revenue 8%+ with stable margins through 2027 → lower margin of safety
+  to 30%. Microsoft capex staying 3x+ D&A with flat margins → lower its owner earnings.
+- Review on: next quarterly results (Adobe mid-Dec 2026, Microsoft/Intuit Jan-Feb 2027).

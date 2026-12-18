@@ -1,0 +1,153 @@
+# Deep-dive assumptions, 2026-12-18. OE = owner earnings BEFORE interest; stock-based pay is a real cost (already inside GAAP
+# operating income) and shares are diluted. Prices: Webull close 2026-12-17. AI-disruption risk handled with lower growth,
+# lower exit multiples and 40% margin of safety for application software exposed to seat or price pressure.
+MSFT:
+  name: Microsoft Corporation
+  status: watch
+  risk: medium
+  price: 439.20
+  shares: 7446
+  oe: 130000
+  oe_note: "[Inference] TTM operating income $163.2B x 0.82 = $133.8B; maintenance capex taken as 1.1x D&A ($38.3B), so the ~$98B of AI data-centre capex above D&A is treated as growth investment = -$3.8B. OE ~$130B. If much of the AI capex is really needed just to stay in place, OE is far lower: the main risk."
+  bs: {short_term_debt: 4391, long_term_debt: 31090, lease_liabilities: 0, cash: 20281, short_term_investments: 44228, operating_cash_needed: 10000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.10
+  payout: 0.6
+  exit: 20
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 30 Sep 2026): op. income TTM $163.2B, capex TTM $135.9B, D&A $38.3B, cash + investments $64.5B, debt $35.5B; Webull price"
+  notes: "Lean deep dive 2026-12-18. Capex now ~3.5x D&A for AI; OE depends on how much of it is maintenance."
+ADBE:
+  name: Adobe Inc.
+  status: watch
+  risk: high
+  price: 202.45
+  shares: 395.5
+  oe: 6800
+  oe_note: "[Inference] TTM sales $24.5B x 33% operating margin (5y 31-37%, TTM 36%; trimmed for AI price pressure) x 0.81 = $6.55B + after-tax amortisation $0.24B; capex far below D&A."
+  bs: {short_term_debt: 1597, long_term_debt: 4613, lease_liabilities: 0, cash: 4359, short_term_investments: 1280, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.04
+  payout: 0.95
+  exit: 14
+  mos: 0.40
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 FY2026 (to 28 Aug 2026): TTM sales $24.5B, op. income $8.9B; debt ~$6.2B; cash + investments $5.6B; Webull price"
+  notes: "Lean deep dive 2026-12-18. P/E ~11 after the 2026 'AI eats software' sell-off; see also project files companies/ADBE/ (competitors, churn notes)."
+INTU:
+  name: Intuit Inc.
+  status: watch
+  risk: high
+  price: 274.02
+  shares: 265
+  oe: 5200
+  oe_note: "[Inference] TTM sales $21.9B, operating income $6.2B (28%) x 0.78 = $4.85B + after-tax amortisation $0.38B; capex ~ depreciation."
+  bs: {short_term_debt: 500, long_term_debt: 6422, lease_liabilities: 0, cash: 4042, short_term_investments: 0, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.8
+  exit: 15
+  mos: 0.40
+  source: "SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 31 Oct 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18. Stock -59% from its high: TurboTax outlook cut and AI fears (2026) [Reference]."
+CRM:
+  name: Salesforce, Inc.
+  status: watch
+  risk: high
+  price: 159.24
+  shares: 800
+  oe: 8000
+  oe_note: "[Inference/Guess] TTM operating income $8.8B x 0.80 = $7.0B + ~$1.0B after-tax amortisation of acquired intangibles (Slack, Tableau, Informatica; TODO exact); capex below depreciation."
+  bs: {short_term_debt: 0, long_term_debt: 39295, lease_liabilities: 0, cash: 6624, short_term_investments: 0, operating_cash_needed: 2000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.8
+  exit: 14
+  mos: 0.40
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 FY2027 (to 31 Oct 2026): long-term debt tag $39.3B (up from $14.4B: TODO verify, likely debt-funded buyback/Informatica), cash $6.6B; Webull price; diluted shares ~800m after buybacks"
+  notes: "Lean deep dive 2026-12-18. Seat-based CRM most exposed to AI agents; P/E ~14."
+ADP:
+  name: Automatic Data Processing, Inc.
+  status: watch
+  risk: low
+  price: 306.51
+  shares: 400
+  oe: 4700
+  oe_note: "[Inference] TTM net income $4.53B + after-tax amortisation $0.30B; interest on client-fund borrowing kept as a cost. ~$4.7B. Includes interest earned on ~$40B of client funds (rate-sensitive)."
+  bs: {short_term_debt: 15, long_term_debt: 4965, lease_liabilities: 0, cash: 3277, short_term_investments: 0, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.9
+  exit: 18
+  mos: 0.25
+  source: "SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 30 Sep 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18. Payroll and HR for ~1M employers; ROIC 79% (5y)."
+PAYX:
+  name: Paychex, Inc.
+  status: watch
+  risk: medium
+  price: 107.84
+  shares: 356.6
+  oe: 2100
+  oe_note: "[Inference] TTM operating income $2.59B (39%) x 0.76 = $1.97B + after-tax amortisation $0.22B (Paycor) - ~$0.07B capex above depreciation."
+  bs: {short_term_debt: 0, long_term_debt: 4558, lease_liabilities: 0, cash: 601, short_term_investments: 0, operating_cash_needed: 200, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.95
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 31 Aug 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18. Small-business payroll; bought Paycor (2025) with debt."
+VEEV:
+  name: Veeva Systems Inc.
+  status: watch
+  risk: medium
+  price: 265.42
+  shares: 167.7
+  oe: 785
+  oe_note: "[Inference] TTM operating income $978m x 0.79 = $773m + amortisation $14m. Interest income on $6.6B cash excluded (cash is deducted in EV instead)."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 6561, short_term_investments: 0, operating_cash_needed: 500, minority_interest: 0, non_operating_assets: 0}
+  g: 0.09
+  payout: 0.5
+  exit: 20
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 FY2027 (to 31 Oct 2026); cash + investments FY2026 $6.56B; Webull price"
+  notes: "Lean deep dive 2026-12-18. Cloud software for drug companies (CRM, Vault); SBC 15% of sales is a real cost."
+CHKP:
+  name: Check Point Software Technologies Ltd.
+  status: watch
+  risk: medium
+  price: 166.93
+  shares: 108
+  oe: 730
+  oe_note: "[Inference] 2026 sales ~$2.86B (2025 $2.73B + 5%) x 30% operating margin (falling from 44% in 2020 as it spends to keep up) x 0.85 (Israeli tax) = $730m."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 4342, short_term_investments: 0, operating_cash_needed: 500, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.95
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts (20-F 2025: cash and investments $4.34B, no debt); Webull price"
+  notes: "Lean deep dive 2026-12-18. Firewall pioneer; foreign filer (20-F), so no quarterly data in SEC XBRL."
+PAYC:
+  name: Paycom Software, Inc.
+  status: watch
+  risk: medium
+  price: 238.79
+  shares: 55
+  oe: 455
+  oe_note: "[Inference/Guess] 2026 sales ~$2.25B x 27% operating margin (5y 22-34%) x 0.75 = $455m; capex ~ depreciation."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 370, short_term_investments: 0, operating_cash_needed: 100, minority_interest: 0, non_operating_assets: 0}
+  g: 0.08
+  payout: 0.7
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts (FY2025 10-K; latest-quarter tags did not parse: TODO update cash); Webull price"
+  notes: "Lean deep dive 2026-12-18. Payroll for mid-size firms; founder-CEO Chad Richison (large 2020 pay package criticised) [Reference]."
+PCTY:
+  name: Paylocity Holding Corporation
+  status: watch
+  risk: medium
+  price: 174.13
+  shares: 54.8
+  oe: 290
+  oe_note: "[Inference] sales ~$1.85B (FY2026 $1.77B + growth) x 21% operating margin (rising from 9% in FY2021) x 0.75 = $291m."
+  bs: {short_term_debt: 0, long_term_debt: 81, lease_liabilities: 0, cash: 272, short_term_investments: 0, operating_cash_needed: 80, minority_interest: 0, non_operating_assets: 0}
+  g: 0.09
+  payout: 0.6
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts (FY2026 10-K, year to 30 Jun 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18. Payroll and HR for mid-size US employers; SBC ~8% of sales."
