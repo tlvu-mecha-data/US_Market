@@ -208,8 +208,9 @@ continuing insurance business is better than this test shows; it needs its own c
 - **Nasdaq (NDAQ)** — turning into a software company (Adenza, Verafin); per-share test 17% (5y) / 21% (10y), shares +16% from
   the Adenza deal, debt 3.6× EBITDA, P/E 30×. Deep dive 2026-12-18: Watch at $34 (intrinsic $50, EV/OE 38×); per-share
   retained test 17¢ GAAP / 14¢ non-GAAP 2020–25, so the Adenza payback is still not visible; see [NDAQ/research.md](NDAQ/research.md).
-- **Verisk (VRSK)** — insurance-data near monopoly with 45% margins; numbers muddied by divestitures and the cancelled AccuLynx
-  deal. Needs a clean look at the continuing business before a verdict.
+- **Verisk (VRSK)** — insurance-data near monopoly with 45% margins. Deep dive 2026-12-17 ([research](VRSK/research.md)):
+  Watch at $67; continuing business clean, but retained test fails ($0.09–0.15) and a Delaware court order (upheld Oct 2026)
+  makes it keep pursuing the $2.35B AccuLynx purchase if the FTC clears it.
 - **Morningstar (MORN)** — honest, family-controlled; but per-share test 18–19% (just under the hurdle) and
   its research/data products face the same AI threat as FactSet. Deep dive 2026-12-18: **Watch at $98** (PitchBook growth
   down to +4.6% organic in 9M 2026; see [MORN/research.md](MORN/research.md)).
@@ -245,6 +246,7 @@ continuing insurance business is better than this test shows; it needs its own c
 | TW | **Watch** (deep dive 2026-12-17; EV/OE 40×, price ~2.6× buy price; Trumid purchase H1 2027, LSEG controls 89.9% of votes) | $47 | [research](TW/research.md) |
 | CBOE | **Watch** (deep dive 2026-12-17; intrinsic $210, EV/OE 34×, price ~2.5× buy price; S&P licence extended to 2051) | $147 | [research](CBOE/research.md) |
 | BR | **Watch** (deep dive 2026-12-17; intrinsic $139) | $94 | [BR/research.md](BR/research.md) |
+| VRSK | **Watch** (deep dive 2026-12-17; intrinsic $103, EV/OE 34.5×, price ~3.1× buy price; retained test fails; AccuLynx court order) | $67 | [research](VRSK/research.md) |
 | MORN | **Watch** (deep dive 2026-12-18; intrinsic $151, EV/OE 24×, price ~2.3× buy price; PitchBook slowed to +4.6%, debt-funded buybacks) | $98 | [research](MORN/research.md) |
 | FICO | Watch, policy shock; deep dive after FY2027 H1 (filed under software in the map) | — | this file |
 | NDAQ | **Watch** (deep dive 2026-12-18; intrinsic $50, EV/OE 38×, price ~3.2× buy price; retained test fails per share after Adenza, debt ~2.4× EBITDA) | $34 | [research](NDAQ/research.md) |

@@ -217,3 +217,19 @@ Format:
 - What would prove me wrong: per-share owner earnings +15%/yr for two years with debt below 2× EBITDA (raise buy price);
   another $5B+ acquisition or FinTech ARR growth below ~8% (cut it).
 - Review on: after the FY2026 10-K (~mid-Feb 2027).
+
+## 2026-12-17 — VRSK — Watch
+- Price: $204.88 (Webull close 2026-12-17)  Buy price: **$67**  Intrinsic value: $103 base (range ~$75–140); 20%-return price $73
+- Thesis: the old Insurance Services Office. Statistical agent for US P&C insurers in all 50 states; its standard policy
+  forms, rating rules and loss costs are the industry default; pooled claims database for fraud checks; Xactimate repair
+  pricing. 84% subscriptions, adjusted EBITDA margin ~57%, organic growth 6–7%, ROIC ~35%+. Insurance-only since 2023.
+- Against: retained test fails ($0.13 per $1 on adjusted EPS 2022→TTM, $0.09 on GAAP 2015→2025) after a decade of
+  energy/financial-data deals later sold and buybacks at 30–40× earnings; equity −$1.1B after a debt-funded $1.9B buyback.
+  Delaware courts (Aug, Oct 2026) found Verisk's willful conduct (inaccurate FTC answers on ServiceTitan) broke the AccuLynx
+  merger deal and ordered it to keep pursuing the $2.35B purchase; FTC review still open. No finding of intent → yellow
+  flag on judgement, not Too hard.
+- Method: owner earnings $885M (avg FY2025 and FY2026E, acquisitions $150M/yr), growth 8%, exit 20×, MOS 35% (medium + 5).
+  EV/OE 34.5×; ~0.5% a year expected at today's price.
+- What would prove me wrong: organic growth < 4% for a year; big insurers leaving ISO forms/loss costs; another large
+  off-core deal; leverage > 3.5× without a plan; evidence management misled regulators on purpose (→ Too hard).
+- Review on: the FTC decision on AccuLynx, and after the FY2026 10-K (~late Feb 2027).

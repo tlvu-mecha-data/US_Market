@@ -1,0 +1,193 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VRSK"
+name: "Verisk Analytics, Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # base medium; MOS raised to 35% by hand below (AccuLynx court order, retained test fails, AI)
+tailwind: tailwind
+updated: "2026-12-17"
+source: "SEC EDGAR companyfacts + Verisk 10-K FY2025 (filed 2026-02-18), 10-Q Q3 2026 (filed 2026-11-05), Q3 2026 and Q4 2022-2025 earnings releases (8-K Ex. 99.1), DEF 14A 2026, 8-Ks 2025-12-29 / 2026-02-23 / 2026-07-28 / 2026-08-18 / 2026-09-08 / 2026-10-29; Webull for price, monthly prices and insider trades"
+notes: "Deep dive 2026-12-17. Insurance-only since 2023 (energy, financial services, 3E and marketing units sold 2022-2025). Retained test per share FAILS: $0.13 per $1 on adjusted EPS (2022-TTM), $0.09 on GAAP EPS (2015-2025). Equity negative since Q1 2026 (debt-funded $1.9B buyback), ROE not meaningful. Court order (Aug/Oct 2026) forces Verisk to keep trying to buy AccuLynx for $2.35B if the FTC clears it."
+
+market:
+  price: 204.88            # USD per share, close 2026-12-17 (Webull)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 128.5  # 127.8m outstanding (Webull) + ~0.7m options/RSUs [Inference]; Q3 2026 diluted average 129.2m (falling with the ASR)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 267.5
+  long_term_debt: 4227.8   # senior notes 2029-2050 + $500m term loan drawn Feb 2026 for the ASR (paid down to $250m)
+  lease_liabilities: 137.5 # operating leases 25.5 current + 112.0 non-current (finance leases are inside debt)
+  cash: 556.8
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Guess] Verisk ran with ~$110-300m of cash in 2016-2024
+  minority_interest: 0
+  non_operating_assets: 0      # stakes in non-public companies (~$0.1-0.2B inside other assets) left out [Guess: small]
+
+# history: calendar fiscal years from SEC companyfacts (as first reported; 2019-2022 later recast for the energy sale,
+#   so revenue is NOT one consistent series before 2023). net_income = attributable to Verisk, incl. discontinued ops.
+#   dividends = cash paid. buybacks_net = repurchases − option exercise proceeds.
+# d_and_a = depreciation of fixed assets (incl. capitalised software) + amortization of acquired intangibles.
+# capex = capital expenditures (incl. capitalised software). maintenance_capex = all capex [Guess].
+# other_adjustments = − cash paid for acquisitions (2015 Wood Mackenzie $2.8B sits before this table; 2017 Sequel/Geomni,
+#   2019 FAST/Genscape (energy), 2022 Opta etc.) and one-offs removed after tax [Inference]:
+#   2024 −65 gain on settling an investment in a private company ($113m cash received);
+#   2025 +50 (loss on sale of marketing unit 18, debt redemption 34, AccuLynx termination costs 12, × 0.77);
+#   TTM 2026 +31 (9M 2026 investment losses 26 + AccuLynx court costs ~15 [Guess], × 0.77) and +50 (Q4 2025 items above).
+#   Gains on businesses sold (2022 3E and Verisk Financial; 2023 Wood Mackenzie, $3.07B cash, booked as discontinued
+#   loss of $154m) are NOT removed: history OE before 2023 is for information only; valuation uses the override below.
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+history:
+  - year: 2016
+    revenue: 1995
+    net_income: 591
+    dividends: 0
+    buybacks_net: 286
+    equity_end: 1332
+    d_and_a: 219
+    capex: 157
+    maintenance_capex: 157
+    sbc: 30
+    other_adjustments: -68
+  - year: 2017
+    revenue: 2145
+    net_income: 555
+    dividends: 0
+    buybacks_net: 241
+    equity_end: 1925
+    d_and_a: 237
+    capex: 184
+    maintenance_capex: 184
+    sbc: 32
+    other_adjustments: -873
+  - year: 2018
+    revenue: 2395
+    net_income: 599
+    dividends: 0
+    buybacks_net: 351
+    equity_end: 2071
+    d_and_a: 296
+    capex: 231
+    maintenance_capex: 231
+    sbc: 39
+    other_adjustments: -138
+  - year: 2019
+    revenue: 2607
+    net_income: 450
+    dividends: 41
+    buybacks_net: 248
+    equity_end: 2261
+    d_and_a: 324
+    capex: 217
+    maintenance_capex: 217
+    sbc: 43
+    other_adjustments: -699
+  - year: 2020
+    revenue: 2269
+    net_income: 713
+    dividends: 44
+    buybacks_net: 261
+    equity_end: 2698
+    d_and_a: 266
+    capex: 247
+    maintenance_capex: 247
+    sbc: 48
+    other_adjustments: -276
+  - year: 2021
+    revenue: 2463
+    net_income: 666
+    dividends: 188
+    buybacks_net: 391
+    equity_end: 2817
+    d_and_a: 287
+    capex: 268
+    maintenance_capex: 268
+    sbc: 56
+    other_adjustments: -290
+  - year: 2022
+    revenue: 2497
+    net_income: 954
+    dividends: 195
+    buybacks_net: 1530
+    equity_end: 1749
+    d_and_a: 272
+    capex: 275
+    maintenance_capex: 275
+    sbc: 57
+    other_adjustments: -449
+  - year: 2023
+    revenue: 2681
+    net_income: 615
+    dividends: 197
+    buybacks_net: 2620
+    equity_end: 310
+    d_and_a: 281
+    capex: 230
+    maintenance_capex: 230
+    sbc: 54
+    other_adjustments: 71       # −83 acquisitions + 154 discontinued-ops loss on the Wood Mackenzie sale (non-cash, one-off)
+  - year: 2024
+    revenue: 2882
+    net_income: 958
+    dividends: 221
+    buybacks_net: 880
+    equity_end: 100
+    d_and_a: 306
+    capex: 224
+    maintenance_capex: 224
+    sbc: 48
+    other_adjustments: -88
+  - year: 2025
+    revenue: 3073
+    net_income: 908
+    dividends: 251
+    buybacks_net: 567
+    equity_end: 309
+    d_and_a: 327
+    capex: 244
+    maintenance_capex: 244
+    sbc: 54
+    other_adjustments: -135
+  - year: 2026              # TTM to 30 Sep 2026
+    revenue: 3177
+    net_income: 879
+    dividends: 258
+    buybacks_net: 2118
+    equity_end: -1114
+    d_and_a: 328
+    capex: 267
+    maintenance_capex: 267
+    sbc: 60
+    other_adjustments: 55   # −26 acquisitions + 81 one-offs (see above)
+
+assumptions:
+  normalized_owner_earnings: 885   # [Inference] average of FY2025 (891 = recurring net income 958 [908 + 50 one-offs] + D&A 327
+                                   # − capex 244 − acquisitions 150) and FY2026E (880 = recurring net income ~960 [adjusted EPS guide
+                                   # $7.45-7.75 × ~131m shares ≈ $1,000m, less after-tax intangible amortisation ~$45m] + D&A ~340
+                                   # − capex ~270 − acquisitions 150). Acquisitions counted at $150m a year [Guess: insurance-only
+                                   # deals 2016-2025, Wood Mackenzie/energy and the pending AccuLynx $2.35B left out]. Cash check:
+                                   # FCF 2025 $1,192m, TTM ~$1,100m − acquisitions 150 − SBC already in cash flow ≈ $950-1,040m;
+                                   # we use the lower earnings-based figure because cash flow was helped by prepaid subscriptions.
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08              # [Guess] company target 6-8% organic revenue growth + margin gains; OCC growth 7.4% in Q3 2026 but
+                                # 6.0% in 9M 2026 and ~5-6% in 2025; buybacks are now debt-funded and can't keep the 2026 pace
+  growth_6_10:                  # blank → 5.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95            # [Inference] OE already deducts capex and acquisitions; Verisk pays out >100% of profit
+  holding_years: 5
+  exit_ev_oe: 20                # [Guess] same as Moody's/S&P Global: very recurring (84% subscriptions) but slower growth, AI questions
+  target_return: 0.20
+  margin_of_safety: 0.35        # [Guess] medium risk + 5 points: AccuLynx $2.35B court-ordered purchase, retained test fails, AI
+  buy_price_override:
