@@ -205,6 +205,8 @@ continuing insurance business is better than this test shows; it needs its own c
 
 - **ICE** — great energy futures (Brent, European gas) and NYSE, but it keeps buying growth: ~$22B of cash acquisitions since
   2016, a mortgage software arm earning a 2% GAAP margin, retained test 12% per share. Watch for the mortgage arm's returns.
+  Deep dive done 2026-12-18 ([ICE/research.md](ICE/research.md)): Watch at $52; it agreed in July 2026 to buy MarketAxess
+  for $6.0B in cash.
 - **Nasdaq (NDAQ)** — turning into a software company (Adenza, Verafin); per-share test 17% (5y) / 21% (10y), shares +16% from
   the Adenza deal, debt 3.6× EBITDA, P/E 30×. Revisit when the Adenza payback is visible.
 - **Verisk (VRSK)** — insurance-data near monopoly with 45% margins; numbers muddied by divestitures and the cancelled AccuLynx
@@ -244,7 +246,8 @@ continuing insurance business is better than this test shows; it needs its own c
 | CBOE | **Watch** (deep dive 2026-12-17; intrinsic $210, EV/OE 34×, price ~2.5× buy price; S&P licence extended to 2051) | $147 | [research](CBOE/research.md) |
 | BR | **Watch** (deep dive 2026-12-17; intrinsic $139) | $94 | [BR/research.md](BR/research.md) |
 | FICO | Watch, policy shock; deep dive after FY2027 H1 (filed under software in the map) | — | this file |
-| ICE, NDAQ, VRSK, MORN, MKTX | Watch, not now (MKTX filed under asset_managers_brokers) | — | this file |
+| ICE | **Watch** (deep dive 2026-12-18; intrinsic $87, EV/OE 29× before interest, price ~3.3× buy price; MarketAxess $6.0B cash deal closing Q1 2027, retained test 12c fails) | $52 | [research](ICE/research.md) |
+| NDAQ, VRSK, MORN, MKTX | Watch, not now (MKTX filed under asset_managers_brokers; being bought by ICE) | — | this file |
 | EFX, TRU, FDS, MIAX | Too hard (MIAX filed under asset_managers_brokers) | — | `portfolio/too_hard.md` |
 
 Note for the industry map: TW, MKTX, MIAX (now in `asset_managers_brokers`) and FICO (now in `software`) belong in this
