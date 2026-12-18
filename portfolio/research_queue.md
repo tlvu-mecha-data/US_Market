@@ -74,8 +74,8 @@ below are free for whichever worker runs out first (rule 5).
 | 35 | UFPT | medical_devices | tailwind | Duet | queued | Small/mid grower: device components, EPS +38%/yr; check customer concentration | 2026-12-18 |
 | 36 | IRMD | medical_devices | tailwind | Duet | queued | Small: MRI-safe pumps, no debt, margin 20–25%; set a watch price (P/E 51) | 2026-12-18 |
 | 37 | UTMD | medical_devices | tailwind | Duet | queued | Small: margin 31%, no debt, no growth; set a price | 2026-12-18 |
-| 40 | (industry study + all companies) | industrial_machinery | tailwind | US_Market | in progress | Reshoring, automation, infrastructure; cyclical, value on normal margins (CAT, DOV, then small/mid growers) | 2026-12-18 |
-| 41 | (industry study + all companies) | building_construction | tailwind | US_Market | queued | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
+| 40 | ~~(industry study + all companies)~~ | industrial_machinery | tailwind | US_Market | done | Done 2026-12-18: study + 10 deep dives, all Watch: CAT $165, DE $206, ITW $99, PH $267, GGG $34, LECO $91, SNA $209, DCI $34, MWA $11, FSS $39. Watch not now: NDSN, AME, IEX, ROK, DOV, PNR, ITT, CMI, OTIS, TTC, VLTO, KAI, BMI, ESE, RBC (WTS moves to building_construction). Too hard: MMM, HON, SWK, MIDD, PSIX, RRX, CNH, AGCO, TEX | 2026-12-18 |
+| 41 | (industry study + all companies) | building_construction | tailwind | US_Market | in progress | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
 | 42 | (industry study + all companies) | software | tailwind | US_Market | queued | Recurring revenue; AI may cut seat pricing. ADBE research already in the folder | 2026-12-18 |
 | 50 | (industry study) | internet_platforms | tailwind | — | queued | Free: next worker to run out takes it (rule 5) | 2026-12-18 |
 | 51 | (industry study) | semiconductors | tailwind | — | queued | Free: next worker to run out takes it (rule 5); strongly cyclical | 2026-12-18 |
