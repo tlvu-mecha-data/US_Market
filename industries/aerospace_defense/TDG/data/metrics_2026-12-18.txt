@@ -1,0 +1,15 @@
+yr  opm   IC(net debt+eq)  ROIC(begin,after-tax)  tangibleIC  ROTIC  netdebt/EBIT  EBIT/int  FCF
+2017 41.2%     8161                             7.7x   2.4x     718
+2018 43.3%     8996   15.6%       985  181.9%    6.6x   2.5x     949
+2019 36.8%    12537   16.5%      1973  150.4%    8.0x   2.2x     913
+2020 33.8%    11377   10.6%       878   67.2%    8.9x   1.7x    1108
+2021 35.9%    12395   11.7%      1036  151.1%    8.9x   1.6x     808
+2022 40.9%    13023   13.8%      1632  165.1%    7.6x   2.1x     829
+2023 43.5%    14294   17.0%      2559  135.3%    5.7x   2.5x    1236
+2024 43.7%    12329   18.7%     -1536  104.5%    5.4x   2.7x    1880
+2025 47.0%    17521   25.9%      3455    nan%    6.5x   2.6x    1816
+2026 45.3%    22484   21.0%      4386  106.6%    6.8x   2.4x    1913
+incremental 2017->2026: added capital 14323m, after-tax 18.0%, pre-tax 23.3%
+incremental 2021->2026: added capital 10089m, after-tax 23.4%, pre-tax 30.3%
+incremental 2023->2026: added capital 8190m, after-tax 18.0%, pre-tax 23.4%
+dividends paid 2017-26: 19206

@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TDG"
+name: "TransDigm Group"
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # net debt 5.8x EBITDA as defined, interest cover 2.4x, debt-funded special dividends, DoD pricing scrutiny
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and price; TransDigm 8-K earnings release Q4 FY2026 (Ex. 99.1, 2026-11-10) and 10-K FY2026 (2026-11-10), read on sec.gov through a web fetch. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 30 Sep. Shareholders' equity is negative (-$10.0B at FY2026) because special dividends ($19.2B paid FY2017-26) were funded with debt, so ROE and the retained-earnings test are replaced by return on invested capital (net debt + equity) and return on added capital; see research.md §3."
+
+market:
+  price: 1251.89           # USD per share, close 2026-12-17 (Webull pre_close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 57.6   # FY2026 weighted-average diluted (8-K); 54.58m outstanding plus a large option pool
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 1020    # current debt 147 + securitization facility 873 (8-K)
+  long_term_debt: 33743    # includes finance leases 332 (Webull); 10-K total debt 34,763
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2026 note (small next to $34.8B debt)
+  cash: 2279
+  short_term_investments: 0
+  operating_cash_needed: 300   # ~3% of sales
+  minority_interest: 93
+  non_operating_assets: 0
+
+# history: Webull annual statements, checked against the FY2026 8-K for FY2025-26. Net income = GAAP incl. discontinued items.
+# equity_end is negative every year; dividends include dividend equivalents on options. buybacks_net = shares bought back
+# less shares issued (negative = net issuance).
+history:
+  - {year: 2017, revenue: 3504, net_income: 597, dividends: 2582, buybacks_net: 369, equity_end: -2951, d_and_a: 141, capex: 71, sbc: , interest_expense: 603, other_adjustments: 0}
+  - {year: 2018, revenue: 3811, net_income: 957, dividends: 56, buybacks_net: -58, equity_end: -1808, d_and_a: 130, capex: 73, sbc: , interest_expense: 663, other_adjustments: 0}
+  - {year: 2019, revenue: 5223, net_income: 890, dividends: 1712, buybacks_net: -82, equity_end: -2895, d_and_a: 226, capex: 102, sbc: , interest_expense: 860, other_adjustments: 0}
+  - {year: 2020, revenue: 5103, net_income: 699, dividends: 1928, buybacks_net: -97, equity_end: -3972, d_and_a: 283, capex: 105, sbc: , interest_expense: 1029, other_adjustments: 0}
+  - {year: 2021, revenue: 4798, net_income: 680, dividends: 73, buybacks_net: -128, equity_end: -2916, d_and_a: 253, capex: 105, sbc: , interest_expense: 1059, other_adjustments: 0}
+  - {year: 2022, revenue: 5429, net_income: 866, dividends: 1091, buybacks_net: 780, equity_end: -3773, d_and_a: 253, capex: 119, sbc: , interest_expense: 1076, other_adjustments: 0}
+  - {year: 2023, revenue: 6585, net_income: 1298, dividends: 38, buybacks_net: -215, equity_end: -1984, d_and_a: 268, capex: 139, sbc: , interest_expense: 1164, other_adjustments: 0}
+  - {year: 2024, revenue: 7940, net_income: 1714, dividends: 2038, buybacks_net: -245, equity_end: -6290, d_and_a: 312, capex: 165, sbc: , interest_expense: 1286, other_adjustments: 0}
+  - {year: 2025, revenue: 8831, net_income: 2074, dividends: 9629, buybacks_net: 334, equity_end: -9686, d_and_a: 367, capex: 222, sbc: 157, interest_expense: 1572, other_adjustments: 0}
+  - {year: 2026, revenue: 10557, net_income: 2107, dividends: 59, buybacks_net: 2595, equity_end: -10000, d_and_a: 445, capex: 274, sbc: 158, interest_expense: 2008, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3900  # UNLEVERED, built in research.md §5: FY2026 EBITDA 5,217 - capex 274 - 23% tax on EBIT 4,783 (1,100)
+                                   # = 3,843; FY2027 guide (EBITDA as defined 6,195-6,345) gives ~4,200 after normal working capital.
+                                   # 3,900 = about 5% below the FY2026-27 average for a commercial aftermarket at a high point.
+                                   # SBC ($158m) is already inside operating income. Interest tax shield ignored (conservative).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.09                 # [Inference] organic high single digit (FY2027 guide: OEM HSD-LDD, aftermarket and defense HSD) plus pricing;
+                                   # acquisitions add more but need capital (handled by reinvestment_roic)
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.18          # [Fact-based] after-tax return on capital added FY2017-26 was 18% (research.md §3) -> payout 50%
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] premium franchise multiple; today ~27x
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk: leverage
+  buy_price_override:

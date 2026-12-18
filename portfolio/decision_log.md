@@ -451,6 +451,19 @@ Format:
   if insurance needs more capital or CPP disappoints.
 - Review on: FY2026 10-K and 2027 guidance (late Jan 2027). Plain-English doc: https://claude.ai/artifact/KHcFPAddUbN3eLpCNNwp3s
 
+## 2026-12-18 — TDG — Watch
+- Price: $1,251.89 (Webull close 2026-12-17)  Buy price: **$478**  Intrinsic value: $839; after 40% MOS $504; 20%-return price $478
+- Thesis: proprietary aircraft parts (~90% of sales), ~55% aftermarket; operating margin 34–47% every year FY2017–26; EBITDA as
+  defined $5.56B (52.7%) FY2026, guided $6.20–6.35B FY2027; capex 2.6% of sales.
+- Returns without ROE (equity −$10.0B after $19.2B of debt-funded dividends FY2017–26): after-tax ROIC on start capital 21%
+  (FY2026), 11–26% over 10 years; return on $14.3B added since FY2017 = 23c pre-tax / 18c after tax per $1 (borderline pass).
+- Why only Watch: 27× normal owner earnings ($3.9B unlevered) with net debt ~5.8× EBITDA as defined and EBIT/interest 2.4×;
+  DoD pricing reviews (10-K risk factor); aftermarket at a high point; growth needs more deals. Expected ~7%/yr at $1,252.
+- Method: EV/owner earnings; growth 9% then 6%, reinvest at 18% ROIC, exit 22×, MOS 40% (high risk). Numbers from Webull +
+  8-K/10-K FY2026 (SEC data service blocked from Duet).
+- What would prove me wrong: net debt under 5× with high-single-digit organic growth and deals still earning ~20%+.
+- Review on: Q1 FY2027 results (early Feb 2027). Plain-English doc: https://claude.ai/artifact/Ad2NyBNutNsT8yLYBwzcEG
+
 
 ## 2026-12-18 — Building products and construction: TT, LII, CSL, EME, FIX, WSO, IESC, STRL, IBP, AWI — Watch (industry study + lean deep dives, US_Market workspace)
 
