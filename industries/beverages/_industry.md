@@ -16,4 +16,5 @@ Valuation type: Operating (EV / owner earnings)
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
 | KO | Watch | $35.50 | [KO/research.md](KO/research.md) |
-| PEP, MNST, FIZZ | queued for deep dives (owner Duet) | | |
+| PEP | Watch | $56.76 | [PEP/research.md](PEP/research.md) |
+| MNST, FIZZ | queued for deep dives (owner Duet) | | |

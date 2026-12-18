@@ -1108,3 +1108,11 @@ Format:
 - What would prove me wrong: normal earnings settle well above $1B (customs and AI logistics growth that lasts).
 - Review on: FY2026 results (late Feb 2027) or price under ~$110. Numbers: Webull, checked vs FY2025 release and Q3 2026 8-K.
   Plain-English doc: https://claude.ai/artifact/9z1JzhbC3X7n5LSdEQZU2v
+
+## 2026-12-18 — PEP (PepsiCo): Watch, buy price $56.76 (Duet)
+- Price $136.47 (close 2026-12-17). Intrinsic ~$87; 20%-price $64.56; 35% MOS gives $56.76.
+- Why only Watch: normal unlevered OE ~$10.4B vs EV $229B = 22×. Expected ~6% a year (exit 20×).
+- Quality: ROE 52% avg on start equity but falling; 20c test fails (18c GAAP, 17–21c core); FCF ~70% of core profit; debt up to $51.9B.
+- Risk medium-high (35% MOS): NA snack volume −2% and drinks −3% in 2025, CEO may be replaced (WSJ Dec 12, 2026), Elliott pushing bottler review, GLP-1 drag.
+- What would prove me wrong: 8% growth and a 23× exit still give a 20%-price of only ~$96.
+- Review on: Q4 2026 results (early February 2027).

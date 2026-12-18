@@ -1,0 +1,125 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PEP"
+name: "PepsiCo, Inc."
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # business is steady, but snack and soda volume in North America has fallen 3 years, the CEO may be replaced,
+                           # an activist (Elliott, ~$4B stake) is pushing a bottler shake-up, and debt keeps rising. 35% margin.
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 (data.sec.gov not reachable from this session); checked against PepsiCo's own FY2025 earnings release (8-K, 2026-02-03) and Q3 2026 earnings release (8-K exhibit 99.1, 2026-10-08); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2025 revenue $93.9B, reported EPS $6.00, core EPS $8.14; Foods North America volume -2%, Beverages North America -3%. 2026 guide (cut in Oct): organic revenue ~+3%, core EPS +2.5-3.5%; cash returns $8.9B ($7.9B dividends, $1.0B buybacks)."
+
+market:
+  price: 136.47            # close 2026-12-17 (Webull pre_close; 139.56 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1367   # Q3 2026 weighted-average diluted (Webull / 8-K Q3 2026)
+
+balance_sheet:
+  period: "Q3 2026 (5 Sep 2026)"
+  short_term_debt: 9223    # current debt and lease (Webull Q3 2026)
+  long_term_debt: 42658
+  lease_liabilities: 0     # TODO: operating lease liability from 10-K FY2025 note (about $2-3B, ~1% of EV)
+  cash: 10675
+  short_term_investments: 488
+  operating_cash_needed: 1900 # ~2% of revenue
+  minority_interest: 195
+  non_operating_assets: 0
+
+# history: Webull annual statements. net_income = attributable to PepsiCo (GAAP). equity_end = PepsiCo shareholders' equity.
+# buybacks_net = repurchases minus employee stock proceeds. GAAP profit includes yearly restructuring and impairments
+# (2025: $1.99B intangible impairment, mostly Rockstar). Core EPS (company): 2020 5.52, 2021 6.26, 2022 6.79, 2023 7.62,
+# 2024 8.16, 2025 8.14.
+history:
+  - year: 2020
+    revenue: 70372
+    net_income: 7120
+    dividends: 5509
+    buybacks_net: 1821
+    equity_end: 13454
+    d_and_a: 2548
+    capex: 4240
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 79474
+    net_income: 7618
+    dividends: 5815
+    buybacks_net: -79
+    equity_end: 16043
+    d_and_a: 2710
+    capex: 4625
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 86392
+    net_income: 8910
+    dividends: 6172
+    buybacks_net: 1362
+    equity_end: 17149
+    d_and_a: 2763
+    capex: 5207
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 91471
+    net_income: 9074
+    dividends: 6682
+    buybacks_net: 884
+    equity_end: 18503
+    d_and_a: 2948
+    capex: 5518
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 91854
+    net_income: 9578
+    dividends: 7229
+    buybacks_net: 834
+    equity_end: 18041
+    d_and_a: 3160
+    capex: 5318
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 93925
+    net_income: 8240
+    dividends: 7638
+    buybacks_net: 903
+    equity_end: 20406
+    d_and_a: 3451
+    capex: 4415
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 10400 # UNLEVERED. 2026E core EPS ~$8.38 (8.14 x 1.03, guide +2.5-3.5%) x 1,367m = ~11,460;
+                                   # - restructuring that recurs every year (~$0.5B after tax) - upkeep capex above D&A ~0.5B
+                                   # - normal working-capital drag ~0.9B => levered ~9,550 (free cash flow was 7.2-7.9B in 2023-25);
+                                   # + after-tax net interest ~0.9B (debt is added to EV) => ~10,450, rounded to 10,400.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04                 # [Inference] organic revenue 2-4%, cost cuts help margin; volumes still weak in North America
+  growth_6_10: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Inference] dividends ~$7.9B + buybacks ~$1.0B vs free cash ~$9-10B
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] PEP's usual range ~18-24x; below today's ~22x
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk
+  buy_price_override:
