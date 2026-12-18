@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EXPD"
+name: "Expeditors International of Washington"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # no debt, net margin 6.5-8.6% every year, but revenue and profit swing with freight rates (2021-22 doubled, 2023 fell 45%); 19% of revenue from China/HK exports; tariff and de minimis rules move volumes. MOS 30%.
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026; FY2025 checked against EXPD Q4/FY2025 release (2026-02-24, investor.expeditors.com) and Q3 2026 against 8-K Ex. 99.1 (sec.gov, Nov 2026). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet). ROE on start equity 24-53% 2017-2025 (36.5% in 2025; TTM ~44%). Retained test fails: ~10c per $1 per share 2016-2025, because nearly all retained money is spent on buybacks at 20-28x earnings, not on the business. 2026 is a boom year (AI data-center air freight, port congestion): TTM EPS $7.88 vs $5.95 in 2025."
+
+market:
+  price: 199.37  # USD per share
+  price_date: "2026-12-17"
+  price_source: "Webull close"   # pre_close read 2026-12-18 ~11:00 ET; intraday $201.92
+  diluted_shares_m: 130.1        # Q3 2026 weighted-average diluted (8-K and Webull); 128.2m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0      # rent is already inside operating costs, so owner earnings are after rent; no lease debt added
+  cash: 1089                # [Fact] 8-K Q3 2026
+  short_term_investments: 0
+  operating_cash_needed: 600   # [Inference] forwarders pay carriers before customers pay; receivables jumped $1.07B in 9M 2026
+  minority_interest: 2
+  non_operating_assets: 0
+
+# history: calendar years. net_income = GAAP attributable (2017 excl. +$39m tax reform item, 2018 excl. -$19m item).
+#   buybacks_net = shares bought back less issued (cash flow statement). equity_end = shareholders' equity.
+history:
+  - {year: 2016, revenue: 6098.0, net_income: 430.8, dividends: 145.1, buybacks_net: 152.3, equity_end: 1844.6, d_and_a: 46.8, capex: 59.3}
+  - {year: 2017, revenue: 6920.9, net_income: 450.1, dividends: 150.5, buybacks_net: 273.2, equity_end: 1991.9, d_and_a: 49.3, capex: 95.0}
+  - {year: 2018, revenue: 8138.4, net_income: 637.2, dividends: 156.8, buybacks_net: 465.2, equity_end: 1986.8, d_and_a: 54.0, capex: 47.5}
+  - {year: 2019, revenue: 7942.4, net_income: 590.4, dividends: 170.6, buybacks_net: 240.8, equity_end: 2195.0, d_and_a: 51.0, capex: 47.0}
+  - {year: 2020, revenue: 9584.4, net_income: 696.1, dividends: 174.9, buybacks_net: 146.0, equity_end: 2659.6, d_and_a: 57.0, capex: 47.5}
+  - {year: 2021, revenue: 16523.5, net_income: 1415.5, dividends: 195.8, buybacks_net: 408.5, equity_end: 3494.4, d_and_a: 51.3, capex: 36.2}
+  - {year: 2022, revenue: 17071.3, net_income: 1357.4, dividends: 213.8, buybacks_net: 1500.9, equity_end: 3110.0, d_and_a: 57.3, capex: 86.8}
+  - {year: 2023, revenue: 9300.1, net_income: 752.9, dividends: 202.0, buybacks_net: 1308.0, equity_end: 2390.4, d_and_a: 67.8, capex: 39.3}
+  - {year: 2024, revenue: 10600.5, net_income: 810.1, dividends: 204.1, buybacks_net: 785.8, equity_end: 2223.0, d_and_a: 61.1, capex: 40.5}
+  - {year: 2025, revenue: 11069.0, net_income: 810.3, dividends: 207.4, buybacks_net: 579.1, equity_end: 2355.6, d_and_a: 56.8, capex: 53.1}
+
+assumptions:
+  normalized_owner_earnings: 850   # [Inference] research.md section 6: net income is ~ owner earnings (D&A ~ capex; SBC $69m already expensed).
+                                   # Normal years: 2019 $590m, 2023 $753m, 2024-25 $810m; peaks 2021-22 $1.36-1.42B; TTM Q3 2026 $1,041m (boom).
+                                   # Trend 2016-2025 +7.3%/yr puts a normal 2026 at ~$850-870m.
+  normalize_years: 3
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06                 # [Inference] trade volume growth + customs brokerage share gains + small buybacks effect excluded; 2016-25 net income +7.3%/yr
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact] dividends + buybacks were 100-170% of net income 2022-2025; business needs almost no capital
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] EXPD's P/E mostly 18-28x 2016-2025 on normal earnings; 34x on 2025 EPS today
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

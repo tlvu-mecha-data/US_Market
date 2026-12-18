@@ -1095,3 +1095,16 @@ Format:
 - What would prove me wrong: 7% growth and a 23× exit still give a 20%-price of only ~$100.
 - Review on: Q2 FY2027 results (late January 2027).
 - Plain-English doc: https://claude.ai/artifact/HntGg8zvhVf1sSHoEgkYri
+
+
+## 2026-12-18 — EXPD — Watch
+- Price: $199.37 (2026-12-17 close)  Buy price: $84  Intrinsic value: $120
+- Thesis: debt-free, asset-light freight forwarder and customs broker; net margin 6.5–8.6% every year 2016–25, ROE on start
+  equity 24–53%. But revenue swings with freight rates, the moat is modest, and kept profits go to buybacks at 20–30x
+  earnings (retained test ~10c per $1). 2026 is a boom (AI data-center air freight, port congestion): TTM EPS $7.88 vs $5.95.
+- Method: EV/owner earnings, normal OE $850m (2016–25 trend, not the $1,041m boom), growth 6% then 5%, exit 20x (today ~30x).
+  Expected ~1.7%/yr at $199.37.
+- Biggest risk: AI freight and congestion fade, rates fall as in 2023; China/HK exports 19% of revenue under tariff changes.
+- What would prove me wrong: normal earnings settle well above $1B (customs and AI logistics growth that lasts).
+- Review on: FY2026 results (late Feb 2027) or price under ~$110. Numbers: Webull, checked vs FY2025 release and Q3 2026 8-K.
+  Plain-English doc: https://claude.ai/artifact/9z1JzhbC3X7n5LSdEQZU2v

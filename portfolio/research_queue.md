@@ -118,7 +118,7 @@ below are free for whichever worker runs out first (rule 5).
 | 61c | CP | transportation | neutral | Duet | queued | Only Canada–US–Mexico railroad (CPKC); ROE 9% after KCS goodwill; trade-policy risk; reports in CAD | 2026-12-18 |
 | 61d | CSX | transportation | neutral | Duet | queued | Eastern duopoly; margin 38% to 32% in 2025; new CEO 2025 | 2026-12-18 |
 | 61e | ~~ODFL~~ | transportation | neutral | Duet | done | Done 2026-12-18: Watch, buy price $87 ($167.68 close 12-17). ~29x normal owner earnings, ~8%/yr expected; 20c test 30c on repo formula, 12c per share counting buybacks as kept; no issues | 2026-12-18 |
-| 61f | EXPD | transportation | neutral | Duet | in progress | Asset-light forwarder, margin never below 10%, ROE 37%, shares -20% in 5y | 2026-12-18 |
+| 61f | ~~EXPD~~ | transportation | neutral | Duet | done | Done 2026-12-18: Watch, buy price $84 vs $199.37 (Dec 17). Debt-free forwarder, ROE 24-53%, net margin 6.5-8.6%; fails 20c test (~10c: kept money goes to buybacks at 20-30x); 2026 boom (AI air freight, congestion) TTM EPS $7.88 vs $5.95; ~1.7%/yr expected | 2026-12-18 |
 | 61g | JBHT | transportation | neutral | Duet | queued | Intermodal leader, steady 7–8% margin; dedicated weakening 2026 | 2026-12-18 |
 | 61h | SAIA | transportation | neutral | Duet | queued | Small/mid grower: revenue +12%/yr, Yellow terminals; ROE fell to 11% on capex; -36% from high | 2026-12-18 |
 | 61i | GATX | transportation | neutral | Duet | done | Done 2026-12-18: Watch, buy price $72 vs $175.11 (Dec 17). Leveraged railcar lessor: debt 4.3x equity, guarantees GABX $2.96B loan on 30% stake; ROE 7-14%, ~3.6%/yr expected; retained test 35c (2020-25) but ~7c (2016-25) | 2026-12-18 |
