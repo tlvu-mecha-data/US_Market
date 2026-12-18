@@ -915,3 +915,16 @@ Format:
 - What would prove me wrong: GAAP ROE rising above 15% and holding through a downturn as deal amortization runs off.
 - Review on: Q1 FY2027 results (Feb 2027); FY2026 10-K (China share, stock pay, amortization).
 - Plain-English doc: https://claude.ai/artifact/WUp8aAGMjPvu5NSiEXaPz7
+
+## 2026-12-18 — NXPI — Watch
+- Price: $269.43 (Webull 2026-12-18 intraday; close 2026-12-17 $272.76)  Buy price: **$111**  Intrinsic value: $179; after 30% MOS $125; 20%-return price $111
+- Thesis: leading car-chip maker (cars 55% of sales; processors, radar, battery management, networking) plus industrial, NFC and
+  comms; sticky multi-year design wins; GAAP net margin 20–21% in normal years; ROE on start equity 22–43% since 2021 (5y avg 32%).
+- Why only Watch: 2026 is a rebound year (Q3 +19%); valued on normal OE ~$3.03B ($13.5B × 20.5% + interest) = EV/OE 25×.
+  Expected return about 2% a year at $269.
+- Retained test: company paid out more than it earned 2021–26; per share ~19c 2021→2026E, ~7c 2022→2026E (fails the clean window).
+- Risk medium (30% MOS): car/industrial cycle; $11B debt with buybacks partly borrowed; VSMC/ESMC JV money before output; China
+  (~17% by a data site, unchecked); new CEO (Oct 2025).
+- What would prove me wrong: $15B+ revenue at 22% margin as the new normal (OE ~$3.6B) lifts the 20%-price to ~$135.
+- Review on: Q4 2026 results (early Feb 2027) and the 2026 10-K (region table, legal, VSMC commitments).
+- Plain-English doc: https://claude.ai/artifact/1qARQY1kx4qhZfKyP6ypeF
