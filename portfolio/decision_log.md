@@ -761,6 +761,20 @@ Format:
 - Plain-English doc: https://claude.ai/artifact/Jvjf5WKQfmdJ18f2eFcDYf
 
 
+## 2026-12-18 — NVEC — Watch
+- Price: $83.12 (Webull 2026-12-18 intraday; close 2026-12-17 $84.34)  Buy price: **$35**  Intrinsic value: $50 (incl. ~$9/share cash and bonds); after 30% MOS $35; 20%-return price $42
+- Thesis: tiny spintronic sensor and isolator maker with its own fab; operating margin 60–67% every year FY2017–26, no debt,
+  capex near zero. ROE on start equity 15–35% (5y avg 26%), held down by ~$44M cash in $58M equity.
+- Why only Watch: sales flat for 10 years ($28.3M FY2017, $26.3M FY2026); normal OE ~$14M vs EV $361M = 26×. Expected return
+  about 0.5% a year at $83.
+- Retained test: n/a. Dividends $4.00/share = 117% of net income on average; cash fell $85M→$44M. The dividend needs ~$19.4M net
+  income a year (TTM $17.9M, FY2026 $15.2M); cut likely if sales stay flat.
+- Risk medium (30% MOS): a few large customers (one rescheduled orders in Sep 2026 qtr, −8% y/y), lumpy defense sales, CEO
+  change Aug 2026 (Baker → Eames), tiny and thinly traded.
+- What would prove me wrong: if new products lift normal sales to ~$40M, the 20%-price rises only to ~$59.
+- Review on: Q3 FY2027 results (late Jan 2027), FY2027 10-K (May 2027).
+- Plain-English doc: https://claude.ai/artifact/Urdg5PsaFr2NrdMfV9FtDU
+
 ## 2026-12-18 — TXN — Watch
 - Price: $288.60 (Webull 2026-12-18 intraday; close 2026-12-17 $290.88)  Buy price: **$100**  Intrinsic value: $144; after 30% MOS $100; 20%-return price $107
 - Thesis: largest analog chip maker with its own low-cost fabs; net margin 25–44% every year 2016–26E, never a loss; ROE on start

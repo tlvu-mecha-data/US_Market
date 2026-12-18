@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions. NVE's fiscal year ends 31 March; "year" = the calendar year the fiscal year ends in (FY2026 = Apr 2025-Mar 2026).
+
+ticker: "NVEC"
+name: "NVE Corporation"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # superb niche economics, no debt; but tiny ($400M), a few large customers, defense orders lumpy, sales flat for 10 years, new CEO since Aug 2026, dividend above earnings most years
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and quarterly Q2 FY2026-Q2 FY2027; Q2 FY2027 (Sep 2026) checked against NVE's 8-K release and 10-Q on sec.gov (2026-10-21); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). TTM to Sep 2026: revenue $30.7M, operating income $19.0M, net income $17.9M, EPS $3.69. Q1 FY2027 (Jun 2026) was a record $11.0M quarter (+81%); Q2 fell back to $5.8M (-8% y/y) as one customer rescheduled orders and defense sales dipped. Cash and investments $44.4M, no debt. Dividend $4.00/yr."
+
+market:
+  price: 83.12             # Webull, 2026-12-18 intraday (close 2026-12-17 $84.34)
+  price_date: "2026-12-18"
+  price_source: "Webull"
+  diluted_shares_m: 4.85   # Q2 FY2027 diluted average 4.851M
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 3.97
+  short_term_investments: 19.68
+  operating_cash_needed: 2.0     # [Inference] kept back for working capital
+  minority_interest: 0
+  non_operating_assets: 20.74    # long-term marketable securities (corporate and municipal bonds)
+
+# history: Webull annual statements. buybacks_net = shares bought back minus shares issued (negative = net issuance from options). SBC already inside net income.
+history:
+  - {year: 2017, revenue: 28.33, net_income: 12.95, dividends: 19.35, buybacks_net: -0.25, equity_end: 92.68, d_and_a: 1.15, capex: 0.52, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 29.86, net_income: 13.91, dividends: 19.37, buybacks_net: -0.05, equity_end: 86.44, d_and_a: 0.98, capex: 0.60, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 26.47, net_income: 14.51, dividends: 19.37, buybacks_net: -0.22, equity_end: 82.78, d_and_a: 0.71, capex: 0.07, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 25.41, net_income: 14.53, dividends: 19.38, buybacks_net: 0.58, equity_end: 78.00, d_and_a: 0.55, capex: 0.05, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 21.37, net_income: 11.69, dividends: 19.34, buybacks_net: 0.09, equity_end: 70.89, d_and_a: 0.54, capex: 0.06, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 26.99, net_income: 14.51, dividends: 19.33, buybacks_net: 0.16, equity_end: 64.57, d_and_a: 0.42, capex: 0.48, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 38.25, net_income: 22.69, dividends: 19.32, buybacks_net: 0.02, equity_end: 67.08, d_and_a: 0.26, capex: 0.94, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 29.80, net_income: 17.12, dividends: 19.33, buybacks_net: -0.12, equity_end: 65.57, d_and_a: 0.31, capex: 0.02, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 25.87, net_income: 15.06, dividends: 19.34, buybacks_net: -0.11, equity_end: 62.27, d_and_a: 0.32, capex: 1.26, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 26.33, net_income: 15.20, dividends: 19.35, buybacks_net: 0.00, equity_end: 58.25, d_and_a: 0.46, capex: 2.19, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 14.0  # UNLEVERED, interest income excluded (cash is taken out of EV). Normal revenue ~$28M
+                                   # (10-year average $27.9M; range $21.4-38.3M; TTM $30.7M) x 60% operating margin
+                                   # (10-year range 60-67%, average 61.6%) = $16.8M, less ~16% tax = $14.1M. Maintenance capex
+                                   # ~ depreciation (~$0.5M); the 2-year capacity expansion (capex $3.5M FY2025-26) is done.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.03                 # [Guess] revenue flat 2017-2026 (-0.8%/yr); new products (robotics, implantable medical
+                                   # sensors, low-power isolators) and the added capacity give some hope; record H1 FY2027 +36%
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0                # [Fact] dividends exceeded net income in 9 of the last 10 years; NVE keeps nothing
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] NVE's P/E was mostly ~17-30 over the decade
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
