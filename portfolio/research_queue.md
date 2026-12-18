@@ -78,7 +78,21 @@ below are free for whichever worker runs out first (rule 5).
 | 41 | ~~(industry study + all companies)~~ | building_construction | tailwind | US_Market | done | Done 2026-12-18: study + 10 deep dives, all Watch: TT $156, LII $175, CSL $144, EME $259, FIX $274, WSO $139, IESC $71, STRL $80, IBP $81, AWI $81. Watch not now: AOS, SSD, WMS, WTS, AAON, POOL, FERG, PWR, MYRG, PRIM, DY, ROAD, AGX, LMB, TREX, UFPI, JCI. Too hard: CARR, OC, MHK, WHR, JHX, FBIN, BLDR, LPX, FLR, TPC, KBR, GVA, MTZ | 2026-12-18 |
 | 42 | (industry study + all companies) | software | tailwind | US_Market | in progress | Recurring revenue; AI may cut seat pricing. ADBE research already in the folder | 2026-12-18 |
 | 50 | (industry study) | internet_platforms | tailwind | — | queued | Free: next worker to run out takes it (rule 5) | 2026-12-18 |
-| 51 | (industry study) | semiconductors | tailwind | Duet | in progress | Claimed by Duet 2026-12-18; strongly cyclical | 2026-12-18 |
+| 51 | ~~(industry study)~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: tailwind confirmed for the long run, cyclical peak now (memory +345% in 2026). Steadiest economics in foundry and equipment. Picks below; numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
+| 51a | TSM | semiconductors | tailwind | Duet | queued | Big: centre of the industry, net margin never below 32% in 10 yrs; judge Taiwan risk (20-F) | 2026-12-18 |
+| 51b | ASML | semiconductors | tailwind | Duet | queued | Big: EUV monopoly, no loss year, ROE 44–60%; China ~30% of sales, MATCH Act (filed in industrial_machinery) | 2026-12-18 |
+| 51c | KLAC | semiconductors | tailwind | Duet | queued | Big: inspection leader, margin 21–33%, worst EPS fall 16%; −52% from high | 2026-12-18 |
+| 51d | LRCX | semiconductors | tailwind | Duet | queued | Big: etch/deposition, ROE 47–67%; memory peak and China; −56% from high | 2026-12-18 |
+| 51e | AMAT | semiconductors | tailwind | Duet | queued | Big: broadest tools, worst EPS fall 12%; China revenue hit; −57% from high | 2026-12-18 |
+| 51f | NVDA | semiconductors | tailwind | Duet | queued | Big: best economics, P/E 15 TTM after −44%; can normal earnings be estimated? may end too hard | 2026-12-18 |
+| 51g | TXN | semiconductors | tailwind | Duet | queued | Big: best analog, margin never below 25%; is the 300 mm fab build earning 20c per $1? | 2026-12-18 |
+| 51h | AVGO | semiconductors | tailwind | Duet | queued | Big: custom AI chips + VMware; ROE 32–43%; acquisition debt | 2026-12-18 |
+| 51i | NVMI | semiconductors | tailwind | Duet | queued | Small/mid, best candidate: fab measurement, margin 21–26%, EPS +37%/yr, −48% (filed in industrial_machinery) | 2026-12-18 |
+| 51j | MPWR | semiconductors | tailwind | Duet | queued | Mid: power chips, ROE 27–36%, EPS +30%/yr; P/E 82, set a watch price | 2026-12-18 |
+| 51k | CAMT | semiconductors | tailwind | Duet | queued | Small/mid: advanced-packaging inspection, ROE 20%, −57% (filed in industrial_machinery) | 2026-12-18 |
+| 51l | TER | semiconductors | tailwind | Duet | queued | Mid: chip test equipment + robots, ROE 25–27%, −50% | 2026-12-18 |
+| 51m | CRUS | semiconductors | tailwind | Duet | queued | Small/mid: P/E 14, never a loss; measure Apple dependence | 2026-12-18 |
+| 51n | NVEC | semiconductors | tailwind | Duet | queued | Small: margin 46–57%, no debt, little growth; set a price | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
@@ -86,3 +100,6 @@ below are free for whichever worker runs out first (rule 5).
 | later | MOD | industrial_machinery | tailwind | US_Market | later | Now Modexus (data-centre cooling) after Nov 2026 spin-off; wait for a full year | 2026-12-18 |
 | later | CMS or SO | utilities | tailwind | Duet | later | Utilities study: one of them for comparison if NEE and WEC deep dives go well | 2026-12-18 |
 | later | FICO | financial_data_exchanges | tailwind | US_Market | later | Policy shock Sept 2026 (FHFA); revisit after FY2027 H1 | 2026-12-17 |
+| later | ADI, QCOM, NXPI | semiconductors | tailwind | Duet | later | Good big names; after the leaders | 2026-12-18 |
+| later | ONTO, PLAB, POWI, SIMO, AEIS | semiconductors | tailwind | Duet | later | Small/mid with lower returns or more checks; after the picks above | 2026-12-18 |
+| later | MU | semiconductors | tailwind | Duet | later | Memory at a record peak (FY2026 EPS $74 vs $7.59); deep dive after the cycle turns, normal earnings only | 2026-12-18 |

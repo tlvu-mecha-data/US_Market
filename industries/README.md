@@ -13,7 +13,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | Industry (folder) | Name | Wind | Valuation | Why |
 |---|---|---|---|---|
 | `software` | Software (application and infrastructure) | tailwind | Operating | More work moves to cloud software and AI; recurring revenue. Risk: AI may cut seat-based pricing. |
-| `semiconductors` | Semiconductors and equipment | tailwind | Operating | AI data center build-out and more chips in everything. Strongly cyclical; export rules to China. |
+| `semiconductors` | Semiconductors and equipment | tailwind | Operating | Confirmed 2026-12-18, at a cyclical peak: AI data centres and more chips in everything; memory +345% in 2026. Steadiest economics in foundry (TSMC) and equipment (ASML, KLA, Lam, Applied). Risks: China export rules (MATCH Act), Taiwan, AI spending slowdown. |
 | `internet_platforms` | Internet platforms and interactive media | tailwind | Operating | Ad and commerce spend keeps moving online; network effects. Risk: antitrust and AI search. |
 | `payments` | Payments and card networks | tailwind | Operating | Confirmed 2026-12-17: cash keeps shifting to cards and digital, but the profit lands mostly at the networks (V, MA); processors are neutral at best. Risk: government instant-payment rails, fee rules, DOJ debit case. |
 | `financial_data_exchanges` | Exchanges, ratings and financial data | tailwind | Operating | Confirmed 2026-12-17: record exchange volumes, bond refinancing and private credit, passive investing. Neutral for credit bureaus and scores (FHFA pricing change); AI is a headwind for data terminals (FactSet, Capital IQ). |

@@ -475,3 +475,13 @@ Format:
 - What would prove me wrong: US device growth turning negative or mask resupply falling for 2+ quarters.
 - Review on: Q2 FY2027 results (late Jan 2027), Philips US relaunch news
 
+## 2026-12-18 — Semiconductors industry study — tailwind confirmed, at a cyclical peak
+- AI data centres and more chips in everything: WSTS expects chip sales of ~$1.8T in 2026 (+127%) and $2.6T in 2027; memory
+  +345% in 2026 [Reference: WSTS Dec 2026]. This is a peak for memory and AI building; chip shares fell 17% in the week to
+  2026-11-20 [Reference: MarketWatch]. Value every company on normal, full-cycle earnings.
+- Steadiest economics: foundry leader TSMC (net margin never below 32%) and the big equipment makers ASML, KLA, Lam, Applied
+  (no loss year in 10 years, worst EPS fall 1–16%). Designers earn as much but swing more; memory is a commodity.
+- Deep dives suggested (in order): TSM, ASML, KLAC, LRCX, AMAT, NVDA, TXN, AVGO; small/mid NVMI, MPWR, CAMT, TER, CRUS, NVEC.
+  Later: ADI, QCOM, NXPI, ONTO, PLAB, POWI, SIMO, AEIS, MU. Too hard: INTC, GFS, MRVL, MKSI, SMTC, ACMR, VECO, COHU, UCTT,
+  ICHR, AOSL, SITM. Numbers from Webull (SEC EDGAR not reachable); deep dives check them in the 10-K / 20-F.
+- Details: `industries/semiconductors/_industry.md`.
