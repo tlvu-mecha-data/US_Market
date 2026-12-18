@@ -1071,3 +1071,16 @@ Format:
 - Method: EV/owner earnings; growth 7% then 5%, terminal 3%, payout 75%, exit 20×, MOS 30%. Webull numbers checked against the
   Q3 2026 8-K and the Q4 2025 results page (SEC data service blocked from Duet).
 - Review on: FY2026 results (early Feb 2027), or if the price nears $50. Plain-English doc: https://claude.ai/artifact/CoKvoBJMeG19BHLuF5Y7jo
+
+## 2026-12-18 — KO (The Coca-Cola Company): Watch, buy price $35.50
+
+- Decision: **Watch**. Buy price $35.50 (intrinsic value $51 less 30%; 20%-a-year price $44). Price $92.79 (Webull close
+  2026-12-17), expected return ~4.3% a year, EV/OE 31x on $14.0B normal owner earnings (after expected IRS cost).
+- Quality: concentrate model, ROE 46% on start-of-year equity (FY2021–25), pays out ~80%; retained earnings test 68c on the
+  repo formula (2020 COVID base), 46c from FY2019. Net debt ~$25B, fine.
+- Main issues: IRS transfer-pricing case, ~$15B more tax and interest for 2010–2026 if the Eleventh Circuit appeal (argued
+  2026-06-25) is lost, plus ~3.8 points of tax rate; valued at 50% odds ($7.5B as debt). GLP-1 drugs cut full-sugar soda in the
+  US; zero sugar growing. Cases: IRS win buy $38, loss $33; 8% growth $40.50, ~6.7%/yr.
+- Review on: Eleventh Circuit ruling; FY2026 results (Feb 2027).
+- Numbers: Webull, FY2025 and Q3 2026 checked against KO 8-K releases and the 10-Q Q2 2026. Write-up `industries/beverages/KO/research.md`.
+- Plain-English doc: https://claude.ai/artifact/LDWP2GJqXGdsJWhxEtYUvg

@@ -1,0 +1,128 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "KO"
+name: "The Coca-Cola Company"
+industry: "beverages"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # business risk is low (brand, concentrate model), but the IRS case (~$15B more tax and interest if lost, and ~3.8 points higher tax rate) and GLP-1 pressure on sugary drinks lift it to medium
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 (data.sec.gov not reachable from this session); checked against Coca-Cola's 8-K earnings releases FY2025 (2026-02-10) and Q3 2026 (2026-10-27) and the 10-Q for Q2 2026 (IRS case, debt, Africa sale); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2025 net revenue $47.9B, comparable EPS $3.00; 2026 guide: comparable EPS +11% or more, FCF $13.0B or more. CEO Henrique Braun (2026). FY2024-25 cash flow distorted by the $6.0B IRS deposit (Sept 2024) and the $6.1B fairlife payment (Mar 2025)."
+
+market:
+  price: 92.79             # USD per share, close 2026-12-17 (Webull pre_close; 93.68 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 4314   # Q3 2026 weighted-average diluted (Webull / 8-K Q3 2026)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (2 Oct 2026)"
+  short_term_debt: 4996    # loans and notes 73 + current maturities 4,923 (Webull Q3 2026)
+  long_term_debt: 36623
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 note (about 1-2B, under 0.5% of EV)
+  cash: 13454
+  short_term_investments: 3141
+  operating_cash_needed: 1000 # ~2% of revenue
+  minority_interest: 2161
+  non_operating_assets: -7500 # NOT an asset: the expected cost of the IRS case treated like debt. If lost, ~$14B (2010-2025, 10-Q Q2 2026)
+                              # + ~$0.45B a quarter in 2026 = ~$15B; we take ~50% odds => -7,500. The $20.7B of bottler and Monster
+                              # stakes (equity method) are NOT added: their share of profit is already in owner earnings.
+
+# history: Webull annual statements. net_income = attributable to Coca-Cola. equity_end = Coca-Cola shareholders' equity.
+# buybacks_net = repurchases minus employee stock proceeds (positive = net buyback).
+# GAAP net income swings with one-offs: 2024 includes a $3.1B fairlife contingent charge; 2025 includes gains on bottler sales
+# and a $1.27B Africa impairment. Comparable EPS: 2024 ~$2.88, 2025 $3.00 (8-K FY2025).
+history:
+  - year: 2020
+    revenue: 33014
+    net_income: 7747
+    dividends: 7047
+    buybacks_net: -529
+    equity_end: 19299
+    d_and_a: 1536
+    capex: 1177
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 38655
+    net_income: 9771
+    dividends: 7252
+    buybacks_net: -591
+    equity_end: 22999
+    d_and_a: 1452
+    capex: 1367
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 43004
+    net_income: 9542
+    dividends: 7616
+    buybacks_net: 581
+    equity_end: 24105
+    d_and_a: 1260
+    capex: 1484
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 45754
+    net_income: 10714
+    dividends: 7952
+    buybacks_net: 1750
+    equity_end: 25941
+    d_and_a: 1128
+    capex: 1852
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 47061
+    net_income: 10631
+    dividends: 8359
+    buybacks_net: 1048
+    equity_end: 24856
+    d_and_a: 1075
+    capex: 2064
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 47941
+    net_income: 13107
+    dividends: 8779
+    buybacks_net: 433
+    equity_end: 32169
+    d_and_a: 1050
+    capex: 2112
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 14000 # UNLEVERED. 2026E comparable EPS ~$3.33 (guide: $3.00 x 1.11 or more) x 4,314m = ~14,370;
+                                   # + after-tax interest expense ~1,350 - after-tax interest income ~700 (cash is subtracted from EV)
+                                   # - capex above D&A for upkeep ~550 (fairlife plant is growth capex) => ~14,450;
+                                   # - expected higher tax if the IRS case is lost (~700/yr x 50%) ~350 => ~14,100, rounded to 14,000.
+                                   # Includes equity income from bottler and Monster stakes. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.065                # [Inference] long-run aim 4-6% organic revenue, slight margin gain; 2027 Africa deconsolidation cuts revenue ~8% but little profit
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Inference] pays ~65% of earnings as dividends plus small buybacks; free cash ~90% of earnings
+  holding_years: 5
+  exit_ev_oe: 24                   # [Guess] KO's usual range is ~20-28x; below today's ~31x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
