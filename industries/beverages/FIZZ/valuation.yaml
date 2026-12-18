@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Fiscal years end around 1 May (FY2026 = 52 weeks to 2 May 2026; FY2025 had 53 weeks).
+
+ticker: "FIZZ"
+name: "National Beverage Corp."
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # business: no debt, steady cash, but sales flat in volume (LaCroix past its peak), aluminum squeezes margins,
+                           # founder (age ~90) controls ~73% with no clear succession plan disclosed, management fee of 1% of sales to his company
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2019-FY2026 and quarterly FY2027 (SEC data site's structured data not used from this workspace); checked against the company's Q2 FY2027 10-Q (filed Dec 2026: cash $127.0M, equity $397.4M, no debt, six-month sales $641.5M, net income $80.6M) and FY2026 results release (BusinessWire, 2026-07-01); 2025 proxy (DEF 14A) for control and fees; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Special dividends: $3.00 (FY2021, FY2022), $3.25 (FY2025) and $3.25 paid 30 Jul 2026 (FY2027, $304.2M); company says 13 specials in 22 years, $19.78/share in total. Each special cuts equity by ~40-50%, which pushes ROE up."
+
+market:
+  price: 34.82             # close 2026-12-17 (Webull pre_close); $34.97 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 93.66  # Q2 FY2027 weighted-average diluted (Webull / 10-Q)
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 55    # operating leases (10-Q)
+  cash: 127
+  short_term_investments: 0
+  operating_cash_needed: 25   # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = -(net stock issued/retired) from cash flow (tiny). Dividends = special dividends paid in that fiscal year.
+history:
+  - {year: 2019, revenue: 1014, net_income: 140.9, dividends: 135.2, buybacks_net: -0.5, equity_end: 331.6, d_and_a: 15.4, capex: 38.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1000, net_income: 130.0, dividends: 0, buybacks_net: 5.5, equity_end: 452.3, d_and_a: 17.2, capex: 23.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1072, net_income: 174.1, dividends: 279.9, buybacks_net: -0.5, equity_end: 356.0, d_and_a: 18.1, capex: 25.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1138, net_income: 158.5, dividends: 280.0, buybacks_net: -0.3, equity_end: 239.4, d_and_a: 18.5, capex: 29.0, sbc: , interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2023, revenue: 1173, net_income: 142.2, dividends: 0, buybacks_net: -0.3, equity_end: 372.5, d_and_a: 20.0, capex: 22.0, sbc: , interest_expense: 0.3, other_adjustments: 0}
+  - {year: 2024, revenue: 1192, net_income: 176.7, dividends: 0, buybacks_net: -1.3, equity_end: 559.5, d_and_a: 20.2, capex: 30.3, sbc: , interest_expense: 0.2, other_adjustments: 0}
+  - {year: 2025, revenue: 1201, net_income: 186.8, dividends: 304.1, buybacks_net: -0.5, equity_end: 444.0, d_and_a: 20.8, capex: 36.3, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2026, revenue: 1181, net_income: 183.6, dividends: 0, buybacks_net: 0.4, equity_end: 635.7, d_and_a: 22.7, capex: 25.1, sbc: , interest_expense: 0.3, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 165   # UNLEVERED. Normal net income ~175 (FY2024-26 avg 182; TTM Q2 FY2027 162 with aluminum costs)
+                                   # - after-tax interest income ~4 on today's smaller cash
+                                   # - capex above D&A ~6 (5y capex avg ~29 vs D&A ~20)
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] sales +2%/yr FY2019-26 (mostly price), volume down 1.6% in 6M FY2027; net income FY2021 174 -> FY2026 184
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Inference] cash builds up, then goes out as special dividends
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] slow growth and founder-succession risk; FIZZ traded ~18-40x earnings over the past decade
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
