@@ -3,26 +3,70 @@
 Order: tailwind industries first, then neutral, then headwind. Within an industry, the companies that pass the screen
 (ROE on start-of-year equity, retained earnings test, no red flags) go first.
 
-| Priority | Ticker | Industry | Wind | Why it is in the queue | Added |
-|---|---|---|---|---|---|
-| 2 | ~~MCO~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $152 | 2026-12-17 |
-| 3 | ~~SPGI~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $169 | 2026-12-17 |
-| 4 | ~~MSCI~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $182 | 2026-12-17 |
-| 5 | ~~TW~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $47 | 2026-12-17 |
-| 6 | ~~CBOE~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $147 | 2026-12-17 |
-| 7 | ~~BR~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $94 | 2026-12-17 |
-| 8 | ~~MORN~~ | financial_data_exchanges | tailwind | Done 2026-12-18: Watch, buy price $98 | 2026-12-17 |
-| 9 | ~~NDAQ~~ | financial_data_exchanges | tailwind | Done 2026-12-18: Watch, buy price $34 | 2026-12-17 |
-| later | FICO | financial_data_exchanges | tailwind | Policy shock Sept 2026 (FHFA); revisit after FY2027 H1 | 2026-12-17 |
-| 13 | ~~NEE~~ | utilities | tailwind | Done 2026-12-18: Watch, buy price $32.50 (20%-a-year price $41); review after Dominion merger orders Jan 2027 | 2026-12-18 |
-| 14 | WEC | utilities | tailwind | Utilities study 2026-12-18: steadiest utility (ROE never below 10.8% in 10 years) | 2026-12-18 |
-| 15 | ATO | utilities | tailwind | Utilities study 2026-12-18: mid-size gas grower (EPS +9%/yr), funds growth with new shares | 2026-12-18 |
-| 16 | AWR | utilities | tailwind | Utilities study 2026-12-18: small water utility, ROE 14%, no dilution, military base contracts | 2026-12-18 |
-| later | CEG | utilities | tailwind | Cyclical low-cost nuclear producer; value on normalised earnings | 2026-12-18 |
-| done | FICO | financial_data_exchanges | tailwind | Deep dive 2026-12-18: Watch at $209 (high risk); revisit after Q1 FY2027 results and lenders' 2027 pricing choices | 2026-12-18 |
-| 10 | HUBB | electrical_equipment | tailwind | Best 10-year record in the folder (ROE ≥15% every year, retained test 22–26c); 63% utility grid | 2026-12-18 |
-| 11 | ETN | electrical_equipment | tailwind | Best large diversified electrical name; retained test 19–32c; data-centre and utility leader | 2026-12-18 |
-| 12 | ~~POWL~~ | electrical_equipment | tailwind | Done 2026-12-18: Watch, buy price $51 (valued on normal 15% margin; price $166) | 2026-12-18 |
-| later | VRT | electrical_equipment | tailwind | Fast grower, short record; after HUBB/ETN | 2026-12-18 |
-| later | GEV | electrical_equipment | tailwind | Wait for FY2026 10-K (2025 profit was 60% tax benefit) | 2026-12-18 |
-| later | MOD | industrial_machinery | tailwind | Now Modexus (data-centre cooling) after Nov 2026 spin-off; wait for a full year | 2026-12-18 |
+## Two workers, one queue (Murphy, 2026-12-18)
+
+Research runs without stopping, until usage runs out, split between two workers so nothing is done twice:
+
+- **US_Market**: Murphy's Claude Code project. It owns **whole industries** (the industry study and every company in it). It
+  works until its 5-hour usage limit, then carries on after the reset.
+- **Duet**: Murphy's us-market channel in Claude Duet. It runs up to three company deep dives at a time, on industries it owns.
+
+Rules for both workers:
+
+1. **Check this file before starting anything.** Only start rows whose Owner is you. Never start a row the other worker owns.
+2. Before starting, set the row's Status to `in progress` and push; when finished, set `done`, strike the ticker through and
+   write "Done <date>: <decision>, buy price $X" in the Why column. Pull the latest copy right before every edit.
+3. Take your open rows in priority order. Inside an industry: big companies first (to learn how it works), then small and
+   mid-size companies with good growth (Murphy's preferred hunting ground).
+4. When an **industry study** row is done, the study **replaces the provisional company rows** of that industry with its own
+   picks, same Owner. Companies it sends to the too hard pile leave the queue.
+5. When a worker has no open rows left, it takes the **next unowned industry** in the order below, writes its name as Owner on
+   that row, pushes, and only then starts.
+6. Rows marked `later` wait for the event named in the row.
+
+Industry order for what is left (most predictable cash flows first, our rule 2) [Inference: chosen 2026-12-18; Murphy can
+change it]. Tailwind: aerospace_defense (Duet), industrial_machinery (US_Market), medical_devices (Duet), building_construction
+(US_Market), software (US_Market), internet_platforms, semiconductors. Then neutral in the order of `industries/README.md`
+(tech_hardware, it_services, banks, insurance, asset_managers_brokers, pharma_biotech, healthcare_services, life_science_tools,
+beverages, retail, restaurants_leisure, apparel_luxury, transportation, business_services, energy, real_estate, homebuilders,
+conglomerates), then headwind (food_household, autos, materials, telecom_cable, media_entertainment). Industries with no owner
+below are free for whichever worker runs out first (rule 5).
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| 2 | ~~MCO~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-17: Watch, buy price $152 | 2026-12-17 |
+| 3 | ~~SPGI~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-17: Watch, buy price $169 | 2026-12-17 |
+| 4 | ~~MSCI~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-17: Watch, buy price $182 | 2026-12-17 |
+| 5 | ~~TW~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-17: Watch, buy price $47 | 2026-12-17 |
+| 6 | ~~CBOE~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-17: Watch, buy price $147 | 2026-12-17 |
+| 7 | ~~BR~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-17: Watch, buy price $94 | 2026-12-17 |
+| 8 | ~~MORN~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $98 | 2026-12-17 |
+| 9 | ~~NDAQ~~ | financial_data_exchanges | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $34 | 2026-12-17 |
+| — | ~~FICO~~ | financial_data_exchanges | tailwind | US_Market | done | Deep dive 2026-12-18: Watch at $209 (high risk); revisit after Q1 FY2027 results and lenders' 2027 pricing choices | 2026-12-18 |
+| 10 | HUBB | electrical_equipment | tailwind | US_Market | in progress | Decision log 2026-12-18: Watch, buy price $120 (valued on normal 19% margin); US_Market finishing the write-up; review on FY2026 10-K (mid-Feb 2027) | 2026-12-18 |
+| 12 | ~~POWL~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $51 (valued on normal 15% margin; price $166) | 2026-12-18 |
+| 13 | ~~NEE~~ | utilities | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $32.50 (20%-a-year price $41); review after Dominion merger orders Jan 2027 | 2026-12-18 |
+| 11 | ETN | electrical_equipment | tailwind | Duet | in progress | Best large diversified electrical name; retained test 19–32c; data-centre and utility leader | 2026-12-18 |
+| 14 | WEC | utilities | tailwind | Duet | in progress | Utilities study 2026-12-18: steadiest utility (ROE never below 10.8% in 10 years) | 2026-12-18 |
+| 15 | ATO | utilities | tailwind | Duet | queued | Utilities study 2026-12-18: mid-size gas grower (EPS +9%/yr), funds growth with new shares | 2026-12-18 |
+| 16 | AWR | utilities | tailwind | Duet | queued | Utilities study 2026-12-18: small water utility, ROE 14%, no dilution, military base contracts | 2026-12-18 |
+| 17 | VRT | electrical_equipment | tailwind | Duet | queued | Mid-size fast grower (data-centre power and cooling), short record; was waiting for HUBB/ETN | 2026-12-18 |
+| 18 | CEG | utilities | tailwind | Duet | queued | Cyclical low-cost nuclear producer; value on normalised earnings. Last utilities name | 2026-12-18 |
+| 19 | (industry study) | aerospace_defense | tailwind | Duet | queued | Long-lived engine and parts aftermarket, rising defense budgets. Study replaces rows 20–26 with its own picks | 2026-12-18 |
+| 20 | GE | aerospace_defense | tailwind | Duet | queued | Provisional, big name: GE Aerospace, jet engines with decades of service revenue | 2026-12-18 |
+| 21 | RTX | aerospace_defense | tailwind | Duet | queued | Provisional, big name: Pratt & Whitney engines, Collins parts, Raytheon missiles | 2026-12-18 |
+| 22 | LMT | aerospace_defense | tailwind | Duet | queued | Provisional, big name: largest defense contractor | 2026-12-18 |
+| 23 | GD | aerospace_defense | tailwind | Duet | queued | Provisional, big name: Gulfstream jets, submarines, combat vehicles | 2026-12-18 |
+| 24 | TDG | aerospace_defense | tailwind | Duet | queued | Provisional: sole-source aircraft parts, very high margins, heavy debt | 2026-12-18 |
+| 25 | HEI | aerospace_defense | tailwind | Duet | queued | Provisional, mid-size grower: replacement aircraft parts and electronics, family-run compounder | 2026-12-18 |
+| 26 | HWM | aerospace_defense | tailwind | Duet | queued | Provisional: jet engine castings and fasteners | 2026-12-18 |
+| 27 | (industry study) | medical_devices | tailwind | Duet | queued | Ageing population, more procedures, regulatory moats. Study adds its own company rows (big names first, e.g. ISRG, SYK, BSX, ABT; then small/mid growers) | 2026-12-18 |
+| 40 | (industry study + all companies) | industrial_machinery | tailwind | US_Market | queued | Reshoring, automation, infrastructure; cyclical, value on normal margins (CAT, DOV, then small/mid growers) | 2026-12-18 |
+| 41 | (industry study + all companies) | building_construction | tailwind | US_Market | queued | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
+| 42 | (industry study + all companies) | software | tailwind | US_Market | queued | Recurring revenue; AI may cut seat pricing. ADBE research already in the folder | 2026-12-18 |
+| 50 | (industry study) | internet_platforms | tailwind | — | queued | Free: next worker to run out takes it (rule 5) | 2026-12-18 |
+| 51 | (industry study) | semiconductors | tailwind | — | queued | Free: next worker to run out takes it (rule 5); strongly cyclical | 2026-12-18 |
+| later | GEV | electrical_equipment | tailwind | Duet | later | Wait for FY2026 10-K (2025 profit was 60% tax benefit) | 2026-12-18 |
+| later | MOD | industrial_machinery | tailwind | US_Market | later | Now Modexus (data-centre cooling) after Nov 2026 spin-off; wait for a full year | 2026-12-18 |
+| later | CMS or SO | utilities | tailwind | Duet | later | Utilities study: one of them for comparison if NEE and WEC deep dives go well | 2026-12-18 |
+| later | FICO | financial_data_exchanges | tailwind | US_Market | later | Policy shock Sept 2026 (FHFA); revisit after FY2027 H1 | 2026-12-17 |
