@@ -463,3 +463,15 @@ Format:
 - What would prove me wrong: contractor margins holding near 10%+ through a slowdown → raise normal margins (buy prices
   would roughly double for EME, FIX, IESC, STRL).
 - Review on: FY2026 10-Ks (Feb 2027), or any time a name falls 30%+.
+
+## 2026-12-18 — RMD — Watch
+- Price: $237.10 (Webull close 2026-12-17)  Buy price: **$148** (20%-a-year price)  Intrinsic value: $223 (bear ~$167, bull ~$274)
+- Thesis: two-player market for sleep-apnoea machines; masks resupplied for years (37% of revenue); ROE 25–29% on start equity
+  for five years, never below 16% in ten; net cash; retained test ~23 cents per share. 21x owner earnings (4.7% yield), ~8% a
+  year expected at today's price.
+- Biggest risk: margins at a record (non-GAAP operating ~36%) while Philips is out of US sleep devices; a Philips return or
+  Medicare/insurer price cuts. GLP-1 drugs: ResMed's data (2.5m patients) shows more starts and better resupply so far, but it
+  is the company's own, correlation only.
+- What would prove me wrong: US device growth turning negative or mask resupply falling for 2+ quarters.
+- Review on: Q2 FY2027 results (late Jan 2027), Philips US relaunch news
+

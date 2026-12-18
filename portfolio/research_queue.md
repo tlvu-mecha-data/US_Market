@@ -65,7 +65,7 @@ below are free for whichever worker runs out first (rule 5).
 | 26a | BWXT | aerospace_defense | tailwind | Duet | queued | Small/mid: Navy reactor monopoly, margin 13–16% every year, ROE 30%+; weak retained test (6–11c) | 2026-12-18 |
 | 27 | ~~(industry study)~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: tailwind confirmed, slower (GLP-1, ACA subsidies, Medicare bidding, China, tariffs). Best: ISRG, RMD. Deep dives rows 28–37; later INSP, TMDX, PODD, WST, EW; too hard BAX, BDX, ZBH. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
 | 28 | ~~ISRG~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $203 (intrinsic $290; price $410). Best business in the folder, price pays for years of growth; review on FY2026 10-K and the settlement terms | 2026-12-18 |
-| 29 | RMD | medical_devices | tailwind | Duet | in progress | Big: ROE 16–26% every year, P/E 23; test the GLP-1 fear | 2026-12-18 |
+| 29 | ~~RMD~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $148 (intrinsic $223; price $237). GLP-1 fear not in the numbers; margins at a record with Philips out of the US; review on Q2 FY2027 results and Philips' US return | 2026-12-18 |
 | 30 | SYK | medical_devices | tailwind | Duet | in progress | Big: best acquirer, Mako robots; ROE 11–19% | 2026-12-18 |
 | 31 | ABT | medical_devices | tailwind | Duet | queued | Big: diversified, Libre sensors; exposed to Medicare bidding | 2026-12-18 |
 | 32 | BSX | medical_devices | tailwind | Duet | queued | Big: −55% after ablation competition and guidance cut; moat damaged or chance? | 2026-12-18 |
