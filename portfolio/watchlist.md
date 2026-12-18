@@ -51,6 +51,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HD](../industries/retail/HD/research.md) | retail | neutral | $330.11 | 2026-12-17 | $261.03 | **$179.20** | 84.2% above | 7.5% | 642.3% | -25.6% | EV/OE 22.7x | 2026-12-18 |
 |  | [NSSC](../industries/tech_hardware/NSSC/research.md) | tech_hardware | neutral | $30.72 | 2026-12-17 | $23.47 | **$16.43** | 87.0% above | 3.6% | 26.1% | 30.6% | EV/OE 26.7x | 2026-12-18 |
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $51.41 | 2026-12-17 | $38.72 | **$27.10** | 89.7% above | 10.1% | 15.3% | 45.8% | P/B 1.99x | 2026-12-18 |
+|  | [TJX](../industries/retail/TJX/research.md) | retail | neutral | $138.80 | 2026-12-17 | $102.44 | **$71.71** | 93.6% above | 5.2% | 63.4% | 271.4% | EV/OE 27.1x | 2026-12-18 |
 |  | [SYK](../industries/medical_devices/SYK/research.md) | medical_devices | tailwind | $290.88 | 2026-12-17 | $289.58 | **$150.20** | 93.7% above | 6.4% | 16.4% | 23.9% | EV/OE 22.1x | 2026-12-18 |
 |  | [ODFL](../industries/transportation/ODFL/research.md) | transportation | neutral | $167.68 | 2026-12-17 | $123.63 | **$86.54** | 93.8% above | 7.8% | 30.9% | 30.4% | EV/OE 28.8x | 2026-12-18 |
 |  | [LRCX](../industries/semiconductors/LRCX/research.md) | semiconductors | tailwind | $199.65 | 2026-12-17 | $155.49 | **$102.68** | 94.4% above | 3.8% | 66.3% | 99.3% | EV/OE 33.1x | 2026-12-18 |

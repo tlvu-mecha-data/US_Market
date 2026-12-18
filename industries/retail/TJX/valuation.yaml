@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TJX"
+name: "TJX Companies"
+industry: "retail"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # business risk low (only loss of profit was the 2020 COVID store closures), but full price and
+                           # fashion/inventory exposure; MOS kept at the default 30%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (years end late Jan / early Feb) and quarters to Q3 FY2027 (31 Oct 2026); Q3 FY2027 8-K Ex. 99.1 (sec.gov, filed 2026-11-18, read as a stored copy) for net income, tariff refunds, buybacks, dividends, debt, store count, SBC and FY2027 guidance. data.sec.gov structured data blocked from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Year = TJX fiscal year (FY2026 ended 31 Jan 2026). Operating lease liabilities (~$10bn) are NOT counted as debt because rent is already inside operating income. FY2027 GAAP EPS includes a one-off IEEPA tariff refund (+$0.16-0.19/share net); normalized owner earnings use adjusted EPS."
+
+market:
+  price: 138.80            # USD per share, close 2026-12-17 (Webull pre_close); $140.97 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1109   # Q3 FY2027 diluted average (8-K); 1,094.5m outstanding 31 Oct 2026
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 1872     # $1.0bn 2.25% note repaid Sep 2026 (8-K)
+  lease_liabilities: 0     # left out on purpose (rent already in EBIT)
+  cash: 4610
+  short_term_investments: 0
+  operating_cash_needed: 2000  # [Inference] seasonal holiday inventory build; ~3% of sales kept for operations
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased less issued (cash flow).
+history:
+  - {year: 2017, revenue: 33184, net_income: 2298, dividends: 651, buybacks_net: 1536, equity_end: 4511, d_and_a: 659, capex: 1027, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 35865, net_income: 2608, dividends: 764, buybacks_net: 1511, equity_end: 5148, d_and_a: 726, capex: 1058, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 38973, net_income: 3060, dividends: 923, buybacks_net: 2152, equity_end: 5049, d_and_a: 820, capex: 1125, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 41717, net_income: 3272, dividends: 1072, buybacks_net: 1320, equity_end: 5948, d_and_a: 867, capex: 1223, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 32137, net_income: 90, dividends: 278, buybacks_net: -10, equity_end: 5833, d_and_a: 871, capex: 568, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 48550, net_income: 3283, dividends: 1252, buybacks_net: 1947, equity_end: 6003, d_and_a: 868, capex: 1045, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 49936, net_income: 3498, dividends: 1339, buybacks_net: 1934, equity_end: 6364, d_and_a: 887, capex: 1457, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 54217, net_income: 4474, dividends: 1484, buybacks_net: 2199, equity_end: 7302, d_and_a: 964, capex: 1722, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 56360, net_income: 4864, dividends: 1648, buybacks_net: 2147, equity_end: 8393, d_and_a: 1104, capex: 1918, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 60372, net_income: 5494, dividends: 1842, buybacks_net: 2211, equity_end: 10190, d_and_a: 1247, capex: 1957, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5650  # UNLEVERED. FY2027 adjusted EPS guide $5.17-5.20 x ~1,113m diluted shares = ~$5.77bn,
+                                   # less ~$0.09bn after-tax net interest income (cash counted in EV instead) = ~$5.68bn, rounded
+                                   # down. Tariff refund left out. SBC (~$0.2bn) is already a cost inside EPS.
+                                   # Capex above D&A (~$0.9bn) is new stores (growth); maintenance ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] ~2-3% more stores a year + 3-4% comps + buyback-free margin drift; NI grew
+                                   # 9.7%/yr FY2017-26 (pre-COVID FY2017-20 ~12.5%/yr)
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # [Inference] ~20% of OE goes to new stores and DCs; rest to dividends and buybacks
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] TJX traded ~18-28x earnings over the decade; 20x is the low-middle
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

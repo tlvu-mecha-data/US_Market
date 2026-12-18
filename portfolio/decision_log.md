@@ -1127,3 +1127,13 @@ Format:
 - Watch items: capex $1.43B → $1.65B FY2027; opex growing faster than sales; buybacks funded partly by debt ($9.3B, 2.5× EBITDAR).
 - Method: EV/owner earnings; growth 7% then 5%, terminal 3%, payout 70%, exit 16×, MOS 30%. Webull checked vs FY2026 and Q1 FY2027 8-Ks.
 - Review on: Q2 FY2027 results (early Mar 2027), or if the price nears $2,000. Plain-English doc: https://claude.ai/artifact/9ZkxG3F4f2Z39YiScjyWAY
+## 2026-12-18 — TJX — Watch
+- Price: $138.80 (Webull close 2026-12-17)  Buy price: **$72**  Intrinsic value: $102; 20%-return price $76
+- Thesis: off-price leader (T.J. Maxx, Marshalls, HomeGoods, Winners, T.K. Maxx; 5,349 stores); ROE on start equity 56–70%
+  every year FY2018–26 except the COVID year; EPS +12%/yr FY2017–26; 69c of new profit per $1 retained; pays out ~85%.
+- Why only Watch: normal unlevered OE ~$5.65B vs EV ~$153B = 27.1×. Expected ~5%/yr (exit 20×), ~11% if 27× holds.
+- Risks: Marmaxx comps slowed to +2% in Q3 FY2027; freight/fuel margin pressure; one-off tariff refunds lift FY2027 GAAP EPS;
+  inventory/weather risk. No red flags on management or debt.
+- What would prove me wrong: growth near 12%/yr for a decade with the multiple holding ~25× (20%-price then ~$95-100).
+- Review on: FY2027 results (late Feb 2027) or price under ~$90. Numbers: Webull, checked vs Q3 FY2027 8-K.
+- Plain-English doc: https://claude.ai/artifact/RXHgBYAPmJY6HqwEzDpT6Y
