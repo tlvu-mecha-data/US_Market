@@ -84,7 +84,7 @@ below are free for whichever worker runs out first (rule 5).
 | 51a | ~~TSM~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $206 per ADR (intrinsic $382; price $357). Best business in chips, priced for the 2026 peak (net margin 51% vs ~40% normal); 40% margin of safety for Taiwan; review on Q4 2026 results and 2027 capex (mid-Jan 2027) | 2026-12-18 |
 | 51b | ~~ASML~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $645 (intrinsic $922; price $1,396.20). EUV monopoly, no loss year, retained test 117c; valued on normal €40B sales, not 2026's €44.5B peak-ish year; review after FY2026 results (late Jan 2027) and MATCH Act | 2026-12-18 |
 | 51c | KLAC | semiconductors | tailwind | Duet | in progress | Big: inspection leader, margin 21–33%, worst EPS fall 16%; −52% from high | 2026-12-18 |
-| 51d | LRCX | semiconductors | tailwind | Duet | queued | Big: etch/deposition, ROE 47–67%; memory peak and China; −56% from high | 2026-12-18 |
+| 51d | LRCX | semiconductors | tailwind | Duet | in progress | Big: etch/deposition, ROE 47–67%; memory peak and China; −56% from high | 2026-12-18 |
 | 51e | AMAT | semiconductors | tailwind | Duet | queued | Big: broadest tools, worst EPS fall 12%; China revenue hit; −57% from high | 2026-12-18 |
 | 51f | NVDA | semiconductors | tailwind | Duet | queued | Big: best economics, P/E 15 TTM after −44%; can normal earnings be estimated? may end too hard | 2026-12-18 |
 | 51g | TXN | semiconductors | tailwind | Duet | queued | Big: best analog, margin never below 25%; is the 300 mm fab build earning 20c per $1? | 2026-12-18 |
