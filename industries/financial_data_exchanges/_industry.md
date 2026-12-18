@@ -200,6 +200,9 @@ continuing insurance business is better than this test shows; it needs its own c
   price of mortgage scores many times over. In September 2026 the mortgage regulator put VantageScore on equal terms and Rocket
   Mortgage switched. The stock is at 17× after a 65% fall. Whether this is a bargain depends on how much mortgage pricing FICO
   loses, which nobody can know yet. Revisit after two quarters of FY2027 results (scores revenue by segment). [Inference]
+  Deep dive done 2026-12-18 at Murphy's request ([FICO/research.md](FICO/research.md)): **Watch at $209**, high risk. Mortgage
+  is ~$850M of revenue and ~60% of operating profit; base case assumes a 25% mortgage revenue reset (intrinsic $410), bear
+  −50% ($261). The price ($633) still assumes FY2026 mortgage profit holds.
 
 ### Watch, not now
 
@@ -250,7 +253,7 @@ continuing insurance business is better than this test shows; it needs its own c
 | BR | **Watch** (deep dive 2026-12-17; intrinsic $139) | $94 | [BR/research.md](BR/research.md) |
 | VRSK | **Watch** (deep dive 2026-12-17; intrinsic $103, EV/OE 34.5×, price ~3.1× buy price; retained test fails; AccuLynx court order) | $67 | [research](VRSK/research.md) |
 | MORN | **Watch** (deep dive 2026-12-18; intrinsic $151, EV/OE 24×, price ~2.3× buy price; PitchBook slowed to +4.6%, debt-funded buybacks) | $98 | [research](MORN/research.md) |
-| FICO | Watch, policy shock; deep dive after FY2027 H1 (filed under software in the map) | — | this file |
+| FICO | **Watch** (deep dive 2026-12-18; intrinsic $410, bear $261, EV/OE 22× before interest, price ~3× buy price; mortgage ~60% of operating profit now contested by VantageScore, debt 3.3×; filed under software in the map) | $209 | [research](FICO/research.md) |
 | ICE | **Watch** (deep dive 2026-12-18; intrinsic $87, EV/OE 29× before interest, price ~3.3× buy price; MarketAxess $6.0B cash deal closing Q1 2027, retained test 12c fails) | $52 | [research](ICE/research.md) |
 | NDAQ | **Watch** (deep dive 2026-12-18; intrinsic $50, EV/OE 38×, price ~3.2× buy price; retained test fails per share after Adenza, debt ~2.4× EBITDA) | $34 | [research](NDAQ/research.md) |
 | MKTX | Watch, not now (filed under asset_managers_brokers; being bought by ICE) | — | this file |
