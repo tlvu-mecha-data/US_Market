@@ -22,7 +22,7 @@ Order: tailwind industries first, then neutral, then headwind. Within an industr
 | done | FICO | financial_data_exchanges | tailwind | Deep dive 2026-12-18: Watch at $209 (high risk); revisit after Q1 FY2027 results and lenders' 2027 pricing choices | 2026-12-18 |
 | 10 | HUBB | electrical_equipment | tailwind | Best 10-year record in the folder (ROE ≥15% every year, retained test 22–26c); 63% utility grid | 2026-12-18 |
 | 11 | ETN | electrical_equipment | tailwind | Best large diversified electrical name; retained test 19–32c; data-centre and utility leader | 2026-12-18 |
-| 12 | POWL | electrical_equipment | tailwind | Best small/mid: no debt, ROE 34–43% FY2024–26, backlog 2.1× sales; value on normal (cycle) margins | 2026-12-18 |
+| 12 | ~~POWL~~ | electrical_equipment | tailwind | Done 2026-12-18: Watch, buy price $51 (valued on normal 15% margin; price $166) | 2026-12-18 |
 | later | VRT | electrical_equipment | tailwind | Fast grower, short record; after HUBB/ETN | 2026-12-18 |
 | later | GEV | electrical_equipment | tailwind | Wait for FY2026 10-K (2025 profit was 60% tax benefit) | 2026-12-18 |
 | later | MOD | industrial_machinery | tailwind | Now Modexus (data-centre cooling) after Nov 2026 spin-off; wait for a full year | 2026-12-18 |
