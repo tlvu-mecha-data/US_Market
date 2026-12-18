@@ -382,3 +382,17 @@ Format:
 - What would prove me wrong: Texas allowed ROE above 10.5% or share count flat with EPS +7% → raise. Slower Texas recovery after
   a bill backlash, a serious accident, financing well above $17B or EPS growth below 6% → lower.
 - Review on: FY2027 Q1 results (early Feb 2027).
+
+## 2026-12-18 — VRT — Watch
+- Price: $190.33 (Webull close 2026-12-17)  Buy price: **$75**  Intrinsic value: $125 (bear ~$94, bull ~$169); 20%-return price $93
+- Thesis: data-centre power and cooling leader (ex-Emerson Network Power). Sales $4.4B (2019) → $10.2B (2025) → ~$14.65B guided
+  2026; adjusted operating margin ~10% (2022) → 20.4% (2025) → ~24% (2026E); ROE on start equity 23%, 5%, 32%, 25%, 55%
+  (FY2021–25); ~$1.10 of EPS per $1 retained per share FY2021→25; net cash ~$0.8B; backlog $15.0B at Dec 2025.
+- Why only Watch: one end market at a boom; only six years as a public company; 2019–22 margins −2% to 5% (2022 could not pass on
+  costs); stopped reporting orders from Q3 2026; quality questions on the Q3 call. At $190 (37× normal owner earnings) ~3% a year;
+  even if the record 24% margin lasts, value ~$169.
+- Method: EV/owner earnings. Normal OE $2.0B = 2026E sales $14.65B × 18% normal adjusted margin, after 22% tax and SBC; growth
+  12% then 7%, exit 22×, MOS 40% (high risk).
+- What would prove me wrong: margins above 22% through a slower data-centre year → raise normal margin. AI capex pause, order
+  cancellations, share loss on quality, margin below 18% → lower.
+- Review on: FY2026 results and 2027 guidance (Feb 2027).

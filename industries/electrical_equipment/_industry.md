@@ -177,7 +177,7 @@ Copeland (net income $13.2B that year) [Fact: SEC data].
 3. **Vertiv (VRT): fastest grower, shortest record.** Pure data-centre power and cooling; sales $4.4B (2020) → $10.2B (2025),
    Q3 2026 +61%. But only five profitable years since its 2020 SPAC listing, shares +27% in 5 years, ROE high partly because
    equity was thin, and the technology is shifting (liquid cooling, 800-volt DC power) with a few hyperscaler customers.
-   Second-wave deep dive. [Fact: SEC data] [Inference]
+   Deep dive done 2026-12-18 (Duet): **Watch, buy price $75** (intrinsic $125 on an 18% normal margin; price $190). [Fact: SEC data] [Inference]
 4. **GE Vernova (GEV): great position, not enough clean history.** One of three gas-turbine makers worldwide, a huge service
    base and $197B backlog. But only four years as a separate company, operating margin was negative until 2024, 2025 profit is
    60% tax benefit, and the wind segment is weak. Wait for the FY2026 10-K (Feb 2027) for the first clean year, then deep dive.

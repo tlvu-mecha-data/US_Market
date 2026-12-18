@@ -1,0 +1,137 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VRT"
+name: "Vertiv Holdings Co"
+industry: "electrical_equipment"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # one end market (data centres ~3/4+ of sales [Inference]), record margins, 6-year public record, stock fell 50% from its May high
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts (industries/electrical_equipment/data/yearly_2026-12-18.csv); Webull annual + quarterly statements (Q3 2025-Q3 2026) and price; Vertiv 2025 Annual Report / 10-K FY2025 (Item 1, 1A); 8-K earnings releases Q4 2025 (2026-02-11) and Q3 2026 (2026-10-28) via Quartr summary; Q3 2026 call transcript [Reference]"
+notes: "Deep dive 2026-12-18 (Duet thread). Emerson Network Power carve-out (Platinum Equity 2016), listed by SPAC Feb 2020. Sales $4.4B (2019) -> $10.2B (2025) -> ~$14.65B guided 2026. Adjusted op margin ~10% (2022) -> 20.4% (2025) -> ~24% (2026E). Backlog $15.0B at Dec 2025 (2.9x Q4 book-to-bill); orders no longer reported from Q3 2026."
+
+market:
+  price: 190.33            # USD per share, close 2026-12-17 (Webull pre_close; 190.43 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 392.7  # Q3 2026 weighted-average diluted (Webull); 385.0m outstanding
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3.4
+  long_term_debt: 2925.1   # term loan + senior secured notes (Webull balance sheet; matches SEC 2,913 at Dec 2025)
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 note
+  cash: 3512.9
+  short_term_investments: 198.8
+  operating_cash_needed: 290 # ~2% of 2026E revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: SEC companyfacts 10-K facts (yearly_2026-12-18.csv), revenue/NI checked against Webull. 2019 is the predecessor
+# Vertiv Holdings (before the SPAC); its equity was negative, so ROE starts in 2021.
+# 2020: $1,832.5m of new shares from the SPAC merger (used to cut debt), not shown in buybacks_net.
+# 2024: buybacks 599.9 (shares bought from Platinum Equity) minus 33.0 issued. Net income 2020 and 2024 include large
+# non-cash losses on warrant revaluation (TODO: exact amounts from the 10-K notes); not adjusted here.
+history:
+  - year: 2019
+    revenue: 4431.2
+    net_income: -140.8
+    dividends: 0
+    buybacks_net: 0
+    equity_end: -704.8
+    d_and_a: 202.9
+    capex: 47.6
+    sbc:
+    interest_expense: 310.4
+    other_adjustments: 0
+  - year: 2020
+    revenue: 4370.6
+    net_income: -327.3
+    dividends: 3.3
+    buybacks_net: 0
+    equity_end: 512.1
+    d_and_a: 203.1
+    capex: 44.4
+    sbc: 13.0
+    interest_expense: 150.4
+    other_adjustments: 0
+  - year: 2021
+    revenue: 4998.1
+    net_income: 119.6
+    dividends: 3.8
+    buybacks_net: 0
+    equity_end: 1417.7
+    d_and_a: 227.0
+    capex: 73.4
+    sbc: 23.2
+    interest_expense: 90.6
+    other_adjustments: 0
+  - year: 2022
+    revenue: 5691.5
+    net_income: 76.6
+    dividends: 3.8
+    buybacks_net: 0
+    equity_end: 1441.9
+    d_and_a: 302.4
+    capex: 100.0
+    sbc: 24.7
+    interest_expense: 147.3
+    other_adjustments: 0
+  - year: 2023
+    revenue: 6863.2
+    net_income: 460.2
+    dividends: 9.5
+    buybacks_net: -27.4
+    equity_end: 2014.9
+    d_and_a: 271.0
+    capex: 127.9
+    sbc: 25.0
+    interest_expense: 180.1
+    other_adjustments: 0
+  - year: 2024
+    revenue: 8011.8
+    net_income: 495.8
+    dividends: 42.2
+    buybacks_net: 566.9
+    equity_end: 2434.3
+    d_and_a: 277.0
+    capex: 167.0
+    sbc: 34.6
+    interest_expense: 150.4
+    other_adjustments: 0
+  - year: 2025
+    revenue: 10229.9
+    net_income: 1332.8
+    dividends: 66.6
+    buybacks_net: -26.4
+    equity_end: 3941.3
+    d_and_a: 308.6
+    capex: 220.0
+    sbc: 45.9
+    interest_expense: 86.1
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 2000  # UNLEVERED (company has net cash). Built in research.md §6:
+                                   # 2026E revenue $14.65B (guide midpoint) x NORMAL adjusted op margin 18% (vs 24% guided, ~10% in 2022,
+                                   # 20.4% in 2025) = 2,637; tax 22% -> 2,057; SBC after tax -47; maintenance capex ~ depreciation (-10)
+                                   # -> ~2,000. Adjusted op profit already excludes amortisation of acquired intangibles (non-cash).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.12                 # [Guess] from a normal-margin base; data-centre power/cooling spend still rising, backlog >1 year of sales
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # [Inference] capex ~4% of sales now for capacity, bolt-on deals; ~60% of OE free
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] on normal-cycle OE; premium to Eaton's 20 for faster growth
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

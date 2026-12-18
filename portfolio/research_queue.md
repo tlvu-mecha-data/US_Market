@@ -50,7 +50,7 @@ below are free for whichever worker runs out first (rule 5).
 | 14 | ~~WEC~~ | utilities | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $48 (20%-a-year price $67–70); review after FY2026 results and the ICC ruling on the Illinois settlement | 2026-12-18 |
 | 15 | ~~ATO~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split; Duet can stop): Watch, buy price $66.14 (price $163). Duet finished a fuller 10-K review the same day: Watch, buy price $61 (EPS normalised for FY2026 one-offs, 30% margin for the ~$17B financing need); $61 now stands | 2026-12-18 |
 | 16 | ~~AWR~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split; a Duet deep dive on AWR also ran the same day, so it was done twice): Watch, buy price $32.92 (price $90) | 2026-12-18 |
-| 17 | VRT | electrical_equipment | tailwind | Duet | in progress | Mid-size fast grower (data-centre power and cooling), short record; Duet deep dive started 2026-12-18 | 2026-12-18 |
+| 17 | ~~VRT~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18 by Duet: Watch, buy price $75 (intrinsic $125; price $190). Great business at a boom; normal margin 18% vs 24% now | 2026-12-18 |
 | 18 | ~~CEG~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split): Watch, buy price $62.86 on normalised EPS (price $268) | 2026-12-18 |
 | 18a | ~~NJR~~ | utilities | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $27.10 (price $51; best expected return of the utilities, ~10%/yr) | 2026-12-18 |
 | 18b | ~~IDA~~ | utilities | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $50.25 (price $136) | 2026-12-18 |
