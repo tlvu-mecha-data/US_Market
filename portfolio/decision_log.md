@@ -796,3 +796,12 @@ Format:
 - What would prove me wrong: AI revenue holding through a hyperscaler spending pause; VMware revenue steady after price rises and the EU matter settled.
 - Review on: Q1 FY2027 results (March 2027), EU interim-measures decision.
 - Plain-English doc: https://claude.ai/artifact/Phwgs5hcrP4vfsyJPr1wyr
+
+## 2026-12-18 — Tech hardware — industry study + 10 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (price 2026-12-17 → buy): AAPL 328.73→118, CSCO 125.22→39, APH 77.40→19, MSI 552.97→159,
+  ANET 219.67→49, GRMN 273.16→121, KEYS 330.58→105, FN 393.01→163, UI 786.14→192, NSSC 30.72→16.
+- Why: valued on normal margins (AI data-centre boom lifted 2025-26); every name trades at 27-85x owner earnings; expected
+  returns -13% to +4% a year. Best businesses: Apple, Amphenol, Motorola Solutions.
+- Too hard: WDC, STX, SNDK, SMCI, DELL, HPQ, HPE, LITE, COHR, CIEN.
+- Review on: next AI-capex sell-off; FY2026 10-Ks.
