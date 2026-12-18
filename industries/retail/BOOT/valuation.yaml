@@ -1,0 +1,164 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BOOT"
+name: "Boot Barn Holdings, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # western/work wear retailer growing stores ~14%/yr; comps slowed to ~0-2%; no debt; fashion risk in western boots
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and quarters to Q2 FY2027 (data.sec.gov blocked for scripts); FY2026 and Q2 FY2027 lines checked against Boot Barn's earnings releases (Business Wire 2026-05-14; 8-K exhibit 99.1 for Q2 FY2027, 2026-10-28); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Boot Barn's fiscal year ends late March/early April; Webull FY2026 = year ended 2026-03-28 = Boot Barn fiscal 2026. Q1+Q2 FY2027 include $16.9m of one-time tariff refunds in cost of goods. Operating leases are store rent, already a cost in owner earnings, so not added as debt. SBC is expensed in SG&A (not shown separately by Webull)."
+
+market:
+  price: 139.87            # USD per share, close 2026-12-17 (Webull pre_close; ~$144 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 30.41  # Q2 FY2027 diluted weighted average (Webull); 30.09m shares outstanding at 2026-09-26
+
+balance_sheet:
+  period: "Q2 FY2027 (26 Sep 2026)"
+  short_term_debt: 1.221   # finance lease, current
+  long_term_debt: 11.729   # finance lease; $500m revolver undrawn
+  lease_liabilities: 0     # operating leases treated as rent (see notes)
+  cash: 97.416
+  short_term_investments: 0
+  operating_cash_needed: 50  # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = repurchases minus shares issued (negative = net issuance from option exercises).
+history:
+  - year: 2017
+    revenue: 629.816
+    net_income: 14.197
+    dividends: 0
+    buybacks_net: -1.275
+    equity_end: 179.909
+    d_and_a: 16.71
+    capex: 22.293
+    sbc: 
+    interest_expense: 14.699
+    other_adjustments: 0
+  - year: 2018
+    revenue: 677.949
+    net_income: 28.879
+    dividends: 0
+    buybacks_net: -3.695
+    equity_end: 214.606
+    d_and_a: 17.128
+    capex: 24.418
+    sbc: 
+    interest_expense: 15.076
+    other_adjustments: 0
+  - year: 2019
+    revenue: 776.854
+    net_income: 39.022
+    dividends: 0
+    buybacks_net: -8.137
+    equity_end: 264.164
+    d_and_a: 18.902
+    capex: 27.525
+    sbc: 
+    interest_expense: 16.331
+    other_adjustments: 0
+  - year: 2020
+    revenue: 845.575
+    net_income: 47.949
+    dividends: 0
+    buybacks_net: -5.204
+    equity_end: 321.693
+    d_and_a: 21.383
+    capex: 37.195
+    sbc: 
+    interest_expense: 13.31
+    other_adjustments: 0
+  - year: 2021
+    revenue: 893.491
+    net_income: 59.386
+    dividends: 0
+    buybacks_net: -7.408
+    equity_end: 394.891
+    d_and_a: 24.148
+    capex: 28.424
+    sbc: 
+    interest_expense: 9.442
+    other_adjustments: 0
+  - year: 2022
+    revenue: 1488.256
+    net_income: 192.45
+    dividends: 0
+    buybacks_net: -5.764
+    equity_end: 599.676
+    d_and_a: 27.352
+    capex: 60.443
+    sbc: 
+    interest_expense: 5.78
+    other_adjustments: 0
+  - year: 2023
+    revenue: 1657.615
+    net_income: 170.653
+    dividends: 0
+    buybacks_net: -1.199
+    equity_end: 776.45
+    d_and_a: 35.945
+    capex: 124.534
+    sbc: 
+    interest_expense: 5.88
+    other_adjustments: 0
+  - year: 2024
+    revenue: 1667.009
+    net_income: 147.096
+    dividends: 0
+    buybacks_net: -9.737
+    equity_end: 943.643
+    d_and_a: 49.585
+    capex: 118.782
+    sbc: 
+    interest_expense: 2.238
+    other_adjustments: 0
+  - year: 2025
+    revenue: 1911.104
+    net_income: 180.942
+    dividends: 0
+    buybacks_net: -3.111
+    equity_end: 1131.057
+    d_and_a: 62.482
+    capex: 148.293
+    sbc: 
+    interest_expense: 1.497
+    other_adjustments: 0
+  - year: 2026
+    revenue: 2253.859
+    net_income: 225.88
+    dividends: 0
+    buybacks_net: 49.581
+    equity_end: 1318.656
+    d_and_a: 78.654
+    capex: 178.865
+    sbc: 
+    interest_expense: 1.527
+    other_adjustments: 0
+
+
+assumptions:
+  normalized_owner_earnings: 227  # UNLEVERED. TTM to Q2 FY2027 sales $2,420m; operating income TTM $333m incl. $16.9m tariff refunds -> ~$316m (13.1%).
+                                  # Normal margin taken as 12.5% (FY2024 11.9%, FY2025 12.5%, FY2026 13.3%; FY2022 boom 17.4%) -> ~$302m.
+                                  # Maintenance capex taken ~equal to D&A (~$89m TTM), so pre-tax OE ~$302m; 25% tax -> ~$227m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.11                # [Guess] ~75 new stores a year on 584 (13% unit growth, falling to ~9%), comps 0-2%, new stores ~$3.4m first-year sales vs ~$4m fleet average
+  growth_6_10: 0.07               # [Guess] 1,200-store target reached around FY2035
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.20         # [Inference] history: each $1 kept added ~18-19c of yearly profit; new stores pay back in <2 years (CEO, May 2026) but inventory and DCs also need money
+  holding_years: 5
+  exit_ev_oe: 15                  # [Guess] slower-growing specialty retailer in 5 years; today ~19x
+  target_return: 0.20
+  margin_of_safety: 0.35          # fashion risk, comp slowdown, CEO since late 2024; offset by no debt and 10 years of profit
+  buy_price_override:
