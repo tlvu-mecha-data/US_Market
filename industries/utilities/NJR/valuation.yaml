@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Utilities are valued with the earnings / P/B model (type financial): a regulator sets the return on book equity,
+# so value follows ROE on book, like a bank (industries/utilities/_industry.md section 2).
+
+ticker: "NJR"
+name: "New Jersey Resources Corporation"
+industry: "utilities"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts; NJR 10-K FY2026 (Sept year end); FY2026 results (8-K Nov 2026); Webull price"
+notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): 15%. See research.md."
+
+market:
+  price: 51.41            # USD per share, close 2026-12-17 (Webull)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 102
+
+# history: SEC EDGAR companyfacts via industries/utilities/data/yearly_2026-12-18.csv.
+#   buybacks_net = buybacks - stock issued (negative = net new shares sold)
+history:
+  - {year: 2015, revenue: null, net_income: 181, dividends: 77, buybacks_net: -26, equity_end: 1107}
+  - {year: 2016, revenue: null, net_income: 132, dividends: 82, buybacks_net: -15, equity_end: 1167}
+  - {year: 2017, revenue: null, net_income: 132, dividends: 88, buybacks_net: -11, equity_end: 1237}
+  - {year: 2018, revenue: null, net_income: 233, dividends: 96, buybacks_net: -17, equity_end: 1295}
+  - {year: 2019, revenue: 782, net_income: 124, dividends: 104, buybacks_net: -17, equity_end: 1382}
+  - {year: 2020, revenue: 834, net_income: 163, dividends: 118, buybacks_net: -18, equity_end: 1644}
+  - {year: 2021, revenue: 852, net_income: 118, dividends: 117, buybacks_net: 12, equity_end: 1631}
+  - {year: 2022, revenue: 1199, net_income: 275, dividends: 128, buybacks_net: -15, equity_end: 1817}
+  - {year: 2023, revenue: 1112, net_income: 265, dividends: 151, buybacks_net: 0, equity_end: 1991}
+  - {year: 2024, revenue: 1230, net_income: 290, dividends: 165, buybacks_net: 0, equity_end: 2200}
+  - {year: 2025, revenue: 1351, net_income: 336, dividends: 180, buybacks_net: 0, equity_end: 2392}
+  - {year: 2026, revenue: 1560, net_income: 368, dividends: 192, buybacks_net: 0, equity_end: 2623}
+
+financial:
+  bvps: 25.78              # [Fact] latest book value per share (Webull, last 10-Q)
+  sustainable_roe: 0.125     # [Inference] see research.md section 4
+  retention: 0.45          # [Inference] share of profit kept (1 - dividend payout)
+  eps_normalized: 3.25      # [Inference] FY2026 NFEPS $3.58 includes an Energy Services windfall (NFE $76.7m); FY2027 guide $3.25-3.40; we use the bottom
+  growth_1_5: 0.065            # [Guess] see research.md section 5
+  growth_6_10:                    # blank -> halfway to terminal
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.1             # [Guess] about 16-17x year-5 earnings (utilities' long-run average)
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.3

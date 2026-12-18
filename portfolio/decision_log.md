@@ -358,3 +358,13 @@ Format:
 - What would prove me wrong: a market panic that halves utility prices (the only way these buy prices are reached), or
   regulators allowing returns well above 10%.
 - Review on: after FY2026 10-Ks (Feb 2027).
+
+## 2026-12-18 — NJR, IDA — Watch (utilities deep dives, US_Market workspace)
+
+- Decision: both on Watch. NJR buy price $27.10 (price $51.41), IDA $50.25 (price $135.61). Earnings / P/B model.
+- Why: NJR earns ~15% on equity and trades at 14x, the cheapest decent utility found (expected ~10%/yr at today's price), but
+  part of its profit is lumpy gas trading (FY2027 guide below FY2026). IDA has fast load growth but a capped ~10% ROE and
+  return on new equity 8%, so growth adds little value per share.
+- Biggest risks: NJR trading arm and New Jersey anti-gas policy; IDA heavy capex funding and the 2027 rate case.
+- What would prove me wrong: NJR Energy Services staying near FY2026 levels for years; IDA earning well above its allowed ROE.
+- Review on: after FY2027 Q2 (NJR) / FY2026 10-K (IDA), Feb–May 2027.

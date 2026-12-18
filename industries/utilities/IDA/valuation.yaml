@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Utilities are valued with the earnings / P/B model (type financial): a regulator sets the return on book equity,
+# so value follows ROE on book, like a bank (industries/utilities/_industry.md section 2).
+
+ticker: "IDA"
+name: "IDACORP, Inc."
+industry: "utilities"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: low
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts; IDA 10-K FY2025; Q3 2026 results (8-K 2026-10-29); Webull price"
+notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): 8%. See research.md."
+
+market:
+  price: 135.61            # USD per share, close 2026-12-17 (Webull)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 55
+
+# history: SEC EDGAR companyfacts via industries/utilities/data/yearly_2026-12-18.csv.
+#   buybacks_net = buybacks - stock issued (negative = net new shares sold)
+history:
+  - {year: 2014, revenue: 1283, net_income: 193, dividends: 88, buybacks_net: 3, equity_end: 1953}
+  - {year: 2015, revenue: 1270, net_income: 195, dividends: 97, buybacks_net: 3, equity_end: 2058}
+  - {year: 2016, revenue: 1217, net_income: 198, dividends: 105, buybacks_net: 3, equity_end: 2154}
+  - {year: 2017, revenue: 1320, net_income: 212, dividends: 113, buybacks_net: 3, equity_end: 2251}
+  - {year: 2018, revenue: 1312, net_income: 227, dividends: 121, buybacks_net: 4, equity_end: 2370}
+  - {year: 2019, revenue: 1285, net_income: 233, dividends: 130, buybacks_net: 4, equity_end: 2465}
+  - {year: 2020, revenue: 1287, net_income: 237, dividends: 138, buybacks_net: 5, equity_end: 2560}
+  - {year: 2021, revenue: 1383, net_income: 246, dividends: 146, buybacks_net: 3, equity_end: 2668}
+  - {year: 2022, revenue: 1558, net_income: 259, dividends: 154, buybacks_net: 3, equity_end: 2807}
+  - {year: 2023, revenue: 1640, net_income: 261, dividends: 164, buybacks_net: 3, equity_end: 2908}
+  - {year: 2024, revenue: 1769, net_income: 289, dividends: 177, buybacks_net: -294, equity_end: 3331}
+  - {year: 2025, revenue: 1747, net_income: 323, dividends: 188, buybacks_net: -95, equity_end: 3572}
+
+financial:
+  bvps: 70.3              # [Fact] latest book value per share (Webull, last 10-Q)
+  sustainable_roe: 0.1     # [Inference] see research.md section 4
+  retention: 0.45          # [Inference] share of profit kept (1 - dividend payout)
+  eps_normalized: 6.45      # [Inference] 2026 EPS guide $6.40-6.50 (raised Q3 2026); FY2025 $5.90
+  growth_1_5: 0.07            # [Guess] see research.md section 5
+  growth_6_10:                    # blank -> halfway to terminal
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.75             # [Guess] about 16-17x year-5 earnings (utilities' long-run average)
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25
