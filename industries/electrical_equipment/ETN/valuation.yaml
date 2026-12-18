@@ -1,0 +1,185 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ETN"
+name: "Eaton Corporation plc"
+industry: "electrical_equipment"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # diversified leader, but cyclical and at record margins; debt doubled in 2026 (Boyd Thermal, Ultra PCS) → MOS raised to 35%
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts (industries/electrical_equipment/data/yearly_2026-12-18.csv, pulled by US_Market 2026-12-18); Eaton 8-K Q3 2026 earnings release (2026-11-03, acc. 0001551182-26-000037); Q4 2025 release (2026-02-02); 10-K FY2025 (Item 1, 1A, 5); DEF 14A 2026-03-13; Webull quarterly statements (Q3 2025-Q3 2026) and price; Q3 2026 and Q4 2025 call transcripts [Reference]"
+notes: "Deep dive 2026-12-18 (Duet thread). Great franchise in electrical distribution, data-centre power and aerospace; ROE on opening equity 13-14% (2016-19) → 19-22% (2023-25); retained test per share 19-20c over 10 years (just under), 23c from 2019. Margins at a record (segment 24.5% vs ~17% before 2021). 2026: $11.1B of acquisitions on new debt (Boyd Thermal $9.55B, Ultra PCS $1.53B). Mobility (Vehicle + eMobility) goes to Dana in early 2027 (RMT, $1.1B cash to Eaton, shareholders get >=50.1% of combined co.)."
+
+market:
+  price: 331.68            # USD per share, close 2026-12-17 (Webull; +5.2% that day)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 389.6  # Q3 2026 weighted-average diluted (8-K Q3 2026); 388.5m outstanding (Webull)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2304    # short-term debt 1,594 (commercial paper) + current portion of long-term debt 710 (8-K Q3 2026 balance sheet)
+  long_term_debt: 17802    # noncurrent long-term debt; was 8,758 at Dec 2025 (Boyd + Ultra PCS funded with debt)
+  lease_liabilities: 789   # operating lease liability at 31 Dec 2025 (SEC XBRL OperatingLeaseLiability); Q3 2026 figure TODO
+  cash: 528
+  short_term_investments: 290
+  operating_cash_needed: 680 # ~2% of revenue (methodology default)
+  minority_interest: 47
+  non_operating_assets: 0  # $1.1B cash due from the Mobility/Dana deal (early 2027) not counted: it comes with losing Mobility's profit
+  # TODO: pension deficit (10-K FY2025 Note on retirement benefits) not added; not read in this pass.
+
+# history: SEC companyfacts 10-K facts. revenue 2016 from Webull (SEC file has no 2014-16 revenue tag); 2015 row is only the
+# starting equity for 2016 ROE. buybacks_net = repurchases − shares issued for cash. d_and_a includes amortisation of acquired
+# intangibles (486 in 2025). other_adjustments (after tax, our estimate at ~18% tax): 2017 one-off gain 1,073 pre-tax (Webull
+# "unusual items"; JV with Cummins formed that year [Reference]) and tax-reform effects → −850; 2018 arbitration charge 275 → +225;
+# 2020 gain on sale of Lighting 221 → −180; 2021 gain on sale of Hydraulics 617 → −500 [Webull unusual items; nature: Reference].
+history:
+  - year: 2015
+    revenue: 
+    net_income: 1972
+    dividends: 1026
+    buybacks_net: 630
+    equity_end: 15186
+    d_and_a: 925
+    capex: 506
+    sbc:
+    interest_expense: 
+    other_adjustments: 0
+  - year: 2016
+    revenue: 19747
+    net_income: 1916
+    dividends: 1037
+    buybacks_net: 656
+    equity_end: 14954
+    d_and_a: 929
+    capex: 497
+    sbc:
+    interest_expense: 
+    other_adjustments: 0
+  - year: 2017
+    revenue: 20404
+    net_income: 2985
+    dividends: 1068
+    buybacks_net: 784
+    equity_end: 17253
+    d_and_a: 914
+    capex: 520
+    sbc:
+    interest_expense: 
+    other_adjustments: -850
+  - year: 2018
+    revenue: 21609
+    net_income: 2145
+    dividends: 1149
+    buybacks_net: 1242
+    equity_end: 16107
+    d_and_a: 903
+    capex: 565
+    sbc:
+    interest_expense: 
+    other_adjustments: 225
+  - year: 2019
+    revenue: 21390
+    net_income: 2211
+    dividends: 1201
+    buybacks_net: 963
+    equity_end: 16082
+    d_and_a: 884
+    capex: 587
+    sbc:
+    interest_expense: 199
+    other_adjustments: 0
+  - year: 2020
+    revenue: 17858
+    net_income: 1410
+    dividends: 1175
+    buybacks_net: 1537
+    equity_end: 14930
+    d_and_a: 811
+    capex: 389
+    sbc:
+    interest_expense: 149
+    other_adjustments: -180
+  - year: 2021
+    revenue: 19628
+    net_income: 2144
+    dividends: 1219
+    buybacks_net: 59
+    equity_end: 16413
+    d_and_a: 922
+    capex: 575
+    sbc:
+    interest_expense: 144
+    other_adjustments: -500
+  - year: 2022
+    revenue: 20752
+    net_income: 2462
+    dividends: 1299
+    buybacks_net: 258
+    equity_end: 17038
+    d_and_a: 954
+    capex: 598
+    sbc:
+    interest_expense: 
+    other_adjustments: 0
+  - year: 2023
+    revenue: 23196
+    net_income: 3218
+    dividends: 1379
+    buybacks_net: -78
+    equity_end: 19036
+    d_and_a: 926
+    capex: 757
+    sbc:
+    interest_expense: 151
+    other_adjustments: 0
+  - year: 2024
+    revenue: 24878
+    net_income: 3794
+    dividends: 1500
+    buybacks_net: 2423
+    equity_end: 18488
+    d_and_a: 921
+    capex: 808
+    sbc:
+    interest_expense: 130
+    other_adjustments: 0
+  - year: 2025
+    revenue: 27448
+    net_income: 4087
+    dividends: 1626
+    buybacks_net: 1823
+    equity_end: 19425
+    d_and_a: 1006
+    capex: 919
+    sbc:
+    interest_expense: 241
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 4900  # BEFORE interest (debt is kept in EV, as for ICE/FICO). Built in research.md §6:
+                                   # 2026E unlevered adjusted NOPAT ≈ 5,950 (adj. EPS guide $13.75 × 389.7m = 5,358 + interest ~700 × 0.82)
+                                   # − restructuring that keeps recurring (~100 pre-tax → −80) − maintenance capex above depreciation (−60)
+                                   # = ~5,810 at a record 24.3% segment margin.
+                                   # Normal through the cycle: segment margin 21% on 2026E revenue ~$33.9B (−3.3 pts × 33.9B × 0.82 ≈ −920)
+                                   # → ~4,900. Amortisation of acquired intangibles added back (non-cash); acquisition spend is handled in growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false        # interest added back inside normalized_owner_earnings
+  tax_rate: 0.18
+  growth_1_5: 0.07                # [Guess] 2030 plan: 6-9% organic sales growth; electrical end markets +11% in 2027 (call), Boyd full year;
+                                  # from a normal-margin base. Net of Mobility leaving (~11% of sales, ~6% of segment profit).
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6               # [Inference] capex ~1.0-1.1B/yr incl. growth capacity, bolt-on deals; ~60% of OE free for dividends, buybacks, debt paydown
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] on normal-cycle OE; below today's ~30x and around Eaton's own long-run P/E of ~20 [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.35          # medium risk +5 pts: record margins, AI data-centre concentration, debt doubled, $11B of deals at full prices
+  buy_price_override:

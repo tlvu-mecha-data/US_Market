@@ -322,3 +322,11 @@ Format:
   Virginia/North Carolina conditions, equity needs above $17B, FPL earned ROE below 10.5%, or a new governance scandal → lower.
 - Review on: Virginia and South Carolina merger orders (Jan 2027), FY2026 results (late Jan 2027).
 
+## 2026-12-18 — ETN — Watch
+- Price: $331.68 (2026-12-17 close)  Buy price: $115  Intrinsic value: $180 (base; bear $125, record margins kept $223, bull $257)
+- Thesis: the broadest US electrical-distribution franchise (switchgear, breakers, UPS, data-centre power, now liquid cooling)
+  plus aerospace; return on tangible capital 50–65%, ROE on start equity 12.6% → 22.1%. Real electrification tailwind, but
+  margins are at a record (segment 24.5% vs ~17% before 2021) and the price is 31× normal-cycle owner earnings.
+- Biggest risk: an AI data-centre slowdown hitting record margins just after $11.1B of debt-funded deals (Boyd Thermal, Ultra PCS).
+- What would prove me wrong: segment margin holding ≥24% through a data-centre slowdown, and Boyd earning ≥15% on its price.
+- Review on: 2027-02-28 (FY2026 10-K, 2027 guidance, Mobility/Dana close)
