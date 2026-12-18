@@ -206,7 +206,8 @@ continuing insurance business is better than this test shows; it needs its own c
 - **ICE** — great energy futures (Brent, European gas) and NYSE, but it keeps buying growth: ~$22B of cash acquisitions since
   2016, a mortgage software arm earning a 2% GAAP margin, retained test 12% per share. Watch for the mortgage arm's returns.
 - **Nasdaq (NDAQ)** — turning into a software company (Adenza, Verafin); per-share test 17% (5y) / 21% (10y), shares +16% from
-  the Adenza deal, debt 3.6× EBITDA, P/E 30×. Revisit when the Adenza payback is visible.
+  the Adenza deal, debt 3.6× EBITDA, P/E 30×. Deep dive 2026-12-18: Watch at $34 (intrinsic $50, EV/OE 38×); per-share
+  retained test 17¢ GAAP / 14¢ non-GAAP 2020–25, so the Adenza payback is still not visible; see [NDAQ/research.md](NDAQ/research.md).
 - **Verisk (VRSK)** — insurance-data near monopoly with 45% margins; numbers muddied by divestitures and the cancelled AccuLynx
   deal. Needs a clean look at the continuing business before a verdict.
 - **Morningstar (MORN)** — honest, family-controlled; but per-share test 18–19% (just under the hurdle) and
