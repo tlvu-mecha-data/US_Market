@@ -6,8 +6,8 @@ semiconductors: {status: not_started, wind: tailwind, updated: null, best: null,
 internet_platforms: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 payments: {status: done, wind: tailwind, updated: '2026-12-17', best: V, suggested: [V, MA, AXP]}  # PYPL deep dive 2026-12-17: too hard
 financial_data_exchanges: {status: done, wind: tailwind, updated: '2026-12-17', best: CME, suggested: [CME, MCO, SPGI, MSCI, TW, CBOE, BR]}  # too hard: EFX, TRU, FDS, MIAX; FICO watch
-medical_devices: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
-aerospace_defense: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
+medical_devices: {status: done, wind: tailwind, updated: '2026-12-18', best: ISRG, suggested: [ISRG, RMD, SYK, ABT, BSX, DXCM, LMAT, UFPT, IRMD, UTMD]}  # later: INSP, TMDX, PODD, WST, EW; too hard: BAX, BDX, ZBH; numbers from Webull (SEC blocked), check in 10-K
+aerospace_defense: {status: done, wind: tailwind, updated: '2026-12-18', best: TDG, suggested: [GE, HEI, TDG, GD, RTX, HWM, WWD, BWXT]}  # later: LOAR, SARO, LMT, NOC; too hard: BA, FTAI, KTOS, AVAV, ATRO, DCO, space/eVTOL start-ups; data from Webull (SEC unreachable from Duet)
 industrial_machinery: {status: done, wind: tailwind, updated: '2026-12-18', best: SNA, suggested: [CAT, DE, ITW, PH, GGG, LECO, SNA, DCI, MWA, FSS]}  # all ten deep dives done 2026-12-18, all Watch (none near buy price); watch not now: NDSN, AME, IEX, ROK, DOV, PNR, ITT, CMI, OTIS, TTC, VLTO; too hard: MMM, HON, SWK, MIDD, PSIX, RRX, CNH, AGCO, TEX
 building_construction: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 utilities: {status: done, wind: tailwind, updated: '2026-12-18', best: NEE, suggested: [NEE, WEC, ATO, AWR, CEG]}  # too hard: PCG, EIX, HE, FE, OTTR, VST, NRG, TLN; regulated returns fail the 20c test by design

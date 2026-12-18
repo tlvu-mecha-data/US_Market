@@ -285,6 +285,16 @@ Format:
   PLPC, FPS, GNRC. Too hard: FSLR, NXT, ENPH, SEDG, ARRY, RUN, SHLS, FLNC, BE, PLUG, FCEL, BLDP, NPWR, AMSC, EAF, VICR.
 - Details: `industries/electrical_equipment/_industry.md`.
 
+## 2026-12-18 — Medical devices industry study — tailwind confirmed (slower)
+- Ageing population and more procedures keep demand growing; FDA approval and surgeon training protect leaders. 2026 was weak:
+  GLP-1 drugs (fewer bariatric cases), ACA subsidy expiry, Medicare bidding for glucose monitors and pumps (from 2027), China
+  volume buying, tariffs. Group trades at a discount [Reference: EY/MD+DI 2026-12-11].
+- Best economics: razor-blade models (ISRG margin ≥21% for 10 years, RMD ROE 16–26%). Big acquirers (MDT, BDX, ZBH, BAX) earn
+  5–9% on equity.
+- Deep dives suggested (in order): ISRG, RMD, SYK, ABT, BSX, DXCM; small/mid LMAT, UFPT, IRMD, UTMD. Later: INSP, TMDX, PODD,
+  WST, EW. Too hard: BAX, BDX, ZBH. Numbers from Webull (SEC EDGAR not reachable); deep dives check them in the 10-K.
+- Details: `industries/medical_devices/_industry.md`.
+
 ## 2026-12-18 — HUBB — Watch
 - Price: $428.01 (Webull close 2026-12-17)  Buy price: **$120**  Intrinsic value: $235 on normal margins; after 35% MOS $153;
   20%-return price $120 (binds)
@@ -394,3 +404,25 @@ Format:
   farm slump deepening (DE).
 - What would prove me wrong: margins holding at today's levels through a recession → raise normal margins and buy prices.
 - Review on: FY2026 10-Ks (Feb 2027), or any time a name falls 30%+.
+## 2026-12-18 — VRT — Watch
+- Price: $190.33 (Webull close 2026-12-17)  Buy price: **$75**  Intrinsic value: $125 (bear ~$94, bull ~$169); 20%-return price $93
+- Thesis: data-centre power and cooling leader (ex-Emerson Network Power). Sales $4.4B (2019) → $10.2B (2025) → ~$14.65B guided
+  2026; adjusted operating margin ~10% (2022) → 20.4% (2025) → ~24% (2026E); ROE on start equity 23%, 5%, 32%, 25%, 55%
+  (FY2021–25); ~$1.10 of EPS per $1 retained per share FY2021→25; net cash ~$0.8B; backlog $15.0B at Dec 2025.
+- Why only Watch: one end market at a boom; only six years as a public company; 2019–22 margins −2% to 5% (2022 could not pass on
+  costs); stopped reporting orders from Q3 2026; quality questions on the Q3 call. At $190 (37× normal owner earnings) ~3% a year;
+  even if the record 24% margin lasts, value ~$169.
+- Method: EV/owner earnings. Normal OE $2.0B = 2026E sales $14.65B × 18% normal adjusted margin, after 22% tax and SBC; growth
+  12% then 7%, exit 22×, MOS 40% (high risk).
+- What would prove me wrong: margins above 22% through a slower data-centre year → raise normal margin. AI capex pause, order
+  cancellations, share loss on quality, margin below 18% → lower.
+- Review on: FY2026 results and 2027 guidance (Feb 2027).
+
+## 2026-12-18 — Aerospace and defense industry study (Duet) — tailwind confirmed for the commercial aftermarket
+- Commercial aftermarket (engines, sole-source parts, castings): tailwind confirmed (18,000-plane backlog ≈ 10 years, fewer
+  retirements, GE services +26% in 2026). Defense: budget tailwind ($1.5T FY2027 request) but 10% margins, fixed-price losses
+  and the Jan 2026 executive order that can bar dividends and buybacks.
+- Best economics: TDG (34–45% margins), HEI (never below 20%), GE, HWM. Primes fail the retained test (5–11 cents).
+- Deep dives queued (Duet): GE, HEI, TDG, GD, RTX, HWM, then WWD, BWXT. Later: LOAR, SARO, LMT, NOC. Too hard: BA, FTAI,
+  KTOS, AVAV, ATRO, DCO, space/eVTOL start-ups. Most names trade at P/E 30–58× on peak earnings.
+- Details: `industries/aerospace_defense/_industry.md`.
