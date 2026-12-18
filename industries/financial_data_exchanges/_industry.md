@@ -244,7 +244,8 @@ continuing insurance business is better than this test shows; it needs its own c
 | CBOE | **Watch** (deep dive 2026-12-17; intrinsic $210, EV/OE 34×, price ~2.5× buy price; S&P licence extended to 2051) | $147 | [research](CBOE/research.md) |
 | BR | **Watch** (deep dive 2026-12-17; intrinsic $139) | $94 | [BR/research.md](BR/research.md) |
 | FICO | Watch, policy shock; deep dive after FY2027 H1 (filed under software in the map) | — | this file |
-| ICE, NDAQ, VRSK, MORN, MKTX | Watch, not now (MKTX filed under asset_managers_brokers) | — | this file |
+| NDAQ | **Watch** (deep dive 2026-12-18; intrinsic $50, EV/OE 38×, price ~3.2× buy price; retained test fails per share after Adenza, debt ~2.4× EBITDA) | $34 | [research](NDAQ/research.md) |
+| ICE, VRSK, MORN, MKTX | Watch, not now (MKTX filed under asset_managers_brokers) | — | this file |
 | EFX, TRU, FDS, MIAX | Too hard (MIAX filed under asset_managers_brokers) | — | `portfolio/too_hard.md` |
 
 Note for the industry map: TW, MKTX, MIAX (now in `asset_managers_brokers`) and FICO (now in `software`) belong in this

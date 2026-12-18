@@ -1,0 +1,74 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NDAQ"
+name: "Nasdaq, Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium: ~80% of net revenue is recurring (index licences, listings, data, software), but debt 2.5x EBITDA, a buy-to-grow record (Adenza $10.5B), index revenue rides on Nasdaq-100 market levels, EU antitrust probe open
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts + Nasdaq 10-K FY2025 (filed 2026-02-12), 10-K FY2022, 10-Q Q3 2026 (filed 2026-10-22), Q3 2026 results release (8-K Ex. 99.1, 2026-10-22), 8-Ks 2026-07-01, 2026-10-26, 2026-11-18, DEF 14A 2026 (filed 2026-04-24); Webull for price and insider trades"
+notes: "Deep dive 2026-12-18. Three parts: Capital Access Platforms (listings, data, Nasdaq-100 index licences), Financial Technology (Verafin, AxiomSL, Calypso software), Market Services (trading). Retained per-share test fails on 5 years (Adenza bought with 85.6m new shares). Index revenue +39% Q3 2026 on record ETF assets, so owner earnings are averaged FY2025 and TTM."
+
+market:
+  price: 110.45            # USD per share, close 2026-12-17 (Webull snapshot)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 559.4  # 554.96m outstanding (Webull) + 4.4m dilutive awards (10-Q Q3 2026: diluted 563.3 − basic 558.9) [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 269     # commercial paper (10-Q Q3 2026 Note 8)
+  long_term_debt: 8471     # senior notes 2028-2063
+  lease_liabilities: 555   # $79m current + $476m non-current
+  cash: 365                # cash and cash equivalents; restricted cash ($28m) and clearing default funds/margin ($2,530m, members' money) excluded
+  short_term_investments: 151
+  operating_cash_needed: 516  # [Guess] all of it: Nasdaq Clearing (Sweden) own capital, broker-dealer net capital, working float. No excess cash.
+  minority_interest: 4
+  non_operating_assets: 700   # [Inference] equity-method stakes $614m (mainly 40% of OCC, the US options clearing house) at book + half of $173m minority venture stakes. Their income is taken OUT of owner earnings (Nasdaq's non-GAAP does the same).
+
+# history: calendar years. revenue = NET revenue (revenues less transaction-based expenses: rebates to traders, Section 31 and
+# clearing fees passed through); 2015-2022 = XBRL Revenues − CostOfRevenue. net_income = net income attributable to Nasdaq.
+# d_and_a = depreciation of own assets only (total D&A − amortisation of acquired intangibles). capex = purchases of property
+# and equipment (includes capitalised software). buybacks_net = repurchases under the programme (tax withholding on awards excluded).
+# other_adjustments = + 75% of amortisation of acquired intangibles (non-cash; 25% tax) + 2016 impairment ($578m eSpeed) after tax
+#                     − divestiture gains after tax (2025 $86m; TTM $133m) − acquisitions paid that year (cash + 2023's $4,170m
+#                     of shares issued to Thoma Bravo for Adenza). Big years: 2016 ($1.47B: ISE, Boardvantage, Marketwired),
+#                     2017 ($0.78B eVestment), 2021 ($2.43B Verafin), 2023 ($5.77B cash + $4.17B shares: Adenza = AxiomSL + Calypso).
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+# EPS before 2022 is restated for the 3-for-1 split of August 2022 in research.md; this table is in dollars, so no split effect.
+history:
+  - {year: 2015, revenue: 2090, net_income: 428, dividends: 149, buybacks_net: 377, equity_end: 5609, d_and_a: 76, capex: 133, sbc: 68, other_adjustments: -179.5}
+  - {year: 2016, revenue: 2276, net_income: 106, dividends: 200, buybacks_net: 100, equity_end: 5430, d_and_a: 88, capex: 134, sbc: 86, other_adjustments: -971.0}
+  - {year: 2017, revenue: 2411, net_income: 729, dividends: 243, buybacks_net: 203, equity_end: 5880, d_and_a: 96, capex: 144, sbc: 70, other_adjustments: -707.0}
+  - {year: 2018, revenue: 2526, net_income: 458, dividends: 280, buybacks_net: 394, equity_end: 5449, d_and_a: 101, capex: 111, sbc: 69, other_adjustments: 6.8}
+  - {year: 2019, revenue: 2535, net_income: 774, dividends: 305, buybacks_net: 200, equity_end: 5639, d_and_a: 89, capex: 127, sbc: 79, other_adjustments: -130.2}
+  - {year: 2020, revenue: 2903, net_income: 933, dividends: 320, buybacks_net: 222, equity_end: 6433, d_and_a: 99, capex: 188, sbc: 87, other_adjustments: -79.8}
+  - {year: 2021, revenue: 3420, net_income: 1187, dividends: 350, buybacks_net: 468, equity_end: 6395, d_and_a: 108, capex: 163, sbc: 90, other_adjustments: -2302.5}
+  - {year: 2022, revenue: 3582, net_income: 1125, dividends: 383, buybacks_net: 308, equity_end: 6151, d_and_a: 105, capex: 152, sbc: 106, other_adjustments: 73.8}
+  - {year: 2023, revenue: 3895, net_income: 1059, dividends: 441, buybacks_net: 269, equity_end: 10816, d_and_a: 117, capex: 158, sbc: 122, other_adjustments: -9781.5}
+  - {year: 2024, revenue: 4649, net_income: 1117, dividends: 541, buybacks_net: 145, equity_end: 11191, d_and_a: 125, capex: 207, sbc: 141, other_adjustments: 366.0}
+  - {year: 2025, revenue: 5249, net_income: 1788, dividends: 601, buybacks_net: 616, equity_end: 12227, d_and_a: 145, capex: 266, sbc: 165, other_adjustments: 300.8}
+  - {year: 2026, revenue: 5780, net_income: 2084, dividends: 653, buybacks_net: 1512, equity_end: 11999, d_and_a: 171, capex: 288, sbc: 177, other_adjustments: 206.8}   # TTM Q3 2026
+
+assumptions:
+  normalized_owner_earnings: 1850  # [Inference] average of FY2025 (~$1,700m) and TTM (~$1,990m) = $1,845m. Each year = Nasdaq's non-GAAP net income (FY2025 $2,014m; TTM $2,296m: adds back acquired-intangible amortisation, merger and restructuring costs; removes divestiture gains, OCC and venture income; keeps stock pay as a cost) − capex above own depreciation ($121m; $117m) − recurring merger/strategy costs ~$40m after tax [Guess] − bolt-on acquisitions $150m a year [Guess: LeveL and Dasseti in 2026; management says no big deal while it pays down Adenza debt]. Interest on $8.7B of debt (~$345m pre-tax) stays deducted.
+  normalize_years: 2
+  maintenance_capex_factor: 1.0   # only for the tool's per-year table; capex is deducted in full in the override
+  add_back_interest: false
+  tax_rate: 0.235                 # non-GAAP tax guide 2026: 22.5-24.5%
+  growth_1_5: 0.08                # [Guess] Solutions organic growth ~9-10% a year 2024-26 (FinTech ARR +18%, index boom), Market Services ~flat to +5%, plus buybacks; trimmed because index revenue rides on record ETF assets (Nasdaq-100 near highs)
+  growth_6_10:                    # blank → (8% + 3%) / 2
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85              # [Inference] OE already deducts capex and bolt-ons; the rest goes to dividends (~30% of profit) and buybacks
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] same as CME and Cboe; NDAQ P/E (non-GAAP) ~20-30x over 2019-2026
+  target_return: 0.20
+  margin_of_safety:               # blank → 30% (medium risk)
+  buy_price_override:
