@@ -48,12 +48,12 @@ below are free for whichever worker runs out first (rule 5).
 | 13 | ~~NEE~~ | utilities | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $32.50 (20%-a-year price $41); review after Dominion merger orders Jan 2027 | 2026-12-18 |
 | 11 | ~~ETN~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $115 | 2026-12-18 |
 | 14 | WEC | utilities | tailwind | Duet | in progress | Utilities study 2026-12-18: steadiest utility (ROE never below 10.8% in 10 years) | 2026-12-18 |
-| 15 | ~~ATO~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split): Watch, buy price $66.14 (price $163) | 2026-12-18 |
+| 15 | ~~ATO~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split; Duet can stop): Watch, buy price $66.14 (price $163) | 2026-12-18 |
 | 16 | ~~AWR~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split): Watch, buy price $32.92 (price $90) | 2026-12-18 |
 | 17 | VRT | electrical_equipment | tailwind | Duet | queued | Mid-size fast grower (data-centre power and cooling), short record; was waiting for HUBB/ETN | 2026-12-18 |
 | 18 | ~~CEG~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split): Watch, buy price $62.86 on normalised EPS (price $268) | 2026-12-18 |
-| 18a | CMS | utilities | tailwind | US_Market | in progress | Replaces NEE/WEC in the US_Market utilities batch (coordinator 2026-12-18). Close alternative to WEC: ROE ~13-15%, 6-8% EPS growth | 2026-12-18 |
-| 18b | NJR | utilities | tailwind | US_Market | in progress | Replaces NEE/WEC in the US_Market utilities batch. Gas utility, ROE ~15%, P/E 14x, energy trading arm | 2026-12-18 |
+| 18a | NJR | utilities | tailwind | US_Market | in progress | Replaces NEE/WEC in the US_Market utilities batch (coordinator 2026-12-18). Gas utility, ROE ~15%, P/E 14x, energy trading arm | 2026-12-18 |
+| 18b | IDA | utilities | tailwind | US_Market | in progress | Replaces NEE/WEC in the US_Market utilities batch. Idaho Power: fast load growth (chip plants, data centres), ROE ~10% | 2026-12-18 |
 | 19 | (industry study) | aerospace_defense | tailwind | Duet | queued | Long-lived engine and parts aftermarket, rising defense budgets. Study replaces rows 20–26 with its own picks | 2026-12-18 |
 | 20 | GE | aerospace_defense | tailwind | Duet | queued | Provisional, big name: GE Aerospace, jet engines with decades of service revenue | 2026-12-18 |
 | 21 | RTX | aerospace_defense | tailwind | Duet | queued | Provisional, big name: Pratt & Whitney engines, Collins parts, Raytheon missiles | 2026-12-18 |
