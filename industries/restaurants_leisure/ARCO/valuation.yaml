@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ARCO"
+name: "Arcos Dorados Holdings Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # 2,580 McDonald's in Latin America; earnings in reais, Argentine and Mexican pesos but stock and much debt in dollars;
+                           # Argentina inflation; lives on one licence from McDonald's (royalty steps up to 6.25% in 2035 and 6.5% in 2040);
+                           # Woods Staton controls the vote through 80m Class B shares
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov blocked from this session); Q3 2026 checked against the 6-K / Business Wire release 2026-11-12; MFA terms from the FY2025 20-F (sec.gov page via web fetcher) and NRN 2025-01-03; notes from Davis Polk (2032 notes) and company release 2026-02-02; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Reports in US dollars under IFRS; IFRS 16 leases are kept as a cost here (lease interest and right-of-use depreciation stay inside net income), so only financial debt is subtracted. 2025 net income ($212m) includes an $85.6m net Brazil federal tax credit booked in Q3 2025; underlying ~$126m. TTM to Q3 2026 net income $137.5m ($0.65/share)."
+
+market:
+  price: 6.39              # USD per share, close 2026-12-17 (Webull pre_close; 6.455 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 210.66 # Q3 2026 diluted (Webull / 6-K Q3 2026)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 976.1    # financial debt = net financial debt $683.8m + cash and short-term investments $292.3m (6-K Q3 2026)
+  lease_liabilities: 0     # IFRS 16 leases treated as rent: their cost is already inside the owner earnings below
+  cash: 292.3              # cash and short-term investments (6-K Q3 2026)
+  short_term_investments: 0
+  operating_cash_needed: 95  # ~2% of revenue
+  minority_interest: 1.6
+  non_operating_assets: 0
+
+# history: Webull annual statements. net_income = attributable to Arcos Dorados. equity_end = Arcos Dorados shareholders' equity.
+# Equity swings with currency translation (other reserves -$502m 2018 -> -$668m 2024 -> -$568m 2025).
+history:
+  - {year: 2018, revenue: 3081.6, net_income: 36.8, dividends: 20.9, buybacks_net: 46.0, equity_end: 392.4, d_and_a: 105.8, capex: 197.0, sbc: , interest_expense: 55.4, other_adjustments: 0}
+  - {year: 2019, revenue: 2959.1, net_income: 79.9, dividends: 22.4, buybacks_net: 14.0, equity_end: 421.1, d_and_a: 123.2, capex: 265.2, sbc: , interest_expense: 52.5, other_adjustments: 0}
+  - {year: 2020, revenue: 1984.2, net_income: -149.5, dividends: 10.2, buybacks_net: 0, equity_end: 197.5, d_and_a: 126.9, capex: 86.3, sbc: , interest_expense: 57.1, other_adjustments: 0}
+  - {year: 2021, revenue: 2659.9, net_income: 45.5, dividends: 0.0, buybacks_net: 0, equity_end: 220.4, d_and_a: 120.4, capex: 115.0, sbc: , interest_expense: 52.6, other_adjustments: 0}
+  - {year: 2022, revenue: 3618.9, net_income: 140.3, dividends: 31.6, buybacks_net: 0, equity_end: 323.6, d_and_a: 119.8, capex: 217.1, sbc: , interest_expense: 56.4, other_adjustments: 0}
+  - {year: 2023, revenue: 4331.9, net_income: 181.3, dividends: 40.0, buybacks_net: 0, equity_end: 515.3, d_and_a: 149.3, capex: 360.1, sbc: , interest_expense: 47.5, other_adjustments: 0}
+  - {year: 2024, revenue: 4470.2, net_income: 148.8, dividends: 50.6, buybacks_net: 0, equity_end: 508.1, d_and_a: 177.4, capex: 327.6, sbc: , interest_expense: 52.0, other_adjustments: 0}
+  - {year: 2025, revenue: 4678.3, net_income: 212.1, dividends: 50.6, buybacks_net: 0, equity_end: 770.5, d_and_a: 197.3, capex: 281.4, sbc: , interest_expense: 59.4, other_adjustments: -86.0}  # Brazil tax credit Q3 2025
+
+assumptions:
+  normalized_owner_earnings: 175  # UNLEVERED of financial debt only. Normal net income ~$150m (TTM $137.5m, which carries a 74% tax
+                                  # quarter in Q4 2025; 9M 2026 $112.3m -> ~$150m run rate) + after-tax net financial interest
+                                  # (~$59m paid less ~$20m earned on cash, at ~34% tax) ~$26m. Maintenance capex taken = depreciation of
+                                  # owned assets; the rest of capex (~$350m/yr planned 2027-30) is growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.34
+  growth_1_5: 0.06                # [Inference] in US dollars: revenue grew 6.2%/yr 2018-25 in dollars after currency losses; Investor Day
+                                  # aim is high-single to low-double-digit EBITDA growth in constant currency; currencies take part of it
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.11             # emerging-market currencies
+  reinvestment_roic:
+  payout_ratio: 0.35              # [Fact pattern] dividend $0.28/yr (~$59m) on ~$150m; rest goes to new restaurants
+  holding_years: 5
+  exit_ev_oe: 11                  # [Guess] a little below today's ~12.2x EV/OE; P/E on normal profit ~9x, typical for Latin American consumer names
+  target_return: 0.20
+  margin_of_safety: 0.40          # high risk
+  buy_price_override:
