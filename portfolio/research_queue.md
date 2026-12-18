@@ -64,7 +64,7 @@ below are free for whichever worker runs out first (rule 5).
 | 26 | WWD | aerospace_defense | tailwind | Duet | queued | Small/mid: fuel systems and flight controls, ROE 22%, retained test 26c; filed in electrical_equipment | 2026-12-18 |
 | 26a | BWXT | aerospace_defense | tailwind | Duet | queued | Small/mid: Navy reactor monopoly, margin 13–16% every year, ROE 30%+; weak retained test (6–11c) | 2026-12-18 |
 | 27 | ~~(industry study)~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: tailwind confirmed, slower (GLP-1, ACA subsidies, Medicare bidding, China, tariffs). Best: ISRG, RMD. Deep dives rows 28–37; later INSP, TMDX, PODD, WST, EW; too hard BAX, BDX, ZBH. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
-| 28 | ISRG | medical_devices | tailwind | Duet | queued | Big, best business: robot + instruments every procedure, no debt; −31% from high | 2026-12-18 |
+| 28 | ISRG | medical_devices | tailwind | Duet | in progress | Big, best business: robot + instruments every procedure, no debt; −31% from high | 2026-12-18 |
 | 29 | RMD | medical_devices | tailwind | Duet | queued | Big: ROE 16–26% every year, P/E 23; test the GLP-1 fear | 2026-12-18 |
 | 30 | SYK | medical_devices | tailwind | Duet | queued | Big: best acquirer, Mako robots; ROE 11–19% | 2026-12-18 |
 | 31 | ABT | medical_devices | tailwind | Duet | queued | Big: diversified, Libre sensors; exposed to Medicare bidding | 2026-12-18 |
