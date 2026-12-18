@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# CN reports in Canadian dollars. Every CAD figure here was converted at the Bank of Canada rate for 2026-12-17:
+# 1 USD = 1.4449 CAD. Ratios (ROE, margins, retained test) do not depend on the rate; dollar sizes of past years do.
+
+ticker: "CNI"
+name: "Canadian National Railway"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # wide-moat railroad, but rising debt, Canadian labour stoppages, US-Canada trade policy; MOS 30%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026 (CAD); checked against CN's Q3 2026 release (6-K on sec.gov, 2026-10). FX: Bank of Canada 2026-12-17, 1.4449 CAD per USD. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). NYSE price in USD; financials in CAD converted at 1.4449. Q3 2026 debt C$22,812m, cash C$743m."
+
+market:
+  price: 118.01            # USD per share, close 2026-12-17 (Webull pre_close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 605.2  # Q3 2026 weighted-average diluted (Webull); 601.2m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 905     # C$1,308m (notes + current portion)
+  long_term_debt: 14883    # C$21,504m
+  lease_liabilities: 0     # TODO: operating lease liability from 40-K FY2025 (small for a railroad, est. < C$0.5B)
+  cash: 514                # C$743m
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements converted to USD at 1.4449. Net income = GAAP.
+# 2017 includes a C$1.7B US tax reform gain; 2021 includes the KCS merger termination fee (~C$0.9B pre-tax);
+# 2023 includes a deferred tax recovery (adjusted EPS C$7.60 vs GAAP C$8.53).
+history:
+  - {year: 2016, revenue: 8331, net_income: 2519, dividends: 802, buybacks_net: 1388, equity_end: 10271, d_and_a: 848, capex: 1865, sbc: , interest_expense: 333, other_adjustments: 0}
+  - {year: 2017, revenue: 9026, net_income: 3795, dividends: 857, buybacks_net: 1410, equity_end: 11527, d_and_a: 887, capex: 1850, sbc: , interest_expense: 383, other_adjustments: 0}
+  - {year: 2018, revenue: 9911, net_income: 2995, dividends: 923, buybacks_net: 1350, equity_end: 12209, d_and_a: 920, capex: 2444, sbc: , interest_expense: 230, other_adjustments: 0}
+  - {year: 2019, revenue: 10324, net_income: 2918, dividends: 1069, buybacks_net: 1154, equity_end: 12486, d_and_a: 1081, capex: 2675, sbc: , interest_expense: 424, other_adjustments: 0}
+  - {year: 2020, revenue: 9564, net_income: 2465, dividends: 1131, buybacks_net: 239, equity_end: 13600, d_and_a: 1100, capex: 1981, sbc: , interest_expense: 385, other_adjustments: 0}
+  - {year: 2021, revenue: 10019, net_income: 3386, dividends: 1204, buybacks_net: 1096, equity_end: 15741, d_and_a: 1106, capex: 2001, sbc: , interest_expense: 435, other_adjustments: 0}
+  - {year: 2022, revenue: 11840, net_income: 3542, dividends: 1387, buybacks_net: 3306, equity_end: 14800, d_and_a: 1197, capex: 1903, sbc: , interest_expense: 374, other_adjustments: 0}
+  - {year: 2023, revenue: 11646, net_income: 3893, dividends: 1433, buybacks_net: 3138, equity_end: 13923, d_and_a: 1258, capex: 2206, sbc: , interest_expense: 495, other_adjustments: 0}
+  - {year: 2024, revenue: 11797, net_income: 3078, dividends: 1480, buybacks_net: 1809, equity_end: 14569, d_and_a: 1309, capex: 2456, sbc: , interest_expense: 608, other_adjustments: 0}
+  - {year: 2025, revenue: 11976, net_income: 3267, dividends: 1528, buybacks_net: 1428, equity_end: 14927, d_and_a: 1341, capex: 2532, sbc: , interest_expense: 604, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3149  # UNLEVERED. research.md section 6: TTM adjusted operating income ~C$6,930m x (1 - 25% tax)
+                                   # = C$5,200m, + D&A C$1,950m - maintenance capex C$2,600m (D&A understates the cost of
+                                   # replacing rail, ties and locomotives) = C$4,550m = US$3,149m. Cross-check: TTM free cash
+                                   # flow ~C$3,975m + after-tax interest ~C$700m = C$4,675m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Inference] volumes +1-3% a year plus pricing above inflation; 10-yr revenue +4.1%/yr
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact-based] dividends + buybacks ~ 100% of net income FY2021-25, partly debt-funded
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] railroads usually ~18-25x unlevered owner earnings
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
