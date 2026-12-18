@@ -70,7 +70,7 @@ below are free for whichever worker runs out first (rule 5).
 | 31 | ~~ABT~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $51 (intrinsic $98; price $103.69). Good not great: ROE ~15–17%, retained test 15c; Libre slowing, $21B Exact Sciences buy, NEC suits; review on FY2026 results and nutrition spin terms | 2026-12-18 |
 | 32 | ~~BSX~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $21 (intrinsic $43; price $45.34). Ablation lead was a head start, rivals caught up; Watchman demand fell after CHAMPION-AF; ROE 8%, deals earn 12–14c per $1; Penumbra adds ~$11B debt; review on FY2026 results (early Feb 2027) | 2026-12-18 |
 | 33 | DXCM | medical_devices | tailwind | Duet | in progress | Big: sensor razor-blade; check FDA quality record and 2027 Medicare bidding | 2026-12-18 |
-| 34 | LMAT | medical_devices | tailwind | Duet | queued | Small/mid, best candidate: vascular grafts, margins 12–18% every year, EPS +19%/yr, −33% | 2026-12-18 |
+| 34 | LMAT | medical_devices | tailwind | Duet | in progress | Small/mid, best candidate: vascular grafts, margins 12–18% every year, EPS +19%/yr, −33% | 2026-12-18 |
 | 35 | UFPT | medical_devices | tailwind | Duet | queued | Small/mid grower: device components, EPS +38%/yr; check customer concentration | 2026-12-18 |
 | 36 | IRMD | medical_devices | tailwind | Duet | queued | Small: MRI-safe pumps, no debt, margin 20–25%; set a watch price (P/E 51) | 2026-12-18 |
 | 37 | UTMD | medical_devices | tailwind | Duet | queued | Small: margin 31%, no debt, no growth; set a price | 2026-12-18 |
