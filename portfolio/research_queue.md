@@ -97,6 +97,7 @@ below are free for whichever worker runs out first (rule 5).
 | 51l | TER | semiconductors | tailwind | Duet | in progress | Mid: chip test equipment + robots, ROE 25–27%, −50% | 2026-12-18 |
 | 51m | CRUS | semiconductors | tailwind | Duet | running | Small/mid: P/E 14, never a loss; measure Apple dependence | 2026-12-18 |
 | 51n | NVEC | semiconductors | tailwind | Duet | in progress | Small: margin 46–57%, no debt, little growth; set a price | 2026-12-18 |
+| 51o | ADI | semiconductors | tailwind | Duet | running | Big analog/mixed-signal; ROE low from Maxim goodwill; set a price | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
