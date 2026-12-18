@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year ends late October. No stock split in the period.
+
+ticker: "AMAT"
+name: "Applied Materials, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # broadest tool range, but China 27% of sales (export rules), chip capex near a peak, $252M export penalty in Feb 2026
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and quarterly FY2026 (data.sec.gov blocked from this session); FY2026 totals checked against Applied's Q4 FY2026 earnings release (2026-11-12); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 (Oct 25, 2026): revenue $34,446M (+21%), GAAP EPS $12.62, non-GAAP $12.89; Q4 revenue $10,409M (+53%). Q1 FY2027 guide $11.1B +/- $0.5B, non-GAAP EPS $4.35. China $9,330M = 27% of FY2026 (30% FY2025, 45% peak 2024). SBC $719M (already a cost in net income). BIS penalty ~$252M (Feb 2026) for 2021-22 ion implanter exports to an Entity List customer via Korea."
+
+market:
+  price: 326.57            # Webull close 2026-12-17 (2026-12-18 intraday $311.68)
+  price_date: "2026-12-17"
+  price_source: "Webull"
+  diluted_shares_m: 799    # FY2026 and Q4 FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 (25 Oct 2026)"
+  short_term_debt: 1299
+  long_term_debt: 5233
+  lease_liabilities: 0
+  cash: 7239
+  short_term_investments: 2100
+  operating_cash_needed: 1500   # [Inference] kept back for working capital and customer deposits
+  minority_interest: 0
+  non_operating_assets: 0       # $4.76B long-term (mostly strategic) investments left out, to be conservative
+
+# history: Webull annual statements. Buybacks = net stock issued/retired. SBC is already a cost inside net income.
+# Net income before extraordinary items (FY2018 excludes a $1,112M item Webull books as extra; FY2019 excludes +$24M).
+history:
+  - {year: 2017, revenue: 14698, net_income: 3519, dividends: 430, buybacks_net: 1075, equity_end: 9349, d_and_a: 407, capex: 345, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 16705, net_income: 4150, dividends: 605, buybacks_net: 5159, equity_end: 6845, d_and_a: 457, capex: 622, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 14608, net_income: 2682, dividends: 771, buybacks_net: 2258, equity_end: 8214, d_and_a: 363, capex: 441, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 17202, net_income: 3619, dividends: 787, buybacks_net: 475, equity_end: 10578, d_and_a: 376, capex: 422, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 23063, net_income: 5888, dividends: 838, buybacks_net: 3575, equity_end: 12247, d_and_a: 394, capex: 668, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 25785, net_income: 6525, dividends: 873, buybacks_net: 5904, equity_end: 12194, d_and_a: 444, capex: 787, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 26517, net_income: 6856, dividends: 975, buybacks_net: 1962, equity_end: 16349, d_and_a: 515, capex: 1106, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 27176, net_income: 7177, dividends: 1192, buybacks_net: 3580, equity_end: 19001, d_and_a: 392, capex: 1190, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 28368, net_income: 6998, dividends: 1384, buybacks_net: 4634, equity_end: 20415, d_and_a: 435, capex: 2260, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 34446, net_income: 10088, dividends: 1571, buybacks_net: 2911, equity_end: 26106, d_and_a: 571, capex: 2672, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 8450  # UNLEVERED. Normal revenue ~$33B (FY2026 was $34.4B; the Q1 FY2027 guide runs at
+                                   # ~$44B a year, so $33B is ~25% under the run rate) x 25% net margin (10-year average
+                                   # ~24.5%; 29% in FY2026) = $8,250M, plus ~$200M after-tax interest on $6.5B of debt.
+                                   # Capex ($2.7B) is far above D&A ($0.6B) because of new buildings (EPIC R&D center);
+                                   # treated as growth spending, so OE ~ net income. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.13
+  growth_1_5: 0.09                 # [Guess] from the normal base; revenue CAGR 9%/yr FY2017-26 (FY2017 was itself a strong year); services grow low double digits
+  growth_6_10: 0.07
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Fact] dividends + buybacks were 75% of net income FY2017-26; FCF/NI fell to 61% in FY2026 on building capex
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] AMAT traded at ~12-25x earnings over the decade
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk: China export rules, cyclical peak, export penalty history
+  buy_price_override:
