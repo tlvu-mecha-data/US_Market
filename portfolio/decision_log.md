@@ -942,3 +942,20 @@ Format:
 - What would prove me wrong: $15B+ revenue at 22% margin as the new normal (OE ~$3.6B) lifts the 20%-price to ~$135.
 - Review on: Q4 2026 results (early Feb 2027) and the 2026 10-K (region table, legal, VSMC commitments).
 - Plain-English doc: https://claude.ai/artifact/1qARQY1kx4qhZfKyP6ypeF
+
+## 2026-12-18 — MU — Watch
+- Price: $859.81 (Webull close 2026-12-17; ~$770 intraday 2026-12-18, −10% after Q1 FY2027 results)  Buy price: **$156**  Intrinsic value: $305; after 45% MOS $168; 20%-return price $156
+- Thesis: memory (DRAM 73%, NAND 26%) in an AI shortage: revenue $37.4B FY2025 → $133.2B FY2026 → $63.6B in Q1 FY2027 alone,
+  gross margin ~87%. Balance sheet strong: ~$100B cash and investments after a $19.1B buyback (Dec 9–17), $4.7B debt, $26.7B
+  refundable customer deposits.
+- Quality: ROE on start equity FY2018–25 avg 18% (−12% to 76%); FY2026 157%. Retained test FY2017→FY2025 (mid-cycle to
+  mid-cycle) 10c per $1: **fails**. FCF only ~7% of revenue FY2017–25.
+- Why only Watch: commodity; valued on normal ~$100B revenue × 15% = $15B owner earnings. At $860 the price needs ~$120B a year
+  of normal owner earnings. Expected return about −23% a year on normal earnings.
+- Risk high (45% MOS): cycle peak (NAND prices fell Nov 2026; sequential growth slowing); DRAM price-fixing class action
+  (motion to dismiss denied Nov 2026); YMTC patents; China/export rules; buyback at ~2.5× value; industry capex race.
+- What would prove me wrong: prices holding through 2028 under fixed-price long-term contracts. Each further boom quarter adds
+  ~$30/share of cash; buy price ~$250 if the boom lasts all of FY2027.
+- Review on: Q2 FY2027 results (late Mar 2027). Numbers: Webull FY2017–26 (checked vs FY2026 release); Q1 FY2027 from 10-Q and
+  8-K on sec.gov; CEO remarks, analyst views from Benzinga [Reference].
+- Plain-English doc: https://claude.ai/artifact/W4bX8ZnA8qdmprx4ezoYzG

@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year ends late Aug / early Sep. Q1 FY2027 ended 3 Dec 2026.
+
+ticker: "MU"
+name: "Micron Technology, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # commodity memory at a record price peak; earnings swing from losses to $190B/yr run rate; DRAM price-fixing class action; China/export rules
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026; Q1 FY2027 from Micron's 10-Q (filed Dec 2026) and earnings release (8-K ex. 99.1, 2026-12-17) on sec.gov; FY2026 checked against Micron's FY2026 release; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Q1 FY2027: revenue $63,613M (DRAM $46,497M, NAND $16,595M), GAAP net income $47,211M, EPS $41.19; Q2 guide $68.0B +/- $1.5B, GAAP EPS $43.15. Bought back 25M shares for $19.12B on Dec 9-17, 2026 (avg ~$765). Customer deposits $26.7B, refundable 2028-2033."
+
+market:
+  price: 859.81            # Webull close 2026-12-17 (pre_close); 2026-12-18 intraday $770.05 (-10.4%) after Q1 FY2027 results
+  price_date: "2026-12-17"
+  price_source: "Webull"
+  diluted_shares_m: 1121   # Q1 FY2027 diluted 1,146M less 25M bought back Dec 9-17, 2026 [Fact: 10-Q]
+
+balance_sheet:
+  period: "Q1 FY2027 (3 Dec 2026), less the $19.12B buyback of Dec 9-17"
+  short_term_debt: 26690   # customer deposits under strategic supply agreements: refundable 2028-2033, so treated like debt [Fact: 10-Q]
+  long_term_debt: 4744     # incl. $1,952M finance leases [Fact: 10-Q]
+  lease_liabilities: 0
+  cash: 43373              # $62,493M less $19,120M spent on buybacks after quarter end
+  short_term_investments: 56640   # $8,911M short-term + $47,729M long-term marketable investments
+  operating_cash_needed: 5000     # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Buybacks = net stock issued(+)/retired(-). SBC already a cost in net income.
+history:
+  - {year: 2017, revenue: 20322, net_income: 5089, dividends: 0, buybacks_net: 107, equity_end: 18621, d_and_a: 3861, capex: 4734, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 30391, net_income: 14135, dividends: 0, buybacks_net: 1655, equity_end: 32294, d_and_a: 4759, capex: 8879, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 23406, net_income: 6313, dividends: 0, buybacks_net: -2550, equity_end: 35881, d_and_a: 5424, capex: 9780, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 21435, net_income: 2687, dividends: 0, buybacks_net: -26, equity_end: 38996, d_and_a: 5650, capex: 8223, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 27705, net_income: 5861, dividends: 0, buybacks_net: -1294, equity_end: 43933, d_and_a: 6214, capex: 10030, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 30758, net_income: 8687, dividends: 461, buybacks_net: -2557, equity_end: 49907, d_and_a: 7116, capex: 12067, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 15540, net_income: -5833, dividends: 504, buybacks_net: -425, equity_end: 44120, d_and_a: 7756, capex: 7676, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 25111, net_income: 778, dividends: 513, buybacks_net: -300, equity_end: 45131, d_and_a: 7780, capex: 8386, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 37378, net_income: 8539, dividends: 522, buybacks_net: 0, equity_end: 54165, d_and_a: 8352, capex: 15857, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 133188, net_income: 84969, dividends: 610, buybacks_net: -1777, equity_end: 138378, d_and_a: 9503, capex: 30712, sbc: 1333, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 15000 # [Guess] normal revenue ~$100B (FY2026 $133B; Q1 FY2027 run rate ~$254B; FY2017-25 avg $26B)
+                                   # x 15% owner-earnings margin. History: FCF was ~7% of revenue FY2017-25 and 44% in FY2026;
+                                   # through-cycle net margin 16.5% FY2017-25. Memory needs capex above D&A just to keep its cost
+                                   # per bit competitive, so owner earnings < net income. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.07                 # [Guess] memory bits +15%/yr, price per bit falls most of that back; AI lifts the mix
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50               # [Guess] half of owner earnings needed for growth capex in a capital-heavy business
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess] memory makers trade low on normal earnings
+  target_return: 0.20
+  margin_of_safety: 0.45           # high risk: commodity peak, legal, China
+  buy_price_override:
