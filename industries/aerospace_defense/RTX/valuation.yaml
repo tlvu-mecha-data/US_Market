@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RTX"
+name: "RTX Corporation"
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # GTF engine recall still running to 2027-28, named by the President in Jan 2026 (payout order),
+                           # merger goodwill $84B, fixed-price defense work; but three strong franchises. MOS 35%.
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2019-FY2025 and quarterly FY2026; checked against RTX 8-K Ex. 99 Q3 2026 results (sec.gov, 2026-10-20). SEC EDGAR companyfacts not used (blocked from Duet before)."
+notes: "Deep dive 2026-12-18 (Duet thread). History before April 2020 is United Technologies (legal acquirer): FY2016-17 include Otis and Carrier; FY2018-19 restated without them. Only FY2021 onward is the RTX of today. Q3 2026: debt 37,379, cash 9,173 (8-K). No buybacks in 9M 2026."
+
+market:
+  price: 196.59            # USD per share, close 2026-12-17 (Webull pre_close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1368.1 # Q3 2026 weighted-average diluted (Webull); 1,349m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5889    # short-term borrowings 210 + current long-term debt 5,679
+  long_term_debt: 31490
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 (not added)
+  cash: 9173
+  short_term_investments: 0
+  operating_cash_needed: 1900   # ~2% of sales
+  minority_interest: 0     # owner earnings below are already after the minority share (~$450m a year)
+  non_operating_assets: -2000   # [Inference] GTF powder-metal customer compensation still to pay through 2027-28
+
+# history: Webull annual statements. Net income = GAAP to common. dividends = cash paid.
+# buybacks_net = net stock repurchased less issued (cash flow statement). FY2019 = United Technologies (restated).
+history:
+  - {year: 2019, revenue: 45349, net_income: 5537, dividends: 2442, buybacks_net: 124, equity_end: 41774, d_and_a: 2708, capex: 2219, sbc: , interest_expense: 1591, other_adjustments: 0}
+  - {year: 2020, revenue: 56587, net_income: -3519, dividends: 2732, buybacks_net: 32, equity_end: 72163, d_and_a: 4156, capex: 1967, sbc: , interest_expense: 1366, other_adjustments: 0}
+  - {year: 2021, revenue: 64388, net_income: 3864, dividends: 2957, buybacks_net: 2320, equity_end: 73068, d_and_a: 4557, capex: 2322, sbc: , interest_expense: 1294, other_adjustments: 0}
+  - {year: 2022, revenue: 67074, net_income: 5197, dividends: 3128, buybacks_net: 2803, equity_end: 72632, d_and_a: 4108, capex: 2775, sbc: , interest_expense: 1230, other_adjustments: 0}
+  - {year: 2023, revenue: 68920, net_income: 3195, dividends: 3239, buybacks_net: 12870, equity_end: 59798, d_and_a: 4211, capex: 3166, sbc: , interest_expense: 1553, other_adjustments: 0}
+  - {year: 2024, revenue: 80738, net_income: 4774, dividends: 3217, buybacks_net: 444, equity_end: 60156, d_and_a: 4364, capex: 3236, sbc: , interest_expense: 1868, other_adjustments: 0}
+  - {year: 2025, revenue: 88603, net_income: 6732, dividends: 3574, buybacks_net: 50, equity_end: 65245, d_and_a: 4378, capex: 3119, sbc: , interest_expense: 1737, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10000 # UNLEVERED, after minority share. Built in research.md §6: 2026 sales ~$97B x normal operating
+                                   # margin 11% (GAAP TTM 11.8% includes ~$0.5B+ of one-off tariff refunds) = $10.7B, + D&A $4.4B
+                                   # - capex $3.3B = $11.8B pre-tax; x (1 - 18.5% tax) = $9.6B; - minority ~$0.45B; + small
+                                   # rounding up for amortisation of acquired intangibles that needs no cash. Cross-check: 2026
+                                   # guided FCF $9.0-9.2B after interest (+$1.5B after tax) and after GTF compensation.
+                                   # Pension income in other income (~$1B+) left out. SBC inside operating income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.185
+  growth_1_5: 0.08                 # [Inference] backlog $340B (~3.5x sales), 2026 organic growth 10-11%, missile ramp deals Feb 2026
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7                # [Fact-based] FY2024-25 dividends + debt paydown ~ 70-90% of FCF; buybacks paused in 2026
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] aerospace aftermarket names trade 20-30x; defense primes 15-20x
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk (see risk above)
+  buy_price_override:

@@ -614,3 +614,26 @@ Format:
   and the per-share retained test fails (buybacks at 30–40x).
 - Also: WEX, PAY, CASS watch not now; EVTC too hard (leverage); MKTX being bought by ICE.
 - Review on: FY2027 Q2 results (Feb 2027).
+
+## 2026-12-18 — RTX — Watch
+- Price: $196.59 (Webull close 2026-12-17)  Buy price: **$80**  Intrinsic value: $123; after 35% margin $80; 20%-return price $82 (bear ~$97, bull ~$151)
+- Thesis: Collins (aircraft systems), Pratt & Whitney (engines, F135), Raytheon (missiles), each ~1/3 of sales; backlog $340B;
+  2026 outlook sales $97B (+10-11% organic), FCF $9.0-9.2B. Operating margin 7% (2021) -> 10.5% (2025) -> 11.8% TTM.
+- Why only Watch: 2020 all-stock merger left ~$84B goodwill + intangibles, so ROE on start equity 4-11% (2021-25); retained test
+  n/a (paid out more than earned 2022-25, debt-funded buybacks); GTF powder-metal groundings to 2027-28; named by the President
+  under the Jan 2026 payout order, no buybacks in 9M 2026. EV ~$301B = 30x normal owner earnings (~$10.0B); expected ~2.5% a year.
+- What would prove me wrong: GTF groundings ending early and margins holding above 12% without tariff refunds (buy toward ~$130).
+- Review on: FY2026 results (late Jan 2027), 10-K GTF reserve and pension. Plain-English doc: https://claude.ai/artifact/RniUjX86TSp5kyM5bd7M85
+
+## 2026-12-18 — KLAC — Watch
+- Price: $147.23 (Webull 2026-12-18; close 2026-12-17 $151.30; post 10-for-1 split of June 2026)  Buy price: **$63**  Intrinsic value: $99; after 35% MOS $65; 20%-return price $63
+- Thesis: leader in chip inspection and measurement; net margin 21–36% every year FY2017–26, no loss year, worst EPS fall 16%
+  (FY2024); capex ~3% of sales, FCF ~94% of NI; services ~23% of sales. ROE on start equity 95–242% (buybacks shrink equity;
+  ~80% on equity + net debt); retained test 109c (FY2021→26), 88c (FY2017→26), partly debt-funded.
+- Why only Watch: run rate ~$18B at a 37% margin looks like a cycle peak; valued on normal OE ~$4.96B ($15.5B × 31% + interest)
+  = EV/OE 39×. Expected return about 0% a year at $147.
+- Risk medium-high (35% MOS): China 29.8% of FY2026 sales, 34.5% of Q1 FY2027 (export rules, MATCH Act); chip capex cycle;
+  top customer 21% of Q1 FY2027.
+- What would prove me wrong: if $18B at 36% is the new normal (OE ~$6.6B), the 20%-price is still only ~$85.
+- Review on: Q2 FY2027 results (late Jan 2027) and any new China export rule.
+- Plain-English doc: https://claude.ai/artifact/53Tmx4W6zMrM6Gj5LEJLKY
