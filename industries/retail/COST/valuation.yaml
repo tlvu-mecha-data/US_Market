@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "COST"
+name: "Costco Wholesale"
+industry: "retail"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: low                  # one of the most predictable retailers; no red flags found; MOS 25%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2019-FY2026 and Q1 FY2027 (quarter to 2026-11-22); FY2026 lines checked against Costco's Q4/FY2026 release (2026-09-24, via finviz copy): net income $9,226m, SBC $924m (FY2025 $860m), capex $6,435m, dividends $2,458m, buybacks $848m. SEC EDGAR structured data not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends Sunday nearest 31 Aug. Special dividends: $10/share paid Dec 2020 (in FY2021 dividends $5,748m) and $15/share paid Jan 2024 (in FY2024 dividends $9,041m). Webull 'dps' figures are unreliable for COST; cash dividends paid used instead. Operating leases not counted as debt (rent inside EBIT); finance leases included."
+
+market:
+  price: 1019.70           # USD per share, close 2026-12-17 (Webull pre_close); $1,037.59 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 444.2  # Q1 FY2027 weighted-average diluted (Webull)
+
+balance_sheet:
+  period: "FY2026 year end (30 Aug 2026)"
+  short_term_debt: 2342    # current portion of long-term debt and finance leases
+  long_term_debt: 5233     # long-term debt $3,914m + finance leases $1,319m
+  lease_liabilities: 0     # operating leases left out on purpose
+  cash: 20207
+  short_term_investments: 1094
+  operating_cash_needed: 6000   # ~2% of sales; [Inference] conservative, part of the cash is member-fee and supplier float
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased (cash flow). dividends = cash dividends paid (incl. specials).
+history:
+  - {year: 2019, revenue: 152703, net_income: 3659, dividends: 1038, buybacks_net: 519, equity_end: 15243, d_and_a: 1492, capex: 2998, sbc: , interest_expense: 150, other_adjustments: 0}
+  - {year: 2020, revenue: 166761, net_income: 4002, dividends: 1479, buybacks_net: 526, equity_end: 18284, d_and_a: 1645, capex: 2810, sbc: , interest_expense: 160, other_adjustments: 0}
+  - {year: 2021, revenue: 195929, net_income: 5007, dividends: 5748, buybacks_net: 496, equity_end: 17564, d_and_a: 1781, capex: 3588, sbc: , interest_expense: 171, other_adjustments: 0}
+  - {year: 2022, revenue: 226954, net_income: 5844, dividends: 1498, buybacks_net: 439, equity_end: 20642, d_and_a: 1900, capex: 3891, sbc: , interest_expense: 158, other_adjustments: 0}
+  - {year: 2023, revenue: 242290, net_income: 6292, dividends: 1251, buybacks_net: 676, equity_end: 25058, d_and_a: 2077, capex: 4323, sbc: , interest_expense: 160, other_adjustments: 0}
+  - {year: 2024, revenue: 254453, net_income: 7367, dividends: 9041, buybacks_net: 700, equity_end: 23622, d_and_a: 2237, capex: 4710, sbc: , interest_expense: 169, other_adjustments: 0}
+  - {year: 2025, revenue: 275235, net_income: 8099, dividends: 2183, buybacks_net: 903, equity_end: 29164, d_and_a: 2426, capex: 5498, sbc: 860, interest_expense: 150, other_adjustments: 0}
+  - {year: 2026, revenue: 303154, net_income: 9226, dividends: 2458, buybacks_net: 848, equity_end: 35803, d_and_a: 2674, capex: 6435, sbc: 924, interest_expense: 140, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 8950  # UNLEVERED. TTM to Q1 FY2027 EBIT $12,142m less ~$250m one-off IEEPA tariff refunds
+                                   # = ~$11,900m x (1 - 24.7% tax) = ~$8,960m. SBC already expensed in SG&A.
+                                   # Capex above D&A treated as growth (new warehouses); maintenance ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.247
+  growth_1_5: 0.10                 # [Inference] ~3% more warehouses a year + 5-7% comps; membership fee step-up now lapped
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.09              # low risk
+  reinvestment_roic:
+  payout_ratio: 0.35               # [Inference] regular dividend + buybacks ~35% of OE; specials come on top in some years
+  holding_years: 5
+  exit_ev_oe: 30                   # [Guess] COST traded ~22-35x earnings 2015-2020; 47x now is the top of its own history
+  target_return: 0.20
+  margin_of_safety: 0.25           # low risk
+  buy_price_override:
