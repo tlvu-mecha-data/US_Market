@@ -62,7 +62,7 @@ below are free for whichever worker runs out first (rule 5).
 | 24 | TDG | aerospace_defense | tailwind | Duet | queued | Provisional: sole-source aircraft parts, very high margins, heavy debt | 2026-12-18 |
 | 25 | HEI | aerospace_defense | tailwind | Duet | queued | Provisional, mid-size grower: replacement aircraft parts and electronics, family-run compounder | 2026-12-18 |
 | 26 | HWM | aerospace_defense | tailwind | Duet | queued | Provisional: jet engine castings and fasteners | 2026-12-18 |
-| 27 | (industry study) | medical_devices | tailwind | Duet | queued | Ageing population, more procedures, regulatory moats. Study adds its own company rows (big names first, e.g. ISRG, SYK, BSX, ABT; then small/mid growers) | 2026-12-18 |
+| 27 | (industry study) | medical_devices | tailwind | Duet | in progress | Ageing population, more procedures, regulatory moats. Study adds its own company rows (big names first, e.g. ISRG, SYK, BSX, ABT; then small/mid growers) | 2026-12-18 |
 | 40 | (industry study + all companies) | industrial_machinery | tailwind | US_Market | in progress | Reshoring, automation, infrastructure; cyclical, value on normal margins (CAT, DOV, then small/mid growers) | 2026-12-18 |
 | 41 | (industry study + all companies) | building_construction | tailwind | US_Market | queued | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
 | 42 | (industry study + all companies) | software | tailwind | US_Market | queued | Recurring revenue; AI may cut seat pricing. ADBE research already in the folder | 2026-12-18 |
