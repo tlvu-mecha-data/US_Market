@@ -86,7 +86,7 @@ below are free for whichever worker runs out first (rule 5).
 | 51c | ~~KLAC~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $63 (intrinsic $99; price $147.23). Best economics of the tool makers, priced for the boom (EV/OE 39× normal); China 30–35% of sales; review on Q2 FY2027 results (late Jan 2027) | 2026-12-18 |
 | 51d | ~~LRCX~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $103 (intrinsic $155; price $199.65). Etch/deposition leader, ROE 66%, retained test 99c; valued on normal $27B sales × 28% vs ~$34B boom run rate; China 35%, memory 46%; review on Q2 FY2027 (late Jan 2027) | 2026-12-18 |
 | 51e | AMAT | semiconductors | tailwind | Duet | in progress | Big: broadest tools, worst EPS fall 12%; China revenue hit; −57% from high | 2026-12-18 |
-| 51f | NVDA | semiconductors | tailwind | Duet | queued | Big: best economics, P/E 15 TTM after −44%; can normal earnings be estimated? may end too hard | 2026-12-18 |
+| 51f | NVDA | semiconductors | tailwind | Duet | in progress | Big: best economics, P/E 15 TTM after −44%; can normal earnings be estimated? may end too hard | 2026-12-18 |
 | 51g | TXN | semiconductors | tailwind | Duet | queued | Big: best analog, margin never below 25%; is the 300 mm fab build earning 20c per $1? | 2026-12-18 |
 | 51h | AVGO | semiconductors | tailwind | Duet | queued | Big: custom AI chips + VMware; ROE 32–43%; acquisition debt | 2026-12-18 |
 | 51i | NVMI | semiconductors | tailwind | Duet | queued | Small/mid, best candidate: fab measurement, margin 21–26%, EPS +37%/yr, −48% (filed in industrial_machinery) | 2026-12-18 |
