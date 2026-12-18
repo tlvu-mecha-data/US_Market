@@ -90,7 +90,7 @@ below are free for whichever worker runs out first (rule 5).
 | 51f | ~~NVDA~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Too hard (CEO probe, material weaknesses, boom-peak earnings), reference buy price $47 | 2026-12-18 |
 | 51g | ~~TXN~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $100 (intrinsic $144; price $288.60). Best analog business, margin 25–44% every year; valued on normal $21B × 33%, 2026 is a restocking boom; retained test 74c over 10y but ~11c since 2021 (300 mm fab build not paid off yet); China ~20% with anti-dumping probe; review on Q4 2026 results (late Jan 2027) | 2026-12-18 |
 | 51h | AVGO | semiconductors | tailwind | Duet | in progress | Big: custom AI chips + VMware; ROE 32–43%; acquisition debt | 2026-12-18 |
-| 51i | NVMI | semiconductors | tailwind | Duet | queued | Small/mid, best candidate: fab measurement, margin 21–26%, EPS +37%/yr, −48% (filed in industrial_machinery) | 2026-12-18 |
+| 51i | NVMI | semiconductors | tailwind | Duet | in progress | Small/mid, best candidate: fab measurement, margin 21–26%, EPS +37%/yr, −48% (filed in industrial_machinery) | 2026-12-18 |
 | 51j | MPWR | semiconductors | tailwind | Duet | queued | Mid: power chips, ROE 27–36%, EPS +30%/yr; P/E 82, set a watch price | 2026-12-18 |
 | 51k | CAMT | semiconductors | tailwind | Duet | queued | Small/mid: advanced-packaging inspection, ROE 20%, −57% (filed in industrial_machinery) | 2026-12-18 |
 | 51l | TER | semiconductors | tailwind | Duet | queued | Mid: chip test equipment + robots, ROE 25–27%, −50% | 2026-12-18 |
