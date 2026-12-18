@@ -959,3 +959,13 @@ Format:
 - Review on: Q2 FY2027 results (late Mar 2027). Numbers: Webull FY2017–26 (checked vs FY2026 release); Q1 FY2027 from 10-Q and
   8-K on sec.gov; CEO remarks, analyst views from Benzinga [Reference].
 - Plain-English doc: https://claude.ai/artifact/W4bX8ZnA8qdmprx4ezoYzG
+
+## 2026-12-18 — Transportation (industry study, Duet) — neutral, 10 picks
+
+- Decision: wind **neutral** confirmed. Deep-dive picks in order: UNP, CNI, CP, CSX, ODFL, EXPD, JBHT, then small/mid SAIA,
+  GATX, MATX. None near a buy price (railroads ~22–30x earnings, roughly 8–12% a year on simple math).
+- Why: railroads have the best economics (operating margin 32–40% every year, never a loss) but fail the 20-cent test
+  (5–15c per $1 kept) because most retained money replaces track and equipment; LTL networks next (ODFL margin 25%+).
+- Too hard: Hub Group (accounting restatement, Nasdaq delisting notice [Reference]), airlines, truckload carriers, ArcBest, car rental.
+- Numbers: Webull FY2016–FY2025 (SEC blocked from Duet); news items marked [Reference] in `industries/transportation/_industry.md`.
+- Plain-English doc: https://claude.ai/artifact/LqFxYaxCsREQdWfpXhEaLT
