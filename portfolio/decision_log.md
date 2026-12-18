@@ -1215,6 +1215,6 @@ Format:
 - Why: own-brand home furnishings, no debt, ROE 51–68% on start equity, 46c per $1 retained FY2021–26. But 22x normal owner
   earnings ($925m at a 15.5% margin vs 18% today); ~1%/yr expected.
 - Risks: margins double pre-2020; Section 232 furniture tariffs; housing slump; $197m one-off tariff refunds flatter fiscal 2026.
-- What would prove me wrong: if 18% margins are the new normal, the 20%-price is still only ~$105 (exit 18x).
+- What would prove me wrong: if 18% margins are the new normal, the 20%-price is still only ~$102 (exit 15x) or ~$115 (exit 18x).
 - Review on: fiscal 2026 results (mid-March 2027) or price near $100. Open: 10-K Items 1A/3, proxy.
 - Plain-English doc: https://claude.ai/artifact/UVfXXBnq57Eq8NxhQ6BfNQ
