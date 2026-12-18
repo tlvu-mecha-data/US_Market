@@ -173,7 +173,7 @@ below are free for whichever worker runs out first (rule 5).
 | 67b | SHW | materials | headwind | Duet | to do | Store-network moat, ROE 50%+; kept test weak (~9c), soft demand; rough ~$91 vs $337 | 2026-12-18 |
 | 67c | ECL | materials | headwind | Duet | to do | Cleaning/water programs with service, sticky; 41x; rough ~$71 vs $299 | 2026-12-18 |
 | 67d | APD | materials | neutral | Duet | to do | Gas moat, but ~$3.2B FY2026 project exit charges; adj. EPS $13.45; rough ~$94 vs $289 | 2026-12-18 |
-| 67e | RPM | materials | headwind | Duet | to do | Repair/sealant brands, ROE 23–28% every year; ~7%/yr at today's price; rough ~$39 vs $99 | 2026-12-18 |
+| 67e | RPM | materials | headwind | Duet | in progress | Repair/sealant brands, ROE 23–28% every year; ~7%/yr at today's price; rough ~$39 vs $99 | 2026-12-18 |
 | 67f | PPG | materials | headwind | Duet | to do | Global coatings, 16x, slow volumes; rough ~$37 vs $114 | 2026-12-18 |
 | 67g | ~~NEU~~ | materials | headwind | Duet | done | Done 2026-12-18: Watch, buy price $445 ($691.28 close Dec 17); ~10%/yr; 20c test mixed (39c 2021–26, ~13c over 10 yrs per share); no red flags. `industries/materials/NEU/` | 2026-12-18 |
 | 67h | HWKN | materials | headwind | Duet | to do | Small: water-treatment chemicals, EPS +15%/yr via bolt-on buys; 37x; rough ~$38 vs $143 | 2026-12-18 |
