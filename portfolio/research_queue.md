@@ -133,7 +133,7 @@ below are free for whichever worker runs out first (rule 5).
 | 62g | WSM | retail | neutral | Duet | queued | Margin 13.5%, ROA 22%, 33% below high; tariff and furniture-cycle test | 2026-12-18 |
 | 62h | TSCO | retail | neutral | Duet | queued | Needs-based rural chain, 35% below high | 2026-12-18 |
 | 62i | BOOT | retail | neutral | Duet | queued | Small/mid: EPS +34%/yr, little debt, P/E 17; western-fashion risk | 2026-12-18 |
-| 62j | BKE | retail | neutral | Duet | queued | Small/mid: margin 10-18% every year, P/E 9; nearest to a buy price on rough maths; slow growth | 2026-12-18 |
+| 62j | BKE | retail | neutral | Duet | in progress | Small/mid: margin 10-18% every year, P/E 9; nearest to a buy price on rough maths; slow growth | 2026-12-18 |
 | 62k | WINA | retail | neutral | Duet | queued | Small: royalty franchisor (resale stores), ~50% margins; set a price | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
