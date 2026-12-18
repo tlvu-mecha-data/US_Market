@@ -1,52 +1,54 @@
 # Input for tools/valuation.py
 # Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-# Utilities are valued with the earnings / P/B model (type financial): a regulator sets the return on book equity,
-# so value follows ROE on book, like a bank (industries/utilities/_industry.md section 2).
 
 ticker: "ATO"
 name: "Atmos Energy Corporation"
 industry: "utilities"
-type: financial
+type: financial            # valued like NEE (P/B tied to ROE, two-stage EPS model): a regulated utility funds growth with debt and
+                           # new shares (capex ~5x depreciation, free cash flow negative 10 of 11 years), so EV/owner earnings does not work.
 status: watch
 too_hard_reason: ""
-risk: low
+risk: medium               # 30%: very steady regulated gas utility (ROE 9.4-11.4% every year ex 2018 tax gain), ~70% of rate base in Texas
+                           # with fast recovery; but growth relies on ~$17B of new debt and shares to FY2031, and gas faces a slow
+                           # electrification headwind outside its states
 tailwind: tailwind
 updated: "2026-12-18"
-source: "SEC EDGAR companyfacts; ATO 10-K FY2026 (Sept year end); FY2026 results release Nov 2026; Webull price"
-notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): 9%. See research.md."
+source: "SEC EDGAR companyfacts via the utilities study (industries/utilities/data/yearly_2026-12-18.csv); FY2026 10-K (filed 16 Nov 2026, accession 0000731802-26-000150) for segments, rate base table, customers, capex plan, liquidity; FY2026 results release (8-K exhibit 99.1, 4 Nov 2026); Q4 FY2026 call summaries (Quartr, Finviz/Investing news, Nov-Dec 2026); Webull snapshot 2026-12-17"
+notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 30 September. FY2026 EPS $8.49 includes two boosts that do not repeat: unusually wide Texas pipeline (APT) through-system spreads, and the step-up in Texas Rule 77-102 deferrals ($175M pre-tax in FY2026, +$149M on FY2025). We use normalised EPS $8.40 (FY2027 guidance $9.05-9.25 is ~8% on the FY2026 guidance midpoint $8.45). sbc not taken from filings yet (small for a utility): TODO."
 
 market:
-  price: 162.72            # USD per share, close 2026-12-17 (Webull)
+  price: 162.72            # USD per share, close 2026-12-17 (Webull snapshot)
   price_date: "2026-12-17"
   price_source: "Webull close"
-  diluted_shares_m: 168
+  diluted_shares_m: 170.2  # 170,210,681 shares outstanding on 13 Nov 2026 (10-K cover); FY2026 diluted average 168.0m
 
-# history: SEC EDGAR companyfacts via industries/utilities/data/yearly_2026-12-18.csv.
-#   buybacks_net = buybacks - stock issued (negative = net new shares sold)
+# history: fiscal years to 30 Sep. buybacks_net = -(stock issued for cash, mostly forward equity sales and ATM).
 history:
-  - {year: 2015, revenue: null, net_income: 315, dividends: 160, buybacks_net: 0, equity_end: 3195}
-  - {year: 2016, revenue: 2455, net_income: 350, dividends: 175, buybacks_net: -99, equity_end: 3463}
-  - {year: 2017, revenue: 2760, net_income: 396, dividends: 192, buybacks_net: -99, equity_end: 3899}
-  - {year: 2018, revenue: 3116, net_income: 603, dividends: 215, buybacks_net: -395, equity_end: 4770}
-  - {year: 2019, revenue: 2902, net_income: 511, dividends: 246, buybacks_net: -694, equity_end: 5750}
-  - {year: 2020, revenue: 2821, net_income: 601, dividends: 282, buybacks_net: -624, equity_end: 6791}
-  - {year: 2021, revenue: 3407, net_income: 666, dividends: 324, buybacks_net: -607, equity_end: 7907}
-  - {year: 2022, revenue: 4202, net_income: 774, dividends: 376, buybacks_net: -777, equity_end: 9419}
-  - {year: 2023, revenue: 4275, net_income: 886, dividends: 430, buybacks_net: -807, equity_end: 10870}
-  - {year: 2024, revenue: 4165, net_income: 1043, dividends: 493, buybacks_net: -750, equity_end: 12158}
-  - {year: 2025, revenue: 4703, net_income: 1199, dividends: 554, buybacks_net: -698, equity_end: 13559}
-  - {year: 2026, revenue: 4980, net_income: 1427, dividends: 657, buybacks_net: -1078, equity_end: 15431}
+  - {year: 2016, revenue: 2455, net_income: 350, dividends: 175, buybacks_net: -99, equity_end: 3463, d_and_a: 293, capex: 1087, sbc: 0}
+  - {year: 2017, revenue: 2760, net_income: 396, dividends: 192, buybacks_net: -99, equity_end: 3899, d_and_a: 320, capex: 1137, sbc: 0}
+  - {year: 2018, revenue: 3116, net_income: 603, dividends: 215, buybacks_net: -395, equity_end: 4770, d_and_a: 361, capex: 1468, sbc: 0}
+  - {year: 2019, revenue: 2902, net_income: 511, dividends: 246, buybacks_net: -694, equity_end: 5750, d_and_a: 391, capex: 1693, sbc: 0}
+  - {year: 2020, revenue: 2821, net_income: 601, dividends: 282, buybacks_net: -624, equity_end: 6791, d_and_a: 430, capex: 1936, sbc: 0}
+  - {year: 2021, revenue: 3407, net_income: 666, dividends: 324, buybacks_net: -607, equity_end: 7907, d_and_a: 478, capex: 1970, sbc: 0}
+  - {year: 2022, revenue: 4202, net_income: 774, dividends: 376, buybacks_net: -777, equity_end: 9419, d_and_a: 536, capex: 2444, sbc: 0}
+  - {year: 2023, revenue: 4275, net_income: 886, dividends: 430, buybacks_net: -807, equity_end: 10870, d_and_a: 604, capex: 2806, sbc: 0}
+  - {year: 2024, revenue: 4165, net_income: 1043, dividends: 493, buybacks_net: -750, equity_end: 12158, d_and_a: 670, capex: 2937, sbc: 0}
+  - {year: 2025, revenue: 4703, net_income: 1199, dividends: 554, buybacks_net: -698, equity_end: 13559, d_and_a: 735, capex: 3561, sbc: 0}
+  - {year: 2026, revenue: 4980, net_income: 1427, dividends: 657, buybacks_net: -1078, equity_end: 15431, d_and_a: 800, capex: 4174, sbc: 0}
 
 financial:
-  bvps: 90.78              # [Fact] latest book value per share (Webull, last 10-Q)
-  sustainable_roe: 0.1     # [Inference] see research.md section 4
-  retention: 0.55          # [Inference] share of profit kept (1 - dividend payout)
-  eps_normalized: 8.49      # [Inference] FY2026 (Sept) diluted EPS $8.49; FY2027 guide $9.05-9.25 [Reference]
-  growth_1_5: 0.07            # [Guess] see research.md section 5
-  growth_6_10:                    # blank -> halfway to terminal
-  terminal_growth: 0.03
+  bvps: 90.78              # Webull book value per share, latest quarter (30 Sep 2026); SEC equity $15,431M / 168m shares = $91.85
+  sustainable_roe: 0.10    # [Inference] ROE on start-of-year equity 9.4-10.5% in FY2019-FY2026 (10.5% in FY2026 with the one-off boosts);
+                           # allowed ROE 9.8% in most of Texas, 11.45% on the Texas pipeline, 9.25-9.9% elsewhere (10-K rate table)
+  retention: 0.53          # [Fact] payout 46-50% of net income for 10 years (FY2026 46%); the rest plus new shares funds capex
+  exit_pb: 1.6             # [Guess] today 1.79x; 10-year history mostly 1.5-2.2x [Reference]; voters angry about bills and a slow
+                           # gas-to-electric shift argue for a lower multiple; 1.6x of year-5 book ~ 16x year-5 earnings
   discount_rate: 0.10
-  exit_pb: 1.7             # [Guess] about 17x year-5 earnings (utilities' long-run average; 20x for water, 14x for CEG)
+  terminal_growth: 0.03
+  eps_normalized: 8.40     # [Inference] FY2026 $8.49 less the pipeline-spread windfall; FY2027 guidance $9.05-9.25
+  growth_1_5: 0.065        # [Guess] company plans 6-8% a year to FY2031 (FY2031 target $12.35-12.55 = ~7.8% a year from $8.49);
+                           # history 9.6% a year FY2016-FY2026, but helped by tax reform, Texas deferrals and pipeline spreads
+  growth_6_10: 0.05
   holding_years: 5
   target_return: 0.20
-  margin_of_safety: 0.25
+  margin_of_safety: 0.30

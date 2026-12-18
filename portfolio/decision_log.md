@@ -368,3 +368,17 @@ Format:
 - Biggest risks: NJR trading arm and New Jersey anti-gas policy; IDA heavy capex funding and the 2027 rate case.
 - What would prove me wrong: NJR Energy Services staying near FY2026 levels for years; IDA earning well above its allowed ROE.
 - Review on: after FY2027 Q2 (NJR) / FY2026 10-K (IDA), Feb–May 2027.
+
+## 2026-12-18 — ATO — Watch (fuller review from the 10-K, Duet; replaces the $66.14 buy price above)
+- Price: $162.72 (Webull close 2026-12-17)  Buy price: **$61**  Intrinsic value: $87 (10% required return, ≈ book $90.78);
+  20%-return price $89 (base), ~$95 on the company's own plan
+- Thesis: largest pure US gas utility (3.4M customers, ~three quarters of rate base in Texas) with the steadiest record in the
+  industry: ROE 9.4–11.4% every year FY2016–26 (ex FY2018 tax gain), EPS +9.6% a year, 43 years of dividend increases,
+  ~90% of capex recovered within six months, net debt only 4.0× EBITDA.
+- Why only Watch: regulated returns (~9.8% allowed ROE); 8.5c of profit per $1 of new equity FY2016→FY2026 (fails 20c); capex
+  ~5× depreciation ($29B FY2027–31) funded by ~$17B of new debt and shares (shares +5% a year). FY2026 EPS flattered by wide
+  pipeline spreads and the Texas deferral step-up. At $163 (19× EPS, 1.8× book) ~6% a year on our case, ~7% on the plan.
+- Method: P/B–ROE two-stage EPS model (type financial): EPS $8.40, growth 6.5% then 5%, ROE 10%, exit P/B 1.6×, MOS 30%.
+- What would prove me wrong: Texas allowed ROE above 10.5% or share count flat with EPS +7% → raise. Slower Texas recovery after
+  a bill backlash, a serious accident, financing well above $17B or EPS growth below 6% → lower.
+- Review on: FY2027 Q1 results (early Feb 2027).
