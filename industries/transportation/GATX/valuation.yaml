@@ -1,0 +1,49 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GATX"
+name: "GATX Corporation"
+industry: "transportation"
+type: financial            # valued like a lender (P/B-ROE, two-stage EPS): a railcar lessor funds growth with ~4x debt to equity, so EV / owner earnings misleads
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # debt 4.3x GATX equity, guarantees the $2.96B GABX loan on a 30% stake, lease rates at a cycle high; MOS 35%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026; checked against GATX 8-K Ex. 99.1 Q3 2026 release (2026-10-29), 8-K Ex. 99.1 deal close (2026-01-05) and 10-Q Q1 2026 (GABX note). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet). ROE on start equity 7-14% 2018-2025 (13.7% in 2025). Retained test 2020-2025 ~22-24c (pass, from a trough); 2016-2025 ~5-7c (fail). Big 2026 step: 30% of GABX (Wells Fargo railcars, $4.2B), consolidated; Brookfield's 70% is the noncontrolling interest."
+
+market:
+  price: 175.11  # USD per share
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 35.4   # Q3 2026 weighted-average diluted (Webull); 34.9m outstanding
+
+# history: calendar years, GATX shareholders only (equity excludes Brookfield's noncontrolling interest).
+#   net_income = GAAP net income (Webull). 2017 includes +$315.9m tax reform gain; 2018 +$37.3m and 2019 +$30.4m other items.
+#   buybacks_net = shares bought back less issued (cash flow statement).
+history:
+  - {year: 2016, revenue: 1418.3, net_income: 257.1, dividends: 67.4, buybacks_net: 120.1, equity_end: 1347.2, d_and_a: 310.2, capex: 712.8}
+  - {year: 2017, revenue: 1376.9, net_income: 502.0, dividends: 68.2, buybacks_net: 100.0, equity_end: 1792.7, d_and_a: 322.7, capex: 678.6}
+  - {year: 2018, revenue: 1175.1, net_income: 211.3, dividends: 69.3, buybacks_net: 115.5, equity_end: 1788.1, d_and_a: 327.3, capex: 980.1}
+  - {year: 2019, revenue: 1202.1, net_income: 211.2, dividends: 69.3, buybacks_net: 150.0, equity_end: 1835.1, d_and_a: 332.7, capex: 723.8}
+  - {year: 2020, revenue: 1209.2, net_income: 151.3, dividends: 71.0, buybacks_net: 0.0, equity_end: 1957.4, d_and_a: 342.8, capex: 860.8}
+  - {year: 2021, revenue: 1257.4, net_income: 143.1, dividends: 74.3, buybacks_net: 13.1, equity_end: 2019.2, d_and_a: 378.4, capex: 1130.1}
+  - {year: 2022, revenue: 1273.0, net_income: 155.9, dividends: 76.6, buybacks_net: 47.2, equity_end: 2029.6, d_and_a: 371.3, capex: 1255.8}
+  - {year: 2023, revenue: 1410.9, net_income: 259.2, dividends: 80.6, buybacks_net: 2.6, equity_end: 2273.0, d_and_a: 392.1, capex: 1665.0}
+  - {year: 2024, revenue: 1585.5, net_income: 284.2, dividends: 84.8, buybacks_net: 21.9, equity_end: 2438.9, d_and_a: 421.4, capex: 1674.4}
+  - {year: 2025, revenue: 1740.4, net_income: 333.3, dividends: 89.8, buybacks_net: 65.0, equity_end: 2750.5, d_and_a: 452.3, capex: 1331.7}
+
+financial:
+  bvps: 79.80               # [Fact] GATX shareholders' equity $2,784.8m at 30 Sep 2026 / 34.9m shares (Webull, Q3 2026)
+  sustainable_roe: 0.12     # [Guess] ROE on start equity 12.5-13.7% 2023-2025 at a strong lease market, 7-12% 2018-2022 (ex tax gain); ~13.5% 2026E
+  retention: 0.70           # [Fact] 2026 dividend $2.64 vs EPS ~$10.4 keeps ~75%; some buybacks
+  eps_normalized: 9.50      # [Inference] 2026 guided EPS "modestly above" $10.30, less ~$1 for asset-sale gains running above normal ($172m pretax in 9M 2026 vs ~$100-140m a year before)
+  growth_1_5: 0.06          # [Inference] book value per share grew 6.4%/yr 2017-2025; GABX call options and repricing leases add, slowing lease rate gains subtract
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.6              # [Guess] ~15x year-5 EPS; GATX traded at 1.5-2.4x book over the past decade, 2.2x today
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # high risk: leverage, guarantee, cyclical lease rates

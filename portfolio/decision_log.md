@@ -992,3 +992,12 @@ Format:
 - Method: EV/owner earnings, normal OE $6.2B, growth 6% then 4.5%, reinvest at 15%, exit 20x (today 31x). Expected ~0%/yr at $278.78.
 - What would prove me wrong: deal blocked and buybacks resume with 8–10% earnings growth; or deal closes with synergies and no service crisis.
 - Review on: STB decision (mid-2027) or price under ~$150. Numbers: Webull, checked vs 8-K FY2025. Plain-English doc: https://claude.ai/artifact/RawfLzD2wSp7CCjCCtb24J
+
+## 2026-12-18 — GATX — Watch
+- Price: $175.11 (2026-12-17 close)  Buy price: $72  Intrinsic value: $110 (bear $88, bull $133)
+- Thesis: largest US railcar lessor, 98.4% utilization, renewals +12.4%, EPS $6.29 (2016) → ~$10.4 (2026E), dividend up
+  every year. But ROE 7–14% comes from ~4x debt on ~2.7% return on assets; 2026 Wells Fargo fleet deal (30% of GABX) adds a
+  guarantee of the whole $2.96B loan. At 2.2x book it prices in ROE above its record.
+- Biggest risk: freight downturn plus higher refinancing costs while lease rates are near a high.
+- What would prove me wrong: ROE above 15% for 3 years (GABX buy-ins) without debt/equity rising above ~4x.
+- Review on: 2027-12-18

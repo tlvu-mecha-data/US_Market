@@ -121,7 +121,7 @@ below are free for whichever worker runs out first (rule 5).
 | 61f | EXPD | transportation | neutral | Duet | queued | Asset-light forwarder, margin never below 10%, ROE 37%, shares -20% in 5y | 2026-12-18 |
 | 61g | JBHT | transportation | neutral | Duet | queued | Intermodal leader, steady 7–8% margin; dedicated weakening 2026 | 2026-12-18 |
 | 61h | SAIA | transportation | neutral | Duet | queued | Small/mid grower: revenue +12%/yr, Yellow terminals; ROE fell to 11% on capex; -36% from high | 2026-12-18 |
-| 61i | GATX | transportation | neutral | Duet | in progress | Small/mid: railcar leasing, 23%+ margins every year, retained test 22c (5y), ~16x TTM | 2026-12-18 |
+| 61i | GATX | transportation | neutral | Duet | done | Done 2026-12-18: Watch, buy price $72 vs $175.11 (Dec 17). Leveraged railcar lessor: debt 4.3x equity, guarantees GABX $2.96B loan on 30% stake; ROE 7-14%, ~3.6%/yr expected; retained test 35c (2020-25) but ~7c (2016-25) | 2026-12-18 |
 | 61j | MATX | transportation | neutral | Duet | queued | Small/mid: Jones Act lanes + China–US expedited (swings with ocean rates); ~11x TTM on boom rates | 2026-12-18 |
 | 62 | ~~(industry study)~~ | retail (all except the consumer staples part in row 60) | neutral | Duet | done | Done 2026-12-18: neutral confirmed; best: ORLY, AZO, HD, TJX, ROST, ULTA, WSM, TSCO; small/mid BOOT, BKE, WINA. Later: LOW, FIVE, OLLI, DKS, TGT. Too hard: KSS, M, AAP, CVNA, CHWY, RH, BBWI. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
 | 62a | HD | retail | neutral | Duet | queued | Best big-box business; housing slump now, value on normal years | 2026-12-18 |
