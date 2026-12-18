@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CASY"
+name: "Casey's General Stores"
+industry: "retail"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # great operator, but ~35% of gross profit is fuel (margin swings, long-run EV risk) and debt rose after the Fikes/CEFCO deal
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and quarters to Q2 FY2027 (31 Oct 2026); checked against Casey's Q4/FY2026 release (8-K Ex. 99.1, sec.gov, 2026-06-09) and Q2 FY2027 release (8-K, sec.gov, 2026-12-08); Fikes/CEFCO deal terms from Casey's 2024-07-26 release (businesswire). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 30 April (FY2026 = May 2025-Apr 2026). FY2018 net income shown WITHOUT the $173m one-off tax-reform gain (reported $317.9m). Operating leases left out of debt (rent already inside operating income); finance leases are inside Webull total debt. FY2025 includes 6 months of Fikes/CEFCO (closed Nov 2024)."
+
+market:
+  price: 752.97            # USD per share, close 2026-12-17 (Webull pre_close); $780.99 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 37.06  # Q2 FY2027 weighted-average diluted (Webull); 36.9m outstanding 31 Oct 2026
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Oct 2026)"
+  short_term_debt: 107.7   # current maturities of debt and finance leases
+  long_term_debt: 2323.9   # senior notes, term loan, finance leases
+  lease_liabilities: 0     # operating leases left out on purpose (rent already in EBIT)
+  cash: 583.5
+  short_term_investments: 0
+  operating_cash_needed: 400   # ~2% of ~$20B revenue (fuel makes revenue large)
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased less issued (cash flow).
+history:
+  - {year: 2017, revenue: 7507, net_income: 177, dividends: 37, buybacks_net: 46, equity_end: 1191, d_and_a: 198, capex: 433, sbc: , interest_expense: 42, other_adjustments: 0}
+  - {year: 2018, revenue: 8391, net_income: 145, dividends: 39, buybacks_net: 213, equity_end: 1271, d_and_a: 221, capex: 577, sbc: , interest_expense: 51, other_adjustments: 0}
+  - {year: 2019, revenue: 9353, net_income: 204, dividends: 41, buybacks_net: 35, equity_end: 1409, d_and_a: 244, capex: 395, sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2020, revenue: 9175, net_income: 264, dividends: 46, buybacks_net: -3, equity_end: 1643, d_and_a: 251, capex: 439, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2021, revenue: 8707, net_income: 313, dividends: 48, buybacks_net: -2, equity_end: 1933, d_and_a: 265, capex: 441, sbc: , interest_expense: 47, other_adjustments: 0}
+  - {year: 2022, revenue: 12953, net_income: 340, dividends: 51, buybacks_net: 0, equity_end: 2241, d_and_a: 304, capex: 326, sbc: , interest_expense: 57, other_adjustments: 0}
+  - {year: 2023, revenue: 15094, net_income: 447, dividends: 56, buybacks_net: 0, equity_end: 2661, d_and_a: 313, capex: 477, sbc: , interest_expense: 52, other_adjustments: 0}
+  - {year: 2024, revenue: 14863, net_income: 502, dividends: 63, buybacks_net: 105, equity_end: 3015, d_and_a: 350, capex: 522, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2025, revenue: 15941, net_income: 547, dividends: 72, buybacks_net: 1, equity_end: 3509, d_and_a: 404, capex: 506, sbc: , interest_expense: 84, other_adjustments: 0}
+  - {year: 2026, revenue: 17561, net_income: 714, dividends: 83, buybacks_net: 201, equity_end: 3952, d_and_a: 450, capex: 656, sbc: , interest_expense: 97, other_adjustments: 0}
+  # Acquisitions (not in capex): FY2022 ~$830m (Buchanan Energy/Bucky's), FY2024 ~$300m, FY2025 ~$1,220m (Fikes/CEFCO), FY2026 ~$100m.
+
+assumptions:
+  normalized_owner_earnings: 740   # Built in research.md §5: FY2027 net income ~$810m on company guide (EBITDA +10-12%,
+                                   # D&A ~$490m, interest ~$95m, tax ~24%) minus ~$70m after tax for fuel margin going
+                                   # back from ~43c to a normal ~40c a gallon on ~3.6B gallons. Maintenance capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.09                 # [Inference] ~3-4% more stores a year (new builds + buying small chains), inside
+                                   # same-store sales +3-4%, kitchens added to CEFCO stores; company aims ~8-10% EBITDA growth
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.35               # [Inference] FY2021-26 dividends + buybacks ~24% of net income; the rest went to new stores
+                                   # and buying chains. Assume a bit more is returned as the chain matures.
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] Casey's P/E was ~18-25x in FY2017-23; 36x today is the high end
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

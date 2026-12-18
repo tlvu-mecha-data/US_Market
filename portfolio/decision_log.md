@@ -1243,3 +1243,13 @@ Format:
   declined); NTSB probe of Dec 2025 conductor death.
 - Numbers: Webull, FY2025 checked against CSX's Q4/FY2025 release. Write-up `industries/transportation/CSX/research.md`.
 - Plain-English doc: https://claude.ai/artifact/49HgC8AdYKqfmQ5rcGdtGV
+
+## 2026-12-18 — CASY — Watch
+- Price: $752.97 (Webull close 2026-12-17)  Buy price: **$237**  Intrinsic value: $355; after 30% MOS $249; 20%-return price $237
+- Thesis: 2,974 convenience stores with kitchens (prepared food ~59% margin, 24% of gross profit); inside 62% / fuel 35% of gross
+  profit (FY2026); ROE on start equity 18–20% every year FY2020–26; EPS $4.48 → $19.16 FY2017–26.
+- CEFCO (Nov 2024): 198 stores, $1.145B (~11× EBITDA), paid mostly with debt (debt $1.64B → $2.51B); net debt ~1.2× EBITDA now.
+- Retained test 23c FY2021–26 (pass), ~17c with a normal fuel margin. No serious issues; small lawsuits only.
+- Why only Watch: EV/OE ~41× on normal OE ~$740m; expected ~−2%/yr at today's price.
+- Method: EV/owner earnings; growth 9% then 6%, payout 35%, exit 22×, MOS 30% (medium). Webull checked against FY2026 and Q2 FY2027 8-Ks.
+- Review on: Q3 FY2027 results (early March 2027). Plain-English doc: https://claude.ai/artifact/YUs8TQkXQ6F216P38RdQs6
