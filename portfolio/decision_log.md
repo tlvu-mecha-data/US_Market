@@ -1116,3 +1116,14 @@ Format:
 - Risk medium-high (35% MOS): NA snack volume −2% and drinks −3% in 2025, CEO may be replaced (WSJ Dec 12, 2026), Elliott pushing bottler review, GLP-1 drag.
 - What would prove me wrong: 8% growth and a 23× exit still give a 20%-price of only ~$96.
 - Review on: Q4 2026 results (early February 2027).
+
+## 2026-12-18 — AZO — Watch
+- Price: $2,962.94 (Webull close 2026-12-17)  Buy price: **$1,634**  Intrinsic value: $2,978; after 30% MOS $2,084; 20%-return price $1,634
+- Thesis: 8,081 auto parts stores (US, Mexico, Brazil); parts within the hour via mega hubs; op margin 16–20.5% FY2017–26, never a
+  loss; EPS +14.8%/yr (sales +7.2%, shares −5.9%/yr).
+- Returns: ROE not usable (equity negative every year). Return on capital 41–105%, down to 53% in FY2026. 20c test on capital:
+  39c FY2017–26 (pass), ~9c FY2022–26 (fail) — new hubs, DCs and foreign stores not paying off yet.
+- Why only Watch: normal OE ~$3.1B vs EV $57.3B = 18.5× (cheaper than ORLY at 27×); ~8%/yr at today's price, ~11% if the multiple holds.
+- Watch items: capex $1.43B → $1.65B FY2027; opex growing faster than sales; buybacks funded partly by debt ($9.3B, 2.5× EBITDAR).
+- Method: EV/owner earnings; growth 7% then 5%, terminal 3%, payout 70%, exit 16×, MOS 30%. Webull checked vs FY2026 and Q1 FY2027 8-Ks.
+- Review on: Q2 FY2027 results (early Mar 2027), or if the price nears $2,000. Plain-English doc: https://claude.ai/artifact/9ZkxG3F4f2Z39YiScjyWAY

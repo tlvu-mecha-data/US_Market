@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AZO"
+name: "AutoZone"
+industry: "retail"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # business risk low (op margin 16-20% for 10 years, never a loss), but debt-funded buybacks,
+                           # falling return on capital since FY2023 and heavy new spending; MOS kept at the default 30%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (fiscal years end late August) and Q1 FY2027 (to 2026-11-21); Q4/FY2026 8-K Ex. 99.1 (sec.gov stored copy, released 2026-09-22) and Q1 FY2027 8-K Ex. 99.1 (sec.gov stored copy, released 2026-12-08) for stores, buybacks, debt, EBITDAR, LIFO, ROIC and SBC. SEC EDGAR structured data not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Book equity negative every year since at least FY2017 (-$2.5bn at FY2026 end), so ROE and the tool's retained-earnings test do not work; research.md uses return on capital (debt + equity - cash, start of year) and a capital-based retained test. Operating lease liabilities (~$3.4bn non-current) are NOT counted as debt because rent is already inside operating income (same treatment as ORLY). Total debt includes ~$0.3bn finance leases. FY2024 had 53 weeks."
+
+market:
+  price: 2962.94           # USD per share, close 2026-12-17 (Webull pre_close); $2,986.00 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 16.2   # 15.85m outstanding (Webull snapshot, after Q1 buybacks) + ~0.35m options/RSUs [Inference:
+                           # Q1 FY2027 diluted avg 16.42m vs basic ~16.12m]
+
+balance_sheet:
+  period: "Q1 FY2027 (21 Nov 2026)"
+  short_term_debt: 0
+  long_term_debt: 9283     # Q1 FY2027 8-K: total debt $9,282.6m (incl. ~$0.3bn finance leases)
+  lease_liabilities: 0     # operating leases left out on purpose (rent already in EBIT)
+  cash: 340                # FY2026 year end (Webull); Q1 cash not in the release summary
+  short_term_investments: 0
+  operating_cash_needed: 340
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased less issued (cash flow). No dividends paid.
+history:
+  - {year: 2017, revenue: 10889, net_income: 1281, dividends: 0, buybacks_net: 1017, equity_end: -1428, d_and_a: 323, capex: 554, sbc: , interest_expense: 155, other_adjustments: 0}
+  - {year: 2018, revenue: 11221, net_income: 1338, dividends: 0, buybacks_net: 1502, equity_end: -1520, d_and_a: 345, capex: 522, sbc: , interest_expense: 175, other_adjustments: 0}
+  - {year: 2019, revenue: 11864, net_income: 1617, dividends: 0, buybacks_net: 1816, equity_end: -1714, d_and_a: 370, capex: 496, sbc: , interest_expense: 185, other_adjustments: 0}
+  - {year: 2020, revenue: 12632, net_income: 1733, dividends: 0, buybacks_net: 863, equity_end: -878, d_and_a: 397, capex: 458, sbc: , interest_expense: 201, other_adjustments: 0}
+  - {year: 2021, revenue: 14630, net_income: 2170, dividends: 0, buybacks_net: 3191, equity_end: -1798, d_and_a: 408, capex: 622, sbc: , interest_expense: 195, other_adjustments: 0}
+  - {year: 2022, revenue: 16252, net_income: 2430, dividends: 0, buybacks_net: 4246, equity_end: -3539, d_and_a: 442, capex: 672, sbc: , interest_expense: 192, other_adjustments: 0}
+  - {year: 2023, revenue: 17457, net_income: 2528, dividends: 0, buybacks_net: 3517, equity_end: -4350, d_and_a: 498, capex: 797, sbc: , interest_expense: 306, other_adjustments: 0}
+  - {year: 2024, revenue: 18490, net_income: 2662, dividends: 0, buybacks_net: 2965, equity_end: -4750, d_and_a: 550, capex: 1073, sbc: , interest_expense: 452, other_adjustments: 0}
+  - {year: 2025, revenue: 18939, net_income: 2498, dividends: 0, buybacks_net: 1406, equity_end: -3414, d_and_a: 613, capex: 1327, sbc: , interest_expense: 476, other_adjustments: 0}
+  - {year: 2026, revenue: 20339, net_income: 2573, dividends: 0, buybacks_net: 1917, equity_end: -2502, d_and_a: 684, capex: 1434, sbc: 137, interest_expense: 473, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3100  # UNLEVERED. research.md §5: FY2027 revenue ~$21.6bn (FY2026 $20.34bn + ~6%; Q1 +7.2%)
+                                   # x normal operating margin 18.5% (FY2017-26 average 19.1%, but 18.3% in FY2026 and
+                                   # falling as growth spending rises) = $3,996m x (1 - 22% tax) = $3,117m, rounded down.
+                                   # SBC (~$137m) is inside EBIT. Capex above D&A (~$0.75bn FY2026, more in FY2027 with
+                                   # $1.65bn planned) is new stores, hubs and distribution centres (growth); maintenance ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07                 # [Inference] ~5% more stores a year (400 planned on 8,031) + 2-3% US comps, flat margin
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Inference] ~30% of OE goes to new stores/hubs; the rest (plus new debt) to buybacks
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] AZO's EV/OE is ~18x today; it traded at ~13-20x earnings over the decade
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
