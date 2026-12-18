@@ -124,7 +124,7 @@ below are free for whichever worker runs out first (rule 5).
 | 61i | GATX | transportation | neutral | Duet | done | Done 2026-12-18: Watch, buy price $72 vs $175.11 (Dec 17). Leveraged railcar lessor: debt 4.3x equity, guarantees GABX $2.96B loan on 30% stake; ROE 7-14%, ~3.6%/yr expected; retained test 35c (2020-25) but ~7c (2016-25) | 2026-12-18 |
 | 61j | MATX | transportation | neutral | Duet | queued | Small/mid: Jones Act lanes + China–US expedited (swings with ocean rates); ~11x TTM on boom rates | 2026-12-18 |
 | 62 | ~~(industry study)~~ | retail (all except the consumer staples part in row 60) | neutral | Duet | done | Done 2026-12-18: neutral confirmed; best: ORLY, AZO, HD, TJX, ROST, ULTA, WSM, TSCO; small/mid BOOT, BKE, WINA. Later: LOW, FIVE, OLLI, DKS, TGT. Too hard: KSS, M, AAP, CVNA, CHWY, RH, BBWI. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
-| 62a | HD | retail | neutral | Duet | queued | Best big-box business; housing slump now, value on normal years | 2026-12-18 |
+| 62a | HD | retail | neutral | Duet | in progress | Best big-box business; housing slump now, value on normal years | 2026-12-18 |
 | 62b | ORLY | retail | neutral | Duet | queued | Steadiest margins (12-15% every year) and EPS +17%/yr; negative equity, check debt vs cash flow | 2026-12-18 |
 | 62c | AZO | retail | neutral | Duet | queued | Same model as ORLY, cheaper (P/E 19); compare the two | 2026-12-18 |
 | 62d | TJX | retail | neutral | Duet | queued | Off-price leader, ROE 63%, trade-down tailwind | 2026-12-18 |
