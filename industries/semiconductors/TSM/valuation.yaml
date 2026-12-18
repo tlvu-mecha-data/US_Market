@@ -1,0 +1,167 @@
+# Input for tools/valuation.py
+# Units: USD millions, converted from NT$ at one constant rate of NT$31.8 per US$ (TSMC's own Q4 2026 guidance rate), so
+# every year is on the same footing. Ratios (ROE, margins, retained test) do not depend on the rate.
+# Per-share figures are per ADR: 1 ADR = 5 ordinary shares listed in Taiwan (2330.TW). Shares below are ADR equivalents.
+
+ticker: "TSM"
+name: "Taiwan Semiconductor Manufacturing Co., Ltd."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # best foundry in the world, but Taiwan (blockade or war) cannot be predicted, 2026 is a cyclical peak, US chip tariffs (Section 232) pending
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q1-Q3 2026 (NT$, data.sec.gov blocked from this session); Q3 2026 checked against TSMC's Form 6-K earnings release on sec.gov (2026-10-15); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Files 20-F and 6-K, not 10-K/10-Q. Q3 2026: revenue NT$1,494B (US$46.7B), gross margin 66.4%, net margin 51.1%, EPS NT$29.43 = US$4.60 per ADR. 2026 capex budget US$60-64B. Pays a quarterly dividend in NT$."
+
+market:
+  price: 357.07            # USD per ADR, close 2026-12-17 (Webull pre_close; 349.39 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 5186.4 # 25,932m ordinary shares (Q3 2026 diluted average) / 5 per ADR
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), NT$ converted at 31.8"
+  short_term_debt: 6822    # current portion of bonds and leases NT$217.0B
+  long_term_debt: 25735    # bonds NT$818.4B
+  lease_liabilities: 1082  # NT$34.4B
+  cash: 113896             # cash and equivalents NT$3,621.9B
+  short_term_investments: 14879 # NT$473.2B
+  operating_cash_needed: 31447  # [Inference] NT$1,000B kept back: customer prepayments, capex payables and dividends payable sit in current liabilities (NT$950B other current liabilities)
+  minority_interest: 1425
+  non_operating_assets: 7064    # long-term investments NT$224.6B
+
+# history: Webull annual statements (NT$ billions / 31.8 * 1000). No share-based pay to speak of: TSMC pays employee
+# profit sharing in cash (expensed). Buybacks: tiny (2022, 2024 employee-share programmes).
+history:
+  - year: 2016
+    revenue: 29809
+    net_income: 10511
+    dividends: 4892
+    buybacks_net: 0
+    equity_end: 43687
+    d_and_a: 7039
+    capex: 10449
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2017
+    revenue: 30737
+    net_income: 10790
+    dividends: 5708
+    buybacks_net: 0
+    equity_end: 47864
+    d_and_a: 8181
+    capex: 10537
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2018
+    revenue: 32436
+    net_income: 11042
+    dividends: 6523
+    buybacks_net: 0
+    equity_end: 52730
+    d_and_a: 9200
+    capex: 10147
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2019
+    revenue: 33647
+    net_income: 10857
+    dividends: 8154
+    buybacks_net: 0
+    equity_end: 50988
+    d_and_a: 9021
+    capex: 14772
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2020
+    revenue: 42115
+    net_income: 16286
+    dividends: 8154
+    buybacks_net: 0
+    equity_end: 58165
+    d_and_a: 10431
+    capex: 16251
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 49919
+    net_income: 18759
+    dividends: 8358
+    buybacks_net: 0
+    equity_end: 68185
+    d_and_a: 13283
+    capex: 26674
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 71192
+    net_income: 31966
+    dividends: 8969
+    buybacks_net: 27
+    equity_end: 92631
+    d_and_a: 13750
+    capex: 34265
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 67979
+    net_income: 26368
+    dividends: 9174
+    buybacks_net: 0
+    equity_end: 108771
+    d_and_a: 16736
+    capex: 30042
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 91016
+    net_income: 36895
+    dividends: 11417
+    buybacks_net: 97
+    equity_end: 134860
+    d_and_a: 20843
+    capex: 30342
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 119781
+    net_income: 54021
+    dividends: 14679
+    buybacks_net: 0
+    equity_end: 170428
+    d_and_a: 21638
+    capex: 40332
+    sbc: 0
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 61320 # UNLEVERED. Normal NI NT$2,050B (normal 2026 revenue ~NT$5,100B, ~9% under the 2026 run rate of
+                                   # ~NT$5,590B, at a ~40% net margin, the 10-year average, vs 51% now), less ~NT$100B after-tax interest
+                                   # income on the cash pile = NT$1,950B / 31.8. Maintenance capex taken as D&A. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.14                 # [Guess] from the normal base; TSMC sees AI accelerators growing mid-to-high 50s %/yr 2024-29, but overseas fabs cost 3-4 pts of margin and the cycle will turn
+  growth_6_10: 0.09
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.55               # [Fact] free cash flow was 56% of net income over 10 years (55% over 5); capex to rise 2026-28
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] TSMC traded at 15-25x earnings over the decade; Taiwan risk keeps it below great US compounders
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk: Taiwan
+  buy_price_override:

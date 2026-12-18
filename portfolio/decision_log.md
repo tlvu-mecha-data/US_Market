@@ -437,6 +437,18 @@ Format:
 - What would prove me wrong: US growth steadying at 12%+ with stable instrument pricing through 2027.
 - Review on: FY2026 10-K (Feb 2027)
 
+## 2026-12-18 — TSM — Watch
+- Price: $357.07 per ADR (Webull close 2026-12-17; 1 ADR = 5 Taiwan shares)  Buy price: **$206**  Intrinsic value: $382; after 40% MOS $229; 20%-return price $206
+- Thesis: the leading-edge foundry (2–7 nm = 79% of wafer revenue Q3 2026); net margin never below 32% in 10 years, ROE on start
+  equity 21–47% (5-yr avg 36%), retained test 45c (2020→25) / 32c (2016→25), net cash ~NT$3.0T, dividend NT$11 → NT$22 2021–25.
+- Why only Watch: 2026 is a peak (net margin 51%, revenue +44% in US$); valued on normal OE ~US$61B (NT$5.1T revenue × 40%
+  margin, less interest on cash) = EV/OE 29×. Expected return about 6% a year at $357.
+- Risk high (40% MOS): Taiwan blockade/war, Section 232 chip tariffs, overseas fab dilution 3–4 pts, capex rising 2026–28.
+- Method: EV/owner earnings, NT$ at a constant 31.8 per US$; growth 14% then 9%, exit 18×, payout 55% (10-yr FCF/NI).
+  History from Webull (SEC data blocked); Q3 2026 checked against the 6-K earnings release.
+- What would prove me wrong: normal margins near 45% after the AI build-out slows (normal OE ~US$69B → 20%-price ~$230).
+- Review on: Q4 2026 results and 2027 capex guide (mid-Jan 2027). Keep any position small (Taiwan). Plain-English doc: https://claude.ai/artifact/VyuVMEBg77GTJESmPC1fWA
+
 ## 2026-12-18 — HEI — Watch
 - Price: $344.27 HEI (Webull close 2026-12-17); HEI.A ~$252.65 (undated quote)  Buy price: **$92** (either class)  Intrinsic value: $131 (bear ~$102, bull ~$177); 20%-return price $109
 - Thesis: niche aerospace parts (FAA-approved replacement parts, 67% of sales) and defense/space electronics (33%); operating
