@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TSCO"
+name: "Tractor Supply Company"
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # simple, needs-based business, never a loss, low debt; but profit falling in 2026 (comps flat,
+                           # gross margin down, Amazon/Walmart moving into rural areas), so default 30% MOS
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 (fiscal years end late December) and Q1-Q3 FY2026 (to 2026-09-26); Q3 2026 8-K Ex. 99.1 (company newsroom copy, 2026-10-22), Q2 2026 results (Retail Dive, 2026-07-23), Q4 2025 results (Finviz, 2026-01-29), VIP Petcare 8-K Ex. 99.1 (2026-05-28). SEC EDGAR structured data not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). 5-for-1 stock split Dec 2024; Webull per-share figures before 2018 are not split-adjusted (2016-17 EPS ~$3.3 = ~$0.66 adjusted). Operating leases (~$4.4bn) left out of debt because rent is already in operating income (same as AZO/ORLY). Equity is kept small by buybacks (treasury stock $6.7bn), so ROE is flattered; return on capital also shown in research.md."
+
+market:
+  price: 35.70             # close 2026-12-17 (Webull pre_close); $35.84 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 522    # 519.3m outstanding at Q3 2026 (Webull) + ~3m options/RSUs [Inference: Q3 diluted avg 521.5m]
+
+balance_sheet:
+  period: "Q3 FY2026 (26 Sep 2026)"
+  short_term_debt: 11
+  long_term_debt: 2278     # Webull total debt $2,288m incl. ~$47m finance leases; 8-K long-term debt $2.23bn
+  lease_liabilities: 0     # operating leases left out on purpose (rent already in EBIT)
+  cash: 199
+  short_term_investments: 0
+  operating_cash_needed: 199
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased less issued (cash flow).
+history:
+  - {year: 2016, revenue: 6780, net_income: 437, dividends: 122, buybacks_net: 292, equity_end: 1453, d_and_a: 143, capex: 226, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2017, revenue: 7256, net_income: 423, dividends: 134, buybacks_net: 354, equity_end: 1419, d_and_a: 166, capex: 250, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2018, revenue: 7911, net_income: 532, dividends: 147, buybacks_net: 272, equity_end: 1562, d_and_a: 177, capex: 279, sbc: , interest_expense: 18, other_adjustments: 0}
+  - {year: 2019, revenue: 8352, net_income: 562, dividends: 163, buybacks_net: 421, equity_end: 1567, d_and_a: 196, capex: 217, sbc: , interest_expense: 19, other_adjustments: 0}
+  - {year: 2020, revenue: 10620, net_income: 749, dividends: 175, buybacks_net: 251, equity_end: 1924, d_and_a: 217, capex: 294, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2021, revenue: 12731, net_income: 997, dividends: 239, buybacks_net: 732, equity_end: 2003, d_and_a: 270, capex: 628, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2022, revenue: 14205, net_income: 1089, dividends: 410, buybacks_net: 703, equity_end: 2042, d_and_a: 343, capex: 773, sbc: , interest_expense: 26, other_adjustments: 0}
+  - {year: 2023, revenue: 14556, net_income: 1107, dividends: 450, buybacks_net: 594, equity_end: 2150, d_and_a: 393, capex: 754, sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2024, revenue: 14883, net_income: 1101, dividends: 472, buybacks_net: 545, equity_end: 2270, d_and_a: 447, capex: 784, sbc: , interest_expense: 66, other_adjustments: 0}
+  - {year: 2025, revenue: 15524, net_income: 1096, dividends: 488, buybacks_net: 354, equity_end: 2581, d_and_a: 494, capex: 895, sbc: , interest_expense: 70, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1100  # UNLEVERED. FY2027 sales ~$16.5bn (FY2026 guide ~$15.9-16.1bn + ~3-4%: ~85-90 new
+                                   # stores on 2,486 + small comps) x normal operating margin 8.8% (FY2016-25 avg 9.7%,
+                                   # but 2026 guide 8.0-8.3% GAAP / 8.5-8.8% adjusted; price investments, freight and
+                                   # rural competition look lasting) = $1,452m x (1 - 23% tax) = $1,118m, rounded down.
+                                   # SBC is inside EBIT. Capex above D&A (~$0.2-0.4bn) is new stores and DCs (growth);
+                                   # maintenance ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06                 # [Inference] ~3.5% more stores a year + 1-3% comps, flat margin, small buybacks
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Inference] ~30% of OE goes to new stores/DCs; the rest to dividends and buybacks
+  holding_years: 5
+  exit_ev_oe: 16                   # same exit multiple used for AZO/ORLY; TSCO is ~19x today, 20-25x P/E in good years
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
