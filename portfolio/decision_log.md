@@ -587,3 +587,12 @@ Format:
   Watchman falling further → too hard pile.
 - Review on: FY2026 results and 2027 guidance (early Feb 2027), Penumbra close.
 - Plain-English doc: https://claude.ai/artifact/MSx5vLYhxBeguNzAzX4gBM
+## 2026-12-18 — ASML — Watch
+- Price: $1,396.20 (Webull close 2026-12-17)  Buy price: **$645**  Intrinsic value: $922; after 30% margin $645; 20%-return price $710 (bear ~$425, bull ~$863)
+- Thesis: only maker of EUV lithography; no loss year in 10+ years; ROE on start equity 42–89% (buyback-inflated, ~40% on debt +
+  equity); retained test 117 cents per €1 (2020–25); pays out ~92% of profit. Figures in euros from Webull, converted at $1.075/€.
+- 2026: sales guided €44–45B (+36%), supply short until 2028 per management; China ~20% of sales and falling; MATCH Act would ban
+  DUV and servicing at big Chinese fabs; Q3 profit includes a €510m Mistral gain.
+- Why only Watch: ~43× normal owner earnings (€11.5B on €40B normal sales); expected ~3.5% a year at today's price.
+- What would prove me wrong: 2027–28 sales holding near €45B at ~40% operating margin (buy toward ~$860).
+- Review on: FY2026 results and 2027 outlook (late Jan 2027), MATCH Act. Plain-English doc: https://claude.ai/artifact/UR7rW51fAfEYNPhE5Yxp2E

@@ -1,0 +1,122 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# ASML reports in EUROS. Every euro figure below was converted at ONE rate, 1.075 USD per EUR (EUR/USD ~1.074 on
+# 2026-12-15 [Reference: TradingNews]), so ratios (ROE, margins, retained test) are exactly the euro ratios. One US share (ADR,
+# Nasdaq: ASML) = one ordinary share. Euro originals are in research.md section 4.
+
+ticker: "ASML"
+name: "ASML Holding N.V."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # EUV monopoly, no loss year in 10+ years; but cyclical chip capex at a 2026 peak, China ~20-30% of sales, export rules (US, Dutch, MATCH Act), price 43x normal earnings
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2020-FY2025 and Q1-Q3 2026 in EUR (data.sec.gov blocked from Duet sessions); ASML Q3 2026 release via StorageNewsletter and Finsee [Reference]; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2025 sales EUR 32.7B; 2026 guided EUR 44-45B (Oct 2026). Q3 2026 net income includes a EUR 510m revaluation gain on the Mistral AI stake (non-operating). Files a 20-F as a foreign private issuer. Filed by SIC under industrial_machinery in _companies.md; studied in semiconductors."
+
+market:
+  price: 1396.20           # USD per ADR, Webull close 2026-12-17 (pre_close); 1,389.36 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 383.5  # Q3 2026 weighted-average diluted (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026), EUR converted at 1.075"
+  short_term_debt: 0
+  long_term_debt: 2110.2   # EUR 1,963m bonds (EUR 1.0B repaid in Q3 2026)
+  lease_liabilities: 0     # TODO: lease liabilities from 20-F FY2025 (small)
+  cash: 8633.2             # EUR 8,030.9m cash and equivalents
+  short_term_investments: 5057.0  # EUR 4,704.2m
+  operating_cash_needed: 3225.0   # [Inference] EUR 3.0B kept back: customers prepay big tools (non-current contract liabilities EUR 9.3B at Q3 2026), so part of the cash is customers' money
+  minority_interest: 0
+  non_operating_assets: 1935.0    # [Guess] Mistral AI stake (~EUR 1.3B invested 2025 + Q3 2026 tranche and EUR 510m revaluation); Carl Zeiss SMT 24.9% stake stays in owner earnings via its profit share
+
+history:
+  - year: 2020
+    revenue: 15026.9
+    net_income: 3820.2
+    dividends: 1146.4
+    buybacks_net: 1257.3
+    equity_end: 14905.3
+    d_and_a: 527.6
+    capex: 1075.9
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 20006.8
+    net_income: 6324.4
+    dividends: 1470.9
+    buybacks_net: 9149.6
+    equity_end: 10901.1
+    d_and_a: 506.3
+    capex: 1010.8
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 22761.4
+    net_income: 6046.0
+    dividends: 2751.8
+    buybacks_net: 4899.7
+    equity_end: 9471.6
+    d_and_a: 627.4
+    capex: 1418.2
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 29625.4
+    net_income: 8426.9
+    dividends: 2524.4
+    buybacks_net: 968.1
+    equity_end: 14461.3
+    d_and_a: 795.3
+    capex: 2360.9
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 30382.6
+    net_income: 8139.5
+    dividends: 2636.9
+    buybacks_net: 404.2
+    equity_end: 19862.6
+    d_and_a: 987.5
+    capex: 2239.3
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 35117.3
+    net_income: 10330.1
+    dividends: 2741.6
+    buybacks_net: 6243.3
+    equity_end: 21083.1
+    d_and_a: 1102.8
+    capex: 1753.5
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 12362.5  # UNLEVERED, EUR 11.5B. Normal sales EUR 40B (between 2025's 32.7B and 2026's ~44.5B peak-ish year)
+                                   # x normal operating margin 34% (FY2021-25 average 33%; 2026 ~42%) x (1 - 17% tax) = EUR 11.3B, plus ~EUR 0.2B
+                                   # share of Zeiss SMT profit. Maintenance capex ~ D&A. See research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.12                 # [Guess] lithography intensity rising with AI; EUV capacity +30% in 2027 and 2028 planned; from a normal (not peak) base
+  growth_6_10: 0.08
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Inference] ASML returned more than its net income in 2021-25 (dividends + buybacks EUR 31.4B vs net income EUR 36.5B incl. a debt-free balance sheet); capex rising
+  holding_years: 5
+  exit_ev_oe: 25                   # [Guess] still a monopoly growing ~8-10% in 5 years; below today's ~45x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

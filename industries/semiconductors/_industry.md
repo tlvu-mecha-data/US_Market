@@ -290,7 +290,8 @@ AOSL, SITM (3–6 loss years each). [Fact: Webull]
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| TSM, KLAC, LRCX, AMAT, NVDA, TXN, AVGO, MPWR, TER, CRUS, NVEC; ASML, NVMI, CAMT (filed in industrial_machinery) | Queued for deep dive (Duet) | | |
+| ASML | Watch (deep dive 2026-12-18) | $645 (price $1,396.20) | [research](ASML/research.md) |
+| TSM, KLAC, LRCX, AMAT, NVDA, TXN, AVGO, MPWR, TER, CRUS, NVEC; NVMI, CAMT (filed in industrial_machinery) | Queued for deep dive (Duet) | | |
 | ADI, QCOM, NXPI, ONTO, PLAB, POWI, SIMO, AEIS, MU | Later deep dive | | |
 | AMD, ARM, MCHP, ON, STM, ENTG, TSEM, AMKR, LSCC, RMBS, ALAB, CRDO, SWKS, FORM, KLIC, DIOD, SLAB, ALGM | Watch, not now | | |
 | INTC, GFS, MRVL, MKSI, SMTC, ACMR, VECO, COHU, UCTT, ICHR, AOSL, SITM | Too hard | | |
