@@ -485,3 +485,13 @@ Format:
   Later: ADI, QCOM, NXPI, ONTO, PLAB, POWI, SIMO, AEIS, MU. Too hard: INTC, GFS, MRVL, MKSI, SMTC, ACMR, VECO, COHU, UCTT,
   ICHR, AOSL, SITM. Numbers from Webull (SEC EDGAR not reachable); deep dives check them in the 10-K / 20-F.
 - Details: `industries/semiconductors/_industry.md`.
+
+## 2026-12-18 — SYK — Watch
+- Price: $290.88 (Webull close 2026-12-17)  Buy price: **$150**  Intrinsic value: $290; after 30% margin $203; 20%-return price $150 (bear ~$111, bull ~$195)
+- Thesis: broad hospital franchise (MedSurg & Neuro 62%, Orthopaedics 38%, Mako robot), sales $11.3B → $25.1B (2016–25), adjusted
+  operating margin 25–26%, dividend raised 30+ years. ROE on start equity ~16% (2021–25); retained test 13–24 cents, borderline.
+- Acquisitions: ~$21B on deals 2016–2026; added capital earns ~11–12% after tax (Mako, Wright good; spine sold 2025; Inari too early).
+- Why only Watch: priced at about intrinsic value (22× normal owner earnings of ~$5.65B, 4.5% yield); expected ~6.4% a year. 2026:
+  March cyberattack, October guide cut to 6.5–7% organic (US hips/knees, insurance denials, Europe, SAP roll-out).
+- What would prove me wrong: organic growth back to 8–10% with margin toward 28% and Inari earning its price (buy toward ~$195).
+- Review on: FY2026 results and 2027 guidance (late Jan 2027). Plain-English doc: https://claude.ai/artifact/EF8ujCJP7qCwvx9bNQg22d
