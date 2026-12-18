@@ -41,6 +41,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MWA](../industries/industrial_machinery/MWA/research.md) | industrial_machinery | tailwind | $22.01 | 2026-12-17 | $17.54 | **$10.78** | 104.2% above | 2.4% | 17.3% | 52.6% | EV/OE 20.8x | 2026-12-18 |
 |  | [ADP](../industries/software/ADP/research.md) | software | tailwind | $306.51 | 2026-12-17 | $199.01 | **$143.99** | 112.9% above | 2.2% | 85.2% | — | EV/OE 26.7x | 2026-12-18 |
 |  | [AWI](../industries/building_construction/AWI/research.md) | building_construction | tailwind | $176.81 | 2026-12-17 | $120.29 | **$81.42** | 117.2% above | 2.6% | 41.4% | — | EV/OE 23.7x | 2026-12-18 |
+|  | [BSX](../industries/medical_devices/BSX/research.md) | medical_devices | tailwind | $45.34 | 2026-12-17 | $43.25 | **$20.76** | 118.5% above | 5.2% | 8.4% | — | EV/OE 18.3x | 2026-12-18 |
 |  | [PAYC](../industries/software/PAYC/research.md) | software | tailwind | $238.79 | 2026-12-17 | $167.55 | **$109.30** | 118.5% above | 0.8% | 31.5% | 40.9% | EV/OE 28.3x | 2026-12-18 |
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |

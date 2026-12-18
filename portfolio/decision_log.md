@@ -573,3 +573,17 @@ Format:
 - What would prove me wrong: Libre back to double-digit growth at stable prices, Exact earning ~10% on its price, NEC settled at a
   known cost (buy toward ~$65–70).
 - Review on: FY2026 results and 2027 guidance (late Jan 2027), 10-K NEC reserve, spin-off debt split. Plain-English doc: https://claude.ai/artifact/QFaQ5N7RuAKGyoiLqazFrE
+
+## 2026-12-18 — BSX — Watch
+- Price: $45.34 (Webull close 2026-12-17)  Buy price: **$21**  Intrinsic value: $43; after 35% margin $28; 20%-return price $21 (bear ~$12, bull ~$32)
+- Thesis: sales $8.4B → $20.1B (2016–25) by buying companies; Farapulse and Watchman drove 2025 (+20%). 2026: J&J and Medtronic took
+  US ablation share, stand-alone Watchman fell after CHAMPION-AF, cyberattack; guide cut from 10–11% to ~3.75% organic; Q4 sales
+  −1% to −3% and called the base for 2027; growth back in 2029. Stock $101 → $45.
+- Moat: the ablation lead was a head start, now normal three-way competition (lasting); the other ~74% still a good 5–6% grower;
+  Watchman demand is the open question.
+- Why only Watch: GAAP ROE 4–13% (8.4% avg FY2021–25), money put in earns 12–14 cents per $1, ~18× trough owner earnings
+  (~$4.25B), Penumbra adds ~$11B debt in early 2027. Expected ~5% a year at $45.
+- What would prove me wrong: US EP share steady and stand-alone Watchman back to growth in 2027 (20% price toward ~$28–32).
+  Watchman falling further → too hard pile.
+- Review on: FY2026 results and 2027 guidance (early Feb 2027), Penumbra close.
+- Plain-English doc: https://claude.ai/artifact/MSx5vLYhxBeguNzAzX4gBM

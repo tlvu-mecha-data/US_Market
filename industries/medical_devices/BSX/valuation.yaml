@@ -1,0 +1,183 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BSX"
+name: "Boston Scientific Corporation"
+industry: "medical_devices"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # US ablation share loss to J&J and Medtronic, Watchman stand-alone procedures down after CHAMPION-AF, management sees 2027 as the trough and growth only in 2029; $14.5B Penumbra deal adds ~$11B debt early 2027; 2026 cyberattack
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and Q1-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 sales, segments, adjusted EPS and guidance checked against Boston Scientific's Q3 2026 results release (2026-10-28) and the Penumbra terms against its 2026-01-15 release; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2025 sales 20,074: Cardiovascular ~2/3 (electrophysiology 3,330, Watchman ~1.9B), MedSurg ~1/3. 2026 guide cut twice: Feb 10-11% growth, July 5-6% organic, Oct ~3.75% organic, adjusted EPS ~$3.17 (was $3.30). Q4 2026 guide: sales -1% to -3%, adjusted EPS $0.77-0.79, called a baseline for 2027. Penumbra ($374/share, ~73% cash / 27% stock, EV $14.5B) expected to close early Q1 2027. $2B buyback in Q2 2026."
+
+market:
+  price: 45.34             # USD per share, close 2026-12-17 (Webull pre_close; 45.87 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1452   # Q3 2026 weighted-average diluted (Webull / release); 1,449m outstanding
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1044     # current debt (Webull Q3 2026)
+  long_term_debt: 10909     # Webull Q3 2026; TODO check leases in the 10-Q
+  lease_liabilities: 0      # TODO: need operating lease liabilities from the Q3 2026 10-Q
+  cash: 609                 # Webull Q3 2026
+  short_term_investments: 0
+  operating_cash_needed: 400 # ~2% of revenue
+  minority_interest: 243
+  non_operating_assets: 0   # 2,292 long-term investments are mostly strategic stakes; not counted (conservative)
+
+# history: Webull annual statements. net_income = to common shareholders (after preferred dividends 2016-2023).
+# 2019 GAAP net income was 4,700 including a one-off ~4,102 tax benefit (intra-group transfer of intangibles);
+# 598 used here (Webull income before that item). No common dividends were paid; share issuance (2020: ~$1.5B mandatory
+# convertible preferred; yearly option exercises) is not counted as buybacks. d_and_a includes amortization of acquired
+# intangibles (~$930m in 2025). interest_expense = interest paid (cash flow). sbc: TODO from the 10-K (in adjusted EPS as a cost).
+history:
+  - year: 2016
+    revenue: 8386
+    net_income: 347
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 6733
+    d_and_a: 815
+    capex: 508
+    maintenance_capex: 508
+    sbc:
+    interest_expense: 233
+    other_adjustments: 0
+  - year: 2017
+    revenue: 9048
+    net_income: 104
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 7012
+    d_and_a: 844
+    capex: 450
+    maintenance_capex: 450
+    sbc:
+    interest_expense: 235
+    other_adjustments: 0
+  - year: 2018
+    revenue: 9823
+    net_income: 1671
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 8726
+    d_and_a: 894
+    capex: 488
+    maintenance_capex: 488
+    sbc:
+    interest_expense: 262
+    other_adjustments: 0
+  - year: 2019
+    revenue: 10735
+    net_income: 598
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 13877
+    d_and_a: 1011
+    capex: 610
+    maintenance_capex: 610
+    sbc:
+    interest_expense: 449
+    other_adjustments: 0
+  - year: 2020
+    revenue: 9913
+    net_income: -115
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 15326
+    d_and_a: 1123
+    capex: 522
+    maintenance_capex: 522
+    sbc:
+    interest_expense: 359
+    other_adjustments: 0
+  - year: 2021
+    revenue: 11888
+    net_income: 985
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 16622
+    d_and_a: 1093
+    capex: 554
+    maintenance_capex: 554
+    sbc:
+    interest_expense: 338
+    other_adjustments: 0
+  - year: 2022
+    revenue: 12682
+    net_income: 642
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 17573
+    d_and_a: 1136
+    capex: 588
+    maintenance_capex: 588
+    sbc:
+    interest_expense: 450
+    other_adjustments: 0
+  - year: 2023
+    revenue: 14240
+    net_income: 1570
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 19282
+    d_and_a: 1196
+    capex: 711
+    maintenance_capex: 711
+    sbc:
+    interest_expense: 259
+    other_adjustments: 0
+  - year: 2024
+    revenue: 16747
+    net_income: 1853
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 21770
+    d_and_a: 1269
+    capex: 790
+    maintenance_capex: 790
+    sbc:
+    interest_expense: 250
+    other_adjustments: 0
+  - year: 2025
+    revenue: 20074
+    net_income: 2898
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 24233
+    d_and_a: 1368
+    capex: 876
+    maintenance_capex: 876
+    sbc:
+    interest_expense: 319
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 4250  # UNLEVERED, built in research.md section 6 on the 2027 trough the company points to:
+                                   # Q4 2026 adjusted EPS guide $0.78 x 4 = ~$3.12 x 1,450m = ~4,520 (SBC already a cost)
+                                   # + net interest ~400 pre-tax -> ~340 after tax          => ~4,860
+                                   # - special charges that recur every year (restructuring, litigation, deal costs) ~350 after tax
+                                   # - capex above depreciation (~850 vs ~440) treated as partly growth: ~250 after tax  => ~4,250
+                                   # Amortization of acquired intangibles (~930 pre-tax) added back as non-cash; acquisition
+                                   # spending is charged through the payout ratio below. Penumbra is left out (see research.md section 6).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.05                 # [Guess] 2027 flat (company), then EP/Watchman stabilise and the other ~74% grows ~6%; $500m restructuring savings
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # [Inference] about half of owner earnings goes to deals, as in 2016-2025
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] a 5-7% grower with a damaged growth story; below SYK's 18
+  target_return: 0.20
+  margin_of_safety: 0.35           # high risk
+  buy_price_override:
