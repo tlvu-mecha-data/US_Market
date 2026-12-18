@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ROST"
+name: "Ross Stores"
+industry: "retail"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # only loss of profit was the 2020 COVID closures; but margins fell 2021-23 and have not regained
+                           # pre-COVID levels, >50% of goods made in China (tariffs), US-only. MOS kept at the default 30%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (Webull fiscal year = year it ends; Ross calls the year ended 31 Jan 2026 'fiscal 2025') and quarters to Q3 FY2027 (31 Oct 2026). FY2026 net income ($2,145m), EPS ($6.61), sales, store count and tariff cost checked against Ross's own Q4 2025 results release (investors.rossstores.com, stored copy). Q2 2026 release for the $253m IEEPA tariff refund; Q3 2026 results and guidance from news (Benzinga via Webull). data.sec.gov structured data blocked from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Operating lease liabilities are NOT counted as debt because rent is already inside operating income. FY2027 GAAP EPS guide $8.75-8.84 includes a one-off ~$0.60/share IEEPA tariff refund; normalized owner earnings leave it out."
+
+market:
+  price: 198.21            # USD per share, close 2026-12-17 (Webull pre_close); $199.96 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 318.3  # Q3 FY2027 diluted average (Webull); 318.27m outstanding 31 Oct 2026
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 242
+  long_term_debt: 777
+  lease_liabilities: 0     # left out on purpose (rent already in EBIT)
+  cash: 4180
+  short_term_investments: 0
+  operating_cash_needed: 1000  # [Inference] ~4% of sales kept for seasonal holiday inventory build
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased less issued (cash flow).
+history:
+  - {year: 2017, revenue: 12867, net_income: 1118, dividends: 215, buybacks_net: 725, equity_end: 2748, d_and_a: 303, capex: 298, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 14135, net_income: 1363, dividends: 248, buybacks_net: 902, equity_end: 3049, d_and_a: 313, capex: 371, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 14984, net_income: 1587, dividends: 337, buybacks_net: 1109, equity_end: 3306, d_and_a: 330, capex: 414, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 16039, net_income: 1661, dividends: 370, buybacks_net: 1313, equity_end: 3359, d_and_a: 351, capex: 555, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 12532, net_income: 85, dividends: 101, buybacks_net: 154, equity_end: 3291, d_and_a: 364, capex: 405, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 18916, net_income: 1723, dividends: 405, buybacks_net: 682, equity_end: 4060, d_and_a: 361, capex: 558, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 18696, net_income: 1512, dividends: 431, buybacks_net: 974, equity_end: 4289, d_and_a: 395, capex: 654, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 20377, net_income: 1875, dividends: 455, buybacks_net: 974, equity_end: 4871, d_and_a: 419, capex: 763, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 21129, net_income: 2091, dividends: 489, buybacks_net: 1111, equity_end: 5509, d_and_a: 447, capex: 720, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 22751, net_income: 2145, dividends: 528, buybacks_net: 1105, equity_end: 6187, d_and_a: 509, capex: 819, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2400  # UNLEVERED. FY2027 revenue ~$25.5bn (nine months $18.53bn + Q4 at +6%) x 12.5% operating
+                                   # margin (pre-COVID 13.4-14.5%, FY2022-26 10.6-12.3%, TTM ex-refund 12.9%) = ~$3.19bn x
+                                   # (1 - 24.5% tax) = ~$2.41bn, rounded down. Tariff refund and interest income left out (cash
+                                   # counted in EV). SBC already a cost in SG&A. Capex above D&A (~$0.3-0.4bn) is new stores.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.08                 # [Inference] ~4-5% more stores a year (115 opening in FY2027 on 2,267) + 3-4% comps;
+                                   # EPS grew 9.9%/yr FY2017-26 with buybacks, net income 7.5%/yr
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # [Inference] ~20% of OE into new stores and DCs; rest to dividends and buybacks
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] Ross traded ~17-28x earnings over the decade; 20x is the low-middle
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
