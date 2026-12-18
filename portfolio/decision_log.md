@@ -203,3 +203,17 @@ Format:
   debt > 2.5× EBITDA for buybacks.
 - Review on: after the FY2026 10-K (~mid-Feb 2027), or if the price falls below ~$140.
 
+## 2026-12-18 — NDAQ — Watch
+- Price: $110.45 (Webull close 2026-12-17)  Buy price: **$34**  Intrinsic value: $50 base (bear $32, bull $67); 20%-return price $34
+- Thesis: Nasdaq is now mostly a recurring business: listings and data, Nasdaq-100 index licences ($1.16T of ETF assets),
+  and bank compliance/trading software (Verafin, AxiomSL, Calypso; FinTech ARR +18%). Trading is ~22% of net revenue. Net
+  revenue +12.9% a year 2019–25; non-GAAP margin 57%.
+- Against: growth largely bought (~$11B cash + $4.2B shares in acquisitions 2016–2025, Adenza ~$10B in 2023); debt $8.7B
+  (~2.4× EBITDA); retained test fails per share (17¢ GAAP / 14¢ non-GAAP 2020–25; 21¢ over 10 years); CEO pay $25M (246×).
+  EU antitrust probe open. Investor AB bought 200k shares at $79 in Feb 2026.
+- Why not now: 38× owner earnings (normalised $1.85B = average FY2025 and TTM of non-GAAP net income less capex above
+  depreciation, ~$40M recurring deal costs and $150M/yr bolt-ons). Expected −2% to +6% a year at today's price; the price needs
+  ~20% growth a year. Last choice among the exchanges (CME 29×, Cboe 34×).
+- What would prove me wrong: per-share owner earnings +15%/yr for two years with debt below 2× EBITDA (raise buy price);
+  another $5B+ acquisition or FinTech ARR growth below ~8% (cut it).
+- Review on: after the FY2026 10-K (~mid-Feb 2027).
