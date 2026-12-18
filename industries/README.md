@@ -40,7 +40,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `business_services` | Business services, waste and staffing | neutral | Operating | Waste and route-based services are steady local monopolies; staffing faces AI and cycles. |
 | `materials` | Chemicals, packaging, metals and mining | headwind | Operating | Commodity cycles and Chinese capacity; only low-cost producers earn their keep. |
 | `energy` | Oil, gas and pipelines | neutral | Operating | Cash rich now; long-term demand peak risk for oil. Pipelines are toll roads with contracts. |
-| `utilities` | Utilities (electric, gas, water) | tailwind | Operating | Data center and electrification demand lift power use after decades of flat demand. Regulated returns. |
+| `utilities` | Utilities (electric, gas, water) | tailwind | Operating | Confirmed 2026-12-18 for demand: data centres lift power use (EIA +3.1% in 2027), record $1.4T capex plans, PJM capacity at the price cap. But regulators cap returns near 9.8% on equity, so shareholders' gain is limited; affordability backlash and wildfires are the risks. |
 | `telecom_cable` | Telecom and cable | headwind | Operating | Saturated mobile market, cord-cutting, fixed wireless taking broadband share; heavy capex and debt. |
 | `media_entertainment` | Traditional media and entertainment | headwind | Operating | TV and print audiences shrink; streaming economics still unproven for most. |
 | `real_estate` | Real estate and REITs | neutral | Operating | Data center, industrial and cell tower REITs have tailwinds; office faces a headwind. |
