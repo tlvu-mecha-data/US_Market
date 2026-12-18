@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "UTMD"
+name: "Utah Medical Products, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # sales shrinking 4 years in a row (2022 $52.3m -> 2026E ~$36m); Filshie clip (tubal ligation) in decline, -33% in Q3 2026; lost two big customers (PendoTECH OEM, China BPM distributor); 4 Filshie lawsuits left, 2 trials in 2027; tiny, thinly traded stock; long-serving CEO, succession unclear
+tailwind: neutral          # medical devices is a tailwind industry, but UTMD's own niches (clip sterilization, NICU, BPM kits) are flat to shrinking
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); checked against UTMD's 8-K Q3 2026 release (2026-10-22) and 10-Q Q3 2026 read on sec.gov; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). 9M 2026 sales $25.9m (-12.2%), op margin 31.0%, EPS $2.54. Management sees FY2026 sales down close to 7%. Orion Medical Supplies (UK) bought end Aug 2026 for ~$5.0m. Tender offer expired 2026-10-27: 327,740 shares bought at $75 ($24.7m). No debt. Femcare intangible amortization ended Q1 2026."
+
+market:
+  price: 69.59             # USD per share, close 2026-12-17 (Webull pre_close; $69.60 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 2.85   # 2,849,541 outstanding 2026-11-12 (10-Q cover), after the October tender; options tiny
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), cash cut by the $24.7m October tender offer"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 60.5               # $85.2m at 9/30/26 (10-Q) less $24.7m paid in the tender (10-Q subsequent event)
+  short_term_investments: 0
+  operating_cash_needed: 2.0 # ~5% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. FY2025 revenue, net income and cash match the 10-K figures quoted in the Q3 2026 10-Q.
+# buybacks_net = minus Webull net stock issued. FY2017 net income includes a $6.1m US tax reform charge;
+# FY2018 includes a $3.2m gain on the same line (Webull "extra items"). 2019 capex line ($21.5m) is mostly a purchase of
+# intangibles (TODO: need 10-K 2019 to confirm what was bought).
+history:
+  - {year: 2016, revenue: 39.298, net_income: 12.128, dividends: 3.916, buybacks_net: 2.474,  equity_end: 69.244,  d_and_a: 2.833, capex: 3.302,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 41.414, net_income: 8.505,  dividends: 2.955, buybacks_net: -0.302, equity_end: 78.122,  d_and_a: 2.773, capex: 1.597,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 41.998, net_income: 18.555, dividends: 4.026, buybacks_net: 0.751,  equity_end: 88.992,  d_and_a: 2.956, capex: 0.402,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 46.904, net_income: 14.727, dividends: 4.112, buybacks_net: 0.115,  equity_end: 101.093, d_and_a: 6.844, capex: 21.54,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 42.178, net_income: 10.798, dividends: 4.116, buybacks_net: 6.618,  equity_end: 102.822, d_and_a: 7.170, capex: 0.860,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 49.054, net_income: 14.788, dividends: 11.465, buybacks_net: -0.560, equity_end: 107.138, d_and_a: 7.281, capex: 0.552,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 52.281, net_income: 16.473, dividends: 3.163, buybacks_net: 2.321,  equity_end: 114.254, d_and_a: 7.029, capex: 0.818,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 50.224, net_income: 16.635, dividends: 4.282, buybacks_net: -0.117, equity_end: 128.313, d_and_a: 6.315, capex: 0.639,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 40.903, net_income: 13.874, dividends: 4.260, buybacks_net: 19.578, equity_end: 117.427, d_and_a: 2.795, capex: 0.235,  sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 38.520, net_income: 11.286, dividends: 3.983, buybacks_net: 8.355,  equity_end: 119.268, d_and_a: 2.952, capex: 0.371,  sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 8.7  # UNLEVERED, operations only (cash added separately). FY2027E: sales ~$36m incl. Orion,
+                                  # operating margin ~31% -> ~$11.0m before tax; D&A ~ capex once Femcare amortization ended;
+                                  # 21% tax -> ~$8.7m. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.02               # [Guess] Filshie and NICU keep shrinking; Orion and new biopharma OEM customers offset part
+  growth_6_10: -0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0               # [Fact] pays out all earnings and more (dividends + buybacks + Oct 2026 tender)
+  holding_years: 5
+  exit_ev_oe: 10                  # [Guess] shrinking niche maker; ~10x operating owner earnings
+  target_return: 0.20
+  margin_of_safety: 0.35          # high risk (shrinking sales, litigation, tiny stock), below the 40% default since net cash is ~30% of the price
+  buy_price_override:

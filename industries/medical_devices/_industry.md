@@ -211,7 +211,8 @@ BAX (net losses in recent years [Fact: Webull]; TODO: need 10-K for causes), BDX
 | ABT | Watch (deep dive 2026-12-18) | $51 (price $103.69) | [research](ABT/research.md) |
 | LMAT | Watch (deep dive 2026-12-18) | $47 (price $78.37) | [research](LMAT/research.md) |
 | IRMD | Watch (deep dive 2026-12-18) | $38 (price $87.67) | [research](IRMD/research.md) |
-| RMD, BSX, DXCM, UFPT, UTMD | Queued for deep dive (Duet) | | |
+| UTMD | Watch (deep dive 2026-12-18) | $31 (price $69.59) | [research](UTMD/research.md) |
+| RMD, BSX, DXCM, UFPT | Queued for deep dive (Duet) | | |
 | INSP, TMDX, PODD, WST, EW | Later deep dive | | |
 | MDT, STE, GEHC, GMED, PEN, MMSI, ALGN, COO | Watch, not now | | |
 | BAX, BDX, ZBH | Too hard | | |
