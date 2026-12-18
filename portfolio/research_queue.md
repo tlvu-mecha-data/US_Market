@@ -163,7 +163,7 @@ below are free for whichever worker runs out first (rule 5).
 | 65c | MCK | healthcare_services | neutral | Duet | to do | Best drug distributor, high return on capital, buybacks; negative book (use owner earnings); ~62% fall needed | 2026-12-18 |
 | 65d | HCA | healthcare_services | neutral | Duet | to do | Best hospital operator, local No.1/2; ACA subsidy loss, Medicaid cuts; negative book; ~43% fall needed | 2026-12-18 |
 | 65e | DGX | healthcare_services | neutral | Duet | to do | Steadier lab (folder life_science_tools); slow growth; ~72% fall needed | 2026-12-18 |
-| 65f | UHS | healthcare_services | neutral | Duet | to do | Closest: P/E 7.6, ~13% fall needed; normalise for state supplemental payments (cut from 2028), behavioral lawsuits, family voting control | 2026-12-18 |
+| 65f | UHS | healthcare_services | neutral | Duet | in progress | Closest: P/E 7.6, ~13% fall needed; normalise for state supplemental payments (cut from 2028), behavioral lawsuits, family voting control | 2026-12-18 |
 | 65g | DVA | healthcare_services | neutral | Duet | to do | Berkshire ~45%; P/E 12, fast buybacks; flat patient counts, heavy debt; ~31% fall needed | 2026-12-18 |
 | 65h | ENSG | healthcare_services | neutral | Duet | to do | Small/mid: best compounder (nursing homes), ROE 15–23%, low debt; ~51% fall needed | 2026-12-18 |
 | 65i | EHC | healthcare_services | neutral | Duet | to do | Small/mid: rehab hospitals, ROE 27% (2025), EPS doubled since 2022; ~44% fall needed | 2026-12-18 |
