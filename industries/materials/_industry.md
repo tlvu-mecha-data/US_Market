@@ -6,6 +6,8 @@ Valuation type: Operating (EV / owner earnings)
 
 > Why headwind: Commodity cycles and Chinese capacity; only low-cost producers earn their keep. [Guess: first pass, confirm in the industry analysis]
 
+> Chemicals part studied 2026-12-18 (Duet): see `_chemicals.md`.
+
 ## 1. Industry economics
 
 - How the industry makes money:

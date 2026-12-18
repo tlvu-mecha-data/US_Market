@@ -1305,3 +1305,15 @@ Format:
 - Picks for deep dives (Duet rows 64a–64j): MCD, YUM, DPZ, CMG, TXRH, DRI, QSR, WING, BROS, ARCO. Only ARCO is near a rough buy price (~15% above); the rest need falls of 55–72%.
 - Watch not now: SBUX, EAT, YUMC, CAVA, SHAK, CAKE, LOCO, FWRG, PTLO. Too hard: PZZA, JACK, DIN, BLMN, CBRL, PLAY, SG, KRUS, RRGB, NDLS.
 - Doc: https://claude.ai/artifact/U4ABUP1SmLpNRGLizgWGEa; study in industries/restaurants_leisure/_industry.md.
+
+## 2026-12-18 — Chemicals (industry study, Duet) — headwind for commodity, neutral for gases/best specialty, 10 picks
+
+- Decision: commodity chemicals (DOW, LYB, CE, EMN, OLN, WLK, HUN, CC, TROX, ALB, FMC) → too hard/not now (same product,
+  price set by the highest-cost plant, most lost money in the latest year). Gases and the best specialty/coatings names are
+  neutral. Deep-dive picks in order: LIN, SHW, ECL, APD, RPM, PPG, NEU, then small/mid HWKN, BCPC, ODC.
+- None near a buy price on rough math (normal EPS, 60% paid out, 10 years, exit 14–18x): NEU ~8%/yr and RPM ~7%/yr closest;
+  most others 2–5%/yr.
+- Left out: WDFC (37x, kept test ~12c), IOSP (lumpy), SXT/KWR/ESI (low ROE), CBT (cyclical), AXTA (merging with AkzoNobel),
+  DD/IFF (break-ups, write-offs).
+- Numbers: Webull FY2020–FY2025/26 (SEC blocked from Duet); APD FY2026 from its 8-K. Study: `industries/materials/_chemicals.md`.
+- Plain-English doc: https://claude.ai/artifact/27bYbe3JugNh5WdCgaBKEh
