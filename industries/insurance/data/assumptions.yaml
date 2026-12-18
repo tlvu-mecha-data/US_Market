@@ -1,0 +1,28 @@
+# Insurance deep dives, 2026-12-18 (US_Market). Prices = Webull close 2026-12-17. BVPS = Webull book value per share (Q3 2026).
+# Insurers: type financial, two-stage EPS model (eps_normalized grows at g, payout = 1 - g/ROE). eps_normalized = normal ROE x BVPS
+# unless noted: we value on through-the-cycle underwriting, not on 2024-26 peak margins (soft market started 2025-26).
+# Brokers: type operating, EV / owner earnings BEFORE interest (all debt in EV); deal amortisation added back after tax;
+# a third of the 10-year average acquisition spend deducted as a recurring cost; organic growth only.
+PGR: {name: The Progressive Corporation, kind: ins, status: watch, risk: medium, price: 225.81, shares: 588, bvps: 59.56, roe: 0.25, eps: 14.0, g: 0.08, keep: 0.35, exit_pb: 3.5, mos: 0.30,
+  note: "TTM EPS $19.85 at a ~87 combined ratio; company target is 96. Normal EPS $14 [Inference] = ~23-25% ROE on today's book (10-yr avg ROE 27.5%, worst 4% in 2022). Book is low after $13.90 of 2025 dividends (special $13.50)."}
+CB: {name: Chubb Limited, kind: ins, status: watch, risk: low, price: 352.82, shares: 395, bvps: 191.43, roe: 0.135, eps: 25.0, g: 0.06, keep: 0.5, exit_pb: 1.6, mos: 0.25,
+  note: "TTM EPS $28.57; 10-yr avg ROE 11.8% (worst 6.4%), 2023-25 16-18%. Normal 13.5% x BVPS ~ $25.8, trimmed to $25 for softening rates. Berkshire Hathaway owns ~8% [Reference]."}
+TRV: {name: The Travelers Companies, Inc., kind: ins, status: watch, risk: medium, price: 377.51, shares: 206, bvps: 141.51, roe: 0.14, eps: 20.0, g: 0.05, keep: 0.4, exit_pb: 1.8, mos: 0.30,
+  note: "TTM EPS $38.16 after a light catastrophe year; 10-yr avg ROE 13.3% (worst 8.9%). Normal 14% x BVPS = $19.8 [Inference]."}
+ACGL: {name: Arch Capital Group Ltd., kind: ins, status: watch, risk: medium, price: 99.71, shares: 330, bvps: 70.44, roe: 0.15, eps: 10.5, g: 0.07, keep: 0.7, exit_pb: 1.6, mos: 0.30,
+  note: "TTM EPS $12.24; 10-yr avg ROE 16.3% (worst 7.5%), 2023-25 21-34% (hard market + tax asset in 2023). Normal 15% x BVPS = $10.6. Book value per share grew 14.6%/yr for 10 years."}
+RLI: {name: RLI Corp., kind: ins, status: watch, risk: low, price: 61.02, shares: 92, bvps: 18.49, roe: 0.20, eps: 3.70, g: 0.07, keep: 0.35, exit_pb: 3.0, mos: 0.25,
+  note: "TTM EPS $4.29; 10-yr avg ROE 22% (worst 7.5% in 2018); underwriting profit 30 years in a row [Reference: company]. Normal 20% x BVPS = $3.70."}
+KNSL: {name: Kinsale Capital Group, Inc., kind: ins, status: watch, risk: medium, price: 403.56, shares: 23.3, bvps: 85.25, roe: 0.24, eps: 20.5, g: 0.10, keep: 0.95, exit_pb: 3.5, mos: 0.30,
+  note: "TTM EPS $22.97; ROE 22-41% since 2019 (worst 11.8% in 2017). Normal 24% x BVPS = $20.5. E&S growth slowing in the soft market (2026) [Reference]."}
+PLMR: {name: Palomar Holdings, Inc., kind: ins, status: watch, risk: high, price: 167.52, shares: 27.0, bvps: 37.47, roe: 0.20, eps: 7.5, g: 0.12, keep: 0.9, exit_pb: 3.0, mos: 0.40,
+  note: "TTM EPS $7.99; ROE 13-27% 2021-25 (3% in 2020). Earthquake and Hawaii hurricane writer: one large quake can wipe a year's profit; 40% margin. Normal 20% x BVPS = $7.5."}
+MRSH: {name: Marsh McLennan Companies, Inc., kind: broker, status: watch, risk: low, price: 205.65, shares: 478, oe: 4900, g: 0.06, payout: 0.6, exit: 18, mos: 0.25,
+  bs: {short_term_debt: 0, long_term_debt: 19587, lease_liabilities: 0, cash: 2687, short_term_investments: 0, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 0},
+  note: "FY2025 operating income $6,223m + deal amortisation $549m = $6,772m; 2026 with McGriff full year ~ $7,300m [Inference] x 0.75 = $5,475m, less $570m (a third of the 10-yr avg $1.7bn/yr of acquisitions) = ~$4,900m. Fiduciary cash excluded. Debt FY2025 10-K."}
+AJG: {name: Arthur J. Gallagher & Co., kind: broker, status: watch, risk: medium, price: 275.30, shares: 257, oe: 2300, g: 0.06, payout: 0.6, exit: 18, mos: 0.30,
+  bs: {short_term_debt: 0, long_term_debt: 13513, lease_liabilities: 0, cash: 1396, short_term_investments: 0, operating_cash_needed: 500, minority_interest: 0, non_operating_assets: 0},
+  note: "FY2025 pretax $1,871m + interest $639m + deal amortisation ~$870m (TODO: need exact amortisation; D&A total $1,122m) = ~$3,380m; scaled ~+18% for AssuredPartners full year (closed Aug 2025) = ~$4,000m x 0.75 = $3,000m, less ~$700m/yr acquisitions = ~$2,300m [Inference]."}
+BRO: {name: Brown & Brown, Inc., kind: broker, status: watch, risk: medium, price: 71.37, shares: 333, oe: 1420, g: 0.05, payout: 0.6, exit: 17, mos: 0.30,
+  bs: {short_term_debt: 0, long_term_debt: 7613, lease_liabilities: 0, cash: 1079, short_term_investments: 0, operating_cash_needed: 300, minority_interest: 0, non_operating_assets: 0},
+  note: "2026 revenue ~ $7.2bn with Accession (closed Aug 2025) [Inference]; ~34% EBITDAC margin less depreciation = ~$2,430m pre-tax pre-amortisation x 0.75 = $1,820m, less $400m/yr acquisitions = ~$1,420m. Organic growth only 1.2% in Q3 2026 [Reference] -> growth 5%."}
