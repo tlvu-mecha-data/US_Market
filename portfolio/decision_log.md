@@ -451,3 +451,15 @@ Format:
   if insurance needs more capital or CPP disappoints.
 - Review on: FY2026 10-K and 2027 guidance (late Jan 2027). Plain-English doc: https://claude.ai/artifact/KHcFPAddUbN3eLpCNNwp3s
 
+
+## 2026-12-18 — Building products and construction: TT, LII, CSL, EME, FIX, WSO, IESC, STRL, IBP, AWI — Watch (industry study + lean deep dives, US_Market workspace)
+
+- Decision: all ten on Watch. Buy prices: TT $156, LII $175, CSL $144, EME $259, FIX $274, WSO $139, IESC $71, STRL $80,
+  IBP $81, AWI $81 (prices 2026-12-17: $390, $344, $397, $681, $1,210, $276, $183, $318, $209, $177).
+- Why: branded repair-and-replace products (HVAC, roofing, ceilings) and asset-light contractors earn high returns, but
+  contractors' margins tripled in the data-centre boom and HVAC makers are at record margins; on normal margins the best
+  expected returns are Lennox ~5.6% and Watsco ~3% a year. 13 names to the too hard pile.
+- Biggest risks: contractor margins reverting to 4–7%; residential HVAC and new-home slump lasting; data-centre pause.
+- What would prove me wrong: contractor margins holding near 10%+ through a slowdown → raise normal margins (buy prices
+  would roughly double for EME, FIX, IESC, STRL).
+- Review on: FY2026 10-Ks (Feb 2027), or any time a name falls 30%+.

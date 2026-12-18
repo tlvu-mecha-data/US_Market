@@ -1,0 +1,154 @@
+# Deep-dive assumptions, 2026-12-18. OE = normalised owner earnings BEFORE interest (debt is deducted in EV).
+# Normal margin = GAAP operating margin over a full cycle (SEC data, see _industry.md), never 2024-26 peaks.
+# Contractors (EME, FIX, IESC, STRL) had 4-7% margins for a decade and 10-16% in the data-centre boom: valued on 7-11%.
+# Prices: Webull close 2026-12-17.
+TT:
+  name: Trane Technologies plc
+  status: watch
+  risk: medium
+  price: 389.80
+  shares: 221.4
+  oe: 3000
+  oe_note: "[Inference] sales ~$22.0B x 16.5% normal operating margin (10y 11-19%, 2025 18.6%) x 0.80 = $2.90B + after-tax amortisation ~$0.14B; capex ~ depreciation."
+  bs: {short_term_debt: 293, long_term_debt: 3924, lease_liabilities: 0, cash: 1763, short_term_investments: 0, operating_cash_needed: 500, minority_interest: 23, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.8
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (debt $293m + $3,924m; cash is FY2025 $1,763m: TODO latest); Webull price"
+  notes: "Lean deep dive 2026-12-18. HVAC for commercial buildings and data centres (Trane), homes, and transport refrigeration (Thermo King)."
+LII:
+  name: Lennox International Inc.
+  status: watch
+  risk: medium
+  price: 343.69
+  shares: 34.5
+  oe: 640
+  oe_note: "[Inference] TTM sales $5.34B x 16% normal operating margin (10y 9-20%, TTM 19.2%) x 0.79 = $675m, less ~$35m capex above depreciation."
+  bs: {short_term_debt: 18, long_term_debt: 1370, lease_liabilities: 0, cash: 43, short_term_investments: 2, operating_cash_needed: 50, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.85
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $43m; debt from FY2025 10-K $1,388m: TODO latest); Webull price"
+  notes: "Lean deep dive 2026-12-18. Mostly US home HVAC sold through its own ~250 stores; stock -41% from its high."
+CSL:
+  name: Carlisle Companies Incorporated
+  status: watch
+  risk: medium
+  price: 397.48
+  shares: 39
+  oe: 720
+  oe_note: "[Inference] sales ~$5.0B x 18% normal operating margin (12-15% before 2022 as a conglomerate; 20-23% since as a roofing pure play) x 0.77 = $693m + after-tax amortisation $92m, less ~$65m capex above depreciation."
+  bs: {short_term_debt: 5, long_term_debt: 2887, lease_liabilities: 0, cash: 547, short_term_investments: 0, operating_cash_needed: 150, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.9
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (debt $2,892m, cash $547m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Commercial roofing membranes and insulation (Carlisle Construction Materials) and building envelope; ~70% re-roofing [Reference]."
+EME:
+  name: EMCOR Group, Inc.
+  status: watch
+  risk: medium
+  price: 681.35
+  shares: 44.2
+  oe: 1020
+  oe_note: "[Inference] TTM sales $18.2B x 7% normal operating margin (2015-22 3-5%, 2025 10.1%) x 0.73 = $931m + after-tax amortisation $92m; asset-light."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 775, short_term_investments: 0, operating_cash_needed: 400, minority_interest: 1, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.8
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $775m, no debt tag: TODO confirm debt and leases); Webull price"
+  notes: "Lean deep dive 2026-12-18. Largest US electrical and mechanical contractor; data centres and factories drove margins to records."
+FIX:
+  name: Comfort Systems USA, Inc.
+  status: watch
+  risk: medium
+  price: 1209.93
+  shares: 35.2
+  oe: 700
+  oe_note: "[Inference/Guess] sales ~$10.5B (FY2025 $9.1B + growth; TTM tag not clean) x 9% normal operating margin (2015-22 6-7%, 2025 14.4%) x 0.76 = $718m + after-tax amortisation $20m, less ~$40m capex above depreciation."
+  bs: {short_term_debt: 6, long_term_debt: 44, lease_liabilities: 0, cash: 2158, short_term_investments: 0, operating_cash_needed: 400, minority_interest: 0, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.8
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $2,158m, debt $50m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Mechanical (HVAC, plumbing) and electrical contractor; modular building for data centres; stock -42% from its high."
+WSO:
+  name: Watsco, Inc.
+  status: watch
+  risk: low
+  price: 276.32
+  shares: 40.7
+  oe: 460
+  oe_note: "[Inference] TTM sales $7.39B x 9% normal operating margin (10y 7.7-11.4%) x 0.76 = $506m, less ~$46m share of the Carrier joint ventures' partners (minority interest)."
+  bs: {short_term_debt: 0, long_term_debt: 479, lease_liabilities: 0, cash: 499, short_term_investments: 150, operating_cash_needed: 150, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.9
+  exit: 17
+  mos: 0.25
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $499m + $150m investments; debt from FY2025 $479m); Webull price. Shares = net income / diluted EPS (class A + B)."
+  notes: "Lean deep dive 2026-12-18. Largest US HVAC distributor (~700 branches); replacement demand ~ 80%+ of sales [Reference]. Filed in business_services; studied here."
+IESC:
+  name: IES Holdings, Inc.
+  status: watch
+  risk: high
+  price: 183.33
+  shares: 40.4
+  oe: 275
+  oe_note: "[Inference] FY2026 (Sept) sales $4.48B x 8% normal operating margin (FY2016-22 2.5-5.6%, FY2026 13.5%) x 0.75 = $269m + after-tax amortisation $12m, less ~$5m capex above depreciation."
+  bs: {short_term_debt: 35, long_term_debt: 0, lease_liabilities: 0, cash: 155, short_term_investments: 0, operating_cash_needed: 100, minority_interest: 6, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.7
+  exit: 14
+  mos: 0.40
+  source: "SEC EDGAR companyfacts (FY2026 10-K, year to 30 Sep 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18. Electrical contractor (data centres, homes) and switchgear maker; controlled by Tontine (Jeffrey Gendell, ~55%+) [Reference]: minority holders have little say. Stock -55% from its high."
+STRL:
+  name: Sterling Infrastructure, Inc.
+  status: watch
+  risk: high
+  price: 318.27
+  shares: 31.1
+  oe: 240
+  oe_note: "[Inference] sales ~$2.9B x 11% normal operating margin (2015-19 -2% to 4%, 2025 16.3%) x 0.76 = $242m + after-tax amortisation $19m, less ~$10m minority and ~$10m capex above depreciation."
+  bs: {short_term_debt: 0, long_term_debt: 95, lease_liabilities: 0, cash: 217, short_term_investments: 0, operating_cash_needed: 80, minority_interest: 47, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.7
+  exit: 14
+  mos: 0.40
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $217m, debt $95m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Site preparation for data centres and factories (E-Infrastructure), roads, home foundations; stock -69% from its high."
+IBP:
+  name: Installed Building Products, Inc.
+  status: watch
+  risk: medium
+  price: 209.39
+  shares: 27
+  oe: 275
+  oe_note: "[Inference] TTM sales $3.0B x 11% normal operating margin (10y 7-13%) x 0.75 = $248m + after-tax amortisation $31m; capex ~ depreciation."
+  bs: {short_term_debt: 34, long_term_debt: 1020, lease_liabilities: 0, cash: 416, short_term_investments: 0, operating_cash_needed: 100, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.85
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (debt $1,054m, cash $416m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Installs insulation, gutters, shower doors in new US homes; follows housing starts."
+AWI:
+  name: Armstrong World Industries, Inc.
+  status: watch
+  risk: medium
+  price: 176.81
+  shares: 42.3
+  oe: 335
+  oe_note: "[Inference] TTM sales $1.67B x 25% normal operating margin (10y 20-31%) x 0.76 = $318m + after-tax amortisation $20m; capex ~ depreciation."
+  bs: {short_term_debt: 10, long_term_debt: 459, lease_liabilities: 0, cash: 71, short_term_investments: 0, operating_cash_needed: 50, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.85
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (debt $470m, cash $71m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Ceiling tiles and grid (with WAVE JV) and architectural specialties; ~70% renovation [Reference]. Filed in materials; studied here."
