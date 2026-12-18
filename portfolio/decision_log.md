@@ -650,3 +650,15 @@ Format:
 - What would prove me wrong: if $18B at 36% is the new normal (OE ~$6.6B), the 20%-price is still only ~$85.
 - Review on: Q2 FY2027 results (late Jan 2027) and any new China export rule.
 - Plain-English doc: https://claude.ai/artifact/53Tmx4W6zMrM6Gj5LEJLKY
+
+## 2026-12-18 — LRCX — Watch
+- Price: $199.65 (Webull close 2026-12-17; $189.46 intraday 2026-12-18)  Buy price: **$103**  Intrinsic value: $155; after 30% MOS $109; 20%-return price $103 (bear ~$69, bull ~$131)
+- Thesis: etch leader and strong number two in deposition; service business ~$2.5B a quarter (+40%); no loss year FY2017–26,
+  worst profit fall 17%; net margin 21–31%; ROE on start equity 34–76% (5-year avg 66%, buyback-inflated; ~50% on debt + equity);
+  retained test 99c (FY2021→26); pays out ~90% of profit; diluted shares −22% since FY2019.
+- Why only Watch: Dec-quarter guide implies ~$34B a year vs $23B in FY2026 and a ~$24B trend; 2027 WFE guided >$200B. Valued on
+  normal OE ~$7.5B ($27B × 28%) = EV/OE 33×; expected ~3.8% a year at $199.65.
+- Risks: memory 46% of systems sales; China 35% of Q1 FY2027 sales (export rules, MATCH Act servicing ban); stock −55% from its
+  ~$433 June high on the AI selloff, but still priced for the boom.
+- What would prove me wrong: $30B+ revenue at ~30% net margin holding through 2028 (buy toward ~$130).
+- Review on: Q2 FY2027 results (late Jan 2027), China share, MATCH Act. Plain-English doc: https://claude.ai/artifact/DkogNWAV4hJp63TZorHvPs
