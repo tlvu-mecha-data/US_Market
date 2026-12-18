@@ -235,7 +235,7 @@ INIO, EROC, ACCV) not studied.
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
 | HUBB | **Watch** (deep dive 2026-12-18) | $120 | [research](HUBB/research.md) |
-| ETN | Suggested deep dive (2) | | |
+| ETN | **Watch** (deep dive 2026-12-18): great franchise at record margins; normal owner earnings ~$4.9B, EV/OE 31× | **$115** | [ETN/research.md](ETN/research.md) |
 | POWL | Watch (deep dive 2026-12-18) | $50.62 | [research](POWL/research.md) |
 | VRT, GEV | Later deep dive | | |
 | AYI, NVT, ENS, PLPC, FPS, GNRC | Watch, not now | | |
