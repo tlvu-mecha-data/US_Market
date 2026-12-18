@@ -131,7 +131,7 @@ below are free for whichever worker runs out first (rule 5).
 | 62e | ~~ROST~~ | retail | neutral | Duet | done | Done 2026-12-18: Watch, buy price $110 ($198.21; ~7%/yr; 44c per $1 retained) | 2026-12-18 |
 | 62f | ~~ULTA~~ | retail | neutral | Duet | done | Done 2026-12-18: Watch, buy price $362 (intrinsic $521; price $620.21 close 12-17). Largest US beauty chain, no long-term debt, ROE 36–81% on start equity, 75c per $1 retained FY2017–26 (pass) but profit flat FY2023–26 (SG&A up); EV/OE 22×, ~7%/yr expected; Target shop-in-shops ended Aug 2026, Space NK bought for $387M; review on fiscal 2026 results (Mar 2027) | 2026-12-18 |
 | 62g | WSM | retail | neutral | Duet | in progress | Margin 13.5%, ROA 22%, 33% below high; tariff and furniture-cycle test | 2026-12-18 |
-| 62h | TSCO | retail | neutral | Duet | queued | Needs-based rural chain, 35% below high | 2026-12-18 |
+| 62h | TSCO | retail | neutral | Duet | in progress | Needs-based rural chain, 35% below high | 2026-12-18 |
 | 62i | BOOT | retail | neutral | Duet | queued | Small/mid: EPS +34%/yr, little debt, P/E 17; western-fashion risk | 2026-12-18 |
 | 62j | ~~BKE~~ | retail | neutral | Duet | done | Done 2026-12-18: Watch, buy price $35 ($39.81 close 2026-12-17, ~15.6%/yr now); pays out ~100%, no debt; risk: post-COVID margins | 2026-12-18 |
 | 62k | WINA | retail | neutral | Duet | queued | Small: royalty franchisor (resale stores), ~50% margins; set a price | 2026-12-18 |
