@@ -1,0 +1,156 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "IRMD"
+name: "IRADIMED CORPORATION"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # one niche (MRI-safe pumps and monitors); 3870 pump ramp limited by production; founder-CEO (inventor) with no named successor, selling steadily under a 10b5-1 plan; small company; 2014-2017 FDA warning letter history
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); checked against iRadimed's Q3 2026 earnings release (2026-10-30), 10-K FY2025 (via Boardroom Alpha summary) and 10-Q Q3 2017 read on sec.gov; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 guide: revenue $91.6-93.1m, GAAP EPS $1.90-1.94, non-GAAP $2.07-2.11; Q4 guide $25.0-26.5m (~$100m run rate). Management: 2027 revenue growth upper teens, gross margin 77-78%. Special dividend $1.00 declared 2026-12-14 (record 12-28, paid 2027-01-11)."
+
+market:
+  price: 87.67             # USD per share, close 2026-12-17 (Webull daily bar; ~89.97 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 12.88  # Q3 2026 diluted weighted average (Webull, matches release); 12.79m outstanding
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 63.3
+  short_term_investments: 0
+  operating_cash_needed: 2.0 # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements; FY2025 revenue, operating income and net income match the 10-K summary.
+# buybacks_net = minus Webull net stock issued (negative = net issuance from options).
+# 2016 revenue lifted by pump orders held back during the 2014-2016 FDA warning letter (3860+ with DERS cleared 2016-12-15); 2017 fell 29%.
+# 2017 net income includes -$0.47m one-off item; 2020 includes +$0.8m one-off item and a COVID drop in MRI scans.
+history:
+  - year: 2017
+    revenue: 23.082
+    net_income: 0.500
+    dividends: 0
+    buybacks_net: 1.742
+    equity_end: 32.931
+    d_and_a: 1.309
+    capex: 0.825
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2018
+    revenue: 30.439
+    net_income: 6.303
+    dividends: 0
+    buybacks_net: -1.239
+    equity_end: 41.946
+    d_and_a: 1.105
+    capex: 0.265
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2019
+    revenue: 38.517
+    net_income: 9.631
+    dividends: 0
+    buybacks_net: -2.493
+    equity_end: 55.524
+    d_and_a: 1.242
+    capex: 0.486
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2020
+    revenue: 31.717
+    net_income: 1.369
+    dividends: 0
+    buybacks_net: -1.730
+    equity_end: 61.385
+    d_and_a: 1.339
+    capex: 0.637
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 41.815
+    net_income: 9.325
+    dividends: 0
+    buybacks_net: -0.623
+    equity_end: 72.174
+    d_and_a: 1.407
+    capex: 0.742
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 53.303
+    net_income: 12.828
+    dividends: 12.559
+    buybacks_net: -0.147
+    equity_end: 73.673
+    d_and_a: 0.671
+    capex: 1.875
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 65.562
+    net_income: 17.193
+    dividends: 13.223
+    buybacks_net: -0.177
+    equity_end: 71.420
+    d_and_a: 0.765
+    capex: 8.007
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 73.242
+    net_income: 19.234
+    dividends: 13.677
+    buybacks_net: -0.030
+    equity_end: 86.819
+    d_and_a: 0.818
+    capex: 8.817
+    sbc:
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 83.814
+    net_income: 22.480
+    dividends: 15.040
+    buybacks_net: 0
+    equity_end: 94.618
+    d_and_a: 1.166
+    capex: 8.421
+    sbc: 2.9
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 23   # UNLEVERED (net cash). FY2026 operating income ~$30.4m (9 months $21.8m + Q4 ~$8.6m at guide; stock pay ~$3m already a cost)
+                                  # + D&A ~$1.5m - maintenance capex ~$2m = ~$30m before tax; 24% tax -> ~$23m. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.14                # [Guess] 2027 guide upper teens (3870 replacing ~13,100 old pump channels at ~23-25% higher price, disposables pull-through); slows once the swap is done
+  growth_6_10: 0.07
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80              # [Inference] regular + special dividends took ~70% of profit 2022-2025; little capital needed
+  holding_years: 5
+  exit_ev_oe: 22                  # [Guess] near-monopoly niche, net cash, ~10% grower after the swap; below today's ~46x
+  target_return: 0.20
+  margin_of_safety: 0.30          # medium risk
+  buy_price_override:

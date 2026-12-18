@@ -774,3 +774,15 @@ Format:
 - What would prove me wrong: if $24B at 37% is the new normal (OE ~$9.1B), the 20%-price is still only ~$138.
 - Review on: Q4 2026 results and 2027 capex guide (late Jan 2027); any Chinese anti-dumping ruling.
 - Plain-English doc: https://claude.ai/artifact/4QmriYaZ2FFgW3uF8Xfa1e
+
+## 2026-12-18 — IRMD — Watch
+- Price: $87.67 (Webull close 2026-12-17)  Buy price: **$38**  Intrinsic value: $54; after 30% margin $38; 20%-return price $41 (18% growth, 28x exit: ~$58)
+- Thesis: only non-magnetic IV pump for MRI rooms plus MRI-safe monitors and disposables; no debt, ~$63m cash; sales $32m → $84m
+  (2016–25), op. margin 31% (2025); ROE on start equity 23–27% (2023–25), ~50–60% on the operating business; retained test
+  46 cents (2019–25), 33 cents per share (2016–25), passes. New 3870 pump (~$25k a channel) replacing ~13,100 installed channels.
+- Why only Watch: ~46x unlevered owner earnings (~$23m, 2.2% yield); expected ~1% a year at $88.
+- Risks: one niche; 3870 output held below orders (2026 guide top cut Oct 2026); 2014–2017 FDA warning letter history; founder
+  Roger Susi (inventor, CEO) with no named successor, trust selling weekly under a 10b5-1 plan.
+- What would prove me wrong: quality/FDA issue on the 3870, a real competitor pump, founder exit without a plan.
+- Review on: FY2026 results and 2027 guidance (Feb 2027), 3870 production rate.
+- Plain-English doc: https://claude.ai/artifact/C1SRuA2tDnTRcsyu7B7Tvu
