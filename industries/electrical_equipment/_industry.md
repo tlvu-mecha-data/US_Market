@@ -236,7 +236,7 @@ INIO, EROC, ACCV) not studied.
 |---|---|---|---|
 | HUBB | **Watch** (deep dive 2026-12-18) | $120 | [research](HUBB/research.md) |
 | ETN | Suggested deep dive (2) | | |
-| POWL | Suggested deep dive (3) | | |
+| POWL | Watch (deep dive 2026-12-18) | $50.62 | [research](POWL/research.md) |
 | VRT, GEV | Later deep dive | | |
 | AYI, NVT, ENS, PLPC, FPS, GNRC | Watch, not now | | |
 | EMR, WWD, LFUS, FELE | Belong to other industries | | |

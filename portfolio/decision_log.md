@@ -299,3 +299,12 @@ Format:
 - What would prove me wrong: margins hold >20% through a data-centre slowdown and debt falls below 2× → raise the buy price.
   Too hard if NSI is written down or another large debt-funded deal follows.
 - Review on: FY2026 10-K (mid-Feb 2027).
+## 2026-12-18 — POWL — Watch
+- Price: $165.72 (2026-12-17)  Buy price: $50.62  Intrinsic value: $84.36 (bear $60, bull $118)
+- Thesis (3 lines): debt-free maker of custom switchgear and power rooms riding LNG, grid and data-centre demand; FY2026 orders
+  $2.6B, backlog $2.7B, ROE 34–43% FY2024–26. But margins were 0–4% for FY2015–22, so valued on normal 15% operating margin
+  (owner earnings ~$150m vs EV $5.6B, 37x). Expected return at today's price about −10% a year (bull −2%).
+- Biggest risk: buying peak earnings; the LNG and data-centre waves end and margins fall back.
+- What would prove me wrong: margins staying above 15% through a slowdown (would raise normal earnings), or orders keep
+  growing with book-to-bill above 1.0x for years.
+- Review on: 2027-05-15 (after Q2 FY2027 results)
