@@ -1356,3 +1356,16 @@ Format:
 - Review on: Q4 2026 results and 2027 guidance (Feb 2027), or price near $75-115.
 - Numbers: Webull, checked against Q3 2026 results/call, Q4 2025 call, 2026 proxy, 8-K 2026-02-26. Write-up `industries/healthcare_services/UHS/research.md`.
 - Plain-English doc: https://claude.ai/artifact/ESf4LE2akxNitzbindw88T
+
+## 2026-12-18 — SCI — Watch
+- Price: $72.58 (Webull close 2026-12-17)  Buy price: **$32.50**  Intrinsic value: $64; after 30% MOS $44.50; 20%-return price $32.49
+- Thesis: largest US funeral home and cemetery owner (~1,900 locations); demand certain, revenue per service +3%/yr; ~$18B
+  preneed backlog; net margin ~13%; ROE on start equity 22–46% since 2017 (small equity after buybacks).
+- Retained test: ~15c per $1 per share 2016–25 (fails); ~7c 2020–25; company totals n/a (paid out 107% of profit 2021–25).
+- Why only Watch: 18.6× unlevered owner earnings (~$810M); expected ~8%/yr at $72.58. Slow growth (2026 guide cut on volumes),
+  debt $5.2B (~3.8× EBITDA) partly funding buybacks, $7.6B preneed trusts exposed to markets, cremation mix.
+- Method: EV/owner earnings; growth 5% then 5%, payout 90%, exit 17×, MOS 30% (medium risk). Numbers from Webull, checked against
+  the Q3 2026 release (SEC data service blocked from Duet).
+- What would prove me wrong: funeral volumes turning up with the baby-boomer wave and preneed backlog lifting EPS growth to 8%+
+  (higher), or a market fall hitting trust income / higher rates on refinancing (lower).
+- Review on: FY2026 10-K (mid-Feb 2027). Plain-English doc: https://claude.ai/artifact/3iPy9qAKYrDP7Ht6qcFQsA

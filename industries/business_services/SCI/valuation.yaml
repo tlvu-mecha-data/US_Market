@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SCI"
+name: "Service Corporation International"
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # steady demand, but debt ~3.8x EBITDA, $7.6B of preneed/cemetery trusts tied to markets, volumes soft, fails 20c test; MOS 30%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; 2026 figures checked against SCI's Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, 2026-10-28). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Calendar fiscal year. Q3 2026 (30 Sep 2026): debt 5,173 (195 current + 4,978 long-term), cash 173, shares outstanding 136.05m. 2026 guide: adjusted EPS $3.94-4.04, adjusted operating cash flow $1,055-1,115m, maintenance capex $335m, adjusted free cash flow ~$750m."
+
+market:
+  price: 72.58             # USD per share, close 2026-12-17 (Webull daily bar)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 137.2  # Q3 2026 weighted-average diluted (8-K); 136.05m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 195
+  long_term_debt: 4978
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 (finance leases already in debt)
+  cash: 173
+  short_term_investments: 0
+  operating_cash_needed: 90    # ~2% of sales
+  minority_interest: 1
+  non_operating_assets: 0      # preneed/cemetery trusts (~$7.6B) are matched by deferred revenue and care-fund liabilities; not counted as spare assets
+
+# history: Webull annual statements. Net income = GAAP. dividends = cash paid.
+# buybacks_net = net stock repurchased less issued (cash flow statement).
+history:
+  - {year: 2016, revenue: 3031, net_income: 177, dividends: 98, buybacks_net: 210, equity_end: 1093, d_and_a: 245, capex: 193, sbc: , interest_expense: 162, other_adjustments: 0}
+  - {year: 2017, revenue: 3095, net_income: 401, dividends: 109, buybacks_net: 166, equity_end: 1409, d_and_a: 249, capex: 215, sbc: , interest_expense: 169, other_adjustments: 0}
+  - {year: 2018, revenue: 3190, net_income: 431, dividends: 124, buybacks_net: 253, equity_end: 1642, d_and_a: 248, capex: 250, sbc: , interest_expense: 182, other_adjustments: 0}
+  - {year: 2019, revenue: 3231, net_income: 370, dividends: 131, buybacks_net: 89, equity_end: 1823, d_and_a: 247, capex: 240, sbc: , interest_expense: 186, other_adjustments: 0}
+  - {year: 2020, revenue: 3512, net_income: 516, dividends: 137, buybacks_net: 490, equity_end: 1753, d_and_a: 258, capex: 222, sbc: , interest_expense: 163, other_adjustments: 0}
+  - {year: 2021, revenue: 4143, net_income: 803, dividends: 147, buybacks_net: 515, equity_end: 1909, d_and_a: 277, capex: 304, sbc: , interest_expense: 151, other_adjustments: 0}
+  - {year: 2022, revenue: 4109, net_income: 565, dividends: 160, buybacks_net: 633, equity_end: 1673, d_and_a: 288, capex: 370, sbc: , interest_expense: 172, other_adjustments: 0}
+  - {year: 2023, revenue: 4100, net_income: 537, dividends: 168, buybacks_net: 521, equity_end: 1541, d_and_a: 311, capex: 362, sbc: , interest_expense: 239, other_adjustments: 0}
+  - {year: 2024, revenue: 4186, net_income: 519, dividends: 174, buybacks_net: 197, equity_end: 1678, d_and_a: 328, capex: 389, sbc: , interest_expense: 258, other_adjustments: 0}
+  - {year: 2025, revenue: 4309, net_income: 543, dividends: 184, buybacks_net: 432, equity_end: 1638, d_and_a: 340, capex: 389, sbc: , interest_expense: 255, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 810   # UNLEVERED. Built in research.md §6: levered owner earnings ~$620m
+                                   # (operating cash flow less maintenance capex: FY2024 ~$615m, FY2025 ~$613m; 2026 guide
+                                   # ~$750m helped by preneed cash timing, so not used in full; GAAP net income $543m FY2025,
+                                   # ~$547m 2026 guide) + after-tax interest ~$195m (~$258m x (1 - 24.5%)).
+                                   # SBC already inside operating income (TODO: amount from 10-K).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.05                 # [Inference] price ~+3%/yr, flat-to-slightly-up volumes, preneed backlog ~$18B turning into revenue, small acquisitions
+  growth_6_10: 0.05                # [Inference] baby-boomer deaths rise through the 2030s; cremation mix keeps revenue per case in check
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # [Fact-based] FY2021-25 dividends + net buybacks ~ 100%+ of net income; debt funds part
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] SCI's usual range ~15-20x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
