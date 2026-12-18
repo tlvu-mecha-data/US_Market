@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Utilities are valued with the earnings / P/B model (type financial): a regulator sets the return on book equity,
+# so value follows ROE on book, like a bank (industries/utilities/_industry.md section 2).
+
+ticker: "AWR"
+name: "American States Water Company"
+industry: "utilities"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: low
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts; AWR 10-K FY2025; Q3 2026 results (8-K Nov 2026); Webull price"
+notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): 15%. See research.md."
+
+market:
+  price: 89.52            # USD per share, close 2026-12-17 (Webull)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 39
+
+# history: SEC EDGAR companyfacts via industries/utilities/data/yearly_2026-12-18.csv.
+#   buybacks_net = buybacks - stock issued (negative = net new shares sold)
+history:
+  - {year: 2014, revenue: 466, net_income: 61, dividends: 32, buybacks_net: 16, equity_end: 507}
+  - {year: 2015, revenue: 459, net_income: 60, dividends: 33, buybacks_net: 72, equity_end: 466}
+  - {year: 2016, revenue: 436, net_income: 60, dividends: 33, buybacks_net: 0, equity_end: 494}
+  - {year: 2017, revenue: 441, net_income: 69, dividends: 36, buybacks_net: -1, equity_end: 530}
+  - {year: 2018, revenue: 437, net_income: 64, dividends: 39, buybacks_net: -1, equity_end: 558}
+  - {year: 2019, revenue: 474, net_income: 84, dividends: 43, buybacks_net: -1, equity_end: 602}
+  - {year: 2020, revenue: 488, net_income: 86, dividends: 47, buybacks_net: 0, equity_end: 642}
+  - {year: 2021, revenue: 499, net_income: 94, dividends: 52, buybacks_net: 0, equity_end: 686}
+  - {year: 2022, revenue: 492, net_income: 78, dividends: 56, buybacks_net: 0, equity_end: 710}
+  - {year: 2023, revenue: 596, net_income: 125, dividends: 61, buybacks_net: 0, equity_end: 776}
+  - {year: 2024, revenue: 595, net_income: 119, dividends: 67, buybacks_net: -89, equity_end: 920}
+  - {year: 2025, revenue: 658, net_income: 130, dividends: 75, buybacks_net: -67, equity_end: 1046}
+
+financial:
+  bvps: 28.83              # [Fact] latest book value per share (Webull, last 10-Q)
+  sustainable_roe: 0.13     # [Inference] see research.md section 4
+  retention: 0.45          # [Inference] share of profit kept (1 - dividend payout)
+  eps_normalized: 3.65      # [Inference] TTM Q3 2026 adjusted EPS ~$3.69 (FY2025 $3.37 + 9M 2026 $2.86 - 9M 2025 $2.54)
+  growth_1_5: 0.06            # [Guess] see research.md section 5
+  growth_6_10:                    # blank -> halfway to terminal
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.55             # [Guess] about 17x year-5 earnings (utilities' long-run average; 20x for water, 14x for CEG)
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25

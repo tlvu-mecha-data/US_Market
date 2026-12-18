@@ -340,9 +340,9 @@ TXNM (Blackstone, $61.25 cash), WTRG (by American Water, in shares), D (merging 
 |---|---|---|---|
 | NEE | Deep dive suggested (1st) | — | this file |
 | WEC | Deep dive suggested (2nd) | — | this file |
-| ATO | Deep dive suggested (3rd, mid-size) | — | this file |
-| AWR | Deep dive suggested (4th, small) | — | this file |
-| CEG | Deep dive later (cyclical power producer) | — | this file |
+| ATO | Watch (deep dive 2026-12-18) | $66.14 | [ATO/research.md](ATO/research.md) |
+| AWR | Watch (deep dive 2026-12-18) | $32.92 | [AWR/research.md](AWR/research.md) |
+| CEG | Watch (deep dive 2026-12-18) | $62.86 | [CEG/research.md](CEG/research.md) |
 | CMS, SO, AWK, NJR, IDA | Watch, not now (compare after the deep dives) | — | this file |
 | D, TXNM, WTRG | Being acquired | — | this file |
 | ES, PPL, AVA, SWX, UGI, ORA, CWEN, POR, PNW | Rejected for now (poor returns) | — | this file |
