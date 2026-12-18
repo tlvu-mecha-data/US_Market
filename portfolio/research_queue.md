@@ -99,6 +99,7 @@ below are free for whichever worker runs out first (rule 5).
 | 51n | ~~NVEC~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $35 (intrinsic $50 incl. ~$9/share cash; price $83.12). Operating margin 60–67% every year, no debt, ROE 26% avg on equity that is ~75% cash; sales flat 10 years ($28M→$26M), dividends 117% of earnings so cash fell $85M→$44M (cut likely if sales stay flat); record H1 FY2027 +36% then Sep qtr −8%; new CEO Aug 2026; review on Q3 FY2027 (late Jan 2027) | 2026-12-18 |
 | 51o | ADI | semiconductors | tailwind | Duet | running | Big analog/mixed-signal; ROE low from Maxim goodwill; set a price | 2026-12-18 |
 | 51p | QCOM | semiconductors | tailwind | Duet | in progress | Big phone-chip and patent-licensing name; set a price | 2026-12-18 |
+| 51q | NXPI | semiconductors | tailwind | Duet | in progress | Big auto/industrial chip maker (NXP); set a price | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
