@@ -1137,3 +1137,14 @@ Format:
 - What would prove me wrong: growth near 12%/yr for a decade with the multiple holding ~25× (20%-price then ~$95-100).
 - Review on: FY2027 results (late Feb 2027) or price under ~$90. Numbers: Webull, checked vs Q3 FY2027 8-K.
 - Plain-English doc: https://claude.ai/artifact/RXHgBYAPmJY6HqwEzDpT6Y
+
+## 2026-12-18 — JBHT (J.B. Hunt Transport Services): Watch, buy price $86
+
+- Decision: **Watch**. Buy price $86 (intrinsic value $136 less 30% = $95; 20%-a-year price $86). Price $219.34 (Webull close
+  2026-12-17), expected return ~0% a year, EV/OE 31.3x on $700m normal owner earnings.
+- Quality: #1 US intermodal, never a loss, modest debt ($1.12B). ROE 20-31% in good years, 14-15% in 2024-25. Fails the
+  retained earnings test: ~7c per $1 (repo formula 2020-25), ~6c per share 2017-25; ~$3.0B capex above depreciation since
+  2017 added only ~$180m of after-tax operating profit.
+- Main risks: price; driver costs (Sep 16, 2026 warning, stock -10%, law-firm investigation only); UNP-NSC rail merger.
+- Numbers: Webull, FY2025 and Q3 2026 checked against company releases. Write-up `industries/transportation/JBHT/research.md`.
+- Plain-English doc: https://claude.ai/artifact/6EY5BXPT1vz4eVaA4zREos

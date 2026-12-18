@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "JBHT"
+name: "J.B. Hunt Transport Services"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # intermodal leader with modest debt; freight is cyclical, margins thin (7-9%), returns on new capital low
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and Q4 2025-Q3 2026. FY2025 checked against J.B. Hunt's Q4/FY2025 release (2026-01-15, Business Wire): revenue $12.00B, operating income $865.1M, net earnings $598.3M, EPS $6.12, debt $1.47B, cash $17.3M, buybacks ~$923M (6.3M shares) - match. Q3 2026 checked against 8-K Ex. 99.1 (sec.gov, Oct 2026): revenue $3.68B, operating income $247.1M, net earnings $172.4M, EPS $1.82, debt ~$1.12B, cash $3.75M - match. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the ~$309M one-off tax-reform gain (reported $686M, normal ~$377M). Capex shown is gross; proceeds from equipment sales are not netted (net capex 2025 ~$575M per release). Maintenance capex = D&A (trucks, containers, chassis wear out). SBC inside net income; exact figure TODO (10-K cash flow)."
+
+market:
+  price: 219.34            # close 2026-12-17 (Webull pre_close, read 2026-12-18 ~11:00 ET; intraday $222.26)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 94.65  # Q3 2026 diluted weighted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1124
+  lease_liabilities: 0     # TODO: operating lease liability from 10-K note
+  cash: 4
+  short_term_investments: 0
+  operating_cash_needed: 4
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 6555, net_income: 432, dividends: 99, buybacks_net: 267, equity_end: 1414, d_and_a: 362, capex: 638, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2017, revenue: 7190, net_income: 377, dividends: 101, buybacks_net: 198, equity_end: 1839, d_and_a: 384, capex: 527, sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2018, revenue: 8615, net_income: 490, dividends: 105, buybacks_net: 170, equity_end: 2101, d_and_a: 436, capex: 996, sbc: , interest_expense: 40, other_adjustments: 0}
+  - {year: 2019, revenue: 9165, net_income: 516, dividends: 112, buybacks_net: 292, equity_end: 2267, d_and_a: 499, capex: 854, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2020, revenue: 9637, net_income: 506, dividends: 114, buybacks_net: 119, equity_end: 2600, d_and_a: 527, capex: 739, sbc: , interest_expense: 47, other_adjustments: 0}
+  - {year: 2021, revenue: 12168, net_income: 761, dividends: 124, buybacks_net: 180, equity_end: 3118, d_and_a: 557, capex: 948, sbc: , interest_expense: 46, other_adjustments: 0}
+  - {year: 2022, revenue: 14814, net_income: 969, dividends: 167, buybacks_net: 331, equity_end: 3667, d_and_a: 645, capex: 1541, sbc: , interest_expense: 50, other_adjustments: 0}
+  - {year: 2023, revenue: 12830, net_income: 728, dividends: 174, buybacks_net: 197, equity_end: 4104, d_and_a: 738, capex: 1862, sbc: , interest_expense: 58, other_adjustments: 0}
+  - {year: 2024, revenue: 12087, net_income: 571, dividends: 176, buybacks_net: 550, equity_end: 4015, d_and_a: 761, capex: 865, sbc: , interest_expense: 72, other_adjustments: 0}
+  - {year: 2025, revenue: 11999, net_income: 598, dividends: 171, buybacks_net: 948, equity_end: 3565, d_and_a: 715, capex: 731, sbc: , interest_expense: 71, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700   # mid-cycle: NI 2021-25 average 725 (peak 969 in 2022, trough 571 in 2024); FY2026E ~665
+                                   # (Q1-Q3 actual $495M + Q4 ~$170M). Maintenance capex = D&A, SBC inside NI.
+  normalize_years: 5
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08                 # [Inference] intermodal volume recovery (loads +8% Q3 2026), $100M+ cost program, dedicated fleet regrowth
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.13          # [Fact-based] 2025 after-tax operating profit / (equity + debt) ~13%; incremental 2017-25 was only ~6c per $1 (research.md section 3), so this is generous
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] JBHT's P/E ranged ~15-37x over 2016-2025; 20x is a normal mid-cycle multiple
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
