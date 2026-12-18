@@ -14,6 +14,17 @@ Format:
 - Review on: YYYY-MM-DD
 ```
 
+## 2026-12-18 — CNI — Watch
+- Price: $118.01 (Webull close 2026-12-17)  Buy price: **$42**  Intrinsic value: $60; after 30% MOS $42; 20%-return price $43 (bear ~$30, bull ~$75)
+- Thesis: only coast-to-coast Canadian railroad plus a line to the Gulf; operating margin 35–42% for 10 years, ROE 20–26% on
+  start equity, never a loss. Reports in CAD (converted at 1.4449).
+- Why only Watch: normal unlevered OE ~C$4.55B (US$3.15B) vs EV ~US$87B = 27.6×; growth ~5% a year; expected ~2% a year at $118.
+- Retained test fails: ~7c per $1 per share 2016–25; payout ~103% of earnings with debt C$10.9B → C$22.8B (adj debt/EBITDA 2.61x).
+- Risks (medium, 30% MOS): Canadian labour (USW notice of dispute 2026-12-11, contract ends 2026-12-31), US–Canada tariffs,
+  CFO change Feb 2027, C$118m IT write-off Q3 2026.
+- Review on: Q4 2026 results and 2027 guidance (late Jan 2027), or a price toward $50–60.
+- Plain-English doc: https://claude.ai/artifact/WxemtrNrg4DNdQ9SH8ZiJH
+
 ## 2026-12-17 — Payments industry review — Too hard: CPAY, FISV, GPN, FIS, XYZ, WU, AFRM, CRCL, FOUR, PAYO, MQ, FLYW, RPAY, LSAK, USIO
 - Price: n/a (industry review, no buy)
 - Thesis: the cash-to-card tailwind mostly lands at the networks (V, MA) and AXP; processors and fintechs show low ROE,
