@@ -1014,3 +1014,13 @@ Format:
 - What would prove me wrong: margins holding near 6% after the price reset with traffic back (higher), or comps staying negative
   and margins below 5% (lower).
 - Review on: FY2026 results and 2027 guide (late Feb 2027). Plain-English doc: https://claude.ai/artifact/NyRF2QZ8x4zmnDyubGM6pL
+
+## 2026-12-18 — BKE (The Buckle): Watch, buy price $35 (Duet deep dive)
+
+- Price $39.81 (Webull close 2026-12-17); intrinsic value ~$56; 35% margin of safety gives $36.49; 20%-a-year price $34.88 sets
+  the buy price. Expected return at today's price ~15.6%/yr.
+- Quality: net margin 10–18% every year, no debt, profit every year; pays out ~100% (dividends $1,728m vs net income $1,652m over
+  FY2017–26) yet EPS doubled, so the retained-earnings test passes in spirit. ROE 47–81% (inflated by the payout).
+- Main risk: profit roughly doubled after COVID and has held five years; a slide back to pre-COVID margins would cut value a lot.
+- Numbers: Webull, FY2026 checked against the 8-K of 2026-03-13. Write-up `industries/retail/BKE/research.md`.
+- Plain-English doc: https://claude.ai/artifact/Eg3YYUs9v1gW2aHrpCgDKT
