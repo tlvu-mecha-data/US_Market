@@ -205,6 +205,8 @@ continuing insurance business is better than this test shows; it needs its own c
 
 - **ICE** — great energy futures (Brent, European gas) and NYSE, but it keeps buying growth: ~$22B of cash acquisitions since
   2016, a mortgage software arm earning a 2% GAAP margin, retained test 12% per share. Watch for the mortgage arm's returns.
+  Deep dive done 2026-12-18 ([ICE/research.md](ICE/research.md)): Watch at $52; it agreed in July 2026 to buy MarketAxess
+  for $6.0B in cash.
 - **Nasdaq (NDAQ)** — turning into a software company (Adenza, Verafin); per-share test 17% (5y) / 21% (10y), shares +16% from
   the Adenza deal, debt 3.6× EBITDA, P/E 30×. Deep dive 2026-12-18: Watch at $34 (intrinsic $50, EV/OE 38×); per-share
   retained test 17¢ GAAP / 14¢ non-GAAP 2020–25, so the Adenza payback is still not visible; see [NDAQ/research.md](NDAQ/research.md).
@@ -249,8 +251,9 @@ continuing insurance business is better than this test shows; it needs its own c
 | VRSK | **Watch** (deep dive 2026-12-17; intrinsic $103, EV/OE 34.5×, price ~3.1× buy price; retained test fails; AccuLynx court order) | $67 | [research](VRSK/research.md) |
 | MORN | **Watch** (deep dive 2026-12-18; intrinsic $151, EV/OE 24×, price ~2.3× buy price; PitchBook slowed to +4.6%, debt-funded buybacks) | $98 | [research](MORN/research.md) |
 | FICO | Watch, policy shock; deep dive after FY2027 H1 (filed under software in the map) | — | this file |
+| ICE | **Watch** (deep dive 2026-12-18; intrinsic $87, EV/OE 29× before interest, price ~3.3× buy price; MarketAxess $6.0B cash deal closing Q1 2027, retained test 12c fails) | $52 | [research](ICE/research.md) |
 | NDAQ | **Watch** (deep dive 2026-12-18; intrinsic $50, EV/OE 38×, price ~3.2× buy price; retained test fails per share after Adenza, debt ~2.4× EBITDA) | $34 | [research](NDAQ/research.md) |
-| ICE, VRSK, MKTX | Watch, not now (MKTX filed under asset_managers_brokers) | — | this file |
+| MKTX | Watch, not now (filed under asset_managers_brokers; being bought by ICE) | — | this file |
 | EFX, TRU, FDS, MIAX | Too hard (MIAX filed under asset_managers_brokers) | — | `portfolio/too_hard.md` |
 
 Note for the industry map: TW, MKTX, MIAX (now in `asset_managers_brokers`) and FICO (now in `software`) belong in this

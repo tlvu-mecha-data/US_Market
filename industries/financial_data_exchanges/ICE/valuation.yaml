@@ -1,0 +1,82 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ICE"
+name: "Intercontinental Exchange, Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # above CME: debt ~3.4x EBITDA after MarketAxess, a big cash deal every ~3 years, mortgage arm earns ~3% on ~$23B paid, founder-CEO 71 with no named successor, retained test fails (12c per $1)
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts + ICE 10-K FY2025 (filed 2026-02-05), 10-Q Q3 2026 (filed 2026-10-29), Q3 2026 results (8-K Ex. 99.1, 2026-10-29), MarketAxess deal release (8-K Ex. 99.1, 2026-07-30), 10-Ks FY2020/FY2022/FY2023 for adjusted earnings and deal prices, DEF 14A 2026; Webull for price and insider trades"
+notes: "Deep dive 2026-12-18. Great exchange core (Brent, TTF gas, NYSE, bond data and indices) inside a company that keeps buying growth with debt. Pro forma for MarketAxess ($5.7B EV, cash, closing Q1 2027). Price far above our buy price."
+
+market:
+  price: 173.97            # USD per share, close 2026-12-17 (Webull snapshot after the close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 556.0  # 554.0m outstanding (Webull) + ~2m awards (10-Q Q3 2026 diluted 563 − basic 561) [Inference]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), pro forma for MarketAxess"
+  short_term_debt: 2959     # commercial paper $962m + 2027 notes $1,997m (10-Q Q3 2026 Note 8)
+  long_term_debt: 22345     # $20,345m (10-Q) + $2,000m [Inference] still to borrow for MarketAxess: $5.7B deal EV − $3.7B already raised in Aug 2026 notes (held as restricted cash, spent at closing)
+  lease_liabilities: 685    # non-current operating lease liability (10-Q). TODO: need current part
+  cash: 936                 # unrestricted cash; excludes $113B of members' margin and guaranty funds and $4.5B restricted cash (clearing house capital + the MarketAxess note proceeds)
+  short_term_investments: 0
+  operating_cash_needed: 936  # [Inference] ICE runs with ~$0.8-1.0B unrestricted cash for 3 clearing houses and regulated exchanges; no excess
+  minority_interest: 78     # non-controlling $48m + redeemable $30m (10-Q)
+  non_operating_assets: 1100  # [Guess] Polymarket preferred carried at $2.0B (after a $389m write-up, Q1 2026) counted at 50%; OKX $200m and other stakes at 50%. OCC 40% stake not added: its income is in owner earnings
+
+# history: calendar fiscal years. revenue = revenues LESS transaction-based expenses (Section 31 fees and rebates paid to
+# traders are pass-through). net_income = net income attributable to ICE. dividends = cash dividends paid. buybacks_net =
+# share repurchases (excludes shares withheld for staff taxes). d_and_a = own D&A = total D&A − amortisation of
+# acquisition-related intangibles. maintenance_capex = actual capex incl. capitalised software (all of it treated as needed).
+# other_adjustments = (ICE adjusted net income − GAAP net income: adds back deal amortisation after tax and deal costs,
+#                      removes investment gains/losses and tax one-offs) − cash paid for acquisitions that year.
+#                      2018-2019 use the FY2020 10-K definition; 2020-2025 the latest.
+# Big deals: 2018 Bonds.com/TMC/others $1.2B; 2020 Ellie Mae $11.4B ($9.4B cash net); 2023 Black Knight $11.8B
+# ($10.5B cash + $1.3B ICE stock, stock part not in the cash line).
+# year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026); equity_end = 30 Sep 2026.
+# 2017 kept only as the equity base for 2018 ROE. TODO: need FY2017 net revenue and adjusted net income.
+history:
+  - {year: 2017, revenue: , net_income: 2526, dividends: 476, buybacks_net: 949, equity_end: 16957, d_and_a: 263, capex: 357, maintenance_capex: 357, sbc: 135, other_adjustments: 0}
+  - {year: 2018, revenue: 4979, net_income: 1988, dividends: 555, buybacks_net: 1198, equity_end: 17201, d_and_a: 299, capex: 280, maintenance_capex: 280, sbc: 130, other_adjustments: -1157}
+  - {year: 2019, revenue: 5202, net_income: 1933, dividends: 621, buybacks_net: 1460, equity_end: 17255, d_and_a: 353, capex: 305, maintenance_capex: 305, sbc: 139, other_adjustments: -91}
+  - {year: 2020, revenue: 6036, net_income: 2089, dividends: 669, buybacks_net: 1247, equity_end: 19498, d_and_a: 363, capex: 410, maintenance_capex: 410, sbc: 139, other_adjustments: -9086}
+  - {year: 2021, revenue: 7146, net_income: 4058, dividends: 747, buybacks_net: 250, equity_end: 22709, d_and_a: 387, capex: 452, maintenance_capex: 452, sbc: 188, other_adjustments: -1261}
+  - {year: 2022, revenue: 7292, net_income: 1446, dividends: 853, buybacks_net: 632, equity_end: 22706, d_and_a: 421, capex: 482, maintenance_capex: 482, sbc: 155, other_adjustments: 1469}
+  - {year: 2023, revenue: 7988, net_income: 2368, dividends: 955, buybacks_net: 0, equity_end: 25717, d_and_a: 467, capex: 489, maintenance_capex: 489, sbc: 257, other_adjustments: -9389}
+  - {year: 2024, revenue: 9279, net_income: 2754, dividends: 1039, buybacks_net: 0, equity_end: 27647, d_and_a: 526, capex: 752, maintenance_capex: 752, sbc: 231, other_adjustments: 705}
+  - {year: 2025, revenue: 9931, net_income: 3315, dividends: 1105, buybacks_net: 1294, equity_end: 28915, d_and_a: 567, capex: 791, maintenance_capex: 791, sbc: 238, other_adjustments: 659}
+  - {year: 2026, revenue: 10912, net_income: 4162, dividends: 1158, buybacks_net: 2002, equity_end: 29899, d_and_a: 610, capex: 930, maintenance_capex: 930, sbc: 285, other_adjustments: 296}   # TTM Q3 2026
+
+assumptions:
+  normalized_owner_earnings: 4200  # [Inference] BEFORE interest (ICE carries ~$26B of debt, so we add after-tax interest back and keep all debt in EV,
+                                   #   as methodology 03 allows for heavily indebted companies; keeping both would count the debt twice).
+                                   # = average of FY2025 (3,848) and TTM (4,266) recurring owner earnings = 4,057,
+                                   #   each = ICE adjusted net income + income from OCC and other investees (ICE strips it out; we keep it)
+                                   #   − capex above own D&A (224; 320);
+                                   # + after-tax interest expense, avg FY2025/TTM (803; 834 pre-tax × 0.77) = 630 → 4,687 unlevered;
+                                   # + MarketAxess ~260 [Guess: its net income, FY2025 $247m]; its $5.7B price is in EV as debt;
+                                   # − acquisitions at $750m a year [Guess]: a third of the 2016-25 average of $2.2B a year cash
+                                   #   (Ellie Mae, Black Knight); the 6% growth below assumes only part of growth comes from deals.
+                                   #   Strict view (deduct the full $2.2B) = bear case in research.md. 4,687 + 260 − 750 = 4,197.
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false        # interest is already added back inside normalized_owner_earnings (per-year rows below stay after interest)
+  tax_rate: 0.23
+  growth_1_5: 0.06                # [Guess] net revenue +9%/yr 2018-25 with deals; organic ~5-6% (2026 guide: exchange recurring +9%, data recurring +8%, mortgage ~+4%); buybacks add ~1%
+  growth_6_10:                    # blank → 4.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90              # [Inference] OE already deducts capex and a deal budget; the rest goes to dividends, buybacks and paying down MarketAxess debt
+  holding_years: 5
+  exit_ev_oe: 18                  # [Guess] below CME/Cboe (20x): more debt, mortgage drag; ICE's P/E low was ~20x (2022) on adjusted EPS
+  target_return: 0.20
+  margin_of_safety: 0.35          # [Guess] between medium (30%) and high (40%): core franchises are as safe as CME's, the capital allocation is not
+  buy_price_override:
