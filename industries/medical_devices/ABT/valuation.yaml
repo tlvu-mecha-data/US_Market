@@ -1,0 +1,71 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Fiscal year = calendar year.
+
+ticker: "ABT"
+name: "Abbott Laboratories"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # AA-rated, four businesses, 54 years of dividend raises; risks: Libre growth slowing on price competition, $21B+ Exact Sciences purchase, NEC formula lawsuits, nutrition spin-off by end-2027
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements 2016-2025, Q1-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked for this session); Q3 2026 lines checked against Abbott's Q3 2026 earnings release (PR Newswire, 2026-10-21): sales $13,013m, GAAP EPS $0.53, adjusted EPS $1.42; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Exact Sciences bought 2026-03-23 (Cancer Diagnostics, Cologuard). Nutrition (~$8.5B sales) to be spun off by end-2027. FY2026 guide: comparable sales ~+6%, adjusted EPS $5.50-5.55. NEC: ~$670m settlement Aug 2026 (Gill verdict + ~2,000 claims); DOJ Sturgis settlement $385m Sep 2026."
+
+market:
+  price: 103.69            # USD per share, close 2026-12-17 (Webull pre_close; 105.04 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1738   # Q3 2026 diluted average (Webull); 1,732m outstanding
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1708.0
+  long_term_debt: 29451.0
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K (likely ~$1-1.5B, under 1% of EV)
+  cash: 4052.0
+  short_term_investments: 246.0
+  operating_cash_needed: 1300 # ~2.5% of 2026E sales
+  minority_interest: 596.0
+  non_operating_assets: -1500 # [Inference] NEGATIVE = debt-like: reserve for ~1,700 NEC lawsuits still pending (12,700 claimed infants) after the $670m deal; TODO: need the 10-K accrual
+
+# history: Webull annual statements. Reported net income.
+# 2017 net income $477m includes a $1,336m loss from discontinued ops/tax reform (continuing ops $1,813m); St. Jude bought Jan 2017, Alere Oct 2017 (shares issued, equity 20.7B -> 31.1B).
+# 2021-2022 include ~$7-8B a year of COVID test sales [Reference]; 2024 includes a one-off tax benefit (tax -$6,389m vs ~$1.0B normal, so ~ $7.4B).
+# d_and_a includes amortization of acquired intangibles (~$1.3-2.0B a year); the history table subtracts all of it, so its owner earnings equal GAAP net income (conservative).
+# sbc: TODO (10-K cash flow statement; ~ $0.7-0.8B a year [Reference]). SBC is already a cost in net income.
+history:
+  - {year: 2016, revenue: 20853, net_income: 1400, dividends: 1539, buybacks_net: 274, equity_end: 20717, d_and_a: 1353, capex: 1121, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 27390, net_income: 477, dividends: 1849, buybacks_net: 477, equity_end: 31098, d_and_a: 3021, capex: 1135, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 30578, net_income: 2368, dividends: 1974, buybacks_net: -33, equity_end: 30722, d_and_a: 3278, capex: 1394, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 31904, net_income: 3687, dividends: 2270, buybacks_net: 420, equity_end: 31301, d_and_a: 3014, capex: 1638, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 34608, net_income: 4495, dividends: 2560, buybacks_net: 158, equity_end: 33003, d_and_a: 3327, capex: 2177, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 43075, net_income: 7071, dividends: 3202, buybacks_net: 2044, equity_end: 36024, d_and_a: 3538, capex: 1885, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 43653, net_income: 6933, dividends: 3309, buybacks_net: 3628, equity_end: 36905, d_and_a: 3267, capex: 1777, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 40109, net_income: 5723, dividends: 3556, buybacks_net: 1060, equity_end: 38827, d_and_a: 3243, capex: 2202, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 41950, net_income: 13402, dividends: 3836, buybacks_net: 1031, equity_end: 47901, d_and_a: 3218, capex: 2207, sbc: , interest_expense: 0, other_adjustments: -7400}
+  - {year: 2025, revenue: 44328, net_income: 6524, dividends: 4116, buybacks_net: 497, equity_end: 52771, d_and_a: 3116, capex: 2171, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10000 # UNLEVERED. 2026 adjusted net income ~$9.6B (EPS ~$5.52 x 1,745m; adjusted EPS excludes
+                                   # intangible amortization and "specified items" but keeps SBC); + after-tax interest ~$0.95B
+                                   # (net interest ~$1.2B a year after the Exact purchase); - ~$0.55B a year for restructuring
+                                   # and lawsuits that recur every year although called one-off. Capex ~= depreciation. Section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.07                 # [Guess] comparable sales ~+6%, margin targets after the spin (+100bp operating), Exact margins rising; Libre slower
+  growth_6_10: 0.06
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.65               # [Inference] dividends ~$4.4B (~46% of adjusted NI) + buybacks once debt falls
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] 6-7% grower; below today's ~20x EV/OE
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

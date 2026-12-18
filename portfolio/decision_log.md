@@ -536,3 +536,15 @@ Format:
 - What would prove me wrong: Adobe and Intuit growing revenue 8%+ with stable margins through 2027 → lower margin of safety
   to 30%. Microsoft capex staying 3x+ D&A with flat margins → lower its owner earnings.
 - Review on: next quarterly results (Adobe mid-Dec 2026, Microsoft/Intuit Jan-Feb 2027).
+
+## 2026-12-18 — ABT — Watch
+- Price: $103.69 (Webull close 2026-12-17)  Buy price: **$51**  Intrinsic value: $98; after 30% margin $68; 20%-return price $51 (bear ~$75, bull ~$120)
+- Thesis: four businesses (devices 45% incl. Libre sensors, diagnostics 25% incl. Exact Sciences/Cologuard, nutrition 17%,
+  branded generics 12%); AA-rated, 54 years of dividend raises. ROE on start equity ~15–17% in normal years; retained test
+  15 cents per $1 (2020–25), fails.
+- 2026: bought Exact Sciences (Mar 23; debt $12.9B → $31.2B); Libre growth slowed to ~8% on price competition abroad; nutrition
+  spin-off planned by end-2027; NEC formula suits: ~$670m settlement Aug 2026, ~1,700 suits left ($1.5B held against value).
+- Why only Watch: 21× normal owner earnings (~$10.0B unlevered, 4.8% yield); expected ~6% a year.
+- What would prove me wrong: Libre back to double-digit growth at stable prices, Exact earning ~10% on its price, NEC settled at a
+  known cost (buy toward ~$65–70).
+- Review on: FY2026 results and 2027 guidance (late Jan 2027), 10-K NEC reserve, spin-off debt split. Plain-English doc: https://claude.ai/artifact/QFaQ5N7RuAKGyoiLqazFrE
