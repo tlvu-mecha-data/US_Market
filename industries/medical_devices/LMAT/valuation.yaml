@@ -1,0 +1,155 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LMAT"
+name: "LeMaitre Vascular, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small company; growth leans on yearly price increases (7% of 2026's 12% organic); FDA warning letter (Aug 2025, Artegraft sterility, North Brunswick) not yet closed; sole-source tissue suppliers; founder-run with no named successor
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); checked against LeMaitre's 8-K Q3 2026 earnings release (2026-11-04) and 10-Q Q3 2026 read on sec.gov; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 guide: sales $274.8-276.8m (+11%, +11% organic), op income $74.6-76.1m, EPS $2.77-2.82. B. Braun vascular assets bought Oct 2026 for $19.2m ($9.4m 2025 sales). $172.5m 2.50% convertible notes due Feb 2030, conversion ~$119.18."
+
+market:
+  price: 78.37             # USD per share, close 2026-12-17 (Webull pre_close; ~77.97 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 23.07  # Q3 2026 diluted weighted average (10-Q); 22.88m outstanding 2026-11-02. Convertible (1.45m shares at $119.18) out of the money, counted as debt
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 172.5    # convertible notes at principal (carried at $169.3m)
+  lease_liabilities: 19.5  # 10-Q: $3.2m short + $16.3m long
+  cash: 27.5
+  short_term_investments: 362.2
+  operating_cash_needed: 5.5 # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements; FY2025 revenue, net income, cash and debt match the 10-K/8-K.
+# buybacks_net = minus Webull net stock issued (negative = net issuance; 2021 includes a ~$60m share sale).
+# FY2018 includes a $7.5m gain (unusual item); FY2025 includes a $3.4m employee retention tax credit (Q3 2025).
+history:
+  - year: 2017
+    revenue: 100.867
+    net_income: 17.177
+    dividends: 4.179
+    buybacks_net: -4.722
+    equity_end: 109.77
+    d_and_a: 4.055
+    capex: 6.417
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2018
+    revenue: 105.568
+    net_income: 22.943
+    dividends: 5.445
+    buybacks_net: -2.228
+    equity_end: 130.235
+    d_and_a: 4.324
+    capex: 3.054
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2019
+    revenue: 117.232
+    net_income: 17.934
+    dividends: 6.736
+    buybacks_net: -4.173
+    equity_end: 148.141
+    d_and_a: 5.416
+    capex: 3.761
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2020
+    revenue: 129.366
+    net_income: 21.22
+    dividends: 7.695
+    buybacks_net: -5.401
+    equity_end: 172.572
+    d_and_a: 8.395
+    capex: 2.982
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 154.424
+    net_income: 26.907
+    dividends: 9.336
+    buybacks_net: -62.439
+    equity_end: 254.151
+    d_and_a: 11.07
+    capex: 4.882
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 161.651
+    net_income: 20.636
+    dividends: 10.988
+    buybacks_net: -2.824
+    equity_end: 268.201
+    d_and_a: 9.433
+    capex: 3.229
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 193.484
+    net_income: 30.105
+    dividends: 12.448
+    buybacks_net: -5.317
+    equity_end: 297.9
+    d_and_a: 9.515
+    capex: 7.265
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 219.863
+    net_income: 44.038
+    dividends: 14.378
+    buybacks_net: -4.721
+    equity_end: 337.29
+    d_and_a: 9.67
+    capex: 6.962
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 249.602
+    net_income: 57.734
+    dividends: 18.109
+    buybacks_net: -5.002
+    equity_end: 393.516
+    d_and_a: 10.418
+    capex: 6.783
+    sbc: 7.9
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 59   # UNLEVERED (net cash). FY2026 guide operating income ~$75.4m (SBC ~$8m already a cost)
+                                  # + D&A ~$11m - capex ~$10m = ~$76m before tax; 23% tax -> ~$59m. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.10                # [Guess] organic +11-12% now (7% price, 5% units); price rises slow over time; small deals add 1-2%
+  growth_6_10: 0.07
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60              # [Inference] dividends ~31% of NI; the rest goes to cash and small product-line purchases
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] niche leader, net cash, ~10% grower; below today's ~27x
+  target_return: 0.20
+  margin_of_safety: 0.30          # medium risk
+  buy_price_override:

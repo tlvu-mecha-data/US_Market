@@ -28,6 +28,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CHKP](../industries/software/CHKP/research.md) | software | tailwind | $166.93 | 2026-12-17 | $147.28 | **$103.10** | 61.9% above | 5.4% | 28.9% | — | EV/OE 19.4x | 2026-12-18 |
 |  | [SNA](../industries/industrial_machinery/SNA/research.md) | industrial_machinery | tailwind | $339.24 | 2026-12-17 | $300.62 | **$209.37** | 62.0% above | 7.5% | 21.1% | 20.4% | EV/OE 17.6x | 2026-12-18 |
 |  | [MSFT](../industries/software/MSFT/research.md) | software | tailwind | $439.20 | 2026-12-17 | $387.70 | **$269.20** | 63.1% above | 8.1% | 42.9% | 38.7% | EV/OE 25.0x | 2026-12-18 |
+|  | [LMAT](../industries/medical_devices/LMAT/research.md) | medical_devices | tailwind | $78.37 | 2026-12-17 | $68.36 | **$47.39** | 65.4% above | 6.0% | 13.4% | 21.6% | EV/OE 27.4x | 2026-12-18 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [GD](../industries/aerospace_defense/GD/research.md) | aerospace_defense | tailwind | $359.28 | 2026-12-17 | $304.91 | **$200.19** | 79.5% above | 6.2% | 18.9% | 23.4% | EV/OE 21.7x | 2026-12-18 |
 |  | [JKHY](../industries/payments/JKHY/research.md) | payments | tailwind | $149.49 | 2026-12-17 | $115.87 | **$82.23** | 81.8% above | 5.4% | 25.2% | 39.5% | EV/OE 22.5x | 2026-12-18 |

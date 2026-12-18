@@ -688,3 +688,16 @@ Format:
 - What would prove me wrong: if the boom is the new normal (13% growth, 24× exit) the 20%-price is still only ~$223.
 - Review on: Q1 FY2027 results (mid-Feb 2027) and any new China export rule.
 - Plain-English doc: https://claude.ai/artifact/AN6VMKRG14imrKSiB7DB1t
+
+## 2026-12-18 — LMAT — Watch
+- Price: $78.37 (Webull close 2026-12-17)  Buy price: **$47**  Intrinsic value: $68; after 30% margin $48; 20%-return price $47 (bear ~$53, bull ~$85)
+- Thesis: niche vascular surgery products (grafts, patches, shunts, tissue); buys small product lines from big makers, sells
+  direct, raises prices yearly. Sales +12%/yr and EPS +18%/yr (2016–25), no down year in sales, ~27% operating margin, net cash
+  ~$198m. GAAP ROE on start equity 8–17% (cash is 59% of assets); ~25–29% on the operating business. Retained test 22 cents
+  (2020–25), passes.
+- Why only Watch: ~27x owner earnings (~$59m unlevered, 3.7% yield); expected ~6% a year at $78.
+- Risks: price drives 7 of 12 points of organic growth; FDA warning letter Aug 2025 (Artegraft sterility, North Brunswick),
+  reinspection pending; sole-source suppliers; founder-run, no named successor.
+- What would prove me wrong: unit growth near 8–10% with price rises intact, or cash put into deals at ~2x sales (buy toward ~$55).
+- Review on: FY2026 results and 2027 guidance (late Feb 2027), FDA reinspection, B. Braun handover.
+- Plain-English doc: https://claude.ai/artifact/YDg5kLBR5h25gt71Qsj9xh
