@@ -1,0 +1,147 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ISRG"
+name: "Intuitive Surgical, Inc."
+industry: "medical_devices"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # best business in the folder, no debt; but premium price, US procedure growth slowing 16% -> 10%, new robot rivals, antitrust settlement loosens instrument rules from 2027
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 (data.sec.gov blocked from this session); checked against SEC 8-K earnings releases Q4 2025 (2026-01-22) and Q3 2026 (2026-10-20) on sec.gov; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Revenue $10.06B FY2025 (instruments and accessories ~60%, service ~14%, systems ~25%). da Vinci procedures ~3.15m in 2025 (+18%); installed base 12,094 at Q3 2026. No dividend; buybacks only. Q3 2026 GAAP includes a $450m pre-tax antitrust settlement charge."
+
+market:
+  price: 410.22            # USD per share, close 2026-12-17 (Webull pre_close; 414.38 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 351.6  # Q3 2026 weighted-average diluted (8-K Q3 2026); 344.7m outstanding after the Q3 buyback
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 450     # not debt: the $450m antitrust settlement, charged in Q3 2026 and still to be paid (court approval pending); treated like debt
+  long_term_debt: 0        # no borrowings (Webull total_debt 0; 10-K FY2025 balance sheet)
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 note (small, under ~1% of EV)
+  cash: 2978.1             # cash 649.4 + cash equivalents 2,328.7 (Webull, Q3 2026)
+  short_term_investments: 1168.1
+  operating_cash_needed: 240 # ~2% of 2026E revenue
+  minority_interest: 131.6 # Intuitive-Fosun China joint venture etc.
+  non_operating_assets: 2757.9 # long-term investments (government and corporate bonds); total cash + investments $6.80B per 8-K Q3 2026
+
+# history: Webull annual statements. net_income = attributable to Intuitive. equity_end = Intuitive shareholders' equity.
+# buybacks_net = repurchases minus employee stock proceeds (Webull net stock issued/retired; negative = net issuance).
+# sbc: FY2024 676.8 and FY2025 788.1 from the 8-K Q4 2025 reconciliation; earlier years TODO (10-K cash flow statement).
+# Net income includes interest income on the cash pile (pre-tax 365.9 in 2025). 2023 and 2024 capex was a one-off campus
+# and plant build-out (~$1.1B a year); 2025 back to $540m.
+history:
+  - year: 2018
+    revenue: 3724.2
+    net_income: 1127.9
+    dividends: 0
+    buybacks_net: -236.6
+    equity_end: 6678.8
+    d_and_a: 133.4
+    capex: 187.4
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2019
+    revenue: 4478.5
+    net_income: 1379.3
+    dividends: 0
+    buybacks_net: -3.3
+    equity_end: 8263.8
+    d_and_a: 216.1
+    capex: 425.6
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2020
+    revenue: 4358.4
+    net_income: 1060.6
+    dividends: 0
+    buybacks_net: -174.5
+    equity_end: 9731.5
+    d_and_a: 293.3
+    capex: 341.5
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 5710.1
+    net_income: 1704.6
+    dividends: 0
+    buybacks_net: -276.5
+    equity_end: 11901.1
+    d_and_a: 332.2
+    capex: 353.5
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 6222.2
+    net_income: 1322.3
+    dividends: 0
+    buybacks_net: 2373.6
+    equity_end: 11041.9
+    d_and_a: 392.4
+    capex: 532.4
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 7124.1
+    net_income: 1798.0
+    dividends: 0
+    buybacks_net: 120.0
+    equity_end: 13307.6
+    d_and_a: 454.8
+    capex: 1064.2
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 8352.1
+    net_income: 2322.6
+    dividends: 0
+    buybacks_net: -429.4
+    equity_end: 16433.7
+    d_and_a: 499.7
+    capex: 1111.2
+    sbc: 676.8
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 10064.7
+    net_income: 2856.0
+    dividends: 0
+    buybacks_net: 1945.0
+    equity_end: 17824.0
+    d_and_a: 677.1
+    capex: 539.8
+    sbc: 788.1
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 3200  # UNLEVERED (net cash). 2026E operating income ~3,830 excluding the $450m settlement and Q2/Q3 one-offs,
+                                   # after SBC (~$850m), taxed at ~16% => ~3,220; interest income excluded because cash is subtracted from EV.
+                                   # Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.13                 # [Guess] procedures +13-15% guided 2026 and slowing; offset by buybacks only partly; extended-use instrument pricing from 2027 trims revenue per procedure
+  growth_6_10: 0.09
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # [Inference] free cash after SBC and working capital (leased robots, inventory) ~60% of earnings in 2025
+  holding_years: 5
+  exit_ev_oe: 28                   # [Guess] still a dominant, 13%-growth franchise in 5 years; below today's ~42x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

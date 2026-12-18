@@ -426,3 +426,14 @@ Format:
 - Deep dives queued (Duet): GE, HEI, TDG, GD, RTX, HWM, then WWD, BWXT. Later: LOAR, SARO, LMT, NOC. Too hard: BA, FTAI,
   KTOS, AVAV, ATRO, DCO, space/eVTOL start-ups. Most names trade at P/E 30–58× on peak earnings.
 - Details: `industries/aerospace_defense/_industry.md`.
+
+## 2026-12-18 — ISRG — Watch
+- Price: $410.22 (2026-12-17 close)  Buy price: $203  Intrinsic value: $290 (base; $233–$361 by assumption)
+- Thesis: robot placed once, then instruments and service for every operation (~75% recurring); net margin 21–31% for
+  10 years, no debt, ROE 16% on start equity (~28% excluding the cash pile), retained test 22–27 cents. Wonderful business at
+  a full price (43× owner earnings, 2.3% OE yield; ~5.5% a year expected at today's price).
+- Biggest risk: US procedure growth slowing (16% → 10% in a year), new robots from J&J and Medtronic, and the $450m antitrust
+  settlement's conduct terms opening instruments and repairs to third parties from 2027.
+- What would prove me wrong: US growth steadying at 12%+ with stable instrument pricing through 2027.
+- Review on: FY2026 10-K (Feb 2027)
+
