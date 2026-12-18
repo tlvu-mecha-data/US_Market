@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "UHS"
+name: "Universal Health Services, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # ~half of 2026 EBITDA is state Medicaid supplemental payments the 2025 law starts cutting in 2028 (politics can cut more);
+                           # repeated large verdicts at behavioral (psychiatric) hospitals; Miller family holds ~91% of the vote; debt up ~$1.7B in 2026
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov and ir.uhs.com blocked for scripts); checked against UHS Q3 2026 release/call (2026-10-27/28, via Becker's and the call transcript), Q4 2025 call (2026-02-26), 8-K 2026-02-26 (Nevada verdict), 2026 proxy (DEF 14A, read on sec.gov); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). 2026 guide (Feb 2026): adj. EPS $22.64-24.52, adj. EBITDA net of NCI $2.64-2.79B, revenue $18.4-18.8B, including a $1.36B net benefit from Medicaid supplemental payments; trimmed in Aug 2026; Oct 2026: 'towards the lower end'. Company's own worst-case: law cuts that net benefit by $360-400M a year by 2032, starting 2028; 2027 headwind $175-200M (prior-year payments that won't repeat). Talkspace bought Aug 2026 for $835M. Q3 2026 included $47M one-time supplemental benefit and a $26M extra legal reserve (Cumberland, Virginia)."
+
+market:
+  price: 182.51            # USD per share, close 2026-12-17 (Webull pre_close; ~187.85 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 58.5   # 57.65m shares outstanding (Webull, after Q3 2026) + ~0.9m dilution (Q3 2026 diluted average was 59.1m while buying back)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 79.8
+  long_term_debt: 5627.5   # total debt $5.71B (call: $5.7B); operating leases left out (rent is already a cost)
+  lease_liabilities: 0
+  cash: 168.7
+  short_term_investments: 0
+  operating_cash_needed: 168.7  # treat all cash as needed to run ~550 facilities
+  minority_interest: 145.2
+  non_operating_assets: 0
+
+# history: Webull annual statements. net_income = attributable to UHS. buybacks_net = minus Webull net stock issued.
+# equity_end = UHS shareholders' equity (excludes minority interest). interest_expense = Webull net interest (non-operating).
+history:
+  - {year: 2018, revenue: 10772.3, net_income: 779.7, dividends: 37.3, buybacks_net: 387.2, equity_end: 5389.3, d_and_a: 453.0, capex: 701.2, sbc: , interest_expense: 155.0, other_adjustments: 0}
+  - {year: 2019, revenue: 11378.3, net_income: 814.9, dividends: 53.0, buybacks_net: 759.7, equity_end: 5504.1, d_and_a: 490.4, capex: 655.5, sbc: , interest_expense: 162.7, other_adjustments: 0}
+  - {year: 2020, revenue: 11558.9, net_income: 944.0, dividends: 17.3, buybacks_net: 194.4, equity_end: 6317.1, d_and_a: 510.5, capex: 734.2, sbc: , interest_expense: 106.3, other_adjustments: 0}
+  - {year: 2021, revenue: 12642.1, net_income: 991.6, dividends: 65.9, buybacks_net: 1207.5, equity_end: 6089.7, d_and_a: 533.2, capex: 855.7, sbc: , interest_expense: 83.7, other_adjustments: 0}
+  - {year: 2022, revenue: 13399.4, net_income: 675.6, dividends: 58.4, buybacks_net: 818.9, equity_end: 5920.6, d_and_a: 581.9, capex: 734.0, sbc: , interest_expense: 126.9, other_adjustments: 0}
+  - {year: 2023, revenue: 14282.0, net_income: 717.8, dividends: 55.5, buybacks_net: 533.7, equity_end: 6149.0, d_and_a: 568.0, capex: 743.1, sbc: , interest_expense: 206.7, other_adjustments: 0}
+  - {year: 2024, revenue: 15827.9, net_income: 1142.1, dividends: 53.3, buybacks_net: 655.7, equity_end: 6666.2, d_and_a: 584.8, capex: 943.8, sbc: , interest_expense: 186.1, other_adjustments: 0}
+  - {year: 2025, revenue: 17364.8, net_income: 1488.8, dividends: 51.3, buybacks_net: 951.2, equity_end: 7275.8, d_and_a: 618.7, capex: 1015.2, sbc: , interest_expense: 156.1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1215  # UNLEVERED (debt is subtracted in EV). Built in research.md section 6:
+                                   # 2026E operating profit ~$1,970M (9 months $1,474M + Q4 ~$500M) - $380M law cut to supplemental
+                                   # payments (company's worst case, midpoint) = ~$1,590M; + ~$10M; 24% tax -> ~$1,215M; maintenance capex = D&A.
+                                   # Before the law cut: ~$1,500M. Bear (supplemental net benefit halved, -$680M): ~$980M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Guess] revenue +6-8% now, but Medicaid work rules (2027), ACA subsidy loss and labor costs squeeze margins
+  growth_6_10: 0.035
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Inference] capex runs ~$150-350M above D&A (new hospitals); the rest goes to buybacks / debt
+  holding_years: 5
+  exit_ev_oe: 12                   # [Guess] hospital operators usually trade ~7-9x EBITDA, ~11-14x owner earnings
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

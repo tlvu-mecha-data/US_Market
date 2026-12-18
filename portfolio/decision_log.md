@@ -1346,3 +1346,13 @@ Format:
 - What would prove me wrong: new pool builds recovering toward 80-100k with margins back near 9-10%, lifting profit 8-10%/yr.
 - Review on: Q4 2026 results (late Feb 2027), or price below ~$130.
 - Plain-English doc: https://claude.ai/artifact/RzbwbrfTfWXmS2m2M1fPmb
+
+## 2026-12-18 — UHS (Universal Health Services): Watch, buy price $74
+- Price $182.51 (close 2026-12-17). Intrinsic value $212 (10% discount); 20%-a-year price $74 (lower than intrinsic less 40% = $127). Expected ~7%/yr at today's price (2% bear, 13% bull).
+- Why: hospitals + largest US psychiatric chain at 13.6x normal owner earnings (~$1.2B, whole business) once the 2025 law's cut to state Medicaid supplemental payments is taken off; debt $5.7B counted.
+- Quality: reported ROE on start equity 11-22% (2019-25), but the $1.36B (2026) supplemental net benefit is ~3/4 of pre-tax profit; without it ROE ~5%. Retained test fails: 17c per $1 per share (2018-25).
+- Risk high (40% MOS): law cuts $360-400M/yr by 2032 (company worst case) and politics can cut more; big verdicts at psychiatric hospitals (Pavilion $535M cut by $355M, Cumberland $360M heading to settlement, Nevada $500M punitive with new trial granted); Alan Miller 88.9% of vote; debt up ~$1B in 2026 (Talkspace $835M). No dishonesty finding, so Watch not Too hard.
+- What would prove me wrong: Congress/states keep the payments and lawsuits settle within insurance (bull buy price ~$114).
+- Review on: Q4 2026 results and 2027 guidance (Feb 2027), or price near $75-115.
+- Numbers: Webull, checked against Q3 2026 results/call, Q4 2025 call, 2026 proxy, 8-K 2026-02-26. Write-up `industries/healthcare_services/UHS/research.md`.
+- Plain-English doc: https://claude.ai/artifact/ESf4LE2akxNitzbindw88T
