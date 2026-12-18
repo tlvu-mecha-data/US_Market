@@ -1337,3 +1337,12 @@ Format:
 - What would prove me wrong: dollar profit growing 10%+/yr through the 2027-30 build-out (550-600 openings) with stable currencies.
 - Review on: FY2026 results (Mar 2027) and 20-F (Apr 2027), or price near $2-3.
 - Plain-English doc: https://claude.ai/artifact/KKSXt2iSypqGGZgLuby123
+
+## 2026-12-18 — POOL (Pool Corporation): Watch, buy price $99.97
+- Price $199.25 (close 2026-12-17). Intrinsic value $156.52 (10% discount); after 30% MOS $109.57; 20%-a-year price $99.97. Expected ~6%/yr at today's price (EV/OE 21.5x).
+- Why: largest US pool supply distributor; ~64% of pool product sales are maintenance (steady), new pools ~14% and at a low (~60k in 2025, half of 2021). Normal owner earnings ~$390m, growth ~6%/yr.
+- Quality: ROE on start equity 32-42% in 2023-25 (flattered by buybacks keeping equity ~$1.2B). Retained test fails: 5c per $1 (2020-25), 12c per share (2016-25).
+- Risk medium: debt ~$1.2B (1.7x EBITDA) partly funding buybacks; CEO change May 2026 with no reason given; housing/rates. FTC 2011 charge settled by 2012 consent order. No dishonesty red flags.
+- What would prove me wrong: new pool builds recovering toward 80-100k with margins back near 9-10%, lifting profit 8-10%/yr.
+- Review on: Q4 2026 results (late Feb 2027), or price below ~$130.
+- Plain-English doc: https://claude.ai/artifact/RzbwbrfTfWXmS2m2M1fPmb
