@@ -14,6 +14,18 @@ Format:
 - Review on: YYYY-MM-DD
 ```
 
+## 2026-12-18 — CP — Watch
+- Price: $87.98 (Webull close 2026-12-17)  Buy price: **$27.63**  Intrinsic value: $42; after 30% MOS $29; 20%-return price $27.63
+- Thesis: only railroad joining Canada, the US and Mexico (CPKC); core operating ratio 59.9% in 2025, revenue doubled with KCS;
+  2026 guide low double-digit core EPS growth. Reports in CAD (converted at 1.4449).
+- Why only Watch: KCS paid with ~262m new shares + debt; goodwill+intangibles ~C$22B; ROE on start equity 9% (was ~37%);
+  normal unlevered OE ~C$4.3B (US$3.0B) vs EV ~US$95B = 32×; expected ~1% a year at $88 (exit 20×).
+- Retained test fails: ~6c per $1 per share 2020–25 (14c on company totals, flattered by the share-funded deal).
+- Risks (medium, 30% MOS): debt C$25.8B rising to fund buybacks (~3.2× EBITDA), USMCA review and tariffs, Mexico SAT C$528m and
+  CRA tax disputes, UP–NS merger rival.
+- Review on: Q4 2026 results and 2027 guidance (late Jan 2027), or a price toward $28–35.
+- Plain-English doc: https://claude.ai/artifact/3VX5MqxVidPHzuBxpEWx5M
+
 ## 2026-12-18 — CNI — Watch
 - Price: $118.01 (Webull close 2026-12-17)  Buy price: **$42**  Intrinsic value: $60; after 30% MOS $42; 20%-return price $43 (bear ~$30, bull ~$75)
 - Thesis: only coast-to-coast Canadian railroad plus a line to the Gulf; operating margin 35–42% for 10 years, ROE 20–26% on
