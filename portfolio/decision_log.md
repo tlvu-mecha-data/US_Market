@@ -437,3 +437,17 @@ Format:
 - What would prove me wrong: US growth steadying at 12%+ with stable instrument pricing through 2027.
 - Review on: FY2026 10-K (Feb 2027)
 
+## 2026-12-18 — GE — Watch
+- Price: $331.85 (Webull close 2026-12-17)  Buy price: **$102**  Intrinsic value: $157 (bear ~$121, bull ~$194); 20%-return price $121
+- Thesis: biggest engine aftermarket (~50,000 commercial + 30,000 military engines; CES services $25.0B of $33.3B in FY2025, CES
+  margin 26.6% → 27.9% Q3 2026); adjusted EPS $4.60 (2024) → $6.37 (2025) → $8.00–8.10 guided 2026; FCF above profit; ROE on
+  start equity 24% / 45% (FY2024/25); ~41 cents of EPS per $1 retained per share (FY2024–26E); net debt ~$9B.
+- Why only Watch: aftermarket at a boom (old CFM56 flying longer, spare-part prices), 2020 showed the cycle; only two clean years
+  as pure aerospace; run-off LTC insurance (~$34B liabilities, $328m charge in 2026); $11.75B CPP deal (2H 2027). At $332
+  (44× normal owner earnings) expected return about −2% to +2% a year.
+- Method: EV/owner earnings. Normal unlevered OE $8.0B = normal adjusted operating profit $9.8B (10% below 2026 guide) × (1−18%
+  tax); growth 10% then 6%, exit 22×, MOS 35%. Numbers from Webull + 8-K/10-K/10-Q (SEC data service blocked from Duet).
+- What would prove me wrong: CES margins and services growth holding through a slower year (normal OE ~$9B → buy ~$125). Lower
+  if insurance needs more capital or CPP disappoints.
+- Review on: FY2026 10-K and 2027 guidance (late Jan 2027). Plain-English doc: https://claude.ai/artifact/KHcFPAddUbN3eLpCNNwp3s
+

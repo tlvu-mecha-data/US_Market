@@ -1,0 +1,91 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GE"
+name: "GE Aerospace"
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # great franchise, but aftermarket boom, 2020 showed the cycle, run-off insurance tail, $11.75B CPP deal; MOS set to 35% below
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual + quarterly statements (FY2022-Q3 2026) and price; GE Aerospace 8-K earnings releases Q4 2025 (2026-01-22) and Q3 2026 (2026-10-20); 10-K FY2025 (2026-01-29); 10-Q Q3 2026. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Pure aerospace since GE Vernova spin-off (2 Apr 2024); GE HealthCare spun Jan 2023. FY2023 and earlier include the old conglomerate. Adjusted figures exclude run-off insurance (LTC), gains on equity stakes, restructuring and separation costs."
+
+market:
+  price: 331.85            # USD per share, close 2026-12-17 (Webull pre_close; 333.24 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1041   # Q3 2026 weighted-average diluted (Webull); 1,033m outstanding
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2335    # 10-Q Q3 2026
+  long_term_debt: 16991
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 note
+  cash: 8764               # excludes cash inside run-off insurance ($0.8B) and Bank BPH ($0.7B)
+  short_term_investments: 1500  # time deposits over three months (10-Q)
+  operating_cash_needed: 900    # ~2% of revenue
+  minority_interest: 228
+  non_operating_assets: 0  # run-off insurance (assets ~ liabilities $34B) and pension valued at zero; see research.md §5
+
+# history: Webull annual statements. Net income = GAAP attributable incl. discontinued items; equity = shareholders' equity
+# excluding minority interest. FY2023 is the old GE (GE Vernova inside until April 2024; big GE HealthCare stake gains).
+# FY2025 GAAP net income includes ~$1.0B pre-tax run-off insurance profit and $0.8B pension income; adjusted net income
+# was $6,812m (2025) and $5,035m (2024).
+history:
+  - year: 2023
+    revenue: 35348
+    net_income: 9481
+    dividends: 589
+    buybacks_net: 7028
+    equity_end: 27403
+    d_and_a: 1179
+    capex: 862
+    sbc:
+    interest_expense: 1067
+    other_adjustments: 0
+  - year: 2024
+    revenue: 38702
+    net_income: 6556
+    dividends: 1008
+    buybacks_net: 5827
+    equity_end: 19341
+    d_and_a: 1184
+    capex: 1032
+    sbc:
+    interest_expense: 986
+    other_adjustments: 0
+  - year: 2025
+    revenue: 45855
+    net_income: 8704
+    dividends: 1452
+    buybacks_net: 7551
+    equity_end: 18677
+    d_and_a: 1220
+    capex: 1273
+    sbc:
+    interest_expense: 843
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 8000  # UNLEVERED. Built in research.md §6: normal adjusted operating profit $9.8B
+                                   # (2025 actual $9.06B; 2026 guide $10.9-11.0B; ~10% haircut on 2026 for the spare-parts boom)
+                                   # x (1 - 18% tax) = 8.0B; capex ~ D&A; SBC already inside adjusted operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.10                 # [Guess] services low-double-digit 2027 (management), LEAP service margins up from 2028
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7                # [Inference] FCF conversion >100%, capex ~3% of sales; CPP deal uses some cash
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] premium franchise multiple on normal OE
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk
+  buy_price_override:
