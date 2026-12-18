@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year = calendar year.
+
+ticker: "NVMI"
+name: "Nova Ltd."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # set MOS by hand below (35%): Israel-based, China export-control exposure, few large customers, cyclical chip-equipment orders
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2018-FY2025 and quarterly Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 checked against Nova's earnings release (2026-11-05); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026E = Q1-Q3 actual + Q4 guide midpoint (revenue $310M, GAAP EPS $2.855 x 34.4M diluted shares). Q3 2026: revenue $287.8M (+28% y/y), GAAP net income $90.0M, release GAAP diluted EPS $2.64 (Webull $2.61, share-count basis). $750M 0% convertible notes due 2030 treated as debt; shares exclude the notes' if-converted shares."
+
+market:
+  price: 322.49            # Webull, 2026-12-18 (previous close $330.25)
+  price_date: "2026-12-18"
+  price_source: "Webull"
+  diluted_shares_m: 32.3   # 31.8M outstanding + ~0.5M options/RSUs; convertible notes counted as debt, not shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 750           # face value of 0% convertible notes due 2030 (book $734.6M)
+  lease_liabilities: 0
+  cash: 1077                    # cash 188.2 + short-term bank deposits 395.9 + current marketable securities 493.3
+  short_term_investments: 0
+  operating_cash_needed: 150    # [Inference] about 2 months of costs
+  minority_interest: 0
+  non_operating_assets: 723     # non-current marketable securities 711.8 + long-term deposits 11.4
+
+# history: Webull annual statements. Buybacks = net stock retired (positive = buyback). No dividends. SBC already inside net income.
+# FY2026 is an estimate: Q1-Q3 actual plus the Q4 guide midpoint; 2026 buyback = 9 months; 2026 D&A and capex are estimates.
+history:
+  - {year: 2018, revenue: 251.1, net_income: 54.4, dividends: 0, buybacks_net: 4.4, equity_end: 280.7, d_and_a: 7.7, capex: 3.7, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 224.9, net_income: 35.2, dividends: 0, buybacks_net: 6.7, equity_end: 314.5, d_and_a: 8.0, capex: 21.3, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 269.4, net_income: 47.9, dividends: 0, buybacks_net: 12.2, equity_end: 371.5, d_and_a: 8.4, capex: 6.4, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 416.1, net_income: 93.1, dividends: 0, buybacks_net: 0, equity_end: 473.8, d_and_a: 8.9, capex: 4.8, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 570.7, net_income: 140.2, dividends: 0, buybacks_net: 21.3, equity_end: 587.0, d_and_a: 14.7, capex: 21.3, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 517.9, net_income: 136.3, dividends: 0, buybacks_net: 0, equity_end: 750.8, d_and_a: 16.2, capex: 17.2, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 672.4, net_income: 183.8, dividends: 0, buybacks_net: 29.8, equity_end: 927.8, d_and_a: 17.4, capex: 17.2, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 880.6, net_income: 259.2, dividends: 0, buybacks_net: 86.8, equity_end: 1318.2, d_and_a: 22.4, capex: 27.7, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1088.1, net_income: 332.4, dividends: 0, buybacks_net: 38.5, equity_end: 1610.0, d_and_a: 24.0, capex: 35.0, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 230   # UNLEVERED, excludes interest income (cash is taken out of EV). Normal revenue ~$1.0B
+                                   # (2026E $1.09B is a memory/advanced-packaging boom year; 2023 down-cycle year fell only 9%)
+                                   # x 27% operating margin (2021-26 range 24-31%, 2019-20 16-21%) = $270M, less ~15% tax = $230M.
+                                   # Capex ~ D&A, so OE ~ after-tax operating profit. SBC (~$28M/yr) is already an expense.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.12                 # [Guess] revenue CAGR 20%/yr 2018-26; metrology spend grows faster than fab capex (GAA ~30% more tools per CEO, HBM, packaging); trimmed for cycle
+  growth_6_10: 0.08
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic: 0.30          # [Inference] ROE 23-29% on start-of-year equity 2021-26 while holding ~$1.8B cash
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] small high-growth equipment maker; traded ~20-60x earnings 2021-26
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk: Israel, China export rules, few customers, cyclical
+  buy_price_override:

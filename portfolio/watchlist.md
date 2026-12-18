@@ -67,6 +67,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |
 |  | [META](../industries/internet_platforms/META/research.md) | internet_platforms | tailwind | $703.80 | 2026-12-17 | $481.29 | **$308.10** | 128.4% above | 0.8% | 30.8% | 52.7% | EV/OE 30.4x | 2026-12-18 |
 |  | [EXPE](../industries/internet_platforms/EXPE/research.md) | internet_platforms | tailwind | $233.66 | 2026-12-17 | $205.86 | **$102.04** | 129.0% above | 3.5% | 43.3% | — | EV/OE 19.5x | 2026-12-18 |
+|  | [NVMI](../industries/semiconductors/NVMI/research.md) | semiconductors | tailwind | $322.49 | 2026-12-18 | $215.54 | **$140.10** | 130.2% above | 0.8% | 26.1% | 35.5% | EV/OE 41.4x | 2026-12-18 |
 |  | [IRMD](../industries/medical_devices/IRMD/research.md) | medical_devices | tailwind | $87.67 | 2026-12-17 | $54.15 | **$37.90** | 131.3% above | 0.9% | 21.8% | 91.0% | EV/OE 46.4x | 2026-12-18 |
 |  | [KLAC](../industries/semiconductors/KLAC/research.md) | semiconductors | tailwind | $147.23 | 2026-12-18 | $99.26 | **$63.28** | 132.7% above | 0.3% | 131.7% | 109.3% | EV/OE 39.3x | 2026-12-18 |
 |  | [WEC](../industries/utilities/WEC/research.md) | utilities | tailwind | $114.16 | 2026-12-17 | $68.80 | **$48.16** | 137.1% above | 6.9% | 12.5% | 16.6% | P/B 2.58x | 2026-12-18 |

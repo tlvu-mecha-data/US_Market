@@ -817,3 +817,16 @@ Format:
 - What would prove me wrong: Orion + new OEM customers bring total sales back to growth and Filshie stabilises (buy toward ~$40).
 - Review on: FY2026 results (early 2027), Filshie trials 2027, Orion's first full year.
 - Plain-English doc: https://claude.ai/artifact/TiVbawnYzjVTvhwPLNSJDk
+
+
+## 2026-12-18 — NVMI — Watch
+- Price: $322.49 (Webull 2026-12-18; previous close $330.25)  Buy price: **$140**  Intrinsic value: $216; after 35% MOS $140; 20%-return price $156
+- Thesis: Israeli maker of chip-fab measurement (metrology) tools; revenue +20%/yr 2018–26E, net margin 16% → 31%, ROE on start
+  equity 23–30% every year since 2021 (5y avg 26%); 2023 downturn revenue −9% only; ~$1.05B net cash after $750M 0% converts.
+- Why only Watch: 2026 is a memory/packaging boom; valued on normal OE ~$230M (~$1.0B revenue × 27% op margin, after tax, no
+  interest income) = EV/OE 41×. Expected return about 1% a year at $322.
+- Retained test: 35.5c per $1 over 2021→2026E (pass); part of the gain is interest on the cash pile.
+- Risk medium-high (35% MOS): China export controls, Israel, four customers/territories ≥10% each, cycle, new XPS rival late 2027.
+- What would prove me wrong: $1.1B+ at 30%+ margin holding through a downturn (20%-price ~$180–200, still below today).
+- Review on: Q4 2026 results (mid-Feb 2027) and 2026 20-F (regional split, top customers, conversion price).
+- Plain-English doc: https://claude.ai/artifact/URNkpWi9JQiK2yVDGiRfvD
