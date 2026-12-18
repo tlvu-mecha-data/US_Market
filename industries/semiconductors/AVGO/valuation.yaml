@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year ends late Oct / early Nov (FY2026 = year to 1 Nov 2026). Per-share figures are not used
+# in history (Webull's pre-FY2024 per-share data are not split-adjusted for the 10-for-1 split of July 2024); totals are.
+
+ticker: "AVGO"
+name: "Broadcom Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+risk: high
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (SEC structured data site blocked from this session); FY2026 lines checked against the Q4 FY2026 results release (8-K Ex. 99.1) and the FY2026 10-K (filed 2026-12-16); FY2025/FY2024 SBC and amortization from the Q4 FY2025 results release; EU VMware antitrust items [Reference: news]; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Watch. Most D&A is amortization of acquired intangibles (FY2025 $8.06B, FY2024 $9.27B), so maintenance capex is set to actual capex and owner earnings = net income + D&A - capex (SBC already deducted in net income). VMware was bought in FY2024 mostly with new shares, which the cash buyback line does not show."
+
+market:
+  price: 389.05            # Webull close 2026-12-17 (2026-12-18 intraday $385.53)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 4883   # FY2026 GAAP diluted average (results release)
+
+balance_sheet:
+  period: "FY2026 (1 Nov 2026)"
+  short_term_debt: 0
+  long_term_debt: 57223    # 10-K: aggregate indebtedness $58,827M (principal); carrying $57,223M
+  lease_liabilities: 0
+  cash: 28624
+  short_term_investments: 0
+  operating_cash_needed: 5000    # [Guess] ~5% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2017, revenue: 17636, net_income: 1692, dividends: 1745, buybacks_net: -257, equity_end: 20285, d_and_a: 4737, capex: 1069, maintenance_capex: 1069, sbc: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 20848, net_income: 12259, dividends: 2998, buybacks_net: 7102, equity_end: 26657, d_and_a: 4081, capex: 635, maintenance_capex: 635, sbc: 0, other_adjustments: -7259}
+  - {year: 2019, revenue: 22597, net_income: 2724, dividends: 4235, buybacks_net: 2475, equity_end: 24941, d_and_a: 5808, capex: 432, maintenance_capex: 432, sbc: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 23888, net_income: 2960, dividends: 5534, buybacks_net: 489, equity_end: 23874, d_and_a: 6905, capex: 463, maintenance_capex: 463, sbc: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 27450, net_income: 6736, dividends: 6212, buybacks_net: 1129, equity_end: 24962, d_and_a: 6041, capex: 443, maintenance_capex: 443, sbc: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 33203, net_income: 11495, dividends: 7032, buybacks_net: 8341, equity_end: 22709, d_and_a: 4984, capex: 424, maintenance_capex: 424, sbc: 1533, other_adjustments: 0}
+  - {year: 2023, revenue: 35819, net_income: 14082, dividends: 7645, buybacks_net: 7563, equity_end: 23988, d_and_a: 3835, capex: 452, maintenance_capex: 452, sbc: 2171, other_adjustments: 0}
+  - {year: 2024, revenue: 51574, net_income: 5895, dividends: 9814, buybacks_net: 12202, equity_end: 67678, d_and_a: 10010, capex: 548, maintenance_capex: 548, sbc: 5670, other_adjustments: 0}
+  - {year: 2025, revenue: 63887, net_income: 23126, dividends: 11142, buybacks_net: 6089, equity_end: 81292, d_and_a: 8775, capex: 623, maintenance_capex: 623, sbc: 7568, other_adjustments: 0}
+  - {year: 2026, revenue: 106531, net_income: 45466, dividends: 12390, buybacks_net: 10085, equity_end: 112488, d_and_a: 8758, capex: 1958, maintenance_capex: 1958, sbc: 8328, other_adjustments: 0}
+# FY2018 net income includes a $7,259M US tax reform gain (Webull "extra items"), removed from owner earnings via other_adjustments.
+# FY2022/23 SBC: [Inference] from Webull non-cash items; FY2024-26 SBC [Fact: results releases].
+
+assumptions:
+  normalized_owner_earnings: 52000   # [Guess] FY2026 actual owner earnings ($52.3B before working capital), taken as the
+                                     # "normal" base. FY2027 run rate is far higher (Q1 FY27 guide: revenue $38.7B,
+                                     # ~66% non-GAAP op margin -> ~$78B a year after SBC and tax) but that is an AI
+                                     # build-out boom with 5 customers ~50% of revenue; FY2025 was $31.3B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.14
+  growth_1_5: 0.10                   # [Guess] from the FY2026 base: AI orders still rising (Q1 FY27 revenue +100%), software +17%
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                 # [Fact] dividends + net buybacks were 49-100%+ of net income FY2022-26; also pays down debt
+  holding_years: 5
+  exit_ev_oe: 18                     # [Guess] one-third software, sticky contracts; still a cyclical chip business
+  target_return: 0.20
+  margin_of_safety: 0.40             # high risk: AI boom, 5 customers ~50% of revenue, $57B debt, EU VMware probe
+  buy_price_override:

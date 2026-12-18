@@ -775,6 +775,7 @@ Format:
 - Review on: Q4 2026 results and 2027 capex guide (late Jan 2027); any Chinese anti-dumping ruling.
 - Plain-English doc: https://claude.ai/artifact/4QmriYaZ2FFgW3uF8Xfa1e
 
+<<<<<<< HEAD
 ## 2026-12-18 — IRMD — Watch
 - Price: $87.67 (Webull close 2026-12-17)  Buy price: **$38**  Intrinsic value: $54; after 30% margin $38; 20%-return price $41 (18% growth, 28x exit: ~$58)
 - Thesis: only non-magnetic IV pump for MRI rooms plus MRI-safe monitors and disposables; no debt, ~$63m cash; sales $32m → $84m
@@ -786,3 +787,14 @@ Format:
 - What would prove me wrong: quality/FDA issue on the 3870, a real competitor pump, founder exit without a plan.
 - Review on: FY2026 results and 2027 guidance (Feb 2027), 3870 production rate.
 - Plain-English doc: https://claude.ai/artifact/C1SRuA2tDnTRcsyu7B7Tvu
+=======
+## 2026-12-18 — AVGO — Watch
+- Price: $389.05 (Webull close 2026-12-17; 2026-12-18 intraday $385.53)  Buy price: **$135** ($134.57)  Intrinsic value: $224; after 40% MOS $135; 20%-return price $150
+- Thesis: custom AI chips (XPUs) and data-center networking for a few hyperscalers plus VMware/CA/Symantec software (30% of revenue). FY2026 revenue $106.5B (+67%), GAAP net income $45.5B, FCF $45.3B; ROE on start equity 25-62% FY2021-26 (5y avg 45%); pays out >100% of earnings, so plain retained test n/a; ~44 cents of extra profit per $1 of new capital (equity + net debt) FY2021-26.
+- Method: EV/owner earnings, normal OE $52B (FY2026 actual: NI + D&A - capex; D&A mostly acquisition amortization; SBC $8.3B counted as cost). Growth 10% then 6%, exit 18x, payout 80%. Not the Q1 FY2027 run rate (~$78B/yr): AI boom money.
+- Risks: top 5 customers ~50% of revenue (10-K); AI spending cycle; $57.2B debt vs $28.6B cash; EU antitrust complaint over VMware licensing (Mar 2026) and Korea/Japan/EU looks at contract practices; TSMC dependence; SBC 7.8% of revenue; shares +14% since FY2021 (VMware).
+- Why only Watch: 37x normal owner earnings, expected about -2% a year at today's price; even the boom run rate gives ~$340.
+- What would prove me wrong: AI revenue holding through a hyperscaler spending pause; VMware revenue steady after price rises and the EU matter settled.
+- Review on: Q1 FY2027 results (March 2027), EU interim-measures decision.
+- Plain-English doc: https://claude.ai/artifact/Phwgs5hcrP4vfsyJPr1wyr
+>>>>>>> 708318e (AVGO: deep dive done (Duet) - Watch, buy price $135)
