@@ -1,38 +1,80 @@
-# Industry: IT services and consulting
+# Industry: IT services (consulting, outsourcing, government IT, IT resellers)
 
-Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-17
-Valuation type: Operating (EV / owner earnings)
+Wind: neutral (headwind risk from AI)  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
+Updated: 2026-12-18
+Valuation type: Operating (EV / owner earnings). Stock pay is a cost.
 
-> Why neutral: Steady demand for IT work, but AI may shrink billable hours. [Guess: first pass, confirm in the industry analysis]
+> **Verdict in one paragraph.** IT services firms sell people's time (consultants, engineers, outsourcing teams). Good ones
+> earn steady 12-16% margins with little capital (ROIC 20-45%), and pay most of it out. In 2026 the market decided that AI
+> coding and agents will shrink billable hours: Accenture fell from $283 to a $116 low, EPAM and Amdocs halved [Fact:
+> Webull]. That fear may be partly right (we can't know yet), but it has made the best names **cheap for the first time in
+> this whole project**: **Cognizant (~19% a year expected at $58.14, buy price $57)** and **Accenture (~14%, buy $169)**,
+> then Leidos (~12%, government IT). Amdocs is cheaper still, but its largest-customer fight with T-Mobile and a 14-18%
+> revenue fall guided for FY2027 make it too hard. Wind: **neutral with AI headwind risk**: demand to install AI is real,
+> but price per project is likely to fall.
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** our own reasoning · **[Reference]** news or third party.
+> Numbers: SEC EDGAR companyfacts pulled 2026-12-18 by `data/peer_metrics.py` (20 companies incl. neighbours filed in
+> business_services: BAH, IT, G, EXLS) and `data/latest_quarter.py`; prices Webull close 2026-12-17. Foreign filers (INFY,
+> WIT, GIB) left out.
 
 ## 1. Industry economics
 
-- How the industry makes money:
-- Supply and demand, cyclicality:
-- What decides cost and competitive advantage:
-- Regulation and policy that matter:
-- Tailwind or headwind for the next 10 years, with evidence:
+| Group | Companies | Economics |
+|---|---|---|
+| Global consulting and outsourcing | ACN, CTSH, EPAM, G, EXLS | Margins 10-16%, capex ~1-2% of sales, pay out most profit |
+| Government IT and services | LDOS, CACI, SAIC, BAH, PSN | Margins 7-12%; clearances and incumbency; budget risk |
+| Resellers / infrastructure | CDW, KD, DXC, UIS, RXT | Thin margins (Kyndryl, DXC, Unisys, Rackspace shrinking or loss-making); CDW the exception |
+| Telecom software and services | DOX | Long contracts with few big telecoms |
 
-## 2. Key metrics to compare companies in this industry
+- **AI is the big unknown.** If AI tools cut the hours needed for coding, testing and support by 30-50%, revenue per client
+  falls unless firms move to fixed-price or outcome pricing. Cognizant cut 2026 growth guidance twice though margins hit a
+  record in Q3 2026 [Reference: Finviz]. We use modest growth (4-6%) and lower exit multiples (14-16x) for that reason.
+- **Government IT**: spending cuts in 2025 (DOGE) then recovery; margins at Leidos are above their 10-year range.
 
-- Revenue per employee
-- utilization
-- attrition
-- operating margin
-- client concentration
+## 2. Peer table
 
-## 3. Peer table
-
-USD millions; ratios are 5-year averages unless noted. ROE uses beginning-of-year equity.
-Source: SEC EDGAR 10-K data (write the date you pulled it).
-
-| Ticker | Market cap | Gross margin | EBIT margin | ROIC | ROE (start equity) | $ earned per $1 retained (5y) | Net debt / EBITDA | CFO / net income | SBC / revenue | EV/OE now | EV/OE 10y median | Status |
+USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/m when equity is negative or tiny).
+| Ticker | FY | Revenue | Op. margin last | Op. margin 10y avg | Worst 10y | ROE 5y | ROIC 5y | Retained (company) | Retained per share 10y | Revenue growth 10y | Net debt/EBITDA | SBC/revenue |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ACN | 2026 | 74,183 | 15% | 15% | 14% | 30% | 45% |  | 13c | 8% | -0.2 | 3% |
+| CDW | 2025 | 22,424 | 7% | 7% | 6% | 80% | 20% | 30c | 13c | 6% | 2.6 |  |
+| CTSH | 2025 | 21,108 | 16% | 15% | 13% | 18% | 22% | 29c | 7c | 5% | -0.3 | 1% |
+| LDOS | 2025 | 17,174 | 12% | 8% | 4% | 21% | 13% | 51c | 48c | 13% | 1.5 | 1% |
+| KD | 2025 | 15,092 | 3% | -3% | -10% | -16% | -3% |  |  |  | 3.9 | 0% |
+| DXC | 2025 | 12,644 | 8% | 10% | 6% | 4% | 13% |  |  | 6% | 0.8 | 1% |
+| BAH | 2025 | 11,217 | 9% | 9% | 5% | 61% | 21% |  | 20c |  | 2.7 | 1% |
+| CACI | 2026 | 9,568 | 10% | 8% | 7% | 13% | 10% | 5c | 12c | 10% | 4.7 | 1% |
+| SAIC | 2025 | 7,262 | 7% | 7% | 5% | 22% | 11% |  | 14c | 5% | 4.2 | 1% |
+| IT | 2025 | 6,497 | 16% | 15% | -0% | 183% | 42% |  | 12c | 12% | 1.0 | 2% |
+| PSN | 2025 | 6,364 | 7% | 5% | 2% | 7% | 8% | 23c |  |  | 1.4 | 1% |
+| EPAM | 2025 | 5,457 | 10% | 12% | 10% | 16% | 36% | 4c | 9c | 20% | -2.0 | 3% |
+| G | 2025 | 5,080 | 15% | 13% | 11% | 24% | 17% | 24c | 12c |  | 0.4 | 2% |
+| DOX | 2026 | 4,697 | 15% | 14% | 11% | 15% | 15% |  | 8c | 2% | 0.9 |  |
+| RXT | 2025 | 2,686 | -4% | -12% | -33% | 74% | -13% |  |  |  | 52.1 | 2% |
+| EXLS | 2025 | 2,088 | 15% | 12% | 6% | 22% | 25% |  | 17c |  | -0.1 | 4% |
+| UIS | 2025 | 1,950 | 4% | 5% | 3% | n/m | -49% |  |  | -4% | 3.2 | 1% |
+| TASK | 2025 | 1,184 | 12% | 8% | -7% | 7% | 9% | 119c |  |  | 0.2 | 3% |
+| NTCT | 2025 | 859 | 13% | -3% | -45% | -3% | -2% |  |  | -1% |  | 7% |
+| INOD | 2025 | 252 | 16% | 5% | -13% | 22% | 60% | 51c | 122c | 16% |  | 4% |
 
-## 4. Verdict: who is the best business here and why
+## 3. Deep dives (2026-12-18, lean)
 
-## 5. Companies in this folder
+| Ticker | Intrinsic | Buy price | Price 2026-12-17 | EV/OE | Expected return at price | Margin | Note |
+|---|---|---|---|---|---|---|---|
+| CTSH | $91 | **$57** | $58.14 | 10.1x | 19.4% | 30% | **~2% above buy price** |
+| ACN | $250 | **$169** | $213.98 | 14.2x | 14.0% | 30% | Best business here |
+| LDOS | $160 | **$88** | $134.74 | 14.4x | 11.6% | 30% | Normal margin 10.5% |
+| EPAM | $174 | **$104** | $149.23 | 14.8x | 9.9% | 35% | Profits flat since 2021 |
+| CDW | $131 | **$67** | $180.30 | 19.8x | 3.0% | 30% | Leveraged reseller |
+| CACI | $492 | **$212** | $696.85 | 24.0x | 1.9% | 30% | Debt-funded deals |
 
-| Ticker | Status | Buy price | Research |
-|---|---|---|---|
+All Watch. **Watch not now:** SAIC, BAH, G, EXLS, IT (Gartner, research). **Too hard:** DOX (T-Mobile dispute, FY2027
+revenue guided -14 to -18% [Reference: Finviz, Light Reading]), KD, DXC, UIS, RXT (shrinking or loss-making, leverage),
+PSN (poor 10-yr returns), NTCT, TASK, INOD (one big customer, AI data labelling boom).
+
+## 4. Method notes
+
+- OE before interest from GAAP operating income (SBC expensed), deal amortisation added back after tax. Leidos valued on a
+  10.5% normal margin (12.3% TTM). Accenture's recurring "business optimisation" costs left in as a cost.
+- TODO: Leidos Q3 2026 debt (FY2025 figure used).
