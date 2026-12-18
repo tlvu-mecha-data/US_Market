@@ -607,6 +607,14 @@ Format:
 - What would prove me wrong: capex falling back toward depreciation with margins intact → raise Big Tech owner earnings.
 - Review on: FY2026 10-Ks (Feb 2027).
 
+## 2026-12-18 — JKHY — Watch (payments gap deep dive, US_Market workspace)
+
+- Decision: Watch, buy price $82 (price $149.49 on 2026-12-17; intrinsic $116; ~5%/yr expected now). Low risk, 25% margin.
+- Why: core banking software for community banks, margins 22–25% every year, no debt, very sticky customers; but EV/OE 22.5x
+  and the per-share retained test fails (buybacks at 30–40x).
+- Also: WEX, PAY, CASS watch not now; EVTC too hard (leverage); MKTX being bought by ICE.
+- Review on: FY2027 Q2 results (Feb 2027).
+
 ## 2026-12-18 — RTX — Watch
 - Price: $196.59 (Webull close 2026-12-17)  Buy price: **$80**  Intrinsic value: $123; after 35% margin $80; 20%-return price $82 (bear ~$97, bull ~$151)
 - Thesis: Collins (aircraft systems), Pratt & Whitney (engines, F135), Raytheon (missiles), each ~1/3 of sales; backlog $340B;
