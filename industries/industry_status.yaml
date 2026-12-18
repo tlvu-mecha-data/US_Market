@@ -19,7 +19,7 @@ asset_managers_brokers: {status: not_started, wind: neutral, updated: null, best
 pharma_biotech: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 healthcare_services: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 life_science_tools: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
-beverages: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
+beverages: {status: done, wind: neutral, updated: '2026-12-18', best: KO, suggested: [KO, PEP, MNST, FIZZ]}  # covered by food_household study (Duet)
 retail: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 restaurants_leisure: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 apparel_luxury: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
@@ -30,7 +30,7 @@ real_estate: {status: not_started, wind: neutral, updated: null, best: null, sug
 homebuilders: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 conglomerates: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 tech_hardware: {status: done, wind: neutral, updated: "2026-12-18", best: [AAPL, APH, MSI], suggested: [NSSC, GRMN, FN]}
-food_household: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
+food_household: {status: done, wind: headwind, updated: '2026-12-18', best: KO, suggested: [KO, PG, PEP, PM, COST, MNST, CASY, SFM, FIZZ, INGR]}  # consumer staples study incl. food/drug retail (Duet)
 autos: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
 materials: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
 telecom_cable: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
