@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "UNP"
+name: "Union Pacific"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # standalone railroad is low-medium; pending Norfolk Southern purchase (debt ~3.3x EBITDA at close, integration, STB conditions) raises it. MOS set to 35% (between medium and high).
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and Q1-Q3 2026; FY2025 lines checked against UNP 8-K Ex. 99.1 (Q4/FY2025 release, Jan 2026, sec.gov) - revenue, operating income, net income, EPS, debt, equity, CFO, capex, dividends, buybacks all match. Q3 2026 checked against Railway Age 2026-10-22. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the $5.9B one-off tax-reform gain. 2025 other_adjustments removes the $250M gain on asset sales. Maintenance capex = all capex (railroads must keep spending to keep the network; capex is 1.4-1.6x D&A every year). Valuation is UNP STANDALONE; the Norfolk Southern purchase is covered in research.md section 5."
+
+market:
+  price: 278.78            # close 2026-12-17 (Webull pre_close, read 2026-12-18 ~10:48 ET; intraday $283.74)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 594.5  # Q3 2026 diluted weighted average (Webull); 594.2m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1289
+  long_term_debt: 29035    # includes finance leases 72
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025 note (about $1B; small next to $30B debt)
+  cash: 2211
+  short_term_investments: 875
+  operating_cash_needed: 550   # ~2% of TTM revenue (~$26.4B)
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 19941, net_income: 4233, dividends: 1879, buybacks_net: 3105, equity_end: 19932, d_and_a: 2038, capex: 3505, maintenance_capex: 3505, sbc: , interest_expense: 698, other_adjustments: 0}
+  - {year: 2017, revenue: 21240, net_income: 4850, dividends: 1982, buybacks_net: 4013, equity_end: 24856, d_and_a: 2105, capex: 3238, maintenance_capex: 3238, sbc: , interest_expense: 719, other_adjustments: 0}
+  - {year: 2018, revenue: 22832, net_income: 5966, dividends: 2299, buybacks_net: 8225, equity_end: 20423, d_and_a: 2191, capex: 3437, maintenance_capex: 3437, sbc: , interest_expense: 870, other_adjustments: 0}
+  - {year: 2019, revenue: 21708, net_income: 5919, dividends: 2598, buybacks_net: 5804, equity_end: 18128, d_and_a: 2216, capex: 3453, maintenance_capex: 3453, sbc: , interest_expense: 1050, other_adjustments: 0}
+  - {year: 2020, revenue: 19533, net_income: 5349, dividends: 2626, buybacks_net: 3705, equity_end: 16958, d_and_a: 2210, capex: 2927, maintenance_capex: 2927, sbc: , interest_expense: 1141, other_adjustments: 0}
+  - {year: 2021, revenue: 21804, net_income: 6523, dividends: 2800, buybacks_net: 7291, equity_end: 14161, d_and_a: 2208, capex: 2936, maintenance_capex: 2936, sbc: , interest_expense: 1157, other_adjustments: 0}
+  - {year: 2022, revenue: 24875, net_income: 6998, dividends: 3159, buybacks_net: 6282, equity_end: 12163, d_and_a: 2246, capex: 3620, maintenance_capex: 3620, sbc: , interest_expense: 1271, other_adjustments: 0}
+  - {year: 2023, revenue: 24119, net_income: 6379, dividends: 3173, buybacks_net: 705, equity_end: 14788, d_and_a: 2318, capex: 3606, maintenance_capex: 3606, sbc: , interest_expense: 1340, other_adjustments: 0}
+  - {year: 2024, revenue: 24250, net_income: 6747, dividends: 3213, buybacks_net: 1505, equity_end: 16890, d_and_a: 2398, capex: 3452, maintenance_capex: 3452, sbc: , interest_expense: 1269, other_adjustments: 0}
+  - {year: 2025, revenue: 24510, net_income: 7138, dividends: 3236, buybacks_net: 2679, equity_end: 18467, d_and_a: 2465, capex: 3791, maintenance_capex: 3791, sbc: , interest_expense: 1253, other_adjustments: -250}
+
+assumptions:
+  normalized_owner_earnings: 6200  # research.md section 6: FY2025 adjusted NI 6,947 + D&A 2,465 - capex excl. $311M lease buyouts 3,480 = 5,932;
+                                   # TTM to Q3 2026: NI 7,618 - 250 one-off gain + D&A ~2,540 - capex ~3,450 = ~6,460. 6,200 = middle,
+                                   # since 2026 has a freight upturn and higher fuel surcharges. SBC already inside net income.
+  normalize_years: 3
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06                 # [Inference] price above inflation (~3-4%) + modest volume (1-2%) + some productivity; company targets HSD-LDD EPS growth to 2027 but that includes buybacks (now suspended for the merger)
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15          # [Fact-based] retained-earnings test 9-15c per $1 (research.md section 3); company ROIC 16.3% (8-K FY2025)
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] below today's ~31x; UNP's P/E ranged ~17-25x over 2016-2025
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
