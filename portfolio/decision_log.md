@@ -651,6 +651,16 @@ Format:
 - Review on: Q2 FY2027 results (late Jan 2027) and any new China export rule.
 - Plain-English doc: https://claude.ai/artifact/53Tmx4W6zMrM6Gj5LEJLKY
 
+## 2026-12-18 — Insurance — industry study + 10 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (price 2026-12-17 → buy): PGR 225.81→156, CB 352.82→214, TRV 377.51→170, ACGL 99.71→86,
+  RLI 61.02→39, KNSL 403.56→247, PLMR 167.52→79, MRSH 205.65→83, AJG 275.30→56, BRO 71.37→25.
+- Why: insurers valued on through-the-cycle ROE (the 2023-25 hard market is ending; commercial rates -5% in Q3 2026).
+  Closest: Arch Capital (~16%/yr expected) and Kinsale (~16%/yr). Brokers great but dear (EV/OE 22-36x).
+- Too hard: 12 life insurers, AIG, Florida/California cat writers, insurtechs, MBI, AGO.
+- Next: mortgage insurers (ESNT, MTG, NMIH, RDN) at ~1x book.
+- Review on: FY2026 10-Ks (Feb 2027).
+
 ## 2026-12-18 — LRCX — Watch
 - Price: $199.65 (Webull close 2026-12-17; $189.46 intraday 2026-12-18)  Buy price: **$103**  Intrinsic value: $155; after 30% MOS $109; 20%-return price $103 (bear ~$69, bull ~$131)
 - Thesis: etch leader and strong number two in deposition; service business ~$2.5B a quarter (+40%); no loss year FY2017–26,
