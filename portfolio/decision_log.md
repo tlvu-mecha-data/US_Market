@@ -1199,3 +1199,12 @@ Format:
 - What would prove me wrong: 14% growth and a 34x exit still give a 20%-price of only ~$35.
 - Review on: FY2026 results (late Feb 2027) or price below ~$30. Open: 10-K Items 1A/3, proxy.
 - Plain-English doc: https://claude.ai/artifact/LzGvAqo3togX4PTK3BWbgL
+
+## 2026-12-18 — MATX (Matson): Watch, buy price $83
+- Price $194.88 (close 2026-12-17). Intrinsic value $149; after 40% MOS $89; 20%-a-year price $83; buy price $83. Expected ~0%/yr at today's price (~8% if the ~18x multiple holds).
+- Why: protected Jones Act lanes to Hawaii/Alaska/Guam, little debt, shares cut 43m → 29.6m; but profit swings with China expedited rates (NI $83m 2019 → $1,064m 2022 → $297m 2023 → ~$570m 2026E).
+- Quality: ROE on start equity 11–24% in normal years; retained test ~19c 2016-25 (borderline fail), 14c 2020-25 (fail).
+- Risks: US–China tariffs (April 2025 tariffs muted the 2025 peak), e-commerce rules, costly new ships (~$375m new-ship spend in 2026). No management red flags found.
+- What would prove me wrong: China premium holds through a full trade downturn; at $450m normal OE and 15x, 20%-price ~$130.
+- Review on: FY2026 10-K (late Feb 2027) or a sharp drop in a weak China year. Numbers: Webull, Q3 2026 checked vs the 8-K release.
+- Plain-English doc: https://claude.ai/artifact/KM6CWngJUDm8m5TohiEr71

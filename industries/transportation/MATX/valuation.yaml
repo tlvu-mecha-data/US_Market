@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MATX"
+name: "Matson, Inc."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # profits swing 5x with China-US ocean rates and trade policy; ~40% of ocean profit now from the China expedited lanes
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026; Q3 2026 checked against Matson 8-K Ex. 99.1 (2026-11-04, sec.gov copy): net income $209.4m, EPS $6.96, debt $331.2m, cash $221.9m, CCF $298.6m, Q4 outlook. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet). 2017 NI excludes the $155m tax-reform gain (Webull extra item). Webull reports SBC inside NI. Capital Construction Fund (tax-deferred cash for new ships, $298.6m at Q3 2026) left out of net cash because it is earmarked for vessels."
+
+market:
+  price: 194.88            # close 2026-12-17 (Webull pre_close, read 2026-12-18 ~11:07 ET; intraday $194.20)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 30.1   # Q3 2026 diluted weighted average (Webull); 29.6m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 40
+  long_term_debt: 291      # $291.5m before loan fees (Q3 release)
+  lease_liabilities: 0     # TODO: operating lease liability (chartered ships, terminals) from 10-K note
+  cash: 222
+  short_term_investments: 0
+  operating_cash_needed: 70   # ~2% of TTM revenue (~$3.7B)
+  minority_interest: 0
+  non_operating_assets: 0     # CCF $298.6m left out (earmarked for new ships)
+
+history:
+  - {year: 2016, revenue: 1941.6, net_income: 80.5, dividends: 32.2, buybacks_net: 36.8, equity_end: 471.5, d_and_a: 97.1, capex: 179.4}
+  - {year: 2017, revenue: 2046.9, net_income: 77.0, dividends: 33.8, buybacks_net: 17.4, equity_end: 677.2, d_and_a: 101.2, capex: 307.2}
+  - {year: 2018, revenue: 2222.8, net_income: 109.0, dividends: 35.4, buybacks_net: -0.7, equity_end: 755.3, d_and_a: 94.4, capex: 401.2}
+  - {year: 2019, revenue: 2203.1, net_income: 82.7, dividends: 37.2, buybacks_net: -0.3, equity_end: 805.7, d_and_a: 100.4, capex: 310.3}
+  - {year: 2020, revenue: 2383.3, net_income: 193.1, dividends: 39.2, buybacks_net: -0.1, equity_end: 961.2, d_and_a: 114.9, capex: 192.3}
+  - {year: 2021, revenue: 3925.3, net_income: 927.4, dividends: 45.9, buybacks_net: 198.3, equity_end: 1667.4, d_and_a: 135.9, capex: 325.3}
+  - {year: 2022, revenue: 4343.0, net_income: 1063.9, dividends: 48.0, buybacks_net: 397.0, equity_end: 2296.9, d_and_a: 141.3, capex: 211.1}
+  - {year: 2023, revenue: 3094.6, net_income: 297.1, dividends: 45.0, buybacks_net: 155.2, equity_end: 2400.7, d_and_a: 144.4, capex: 248.4}
+  - {year: 2024, revenue: 3421.8, net_income: 476.4, dividends: 44.8, buybacks_net: 199.1, equity_end: 2652.0, d_and_a: 153.1, capex: 310.1}
+  - {year: 2025, revenue: 3344.5, net_income: 444.8, dividends: 44.9, buybacks_net: 303.3, equity_end: 2759.0, d_and_a: 166.9, capex: 393.4}
+
+assumptions:
+  normalized_owner_earnings: 340   # [Inference] mid-cycle NI ~$400m (2023-25 avg $406m; 2026E ~$570m boom; 2016-19 avg ~$90m)
+                                   # less ~$60m because new Jones Act ships cost far more than the old ones they replace
+                                   # (maintenance capex ~1.3x D&A of ~$205m). SBC inside NI.
+  normalize_years: 5
+  maintenance_capex_factor: 1.3
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03                 # [Inference] Hawaii/Alaska/Guam ~flat to +2%; China lanes may shrink or grow; buybacks add per share
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 12                   # [Guess] mid-cycle multiple; Matson's P/E ran ~5x at peaks to ~20x+ at troughs
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
