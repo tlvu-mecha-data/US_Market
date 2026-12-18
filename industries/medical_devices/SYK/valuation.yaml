@@ -1,0 +1,184 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SYK"
+name: "Stryker Corporation"
+industry: "medical_devices"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # steady 25-26% adjusted margins and 30+ years of dividend raises; but $15B debt, negative tangible equity, acquisitions earn ~11-12%, 2026 cyberattack and US orthopaedic slowdown
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and Q1-Q3 2026 (data.sec.gov blocked from this session); checked against Stryker's FY2025 results release (8-K, 2026-01-29: sales 25,116, GAAP EPS 8.40, adjusted 13.63, CFO 5,044) and the Q3 2026 10-Q / release (sales 6,520, EPS 1.96, debt 14,930, leases 503); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2025: MedSurg & Neurotechnology 15,647 (62%), Orthopaedics 9,469 (38%). Inari Medical bought early 2025 (~$4.96B cash for acquisitions in 2025); Spinal Implants sold 2025. March 11 2026 cyberattack shut ordering and shipping for weeks. 2026 guide cut in Oct to 6.5-7% organic, adjusted EPS $14.80-14.90."
+
+market:
+  price: 290.88            # USD per share, close 2026-12-17 (Webull pre_close; 291.04 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 384.7  # Q3 2026 weighted-average diluted (10-Q); 380.7m outstanding after the $1B Q3 buyback
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 754      # current maturities (10-Q Q3 2026)
+  long_term_debt: 14176     # 10-Q Q3 2026
+  lease_liabilities: 503    # operating leases 160 current + 343 non-current (10-Q Q3 2026 note 6)
+  cash: 3271                # cash and equivalents (10-Q Q3 2026)
+  short_term_investments: 0
+  operating_cash_needed: 520 # ~2% of 2026E revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = Webull net stock retired (2020-2025 none reported).
+# d_and_a includes amortization of acquired intangibles (732 in 2025); maintenance_capex set to actual capex, so the
+# owner earnings table below adds back amortization (cash earnings). GAAP net income carries "special" charges every year
+# (restructuring, acquisition and integration, recalls, impairments: ~$1.0B pre-tax in 2025) and a $660m tax charge in 2025.
+# 2018 net income includes a $1.56B one-off tax benefit. interest_expense = interest paid (cash flow).
+# sbc: TODO from the 10-K cash flow statement; 9M 2026 was 208 (10-Q), so about 280 a year.
+history:
+  - year: 2016
+    revenue: 11325
+    net_income: 1647
+    dividends: 568
+    buybacks_net: 13
+    equity_end: 9550
+    d_and_a: 546
+    capex: 490
+    maintenance_capex: 490
+    sbc:
+    interest_expense: 180
+    other_adjustments: 0
+  - year: 2017
+    revenue: 12444
+    net_income: 1020
+    dividends: 636
+    buybacks_net: 230
+    equity_end: 9966
+    d_and_a: 642
+    capex: 598
+    maintenance_capex: 598
+    sbc:
+    interest_expense: 264
+    other_adjustments: 0
+  - year: 2018
+    revenue: 13601
+    net_income: 3553
+    dividends: 703
+    buybacks_net: 300
+    equity_end: 11730
+    d_and_a: 723
+    capex: 572
+    maintenance_capex: 572
+    sbc:
+    interest_expense: 248
+    other_adjustments: 0
+  - year: 2019
+    revenue: 14884
+    net_income: 2083
+    dividends: 778
+    buybacks_net: 307
+    equity_end: 12807
+    d_and_a: 778
+    capex: 649
+    maintenance_capex: 649
+    sbc:
+    interest_expense: 286
+    other_adjustments: 0
+  - year: 2020
+    revenue: 14351
+    net_income: 1599
+    dividends: 863
+    buybacks_net: 0
+    equity_end: 13084
+    d_and_a: 812
+    capex: 487
+    maintenance_capex: 487
+    sbc:
+    interest_expense: 304
+    other_adjustments: 0
+  - year: 2021
+    revenue: 17108
+    net_income: 1994
+    dividends: 950
+    buybacks_net: 0
+    equity_end: 14877
+    d_and_a: 990
+    capex: 525
+    maintenance_capex: 525
+    sbc:
+    interest_expense: 325
+    other_adjustments: 0
+  - year: 2022
+    revenue: 18449
+    net_income: 2358
+    dividends: 1051
+    buybacks_net: 0
+    equity_end: 16616
+    d_and_a: 998
+    capex: 588
+    maintenance_capex: 588
+    sbc:
+    interest_expense: 324
+    other_adjustments: 0
+  - year: 2023
+    revenue: 20498
+    net_income: 3165
+    dividends: 1139
+    buybacks_net: 0
+    equity_end: 18593
+    d_and_a: 1028
+    capex: 575
+    maintenance_capex: 575
+    sbc:
+    interest_expense: 356
+    other_adjustments: 0
+  - year: 2024
+    revenue: 22595
+    net_income: 2993
+    dividends: 1219
+    buybacks_net: 0
+    equity_end: 20634
+    d_and_a: 1050
+    capex: 755
+    maintenance_capex: 755
+    sbc:
+    interest_expense: 396
+    other_adjustments: 0
+  - year: 2025
+    revenue: 25116
+    net_income: 3246
+    dividends: 1284
+    buybacks_net: 0
+    equity_end: 22420
+    d_and_a: 1193
+    capex: 761
+    maintenance_capex: 761
+    sbc:
+    interest_expense: 582
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 5650  # UNLEVERED (net debt is in EV). Built in research.md section 6:
+                                   # 2026E adjusted net income ~5,720 ($14.85 x 385.5m; SBC is already a cost in it)
+                                   # - recurring special charges ~230 after tax (restructuring, recalls, EU MDR, legal: happen every year)
+                                   # - capex above depreciation ~200 after tax (capex ~800 vs depreciation ~460-560)
+                                   # + net interest ~360 after tax (2026 run rate ~$440m pre-tax) => ~5,650.
+                                   # Amortization of acquired intangibles (~$730m) is added back as non-cash; the acquisition
+                                   # spending it reflects is charged through the payout ratio below.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.08                 # [Guess] organic sales 6-7% (2026-27 guide and BTIG view), some margin gain, ~1% from deals
+  growth_6_10: 0.06
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # [Inference] ~half of owner earnings goes to dividends and buybacks; the rest to deals (~$2B a year on average 2016-2025)
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] steady 6-8% grower; below today's ~22x and its 2021-2025 range
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
