@@ -901,3 +901,17 @@ Format:
 - What would prove me wrong: Apple share below ~75% with PC/car/glasses sales growing → 30% MOS, buy ~$78.
 - Review on: Q3 FY2027 results (early Feb 2027) and FY2027 10-K (May 2027). Apple in-sourcing → Too hard.
 - Plain-English doc: https://claude.ai/artifact/WpS4Xj8CKYwzKHRMGFp4Li
+
+## 2026-12-18 — ADI — Watch
+- Price: $362.86 (Webull close 2026-12-17; intraday 2026-12-18 $359.99)  Buy price: **$129**  Intrinsic value: $185; after 30% MOS $129; 20%-return price $136
+- Thesis: big analog / mixed-signal maker (data converters, amplifiers, power, sensors), mostly industrial and auto; free cash flow
+  29–39% of revenue FY2022–26, never a loss in 10 years, returns ~100% of free cash flow ($5.4B of $5.5B in FY2026).
+- Why only Watch: FY2026 is a restocking + data center boom (revenue +38%, Q4 run rate ~$17.5B vs FY2024 trough $9.4B); valued on
+  normal unlevered OE ~$5.0B ($14.5B × 33% FCF after stock pay + interest) = EV/OE 37×. Expected return about −2% a year at $363.
+- Quality: ROE on start equity 5-year average 8.4% (goodwill + intangibles $35.0B > equity $33.9B after Linear 2017 and Maxim 2021).
+  Cash retained test n/a (paid out 141% of net income); Maxim's ~$25.6B of shares added ~$2.8–3.2B of yearly cash earnings = ~11–12c
+  per $1 (fails 20c).
+- Risk medium (30% MOS): cycle; China (share TODO from 10-K) and the Chinese anti-dumping probe on US analog chips; goodwill; low tax rate.
+- What would prove me wrong: GAAP ROE rising above 15% and holding through a downturn as deal amortization runs off.
+- Review on: Q1 FY2027 results (Feb 2027); FY2026 10-K (China share, stock pay, amortization).
+- Plain-English doc: https://claude.ai/artifact/WUp8aAGMjPvu5NSiEXaPz7

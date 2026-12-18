@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year ends late Oct / early Nov (FY2026 = year to 31 Oct 2026).
+
+ticker: "ADI"
+name: "Analog Devices"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # top-2 analog maker with ~75,000 products and long design lives, but cyclical (FY2024 revenue -23%), $35B of goodwill+intangibles from Linear (2017) and Maxim (2021) that earn ~11c per $1, China share and US-China chip trade rules
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and Q4 FY2026 quarter (data.sec.gov blocked from this session); FY2026 revenue, operating cash flow and free cash flow checked against ADI's results release of 2026-11-24 (match); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 is a restocking boom: revenue $15.18B (+38%), Q4 $4.37B (+42%), Q1 FY2027 guide $4.4B. buybacks_net = shares bought back minus shares issued (Webull net stock issued/retired, sign flipped). Maxim (Aug 2021) was paid in shares (~$25.6B, APIC jump), so the cash-based retained test below understates capital put in; see research.md section 4. sbc = Webull 'non-cash items' line [Inference: mostly stock pay]."
+
+market:
+  price: 362.86            # Webull close 2026-12-17 (pre_close; intraday 2026-12-18 $359.99)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 486.1  # Q4 FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 year end (31 Oct 2026)"
+  short_term_debt: 1683    # notes $340M + current long-term debt $1,343M
+  long_term_debt: 9744
+  lease_liabilities: 0
+  cash: 4599
+  short_term_investments: 599
+  operating_cash_needed: 1000   # [Inference] kept back for working capital
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2017, revenue: 5246, net_income: 805, dividends: 602, buybacks_net: -87, equity_end: 10162, d_and_a: 584, capex: 204, sbc: 452, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 6225, net_income: 1507, dividends: 703, buybacks_net: 127, equity_end: 11268, d_and_a: 799, capex: 255, sbc: 188, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 5991, net_income: 1363, dividends: 777, buybacks_net: 496, equity_end: 11709, d_and_a: 811, capex: 275, sbc: 205, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5603, net_income: 1221, dividends: 886, buybacks_net: 176, equity_end: 11998, d_and_a: 811, capex: 166, sbc: 195, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 7318, net_income: 1390, dividends: 1109, buybacks_net: 3042, equity_end: 37993, d_and_a: 1075, capex: 344, sbc: 763, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 12014, net_income: 2749, dividends: 1545, buybacks_net: 2543, equity_end: 36465, d_and_a: 2297, capex: 699, sbc: 640, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 12306, net_income: 3315, dividends: 1679, buybacks_net: 2845, equity_end: 35565, d_and_a: 2293, capex: 1261, sbc: 308, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 9427, net_income: 1635, dividends: 1795, buybacks_net: 494, equity_end: 35176, d_and_a: 2104, capex: 730, sbc: 286, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11020, net_income: 2267, dividends: 1924, buybacks_net: 2056, equity_end: 33816, d_and_a: 1999, capex: 534, sbc: 312, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 15179, net_income: 4997, dividends: 2088, buybacks_net: 3199, equity_end: 33909, d_and_a: 1995, capex: 733, sbc: 281, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5000  # UNLEVERED. Normal revenue ~$14.5B (FY2022-23 peak ~$12.2B grown ~6%/yr; FY2024 trough $9.4B;
+                                   # FY2026 $15.2B and Q4 run rate ~$17.5B are a restocking + data center boom) x 33% free cash flow
+                                   # after stock pay (FCF/revenue 29-39% FY2022-26, less ~2-3% stock pay) = $4,785M, plus ~$225M
+                                   # after-tax net interest (debt is in EV). Cash flow is used, not GAAP net income, because ~$1B+ a
+                                   # year of acquired-intangible amortization is not a cash cost. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.12
+  growth_1_5: 0.07                 # [Guess] analog market ~5-6%/yr + data center/industrial automation + buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact] FY2026 returned $5.4B of $5.5B free cash flow (results release 2026-11-24)
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] same as TXN
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
