@@ -796,3 +796,15 @@ Format:
 - What would prove me wrong: AI revenue holding through a hyperscaler spending pause; VMware revenue steady after price rises and the EU matter settled.
 - Review on: Q1 FY2027 results (March 2027), EU interim-measures decision.
 - Plain-English doc: https://claude.ai/artifact/Phwgs5hcrP4vfsyJPr1wyr
+
+## 2026-12-18 — UTMD — Watch
+- Price: $69.59 (Webull close 2026-12-17)  Buy price: **$31**  Intrinsic value: ~$48; after 35% margin $31; 20%-return price $40 (bear ~$41, bull ~$54)
+- Thesis: small hospital disposables (Filshie clip, NICU, blood pressure kits, labor & delivery); ~57% gross and ~31% operating
+  margin, no debt, ~$60m cash after the Oct 2026 tender ($75, 327,740 shares). Operating business earns ~27% after tax.
+- Why only Watch: sales $52.3m (2022) → $38.5m (2025), 2026 seen down ~7%; EPS flat over 10 years; retained test fails (~3c);
+  EV ~16x owner earnings (~$8.7m) for a shrinking business; expected about -3% to +4% a year at $70.
+- Risks: Filshie −33% in Q3 2026; PendoTECH and China BPM distributor lost; 4 Filshie suits left (2 trials 2027); NICU −18%;
+  tiny, thinly traded stock; CEO succession not named.
+- What would prove me wrong: Orion + new OEM customers bring total sales back to growth and Filshie stabilises (buy toward ~$40).
+- Review on: FY2026 results (early 2027), Filshie trials 2027, Orion's first full year.
+- Plain-English doc: https://claude.ai/artifact/TiVbawnYzjVTvhwPLNSJDk
