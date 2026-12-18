@@ -1266,3 +1266,12 @@ Format:
 - Why only Watch: EV/OE ~41× on normal OE ~$740m; expected ~−2%/yr at today's price.
 - Method: EV/owner earnings; growth 9% then 6%, payout 35%, exit 22×, MOS 30% (medium). Webull checked against FY2026 and Q2 FY2027 8-Ks.
 - Review on: Q3 FY2027 results (early March 2027). Plain-English doc: https://claude.ai/artifact/YUs8TQkXQ6F216P38RdQs6
+
+## 2026-12-18 — FIZZ (National Beverage): Watch, buy price $17.83
+- Price $34.82 (close 2026-12-17). Intrinsic value $25.47; 20%-a-year price $20.41; buy price $17.83 (30% MOS). Expected ~6%/yr at today's price.
+- Why: debt-free, ~15% net margin, ROE ~33-45% in normal years, but sales +2%/yr (price, not volume) and profit falling now (Q2 FY27 -28%, aluminum).
+- Quality: ROE on start equity 45.2% (5y avg, inflated by special dividends); retained test ~40c FY2019-26, n/a over FY2021-26 (paid out more than earned).
+- Risk medium (30% MOS): founder (~90) controls 73%, 1%-of-sales fee (~$12M/yr) to his company, no succession plan disclosed; aluminum/tariffs.
+- What would prove me wrong: volume growth returns and gross margin back near 37%; even 7% growth and 24x exit give a 20%-price of only ~$30.
+- Review on: Q3 FY2027 results (March 2027) or price below ~$20. Open: 2026 proxy, 10-K Item 1A.
+- Plain-English doc: https://claude.ai/artifact/BHSaV3EyEBTa2d7GJAvRXu

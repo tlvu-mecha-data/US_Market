@@ -17,4 +17,4 @@ Valuation type: Operating (EV / owner earnings)
 |---|---|---|---|
 | KO | Watch | $35.50 | [KO/research.md](KO/research.md) |
 | PEP | Watch | $56.76 | [PEP/research.md](PEP/research.md) |
-| MNST, FIZZ | queued for deep dives (owner Duet) | | |
+| MNST, FIZZ | MNST done (Watch $18.61); FIZZ done 2026-12-18 (Watch $17.83, [research](FIZZ/research.md)) | | |
