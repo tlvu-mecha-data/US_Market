@@ -36,6 +36,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NDAQ](../industries/financial_data_exchanges/NDAQ/research.md) | financial_data_exchanges | tailwind | $110.45 | 2026-12-17 | $49.64 | **$34.04** | 224.4% above | -1.9% | 15.6% | 41.6% | EV/OE 38.0x | 2026-12-18 |
 |  | [ICE](../industries/financial_data_exchanges/ICE/research.md) | financial_data_exchanges | tailwind | $173.97 | 2026-12-17 | $87.38 | **$52.01** | 234.5% above | 0.4% | 10.8% | 1.5% | EV/OE 29.0x | 2026-12-18 |
 |  | [MSCI](../industries/financial_data_exchanges/MSCI/research.md) | financial_data_exchanges | tailwind | $630.51 | 2026-12-17 | $260.50 | **$182.35** | 245.8% above | -1.5% | 111.1% | — | EV/OE 45.0x | 2026-12-17 |
+|  | [HUBB](../industries/electrical_equipment/HUBB/research.md) | electrical_equipment | tailwind | $428.01 | 2026-12-17 | $235.07 | **$119.82** | 257.2% above | -1.2% | 26.6% | 31.2% | EV/OE 27.7x | 2026-12-18 |
 
 ### Held or tracked without a buy price
 

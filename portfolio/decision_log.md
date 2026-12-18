@@ -284,3 +284,18 @@ Format:
 - Deep dives suggested: HUBB, ETN, POWL. Later: VRT, GEV (after FY2026 10-K), MOD (Modexus). Watch not now: AYI, NVT, ENS,
   PLPC, FPS, GNRC. Too hard: FSLR, NXT, ENPH, SEDG, ARRY, RUN, SHLS, FLNC, BE, PLUG, FCEL, BLDP, NPWR, AMSC, EAF, VICR.
 - Details: `industries/electrical_equipment/_industry.md`.
+
+## 2026-12-18 — HUBB — Watch
+- Price: $428.01 (Webull close 2026-12-17)  Buy price: **$120**  Intrinsic value: $235 on normal margins; after 35% MOS $153;
+  20%-return price $120 (binds)
+- Thesis: maker of must-work grid parts (63% of sales to utilities, which recover the cost in regulated rates) and electrical
+  parts for data centres and factories. Operating margin never below 12% and ROE ≥15% in 11 of 12 years; retained test 22–26¢
+  per $1 per share; free cash flow ≈ net income.
+- Why only Watch: margins at a record (~23% adjusted in 2026 vs ~15.5% before 2023); bought NSI Industries in June 2026 for
+  $3.0B (15.5× EBITDA) with debt, total debt $2.3B → $5.1B (~3× EBITDA); data-centre orders may be near a peak.
+- Method: owner earnings **before interest** (as ICE, FICO) ~$1,000M = pro forma sales ~$7.1B × 19% normal adjusted margin,
+  after 22.5% tax and maintenance capex; growth 6% organic, exit 16×, MOS 35%. EV/OE 27.7×; ~−1% a year expected at today's
+  price. Even record margins kept forever only justify ~$169 at 20% a year.
+- What would prove me wrong: margins hold >20% through a data-centre slowdown and debt falls below 2× → raise the buy price.
+  Too hard if NSI is written down or another large debt-funded deal follows.
+- Review on: FY2026 10-K (mid-Feb 2027).

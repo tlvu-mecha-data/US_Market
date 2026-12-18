@@ -1,0 +1,82 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HUBB"
+name: "Hubbell Incorporated"
+industry: "electrical_equipment"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # 35% margin set below: honest, steady grid-parts maker, but cyclical, margins at a record,
+                           # and debt tripled in 2026 for its largest deal ever (NSI Industries, $3.0B)
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts + Hubbell 10-K FY2025 (filed 2026-02-12), 10-Q Q3 2026 (filed 2026-10-28), Q3 2026 release (8-K 2026-10-27), NSI deal release (8-K 2026-05-04), officer change (8-K 2026-12-04); Webull for price"
+notes: "Deep dive 2026-12-18. Valued on NORMAL margins (19% adjusted operating margin vs ~23% in 2026 and 15-16% before 2023), pro forma for a full year of NSI. Owner earnings are before interest (debt is deducted in EV). Acquisitions not deducted; growth is organic only."
+
+market:
+  price: 428.01            # USD per share, close 2026-12-17 (Webull snapshot)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 53.0   # 52.62m outstanding (Webull) + ~0.4m awards; Q3 2026 diluted weighted average 53.1m (10-Q)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 613.8      # short-term debt and current portion of long-term debt (10-Q Q3 2026 balance sheet)
+  long_term_debt: 4506.4      # incl. $1.9B notes and $900m term loan raised for NSI (10-Q Note 2)
+  lease_liabilities: 186.4    # operating leases, current 48.4 + non-current 138.0
+  cash: 334.5
+  short_term_investments: 20.5
+  operating_cash_needed: 140  # [Guess] ~2% of sales
+  minority_interest: 12.2
+  non_operating_assets: 50    # [Guess] half of the $100.5m long-term investments (partly held for benefit plans)
+
+# history: calendar years from SEC companyfacts (10-K); year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026),
+#   equity_end 2026 = 30 Sep 2026. net_income = attributable to Hubbell. dividends = cash paid (2021 = DPS × shares [Inference]).
+# d_and_a = depreciation only (D&A less amortisation of acquired intangibles). capex = all capex.
+# other_adjustments = + 75% of amortisation of acquired intangibles (non-cash; after tax at ~25%), same method as MORN/BR.
+# Restructuring and deal costs are LEFT IN as costs. Acquisitions are not deducted (see normalized_owner_earnings).
+history:
+  - {year: 2014, revenue: 3359.4, net_income: 325.3, dividends: 121.2, buybacks_net: 105.5, equity_end: 1927.1, d_and_a: 55.4, capex: 60.3, sbc: 16.4, other_adjustments: 17.9}
+  - {year: 2015, revenue: 3390.4, net_income: 277.3, dividends: 133.7, buybacks_net: 79.1, equity_end: 1740.6, d_and_a: 57.0, capex: 77.1, sbc: 17.0, other_adjustments: 21.1}
+  - {year: 2016, revenue: 3505.2, net_income: 293.0, dividends: 144.0, buybacks_net: 246.8, equity_end: 1592.8, d_and_a: 58.6, capex: 67.2, sbc: 22.3, other_adjustments: 24.2}
+  - {year: 2017, revenue: 3668.8, net_income: 243.1, dividends: 157.6, buybacks_net: 92.5, equity_end: 1634.2, d_and_a: 63.3, capex: 79.7, sbc: 22.3, other_adjustments: 26.2}
+  - {year: 2018, revenue: 4481.7, net_income: 360.2, dividends: 172.3, buybacks_net: 40.0, equity_end: 1780.6, d_and_a: 79.5, capex: 96.2, sbc: 24.2, other_adjustments: 51.7}
+  - {year: 2019, revenue: 3946.6, net_income: 400.9, dividends: 186.6, buybacks_net: 35.0, equity_end: 1947.1, d_and_a: 69.2, capex: 86.7, sbc: 14.5, other_adjustments: 51.5}
+  - {year: 2020, revenue: 3682.5, net_income: 351.2, dividends: 201.4, buybacks_net: 41.3, equity_end: 2070.0, d_and_a: 72.4, capex: 82.8, sbc: 21.9, other_adjustments: 54.1}
+  - {year: 2021, revenue: 4194.1, net_income: 399.5, dividends: 213.0, buybacks_net: 11.2, equity_end: 2229.8, d_and_a: 73.4, capex: 90.2, sbc: 17.5, other_adjustments: 56.8}
+  - {year: 2022, revenue: 4947.9, net_income: 545.9, dividends: 229.6, buybacks_net: 182.0, equity_end: 2360.9, d_and_a: 72.8, capex: 129.3, sbc: 24.5, other_adjustments: 56.8}
+  - {year: 2023, revenue: 5372.9, net_income: 751.4, dividends: 245.5, buybacks_net: 30.0, equity_end: 2877.0, d_and_a: 76.2, capex: 165.7, sbc: 26.5, other_adjustments: 55.1}
+  - {year: 2024, revenue: 5628.5, net_income: 779.0, dividends: 267.3, buybacks_net: 40.0, equity_end: 3396.2, d_and_a: 95.5, capex: 180.4, sbc: 30.6, other_adjustments: 87.4}
+  - {year: 2025, revenue: 5844.6, net_income: 887.1, dividends: 286.6, buybacks_net: 225.0, equity_end: 3847.9, d_and_a: 102.5, capex: 155.1, sbc: 33.0, other_adjustments: 77.7}
+  - {year: 2026, revenue: 6593.7, net_income: 908.9, dividends: 300.9, buybacks_net: 203.5, equity_end: 4105.6, d_and_a: 145.4, capex: 178.5, sbc: 36.0, other_adjustments: 102.1}
+
+assumptions:
+  normalized_owner_earnings: 1000  # [Inference/Guess] NORMAL-margin, pro forma, before interest:
+                                   #   sales ~$7,100m (FY2026 guide +18-19% = ~$6,930m, plus ~5 months of NSI before it closed on 9 Jun 2026, NSI ~$570m/yr)
+                                   #   × 19% adjusted operating margin [Guess] (before acquired-intangible amortisation) = $1,349m
+                                   #   × (1 − 22.5% tax) = $1,045m, − $5m minority, − ~$35m (maintenance capex ~1.2× depreciation of ~$155m)
+                                   #   ≈ $1,005m → $1,000m. For scale: FY2026 at today's margin is ~$1,230m on the same basis
+                                   #   (adjusted EPS guide $20.50 × 53.2m + after-tax interest). Before-interest because debt ($5.1B) is
+                                   #   subtracted from EV; after interest the figure would be ~$825m.
+                                   #   Why 19%: 2014-2022 GAAP margin 12-15% + ~1.8 pts amortisation = ~15.5% adjusted; 2026 ~23% adjusted.
+                                   #   Credit for a better mix (low-margin residential lighting sold 2023; DMC Power and NSI earn well above
+                                   #   the group; NSI bought at 15.5× EBITDA on $570m sales ≈ 34% EBITDA margin [Inference]).
+  normalize_years: 2
+  maintenance_capex_factor: 1.2   # [Guess] capex was 1.5× depreciation in 2023-25 while adding capacity
+  add_back_interest: false        # handled inside the manual figure above
+  tax_rate: 0.225
+  growth_1_5: 0.06              # [Guess] ORGANIC, from the normal-margin base: utility grid spending (63% of sales, rate-based),
+                                # data-centre and light-industrial demand. Hubbell organic growth was ~1-3% a year in 2015-19,
+                                # high single digits in 2022-26 (price + volume); 2026 guide 10-11%
+  growth_6_10:                  # blank → 4.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80            # [Inference] organic growth needs working capital and some capacity capex
+  holding_years: 5
+  exit_ev_oe: 16                # [Guess] normal-cycle multiple for a quality electrical-parts maker; HUBB traded at ~18-20× P/E in 2015-19
+  target_return: 0.20
+  margin_of_safety: 0.35        # [Guess] between medium (30%) and high (40%): cyclical, record margins, new debt
+  buy_price_override:

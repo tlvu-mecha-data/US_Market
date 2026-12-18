@@ -11,7 +11,7 @@ aerospace_defense: {status: not_started, wind: tailwind, updated: null, best: nu
 industrial_machinery: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 building_construction: {status: not_started, wind: tailwind, updated: null, best: null, suggested: []}
 utilities: {status: done, wind: tailwind, updated: '2026-12-18', best: NEE, suggested: [NEE, WEC, ATO, AWR, CEG]}  # too hard: PCG, EIX, HE, FE, OTTR, VST, NRG, TLN; regulated returns fail the 20c test by design
-electrical_equipment: {status: done, wind: tailwind, updated: '2026-12-18', best: HUBB, suggested: [HUBB, ETN, POWL]}  # later: VRT, GEV (after FY2026 10-K), MOD; too hard: solar, hydrogen, storage, AMSC, VICR
+electrical_equipment: {status: done, wind: tailwind, updated: '2026-12-18', best: HUBB, suggested: [HUBB, ETN, POWL]}  # HUBB deep dive done 2026-12-18 (Watch $120); later: VRT, GEV (after FY2026 10-K), MOD; too hard: solar, hydrogen, storage, AMSC, VICR
 it_services: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 banks: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 insurance: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
