@@ -1,0 +1,153 @@
+# Tech hardware deep dives, 2026-12-18 (US_Market). OE = owner earnings BEFORE interest from GAAP operating income (stock pay
+# is a cost), on NORMAL margins where 2025-26 AI demand lifted margins above their 10-year range. Deal amortisation added back
+# after tax. Prices: Webull close 2026-12-17. Balance sheet: latest 10-Q via data/latest_quarter.py unless noted.
+AAPL:
+  name: Apple Inc.
+  status: watch
+  risk: low
+  price: 328.73
+  shares: 14720
+  oe: 130000
+  oe_note: "[Inference] FY2026 (Sep) operating income $158.1B x 0.84 (tax ~16%) = $132.8B; capex $9.0B below D&A $13.4B, so ~-$2.8B trimmed for a fair maintenance level. Margin 33% vs 10-yr avg 29.5%: services mix keeps it high, not trimmed."
+  bs: {short_term_debt: 1997, long_term_debt: 78114, lease_liabilities: 0, cash: 56722, short_term_investments: 20417, operating_cash_needed: 25000, minority_interest: 0, non_operating_assets: 70000}
+  g: 0.06
+  payout: 0.9
+  exit: 22
+  mos: 0.25
+  source: "SEC EDGAR companyfacts 10-K FY2026; non-current marketable securities ~$70B is a TODO estimate (need exact figure from the FY2026 10-K balance sheet); Webull price"
+  notes: "Lean deep dive 2026-12-18."
+CSCO:
+  name: Cisco Systems, Inc.
+  status: watch
+  risk: low
+  price: 125.22
+  shares: 3987
+  oe: 14500
+  oe_note: "[Inference] TTM Q1 FY2027 operating income $17.6B + purchased-intangible amortisation $0.9B = $18.5B x 0.82 = $15.2B; trimmed to $14.5B because AI networking orders (hyperscalers) lift today's level."
+  bs: {short_term_debt: 0, long_term_debt: 29533, lease_liabilities: 0, cash: 15918, short_term_investments: 8700, operating_cash_needed: 5000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.9
+  exit: 16
+  mos: 0.25
+  source: "SEC EDGAR companyfacts 10-K FY2026 (Jul) balance sheet, 10-Q Q1 FY2027 for TTM; Webull price"
+  notes: "Lean deep dive 2026-12-18."
+APH:
+  name: Amphenol Corporation
+  status: watch
+  risk: medium
+  price: 77.40
+  shares: 2583
+  oe: 4500
+  oe_note: "[Inference] TTM Q3 2026 operating income $7.19B (~26% margin, AI data-centre boom + CommScope CCS). Normal margin 21% (10-yr 19-25%) on ~$28B TTM revenue [Inference] = $5.9B + amortisation $0.25B = $6.1B x 0.77 = $4.7B, less $0.2B capex above 1.1x D&A."
+  bs: {short_term_debt: 0, long_term_debt: 15502, lease_liabilities: 0, cash: 4173, short_term_investments: 1128, operating_cash_needed: 1500, minority_interest: 139, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.7
+  exit: 20
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026 (cash, TTM); debt = FY2025 10-K $15.5B (TODO: need Q3 2026 debt; latest tags stale); Webull price"
+  notes: "Lean deep dive 2026-12-18. Shares after the 2026 2-for-1 split [Inference from Webull share count]."
+MSI:
+  name: Motorola Solutions, Inc.
+  status: watch
+  risk: low
+  price: 552.97
+  shares: 167.4
+  oe: 2575
+  oe_note: "[Inference] TTM Q3 2026 operating income $3.0B + acquired-intangible amortisation $0.27B = $3.26B x 0.79 = $2.58B; capex well below D&A."
+  bs: {short_term_debt: 750, long_term_debt: 9361, lease_liabilities: 0, cash: 774, short_term_investments: 0, operating_cash_needed: 500, minority_interest: 17, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.8
+  exit: 20
+  mos: 0.25
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-18."
+ANET:
+  name: Arista Networks, Inc.
+  status: watch
+  risk: medium
+  price: 219.67
+  shares: 1278
+  oe: 3200
+  oe_note: "[Inference] TTM Q3 2026 revenue $10.4B, operating income $4.52B (44% margin). Normal margin 38% (10-yr avg 36%) = $3.93B x 0.82 = $3.2B. Interest on the cash pile excluded."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 2288, short_term_investments: 8779, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.12
+  payout: 0.5
+  exit: 22
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026 (cash) and 10-K FY2025 (marketable securities $8.8B; TODO: Q3 2026 figure); Webull price"
+  notes: "Lean deep dive 2026-12-18."
+GRMN:
+  name: Garmin Ltd.
+  status: watch
+  risk: low
+  price: 273.16
+  shares: 193.6
+  oe: 1580
+  oe_note: "[Inference] TTM Q3 2026 operating income $2.03B x 0.84 (Swiss/Taiwan tax) = $1.71B, less ~$0.12B (half of capex above 1.1x D&A; the rest is new factories = growth)."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 2040, short_term_investments: 459, operating_cash_needed: 600, minority_interest: 0, non_operating_assets: 1000}
+  g: 0.07
+  payout: 0.8
+  exit: 18
+  mos: 0.25
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026; long-term marketable securities ~$1.0B is a TODO estimate; Webull price"
+  notes: "Lean deep dive 2026-12-18."
+KEYS:
+  name: Keysight Technologies, Inc.
+  status: watch
+  risk: medium
+  price: 330.58
+  shares: 173
+  oe: 1500
+  oe_note: "[Inference] FY2026 (Oct) operating income $1.70B (24% margin, AI and Spirent). Normal margin 21% on $7.16B = $1.50B + amortisation $0.26B = $1.76B x 0.85 = $1.50B."
+  bs: {short_term_debt: 700, long_term_debt: 1809, lease_liabilities: 0, cash: 2916, short_term_investments: 0, operating_cash_needed: 700, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.8
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2026; Webull price"
+  notes: "Lean deep dive 2026-12-18."
+FN:
+  name: Fabrinet
+  status: watch
+  risk: high
+  price: 393.01
+  shares: 36.2
+  oe: 380
+  oe_note: "[Inference] TTM Q1 FY2027 operating income $515m (10% margin, normal for Fabrinet) x 0.92 (Thai tax holidays) = $474m, less ~$95m: part of capex $366m vs D&A $75m is upkeep of a much bigger plant base; the rest (Building 10) is growth."
+  bs: {short_term_debt: 11, long_term_debt: 64, lease_liabilities: 0, cash: 392, short_term_investments: 363, operating_cash_needed: 250, minority_interest: 0, non_operating_assets: 0}
+  g: 0.12
+  payout: 0.6
+  exit: 18
+  mos: 0.40
+  source: "SEC EDGAR companyfacts 10-Q Q1 FY2027 (to 25 Sep 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18. Optical module contract maker; NVIDIA is the largest customer [Reference]."
+UI:
+  name: Ubiquiti Inc.
+  status: watch
+  risk: high
+  price: 786.14
+  shares: 60.6
+  oe: 950
+  oe_note: "[Inference] TTM Q1 FY2027 operating income $1.32B (46% margin). Normal 33% (10-yr avg 33%) on ~$3.5B revenue = $1.16B x 0.82 = $0.95B. Capex tiny."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 549, short_term_investments: 296, operating_cash_needed: 150, minority_interest: 0, non_operating_assets: 0}
+  g: 0.08
+  payout: 0.8
+  exit: 18
+  mos: 0.40
+  source: "SEC EDGAR companyfacts 10-Q Q1 FY2027; Webull price"
+  notes: "Lean deep dive 2026-12-18. CEO Robert Pera owns ~93% [Reference]."
+NSSC:
+  name: Napco Security Technologies, Inc.
+  status: watch
+  risk: medium
+  price: 30.72
+  shares: 35.9
+  oe: 37
+  oe_note: "[Inference] TTM Q1 FY2027 operating income $46m x 0.80 = $37m; interest income on cash excluded; capex tiny."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 124, short_term_investments: 11, operating_cash_needed: 20, minority_interest: 0, non_operating_assets: 0}
+  g: 0.08
+  payout: 0.8
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q1 FY2027; Webull price"
+  notes: "Lean deep dive 2026-12-18."
