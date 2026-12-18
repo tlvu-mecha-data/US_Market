@@ -23,6 +23,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [AXP](../industries/payments/AXP/research.md) | payments | tailwind | $298.17 | 2026-12-17 | $286.15 | **$163.80** | 82.0% above | 5.1% | 36.9% | 45.9% | P/B 5.85x | 2026-12-17 |
 |  | [BR](../industries/financial_data_exchanges/BR/research.md) | financial_data_exchanges | tailwind | $190.98 | 2026-12-17 | $138.67 | **$93.62** | 104.0% above | 5.5% | 35.0% | 48.7% | EV/OE 22.9x | 2026-12-17 |
+|  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
 |  | [CBOE](../industries/financial_data_exchanges/CBOE/research.md) | financial_data_exchanges | tailwind | $364.22 | 2026-12-17 | $210.46 | **$147.32** | 147.2% above | 0.5% | 20.4% | 56.2% | EV/OE 34.2x | 2026-12-17 |

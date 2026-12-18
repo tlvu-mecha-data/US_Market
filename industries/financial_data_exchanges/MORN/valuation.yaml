@@ -1,0 +1,86 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MORN"
+name: "Morningstar, Inc."
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # set to 35% margin below: honest founder-controlled firm with sticky data, but PitchBook growth has fallen
+                           # from ~40% to ~4% a year, desktop research faces AI substitutes, and debt-funded buybacks raised leverage
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts + Morningstar 10-K FY2025 (filed 2026-02-13), 10-Ks FY2021/23/24 for segment history, 10-Q Q3 2026 (filed 2026-10-28), Q3 2026 release, CEO letter and supplement (8-K 2026-10-28), investor Q&A (8-K 2026-11-25), DEF 14A 2026; Webull for price and insider trades"
+notes: "Deep dive 2026-12-18. New $1.0B buyback authorised 7 Dec 2026 (8-K 2026-12-04). Base case = organic growth, acquisitions not deducted (same method as BR); bear case deducts them. Per-share retained test 17-19c per $1 on full years 2015/16/20-2025 (just under the 20c hurdle; 23-28c from 2019/2021). Founder Joe Mansueto controls 38%."
+
+market:
+  price: 221.70            # USD per share, close 2026-12-17 (Webull snapshot)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 37.5   # 37.10m outstanding at 30 Sep 2026 (10-Q cover / Webull) + ~0.4m awards (Q3 2026 diluted 37.8m − basic 37.4m) [Inference].
+                           # Q4 2026 buybacks unknown ($200m left on the authorisation)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 18.2     # current portion of term loans
+  long_term_debt: 1660.5    # revolver $590m + term loans A-1 $366m and A-2 $375m + 2.32% notes 2030 $350m (10-Q Q3 2026 Note 7)
+  lease_liabilities: 180.7  # operating leases, current 40.4 + non-current 140.3
+  cash: 496.7
+  short_term_investments: 27.9
+  operating_cash_needed: 300   # [Guess] most cash sits outside the US (India, Europe, Canada, Australia) and in regulated units
+                               # (DBRS ratings, investment advisers); ~11% of revenue, more than the 2% default
+  minority_interest: 0
+  non_operating_assets: 25     # [Guess] half of the $51.0m book value of stakes in unconsolidated entities
+
+# history: calendar years from SEC companyfacts (10-K), year 2026 = TRAILING 12 MONTHS to 30 Sep 2026 (FY2025 − 9M 2025 + 9M 2026),
+#   equity_end 2026 = 30 Sep 2026. net_income = consolidated net income. dividends = cash paid. buybacks_net = repurchases.
+# d_and_a = depreciation of property and capitalised software only (D&A line less amortisation of acquired intangibles).
+# capex = capital expenditures incl. capitalised software. maintenance capex = all capex [Guess].
+# other_adjustments = + 75% of amortisation of acquired intangibles (non-cash, after tax at ~25%)
+#                     − after-tax one-off gains [Inference from XBRL non-operating lines]: 2016 PitchBook stake revaluation and other
+#                       non-operating income ~$38m pre-tax; 2017 sale of business $16.7m; 2020 unrealised gain $50.9m; 2023 investment
+#                       gain $49.6m; 2024 sale of US TAMP $45.3m; 2025 $2.2m; TTM 2026 other operating income $7.7m.
+#   Restructuring and severance (2022–23 China and other closures, 2026 headcount cuts) are LEFT IN as costs.
+# Acquisitions are not deducted per year; see assumptions.normalized_owner_earnings.
+history:
+  - {year: 2015, revenue: 788.8, net_income: 132.6, dividends: 33.7, buybacks_net: 97.0, equity_end: 640.6, d_and_a: 42.4, capex: 57.3, sbc: 17.4, other_adjustments: 16.5}
+  - {year: 2016, revenue: 798.6, net_income: 161.0, dividends: 37.9, buybacks_net: 48.8, equity_end: 696.8, d_and_a: 51.3, capex: 62.8, sbc: 14.5, other_adjustments: -14.0}
+  - {year: 2017, revenue: 911.7, net_income: 136.9, dividends: 39.3, buybacks_net: 42.3, equity_end: 804.9, d_and_a: 67.6, capex: 66.6, sbc: 24.1, other_adjustments: 5.2}
+  - {year: 2018, revenue: 1019.9, net_income: 183.0, dividends: 42.6, buybacks_net: 20.9, equity_end: 934.7, d_and_a: 76.0, capex: 76.1, sbc: 31.7, other_adjustments: 15.5}
+  - {year: 2019, revenue: 1179.0, net_income: 152.0, dividends: 47.8, buybacks_net: 4.9, equity_end: 1083.6, d_and_a: 81.2, capex: 80.0, sbc: 44.4, other_adjustments: 27.4}
+  - {year: 2020, revenue: 1389.5, net_income: 223.6, dividends: 51.4, buybacks_net: 41.9, equity_end: 1271.4, d_and_a: 80.7, capex: 76.7, sbc: 36.6, other_adjustments: 5.9}
+  - {year: 2021, revenue: 1699.3, net_income: 193.3, dividends: 54.2, buybacks_net: 1.3, equity_end: 1415.9, d_and_a: 88.7, capex: 101.8, sbc: 41.9, other_adjustments: 46.5}
+  - {year: 2022, revenue: 1870.6, net_income: 70.5, dividends: 61.5, buybacks_net: 226.0, equity_end: 1207.1, d_and_a: 99.9, capex: 129.5, sbc: 83.2, other_adjustments: 50.0}
+  - {year: 2023, revenue: 2038.6, net_income: 141.1, dividends: 63.9, buybacks_net: 1.4, equity_end: 1327.8, d_and_a: 114.4, capex: 119.1, sbc: 52.8, other_adjustments: 15.7}
+  - {year: 2024, revenue: 2275.1, net_income: 369.9, dividends: 69.3, buybacks_net: 11.6, equity_end: 1618.6, d_and_a: 125.9, capex: 142.7, sbc: 54.7, other_adjustments: 14.4}
+  - {year: 2025, revenue: 2445.5, net_income: 374.2, dividends: 76.9, buybacks_net: 787.0, equity_end: 1221.9, d_and_a: 130.1, capex: 147.1, sbc: 56.4, other_adjustments: 43.2}
+  - {year: 2026, revenue: 2621.2, net_income: 445.5, dividends: 76.5, buybacks_net: 895.3, equity_end: 1025.6, d_and_a: 131.3, capex: 149.1, sbc: 65.0, other_adjustments: 49.8}
+
+assumptions:
+  normalized_owner_earnings: 415   # [Inference] average of FY2025 (400) and TTM to 30 Sep 2026 (478) = 439, less ~$15m for Morningstar Credit's
+                                   # boom (adjusted operating income $155m TTM vs $76m in 2024; issuance is cyclical) and ~$10m for the full-year
+                                   # interest on the debt now outstanding ($1.68B vs $1.07B at end-2025). Each year = net income + depreciation
+                                   # − capex + 75% of acquired-intangible amortisation − after-tax one-off gains. Stock pay stays a cost.
+                                   # Cash check: free cash flow TTM $493m − stock pay $65m = $428m.
+                                   # Acquisitions are NOT deducted; growth below is ORGANIC only (as for BR). Strict case (deduct the 10-year
+                                   # average of ~$185m a year: DBRS $669m 2019, LCD $650m 2022, CRSP $363m 2026, PitchBook rest 2016) gives
+                                   # OE ~$240m; shown as the bear case in research.md section 6.
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06              # [Guess] ORGANIC: organic revenue +7.0% in 9M 2026 (+8.3% before product shutdowns); PitchBook slowed to +4%,
+                                # Direct Platform +5-6%, Credit +19-25% (cyclical), Retirement +19%, Wealth shrinking. Margins rose 4 pts in 2026
+                                # after headcount cuts (-4.9%); we assume little more margin gain
+  growth_6_10:                  # blank → 4.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90            # [Inference] organic growth needs little capital (capex is already in OE)
+  holding_years: 5
+  exit_ev_oe: 18                # [Guess] same as BR (OE before acquisitions); MORN's P/E ranged ~19x (now) to 60x+ (2022-23 on depressed EPS)
+  target_return: 0.20
+  margin_of_safety: 0.35        # [Guess] between medium (30%) and high (40%): AI threat to desktop research and PitchBook's slowdown
+  buy_price_override:

@@ -189,6 +189,20 @@ Format:
   high price; more crypto on the balance sheet.
 - Review on: after the FY2027 Q2 10-Q (Feb 2027) and the final Reg E-Delivery rule, or if the price falls below ~$120.
 
+## 2026-12-18 — MORN — Watch
+- Price: $221.70 (Webull close 2026-12-17)  Buy price: **$98**  Intrinsic value: $151 base (bear $98, strict bear $83, bull $203); 20%-return price $99
+- Thesis: fund data and ratings standard (Data renewal 101%, Direct 104%), DBRS credit ratings, CRSP indexes (~$3.3T linked,
+  bought Feb 2026), 401(k) managed accounts. Capex ~6% of revenue, deferred revenue $600M. Founder Joe Mansueto owns 38%;
+  very candid management (monthly written Q&A).
+- Warnings: PitchBook organic growth fell 39% (2022) → 4.6% (9M 2026), renewal 108% → 103%, user count redefined in Q3 2026;
+  AI threat to desktop research (FactSet already Too hard); per-share retained test 17–19¢ (just under 20¢); $1.3B of
+  buybacks in 2025–26 funded partly with debt (debt $0.7B → $1.7B), much of it above our value; new $1B authorisation Dec 2026.
+- Method: owner earnings $415M (avg FY2025/TTM, less credit-boom and interest trims), acquisitions NOT deducted, growth 6%
+  organic, exit 18× (same as BR), margin of safety 35%. EV/OE 24× (cheapest Watch name in the industry).
+- What would prove me wrong / move to Too hard: PitchBook revenue down y/y two quarters; Direct or Data renewal < 100%;
+  debt > 2.5× EBITDA for buybacks.
+- Review on: after the FY2026 10-K (~mid-Feb 2027), or if the price falls below ~$140.
+
 ## 2026-12-18 — NDAQ — Watch
 - Price: $110.45 (Webull close 2026-12-17)  Buy price: **$34**  Intrinsic value: $50 base (bear $32, bull $67); 20%-return price $34
 - Thesis: Nasdaq is now mostly a recurring business: listings and data, Nasdaq-100 index licences ($1.16T of ETF assets),
