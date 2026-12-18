@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NEU"
+name: "NewMarket Corporation"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # 4-player engine-oil/fuel additive oligopoly, family-run, steady pricing; but volumes flat to falling (electric cars long term), raw-material swings, AMPAC = defense/space concentration and debt
+tailwind: headwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (data.sec.gov API blocked for scripts); Q3 2026 and nine-month numbers checked against NewMarket's 8-K earnings release (exhibit 99.1, 2026-10-28, sec.gov archive); ownership and related parties from the 2026 proxy (DEF 14A, 2026-03-12); AMPAC deal from the Dec 2023 / Jan 2024 press releases; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Segments: Petroleum additives (Afton Chemical, Ethyl) ~92% of sales, ~89% of segment profit; Specialty materials (AMPAC: ammonium perchlorate for solid rocket motors, hydrazine, other energetics; bought Jan 2024 for ~$700M; Calca Solutions added Oct 2025). FY2026 = Q1-Q3 actual + Q4 estimate (revenue ~$690M, NI ~$100M; Q4 2025 was $635M / $81M). 2017 NI includes a $32M US tax-reform charge (added back); 2018 includes a $6M one-off gain (removed). Stock comp is small and already in net income."
+
+market:
+  price: 691.28            # Webull close 2026-12-17 (pre_close); $697.94 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 9.18   # Q3 2026 diluted average 9.16m; 9.197m outstanding at 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 830.1    # senior notes + revolver (8-K Q3 2026)
+  lease_liabilities: 18    # finance leases ~$18M at FY2025 (Webull)
+  cash: 77.3
+  short_term_investments: 0
+  operating_cash_needed: 55   # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = shares repurchased (net). SBC small, already inside net income.
+# FY2026 is an estimate: Q1-Q3 actual plus a Q4 estimate; buybacks Q4 assumed ~$30M.
+history:
+  - {year: 2016, revenue: 2049, net_income: 243.4, dividends: 75.8, buybacks_net: 35.8, equity_end: 483.3, d_and_a: 44.9, capex: 142.9, maintenance_capex: 75, sbc: 0, interest_expense: 16.8, other_adjustments: 0}
+  - {year: 2017, revenue: 2198, net_income: 190.5, dividends: 82.9, buybacks_net: 26.0, equity_end: 601.6, d_and_a: 55.3, capex: 148.7, maintenance_capex: 75, sbc: 0, interest_expense: 21.9, other_adjustments: 32}
+  - {year: 2018, revenue: 2290, net_income: 234.7, dividends: 80.4, buybacks_net: 232.0, equity_end: 489.9, d_and_a: 71.8, capex: 74.6, sbc: 0, interest_expense: 26.7, other_adjustments: -6}
+  - {year: 2019, revenue: 2190, net_income: 254.3, dividends: 81.7, buybacks_net: 0, equity_end: 683.1, d_and_a: 87.6, capex: 59.4, maintenance_capex: 70, sbc: 0, interest_expense: 29.2, other_adjustments: 0}
+  - {year: 2020, revenue: 2011, net_income: 270.6, dividends: 83.4, buybacks_net: 101.4, equity_end: 759.8, d_and_a: 84.0, capex: 93.3, sbc: 0, interest_expense: 26.3, other_adjustments: 0}
+  - {year: 2021, revenue: 2356, net_income: 190.9, dividends: 85.9, buybacks_net: 196.2, equity_end: 762.1, d_and_a: 84.3, capex: 78.9, sbc: 0, interest_expense: 34.2, other_adjustments: 0}
+  - {year: 2022, revenue: 2765, net_income: 279.5, dividends: 84.3, buybacks_net: 207.5, equity_end: 762.4, d_and_a: 82.3, capex: 56.2, maintenance_capex: 70, sbc: 0, interest_expense: 35.2, other_adjustments: 0}
+  - {year: 2023, revenue: 2698, net_income: 388.9, dividends: 85.0, buybacks_net: 42.9, equity_end: 1077.1, d_and_a: 78.0, capex: 48.3, maintenance_capex: 70, sbc: 0, interest_expense: 37.4, other_adjustments: 0}
+  - {year: 2024, revenue: 2787, net_income: 462.4, dividends: 95.9, buybacks_net: 31.9, equity_end: 1461.6, d_and_a: 117.0, capex: 57.3, maintenance_capex: 85, sbc: 0, interest_expense: 57.4, other_adjustments: 0}
+  - {year: 2025, revenue: 2725, net_income: 418.7, dividends: 105.9, buybacks_net: 77.2, equity_end: 1778.2, d_and_a: 122.4, capex: 77.6, maintenance_capex: 90, sbc: 0, interest_expense: 39.7, other_adjustments: 0}
+  - {year: 2026, revenue: 2823, net_income: 476, dividends: 110.7, buybacks_net: 156, equity_end: 1975, d_and_a: 130, capex: 120, maintenance_capex: 90, sbc: 0, interest_expense: 34, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500   # UNLEVERED. Normal net income ~$450M (2023-26E average $436M; TTM to Q3 2026 $457M)
+                                   # + D&A ~$125M (about $50M of it is amortization of acquired AMPAC/Calca intangibles, a non-cash cost)
+                                   # - maintenance capex ~$90M (2026 capex ~$120M includes AMPAC capacity growth)
+                                   # + ~$28M after-tax interest (debt is counted in EV) = ~$513M; trimmed to $500M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04                 # [Guess] additive volumes flat to slightly down, price/mix +2-3%, AMPAC growing ~10%+ on new capacity
+  growth_6_10: 0.03
+  terminal_growth: 0.02            # headwind: electric cars slowly shrink engine-oil additive demand after ~2035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Fact pattern] dividends ~25% of NI + buybacks; rest repays AMPAC debt / small deals
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess] traded ~13-20x earnings over the decade, ~14x now
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
