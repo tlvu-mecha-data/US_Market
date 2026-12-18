@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year ends late January (FY2026 = year to 25 Jan 2026). Per-share figures are not used in
+# history (Webull's pre-FY2019 per-share data are not split-adjusted); totals are.
+
+ticker: "NVDA"
+name: "NVIDIA Corporation"
+industry: "semiconductors"
+type: operating
+status: too_hard
+too_hard_reason: "Rule 7 red flags plus unpredictable earnings. Q3 FY2027 10-Q filed late (Dec 9, 2026) citing material weaknesses in internal control ('tone at the top' on self-reporting relationships); auditor's FY2026 control opinion no longer to be relied on; board investigation of CEO Jensen Huang's relationship with a former executive of Megaspeed (suspected chip diversion to China); grand jury subpoena, SEC, DOJ, Commerce and state probes; possible material export fines; 8 shareholder suits. Earnings are at a boom peak (revenue $27B FY2023 -> $362B TTM) and normal earnings can't be pinned down. Reference buy price only: $47 (intrinsic value $85 on normal earnings, 45% margin of safety)."
+risk: high
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual and quarterly statements FY2017-Q3 FY2027 (SEC data site blocked from this session for structured data); key Q3 FY2027 lines checked against the 10-Q (filed 2026-12-09); red flags from the 10-Q and NT 10-Q as reported by Reuters/CNBC via StockAnalysis and LetsDataScience [Reference]; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Too hard. Valuation kept only as a reference. TTM (Q4 FY26-Q3 FY27) revenue $361.8B, net income $226.3B incl. ~$28B after-tax investment gains; CFO $158.9B (70% of net income) as receivables rose $38.5B -> $81.0B."
+
+market:
+  price: 137.77            # Webull close 2026-12-17 (2026-12-18 intraday $135.98)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 24186  # Q3 FY2027 diluted average (10-Q)
+
+balance_sheet:
+  period: "Q3 FY2027 (25 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 32371    # incl. $25.0B of notes issued June 2026 (10-Q Note 10)
+  lease_liabilities: 0
+  cash: 29089
+  short_term_investments: 68642
+  operating_cash_needed: 15000   # [Guess] supply commitments $203B due within 12 months (10-Q Note 10)
+  minority_interest: 0
+  non_operating_assets: 35000    # [Guess] long-term investments $70.2B (mostly private stakes, $65.5B non-marketable, many in customers) at 50%
+
+history:
+  - {year: 2017, revenue: 6910, net_income: 1666, dividends: 261, buybacks_net: 748, equity_end: 5762, d_and_a: 187, capex: 176, sbc: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 9714, net_income: 3047, dividends: 341, buybacks_net: 770, equity_end: 7471, d_and_a: 199, capex: 593, sbc: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 11716, net_income: 4141, dividends: 371, buybacks_net: 1442, equity_end: 9342, d_and_a: 262, capex: 600, sbc: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 10918, net_income: 2796, dividends: 390, buybacks_net: -149, equity_end: 12204, d_and_a: 381, capex: 489, sbc: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 16675, net_income: 4332, dividends: 395, buybacks_net: -194, equity_end: 16893, d_and_a: 1098, capex: 1128, sbc: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 26914, net_income: 9752, dividends: 399, buybacks_net: -281, equity_end: 26612, d_and_a: 1174, capex: 976, sbc: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 26974, net_income: 4368, dividends: 398, buybacks_net: 9684, equity_end: 22101, d_and_a: 1544, capex: 1833, sbc: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 60922, net_income: 29760, dividends: 395, buybacks_net: 9130, equity_end: 42978, d_and_a: 1508, capex: 1069, sbc: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 130497, net_income: 72880, dividends: 834, buybacks_net: 33216, equity_end: 79327, d_and_a: 1864, capex: 3236, sbc: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 215938, net_income: 120067, dividends: 974, buybacks_net: 39442, equity_end: 157293, d_and_a: 2843, capex: 6042, sbc: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 111000  # [Guess] UNLEVERED reference only. Normal revenue ~$250B (FY2026 $216B, TTM $362B,
+                                     # Q3 run rate $463B) x 44% net margin (FY2024-26 49-56%, 10-yr avg ~35%) = $110B,
+                                     # plus ~$1B after-tax interest. Capex ~ D&A x 2 now, so OE ~ net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.06                   # [Guess] from a normal base; AI demand real but share loss in China and custom chips (TPU, Trainium)
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                 # [Fact] dividends + net buybacks were ~34-53% of net income FY2024-26; 9M FY2027 $74B of $183B [Inference: room to pay out more]
+  holding_years: 5
+  exit_ev_oe: 15                     # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.45             # high risk: probes, control weakness, peak cycle, China, customer concentration
+  buy_price_override:

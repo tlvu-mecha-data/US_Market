@@ -735,3 +735,13 @@ Format:
 - What would prove me wrong: signed long-term Intuitive deal with shared capital; less customer concentration.
 - Review on: FY2026 10-K (late Feb 2027), Intuitive contract news.
 - Plain-English doc: https://claude.ai/artifact/MGPsMZA4ykj5pKimuYB2Dh
+
+## 2026-12-18 — NVDA — Too hard
+- Price: $137.77 (Webull close 2026-12-17; 2026-12-18 intraday $135.98)  Buy price: **none** (reference $47)  Intrinsic value: ~$85 on normal OE $111B; after 45% MOS $47; 20%-return price $53
+- Thesis: the best chip economics we have seen: revenue $27B (FY2023) -> $216B (FY2026) -> $362B TTM; net margin 56%; ROE on start equity 135-170% FY2024-26; retained test $1.72 per $1 FY2021-26; shares -5% since FY2022.
+- Why too hard: rule 7, late 10-Q with material weaknesses in internal control, CEO under board investigation (Megaspeed link), grand jury subpoena and SEC/DOJ/Commerce probes, possibly material export fines, 8 suits [Reference]; rule 2, boom-peak earnings, normal level unknowable. Also: ~$28B of TTM profit is investment gains; CFO only 70% of net income as receivables doubled; $65.5B stakes in private companies (many customers); $390B purchase commitments (10-Q).
+- At today's price expected return about -3% a year on the base case; if core TTM profit (~$198B) is normal, value ~$150 (no margin).
+- What would prove me wrong: clean close of the investigations and controls, and AI demand holding so normal earnings sit near today's level.
+- Review on: board investigation findings, Q4 FY2027 results and 10-K (late Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/Jvjf5WKQfmdJ18f2eFcDYf
+
