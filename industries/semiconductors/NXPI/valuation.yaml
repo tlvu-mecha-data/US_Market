@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year = calendar year.
+
+ticker: "NXPI"
+name: "NXP Semiconductors"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # leading car-chip maker with sticky design wins, but cyclical (car and factory inventory swings), $11B debt, ~$1B+ going into two new fab joint ventures (VSMC, ESMC) that earn nothing yet, China exposure, new CEO (Oct 2025)
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; Q3 2026 checked against NXP's 8-K earnings release and 10-Q on sec.gov (Oct 27, 2026); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 = Q1-Q3 actual + Q4 guide midpoint (revenue $3.85B, GAAP EPS ~$3.58). FY2026 net income below is UNDERLYING: GAAP ~$3,681M minus the $627M pre-tax gain on selling the MEMS sensors business to STMicro (Feb 2026). FY2016-2020 GAAP profit is low because of ~$1.4B/yr amortization from the 2015 Freescale merger, so ROE before 2021 understates the business."
+
+market:
+  price: 269.43            # Webull, 2026-12-18 intraday (close 2026-12-17 $272.76)
+  price_date: "2026-12-18"
+  price_source: "Webull"
+  diluted_shares_m: 254    # Q3 2026 diluted average 253.8M
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 999
+  long_term_debt: 9979
+  lease_liabilities: 0
+  cash: 3943               # includes $316M held by SSMC, a JV 38.8% owned by TSMC
+  short_term_investments: 0
+  operating_cash_needed: 1000   # [Inference] kept back for working capital
+  minority_interest: 377
+  non_operating_assets: 0       # VSMC ($1,020M) and ESMC ($211M) stakes left out on purpose: they are future capacity, not spare cash
+
+# history: Webull annual statements. Buybacks = net stock retired (positive = net buyback). SBC already inside net income.
+history:
+  - {year: 2016, revenue: 9498, net_income: 200, dividends: 0, buybacks_net: 1165, equity_end: 10935, d_and_a: 2205, capex: 448, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 9256, net_income: 2215, dividends: 0, buybacks_net: 53, equity_end: 13527, d_and_a: 2173, capex: 618, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 9407, net_income: 2208, dividends: 74, buybacks_net: 4967, equity_end: 10505, d_and_a: 1987, capex: 661, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 8877, net_income: 243, dividends: 319, buybacks_net: 1359, equity_end: 9441, d_and_a: 2047, capex: 628, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 8612, net_income: 52, dividends: 420, buybacks_net: 555, equity_end: 8944, d_and_a: 1988, capex: 522, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 11063, net_income: 1871, dividends: 562, buybacks_net: 3953, equity_end: 6528, d_and_a: 1262, capex: 932, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 13205, net_income: 2787, dividends: 815, buybacks_net: 1367, equity_end: 7449, d_and_a: 1250, capex: 1227, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 13276, net_income: 2797, dividends: 1006, buybacks_net: 982, equity_end: 8644, d_and_a: 1106, capex: 1006, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 12614, net_income: 2510, dividends: 1038, buybacks_net: 1291, equity_end: 9183, d_and_a: 925, capex: 876, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 12269, net_income: 2021, dividends: 1025, buybacks_net: 816, equity_end: 10056, d_and_a: 832, capex: 537, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 14313, net_income: 3054, dividends: 1024, buybacks_net: 340, equity_end: 12650, d_and_a: 750, capex: 424, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3030  # UNLEVERED. Normal revenue ~$13.5B (2022-23 peak $13.3B, 2025 trough-ish $12.3B, 2026E $14.3B
+                                   # in a car/factory restocking year, Q4 2026 run rate ~$15.4B) x 20.5% net margin (2022-24 GAAP
+                                   # 20-21%, 2026E underlying 21%) = $2,768M, plus ~$262M after-tax net interest (debt is in EV).
+                                   # Capex (~$0.4-0.9B) runs below D&A, but $0.4B+/yr of cash goes into the VSMC fab JV, so OE ~ net income.
+                                   # SBC (~$450M/yr) is already a cost inside net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.06                 # [Guess] chips per car + radar/software-defined cars + industrial; revenue grew ~4-5%/yr organic 2017-26
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact] dividends + buybacks were ~90% of net income 2022-25
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] NXP traded at ~13-25x earnings over the decade
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
