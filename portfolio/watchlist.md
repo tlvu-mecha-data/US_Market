@@ -66,6 +66,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ISRG](../industries/medical_devices/ISRG/research.md) | medical_devices | tailwind | $410.22 | 2026-12-17 | $289.74 | **$202.82** | 102.3% above | 5.5% | 15.9% | 27.2% | EV/OE 43.2x | 2026-12-18 |
 |  | [ABT](../industries/medical_devices/ABT/research.md) | medical_devices | tailwind | $103.69 | 2026-12-17 | $97.84 | **$51.16** | 102.7% above | 6.1% | 20.9% | 15.3% | EV/OE 21.0x | 2026-12-18 |
 |  | [GGG](../industries/industrial_machinery/GGG/research.md) | industrial_machinery | tailwind | $69.30 | 2026-12-17 | $48.69 | **$34.08** | 103.3% above | 4.0% | 26.1% | 14.3% | EV/OE 23.5x | 2026-12-18 |
+|  | [WINA](../industries/retail/WINA/research.md) | retail | neutral | $245.41 | 2026-12-17 | $171.99 | **$120.39** | 103.8% above | 6.9% | 239.6% | — | EV/OE 23.0x | 2026-12-18 |
 |  | [CAMT](../industries/semiconductors/CAMT/research.md) | semiconductors | tailwind | $92.46 | 2026-12-18 | $75.55 | **$45.33** | 104.0% above | 4.2% | 25.3% | 35.2% | EV/OE 30.2x | 2026-12-18 |
 |  | [BR](../industries/financial_data_exchanges/BR/research.md) | financial_data_exchanges | tailwind | $190.98 | 2026-12-17 | $138.67 | **$93.62** | 104.0% above | 5.5% | 35.0% | 48.7% | EV/OE 22.9x | 2026-12-17 |
 |  | [MWA](../industries/industrial_machinery/MWA/research.md) | industrial_machinery | tailwind | $22.01 | 2026-12-17 | $17.54 | **$10.78** | 104.2% above | 2.4% | 17.3% | 52.6% | EV/OE 20.8x | 2026-12-18 |

@@ -1288,3 +1288,12 @@ Format:
 - Numbers: Webull, checked against the FY2026 (2026-05-14) and Q2 FY2027 (2026-10-28) releases. Write-up
   `industries/retail/BOOT/research.md`. Review on: Q3 FY2027 results (early Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/GXW23vuepZWGf4KyVxssD5
+
+## 2026-12-18 — WINA (Winmark): Watch, buy price $120.39
+- Price $245.41 (close 2026-12-17). Intrinsic value $171.99; 20%-a-year price $139.80; buy price $120.39 (30% MOS). Expected ~6.9%/yr at today's price.
+- Why: royalty franchisor of resale stores (Plato's Closet, Once Upon A Child, Play It Again Sports), 1,398 stores, ~48% net margin, capex ~$0.2m/yr, pays out everything. But slow: stores ~+2%/yr, operating income +1.6%/yr 2021-25; 23x owner earnings.
+- Quality: equity negative since 2020 (debt-funded buybacks and specials), so ROE on equity n/m; business runs on ~zero operating capital. Retained test n/a (paid out more than earned 2020-25); ~36c per $1 put back 2021-25 (pass).
+- Risk medium (30% MOS): marketing push (new ad funds) not yet proven, option dilution, $60m debt due within ~30 months, franchise renewals. No red flags found.
+- What would prove me wrong: ad funds lift same-store sales and royalty growth reaches 8%+; then the buy price moves toward $150-170.
+- Review on: Q4 2026 results (Feb 2027) or price below ~$140. Open: FY2025 10-K store openings/closings, 2026 proxy.
+- Plain-English doc: https://claude.ai/artifact/3Xk3ebVUjDCEZgboQDtfd5

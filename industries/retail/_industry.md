@@ -186,7 +186,7 @@ Others in the data file: GAP, AEO, SIG, BBWI, RH, M, KSS, AAP, AN, PAG, LAD, KMX
 | 8 | **TSCO** | Needs-based rural chain, 35% below high |
 | 9 | **BOOT** | Best small/mid grower |
 | 10 | **BKE** | Most profitable and cheapest small cap; nearest to a buy price on rough maths |
-| 11 | **WINA** | Royalty franchisor, near-perfect model; set a price |
+| 11 | **WINA** | Royalty franchisor, near-perfect model; set a price. Done 2026-12-18: Watch, buy price $120 (close $245.41) |
 | Later | LOW, FIVE, OLLI, DKS, TGT | Good but weaker returns or a deal to digest |
 
 Rough first look at price [Inference, not a valuation]: earnings yield (1 ÷ P/E) plus 5-year EPS growth gives BKE ~20% and WSM
