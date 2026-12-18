@@ -67,7 +67,7 @@ below are free for whichever worker runs out first (rule 5).
 | 28 | ~~ISRG~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $203 (intrinsic $290; price $410). Best business in the folder, price pays for years of growth; review on FY2026 10-K and the settlement terms | 2026-12-18 |
 | 29 | ~~RMD~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $148 (intrinsic $223; price $237). GLP-1 fear not in the numbers; margins at a record with Philips out of the US; review on Q2 FY2027 results and Philips' US return | 2026-12-18 |
 | 30 | ~~SYK~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $150 (intrinsic $290; price $290.88). Serial acquirer: deals earn ~11–12% after tax; 2026 cyberattack and guide cut; review on FY2026 10-K (late Jan 2027) | 2026-12-18 |
-| 31 | ABT | medical_devices | tailwind | Duet | queued | Big: diversified, Libre sensors; exposed to Medicare bidding | 2026-12-18 |
+| 31 | ABT | medical_devices | tailwind | Duet | in progress | Big: diversified, Libre sensors; exposed to Medicare bidding | 2026-12-18 |
 | 32 | BSX | medical_devices | tailwind | Duet | queued | Big: −55% after ablation competition and guidance cut; moat damaged or chance? | 2026-12-18 |
 | 33 | DXCM | medical_devices | tailwind | Duet | queued | Big: sensor razor-blade; check FDA quality record and 2027 Medicare bidding | 2026-12-18 |
 | 34 | LMAT | medical_devices | tailwind | Duet | queued | Small/mid, best candidate: vascular grafts, margins 12–18% every year, EPS +19%/yr, −33% | 2026-12-18 |
