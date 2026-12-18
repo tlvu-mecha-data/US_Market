@@ -234,7 +234,7 @@ INIO, EROC, ACCV) not studied.
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| HUBB | Suggested deep dive (1) | | |
+| HUBB | **Watch** (deep dive 2026-12-18) | $120 | [research](HUBB/research.md) |
 | ETN | Suggested deep dive (2) | | |
 | POWL | Watch (deep dive 2026-12-18) | $50.62 | [research](POWL/research.md) |
 | VRT, GEV | Later deep dive | | |
