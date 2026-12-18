@@ -1275,3 +1275,16 @@ Format:
 - What would prove me wrong: volume growth returns and gross margin back near 37%; even 7% growth and 24x exit give a 20%-price of only ~$30.
 - Review on: Q3 FY2027 results (March 2027) or price below ~$20. Open: 2026 proxy, 10-K Item 1A.
 - Plain-English doc: https://claude.ai/artifact/BHSaV3EyEBTa2d7GJAvRXu
+
+## 2026-12-18 — BOOT (Boot Barn): Watch, buy price $90
+
+- Decision: **Watch**. Buy price $90 (intrinsic $176 less 35% = $114; 20%-a-year price $90.33). Price $139.87 (Webull close
+  2026-12-17), expected return ~9.3% a year, EV/OE 18.6x on ~$227m normal owner earnings (12.5% margin).
+- Quality: no debt, profit every year FY2017–26, ROE ~19–20% on start equity in normal years (49% in FY2022 boom). Retained
+  earnings test passes: 21c per $1 (FY2021–26), ~23c over 10 years. No dividend; buybacks began FY2026.
+- Growth: 584 stores, 75–80 openings a year (target 1,200); new stores ~$3.4m year-1 sales, payback <2 years (management).
+- Main risks: comps slowed to 1.4% (Oct 0.4%), FY2027 comp guide cut to 0.8–2.0%; western-fashion fade; $17m one-off tariff
+  refunds in FY2027 margins; inventory per store rising; long store leases; CEO Hazen since May 2025 (Conroy left for Ross).
+- Numbers: Webull, checked against the FY2026 (2026-05-14) and Q2 FY2027 (2026-10-28) releases. Write-up
+  `industries/retail/BOOT/research.md`. Review on: Q3 FY2027 results (early Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/GXW23vuepZWGf4KyVxssD5
