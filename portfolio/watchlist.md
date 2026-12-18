@@ -20,12 +20,16 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $58.14 | 2026-12-17 | $91.34 | **$56.79** | 2.4% above | 19.4% | 17.7% | 42.8% | EV/OE 10.1x | 2026-12-18 |
 |  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $99.71 | 2026-12-17 | $137.66 | **$85.89** | 16.1% above | 16.3% | 21.3% | 25.2% | P/B 1.42x | 2026-12-18 |
+|  | [ACN](../industries/it_services/ACN/research.md) | it_services | neutral | $213.98 | 2026-12-17 | $250.28 | **$169.43** | 26.3% above | 14.0% | 29.7% | — | EV/OE 14.2x | 2026-12-18 |
 |  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $202.45 | 2026-12-17 | $264.15 | **$158.49** | 27.7% above | 15.0% | 38.3% | — | EV/OE 12.0x | 2026-12-18 |
 |  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $32.00 | 2026-12-17 | $39.99 | **$24.91** | 28.4% above | 13.2% | 16.6% | — | EV/OE 14.7x | 2026-12-18 |
 |  | [BKNG](../industries/internet_platforms/BKNG/research.md) | internet_platforms | tailwind | $148.21 | 2026-12-17 | $172.45 | **$112.77** | 31.4% above | 13.6% | 56.8% | — | EV/OE 17.1x | 2026-12-18 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
+|  | [EPAM](../industries/it_services/EPAM/research.md) | it_services | neutral | $149.23 | 2026-12-17 | $174.00 | **$104.46** | 42.9% above | 9.9% | 15.7% | 2.9% | EV/OE 14.8x | 2026-12-18 |
 |  | [PGR](../industries/insurance/PGR/research.md) | insurance | neutral | $225.81 | 2026-12-17 | $223.31 | **$156.31** | 44.5% above | 11.4% | 26.8% | 35.6% | P/B 3.79x | 2026-12-18 |
+|  | [LDOS](../industries/it_services/LDOS/research.md) | it_services | neutral | $134.74 | 2026-12-17 | $159.90 | **$87.62** | 53.8% above | 11.6% | 20.6% | 72.2% | EV/OE 14.4x | 2026-12-18 |
 |  | [RLI](../industries/insurance/RLI/research.md) | insurance | neutral | $61.02 | 2026-12-17 | $53.55 | **$39.33** | 55.1% above | 9.1% | 29.8% | 34.8% | P/B 3.30x | 2026-12-18 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
 |  | [CHKP](../industries/software/CHKP/research.md) | software | tailwind | $166.93 | 2026-12-17 | $147.28 | **$103.10** | 61.9% above | 5.4% | 28.9% | — | EV/OE 19.4x | 2026-12-18 |
@@ -92,6 +96,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CRM](../industries/software/CRM/research.md) | software | tailwind | $159.24 | 2026-12-17 | $131.79 | **$59.95** | 165.6% above | 3.3% | 6.7% | — | EV/OE 20.3x | 2026-12-18 |
 |  | [ATO](../industries/utilities/ATO/research.md) | utilities | tailwind | $162.72 | 2026-12-17 | $87.26 | **$61.08** | 166.4% above | 5.7% | 9.8% | 12.6% | P/B 1.79x | 2026-12-18 |
 |  | [SPGI](../industries/financial_data_exchanges/SPGI/research.md) | financial_data_exchanges | tailwind | $453.98 | 2026-12-17 | $240.80 | **$168.56** | 169.3% above | 0.9% | 41.6% | — | EV/OE 33.7x | 2026-12-17 |
+|  | [CDW](../industries/it_services/CDW/research.md) | it_services | neutral | $180.30 | 2026-12-17 | $131.48 | **$66.85** | 169.7% above | 3.0% | 80.2% | 25.6% | EV/OE 19.8x | 2026-12-18 |
 |  | [IDA](../industries/utilities/IDA/research.md) | utilities | tailwind | $135.61 | 2026-12-17 | $67.00 | **$50.25** | 169.9% above | 5.4% | 9.7% | 10.8% | P/B 1.93x | 2026-12-18 |
 |  | [AWR](../industries/utilities/AWR/research.md) | utilities | tailwind | $89.52 | 2026-12-17 | $43.89 | **$32.92** | 171.9% above | 4.3% | 14.6% | 14.3% | P/B 3.11x | 2026-12-18 |
 |  | [ITW](../industries/industrial_machinery/ITW/research.md) | industrial_machinery | tailwind | $271.24 | 2026-12-17 | $148.14 | **$98.63** | 175.0% above | -0.5% | 94.5% | — | EV/OE 27.9x | 2026-12-18 |
@@ -116,6 +121,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CSCO](../industries/tech_hardware/CSCO/research.md) | tech_hardware | neutral | $125.22 | 2026-12-17 | $57.62 | **$38.52** | 225.1% above | -6.5% | 26.9% | — | EV/OE 35.1x | 2026-12-18 |
 |  | [GE](../industries/aerospace_defense/GE/research.md) | aerospace_defense | tailwind | $331.85 | 2026-12-17 | $157.03 | **$102.07** | 225.1% above | -2.1% | 34.5% | — | EV/OE 44.5x | 2026-12-18 |
 |  | [POWL](../industries/electrical_equipment/POWL/research.md) | electrical_equipment | tailwind | $165.72 | 2026-12-17 | $84.36 | **$50.62** | 227.4% above | -9.5% | 27.6% | 65.4% | EV/OE 37.4x | 2026-12-18 |
+|  | [CACI](../industries/it_services/CACI/research.md) | it_services | neutral | $696.85 | 2026-12-17 | $492.05 | **$212.31** | 228.2% above | 1.9% | 13.5% | 7.8% | EV/OE 24.0x | 2026-12-18 |
 |  | [ICE](../industries/financial_data_exchanges/ICE/research.md) | financial_data_exchanges | tailwind | $173.97 | 2026-12-17 | $87.38 | **$52.01** | 234.5% above | 0.4% | 10.8% | 1.5% | EV/OE 29.0x | 2026-12-18 |
 |  | [CAT](../industries/industrial_machinery/CAT/research.md) | industrial_machinery | tailwind | $569.64 | 2026-12-17 | $275.47 | **$165.28** | 244.7% above | -6.0% | 49.7% | 133.9% | EV/OE 33.5x | 2026-12-18 |
 |  | [MSCI](../industries/financial_data_exchanges/MSCI/research.md) | financial_data_exchanges | tailwind | $630.51 | 2026-12-17 | $260.50 | **$182.35** | 245.8% above | -1.5% | 111.1% | — | EV/OE 45.0x | 2026-12-17 |

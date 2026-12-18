@@ -146,3 +146,9 @@ by the screening code; move one here when a person has looked at it.
 | LITE | tech_hardware | 2026-12-18 | unpredictable earnings | TTM loss $6.9bn (write-downs), cyclical optics (SEC data). Details: `industries/tech_hardware/_industry.md`. | Two full cycles of steady returns |
 | COHR | tech_hardware | 2026-12-18 | unpredictable earnings | cyclical optics, 10-yr ROE ~5% (SEC data). Details: `industries/tech_hardware/_industry.md`. | Two full cycles of steady returns |
 | CIEN | tech_hardware | 2026-12-18 | unpredictable earnings | cyclical optics, 10-yr margin 9% (SEC data). Details: `industries/tech_hardware/_industry.md`. | Two full cycles of steady returns |
+| DOX | it_services | 2026-12-18 | unpredictable earnings | Amdocs: legal dispute with T-Mobile (a top customer), FY2027 revenue guided -14% to -18%, shares -39% [Reference: Finviz, Light Reading]. Details: `industries/it_services/_industry.md`. | Dispute settled and two quarters of stable revenue |
+| KD | it_services | 2026-12-18 | poor returns | Kyndryl: losses most years since 2021 spin-off, shrinking revenue (SEC data). Details: `industries/it_services/_industry.md`. | Three profitable years |
+| DXC | it_services | 2026-12-18 | poor returns | DXC: revenue falling ~6%/yr for 5 years (SEC data). Details: `industries/it_services/_industry.md`. | Revenue growth |
+| UIS | it_services | 2026-12-18 | leverage | Unisys: losses, pension deficit (SEC data). Details: `industries/it_services/_industry.md`. | n/a |
+| RXT | it_services | 2026-12-18 | leverage | Rackspace: losses, debt ~50x EBITDA (SEC data). Details: `industries/it_services/_industry.md`. | n/a |
+| INOD | it_services | 2026-12-18 | unpredictable earnings | Innodata: AI data-labelling for a few Big Tech customers; boom-bust risk. Details: `industries/it_services/_industry.md`. | Diversified customers |

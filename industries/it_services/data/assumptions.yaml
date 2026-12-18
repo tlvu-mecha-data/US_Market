@@ -1,0 +1,93 @@
+# IT services deep dives, 2026-12-18 (US_Market). OE = owner earnings BEFORE interest from GAAP operating income (stock pay is
+# a cost), deal amortisation added back after tax. Prices: Webull close 2026-12-17. Balance sheet: latest 10-Q via
+# data/latest_quarter.py unless noted.
+ACN:
+  name: Accenture plc
+  status: watch
+  risk: medium
+  price: 213.98
+  shares: 617
+  oe: 9500
+  oe_note: "[Inference] TTM Q1 FY2027 (to 30 Nov 2026) operating income $11.87B (incl. business-optimisation costs, left in as recurring) + amortisation $0.69B = $12.56B x 0.76 = $9.5B. Capex below D&A."
+  bs: {short_term_debt: 0, long_term_debt: 10211, lease_liabilities: 0, cash: 12838, short_term_investments: 6, operating_cash_needed: 4000, minority_interest: 1209, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.9
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2026 (Aug) balance sheet, 10-Q Q1 FY2027 for TTM; Webull price"
+  notes: "Lean deep dive 2026-12-18. Stock fell from $283 to a $116 low in 2026 on AI fears [Fact: Webull 52-week range]."
+CTSH:
+  name: Cognizant Technology Solutions Corporation
+  status: watch
+  risk: medium
+  price: 58.14
+  shares: 450
+  oe: 2700
+  oe_note: "[Inference] TTM Q3 2026 operating income $3.40B + amortisation $0.22B = $3.61B x 0.75 = $2.71B; capex below D&A."
+  bs: {short_term_debt: 0, long_term_debt: 1552, lease_liabilities: 0, cash: 1515, short_term_investments: 37, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.04
+  payout: 0.9
+  exit: 14
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-18."
+CDW:
+  name: CDW Corporation
+  status: watch
+  risk: medium
+  price: 180.30
+  shares: 125.7
+  oe: 1450
+  oe_note: "[Inference] TTM Q3 2026 operating income $1.70B + acquired-intangible amortisation $0.25B = $1.95B x 0.75 = $1.46B; capex below D&A."
+  bs: {short_term_debt: 1009, long_term_debt: 6115, lease_liabilities: 0, cash: 1539, short_term_investments: 0, operating_cash_needed: 500, minority_interest: 0, non_operating_assets: 0}
+  g: 0.04
+  payout: 0.8
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-18."
+LDOS:
+  name: Leidos Holdings, Inc.
+  status: watch
+  risk: medium
+  price: 134.74
+  shares: 125
+  oe: 1480
+  oe_note: "[Inference] TTM Q3 2026 operating income $2.13B (12.3% margin vs 10-yr avg 8.1%). Normal 10.5% on $17.3B = $1.82B + amortisation $0.13B = $1.95B x 0.76 = $1.48B."
+  bs: {short_term_debt: 0, long_term_debt: 4648, lease_liabilities: 0, cash: 630, short_term_investments: 0, operating_cash_needed: 400, minority_interest: 53, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.8
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026; debt FY2025 10-K (TODO: Q3 2026 debt; tag stale); Webull price"
+  notes: "Lean deep dive 2026-12-18."
+CACI:
+  name: CACI International Inc
+  status: watch
+  risk: medium
+  price: 696.85
+  shares: 22.3
+  oe: 845
+  oe_note: "[Inference] TTM Q1 FY2027 operating income $955m + amortisation $187m = $1.14B x 0.76 = $868m, less ~$22m capex above 1.1x depreciation."
+  bs: {short_term_debt: 47, long_term_debt: 4789, lease_liabilities: 0, cash: 279, short_term_investments: 0, operating_cash_needed: 150, minority_interest: 0, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.6
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q1 FY2027 (to 30 Sep 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18."
+EPAM:
+  name: EPAM Systems, Inc.
+  status: watch
+  risk: high
+  price: 149.23
+  shares: 52
+  oe: 480
+  oe_note: "[Inference] TTM Q3 2026 operating income $551m + amortisation $71m = $622m x 0.77 = $479m; capex below D&A."
+  bs: {short_term_debt: 0, long_term_debt: 25, lease_liabilities: 0, cash: 965, short_term_investments: 2, operating_cash_needed: 300, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.7
+  exit: 14
+  mos: 0.35
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-18."

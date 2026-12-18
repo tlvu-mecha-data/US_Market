@@ -852,3 +852,12 @@ Format:
 - Risks: one customer 19%, top five 44%; Taiwan 36%, China 14%; robots lost money 2023–25. Retained test ~28c on normal earnings.
 - What would prove me wrong: $5.2B at 25% as the new normal → 20%-price ~$139, still far below the price.
 - Review: Q4 2026 results and 2027 outlook (late Jan 2027). Numbers: Webull, Q3 2026 checked against the 8-K release.
+
+## 2026-12-18 — IT services — industry study + 6 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (price 2026-12-17 → buy): CTSH 58.14→57 (~19%/yr expected, ~2% above buy), ACN 213.98→169
+  (~14%/yr), LDOS 134.74→88, EPAM 149.23→104, CDW 180.30→67, CACI 696.85→212.
+- Why: AI fears cut IT services prices in 2026 (ACN low $116); we use modest growth and 14-16x exits. Cognizant is the
+  first name in this workspace near its buy price; key risk is AI shrinking billable hours (growth guidance cut twice).
+- Too hard: DOX (T-Mobile dispute), KD, DXC, UIS, RXT, INOD.
+- Review on: CTSH Q4 2026 results (early Feb 2027) and 2027 guidance.
