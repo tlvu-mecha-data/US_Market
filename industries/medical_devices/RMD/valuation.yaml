@@ -1,0 +1,159 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Fiscal year ends 30 June; FY2026 = year to June 2026.
+
+ticker: "RMD"
+name: "ResMed Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # leader with Philips largely out of US sleep devices since 2021; risks: Philips return, GLP-1 drugs (so far no harm in the data), margins at a record, Astral ventilator recall, Medicare bidding
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and Q1 FY2027 (data.sec.gov and www.sec.gov blocked for scripts from this session); checked against ResMed's 8-K earnings releases for Q4 FY2026 (2026-08-06) and Q1 FY2027 (2026-10-29) read on sec.gov; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 revenue $5,653m: devices $2,892m, masks and other $2,085m, software $676m. MatrixCare sold in Q1 FY2027 ($451m net). FY2027 guide: revenue $5.75-5.85B, non-GAAP EPS $12.00-12.25, >$1.85B returned to shareholders."
+
+market:
+  price: 237.10            # USD per share, close 2026-12-17 (Webull pre_close; 239.48 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 141.5  # 140.6m outstanding at 30 Sep 2026 after the $936m Q1 buyback (Webull), plus ~1m for options and units
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 160.0
+  long_term_debt: 249.6
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2026 note (likely ~$150-200m, under 1% of EV)
+  cash: 1010.7
+  short_term_investments: 0
+  operating_cash_needed: 115 # ~2% of FY2027E revenue
+  minority_interest: 0
+  non_operating_assets: 0  # long-term investments $81m left in, too small to matter
+
+# history: Webull annual statements, checked for FY2026 against the 8-K Q4 FY2026 release (revenue, net income, cash, debt match).
+# buybacks_net = repurchases minus stock issued to employees (Webull net stock issued/retired; negative = net issuance).
+# FY2018 net income includes a $138m US tax reform charge; FY2021 includes a ~$250m+ Australian tax settlement charge (tax $409m on $884m pre-tax).
+# sbc: FY2026 104.3 from the 8-K; earlier years TODO (10-K cash flow statements). SBC is already a cost in net income.
+history:
+  - year: 2018
+    revenue: 2340.2
+    net_income: 315.6
+    dividends: 199.5
+    buybacks_net: 30.5
+    equity_end: 2059.0
+    d_and_a: 120.0
+    capex: 71.5
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2019
+    revenue: 2606.6
+    net_income: 404.6
+    dividends: 211.7
+    buybacks_net: -13.9
+    equity_end: 2072.2
+    d_and_a: 150.8
+    capex: 77.3
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2020
+    revenue: 2957.0
+    net_income: 621.7
+    dividends: 225.1
+    buybacks_net: -48.2
+    equity_end: 2497.0
+    d_and_a: 154.9
+    capex: 105.9
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2021
+    revenue: 3196.8
+    net_income: 474.5
+    dividends: 226.7
+    buybacks_net: -37.8
+    equity_end: 2885.7
+    d_and_a: 156.8
+    capex: 116.8
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2022
+    revenue: 3578.1
+    net_income: 779.4
+    dividends: 245.3
+    buybacks_net: -47.4
+    equity_end: 3360.8
+    d_and_a: 159.6
+    capex: 156.0
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2023
+    revenue: 4223.0
+    net_income: 897.6
+    dividends: 258.3
+    buybacks_net: -49.1
+    equity_end: 4129.9
+    d_and_a: 165.2
+    capex: 134.0
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2024
+    revenue: 4685.3
+    net_income: 1021.0
+    dividends: 282.3
+    buybacks_net: 96.9
+    equity_end: 4864.0
+    d_and_a: 176.9
+    capex: 114.9
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2025
+    revenue: 5146.3
+    net_income: 1400.7
+    dividends: 310.9
+    buybacks_net: 225.6
+    equity_end: 5967.9
+    d_and_a: 198.5
+    capex: 100.6
+    sbc: 
+    interest_expense: 0
+    other_adjustments: 0
+  - year: 2026
+    revenue: 5653.4
+    net_income: 1523.3
+    dividends: 349.7
+    buybacks_net: 625.5
+    equity_end: 6585.4
+    d_and_a: 201.3
+    capex: 177.2
+    sbc: 104.3
+    interest_expense: 0
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 1550  # UNLEVERED (net cash). FY2027E non-GAAP net income ~$1,720m (EPS ~$12.1 x 142m) at a record
+                                   # ~36% operating margin; normalised to ~27% net margin on $5.8B revenue (5y avg 24%, now ~29%)
+                                   # because Philips' 2021 recall lifted share and margins; capex ~= depreciation; SBC included.
+                                   # Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.07                 # [Guess] guided revenue +5-7% core; GLP-1 neutral to slightly positive so far; Astral back later
+  growth_6_10: 0.06
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Inference] FY2026 dividends + buybacks = 64% of net income; FY2027 plan >$1.85B (>100%, MatrixCare cash); 85% sustainable
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] steady 7% grower with buybacks; below today's ~21x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
