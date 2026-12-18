@@ -4,6 +4,8 @@ Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py 
 Updated: 2026-12-17
 Valuation type: Operating (EV / owner earnings)
 
+> Distribution part (industrial and specialty distributors) has its own study: `_distribution.md` (Duet, 2026-12-18).
+
 > Why neutral: Waste and route-based services are steady local monopolies; staffing faces AI and cycles. [Guess: first pass, confirm in the industry analysis]
 
 ## 1. Industry economics
