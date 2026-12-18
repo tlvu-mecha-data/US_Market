@@ -47,6 +47,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [JKHY](../industries/payments/JKHY/research.md) | payments | tailwind | $149.49 | 2026-12-17 | $115.87 | **$82.23** | 81.8% above | 5.4% | 25.2% | 39.5% | EV/OE 22.5x | 2026-12-18 |
 |  | [AXP](../industries/payments/AXP/research.md) | payments | tailwind | $298.17 | 2026-12-17 | $286.15 | **$163.80** | 82.0% above | 5.1% | 36.9% | 45.9% | P/B 5.85x | 2026-12-17 |
 |  | [PAYX](../industries/software/PAYX/research.md) | software | tailwind | $107.84 | 2026-12-17 | $85.67 | **$58.77** | 83.5% above | 6.6% | 46.5% | 68.1% | EV/OE 20.3x | 2026-12-18 |
+|  | [HD](../industries/retail/HD/research.md) | retail | neutral | $330.11 | 2026-12-17 | $261.03 | **$179.20** | 84.2% above | 7.5% | 642.3% | -25.6% | EV/OE 22.7x | 2026-12-18 |
 |  | [NSSC](../industries/tech_hardware/NSSC/research.md) | tech_hardware | neutral | $30.72 | 2026-12-17 | $23.47 | **$16.43** | 87.0% above | 3.6% | 26.1% | 30.6% | EV/OE 26.7x | 2026-12-18 |
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $51.41 | 2026-12-17 | $38.72 | **$27.10** | 89.7% above | 10.1% | 15.3% | 45.8% | P/B 1.99x | 2026-12-18 |
 |  | [SYK](../industries/medical_devices/SYK/research.md) | medical_devices | tailwind | $290.88 | 2026-12-17 | $289.58 | **$150.20** | 93.7% above | 6.4% | 16.4% | 23.9% | EV/OE 22.1x | 2026-12-18 |

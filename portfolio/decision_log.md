@@ -1035,3 +1035,15 @@ Format:
 - Method: EV/owner earnings, normal OE $560m unlevered, growth 3%, exit 11x (today 11.2x). Expected ~9%/yr at $84.42.
 - What would prove me wrong: Argo fixed with US margins back to 2025 and Tate & Lyle closing cleanly with debt at 2.5x by 2029 → medium risk, buy ~$58–60.
 - Review on: Q4 2026 results (Feb 2027), antitrust rulings, or price under ~$60. Numbers: Webull, checked vs 8-K Q3 2026. Plain-English doc: https://claude.ai/artifact/G2REU4fGxkYqH3nkj7QtPi
+
+## 2026-12-18 — HD — Watch
+- Price: $330.11 (Webull close 2026-12-17)  Buy price: **$179**  Intrinsic value: $261; after 30% MOS $183; 20%-return price $179
+- Thesis: US home improvement leader; net margin 8.4–10.9% and op. margin ≥12.7% every year FY2016–25; ROIC 39–53% before the
+  SRS ($18.25B, 2024) and GMS (~$5.5B, 2025) purchases, 27% now.
+- Why only Watch: normal unlevered OE ~$16.8B (FY2026E $172B × 13.3% margin, after tax) vs EV $381B = 22.7×. Expected ~7.5% a year.
+- Quality: ROE on start equity not meaningful (equity tiny/negative after buybacks). Retained test: kept nothing over 10 years;
+  on all new capital 13c per $1 FY2016→25 (fail), 39c FY2016→23 (pass) — the debt-funded purchases have not paid off yet.
+- Risk medium (30% MOS): housing slump and higher rates, ~$52.5B debt, acquisition payback, tariffs, CEO change (McPhail).
+- What would prove me wrong: margin back to 14.5% and 8% growth gives a 20%-price ~$230, still below $330.
+- Review on: Q4 FY2026 results and FY2027 guide (late Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/UjnXkDdWXj1bF5HKSW44Pe

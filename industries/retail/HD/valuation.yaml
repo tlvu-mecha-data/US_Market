@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year = Home Depot's own naming: FY2025 = year ended 1 Feb 2026 (Webull calls it 2026).
+
+ticker: "HD"
+name: "The Home Depot, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # best home improvement retailer and scale leader, but tied to housing turnover, debt ~$52B after the SRS and GMS purchases, CEO change in 2027
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 FY2025-Q3 FY2026 (SEC data API blocked); Q3 FY2026 and FY2026 guidance checked against Home Depot's 8-K earnings release (exhibit 99.1, 18 Nov 2026); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026E = company guide: sales ~+4.5% (~$172.1B), GAAP EPS ~+1.5% from $14.23 (~$14.44), adjusted operating margin ~12.8%, net interest ~$2.2B, tax ~24.6%, capex ~2.5% of sales. Q1-Q3 FY2026 net income $11,768M. Buybacks have been paused since the SRS purchase (net stock issued FY2025)."
+
+market:
+  price: 330.11            # Webull close 2026-12-17 (intraday 2026-12-18 $331.91)
+  price_date: "2026-12-17"
+  price_source: "Webull"
+  diluted_shares_m: 997    # Q3 FY2026 diluted average
+
+balance_sheet:
+  period: "Q3 FY2026 (1 Nov 2026)"
+  short_term_debt: 9554    # commercial paper $5,609 + current long-term debt and finance leases $3,945
+  long_term_debt: 40170
+  lease_liabilities: 2759  # finance leases; operating lease rent is already inside operating profit
+  cash: 1968
+  short_term_investments: 0
+  operating_cash_needed: 1500   # [Inference] tills and store cash
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock retired (negative = net issued). SBC already inside net income.
+# d_and_a from the cash flow statement (includes amortization of acquired intangibles). FY2026E = guidance, not actual.
+history:
+  - {year: 2016, revenue: 94595, net_income: 7957, dividends: 3404, buybacks_net: 6662, equity_end: 4333, d_and_a: 1973, capex: 1621, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 100904, net_income: 8630, dividends: 4212, buybacks_net: 7745, equity_end: 1454, d_and_a: 2062, capex: 1897, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 108203, net_income: 11121, dividends: 4704, buybacks_net: 9727, equity_end: -1878, d_and_a: 2152, capex: 2442, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 110225, net_income: 11242, dividends: 5958, buybacks_net: 6685, equity_end: -3116, d_and_a: 2296, capex: 2678, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 132110, net_income: 12866, dividends: 6451, buybacks_net: 465, equity_end: 3299, d_and_a: 2519, capex: 2463, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 151157, net_income: 16433, dividends: 6985, buybacks_net: 14472, equity_end: -1696, d_and_a: 2862, capex: 2566, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 157403, net_income: 17105, dividends: 7789, buybacks_net: 6432, equity_end: 1562, d_and_a: 2975, capex: 3119, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 152669, net_income: 15143, dividends: 8383, buybacks_net: 7628, equity_end: 1044, d_and_a: 3247, capex: 3226, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 159514, net_income: 14806, dividends: 8929, buybacks_net: 254, equity_end: 6640, d_and_a: 3761, capex: 3485, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 164683, net_income: 14156, dividends: 9152, buybacks_net: -314, equity_end: 12813, d_and_a: 4121, capex: 3679, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 172094, net_income: 14400, dividends: 9300, buybacks_net: 0, equity_end: 18800, d_and_a: 4300, capex: 4300, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 16800 # UNLEVERED. Normal sales = FY2026E $172B (housing turnover is near 30-year lows, so this is
+                                   # a slump year, not a peak) x 13.3% adjusted operating margin (stores 14-15% in FY2016-23;
+                                   # SRS + GMS distribution, ~20% of sales, earn less; FY2026 guide 12.8%) = $22.9B, after 24.6% tax
+                                   # = $17.3B, less ~$0.5B capex above depreciation (capex 2.5% of sales vs depreciation ~$3.6B).
+                                   # Interest left out because debt is in EV. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.246
+  growth_1_5: 0.06                 # [Guess] home improvement market ~4%/yr + housing recovery from a slump + Pro share gains via SRS/GMS
+  growth_6_10: 0.05
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact] dividends 65% of net income FY2025; buybacks paused while debt comes down
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] HD's EV traded at roughly 17-25x unlevered earnings over the decade
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
