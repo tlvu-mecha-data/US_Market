@@ -830,3 +830,15 @@ Format:
 - What would prove me wrong: $1.1B+ at 30%+ margin holding through a downturn (20%-price ~$180–200, still below today).
 - Review on: Q4 2026 results (mid-Feb 2027) and 2026 20-F (regional split, top customers, conversion price).
 - Plain-English doc: https://claude.ai/artifact/URNkpWi9JQiK2yVDGiRfvD
+
+## 2026-12-18 — MPWR — Watch
+- Price: $1,483.59 (Webull 2026-12-18 intraday; close 2026-12-17 $1,539.97)  Buy price: **$427**  Intrinsic value: $657; after 35% MOS $427; 20%-return price $600
+- Thesis: fabless power-chip maker; revenue $389M → $2.79B (2016–25, +24.5%/yr), profit every year, no debt, net margin 14% → 22–24%;
+  ROE on start equity 15–35% (5y avg 27%); retained test 78c per $1 (2016→26E) and 118c (2021→26E), passes.
+- Why only Watch: AI boom (Q3 2026 revenue +63%, enterprise data +165% = 42% of sales); valued on normal OE ~$820M ($3.8B × 22.5%)
+  = EV/OE 88×. Expected return about −1% a year at $1,484.
+- Risk high (35% MOS): FY2024 + 2025 quarters restated (deferred tax, −$194.6M) with a material weakness in internal control (FY2025
+  10-K); investor suit over AI chips and Nvidia survives dismissal (May 2026, news); 92% of revenue in Asia, Chengdu test site.
+- What would prove me wrong: if the boom is the new normal (OE ~$1.0B, 22% growth, 41× exit) the 20%-price is ~$810–1,000.
+- Review on: Q4 2026 results and FY2026 10-K (Feb 2027): material weakness fixed? If not, or the suit shows dishonesty → Too hard.
+- Plain-English doc: https://claude.ai/artifact/AqeY7AZPvqNe7w9RGEcu8E
