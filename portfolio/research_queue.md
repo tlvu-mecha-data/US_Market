@@ -121,7 +121,7 @@ below are free for whichever worker runs out first (rule 5).
 | 61f | EXPD | transportation | neutral | Duet | queued | Asset-light forwarder, margin never below 10%, ROE 37%, shares -20% in 5y | 2026-12-18 |
 | 61g | JBHT | transportation | neutral | Duet | queued | Intermodal leader, steady 7–8% margin; dedicated weakening 2026 | 2026-12-18 |
 | 61h | SAIA | transportation | neutral | Duet | queued | Small/mid grower: revenue +12%/yr, Yellow terminals; ROE fell to 11% on capex; -36% from high | 2026-12-18 |
-| 61i | GATX | transportation | neutral | Duet | queued | Small/mid: railcar leasing, 23%+ margins every year, retained test 22c (5y), ~16x TTM | 2026-12-18 |
+| 61i | GATX | transportation | neutral | Duet | in progress | Small/mid: railcar leasing, 23%+ margins every year, retained test 22c (5y), ~16x TTM | 2026-12-18 |
 | 61j | MATX | transportation | neutral | Duet | queued | Small/mid: Jones Act lanes + China–US expedited (swings with ocean rates); ~11x TTM on boom rates | 2026-12-18 |
 | 62 | (industry study) | retail (everything except the consumer staples part above): home improvement, off-price and apparel, auto parts, specialty, home and electronics, e-commerce, Target and other department stores | neutral | Duet | in progress | Duet claims the rest of retail 2026-12-18; picks ~10 for deep dives | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
