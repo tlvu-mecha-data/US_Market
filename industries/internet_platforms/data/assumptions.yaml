@@ -1,0 +1,140 @@
+# Deep-dive assumptions, 2026-12-18. OE = owner earnings BEFORE interest, from GAAP operating income (stock pay is a cost).
+# Investment gains (e.g. AI start-up stakes) are excluded. Big Tech AI capex above 1.1x D&A is treated as growth spending:
+# the key judgement of this study (if much of it is maintenance, OE is far lower). Prices: Webull close 2026-12-17.
+GOOGL:
+  name: Alphabet Inc.
+  status: watch
+  risk: medium
+  price: 279.92
+  shares: 12368
+  oe: 112000
+  oe_note: "[Inference] TTM operating income $138.4B x 0.83 = $114.9B, less $2.8B (maintenance capex 1.1x D&A of $28.0B). TTM capex $159.8B treated as growth. Net income ($123.7B TTM) includes gains on stakes, excluded."
+  bs: {short_term_debt: 1016, long_term_debt: 125102, lease_liabilities: 0, cash: 56334, short_term_investments: 208764, operating_cash_needed: 20000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.10
+  payout: 0.6
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026: op. income TTM $138.4B, D&A $28.0B, capex TTM $159.8B, cash $56.3B + marketable securities $208.8B, long-term debt $125.1B (up from $49B in 2025); Webull price"
+  notes: "Lean deep dive 2026-12-18. Search, YouTube, Google Cloud, Waymo. Stock -31% from its high."
+META:
+  name: Meta Platforms, Inc.
+  status: watch
+  risk: medium
+  price: 703.80
+  shares: 2573
+  oe: 60000
+  oe_note: "[Inference] TTM operating income $75.7B x 0.83 = $62.9B, less $2.5B (maintenance capex 1.1x D&A $24.9B). TTM capex $104.4B treated as growth; Reality Labs losses (~$18-20B a year) left in as a cost."
+  bs: {short_term_debt: 2747, long_term_debt: 80922, lease_liabilities: 0, cash: 11222, short_term_investments: 71227, operating_cash_needed: 10000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.09
+  payout: 0.6
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-18. Facebook, Instagram, WhatsApp ads (~98% of revenue)."
+AMZN:
+  name: Amazon.com, Inc.
+  status: watch
+  risk: medium
+  price: 259.43
+  shares: 10929
+  oe: 66000
+  oe_note: "[Inference] TTM operating income $90.6B x 0.82 = $74.3B, less $7.9B (maintenance capex 1.1x D&A $79.4B). Capex (Q3 2026 alone $77.3B) above that treated as growth. Net income ($134.8B TTM) includes Anthropic stake gains, excluded. Leases (~$99B) not deducted: TODO."
+  bs: {short_term_debt: 7207, long_term_debt: 173125, lease_liabilities: 0, cash: 55783, short_term_investments: 58443, operating_cash_needed: 30000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.10
+  payout: 0.5
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026: op. income TTM $90.6B, D&A $79.4B, cash $55.8B + marketable securities $58.4B, debt $180.3B; Webull price"
+  notes: "Lean deep dive 2026-12-18. AWS (most of profit), retail, ads (~$60B+). Capex now ~3x D&A."
+BKNG:
+  name: Booking Holdings Inc.
+  status: watch
+  risk: medium
+  price: 148.21
+  shares: 750
+  oe: 7100
+  oe_note: "[Inference] TTM operating income $8.76B (32.7%) x 0.79 = $6.92B + after-tax amortisation $0.19B; capex below D&A. Per-share figures after the 25-for-1 split (2026)."
+  bs: {short_term_debt: 1987, long_term_debt: 18074, lease_liabilities: 0, cash: 15814, short_term_investments: 0, operating_cash_needed: 6000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.08
+  payout: 0.9
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (op. income TTM $8.76B, debt $20.1B, cash $15.8B); Webull price and share count after the split"
+  notes: "Lean deep dive 2026-12-18. Booking.com, Priceline, Agoda, Kayak, OpenTable. Negative equity from buybacks; ~$6B of cash treated as needed for customer prepayments [Guess]."
+ABNB:
+  name: Airbnb, Inc.
+  status: watch
+  risk: medium
+  price: 182.45
+  shares: 610
+  oe: 2350
+  oe_note: "[Inference] TTM operating income $2.94B (22.6%) x 0.80 = $2.35B; interest income on $12.6B cash excluded (cash deducted in EV instead); SBC $1.77B (14% of sales) is inside operating income."
+  bs: {short_term_debt: 0, long_term_debt: 2371, lease_liabilities: 0, cash: 7272, short_term_investments: 5318, operating_cash_needed: 3000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.09
+  payout: 0.8
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price. Guest funds held are a separate line (not counted)."
+  notes: "Lean deep dive 2026-12-18. Asset-light marketplace for short stays; city regulation (New York 2023) is the main risk."
+MELI:
+  name: MercadoLibre, Inc.
+  status: watch
+  risk: high
+  price: 1445.32
+  shares: 50.7
+  oe: 2900
+  oe_note: "[Inference] TTM sales $32.2B x 12% normal operating margin (2022-25 10-15%, TTM 9.8% while investing in free shipping and credit) x 0.75 = $2.90B. Mercado Pago's credit book is funded partly by debt; all $13.2B of debt is deducted (conservative)."
+  bs: {short_term_debt: 0, long_term_debt: 13190, lease_liabilities: 0, cash: 4162, short_term_investments: 3213, operating_cash_needed: 2000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.13
+  payout: 0.3
+  exit: 18
+  mos: 0.40
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-18. Latin America's largest e-commerce and fintech (Brazil, Mexico, Argentina): currency and credit risk."
+EXPE:
+  name: Expedia Group, Inc.
+  status: watch
+  risk: medium
+  price: 233.66
+  shares: 120
+  oe: 1690
+  oe_note: "[Inference] TTM operating income $2.16B (14.2%) x 0.77 = $1.66B + after-tax amortisation $0.03B; capex ~ D&A."
+  bs: {short_term_debt: 749, long_term_debt: 4711, lease_liabilities: 0, cash: 5040, short_term_investments: 527, operating_cash_needed: 5000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.9
+  exit: 13
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price. Most cash backs customer prepayments (deferred merchant bookings), so ~$5B is treated as needed."
+  notes: "Lean deep dive 2026-12-18. Expedia, Hotels.com, Vrbo; B2B travel supply. Second to Booking."
+CARG:
+  name: CarGurus, Inc.
+  status: watch
+  risk: medium
+  price: 31.995
+  shares: 90.1
+  oe: 188
+  oe_note: "[Inference] TTM operating income $248m x 0.76 = $188m (SBC $52m inside)."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 165, short_term_investments: 0, operating_cash_needed: 50, minority_interest: 0, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.8
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-18. Leading US used-car listings site by traffic; dealers pay subscriptions."
+YELP:
+  name: Yelp Inc.
+  status: too_hard
+  too_hard_reason: "technology disruption: Q3 2026 advertising revenue -6% and paid clicks -8%, revenue guidance cut [Reference: Yelp Q3 2026 release coverage]; AI search answers are taking the local-search traffic it sells. Cheap (EV/OE ~6x) but we cannot see 2031 earnings (rule 2)."
+
+  risk: high
+  price: 17.99
+  shares: 53
+  oe: 139
+  oe_note: "[Inference] TTM operating income $180m x 0.77 = $139m (SBC $108m, 7% of sales, inside)."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 120, short_term_investments: 0, operating_cash_needed: 50, minority_interest: 0, non_operating_assets: 0}
+  g: -0.02
+  payout: 0.9
+  exit: 9
+  mos: 0.40
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $120m; FY2025 cash + investments $319m, TODO latest investments); Webull price"
+  notes: "Lean deep dive 2026-12-18. Local reviews and ads; AI search answers threaten its traffic (rule 2 risk)."
