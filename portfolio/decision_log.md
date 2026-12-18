@@ -1159,3 +1159,13 @@ Format:
 - What would prove me wrong: 9% growth and a 20× exit still give a 20%-price of only ~$109.
 - Review on: Q4 2026 results and 2027 guidance (early February 2027).
 - Plain-English doc: https://claude.ai/artifact/31RwVDERZdJqRjK6cBqvBE
+
+## 2026-12-18 — COST — Watch
+
+- Decision: Watch, buy price **$427** (intrinsic $569, MOS 25% low risk; highest price for 20%/yr $436). Close $1,019.70 (2026-12-17).
+- Why: best-in-class warehouse club; ROE 26-34% on start-of-year equity every year FY2020-26; passes the retained earnings
+  test (44c per $1, FY2021-26; ~32c FY2019-26 counting the $10 and $15 special dividends); net cash; shares flat.
+- Price: EV/OE 49.7x (owner earnings ~$8.95B after removing one-off tariff refunds) → ~0%/yr expected at a 30x exit.
+- Main risks: valuation; membership fee growth slowing after the 2024 increase was lapped; tariff refund gains reverse in Q2 FY2027.
+- Numbers: Webull, FY2026 checked against Costco's Q4/FY2026 release. Write-up `industries/retail/COST/research.md`.
+- Plain-English doc: https://claude.ai/artifact/92CuX7Vft5wEU7E2gPBRKf
