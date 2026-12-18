@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year ends late September (FY2026 = year to 27 Sep 2026).
+
+ticker: "QCOM"
+name: "Qualcomm"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # phone chips are shrinking (Apple moving to its own modems, Chinese phone makers designing chips,
+                           # 2026 smartphone chip downturn from memory costs); Apple and Samsung each >=10% of revenue; large
+                           # China exposure; long history of antitrust fights; earnings swing hard (loss in FY2018)
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026; FY2026 tax items, segments and buybacks checked against Qualcomm's FY2026 10-K (via Longbridge summary) and the Q4 FY2026 release (via RTTNews); data.sec.gov and Qualcomm's IR file host blocked from this session; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 reported net income $13,628M includes a $5.7B tax benefit (valuation allowance release on federal deferred tax assets after new corporate minimum tax guidance); FY2025 reported $5,541M was cut by a similar one-off tax charge (Q4 FY2025 tax expense $6.09B). Without both, FY2025 ~ $11.2B and FY2026 ~ $7.9B. Q1 FY2027 guide: revenue $10.4-11.2B, GAAP EPS $1.03-1.23 (stock pay ~$0.99/share a quarter)."
+
+market:
+  price: 168.01            # Webull, close 2026-12-17 (intraday 2026-12-18 $165.70)
+  price_date: "2026-12-17"
+  price_source: "Webull"
+  diluted_shares_m: 1073   # FY2026 diluted average; 1,068M outstanding now; Amazon warrant up to 25M more at $161.26
+
+balance_sheet:
+  period: "FY2026 (27 Sep 2026)"
+  short_term_debt: 2492
+  long_term_debt: 12620
+  lease_liabilities: 0
+  cash: 4636
+  short_term_investments: 3045
+  operating_cash_needed: 2000   # [Inference] kept back for working capital
+  minority_interest: 0
+  non_operating_assets: 0       # $1,982M long-term (mostly venture) investments left out on purpose
+
+# history: Webull annual statements, reported net income (FY2025 and FY2026 carry opposite one-off tax items, see notes).
+# Buybacks = net stock retired. SBC is already inside net income.
+history:
+  - {year: 2017, revenue: 22258, net_income: 2445, dividends: 3252, buybacks_net: 845, equity_end: 30746, d_and_a: 1461, capex: 690, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 22611, net_income: -4964, dividends: 3466, buybacks_net: 21977, equity_end: 807, d_and_a: 1561, capex: 784, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 19573, net_income: 4386, dividends: 2968, buybacks_net: 1379, equity_end: 4909, d_and_a: 1401, capex: 887, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 21731, net_income: 5198, dividends: 2882, buybacks_net: 2121, equity_end: 6077, d_and_a: 1393, capex: 1407, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 33566, net_income: 9043, dividends: 3008, buybacks_net: 3019, equity_end: 9950, d_and_a: 1582, capex: 1888, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 44200, net_income: 12936, dividends: 3212, buybacks_net: 2773, equity_end: 18013, d_and_a: 1762, capex: 2262, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 35820, net_income: 7232, dividends: 3462, buybacks_net: 2539, equity_end: 21581, d_and_a: 1809, capex: 1450, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 38962, net_income: 10142, dividends: 3687, buybacks_net: 3738, equity_end: 26274, d_and_a: 1706, capex: 1041, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 44284, net_income: 5541, dividends: 3805, buybacks_net: 8387, equity_end: 21206, d_and_a: 1602, capex: 1192, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 43120, net_income: 13628, dividends: 3854, buybacks_net: 7593, equity_end: 30401, d_and_a: 1630, capex: 2494, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 8500  # UNLEVERED. Operating income (after stock pay) averaged $10.7B over FY2021-26
+                                   # (9.8, 15.8, 7.7, 10.0, 12.2, 8.6). Trimmed to $10.0B for the Apple modem loss and
+                                   # handset share loss, then 15% tax (minimum tax floor) = $8.5B. Normal capex ~ D&A
+                                   # (~$1.6-1.8B); FY2026 capex $2.5B includes data-center build. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.05                 # [Guess] cars + IoT + data center growing, phone chips shrinking; revenue +7.6%/yr FY2017-26
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact] dividends + buybacks were 86% of net income FY2019-26 (tax one-offs removed), over 100% in FY2025-26
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess] Qualcomm has mostly traded at ~12-20x earnings
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

@@ -189,6 +189,20 @@ Format:
   high price; more crypto on the balance sheet.
 - Review on: after the FY2027 Q2 10-Q (Feb 2027) and the final Reg E-Delivery rule, or if the price falls below ~$120.
 
+## 2026-12-18 — QCOM — Watch
+- Price: $168.01 (Webull close 2026-12-17; intraday 2026-12-18 $165.70)  Buy price: **$73**  Intrinsic value: $122; after 40% MOS $73; 20%-return price $78
+- Thesis: wireless patent royalties (QTL, ~72% margin, Apple/Huawei/Transsion renewed FY2026) plus Snapdragon chips; normal
+  after-tax operating profit ~22% of capital (~44% ex goodwill); returns ~86% of normal earnings; shares 1,490M → 1,073M.
+- Why only Watch: phones shrinking (FY2026 handsets −$3.7B, Q4 −26%; Apple moving to own modems; share 23% vs MediaTek 28%);
+  normal OE ~$8.5B ($10.0B op income × 85%) vs EV ~$190B = 22×. Expected return ~2% a year at $168.
+- Retained test fails: ~$13B kept FY2021–25 (acquisitions; goodwill 7.2 → 16.4B) while normal net income fell 9.0 → 7.9B.
+  FY2025/FY2026 carry opposite ~$5.7B tax one-offs; removed.
+- Risk high (40% MOS): Apple and Samsung each ≥10%; big China share; memory-cost phone downturn; stock pay ~$4B a year;
+  antitrust history (Arm jury verdict went Qualcomm's way Oct 2026).
+- What would prove me wrong: data center reaching ~$5B and cars +30% a year (≈9% growth) → 20%-price still only ~$108.
+- Review on: Q1 FY2027 results (early Feb 2027). Numbers: Webull, FY2026 checked against 10-K summary and Q4 release.
+- Plain-English doc: https://claude.ai/artifact/Ko4hBADm5gWU6K53J26VHg
+
 ## 2026-12-18 — MORN — Watch
 - Price: $221.70 (Webull close 2026-12-17)  Buy price: **$98**  Intrinsic value: $151 base (bear $98, strict bear $83, bull $203); 20%-return price $99
 - Thesis: fund data and ratings standard (Data renewal 101%, Direct 104%), DBRS credit ratings, CRSP indexes (~$3.3T linked,
