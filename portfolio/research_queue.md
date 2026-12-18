@@ -13,4 +13,4 @@ Order: tailwind industries first, then neutral, then headwind. Within an industr
 | 7 | ~~BR~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $94 | 2026-12-17 |
 | 8 | ~~MORN~~ | financial_data_exchanges | tailwind | Done 2026-12-18: Watch, buy price $98 | 2026-12-17 |
 | 9 | ~~NDAQ~~ | financial_data_exchanges | tailwind | Done 2026-12-18: Watch, buy price $34 | 2026-12-17 |
-| later | FICO | financial_data_exchanges | tailwind | Policy shock Sept 2026 (FHFA); revisit after FY2027 H1 | 2026-12-17 |
+| done | FICO | financial_data_exchanges | tailwind | Deep dive 2026-12-18: Watch at $209 (high risk); revisit after Q1 FY2027 results and lenders' 2027 pricing choices | 2026-12-18 |

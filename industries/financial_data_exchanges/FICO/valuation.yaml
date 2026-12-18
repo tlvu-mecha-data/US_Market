@@ -1,0 +1,193 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FICO"
+name: "Fair Isaac Corporation"
+industry: "financial_data_exchanges"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # ~half of operating profit is mortgage scores, whose price and volume now depend on a regulator (FHFA) and a price war
+                           # with VantageScore ($0.99 vs FICO $10); debt $5.3B (3.3x net debt/EBITDA) with covenants stepping down to 3.5x by Dec 2027
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts + FICO 10-K FY2026 (FY ends 30 Sep; filed 2026-11-06), Q4 FY2026 earnings release (8-K 2026-11-04), 8-K 2026-10-06 (15% job cuts), 8-K 2026-06-08 ($1.5B term loan for ASR), DEF 14A 2026-01-27; Q4 FY2026 call (Motley Fool transcript) and trade press for mortgage pricing [Reference]; Webull for price and insider trades"
+notes: "Deep dive 2026-12-18. Wonderful scoring franchise, but the mortgage half of the profit is now a negotiation with a regulator and a price war. Retained test per share 19-23c (passes only because price rises did the work); on all capital incl. $4.6B of new debt ~11-12c (fails). Equity negative since FY2021 (debt-funded buybacks); ROIC 65-88%. FY2026 buybacks $3.0B at avg $1,204, now worth ~$1.6B."
+
+market:
+  price: 633.13            # USD per share, close 2026-12-17 (Webull)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 21.5   # 21.381m outstanding on 23 Oct 2026 (10-K cover) + ~0.12m options/RSUs [Inference: Q4 FY2026 diluted 21.559m vs basic 21.446m]
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 402.5   # current maturities of term loan 337.5 + $65.0m antitrust settlement accrual (cash due once the court approves) [debt-like]
+  long_term_debt: 4921.6   # senior notes $3.4B (2028 $0.9B, 2033+ $2.5B) + revolver $0.7B + term loan rest; 10-K FY2026
+  lease_liabilities: 27    # non-current 18.8 + current portion ~8 [Inference: right-of-use assets 26.4]
+  cash: 217.6              # of which $165.9m held abroad (10-K)
+  short_term_investments: 0  # $51.7m marketable securities back the deferred-compensation plan → not counted
+  operating_cash_needed: 100 # [Guess] ~4% of revenue: most cash sits in foreign subsidiaries
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: fiscal years ending 30 September, from SEC companyfacts (checked against the FY2026 10-K for 2024-2026).
+# dividends = cash paid (stopped after FY2017). buybacks_net = repurchases + shares withheld for staff taxes (option proceeds,
+# $4-33m a year, left out). capex = property capex + capitalised internal-use software (tagged from FY2024).
+# maintenance_capex = all capex [Guess]. d_and_a = cash-flow D&A (no acquired intangibles left after FY2024).
+# other_adjustments = one-offs after 24% tax (+ = added back) and excess tax benefits on share pay removed:
+#   2017 restructuring +3.4; 2018 investment gain −7.6; 2020 restructuring + lease impairment 45 → +34.2;
+#   2021 gain on sale of Collections & Recovery −100.1 + restructuring 8 → −70.0; 2024 excess tax benefit −14.9;
+#   2025 restructuring +8.3, excess tax −27.6; 2026 antitrust settlement 65 + restructuring 27.3 − equity-stake gain 47.9
+#   → +33.7, excess tax −14.0.
+# Equity has been negative since FY2021, so the tool's ROE and company-basis retained test mean little (see research.md §4).
+history:
+  - year: 2016
+    revenue: 881.4
+    net_income: 109.4
+    dividends: 2.5
+    buybacks_net: 168.4
+    equity_end: 481.3
+    d_and_a: 31.6
+    capex: 22.0
+    maintenance_capex: 22.0
+    sbc: 55.5
+    other_adjustments: 0
+  - year: 2017
+    revenue: 932.2
+    net_income: 133.4
+    dividends: 1.2
+    buybacks_net: 227.8
+    equity_end: 466.2
+    d_and_a: 36.2
+    capex: 19.8
+    maintenance_capex: 19.8
+    sbc: 61.2
+    other_adjustments: 3.4
+  - year: 2018
+    revenue: 1032.5
+    net_income: 126.5
+    dividends: 0
+    buybacks_net: 386.8
+    equity_end: 287.4
+    d_and_a: 30.2
+    capex: 31.3
+    maintenance_capex: 31.3
+    sbc: 74.8
+    other_adjustments: -7.6
+  - year: 2019
+    revenue: 1160.1
+    net_income: 192.1
+    dividends: 0
+    buybacks_net: 281.9
+    equity_end: 289.8
+    d_and_a: 31.6
+    capex: 24.0
+    maintenance_capex: 24.0
+    sbc: 83.0
+    other_adjustments: 0
+  - year: 2020
+    revenue: 1294.6
+    net_income: 236.4
+    dividends: 0
+    buybacks_net: 338.1
+    equity_end: 331.1
+    d_and_a: 30.4
+    capex: 22.0
+    maintenance_capex: 22.0
+    sbc: 93.7
+    other_adjustments: 34.2
+  - year: 2021
+    revenue: 1316.5
+    net_income: 392.1
+    dividends: 0
+    buybacks_net: 965.8
+    equity_end: -110.9
+    d_and_a: 25.6
+    capex: 7.6
+    maintenance_capex: 7.6
+    sbc: 112.5
+    other_adjustments: -70.0
+  - year: 2022
+    revenue: 1377.3
+    net_income: 373.5
+    dividends: 0
+    buybacks_net: 1155.1
+    equity_end: -801.9
+    d_and_a: 20.5
+    capex: 6.0
+    maintenance_capex: 6.0
+    sbc: 115.4
+    other_adjustments: 0
+  - year: 2023
+    revenue: 1513.6
+    net_income: 429.4
+    dividends: 0
+    buybacks_net: 482.2
+    equity_end: -688.0
+    d_and_a: 14.6
+    capex: 4.2
+    maintenance_capex: 4.2
+    sbc: 123.8
+    other_adjustments: 0
+  - year: 2024
+    revenue: 1717.5
+    net_income: 512.8
+    dividends: 0
+    buybacks_net: 960.9
+    equity_end: -962.7
+    d_and_a: 13.8
+    capex: 25.6
+    maintenance_capex: 25.6
+    sbc: 149.4
+    other_adjustments: -14.9
+  - year: 2025
+    revenue: 1990.9
+    net_income: 651.9
+    dividends: 0
+    buybacks_net: 1619.1
+    equity_end: -1745.8
+    d_and_a: 15.0
+    capex: 39.4
+    maintenance_capex: 39.4
+    sbc: 156.7
+    other_adjustments: -19.3
+  - year: 2026
+    revenue: 2534.9
+    net_income: 835.0
+    dividends: 0
+    buybacks_net: 3158.6
+    equity_end: -3873.2
+    d_and_a: 16.7
+    capex: 37.7
+    maintenance_capex: 37.7
+    sbc: 185.5
+    other_adjustments: 19.7
+
+assumptions:
+  normalized_owner_earnings: 850   # [Inference] BEFORE interest (FICO carries $5.3B of debt; after-tax interest added back and all debt kept
+                                   #   in EV, as for ICE). Start: FY2026 recurring unlevered owner earnings 1,003
+                                   #   = net income 835 + one-offs/excess tax 19.7 + D&A 16.7 − capex 37.7 + interest 223.3 × 0.76.
+                                   # FY2026 is the first year at the $10 mortgage score price (from $4.95), so it is the peak for mortgage.
+                                   # Mortgage originations ≈ $850m of revenue in FY2026 [Inference: 58% of Scores revenue in Q4, 67% of B2B;
+                                   #   ~60% of FY2026 B2B $1,422m], at ~95% incremental margin ≈ $800m of operating profit, ~60% of the total.
+                                   # Base case: a normal year's mortgage revenue ends ~25% below FY2026 (bespoke discounts, FICO Preferred Program
+                                   #   price freeze, VantageScore share gains) = −213 × 0.95 × 0.76 = −153 → 1,003 − 153 ≈ 850.
+                                   # Bear (−50% mortgage) ≈ 695; bull (−10%) ≈ 945. See research.md §6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false        # interest is added back inside normalized_owner_earnings (per-year rows stay after interest)
+  tax_rate: 0.24
+  growth_1_5: 0.05                # [Guess] non-mortgage scores (cards, auto, personal loans) +11-12% in Q4 FY2026, software ARR +14% (platform +72%,
+                                  # legacy −18%); mortgage revenue assumed flat after the reset (volume recovery offsets price) → blended ~5%
+  growth_6_10:                    # blank → 4.0%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95              # [Inference] the business needs almost no capital (capex $38m on $2.5B revenue); cash goes to debt paydown and buybacks
+  holding_years: 5
+  exit_ev_oe: 16                  # [Guess] below ICE/BR/MORN (18x): the mortgage price is now set by negotiation with a regulator watching
+  target_return: 0.20
+  margin_of_safety: 0.40          # high risk (methodology default for high)
+  buy_price_override:

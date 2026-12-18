@@ -248,3 +248,21 @@ Format:
 - What would prove me wrong: two years with no big deal and per-share retained returns ≥ 20%; mortgage adjusted profit
   growing ≥ 10%/yr. Move to Too hard if another >$5B deal comes within two years or debt passes 4× EBITDA.
 - Review on: FY2026 10-K (early Feb 2027) and MarketAxess closing (Q1 2027).
+
+## 2026-12-18 — FICO — Watch
+- Price: $633.13 (Webull close 2026-12-17)  Buy price: **$209**  Intrinsic value: $410 base (bear $261, severe $126, bull $572); 20%-return price $209
+- Thesis: the FICO Score is written into nearly every US lender's credit process; Scores segment margin 90%, capex 1.5% of
+  revenue, ROIC 65–88%, owner earnings ×7 in ten years. Non-mortgage scores (+11–12%) and platform software (ARR +72%) still
+  growing well.
+- Why only Watch: mortgage scores are ~$850M of revenue and ~60% of operating profit [Inference], built on raising the price
+  from <$1 to $10. The regulator (FHFA) let VantageScore ($0.99) onto the same GSE pricing grid in Sep 2026, Rocket and UWM
+  switched, HUD/FHA follows Jan 2027. No FY2027 guidance; FICO no longer discloses pricing. Debt $5.3B (3.3×), covenants step
+  down to 3.5× by Dec 2027. $3.0B of FY2026 buybacks at ~$1,204 now worth ~$1.6B. CEO ~68, runs Scores himself, pay $36M.
+  Retained test 19–23c per share (passes only via price rises), 11–12c counting new debt.
+- Method: owner earnings **before interest** (as ICE) $850M = FY2026 $1,003M less a 25% mortgage revenue reset; growth 5%,
+  exit 16×, MOS 40% (high risk). EV/OE 22×; ~3.5% a year expected at today's price. Today's price needs FY2026 mortgage profit
+  to hold and grow ~6–7% a year (that case alone is worth $574).
+- What would prove me wrong: mortgage revenue holds within ~15% of FY2026 for 2–4 quarters with stable share → raise the buy
+  price. Move to Too hard if mortgage revenue falls >40% y/y for two quarters, FHFA caps prices or mandates a single cheap
+  score, or leverage forces waivers/equity.
+- Review on: lenders' 2027 pricing choices (31 Jan 2027) and Q1 FY2027 results (late Jan/early Feb 2027).
