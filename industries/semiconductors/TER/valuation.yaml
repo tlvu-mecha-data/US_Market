@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year = calendar year.
+
+ticker: "TER"
+name: "Teradyne"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # deep cycles (revenue -28% 2021->2023), one customer 19% and top 5 = 44% of 2025 revenue, 36% of sales to Taiwan, 2026 is an AI test boom; robotics lost money 2023-25
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (data.sec.gov blocked); Q3 2026 checked against Teradyne's Q3 2026 release (8-K exhibit 99.1, 2026-10-27); segment, customer and country data from the FY2025 10-K note V (via edgar.tools); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026E = Q1-Q3 actual + Q4 guide midpoint (revenue $1.30B, GAAP EPS $2.03). Q3 2026: revenue $1,306M (+70% y/y), net income $342.4M, GAAP EPS $2.17. Semi Test $1,072M, Product Test $138M, Robotics $96M."
+
+market:
+  price: 255.20            # Webull close 2026-12-17 (intraday 2026-12-18 $242.70)
+  price_date: "2026-12-17"
+  price_source: "Webull"
+  diluted_shares_m: 157.5  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0          # TODO: need operating lease liability from 10-Q (small)
+  cash: 461
+  short_term_investments: 164   # current $5.8M + long-term marketable securities $158.3M
+  operating_cash_needed: 300    # [Inference]
+  minority_interest: 49         # redeemable noncontrolling interest (MultiLane JV)
+  non_operating_assets: 500     # [Inference] ~10% stake in Technoprobe (listed in Italy), carried in long-term investments; at about cost
+
+# history: Webull annual statements. Buybacks = net stock retired. SBC is already inside net income (~$85M a year now).
+# 2016 includes a $360M+ robotics (Universal Robots) goodwill/intangible impairment; 2017 includes a $184M US tax reform charge.
+# FY2026 is an estimate: Q1-Q3 actual plus the Q4 guide midpoint.
+history:
+  - {year: 2016, revenue: 1753, net_income: -43, dividends: 49, buybacks_net: 58, equity_end: 1829, d_and_a: 120, capex: 85, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 2137, net_income: 258, dividends: 55, buybacks_net: 176, equity_end: 1954, d_and_a: 108, capex: 105, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 2101, net_income: 452, dividends: 67, buybacks_net: 803, equity_end: 1522, d_and_a: 113, capex: 114, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 2295, net_income: 467, dividends: 61, buybacks_net: 471, equity_end: 1480, d_and_a: 121, capex: 135, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 3121, net_income: 784, dividends: 66, buybacks_net: 60, equity_end: 2211, d_and_a: 127, capex: 185, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3703, net_income: 1015, dividends: 66, buybacks_net: 567, equity_end: 2564, d_and_a: 125, capex: 132, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3155, net_income: 716, dividends: 70, buybacks_net: 723, equity_end: 2451, d_and_a: 111, capex: 163, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2676, net_income: 449, dividends: 68, buybacks_net: 363, equity_end: 2526, d_and_a: 111, capex: 160, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2820, net_income: 542, dividends: 76, buybacks_net: 161, equity_end: 2819, d_and_a: 120, capex: 198, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3190, net_income: 554, dividends: 76, buybacks_net: 670, equity_end: 2796, d_and_a: 128, capex: 224, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 5217, net_income: 1436, dividends: 82, buybacks_net: 230, equity_end: 3930, d_and_a: 150, capex: 330, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 880   # Normal revenue ~$4.2B (2019-25 average $2.9B centred on 2022, grown ~8%/yr to 2027; AI raised
+                                   # test content per chip, so the base is higher than the old cycle, but 2026E $5.2B is a boom)
+                                   # x 22% net margin (10-year average ex one-offs ~22%: range 17% in 2023 to 27-28% in 2021 and 2026E)
+                                   # = $925M, less ~$45M of growth capex above depreciation counted as a cost (capex $224M vs D&A
+                                   # $128M in 2025). Net cash, so no interest add-back. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.09                 # [Guess] test market grows faster than chips (more test per AI chip, HBM memory test) + buybacks; revenue CAGR ~7%/yr 2017-25
+  growth_6_10: 0.06
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # [Fact] dividends + net buybacks were ~74% of net income 2017-26E (Webull)
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] TER traded at roughly 15-35x earnings over the decade
+  target_return: 0.20
+  margin_of_safety: 0.35           # between medium and high: strong niche (2 of 2 big SoC testers) but deep cycles and customer concentration
+  buy_price_override:

@@ -842,3 +842,13 @@ Format:
 - What would prove me wrong: if the boom is the new normal (OE ~$1.0B, 22% growth, 41× exit) the 20%-price is ~$810–1,000.
 - Review on: Q4 2026 results and FY2026 10-K (Feb 2027): material weakness fixed? If not, or the suit shows dishonesty → Too hard.
 - Plain-English doc: https://claude.ai/artifact/AqeY7AZPvqNe7w9RGEcu8E
+
+## 2026-12-18 — TER — Watch
+- Price: $255.20 (Webull close 2026-12-17; intraday 2026-12-18 $242.70)  Buy price: **$82**  Intrinsic value: $127; after 35% MOS $82; 20%-return price $98
+- Thesis: one of two big chip-tester makers (with Advantest); net margin 17–28% in normal years, net cash, ROE on start equity
+  18–53% (5y avg 28%); ~81% of profit paid out, shares 203M → 157M (2016–26).
+- Why only Watch: 2026 is an AI test boom (revenue ~$5.2B vs $3.2B in 2025; Q4 guide flat). Valued on normal OE ~$880M
+  ($4.2B × 22% less growth capex) = EV/OE 45×. Expected return about −3% a year at $255.
+- Risks: one customer 19%, top five 44%; Taiwan 36%, China 14%; robots lost money 2023–25. Retained test ~28c on normal earnings.
+- What would prove me wrong: $5.2B at 25% as the new normal → 20%-price ~$139, still far below the price.
+- Review: Q4 2026 results and 2027 outlook (late Jan 2027). Numbers: Webull, Q3 2026 checked against the 8-K release.
