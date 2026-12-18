@@ -562,6 +562,19 @@ Format:
   to 30%. Microsoft capex staying 3x+ D&A with flat margins → lower its owner earnings.
 - Review on: next quarterly results (Adobe mid-Dec 2026, Microsoft/Intuit Jan-Feb 2027).
 
+## 2026-12-18 — DXCM — Watch
+- Price: $79.50 (Webull close 2026-12-17)  Buy price: **$36**  Intrinsic value: $60; after 40% margin $36; 20%-return price $38 (bear ~$42, bull ~$77)
+- Thesis: glucose sensor razor-blade (a new sensor every 10–15 days); one of two global leaders with Abbott Libre; sales $1.0B →
+  $4.7B (2018–25), 2026 guide $5.20–5.25B (+12–13%); ROE on start equity 12–40% (2021–25), ~90% of profit bought back; capital
+  test ~40 cents per $1 added (passes).
+- Risks: FDA warning letter (Mar 2025, G7 sensor material changed without FDA filing), no close-out found; securities class
+  action pending; Medicare competitive bidding with new prices from 2028-01-01 on ~15% of the business; Abbott cheaper and
+  growing price competition abroad (intl +5% in Q3); GLP-1 drugs so far a help (type 2 growth), long-term unclear.
+- Why only Watch: ~31× normal owner earnings (~$950m unlevered, 3.2% yield); expected ~2% a year; even the bull case is below price.
+- What would prove me wrong: FDA close-out, Medicare covers type 2 non-insulin patients, mild 2027 bid prices (then ~$45–50).
+- Review on: FY2026 results and 2027 guidance (Feb 2027), Medicare type 2 coverage decision, bid results (fall 2027).
+- Plain-English doc: https://claude.ai/artifact/RzShiB8Lc1GqZWPsnEd3rY
+
 ## 2026-12-18 — ABT — Watch
 - Price: $103.69 (Webull close 2026-12-17)  Buy price: **$51**  Intrinsic value: $98; after 30% margin $68; 20%-return price $51 (bear ~$75, bull ~$120)
 - Thesis: four businesses (devices 45% incl. Libre sensors, diagnostics 25% incl. Exact Sciences/Cologuard, nutrition 17%,
@@ -638,6 +651,7 @@ Format:
 - Review on: Q2 FY2027 results (late Jan 2027) and any new China export rule.
 - Plain-English doc: https://claude.ai/artifact/53Tmx4W6zMrM6Gj5LEJLKY
 
+<<<<<<< HEAD
 ## 2026-12-18 — Insurance — industry study + 10 deep dives (US_Market workspace)
 
 - Decision: all Watch. Buy prices (price 2026-12-17 → buy): PGR 225.81→156, CB 352.82→214, TRV 377.51→170, ACGL 99.71→86,
@@ -647,3 +661,55 @@ Format:
 - Too hard: 12 life insurers, AIG, Florida/California cat writers, insurtechs, MBI, AGO.
 - Next: mortgage insurers (ESNT, MTG, NMIH, RDN) at ~1x book.
 - Review on: FY2026 10-Ks (Feb 2027).
+=======
+## 2026-12-18 — LRCX — Watch
+- Price: $199.65 (Webull close 2026-12-17; $189.46 intraday 2026-12-18)  Buy price: **$103**  Intrinsic value: $155; after 30% MOS $109; 20%-return price $103 (bear ~$69, bull ~$131)
+- Thesis: etch leader and strong number two in deposition; service business ~$2.5B a quarter (+40%); no loss year FY2017–26,
+  worst profit fall 17%; net margin 21–31%; ROE on start equity 34–76% (5-year avg 66%, buyback-inflated; ~50% on debt + equity);
+  retained test 99c (FY2021→26); pays out ~90% of profit; diluted shares −22% since FY2019.
+- Why only Watch: Dec-quarter guide implies ~$34B a year vs $23B in FY2026 and a ~$24B trend; 2027 WFE guided >$200B. Valued on
+  normal OE ~$7.5B ($27B × 28%) = EV/OE 33×; expected ~3.8% a year at $199.65.
+- Risks: memory 46% of systems sales; China 35% of Q1 FY2027 sales (export rules, MATCH Act servicing ban); stock −55% from its
+  ~$433 June high on the AI selloff, but still priced for the boom.
+- What would prove me wrong: $30B+ revenue at ~30% net margin holding through 2028 (buy toward ~$130).
+- Review on: Q2 FY2027 results (late Jan 2027), China share, MATCH Act. Plain-English doc: https://claude.ai/artifact/DkogNWAV4hJp63TZorHvPs
+
+## 2026-12-18 — HWM — Watch
+- Price: $240.92 (Webull close 2026-12-17)  Buy price: **$58**  Intrinsic value: $90; after 35% MOS $58; 20%-return price $67
+- Thesis: turbine blades and rings (52% of sales), aerospace fasteners, titanium structures, truck wheels; few qualified blade
+  casters (PCC the main rival); end markets airliners 53%, defense 17%, trucks 15%, gas turbines 11%. ROE on start equity 7% (2021)
+  → 33% (2025); net debt $3.9B (~1.2× EBITDA) after the $1.8B CAM fastener deal.
+- Retained test: ~34c per $1 per share (2022–26 est.), passes; company totals 2020–25 show 126c (2020 low base).
+- Why only Watch: adjusted EBITDA margin 21–23% (2020–23) → ~32% (2026 guide). Valued on a normal 27%: owner earnings ~$1.9B vs EV
+  ~$102B (54×); expected return ~−6%/yr at $241, ~+3–4% even if the margin holds. Buybacks at ~$265 are above value.
+- Method: EV/owner earnings; growth 10% then 6%, payout 70%, exit 22×, MOS 35% (medium-high: margin peak risk, 2020 sales −26%,
+  GE+RTX ~22% of sales, Arconic/Grenfell legacy). Numbers from Webull, checked against 8-K Q4 2025 and Q3 2026 (SEC data service
+  blocked from Duet); 2020 split from Arconic, so only 2020 onward is comparable.
+- What would prove me wrong: margins holding 31–32% through a slowdown (buy ~$79), or a Grenfell prosecution / customer re-pricing (lower).
+- Review on: FY2026 results and 10-K (mid-Feb 2027). Plain-English doc: https://claude.ai/artifact/Ho5txw9R8jUQdgHJP5DYw3
+
+## 2026-12-18 — AMAT — Watch
+- Price: $326.57 (Webull close 2026-12-17; 2026-12-18 intraday $311.68)  Buy price: **$149**  Intrinsic value: $252; after 35% MOS $164; 20%-return price $149
+- Thesis: broadest chip-tool maker, deposition leader; no loss year FY2017–26, net margin 18–29%; ROE on start equity 37–56%
+  every year (5y avg 48%); ~70% of profit returned, shares −26% since FY2017; services 20% of sales.
+- Why only Watch: FY2026 revenue +21% and Q4 +53%, Q1 FY2027 guide ~$44B a year looks like a cycle peak; valued on normal OE
+  ~$8.45B ($33B × 25% + interest) = EV/OE 31×. Expected return about 1% a year at $327.
+- Risk medium-high (35% MOS): China 27% of FY2026 sales (export rules); ~$252M BIS penalty (Feb 2026) for 2021–22 ion implanter
+  exports via Korea to an Entity-List customer; capex up to $2.7B; retained test 49c FY2021→26 but only ~16c FY2021→25.
+- What would prove me wrong: if the boom is the new normal (13% growth, 24× exit) the 20%-price is still only ~$223.
+- Review on: Q1 FY2027 results (mid-Feb 2027) and any new China export rule.
+- Plain-English doc: https://claude.ai/artifact/AN6VMKRG14imrKSiB7DB1t
+
+## 2026-12-18 — LMAT — Watch
+- Price: $78.37 (Webull close 2026-12-17)  Buy price: **$47**  Intrinsic value: $68; after 30% margin $48; 20%-return price $47 (bear ~$53, bull ~$85)
+- Thesis: niche vascular surgery products (grafts, patches, shunts, tissue); buys small product lines from big makers, sells
+  direct, raises prices yearly. Sales +12%/yr and EPS +18%/yr (2016–25), no down year in sales, ~27% operating margin, net cash
+  ~$198m. GAAP ROE on start equity 8–17% (cash is 59% of assets); ~25–29% on the operating business. Retained test 22 cents
+  (2020–25), passes.
+- Why only Watch: ~27x owner earnings (~$59m unlevered, 3.7% yield); expected ~6% a year at $78.
+- Risks: price drives 7 of 12 points of organic growth; FDA warning letter Aug 2025 (Artegraft sterility, North Brunswick),
+  reinspection pending; sole-source suppliers; founder-run, no named successor.
+- What would prove me wrong: unit growth near 8–10% with price rises intact, or cash put into deals at ~2x sales (buy toward ~$55).
+- Review on: FY2026 results and 2027 guidance (late Feb 2027), FDA reinspection, B. Braun handover.
+- Plain-English doc: https://claude.ai/artifact/YDg5kLBR5h25gt71Qsj9xh
+>>>>>>> origin/main

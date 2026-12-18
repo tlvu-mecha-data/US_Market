@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+# Lam's fiscal year ends on the last Sunday of June (FY2026 = July 2025 to 28 June 2026).
+# 10-for-1 stock split on 3 Oct 2024: Webull's per-share figures before FY2019 are NOT split-adjusted, so per-share history
+# uses FY2019 onward only. Company totals below are unaffected by the split.
+
+ticker: "LRCX"
+name: "Lam Research Corporation"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # leader in etch and deposition, no loss year in 10+ years; but chip spending at a boom (2027 WFE guided >$200B), memory 46% of systems sales, China 35% of sales in the Sep 2026 quarter, export rules (MATCH Act)
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and Q1 FY2027 (data.sec.gov blocked from Duet sessions); Lam Q1 FY2027 release (8-K, 2026-10-21) via Finviz copy and call notes via MarketBeat [Reference]; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Q1 FY2027 (Sep 2026): revenue $8.22B (record), GM 52.3%, op margin 40.0%, EPS $2.19; China 35% of revenue; memory 46% and foundry 46% of systems revenue. Dec 2026 quarter guide $8.6B +/- $0.4B, EPS $2.33 +/- $0.15. Management: 2026 WFE mid-$150B, 2027 WFE >$200B. FY2018 net income includes a $595m US tax reform charge."
+
+market:
+  price: 199.65            # USD, Webull close 2026-12-17 (pre_close); 189.46 intraday 2026-12-18 (-5%)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1253.0 # Lam's guide for the Dec 2026 quarter (Q1 FY2027 average 1,255.8m)
+
+balance_sheet:
+  period: "Q1 FY2027 (27 Sep 2026)"
+  short_term_debt: 3.5
+  long_term_debt: 3732.0   # senior notes
+  lease_liabilities: 0     # TODO: operating lease liabilities from 10-K FY2026 (small)
+  cash: 7437.4             # cash, equivalents and short-term investments
+  short_term_investments: 0
+  operating_cash_needed: 2000.0  # [Inference] cash kept to run the business (customer deposits sit in deferred revenue $2.66B)
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. SBC is already expensed in net income (Q1 FY2027 $115m; TODO annual figures from 10-K).
+history:
+  - {year: 2017, revenue: 8013.6, net_income: 1697.8, dividends: 243.5, buybacks_net: 798.8, equity_end: 6817.5, d_and_a: 306.9, capex: 157.4, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 11077.0, net_income: 2380.7, dividends: 307.6, buybacks_net: 2644.0, equity_end: 6501.9, d_and_a: 326.4, capex: 273.5, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 9653.6, net_income: 2191.4, dividends: 678.3, buybacks_net: 3773.8, equity_end: 4673.9, d_and_a: 309.3, capex: 303.5, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 10044.7, net_income: 2251.8, dividends: 656.8, buybacks_net: 1276.1, equity_end: 5172.5, d_and_a: 268.5, capex: 203.2, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 14626.2, net_income: 3908.5, dividends: 727.0, buybacks_net: 2575.8, equity_end: 6027.2, d_and_a: 307.2, capex: 349.1, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 17227.0, net_income: 4605.3, dividends: 815.3, buybacks_net: 3751.8, equity_end: 6278.4, d_and_a: 333.7, capex: 546.0, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 17428.5, net_income: 4510.9, dividends: 907.9, buybacks_net: 1896.0, equity_end: 8210.2, d_and_a: 342.4, capex: 501.6, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 14905.4, net_income: 3827.8, dividends: 1018.9, buybacks_net: 2707.3, equity_end: 8539.5, d_and_a: 359.7, capex: 396.7, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 18435.6, net_income: 5358.2, dividends: 1149.5, buybacks_net: 3279.8, equity_end: 9861.6, d_and_a: 386.3, capex: 759.2, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 23232.7, net_income: 7265.4, dividends: 1270.6, buybacks_net: 3677.9, equity_end: 12470.9, d_and_a: 441.5, capex: 966.4, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7500  # Normal revenue $27B for FY2027 (10-year trend line gives ~$24.3B; the current run rate is ~$34B
+                                   # a year, a boom) x normal net margin 28% (FY2022-26 average 27.7%; Q1 FY2027 33.5%) = $7.6B.
+                                   # Net interest is close to zero (cash ~ debt + operating cash). Maintenance capex taken as D&A; free
+                                   # cash flow was 90% of net income over 10 years. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.13
+  growth_1_5: 0.11                 # [Guess] 10-year revenue trend +11%/yr; etch/deposition intensity rising with 3D chips (gate-all-around, HBM, 3D NAND) and a growing service base, from a normal (not boom) base
+  growth_6_10: 0.07
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact] dividends + buybacks were 103% of net income FY2017-26 (Webull); capex now rising
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] traded ~15-30x earnings over the decade; cyclical with heavy China and memory exposure
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
