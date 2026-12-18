@@ -26,7 +26,7 @@ Rules for both workers:
 
 Industry order for what is left (most predictable cash flows first, our rule 2) [Inference: chosen 2026-12-18; Murphy can
 change it]. Tailwind: aerospace_defense (Duet), industrial_machinery (US_Market), medical_devices (Duet), building_construction
-(US_Market), software (US_Market), internet_platforms, semiconductors. Then neutral in the order of `industries/README.md`
+(US_Market), software (US_Market), internet_platforms, semiconductors (Duet). Then neutral in the order of `industries/README.md`
 (tech_hardware, it_services, banks, insurance, asset_managers_brokers, pharma_biotech, healthcare_services, life_science_tools,
 beverages, retail, restaurants_leisure, apparel_luxury, transportation, business_services, energy, real_estate, homebuilders,
 conglomerates), then headwind (food_household, autos, materials, telecom_cable, media_entertainment). Industries with no owner
@@ -78,7 +78,7 @@ below are free for whichever worker runs out first (rule 5).
 | 41 | (industry study + all companies) | building_construction | tailwind | US_Market | in progress | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
 | 42 | (industry study + all companies) | software | tailwind | US_Market | queued | Recurring revenue; AI may cut seat pricing. ADBE research already in the folder | 2026-12-18 |
 | 50 | (industry study) | internet_platforms | tailwind | — | queued | Free: next worker to run out takes it (rule 5) | 2026-12-18 |
-| 51 | (industry study) | semiconductors | tailwind | — | queued | Free: next worker to run out takes it (rule 5); strongly cyclical | 2026-12-18 |
+| 51 | (industry study) | semiconductors | tailwind | Duet | in progress | Claimed by Duet 2026-12-18; strongly cyclical | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
