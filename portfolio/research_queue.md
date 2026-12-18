@@ -46,7 +46,7 @@ below are free for whichever worker runs out first (rule 5).
 | 10 | HUBB | electrical_equipment | tailwind | US_Market | in progress | Decision log 2026-12-18: Watch, buy price $120 (valued on normal 19% margin); US_Market finishing the write-up; review on FY2026 10-K (mid-Feb 2027) | 2026-12-18 |
 | 12 | ~~POWL~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $51 (valued on normal 15% margin; price $166) | 2026-12-18 |
 | 13 | ~~NEE~~ | utilities | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $32.50 (20%-a-year price $41); review after Dominion merger orders Jan 2027 | 2026-12-18 |
-| 11 | ETN | electrical_equipment | tailwind | Duet | in progress | Best large diversified electrical name; retained test 19–32c; data-centre and utility leader | 2026-12-18 |
+| 11 | ~~ETN~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $115 | 2026-12-18 |
 | 14 | WEC | utilities | tailwind | Duet | in progress | Utilities study 2026-12-18: steadiest utility (ROE never below 10.8% in 10 years) | 2026-12-18 |
 | 15 | ATO | utilities | tailwind | Duet | queued | Utilities study 2026-12-18: mid-size gas grower (EPS +9%/yr), funds growth with new shares | 2026-12-18 |
 | 16 | AWR | utilities | tailwind | Duet | queued | Utilities study 2026-12-18: small water utility, ROE 14%, no dilution, military base contracts | 2026-12-18 |
