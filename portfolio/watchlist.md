@@ -54,6 +54,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EXPE](../industries/internet_platforms/EXPE/research.md) | internet_platforms | tailwind | $233.66 | 2026-12-17 | $205.86 | **$102.04** | 129.0% above | 3.5% | 43.3% | — | EV/OE 19.5x | 2026-12-18 |
 |  | [WEC](../industries/utilities/WEC/research.md) | utilities | tailwind | $114.16 | 2026-12-17 | $68.80 | **$48.16** | 137.1% above | 6.9% | 12.5% | 16.6% | P/B 2.58x | 2026-12-18 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
+|  | [RTX](../industries/aerospace_defense/RTX/research.md) | aerospace_defense | tailwind | $196.59 | 2026-12-17 | $122.55 | **$79.65** | 146.8% above | 2.5% | 7.2% | — | EV/OE 30.1x | 2026-12-18 |
 |  | [CBOE](../industries/financial_data_exchanges/CBOE/research.md) | financial_data_exchanges | tailwind | $364.22 | 2026-12-17 | $210.46 | **$147.32** | 147.2% above | 0.5% | 20.4% | 56.2% | EV/OE 34.2x | 2026-12-17 |
 |  | [PCTY](../industries/software/PCTY/research.md) | software | tailwind | $174.13 | 2026-12-17 | $112.24 | **$69.66** | 150.0% above | -1.6% | 22.1% | 45.5% | EV/OE 32.5x | 2026-12-18 |
 |  | [NEE](../industries/utilities/NEE/research.md) | utilities | tailwind | $81.33 | 2026-12-17 | $50.02 | **$32.51** | 150.1% above | 3.7% | 13.6% | 28.6% | P/B 2.77x | 2026-12-18 |

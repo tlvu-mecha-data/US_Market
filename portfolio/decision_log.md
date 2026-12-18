@@ -606,3 +606,13 @@ Format:
 - Biggest risks: AI capex earning poor returns; AI assistants bypassing travel sites and search; antitrust remedies (Google).
 - What would prove me wrong: capex falling back toward depreciation with margins intact → raise Big Tech owner earnings.
 - Review on: FY2026 10-Ks (Feb 2027).
+
+## 2026-12-18 — RTX — Watch
+- Price: $196.59 (Webull close 2026-12-17)  Buy price: **$80**  Intrinsic value: $123; after 35% margin $80; 20%-return price $82 (bear ~$97, bull ~$151)
+- Thesis: Collins (aircraft systems), Pratt & Whitney (engines, F135), Raytheon (missiles), each ~1/3 of sales; backlog $340B;
+  2026 outlook sales $97B (+10-11% organic), FCF $9.0-9.2B. Operating margin 7% (2021) -> 10.5% (2025) -> 11.8% TTM.
+- Why only Watch: 2020 all-stock merger left ~$84B goodwill + intangibles, so ROE on start equity 4-11% (2021-25); retained test
+  n/a (paid out more than earned 2022-25, debt-funded buybacks); GTF powder-metal groundings to 2027-28; named by the President
+  under the Jan 2026 payout order, no buybacks in 9M 2026. EV ~$301B = 30x normal owner earnings (~$10.0B); expected ~2.5% a year.
+- What would prove me wrong: GTF groundings ending early and margins holding above 12% without tariff refunds (buy toward ~$130).
+- Review on: FY2026 results (late Jan 2027), 10-K GTF reserve and pension. Plain-English doc: https://claude.ai/artifact/RniUjX86TSp5kyM5bd7M85
