@@ -1001,3 +1001,16 @@ Format:
 - Biggest risk: freight downturn plus higher refinancing costs while lease rates are near a high.
 - What would prove me wrong: ROE above 15% for 3 years (GABX buy-ins) without debt/equity rising above ~4x.
 - Review on: 2027-12-18
+
+## 2026-12-18 — SFM — Watch
+- Price: $47.36 (Webull close 2026-12-17)  Buy price: **$35.50**  Intrinsic value: $62; after 35% MOS $40.25; 20%-return price $35.58
+- Thesis: ~504 health-focused grocery stores; sales $4.0B → $8.8B 2016–25 from new stores; never a loss; ROE on start equity 23%+
+  every year; almost no debt; shares 150m → 94m from buybacks. Retained test 37c (2020–25), ~34c from 2019 to normal earnings.
+- Why it fell 49%: comps +11.7% (Q1 2025) → −0.9% (Q3 2026), FY2026 EPS guide cut to ~$4.80, Q4 EPS ~$0.49 vs $0.92; 2025 helped by
+  egg prices and a rival's strike; price reset from Jan 2027; CEO Sinclair leaving; cyclospora disruption in Q3.
+- Why only Watch: 2024–25 margins (6.5–7.8%) were a peak; on normal 5.25% EBIT margin OE ~$355m, EV/OE 12.7×, ~13%/yr expected.
+- Method: EV/owner earnings; growth 6% then 4%, payout 60%, exit 14×, MOS 35% (medium-high). Webull numbers checked against the
+  FY2025 release and Q3 2026 8-K (SEC data service blocked from Duet).
+- What would prove me wrong: margins holding near 6% after the price reset with traffic back (higher), or comps staying negative
+  and margins below 5% (lower).
+- Review on: FY2026 results and 2027 guide (late Feb 2027). Plain-English doc: https://claude.ai/artifact/NyRF2QZ8x4zmnDyubGM6pL
