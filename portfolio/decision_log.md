@@ -723,3 +723,15 @@ Format:
   FY2026 from the 8-K Q4 FY2026 release; FY2017–25 Webull; capex detail from call transcript/news (reference).
 - What would prove me wrong: 17%+ margins holding through a downturn (buy ~$130).
 - Review on: FY2026 10-K details, December 2026 investor day targets, Q1 FY2027 results (early Feb 2027). Plain-English doc: https://claude.ai/artifact/MxecQ95bnuDVbhLWD78QbM
+
+## 2026-12-18 — UFPT — Watch
+- Price: $319.39 (Webull close 2026-12-17)  Buy price: **$129**  Intrinsic value: $228; after 40% margin $137; 20%-return price $129 (bull ~$205)
+- Thesis: custom single-use medical components (robotic drapes, wound care, patient-handling covers); MedTech 92% of sales;
+  net margin 5.5% (2016) → 11–12% (2022–26); ROE on start equity 19–21% since 2022 (8–14% before); no dividends or buybacks,
+  ~21 cents of profit per $1 kept since 2016 (passes narrowly).
+- Risks: Intuitive 24.3% and Stryker 21.5% of 2025 sales; ~$500m Intuitive contract being renegotiated [Reference: call];
+  AJR labor problem (>$6.3m cost 2025), Dominican transfers behind plan; new CEO June 2026; acquisition-led growth with debt.
+- Why only Watch: ~31× normal owner earnings (~$84m unlevered); expected ~0.5% a year at today's price.
+- What would prove me wrong: signed long-term Intuitive deal with shared capital; less customer concentration.
+- Review on: FY2026 10-K (late Feb 2027), Intuitive contract news.
+- Plain-English doc: https://claude.ai/artifact/MGPsMZA4ykj5pKimuYB2Dh

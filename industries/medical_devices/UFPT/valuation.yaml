@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "UFPT"
+name: "UFP Technologies, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # two customers = 46% of 2025 sales (Intuitive 24.3%, Stryker 21.5%); Intuitive contract being renegotiated; new CEO June 2026; acquisition-led growth
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements 2016-2025, Q1-Q3 2026 (data.sec.gov blocked for this session); checked against UFP's Q3 2026 earnings release (8-K ex. 99.1, 2026-11-03), Q3 2026 10-Q and 2025 annual report on sec.gov / ufpt.com: Q3 sales $172.4m, NI $20.6m, debt $96.0m, cash $20.6m, SBC 2025 $8.9m; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). No dividends, no buybacks: every dollar is retained and spent on acquisitions (Dielectrics 2021, DAS Medical/AQF/Marble 2024, AJR 2025) and plants. MedTech 92% of sales."
+
+market:
+  price: 319.39            # close 2026-12-17 (Webull pre_close; 320.05 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 7.81   # Q3 2026 diluted average 7.806m
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 12.5
+  long_term_debt: 83.5
+  lease_liabilities: 19.0  # 2025 annual report: $5.0m current + $14.0m non-current
+  cash: 20.6
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. No dividends ever in this window; buybacks_net = -(net stock issued).
+# sbc: 2025 $8.9m from annual report; already a cost in net income. 2018-2019 cash-flow lines TODO (10-K).
+history:
+  - {year: 2017, revenue: 147.8, net_income: 9.2, dividends: 0, buybacks_net: 0, equity_end: 123.7, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 190.5, net_income: 14.3, dividends: 0, buybacks_net: 0, equity_end: 140.5, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 198.4, net_income: 19.8, dividends: 0, buybacks_net: 0, equity_end: 162.0, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 179.4, net_income: 13.4, dividends: 0, buybacks_net: -0.5, equity_end: 176.9, d_and_a: 8.3, capex: 4.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 206.3, net_income: 15.9, dividends: 0, buybacks_net: -0.2, equity_end: 194.4, d_and_a: 8.4, capex: 5.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 353.8, net_income: 41.8, dividends: 0, buybacks_net: -0.4, equity_end: 237.5, d_and_a: 11.9, capex: 13.8, sbc: , interest_expense: 0, other_adjustments: -15.0}   # 2022 includes ~$20.8m pre-tax gain on sale of the Georgetown packaging plant (Webull "unusual" line); ~-15 after tax
+  - {year: 2023, revenue: 400.1, net_income: 44.9, dividends: 0, buybacks_net: -0.7, equity_end: 286.1, d_and_a: 11.4, capex: 10.5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 504.4, net_income: 59.0, dividends: 0, buybacks_net: -0.2, equity_end: 342.8, d_and_a: 14.7, capex: 9.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 602.8, net_income: 68.3, dividends: 0, buybacks_net: -0.2, equity_end: 423.9, d_and_a: 19.2, capex: 12.9, sbc: 8.9, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 84   # UNLEVERED. 2026E net income ~$80m (9 months $59.0m + Q3 run rate $20.6m); add back ~$5m after-tax interest;
+                                  # net margin steady at 11.2-11.8% since 2023, so no peak adjustment; amortization of acquired intangibles left IN as a cost
+                                  # because buying companies is how UFP grows. Capex ~ below D&A. SBC included.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10                # [Inference] organic 8-11% in 2026, Intuitive asked UFP to plan for much higher drape volumes, plus small deals
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40              # [Inference] no dividends/buybacks; cash goes to debt paydown and acquisitions (which drive the growth above), so only part counts as value kept
+  holding_years: 5
+  exit_ev_oe: 18                  # [Guess] small contract maker with two big customers; below today's ~31x
+  target_return: 0.20
+  margin_of_safety: 0.40          # high risk: customer concentration
+  buy_price_override:
