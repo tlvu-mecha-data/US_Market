@@ -175,7 +175,7 @@ below are free for whichever worker runs out first (rule 5).
 | 67d | APD | materials | neutral | Duet | to do | Gas moat, but ~$3.2B FY2026 project exit charges; adj. EPS $13.45; rough ~$94 vs $289 | 2026-12-18 |
 | 67e | RPM | materials | headwind | Duet | to do | Repair/sealant brands, ROE 23–28% every year; ~7%/yr at today's price; rough ~$39 vs $99 | 2026-12-18 |
 | 67f | PPG | materials | headwind | Duet | to do | Global coatings, 16x, slow volumes; rough ~$37 vs $114 | 2026-12-18 |
-| 67g | NEU | materials | headwind | Duet | to do | Engine-oil additive oligopoly, ROE 25–51%; closest (~8%/yr); rough ~$301 vs $691 | 2026-12-18 |
+| 67g | NEU | materials | headwind | Duet | in progress | Engine-oil additive oligopoly, ROE 25–51%; closest (~8%/yr); rough ~$301 vs $691 | 2026-12-18 |
 | 67h | HWKN | materials | headwind | Duet | to do | Small: water-treatment chemicals, EPS +15%/yr via bolt-on buys; 37x; rough ~$38 vs $143 | 2026-12-18 |
 | 67i | BCPC | materials | headwind | Duet | to do | Small/mid: nutrition ingredients, steady growth, ROE only 11–13%; rough ~$42 vs $161 | 2026-12-18 |
 | 67j | ODC | materials | headwind | Duet | to do | Small: cat litter/absorbent clay from own reserves, EPS ~5x since FY2022, kept test ~41c; rough ~$24 vs $71.50 | 2026-12-18 |
