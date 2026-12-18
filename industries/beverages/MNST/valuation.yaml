@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MNST"
+name: "Monster Beverage Corporation"
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # business risk is low (no debt, concentrate-like model, Coca-Cola bottlers deliver), but the price is
+                           # very high (~39x), aluminum and tariff costs squeeze gross margin, energy drinks face health rules
+                           # (age limits for children in the UK and other places), and growth must stay ~10%+ to justify any price near today
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2018-FY2025 and quarterly FY2026 (SEC data site not used from this workspace); checked against Monster's Q3 2026 earnings release (GlobeNewswire, 2026-11-05: net sales $2.56B, net income $568.4M, equity $9,838.9M, no debt); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). 2-for-1 split March 2023 (per-share data before it not comparable). 2024: ~$3.7B net buyback, partly funded by a loan, repaid in 2025. Coca-Cola owns ~19% and is the main distribution partner."
+
+market:
+  price: 43.81             # close 2026-12-17 (Webull pre_close); $44.74 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 1980   # Q3 2026 weighted-average diluted (Webull / Q3 2026 release)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # small operating leases (other liabilities ~293 total); not material vs ~$87B EV
+  cash: 2148
+  short_term_investments: 1556
+  operating_cash_needed: 200   # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 927    # long-term investments (mostly bonds/securities held by the company)
+
+# history: Webull annual statements. buybacks_net = repurchases minus stock option proceeds (positive = net buyback). No dividends.
+history:
+  - {year: 2018, revenue: 3807, net_income: 993, dividends: 0, buybacks_net: 1314, equity_end: 3611, d_and_a: 57, capex: 62, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 4201, net_income: 1108, dividends: 0, buybacks_net: 615, equity_end: 4171, d_and_a: 65, capex: 102, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 4599, net_income: 1410, dividends: 0, buybacks_net: 523, equity_end: 5161, d_and_a: 61, capex: 49, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 5541, net_income: 1377, dividends: 0, buybacks_net: -32, equity_end: 6567, d_and_a: 50, capex: 44, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 6311, net_income: 1192, dividends: 0, buybacks_net: 707, equity_end: 7025, d_and_a: 61, capex: 189, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 7140, net_income: 1631, dividends: 0, buybacks_net: 529, equity_end: 8229, d_and_a: 69, capex: 221, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 7493, net_income: 1509, dividends: 0, buybacks_net: 3693, equity_end: 5958, d_and_a: 80, capex: 264, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2025, revenue: 8294, net_income: 1905, dividends: 0, buybacks_net: -61, equity_end: 8254, d_and_a: 114, capex: 132, sbc: , interest_expense: 5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2150  # UNLEVERED. TTM Q3 2026 net income 2,172 (569+585+568+449)
+                                   # - after-tax interest income ~85 (cash is subtracted from EV)
+                                   # + one-offs ~60 after tax (Kona impairment, digital project costs, Q4 2025 charges)
+                                   # capex ~ D&A over the cycle; stock pay (~$120m/yr) already expensed in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.10                 # [Inference] sales grew ~12%/yr 2018-25 and ~21% in 9M 2026; net income ~10%/yr 2018-25
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Inference] almost all cash goes to buybacks; capex is small
+  holding_years: 5
+  exit_ev_oe: 28                   # [Guess] MNST has traded ~30-45x for a decade; we assume it settles lower
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

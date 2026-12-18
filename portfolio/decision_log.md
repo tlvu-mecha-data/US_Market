@@ -1190,3 +1190,12 @@ Format:
 - What would prove me wrong: OR back near 85% and profit above $400m a year; then ~$220–240 fair.
 - Review on: Q4 2026 results (early Feb 2027) or price under ~$200. Numbers: Webull, checked vs FY2025 and Q3 2026 releases.
 - Plain-English doc: https://claude.ai/artifact/EAs2N3w3GBpBtmTUrHwB2C
+
+## 2026-12-18 — MNST (Monster Beverage): Watch, buy price $18.61
+- Price $43.81 (close 2026-12-17). Intrinsic value $26.58; 20%-a-year price $25.71; buy price $18.61 (30% MOS). Expected ~6%/yr at today's price.
+- Why: great business (no debt, ~55% gross margin, ~22% net margin, sales +12%/yr 2018-25, +21% 9M 2026), but ~38x owner earnings.
+- Quality: ROE on start equity 23.7% (5y avg; equity is ~45% cash); 29c per $1 kept (2020-25), passes.
+- Risk medium (30% MOS): price, aluminum/tariff costs (2022 margin fell to 19%), health rules on energy drinks.
+- What would prove me wrong: 14% growth and a 34x exit still give a 20%-price of only ~$35.
+- Review on: FY2026 results (late Feb 2027) or price below ~$30. Open: 10-K Items 1A/3, proxy.
+- Plain-English doc: https://claude.ai/artifact/LzGvAqo3togX4PTK3BWbgL
