@@ -152,3 +152,10 @@ by the screening code; move one here when a person has looked at it.
 | UIS | it_services | 2026-12-18 | leverage | Unisys: losses, pension deficit (SEC data). Details: `industries/it_services/_industry.md`. | n/a |
 | RXT | it_services | 2026-12-18 | leverage | Rackspace: losses, debt ~50x EBITDA (SEC data). Details: `industries/it_services/_industry.md`. | n/a |
 | INOD | it_services | 2026-12-18 | unpredictable earnings | Innodata: AI data-labelling for a few Big Tech customers; boom-bust risk. Details: `industries/it_services/_industry.md`. | Diversified customers |
+| KSS | retail | 2026-12-18 | poor returns | Kohl's: department store shrinking, loss years, ROA ~2-3% (Webull data). Details: `industries/retail/_industry.md`. | Sales growth and steady margins |
+| M | retail | 2026-12-18 | poor returns | Macy's: department store shrinking, -22% margin in FY2021, ROA ~2-5% (Webull data). Details: `industries/retail/_industry.md`. | Sales growth and steady margins |
+| AAP | retail | 2026-12-18 | poor returns | Advance Auto Parts: losses and restructuring, far behind ORLY/AZO (Webull data). Details: `industries/retail/_industry.md`. | Two years of steady profits |
+| CVNA | retail | 2026-12-18 | unpredictable earnings | Carvana: losses in 7 of 10 years, heavy debt history (Webull data). Details: `industries/retail/_industry.md`. | Three profitable years with lower debt |
+| CHWY | retail | 2026-12-18 | poor returns | Chewy: losses in 6 of 10 years, ~1% net margin (Webull data). Details: `industries/retail/_industry.md`. | Steady margins |
+| RH | retail | 2026-12-18 | leverage | RH: very large swings, negative equity, debt/assets 0.99, shares -75% from high (Webull data). Details: `industries/retail/_industry.md`. | Debt cut and steady margins |
+| BBWI | retail | 2026-12-18 | leverage | Bath & Body Works: negative equity, debt/assets 1.25, EPS shrinking (Webull data). Details: `industries/retail/_industry.md`. | EPS growth and lower debt |

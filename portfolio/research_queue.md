@@ -123,7 +123,18 @@ below are free for whichever worker runs out first (rule 5).
 | 61h | SAIA | transportation | neutral | Duet | queued | Small/mid grower: revenue +12%/yr, Yellow terminals; ROE fell to 11% on capex; -36% from high | 2026-12-18 |
 | 61i | GATX | transportation | neutral | Duet | in progress | Small/mid: railcar leasing, 23%+ margins every year, retained test 22c (5y), ~16x TTM | 2026-12-18 |
 | 61j | MATX | transportation | neutral | Duet | queued | Small/mid: Jones Act lanes + China–US expedited (swings with ocean rates); ~11x TTM on boom rates | 2026-12-18 |
-| 62 | (industry study) | retail (everything except the consumer staples part above): home improvement, off-price and apparel, auto parts, specialty, home and electronics, e-commerce, Target and other department stores | neutral | Duet | in progress | Duet claims the rest of retail 2026-12-18; picks ~10 for deep dives | 2026-12-18 |
+| 62 | ~~(industry study)~~ | retail (all except the consumer staples part in row 60) | neutral | Duet | done | Done 2026-12-18: neutral confirmed; best: ORLY, AZO, HD, TJX, ROST, ULTA, WSM, TSCO; small/mid BOOT, BKE, WINA. Later: LOW, FIVE, OLLI, DKS, TGT. Too hard: KSS, M, AAP, CVNA, CHWY, RH, BBWI. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
+| 62a | HD | retail | neutral | Duet | queued | Best big-box business; housing slump now, value on normal years | 2026-12-18 |
+| 62b | ORLY | retail | neutral | Duet | queued | Steadiest margins (12-15% every year) and EPS +17%/yr; negative equity, check debt vs cash flow | 2026-12-18 |
+| 62c | AZO | retail | neutral | Duet | queued | Same model as ORLY, cheaper (P/E 19); compare the two | 2026-12-18 |
+| 62d | TJX | retail | neutral | Duet | queued | Off-price leader, ROE 63%, trade-down tailwind | 2026-12-18 |
+| 62e | ROST | retail | neutral | Duet | queued | Off-price #2, US only, 22% below high | 2026-12-18 |
+| 62f | ULTA | retail | neutral | Duet | queued | Best specialty returns (ROA 21%, ROE 60%), beauty loyalty | 2026-12-18 |
+| 62g | WSM | retail | neutral | Duet | queued | Margin 13.5%, ROA 22%, 33% below high; tariff and furniture-cycle test | 2026-12-18 |
+| 62h | TSCO | retail | neutral | Duet | queued | Needs-based rural chain, 35% below high | 2026-12-18 |
+| 62i | BOOT | retail | neutral | Duet | queued | Small/mid: EPS +34%/yr, little debt, P/E 17; western-fashion risk | 2026-12-18 |
+| 62j | BKE | retail | neutral | Duet | queued | Small/mid: margin 10-18% every year, P/E 9; nearest to a buy price on rough maths; slow growth | 2026-12-18 |
+| 62k | WINA | retail | neutral | Duet | queued | Small: royalty franchisor (resale stores), ~50% margins; set a price | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
