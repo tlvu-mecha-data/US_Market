@@ -1297,3 +1297,11 @@ Format:
 - What would prove me wrong: ad funds lift same-store sales and royalty growth reaches 8%+; then the buy price moves toward $150-170.
 - Review on: Q4 2026 results (Feb 2027) or price below ~$140. Open: FY2025 10-K store openings/closings, 2026 proxy.
 - Plain-English doc: https://claude.ai/artifact/3Xk3ebVUjDCEZgboQDtfd5
+
+## 2026-12-18 — Restaurants (industry study, Duet) — neutral, 10 picks
+
+- Wind neutral confirmed: eating out grows with the economy; 2025–26 guest visits fell at many chains as lower-income guests cut back [Reference].
+- Franchisors (MCD, YUM, DPZ, WING, QSR) have the best economics on capital but negative equity from debt-funded buybacks; judge them by ROIC, ROA, debt/EBITDA and the per-share 20-cent test. Rough per-share test: MCD and DPZ ~11c, YUM ~3c (fail); CMG, DRI, TXRH ~21c (borderline pass). [Inference, Webull data]
+- Picks for deep dives (Duet rows 64a–64j): MCD, YUM, DPZ, CMG, TXRH, DRI, QSR, WING, BROS, ARCO. Only ARCO is near a rough buy price (~15% above); the rest need falls of 55–72%.
+- Watch not now: SBUX, EAT, YUMC, CAVA, SHAK, CAKE, LOCO, FWRG, PTLO. Too hard: PZZA, JACK, DIN, BLMN, CBRL, PLAY, SG, KRUS, RRGB, NDLS.
+- Doc: https://claude.ai/artifact/U4ABUP1SmLpNRGLizgWGEa; study in industries/restaurants_leisure/_industry.md.
