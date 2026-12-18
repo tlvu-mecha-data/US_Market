@@ -249,6 +249,16 @@ Format:
   growing ≥ 10%/yr. Move to Too hard if another >$5B deal comes within two years or debt passes 4× EBITDA.
 - Review on: FY2026 10-K (early Feb 2027) and MarketAxess closing (Q1 2027).
 
+## 2026-12-18 — Utilities industry review — Too hard: PCG, EIX, HE, FE, OTTR, VST, NRG, TLN, CWEN, XIFR, small names
+- Price: n/a (industry review, no buy)
+- Thesis: demand tailwind confirmed (data centres, $1.4T capex plans, PJM capacity at its cap), but regulators cap returns
+  near 9.8% on equity: median return on new equity over 10 years 9.2% across 47 regulated utilities, none passes the 20-cent
+  test for utility reasons. Expected return at today's prices ~9–11% a year, so these are "wait for a panic" names.
+  Deep dives queued: NEE, WEC, then ATO, AWR; CEG later. Rejected for poor returns: ES, PPL, AVA, SWX, UGI, ORA, POR, PNW.
+- Biggest risk: missing a wildfire-hit utility (EIX, PCG) bought at a panic price after the liability is capped.
+- What would prove me wrong: a too-hard name earning its allowed return for 3 years with liability capped and clean conduct.
+- Review on: 2027-12-18
+
 ## 2026-12-18 — FICO — Watch
 - Price: $633.13 (Webull close 2026-12-17)  Buy price: **$209**  Intrinsic value: $410 base (bear $261, severe $126, bull $572); 20%-return price $209
 - Thesis: the FICO Score is written into nearly every US lender's credit process; Scores segment margin 90%, capex 1.5% of

@@ -13,6 +13,12 @@ Order: tailwind industries first, then neutral, then headwind. Within an industr
 | 7 | ~~BR~~ | financial_data_exchanges | tailwind | Done 2026-12-17: Watch, buy price $94 | 2026-12-17 |
 | 8 | ~~MORN~~ | financial_data_exchanges | tailwind | Done 2026-12-18: Watch, buy price $98 | 2026-12-17 |
 | 9 | ~~NDAQ~~ | financial_data_exchanges | tailwind | Done 2026-12-18: Watch, buy price $34 | 2026-12-17 |
+| later | FICO | financial_data_exchanges | tailwind | Policy shock Sept 2026 (FHFA); revisit after FY2027 H1 | 2026-12-17 |
+| 13 | NEE | utilities | tailwind | Utilities study 2026-12-18: best record among giants (ROE 15%, EPS ~10%/yr); Dominion merger | 2026-12-18 |
+| 14 | WEC | utilities | tailwind | Utilities study 2026-12-18: steadiest utility (ROE never below 10.8% in 10 years) | 2026-12-18 |
+| 15 | ATO | utilities | tailwind | Utilities study 2026-12-18: mid-size gas grower (EPS +9%/yr), funds growth with new shares | 2026-12-18 |
+| 16 | AWR | utilities | tailwind | Utilities study 2026-12-18: small water utility, ROE 14%, no dilution, military base contracts | 2026-12-18 |
+| later | CEG | utilities | tailwind | Cyclical low-cost nuclear producer; value on normalised earnings | 2026-12-18 |
 | done | FICO | financial_data_exchanges | tailwind | Deep dive 2026-12-18: Watch at $209 (high risk); revisit after Q1 FY2027 results and lenders' 2027 pricing choices | 2026-12-18 |
 | 10 | HUBB | electrical_equipment | tailwind | Best 10-year record in the folder (ROE ≥15% every year, retained test 22–26c); 63% utility grid | 2026-12-18 |
 | 11 | ETN | electrical_equipment | tailwind | Best large diversified electrical name; retained test 19–32c; data-centre and utility leader | 2026-12-18 |
