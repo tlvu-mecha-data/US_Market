@@ -562,6 +562,19 @@ Format:
   to 30%. Microsoft capex staying 3x+ D&A with flat margins → lower its owner earnings.
 - Review on: next quarterly results (Adobe mid-Dec 2026, Microsoft/Intuit Jan-Feb 2027).
 
+## 2026-12-18 — DXCM — Watch
+- Price: $79.50 (Webull close 2026-12-17)  Buy price: **$36**  Intrinsic value: $60; after 40% margin $36; 20%-return price $38 (bear ~$42, bull ~$77)
+- Thesis: glucose sensor razor-blade (a new sensor every 10–15 days); one of two global leaders with Abbott Libre; sales $1.0B →
+  $4.7B (2018–25), 2026 guide $5.20–5.25B (+12–13%); ROE on start equity 12–40% (2021–25), ~90% of profit bought back; capital
+  test ~40 cents per $1 added (passes).
+- Risks: FDA warning letter (Mar 2025, G7 sensor material changed without FDA filing), no close-out found; securities class
+  action pending; Medicare competitive bidding with new prices from 2028-01-01 on ~15% of the business; Abbott cheaper and
+  growing price competition abroad (intl +5% in Q3); GLP-1 drugs so far a help (type 2 growth), long-term unclear.
+- Why only Watch: ~31× normal owner earnings (~$950m unlevered, 3.2% yield); expected ~2% a year; even the bull case is below price.
+- What would prove me wrong: FDA close-out, Medicare covers type 2 non-insulin patients, mild 2027 bid prices (then ~$45–50).
+- Review on: FY2026 results and 2027 guidance (Feb 2027), Medicare type 2 coverage decision, bid results (fall 2027).
+- Plain-English doc: https://claude.ai/artifact/RzShiB8Lc1GqZWPsnEd3rY
+
 ## 2026-12-18 — ABT — Watch
 - Price: $103.69 (Webull close 2026-12-17)  Buy price: **$51**  Intrinsic value: $98; after 30% margin $68; 20%-return price $51 (bear ~$75, bull ~$120)
 - Thesis: four businesses (devices 45% incl. Libre sensors, diagnostics 25% incl. Exact Sciences/Cologuard, nutrition 17%,

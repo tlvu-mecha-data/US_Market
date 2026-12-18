@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Fiscal year = calendar year.
+
+ticker: "DXCM"
+name: "DexCom, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # sensor razor-blade, ROE 25-40%, but: FDA warning letter (Mar 2025, G7 sensor coating changed without FDA clearance) not yet closed; securities class action; two-player market vs cheaper Abbott Libre; Medicare competitive bidding prices from 2028-01-01
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements 2018-2025, Q1-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked for this session); Q3 2026 lines checked against Dexcom's Q3 2026 earnings release (8-K exhibit 99.1, 2026-10-29): revenue $1,344.5m (+11%), GAAP EPS $0.72, non-GAAP $0.73, convertible notes $1,243.7m, cash and securities $1.82B; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 guide (Oct 29): revenue $5.20-5.25B (+12-13%), non-GAAP gross margin ~64%, non-GAAP operating margin ~24%. CEO Jake Leach. New $1.0B buyback authorization. CMS final rule (Nov 2025): CGMs move to monthly rental and national remote-item-delivery bidding; bids late 2026, prices from 2028-01-01 [Reference: DLA Piper]. ~15% of Dexcom's business is fee-for-service Medicare [Reference: company COO via MedTech Dive]."
+
+market:
+  price: 79.50             # USD per share, close 2026-12-17 (Webull pre_close; 79.82 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 376    # 373.0m outstanding 30 Sep 2026 + ~3m options/RSUs. Q3 diluted average 383.5m also counts the convertible notes as shares; we count them as debt instead.
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0.0
+  long_term_debt: 1243.7   # convertible senior notes (due 2028 [Reference]); counted as debt, not shares
+  lease_liabilities: 51.0  # finance leases on Webull; TODO: need operating lease liability from 10-K
+  cash: 961.4
+  short_term_investments: 856.5   # + 217.5 long-term investments not counted (conservative)
+  operating_cash_needed: 260 # ~5% of 2026E sales
+  minority_interest: 0.0
+  non_operating_assets: -150 # [Guess] NEGATIVE = debt-like: securities class action (S.D.N.Y. 25-cv-08912) and G7 product suits; TODO: need 10-K accrual
+
+# history: Webull annual statements. Reported net income. buybacks_net = shares bought back minus shares issued (cash flow).
+# 2018-2020 buybacks: TODO (cash flow not pulled); treasury stock unchanged at -$100m 2018-2020, so ~0.
+# 2020 net income $549.7m includes a $251.8m tax benefit (tax -251.8 on pre-tax 297.9); normal tax ~21% -> ~$235m, so -315.
+# 2025 net income includes $92.8m unusual expense (kept, conservative). sbc: 9M 2026 $119.1m, 9M 2025 $124.6m (Q3 release); TODO by year from 10-K. SBC is already a cost in net income.
+history:
+  - {year: 2018, revenue: 1031.6, net_income: -127.1, dividends: 0, buybacks_net: 0, equity_end: 663.3, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 1476.0, net_income: 101.1, dividends: 0, buybacks_net: 0, equity_end: 882.6, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1926.7, net_income: 549.7, dividends: 0, buybacks_net: 0, equity_end: 1826.5, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: -315}
+  - {year: 2021, revenue: 2448.5, net_income: 216.9, dividends: 0, buybacks_net: -20.3, equity_end: 2042.1, d_and_a: 102.0, capex: 389.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2909.8, net_income: 341.2, dividends: 0, buybacks_net: 535.2, equity_end: 2131.8, d_and_a: 155.9, capex: 364.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3622.3, net_income: 541.5, dividends: 0, buybacks_net: 662.1, equity_end: 2068.6, d_and_a: 186.0, capex: 236.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4033.0, net_income: 576.2, dividends: 0, buybacks_net: 721.8, equity_end: 2102.6, d_and_a: 217.7, capex: 358.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4662.0, net_income: 836.3, dividends: 0, buybacks_net: 471.9, equity_end: 2746.0, d_and_a: 251.8, capex: 363.5, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950   # UNLEVERED. 2026E operating income ~$1,230m (guide ~24% non-GAAP margin on $5.225B,
+                                   # less ~1pt amortization/other; TTM GAAP $1,224m; SBC kept as a cost) x (1 - 21% tax)
+                                   # = ~$970m; interest income on cash left out (cash is counted in EV); - ~$20m a year for
+                                   # quality/legal costs. Capex ($215m 9M 2026) ~= depreciation ($210m 9M). Section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10                 # [Guess] 2026 revenue +12-13%; type 2 non-insulin coverage and G7 15-day help; Medicare
+                                   # bidding from 2028 (~15% of sales, price cut likely) and Libre price pressure hurt
+  growth_6_10: 0.07
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # [Inference] no dividend; ~80-100% of earnings bought back since 2022
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] ~7-10% grower after 2031 with a sensor razor-blade; today's EV/OE ~30x
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk: unclosed FDA warning letter, Medicare bidding, two-player price war
+  buy_price_override:
