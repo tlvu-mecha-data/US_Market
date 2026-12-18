@@ -189,22 +189,6 @@ Format:
   high price; more crypto on the balance sheet.
 - Review on: after the FY2027 Q2 10-Q (Feb 2027) and the final Reg E-Delivery rule, or if the price falls below ~$120.
 
-<<<<<<< HEAD
-## 2026-12-18 — ICE — Watch
-- Price: $173.97 (Webull close 2026-12-17)  Buy price: **$52**  Intrinsic value: $87 base (bear $47–67, bull $119); 20%-return price $52
-- Thesis: owns Brent crude and European TTF gas futures with their own clearing houses (74% segment margin), the NYSE, bond
-  pricing data and indices (45% adjusted margin), and US mortgage software (Encompass, MSP). 51% of revenue recurring;
-  honest reporting.
-- Why only Watch: a serial buyer of growth with debt: ~$22B cash for deals since 2016 (Ellie Mae $11.4B, Black Knight
-  $11.8B), mortgage earns ~3% after tax on the price, MarketAxess $6.0B cash closing Q1 2027 → debt ~$26B (~3.4× EBITDA).
-  Retained test 12c per $1 per share (fails). Founder-CEO Sprecher 71, no named successor; pay partly on EBITDA.
-- Method: owner earnings **before interest** $4.2B (debt in EV; methodology 03 allows this for heavy debt), pro forma
-  MarketAxess, minus a $750M/yr deal budget (a third of the 10-yr average); growth 6%, exit 18×, MOS 35%. EV/OE 29×.
-  Expected ~0.4% a year at today's price.
-- What would prove me wrong: two years with no big deal and per-share retained returns ≥ 20%; mortgage adjusted profit
-  growing ≥ 10%/yr. Move to Too hard if another >$5B deal comes within two years or debt passes 4× EBITDA.
-- Review on: FY2026 10-K (early Feb 2027) and MarketAxess closing (Q1 2027).
-=======
 ## 2026-12-18 — MORN — Watch
 - Price: $221.70 (Webull close 2026-12-17)  Buy price: **$98**  Intrinsic value: $151 base (bear $98, strict bear $83, bull $203); 20%-return price $99
 - Thesis: fund data and ratings standard (Data renewal 101%, Direct 104%), DBRS credit ratings, CRSP indexes (~$3.3T linked,
@@ -233,4 +217,17 @@ Format:
 - What would prove me wrong: per-share owner earnings +15%/yr for two years with debt below 2× EBITDA (raise buy price);
   another $5B+ acquisition or FinTech ARR growth below ~8% (cut it).
 - Review on: after the FY2026 10-K (~mid-Feb 2027).
->>>>>>> origin/main
+## 2026-12-18 — ICE — Watch
+- Price: $173.97 (Webull close 2026-12-17)  Buy price: **$52**  Intrinsic value: $87 base (bear $47–67, bull $119); 20%-return price $52
+- Thesis: owns Brent crude and European TTF gas futures with their own clearing houses (74% segment margin), the NYSE, bond
+  pricing data and indices (45% adjusted margin), and US mortgage software (Encompass, MSP). 51% of revenue recurring;
+  honest reporting.
+- Why only Watch: a serial buyer of growth with debt: ~$22B cash for deals since 2016 (Ellie Mae $11.4B, Black Knight
+  $11.8B), mortgage earns ~3% after tax on the price, MarketAxess $6.0B cash closing Q1 2027 → debt ~$26B (~3.4× EBITDA).
+  Retained test 12c per $1 per share (fails). Founder-CEO Sprecher 71, no named successor; pay partly on EBITDA.
+- Method: owner earnings **before interest** $4.2B (debt in EV; methodology 03 allows this for heavy debt), pro forma
+  MarketAxess, minus a $750M/yr deal budget (a third of the 10-yr average); growth 6%, exit 18×, MOS 35%. EV/OE 29×.
+  Expected ~0.4% a year at today's price.
+- What would prove me wrong: two years with no big deal and per-share retained returns ≥ 20%; mortgage adjusted profit
+  growing ≥ 10%/yr. Move to Too hard if another >$5B deal comes within two years or debt passes 4× EBITDA.
+- Review on: FY2026 10-K (early Feb 2027) and MarketAxess closing (Q1 2027).
