@@ -29,7 +29,7 @@ energy: {status: not_started, wind: neutral, updated: null, best: null, suggeste
 real_estate: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 homebuilders: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 conglomerates: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
-tech_hardware: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
+tech_hardware: {status: in_progress, wind: neutral, updated: null, best: null, suggested: []}
 food_household: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
 autos: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
 materials: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
