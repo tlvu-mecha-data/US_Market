@@ -382,3 +382,15 @@ Format:
 - What would prove me wrong: Texas allowed ROE above 10.5% or share count flat with EPS +7% → raise. Slower Texas recovery after
   a bill backlash, a serious accident, financing well above $17B or EPS growth below 6% → lower.
 - Review on: FY2027 Q1 results (early Feb 2027).
+
+## 2026-12-18 — Machinery: CAT, DE, ITW, PH, GGG, LECO, SNA, DCI, MWA, FSS — Watch (industry study + lean deep dives, US_Market workspace)
+
+- Decision: all ten on Watch. Buy prices: CAT $165, DE $206, ITW $99, PH $267, GGG $34, LECO $91, SNA $209, DCI $34,
+  MWA $11, FSS $39 (prices 2026-12-17: $570, $614, $271, $929, $69, $256, $339, $86, $22, $122).
+- Why: honest, high-return businesses that stayed profitable through the last downturn, but valued on normal-cycle margins
+  (most are at record margins now) they trade at 18–34× owner earnings; best expected return is Snap-on at ~7.5% a year.
+  CAT and DE get 40% margin of safety (deep cycles). Nine too-hard names logged (MMM, HON, SWK, MIDD, PSIX, RRX, CNH, AGCO, TEX).
+- Biggest risks: buying cyclicals at peak margins (CAT 20% vs 14% average); AI data-centre power orders pausing (CAT, CMI);
+  farm slump deepening (DE).
+- What would prove me wrong: margins holding at today's levels through a recession → raise normal margins and buy prices.
+- Review on: FY2026 10-Ks (Feb 2027), or any time a name falls 30%+.

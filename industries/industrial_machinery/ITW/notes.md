@@ -1,0 +1,3 @@
+# ITW notes
+
+- 2026-12-18: lean deep dive from SEC data and latest releases; see research.md.

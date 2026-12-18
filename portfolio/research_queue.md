@@ -63,8 +63,8 @@ below are free for whichever worker runs out first (rule 5).
 | 25 | HEI | aerospace_defense | tailwind | Duet | queued | Provisional, mid-size grower: replacement aircraft parts and electronics, family-run compounder | 2026-12-18 |
 | 26 | HWM | aerospace_defense | tailwind | Duet | queued | Provisional: jet engine castings and fasteners | 2026-12-18 |
 | 27 | (industry study) | medical_devices | tailwind | Duet | queued | Ageing population, more procedures, regulatory moats. Study adds its own company rows (big names first, e.g. ISRG, SYK, BSX, ABT; then small/mid growers) | 2026-12-18 |
-| 40 | (industry study + all companies) | industrial_machinery | tailwind | US_Market | in progress | Reshoring, automation, infrastructure; cyclical, value on normal margins (CAT, DOV, then small/mid growers) | 2026-12-18 |
-| 41 | (industry study + all companies) | building_construction | tailwind | US_Market | queued | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
+| 40 | ~~(industry study + all companies)~~ | industrial_machinery | tailwind | US_Market | done | Done 2026-12-18: study + 10 deep dives, all Watch: CAT $165, DE $206, ITW $99, PH $267, GGG $34, LECO $91, SNA $209, DCI $34, MWA $11, FSS $39. Watch not now: NDSN, AME, IEX, ROK, DOV, PNR, ITT, CMI, OTIS, TTC, VLTO, KAI, BMI, ESE, RBC (WTS moves to building_construction). Too hard: MMM, HON, SWK, MIDD, PSIX, RRX, CNH, AGCO, TEX | 2026-12-18 |
+| 41 | (industry study + all companies) | building_construction | tailwind | US_Market | in progress | Infrastructure, reshoring, housing shortage; HVAC (TT, CARR, LII, JCI) and building products | 2026-12-18 |
 | 42 | (industry study + all companies) | software | tailwind | US_Market | queued | Recurring revenue; AI may cut seat pricing. ADBE research already in the folder | 2026-12-18 |
 | 50 | (industry study) | internet_platforms | tailwind | — | queued | Free: next worker to run out takes it (rule 5) | 2026-12-18 |
 | 51 | (industry study) | semiconductors | tailwind | — | queued | Free: next worker to run out takes it (rule 5); strongly cyclical | 2026-12-18 |

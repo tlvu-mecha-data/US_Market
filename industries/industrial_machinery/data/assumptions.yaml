@@ -1,0 +1,154 @@
+# Deep-dive assumptions, 2026-12-18. OE = normalised owner earnings BEFORE interest (debt is deducted in EV).
+# Normal margin = GAAP operating margin over a full cycle (SEC data, see _industry.md peer table), never 2025-26 peaks.
+# Tax 22-24%. Maintenance capex ~1.1x depreciation. Prices: Webull close 2026-12-17.
+CAT:
+  name: Caterpillar Inc.
+  status: watch
+  risk: high
+  price: 569.64
+  shares: 461
+  oe: 8000
+  oe_note: "[Inference] sales $66B (2023-26 average, TTM $70.6B) x 16% normal operating margin (10y avg 14%, 5y 17%, Q3 2026 20.4%) x 0.78 = $8.2B, less ~$0.2B capex above depreciation. Includes Cat Financial's profit; its $34.6B of debt is matched by finance receivables, so only Machinery, Power & Energy debt is deducted."
+  bs: {short_term_debt: 36, long_term_debt: 10614, lease_liabilities: 0, cash: 7929, short_term_investments: 0, operating_cash_needed: 2500, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.8
+  exit: 16
+  mos: 0.40
+  source: "SEC EDGAR companyfacts; Caterpillar Q3 2026 release (8-K 2026-10-29, ex. 99.1: ME&P debt $36m + $10,614m, enterprise cash $7.9B); Webull price"
+  notes: "Lean deep dive 2026-12-18. Valued on normal-cycle margins. Stock -47% from its $1,069 high after the AI data-centre pause (Dec 2026)."
+DE:
+  name: Deere & Company
+  status: watch
+  risk: high
+  price: 613.52
+  shares: 271
+  oe: 6000
+  oe_note: "[Inference] average net income FY2019-26 $5.8B (range $2.75B-10.2B) plus after-tax equipment-operations interest ~$0.2B. FY2027 guide $4.5-5.25B (trough-ish). Includes John Deere Financial (~$0.9B a year); its debt is matched by receivables, so only equipment-operations debt is deducted."
+  bs: {short_term_debt: 475, long_term_debt: 8840, lease_liabilities: 0, cash: 5180, short_term_investments: 153, operating_cash_needed: 2000, minority_interest: 7, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.8
+  exit: 16
+  mos: 0.40
+  source: "SEC EDGAR companyfacts; Deere Q4 FY2026 release (8-K 2026-11-25, ex. 99.1: FY2026 NI $4,860m, FY2027 NI outlook $4.50-5.25B, equipment operations debt $475m + $8,840m, cash $5,180m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Fiscal year ends ~1 Nov. Valued on through-the-cycle profit."
+ITW:
+  name: Illinois Tool Works Inc.
+  status: watch
+  risk: medium
+  price: 271.24
+  shares: 286
+  oe: 3100
+  oe_note: "[Inference] sales ~$16.2B x 25% operating margin (10y range 21-27%, TTM 26%) x 0.77 = $3.12B; capex ~ depreciation."
+  bs: {short_term_debt: 2219, long_term_debt: 7153, lease_liabilities: 0, cash: 809, short_term_investments: 0, operating_cash_needed: 300, minority_interest: 1, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.95
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (debt $2,219m current + $7,153m long-term, cash $809m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Most steady margins in the group; pays out ~100% of profit."
+PH:
+  name: Parker-Hannifin Corporation
+  status: watch
+  risk: medium
+  price: 928.69
+  shares: 128
+  oe: 3750
+  oe_note: "[Inference] FY2026 (June) sales $21.5B x 20% normal GAAP operating margin (10y avg 18%, 5y 21%, FY2026 23.6%) x 0.78 = $3.35B, + 78% of ~$600m acquired-intangible amortisation (non-cash) = $3.82B, less ~$0.07B capex above depreciation."
+  bs: {short_term_debt: 2800, long_term_debt: 6720, lease_liabilities: 0, cash: 711, short_term_investments: 0, operating_cash_needed: 400, minority_interest: 102, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.7
+  exit: 17
+  mos: 0.30
+  source: "SEC EDGAR companyfacts (FY2026 10-K total debt $9,520m; 10-Q Q1 FY2027 short-term $2,800m, cash $711m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Serial acquirer (Meggitt 2022, Curtis 2025); aerospace ~1/3 of sales."
+GGG:
+  name: Graco Inc.
+  status: watch
+  risk: medium
+  price: 69.30
+  shares: 165
+  oe: 490
+  oe_note: "[Inference] sales ~$2.28B (TTM) x 26% operating margin (10y 24-30% except 2016 one-off) x 0.79 = $468m + after-tax amortisation ~$22m; capex below depreciation."
+  bs: {short_term_debt: 0, long_term_debt: 104, lease_liabilities: 0, cash: 140, short_term_investments: 0, operating_cash_needed: 100, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.9
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $140m, debt $104m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Highest margins in the group, no debt; sales flat ~$2.2B since 2022."
+LECO:
+  name: Lincoln Electric Holdings, Inc.
+  status: watch
+  risk: medium
+  price: 256.41
+  shares: 55
+  oe: 540
+  oe_note: "[Inference] sales ~$4.3B x 16% normal operating margin (10y 7-17%, 5y 16%) x 0.77 = $530m + after-tax amortisation ~$22m, less ~$14m capex above 1.1x depreciation."
+  bs: {short_term_debt: 0, long_term_debt: 1150, lease_liabilities: 0, cash: 283, short_term_investments: 0, operating_cash_needed: 150, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.85
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (long-term debt $1,150m, cash $283m); Webull price"
+  notes: "Lean deep dive 2026-12-18. World leader in arc-welding equipment and consumables; consumables ~ 2/3 of sales [Reference]."
+SNA:
+  name: Snap-on Incorporated
+  status: watch
+  risk: medium
+  price: 339.24
+  shares: 52.4
+  oe: 1000
+  oe_note: "[Inference] TTM net income $994m (margins steady 22-26% for 10 years, so no cycle adjustment) + after-tax interest ~$40m, less ~$40m for growth in the finance book. Includes Snap-on Credit's profit; all debt is deducted (conservative: much of it funds the finance receivables)."
+  bs: {short_term_debt: 300, long_term_debt: 887, lease_liabilities: 0, cash: 1670, short_term_investments: 0, operating_cash_needed: 300, minority_interest: 25, non_operating_assets: 0}
+  g: 0.04
+  payout: 0.9
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $1,670m, long-term debt $887m, current ~$300m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Tools sold from ~3,000 franchise vans to mechanics, with its own credit arm."
+DCI:
+  name: Donaldson Company, Inc.
+  status: watch
+  risk: medium
+  price: 86.19
+  shares: 118
+  oe: 465
+  oe_note: "[Inference] sales ~$3.95B (TTM Oct 2026) x 15% operating margin (10y 12-15%, steady) x 0.76 = $450m + after-tax amortisation ~$18m."
+  bs: {short_term_debt: 29, long_term_debt: 1283, lease_liabilities: 0, cash: 208, short_term_investments: 0, operating_cash_needed: 100, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.85
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (cash $208m, short-term $29m; long-term debt $1,283m at FY2026 end); Webull price"
+  notes: "Lean deep dive 2026-12-18. Fiscal year ends 31 July. Filters: ~70% of sales are replacement parts [Reference]."
+MWA:
+  name: Mueller Water Products, Inc.
+  status: watch
+  risk: medium
+  price: 22.01
+  shares: 157.3
+  oe: 165
+  oe_note: "[Inference] FY2026 (Sept) sales $1,475m x 15% normal operating margin (10y 9-14%, FY2025-26 18-20%) x 0.76 = $168m; capex ~ depreciation."
+  bs: {short_term_debt: 2, long_term_debt: 452, lease_liabilities: 0, cash: 566, short_term_investments: 0, operating_cash_needed: 80, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.7
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts (FY2026 10-K: debt $454m, cash $566m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Fire hydrants, valves, meters for US water utilities (replacement of old pipes)."
+FSS:
+  name: Federal Signal Corporation
+  industry: industrial_machinery
+  status: watch
+  risk: medium
+  price: 121.83
+  shares: 61.5
+  oe: 255
+  oe_note: "[Inference] sales ~$2.28B (TTM) x 14% normal operating margin (10y 8-16%, TTM 15.7%) x 0.76 = $243m + after-tax amortisation ~$16m; capex below depreciation (rental fleet aside)."
+  bs: {short_term_debt: 5, long_term_debt: 562, lease_liabilities: 0, cash: 74, short_term_investments: 0, operating_cash_needed: 50, minority_interest: 0, non_operating_assets: 0}
+  g: 0.07
+  payout: 0.7
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts (FY2025 total debt $567m; 10-Q Q3 2026 cash $74m); Webull price"
+  notes: "Lean deep dive 2026-12-18. Street sweepers, sewer and vacuum trucks, safety signals; ~70% sold to US cities and towns [Reference]. SIC files it under autos; studied here."
