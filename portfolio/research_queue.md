@@ -56,7 +56,7 @@ below are free for whichever worker runs out first (rule 5).
 | 18b | ~~IDA~~ | utilities | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $50.25 (price $136) | 2026-12-18 |
 | 19 | ~~(industry study)~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-18: tailwind confirmed for commercial aftermarket; defense budget up but Jan 2026 order can bar dividends/buybacks. Picks below replace the provisional rows | 2026-12-18 |
 | 20 | ~~GE~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $102 (intrinsic $157; price $331.85). Best aftermarket franchise, priced for the boom; review after FY2026 10-K (late Jan 2027) | 2026-12-18 |
-| 21 | HEI | aerospace_defense | tailwind | Duet | queued | Best 10-year record: margin never below 20%, ROE 15–19%, revenue +20%/yr; family-run; P/E 58 | 2026-12-18 |
+| 21 | HEI | aerospace_defense | tailwind | Duet | in progress | Best 10-year record: margin never below 20%, ROE 15–19%, revenue +20%/yr; family-run; P/E 58 | 2026-12-18 |
 | 22 | TDG | aerospace_defense | tailwind | Duet | queued | Best margins (34–45% for 10 yrs); negative equity and heavy debt, judge on return on tangible capital | 2026-12-18 |
 | 23 | GD | aerospace_defense | tailwind | Duet | queued | Steadiest defense prime (margin 10–11% every year, ROE ≥18%); check the Jan 2026 payout order | 2026-12-18 |
 | 24 | RTX | aerospace_defense | tailwind | Duet | queued | Pratt engines + Collins parts + Raytheon missiles; separate aftermarket from merger and GTF noise | 2026-12-18 |
