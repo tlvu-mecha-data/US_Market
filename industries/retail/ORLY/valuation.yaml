@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ORLY"
+name: "O'Reilly Automotive"
+industry: "retail"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # business risk is low (no loss year, margin 18.9-21.9% for 10 years), but debt-funded buybacks
+                           # and a full price; MOS kept at the default 30%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; Q3 2026 8-K Ex. 99.1 (sec.gov, filed 2026-10-28) for 2026 guidance, debt, leases, SBC, buybacks and store count; Q4 2025 net income ($605m) and 2025 comps checked against O'Reilly's own Q4 2025 release summary (corporate.oreillyauto.com). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). 15-for-1 stock split in June 2025: Webull shows FY2016-18 shares and EPS before the split; history below uses net income only. Book equity is negative since 2021 (buybacks larger than profits), so ROE and the tool's retained-earnings test do not work; research.md uses return on capital (debt + equity - cash, start of year) and a capital-based retained test instead. Operating lease liabilities ($2.58bn at 30 Sep 2026) are NOT counted as debt because rent is already inside operating income."
+
+market:
+  price: 87.10             # USD per share, close 2026-12-17 (Webull pre_close); $87.33 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 807    # 804.6m outstanding 30 Sep 2026, less 2.3m bought back to late Oct, plus ~5m options/RSUs [Inference]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 7711     # 8-K: GAAP debt $7.71bn (adjusted debt incl. leases $11.03bn, 2.26x EBITDAR)
+  lease_liabilities: 0     # operating leases left out on purpose (rent already in EBIT)
+  cash: 194
+  short_term_investments: 0
+  operating_cash_needed: 194   # all cash treated as needed for operations
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased less issued (cash flow). No dividends paid.
+history:
+  - {year: 2016, revenue: 8593, net_income: 1038, dividends: 0, buybacks_net: 1446, equity_end: 1627, d_and_a: 218, capex: 476, sbc: , interest_expense: 67, other_adjustments: 0}
+  - {year: 2017, revenue: 8978, net_income: 1081, dividends: 0, buybacks_net: 2127, equity_end: 653, d_and_a: 234, capex: 466, sbc: , interest_expense: 89, other_adjustments: 0}
+  - {year: 2018, revenue: 9536, net_income: 1323, dividends: 0, buybacks_net: 1642, equity_end: 354, d_and_a: 259, capex: 504, sbc: , interest_expense: 120, other_adjustments: 0}
+  - {year: 2019, revenue: 10150, net_income: 1391, dividends: 0, buybacks_net: 1373, equity_end: 397, d_and_a: 271, capex: 628, sbc: , interest_expense: 132, other_adjustments: 0}
+  - {year: 2020, revenue: 11604, net_income: 1752, dividends: 0, buybacks_net: 2025, equity_end: 140, d_and_a: 315, capex: 466, sbc: , interest_expense: 153, other_adjustments: 0}
+  - {year: 2021, revenue: 13328, net_income: 2165, dividends: 0, buybacks_net: 2391, equity_end: -66, d_and_a: 328, capex: 443, sbc: , interest_expense: 137, other_adjustments: 0}
+  - {year: 2022, revenue: 14410, net_income: 2173, dividends: 0, buybacks_net: 3203, equity_end: -1061, d_and_a: 358, capex: 563, sbc: , interest_expense: 145, other_adjustments: 0}
+  - {year: 2023, revenue: 15812, net_income: 2347, dividends: 0, buybacks_net: 3060, equity_end: -1739, d_and_a: 409, capex: 1006, sbc: , interest_expense: 188, other_adjustments: 0}
+  - {year: 2024, revenue: 16708, net_income: 2387, dividends: 0, buybacks_net: 1948, equity_end: -1371, d_and_a: 462, capex: 1023, sbc: , interest_expense: 208, other_adjustments: 0}
+  - {year: 2025, revenue: 17782, net_income: 2538, dividends: 0, buybacks_net: 2016, equity_end: -763, d_and_a: 511, capex: 1169, sbc: 34, interest_expense: 220, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2880  # UNLEVERED. research.md §5: 2026 revenue ~$19.15bn (guide $19.0-19.3bn) x normal operating
+                                   # margin 19.5% (2016-25 range 18.9-21.9%, average 19.9%) = $3,734m x (1 - 22.5% tax) = $2,894m,
+                                   # rounded down for the $39m one-off tariff refund in Q3 2026. SBC (~$34m) is inside EBIT.
+                                   # Capex above D&A (~$0.8bn in 2026) is new stores and hubs (growth); maintenance ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.225
+  growth_1_5: 0.07                 # [Inference] ~3.5% more stores a year + 3-4% comps (33 years of positive comps), flat margin
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Inference] ~25% of OE goes to new stores/hubs; the rest (plus new debt) to buybacks
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] ORLY traded at ~20-28x earnings for a decade; 20x is the low end
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

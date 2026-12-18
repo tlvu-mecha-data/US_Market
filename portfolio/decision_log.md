@@ -1058,3 +1058,16 @@ Format:
 - Main risk: price already assumes the freight upturn; 2026 profit helped by record diesel surcharges.
 - Numbers: Webull, FY2025 and Q3 2026 checked against ODFL 8-K releases. Write-up `industries/transportation/ODFL/research.md`.
 - Plain-English doc: https://claude.ai/artifact/6Ub1rW4EwpdYXzEdweMwP2
+
+## 2026-12-18 — ORLY — Watch
+- Price: $87.10 (Webull close 2026-12-17)  Buy price: **$40**  Intrinsic value: $57; after 30% MOS $39.67; 20%-return price $40.29
+- Thesis: 6,758 auto parts stores; parts within the hour for repair shops; 33 years of positive comps; op margin 18.9–21.9% every
+  year 2016–25; never a loss; EPS +17%/yr (sales +8%, shares −5.7%/yr).
+- Returns: ROE not usable (equity negative since 2021 from debt-funded buybacks). Return on capital 39–77% every year; 81c of
+  extra after-tax EBIT per $1 of added capital 2016–25 (pass).
+- Why only Watch: normal OE ~$2.88B vs EV $78B = 27.1×; ~4%/yr at $87 if the multiple falls to 20×, ~10% if it stays.
+- Watch items: capex $0.44B (2021) → $1.3–1.4B (2026 guide), FCF down; 2026 buybacks (~$3.7B) above FCF, debt $7.7B,
+  2.26× EBITDAR.
+- Method: EV/owner earnings; growth 7% then 5%, terminal 3%, payout 75%, exit 20×, MOS 30%. Webull numbers checked against the
+  Q3 2026 8-K and the Q4 2025 results page (SEC data service blocked from Duet).
+- Review on: FY2026 results (early Feb 2027), or if the price nears $50. Plain-English doc: https://claude.ai/artifact/CoKvoBJMeG19BHLuF5Y7jo
