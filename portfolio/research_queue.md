@@ -100,6 +100,7 @@ below are free for whichever worker runs out first (rule 5).
 | 51o | ADI | semiconductors | tailwind | Duet | running | Big analog/mixed-signal; ROE low from Maxim goodwill; set a price | 2026-12-18 |
 | 51p | QCOM | semiconductors | tailwind | Duet | in progress | Big phone-chip and patent-licensing name; set a price | 2026-12-18 |
 | 51q | NXPI | semiconductors | tailwind | Duet | in progress | Big auto/industrial chip maker (NXP); set a price | 2026-12-18 |
+| 51r | MU | semiconductors | tailwind | Duet | in progress | Memory maker (Micron); record peak, value on normal earnings only; set a price | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
