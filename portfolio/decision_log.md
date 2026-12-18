@@ -1179,3 +1179,14 @@ Format:
 - What would prove me wrong: 9% growth and a 21× exit still give a 20%-price of only ~$448.
 - Review on: fiscal 2026 results (March 2027).
 - Plain-English doc: https://claude.ai/artifact/FobgEKFXsY1PAMg3vXdmmr
+
+## 2026-12-18 — SAIA — Watch
+- Price: $308.14 (Webull close 2026-12-17)  Buy price: **$182**  Intrinsic value: $285; 20%-return price $182
+- Thesis: growing LTL network (219 terminals), revenue +11%/yr 2016–25, ROE 22–29% in 2021–23, debt only $100m, no dividend.
+- Why only Watch: ~24× normal owner earnings ($340m); ~7.5%/yr expected. Retained test fails (8c 2020–25): the ~$1.15B
+  above-depreciation spend in 2024–25 (Yellow terminals) has not lifted profit yet ($355m 2023 → $255m 2025, $283m TTM).
+- Risks: freight slump, OR 87–89% vs ODFL ~72–75%, price ex-fuel −2.2% Q3 2026, fuel surcharge fade, unconfirmed data-theft
+  claim (Dec 2026). No management red flags.
+- What would prove me wrong: OR back near 85% and profit above $400m a year; then ~$220–240 fair.
+- Review on: Q4 2026 results (early Feb 2027) or price under ~$200. Numbers: Webull, checked vs FY2025 and Q3 2026 releases.
+- Plain-English doc: https://claude.ai/artifact/EAs2N3w3GBpBtmTUrHwB2C

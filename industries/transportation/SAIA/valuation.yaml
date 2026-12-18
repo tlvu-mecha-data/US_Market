@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SAIA"
+name: "Saia, Inc."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # good LTL network but thin margins vs ODFL; $1.6B Yellow-era terminal spend not yet paying off; freight cyclical
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; FY2025 checked against Saia's Q4/FY2025 release (revenue $3.23B, operating income $352.2M, OR 89.1%, net income $255.0M, EPS $9.52, net capex $544.1M, debt $164.0M, cash $19.7M) - match. Q3 2026 checked against Saia's Q3 2026 release (revenue $982.5M, operating income $122.3M, OR 87.6%, net income $91.4M, EPS $3.41, debt $100.0M, cash $202.5M) - match. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the $33.9M one-off tax-reform gain. 2025 includes a net real estate gain (adjusted EPS $9.11 vs $9.52). No dividends, almost no buybacks: all profit is kept and spent on terminals and trucks. Maintenance capex = D&A. SBC: TODO exact from 10-K (small; shares grew only ~4% since 2016), inside net income."
+
+market:
+  price: 308.14            # close 2026-12-17 (Webull pre_close, read 2026-12-18; intraday $314.61)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 26.815 # Q3 2026 diluted weighted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 100
+  lease_liabilities: 0     # TODO: operating lease liability from 10-K note
+  cash: 202.5
+  short_term_investments: 0
+  operating_cash_needed: 70    # ~2% of TTM revenue (~$3.5B)
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 1250, net_income: 48, dividends: 0, buybacks_net: 0, equity_end: 483, d_and_a: 76, capex: 119, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2017, revenue: 1405, net_income: 57, dividends: 0, buybacks_net: 0, equity_end: 582, d_and_a: 87, capex: 187, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2018, revenue: 1654, net_income: 105, dividends: 0, buybacks_net: 0, equity_end: 696, d_and_a: 102, capex: 224, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2019, revenue: 1787, net_income: 114, dividends: 0, buybacks_net: 0, equity_end: 815, d_and_a: 119, capex: 288, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2020, revenue: 1822, net_income: 138, dividends: 0, buybacks_net: 0, equity_end: 961, d_and_a: 135, capex: 231, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2021, revenue: 2289, net_income: 253, dividends: 0, buybacks_net: 0, equity_end: 1220, d_and_a: 142, capex: 286, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2022, revenue: 2792, net_income: 357, dividends: 0, buybacks_net: 0, equity_end: 1579, d_and_a: 157, capex: 367, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2023, revenue: 2881, net_income: 355, dividends: 0, buybacks_net: 0, equity_end: 1941, d_and_a: 179, capex: 440, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3209, net_income: 362, dividends: 0, buybacks_net: 0, equity_end: 2311, d_and_a: 210, capex: 1044, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2025, revenue: 3234, net_income: 255, dividends: 0, buybacks_net: 0, equity_end: 2578, d_and_a: 249, capex: 568, sbc: , interest_expense: 16, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 340   # mid-cycle: NI 2021-25 average 316 (peak 362 in 2024, trough 255 in 2025); TTM to Q3 2026 283.
+                                   # Normal revenue ~$3.4B x operating margin ~14% (OR 86%, its 2021-24 range 83-85%) x 0.755 tax ~ $360M;
+                                   # trimmed to 340 because new terminals run at a low-90s OR. Maintenance capex = D&A.
+  normalize_years: 5
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.10                 # [Inference] filling 45 new terminals + freight recovery + pricing; tonnage +9% Q3 2026
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15          # [Inference] ~26c per $1 of growth capex 2017-23, ~0c so far on the 2024-25 Yellow-era spend
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] below today's ~24x; Saia's P/E ranged ~15-40x over 2016-2025
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
