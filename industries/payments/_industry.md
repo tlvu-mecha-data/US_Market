@@ -242,3 +242,19 @@ TOST $19B, 35x · AFRM $23B · CRCL $11B · EEFT $2.5B, 11x · WU $1.8B, 6x.
 - [Panabee: Fiserv Q3 2026, $6.45B impairment and investigations](https://www.panabee.com/news/fiserv-earnings-q3-2026-report) (AI-written summary; check in the 10-Q)
 - [Nasdaq: Global Payments Q1 2026 call highlights](https://www.nasdaq.com/articles/global-payments-q1-earnings-call-highlights)
 - [SiliconANGLE: PayPal Q2 2026 and Stripe bid](https://siliconangle.com/2026/07/28/paypal-tops-q2-estimates-raises-full-year-forecast-amid-stripe-takeover-bid/) · [Axios: Stripe and Advent end PayPal pursuit](https://www.axios.com/2026/08/28/stripe-advent-end-paypal-pursuit)
+
+## Gaps filled 2026-12-18 (US_Market, after the internet platforms study)
+
+Every company in this folder's `_companies.md` was already named in this study. The gaps were payments businesses filed in
+other folders. Numbers: `data/gaps_peer_metrics.py` (SEC EDGAR, pulled 2026-12-18); prices Webull close 2026-12-17.
+
+| Ticker | Filed in | Op margin 5y / 10y | Worst op margin 10y | ROE 5y | $ per $1 retained (company 5y / per share 10y) | Net debt / EBITDA | Decision |
+|---|---|---|---|---|---|---|---|
+| JKHY | it_services | 24% / 23% | 22% | 25% | 0.31 / 0.13 | 0.0 | **Deep dive: Watch, buy $82** (price $149; ~5%/yr expected) — [JKHY/research.md](JKHY/research.md) |
+| WEX | business_services | 23% / 20% | −6% | 14% | — / — | 1.0 (excl. bank deposits) | Watch, not now: fleet and benefits payments with its own bank; ROE 9% (10y), 2020 loss; check fee practices (peer CPAY was found liable) |
+| PAY | payments neighbour | 4% / 4% | −1% | 8% | 0.37 / — | — | Watch, not now: bill-pay grower (+45% EPS 5y) but 4% margin and P/E 49 |
+| CASS | business_services | 24% / 18% | 20% | 13% | — / 0.08 | — | Watch, not now: freight-invoice payments with a bank inside; slow growth, retained test fails |
+| EVTC | payments neighbour | 23% / 24% | 20% | 33% | 0.10 / 0.08 | 3.8 | Too hard (leverage; Puerto Rico concentration) |
+| MKTX | asset_managers_brokers | 43% / 46% | 40% | 23% | — / 0.11 | net cash | No deep dive: ICE agreed to buy it for $6.0B cash (July 2026); trading halted 2026-12-18 [Fact: Webull status] |
+
+Financial data and exchanges: every name in that folder already has a deep dive or a too-hard entry, so no gap remains there.

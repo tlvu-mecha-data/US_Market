@@ -108,3 +108,4 @@ by the screening code; move one here when a person has looked at it.
 | ETSY | internet_platforms | 2026-12-18 | unpredictable cash flow | Active buyers falling, negative equity, retained test negative (SEC data; Reference). Details: `industries/internet_platforms/_industry.md`. | Buyer growth returns |
 | SABR | internet_platforms | 2026-12-18 | leverage | Debt 9x EBITDA, negative equity, stock $1.67 (SEC data, Webull). Details: `industries/internet_platforms/_industry.md`. | Debt below 4x |
 | WIX | internet_platforms | 2026-12-18 | unpredictable cash flow | Negative equity, TTM loss after AI spending (Webull, SEC data). Details: `industries/internet_platforms/_industry.md`. | Two clean years |
+| EVTC | payments | 2026-12-18 | leverage | Evertec: net debt 3.8x EBITDA after Sinqia/Grupo Nexxo deals, Puerto Rico concentration, per-share retained test 8c (SEC data). Details: `industries/payments/_industry.md`. | Debt below 2.5x |

@@ -1,0 +1,16 @@
+# Gap deep dives in payments, 2026-12-18 (US_Market). Same OE rules as the other 2026-12-18 studies.
+JKHY:
+  name: Jack Henry & Associates, Inc.
+  status: watch
+  risk: low
+  price: 149.49
+  shares: 70.3
+  oe: 470
+  oe_note: "[Inference] TTM operating income $658m (~25% margin, 22-24% for 10 years) x 0.77 = $507m, less ~$38m capex above 1.1x depreciation. Capitalised software is amortised inside operating income (left as a cost)."
+  bs: {short_term_debt: 0, long_term_debt: 85, lease_liabilities: 0, cash: 25, short_term_investments: 0, operating_cash_needed: 25, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.8
+  exit: 18
+  mos: 0.25
+  source: "SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 30 Sep 2026); Webull price"
+  notes: "Lean deep dive 2026-12-18. Core banking, card processing and digital banking software for ~1,600 US community banks and credit unions [Reference]. Filed in it_services; studied with payments."
