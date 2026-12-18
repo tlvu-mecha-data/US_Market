@@ -616,3 +616,16 @@ Format:
   under the Jan 2026 payout order, no buybacks in 9M 2026. EV ~$301B = 30x normal owner earnings (~$10.0B); expected ~2.5% a year.
 - What would prove me wrong: GTF groundings ending early and margins holding above 12% without tariff refunds (buy toward ~$130).
 - Review on: FY2026 results (late Jan 2027), 10-K GTF reserve and pension. Plain-English doc: https://claude.ai/artifact/RniUjX86TSp5kyM5bd7M85
+
+## 2026-12-18 — KLAC — Watch
+- Price: $147.23 (Webull 2026-12-18; close 2026-12-17 $151.30; post 10-for-1 split of June 2026)  Buy price: **$63**  Intrinsic value: $99; after 35% MOS $65; 20%-return price $63
+- Thesis: leader in chip inspection and measurement; net margin 21–36% every year FY2017–26, no loss year, worst EPS fall 16%
+  (FY2024); capex ~3% of sales, FCF ~94% of NI; services ~23% of sales. ROE on start equity 95–242% (buybacks shrink equity;
+  ~80% on equity + net debt); retained test 109c (FY2021→26), 88c (FY2017→26), partly debt-funded.
+- Why only Watch: run rate ~$18B at a 37% margin looks like a cycle peak; valued on normal OE ~$4.96B ($15.5B × 31% + interest)
+  = EV/OE 39×. Expected return about 0% a year at $147.
+- Risk medium-high (35% MOS): China 29.8% of FY2026 sales, 34.5% of Q1 FY2027 (export rules, MATCH Act); chip capex cycle;
+  top customer 21% of Q1 FY2027.
+- What would prove me wrong: if $18B at 36% is the new normal (OE ~$6.6B), the 20%-price is still only ~$85.
+- Review on: Q2 FY2027 results (late Jan 2027) and any new China export rule.
+- Plain-English doc: https://claude.ai/artifact/53Tmx4W6zMrM6Gj5LEJLKY

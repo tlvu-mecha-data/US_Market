@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions. Per-share figures after KLA's 10-for-1 stock split (June 2026); Webull's figures from FY2020 on are
+# already on the post-split basis, FY2017-19 per-share figures are not (not used here). Fiscal year ends 30 June.
+
+ticker: "KLAC"
+name: "KLA Corporation"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # best process-control franchise, but ~30% China (export rules), cyclical chip capex near a peak, top customer 21% of a quarter
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 and Q1 FY2027 (data.sec.gov blocked from this session); Q1 FY2027 checked against KLA's earnings release (2026-10-28); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). 10-for-1 split June 2026. Q1 FY2027 (Sep 2026): revenue $4,136M, GAAP EPS $1.18; Q2 guide $4.7B +/- $0.2B, EPS $1.41. China 29.8% of FY2026 revenue, 34.5% of Q1 FY2027. Services ~23% of revenue. Buyback authorization left ~$8.8B."
+
+market:
+  price: 147.23            # Webull, 2026-12-18 intraday (close 2026-12-17 $151.30)
+  price_date: "2026-12-18"
+  price_source: "Webull"
+  diluted_shares_m: 1311.1 # Q1 FY2027 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 5723
+  lease_liabilities: 0
+  cash: 1532
+  short_term_investments: 3209
+  operating_cash_needed: 1000   # [Inference] kept back for working capital and customer deposits
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Buybacks = net stock issued/retired. SBC is already a cost inside net income.
+# FY2018 net income excludes the one-off US tax reform charge ($391M) Webull books as an extra item.
+history:
+  - {year: 2017, revenue: 3480, net_income: 926, dividends: 344, buybacks_net: -20, equity_end: 1326, d_and_a: 58, capex: 39, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 4037, net_income: 1193, dividends: 402, buybacks_net: 142, equity_end: 1621, d_and_a: 63, capex: 67, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 4569, net_income: 1156, dividends: 472, buybacks_net: 1030, equity_end: 2659, d_and_a: 233, capex: 130, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5806, net_income: 1217, dividends: 522, buybacks_net: 753, equity_end: 2665, d_and_a: 348, capex: 153, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6919, net_income: 2078, dividends: 559, buybacks_net: 853, equity_end: 3378, d_and_a: 333, capex: 232, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 9212, net_income: 3322, dividends: 639, buybacks_net: 3855, equity_end: 1401, d_and_a: 363, capex: 307, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 10496, net_income: 3387, dividends: 733, buybacks_net: 1187, equity_end: 2920, d_and_a: 415, capex: 342, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 9812, net_income: 2762, dividends: 773, buybacks_net: 1591, equity_end: 3368, d_and_a: 402, capex: 277, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 12156, net_income: 4062, dividends: 905, buybacks_net: 1998, equity_end: 4692, d_and_a: 394, capex: 340, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 13579, net_income: 4831, dividends: 1058, buybacks_net: 2121, equity_end: 6350, d_and_a: 394, capex: 376, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4960  # UNLEVERED. Normal revenue ~$15.5B (about 15% under the ~$18B run rate of Q1-Q2 FY2027,
+                                   # 14% over FY2026) x 31% net margin (10-year average; 36-37% now) = $4,805M, plus ~$155M
+                                   # after-tax interest cost on $5.7B of bonds. Maintenance capex ~ capex; D&A includes
+                                   # acquisition amortization, so OE ~ net income. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.14
+  growth_1_5: 0.11                 # [Guess] from the normal base; process control grows faster than total chip capex (more steps, advanced packaging, AI), revenue CAGR 16%/yr FY2017-26 incl. Orbotech
+  growth_6_10: 0.08
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Fact] free cash flow was ~95% of net income FY2022-26 (78% in FY2026 on inventory build); all of it returned
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] KLA traded at ~15-25x earnings over the decade
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk: China export rules, cyclical peak
+  buy_price_override:
