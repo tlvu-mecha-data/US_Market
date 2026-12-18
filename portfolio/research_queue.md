@@ -58,7 +58,7 @@ below are free for whichever worker runs out first (rule 5).
 | 20 | ~~GE~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $102 (intrinsic $157; price $331.85). Best aftermarket franchise, priced for the boom; review after FY2026 10-K (late Jan 2027) | 2026-12-18 |
 | 21 | ~~HEI~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $92 (intrinsic $131; HEI $344, HEI.A ~$253). Best record in the industry, priced for the boom; prefer Class A (same profits, 1/10 vote, ~27% cheaper); review after Q1 FY2027 | 2026-12-18 |
 | 22 | ~~TDG~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $478 (intrinsic $839; price $1,252). Best margins in the folder; judged on ROIC (21%) and return on capital added (23c pre-tax) as equity is negative; net debt 5.8× EBITDA; review at Q1 FY2027 (Feb 2027) | 2026-12-18 |
-| 23 | GD | aerospace_defense | tailwind | Duet | queued | Steadiest defense prime (margin 10–11% every year, ROE ≥18%); check the Jan 2026 payout order | 2026-12-18 |
+| 23 | GD | aerospace_defense | tailwind | Duet | in progress | Steadiest defense prime (margin 10–11% every year, ROE ≥18%); check the Jan 2026 payout order | 2026-12-18 |
 | 24 | RTX | aerospace_defense | tailwind | Duet | queued | Pratt engines + Collins parts + Raytheon missiles; separate aftermarket from merger and GTF noise | 2026-12-18 |
 | 25 | HWM | aerospace_defense | tailwind | Duet | queued | Castings and fasteners, margin 12% → 25%, ROE 33%; how much is peak pricing | 2026-12-18 |
 | 26 | WWD | aerospace_defense | tailwind | Duet | queued | Small/mid: fuel systems and flight controls, ROE 22%, retained test 26c; filed in electrical_equipment | 2026-12-18 |
