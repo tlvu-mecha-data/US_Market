@@ -34,7 +34,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `autos` | Autos and parts | headwind | Operating | Costly shift to electric cars, tariffs, unions and Chinese competition. Dealers and parts retailers differ. |
 | `aerospace_defense` | Aerospace and defense | tailwind | Operating | Rising defense budgets and air travel growth; long-lived aftermarket revenue. |
 | `industrial_machinery` | Machinery (grid gear is in `electrical_equipment`) | tailwind | Operating | Reshoring, automation and infrastructure spending. Cyclical. |
-| `electrical_equipment` | Electrical equipment and grid gear | tailwind | Operating | Grid upgrades, electrification and data center power demand; long backlogs. Cyclical with industrial capex. |
+| `electrical_equipment` | Electrical equipment and grid gear | tailwind | Operating | Confirmed 2026-12-18 for grid, power distribution and data-centre power (record backlogs, $1.3T utility capex, transformer shortage); cyclical and near peak margins. Solar, hydrogen, storage inside the folder: headwind (policy). |
 | `transportation` | Railroads, trucking, airlines and logistics | neutral | Operating | Railroads are near-monopolies; trucking and airlines are brutal and cyclical. |
 | `building_construction` | Building products, construction and engineering | tailwind | Operating | Infrastructure spending, reshoring and housing shortage. Cyclical with housing and rates. |
 | `business_services` | Business services, waste and staffing | neutral | Operating | Waste and route-based services are steady local monopolies; staffing faces AI and cycles. |
