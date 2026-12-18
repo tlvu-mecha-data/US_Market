@@ -1208,3 +1208,13 @@ Format:
 - What would prove me wrong: China premium holds through a full trade downturn; at $450m normal OE and 15x, 20%-price ~$130.
 - Review on: FY2026 10-K (late Feb 2027) or a sharp drop in a weak China year. Numbers: Webull, Q3 2026 checked vs the 8-K release.
 - Plain-English doc: https://claude.ai/artifact/KM6CWngJUDm8m5TohiEr71
+
+## 2026-12-18 — WSM (Williams-Sonoma): Watch, buy price $87
+
+- Decision: Watch. Buy price $87 (intrinsic $129, 30% MOS → $90; 20%-a-year price $87). Close $180.30 (2026-12-17).
+- Why: own-brand home furnishings, no debt, ROE 51–68% on start equity, 46c per $1 retained FY2021–26. But 22x normal owner
+  earnings ($925m at a 15.5% margin vs 18% today); ~1%/yr expected.
+- Risks: margins double pre-2020; Section 232 furniture tariffs; housing slump; $197m one-off tariff refunds flatter fiscal 2026.
+- What would prove me wrong: if 18% margins are the new normal, the 20%-price is still only ~$105 (exit 18x).
+- Review on: fiscal 2026 results (mid-March 2027) or price near $100. Open: 10-K Items 1A/3, proxy.
+- Plain-English doc: https://claude.ai/artifact/UVfXXBnq57Eq8NxhQ6BfNQ

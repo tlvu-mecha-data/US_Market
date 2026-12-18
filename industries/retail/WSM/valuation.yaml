@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WSM"
+name: "Williams-Sonoma, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # no debt, strong brands, own design and sourcing; but furniture is cyclical (housing), tariffs
+                           # on imported furniture, and margins (18%) are double the pre-2020 level (8-9%); default 30% MOS
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (years end late Jan / early Feb) and quarters to Q3 fiscal 2026 (1 Nov 2026; Webull FY2027 Q3). Williams-Sonoma Q3 fiscal 2026 release (19 Nov 2026, via Business Wire/Morningstar) for tariff refunds, buybacks, SBC, cash, inventory and fiscal 2026 guidance. data.sec.gov / sec.gov blocked from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Webull labels the year by the calendar year it ends in (FY2026 = WSM fiscal 2025, ended 1 Feb 2026). 2-for-1 split July 2024: Webull share counts from FY2019 are split-adjusted, FY2017-18 are not (not used here). Webull PP&E includes operating-lease right-of-use assets from FY2020; lease liabilities are not counted as debt because rent is already in operating income. Fiscal 2026 to date includes $197m of one-off IEEPA tariff refunds (Q2 ~$168m, Q3 $29m), excluded from normal earnings."
+
+market:
+  price: 180.30            # close 2026-12-17 (Webull pre_close); $184.87 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 118.9  # Q3 fiscal 2026 diluted average (Webull); 115.6m outstanding
+
+balance_sheet:
+  period: "Q3 fiscal 2026 (1 Nov 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 992                # Q3 release; $1,020m at 1 Feb 2026
+  short_term_investments: 0
+  operating_cash_needed: 300   # [Inference] keep ~$300m for the seasonal inventory build; rest counted as excess
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 5292, net_income: 260, dividends: 135, buybacks_net: 196, equity_end: 1204, d_and_a: 183, capex: 190, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 5672, net_income: 334, dividends: 140, buybacks_net: 295, equity_end: 1156, d_and_a: 189, capex: 190, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5898, net_income: 356, dividends: 151, buybacks_net: 149, equity_end: 1236, d_and_a: 188, capex: 186, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6783, net_income: 681, dividends: 158, buybacks_net: 150, equity_end: 1651, d_and_a: 189, capex: 170, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 8246, net_income: 1126, dividends: 188, buybacks_net: 899, equity_end: 1664, d_and_a: 196, capex: 227, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 8674, net_income: 1128, dividends: 217, buybacks_net: 880, equity_end: 1701, d_and_a: 214, capex: 354, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 7751, net_income: 950, dividends: 232, buybacks_net: 313, equity_end: 2128, d_and_a: 233, capex: 188, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 7712, net_income: 1125, dividends: 280, buybacks_net: 807, equity_end: 2142, d_and_a: 230, capex: 222, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 7807, net_income: 1088, dividends: 316, buybacks_net: 854, equity_end: 2083, d_and_a: 231, capex: 259, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 925   # UNLEVERED. Fiscal 2026 guide: sales ~$8.27bn (+4.7-7.2%), adj. op margin 17.8-18.2%
+                                   # -> ~$1.12bn net income today. Normal margin taken at 15.5%, not 18%: below the 16.1%
+                                   # low of the 2023 housing slump (FY2024) to allow for Section 232 furniture tariffs and
+                                   # freight, but well above the 8-9% of FY2017-20 because most sales are now online and
+                                   # markdowns are lower. 8,270 x 15.5% = 1,282 op income, tax 25.5% -> 955, less ~$30m
+                                   # capex above D&A -> ~925. Interest income (~$30m) left out because excess cash is
+                                   # taken off EV. SBC (~$100m+ a year) is already a cost in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.255
+  growth_1_5: 0.04                 # [Inference] revenue grew 4.4%/yr FY2018-26 but only 2.9%/yr FY2021-26 (housing
+                                   # slump); 3-5% sales growth with a flat margin
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # dividends + buybacks were ~107% of profit FY2026, 97% FY2025
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess] WSM traded ~10-20x earnings over the decade; 15x is the middle
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
