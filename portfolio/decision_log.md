@@ -1382,3 +1382,11 @@ Format:
   profit growing 7%+/yr (7% growth, 15× exit gives a 20%-price of ~$244).
 - Review on: Q4 2026 results and 2027 guidance (early February 2027).
 - Plain-English doc: https://claude.ai/artifact/Tv1xbcYYZHS8NMwFpmK4M9
+## 2026-12-18 — DVA (DaVita): Watch, buy price $69
+- Price $162.87 (close 2026-12-17). Intrinsic ~$114 (DCF 10%, 2% growth; range $54-145); buy = intrinsic less 40% = $69. Shareholder-level 20% price ~$125; repo tool's whole-business 20% price $37. Expected ~12%/yr for shareholders at today's price (EV basis 7%).
+- Why: US dialysis duopoly (with Fresenius), steady cash (FCF guide $1.0-1.25bn 2026), but operating income flat at ~$2.0bn since 2016; EPS growth (~$4 → ~$13.5) came from cutting shares 195m → 63m with free cash and debt.
+- Quality: book equity negative (-$591m), ROE meaningless. Classic 20c test n/a (2019-25 buybacks $9.9bn vs NI $5.5bn); on capital ~35c per extra $1 since 2019 (passes).
+- Risk high (40% MOS): debt $10.8bn (3.38x), commercial payer rates and mix, flat volumes (+0.4%), GLP-1 drugs, HHS Kidney Care National Plan (Oct 20, 2026), Pomerantz probe, past DOJ settlements (2014, 2015, 2017, 2024). Berkshire ~45% (28.3m shares), sells back under 2024 agreement.
+- What would prove me wrong: volumes growing 1-2%/yr with commercial pay intact and HHS plan leaving rates alone.
+- Review on: Q4 2026 results (Feb 2027), 2026 10-K, or price near $70-90.
+- Plain-English doc: https://claude.ai/artifact/4j3aMjp4gcvvFxS4hEQ1iS
