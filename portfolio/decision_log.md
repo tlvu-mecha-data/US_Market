@@ -266,3 +266,11 @@ Format:
   price. Move to Too hard if mortgage revenue falls >40% y/y for two quarters, FHFA caps prices or mandates a single cheap
   score, or leverage forces waivers/equity.
 - Review on: lenders' 2027 pricing choices (31 Jan 2027) and Q1 FY2027 results (late Jan/early Feb 2027).
+
+## 2026-12-18 — Electrical equipment industry study — tailwind confirmed (cyclical)
+- Grid, power distribution and data-centre power: tailwind confirmed (record backlogs: GEV $197B, ETN Electrical +46%, POWL
+  2.1× sales; $1.3T utility capex 2026–30; transformer shortage). Solar, hydrogen, storage: headwind (policy).
+- Most names earn peak-cycle margins (HUBB 21% vs 13–15% before 2023; POWL 21% vs 0–4% FY2015–22); value on normal margins.
+- Deep dives suggested: HUBB, ETN, POWL. Later: VRT, GEV (after FY2026 10-K), MOD (Modexus). Watch not now: AYI, NVT, ENS,
+  PLPC, FPS, GNRC. Too hard: FSLR, NXT, ENPH, SEDG, ARRY, RUN, SHLS, FLNC, BE, PLUG, FCEL, BLDP, NPWR, AMSC, EAF, VICR.
+- Details: `industries/electrical_equipment/_industry.md`.
