@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions.
+# Camtek is an Israeli foreign private issuer: files 20-F (annual) and 6-K (quarterly releases), not 10-K/10-Q.
+
+ticker: "CAMT"
+name: "Camtek Ltd"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # China 49% of 2025 revenue, ~80% of revenue tied to AI advanced packaging, small and cyclical, Israel-based, 38% held by two controlling shareholders
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2018-FY2025 and Q1-Q3 2026 (data.sec.gov not used); Q3 2026 checked against Camtek's release of 2026-11-04 (revenue $161.3M, GAAP NI $42.8M match); 2030 notes terms from Camtek's 6-K exhibit 99.1 (Sep 2025); China share and holders from the FY2025 20-F"
+notes: "Deep dive 2026-12-18 (Duet thread). Q4 2026 guide ~$180M, FY2026 ~$595M, 2027 initial outlook >$800M. Cash + deposits + securities $877.1M (30 Sep 2026). $500M 0% convertible notes due Sep 2030, conversion price ~$109.34 (4.57M shares)."
+
+market:
+  price: 92.46             # Webull 2026-12-18 intraday (prior close 2026-12-17 $93.07)
+  price_date: "2026-12-18"
+  price_source: "Webull"
+  diluted_shares_m: 47.1   # 46.73M shares outstanding (30 Sep 2026) + ~0.4M for options/RSUs. The 4.57M note shares are NOT added: at $92 the notes are below their $109 conversion price, so they are counted as $500M debt instead.
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 500       # principal of 2030 convertible notes (carrying value $489.2M)
+  lease_liabilities: 5
+  cash: 280.6
+  short_term_investments: 325.9
+  operating_cash_needed: 100   # [Inference] working capital for a $600-800M revenue equipment maker
+  minority_interest: 0
+  non_operating_assets: 270.6  # long-term deposits and marketable securities (Webull lt_invest); part of the $877.1M cash pile
+
+# history: Webull annual statements. buybacks_net = repurchases minus shares issued for cash.
+# 2019-2020: share sales (Chroma 1.7M shares at $9.50 in 2019; 2020 offering $64.9M). 2018-19 dividends = DPS x shares [Inference].
+# 2025: GAAP net income $50.7M includes a ~$101M Q3 charge from buying back $167.1M of 2026 convertible notes for $267.0M
+# (they were deep in the money). We treat the ~$100M paid above face as money returned to holders to avoid dilution (a buyback),
+# and use adjusted net income ~$150M [Inference; Webull normalized EPS $3.10 x 50.0M = $155M].
+history:
+  - {year: 2018, revenue: 123.2, net_income: 18.7, dividends: 5.1, buybacks_net: 0, equity_end: 101.4, d_and_a: 2.0, capex: 2.0, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 134.0, net_income: 20.8, dividends: 6.6, buybacks_net: -16.2, equity_end: 136.3, d_and_a: 2.2, capex: 2.4, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 155.9, net_income: 21.8, dividends: 0, buybacks_net: -64.9, equity_end: 227.3, d_and_a: 2.2, capex: 2.6, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 269.7, net_income: 60.3, dividends: 0, buybacks_net: -0.3, equity_end: 293.6, d_and_a: 2.8, capex: 4.2, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 320.9, net_income: 79.9, dividends: 0, buybacks_net: 0, equity_end: 384.1, d_and_a: 4.1, capex: 8.3, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 315.4, net_income: 78.6, dividends: 0, buybacks_net: -0.2, equity_end: 476.1, d_and_a: 5.8, capex: 8.3, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 429.2, net_income: 118.5, dividends: 60.0, buybacks_net: 0, equity_end: 549.2, d_and_a: 10.7, capex: 10.4, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 496.1, net_income: 150.0, dividends: 0, buybacks_net: 100.0, equity_end: 617.0, d_and_a: 11.8, capex: 14.8, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 135   # UNLEVERED, excludes interest income (cash is added separately).
+                                   # Normal revenue ~$650M (2026 ~$595M; 2027 outlook >$800M is an AI-packaging boom year, so
+                                   # take ~20% under it) x normal operating margin 24% (GAAP 21-26% in 2021-24 and 2026 YTD)
+                                   # = $156M pre-tax, tax ~13% = $136M. Maintenance capex ~ D&A. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.13
+  growth_1_5: 0.12                 # [Guess] from the normal base. Revenue grew 22%/yr 2018-25; management targets $1.2B in ~3 years [Reference: Q3 2026 call]
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Inference] capex is ~3% of sales, so most profit can be paid out or piles up as cash; some goes to acquisitions
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] smaller and more cyclical than KLA (20x)
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

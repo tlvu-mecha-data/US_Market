@@ -861,3 +861,15 @@ Format:
   first name in this workspace near its buy price; key risk is AI shrinking billable hours (growth guidance cut twice).
 - Too hard: DOX (T-Mobile dispute), KD, DXC, UIS, RXT, INOD.
 - Review on: CTSH Q4 2026 results (early Feb 2027) and 2027 guidance.
+
+## 2026-12-18 — CAMT — Watch
+- Price: $92.46 (Webull 2026-12-18 intraday; close 2026-12-17 $93.07)  Buy price: **$45**  Intrinsic value: $76; after 40% MOS $45; 20%-return price $51
+- Thesis: niche leader in inspection for advanced packaging (HBM, chiplets, AI); revenue ~22%/yr 2018–25, net margin 22–30%
+  (2021–25), capex ~3% of sales. ROE on start equity ~25% (5y); retained test 35c (adjusted 2025), ~26c on last 12 months.
+- Why only Watch: 2027 outlook >$800M looks like an AI boom year; valued on normal OE ~$135M ($650M × 24% op margin, after tax)
+  = EV/OE 30×. Expected return about 4% a year at $92.
+- Risk high (40% MOS): China 49% of 2025 revenue; ~80% of revenue tied to AI packaging; worst EPS fall 58%; Israel; Priortech +
+  Chroma control 38%. 2025 GAAP profit $51M after ~$100M paid above face to retire in-the-money 2026 notes (treated as a buyback).
+- What would prove me wrong: $800M at 25%+ op margin as the new normal → 20%-price still only ~$63.
+- Review: Q4 2026 results (Feb 2027) and FY2026 20-F. Numbers: Webull, Q3 2026 checked against the 2026-11-04 release.
+- Plain-English doc: https://claude.ai/artifact/LhhmLpX84nfygi12Qv85Zm
