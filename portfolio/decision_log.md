@@ -1094,3 +1094,4 @@ Format:
 - Risk low (25% MOS): slow organic growth (+1–3%), ~$1.4B after-tax cost headwind FY2027, strong dollar, new CEO (Jejurikar).
 - What would prove me wrong: 7% growth and a 23× exit still give a 20%-price of only ~$100.
 - Review on: Q2 FY2027 results (late January 2027).
+- Plain-English doc: https://claude.ai/artifact/HntGg8zvhVf1sSHoEgkYri
