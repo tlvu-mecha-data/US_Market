@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ODFL"
+name: "Old Dominion Freight Line"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # best-run LTL carrier, almost no debt; freight is cyclical and the price already assumes the upturn
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and Q4 2025-Q3 2026; FY2025 checked against ODFL 8-K Ex. 99.1 (Q4/FY2025 release, 2026-02-04, ir.odfl.com): revenue, operating income, operating ratio 75.2%, net income, EPS $4.84, equity, cash, capex, buybacks, dividends all match. Q3 2026 checked against 8-K Ex. 99.1 (sec.gov copy). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the $104.9M one-off tax-reform gain. Shares: Webull FY2016-17 counts are pre-2020 split basis, doubled here for per-share work. SBC ~$16M a year (Q2 2026 10-Q equity statement ~$8M per half), already inside net income. Maintenance capex = D&A (capex above D&A is new terminals and doors = growth)."
+
+market:
+  price: 167.68            # close 2026-12-17 (Webull pre_close, read 2026-12-18 ~10:55 ET; intraday $169.92)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 208.1  # Q3 2026 diluted weighted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 0
+  lease_liabilities: 0     # TODO: operating lease liability from 10-K note (small; ODFL owns most service centers)
+  cash: 466
+  short_term_investments: 0
+  operating_cash_needed: 115   # ~2% of TTM revenue (~$5.8B)
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 2992, net_income: 296, dividends: 0, buybacks_net: 130, equity_end: 1851, d_and_a: 190, capex: 418, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2017, revenue: 3358, net_income: 359, dividends: 33, buybacks_net: 8, equity_end: 2277, d_and_a: 206, capex: 382, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2018, revenue: 4044, net_income: 606, dividends: 43, buybacks_net: 163, equity_end: 2680, d_and_a: 230, capex: 588, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 4109, net_income: 616, dividends: 55, buybacks_net: 241, equity_end: 3081, d_and_a: 254, capex: 479, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 4015, net_income: 673, dividends: 71, buybacks_net: 364, equity_end: 3326, d_and_a: 261, capex: 225, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 5256, net_income: 1034, dividends: 92, buybacks_net: 599, equity_end: 3680, d_and_a: 260, capex: 550, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 6260, net_income: 1377, dividends: 134, buybacks_net: 1277, equity_end: 3653, d_and_a: 276, capex: 775, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 5866, net_income: 1240, dividends: 175, buybacks_net: 454, equity_end: 4258, d_and_a: 324, capex: 757, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 5815, net_income: 1186, dividends: 224, buybacks_net: 967, equity_end: 4245, d_and_a: 345, capex: 771, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5496, net_income: 1024, dividends: 236, buybacks_net: 730, equity_end: 4311, d_and_a: 365, capex: 415, sbc: 16, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1200  # mid-cycle: NI 2021-25 average 1,172 (peak 1,377 in 2022, trough 1,024 in 2025); FY2026E ~1,245
+                                   # (Q1-Q3 actual + Q4 guide) but helped by record diesel surcharges. Maintenance capex = D&A, SBC inside NI.
+  normalize_years: 5
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.09                 # [Inference] freight recovery + pricing 4-5% a year + share gains (35% spare door capacity); no debt
+  growth_6_10: 0.065
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.27          # [Fact-based] after-tax operating profit gain / capex above D&A 2017-25 (research.md section 3)
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 24                   # [Guess] below today's ~29x; ODFL's P/E ranged ~20-35x over 2016-2025
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

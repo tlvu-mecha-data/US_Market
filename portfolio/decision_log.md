@@ -1047,3 +1047,14 @@ Format:
 - What would prove me wrong: margin back to 14.5% and 8% growth gives a 20%-price ~$230, still below $330.
 - Review on: Q4 FY2026 results and FY2027 guide (late Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/UjnXkDdWXj1bF5HKSW44Pe
+
+## 2026-12-18 — ODFL (Old Dominion Freight Line): Watch, buy price $87
+
+- Decision: **Watch**. Buy price $87 (intrinsic value $124 less 30%; 20%-a-year price $102). Price $167.68 (Webull close
+  2026-12-17), expected return ~8% a year, EV/OE 28.8x on $1.2B normal owner earnings.
+- Quality: best LTL carrier; operating margin 25–29% 2021–25, ROE 19–37% on start-of-year equity, debt $20m. Retained earnings
+  test 30c on the repo formula (passes) but 12c per share when buybacks count as money kept: terminal investment earns ~27c per
+  $1, buybacks at 25–35x earnings only ~3–4c.
+- Main risk: price already assumes the freight upturn; 2026 profit helped by record diesel surcharges.
+- Numbers: Webull, FY2025 and Q3 2026 checked against ODFL 8-K releases. Write-up `industries/transportation/ODFL/research.md`.
+- Plain-English doc: https://claude.ai/artifact/6Ub1rW4EwpdYXzEdweMwP2
