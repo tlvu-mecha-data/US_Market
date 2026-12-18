@@ -54,14 +54,15 @@ below are free for whichever worker runs out first (rule 5).
 | 18 | ~~CEG~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split): Watch, buy price $62.86 on normalised EPS (price $268) | 2026-12-18 |
 | 18a | ~~NJR~~ | utilities | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $27.10 (price $51; best expected return of the utilities, ~10%/yr) | 2026-12-18 |
 | 18b | ~~IDA~~ | utilities | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $50.25 (price $136) | 2026-12-18 |
-| 19 | (industry study) | aerospace_defense | tailwind | Duet | in progress | Long-lived engine and parts aftermarket, rising defense budgets. Study replaces rows 20–26 with its own picks | 2026-12-18 |
-| 20 | GE | aerospace_defense | tailwind | Duet | queued | Provisional, big name: GE Aerospace, jet engines with decades of service revenue | 2026-12-18 |
-| 21 | RTX | aerospace_defense | tailwind | Duet | queued | Provisional, big name: Pratt & Whitney engines, Collins parts, Raytheon missiles | 2026-12-18 |
-| 22 | LMT | aerospace_defense | tailwind | Duet | queued | Provisional, big name: largest defense contractor | 2026-12-18 |
-| 23 | GD | aerospace_defense | tailwind | Duet | queued | Provisional, big name: Gulfstream jets, submarines, combat vehicles | 2026-12-18 |
-| 24 | TDG | aerospace_defense | tailwind | Duet | queued | Provisional: sole-source aircraft parts, very high margins, heavy debt | 2026-12-18 |
-| 25 | HEI | aerospace_defense | tailwind | Duet | queued | Provisional, mid-size grower: replacement aircraft parts and electronics, family-run compounder | 2026-12-18 |
-| 26 | HWM | aerospace_defense | tailwind | Duet | queued | Provisional: jet engine castings and fasteners | 2026-12-18 |
+| 19 | ~~(industry study)~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-18: tailwind confirmed for commercial aftermarket; defense budget up but Jan 2026 order can bar dividends/buybacks. Picks below replace the provisional rows | 2026-12-18 |
+| 20 | GE | aerospace_defense | tailwind | Duet | queued | Biggest engine aftermarket (80,000 engines, CES margin 28%); only 2 clean years as pure aerospace | 2026-12-18 |
+| 21 | HEI | aerospace_defense | tailwind | Duet | queued | Best 10-year record: margin never below 20%, ROE 15–19%, revenue +20%/yr; family-run; P/E 58 | 2026-12-18 |
+| 22 | TDG | aerospace_defense | tailwind | Duet | queued | Best margins (34–45% for 10 yrs); negative equity and heavy debt, judge on return on tangible capital | 2026-12-18 |
+| 23 | GD | aerospace_defense | tailwind | Duet | queued | Steadiest defense prime (margin 10–11% every year, ROE ≥18%); check the Jan 2026 payout order | 2026-12-18 |
+| 24 | RTX | aerospace_defense | tailwind | Duet | queued | Pratt engines + Collins parts + Raytheon missiles; separate aftermarket from merger and GTF noise | 2026-12-18 |
+| 25 | HWM | aerospace_defense | tailwind | Duet | queued | Castings and fasteners, margin 12% → 25%, ROE 33%; how much is peak pricing | 2026-12-18 |
+| 26 | WWD | aerospace_defense | tailwind | Duet | queued | Small/mid: fuel systems and flight controls, ROE 22%, retained test 26c; filed in electrical_equipment | 2026-12-18 |
+| 26a | BWXT | aerospace_defense | tailwind | Duet | queued | Small/mid: Navy reactor monopoly, margin 13–16% every year, ROE 30%+; weak retained test (6–11c) | 2026-12-18 |
 | 27 | ~~(industry study)~~ | medical_devices | tailwind | Duet | done | Done 2026-12-18: tailwind confirmed, slower (GLP-1, ACA subsidies, Medicare bidding, China, tariffs). Best: ISRG, RMD. Deep dives rows 28–37; later INSP, TMDX, PODD, WST, EW; too hard BAX, BDX, ZBH. Numbers from Webull (SEC blocked), check in 10-K | 2026-12-18 |
 | 28 | ISRG | medical_devices | tailwind | Duet | queued | Big, best business: robot + instruments every procedure, no debt; −31% from high | 2026-12-18 |
 | 29 | RMD | medical_devices | tailwind | Duet | queued | Big: ROE 16–26% every year, P/E 23; test the GLP-1 fear | 2026-12-18 |
@@ -79,6 +80,8 @@ below are free for whichever worker runs out first (rule 5).
 | 50 | (industry study) | internet_platforms | tailwind | — | queued | Free: next worker to run out takes it (rule 5) | 2026-12-18 |
 | 51 | (industry study) | semiconductors | tailwind | — | queued | Free: next worker to run out takes it (rule 5); strongly cyclical | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
+| later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
+| later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
 | later | GEV | electrical_equipment | tailwind | Duet | later | Wait for FY2026 10-K (2025 profit was 60% tax benefit) | 2026-12-18 |
 | later | MOD | industrial_machinery | tailwind | US_Market | later | Now Modexus (data-centre cooling) after Nov 2026 spin-off; wait for a full year | 2026-12-18 |
 | later | CMS or SO | utilities | tailwind | Duet | later | Utilities study: one of them for comparison if NEE and WEC deep dives go well | 2026-12-18 |

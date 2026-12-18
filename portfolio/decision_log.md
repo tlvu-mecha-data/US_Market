@@ -406,3 +406,12 @@ Format:
 - What would prove me wrong: margins above 22% through a slower data-centre year → raise normal margin. AI capex pause, order
   cancellations, share loss on quality, margin below 18% → lower.
 - Review on: FY2026 results and 2027 guidance (Feb 2027).
+
+## 2026-12-18 — Aerospace and defense industry study (Duet) — tailwind confirmed for the commercial aftermarket
+- Commercial aftermarket (engines, sole-source parts, castings): tailwind confirmed (18,000-plane backlog ≈ 10 years, fewer
+  retirements, GE services +26% in 2026). Defense: budget tailwind ($1.5T FY2027 request) but 10% margins, fixed-price losses
+  and the Jan 2026 executive order that can bar dividends and buybacks.
+- Best economics: TDG (34–45% margins), HEI (never below 20%), GE, HWM. Primes fail the retained test (5–11 cents).
+- Deep dives queued (Duet): GE, HEI, TDG, GD, RTX, HWM, then WWD, BWXT. Later: LOAR, SARO, LMT, NOC. Too hard: BA, FTAI,
+  KTOS, AVAV, ATRO, DCO, space/eVTOL start-ups. Most names trade at P/E 30–58× on peak earnings.
+- Details: `industries/aerospace_defense/_industry.md`.
