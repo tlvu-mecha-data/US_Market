@@ -1318,3 +1318,13 @@ Format:
 - Numbers: Webull FY2020–FY2025/26 (SEC blocked from Duet); APD FY2026 from its 8-K. Study: `industries/materials/_chemicals.md`.
 - Plain-English doc: https://claude.ai/artifact/27bYbe3JugNh5WdCgaBKEh
 - 2026-12-18 update: Murphy asked to add Nvidia to the watch list. Status moved to **Watch**, buy price $47 (45% MOS). The red flags above still stand: recheck them before any buy.
+
+## 2026-12-18 — NEU (NewMarket): Watch, buy price $445.21
+- Price $691.28 (close 2026-12-17). Intrinsic value $688.18; 20%-a-year price $445.21; intrinsic less 30% $481.73; buy price $445.21. Expected ~10.3%/yr at today's price (5 years, 4% growth, exit 15x).
+- Why: petroleum additives (Afton, Ethyl), one of four global players; certification locks customers in; ROE 25–52% every year 2017–2026; shares −22% since 2016. AMPAC (rocket-motor oxidizer, hydrazine) bought Jan 2024 for ~$700M, ~8% of sales, growing.
+- Quality: 20c test mixed: 39c on the 2021–2026 window (weak 2021 base), ~13c per share over 2016–2025; AMPAC ~7–8c so far.
+- Risk medium (30% MOS): additive volumes falling (−6% 9M 2026), electric cars a slow long-run headwind, margins high vs 2016–21, AMPAC defense/plant concentration. Net debt $753M = 1.0x EBITDA. Gottwald family ~23%, honest and conservative; no red flags.
+- What would prove me wrong: AMPAC capacity lifts specialty profit well above $100M and additive margins hold; then the buy price moves toward ~$500.
+- Review on: Q4 2026 results (Feb 2027) or price below ~$500. Open: FY2025 10-K pension note, segment margin history.
+- Numbers: Webull, checked against the Q3 2026 8-K release (2026-10-28) and the 2026 proxy. Write-up `industries/materials/NEU/research.md`.
+- Plain-English doc: https://claude.ai/artifact/2iSykPLYhQaiTcqbsrViyw
