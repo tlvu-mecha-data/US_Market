@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ULTA"
+name: "Ulta Beauty, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # no debt beyond a seasonal revolver, loyalty moat; but discretionary, Amazon/Sephora/TikTok
+                           # competition, profit flat FY2023-26; default 30% MOS
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (years end late Jan / early Feb) and quarters to Q3 FY2026 (31 Oct 2026, Ulta calls the year ending Jan 2027 'fiscal 2026'); Ulta IR press releases for fiscal 2025 results (12 Mar 2026) and Q3 fiscal 2026 results (Dec 2026) for buybacks, Space NK price, SBC, debt, stores, guidance. data.sec.gov / sec.gov blocked from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Webull labels the year by the calendar year it ends in (FY2026 = Ulta fiscal 2025, ended 31 Jan 2026). Operating lease liabilities (~$1.9bn) are not counted as debt because rent is already in operating income. Short-term debt $700m at 31 Oct 2026 is the seasonal holiday revolver ($62m at 31 Jan 2026)."
+
+market:
+  price: 620.21            # close 2026-12-17 (Webull pre_close); $638.55 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 42.6   # Q3 diluted average (Webull); 41.9m outstanding
+
+balance_sheet:
+  period: "Q3 fiscal 2026 (31 Oct 2026)"
+  short_term_debt: 700
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 239
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2017, revenue: 4855, net_income: 410, dividends: 0, buybacks_net: 331, equity_end: 1550, d_and_a: 210, capex: 373, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 5885, net_income: 555, dividends: 0, buybacks_net: 356, equity_end: 1774, d_and_a: 253, capex: 441, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 6717, net_income: 659, dividends: 0, buybacks_net: 609, equity_end: 1820, d_and_a: 279, capex: 319, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 7398, net_income: 706, dividends: 0, buybacks_net: 647, equity_end: 1902, d_and_a: 296, capex: 299, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6152, net_income: 176, dividends: 0, buybacks_net: 106, equity_end: 2000, d_and_a: 298, capex: 152, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 8631, net_income: 986, dividends: 0, buybacks_net: 1497, equity_end: 1535, d_and_a: 268, capex: 172, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 10209, net_income: 1242, dividends: 0, buybacks_net: 861, equity_end: 1960, d_and_a: 241, capex: 312, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 11207, net_income: 1291, dividends: 0, buybacks_net: 1006, equity_end: 2279, d_and_a: 244, capex: 435, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11296, net_income: 1201, dividends: 0, buybacks_net: 1015, equity_end: 2488, d_and_a: 267, capex: 374, sbc: 43, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 12393, net_income: 1153, dividends: 0, buybacks_net: 882, equity_end: 2803, d_and_a: 301, capex: 435, sbc: 37, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1220  # UNLEVERED. Fiscal 2026 guide: sales ~$13.37bn, EPS $29.05-29.25 x ~43.5m avg shares
+                                   # = ~$1.27bn net income. Less ~$60m of capex above D&A treated as maintenance (remodels,
+                                   # IT) -> ~$1.22bn. Op margin ~12.7% is in line with pre-COVID 12-13% (FY2019-20), not the
+                                   # 2022-24 peak of 14-16%. SBC (~$37m) already a cost in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.07                 # [Inference] ~60 new stores a year (+3.5%) + comps 3-4% + Space NK; but net income has
+                                   # been flat FY2023-26 (1,242 -> 1,153) as margins came off the peak
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # no dividend; ~70-90% of profit goes to buybacks, rest to new stores and Space NK
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] ULTA traded ~15-30x earnings over the decade; 18x is the low-middle
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

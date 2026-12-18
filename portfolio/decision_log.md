@@ -1169,3 +1169,13 @@ Format:
 - Main risks: valuation; membership fee growth slowing after the 2024 increase was lapped; tariff refund gains reverse in Q2 FY2027.
 - Numbers: Webull, FY2026 checked against Costco's Q4/FY2026 release. Write-up `industries/retail/COST/research.md`.
 - Plain-English doc: https://claude.ai/artifact/92CuX7Vft5wEU7E2gPBRKf
+
+## 2026-12-18 — ULTA (Ulta Beauty): Watch, buy price $362
+
+- Price $620.21 (Webull close 2026-12-17); intrinsic $521; expected ~7%/yr at today's price.
+- Quality: ROE 36–81% on start equity outside COVID; 75c per $1 retained FY2017–26; no long-term debt; no dividend, ~90% of profit to buybacks.
+- Concern: net income flat FY2023–26 (1,242 → 1,153) as SG&A rose; EPS growth from buybacks only.
+- Risk medium (30% MOS): competition (Sephora/Kohl's, Amazon, TikTok Shop), Target shops ended Aug 2026, Space NK new.
+- What would prove me wrong: 9% growth and a 21× exit still give a 20%-price of only ~$448.
+- Review on: fiscal 2026 results (March 2027).
+- Plain-English doc: https://claude.ai/artifact/FobgEKFXsY1PAMg3vXdmmr
