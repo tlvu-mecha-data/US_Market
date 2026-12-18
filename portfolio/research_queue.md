@@ -105,7 +105,7 @@ below are free for whichever worker runs out first (rule 5).
 | 60a | ~~KO~~ | beverages | neutral | Duet | done | Done 2026-12-18: Watch, buy price $35.50 ($92.79 close 12-17). ~31x normal owner earnings, ~4%/yr expected; ROE 46%, 20c test passes (46-68c); issue: IRS tax case ~$15B if lost (appeal pending), GLP-1 slows sugary soda | 2026-12-18 |
 | 60b | ~~PG~~ | food_household | headwind | Duet | done | Done 2026-12-18: Watch, buy price $81 (intrinsic $126; close $171.90, ~3%/yr at 20x exit, ~8% if 27x holds). ROE 31% every year FY2021–26; pays out ~96% so 20c test n/a (dividend-only ~18–21c, borderline); EV/OE 26.7x; FY2027 core EPS flat to +3% (cost headwinds, ~$2B restructuring, new CEO); no red flags; MOS 25% | 2026-12-18 |
 | 60c | PEP | beverages | neutral | Duet | in progress | ROE 52% but net margin 10%, retained 17c; EPS -42% from peak 2025; P/E 17, -16% from high | 2026-12-18 |
-| 60d | PM | food_household | headwind | Duet | queued | Net margin 25%, EPS +7%/yr, IQOS/ZYN growth; negative equity, judge on ROIC; P/E 26.5 | 2026-12-18 |
+| 60d | PM | food_household | headwind | Duet | in progress | Net margin 25%, EPS +7%/yr, IQOS/ZYN growth; negative equity, judge on ROIC; P/E 26.5 | 2026-12-18 |
 | 60e | COST | retail | neutral | Duet | queued | No EPS fall in 10y, ROE 32%, EPS +13%/yr; P/E 47, study for the price to wait for | 2026-12-18 |
 | 60f | MNST | beverages | neutral | Duet | queued | Almost no debt, net margin ~21%, ROE ~24%, retained ~48c; P/E 41 | 2026-12-18 |
 | 60g | CASY | retail | neutral | Duet | queued | Small/mid: ROE 19% every year (worst 16%), EPS +18%/yr, retained 20c; P/E 36.5 | 2026-12-18 |
