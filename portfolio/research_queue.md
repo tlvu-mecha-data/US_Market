@@ -127,7 +127,7 @@ below are free for whichever worker runs out first (rule 5).
 | 62a | ~~HD~~ | retail | neutral | Duet | done | Done 2026-12-18: Watch, buy price $179 (close $330.11, ~7.5%/yr); SRS/GMS purchases not paid off yet (13c per $1 of new capital) | 2026-12-18 |
 | 62b | ~~ORLY~~ | retail | neutral | Duet | done | Done 2026-12-18: Watch, buy price $40 (intrinsic $57; price $87.10). Op margin 18.9–21.9% every year, return on capital 39–77%, 81c per $1 reinvested; equity negative from debt-funded buybacks (ROE not usable); EV/OE 27×, ~4–10%/yr expected; capex doubled since 2021; review on FY2026 results (early Feb 2027) | 2026-12-18 |
 | 62c | AZO | retail | neutral | Duet | in progress | Same model as ORLY, cheaper (P/E 19); compare the two | 2026-12-18 |
-| 62d | TJX | retail | neutral | Duet | queued | Off-price leader, ROE 63%, trade-down tailwind | 2026-12-18 |
+| 62d | TJX | retail | neutral | Duet | in progress | Off-price leader, ROE 63%, trade-down tailwind | 2026-12-18 |
 | 62e | ROST | retail | neutral | Duet | queued | Off-price #2, US only, 22% below high | 2026-12-18 |
 | 62f | ULTA | retail | neutral | Duet | queued | Best specialty returns (ROA 21%, ROE 60%), beauty loyalty | 2026-12-18 |
 | 62g | WSM | retail | neutral | Duet | queued | Margin 13.5%, ROA 22%, 33% below high; tariff and furniture-cycle test | 2026-12-18 |
