@@ -1369,3 +1369,16 @@ Format:
 - What would prove me wrong: funeral volumes turning up with the baby-boomer wave and preneed backlog lifting EPS growth to 8%+
   (higher), or a market fall hitting trust income / higher rates on refinancing (lower).
 - Review on: FY2026 10-K (mid-Feb 2027). Plain-English doc: https://claude.ai/artifact/3iPy9qAKYrDP7Ht6qcFQsA
+
+## 2026-12-18 — CI (Cigna Group) — Watch
+- Price: $253.76 (Webull close 2026-12-17)  Buy price: **$167**  Intrinsic value: $374; after 40% MOS $225; 20%-return price $167
+- Thesis: Express Scripts (PBM) + Accredo specialty pharmacy + employer health plans. ~12× unlevered owner earnings (~$27/share),
+  but total adjusted profit grew only ~3.3%/yr 2020–25; ~10%/yr per-share growth came from buying back 27% of shares.
+- Quality: ROE 7–19% on start-of-year equity (avg 11.7%, goodwill-heavy); paid out 137% of net income 2020–25; 20c test fails
+  (~16c per share on adjusted EPS; GAAP EPS fell).
+- Risk high (40% MOS): rebate-to-fee shift at Express Scripts (Signature model 2027–28; PBM profit −22% in Q3 2026), PBM reform law,
+  FTC insulin settlement, calls to break up insurer+PBM groups, elevated medical costs, ACA exit, fewer GLP-1 employer plans.
+- Expected ~12.8%/yr at today's price. What would prove me wrong: Express Scripts earning as much on fees as on rebates and total
+  profit growing 7%+/yr (7% growth, 15× exit gives a 20%-price of ~$244).
+- Review on: Q4 2026 results and 2027 guidance (early February 2027).
+- Plain-English doc: https://claude.ai/artifact/Tv1xbcYYZHS8NMwFpmK4M9
