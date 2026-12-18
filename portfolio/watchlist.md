@@ -28,6 +28,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PGR](../industries/insurance/PGR/research.md) | insurance | neutral | $225.81 | 2026-12-17 | $223.31 | **$156.31** | 44.5% above | 11.4% | 26.8% | 35.6% | P/B 3.79x | 2026-12-18 |
 |  | [RLI](../industries/insurance/RLI/research.md) | insurance | neutral | $61.02 | 2026-12-17 | $53.55 | **$39.33** | 55.1% above | 9.1% | 29.8% | 34.8% | P/B 3.30x | 2026-12-18 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
+|  | [CRUS](../industries/semiconductors/CRUS/research.md) | semiconductors | tailwind | $108.25 | 2026-12-18 | $111.83 | **$67.10** | 61.3% above | 8.7% | 18.1% | 63.1% | EV/OE 12.8x | 2026-12-18 |
 |  | [CHKP](../industries/software/CHKP/research.md) | software | tailwind | $166.93 | 2026-12-17 | $147.28 | **$103.10** | 61.9% above | 5.4% | 28.9% | — | EV/OE 19.4x | 2026-12-18 |
 |  | [SNA](../industries/industrial_machinery/SNA/research.md) | industrial_machinery | tailwind | $339.24 | 2026-12-17 | $300.62 | **$209.37** | 62.0% above | 7.5% | 21.1% | 20.4% | EV/OE 17.6x | 2026-12-18 |
 |  | [MSFT](../industries/software/MSFT/research.md) | software | tailwind | $439.20 | 2026-12-17 | $387.70 | **$269.20** | 63.1% above | 8.1% | 42.9% | 38.7% | EV/OE 25.0x | 2026-12-18 |

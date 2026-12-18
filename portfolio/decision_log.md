@@ -864,3 +864,17 @@ Format:
 - What would prove me wrong: $800M at 25%+ op margin as the new normal → 20%-price still only ~$63.
 - Review: Q4 2026 results (Feb 2027) and FY2026 20-F. Numbers: Webull, Q3 2026 checked against the 2026-11-04 release.
 - Plain-English doc: https://claude.ai/artifact/LhhmLpX84nfygi12Qv85Zm
+
+## 2026-12-18 — CRUS — Watch
+- Price: $108.25 (Webull 2026-12-18 intraday; close 2026-12-17 $110.45)  Buy price: **$67**  Intrinsic value: $112; after 40% MOS $67; 20%-return price $77
+- Thesis: fabless audio and haptics/mixed-signal chips, mostly for iPhones; no debt, ~$1.1B cash and investments; never a loss in
+  10 years; operating margin 19–23% FY2024–26; buybacks 76–95% of net income, shares 64.3M → 49.5M since FY2017.
+- Quality: ROE on start equity 5y avg 18% (FY2022–26: 23.5%, 11.1%, 16.6%, 18.3%, 21.2%); retained test 63c per $1 FY2021→26,
+  ~45c FY2017→26 (passes).
+- Why only Watch: normal unlevered OE ~$355M ($2.0B × 21% op. margin, 18% tax) = EV/OE 12.8×; growth only ~2.6%/yr in sales;
+  expected ~9% a year at $108.
+- Risk high (40% MOS): Apple ~91% of sales (FY2026 annual report); Apple could in-source audio/haptics; flat 2027 iPhone builds
+  (KeyBanc downgrade, news); weak PCs; IRS transfer-pricing claim ~$168M tax + ~$64M penalties (FY2017–19), disputed.
+- What would prove me wrong: Apple share below ~75% with PC/car/glasses sales growing → 30% MOS, buy ~$78.
+- Review on: Q3 FY2027 results (early Feb 2027) and FY2027 10-K (May 2027). Apple in-sourcing → Too hard.
+- Plain-English doc: https://claude.ai/artifact/WpS4Xj8CKYwzKHRMGFp4Li
