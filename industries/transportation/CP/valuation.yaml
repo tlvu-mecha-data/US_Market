@@ -1,0 +1,70 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# CPKC reports in Canadian dollars. Every CAD figure here was converted at the Bank of Canada rate for 2026-12-17:
+# 1 USD = 1.4449 CAD (same rate as the CNI deep dive). Ratios (ROE, margins, retained test) do not depend on the rate.
+
+ticker: "CP"
+name: "Canadian Pacific Kansas City"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # wide-moat railroad, but trade policy (USMCA), Mexico/CRA tax disputes, ~2.8x debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2018-FY2025 and quarterly FY2026 (CAD); checked against CPKC's Q3 2026 and Q4 2025 releases (8-K exhibit 99.1 on sec.gov). FX: Bank of Canada 2026-12-17, 1.4449 CAD per USD. SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). NYSE price in USD; financials in CAD converted at 1.4449. Q3 2026 debt C$25,846m, cash C$399m; C$1.8B new notes 2026-10-06 not in the Q3 balance sheet."
+
+market:
+  price: 87.98             # USD per share, close 2026-12-17 (Webull pre_close; $88.48 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 872.0  # 869.6m outstanding (Webull 2026-12-18) + ~2m options; Q3 2026 diluted average 877.6m
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2501    # C$3,613m current portion
+  long_term_debt: 15387    # C$22,233m
+  lease_liabilities: 0     # TODO: operating lease liability from 10-K FY2025 (small for a railroad)
+  cash: 276                # C$399m
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 678   # C$979m (non-controlling interest in equity)
+  non_operating_assets: 0
+
+# history: Webull annual statements converted to USD at 1.4449. Net income = GAAP. Equity = shareholders' equity
+# (excludes the C$0.9-1.0B minority interest from 2023). buybacks_net: positive = bought back; negative = net issued
+# (small option exercises). The KCS purchase (Dec 2021, control April 2023) was paid with ~262m new shares (~C$26B of
+# equity, not retained earnings) plus ~C$10.5B new debt in 2021. 2023 GAAP includes the KCS remeasurement (Webull shows
+# C$-3.9B before and +C$7.8B extraordinary). 2024 equity includes ~C$3.3B currency translation gain on US/Mexico assets.
+# 2018-2019 dividends/buybacks not pulled (outside the 5-year test window).
+history:
+  - {year: 2018, revenue: 5063, net_income: 1350, dividends: , buybacks_net: , equity_end: 4593, d_and_a: 482, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 5393, net_income: 1689, dividends: , buybacks_net: , equity_end: 4892, d_and_a: 489, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 5336, net_income: 1691, dividends: 323, buybacks_net: 1008, equity_end: 5065, d_and_a: 539, capex: 1156, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5533, net_income: 1974, dividends: 351, buybacks_net: -17, equity_end: 23413, d_and_a: 561, capex: 1060, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 6100, net_income: 2434, dividends: 489, buybacks_net: -22, equity_end: 26913, d_and_a: 590, capex: 1078, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 8689, net_income: 2718, dividends: 489, buybacks_net: -48, equity_end: 28716, d_and_a: 1068, capex: 1730, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 10067, net_income: 2573, dividends: 491, buybacks_net: -48, equity_end: 33146, d_and_a: 1315, capex: 1981, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 10435, net_income: 2866, dividends: 551, buybacks_net: 2678, equity_end: 31751, d_and_a: 1397, capex: 2173, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2976  # UNLEVERED, = C$4,300m. research.md section 4: TTM (Q4'25-Q3'26) operating income
+                                   # C$5,830m x (1 - 24.75% tax) = C$4,387m + D&A C$2,079m - maintenance capex ~C$2,300m
+                                   # = C$4,166m; 2026 guided core EPS ~C$5.12 basis gives ~C$4,600m after maintenance capex.
+                                   # Cross-check: TTM free cash flow C$2,928m + after-tax interest ~C$715m + growth capex ~C$550m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2475
+  growth_1_5: 0.07                 # [Inference] RTM +mid single digits + pricing; KCS synergies and Mexico-Canada lane; 2026 guide low double-digit core EPS (incl. buybacks)
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # dividends ~20% of profit + C$3.4B buybacks 9M 2026, partly debt-funded
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] railroads usually ~18-25x unlevered owner earnings (same as CNI/UNP)
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
