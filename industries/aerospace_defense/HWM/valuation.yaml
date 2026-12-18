@@ -1,0 +1,123 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HWM"
+name: "Howmet Aerospace Inc."
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium-high: margin doubled since 2023 (how much lasts is the key unknown), 2020 showed the cycle (sales -26%), two customers ~11% each, Arconic/Grenfell legacy; MOS 35% below
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026; Howmet 8-K Ex. 99.1 Q4/FY2025 (2026-02-12) and Q3 2026 (2026-10-29) on sec.gov (segment EBITDA, guidance); 10-K FY2025 Item 1 (end markets, customers, competitors, CAM deal). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Split from Arconic Inc. on 1 Apr 2020 (Howmet is the legal successor; Arconic Corp. took the rolled products). Only FY2020 onward is comparable; Webull FY2018-19 are restated Howmet continuing operations, FY2016-17 are old Arconic. CAM (fasteners, $1.8B cash) bought in Q2 2026 with debt."
+
+market:
+  price: 240.92            # USD per share, close 2026-12-17 (Webull pre_close during market hours 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 400.0  # Q3 2026 weighted-average diluted (Webull); 393.5m outstanding (Webull snapshot)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 391     # commercial paper $390m + current debt $1m (Webull; Q3 release: $390m CP outstanding)
+  long_term_debt: 5303     # long-term debt $4,052m PLUS other long-term liabilities $1,251m (pension/OPEB, environmental, leases, tax), counted as debt-like to be conservative [Inference]; TODO: split from the 10-Q
+  lease_liabilities: 0     # inside the $1,251m above
+  cash: 507
+  short_term_investments: 0
+  operating_cash_needed: 200    # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. net_income = to common shareholders, continuing operations (FY2020: $209m; $259m incl. discontinued).
+# equity_end = total shareholders' equity (includes $55m preferred until it was redeemed in 2025).
+history:
+  - year: 2020
+    revenue: 5259
+    net_income: 209
+    dividends: 11
+    buybacks_net: 40
+    equity_end: 3577
+    d_and_a: 279
+    capex: 267
+    sbc:
+    interest_expense: 365
+    other_adjustments: 0
+  - year: 2021
+    revenue: 4972
+    net_income: 256
+    dividends: 19
+    buybacks_net: 408
+    equity_end: 3508
+    d_and_a: 270
+    capex: 199
+    sbc:
+    interest_expense: 259
+    other_adjustments: 0
+  - year: 2022
+    revenue: 5663
+    net_income: 467
+    dividends: 44
+    buybacks_net: 384
+    equity_end: 3601
+    d_and_a: 265
+    capex: 193
+    sbc:
+    interest_expense: 240
+    other_adjustments: 0
+  - year: 2023
+    revenue: 6640
+    net_income: 763
+    dividends: 73
+    buybacks_net: 239
+    equity_end: 4037
+    d_and_a: 272
+    capex: 219
+    sbc:
+    interest_expense: 215
+    other_adjustments: 0
+  - year: 2024
+    revenue: 7430
+    net_income: 1153
+    dividends: 109
+    buybacks_net: 492
+    equity_end: 4554
+    d_and_a: 277
+    capex: 321
+    sbc: 63
+    interest_expense: 200
+    other_adjustments: 0
+  - year: 2025
+    revenue: 8252
+    net_income: 1506
+    dividends: 181
+    buybacks_net: 754
+    equity_end: 5353
+    d_and_a: 283
+    capex: 453
+    sbc: 73
+    interest_expense: 150
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 1900  # UNLEVERED. Built in research.md §6: FY2026 revenue ~$10,300m (guidance) x normal
+                                   # adjusted EBITDA margin 27% (FY2020-23 21-23%; FY2025 29%; FY2026 ~32%) = $2,781m
+                                   # - D&A ~$350m - extra maintenance capex ~$35m (capex at 1.1x D&A) = $2,396m
+                                   # x (1 - 21% tax) = ~$1,893m. SBC ($73m) already inside operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10                 # [Inference] 2027 revenue guide ~+12%; engine build-rate ramp (LEAP, GTF), spares, gas turbines for power; from a normal, not peak, margin
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7                # [Inference] FCF ~90% of net income, but capex is set to rise after 2027 and deals (CAM) take cash
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] premium aerospace multiple on normal OE, same as GE and TDG in this folder
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk
+  buy_price_override:

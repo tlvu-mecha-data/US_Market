@@ -98,6 +98,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HUBB](../industries/electrical_equipment/HUBB/research.md) | electrical_equipment | tailwind | $428.01 | 2026-12-17 | $235.07 | **$119.82** | 257.2% above | -1.2% | 26.6% | 31.2% | EV/OE 27.7x | 2026-12-18 |
 |  | [HEI](../industries/aerospace_defense/HEI/research.md) | aerospace_defense | tailwind | $344.27 | 2026-12-17 | $131.18 | **$91.83** | 274.9% above | -3.7% | 18.0% | 31.3% | EV/OE 50.9x | 2026-12-18 |
 |  | [STRL](../industries/building_construction/STRL/research.md) | building_construction | tailwind | $318.27 | 2026-12-17 | $143.04 | **$80.14** | 297.2% above | -10.9% | 32.0% | 46.2% | EV/OE 41.3x | 2026-12-18 |
+|  | [HWM](../industries/aerospace_defense/HWM/research.md) | aerospace_defense | tailwind | $240.92 | 2026-12-17 | $89.64 | **$58.27** | 313.5% above | -5.8% | 20.7% | 126.0% | EV/OE 53.6x | 2026-12-18 |
 |  | [CEG](../industries/utilities/CEG/research.md) | utilities | tailwind | $268.03 | 2026-12-17 | $104.76 | **$62.86** | 326.4% above | -5.5% | 12.8% | 66.3% | P/B 2.88x | 2026-12-18 |
 |  | [FIX](../industries/building_construction/FIX/research.md) | building_construction | tailwind | $1,209.93 | 2026-12-17 | $417.53 | **$273.80** | 341.9% above | -15.8% | 36.9% | 79.8% | EV/OE 58.4x | 2026-12-18 |
 

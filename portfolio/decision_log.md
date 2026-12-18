@@ -662,3 +662,17 @@ Format:
   ~$433 June high on the AI selloff, but still priced for the boom.
 - What would prove me wrong: $30B+ revenue at ~30% net margin holding through 2028 (buy toward ~$130).
 - Review on: Q2 FY2027 results (late Jan 2027), China share, MATCH Act. Plain-English doc: https://claude.ai/artifact/DkogNWAV4hJp63TZorHvPs
+
+## 2026-12-18 — HWM — Watch
+- Price: $240.92 (Webull close 2026-12-17)  Buy price: **$58**  Intrinsic value: $90; after 35% MOS $58; 20%-return price $67
+- Thesis: turbine blades and rings (52% of sales), aerospace fasteners, titanium structures, truck wheels; few qualified blade
+  casters (PCC the main rival); end markets airliners 53%, defense 17%, trucks 15%, gas turbines 11%. ROE on start equity 7% (2021)
+  → 33% (2025); net debt $3.9B (~1.2× EBITDA) after the $1.8B CAM fastener deal.
+- Retained test: ~34c per $1 per share (2022–26 est.), passes; company totals 2020–25 show 126c (2020 low base).
+- Why only Watch: adjusted EBITDA margin 21–23% (2020–23) → ~32% (2026 guide). Valued on a normal 27%: owner earnings ~$1.9B vs EV
+  ~$102B (54×); expected return ~−6%/yr at $241, ~+3–4% even if the margin holds. Buybacks at ~$265 are above value.
+- Method: EV/owner earnings; growth 10% then 6%, payout 70%, exit 22×, MOS 35% (medium-high: margin peak risk, 2020 sales −26%,
+  GE+RTX ~22% of sales, Arconic/Grenfell legacy). Numbers from Webull, checked against 8-K Q4 2025 and Q3 2026 (SEC data service
+  blocked from Duet); 2020 split from Arconic, so only 2020 onward is comparable.
+- What would prove me wrong: margins holding 31–32% through a slowdown (buy ~$79), or a Grenfell prosecution / customer re-pricing (lower).
+- Review on: FY2026 results and 10-K (mid-Feb 2027). Plain-English doc: https://claude.ai/artifact/Ho5txw9R8jUQdgHJP5DYw3
