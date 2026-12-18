@@ -92,7 +92,7 @@ below are free for whichever worker runs out first (rule 5).
 | 51h | ~~AVGO~~ | semiconductors | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $135 (intrinsic $224; price $389). Great business (ROE 45% avg, ~44c per $1 of new capital) priced for the AI boom; top 5 customers ~50% of revenue, $57B debt, EU VMware complaint; 40% margin of safety; review on Q1 FY2027 results (Mar 2027) | 2026-12-18 |
 | 51i | NVMI | semiconductors | tailwind | Duet | in progress | Small/mid, best candidate: fab measurement, margin 21–26%, EPS +37%/yr, −48% (filed in industrial_machinery) | 2026-12-18 |
 | 51j | MPWR | semiconductors | tailwind | Duet | in progress | Mid: power chips, ROE 27–36%, EPS +30%/yr; P/E 82, set a watch price | 2026-12-18 |
-| 51k | CAMT | semiconductors | tailwind | Duet | queued | Small/mid: advanced-packaging inspection, ROE 20%, −57% (filed in industrial_machinery) | 2026-12-18 |
+| 51k | CAMT | semiconductors | tailwind | Duet | in progress | Small/mid: advanced-packaging inspection, ROE 20%, −57% (filed in industrial_machinery) | 2026-12-18 |
 | 51l | TER | semiconductors | tailwind | Duet | queued | Mid: chip test equipment + robots, ROE 25–27%, −50% | 2026-12-18 |
 | 51m | CRUS | semiconductors | tailwind | Duet | queued | Small/mid: P/E 14, never a loss; measure Apple dependence | 2026-12-18 |
 | 51n | NVEC | semiconductors | tailwind | Duet | queued | Small: margin 46–57%, no debt, little growth; set a price | 2026-12-18 |
