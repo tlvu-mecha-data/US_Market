@@ -1,0 +1,177 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "POWL"
+name: "Powell Industries, Inc."
+industry: "electrical_equipment"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # the most cyclical name in the industry table: operating margin -5% to 4% in FY2017-22, losses in FY2017-18;
+                           # ~2/3 of backlog is oil & gas/LNG/petrochemical and data centres, both lumpy project markets; FY2026 is a record year
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts (repo file industries/electrical_equipment/data/yearly_2026-12-18.csv), checked against Webull annual statements; Powell 10-K FY2026 (FY ends 30 Sep; filed 2026-11-17), Q4 FY2026 earnings release (8-K ex. 99.1, 2026-11-16); Q4 FY2026 call (Nasdaq transcript) [Reference]; Webull for price"
+notes: "Deep dive 2026-12-18. Record FY2026: orders $2.6B (2.0x book-to-bill), backlog $2.7B, ROE 34% on opening equity, no debt. But margins only lifted from 0-4% to 18-21% after FY2023; valued on through-cycle margins (13-14% operating), not FY2026's 21%. Retained test per share ~45c per $1 (FY2016-26) passes, mostly from the cycle turning. Cash $861M includes ~$400M+ of customer advance payments [Inference] that shrink in a downturn."
+
+market:
+  price: 165.72  # USD per share
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 36.6   # FY2026 diluted weighted average 36.581m (after the 3-for-1 split of 2 Apr 2026); 36.43m outstanding at 30 Sep 2026
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # TODO: need operating lease liabilities from the 10-K notes (new leased plants in FY2026-27; small vs cash)
+  cash: 860.8              # cash and equivalents; no short-term investments at 30 Sep 2026
+  short_term_investments: 0
+  operating_cash_needed: 400 # [Inference] 2% of revenue (25) is far too little here: other current liabilities jumped to $607m (FY2022: $94m),
+                             # mostly customer advance billings on the $2.7B backlog. In a downturn those advances are worked off and cash falls
+                             # (FY2018 cash was $50m). Treat ~$400m as not excess.
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: fiscal years ending 30 September. Revenue, net income, dividends, equity, D&A, capex, SBC from SEC companyfacts (repo CSV),
+# matching Webull's annual statements. buybacks_net: none since FY2016 (treasury stock unchanged at $25.0m).
+# maintenance_capex = D&A [Guess]; FY2024-26 capex above D&A is capacity growth (Jacintoport, new leased plants).
+# other_adjustments = interest income on cash removed after 23% tax (excess cash is taken out of EV):
+#   FY2023 6.4 → -4.9; FY2024 17.3 → -13.3; FY2025 15.7 → -12.1; FY2026 20.1 → -15.4.
+#   FY2026 also had ~150 bp of project close-out gains (~$19m pre-tax) [Reference: Q4 call]; left in the row, handled by normalising.
+history:
+  - year: 2016
+    revenue: 565.2
+    net_income: 15.5
+    dividends: 11.8
+    buybacks_net: 3.7
+    equity_end: 335.3
+    d_and_a: 13.0
+    capex: 3.0
+    sbc: 4.9
+    other_adjustments: 0
+  - year: 2017
+    revenue: 395.9
+    net_income: -9.5
+    dividends: 11.9
+    buybacks_net: 0
+    equity_end: 321.3
+    d_and_a: 12.8
+    capex: 3.6
+    sbc: 2.7
+    other_adjustments: 0
+  - year: 2018
+    revenue: 448.7
+    net_income: -7.2
+    dividends: 11.9
+    buybacks_net: 0
+    equity_end: 301.6
+    d_and_a: 12.9
+    capex: 4.4
+    sbc: 3.2
+    other_adjustments: 0
+  - year: 2019
+    revenue: 517.2
+    net_income: 9.9
+    dividends: 12.0
+    buybacks_net: 0
+    equity_end: 299.2
+    d_and_a: 12.0
+    capex: 4.3
+    sbc: 3.8
+    other_adjustments: 0
+  - year: 2020
+    revenue: 518.5
+    net_income: 16.7
+    dividends: 12.1
+    buybacks_net: 0
+    equity_end: 306.6
+    d_and_a: 10.5
+    capex: 5.2
+    sbc: 3.5
+    other_adjustments: 0
+  - year: 2021
+    revenue: 470.6
+    net_income: 0.6
+    dividends: 12.1
+    buybacks_net: 0
+    equity_end: 301.2
+    d_and_a: 10.3
+    capex: 2.9
+    sbc: 2.6
+    other_adjustments: 0
+  - year: 2022
+    revenue: 532.6
+    net_income: 13.7
+    dividends: 12.2
+    buybacks_net: 0
+    equity_end: 297.2
+    d_and_a: 9.4
+    capex: 2.5
+    sbc: 4.1
+    other_adjustments: 0
+  - year: 2023
+    revenue: 699.3
+    net_income: 54.5
+    dividends: 12.4
+    buybacks_net: 0
+    equity_end: 345.0
+    d_and_a: 8.6
+    capex: 7.8
+    sbc: 4.6
+    other_adjustments: -4.9
+  - year: 2024
+    revenue: 1012.4
+    net_income: 149.8
+    dividends: 12.7
+    buybacks_net: 0
+    equity_end: 483.1
+    d_and_a: 6.9
+    capex: 12.0
+    sbc: 4.7
+    other_adjustments: -13.3
+  - year: 2025
+    revenue: 1104.3
+    net_income: 180.7
+    dividends: 12.9
+    buybacks_net: 0
+    equity_end: 640.8
+    d_and_a: 7.3
+    capex: 13.1
+    sbc: 4.6
+    other_adjustments: -12.1
+  - year: 2026
+    revenue: 1256.2
+    net_income: 221.0
+    dividends: 13.1
+    buybacks_net: 0
+    equity_end: 836.9
+    d_and_a: 8.7
+    capex: 18.5
+    sbc: 6.8
+    other_adjustments: -15.4
+
+assumptions:
+  normalized_owner_earnings: 150  # [Inference] through-cycle, after removing interest income:
+                                  #   normal revenue ~$1.3B (FY2026 level; FY2027 should be higher from the $2.7B backlog, but a downturn
+                                  #   would take it back toward $0.7-1.0B) × 15% operating margin = $195m operating profit × (1 − 23% tax) = $150m;
+                                  #   D&A ≈ maintenance capex. 15% sits between the FY2015-26 revenue-weighted average (~11%) and FY2026's 21%,
+                                  #   giving some credit for a better mix (utility + data centres 50% of revenue vs ~25% before) and pricing.
+                                  # FY2026 actual (ex-interest) ≈ $205m = the peak. Bear (12% margin on $1.1B) ≈ $100m; bull (19% on $1.5B) ≈ $220m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06                # [Inference] through-cycle revenue grew ~6%/yr FY2015-26 ($662m → $1,256m); tailwinds (LNG, grid, data centres)
+                                  # make that a fair mid-cycle rate from a normalised base
+  growth_6_10:                    # blank → 4.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80              # [Inference] little capital needed (capex 1.5% of revenue); most cash can be paid out or kept as cash
+  holding_years: 5
+  exit_ev_oe: 14                  # [Guess] a cyclical project business; below HUBB/ETN
+  target_return: 0.20
+  margin_of_safety: 0.40          # high risk (methodology default for high)
+  buy_price_override:
