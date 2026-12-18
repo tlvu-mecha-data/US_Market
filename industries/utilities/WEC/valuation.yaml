@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WEC"
+name: "WEC Energy Group, Inc."
+industry: "utilities"
+type: financial            # valued like a lender (P/B-ROE, two-stage EPS): growth is funded with new debt and new shares, so EV / owner earnings misleads
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # regulated, A-/Baa1 rated, but ~6x net debt/EBITDA, big data center build, Illinois gas pipe dispute
+tailwind: tailwind
+updated: "2026-12-18"
+source: "SEC EDGAR companyfacts (industries/utilities/data/yearly_2026-12-18.csv); WEC 10-K FY2025; 8-K earnings releases FY2016-FY2025 and Q3 2026 (2026-10-29); 8-K December 2026 investor update; PSCW VLC tariff order (2026-05-21); Webull for price and common equity"
+notes: "Deep dive 2026-12-18. Adjusted ROE on start-of-year common equity rose from 11% (2016) to 14% (2025). Retained test per share 2016-2025 about 19% (narrow fail); return on new common equity about 20%. Price for 20% a year $67-70; buy price $48 (value after 30% margin of safety). Watch."
+
+market:
+  price: 114.16            # USD per share, close 2026-12-17 (Webull)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 329.0  # 328,992,329 shares outstanding at 30 Sep 2026 (10-Q cover)
+
+# history: calendar fiscal years, COMMON shareholders only (WEC has $30.4m preferred stock at a subsidiary).
+#   net_income = GAAP net income attributed to common shareholders (SEC). One-offs NOT removed here, see research.md 4.2:
+#     2015 Integrys deal costs; 2017 +$206.7m tax reform gain; 2023 -$129.8m Illinois disallowance; 2024 -$0.06/share; 2025 -$148.7m Illinois AG settlement
+#   dividends = common dividends paid (SEC)
+#   buybacks_net = shares bought back (mostly to cover employee plans) minus new shares sold for cash (SEC): net buyer of $17-73m a year 2015-2023, net seller in 2024 ($160m) and 2025 ($761m)
+#     The 2015 Integrys deal paid ~$4.0B in new shares (no cash), which the per-share test in research.md captures.
+#   equity_end = common equity (total equity less preferred and noncontrolling interest; Webull, checked to 10-K FY2025 $13,613.6m)
+history:
+  - {year: 2015, revenue: 5926.1, net_income: 640.3, dividends: 455.4, buybacks_net: 44.6, equity_end: 8654.8, d_and_a: 561.8, capex: 1266.2}
+  - {year: 2016, revenue: 7472.3, net_income: 939.0, dividends: 624.9, buybacks_net: 66.4, equity_end: 8929.8, d_and_a: 762.6, capex: 1423.7}
+  - {year: 2017, revenue: 7648.5, net_income: 1203.7, dividends: 656.5, buybacks_net: 40.5, equity_end: 9461.4, d_and_a: 798.6, capex: 1959.5}
+  - {year: 2018, revenue: 7679.5, net_income: 1059.3, dividends: 697.3, buybacks_net: 43.3, equity_end: 9788.9, d_and_a: 845.8, capex: 2417.1}
+  - {year: 2019, revenue: 7523.1, net_income: 1134.0, dividends: 744.5, buybacks_net: 73.1, equity_end: 10113.4, d_and_a: 926.3, capex: 2529.0}
+  - {year: 2020, revenue: 7241.7, net_income: 1199.9, dividends: 798.0, buybacks_net: 55.4, equity_end: 10469.7, d_and_a: 975.9, capex: 2874.3}
+  - {year: 2021, revenue: 8316.0, net_income: 1300.3, dividends: 854.8, buybacks_net: 17.4, equity_end: 10913.2, d_and_a: 1074.3, capex: 2372.7}
+  - {year: 2022, revenue: 9597.4, net_income: 1408.1, dividends: 917.9, buybacks_net: 69.2, equity_end: 11376.9, d_and_a: 1122.6, capex: 2696.9}
+  - {year: 2023, revenue: 8893.0, net_income: 1331.7, dividends: 984.2, buybacks_net: 16.6, equity_end: 11724.2, d_and_a: 1264.2, capex: 2492.9}
+  - {year: 2024, revenue: 8599.9, net_income: 1527.2, dividends: 1056.2, buybacks_net: -160.2, equity_end: 12395.0, d_and_a: 1354.5, capex: 2781.1}
+  - {year: 2025, revenue: 9800.1, net_income: 1557.5, dividends: 1147.8, buybacks_net: -760.6, equity_end: 13613.6, d_and_a: 1478.5, capex: 4398.1}
+
+# ---------------------- financial companies (type: financial) ----------------------
+financial:
+  bvps: 44.30               # [Fact] common equity $14,575.4m at 30 Sep 2026 / 329.0m shares (10-Q). Includes $3,053m goodwill from Integrys
+  sustainable_roe: 0.125    # [Guess] adjusted ROE on start-of-year common equity 11-14% 2016-2025 (13.8% in 2025, ~13.6% 2026E); allowed ROE at the subsidiaries 9.5-10.5%, plus holdco debt. Trimmed for new earnings sharing from 2027 and a tougher Wisconsin/Illinois climate
+  retention: 0.35           # [Fact] 2026 dividend $3.81 vs guided EPS $5.62 → keeps ~32%; payout target 60-70%
+  eps_normalized: 5.62      # [Fact] midpoint of 2026 guidance $5.60-5.64 (8-K 2026-10-29); adjusted 2025 EPS $5.27
+  growth_1_5: 0.08          # [Fact] company targets 7-9%+ from the $5.56 base (8-K Dec 2026); 2027 guidance $5.97-6.07
+  growth_6_10: 0.055        # [Guess] data center build ends ~2031, growth fades toward the 10-year record of 6.5%
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.5              # [Guess] ≈ 17x year-5 EPS. WEC traded at P/B 2.6 and 20-24x earnings in 2025-2026; peers 1.8-2.8x book. 17x allows for higher rates and dilution
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30    # medium risk

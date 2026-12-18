@@ -47,7 +47,7 @@ below are free for whichever worker runs out first (rule 5).
 | 12 | ~~POWL~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $51 (valued on normal 15% margin; price $166) | 2026-12-18 |
 | 13 | ~~NEE~~ | utilities | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $32.50 (20%-a-year price $41); review after Dominion merger orders Jan 2027 | 2026-12-18 |
 | 11 | ~~ETN~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $115 | 2026-12-18 |
-| 14 | WEC | utilities | tailwind | Duet | in progress | Utilities study 2026-12-18: steadiest utility (ROE never below 10.8% in 10 years) | 2026-12-18 |
+| 14 | ~~WEC~~ | utilities | tailwind | Duet | done | Done 2026-12-18: Watch, buy price $48 (20%-a-year price $67–70); review after FY2026 results and the ICC ruling on the Illinois settlement | 2026-12-18 |
 | 15 | ~~ATO~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split; Duet can stop): Watch, buy price $66.14 (price $163) | 2026-12-18 |
 | 16 | ~~AWR~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split): Watch, buy price $32.92 (price $90) | 2026-12-18 |
 | 17 | VRT | electrical_equipment | tailwind | Duet | queued | Mid-size fast grower (data-centre power and cooling), short record; was waiting for HUBB/ETN | 2026-12-18 |

@@ -331,6 +331,20 @@ Format:
 - What would prove me wrong: segment margin holding ≥24% through a data-centre slowdown, and Boyd earning ≥15% on its price.
 - Review on: 2027-02-28 (FY2026 10-K, 2027 guidance, Mobility/Dana close)
 
+## 2026-12-18 — WEC — Watch
+- Price: $114.16 (Webull close 2026-12-17)  Buy price: **$48**  Intrinsic value: $69 (10% required return); 20%-return price $67–70
+- Thesis: Wisconsin-centred regulated electric and gas utility (plus Illinois gas, 60% of ATC, We Power). Adjusted ROE on
+  start-of-year equity rose from 10.9% (2016) to 13.8% (2025); EPS +6.6% a year, DPS +6.8%, 24 straight dividend raises.
+  Data centers (Microsoft, Vantage for OpenAI/Oracle) add 4.9 GW by 2031 under a 15-year tariff that charges them 100% of cost.
+- Why only Watch: returns set by regulators and capped further by earnings sharing from 2027; 18.6c per $1 kept per share
+  2016→2025 (16.6c GAAP company totals; ~20% on new common equity); capex plan $47.5B 2027–31 funded by ~$19B new debt and
+  $5.1–5.5B new shares; net debt 5.9× EBITDA; Illinois pipe cost disputes (2019, 2023, 2026). At $114 (20× 2026 EPS, 2.6× book)
+  ~7–8% a year.
+- Method: P/B–ROE two-stage EPS model (type financial): EPS $5.62, growth 8% then 5.5%, ROE 12.5%, exit 2.5× book, MOS 30%.
+  Dividend cross-check $71.
+- What would prove me wrong: adjusted ROE above 15% for two years without extra equity, or EPS growth above 10% → raise.
+  Wisconsin ROE cut below 9.5%, ICC rejects the Illinois settlement, equity needs above $6B, or a data center cancels → lower.
+- Review on: FY2026 results (late Jan/early Feb 2027); ICC ruling on the Illinois settlement.
 ## 2026-12-18 — ATO, AWR, CEG — Watch (utilities deep dives, US_Market workspace)
 
 - Decision: all three on Watch. Buy prices: ATO $66.14, AWR $32.92, CEG $62.86 (prices 2026-12-17: $162.72, $89.52,
