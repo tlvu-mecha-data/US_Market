@@ -1024,3 +1024,14 @@ Format:
 - Main risk: profit roughly doubled after COVID and has held five years; a slide back to pre-COVID margins would cut value a lot.
 - Numbers: Webull, FY2026 checked against the 8-K of 2026-03-13. Write-up `industries/retail/BKE/research.md`.
 - Plain-English doc: https://claude.ai/artifact/Eg3YYUs9v1gW2aHrpCgDKT
+
+## 2026-12-18 — INGR — Watch
+- Price: $84.42 (Webull close 2026-12-17)  Buy price: **$51**  Intrinsic value: $111 (standalone); after 40% MOS $66; 20%-return price $51
+- Thesis: starches, sweeteners and texture ingredients from corn; steadier than crop processors (net margin 7–10%, ROE 18–20% in 2023–25);
+  EPS +6%/yr 2016–25 with shares cut 74m → 62m.
+- Fails the 20-cent test over 10 years: 17c per $1 kept 2016–25, ~9c on 2026 earnings (42c on 2020–25 only because 2020 was a COVID low).
+- Issues: Argo (largest US sweetener plant) production failures and an April 2026 thermal event; US/Canada profit −44% YTD; 2026 adjusted
+  EPS guide cut twice to $9.25–9.70. Pending all-cash Tate & Lyle buy (~$5.0B EV, close H2 2027) takes net debt to ~3x EBITDA. Risk high, MOS 40%.
+- Method: EV/owner earnings, normal OE $560m unlevered, growth 3%, exit 11x (today 11.2x). Expected ~9%/yr at $84.42.
+- What would prove me wrong: Argo fixed with US margins back to 2025 and Tate & Lyle closing cleanly with debt at 2.5x by 2029 → medium risk, buy ~$58–60.
+- Review on: Q4 2026 results (Feb 2027), antitrust rulings, or price under ~$60. Numbers: Webull, checked vs 8-K Q3 2026. Plain-English doc: https://claude.ai/artifact/G2REU4fGxkYqH3nkj7QtPi

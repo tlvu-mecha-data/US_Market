@@ -1,0 +1,167 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "INGR"
+name: "Ingredion Inc"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Argo plant (largest US sweetener plant) failures in 2026; pending ~$5.0B Tate & Lyle buy (close H2 2027) lifts net debt to ~3x EBITDA; fails the 20-cent test over 10 years
+tailwind: headwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly to Q3 2026 (scripts blocked from sec.gov); checked against Ingredion's Q3 2026 8-K earnings release (Exhibit 99, read on sec.gov): Q3 sales $1,792m, reported EPS $2.23, debt $1,775m, cash $993m all match; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). 2026 outlook cut twice: adjusted EPS $9.25-9.70 (reported $8.04-8.49) vs 2025 $11.18 reported. Tate & Lyle: 595p cash, EV ~GBP3.7B (~$5.0B), shareholders approved 2026-07-28, waiting on antitrust; $130m synergies by end-2030."
+
+market:
+  price: 84.42             # close 2026-12-17 (Webull pre_close); 85.21 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 63.3   # 62.3m outstanding at 30 Sep 2026 (Webull) plus ~1m options/units; Q3 diluted average 63.7m
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), before Tate & Lyle"
+  short_term_debt: 533
+  long_term_debt: 1242
+  lease_liabilities: 0     # TODO: need operating lease liability from the 10-K (likely ~$150-250m, ~3% of EV)
+  cash: 989
+  short_term_investments: 4
+  operating_cash_needed: 145 # ~2% of revenue
+  minority_interest: 0     # Webull shows 0 at Q3 2026 (Pakistan stake sold)
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = -(net stock issued/retired). interest = net non-operating interest.
+# 2018 buyback includes a large accelerated repurchase. 2021 net income includes ~$387m pre-tax impairment/restructuring.
+# sbc: TODO from 10-K (roughly $30-45m a year); already a cost inside net income.
+history:
+  - year: 2016
+    revenue: 5704
+    net_income: 485
+    dividends: 141
+    buybacks_net: -21
+    equity_end: 2565
+    d_and_a: 196
+    capex: 284
+    sbc:
+    interest_expense: 66
+    other_adjustments: 0
+  - year: 2017
+    revenue: 6244
+    net_income: 519
+    dividends: 165
+    buybacks_net: 114
+    equity_end: 2891
+    d_and_a: 209
+    capex: 314
+    sbc:
+    interest_expense: 73
+    other_adjustments: 0
+  - year: 2018
+    revenue: 6289
+    net_income: 443
+    dividends: 182
+    buybacks_net: 656
+    equity_end: 2388
+    d_and_a: 247
+    capex: 350
+    sbc:
+    interest_expense: 86
+    other_adjustments: 0
+  - year: 2019
+    revenue: 6209
+    net_income: 413
+    dividends: 174
+    buybacks_net: -66
+    equity_end: 2720
+    d_and_a: 220
+    capex: 328
+    sbc:
+    interest_expense: 81
+    other_adjustments: 0
+  - year: 2020
+    revenue: 5987
+    net_income: 348
+    dividends: 178
+    buybacks_net: -4
+    equity_end: 2951
+    d_and_a: 213
+    capex: 340
+    sbc:
+    interest_expense: 76
+    other_adjustments: 0
+  - year: 2021
+    revenue: 6894
+    net_income: 117
+    dividends: 184
+    buybacks_net: 49
+    equity_end: 3100
+    d_and_a: 220
+    capex: 300
+    sbc:
+    interest_expense: 74
+    other_adjustments: 0
+  - year: 2022
+    revenue: 7946
+    net_income: 492
+    dividends: 181
+    buybacks_net: 103
+    equity_end: 3147
+    d_and_a: 215
+    capex: 300
+    sbc:
+    interest_expense: 99
+    other_adjustments: 0
+  - year: 2023
+    revenue: 8160
+    net_income: 643
+    dividends: 194
+    buybacks_net: 81
+    equity_end: 3538
+    d_and_a: 219
+    capex: 316
+    sbc:
+    interest_expense: 114
+    other_adjustments: 0
+  - year: 2024
+    revenue: 7430
+    net_income: 647
+    dividends: 210
+    buybacks_net: 170
+    equity_end: 3804
+    d_and_a: 214
+    capex: 301
+    sbc:
+    interest_expense: 39
+    other_adjustments: 0
+  - year: 2025
+    revenue: 7219
+    net_income: 729
+    dividends: 211
+    buybacks_net: 236
+    equity_end: 4274
+    d_and_a: 222
+    capex: 433
+    sbc:
+    interest_expense: 37
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 560   # UNLEVERED, standalone (before Tate & Lyle). Built in research.md section 6:
+                                   # mid-cycle net income ~$620m (2026 adjusted ~$610m is a weak year, 2023-25 avg $673m),
+                                   # minus ~$80m of maintenance capex above D&A (capex ~$300m+ vs D&A ~$220m),
+                                   # plus ~$25m after-tax net interest. SBC included.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03                 # [Guess] 10-year net income growth ~4.5%/yr incl. inflation; headwind industry, Argo recovery
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Inference] dividends ~$210m + buybacks $100-240m = 45-65% of net income; buybacks likely pause after the deal
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] near today's ~11x; below would be harsh for a steady ingredients maker
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk (deal debt, plant problems)
+  buy_price_override:
