@@ -14,6 +14,19 @@ Format:
 - Review on: YYYY-MM-DD
 ```
 
+## 2026-12-18 — TSCO — Watch
+- Price: $35.70 (Webull close 2026-12-17)  Buy price: **$18.91**  Intrinsic value: $32.52; after 30% MOS $22.76; 20%-return price $18.91
+- Thesis: biggest US rural lifestyle chain (2,486 Tractor Supply + 135 Petsense stores); mostly repeat needs (pet and animal
+  food, feed, fencing, propane); never a loss, op margin 8.9–10.3% 2016–25; sales +9.6%/yr, EPS +13.6%/yr (split-adjusted).
+- Why only Watch: profit flat since 2022 and falling in 2026 (guide cut in July to EPS $1.78–1.88 GAAP vs $2.06 in 2025);
+  normal unlevered OE ~$1.1B vs EV ~$20.9B = 19×; expected ~6.6% a year at $35.70 (exit 16×).
+- Retained test: 24c per $1 on capital 2016–25 (pass) but ~6c since 2021 and 10–16c counting buybacks as kept (fail).
+  ROE 48–54% is flattered by $4.5B of buybacks since 2016.
+- Risks (medium, 30% MOS): weak comps and discretionary spending, freight/fuel, price cuts, Amazon/Walmart rural delivery,
+  tariffs; Petsense failure (75 closures, goodwill impairment); VIP Petcare and Allivet unproven. No honesty issues found.
+- Review on: Q4 2026 results (late Jan 2027), or a price toward $23.
+- Plain-English doc: https://claude.ai/artifact/Sspjj56afX5UauCMSja6Wz
+
 ## 2026-12-18 — CP — Watch
 - Price: $87.98 (Webull close 2026-12-17)  Buy price: **$27.63**  Intrinsic value: $42; after 30% MOS $29; 20%-return price $27.63
 - Thesis: only railroad joining Canada, the US and Mexico (CPKC); core operating ratio 59.9% in 2025, revenue doubled with KCS;
