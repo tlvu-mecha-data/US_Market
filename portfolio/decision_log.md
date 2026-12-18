@@ -760,3 +760,17 @@ Format:
 - Review on: board investigation findings, Q4 FY2027 results and 10-K (late Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/Jvjf5WKQfmdJ18f2eFcDYf
 
+
+## 2026-12-18 — TXN — Watch
+- Price: $288.60 (Webull 2026-12-18 intraday; close 2026-12-17 $290.88)  Buy price: **$100**  Intrinsic value: $144; after 30% MOS $100; 20%-return price $107
+- Thesis: largest analog chip maker with its own low-cost fabs; net margin 25–44% every year 2016–26E, never a loss; ROE on start
+  equity 28–85% (5y avg 44%); dividend raised every year; returns ~89% of net income.
+- Why only Watch: 2026 is a restocking boom (Q3 revenue +28%, industrial +40%); valued on normal OE ~$7.2B ($21B × 33% +
+  interest) = EV/OE 38×. Expected return about −2% a year at $289.
+- Retained test: 74c per $1 over 2016→2026E (pass) but ~11c over 2021→2026E (fail): the $19.7B 300 mm fab build (2021–25, also
+  funded by ~$7B new debt and CHIPS money) has not paid off yet; needs ~$11B net income (~$30B revenue) to earn 20c.
+- Risk medium (30% MOS): China ~20% of sales with an open Chinese anti-dumping probe on US-made analog chips (no ruling found);
+  cycle; fab payback.
+- What would prove me wrong: if $24B at 37% is the new normal (OE ~$9.1B), the 20%-price is still only ~$138.
+- Review on: Q4 2026 results and 2027 capex guide (late Jan 2027); any Chinese anti-dumping ruling.
+- Plain-English doc: https://claude.ai/artifact/4QmriYaZ2FFgW3uF8Xfa1e

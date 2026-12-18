@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions. Fiscal year = calendar year.
+
+ticker: "TXN"
+name: "Texas Instruments"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # best analog franchise and own low-cost 300 mm fabs, but cyclical (inventory booms and busts), ~20% China with an open Chinese anti-dumping probe on US-made analog chips, fab build not yet earning its keep
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 checked against TI's earnings release (2026-10-21); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). FY2026 = Q1-Q3 actual + Q4 guide midpoint (revenue $6.05B, EPS $2.62). Q3 2026: revenue $6,055M (+28% y/y), net income $2,425M, EPS $2.62, operating margin 47.5%. TTM capex $2.6B vs $5.1B peak in 2023; TTM CHIPS Act proceeds $1.1B plus $0.5B investment tax credit."
+
+market:
+  price: 288.60            # Webull, 2026-12-18 intraday (close 2026-12-17 $290.88)
+  price_date: "2026-12-18"
+  price_source: "Webull"
+  diluted_shares_m: 921    # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 650
+  long_term_debt: 12905
+  lease_liabilities: 0
+  cash: 4211
+  short_term_investments: 3931
+  operating_cash_needed: 1500   # [Inference] kept back for working capital
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Buybacks = net stock issued/retired (negative = net issuance). SBC already inside net income.
+# FY2026 is an estimate: Q1-Q3 actual plus the Q4 guide midpoint; balance sheet figure is Q3 2026.
+history:
+  - {year: 2016, revenue: 13370, net_income: 3595, dividends: 1646, buybacks_net: 1660, equity_end: 10473, d_and_a: 955, capex: 531, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 14961, net_income: 3682, dividends: 2104, buybacks_net: 2073, equity_end: 10337, d_and_a: 904, capex: 695, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 15784, net_income: 5580, dividends: 2555, buybacks_net: 4727, equity_end: 8994, d_and_a: 954, capex: 1131, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 14383, net_income: 5017, dividends: 3008, buybacks_net: 2421, equity_end: 8907, d_and_a: 1050, capex: 847, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 14461, net_income: 5595, dividends: 3426, buybacks_net: 2083, equity_end: 9187, d_and_a: 992, capex: 649, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 18344, net_income: 7769, dividends: 3886, buybacks_net: 150, equity_end: 13333, d_and_a: 954, capex: 2462, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 20028, net_income: 8749, dividends: 4297, buybacks_net: 3374, equity_end: 14577, d_and_a: 979, capex: 2797, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 17519, net_income: 6510, dividends: 4557, buybacks_net: 30, equity_end: 16897, d_and_a: 1238, capex: 5071, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 15641, net_income: 4799, dividends: 4795, buybacks_net: 412, equity_end: 16903, d_and_a: 1580, capex: 4820, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 17682, net_income: 5001, dividends: 4999, buybacks_net: 1077, equity_end: 16273, d_and_a: 1999, capex: 4550, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 22393, net_income: 8363, dividends: 5185, buybacks_net: -537, equity_end: 19185, d_and_a: 2280, capex: 2200, sbc: 0, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7175  # UNLEVERED. Normal revenue ~$21B (10-year trend ~5%/yr from $13.4B in 2016; 2022 peak $20.0B,
+                                   # 2026E $22.4B, Q3-Q4 2026 run rate ~$24B in an industrial restocking boom) x 33% net margin
+                                   # (10-year average 34.7%, trimmed because depreciation of the new fabs is now ~10% of revenue)
+                                   # = $6,930M, plus ~$245M after-tax net interest cost (debt is in EV). Capex is falling to about
+                                   # depreciation (~$2.2-2.6B), so OE ~ net income. Built in research.md section 6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.13
+  growth_1_5: 0.07                 # [Guess] analog market ~5-6%/yr + share gains from 300 mm cost edge + buybacks; revenue CAGR 5.3%/yr 2016-26
+  growth_6_10: 0.05
+  terminal_growth: 0.035
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact] TI hands back ~all free cash; FCF was 98-127% of net income 2016-20 before the fab build
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] TI traded at ~18-30x earnings over the decade
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
