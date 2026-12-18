@@ -1,0 +1,130 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WINA"
+name: "Winmark Corporation"
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # tiny royalty franchisor, ~no capital needed, modest debt; but growth slow, marketing push unproven, options dilution
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); FY2025 royalties, revenue, net income, EPS, debt checked against the 8-K year-end release 2026-02-18 (Business Wire); Q3 2026 against the 8-K release 2026-10-14; store counts and royalties by brand from the FY2023 10-K (sec.gov); Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends late December. Equity has been negative since 2020 because of buybacks and special dividends paid partly with borrowed money, so ROE on equity is meaningless; quality judged on operating capital (negative: franchisees prepay fees). Nov 2026: $1.02 regular + $4.00 special dividend, ex 2026-11-10, paid 2026-12-01 (~$17.9m), so cash after the payment ~$10m. Leasing business (pre-2021) wound down; small leasing income left (FY2025 $2.6m incl. a $2.2m litigation settlement)."
+
+market:
+  price: 245.41            # USD per share, close 2026-12-17 (Webull pre_close; 247.93 intraday 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 3.686  # Q3 2026 diluted weighted average (Webull); 3.559m shares outstanding
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026), cash reduced for the Dec 1 dividend"
+  short_term_debt: 0
+  long_term_debt: 60.0     # $30m line of credit/term loan + $30m senior notes (8-K Q3 2026)
+  lease_liabilities: 0     # office lease small; already a cost
+  cash: 10.1               # $28.0m at Q3 minus ~$17.9m dividend paid 2026-12-01
+  short_term_investments: 0
+  operating_cash_needed: 2 # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - year: 2019
+    revenue: 73.299
+    net_income: 32.149
+    dividends: 3.449
+    buybacks_net: 13.110
+    equity_end: 12.448
+    d_and_a: 0.400
+    capex: 0.400           # reported 9.2 includes leasing-business equipment and HQ purchase; franchise capex ~D&A
+    sbc:
+    interest_expense: 1.706
+    other_adjustments: 0
+  - year: 2020
+    revenue: 66.062
+    net_income: 29.823
+    dividends: 14.231
+    buybacks_net: 40.735
+    equity_end: -11.379
+    d_and_a: 0.485
+    capex: 0.485           # reported 4.2 includes leasing equipment
+    sbc:
+    interest_expense: 1.738
+    other_adjustments: 0
+  - year: 2021
+    revenue: 78.216
+    net_income: 39.920
+    dividends: 33.163
+    buybacks_net: 35.898
+    equity_end: -39.083
+    d_and_a: 0.431
+    capex: 0.283
+    sbc:
+    interest_expense: 1.389
+    other_adjustments: 0
+  - year: 2022
+    revenue: 81.411
+    net_income: 39.425
+    dividends: 19.258
+    buybacks_net: 44.368
+    equity_end: -61.632
+    d_and_a: 0.603
+    capex: 3.670           # 0.139 capex + 3.531 other investing (intangible assets appear the same year)
+    sbc:
+    interest_expense: 2.723
+    other_adjustments: 0
+  - year: 2023
+    revenue: 83.244
+    net_income: 40.178
+    dividends: 43.664
+    buybacks_net: -4.010    # option exercises brought in more than buybacks
+    equity_end: -59.156
+    d_and_a: 0.773
+    capex: 0.384
+    sbc:
+    interest_expense: 3.049
+    other_adjustments: 0
+  - year: 2024
+    revenue: 81.289
+    net_income: 39.954
+    dividends: 38.866
+    buybacks_net: -5.034
+    equity_end: -51.046
+    d_and_a: 0.799
+    capex: 0.195
+    sbc:
+    interest_expense: 2.851
+    other_adjustments: 0
+  - year: 2025
+    revenue: 86.056
+    net_income: 41.654
+    dividends: 49.113
+    buybacks_net: -2.539
+    equity_end: -53.682
+    d_and_a: 0.747
+    capex: 0.192
+    sbc:
+    interest_expense: 2.416
+    other_adjustments: -1.7  # ~$2.2m pre-tax leasing litigation settlement in 2025, after tax
+
+assumptions:
+  normalized_owner_earnings: 41.5 # UNLEVERED. Operating income FY2025 $54.6m, TTM to Q3 2026 $54.8m; less ~$1.7m one-off leasing
+                                  # settlement -> ~$53m; D&A ~= capex (~$0.75m); 21.6% tax (FY2025) -> ~$41.5m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.216
+  growth_1_5: 0.05                # [Guess] royalties +5.9%/yr 2021-25 (stores ~+2%/yr, rest price and same-store sales);
+                                  # 9 months 2026 +6.5%, but SG&A rising with the new marketing push; operating income only +1.6%/yr 2021-25
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0               # [Fact pattern] pays out ~100% (dividends + specials + buybacks), needs no capital
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] traded ~30-40x in 2023-early 2026, ~23x now; assume no re-rating back up
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
