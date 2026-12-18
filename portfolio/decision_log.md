@@ -980,3 +980,15 @@ Format:
 - Too hard: Hub Group (accounting restatement, Nasdaq delisting notice [Reference]), airlines, truckload carriers, ArcBest, car rental.
 - Numbers: Webull FY2016–FY2025 (SEC blocked from Duet); news items marked [Reference] in `industries/transportation/_industry.md`.
 - Plain-English doc: https://claude.ai/artifact/LqFxYaxCsREQdWfpXhEaLT
+
+## 2026-12-18 — UNP — Watch
+- Price: $278.78 (Webull close 2026-12-17)  Buy price: **$87**  Intrinsic value: $136 (standalone); after 35% MOS $88; 20%-return price $87
+- Thesis: western rail duopoly with BNSF; operating margin 37–41% every year 2017–25, best US railroad; Q3 2026 revenue +15%, EPS +16%.
+- Fails the 20-cent test: 9c per $1 kept 2016–25 (15c per share, helped by buybacks and the 2018 tax cut). ROE 42% is inflated by
+  ~$50B of buybacks and debt doubling to $31.8B; company ROIC 16.3%.
+- Norfolk Southern purchase (1 UNP share + $88.82 cash per NSC share, ~$85B EV): debt to ~$67B, shares 594m → ~819m, EPS −9% before
+  synergies, ~flat with $1B cost synergies, +12% with all $2.75B [Inference]. STB final briefs due 2027-05-28; NSC trades 17% below
+  deal value (market doubt). MOS raised to 35%.
+- Method: EV/owner earnings, normal OE $6.2B, growth 6% then 4.5%, reinvest at 15%, exit 20x (today 31x). Expected ~0%/yr at $278.78.
+- What would prove me wrong: deal blocked and buybacks resume with 8–10% earnings growth; or deal closes with synergies and no service crisis.
+- Review on: STB decision (mid-2027) or price under ~$150. Numbers: Webull, checked vs 8-K FY2025. Plain-English doc: https://claude.ai/artifact/RawfLzD2wSp7CCjCCtb24J
