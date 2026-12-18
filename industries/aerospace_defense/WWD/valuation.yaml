@@ -1,0 +1,111 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WWD"
+name: "Woodward, Inc."
+industry: "aerospace_defense"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # good niche franchise and clean books, but FY2026 margins and aftermarket are at a boom, capex peak, leverage rising for buybacks; MOS 30%
+tailwind: tailwind
+updated: "2026-12-18"
+source: "Woodward 8-K Q4 FY2026 earnings release (Exhibit 99.1, Nov 2026) for FY2026 segments, cash flow, debt and FY2027 guidance; Webull annual statements FY2017-FY2026 (FY2026 totals match the 8-K: sales $4,356.9m, net earnings $580.0m, EPS $9.49, CFO $645.6m, capex $318.9m, debt $1,422m). Capex plans from the Q4 FY2025 call transcript (Motley Fool) and a Q4 FY2026 summary (247wallst) = Reference. SEC EDGAR companyfacts not used from the Duet workspace."
+notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 30 September. Filed by SIC code in electrical_equipment; studied here with aerospace peers."
+
+market:
+  price: 361.25            # USD per share, WWD close 2026-12-17 (Webull pre_close)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 60.0   # FY2027 guidance ~60m; FY2026 weighted diluted 61.1m; 58.2m outstanding (Webull, Dec 2026) plus options
+
+# ---------------------- operating companies ----------------------
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 269     # notes / short-term borrowings (Webull); total debt $1,422m per 8-K
+  long_term_debt: 1153     # remaining debt incl. current portion and finance leases
+  lease_liabilities: 0     # TODO: need operating lease liability from the 10-K FY2026 lease note
+  cash: 522
+  short_term_investments: 0
+  operating_cash_needed: 87     # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements (FY2026 checked against the 8-K Q4 FY2026). buybacks_net = net stock repurchased less issued.
+history:
+  - year: 2022
+    revenue: 2383
+    net_income: 172
+    dividends: 45
+    buybacks_net: 463
+    equity_end: 1901
+    d_and_a: 121
+    capex: 53
+    sbc:
+    interest_expense: 27
+    other_adjustments: 0
+  - year: 2023
+    revenue: 2915
+    net_income: 232
+    dividends: 51
+    buybacks_net: 76
+    equity_end: 2071
+    d_and_a: 120
+    capex: 77
+    sbc:
+    interest_expense: 35
+    other_adjustments: 0
+  - year: 2024
+    revenue: 3324
+    net_income: 373
+    dividends: 58
+    buybacks_net: 301
+    equity_end: 2176
+    d_and_a: 116
+    capex: 96
+    sbc:
+    interest_expense: 37
+    other_adjustments: 0
+  - year: 2025
+    revenue: 3567
+    net_income: 442
+    dividends: 65
+    buybacks_net: 68
+    equity_end: 2566
+    d_and_a: 113
+    capex: 131
+    sbc:
+    interest_expense: 35
+    other_adjustments: -21  # product rationalization gain (8-K FY2025 special items)
+  - year: 2026
+    revenue: 4357
+    net_income: 580
+    dividends: 74
+    buybacks_net: 651
+    equity_end: 2440
+    d_and_a: 122
+    capex: 319           # ~$130m+ of it is the new Spartanburg campus (growth, not maintenance)
+    sbc:
+    interest_expense: 43
+    other_adjustments: 18  # restructuring $23.5m pre-tax added back, after tax
+
+assumptions:
+  normalized_owner_earnings: 510   # UNLEVERED. Built in research.md §6: FY2026 sales $4,357m x normal operating margin 15%
+                                   # (10-yr average 12.0%, FY2026 16.6% GAAP / ~17% adjusted; mix and pricing have improved, so
+                                   # normal is set above the old average but below the boom) = $654m x (1 - 22% tax) = $510m.
+                                   # Maintenance capex ~ depreciation (~$120m); SBC inside operating income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.09                 # [Guess] FY2027 guide +6-10% sales; Airbus/Boeing rate increases, LEAP/GTF repair, A350 spoilers
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # [Inference] most OE goes to dividends and buybacks; capex peak counted as growth
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] good aerospace component maker multiple on normal OE
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

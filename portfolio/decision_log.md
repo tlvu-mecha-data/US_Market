@@ -701,3 +701,15 @@ Format:
 - What would prove me wrong: unit growth near 8–10% with price rises intact, or cash put into deals at ~2x sales (buy toward ~$55).
 - Review on: FY2026 results and 2027 guidance (late Feb 2027), FDA reinspection, B. Braun handover.
 - Plain-English doc: https://claude.ai/artifact/YDg5kLBR5h25gt71Qsj9xh
+
+## 2026-12-18 — WWD — Watch
+- Price: $361.25 (Webull close 2026-12-17)  Buy price: **$112**  Intrinsic value: $161; after 30% margin $112; 20%-return price $125 (bear ~$128, bull ~$185)
+- Thesis: sole-source fuel systems, actuators and flight controls on long-lived engine and aircraft programs (LEAP, GTF, A350),
+  plus repairs and spares (25% of sales) and industrial turbine/engine controls. FY2026 sales $4,357m (+22%), op. margin 16.6%
+  (record; 10-yr average 12%), EPS $9.49. ROE on start equity 18–23% FY2024–26 but 8–17% before. Retained test ~18c per share
+  FY2018–26: warning.
+- Method: EV/owner earnings on a normal 15% margin (~$510m unlevered); growth 9% then 6%, payout 80%, exit 22×, MOS 30% (medium:
+  boom-time services growth partly tariff pre-buying, capex peak for Spartanburg, debt doubled to $1.42B for $708m of buybacks).
+  FY2026 from the 8-K Q4 FY2026 release; FY2017–25 Webull; capex detail from call transcript/news (reference).
+- What would prove me wrong: 17%+ margins holding through a downturn (buy ~$130).
+- Review on: FY2026 10-K details, December 2026 investor day targets, Q1 FY2027 results (early Feb 2027). Plain-English doc: https://claude.ai/artifact/MxecQ95bnuDVbhLWD78QbM
