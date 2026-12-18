@@ -139,7 +139,7 @@ below are free for whichever worker runs out first (rule 5).
 | 63a | GWW | business_services | neutral | Duet | to do | Best returns: ROE 66%, 51c per $1 kept, Zoro/MonotaRO online arm; 35x normal EPS; rough buy ~$493 vs $1,401.25 | 2026-12-18 |
 | 63b | FAST | business_services | neutral | Duet | to do | Steadiest: net margin 14.8-15.7% every year, onsite/vending lock-in, little debt; 44x; rough buy ~$15 vs $51.84 | 2026-12-18 |
 | 63c | FERG | business_services | neutral | Duet | to do | Biggest US plumbing/HVAC/water distributor, 56c per $1 kept 5y; rough buy ~$110 vs $239.01 | 2026-12-18 |
-| 63d | POOL | business_services | neutral | Duet | to do | Pool supply niche leader, own brands; new CEO, soft new-pool demand, 11c kept 5y; closest big name, rough buy ~$129 vs $199.25 | 2026-12-18 |
+| 63d | POOL | business_services | neutral | Duet | in progress | Pool supply niche leader, own brands; new CEO, soft new-pool demand, 11c kept 5y; closest big name, rough buy ~$129 vs $199.25 | 2026-12-18 |
 | 63e | AIT | business_services | neutral | Duet | to do | Bearings, fluid power, automation; ROE 26%, 28c; FY2027 guide EPS $11.65-12.15; rough buy ~$117 vs $290.40 | 2026-12-18 |
 | 63f | WCC | business_services | neutral | Duet | to do | Electrical and data-centre networking; thin 3% margin, debt; 32c 5y; rough buy ~$117 vs $314.74 before debt | 2026-12-18 |
 | 63g | MSM | business_services | neutral | Duet | to do | MRO for factories; ROE falling, kept-$1 test ~2c (fails); fixable or too hard?; rough buy ~$45 vs $115.16 | 2026-12-18 |
