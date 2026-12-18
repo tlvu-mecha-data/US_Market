@@ -135,6 +135,7 @@ below are free for whichever worker runs out first (rule 5).
 | 62i | BOOT | retail | neutral | Duet | in progress | Small/mid: EPS +34%/yr, little debt, P/E 17; western-fashion risk | 2026-12-18 |
 | 62j | ~~BKE~~ | retail | neutral | Duet | done | Done 2026-12-18: Watch, buy price $35 ($39.81 close 2026-12-17, ~15.6%/yr now); pays out ~100%, no debt; risk: post-COVID margins | 2026-12-18 |
 | 62k | WINA | retail | neutral | Duet | in progress | Small: royalty franchisor (resale stores), ~50% margins; set a price | 2026-12-18 |
+| 63 | (industry study) | business_services: industrial and specialty distribution only (FAST, GWW, MSM, AIT, CNM, FERG, SITE, POOL, WCC, DSGR, GIC, DXPE and others; WSO done in building_construction) | neutral | Duet | in progress | Duet claimed 2026-12-18: study, then about 10 picks for deep dives. Waste, staffing and the rest of business_services stay unowned | 2026-12-18 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
