@@ -54,7 +54,7 @@ below are free for whichever worker runs out first (rule 5).
 | 18 | ~~CEG~~ | utilities | tailwind | US_Market | done | Done 2026-12-18 by US_Market (finished before the split): Watch, buy price $62.86 on normalised EPS (price $268) | 2026-12-18 |
 | 18a | ~~NJR~~ | utilities | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $27.10 (price $51; best expected return of the utilities, ~10%/yr) | 2026-12-18 |
 | 18b | ~~IDA~~ | utilities | tailwind | US_Market | done | Done 2026-12-18: Watch, buy price $50.25 (price $136) | 2026-12-18 |
-| 19 | (industry study) | aerospace_defense | tailwind | Duet | queued | Long-lived engine and parts aftermarket, rising defense budgets. Study replaces rows 20–26 with its own picks | 2026-12-18 |
+| 19 | (industry study) | aerospace_defense | tailwind | Duet | in progress | Long-lived engine and parts aftermarket, rising defense budgets. Study replaces rows 20–26 with its own picks | 2026-12-18 |
 | 20 | GE | aerospace_defense | tailwind | Duet | queued | Provisional, big name: GE Aerospace, jet engines with decades of service revenue | 2026-12-18 |
 | 21 | RTX | aerospace_defense | tailwind | Duet | queued | Provisional, big name: Pratt & Whitney engines, Collins parts, Raytheon missiles | 2026-12-18 |
 | 22 | LMT | aerospace_defense | tailwind | Duet | queued | Provisional, big name: largest defense contractor | 2026-12-18 |
