@@ -172,7 +172,7 @@ below are free for whichever worker runs out first (rule 5).
 | 65j | ADUS | healthcare_services | neutral | Duet | to do | Small: home care, EPS 2.5x since 2020, low debt; ROE ~10% (goodwill), Medicaid-heavy; ~44% fall needed | 2026-12-18 |
 | 67 | ~~(industry study)~~ | materials: chemicals only (specialty chemicals, industrial gases, coatings; packaging, metals and mining stay unowned) | headwind | Duet | done | Done 2026-12-18: headwind for commodity chemicals (too hard), neutral for gases and best specialty/coatings. Picks below; none near a buy price (NEU ~8%/yr, RPM ~7%/yr closest). Study: `industries/materials/_chemicals.md` | 2026-12-18 |
 | 67a | LIN | materials | neutral | Duet | to do | Biggest, best-run gas company; contracts + local density; rough 20% price ~$133 vs $492 | 2026-12-18 |
-| 67b | SHW | materials | headwind | Duet | to do | Store-network moat, ROE 50%+; kept test weak (~9c), soft demand; rough ~$91 vs $337 | 2026-12-18 |
+| 67b | SHW | materials | headwind | Duet | in progress | Store-network moat, ROE 50%+; kept test weak (~9c), soft demand; rough ~$91 vs $337 | 2026-12-18 |
 | 67c | ECL | materials | headwind | Duet | to do | Cleaning/water programs with service, sticky; 41x; rough ~$71 vs $299 | 2026-12-18 |
 | 67d | APD | materials | neutral | Duet | to do | Gas moat, but ~$3.2B FY2026 project exit charges; adj. EPS $13.45; rough ~$94 vs $289 | 2026-12-18 |
 | 67e | ~~RPM~~ | materials | headwind | Duet | done | Done 2026-12-18: Watch, buy price $39.86 ($98.88 close Dec 17); ~3.7%/yr; fails 20c test (10–12c 2021–26, ~15c over 10 yrs); growth leans on bolt-on deals, FCF lags profit, construction soft; 2020 SEC $2M disclosure penalty (old). `industries/materials/RPM/` | 2026-12-18 |
