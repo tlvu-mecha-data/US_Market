@@ -15,7 +15,7 @@ electrical_equipment: {status: done, wind: tailwind, updated: '2026-12-18', best
 it_services: {status: done, wind: neutral, updated: "2026-12-18", best: [ACN, CTSH, LDOS], suggested: [CTSH, ACN]}
 banks: {status: done, wind: neutral, updated: "2026-12-19", best: [JPM, SFBS, CBSH, FFIN], suggested: [SFBS, CBSH]}
 insurance: {status: done, wind: neutral, updated: "2026-12-18", best: [ACGL, KNSL, PGR], suggested: [ESNT, MTG, NMIH, RDN]}
-asset_managers_brokers: {status: in_progress, wind: neutral, updated: null, best: null, suggested: []}
+asset_managers_brokers: {status: done, wind: neutral, updated: "2026-12-19", best: [IBKR, BLK, SCHW, SEIC], suggested: [TROW, FHI]}
 pharma_biotech: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 healthcare_services: {status: done, wind: neutral, updated: '2026-12-18', best: ENSG, suggested: [UNH, CI, MCK, HCA, DGX, UHS, DVA, ENSG, EHC, ADUS]}  # Duet study incl. labs DGX, LH (listed under life_science_tools); later: ELV, COR, CAH, LH, CHE, OPCH; too hard: HUM, CNC, MOH, CVS, PACS, ACHC, CYH; numbers from Webull, check in 10-K
 life_science_tools: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}

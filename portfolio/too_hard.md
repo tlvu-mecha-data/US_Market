@@ -164,3 +164,9 @@ by the screening code; move one here when a person has looked at it.
 | ZION | banks | 2026-12-19 | bank gate 1 | 2023 deposit run, unrealised bond losses. Details: `industries/banks/_industry.md`. | Bond losses mostly gone |
 | WAL | banks | 2026-12-19 | bank gate 1 | 2023 deposit run; large uninsured and mortgage-warehouse deposits. Details: `industries/banks/_industry.md`. | Deposit mix closer to peers |
 | FLG | banks | 2026-12-19 | bank gate 1 | Flagstar (ex-NYCB): losses 2024-25, office/rent-regulated property loans. Details: `industries/banks/_industry.md`. | Two profitable years |
+| APO | asset_managers_brokers | 2026-12-19 | unpredictable earnings | GAAP loss TTM; Athene annuity balance sheet hard to see through (SEC data, Webull). Details: `industries/asset_managers_brokers/_industry.md`. | Two clean years |
+| IVZ | asset_managers_brokers | 2026-12-19 | unpredictable earnings | loss year and impairments, shrinking active funds (SEC data). Details: `industries/asset_managers_brokers/_industry.md`. | Two profitable years |
+| BEN | asset_managers_brokers | 2026-12-19 | unpredictable earnings | margins falling, Western Asset SEC/DOJ probe 2024-25 [Reference]. Details: `industries/asset_managers_brokers/_industry.md`. | Probe closed and margins stable |
+| TPG | asset_managers_brokers | 2026-12-19 | unpredictable earnings | 10-yr ROE ~3% (SEC data). Details: `industries/asset_managers_brokers/_industry.md`. | ROE >= 12% |
+| JEF | asset_managers_brokers | 2026-12-19 | unpredictable earnings | 10-yr ROE 6%, First Brands-related losses 2025 [Reference]. Details: `industries/asset_managers_brokers/_industry.md`. | ROE >= 12% |
+| VIRT | asset_managers_brokers | 2026-12-19 | unpredictable earnings | trading-volume boom-bust. Details: `industries/asset_managers_brokers/_industry.md`. | n/a |

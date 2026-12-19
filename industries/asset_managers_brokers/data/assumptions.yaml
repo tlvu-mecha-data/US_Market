@@ -1,0 +1,30 @@
+# Asset managers and brokers deep dives, 2026-12-19 (US_Market). Prices: Webull close 2026-12-18.
+# Fee businesses (BLK, BX, TROW, SEIC, HLI, FHI): type operating, OE BEFORE interest from GAAP operating income, deal
+# amortisation added back after tax, seed/co-investments as side assets. Balance-sheet brokers (SCHW, MS, GS, IBKR): type
+# financial, two-stage EPS model, eps = through-the-cycle ROE x book value per share (Webull, Q3 2026).
+BLK: {kind: op, name: "BlackRock, Inc.", status: watch, risk: low, price: 1106.31, shares: 164.5, oe: 5900, g: 0.07, payout: 0.8, exit: 18, mos: 0.25,
+  bs: {short_term_debt: 0, long_term_debt: 12740, lease_liabilities: 0, cash: 12877, short_term_investments: 0, operating_cash_needed: 4000, minority_interest: 227, non_operating_assets: 0},
+  oe_note: "[Inference] TTM Q3 2026 operating income $7.42B + ~$0.5B deal amortisation (GIP, HPS, Preqin; TODO exact) = ~$7.9B x 0.76 = $6.0B, trimmed to $5.9B for market levels (fees follow markets)."}
+BX: {kind: op, name: "Blackstone Inc.", status: watch, risk: high, price: 113.67, shares: 800, oe: 3700, g: 0.08, payout: 0.85, exit: 20, mos: 0.35,
+  bs: {short_term_debt: 0, long_term_debt: 13522, lease_liabilities: 0, cash: 3038, short_term_investments: 0, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 8000},
+  oe_note: "[Inference] Blend of GAAP EPS $3.90 TTM and distributable earnings (~$5.3/share, company measure [Reference]) = ~$4.6 x 800m units after tax = $3.7B. Debt largely backs investments; ~$8B of net investments counted as side assets (TODO: exact from 10-Q)."}
+TROW: {kind: op, name: "T. Rowe Price Group, Inc.", status: watch, risk: medium, price: 94.13, shares: 220, oe: 1760, g: 0.01, payout: 0.95, exit: 12, mos: 0.30,
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 3774, short_term_investments: 0, operating_cash_needed: 1000, minority_interest: 185, non_operating_assets: 2000},
+  oe_note: "[Inference] TTM Q3 2026 operating income $2.32B x 0.76 = $1.76B. Seed and investment holdings (~$2B, TODO exact) as side assets. Net outflows every year since 2021 -> growth 1%."}
+SEIC: {kind: op, name: "SEI Investments Company", status: watch, risk: low, price: 102.00, shares: 122, oe: 620, g: 0.06, payout: 0.85, exit: 16, mos: 0.25,
+  bs: {short_term_debt: 6, long_term_debt: 31, lease_liabilities: 0, cash: 400, short_term_investments: 0, operating_cash_needed: 200, minority_interest: 42, non_operating_assets: 0},
+  oe_note: "[Inference] TTM Q3 2026 operating income $665m + amortisation $35m = $700m x 0.76 = $532m, + ~$90m after tax from its 38% stake in LSV Asset Management (equity income) = ~$620m. Cash = FY2025 (TODO latest)."}
+HLI: {kind: op, name: "Houlihan Lokey, Inc.", status: watch, risk: medium, price: 128.20, shares: 67, oe: 400, g: 0.08, payout: 0.7, exit: 18, mos: 0.30,
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 837, short_term_investments: 0, operating_cash_needed: 300, minority_interest: 0, non_operating_assets: 0},
+  oe_note: "[Inference] TTM Q2 FY2027 operating income $530m + amortisation $15m = $545m x 0.74 = $403m. Restructuring advice (No. 1 globally [Reference]) rises when M&A falls."}
+FHI: {kind: op, name: "Federated Hermes, Inc.", status: watch, risk: medium, price: 59.14, shares: 71, oe: 415, g: 0.03, payout: 0.9, exit: 12, mos: 0.30,
+  bs: {short_term_debt: 0, long_term_debt: 349, lease_liabilities: 0, cash: 374, short_term_investments: 0, operating_cash_needed: 150, minority_interest: 0, non_operating_assets: 0},
+  oe_note: "[Inference] TTM Q3 2026 operating income $538m + amortisation $18m = $556m x 0.75 = $417m. Money-market funds are ~2/3 of assets: profit falls when rates fall."}
+SCHW: {kind: fin, name: "The Charles Schwab Corporation", status: watch, risk: medium, price: 92.78, shares: 1830, bvps: 29.82, roe: 0.16, eps: 4.75, g: 0.07, keep: 0.5, exit_pb: 2.4, mos: 0.30,
+  note: "TTM EPS $5.87; 10-yr ROE 15% (worst 10.4% in 2023 after the bond-loss deposit flight). Normal 16% x BVPS = $4.77."}
+MS: {kind: fin, name: "Morgan Stanley", status: watch, risk: medium, price: 168.21, shares: 1610, bvps: 74.82, roe: 0.13, eps: 10.0, g: 0.06, keep: 0.4, exit_pb: 1.8, mos: 0.30,
+  note: "TTM EPS $12.61 (strong trading and wealth year); 10-yr ROE 11.6% (worst 8.0%). Normal 13% x BVPS = $9.7, used $10.0 (wealth management is now half of revenue)."}
+GS: {kind: fin, name: "The Goldman Sachs Group, Inc.", status: watch, risk: medium, price: 822.92, shares: 310, bvps: 432.87, roe: 0.12, eps: 52.0, g: 0.05, keep: 0.5, exit_pb: 1.5, mos: 0.30,
+  note: "TTM EPS $69.56; 10-yr ROE 11.2% (worst 4.9%). Normal 12% x BVPS = $51.9."}
+IBKR: {kind: fin, name: "Interactive Brokers Group, Inc.", status: watch, risk: medium, price: 81.37, shares: 1704, bvps: 13.72, roe: 0.18, eps: 2.45, g: 0.12, keep: 0.9, exit_pb: 4.0, mos: 0.30,
+  note: "TTM EPS $2.61 (all shares incl. members' units); ROE 16-25% recent years, lifted by high rates on client cash. Normal 18% x BVPS = $2.47."}
