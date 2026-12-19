@@ -1485,3 +1485,12 @@ Format:
   the Q3 2026 release (SEC data service blocked from Duet). SBC, leases and landfill liabilities TODO from the FY2025/FY2026 10-K.
 - Review on: FY2026 10-K (late Jan / Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/5wnSLiHdZA18Cx3tMratpx
+## 2026-12-19 — LIN (Linde plc): Watch, buy price $207
+
+- Price $492.24 (Webull close 2026-12-17). Intrinsic ~$276; less 25% (low risk) = $207; 20%-a-year price $213. Expected return at today's price ~2.7%/yr.
+- Why Watch: best-run industrial gas company (long take-or-pay contracts, local density, price up every year, adj. operating margin 29.4%, $7.9B sale-of-gas backlog), but ~32x normal owner earnings (~$7.9B unlevered).
+- 20c test: passes per share (~32c GAAP 2021–25, ~23c adjusted 2021–26E); much of the gain was one-off merger savings. Payouts ~118% of profit, debt $14.2B → $26.7B.
+- Issues: Russia liabilities $1.8B (SCC award Oct 2026 favours Linde), recurring charges ($425M Q3 2026), debt-funded buybacks.
+- Review on: FY2026 results (early Feb 2027) or price below ~$300.
+- Numbers: Webull, checked against the Q3 2026 8-K and 10-Q. Write-up `industries/materials/LIN/research.md`.
+- Plain-English doc: https://claude.ai/artifact/Kf1LUw2iTSDGRJGGFcqB2X
