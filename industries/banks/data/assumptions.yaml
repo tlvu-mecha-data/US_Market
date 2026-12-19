@@ -1,0 +1,23 @@
+# Bank deep dives, 2026-12-19 (US_Market). Prices: Webull close 2026-12-18 (bank stocks in a bear market: record 12-day
+# slide, flatter yield curve, corporate-credit worries [Reference]). BVPS = Webull book value per common share (Q3 2026).
+# eps_normalized = through-the-cycle ROE x BVPS (10-yr average ROE on start-of-year common equity, not 2025-26 levels).
+JPM: {name: JPMorgan Chase & Co., status: watch, risk: low, price: 304.23, shares: 2750, bvps: 140.22, roe: 0.15, eps: 21.0, g: 0.05, keep: 0.4, exit_pb: 1.9, mos: 0.25,
+  note: "TTM EPS $23.84; 10-yr ROE 13.9% on book (worst 9.6%), ~17% on tangible book. Normal 15% x BVPS = $21.0."}
+BAC: {name: Bank of America Corporation, status: watch, risk: medium, price: 46.56, shares: 7600, bvps: 42.87, roe: 0.105, eps: 4.40, g: 0.05, keep: 0.4, exit_pb: 1.1, mos: 0.30,
+  note: "TTM EPS $4.16; 10-yr ROE 9.3% (worst 6.8%), 10.4% in 2025. Normal 10.5% = $4.50, trimmed to $4.40. Below our 12% quality bar."}
+WFC: {name: Wells Fargo & Company, status: watch, risk: medium, price: 78.40, shares: 3100, bvps: 58.55, roe: 0.125, eps: 7.30, g: 0.05, keep: 0.35, exit_pb: 1.4, mos: 0.30,
+  note: "TTM EPS $7.10; 10-yr ROE 11% (worst 2% in 2020, scandal years), 13.3% in 2025. Fed asset cap lifted June 2025 [Reference]. Normal 12.5% x BVPS = $7.3."}
+USB: {name: U.S. Bancorp, status: watch, risk: medium, price: 52.40, shares: 1560, bvps: 42.63, roe: 0.125, eps: 5.20, g: 0.04, keep: 0.4, exit_pb: 1.4, mos: 0.30,
+  note: "TTM EPS $5.14; 10-yr ROE 12.4% (worst 9.6%). Normal 12.5% x BVPS = $5.3, trimmed to $5.2. Payments arm (Elavon) is a plus."}
+PNC: {name: The PNC Financial Services Group, Inc., status: watch, risk: medium, price: 199.09, shares: 400, bvps: 156.96, roe: 0.115, eps: 18.0, g: 0.04, keep: 0.4, exit_pb: 1.3, mos: 0.30,
+  note: "TTM EPS $18.81; 10-yr ROE 9.7% (worst 5.5%), 12.1% in 2025. Normal 11.5% x BVPS = $18.0."}
+EWBC: {name: East West Bancorp, Inc., status: watch, risk: medium, price: 113.71, shares: 138, bvps: 65.97, roe: 0.155, eps: 10.2, g: 0.07, keep: 0.6, exit_pb: 1.8, mos: 0.30,
+  note: "TTM EPS $10.52; 10-yr ROE 16.3% (worst 11.3%), ROA 1.6%. Normal 15.5% x BVPS = $10.2. US-China trade banking adds political risk."}
+CBSH: {name: Commerce Bancshares, Inc., status: watch, risk: low, price: 45.15, shares: 149, bvps: 28.04, roe: 0.145, eps: 3.95, g: 0.05, keep: 0.5, exit_pb: 2.0, mos: 0.25,
+  note: "TTM EPS $3.95; 10-yr ROE 15.4% (worst 11.8%), ROA 1.5%, very conservative lender. Normal 14.5% x BVPS = $4.07, kept at TTM $3.95."}
+CFR: {name: Cullen/Frost Bankers, Inc., status: watch, risk: low, price: 129.90, shares: 64.5, bvps: 64.04, roe: 0.145, eps: 9.50, g: 0.06, keep: 0.45, exit_pb: 1.8, mos: 0.25,
+  note: "TTM EPS $10.74 (helped by high rates on its big securities book); 10-yr ROE 13.9% (worst 8.8%). Normal 14.5% x BVPS = $9.3, used $9.5."}
+FFIN: {name: First Financial Bankshares, Inc., status: watch, risk: low, price: 25.23, shares: 143, bvps: 12.78, roe: 0.145, eps: 1.85, g: 0.07, keep: 0.4, exit_pb: 2.2, mos: 0.25,
+  note: "TTM EPS $2.03; 10-yr ROE 14.9% (worst 13.0%), ROA 1.8% (one of the best in the US). Normal 14.5% x BVPS = $1.85."}
+SFBS: {name: ServisFirst Bancshares, Inc., status: watch, risk: medium, price: 34.65, shares: 109.5, bvps: 18.63, roe: 0.17, eps: 3.15, g: 0.08, keep: 0.75, exit_pb: 2.2, mos: 0.30,
+  note: "TTM EPS $3.13; 10-yr ROE 19.1% (worst 15.8%), efficiency ratio ~30-35% [Reference]. Normal 17% x BVPS = $3.17. Fast grower: commercial real estate and deposit concentration are the risks."}

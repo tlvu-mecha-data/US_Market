@@ -1441,6 +1441,15 @@ Format:
 - Numbers: Webull, checked against FY2025 release (2026-01-27) and Q3 2026 release. Write-up `industries/healthcare_services/UNH/research.md`.
 - Plain-English doc: https://claude.ai/artifact/DQp1HrEBcLJS4Q73pb36Js
 
+## 2026-12-19 — Banks — industry study + 10 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (close 2026-12-18 → buy): SFBS 34.65→31.32 (~19%/yr), CBSH 45.15→36 (~16%), EWBC 113.71→89,
+  USB 52.40→41, FFIN 25.23→18, WFC 78.40→56, PNC 199.09→138, BAC 46.56→32, CFR 129.90→81, JPM 304.23→185.
+- Why: valued on 10-yr average ROE; US banks in a bear market Dec 2026. Retained test fails for nearly all banks (structural);
+  ROE through the cycle used instead.
+- Too hard: C, KEY, TFC, ZION, WAL, FLG.
+- TODO: deduct held-to-maturity unrealised losses from book (BAC, USB, FFIN, CFR); gate 3 stress for all.
+- Review on: Q4 2026 results (mid-Jan 2027).
 ## 2026-12-19 — ENSG (The Ensign Group): Watch, buy price $101
 
 - Decision: **Watch**, buy price **$101** (close $194.11 on 2026-12-17; ~48% fall needed). Expected ~7%/yr at today's price. Risk high, 40% MOS.

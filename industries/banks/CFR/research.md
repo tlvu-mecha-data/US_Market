@@ -1,0 +1,34 @@
+# CFR — Cullen/Frost Bankers, Inc.
+
+| | |
+|---|---|
+| Industry | banks |
+| Updated | 2026-12-19 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $119.63 (10% discount rate, normal-cycle earnings) |
+| Buy price (USD/share) | **$80.55** (price $129.90 on 2026-12-18; 20%-a-year price $80.55) |
+| Risk / margin of safety | low, 25% |
+| ROE on start-of-year equity (5y avg) | 15.6%  |
+| $ earned per $1 retained | 21.4% per $1 retained (company, 2020–2025); per share 13c (fails) |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Murphy is short on tokens). Numbers: SEC EDGAR companyfacts; industry context and peer table in
+> `../_industry.md`; owner-earnings basis in the `valuation.yaml` header and `../data/assumptions.yaml`.
+
+## 1. Business
+[Fact] Texas bank ($53bn assets FY2025), famous for customer service and organic branch expansion in Houston, Dallas, Austin.
+
+## 2. Moat
+[Inference] Sticky Texas commercial and consumer deposits; earnings swing with rates (big securities book).
+
+## 3. Management and red flags
+[Inference] Conservative, organic growth; Phil Green CEO.
+
+## 4. Cycle and risks
+[Inference] Falling rates cut profit; energy-region credit.
+
+## 5. Valuation
+P/B tied to ROE, two-stage: normal EPS $9.50 (14.5% ROE), growth 6%, exit P/B 1.8x. Expected return at today's price: 8.1% a year, against the 20% target.
+
+## 6. Decision
+**Watch, buy price $80.55** (price is 61.3% above the buy price).** Buy at $81.
