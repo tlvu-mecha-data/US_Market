@@ -1,0 +1,34 @@
+# JPM — JPMorgan Chase & Co.
+
+| | |
+|---|---|
+| Industry | banks |
+| Updated | 2026-12-19 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $260.74 (10% discount rate, normal-cycle earnings) |
+| Buy price (USD/share) | **$184.94** (price $304.23 on 2026-12-18; 20%-a-year price $184.94) |
+| Risk / margin of safety | low, 25% |
+| ROE on start-of-year equity (5y avg) | 16.3%  |
+| $ earned per $1 retained | 17.9% per $1 retained (company, 2020–2025); per share 17c over 10 years (normal for a bank: ROE ~14% caps it) |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Murphy is short on tokens). Numbers: SEC EDGAR companyfacts; industry context and peer table in
+> `../_industry.md`; owner-earnings basis in the `valuation.yaml` header and `../data/assumptions.yaml`.
+
+## 1. Business
+[Fact] Largest US bank: consumer banking (Chase), card, investment bank, markets, commercial banking, asset and wealth management; total assets $4.4 trillion FY2025 (SEC).
+
+## 2. Moat
+[Inference] Lowest-cost deposits at scale, best-in-class technology budget, fortress balance sheet; ROE ~17% on tangible book through the cycle.
+
+## 3. Management and red flags
+[Inference] Jamie Dimon (CEO since 2005) widely seen as the best bank manager; succession is the key question. No open enforcement order of the 2023 failure kind found in a quick check (TODO: confirm in 10-K legal note).
+
+## 4. Cycle and risks
+[Inference] Credit cycle (bank stocks in a bear market Dec 2026 on corporate-credit worries [Reference]); capital rules; Dimon succession.
+
+## 5. Valuation
+P/B tied to ROE, two-stage: normal EPS $21 (15% ROE on book), growth 5%, exit P/B 1.9x. Expected return at today's price: 7.6% a year, against the 20% target.
+
+## 6. Decision
+**Watch, buy price $184.94** (price is 64.5% above the buy price).** Best bank, 7.6% a year expected at $304. Buy at $185.

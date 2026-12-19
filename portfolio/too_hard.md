@@ -158,3 +158,9 @@ by the screening code; move one here when a person has looked at it.
 | CHWY | retail | 2026-12-18 | poor returns | Chewy: losses in 6 of 10 years, ~1% net margin (Webull data). Details: `industries/retail/_industry.md`. | Steady margins |
 | RH | retail | 2026-12-18 | leverage | RH: very large swings, negative equity, debt/assets 0.99, shares -75% from high (Webull data). Details: `industries/retail/_industry.md`. | Debt cut and steady margins |
 | BBWI | retail | 2026-12-18 | leverage | Bath & Body Works: negative equity, debt/assets 1.25, EPS shrinking (Webull data). Details: `industries/retail/_industry.md`. | EPS growth and lower debt |
+| C | banks | 2026-12-19 | bank gate 1 | 2020 Fed/OCC consent orders on risk and data controls still open; 10-yr ROE 7% (SEC data). Details: `industries/banks/_industry.md`. | Orders terminated and ROE ≥ 10% |
+| KEY | banks | 2026-12-19 | bank gate 1 | negative ROE in a bad year, large securities losses; 10-yr ROE 9.9%. Details: `industries/banks/_industry.md`. | Two years ROE ≥ 12% |
+| TFC | banks | 2026-12-19 | bank gate 1 | 2023 goodwill write-off loss, securities repositioning; 10-yr ROE 7.3%. Details: `industries/banks/_industry.md`. | Two years ROE ≥ 12% |
+| ZION | banks | 2026-12-19 | bank gate 1 | 2023 deposit run, unrealised bond losses. Details: `industries/banks/_industry.md`. | Bond losses mostly gone |
+| WAL | banks | 2026-12-19 | bank gate 1 | 2023 deposit run; large uninsured and mortgage-warehouse deposits. Details: `industries/banks/_industry.md`. | Deposit mix closer to peers |
+| FLG | banks | 2026-12-19 | bank gate 1 | Flagstar (ex-NYCB): losses 2024-25, office/rent-regulated property loans. Details: `industries/banks/_industry.md`. | Two profitable years |
