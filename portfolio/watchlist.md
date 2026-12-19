@@ -42,6 +42,7 @@ _Generated 2026-12-19 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SNA](../industries/industrial_machinery/SNA/research.md) | industrial_machinery | tailwind | $339.24 | 2026-12-17 | $300.62 | **$209.37** | 62.0% above | 7.5% | 21.1% | 20.4% | EV/OE 17.6x | 2026-12-18 |
 |  | [MSFT](../industries/software/MSFT/research.md) | software | tailwind | $439.20 | 2026-12-17 | $387.70 | **$269.20** | 63.1% above | 8.1% | 42.9% | 38.7% | EV/OE 25.0x | 2026-12-18 |
 |  | [KNSL](../industries/insurance/KNSL/research.md) | insurance | neutral | $403.56 | 2026-12-17 | $352.23 | **$246.56** | 63.7% above | 15.9% | 32.5% | 38.9% | P/B 4.73x | 2026-12-18 |
+|  | [CPRT](../industries/business_services/CPRT/research.md) | business_services | neutral | $32.57 | 2026-12-17 | $28.35 | **$19.85** | 64.1% above | 8.7% | 23.4% | 8.5% | EV/OE 21.3x | 2026-12-19 |
 |  | [CB](../industries/insurance/CB/research.md) | insurance | neutral | $352.82 | 2026-12-17 | $305.71 | **$213.83** | 65.0% above | 7.6% | 14.6% | 23.7% | P/B 1.84x | 2026-12-18 |
 |  | [LMAT](../industries/medical_devices/LMAT/research.md) | medical_devices | tailwind | $78.37 | 2026-12-17 | $68.36 | **$47.39** | 65.4% above | 6.0% | 13.4% | 21.6% | EV/OE 27.4x | 2026-12-18 |
 |  | [INGR](../industries/food_household/INGR/research.md) | food_household | headwind | $84.42 | 2026-12-17 | $110.73 | **$50.73** | 66.4% above | 9.1% | 15.5% | 42.3% | EV/OE 11.2x | 2026-12-18 |

@@ -1408,3 +1408,17 @@ Format:
 - What would prove me wrong: Harrington synergies delivered and net income growing again with leverage back near 2.5x.
 - Review on: FY2026 results (late Mar 2027) and Harrington close (Q1 2027).
 - Plain-English doc: https://claude.ai/artifact/PBdu8t1cJFbHJ21XAvCdXE
+
+## 2026-12-19 — CPRT (Copart) — Watch
+- Price: $32.57 (Webull close 2026-12-17)  Buy price: **$19.85**  Intrinsic value: $28.35; after 30% MOS $19.85; 20%-return price $21.50
+- Thesis: wrecked-car auctions for insurers; yards near cities and the biggest buyer pool make a wide moat; operating margin ~35%,
+  no debt; revenue +12%/yr and EPS +14%/yr FY2017–26.
+- Quality: ROE on start equity 37–39% FY2018–21, down to 16% FY2026 only because cash piled up. Retained test fails on totals
+  (8.5c FY2021–26; ~14c per share FY2017–26) but ~24c (FY21–26) / ~31c (FY17–26) on capital actually put to work.
+- Why only Watch: 21.3× unlevered owner earnings (~$1.30B); expected ~8.7%/yr at $32.57. US units −4.4% and net income −19% in Q1
+  FY2027; CEO Liaw left Jul 2026, Adair back; $1.9B cash (45% premium) for ACV Auctions, about break-even, EPS-neutral until FY2028.
+- Method: EV/owner earnings; growth 6% then 6%, payout 80%, exit 20×, MOS 30% (medium risk). Numbers from Webull, checked against
+  the Q1 FY2027 release (8-K, sec.gov stored copy).
+- What would prove me wrong: US units recovering and ACV earning a real return (10% growth, exit 26× gives a 20%-price ~$31), or
+  a longer insurance-volume slump and ACV losses (lower).
+- Review on: Q2 FY2027 results (Feb 2027). Plain-English doc: https://claude.ai/artifact/XQz89cYfEyJ3dPqjki33E7

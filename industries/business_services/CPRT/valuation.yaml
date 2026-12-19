@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CPRT"
+name: "Copart, Inc."
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # no debt, wide moat (yards), but US insurance volumes falling, new $1.9B ACV deal (loss-making, dealer auctions), founder back as CEO; MOS 30%
+tailwind: neutral
+updated: "2026-12-19"
+source: "Webull annual statements FY2017-FY2026 (fiscal year ends 31 Jul) and Q1 FY2027; checked against Copart's Q1 FY2027 earnings release (8-K Ex. 99.1, sec.gov stored copy, 2026-12-01), ACV deal release (ACV 8-K Ex. 99.1, 2026-09-10) and CEO transition release (8-K Ex. 99.1, 2026-06-29). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-19 (Duet thread). Q1 FY2027 (31 Oct 2026): no debt, cash 1,478 + available-for-sale securities 774 = 2,252 after paying 1,662 net for ACV (closed 16 Oct 2026) and buying back 720 of stock in the quarter. Shares outstanding 901.8m."
+
+market:
+  price: 32.57             # USD per share, close 2026-12-17 (Webull daily bar); 32.31 on 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 912    # [Inference] 901.8m outstanding 31 Oct 2026 + ~10m options; Q1 weighted diluted 930.8m was before the buyback
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2026
+  cash: 1478
+  short_term_investments: 774
+  operating_cash_needed: 250   # ~5% of sales; ACV marketplace and seller payments need working cash
+  minority_interest: 15
+  non_operating_assets: 0
+
+# history: Webull annual statements, fiscal years ending 31 July. Net income = GAAP attributable.
+# buybacks_net = stock repurchased less stock issued (negative = net issuance from options).
+history:
+  - {year: 2017, revenue: 1448, net_income: 394, dividends: 0, buybacks_net: -35, equity_end: 1099, d_and_a: 57, capex: 172, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 1806, net_income: 418, dividends: 0, buybacks_net: -50, equity_end: 1581, d_and_a: 79, capex: 288, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 2042, net_income: 592, dividends: 0, buybacks_net: 323, equity_end: 1778, d_and_a: 85, capex: 374, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2206, net_income: 700, dividends: 0, buybacks_net: -80, equity_end: 2490, d_and_a: 104, capex: 592, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 2693, net_income: 936, dividends: 0, buybacks_net: -48, equity_end: 3529, d_and_a: 123, capex: 463, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3501, net_income: 1090, dividends: 0, buybacks_net: -38, equity_end: 4626, d_and_a: 139, capex: 337, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3870, net_income: 1238, dividends: 0, buybacks_net: -61, equity_end: 5987, d_and_a: 160, capex: 517, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4237, net_income: 1363, dividends: 0, buybacks_net: -37, equity_end: 7524, d_and_a: 190, capex: 511, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4647, net_income: 1552, dividends: 0, buybacks_net: -57, equity_end: 9187, d_and_a: 218, capex: 569, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 4666, net_income: 1484, dividends: 0, buybacks_net: 1602, equity_end: 9097, d_and_a: 238, capex: 337, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1300  # UNLEVERED (no interest income). Built in research.md §6: FY2026 operating income 1,653
+                                   # x (1 - 19.3% tax) = ~1,334; Q1 FY2027 adjusted operating income 382 x 4 = ~1,527 pre-tax,
+                                   # ~1,232 after tax, with US insurance volumes down ~4%. Maintenance capex taken as ~D&A
+                                   # (land and yard buying above that is growth). ACV adds ~0 profit now. SBC already in
+                                   # operating income (TODO: amount from 10-K FY2026).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.193
+  growth_1_5: 0.06                 # [Inference] US units flat to down near term; price per car, international (+11% units Q1), purchased cars, ACV synergies
+  growth_6_10: 0.06                # [Inference] more total losses as cars get costlier to repair (record 23.3% frequency); revenue grew 12%/yr FY2017-26
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # [Inference] history: kept most cash until FY2026; now buybacks + acquisitions
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] about today's 21x; Copart traded higher for most of 2019-2025
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

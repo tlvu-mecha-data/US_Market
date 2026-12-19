@@ -57,7 +57,7 @@ ROE here is profit divided by equity at the start of the year (Webull data). "Re
 | Cintas (CTAS) | Uniform rental | $225.39 | 44 | 40-42% | ~11% | ~$45 |
 | Waste Connections (WCN) | Rural garbage | $169.40 | 38 | 8-14% | ~11% | ~$45 |
 | Rollins (ROL) | Pest control | $36.52 | 34 | 35-40% | ~12% | ~$10 |
-| Copart (CPRT) | Wrecked-car auctions | $32.57 | 22 | 16-22% | ~12% | ~$16 |
+| Copart (CPRT) | Wrecked-car auctions | $32.57 | 22 | 16-22% | ~12% | $19.85 (deep dive 2026-12-19: Watch, ~9%/yr) |
 | Service Corp. (SCI) | Funeral homes | $72.58 | 18 | 32-34% | ~12% | ~$34 |
 | Clean Harbors (CLH) | Hazardous waste | $281.20 | 28 | 15-20% | ~10% | ~$77 |
 | Frontdoor (FTDR) | Home warranties | $89.18 | 22 | very high (little equity) | ~10% | ~$29 |
