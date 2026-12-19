@@ -157,6 +157,7 @@ _Generated 2026-12-19 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AWR](../industries/utilities/AWR/research.md) | utilities | tailwind | $89.52 | 2026-12-17 | $43.89 | **$32.92** | 171.9% above | 4.3% | 14.6% | 14.3% | P/B 3.11x | 2026-12-18 |
 |  | [ITW](../industries/industrial_machinery/ITW/research.md) | industrial_machinery | tailwind | $271.24 | 2026-12-17 | $148.14 | **$98.63** | 175.0% above | -0.5% | 94.5% | — | EV/OE 27.9x | 2026-12-18 |
 |  | [CSL](../industries/building_construction/CSL/research.md) | building_construction | tailwind | $397.48 | 2026-12-17 | $241.13 | **$144.18** | 175.7% above | 0.6% | 30.7% | — | EV/OE 25.0x | 2026-12-18 |
+|  | [FAST](../industries/business_services/FAST/research.md) | business_services | neutral | $51.84 | 2026-12-17 | $25.77 | **$18.66** | 177.8% above | -3.6% | 35.1% | 41.1% | EV/OE 43.2x | 2026-12-19 |
 |  | [AAPL](../industries/tech_hardware/AAPL/research.md) | tech_hardware | neutral | $328.73 | 2026-12-17 | $157.52 | **$118.14** | 178.3% above | -1.2% | 175.3% | — | EV/OE 36.9x | 2026-12-18 |
 |  | [CNI](../industries/transportation/CNI/research.md) | transportation | neutral | $118.01 | 2026-12-17 | $60.34 | **$42.24** | 179.4% above | 2.1% | 23.6% | — | EV/OE 27.6x | 2026-12-18 |
 |  | [ADI](../industries/semiconductors/ADI/research.md) | semiconductors | tailwind | $362.86 | 2026-12-17 | $184.57 | **$129.20** | 180.8% above | -1.7% | 8.4% | — | EV/OE 36.7x | 2026-12-18 |

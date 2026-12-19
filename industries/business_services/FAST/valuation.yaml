@@ -1,0 +1,63 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Shares: Fastenal split 2-for-1 in May 2019 and again in May 2025; Webull totals (not per share) are used, and the
+# share count has stayed ~1.15B (split-adjusted) for ten years, so totals compare cleanly.
+# OE basis [Inference]: 2026E net income ~$1,465M (9M $1,124M per Q3 2026 release + Q4 at ~14% growth on $294M), 2025
+# $1,258M. Normal net income taken as ~$1,400M: 2026 includes some tariff refunds, rebate timing and a strong industrial
+# year. D&A ~$180M; capex $231M (2025) and $310-330M guide (2026, Atlanta hub replacement, IT, trucks). Upkeep capex
+# taken as ~$200M (vending/bin replacements, trucks, IT) vs D&A ~$180M, so OE ~= net income - $20M. SBC is tiny
+# ($7.8M in 9M 2026) and already expensed. Normal OE ~$1,380M (~$1.20 per diluted share).
+ticker: FAST
+name: Fastenal
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-19'
+source: Webull annual and quarterly statements, checked against Fastenal's Q3 2026 release (8-K exhibit 99.1, SEC
+  Archives, Oct 2026); price Webull close.
+notes: 'Lean deep dive 2026-12-19 (Duet). Industrial and construction supplies distributor (fasteners ~1/3 of sales,
+  safety, tools, MRO). Sells through ~3,300 onsite-like customer sites, branches, ~144k vending/bin devices, and digital.'
+market:
+  price: 51.84
+  price_date: '2026-12-17'
+  price_source: Webull close
+  diluted_shares_m: 1150.1
+balance_sheet:
+  period: 'Q3 2026 (Sep 30 2026)'
+  short_term_debt: 50.0
+  long_term_debt: 50.0
+  lease_liabilities: 0          # TODO: need operating lease liability from the 10-K (small)
+  cash: 211.9
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2016, revenue: 3962, net_income: 499, dividends: 347, buybacks_net: 30, equity_end: 1933, d_and_a: 104, capex: 190}
+- {year: 2017, revenue: 4391, net_income: 579, dividends: 369, buybacks_net: 73, equity_end: 2097, d_and_a: 127, capex: 120}
+- {year: 2018, revenue: 4965, net_income: 752, dividends: 442, buybacks_net: 90, equity_end: 2303, d_and_a: 138, capex: 176}
+- {year: 2019, revenue: 5334, net_income: 791, dividends: 499, buybacks_net: -59, equity_end: 2666, d_and_a: 149, capex: 246}
+- {year: 2020, revenue: 5647, net_income: 859, dividends: 803, buybacks_net: 11, equity_end: 2733, d_and_a: 162, capex: 168}
+- {year: 2021, revenue: 6011, net_income: 925, dividends: 644, buybacks_net: -32, equity_end: 3042, d_and_a: 171, capex: 157}
+- {year: 2022, revenue: 6981, net_income: 1087, dividends: 711, buybacks_net: 229, equity_end: 3163, d_and_a: 177, capex: 174}
+- {year: 2023, revenue: 7347, net_income: 1155, dividends: 1017, buybacks_net: -30, equity_end: 3349, d_and_a: 177, capex: 173}
+- {year: 2024, revenue: 7546, net_income: 1151, dividends: 893, buybacks_net: -40, equity_end: 3616, d_and_a: 175, capex: 227}
+- {year: 2025, revenue: 8201, net_income: 1258, dividends: 1004, buybacks_net: -24, equity_end: 3944, d_and_a: 179, capex: 245}
+assumptions:
+  normalized_owner_earnings: 1380
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.246
+  growth_1_5: 0.09
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
