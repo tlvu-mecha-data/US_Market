@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Net income and equity are what belongs to Grainger shareholders (after the ~50% outside stake in MonotaRO), so
+# minority_interest is set to 0 below: the outside MonotaRO holders are already taken out of earnings.
+# OE basis [Inference]: normal sales ~$19.3B (2026 guide $19.9B less ~3% tariff price pass-through) x 15% operating
+# margin (2023-25 range 15.0-15.6%, adjusted) = ~$2.9B; less interest ~$85M; tax 24.5%; less MonotaRO outside share ~$110M
+# = ~$2.01B. Upkeep capex taken as ~$300M vs D&A ~$270M; the rest of capex (DCs in US and Japan) is growth. SBC is
+# already expensed in net income. Normal OE ~$2,000M (~$42.5 per diluted share).
+ticker: GWW
+name: W.W. Grainger
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-19'
+source: Webull annual and quarterly statements, checked against Grainger's Q3 2026 release (8-K exhibit 99.1, Nov 4 2026);
+  price Webull close.
+notes: 'Lean deep dive 2026-12-19 (Duet). Largest US MRO (maintenance, repair, operating) supplies distributor. Two arms:
+  High-Touch Solutions (Grainger branches, DCs, KeepStock onsite) and Endless Assortment (Zoro US, ~50%-owned MonotaRO Japan).'
+market:
+  price: 1401.25
+  price_date: '2026-12-17'
+  price_source: Webull close
+  diluted_shares_m: 47.1
+balance_sheet:
+  period: 'Q3 2026 (Sep 30 2026)'
+  short_term_debt: 227.0
+  long_term_debt: 2458.0
+  lease_liabilities: 0          # TODO: need operating lease liability from the 10-K (not in Webull data)
+  cash: 768.0
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0          # see header: OE is already after the MonotaRO outside share
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 11486, net_income: 849, dividends: 328, buybacks_net: 651, equity_end: 1855, d_and_a: 229, capex: 221}
+- {year: 2020, revenue: 11797, net_income: 695, dividends: 338, buybacks_net: 531, equity_end: 1828, d_and_a: 182, capex: 197}
+- {year: 2021, revenue: 13022, net_income: 1043, dividends: 357, buybacks_net: 647, equity_end: 1874, d_and_a: 185, capex: 255}
+- {year: 2022, revenue: 15228, net_income: 1547, dividends: 370, buybacks_net: 577, equity_end: 2440, d_and_a: 217, capex: 256}
+- {year: 2023, revenue: 16478, net_income: 1829, dividends: 392, buybacks_net: 816, equity_end: 3115, d_and_a: 214, capex: 445}
+- {year: 2024, revenue: 17168, net_income: 1909, dividends: 421, buybacks_net: 1171, equity_end: 3358, d_and_a: 237, capex: 541}
+- {year: 2025, revenue: 17942, net_income: 1706, dividends: 467, buybacks_net: 1030, equity_end: 3736, d_and_a: 254, capex: 684}
+assumptions:
+  normalized_owner_earnings: 2000
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.30
+  buy_price_override: null

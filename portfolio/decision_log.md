@@ -1456,3 +1456,10 @@ Format:
 - Review on: FY2026 10-K (late Feb 2027), refinancing terms, US same-store sales. Open: which note tranche is current and its coupon.
 - Numbers: Webull, checked against Q3 2026 8-K and 10-Q. Write-up `industries/restaurants_leisure/DPZ/research.md`.
 - Plain-English doc: https://claude.ai/artifact/JHEEjYyZd9YgzPGBNUoB5m
+## 2026-12-19 — GWW (W.W. Grainger): Watch, buy price $561
+- Price $1,401.25 (close 2026-12-17). Normal owner earnings ~$2.0B (~$42.50/share: ~$19.3B normal sales x 15% operating margin, after the MonotaRO outside share); EV ~$68.2B → 34.1x OE. Intrinsic ~$801; after 30% MOS $561; 20%-a-year price $580. Expected ~0%/yr at a 20x exit (~8%/yr if ~30x holds).
+- Why: best economics in distribution (ROE 51-83% on start equity, op margin ~11% → 16% since 2019, debt ~1x EBITDA); retained test passes (72c 2020-25, ~67c 2019-25, ~39c 2022-2026E). But priced for it, and 2026 is lifted by tariff price pass-through.
+- Risk medium (30% MOS): price deflation after tariffs, MonotaRO ~50% outside-owned, Amazon Business on small orders, DC capex step-up, industrial cycle.
+- What would prove me wrong: growth stays ~10%/yr per share for a decade with margins at 16%+, making 30x+ fair.
+- Review on: FY2026 results (early Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/VH3g49EAa35YEmX9KeFZ3F
