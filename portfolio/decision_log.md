@@ -1422,3 +1422,13 @@ Format:
 - What would prove me wrong: US units recovering and ACV earning a real return (10% growth, exit 26× gives a 20%-price ~$31), or
   a longer insurance-volume slump and ACV losses (lower).
 - Review on: Q2 FY2027 results (Feb 2027). Plain-English doc: https://claude.ai/artifact/XQz89cYfEyJ3dPqjki33E7
+
+## 2026-12-18 — RPM (RPM International): Watch, buy price $39.86
+- Price $98.88 (close 2026-12-17). Intrinsic value $70.49; 20%-a-year price $39.86; intrinsic less 30% $49.34; buy price $39.86. Expected ~3.7%/yr at today's price (5 years, 6% growth, exit 18x EV/OE).
+- Why: repair-and-maintenance coatings, sealants and waterproofing (Rust-Oleum, DAP, Tremco, Carboline, Stonhard); ROE 22–28% most years; MAP programs lifted operating margin 9.5% → 11.7% (FY2022–26).
+- Quality: 20c test fails: 10–12c per share FY2021–26, ~15c FY2017–26 on normal EPS. Growth leans on ~$1.5B of bolt-on deals in ten years; goodwill + intangibles ~75% of equity; FCF ~$480M vs NI ~$580M average FY2022–26.
+- Risk medium (30% MOS): construction group shrinking organically, raw-material swings, net debt ~$2.1B (~1.8x EBITDA). 2020 SEC settlement ($2M) over late disclosure of a 2013 DOJ probe: old, settled, not disqualifying.
+- What would prove me wrong: margins reach 13%+ with fewer deals and better cash conversion; then the buy price moves toward ~$50.
+- Review on: Q2 FY2027 results (early Jan 2027) or price below ~$55. Open: lease liabilities from the 10-Q, proxy (pay, succession).
+- Numbers: Webull, checked against 8-K releases Q3 FY2026 (2026-04-08) and Q1 FY2027 (2026-10-06). Write-up `industries/materials/RPM/research.md`.
+- Plain-English doc: https://claude.ai/artifact/VftarG5KqyKxfqZZq5bMU4

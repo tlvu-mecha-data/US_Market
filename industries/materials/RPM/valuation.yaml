@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RPM"
+name: "RPM International Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # branded repair/maintenance products (Rust-Oleum, DAP, Tremco, Carboline, Stonhard), steady demand; but growth by many acquisitions, construction cycle, raw-material swings, retained-earnings test weak
+tailwind: headwind
+updated: "2026-12-18"
+source: "Webull annual statements FY2017-FY2026 (fiscal year ends May 31) and Q1 FY2027 (Aug 31, 2026); checked against RPM's 8-K earnings releases for Q3 FY2026 (2026-04-08) and Q1 FY2027 (2026-10-06), sec.gov archive; Webull close 2026-12-17"
+notes: "Deep dive 2026-12-18 (Duet thread). Segments Q1 FY2027: Construction Products $859M sales (39%), Performance Coatings $630M (28%), Consumer $727M (33%). FY2017 NI includes a ~$188M goodwill/asset impairment (Kirker, SPHC/Bondex era); FY2026 includes ~$60M pre-tax restructuring (MAP 2025 / MAP 3.0). FY2025 tax rate only ~13% (deferred tax benefit), so FY2025 NI is flattered."
+
+market:
+  price: 98.88             # Webull close 2026-12-17 (pre_close); $100.38 intraday 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 127.3  # Q1 FY2027 diluted average 127.24m; 127.55m outstanding at 31 Aug 2026
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Aug 2026)"
+  short_term_debt: 407.5   # current portion of debt (8-K: total debt $2.41B)
+  long_term_debt: 1999.0
+  lease_liabilities: 330   # TODO: need exact operating lease liabilities from the 10-Q; ~$300-350M estimated [Guess]
+  cash: 312.8
+  short_term_investments: 0
+  operating_cash_needed: 160   # ~2% of ~$8.0B revenue
+  minority_interest: 1.5
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased. SBC is inside net income (not split out by Webull).
+history:
+  - {year: 2017, revenue: 4958, net_income: 181.8, dividends: 156.8, buybacks_net: 21.9, equity_end: 1436.1, d_and_a: 116.8, capex: 126.1, maintenance_capex: 100, sbc: 0, interest_expense: 81.5, other_adjustments: 160}
+  - {year: 2018, revenue: 5322, net_income: 337.8, dividends: 167.5, buybacks_net: 17.2, equity_end: 1630.8, d_and_a: 128.5, capex: 114.6, maintenance_capex: 105, sbc: 0, interest_expense: 83.1, other_adjustments: 13}
+  - {year: 2019, revenue: 5565, net_income: 266.6, dividends: 181.4, buybacks_net: 222.0, equity_end: 1406.0, d_and_a: 141.7, capex: 136.8, maintenance_capex: 110, sbc: 0, interest_expense: 101.3, other_adjustments: 38}
+  - {year: 2020, revenue: 5507, net_income: 304.4, dividends: 185.1, buybacks_net: 143.1, equity_end: 1262.4, d_and_a: 156.8, capex: 147.8, maintenance_capex: 120, sbc: 0, interest_expense: 91.1, other_adjustments: 26}
+  - {year: 2021, revenue: 6106, net_income: 502.6, dividends: 194.7, buybacks_net: 72.8, equity_end: 1741.1, d_and_a: 146.9, capex: 157.2, maintenance_capex: 125, sbc: 0, interest_expense: 40.4, other_adjustments: 14}
+  - {year: 2022, revenue: 6708, net_income: 491.5, dividends: 204.4, buybacks_net: 64.0, equity_end: 1982.4, d_and_a: 153.1, capex: 222.4, maintenance_capex: 135, sbc: 0, interest_expense: 95.2, other_adjustments: -35}
+  - {year: 2023, revenue: 7256, net_income: 478.7, dividends: 213.9, buybacks_net: 67.0, equity_end: 2140.8, d_and_a: 154.9, capex: 254.4, maintenance_capex: 145, sbc: 0, interest_expense: 108.7, other_adjustments: 18}
+  - {year: 2024, revenue: 7335, net_income: 588.4, dividends: 231.9, buybacks_net: 79.5, equity_end: 2510.9, d_and_a: 171.3, capex: 214.0, maintenance_capex: 155, sbc: 0, interest_expense: 72.1, other_adjustments: 11}
+  - {year: 2025, revenue: 7373, net_income: 677.4, dividends: 255.6, buybacks_net: 88.7, equity_end: 2885.4, d_and_a: 193.8, capex: 229.9, maintenance_capex: 165, sbc: 0, interest_expense: 72.4, other_adjustments: -60}
+  - {year: 2026, revenue: 7863, net_income: 661.4, dividends: 271.7, buybacks_net: 82.5, equity_end: 3311.5, d_and_a: 213.5, capex: 223.5, maintenance_capex: 175, sbc: 0, interest_expense: 64.7, other_adjustments: 46}
+
+assumptions:
+  normalized_owner_earnings: 660   # LEVERED (after interest; debt also counted in EV, the deliberate double penalty).
+                                   # Net income TTM to Aug 2026 ~$690M, FY2026 $661M + ~$46M after-tax restructuring = ~$707M;
+                                   # + D&A ~$215M (about $60M is amortization of bought intangibles) - maintenance capex ~$175M = ~$740M.
+                                   # Trimmed to $660M because cash conversion is weak: free cash flow averaged ~$480M a year FY2022-26
+                                   # (working capital keeps growing with sales) and the business also needs ~$150M a year of
+                                   # small acquisitions to keep growing.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06                 # [Guess] sales ~4-5%/yr (2-3% organic + bolt-ons), margins up a little from MAP savings; EPS ex-items grew ~8%/yr FY2017-26
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.55               # [Fact pattern] dividends ~40% of NI + buybacks ~12%; the rest goes to acquisitions and growth capex
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] P/E ranged ~17-30x over the decade (~19x now); 18x EV/levered OE is below the median
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
