@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LIN"
+name: "Linde plc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # industrial gas oligopoly, long take-or-pay contracts with energy pass-through, local density, A-rated; cyclical volumes but price held through 2020
+tailwind: neutral
+updated: "2026-12-19"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (data.sec.gov API blocked for scripts); Q3 2026 figures, guidance and backlog checked against Linde's 8-K exhibit 99.1 (2026-10-29) and 10-Q Q3 2026 (sec.gov archive, read through the web fetcher); Webull price"
+notes: "Deep dive 2026-12-19 (Duet thread). Praxair + Linde AG merged Oct 2018, so FY2016-2018 are Praxair-only and not comparable; history starts 2019. GAAP net income is held down by merger purchase accounting (amortization of Linde AG intangibles/step-up, ~$0.75B pre-tax a year by 2026) and cost-reduction charges; other_adjustments add these back after tax so net income matches Linde's adjusted net income. FY2026 = Q1-Q3 actual + Q4 at guidance midpoint (adj. EPS $4.45)."
+
+market:
+  price: 492.24            # Webull close 2026-12-17 (pre_close); $494.15 close 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 462.5  # Q3 2026 diluted average 462.5m; 459.1m outstanding at 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 6109    # short-term debt 4,645 + current long-term debt 1,464 (10-Q)
+  long_term_debt: 20593
+  lease_liabilities: 0     # finance leases inside debt; operating leases small, left out
+  cash: 3947
+  short_term_investments: 0
+  operating_cash_needed: 700   # ~2% of revenue
+  minority_interest: 1573
+  non_operating_assets: 1500   # equity-method stakes (~$2.1B book at FY2025), taken at ~70%
+
+# history: Webull annual statements. buybacks_net = net share repurchases. SBC ~$140-180M/yr, already inside net income.
+# other_adjustments: after-tax add-back of purchase accounting + cost reduction/other charges, so NI ≈ Linde adjusted NI.
+# 2025 adjusted EPS ~$16.45 is inferred from FY2026 guidance ($17.82-17.92, "up 8-9%"); earlier years from Webull's normalised EPS.
+history:
+  - {year: 2019, revenue: 28228, net_income: 2285, dividends: 1891, buybacks_net: 2586, equity_end: 49074, d_and_a: 4675, capex: 3682, maintenance_capex: 3000, sbc: 0, interest_expense: 134, other_adjustments: 338}
+  - {year: 2020, revenue: 27243, net_income: 2501, dividends: 2028, buybacks_net: 2410, equity_end: 47317, d_and_a: 4626, capex: 3400, maintenance_capex: 3000, sbc: 0, interest_expense: 200, other_adjustments: 661}
+  - {year: 2021, revenue: 30793, net_income: 3826, dividends: 2189, buybacks_net: 4562, equity_end: 44035, d_and_a: 4635, capex: 3086, maintenance_capex: 3000, sbc: 0, interest_expense: 130, other_adjustments: 422}
+  - {year: 2022, revenue: 33364, net_income: 4147, dividends: 2344, buybacks_net: 5132, equity_end: 40028, d_and_a: 4204, capex: 3173, maintenance_capex: 3000, sbc: 0, interest_expense: 98, other_adjustments: 1869}
+  - {year: 2023, revenue: 32854, net_income: 6199, dividends: 2482, buybacks_net: 3925, equity_end: 39720, d_and_a: 3816, capex: 3787, maintenance_capex: 3100, sbc: 0, interest_expense: 216, other_adjustments: 801}
+  - {year: 2024, revenue: 33005, net_income: 6565, dividends: 2655, buybacks_net: 4451, equity_end: 38092, d_and_a: 3780, capex: 4497, maintenance_capex: 3200, sbc: 0, interest_expense: 259, other_adjustments: 796}
+  - {year: 2025, revenue: 33986, net_income: 6898, dividends: 2811, buybacks_net: 4578, equity_end: 38245, d_and_a: 3763, capex: 5261, maintenance_capex: 3300, sbc: 0, interest_expense: 255, other_adjustments: 870}
+  - {year: 2026, revenue: 36700, net_income: 7380, dividends: 2950, buybacks_net: 3600, equity_end: 39800, d_and_a: 3850, capex: 5650, maintenance_capex: 3400, sbc: 0, interest_expense: 270, other_adjustments: 900}
+
+assumptions:
+  normalized_owner_earnings: 7900  # UNLEVERED, FY2026E.
+                                   # Adjusted operating profit ~$10.7B (29.4% margin on ~$36.7B) x (1 - 23.5% tax) = ~$8.2B
+                                   # + equity affiliates ~$0.17B - minority ~$0.18B
+                                   # + underlying D&A ~$3.1B (total $3.85B less ~$0.75B merger purchase accounting)
+                                   # - maintenance capex ~$3.4B (rest of $5.5-6.0B capex is the $7.9B sale-of-gas backlog = growth)
+                                   # = ~$7.9B. Cross-check: TTM cash from operations $10.7B - capex $5.6B + growth capex ~$2.3B + after-tax interest ~$0.2B = ~$7.6B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.235
+  growth_1_5: 0.07                 # [Guess] price ~3% + volume ~2% + backlog start-ups ~1-2% + productivity; adj. EPS grew ~9-10%/yr 2023-26 incl. buybacks
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact pattern] dividends ~36% of adj. NI + buybacks ~45-55%; partly debt-funded in 2022-25
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] Praxair traded ~18-22x before the merger; Linde ~25-35x since 2020
+  target_return: 0.20
+  margin_of_safety: 0.25           # low risk
+  buy_price_override:
