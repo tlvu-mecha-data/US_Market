@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DPZ"
+name: "Domino's Pizza, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~99% franchised, 22,706 stores in 90+ markets; steady but US same-store sales near zero in 2026;
+                           # $4.9B securitized debt (4.2x leverage), ~$1.33B due within 12 months to refinance at likely higher rates
+tailwind: neutral
+updated: "2026-12-19"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked from this session); Q3 2026 checked against the 8-K exhibit 99.1 and 10-Q (sec.gov Archives via web fetcher): stores, same-store sales, cash, restricted cash, debt, SBC, buybacks; Webull price"
+notes: "Deep dive 2026-12-19 (Duet thread). Equity is negative (-$3.96B) because of debt-funded buybacks, so ROE is meaningless; judged on ROIC and the per-share retained earnings test. Q4 is a 16-week quarter."
+
+market:
+  price: 361.44            # close 2026-12-17 (Webull pre_close on 12-18); 12-18 close $368.28
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 33.11  # Q3 2026 diluted (10-Q)
+
+balance_sheet:
+  period: "Q3 2026 (6 Sep 2026)"
+  short_term_debt: 1326.8  # current portion of long-term debt (8-K Q3 2026); ~$1.33B notes due within 12 months
+  long_term_debt: 3559.1   # includes finance leases (~$119m)
+  lease_liabilities: 0     # operating leases treated as rent: their cost is in net income
+  cash: 229.0              # unrestricted cash (8-K Q3 2026); $168.0m restricted cash for the securitization left out
+  short_term_investments: 0
+  operating_cash_needed: 100  # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 15  # DPC Dash stake carrying value $15.2m
+
+# history: Webull annual statements. Equity negative every year; ROE not meaningful.
+history:
+  - {year: 2016, revenue: 2472.6, net_income: 214.7, dividends: 73.9, buybacks_net: 285.0, equity_end: -1883.1, d_and_a: 38.1, capex: 58.6, sbc: , interest_expense: 109.4, other_adjustments: 0}
+  - {year: 2017, revenue: 2788.0, net_income: 277.9, dividends: 84.3, buybacks_net: 1058.2, equity_end: -2735.4, d_and_a: 44.4, capex: 90.0, sbc: , interest_expense: 121.1, other_adjustments: 0}
+  - {year: 2018, revenue: 3432.9, net_income: 362.0, dividends: 92.2, buybacks_net: 581.4, equity_end: -3039.9, d_and_a: 53.7, capex: 119.9, sbc: , interest_expense: 143.0, other_adjustments: 0}
+  - {year: 2019, revenue: 3618.8, net_income: 400.7, dividends: 105.7, buybacks_net: 685.9, equity_end: -3415.8, d_and_a: 59.9, capex: 85.6, sbc: , interest_expense: 146.8, other_adjustments: 0}
+  - {year: 2020, revenue: 4117.4, net_income: 491.3, dividends: 121.9, buybacks_net: 273.6, equity_end: -3300.4, d_and_a: 65.0, capex: 88.8, sbc: , interest_expense: 170.5, other_adjustments: 0}
+  - {year: 2021, revenue: 4357.4, net_income: 510.5, dividends: 139.4, buybacks_net: 1301.2, equity_end: -4209.5, d_and_a: 72.9, capex: 94.2, sbc: , interest_expense: 191.5, other_adjustments: 0}
+  - {year: 2022, revenue: 4537.2, net_income: 452.3, dividends: 157.5, buybacks_net: 290.4, equity_end: -4189.1, d_and_a: 80.3, capex: 87.2, sbc: , interest_expense: 195.1, other_adjustments: 0}
+  - {year: 2023, revenue: 4479.4, net_income: 519.1, dividends: 169.8, buybacks_net: 260.4, equity_end: -4070.4, d_and_a: 80.6, capex: 105.4, sbc: , interest_expense: 167.1, other_adjustments: 0}
+  - {year: 2024, revenue: 4706.4, net_income: 584.2, dividends: 209.9, buybacks_net: 293.5, equity_end: -3962.3, d_and_a: 87.7, capex: 112.9, sbc: , interest_expense: 156.7, other_adjustments: 0}
+  - {year: 2025, revenue: 4940.0, net_income: 601.7, dividends: 236.9, buybacks_net: 338.9, equity_end: -3901.1, d_and_a: 88.8, capex: 120.6, sbc: , interest_expense: 178.6, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 750  # UNLEVERED. TTM to Q3 2026 net income $609m; add back ~$16m after-tax DPC Dash investment loss,
+                                  # less ~$6m after-tax aircraft gain -> normal ~$615m. Maintenance capex = D&A x 1.1 (-$9m; TTM capex
+                                  # $125m vs D&A $89m, the rest builds supply-chain centres). SBC ($44m TTM) already in net income.
+                                  # Add after-tax interest: ~$190m x (1-22%) = ~$148m. Total ~$754m, taken as $750m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06                # [Inference] operating income grew 7.2%/yr 2019-25 and +7.0% YTD 2026, but global retail sales only
+                                  # +3.2% ex-FX in 2026 and US same-store sales +0.4%; company aims for 8%+ operating income growth
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95              # [Fact pattern] almost all cash goes out (dividends + buybacks); capex beyond D&A ~$35m/yr
+  holding_years: 5
+  exit_ev_oe: 18                  # [Guess] below today's ~22x; a mature franchisor growing mid-single digits
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

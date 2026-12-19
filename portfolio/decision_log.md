@@ -1449,3 +1449,10 @@ Format:
 - Review on: Q4 2026 results (Feb 2027) and the 2026 10-K. Move to Too hard if DOJ, a state attorney general or CMS opens a case on the claims.
 - Numbers: Webull, checked against Q3 2026 results release. Write-up `industries/healthcare_services/ENSG/research.md`.
 - Plain-English doc: https://claude.ai/artifact/8o8CmjvSaJKKPq4fyYQEBG
+
+## 2026-12-19 — DPZ (Domino's Pizza): Watch, buy price $151
+- Decision: **Watch**, buy price **$151** (close $361.44 on 2026-12-17; ~58% fall needed). Intrinsic $232. Expected ~6.5%/yr at today's price. Risk medium, 30% MOS.
+- Why: ~99% franchised pizza system, 22,706 stores, ROIC ~95%, capex ~$120m/yr on $5B revenue. But ~22× unlevered owner earnings (~$750m) with mid-single-digit growth; fails the 20-cent test (~11c per share kept, buybacks at 25–35× earnings); US same-store sales +0.4% YTD 2026; $4.9B debt (4.2×) with ~$1.33B due within 12 months to refinance.
+- Review on: FY2026 10-K (late Feb 2027), refinancing terms, US same-store sales. Open: which note tranche is current and its coupon.
+- Numbers: Webull, checked against Q3 2026 8-K and 10-Q. Write-up `industries/restaurants_leisure/DPZ/research.md`.
+- Plain-English doc: https://claude.ai/artifact/JHEEjYyZd9YgzPGBNUoB5m
