@@ -52,7 +52,7 @@ ROE uses start-of-year equity (EPS ÷ last year's book value per share). Rough r
 
 | Ticker | Price Dec 17 | P/E (ttm) | ROE 2025 (start equity) | EPS 2020 → 2025 | Rough return now | Rough 20% price | Fall needed |
 |---|---|---|---|---|---|---|---|
-| UNH | $349.16 | 19.9 | 13% | 16.03 → 13.23 | ~13%/yr | ~$146 | ~58% |
+| UNH | $349.16 | 19.9 | 13% | 16.03 → 13.23 | ~10%/yr (deep dive) | $206 (deep dive 2026-12-19) | ~41% |
 | CI | $253.76 | 11.2 | 15% | 22.96 → 22.18 | ~15% | ~$161 | ~36% |
 | ELV | $366.95 | 15.6 | 14% | 17.98 → 25.21 | ~12% | ~$168 | ~54% |
 | MCK | $1,030.89 | 26.5 | n/a (negative book) | FY21 −28.26 → FY26 38.37 | ~14% | ~$389 | ~62% |

@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "UNH"
+name: "UnitedHealth Group"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # open DOJ criminal/civil probe of Medicare billing, Medicare Advantage rates and risk-score rules, PBM reform, thin insurance margins after 2024-25 cost shock
+tailwind: neutral
+updated: "2026-12-19"
+source: "Webull annual statements FY2019-FY2025, quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet; checked against UNH FY2025 release (2026-01-27: revenue $447.6B, GAAP EPS $13.23, adjusted $16.35 match; release CFO $19.7B vs Webull $19.3B) and Q3 2026 release; Webull price"
+notes: "Deep dive 2026-12-19 (Duet thread). 2026 guide GAAP EPS >= $19.50, adjusted >= $20.50 (Q3, Oct 13). 2027 outlook (Dec 16 investor day): revenue > $457B, adjusted EPS > $23.50; long-term EPS growth target 13-16% (about 2/3 operations, 1/3 capital deployment)."
+
+market:
+  price: 349.16            # close 2026-12-17 (Webull), same as the industry study
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 902    # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5617    # current debt incl. current leases
+  long_term_debt: 68714
+  lease_liabilities: 0     # TODO: need long-term operating lease liability from the 10-K (~1-2% of EV)
+  cash: 25845
+  short_term_investments: 0
+  operating_cash_needed: 25845  # [Inference] most cash sits in regulated insurance subsidiaries; no excess counted
+  minority_interest: 7449       # book value (Optum physician groups etc.)
+  non_operating_assets: 0       # long-term investments ($60.8B) back medical reserves, not counted
+
+# history: Webull annual. net_income = net income to UNH shareholders. buybacks_net = net stock repurchased (cash flow).
+# 2024 includes ~$8.3B unusual charges (Brazil sale loss, Change Healthcare cyberattack). 2025 Q4 had near-zero profit.
+history:
+  - {year: 2019, revenue: 242155, net_income: 13839, dividends: 3932, buybacks_net: 4463, equity_end: 57616, d_and_a: 2720, capex: 2071, interest_expense: 1627, other_adjustments: 0}
+  - {year: 2020, revenue: 257141, net_income: 15403, dividends: 4584, buybacks_net: 2810, equity_end: 65491, d_and_a: 2891, capex: 2051, interest_expense: 1704, other_adjustments: 0}
+  - {year: 2021, revenue: 287597, net_income: 17285, dividends: 5280, buybacks_net: 3645, equity_end: 71760, d_and_a: 3103, capex: 2454, interest_expense: 1653, other_adjustments: 0}
+  - {year: 2022, revenue: 324162, net_income: 20120, dividends: 5991, buybacks_net: 5747, equity_end: 77772, d_and_a: 3400, capex: 2802, interest_expense: 1945, other_adjustments: 0}
+  - {year: 2023, revenue: 371622, net_income: 22381, dividends: 6761, buybacks_net: 6647, equity_end: 88756, d_and_a: 3972, capex: 3386, interest_expense: 3035, other_adjustments: 0}
+  - {year: 2024, revenue: 400278, net_income: 14405, dividends: 7533, buybacks_net: 7154, equity_end: 92658, d_and_a: 4099, capex: 3499, interest_expense: 3594, other_adjustments: 0}
+  - {year: 2025, revenue: 447567, net_income: 12056, dividends: 7916, buybacks_net: 4718, equity_end: 94110, d_and_a: 4361, capex: 3622, interest_expense: 4030, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 23000 # UNLEVERED, forward (2027). 2027 adjusted EPS guide > $23.50, less ~$0.70 for capex above
+                                   # depreciation (capex $3.6B vs D&A ex-amortization ~$2.8B), less ~$0.30 for charges that
+                                   # recur most years -> ~$22.50 x 902m = ~$20.3B after interest; plus ~$3.2B after-tax
+                                   # interest ($4.0B paid) -> ~$23.4B, rounded down to $23.0B for reserve releases in 2026
+                                   # results. SBC is already a cost inside adjusted EPS.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08                 # [Inference] management targets 13-16% EPS growth, ~2/3 from operations (~9-10%);
+                                   # cut for flat Medicare Advantage, 1.2-1.5m fewer commercial members in 2027, Optum Rx
+                                   # margin falling 4.1% -> 2.3%, PBM reform. 2019-2023 net income grew ~12.8%/yr.
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Fact] dividends + buybacks 68% of net income 2020-2025; rest went to acquisitions
+  holding_years: 5
+  exit_ev_oe: 15                   # [Inference] ~17x unlevered OE today; UNH traded ~18-20x earnings before 2024
+  target_return: 0.20
+  margin_of_safety:                # blank -> 40% (high risk)

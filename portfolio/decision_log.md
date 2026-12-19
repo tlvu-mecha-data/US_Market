@@ -1432,3 +1432,11 @@ Format:
 - Review on: Q2 FY2027 results (early Jan 2027) or price below ~$55. Open: lease liabilities from the 10-Q, proxy (pay, succession).
 - Numbers: Webull, checked against 8-K releases Q3 FY2026 (2026-04-08) and Q1 FY2027 (2026-10-06). Write-up `industries/materials/RPM/research.md`.
 - Plain-English doc: https://claude.ai/artifact/VftarG5KqyKxfqZZq5bMU4
+
+## 2026-12-19 — UNH (UnitedHealth Group): Watch, buy price $206
+
+- Decision: **Watch**, buy price **$206** (close $349.16 on 2026-12-17; ~41% fall needed). Expected ~10%/yr at today's price. Risk high, 40% MOS.
+- Why: best franchise in managed care (insurance + Optum), ROE 26–29% before 2024, recovering from the 2024–25 cost shock (2026 GAAP EPS guide ≥ $19.50, 2027 adjusted > $23.50). But ~17× forward unlevered owner earnings already prices the recovery; fails the 20-cent test (~5c per $1 kept on the 2026 guide); open DOJ criminal/civil probe of Medicare billing; government sets most prices; members shrink in 2027.
+- Review on: Q4 2026 results (mid-January 2027) or price below ~$250. Open: DOJ probe status, lease liabilities and SBC from the Q3 10-Q.
+- Numbers: Webull, checked against FY2025 release (2026-01-27) and Q3 2026 release. Write-up `industries/healthcare_services/UNH/research.md`.
+- Plain-English doc: https://claude.ai/artifact/DQp1HrEBcLJS4Q73pb36Js
