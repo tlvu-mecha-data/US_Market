@@ -8,7 +8,7 @@ Rules: buy price = min(intrinsic value × (1 − margin of safety), highest pric
 adjusted by risk. ROE uses start-of-year equity; "$ per $1 retained" must be ≥ 20%.
 
 <!-- AUTO_TABLE:START -->
-_Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
+_Generated 2026-12-19 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Holding
 
@@ -90,6 +90,7 @@ _Generated 2026-12-18 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TRV](../industries/insurance/TRV/research.md) | insurance | neutral | $377.51 | 2026-12-17 | $242.45 | **$169.71** | 122.4% above | 1.3% | 15.8% | 28.2% | P/B 2.67x | 2026-12-18 |
 |  | [SCI](../industries/business_services/SCI/research.md) | business_services | neutral | $72.58 | 2026-12-17 | $63.57 | **$32.49** | 123.4% above | 8.4% | 34.7% | — | EV/OE 18.6x | 2026-12-18 |
 |  | [UTMD](../industries/medical_devices/UTMD/research.md) | medical_devices | neutral | $69.59 | 2026-12-17 | $47.90 | **$31.13** | 123.5% above | -3.5% | 12.9% | 2.8% | EV/OE 16.1x | 2026-12-18 |
+|  | [BROS](../industries/restaurants_leisure/BROS/research.md) | restaurants_leisure | neutral | $32.51 | 2026-12-17 | $26.30 | **$14.51** | 124.0% above | 3.9% | 9.3% | — | EV/OE 41.6x | 2026-12-18 |
 |  | [GRMN](../industries/tech_hardware/GRMN/research.md) | tech_hardware | neutral | $273.16 | 2026-12-17 | $166.41 | **$121.22** | 125.3% above | -1.0% | 19.5% | 22.4% | EV/OE 31.6x | 2026-12-18 |
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |

@@ -1390,3 +1390,13 @@ Format:
 - What would prove me wrong: volumes growing 1-2%/yr with commercial pay intact and HHS plan leaving rates alone.
 - Review on: Q4 2026 results (Feb 2027), 2026 10-K, or price near $70-90.
 - Plain-English doc: https://claude.ai/artifact/4j3aMjp4gcvvFxS4hEQ1iS
+
+## 2026-12-18 — BROS (Dutch Bros): Watch, buy price $14.51
+- Price $32.51 (close 2026-12-17). Intrinsic value $26.30 (10% discount); 20%-a-year price $14.51 (lower than intrinsic less 40% = $15.78). Expected ~4%/yr at today's price.
+- Why: drive-thru coffee chain, 1,273 shops (960 company-run), growing 15-20%/yr (185+ openings 2026, ~250 in 2027). ~42x 2026 owner earnings (~$150m unlevered). At ~15% return on new capital, 18% growth uses all earnings, so the return comes only from the 2031 sale price.
+- Quality: ROE on start equity (all owners, 25% tax) 5% (2023), 9% (2024), 13% (2025), ~15% TTM; return on capital ~10%. 20c test passes narrowly: 28c per $1 of added capital from end-2023, 20c from end-2022.
+- Risk high (40% MOS): visits +0.4% in Q3 2026 and 2026 guidance cut; cannibalization flagged for 2027; McDonald's drinks and 7 Brew; $974m tax receivable agreement (charged via a normal 25% tax rate); founder controls the vote; capex $370-390m > owner earnings. No dishonesty red flags.
+- What would prove me wrong: visits growing 2%+ through the 2027 opening wave with ROE above 20%.
+- Review on: Q4 2026 results (Feb 2027), or price near $15.
+- Numbers: Webull, checked against the Q3 2026 8-K release. Write-up `industries/restaurants_leisure/BROS/research.md`.
+- Plain-English doc: https://claude.ai/artifact/WZXq9ygVSKTvCThio9sTfZ
