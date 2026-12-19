@@ -110,7 +110,7 @@ its deep dive, so the method lines up.
 | Ticker | Normal EPS | Growth yrs 1–5 | Intrinsic | 20%-a-year price | **Rough buy price** | Price | Fall needed |
 |---|---|---|---|---|---|---|---|
 | POOL | $10.80 | 6% | $189 | $129 | **$129** | $199.25 | 35% |
-| CNM | $2.20 | 7% | $41 | $23 | **$23** | $37.53 | 38% |
+| CNM | $2.20 | 7% | $41 | $23 | **$23** (deep dive 2026-12-18: $10.58 after Harrington debt) | $37.53 | 38% (72% vs deep dive) |
 | GPC | $8.00 | 3% | $118 | $68 | **$68** | $115.74 | 41% |
 | WSO | $11.30 | 6% | $198 | $139 | **$139** (deep dive $139.42) | $276.32 | 50% |
 | FERG | $9.80 | 6% | $172 | $110 | **$110** | $239.01 | 54% |

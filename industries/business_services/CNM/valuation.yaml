@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Years are Core & Main's own fiscal labels: FY2025 = year ended Feb 1 2026 (Webull calls it 2026).
+# Net income and equity are TOTAL (incl. the small non-controlling stake), because diluted shares include the exchangeable units.
+# OE basis [Inference]: pro forma with Harrington. Standalone FY2026E: net income ~$473M (9M $398M + Q4 ~$75M)
+# + D&A ~$190M (~$148M of it is amortisation of bought customer lists) - upkeep capex ~$55M - TRA payments ~$30M = ~$578M;
+# trimmed to ~$560M because tuck-in buying is needed to keep the network growing. Harrington adds ~$95M (no synergies)
+# to ~$140M (with $60M synergies by year 3) after tax: midpoint ~$115M. Total ~$675M.
+ticker: CNM
+name: Core & Main
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-18'
+source: Webull annual and quarterly statements (SEC data site blocked), checked against the FY2025 Q4 release (Mar 2026),
+  Q3 FY2026 release and Nov 10 2026 pre-announcement (8-Ks), Harrington deal release (8-K Dec 3 2026); price Webull close.
+notes: 'Lean deep dive 2026-12-18 (Duet). Largest US waterworks distributor (pipe, valves, fittings, storm drainage, meters,
+  fire protection), ~19% of a ~$39B market, 370+ branches. Pro forma for the $2.05B Harrington buy (close Q1 2027).'
+market:
+  price: 37.53
+  price_date: '2026-12-17'
+  price_source: Webull close
+  diluted_shares_m: 188.0
+balance_sheet:
+  period: 'Q3 FY2026 (Nov 1 2026) + Harrington funding'
+  short_term_debt: 17.0
+  long_term_debt: 3679.0      # 2,429 now + ~1,250 new deal debt
+  lease_liabilities: 1200.0   # NOT leases: $750M CD&R 7% convertible preferred (debt-like) + ~$450M present value of the $680M tax receivable agreement owed to former owners
+  cash: 138.0                 # 188 less ~50 used in the deal
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 73.0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 3642.3, net_income: 44.5, dividends: 0, buybacks_net: 0, equity_end: 800.7, d_and_a: 152.7, capex: 11.9}
+- {year: 2021, revenue: 5004.0, net_income: 225.0, dividends: 0, buybacks_net: -764.0, equity_end: 1831.0, d_and_a: 150.0, capex: 20.0}
+- {year: 2022, revenue: 6651.0, net_income: 581.0, dividends: 59.0, buybacks_net: 0, equity_end: 2410.0, d_and_a: 148.0, capex: 25.0}
+- {year: 2023, revenue: 6702.0, net_income: 531.0, dividends: 0, buybacks_net: 1390.0, equity_end: 1524.0, d_and_a: 154.0, capex: 39.0}
+- {year: 2024, revenue: 7441.0, net_income: 434.0, dividends: 0, buybacks_net: 217.0, equity_end: 1774.0, d_and_a: 194.0, capex: 35.0}
+- {year: 2025, revenue: 7647.0, net_income: 462.0, dividends: 0, buybacks_net: 176.0, equity_end: 2074.0, d_and_a: 192.0, capex: 46.0, sbc: 17.0}
+assumptions:
+  normalized_owner_earnings: 675
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

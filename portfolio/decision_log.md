@@ -1400,3 +1400,11 @@ Format:
 - Review on: Q4 2026 results (Feb 2027), or price near $15.
 - Numbers: Webull, checked against the Q3 2026 8-K release. Write-up `industries/restaurants_leisure/BROS/research.md`.
 - Plain-English doc: https://claude.ai/artifact/WZXq9ygVSKTvCThio9sTfZ
+
+## 2026-12-18 — CNM (Core & Main): Watch, buy price $10.58
+- Price $37.53 (close 2026-12-17). Owner earnings ~$675M pro forma with Harrington (~$560M standalone); EV ~$12.0B incl. debt after the deal, $750M CD&R preferred and ~$450M PV of the TRA → 17.8x OE. Intrinsic ~$33; 20%-a-year price $10.58 (standalone $15.21). Expected ~6%/yr at today's price (~10% at an 18x exit).
+- Why: largest US waterworks distributor (~19% of ~$39B), ROE 22-32%, steady municipal demand; but profit flat since the FY2022 pipe-price peak (20c test ~3c since then), and the $2.05B Harrington buy (~15.8x EBITDA before $60M synergies) lifts leverage to ~3.3x while buybacks run at a record.
+- Risk high (35% MOS): leverage, deal integration, housing/light commercial softness, CD&R back as a 7% preferred holder (converts at $52).
+- What would prove me wrong: Harrington synergies delivered and net income growing again with leverage back near 2.5x.
+- Review on: FY2026 results (late Mar 2027) and Harrington close (Q1 2027).
+- Plain-English doc: https://claude.ai/artifact/PBdu8t1cJFbHJ21XAvCdXE
