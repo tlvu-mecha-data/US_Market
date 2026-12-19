@@ -1506,3 +1506,11 @@ Format:
   the Q3 2026 release (8-K ex99.1, SEC Archives). Leases and product split TODO from the 10-K.
 - Review on: FY2026 results (mid-January 2027).
 - Plain-English doc: https://claude.ai/artifact/QmxRAoJ1R9mmgeJqgpuc3i
+
+## 2026-12-19 — Asset managers and brokers — industry study + 10 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (close 2026-12-18 → buy): TROW 94.13→85 (~16%/yr), FHI 59.14→48 (~14%), HLI 128.20→87,
+  IBKR 81.37→29, BX 113.67→56, SEIC 102.00→60, SCHW 92.78→45, GS 822.92→415, MS 168.21→84, BLK 1106.31→442.
+- Why: best businesses (IBKR, BLK, SCHW) fully priced; unloved active managers cheap on ~0-3% growth.
+- Too hard: APO, IVZ, BEN, TPG, JEF, VIRT.
+- Review on: Q4 2026 results (Jan-Feb 2027).

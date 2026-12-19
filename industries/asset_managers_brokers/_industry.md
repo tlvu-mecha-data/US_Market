@@ -1,37 +1,94 @@
-# Industry: Asset managers and brokers
+# Industry: Asset managers, brokers and investment banks
 
 Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-17
-Valuation type: Financial (P/B – ROE)
+Updated: 2026-12-19
+Valuation type: Operating (EV / owner earnings) for fee businesses; Financial (P/B tied to ROE) for balance-sheet brokers and investment banks.
 
-> Why neutral: Assets grow with markets; fee pressure from the shift to passive funds. [Guess: first pass, confirm in the industry analysis]
+> **Verdict in one paragraph.** Fee-based money managers are capital-light (ROE 20-30%) but their revenue follows markets,
+> and active managers keep losing money to index funds. Alternative managers (Blackstone, KKR, Apollo) grow faster but
+> depend on performance fees and, in 2026, on private-credit sentiment. Balance-sheet firms (Schwab, Interactive Brokers,
+> Morgan Stanley, Goldman) are bank-like: Schwab and IBKR earn much of their profit on client cash. The best businesses are
+> **Interactive Brokers**, **BlackRock**, **Schwab** and **SEI**, but they are priced for it. The closest to our 20% target
+> are the unloved active managers: **T. Rowe Price (~16% a year expected at $94.13, buy $85)** and **Federated Hermes
+> (~14%, buy $48)**, both cheap because of steady outflows, so we assume little or no growth. Wind **neutral**: markets and
+> savings grow over time; fee pressure and the shift to ETFs are permanent headwinds for active managers.
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** our own reasoning · **[Reference]** news or third party.
+> Numbers: SEC EDGAR companyfacts pulled 2026-12-18/19 by `data/peer_metrics.py` (34 companies) and `data/latest_quarter.py`;
+> prices Webull close 2026-12-18. Exchanges and data firms (CME, ICE, TW, MKTX...) are in `financial_data_exchanges`.
 
 ## 1. Industry economics
 
-- How the industry makes money:
-- Supply and demand, cyclicality:
-- What decides cost and competitive advantage:
-- Regulation and policy that matter:
-- Tailwind or headwind for the next 10 years, with evidence:
+| Group | Companies | Economics |
+|---|---|---|
+| Traditional asset managers | BLK, TROW, BEN, IVZ, AMG, FHI, AB, APAM, VCTR, WT | Fees as a % of assets; margins 25-45%; active managers shrinking |
+| Alternative managers | BX, KKR, APO, ARES, CG, TPG, BAM | Management fees + performance fees; GAAP profit noisy |
+| Wealth / platforms | SCHW, IBKR, LPLA, RJF, SF, AMP, SEIC | Interest on client cash + advisory fees; rate-sensitive |
+| Investment banks and advisers | GS, MS, JEF, EVR, HLI, PJT, LAZ, PIPR, MC | Deal and trading cycles; pay ~55-60% of revenue |
 
-## 2. Key metrics to compare companies in this industry
+- Operating margin is not meaningful for GS and IBKR (interest-heavy revenue lines); shown blank above 100%.
+- Retained earnings test: fee managers pay out most profit, so the test matters little; where it fails (BLK 5c company
+  basis) it shows deals paid with shares.
 
-- Net flows
-- fee rate
-- operating margin
-- assets per employee
+## 2. Peer table
 
-## 3. Peer table
-
-USD millions; ratios are 5-year averages unless noted. ROE uses beginning-of-year equity.
-Source: SEC EDGAR 10-K data (write the date you pulled it).
-
-| Ticker | Market cap | Gross margin | EBIT margin | ROIC | ROE (start equity) | $ earned per $1 retained (5y) | Net debt / EBITDA | CFO / net income | SBC / revenue | EV/OE now | EV/OE 10y median | Status |
+USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/m when equity tiny or negative).
+| Ticker | FY | Revenue | Net income | Op. margin last | Op. margin 10y | ROE 10y avg | ROE worst | Retained (company) | Retained per share 10y | Revenue growth 10y | SBC/revenue | Share count change 5y |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| MS | 2025 | 70,645 | 16,861 | 31% | 46% | 12% | 8% | 16c | 20c | 7% | 3% | -2% |
+| GS | 2025 | 58,283 | 17,176 |  | 98% | 11% | 5% | 44c | 18c | 6% | 6% | -12% |
+| APO | 2025 | 32,049 | 3,492 | 23% | 21% | 22% | -52% | 66c |  |  | 2% | 6% |
+| BLK | 2025 | 24,216 | 5,553 | 29% | 46% | 14% | 12% | 5c |  |  | 5% | 6% |
+| SCHW | 2025 | 23,921 | 8,852 | 48% | 50% | 15% | 10% | 61c | 20c | 14% | 1% | 26% |
+| KKR | 2025 | 19,464 | 2,370 | 51% | 61% | 17% | -3% | 4c |  |  | 4% |  |
+| AMP | 2025 | 18,911 | 3,563 | 24% | 21% | 46% | 18% | 111c | 17c | 4% | 1% | -22% |
+| RJF | 2026 | 17,539 | 2,368 |  | 12% | 17% | 12% | 10c | 17c | 12% | 1% | -6% |
+| LPLA | 2025 | 16,989 | 863 | 9% | 12% | 42% | 27% | 10c | 14c | 15% | 0% | -2% |
+| BX | 2025 | 14,450 | 3,019 | 53% | 53% | 36% | 15% |  |  | 12% | 10% | 12% |
+| JEF | 2025 | 10,824 | 631 | 8% | 19% | 6% | 1% | -12c | 15c | -1% | 1% | -23% |
+| BEN | 2026 | 9,415 | 1,075 | 12% | 18% | 9% | 4% |  | -18c | 4% | 2% | 5% |
+| TROW | 2025 | 7,315 | 2,087 | 30% | 39% | 27% | 17% | -24c | 11c | 6% | 3% | -5% |
+| IVZ | 2025 | 6,377 | -726 | -11% | 14% | 6% | -5% |  | -114c | 2% | 1% | -2% |
+| SF | 2025 | 6,348 | 684 | 27% | 19% | 12% | 3% | 8c | 15c | 10% | 3% | -4% |
+| BAM | 2025 | 4,817 | 2,398 | 61% | 62% | 88% | 74% |  |  |  | 3% |  |
+| CG | 2025 | 4,780 | 809 | 27% | 29% | 26% | -9% | 35c | 34c | 5% | 8% | 3% |
+| ARES | 2025 | 4,756 | 527 | 27% | 28% | 23% | 4% |  |  | 19% | 16% |  |
+| TPG | 2025 | 4,670 | 185 | 16% | 5% | 3% | 1% |  |  |  | 17% |  |
+| EVR | 2025 | 3,880 | 592 | 21% | 24% | 37% | 17% | 14c | 21c | 12% | 17% | -1% |
+| VIRT | 2025 | 3,632 | 468 | 34% | 30% | 25% | -6% |  |  | 16% | 3% | -30% |
+| LAZ | 2025 | 3,186 | 237 | 10% | 17% | 38% | -14% |  | -119c | 3% |  | -6% |
+| HLI | 2025 | 2,618 | 426 | 20% | 22% | 22% | 17% | 25c | 21c |  |  | -0% |
+| IBKR | 2025 | 2,440 | 984 |  |  | 16% | 8% | 29c | 26c | 7% | 5% | 32% |
+| SEIC | 2025 | 2,297 | 715 | 27% | 26% | 29% | 24% | 53c | 14c | 6% | 2% | -15% |
+| AMG | 2025 | 2,074 | 717 | 57% | 47% | 17% | 0% | 94c | 11c |  |  | -29% |
+| PIPR | 2025 | 1,904 | 281 | 20% | 13% | 11% | -8% |  | 55c | 11% | 7% | 19% |
+| FHI | 2025 | 1,801 | 403 | 29% | 27% | 31% | 22% |  | 23c | 7% | 2% | -22% |
+| PJT | 2025 | 1,714 | 180 | 20% | 17% | 96% | -112% |  |  | 15% | 14% |  |
+| VCTR | 2025 | 1,306 | 330 | 37% | 37% | 24% | -2% | 29c | 27c | 18% | 2% | -10% |
+| APAM | 2025 | 1,197 | 290 | 33% | 36% | 101% | 38% |  |  | 4% | 2% | 18% |
+| WT | 2025 | 494 | 109 | 35% | 32% | 14% | -11% | 187c | 17c | 5% | 4% | -3% |
 
-## 4. Verdict: who is the best business here and why
+## 3. Deep dives (2026-12-19, lean)
 
-## 5. Companies in this folder
+| Ticker | Type | Intrinsic | Buy price | Price 2026-12-18 | Expected return at price | Margin | Note |
+|---|---|---|---|---|---|---|---|
+| TROW | active manager | $126 | **$85** | $94.13 | 16.1% | 30% | **Closest**; ~9x OE, outflows |
+| FHI | money funds | $84 | **$48** | $59.14 | 14.4% | 30% | Rate cuts hurt |
+| HLI | adviser | $125 | **$87** | $128.20 | 9.5% | 30% | Restructuring leader |
+| IBKR | broker | $41 | **$29** | $81.37 | 7.8% | 30% | Best business; 6x book |
+| BX | alternatives | $87 | **$56** | $113.67 | 6.8% | 35% | OE an estimate |
+| SEIC | platform | $90 | **$60** | $102.00 | 6.4% | 25% | Steady |
+| SCHW | broker | $64 | **$45** | $92.78 | 5.4% | 30% | Cash-sweep earner |
+| GS | investment bank | $592 | **$415** | $822.92 | 4.6% | 30% | Peak year TTM |
+| MS | investment bank + wealth | $120 | **$84** | $168.21 | 4.4% | 30% | Peak year TTM |
+| BLK | asset manager | $641 | **$442** | $1,106.31 | -0.9% | 25% | EV/OE 32x |
 
-| Ticker | Status | Buy price | Research |
-|---|---|---|---|
+All Watch. **Watch not now:** KKR, ARES, CG, AMG, AB, APAM, VCTR, WT, EVR, PJT, LPLA, RJF, SF, AMP.
+**Too hard:** APO (GAAP loss TTM, Athene insurance balance sheet), IVZ (loss year, impairments), BEN (falling margins,
+Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (low ROE, First Brands exposure 2025
+[Reference]), LAZ, VIRT, GLXY (crypto).
+
+## 4. Method notes
+
+- BLK deal amortisation (~$0.5bn) and BX owner earnings (blend of GAAP and distributable earnings) are estimates (TODO).
+- TROW and BLK seed/co-investments taken as side assets only for TROW (~$2bn, TODO exact).
