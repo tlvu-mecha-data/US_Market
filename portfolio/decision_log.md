@@ -1485,7 +1485,6 @@ Format:
   the Q3 2026 release (SEC data service blocked from Duet). SBC, leases and landfill liabilities TODO from the FY2025/FY2026 10-K.
 - Review on: FY2026 10-K (late Jan / Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/5wnSLiHdZA18Cx3tMratpx
-<<<<<<< Updated upstream
 ## 2026-12-19 — LIN (Linde plc): Watch, buy price $207
 
 - Price $492.24 (Webull close 2026-12-17). Intrinsic ~$276; less 25% (low risk) = $207; 20%-a-year price $213. Expected return at today's price ~2.7%/yr.
@@ -1495,7 +1494,6 @@ Format:
 - Review on: FY2026 results (early Feb 2027) or price below ~$300.
 - Numbers: Webull, checked against the Q3 2026 8-K and 10-Q. Write-up `industries/materials/LIN/research.md`.
 - Plain-English doc: https://claude.ai/artifact/Kf1LUw2iTSDGRJGGFcqB2X
-=======
 
 ## 2026-12-19 — FAST (Fastenal) — Watch
 - Price: $51.84 (Webull close 2026-12-17)  Buy price: **$18.66**  Intrinsic value: $25.77; after 25% MOS $19.33; 20%-return price $18.66
@@ -1508,4 +1506,3 @@ Format:
   the Q3 2026 release (8-K ex99.1, SEC Archives). Leases and product split TODO from the 10-K.
 - Review on: FY2026 results (mid-January 2027).
 - Plain-English doc: https://claude.ai/artifact/QmxRAoJ1R9mmgeJqgpuc3i
->>>>>>> Stashed changes
