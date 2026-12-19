@@ -94,6 +94,7 @@ _Generated 2026-12-19 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PG](../industries/food_household/PG/research.md) | food_household | headwind | $171.90 | 2026-12-17 | $126.33 | **$80.64** | 113.2% above | 3.1% | 31.5% | — | EV/OE 26.7x | 2026-12-18 |
 |  | [PM](../industries/food_household/PM/research.md) | food_household | headwind | $178.92 | 2026-12-17 | $128.67 | **$83.36** | 114.6% above | 4.6% | — | — | EV/OE 23.6x | 2026-12-18 |
 |  | [ASML](../industries/semiconductors/ASML/research.md) | semiconductors | tailwind | $1,396.20 | 2026-12-17 | $921.84 | **$645.29** | 116.4% above | 3.5% | 59.0% | 117.3% | EV/OE 42.5x | 2026-12-18 |
+|  | [WM](../industries/business_services/WM/research.md) | business_services | neutral | $235.20 | 2026-12-17 | $161.94 | **$108.44** | 116.9% above | 6.1% | 32.4% | — | EV/OE 25.5x | 2026-12-19 |
 |  | [AWI](../industries/building_construction/AWI/research.md) | building_construction | tailwind | $176.81 | 2026-12-17 | $120.29 | **$81.42** | 117.2% above | 2.6% | 41.4% | — | EV/OE 23.7x | 2026-12-18 |
 |  | [BSX](../industries/medical_devices/BSX/research.md) | medical_devices | tailwind | $45.34 | 2026-12-17 | $43.25 | **$20.76** | 118.5% above | 5.2% | 8.4% | — | EV/OE 18.3x | 2026-12-18 |
 |  | [PAYC](../industries/software/PAYC/research.md) | software | tailwind | $238.79 | 2026-12-17 | $167.55 | **$109.30** | 118.5% above | 0.8% | 31.5% | 40.9% | EV/OE 28.3x | 2026-12-18 |

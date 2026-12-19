@@ -1472,3 +1472,16 @@ Format:
 - What would prove me wrong: growth stays ~10%/yr per share for a decade with margins at 16%+, making 30x+ fair.
 - Review on: FY2026 results (early Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/VH3g49EAa35YEmX9KeFZ3F
+
+## 2026-12-19 — WM (Waste Management) — Watch
+- Price: $235.20 (Webull close 2026-12-17)  Buy price: **$108**  Intrinsic value: $162; after 25% MOS $121.45; 20%-return price $108.44
+- Thesis: largest US trash hauler and landfill owner; landfills are local near-monopolies, route density, recession-proof volumes;
+  Q3 2026 core price +5.8% on flat volume, adjusted operating EBITDA margin 31%; ROE on start equity 21–40% every year 2017–25.
+- Retained test: ~17c per $1 per share 2016–25 on GAAP EPS (~19c adjusted), fails narrowly; ~14c on all capital used counting
+  ~$9.1B of debt added 2021–25 (Stericycle, Advanced Disposal).
+- Why only Watch: 25.5× unlevered owner earnings (~$4.6B); expected ~6%/yr at $235.20 if the multiple drifts to 20×, ~11% if it holds.
+  Debt $23.4B (~2.9× EBITDA), Stericycle still low margin, volumes flat.
+- Method: EV/owner earnings; growth 7% then 6%, payout 90%, exit 20×, MOS 25% (low risk). Numbers from Webull, checked against
+  the Q3 2026 release (SEC data service blocked from Duet). SBC, leases and landfill liabilities TODO from the FY2025/FY2026 10-K.
+- Review on: FY2026 10-K (late Jan / Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/5wnSLiHdZA18Cx3tMratpx

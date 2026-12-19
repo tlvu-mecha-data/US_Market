@@ -1,0 +1,70 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WM"
+name: "Waste Management, Inc."
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: low                  # landfill moat, recession-resistant volumes, price above inflation; debt ~2.9x EBITDA is the main offset; MOS 25%
+tailwind: neutral
+updated: "2026-12-19"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; 2026 figures checked against WM's Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, filed Oct 2026). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-19 (Duet thread). Q3 2026 (30 Sep 2026): debt 23,370 (1,524 current + 21,846 long-term), cash 247, 397.7m shares outstanding, 399.8m Q3 diluted average. 2026 guide (affirmed Q3): revenue $26.275-26.475B (high end), adjusted operating EBITDA $8.15-8.25B, operating cash flow ~$6.5B, capex to support the business ~$2.5B, sustainability growth capex ~$0.25B, free cash flow $3.75-3.85B (high end), buybacks ~$2B."
+
+market:
+  price: 235.20            # USD per share, close 2026-12-17 (Webull daily bar); 236.37 on 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 399.8  # Q3 2026 weighted-average diluted (Webull, matches 8-K EPS)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1524
+  long_term_debt: 21846    # includes finance leases
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025
+  cash: 247
+  short_term_investments: 0
+  operating_cash_needed: 250   # ~1% of sales; WM runs with very little cash
+  minority_interest: 1
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income = GAAP. dividends = cash paid.
+# buybacks_net = net stock repurchased less issued (cash flow statement; 2025 was a net issue of 61).
+# interest_expense = net interest (non-operating).
+history:
+  - {year: 2016, revenue: 13609, net_income: 1182, dividends: 726, buybacks_net: 662, equity_end: 5297, d_and_a: 1301, capex: 1339, sbc: , interest_expense: 440, other_adjustments: 0}
+  - {year: 2017, revenue: 14485, net_income: 1949, dividends: 750, buybacks_net: 655, equity_end: 6019, d_and_a: 1376, capex: 1509, sbc: , interest_expense: 431, other_adjustments: 0}
+  - {year: 2018, revenue: 14914, net_income: 1925, dividends: 802, buybacks_net: 952, equity_end: 6275, d_and_a: 1477, capex: 1694, sbc: , interest_expense: 415, other_adjustments: 0}
+  - {year: 2019, revenue: 15455, net_income: 1670, dividends: 876, buybacks_net: 181, equity_end: 7068, d_and_a: 1574, capex: 1818, sbc: , interest_expense: 466, other_adjustments: 0}
+  - {year: 2020, revenue: 15218, net_income: 1496, dividends: 927, buybacks_net: 339, equity_end: 7452, d_and_a: 1671, capex: 1632, sbc: , interest_expense: 486, other_adjustments: 0}
+  - {year: 2021, revenue: 17931, net_income: 1816, dividends: 970, buybacks_net: 1284, equity_end: 7124, d_and_a: 1999, capex: 1904, sbc: , interest_expense: 401, other_adjustments: 0}
+  - {year: 2022, revenue: 19698, net_income: 2238, dividends: 1077, buybacks_net: 1456, equity_end: 6849, d_and_a: 2038, capex: 2587, sbc: , interest_expense: 445, other_adjustments: 0}
+  - {year: 2023, revenue: 20426, net_income: 2304, dividends: 1136, buybacks_net: 1258, equity_end: 6903, d_and_a: 2071, capex: 2895, sbc: , interest_expense: 560, other_adjustments: 0}
+  - {year: 2024, revenue: 22063, net_income: 2746, dividends: 1210, buybacks_net: 209, equity_end: 8252, d_and_a: 2267, capex: 3231, sbc: , interest_expense: 594, other_adjustments: 0}
+  - {year: 2025, revenue: 25204, net_income: 2708, dividends: 1334, buybacks_net: -61, equity_end: 9990, d_and_a: 2863, capex: 3227, sbc: , interest_expense: 902, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4600  # UNLEVERED. Built in research.md §6: levered owner earnings ~$3.85B on the 2026 guide
+                                   # (operating cash flow ~$6.5B - capex to support the business ~$2.5B - SBC ~$0.12B [Inference,
+                                   # TODO: 10-K amount]; sustainability growth capex treated as growth, not maintenance)
+                                   # + after-tax interest ~$0.74B (~$0.95B x (1 - 22%)). GAAP net income 2026 ~ $3.1B
+                                   # (9 months $2.33B); owner earnings sit above it because D&A includes ~$0.4B+ of acquired
+                                   # intangible amortization (Stericycle) that needs no cash.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07                 # [Inference] price 4-6%/yr above cost inflation, flat-to-1% volume, Stericycle margin repair,
+                                   # end of the heavy renewable-gas/recycling capex cycle, ~1-2%/yr fewer shares
+  growth_6_10: 0.06                # [Inference] normalized EPS grew ~11%/yr 2016-2025 but partly from added debt; slower later
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # [Fact-based] 2026: dividends + buybacks > 90% of free cash flow (Q3 2026 release)
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] below WM's ~25x today; a steady landfill owner has rarely traded under ~18x
+  target_return: 0.20
+  margin_of_safety: 0.25           # low business risk
+  buy_price_override:

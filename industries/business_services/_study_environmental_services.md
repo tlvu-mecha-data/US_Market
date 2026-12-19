@@ -52,7 +52,7 @@ ROE here is profit divided by equity at the start of the year (Webull data). "Re
 
 | Company | Business | Price | P/E now | ROE last 3 yrs | Return now | Rough buy zone |
 |---|---|---|---|---|---|---|
-| Waste Management (WM) | Garbage, landfills | $235.20 | 31 | 33-40% | ~11% | ~$65 |
+| Waste Management (WM) | Garbage, landfills | $235.20 | 31 | 33-40% | ~11% | $108 (deep dive 2026-12-19: Watch, ~6%/yr) |
 | Republic Services (RSG) | Garbage, landfills | $240.87 | 33 | 18-19% | ~10% | ~$55 |
 | Cintas (CTAS) | Uniform rental | $225.39 | 44 | 40-42% | ~11% | ~$45 |
 | Waste Connections (WCN) | Rural garbage | $169.40 | 38 | 8-14% | ~11% | ~$45 |
