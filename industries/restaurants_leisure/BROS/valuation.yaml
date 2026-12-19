@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted, ALL economic units (Up-C: Class A plus
+# OpCo units held by founders/pre-IPO owners that can be swapped 1:1 into Class A).
+
+ticker: "BROS"
+name: "Dutch Bros Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # young chain (1,273 shops) still proving it lasts; traffic growth fell to +0.4% in Q3 2026; cannibalization
+                           # flagged for 2027; drive-thru coffee competition (Starbucks, McDonald's, 7 Brew); founder controls the vote
+                           # (Class B/C super-voting); ~$974m tax receivable agreement owed to pre-IPO owners; capex ~$380m/yr
+tailwind: neutral
+updated: "2026-12-18"
+source: "Webull annual statements FY2020-FY2025 and quarters to Q3 2026 (data.sec.gov blocked from this session); Q3 2026 checked against the 8-K exhibit 99.1 (sec.gov Archives, web fetcher): shops, same-shop sales, TRA, debt, share counts, guidance; Webull price"
+notes: "Deep dive 2026-12-18 (Duet thread). Up-C: we value 100% of the business (income before the non-controlling interest) on 178.0m fully exchanged diluted shares (Q3 2026 release), so minority interest = 0. Webull tax rate (~13% in 2025) is low because the OpCo share held by founders is taxed in their hands; we use a normal 25% tax on all pre-tax profit. The TRA pays 85% of tax savings from exchanges to the pre-IPO owners, so a normal tax rate already charges that cost; the $974m TRA liability is NOT also subtracted. Finance leases (~$407m) are treated as debt, operating leases as rent."
+
+market:
+  price: 32.51             # USD per share, close 2026-12-17 (Webull pre_close on 2026-12-18; $33.40 intraday 12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 178.0  # adjusted fully exchanged diluted shares, Q3 2026 release (Class A 138.2m diluted + OpCo units 39.8m)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4.8     # current portion of term loan / revolver (8-K Q3 2026: $4.8m current + $192.9m long-term)
+  long_term_debt: 192.9
+  lease_liabilities: 407.4 # finance leases: $390.6m long-term + ~$16.9m current (Webull); operating leases kept as rent
+  cash: 194.6
+  short_term_investments: 0
+  operating_cash_needed: 40  # ~2% of revenue
+  minority_interest: 0     # all OpCo units counted in diluted_shares_m
+  non_operating_assets: 0
+
+# history: Webull. net_income = profit after tax BEFORE the non-controlling interest (all units), restated at a 25% tax rate
+# on pre-tax profit for 2023-2025 so years compare (reported: 2023 $10.0m, 2024 $66.5m, 2025 $117.3m).
+# equity_end = total equity including non-controlling interest. capex includes new shops (growth). 2023 also raised $331.2m of new shares (not entered as negative buybacks so the payout line stays readable).
+history:
+  - {year: 2022, revenue: 739.0, net_income: -12.5, dividends: 0, buybacks_net: 0, equity_end: 252.0, d_and_a: 44.7, capex: 187.9, sbc: , interest_expense: 18.0, other_adjustments: 0}
+  - {year: 2023, revenue: 965.8, net_income: 12.7, dividends: 0, buybacks_net: 0, equity_end: 675.9, d_and_a: 69.1, capex: 228.5, sbc: , interest_expense: 32.3, other_adjustments: 0}
+  - {year: 2024, revenue: 1281.0, net_income: 63.7, dividends: 0, buybacks_net: 0, equity_end: 763.9, d_and_a: 93.0, capex: 221.7, sbc: , interest_expense: 27.0, other_adjustments: 0}
+  - {year: 2025, revenue: 1638.2, net_income: 101.7, dividends: 0, buybacks_net: 0, equity_end: 897.9, d_and_a: 115.1, capex: 241.1, sbc: , interest_expense: 28.3, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 150  # UNLEVERED. FY2026 pre-tax ~ $172m (9M $137.3m + Q4 ~$35m, guidance cut) + net interest ~$28m = ~$200m
+                                  # before interest and tax, x 0.75 = $150m. TTM to Q3 2026: pre-tax $168.4m. Maintenance capex taken
+                                  # = D&A (generous to a young fleet); the rest of ~$380m capex is new shops. SBC (~$26m/yr) already
+                                  # inside GAAP profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.18                # [Inference] shops +15-20%/yr (185 in 2026, ~250 in 2027), same-shop sales slowing to ~2-3%,
+                                  # cannibalization in 2027; margins assumed flat (EBITDA margin flat at ~18% in 2026)
+  growth_6_10: 0.10
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15         # [Inference] TTM unlevered OE ~$147m on ~$1.42b of capital (equity + debt + finance leases - cash);
+                                  # shop level returns are higher but corporate cost and leases take a lot. 18% growth at 15% ROIC
+                                  # needs all earnings and more, so no cash comes back to owners for 5 years.
+  holding_years: 5
+  exit_ev_oe: 22                  # [Guess] a chain still growing ~10%/yr in 2031; today ~42x
+  target_return: 0.20
+  margin_of_safety: 0.40          # high risk
+  buy_price_override:
