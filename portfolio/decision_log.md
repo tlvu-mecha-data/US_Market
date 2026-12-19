@@ -1440,3 +1440,12 @@ Format:
 - Review on: Q4 2026 results (mid-January 2027) or price below ~$250. Open: DOJ probe status, lease liabilities and SBC from the Q3 10-Q.
 - Numbers: Webull, checked against FY2025 release (2026-01-27) and Q3 2026 release. Write-up `industries/healthcare_services/UNH/research.md`.
 - Plain-English doc: https://claude.ai/artifact/DQp1HrEBcLJS4Q73pb36Js
+
+## 2026-12-19 — ENSG (The Ensign Group): Watch, buy price $101
+
+- Decision: **Watch**, buy price **$101** (close $194.11 on 2026-12-17; ~48% fall needed). Expected ~7%/yr at today's price. Risk high, 40% MOS.
+- Why: best operator in skilled nursing, revenue and GAAP EPS up ~15%/yr from buying and fixing homes, little debt, owns 189 properties. But ~29× unlevered owner earnings prices in years of growth; 20-cent test fails narrowly (~16c per $1 kept 2020–2025, ~13c on capital used); June 2026 short reports (Hunterbrook, Muddy Waters) allege understaffing and a "license rental" scheme, disputed by Ensign, no regulator action; two past federal settlements; ~69% government payers.
+- What would prove me wrong: claims fade with clean surveys and no probe, and returns on new capital rise back above 20%; then the buy price moves up toward ~$110–125.
+- Review on: Q4 2026 results (Feb 2027) and the 2026 10-K. Move to Too hard if DOJ, a state attorney general or CMS opens a case on the claims.
+- Numbers: Webull, checked against Q3 2026 results release. Write-up `industries/healthcare_services/ENSG/research.md`.
+- Plain-English doc: https://claude.ai/artifact/8o8CmjvSaJKKPq4fyYQEBG

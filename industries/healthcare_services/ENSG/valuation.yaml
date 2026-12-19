@@ -1,0 +1,142 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ENSG"
+name: "The Ensign Group, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # short-seller allegations (Hunterbrook, Muddy Waters, June 2026), two past federal False Claims Act settlements, ~69% of revenue from Medicare/Medicaid
+tailwind: neutral
+updated: "2026-12-19"
+source: "Webull annual statements 2018-2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); Q3 2026 lines (revenue $1.48bn, GAAP net income $104.3m, GAAP EPS $1.76, adjusted EPS $2.03, cash $337.6m, long-term debt $194.7m, leases $2.09bn, 2026 guidance) checked against Ensign's Q3 2026 results release (copy on finviz.com) and match; Webull price"
+notes: "Deep dive 2026-12-19 (Duet thread). Grows by buying underperforming nursing homes (mostly leased, some owned) and turning them around. Operating leases (~$2.09bn, rent ~$67m a quarter) are a cost in EBIT, so not added as debt. 2026 adjusted EPS guide ($7.94-8.02) excludes stock pay and other items; we use GAAP (~$6.90 for 2026). Owner earnings: maintenance capex taken = D&A; the rest of capex plus acquisitions is growth."
+
+market:
+  price: 194.11            # USD per share, close 2026-12-17 (Webull pre_close; $196.92 close 2026-12-18)
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 59.3   # Q3 2026 diluted average 59.3m (58.35m outstanding at 2026-09-30)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4.0
+  long_term_debt: 194.7
+  lease_liabilities: 0     # operating leases treated as rent (already in EBIT)
+  cash: 337.6
+  short_term_investments: 54.1
+  operating_cash_needed: 118  # [Guess] ~2% of revenue
+  minority_interest: 4.1
+  non_operating_assets: 0  # $220m long-term investments back the captive insurance reserves, so not counted
+
+# history: Webull annual statements. buybacks_net = net stock repurchased (cash flow; negative = net issued).
+history:
+  - year: 2018
+    revenue: 1754.601
+    net_income: 92.364          # to Ensign shareholders - incl. $32.9m discontinued (Pennant)
+    dividends: 9.419
+    buybacks_net: -9.369          # negative = net shares issued (options/stock plans)
+    equity_end: 590.935          # Ensign shareholders' equity
+    d_and_a: 47.344
+    capex: 140.262
+    sbc:
+    interest_expense: 15.992          # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2019
+    revenue: 2036.524
+    net_income: 110.534          # to Ensign shareholders - incl. $18.8m discontinued; Pennant spun off Oct 2019
+    dividends: 10.19
+    buybacks_net: -2.097          # negative = net shares issued (options/stock plans)
+    equity_end: 654.197          # Ensign shareholders' equity
+    d_and_a: 51.054
+    capex: 213.136
+    sbc:
+    interest_expense: 14.275          # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2020
+    revenue: 2402.596
+    net_income: 170.478          # to Ensign shareholders - COVID year, flattered by federal relief
+    dividends: 10.83
+    buybacks_net: 12.346          # negative = net shares issued (options/stock plans)
+    equity_end: 818.077          # Ensign shareholders' equity
+    d_and_a: 54.571
+    capex: 75.323
+    sbc:
+    interest_expense: 9.92          # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2021
+    revenue: 2627.461
+    net_income: 194.652          # to Ensign shareholders
+    dividends: 11.548
+    buybacks_net: 0.938          # negative = net shares issued (options/stock plans)
+    equity_end: 1020.768          # Ensign shareholders' equity
+    d_and_a: 55.985
+    capex: 167.774
+    sbc:
+    interest_expense: 5.69          # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2022
+    revenue: 3025.468
+    net_income: 224.681          # to Ensign shareholders
+    dividends: 12.168
+    buybacks_net: 10.512          # negative = net shares issued (options/stock plans)
+    equity_end: 1247.332          # Ensign shareholders' equity
+    d_and_a: 62.355
+    capex: 172.281
+    sbc:
+    interest_expense: 7.604          # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2023
+    revenue: 3729.355
+    net_income: 209.399          # to Ensign shareholders - operating profit dipped; TODO check 10-K for a litigation accrual
+    dividends: 12.89
+    buybacks_net: -18.369          # negative = net shares issued (options/stock plans)
+    equity_end: 1491.865          # Ensign shareholders' equity
+    d_and_a: 72.387
+    capex: 173.978
+    sbc:
+    interest_expense: 7.025          # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2024
+    revenue: 4260.485
+    net_income: 297.973          # to Ensign shareholders
+    dividends: 13.671
+    buybacks_net: -22.286          # negative = net shares issued (options/stock plans)
+    equity_end: 1837.111          # Ensign shareholders' equity
+    d_and_a: 84.138
+    capex: 158.24
+    sbc:
+    interest_expense: 7.063          # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2025
+    revenue: 5057.841
+    net_income: 343.971          # to Ensign shareholders
+    dividends: 14.41
+    buybacks_net: -9.044          # negative = net shares issued (options/stock plans)
+    equity_end: 2231.725          # Ensign shareholders' equity
+    d_and_a: 104.327
+    capex: 193.557
+    sbc:
+    interest_expense: 6.907          # interest paid (cash flow)
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 394   # UNLEVERED. 2026 operating income ~$525m (9M $385.3m + Q4 ~$140m; TTM $509m), maintenance
+                                   # capex = D&A, x (1 - 25% tax) = ~$394m. Stock pay is already a cost in GAAP operating income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.12                 # [Inference] revenue +15%/yr and GAAP EPS +~15%/yr 2021-2026 from ~50 acquisitions a year
+                                   # plus occupancy gains; slower on a bigger base and if the short-seller claims slow deals
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15          # [Inference] after-tax operating return on extra capital ~13-15% (research.md section 3);
+                                   # 12% growth at 15% keeps ~80% of earnings in the business
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] still growing ~8-10%/yr in 2031; today ~29x
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:
