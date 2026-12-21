@@ -1601,3 +1601,17 @@ Format:
 - Why not now: price needs to fall ~51%; US comparable sales -0.2% in Q3 2026, low-income customers squeezed, ~$42B debt, new units mostly low-royalty licensed markets.
 - Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1; 2026 outlook from the Q4 2025 call. Write-up `industries/restaurants_leisure/MCD/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — APD (Air Products) — Watch at $100 (Duet)
+
+- Decision: Watch. Buy price $100 (20%-a-year price $100.23; intrinsic $185 less 35% = $120). Close $289.32 (2026-12-18);
+  ~1.6%/yr expected at an 18x exit, ~8% if today's ~25x holds.
+- Why: same industrial-gas moat as Linde, core profit growing again (adj. EPS $13.45, +12%; FY2027 guide $14.15-14.50), but
+  ~$6.9B pre-tax written off on clean-hydrogen and other projects in FY2025-26, debt $3.3B → $17.8B since 2019, and NEOM
+  green ammonia (one-third owned, APD sells the output) still unproven. 20c test fails: ~17c per share on adjusted EPS before
+  write-offs, ~7-11c on all capital added.
+- Method: EV/unlevered owner earnings ~$3.05B; NEOM's own non-recourse debt and partners' equity netted out, APD's stake at
+  zero; growth 6% then 5%, payout 55%, exit 18x, MOS 35% (high risk). Numbers from Webull, checked against 8-K releases
+  (FY2025, Q3 FY2026, FY2026, Louisiana exit) and the FY2026 annual report.
+- Review on: Q1 FY2027 results (~early Feb 2027), NEOM start-up and first ammonia prices.
+- Plain-English doc: https://claude.ai/artifact/Q2rc4iPuw5nQYVjciWBrAw

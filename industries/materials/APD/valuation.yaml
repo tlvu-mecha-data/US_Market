@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "APD"
+name: "Air Products and Chemicals, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # gas moat is real, but ~$6.9B of project write-offs in FY2025-26, NEOM green ammonia (APD sole buyer/marketer of output) not yet running, debt up ~5x since 2019
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (fiscal year ends 30 Sep); checked against APD's 8-K exhibit 99.1 for FY2026 (2026-11-05), Q3 FY2026 (2026-07-30) and FY2025 (2025-11-06), the 8-K of 2026-06-30 on the Louisiana exit, and the FY2026 annual report / 10-K (sec.gov archive and a public copy); Webull close 2026-12-18"
+notes: "Deep dive 2026-12-21 (Duet thread). GAAP profit is distorted by business and asset actions: FY2024 includes a ~$1.6B pre-tax gain on selling the LNG business; FY2025 $3.7B pre-tax charges (three US projects exited ~$2.4B, smaller energy-transition projects ~$0.76B, two China coal-gasification plants ~$0.43B, severance ~$0.12B); FY2026 $3.15B (Louisiana clean energy complex, Casa Grande green hydrogen, smaller clean-energy projects ~$2.9B; China gasification write-down $0.22B). other_adjustments bring net income to company adjusted EPS. NEOM Green Hydrogen Co. (one-third APD) is consolidated: its $5.26B non-recourse debt and $2.0B partner equity sit in APD's debt and minority interest."
+
+market:
+  price: 289.32            # Webull close 2026-12-18 (pre_close in the 2026-12-21 snapshot); trading ~$289.53 midday 2026-12-21
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 222.9  # FY2026 diluted average; 222.69m outstanding at 30 Sep 2026
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 998.7   # short-term borrowings $77.0M + current long-term debt $921.7M (8-K FY2026)
+  long_term_debt: 16780.1  # long-term debt $16,607.7M + related-party $172.4M; includes NEOM's $5,258.9M non-recourse debt
+  lease_liabilities: 700   # NOT leases: stands in for remaining cash cost of the FY2026 project exits (company said up to $925M) [Guess]; TODO: operating lease liabilities from 10-K
+  cash: 1331.7
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 2870.0  # includes NEOM partners' equity $2,004M
+  non_operating_assets: 7263 # NEOM claims carried by NEOM itself: non-recourse debt $5,259M + partners' equity $2,004M. APD's own one-third equity in NEOM is valued at zero (not yet earning; offtake risk) [Inference]
+
+# history: Webull annual statements, net income = continuing operations attributable to APD.
+# buybacks_net = -(net stock issued); APD has not bought back shares in this period.
+# maintenance_capex = D&A [Guess, conservative]; capex includes consolidated NEOM construction.
+# interest_expense = cash interest paid (much interest is capitalized on projects under construction).
+# other_adjustments = (company adjusted EPS - GAAP continuing EPS) x diluted shares. FY2017-2018 use Webull normalized EPS.
+history:
+  - {year: 2017, revenue: 8188, net_income: 1134.4, dividends: 787.9, buybacks_net: -68.4, equity_end: 10086.2, d_and_a: 865.8, capex: 1039.7, maintenance_capex: 866, sbc: 0, interest_expense: 125.9, other_adjustments: 325}
+  - {year: 2018, revenue: 8930, net_income: 1692.4, dividends: 897.8, buybacks_net: -76.2, equity_end: 10857.5, d_and_a: 970.7, capex: 1568.4, maintenance_capex: 971, sbc: 0, interest_expense: 123.1, other_adjustments: 37}
+  - {year: 2019, revenue: 8919, net_income: 1747.6, dividends: 994.0, buybacks_net: -68.1, equity_end: 11053.6, d_and_a: 1082.8, capex: 1989.7, maintenance_capex: 1083, sbc: 0, interest_expense: 155.9, other_adjustments: 71}
+  - {year: 2020, revenue: 8856, net_income: 1901.0, dividends: 1103.6, buybacks_net: -34.1, equity_end: 12079.8, d_and_a: 1185.0, capex: 2509.0, maintenance_capex: 1185, sbc: 0, interest_expense: 67.2, other_adjustments: -38}
+  - {year: 2021, revenue: 10323, net_income: 2028.8, dividends: 1256.7, buybacks_net: -10.6, equity_end: 13539.7, d_and_a: 1321.3, capex: 2464.2, maintenance_capex: 1321, sbc: 0, interest_expense: 150.4, other_adjustments: -127}
+  - {year: 2022, revenue: 12699, net_income: 2243.5, dividends: 1383.3, buybacks_net: -19.3, equity_end: 13144.0, d_and_a: 1338.2, capex: 2926.5, maintenance_capex: 1338, sbc: 0, interest_expense: 128.5, other_adjustments: 73}
+  - {year: 2023, revenue: 12600, net_income: 2292.8, dividends: 1496.6, buybacks_net: -24.0, equity_end: 14312.9, d_and_a: 1358.3, capex: 4626.4, maintenance_capex: 1358, sbc: 0, interest_expense: 131.5, other_adjustments: 269}
+  - {year: 2024, revenue: 12101, net_income: 3842.1, dividends: 1564.9, buybacks_net: -7.9, equity_end: 17036.5, d_and_a: 1451.1, capex: 6796.7, maintenance_capex: 1451, sbc: 0, interest_expense: 198.2, other_adjustments: -1072}
+  - {year: 2025, revenue: 12037, net_income: -386.5, dividends: 1584.1, buybacks_net: -1.1, equity_end: 15024.9, d_and_a: 1564.2, capex: 7022.6, maintenance_capex: 1564, sbc: 0, interest_expense: 192.2, other_adjustments: 3067}
+  - {year: 2026, revenue: 12991, net_income: 532.1, dividends: 1603.1, buybacks_net: 0, equity_end: 14280.8, d_and_a: 1521.9, capex: 4203.9, maintenance_capex: 1522, sbc: 0, interest_expense: 217.3, other_adjustments: 2465}
+
+assumptions:
+  normalized_owner_earnings: 3050  # UNLEVERED (interest added back; debt counted in EV). FY2026 adjusted net income $2,998M
+                                   # + after-tax interest ~$170M + D&A $1,522M - maintenance capex ~D&A $1,522M
+                                   # - working-capital growth and equity-affiliate profit not paid out as cash ~$120M [Guess].
+                                   # Cross-check: FY2026 CFO $4,681M - maintenance ~$1,520M + after-tax interest ~$170M ≈ $3.3B (CFO includes NEOM partners' share).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.06                 # [Guess] FY2027 adj. EPS guide +5-8%; adjusted EPS 2019-26 ~7%/yr but on ~$15B of new debt; backlog $3.3B; capex cut to $3.0-3.5B
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.55               # dividends ~53% of adjusted profit; no buybacks; rest to capex / debt
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] EV/OE now ~25x; 18x allows for lower trust after the write-offs
+  target_return: 0.20
+  margin_of_safety: 0.35           # high-ish risk: project execution record, NEOM offtake exposure
+  buy_price_override:
