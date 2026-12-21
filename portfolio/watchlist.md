@@ -95,6 +95,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MCRI](../industries/restaurants_leisure/MCRI/research.md) | restaurants_leisure | neutral | $104.15 | 2026-12-21 | $94.58 | **$62.19** | 67.5% above | 6.6% | 17.4% | 53.1% | EV/OE 15.6x | 2026-12-21 |
 |  | [UTHR](../industries/pharma_biotech/UTHR/research.md) | pharma_biotech | neutral | $561.23 | 2026-12-18 | $514.08 | **$334.15** | 68.0% above | 4.9% | 18.7% | 24.7% | EV/OE 19.4x | 2026-12-21 |
 |  | [SAIA](../industries/transportation/SAIA/research.md) | transportation | neutral | $308.14 | 2026-12-17 | $285.48 | **$181.74** | 69.5% above | 7.5% | 21.6% | 8.0% | EV/OE 24.2x | 2026-12-18 |
+|  | [MLI](../industries/materials/MLI/research.md) | materials | neutral | $52.36 | 2026-12-21 | $47.51 | **$30.88** | 69.6% above | 5.4% | 40.8% | 29.9% | EV/OE 15.3x | 2026-12-21 |
 |  | [UNH](../industries/healthcare_services/UNH/research.md) | healthcare_services | neutral | $349.16 | 2026-12-17 | $418.70 | **$205.67** | 69.8% above | 10.0% | 22.5% | -10.0% | EV/OE 17.2x | 2026-12-19 |
 |  | [SEIC](../industries/asset_managers_brokers/SEIC/research.md) | asset_managers_brokers | neutral | $102.00 | 2026-12-18 | $89.99 | **$59.84** | 70.5% above | 6.4% | 27.9% | 74.5% | EV/OE 19.9x | 2026-12-19 |
 |  | [SLGN](../industries/materials/SLGN/research.md) | materials | neutral | $37.42 | 2026-12-21 | $31.27 | **$21.89** | 70.9% above | 3.2% | 19.5% | -2.1% | EV/OE 16.1x | 2026-12-21 |
