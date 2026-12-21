@@ -1669,3 +1669,11 @@ Format:
   against the Q3 2026 release (8-K, sec.gov) and Q4 2025 prepared remarks. 10-K contingencies (asbestos, environmental) TODO.
 - Review on: FY2026 results (late January 2027), or a price near $60-75.
 - Plain-English doc: https://claude.ai/artifact/2AW7PWDTKeR98dfqLmvCDo
+
+## 2026-12-21 — ROL (Rollins): Watch, buy price $15 (Duet)
+
+- Decision: Watch. Intrinsic $22 (10% discount, 7%/6%/3% growth); 30% margin of safety (medium risk) → $15.44; 20%/yr price with 20x exit and 60% payout $15.07. Price $38.06 (Webull 2026-12-21; $37.21 close 2026-12-18), ~32.3x unlevered owner earnings (~$585M), ~-0.3%/yr expected (~9% if the multiple holds).
+- Quality: largest US pest control (Orkin), capex <1% of sales, ROE 32-40% on start equity 2020-25. 20c test passes: ~31c company level 2020-25 (30c per share; 28c 2016-25), ~21c counting added net debt. Tool's 65c treats buybacks as paid out; ignore it.
+- Why not now: needs a ~60% fall; AI search cutting home leads (residential organic +2.3% Q3 2026), op. margin -140bp, insurance/claims ~2x, TTM profit flat; ~40% of cash goes to buying small firms; FTC non-compete order 2026.
+- Numbers: Webull, checked against the Q3 2026 release. Write-up `industries/business_services/ROL/research.md`; Claude Doc https://claude.ai/artifact/BYbXEKmn1bhbkKg2Sit3JR.
+- Review on: Q4 2026 results and 10-K (Feb 2027): residential organic growth, margin, lead cost, LOR stake, leases.
