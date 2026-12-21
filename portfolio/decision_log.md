@@ -2119,3 +2119,18 @@ Format:
 - Numbers: Webull. Write-up `industries/conglomerates/DJCO/research.md`.
 - Review on: FY2026 10-K (late Dec 2026).
 - Plain-English doc: https://claude.ai/artifact/KpMZheA6ZoxfhQuGz8BoiA
+
+## 2026-12-21 — AMCR (Amcor) — Watch at $5.19, high risk (Duet)
+
+- Decision: Watch. Buy price $5.19 (20%-a-year price with a 13x exit; intrinsic $27 less 40% is $16.22). Close $40.60
+  (2026-12-21); ~3.7%/yr expected (~15% if today's ~17.2x multiple holds; ~$15.6B of net claims make the equity swing).
+- Why: world's largest consumer packager after the all-stock Berry merger (closed Apr 30, 2025); flexibles ~55%, rigids
+  ~45%; $650M synergy target, ~$2.5B of non-core sales under review, ~6.4% dividend yield. But debt ~$14.8B (~3.9x
+  EBITDA), goodwill and intangibles $18.7B (negative tangible equity), dividend ≈ GAAP profit, volumes ~+1%, plastic
+  regulation, transition-period outlook already cut; per-share GAAP EPS fell $3.01 (FY2021) → $2.38 (FY2026). 20c test
+  n/a (pays out everything).
+- Method: EV/owner earnings on cash: FY2026 FCF $1,229M → normal levered OE ~$1,500M, unlevered ~$2,000M; growth 4% then
+  2.5%, payout 80%, exit 13x, MOS 40% (high risk). Numbers from Webull, checked against the FY2026 10-K and the Sep 2026
+  10-Q (sec.gov stored copies). Share consolidation details and segment EBIT TODO.
+- Review on: Jul-Dec 2026 transition 10-K/T (~Feb 2027), or a price near $16.
+- Plain-English doc: https://claude.ai/artifact/HyaAZjFWpmxG9Ahc7kY2EX

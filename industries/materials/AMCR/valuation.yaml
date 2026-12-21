@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AMCR"
+name: "Amcor plc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # ~$14.8B debt (~3.9x EBITDA) after the all-stock Berry merger, integration still running, pays out ~100% of GAAP profit
+tailwind: headwind         # packaging study 2026-12-21: commodity plastics headwind (soft volumes, packaging-waste rules)
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end June 30; per-share history restated by Webull); checked against Amcor FY2026 10-K (Berry merger closed Apr 30 2025, 7.25 Amcor shares per Berry share; $650M synergy target by year three; fiscal year moves to Dec 31, transition period Jul-Dec 2026; flexibles ~55% / rigids ~45% of sales; debt $14.0B at Jun 30 2026; goodwill+intangibles $18.7B; non-core sales ~$2.5B under review, ~$500M sold or in progress; 462.35M shares Aug 12 2026) and Q1 transition-period 10-Q (sales $6,129M, NI $242M, EPS $0.52, restructuring/integration $62M, amortization $140M, debt $14,843M, cash $832M, lease liabilities noncurrent $819M, dividend $0.65, 462.35M shares Nov 3 2026), sec.gov stored copies; Q1 call summary (Benzinga via Webull); Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). Share count fell from ~2.3B after the Berry merger to ~462M by Aug 2026 [Inference: a 1-for-5 share consolidation; the 10-K extract does not mention it; Webull per-share history is restated]. equity_end = Webull book value per share x diluted shares (rough)."
+
+market:
+  price: 40.60             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 463.5  # 462.35M outstanding Nov 3 2026 (10-Q cover) + ~1M dilution
+
+balance_sheet:
+  period: "Q1 transition period (30 Sep 2026)"
+  short_term_debt: 253     # short-term $174M + current maturities $79M
+  long_term_debt: 14590
+  lease_liabilities: 1020  # noncurrent $819M + current [Guess ~$200M]
+  cash: 832
+  short_term_investments: 0
+  operating_cash_needed: 490   # ~2% of ~$24.5B sales
+  minority_interest: 100   # [Guess] small
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 12467.5, net_income: 612.2, dividends: 761.1, buybacks_net: 602.6, equity_end: 4744, d_and_a: 651.6, capex: 399.5, maintenance_capex: 420, sbc: 0, interest_expense: 184.7, other_adjustments: 88}
+  - {year: 2021, revenue: 12861, net_income: 939, dividends: 742, buybacks_net: 329, equity_end: 4829, d_and_a: 574, capex: 468, maintenance_capex: 440, sbc: 0, interest_expense: 139, other_adjustments: 72}
+  - {year: 2022, revenue: 14544, net_income: 805, dividends: 732, buybacks_net: 630, equity_end: 4162, d_and_a: 625, capex: 527, maintenance_capex: 460, sbc: 0, interest_expense: 135, other_adjustments: 179}
+  - {year: 2023, revenue: 14694, net_income: 1048, dividends: 723, buybacks_net: 519, equity_end: 4107, d_and_a: 586, capex: 526, maintenance_capex: 460, sbc: 0, interest_expense: 259, other_adjustments: -79}
+  - {year: 2024, revenue: 13640, net_income: 730, dividends: 722, buybacks_net: 81, equity_end: 3873, d_and_a: 595, capex: 492, maintenance_capex: 470, sbc: 0, interest_expense: 310, other_adjustments: 74}
+  - {year: 2025, revenue: 15009, net_income: 511, dividends: 845, buybacks_net: 107, equity_end: 11730, d_and_a: 722, capex: 580, maintenance_capex: 560, sbc: 0, interest_expense: 347, other_adjustments: 227}
+  - {year: 2026, revenue: 23506, net_income: 1106, dividends: 1195, buybacks_net: 66, equity_end: 11839, d_and_a: 1479, capex: 922, maintenance_capex: 920, sbc: 0, interest_expense: 610, other_adjustments: 190}
+
+assumptions:
+  normalized_owner_earnings: 2000  # UNLEVERED. FY2026 (first full year with Berry): GAAP NI $1,106M incl. ~$250M pre-tax
+                                   # restructuring/integration and ~$560M amortization of acquired intangibles (non-cash).
+                                   # Cash view: CFO $2,151M - capex $922M = FCF $1,229M after ~$270M working-capital outflow
+                                   # and integration cash; normal levered owner earnings ~$1,500M (FCF + WC normalization +
+                                   # part of integration cash, before the rest of the $650M synergies), + after-tax interest
+                                   # ~$495M ($610M at ~19% tax) ≈ $2,000M. Maintenance capex ≈ depreciation (~$920M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.19
+  growth_1_5: 0.04                 # [Guess] volumes ~+1% (Q1 organic +1%), plus remaining synergies (company: double-digit
+                                   # adjusted EPS growth in 2027) and lower interest as debt falls to ~3x
+  growth_6_10: 0.025
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # dividend $2.60/share (~$1.2B) + debt paydown
+  holding_years: 5
+  exit_ev_oe: 13                   # [Guess] ~17x EV/OE today; plastic packaging ~8-10x EBITDA
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk: leverage, integration, plastic regulation
+  buy_price_override:
