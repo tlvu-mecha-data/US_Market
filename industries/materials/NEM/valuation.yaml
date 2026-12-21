@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "NEM"
+name: "Newmont Corporation"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow: profit set by the gold price (losses in 2022-23, record profit 2025-26); 5-year ROE 5.1%; growth came from two large share-funded purchases (Goldcorp 2019, Newcrest 2023) followed by write-offs. Reference 20%-a-year price $28.80 at ~$2,800 gold vs $106.69."
+risk: high                 # gold price taker; mines in Ghana, Peru, PNG, Suriname, Argentina, Australia, Canada, Nevada JV
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Goldcorp bought Apr 2019 (shares ~533m -> ~820m); Newcrest bought Nov 2023 (-> ~1,150m); several smaller mines sold 2024-25 [Reference]. Equity_end = book value per share x approximate year-end shares [Inference]."
+
+market:
+  price: 106.69             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1043    # shares outstanding 30 Sep 2026 (Webull); buybacks ~$5.2B in 9 months of 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 134
+  long_term_debt: 5450      # incl. leases $363M
+  lease_liabilities: 0
+  cash: 8827
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 175
+  non_operating_assets: 0   # equity stakes ($4.1B long-term investments) left out to be conservative
+
+history:
+  - {year: 2016, revenue: 6680, net_income: -629, dividends: 67, buybacks_net: 0, equity_end: 10746, d_and_a: 1213, capex: 1133, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 7379, net_income: -114, dividends: 134, buybacks_net: 0, equity_end: 10535, d_and_a: 1261, capex: 866, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 7253, net_income: 341, dividends: 301, buybacks_net: 98, equity_end: 10502, d_and_a: 1215, capex: 1032, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 9740, net_income: 2805, dividends: 889, buybacks_net: 479, equity_end: 21738, d_and_a: 1960, capex: 1463, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 11497, net_income: 2829, dividends: 834, buybacks_net: 470, equity_end: 23094, d_and_a: 2300, capex: 1302, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 12222, net_income: 1166, dividends: 1757, buybacks_net: 525, equity_end: 22077, d_and_a: 2304, capex: 1653, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 11915, net_income: -429, dividends: 1746, buybacks_net: 0, equity_end: 19382, d_and_a: 2132, capex: 2131, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 11812, net_income: -2494, dividends: 1415, buybacks_net: 0, equity_end: 29055, d_and_a: 2093, capex: 2666, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 18682, net_income: 3348, dividends: 1145, buybacks_net: 1246, equity_end: 29906, d_and_a: 2560, capex: 3402, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 22669, net_income: 7085, dividends: 1106, buybacks_net: 2303, equity_end: 33992, d_and_a: 2521, capex: 3035, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4800 # UNLEVERED, at a mid-cycle gold price of ~$2,800/oz [Guess]. 2025 free cash flow $7.4B (CFO $10.5B -
+                                  # capex $3.0B) at ~$3,400 gold [Reference for price]; each $100/oz moves after-tax cash by ~$0.4B
+                                  # (~5.9M oz) -> ~$7.4B - 6 x $0.4B = ~$5.0B; less a little for interest received on cash -> ~$4.8B.
+                                  # TTM to Q3 2026: CFO $13.1B - capex $3.0B = $10.1B at today's record gold.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.0                 # [Inference] production flat to lower after mine sales; reserves deplete; buybacks help per share only
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90
+  holding_years: 5
+  exit_ev_oe: 12                  # [Guess] mid-cycle multiple for a gold miner
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
