@@ -1825,6 +1825,14 @@ Format:
 - Issues: mature casual dining, produce/delivery cost overrun in Q2 FY2027, LongHorn comps slowing (9.5% → 3.0%), $900m notes due 2027, Uber Eats exclusive deal.
 - Numbers: Webull, checked against the Q1 FY2027 10-Q; Q2 FY2027 from news coverage [Reference]. Write-up `industries/restaurants_leisure/DRI/research.md`; Claude Doc https://claude.ai/artifact/TR8qp7DTBNtaRtKE9nQTJf. Review on Q3 FY2027 results (late March 2027).
 
+## 2026-12-21 — Energy — industry study + 9 deep dives (US_Market workspace)
+
+- Decision: all Watch, valued at mid-cycle (FY2025, Brent ~$68) because 2026 earnings are a price spike. Close 2026-12-21 → buy:
+  EPD 37.10→15 (~6%/yr), EOG 143.57→68 (~2%), WMB 73.68→10, KMI 33.10→3.6, XOM 155.90→53, TPL 276.13→87, COP 132.37→42,
+  CVX 204.29→54, MPC 362.50→44.
+- Why: commodity cycles; the market prices 2026 earnings. Pipelines steady but fully priced.
+- Too hard: EXE, CRC, AR, CNX, KNTK, ET, NGL, PBF, DK, CVI, CLMT, VG.
+- Review on: an oil or refining bust; FY2026 10-Ks (Feb 2027).
 ## 2026-12-21 — ODC (Oil-Dri) — Watch at $31.66 (Duet)
 
 - Decision: Watch. Buy price $31.66 (20%-a-year price with a 16x exit; intrinsic $53 less 30% is $37.25). Close $68.96

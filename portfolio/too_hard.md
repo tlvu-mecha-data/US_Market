@@ -190,3 +190,9 @@ by the screening code; move one here when a person has looked at it.
 | CPRI | apparel_luxury | 2026-12-21 | unpredictable earnings | losses, Versace sold, brand decline. Details: `industries/apparel_luxury/_industry.md`. | n/a |
 | WWW | apparel_luxury | 2026-12-21 | unpredictable earnings | losses, debt. Details: `industries/apparel_luxury/_industry.md`. | n/a |
 | GIII | apparel_luxury | 2026-12-21 | unpredictable earnings | lost Calvin Klein/Tommy licences. Details: `industries/apparel_luxury/_industry.md`. | n/a |
+| ET | energy | 2026-12-21 | unpredictable earnings | governance and unitholder disputes, high debt, K-1. Details: `industries/energy/_industry.md`. | n/a |
+| VG | energy | 2026-12-21 | unpredictable earnings | IPO 2025, LNG contract disputes with buyers. Details: `industries/energy/_industry.md`. | three years of clean contracts |
+| PBF | energy | 2026-12-21 | unpredictable earnings | refining losses 2025, debt. Details: `industries/energy/_industry.md`. | n/a |
+| CVI | energy | 2026-12-21 | unpredictable earnings | refining losses, RINs exposure. Details: `industries/energy/_industry.md`. | n/a |
+| KNTK | energy | 2026-12-21 | unpredictable earnings | ROE erratic, debt 7x EBITDA. Details: `industries/energy/_industry.md`. | n/a |
+| EXE | energy | 2026-12-21 | unpredictable earnings | losses 2023-24, merger integration. Details: `industries/energy/_industry.md`. | n/a |
