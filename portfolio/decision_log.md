@@ -2211,3 +2211,10 @@ Format:
 - Numbers: Webull, checked against the Q3 2026 10-Q (sec.gov stored copy). FY2025 10-K and segment profit TODO.
 - Review on: FY2026 results (Feb 2027), debt below ~2.5x EBITDA, or the new CEO's plan.
 - Plain-English doc: https://claude.ai/artifact/7EcA89XzQcFQZEWtyJWjCX
+
+## 2026-12-21 — HAS (Hasbro): Watch, buy price $50.70 (Duet)
+
+- Decision: Watch. 20%/yr price $50.70 (5 yrs, 15x exit, 85% paid out); intrinsic $84 less 35% = $54.74. Price $105.07 (close 2026-12-21), ~19x normalized unlevered owner earnings (~$0.9B), ~5%/yr expected; ~8.7% if 2026's level holds (20% price ~$62).
+- Quality: Wizards of the Coast (Magic) is excellent (~49% margin); the company fails the 20c test in substance: nothing retained since 2016, eOne bought with ~$3.4B new debt and shares then written off/sold, ~$3.6B charges 2022-2025.
+- Why not now: needs a ~52% fall; 2026 profit near a peak (record Magic, ~$55m one-off tariff refunds); ~$2.1B net debt; analyst downgrade Dec 18.
+- Numbers: Webull, checked against the Q2 and Q3 2026 results releases. Write-up `industries/restaurants_leisure/HAS/research.md`, doc https://claude.ai/artifact/7WCaSSFgUu1WU6EXbC92Sz
