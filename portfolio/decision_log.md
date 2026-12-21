@@ -2038,3 +2038,14 @@ Format:
   Q3 2026 10-Q (sec.gov stored copy). FY2025 10-K (leases, debt maturities, legal) TODO.
 - Review on: FY2026 results (early Feb 2027), or a price near $18-32.
 - Plain-English doc: https://claude.ai/artifact/EqyhjMNSdTZLXybCgBoEFE
+
+## 2026-12-21 — ALV (Autoliv) — Watch at $68.43 (Duet)
+
+- Decision: Watch. Buy price $68.43 (20%-a-year price with an 11x exit; intrinsic $146 less 30% is $102). Price $117.09 (2026-12-21);
+  ~9%/yr expected (~11% if today's ~13x holds).
+- Why: world leader in airbags and seatbelts (~40% share), sticky contracts, rising content per car, ROE ~22%, nearly all cash returned
+  (shares 87M -> 72M). But sells to price-squeezing carmakers, flat car production, raw materials, tariffs, restructuring; net debt
+  ~$1.7B. 20c test borderline pass (~21c per share 2019-25). ~12.8x ~$0.80B unlevered owner earnings.
+- Method: EV/owner earnings; growth 5% then 4%, ROIC 25% (80% payout), exit 11x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (~late Jan 2027), or a price near $70-80.
+- Plain-English doc: https://claude.ai/artifact/B7VXQh3JVrLEZUNszkMChZ

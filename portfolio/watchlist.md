@@ -74,6 +74,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SAIA](../industries/transportation/SAIA/research.md) | transportation | neutral | $308.14 | 2026-12-17 | $285.48 | **$181.74** | 69.5% above | 7.5% | 21.6% | 8.0% | EV/OE 24.2x | 2026-12-18 |
 |  | [UNH](../industries/healthcare_services/UNH/research.md) | healthcare_services | neutral | $349.16 | 2026-12-17 | $418.70 | **$205.67** | 69.8% above | 10.0% | 22.5% | -10.0% | EV/OE 17.2x | 2026-12-19 |
 |  | [SEIC](../industries/asset_managers_brokers/SEIC/research.md) | asset_managers_brokers | neutral | $102.00 | 2026-12-18 | $89.99 | **$59.84** | 70.5% above | 6.4% | 27.9% | 74.5% | EV/OE 19.9x | 2026-12-19 |
+|  | [ALV](../industries/autos/ALV/research.md) | autos | headwind | $117.09 | 2026-12-21 | $145.68 | **$68.43** | 71.1% above | 8.9% | 22.1% | 196.4% | EV/OE 12.8x | 2026-12-21 |
 |  | [ULTA](../industries/retail/ULTA/research.md) | retail | neutral | $620.21 | 2026-12-17 | $520.59 | **$362.02** | 71.3% above | 7.0% | 59.0% | — | EV/OE 22.0x | 2026-12-18 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [GD](../industries/aerospace_defense/GD/research.md) | aerospace_defense | tailwind | $359.28 | 2026-12-17 | $304.91 | **$200.19** | 79.5% above | 6.2% | 18.9% | 23.4% | EV/OE 21.7x | 2026-12-18 |
