@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LOPE"
+name: "Grand Canyon Education, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # very profitable and debt-free, but one main client (GCU), federal student-aid rules and past regulatory fights; MOS 35%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results and FY2026 guidance from GCE's release (4 Nov 2026, via Morningstar/PR Newswire). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). 9M 2026: revenue $840.2M (+5.3%), operating margin 24.4%, net income $164.2M, EPS $6.25 (adj. $6.47). Partner enrolments 145,270 (+5.2%): GCU online 115,520 (+7.1%), ground 23,650 (-4.1%), off-campus sites 7,780 (+12.6%). FY2026 guide: service revenue ~$1,161M, op. margin 27.6-27.7%, EPS $9.81-9.85 (adj. $10.09-10.13) on 26.0M shares. Buybacks $278.3M 9M 2026; $394.5M authorization left; 25.5M shares (2 Nov 2026). Cash + investments $162.1M; no debt. Q3 2025 had a $35.0M litigation settlement."
+
+market:
+  price: 112.78            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 26.0   # company guide for FY2026 diluted shares; 25.5M outstanding 2 Nov 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K
+  cash: 162
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 779, net_income: 259, dividends: 0, buybacks_net: 40, equity_end: 1443, d_and_a: 27, capex: 192, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2020, revenue: 844, net_income: 257, dividends: 0, buybacks_net: 133, equity_end: 1574, d_and_a: 30, capex: 105, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2021, revenue: 897, net_income: 260, dividends: 0, buybacks_net: 801, equity_end: 1045, d_and_a: 30, capex: 219, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2022, revenue: 911, net_income: 185, dividends: 0, buybacks_net: 604, equity_end: 638, d_and_a: 31, capex: 36, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 961, net_income: 205, dividends: 0, buybacks_net: 137, equity_end: 718, d_and_a: 32, capex: 45, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1033, net_income: 226, dividends: 0, buybacks_net: 173, equity_end: 784, d_and_a: 37, capex: 38, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1106, net_income: 216, dividends: 0, buybacks_net: 265, equity_end: 747, d_and_a: 40, capex: 35, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 245   # No debt. FY2026E net income ~$256M (EPS ~$9.83 x 26.0M) less after-tax interest income on cash (~$8M);
+                                   # capex ~= D&A (~$35-40M); SBC inside GAAP. 2019-21 profit included interest on the ~$1B GCU note. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05                 # [Inference] online enrolment +7%, ground -4%; revenue +5%; buybacks add per share
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0                # [Fact-based] all free cash goes to buybacks (no dividend, no debt)
+  holding_years: 5
+  exit_ev_oe: 12                   # [Inference] ~11.3x today; regulatory risk caps the multiple
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

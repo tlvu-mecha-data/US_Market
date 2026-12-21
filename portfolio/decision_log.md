@@ -2512,3 +2512,15 @@ Format:
 ## 2026-12-21 — CVCO — Watch, buy $322 (Duet)
 - Price $650.08 (Webull close), 27.5x earnings. Intrinsic $477; 20%-a-year price $322 (MOS 25%); ~1.3%/yr expected on normal OE $200M growing 6%.
 - Factory-built homes, net cash, sales +18% (acquisition); 20-cent test borderline (18-20c). Great business, price too high. Research: `industries/homebuilders/CVCO/`.
+
+## 2026-12-21 — LOPE (Grand Canyon Education) — Watch at $96.36 (Duet)
+
+- Decision: Watch. Buy price $96.36 (20%-a-year price with a 12x exit; intrinsic $150.88 less 35% is $98.07). Price $112.78
+  (2026-12-21), ~17% above; ~15.3%/yr expected.
+- Why: runs Grand Canyon University's programs for a share of tuition; 27-28% operating margin, no debt, capex ~= D&A, all cash to
+  buybacks (shares 48.1M -> 25.5M since 2019); EPS $5.37 -> ~$9.83 (2026 guide); ROE ~25%. FTC suit dismissed and ED fine dropped
+  in 2025. Risks: one client (GCU) paid mainly by federal student aid, the 2027 earnings test, rule changes with each administration.
+  20c n/a (pays out >100%); per share ~6-9c. ~11.3x ~$245M owner earnings.
+- Method: EV/owner earnings; growth 5% then 4%, 100% paid out, exit 12x, MOS 35%. Webull FY2018-25 + Q3 2026 release.
+- Review on: earnings-test results (early 2027), FY2026 10-K; buy below ~$96.
+- Plain-English doc: TODO (daily Doc limit reached; to be added)
