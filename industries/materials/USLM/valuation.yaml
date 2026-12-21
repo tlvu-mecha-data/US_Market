@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions (after the 5-for-1 split in 2024).
+
+ticker: "USLM"
+name: "United States Lime & Minerals, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small lime producer (Texas, Arkansas, Oklahoma, Colorado); controlled by one holder [Reference]; no debt
+tailwind: tailwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). 5-for-1 split in 2024 [Reference]; per-share figures before 2018 in Webull are pre-split. Only ~10.8M of 28.7M shares trade freely per Webull, so one holder controls most of the company [Inference; Reference for who]."
+
+market:
+  price: 103.72             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 28.69   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 439
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 139, net_income: 17.8, dividends: 2.8, buybacks_net: 2.8, equity_end: 179.6, d_and_a: 16.1, capex: 17.7, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 145, net_income: 19.7, dividends: 3.0, buybacks_net: 0.2, equity_end: 205.3, d_and_a: 16.5, capex: 21.3, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 144, net_income: 19.7, dividends: 3.0, buybacks_net: 0.3, equity_end: 223.0, d_and_a: 17.6, capex: 53.8, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 158, net_income: 26.1, dividends: 33.1, buybacks_net: 0.4, equity_end: 217.1, d_and_a: 17.6, capex: 27.1, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 161, net_income: 28.2, dividends: 3.6, buybacks_net: 0.5, equity_end: 243.2, d_and_a: 19.6, capex: 17.1, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 189, net_income: 37.0, dividends: 3.6, buybacks_net: 0.6, equity_end: 278.2, d_and_a: 20.9, capex: 29.9, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 236, net_income: 45.4, dividends: 4.5, buybacks_net: 0.6, equity_end: 321.1, d_and_a: 22.2, capex: 26.8, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 281, net_income: 74.5, dividends: 4.6, buybacks_net: 1.2, equity_end: 393.1, d_and_a: 23.8, capex: 34.3, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 318, net_income: 108.8, dividends: 5.7, buybacks_net: 3.4, equity_end: 497.7, d_and_a: 24.2, capex: 27.4, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 373, net_income: 134.3, dividends: 6.9, buybacks_net: 2.5, equity_end: 630.8, d_and_a: 25.2, capex: 62.7, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 125  # UNLEVERED [Inference]: TTM operating profit $157M x (1 - 21.5% tax) = $123M + D&A ~$26M - sustaining capex
+                                  # ~$25M (2025-26 capex ~$63-70M includes new kiln capacity) = ~$124M; interest on the $439M cash left out
+                                  # (cash counted separately).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.215
+  growth_1_5: 0.08                # [Inference] revenue +18%/yr 2020-25 mostly from price; new capacity; slower ahead
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 18                  # [Guess] below today's ~20x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
