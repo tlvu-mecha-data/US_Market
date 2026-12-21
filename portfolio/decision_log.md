@@ -2396,3 +2396,15 @@ Format:
 - Quality: ROTCE ~25% average 2017-2025, profitable in 2020, big buybacks (shares 817m -> 311m); per-share 20c ~13c (warning, buyback-driven).
 - Why not now: 10% card rate cap push (card yield 22.3%); in a cap case (ROTCE 8-12%) value ~$30-59, so even the buy price could lose money. Decide when Congress acts.
 - Numbers: Webull; Q3 2026 figures from press coverage (release not read). Write-up `industries/consumer_finance/SYF/research.md`.
+
+## 2026-12-21 — MOS (Mosaic) — Watch at $7.91 (Duet)
+
+- Decision: Watch, high risk. Buy price $7.91 = intrinsic $13.19 less 40%; the 20%-a-year price is below zero (net claims
+  ~$5.4B vs exit EV ~$9.1B), so we use intrinsic less the margin of safety, as for HCA and SLGN. Close $21.98 (2026-12-21);
+  ~16.5x mid-cycle unlevered OE (~$0.75B); about -1.6%/yr expected.
+- Why: four straight quarterly losses (TTM -$1.12B), phosphate curtailed (Bartow, Louisiana; two Florida mines idled) on high
+  sulfur costs; debt $5.9B plus gypsum-stack and closure obligations; 20c test fails (tool -4c; ~1-5c per share). Potash
+  strong; asset review; 0.62x book is not a margin of safety.
+- Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (AROs, Ma'aden stake value).
+- Review on: FY2026 results (Feb 2027), the asset review, or a price near $8.
+- Plain-English doc: to follow (daily document limit reached 2026-12-21).

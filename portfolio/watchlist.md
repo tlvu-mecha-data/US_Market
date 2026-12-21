@@ -265,6 +265,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ITW](../industries/industrial_machinery/ITW/research.md) | industrial_machinery | tailwind | $271.24 | 2026-12-17 | $148.14 | **$98.63** | 175.0% above | -0.5% | 94.5% | — | EV/OE 27.9x | 2026-12-18 |
 |  | [CSL](../industries/building_construction/CSL/research.md) | building_construction | tailwind | $397.48 | 2026-12-17 | $241.13 | **$144.18** | 175.7% above | 0.6% | 30.7% | — | EV/OE 25.0x | 2026-12-18 |
 |  | [FAST](../industries/business_services/FAST/research.md) | business_services | neutral | $51.84 | 2026-12-17 | $25.77 | **$18.66** | 177.8% above | -3.6% | 35.1% | 41.1% | EV/OE 43.2x | 2026-12-19 |
+|  | [MOS](../industries/materials/MOS/research.md) | materials | neutral | $21.98 | 2026-12-21 | $13.19 | **$7.91** | 177.9% above | -1.6% | 13.0% | -4.0% | EV/OE 16.5x | 2026-12-21 |
 |  | [WING](../industries/restaurants_leisure/WING/research.md) | restaurants_leisure | neutral | $150.90 | 2026-12-17 | $90.41 | **$54.24** | 178.2% above | 6.9% | — | — | EV/OE 35.5x | 2026-12-19 |
 |  | [AAPL](../industries/tech_hardware/AAPL/research.md) | tech_hardware | neutral | $328.73 | 2026-12-17 | $157.52 | **$118.14** | 178.3% above | -1.2% | 175.3% | — | EV/OE 36.9x | 2026-12-18 |
 |  | [ECL](../industries/materials/ECL/research.md) | materials | headwind | $302.02 | 2026-12-18 | $154.64 | **$108.24** | 179.0% above | 2.8% | 20.5% | 41.6% | EV/OE 38.7x | 2026-12-21 |

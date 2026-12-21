@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MOS"
+name: "Mosaic Co"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # losses for four quarters, phosphate curtailments, ~$5.9B debt plus large mine-closure (gypsum stack) obligations
+tailwind: neutral          # farm inputs study 2026-12-21; phosphate headwind, potash constructive
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2025, quarterly Q4 2025-Q3 2026 (net loss each quarter: -$519.5M, -$257.6M, -$272.8M, -$72.1M) and Q3 2026 balance sheet (debt $5.91B, cash $0.27B, long-term investments $2.58B, other liabilities $3.02B, NCI $0.18B, 317.9M shares); Q3 2026 call (curtailed Bartow and Louisiana, idled South Fort Meade and Miskie Mile mining, Q4 sulfur at $615/t, 2027 SG&A <$500M and capex <$1B, asset review, refinanced 2027-28 maturities) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read (TODO)"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares. other_adjustments add back impairments from Webull's unusual line x (1 - 25%) and remove the 2020 tax benefit [Inference]. Long-term investments (mostly the Ma'aden stake [Inference, TODO]) treated as non-operating assets; asset retirement obligations added as a debt-like item [Guess]."
+
+market:
+  price: 21.98             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 318    # 317.9M Sep 30 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 580     # $511.6M + current long-term debt $68.7M
+  long_term_debt: 5333
+  lease_liabilities: 1800  # [Guess] leases ~$0.3B + phosphogypsum stack and mine closure obligations ~$1.5B (inside other liabilities $3.02B)
+  cash: 273
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 178
+  non_operating_assets: 2500   # [Inference] long-term investments $2.58B, mainly the Ma'aden stake; TODO market value
+
+history:
+  - {year: 2018, revenue: 9587, net_income: 470, dividends: 39, buybacks_net: 0, equity_end: 10422, d_and_a: 884, capex: 955, maintenance_capex: 900, sbc: 0, interest_expense: 174, other_adjustments: 110}
+  - {year: 2019, revenue: 8906, net_income: -1067, dividends: 67, buybacks_net: 150, equity_end: 9308, d_and_a: 883, capex: 1272, maintenance_capex: 1000, sbc: 0, interest_expense: 203, other_adjustments: 1210}
+  - {year: 2020, revenue: 8682, net_income: 666, dividends: 76, buybacks_net: 0, equity_end: 9637, d_and_a: 848, capex: 1171, maintenance_capex: 1000, sbc: 0, interest_expense: 200, other_adjustments: -350}
+  - {year: 2021, revenue: 12357, net_income: 1631, dividends: 104, buybacks_net: 411, equity_end: 10974, d_and_a: 813, capex: 1289, maintenance_capex: 1000, sbc: 0, interest_expense: 190, other_adjustments: 250}
+  - {year: 2022, revenue: 19125, net_income: 3583, dividends: 198, buybacks_net: 1665, equity_end: 12656, d_and_a: 934, capex: 1247, maintenance_capex: 1000, sbc: 0, interest_expense: 196, other_adjustments: 285}
+  - {year: 2023, revenue: 13696, net_income: 1165, dividends: 352, buybacks_net: 756, equity_end: 12635, d_and_a: 961, capex: 1402, maintenance_capex: 1050, sbc: 0, interest_expense: 170, other_adjustments: 330}
+  - {year: 2024, revenue: 11123, net_income: 175, dividends: 271, buybacks_net: 235, equity_end: 11619, d_and_a: 1026, capex: 1252, maintenance_capex: 1050, sbc: 0, interest_expense: 186, other_adjustments: 80}
+  - {year: 2025, revenue: 12052, net_income: 541, dividends: 280, buybacks_net: 0, equity_end: 12142, d_and_a: 1050, capex: 1359, maintenance_capex: 1050, sbc: 0, interest_expense: 192, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 750   # UNLEVERED, mid-cycle. Normal net income ~$550M (~$1.73 a share): Webull normalized EPS
+                                   # averaged ~$2.30 in 2018-2025 excluding 2022, but phosphate is now curtailed and losing
+                                   # money (TTM net loss ~$1.1B). OE = $550M + D&A ~$1.05B - sustaining capex ~$1.0B (company
+                                   # targets total capex <$1B in 2027) - WC ~$0 ≈ $0.6B; + after-tax interest ~$0.15B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # dividend $0.88/share (~$280M) + debt paydown
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess] ~16.5x today on mid-cycle; fertilizer 10-12x
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override: 7.91      # 20%-a-year price is below zero (net claims ~$5.4B vs exit EV ~$9.1B); use intrinsic less 40%, as for HCA and SLGN
