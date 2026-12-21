@@ -202,6 +202,7 @@ by the screening code; move one here when a person has looked at it.
 | BXP | real_estate | 2026-12-21 | unpredictable earnings | office demand (work from home). Details: `industries/real_estate/_industry.md`. | n/a |
 | AGNC | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
 | NLY | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
+| IEP | conglomerates | 2026-12-21 | issues | losses, distribution cuts, 2023 short-seller report and SEC settlement over undisclosed share pledges [Reference]. Details: `industries/conglomerates/_industry.md`. | n/a |
 | IEP | conglomerates | 2026-12-21 | leverage | Icahn Enterprises: losses, distribution cut, debt, 2023 short-seller report, controlling owner borrowed against his units [Reference]; Webull EPS negative 2024-TTM 2026. Details: `industries/conglomerates/_industry.md`. | Two years of profit without borrowing to pay distributions |
 | CODI | conglomerates | 2026-12-21 | accounting red flag | Compass Diversified: fraud found at Lugano unit in 2025, results restated [Reference]; external manager fees. Details: `industries/conglomerates/_industry.md`. | Clean audited restated years and no new issues |
 | CNNE | conglomerates | 2026-12-21 | related parties | Cannae: losses (Webull EPS -$9.08 2025), large fees to outside manager. Details: `industries/conglomerates/_industry.md`. | Fee deal ended and steady profits |
