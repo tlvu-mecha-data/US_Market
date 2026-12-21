@@ -277,7 +277,17 @@ below are free for whichever worker runs out first (rule 5).
 | 77h | UAN | materials | neutral | Duet | to do | From farm inputs study: Nitrogen MLP (CVR Energy), pays out all cash, ~13% yield; ~9%/yr | 2026-12-21 |
 | 77i | LXU | materials | neutral | Duet | to do | From farm inputs study: Small nitrogen and industrial chemicals; weak record | 2026-12-21 |
 | 77j | IPI | materials | neutral | Duet | to do | From farm inputs study: Small US potash and Trio; 0.82x book; asset value question | 2026-12-21 |
-| 78 | (industry study) | materials: metals, mining and building materials (steel, aluminum, copper, gold and silver miners, lithium/rare earths, aggregates and cement, timber; chemicals and packaging done) | neutral | Duet | in progress | Claimed 2026-12-21 by Duet (telecom thread) | 2026-12-21 |
+| 78 | ~~(industry study)~~ | materials: metals, mining and building materials (steel, aluminum, copper, gold and silver miners and royalties, lithium/rare earths, aggregates and cement, timber; chemicals, packaging and farm inputs separate) | headwind | Duet | done | Done 2026-12-21: headwind as a whole (price takers fail 20c over the cycle); tailwind for aggregates/cement, neutral for royalties, mini-mills, copper. Picks below, biggest first. Too hard: CLF, AA, CENX, KALU, ALB, SQM, MP, HCC, B, KGC, AU, PAAS, CX, WS. Study: industries/materials/_metals_mining.md; doc https://claude.ai/artifact/GoKFjSWFMqgr8ijWUyWMoM. Webull data (SEC blocked) | 2026-12-21 |
+| 78a | BHP | materials | headwind | Duet | to do | From metals/mining study: Largest low-cost iron ore + copper miner; value on mid-cycle prices | 2026-12-21 |
+| 78b | NEM | materials | headwind | Duet | to do | From metals/mining study: Largest gold miner; value on mid-cycle gold | 2026-12-21 |
+| 78c | FCX | materials | neutral | Duet | to do | From metals/mining study: Largest US-listed copper; Grasberg restart | 2026-12-21 |
+| 78d | WPM | materials | neutral | Duet | to do | From metals/mining study: Precious metals streaming; priced high | 2026-12-21 |
+| 78e | NUE | materials | neutral | Duet | to do | From metals/mining study: Best US steel mini-mill; whole-cycle earnings | 2026-12-21 |
+| 78f | CRH | materials | tailwind | Duet | to do | From metals/mining study: Aggregates, cement, building products | 2026-12-21 |
+| 78g | MLM | materials | tailwind | Duet | to do | From metals/mining study: Aggregates; strip one-off gain from TTM | 2026-12-21 |
+| 78h | VMC | materials | tailwind | Duet | to do | From metals/mining study: Aggregates leader | 2026-12-21 |
+| 78i | MLI | materials | neutral | Duet | to do | From metals/mining study: Mueller Industries: ROE 33%, passes 20c | 2026-12-21 |
+| 78j | EXP | materials | tailwind | Duet | to do | From metals/mining study: Eagle Materials: cement/wallboard, ROE 34% | 2026-12-21 |
 | 79 | ~~(industry study)~~ | consumer_finance: card issuers, car and personal lenders, private student loans, pawn (AXP done under payments; Discover now part of COF) | headwind | Duet | done | Done 2026-12-21: headwind (10% card rate cap push from Nov 2026, Democratic Congress Jan 2027; loss forecasts rising). Rough: SYF and SLM below rough buy prices, RM ~3% above; picks below. `industries/consumer_finance/_industry.md`, doc https://claude.ai/artifact/UEVGMvFtJb8B7AwVRkKSa2 | 2026-12-21 |
 | 79a | COF | consumer_finance | headwind | Duet | in progress | From consumer finance study (row 79): Capital One: biggest card lender, owns the Discover network; rough buy ~$118 vs $170.37 | 2026-12-21 |
 | 79b | SYF | consumer_finance | headwind | Duet | to do | From consumer finance study (row 79): Synchrony: store and co-brand cards, ~20% ROE 10 yrs; at a rough buy price (~$68 vs $62.67); most exposed to a card rate cap | 2026-12-21 |
