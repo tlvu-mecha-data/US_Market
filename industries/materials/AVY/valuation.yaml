@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AVY"
+name: "Avery Dennison Corp"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # label materials follow goods shipped and destocking cycles; RFID growth unproven at scale; ~$3.6B debt
+tailwind: neutral          # packaging study 2026-12-21: labels neutral (headwind folder call is for paper and plastic)
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and Q3 2026; checked against Avery Dennison FY2025 10-K (segments ~69/31% of sales, 69% outside US, competitors, Taylor Adhesives ~$390M, debt ~$3.73B, buybacks 3.2M shares $575.6M, $526.3M left, restructuring ~$47M, 76.88M shares Jan 31 2026) and Q3 2026 10-Q (9M sales $7,092.9M, NI $541.9M, EPS $7.09, restructuring $42.8M, cash $271.4M, debt $3,615.0M, buybacks $254.3M, 75.51M shares Oct 31 2026), sec.gov stored copies; Q3 2026 call summary (Benzinga via Webull); Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted average shares (rough, within ~2% of reported). other_adjustments = unusual-expense line x (1 - 25% tax) [Inference]; 2019 includes the ~$450M pension settlement charge; restructuring (~$40-50M a year) is treated as a recurring cost in normal earnings, not added back."
+
+market:
+  price: 172.46            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 76.0   # 75.51M outstanding Oct 31 2026 (10-Q cover) + ~0.5M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 440.8
+  long_term_debt: 3174.2
+  lease_liabilities: 250   # [Guess] operating leases not in the extract; TODO check 10-K Note on leases
+  cash: 271.4
+  short_term_investments: 0
+  operating_cash_needed: 190   # ~2% of ~$9.4B sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 7159.0, net_income: 467.4, dividends: 175.0, buybacks_net: 392.9, equity_end: 999, d_and_a: 181.0, capex: 256.6, maintenance_capex: 200, sbc: 0, interest_expense: 31.5, other_adjustments: 130}
+  - {year: 2019, revenue: 7070.1, net_income: 303.6, dividends: 189.7, buybacks_net: 237.7, equity_end: 1228, d_and_a: 179.0, capex: 257.2, maintenance_capex: 200, sbc: 0, interest_expense: 79.3, other_adjustments: 325}
+  - {year: 2020, revenue: 6971.5, net_income: 555.9, dividends: 196.8, buybacks_net: 104.3, equity_end: 1502, d_and_a: 205.3, capex: 218.6, maintenance_capex: 190, sbc: 0, interest_expense: 64.6, other_adjustments: 44}
+  - {year: 2021, revenue: 8408.3, net_income: 740.1, dividends: 220.6, buybacks_net: 180.9, equity_end: 1952, d_and_a: 244.1, capex: 272.1, maintenance_capex: 210, sbc: 0, interest_expense: 47.2, other_adjustments: 21}
+  - {year: 2022, revenue: 9039.3, net_income: 757.1, dividends: 238.9, buybacks_net: 379.5, equity_end: 2067, d_and_a: 290.7, capex: 298.5, maintenance_capex: 220, sbc: 0, interest_expense: 70.6, other_adjustments: 10}
+  - {year: 2023, revenue: 8364.3, net_income: 503.0, dividends: 256.7, buybacks_net: 137.5, equity_end: 2144, d_and_a: 298.4, capex: 285.1, maintenance_capex: 220, sbc: 0, interest_expense: 120.5, other_adjustments: 135}
+  - {year: 2024, revenue: 8755.7, net_income: 704.9, dividends: 277.5, buybacks_net: 247.5, equity_end: 2338, d_and_a: 312.2, capex: 239.8, maintenance_capex: 225, sbc: 0, interest_expense: 136.2, other_adjustments: 39}
+  - {year: 2025, revenue: 8855.5, net_income: 688.0, dividends: 288.4, buybacks_net: 572.3, equity_end: 2284, d_and_a: 328.2, capex: 200.4, maintenance_capex: 225, sbc: 0, interest_expense: 158.7, other_adjustments: 41}
+
+assumptions:
+  normalized_owner_earnings: 860   # UNLEVERED. Normal NI ~$735M = FY2026 GAAP guide $9.45-9.59 x ~77.5M diluted shares
+                                   # (adjusted guide $10.10-10.24 excludes restructuring and amortization). 2026 is not a
+                                   # peak: customer destocking still running, organic growth 3.5%. OE = $735M + D&A ~$335M
+                                   # (incl. ~$90M amortization of acquired intangibles) - maintenance capex ~$230M - working
+                                   # capital ~$40M = ~$800M levered; acquisitions (~$290M a year 2016-25 incl. Vestcom $1.45B
+                                   # 2021, Taylor ~$390M 2025) treated as growth spending, so less is paid out (payout 0.6);
+                                   # trimmed to ~$740M for deal-driven growth, + after-tax net interest ~$120M = ~$860M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Guess] sales +4.3%/yr 2016-25, adjusted EPS +9.8%/yr (buybacks, margins, deals);
+                                   # labels ~GDP+, RFID (Intelligent Labels) mid-single to low-double digits
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # dividend $4.00/share run rate (~$305M) + buybacks; deals take the rest
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] ~19.6x EV/OE today; P/E 17-25x over the past decade
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

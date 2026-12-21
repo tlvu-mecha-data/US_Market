@@ -1937,3 +1937,18 @@ Format:
 - Why not now: price needs to fall ~66%; hotel fees are cyclical (2020 loss); $13.5B debt; buybacks at 30-45x earnings.
 - Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/HLT/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — AVY (Avery Dennison) — Watch at $66.23 (Duet)
+
+- Decision: Watch. Buy price $66.23 (20%-a-year price with a 16x exit; intrinsic $137 less 30% is $96.06). Close $172.46
+  (2026-12-21); ~4.3%/yr expected (~10% if today's ~19.6x multiple holds).
+- Why: global leader in pressure-sensitive label materials (rival UPM) and the largest RFID inlay maker; labels a tiny
+  cost on every pack; operating margin ~10-11%, ROE 24-49% on a small, buyback-shrunk equity base; dividend raised every
+  year. But organic growth ~3-4%, adjusted EPS flat at ~$9-10 since 2021 despite ~$1.8B of deals (Vestcom, Taylor) and
+  ~$1.8B of buybacks, so the 20c test fails (~15c per share FY2016-25, ~6c from FY2019); debt ~$3.6B (~2.5x EBITDA),
+  buybacks partly borrowed; RFID logistics sales down double digits in Q3 2026.
+- Method: EV/owner earnings on normal NI ~$735M (FY2026 GAAP guide), unlevered OE ~$860M (deals treated as growth
+  spending); growth 5% then 4%, payout 60%, exit 16x, MOS 30% (medium risk). Numbers from Webull, checked against the
+  FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Leases [Guess $250M], environmental accruals, pension TODO.
+- Review on: FY2026 results (late Jan / early Feb 2027), or a price near $66-96.
+- Plain-English doc: https://claude.ai/artifact/Pwd4QvCZB3ceghYxauiDoi
