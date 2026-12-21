@@ -1862,6 +1862,12 @@ Format:
 - Review on: FY2026 results (~late Feb 2027), or a price near $45-55.
 - Plain-English doc: https://claude.ai/artifact/AtrFVM2Ax6nob9tdfwG9ZJ
 
+## 2026-12-21 — Real estate (REITs) — industry study + 9 deep dives (US_Market workspace)
+
+- Decision: all Watch. Close 2026-12-21 → buy: ELS 61.98→31 (~7%/yr), EXR 155.20→62, PLD 128.76→48, AMT 199.07→64, O 58.23→14,
+  EGP 196.61→82, PSA 320.59→95, EQIX 1055.02→341, SPG 219.53→46.
+- Method: OE before interest = net income - sale gains + 85% of D&A + interest; preferred as debt; minority at book.
+- Too hard: offices, mortgage REITs, MPT, SVC, DHC, COLD, ARE, LINE.
 ## 2026-12-21 — Packaging and containers industry study (Duet) — headwind for paper and plastic, neutral for cans, dispensing, labels
 - Containerboard/paperboard and commodity plastics: soft 2026 volumes (IP box shipments −2% in Q3), energy, diesel and freight
   inflation not passed through (IP, Crown, Amcor, Sonoco all cut or narrowed 2026 outlooks), heavy deal debt (GPK 4.8x, Amcor

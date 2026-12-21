@@ -1,0 +1,215 @@
+# REIT deep dives, 2026-12-21 (US_Market). OE = owner earnings BEFORE interest (REITs pay no entity tax):
+# net income - gains on property sales + 85% of D&A (15% kept back as recurring capex [Inference]; 90% for net lease O)
+# + interest expense; minority interest at book value in EV; preferred stock counted as debt. All debt in EV.
+# Data: SEC companyfacts TTM Q3 2026 (data/ttm_2026-12-21.txt) except PLD (Webull quarterly statements, SEC tags stop
+# at Q1 2026) and SPG (FFO-based, gains distort GAAP). Prices: Webull close 2026-12-21.
+PLD:
+  name: Prologis, Inc.
+  status: watch
+  risk: low
+  price: 128.76
+  shares: 968.5
+  oe: 6350
+  oe_note: '[Inference] Webull quarterly Q4 2025-Q3 2026: net income $4,261M - property-sale gains $1,558M + 85% of D&A $2,800M ($2,380M) + interest $1,002M (FY2025 SEC) + minority share $270M = $6,355M.'
+  bs:
+    short_term_debt: 1191
+    long_term_debt: 35642
+    lease_liabilities: 0
+    cash: 2273
+    short_term_investments: 0
+    operating_cash_needed: 500
+    minority_interest: 4433
+    non_operating_assets: 0
+  g: 0.05
+  payout: 0.95
+  exit: 20
+  mos: 0.25
+  source: Webull balance sheet and income statements (Q3 2026); SEC FY2025 interest
+  notes: Lean deep dive 2026-12-21. World's largest logistics landlord; $11.5B in unconsolidated funds not counted separately.
+AMT:
+  name: American Tower Corporation
+  status: watch
+  risk: medium
+  price: 199.07
+  shares: 465.8
+  oe: 5600
+  oe_note: '[Inference] TTM net income incl. minority $2,497M + 85% of D&A $2,038M ($1,732M) + interest $1,378M = $5,607M.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 32215
+    lease_liabilities: 0
+    cash: 2007
+    short_term_investments: 0
+    operating_cash_needed: 500
+    minority_interest: 6249
+    non_operating_assets: 0
+  g: 0.04
+  payout: 0.95
+  exit: 18
+  mos: 0.3
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price
+  notes: Lean deep dive 2026-12-21. Cell towers worldwide + CoreSite data centres; carrier consolidation risk.
+EQIX:
+  name: Equinix, Inc.
+  status: watch
+  risk: medium
+  price: 1055.02
+  shares: 99.3
+  oe: 3780
+  oe_note: '[Inference] TTM net income $1,465M + 85% of D&A $2,064M ($1,754M) + interest $562M = $3,781M; expansion capex above that is growth.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 22839
+    lease_liabilities: 0
+    cash: 2398
+    short_term_investments: 0
+    operating_cash_needed: 500
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.07
+  payout: 0.9
+  exit: 20
+  mos: 0.3
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price
+  notes: Lean deep dive 2026-12-21. Interconnection data centres; 2024 short-seller report (Hindenburg) on AFFO and capex classification led to an audit-committee review that found no restatement needed
+    [Reference].
+PSA:
+  name: Public Storage
+  status: watch
+  risk: low
+  price: 320.59
+  shares: 185.1
+  oe: 3020
+  oe_note: '[Inference] TTM net income $1,640M - gains $28M + 85% of D&A $1,274M ($1,083M) + interest $327M = $3,022M; preferred stock $4,720M counted as debt.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 16712
+    lease_liabilities: 0
+    cash: 560
+    short_term_investments: 0
+    operating_cash_needed: 200
+    minority_interest: 718
+    non_operating_assets: 0
+  g: 0.03
+  payout: 0.95
+  exit: 18
+  mos: 0.25
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price; long-term debt $11,992M + preferred $4,720M
+  notes: Lean deep dive 2026-12-21. Largest US self-storage owner; low leverage.
+O:
+  name: Realty Income Corporation
+  status: watch
+  risk: low
+  price: 58.23
+  shares: 946.1
+  oe: 4430
+  oe_note: '[Inference] Net income ~$1,300M (Webull TTM EPS $1.45; SEC TTM tag missing) - gains $242M + 90% of D&A $2,540M ($2,286M) + interest ~$1,085M (TODO: SEC interest tag missing; ~4.1% x $26.5B notes)
+    = $4,429M.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 26489
+    lease_liabilities: 0
+    cash: 576
+    short_term_investments: 0
+    operating_cash_needed: 200
+    minority_interest: 3111
+    non_operating_assets: 0
+  g: 0.03
+  payout: 0.95
+  exit: 14
+  mos: 0.25
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price; interest is an estimate
+  notes: Lean deep dive 2026-12-21. Net-lease landlord (~15,000 properties); growth needs new shares (+78% in 5 yrs).
+SPG:
+  name: Simon Property Group, Inc.
+  status: watch
+  risk: medium
+  price: 219.53
+  shares: 323.4
+  oe: 4600
+  oe_note: '[Inference] Real-estate FFO ~$12.6 per share [Reference, 2025 guidance $12.40-12.65] x 323.4M = $4,075M + common''s share of interest (~86% of $1,020M) $877M - recurring capex ~$350M = $4,600M.
+    GAAP net income has large gains.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 28424
+    lease_liabilities: 0
+    cash: 570
+    short_term_investments: 0
+    operating_cash_needed: 300
+    minority_interest: 1055
+    non_operating_assets: 0
+  g: 0.03
+  payout: 0.95
+  exit: 14
+  mos: 0.3
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price; FFO per share is [Reference]
+  notes: 'Lean deep dive 2026-12-21. Top US mall owner (class A malls, outlets); OP units held by others are in minority interest at book (TODO: at market ~ $10B).'
+EXR:
+  name: Extra Space Storage Inc.
+  status: watch
+  risk: low
+  price: 155.2
+  shares: 220.0
+  oe: 2140
+  oe_note: '[Inference] TTM net income $1,056M + 85% of D&A $727M ($618M) + interest ~$470M (TODO: SEC interest tag missing; ~4.3% x $10.9B notes) = $2,144M.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 10912
+    lease_liabilities: 0
+    cash: 120
+    short_term_investments: 0
+    operating_cash_needed: 100
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.04
+  payout: 0.95
+  exit: 17
+  mos: 0.25
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price; interest is an estimate
+  notes: Lean deep dive 2026-12-21. No.2 self-storage (Life Storage merged 2023).
+ELS:
+  name: Equity LifeStyle Properties, Inc.
+  status: watch
+  risk: low
+  price: 61.98
+  shares: 200.2
+  oe: 700
+  oe_note: '[Inference] TTM net income $391M + 85% of D&A $211M ($179M) + interest $132M = $702M.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 3169
+    lease_liabilities: 0
+    cash: 24
+    short_term_investments: 0
+    operating_cash_needed: 50
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.05
+  payout: 0.9
+  exit: 20
+  mos: 0.25
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price
+  notes: Lean deep dive 2026-12-21. Manufactured-home and RV communities; residents own homes, rent land; very low turnover.
+EGP:
+  name: EastGroup Properties, Inc.
+  status: watch
+  risk: low
+  price: 196.61
+  shares: 53.8
+  oe: 466
+  oe_note: '[Inference] TTM net income $269M - gains $30M + 85% of D&A $227M ($193M) + interest $34M = $466M.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 1615
+    lease_liabilities: 0
+    cash: 83
+    short_term_investments: 0
+    operating_cash_needed: 20
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.06
+  payout: 0.9
+  exit: 18
+  mos: 0.25
+  source: SEC EDGAR companyfacts TTM Q3 2026; Webull price
+  notes: Lean deep dive 2026-12-21. Small-bay industrial in Sunbelt cities; low debt.
