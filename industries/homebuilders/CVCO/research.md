@@ -9,8 +9,8 @@ unaffordable), with net cash and still-growing sales. But at 27.5x earnings the 
 expected at $650.08. Buy price $322.
 
 ## 2. Business
-- [Fact] Builds manufactured and modular homes in factories (Cavco, Fleetwood, Palm Harbor, Skyline-type brands after the
-  American Homestar deal), sells through its own and independent retailers; also mortgage lending and insurance.
+- [Fact] Builds manufactured and modular homes in factories (brands include Cavco, Fleetwood and Palm Harbor; plus the
+  American Homestar deal in 2025), sells through its own and independent retailers; also mortgage lending and insurance.
   Q2 FY2027: 5,972 homes sold (+15.3%), ~$106K revenue per home, plants ~75% utilized (Q2 FY2027 release).
 - [Inference] A new manufactured home costs a fraction of a site-built home, which is a durable advantage while housing is
   unaffordable. Risk sits in consumer credit (chattel loans) and the retailer network.
@@ -42,8 +42,8 @@ Source: Webull (SEC data site blocked); equity approximated as BVPS x diluted sh
   housing orders started.
 
 ## 7. Management
-- [Inference] No red flags found in what I read. TODO: need proxy and a check on the SEC matter involving the former CEO
-  (settled years ago) for anything still open.
+- [Inference] No red flags found in what I read. [Reference] An SEC case over trading by a former CEO was settled years ago. TODO: need proxy and to confirm that case
+  is closed.
 
 ## 8. Valuation (tools/valuation.py → valuation.md)
 - Normal owner earnings $200M [Inference]: ~8.3% net margin on ~$2.4B run-rate revenue; TTM ~$186M.
