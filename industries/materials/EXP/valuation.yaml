@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions. Fiscal year ends March 31 (FY2026 = Apr 2025-Mar 2026).
+
+ticker: "EXP"
+name: "Eagle Materials Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # US cement (heartland), wallboard and paperboard; housing and construction cycle
+tailwind: tailwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (March year-ends) and quarters to Q2 FY2027 (Sept 2026) (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income before discontinued items (FY2019-20 oil-and-gas proppants write-offs; FY2018 tax reform) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]. Capex jumped to $417M in FY2026 (plant expansions/modernization [Reference])."
+
+market:
+  price: 168.24             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 30.51   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 15
+  long_term_debt: 1739
+  lease_liabilities: 0
+  cash: 241
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 169 # long-term investments (Webull)
+
+history:
+  - {year: 2017, revenue: 1211, net_income: 198, dividends: 19, buybacks_net: 38, equity_end: 1200, d_and_a: 92, capex: 57, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 1387, net_income: 195, dividends: 19, buybacks_net: 37, equity_end: 1418, d_and_a: 114, capex: 132, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 1310, net_income: 224, dividends: 19, buybacks_net: 270, equity_end: 1180, d_and_a: 123, capex: 169, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1404, net_income: 195, dividends: 17, buybacks_net: 311, equity_end: 964, d_and_a: 114, capex: 132, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1623, net_income: 334, dividends: 4, buybacks_net: -40, equity_end: 1357, d_and_a: 129, capex: 54, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1862, net_income: 374, dividends: 31, buybacks_net: 568, equity_end: 1113, d_and_a: 129, capex: 74, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2148, net_income: 462, dividends: 37, buybacks_net: 382, equity_end: 1177, d_and_a: 139, capex: 110, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2259, net_income: 478, dividends: 35, buybacks_net: 326, equity_end: 1307, d_and_a: 150, capex: 120, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2261, net_income: 463, dividends: 34, buybacks_net: 292, equity_end: 1440, d_and_a: 159, capex: 195, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 2309, net_income: 424, dividends: 32, buybacks_net: 381, equity_end: 1492, d_and_a: 165, capex: 417, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 450  # UNLEVERED [Inference]: FY2026 operating profit before interest ~$566M x (1 - 22% tax) = $441M + D&A $165M
+                                  # - sustaining capex ~$150M (FY2022-24 capex $74-120M; FY2026 $417M includes expansions) = ~$456M -> $450M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04                # [Inference] cement price rises + expansions; wallboard follows housing (weak now)
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 14                  # [Guess] about today's ~14.5x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
