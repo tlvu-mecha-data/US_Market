@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PHM"
+name: "PulteGroup, Inc."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical; best margins of the large builders and ~12% debt to capital; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, 22 Oct 2026); Webull close 2026-12-21"
+notes: "Q3 2026 release: home sale revenue 3,859 (-9%), closings 6,876, ASP $561k, home sale gross margin 24.8% (26.2% a year ago; incl. $26M land impairments ~70bp), SG&A 10.3%, net new orders 6,208 (-6%), backlog 10,298 homes / $6.4B, EPS $2.53 ($2.96), debt-to-capital 12.1%, cash 1,370; buybacks $350M in Q3, $1.0B YTD at ~$123.5. Q3 2026 balance sheet (Webull): debt 2,192, land JV investments 576, equity 13,096, 184.9m shares."
+
+market:
+  price: 112.00
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 185.5   # 184.9m outstanding at 30 Sep 2026, plus small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 383
+  long_term_debt: 1809
+  lease_liabilities: 0
+  cash: 1370
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 576    # land joint ventures and other investments (Webull long-term investments)
+
+# history: Webull; equity_end approximated as book value per share x diluted shares.
+history:
+  - {year: 2019, revenue: 10213, net_income: 1006, dividends: 121, buybacks_net: , equity_end: 5560, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 11036, net_income: 1394, dividends: 129, buybacks_net: , equity_end: 6640, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 13737, net_income: 1930, dividends: 146, buybacks_net: , equity_end: 7810, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 16003, net_income: 2601, dividends: 142, buybacks_net: , equity_end: 9320, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 16062, net_income: 2593, dividends: 142, buybacks_net: , equity_end: 10800, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 17947, net_income: 3083, dividends: 214, buybacks_net: , equity_end: 12540, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 17312, net_income: 2219, dividends: 184, buybacks_net: , equity_end: 13440, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2000  # [Inference] ~12% net margin on ~$16.5-17B revenue (2019 9.96%, 2025 12.8%, TTM ~10.8%; home
+                                   # gross margin ~25% even in Q3 2026); builder net income ~ owner earnings, interest mostly capitalised.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

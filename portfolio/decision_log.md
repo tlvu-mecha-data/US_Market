@@ -2289,3 +2289,11 @@ Format:
 - Picks (77a-77j, biggest first): VYLR, NTR, CF, MOS, ICL, CTVA, SMG, UAN, LXU, IPI. Too hard: FMC, AVD.
 - Rough screen: none near a 20% return; CTVA ~15% on adjusted EPS (PFAS suit by 15 states over the split), ICL ~10%.
 - Write-up `industries/materials/_farm_inputs.md`; doc https://claude.ai/artifact/2mc8Wu2TXZaTdyBHcVtCKq
+
+## 2026-12-21 — PHM (PulteGroup): Watch, buy price $84 (Duet)
+
+- Decision: Watch. Intrinsic $150 (normal owner earnings ~$2.0B, 3% growth, 10% discount); 30% MOS → $105; 20%/yr price (exit 11x) $84. Price $112.00, 10.7x normal earnings, ~12.2%/yr expected.
+- Quality: best large-builder margins (Q3 2026 home GM 24.8% vs LEN 12.2%); ROE ~27% 5-yr avg; debt-to-capital 12%; shares -33% since 2019; 20c test ~13c per share 2019-25 (fails; 24c to 2024 peak).
+- Numbers: Webull + Q3 2026 release. Write-up `industries/homebuilders/PHM/research.md`.
+- Review on: Q4 2026 results (late Jan 2027).
+- Plain-English doc: https://claude.ai/artifact/EJWr5FmwM9CQnXV6Ury3Nj
