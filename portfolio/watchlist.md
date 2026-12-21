@@ -95,6 +95,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CAMT](../industries/semiconductors/CAMT/research.md) | semiconductors | tailwind | $92.46 | 2026-12-18 | $75.55 | **$45.33** | 104.0% above | 4.2% | 25.3% | 35.2% | EV/OE 30.2x | 2026-12-18 |
 |  | [BR](../industries/financial_data_exchanges/BR/research.md) | financial_data_exchanges | tailwind | $190.98 | 2026-12-17 | $138.67 | **$93.62** | 104.0% above | 5.5% | 35.0% | 48.7% | EV/OE 22.9x | 2026-12-17 |
 |  | [MWA](../industries/industrial_machinery/MWA/research.md) | industrial_machinery | tailwind | $22.01 | 2026-12-17 | $17.54 | **$10.78** | 104.2% above | 2.4% | 17.3% | 52.6% | EV/OE 20.8x | 2026-12-18 |
+|  | [MCD](../industries/restaurants_leisure/MCD/research.md) | restaurants_leisure | neutral | $282.60 | 2026-12-18 | $183.96 | **$137.97** | 104.8% above | 7.0% | — | 101.1% | EV/OE 23.7x | 2026-12-21 |
 |  | [GOOGL](../industries/internet_platforms/GOOGL/research.md) | internet_platforms | tailwind | $279.92 | 2026-12-17 | $209.39 | **$136.20** | 105.5% above | 2.1% | 32.6% | 117.3% | EV/OE 29.8x | 2026-12-18 |
 |  | [WSM](../industries/retail/WSM/research.md) | retail | neutral | $180.30 | 2026-12-17 | $129.04 | **$87.43** | 106.2% above | 1.1% | 59.1% | 45.9% | EV/OE 22.4x | 2026-12-18 |
 |  | [SCHW](../industries/asset_managers_brokers/SCHW/research.md) | asset_managers_brokers | neutral | $92.78 | 2026-12-18 | $63.89 | **$44.72** | 107.5% above | 5.4% | 14.0% | 46.9% | P/B 3.11x | 2026-12-19 |

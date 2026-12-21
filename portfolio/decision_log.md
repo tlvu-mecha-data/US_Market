@@ -1593,3 +1593,11 @@ Format:
 - Why: best US drug distributor (suppliers fund inventory, ~63c per $1 of capital used, steady volume, oncology and tech growth,
   cash returned) but ~25.6x owner earnings; per-share growth now mostly from buybacks at high prices (20c test ~16c per share).
 - Review on: Q3 FY2027 results (early Feb 2027), FY2028 guide (May 2027), Med-Surg separation terms, drug-pricing laws.
+
+## 2026-12-21 — MCD (McDonald's): Watch, buy price $138 (Duet)
+
+- Decision: Watch. Intrinsic $184 (10% discount, 6%/4.5%/2.5% growth); 25% margin of safety (low risk) → $138; 20%/yr price with 20x exit $144. Price $282.60 (close 2026-12-18), ~23.7x unlevered owner earnings (~$10.2B), ~7%/yr expected.
+- Quality: equity negative, ROE not meaningful; return on assets ~15%, ROIC ~25%. 20c test fails: ~17c per share 2019-25, ~11c counting the extra $8.1B of debt.
+- Why not now: price needs to fall ~51%; US comparable sales -0.2% in Q3 2026, low-income customers squeezed, ~$42B debt, new units mostly low-royalty licensed markets.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1; 2026 outlook from the Q4 2025 call. Write-up `industries/restaurants_leisure/MCD/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
