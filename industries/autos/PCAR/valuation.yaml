@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PCAR"
+name: "PACCAR Inc"
+industry: "autos"
+type: operating            # valued on LEVERED owner earnings vs market cap less excess truck-business cash: Financial Services debt funds truck loans and leases
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical truck demand, but profitable every year, no industrial debt, growing parts business; MOS 30%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025; Q3 2026 results and 2027 market outlook from PACCAR's 8-K ex. 99.1 (Oct 2026, sec.gov). Equity before 2020 and per-share dividends derived (cash dividends / diluted shares). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). 9M 2026: revenue $22.26B, net income $2.20B, EPS $4.18 (9M 2025 $3.45 incl. $264.5M after-tax EC civil litigation charge), deliveries 111,900; Q3 2026 deliveries 40,100 (31,900), record parts revenue $1.78B. Cash and marketable securities $9.24B (30 Sep 2026). 2027 outlook: US/Canada Class 8 240-280K (2026 240-260K), Europe similar to 2026's 300-320K; capex $650-700M, R&D $460-500M. 3-for-2 split Feb 2023 (EPS adjusted)."
+
+market:
+  price: 103.51            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 527    # 9M 2026 diluted average ~527M (net income / EPS)
+
+balance_sheet:
+  period: "30 Sep 2026; Financial Services debt treated as operating"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 9238               # truck, parts and other cash and marketable securities
+  short_term_investments: 0
+  operating_cash_needed: 3000   # [Inference] working cash for a $30B revenue business with dealer and supplier swings
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual. dividends = cash dividends paid (incl. year-end extra dividends). Equity: 2019 [Reference ~$11.4B]; 2020-25 = Webull book value per share x diluted shares [Inference].
+history:
+  - {year: 2019, revenue: 25600, net_income: 2388, dividends: 1139, buybacks_net: 110, equity_end: 11400, d_and_a: 1077, capex: 1971, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 18729, net_income: 1298, dividends: 1240, buybacks_net: 42, equity_end: 10414, d_and_a: 1049, capex: 1638, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 23522, net_income: 1866, dividends: 708, buybacks_net: 2, equity_end: 11633, d_and_a: 903, capex: 1633, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 28820, net_income: 3012, dividends: 1005, buybacks_net: 2, equity_end: 13202, d_and_a: 790, capex: 1391, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 35127, net_income: 4601, dividends: 1519, buybacks_net: 4, equity_end: 15930, d_and_a: 924, capex: 1263, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 33664, net_income: 4162, dividends: 2289, buybacks_net: 5, equity_end: 17580, d_and_a: 917, capex: 1746, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 28445, net_income: 2376, dividends: 2267, buybacks_net: 36, equity_end: 19316, d_and_a: 827, capex: 1387, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3200  # LEVERED, through the cycle. Net income 2019-2026E average ~$2.9B (2025 ex-EC charge $2.64B, 2026E ~$3.0B),
+                                   # nudged up for the larger parts business (now ~$7B revenue, ~$1.6B pretax). Capex (incl. leased trucks) ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05                 # [Inference] parts +5-7%, truck price and share, recovery from the 2025 low
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Fact-based] regular plus year-end extra dividends ~50-95% of profit; the rest piles up as cash
+  holding_years: 5
+  exit_ev_oe: 14                   # [Inference] mid-cycle multiple for a quality cyclical
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

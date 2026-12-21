@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ALV"
+name: "Autoliv, Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # global leader in airbags and seatbelts, but sells to carmakers who squeeze prices; light-vehicle production cycle; MOS 30%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and balance sheet Q3 2026; Q3 2026 results and FY2026 guidance from Autoliv's 8-K ex. 99.1 (23 Oct 2026, sec.gov). Equity history = Webull book value per share x shares [Inference]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). 9M 2026: sales $8,249M (+3.1%, organic +0.2%), op. income $683M (8.3%), adj. op. income $776M (9.4%), net income $398M, EPS $5.36 (adj. $6.67), OCF $598M, FCF $305M, dividends $192M, buybacks $350M; capacity-alignment charges $93M (Turkey). FY2026 guide: organic ~0%, adj. op. margin ~10.5%, OCF ~$1.2B, capex ~4% of sales, tax ~30%. Q3 2026 debt $1,934M, cash $197M, leverage 1.3x; 72.0M shares outstanding."
+
+market:
+  price: 117.09            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 72.3   # 72.0M outstanding (Webull) plus small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 251
+  long_term_debt: 1683
+  lease_liabilities: 0     # TODO: operating leases and pension deficit from the 10-K
+  cash: 197
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 11
+  non_operating_assets: 0
+
+# history: Webull annual. Equity = book value per share x shares [Inference]; 2019 [Reference ~$2.25B]. 2018 continuing ops (Veoneer spun off 2018).
+history:
+  - {year: 2019, revenue: 8548, net_income: 462, dividends: 217, buybacks_net: -1, equity_end: 2250, d_and_a: 351, capex: 483, sbc: , interest_expense: 64, other_adjustments: 0}
+  - {year: 2020, revenue: 7447, net_income: 187, dividends: 54, buybacks_net: -1, equity_end: 2412, d_and_a: 371, capex: 344, sbc: , interest_expense: 66, other_adjustments: 0}
+  - {year: 2021, revenue: 8230, net_income: 435, dividends: 165, buybacks_net: -3, equity_end: 2630, d_and_a: 394, capex: 458, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2022, revenue: 8842, net_income: 423, dividends: 224, buybacks_net: 115, equity_end: 2607, d_and_a: 363, capex: 585, sbc: , interest_expense: 51, other_adjustments: 0}
+  - {year: 2023, revenue: 10475, net_income: 488, dividends: 225, buybacks_net: 351, equity_end: 2554, d_and_a: 378, capex: 573, sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2024, revenue: 10390, net_income: 646, dividends: 219, buybacks_net: 551, equity_end: 2284, d_and_a: 387, capex: 579, sbc: , interest_expense: 88, other_adjustments: 0}
+  - {year: 2025, revenue: 10815, net_income: 735, dividends: 238, buybacks_net: 351, equity_end: 2582, d_and_a: 407, capex: 441, sbc: , interest_expense: 87, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800   # UNLEVERED. FY2026E sales ~$11.1B x adj. op. margin ~10.5% = $1.17B x (1 - 30% tax) = $0.82B, less SBC ~$0.02B
+                                   # [TODO 10-K]; capex ~4% of sales ~= D&A. FY2025: adj. EBIT ~$1.10B -> ~$0.77B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.05                 # [Inference] sales +3-4% (content per car, India, Chinese carmakers) plus margin toward ~12% target [Reference]
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.25          # [Inference] after-tax return on capital ~20-25%
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] supplier multiple
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

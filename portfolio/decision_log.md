@@ -1925,3 +1925,133 @@ Format:
   NWSA 26.42→13.70, FOXA 71.76→35.09, TKO 220.40→81.15, FWONA 106.96→35.50, NYT 77.05→35.38.
 - Too hard: SIRI (shrinking with debt; 20%-a-year price below zero), LYV (monopoly verdict, remedies pending).
 - Review on: FY2026 10-Ks (Feb-Mar 2027); NFLX if price nears $48.
+## 2026-12-21 — RACE (Ferrari) — Watch at $176.50 (Duet)
+
+- Decision: Watch. Buy price $176.50 (intrinsic $235 less 25%; the 20%-a-year price with a 25x exit is $200). Price $404.47
+  (2026-12-21); ~3%/yr expected (~11% if today's ~37x holds).
+- Why: best business in autos: limited volume, order book into 2028, EBIT margin ~30%, ROE ~46%, EPS +16%/yr 2019-25, net
+  industrial cash, 20c test passes (22c per share). Only the price is wrong: ~37x owner earnings (~EUR 1.70B = $1.92B unlevered).
+- Method: EV/owner earnings; growth 9% then 7%, terminal 3%, ROIC 35% (74% payout), exit 25x, MOS 25% (low risk). Webull FY2019-25
+  + Q3 2026 6-K and upgraded FY2026 guidance.
+- Review on: FY2026 results (~Feb 2027), or a price near $180-200.
+- Plain-English doc: https://claude.ai/artifact/Xf8WyDwcb27SsBmXbGRAf9
+
+## 2026-12-21 — HLT (Hilton): Watch, buy price $118 (Duet)
+
+- Decision: Watch. Intrinsic $168 (10% discount, 9%/6%/2.5% growth); 30% margin of safety (medium risk) → $118; 20%/yr price with 22x exit $137. Price $351.77 (close 2026-12-21), ~36x unlevered owner earnings (~$2.55B), ~2%/yr expected (~11% if the multiple holds).
+- Quality: equity negative, ROE not meaningful; return on assets ~9%, ROIC ~38%. 20c test fails: ~18c per share 2019-25, ~10c counting ~$3.3B of new debt spent on buybacks (~25c on TTM EPS).
+- Why not now: price needs to fall ~66%; hotel fees are cyclical (2020 loss); $13.5B debt; buybacks at 30-45x earnings.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/HLT/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — AVY (Avery Dennison) — Watch at $66.23 (Duet)
+
+- Decision: Watch. Buy price $66.23 (20%-a-year price with a 16x exit; intrinsic $137 less 30% is $96.06). Close $172.46
+  (2026-12-21); ~4.3%/yr expected (~10% if today's ~19.6x multiple holds).
+- Why: global leader in pressure-sensitive label materials (rival UPM) and the largest RFID inlay maker; labels a tiny
+  cost on every pack; operating margin ~10-11%, ROE 24-49% on a small, buyback-shrunk equity base; dividend raised every
+  year. But organic growth ~3-4%, adjusted EPS flat at ~$9-10 since 2021 despite ~$1.8B of deals (Vestcom, Taylor) and
+  ~$1.8B of buybacks, so the 20c test fails (~15c per share FY2016-25, ~6c from FY2019); debt ~$3.6B (~2.5x EBITDA),
+  buybacks partly borrowed; RFID logistics sales down double digits in Q3 2026.
+- Method: EV/owner earnings on normal NI ~$735M (FY2026 GAAP guide), unlevered OE ~$860M (deals treated as growth
+  spending); growth 5% then 4%, payout 60%, exit 16x, MOS 30% (medium risk). Numbers from Webull, checked against the
+  FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Leases [Guess $250M], environmental accruals, pension TODO.
+- Review on: FY2026 results (late Jan / early Feb 2027), or a price near $66-96.
+- Plain-English doc: https://claude.ai/artifact/Pwd4QvCZB3ceghYxauiDoi
+
+## 2026-12-21 — GM (General Motors) — Watch at $57.18 (Duet)
+
+- Decision: Watch. Buy price $57.18 (20%-a-year price with a 7x exit; intrinsic $125 less 35% is $81). Price $91.43 (2026-12-21);
+  ~7%/yr expected (~11% if today's ~9x holds).
+- Why: cheap (~8.9x ~$9.0B normalised levered earnings), strong US truck/SUV franchise, big buybacks (shares 1.4B -> 849M, new $20B
+  authorization), 2026 recovering (EPS guide $9.72-10.72). But ROE ~13.5%, EPS 2025 below 2019, repeated EV/restructuring charges,
+  tariffs, UAW, cyclical; 20c test fails (negative 2020-25, ~13c through 2026E).
+- Method: levered owner earnings vs market cap; GM Financial debt operating; auto net cash (~$7B) ignored. Growth 2%, payout 80%,
+  exit 7x, MOS 35% (high risk). Webull FY2019-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (~late Jan 2027), or a price near $55-65.
+- Plain-English doc: https://claude.ai/artifact/RdK9RxbpvHYeszP5JsJvkW
+## 2026-12-21 — SEB (Seaboard): Watch, buy price $2,180 (Duet)
+
+- Decision: Watch. Intrinsic $3,700 (fair P/B 0.64x at 7.5% normal ROE, 10% discount); 40% MOS (high risk) → $2,220; 20%/yr price (5 yrs, exit 0.65x book) $2,180. Price $3,532.51 (0.61x book).
+- Quality: ROE 7.7% avg 2017-25 (0-15%); 20c test fails (~9c); thin operating margins; profit leans on investment income and fuel tax credits. Strong balance sheet (net cash with investments); Bresky family ~74%.
+- Why not now: the low P/B is fair for a business earning below its cost of capital; needs a ~38% fall.
+- Numbers: Webull, business facts from FY2025 10-K. Write-up `industries/conglomerates/SEB/research.md`.
+- Review on: FY2026 10-K (Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/6yFHM7owXbGE2bASiuVmv5
+
+## 2026-12-21 — RCL (Royal Caribbean): Watch, buy price $111 (Duet)
+
+- Decision: Watch. 20%/yr price $111 (5 yrs, 15x exit, 60% paid out) is below intrinsic $243 less 40% ($146). Price $318.11 (close 2026-12-21), ~22x unlevered owner earnings on a below-peak ~$4.9B, ~2.6%/yr expected.
+- Quality: best margins among big cruise lines (ROA 10.9% 2025), but 20c test fails over the cycle: 2020-22 losses of $13.2B wiped out all earnings kept since 2016, and diluted shares rose from 210m to 268m.
+- Why not now: record year with yields flattening (Q3 2026 +0.6% cc); $22.4B debt; capital-heavy growth.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/RCL/research.md`.
+- Review on: Q4 2026 results (late Jan 2027).
+
+## 2026-12-21 — CCK (Crown Holdings) — Watch at $22.48 (Duet)
+
+- Decision: Watch. Buy price $22.48 (20%-a-year price with a 15x exit; intrinsic $79 less 30% is $55.15). Close $118.41
+  (2026-12-21); ~2.9%/yr expected (~12% if today's ~19.7x multiple holds, because debt and buybacks amplify it).
+- Why: regional can oligopoly (Ball, Ardagh, Crown), aluminium passed through, cans taking share (global volumes +6% in
+  Q3 2026), 179 plants; buybacks cut shares 139M → 108M and a $2.5B authorization runs to 2029. But ~$5.9B debt (~2.6x
+  EBITDA), partners take ~$145M of yearly profit, asbestos ($170M accrued) and pension claims, Signode (~$3.9B, 2018)
+  earns ~5% on its price, and the 20c test fails (~11-13c per share GAAP, ~9c normalized; per-share growth mostly from
+  buybacks).
+- Method: EV/owner earnings on normal NI to Crown ~$820M (FY2026 GAAP ~$800M; adjusted guide $8.35-8.45), unlevered OE
+  ~$1,060M; EV includes minority stakes at ~$1.8B (12x their profit, book $526M), asbestos and pension liabilities;
+  growth 4% then 3.5%, payout 75%, exit 15x, MOS 30% (medium risk). Numbers from Webull, checked against the FY2025 10-K
+  and Q3 2026 10-Q (sec.gov stored copies). 2024 $546M other expense cause and debt maturities TODO.
+- Review on: FY2026 results (early Feb 2027), or a price near $22-55.
+- Plain-English doc: https://claude.ai/artifact/FvRacNZsgw7pDe1tfX4aqv
+
+## 2026-12-21 — PCAR (PACCAR) — Watch at $69.93 (Duet)
+
+- Decision: Watch. Buy price $69.93 (20%-a-year price with a 14x exit; intrinsic $108 less 30% is $76). Price $103.51
+  (2026-12-21); ~8%/yr expected (~10% if today's ~15x holds).
+- Why: best truck maker (Kenworth, Peterbilt, DAF), profitable every year, no industrial debt and $9.2B cash, record parts business,
+  ROE ~24% average. But truck demand is cyclical (net income $4.6B 2023 -> $2.4B 2025), EU cartel civil claims ($350M 2025), and the
+  20c test fails on cycle-adjusted numbers (~13-15c). ~15x ~$3.2B normalised levered earnings.
+- Method: levered owner earnings vs market cap less excess cash ($6.2B); Financial Services debt operating. Growth 5% then 4%,
+  payout 70%, exit 14x, MOS 30%. Webull FY2016-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (~late Jan 2027), or a price near $70-80.
+- Plain-English doc: https://claude.ai/artifact/PYLZQyi6avausd2yGmTZjC
+
+## 2026-12-21 — VIK (Viking): Watch, buy price $41.58 (Duet)
+
+- Decision: Watch. 20%/yr price $41.58 (5 yrs, 18x exit, 30% paid out) is below intrinsic $79 less 35% ($52). Price $96.44 (close 2026-12-21), ~29x unlevered owner earnings (~$1.63B), ~3%/yr expected.
+- Quality: best growth and pricing in cruising (2027 bookings +17%, +8% per PCD); ROA ~10%, ROIC ~40% helped by customer deposits; 20c test not meaningful (listed 2024).
+- Why not now: needs a ~57% fall; European river low water hit Q3 2026; capacity +15% in 2027; founder control; capital-heavy growth.
+- Numbers: Webull, Q3 2026 results via Cruise Industry News (foreign filer; SEC blocked). Write-up `industries/restaurants_leisure/VIK/research.md`.
+- Review on: Q4 2026 results (Mar 2027).
+## 2026-12-21 — GHC (Graham Holdings): Watch, buy price $985 (Duet)
+
+- Decision: Watch. Intrinsic $1,445 (EV/owner earnings ~$320M unlevered, 4%/3%/2% growth, 10% discount, exit 12x) plus investments and half the after-tax pension surplus; 30% MOS (medium risk) → $1,011; 20%/yr price $985. Price $1,121.24, ~14% above; ~14.7%/yr expected.
+- Quality: GAAP ROE ~8% and 20c test fail, but profit is noisy (stock gains, $653M pension gain in 2024); shares -25% since 2016; healthcare op income 51 → 96, Kaplan 101 → 160, TV cyclical.
+- Key judgment: pension surplus ($2.77B) counted at 50% after tax; at zero the buy price is $727 (~7.4%/yr).
+- Numbers: Webull + FY2025 results release. Write-up `industries/conglomerates/GHC/research.md`.
+- Review on: FY2026 10-K (late Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/6ozrdcVtTGrxoMy6eoh5bt
+
+## 2026-12-21 — BALL (Ball Corp) — Watch at $17.94 (Duet)
+
+- Decision: Watch. Buy price $17.94 (20%-a-year price with a 15x exit; intrinsic $45 less 30% is $31.73). Close $62.71
+  (2026-12-21); ~3.4%/yr expected (~12% if today's ~19.7x multiple holds, because debt amplifies it).
+- Why: world's largest can maker, pure cans after the 2024 aerospace sale (debt cut ~$2.9B, ~$3B buybacks 2024-25,
+  shares 357M → 260M). But North America margin ~10.6% trails EMEA/South America, debt ~$7.3B (~3.2x EBITDA) rose $1.2B
+  in 2025 for buybacks, charges recur ($475M UK pension buy-out in 2026, closures), the 2020-23 build-out (~$5.5B capex)
+  earned little until 2025, and the 20c test is borderline (~14-19c continuing, tool 12.6c).
+- Method: EV/owner earnings on normal NI ~$900M (2026 comparable ~$960M less recurring closure costs), unlevered OE
+  ~$1,220M; growth 4.5% then 3.5%, payout 75%, exit 15x, MOS 30% (medium risk). Numbers from Webull, checked against the
+  Q3 2026 10-Q (sec.gov stored copy). FY2025 10-K (leases, debt maturities, legal) TODO.
+- Review on: FY2026 results (early Feb 2027), or a price near $18-32.
+- Plain-English doc: https://claude.ai/artifact/EqyhjMNSdTZLXybCgBoEFE
+
+## 2026-12-21 — ALV (Autoliv) — Watch at $68.43 (Duet)
+
+- Decision: Watch. Buy price $68.43 (20%-a-year price with an 11x exit; intrinsic $146 less 30% is $102). Price $117.09 (2026-12-21);
+  ~9%/yr expected (~11% if today's ~13x holds).
+- Why: world leader in airbags and seatbelts (~40% share), sticky contracts, rising content per car, ROE ~22%, nearly all cash returned
+  (shares 87M -> 72M). But sells to price-squeezing carmakers, flat car production, raw materials, tariffs, restructuring; net debt
+  ~$1.7B. 20c test borderline pass (~21c per share 2019-25). ~12.8x ~$0.80B unlevered owner earnings.
+- Method: EV/owner earnings; growth 5% then 4%, ROIC 25% (80% payout), exit 11x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (~late Jan 2027), or a price near $70-80.
+- Plain-English doc: https://claude.ai/artifact/B7VXQh3JVrLEZUNszkMChZ

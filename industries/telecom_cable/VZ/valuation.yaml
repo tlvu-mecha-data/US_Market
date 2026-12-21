@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VZ"
+name: "Verizon Communications Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US wireless network plus Fios and (since Jan 2026) Frontier fiber; mature, ~2-3% service
+                           # revenue growth; debt ~$166B incl. device-backed notes (net unsecured $123.7B, 2.3x EBITDA, Q3 2026)
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Verizon 3Q26 and 1Q26 earnings releases (verizon.com): 2026 guidance, debt, subscribers, Frontier close; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Webull capex includes spectrum purchases (2021: $67.9B incl. C-band ~$45B). Frontier bought for ~$20B incl. debt, closed Jan 20, 2026 (Q1 2026 other investing -$9.3B). Debt includes device-payment asset-backed notes. Minority interest small (~$1.3B)."
+
+market:
+  price: 50.18             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 4161   # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 23889   # current debt incl. device-backed notes (Webull)
+  long_term_debt: 142344
+  lease_liabilities: 0     # finance leases included in debt above; operating leases (towers) treated as rent
+  cash: 4495
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 1306
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income attributable to Verizon. buybacks_net positive = shares bought back.
+# capex includes spectrum licences bought at auction.
+history:
+  - {year: 2016, revenue: 125980, net_income: 13127, dividends: 9262, buybacks_net: 0, equity_end: 22524, d_and_a: 15928, capex: 17593, sbc: , interest_expense: 4415, other_adjustments: 0}
+  - {year: 2017, revenue: 126034, net_income: 30101, dividends: 9472, buybacks_net: 0, equity_end: 43096, d_and_a: 16954, capex: 17830, sbc: , interest_expense: 4728, other_adjustments: 0}
+  - {year: 2018, revenue: 130863, net_income: 15528, dividends: 9772, buybacks_net: 0, equity_end: 53145, d_and_a: 17403, capex: 18087, sbc: , interest_expense: 4925, other_adjustments: 0}
+  - {year: 2019, revenue: 131868, net_income: 19265, dividends: 10016, buybacks_net: 0, equity_end: 61395, d_and_a: 16682, capex: 18837, sbc: , interest_expense: 4624, other_adjustments: 0}
+  - {year: 2020, revenue: 128292, net_income: 17801, dividends: 10232, buybacks_net: 0, equity_end: 67842, d_and_a: 16720, capex: 20318, sbc: , interest_expense: 4254, other_adjustments: 0}
+  - {year: 2021, revenue: 133613, net_income: 22065, dividends: 10445, buybacks_net: 0, equity_end: 81790, d_and_a: 16206, capex: 67882, sbc: , interest_expense: 3292, other_adjustments: 0}
+  - {year: 2022, revenue: 136835, net_income: 21256, dividends: 10805, buybacks_net: 0, equity_end: 91144, d_and_a: 17099, capex: 26740, sbc: , interest_expense: 3423, other_adjustments: 0}
+  - {year: 2023, revenue: 133974, net_income: 11614, dividends: 11025, buybacks_net: 0, equity_end: 92430, d_and_a: 17624, capex: 24563, sbc: , interest_expense: 5223, other_adjustments: 0}
+  - {year: 2024, revenue: 134788, net_income: 17506, dividends: 11249, buybacks_net: 0, equity_end: 99237, d_and_a: 17892, capex: 17990, sbc: , interest_expense: 6366, other_adjustments: 0}
+  - {year: 2025, revenue: 138191, net_income: 17174, dividends: 11481, buybacks_net: 0, equity_end: 104460, d_and_a: 18349, capex: 17461, sbc: , interest_expense: 6346, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 23000 # UNLEVERED. 2026 free cash flow: 2025 $19.7B (CFO $37.1B - capex $17.5B) growing "approaching 12%"
+                                   # -> ~$22.0B; + after-tax interest (TTM net interest $7.1B x 77% = $5.5B) - spectrum allowance
+                                   # (~$4B a year; C-band ~$45B in 2021-22 is a once-a-generation buy) -> ~$23.5B; rounded down
+                                   # to $23.0B for minority interest and the Q4 2025 severance-type charges recurring.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.025                # [Inference] mobility + broadband service revenue +2.5-3.0% (2026 guide); Frontier fiber adds growth
+                                   # but costs capex; adjusted EPS +7% in 2026 mostly from cost cuts.
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 13                   # [Guess] mature, slow-growth carrier; today ~16x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

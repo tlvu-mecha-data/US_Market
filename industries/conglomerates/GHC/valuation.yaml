@@ -1,0 +1,63 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GHC"
+name: "Graham Holdings Company"
+industry: "conglomerates"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # many small businesses; Kaplan (education rules, international students) and TV (ad cycle) swing; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and Q3 2026; FY2025 results release (Business Wire, 24 Feb 2026) for segments, pension surplus and investments; Webull close 2026-12-21"
+notes: "Q3 2026 (30 Sep): debt 856 (148 current + 705 long-term + 3), cash 154, short-term investments (mostly marketable equities) 1,074, long-term investments 202, noncontrolling interest 61; 4.1688m shares outstanding. FY2025 release: prepaid pension cost (surplus) 2,772.4; cash + marketable equities + investments 1,400.4; total borrowings 880.8."
+
+market:
+  price: 1121.24
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 4.243   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 151
+  long_term_debt: 705
+  lease_liabilities: 0      # TODO: operating leases from 10-K (Kaplan, healthcare, dealerships)
+  cash: 154
+  short_term_investments: 1074
+  operating_cash_needed: 50
+  minority_interest: 61
+  non_operating_assets: 1297   # long-term investments 202 + pension surplus 2,772 after 21% tax (2,190) valued at 50% (1,095) [Inference: surplus can't be drawn as cash; it covers future pension costs]
+
+# history: Webull. equity_end approximated as book value per share x shares (TODO: exact from 10-K); 2016-18 left blank.
+history:
+  - {year: 2016, revenue: 2482, net_income: 167, dividends: 27, buybacks_net: , equity_end: , d_and_a: 91, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 2592, net_income: 299, dividends: 28, buybacks_net: , equity_end: , d_and_a: 104, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 2696, net_income: 270, dividends: 29, buybacks_net: , equity_end: , d_and_a: 104, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 2932, net_income: 326, dividends: 30, buybacks_net: , equity_end: 3311, d_and_a: 112, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2889, net_income: 299, dividends: 30, buybacks_net: , equity_end: 3539, d_and_a: 131, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3186, net_income: 350, dividends: 30, buybacks_net: , equity_end: 4394, d_and_a: 129, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 3924, net_income: 67, dividends: 31, buybacks_net: , equity_end: 3703, d_and_a: 132, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4415, net_income: 204, dividends: 31, buybacks_net: 193, equity_end: 3950, d_and_a: 136, capex: 93, sbc: , interest_expense: 51, other_adjustments: 0}
+  - {year: 2024, revenue: 4791, net_income: 720, dividends: 30, buybacks_net: 114, equity_end: 4303, d_and_a: 174, capex: 83, sbc: , interest_expense: 69, other_adjustments: 0}
+  - {year: 2025, revenue: 4912, net_income: 291, dividends: 31, buybacks_net: 3, equity_end: 4794, d_and_a: 125, capex: 72, sbc: , interest_expense: 63, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 320   # UNLEVERED. Operating cash flow less capex: 2023 166, 2024 324, 2025 275 (Webull), plus after-tax
+                                   # interest (~$50M) → ~$215-375M; 2024 had a political-ad year for TV. Non-cash pension credit
+                                   # (2025 $127.5M) and stock gains ($200M) are excluded. SBC small (TODO: 10-K amount).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] healthcare growing fast (op income 51 → 96), Kaplan recovering (101 → 160), TV flat
+                                   # over the 2-year cycle, buybacks ~1-2%/yr
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 12                   # [Guess] conglomerate discount; ~10x today on our numbers
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

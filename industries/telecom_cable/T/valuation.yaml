@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "T"
+name: "AT&T Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # #3 US wireless carrier and the largest fiber network (39M+ locations); mature; net debt $149.8B,
+                           # 3.13x EBITDA after the ~$23B EchoStar spectrum purchase (Q3 2026); $18B tower/preferred minority interests
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); AT&T Q3 2026 earnings release via Finviz (2026-28 guidance, debt, buybacks, subscribers); AT&T releases on EchoStar spectrum (July 2026) and Lumen fiber (Feb 2026); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Time Warner bought 2018, WarnerMedia spun off April 2022, DirecTV stake sold 2025: revenue and equity before 2022 are not comparable. Large write-downs in 2020 and 2022; Mexico wireless impairment $2.6B in Q3 2026. Spectrum mostly in investing (C-band ~$23B 2021, EchoStar ~$23B 2026), not in capex."
+
+market:
+  price: 23.57             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 6844   # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 9483
+  long_term_debt: 150144
+  lease_liabilities: 0     # finance leases inside debt; operating leases treated as rent
+  cash: 10767
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 17985 # mostly preferred interests in tower and Mobility subsidiaries
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income attributable to AT&T common incl. discontinued. buybacks_net positive = bought back.
+history:
+  - {year: 2016, revenue: 163786, net_income: 12976, dividends: 11797, buybacks_net: 366, equity_end: 123135, d_and_a: 25847, capex: 21516, sbc: , interest_expense: 4694, other_adjustments: 0}
+  - {year: 2017, revenue: 160546, net_income: 29450, dividends: 12038, buybacks_net: 430, equity_end: 140861, d_and_a: 24387, capex: 20647, sbc: , interest_expense: 6405, other_adjustments: 0}
+  - {year: 2018, revenue: 170756, net_income: 19370, dividends: 13410, buybacks_net: -136, equity_end: 184089, d_and_a: 28430, capex: 20758, sbc: , interest_expense: 8185, other_adjustments: 0}
+  - {year: 2019, revenue: 181193, net_income: 13903, dividends: 14888, buybacks_net: 622, equity_end: 184221, d_and_a: 28217, capex: 19435, sbc: , interest_expense: 8215, other_adjustments: 0}
+  - {year: 2020, revenue: 143050, net_income: -5176, dividends: 14956, buybacks_net: 1495, equity_end: 161673, d_and_a: 22523, capex: 14690, sbc: , interest_expense: 7442, other_adjustments: 0}
+  - {year: 2021, revenue: 134038, net_income: 20081, dividends: 15068, buybacks_net: 106, equity_end: 166332, d_and_a: 17852, capex: 15545, sbc: , interest_expense: 5815, other_adjustments: 0}
+  - {year: 2022, revenue: 120741, net_income: -8524, dividends: 9859, buybacks_net: 3527, equity_end: 97500, d_and_a: 18021, capex: 19626, sbc: , interest_expense: 4546, other_adjustments: 0}
+  - {year: 2023, revenue: 122428, net_income: 14400, dividends: 8136, buybacks_net: -1627, equity_end: 103297, d_and_a: 18777, capex: 17853, sbc: , interest_expense: 4861, other_adjustments: 0}
+  - {year: 2024, revenue: 122336, net_income: 10948, dividends: 8208, buybacks_net: 200, equity_end: 104372, d_and_a: 20580, capex: 20263, sbc: , interest_expense: 4509, other_adjustments: 0}
+  - {year: 2025, revenue: 125648, net_income: 21953, dividends: 8180, buybacks_net: 4398, equity_end: 110533, d_and_a: 20886, capex: 20842, sbc: , interest_expense: 4825, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 20500 # UNLEVERED. 2027 free cash flow guide $19B+ (2026 $18B+, 2028 $21B+) + after-tax interest (TTM net
+                                   # interest $7.5B x 78% = $5.8B) - spectrum allowance ~$4B a year (C-band ~$23B 2021, EchoStar
+                                   # ~$23B 2026) -> ~$20.8B; rounded to $20.5B. Includes minority holders' share (EV adds them).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03                 # [Inference] guided FCF $18B -> $21B by 2028 as capex steps down; fiber adds ~1.7M a year.
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 13                   # [Guess] mature carrier; today ~16x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VIK"
+name: "Viking Holdings Ltd"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # River and ocean cruises for older, wealthier travellers; fast fleet growth (capacity +15% in 2027);
+                           # European river low water cut Q3 2026 revenue by ~$100m; listed 2024, founder family controls the vote [Reference].
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2021-FY2025 and quarters Q4 2025-Q3 2026; Q3 2026 results as reported by Cruise Industry News (Nov 2026) and Q2 2026 by Pulse 2.0; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Foreign filer (Bermuda, files 6-K); SEC data blocked from this session. Equity was negative before the 2024 IPO (preferred shares), so ROE and the per-share retained earnings test are not meaningful."
+
+market:
+  price: 96.44             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 447.9  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 238
+  long_term_debt: 5935     # includes ~$211m finance leases
+  lease_liabilities: 0
+  cash: 4021
+  short_term_investments: 0
+  operating_cash_needed: 2000  # [Inference] customer deposits (deferred revenue ~$4.9B) fund much of the cash; half treated as needed
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 625, net_income: -2112, dividends: 0, buybacks_net: -500, equity_end: , d_and_a: 204, capex: 959, sbc: , interest_expense: 1063, other_adjustments: 0}
+  - {year: 2022, revenue: 3176, net_income: 415, dividends: 0, buybacks_net: -1, equity_end: , d_and_a: 278, capex: 955, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 4710, net_income: -1851, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 254, capex: 674, sbc: , interest_expense: 2419, other_adjustments: 0}
+  - {year: 2024, revenue: 5334, net_income: 152, dividends: 0, buybacks_net: -256, equity_end: , d_and_a: 261, capex: 917, sbc: , interest_expense: 608, other_adjustments: 0}
+  - {year: 2025, revenue: 6501, net_income: 1148, dividends: 0, buybacks_net: -22, equity_end: , d_and_a: 285, capex: 1027, sbc: , interest_expense: 282, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1630   # UNLEVERED. TTM to Q3 2026 net income $1,330m (Q3 lost ~$100m of revenue to low water on European
+                                    # rivers); normal ~$1.4B. Maintenance capex taken as D&A (~$323m TTM); new ships are growth.
+                                    # Add net interest ~$0.23B (almost no tax). SBC already a cost in net income.
+                                    # 2021-23 losses include large non-cash charges on preferred shares and warrants (pre-IPO).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.02
+  growth_1_5: 0.12                  # [Reference: Q3 2026 results] capacity +7% (2026), +15% (2027); 2027 bookings +17% at +8% per PCD
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30                # [Inference] most cash goes to new ships; $350m buyback in Q3 2026
+  holding_years: 5
+  exit_ev_oe: 18                    # [Guess] faster growth and higher prices than mass-market lines, but still capital heavy
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
