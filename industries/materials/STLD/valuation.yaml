@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "STLD"
+name: "Steel Dynamics, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # steel price taker; new aluminum flat-rolled mill ramping
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income excludes 2017 tax-reform gain ($179M) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]. Sinton (Texas) flat-roll mill 2022 and Columbus (Mississippi) aluminum mill 2025-26 drove capex [Reference]."
+
+market:
+  price: 215.50             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 142.45  # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 21
+  long_term_debt: 4183
+  lease_liabilities: 0
+  cash: 929
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0      # book value is negative (-$63M); ignored
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 7777, net_income: 382, dividends: 136, buybacks_net: 25, equity_end: 2918, d_and_a: 296, capex: 198, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 9539, net_income: 634, dividends: 146, buybacks_net: 252, equity_end: 3346, d_and_a: 299, capex: 165, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 11822, net_income: 1258, dividends: 169, buybacks_net: 524, equity_end: 3966, d_and_a: 317, capex: 239, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 10465, net_income: 671, dividends: 200, buybacks_net: 349, equity_end: 4047, d_and_a: 321, capex: 452, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 9601, net_income: 551, dividends: 209, buybacks_net: 107, equity_end: 4347, d_and_a: 326, capex: 1198, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 18409, net_income: 3214, dividends: 213, buybacks_net: 1061, equity_end: 6337, d_and_a: 348, capex: 1006, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 22261, net_income: 3863, dividends: 237, buybacks_net: 1801, equity_end: 8274, d_and_a: 384, capex: 909, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 18795, net_income: 2451, dividends: 271, buybacks_net: 1452, equity_end: 8921, d_and_a: 438, capex: 1658, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 17540, net_income: 1537, dividends: 283, buybacks_net: 1212, equity_end: 9045, d_and_a: 479, capex: 1868, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 18177, net_income: 1186, dividends: 291, buybacks_net: 901, equity_end: 9023, d_and_a: 551, capex: 948, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1800 # UNLEVERED, mid-cycle [Inference]: operating profit averaged $2.13B 2016-25 ($0.73B-$5.09B), TTM $2.56B; the
+                                  # company is bigger now (Sinton, aluminum mill): use ~$2.4B x (1 - 22% tax) = $1.87B + D&A ~$0.60B
+                                  # - sustaining capex ~$0.55B - working capital ~$0.1B = ~$1.8B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04                # [Inference] aluminum mill ramp-up
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 12                  # [Guess] same as NUE
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
