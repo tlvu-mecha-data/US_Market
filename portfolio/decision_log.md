@@ -2590,3 +2590,10 @@ Format:
 - Method: EV/owner earnings; growth 2%, 80% paid out, exit 8x, MOS 40%. Webull + Q3 2026 release; Republic Report and FTC (reference).
 - Look again: FCA case dismissed, earnings-test results clean, several clean years.
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+
+## 2026-12-21 — BFH (Bread Financial): Watch, buy price $73.87 (Duet)
+
+- Decision: Watch. 20%/yr price $73.87 (tangible book $66.95, 18% ROTCE, EPS ~$12, 40% kept, exit 1.3x); intrinsic $153 less 40% = $92. Price $85.14 (close 2026-12-21), ~16%/yr expected without a rate cap; needs ~13% fall.
+- Quality: credit improving (loss rate 6.40%), big buybacks at ~1.2x tangible book, deposits growing; 20c fails since 2016 (business changed), ~21c since 2022.
+- Why not now: most exposed to the 10% card rate cap push (card yield ~27%); partners taking more profit share.
+- Numbers: Webull, checked against the Q3 2026 results release (SEC exhibit). Write-up `industries/consumer_finance/BFH/research.md`.

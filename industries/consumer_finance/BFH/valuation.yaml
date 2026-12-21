@@ -1,0 +1,48 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BFH"
+name: "Bread Financial Holdings, Inc."
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Store and co-brand cards for non-prime-leaning shoppers; card yield ~27% (Q3 2026, study) = most exposed
+                           # to the proposed 10% rate cap; partner concentration (top 10 partners); deposits only 53% of funding.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (SEC 8-K exhibit 99.1, Oct 22, 2026); stockstory call summary; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Tangible book per common share $66.95 (release; TCE $2,542m; preferred $201m). Before Nov 2021 the company was Alliance Data (incl. LoyaltyOne, spun off 2021; Epsilon sold 2019), so 2016-2021 history is a different business. equity_end = Webull book per share x diluted shares [Inference]."
+
+market:
+  price: 85.14             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 39.3   # Q3 2026 diluted average (release); 37.96m outstanding (Webull)
+
+history:
+  - {year: 2016, net_income: 432, dividends: 30, buybacks_net: 780, equity_end: 1702}
+  - {year: 2017, net_income: 789, dividends: 116, buybacks_net: 535, equity_end: 1872}
+  - {year: 2018, net_income: 963, dividends: 125, buybacks_net: 426, equity_end: 2406}
+  - {year: 2019, net_income: 278, dividends: 127, buybacks_net: 964, equity_end: 1698}
+  - {year: 2020, net_income: 214, dividends: 61, buybacks_net: -3, equity_end: 1467}
+  - {year: 2021, net_income: 801, dividends: 42, buybacks_net: -4, equity_end: 2090}
+  - {year: 2022, net_income: 223, dividends: 43, buybacks_net: 0, equity_end: 2270}
+  - {year: 2023, net_income: 718, dividends: 42, buybacks_net: 35, equity_end: 2960}
+  - {year: 2024, net_income: 277, dividends: 43, buybacks_net: 55, equity_end: 3132}
+  - {year: 2025, net_income: 518, dividends: 42, buybacks_net: 242, equity_end: 3591}
+
+financial:
+  bvps: 66.95              # tangible book per common share, Q3 2026 (release)
+  sustainable_roe: 0.18    # [Inference] normalized EPS ~$12 / $66.95: TTM EPS $12.67 (ROTCE ~21% with a 6.4% loss rate, improving);
+                           # GAAP ROE 9-28% in 2022-2025 (avg ~16%); assumes no 10% rate cap
+  retention: 0.40          # [Fact] dividend $1.00/yr (~8% of EPS); big buybacks (diluted shares 46.1m Q4 2025 -> 39.3m Q3 2026)
+  eps_normalized: 12.0
+  growth_1_5: 0.04         # [Fact] 2026 outlook: average loans up ~4%, revenue ~5%
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.3             # ~7x normalized earnings [Guess]; today 1.27x tangible book, 6.7x TTM EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
