@@ -1615,3 +1615,11 @@ Format:
   (FY2025, Q3 FY2026, FY2026, Louisiana exit) and the FY2026 annual report.
 - Review on: Q1 FY2027 results (~early Feb 2027), NEOM start-up and first ammonia prices.
 - Plain-English doc: https://claude.ai/artifact/Q2rc4iPuw5nQYVjciWBrAw
+
+## 2026-12-21 — WCN (Waste Connections): Watch, buy price $59 (Duet)
+
+- Decision: Watch. Intrinsic $94 (10% discount, 8%/7%/3% growth); 30% margin of safety (medium risk) → $66; 20%/yr price with 20x exit $59. Price $169.62 (close 2026-12-18), ~32.4x unlevered owner earnings (~$1.61B), ~1.7%/yr expected (~11% if the multiple holds).
+- Quality: best margins of the big three (adj. EBITDA 34.0% Q3 2026), landfill moat. ROE 8-14% on start equity (GAAP, after write-offs). 20c test fails: ~17c per share 2018-25 and ~13c 2021-25 on adjusted EPS, ~9c counting ~$5B of added debt. The tool's 91.5c (2020-25) starts from a write-off year; ignore it.
+- Why not now: needs a ~65% fall; volume falling (−2.8% FY2025, −1.2% Q3 2026); recurring write-offs; Chiquita Canyon lawsuits (California AG Oct 2026, LA County) with no amount stated.
+- Numbers: Webull, checked against the FY2025 and Q3 2026 8-K exhibit 99.1. Write-up `industries/business_services/WCN/research.md`; Claude Doc https://claude.ai/artifact/DWci15rKDV3UwuWEpu2v5z.
+- Review on: FY2026 10-K (Feb 2027): Chiquita reserve, Item 3, 2027 FCF guide, volume.
