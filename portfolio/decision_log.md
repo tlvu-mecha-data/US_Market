@@ -1809,3 +1809,10 @@ Format:
   Q3 2026 release (8-K ex 99.1, sec.gov). 10-K legal, leases, Q4 2025 interest charge, CEO and insider stake TODO.
 - Review on: FY2026 results (~late Feb 2027), or a price near $40-50.
 - Plain-English doc: https://claude.ai/artifact/S7pDiwAPgnjkzCebi5iSz7
+
+## 2026-12-21 — DXPE (DXP Enterprises): Watch, buy price $53.45 (Duet)
+
+- Price $164.47 (Dec 18 close); intrinsic ~$116; EV/OE 23.3x on normal unlevered owner earnings ~$144M; expected return ~1% a year (4% at an 18x exit, ~8% if record margins last).
+- Retained earnings test fails on all capital: ~15c after tax 2019 → TTM Q3 2026 (per share 22c, carried by debt rising $238M → $840M).
+- Issues: debt-funded roll-up, energy cycle (2020 loss), 2023 material weaknesses and earlier restatement, founder CEO since 1996, record margins.
+- Numbers: Webull, checked against the Q3 2026 release. Write-up `industries/business_services/DXPE/research.md`; Claude Doc https://claude.ai/artifact/UYUv3Y3uBjavS1X5PiXax2.

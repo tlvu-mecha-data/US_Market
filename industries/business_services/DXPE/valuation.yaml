@@ -1,0 +1,64 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted (16.35M diluted Q3 2026, incl. the
+# small Series B convertible preferred; basic ~15.5M). Fiscal years end Dec 31.
+# 2020 net income includes ~$57.6M non-cash impairments (Webull "unusual"). Equity = DXP shareholders' equity.
+# Heavy debt ($840M term loan B, SOFR + 3.25%, due Oct 2030), so add_back_interest is TRUE (methodology/03: precision for
+# an indebted company): owner earnings are BEFORE interest (after tax) and EV carries the full debt, so leverage is counted once.
+# OE basis [Inference]: FY2026E sales ~$2.26B (TTM Q3 2026 $2.21B, 9M organic +9.3%) at a NORMAL adjusted EBITDA margin
+# ~10% (record 11.6% in 9M 2026; 10.7-11.2% 2023-25; ~7.5% 2019; loss in 2020) = ~$226M, less SBC ~$6.5M (added back in
+# adjusted EBITDA), less upkeep capex ~$25M (depreciation-level; actual capex $13M TTM, $40M in 2025), tax 26%
+# => ~$144M unlevered. Amortisation of bought customer lists added back; acquisitions counted as growth spending (as FERG,
+# CNM, AIT). At today's record margin the same sum gives ~$170M.
+ticker: DXPE
+name: DXP Enterprises
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-21'
+source: Webull annual and quarterly statements, checked against DXP's Q3 2026 release (8-K ex 99.1, Nov 5 2026),
+  Q4/FY2025 release and call (Feb 25-26 2026), refinancing release (Dec 22 2025), FY2023 10-K risk factors; price Webull.
+notes: 'Lean deep dive 2026-12-21 (Duet). Houston-based distributor of pumps, MRO supplies and safety products plus
+  pump packaging (Innovative Pumping Solutions) and on-site supply rooms (Supply Chain Services). Founder-CEO David Little
+  since 1996. Serial acquirer: 6 deals in 2025, 5 in 9M 2026, funded by a term loan.'
+market:
+  price: 164.47
+  price_date: '2026-12-18'
+  price_source: Webull close (pre_close on 2026-12-21; intraday 2026-12-21 $160.22)
+  diluted_shares_m: 16.35
+balance_sheet:
+  period: 'Q3 2026 (Sep 30 2026)'
+  short_term_debt: 0
+  long_term_debt: 839.5        # total debt per Q3 2026 release (term loan B + finance leases)
+  lease_liabilities: 0         # TODO: operating lease liability from 10-K; rent already a cost in operating profit
+  cash: 218.8
+  short_term_investments: 0
+  operating_cash_needed: 45    # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2018, revenue: 1219, net_income: 38.3, dividends: 0.09, buybacks_net: 0, equity_end: 306.8, d_and_a: 26.2, capex: 9.3, interest_expense: 20.9}
+- {year: 2019, revenue: 1265, net_income: 37.0, dividends: 0.09, buybacks_net: 0, equity_end: 353.8, d_and_a: 25.2, capex: 22.1, interest_expense: 19.5}
+- {year: 2020, revenue: 1005, net_income: -29.3, dividends: 0.09, buybacks_net: -1.1, equity_end: 360.3, d_and_a: 22.7, capex: 6.7, interest_expense: 22.9}
+- {year: 2021, revenue: 1114, net_income: 16.5, dividends: 0.09, buybacks_net: 33.5, equity_end: 346.7, d_and_a: 27.1, capex: 6.0, interest_expense: 21.1}
+- {year: 2022, revenue: 1481, net_income: 48.2, dividends: 0.09, buybacks_net: 47.9, equity_end: 365.4, d_and_a: 30.3, capex: 4.9, interest_expense: 29.1}
+- {year: 2023, revenue: 1679, net_income: 68.8, dividends: 0.09, buybacks_net: 56.2, equity_end: 380.9, d_and_a: 30.1, capex: 12.3, interest_expense: 53.1}
+- {year: 2024, revenue: 1802, net_income: 70.5, dividends: 0.09, buybacks_net: 29.0, equity_end: 422.8, d_and_a: 33.4, capex: 25.1, interest_expense: 59.2}
+- {year: 2025, revenue: 2016, net_income: 88.7, dividends: 0.09, buybacks_net: 17.1, equity_end: 498.4, d_and_a: 38.9, capex: 40.3, interest_expense: 57.0}
+assumptions:
+  normalized_owner_earnings: 144
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.26
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.40
+  buy_price_override: null
