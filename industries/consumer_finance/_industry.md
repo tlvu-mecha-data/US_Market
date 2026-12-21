@@ -96,6 +96,23 @@ Biggest first, then small and mid-size. Each deep dive sets the real buy price a
 
 Backups: EZCORP (EZPW), World Acceptance (WRLD).
 
+## Deep dive results (Dec 21, 2026, all Watch)
+
+| Company | Buy price | Close Dec 21 | Gap | Expected a year | Main point |
+|---|---|---|---|---|---|
+| Synchrony (SYF) | $59.15 | $62.67 | 6% above | ~18% | Closest; worth ~$30-59 if a 10% card cap passes |
+| Regional Management (RM) | $26.73 | $28.97 | 8% above | ~18% | 0.77x tangible book; losses rising, debt 4.6x equity |
+| Sallie Mae (SLM) | $13.17 | $15.21 | 15% above | ~16% | 2026 guidance cut twice; study's rough price counted preferred as book |
+| Bread Financial (BFH) | $73.87 | $85.14 | 15% above | ~16% (no cap) | Highest card yield, most exposed to a cap |
+| Ally (ALLY) | $32.29 | $36.96 | 14% above | ~16.5% | Needs 12% ROTCE to hold (5-7% in 2023-25) |
+| OneMain (OMF) | $40.37 | $53.35 | 32% above | ~12% | Pays out almost all profit; EPS flat since 2019 |
+| Enova (ENVA) | $118.28 | $169.45 | 43% above | ~11% | Fast growth, record profit, ~8% of loans written off a quarter |
+| Capital One (COF) | $116.35 | $170.37 | 46% above | ~10% | Most exposed big bank to the card cap |
+| Credit Acceptance (CACC) | $307.45 | $454.08 | 48% above | ~10% | Collection forecast cut in Q3 2026 |
+| FirstCash (FCFS) | $78.72 | $178.07 | 126% above | ~6% | Good pawn business at ~19x earnings |
+
+[Inference] None is a buy today. Synchrony and Regional Management are closest; for the card lenders, the 10% rate cap decides the case, so wait for Congress. Write-ups in each company folder.
+
 ## Watch, not now
 
 EZPW, WRLD (backups); PRAA and ECPG (debt buyers, a different business; later).
