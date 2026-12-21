@@ -2265,3 +2265,10 @@ Format:
 - Review on: FY2026 results (~Mar 2027), or a price near $15-16.
 - Plain-English doc: https://claude.ai/artifact/FD96pBezCHRSUQgkR8A9Mx
 - Packaging list (72a-72j) finished: all ten Watch, none near the buy price.
+
+## 2026-12-21 — MAT (Mattel): Watch, buy price $4.58 (Duet)
+
+- Decision: Watch. 20%/yr price $4.58 (5 yrs, 11x exit, 90% paid out); intrinsic $12.30 less 35% = $7.99. Price $13.67 (close 2026-12-21), ~13x normalized unlevered owner earnings (~$460m), ~5%/yr expected. Cases: $3.55 on 2026 guide only, $6.13 on 2023-2025 average free cash flow.
+- Quality: strong brands (Hot Wheels growing) but sales flat ten years, operating profit falling, 20c test fails (~11c).
+- Why not now: needs a ~67% fall; the study's 'P/E 8' used TTM GAAP EPS lifted by a $148m Mattel163 gain and $88m tariff refunds; $1.8B net debt.
+- Numbers: Webull, checked against the Q3 2026 results release on sec.gov. Write-up `industries/restaurants_leisure/MAT/research.md`, doc https://claude.ai/artifact/RDuyMM5BqXb3m5SEWc3agJ

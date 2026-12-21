@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MAT"
+name: "Mattel, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Toy maker (Barbie, Hot Wheels, Fisher-Price, American Girl, games incl. UNO and now Mattel163 mobile games).
+                           # Sales flat ~$5.4B since 2016; Barbie and Fisher-Price falling in 2026; tariffs; few large retail buyers;
+                           # $2.3B debt; 2026 guidance revised; new CEO.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, financial indicators; Q3 2026 results release (8-K exhibit 99.1, read via WebFetch on sec.gov); Webull price and news"
+notes: "Deep dive 2026-12-21 (Duet thread). TTM GAAP EPS $1.71 is lifted by a $147.9m remeasurement gain on Mattel163 (2026) and $88m of tariff refunds (Q3 2026); 2026 adjusted EPS guide $1.05-1.20 excludes refunds. Dividend suspended since late 2017."
+
+market:
+  price: 13.67             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 286.8  # Q3 2026 diluted average (Webull); 285.3m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2335
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 541
+  short_term_investments: 0
+  operating_cash_needed: 300   # [Inference] seasonal toy business; Q3 is near the low point of the cash cycle (year-end cash $1.24B in 2025)
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 5453, net_income: 313, dividends: 519, buybacks_net: -34, equity_end: 2408, d_and_a: 262, capex: 262, sbc: , interest_expense: 85, other_adjustments: 0}
+  - {year: 2017, revenue: 4881, net_income: -1055, dividends: 312, buybacks_net: -2, equity_end: 1247, d_and_a: 275, capex: 297, sbc: , interest_expense: 103, other_adjustments: 0}
+  - {year: 2018, revenue: 4515, net_income: -533, dividends: 0, buybacks_net: 0, equity_end: 657, d_and_a: 272, capex: 152, sbc: , interest_expense: 174, other_adjustments: 0}
+  - {year: 2019, revenue: 4505, net_income: -219, dividends: 0, buybacks_net: 8, equity_end: 492, d_and_a: 245, capex: 104, sbc: , interest_expense: 191, other_adjustments: 0}
+  - {year: 2020, revenue: 4588, net_income: 124, dividends: 0, buybacks_net: 7, equity_end: 610, d_and_a: 193, capex: 119, sbc: , interest_expense: 191, other_adjustments: 0}
+  - {year: 2021, revenue: 5458, net_income: 903, dividends: 0, buybacks_net: 8, equity_end: 1569, d_and_a: 184, capex: 151, sbc: , interest_expense: 210, other_adjustments: 0}
+  - {year: 2022, revenue: 5435, net_income: 394, dividends: 0, buybacks_net: -28, equity_end: 2056, d_and_a: 182, capex: 187, sbc: , interest_expense: 129, other_adjustments: 0}
+  - {year: 2023, revenue: 5441, net_income: 214, dividends: 0, buybacks_net: 176, equity_end: 2149, d_and_a: 177, capex: 160, sbc: , interest_expense: 118, other_adjustments: 0}
+  - {year: 2024, revenue: 5380, net_income: 542, dividends: 0, buybacks_net: 394, equity_end: 2264, d_and_a: 168, capex: 203, sbc: , interest_expense: 114, other_adjustments: 0}
+  - {year: 2025, revenue: 5348, net_income: 398, dividends: 0, buybacks_net: 590, equity_end: 2233, d_and_a: 168, capex: 182, sbc: , interest_expense: 116, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 460    # UNLEVERED. Adjusted operating profit [Inference from Webull operating income + unusual items]: 2024 ~$739m,
+                                    # 2025 ~$618m; 2026 guide $500-570m (excl. tariff refunds) [Fact: Q3 2026 release] -> 3-year average ~$630m,
+                                    # falling. After 23% tax ~$485m; capex runs ~$20-30m above D&A (tooling, molds) -> ~$460m. SBC already a
+                                    # cost. Case at 2026 guide only (~$420m): buy $3.55. Case at 2023-2025 average free cash flow (~$520m): $6.13.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.01                  # [Fact] sales $5.45B (2016) -> $5.35B (2025); 2026 guide +1-4% cc
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # [Fact] no dividend; buybacks $394m (2024), $590m (2025), $308m 9M 2026; $1.2B authorization left
+  holding_years: 5
+  exit_ev_oe: 11                    # [Guess] no-growth toy maker with debt
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
