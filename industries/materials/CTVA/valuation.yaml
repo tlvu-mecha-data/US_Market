@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CTVA"
+name: "Corteva Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # keeps EIDP (legacy DuPont PFAS and environmental claims); 15 states sued over the split; crop protection in a downturn; guidance cut
+tailwind: neutral          # farm inputs study 2026-12-21; crop protection at a cyclical low
+updated: "2026-12-21"
+source: "Webull annual statements FY2022-FY2025 (combined company) less Webull's Vylor seed carve-out = crop protection proxy; Corteva Q3 2026 10-Q (sec.gov stored copy: Vylor is the accounting spinnor; EIDP remains a wholly owned subsidiary of Corteva; crop protection 9M sales $5,282M vs $5,330M; pre-spin debt $7.45B, cash $3.93B; 667,323,000 shares Nov 5 2026); Q3 2026 results (sales $1.59B -9%, op. EBITDA $222M, adj EPS $0.06; 2026 op. EBITDA guide $1.1-1.125B, adj EPS $0.76-0.80) from global-agriculture.com and Benzinga; 2029 targets (sales $8.4-8.7B, op. EBITDA $1.45-1.65B) from Benzinga Oct 2 2026; Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). History rows are crop protection proxies (combined Corteva minus the Vylor carve-out); dividends and buybacks are the combined company's, and equity_end is combined equity less ~$14.7B for Vylor [Guess], so ROE and the 20c test are rough. Post-spin debt and cash are split by the same subtraction [Inference]: debt $7.45B - $4.23B = ~$3.2B, cash $3.93B - $2.21B = ~$1.7B. Legacy EIDP/PFAS liabilities added as debt-like [Guess ~$1.0B]."
+
+market:
+  price: 7.76              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 668    # 667.3M Nov 5 2026
+
+balance_sheet:
+  period: "Q3 2026 pre-spin, less Vylor carve-out [Inference]"
+  short_term_debt: 1600    # [Inference] split of $3.2B; terms TODO (FY2026 10-K)
+  long_term_debt: 1600
+  lease_liabilities: 1300  # [Guess] leases ~$0.3B + legacy EIDP environmental/PFAS obligations ~$1.0B
+  cash: 1720
+  short_term_investments: 0
+  operating_cash_needed: 600   # seasonal working capital
+  minority_interest: 240
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 7754, net_income: 83, dividends: 440, buybacks_net: 1000, equity_end: 10715, d_and_a: 450, capex: 300, maintenance_capex: 250, sbc: 0, interest_expense: 230, other_adjustments: 450}
+  - {year: 2024, revenue: 7363, net_income: 135, dividends: 460, buybacks_net: 1000, equity_end: 9451, d_and_a: 450, capex: 300, maintenance_capex: 250, sbc: 0, interest_expense: 230, other_adjustments: 300}
+  - {year: 2025, revenue: 7503, net_income: 520, dividends: 475, buybacks_net: 1000, equity_end: 9776, d_and_a: 450, capex: 300, maintenance_capex: 250, sbc: 0, interest_expense: 230, other_adjustments: 50}
+
+assumptions:
+  normalized_owner_earnings: 600   # UNLEVERED, normal year. Normal operating EBITDA ~$1.3B (the pre-cut 2026 plan; 2026
+                                   # now $1.1B, 2029 target $1.45-1.65B) - sustaining capex ~$0.25B - cash taxes ~$0.2B -
+                                   # restructuring and legacy cash costs that recur ~$0.15B - WC ~$0.05B - interest-free
+                                   # ≈ $0.65B; rounded down. Cross-check: 2026 adj EPS $0.78 x 668M = $0.52B in a bad year.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05                 # company target op. EBITDA +6%/yr to 2029 (from a cut base)
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # new dividend $0.05/quarter (~$130M) + debt paydown
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess] crop protection peers ~9-12x EBITDA-based owner earnings
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

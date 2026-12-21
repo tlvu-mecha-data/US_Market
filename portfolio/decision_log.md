@@ -2465,3 +2465,15 @@ Format:
 - Quality: profitable every year 2016-2025 incl. 2020, ROE ~26% on book; but EPS flat since 2019 and 20c fails (~2c since 2019).
 - Why not now: rising losses (Q3 2026 provision +26%, adj EPS $1.51 vs $1.90), bond-market funding (net leverage 5.5x), rate-cap and state-cap regulation.
 - Numbers: Webull, checked against the Q3 2026 earnings release on sec.gov. Write-up `industries/consumer_finance/OMF/research.md`.
+
+## 2026-12-21 — CTVA (Corteva, crop protection) — Watch at $1.18 (Duet)
+
+- Decision: Watch, high risk. Buy price $1.18 = highest price for 20% a year (5% growth, 50% paid out, 11x exit); intrinsic
+  $7.96 less 40% = $4.78. Close $7.76 (2026-12-21); ~14.7x normal unlevered OE (~$0.6B) after net debt and a legacy-claims
+  allowance; ~3.1%/yr expected (the study's rough ~15% used adjusted EPS and ignored debt and legacy claims).
+- Why: crop protection only after the Oct 1, 2026 split; a down year (Q3 sales -9%, guide cut to op. EBITDA $1.1-1.125B,
+  adj EPS $0.76-0.80); Corteva keeps EIDP and legacy DuPont PFAS/environmental claims; 15 states sued over the split.
+  20c not measurable.
+- Numbers: combined Webull less Vylor carve-out; Q3 2026 10-Q; post-spin debt split inferred (TODO FY2026 10-K).
+- Review on: FY2026 10-K (post-spin debt, legacy reserves), the states' suit, or a price near $4.80.
+- Plain-English doc: to follow (daily document limit reached 2026-12-21).
