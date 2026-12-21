@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "KRT"
+name: "Karat Packaging Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small importer of foodservice disposables; tariffs and ocean freight swing margins; founder holds a majority [Inference]; related-party building (Global Wells VIE)
+tailwind: headwind         # packaging study 2026-12-21: plastic/flexible headwind; foodservice disposables neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and quarterly 2026; checked against Karat Q3 2026 10-Q (9M sales $388.0M, NI $41.5M; debt $23.1M Global Wells term loan due Jul 2027; cash $33.4M + $10.0M investments; NCI $8.1M; 19,995,480 shares) and Q3 2026 8-K press release (IEEPA tariff refunds $25.8M in 9M COGS, ~$20.2M after tax; Q3 adj. EBITDA $8.9M, 6.6%; Q4 guide sales +9-11%, gross margin 33-35%, adj. EBITDA margin high single digits), sec.gov stored copies; Benzinga via Webull (Q3 call; Nov 30 2026 buyback raised to $25M, $10.5M used, Gosh Enterprises $10-12M/yr from Feb 2027); Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). 2026 net income includes ~$20.2M after tax of one-time IEEPA tariff refunds. equity_end = Webull book value per share x diluted shares (rough). IPO Apr 2021 raised ~$67.7M (net stock issued)."
+
+market:
+  price: 35.88             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 19.9   # 19.995M Sep 30 2026, less ~0.25M bought in Q4 ($10.5M used by Nov 30 vs $2.0M in 9M), plus small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 23.1    # Global Wells (VIE) term loan, due Jul 2027
+  long_term_debt: 0
+  lease_liabilities: 45    # [Guess] operating leases on distribution centers; 10-Q lease note not read
+  cash: 33.4
+  short_term_investments: 10.0
+  operating_cash_needed: 20   # ~4% of ~$515M sales
+  minority_interest: 8.1   # Global Wells noncontrolling interest
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 295.5, net_income: 17.5, dividends: 0.6, buybacks_net: 0.2, equity_end: 32, d_and_a: 8.6, capex: 29.5, maintenance_capex: 5, sbc: 0, interest_expense: 3.9, other_adjustments: 0}
+  - {year: 2021, revenue: 364.2, net_income: 20.8, dividends: 0, buybacks_net: -67.7, equity_end: 115, d_and_a: 10.0, capex: 4.2, maintenance_capex: 4, sbc: 0, interest_expense: 2.9, other_adjustments: 4}
+  - {year: 2022, revenue: 423.0, net_income: 23.6, dividends: 7.0, buybacks_net: 0, equity_end: 142, d_and_a: 10.4, capex: 2.7, maintenance_capex: 4, sbc: 0, interest_expense: 2.0, other_adjustments: 0}
+  - {year: 2023, revenue: 405.7, net_income: 32.5, dividends: 23.2, buybacks_net: 0, equity_end: 154, d_and_a: 10.8, capex: 2.8, maintenance_capex: 4, sbc: 0, interest_expense: 2.0, other_adjustments: -2}
+  - {year: 2024, revenue: 422.6, net_income: 30.0, dividends: 31.0, buybacks_net: -0.7, equity_end: 156, d_and_a: 10.7, capex: 0.9, maintenance_capex: 4, sbc: 0, interest_expense: 2.0, other_adjustments: -2}
+  - {year: 2025, revenue: 467.7, net_income: 31.5, dividends: 36.1, buybacks_net: 2.7, equity_end: 151, d_and_a: 10.9, capex: 0.8, maintenance_capex: 4, sbc: 0, interest_expense: 1.9, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 30    # UNLEVERED. Normal net income ~$28M (~$1.40 a share): FY2023-25 $30-32.5M; 2026 ex the
+                                   # ~$20.2M after-tax tariff refund ~$26M (9M $20.3M attributable ex refund + Q4 ~$5.5M at
+                                   # the high-single-digit EBITDA guide), lifted a little for Jan 2027 price rises and Gosh.
+                                   # OE = $28M + D&A ~$11M - maintenance capex ~$5M (capex ~$1M + PP&E deposits ~$3M a year)
+                                   # - working capital ~$5M (~10% sales growth, inventory heavy) ≈ $29M; + after-tax
+                                   # interest ~$1.3M ≈ $30M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06                 # sales +9-11% in 2026, but margins squeezed by freight and tariffs; new chains (Gosh)
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # dividend $1.88/share (~$37M) is above normal earnings; buybacks $25M authorized
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] ~25x today; foodservice distributors ~15-20x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

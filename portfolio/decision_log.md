@@ -2250,3 +2250,18 @@ Format:
 - Quality: two well-run casino resorts, no bank debt, ROE ~17%; 20c test borderline (~19.6c per share since 2016, ~16.6c counting the PCL liability).
 - Why not now: needs a ~40% fall; only two properties; growth slowed (Q3 2026 revenue +2.4%); $74.6m PCL judgment under appeal (~$80m booked in payables).
 - Numbers: Webull, checked against the Q3 2026 results release and Q2 2026 10-Q on sec.gov. Write-up `industries/restaurants_leisure/MCRI/research.md`, doc https://claude.ai/artifact/WLF6C9bceXfY2d9FBpFNij
+
+## 2026-12-21 — KRT (Karat Packaging) — Watch at $15.07 (Duet)
+
+- Decision: Watch, medium risk. Buy price $15.07 = highest price for 20% a year (6% then 5% growth, 90% paid out, 16x
+  exit); intrinsic $23.13 less 30% = $16.19. Close $35.88 (2026-12-21); ~25.6x unlevered owner earnings (~$30M); ~1%/yr
+  expected (~9-10% only if today's multiple holds).
+- Why: capital-light foodservice disposables distributor (~91% of sales sourced from ~150 suppliers, Taiwan ~50%), ROE ~20%+,
+  new chain wins (Gosh Enterprises $10-12M/yr from Feb 2027). But margins swing with freight and tariffs (Q3 2026 adj. EBITDA
+  6.6% vs 10.5%), normal EPS flat at ~$1.40-1.60 since 2023, 2026 lifted by a one-off ~$1.00/share IEEPA tariff refund, and
+  the $1.88 dividend is above normal earnings. 20c test mixed (~43c since the IPO; ~11c counting IPO money).
+- Numbers: Webull, checked against the Q3 2026 10-Q, Q3 8-K press release and FY2025 10-K (sec.gov stored copies). Leases
+  [Guess $45M], insider ownership and related-party amounts TODO.
+- Review on: FY2026 results (~Mar 2027), or a price near $15-16.
+- Plain-English doc: https://claude.ai/artifact/FD96pBezCHRSUQgkR8A9Mx
+- Packaging list (72a-72j) finished: all ten Watch, none near the buy price.
