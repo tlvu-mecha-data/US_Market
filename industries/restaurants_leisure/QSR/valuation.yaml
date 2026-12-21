@@ -1,0 +1,71 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "QSR"
+name: "Restaurant Brands International Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # medium-high: ~4.0x net leverage ($12.6B net debt); Popeyes comparable sales negative two years
+                           # running (-3.2% 2025, -1.8% Q3 2026); Burger King US recovery depends on remodel money (up to
+                           # $550m Reclaim the Flame / Royal Reset); 3G Capital (~21%) is selling; low adjusted tax rate
+                           # (~18%) exposed to global minimum tax rules. Margin of safety set to 35% below.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); RBI 8-K press releases (sec.gov Archives / newswire.ca) for Q3 2026, FY2025, FY2023, FY2022, FY2020: adjusted EPS, AOI, comps, leverage, guidance; 3G exchange notice Aug 2026; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income and dividends cover all economic owners: common shares plus Class B exchangeable LP units (shown as minority interest). Diluted shares (457m) include the units. FY2025 GAAP hit by ~$244m other operating expenses (RH/Carrols, impairments) and a $126m loss from discontinued operations (BK China, deconsolidated Jan 2026). 2026 GAAP inflated by discrete tax benefits ($133m Q3, $73m Q2) from intra-group reorganizations; adjusted EPS used for normal earnings."
+
+market:
+  price: 78.68             # close 2026-12-18 (Webull pre_close on 12-21; intraday 12-21 $78.74)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 457    # Q3 2026 diluted average incl. exchangeable LP units (Webull / 8-K)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 13588    # total debt per Q3 2026 8-K, includes finance leases
+  lease_liabilities: 0     # operating leases treated as rent (most are subleased to franchisees)
+  cash: 974
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0     # LP units are already in the diluted share count
+  non_operating_assets: 175 # equity-method and other investments (incl. 17% of BK China JV); Webull long-term investments
+
+# history: Webull annual statements. net_income = income from continuing operations incl. the LP units' share.
+# dividends = cash dividends + distributions to LP unitholders; buybacks_net = shares and units bought back less issued.
+history:
+  - {year: 2018, revenue: 5357, net_income: 1153, dividends: 0, buybacks_net: 0, equity_end: 3618, d_and_a: 0, capex: 0, sbc: , interest_expense: 535, other_adjustments: 0}
+  - {year: 2019, revenue: 5603, net_income: 1111, dividends: 901, buybacks_net: -102, equity_end: 4259, d_and_a: 185, capex: 62, sbc: , interest_expense: 532, other_adjustments: 0}
+  - {year: 2020, revenue: 4968, net_income: 750, dividends: 959, buybacks_net: 298, equity_end: 3721, d_and_a: 189, capex: 117, sbc: , interest_expense: 508, other_adjustments: 0}
+  - {year: 2021, revenue: 5739, net_income: 1253, dividends: 974, buybacks_net: 491, equity_end: 3853, d_and_a: 201, capex: 106, sbc: , interest_expense: 505, other_adjustments: 0}
+  - {year: 2022, revenue: 6505, net_income: 1482, dividends: 971, buybacks_net: 275, equity_end: 4268, d_and_a: 190, capex: 100, sbc: , interest_expense: 533, other_adjustments: 0}
+  - {year: 2023, revenue: 7022, net_income: 1718, dividends: 990, buybacks_net: 440, equity_end: 4730, d_and_a: 191, capex: 120, sbc: , interest_expense: 582, other_adjustments: 0}
+  - {year: 2024, revenue: 8406, net_income: 1445, dividends: 1029, buybacks_net: -78, equity_end: 4843, d_and_a: 264, capex: 201, sbc: , interest_expense: 577, other_adjustments: 0}
+  - {year: 2025, revenue: 9434, net_income: 1201, dividends: 1108, buybacks_net: -33, equity_end: 5159, d_and_a: 301, capex: 265, sbc: , interest_expense: 516, other_adjustments: 0}
+# 2018 row only gives start-of-2019 equity; its cash flow fields were not pulled (0 = not used).
+
+assumptions:
+  normalized_owner_earnings: 2100 # UNLEVERED. Adjusted EPS TTM to Q3 2026 = $0.96 (Q4 2025) + $3.03 (9M 2026) = $3.99
+                                  # x 458m = ~$1,830m (SBC already a cost in adjusted EPS [Inference]). Less ~$75m for capex and
+                                  # cash inducements above D&A (2026 guide ~$400m vs D&A ~$300m) and ~$50m after tax for costs
+                                  # RBI keeps calling one-off (restructuring, RH, remodel support) -> ~$1,700m levered.
+                                  # Add after-tax interest: $510m guide x (1-20%) = ~$410m. Total ~$2,110m, taken as $2,100m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.06                # [Inference] company algorithm 8%+ organic AOI (3%+ comps, net unit growth rising to 5%).
+                                  # Track record: adjusted EPS 2019 $2.72 -> 2025 $3.69 = 5.2%/yr, helped by debt-funded deals
+                                  # (Firehouse 2021, Carrols 2024). Assume 6% unlevered, below the company's 8%.
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95              # dividend ~65-70% of adjusted EPS plus buybacks of 3G's units
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] a little below today's ~23x
+  target_return: 0.20
+  margin_of_safety: 0.35          # medium-high risk: leverage, weak Popeyes, franchisee health at BK US
+  buy_price_override:

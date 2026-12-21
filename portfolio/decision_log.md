@@ -1533,6 +1533,7 @@ Format:
 - Review on: FY2026 results (late January 2027).
 - Plain-English doc: https://claude.ai/artifact/WzdAeDjkHnGBzJVYqaaYDY
 
+<<<<<<< Updated upstream
 ## 2026-12-21 — RSG (Republic Services) — Watch
 - Price: $240.87 (Webull close 2026-12-17)  Buy price: **$101**  Intrinsic value: $148; after 25% MOS $110.91; 20%-return price $100.85
 - Thesis: No. 2 US solid waste hauler and landfill owner; landfill moat, route density, price +5.3% vs volume −0.6% (Q3 2026),
@@ -1569,3 +1570,12 @@ Format:
   against the FY2025 and Q3 2026 releases (8-K) and the Q3 2026 10-Q (sec.gov). 10-K legal note TODO.
 - Review on: FY2026 results (mid-February 2027).
 - Plain-English doc: https://claude.ai/artifact/9PRPPNJeN8RcwNUX4bVM82
+=======
+## 2026-12-21 — QSR (Restaurant Brands International): Watch, buy price $35
+
+- Decision: Watch. Intrinsic $54 (10% discount, 6%/5%/3% growth); 35% margin of safety (medium-high risk) → $35; 20%/yr price with 20x exit $37. Price $78.68 (close 2026-12-18), ~23x unlevered owner earnings (~$2.1B), ~7.6%/yr expected.
+- Quality: 20c test borderline: ~20c per share on adjusted EPS 2019-25, ~7c on GAAP, ~11c counting extra net debt. GAAP ROE ~33% on thin equity.
+- Why not now: 4.0x net leverage, Popeyes comps negative, BK US recovery paid for with remodel money, 3G (~21%) selling, low tax rate at risk.
+- Numbers: Webull, checked against RBI 8-K releases (Q3 2026, FY2025, FY2023, FY2022, FY2020). Write-up `industries/restaurants_leisure/QSR/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
+>>>>>>> Stashed changes
