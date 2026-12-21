@@ -1824,3 +1824,18 @@ Format:
 - Valuation: unlevered owner earnings ~$1,375m (TTM NI $1,204m + after-tax interest; maintenance capex = D&A); EV $32.2B incl. $1.76B finance leases, 23.4x. Growth 6% / 4.5% / 3%, exit 17x, payout 85%.
 - Issues: mature casual dining, produce/delivery cost overrun in Q2 FY2027, LongHorn comps slowing (9.5% → 3.0%), $900m notes due 2027, Uber Eats exclusive deal.
 - Numbers: Webull, checked against the Q1 FY2027 10-Q; Q2 FY2027 from news coverage [Reference]. Write-up `industries/restaurants_leisure/DRI/research.md`; Claude Doc https://claude.ai/artifact/TR8qp7DTBNtaRtKE9nQTJf. Review on Q3 FY2027 results (late March 2027).
+
+## 2026-12-21 — ODC (Oil-Dri) — Watch at $31.66 (Duet)
+
+- Decision: Watch. Buy price $31.66 (20%-a-year price with a 16x exit; intrinsic $53 less 30% is $37.25). Close $68.96
+  (2026-12-21); ~1.5%/yr expected (~7% if today's ~21.5x multiple holds).
+- Why: low-cost clay miner (own reserves, 40+ years), cat litter ~2/3 of sales, B2B purification/ag/animal-health clays
+  ~56% of segment profit; net cash. Price rises after the FY2022 trough lifted ROE from 3.5% to 20-26% and pass the 20c
+  test (~32c dividends-only FY2021-26; ~21-26c on a fairer base). But margins sit near decade highs and are slipping
+  (Q1 FY2027 gross margin 27.2% vs 29.5%, NI -12% on freight and packaging), Walmart is 18% of sales, rivals are much
+  bigger, and Class B (10 votes) gives the Jaffee family control.
+- Method: EV/owner earnings on normal NI ~$50M (FY2026 had a legal settlement gain), OE ~$46M; growth 5% then 4%, payout
+  45%, exit 16x, MOS 30% (medium risk). Numbers from Webull, checked against the FY2026 Q4 and Q1 FY2027 releases and
+  the FY2026 10-K (sec.gov). Lease liabilities, Ultra Pet price, landfill note TODO.
+- Review on: Q2 FY2027 results (~early Mar 2027), or a price near $32-40.
+- Plain-English doc: https://claude.ai/artifact/4UAsXWtSaEH4o2PHzmksvF

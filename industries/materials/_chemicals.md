@@ -96,7 +96,7 @@ Big quality names first (to learn the industry), then small/mid growth:
 7. **NEU (NewMarket)** — engine-oil additives oligopoly (4 players), family-run, ROE 25–51%; closest of all (~8%/yr). ~2.3x.
 8. **HWKN (Hawkins)** — water-treatment chemical distributor, growing ~15%/yr EPS by buying small local firms. ~3.8x.
 9. **BCPC (Balchem)** — human/animal nutrition ingredients, no-debt-ish, steady growth but ROE only 11–13%. ~3.8x.
-10. **ODC (Oil-Dri)** — cat litter and absorbent clay, owns its own clay reserves; EPS 5x since 2022, kept test ~41c. ~3x.
+10. **ODC (Oil-Dri)** — cat litter and absorbent clay, owns its own clay reserves; EPS 5x since 2022, kept test ~41c. ~3x. Deep dive 2026-12-21: Watch, buy price $31.66 (`industries/materials/ODC/`).
 
 Left out (and why): WDFC (great brand but 37x and fails kept test; can be a later pick), IOSP (lumpy profits), SXT and KWR
 (low ROE), ESI (low ROE, acquisitive), AXTA (merging with AkzoNobel), DD/IFF (break-ups, write-offs), all commodity
