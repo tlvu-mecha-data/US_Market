@@ -1586,3 +1586,10 @@ Format:
 - Why only Watch: ~24.4x owner earnings (~$450M), expected ~5.4%/yr at $290.85.
 - Method: EV/owner earnings; growth 8% then 6%, terminal 3%, payout 75%, exit 18x, MOS 30% (medium risk).
 - Review on: Q2 FY2027 results (late Jan 2027); FY2026 10-K leases still TODO.
+
+## 2026-12-21 — MCK (McKesson): Watch at $557 (Duet)
+
+- Close 2026-12-18 $1,058.97 → buy price $557 (20%/yr price; intrinsic $874, less 30% = $612). Expected ~6%/yr at 18x exit.
+- Why: best US drug distributor (suppliers fund inventory, ~63c per $1 of capital used, steady volume, oncology and tech growth,
+  cash returned) but ~25.6x owner earnings; per-share growth now mostly from buybacks at high prices (20c test ~16c per share).
+- Review on: Q3 FY2027 results (early Feb 2027), FY2028 guide (May 2027), Med-Surg separation terms, drug-pricing laws.

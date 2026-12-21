@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MCK"
+name: "McKesson Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # 30% MOS: opioid settlement payments run to ~2038; drug-price laws and big pharmacy customers (CVS) can cut margins
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end 31 March) and quarters to Q2 FY2027 (30 Sep 2026); data.sec.gov blocked for scripts. FY2026 revenue $403,430M, GAAP EPS $38.38, adjusted EPS $39.11, adjusted earnings $4,853M, adjusted operating profit $6,465M, free cash flow $5,410M, buybacks $4.75B, amortization $276M checked against the Q4 FY2026 8-K release (sec.gov). Q2 FY2027 revenue $110,957M, GAAP EPS $10.44, adjusted EPS $11.68, raised FY2027 guide $45.60-46.40, debt $9,208M, cash $6,528M, litigation liabilities $4,563M long-term checked against the Q2 FY2027 8-K release. Precision Medicine Group $2.25B (company press release, closed 2 Nov 2026). Price Webull."
+notes: "Deep dive 2026-12-21 (Duet thread), lean pass. Book equity negative since FY2021 (opioid charge $8.1B in FY2021 plus buybacks), so ROE and the classic retained-earnings test do not work; tests are done per share and on capital used (research.md section 3). GAAP is noisy (opioid charges, LIFO, Rite Aid bad debt, remeasurement of redeemable minority interests in FY2027); valuation uses company adjusted earnings, with litigation liabilities treated as debt."
+
+market:
+  price: 1058.97           # USD per share, close 2026-12-18 (Webull pre_close on 2026-12-21; $1,071.54 intraday 2026-12-21)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 116.7  # Q2 FY2027 diluted average (115.3m outstanding)
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 794
+  long_term_debt: 13514     # $8,414M bonds + ~$5,100M opioid and other litigation liabilities treated as debt (paid out to ~2038)
+  lease_liabilities: 0      # operating leases left out (rent already a cost)
+  cash: 4278                # $6,528M less $2,250M paid for Precision Medicine Group on 2 Nov 2026
+  short_term_investments: 0
+  operating_cash_needed: 2000   # [Guess] cash swings with payment timing in a $440bn-revenue distributor
+  minority_interest: 0      # NOT added: adjusted earnings are already after minority partners (FCS/Core Ventures, PRISM, Apollo's ~13% of Med-Surg)
+  non_operating_assets: 0
+
+# net_income = GAAP net income to McKesson. buybacks_net = minus Webull net stock issued. equity_end = McKesson shareholders' equity (negative).
+history:
+  - {year: 2022, revenue: 263966, net_income: 1114, dividends: 277, buybacks_net: 3296, equity_end: -2272, d_and_a: 760, capex: 535, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 276711, net_income: 3560, dividends: 292, buybacks_net: 3475, equity_end: -1857, d_and_a: 608, capex: 558, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 308951, net_income: 3002, dividends: 314, buybacks_net: 2909, equity_end: -1971, d_and_a: 635, capex: 687, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 359051, net_income: 3295, dividends: 345, buybacks_net: 3045, equity_end: -2074, d_and_a: 636, capex: 859, sbc: , interest_expense: 244, other_adjustments: 0}
+  - {year: 2026, revenue: 403430, net_income: 4762, dividends: 381, buybacks_net: 4661, equity_end: -2172, d_and_a: 729, capex: 745, sbc: , interest_expense: 230, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5300  # UNLEVERED, after minority partners. Built in research.md section 5:
+                                   # FY2027E adjusted earnings ~$5,360M ($46.00 guide midpoint x ~116.5m shares) + after-tax adjusted
+                                   # interest ~$240M - capex above depreciation ~$290M (capex incl. software $745M vs depreciation
+                                   # ~$453M; amortization of acquired intangibles $276M is not a cost of keeping the business).
+                                   # Stock pay stays a cost (company does not add it back). Opioid payments handled as debt above.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.09                 # [Guess] company target 13-16% adjusted EPS growth includes ~3-4% from buybacks; total profit
+                                   # grew ~11%/yr FY2021-26 (adjusted earnings), helped by oncology deals and GLP-1 volumes
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Inference] suppliers fund inventory; nearly all owner earnings go to buybacks, dividends, deals
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] now ~25x; distributors traded ~12-16x for most of the last 10 years, re-rated since 2023
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
