@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VYLR"
+name: "Vylor Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # strong business, but a brand-new company; 15 states' PFAS suit names the split; Brazil soybean licensing change; seasonal debt
+tailwind: neutral          # farm inputs study 2026-12-21: seeds have the best economics in the industry
+updated: "2026-12-21"
+source: "Webull seed-business carve-out statements FY2023-FY2025 and quarterly 2026 (from Vylor's Form 10 / Q3 2026 10-Q); Vylor Q3 2026 10-Q (sec.gov stored copy; consolidated Corteva statements to Sep 30 2026, 667,303,030 shares Nov 5 2026, spin Oct 1 2026, intended tax-free); 2026 guidance (net sales ~$10.4B, operating EBITDA ~$2.8B, adjusted EPS $2.25-2.35), 2027-29 targets (sales +3-4%/yr, operating EBITDA +7-8%/yr, ~30% margin by 2029) and $3B buyback from Benzinga via Webull (Oct 22, Nov 11-12 2026); Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). History is the seed business carved out of Corteva, so equity_end before 2026 is not reported: we use Sep 30 2026 equity (~$14.7B, of which goodwill $5.26B and intangibles $6.87B from the 2017 Dow-DuPont deal) for every year [Guess], which makes the ROE rows meaningless. Dividends and buybacks before the spin were paid by Corteva."
+
+market:
+  price: 68.18             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 668    # 667.3M outstanding Nov 5 2026 + small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), seed business"
+  short_term_debt: 3144
+  long_term_debt: 1086
+  lease_liabilities: 500   # [Guess] seed plants, warehouses and research stations on lease; not read
+  cash: 2210
+  short_term_investments: 0
+  operating_cash_needed: 1000   # [Guess] seasonal business: cash low in Q3, collected in Q1-Q2
+  minority_interest: 6
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 9472, net_income: 652, dividends: 0, buybacks_net: 0, equity_end: 14700, d_and_a: 832, capex: 303, maintenance_capex: 300, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 9545, net_income: 772, dividends: 0, buybacks_net: 0, equity_end: 14700, d_and_a: 829, capex: 338, maintenance_capex: 320, sbc: 0, interest_expense: 60, other_adjustments: 0}
+  - {year: 2025, revenue: 9898, net_income: 574, dividends: 0, buybacks_net: 0, equity_end: 14700, d_and_a: 806, capex: 346, maintenance_capex: 340, sbc: 0, interest_expense: 62, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1700  # UNLEVERED. 2026 operating EBITDA guide ~$2.8B less depreciation-level reinvestment:
+                                   # maintenance capex ~$350M, cash taxes ~$500M (25% of EBITDA less D&A ~$0.8B), recurring
+                                   # restructuring and other items the company excludes ~$150M, working capital ~$100M
+                                   # = ~$1.7B. Cross-check: adjusted EPS $2.30 x 668M = ~$1.54B (excludes intangible
+                                   # amortization ~$0.35-0.4B after tax), + after-tax interest ~$0.1B ≈ $1.65B. GAAP net
+                                   # income was $574M in 2025 after ~$0.5B of amortization from the 2017 merger.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.07                 # company target operating EBITDA +7-8%/yr 2027-29; licensing income rising
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # dividend $0.52/yr (~$350M) + $3B buyback authorization
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] ~29x today; high-quality ag franchise
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

@@ -2305,3 +2305,15 @@ Format:
 - Numbers: Webull + Q3 2026 release. Write-up `industries/homebuilders/NVR/research.md`.
 - Review on: Q4 2026 results (late Jan 2027).
 - Plain-English doc: https://claude.ai/artifact/S4h5cL3KG5GuHxAAnC8n5q
+
+## 2026-12-21 — VYLR (Vylor) — Watch at $29.36 (Duet)
+
+- Decision: Watch, medium risk. Buy price $29.36 = intrinsic $41.94 less 30% (highest price for 20% a year $31.76). Close
+  $68.18 (2026-12-21); ~28.9x unlevered owner earnings (~$1.7B); ~3.8%/yr expected (~9-10% if today's multiple holds).
+- Why: Pioneer seed and traits, spun from Corteva Oct 1, 2026; best economics in farm inputs (hybrid seed bought yearly, owned
+  genetics, licensing income turning positive). 2026 guide sales ~$10.4B, op. EBITDA ~$2.8B, adj EPS $2.25-2.35; targets
+  EBITDA +7-8%/yr to 2029. Priced for it. 20c test not measurable (carve-out only).
+- Risks: PFAS suit by 15 states challenging the split; Brazil; liability split and post-spin debt terms TODO (Form 10).
+- Numbers: Webull carve-out statements; Q3 2026 10-Q (sec.gov stored copy); guidance via Benzinga.
+- Review on: FY2026 results (~Feb 2027), the states' suit, or a price near $30-35.
+- Plain-English doc: https://claude.ai/artifact/LrgDQL5YtC9G18zbcRzMjL
