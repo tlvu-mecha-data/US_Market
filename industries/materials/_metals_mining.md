@@ -135,3 +135,15 @@ Mexico), WS (thin profit).
 | VMC | Watch | $101.54 | $279.10 | ~1% | ~31x |
 | MLI | Watch | $30.88 | $52.36 | ~5% (~11-12% if margins hold) | no debt; closest |
 | EXP | Watch | $94.47 | $168.24 | ~9% | ROE 29-40%; profit flat |
+
+Backup names, done after the picks (2026-12-21):
+
+| Ticker | Status | Buy price | Close | Expected return/yr | Note |
+|---|---|---|---|---|---|
+| USLM | Watch | $68.94 | $103.72 | ~8% | lime; no debt; passes both tests; controlled company |
+| RS | Watch | $157.04 | $406.31 | ~−1% | service centres; 20c fails |
+| STLD | Watch | $79.13 | $215.50 | ~−0.5% | mini-mills; 20c fails |
+| FNV | Watch | $66.27 | $251.72 | ~−8% | royalties, no debt; Cobre Panama |
+| AEM | Too hard | ref. $46.89 | $168.13 | ~−9% at mid-cycle gold | gold price |
+
+No more backup names in this study: the rest of its watch list (RIO, SCCO, TECK, RGLD, CMC, KNF, WY, RYN, LPX, UFPI, CRS, ATI, MTRN) were set aside for reasons in section 6.
