@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PPG"
+name: "PPG Industries, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # global #2 coatings maker, sticky refinish/aerospace/packaging lines, but cyclical industrial and auto exposure, flat sales 2021-25, legacy asbestos/environmental claims
+tailwind: headwind         # folder call (commodity chemicals); PPG itself is neutral: aerospace and refinish growing, Europe/China industrial and architectural volumes weak
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; checked against PPG's Q3 2026 earnings release (8-K exhibit 99, 2026-10-27, sec.gov archive) and Q4 2025 prepared remarks (2026-01-27, PPG investor site); Webull close 2026-12-18"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income here is continuing operations (Webull ni_common_excl_extra). US/Canada architectural coatings sold Dec 2024 and silicas sold late 2024 (discontinued ops, 2024 loss $228M); Russia architectural business divested. Revenue 2021-2023 still includes the sold businesses as Webull shows them."
+
+market:
+  price: 115.92            # Webull close 2026-12-18 (pre_close in the 2026-12-21 snapshot); trading ~$114.99 midday 2026-12-21
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 223.2  # Q3 2026 diluted average; 220.9m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 686     # notes $4M + current long-term debt $682M (Webull; release: short-term debt $686M)
+  long_term_debt: 6155
+  lease_liabilities: 650   # [Guess] operating leases, not split out by Webull; TODO check 10-K lease note
+  cash: 1593
+  short_term_investments: 49
+  operating_cash_needed: 400
+  minority_interest: 143
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased. net_income = continuing operations.
+# maintenance_capex = our estimate of depreciation (D&A less ~$110-130M/yr amortization of bought intangibles) [Guess].
+# other_adjustments = Webull unusual expense (restructuring, impairments, legacy charges) net of asset-sale gains, after ~22% tax.
+history:
+  - {year: 2016, revenue: 14270, net_income: 550, dividends: 414, buybacks_net: 1019, equity_end: 4826, d_and_a: 440, capex: 380, maintenance_capex: 320, sbc: 0, interest_expense: 108, other_adjustments: 908}
+  - {year: 2017, revenue: 14748, net_income: 1503, dividends: 434, buybacks_net: 761, equity_end: 5558, d_and_a: 460, capex: 360, maintenance_capex: 340, sbc: 0, interest_expense: 92, other_adjustments: 47}
+  - {year: 2018, revenue: 15374, net_income: 1310, dividends: 453, buybacks_net: 1706, equity_end: 4630, d_and_a: 520, capex: 411, maintenance_capex: 380, sbc: 0, interest_expense: 142, other_adjustments: 51}
+  - {year: 2019, revenue: 15146, net_income: 1243, dividends: 468, buybacks_net: 264, equity_end: 5284, d_and_a: 535, capex: 413, maintenance_capex: 400, sbc: 0, interest_expense: 102, other_adjustments: 137}
+  - {year: 2020, revenue: 13834, net_income: 1056, dividends: 496, buybacks_net: -54, equity_end: 5689, d_and_a: 531, capex: 304, maintenance_capex: 390, sbc: 0, interest_expense: 107, other_adjustments: 218}
+  - {year: 2021, revenue: 16802, net_income: 1420, dividends: 536, buybacks_net: 163, equity_end: 6286, d_and_a: 585, capex: 371, maintenance_capex: 430, sbc: 0, interest_expense: 80, other_adjustments: -24}
+  - {year: 2022, revenue: 15614, net_income: 1007, dividends: 570, buybacks_net: 190, equity_end: 6592, d_and_a: 525, capex: 518, maintenance_capex: 410, sbc: 0, interest_expense: 88, other_adjustments: 206}
+  - {year: 2023, revenue: 16242, net_income: 1223, dividends: 598, buybacks_net: 86, equity_end: 7832, d_and_a: 536, capex: 549, maintenance_capex: 420, sbc: 0, interest_expense: 86, other_adjustments: 271}
+  - {year: 2024, revenue: 15845, net_income: 1344, dividends: 622, buybacks_net: 752, equity_end: 6785, d_and_a: 516, capex: 721, maintenance_capex: 400, sbc: 0, interest_expense: 44, other_adjustments: 281}
+  - {year: 2025, revenue: 15875, net_income: 1571, dividends: 628, buybacks_net: 790, equity_end: 7941, d_and_a: 551, capex: 778, maintenance_capex: 430, sbc: 0, interest_expense: 69, other_adjustments: 27}
+
+assumptions:
+  normalized_owner_earnings: 1700  # LEVERED (after interest). 2026 adjusted EPS guide $7.90-8.10 x 223.2M = ~$1,785M
+                                   # (adjusted EPS already adds back ~$80M after-tax acquisition amortization);
+                                   # - recurring restructuring ~$50M after tax; - working capital growth ~$50M;
+                                   # maintenance capex ~= depreciation (~$430M); 2026 capex plan $650-700M includes growth spending.
+                                   # TTM to Sep 2026 on reported figures: continuing NI $1,596M + D&A $534M - ~$450M maintenance
+                                   # capex = ~$1,680M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05                 # [Guess] mgmt: mid-single-digit adj. EPS growth in 2026; adj. EPS 2016-25 ~3%/yr per share incl. buybacks; sales flat ~$15.9B 2021-25
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact pattern] dividends ~40% of NI + buybacks ~45-50% (2024-25); little left after that
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] P/E mostly 15-25x over the decade, 16x now
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

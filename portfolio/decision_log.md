@@ -1648,3 +1648,14 @@ Format:
 - Why not now: needs a ~63% fall; Pizza Hut sold Aug-Sep 2026 ($2.38B proceeds, $1.68B gain inflates TTM EPS to $12.46); Taco Bell US comps -4% in Q3 2026 after a cyclospora outbreak; $11.6B debt; IRS claim reported at ~$4B+ over a 2014 reorganization with no reserve [Reference, to confirm].
 - Numbers: Webull, checked against the Q3 2026 10-Q, the 1 Sep 2026 8-K and the Q4 2025 release. Write-up `industries/restaurants_leisure/YUM/research.md`; Claude Doc https://claude.ai/artifact/JZ8tHfcrdqboMHcCsFYSjX.
 - Review on: Q4 2026 results (Feb 2027): Taco Bell US comps, 2027 outlook, use of Pizza Hut cash, IRS case in the 10-K.
+
+## 2026-12-21 — PPG (PPG Industries) — Watch at $56 (Duet)
+
+- Decision: Watch. Buy price $56 (20%-a-year price with a 16x exit; intrinsic $92 less 30% is $65). Close $115.92 (2026-12-18); ~6.5%/yr expected.
+- Why: world #2 coatings maker with sticky aerospace, refinish and packaging lines and a sound balance sheet (net debt $5.2B,
+  ~2x), priced at ~19x owner earnings ($1.70B); but sales flat ~$15.9B 2021-25 and adjusted EPS $7.59 (2021) to $7.58 (2025),
+  2026 guide $7.90-8.10. 20c test fails: ~8.5c GAAP / ~0c adjusted per share 2021-25, ~10c on capital added.
+- Method: EV/owner earnings; growth 5% then 4%, payout 85%, exit 16x, MOS 30% (medium risk). Numbers from Webull, checked
+  against the Q3 2026 release (8-K, sec.gov) and Q4 2025 prepared remarks. 10-K contingencies (asbestos, environmental) TODO.
+- Review on: FY2026 results (late January 2027), or a price near $60-75.
+- Plain-English doc: https://claude.ai/artifact/2AW7PWDTKeR98dfqLmvCDo
