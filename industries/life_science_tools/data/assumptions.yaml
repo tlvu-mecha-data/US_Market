@@ -1,0 +1,191 @@
+# Life science tools deep dives, 2026-12-21 (US_Market). OE = owner earnings BEFORE interest: TTM Q3 2026 GAAP operating
+# income (stock pay is a cost) + deal amortisation, taxed, - a third of the 10-year average acquisitions (SEC data) as the
+# recurring cost of buying growth. Margins 2025-26 are close to the 10-year norm after the 2020-22 COVID boom and 2023-24
+# bust, so not trimmed. Prices: Webull close 2026-12-18. Balance sheet: 10-Q Q3 2026 via data/latest_quarter.py + checks.
+TMO:
+  name: Thermo Fisher Scientific Inc.
+  status: watch
+  risk: medium
+  price: 712.39
+  shares: 371.0
+  oe: 7000
+  oe_note: '[Inference] TTM operating income $8,068M + amortisation $1,869M = $9,937M x 0.84 (tax ~16%) = $8,350M - deal allowance $1,500M (10-yr avg $4.5B/yr / 3) = $6,850M; ~$7,000M with a full year of
+    Clario ($8.9B, Q1 2026).'
+  bs:
+    short_term_debt: 2262
+    long_term_debt: 39108
+    lease_liabilities: 0
+    cash: 5461
+    short_term_investments: 600
+    operating_cash_needed: 2500
+    minority_interest: 6
+    non_operating_assets: 0
+  g: 0.07
+  payout: 0.85
+  exit: 20
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Biggest lab-tools and pharma-services supplier; Clario bought Q1 2026 ($8.9B).
+DHR:
+  name: Danaher Corporation
+  status: watch
+  risk: medium
+  price: 233.17
+  shares: 706.8
+  oe: 4150
+  oe_note: '[Inference] TTM operating income $4,781M + amortisation $1,777M = $6,558M + ~$0.4B Masimo (bought 2026, $9.9B cash) = $6,950M x 0.82 = $5,700M - deal allowance $1,550M (10-yr avg $4.6B/yr /
+    3) = $4,150M.'
+  bs:
+    short_term_debt: 2094
+    long_term_debt: 24388
+    lease_liabilities: 0
+    cash: 5682
+    short_term_investments: 0
+    operating_cash_needed: 2500
+    minority_interest: 12
+    non_operating_assets: 0
+  g: 0.06
+  payout: 0.85
+  exit: 20
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price; cash = CashCashEquivalentsRestrictedCash... (plain cash tag stale since 2020)
+  notes: Lean deep dive 2026-12-21. Bioprocessing (Cytiva), diagnostics (Cepheid, Beckman), life sciences; Masimo added 2026.
+A:
+  name: Agilent Technologies, Inc.
+  status: watch
+  risk: medium
+  price: 184.58
+  shares: 283.0
+  oe: 1370
+  oe_note: '[Inference] FY2026 (Oct) operating income $1,705M + amortisation $87M = $1,792M x 0.85 = $1,523M - deal allowance $150M = $1,370M.'
+  bs:
+    short_term_debt: 603
+    long_term_debt: 3047
+    lease_liabilities: 0
+    cash: 1847
+    short_term_investments: 0
+    operating_cash_needed: 600
+    minority_interest: 0
+    non_operating_assets: 129
+  g: 0.06
+  payout: 0.85
+  exit: 18
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K FY2026 (Oct); Webull price
+  notes: Lean deep dive 2026-12-21. Chromatography, mass spec, consumables, services.
+MTD:
+  name: Mettler-Toledo International Inc.
+  status: watch
+  risk: low
+  price: 1666.55
+  shares: 20.0
+  oe: 950
+  oe_note: '[Inference] TTM net income $898M + after-tax interest $53M = $951M; amortisation small, capex ~ depreciation.'
+  bs:
+    short_term_debt: 60
+    long_term_debt: 1963
+    lease_liabilities: 0
+    cash: 52
+    short_term_investments: 0
+    operating_cash_needed: 50
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.06
+  payout: 0.95
+  exit: 22
+  mos: 0.25
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Lab and industrial weighing, analytics; near-zero equity from buybacks.
+WAT:
+  name: Waters Corporation
+  status: watch
+  risk: high
+  price: 483.29
+  shares: 99.0
+  oe: 1300
+  oe_note: '[Inference] Pro forma after the BD Biosciences & Diagnostics merger (2026): Waters ~$3.2B sales at ~29% op margin ($0.93B) + BD unit ~$3.4B at ~20% ($0.68B) = $1.6B x 0.84 = $1.35B, trimmed
+    to $1.3B for integration. TTM GAAP is not comparable (partial year, deal costs). TODO: check against FY2026 10-K.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 4483
+    lease_liabilities: 0
+    cash: 593
+    short_term_investments: 0
+    operating_cash_needed: 400
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.07
+  payout: 0.85
+  exit: 20
+  mos: 0.4
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price; BD unit sales are [Reference] pre-deal figures
+  notes: Lean deep dive 2026-12-21. Liquid chromatography/mass spec leader; merged with BD's biosciences & diagnostics unit in 2026 (Reverse Morris Trust).
+IQV:
+  name: IQVIA Holdings Inc.
+  status: watch
+  risk: high
+  price: 268.91
+  shares: 167.0
+  oe: 2410
+  oe_note: '[Inference] TTM operating income $2,201M + amortisation $984M = $3,185M x 0.82 = $2,610M - deal allowance $200M = $2,410M.'
+  bs:
+    short_term_debt: 1244
+    long_term_debt: 14823
+    lease_liabilities: 0
+    cash: 2249
+    short_term_investments: 0
+    operating_cash_needed: 800
+    minority_interest: 131
+    non_operating_assets: 35
+  g: 0.06
+  payout: 0.9
+  exit: 15
+  mos: 0.35
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Largest drug-trial services and healthcare data company; debt ~4x EBITDA.
+MEDP:
+  name: Medpace Holdings, Inc.
+  status: watch
+  risk: high
+  price: 626.19
+  shares: 28.4
+  oe: 447
+  oe_note: '[Inference] TTM operating income $559M x 0.80 = $447M; interest income on cash left out.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 0
+    lease_liabilities: 0
+    cash: 705
+    short_term_investments: 0
+    operating_cash_needed: 150
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.1
+  payout: 0.9
+  exit: 20
+  mos: 0.35
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Full-service trials for small/mid biotechs; founder-led; no debt.
+ULS:
+  name: UL Solutions Inc.
+  status: watch
+  risk: medium
+  price: 80.22
+  shares: 204.0
+  oe: 412
+  oe_note: '[Inference] TTM operating income $528M + amortisation $14M = $542M x 0.76 (tax ~24%) = $412M.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 764
+    lease_liabilities: 0
+    cash: 1016
+    short_term_investments: 0
+    operating_cash_needed: 300
+    minority_interest: 35
+    non_operating_assets: 0
+  g: 0.07
+  payout: 0.85
+  exit: 22
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Safety testing, inspection, certification (UL mark); IPO 2024; UL Standards & Engagement (non-profit) controls the votes.

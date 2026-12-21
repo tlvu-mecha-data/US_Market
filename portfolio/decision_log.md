@@ -1669,3 +1669,12 @@ Format:
   against the Q3 2026 release (8-K, sec.gov) and Q4 2025 prepared remarks. 10-K contingencies (asbestos, environmental) TODO.
 - Review on: FY2026 results (late January 2027), or a price near $60-75.
 - Plain-English doc: https://claude.ai/artifact/2AW7PWDTKeR98dfqLmvCDo
+
+## 2026-12-21 — Life science tools — industry study + 8 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (close 2026-12-18 → buy): IQV 268.91→74 (cheapest, 25x OE), MEDP 626.19→238, MTD 1666.55→548,
+  ULS 80.22→26, WAT 483.29→120 (40% MOS, BD merger), TMO 712.39→168, A 184.58→53, DHR 233.17→48.
+- Why: wide moats (installed base, process lock-in) but growth mostly bought; the group rallied in 2026 to 37-45x owner earnings.
+  Retained test fails for most from the COVID peak; MEDP passes.
+- Too hard: ILMN, AVTR, BRKR, CRL, FTRE, loss-making genomic testers.
+- Review on: FY2026 results (late Jan-Feb 2027); WAT pro forma OE is an estimate.

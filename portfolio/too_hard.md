@@ -179,3 +179,8 @@ by the screening code; move one here when a person has looked at it.
 | ELAN | pharma_biotech | 2026-12-21 | unpredictable earnings | losses, debt 7.6x EBITDA. Details: `industries/pharma_biotech/_industry.md`. | n/a |
 | JAZZ | pharma_biotech | 2026-12-21 | unpredictable earnings | losses 2025, Xywav generic risk. Details: `industries/pharma_biotech/_industry.md`. | n/a |
 | MRNA | pharma_biotech | 2026-12-21 | unpredictable earnings | losses since 2023 after COVID. Details: `industries/pharma_biotech/_industry.md`. | two profit years |
+| ILMN | life_science_tools | 2026-12-21 | unpredictable earnings | China export ban 2025, GRAIL write-offs, losses 2022-24. Details: `industries/life_science_tools/_industry.md`. | three clean profit years |
+| AVTR | life_science_tools | 2026-12-21 | unpredictable earnings | losses 2025, debt ~22x EBITDA. Details: `industries/life_science_tools/_industry.md`. | n/a |
+| BRKR | life_science_tools | 2026-12-21 | unpredictable earnings | losses 2025-26, debt 5x EBITDA. Details: `industries/life_science_tools/_industry.md`. | n/a |
+| CRL | life_science_tools | 2026-12-21 | unpredictable earnings | losses 2025, FDA plan to phase out animal testing (2025) hits the core. Details: `industries/life_science_tools/_industry.md`. | n/a |
+| FTRE | life_science_tools | 2026-12-21 | unpredictable earnings | losses since 2023 spin-off. Details: `industries/life_science_tools/_industry.md`. | n/a |
