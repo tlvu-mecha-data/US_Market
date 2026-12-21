@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TMUS"
+name: "T-Mobile US, Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # #2 US wireless carrier by phone subscribers, 5G leader; mature industry, heavy debt (~$89B incl. finance
+                           # leases), controlled by Deutsche Telekom; 2026 account churn up, growth slowing
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); T-Mobile Q3 2026 earnings release (t-mobile.com): 2026 guidance, accounts, buyback authorization; Light Reading on Q3 2026 [Reference]; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Sprint merger closed April 2020 (shares 857m -> 1,242m); 2020-2022 profits held down by merger costs and Sprint network shutdown. Operating leases (towers) treated as rent; finance leases counted as debt. Spectrum and fiber JV/acquisition spending is deducted as a yearly allowance (~$4B)."
+
+market:
+  price: 168.55            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1071.6 # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7501    # current portion of debt and finance leases (Webull)
+  long_term_debt: 77323
+  lease_liabilities: 4555  # finance leases; operating leases (towers, stores) treated as rent
+  cash: 5620
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net positive = shares bought back. interest_expense = net interest (non-operating).
+history:
+  - {year: 2016, revenue: 37490, net_income: 1460, dividends: 55, buybacks_net: 0, equity_end: 18236, d_and_a: 6243, capex: 8670, sbc: , interest_expense: 1717, other_adjustments: 0}
+  - {year: 2017, revenue: 40604, net_income: 4536, dividends: 55, buybacks_net: 427, equity_end: 22559, d_and_a: 5984, capex: 11065, sbc: , interest_expense: 1654, other_adjustments: 0}
+  - {year: 2018, revenue: 43310, net_income: 2888, dividends: 0, buybacks_net: 1071, equity_end: 24718, d_and_a: 6486, capex: 5668, sbc: , interest_expense: 1338, other_adjustments: 0}
+  - {year: 2019, revenue: 44998, net_income: 3468, dividends: 0, buybacks_net: 0, equity_end: 28789, d_and_a: 6616, capex: 7358, sbc: , interest_expense: 1111, other_adjustments: 0}
+  - {year: 2020, revenue: 68397, net_income: 3064, dividends: 0, buybacks_net: -304, equity_end: 65344, d_and_a: 14151, capex: 11034, sbc: , interest_expense: 2701, other_adjustments: 0}
+  - {year: 2021, revenue: 80118, net_income: 3024, dividends: 0, buybacks_net: 0, equity_end: 69102, d_and_a: 16383, capex: 21692, sbc: , interest_expense: 3342, other_adjustments: 0}
+  - {year: 2022, revenue: 79571, net_income: 2590, dividends: 0, buybacks_net: 3000, equity_end: 69656, d_and_a: 13651, capex: 17301, sbc: , interest_expense: 3364, other_adjustments: 0}
+  - {year: 2023, revenue: 78558, net_income: 8317, dividends: 747, buybacks_net: 13074, equity_end: 64715, d_and_a: 12818, capex: 10811, sbc: , interest_expense: 3335, other_adjustments: 0}
+  - {year: 2024, revenue: 81400, net_income: 11339, dividends: 3300, buybacks_net: 11228, equity_end: 61741, d_and_a: 12919, capex: 12311, sbc: , interest_expense: 3411, other_adjustments: 0}
+  - {year: 2025, revenue: 88309, net_income: 10992, dividends: 4121, buybacks_net: 9974, equity_end: 59203, d_and_a: 13508, capex: 12523, sbc: , interest_expense: 3774, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 16500 # UNLEVERED. 2026 guide: adjusted FCF $18.7-18.8B (cash from operations $28.7-28.8B, capex ~$10.0B)
+                                   # + after-tax interest (~$4.1B x 76% = $3.1B) - capex catch-up to a normal ~$11B (-$1.0B)
+                                   # - spectrum / fiber JV / acquisition allowance (~$4.0B a year: C-band $9.3B 2021, 3.45 GHz 2022,
+                                   # UScellular $4.4B and Metronet/Lumos JVs 2025) -> ~$16.8B; rounded down to $16.5B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Inference] service revenue +6% in Q3 2026, postpaid +9% (incl. UScellular); account churn rising;
+                                   # mature market. Owner earnings ~4% a year.
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # nearly all free cash goes to dividends and buybacks
+  holding_years: 5
+  exit_ev_oe: 14                   # [Guess] mature carrier; today ~16x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
