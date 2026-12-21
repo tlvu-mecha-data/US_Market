@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PRDO"
+name: "Perdoceo Education Corporation"
+industry: "business_services"
+type: operating
+status: too_hard
+too_hard_reason: "management / red flag: paid $30M in 2019 to settle FTC charges that its schools recruited students through deceptive lead generators; a former CTU recruiter's False Claims Act suit (unsealed Jan 2026, DOJ declined) alleges the same practices and incentive-pay violations; online colleges paid by federal student aid face the 2027 earnings test. Cheap (6.7x owner earnings, ~7% above the reference price) but rule 7 says avoid however cheap. Reference values below."
+risk: high                 # for-profit online colleges paid by federal student aid; FTC and other legal matters; 2027 earnings test; MOS 40%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results and FY2026 outlook from Perdoceo's release (Nov 2026, via Finviz). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). 9M 2026: revenue $651.0M (+2.6%), operating income $173.1M (adj. $203.1M), net income $146.3M, EPS $2.31 (adj. $2.48). Enrolments 47,260 (+1.6%): CTU 31,870 (-0.5%), AIU System 10,830 (+7.5%), USAHS 4,560 (+3.2%). FY2026 outlook: operating income $221-224M (adj. $260-263M), EPS $2.93-2.97 (adj. $3.15-3.19). Dividend $0.17/qtr; Q3 buybacks 0.6M shares $19.9M, $65.1M left. Cash + investments $776.9M. Pending South University purchase: ~$130-150M cash at closing + $18M deferred + up to $56M earn-outs, closing as early as April 2027. Higher CTU legal fees; FTC settlement referenced."
+
+market:
+  price: 27.66             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 63.4   # Q3 2026 diluted (EPS $0.70 on $44.4M); 62.0M outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 6       # finance leases
+  long_term_debt: 2
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K
+  cash: 777
+  short_term_investments: 0
+  operating_cash_needed: 250   # [Inference] ~$100M working/regulatory cushion + ~$150M for the South University purchase (earnings not in OE)
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 628, net_income: 70, dividends: 0, buybacks_net: 2, equity_end: 431, d_and_a: 9, capex: 5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 687, net_income: 124, dividends: 0, buybacks_net: 12, equity_end: 556, d_and_a: 15, capex: 10, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 693, net_income: 110, dividends: 0, buybacks_net: 24, equity_end: 650, d_and_a: 17, capex: 10, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 695, net_income: 96, dividends: 0, buybacks_net: 22, equity_end: 726, d_and_a: 20, capex: 13, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 710, net_income: 148, dividends: 14, buybacks_net: 6, equity_end: 841, d_and_a: 17, capex: 6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 681, net_income: 148, dividends: 32, buybacks_net: 5, equity_end: 960, d_and_a: 15, capex: 5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 846, net_income: 160, dividends: 37, buybacks_net: 119, equity_end: 972, d_and_a: 42, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 185   # UNLEVERED, excluding interest income on cash (~$23M after tax). FY2026E net income ~$186M (EPS ~$2.95 x
+                                   # 63M) - interest income ~$23M = ~$163M; + amortization of acquired intangibles (~$25M, non-cash, USAHS)
+                                   # with capex ~$10M well below D&A ~$40M -> ~$185M. Adj. operating income $261M x 75% = ~$196M cross-check. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference] enrolment +1.6%, CTU flat; South University adds size from 2027 (not counted)
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # [Fact-based] dividend ~$0.68/share + buybacks; cash also builds up
+  holding_years: 5
+  exit_ev_oe: 8                    # [Inference] for-profit college multiples are low; ~6.6x today
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

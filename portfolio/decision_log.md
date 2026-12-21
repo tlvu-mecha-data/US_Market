@@ -2579,3 +2579,14 @@ Format:
 - Review on: FY2026 results (~Mar 2027), the SOP project, or a price near $19.50.
 - Plain-English doc: to follow (daily document limit reached 2026-12-21).
 - Farm inputs list (77a-77j) finished: all ten Watch, none near the buy price; closest CF (~11%/yr) and UAN (~10%/yr).
+
+## 2026-12-21 — PRDO (Perdoceo Education) — Too hard (Duet)
+
+- Decision: Too hard (rule 7, red flag). Reference 20%-a-year price $25.90 (intrinsic $43.30 less 40% is $25.98); price $27.66
+  (2026-12-21), ~17%/yr on paper at ~6.7x ~$185M unlevered owner earnings with ~$0.8B cash and no debt.
+- Why: for-profit online colleges (CTU, AIU, USAHS) paid mostly by federal aid. Paid $30M in 2019 to settle FTC deceptive
+  recruiting charges; a former CTU recruiter's False Claims Act suit (unsealed Jan 2026, DOJ declined) alleges the same; CTU legal
+  fees up in 2026; 2027 earnings test. 20c test fails (7c tool, ~14c per share; cash piles up).
+- Method: EV/owner earnings; growth 2%, 80% paid out, exit 8x, MOS 40%. Webull + Q3 2026 release; Republic Report and FTC (reference).
+- Look again: FCA case dismissed, earnings-test results clean, several clean years.
+- Plain-English doc: TODO (daily Doc limit reached; to be added)
