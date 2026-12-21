@@ -1602,7 +1602,6 @@ Format:
 - Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1; 2026 outlook from the Q4 2025 call. Write-up `industries/restaurants_leisure/MCD/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
 
-<<<<<<< HEAD
 ## 2026-12-21 — APD (Air Products) — Watch at $100 (Duet)
 
 - Decision: Watch. Buy price $100 (20%-a-year price $100.23; intrinsic $185 less 35% = $120). Close $289.32 (2026-12-18);
@@ -1632,7 +1631,7 @@ Format:
 - Why not now: price about at intrinsic value; data-centre boom (~25% of sales, +40-55%/yr, few big buyers) flatters 2026; debt $6.0B (2.8x EBITDA); 2025 FCF $54M and 2026 FCF guide cut to $300-600M; ERP costs ~$120M/yr left out of adjusted profit.
 - Numbers: Webull, checked against the FY2025 and Q3 2026 releases. Write-up `industries/business_services/WCC/research.md`; Claude Doc https://claude.ai/artifact/1Uq6pEoxM3mp23fFwF2wEB.
 - Review on: FY2026 results and 2027 outlook (Feb 2027): backlog shipping, FCF, ERP cost end date.
-=======
+
 ## 2026-12-21 — LEN (Lennar): Watch, buy price $34
 
 - Asked by Murphy (price $61.98, near the 52-week low, ~0.68x book).
@@ -1641,4 +1640,3 @@ Format:
 - Why not now: Q4 FY2026 EPS $0.06, home gross margin 12.2% (Q1 FY2027 guide ~11%) vs 21–25% at DHI/PHM/NVR; volume-first plus land-light (97% optioned, Millrose) squeezes margins when sales slow; orders −20%; buybacks + dividends 171% of FY2026 profit.
 - Numbers: Webull, checked against the FY2026 results release (16 Dec 2026) and Millrose spin-off release. Write-up `industries/homebuilders/LEN/research.md`.
 - Review on: Q1 FY2027 results (Mar 2027), FY2026 10-K (Jan 2027), dividend decision.
->>>>>>> e01c679 (LEN deep dive: Watch, buy price $34 (Duet))
