@@ -2024,3 +2024,17 @@ Format:
 - Numbers: Webull + FY2025 results release. Write-up `industries/conglomerates/GHC/research.md`.
 - Review on: FY2026 10-K (late Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/6ozrdcVtTGrxoMy6eoh5bt
+
+## 2026-12-21 — BALL (Ball Corp) — Watch at $17.94 (Duet)
+
+- Decision: Watch. Buy price $17.94 (20%-a-year price with a 15x exit; intrinsic $45 less 30% is $31.73). Close $62.71
+  (2026-12-21); ~3.4%/yr expected (~12% if today's ~19.7x multiple holds, because debt amplifies it).
+- Why: world's largest can maker, pure cans after the 2024 aerospace sale (debt cut ~$2.9B, ~$3B buybacks 2024-25,
+  shares 357M → 260M). But North America margin ~10.6% trails EMEA/South America, debt ~$7.3B (~3.2x EBITDA) rose $1.2B
+  in 2025 for buybacks, charges recur ($475M UK pension buy-out in 2026, closures), the 2020-23 build-out (~$5.5B capex)
+  earned little until 2025, and the 20c test is borderline (~14-19c continuing, tool 12.6c).
+- Method: EV/owner earnings on normal NI ~$900M (2026 comparable ~$960M less recurring closure costs), unlevered OE
+  ~$1,220M; growth 4.5% then 3.5%, payout 75%, exit 15x, MOS 30% (medium risk). Numbers from Webull, checked against the
+  Q3 2026 10-Q (sec.gov stored copy). FY2025 10-K (leases, debt maturities, legal) TODO.
+- Review on: FY2026 results (early Feb 2027), or a price near $18-32.
+- Plain-English doc: https://claude.ai/artifact/EqyhjMNSdTZLXybCgBoEFE

@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BALL"
+name: "Ball Corp"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest can maker, metal passed through; ~$7.3B debt, plant closures, emerging markets (Brazil, EMEA)
+tailwind: neutral          # packaging study 2026-12-21: metal cans neutral (cans keep taking share)
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly 2026; checked against Ball Q3 2026 10-Q (segment sales and comparable earnings Q3/9M 2026, $475M UK pension buy-out charge, business consolidation $515M 9M, debt ~$7,284M, cash $410M, buybacks $272M, dividends $159M, Benepack 80% for $95M Jan 2026, Florida Can $160M Feb 2025, Saudi JV sale Aug 2025, 260.29M shares Oct 30 2026), sec.gov stored copy; Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). 2024 net income includes the ~$3.6B after-tax gain on selling the aerospace business (Webull extra items); continuing earnings are used. equity_end = Webull book value per share x diluted shares (rough). other_adjustments: unusual-expense line x (1 - 23% tax), and 2024 removes the aerospace gain [Inference]."
+
+market:
+  price: 62.71             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 262.5  # 260.29M outstanding Oct 30 2026 (10-Q cover) + ~2M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 895
+  long_term_debt: 6389
+  lease_liabilities: 300   # [Guess] operating leases not in the extract; TODO check Note 14
+  cash: 410
+  short_term_investments: 0
+  operating_cash_needed: 310   # ~2% of ~$15.5B sales
+  minority_interest: 50    # [Guess] small (Benepack 20% partner); NCI profit ~$2-6M a year
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 11474, net_income: 566, dividends: 182, buybacks_net: 945, equity_end: 3089, d_and_a: 678, capex: 598, maintenance_capex: 500, sbc: 0, interest_expense: 317, other_adjustments: 188}
+  - {year: 2020, revenue: 11781, net_income: 585, dividends: 198, buybacks_net: 75, equity_end: 3330, d_and_a: 668, capex: 1113, maintenance_capex: 500, sbc: 0, interest_expense: 275, other_adjustments: 177}
+  - {year: 2021, revenue: 13811, net_income: 878, dividends: 229, buybacks_net: 719, equity_end: 3749, d_and_a: 700, capex: 1726, maintenance_capex: 500, sbc: 0, interest_expense: 270, other_adjustments: 97}
+  - {year: 2022, revenue: 13372, net_income: 719, dividends: 254, buybacks_net: 618, equity_end: 3526, d_and_a: 594, capex: 1651, maintenance_capex: 480, sbc: 0, interest_expense: 299, other_adjustments: -95}
+  - {year: 2023, revenue: 12062, net_income: 707, dividends: 252, buybacks_net: 3, equity_end: 3785, d_and_a: 605, capex: 1045, maintenance_capex: 480, sbc: 0, interest_expense: 424, other_adjustments: -138}
+  - {year: 2024, revenue: 11795, net_income: 4008, dividends: 244, buybacks_net: 1712, equity_end: 6240, d_and_a: 611, capex: 484, maintenance_capex: 480, sbc: 0, interest_expense: 225, other_adjustments: -3260}
+  - {year: 2025, revenue: 13161, net_income: 912, dividends: 220, buybacks_net: 1321, equity_end: 5638, d_and_a: 622, capex: 474, maintenance_capex: 490, sbc: 0, interest_expense: 284, other_adjustments: -32}
+
+assumptions:
+  normalized_owner_earnings: 1220  # UNLEVERED. Normal NI ~$900M (~$3.45 a share): 2026 comparable ~$960M (9M GAAP $332M
+                                   # + business consolidation $515M after ~23% tax ≈ $397M, + Q4 ~$230M), less ~$50M a year
+                                   # of plant-closure costs that recur. OE = $900M + D&A ~$650M - maintenance capex ~$500M
+                                   # (2024-25 total capex ~$475-485M after the 2020-23 build-out of $1.0-1.7B a year) - WC
+                                   # ~$20M = ~$1,030M levered, + after-tax interest ~$210M (~$275M) = ~$1,240M; trimmed.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.045                # [Guess] can volumes NA ~flat to +2%, EMEA and South America faster; Benepack, Florida Can bolt-ons
+  growth_6_10: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # dividend $0.80 (~$210M) + buybacks (~$1.3B 2025, $272M 9M 2026)
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess] can makers ~9-10x EBITDA in normal times
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
