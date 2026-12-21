@@ -6,7 +6,7 @@ Valuation type: Operating (EV / owner earnings). For franchisors with negative e
 the per-share 20-cent test instead of ROE (see below).
 
 > Scope: this study covers **restaurants only** (52 names in `_companies.md`). Travel and leisure (cruise lines, hotels, casinos,
-> theme parks and the rest) are not studied yet and stay unowned in the research queue.
+> theme parks and the rest) is studied separately in `_industry_travel_leisure.md` (Duet, 2026-12-21).
 
 # Restaurants study (Duet, 2026-12-18)
 
