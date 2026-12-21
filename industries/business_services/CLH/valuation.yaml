@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CLH"
+name: "Clean Harbors, Inc."
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium-high          # hard-to-copy incinerators and landfills, but tied to factory, oil and refinery activity; SKSS re-refining profit swings with base oil prices; 2026 boosted by a ~$120M emergency job and a base oil shortage; MOS 35%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; FY2025 and Q3 2026 figures checked against CLH's earnings releases (8-K exhibit 99.1, 18 Feb 2026 and 28 Oct 2026, sec.gov). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet thread). Q3 2026 (30 Sep 2026): total debt 2,890 (incl. finance leases), cash 424 + marketable securities 93, equity 3,117, 52.73m shares outstanding, 52.9m Q3 diluted average. 2026 guide (raised twice): adjusted EBITDA $1.44-1.48B, adjusted free cash flow $600-660M, operating cash flow $970-1,090M, GAAP net income $528-563M. Original Feb 2026 guide: adj. EBITDA $1.20-1.26B, adj. FCF $480-540M. 9M 2026 acquisitions $689M (five deals incl. ES&H, EnviroServe); buybacks $77M. No dividend."
+
+market:
+  price: 285.27            # USD per share, close 2026-12-18 (Webull pre_close during 2026-12-21 session; $285.40 intraday)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 52.9   # Q3 2026 weighted-average diluted (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 13
+  long_term_debt: 2877     # includes finance leases
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025
+  cash: 424
+  short_term_investments: 93
+  operating_cash_needed: 120   # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. 2017 net income includes a $93M tax reform gain (Webull "extra items"); 2016 a loss.
+history:
+  - {year: 2016, revenue: 2755, net_income: -40, dividends: 0, buybacks_net: 22, equity_end: 1084, d_and_a: 287, capex: 222, sbc: , interest_expense: 84, other_adjustments: 0}
+  - {year: 2017, revenue: 2945, net_income: 101, dividends: 0, buybacks_net: 49, equity_end: 1175, d_and_a: 288, capex: 169, sbc: , interest_expense: 86, other_adjustments: 0}
+  - {year: 2018, revenue: 3300, net_income: 66, dividends: 0, buybacks_net: 45, equity_end: 1162, d_and_a: 299, capex: 198, sbc: , interest_expense: 81, other_adjustments: 0}
+  - {year: 2019, revenue: 3412, net_income: 98, dividends: 0, buybacks_net: 21, equity_end: 1270, d_and_a: 301, capex: 220, sbc: , interest_expense: 79, other_adjustments: 0}
+  - {year: 2020, revenue: 3144, net_income: 135, dividends: 0, buybacks_net: 75, equity_end: 1342, d_and_a: 293, capex: 198, sbc: , interest_expense: 73, other_adjustments: 0}
+  - {year: 2021, revenue: 3806, net_income: 203, dividends: 0, buybacks_net: 54, equity_end: 1514, d_and_a: 298, capex: 246, sbc: , interest_expense: 78, other_adjustments: 0}
+  - {year: 2022, revenue: 5167, net_income: 412, dividends: 0, buybacks_net: 50, equity_end: 1922, d_and_a: 348, capex: 347, sbc: , interest_expense: 108, other_adjustments: 0}
+  - {year: 2023, revenue: 5409, net_income: 378, dividends: 0, buybacks_net: 51, equity_end: 2248, d_and_a: 366, capex: 425, sbc: , interest_expense: 109, other_adjustments: 0}
+  - {year: 2024, revenue: 5890, net_income: 402, dividends: 0, buybacks_net: 55, equity_end: 2574, d_and_a: 401, capex: 442, sbc: 28, interest_expense: 135, other_adjustments: 0}
+  - {year: 2025, revenue: 6031, net_income: 391, dividends: 0, buybacks_net: 250, equity_end: 2746, d_and_a: 446, capex: 429, sbc: 33, interest_expense: 143, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 610   # UNLEVERED. Built in research.md §6: levered ~$500M = operating cash flow less ALL capex less
+                                   # SBC: 2025 $409M (867 - 425 - 33); 2026 guide ~$595M (1,030 - ~400 - 35) less ~$140M after tax
+                                   # for the base oil price spike and one ~$120M-revenue emergency job; then + after-tax interest
+                                   # ~$0.11B (~$0.145B x (1 - 25%)).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] organic ~4-5% (price, PFAS, incinerator volume) + tuck-in deals + ~1%/yr fewer shares
+  growth_6_10: 0.06                # [Inference] revenue +9.4%/yr 2017-25 helped by big deals (Safety-Kleen 2012, HydroChemPSC 2021, HEPACO 2024)
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] a notch below WM/RSG/WCN's 20x: more cyclical, commodity exposure in SKSS
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk: industrial/oil cycle, base oil prices, environmental liabilities
+  buy_price_override:

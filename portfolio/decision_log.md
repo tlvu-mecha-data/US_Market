@@ -1726,3 +1726,16 @@ Format:
   against the FY2026 and Q2 FY2027 releases (8-K ex. 99.1, sec.gov). 10-K risk/legal sections, leases, earnouts TODO.
 - Review on: FY2027 results (~mid-May 2027), or a price near $60-80.
 - Plain-English doc: https://claude.ai/artifact/RnZn8bdTRT8WWPgfa1afTt
+
+## 2026-12-21 — CLH (Clean Harbors): Watch, buy price $114 (Duet)
+
+- Price $285.27 (Dec 18 close); intrinsic ~$183; EV/OE 28.8x on normalized ~$610M unlevered owner earnings; expected ~2.4% a
+  year (~11% if the multiple holds).
+- Retained earnings test fails per share: ~15c 2021–25 (EPS $2.42 → $7.28 on $32.92 kept), ~18c through Q3 2026; company level
+  20.6c only before counting ~$1.0B of added net debt (~11c with it).
+- Issues: 2026 lifted by a base oil shortage (SKSS adj. EBITDA +209% in Q3) and one ~$120M emergency job; industrial and oil
+  cycle; debt-funded deals; environmental liabilities not sized.
+- Method: EV/owner earnings; growth 8% then 6%, payout 90%, exit 18x, MOS 35% (medium-high risk). Numbers from Webull, checked
+  against the FY2025 and Q3 2026 releases (8-K, sec.gov).
+- Review on: FY2026 10-K and 2027 guide (late Feb 2027), base oil prices, or a price near $114-150.
+- Plain-English doc: https://claude.ai/artifact/JaDaHTuNGxFsQiaZkbGnA3
