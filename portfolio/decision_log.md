@@ -2134,3 +2134,15 @@ Format:
   10-Q (sec.gov stored copies). Share consolidation details and segment EBIT TODO.
 - Review on: Jul-Dec 2026 transition 10-K/T (~Feb 2027), or a price near $16.
 - Plain-English doc: https://claude.ai/artifact/HyaAZjFWpmxG9Ahc7kY2EX
+
+## 2026-12-21 — GNTX (Gentex) — Watch at $18.09, ~8% away (Duet)
+
+- Decision: Watch, near buy price. Buy price $18.09 (20%-a-year price with an 11x exit; intrinsic $29.58 less 30% is $20.71). Price
+  $19.60 (2026-12-21); ~17.5%/yr expected at today's price.
+- Why: dominant auto-dimming mirror franchise (~90% share), no debt, ~$380M cash and investments, ROE ~18%, ~9.1x ~$400M unlevered
+  owner earnings (~11% yield) nearly all paid out. But no growth: EPS $1.62 (2018) -> $1.74 (2025), gross margin down from ~37% to ~34%,
+  automotive sales -1.3% 9M 2026; VOXX (2025) a weaker consumer business. 20c test fails (~1.5c per share) - consistent with paying out.
+- Method: EV/owner earnings; growth 4% then 3%, payout 90%, exit 11x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K (2026 guide, 2027
+  revenue $2.80-2.90B).
+- Review on: Q4 2026 results (~early Feb 2027). Buy only near $18 or below and if 2027 holds without more margin loss.
+- Plain-English doc: https://claude.ai/artifact/TUFaCDWzskN4DrsDfcUZaD
