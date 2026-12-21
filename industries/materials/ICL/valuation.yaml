@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ICL"
+name: "ICL Group Ltd"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Dead Sea concession ends in 2030 [Reference]; Israeli security and state control (special state share); cyclical potash and bromine
+tailwind: neutral          # farm inputs study 2026-12-21
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet (debt $3.26B, cash and short-term investments $0.64B, NCI $0.31B, 1,290.7M shares); Q2 and Q3 2026 results (adj EPS $0.12 and $0.10; Q3 sales $1.91B) from Benzinga via Webull; Webull close 2026-12-21. ICL files a 20-F (not read; TODO for segment profit and the concession)"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares. 2018 includes a ~$0.8B gain on selling Fire Safety and Oil Additives [Fact: Webull unusual line; Inference on the cause]."
+
+market:
+  price: 4.52              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1291
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 337
+  long_term_debt: 2926
+  lease_liabilities: 0     # included in the debt lines above [Inference]
+  cash: 494
+  short_term_investments: 143
+  operating_cash_needed: 250
+  minority_interest: 310
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 5556, net_income: 1240, dividends: 241, buybacks_net: 0, equity_end: 3780, d_and_a: 403, capex: 572, maintenance_capex: 450, sbc: 0, interest_expense: 103, other_adjustments: -600}
+  - {year: 2019, revenue: 5271, net_income: 475, dividends: 273, buybacks_net: 0, equity_end: 3930, d_and_a: 443, capex: 576, maintenance_capex: 450, sbc: 0, interest_expense: 115, other_adjustments: 0}
+  - {year: 2020, revenue: 5043, net_income: 11, dividends: 118, buybacks_net: 0, equity_end: 3929, d_and_a: 489, capex: 626, maintenance_capex: 480, sbc: 0, interest_expense: 109, other_adjustments: 70}
+  - {year: 2021, revenue: 6955, net_income: 783, dividends: 276, buybacks_net: 0, equity_end: 4526, d_and_a: 490, capex: 611, maintenance_capex: 480, sbc: 0, interest_expense: 89, other_adjustments: 0}
+  - {year: 2022, revenue: 10015, net_income: 2159, dividends: 1166, buybacks_net: 0, equity_end: 5466, d_and_a: 498, capex: 747, maintenance_capex: 520, sbc: 0, interest_expense: 106, other_adjustments: 0}
+  - {year: 2023, revenue: 7536, net_income: 647, dividends: 474, buybacks_net: 0, equity_end: 5773, d_and_a: 536, capex: 780, maintenance_capex: 540, sbc: 0, interest_expense: 115, other_adjustments: 0}
+  - {year: 2024, revenue: 6841, net_income: 407, dividends: 251, buybacks_net: 0, equity_end: 5722, d_and_a: 596, capex: 713, maintenance_capex: 550, sbc: 0, interest_expense: 122, other_adjustments: 0}
+  - {year: 2025, revenue: 7153, net_income: 226, dividends: 224, buybacks_net: 0, equity_end: 5987, d_and_a: 615, capex: 824, maintenance_capex: 560, sbc: 0, interest_expense: 117, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 620   # UNLEVERED and CONSOLIDATED (incl. NCI ~$50M). Normal net income ~$450M (~$0.35 a share):
+                                   # 2019, 2021, 2023-25 averaged ~$510M; 2026 adjusted EPS running ~$0.10-0.12 a quarter.
+                                   # OE = $450M + NCI ~$50M + D&A ~$615M - sustaining capex ~$560M [Guess; total capex
+                                   # $824M in 2025 includes growth] - WC ~$30M ≈ $525M; + after-tax interest ~$90M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # pays ~50% of adjusted profit as dividends
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess] ~14.5x today on normal earnings
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

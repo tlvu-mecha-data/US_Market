@@ -2424,3 +2424,14 @@ Format:
 ## 2026-12-21 — KBH — Watch, buy $16.56 (Duet)
 - Price $37.70 (Webull close), 0.60x book. Intrinsic $59; 20%-a-year price $16.56 (MOS 40%); ~10%/yr on normal OE $400M, ~-1% if earnings stay ~$250M.
 - Housing GM 16.5%, debt to capital 35.7%, cash $159M; 20-cent test fails (2-9c). Research: `industries/homebuilders/KBH/`.
+
+## 2026-12-21 — ICL (ICL Group) — Watch at $0.77 (Duet)
+
+- Decision: Watch, high risk. Buy price $0.77 = highest price for 20% a year (3% growth, 50% paid out, 11x exit); intrinsic
+  $3.92 less 40% = $2.35. Close $4.52 (2026-12-21); ~14.6x normal unlevered consolidated OE (~$0.62B); ~1.3%/yr expected
+  (the study's rough ~10% ignored $3.3B of debt).
+- Why: low-cost Dead Sea potash and a bromine franchise, but net income fell four years running ($2.16B in 2022 to $0.23B in
+  2025), 20c test fails, and the Dead Sea concession ends in 2030 [Reference]; Israeli security risk.
+- Numbers: Webull, 2026 quarters via Benzinga; 20-F TODO (segments, concession terms).
+- Review on: FY2026 results (Feb 2027), concession news, or a price near $2.35.
+- Plain-English doc: to follow (daily document limit reached 2026-12-21).
