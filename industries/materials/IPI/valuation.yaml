@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "IPI"
+name: "Intrepid Potash Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # small, higher-cost US potash and Trio (langbeinite) producer; thin margins; losses 2020, 2023, 2024
+tailwind: neutral          # farm inputs study 2026-12-21
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet (cash $152.3M + short-term investments $9.1M, finance leases $2.0M, other liabilities $83.0M, equity $517.6M, 13.19M shares); Q3 2026 call (sales $51M, net income $1.7M; Trio guidance raised; USDA ~$139M matching funding for a proposed sulfate of potash project near Carlsbad; 2027 investments ~$16M Trio and ~$20M potash, each ~30% IRR; $50M buyback, $3M used since June) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read (TODO)"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares. 2021 net income includes a ~$209M release of the deferred tax valuation allowance; 2024 loss includes re-establishing it (~$194M) [Fact: Webull income tax lines]. other_adjustments remove these [Inference]."
+
+market:
+  price: 32.10             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 13.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 42    # finance leases $2.0M + asset retirement and other long-term obligations [Guess ~$40M of the $83M]
+  cash: 152.3
+  short_term_investments: 9.1
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 208, net_income: 12, dividends: 0, buybacks_net: 0, equity_end: 425, d_and_a: 32, capex: 17, maintenance_capex: 25, sbc: 0, interest_expense: 3.5, other_adjustments: 0}
+  - {year: 2019, revenue: 220, net_income: 14, dividends: 0, buybacks_net: 0, equity_end: 440, d_and_a: 34, capex: 81, maintenance_capex: 25, sbc: 0, interest_expense: 2.7, other_adjustments: 0}
+  - {year: 2020, revenue: 197, net_income: -27, dividends: 0, buybacks_net: 0, equity_end: 409, d_and_a: 36, capex: 16, maintenance_capex: 25, sbc: 0, interest_expense: 2.5, other_adjustments: 5}
+  - {year: 2021, revenue: 270, net_income: 250, dividends: 0, buybacks_net: 0, equity_end: 676, d_and_a: 36, capex: 20, maintenance_capex: 25, sbc: 0, interest_expense: 0.9, other_adjustments: -209}
+  - {year: 2022, revenue: 338, net_income: 72, dividends: 0, buybacks_net: 22, equity_end: 758, d_and_a: 35, capex: 69, maintenance_capex: 30, sbc: 0, interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2023, revenue: 279, net_income: -36, dividends: 0, buybacks_net: 0, equity_end: 682, d_and_a: 39, capex: 65, maintenance_capex: 30, sbc: 0, interest_expense: 0.4, other_adjustments: 33}
+  - {year: 2024, revenue: 255, net_income: -213, dividends: 0, buybacks_net: 0, equity_end: 473, d_and_a: 38, capex: 39, maintenance_capex: 30, sbc: 0, interest_expense: 0.5, other_adjustments: 204}
+  - {year: 2025, revenue: 298, net_income: 11, dividends: 0, buybacks_net: -2, equity_end: 493, d_and_a: 41, capex: 30, maintenance_capex: 30, sbc: 0, interest_expense: 0.5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 24    # Normal net income ~$15M (~$1.10 a share; 2018-19 and 2025 were $11-14M; TTM ~$24M with
+                                   # firm potash prices). OE = $15M + D&A ~$40M - sustaining capex ~$30M - WC ~$1M ≈ $24M;
+                                   # no debt, so levered = unlevered.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                 # Trio and potash volume projects (~30% IRR, ~$36M in 2027); SOP project not included
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # no dividend; buybacks ($50M authorization)
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

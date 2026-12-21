@@ -2568,3 +2568,14 @@ Format:
 - Quality: ROE ~22% avg, ~21c per $1 kept per share since 2016 (passes narrowly), big buybacks.
 - Why not now: record profit in a good credit year, loans +30%, ~8% of loans charged off each quarter, no deposits after the bank deal was withdrawn.
 - Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/consumer_finance/ENVA/research.md`.
+
+## 2026-12-21 — IPI (Intrepid Potash) — Watch at $19.50 (Duet)
+
+- Decision: Watch, high risk. Buy price $19.50 = intrinsic $32.50 less 40% (highest price for 20% a year $20.18). Close
+  $32.10 (2026-12-21); ~13.6x normal OE (~$24M) after ~$141M of excess cash; ~3.8%/yr expected.
+- Why: only US potash producer plus Trio; no debt, cash ~$161M; small ~30%-IRR projects and a USDA-backed SOP proposal; but
+  high-cost potash with thin or negative profits most years (tax-allowance swings in 2021 and 2024); 20c fails.
+- Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO.
+- Review on: FY2026 results (~Mar 2027), the SOP project, or a price near $19.50.
+- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Farm inputs list (77a-77j) finished: all ten Watch, none near the buy price; closest CF (~11%/yr) and UAN (~10%/yr).
