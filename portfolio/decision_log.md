@@ -1887,3 +1887,15 @@ Format:
 - Why not now: price needs to fall ~68%; hotel fees are cyclical (2020 loss); $16.8B debt; buybacks at 25-40x earnings.
 - Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/MAR/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — TM (Toyota Motor) — Watch at $137.61 per ADR (Duet)
+
+- Decision: Watch. Buy price $137.61/ADR (20%-a-year price with a 10x exit; intrinsic $279 less 30% is $195). Price $217.56
+  (2026-12-21); ~8%/yr expected (~13% if today's ~11x holds).
+- Why: best mass carmaker (lowest cost, hybrids, no EV write-offs), ~11x normal earnings, large cash, rising payouts (DPS JPY 100,
+  buybacks up to JPY 1.3T). But ROE ~12.7%, profit swings with the yen and car cycle, US tariffs; 20c test fails (13-19c per share,
+  14c company level), much of the FY2019-25 rise was the weak yen.
+- Method: levered owner earnings (~JPY 3.6T normalised net income = $22.9B at 157) vs market cap; financial-services debt treated as
+  operating, cash ignored. Growth 4% then 3%, payout 65%, exit 10x, MOS 30%. Webull FY2019-26 + Nov 2026 6-K.
+- Review on: FY2027 results (~May 2027), or ADR near $140-160. TODO automotive FCF and capex split from the 20-F.
+- Plain-English doc: https://claude.ai/artifact/8CsmCnbZtNCBmUTG7M9HoC

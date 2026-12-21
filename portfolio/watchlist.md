@@ -52,6 +52,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BOOT](../industries/retail/BOOT/research.md) | retail | neutral | $139.87 | 2026-12-17 | $175.54 | **$90.33** | 54.8% above | 9.3% | 27.1% | 21.4% | EV/OE 18.6x | 2026-12-18 |
 |  | [RLI](../industries/insurance/RLI/research.md) | insurance | neutral | $61.02 | 2026-12-17 | $53.55 | **$39.33** | 55.1% above | 9.1% | 29.8% | 34.8% | P/B 3.30x | 2026-12-18 |
 |  | [NEU](../industries/materials/NEU/research.md) | materials | headwind | $691.28 | 2026-12-17 | $688.18 | **$445.21** | 55.3% above | 10.3% | 37.2% | 39.2% | EV/OE 14.3x | 2026-12-18 |
+|  | [TM](../industries/autos/TM/research.md) | autos | headwind | $217.56 | 2026-12-21 | $278.91 | **$137.61** | 58.1% above | 8.1% | 12.7% | 14.4% | EV/OE 11.1x | 2026-12-21 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
 |  | [ADUS](../industries/healthcare_services/ADUS/research.md) | healthcare_services | neutral | $119.77 | 2026-12-18 | $141.22 | **$74.64** | 60.5% above | 8.5% | 9.4% | 14.4% | EV/OE 17.6x | 2026-12-21 |
 |  | [CFR](../industries/banks/CFR/research.md) | banks | neutral | $129.90 | 2026-12-18 | $119.63 | **$80.55** | 61.3% above | 8.1% | 15.6% | 21.4% | P/B 2.03x | 2026-12-19 |
