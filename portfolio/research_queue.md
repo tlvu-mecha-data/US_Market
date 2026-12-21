@@ -194,6 +194,7 @@ below are free for whichever worker runs out first (rule 5).
 | 66i | FTDR | business_services | neutral | Duet | to do | From environmental services study: small-mid; home warranties, EPS $0.87 to $3.42 2022-25; housing-linked; rough buy ~$29 vs $89.18 | 2026-12-18 |
 | 66j | MGRC | business_services | neutral | Duet | to do | From environmental services study: small-mid; modular building rental; 2024 profit boosted by merger break fee; rough buy ~$43 vs $122.02 | 2026-12-18 |
 | 66k | LQDT | business_services | neutral | Duet | to do | From environmental services study: backup pick: small surplus-goods auctions, ~10%/yr growth; rough buy ~$17 vs $32.78 | 2026-12-18 |
+| 69 | LEN | homebuilders | neutral | Duet | in progress | Murphy asked 2026-12-21 (price $61.99, near 52-week low, ~0.7x book). One-off deep dive; the rest of homebuilders stays unowned | 2026-12-21 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
