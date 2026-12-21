@@ -2641,3 +2641,10 @@ Format:
 ## 2026-12-21 — LH — Watch, buy $132 (Duet)
 - Price $380.49 (Webull close), near its 52-week high, ~24x unlevered owner earnings ($1.55B). Intrinsic $266; 20%-a-year price $132; ~1%/yr expected.
 - 2026 guide raised (adj. EPS $18.30-18.70, FCF ~$1.3B); debt $5.85B; four lab deals signed/closed; 20-cent test fails on GAAP. Same method as DGX ($94). Research: `industries/healthcare_services/LH/`.
+
+## 2026-12-21 — WRLD (World Acceptance): Watch, buy price $63.11 (Duet)
+
+- Decision: Watch. Buy price $63.11 (intrinsic $105 less 40%; tangible book $74.89, 13% ROTCE, EPS ~$9.75, exit 1.2x). Price $125.65 (close 2026-12-21), ~3%/yr expected; needs ~50% fall.
+- Quality: ~13% average ROE, no growth for seven years, ~17-18% charge-offs; 20c fails (~2c); per-share gains from buybacks.
+- Why not now: price 1.7x tangible book for a no-growth, high-loss lender.
+- Numbers: Webull, checked against the Q2 FY2027 results release (SEC exhibit). Write-up `industries/consumer_finance/WRLD/research.md`.

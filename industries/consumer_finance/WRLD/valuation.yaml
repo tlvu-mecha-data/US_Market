@@ -1,0 +1,48 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WRLD"
+name: "World Acceptance Corporation"
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Small-loan lender to subprime borrowers (1,009 branches); net charge-offs ~17-18% a year; no deposits;
+                           # loans flat for years; customer base shrinking (-5.4%); CEO change in 2026.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (March year-end; income, cash flow), quarters Dec 2025-Sep 2026, Sep 30, 2026 balance sheet, indicators; Q2 FY2027 results release (SEC 8-K exhibit, Oct 2026); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends March 31 (FY2026 = year to Mar 31, 2026). Tangible book = equity $348.8m - goodwill $7.4m - intangibles $2.7m = $338.8m / 4.524m shares = $74.89. No dividend; all capital returned by buybacks. equity_end = Webull book per share x diluted shares [Inference]."
+
+market:
+  price: 125.65            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 4.56   # Sep 2026 quarter diluted average (Webull); 4.52m outstanding
+
+history:
+  - {year: 2017, net_income: 74, dividends: 0, buybacks_net: 4, equity_end: 461}
+  - {year: 2018, net_income: 54, dividends: 0, buybacks_net: -21, equity_end: 532}
+  - {year: 2019, net_income: 37, dividends: 0, buybacks_net: 69, equity_end: 547}
+  - {year: 2020, net_income: 28, dividends: 0, buybacks_net: 193, equity_end: 420}
+  - {year: 2021, net_income: 88, dividends: 0, buybacks_net: 90, equity_end: 397}
+  - {year: 2022, net_income: 54, dividends: 0, buybacks_net: 98, equity_end: 374}
+  - {year: 2023, net_income: 21, dividends: 0, buybacks_net: 14, equity_end: 365}
+  - {year: 2024, net_income: 77, dividends: 0, buybacks_net: 33, equity_end: 419}
+  - {year: 2025, net_income: 89, dividends: 0, buybacks_net: 52, equity_end: 448}
+  - {year: 2026, net_income: 35, dividends: 0, buybacks_net: 130, equity_end: 379}
+
+financial:
+  bvps: 74.89              # tangible book per share, Sep 30, 2026 (Webull balance sheet)
+  sustainable_roe: 0.13    # [Inference] normalized EPS ~$9.75 / $74.89: ROE averaged ~13% FY2017-FY2026 (6-22%); TTM EPS $10.24
+                           # (~14%); FY2026 $6.88 incl. CEO change costs
+  retention: 0.30          # [Fact] no dividend; buybacks larger than profit in FY2026 ($130m vs $35m); [Inference] ~30% kept for growth
+  eps_normalized: 9.75
+  growth_1_5: 0.02         # [Fact] gross loans +0.3% (Sep 2026), revenue flat ~$0.55-0.62B since FY2019; customers -5.4%
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  exit_pb: 1.2             # ~9x normalized earnings [Guess]; today 1.68x tangible book, 12.3x TTM EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
