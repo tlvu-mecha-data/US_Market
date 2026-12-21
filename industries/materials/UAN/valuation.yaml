@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share (common unit). Shares: millions of units.
+
+ticker: "UAN"
+name: "CVR Partners LP"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # two nitrogen plants only; controlled by CVR Energy (Icahn) through the general partner; pays out all cash; K-1 partnership
+tailwind: neutral          # farm inputs study 2026-12-21
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet (debt $569M incl. finance leases $20M, cash $158M, 10.57M units); Q3 2026 results and call (sales $146M, net loss $11M, EBITDA $20M, distribution $1.79/unit, East Dubuque turnaround, 2026 capex $95-104M) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read (TODO)"
+notes: "Deep dive 2026-12-21 (Duet thread). A partnership: no entity-level income tax, so net income ≈ pre-tax. equity_end = Webull book value per unit x units. Coffeyville makes ammonia from pet coke bought from CVR Energy's refinery; East Dubuque uses natural gas [Reference: company descriptions, TODO 10-K]."
+
+market:
+  price: 92.81             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 10.57
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0.8
+  long_term_debt: 548.9
+  lease_liabilities: 20
+  cash: 158.2
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 351, net_income: -50, dividends: 0, buybacks_net: 0, equity_end: 500, d_and_a: 72, capex: 20, maintenance_capex: 25, sbc: 0, interest_expense: 60, other_adjustments: 0}
+  - {year: 2019, revenue: 404, net_income: -35, dividends: 45, buybacks_net: 0, equity_end: 420, d_and_a: 80, capex: 19, maintenance_capex: 25, sbc: 0, interest_expense: 60, other_adjustments: 0}
+  - {year: 2020, revenue: 350, net_income: -98, dividends: 0, buybacks_net: 7, equity_end: 329, d_and_a: 76, capex: 19, maintenance_capex: 25, sbc: 0, interest_expense: 60, other_adjustments: 40}
+  - {year: 2021, revenue: 533, net_income: 78, dividends: 50, buybacks_net: 1, equity_end: 342, d_and_a: 73, capex: 21, maintenance_capex: 30, sbc: 0, interest_expense: 51, other_adjustments: 9}
+  - {year: 2022, revenue: 836, net_income: 287, dividends: 205, buybacks_net: 12, equity_end: 413, d_and_a: 82, capex: 45, maintenance_capex: 35, sbc: 0, interest_expense: 35, other_adjustments: 0}
+  - {year: 2023, revenue: 681, net_income: 172, dividends: 281, buybacks_net: 0, equity_end: 303, d_and_a: 80, capex: 24, maintenance_capex: 35, sbc: 0, interest_expense: 34, other_adjustments: 0}
+  - {year: 2024, revenue: 525, net_income: 61, dividends: 71, buybacks_net: 0, equity_end: 293, d_and_a: 88, capex: 37, maintenance_capex: 40, sbc: 0, interest_expense: 34, other_adjustments: 0}
+  - {year: 2025, revenue: 606, net_income: 99, dividends: 126, buybacks_net: 0, equity_end: 266, d_and_a: 82, capex: 51, maintenance_capex: 45, sbc: 0, interest_expense: 37, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 145   # UNLEVERED, mid-cycle. Normal net income ~$90M (~$8.50 a unit; 2021-25 averaged $139M
+                                   # with the 2022 peak, 2018-20 were losses). OE = $90M + D&A ~$82M - sustaining capex
+                                   # ~$50M (2026 total $95-104M includes turnaround and growth) - WC ~$5M ≈ $117M; + interest
+                                   # ~$32M (no entity tax) ≈ $149M; rounded down.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0                # distributes available cash each quarter
+  holding_years: 5
+  exit_ev_oe: 9                    # [Guess] small single-product nitrogen MLP
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

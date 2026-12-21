@@ -2524,3 +2524,14 @@ Format:
 - Method: EV/owner earnings; growth 5% then 4%, 100% paid out, exit 12x, MOS 35%. Webull FY2018-25 + Q3 2026 release.
 - Review on: earnings-test results (early 2027), FY2026 10-K; buy below ~$96.
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+
+## 2026-12-21 — UAN (CVR Partners) — Watch at $52.50 (Duet)
+
+- Decision: Watch, high risk. Buy price $52.50 = highest price for 20% a year (1% growth, all cash paid out, 9x exit);
+  intrinsic $112.18 less 40% = $67.31. Close $92.81 (2026-12-21); ~9.8x mid-cycle unlevered OE (~$145M); ~9.9%/yr expected,
+  mostly as distributions.
+- Why: small nitrogen MLP (Coffeyville pet coke, East Dubuque gas) paying out all cash; ROE 20-84% 2021-25 but losses 2018-20;
+  two-plant outage risk (Q3 2026 loss in a turnaround); controlled by CVR Energy (Icahn); K-1. 20c not applicable.
+- Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (pet coke terms, debt maturities).
+- Review on: FY2026 results (Feb 2027), or a price near $52-67.
+- Plain-English doc: to follow (daily document limit reached 2026-12-21).
