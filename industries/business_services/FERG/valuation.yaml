@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Years are Ferguson's old fiscal years ending July 31 (FY2025 = Aug 2024 - Jul 2025). Ferguson moved to a Dec 31 year end:
+# calendar 2025 (sales $31,316M, net income $2,006M, equity end $5,857M) overlaps FY2025 by 7 months, so it is kept out of
+# the table below and shown in research.md instead.
+# OE basis [Inference]: pro forma 2026 sales ~$34.2B (2026 guide ~+7% = ~$33.5B, plus ~8 more months of FloWorks ~$0.65B)
+# x 9.3% normal adjusted operating margin (FY2023-CY2025 adjusted 9.1-9.6%, 2026 guide 9.6-9.8%) = ~$3.18B; adjusted
+# profit adds back amortisation of bought customer lists (~$200M/yr), treated like CNM: tuck-in buying is counted as growth
+# spending. Less full-year interest ~$275M on ~$6.2B debt; tax 26% => ~$2.15B. Upkeep capex taken equal to depreciation
+# (~$300M); capex above that (2026 ~$425M) builds new DCs and counts as growth. SBC (~$90M/yr) is already expensed.
+ticker: FERG
+name: Ferguson Enterprises
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-21'
+source: Webull annual and quarterly statements (SEC data site not used), checked against Ferguson's calendar 2025 release
+  (Feb 24 2026), Q3 2026 release (8-K exhibit 99.1, Nov 2026) and FloWorks deal release (8-K, Jul 13 2026); price Webull close.
+notes: 'Lean deep dive 2026-12-21 (Duet). Largest US distributor of plumbing, HVAC, waterworks and fire/fabrication
+  products, ~1,700 branches; about half residential, half non-residential. $1.6B FloWorks (valves/flow control) closed Aug 31 2026.'
+market:
+  price: 239.01
+  price_date: '2026-12-17'
+  price_source: Webull close (distribution study)
+  diluted_shares_m: 193.9
+balance_sheet:
+  period: 'Q3 2026 (Sep 30 2026)'
+  short_term_debt: 599.0
+  long_term_debt: 5571.0
+  lease_liabilities: 0        # TODO: need operating lease liability from the 10-KT; rent is already a cost in operating profit
+  cash: 476.0
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 22010, net_income: 1108, dividends: 445, buybacks_net: 176, equity_end: 4350, d_and_a: 288, capex: 418}
+- {year: 2020, revenue: 19940, net_income: 961, dividends: 327, buybacks_net: 466, equity_end: 4371, d_and_a: 282, capex: 283}
+- {year: 2021, revenue: 22792, net_income: 1472, dividends: 1036, buybacks_net: 382, equity_end: 5003, d_and_a: 298, capex: 241}
+- {year: 2022, revenue: 28566, net_income: 2122, dividends: 538, buybacks_net: 1624, equity_end: 4665, d_and_a: 301, capex: 290}
+- {year: 2023, revenue: 29734, net_income: 1889, dividends: 711, buybacks_net: 891, equity_end: 5037, d_and_a: 321, capex: 441}
+- {year: 2024, revenue: 29635, net_income: 1735, dividends: 784, buybacks_net: 617, equity_end: 5616, d_and_a: 335, capex: 372}
+- {year: 2025, revenue: 30762, net_income: 1856, dividends: 489, buybacks_net: 948, equity_end: 5832, d_and_a: 373, capex: 305}
+assumptions:
+  normalized_owner_earnings: 2150
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.07
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.30
+  buy_price_override: null

@@ -1541,3 +1541,13 @@ Format:
 - Why only Watch: ~28.3x unlevered owner earnings (~$3.1B), richer than WM; expected ~3.7%/yr at $240.87 (~10% if 28x holds).
 - Method: EV/owner earnings; growth 7% then 6%, terminal 3%, payout 90%, exit 20x, MOS 25% (low risk).
 - Review on: FY2026 10-K (Feb 2027): SBC, leases, landfill liabilities, equity-method investment losses ($158M 9M 2026).
+
+## 2026-12-21 — FERG (Ferguson Enterprises) — Watch
+- Price: $239.01 (Webull close 2026-12-17)  Buy price: **$111**  Intrinsic value: $175; after 30% MOS $122.39; 20%-return price $111.45
+- Thesis: Largest US plumbing, HVAC, waterworks and fire/fabrication distributor; ~half residential, half non-residential.
+  ROE on start equity 33–42% since FY2021, net margin 6–7%, no loss year in 10. $1.6B FloWorks (valves) closed Aug 2026.
+- Retained test: dollar test n/a (88% paid out); per share ~19c FY2020–25, ~10c FY2022–2026E: fails narrowly; net debt
+  ~$1.2B (FY2021) → $5.7B (Sep 2026), so part of the payout is borrowed.
+- Why only Watch: ~24.3x owner earnings (~$2.15B), expected ~4.4%/yr at $239.01.
+- Method: EV/owner earnings; growth 7% then 5%, terminal 3%, payout 75%, exit 18x, MOS 30% (medium risk).
+- Review on: calendar 2026 results (late Feb 2027); 10-KT leases and segment split still TODO.
