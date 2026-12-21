@@ -2442,3 +2442,7 @@ Format:
 - Quality: profitable every year incl. 2020 but ROTCE ~10% avg (5-7% in 2023-2025); thin capital (CET1 10.2%); 20c fails (~8c).
 - Why not now: depends on holding ~12-13% ROTCE; car credit (30+ DQ 4.96%) and deposit costs.
 - Numbers: Webull, checked against the Q3 2026 earnings release on sec.gov. Write-up `industries/consumer_finance/ALLY/research.md`.
+
+## 2026-12-21 — MHO — Watch, buy $101 (Duet)
+- Price $112.44 (Webull close), 0.87x book. Intrinsic $194; 20%-a-year price $101; ~17%/yr on normal OE $360M (8.5% margin), ~10% if earnings stay ~$275M.
+- Net debt to capital ~2%, gross margin 21%; 20-cent test fails (7-11c). Closest homebuilder to a buy. Research: `industries/homebuilders/MHO/`.
