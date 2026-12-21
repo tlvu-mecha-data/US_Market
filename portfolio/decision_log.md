@@ -2499,3 +2499,13 @@ Format:
 - Quality: ROE 14-46% every year since 2016, profitable in 2020, dealer-aligned model; but EPS peaked 2021 and 20c fails (~4c per share, buybacks at ~3x book).
 - Why not now: Q3 2026 collection forecast cut (GAAP loss), rapid growth (+51% volume), regulators (settlements 2026).
 - Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/consumer_finance/CACC/research.md`.
+
+## 2026-12-21 — SMG (Scotts Miracle-Gro) — Watch at $9.86 (Duet)
+
+- Decision: Watch, high risk. Buy price $9.86 = highest price for 20% a year (3% growth, 80% paid out, 13x exit); intrinsic
+  $35.85 less 40% = $21.51. Close $52.57 (2026-12-21); ~16.3x normal unlevered OE (~$330M); ~4%/yr expected.
+- Why: leading lawn and garden brands, core recovering (FY2026 adj EPS $4.48, FY2027 guide $4.70-4.90, FCF ~$275M), but the
+  Hawthorne cannabis detour left ~$2.0B debt and negative equity; the $2.64 dividend took borrowing in weak years; 20c fails.
+- Numbers: Webull, Q4 FY2026 call via Benzinga; 10-K TODO (leases, covenants, customer concentration).
+- Review on: spring-season results (Q2 FY2027), leverage below 3x, or a price near $20.
+- Plain-English doc: to follow (daily document limit reached 2026-12-21).

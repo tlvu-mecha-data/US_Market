@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SMG"
+name: "Scotts Miracle-Gro Co"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # ~$2.0B of debt (~3.5x EBITDA [Inference]) and negative equity after Hawthorne (cannabis) losses and buybacks; weather-driven sales
+tailwind: neutral          # farm inputs study 2026-12-21; consumer lawn and garden
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (Sep year-end) and FY2026 balance sheet (debt $2.03B, cash $7M, equity -$372M, 57.8M shares); Q4 FY2026 results and call (FY2026 sales $3.29B +1%, adj EPS $4.48; FY2027 guide sales $3.36-3.42B, adj EPS $4.70-4.90, FCF ~$275M; e-commerce 13% of sales; Black Kow bought Oct 2026) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read (TODO)"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares (negative from FY2023). Net income includes the Hawthorne cannabis business, now discontinued (extra items -$91M FY2026). other_adjustments add back impairments and remove discontinued results [Inference]."
+
+market:
+  price: 52.57             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 59.1   # FY2026 diluted average; 57.8M outstanding Sep 30 2026
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 35.5
+  long_term_debt: 1992
+  lease_liabilities: 250   # [Guess] operating leases (warehouses, plants); not read
+  cash: 7.4
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3156, net_income: 461, dividends: 125, buybacks_net: -18, equity_end: 725, d_and_a: 89, capex: 42, maintenance_capex: 60, sbc: 0, interest_expense: 94, other_adjustments: -200}
+  - {year: 2020, revenue: 4132, net_income: 387, dividends: 411, buybacks_net: 36, equity_end: 711, d_and_a: 95, capex: 63, maintenance_capex: 65, sbc: 0, interest_expense: 76, other_adjustments: 10}
+  - {year: 2021, revenue: 4925, net_income: 513, dividends: 143, buybacks_net: 114, equity_end: 1042, d_and_a: 94, capex: 107, maintenance_capex: 75, sbc: 0, interest_expense: 62, other_adjustments: 20}
+  - {year: 2022, revenue: 3924, net_income: -438, dividends: 166, buybacks_net: 255, equity_end: 148, d_and_a: 105, capex: 114, maintenance_capex: 80, sbc: 0, interest_expense: 113, other_adjustments: 640}
+  - {year: 2023, revenue: 3551, net_income: -380, dividends: 149, buybacks_net: 7, equity_end: -265, d_and_a: 93, capex: 93, maintenance_capex: 80, sbc: 0, interest_expense: 174, other_adjustments: 350}
+  - {year: 2024, revenue: 3268, net_income: -35, dividends: 151, buybacks_net: 1, equity_end: -389, d_and_a: 81, capex: 84, maintenance_capex: 80, sbc: 0, interest_expense: 158, other_adjustments: 120}
+  - {year: 2025, revenue: 3256, net_income: 145, dividends: 154, buybacks_net: 7, equity_end: -363, d_and_a: 75, capex: 97, maintenance_capex: 85, sbc: 0, interest_expense: 131, other_adjustments: 60}
+  - {year: 2026, revenue: 3289, net_income: 104, dividends: 155, buybacks_net: 32, equity_end: -381, d_and_a: 68, capex: 95, maintenance_capex: 85, sbc: 0, interest_expense: 117, other_adjustments: 140}
+
+assumptions:
+  normalized_owner_earnings: 330   # UNLEVERED. Normal continuing net income ~$230M (~$3.90 a share; FY2026 GAAP continuing
+                                   # $195M / $3.30, adjusted $4.48, FY2027 guide $4.70-4.90 adjusted). FY2027 free cash
+                                   # flow guide ~$275M (after interest). OE ≈ $250M levered (FCF guide less some one-offs);
+                                   # + after-tax interest ~$88M ≈ $340M; rounded down.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03                 # FY2027 sales +2-4%; pricing ~4%; e-commerce +24%
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # dividend $2.64/share (~$155M) + debt paydown
+  holding_years: 5
+  exit_ev_oe: 13                   # [Guess] ~16x today; branded consumer 12-16x
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk (leverage, negative equity)
+  buy_price_override:
