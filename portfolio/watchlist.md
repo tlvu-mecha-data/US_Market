@@ -334,7 +334,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Too hard / rejected (with a file)
 
-[YELP](../industries/internet_platforms/YELP/research.md) (Too hard), [SIRI](../industries/media_entertainment/SIRI/research.md) (Too hard), [EEFT](../industries/payments/EEFT/research.md) (Too hard), [PYPL](../industries/payments/PYPL/research.md) (Too hard), [TOST](../industries/payments/TOST/research.md) (Too hard)
+[YELP](../industries/internet_platforms/YELP/research.md) (Too hard), [SIRI](../industries/media_entertainment/SIRI/research.md) (Too hard), [EEFT](../industries/payments/EEFT/research.md) (Too hard), [PYPL](../industries/payments/PYPL/research.md) (Too hard), [TOST](../industries/payments/TOST/research.md) (Too hard), [CHTR](../industries/telecom_cable/CHTR/research.md) (Too hard)
 
 ✅ = price is at or below the buy price → reread the thesis, check the news, then decide.
 <!-- AUTO_TABLE:END -->

@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CHTR"
+name: "Charter Communications, Inc."
+industry: "telecom_cable"
+type: operating
+status: too_hard
+too_hard_reason: "leverage: debt principal $108.6B (~4.1x pro forma EBITDA of ~$26.5B) after buying Cox (closed Aug 19, 2026) with debt; shareholders own a thin slice (~14% of EV); internet customers falling (-233k in Q3 2026), pro forma EBITDA -4%, $6.3B franchise impairment in Q3 2026 [Fact: Q3 2026 release]. Owner earnings shrinking while debt stays: cannot see 2031 equity value (rule 2)."
+risk: high                 # second-largest US cable company (Spectrum, now with Cox); shrinking broadband; heavy debt
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Charter Q3 2026 earnings release via Finviz (pro forma EBITDA, impairment, FCF, debt, capex guide, customers, cost plan); Benzinga on Q3 2026 [Reference]; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Time Warner Cable and Bright House bought May 2016. Cox closed Aug 19, 2026 (Q3 2026 other investing -$4.5B cash); Cox Enterprises holds partnership units and preferred units [Reference, deal terms announced May 2025]. Minority interest at book value ($18.8B: Advance/Newhouse and Cox units, preferred units) used in EV."
+
+market:
+  price: 174.92            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 116.9  # Q3 2026 diluted average, Class A only (Webull); units held by Cox and Advance/Newhouse in minority interest
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3170    # current debt incl. notes (Webull)
+  long_term_debt: 106758
+  lease_liabilities: 0
+  cash: 573
+  short_term_investments: 0
+  operating_cash_needed: 573
+  minority_interest: 18837 # book value (Webull)
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income attributable to Charter. buybacks_net positive = shares bought back (incl. unit buybacks
+# shown in financing as stock).
+history:
+  - {year: 2016, revenue: 29003, net_income: 3522, dividends: 0, buybacks_net: -3524, equity_end: 40139, d_and_a: 6907, capex: 5325, sbc: , interest_expense: 2410, other_adjustments: 0}
+  - {year: 2017, revenue: 41581, net_income: 9895, dividends: 0, buybacks_net: 11599, equity_end: 39084, d_and_a: 10588, capex: 8681, sbc: , interest_expense: 3021, other_adjustments: 0}
+  - {year: 2018, revenue: 43634, net_income: 1230, dividends: 0, buybacks_net: 4330, equity_end: 36285, d_and_a: 10318, capex: 9125, sbc: , interest_expense: 3727, other_adjustments: 0}
+  - {year: 2019, revenue: 45764, net_income: 1668, dividends: 0, buybacks_net: 6755, equity_end: 31445, d_and_a: 9926, capex: 7195, sbc: , interest_expense: 3988, other_adjustments: 0}
+  - {year: 2020, revenue: 48097, net_income: 3222, dividends: 0, buybacks_net: 11010, equity_end: 23805, d_and_a: 9704, capex: 7415, sbc: , interest_expense: 3894, other_adjustments: 0}
+  - {year: 2021, revenue: 51682, net_income: 4654, dividends: 0, buybacks_net: 15387, equity_end: 14050, d_and_a: 9345, capex: 7635, sbc: , interest_expense: 4299, other_adjustments: 0}
+  - {year: 2022, revenue: 54022, net_income: 5055, dividends: 0, buybacks_net: 10272, equity_end: 9119, d_and_a: 8903, capex: 9376, sbc: , interest_expense: 4751, other_adjustments: 0}
+  - {year: 2023, revenue: 54607, net_income: 4557, dividends: 0, buybacks_net: 3193, equity_end: 11086, d_and_a: 8696, capex: 11115, sbc: , interest_expense: 5486, other_adjustments: 0}
+  - {year: 2024, revenue: 55085, net_income: 5083, dividends: 0, buybacks_net: 1181, equity_end: 15587, d_and_a: 8673, capex: 11269, sbc: , interest_expense: 5594, other_adjustments: 0}
+  - {year: 2025, revenue: 54774, net_income: 4987, dividends: 0, buybacks_net: 5112, equity_end: 16054, d_and_a: 8711, capex: 11659, sbc: , interest_expense: 5426, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12500 # UNLEVERED, pro forma with Cox. Q3 2026 pro forma adjusted EBITDA $6.59B -> ~$26.5B a year; - capex
+                                   # ~$13.0B (2026 pro forma guide ex transition) - cash taxes ~$1.5B (Charter pays little cash tax;
+                                   # $0.9B in 2025) -> ~$12.0B; +$0.5B for rural build-out capex that ends [Inference] -> ~$12.5B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.01                # [Inference] pro forma EBITDA -4% in Q3 2026; $2B cost plan and >$1B Cox synergies offset part
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess] shrinking cable business
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -210,6 +210,10 @@ by the screening code; move one here when a person has looked at it.
 | BN | conglomerates | 2026-12-21 | hard to understand | Brookfield Corporation: consolidated ROE 1-3% (Webull); value only judged from management's own plan values; many listed affiliates. Details: `industries/conglomerates/_industry.md`. | Simpler reporting of look-through earnings |
 | MATW | conglomerates | 2026-12-21 | unpredictable cash flow | Matthews International: losses (Webull EPS -$0.68), restructuring. Details: `industries/conglomerates/_industry.md`. | Steady profits after restructuring |
 | NC | conglomerates | 2026-12-21 | technology disruption | NACCO: coal mining, a headwind business. Details: `industries/conglomerates/_industry.md`. | n/a |
+<<<<<<< Updated upstream
 | SIRI | media_entertainment | 2026-12-21 | unpredictable cash flow | Sirius XM: self-pay subscribers falling, debt ~$9.3B; even at 10x exit the 20%-a-year price is below zero. Details: `industries/media_entertainment/SIRI/`. | Subscribers grow again |
 | LYV | media_entertainment | 2026-12-21 | legal / regulatory | Live Nation: jury found Ticketmaster an illegal monopoly (Apr 2026); remedies may force a split; negative equity. Details: `industries/media_entertainment/_industry.md`. | Remedies decided and business still whole |
 | SKYD | media_entertainment | 2026-12-21 | unpredictable cash flow | Paramount Skydance: losses, debt-funded Warner Bros purchase. Details: `industries/media_entertainment/_industry.md`. | Two years of profit after the merger |
+=======
+| CHTR | telecom_cable | 2026-12-21 | leverage | Charter: debt principal $108.6B (~4.1x pro forma EBITDA) after a debt-funded Cox purchase (closed Aug 19, 2026); internet customers −233k and pro forma EBITDA −4% in Q3 2026; $6.3B franchise impairment (Q3 2026 release). Class A equity ~14% of EV; at −1% growth the business is worth less than debt plus minority claims. Details: `industries/telecom_cable/CHTR/research.md`. | Debt under 3.5x EBITDA, internet customers stable four quarters, cost plan visible in free cash flow |
+>>>>>>> Stashed changes
