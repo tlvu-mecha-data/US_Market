@@ -2049,3 +2049,11 @@ Format:
 - Method: EV/owner earnings; growth 5% then 4%, ROIC 25% (80% payout), exit 11x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K.
 - Review on: Q4 2026 results (~late Jan 2027), or a price near $70-80.
 - Plain-English doc: https://claude.ai/artifact/B7VXQh3JVrLEZUNszkMChZ
+## 2026-12-21 — SXI (Standex): Watch, buy price $71 (Duet)
+
+- Decision: Watch. Intrinsic $130 (unlevered owner earnings ~$100M, 8%/6%/3% growth, 10% discount); 30% MOS → $91; 20%/yr price (exit 18x) $71. Price $218.53, ~31x owner earnings, ~0%/yr expected.
+- Quality: normalized EPS flat ~$6-7.5 since FY2022; reported EPS lifted by one-time gains (FY2023, FY2026); debt 0 → $518M for the FY2025 grid deal; normalized 20c test fails (~5c).
+- Correction: the conglomerates study's "EPS ~5x, passes 22c" was distorted by a FY2020 loss and the FY2026 gain.
+- Numbers: Webull. Write-up `industries/conglomerates/SXI/research.md`.
+- Review on: H1 FY2027 results (early 2027).
+- Plain-English doc: https://claude.ai/artifact/RTek8TSGLjrRncQ1e4BDD2

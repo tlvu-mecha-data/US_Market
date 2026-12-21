@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SXI"
+name: "Standex International Corporation"
+industry: "conglomerates"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # five unrelated product lines; debt-funded FY2025 deal; normalized EPS flat FY2022-26; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (fiscal years end 30 June) and Q1 FY2027 balance sheet (30 Sep 2026); Webull close 2026-12-21"
+notes: "Q1 FY2027 (30 Sep 2026): debt 518 (all long-term), cash 117, equity 778, goodwill 581 + intangibles 195; 12.084m shares. FY2026 net income 104.6 includes a ~$40.8M unusual gain (Webull 'unusual expense' -40.8; TODO: name it from the 10-K). Webull normalized EPS: FY2022 5.81, FY2023 7.51, FY2024 6.87, FY2025 6.62, FY2026 6.01."
+
+market:
+  price: 218.53
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 12.07   # FY2026 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 518
+  lease_liabilities: 0      # TODO: operating lease liability from 10-K
+  cash: 117
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0      # TODO: Webull shows 23.9 'minority interest' in FY2026 income; check 10-K
+  non_operating_assets: 0
+
+# history: Webull. equity_end approximated as book value per share x diluted shares (TODO: exact from 10-K).
+history:
+  - {year: 2017, revenue: 648, net_income: 47, dividends: 8, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2018, revenue: 596, net_income: 37, dividends: 9, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2019, revenue: 640, net_income: 68, dividends: 10, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2020, revenue: 605, net_income: 20, dividends: 11, buybacks_net: , equity_end: 467, d_and_a: , capex: , sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2021, revenue: 656, net_income: 36, dividends: 12, buybacks_net: , equity_end: 515, d_and_a: , capex: , sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2022, revenue: 735, net_income: 61, dividends: 12, buybacks_net: 30, equity_end: 512, d_and_a: 30, capex: 24, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2023, revenue: 741, net_income: 139, dividends: 13, buybacks_net: 24, equity_end: 621, d_and_a: 28, capex: 24, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2024, revenue: 721, net_income: 73, dividends: 14, buybacks_net: 30, equity_end: 629, d_and_a: 28, capex: 20, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2025, revenue: 790, net_income: 56, dividends: 15, buybacks_net: 8, equity_end: 713, d_and_a: 35, capex: 28, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2026, revenue: 892, net_income: 105, dividends: 16, buybacks_net: 2, equity_end: 756, d_and_a: 39, capex: 25, sbc: , interest_expense: 31, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 100   # UNLEVERED. FCF + after-tax interest: FY2024 ~75, FY2025 ~58, FY2026 ~88; NOPAT on underlying
+                                   # FY2026 operating income (193.6 less ~40.8 gain = ~153, 22% tax) ~119. SBC small (TODO).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.08                 # [Inference] grid (instrument transformers from the FY2025 deal), space/defense and electronics
+                                   # demand; normalized EPS was flat FY2022-26, so this is generous
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

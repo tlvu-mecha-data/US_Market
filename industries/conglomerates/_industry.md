@@ -64,7 +64,7 @@ Webull data pulled 2026-12-21. ROE uses start-of-year equity. BRK per B share (A
 | SEB | 3,532.51 | 5,755.96 | 0.61 | 9.9%/yr | 8.9% | 13c (2c) | Bresky family ~77%; Q3 2026 op. income $13M on pork losses [Reference] |
 | GHC | 1,121.24 | 1,146.15 | 0.98 | 9.9%/yr | 8.6% | 1c (-2c) | Pension surplus and stocks are a big part of book; Q3 2026 revenue $1.33B [Reference] |
 | DJCO | 475.42 | 245.08 | 1.94 | 19.0%/yr | 24% (stock gains) | 54c (0c) | Software sales +15% (June qtr 2026); bought Revir Technologies Oct 2026 [Reference] |
-| SXI | 218.53 | 64.36 | 3.40 | EPS 1.63 → 8.67 (FY2020-26) | ~14% | ~22c FY2020-26 | Debt up after 2025 deal (debt/assets 0.38 → 0.52) |
+| SXI | 218.53 | 64.36 | 3.40 | EPS 1.63 → 8.67 (FY2020-26), but normalized EPS flat ~$6-7.5 since FY2022 (deep dive) | ~14% | fails on normalized EPS (~5c) | Debt up after 2025 deal (debt/assets 0.38 → 0.52) |
 | GFF | 94.92 | 6.80 | 14 | EPS 1.19 → 7.08 (FY2020-26) | n/m (equity shrunk by buybacks) | check | FY2026 net margin 17% vs usual 3-11%: possible one-off |
 | BN | 41.78 | 21.13 | 1.98 | 5.4%/yr | 1-3% (consolidation) | n/m | too hard |
 | BOC | 13.16 | 16.64 | 0.79 | n/m | negative | n/m | watch not now |

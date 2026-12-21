@@ -260,6 +260,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AMT](../industries/real_estate/AMT/research.md) | real_estate | neutral | $199.07 | 2026-12-21 | $108.14 | **$64.41** | 209.1% above | 3.6% | 50.5% | 60.2% | EV/OE 23.2x | 2026-12-21 |
 |  | [EQIX](../industries/real_estate/EQIX/research.md) | real_estate | neutral | $1,055.02 | 2026-12-21 | $495.47 | **$341.28** | 209.1% above | 0.2% | 7.2% | 34.0% | EV/OE 33.3x | 2026-12-21 |
 |  | [ULS](../industries/life_science_tools/ULS/research.md) | life_science_tools | neutral | $80.22 | 2026-12-18 | $37.07 | **$25.95** | 209.2% above | -2.1% | 36.6% | — | EV/OE 39.9x | 2026-12-21 |
+|  | [SXI](../industries/conglomerates/SXI/research.md) | conglomerates | neutral | $218.53 | 2026-12-21 | $129.79 | **$70.67** | 209.2% above | -0.3% | 14.9% | 33.3% | EV/OE 30.7x | 2026-12-21 |
 |  | [TER](../industries/semiconductors/TER/research.md) | semiconductors | tailwind | $255.20 | 2026-12-17 | $126.65 | **$82.32** | 210.0% above | -2.8% | 27.7% | 96.6% | EV/OE 44.8x | 2026-12-18 |
 |  | [FSS](../industries/industrial_machinery/FSS/research.md) | industrial_machinery | tailwind | $121.83 | 2026-12-17 | $68.11 | **$38.99** | 212.5% above | -3.4% | 18.1% | 29.1% | EV/OE 31.5x | 2026-12-18 |
 |  | [KEYS](../industries/tech_hardware/KEYS/research.md) | tech_hardware | neutral | $330.58 | 2026-12-17 | $150.15 | **$105.10** | 214.5% above | -5.8% | 22.1% | 41.2% | EV/OE 38.3x | 2026-12-18 |
