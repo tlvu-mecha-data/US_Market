@@ -192,6 +192,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ARCO](../industries/restaurants_leisure/ARCO/research.md) | restaurants_leisure | neutral | $6.39 | 2026-12-17 | $8.39 | **$2.23** | 186.9% above | 7.1% | 42.7% | — | EV/OE 12.2x | 2026-12-18 |
 |  | [TXN](../industries/semiconductors/TXN/research.md) | semiconductors | tailwind | $288.60 | 2026-12-18 | $143.55 | **$100.49** | 187.2% above | -2.4% | 43.9% | 11.3% | EV/OE 38.0x | 2026-12-18 |
 |  | [ETN](../industries/electrical_equipment/ETN/research.md) | electrical_equipment | tailwind | $331.68 | 2026-12-17 | $179.98 | **$115.49** | 187.2% above | 0.8% | 18.1% | 118.6% | EV/OE 30.6x | 2026-12-18 |
+|  | [HCA](../industries/healthcare_services/HCA/research.md) | healthcare_services | neutral | $490.26 | 2026-12-18 | $262.17 | **$170.00** | 188.4% above | 3.1% | 1216.1% | — | EV/OE 23.2x | 2026-12-21 |
 |  | [APD](../industries/materials/APD/research.md) | materials | neutral | $289.32 | 2026-12-18 | $184.87 | **$100.23** | 188.7% above | 1.6% | 12.4% | -53.5% | EV/OE 25.4x | 2026-12-21 |
 |  | [AVGO](../industries/semiconductors/AVGO/research.md) | semiconductors | tailwind | $389.05 | 2026-12-17 | $224.28 | **$134.57** | 189.1% above | -1.7% | 44.5% | — | EV/OE 37.2x | 2026-12-18 |
 |  | [NVDA](../industries/semiconductors/NVDA/research.md) | semiconductors | tailwind | $137.77 | 2026-12-17 | $85.18 | **$46.85** | 194.1% above | -3.4% | 105.9% | 172.4% | EV/OE 29.2x | 2026-12-18 |

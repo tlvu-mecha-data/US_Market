@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HCA"
+name: "HCA Healthcare, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # ACA subsidy loss (uninsured 8.5% -> 10.5% of admissions), 2025 law cuts state directed payments from 2028
+                           # (~$6.2B gross revenue in 2025), debt ~$50.5B (~3.2x EBITDA), NC Attorney General Mission Health suit cleared for trial
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); checked against HCA Q3 2026 release (Oct 2026: revenue $19.849B, net income $1.579B, EPS $7.27, debt $50.493B, cash $908M, 7.230m shares bought for $2.970B), 2025 10-K (supplemental program revenue $6.2B/$5.5B/$4.4B 2025/24/23; payer mix), Q2 2026 10-Q on sec.gov, Q4 2025 call (2026 guide), July 14 2026 guide cut, Q3 2026 call via Fierce Healthcare; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Book equity negative (HCA holders -$8.1B at Q3 2026) after ~$37B of buybacks 2021-25, so ROE is n/a; judge on return on capital used. Webull net income is after the partners' (noncontrolling interests) share; partners' ~$1.0B a year is taken out of owner earnings, so minority_interest is 0 here. Buy price by override: intrinsic $262 less 35% = $170 (the 20%-a-year shareholder price, $218, is higher). See research.md section 6."
+
+market:
+  price: 490.26            # USD per share, close 2026-12-18 (Webull pre_close; ~$486 intraday 2026-12-21)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 211.0  # 208.9m shares now (Webull) + ~2m options/stock units; 210.9m at Sep 30 2026, buybacks continue
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8093
+  long_term_debt: 42400    # total debt $50,493m per Q3 release; operating leases treated as rent
+  lease_liabilities: 0
+  cash: 908
+  short_term_investments: 0
+  operating_cash_needed: 508   # [Guess] keep ~$0.5B to run 190 hospitals
+  minority_interest: 0     # partners' share (~$1.0B/yr after tax) taken out of owner earnings instead
+  non_operating_assets: 0
+
+# history: Webull annual statements. net_income = attributable to HCA (after partners).
+# buybacks_net = minus Webull net stock issued (cash flow). equity_end = HCA shareholders' equity (excl. noncontrolling interests).
+history:
+  - {year: 2016, revenue: 41490, net_income: 2890, dividends: 0, buybacks_net: 2751, equity_end: -7302, d_and_a: 1966, capex: 2760, sbc: , interest_expense: 1653, other_adjustments: 0}
+  - {year: 2017, revenue: 43614, net_income: 2216, dividends: 0, buybacks_net: 2051, equity_end: -6806, d_and_a: 2131, capex: 3015, sbc: , interest_expense: 1645, other_adjustments: 0}
+  - {year: 2018, revenue: 46677, net_income: 3787, dividends: 487, buybacks_net: 1530, equity_end: -4950, d_and_a: 2278, capex: 3573, sbc: , interest_expense: 1726, other_adjustments: 0}
+  - {year: 2019, revenue: 51336, net_income: 3505, dividends: 550, buybacks_net: 1031, equity_end: -2808, d_and_a: 2596, capex: 4158, sbc: , interest_expense: 1781, other_adjustments: 0}
+  - {year: 2020, revenue: 51533, net_income: 3754, dividends: 153, buybacks_net: 441, equity_end: 572, d_and_a: 2721, capex: 2835, sbc: , interest_expense: 1530, other_adjustments: 0}
+  - {year: 2021, revenue: 58752, net_income: 6956, dividends: 624, buybacks_net: 8215, equity_end: -933, d_and_a: 2853, capex: 3577, sbc: , interest_expense: 1453, other_adjustments: 0}
+  - {year: 2022, revenue: 60233, net_income: 5643, dividends: 653, buybacks_net: 7000, equity_end: -2767, d_and_a: 2969, capex: 4395, sbc: , interest_expense: 1696, other_adjustments: 0}
+  - {year: 2023, revenue: 64968, net_income: 5242, dividends: 661, buybacks_net: 3811, equity_end: -1774, d_and_a: 3077, capex: 4744, sbc: , interest_expense: 1916, other_adjustments: 0}
+  - {year: 2024, revenue: 70603, net_income: 5760, dividends: 690, buybacks_net: 6042, equity_end: -2499, d_and_a: 3312, capex: 4875, sbc: , interest_expense: 2038, other_adjustments: 0}
+  - {year: 2025, revenue: 75600, net_income: 6784, dividends: 679, buybacks_net: 10067, equity_end: -6027, d_and_a: 3523, capex: 4944, sbc: , interest_expense: 2170, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 6630  # UNLEVERED, after partners' share. research.md section 6:
+                                   # 2026E operating profit ~$11,970M - ~$600M prior-year state payments in 2026 that won't repeat
+                                   # - ~$380M capex above D&A for upkeep (maintenance = 1.1x D&A) = ~$10,990M; x (1-22%) = $8,570M;
+                                   # - ~$1,000M to partners = ~$7,570M (no law cut). Less ~$1,200M pre-tax (~$940M after tax) assumed loss
+                                   # of state directed payments as the 2025 law phases them down 2028-2032 [Inference] = ~$6,630M.
+                                   # Bull (no cut) $7,570M; bear (cut ~$2,400M pre-tax) ~$5,700M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05                 # [Guess] volumes +2-3%/yr, price +2-3%; 2027 guided "generally consistent with 2026"
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Inference] ~$1B/yr growth capex above upkeep; rest to buybacks/dividends
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] hospital operators ~8-9x EBITDA; today ~9.7x on 2026 EBITDA
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk: policy and 3x leverage
+  buy_price_override: 170
