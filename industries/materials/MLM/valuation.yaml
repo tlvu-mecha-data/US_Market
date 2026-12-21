@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "MLM"
+name: "Martin Marietta Materials, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # aggregates (local quarries) + now lime (Lhoist North America); debt up after the deal
+tailwind: tailwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Martin Marietta Q3 2026 release (Lhoist deal, guidance); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Lhoist North America (lime) combination closed Aug 21, 2026: $12.9B ($7.0B cash funded by $1.5B term loan + $5.5B notes, ~$5.9B in MLM stock) [Fact: Q3 2026 release]. Asset exchange with Quikrete Feb 2026 (gain; discontinued earnings $1,428M in 9 months) [Fact]. Net income below leaves out one-off gains (2017 tax reform, 2024 $1.3B cement plant sale gain [Reference], discontinued items) [Inference]. Equity_end = book value per share x approx. year-end shares [Inference]."
+
+market:
+  price: 547.21             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 71.12   # shares outstanding 30 Sep 2026 (Webull), after shares issued for Lhoist
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 720
+  long_term_debt: 12103
+  lease_liabilities: 0
+  cash: 140
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 2
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 3819, net_income: 424, dividends: 105, buybacks_net: 232, equity_end: 4155, d_and_a: 285, capex: 387, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 3966, net_income: 453, dividends: 109, buybacks_net: 90, equity_end: 4689, d_and_a: 297, capex: 410, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 4244, net_income: 469, dividends: 116, buybacks_net: 93, equity_end: 4953, d_and_a: 344, capex: 376, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 4739, net_income: 611, dividends: 130, buybacks_net: 85, equity_end: 5351, d_and_a: 372, capex: 394, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4730, net_income: 720, dividends: 140, buybacks_net: 48, equity_end: 5881, d_and_a: 394, capex: 360, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5414, net_income: 702, dividends: 148, buybacks_net: -1, equity_end: 6535, d_and_a: 452, capex: 423, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 6161, net_income: 856, dividends: 159, buybacks_net: 149, equity_end: 7159, d_and_a: 506, capex: 482, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6777, net_income: 1200, dividends: 174, buybacks_net: 149, equity_end: 8030, d_and_a: 513, capex: 650, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 5662, net_income: 870, dividends: 189, buybacks_net: 450, equity_end: 9433, d_and_a: 573, capex: 855, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6150, net_income: 990, dividends: 197, buybacks_net: 450, equity_end: 10030, d_and_a: 637, capex: 807, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1650 # UNLEVERED, pro forma with Lhoist North America [Inference]: 2026 adjusted EBITDA guide $2.45-2.50B includes
+                                  # ~4 months of Lhoist; full-year pro forma ~$2.8B [Guess] - cash taxes ~$0.38B - sustaining capex ~$0.75B
+                                  # = ~$1.65B. 2025 alone (before the deal): EBITDA ~$2.07B, unlevered free cash flow ~$1.16B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06                # [Inference] aggregates price +4-6%/yr historically, small volume growth, deal synergies
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 22                  # [Guess] aggregates leaders trade at premium multiples; below today's ~31x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
