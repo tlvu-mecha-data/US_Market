@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "IDT"
+name: "IDT Corporation"
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small; old prepaid calling business (flat/declining) funds growing units: NRS (store point-of-sale and ads),
+                           # BOSS Money (remittances), net2phone (business phones); no debt; Jonas family controls the vote
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (year to July 31) and Q1 FY2027 balance sheet (data.sec.gov blocked); IDT FY2026 and Q1 FY2027 earnings releases (via Finviz): segments, cash, FY2027 guidance; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends July 31. FY2021 profit lifted by a ~$32M tax benefit. Cash $268M excl. restricted cash (customer funds for BOSS Money are separate); $100M kept as operating cash. Equity history = Webull book value per share x diluted shares."
+
+market:
+  price: 79.14             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 25.0   # FY2026 diluted average 25.02m (Webull); Class B buybacks small in Q1 FY2027
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 268.0              # cash, equivalents and current securities excl. restricted cash (release)
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 32.9
+  non_operating_assets: 9.6  # long-term investments
+
+# history: Webull annual statements (fiscal years to July 31). buybacks_net positive = shares bought back.
+history:
+  - {year: 2017, revenue: 1501.7, net_income: 8.2, dividends: 17.9, buybacks_net: -26.2, equity_end: 136.8, d_and_a: 21.7, capex: 22.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 1547.5, net_income: 4.2, dividends: 13.9, buybacks_net: 11.6, equity_end: 31.0, d_and_a: 22.8, capex: 20.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 1409.2, net_income: 0.1, dividends: 0.0, buybacks_net: -9.4, equity_end: 53.8, d_and_a: 22.6, capex: 18.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1345.8, net_income: 21.4, dividends: 0.0, buybacks_net: 4.2, equity_end: 76.3, d_and_a: 20.4, capex: 16.0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1447.0, net_income: 96.5, dividends: 0.0, buybacks_net: 4.3, equity_end: 166.7, d_and_a: 17.8, capex: 16.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1364.1, net_income: 27.0, dividends: 0.0, buybacks_net: 26.1, equity_end: 172.0, d_and_a: 18.1, capex: 21.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1238.9, net_income: 40.5, dividends: 0.0, buybacks_net: 13.7, equity_end: 196.1, d_and_a: 20.1, capex: 22.0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1205.8, net_income: 64.5, dividends: 2.5, buybacks_net: 10.4, equity_end: 247.5, d_and_a: 20.4, capex: 18.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1231.5, net_income: 76.1, dividends: 5.5, buybacks_net: 17.8, equity_end: 305.9, d_and_a: 21.0, capex: 20.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1298.0, net_income: 86.6, dividends: 6.5, buybacks_net: 21.3, equity_end: 380.1, d_and_a: 21.4, capex: 23.1, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 95  # UNLEVERED. FY2027 guide: adjusted EBITDA $176-180M (top end expected) - capex ~$24M - cash taxes
+                                 # ~$42M (27% of EBITDA less ~$22M D&A) - stock pay ~$10M (left out of adjusted EBITDA) [Inference]
+                                 # -> ~$102M; minority holders' share and the cash interest income left out -> ~$95M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.10               # [Inference] FY2027 adj. EBITDA +15% at midpoint; NRS +27%, BOSS Money +10%, net2phone +8%; calling -3%
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70             # small dividend + buybacks; part kept for growth
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess] small growing fintech/telecom mix; today ~19x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
