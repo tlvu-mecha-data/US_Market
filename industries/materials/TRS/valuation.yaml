@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TRS"
+name: "TriMas Corp"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small; ~$1.1B of cash after the aerospace sale whose use is open; Norris Cylinder problems; thin margins
+tailwind: headwind         # packaging study 2026-12-21: dispensing/closures neutral, overall packaging headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (continuing operations restated for the aerospace sale) and quarterly 2026; checked against TriMas Q3 2026 10-Q (aerospace sold Mar 16 2026 for ~$1,457.1M, net proceeds $1,242.5M after ~$194.5M tax, pre-tax gain $1,040.2M; cash $1,158.5M; $400M 4.125% notes due Apr 2029; revolver $250M undrawn; leases $39.3M; 35,285,062 shares Nov 12 2026) and Q3 2026 8-K exhibit 99.1 (segment profit, guidance $1.60-1.70 adjusted EPS, buybacks 2.23M shares $82.7M YTD, $67.3M authorization left), sec.gov stored copies; Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). History rows are Webull's restated continuing operations for revenue, with net income including discontinued operations; equity_end = Webull book value per share x diluted shares (rough). other_adjustments remove one-off gains and add back impairments [Inference]."
+
+market:
+  price: 38.16             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 35.7   # 35.29M outstanding Nov 12 2026 (10-Q cover) + ~0.4M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0.7
+  long_term_debt: 397.1    # $400M 4.125% notes due Apr 2029 (carrying)
+  lease_liabilities: 39.3  # $8.1M current + $31.2M noncurrent
+  cash: 1158.5             # Treasury bills and money-market funds earning ~3.9%
+  short_term_investments: 0
+  operating_cash_needed: 35   # ~5% of ~$700M sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 705.0, net_income: 83.3, dividends: 0, buybacks_net: 12.1, equity_end: 629, d_and_a: 44.0, capex: 25.1, maintenance_capex: 25, sbc: 0, interest_expense: 13.8, other_adjustments: -7}
+  - {year: 2019, revenue: 723.5, net_income: 98.6, dividends: 0, buybacks_net: 36.7, equity_end: 714, d_and_a: 43.5, capex: 29.7, maintenance_capex: 27, sbc: 0, interest_expense: 12.4, other_adjustments: -37}
+  - {year: 2020, revenue: 770.0, net_income: -79.8, dividends: 0, buybacks_net: 39.4, equity_end: 590, d_and_a: 49.8, capex: 40.5, maintenance_capex: 30, sbc: 0, interest_expense: 13.2, other_adjustments: 102}
+  - {year: 2021, revenue: 857.1, net_income: 57.3, dividends: 1.7, buybacks_net: 19.1, equity_end: 637, d_and_a: 53.5, capex: 45.1, maintenance_capex: 35, sbc: 0, interest_expense: 13.3, other_adjustments: 8}
+  - {year: 2022, revenue: 883.8, net_income: 66.2, dividends: 6.9, buybacks_net: 36.9, equity_end: 664, d_and_a: 53.2, capex: 46.0, maintenance_capex: 37, sbc: 0, interest_expense: 13.0, other_adjustments: -13}
+  - {year: 2023, revenue: 652.2, net_income: 40.4, dividends: 6.7, buybacks_net: 18.8, equity_end: 691, d_and_a: 57.6, capex: 54.2, maintenance_capex: 40, sbc: 0, interest_expense: 14.3, other_adjustments: 2}
+  - {year: 2024, revenue: 630.8, net_income: 24.3, dividends: 6.6, buybacks_net: 19.3, equity_end: 670, d_and_a: 64.9, capex: 51.0, maintenance_capex: 42, sbc: 0, interest_expense: 18.7, other_adjustments: 4}
+  - {year: 2025, revenue: 645.7, net_income: 120.1, dividends: 6.6, buybacks_net: 103.3, equity_end: 765, d_and_a: 57.0, capex: 48.4, maintenance_capex: 42, sbc: 0, interest_expense: 18.8, other_adjustments: -60}
+
+assumptions:
+  normalized_owner_earnings: 50    # UNLEVERED, continuing business only (packaging + Specialty Products), excluding
+                                   # interest income on the cash (the cash is counted separately). 2026 adjusted operating
+                                   # profit ~$55M (9M $41.2M + Q4 ~$14M; GAAP 9M $29.3M), with cost cuts still coming
+                                   # but realignment charges recurring; 25% tax ≈ $41M; + D&A ~$45M (9M: depreciation
+                                   # $27.2M, amortization $6.6M) - capex ~$30M (9M $20.2M) - working capital ~$5M ≈ $51M.
+                                   # Rounded down to $50M for the Norris Cylinder problems.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # 2026 sales guide +4-6%; Packaging +8.8% in Q3
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # small dividend ($0.16/share) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 14                   # [Guess] ~13.5x EV/OE today ex the cash
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

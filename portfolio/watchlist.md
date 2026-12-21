@@ -41,6 +41,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NFLX](../industries/media_entertainment/NFLX/research.md) | media_entertainment | tailwind | $63.07 | 2026-12-21 | $68.41 | **$47.89** | 31.7% above | 13.7% | 37.5% | 54.7% | EV/OE 22.9x | 2026-12-21 |
 |  | [SFM](../industries/retail/SFM/research.md) | retail | neutral | $47.36 | 2026-12-17 | $61.92 | **$35.58** | 33.1% above | 12.8% | 30.5% | 37.3% | EV/OE 12.7x | 2026-12-18 |
 |  | [COLM](../industries/apparel_luxury/COLM/research.md) | apparel_luxury | neutral | $67.15 | 2026-12-18 | $82.76 | **$50.23** | 33.7% above | 12.0% | 13.9% | — | EV/OE 12.6x | 2026-12-21 |
+|  | [TRS](../industries/materials/TRS/research.md) | materials | headwind | $38.16 | 2026-12-21 | $39.93 | **$27.95** | 36.5% above | 9.3% | 9.5% | — | EV/OE 13.5x | 2026-12-21 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $78.40 | 2026-12-18 | $84.64 | **$56.10** | 39.8% above | 11.3% | 11.7% | 31.7% | P/B 1.34x | 2026-12-19 |
 |  | [FFIN](../industries/banks/FFIN/research.md) | banks | neutral | $25.23 | 2026-12-18 | $23.91 | **$17.93** | 40.7% above | 12.3% | 14.7% | 8.0% | P/B 1.97x | 2026-12-19 |

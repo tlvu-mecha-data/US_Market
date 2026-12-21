@@ -2231,3 +2231,15 @@ Format:
 - Numbers: Webull, checked against the Q3 2026 8-K ex. 99.1; merger terms from DEFM14A and the 18 Nov 2026 vote 8-K (sec.gov).
 - Review on: merger close (research Patrick LCI with its first combined 10-K), or if the deal breaks.
 - Plain-English doc: https://claude.ai/artifact/TmMZEQ1xhx9aNXBUu4oW46
+
+## 2026-12-21 — TRS (TriMas) — Watch at $27.95 (Duet)
+
+- Decision: Watch, medium risk. Buy price $27.95 = intrinsic $39.93 less 30% (highest price for 20% a year $31.61).
+  Close $38.16 (2026-12-21); ~9.3%/yr expected.
+- Why: aerospace sold Mar 2026 (~$1.46B, net ~$1.24B); cash $1.16B vs $400M of 4.125% notes, so net cash ~$760M is ~56% of
+  market cap and the business left costs ~$676M (~13.5x unlevered OE ~$50M). Packaging (pumps, closures) growing with cost
+  cuts; Norris Cylinder weak. Fails the 20c test on the business left; the cash plan is open (buybacks $82.7M in 2026,
+  $67.3M authority left).
+- Numbers: Webull, checked against the Q3 2026 10-Q and 8-K exhibit 99.1 (sec.gov stored copies). FY2025 10-K TODO.
+- Review on: FY2026 results (~Feb 2027), any tender offer, special dividend or acquisition, or a price near $28.
+- Plain-English doc: https://claude.ai/artifact/BRFg35kQGrLjLyEbkCEyvM
