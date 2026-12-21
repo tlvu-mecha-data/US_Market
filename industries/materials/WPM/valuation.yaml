@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "WPM"
+name: "Wheaton Precious Metals Corp."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # rides gold and silver prices; depends on partner mines (Salobo, Penasquito, Antamina etc. [Reference])
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Streaming company: pays miners up front for the right to buy part of their gold/silver at a low fixed price. 'Capex' = new stream purchases (growth); depletion = using up existing streams. Q2 2026: ~$4.47B stream purchase funded partly with ~$2.0B new debt [Fact: Webull cash flow]; it includes a larger silver stream on Antamina (Peru) bought from BHP [Reference: Pulse2, Barchart]. Equity_end = book value per share x approx. shares [Inference]."
+
+market:
+  price: 134.14             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 454.2   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 1604
+  lease_liabilities: 0
+  cash: 146
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 203 # long-term equity investments (Webull)
+
+history:
+  - {year: 2016, revenue: 892, net_income: 195, dividends: 79, buybacks_net: -654, equity_end: 4935, d_and_a: 310, capex: 800, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 843, net_income: 58, dividends: 122, buybacks_net: -1, equity_end: 4893, d_and_a: 263, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 794, net_income: 427, dividends: 133, buybacks_net: -1, equity_end: 5168, d_and_a: 253, capex: 1117, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 861, net_income: 86, dividends: 130, buybacks_net: -37, equity_end: 5327, d_and_a: 259, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1096, net_income: 508, dividends: 167, buybacks_net: -22, equity_end: 5722, d_and_a: 246, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1202, net_income: 755, dividends: 218, buybacks_net: -8, equity_end: 6252, d_and_a: 257, capex: 521, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1065, net_income: 669, dividends: 237, buybacks_net: -10, equity_end: 6713, d_and_a: 234, capex: 152, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1016, net_income: 538, dividends: 265, buybacks_net: -12, equity_end: 6985, d_and_a: 216, capex: 664, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1285, net_income: 529, dividends: 279, buybacks_net: -13, equity_end: 7264, d_and_a: 248, capex: 628, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2315, net_income: 1472, dividends: 296, buybacks_net: -7, equity_end: 8690, d_and_a: 305, capex: 1341, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500 # UNLEVERED, mid-cycle (~$2,800 gold, ~$30 silver) [Guess on prices]: 2025 CFO $1.9B - depletion $0.3B
+                                  # (treated as the cost of replacing used-up streams) = $1.6B at ~$3,400 gold; ~20% lower prices take
+                                  # ~$0.45B off (costs per ounce are fixed) -> ~$1.15B; + ~$0.35B a year from the Q2 2026 $4.5B stream
+                                  # once producing [Inference] -> ~$1.5B. TTM to Q3 2026 at record prices: CFO $2.81B - depletion $0.41B = $2.4B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.07                # [Inference] new streams starting production; company targets sizable volume growth by 2030 [Reference]
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] streamers trade at premium multiples; less than today's ~40x
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
