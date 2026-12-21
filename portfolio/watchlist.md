@@ -81,6 +81,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SLGN](../industries/materials/SLGN/research.md) | materials | neutral | $37.42 | 2026-12-21 | $31.27 | **$21.89** | 70.9% above | 3.2% | 19.5% | -2.1% | EV/OE 16.1x | 2026-12-21 |
 |  | [ALV](../industries/autos/ALV/research.md) | autos | headwind | $117.09 | 2026-12-21 | $145.68 | **$68.43** | 71.1% above | 8.9% | 22.1% | 196.4% | EV/OE 12.8x | 2026-12-21 |
 |  | [ULTA](../industries/retail/ULTA/research.md) | retail | neutral | $620.21 | 2026-12-17 | $520.59 | **$362.02** | 71.3% above | 7.0% | 59.0% | — | EV/OE 22.0x | 2026-12-18 |
+|  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [GD](../industries/aerospace_defense/GD/research.md) | aerospace_defense | tailwind | $359.28 | 2026-12-17 | $304.91 | **$200.19** | 79.5% above | 6.2% | 18.9% | 23.4% | EV/OE 21.7x | 2026-12-18 |
 |  | [AMX](../industries/telecom_cable/AMX/research.md) | telecom_cable | headwind | $24.82 | 2026-12-21 | $34.40 | **$13.81** | 79.7% above | 9.5% | 29.0% | 19.9% | EV/OE 12.9x | 2026-12-21 |

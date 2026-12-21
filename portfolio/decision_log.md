@@ -2169,3 +2169,14 @@ Format:
   the FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Leases [Guess $200M] and founder ownership TODO.
 - Review on: FY2026 results (late Jan 2027), the Trivium closing (mid-2027), or a price near $22.
 - Plain-English doc: https://claude.ai/artifact/Gk2Ht2u3g86CnmQCZ6Rav1
+
+## 2026-12-21 — DORM (Dorman Products) — Watch at $74.22 (Duet)
+
+- Decision: Watch. Buy price $74.22 (20%-a-year price with a 14x exit; intrinsic $149 less 30% is $104). Price $128.40 (2026-12-21);
+  ~8%/yr expected (~10% if today's ~16x holds).
+- Why: steady aftermarket parts business growing with the aging car fleet (sales +13.6%/yr, EPS +17%/yr 2019-25), small net debt,
+  record buybacks. But an importer hit by tariffs (Q3 2026 GM 39.4% vs 44.4%), dependent on a few big retailers, inventory swings;
+  ROE ~14.5%; 20c test borderline fail (8-20c by window). ~16.2x ~$255M unlevered owner earnings.
+- Method: EV/owner earnings; growth 7% then 5%, ROIC 15% (53% payout), exit 14x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (~late Feb 2027), or a price near $75-85.
+- Plain-English doc: https://claude.ai/artifact/Fm5uQw8bjfUdQXexuffxow
