@@ -103,6 +103,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GS](../industries/asset_managers_brokers/GS/research.md) | asset_managers_brokers | neutral | $822.92 | 2026-12-18 | $592.20 | **$414.54** | 98.5% above | 4.6% | 13.3% | 33.1% | P/B 1.90x | 2026-12-19 |
 |  | [POOL](../industries/business_services/POOL/research.md) | business_services | neutral | $199.25 | 2026-12-17 | $156.52 | **$99.97** | 99.3% above | 6.0% | 55.8% | 5.1% | EV/OE 21.5x | 2026-12-18 |
 |  | [MS](../industries/asset_managers_brokers/MS/research.md) | asset_managers_brokers | neutral | $168.21 | 2026-12-18 | $120.25 | **$84.18** | 99.8% above | 4.4% | 12.8% | 16.6% | P/B 2.25x | 2026-12-19 |
+|  | [CMCSA](../industries/telecom_cable/CMCSA/research.md) | telecom_cable | headwind | $26.23 | 2026-12-21 | $35.37 | **$13.03** | 101.3% above | 10.6% | 16.6% | — | EV/OE 9.0x | 2026-12-21 |
 |  | [ELS](../industries/real_estate/ELS/research.md) | real_estate | neutral | $61.98 | 2026-12-21 | $41.96 | **$30.77** | 101.4% above | 7.2% | 23.3% | 29.8% | EV/OE 22.3x | 2026-12-21 |
 |  | [BX](../industries/asset_managers_brokers/BX/research.md) | asset_managers_brokers | neutral | $113.67 | 2026-12-18 | $86.57 | **$56.27** | 102.0% above | 6.8% | 40.5% | — | EV/OE 25.5x | 2026-12-19 |
 |  | [ISRG](../industries/medical_devices/ISRG/research.md) | medical_devices | tailwind | $410.22 | 2026-12-17 | $289.74 | **$202.82** | 102.3% above | 5.5% | 15.9% | 27.2% | EV/OE 43.2x | 2026-12-18 |

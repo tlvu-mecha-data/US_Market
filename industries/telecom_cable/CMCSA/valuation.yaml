@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CMCSA"
+name: "Comcast Corporation"
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US cable broadband company (Xfinity) plus NBCUniversal (networks, Peacock, studios, theme parks)
+                           # and Sky; broadband customers shrinking; debt $87.4B (~2.4x EBITDA); two spin-offs (Versant done Jan 2026,
+                           # NBCUniversal + Sky announced June 2026, ~mid-2027)
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); beancount.io analysis of Comcast Q3 2026 [Reference]; Boston Globe on the NBCUniversal/Sky spin-off plan (June 29, 2026) [Reference]; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Sky bought Oct 2018 (~$39B). Versant (cable networks) spun off Jan 2, 2026. 2025 net income includes ~$8.9B of gains (Hulu stake sale and similar) [Inference from 'unusual income']. Equity-method and other investments ($7.9B) treated as non-operating."
+
+market:
+  price: 26.23             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 3562   # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3560
+  long_term_debt: 83806
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 7596
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 138
+  non_operating_assets: 7860  # long-term investments (Webull)
+
+# history: Webull annual statements. Net income attributable to Comcast. buybacks_net positive = shares bought back.
+history:
+  - {year: 2016, revenue: 80736, net_income: 8678, dividends: 2601, buybacks_net: 5329, equity_end: 53943, d_and_a: 9426, capex: 10687, sbc: , interest_expense: 3034, other_adjustments: 0}
+  - {year: 2017, revenue: 85029, net_income: 22735, dividends: 2883, buybacks_net: 5435, equity_end: 68616, d_and_a: 9688, capex: 11155, sbc: , interest_expense: 2996, other_adjustments: 0}
+  - {year: 2018, revenue: 94507, net_income: 11731, dividends: 3352, buybacks_net: 5320, equity_end: 71613, d_and_a: 10676, capex: 11709, sbc: , interest_expense: 4093, other_adjustments: 0}
+  - {year: 2019, revenue: 108942, net_income: 13057, dividends: 3735, buybacks_net: 504, equity_end: 82726, d_and_a: 12953, capex: 12428, sbc: , interest_expense: 4416, other_adjustments: 0}
+  - {year: 2020, revenue: 103564, net_income: 10534, dividends: 4140, buybacks_net: 534, equity_end: 90323, d_and_a: 13100, capex: 11634, sbc: , interest_expense: 3687, other_adjustments: 0}
+  - {year: 2021, revenue: 116385, net_income: 14159, dividends: 4532, buybacks_net: 4672, equity_end: 96092, d_and_a: 13804, capex: 12057, sbc: , interest_expense: 1936, other_adjustments: 0}
+  - {year: 2022, revenue: 121427, net_income: 5370, dividends: 4741, buybacks_net: 13328, equity_end: 80943, d_and_a: 13821, capex: 13767, sbc: , interest_expense: 4753, other_adjustments: 0}
+  - {year: 2023, revenue: 121572, net_income: 15388, dividends: 4766, buybacks_net: 11291, equity_end: 82703, d_and_a: 14336, capex: 15540, sbc: , interest_expense: 3428, other_adjustments: 0}
+  - {year: 2024, revenue: 123731, net_income: 16192, dividends: 4814, buybacks_net: 9103, equity_end: 85561, d_and_a: 14801, capex: 15130, sbc: , interest_expense: 5127, other_adjustments: 0}
+  - {year: 2025, revenue: 123707, net_income: 19998, dividends: 4894, buybacks_net: 7155, equity_end: 96902, d_and_a: 16211, capex: 14408, sbc: , interest_expense: 5020, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 18500 # UNLEVERED. After the Versant spin-off: Q2+Q3 2026 free cash flow $8.8B (CFO $16.0B - capex $7.2B)
+                                   # -> ~$16.5B a year allowing for Q4's heavier capex; + after-tax interest (~$3.3B a year at the
+                                   # Q2-Q3 rate x 76% = $2.5B) -> ~$19.0B; rounded down to $18.5B. No big spectrum spending.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.0                  # [Inference] broadband customers falling (-144k in Q3 2026), broadband revenue -4.7%; wireless +15%,
+                                   # theme parks (Epic Universe 2025) and Peacock improving. Flat owner earnings for 5 years.
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 9                    # [Guess] shrinking cable business; about today's ~9x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
