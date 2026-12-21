@@ -1879,3 +1879,11 @@ Format:
   the 10-K.
 - Details: `industries/materials/_packaging.md`.
 - Plain-English doc: https://claude.ai/artifact/MynKR69pJ2u5oRLA4MtLRn
+
+## 2026-12-21 — MAR (Marriott): Watch, buy price $127 (Duet)
+
+- Decision: Watch. Intrinsic $182 (10% discount, 8%/5%/2.5% growth); 30% margin of safety (medium risk) → $127; 20%/yr price with 22x exit $154. Price $401.12 (close 2026-12-21), ~35x unlevered owner earnings (~$3.45B), ~2%/yr expected (~10% if the multiple holds).
+- Quality: equity negative, ROE not meaningful; return on assets ~10%, ROIC ~29%. 20c test fails: ~19c per share 2019-25, ~11c counting the extra ~$6.1B of debt spent on buybacks.
+- Why not now: price needs to fall ~68%; hotel fees are cyclical (2020 loss); $16.8B debt; buybacks at 25-40x earnings.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/MAR/research.md`.
+- Review on: Q4 2026 results (Feb 2027).

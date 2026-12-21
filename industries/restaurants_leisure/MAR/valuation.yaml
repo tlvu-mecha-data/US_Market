@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MAR"
+name: "Marriott International, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Fee-based hotel brand network (~30 brands, ~1.8m rooms [Reference]); fees follow room revenue, so profits
+                           # fall in recessions (2020 net loss). $16.8B debt (~3.4x EBITDA) and negative equity from buybacks.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Equity negative (-$5.1B at Q3 2026) from debt-funded buybacks, so ROE is meaningless; judged on return on assets, ROIC and the per-share retained earnings test. Revenue includes ~$20B of cost reimbursements passed through from hotel owners, so margins on reported revenue understate the fee business."
+
+market:
+  price: 401.12            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 261.2  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 409
+  long_term_debt: 16434
+  lease_liabilities: 0     # operating leases treated as rent: their cost is in net income
+  cash: 453
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Equity negative since 2023; ROE not meaningful.
+history:
+  - {year: 2016, revenue: 15407, net_income: 808, dividends: 374, buybacks_net: 534, equity_end: , d_and_a: 159, capex: 199, sbc: , interest_expense: 185, other_adjustments: 0}
+  - {year: 2017, revenue: 20452, net_income: 1459, dividends: 482, buybacks_net: 3007, equity_end: , d_and_a: 279, capex: 240, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 20758, net_income: 1907, dividends: 543, buybacks_net: 2846, equity_end: , d_and_a: 284, capex: 556, sbc: , interest_expense: 21, other_adjustments: 0}
+  - {year: 2019, revenue: 20972, net_income: 1273, dividends: 612, buybacks_net: 2253, equity_end: , d_and_a: 403, capex: 653, sbc: , interest_expense: 201, other_adjustments: 0}
+  - {year: 2020, revenue: 10571, net_income: -267, dividends: 156, buybacks_net: 150, equity_end: 430, d_and_a: 478, capex: 135, sbc: , interest_expense: 550, other_adjustments: 0}
+  - {year: 2021, revenue: 13857, net_income: 1099, dividends: 0, buybacks_net: -2, equity_end: 1414, d_and_a: 295, capex: 183, sbc: , interest_expense: 406, other_adjustments: 0}
+  - {year: 2022, revenue: 20773, net_income: 2358, dividends: 321, buybacks_net: 2566, equity_end: 576, d_and_a: 282, capex: 332, sbc: , interest_expense: 348, other_adjustments: 0}
+  - {year: 2023, revenue: 23713, net_income: 3083, dividends: 587, buybacks_net: 3924, equity_end: -682, d_and_a: 277, capex: 452, sbc: , interest_expense: 526, other_adjustments: 0}
+  - {year: 2024, revenue: 25100, net_income: 2375, dividends: 682, buybacks_net: 3689, equity_end: -2991, d_and_a: 492, capex: 750, sbc: , interest_expense: 647, other_adjustments: 0}
+  - {year: 2025, revenue: 26186, net_income: 2601, dividends: 718, buybacks_net: 3208, equity_end: -3800, d_and_a: 599, capex: 604, sbc: , interest_expense: 756, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3450   # UNLEVERED. 2026 adjusted EPS guide $12.07-12.14 [Fact: Q3 2026 8-K ex. 99.1] x ~262m shares
+                                    # = ~$3.17B net income (GAAP TTM is lower, $2,653m, because Q4 2025 earned only $445m).
+                                    # Add after-tax interest: ~$810m x (1-24%) = ~$615m -> ~$3.78B. Investment spending is guided
+                                    # $1.25-1.35B for 2026 [Fact: 8-K] vs D&A and contract amortisation ~$0.6B; we treat ~$0.35B of the
+                                    # gap (key money and contract costs needed to keep/renew hotels) as a recurring cost -> ~$3.45B.
+                                    # SBC already a cost in net income. Levered owner earnings ~$2.85B = ~$10.9/share.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08                  # [Fact: Q3 2026 8-K] net rooms +4.6%, 2026 RevPAR guide +4.5-5%, gross fees +14% in Q3;
+                                    # [Inference] fees ~+8%/yr in a normal economy; operating income only +3%/yr 2023->TTM; unlevered
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95                # [Fact pattern] dividends + buybacks > free cash flow, topped up with new debt
+  holding_years: 5
+  exit_ev_oe: 22                    # [Guess] well below today's ~37x; best hotel network, but cyclical
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
