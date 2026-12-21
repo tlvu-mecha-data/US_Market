@@ -1,0 +1,49 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "TDS"
+name: "Telephone and Data Systems, Inc."
+industry: "telecom_cable"
+type: operating
+status: too_hard
+too_hard_reason: "special situation, no steady owner earnings: TDS is now ~82% of Array (towers, spectrum being sold, wireless partnership stakes) plus TDS Telecom, whose fiber build costs ~$750M capex in 2026 against ~$290-310M adjusted EBITDA (burns ~$450M a year) [Fact: Q3 2026 release]. Value depends on Array asset sales and on returns from new fiber, which we cannot forecast. Common ROE negative 2022-25; 20-cent test fails."
+skip_valuation: "special situation: owner earnings negative during the fiber build; sum-of-parts cross-check in research.md"
+risk: high
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); TDS Q3 2026 earnings release via StockAnalysis (segment figures, guidance, parent cash, buybacks); Webull prices TDS and AD"
+notes: "Deep dive 2026-12-21 (Duet thread). UScellular wireless business sold to T-Mobile (closed 2025); remaining company renamed Array Digital Infrastructure (AD). TDS stake in Array ~82% inferred from Webull share counts (86.5M total, 15.2M public). Equity here is common equity (total shareholders' equity minus $1,074M preferred)."
+
+market:
+  price: 35.19              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 109.2   # Webull total shares (Q3 2026 balance sheet 109.24M)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 9
+  long_term_debt: 669       # nearly all Array ($673M); TDS parent debt ~$2M
+  lease_liabilities: 0
+  cash: 1635                # TDS parent (Corporate & Other) $1,399M
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 244    # book; Array public float at market ~$569M
+  non_operating_assets: 0
+
+# history: Webull. 2019 row: equity only (start-of-2020 equity). net_income = net income to common (after preferred dividends). equity_end = common equity
+# (total shareholders' equity minus $1,074M preferred from 2021). 2023-2025 revenue: UScellular shown as discontinued.
+history:
+  - {year: 2019, revenue: , net_income: , dividends: , buybacks_net: , equity_end: 4653, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 5225, net_income: 226, dividends: 78, buybacks_net: 37, equity_end: 4804, d_and_a: 909, capex: 1338, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5329, net_income: 117, dividends: 119, buybacks_net: 0, equity_end: 4853, d_and_a: 895, capex: 1131, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5413, net_income: -7, dividends: 151, buybacks_net: 83, equity_end: 4775, d_and_a: 929, capex: 1161, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1355, net_income: -569, dividends: 153, buybacks_net: 6, equity_end: 4128, d_and_a: 915, capex: 1211, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1297, net_income: -97, dividends: 104, buybacks_net: 54, equity_end: 4017, d_and_a: 943, capex: 884, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1228, net_income: -75, dividends: 88, buybacks_net: 129, equity_end: 3728, d_and_a: 352, capex: 391, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings:
+  discount_rate: 0.10
+  target_return: 0.20
+  margin_of_safety: 0.40
