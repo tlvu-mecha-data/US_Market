@@ -2280,3 +2280,12 @@ Format:
 - Numbers: Webull + HousingWire (Q4 FY2026, FY2027 outlook). Write-up `industries/homebuilders/DHI/research.md`.
 - Review on: Q1 FY2027 results (late Jan 2027).
 - Plain-English doc: https://claude.ai/artifact/1PJZLTj2FnogKyCcL4qp81
+
+## 2026-12-21 — Farm inputs industry study (Duet)
+
+- Wind: neutral. Fertilizer is a deep cycle; nitrogen profits are near a peak (Middle East supply cuts, ~35% of European
+  ammonia curtailed), crop protection is at a low (channel destocking, generics; FMC ~$672M Q3 charges), seeds are the best
+  business (Vylor, spun from Corteva Oct 1, 2026) and priced for it.
+- Picks (77a-77j, biggest first): VYLR, NTR, CF, MOS, ICL, CTVA, SMG, UAN, LXU, IPI. Too hard: FMC, AVD.
+- Rough screen: none near a 20% return; CTVA ~15% on adjusted EPS (PFAS suit by 15 states over the split), ICL ~10%.
+- Write-up `industries/materials/_farm_inputs.md`; doc https://claude.ai/artifact/2mc8Wu2TXZaTdyBHcVtCKq
