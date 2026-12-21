@@ -2615,3 +2615,10 @@ Format:
 - Quality: low-loss co-signed loans, federal PLUS caps add growth, huge buybacks; but profit leans on loan-sale gains and 20c fails (~12c).
 - Why not now: 2026 guidance cut twice, Q4 loan sale cancelled, CET1 down to 11.2%.
 - Numbers: Webull, checked against the Q3 2026 results release (SEC exhibit). Write-up `industries/consumer_finance/SLM/research.md`.
+
+## 2026-12-21 — FCFS (FirstCash): Watch, buy price $78.72 (Duet)
+
+- Decision: Watch. 20%/yr price $78.72 (unlevered OE ~$520m, growth 8% then 6%, exit 15x); intrinsic $176 less 30% = $123. Price $178.07 (close 2026-12-21), ~6%/yr expected; needs ~56% fall.
+- Quality: steady, counter-cyclical pawn business growing ~14% in loans; 20c borderline (~20c per share since 2017); ROE held down by deal goodwill.
+- Why not now: ~19x earnings; AFF shrinking; debt 2.7x EBITDA with another UK deal coming.
+- Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/consumer_finance/FCFS/research.md`.

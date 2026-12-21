@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FCFS"
+name: "FirstCash Holdings, Inc."
+industry: "consumer_finance"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Largest pawn operator (3,352 stores: US, Latin America, UK) plus AFF lease-to-own/retail finance;
+                           # pawn loans are small and backed by goods; Mexico (peso, rules) and AFF partner losses are the risks.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (finviz copy of the press release); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Pawn loans are treated as operating assets (like inventory), so debt counts in EV. 2016 merged with Cash America (all stock); 2021 bought AFF/American First Finance; 2025 bought H&T (UK); Ramsdens (UK) pending. equity_end left blank (Webull ROE quoted in research.md). SBC is inside GAAP profit."
+
+market:
+  price: 178.07            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 43.34  # Q3 2026 diluted average (Webull); 42.89m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2447
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 203
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 1088, net_income: 60, dividends: 20, buybacks_net: 0, equity_end: , d_and_a: 32, capex: 20, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2017, revenue: 1780, net_income: 144, dividends: 37, buybacks_net: 91, equity_end: , d_and_a: 55, capex: 26, sbc: , interest_expense: 22, other_adjustments: 0}
+  - {year: 2018, revenue: 1781, net_income: 153, dividends: 41, buybacks_net: 273, equity_end: , d_and_a: 43, capex: 36, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2019, revenue: 1864, net_income: 165, dividends: 44, buybacks_net: 116, equity_end: , d_and_a: 42, capex: 119, sbc: , interest_expense: 33, other_adjustments: 0}
+  - {year: 2020, revenue: 1631, net_income: 107, dividends: 45, buybacks_net: 106, equity_end: , d_and_a: 42, capex: 83, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2021, revenue: 1699, net_income: 125, dividends: 48, buybacks_net: 49, equity_end: , d_and_a: 46, capex: 122, sbc: , interest_expense: 32, other_adjustments: 0}
+  - {year: 2022, revenue: 2729, net_income: 253, dividends: 60, buybacks_net: 158, equity_end: , d_and_a: 104, capex: 118, sbc: , interest_expense: 69, other_adjustments: 0}
+  - {year: 2023, revenue: 3152, net_income: 219, dividends: 62, buybacks_net: 114, equity_end: , d_and_a: 109, capex: 131, sbc: , interest_expense: 92, other_adjustments: 0}
+  - {year: 2024, revenue: 3389, net_income: 259, dividends: 66, buybacks_net: 85, equity_end: , d_and_a: 105, capex: 154, sbc: , interest_expense: 103, other_adjustments: 0}
+  - {year: 2025, revenue: 3661, net_income: 330, dividends: 71, buybacks_net: 116, equity_end: , d_and_a: 112, capex: 117, sbc: , interest_expense: 118, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 520    # UNLEVERED. TTM net income $406m (4 quarters, Webull). Add after-tax interest: TTM ~$142m x (1-26%) = ~$105m.
+                                    # D&A ~$128m vs maintenance capex ~$100m [Inference: part of capex buys store real estate] -> +~$10-30m.
+                                    # SBC already a cost. Growth in pawn loans is treated as growth investment, not owner earnings.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.08                  # [Fact: Q3 2026 release] pawn receivables +14% (US +14%, Latam +19% in USD, UK +14%), adj. EPS +19%;
+                                    # AFF shrinking (net revenue -20%); [Inference] 8% blended
+  growth_6_10: 0.06
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # [Fact] dividend $1.84/yr (~20% of EPS) + buybacks $250m in 9M 2026
+  holding_years: 5
+  exit_ev_oe: 15                    # [Guess] steady, counter-cyclical, but leveraged 2.7x EBITDA and exposed to Mexico
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
