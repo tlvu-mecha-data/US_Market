@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "FCX"
+name: "Freeport-McMoRan Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # copper price taker; Indonesia (PT-FI 48.76% owned by Indonesian state), Peru; Grasberg mud rush Sept 2025
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Kitco/Nasdaq on Grasberg [Reference]; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Owner earnings are FCX's share only (partners own ~49% of PT-FI and ~46% of Cerro Verde [Reference]); minority interest set to 0 so it is not counted twice. Equity_end = book value per share x approx. shares [Inference]."
+
+market:
+  price: 51.53              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1435    # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1680
+  long_term_debt: 7718
+  lease_liabilities: 0
+  cash: 4335
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0      # book $12.6B left out: owner earnings below are FCX's share
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 14830, net_income: -4157, dividends: 6, buybacks_net: -1515, equity_end: 6050, d_and_a: 2610, capex: 2813, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 16403, net_income: 1813, dividends: 2, buybacks_net: 0, equity_end: 7970, d_and_a: 1714, capex: 1410, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 18628, net_income: 2598, dividends: 218, buybacks_net: 0, equity_end: 9800, d_and_a: 1754, capex: 1971, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 14402, net_income: -239, dividends: 291, buybacks_net: 0, equity_end: 9300, d_and_a: 1412, capex: 2652, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 14198, net_income: 596, dividends: 73, buybacks_net: 0, equity_end: 10150, d_and_a: 1528, capex: 1961, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 22845, net_income: 4299, dividends: 331, buybacks_net: 278, equity_end: 14070, d_and_a: 1998, capex: 2115, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 22780, net_income: 3461, dividends: 866, buybacks_net: 1222, equity_end: 15590, d_and_a: 2019, capex: 3315, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 22855, net_income: 1842, dividends: 863, buybacks_net: -47, equity_end: 16680, d_and_a: 2068, capex: 4624, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 25455, net_income: 1883, dividends: 865, buybacks_net: 30, equity_end: 17580, d_and_a: 2241, capex: 4433, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 25915, net_income: 2197, dividends: 865, buybacks_net: 95, equity_end: 18900, d_and_a: 2244, capex: 3987, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2400 # UNLEVERED, FCX share [Inference]: operating profit averaged ~$7.0B (2021-25) x (1 - ~35% tax) = $4.55B
+                                  # + D&A $2.2B - sustaining capex ~$2.7B (total capex ~$4B incl. growth and the Indonesian smelter)
+                                  # = ~$4.05B for the whole group; FCX keeps ~55-60% after partners -> ~$2.3-2.4B.
+                                  # Check: free cash flow (all owners) 2024 $2.7B, 2025 $1.6B (Grasberg), TTM Q3 2026 $2.6B [Fact: Webull].
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.35
+  growth_1_5: 0.05                # [Inference] Grasberg back to full output, copper demand from power grids and data centres
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 15                  # [Guess] copper miners trade above iron ore and gold
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
