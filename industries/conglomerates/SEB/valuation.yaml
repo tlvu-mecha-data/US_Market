@@ -1,0 +1,38 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+ticker: SEB
+name: Seaboard Corporation
+industry: conglomerates
+type: financial            # valued on book value and sustainable ROE (holding-company style), not EV/OE
+status: watch
+too_hard_reason: ''
+risk: high                 # commodity pork/grain/sugar, tax-credit-driven liquid fuels, ~74% family control, ~248k public shares; MOS 40%
+tailwind: neutral
+updated: '2026-12-21'
+source: 'Webull annual statements FY2016-FY2025 and Q3 2026 (quarter to 3 Oct 2026); FY2025 10-K Items 1, 1A, 5 (sec.gov); Webull close 2026-12-21'
+notes: '[Fact] Q3 2026: equity 5,513, 957,790 shares, BVPS ~$5,756; debt 1,680 vs cash and short-term investments 1,472 plus long-term investments 980. TTM net income 553 (incl. ~$122M Q4 2025 tax benefit). [Inference] normal ROE ~7.5% (avg 7.7% 2017-25 on start equity, range 0-15%).'
+market:
+  price: 3532.51
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 0.95779
+history:
+- {year: 2016, revenue: 5379, net_income: 312, dividends: 14, buybacks_net: null, equity_end: 3162}
+- {year: 2017, revenue: 5809, net_income: 247, dividends: 7, buybacks_net: null, equity_end: 3397}
+- {year: 2018, revenue: 6583, net_income: 3, dividends: 7, buybacks_net: null, equity_end: 3318}
+- {year: 2019, revenue: 6840, net_income: 287, dividends: 10, buybacks_net: null, equity_end: 3591}
+- {year: 2020, revenue: 7126, net_income: 283, dividends: 10, buybacks_net: null, equity_end: 3817}
+- {year: 2021, revenue: 9229, net_income: 570, dividends: 10, buybacks_net: null, equity_end: 4416}
+- {year: 2022, revenue: 11243, net_income: 580, dividends: 13, buybacks_net: null, equity_end: 4996}
+- {year: 2023, revenue: 9562, net_income: 226, dividends: 10, buybacks_net: 598, equity_end: 4616}
+- {year: 2024, revenue: 9100, net_income: 88, dividends: 9, buybacks_net: null, equity_end: 4729}
+- {year: 2025, revenue: 9746, net_income: 496, dividends: 9, buybacks_net: null, equity_end: 5212}
+financial:
+  bvps: 5756.0
+  sustainable_roe: 0.075
+  retention: 0.97          # $9/yr dividend on ~$430 normal EPS
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 0.65            # ~ Gordon fair P/B at 7.5% ROE; history 0.6-0.9x
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.40

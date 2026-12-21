@@ -1964,3 +1964,11 @@ Format:
   exit 7x, MOS 35% (high risk). Webull FY2019-25 + Q3 2026 8-K.
 - Review on: Q4 2026 results (~late Jan 2027), or a price near $55-65.
 - Plain-English doc: https://claude.ai/artifact/RdK9RxbpvHYeszP5JsJvkW
+## 2026-12-21 — SEB (Seaboard): Watch, buy price $2,180 (Duet)
+
+- Decision: Watch. Intrinsic $3,700 (fair P/B 0.64x at 7.5% normal ROE, 10% discount); 40% MOS (high risk) → $2,220; 20%/yr price (5 yrs, exit 0.65x book) $2,180. Price $3,532.51 (0.61x book).
+- Quality: ROE 7.7% avg 2017-25 (0-15%); 20c test fails (~9c); thin operating margins; profit leans on investment income and fuel tax credits. Strong balance sheet (net cash with investments); Bresky family ~74%.
+- Why not now: the low P/B is fair for a business earning below its cost of capital; needs a ~38% fall.
+- Numbers: Webull, business facts from FY2025 10-K. Write-up `industries/conglomerates/SEB/research.md`.
+- Review on: FY2026 10-K (Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/6yFHM7owXbGE2bASiuVmv5
