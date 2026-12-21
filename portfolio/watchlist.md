@@ -126,6 +126,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ORLY](../industries/retail/ORLY/research.md) | retail | neutral | $87.10 | 2026-12-17 | $56.67 | **$39.67** | 119.6% above | 4.0% | 529.9% | — | EV/OE 27.1x | 2026-12-18 |
 |  | [DXCM](../industries/medical_devices/DXCM/research.md) | medical_devices | tailwind | $79.50 | 2026-12-17 | $59.61 | **$35.76** | 122.3% above | 2.0% | 24.3% | 87.7% | EV/OE 31.3x | 2026-12-18 |
 |  | [TRV](../industries/insurance/TRV/research.md) | insurance | neutral | $377.51 | 2026-12-17 | $242.45 | **$169.71** | 122.4% above | 1.3% | 15.8% | 28.2% | P/B 2.67x | 2026-12-18 |
+|  | [BCPC](../industries/materials/BCPC/research.md) | materials | neutral | $162.51 | 2026-12-18 | $112.02 | **$72.75** | 123.4% above | 5.4% | 12.2% | 18.9% | EV/OE 27.1x | 2026-12-21 |
 |  | [SCI](../industries/business_services/SCI/research.md) | business_services | neutral | $72.58 | 2026-12-17 | $63.57 | **$32.49** | 123.4% above | 8.4% | 34.7% | — | EV/OE 18.6x | 2026-12-18 |
 |  | [UTMD](../industries/medical_devices/UTMD/research.md) | medical_devices | neutral | $69.59 | 2026-12-17 | $47.90 | **$31.13** | 123.5% above | -3.5% | 12.9% | 2.8% | EV/OE 16.1x | 2026-12-18 |
 |  | [QSR](../industries/restaurants_leisure/QSR/research.md) | restaurants_leisure | neutral | $78.68 | 2026-12-18 | $54.10 | **$35.16** | 123.8% above | 7.6% | 33.5% | — | EV/OE 23.1x | 2026-12-21 |
@@ -269,6 +270,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DHR](../industries/life_science_tools/DHR/research.md) | life_science_tools | neutral | $233.17 | 2026-12-18 | $69.84 | **$47.64** | 389.5% above | -7.2% | 11.2% | -0.2% | EV/OE 45.3x | 2026-12-21 |
 |  | [MU](../industries/semiconductors/MU/research.md) | semiconductors | tailwind | $859.81 | 2026-12-17 | $305.01 | **$156.17** | 450.6% above | -23.2% | 37.1% | 383.9% | EV/OE 60.0x | 2026-12-18 |
 |  | [CSX](../industries/transportation/CSX/research.md) | transportation | neutral | $47.20 | 2026-12-17 | $16.18 | **$7.88** | 498.8% above | -6.0% | 28.2% | — | EV/OE 40.4x | 2026-12-18 |
+|  | [FTDR](../industries/business_services/FTDR/research.md) | business_services | neutral | $88.46 | 2026-12-21 | $65.17 | **$39.50** | 124.0% above | 3.0% | n/m | 19% (fails, 13-19c per share) | EV/OE 20.7x | 2026-12-21 |
 
 ### Held or tracked without a buy price
 
