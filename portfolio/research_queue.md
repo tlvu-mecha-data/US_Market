@@ -224,7 +224,17 @@ below are free for whichever worker runs out first (rule 5).
 | 72h | SON | materials | headwind | Duet | to do | From packaging study: Mid: metal food cans (Eviosys) + paper tubes; ~10x normal EPS, 2026 guide cut, new CEO Jan 2027; rough ~10%/yr | 2026-12-21 |
 | 72i | TRS | materials | headwind | Duet | to do | From packaging study: Small: dispensers/closures; ~$1.16B cash vs ~$1.36B market cap after aerospace sale; capital allocation is the question | 2026-12-21 |
 | 72j | KRT | materials | headwind | Duet | to do | From packaging study: Small grower: foodservice disposables, ROE ~20%, new Gosh account from 2027, tariff exposure; rough ~7.5%/yr | 2026-12-21 |
-| 73 | (industry study) | autos: carmakers, trucks and auto parts (incl. RV makers and suppliers); auto dealers and parts retailers stay with retail | headwind | Duet | in progress | Claimed 2026-12-21 by Duet (next unowned industry) | 2026-12-21 |
+| 73 | ~~(industry study)~~ | autos: carmakers, trucks and auto parts (incl. RV makers and suppliers); auto dealers and parts retailers stay with retail | headwind | Duet | done | Done 2026-12-21: study in industries/autos/_study_autos.md. Hard, headwind industry (EV write-offs, tariffs to 2028, China); best niches trade 10-37x; nothing at 20%/yr; closest GNTX, TM, ALV (~12-13%/yr). Left out F, STLA, HMC, TSLA (too hard), low-margin suppliers, RV/powersports in slump, BLBD (FY27 profit halving); FSS done in machinery | 2026-12-21 |
+| 73a | TM | autos | headwind | Duet | to do | From autos study: rough buy ~$118 vs $217.56; world's largest carmaker, ~10x, yen/tariffs, Toyota Industries buy-out | 2026-12-21 |
+| 73b | RACE | autos | headwind | Duet | to do | From autos study: rough buy ~$120 vs $404.47; best business, 37x | 2026-12-21 |
+| 73c | GM | autos | headwind | Duet | to do | From autos study: rough buy ~$39 vs $91.43; best of US big three, EV write-offs, buybacks | 2026-12-21 |
+| 73d | PCAR | autos | headwind | Duet | to do | From autos study: rough buy ~$44 vs $103.51; best truck maker, value on normal years (EPS $8.76 2023 -> $4.51 2025) | 2026-12-21 |
+| 73e | ALV | autos | headwind | Duet | to do | From autos study: rough buy ~$57 vs $117.09; airbag/seatbelt leader, 14x | 2026-12-21 |
+| 73f | ALSN | autos | headwind | Duet | to do | From autos study: rough buy ~$47 vs $121.36; truck transmissions, Dana off-highway deal Jan 2026 ($2.7B, debt) | 2026-12-21 |
+| 73g | GNTX | autos | headwind | Duet | to do | From autos study: rough buy ~$11 vs $19.60; small-mid, auto-dimming mirrors, no debt, 10.5x, EPS flat | 2026-12-21 |
+| 73h | DORM | autos | headwind | Duet | to do | From autos study: rough buy ~$56 vs $128.40; small-mid, aftermarket parts, EPS +15%/yr | 2026-12-21 |
+| 73i | ATMU | autos | headwind | Duet | to do | From autos study: rough buy ~$19 vs $51.95; small-mid, Fleetguard filters spun off from Cummins 2023 | 2026-12-21 |
+| 73j | LCII | autos | headwind | Duet | to do | From autos study: rough buy ~$47 vs $95.69; small-mid, RV components, very cyclical, 4.8% yield | 2026-12-21 |
 | 74 | (industry study) | conglomerates: diversified holding and industrial companies (BRK, HON, MMM, GE-style groups, Loews, Icahn, small holding companies) | neutral | Duet | in progress | Claimed 2026-12-21 by Duet; picks will be added below | 2026-12-21 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |

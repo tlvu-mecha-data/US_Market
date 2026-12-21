@@ -1,7 +1,7 @@
 # Industry: Autos and parts
 
 Wind: headwind  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-17
+Updated: 2026-12-21
 Valuation type: Operating (EV / owner earnings)
 
 > Why headwind: Costly shift to electric cars, tariffs, unions and Chinese competition. Dealers and parts retailers differ. [Guess: first pass, confirm in the industry analysis]
@@ -31,6 +31,11 @@ Source: SEC EDGAR 10-K data (write the date you pulled it).
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 ## 4. Verdict: who is the best business here and why
+
+Industry study done 2026-12-21 (Duet): `_study_autos.md`. Headwind confirmed (EV write-offs ~$52B at the big three, Section 232
+tariffs to 2028, Chinese exports). Best businesses: Ferrari (brand), Toyota (cost), PACCAR (premium trucks, parts, finance),
+Autoliv, Gentex and Allison (dominant niches), Dorman (aftermarket). Nothing at a 20%/yr price; closest Gentex, Toyota, Autoliv
+(~12-13%/yr on simple math). Deep dives queued: TM, RACE, GM, PCAR, ALV, ALSN, GNTX, DORM, ATMU, LCII (backups STRT, OSK).
 
 ## 5. Companies in this folder
 
