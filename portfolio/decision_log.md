@@ -1705,3 +1705,16 @@ Format:
 - 20-cent test per share: ~21c (2020 base), ~18c (2021 base) — borderline; company-level 68c because buybacks count as paid out.
 - Risks: margins falling in 2026 (Q3 op margin 13.7% vs 15.9%), 2025 traffic -3.2%, Aug 2026 jalapeno salmonella outbreak, buybacks at high prices halved cash.
 - Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/CMG/research.md`.
+
+## 2026-12-21 — HWKN (Hawkins) — Watch at $57 (Duet)
+
+- Decision: Watch. Buy price $57 (20%-a-year price with a 22x exit; intrinsic $85 less 30% is $59). Close $143.14 (2026-12-18);
+  ~1.6%/yr expected (~9% if today's ~33x multiple holds).
+- Why: local water-treatment chemical distributor (~50% of sales, 56% of profit), route density and depots, ROE 18-22% on
+  start-of-year equity, light debt (1.2x EBITDA), dividend 41 years; NI +15%/yr FY2017-26 via bolt-on deals. But ~33x owner
+  earnings ($97M), FY2026 deals ($167M, debt $149M to $244M) cut GAAP EPS 3%, food/nutrition profit -17% on price competition.
+  20c test fails narrowly: 19c (tool), ~15c per share, ~14c on capital added; ~19-20c over nine years.
+- Method: EV/owner earnings; growth 9% then 6%, payout 35%, exit 22x, MOS 30% (medium risk). Numbers from Webull, checked
+  against the FY2026 and Q2 FY2027 releases (8-K ex. 99.1, sec.gov). 10-K risk/legal sections, leases, earnouts TODO.
+- Review on: FY2027 results (~mid-May 2027), or a price near $60-80.
+- Plain-English doc: https://claude.ai/artifact/RnZn8bdTRT8WWPgfa1afTt

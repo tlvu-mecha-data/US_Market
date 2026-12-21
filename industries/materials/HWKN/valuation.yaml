@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HWKN"
+name: "Hawkins, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small distributor/blender of commodity chemicals; growth leans on debt-funded bolt-on buys; food/nutrition segment under price pressure
+tailwind: neutral          # folder call is headwind (commodity chemicals); water treatment (municipal, ~53% of sales) is steady with rising rules
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (year ends late March/early April) and quarterly Q3 FY2026-Q2 FY2027; checked against Hawkins' FY2026 Q4 release (8-K ex. 99.1, May 2026) and Q2 FY2027 release (8-K ex. 99.1, Oct 26 2026, sec.gov archive); Webull close 2026-12-18"
+notes: "Deep dive 2026-12-21 (Duet thread). 2-for-1 split March 2021; Webull share counts before FY2020 look double-adjusted, so pre-FY2020 per-share figures use NI / ~21.2M shares. FY2018 includes a $39M impairment and a tax-reform gain."
+
+market:
+  price: 143.14            # Webull close 2026-12-18 (pre_close in the 2026-12-21 snapshot); ~$143.5 midday 2026-12-21
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 20.8   # Q2 FY2027 diluted average 20.78M; 20.67M outstanding
+
+balance_sheet:
+  period: "Q2 FY2027 (27 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 229
+  lease_liabilities: 30    # [Guess] operating leases, not split out by Webull; TODO check 10-Q lease note
+  cash: 7
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements, fiscal years end late March. buybacks_net = net stock repurchased.
+# maintenance_capex = our estimate (~depreciation; D&A less amortization of bought intangibles) [Guess].
+history:
+  - {year: 2017, revenue: 484, net_income: 22.6, dividends: 8.7, buybacks_net: 0, equity_end: 0, d_and_a: 24, capex: 20, maintenance_capex: 18, sbc: 0, interest_expense: 2.6, other_adjustments: 0}
+  - {year: 2020, revenue: 540, net_income: 28.4, dividends: 9.8, buybacks_net: 4.5, equity_end: 233.5, d_and_a: 21.6, capex: 24.5, maintenance_capex: 18, sbc: 0, interest_expense: 2.5, other_adjustments: 0}
+  - {year: 2021, revenue: 597, net_income: 41.0, dividends: 10.0, buybacks_net: 2.6, equity_end: 265.2, d_and_a: 22.7, capex: 20.8, maintenance_capex: 19, sbc: 0, interest_expense: 1.5, other_adjustments: 0}
+  - {year: 2022, revenue: 775, net_income: 51.5, dividends: 11.1, buybacks_net: 6.8, equity_end: 302.6, d_and_a: 24.1, capex: 28.5, maintenance_capex: 20, sbc: 0, interest_expense: 1.4, other_adjustments: 0}
+  - {year: 2023, revenue: 935, net_income: 60.0, dividends: 12.0, buybacks_net: 4.5, equity_end: 350.0, d_and_a: 27.4, capex: 48.3, maintenance_capex: 22, sbc: 0, interest_expense: 5.2, other_adjustments: 0}
+  - {year: 2024, revenue: 919, net_income: 75.4, dividends: 13.2, buybacks_net: 9.0, equity_end: 406.0, d_and_a: 31.8, capex: 40.2, maintenance_capex: 25, sbc: 0, interest_expense: 4.3, other_adjustments: 0}
+  - {year: 2025, revenue: 974, net_income: 84.3, dividends: 14.6, buybacks_net: 18.0, equity_end: 460.3, d_and_a: 39.9, capex: 41.1, maintenance_capex: 30, sbc: 0, interest_expense: 5.4, other_adjustments: 0}
+  - {year: 2026, revenue: 1084, net_income: 81.5, dividends: 15.7, buybacks_net: -3.0, equity_end: 534.0, d_and_a: 52.5, capex: 58.2, maintenance_capex: 38, sbc: 0, interest_expense: 13.5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 97    # LEVERED (after interest). TTM to Sep 2026: NI $85.8M + D&A $55.2M
+                                   # - maintenance capex ~$42M (~depreciation; TTM capex $56M includes growth plants)
+                                   # - working capital growth ~$5M = ~$94M. FY2027 run rate: H1 EPS $2.69, mgmt says H2 like H1
+                                   # trends (prior H2 $1.43 had ~$6M one-off SG&A help) -> FY27 EPS ~$4.25 (~$88M NI)
+                                   # + ~$13M after-tax amortization of bought intangibles - small capex gap = ~$97-100M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.09                 # [Guess] NI +15%/yr FY2017-26 incl. bolt-on buys (sales +9.4%/yr); organic ~4-6% + deals funded partly by debt
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.35               # dividends ~19% of NI + buybacks ~$19M/yr recently; the rest goes to bolt-on deals and plants
+  holding_years: 5
+  exit_ev_oe: 22                   # [Guess] P/E ~15-20x before 2021, 25-37x since; 22x middle ground
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

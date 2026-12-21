@@ -162,6 +162,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NEE](../industries/utilities/NEE/research.md) | utilities | tailwind | $81.33 | 2026-12-17 | $50.02 | **$32.51** | 150.1% above | 3.7% | 13.6% | 28.6% | P/B 2.77x | 2026-12-18 |
 |  | [BLK](../industries/asset_managers_brokers/BLK/research.md) | asset_managers_brokers | neutral | $1,106.31 | 2026-12-18 | $640.66 | **$442.08** | 150.3% above | -0.9% | 14.1% | 16.0% | EV/OE 31.5x | 2026-12-19 |
 |  | [TT](../industries/building_construction/TT/research.md) | building_construction | tailwind | $389.80 | 2026-12-17 | $223.85 | **$155.66** | 150.4% above | -0.6% | 31.9% | 162.8% | EV/OE 29.8x | 2026-12-18 |
+|  | [HWKN](../industries/materials/HWKN/research.md) | materials | neutral | $143.14 | 2026-12-18 | $84.67 | **$57.16** | 150.4% above | 1.6% | 19.9% | 19.2% | EV/OE 33.4x | 2026-12-21 |
 |  | [CTAS](../industries/business_services/CTAS/research.md) | business_services | neutral | $223.62 | 2026-12-21 | $128.52 | **$89.29** | 150.4% above | -0.6% | 39.9% | 111.3% | EV/OE 41.1x | 2026-12-21 |
 |  | [ROL](../industries/business_services/ROL/research.md) | business_services | neutral | $38.06 | 2026-12-21 | $22.06 | **$15.07** | 152.6% above | -0.3% | 37.1% | 65.3% | EV/OE 32.3x | 2026-12-21 |
 |  | [ABBV](../industries/pharma_biotech/ABBV/research.md) | pharma_biotech | neutral | $285.17 | 2026-12-18 | $216.08 | **$112.85** | 152.7% above | 1.5% | 72.3% | — | EV/OE 22.2x | 2026-12-21 |
