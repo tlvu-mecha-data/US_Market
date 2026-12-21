@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LXU"
+name: "LSB Industries Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # losses in 2018-20 and 2024; 2021 recapitalization (preferred exchanged, share count ~doubled); reliability problems at its plants
+tailwind: neutral          # farm inputs study 2026-12-21
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet (debt $442M, cash $37.7M + short-term investments $165.8M, 72.0M shares); Q3 2026 call (adj. EBITDA $62M +55%; El Dorado CCS fully owned, $25-30M a year of earnings for 12 years; possible ~100kt ammonia expansion by 2029 for $105-120M, +$20-25M EBITDA; net leverage ~1.1x) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read (TODO)"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares (rough; 2021 share count after the preferred exchange estimated ~89M [Guess]). Net income to common in 2018-21 was lower than shown because of preferred dividends and the 2021 exchange [Fact: Webull net_income_adjustments]."
+
+market:
+  price: 9.95              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 72.4
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0.9
+  long_term_debt: 434.9
+  lease_liabilities: 6.3
+  cash: 37.7
+  short_term_investments: 165.8
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 378, net_income: -72, dividends: 3, buybacks_net: 0, equity_end: 523, d_and_a: 73, capex: 37, maintenance_capex: 40, sbc: 0, interest_expense: 36, other_adjustments: 0}
+  - {year: 2019, revenue: 365, net_income: -63, dividends: 0, buybacks_net: 0, equity_end: 462, d_and_a: 70, capex: 36, maintenance_capex: 40, sbc: 0, interest_expense: 42, other_adjustments: 0}
+  - {year: 2020, revenue: 351, net_income: -62, dividends: 0, buybacks_net: 0, equity_end: 407, d_and_a: 71, capex: 30, maintenance_capex: 40, sbc: 0, interest_expense: 46, other_adjustments: 0}
+  - {year: 2021, revenue: 556, net_income: 44, dividends: 2, buybacks_net: 0, equity_end: 457, d_and_a: 70, capex: 35, maintenance_capex: 45, sbc: 0, interest_expense: 44, other_adjustments: 8}
+  - {year: 2022, revenue: 902, net_income: 230, dividends: 0, buybacks_net: 175, equity_end: 581, d_and_a: 68, capex: 46, maintenance_capex: 50, sbc: 0, interest_expense: 42, other_adjustments: 0}
+  - {year: 2023, revenue: 594, net_income: 28, dividends: 0, buybacks_net: 28, equity_end: 528, d_and_a: 69, capex: 68, maintenance_capex: 60, sbc: 0, interest_expense: 43, other_adjustments: -5}
+  - {year: 2024, revenue: 522, net_income: -19, dividends: 0, buybacks_net: 12, equity_end: 494, d_and_a: 74, capex: 92, maintenance_capex: 70, sbc: 0, interest_expense: 34, other_adjustments: 7}
+  - {year: 2025, revenue: 615, net_income: 25, dividends: 0, buybacks_net: 2, equity_end: 525, d_and_a: 82, capex: 77, maintenance_capex: 70, sbc: 0, interest_expense: 30, other_adjustments: 10}
+
+assumptions:
+  normalized_owner_earnings: 72    # UNLEVERED, mid-cycle. Normal net income ~$40M (~$0.55 a share; 2021-25 GAAP to common
+                                   # averaged ~$62M with the 2022 peak, ~$20M without it; TTM EPS ~$0.63 with firm 2026 prices).
+                                   # OE = $40M + D&A ~$82M - sustaining capex ~$70M (plant reliability spending) - WC ~$3M ≈
+                                   # $49M; + after-tax interest ~$23M ≈ $72M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05                 # CCS earnings $25-30M/yr once running; possible expansion +$20-25M EBITDA by 2029
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # no dividend; buybacks and debt paydown
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess] small nitrogen and industrial chemicals
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

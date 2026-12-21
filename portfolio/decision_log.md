@@ -2550,3 +2550,14 @@ Format:
 - Method: EV/owner earnings (leases excluded, rent in costs); growth 5% then 4%, 80% paid out, exit 12x, MOS 35%. Webull + Q3 2026 8-K.
 - Review on: FY2026 10-K (Feb 2027); buy below ~$31.
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+
+## 2026-12-21 — LXU (LSB Industries) — Watch at $3.09 (Duet)
+
+- Decision: Watch, high risk. Buy price $3.09 = highest price for 20% a year (5% growth, 10x exit); intrinsic $10.67 less
+  40% = $6.40. Close $9.95 (2026-12-21); ~13.7x mid-cycle unlevered OE (~$72M); ~2.9%/yr expected.
+- Why: small nitrogen and industrial chemicals maker; better balance sheet now (net leverage ~1.1x) and an El Dorado CCS
+  project ($25-30M/yr for 12 years) plus a possible expansion, but losses in 2018-20 and 2024, outage-prone plants and heavy
+  2021 dilution; 20c fails.
+- Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO.
+- Review on: FY2026 results (Feb 2027), the CCS permit, or a price near $6.40.
+- Plain-English doc: to follow (daily document limit reached 2026-12-21).
