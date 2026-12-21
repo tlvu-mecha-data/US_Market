@@ -141,6 +141,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FERG](../industries/business_services/FERG/research.md) | business_services | neutral | $239.01 | 2026-12-17 | $174.84 | **$111.45** | 114.5% above | 4.4% | 36.8% | — | EV/OE 24.3x | 2026-12-21 |
 |  | [PM](../industries/food_household/PM/research.md) | food_household | headwind | $178.92 | 2026-12-17 | $128.67 | **$83.36** | 114.6% above | 4.6% | — | — | EV/OE 23.6x | 2026-12-18 |
 |  | [ASML](../industries/semiconductors/ASML/research.md) | semiconductors | tailwind | $1,396.20 | 2026-12-17 | $921.84 | **$645.29** | 116.4% above | 3.5% | 59.0% | 117.3% | EV/OE 42.5x | 2026-12-18 |
+|  | [ATMU](../industries/autos/ATMU/research.md) | autos | headwind | $51.95 | 2026-12-21 | $47.02 | **$24.00** | 116.4% above | 4.6% | 99.1% | — | EV/OE 18.6x | 2026-12-21 |
 |  | [WM](../industries/business_services/WM/research.md) | business_services | neutral | $235.20 | 2026-12-17 | $161.94 | **$108.44** | 116.9% above | 6.1% | 32.4% | — | EV/OE 25.5x | 2026-12-19 |
 |  | [AWI](../industries/building_construction/AWI/research.md) | building_construction | tailwind | $176.81 | 2026-12-17 | $120.29 | **$81.42** | 117.2% above | 2.6% | 41.4% | — | EV/OE 23.7x | 2026-12-18 |
 |  | [NYT](../industries/media_entertainment/NYT/research.md) | media_entertainment | headwind | $77.05 | 2026-12-21 | $47.74 | **$35.38** | 117.7% above | -1.2% | 15.4% | 48.7% | EV/OE 33.7x | 2026-12-21 |

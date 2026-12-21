@@ -2188,3 +2188,14 @@ Format:
 - Why not now: needs a ~43% fall; same-club sales +1.5%, member growth slowed in 2026; ~$2.5B securitised debt; more owned clubs.
 - Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/restaurants_leisure/PLNT/research.md`.
 - Review on: Q4 2026 results (late Feb 2027).
+
+## 2026-12-21 — ATMU (Atmus Filtration) — Watch at $24.00 (Duet)
+
+- Decision: Watch. Buy price $24.00 (20%-a-year price with a 14x exit; intrinsic $47 less 30% is $33). Price $51.95 (2026-12-21);
+  ~5%/yr expected (~10% if today's ~19x holds).
+- Why: Fleetguard replacement filters, ~20% adj. EBITDA margin, low capex, new $300M buyback. But slow growth (sales +5%/yr 2021-25),
+  diesel dependence, Cummins as big customer, debt-funded Koch Filter deal (net debt ~$676M), short public history; 20c test fails
+  (~10-11c since 2023). ~18.6x ~$265M unlevered owner earnings.
+- Method: EV/owner earnings; growth 6% then 5%, ROIC 20% (70% payout), exit 14x, MOS 30%. Webull FY2020-25 + Q3 2026 8-K.
+- Review on: FY2026 results (~Feb 2027), or a price near $25-30.
+- Plain-English doc: https://claude.ai/artifact/MEjGbzUSMTQXAWNsw3cGgP

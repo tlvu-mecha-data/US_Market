@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ATMU"
+name: "Atmus Filtration Technologies Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # mostly replacement filters (steady), but tied to diesel engines and truck activity; debt up after the Koch Filter deal; MOS 30%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2020-FY2025 (2020-22 are carve-out years under Cummins) and balance sheet Q3 2026; Q3 2026 results and raised FY2026 guidance from Atmus' 8-K ex. 99.1 (Nov 2026, sec.gov). Equity before 2024 = Webull book value per share x shares [Inference]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). Spun off from Cummins (IPO May 2023, full split Mar 2024). Bought Koch Filter (industrial filtration) for $453.9M in 2026, debt-funded. Q3 2026: sales $510.0M (+13.9%; Power Solutions $468.1M, Industrial $41.9M), GM 30.3%, op. income $90.7M, net income $60.6M, EPS $0.74 (adj. $0.77), adj. EBITDA $104.2M (20.4%), adj. FCF $88.4M. 9M 2026 net income $172.9M, OCF $213.9M, capex $36.4M, buybacks $40.4M. FY2026 guide: sales $2,010-2,035M, adj. EBITDA margin 19.75-20.25%, adj. EPS $2.90-3.05. New $300M buyback (Nov 2026). Debt $949.5M, cash $273.3M (30 Sep 2026); 81.2M shares."
+
+market:
+  price: 51.95             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 82     # 81.2M outstanding (Webull Q3 2026) plus dilution; Q3 diluted ~81.9M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 948
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 273
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual. 2020-22 carve-out years (cash went to Cummins, shown as 'dividends' = cash returned to parent [Inference from cff_items]).
+# Equity: 2022 parent net investment [Reference ~$450M]; 2023 ~$80M after the IPO debt paid to Cummins; 2024 $229M; 2025 $385M [Inference: book value per share x shares].
+history:
+  - {year: 2021, revenue: 1439, net_income: 171, dividends: 177, buybacks_net: 0, equity_end: 440, d_and_a: 22, capex: 33, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 1562, net_income: 170, dividends: 128, buybacks_net: 0, equity_end: 455, d_and_a: 22, capex: 38, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2023, revenue: 1628, net_income: 171, dividends: 575, buybacks_net: 0, equity_end: 81, d_and_a: 22, capex: 46, sbc: , interest_expense: 26, other_adjustments: 0}
+  - {year: 2024, revenue: 1670, net_income: 186, dividends: 8, buybacks_net: 20, equity_end: 229, d_and_a: 25, capex: 49, sbc: , interest_expense: 41, other_adjustments: 0}
+  - {year: 2025, revenue: 1764, net_income: 207, dividends: 17, buybacks_net: 61, equity_end: 385, d_and_a: 30, capex: 54, sbc: , interest_expense: 33, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 265   # UNLEVERED. FY2026E: sales ~$2.02B x adj. EBITDA ~20% = ~$405M - D&A ~$40M = EBIT ~$365M x (1 - 23%) = ~$281M,
+                                   # less growth capex above D&A ~$10M and SBC ~$10M [TODO 10-K] ~= $260-265M. Cross-check: adj. EPS ~$2.975 x 82.5M =
+                                   # $245M + after-tax interest ~$30M = ~$275M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06                 # [Inference] price +3%, share gains outside Cummins, industrial filtration (Koch); flat truck volumes
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic: 0.20          # [Inference] very high on the base business, lower on bought businesses
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
