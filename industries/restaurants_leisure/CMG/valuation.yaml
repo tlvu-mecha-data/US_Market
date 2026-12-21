@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CMG"
+name: "Chipotle Mexican Grill, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Owns and runs all ~4,270 stores, no debt, very high returns on new stores; but traffic fell in 2025,
+                           # margins are falling in 2026, food-safety history (2015-16, Aug 2026 jalapeno salmonella), CEO change 2024.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked from this session); Q3 2026 checked against the 8-K exhibit 99.1 on sec.gov (revenue, net income, EPS, comps, margins, openings, buybacks, cash, 2026/2027 outlook); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). 50-for-1 split June 2024: Webull figures for 2016-2017 EPS/shares are pre-split. No borrowings; operating leases treated as rent (cost already in net income)."
+
+market:
+  price: 35.73             # close 2026-12-18 (Webull pre_close on 12-21)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 1267.7 # Q3 2026 diluted average (8-K)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 1031               # cash $634m + investments $268m current + $128m long-term (Webull; 8-K shows $100m long-term)
+  short_term_investments: 0
+  operating_cash_needed: 250  # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements (USD millions). Buybacks = net stock repurchase in cash flow. CMG pays no dividend.
+history:
+  - {year: 2016, revenue: 3904.4, net_income: 22.9, dividends: 0, buybacks_net: 837.7, equity_end: 1402.5, d_and_a: 146.4, capex: 258.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 4476.4, net_income: 176.3, dividends: 0, buybacks_net: 285.2, equity_end: 1364.4, d_and_a: 163.3, capex: 216.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 4865.0, net_income: 176.6, dividends: 0, buybacks_net: 160.9, equity_end: 1441.3, d_and_a: 202.0, capex: 287.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 5586.4, net_income: 350.2, dividends: 0, buybacks_net: 190.6, equity_end: 1683.0, d_and_a: 212.8, capex: 333.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5984.6, net_income: 355.8, dividends: 0, buybacks_net: 54.4, equity_end: 2020.1, d_and_a: 238.5, capex: 373.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 7547.1, net_income: 653.0, dividends: 0, buybacks_net: 466.5, equity_end: 2297.4, d_and_a: 254.7, capex: 442.5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 8634.7, net_income: 899.1, dividends: 0, buybacks_net: 830.1, equity_end: 2368.0, d_and_a: 286.8, capex: 479.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 9871.6, net_income: 1228.7, dividends: 0, buybacks_net: 592.3, equity_end: 3062.2, d_and_a: 319.4, capex: 560.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 11313.9, net_income: 1534.1, dividends: 0, buybacks_net: 1001.6, equity_end: 3655.5, d_and_a: 335.0, capex: 593.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11925.6, net_income: 1535.8, dividends: 0, buybacks_net: 2425.5, equity_end: 2830.6, d_and_a: 361.4, capex: 666.3, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1430   # TTM to Q3 2026 net income $1,377m (Q4'25-Q3'26) + ~$49m after-tax impairment/closure items
+                                    # ($65m pre-tax) -> ~$1,426m. Maintenance capex taken as = D&A ($390m TTM): the rest of capex
+                                    # ($838m TTM) builds ~340 new stores a year and is growth. SBC (~$115m/yr) already in net income.
+                                    # Interest income on ~$1B cash is small (~$30m) and left in.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.10                  # [Inference] ~8% more stores a year (350-370 in 2026, ~355-385 in 2027 on 4,267) + low single
+                                    # digit comps, minus margin pressure (restaurant margin 23.3% vs 24.5%, op margin 13.7% vs 15.9% Q3)
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70                # ~30% of owner earnings goes to new-store capex; the rest to buybacks/cash (no dividend)
+  holding_years: 5
+  exit_ev_oe: 25                    # [Guess] well below today's ~31x; still a fast grower in year 5
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

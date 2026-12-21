@@ -86,6 +86,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LRCX](../industries/semiconductors/LRCX/research.md) | semiconductors | tailwind | $199.65 | 2026-12-17 | $155.49 | **$102.68** | 94.4% above | 3.8% | 66.3% | 99.3% | EV/OE 33.1x | 2026-12-18 |
 |  | [FIZZ](../industries/beverages/FIZZ/research.md) | beverages | neutral | $34.82 | 2026-12-17 | $25.47 | **$17.83** | 95.3% above | 6.3% | 45.2% | — | EV/OE 19.5x | 2026-12-18 |
 |  | [LII](../industries/building_construction/LII/research.md) | building_construction | tailwind | $343.69 | 2026-12-17 | $266.34 | **$175.28** | 96.1% above | 5.6% | 416.9% | 45.7% | EV/OE 20.7x | 2026-12-18 |
+|  | [CMG](../industries/restaurants_leisure/CMG/research.md) | restaurants_leisure | neutral | $35.73 | 2026-12-18 | $25.91 | **$18.13** | 97.0% above | 8.0% | 43.1% | 68.4% | EV/OE 31.1x | 2026-12-21 |
 |  | [WSO](../industries/building_construction/WSO/research.md) | building_construction | tailwind | $276.32 | 2026-12-17 | $198.42 | **$139.42** | 98.2% above | 3.1% | 27.1% | 31.4% | EV/OE 24.4x | 2026-12-18 |
 |  | [GS](../industries/asset_managers_brokers/GS/research.md) | asset_managers_brokers | neutral | $822.92 | 2026-12-18 | $592.20 | **$414.54** | 98.5% above | 4.6% | 13.3% | 33.1% | P/B 1.90x | 2026-12-19 |
 |  | [POOL](../industries/business_services/POOL/research.md) | business_services | neutral | $199.25 | 2026-12-17 | $156.52 | **$99.97** | 99.3% above | 6.0% | 55.8% | 5.1% | EV/OE 21.5x | 2026-12-18 |

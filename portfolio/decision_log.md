@@ -1697,3 +1697,11 @@ Format:
 - Retained earnings test n/a: paid out ~99% of profit FY2018–26; profit per share flat for nine years ($4.05 → $3.98).
 - Issues: margins down from ~13% to ~9.5%, growth now mostly price, $41.8M Digital Core write-off, reclassification lawsuit.
 - Numbers: Webull, checked against the FY2026 Q4 release. Write-up `industries/business_services/MSM/research.md`; Claude Doc https://claude.ai/artifact/4TeAWqUfjYGXmLzxHNVk8A.
+## 2026-12-21 — CMG (Chipotle): Watch, buy price $18.13 (Duet)
+
+- Company-owned fast casual, 4,267 stores, no debt, ~$1.0B cash and investments; ROE on start-of-year equity 43% (5y avg). [Fact/Inference, Webull]
+- Owner earnings ~$1.43B (TTM net income + after-tax impairments; maintenance capex = D&A). EV/OE 31.1x at $35.73 (Dec 18 close).
+- 10% growth 5y, 7% 6-10y, 25x exit: 20%-a-year price $21.93; intrinsic $25.91 less 30% = **$18.13**. Expected return ~8%/yr.
+- 20-cent test per share: ~21c (2020 base), ~18c (2021 base) — borderline; company-level 68c because buybacks count as paid out.
+- Risks: margins falling in 2026 (Q3 op margin 13.7% vs 15.9%), 2025 traffic -3.2%, Aug 2026 jalapeno salmonella outbreak, buybacks at high prices halved cash.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/CMG/research.md`.
