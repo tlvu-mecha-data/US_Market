@@ -1,0 +1,214 @@
+# Energy deep dives, 2026-12-21 (US_Market). OE = owner earnings BEFORE interest at MID-CYCLE prices: oil and refining earnings
+# rose sharply in 2026 (TTM EPS far above FY2025 for XOM, CVX, EOG, MPC), and 2027 oversupply is expected [Reference], so
+# producers and refiners use FY2025 (Brent ~$68) or the 10-year average, not TTM. Pipelines (EPD, WMB, KMI) are fee-based:
+# TTM. Net income is used as the base where capex roughly equals DD&A (majors) or where growth capex is the excess.
+# Prices: Webull close 2026-12-21. Balance sheet: 10-Q Q3 2026 (SEC companyfacts, debt tags checked one by one).
+XOM:
+  name: Exxon Mobil Corporation
+  status: watch
+  risk: medium
+  price: 155.9
+  shares: 4079.0
+  oe: 29300
+  oe_note: '[Inference] Mid-cycle = FY2025 net income ~$28.5B (EPS $6.70 [Webull] at Brent ~$68) + after-tax interest $0.8B = $29.3B. TTM EPS $9.73 reflects 2026 high prices, not used. Shares: Webull total
+    shares (SEC diluted-share tag missing).'
+  bs:
+    short_term_debt: 4523
+    long_term_debt: 29727
+    lease_liabilities: 0
+    cash: 12153
+    short_term_investments: 0
+    operating_cash_needed: 5000
+    minority_interest: 6731
+    non_operating_assets: 0
+  g: 0.03
+  payout: 0.9
+  exit: 12
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing
+  notes: 'Lean deep dive 2026-12-21. Integrated major: Permian (Pioneer 2024), Guyana, LNG, refining, chemicals.'
+CVX:
+  name: Chevron Corporation
+  status: watch
+  risk: medium
+  price: 204.29
+  shares: 1963.0
+  oe: 16000
+  oe_note: '[Inference] Mid-cycle: FY2025 net income $12.3B (Hess from Jul 2025, deal costs) ~ 10-yr average $12.3B, + ~$2.5B full-year Hess = $14.8B + after-tax interest $0.9B, rounded to $16B.'
+  bs:
+    short_term_debt: 731
+    long_term_debt: 32803
+    lease_liabilities: 0
+    cash: 13919
+    short_term_investments: 0
+    operating_cash_needed: 5000
+    minority_interest: 5650
+    non_operating_assets: 0
+  g: 0.03
+  payout: 0.9
+  exit: 12
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing; debt = LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities
+  notes: Lean deep dive 2026-12-21. Hess bought 2025 (Guyana stake); Berkshire a holder.
+COP:
+  name: ConocoPhillips
+  status: watch
+  risk: high
+  price: 132.37
+  shares: 1196.0
+  oe: 8900
+  oe_note: '[Inference] Mid-cycle FY2025 net income $8.0B (incl. Marathon Oil) + after-tax interest $0.9B = $8.9B; 10-yr avg $6.1B is lower (pre-deals, 2020 loss).'
+  bs:
+    short_term_debt: 878
+    long_term_debt: 22384
+    lease_liabilities: 0
+    cash: 8217
+    short_term_investments: 2164
+    operating_cash_needed: 2000
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.02
+  payout: 0.9
+  exit: 10
+  mos: 0.35
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing
+  notes: Lean deep dive 2026-12-21. Largest US independent producer, low-cost Permian/Alaska/LNG.
+EOG:
+  name: EOG Resources, Inc.
+  status: watch
+  risk: high
+  price: 143.57
+  shares: 522.0
+  oe: 5200
+  oe_note: '[Inference] Mid-cycle FY2025 net income $5.0B + after-tax interest $0.2B = $5.2B (10-yr avg $3.8B incl. 2016/2020 losses).'
+  bs:
+    short_term_debt: 28
+    long_term_debt: 7894
+    lease_liabilities: 0
+    cash: 5747
+    short_term_investments: 0
+    operating_cash_needed: 1500
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.03
+  payout: 0.9
+  exit: 10
+  mos: 0.35
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing
+  notes: Lean deep dive 2026-12-21. Best-in-class shale producer, premium drilling returns, low debt; Encino (Utica) bought 2025.
+TPL:
+  name: Texas Pacific Land Corporation
+  status: watch
+  risk: medium
+  price: 276.13
+  shares: 69.0
+  oe: 470
+  oe_note: '[Inference] FY2025 net income $481M - after-tax interest income on cash ~$12M = $470M. Royalties, surface leases and water on ~880k Permian acres; no drilling cost.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 0
+    lease_liabilities: 0
+    cash: 370
+    short_term_investments: 0
+    operating_cash_needed: 50
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.06
+  payout: 0.9
+  exit: 20
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing
+  notes: Lean deep dive 2026-12-21. Permian landowner; ROE ~50%; 3-for-1 split 2025.
+EPD:
+  name: Enterprise Products Partners L.P.
+  status: watch
+  risk: low
+  price: 37.1
+  shares: 2181.0
+  oe: 7300
+  oe_note: '[Inference] TTM net income $6.1B + interest $1.29B (partnership, no entity tax) = $7.4B, trimmed to $7.3B. Capex above D&A is growth (sustaining capex ~$0.6B a year [Reference]).'
+  bs:
+    short_term_debt: 3234
+    long_term_debt: 31209
+    lease_liabilities: 0
+    cash: 232
+    short_term_investments: 0
+    operating_cash_needed: 200
+    minority_interest: 1030
+    non_operating_assets: 0
+  g: 0.04
+  payout: 0.9
+  exit: 13
+  mos: 0.25
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing; K-1 partnership (tax forms differ for holders)
+  notes: Lean deep dive 2026-12-21. NGL/crude/gas pipelines, fractionators, export docks; Duncan family controls; 27 years of distribution rises.
+WMB:
+  name: The Williams Companies, Inc.
+  status: watch
+  risk: low
+  price: 73.68
+  shares: 1225.0
+  oe: 3900
+  oe_note: '[Inference] TTM Jun 2026 net income $2.9B + after-tax interest $1.0B = $3.9B. Capex $6.1B vs D&A $2.3B is growth (Transco expansions, power for data centres).'
+  bs:
+    short_term_debt: 475
+    long_term_debt: 28121
+    lease_liabilities: 0
+    cash: 203
+    short_term_investments: 0
+    operating_cash_needed: 100
+    minority_interest: 2178
+    non_operating_assets: 0
+  g: 0.05
+  payout: 0.85
+  exit: 16
+  mos: 0.25
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing (latest XBRL facts at 2026-06-30)
+  notes: Lean deep dive 2026-12-21. Transco (largest US gas pipeline) and gathering.
+KMI:
+  name: Kinder Morgan, Inc.
+  status: watch
+  risk: low
+  price: 33.1
+  shares: 2227.0
+  oe: 4640
+  oe_note: '[Inference] TTM net income $3.19B + after-tax interest $1.45B = $4.64B.'
+  bs:
+    short_term_debt: 1726
+    long_term_debt: 31347
+    lease_liabilities: 0
+    cash: 918
+    short_term_investments: 0
+    operating_cash_needed: 300
+    minority_interest: 1232
+    non_operating_assets: 0
+  g: 0.03
+  payout: 0.9
+  exit: 13
+  mos: 0.25
+  source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing
+  notes: Lean deep dive 2026-12-21. Largest US gas pipeline network; 2015 dividend cut is the memory to keep.
+MPC:
+  name: Marathon Petroleum Corporation
+  status: watch
+  risk: high
+  price: 362.5
+  shares: 280.0
+  oe: 5750
+  oe_note: '[Inference] Mid-cycle: 10-yr avg net income $4.2B (FY2025 $4.0B) ~ $4.5B + after-tax interest $1.25B = $5.75B. TTM $10.1B is a 2026 refining-margin spike, not used. Consolidates MPLX (MPC owns
+    ~64%).'
+  bs:
+    short_term_debt: 128
+    long_term_debt: 33364
+    lease_liabilities: 0
+    cash: 12805
+    short_term_investments: 804
+    operating_cash_needed: 3000
+    minority_interest: 6643
+    non_operating_assets: 0
+  g: 0.02
+  payout: 0.9
+  exit: 10
+  mos: 0.35
+  source: 'SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing; minority interest at book (MPLX public units worth ~$21B at market: TODO)'
+  notes: Lean deep dive 2026-12-21. Largest US refiner + MPLX midstream.
