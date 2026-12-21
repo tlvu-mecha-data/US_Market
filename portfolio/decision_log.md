@@ -1861,3 +1861,15 @@ Format:
   insider stake TODO.
 - Review on: FY2026 results (~late Feb 2027), or a price near $45-55.
 - Plain-English doc: https://claude.ai/artifact/AtrFVM2Ax6nob9tdfwG9ZJ
+
+## 2026-12-21 — Packaging and containers industry study (Duet) — headwind for paper and plastic, neutral for cans, dispensing, labels
+- Containerboard/paperboard and commodity plastics: soft 2026 volumes (IP box shipments −2% in Q3), energy, diesel and freight
+  inflation not passed through (IP, Crown, Amcor, Sonoco all cut or narrowed 2026 outlooks), heavy deal debt (GPK 4.8x, Amcor
+  ~3x target end-2027, IP $4.1–5.0B DS Smith impairment). Cans keep taking share (Crown global volumes +6% in Q3 2026).
+- Best economics: PKG (ROE 17–29% every year 2021–25), AVY (25–49%), pharma dispensing (ATR, SLGN). None near a buy price on rough
+  math; cheapest decent names SLGN and SON (~10%/yr), AVY (~9%).
+- Deep dives suggested (in order): PKG, AVY, CCK, BALL, ATR, AMCR; mid/small SLGN, SON, TRS, KRT. Backups GEF, REYN. Too hard:
+  IP, SW, GPK, OI, AMBP, MAGN, MATV, PACK, CLW, SLVM, ITP. Numbers from Webull (SEC EDGAR not reachable); deep dives check them in
+  the 10-K.
+- Details: `industries/materials/_packaging.md`.
+- Plain-English doc: https://claude.ai/artifact/MynKR69pJ2u5oRLA4MtLRn

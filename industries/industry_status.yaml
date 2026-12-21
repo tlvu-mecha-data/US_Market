@@ -32,6 +32,6 @@ conglomerates: {status: not_started, wind: neutral, updated: null, best: null, s
 tech_hardware: {status: done, wind: neutral, updated: "2026-12-18", best: [AAPL, APH, MSI], suggested: [NSSC, GRMN, FN]}
 food_household: {status: done, wind: headwind, updated: '2026-12-18', best: KO, suggested: [KO, PG, PEP, PM, COST, MNST, CASY, SFM, FIZZ, INGR]}  # consumer staples study incl. food/drug retail (Duet)
 autos: {status: in_progress, wind: headwind, updated: '2026-12-21', best: null, suggested: []}  # Duet: industry study in progress 2026-12-21
-materials: {status: in_progress, wind: headwind, updated: '2026-12-21', best: null, suggested: []}  # Duet: chemicals study done 2026-12-18 (industries/materials/_chemicals.md); packaging study in progress 2026-12-21
+materials: {status: in_progress, wind: headwind, updated: '2026-12-21', best: [LIN, PKG], suggested: [LIN, SHW, ECL, APD, RPM, PPG, NEU, HWKN, BCPC, ODC, PKG, AVY, CCK, BALL, ATR, AMCR, SLGN, SON, TRS, KRT]}  # Duet: chemicals study 2026-12-18 (_chemicals.md, all ten done) and packaging study 2026-12-21 (_packaging.md, ten picks to do); metals and mining not studied; too hard packaging: IP, SW, GPK, OI, AMBP; numbers from Webull (SEC blocked), check in 10-K
 telecom_cable: {status: in_progress, wind: headwind, updated: '2026-12-21', best: null, suggested: []}
 media_entertainment: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
