@@ -2458,3 +2458,10 @@ Format:
 - Method: EV/owner earnings; growth 4%, 70% paid out/kept as cash, exit 11x, MOS 40%. Webull FY2020-26 + Q1 FY2027 8-K.
 - Review on: Q2 FY2027 (Jan 2027), fall 2027 enrolment, convertible settlement.
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+
+## 2026-12-21 — OMF (OneMain): Watch, buy price $40.37 (Duet)
+
+- Decision: Watch. 20%/yr price $40.37 (normalized EPS ~$6.00, tangible book $14.31, exit 3.0x TBV); intrinsic $90 less 40% = $54.21. Price $53.35 (close 2026-12-21), ~12%/yr expected; needs ~24% fall.
+- Quality: profitable every year 2016-2025 incl. 2020, ROE ~26% on book; but EPS flat since 2019 and 20c fails (~2c since 2019).
+- Why not now: rising losses (Q3 2026 provision +26%, adj EPS $1.51 vs $1.90), bond-market funding (net leverage 5.5x), rate-cap and state-cap regulation.
+- Numbers: Webull, checked against the Q3 2026 earnings release on sec.gov. Write-up `industries/consumer_finance/OMF/research.md`.

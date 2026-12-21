@@ -1,0 +1,3 @@
+# OMF reading log
+
+- 2026-12-21 (Duet): Webull annual FY2016-FY2025 (income, cash flow, balance sheet), quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet, price. Q3 2026 release (sec.gov 8-K ex 99.1): NI $185m, EPS $1.60, C&I adj EPS $1.51 (from $1.90), capital generation $284m, revenue $1.7B +7%, provision $615m (from $488m), managed receivables $28.1B +9% (personal $22.1B, auto $2.8B, cards $1.4B), originations $4.5B +17%, yield 22.6%, NCO 6.89% (Q2 7.77%), 30-89 DQ 3.08%, 90+ 2.26%, allowance 11.68%, debt $24.4B 52% secured, net leverage 5.5x, buyback $34m, dividend $1.05. TODO: 10-K for 2026 guidance, state rate cap exposure, BrightWay card losses.

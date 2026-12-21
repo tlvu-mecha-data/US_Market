@@ -1,0 +1,47 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OMF"
+name: "OneMain Holdings, Inc."
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Largest US lender of personal installment loans to non-prime borrowers (~22.6% yield, ~7% yearly charge-offs);
+                           # no bank deposits: funded with bonds and loan-backed securities (net leverage 5.5x); growing cards and car loans.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance sheet), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 earnings release (8-K exhibit 99.1, read on sec.gov); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Tangible book: equity $3.391B less goodwill $1.474B and intangibles $0.278B = $1.639B / 114.6m shares = $14.31 (Q3 2026, Webull). Pays out ~all earnings (dividend $4.20/yr). Normalized EPS ~$6.0 [Inference: 2019-2025 average excluding 2021 = $5.80; 2025 $6.57]. ROTCE ~40% on this thin tangible base."
+
+market:
+  price: 53.35             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 115.5  # Q3 2026 diluted average (Webull); 114.6m outstanding
+
+history:
+  - {year: 2016, net_income: 215, dividends: 0, buybacks_net: 0, equity_end: 3066}
+  - {year: 2017, net_income: 183, dividends: 0, buybacks_net: 0, equity_end: 3278}
+  - {year: 2018, net_income: 447, dividends: 0, buybacks_net: 0, equity_end: 3799}
+  - {year: 2019, net_income: 855, dividends: 408, buybacks_net: 0, equity_end: 4330}
+  - {year: 2020, net_income: 730, dividends: 806, buybacks_net: 45, equity_end: 3441}
+  - {year: 2021, net_income: 1314, dividends: 1274, buybacks_net: 368, equity_end: 3093}
+  - {year: 2022, net_income: 872, dividends: 480, buybacks_net: 301, equity_end: 3015}
+  - {year: 2023, net_income: 641, dividends: 487, buybacks_net: 62, equity_end: 3186}
+  - {year: 2024, net_income: 509, dividends: 498, buybacks_net: 31, equity_end: 3191}
+  - {year: 2025, net_income: 783, dividends: 499, buybacks_net: 136, equity_end: 3401}
+
+financial:
+  bvps: 14.31              # tangible book per share, Q3 2026 (Webull)
+  sustainable_roe: 0.42    # normalized EPS ~$6.0 / $14.31 [Inference]
+  retention: 0.15          # [Fact] dividend $4.20/yr (~65-100% of EPS) plus small buybacks; receivables +9% need some capital
+  eps_normalized: 6.00
+  growth_1_5: 0.05         # [Fact] managed receivables +9% (Q3 2026); [Inference] 5% through a cycle
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 3.0             # on tangible book, ~8x normalized earnings [Guess]
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
