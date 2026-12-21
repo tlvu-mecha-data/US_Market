@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LVS"
+name: "Las Vegas Sands Corp."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Two markets only: Macao (Sands China, 75.56% owned; concession and China policy risk) and Marina Bay Sands
+                           # in Singapore. Adjusted property EBITDA fell 17% in Q3 2026; $15.4B debt; equity negative after buybacks.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 results release (via finviz copy of the press release); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Las Vegas properties sold in 2022 (gain in discontinued operations). Minority holders own 24.44% of Sands China; their stake is added to EV at an estimated market value."
+
+market:
+  price: 35.58             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 640.0  # Q3 2026 diluted average (Webull); 627m outstanding at Sep 30 after buybacks
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1566
+  long_term_debt: 13878
+  lease_liabilities: 0
+  cash: 2858
+  short_term_investments: 0
+  operating_cash_needed: 800   # casino cage cash and working capital [Inference]
+  minority_interest: 4000      # [Inference] Sands China minority share of profit ~$0.2B TTM x ~20; book value only $229m
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 11271, net_income: 1679, dividends: 2924, buybacks_net: -17, equity_end: , d_and_a: 1149, capex: 1445, sbc: , interest_expense: 264, other_adjustments: 0}
+  - {year: 2017, revenue: 12728, net_income: 2808, dividends: 2943, buybacks_net: 335, equity_end: , d_and_a: 1208, capex: 837, sbc: , interest_expense: 311, other_adjustments: 0}
+  - {year: 2018, revenue: 13729, net_income: 2413, dividends: 2979, buybacks_net: 826, equity_end: , d_and_a: 1146, capex: 949, sbc: , interest_expense: 387, other_adjustments: 0}
+  - {year: 2019, revenue: 12127, net_income: 2698, dividends: 3000, buybacks_net: 700, equity_end: , d_and_a: 1071, capex: 1071, sbc: , interest_expense: 375, other_adjustments: 0}
+  - {year: 2020, revenue: 2940, net_income: -1685, dividends: 603, buybacks_net: -24, equity_end: , d_and_a: 1052, capex: 1227, sbc: , interest_expense: 502, other_adjustments: 0}
+  - {year: 2021, revenue: 4234, net_income: -961, dividends: 0, buybacks_net: -19, equity_end: , d_and_a: 1097, capex: 839, sbc: , interest_expense: 617, other_adjustments: 0}
+  - {year: 2022, revenue: 4110, net_income: 1832, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 1091, capex: 780, sbc: , interest_expense: 586, other_adjustments: 0}
+  - {year: 2023, revenue: 10372, net_income: 1221, dividends: 305, buybacks_net: 501, equity_end: , d_and_a: 1266, capex: 1257, sbc: , interest_expense: 530, other_adjustments: 0}
+  - {year: 2024, revenue: 11298, net_income: 1446, dividends: 590, buybacks_net: 1797, equity_end: , d_and_a: 1368, capex: 1580, sbc: , interest_expense: 452, other_adjustments: 0}
+  - {year: 2025, revenue: 13017, net_income: 1627, dividends: 833, buybacks_net: 1953, equity_end: , d_and_a: 1540, capex: 1243, sbc: , interest_expense: 585, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2150   # UNLEVERED, LVS share. TTM net income to LVS $1,612m (Q4 2025 $395m + Q1-Q3 2026 $1,217m).
+                                    # Maintenance capex taken as equal to D&A (~$1.49B TTM): resorts need steady refreshing; the Marina
+                                    # Bay Sands expansion is growth. Add after-tax interest ~$627m x (1-15%) = ~$0.53B -> ~$2.15B.
+                                    # Minority share of Sands China already excluded (and added to EV). SBC already a cost.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.03                  # [Fact: Q3 2026 release] adjusted property EBITDA -17% (Macao margin 27.3% vs 31.5%, MBS 45.6% vs
+                                    # 51.7%); [Inference] low growth until the Singapore expansion opens (date not in the release)
+  growth_6_10: 0.06
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # [Fact pattern] dividends ($1.44/share from 2027) + buybacks ~ all free cash flow
+  holding_years: 5
+  exit_ev_oe: 14                    # [Guess] two-market casino operator with China risk
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

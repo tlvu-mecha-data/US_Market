@@ -2063,3 +2063,11 @@ Format:
 - Numbers: Webull. Write-up `industries/conglomerates/SXI/research.md`.
 - Review on: H1 FY2027 results (early 2027).
 - Plain-English doc: https://claude.ai/artifact/RTek8TSGLjrRncQ1e4BDD2
+
+## 2026-12-21 — LVS (Las Vegas Sands): Watch, buy price $4.53 (Duet)
+
+- Decision: Watch. 20%/yr price $4.53 (5 yrs, 14x exit); intrinsic $25 is already below the price ($35.58 close 2026-12-21). ~19x unlevered owner earnings (~$2.15B, maintenance capex = D&A) with ~$4B for the Sands China minority in EV; ~3%/yr expected (~7% and a ~$10 buy price if owner earnings are ~$2.55B).
+- Quality: Singapore licence is a real moat (MBS 45.6% margin), Macao weaker; 20c test fails (continuing EPS down since 2019 despite buybacks and ~$9.4B more debt).
+- Why not now: Q3 2026 adj. property EBITDA -17%, China/Macao policy risk, debt-funded buybacks, Singapore expansion to fund.
+- Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/restaurants_leisure/LVS/research.md`.
+- Review on: Q4 2026 results (late Jan 2027).
