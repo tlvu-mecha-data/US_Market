@@ -1918,3 +1918,14 @@ Format:
   checked against the FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Note 20 litigation, pension, debt maturities TODO.
 - Review on: FY2026 results (late Jan 2027), or a price near $56-78.
 - Plain-English doc: https://claude.ai/artifact/FVoSu82RurbZeEbXqYnmkV
+
+## 2026-12-21 — RACE (Ferrari) — Watch at $176.50 (Duet)
+
+- Decision: Watch. Buy price $176.50 (intrinsic $235 less 25%; the 20%-a-year price with a 25x exit is $200). Price $404.47
+  (2026-12-21); ~3%/yr expected (~11% if today's ~37x holds).
+- Why: best business in autos: limited volume, order book into 2028, EBIT margin ~30%, ROE ~46%, EPS +16%/yr 2019-25, net
+  industrial cash, 20c test passes (22c per share). Only the price is wrong: ~37x owner earnings (~EUR 1.70B = $1.92B unlevered).
+- Method: EV/owner earnings; growth 9% then 7%, terminal 3%, ROIC 35% (74% payout), exit 25x, MOS 25% (low risk). Webull FY2019-25
+  + Q3 2026 6-K and upgraded FY2026 guidance.
+- Review on: FY2026 results (~Feb 2027), or a price near $180-200.
+- Plain-English doc: https://claude.ai/artifact/Xf8WyDwcb27SsBmXbGRAf9

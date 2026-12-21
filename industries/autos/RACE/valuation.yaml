@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions / USD per share. history: EUR millions (ratios only).
+
+ticker: "RACE"
+name: "Ferrari N.V."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # strongest brand in the industry, order book into 2028, net industrial cash; MOS 25%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2025 (EUR); Q3 2026 results and upgraded FY2026 guidance from Ferrari's 6-K (Nov 2026, sec.gov). EUR/USD ~1.13 implied by Webull's USD EPS. SEC EDGAR companyfacts not used (foreign filer)."
+notes: "Deep dive 2026-12-21 (Duet). 9M 2026: shipments 10,170 (-3%), revenue EUR 5,682M (+6%), EBITDA 2,230M (39.2%), EBIT 1,716M, net profit 1,307M, diluted EPS 7.39, industrial FCF 1,496M, capex 715M. Net industrial cash EUR 219M at 30 Sep 2026 (total debt incl. financial services ~EUR 2.9B at Dec 2025 funds client car loans). FY2026 guide: revenue ~7.65B, adj. EBITDA >=3.00B, adj. EBIT >=2.285B, adj. diluted EPS >=9.85, industrial FCF up to 1.65B. Order book into 2028."
+
+market:
+  price: 404.47            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 176.5  # ~175.3M outstanding (Webull) plus small dilution; 9M 2026 diluted avg ~177M (EUR 1,307M / 7.39)
+
+balance_sheet:
+  period: "30 Sep 2026 (net industrial cash EUR 219M); financial-services debt treated as operating"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 250                # net industrial cash EUR 219M x 1.13
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 9
+  non_operating_assets: 0
+
+# history: EUR millions, Webull annual. buybacks_net from cash flow.
+history:
+  - {year: 2019, revenue: 3767, net_income: 696, dividends: 193, buybacks_net: 387, equity_end: 1481, d_and_a: 352, capex: 706, sbc: , interest_expense: 42, other_adjustments: 0}
+  - {year: 2020, revenue: 3460, net_income: 608, dividends: 208, buybacks_net: 130, equity_end: 1785, d_and_a: 427, capex: 709, sbc: , interest_expense: 49, other_adjustments: 0}
+  - {year: 2021, revenue: 4271, net_income: 831, dividends: 160, buybacks_net: 231, equity_end: 2206, d_and_a: 456, capex: 737, sbc: , interest_expense: 33, other_adjustments: 0}
+  - {year: 2022, revenue: 5095, net_income: 933, dividends: 250, buybacks_net: 397, equity_end: 2593, d_and_a: 546, capex: 805, sbc: , interest_expense: 50, other_adjustments: 0}
+  - {year: 2023, revenue: 5970, net_income: 1252, dividends: 329, buybacks_net: 461, equity_end: 3061, d_and_a: 662, capex: 869, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2024, revenue: 6677, net_income: 1522, dividends: 440, buybacks_net: 581, equity_end: 3534, d_and_a: 667, capex: 989, sbc: , interest_expense: -8, other_adjustments: 0}
+  - {year: 2025, revenue: 7146, net_income: 1597, dividends: 530, buybacks_net: 785, equity_end: 3907, d_and_a: 662, capex: 943, sbc: , interest_expense: 40, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1920  # USD millions, UNLEVERED. FY2026E: adj. EBIT >= EUR 2.285B x (1 - 23% tax) = EUR 1.76B; less half of
+                                   # capex above D&A (~EUR 0.14B, growth spending on new plants) and SBC ~EUR 0.03B [TODO check 20-F] ≈ EUR 1.70B;
+                                   # cross-check industrial FCF guide up to EUR 1.65B, net income ~EUR 1.73B. x 1.13 = $1.92B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.09                 # [Inference] price/mix and personalization +6-8%, flat-to-+2% units, buybacks; EPS +16%/yr 2019-25, +10% 2026E
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.35          # [Inference] ROIC ~35-40% (EBIT EUR 2.3B on ~EUR 4.5B of capital)
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 25                   # [Inference] premium luxury multiple, well below today's ~37x
+  target_return: 0.20
+  margin_of_safety: 0.25           # low risk
+  buy_price_override:
