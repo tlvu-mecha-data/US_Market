@@ -1739,3 +1739,12 @@ Format:
   against the FY2025 and Q3 2026 releases (8-K, sec.gov).
 - Review on: FY2026 10-K and 2027 guide (late Feb 2027), base oil prices, or a price near $114-150.
 - Plain-English doc: https://claude.ai/artifact/JaDaHTuNGxFsQiaZkbGnA3
+
+## 2026-12-21 — Apparel, footwear and luxury — industry study + 8 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (close 2026-12-18 → buy): LULU 90.66→114 (**below buy price**, ~30%/yr on a 17% normal margin;
+  needs a check of the brand decline before any buy), DECK 75.70→73 (~19%/yr), NKE 31.75→21 (~14%), COLM 67.15→50 (~12%),
+  KTB 72.56→27, TPR 121.13→55, LEVI 21.65→9, RL 391.35→165.
+- Why: fashion-dependent brands valued on normal (not current) margins; 2026 sell-off hit LULU, DECK, NKE on falling or slowing sales.
+- Too hard: UAA, VFC, PVH, CPRI, WWW, GIII, OXM, FIGS.
+- Review on: LULU Q4 FY2026 (Mar 2027) and the new CEO plan; DECK Q3 FY2027 (late Jan 2027); NKE Q3 FY2027 (Mar 2027).
