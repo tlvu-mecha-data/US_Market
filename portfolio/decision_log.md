@@ -2180,3 +2180,11 @@ Format:
 - Method: EV/owner earnings; growth 7% then 5%, ROIC 15% (53% payout), exit 14x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K.
 - Review on: Q4 2026 results (~late Feb 2027), or a price near $75-85.
 - Plain-English doc: https://claude.ai/artifact/Fm5uQw8bjfUdQXexuffxow
+
+## 2026-12-21 — PLNT (Planet Fitness): Watch, buy price $30.50 (Duet)
+
+- Decision: Watch. 20%/yr price $30.50 (5 yrs, 16x exit, 80% paid out); intrinsic $64 less 35% = $41. Price $53.76 (close 2026-12-21), ~17x unlevered owner earnings (~$0.37B), ~12%/yr expected.
+- Quality: simple low-price franchise brand growing units ~6.5%/yr; but 20c test fails (~16-19c per share, ~7c counting debt-funded buybacks), revising the industry study's rough 28c.
+- Why not now: needs a ~43% fall; same-club sales +1.5%, member growth slowed in 2026; ~$2.5B securitised debt; more owned clubs.
+- Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/restaurants_leisure/PLNT/research.md`.
+- Review on: Q4 2026 results (late Feb 2027).

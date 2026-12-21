@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PLNT"
+name: "Planet Fitness, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Low-price gym franchisor (2,962 clubs, ~21.5m members) but now also owns ~300+ clubs (Sunshine Fitness 2022);
+                           # ~$2.5B of securitised debt, negative equity; same-club sales slowed to ~1.5-2% in 2026.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 results release (via finviz copy of the press release); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Equity negative (-$0.61B at Q3 2026) from debt-funded buybacks and the 2015 IPO structure; ROE not meaningful. 2016-2017 EPS distorted by the IPO Up-C structure and tax items."
+
+market:
+  price: 53.76             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 74.74  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 101
+  long_term_debt: 2444
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 400                # cash $310m + marketable securities $90m (Webull); restricted cash ($73m) left out
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 378, net_income: 22, dividends: 169, buybacks_net: 1, equity_end: , d_and_a: 32, capex: 15, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2017, revenue: 430, net_income: 33, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 32, capex: 38, sbc: , interest_expense: 35, other_adjustments: 0}
+  - {year: 2018, revenue: 573, net_income: 88, dividends: 0, buybacks_net: 341, equity_end: , d_and_a: 35, capex: 41, sbc: , interest_expense: 46, other_adjustments: 0}
+  - {year: 2019, revenue: 689, net_income: 118, dividends: 0, buybacks_net: 455, equity_end: , d_and_a: 44, capex: 58, sbc: , interest_expense: 54, other_adjustments: 0}
+  - {year: 2020, revenue: 407, net_income: -15, dividends: 0, buybacks_net: -3, equity_end: , d_and_a: 54, capex: 53, sbc: , interest_expense: 79, other_adjustments: 0}
+  - {year: 2021, revenue: 587, net_income: 43, dividends: 0, buybacks_net: -8, equity_end: , d_and_a: 63, capex: 54, sbc: , interest_expense: 80, other_adjustments: 0}
+  - {year: 2022, revenue: 937, net_income: 99, dividends: 0, buybacks_net: 93, equity_end: , d_and_a: 124, capex: 100, sbc: , interest_expense: 84, other_adjustments: 0}
+  - {year: 2023, revenue: 1071, net_income: 138, dividends: 0, buybacks_net: 116, equity_end: , d_and_a: 149, capex: 136, sbc: , interest_expense: 69, other_adjustments: 0}
+  - {year: 2024, revenue: 1182, net_income: 172, dividends: 0, buybacks_net: 278, equity_end: , d_and_a: 160, capex: 155, sbc: , interest_expense: 77, other_adjustments: 0}
+  - {year: 2025, revenue: 1324, net_income: 219, dividends: 0, buybacks_net: 499, equity_end: , d_and_a: 156, capex: 164, sbc: , interest_expense: 85, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 365    # UNLEVERED. TTM net income $231m. D&A ~$160m; maintenance capex ~0.7x D&A (~$112m) [Inference: most
+                                    # capex builds new owned clubs; re-equipping and remodels are the maintenance part] -> levered ~$280m.
+                                    # Add after-tax interest: 2026 net interest guide ~$115m x (1-26%) = ~$85m -> ~$365m. SBC already a cost.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.08                  # [Fact: Q3 2026 release] 2026 revenue ~+8%, adj. EBITDA ~+6.5%, 190-195 new clubs (~6.5% unit growth),
+                                    # same-club sales ~1.5-2%
+  growth_6_10: 0.06
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                # [Fact pattern] buybacks $302m in 9M 2026 (more than free cash flow), new $500m program
+  holding_years: 5
+  exit_ev_oe: 16                    # [Guess] franchisor growing high-single digits, but leveraged and with slower member growth
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
