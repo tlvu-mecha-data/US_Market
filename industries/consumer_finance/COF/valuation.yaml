@@ -1,0 +1,49 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "COF"
+name: "Capital One Financial Corporation"
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Largest US card lender after buying Discover (May 2025, all stock) and Brex (2026, $5.15B); owns the
+                           # Discover network. Risks: 10% card rate cap push (Nov 2026), credit cycle, integration, interchange settlement.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance sheet), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 earnings release (8-K exhibit 99.1, read on sec.gov); finviz/Benzinga Q3 2026 coverage for charge-offs and tangible book; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Valued on TANGIBLE book ($102.72/share at Q3 2026, per coverage of the release) because the all-stock Discover deal added ~$44B of goodwill and intangibles. equity_end below = total equity less preferred. ROTCE (start-of-year TCE) 2017-2024 averaged ~15%."
+
+market:
+  price: 170.37            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 609.5  # Q3 2026 diluted average (Webull); 601.5m outstanding
+
+history:
+  - {year: 2016, net_income: 3513, dividends: 1026, buybacks_net: 2464, equity_end: 43039}
+  - {year: 2017, net_income: 1704, dividends: 1045, buybacks_net: 76, equity_end: 44255}
+  - {year: 2018, net_income: 5710, dividends: 1038, buybacks_net: 2109, equity_end: 47193}
+  - {year: 2019, net_income: 5192, dividends: 1035, buybacks_net: 820, equity_end: 53036}
+  - {year: 2020, net_income: 2375, dividends: 740, buybacks_net: 197, equity_end: 55229}
+  - {year: 2021, net_income: 11965, dividends: 1422, buybacks_net: 7400, equity_end: 56054}
+  - {year: 2022, net_income: 7044, dividends: 1178, buybacks_net: 4672, equity_end: 47607}
+  - {year: 2023, net_income: 4582, dividends: 1159, buybacks_net: 419, equity_end: 53114}
+  - {year: 2024, net_income: 4445, dividends: 1160, buybacks_net: 411, equity_end: 55809}
+  - {year: 2025, net_income: 2181, dividends: 1768, buybacks_net: 4199, equity_end: 108071}
+
+financial:
+  bvps: 102.72             # tangible book value per share, Q3 2026 [Reference: finviz/Benzinga coverage of the Q3 2026 release]
+  sustainable_roe: 0.16    # return on tangible common equity through a cycle [Inference]: 2017-2024 average ~15% on start-of-year TCE
+                           # (6% in 2017 and 2020, 30% in 2021); Discover network and $2.5B synergy target lift it; rate cap and the
+                           # Visa/Mastercard merchant settlement cut it. TTM adjusted EPS ~$21 (~20% ROTCE) includes reserve releases.
+  retention: 0.35          # [Fact] dividend $3.20/yr; $16B buyback authorization (Oct 2025); CET1 13.8% (Q3 2026)
+  eps_normalized: 16.4     # 16% x $102.72, on an adjusted basis (before ~$2.4/share a year of after-tax deal amortization)
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.5             # on tangible book [Guess]
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35

@@ -2329,3 +2329,10 @@ Format:
 - Method: EV/owner earnings; growth 4% then 3%, 95% paid out, exit 10x, MOS 30%. Webull FY2020-26 + FY2026/Q1 FY2027 releases.
 - Review on: FY2027 tax season (May 2027), any new free federal filing tool; buy below ~$40.
 - Plain-English doc: https://claude.ai/artifact/RxSLD9R2RDxbEiF5bPC3x2
+
+## 2026-12-21 — COF (Capital One): Watch, buy price $116.35 (Duet)
+
+- Decision: Watch. 20%/yr price $116.35 (tangible book $102.72, 16% normal ROTCE, 35% retained, exit 1.5x TBV); intrinsic $208 less 35% = $135. Price $170.37 (close 2026-12-21), ~10%/yr expected; needs ~32% fall.
+- Quality: data-driven card lender with cheap deposits and now its own network (Discover); ROTCE ~15% avg 2017-2024; 20c test fails (~10-14c).
+- Why not now: 10% card rate cap push (Trump Nov 21, 2026; Democratic Congress Jan 2027); integration of Discover and Brex; credit cycle.
+- Numbers: Webull, checked against the Q3 2026 earnings release on sec.gov. Write-up `industries/consumer_finance/COF/research.md`, doc https://claude.ai/artifact/M2iFyc1oY437wEnH6mZ5Sg
