@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "STRT"
+name: "Strattec Security Corporation"
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # micro-cap ($233M), thin margins (3-5% net), few large automaker customers, Mexico plants and tariffs; MOS 40%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late June/early July) and Q1 FY2027 balance sheet; Q1 FY2027 earnings release (8-K Ex. 99.1, sec.gov, Oct 29, 2026); Webull close 2026-12-21"
+notes: "Q1 FY2027 (to 27 Sep 2026): net sales 147.2 (152.4), gross margin 16.5% (17.3%), operating income 6.4 (adjusted 9.4), net income to Strattec 4.8 (8.5), EPS $1.19 (adjusted $1.85, vs $2.22), CFO 10.8, buybacks $5.0M (67,904 shares), business development (acquisition search) $2.4M, FX hit $1.4M. Cash 111.8, no debt. Only guidance: SG&E 10-11% of sales. Non-controlling interest 27.2 (Webull) relates to joint ventures."
+
+market:
+  price: 57.78
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 4.10    # 3.93m shares at 27 Sep 2026 (Webull), FY2026 diluted average 4.12m
+
+balance_sheet:
+  period: "Q1 FY2027 (27 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 112
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 27
+  non_operating_assets: 0
+
+# history: Webull; fiscal year = calendar year it ends in; equity_end approximated as BVPS x diluted shares.
+history:
+  - {year: 2019, revenue: 487, net_income: -17, dividends: 2, buybacks_net: , equity_end: 163, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 385, net_income: -8, dividends: 2, buybacks_net: , equity_end: 152, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 485, net_income: 23, dividends: 0, buybacks_net: , equity_end: 184, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 452, net_income: 7, dividends: 0, buybacks_net: , equity_end: 190, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 493, net_income: -7, dividends: 0, buybacks_net: , equity_end: 185, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 538, net_income: 16, dividends: 0, buybacks_net: , equity_end: 201, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 565, net_income: 19, dividends: 0, buybacks_net: , equity_end: 224, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 579, net_income: 21, dividends: 0, buybacks_net: , equity_end: 247, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 20    # [Inference] ~3.5% net margin (to Strattec) on ~$575M sales; FY2024-26 3.0-3.6%, FY2019-23 average about 0.
+                                   # Includes interest income on ~$112M cash; capex assumed about equal to depreciation.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

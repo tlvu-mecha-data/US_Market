@@ -2648,3 +2648,8 @@ Format:
 - Quality: ~13% average ROE, no growth for seven years, ~17-18% charge-offs; 20c fails (~2c); per-share gains from buybacks.
 - Why not now: price 1.7x tangible book for a no-growth, high-loss lender.
 - Numbers: Webull, checked against the Q2 FY2027 results release (SEC exhibit). Write-up `industries/consumer_finance/WRLD/research.md`.
+
+
+## 2026-12-21 — STRT — Watch, buy $45.37 (Duet)
+- Price $57.78 (Webull close), 0.95x book, net cash $112M, ~9x EV/OE. Intrinsic $76; buy $45.37 (MOS 40%); ~12%/yr on normal OE $20M (3.5% margin).
+- ROE under 10%, profits flat since FY2021, 20-cent test fails; Q1 FY2027 EPS down. Research: `industries/autos/STRT/`.
