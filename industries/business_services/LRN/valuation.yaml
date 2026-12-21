@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LRN"
+name: "Stride, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # paid by state school funding; enrolment fell in fall 2026 after two years of platform problems; new CEO; MOS 40%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2020-FY2026 (June year-end) and Q1 FY2027 balance sheet; Q1 FY2027 results and FY2027 guidance from Stride's 8-K ex. 99.1 (20 Oct 2026, sec.gov stored copy); CEO change and enrolment causes from a Finviz report (Oct 2026, reference). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). Q1 FY2027: revenue $639.4M (+3%), net income $64.9M, EPS $1.45 (adj. $1.37 vs $1.52); average enrolment 241.4K (-2.5%), career learning 112.2K (+2%). FY2027 guide: revenue $2.53-2.61B, adj. operating income $500-530M, capex $70-80M. FY2026: revenue $2,518M, net income $338M, EPS $7.14; bought back $189M of stock. New CEO Bob Knowling (from late July 2026) running a strategic reassessment. Convertible notes ~$418M now due within a year; finance leases ~$190M. Cash + marketable securities ~$789M (30 Sep 2026)."
+
+market:
+  price: 83.20             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 47.3   # FY2026 diluted average (includes convertible-note dilution); 42.0M outstanding
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 418     # convertible senior notes, now current (TODO maturity and settlement terms from 10-Q)
+  long_term_debt: 0
+  lease_liabilities: 190   # finance leases (computers for students), current + long-term [Fact: Webull]
+  cash: 789                # cash $547.8M + marketable securities $241.4M
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Inference] receivables from schools are large and seasonal
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: fiscal years ending June.
+history:
+  - {year: 2021, revenue: 1537, net_income: 71, dividends: 0, buybacks_net: -1, equity_end: 805, d_and_a: 90, capex: 52, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2022, revenue: 1687, net_income: 107, dividends: 0, buybacks_net: 0, equity_end: 813, d_and_a: 98, capex: 68, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2023, revenue: 1837, net_income: 127, dividends: 0, buybacks_net: 0, equity_end: 947, d_and_a: 110, capex: 68, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2024, revenue: 2040, net_income: 204, dividends: 0, buybacks_net: 0, equity_end: 1176, d_and_a: 110, capex: 62, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2025, revenue: 2405, net_income: 288, dividends: 0, buybacks_net: 0, equity_end: 1480, d_and_a: 115, capex: 60, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2026, revenue: 2518, net_income: 338, dividends: 0, buybacks_net: 189, equity_end: 1632, d_and_a: 127, capex: 79, sbc: , interest_expense: 10, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 340   # UNLEVERED. FY2027 adj. operating income $500-530M includes SBC add-back (~$40M, TODO) -> GAAP EBIT ~$470M
+                                   # x (1-25%) = ~$350M; capitalized software/curriculum plus capex run near D&A [Inference]. FY2026 net
+                                   # income $338M (incl. interest income on ~$0.8-1.0B cash). [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] FY2027 flat; career learning growing, general education enrolment falling; FY2028 targets kept
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Inference] no dividend; buybacks began FY2026 ($189M); new capital allocation committee
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] ~11.5x today
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

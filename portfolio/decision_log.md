@@ -2446,3 +2446,15 @@ Format:
 ## 2026-12-21 — MHO — Watch, buy $101 (Duet)
 - Price $112.44 (Webull close), 0.87x book. Intrinsic $194; 20%-a-year price $101; ~17%/yr on normal OE $360M (8.5% margin), ~10% if earnings stay ~$275M.
 - Net debt to capital ~2%, gross margin 21%; 20-cent test fails (7-11c). Closest homebuilder to a buy. Research: `industries/homebuilders/MHO/`.
+
+## 2026-12-21 — LRN (Stride) — Watch at $56.03 (Duet)
+
+- Decision: Watch, high risk (MOS 40%). Buy price $56.03 (20%-a-year price with an 11x exit; intrinsic $106.45 less 40% is
+  $63.87). Price $83.20 (2026-12-21); ~9.6%/yr expected.
+- Why: largest US operator of online public schools plus career learning; EPS $0.60 (FY2020) -> $7.14 (FY2026), ROE ~20-25%,
+  passes the 20c test (tool 33.5c, ~26c per share), ~$0.8B cash. But enrolment fell 2.5% in fall 2026 after two years of platform
+  problems, new CEO reassessing, FY2027 guide flat, state-funding politics, ~$418M convertibles due within a year. ~11.5x ~$340M
+  unlevered owner earnings.
+- Method: EV/owner earnings; growth 4%, 70% paid out/kept as cash, exit 11x, MOS 40%. Webull FY2020-26 + Q1 FY2027 8-K.
+- Review on: Q2 FY2027 (Jan 2027), fall 2027 enrolment, convertible settlement.
+- Plain-English doc: TODO (daily Doc limit reached; to be added)
