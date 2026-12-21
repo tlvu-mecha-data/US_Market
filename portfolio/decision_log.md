@@ -1996,3 +1996,15 @@ Format:
   and Q3 2026 10-Q (sec.gov stored copies). 2024 $546M other expense cause and debt maturities TODO.
 - Review on: FY2026 results (early Feb 2027), or a price near $22-55.
 - Plain-English doc: https://claude.ai/artifact/FvRacNZsgw7pDe1tfX4aqv
+
+## 2026-12-21 — PCAR (PACCAR) — Watch at $69.93 (Duet)
+
+- Decision: Watch. Buy price $69.93 (20%-a-year price with a 14x exit; intrinsic $108 less 30% is $76). Price $103.51
+  (2026-12-21); ~8%/yr expected (~10% if today's ~15x holds).
+- Why: best truck maker (Kenworth, Peterbilt, DAF), profitable every year, no industrial debt and $9.2B cash, record parts business,
+  ROE ~24% average. But truck demand is cyclical (net income $4.6B 2023 -> $2.4B 2025), EU cartel civil claims ($350M 2025), and the
+  20c test fails on cycle-adjusted numbers (~13-15c). ~15x ~$3.2B normalised levered earnings.
+- Method: levered owner earnings vs market cap less excess cash ($6.2B); Financial Services debt operating. Growth 5% then 4%,
+  payout 70%, exit 14x, MOS 30%. Webull FY2016-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (~late Jan 2027), or a price near $70-80.
+- Plain-English doc: https://claude.ai/artifact/PYLZQyi6avausd2yGmTZjC
