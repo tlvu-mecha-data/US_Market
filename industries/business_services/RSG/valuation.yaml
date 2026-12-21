@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RSG"
+name: "Republic Services, Inc."
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: low                  # landfill moat, recession-resistant volumes, price above inflation; debt ~2.5x EBITDA; MOS 25%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; 2026 figures checked against RSG's Q3 2026 earnings release (PR Newswire / 8-K, 29 Oct 2026). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-19/21 (Duet thread). Q3 2026 (30 Sep 2026): debt 14,055 (48 current + 14,007 long-term), cash 92, 305.0m shares outstanding, 306.5m Q3 diluted average. 2026 guide (raised Q3): revenue $17.425-17.475B, adjusted EBITDA $5.550-5.575B, operating cash flow $4.51-4.57B, property and equipment received $1.97-2.01B, adjusted free cash flow $2.565-2.585B. New $5B buyback program 2027-29."
+
+market:
+  price: 240.87            # USD per share, close 2026-12-17 (Webull daily bar); 242.76 on 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 306.5  # Q3 2026 weighted-average diluted (Webull, matches release)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 48
+  long_term_debt: 14007    # includes finance leases
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025
+  cash: 92
+  short_term_investments: 0
+  operating_cash_needed: 170   # ~1% of sales
+  minority_interest: 2
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income = GAAP (2017 includes a $464M one-off tax reform gain).
+# buybacks_net = net stock repurchased less issued (cash flow statement). interest_expense = net interest (non-operating).
+history:
+  - {year: 2016, revenue: 9388, net_income: 613, dividends: 419, buybacks_net: 404, equity_end: 7694, d_and_a: 991, capex: 928, sbc: , interest_expense: 323, other_adjustments: 0}
+  - {year: 2017, revenue: 10042, net_income: 1278, dividends: 441, buybacks_net: 611, equity_end: 7961, d_and_a: 1036, capex: 990, sbc: , interest_expense: 345, other_adjustments: 0}
+  - {year: 2018, revenue: 10041, net_income: 1037, dividends: 462, buybacks_net: 737, equity_end: 7930, d_and_a: 1033, capex: 1072, sbc: , interest_expense: 418, other_adjustments: 0}
+  - {year: 2019, revenue: 10299, net_income: 1073, dividends: 491, buybacks_net: 399, equity_end: 8121, d_and_a: 1041, capex: 1207, sbc: , interest_expense: 498, other_adjustments: 0}
+  - {year: 2020, revenue: 10154, net_income: 967, dividends: 523, buybacks_net: 99, equity_end: 8489, d_and_a: 1159, capex: 1195, sbc: , interest_expense: 469, other_adjustments: 0}
+  - {year: 2021, revenue: 11295, net_income: 1290, dividends: 553, buybacks_net: 264, equity_end: 8980, d_and_a: 1268, capex: 1316, sbc: , interest_expense: 501, other_adjustments: 0}
+  - {year: 2022, revenue: 13511, net_income: 1488, dividends: 593, buybacks_net: 217, equity_end: 9687, d_and_a: 1441, capex: 1454, sbc: , interest_expense: 558, other_adjustments: 0}
+  - {year: 2023, revenue: 14965, net_income: 1731, dividends: 638, buybacks_net: 262, equity_end: 10543, d_and_a: 1599, capex: 1631, sbc: , interest_expense: 596, other_adjustments: 0}
+  - {year: 2024, revenue: 16032, net_income: 2045, dividends: 687, buybacks_net: 482, equity_end: 11407, d_and_a: 1784, capex: 1855, sbc: , interest_expense: 785, other_adjustments: 0}
+  - {year: 2025, revenue: 16591, net_income: 2139, dividends: 738, buybacks_net: 870, equity_end: 11969, d_and_a: 1814, capex: 1887, sbc: , interest_expense: 729, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3100  # UNLEVERED. Built in research.md §6: levered owner earnings ~$2.46B on the 2026 guide
+                                   # (operating cash flow ~$4.54B - property and equipment received ~$1.99B, all treated as
+                                   # maintenance - SBC ~$0.09B [Inference, TODO: 10-K amount]) + after-tax interest ~$0.63B
+                                   # (~$0.81B x (1 - 22%)).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07                 # [Inference] price 4-5%/yr above cost inflation, flat volume, tuck-in deals, ~1%/yr fewer shares
+  growth_6_10: 0.06                # [Inference] normalized EPS grew ~13.7%/yr 2016-25 but helped by debt-funded deals; slower later
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # [Fact-based] 9M 2026 dividends $577M + buybacks $856M = 63% of adj. FCF; plus $1.1B of deals
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] below ~28x today; same exit as WM
+  target_return: 0.20
+  margin_of_safety: 0.25           # low business risk
+  buy_price_override:

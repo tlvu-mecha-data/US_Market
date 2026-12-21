@@ -1532,3 +1532,12 @@ Format:
   against the Q3 2026 release (8-K, sec.gov) and the 2025 10-K. Store lease liability TODO from the 10-Q.
 - Review on: FY2026 results (late January 2027).
 - Plain-English doc: https://claude.ai/artifact/WzdAeDjkHnGBzJVYqaaYDY
+
+## 2026-12-21 — RSG (Republic Services) — Watch
+- Price: $240.87 (Webull close 2026-12-17)  Buy price: **$101**  Intrinsic value: $148; after 25% MOS $110.91; 20%-return price $100.85
+- Thesis: No. 2 US solid waste hauler and landfill owner; landfill moat, route density, price +5.3% vs volume −0.6% (Q3 2026),
+  adj. EBITDA margin 31.8%. ROE on start equity ~12% (2020) → ~19% (2024–26). Debt $14.1B, ~2.5x EBITDA (lower than WM).
+- Retained test: ~21c (2016–25) and ~19.5c (2020–25) per share on normalized EPS, at the hurdle; ~10–12c counting ~$5.9B debt added.
+- Why only Watch: ~28.3x unlevered owner earnings (~$3.1B), richer than WM; expected ~3.7%/yr at $240.87 (~10% if 28x holds).
+- Method: EV/owner earnings; growth 7% then 6%, terminal 3%, payout 90%, exit 20x, MOS 25% (low risk).
+- Review on: FY2026 10-K (Feb 2027): SBC, leases, landfill liabilities, equity-method investment losses ($158M 9M 2026).
