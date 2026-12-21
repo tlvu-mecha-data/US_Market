@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "CRH"
+name: "CRH plc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # aggregates, cement, asphalt, ready-mix and building products; ~3/4 North America [Reference]
+tailwind: tailwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Primary listing moved to NYSE in 2023 [Reference]. Net income here excludes the one-off gains on businesses sold in 2018 ($1.39B) and 2022 ($1.19B) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]. Q1 is seasonally a loss (winter)."
+
+market:
+  price: 87.12              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 665.1   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4942     # current debt incl. leases and notes (Webull)
+  long_term_debt: 15315     # incl. leases $511M
+  lease_liabilities: 0
+  cash: 5108
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 1428
+  non_operating_assets: 415 # long-term investments (Webull)
+
+history:
+  - {year: 2018, revenue: 27449, net_income: 1497, dividends: 619, buybacks_net: 897, equity_end: 18700, d_and_a: 1337, capex: 1324, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 28132, net_income: 1627, dividends: 652, buybacks_net: 932, equity_end: 19200, d_and_a: 1787, capex: 1374, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 27587, net_income: 1122, dividends: 707, buybacks_net: 243, equity_end: 19700, d_and_a: 1694, capex: 996, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 29206, net_income: 2451, dividends: 906, buybacks_net: 883, equity_end: 20200, d_and_a: 1765, capex: 1554, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 32723, net_income: 2672, dividends: 906, buybacks_net: 883, equity_end: 22100, d_and_a: 1577, capex: 1554, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 34949, net_income: 3178, dividends: 940, buybacks_net: 3063, equity_end: 21200, d_and_a: 1633, capex: 1817, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 35572, net_income: 3492, dividends: 1706, buybacks_net: 1474, equity_end: 21600, d_and_a: 1798, capex: 2578, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 37447, net_income: 3753, dividends: 996, buybacks_net: 1181, equity_end: 24100, d_and_a: 2156, capex: 2713, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4400 # UNLEVERED [Inference]: operating profit 2025 $5.44B (TTM $5.65B) x (1 - 22% tax) = $4.24B + D&A $2.16B
+                                  # - sustaining capex ~$1.8B (total capex $2.7B incl. growth) - working capital ~$0.25B = ~$4.4B.
+                                  # Check: free cash flow 2023 $3.2B, 2024 $2.4B, 2025 $2.9B, TTM $2.5B after all capex and interest.
+                                  # Also spends ~$3-4B a year on bolt-on purchases (not in owner earnings).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05                # [Inference] aggregates/cement price rises + US infrastructure and data-centre building
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 15                  # [Guess] below today's ~17x; aggregates peers trade higher
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
