@@ -1690,3 +1690,10 @@ Format:
   the Q3 2026 release (8-K, sec.gov).
 - Review on: Q4 2026 results and 2027 guide (Feb 2027), PAMA law, breach count and cost, or a price near $95-130.
 - Plain-English doc: https://claude.ai/artifact/5RYP8Z3NgVRkJvQSZEPxAM
+
+## 2026-12-21 — MSM (MSC Industrial Direct): Watch, buy price $43.62 (Duet)
+
+- Price $118.07 (Dec 18 close); intrinsic ~$67; EV/OE 24.8x; expected return ~−2% to +2% a year.
+- Retained earnings test n/a: paid out ~99% of profit FY2018–26; profit per share flat for nine years ($4.05 → $3.98).
+- Issues: margins down from ~13% to ~9.5%, growth now mostly price, $41.8M Digital Core write-off, reclassification lawsuit.
+- Numbers: Webull, checked against the FY2026 Q4 release. Write-up `industries/business_services/MSM/research.md`; Claude Doc https://claude.ai/artifact/4TeAWqUfjYGXmLzxHNVk8A.

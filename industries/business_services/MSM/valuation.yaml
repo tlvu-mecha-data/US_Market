@@ -1,0 +1,67 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Fiscal year ends late Aug / early Sep (FY2026 = year to Aug 29 2026). Net income is from continuing operations,
+# to MSC (FY2018 excludes a $40M gain from discontinued operations). Equity is MSC shareholders' equity (excl. minority).
+# Dividends include specials: FY2020 $444M and FY2021 $363M include special dividends.
+# Buybacks are net of shares issued (FY2020, FY2022 net issuance shown as negative). FY2024 buybacks ($174M) followed the
+# Oct 2023 end of the dual class shares (each Class B share became 1.225 Class A shares).
+# OE basis [Inference], UNLEVERED (EV already counts the debt):
+#   normal sales ~$4.1B (FY2026 $4.01B; FY2027 Q1 guide +9.5-10.5% is mostly price inflation)
+#   x 9.5% normal adjusted operating margin (FY2026 9.5%, FY2025 8.4%, Q1 FY2027 guide 9.5-10.1%; 12-13% in FY2017-18,
+#   FY2022-23) = ~$390M, less ~$10M of "restructuring and other" that recurs every year, = ~$380M; capex guide
+#   $90-100M is about equal to D&A ($100-105M), so no extra deduction; stock pay ($19M) is already in operating costs;
+#   tax 25% => ~$285M. Check: FY2026 adjusted EPS $4.69 x 56.0M = $263M + after-tax interest ~$16M = ~$279M.
+ticker: MSM
+name: MSC Industrial Direct
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-21'
+source: Webull annual statements FY2017-FY2026 (SEC data site not used), checked against MSC's FY2026 Q4 release
+  (8-K ex 99.1, Oct 22 2026); price Webull close Dec 18 2026.
+notes: 'Lean deep dive 2026-12-21 (Duet). US distributor of metalworking and MRO supplies (cutting tools, fasteners,
+  safety) to manufacturers; vending and in-plant service. Pays out ~100% of profit; profit flat for 9 years.'
+market:
+  price: 118.07
+  price_date: '2026-12-18'
+  price_source: Webull close (pre_close on Dec 21 snapshot)
+  diluted_shares_m: 56.0
+balance_sheet:
+  period: 'FY2026 (Aug 29 2026)'
+  short_term_debt: 317.2
+  long_term_debt: 159.8
+  lease_liabilities: 0        # TODO: need operating lease liability from the FY2026 10-K; rent is already a cost
+  cash: 65.0
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2017, revenue: 2888, net_income: 231, dividends: 102, buybacks_net: 18, equity_end: 1225, d_and_a: 63, capex: 47}
+- {year: 2018, revenue: 3204, net_income: 289, dividends: 125, buybacks_net: 54, equity_end: 1387, d_and_a: 63, capex: 45}
+- {year: 2019, revenue: 3364, net_income: 289, dividends: 146, buybacks_net: 64, equity_end: 1479, d_and_a: 65, capex: 52}
+- {year: 2020, revenue: 3192, net_income: 251, dividends: 444, buybacks_net: -14, equity_end: 1315, d_and_a: 69, capex: 47}
+- {year: 2021, revenue: 3243, net_income: 217, dividends: 363, buybacks_net: 37, equity_end: 1151, d_and_a: 69, capex: 54}
+- {year: 2022, revenue: 3692, net_income: 340, dividends: 167, buybacks_net: -12, equity_end: 1350, d_and_a: 70, capex: 61}
+- {year: 2023, revenue: 4009, net_income: 343, dividends: 177, buybacks_net: 63, equity_end: 1479, d_and_a: 75, capex: 92}
+- {year: 2024, revenue: 3821, net_income: 259, dividends: 187, buybacks_net: 174, equity_end: 1392, d_and_a: 81, capex: 99}
+- {year: 2025, revenue: 3770, net_income: 199, dividends: 190, buybacks_net: 27, equity_end: 1388, d_and_a: 91, capex: 93}
+- {year: 2026, revenue: 4010, net_income: 223, dividends: 194, buybacks_net: 10, equity_end: 1426, d_and_a: 101, capex: 81}
+assumptions:
+  normalized_owner_earnings: 285   # UNLEVERED, see header
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.85                # ~15% of OE goes into stock and receivables as sales grow
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.30
+  buy_price_override: null
