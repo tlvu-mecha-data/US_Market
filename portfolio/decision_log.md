@@ -2154,3 +2154,18 @@ Format:
 - Why not now: no growth (Q3 2026 revenue and EBITDAR flat), Las Vegas softening, leased properties.
 - Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/BYD/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — SLGN (Silgan Holdings) — Watch at $21.89 (Duet)
+
+- Decision: Watch. Buy price $21.89 = intrinsic $31.27 less 30%. The tool's 20%-a-year price is below zero at a 13x exit
+  (net debt ~$4.1B vs exit EV ~$8.0B), so we use intrinsic less the margin of safety, as for HCA. Close $37.42
+  (2026-12-21); ~3.2%/yr expected (~14% if today's ~16.1x multiple holds).
+- Why: largest US metal food-can maker (>50% of units), ~90% of can sales under multi-year pass-through deals, Nestlé ~14%
+  of sales to 2032; dispensing (pumps, Rx) is the best segment. Cheapest in the packaging folder (~16x owner earnings).
+  But net income fell from $359M (2021) to $288M (2025) despite ~$1.7B of deals since 2021, so the 20c test fails clearly
+  (~7-9c per share; tool -2c); debt ~$4.5B; food-can volumes soft; Trivium combination (mid-2027) adds a 40% partner.
+- Method: EV/owner earnings on normal NI ~$315M (2026 GAAP guide), unlevered OE ~$505M; cash adjusted for pack-season
+  working capital; growth 4% then 3%, payout 50%, exit 13x, MOS 30% (medium risk). Numbers from Webull, checked against
+  the FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Leases [Guess $200M] and founder ownership TODO.
+- Review on: FY2026 results (late Jan 2027), the Trivium closing (mid-2027), or a price near $22.
+- Plain-English doc: https://claude.ai/artifact/Gk2Ht2u3g86CnmQCZ6Rav1
