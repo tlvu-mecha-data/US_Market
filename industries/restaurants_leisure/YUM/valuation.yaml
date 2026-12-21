@@ -1,0 +1,71 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "YUM"
+name: "Yum! Brands, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~98% franchised KFC (35,400 units, mostly outside the US) + Taco Bell (US cash engine) + Habit.
+                           # Offsets: ~$11.6B debt (~4x target leverage), Taco Bell US food-safety hit Q3 2026 (-4% comps),
+                           # IRS claim of ~$4B+ over a 2014 reorganization (no reserve) [Reference], KFC emerging-market/currency exposure.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Q3 2026 10-Q and 1 Sep 2026 8-K read on sec.gov Archives (Pizza Hut sale terms, proceeds, gain, buybacks, SBC, special items); FY2025 division profit from the Q4 2025 release (Business Wire, 3 Feb 2026); Q3 2026 results from press coverage; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Pizza Hut sold Aug-Sep 2026 (net proceeds $2.38B, pre-tax gain $1.68B), so TTM GAAP EPS ($12.46) is not normal. Equity negative (-$6.2B at Q3 2026) from debt-funded buybacks: ROE meaningless; judged on ROA, ROIC and the per-share retained earnings test."
+
+market:
+  price: 165.65            # close 2026-12-18 (Webull pre_close; traded ~$163.5 intraday 12-21)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 270.0  # 268.3m outstanding (Webull) + ~2m dilution; Q3 2026 diluted average was 274m before Q3 buybacks
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2141    # short-term borrowings (10-Q), due by H1 2027
+  long_term_debt: 9459
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 2108               # includes Pizza Hut proceeds not yet spent
+  short_term_investments: 0
+  operating_cash_needed: 160  # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Equity negative every year; ROE not meaningful.
+history:
+  - {year: 2016, revenue: 6356, net_income: 1643, dividends: 744, buybacks_net: 5403, equity_end: , d_and_a: 310, capex: 427, sbc: , interest_expense: 305, other_adjustments: 0}
+  - {year: 2017, revenue: 5878, net_income: 1340, dividends: 416, buybacks_net: 1960, equity_end: , d_and_a: 253, capex: 318, sbc: , interest_expense: 440, other_adjustments: 0}
+  - {year: 2018, revenue: 5688, net_income: 1542, dividends: 462, buybacks_net: 2390, equity_end: -7926, d_and_a: 137, capex: 234, sbc: , interest_expense: 443, other_adjustments: 0}
+  - {year: 2019, revenue: 5597, net_income: 1294, dividends: 511, buybacks_net: 815, equity_end: -8016, d_and_a: 112, capex: 196, sbc: , interest_expense: 553, other_adjustments: 0}
+  - {year: 2020, revenue: 5652, net_income: 904, dividends: 566, buybacks_net: 239, equity_end: -7891, d_and_a: 146, capex: 160, sbc: , interest_expense: 469, other_adjustments: 0}
+  - {year: 2021, revenue: 6584, net_income: 1575, dividends: 592, buybacks_net: 1591, equity_end: -8373, d_and_a: 164, capex: 230, sbc: , interest_expense: 458, other_adjustments: 0}
+  - {year: 2022, revenue: 6842, net_income: 1325, dividends: 649, buybacks_net: 1200, equity_end: -8876, d_and_a: 146, capex: 279, sbc: , interest_expense: 516, other_adjustments: 0}
+  - {year: 2023, revenue: 7076, net_income: 1597, dividends: 678, buybacks_net: 50, equity_end: -7858, d_and_a: 153, capex: 285, sbc: , interest_expense: 506, other_adjustments: 0}
+  - {year: 2024, revenue: 7549, net_income: 1486, dividends: 752, buybacks_net: 441, equity_end: -7648, d_and_a: 175, capex: 257, sbc: , interest_expense: 510, other_adjustments: 0}
+  - {year: 2025, revenue: 8214, net_income: 1559, dividends: 789, buybacks_net: 552, equity_end: -7325, d_and_a: 206, capex: 371, sbc: , interest_expense: 500, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1850   # UNLEVERED, pro forma without Pizza Hut. FY2025 operating profit ex-special ~$2,664m
+                                    # (GAAP $2,574m + ~$90m special charges); less Pizza Hut division profit $340m -> ~$2,325m.
+                                    # 2026 core operating profit ex-Pizza Hut +10%/+8%/+1% in Q1-Q3 -> take +6% -> ~$2,465m.
+                                    # Tax ~24% (2025 effective 24.9%) -> ~$1,875m. D&A ~$245m TTM, maintenance capex 1.1x D&A
+                                    # (~$270m) -> -$25m. ~$1,850m. SBC (~$70m/yr) already a cost in operating profit.
+                                    # Levered: (2,465 - ~$430m interest) x 0.76 = ~$1,545m = ~$5.70/share.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.07                  # [Inference] company algorithm: 5% units, 7% system sales, 8%+ core operating profit.
+                                    # Delivered: GAAP operating profit +4.9%/yr 2019-25; core +7% in 2025; ~+6% 2026 ex-PH with
+                                    # the Taco Bell hit. KFC units +7% but mostly in low-royalty emerging markets.
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95                # dividends + buybacks ~ all free cash flow (+ debt growth)
+  holding_years: 5
+  exit_ev_oe: 20                    # [Guess] below today's ~29x; same as MCD/QSR for a mature franchisor
+  target_return: 0.20
+  margin_of_safety: 0.30            # medium risk: leverage, IRS claim, Taco Bell food safety, emerging-market FX
+  buy_price_override:

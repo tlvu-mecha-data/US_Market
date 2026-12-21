@@ -1640,3 +1640,11 @@ Format:
 - Why not now: Q4 FY2026 EPS $0.06, home gross margin 12.2% (Q1 FY2027 guide ~11%) vs 21–25% at DHI/PHM/NVR; volume-first plus land-light (97% optioned, Millrose) squeezes margins when sales slow; orders −20%; buybacks + dividends 171% of FY2026 profit.
 - Numbers: Webull, checked against the FY2026 results release (16 Dec 2026) and Millrose spin-off release. Write-up `industries/homebuilders/LEN/research.md`.
 - Review on: Q1 FY2027 results (Mar 2027), FY2026 10-K (Jan 2027), dividend decision.
+
+## 2026-12-21 — YUM (Yum! Brands): Watch, buy price $60.51 (Duet)
+
+- Decision: Watch. Intrinsic $86 (10% discount, 7%/5%/2.5% growth); 30% margin of safety (medium risk) → $60.51; 20%/yr price with 20x exit $65. Price $165.65 (close 2026-12-18), ~29x unlevered owner earnings (~$1.85B pro forma without Pizza Hut), ~3%/yr expected (~10% if the multiple held).
+- Quality: ~98% franchised KFC + Taco Bell; ROA ~21%, ROIC ~50%; equity negative (ROE meaningless). 20c test fails: ~9c per share 2019-25 on GAAP EPS, ~12c on normalized EPS, ~7c counting new debt.
+- Why not now: needs a ~63% fall; Pizza Hut sold Aug-Sep 2026 ($2.38B proceeds, $1.68B gain inflates TTM EPS to $12.46); Taco Bell US comps -4% in Q3 2026 after a cyclospora outbreak; $11.6B debt; IRS claim reported at ~$4B+ over a 2014 reorganization with no reserve [Reference, to confirm].
+- Numbers: Webull, checked against the Q3 2026 10-Q, the 1 Sep 2026 8-K and the Q4 2025 release. Write-up `industries/restaurants_leisure/YUM/research.md`; Claude Doc https://claude.ai/artifact/JZ8tHfcrdqboMHcCsFYSjX.
+- Review on: Q4 2026 results (Feb 2027): Taco Bell US comps, 2027 outlook, use of Pizza Hut cash, IRS case in the 10-K.
