@@ -37,3 +37,4 @@ Source: SEC EDGAR 10-K data (write the date you pulled it).
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
+| LEN | Watch | $34 | [research](LEN/research.md) (2026-12-21: ROE ~4% FY2026, gross margin 12.2% Q4 vs 21–25% at DHI/PHM/NVR; 20c test fails) |
