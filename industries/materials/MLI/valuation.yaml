@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions (after the 2-for-1 split in 2024).
+
+ticker: "MLI"
+name: "Mueller Industries, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # copper tube, fittings, valves; copper cost passed through; housing and HVAC demand; margins well above pre-2021
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). 2-for-1 split in 2024 [Reference]; Webull EPS before 2020 is on the old share count (halve it). Equity_end = book value per share x approx. year-end shares [Inference]. No debt; $1.48B cash at Q3 2026."
+
+market:
+  price: 52.36              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 218.0   # shares outstanding 26 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 5
+  lease_liabilities: 0
+  cash: 1481
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 31
+  non_operating_assets: 109 # long-term investments (Webull)
+
+history:
+  - {year: 2017, revenue: 2266, net_income: 74, dividends: 197, buybacks_net: 0, equity_end: 514, d_and_a: 34, capex: 46, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 2508, net_income: 104, dividends: 23, buybacks_net: 34, equity_end: 548, d_and_a: 40, capex: 38, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 2431, net_income: 101, dividends: 22, buybacks_net: 2, equity_end: 630, d_and_a: 43, capex: 31, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2398, net_income: 139, dividends: 22, buybacks_net: 6, equity_end: 768, d_and_a: 45, capex: 44, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3769, net_income: 469, dividends: 29, buybacks_net: 5, equity_end: 1205, d_and_a: 45, capex: 32, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 3982, net_income: 658, dividends: 56, buybacks_net: 38, equity_end: 1751, d_and_a: 44, capex: 38, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3420, net_income: 603, dividends: 67, buybacks_net: 19, equity_end: 2324, d_and_a: 40, capex: 54, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3769, net_income: 605, dividends: 89, buybacks_net: 49, equity_end: 2743, d_and_a: 53, capex: 80, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4179, net_income: 765, dividends: 109, buybacks_net: 244, equity_end: 3191, d_and_a: 69, capex: 69, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 650  # UNLEVERED, mid-cycle [Inference]: operating profit averaged ~$0.81B 2021-25 (TTM $1.08B, before 2021 only
+                                  # ~$0.15-0.23B); use ~$0.85B x (1 - 24% tax) = $0.65B; D&A ~$0.07B ~= capex ~$0.07B.
+                                  # TTM to Q3 2026: net income $864M, EPS $3.91, CFO $770M, capex $80M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                # [Inference] housing/HVAC/plumbing demand; small bolt-on purchases
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 13                  # [Guess] metal fabricator, margins may fall back
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
