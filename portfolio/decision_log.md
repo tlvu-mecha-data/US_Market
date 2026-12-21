@@ -1577,3 +1577,12 @@ Format:
 - Why not now: 4.0x net leverage, Popeyes comps negative, BK US recovery paid for with remodel money, 3G (~21%) selling, low tax rate at risk.
 - Numbers: Webull, checked against RBI 8-K releases (Q3 2026, FY2025, FY2023, FY2022, FY2020). Write-up `industries/restaurants_leisure/QSR/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — AIT (Applied Industrial Technologies) — Watch
+- Price: $290.85 (Webull close 2026-12-18)  Buy price: **$157**  Intrinsic value: $237; after 30% MOS $165.90; 20%-return price $156.94
+- Thesis: Industrial MRO and engineered-systems distributor (bearings, power transmission, fluid power, flow control,
+  automation); Service Center 64%, Engineered Solutions 36%. ROE on start equity 22–30% since FY2022, almost no debt.
+- Retained test: dollar test 28c FY2021–26 (passes, from a depressed FY2021 base); per share ~18c FY2019–26: borderline.
+- Why only Watch: ~24.4x owner earnings (~$450M), expected ~5.4%/yr at $290.85.
+- Method: EV/owner earnings; growth 8% then 6%, terminal 3%, payout 75%, exit 18x, MOS 30% (medium risk).
+- Review on: Q2 FY2027 results (late Jan 2027); FY2026 10-K leases still TODO.

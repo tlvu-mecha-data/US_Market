@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal years end June 30.
+# FY2020 and FY2021 net income include non-cash impairments/charges (Webull "unusual" $140M FY2020, $57M FY2021).
+# OE basis [Inference]: FY2027 guide sales +4.0-6.5% (~$5.2B) at a normal EBITDA margin ~12.3% (FY2024-26 12.2-12.4%,
+# FY2027 guide 12.5-12.8%) = ~$640M; less upkeep capex ~$35M (actual capex $24-27M/yr FY2023-26, Q1 FY27 $13M);
+# amortisation of bought customer lists (~$35M/yr) is added back and bolt-on buying counted as growth spending, as for
+# FERG/CNM. Less interest ~$12M on ~$280M revolver; tax 24% (FY2026 23.8%) => ~$450M. SBC (~$13M) already expensed.
+ticker: AIT
+name: Applied Industrial Technologies
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-21'
+source: Webull annual and quarterly statements, checked against AIT's FY2026 release (8-K ex 99.1, Aug 13 2026) and Q1
+  FY2027 release (8-K ex 99.1, Oct 27 2026); price Webull close.
+notes: 'Lean deep dive 2026-12-21 (Duet). Industrial distributor: bearings, power transmission, fluid power, flow control
+  and automation; ~580 service centers. Service Center 64% of FY2026 sales, Engineered Solutions 36%.'
+market:
+  price: 290.85
+  price_date: '2026-12-18'
+  price_source: Webull close (pre_close on 2026-12-21)
+  diluted_shares_m: 37.0
+balance_sheet:
+  period: 'Q1 FY2027 (Sep 30 2026)'
+  short_term_debt: 0
+  long_term_debt: 282.3
+  lease_liabilities: 0        # TODO: need operating lease liability from the FY2026 10-K; rent is already a cost in operating profit
+  cash: 112.2
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 3473, net_income: 144, dividends: 47, buybacks_net: 11, equity_end: 897, d_and_a: 62, capex: 19}
+- {year: 2020, revenue: 3246, net_income: 24, dividends: 49, buybacks_net: 0, equity_end: 844, d_and_a: 63, capex: 20}
+- {year: 2021, revenue: 3236, net_income: 145, dividends: 51, buybacks_net: 40, equity_end: 933, d_and_a: 55, capex: 16}
+- {year: 2022, revenue: 3811, net_income: 257, dividends: 52, buybacks_net: 13, equity_end: 1149, d_and_a: 54, capex: 18}
+- {year: 2023, revenue: 4413, net_income: 347, dividends: 53, buybacks_net: 1, equity_end: 1458, d_and_a: 53, capex: 26}
+- {year: 2024, revenue: 4479, net_income: 386, dividends: 56, buybacks_net: 73, equity_end: 1689, d_and_a: 52, capex: 25}
+- {year: 2025, revenue: 4563, net_income: 393, dividends: 64, buybacks_net: 153, equity_end: 1845, d_and_a: 60, capex: 27}
+- {year: 2026, revenue: 4967, net_income: 415, dividends: 73, buybacks_net: 317, equity_end: 1862, d_and_a: 66, capex: 24}
+assumptions:
+  normalized_owner_earnings: 450
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.30
+  buy_price_override: null
