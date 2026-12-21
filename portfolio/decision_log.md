@@ -1833,3 +1833,31 @@ Format:
 - Why: commodity cycles; the market prices 2026 earnings. Pipelines steady but fully priced.
 - Too hard: EXE, CRC, AR, CNX, KNTK, ET, NGL, PBF, DK, CVI, CLMT, VG.
 - Review on: an oil or refining bust; FY2026 10-Ks (Feb 2027).
+## 2026-12-21 — ODC (Oil-Dri) — Watch at $31.66 (Duet)
+
+- Decision: Watch. Buy price $31.66 (20%-a-year price with a 16x exit; intrinsic $53 less 30% is $37.25). Close $68.96
+  (2026-12-21); ~1.5%/yr expected (~7% if today's ~21.5x multiple holds).
+- Why: low-cost clay miner (own reserves, 40+ years), cat litter ~2/3 of sales, B2B purification/ag/animal-health clays
+  ~56% of segment profit; net cash. Price rises after the FY2022 trough lifted ROE from 3.5% to 20-26% and pass the 20c
+  test (~32c dividends-only FY2021-26; ~21-26c on a fairer base). But margins sit near decade highs and are slipping
+  (Q1 FY2027 gross margin 27.2% vs 29.5%, NI -12% on freight and packaging), Walmart is 18% of sales, rivals are much
+  bigger, and Class B (10 votes) gives the Jaffee family control.
+- Method: EV/owner earnings on normal NI ~$50M (FY2026 had a legal settlement gain), OE ~$46M; growth 5% then 4%, payout
+  45%, exit 16x, MOS 30% (medium risk). Numbers from Webull, checked against the FY2026 Q4 and Q1 FY2027 releases and
+  the FY2026 10-K (sec.gov). Lease liabilities, Ultra Pet price, landfill note TODO.
+- Review on: Q2 FY2027 results (~early Mar 2027), or a price near $32-40.
+- Plain-English doc: https://claude.ai/artifact/4UAsXWtSaEH4o2PHzmksvF
+
+## 2026-12-21 — MGRC (McGrath RentCorp) — Watch at $41.18 (Duet)
+
+- Decision: Watch. Buy price $41.18 (20%-a-year price with a 14x exit; intrinsic $97 less 30% is $68). Price $123.83
+  (2026-12-21); ~1%/yr expected (~8% if today's ~21x multiple holds).
+- Why: steady rental business (modular classrooms and offices, storage, test equipment) with 35+ years of dividend increases,
+  but growth needs a lot of fleet: ROE ~13%, 20c test fails (~15c per share 2020-25, 12-17c by method). Debt rising again to
+  $618M as 2026 fleet capex was raised to $270-290M for data-center test-equipment demand; modular sales down, revenue guide cut.
+  New CEO (internal, Apr 2026). ~20.8x owner earnings (~$175M unlevered).
+- Method: EV/owner earnings; growth 6% then 5%, incremental return 12% (payout 50%), exit 14x, MOS 30%. Numbers from Webull,
+  checked against the Q3 2026 release (8-K ex 99.1, sec.gov). 2024 shown without the $180M WillScot fee. 10-K leases, legal,
+  insider stake TODO.
+- Review on: FY2026 results (~late Feb 2027), or a price near $45-55.
+- Plain-English doc: https://claude.ai/artifact/AtrFVM2Ax6nob9tdfwG9ZJ

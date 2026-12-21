@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ODC"
+name: "Oil-Dri Corporation of America"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small family-controlled maker; Walmart ~18% of sales; freight/packaging/energy cost swings hit margins
+tailwind: neutral          # folder call is headwind (commodity chemicals); cat litter and absorbents are steady consumer/industrial staples
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (fiscal years end July 31); checked against Oil-Dri FY2026 Q4 release (8-K ex. 99.1, Oct 2026), FY2026 10-K (Walmart 18%, Class B 10 votes, reserves 40+ years, shares out Sep 30 2026) and Q1 FY2027 release (8-K ex. 99.1, Dec 2026), sec.gov archive; Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). 2-for-1 split Jan 2025; Webull diluted share counts for FY2023-24 look wrong, so per-share figures use company totals over ~14.4M shares (count roughly flat for a decade). Two share classes: Class B (10 votes, Jaffee family) gets ~80% of the Common dividend; total shares used."
+
+market:
+  price: 68.96             # Webull close 2026-12-21 (after-hours snapshot); $65.79 close 2026-12-18
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 14.48  # Common 10.245M + Class B 4.234M at Sep 30 2026 (10-K cover)
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 1.0
+  long_term_debt: 37.9
+  lease_liabilities: 10    # [Guess] operating leases not split out; TODO check 10-K lease note
+  cash: 74.3
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements, fiscal years end July 31. buybacks_net = net stock repurchased.
+# maintenance_capex = our estimate (~D&A plus a little for inflation and mine development) [Guess].
+history:
+  - {year: 2017, revenue: 262.3, net_income: 10.8, dividends: 5.9, buybacks_net: 0, equity_end: 126.0, d_and_a: 12.8, capex: 14.8, maintenance_capex: 13, sbc: 0, interest_expense: 1.0, other_adjustments: 0}
+  - {year: 2018, revenue: 266.0, net_income: 8.2, dividends: 6.2, buybacks_net: 0, equity_end: 131.9, d_and_a: 12.8, capex: 15.1, maintenance_capex: 13, sbc: 0, interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2019, revenue: 277.0, net_income: 12.6, dividends: 6.7, buybacks_net: 0.1, equity_end: 135.5, d_and_a: 13.3, capex: 15.0, maintenance_capex: 13.5, sbc: 0, interest_expense: 0.3, other_adjustments: 0}
+  - {year: 2020, revenue: 283.2, net_income: 18.7, dividends: 7.0, buybacks_net: 5.5, equity_end: 148.0, d_and_a: 13.9, capex: 14.7, maintenance_capex: 14, sbc: 0, interest_expense: 0.3, other_adjustments: 0}
+  - {year: 2021, revenue: 305.0, net_income: 11.0, dividends: 7.2, buybacks_net: 3.1, equity_end: 159.2, d_and_a: 14.2, capex: 18.8, maintenance_capex: 14.5, sbc: 0, interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2022, revenue: 348.6, net_income: 5.6, dividends: 7.4, buybacks_net: 11.8, equity_end: 150.3, d_and_a: 13.5, capex: 22.0, maintenance_capex: 15, sbc: 0, interest_expense: 0.8, other_adjustments: 0}
+  - {year: 2023, revenue: 413.0, net_income: 29.5, dividends: 7.4, buybacks_net: 1.1, equity_end: 177.1, d_and_a: 15.5, capex: 24.4, maintenance_capex: 17, sbc: 0, interest_expense: 1.1, other_adjustments: 0}
+  - {year: 2024, revenue: 437.6, net_income: 39.4, dividends: 7.8, buybacks_net: 2.8, equity_end: 210.6, d_and_a: 19.3, capex: 32.0, maintenance_capex: 20, sbc: 0, interest_expense: 1.1, other_adjustments: 0}
+  - {year: 2025, revenue: 485.6, net_income: 54.0, dividends: 8.4, buybacks_net: 2.3, equity_end: 259.1, d_and_a: 22.0, capex: 32.6, maintenance_capex: 23, sbc: 0, interest_expense: 1.7, other_adjustments: 0}
+  - {year: 2026, revenue: 493.8, net_income: 57.0, dividends: 10.4, buybacks_net: 12.6, equity_end: 297.7, d_and_a: 23.2, capex: 34.2, maintenance_capex: 25, sbc: 0, interest_expense: 1.7, other_adjustments: -2}
+
+assumptions:
+  normalized_owner_earnings: 46    # LEVERED (net cash, so ~equal unlevered). Normal NI ~$50M: gross margin ~26-27%
+                                   # (peak 29.5% FY2025, 27.8% FY2026, 27.2% Q1 FY27 as freight +26%/t, packaging +25%/t;
+                                   # pre-2022 21-27%), SG&A ~14%, tax ~20%, plus interest income on ~$74M cash.
+                                   # TTM NI $55.1M includes a FY2026 legal settlement gain. OE = $50M + D&A $23M
+                                   # - maintenance capex ~$25-26M - working capital ~$2M = ~$46M ($3.18/share).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05                 # [Guess] sales +6.5%/yr FY2017-26 (much of it price); co-pack, crystal litter, Amlan, ag carriers grow; domestic clay litter flat
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.45               # dividends ~$12M + buybacks ~$10M a year of ~$50M
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] P/E ~12-17x at normal earnings; ~20x EV/OE today
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
