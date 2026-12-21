@@ -28,6 +28,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $94.13 | 2026-12-18 | $125.64 | **$84.74** | 11.1% above | 16.1% | 24.0% | -23.6% | EV/OE 9.2x | 2026-12-19 |
 |  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,121.24 | 2026-12-21 | $1,444.67 | **$985.07** | 13.8% above | 14.7% | 8.4% | -0.7% | EV/OE 10.0x | 2026-12-21 |
 |  | [BKE](../industries/retail/BKE/research.md) | retail | neutral | $39.81 | 2026-12-17 | $56.15 | **$34.88** | 14.1% above | 15.6% | 60.2% | — | EV/OE 9.0x | 2026-12-18 |
+|  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $36.96 | 2026-12-21 | $54.92 | **$32.29** | 14.5% above | 16.5% | 10.1% | -44.8% | P/B 0.90x | 2026-12-21 |
 |  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $99.71 | 2026-12-17 | $137.66 | **$85.89** | 16.1% above | 16.3% | 21.3% | 25.2% | P/B 1.42x | 2026-12-18 |
 |  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $90.66 | 2026-12-18 | $127.30 | **$76.38** | 18.7% above | 15.5% | 39.6% | 43.7% | EV/OE 10.8x | 2026-12-21 |
 |  | [HRB](../industries/business_services/HRB/research.md) | business_services | neutral | $48.37 | 2026-12-21 | $77.52 | **$39.77** | 21.6% above | 15.4% | 739.0% | — | EV/OE 9.5x | 2026-12-21 |

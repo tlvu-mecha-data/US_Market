@@ -1,0 +1,48 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ALLY"
+name: "Ally Financial Inc."
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Largest independent US car lender (dealer-originated loans and leases) plus a $142B online retail bank
+                           # (deposits), corporate finance, insurance. Thin capital (CET1 10.2%), auto credit and used-car prices drive it.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance sheet), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 earnings release (8-K exhibit 99.1, read on sec.gov); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Valued on the company's adjusted tangible book ($41.00/share at Q3 2026). GAAP ROTCE on start-of-year tangible common equity (Webull) averaged ~10% 2017-2025 (5-21%); core ROTCE 13.1% in Q3 2026 (company). equity_end below = total equity less preferred."
+
+market:
+  price: 36.96             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 308.1  # Q3 2026 diluted average (Webull); 300.5m outstanding
+
+history:
+  - {year: 2016, net_income: 1037, dividends: 108, buybacks_net: 1037, equity_end: 13317}
+  - {year: 2017, net_income: 929, dividends: 184, buybacks_net: 753, equity_end: 13494}
+  - {year: 2018, net_income: 1263, dividends: 242, buybacks_net: 939, equity_end: 13268}
+  - {year: 2019, net_income: 1715, dividends: 273, buybacks_net: 1039, equity_end: 14416}
+  - {year: 2020, net_income: 1085, dividends: 289, buybacks_net: 106, equity_end: 14703}
+  - {year: 2021, net_income: 3003, dividends: 381, buybacks_net: 2380, equity_end: 14726}
+  - {year: 2022, net_income: 1604, dividends: 494, buybacks_net: 1650, equity_end: 10535}
+  - {year: 2023, net_income: 847, dividends: 478, buybacks_net: 33, equity_end: 11379}
+  - {year: 2024, net_income: 558, dividends: 482, buybacks_net: 38, equity_end: 11579}
+  - {year: 2025, net_income: 742, dividends: 489, buybacks_net: 59, equity_end: 13174}
+
+financial:
+  bvps: 41.00              # adjusted tangible book value per share, Q3 2026 [Fact: Q3 2026 release]
+  sustainable_roe: 0.12    # [Inference] core ROTCE 13.1% in Q3 2026 (company measure, excludes AOCI and bond discount); GAAP ~10% avg
+                           # 2017-2025 with 5-7% in 2023-2025. 12% through a cycle.
+  retention: 0.6           # [Fact] dividend raised to $0.35/qtr for Q4 2026; buybacks small ($178m Q3 2026); CET1 only 10.2%
+  eps_normalized: 4.92     # 12% x $41.00
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.1             # on tangible book [Guess]
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35

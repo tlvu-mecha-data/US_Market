@@ -2435,3 +2435,10 @@ Format:
 - Numbers: Webull, 2026 quarters via Benzinga; 20-F TODO (segments, concession terms).
 - Review on: FY2026 results (Feb 2027), concession news, or a price near $2.35.
 - Plain-English doc: to follow (daily document limit reached 2026-12-21).
+
+## 2026-12-21 — ALLY (Ally Financial): Watch, buy price $32.29 (Duet)
+
+- Decision: Watch. 20%/yr price $32.29 (adjusted tangible book $41.00, 12% normal ROTCE, 60% kept, exit 1.1x TBV); intrinsic $55 less 35% = $35.70. Price $36.96 (close 2026-12-21, 0.90x TBV), ~16.5%/yr expected; needs ~13% fall.
+- Quality: profitable every year incl. 2020 but ROTCE ~10% avg (5-7% in 2023-2025); thin capital (CET1 10.2%); 20c fails (~8c).
+- Why not now: depends on holding ~12-13% ROTCE; car credit (30+ DQ 4.96%) and deposit costs.
+- Numbers: Webull, checked against the Q3 2026 earnings release on sec.gov. Write-up `industries/consumer_finance/ALLY/research.md`.

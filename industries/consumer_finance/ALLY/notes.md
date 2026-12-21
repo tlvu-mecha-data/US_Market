@@ -1,0 +1,3 @@
+# ALLY reading log
+
+- 2026-12-21 (Duet): Webull annual FY2016-FY2025 (income, cash flow, balance sheet), quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet, price. Q3 2026 release (sec.gov 8-K ex 99.1): EPS $1.30, adj $1.34, core ROTCE 13.1%, adj TBV $41.00, CET1 10.2%, retail auto NCO 1.89%, 30+ DQ 4.96%, NIM 3.62% (3.66% ex OID), consumer auto originations $12.9B at 9.44% yield (44% top tier), retail deposits $141.9B, total deposits $155.8B, buybacks $178m, dividend $0.30 -> $0.35 Q4; forward-looking note mentions card and mortgage initiatives. American Banker: delinquencies rose with originations. TODO: 10-K for card sale/mortgage exit terms, insurance segment, lease residual exposure.
