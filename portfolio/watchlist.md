@@ -270,6 +270,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DHR](../industries/life_science_tools/DHR/research.md) | life_science_tools | neutral | $233.17 | 2026-12-18 | $69.84 | **$47.64** | 389.5% above | -7.2% | 11.2% | -0.2% | EV/OE 45.3x | 2026-12-21 |
 |  | [MU](../industries/semiconductors/MU/research.md) | semiconductors | tailwind | $859.81 | 2026-12-17 | $305.01 | **$156.17** | 450.6% above | -23.2% | 37.1% | 383.9% | EV/OE 60.0x | 2026-12-18 |
 |  | [CSX](../industries/transportation/CSX/research.md) | transportation | neutral | $47.20 | 2026-12-17 | $16.18 | **$7.88** | 498.8% above | -6.0% | 28.2% | — | EV/OE 40.4x | 2026-12-18 |
+|  | [FTDR](../industries/business_services/FTDR/research.md) | business_services | neutral | $88.46 | 2026-12-21 | $65.17 | **$39.50** | 124.0% above | 3.0% | n/m | 19% (fails, 13-19c per share) | EV/OE 20.7x | 2026-12-21 |
 
 ### Held or tracked without a buy price
 

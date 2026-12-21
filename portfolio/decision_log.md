@@ -1797,3 +1797,15 @@ Format:
 - Review on: FY2026 results and 2027 outlook (late Feb 2027), Everwell's first quarters, or a price near $75-100.
 - Plain-English doc: https://claude.ai/artifact/VVFBy7RNp96VL6s7hQWMtm
 
+## 2026-12-21 — FTDR (Frontdoor) — Watch at $39.50 (Duet)
+
+- Decision: Watch. Buy price $39.50 (20%-a-year price with a 14x exit; intrinsic $65 less 35% is $42). Price $88.46
+  (2026-12-21); ~3%/yr expected (~10% if today's ~21x multiple holds).
+- Why: largest US home warranty company, prepaid, little capital needed, but members grow ~1%/yr, EBIT margin swings with
+  claims costs (8.6% in 2022, 20.6% TTM), first-year sales tied to home sales, debt $1.15B after the 2-10 deal. No dividend; all
+  cash goes to buybacks. 20c test fails (~13c per share 2019-25, ~19c 2020-25, ~10c company level). ~20.7x owner earnings
+  (~$340M unlevered, normalised).
+- Method: EV/owner earnings; growth 5% then 4%, payout 100%, exit 14x, MOS 35%. Numbers from Webull, checked against the
+  Q3 2026 release (8-K ex 99.1, sec.gov). 10-K legal, leases, Q4 2025 interest charge, CEO and insider stake TODO.
+- Review on: FY2026 results (~late Feb 2027), or a price near $40-50.
+- Plain-English doc: https://claude.ai/artifact/S7pDiwAPgnjkzCebi5iSz7

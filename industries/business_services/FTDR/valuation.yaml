@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FTDR"
+name: "Frontdoor, Inc."
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: high                 # medium-high: claims costs (parts, labour, weather) swing EBIT margin 8.6-20.6% since 2019; housing-linked sales; debt ~2x EBITDA; MOS 35%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2025 and quarterly Q4 2025-Q3 2026; Q3 2026 figures from Frontdoor's Q3 2026 earnings release (8-K ex. 99.1, 5 Nov 2026). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-21 (Duet thread). Q3 2026 (30 Sep 2026): debt 1,154 (29 current + 1,125), cash 581 (151 restricted by insurance regulators + 430 unrestricted), 68.08m shares outstanding, diluted avg 70.3m. TTM to Q3 2026: revenue 2,184, op. income 373, net income 284, OCF 419, capex 26, SBC ~40 (9M 2026 $31M per release). FY2026 guide: revenue $2.205-2.215B, adj. EBITDA $590-600M. Buybacks 9M 2026 $259M; new $1B three-year authorization from Nov 2026. No dividend."
+
+market:
+  price: 88.46             # USD per share, Webull last trade 2026-12-21 (prior close 89.60 on 2026-12-18)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 70.3   # Q3 2026 diluted average [Fact: Webull]; 68.1m outstanding at 30 Sep, ~67.6m now
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 29
+  long_term_debt: 1125
+  lease_liabilities: 0     # TODO: operating lease liabilities from 10-K FY2025 (small, offices)
+  cash: 581
+  short_term_investments: 0
+  operating_cash_needed: 251   # 151 restricted (regulated warranty/insurance entities) + ~100 working cash; customers prepay, so float is part of the model
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Spun off from ServiceMaster Oct 2018 (negative equity at start). buybacks_net = net stock
+# repurchased less issued (cash flow). interest_expense = net interest (income statement). 2-10 Home Buyers Warranty bought Dec 2024
+# (~$585M, debt-funded), so 2025 D&A includes ~$50M acquired-intangible amortization.
+history:
+  - {year: 2019, revenue: 1365, net_income: 153, dividends: 0, buybacks_net: 0, equity_end: -179, d_and_a: 24, capex: 22, sbc: , interest_expense: 65, other_adjustments: 0}
+  - {year: 2020, revenue: 1474, net_income: 112, dividends: 0, buybacks_net: 0, equity_end: -61, d_and_a: 34, capex: 32, sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2021, revenue: 1602, net_income: 128, dividends: 0, buybacks_net: 103, equity_end: 2, d_and_a: 35, capex: 31, sbc: , interest_expense: 63, other_adjustments: 0}
+  - {year: 2022, revenue: 1662, net_income: 71, dividends: 0, buybacks_net: 59, equity_end: 61, d_and_a: 34, capex: 40, sbc: , interest_expense: 49, other_adjustments: 0}
+  - {year: 2023, revenue: 1780, net_income: 171, dividends: 0, buybacks_net: 121, equity_end: 136, d_and_a: 37, capex: 32, sbc: , interest_expense: 40, other_adjustments: 0}
+  - {year: 2024, revenue: 1843, net_income: 235, dividends: 0, buybacks_net: 161, equity_end: 239, d_and_a: 39, capex: 39, sbc: , interest_expense: 40, other_adjustments: 0}
+  - {year: 2025, revenue: 2093, net_income: 254, dividends: 0, buybacks_net: 283, equity_end: 242, d_and_a: 89, capex: 26, sbc: , interest_expense: 79, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 340   # UNLEVERED, normalised. Built in research.md §6: TTM levered ~$320M (net income $284M, FCF
+                                   # $393M - SBC ~$40M = $353M; half the acquired-intangible amortization added back), + after-tax
+                                   # net interest ~$41M ≈ $370M TTM (research.md §6); trimmed to $340M because 2026 claims costs were favourable
+                                   # and EBIT margin (20.6% TTM) is at the top of its 8.6-20.6% range.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Inference] warranty count ~flat (+1%), price +3%, HVAC upgrades and 2-10 add ~1-2%
+  growth_6_10: 0.04                # [Inference]
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0                # [Fact-based] almost no capex; all free cash goes to buybacks (no dividend) and debt
+  holding_years: 5
+  exit_ev_oe: 14                   # [Guess] below ~21x today; housing-linked, claims-cost swings
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk
+  buy_price_override:
