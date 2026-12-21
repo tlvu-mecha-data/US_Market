@@ -1739,3 +1739,15 @@ Format:
   against the FY2025 and Q3 2026 releases (8-K, sec.gov).
 - Review on: FY2026 10-K and 2027 guide (late Feb 2027), base oil prices, or a price near $114-150.
 - Plain-English doc: https://claude.ai/artifact/JaDaHTuNGxFsQiaZkbGnA3
+
+## 2026-12-21 — ADUS (Addus HomeCare) — Watch at $75 (Duet)
+
+- Decision: Watch. Buy price $74.64 (20%-a-year price with a 16x exit; intrinsic $141 less 35% is $92). Close $119.77
+  (2026-12-18); ~8.5%/yr expected (~6% on EPS growth alone).
+- Why: home care (personal care 78%, hospice 18%), asset-light, EPS $2.08 → $6.00 since 2020, debt nearly repaid ($24m).
+  But ROE ~10% (goodwill), ~all personal care paid by Medicaid via states, Illinois 18% of revenue, no Illinois raise expected
+  for 2027, AccentCare ($275m, closing Q1 2027) lowers margins. 20c test fails: ~19c on retained profits, ~15c on all capital.
+- Method: EV/owner earnings ($124m, 17.6x); growth 9% then 6%, ROIC 12%, exit 16x, MOS 35% (medium-high risk). Numbers from
+  Webull, checked against the Q3 2026 8-K exhibit and 2025 10-K (sec.gov).
+- Review on: Q4 2026 results (late Feb 2027), AccentCare closing, Illinois budget (July 2027).
+- Plain-English doc: https://claude.ai/artifact/7Pp3NHuAECMJ4DTxfKNkaF
