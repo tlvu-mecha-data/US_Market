@@ -2104,3 +2104,11 @@ Format:
   Webull FY2019-25 + Q3 2026 8-K.
 - Review on: FY2026 results (~Feb 2027), or a price near $60-70.
 - Plain-English doc: https://claude.ai/artifact/2JQmSfhv89uorkanrvg7Cy
+
+## 2026-12-21 — CHDN (Churchill Downs): Watch, buy price $41.13 (Duet)
+
+- Decision: Watch. 20%/yr price $41.13 (5 yrs, 14x exit, 70% paid out); intrinsic $118 less 35% = $77. Price $93.29 (close 2026-12-21), ~14x unlevered owner earnings (~$0.79B), ~10%/yr expected.
+- Quality: scarce licensed assets (Derby, HRM licences); ROE ~35% on thin equity, ROA 5.2%; 20c test fails (~15c per share 2019-25, ~5c counting new debt from the 2022 purchase).
+- Why not now: net bank leverage 3.8x, growth stalled (Q3 2026 adj. EBITDA +1%), HRM depends on state law and taxes (Virginia changes).
+- Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/restaurants_leisure/CHDN/research.md`.
+- Review on: Q4 2026 results (Feb 2027).

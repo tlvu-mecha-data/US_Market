@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CHDN"
+name: "Churchill Downs Incorporated"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Kentucky Derby plus licensed historical racing machine (HRM) venues in Kentucky and Virginia, regional casinos,
+                           # TwinSpires betting. Net bank leverage 3.8x; HRM profits depend on state law and tax (Virginia changed taxes in 2025-26).
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 results release (via finviz copy of the press release); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). 2022-23 profits include asset-sale gains ($275m and $114m pre-tax)."
+
+market:
+  price: 93.29             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 70.0   # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 659
+  long_term_debt: 4063
+  lease_liabilities: 0
+  cash: 167
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 24
+  non_operating_assets: 0      # equity-method investments ($694m) earn income already counted
+
+history:
+  - {year: 2016, revenue: 822, net_income: 108, dividends: 19, buybacks_net: 37, equity_end: , d_and_a: 126, capex: 55, sbc: , interest_expense: 26, other_adjustments: 0}
+  - {year: 2017, revenue: 883, net_income: 141, dividends: 22, buybacks_net: 189, equity_end: , d_and_a: 115, capex: 117, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2018, revenue: 1009, net_income: 353, dividends: 24, buybacks_net: 546, equity_end: , d_and_a: 64, capex: 149, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2019, revenue: 1330, net_income: 138, dividends: 22, buybacks_net: 95, equity_end: , d_and_a: 96, capex: 163, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2020, revenue: 1054, net_income: -82, dividends: 23, buybacks_net: 28, equity_end: , d_and_a: 93, capex: 234, sbc: , interest_expense: 52, other_adjustments: 0}
+  - {year: 2021, revenue: 1597, net_income: 249, dividends: 25, buybacks_net: 298, equity_end: , d_and_a: 103, capex: 92, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1810, net_income: 439, dividends: 26, buybacks_net: 175, equity_end: , d_and_a: 114, capex: 457, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2462, net_income: 417, dividends: 27, buybacks_net: 42, equity_end: , d_and_a: 169, capex: 677, sbc: , interest_expense: 122, other_adjustments: 0}
+  - {year: 2024, revenue: 2734, net_income: 424, dividends: 29, buybacks_net: 186, equity_end: , d_and_a: 199, capex: 547, sbc: , interest_expense: 145, other_adjustments: 0}
+  - {year: 2025, revenue: 2926, net_income: 380, dividends: 31, buybacks_net: 428, equity_end: , d_and_a: 233, capex: 460, sbc: , interest_expense: 158, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 790    # UNLEVERED. Normal net income ~$470m (TTM GAAP $451m; Q3 2026 adjusted net income $86m vs GAAP $80m).
+                                    # Maintenance capex ~$75-100m a year ($57m in 9 months 2026) vs D&A ~$240m; we add back only ~$100m,
+                                    # because part of D&A is amortisation of bought gaming rights. Add after-tax interest: cash interest
+                                    # ~$300m x (1-26%) = ~$220m (Webull's net interest line nets equity income). Total ~$790m.
+                                    # SBC already a cost in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.05                  # [Fact: Q3 2026 release] adjusted EBITDA +1% ($264m); new venues (Rockingham NH, Henry County VA);
+                                    # [Inference] ~5%/yr from new HRM venues and the Derby, offset by Virginia tax changes and competition
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70                # [Inference] buybacks ($750m program) + small dividend; the rest funds new venues
+  holding_years: 5
+  exit_ev_oe: 14                    # [Guess] about today's level; licensed niche, but leveraged and regulated
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
