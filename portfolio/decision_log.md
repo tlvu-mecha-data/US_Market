@@ -2352,3 +2352,14 @@ Format:
 - Price $128.60 (Webull close). Intrinsic $172; 20%-a-year price $94; expected ~12%/yr on normal owner earnings $1.15B (11% margin).
 - ROE 8.5-23% (13% FY2026); 20-cent test fails (~13c per share, gains mostly from buybacks). Net debt to capital 10.9%.
 - FY2027 guide: 8.5-9.5k homes, adj. GM 25%; Q4 contracts -15%. Research: `industries/homebuilders/TOL/`.
+
+## 2026-12-21 — FCN (FTI Consulting) — Watch at $78.37 (Duet)
+
+- Decision: Watch. Buy price $78.37 (20%-a-year price with a 16x exit; intrinsic $118.84 less 30% is $83.19). Price $206.66
+  (2026-12-21); ~0.7%/yr expected (~8% if today's ~24x holds).
+- Why: leading restructuring and litigation consultant (counter-cyclical), revenue +8%/yr 2019-25. But EPS only $5.66 -> $8.24,
+  weak cash conversion (forgivable loans to staff, receivables), ROE ~15%, 20c test fails (~6-8c), 2026 staff cuts ($53M charge),
+  Orszag litigation, $852M new debt largely for $1.46B of buybacks 2025-26. ~24.6x ~$265M unlevered owner earnings.
+- Method: EV/owner earnings; growth 5% then 4%, 85% paid out, exit 16x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K.
+- Review on: FY2026 results (Feb 2027): savings, cash flow, debt; buy below ~$80.
+- Plain-English doc: https://claude.ai/artifact/4WfnkwruQ6MqrdWLsWeJzF

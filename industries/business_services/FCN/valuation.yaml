@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FCN"
+name: "FTI Consulting, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # leading restructuring/litigation consultant, but people business, weak cash conversion (forgivable loans), new debt for buybacks; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results and FY2026 guidance from FTI's 8-K ex. 99.1 (29 Oct 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). 9M 2026: revenue $2,989M, net income $178.9M, EPS $6.22 (adj. $7.79); Q3 special charge $46.0M (staff cuts, ~$80M yearly savings); litigation costs vs. Orszag $11.1M YTD. FY2026 guide: revenue $3.94-4.10B, GAAP EPS $7.55-8.05, adj. EPS $9.50-10.00. Buybacks $605.3M 9M 2026 (after $857M in 2025); $264.7M left. Debt $852M (term loan $300M + revolver), cash $88M. Billable headcount 6,575. SBC $31.6M 9M 2026."
+
+market:
+  price: 206.66            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 27.8   # 27.2M outstanding (Webull Q3 2026) plus ~0.6M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 852
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K
+  cash: 88
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2353, net_income: 217, dividends: 0, buybacks_net: 106, equity_end: 1489, d_and_a: 38, capex: 42, sbc: , interest_expense: 18, other_adjustments: 0}
+  - {year: 2020, revenue: 2461, net_income: 211, dividends: 0, buybacks_net: 354, equity_end: 1400, d_and_a: 43, capex: 35, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2021, revenue: 2776, net_income: 235, dividends: 0, buybacks_net: 46, equity_end: 1583, d_and_a: 45, capex: 69, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2022, revenue: 3029, net_income: 236, dividends: 0, buybacks_net: 85, equity_end: 1682, d_and_a: 46, capex: 53, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2023, revenue: 3489, net_income: 275, dividends: 0, buybacks_net: 21, equity_end: 1981, d_and_a: 47, capex: 49, sbc: , interest_expense: 18, other_adjustments: 0}
+  - {year: 2024, revenue: 3699, net_income: 280, dividends: 0, buybacks_net: -1, equity_end: 2258, d_and_a: 48, capex: 35, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3789, net_income: 271, dividends: 0, buybacks_net: 857, equity_end: 1734, d_and_a: 49, capex: 59, sbc: , interest_expense: 19, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 265   # UNLEVERED. Cash conversion is weak: CFO 2019-25 averaged ~$266M vs net income ~$246M, but much of profit
+                                   # goes into forgivable loans to senior staff (long-term notes $251M end-2025 vs $69M 2019) and receivables.
+                                   # FCF 2019-25 ~$217M a year. 2026 GAAP net income ~$215M (EPS ~$7.80 x 27.6M); adj. ~$270M.
+                                   # Levered OE ~$240M + after-tax interest ~$28M (debt $852M) = ~$265M. SBC inside GAAP. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.05                 # [Inference] revenue +7%/yr 2019-25; growth slowing (2026 guide +4-8%), margins pressured
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact-based] no dividend; buybacks $857M (2025) + $605M (9M 2026), partly with new debt
+  holding_years: 5
+  exit_ev_oe: 16                   # [Inference] quality consultant; ~24.6x today
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
