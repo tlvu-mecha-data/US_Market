@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions, converted from MXN at ~18.0 MXN per USD (Webull USD and MXN EPS imply 18.0). Price: USD per ADR (1 ADR = 20 shares). Shares: millions of ADR equivalents.
+
+ticker: "AMX"
+name: "America Movil, S.A.B. de C.V."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # largest carrier in Latin America (Mexico Telcel/Telmex, Brazil Claro, Colombia, rest of LatAm, Telekom Austria);
+                           # reports in pesos: currency, country and regulatory risk; Slim family control
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026, in MXN (data.sec.gov blocked; foreign filer, 20-F); Webull ADR price; FX ~18.0 MXN per USD implied by Webull's USD and MXN EPS"
+notes: "Deep dive 2026-12-21 (Duet thread). All money converted from MXN at a flat 18.0 per USD, so ratios match the peso figures; real USD history differs as the peso moved. Leases (mostly towers from Sitios Latinoamerica, spun off 2022) treated as rent: lease payments (~MXN 34B a year in financing) deducted from owner earnings, lease liabilities (MXN 180B) left out of debt. 2021 net income includes the TracFone sale gain (~MXN 124B). Equity history = Webull book value per ADR x shares / 20."
+
+market:
+  price: 24.82             # ADR close (Webull, 2026-12-21); 1 ADR = 20 shares
+  price_date: "2026-12-21"
+  price_source: "Webull ADR close"
+  diluted_shares_m: 2961   # ADR equivalents: Q3 2026 diluted average 59,224m shares / 20 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 6905  # incl. current leases; see below
+  long_term_debt: 22146   # excl. leases (capital lease obligations MXN 179,979m left out; payments deducted from owner earnings)
+  lease_liabilities: 0
+  cash: 4751              # cash + short-term investments
+  short_term_investments: 0
+  operating_cash_needed: 556
+  minority_interest: 3610
+  non_operating_assets: 1410  # long-term investments (Webull)
+
+# history: Webull annual statements, MXN millions / 18.0. Net income attributable to AMX incl. discontinued. buybacks_net positive = bought back.
+history:
+  - {year: 2016, revenue: 54190, net_income: 480, dividends: 767, buybacks_net: 390, equity_end: 11606, d_and_a: 8251, capex: 8612, sbc: , interest_expense: 4785, other_adjustments: 0}
+  - {year: 2017, revenue: 56757, net_income: 1629, dividends: 894, buybacks_net: 68, equity_end: 10787, d_and_a: 8899, capex: 7596, sbc: , interest_expense: 2391, other_adjustments: 0}
+  - {year: 2018, revenue: 57678, net_income: 2920, dividends: 1243, buybacks_net: 28, equity_end: 10889, d_and_a: 8651, capex: 8435, sbc: , interest_expense: 2142, other_adjustments: 0}
+  - {year: 2019, revenue: 55964, net_income: 3763, dividends: 1347, buybacks_net: 24, equity_end: 9884, d_and_a: 8829, capex: 8436, sbc: , interest_expense: 1861, other_adjustments: 0}
+  - {year: 2020, revenue: 46650, net_income: 2603, dividends: 533, buybacks_net: 282, equity_end: 13916, d_and_a: 9125, capex: 7198, sbc: , interest_expense: 4429, other_adjustments: 0}
+  - {year: 2021, revenue: 46149, net_income: 10690, dividends: 1546, buybacks_net: 2041, equity_end: 21646, d_and_a: 9035, capex: 8782, sbc: , interest_expense: 2568, other_adjustments: 0}
+  - {year: 2022, revenue: 46917, net_income: 4231, dividends: 1641, buybacks_net: 1452, equity_end: 20767, d_and_a: 8813, capex: 8770, sbc: , interest_expense: 1495, other_adjustments: 0}
+  - {year: 2023, revenue: 45334, net_income: 4228, dividends: 1693, buybacks_net: 796, equity_end: 20568, d_and_a: 8433, capex: 8686, sbc: , interest_expense: 1144, other_adjustments: 0}
+  - {year: 2024, revenue: 48290, net_income: 1272, dividends: 1723, buybacks_net: 1264, equity_end: 20748, d_and_a: 9118, capex: 7269, sbc: , interest_expense: 4920, other_adjustments: 0}
+  - {year: 2025, revenue: 52424, net_income: 4601, dividends: 1796, buybacks_net: 664, equity_end: 20209, d_and_a: 10045, capex: 7268, sbc: , interest_expense: 1211, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7800   # UNLEVERED, USD (= ~MXN 140B / 18.0). TTM to Q3 2026: CFO MXN 290.5B - capex 121.9B = 168.7B; + after-tax interest paid
+                                    # (MXN 31.0B x 70% = 21.7B) - lease payments ~34B (financing) - spectrum/licence allowance ~15B
+                                    # -> ~MXN 141B (~USD 7.8B); rounded to 140B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.05                  # [Inference] revenue +8.6% in pesos in 2025, ~+12% TTM; Latin American inflation is part of it
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90
+  holding_years: 5
+  exit_ev_oe: 11                    # [Guess] about today's ~13x less a little
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
