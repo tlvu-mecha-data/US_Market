@@ -278,7 +278,7 @@ below are free for whichever worker runs out first (rule 5).
 | 77i | LXU | materials | neutral | Duet | to do | From farm inputs study: Small nitrogen and industrial chemicals; weak record | 2026-12-21 |
 | 77j | IPI | materials | neutral | Duet | to do | From farm inputs study: Small US potash and Trio; 0.82x book; asset value question | 2026-12-21 |
 | 78 | ~~(industry study)~~ | materials: metals, mining and building materials (steel, aluminum, copper, gold and silver miners and royalties, lithium/rare earths, aggregates and cement, timber; chemicals, packaging and farm inputs separate) | headwind | Duet | done | Done 2026-12-21: headwind as a whole (price takers fail 20c over the cycle); tailwind for aggregates/cement, neutral for royalties, mini-mills, copper. Picks below, biggest first. Too hard: CLF, AA, CENX, KALU, ALB, SQM, MP, HCC, B, KGC, AU, PAAS, CX, WS. Study: industries/materials/_metals_mining.md; doc https://claude.ai/artifact/GoKFjSWFMqgr8ijWUyWMoM. Webull data (SEC blocked) | 2026-12-21 |
-| 78a | BHP | materials | headwind | Duet | to do | From metals/mining study: Largest low-cost iron ore + copper miner; value on mid-cycle prices | 2026-12-21 |
+| 78a | BHP | materials | headwind | Duet | in progress | From metals/mining study: Largest low-cost iron ore + copper miner; value on mid-cycle prices | 2026-12-21 |
 | 78b | NEM | materials | headwind | Duet | to do | From metals/mining study: Largest gold miner; value on mid-cycle gold | 2026-12-21 |
 | 78c | FCX | materials | neutral | Duet | to do | From metals/mining study: Largest US-listed copper; Grasberg restart | 2026-12-21 |
 | 78d | WPM | materials | neutral | Duet | to do | From metals/mining study: Precious metals streaming; priced high | 2026-12-21 |
