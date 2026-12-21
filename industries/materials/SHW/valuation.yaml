@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SHW"
+name: "The Sherwin-Williams Company"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # store-network moat and steady repaint demand (low business risk), but debt rising to fund buybacks (~$11.8B), housing/industrial cycle, raw-material swings, lead-pigment lawsuits
+tailwind: headwind
+updated: "2026-12-19"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; checked against SHW's 8-K earnings release for Q3 2026 (2026-10-27, sec.gov archive) and the 2025 Annual Report/10-K (company IR site); SBC from the 10-K stock compensation note (via edgar.tools); Webull close 2026-12-17"
+notes: "Deep dive 2026-12-19 (Duet thread). Shares are split-adjusted (3-for-1, April 2021). Valspar bought June 2017 (~$9.3B incl. debt) with new debt; FY2017 NI includes a ~$566M one-off US tax-reform gain. Suvinil (BASF Brazil architectural paint, ~$525M sales) bought Oct 2025. New Cleveland HQ and R&D center opened 2025 (capex peaked 2023-2025)."
+
+market:
+  price: 336.50            # Webull close 2026-12-17 (pre_close in the 2026-12-18 snapshot); $340.77 close 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 242.8  # Q3 2026 diluted average; 241.6m outstanding at 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3852.4  # short-term borrowings $2,353.6M (commercial paper) + current long-term debt $1,498.8M
+  long_term_debt: 7942.7
+  lease_liabilities: 2050  # TODO: need exact operating lease liabilities (store leases) from the 10-Q; ~$2.0B [Guess from past 10-Ks]
+  cash: 264.2
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased (negative = net issuance).
+# maintenance_capex = our estimate of depreciation (D&A less ~$300M/yr amortization of bought intangibles), plus a little for inflation [Guess].
+# other_adjustments = (Webull diluted normalized EPS - reported diluted EPS) x diluted shares: one-offs (2017 tax-reform gain, Valspar costs, restructuring, impairments).
+history:
+  - {year: 2016, revenue: 11856, net_income: 1132.7, dividends: 312.1, buybacks_net: -86.8, equity_end: 1878.4, d_and_a: 197.5, capex: 239.0, maintenance_capex: 190, sbc: 0, interest_expense: 149.1, other_adjustments: -14}
+  - {year: 2017, revenue: 14984, net_income: 1727.9, dividends: 319.0, buybacks_net: -143.6, equity_end: 3647.9, d_and_a: 491.8, capex: 222.8, maintenance_capex: 200, sbc: 0, interest_expense: 254.9, other_adjustments: -450}
+  - {year: 2018, revenue: 17534, net_income: 1108.7, dividends: 322.9, buybacks_net: 522.6, equity_end: 3730.7, d_and_a: 596.3, capex: 251.0, maintenance_capex: 260, sbc: 0, interest_expense: 361.4, other_adjustments: 271}
+  - {year: 2019, revenue: 17901, net_income: 1541.3, dividends: 420.8, buybacks_net: 624.2, equity_end: 4123.3, d_and_a: 574.9, capex: 328.9, maintenance_capex: 270, sbc: 0, interest_expense: 323.4, other_adjustments: 118}
+  - {year: 2020, revenue: 18362, net_income: 2030.4, dividends: 488.0, buybacks_net: 2081.2, equity_end: 3610.8, d_and_a: 581.4, capex: 303.8, maintenance_capex: 275, sbc: 0, interest_expense: 336.8, other_adjustments: 11}
+  - {year: 2021, revenue: 19945, net_income: 1864.4, dividends: 587.1, buybacks_net: 2547.8, equity_end: 2437.2, d_and_a: 572.6, capex: 372.0, maintenance_capex: 280, sbc: 0, interest_expense: 329.8, other_adjustments: 86}
+  - {year: 2022, revenue: 22149, net_income: 2020.1, dividends: 618.5, buybacks_net: 793.9, equity_end: 3102.1, d_and_a: 581.1, capex: 644.5, maintenance_capex: 300, sbc: 0, interest_expense: 382.8, other_adjustments: -2}
+  - {year: 2023, revenue: 23052, net_income: 2388.8, dividends: 623.7, buybacks_net: 1320.4, equity_end: 3715.8, d_and_a: 622.5, capex: 888.4, maintenance_capex: 330, sbc: 115.9, interest_expense: 392.3, other_adjustments: 83}
+  - {year: 2024, revenue: 23099, net_income: 2681.4, dividends: 723.4, buybacks_net: 1496.8, equity_end: 4051.2, d_and_a: 624.0, capex: 1070.0, maintenance_capex: 360, sbc: 138.1, interest_expense: 404.7, other_adjustments: -38}
+  - {year: 2025, revenue: 23574, net_income: 2568.5, dividends: 789.8, buybacks_net: 1515.8, equity_end: 4598.3, d_and_a: 676.9, capex: 797.6, maintenance_capex: 400, sbc: 123.5, interest_expense: 453.8, other_adjustments: 73}
+
+assumptions:
+  normalized_owner_earnings: 2900  # LEVERED (after interest; debt also counted in EV, the deliberate double penalty).
+                                   # TTM to Sep 2026: net income $2,676M + D&A $747M - maintenance capex ~$420M + after-tax
+                                   # restructuring ~$50M = ~$3,050M. Trimmed to $2,900M: receivables and inventory grow with sales
+                                   # (~$100-150M/yr), and volumes are soft but gross margin (~48%) is near its best, so no cycle uplift.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.07                 # [Guess] sales ~4-5%/yr (price + store growth + share gains), buybacks ~2%/yr; adj. EPS grew ~7%/yr 2020-25; 2026 guide ~+5%
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact pattern] dividends ~30% of NI + buybacks ~55-60% (2026: ~$2.4B buybacks in 9 months, partly debt-funded)
+  holding_years: 5
+  exit_ev_oe: 24                   # [Guess] P/E ~25-35x over the decade (31x now); 24x EV/levered OE is below that range
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk (debt rising, housing cycle)
+  buy_price_override:

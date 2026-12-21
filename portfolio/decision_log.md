@@ -1522,3 +1522,13 @@ Format:
 - Why not now: US same-store sales down six quarters in a row, AUV down ~10%, profit flat in 2026; wing cost and single-distributor risk; ~4.5x leverage with cheap notes to refinance; buybacks at ~$242 average.
 - Numbers: Webull, checked against Q3 2026 8-K, Q1 2025 10-Q, FY2025 10-K. Write-up `industries/restaurants_leisure/WING/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — SHW (Sherwin-Williams) — Watch at $120 (Duet)
+
+- Decision: Watch. Buy price $120 (intrinsic $172 less 30%; 20%-a-year price $141). Close $336.50 (2026-12-17); ~3.6%/yr expected.
+- Why: store-network moat, pricing power, high return on tangible capital; but ~33x owner earnings ($2.9B), weak demand into
+  2027, and buybacks at 30x partly paid with new debt ($11.8B). 20c test fails per share (9–10c), ~17–20c on capital added.
+- Method: EV/owner earnings; growth 7% then 6%, payout 85%, exit 24x, MOS 30% (medium risk). Numbers from Webull, checked
+  against the Q3 2026 release (8-K, sec.gov) and the 2025 10-K. Store lease liability TODO from the 10-Q.
+- Review on: FY2026 results (late January 2027).
+- Plain-English doc: https://claude.ai/artifact/WzdAeDjkHnGBzJVYqaaYDY
