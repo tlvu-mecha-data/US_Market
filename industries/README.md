@@ -20,6 +20,7 @@ Wind calls below are a first pass [Guess]; confirm each one when the industry is
 | `tech_hardware` | Technology hardware and components | neutral | Operating | Devices, networking gear and components; ecosystems and design wins give some moats, but product cycles and tariffs bite. |
 | `it_services` | IT services and consulting | neutral | Operating | Steady demand for IT work, but AI may shrink billable hours. |
 | `banks` | Banks | neutral | Financial | Grows with the economy; credit cycles and rate swings make earnings uneven. |
+| `consumer_finance` | Consumer finance (cards, car, personal and student loans, pawn) | headwind | Financial | High returns in good times; credit cycles and a proposed 10% card rate cap (Nov 2026) weigh. |
 | `insurance` | Insurance (P&C, life, reinsurance, brokers) | neutral | Financial | Float businesses: good only with underwriting discipline. Brokers are asset-light and steadier. |
 | `asset_managers_brokers` | Asset managers and brokers | neutral | Financial | Assets grow with markets; fee pressure from the shift to passive funds. |
 | `medical_devices` | Medical devices and equipment | tailwind | Operating | Confirmed 2026-12-18, slower: ageing population and more procedures; regulatory moats; 2026 headwinds from GLP-1 drugs, ACA subsidies, Medicare bidding, China, tariffs. |
