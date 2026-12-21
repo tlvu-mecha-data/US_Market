@@ -2218,3 +2218,16 @@ Format:
 - Quality: Wizards of the Coast (Magic) is excellent (~49% margin); the company fails the 20c test in substance: nothing retained since 2016, eOne bought with ~$3.4B new debt and shares then written off/sold, ~$3.6B charges 2022-2025.
 - Why not now: needs a ~52% fall; 2026 profit near a peak (record Magic, ~$55m one-off tariff refunds); ~$2.1B net debt; analyst downgrade Dec 18.
 - Numbers: Webull, checked against the Q2 and Q3 2026 results releases. Write-up `industries/restaurants_leisure/HAS/research.md`, doc https://claude.ai/artifact/7WCaSSFgUu1WU6EXbC92Sz
+
+## 2026-12-21 — LCII (LCI Industries) — Too hard (Duet)
+
+- Decision: Too hard for now. Shareholders of both companies approved (18 Nov 2026) an all-stock merger into Patrick Industries:
+  1.244 PATK shares per LCII share, Patrick is parent (renamed Patrick LCI), LCII holders ~48%, close expected 1H 2027. LCII
+  ($95.69, 2026-12-21) already trades in step with PATK ($78.31 x 1.244 = $97.42), so buying it means buying the combined company,
+  which we have not studied (rule 2).
+- Standalone reference: buy price $46.31 (20%-a-year price, 11x exit; intrinsic $104 less 40% is $63); ~12.8x ~$230M unlevered
+  owner earnings; ~6%/yr expected (~9% if 12.8x holds). Very cyclical (EPS $15.48 in 2022, $2.52 in 2023), ~$1.2B debt-funded
+  acquisitions since 2018, debt $852M, interim CEO; 20c test fails (~6-7c per share 2019-TTM; tool 5c).
+- Numbers: Webull, checked against the Q3 2026 8-K ex. 99.1; merger terms from DEFM14A and the 18 Nov 2026 vote 8-K (sec.gov).
+- Review on: merger close (research Patrick LCI with its first combined 10-K), or if the deal breaks.
+- Plain-English doc: https://claude.ai/artifact/TmMZEQ1xhx9aNXBUu4oW46

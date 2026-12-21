@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LCII"
+name: "LCI Industries"
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "hard to understand: shareholders approved (18 Nov 2026) an all-stock merger into Patrick Industries (1.244 PATK shares per LCII share, close expected 1H 2027). LCII now trades as a piece of the combined Patrick LCI, a different company we have not studied. Standalone LCII is also very cyclical (EPS $15.48 in 2022, $2.52 in 2023) and fails the 20-cent test (~6-8c per share 2019-TTM). Reference values below are standalone."
+risk: high                 # RV cycle, debt-funded acquisitions, pending merger; MOS 40%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026, balance sheet Q3 2026; Q3 2026 results and FY2026 guidance from LCI's 8-K ex. 99.1 (5 Nov 2026); merger terms from DEFM14A (19 Oct 2026) and vote 8-K (18 Nov 2026), sec.gov stored copies. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). 9M 2026: sales $3,051.7M (-4%; RV OEM -18%, adjacent +8%, aftermarket +8%), net income $180.2M, EPS $7.39 (adj. $7.50); IEEPA tariff refunds +$16.0M EBITDA; merger costs $19.2M. FY2026 guide: sales $3.9-4.0B, adj. op. margin 7.5-8.0%, adj. EPS $8.25-8.50, capex $55-65M, D&A $115-125M, SBC $22-25M. RV wholesale 2026 guide 285-295K units. Debt $852.4M, cash $245.6M (30 Sep 2026). No buybacks 9M 2026. Merger: PATK parent renamed Patrick LCI, LCII holders ~48%; termination fee $94.2M; Patrick CEO Andy Nemeth runs it."
+
+market:
+  price: 95.69             # USD per share, Webull close 2026-12-21 (1.244 x PATK $78.31 = $97.42)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 24.4   # 24.3M outstanding (Webull Q3 2026); Q3 diluted avg 24.4M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4
+  long_term_debt: 849
+  lease_liabilities: 0     # TODO: need operating lease liabilities from the 10-K (inside other liabilities)
+  cash: 246
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2371, net_income: 147, dividends: 64, buybacks_net: 0, equity_end: 801, d_and_a: 75, capex: 58, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2020, revenue: 2796, net_income: 158, dividends: 70, buybacks_net: 0, equity_end: 908, d_and_a: 98, capex: 57, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2021, revenue: 4473, net_income: 288, dividends: 87, buybacks_net: -48, equity_end: 1093, d_and_a: 112, capex: 99, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2022, revenue: 5207, net_income: 395, dividends: 103, buybacks_net: 24, equity_end: 1381, d_and_a: 129, capex: 131, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2023, revenue: 3785, net_income: 64, dividends: 106, buybacks_net: 0, equity_end: 1355, d_and_a: 132, capex: 62, sbc: , interest_expense: 40, other_adjustments: 0}
+  - {year: 2024, revenue: 3741, net_income: 143, dividends: 109, buybacks_net: 0, equity_end: 1387, d_and_a: 126, capex: 42, sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2025, revenue: 4122, net_income: 188, dividends: 114, buybacks_net: 101, equity_end: 1361, d_and_a: 121, capex: 53, sbc: , interest_expense: 36, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 230   # UNLEVERED. Mid-cycle net income ~$200M (~$8.2/share: FY2026 adj. EPS guide $8.25-8.50 at ~290K RV
+                                   # shipments; 2019-25 average EPS $7.80 incl. 2021-22 boom and 2023 bust) + after-tax interest ~$27M.
+                                   # SBC (~$23M) already expensed. Capex $50-65M below D&A ~$120M, but D&A includes acquisition
+                                   # amortization and acquisitions are recurring, so no credit taken. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.03                 # [Inference] aftermarket and adjacent markets growing, RV OEM flat over a cycle
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Fact-based] dividends ~$114M/yr plus some buybacks; acquisitions take the rest
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] cyclical component maker; ~12.5x today
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
