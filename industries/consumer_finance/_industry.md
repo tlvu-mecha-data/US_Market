@@ -110,12 +110,14 @@ Backups: EZCORP (EZPW), World Acceptance (WRLD).
 | Capital One (COF) | $116.35 | $170.37 | 46% above | ~10% | Most exposed big bank to the card cap |
 | Credit Acceptance (CACC) | $307.45 | $454.08 | 48% above | ~10% | Collection forecast cut in Q3 2026 |
 | FirstCash (FCFS) | $78.72 | $178.07 | 126% above | ~6% | Good pawn business at ~19x earnings |
+| Backup: EZCORP (EZPW) | $13.69 | $23.38 | 71% above | ~9% | Record pawn year after buying SMG; weak 2017-2023 record |
+| Backup: World Acceptance (WRLD) | $63.11 | $125.65 | 99% above | ~3% | No growth, ~17.6% charge-offs, buyback-driven |
 
 [Inference] None is a buy today. Synchrony and Regional Management are closest; for the card lenders, the 10% rate cap decides the case, so wait for Congress. Write-ups in each company folder.
 
 ## Watch, not now
 
-EZPW, WRLD (backups); PRAA and ECPG (debt buyers, a different business; later).
+PRAA and ECPG (debt buyers, a different business; later).
 
 ## Too hard
 
