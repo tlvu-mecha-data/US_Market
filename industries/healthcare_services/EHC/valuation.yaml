@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EHC"
+name: "Encompass Health Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # set to 35% MOS below: ~82% of revenue is Medicare + Medicare Advantage; MedPAC calls for a 7% rate cut each year
+                           # (for-profit IRF Medicare margin 24.6% in 2024); Medicare audit and False Claims Act history (HealthSouth)
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and quarters Q4 2025-Q3 2026 (data.sec.gov blocked for scripts); Q3 2026 lines (revenue $1,609.5M, net income $149.9M, EPS $1.51, debt ~$2,599M, cash $76.2M, raised 2026 guide) checked against the Q3 2026 8-K earnings release on sec.gov and match; 2025 payer mix and hospital count from the FY2025 10-K; SBC $56.5M and 2025 adjusted FCF $817.9M from the Q4 2025 release; FY2027 rule from CMS fact sheet; MedPAC March 2026 report ch. 9; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread), lean pass. FY2018-2021 include home health and hospice (Enhabit, spun off July 2022); history below uses continuing-operations income (Webull ni_pre_extra) from 2021, so 2018-2020 are left out. 2022 equity fell because of the spin. 2026 guide (Oct 2026): revenue $6.45-6.50B, adj. EBITDA $1,395-1,415M, adj. EPS $6.23-6.37."
+
+market:
+  price: 126.56            # USD per share, close 2026-12-17 (Webull daily bar); $128.04 on 2026-12-18
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 99.7   # Q3 2026 diluted average (98.65m outstanding 30 Sep 2026)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 47.8
+  long_term_debt: 2551.3   # includes $321.9M finance leases; operating leases left out (rent is already a cost)
+  lease_liabilities: 0
+  cash: 123.4              # $76.2M cash + $47.2M short-term investments (restricted / captive insurance)
+  short_term_investments: 0
+  operating_cash_needed: 123.4   # treat all as needed to run 180+ hospitals
+  minority_interest: 0     # NOT added: owner earnings below are already after the JV partners' share (~$215M a year)
+  non_operating_assets: 0
+
+# net_income = continuing operations attributable to EHC (Webull ni_pre_extra). buybacks_net = minus Webull net stock issued.
+# equity_end = EHC shareholders' equity (excludes $880M minority interest). sbc from company releases where known.
+history:
+  - {year: 2021, revenue: 4014.9, net_income: 299.9, dividends: 112.4, buybacks_net: 0,     equity_end: 1911.3, d_and_a: 219.6, capex: 551.2, sbc: , interest_expense: 160.9, other_adjustments: 0}
+  - {year: 2022, revenue: 4348.6, net_income: 257.1, dividends: 99.0,  buybacks_net: 0,     equity_end: 1310.3, d_and_a: 243.6, capex: 584.1, sbc: , interest_expense: 172.8, other_adjustments: 0}
+  - {year: 2023, revenue: 4801.2, net_income: 364.0, dividends: 60.4,  buybacks_net: 0,     equity_end: 1647.5, d_and_a: 273.9, capex: 583.1, sbc: , interest_expense: 140.3, other_adjustments: 0}
+  - {year: 2024, revenue: 5373.2, net_income: 458.5, dividends: 62.8,  buybacks_net: 31.1,  equity_end: 2067.0, d_and_a: 299.6, capex: 642.5, sbc: , interest_expense: 134.4, other_adjustments: 0}
+  - {year: 2025, revenue: 5935.2, net_income: 567.2, dividends: 71.1,  buybacks_net: 158.0, equity_end: 2438.2, d_and_a: 327.9, capex: 736.4, sbc: 56.5, interest_expense: 118.9, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 730   # UNLEVERED, after the JV partners' share. Built in research.md section 5:
+                                   # 2026E operating profit ~$1,170M (9 months $874.6M + Q4 ~$295M) + ~$20M other income
+                                   # - ~$215M minority share = ~$975M; 25% tax -> ~$730M. Maintenance capex = D&A (conservative:
+                                   # D&A ~$370M includes young hospitals). SBC (~$60M) is already a cost in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Guess] revenue +9-10%/yr (6-10 new hospitals a year, aging population) but Medicare updates ~2-3%
+                                   # and a cut is possible; buybacks add a little
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40               # [Inference] ~60% of owner earnings goes to new hospitals beyond maintenance; ~$80M dividends, $200-250M buybacks
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] now ~21x; hospital operators usually ~11-14x owner earnings, EHC deserves more for growth
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk: government payer and audit exposure
+  buy_price_override:

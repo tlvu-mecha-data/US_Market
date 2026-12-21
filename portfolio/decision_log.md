@@ -1551,3 +1551,10 @@ Format:
 - Why only Watch: ~24.3x owner earnings (~$2.15B), expected ~4.4%/yr at $239.01.
 - Method: EV/owner earnings; growth 7% then 5%, terminal 3%, payout 75%, exit 18x, MOS 30% (medium risk).
 - Review on: calendar 2026 results (late Feb 2027); 10-KT leases and segment split still TODO.
+
+## 2026-12-21 — EHC (Encompass Health): Watch at $54 (Duet)
+
+- Close 2026-12-17 $126.56 → buy price $54 (20%/yr price; intrinsic $120, less 35% = $78). Expected ~4.7%/yr at 16x exit.
+- Why: great rehab-hospital chain (ROE ~27%, 20c test passes at 26c, leverage falling, 6-10 new hospitals a year) but ~21x
+  owner earnings, and ~82% of revenue depends on Medicare rates that MedPAC wants cut 7%.
+- Review on: Q4 2026 results (Feb 2027), FY2028 IRF proposed rule (Apr 2027), any Congressional rate cut.
