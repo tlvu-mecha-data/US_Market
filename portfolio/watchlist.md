@@ -231,6 +231,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [JBHT](../industries/transportation/JBHT/research.md) | transportation | neutral | $219.34 | 2026-12-17 | $135.86 | **$85.95** | 155.2% above | 0.4% | 21.8% | 6.6% | EV/OE 31.3x | 2026-12-18 |
 |  | [DCI](../industries/industrial_machinery/DCI/research.md) | industrial_machinery | tailwind | $86.19 | 2026-12-17 | $54.92 | **$33.56** | 156.8% above | 0.8% | 29.6% | 42.4% | EV/OE 24.5x | 2026-12-18 |
 |  | [IESC](../industries/building_construction/IESC/research.md) | building_construction | tailwind | $183.33 | 2026-12-17 | $126.65 | **$71.17** | 157.6% above | -2.4% | 39.9% | 76.3% | EV/OE 26.9x | 2026-12-18 |
+|  | [BHP](../industries/materials/BHP/research.md) | materials | headwind | $75.62 | 2026-12-21 | $51.52 | **$29.35** | 157.7% above | -0.7% | 28.5% | — | EV/OE 18.9x | 2026-12-21 |
 |  | [TW](../industries/financial_data_exchanges/TW/research.md) | financial_data_exchanges | tailwind | $122.43 | 2026-12-17 | $67.71 | **$47.40** | 158.3% above | 0.5% | 10.5% | 55.5% | EV/OE 40.2x | 2026-12-17 |
 |  | [IBP](../industries/building_construction/IBP/research.md) | building_construction | tailwind | $209.39 | 2026-12-17 | $140.99 | **$80.55** | 160.0% above | 0.8% | 43.2% | 45.4% | EV/OE 23.2x | 2026-12-18 |
 |  | [AVY](../industries/materials/AVY/research.md) | materials | neutral | $172.46 | 2026-12-21 | $137.22 | **$66.23** | 160.4% above | 4.3% | 34.9% | 12.9% | EV/OE 19.6x | 2026-12-21 |
