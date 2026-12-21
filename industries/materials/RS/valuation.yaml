@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "RS"
+name: "Reliance, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US metals service centre; spread business, but profit follows metal prices
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income excludes 2017 tax-reform gain ($207M) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]."
+
+market:
+  price: 406.31             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 50.94   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1639
+  lease_liabilities: 0
+  cash: 246
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 10
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 8613, net_income: 304, dividends: 120, buybacks_net: -38, equity_end: 4184, d_and_a: 222, capex: 155, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 9721, net_income: 406, dividends: 132, buybacks_net: 20, equity_end: 4680, d_and_a: 218, capex: 162, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 11535, net_income: 637, dividends: 145, buybacks_net: 482, equity_end: 4813, d_and_a: 215, capex: 240, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 10974, net_income: 702, dividends: 151, buybacks_net: 50, equity_end: 5093, d_and_a: 219, capex: 242, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 8812, net_income: 369, dividends: 164, buybacks_net: 337, equity_end: 5099, d_and_a: 227, capex: 172, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 14093, net_income: 1413, dividends: 177, buybacks_net: 324, equity_end: 6234, d_and_a: 230, capex: 237, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 17025, net_income: 1840, dividends: 217, buybacks_net: 630, equity_end: 7113, d_and_a: 240, capex: 342, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 14806, net_income: 1336, dividends: 238, buybacks_net: 480, equity_end: 7767, d_and_a: 245, capex: 469, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 13835, net_income: 875, dividends: 250, buybacks_net: 1094, equity_end: 7204, d_and_a: 269, capex: 431, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 14294, net_income: 739, dividends: 255, buybacks_net: 604, equity_end: 7262, d_and_a: 278, capex: 329, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000 # UNLEVERED, mid-cycle [Inference]: operating profit averaged $1.21B 2016-25 ($0.52B-$2.51B), $1.67B 2021-25,
+                                  # TTM $1.53B; use ~$1.3B x (1 - 23.5% tax) = $0.99B + D&A $0.28B - sustaining capex ~$0.25B
+                                  # (capex $0.33-0.47B includes growth) = ~$1.0B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.235
+  growth_1_5: 0.04                # [Inference] bolt-on purchases + value-added processing; metal prices flat over a cycle
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 14                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
