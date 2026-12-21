@@ -2480,3 +2480,15 @@ Format:
 ## 2026-12-21 — GRBK — Watch, buy $36.48 (Duet)
 - Price $47.52 (Webull close), 7.6x TTM EPS, 1.0x book. Intrinsic $75; 20%-a-year price $36.48; ~14%/yr on normal OE $250M (12.5% margin), ~5% if $180M.
 - Highest margins of the group (GM 28%), net debt to capital ~10%, but 80% of lots owned and margins falling; 20-cent test borderline (13-18c). Research: `industries/homebuilders/GRBK/`.
+
+## 2026-12-21 — MMS (Maximus) — Watch at $25.28 (Duet)
+
+- Decision: Watch. Buy price $25.28 (20%-a-year price with a 10x exit; intrinsic $86.66 less 35% is $56.33; the gap is the debt).
+  Price $60.99 (2026-12-21); ~8.2%/yr expected.
+- Why: sticky government program contracts (Medicaid enrolment, VA exams, federal IT), EPS $3.39 -> $7.27 FY2020-26, P/E ~8.
+  But FY2026 included ~$1.05/share of one-off VA incentives (FY2027 adj. EPS guide $7.50-8.00 vs $8.24), FCF only $69M in FY2026
+  (DSO 93 days), debt ~2.3x EBITDA after the ~$660M Agile Defense deal, political contract risk. ROE ~17%; 20c borderline
+  (tool 32c, ~13-18c per share). ~11.3x ~$460M unlevered owner earnings.
+- Method: EV/owner earnings with pro forma debt; growth 4% then 3%, 70% paid out, exit 10x, MOS 35%. Webull + GovConWire/Finviz (reference).
+- Review on: Q1 FY2027 (Feb 2027): collections, Agile deal terms (TODO 8-K/10-K).
+- Plain-English doc: TODO (daily Doc limit reached; to be added)

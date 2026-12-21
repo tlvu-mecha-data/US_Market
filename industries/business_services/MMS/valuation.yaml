@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MMS"
+name: "Maximus, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # government contracts (re-bids, policy), debt ~2.3x EBITDA after Agile Defense, slow collections in FY2026; MOS 35%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (September year-end); FY2026 results and FY2027 guidance from GovConWire and Finviz reports of the Q4 FY2026 release (Nov 2026, reference; TODO check the 8-K). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). FY2026: revenue $5.23B, operating income $613.5M (11.7%), net income $392.6M, EPS $7.27 (adj. $8.24 incl. ~$1.05 of one-off VA exam incentives), FCF only $69M (receivables up to $1.34B, DSO 93 days), buybacks ~$192M (diluted shares -7%). FY2027 guide: revenue $5.45-5.65B incl. Agile Defense (~$450M a year), adj. EPS $7.50-8.00, adj. EBITDA margin ~12.8%, FCF $700-800M, interest ~$110M, leverage ~2.3x. Agile Defense price ~$660M per a reference headline (TODO confirm). VA MDE re-bid: 5-year term, no incentives."
+
+market:
+  price: 60.99             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 53.0   # 52.5M outstanding (Webull FY2026) plus ~0.5M dilution
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026), pro forma for Agile Defense"
+  short_term_debt: 72
+  long_term_debt: 2187     # $1,527M + ~$660M assumed borrowed for Agile Defense [Inference; TODO 10-Q]
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K
+  cash: 280
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 3462, net_income: 215, dividends: 70, buybacks_net: 167, equity_end: 1242, d_and_a: 100, capex: 41, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2021, revenue: 4254, net_income: 291, dividends: 69, buybacks_net: 3, equity_end: 1480, d_and_a: 91, capex: 37, sbc: , interest_expense: 15, other_adjustments: 0}
+  - {year: 2022, revenue: 4631, net_income: 204, dividends: 69, buybacks_net: 96, equity_end: 1549, d_and_a: 133, capex: 56, sbc: , interest_expense: 43, other_adjustments: 0}
+  - {year: 2023, revenue: 4905, net_income: 162, dividends: 68, buybacks_net: 0, equity_end: 1668, d_and_a: 149, capex: 91, sbc: , interest_expense: 81, other_adjustments: 0}
+  - {year: 2024, revenue: 5306, net_income: 307, dividends: 73, buybacks_net: 73, equity_end: 1843, d_and_a: 126, capex: 132, sbc: , interest_expense: 79, other_adjustments: 0}
+  - {year: 2025, revenue: 5431, net_income: 319, dividends: 69, buybacks_net: 447, equity_end: 1674, d_and_a: 134, capex: 63, sbc: , interest_expense: 84, other_adjustments: 0}
+  - {year: 2026, revenue: 5231, net_income: 393, dividends: 69, buybacks_net: 205, equity_end: 1830, d_and_a: 131, capex: 43, sbc: , interest_expense: 92, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 460   # UNLEVERED. FY2027 adj. EPS ~$7.75 x ~53M = ~$410M adj. net income (adds back ~$90M+ of acquired-intangible
+                                   # amortization); GAAP ~$335M. Owner view: GAAP NI + D&A ~$131M - capex ~$60M = ~$405M; take levered ~$380M
+                                   # (FY2026 FCF was only $69M on slow collections; FCF FY2022-26 averaged ~$255M) + after-tax interest
+                                   # (~$110M x 0.75 = ~$83M) = ~$460M. SBC inside GAAP. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] FY2027 guide ex-incentives about flat organically; Agile Defense grows double digits
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Fact-based] dividend $1.29/share + buybacks; some cash to reduce debt
+  holding_years: 5
+  exit_ev_oe: 10                   # [Inference] government services; ~11.3x today
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
