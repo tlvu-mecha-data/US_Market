@@ -2317,3 +2317,15 @@ Format:
 - Numbers: Webull carve-out statements; Q3 2026 10-Q (sec.gov stored copy); guidance via Benzinga.
 - Review on: FY2026 results (~Feb 2027), the states' suit, or a price near $30-35.
 - Plain-English doc: https://claude.ai/artifact/LrgDQL5YtC9G18zbcRzMjL
+
+## 2026-12-21 — HRB (H&R Block) — Watch at $39.77 (Duet)
+
+- Decision: Watch. Buy price $39.77 (20%-a-year price with a 10x exit; intrinsic $77.52 less 30% is $54.27). Price $48.37
+  (2026-12-21), ~22% above; ~15.4%/yr expected. Closest of the staffing/education/consulting picks.
+- Why: steady tax-prep franchise, capex ~2% of revenue, pays out ~115% of profit (shares 192M -> 122M since FY2020, dividend up 9
+  years running); ~9.5x ~$750M unlevered owner earnings. But revenue grows 3-5%, free government filing could return (Direct File
+  ended after 2025), AI could cut paid prep, $1.5B debt with negative equity. 20c test n/a (keeps nothing); per share ~14c on money
+  spent on buybacks.
+- Method: EV/owner earnings; growth 4% then 3%, 95% paid out, exit 10x, MOS 30%. Webull FY2020-26 + FY2026/Q1 FY2027 releases.
+- Review on: FY2027 tax season (May 2027), any new free federal filing tool; buy below ~$40.
+- Plain-English doc: https://claude.ai/artifact/RxSLD9R2RDxbEiF5bPC3x2

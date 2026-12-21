@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HRB"
+name: "H&R Block, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # very high returns and steady demand, but negative equity from buybacks, debt $1.5B, free/AI filing and policy risk; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2020-FY2026 (June year-end; FY2021 ended April 2021) and Q1 FY2027 balance sheet; FY2026 results and FY2027 outlook from H&R Block's Q4 FY2026 and Q1 FY2027 releases (hrblock.com newsroom, Aug and Nov 2026). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). FY2026: revenue $3.95B (+4.9%), EPS cont. $5.69 incl. $0.65 one-off IRS exam tax benefit; adj. EPS $5.31 (+13.9%); bought back 10.5M shares (7.9%) for $500.3M; dividend raised 10% to $0.46/qtr. FY2027 guide: revenue $4.11-4.16B, adj. EBITDA $1.11-1.14B, adj. EPS $6.04-6.24, tax ~23%. Q1 FY2027 (seasonal loss quarter): revenue $224.3M, loss/share $1.53; 2.2M shares bought for $100.3M; ~$500M left on buyback plan. Equity -$242M at 30 Sep 2026 (seasonal) after buybacks. IRS Direct File ended after the 2025 season [Reference]."
+
+market:
+  price: 48.37             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 124    # 122.4M outstanding (Webull Q1 FY2027) plus ~1.5M dilution
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026; seasonal low for cash)"
+  short_term_debt: 0
+  long_term_debt: 1492
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K (office leases are large; inside other liabilities)
+  cash: 390                # 30 Sep 2026; was $959M at 30 Jun 2026 (cash peaks after tax season)
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: fiscal years ending June (FY2021 ended April 2021). Net income = continuing ops where Webull splits it out.
+history:
+  - {year: 2021, revenue: 3414, net_income: 590, dividends: 195, buybacks_net: 189, equity_end: 352, d_and_a: 157, capex: 53, sbc: , interest_expense: 104, other_adjustments: 0}
+  - {year: 2022, revenue: 3463, net_income: 561, dividends: 186, buybacks_net: 557, equity_end: 212, d_and_a: 142, capex: 62, sbc: , interest_expense: 82, other_adjustments: 0}
+  - {year: 2023, revenue: 3472, net_income: 562, dividends: 178, buybacks_net: 566, equity_end: 32, d_and_a: 131, capex: 70, sbc: , interest_expense: 70, other_adjustments: 0}
+  - {year: 2024, revenue: 3610, net_income: 598, dividends: 180, buybacks_net: 380, equity_end: 91, d_and_a: 122, capex: 64, sbc: , interest_expense: 76, other_adjustments: 0}
+  - {year: 2025, revenue: 3761, net_income: 609, dividends: 197, buybacks_net: 437, equity_end: 89, d_and_a: 117, capex: 82, sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2026, revenue: 3945, net_income: 652, dividends: 211, buybacks_net: 513, equity_end: 117, d_and_a: 122, capex: 83, sbc: , interest_expense: 77, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 750   # UNLEVERED. FY2026 net income $652M in Webull excludes the $84M one-off IRS tax benefit (release: $736M
+                                   # incl. it); adj. NI $688M. FY2027 guide adj. EPS ~$6.14 x ~124M = ~$760M (adds back acquired-intangible amortization).
+                                   # Free cash flow FY2024-26 averaged ~$664M (CFO $747M - capex $76M). Levered OE ~$690M + after-tax
+                                   # interest ~$59M = ~$750M. SBC is inside GAAP cost. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                 # [Inference] revenue guide +3-5%, margins edging up; buybacks add per share on top
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact-based] dividends + buybacks ~= 100% of profit every year since FY2022
+  holding_years: 5
+  exit_ev_oe: 10                   # [Inference] tax-prep franchise with free/AI-filing risk; ~9.4x today
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
