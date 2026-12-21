@@ -2477,3 +2477,6 @@ Format:
 - Numbers: combined Webull less Vylor carve-out; Q3 2026 10-Q; post-spin debt split inferred (TODO FY2026 10-K).
 - Review on: FY2026 10-K (post-spin debt, legacy reserves), the states' suit, or a price near $4.80.
 - Plain-English doc: to follow (daily document limit reached 2026-12-21).
+## 2026-12-21 — GRBK — Watch, buy $36.48 (Duet)
+- Price $47.52 (Webull close), 7.6x TTM EPS, 1.0x book. Intrinsic $75; 20%-a-year price $36.48; ~14%/yr on normal OE $250M (12.5% margin), ~5% if $180M.
+- Highest margins of the group (GM 28%), net debt to capital ~10%, but 80% of lots owned and margins falling; 20-cent test borderline (13-18c). Research: `industries/homebuilders/GRBK/`.
