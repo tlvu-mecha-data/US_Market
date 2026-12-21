@@ -2539,3 +2539,14 @@ Format:
 ## 2026-12-21 — FOR — Watch, buy $14.77 (Duet)
 - Price $19.08 (Webull close), 0.51x book, 6.9x earnings. Intrinsic $37; 20%-a-year price $14.77 (MOS 40%); ~14%/yr on normal OE $150M, ~8% if $120M.
 - Controlled by D.R. Horton, which bought ~86% of FY2026 lots; ROE 8%; 20-cent test fails (8-10c). FY2027 revenue guide down. Research: `industries/homebuilders/FOR/`.
+
+## 2026-12-21 — BFAM (Bright Horizons) — Watch at $31.08 (Duet)
+
+- Decision: Watch. Buy price $31.08 (20%-a-year price with a 12x exit; intrinsic $72.34 less 35% is $47.02). Price $48.08
+  (2026-12-21); ~13%/yr expected.
+- Why: employer-sponsored child care and fast-growing back-up care (+13%); 2026 adj. EPS guide ~$5.00. But GAAP EPS $3.06 (2019) ->
+  $3.36 (2025), ROE ~9%, $294M write-off Q3 2026 (Australia), $558M of 2026 buybacks lifted debt to $1.36B, large leases. 20c fails
+  per share (~3c since 2019; tool 65c from the COVID low). ~11.5x ~$310M unlevered owner earnings.
+- Method: EV/owner earnings (leases excluded, rent in costs); growth 5% then 4%, 80% paid out, exit 12x, MOS 35%. Webull + Q3 2026 8-K.
+- Review on: FY2026 10-K (Feb 2027); buy below ~$31.
+- Plain-English doc: TODO (daily Doc limit reached; to be added)
