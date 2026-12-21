@@ -2071,3 +2071,17 @@ Format:
 - Why not now: Q3 2026 adj. property EBITDA -17%, China/Macao policy risk, debt-funded buybacks, Singapore expansion to fund.
 - Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/restaurants_leisure/LVS/research.md`.
 - Review on: Q4 2026 results (late Jan 2027).
+
+## 2026-12-21 — ATR (AptarGroup) — Watch at $54.37 (Duet)
+
+- Decision: Watch. Buy price $54.37 (20%-a-year price with an 18x exit; intrinsic $94 less 30% is $66.00). Close $132.52
+  (2026-12-21); ~3.2%/yr expected (~9.4% if today's ~23.3x multiple holds).
+- Why: pharma drug-delivery devices (~46% of sales, ~69% of segment EBITDA) are protected because the device is filed
+  with the drug; never a loss; ~5,000 customers, none >4%; debt ~1.5x EBITDA; dividend raised to $2.00. But beauty and
+  closures face low-cost Asian rivals, ROE is only 12-16%, the 20c test is borderline (tool 21.6c from the 2020 trough,
+  ~12-14c per share on fair bases), and 2026 operating income fell ~6.5% on sales +7.6% (plus a $58M Russia write-off).
+- Method: EV/owner earnings on normal NI ~$365M, unlevered OE ~$420M; growth 6% then 4.5%, payout 50%, exit 18x, MOS 30%
+  (medium risk). Numbers from Webull, checked against the FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Segment
+  EBITDA in dollars and legal note TODO.
+- Review on: FY2026 results (early Feb 2027), or a price near $54-66.
+- Plain-English doc: https://claude.ai/artifact/37Bmu6HJGsrCKevPtr3m57

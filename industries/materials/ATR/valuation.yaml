@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ATR"
+name: "AptarGroup Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # pharma devices are sticky (approvals), but beauty and closures face low-cost Asian rivals; ROE only 13-16%
+tailwind: neutral          # packaging study 2026-12-21: dispensing neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly 2026; checked against AptarGroup FY2025 10-K (segment mix: Pharma 46% of sales / 69% of segment adj. EBITDA, Beauty 35%/18%, Closures 19%/13%; pharma sub-markets; ~5,000 customers, none >4%; Sommaplast, BTY, Goldrain deals; 64.38M shares Feb 2 2026) and Q3 2026 10-Q (segment sales Q3/9M, operating income 9M $369.2M vs $394.8M, NI 9M $192.8M, EPS $3.00, $58.0M loss on Russia deconsolidation Sep 2026, debt ~$1,375M, cash $204.2M, buybacks $180.0M, dividend $0.48/qtr declared Q3, 63.39M shares Oct 26 2026), sec.gov stored copies; Oct 29 2026 dividend increase to $0.50 (Benzinga via Webull); Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares (rough). other_adjustments = unusual-expense line x (1 - 25% tax) [Inference]. The Q3 2026 Russia deconsolidation loss ($58M, non-cash, mostly not tax-deductible) is excluded from normal earnings."
+
+market:
+  price: 132.52            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 64.0   # 63.39M outstanding Oct 26 2026 (10-Q cover) + ~0.6M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 350.7   # notes payable $229.4M + current maturities $121.2M
+  long_term_debt: 1024.7
+  lease_liabilities: 60    # noncurrent $42.9M + current [Guess ~$17M]
+  cash: 204.2
+  short_term_investments: 0
+  operating_cash_needed: 80    # ~2% of ~$4.0B sales
+  minority_interest: 10    # [Guess] small (BTY 20% partner)
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 2764.8, net_income: 194.7, dividends: 82.3, buybacks_net: -26.5, equity_end: 1470, d_and_a: 171.7, capex: 211.9, maintenance_capex: 150, sbc: 0, interest_expense: 25.1, other_adjustments: 66}
+  - {year: 2019, revenue: 2859.7, net_income: 242.2, dividends: 90.2, buybacks_net: -4.3, equity_end: 1630, d_and_a: 194.6, capex: 247.1, maintenance_capex: 170, sbc: 0, interest_expense: 31.3, other_adjustments: 19}
+  - {year: 2020, revenue: 2929.3, net_income: 214.0, dividends: 92.7, buybacks_net: -68.6, equity_end: 1898, d_and_a: 220.3, capex: 252.0, maintenance_capex: 190, sbc: 0, interest_expense: 33.7, other_adjustments: 20}
+  - {year: 2021, revenue: 3227.2, net_income: 244.1, dividends: 98.5, buybacks_net: 18.2, equity_end: 2035, d_and_a: 234.9, capex: 307.9, maintenance_capex: 200, sbc: 0, interest_expense: 22.6, other_adjustments: 20}
+  - {year: 2022, revenue: 3322.2, net_income: 239.3, dividends: 99.5, buybacks_net: 63.6, equity_end: 2102, d_and_a: 233.7, capex: 315.6, maintenance_capex: 200, sbc: 0, interest_expense: 39.8, other_adjustments: 5}
+  - {year: 2023, revenue: 3487.5, net_income: 284.5, dividends: 103.7, buybacks_net: -6.4, equity_end: 2342, d_and_a: 248.6, capex: 318.4, maintenance_capex: 215, sbc: 0, interest_expense: 32.4, other_adjustments: 34}
+  - {year: 2024, revenue: 3582.9, net_income: 374.5, dividends: 114.1, buybacks_net: 13.8, equity_end: 2516, d_and_a: 263.8, capex: 294.2, maintenance_capex: 230, sbc: 0, interest_expense: 30.0, other_adjustments: 10}
+  - {year: 2025, revenue: 3777.2, net_income: 392.8, dividends: 120.8, buybacks_net: 346.1, equity_end: 2773, d_and_a: 287.4, capex: 275.4, maintenance_capex: 245, sbc: 0, interest_expense: 34.2, other_adjustments: -10}
+
+assumptions:
+  normalized_owner_earnings: 420   # UNLEVERED. Normal NI ~$365M (~$5.70 a share): 2025 $393M; 2026 underlying ~$340M
+                                   # (9M GAAP $192.8M + $58M Russia loss, operating income -6.5% on sales +7.6%). OE =
+                                   # $365M + D&A ~$300M - maintenance capex ~$250M (total capex $275-320M a year incl.
+                                   # pharma capacity) - WC ~$20M = ~$395M levered, + after-tax interest ~$26M = ~$420M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06                 # [Guess] sales +5.5%/yr 2016-25, EPS +7%/yr; pharma (69% of segment EBITDA) grows mid/high single digits
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # dividend $2.00/share run rate (~$127M) + buybacks ($346M 2025, $180M 9M 2026); rest into capacity and bolt-ons
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] premium for pharma devices; ~23x EV/OE today
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

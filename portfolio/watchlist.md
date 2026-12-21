@@ -182,6 +182,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FN](../industries/tech_hardware/FN/research.md) | tech_hardware | neutral | $393.01 | 2026-12-17 | $271.60 | **$162.96** | 141.2% above | -0.2% | 20.2% | 34.8% | EV/OE 36.3x | 2026-12-18 |
 |  | [LEVI](../industries/apparel_luxury/LEVI/research.md) | apparel_luxury | neutral | $21.65 | 2026-12-18 | $18.03 | **$8.97** | 141.2% above | 2.4% | 25.9% | — | EV/OE 19.3x | 2026-12-21 |
 |  | [NXPI](../industries/semiconductors/NXPI/research.md) | semiconductors | tailwind | $269.43 | 2026-12-18 | $179.11 | **$111.43** | 141.8% above | 2.0% | 32.3% | — | EV/OE 25.4x | 2026-12-18 |
+|  | [ATR](../industries/materials/ATR/research.md) | materials | neutral | $132.52 | 2026-12-21 | $94.28 | **$54.37** | 143.8% above | 3.2% | 14.0% | 21.6% | EV/OE 23.3x | 2026-12-21 |
 |  | [GATX](../industries/transportation/GATX/research.md) | transportation | neutral | $175.11 | 2026-12-17 | $110.38 | **$71.75** | 144.1% above | 3.6% | 10.8% | 34.9% | P/B 2.19x | 2026-12-18 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
 |  | [LLY](../industries/pharma_biotech/LLY/research.md) | pharma_biotech | neutral | $1,315.00 | 2026-12-18 | $946.79 | **$534.30** | 146.1% above | 0.3% | 92.1% | 155.5% | EV/OE 40.2x | 2026-12-21 |
