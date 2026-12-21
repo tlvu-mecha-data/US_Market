@@ -1748,3 +1748,36 @@ Format:
 - Why: fashion-dependent brands valued on normal (not current) margins; 2026 sell-off hit LULU, DECK, NKE on falling or slowing sales.
 - Too hard: UAA, VFC, PVH, CPRI, WWW, GIII, OXM, FIGS.
 - Review on: LULU Q4 FY2026 (Mar 2027) and the new CEO plan; DECK Q3 FY2027 (late Jan 2027); NKE Q3 FY2027 (Mar 2027).
+## 2026-12-21 — ADUS (Addus HomeCare) — Watch at $75 (Duet)
+
+- Decision: Watch. Buy price $74.64 (20%-a-year price with a 16x exit; intrinsic $141 less 35% is $92). Close $119.77
+  (2026-12-18); ~8.5%/yr expected (~6% on EPS growth alone).
+- Why: home care (personal care 78%, hospice 18%), asset-light, EPS $2.08 → $6.00 since 2020, debt nearly repaid ($24m).
+  But ROE ~10% (goodwill), ~all personal care paid by Medicaid via states, Illinois 18% of revenue, no Illinois raise expected
+  for 2027, AccentCare ($275m, closing Q1 2027) lowers margins. 20c test fails: ~19c on retained profits, ~15c on all capital.
+- Method: EV/owner earnings ($124m, 17.6x); growth 9% then 6%, ROIC 12%, exit 16x, MOS 35% (medium-high risk). Numbers from
+  Webull, checked against the Q3 2026 8-K exhibit and 2025 10-K (sec.gov).
+- Review on: Q4 2026 results (late Feb 2027), AccentCare closing, Illinois budget (July 2027).
+- Plain-English doc: https://claude.ai/artifact/7Pp3NHuAECMJ4DTxfKNkaF
+
+## 2026-12-21 — TXRH (Texas Roadhouse): Watch, buy price $94 (Duet)
+
+- Company-owned value steakhouses: 737 company + 103 franchised stores (Q3 2026); $50m revolver, no other debt. ROE on start-of-year equity 30% avg (2021-25). [Fact/Inference, Webull, Q3 2026 10-Q]
+- Owner earnings ~$420m (TTM net income $419m, maintenance capex = D&A x 1.1, small margin recovery). EV/OE 28.6x at $182.68 (Dec 18 close).
+- 9% growth 5y, 7% 6-10y, 20x exit, 60% payout: 20%-a-year price **$93.75**; intrinsic $138 less 30% = $96. Expected return ~4%/yr.
+- 20-cent test per share 2019→2025: ~25.5c (passes); ~22c pre-tax / ~19c after tax on new operating capital (borderline). Tool's 134c distorted by the COVID 2020 base.
+- Risks: beef costs (net margin 8.1% → 6.9% in 2025), traffic +0.7% Q3 2026 with Sept comps +1.0% and Q4-to-date +1.5% [Reference], franchise buy-ins ~$14m per store, Bubba's 33 impairment.
+- Numbers: Webull, checked against the Q3 2026 10-Q. Write-up `industries/restaurants_leisure/TXRH/research.md`; Claude Doc https://claude.ai/artifact/8m2Ue9b9Rcr6KLwjLtBEA9. Review on Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — SITE (SiteOne Landscape Supply) — Watch at $41.93 (Duet)
+
+- Decision: Watch. Buy price $41.93 (20%-a-year price with a 16x exit; intrinsic $72 less 35% is $47). Close $111.42
+  (2026-12-18); ~0.6%/yr expected (~7.7% if today's ~23x multiple holds).
+- Why: largest US landscape supply distributor, but profit is back at 2020 levels after keeping every dollar for deals and
+  branches: ROE ~30% (2020-21) to ~10%; 20c test fails (2.8c tool 2020-25, ~6c from 2019). Housing slump: Q3 2026 volume
+  ~-5%, FY2026 Adjusted EBITDA guide cut to $425-440M, management expects 2027 to stay challenging. ~23x owner earnings
+  (~$235M unlevered).
+- Method: EV/owner earnings; growth 5% then 4%, payout 60%, exit 16x, MOS 35%. Numbers from Webull, checked against the
+  FY2025 and Q3 2026 releases (8-K ex 99.1, sec.gov) and the Q3 2026 10-Q. 10-K legal, debt terms, end-market mix TODO.
+- Review on: FY2026 results (~mid-Feb 2027), or a price near $45-60.
+- Plain-English doc: https://claude.ai/artifact/1CUzqoUhsQBsriqNDuQEXe

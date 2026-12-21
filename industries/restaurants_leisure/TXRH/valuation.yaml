@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TXRH"
+name: "Texas Roadhouse, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # company-owned steakhouses (737 owned, 103 franchised at Q3 2026); beef is the biggest cost and the
+                           # US cattle herd is at a multi-decade low; traffic slowed to +0.7% in Q3 2026 and Oct comps +1.5%;
+                           # almost no debt ($50m revolver); founder died 2021, long-tenured team since
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Q3 2026 10-Q (sec.gov Archives via web fetcher): stores, debt, buybacks, SBC, acquisitions, segment margins; Q3 2026 call via Finviz/Earnings Whisper [Reference]: comps, traffic, inflation, 2027 guide; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Shareholder equity positive and debt nil, so ROE on start-of-year equity is meaningful. Operating leases treated as rent. FY2020 is the COVID year; the 20-cent test starts from FY2019."
+
+market:
+  price: 182.68            # close 2026-12-18 (Webull pre_close during 12-21 session; intraday $180.31)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 65.79  # Q3 2026 diluted average (Webull / 10-Q)
+
+balance_sheet:
+  period: "Q3 2026 (29 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 50       # revolver drawn Q1 2026, 4.79%, $397.6m still available, matures Apr 2030 [Fact: 10-Q]
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 141.4
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 20.4
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income = attributable to TXRH. buybacks_net positive = shares bought back.
+history:
+  - {year: 2017, revenue: 2219.5, net_income: 128.4, dividends: 59.0, buybacks_net: , equity_end: , d_and_a: 93.5, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 2457.4, net_income: 158.2, dividends: 71.0, buybacks_net: , equity_end: , d_and_a: 101.2, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 2756.2, net_income: 174.5, dividends: 84.0, buybacks_net: , equity_end: , d_and_a: 115.5, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2398.1, net_income: 31.3, dividends: 25.0, buybacks_net: 25.1, equity_end: 927.5, d_and_a: 117.9, capex: 154.4, sbc: , interest_expense: 4.6, other_adjustments: 0}
+  - {year: 2021, revenue: 3463.9, net_income: 245.3, dividends: 83.7, buybacks_net: 51.6, equity_end: 1058.1, d_and_a: 126.8, capex: 200.7, sbc: , interest_expense: 3.2, other_adjustments: 0}
+  - {year: 2022, revenue: 4014.9, net_income: 269.8, dividends: 124.1, buybacks_net: 226.1, equity_end: 1012.6, d_and_a: 137.2, capex: 246.1, sbc: , interest_expense: 1.5, other_adjustments: 0}
+  - {year: 2023, revenue: 4631.7, net_income: 304.9, dividends: 147.2, buybacks_net: 62.3, equity_end: 1141.7, d_and_a: 153.2, capex: 347.0, sbc: , interest_expense: 1.1, other_adjustments: 0}
+  - {year: 2024, revenue: 5373.3, net_income: 433.6, dividends: 162.9, buybacks_net: 97.2, equity_end: 1358.3, d_and_a: 178.2, capex: 354.3, sbc: , interest_expense: 0.9, other_adjustments: 0}
+  - {year: 2025, revenue: 5878.1, net_income: 405.6, dividends: 180.3, buybacks_net: 169.5, equity_end: 1460.8, d_and_a: 206.6, capex: 394.0, sbc: , interest_expense: 1.0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 420  # TTM to Q3 2026 net income $419.4m (EPS $6.35) + D&A $229.9m - maintenance capex (D&A x 1.1,
+                                  # $252.9m) = ~$396m; add back ~$3m impairment; lift ~$20m for a partial margin recovery as
+                                  # beef inflation eases (TTM net margin 6.6% vs 8.1% in 2024, 2017-25 average ~6.9%). SBC
+                                  # (~$55m/yr) already in net income. Interest nil.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.14
+  growth_1_5: 0.09                # [Inference] store weeks +5-6% (2027 guide), menu price ~2-3%, buybacks ~1%; traffic flat to
+                                  # slightly up. Revenue grew 12.9%/yr 2017-25 incl franchise buy-ins; slower ahead.
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60              # growth capex ~$150-180m/yr (TTM capex $410m vs D&A $230m) plus franchise buy-ins; rest paid out
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] mature company-owned steakhouse; below today's ~29x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -1,0 +1,67 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Fiscal year ends late Dec / early Jan (FY2025 = year to Dec 28 2025). Net income is attributable to SiteOne.
+# Equity is SiteOne shareholders' equity (excl. minority). No dividends ever paid.
+# Buybacks are net of shares issued: FY2018-21 negative = net issuance (FY2020 includes a ~$270M share sale used
+# to repay debt).
+# OE basis [Inference], UNLEVERED (EV already counts the debt):
+#   normal Adjusted EBITDA ~$450M (FY2024 $378M, FY2025 $414M, FY2026 guide $425-440M in a housing slump;
+#   FY2021-22 peak ~$430-460M; company target margin 13%+ not reached since 2021)
+#   less stock pay $27M (a real cost; added back in Adjusted EBITDA), less ~$8M of yearly "acquisitions and other"
+#   costs that recur, less ~$95M of depreciation and software amortization (capex ~$55M + finance-leased trucks;
+#   acquired-intangible amortization treated as not a cost) = ~$320M pre-tax; 26% tax => ~$237M; use $235M.
+#   Cash check: FY2023-25 average operating cash flow $294M - capex $45M - stock pay $27M + after-tax interest ~$24M
+#   = ~$246M.
+ticker: SITE
+name: SiteOne Landscape Supply
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-21'
+source: Webull annual statements FY2016-FY2025 and Q3 2026 (SEC data site not used), checked against SiteOne's FY2025
+  release (8-K ex 99.1, Feb 11 2026) and Q3 2026 release (8-K ex 99.1, Oct 28 2026); price Webull close Dec 18 2026.
+notes: 'Deep dive 2026-12-21 (Duet). Largest US wholesale distributor of landscape supplies (irrigation, nursery,
+  hardscapes, fertilizer and chemicals, outdoor lighting) to landscape contractors; over 690 branches (10-Q Q3 2026), grown by buying local
+  distributors. Retained earnings test fails.'
+market:
+  price: 111.42
+  price_date: '2026-12-18'
+  price_source: Webull close (pre_close on Dec 21 snapshot)
+  diluted_shares_m: 43.8
+balance_sheet:
+  period: 'Q3 2026 (Sep 27 2026)'
+  short_term_debt: 39.4        # current debt and finance leases
+  long_term_debt: 571.6        # term loan + ABL $471.6M and finance leases $100.0M
+  lease_liabilities: 0         # operating leases left out: rent is already a cost
+  cash: 88.4
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2018, revenue: 2112, net_income: 74, dividends: 0, buybacks_net: -7, equity_end: 302, d_and_a: 52, capex: 20}
+- {year: 2019, revenue: 2358, net_income: 78, dividends: 0, buybacks_net: -8, equity_end: 393, d_and_a: 60, capex: 21}
+- {year: 2020, revenue: 2705, net_income: 121, dividends: 0, buybacks_net: -272, equity_end: 795, d_and_a: 67, capex: 26}
+- {year: 2021, revenue: 3476, net_income: 238, dividends: 0, buybacks_net: -9, equity_end: 1058, d_and_a: 83, capex: 37}
+- {year: 2022, revenue: 4015, net_income: 245, dividends: 0, buybacks_net: 21, equity_end: 1303, d_and_a: 104, capex: 42}
+- {year: 2023, revenue: 4301, net_income: 173, dividends: 0, buybacks_net: 7, equity_end: 1486, d_and_a: 128, capex: 36}
+- {year: 2024, revenue: 4541, net_income: 124, dividends: 0, buybacks_net: 46, equity_end: 1573, d_and_a: 139, capex: 45}
+- {year: 2025, revenue: 4705, net_income: 152, dividends: 0, buybacks_net: 89, equity_end: 1659, d_and_a: 141, capex: 55}
+assumptions:
+  normalized_owner_earnings: 235   # UNLEVERED, see header
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.05                 # ~2% volume recovery + ~2% price + small acquisitions
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6                # ~40% of OE goes into acquisitions and stock to get the growth
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.35           # cyclical (housing), weak returns on money kept, roll-up risk
+  buy_price_override: null

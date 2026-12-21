@@ -1,0 +1,142 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ADUS"
+name: "Addus HomeCare Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # ~half of personal care paid by state programs, the rest mostly Medicaid managed care; Illinois Dept on Aging 18% of revenue;
+                           # 2025 federal law (provider-tax and state-directed-payment limits) squeezes state budgets; AccentCare deal (closing Q1 2027) lowers margins
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements 2018-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Q3 2026 lines (revenue $387.7m, net income $28.6m, GAAP EPS $1.54, adjusted EPS $1.83, cash $98.5m, bank debt $24.3m, stock pay $3.0m, payer mix, AccentCare terms) checked against Addus's Q3 2026 results release (8-K exhibit on sec.gov) and match; 2025 10-K (sec.gov) for Illinois share, OBBBA, 80/20 rule, workforce; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Asset-light: capex ~0.5% of revenue; growth by buying home-care agencies (goodwill $1.0bn of $1.45bn assets). No dividend, no buybacks; equity raised in 2018, 2019 and 2024 to fund deals. Owner earnings = after-tax operating income + D&A - capex (stock pay already a cost). AccentCare personal care ($275m, ~$280m revenue, high-single-digit EBITDA margin) not in these numbers: adds ~$275m revolver debt and ~$15m after-tax owner earnings once integrated [Inference]."
+
+market:
+  price: 119.77            # USD per share, close 2026-12-18 (Webull pre_close on 2026-12-21)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 18.6   # Q3 2026 diluted average 18.57m (18.63m outstanding)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 24.3     # bank debt (balance sheet $21.9m net of issuance costs)
+  lease_liabilities: 0     # office leases small; rent already in operating income
+  cash: 98.5
+  short_term_investments: 0
+  operating_cash_needed: 30  # [Guess] ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased (cash flow; negative = net issued).
+history:
+  - year: 2018
+    revenue: 516.647
+    net_income: 16.433
+    dividends: 0
+    buybacks_net: -76.618        # equity offering
+    equity_end: 268.491
+    d_and_a: 8.642
+    capex: 5.349
+    sbc:
+    interest_expense: 4.339      # interest paid (cash flow)
+    other_adjustments: 0
+  - year: 2019
+    revenue: 648.791
+    net_income: 25.237
+    dividends: 0
+    buybacks_net: -172.945       # equity offering
+    equity_end: 475.592
+    d_and_a: 10.574
+    capex: 4.621
+    sbc:
+    interest_expense: 2.32
+    other_adjustments: 0
+  - year: 2020
+    revenue: 764.775
+    net_income: 33.133
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 518.676
+    d_and_a: 12.051
+    capex: 6.831
+    sbc:
+    interest_expense: 2.365
+    other_adjustments: 0
+  - year: 2021
+    revenue: 864.499
+    net_income: 45.126
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 574.344
+    d_and_a: 14.494
+    capex: 4.645
+    sbc:
+    interest_expense: 5.094
+    other_adjustments: 0
+  - year: 2022
+    revenue: 951.12
+    net_income: 46.025
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 633.54
+    d_and_a: 14.06
+    capex: 8.3
+    sbc:
+    interest_expense: 7.985
+    other_adjustments: 0
+  - year: 2023
+    revenue: 1058.651
+    net_income: 62.516
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 706.694
+    d_and_a: 14.126
+    capex: 9.454
+    sbc:
+    interest_expense: 10.254
+    other_adjustments: 0
+  - year: 2024
+    revenue: 1154.599
+    net_income: 73.598
+    dividends: 0
+    buybacks_net: -175.6         # equity offering for the Gentiva personal care deal (Dec 2024)
+    equity_end: 970.492
+    d_and_a: 13.53
+    capex: 6.05
+    sbc:
+    interest_expense: 6.52
+    other_adjustments: 0
+  - year: 2025
+    revenue: 1422.53
+    net_income: 95.91
+    dividends: 0
+    buybacks_net: 0
+    equity_end: 1085.303
+    d_and_a: 16.412
+    capex: 7.719
+    sbc:
+    interest_expense: 12.461
+    other_adjustments: 0
+
+assumptions:
+  normalized_owner_earnings: 124   # UNLEVERED, before AccentCare. 2026 operating income ~$154m (9M $112.8m + Q4 ~$41m; TTM $155m)
+                                   # x (1 - 25.5% tax) = ~$115m, + D&A ~$16.5m - capex ~$7m. Stock pay (~$16m/yr) already a cost.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.255
+  growth_1_5: 0.09                 # [Inference] organic personal care 3-5% (mostly state rate rises) + deals; OE +~15%/yr 2020-2025
+                                   # helped by rate rises and the 2024 Gentiva deal; slower with no Illinois raise in 2027 and Medicaid pressure
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12          # [Inference] ~13-15c per $1 of capital used 2020-2026 (research.md section 3); AccentCare ~5-7% at first
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] today ~18x; still growing ~6-8%
+  target_return: 0.20
+  margin_of_safety: 0.35           # medium-high risk
+  buy_price_override:
