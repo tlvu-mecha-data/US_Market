@@ -82,6 +82,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ROST](../industries/retail/ROST/research.md) | retail | neutral | $198.21 | 2026-12-17 | $157.41 | **$110.19** | 79.9% above | 6.7% | 43.0% | 136.4% | EV/OE 25.4x | 2026-12-18 |
 |  | [AZO](../industries/retail/AZO/research.md) | retail | neutral | $2,962.94 | 2026-12-17 | $2,977.78 | **$1,633.81** | 81.4% above | 8.2% | — | — | EV/OE 18.5x | 2026-12-18 |
 |  | [JKHY](../industries/payments/JKHY/research.md) | payments | tailwind | $149.49 | 2026-12-17 | $115.87 | **$82.23** | 81.8% above | 5.4% | 25.2% | 39.5% | EV/OE 22.5x | 2026-12-18 |
+|  | [GFF](../industries/conglomerates/GFF/research.md) | conglomerates | neutral | $94.92 | 2026-12-21 | $83.86 | **$52.16** | 82.0% above | 7.3% | — | — | EV/OE 16.5x | 2026-12-21 |
 |  | [AXP](../industries/payments/AXP/research.md) | payments | tailwind | $298.17 | 2026-12-17 | $286.15 | **$163.80** | 82.0% above | 5.1% | 36.9% | 45.9% | P/B 5.85x | 2026-12-17 |
 |  | [LEN](../industries/homebuilders/LEN/research.md) | homebuilders | neutral | $61.98 | 2026-12-21 | $89.93 | **$33.81** | 83.3% above | 7.9% | 12.8% | -40.2% | EV/OE 10.4x | 2026-12-21 |
 |  | [PAYX](../industries/software/PAYX/research.md) | software | tailwind | $107.84 | 2026-12-17 | $85.67 | **$58.77** | 83.5% above | 6.6% | 46.5% | 68.1% | EV/OE 20.3x | 2026-12-18 |

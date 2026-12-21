@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GFF"
+name: "Griffon Corporation"
+industry: "conglomerates"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # one main business left (garage doors, housing repair cycle); net debt ~2x EBITDA; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 30 Sep) and FY2026 balance sheet (30 Sep 2026); Webull close 2026-12-21"
+notes: "FY2026: continuing revenue 1,848, operating income 413 (incl. 6.7 unusual charge), continuing EPS 5.19, discontinued +85.6M (EPS 7.08 total). Investing inflow 300.8 and new long-term investment 139.5 + long-term note receivable 215.6 [Inference: proceeds from selling the AMES consumer business; TODO confirm in 10-K]. Debt 1,045, cash 99, equity 307 (shrunk by buybacks: shares 54.6m FY2023 → 45.1m). Continuing revenue restated from FY2024."
+
+market:
+  price: 94.92
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 45.37   # FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1045
+  lease_liabilities: 0      # TODO: operating lease liability from 10-K
+  cash: 99
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 355  # long-term investment 139.5 + long-term note receivable 215.6 (sale proceeds, see notes)
+
+history:
+  - {year: 2022, revenue: 2848, net_income: -192, dividends: 127, buybacks_net: 11, equity_end: , d_and_a: 65, capex: 42, sbc: , interest_expense: 84, other_adjustments: 0}
+  - {year: 2023, revenue: 2685, net_income: 78, dividends: 134, buybacks_net: 164, equity_end: , d_and_a: 65, capex: 64, sbc: , interest_expense: 99, other_adjustments: 0}
+  - {year: 2024, revenue: 1856, net_income: 210, dividends: 36, buybacks_net: 310, equity_end: , d_and_a: 36, capex: 50, sbc: , interest_expense: 104, other_adjustments: 0}
+  - {year: 2025, revenue: 1795, net_income: 51, dividends: 40, buybacks_net: 183, equity_end: , d_and_a: 38, capex: 42, sbc: , interest_expense: 96, other_adjustments: 0}
+  - {year: 2026, revenue: 1848, net_income: 321, dividends: 41, buybacks_net: 151, equity_end: 307, d_and_a: 40, capex: 38, sbc: , interest_expense: 80, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300   # UNLEVERED. Continuing NOPAT: operating income ~420 before the unusual charge x (1 - 25%) = ~315,
+                                   # less SBC (TODO 10-K, ~$15-25M). Cross-check: FY2026 OCF 305 - capex 38 + after-tax interest ~61 = ~328.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] garage doors follow home repair and new building; price and mix ~2-3% plus buybacks
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

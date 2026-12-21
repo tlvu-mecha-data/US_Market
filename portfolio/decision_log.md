@@ -2085,3 +2085,10 @@ Format:
   EBITDA in dollars and legal note TODO.
 - Review on: FY2026 results (early Feb 2027), or a price near $54-66.
 - Plain-English doc: https://claude.ai/artifact/37Bmu6HJGsrCKevPtr3m57
+## 2026-12-21 — GFF (Griffon): Watch, buy price $52 (Duet)
+
+- Decision: Watch. Intrinsic $84 (unlevered owner earnings ~$300M, 4%/3%/2.5% growth, 10% discount); 30% MOS → $59; 20%/yr price (exit 15x) $52. Price $94.92, 16.5x owner earnings, ~7.3%/yr expected.
+- Quality: after the 2026 AMES exit, a garage-door pure play (Clopay + Hunter Fan) with ~22% operating margin and ~25% ROIC [Inference]; shares -17% since FY2023; debt ~$1.0B; equity tiny, ROE and 20c test not meaningful.
+- Numbers: Webull + Feb 2026 Griffon release. Write-up `industries/conglomerates/GFF/research.md`.
+- Review on: Q1 FY2027 results (early Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/8gez9K9zTbf1L4NaCFhcu7
