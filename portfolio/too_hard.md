@@ -196,3 +196,9 @@ by the screening code; move one here when a person has looked at it.
 | CVI | energy | 2026-12-21 | unpredictable earnings | refining losses, RINs exposure. Details: `industries/energy/_industry.md`. | n/a |
 | KNTK | energy | 2026-12-21 | unpredictable earnings | ROE erratic, debt 7x EBITDA. Details: `industries/energy/_industry.md`. | n/a |
 | EXE | energy | 2026-12-21 | unpredictable earnings | losses 2023-24, merger integration. Details: `industries/energy/_industry.md`. | n/a |
+| MPT | real_estate | 2026-12-21 | unpredictable earnings | tenant (Steward) bankruptcy 2024, losses. Details: `industries/real_estate/_industry.md`. | n/a |
+| ARE | real_estate | 2026-12-21 | unpredictable earnings | losses 2025, life-science office glut. Details: `industries/real_estate/_industry.md`. | occupancy recovers |
+| COLD | real_estate | 2026-12-21 | unpredictable earnings | losses, cold-storage oversupply. Details: `industries/real_estate/_industry.md`. | n/a |
+| BXP | real_estate | 2026-12-21 | unpredictable earnings | office demand (work from home). Details: `industries/real_estate/_industry.md`. | n/a |
+| AGNC | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
+| NLY | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
