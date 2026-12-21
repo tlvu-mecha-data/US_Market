@@ -228,6 +228,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DGX](../industries/healthcare_services/DGX/research.md) | healthcare_services | neutral | $271.81 | 2026-12-18 | $185.75 | **$94.01** | 189.1% above | 0.5% | 17.4% | -58.8% | EV/OE 24.4x | 2026-12-21 |
 |  | [NVDA](../industries/semiconductors/NVDA/research.md) | semiconductors | tailwind | $137.77 | 2026-12-17 | $85.18 | **$46.85** | 194.1% above | -3.4% | 105.9% | 172.4% | EV/OE 29.2x | 2026-12-18 |
 |  | [DE](../industries/industrial_machinery/DE/research.md) | industrial_machinery | tailwind | $613.52 | 2026-12-17 | $343.80 | **$206.28** | 197.4% above | -2.9% | 32.4% | -11.3% | EV/OE 28.7x | 2026-12-18 |
+|  | [MGRC](../industries/business_services/MGRC/research.md) | business_services | neutral | $123.83 | 2026-12-21 | $97.16 | **$41.18** | 200.7% above | 0.9% | 15.8% | 13.5% | EV/OE 20.8x | 2026-12-21 |
 |  | [FICO](../industries/financial_data_exchanges/FICO/research.md) | financial_data_exchanges | tailwind | $633.13 | 2026-12-17 | $409.95 | **$209.09** | 202.8% above | 3.5% | 64.3% | — | EV/OE 22.2x | 2026-12-18 |
 |  | [MTD](../industries/life_science_tools/MTD/research.md) | life_science_tools | neutral | $1,666.55 | 2026-12-18 | $730.79 | **$548.09** | 204.1% above | -1.2% | 840.0% | — | EV/OE 37.2x | 2026-12-21 |
 |  | [MCO](../industries/financial_data_exchanges/MCO/research.md) | financial_data_exchanges | tailwind | $465.82 | 2026-12-17 | $217.82 | **$152.48** | 205.5% above | -2.2% | 63.3% | 35.7% | EV/OE 38.9x | 2026-12-17 |

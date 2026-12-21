@@ -30,7 +30,7 @@ balance_sheet:
   minority_interest: 0
   non_operating_assets: 0
 
-# history: Webull annual statements. net_income = continuing operations; 2024 shown less the after-tax WillScot fee (~$135M = $180M x 0.75).
+# history: Webull annual statements. net_income = continuing operations; 2024 as reported, incl. the $180M WillScot fee (cash kept, so the retained test counts it); ex-fee ~$97M.
 # buybacks_net from cash flow. d_and_a and capex are gross; MGRC sells used rental units (~$60-80M a year of proceeds), so gross capex overstates net.
 history:
   - {year: 2019, revenue: 570, net_income: 97, dividends: 36, buybacks_net: 0, equity_end: 634, d_and_a: 89, capex: 180, sbc: , interest_expense: 12, other_adjustments: 0}
@@ -38,7 +38,7 @@ history:
   - {year: 2021, revenue: 535, net_income: 85, dividends: 42, buybacks_net: 0, equity_end: 732, d_and_a: 107, capex: 119, sbc: , interest_expense: 8, other_adjustments: 0}
   - {year: 2022, revenue: 636, net_income: 103, dividends: 44, buybacks_net: 0, equity_end: 804, d_and_a: 111, capex: 205, sbc: , interest_expense: 13, other_adjustments: 0}
   - {year: 2023, revenue: 832, net_income: 112, dividends: 46, buybacks_net: 0, equity_end: 934, d_and_a: 109, capex: 274, sbc: , interest_expense: 40, other_adjustments: 0}
-  - {year: 2024, revenue: 911, net_income: 97, dividends: 47, buybacks_net: 0, equity_end: 1123, d_and_a: 107, capex: 231, sbc: , interest_expense: 47, other_adjustments: 0}
+  - {year: 2024, revenue: 911, net_income: 232, dividends: 47, buybacks_net: 0, equity_end: 1123, d_and_a: 107, capex: 231, sbc: , interest_expense: 47, other_adjustments: 0}
   - {year: 2025, revenue: 944, net_income: 156, dividends: 48, buybacks_net: 0, equity_end: 1237, d_and_a: 107, capex: 187, sbc: , interest_expense: 31, other_adjustments: 0}
 
 assumptions:

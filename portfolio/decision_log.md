@@ -1839,3 +1839,17 @@ Format:
   the FY2026 10-K (sec.gov). Lease liabilities, Ultra Pet price, landfill note TODO.
 - Review on: Q2 FY2027 results (~early Mar 2027), or a price near $32-40.
 - Plain-English doc: https://claude.ai/artifact/4UAsXWtSaEH4o2PHzmksvF
+
+## 2026-12-21 — MGRC (McGrath RentCorp) — Watch at $41.18 (Duet)
+
+- Decision: Watch. Buy price $41.18 (20%-a-year price with a 14x exit; intrinsic $97 less 30% is $68). Price $123.83
+  (2026-12-21); ~1%/yr expected (~8% if today's ~21x multiple holds).
+- Why: steady rental business (modular classrooms and offices, storage, test equipment) with 35+ years of dividend increases,
+  but growth needs a lot of fleet: ROE ~13%, 20c test fails (~15c per share 2020-25, 12-17c by method). Debt rising again to
+  $618M as 2026 fleet capex was raised to $270-290M for data-center test-equipment demand; modular sales down, revenue guide cut.
+  New CEO (internal, Apr 2026). ~20.8x owner earnings (~$175M unlevered).
+- Method: EV/owner earnings; growth 6% then 5%, incremental return 12% (payout 50%), exit 14x, MOS 30%. Numbers from Webull,
+  checked against the Q3 2026 release (8-K ex 99.1, sec.gov). 2024 shown without the $180M WillScot fee. 10-K leases, legal,
+  insider stake TODO.
+- Review on: FY2026 results (~late Feb 2027), or a price near $45-55.
+- Plain-English doc: https://claude.ai/artifact/AtrFVM2Ax6nob9tdfwG9ZJ

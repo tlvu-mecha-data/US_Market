@@ -103,8 +103,8 @@ Rentals, sold) [Fact: Webull; Reference: sale]. Gross capex is before used-equip
 - Sensitivity (20% price): 2% growth / 11x → $28.50; 10% / 20x → $72.04. See `valuation.md`.
 - Retained earnings test: per share 2020–25 kept $15.75 (EPS $26.69 continuing ex-fee − dividends $10.94), EPS +$2.42 (2019
   $3.93 → 2025 $6.35) = **15c**. Company level 2020–25 (continuing, ex-fee): kept ~$374M, net income +$59M = **16c**. Counting
-  the fee and Adler gain as kept (2018–25): retained earnings +$647M, net income +$77M = **12c**. The tool's 20.3% uses a shorter
-  window and the ex-fee 2024. Verdict: **fails** (12–17c). [Inference]
+  the fee and Adler gain as kept (2018–25): retained earnings +$647M, net income +$77M = **12c**. `valuation.md` shows 13.5% (2024 as
+  reported) and an average ROE of 15.8%, which the one-off fee inflates; ~13% without it. Verdict: **fails** (12–17c). [Inference]
 
 ## 7. Decision
 
