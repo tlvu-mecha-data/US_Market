@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CF"
+name: "CF Industries Holdings Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical nitrogen prices (now near a war-driven peak); low-cost US gas position and a strong balance sheet
+tailwind: neutral          # farm inputs study 2026-12-21
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2025 and Q3 2026 balance sheet (cash $0.82B + short-term investments $2.0B, debt $3.22B, noncontrolling interest $3.17B, 148.7M shares); Q3 2026 results and call (9M net earnings $1.8B, EPS $11.60; Q3 EPS $2.87; ~35% of European ammonia curtailed; Blue Point and CCS projects +$400M mid-cycle EBITDA by 2030; $1.3B returned in 12 months, shares -6%) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read in this lean pass (TODO)"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income is attributable to CF; noncontrolling interest (CHS's ~11% of CF Nitrogen, Blue Point partners) earns ~$250-350M a year, so owner earnings are taken consolidated and the NCI is added to EV at book [Inference]. equity_end = Webull book value per share x diluted shares (CF holders only)."
+
+market:
+  price: 110.90            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 147    # 146.3M (Webull total shares, Dec 2026) + small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 3217
+  lease_liabilities: 300   # [Guess] operating leases (railcars, barges); not read
+  cash: 824                # cash $710M + cash equivalents $114M
+  short_term_investments: 1996
+  operating_cash_needed: 300
+  minority_interest: 3168  # book value; mostly CHS's stake in CF Industries Nitrogen
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 4429, net_income: 290, dividends: 280, buybacks_net: 455, equity_end: 3104, d_and_a: 888, capex: 422, maintenance_capex: 420, sbc: 0, interest_expense: 227, other_adjustments: 0}
+  - {year: 2019, revenue: 4590, net_income: 493, dividends: 265, buybacks_net: 351, equity_end: 2972, d_and_a: 875, capex: 404, maintenance_capex: 400, sbc: 0, interest_expense: 228, other_adjustments: -40}
+  - {year: 2020, revenue: 4124, net_income: 317, dividends: 258, buybacks_net: 95, equity_end: 2939, d_and_a: 892, capex: 309, maintenance_capex: 310, sbc: 0, interest_expense: 184, other_adjustments: 0}
+  - {year: 2021, revenue: 6538, net_income: 917, dividends: 260, buybacks_net: 475, equity_end: 3338, d_and_a: 888, capex: 514, maintenance_capex: 450, sbc: 0, interest_expense: 176, other_adjustments: 400}
+  - {year: 2022, revenue: 11186, net_income: 3346, dividends: 306, buybacks_net: 1241, equity_end: 5273, d_and_a: 850, capex: 453, maintenance_capex: 450, sbc: 0, interest_expense: 257, other_adjustments: 200}
+  - {year: 2023, revenue: 6631, net_income: 1525, dividends: 311, buybacks_net: 578, equity_end: 5887, d_and_a: 869, capex: 499, maintenance_capex: 480, sbc: 0, interest_expense: 145, other_adjustments: 10}
+  - {year: 2024, revenue: 5936, net_income: 1218, dividends: 364, buybacks_net: 1507, equity_end: 5302, d_and_a: 925, capex: 518, maintenance_capex: 500, sbc: 0, interest_expense: 118, other_adjustments: -20}
+  - {year: 2025, revenue: 7084, net_income: 1455, dividends: 326, buybacks_net: 1364, equity_end: 5111, d_and_a: 898, capex: 950, maintenance_capex: 550, sbc: 0, interest_expense: 137, other_adjustments: 40}
+
+assumptions:
+  normalized_owner_earnings: 1900  # UNLEVERED and CONSOLIDATED (incl. the NCI's share), mid-cycle. Normal net income to CF
+                                   # ~$1.2B (~$8.20 a share; 2023-25 averaged $1.4B with cheap US gas vs Europe, 2019-20
+                                   # was $0.3-0.5B, 2022 $3.3B; today's TTM ~$2.1B is a war-driven peak). + NCI ~$0.25B +
+                                   # D&A ~$0.9B - sustaining capex ~$0.55B - WC ~$0 ≈ $1.8B; + after-tax interest ~$0.1B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03                 # Blue Point low-carbon ammonia + CCS 45Q credits (+$400M mid-cycle EBITDA by 2030); share count falling
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # dividend $2.40/share + large buybacks
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess] ~10.8x today on mid-cycle; nitrogen peers 8-12x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

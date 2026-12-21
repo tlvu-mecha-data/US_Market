@@ -2363,3 +2363,15 @@ Format:
 - Method: EV/owner earnings; growth 5% then 4%, 85% paid out, exit 16x, MOS 30%. Webull FY2018-25 + Q3 2026 8-K.
 - Review on: FY2026 results (Feb 2027): savings, cash flow, debt; buy below ~$80.
 - Plain-English doc: https://claude.ai/artifact/4WfnkwruQ6MqrdWLsWeJzF
+
+## 2026-12-21 — CF (CF Industries) — Watch at $71.37 (Duet)
+
+- Decision: Watch, medium risk. Buy price $71.37 = highest price for 20% a year (3% growth, 80% paid out, 11x exit);
+  intrinsic $143.58 less 30% = $100.50. Close $110.90 (2026-12-21); ~10.8x mid-cycle unlevered consolidated OE (~$1.9B);
+  ~11%/yr expected. Cheapest quality name in farm inputs on mid-cycle numbers.
+- Why: lowest-cost large nitrogen producer on US shale gas; cash+ST investments $2.8B vs debt $3.2B; shares 234M -> 146M;
+  ROE 21-100% 2021-25; 20c test borderline pass (~19-21c per share; tool 59c from a trough). But earnings now near a
+  war-driven peak (9M 2026 EPS $11.60) and the case rests on cheap US gas vs Europe; at ~$0.9B normal NI the 20% price is ~$50.
+- Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (sustaining capex, NCI terms, leases).
+- Review on: FY2026 results (Feb 2027), Middle East supply, US gas prices, or a price near $71-90.
+- Plain-English doc: https://claude.ai/artifact/DBay4drVEf2NBibnaR3cXb
