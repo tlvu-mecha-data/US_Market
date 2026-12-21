@@ -1677,3 +1677,16 @@ Format:
 - Why not now: needs a ~60% fall; AI search cutting home leads (residential organic +2.3% Q3 2026), op. margin -140bp, insurance/claims ~2x, TTM profit flat; ~40% of cash goes to buying small firms; FTC non-compete order 2026.
 - Numbers: Webull, checked against the Q3 2026 release. Write-up `industries/business_services/ROL/research.md`; Claude Doc https://claude.ai/artifact/BYbXEKmn1bhbkKg2Sit3JR.
 - Review on: Q4 2026 results and 10-K (Feb 2027): residential organic growth, margin, lead cost, LOR stake, leases.
+
+## 2026-12-21 — DGX (Quest Diagnostics) — Watch at $94 (Duet)
+
+- Decision: Watch. Buy price $94 (20%-a-year price with a 16x exit; intrinsic $186 less 30% is $130). Close $271.81 (2026-12-18); ~0.5%/yr expected.
+- Why: largest US independent lab, one of two with national scale, steady demand, debt $5.55B; but ~24x owner earnings (~$1.45B
+  unlevered), price per test falling (-4.2% Q3 2026), growth mostly bought (hospital outreach deals). 20c test fails: ~19c classic
+  2018-25, ~10c per share, ~14c on capital used.
+- Risks: Medicare PAMA cuts (up to 15%/yr, delayed to Mar 2027, House passed delay through 2027); Oct 2026 Quanum data breach with
+  7+ class actions in D.N.J.
+- Method: EV/owner earnings; growth 6% then 5%, payout 60%, exit 16x, MOS 30% (medium risk). Numbers from Webull, checked against
+  the Q3 2026 release (8-K, sec.gov).
+- Review on: Q4 2026 results and 2027 guide (Feb 2027), PAMA law, breach count and cost, or a price near $95-130.
+- Plain-English doc: https://claude.ai/artifact/5RYP8Z3NgVRkJvQSZEPxAM
