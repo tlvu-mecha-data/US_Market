@@ -84,7 +84,7 @@ Big quality names first, to learn how the industry works, then small and mid-siz
 9. **EHC, Encompass Health.** Largest inpatient rehab hospital chain, ROE 27% in 2025, EPS doubled since 2022, Medicare-heavy but steady rules. Needs ~44% fall.
 10. **ADUS, Addus HomeCare.** Small home-care company, EPS up 2.5x since 2020, low debt. ROE only ~10% because of acquisition goodwill, and most revenue is Medicaid (the risk). Needs ~44% fall.
 
-**Watch not now:** ELV (steady, EPS flat at about $25 since 2021, after UNH and CI), COR and CAH (after MCK), LH (after DGX), CHE (Chemed: VITAS hospice plus Roto-Rooter, EPS flat 5 years), OPCH, NHC, USPH, PGNY, CON, HSIC, THC (cheap on gains from hospital sales, heavy debt).
+**Watch not now:** ELV (steady, EPS flat at about $25 since 2021, after UNH and CI), COR and CAH (after MCK), LH (after DGX; deep dive done 2026-12-21: Watch, buy $132 vs $380.49, ~1%/yr, see `LH/research.md`), CHE (Chemed: VITAS hospice plus Roto-Rooter, EPS flat 5 years), OPCH, NHC, USPH, PGNY, CON, HSIC, THC (cheap on gains from hospital sales, heavy debt).
 
 **Too hard:** HUM (Medicare Advantage only, star ratings swings, P/E 42), CNC and MOH (Medicaid/ACA losses), OSCR, ALHC, CLOV, AGL (losses), CVS (retail decline, Aetna swings, heavy debt; cheap but too many moving parts), PACS (accounting problems, probes [Reference]), ACHC (federal probe of admissions, big losses), CYH (debt), BKD, SGRY, TDOC, HIMS (depends on copied GLP-1 drugs, legal risk).
 

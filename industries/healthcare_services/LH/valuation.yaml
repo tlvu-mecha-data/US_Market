@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LH"
+name: "Labcorp Holdings Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # steady demand, but Medicare lab fee cuts (PAMA) only delayed, acquisitive, $5.9B debt; MOS 30% (same as DGX)
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 28, 2026); Webull close 2026-12-21"
+notes: "Q3 2026 release: revenue 3,810.0 (+6.9%, organic 5.5%), Diagnostics 2,948.9 (+6.5%), Biopharma Lab Services 866.7 (+8.5%); EPS $3.22, adjusted $4.78 (+14.5%). 9M: CFO 1,200.8, capex 404.2, FCF 796.6, buybacks 451.8, dividends 178.1, SBC 97.4, acquisitions (MLM Medical Labs) 255.5 in Q3. Cash 261.8, debt 5.85B. 2026 guide raised: revenue $14,779-14,887M (+5.9-6.7%), adjusted EPS $18.30-18.70, FCF $1,240-1,360M. Signed after Q3: BioReference assets, Myriad prenatal, Millennium Health. Fortrea (drug development) spun off mid-2023, so pre-2023 numbers include it."
+
+market:
+  price: 380.49
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 82.0    # 81.2m shares at 30 Sep 2026 (Webull), plus dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 606
+  long_term_debt: 5251
+  lease_liabilities: 61     # finance leases only (Webull); operating leases left out, as for DGX
+  cash: 262
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 16
+  non_operating_assets: 128    # Webull long-term investments
+
+# history: Webull (GAAP net income incl. discontinued; Fortrea spun off 2023); equity_end ~ BVPS x diluted shares.
+history:
+  - {year: 2018, revenue: 11333, net_income: 884, dividends: 0, buybacks_net: , equity_end: 7232, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 11555, net_income: 824, dividends: 0, buybacks_net: , equity_end: 7676, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 13979, net_income: 1556, dividends: 0, buybacks_net: , equity_end: 9408, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 13136, net_income: 2377, dividends: 0, buybacks_net: , equity_end: 10759, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 11864, net_income: 1279, dividends: 198, buybacks_net: , equity_end: 10486, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 12162, net_income: 418, dividends: 252, buybacks_net: , equity_end: 8222, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 13009, net_income: 746, dividends: 243, buybacks_net: , equity_end: 8149, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 13952, net_income: 877, dividends: 241, buybacks_net: , equity_end: 8787, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1550  # UNLEVERED [Inference], same method as DGX. 2026 adj. EPS ~$18.50 x ~83.5M = ~$1,545M (excludes amortization of
+                                   # acquired intangibles; includes SBC ~$130M) + after-tax interest ~$200M = ~$1,745M, less ~$75M recurring
+                                   # restructuring and ~$120M capex above depreciation. Cross-check: FCF guide ~$1.3B + after-tax interest ~$0.2B = ~$1.5B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06                 # [Inference] organic 4-5%, tuck-in deals, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # dividends ~$240M + buybacks; rest to acquisitions
+  holding_years: 5
+  exit_ev_oe: 16                   # same as DGX; now ~24x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

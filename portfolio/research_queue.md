@@ -317,8 +317,8 @@ below are free for whichever worker runs out first (rule 5).
 | 75h | ~~GRBK~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $36.48 (intrinsic $75; price $47.52, 7.6x TTM, ~14%/yr on normal ~$250M, ~5% if $180M). GM 28%, net debt/cap ~10%, 80% lots owned; 20c 13-18c borderline. `industries/homebuilders/GRBK/` | 2026-12-21 |
 | 75i | ~~CVCO~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $322 (intrinsic $477; price $650.08, 27.5x, ~1.3%/yr). Factory-built homes, net cash, sales +18%; 20c 18-20c borderline. `industries/homebuilders/CVCO/` | 2026-12-21 |
 | 75j | ~~FOR~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $14.77 (intrinsic $37; price $19.08, 0.51x book, ~14%/yr on normal ~$150M). DHI controls it and buys ~86% of lots; ROE 8%; 20c 8-10c fails; MOS 40%. `industries/homebuilders/FOR/` | 2026-12-21 |
-| 81a | LH | healthcare_services | neutral | Duet | in progress | Peer to the DGX deep dive (healthcare services study); coordinator ask 2026-12-21 | 2026-12-21 |
-| 81b | STRT | autos | headwind | Duet | to do | Backup pick from the autos study (small: locks, keys, power access); coordinator ask 2026-12-21 | 2026-12-21 |
+| 81a | ~~LH~~ | healthcare_services | neutral | Duet | done | Done 2026-12-21: Watch, buy price $132 (intrinsic $266; price $380.49, 23.8x unlevered OE ~$1.55B, ~1%/yr). 2026 guide raised; debt $5.85B; peer DGX $94. `industries/healthcare_services/LH/` | 2026-12-21 |
+| 81b | STRT | autos | headwind | Duet | in progress | Backup pick from the autos study (small: locks, keys, power access); coordinator ask 2026-12-21 | 2026-12-21 |
 | 81c | OSK | autos | headwind | Duet | to do | Backup pick from the autos study (specialty trucks, access equipment); coordinator ask 2026-12-21 | 2026-12-21 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |

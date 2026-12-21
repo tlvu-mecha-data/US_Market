@@ -2636,3 +2636,8 @@ Format:
 - Quality: turnaround since 2021, record FY2026 (EPS +46%), 20c passes (~27c); but ROE below 8% through FY2023 and record gold prices flatter today.
 - Why not now: record-year earnings, deal-driven growth, controlled company.
 - Numbers: Webull, checked against the Q4 FY2026 results release (SEC exhibit). Write-up `industries/consumer_finance/EZPW/research.md`.
+
+
+## 2026-12-21 — LH — Watch, buy $132 (Duet)
+- Price $380.49 (Webull close), near its 52-week high, ~24x unlevered owner earnings ($1.55B). Intrinsic $266; 20%-a-year price $132; ~1%/yr expected.
+- 2026 guide raised (adj. EPS $18.30-18.70, FCF ~$1.3B); debt $5.85B; four lab deals signed/closed; 20-cent test fails on GAAP. Same method as DGX ($94). Research: `industries/healthcare_services/LH/`.
