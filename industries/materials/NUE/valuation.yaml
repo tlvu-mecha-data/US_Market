@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "NUE"
+name: "Nucor Corporation"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # steel price taker; profit swings 5x through the cycle; tariffs help now
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Equity_end = book value per share x approx. year-end shares [Inference]; 2019 row is equity only."
+
+market:
+  price: 265.70             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 225.1   # shares outstanding 3 Oct 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 709
+  long_term_debt: 6384
+  lease_liabilities: 0
+  cash: 3640
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 1280
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: , net_income: , dividends: , buybacks_net: , equity_end: 10365, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 20140, net_income: 717, dividends: 492, buybacks_net: 28, equity_end: 10781, d_and_a: 785, capex: 1543, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 36484, net_income: 6795, dividends: 483, buybacks_net: 3131, equity_end: 14406, d_and_a: 865, capex: 1622, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 41512, net_income: 7576, dividends: 534, buybacks_net: 2740, equity_end: 18451, d_and_a: 1062, capex: 1948, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 34714, net_income: 4508, dividends: 515, buybacks_net: 1542, equity_end: 20522, d_and_a: 1168, capex: 2214, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 30734, net_income: 2018, dividends: 522, buybacks_net: 2213, equity_end: 20223, d_and_a: 1356, capex: 3173, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 32494, net_income: 1737, dividends: 512, buybacks_net: 695, equity_end: 21000, d_and_a: 1480, capex: 3422, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3500 # UNLEVERED, mid-cycle [Inference]: operating profit averaged $4.1B over 2016-25 ($1.0B in 2020 to $10.4B
+                                  # in 2022); company is larger now, use ~$4.5B x (1 - 23% tax) = $3.47B + D&A ~$1.55B - sustaining capex
+                                  # ~$1.3B (2024-25 capex ~$3.2-3.4B includes new mills) = ~$3.7B, less ~$0.25B for partners -> ~$3.5B.
+                                  # TTM to Q3 2026: operating profit $5.1B, net income $3.58B (EPS $15.71) with 50% steel tariffs.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03                # [Inference] new mills (West Virginia sheet mill, rebar micro mills) add volume
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 12                  # [Guess] mid-cycle multiple for the best US steel maker
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
