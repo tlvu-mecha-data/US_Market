@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ROL"
+name: "Rollins, Inc."
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # great recurring business, but home customer leads hurt by AI search, margins slipping, buys growth; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; Q3 2026 figures from Rollins's Q3 2026 earnings release (21 Oct 2026). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-21 (Duet thread). Q3 2026 (30 Sep 2026): debt 727 (239.6 short-term + 487.6 = $500M 2035 notes), cash 129, 478.0m shares outstanding, diluted avg 479.0m. TTM to Q3 2026: revenue 3,988, op. income 730, net income 526 (flat on FY2025), adj. EPS ~$1.15, OCF 698 incl. a $63M tax-refund timing benefit, capex 26, SBC 41.6 (TTM, release). Acquisitions 9M 2026 $162.6M; buybacks 9M $162.9M."
+
+market:
+  price: 38.06             # USD per share, Webull last trade 2026-12-21 (prior close 37.21 on 2026-12-18)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 479    # Q3 2026 diluted average 479.0m [Fact: Webull]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 240
+  long_term_debt: 488
+  lease_liabilities: 0     # TODO: operating lease liabilities from 10-K FY2025 (vehicle fleet and branches); lease cost is already in owner earnings
+  cash: 129
+  short_term_investments: 0
+  operating_cash_needed: 40    # ~1% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income = GAAP (2019 includes a ~$50M pension settlement charge; 2021 a $31.5M gain on
+# sale of assets). buybacks_net = net stock repurchased less issued (cash flow statement). interest_expense = net interest (income statement).
+history:
+  - {year: 2016, revenue: 1573, net_income: 167, dividends: 109, buybacks_net: 31, equity_end: 569, d_and_a: 50, capex: 33, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 1674, net_income: 179, dividends: 122, buybacks_net: 8, equity_end: 654, d_and_a: 57, capex: 25, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 1822, net_income: 232, dividends: 153, buybacks_net: 10, equity_end: 712, d_and_a: 67, capex: 27, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 2015, net_income: 203, dividends: 154, buybacks_net: 10, equity_end: 816, d_and_a: 81, capex: 27, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2020, revenue: 2161, net_income: 267, dividends: 160, buybacks_net: 8, equity_end: 941, d_and_a: 79, capex: 23, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2021, revenue: 2424, net_income: 357, dividends: 209, buybacks_net: 11, equity_end: 1111, d_and_a: 87, capex: 27, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 2696, net_income: 369, dividends: 212, buybacks_net: 7, equity_end: 1267, d_and_a: 91, capex: 31, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2023, revenue: 3073, net_income: 435, dividends: 264, buybacks_net: 315, equity_end: 1156, d_and_a: 100, capex: 32, sbc: , interest_expense: 19, other_adjustments: 0}
+  - {year: 2024, revenue: 3389, net_income: 466, dividends: 298, buybacks_net: 12, equity_end: 1331, d_and_a: 113, capex: 28, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2025, revenue: 3761, net_income: 527, dividends: 328, buybacks_net: 217, equity_end: 1374, d_and_a: 125, capex: 28, sbc: 40, interest_expense: 29, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 585   # UNLEVERED, TTM to Q3 2026. Built in research.md §6: levered ~$560M (adj. net income ~$552M;
+                                   # cross-check FCF ex tax timing $609M - SBC $42M = $567M), + after-tax net interest ~$27M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.07                 # [Inference] organic ~4-5% + ~2-3% from buying small pest firms, margins flat; EPS +15%/yr 2020-25, 0% in 2026
+  growth_6_10: 0.06                # [Inference]
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # [Fact-based] acquisitions 2021-25 ~$964M = ~40% of owner earnings; rest paid as dividends/buybacks
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] below ~32x today; same exit as CTAS, WM, RSG
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

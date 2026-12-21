@@ -1678,3 +1678,51 @@ Format:
   Retained test fails for most from the COVID peak; MEDP passes.
 - Too hard: ILMN, AVTR, BRKR, CRL, FTRE, loss-making genomic testers.
 - Review on: FY2026 results (late Jan-Feb 2027); WAT pro forma OE is an estimate.
+## 2026-12-21 — ROL (Rollins): Watch, buy price $15 (Duet)
+
+- Decision: Watch. Intrinsic $22 (10% discount, 7%/6%/3% growth); 30% margin of safety (medium risk) → $15.44; 20%/yr price with 20x exit and 60% payout $15.07. Price $38.06 (Webull 2026-12-21; $37.21 close 2026-12-18), ~32.3x unlevered owner earnings (~$585M), ~-0.3%/yr expected (~9% if the multiple holds).
+- Quality: largest US pest control (Orkin), capex <1% of sales, ROE 32-40% on start equity 2020-25. 20c test passes: ~31c company level 2020-25 (30c per share; 28c 2016-25), ~21c counting added net debt. Tool's 65c treats buybacks as paid out; ignore it.
+- Why not now: needs a ~60% fall; AI search cutting home leads (residential organic +2.3% Q3 2026), op. margin -140bp, insurance/claims ~2x, TTM profit flat; ~40% of cash goes to buying small firms; FTC non-compete order 2026.
+- Numbers: Webull, checked against the Q3 2026 release. Write-up `industries/business_services/ROL/research.md`; Claude Doc https://claude.ai/artifact/BYbXEKmn1bhbkKg2Sit3JR.
+- Review on: Q4 2026 results and 10-K (Feb 2027): residential organic growth, margin, lead cost, LOR stake, leases.
+
+## 2026-12-21 — DGX (Quest Diagnostics) — Watch at $94 (Duet)
+
+- Decision: Watch. Buy price $94 (20%-a-year price with a 16x exit; intrinsic $186 less 30% is $130). Close $271.81 (2026-12-18); ~0.5%/yr expected.
+- Why: largest US independent lab, one of two with national scale, steady demand, debt $5.55B; but ~24x owner earnings (~$1.45B
+  unlevered), price per test falling (-4.2% Q3 2026), growth mostly bought (hospital outreach deals). 20c test fails: ~19c classic
+  2018-25, ~10c per share, ~14c on capital used.
+- Risks: Medicare PAMA cuts (up to 15%/yr, delayed to Mar 2027, House passed delay through 2027); Oct 2026 Quanum data breach with
+  7+ class actions in D.N.J.
+- Method: EV/owner earnings; growth 6% then 5%, payout 60%, exit 16x, MOS 30% (medium risk). Numbers from Webull, checked against
+  the Q3 2026 release (8-K, sec.gov).
+- Review on: Q4 2026 results and 2027 guide (Feb 2027), PAMA law, breach count and cost, or a price near $95-130.
+- Plain-English doc: https://claude.ai/artifact/5RYP8Z3NgVRkJvQSZEPxAM
+
+## 2026-12-21 — MSM (MSC Industrial Direct): Watch, buy price $43.62 (Duet)
+
+- Price $118.07 (Dec 18 close); intrinsic ~$67; EV/OE 24.8x; expected return ~−2% to +2% a year.
+- Retained earnings test n/a: paid out ~99% of profit FY2018–26; profit per share flat for nine years ($4.05 → $3.98).
+- Issues: margins down from ~13% to ~9.5%, growth now mostly price, $41.8M Digital Core write-off, reclassification lawsuit.
+- Numbers: Webull, checked against the FY2026 Q4 release. Write-up `industries/business_services/MSM/research.md`; Claude Doc https://claude.ai/artifact/4TeAWqUfjYGXmLzxHNVk8A.
+## 2026-12-21 — CMG (Chipotle): Watch, buy price $18.13 (Duet)
+
+- Company-owned fast casual, 4,267 stores, no debt, ~$1.0B cash and investments; ROE on start-of-year equity 43% (5y avg). [Fact/Inference, Webull]
+- Owner earnings ~$1.43B (TTM net income + after-tax impairments; maintenance capex = D&A). EV/OE 31.1x at $35.73 (Dec 18 close).
+- 10% growth 5y, 7% 6-10y, 25x exit: 20%-a-year price $21.93; intrinsic $25.91 less 30% = **$18.13**. Expected return ~8%/yr.
+- 20-cent test per share: ~21c (2020 base), ~18c (2021 base) — borderline; company-level 68c because buybacks count as paid out.
+- Risks: margins falling in 2026 (Q3 op margin 13.7% vs 15.9%), 2025 traffic -3.2%, Aug 2026 jalapeno salmonella outbreak, buybacks at high prices halved cash.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/CMG/research.md`.
+
+## 2026-12-21 — HWKN (Hawkins) — Watch at $57 (Duet)
+
+- Decision: Watch. Buy price $57 (20%-a-year price with a 22x exit; intrinsic $85 less 30% is $59). Close $143.14 (2026-12-18);
+  ~1.6%/yr expected (~9% if today's ~33x multiple holds).
+- Why: local water-treatment chemical distributor (~50% of sales, 56% of profit), route density and depots, ROE 18-22% on
+  start-of-year equity, light debt (1.2x EBITDA), dividend 41 years; NI +15%/yr FY2017-26 via bolt-on deals. But ~33x owner
+  earnings ($97M), FY2026 deals ($167M, debt $149M to $244M) cut GAAP EPS 3%, food/nutrition profit -17% on price competition.
+  20c test fails narrowly: 19c (tool), ~15c per share, ~14c on capital added; ~19-20c over nine years.
+- Method: EV/owner earnings; growth 9% then 6%, payout 35%, exit 22x, MOS 30% (medium risk). Numbers from Webull, checked
+  against the FY2026 and Q2 FY2027 releases (8-K ex. 99.1, sec.gov). 10-K risk/legal sections, leases, earnouts TODO.
+- Review on: FY2027 results (~mid-May 2027), or a price near $60-80.
+- Plain-English doc: https://claude.ai/artifact/RnZn8bdTRT8WWPgfa1afTt
