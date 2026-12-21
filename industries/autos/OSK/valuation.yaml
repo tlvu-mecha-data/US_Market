@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "OSK"
+name: "Oshkosh Corporation"
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical (access equipment), lumpy government contracts (defense, USPS delivery vehicle); modest debt; MOS 30%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 (fiscal year moved from Sep to Dec in 2022) and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 29, 2026); Webull close 2026-12-21"
+notes: "Q3 2026 release: sales 2,841.6 (+5.7%), operating income 197.1 (6.9%; adjusted 7.6% vs 10.2%), EPS $2.22 (adjusted $2.41 vs $3.20). Access 1,339.6 (+20.7%, 11.2% adj margin), Vocational 899.9 (-7.0%, 11.4%), Transport 562.0 (-4.4%, 1.5%; defense 301.2 vs 441.6, delivery vehicles 260.8 vs 146.3). Backlog $15.1B (13.7B). 9M: CFO 533.2, capex ~117, buybacks 221.3, dividends 106.2. Cash 558, debt ~1,101. 2026 guide cut: sales ~$11.0B, EPS $8.00-9.00, adjusted $8.50-9.50 (down $1.50-2.50); low end assumes no NGDV order in 2026. 2025 net income includes $90M from discontinued operations."
+
+market:
+  price: 134.15
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 62.0    # 61.29m shares at 30 Sep 2026 (Webull), plus dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 500
+  long_term_debt: 601
+  lease_liabilities: 0
+  cash: 558
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull; equity_end approximated as BVPS x diluted shares.
+history:
+  - {year: 2018, revenue: 7706, net_income: 472, dividends: 72, buybacks_net: , equity_end: 2605, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 8382, net_income: 579, dividends: 76, buybacks_net: , equity_end: 2700, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 6857, net_income: 325, dividends: 83, buybacks_net: , equity_end: 2878, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 7737, net_income: 473, dividends: 91, buybacks_net: , equity_end: 3305, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 8282, net_income: 174, dividends: 98, buybacks_net: , equity_end: 3216, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9658, net_income: 598, dividends: 138, buybacks_net: , equity_end: 3729, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 10730, net_income: 681, dividends: 124, buybacks_net: , equity_end: 4229, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 10422, net_income: 647, dividends: 136, buybacks_net: , equity_end: 4676, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600   # [Inference] ~5.6% net margin on ~$10.8B sales (2018-2025 average ~5.6%, range 2.1-6.9%);
+                                   # 2026 guide adjusted EPS $8.50-9.50 x ~63M = ~$535-600M. Capex ~$150M/yr assumed near depreciation.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

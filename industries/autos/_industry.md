@@ -35,7 +35,7 @@ Source: SEC EDGAR 10-K data (write the date you pulled it).
 Industry study done 2026-12-21 (Duet): `_study_autos.md`. Headwind confirmed (EV write-offs ~$52B at the big three, Section 232
 tariffs to 2028, Chinese exports). Best businesses: Ferrari (brand), Toyota (cost), PACCAR (premium trucks, parts, finance),
 Autoliv, Gentex and Allison (dominant niches), Dorman (aftermarket). Nothing at a 20%/yr price; closest Gentex, Toyota, Autoliv
-(~12-13%/yr on simple math). Deep dives queued: TM, RACE, GM, PCAR, ALV, ALSN, GNTX, DORM, ATMU, LCII (backups STRT, OSK).
+(~12-13%/yr on simple math). Deep dives queued: TM, RACE, GM, PCAR, ALV, ALSN, GNTX, DORM, ATMU, LCII (backups STRT, OSK; both done 2026-12-21 by Duet: STRT Watch $45.37, OSK Watch $68.90).
 
 ## 5. Companies in this folder
 

@@ -2653,3 +2653,8 @@ Format:
 ## 2026-12-21 — STRT — Watch, buy $45.37 (Duet)
 - Price $57.78 (Webull close), 0.95x book, net cash $112M, ~9x EV/OE. Intrinsic $76; buy $45.37 (MOS 40%); ~12%/yr on normal OE $20M (3.5% margin).
 - ROE under 10%, profits flat since FY2021, 20-cent test fails; Q1 FY2027 EPS down. Research: `industries/autos/STRT/`.
+
+
+## 2026-12-21 — OSK — Watch, buy $68.90 (Duet)
+- Price $134.15 (Webull close), ~15x normal owner earnings ($600M). Intrinsic $129; 20%-a-year price $68.90; ~5%/yr expected.
+- Record $15.1B backlog but 2026 guide cut (adj. EPS $8.50-9.50); margins ~6%; 20-cent test fails (7-10c). Research: `industries/autos/OSK/`.
