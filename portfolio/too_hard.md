@@ -202,3 +202,4 @@ by the screening code; move one here when a person has looked at it.
 | BXP | real_estate | 2026-12-21 | unpredictable earnings | office demand (work from home). Details: `industries/real_estate/_industry.md`. | n/a |
 | AGNC | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
 | NLY | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
+| IEP | conglomerates | 2026-12-21 | issues | losses, distribution cuts, 2023 short-seller report and SEC settlement over undisclosed share pledges [Reference]. Details: `industries/conglomerates/_industry.md`. | n/a |

@@ -84,6 +84,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TSCO](../industries/retail/TSCO/research.md) | retail | neutral | $35.70 | 2026-12-17 | $32.52 | **$18.91** | 88.8% above | 6.6% | 52.0% | — | EV/OE 19.0x | 2026-12-18 |
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $51.41 | 2026-12-17 | $38.72 | **$27.10** | 89.7% above | 10.1% | 15.3% | 45.8% | P/B 1.99x | 2026-12-18 |
 |  | [MCK](../industries/healthcare_services/MCK/research.md) | healthcare_services | neutral | $1,058.97 | 2026-12-18 | $873.69 | **$556.98** | 90.1% above | 6.0% | — | — | EV/OE 25.6x | 2026-12-21 |
+|  | [L](../industries/conglomerates/L/research.md) | conglomerates | neutral | $103.92 | 2026-12-21 | $77.65 | **$54.35** | 91.2% above | 5.9% | 8.4% | — | P/B 1.15x | 2026-12-21 |
 |  | [ENSG](../industries/healthcare_services/ENSG/research.md) | healthcare_services | neutral | $194.11 | 2026-12-17 | $168.29 | **$100.98** | 92.2% above | 6.8% | 20.3% | 16.5% | EV/OE 29.0x | 2026-12-19 |
 |  | [TJX](../industries/retail/TJX/research.md) | retail | neutral | $138.80 | 2026-12-17 | $102.44 | **$71.71** | 93.6% above | 5.2% | 63.4% | 271.4% | EV/OE 27.1x | 2026-12-18 |
 |  | [SYK](../industries/medical_devices/SYK/research.md) | medical_devices | tailwind | $290.88 | 2026-12-17 | $289.58 | **$150.20** | 93.7% above | 6.4% | 16.4% | 23.9% | EV/OE 22.1x | 2026-12-18 |
@@ -112,6 +113,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PPG](../industries/materials/PPG/research.md) | materials | headwind | $115.92 | 2026-12-18 | $92.46 | **$55.94** | 107.2% above | 6.5% | 20.0% | 24.6% | EV/OE 19.0x | 2026-12-21 |
 |  | [SCHW](../industries/asset_managers_brokers/SCHW/research.md) | asset_managers_brokers | neutral | $92.78 | 2026-12-18 | $63.89 | **$44.72** | 107.5% above | 5.4% | 14.0% | 46.9% | P/B 3.11x | 2026-12-19 |
 |  | [EOG](../industries/energy/EOG/research.md) | energy | neutral | $143.57 | 2026-12-21 | $139.54 | **$68.38** | 109.9% above | 2.0% | 25.7% | — | EV/OE 15.1x | 2026-12-21 |
+|  | [BRK-B](../industries/conglomerates/BRK-B/research.md) | conglomerates | neutral | $577.74 | 2026-12-21 | $366.25 | **$274.68** | 110.3% above | 6.6% | 12.5% | 8.3% | P/B 1.64x | 2026-12-21 |
 |  | [MELI](../industries/internet_platforms/MELI/research.md) | internet_platforms | tailwind | $1,445.32 | 2026-12-17 | $1,344.33 | **$680.10** | 112.5% above | 4.9% | 39.7% | — | EV/OE 28.0x | 2026-12-18 |
 |  | [PLMR](../industries/insurance/PLMR/research.md) | insurance | neutral | $167.52 | 2026-12-17 | $131.29 | **$78.77** | 112.7% above | 9.5% | 19.7% | 63.4% | P/B 4.47x | 2026-12-18 |
 |  | [ADP](../industries/software/ADP/research.md) | software | tailwind | $306.51 | 2026-12-17 | $199.01 | **$143.99** | 112.9% above | 2.2% | 85.2% | — | EV/OE 26.7x | 2026-12-18 |

@@ -1879,3 +1879,8 @@ Format:
   the 10-K.
 - Details: `industries/materials/_packaging.md`.
 - Plain-English doc: https://claude.ai/artifact/MynKR69pJ2u5oRLA4MtLRn
+
+## 2026-12-21 — Conglomerates — study + 2 deep dives (US_Market workspace)
+
+- Decision: Watch BRK-B 577.74→275 (P/B model, 10% through-cycle ROE, ~6.6%/yr expected) and L 103.92→54 (~5.9%/yr). IEP Too hard.
+- Note: BRK-B price from Yahoo (Webull has no BRK-B symbol); B-equivalent share count is a [Reference] figure, TODO check 10-Q.
