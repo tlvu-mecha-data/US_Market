@@ -1929,3 +1929,11 @@ Format:
   + Q3 2026 6-K and upgraded FY2026 guidance.
 - Review on: FY2026 results (~Feb 2027), or a price near $180-200.
 - Plain-English doc: https://claude.ai/artifact/Xf8WyDwcb27SsBmXbGRAf9
+
+## 2026-12-21 — HLT (Hilton): Watch, buy price $118 (Duet)
+
+- Decision: Watch. Intrinsic $168 (10% discount, 9%/6%/2.5% growth); 30% margin of safety (medium risk) → $118; 20%/yr price with 22x exit $137. Price $351.77 (close 2026-12-21), ~36x unlevered owner earnings (~$2.55B), ~2%/yr expected (~11% if the multiple holds).
+- Quality: equity negative, ROE not meaningful; return on assets ~9%, ROIC ~38%. 20c test fails: ~18c per share 2019-25, ~10c counting ~$3.3B of new debt spent on buybacks (~25c on TTM EPS).
+- Why not now: price needs to fall ~66%; hotel fees are cyclical (2020 loss); $13.5B debt; buybacks at 30-45x earnings.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/HLT/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
