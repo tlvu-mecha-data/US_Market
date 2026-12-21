@@ -2492,3 +2492,10 @@ Format:
 - Method: EV/owner earnings with pro forma debt; growth 4% then 3%, 70% paid out, exit 10x, MOS 35%. Webull + GovConWire/Finviz (reference).
 - Review on: Q1 FY2027 (Feb 2027): collections, Agile deal terms (TODO 8-K/10-K).
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+
+## 2026-12-21 — CACC (Credit Acceptance): Watch, buy price $307.45 (Duet)
+
+- Decision: Watch. 20%/yr price $307.45 (normalized EPS ~$38, book $137.05, 28% ROE, 35% kept, exit 2.5x); intrinsic $576 less 40% = $345. Price $454.08 (close 2026-12-21), ~10%/yr expected; needs ~32% fall.
+- Quality: ROE 14-46% every year since 2016, profitable in 2020, dealer-aligned model; but EPS peaked 2021 and 20c fails (~4c per share, buybacks at ~3x book).
+- Why not now: Q3 2026 collection forecast cut (GAAP loss), rapid growth (+51% volume), regulators (settlements 2026).
+- Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/consumer_finance/CACC/research.md`.

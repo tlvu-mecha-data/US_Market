@@ -1,0 +1,48 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CACC"
+name: "Credit Acceptance Corporation"
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Subprime car loans made through ~12,000 dealers (dealers share collections); no deposits (secured debt and
+                           # notes ~$6.7B); GAAP profit swings with loss-forecast changes (Q3 2026 loss); state AG settlements 2026.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (finviz copy of the press release); Webull price and news"
+notes: "Deep dive 2026-12-21 (Duet thread). No goodwill: book = tangible book = $1,389.3m / 10.137m = $137.05 (Q3 2026). No dividend; all capital return by buybacks (shares 20.4m in 2016 -> 10.1m). equity_end from Webull NAPS x shares where the annual balance sheet was not pulled [Inference]."
+
+market:
+  price: 454.08            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 10.42  # Q3 2026 diluted average (Webull); 10.137m outstanding
+
+history:
+  - {year: 2016, net_income: 333, dividends: 0, buybacks_net: 122, equity_end: 1159}
+  - {year: 2017, net_income: 470, dividends: 0, buybacks_net: 124, equity_end: 1532}
+  - {year: 2018, net_income: 574, dividends: 0, buybacks_net: 129, equity_end: 2009}
+  - {year: 2019, net_income: 656, dividends: 0, buybacks_net: 300, equity_end: 2355}
+  - {year: 2020, net_income: 421, dividends: 0, buybacks_net: 481, equity_end: 2302}
+  - {year: 2021, net_income: 958, dividends: 0, buybacks_net: 1460, equity_end: 1796}
+  - {year: 2022, net_income: 536, dividends: 0, buybacks_net: 769, equity_end: 1609}
+  - {year: 2023, net_income: 286, dividends: 0, buybacks_net: 197, equity_end: 1752}
+  - {year: 2024, net_income: 248, dividends: 0, buybacks_net: 298, equity_end: 1749}
+  - {year: 2025, net_income: 424, dividends: 0, buybacks_net: 702, equity_end: 1564}
+
+financial:
+  bvps: 137.05             # book = tangible book per share, Q3 2026 (Webull)
+  sustainable_roe: 0.28    # [Inference] normalized EPS ~$38 / $137: GAAP EPS averaged ~$34 (2019-2025, swinging $20-60); company
+                           # adjusted EPS ~$45-50 a year in 2026 ($13.01 in Q3) but the Q3 2026 forecast reset says adjusted overstated
+  retention: 0.35          # [Fact] no dividend; buybacks at ~3x book; book per share grew ~10%/yr 2016-2025 (Webull NAPS $59 -> $143)
+  eps_normalized: 38.0
+  growth_1_5: 0.06         # [Fact] Q3 2026 loan units +38%, dollar volume +51%; [Inference] 6% through a cycle
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.5             # ~9x normalized earnings [Guess]
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
