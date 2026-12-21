@@ -22,6 +22,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $58.14 | 2026-12-17 | $91.34 | **$56.79** | 2.4% above | 19.4% | 17.7% | 42.8% | EV/OE 10.1x | 2026-12-18 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.70 | 2026-12-18 | $111.76 | **$72.64** | 4.2% above | 19.3% | 38.9% | 47.4% | EV/OE 11.5x | 2026-12-21 |
+|  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $62.67 | 2026-12-21 | $129.28 | **$59.15** | 6.0% above | 18.3% | 24.9% | 75.7% | P/B 1.46x | 2026-12-21 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.60 | 2026-12-21 | $29.58 | **$18.09** | 8.4% above | 17.5% | 17.8% | 10.3% | EV/OE 9.1x | 2026-12-21 |
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $34.65 | 2026-12-18 | $44.75 | **$31.32** | 10.6% above | 18.7% | 18.3% | 12.5% | P/B 1.86x | 2026-12-19 |
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $94.13 | 2026-12-18 | $125.64 | **$84.74** | 11.1% above | 16.1% | 24.0% | -23.6% | EV/OE 9.2x | 2026-12-19 |

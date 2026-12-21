@@ -2389,3 +2389,10 @@ Format:
 ## 2026-12-21 — MTH — Watch, buy $38 (Duet)
 - Price $54.76 (Webull close), 0.70x book. Intrinsic $89; 20%-a-year price $38; ~13%/yr on normal OE $500M (8.5% margin), ~6% if margins stay ~6%.
 - 20-cent test fails badly (3-9c). Q3 2026 GM 17.4%, orders -15%, EPS -25%. Net debt to capital 18.9%. Research: `industries/homebuilders/MTH/`.
+
+## 2026-12-21 — SYF (Synchrony): Watch (close), buy price $59.15 (Duet)
+
+- Decision: Watch, close. 20%/yr price $59.15 (tangible book $42.84, 22% normal ROTCE, 25% kept, exit 1.6x TBV); intrinsic $129 less 40% = $77.57. Price $62.67 (close 2026-12-21), 6% above, ~18%/yr expected if returns hold.
+- Quality: ROTCE ~25% average 2017-2025, profitable in 2020, big buybacks (shares 817m -> 311m); per-share 20c ~13c (warning, buyback-driven).
+- Why not now: 10% card rate cap push (card yield 22.3%); in a cap case (ROTCE 8-12%) value ~$30-59, so even the buy price could lose money. Decide when Congress acts.
+- Numbers: Webull; Q3 2026 figures from press coverage (release not read). Write-up `industries/consumer_finance/SYF/research.md`.

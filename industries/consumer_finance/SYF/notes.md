@@ -1,0 +1,3 @@
+# SYF reading log
+
+- 2026-12-21 (Duet): Webull annual FY2016-FY2025 (income, cash flow, balance sheet), quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet, price. Q3 2026 coverage: 24/7 Wall St (EPS $2.68, purchase volume $49.7B +8%, NCO 4.79% -37bp, 2026 guide ~$9.50 EPS, mid-single-digit loan growth, NCO <5.5%, $1.1B buybacks, OpenAI and Stripe/CareCredit partnerships); StockStory (price $73.48 after Q3; Walmart portfolio; deposit competition). Journal Arta Dec 17: Q3 card yield 22.31%, -15.8% in a month; Philly Fed private-label APR 31.78% Q2 2026. TCE from Webull: $13.32B / 311.0m = $42.84. TODO: read the Q3 2026 release and 10-Q for NIM, CET1, partner list, Walmart economics, late-fee rule status.

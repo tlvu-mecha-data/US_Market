@@ -1,0 +1,48 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SYF"
+name: "Synchrony Financial"
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Largest US store-card and co-brand card lender (Lowe's, Amazon, PayPal/Venmo, CareCredit, Walmart/OnePay);
+                           # card yields ~22% make it one of the most exposed to the 10% card rate cap push (Nov 2026); credit cycle.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance sheet), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 results coverage (24/7 Wall St, StockStory); Journal Arta and Zacks on the rate cap; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Valued on TANGIBLE common book: equity $16.55B less preferred $1.716B, goodwill $1.363B and intangibles $0.147B = $13.32B / 311.0m shares = $42.84 (Q3 2026, Webull). ROTCE on start-of-year tangible common equity averaged ~25% 2017-2025 (11% in 2020, 43% in 2021). equity_end below = total equity less preferred."
+
+market:
+  price: 62.67             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 322.4  # Q3 2026 diluted average (Webull); 311.0m outstanding at Sep 30
+
+history:
+  - {year: 2016, net_income: 2251, dividends: 214, buybacks_net: 476, equity_end: 14196}
+  - {year: 2017, net_income: 1935, dividends: 446, buybacks_net: 1497, equity_end: 14234}
+  - {year: 2018, net_income: 2790, dividends: 534, buybacks_net: 1868, equity_end: 14678}
+  - {year: 2019, net_income: 3747, dividends: 581, buybacks_net: 2884, equity_end: 14354}
+  - {year: 2020, net_income: 1343, dividends: 562, buybacks_net: 985, equity_end: 11967}
+  - {year: 2021, net_income: 4179, dividends: 542, buybacks_net: 2876, equity_end: 12921}
+  - {year: 2022, net_income: 2974, dividends: 476, buybacks_net: 3320, equity_end: 12139}
+  - {year: 2023, net_income: 2196, dividends: 448, buybacks_net: 1112, equity_end: 13169}
+  - {year: 2024, net_income: 3427, dividends: 470, buybacks_net: 520, equity_end: 15358}
+  - {year: 2025, net_income: 3469, dividends: 510, buybacks_net: 2941, equity_end: 15544}
+
+financial:
+  bvps: 42.84              # tangible common book per share, Q3 2026 (Webull balance sheet)
+  sustainable_roe: 0.22    # ROTCE through a cycle [Inference]: 2017-2025 average ~25% on start-of-year TCE; 2026 guide EPS ~$9.50
+                           # (~22%); credit normalization as new programs (Walmart/OnePay) season. NO rate cap assumed.
+  retention: 0.25          # [Fact] dividend $1.36/yr run-rate; buybacks $2.9B (2025), $1.1B in Q3 2026; shares 817m (2016) -> 311m
+  eps_normalized: 9.42     # 22% x $42.84; company 2026 guide ~$9.50 [Reference: 24/7 Wall St]
+  growth_1_5: 0.05         # [Fact: guide] mid-single-digit loan growth
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.6             # on tangible book [Guess]; card lenders have traded ~1.2-2.5x TBV
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40   # high risk: rate cap would cut card yields from ~22% toward 10%
