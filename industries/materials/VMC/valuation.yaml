@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "VMC"
+name: "Vulcan Materials Company"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US aggregates producer; local quarries; volumes follow construction
+tailwind: tailwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income excludes discontinued items and the 2017 tax-reform gain ($297M) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]. 2024: ~$2.2B spent on purchases (Wake Stone etc. [Reference])."
+
+market:
+  price: 279.10             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 128.2   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 719      # notes $315M + current debt $404M
+  long_term_debt: 3971
+  lease_liabilities: 0
+  cash: 107
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 25
+  non_operating_assets: 176 # long-term investments (Webull)
+
+history:
+  - {year: 2016, revenue: 3593, net_income: 422, dividends: 106, buybacks_net: 161, equity_end: 4575, d_and_a: 285, capex: 350, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 3890, net_income: 304, dividends: 132, buybacks_net: 60, equity_end: 4987, d_and_a: 306, capex: 460, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 4383, net_income: 518, dividends: 148, buybacks_net: 134, equity_end: 5209, d_and_a: 346, capex: 469, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 4929, net_income: 623, dividends: 164, buybacks_net: 3, equity_end: 5606, d_and_a: 375, capex: 384, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4857, net_income: 588, dividends: 180, buybacks_net: 26, equity_end: 6026, d_and_a: 397, capex: 362, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5552, net_income: 674, dividends: 196, buybacks_net: 0, equity_end: 6540, d_and_a: 463, capex: 451, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 7315, net_income: 594, dividends: 213, buybacks_net: 0, equity_end: 6928, d_and_a: 588, capex: 613, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7782, net_income: 944, dividends: 228, buybacks_net: 200, equity_end: 7489, d_and_a: 617, capex: 873, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7418, net_income: 920, dividends: 244, buybacks_net: 69, equity_end: 8119, d_and_a: 632, capex: 604, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7941, net_income: 1081, dividends: 260, buybacks_net: 438, equity_end: 8526, d_and_a: 749, capex: 678, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1300 # UNLEVERED [Inference]: operating profit 2025 $1.62B (TTM $1.62B) x (1 - 21% tax) = $1.28B + D&A ~$0.73B
+                                  # - sustaining capex ~$0.6B (total $0.68-0.73B incl. some growth) - working capital ~$0.1B = ~$1.3B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06                # [Inference] aggregates price +5-7%/yr in recent years, flat-to-small volume growth
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 22                  # [Guess] same as MLM
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
