@@ -54,7 +54,7 @@ ROE here is profit divided by equity at the start of the year (Webull data). "Re
 |---|---|---|---|---|---|---|
 | Waste Management (WM) | Garbage, landfills | $235.20 | 31 | 33-40% | ~11% | $108 (deep dive 2026-12-19: Watch, ~6%/yr) |
 | Republic Services (RSG) | Garbage, landfills | $240.87 | 33 | 18-19% | ~10% | ~$55 |
-| Cintas (CTAS) | Uniform rental | $225.39 | 44 | 40-42% | ~11% | ~$45 |
+| Cintas (CTAS) | Uniform rental | $225.39 | 44 | 40-42% | ~11% | $89 (deep dive 2026-12-21: Watch, ~-0.6%/yr at 20x exit, ~12% if 40x holds) |
 | Waste Connections (WCN) | Rural garbage | $169.40 | 38 | 8-14% | ~11% | ~$45 |
 | Rollins (ROL) | Pest control | $36.52 | 34 | 35-40% | ~12% | ~$10 |
 | Copart (CPRT) | Wrecked-car auctions | $32.57 | 22 | 16-22% | ~12% | $19.85 (deep dive 2026-12-19: Watch, ~9%/yr) |

@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CTAS"
+name: "Cintas Corporation"
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: low                  # route-density moat, ~1M customers, low debt (~1x EBITDA); MOS 25%. UniFirst deal adds legal/debt risk
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (fiscal years end 31 May) and Q1 FY2027; Q2 FY2027 figures and raised FY2027 guide from Cintas's Q2 FY2027 earnings release (8-K exhibit 99, sec.gov, 17 Dec 2026). SEC EDGAR companyfacts not reachable from the Duet workspace."
+notes: "Deep dive 2026-12-21 (Duet thread). Q2 FY2027 (30 Nov 2026): total debt ~2,690 (1,260 due within a year + 1,430 later), cash 169, 397.2m shares outstanding; ~402m diluted used. FY2027 guide (raised 17 Dec 2026): revenue $12.24-12.30B, adjusted EPS $5.55-5.61 (excl. UniFirst costs), net interest ~$104M, tax rate 20.4%. 6M FY2027: OCF 1,079.5, capex 195.8, FCF 883.8, buybacks 841, dividends 389.6. UniFirst deal ($310/share, $155 cash + 0.772 CTAS shares, ~$5.5B EV) sued by FTC + 7 states + DC on 3 Dec 2026; not in this valuation. 4-for-1 split Sept 2024: Webull FY2017-18 per-share data pre-split."
+
+market:
+  price: 223.62            # USD per share, Webull last trade 2026-12-21 (prior close 224.49 on 2026-12-18)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 402    # 397.2m outstanding 30 Nov 2026 + ~5m options/RSUs [Inference]; Q1 FY27 diluted average 404.3m
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Nov 2026)"
+  short_term_debt: 1260
+  long_term_debt: 1430
+  lease_liabilities: 0     # TODO: operating lease liability from 10-K FY2026 (small, ~$0.2B [Inference])
+  cash: 169
+  short_term_investments: 0
+  operating_cash_needed: 120   # ~1% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements, fiscal year ending 31 May. Net income = GAAP (FY2017-18 include discontinued items
+# and FY2018 a one-off tax reform gain). buybacks_net = net stock repurchased less issued (cash flow statement).
+history:
+  - {year: 2017, revenue: 5323, net_income: 481, dividends: 142, buybacks_net: -11, equity_end: 2303, d_and_a: 197, capex: 273, sbc: , interest_expense: 86, other_adjustments: 0}
+  - {year: 2018, revenue: 6477, net_income: 843, dividends: 176, buybacks_net: 85, equity_end: 3017, d_and_a: 279, capex: 272, sbc: , interest_expense: 109, other_adjustments: 0}
+  - {year: 2019, revenue: 6892, net_income: 885, dividends: 221, buybacks_net: 951, equity_end: 3003, d_and_a: 360, capex: 277, sbc: , interest_expense: 31, other_adjustments: 0}
+  - {year: 2020, revenue: 7085, net_income: 876, dividends: 268, buybacks_net: 374, equity_end: 3235, d_and_a: 379, capex: 230, sbc: , interest_expense: 104, other_adjustments: 0}
+  - {year: 2021, revenue: 7116, net_income: 1111, dividends: 451, buybacks_net: 424, equity_end: 3688, d_and_a: 388, capex: 143, sbc: , interest_expense: 98, other_adjustments: 0}
+  - {year: 2022, revenue: 7854, net_income: 1236, dividends: 375, buybacks_net: 1408, equity_end: 3308, d_and_a: 400, capex: 241, sbc: , interest_expense: 89, other_adjustments: 0}
+  - {year: 2023, revenue: 8816, net_income: 1348, dividends: 450, buybacks_net: 396, equity_end: 3864, d_and_a: 419, capex: 331, sbc: , interest_expense: 110, other_adjustments: 0}
+  - {year: 2024, revenue: 9597, net_income: 1572, dividends: 531, buybacks_net: 699, equity_end: 4316, d_and_a: 457, capex: 409, sbc: , interest_expense: 95, other_adjustments: 0}
+  - {year: 2025, revenue: 10340, net_income: 1812, dividends: 612, buybacks_net: 934, equity_end: 4684, d_and_a: 494, capex: 409, sbc: , interest_expense: 96, other_adjustments: 0}
+  - {year: 2026, revenue: 11265, net_income: 2000, dividends: 701, buybacks_net: 948, equity_end: 5140, d_and_a: 513, capex: 395, sbc: , interest_expense: 100, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2250  # UNLEVERED, FY2027E. Built in research.md §6: adj. net income ~$2.25B (guide midpoint
+                                   # $5.58 x ~404m) + D&A ~$0.54B - capex ~$0.42B (all treated as maintenance) - extra cash
+                                   # put into uniforms in service and receivables ~$0.20B (half of FY24-26 average working
+                                   # capital outflow, treated as needed to stand still) [Inference] = ~$2.17B levered,
+                                   # + after-tax interest ~$0.08B ($104M x (1 - 20.4%)).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.204
+  growth_1_5: 0.11                 # [Inference] organic revenue ~8-9%, margin creep, ~1%/yr fewer shares; EPS grew ~15%/yr FY20-26
+  growth_6_10: 0.08                # [Inference] slower as share gains and margin gains mature
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # [Fact-based] 6M FY27 dividends $390M + buybacks $841M = 139% of FCF; FY26 82% of OCF-capex
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] far below ~41x today; same exit as WM, RSG
+  target_return: 0.20
+  margin_of_safety: 0.25           # low business risk
+  buy_price_override:
