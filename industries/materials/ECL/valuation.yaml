@@ -1,0 +1,70 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ECL"
+name: "Ecolab Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # sticky service-led cleaning/water programs (low business risk), but debt up to ~$13.2B after CoolIT, CoolIT ties part of growth to data-center spending, raw-material and FX swings
+tailwind: headwind         # folder call is headwind (commodity chemicals); ECL itself is neutral-to-tailwind (water scarcity, food safety, data-center cooling)
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; checked against ECL's 8-K earnings releases for FY2025 (2026-02-10) and Q3 2026 (2026-10-27) and the Q3 2026 10-Q (2026-10-29), sec.gov archive; Webull close 2026-12-18"
+notes: "Deep dive 2026-12-21 (Duet thread). ChampionX (upstream energy) split off June 2020: FY2020 net income here is continuing operations ($967M; reported -$1,205M after a $2,173M discontinued loss). Purolite bought Dec 2021 (~$3.7B). Ovivo Electronics bought 16 Dec 2025 ($1,625M cash). CoolIT Systems (data-center liquid cooling) bought 2 Jul 2026 ($4,627M cash net; $3,251M goodwill + $1,756M intangibles), funded by $5.0B of notes issued May 2026."
+
+market:
+  price: 302.02            # Webull close 2026-12-18 (pre_close in the 2026-12-21 snapshot); trading ~$301.34 midday 2026-12-21
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 282.1  # Q3 2026 diluted average; 280.5m outstanding at 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1276.7  # notes payable $8.2M + current long-term debt $1,268.5M
+  long_term_debt: 11915.3
+  lease_liabilities: 747.4 # operating lease liabilities, current $169.4M + noncurrent $578.0M (10-Q Q3 2026)
+  cash: 722.3
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 30.6
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased (negative = net issuance).
+# maintenance_capex = our estimate of depreciation (D&A less ~$300-330M/yr amortization of bought intangibles) [Guess].
+# Ecolab's capex includes dispensers and equipment placed at customer sites, which behave like maintenance spending.
+# other_adjustments = (Webull diluted normalized EPS - reported diluted EPS excl. discontinued) x diluted shares: special charges / gains.
+history:
+  - {year: 2016, revenue: 13152, net_income: 1229.0, dividends: 427.5, buybacks_net: 662.8, equity_end: 6901.1, d_and_a: 850.7, capex: 756.8, maintenance_capex: 540, sbc: 0, interest_expense: 264.6, other_adjustments: 79}
+  - {year: 2017, revenue: 13836, net_income: 1345.7, dividends: 448.7, buybacks_net: 516.5, equity_end: 7583.6, d_and_a: 893.3, capex: 868.6, maintenance_capex: 570, sbc: 0, interest_expense: 255.0, other_adjustments: 48}
+  - {year: 2018, revenue: 14668, net_income: 1529.3, dividends: 496.5, buybacks_net: 447.9, equity_end: 8003.2, d_and_a: 938.3, capex: 847.1, maintenance_capex: 610, sbc: 0, interest_expense: 222.3, other_adjustments: 116}
+  - {year: 2019, revenue: 14906, net_income: 1555.8, dividends: 554.9, buybacks_net: 166.9, equity_end: 8685.3, d_and_a: 973.3, capex: 800.6, maintenance_capex: 650, sbc: 0, interest_expense: 191.0, other_adjustments: 205}
+  - {year: 2020, revenue: 11790, net_income: 967.4, dividends: 560.8, buybacks_net: -95.3, equity_end: 6166.5, d_and_a: 812.7, capex: 489.0, maintenance_capex: 530, sbc: 0, interest_expense: 206.4, other_adjustments: 257}
+  - {year: 2021, revenue: 12733, net_income: 1129.9, dividends: 566.4, buybacks_net: -36.9, equity_end: 7224.2, d_and_a: 843.1, capex: 643.0, maintenance_capex: 560, sbc: 0, interest_expense: 185.2, other_adjustments: 211}
+  - {year: 2022, revenue: 14188, net_income: 1091.7, dividends: 602.8, buybacks_net: 489.1, equity_end: 7236.1, d_and_a: 938.7, capex: 712.8, maintenance_capex: 600, sbc: 0, interest_expense: 243.6, other_adjustments: 214}
+  - {year: 2023, revenue: 15320, net_income: 1372.3, dividends: 617.3, buybacks_net: -83.1, equity_end: 8044.7, d_and_a: 923.6, capex: 774.8, maintenance_capex: 620, sbc: 0, interest_expense: 296.7, other_adjustments: 107}
+  - {year: 2024, revenue: 15741, net_income: 2112.4, dividends: 664.3, buybacks_net: 727.1, equity_end: 8757.3, d_and_a: 935.4, capex: 994.5, maintenance_capex: 640, sbc: 0, interest_expense: 282.5, other_adjustments: -152}
+  - {year: 2025, revenue: 16081, net_income: 2075.6, dividends: 753.6, buybacks_net: 555.6, equity_end: 9770.8, d_and_a: 976.4, capex: 1048.3, maintenance_capex: 680, sbc: 0, interest_expense: 241.1, other_adjustments: 214}
+
+assumptions:
+  normalized_owner_earnings: 2550  # LEVERED (after interest; debt also counted in EV, the deliberate double penalty).
+                                   # Run-rate with CoolIT and its debt: 2026 adjusted EPS guide $8.10-8.20 (Q4 guide $2.13-2.23,
+                                   # i.e. ~$8.7 a year) x 282M = ~$2.3-2.45B adjusted net income; + after-tax amortization of bought
+                                   # intangibles ~$310M; - working capital growth ~$100M; - recurring special charges ~$60M;
+                                   # maintenance capex ~= depreciation. TTM to Sep 2026 on reported figures: NI $2,083M + D&A $1,075M
+                                   # - ~$800M maintenance capex + ~half of $277M special charges after tax = ~$2,460M (only one quarter of CoolIT).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10                 # [Guess] management aims at 12-15% adjusted EPS growth; organic sales +3-4% plus margin gains plus CoolIT; adj. EPS 2021-25 ~11%/yr (from a squeezed 2021-22 base), ~5%/yr 2016-25
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # [Fact pattern] dividends ~35-40% of NI + buybacks ~25%; the rest has gone to acquisitions (Purolite, Ovivo, CoolIT)
+  holding_years: 5
+  exit_ev_oe: 25                   # [Guess] P/E ~30-40x over the past decade (41x now); 25x EV/levered OE is below that range
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

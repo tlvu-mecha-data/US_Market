@@ -1558,3 +1558,14 @@ Format:
 - Why: great rehab-hospital chain (ROE ~27%, 20c test passes at 26c, leverage falling, 6-10 new hospitals a year) but ~21x
   owner earnings, and ~82% of revenue depends on Medicare rates that MedPAC wants cut 7%.
 - Review on: Q4 2026 results (Feb 2027), FY2028 IRF proposed rule (Apr 2027), any Congressional rate cut.
+
+## 2026-12-21 — ECL (Ecolab) — Watch at $108 (Duet)
+
+- Decision: Watch. Buy price $108 (intrinsic $155 less 30%; 20%-a-year price $119). Close $302.02 (2026-12-18); ~2.8%/yr expected.
+- Why: sticky service-led water, cleaning and pest programs with pricing power (gross margin back to ~44%); but ~39x owner
+  earnings ($2.55B), and the $4.6B CoolIT data-center cooling deal (Jul 2026, funded by $5.0B of notes) took debt to $13.2B
+  and cut the 2026 adjusted EPS guide to $8.10-8.20. 20c test borderline: ~24c reported, ~17c adjusted, ~18c on capital added.
+- Method: EV/owner earnings; growth 10% then 7%, payout 60%, exit 25x, MOS 30% (medium risk). Numbers from Webull, checked
+  against the FY2025 and Q3 2026 releases (8-K) and the Q3 2026 10-Q (sec.gov). 10-K legal note TODO.
+- Review on: FY2026 results (mid-February 2027).
+- Plain-English doc: https://claude.ai/artifact/9PRPPNJeN8RcwNUX4bVM82
