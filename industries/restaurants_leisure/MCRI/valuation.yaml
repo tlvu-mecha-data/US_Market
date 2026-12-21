@@ -1,0 +1,66 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MCRI"
+name: "Monarch Casino & Resort, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Two owned casino resorts (Atlantis Reno, Monarch Black Hawk, Colorado); no bank debt; founding Farahi
+                           # family runs it. Risks: only two properties, Reno and Black Hawk competition, $74.6m PCL construction judgment
+                           # under appeal (~$80m liability already booked in payables).
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 results release (8-K exhibit 99.1) and Q2 2026 10-Q legal note, read via WebFetch on sec.gov; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). PCL liability ($79.6m at Jun 30, 2026: $47.0m construction payables + $32.6m accounts payable) treated as debt. Black Hawk expansion capex 2018-2020 ~$350m. 2023 dividends include a special dividend (cash paid $112.8m)."
+
+market:
+  price: 104.15            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 18.15  # Q3 2026 diluted average (Webull); 17.64m outstanding at Sep 30
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 81      # PCL judgment liability ($79.6m at Jun 30 + ~$1.1m interest in Q3) [Fact: 10-Q; Inference: Q3 roll-forward]
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 137
+  short_term_investments: 0
+  operating_cash_needed: 40    # [Inference] casino cage cash and working cash for two resorts
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 217, net_income: 24.6, dividends: 0, buybacks_net: -2.9, equity_end: 234, d_and_a: 14.8, capex: 26.1, sbc: , interest_expense: 0.2, other_adjustments: 0}
+  - {year: 2017, revenue: 231, net_income: 25.5, dividends: 0, buybacks_net: 0, equity_end: 266, d_and_a: 15.1, capex: 50.0, sbc: , interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2018, revenue: 240, net_income: 34.1, dividends: 0, buybacks_net: 0, equity_end: 301, d_and_a: 14.6, capex: 137.1, sbc: , interest_expense: 0.2, other_adjustments: 0}
+  - {year: 2019, revenue: 249, net_income: 31.8, dividends: 0, buybacks_net: 0, equity_end: 341, d_and_a: 14.9, capex: 125.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 184, net_income: 23.7, dividends: 0, buybacks_net: 0.7, equity_end: 368, d_and_a: 17.3, capex: 88.7, sbc: , interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2021, revenue: 395, net_income: 68.5, dividends: 0, buybacks_net: -7.4, equity_end: 448, d_and_a: 38.4, capex: 46.9, sbc: , interest_expense: 3.1, other_adjustments: 0}
+  - {year: 2022, revenue: 478, net_income: 87.5, dividends: 0, buybacks_net: 3.5, equity_end: 539, d_and_a: 43.4, capex: 39.5, sbc: , interest_expense: 1.5, other_adjustments: 0}
+  - {year: 2023, revenue: 501, net_income: 82.4, dividends: 112.8, buybacks_net: 2.9, equity_end: 513, d_and_a: 47.3, capex: 49.0, sbc: , interest_expense: 2.0, other_adjustments: 0}
+  - {year: 2024, revenue: 522, net_income: 72.8, dividends: 22.3, buybacks_net: 53.8, equity_end: 518, d_and_a: 51.4, capex: 47.4, sbc: , interest_expense: 1.0, other_adjustments: 0}
+  - {year: 2025, revenue: 545, net_income: 101.4, dividends: 21.9, buybacks_net: 68.0, equity_end: 538, d_and_a: 54.0, capex: 36.3, sbc: , interest_expense: 0.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 120    # UNLEVERED. TTM net income $115.1m (EPS $6.31), incl. ~$4.5m/yr of interest accrued on the PCL judgment
+                                    # and ~$3m interest income. D&A ~$45m (high because the Black Hawk tower is new); [Inference] maintenance
+                                    # capex ~$35m (2025 capex $36.3m; 9M 2026 ~$20m incl. land next to Atlantis) -> ~$125m; less ~$2m after-tax
+                                    # interest income and a small cushion -> ~$120m. SBC (~$9m/yr) already a cost.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03                  # [Fact] revenue +5.0% and adj. EBITDA +7.3% in 9M 2026, but Q3 only +2.4% / +2.1%
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85                # [Fact] $1.20/share dividend (~$21m) + buybacks ($68m 2025, ~$55m 9M 2026)
+  holding_years: 5
+  exit_ev_oe: 14                    # [Guess] two mature regional casinos, no debt, slow growth
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

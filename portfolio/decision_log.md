@@ -2243,3 +2243,10 @@ Format:
 - Numbers: Webull, checked against the Q3 2026 10-Q and 8-K exhibit 99.1 (sec.gov stored copies). FY2025 10-K TODO.
 - Review on: FY2026 results (~Feb 2027), any tender offer, special dividend or acquisition, or a price near $28.
 - Plain-English doc: https://claude.ai/artifact/BRFg35kQGrLjLyEbkCEyvM
+
+## 2026-12-21 — MCRI (Monarch Casino): Watch, buy price $62.19 (Duet)
+
+- Decision: Watch. 20%/yr price $62.19 (5 yrs, 14x exit, 85% paid out); intrinsic $95 less 30% = $66.20. Price $104.15 (close 2026-12-21), ~15.6x unlevered owner earnings (~$120m), ~6.6%/yr expected.
+- Quality: two well-run casino resorts, no bank debt, ROE ~17%; 20c test borderline (~19.6c per share since 2016, ~16.6c counting the PCL liability).
+- Why not now: needs a ~40% fall; only two properties; growth slowed (Q3 2026 revenue +2.4%); $74.6m PCL judgment under appeal (~$80m booked in payables).
+- Numbers: Webull, checked against the Q3 2026 results release and Q2 2026 10-Q on sec.gov. Write-up `industries/restaurants_leisure/MCRI/research.md`, doc https://claude.ai/artifact/WLF6C9bceXfY2d9FBpFNij
