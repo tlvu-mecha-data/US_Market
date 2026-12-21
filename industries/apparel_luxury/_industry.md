@@ -7,7 +7,7 @@ Valuation type: Operating (EV / owner earnings)
 > **Verdict: neutral, leaning headwind for the next 2 years.** Brands are real moats only while they stay in fashion; most
 > companies here earn 8-15% margins in normal years and swing hard. 2025-26 tariffs on Asian-made goods (Vietnam, China,
 > Bangladesh) and the end of duty-free small parcels raised costs; US consumers trade down. The 2026 sell-off made three strong
-> brands cheap: **LULU (below its buy price), DECK (~4% above), NKE (~14%/yr expected)**. All three are cheap because sales are
+> brands cheap: **DECK (~4% above its buy price), LULU (~19% above after a recheck), NKE (~14%/yr expected)**. All three are cheap because sales are
 > falling or slowing, so the brand question must be answered before buying.
 > Lean study by US_Market (queue row 68b), 2026-12-21. Labels: [Fact] filings/SEC data · [Inference] ours · [Reference] third party.
 
@@ -61,7 +61,7 @@ Foreign filers (On ONON, Birkenstock BIRK, Gildan GIL, Amer Sports AS) are not i
 
 | Ticker | Price | Buy price | Intrinsic | EV/OE | Exp. return/yr | Note |
 |---|---|---|---|---|---|---|
-| LULU | 90.66 | **114** | 190 | 7.6x | ~30% | **below buy price**; sales -9%, CEO change, exits footwear |
+| LULU | 90.66 | **76** | 127 | 10.8x | ~15% | Americas comps -19%, Q4 revenue guide -14 to -17%, new CEO, exits footwear |
 | DECK | 75.70 | **73** | 112 | 11.5x | ~19% | ~4% above; HOKA slowdown |
 | NKE | 31.75 | **21** | 34 | 14x | ~14% | turnaround, China -29% |
 | COLM | 67.15 | **50** | 83 | 12.6x | ~12% | no debt |
@@ -70,7 +70,7 @@ Foreign filers (On ONON, Birkenstock BIRK, Gildan GIL, Amer Sports AS) are not i
 | LEVI | 21.65 | **9** | 18 | 19x | ~2% | |
 | RL | 391.35 | **165** | 246 | 28x | ~-1% | best brand discipline, peak margin |
 
-Normal margins used: NKE 10% (on $42B), LULU 17% (on $10B), DECK 19%, RL 13%, TPR 18%, LEVI 10%, COLM 10%.
+Normal margins used: NKE 10% (on $42B), LULU 13% (on $9.3B, after the Q3 8-K recheck), DECK 19%, RL 13%, TPR 18%, LEVI 10%, COLM 10%.
 
 - **Too hard:** UAA (losses, brand decline since 2016), VFC (debt, Vans decline, losses), PVH (losses 2026, China unreliable-entity
   listing 2025 [Reference]), CPRI (Versace sold, losses), WWW (losses, debt), GIII (lost PVH licences), OXM, FIGS.

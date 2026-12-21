@@ -31,8 +31,10 @@ LULU:
   risk: high
   price: 90.66
   shares: 110.1
-  oe: 1220
-  oe_note: '[Inference] Revenue base $10.0B (TTM $10.9B; Q3 FY2026 -9% [Reference]) x normal 17% operating margin (10-yr 16-24%) = $1.7B x 0.72 (tax ~28%) = $1.22B.'
+  oe: 850
+  oe_note: '[Fact] 8-K 2026-12-08: Q3 FY2026 revenue -9%, Americas comparable sales -19%, Q4 guide revenue -14% to -17%; FY2026 EPS guide $9.34-9.59 includes $1.43 of one-off IEEPA tariff refunds, so ~$8.0
+    underlying (~12.5% operating margin on $10.3B). [Inference] Revenue base $9.3B (FY2027 after the Q4 run-rate) x 13% margin (partial recovery; 10-yr range 16-24% no longer a fair guide) = $1.21B x 0.70
+    (tax ~30%) = $0.85B.'
   bs:
     short_term_debt: 0
     long_term_debt: 0
@@ -42,12 +44,12 @@ LULU:
     operating_cash_needed: 400
     minority_interest: 0
     non_operating_assets: 0
-  g: 0.05
+  g: 0.04
   payout: 0.85
-  exit: 15
+  exit: 13
   mos: 0.4
-  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price; cash = CashCashEquivalentsRestrictedCash... at 2026-11-01
-  notes: Lean deep dive 2026-12-21. Q3 FY2026 revenue -9% to $2.34B, exits footwear, fourth guidance cut, 2027 a 'reset year' [Reference, Dec 2026 news].
+  source: SEC 8-K 2026-12-08 (EX-99.1), 10-Q Q3 FY2026, SEC companyfacts; Webull price
+  notes: Lean deep dive 2026-12-21, rechecked the same day against the Q3 FY2026 8-K. New CEO Heidi O'Neill (ex-Nike); exits footwear H1 2027; $1.3B buyback authority.
 DECK:
   name: Deckers Outdoor Corporation
   status: watch
