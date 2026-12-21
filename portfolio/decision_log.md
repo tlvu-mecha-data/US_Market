@@ -2008,3 +2008,11 @@ Format:
   payout 70%, exit 14x, MOS 30%. Webull FY2016-25 + Q3 2026 8-K.
 - Review on: Q4 2026 results (~late Jan 2027), or a price near $70-80.
 - Plain-English doc: https://claude.ai/artifact/PYLZQyi6avausd2yGmTZjC
+
+## 2026-12-21 — VIK (Viking): Watch, buy price $41.58 (Duet)
+
+- Decision: Watch. 20%/yr price $41.58 (5 yrs, 18x exit, 30% paid out) is below intrinsic $79 less 35% ($52). Price $96.44 (close 2026-12-21), ~29x unlevered owner earnings (~$1.63B), ~3%/yr expected.
+- Quality: best growth and pricing in cruising (2027 bookings +17%, +8% per PCD); ROA ~10%, ROIC ~40% helped by customer deposits; 20c test not meaningful (listed 2024).
+- Why not now: needs a ~57% fall; European river low water hit Q3 2026; capacity +15% in 2027; founder control; capital-heavy growth.
+- Numbers: Webull, Q3 2026 results via Cruise Industry News (foreign filer; SEC blocked). Write-up `industries/restaurants_leisure/VIK/research.md`.
+- Review on: Q4 2026 results (Mar 2027).
