@@ -27,7 +27,7 @@ transportation: {status: done, wind: neutral, updated: '2026-12-18', best: UNP, 
 business_services: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 energy: {status: done, wind: neutral, updated: '2026-12-21', best: [EOG, EPD, TPL], suggested: [EPD, EOG]}
 real_estate: {status: done, wind: neutral, updated: '2026-12-21', best: [PLD, ELS, PSA, AMT], suggested: [ELS, EXR]}
-homebuilders: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
+homebuilders: {status: in_progress, wind: neutral, updated: '2026-12-21', best: [NVR, PHM], suggested: [DHI, PHM, NVR, TOL, MTH, KBH, MHO, GRBK, CVCO, FOR]}  # Duet study 2026-12-21 (_industry.md); LEN done; backups CCS, SKY; watch not now LGIH, SDHC; too hard HOV, DFH; Webull data (SEC blocked)
 conglomerates: {status: done, wind: neutral, updated: '2026-12-21', best: [BRK-B, GHC], suggested: [GHC]}  # Duet study 2026-12-21 (_industry.md) + deep dives SEB, GHC, SXI, GFF, DJCO; BRK-B, L by US_Market; watch not now: BOC, VHI; too hard: IEP, CODI, CNNE, BH, BN, MATW, NC; Webull data (SEC blocked)
 tech_hardware: {status: done, wind: neutral, updated: "2026-12-18", best: [AAPL, APH, MSI], suggested: [NSSC, GRMN, FN]}
 food_household: {status: done, wind: headwind, updated: '2026-12-18', best: KO, suggested: [KO, PG, PEP, PM, COST, MNST, CASY, SFM, FIZZ, INGR]}  # consumer staples study incl. food/drug retail (Duet)
