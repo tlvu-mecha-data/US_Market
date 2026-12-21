@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ALSN"
+name: "Allison Transmission Holdings, Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # dominant niche, but debt ~$4B after the Dana Off-Highway deal (integration, lower-margin business), truck cycle; MOS 35%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2025 and balance sheet Q3 2026; Q3 2026 results and raised FY2026 guidance from Allison's 8-K ex. 99.1 (Nov 2026, sec.gov). Equity history = Webull book value per share x shares [Inference]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). Bought Dana's Off-Highway Drive & Motion business for ~$2.7B, closed 1 Jan 2026. Q3 2026: sales $1,534M (Allison Transmission $881M record, Off-Highway $653M), net income $191M, EPS $2.30 (adj. $2.90), adj. EBITDA $400M (26.1%), adj. FCF $278M. 9M 2026: sales $4,506M, net income $484M, EPS $5.76 (adj. $8.17), adj. EBITDA $1,166M. FY2026 guide: sales $5.975-6.075B, net income $645-685M, adj. EBITDA $1.53-1.58B, OCF $1.11-1.14B, capex $240-260M, adj. FCF $850-900M, incl. ~$125M one-time deal costs. Debt $4,012M, net debt $3,515M (30 Sep 2026); 82.3M shares."
+
+market:
+  price: 121.36            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 83     # 82.3M outstanding (Webull) plus dilution; Q3 2026 diluted ~83M (net income / EPS)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 3957
+  lease_liabilities: 35
+  cash: 497
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual (standalone Allison before 2026). Equity = book value per share x shares [Inference].
+history:
+  - {year: 2019, revenue: 2698, net_income: 604, dividends: 73, buybacks_net: 388, equity_end: 800, d_and_a: 167, capex: 173, sbc: , interest_expense: 134, other_adjustments: 0}
+  - {year: 2020, revenue: 2081, net_income: 299, dividends: 78, buybacks_net: 223, equity_end: 742, d_and_a: 148, capex: 115, sbc: , interest_expense: 137, other_adjustments: 0}
+  - {year: 2021, revenue: 2402, net_income: 442, dividends: 81, buybacks_net: 510, equity_end: 639, d_and_a: 150, capex: 175, sbc: , interest_expense: 108, other_adjustments: 0}
+  - {year: 2022, revenue: 2769, net_income: 531, dividends: 80, buybacks_net: 276, equity_end: 886, d_and_a: 155, capex: 167, sbc: , interest_expense: 147, other_adjustments: 0}
+  - {year: 2023, revenue: 3035, net_income: 673, dividends: 83, buybacks_net: 235, equity_end: 1252, d_and_a: 154, capex: 125, sbc: , interest_expense: 107, other_adjustments: 0}
+  - {year: 2024, revenue: 3225, net_income: 731, dividends: 87, buybacks_net: 222, equity_end: 1655, d_and_a: 121, capex: 143, sbc: , interest_expense: 106, other_adjustments: 0}
+  - {year: 2025, revenue: 3010, net_income: 623, dividends: 91, buybacks_net: 320, equity_end: 1893, d_and_a: 124, capex: 175, sbc: , interest_expense: 83, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050  # UNLEVERED, combined company. FY2026E adj. EBITDA ~$1,555M - capex ~$250M - cash tax ~$280M (EBIT ~$1.3B x ~22%)
+                                   # = ~$1.03B; cross-check: adj. FCF guide $850-900M + after-tax interest ~$170M + after-tax one-time deal costs ~$95M,
+                                   # less SBC ~$25M [TODO 10-K] = ~$1.1B. Used $1.05B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05                 # [Inference] price +3-4%, Off-Highway synergies, defense and international; truck cycle swings
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Fact-based] buybacks, dividends and debt paydown take most free cash
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] mid-cycle multiple for a leveraged industrial
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

@@ -2092,3 +2092,15 @@ Format:
 - Numbers: Webull + Feb 2026 Griffon release. Write-up `industries/conglomerates/GFF/research.md`.
 - Review on: Q1 FY2027 results (early Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/8gez9K9zTbf1L4NaCFhcu7
+
+## 2026-12-21 — ALSN (Allison Transmission) — Watch at $61.38 (Duet)
+
+- Decision: Watch. Buy price $61.38 (20%-a-year price with an 11x exit; intrinsic $152 less 35% is $99). Price $121.36 (2026-12-21);
+  ~8%/yr expected (~11% if today's ~13x holds).
+- Why: dominant in automatic transmissions for buses, vocational trucks and defense; ~29% standalone op. margin; big buybacks (shares
+  123M -> ~83M). But net income in dollars flat 2019-25 ($604M -> $623M), and the ~$2.7B debt-funded Dana Off-Highway deal (Jan 2026)
+  adds a lower-margin cyclical business; net debt $3.5B (~2.3x). 20c test fails (8-17c per share).
+- Method: EV/owner earnings on the combined company (~$1.05B unlevered, 2026E); growth 5% then 4%, payout 75%, exit 11x, MOS 35%.
+  Webull FY2019-25 + Q3 2026 8-K.
+- Review on: FY2026 results (~Feb 2027), or a price near $60-70.
+- Plain-English doc: https://claude.ai/artifact/2JQmSfhv89uorkanrvg7Cy
