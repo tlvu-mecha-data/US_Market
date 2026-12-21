@@ -2408,3 +2408,15 @@ Format:
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (AROs, Ma'aden stake value).
 - Review on: FY2026 results (Feb 2027), the asset review, or a price near $8.
 - Plain-English doc: to follow (daily document limit reached 2026-12-21).
+
+## 2026-12-21 — KFY (Korn Ferry) — Watch at $36.08 (Duet)
+
+- Decision: Watch. Buy price $36.08 (20%-a-year price with an 11x exit; intrinsic $83.03 less 35% is $53.97). Price $68.12
+  (2026-12-21); ~7.4%/yr expected (~9% at 12x).
+- Why: largest executive search firm, now also consulting and recruitment outsourcing; EPS $1.90 (FY2020) -> $5.22 (FY2026), dividend
+  $0.40 -> $1.99. But hiring is cyclical (FY2024 EPS $3.23), and the ~$1.1B AMS deal (closed Sep 2026, ~11x EBITDA, ~$581M revolver +
+  3.6M shares) lifted debt to $1.04B with goodwill+intangibles ~= equity. ROE ~15%; 20c borderline (tool 31.5c from a COVID low,
+  per share ~17c). ~12.1x ~$370M unlevered owner earnings.
+- Method: EV/owner earnings; growth 4% then 3%, 60% paid out, exit 11x, MOS 35%. Webull FY2019-26 + Q2 FY2027 8-K + AMS announcement.
+- Review on: FY2027 results (June 2027): AMS EBITDA vs ~$140M target, debt paydown.
+- Plain-English doc: TODO (daily Doc limit reached; to be added)

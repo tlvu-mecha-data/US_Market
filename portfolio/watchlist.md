@@ -109,6 +109,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DJCO](../industries/conglomerates/DJCO/research.md) | conglomerates | neutral | $475.42 | 2026-12-21 | $423.79 | **$254.27** | 87.0% above | 6.9% | — | 77.1% | EV/OE 39.2x | 2026-12-21 |
 |  | [NSSC](../industries/tech_hardware/NSSC/research.md) | tech_hardware | neutral | $30.72 | 2026-12-17 | $23.47 | **$16.43** | 87.0% above | 3.6% | 26.1% | 30.6% | EV/OE 26.7x | 2026-12-18 |
 |  | [TSCO](../industries/retail/TSCO/research.md) | retail | neutral | $35.70 | 2026-12-17 | $32.52 | **$18.91** | 88.8% above | 6.6% | 52.0% | — | EV/OE 19.0x | 2026-12-18 |
+|  | [KFY](../industries/business_services/KFY/research.md) | business_services | neutral | $68.12 | 2026-12-21 | $83.03 | **$36.08** | 88.8% above | 7.4% | 15.4% | 31.5% | EV/OE 12.1x | 2026-12-21 |
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $51.41 | 2026-12-17 | $38.72 | **$27.10** | 89.7% above | 10.1% | 15.3% | 45.8% | P/B 1.99x | 2026-12-18 |
 |  | [MCK](../industries/healthcare_services/MCK/research.md) | healthcare_services | neutral | $1,058.97 | 2026-12-18 | $873.69 | **$556.98** | 90.1% above | 6.0% | — | — | EV/OE 25.6x | 2026-12-21 |
 |  | [L](../industries/conglomerates/L/research.md) | conglomerates | neutral | $103.92 | 2026-12-21 | $77.65 | **$54.35** | 91.2% above | 5.9% | 8.4% | — | P/B 1.15x | 2026-12-21 |

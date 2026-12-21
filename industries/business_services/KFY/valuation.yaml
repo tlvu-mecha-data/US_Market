@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "KFY"
+name: "Korn Ferry"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical hiring demand plus a fresh $1.1B debt-and-stock AMS deal (Sept 2026); MOS 35% (between medium and high)
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (April year-end) and Q2 FY2027 balance sheet; Q2 FY2027 results and Q3 outlook from Korn Ferry's 8-K ex. 99.1 (Dec 2026); AMS deal terms from Korn Ferry's announcement (June 2026, kornferry.com). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). AMS (recruitment process outsourcing / managed services, London) bought for ~GBP850M (~$1.1B): ~$881M cash (~$300M cash + ~$581M revolver) + ~3.6M shares; AMS run-rate fee revenue ~$650M, adj. EBITDA ~$100M (~$140M within a year targeted); closed 1 Sep 2026. Q2 FY2027: fee revenue $887.8M, diluted EPS $0.80 (adj. $1.42), adj. EBITDA margin 17.1%; integration costs $42.5M. Q3 FY2027 guide: fee revenue $885-915M, adj. EPS $1.30-1.40. Balance sheet 31 Oct 2026: debt $1,039M, cash $583M, goodwill $1.84B, intangibles $430M, 53.9M shares. FY2026: fee revenue ~$2.94B, EPS $5.22 (adj. ~$5.09 normalized in Webull), DPS $1.99."
+
+market:
+  price: 68.12             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 54.5   # 53.9M outstanding after the AMS share issue (Webull Q2 FY2027) plus ~0.6M dilution
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Oct 2026)"
+  short_term_debt: 15
+  long_term_debt: 1024
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K
+  cash: 583
+  short_term_investments: 0
+  operating_cash_needed: 300   # [Inference] bonuses are paid once a year from cash; keep ~$300M as working cash
+  minority_interest: 5
+  non_operating_assets: 0
+
+# history: fiscal years ending April. Net income attributable to Korn Ferry.
+history:
+  - {year: 2020, revenue: 1977, net_income: 105, dividends: 23, buybacks_net: 85, equity_end: 1221, d_and_a: 55, capex: 41, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2021, revenue: 1820, net_income: 114, dividends: 22, buybacks_net: 25, equity_end: 1366, d_and_a: 62, capex: 31, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2022, revenue: 2643, net_income: 326, dividends: 27, buybacks_net: 89, equity_end: 1544, d_and_a: 64, capex: 49, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2023, revenue: 2864, net_income: 210, dividends: 33, buybacks_net: 88, equity_end: 1648, d_and_a: 68, capex: 70, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2024, revenue: 2796, net_income: 169, dividends: 54, buybacks_net: 45, equity_end: 1733, d_and_a: 78, capex: 55, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2025, revenue: 2761, net_income: 246, dividends: 84, buybacks_net: 81, equity_end: 1866, d_and_a: 80, capex: 62, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2026, revenue: 2939, net_income: 277, dividends: 105, buybacks_net: 108, equity_end: 1973, d_and_a: 99, capex: 90, sbc: , interest_expense: 25, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 370   # UNLEVERED. Pre-deal FCF FY2024-26 ~$285M a year (CFO $284-414M less capex $55-90M); AMS adds ~$100-140M
+                                   # EBITDA, ~$60M after tax and capex [Inference] -> levered ~$330M (~$6/share); + after-tax interest on
+                                   # ~$1.04B debt (~$42M) = ~$370M. Adjusted EPS run-rate ~$5.4-5.6 (Q3 guide $1.30-1.40) is a cross-check.
+                                   # SBC is inside GAAP costs (TODO amount). [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.04                 # [Inference] organic growth low single digits; AMS synergies; hiring cycle
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # [Fact-based] dividends ~$2/share (~37% of profit) + buybacks; some cash to pay down the revolver
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] cyclical people business; ~12x today
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
