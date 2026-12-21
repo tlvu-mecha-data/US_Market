@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DHI"
+name: "D.R. Horton, Inc."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical, but the low-cost scale leader with low debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 30 Sep) and FY2026 balance sheet; Q4 FY2026 and FY2027 outlook from HousingWire (Reference); Webull close 2026-12-21"
+notes: "FY2026 (30 Sep 2026): revenue 33,043, net income 2,889 (EPS 10.11, DPS 1.80), debt 6,054 (2,204 current + 3,850 long-term; includes Forestar and mortgage-warehouse debt [Inference]), cash 2,060, long-term receivables 2,708 (mostly mortgage loans held for sale [Inference]), inventory 25,066, equity 23,110, minority interest 605 (Forestar), 271.4m shares. [Reference] Q4 FY2026 gross margin ~19.5%, orders 18,619, FY2027 closings guide 79,000-84,000 (flat to -6%); ~$8B of buybacks in FY2025-26."
+
+market:
+  price: 128.23
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 272.0   # 271.4m outstanding at 30 Sep 2026 (FY2026 diluted average 285.8 before buybacks)
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 2204
+  long_term_debt: 3850
+  lease_liabilities: 0
+  cash: 2060
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 605
+  non_operating_assets: 2708   # mortgage loans held for sale, funded by the mortgage warehouse debt above [Inference]
+
+# history: Webull; equity_end approximated as book value per share x diluted shares, except FY2026 (balance sheet).
+history:
+  - {year: 2019, revenue: 17593, net_income: 1619, dividends: 226, buybacks_net: , equity_end: 10280, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 20311, net_income: 2374, dividends: 259, buybacks_net: , equity_end: 12040, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 27774, net_income: 4176, dividends: 293, buybacks_net: , equity_end: 15290, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 33480, net_income: 5858, dividends: 319, buybacks_net: , equity_end: 20010, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 35460, net_income: 4746, dividends: 343, buybacks_net: , equity_end: 23270, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 36801, net_income: 4756, dividends: 398, buybacks_net: , equity_end: 25900, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 34250, net_income: 3585, dividends: 496, buybacks_net: , equity_end: 25460, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 33043, net_income: 2889, dividends: 514, buybacks_net: , equity_end: 23110, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3200  # [Inference] normal net margin ~10% (FY2019 9.2%, FY2026 8.7%, boom 13-17%) on ~$32-33B revenue,
+                                   # after minority interest; for a builder, net income ~ owner earnings (inventory growth is growth capex,
+                                   # interest is mostly capitalised into cost of sales).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # dividends + buybacks ~all of profit in FY2025-26
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

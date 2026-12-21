@@ -2272,3 +2272,11 @@ Format:
 - Quality: strong brands (Hot Wheels growing) but sales flat ten years, operating profit falling, 20c test fails (~11c).
 - Why not now: needs a ~67% fall; the study's 'P/E 8' used TTM GAAP EPS lifted by a $148m Mattel163 gain and $88m tariff refunds; $1.8B net debt.
 - Numbers: Webull, checked against the Q3 2026 results release on sec.gov. Write-up `industries/restaurants_leisure/MAT/research.md`, doc https://claude.ai/artifact/RDuyMM5BqXb3m5SEWc3agJ
+
+## 2026-12-21 — DHI (D.R. Horton): Watch, buy price $86 (Duet)
+
+- Decision: Watch. Intrinsic $158 (normal owner earnings ~$3.2B, 3% growth, 10% discount); 30% MOS → $111; 20%/yr price (exit 11x) $86. Price $128.23, 11.6x normal earnings, ~10%/yr expected.
+- Quality: ROE ~21% 5-yr avg (12% FY2026); 20c test ~8c per share FY2019-26 (fails into a down year); shares -28% since 2019; debt modest.
+- Numbers: Webull + HousingWire (Q4 FY2026, FY2027 outlook). Write-up `industries/homebuilders/DHI/research.md`.
+- Review on: Q1 FY2027 results (late Jan 2027).
+- Plain-English doc: https://claude.ai/artifact/1PJZLTj2FnogKyCcL4qp81
