@@ -2199,3 +2199,15 @@ Format:
 - Method: EV/owner earnings; growth 6% then 5%, ROIC 20% (70% payout), exit 14x, MOS 30%. Webull FY2020-25 + Q3 2026 8-K.
 - Review on: FY2026 results (~Feb 2027), or a price near $25-30.
 - Plain-English doc: https://claude.ai/artifact/MEjGbzUSMTQXAWNsw3cGgP
+
+## 2026-12-21 — SON (Sonoco Products) — Watch at $1.21 (Duet)
+
+- Decision: Watch, high risk (MOS 40%). Buy price $1.21 = highest price for 20% a year (11x exit, 2.5% growth, 70% paid
+  out); intrinsic $40.26 less 40% = $24.16, where it starts to look interesting. Close $43.75 (2026-12-21); ~13.7x unlevered
+  owner earnings (~$650M); ~3.7%/yr expected (~15% if today's multiple holds).
+- Why: metal food cans (US + Eviosys Europe), paper cans, tubes and cores with own recycled paperboard; long food contracts.
+  But a $856M write-down in Q3 2026 shows recent deals were overpaid, the 20c test fails (~8-11c), debt ~$4.3B (~3.4x
+  EBITDA), 2026 guide cut and a new CEO from Jan 2027.
+- Numbers: Webull, checked against the Q3 2026 10-Q (sec.gov stored copy). FY2025 10-K and segment profit TODO.
+- Review on: FY2026 results (Feb 2027), debt below ~2.5x EBITDA, or the new CEO's plan.
+- Plain-English doc: https://claude.ai/artifact/7EcA89XzQcFQZEWtyJWjCX
