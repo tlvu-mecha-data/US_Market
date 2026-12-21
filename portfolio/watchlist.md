@@ -107,6 +107,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [PLNT](../industries/restaurants_leisure/PLNT/research.md) | restaurants_leisure | neutral | $53.76 | 2026-12-21 | $63.64 | **$30.50** | 76.3% above | 11.7% | — | — | EV/OE 17.2x | 2026-12-21 |
 |  | [UAN](../industries/materials/UAN/research.md) | materials | neutral | $92.81 | 2026-12-21 | $112.18 | **$52.50** | 76.8% above | 9.9% | 40.6% | — | EV/OE 9.8x | 2026-12-21 |
+|  | [EXP](../industries/materials/EXP/research.md) | materials | tailwind | $168.24 | 2026-12-21 | $187.92 | **$94.47** | 78.1% above | 9.1% | 34.9% | 20.4% | EV/OE 14.5x | 2026-12-21 |
 |  | [GD](../industries/aerospace_defense/GD/research.md) | aerospace_defense | tailwind | $359.28 | 2026-12-17 | $304.91 | **$200.19** | 79.5% above | 6.2% | 18.9% | 23.4% | EV/OE 21.7x | 2026-12-18 |
 |  | [AMX](../industries/telecom_cable/AMX/research.md) | telecom_cable | headwind | $24.82 | 2026-12-21 | $34.40 | **$13.81** | 79.7% above | 9.5% | 29.0% | 19.9% | EV/OE 12.9x | 2026-12-21 |
 |  | [ROST](../industries/retail/ROST/research.md) | retail | neutral | $198.21 | 2026-12-17 | $157.41 | **$110.19** | 79.9% above | 6.7% | 43.0% | 136.4% | EV/OE 25.4x | 2026-12-18 |
