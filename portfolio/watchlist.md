@@ -180,6 +180,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TMUS](../industries/telecom_cable/TMUS/research.md) | telecom_cable | headwind | $168.55 | 2026-12-21 | $148.56 | **$74.89** | 125.0% above | 7.6% | 11.1% | — | EV/OE 16.1x | 2026-12-21 |
 |  | [DRI](../industries/restaurants_leisure/DRI/research.md) | restaurants_leisure | neutral | $245.37 | 2026-12-18 | $174.23 | **$108.93** | 125.3% above | 3.8% | 44.8% | — | EV/OE 23.4x | 2026-12-21 |
 |  | [GRMN](../industries/tech_hardware/GRMN/research.md) | tech_hardware | neutral | $273.16 | 2026-12-17 | $166.41 | **$121.22** | 125.3% above | -1.0% | 19.5% | 22.4% | EV/OE 31.6x | 2026-12-18 |
+|  | [CRH](../industries/materials/CRH/research.md) | materials | tailwind | $87.12 | 2026-12-21 | $87.01 | **$38.63** | 125.5% above | 6.2% | 14.8% | — | EV/OE 17.1x | 2026-12-21 |
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [CHDN](../industries/restaurants_leisure/CHDN/research.md) | restaurants_leisure | neutral | $93.29 | 2026-12-21 | $118.18 | **$41.13** | 126.8% above | 9.9% | — | — | EV/OE 14.2x | 2026-12-21 |
 |  | [WCC](../industries/business_services/WCC/research.md) | business_services | neutral | $320.06 | 2026-12-18 | $321.99 | **$140.82** | 127.3% above | 6.7% | 17.3% | 30.2% | EV/OE 18.5x | 2026-12-21 |
