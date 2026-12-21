@@ -2386,3 +2386,6 @@ Format:
 - Method: EV/owner earnings; growth 7% then 6%, 90% paid out, exit 25x, MOS 25%. Webull FY2019-25 + Q3 2026 release.
 - Review on: FY2026 10-K (Feb 2027); buy below ~$37-45.
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+## 2026-12-21 — MTH — Watch, buy $38 (Duet)
+- Price $54.76 (Webull close), 0.70x book. Intrinsic $89; 20%-a-year price $38; ~13%/yr on normal OE $500M (8.5% margin), ~6% if margins stay ~6%.
+- 20-cent test fails badly (3-9c). Q3 2026 GM 17.4%, orders -15%, EPS -25%. Net debt to capital 18.9%. Research: `industries/homebuilders/MTH/`.

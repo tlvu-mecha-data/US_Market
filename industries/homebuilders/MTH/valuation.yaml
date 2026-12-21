@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MTH"
+name: "Meritage Homes Corporation"
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical entry-level builder; net debt to capital 18.9%; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 (split-adjusted) and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 2026); Webull close 2026-12-21"
+notes: "Q3 2026 release: closings 3,187 (-14%), home closing revenue 1,162.4 (-17%), ASP $365k (-4%), home closing GM 17.4% (adjusted 17.9%, vs 20.1%), SG&A 11.0%, net orders 3,083 (-15%), absorption -21%, backlog 1,611 homes / $637M, 348 communities. 9M 2026: EPS $3.22 (-37%), buybacks $285M (4.1M shares), dividends $94M (177% of earnings returned). Debt 1,851.8, cash 677.5, net debt to capital 18.9%. ~71,800 lots owned or controlled. TTM EPS $4.43."
+
+market:
+  price: 54.76
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 64.6    # 64.42m shares at 30 Sep 2026 (Webull), plus small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1852
+  lease_liabilities: 0
+  cash: 677
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 64     # Webull long-term investments (land JVs)
+
+# history: Webull (split-adjusted); equity_end approximated as book value per share x diluted shares.
+history:
+  - {year: 2018, revenue: 3529, net_income: 227, dividends: 0, buybacks_net: , equity_end: 1841, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 3667, net_income: 250, dividends: 0, buybacks_net: , equity_end: 2010, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4501, net_income: 423, dividends: 0, buybacks_net: , equity_end: 2409, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5141, net_income: 737, dividends: 0, buybacks_net: , equity_end: 3118, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 6292, net_income: 992, dividends: 0, buybacks_net: , equity_end: 4007, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6138, net_income: 739, dividends: 40, buybacks_net: , equity_end: 4693, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6395, net_income: 786, dividends: 110, buybacks_net: , equity_end: 5240, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5858, net_income: 453, dividends: 123, buybacks_net: , equity_end: 5434, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500   # [Inference] ~8.5% net margin on ~$5.9B revenue. 2018-2019 (normal years) 6.4-6.8%, boom 2021-22 14-16%,
+                                   # 2025 7.7%, TTM ~6% (EPS $4.43). Entry-level margins now ~18% gross; 8.5% assumes a modest recovery.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
