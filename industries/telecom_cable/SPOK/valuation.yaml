@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SPOK"
+name: "Spok Holdings, Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # tiny; hospital paging (units -7% a year) plus clinical messaging software (flat, bookings falling);
+                           # no debt; pays out more than it earns
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (data.sec.gov blocked); Spok Q3 2026 release (Morningstar/Business Wire): units, ARPU, bookings, backlog, cash, dividend, 2026 guidance; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). 2019-2021 losses came from software write-downs and a failed software push (capitalized software written off); 2022 profit includes a ~$21M tax benefit. Q3 2026 net income includes a ~$7.5M narrowband licence sale gain. Equity history = Webull book value per share x diluted shares."
+
+market:
+  price: 10.91             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 21.0
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 30.1
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net positive = shares bought back (negative = shares issued to staff).
+history:
+  - {year: 2016, revenue: 179.6, net_income: 14.0, dividends: 10.3, buybacks_net: 6.4, equity_end: 323.0, d_and_a: 13.0, capex: 6.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 171.2, net_income: -15.3, dividends: 15.2, buybacks_net: 9.8, equity_end: 291.6, d_and_a: 11.6, capex: 9.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 169.5, net_income: -1.5, dividends: 10.1, buybacks_net: 13.2, equity_end: 278.5, d_and_a: 10.8, capex: 5.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 160.3, net_income: -10.8, dividends: 9.8, buybacks_net: 6.3, equity_end: 250.3, d_and_a: 9.2, capex: 4.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 148.2, net_income: -44.2, dividends: 9.8, buybacks_net: -0.3, equity_end: 196.9, d_and_a: 9.1, capex: 14.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 142.2, net_income: -22.2, dividends: 10.0, buybacks_net: -0.1, equity_end: 170.0, d_and_a: 10.4, capex: 15.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 134.5, net_income: 21.9, dividends: 25.0, buybacks_net: 0.0, equity_end: 171.3, d_and_a: 3.6, capex: 3.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 139.0, net_income: 15.7, dividends: 25.6, buybacks_net: -0.2, equity_end: 166.7, d_and_a: 4.5, capex: 3.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 137.7, net_income: 15.0, dividends: 26.4, buybacks_net: -0.3, equity_end: 156.9, d_and_a: 4.1, capex: 3.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 139.7, net_income: 15.9, dividends: 27.3, buybacks_net: -0.3, equity_end: 149.5, d_and_a: 3.4, capex: 3.8, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 24  # UNLEVERED. 2025: CFO $28.9M - capex $3.8M = $25.2M (little cash tax thanks to past losses);
+                                 # 2026 guide adjusted EBITDA $28-32M, capex ~$4M; rounded down to $24M as paging shrinks.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: -0.04              # [Inference] paging revenue -6% (9M 2026), units -7.3%; software flat, bookings -28%, backlog -15%
+  growth_6_10: -0.03
+  terminal_growth: -0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0              # pays all free cash as dividends ($1.25 a share)
+  holding_years: 5
+  exit_ev_oe: 7                  # [Guess] shrinking business; today ~8.7x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
