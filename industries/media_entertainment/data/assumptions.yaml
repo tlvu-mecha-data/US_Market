@@ -1,0 +1,156 @@
+# Media and entertainment deep dives, 2026-12-21 (US_Market). OE = owner earnings BEFORE interest (all debt in EV):
+# normal after-tax operating profit with deal amortisation added back, maintenance capex ~ D&A, minus minority share
+# where the minority is not added to EV. Company figures are [Fact] from the Q3 2026 / FY2026 8-Ks where cited; the rest
+# are [Inference]. Prices: Webull close 2026-12-21. Balance sheet: 10-Q Q3 2026 (SEC companyfacts / Webull statements).
+NFLX:
+  name: Netflix, Inc.
+  status: watch
+  risk: medium
+  wind: tailwind
+  price: 63.07
+  shares: 4195
+  oe: 12000
+  oe_note: "[Inference] 2026 guide [Fact, Q3 2026 letter 8-K 2026-10-20]: revenue $51.1B, operating margin 31.5% = $16.1B operating income; x (1 - 16% tax) = $13.5B. Cash content spend runs above amortisation (FCF 2025 ~$9B vs NI $11B), so OE set at $12.0B, between after-tax operating income and FCF + after-tax interest. Q1 2026 NI includes the $2.8B Warner Bros break-up fee (excluded)."
+  bs: {short_term_debt: 2475, long_term_debt: 12658, lease_liabilities: 0, cash: 8194, short_term_investments: 29, operating_cash_needed: 3000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.12
+  payout: 0.9
+  exit: 20
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026; Q3 2026 shareholder letter (8-K EX-99.1, 2026-10-20); Webull price"
+  notes: "Lean deep dive 2026-12-21. Shares post 10-for-1 split (Nov 2025). Lost Warner Bros to Paramount Skydance (Feb 2026), kept $2.8B fee, pivoted to buybacks. Stock -42% from $108.95 high."
+DIS:
+  name: The Walt Disney Company
+  status: watch
+  risk: medium
+  price: 130.73
+  shares: 1760
+  oe: 12800
+  oe_note: "[Inference] FY2026 (Sept) adjusted EPS ~$7.0 (+18%) [Fact, Q4 FY2026 8-K] x 1,760M = $12.3B (adjusted EPS leaves out Fox deal amortisation) + after-tax interest ~$1.5B = $13.8B; FCF $10.6B [Fact] + interest = $12.1B with parks capex ~$8.7B partly growth. OE $12.8B between the two."
+  bs: {short_term_debt: 7331, long_term_debt: 37142, lease_liabilities: 0, cash: 6679, short_term_investments: 0, operating_cash_needed: 3000, minority_interest: 7105, non_operating_assets: 3000}
+  g: 0.07
+  payout: 0.85
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2026 (year to 2026-10-03); Q4 FY2026 8-K EX-99.1; Webull price"
+  notes: "Lean deep dive 2026-12-21. Parks, ESPN, streaming (Disney+, Hulu now fully owned). FY2027 guide: double-digit adjusted EPS growth, $9B buyback. Equity-method stakes (A+E, etc.) $3B side asset at ~half of $6.3B investments."
+FOXA:
+  name: Fox Corporation
+  status: watch
+  risk: medium
+  price: 71.76
+  shares: 428
+  oe: 2200
+  oe_note: "[Inference] TTM diluted EPS $4.72 x 428M = $2.0B; capex ~ D&A; + after-tax interest ~$0.27B; minus a cushion for election/Super Bowl years. OE $2.2B."
+  bs: {short_term_debt: 0, long_term_debt: 6607, lease_liabilities: 0, cash: 4536, short_term_investments: 0, operating_cash_needed: 800, minority_interest: 191, non_operating_assets: 400}
+  g: 0.03
+  payout: 0.9
+  exit: 11
+  mos: 0.35
+  source: "SEC EDGAR companyfacts 10-K FY2026 (June), Webull balance sheet 2026-09-30; Webull price"
+  notes: "Lean deep dive 2026-12-21. Fox News, Fox Sports (NFL), Fox broadcast stations, Tubi. Murdoch family control (dual class)."
+NWSA:
+  name: News Corp
+  status: watch
+  risk: medium
+  price: 26.42
+  shares: 543
+  oe: 700
+  oe_note: "[Inference] TTM NI attributable $620M + deal amortisation ~$75M after tax, capex ~ D&A, little net interest. OE $700M is the shareholders' part (REA Group 39% outside holders already taken out), so minority interest is NOT added to EV."
+  bs: {short_term_debt: 3, long_term_debt: 2009, lease_liabilities: 0, cash: 1777, short_term_investments: 0, operating_cash_needed: 600, minority_interest: 0, non_operating_assets: 500}
+  g: 0.05
+  payout: 0.85
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2026 (June), 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-21. Dow Jones (WSJ, Factiva, risk data), 61% of REA Group (Australian property portal, listed), HarperCollins, News UK/Australia. Murdoch family trust control settled 2025 (Lachlan)."
+NYT:
+  name: The New York Times Company
+  status: watch
+  risk: low
+  price: 77.05
+  shares: 162.3
+  oe: 340
+  oe_note: "[Inference] TTM NI $360M + after-tax amortisation $20M, capex ~ D&A, minus after-tax interest income on ~$1.3B cash and securities (~$40M) = $340M. No debt."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 221, short_term_investments: 1043, operating_cash_needed: 200, minority_interest: 0, non_operating_assets: 0}
+  g: 0.08
+  payout: 0.85
+  exit: 18
+  mos: 0.25
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (cash $221M, short-term $452M, long-term marketable $592M); Webull price"
+  notes: "Lean deep dive 2026-12-21. ~12M+ digital subscribers, bundle (Games, Cooking, Wirecutter, The Athletic). OpenAI copyright suit (filed 2023) open; Amazon AI licence 2025. Ochs-Sulzberger family control (class B)."
+OMC:
+  name: Omnicom Group Inc.
+  status: watch
+  risk: high
+  price: 87.50
+  shares: 275.4
+  oe: 2850
+  oe_note: "[Inference] Core revenue ~$23.5B (Q3 2026 core $6.0B, +7.2% organic [Fact, 8-K 2026-10-22]) x 16% normal adjusted EBITA margin (Q3 18.2%) = $3.8B x (1 - 25%) = $2.85B before interest. Q3 adjusted EPS $2.73 (+22%) [Fact]. $900M synergies on track in 2026 [Fact]."
+  bs: {short_term_debt: 629, long_term_debt: 9390, lease_liabilities: 0, cash: 3796, short_term_investments: 0, operating_cash_needed: 3000, minority_interest: 642, non_operating_assets: 0}
+  g: 0.02
+  payout: 0.9
+  exit: 9
+  mos: 0.40
+  source: "Webull balance sheet 2026-09-30; SEC 8-K Q3 2026 EX-99.1; SEC companyfacts; Webull price"
+  notes: "Lean deep dive 2026-12-21. Bought Interpublic (closed Nov 2025, all stock). Agencies hold client money (payables $18.1B vs receivables $15.0B), so most cash is not excess. AI may shrink creative work; media buying is half of revenue."
+TKO:
+  name: TKO Group Holdings, Inc.
+  status: watch
+  risk: medium
+  price: 220.40
+  shares: 188.6
+  oe: 1200
+  oe_note: "[Inference] TTM operating income $1,041M + amortisation $336M + other D&A ~$155M = EBITDA ~$1.53B; - capex ~$150M; - cash tax ~$180M (Up-C, partly sheltered) = $1.2B for the whole company (class A + Endeavor's units, 188.6M total)."
+  bs: {short_term_debt: 45, long_term_debt: 4573, lease_liabilities: 0, cash: 631, short_term_investments: 0, operating_cash_needed: 200, minority_interest: 0, non_operating_assets: 0}
+  g: 0.10
+  payout: 0.85
+  exit: 20
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026 (TTM); Webull total shares 188.6M (class A + B); Webull price"
+  notes: "Lean deep dive 2026-12-21. UFC, WWE, PBR, IMG events. UFC media deal with Paramount from 2026 (7 yrs, ~$7.7B [Reference]); WWE Raw on Netflix. Endeavor/Silver Lake control; UFC fighter antitrust settlement $375M (2024)."
+WMG:
+  name: Warner Music Group Corp.
+  status: watch
+  risk: medium
+  price: 33.34
+  shares: 526
+  oe: 1050
+  oe_note: "[Inference] FY2026 (Sept) operating income $1,177M + catalogue amortisation $283M = $1.46B x (1 - 25%) = $1.10B; capex ~ D&A; trimmed to $1.05B for restructuring that keeps recurring."
+  bs: {short_term_debt: 0, long_term_debt: 4704, lease_liabilities: 0, cash: 589, short_term_investments: 0, operating_cash_needed: 300, minority_interest: 236, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.85
+  exit: 16
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2026; Webull balance sheet 2026-09-30 and total shares 526M (class A + B); Webull price"
+  notes: "Lean deep dive 2026-12-21. Third of three majors (UMG, Sony). Streaming price rises; AI music licensing deals (Suno/Udio 2025). Access Industries (Blavatnik) controls ~98% of votes; catalogue JV with Bain."
+FWONA:
+  name: Formula One Group (Liberty Media)
+  status: watch
+  risk: medium
+  price: 106.96
+  shares: 264
+  oe: 850
+  oe_note: "[Inference] TTM operating income $656M + deal amortisation $322M = $0.98B x (1 - 21%) = $0.77B, + MotoGP (Dorna, bought 2025) growth and Las Vegas GP; OE $0.85B before interest."
+  bs: {short_term_debt: 635, long_term_debt: 4893, lease_liabilities: 0, cash: 1758, short_term_investments: 581, operating_cash_needed: 500, minority_interest: 22, non_operating_assets: 0}
+  g: 0.09
+  payout: 0.8
+  exit: 20
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026 (TTM); Webull price"
+  notes: "Lean deep dive 2026-12-21. Tracking stock for F1 + MotoGP (Liberty Live split off 2025). F1 US TV moves to Apple from 2026 (~$140M/yr [Reference]); team agreement (Concorde) renewed to 2030."
+SIRI:
+  name: Sirius XM Holdings Inc.
+  status: too_hard
+  too_hard_reason: "Shrinking subscribers (self-pay falling) with ~3.5x debt: even at 10x exit the 20%-a-year price is below zero; can not predict 2031 earnings with enough confidence (rule 2)."
+  risk: high
+  price: 32.35
+  shares: 363
+  oe: 1250
+  oe_note: "[Inference] TTM NI $825M + after-tax interest ~$320M + after-tax amortisation ~$95M = $1.24B; satellite capex ~ D&A over the cycle. OE $1.25B before interest."
+  bs: {short_term_debt: 1250, long_term_debt: 8066, lease_liabilities: 0, cash: 210, short_term_investments: 0, operating_cash_needed: 100, minority_interest: 0, non_operating_assets: 400}
+  g: -0.01
+  payout: 0.95
+  exit: 10
+  mos: 0.40
+  source: "Webull balance sheet 2026-09-30; SEC companyfacts 10-Q Q3 2026 (TTM); Webull price"
+  notes: "Lean deep dive 2026-12-21. Self-pay subscribers slowly falling (car radio vs phone apps); Berkshire owns ~37% [Reference]. Debt ~3.5x EBITDA. Side assets $0.4B = about half of $0.84B long-term investments (TODO: check what they are)."
