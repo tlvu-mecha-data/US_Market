@@ -67,4 +67,18 @@ listings (ONEG, BXBL, FBGL, SPHL, LRE, LGPS). Not homebuilders here: IBP (buildi
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
+| MHO | Watch | $101 | [research](MHO/research.md) (2026-12-21: price $112.44, ~17%/yr on normal earnings; net debt ~2% of capital; closest builder to a buy) |
+| GRBK | Watch | $36.48 | [research](GRBK/research.md) (2026-12-21: price $47.52, ~14%/yr; gross margin 28%, 80% of lots owned) |
+| FOR | Watch | $14.77 | [research](FOR/research.md) (2026-12-21: price $19.08, 0.51x book, ~14%/yr; controlled by DHI, which buys ~86% of lots) |
+| MTH | Watch | $38 | [research](MTH/research.md) (2026-12-21: price $54.76, ~13%/yr if margins recover, ~6% if not; 20c fails badly) |
+| TOL | Watch | $94 | [research](TOL/research.md) (2026-12-21: price $128.60, ~12%/yr; luxury, net debt/cap 10.9%) |
+| PHM | Watch | $84 | [research](PHM/research.md) (2026-12-21: price $112.00, ~12%/yr; best margins of the large builders) |
+| NVR | Watch | $3,455 | [research](NVR/research.md) (2026-12-21: price $4,834.72, ~11%/yr; land-light, best business) |
+| DHI | Watch | $86 | [research](DHI/research.md) (2026-12-21: price $128.23, ~10%/yr) |
+| KBH | Watch | $16.56 | [research](KBH/research.md) (2026-12-21: price $37.70, ~10%/yr; GM 16.5%, debt/cap 35.7%, MOS 40%) |
+| CVCO | Watch | $322 | [research](CVCO/research.md) (2026-12-21: price $650.08, ~1%/yr; great factory-built business, 27.5x) |
 | LEN | Watch | $34 | [research](LEN/research.md) (2026-12-21: ROE ~4% FY2026, gross margin 12.2% Q4 vs 21–25% at DHI/PHM/NVR; 20c test fails) |
+
+## 6. Deep dive results (2026-12-21)
+
+All ten picks done, all Watch, none at its buy price yet. Closest: **MHO** (buy $101 vs $112.44, ~17%/yr), then GRBK and FOR (~14%/yr). Best businesses: NVR and CVCO, but neither is cheap. Every builder fails the 20-cent test on this cycle (GRBK and CVCO borderline).
