@@ -1899,3 +1899,18 @@ Format:
   operating, cash ignored. Growth 4% then 3%, payout 65%, exit 10x, MOS 30%. Webull FY2019-26 + Nov 2026 6-K.
 - Review on: FY2027 results (~May 2027), or ADR near $140-160. TODO automotive FCF and capex split from the 20-F.
 - Plain-English doc: https://claude.ai/artifact/8CsmCnbZtNCBmUTG7M9HoC
+
+## 2026-12-21 — PKG (Packaging Corp of America) — Watch at $55.69 (Duet)
+
+- Decision: Watch. Buy price $55.69 (20%-a-year price with a 16x exit; intrinsic $112 less 30% is $78.23). Close $227.71
+  (2026-12-21); ~-3.4%/yr expected (~7.6% if today's ~27x multiple holds).
+- Why: best-run US containerboard/box maker (10 mills, ~5.8M tons, 91 box plants, mostly integrated), operating margin
+  11-17% every year since 2016, ROE 15-38%, never a loss, $6.00 dividend. But it is a commodity with flat box demand,
+  special items (closures, write-offs) every year, heavy capex to stand still, and the 20c test fails over the cycle
+  (~13c per share FY2016-25, ~10c from FY2019, ~19c from the 2020 trough). Greif mills ($1.8B, Sep 2025) bought with debt;
+  debt ~$4.0B (~1.7x normal EBITDA).
+- Method: EV/owner earnings on normal NI ~$870M (FY2026 adjusted ~$965M at high box prices), unlevered OE ~$890M
+  (maintenance capex D&A x 1.1); growth 4% then 3.5%, payout 65%, exit 16x, MOS 30% (medium risk). Numbers from Webull,
+  checked against the FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Note 20 litigation, pension, debt maturities TODO.
+- Review on: FY2026 results (late Jan 2027), or a price near $56-78.
+- Plain-English doc: https://claude.ai/artifact/FVoSu82RurbZeEbXqYnmkV

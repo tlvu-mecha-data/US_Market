@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PKG"
+name: "Packaging Corp of America"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # best-run US containerboard maker, but a commodity cycle with ~$4.0B debt after the Greif mills
+tailwind: headwind         # packaging study 2026-12-21: headwind for containerboard (soft box demand, cost inflation)
+updated: "2026-12-21"
+source: "Webull annual and quarterly statements FY2016-Q3 2026; checked against PKG FY2025 10-K (segments, Greif deal $1.8B Sep 2 2025, 5.8M tons, 10 mills, 91 box plants, special items $151M pre-tax / $114M after tax, 2026 capex plan $800-870M, buyback authorization $283M) and Q3 2026 10-Q (debt $3,992.9M face, cash $534.6M, leases $431.7M, special items, shares 89.09M at Oct 30 2026), sec.gov archive via stored copy; Q3 2026 call summary (Benzinga via Webull); Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). other_adjustments: 2025 is the company's after-tax special items ($114M); other years are Webull's unusual-expense line x (1 - 24% tax) [Inference], and 2017 also removes the $122M tax-reform gain. Normal earnings in assumptions, not the tool's history average."
+
+market:
+  price: 227.71            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 89.1   # 89.09M outstanding Oct 30 2026 (10-Q cover); diluted average Q3 2026 89.0M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2.4
+  long_term_debt: 3972.8   # face $3,992.9M (10-Q); $3.0B fixed senior notes + $1.0B floating term loans
+  lease_liabilities: 431.7 # operating leases (10-Q)
+  cash: 534.6
+  short_term_investments: 150.3
+  operating_cash_needed: 200   # ~2% of ~$10B sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 5779.0, net_income: 449.6, dividends: 216.1, buybacks_net: 100.3, equity_end: 1759.8, d_and_a: 358.0, capex: 284.7, sbc: 0, interest_expense: 91.8, other_adjustments: 20}
+  - {year: 2017, revenue: 6444.9, net_income: 668.6, dividends: 237.6, buybacks_net: 0, equity_end: 2182.6, d_and_a: 391.4, capex: 350.8, sbc: 0, interest_expense: 102.6, other_adjustments: -111}
+  - {year: 2018, revenue: 7014.6, net_income: 738.0, dividends: 268.1, buybacks_net: 0, equity_end: 2672.4, d_and_a: 410.9, capex: 555.9, sbc: 0, interest_expense: 91.9, other_adjustments: 26}
+  - {year: 2019, revenue: 6964.3, net_income: 696.4, dividends: 298.7, buybacks_net: 0, equity_end: 3071.0, d_and_a: 387.5, capex: 403.3, sbc: 0, interest_expense: 123.7, other_adjustments: 20}
+  - {year: 2020, revenue: 6658.2, net_income: 461.0, dividends: 299.6, buybacks_net: 0, equity_end: 3246.3, d_and_a: 409.9, capex: 427.6, sbc: 0, interest_expense: 93.5, other_adjustments: 89}
+  - {year: 2021, revenue: 7730.3, net_income: 841.1, dividends: 379.8, buybacks_net: 193.0, equity_end: 3607.2, d_and_a: 417.5, capex: 606.9, sbc: 0, interest_expense: 93.5, other_adjustments: 77}
+  - {year: 2022, revenue: 8478.0, net_income: 1029.8, dividends: 420.3, buybacks_net: 522.6, equity_end: 3667.1, d_and_a: 456.8, capex: 830.4, sbc: 0, interest_expense: 70.4, other_adjustments: 39}
+  - {year: 2023, revenue: 7802.4, net_income: 765.2, dividends: 448.9, buybacks_net: 41.5, equity_end: 3997.3, d_and_a: 517.7, capex: 472.3, sbc: 0, interest_expense: 53.3, other_adjustments: 31}
+  - {year: 2024, revenue: 8383.3, net_income: 805.1, dividends: 448.8, buybacks_net: 0, equity_end: 4404.0, d_and_a: 525.6, capex: 671.6, sbc: 0, interest_expense: 41.4, other_adjustments: 37}
+  - {year: 2025, revenue: 8989.3, net_income: 774.1, dividends: 449.6, buybacks_net: 153.0, equity_end: 4598.0, d_and_a: 652.8, capex: 831.3, sbc: 0, interest_expense: 79.1, other_adjustments: 114}
+
+assumptions:
+  normalized_owner_earnings: 890   # UNLEVERED. Normal NI ~$870M (~$9.75/share): FY2026 adjusted ~$965M at today's high
+                                   # box prices with soft volume (9M GAAP $625M + ~$92M after-tax special items + Q4 guide
+                                   # $2.81/share); pre-Greif adjusted NI averaged ~$820M 2019-25, Greif's ~800k tons add
+                                   # ~$80M at half PKG's margin, less ~$35M of the mill-closure/write-off charges PKG books
+                                   # almost every year. OE = $870M + D&A ~$700M - maintenance capex ~$770M (D&A x 1.1;
+                                   # 2026 capex plan $800-870M includes energy and mill projects for 2028) - working capital
+                                   # ~$10M = ~$790M levered, + after-tax interest ~$100M (net interest ~$130M) = ~$890M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Guess] sales +5%/yr 2016-25 incl. deals and price; NI +6%/yr; box demand ~flat to +1%,
+                                   # plus price and Greif mill upgrades
+  growth_6_10: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.65               # dividend $6.00/share (~$535M) + small buybacks of ~$870M normal profit
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] P/E 12-20x over the past decade; 27x EV/OE today
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:
