@@ -1884,3 +1884,37 @@ Format:
 
 - Decision: Watch BRK-B 577.74→275 (P/B model, 10% through-cycle ROE, ~6.6%/yr expected) and L 103.92→54 (~5.9%/yr). IEP Too hard.
 - Note: BRK-B price from Yahoo (Webull has no BRK-B symbol); B-equivalent share count is a [Reference] figure, TODO check 10-Q.
+## 2026-12-21 — MAR (Marriott): Watch, buy price $127 (Duet)
+
+- Decision: Watch. Intrinsic $182 (10% discount, 8%/5%/2.5% growth); 30% margin of safety (medium risk) → $127; 20%/yr price with 22x exit $154. Price $401.12 (close 2026-12-21), ~35x unlevered owner earnings (~$3.45B), ~2%/yr expected (~10% if the multiple holds).
+- Quality: equity negative, ROE not meaningful; return on assets ~10%, ROIC ~29%. 20c test fails: ~19c per share 2019-25, ~11c counting the extra ~$6.1B of debt spent on buybacks.
+- Why not now: price needs to fall ~68%; hotel fees are cyclical (2020 loss); $16.8B debt; buybacks at 25-40x earnings.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/MAR/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — TM (Toyota Motor) — Watch at $137.61 per ADR (Duet)
+
+- Decision: Watch. Buy price $137.61/ADR (20%-a-year price with a 10x exit; intrinsic $279 less 30% is $195). Price $217.56
+  (2026-12-21); ~8%/yr expected (~13% if today's ~11x holds).
+- Why: best mass carmaker (lowest cost, hybrids, no EV write-offs), ~11x normal earnings, large cash, rising payouts (DPS JPY 100,
+  buybacks up to JPY 1.3T). But ROE ~12.7%, profit swings with the yen and car cycle, US tariffs; 20c test fails (13-19c per share,
+  14c company level), much of the FY2019-25 rise was the weak yen.
+- Method: levered owner earnings (~JPY 3.6T normalised net income = $22.9B at 157) vs market cap; financial-services debt treated as
+  operating, cash ignored. Growth 4% then 3%, payout 65%, exit 10x, MOS 30%. Webull FY2019-26 + Nov 2026 6-K.
+- Review on: FY2027 results (~May 2027), or ADR near $140-160. TODO automotive FCF and capex split from the 20-F.
+- Plain-English doc: https://claude.ai/artifact/8CsmCnbZtNCBmUTG7M9HoC
+
+## 2026-12-21 — PKG (Packaging Corp of America) — Watch at $55.69 (Duet)
+
+- Decision: Watch. Buy price $55.69 (20%-a-year price with a 16x exit; intrinsic $112 less 30% is $78.23). Close $227.71
+  (2026-12-21); ~-3.4%/yr expected (~7.6% if today's ~27x multiple holds).
+- Why: best-run US containerboard/box maker (10 mills, ~5.8M tons, 91 box plants, mostly integrated), operating margin
+  11-17% every year since 2016, ROE 15-38%, never a loss, $6.00 dividend. But it is a commodity with flat box demand,
+  special items (closures, write-offs) every year, heavy capex to stand still, and the 20c test fails over the cycle
+  (~13c per share FY2016-25, ~10c from FY2019, ~19c from the 2020 trough). Greif mills ($1.8B, Sep 2025) bought with debt;
+  debt ~$4.0B (~1.7x normal EBITDA).
+- Method: EV/owner earnings on normal NI ~$870M (FY2026 adjusted ~$965M at high box prices), unlevered OE ~$890M
+  (maintenance capex D&A x 1.1); growth 4% then 3.5%, payout 65%, exit 16x, MOS 30% (medium risk). Numbers from Webull,
+  checked against the FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Note 20 litigation, pension, debt maturities TODO.
+- Review on: FY2026 results (late Jan 2027), or a price near $56-78.
+- Plain-English doc: https://claude.ai/artifact/FVoSu82RurbZeEbXqYnmkV

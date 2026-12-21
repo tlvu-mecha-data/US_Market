@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: market and assumptions in USD millions and USD per ADR (1 ADR = 10 ordinary shares). history: JPY billions (ratios only).
+
+ticker: "TM"
+name: "Toyota Motor Corporation"
+industry: "autos"
+type: operating            # valued on LEVERED owner earnings vs market cap: Toyota Financial Services debt is operating (funds car loans and leases), so debt and cash are set to 0 below
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical carmaker with yen swings and US tariffs, but lowest-cost producer, strong balance sheet in autos; MOS 30%
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 March; IFRS from FY2021); H1 FY2027 results and FY2027 forecast from Toyota's 6-K ex. 99.3 (Nov 2026). SEC EDGAR companyfacts not used (foreign filer)."
+notes: "Deep dive 2026-12-21 (Duet). FY2026 (Mar 2026): revenue JPY 50.68T, op. income 3.77T, net income 3.85T, EPS JPY 295. H1 FY2027: revenue 26.96T, op. income 2.19T, net income 2.24T (vs 1.77T). FY2027 forecast: revenue 53.5T, op. income 3.9T, net income 3.57T, USD/JPY 157, DPS JPY 100, buybacks up to JPY 1.3T, 1.2B treasury shares cancelled. Toyota Industries privatization: Toyota bought back its own shares held by Toyota Industries (JPY 3.66T per the release). Shares: 13.03B at Mar 2026; Webull 11.73B now (1,173M ADR equivalents)."
+
+market:
+  price: 217.56            # USD per ADR, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 1173   # ADR equivalents (11.73B ordinary shares / 10) [Fact: Webull total_shares]
+
+balance_sheet:
+  period: "FY2026 (31 Mar 2026); debt treated as operating (financial services)"
+  short_term_debt: 0
+  long_term_debt: 0        # total debt JPY 43.2T is mostly Toyota Financial Services funding of JPY 43T of finance receivables
+  lease_liabilities: 0
+  cash: 0                  # cash + short-term investments JPY 16.6T and long-term investments JPY 16.5T ignored (conservative)
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: JPY billions, Webull annual (fiscal year ending March). net_income = attributable to Toyota. dividends and buybacks_net from cash flow.
+history:
+  - {year: 2020, revenue: 29867, net_income: 2036, dividends: 619, buybacks_net: 476, equity_end: 20619, d_and_a: 1595, capex: 3747, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 27215, net_income: 2245, dividends: 626, buybacks_net: -200, equity_end: 23405, d_and_a: 1644, capex: 3768, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 31380, net_income: 2850, dividends: 710, buybacks_net: 405, equity_end: 26246, d_and_a: 1822, capex: 3830, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 37154, net_income: 2451, dividends: 728, buybacks_net: 431, equity_end: 28339, d_and_a: 2040, capex: 3706, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 45095, net_income: 4945, dividends: 880, buybacks_net: 231, equity_end: 34221, d_and_a: 2087, capex: 5048, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 48037, net_income: 4765, dividends: 1132, buybacks_net: 1179, equity_end: 35925, d_and_a: 2251, capex: 5258, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 50685, net_income: 3848, dividends: 1239, buybacks_net: 40, equity_end: 39919, d_and_a: 2393, capex: 5293, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 22900   # USD millions, LEVERED. ~JPY 3.6T normalised net income (FY2022-FY2027E average JPY 3.74T, trimmed for
+                                     # the weak-yen boost in FY2024-25) / 157 JPY per USD. Capex (gross JPY 5.3T) includes vehicles leased
+                                     # out by financial services; maintenance taken as ~D&A. See research.md §6.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] volumes ~flat to +1%, price/mix and cost cuts, buybacks; yen a two-way risk
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.65               # [Fact-based] dividends ~JPY 1.2T + buybacks ~JPY 1.0-1.3T a year vs ~JPY 3.6T earnings
+  holding_years: 5
+  exit_ev_oe: 10                   # [Inference] Toyota has traded at ~8-12x earnings for decades
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
