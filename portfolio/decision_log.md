@@ -1918,3 +1918,10 @@ Format:
   checked against the FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Note 20 litigation, pension, debt maturities TODO.
 - Review on: FY2026 results (late Jan 2027), or a price near $56-78.
 - Plain-English doc: https://claude.ai/artifact/FVoSu82RurbZeEbXqYnmkV
+
+## 2026-12-21 — Media and entertainment: 9 Watch, SIRI and LYV Too hard (US_Market, queue row 68f)
+- Study: `industries/media_entertainment/_industry.md` (headwind for the group; winners are scale streaming, live sports rights, catalogues).
+- Watch (price 2026-12-21 → buy): NFLX 63.07→47.89 (~14%/yr, closest), OMC 87.50→34.86, WMG 33.34→14.27, DIS 130.73→58.18,
+  NWSA 26.42→13.70, FOXA 71.76→35.09, TKO 220.40→81.15, FWONA 106.96→35.50, NYT 77.05→35.38.
+- Too hard: SIRI (shrinking with debt; 20%-a-year price below zero), LYV (monopoly verdict, remedies pending).
+- Review on: FY2026 10-Ks (Feb-Mar 2027); NFLX if price nears $48.
