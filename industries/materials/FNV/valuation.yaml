@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "FNV"
+name: "Franco-Nevada Corporation"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # rides gold (and some oil & gas) prices; Cobre Panama mine shut by Panama in 2023 [Reference]
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Royalty and streaming company, no debt. 2023 loss = ~$1.17B write-down of the Cobre Panama stream [Fact: Webull unusual items; Reference for cause]. 'Capex' = new royalties/streams bought ($2.2B in 2025). Equity_end = book value per share x approx. shares [Inference]. Long-term investments $1.44B (equity stakes) treated as non-operating."
+
+market:
+  price: 251.72             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 192.9   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1232
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 1444
+
+history:
+  - {year: 2016, revenue: 610, net_income: 122, dividends: 118, buybacks_net: -900, equity_end: 4135, d_and_a: 274, capex: 747, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 675, net_income: 202, dividends: 126, buybacks_net: -367, equity_end: 4695, d_and_a: 273, capex: 501, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 653, net_income: 141, dividends: 136, buybacks_net: -4, equity_end: 4625, d_and_a: 248, capex: 990, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 844, net_income: 344, dividends: 138, buybacks_net: -149, equity_end: 5052, d_and_a: 263, capex: 445, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1020, net_income: 326, dividends: 155, buybacks_net: -143, equity_end: 5445, d_and_a: 241, capex: 313, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1300, net_income: 734, dividends: 180, buybacks_net: 0, equity_end: 6027, d_and_a: 300, capex: 761, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1316, net_income: 701, dividends: 198, buybacks_net: -10, equity_end: 6417, d_and_a: 286, capex: 142, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1219, net_income: -466, dividends: 233, buybacks_net: -3, equity_end: 5764, d_and_a: 273, capex: 522, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1114, net_income: 552, dividends: 242, buybacks_net: -3, equity_end: 5972, d_and_a: 225, capex: 408, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1823, net_income: 1112, dividends: 275, buybacks_net: -8, equity_end: 7635, d_and_a: 307, capex: 2197, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050 # UNLEVERED, mid-cycle (~$2,800 gold) [Guess on price]: 2025 CFO $1.49B - depletion $0.31B = $1.19B at ~$3,400 gold;
+                                  # ~20% lower prices take ~$0.29B off after tax -> ~$0.9B; + ~$0.15B from the $2.2B of royalties bought in
+                                  # 2025 [Inference] -> ~$1.05B. TTM to Q3 2026 at record prices: CFO $1.86B - depletion $0.33B = $1.53B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 20                  # [Guess] same as WPM
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
