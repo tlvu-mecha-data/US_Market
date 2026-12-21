@@ -1,0 +1,156 @@
+# Pharma and biotech deep dives, 2026-12-21 (US_Market). OE = owner earnings BEFORE interest:
+# company 2026 adjusted (non-GAAP) net income, which leaves out deal amortisation and bought-in R&D charges,
+# + after-tax interest, - a recurring allowance for buying pipeline (a third of the 10-year average of acquisitions
+# and acquired R&D, from SEC data), and for Merck a haircut for Keytruda's 2028 US patent expiry.
+# Adjusted EPS figures are [Reference] from company 2026 guidance as remembered (Jan-Feb 2026 8-Ks); TODO: check each
+# against the FY2026 8-K (late Jan-Feb 2027). Prices: Webull close 2026-12-18. Balance sheet: 10-Q Q3 2026 (SEC companyfacts).
+JNJ:
+  name: Johnson & Johnson
+  status: watch
+  risk: medium
+  price: 254.11
+  shares: 2448.6
+  oe: 25100
+  oe_note: "[Inference] 2026 adjusted EPS ~$11.5 [Reference, guidance] x 2,430M = $27.9B + after-tax interest $0.8B - deal allowance $3.6B (10-yr avg acquisitions $10.4B/yr / 3) = $25.1B."
+  bs: {short_term_debt: 8852, long_term_debt: 41299, lease_liabilities: 0, cash: 16910, short_term_investments: 318, operating_cash_needed: 5000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.85
+  exit: 15
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; long-term debt $35.8B + talc accrual $5.5B (LossContingencyAccrualAtCarryingValue, 2026-09-27) counted as debt; Webull price"
+  notes: "Lean deep dive 2026-12-21. Half medtech, half drugs; Stelara biosimilars absorbed in 2025; Darzalex patent ~2029 (subQ later)."
+LLY:
+  name: Eli Lilly and Company
+  status: watch
+  risk: high
+  price: 1315.00
+  shares: 893.4
+  oe: 30300
+  oe_note: "[Inference] 2026 non-GAAP EPS ~$34 [Reference, guidance $33.50-35.00] x 900M = $30.6B + after-tax interest $1.2B - deal allowance $1.5B = $30.3B. Plant capex far above D&A treated as growth (new GLP-1 capacity)."
+  bs: {short_term_debt: 2517, long_term_debt: 46986, lease_liabilities: 0, cash: 4885, short_term_investments: 0, operating_cash_needed: 3000, minority_interest: 58, non_operating_assets: 4013}
+  g: 0.15
+  payout: 0.6
+  exit: 18
+  mos: 0.35
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (TTM revenue $72.0B, NI $21.5B); Webull price"
+  notes: "Lean deep dive 2026-12-21. GLP-1 (Mounjaro, Zepbound, oral orforglipron); price cuts under the 2025 White House deal; Novo and others compete."
+MRK:
+  name: Merck & Co., Inc.
+  status: watch
+  risk: high
+  price: 136.02
+  shares: 2478.0
+  oe: 15300
+  oe_note: "[Inference] 2026 non-GAAP EPS ex the Cidara bought-in R&D charge ~$8.7 [Reference] x 2,490M = $21.7B, x 0.75 for Keytruda's 2028 US patent expiry (~45-50% of sales; subcutaneous Keytruda keeps part) = $16.3B + after-tax interest $1.0B - deal allowance $2.0B = $15.3B."
+  bs: {short_term_debt: 4088, long_term_debt: 49689, lease_liabilities: 0, cash: 9550, short_term_investments: 0, operating_cash_needed: 4000, minority_interest: 53, non_operating_assets: 1603}
+  g: 0.03
+  payout: 0.85
+  exit: 12
+  mos: 0.40
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-21. Keytruda cliff 2028; Verona (2025) and Cidara (2026) bought to fill it; Gardasil China slump."
+ABBV:
+  name: AbbVie Inc.
+  status: watch
+  risk: medium
+  price: 285.17
+  shares: 1772.0
+  oe: 26100
+  oe_note: "[Inference] 2026 adjusted EPS ~$14.5 [Reference, guidance] x 1,773M = $25.7B + after-tax interest $2.4B - deal allowance $2.0B (10-yr avg $5.9B/yr / 3) = $26.1B."
+  bs: {short_term_debt: 8673, long_term_debt: 72230, lease_liabilities: 0, cash: 10774, short_term_investments: 0, operating_cash_needed: 4000, minority_interest: 45, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.85
+  exit: 14
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-Q Q3 2026 (LongTermDebtAndCapitalLeaseObligations $72.2B + current $8.7B; TODO: check total debt in the 10-Q, looks high vs ~$67B end 2025); Webull price"
+  notes: "Lean deep dive 2026-12-21. Humira cliff done; Skyrizi and Rinvoq growing; negative equity from buybacks/Allergan."
+AMGN:
+  name: Amgen Inc.
+  status: watch
+  risk: medium
+  price: 475.54
+  shares: 546.0
+  oe: 12400
+  oe_note: "[Inference] 2026 non-GAAP EPS ~$22.3 [Reference, guidance $21.60-23.00] x 546M = $12.2B + after-tax interest $2.2B - stock pay $0.4B (excluded from non-GAAP) - deal allowance $1.6B = $12.4B."
+  bs: {short_term_debt: 2398, long_term_debt: 51609, lease_liabilities: 0, cash: 13190, short_term_investments: 0, operating_cash_needed: 3000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.04
+  payout: 0.9
+  exit: 13
+  mos: 0.35
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-21. Prolia/Xgeva biosimilars from 2025, Enbrel Medicare price 2026; MariTide (obesity) is the option."
+GILD:
+  name: Gilead Sciences, Inc.
+  status: watch
+  risk: medium
+  price: 156.56
+  shares: 1251.0
+  oe: 9500
+  oe_note: "[Inference] 2026 non-GAAP EPS ~$8.6 [Reference, guidance before deal charges] x 1,255M = $10.8B + after-tax interest $0.8B - deal allowance $2.1B (10-yr avg deals $6.3B/yr / 3) = $9.5B. 2026 GAAP loss from ~$11.5B bought-in R&D (Bloomberg, May 2026) left out as a one-off but counted in the allowance."
+  bs: {short_term_debt: 2416, long_term_debt: 23815, lease_liabilities: 0, cash: 6437, short_term_investments: 0, operating_cash_needed: 3000, minority_interest: 0, non_operating_assets: 0}
+  g: 0.05
+  payout: 0.9
+  exit: 13
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (cash incl. restricted $6.4B; LongTermDebt $26.2B); Webull price"
+  notes: "Lean deep dive 2026-12-21. HIV (Biktarvy to ~2033, lenacapavir twice-yearly PrEP) is the core."
+VRTX:
+  name: Vertex Pharmaceuticals Incorporated
+  status: watch
+  risk: medium
+  price: 524.96
+  shares: 255.2
+  oe: 3900
+  oe_note: "[Inference] 2026 revenue ~$13.0B, non-GAAP operating profit ~$6.2B [Reference, from guidance ranges] - stock pay $0.67B = $5.5B x 0.79 = $4.4B - deal allowance $0.5B (Alpine $4.9B in 2024) = $3.9B; interest income on cash left out."
+  bs: {short_term_debt: 1000, long_term_debt: 3497, lease_liabilities: 0, cash: 4979, short_term_investments: 1324, operating_cash_needed: 1500, minority_interest: 0, non_operating_assets: 3518}
+  g: 0.09
+  payout: 0.8
+  exit: 20
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (debt = finance leases); Webull price"
+  notes: "Lean deep dive 2026-12-21. Cystic fibrosis near-monopoly; Casgevy, Journavx (pain) and kidney drugs are the growth options."
+ZTS:
+  name: Zoetis Inc.
+  status: watch
+  risk: medium
+  price: 80.33
+  shares: 411.6
+  oe: 2700
+  oe_note: "[Inference] 2026 adjusted EPS ~$6.1 [Reference, guidance cut May 2026] x 425M = $2.6B + after-tax interest $0.18B - deal allowance $0.07B = $2.7B."
+  bs: {short_term_debt: 750, long_term_debt: 8299, lease_liabilities: 0, cash: 1333, short_term_investments: 200, operating_cash_needed: 700, minority_interest: 0, non_operating_assets: 0}
+  g: 0.06
+  payout: 0.9
+  exit: 18
+  mos: 0.30
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (TTM revenue $9.4B, NI $2.5B); Webull price"
+  notes: "Lean deep dive 2026-12-21. Animal health leader (no Medicare pricing law); stock -38% from 52-week high on fewer vet visits and Librela/Simparica worries."
+IDXX:
+  name: IDEXX Laboratories, Inc.
+  status: watch
+  risk: low
+  price: 710.73
+  shares: 79.0
+  oe: 1190
+  oe_note: "[Inference] 2026 EPS ~$14.6 [Reference, guidance] x 79.5M = $1.16B + after-tax interest $0.03B = $1.19B; capex ~ D&A."
+  bs: {short_term_debt: 75, long_term_debt: 300, lease_liabilities: 0, cash: 198, short_term_investments: 0, operating_cash_needed: 150, minority_interest: 0, non_operating_assets: 0}
+  g: 0.09
+  payout: 0.95
+  exit: 25
+  mos: 0.25
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (TTM revenue $4.4B, op income $1.4B); TODO: check commercial paper/revolver in the 10-Q; Webull price"
+  notes: "Lean deep dive 2026-12-21. Vet diagnostics razor-blade model (instruments + recurring tests)."
+UTHR:
+  name: United Therapeutics Corporation
+  status: watch
+  risk: high
+  price: 561.23
+  shares: 45.3
+  oe: 1145
+  oe_note: "[Inference] TTM Q3 2026 net income $1,255M - after-tax interest on ~$3.5B cash ($110M) = $1,145M. Capex $562M vs D&A $96M is organ-manufacturing growth spend, not deducted."
+  bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 1189, short_term_investments: 879, operating_cash_needed: 300, minority_interest: 0, non_operating_assets: 1468}
+  g: 0.06
+  payout: 0.9
+  exit: 14
+  mos: 0.35
+  source: "SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026; Webull price"
+  notes: "Lean deep dive 2026-12-21. Pulmonary hypertension (Tyvaso DPI, Orenitram); Liquidia's Yutrepia competes; public benefit corporation."
