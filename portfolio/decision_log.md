@@ -1773,3 +1773,19 @@ Format:
   FY2025 and Q3 2026 releases (8-K ex 99.1, sec.gov) and the Q3 2026 10-Q. 10-K legal, debt terms, end-market mix TODO.
 - Review on: FY2026 results (~mid-Feb 2027), or a price near $45-60.
 - Plain-English doc: https://claude.ai/artifact/1CUzqoUhsQBsriqNDuQEXe
+
+## 2026-12-21 — BCPC (Balchem) — Watch at $72.75 (Duet)
+
+- Decision: Watch. Buy price $72.75 (20%-a-year price with a 22x exit; intrinsic $112 less 30% is $78). Close $162.51
+  (2026-12-18); ~5.4%/yr expected (~10-11% if today's ~27x multiple holds).
+- Why: specialty nutrients (choline, chelated minerals, dairy-feed encapsulates; ~73% of profit in human nutrition), rising
+  margins (gross 32% to 36%), never a loss, low debt until Dec 2026. But ROE stays 11.5-13.5% on start equity because
+  deals are bought at full prices; 20c test fails (~15c per share 2020-25, 19c tool, ~18c on capital). Dec 2026: Innophos
+  nutraceuticals $200M (closed) + Everwell Health $725M (+ up to $85M earnout, close by end 2026) at ~15.4x EBITDA, debt to
+  ~2.6x EBITDA.
+- Method: EV/owner earnings, pro forma for both deals (~$228M unlevered); growth 8% then 6%, payout 40%, exit 22x, MOS 30%
+  (medium risk). Numbers from Webull, checked against the Q3 2026 release and the Dec 1 2026 deal release (8-K, sec.gov).
+  10-K risk/legal sections (ethylene oxide), Everwell sales, term loan size TODO.
+- Review on: FY2026 results and 2027 outlook (late Feb 2027), Everwell's first quarters, or a price near $75-100.
+- Plain-English doc: https://claude.ai/artifact/VVFBy7RNp96VL6s7hQWMtm
+
