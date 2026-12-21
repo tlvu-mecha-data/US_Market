@@ -133,6 +133,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FTDR](../industries/business_services/FTDR/research.md) | business_services | neutral | $88.46 | 2026-12-21 | $65.17 | **$39.50** | 124.0% above | 3.0% | 1027.3% | 52.0% | EV/OE 20.7x | 2026-12-21 |
 |  | [BROS](../industries/restaurants_leisure/BROS/research.md) | restaurants_leisure | neutral | $32.51 | 2026-12-17 | $26.30 | **$14.51** | 124.0% above | 3.9% | 9.3% | — | EV/OE 41.6x | 2026-12-18 |
 |  | [VRTX](../industries/pharma_biotech/VRTX/research.md) | pharma_biotech | neutral | $524.96 | 2026-12-18 | $333.26 | **$233.28** | 125.0% above | 1.6% | 21.4% | 14.7% | EV/OE 33.4x | 2026-12-21 |
+|  | [DRI](../industries/restaurants_leisure/DRI/research.md) | restaurants_leisure | neutral | $245.37 | 2026-12-18 | $174.23 | **$108.93** | 125.3% above | 3.8% | 44.8% | — | EV/OE 23.4x | 2026-12-21 |
 |  | [GRMN](../industries/tech_hardware/GRMN/research.md) | tech_hardware | neutral | $273.16 | 2026-12-17 | $166.41 | **$121.22** | 125.3% above | -1.0% | 19.5% | 22.4% | EV/OE 31.6x | 2026-12-18 |
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [WCC](../industries/business_services/WCC/research.md) | business_services | neutral | $320.06 | 2026-12-18 | $321.99 | **$140.82** | 127.3% above | 6.7% | 17.3% | 30.2% | EV/OE 18.5x | 2026-12-21 |

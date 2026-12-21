@@ -1,0 +1,69 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DRI"
+name: "Darden Restaurants, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # company-owned sit-down chains (2,233 restaurants at Q2 FY2027: Olive Garden 953, LongHorn 624, Cheddar's,
+                           # Chuy's, Yard House, Ruth's Chris, Capital Grille, Seasons 52, Eddie V's); casual dining is mature and
+                           # tied to the consumer; debt ~$2.6B notes/CP + ~$1.76B finance leases; investment-grade (BBB/Baa2)
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 and quarters to Q2 FY2027 (data.sec.gov blocked); Q1 FY2027 10-Q (company IR PDF): restaurant counts, segment profit, debt, leases, buyback authorization, SBC, legal; Q2 FY2027 results and guide via StockAnalysis/Finviz coverage [Reference]; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends late May (FY2026 = year to 31 May 2026, 53 weeks). Operating leases treated as rent; finance leases counted as debt. FY2020 is the COVID year (net loss after impairments); the 20-cent test starts from FY2019. Ruth's Chris (~$715m, FY2024) and Chuy's (~$605m, FY2025) bought with debt."
+
+market:
+  price: 245.37            # close 2026-12-18 (Webull pre_close on 12-21; intraday $242.60)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 113.6  # Q2 FY2027 diluted average (Webull)
+
+balance_sheet:
+  period: "Q2 FY2027 (29 Nov 2026)"
+  short_term_debt: 1390.9  # $500m 3.85% notes due May 2027 + $400m 4.35% due Oct 2027 + commercial paper (Webull Q2; 10-Q Q1)
+  long_term_debt: 1236.0
+  lease_liabilities: 1760  # finance leases (~$1,760m at Q1 FY2027 per 10-Q); operating leases (~$4.2B) treated as rent
+  cash: 199.7
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income incl. discontinued items (small). buybacks_net positive = shares bought back.
+history:
+  - {year: 2017, revenue: 7170.2, net_income: 479.1, dividends: 279.1, buybacks_net: 117.1, equity_end: 2101.7, d_and_a: 272.9, capex: 318.3, sbc: , interest_expense: 40.2, other_adjustments: 0}
+  - {year: 2018, revenue: 8080.1, net_income: 596.0, dividends: 313.5, buybacks_net: 197.0, equity_end: 2194.8, d_and_a: 313.1, capex: 418.8, sbc: , interest_expense: 161.1, other_adjustments: 0}
+  - {year: 2019, revenue: 8510.4, net_income: 713.4, dividends: 370.8, buybacks_net: 148.2, equity_end: 2392.6, d_and_a: 336.7, capex: 477.9, sbc: , interest_expense: 50.2, other_adjustments: 0}
+  - {year: 2020, revenue: 7806.9, net_income: -52.4, dividends: 322.3, buybacks_net: -195.6, equity_end: 2331.2, d_and_a: 355.9, capex: 484.5, sbc: , interest_expense: 57.3, other_adjustments: 0}
+  - {year: 2021, revenue: 7196.1, net_income: 629.3, dividends: 202.6, buybacks_net: -0.8, equity_end: 2813.1, d_and_a: 350.9, capex: 270.3, sbc: , interest_expense: 63.5, other_adjustments: 0}
+  - {year: 2022, revenue: 9630.0, net_income: 952.8, dividends: 563.0, buybacks_net: 1031.1, equity_end: 2198.2, d_and_a: 368.4, capex: 402.5, sbc: , interest_expense: 68.7, other_adjustments: 0}
+  - {year: 2023, revenue: 10487.8, net_income: 981.9, dividends: 589.8, buybacks_net: 423.3, equity_end: 2201.5, d_and_a: 387.8, capex: 594.3, sbc: , interest_expense: 81.3, other_adjustments: 0}
+  - {year: 2024, revenue: 11390.0, net_income: 1027.6, dividends: 628.4, buybacks_net: 410.3, equity_end: 2242.5, d_and_a: 459.9, capex: 628.3, sbc: , interest_expense: 138.7, other_adjustments: 0}
+  - {year: 2025, revenue: 12076.7, net_income: 1049.6, dividends: 658.5, buybacks_net: 362.6, equity_end: 2311.3, d_and_a: 516.1, capex: 671.9, sbc: , interest_expense: 175.1, other_adjustments: 0}
+  - {year: 2026, revenue: 13210.9, net_income: 1206.7, dividends: 693.0, buybacks_net: 646.7, equity_end: 2207.5, d_and_a: 561.1, capex: 760.4, sbc: 105, interest_expense: 194.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1375 # UNLEVERED. TTM to Q2 FY2027: net income from continuing ops $1,203.5m + D&A $577.9m -
+                                  # maintenance capex taken as 1.0x D&A ($578m; total capex $763m, the rest builds ~65 new
+                                  # restaurants a year) + after-tax interest $201.7m x (1-14%) = $173m -> ~$1,377m. SBC (~$105m incl.
+                                  # cash-settled units) already in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.14
+  growth_1_5: 0.06                # [Inference] FY2027 guide: sales ~$13.75B (+4% on a 52-week basis), comps ~3.5%, ~60-65 openings
+                                  # (~2.5-3% unit growth); revenue +7.1%/yr FY2017-26 incl. Cheddar's, Ruth's Chris, Chuy's purchases.
+                                  # Operating profit +9.2%/yr FY2019-26. Organic ~5-6% ahead.
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85              # growth capex ~$185m/yr above D&A; the rest goes to dividends (~$730m) and buybacks
+  holding_years: 5
+  exit_ev_oe: 17                  # [Guess] mature casual dining operator; below today's ~23x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

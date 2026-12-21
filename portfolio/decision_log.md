@@ -1816,3 +1816,11 @@ Format:
 - Retained earnings test fails on all capital: ~15c after tax 2019 → TTM Q3 2026 (per share 22c, carried by debt rising $238M → $840M).
 - Issues: debt-funded roll-up, energy cycle (2020 loss), 2023 material weaknesses and earlier restatement, founder CEO since 1996, record margins.
 - Numbers: Webull, checked against the Q3 2026 release. Write-up `industries/business_services/DXPE/research.md`; Claude Doc https://claude.ai/artifact/UYUv3Y3uBjavS1X5PiXax2.
+## 2026-12-21 — DRI (Darden Restaurants): Watch, buy price $109 (Duet)
+
+- Decision: Watch. Intrinsic $174, after 30% MOS $122, highest price for 20%/yr $109 vs close $245.37 (12-18); ~3.8%/yr expected.
+- Business: ~2,233 company-owned sit-down restaurants (Olive Garden 953, LongHorn 624, fine dining, Cheddar's, Chuy's, Yard House). Segment margins 13-20%; restaurant-level EBITDA 19.0% in Q2 FY2027.
+- Quality: ROE ~45% (flattered by buybacks/debt); ~24% after tax on all capital. 20c test passes per share (~25-30c FY2019-26), borderline on new capital (~20c after tax; Ruth's Chris and Chuy's bought with debt).
+- Valuation: unlevered owner earnings ~$1,375m (TTM NI $1,204m + after-tax interest; maintenance capex = D&A); EV $32.2B incl. $1.76B finance leases, 23.4x. Growth 6% / 4.5% / 3%, exit 17x, payout 85%.
+- Issues: mature casual dining, produce/delivery cost overrun in Q2 FY2027, LongHorn comps slowing (9.5% → 3.0%), $900m notes due 2027, Uber Eats exclusive deal.
+- Numbers: Webull, checked against the Q1 FY2027 10-Q; Q2 FY2027 from news coverage [Reference]. Write-up `industries/restaurants_leisure/DRI/research.md`; Claude Doc https://claude.ai/artifact/TR8qp7DTBNtaRtKE9nQTJf. Review on Q3 FY2027 results (late March 2027).
