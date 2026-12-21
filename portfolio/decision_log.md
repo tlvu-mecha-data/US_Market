@@ -1742,8 +1742,8 @@ Format:
 
 ## 2026-12-21 — Apparel, footwear and luxury — industry study + 8 deep dives (US_Market workspace)
 
-- Decision: all Watch. Buy prices (close 2026-12-18 → buy): LULU 90.66→114 (**below buy price**, ~30%/yr on a 17% normal margin;
-  needs a check of the brand decline before any buy), DECK 75.70→73 (~19%/yr), NKE 31.75→21 (~14%), COLM 67.15→50 (~12%),
+- Decision: all Watch. Buy prices (close 2026-12-18 → buy): LULU 90.66→76 (rechecked same day against the Q3 FY2026 8-K:
+  Americas comps -19%, Q4 revenue guide -14 to -17%; first pass $114 was too generous), DECK 75.70→73 (~19%/yr), NKE 31.75→21 (~14%), COLM 67.15→50 (~12%),
   KTB 72.56→27, TPR 121.13→55, LEVI 21.65→9, RL 391.35→165.
 - Why: fashion-dependent brands valued on normal (not current) margins; 2026 sell-off hit LULU, DECK, NKE on falling or slowing sales.
 - Too hard: UAA, VFC, PVH, CPRI, WWW, GIII, OXM, FIGS.
