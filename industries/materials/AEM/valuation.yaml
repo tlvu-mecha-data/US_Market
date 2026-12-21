@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "AEM"
+name: "Agnico Eagle Mines Limited"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow: profit set by the gold price (EPS $1.53 in 2022, $8.86 in 2025 as gold rose); 5-year ROE ~10% before 2025; share count nearly doubled for Kirkland Lake (2022). Reference 20%-a-year price at ~$2,800 gold $46.89 vs $168.13."
+risk: high                 # gold price taker; mines in Canada, Finland, Australia, Mexico (safer countries than most peers)
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Kirkland Lake merger Feb 2022 (shares ~244M -> ~456M) [Reference]. 2023 net income includes ~$1.5B non-operating gain (Canadian Malartic remeasurement [Reference]). Equity_end = book value per share x approx. year-end shares [Inference]."
+
+market:
+  price: 168.13             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 505.5   # shares outstanding 30 Sep 2026 (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 43
+  long_term_debt: 285
+  lease_liabilities: 0
+  cash: 3629
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 1571 # long-term investments (Webull)
+
+history:
+  - {year: 2016, revenue: 2138, net_income: 159, dividends: 71, buybacks_net: -206, equity_end: 4493, d_and_a: 613, capex: 516, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 2243, net_income: 241, dividends: 76, buybacks_net: -244, equity_end: 4952, d_and_a: 509, capex: 874, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 2191, net_income: -327, dividends: 84, buybacks_net: -15, equity_end: 4541, d_and_a: 554, capex: 1089, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 2495, net_income: 473, dividends: 105, buybacks_net: -131, equity_end: 5141, d_and_a: 546, capex: 883, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3138, net_income: 512, dividends: 190, buybacks_net: -65, equity_end: 5686, d_and_a: 631, capex: 759, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3870, net_income: 562, dividends: 275, buybacks_net: -5, equity_end: 6000, d_and_a: 738, capex: 897, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5741, net_income: 670, dividends: 608, buybacks_net: 48, equity_end: 16224, d_and_a: 1095, capex: 1538, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6627, net_income: 1941, dividends: 639, buybacks_net: -23, equity_end: 19413, d_and_a: 1492, capex: 1665, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 8286, net_income: 1896, dividends: 672, buybacks_net: -66, equity_end: 20843, d_and_a: 1514, capex: 1834, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 11908, net_income: 4461, dividends: 728, buybacks_net: 565, equity_end: 24987, d_and_a: 1645, capex: 2433, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2800 # UNLEVERED, mid-cycle (~$2,800 gold) [Guess on price]: 2025 free cash flow ~$3.6B before working capital at
+                                  # ~$3,400 gold; ~3.4M oz x $100/oz ~ $0.23B after tax per $100 -> -$1.4B at $2,800; add back ~$0.6B of
+                                  # growth capex (new underground mines) -> ~$2.8B. TTM to Q3 2026: CFO $7.36B - capex $3.78B = $3.58B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.33
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 12                  # [Guess] same as NEM
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
