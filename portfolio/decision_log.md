@@ -2297,3 +2297,11 @@ Format:
 - Numbers: Webull + Q3 2026 release. Write-up `industries/homebuilders/PHM/research.md`.
 - Review on: Q4 2026 results (late Jan 2027).
 - Plain-English doc: https://claude.ai/artifact/EJWr5FmwM9CQnXV6Ury3Nj
+
+## 2026-12-21 — NVR (NVR): Watch, buy price $3,455 (Duet)
+
+- Decision: Watch. Intrinsic $5,360 (normal owner earnings ~$1.05B, 3% growth, 10% discount); 30% MOS → $3,751; 20%/yr price (exit 13x) $3,455. Price $4,834.72, 12.8x normal earnings, ~11%/yr expected.
+- Quality: land-light, ROE 33-53% every year 2018-25, net cash; Q3 2026 GM 18.3% (21.0%), 9M net income -30%; formula 20c test ~9c because all profit goes to buybacks at 3-4x book.
+- Numbers: Webull + Q3 2026 release. Write-up `industries/homebuilders/NVR/research.md`.
+- Review on: Q4 2026 results (late Jan 2027).
+- Plain-English doc: https://claude.ai/artifact/S4h5cL3KG5GuHxAAnC8n5q

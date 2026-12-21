@@ -45,6 +45,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TRS](../industries/materials/TRS/research.md) | materials | headwind | $38.16 | 2026-12-21 | $39.93 | **$27.95** | 36.5% above | 9.3% | 9.5% | — | EV/OE 13.5x | 2026-12-21 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $78.40 | 2026-12-18 | $84.64 | **$56.10** | 39.8% above | 11.3% | 11.7% | 31.7% | P/B 1.34x | 2026-12-19 |
+|  | [NVR](../industries/homebuilders/NVR/research.md) | homebuilders | neutral | $4,834.72 | 2026-12-21 | $5,358.65 | **$3,454.81** | 39.9% above | 11.0% | 39.1% | 6.2% | EV/OE 12.8x | 2026-12-21 |
 |  | [FFIN](../industries/banks/FFIN/research.md) | banks | neutral | $25.23 | 2026-12-18 | $23.91 | **$17.93** | 40.7% above | 12.3% | 14.7% | 8.0% | P/B 1.97x | 2026-12-19 |
 |  | [EPAM](../industries/it_services/EPAM/research.md) | it_services | neutral | $149.23 | 2026-12-17 | $174.00 | **$104.46** | 42.9% above | 9.9% | 15.7% | 2.9% | EV/OE 14.8x | 2026-12-18 |
 |  | [PGR](../industries/insurance/PGR/research.md) | insurance | neutral | $225.81 | 2026-12-17 | $223.31 | **$156.31** | 44.5% above | 11.4% | 26.8% | 35.6% | P/B 3.79x | 2026-12-18 |

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NVR"
+name: "NVR, Inc."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # land-light with net cash, but still a cyclical builder; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, 22 Oct 2026); Webull close 2026-12-21"
+notes: "Q3 2026 release: net income 248.6 (-27%), EPS $89.45 (-20%), homebuilding revenue 2,350 (-8%), settlements 5,268 (-7%), ASP $445,900, new orders 4,391 (-7%), cancellations 21.0%, backlog 10,121 units / $4.59B, gross margin 18.3% (21.0%) incl. ~$24.8M lot deposit impairments, mortgage pretax 35.0. 9M 2026: net income 683.4 (-30%), EPS $240.54; buybacks 181,984 shares for $1.23B (~$6,760 avg). Q3 2026 balance sheet (Webull): debt 908 (senior notes), cash 1,125, equity 3,435, 2.644m shares outstanding."
+
+market:
+  price: 4834.72
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2.78    # 2.644m outstanding plus option dilution (~5% in recent years: 2025 diluted average 3.069m vs ~2.9m outstanding) [Inference]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 908
+  lease_liabilities: 0
+  cash: 1125
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull; equity_end approximated as book value per share x diluted shares; NVR pays no dividend.
+history:
+  - {year: 2019, revenue: 7428, net_income: 879, dividends: 0, buybacks_net: , equity_end: 2560, d_and_a: , capex: , sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2020, revenue: 7566, net_income: 901, dividends: 0, buybacks_net: , equity_end: 3290, d_and_a: , capex: , sbc: , interest_expense: 41, other_adjustments: 0}
+  - {year: 2021, revenue: 8970, net_income: 1237, dividends: 0, buybacks_net: , equity_end: 3360, d_and_a: , capex: , sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2022, revenue: 10580, net_income: 1726, dividends: 0, buybacks_net: , equity_end: 3820, d_and_a: , capex: , sbc: , interest_expense: 40, other_adjustments: 0}
+  - {year: 2023, revenue: 9687, net_income: 1592, dividends: 0, buybacks_net: , equity_end: 4690, d_and_a: , capex: , sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2024, revenue: 10693, net_income: 1682, dividends: 0, buybacks_net: , equity_end: 4640, d_and_a: , capex: , sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2025, revenue: 10443, net_income: 1340, dividends: 0, buybacks_net: , equity_end: 4240, d_and_a: , capex: , sbc: , interest_expense: 29, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050  # [Inference] ~11% net margin on ~$10B revenue (2019 11.8%, 2025 12.8%, 2026 run-rate ~9-10%),
+                                   # less ~$50M stock option cost (TODO: exact SBC from 10-K); interest is small and fixed (~$28M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # nearly all profit goes to buybacks
+  holding_years: 5
+  exit_ev_oe: 13                   # premium to peers for the land-light model
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
