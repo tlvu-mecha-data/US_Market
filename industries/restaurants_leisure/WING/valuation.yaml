@@ -1,0 +1,70 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WING"
+name: "Wingstop Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # ~98% franchised, 3,331 stores; domestic same-store sales down six quarters in a row (-5.4% Q3 2026,
+                           # 2026 guide -6.5% to -7%); AUV $1.85m from $2.06m; ~57% of purchases are bone-in wings with no
+                           # fixed-price market; one US distributor; ~$1.22B securitized debt (~4.5x adjusted EBITDA)
+tailwind: neutral
+updated: "2026-12-19"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Q3 2026 8-K exhibit 99.1, Q1 2025 10-Q and FY2025 10-K (sec.gov Archives via web fetcher): stores, same-store sales, AUV, guidance, SBC, buybacks, notes, LPH gain; Webull price"
+notes: "Deep dive 2026-12-19 (Duet thread). Equity negative (-$773m) from debt-funded special dividends and buybacks, so ROE is meaningless; judged on return on capital and the per-share retained earnings test. FY2025 net income includes a ~$93.8m pre-tax gain on the sale of the Lemon Pepper Holdings (UK master franchisee) stake; removed from normal earnings."
+
+market:
+  price: 150.90            # close 2026-12-17 (Webull pre_close on 12-18); 12-18 close $157.33
+  price_date: "2026-12-17"
+  price_source: "Webull close"
+  diluted_shares_m: 27.14  # Q3 2026 diluted average (Webull / 8-K)
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1221     # gross securitized notes ~$1,221m (2020-1 $473m 2.84%, 2022-1 $248m 3.734%, 2024-1 $500m 5.858%,
+                           # Q1 2025 10-Q, small amortization since); $1,211.3m net of costs on the Q3 2026 balance sheet
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 104.8              # unrestricted (8-K Q3 2026); $26.0m restricted cash left out
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 90 # long-term investments $93.6m (mainly LPH preference shares); taken at ~$90m
+
+# history: Webull annual statements. Equity negative every year; ROE not meaningful.
+history:
+  - {year: 2016, revenue: 103.3, net_income: 13.8, dividends: 83.3, buybacks_net: -0.5, equity_end: -74.6, d_and_a: 3.0, capex: 2.1, sbc: , interest_expense: 4.4, other_adjustments: 0}
+  - {year: 2017, revenue: 133.3, net_income: 23.9, dividends: 4.1, buybacks_net: -1.3, equity_end: -58.4, d_and_a: 3.4, capex: 2.5, sbc: , interest_expense: 5.1, other_adjustments: 0}
+  - {year: 2018, revenue: 153.2, net_income: 21.7, dividends: 190.7, buybacks_net: -0.5, equity_end: -224.8, d_and_a: 4.3, capex: 4.0, sbc: , interest_expense: 10.1, other_adjustments: 0}
+  - {year: 2019, revenue: 199.7, net_income: 20.5, dividends: 11.7, buybacks_net: -0.7, equity_end: -209.4, d_and_a: 5.5, capex: 22.5, sbc: , interest_expense: 17.1, other_adjustments: 0}
+  - {year: 2020, revenue: 248.8, net_income: 23.3, dividends: 163.8, buybacks_net: -0.9, equity_end: -341.3, d_and_a: 7.5, capex: 6.1, sbc: , interest_expense: 16.8, other_adjustments: 0}
+  - {year: 2021, revenue: 282.5, net_income: 42.7, dividends: 19.8, buybacks_net: -0.7, equity_end: -309.5, d_and_a: 7.9, capex: 28.0, sbc: , interest_expense: 15.0, other_adjustments: 0}
+  - {year: 2022, revenue: 357.5, net_income: 52.9, dividends: 141.3, buybacks_net: -3.3, equity_end: -390.9, d_and_a: 10.9, capex: 23.9, sbc: , interest_expense: 21.2, other_adjustments: 0}
+  - {year: 2023, revenue: 460.1, net_income: 70.2, dividends: 24.9, buybacks_net: 124.5, equity_end: -457.4, d_and_a: 13.2, capex: 40.8, sbc: , interest_expense: 18.2, other_adjustments: 0}
+  - {year: 2024, revenue: 625.8, net_income: 108.7, dividends: 28.9, buybacks_net: 313.1, equity_end: -675.6, d_and_a: 19.5, capex: 51.9, sbc: , interest_expense: 21.3, other_adjustments: 0}
+  - {year: 2025, revenue: 696.9, net_income: 174.3, dividends: 32.4, buybacks_net: 220.5, equity_end: -736.8, d_and_a: 25.1, capex: 47.4, sbc: , interest_expense: 35.8, other_adjustments: -71}  # LPH gain after tax ~-$71m
+
+assumptions:
+  normalized_owner_earnings: 145  # UNLEVERED. TTM to Q3 2026 net income $117.0m; add back ~$3m after-tax restructuring/other
+                                  # -> ~$120m. Maintenance capex = D&A x 1.1 (~-$3m; TTM capex $70m vs D&A $29m, the rest is
+                                  # company stores, Smart Kitchen tech and the new HQ). SBC (~$21m 2026 guide) already in net income.
+                                  # Add after-tax net interest: ~$39m x (1-26%) = ~$29m. Total ~$146m, taken as $145m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.11                # [Inference] units +14% in 2026 (guide 440-450 net new) but same-store sales -6.5% to -7% and
+                                  # AUV down 10%; adjusted EBITDA flat in Q3. Assume units +10-12%/yr slowing, same-store sales
+                                  # back to 0-3%, owner earnings ~11%/yr. Optimistic if traffic does not recover.
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95              # almost all cash goes out (dividends + buybacks); growth needs little capital
+  holding_years: 5
+  exit_ev_oe: 25                  # [Guess] below today's ~35x; still a fast-growing franchisor in year 5
+  target_return: 0.20
+  margin_of_safety: 0.40          # high risk: falling sales, single-protein cost exposure, debt
+  buy_price_override:

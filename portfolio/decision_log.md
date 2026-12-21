@@ -1514,3 +1514,11 @@ Format:
 - Why: best businesses (IBKR, BLK, SCHW) fully priced; unloved active managers cheap on ~0-3% growth.
 - Too hard: APO, IVZ, BEN, TPG, JEF, VIRT.
 - Review on: Q4 2026 results (Jan-Feb 2027).
+
+## 2026-12-21 — WING (Wingstop): Watch, buy price $54
+
+- Decision: Watch. Intrinsic $90 (10% discount, 11%/8%/3% growth); 40% margin of safety (high risk) → $54; 20%/yr price with 25x exit $72. Price $150.90 (close 2026-12-17), ~35x unlevered owner earnings (~$145m), ~7%/yr expected.
+- Quality: 20c test passes (~59c per share 2020-25 adjusted; ~49c pre-tax per $1 of new operating capital). Equity negative from debt-funded special dividends and buybacks.
+- Why not now: US same-store sales down six quarters in a row, AUV down ~10%, profit flat in 2026; wing cost and single-distributor risk; ~4.5x leverage with cheap notes to refinance; buybacks at ~$242 average.
+- Numbers: Webull, checked against Q3 2026 8-K, Q1 2025 10-Q, FY2025 10-K. Write-up `industries/restaurants_leisure/WING/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
