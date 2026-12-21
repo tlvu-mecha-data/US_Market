@@ -25,7 +25,7 @@ restaurants_leisure: {status: in_progress, wind: neutral, updated: '2026-12-18',
 apparel_luxury: {status: done, wind: neutral, updated: '2026-12-21', best: [LULU, DECK, RL], suggested: [DECK, NKE, LULU]}
 transportation: {status: done, wind: neutral, updated: '2026-12-18', best: UNP, suggested: [UNP, CNI, CP, CSX, ODFL, EXPD, JBHT, SAIA, GATX, MATX]}  # rails fail 20c test (5-15c); watch not now: NSC (UNP deal), CHRW, UPS, FDX, FDXF, XPO, LSTR, KEX, TFII; too hard: HUBG, airlines, truckload, ARCB, CAR, HTZ; data from Webull (SEC unreachable from Duet)
 business_services: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
-energy: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
+energy: {status: in_progress, wind: neutral, updated: '2026-12-21', best: null, suggested: []}
 real_estate: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 homebuilders: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
 conglomerates: {status: not_started, wind: neutral, updated: null, best: null, suggested: []}
