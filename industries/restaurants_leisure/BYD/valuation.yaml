@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BYD"
+name: "Boyd Gaming Corporation"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~28 regional and Las Vegas locals casinos, steady cash flow, debt cut with FanDuel proceeds; some properties
+                           # are leased (rent counted as an expense); revenue flat; Las Vegas destination visits softening in 2026.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 8-K exhibit 99.1 (sec.gov Archives, via web fetcher); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). 2025 net income includes a ~$1.4B after-tax gain on the sale of Boyd's 5% FanDuel stake (Q3 2025)."
+
+market:
+  price: 77.02             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 73.05  # Q3 2026 diluted average (Webull / 8-K)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 801
+  long_term_debt: 1874
+  lease_liabilities: 0     # operating leases treated as rent: their cost is in net income
+  cash: 297
+  short_term_investments: 0
+  operating_cash_needed: 150   # casino cage cash [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 2199, net_income: 420, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 196, capex: 160, sbc: , interest_expense: 210, other_adjustments: 0}
+  - {year: 2017, revenue: 2401, net_income: 189, dividends: 11, buybacks_net: 32, equity_end: , d_and_a: 218, capex: 190, sbc: , interest_expense: 171, other_adjustments: 0}
+  - {year: 2018, revenue: 2627, net_income: 115, dividends: 25, buybacks_net: 60, equity_end: , d_and_a: 230, capex: 162, sbc: , interest_expense: 200, other_adjustments: 0}
+  - {year: 2019, revenue: 3326, net_income: 158, dividends: 29, buybacks_net: 28, equity_end: , d_and_a: 277, capex: 208, sbc: , interest_expense: 236, other_adjustments: 0}
+  - {year: 2020, revenue: 2178, net_income: -135, dividends: 8, buybacks_net: 11, equity_end: , d_and_a: 281, capex: 175, sbc: , interest_expense: 229, other_adjustments: 0}
+  - {year: 2021, revenue: 3370, net_income: 464, dividends: 0, buybacks_net: 81, equity_end: , d_and_a: 268, capex: 199, sbc: , interest_expense: 198, other_adjustments: 0}
+  - {year: 2022, revenue: 3555, net_income: 639, dividends: 48, buybacks_net: 542, equity_end: , d_and_a: 258, capex: 269, sbc: , interest_expense: 130, other_adjustments: 0}
+  - {year: 2023, revenue: 3738, net_income: 620, dividends: 64, buybacks_net: 413, equity_end: , d_and_a: 257, capex: 374, sbc: , interest_expense: 147, other_adjustments: 0}
+  - {year: 2024, revenue: 3930, net_income: 578, dividends: 63, buybacks_net: 686, equity_end: , d_and_a: 277, capex: 400, sbc: , interest_expense: 176, other_adjustments: 0}
+  - {year: 2025, revenue: 4092, net_income: 1843, dividends: 58, buybacks_net: 778, equity_end: , d_and_a: 303, capex: 673, sbc: , interest_expense: 153, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 660    # UNLEVERED. TTM net income $502m (no FanDuel gain in it). D&A ~$368m TTM; maintenance capex taken
+                                    # as ~0.8x D&A (~$295m) [Inference: 2025 capex $673m included building projects] -> levered ~$575m.
+                                    # Add after-tax interest ~$114m x (1-24%) = ~$87m -> ~$660m. SBC already a cost in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.02                  # [Fact: Q3 2026 8-K] revenue $990m vs $1,004m, adj. EBITDAR $319.6m vs $321.8m (sold Sam's Town
+                                    # Shreveport, closed Tunica); [Inference] ~2%/yr before buybacks
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85                # [Fact pattern] buybacks ~$0.7-0.8B a year + $0.80 dividend
+  holding_years: 5
+  exit_ev_oe: 11                    # [Guess] regional casinos, mature
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

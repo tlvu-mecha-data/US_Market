@@ -2146,3 +2146,11 @@ Format:
   revenue $2.80-2.90B).
 - Review on: Q4 2026 results (~early Feb 2027). Buy only near $18 or below and if 2027 holds without more margin loss.
 - Plain-English doc: https://claude.ai/artifact/TUFaCDWzskN4DrsDfcUZaD
+
+## 2026-12-21 — BYD (Boyd Gaming): Watch, buy price $33.70 (Duet)
+
+- Decision: Watch. 20%/yr price $33.70 (5 yrs, 11x exit, 85% paid out); intrinsic $84 less 30% = $59. Price $77.02 (close 2026-12-21), ~12x unlevered owner earnings (~$0.66B), ~7%/yr expected (more per share if buybacks at ~12x continue).
+- Quality: licensed regional casinos with margins up since 2020; 20c test passes (~25c per share 2019-24, debt fell) but EPS flat at ~$6 since 2022.
+- Why not now: no growth (Q3 2026 revenue and EBITDAR flat), Las Vegas softening, leased properties.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/BYD/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
