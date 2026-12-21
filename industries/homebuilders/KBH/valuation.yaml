@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "KBH"
+name: "KB Home"
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # thin margins (16% gross), debt to capital 35.7%, cash $159M; MOS 40%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 (fiscal years end Nov 30) and Q3 2026 balance sheet; Q3 2026 earnings release (company IR PDF, Sep 22, 2026) and Q2 2026 release (8-K Ex. 99.1, sec.gov); Webull close 2026-12-21"
+notes: "Q3 2026 (to Aug 31): revenue 1.30B (-20%), deliveries 2,732 (-19%), ASP $473k, housing GM 16.5% (16.8% ex charges vs 18.9%), SG&A 11.3%, net income 65.3, EPS $1.05 ($1.61); 9M EPS $2.00 ($4.60). Net orders 2,604 (-12%), cancellations 18%, backlog 4,398 homes / $2.05B, 277 communities. Cash 159, notes payable 2.11B, debt to capital 35.7% (30.3% at FYE 2025). Buybacks 9M $175M (3.1M shares). FY2026 guide: 10,500-11,000 deliveries, housing revenue $4.90-5.10B, GM 16.0-16.2% ex charges, SG&A 11.5-11.7%. FY2018 net income includes a $112.5M deferred tax charge (tax reform). FY2026 Q4 results due January 2027."
+
+market:
+  price: 37.70
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 61.5    # 60.76m shares at 31 Aug 2026 (Webull), plus small dilution
+
+balance_sheet:
+  period: "Q3 2026 (31 Aug 2026)"
+  short_term_debt: 0
+  long_term_debt: 2109
+  lease_liabilities: 0
+  cash: 159
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 90     # Webull long-term investments (unconsolidated joint ventures)
+
+# history: Webull; equity_end approximated as book value per share x diluted shares.
+history:
+  - {year: 2018, revenue: 4547, net_income: 170, dividends: 10, buybacks_net: , equity_end: 2218, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 4553, net_income: 269, dividends: 15, buybacks_net: , equity_end: 2300, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4183, net_income: 296, dividends: 34, buybacks_net: , equity_end: 2540, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5725, net_income: 565, dividends: 56, buybacks_net: , equity_end: 2977, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 6904, net_income: 817, dividends: 67, buybacks_net: , equity_end: 3893, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6411, net_income: 590, dividends: 58, buybacks_net: , equity_end: 3848, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6930, net_income: 655, dividends: 73, buybacks_net: , equity_end: 4331, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6236, net_income: 429, dividends: 69, buybacks_net: , equity_end: 4279, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400   # [Inference] ~6.7% net margin on ~$6.0B revenue (FY2019 5.9%, FY2020 7.1%, FY2023-24 ~9.3%, FY2025 6.9%);
+                                   # FY2026 likely ~$200M (~4%) on guidance; 16% gross margin is the weakest of the large builders.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

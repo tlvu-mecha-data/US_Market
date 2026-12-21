@@ -2420,3 +2420,7 @@ Format:
 - Method: EV/owner earnings; growth 4% then 3%, 60% paid out, exit 11x, MOS 35%. Webull FY2019-26 + Q2 FY2027 8-K + AMS announcement.
 - Review on: FY2027 results (June 2027): AMS EBITDA vs ~$140M target, debt paydown.
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+
+## 2026-12-21 — KBH — Watch, buy $16.56 (Duet)
+- Price $37.70 (Webull close), 0.60x book. Intrinsic $59; 20%-a-year price $16.56 (MOS 40%); ~10%/yr on normal OE $400M, ~-1% if earnings stay ~$250M.
+- Housing GM 16.5%, debt to capital 35.7%, cash $159M; 20-cent test fails (2-9c). Research: `industries/homebuilders/KBH/`.

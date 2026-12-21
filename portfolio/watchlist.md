@@ -180,6 +180,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [CHDN](../industries/restaurants_leisure/CHDN/research.md) | restaurants_leisure | neutral | $93.29 | 2026-12-21 | $118.18 | **$41.13** | 126.8% above | 9.9% | — | — | EV/OE 14.2x | 2026-12-21 |
 |  | [WCC](../industries/business_services/WCC/research.md) | business_services | neutral | $320.06 | 2026-12-18 | $321.99 | **$140.82** | 127.3% above | 6.7% | 17.3% | 30.2% | EV/OE 18.5x | 2026-12-21 |
+|  | [KBH](../industries/homebuilders/KBH/research.md) | homebuilders | neutral | $37.70 | 2026-12-21 | $59.49 | **$16.56** | 127.6% above | 10.2% | 18.4% | 5.0% | EV/OE 10.8x | 2026-12-21 |
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |
 |  | [META](../industries/internet_platforms/META/research.md) | internet_platforms | tailwind | $703.80 | 2026-12-17 | $481.29 | **$308.10** | 128.4% above | 0.8% | 30.8% | 52.7% | EV/OE 30.4x | 2026-12-18 |
 |  | [BYD](../industries/restaurants_leisure/BYD/research.md) | restaurants_leisure | neutral | $77.02 | 2026-12-21 | $84.00 | **$33.70** | 128.5% above | 7.0% | — | — | EV/OE 12.4x | 2026-12-21 |

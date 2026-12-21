@@ -307,8 +307,8 @@ below are free for whichever worker runs out first (rule 5).
 | 75c | ~~NVR~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $3,455 (intrinsic $5,360; price $4,834.72, 12.8x normal earnings ~$1.05B, ~11%/yr). Land-light, ROE 33-53%, net cash; Q3 2026 GM 18.3%, 9M profit -30%. `industries/homebuilders/NVR/` | 2026-12-21 |
 | 75d | ~~TOL~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $94 (intrinsic $172; price $128.60, 11x normal earnings ~$1.15B, ~12%/yr). Luxury, adj GM 25.8%, net debt/cap 10.9%; 20c ~13c per share; FY2027 guide 8.5-9.5k homes. `industries/homebuilders/TOL/` | 2026-12-21 |
 | 75e | ~~MTH~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $38 (intrinsic $89; price $54.76, 0.70x book, ~13%/yr on normal ~$500M, ~6% if margins stay low). Entry-level, Q3 2026 GM 17.4%, orders -15%; 20c 3-9c fails. `industries/homebuilders/MTH/` | 2026-12-21 |
-| 75f | KBH | homebuilders | neutral | Duet | in progress | Built-to-order, 0.60x book, ROE ~11%; screen ~27%/yr | 2026-12-21 |
-| 75g | MHO | homebuilders | neutral | Duet | to do | Small/mid: 0.87x book, book/share +22%/yr 2018-25, ROE 13%; screen ~25%/yr | 2026-12-21 |
+| 75f | ~~KBH~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $16.56 (intrinsic $59; price $37.70, 0.60x book, ~10%/yr on normal ~$400M, ~-1% if ~$250M). GM 16.5%, debt/cap 35.7%, MOS 40%; 20c fails. `industries/homebuilders/KBH/` | 2026-12-21 |
+| 75g | MHO | homebuilders | neutral | Duet | in progress | Small/mid: 0.87x book, book/share +22%/yr 2018-25, ROE 13%; screen ~25%/yr | 2026-12-21 |
 | 75h | GRBK | homebuilders | neutral | Duet | to do | Small/mid: Texas/Atlanta, ROE 17-29% since 2020, low debt, 1.0x book, P/E 7.6; screen ~24%/yr | 2026-12-21 |
 | 75i | CVCO | homebuilders | neutral | Duet | to do | Small/mid: manufactured homes (affordability winner), ROE ~16-18%, but 27.5x earnings | 2026-12-21 |
 | 75j | FOR | homebuilders | neutral | Duet | to do | Small: lot developer ~majority-owned by DHI, 0.51x book, P/E 6.9; check related-party terms | 2026-12-21 |
