@@ -75,7 +75,7 @@ not exact. TODO: deep dives check book value, EPS and dividends in the 10-Ks.
 
 ## 4. Verdict
 
-Best business: **Berkshire Hathaway**. Closest to a buy price: **Seaboard**. Small ones (SXI, GFF, DJCO) look expensive on
+Best business: **Berkshire Hathaway**. Closest to a buy price after the deep dives: **Graham Holdings** (buy $985 vs $1,121.24); the study's first pass had Seaboard. Small ones (SXI, GFF, DJCO) look expensive on
 normal earnings.
 
 Rough 20%-a-year prices (10 years, growth and exit multiple as shown; deep dives refine):
@@ -97,23 +97,10 @@ Rough 20%-a-year prices (10 years, growth and exit multiple as shown; deep dives
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| BRK-B | to do (Duet) | | |
-| L | to do (Duet) | | |
-| SEB | to do (Duet) | | |
-| GHC | to do (Duet) | | |
-| SXI | to do (Duet) | | |
-| GFF | to do (Duet) | | |
-| DJCO | to do (Duet) | | |
-
-## US_Market deep dives done in parallel (2026-12-21)
-
-Both workspaces claimed this industry within minutes of each other. US_Market had already valued two names before seeing
-Duet's study; they are kept so the work isn't lost (P/B model, 10% / 9% through-cycle ROE):
-
-| Ticker | Price | Buy price | Intrinsic | P/B now | Exp. return/yr | Files |
-|---|---|---|---|---|---|---|
-| BRK-B | 577.74 | **275** | 366 | 1.64x | ~6.6% | `BRK-B/` (B-equivalent share count is a [Reference] figure, TODO check 10-Q) |
-| L | 103.92 | **54** | 78 | 1.15x | ~5.9% | `L/` |
-
-US_Market also judged IEP Too hard (losses, distribution cuts, 2023 short-seller report and SEC settlement on share pledges).
-Duet's rows 74a (BRK-B) and 74b (L) can reuse or overwrite these files.
+| BRK-B | Watch (US_Market) | $275 | `BRK-B/research.md` |
+| L | Watch (US_Market) | $54 | `L/research.md` |
+| SEB | Watch (Duet) | $2,180 | `SEB/research.md` |
+| GHC | Watch (Duet), closest (~14% above, ~14.7%/yr) | $985 | `GHC/research.md` |
+| SXI | Watch (Duet) | $71 | `SXI/research.md` |
+| GFF | Watch (Duet) | $52 | `GFF/research.md` |
+| DJCO | Watch (Duet) | $254 | `DJCO/research.md` |

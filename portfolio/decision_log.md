@@ -2112,3 +2112,10 @@ Format:
 - Why not now: net bank leverage 3.8x, growth stalled (Q3 2026 adj. EBITDA +1%), HRM depends on state law and taxes (Virginia changes).
 - Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/restaurants_leisure/CHDN/research.md`.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-21 — DJCO (Daily Journal): Watch, buy price $254 (Duet)
+
+- Decision: Watch. Intrinsic $424 (software/newspapers ~$8M owner earnings, 15%/10%/3% growth, 10% discount, plus stocks after deferred tax ~$341M); 40% MOS (high risk) → $254; 20%/yr price $378. Price $475.42, ~6.9%/yr expected.
+- Quality: profit is mostly stock gains; software op margin ~11%, revenue +15-25% in 2026; no Munger since Nov 2023.
+- Numbers: Webull. Write-up `industries/conglomerates/DJCO/research.md`.
+- Review on: FY2026 10-K (late Dec 2026).
+- Plain-English doc: https://claude.ai/artifact/KpMZheA6ZoxfhQuGz8BoiA
