@@ -2622,3 +2622,10 @@ Format:
 - Quality: steady, counter-cyclical pawn business growing ~14% in loans; 20c borderline (~20c per share since 2017); ROE held down by deal goodwill.
 - Why not now: ~19x earnings; AFF shrinking; debt 2.7x EBITDA with another UK deal coming.
 - Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/consumer_finance/FCFS/research.md`.
+
+## 2026-12-21 — RM (Regional Management): Watch (close), buy price $26.73 (Duet)
+
+- Decision: Watch (close). 20%/yr price $26.73 (tangible book $37.55, 13% ROTCE, EPS ~$4.90, 50% kept, exit 0.9x); intrinsic $58 less 40% = $35. Price $28.97 (close 2026-12-21), ~18%/yr expected; needs ~8% fall.
+- Quality: profitable every year, below tangible book, ~4% dividend; but ROE ~12% and 20c fails (~9c).
+- Why not now: credit worsening (Q4 losses guided ~11.5%), 2026 guidance cut, debt 4.6x equity.
+- Numbers: Webull, checked against the Q3 2026 results release (SEC exhibit). Write-up `industries/consumer_finance/RM/research.md`.

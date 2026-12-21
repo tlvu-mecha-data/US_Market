@@ -1,0 +1,47 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RM"
+name: "Regional Management Corp."
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Branch-based installment lender to non-prime borrowers (354 branches, 20 states); net credit losses ~11%
+                           # a year; funded debt 4.6x equity, no deposits; 2026 guidance cut in July, Q4 losses guided above plan.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (SEC 8-K exhibit 99.1, Oct 28, 2026); finviz summary; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Tangible book = equity $381.4m - intangibles $36.4m = $345.0m / 9.187m shares = $37.55 (Q3 2026). equity_end = Webull book per share x diluted shares [Inference]."
+
+market:
+  price: 28.97             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 9.36   # Q3 2026 diluted average (Webull); 9.19m outstanding
+
+history:
+  - {year: 2016, net_income: 24, dividends: 0, buybacks_net: 25, equity_end: 219}
+  - {year: 2017, net_income: 30, dividends: 0, buybacks_net: 0, equity_end: 242}
+  - {year: 2018, net_income: 35, dividends: 0, buybacks_net: 0, equity_end: 286}
+  - {year: 2019, net_income: 45, dividends: 0, buybacks_net: 25, equity_end: 324}
+  - {year: 2020, net_income: 27, dividends: 2, buybacks_net: 12, equity_end: 278}
+  - {year: 2021, net_income: 89, dividends: 10, buybacks_net: 67, equity_end: 307}
+  - {year: 2022, net_income: 51, dividends: 11, buybacks_net: 21, equity_end: 313}
+  - {year: 2023, net_income: 16, dividends: 12, buybacks_net: 0, equity_end: 317}
+  - {year: 2024, net_income: 41, dividends: 12, buybacks_net: 4, equity_end: 355}
+  - {year: 2025, net_income: 44, dividends: 11, buybacks_net: 24, equity_end: 390}
+
+financial:
+  bvps: 37.55              # tangible book per share, Q3 2026 (Webull balance sheet)
+  sustainable_roe: 0.13    # [Inference] normalized EPS ~$4.90 / $37.55: TTM EPS $4.94; ROE 5-17% in 2022-2025 (avg ~12%), 14% avg 2016-2019
+  retention: 0.50          # [Fact] dividend $1.20/yr (~25% of EPS) plus buybacks
+  eps_normalized: 4.90
+  growth_1_5: 0.05         # [Fact] 2026 guide: portfolio +5-7%; receivables +7.6% in Q3 2026
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 0.9             # ~7x normalized earnings [Guess]; today 0.77x tangible book
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
