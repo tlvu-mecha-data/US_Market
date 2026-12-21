@@ -1751,3 +1751,12 @@ Format:
   Webull, checked against the Q3 2026 8-K exhibit and 2025 10-K (sec.gov).
 - Review on: Q4 2026 results (late Feb 2027), AccentCare closing, Illinois budget (July 2027).
 - Plain-English doc: https://claude.ai/artifact/7Pp3NHuAECMJ4DTxfKNkaF
+
+## 2026-12-21 — TXRH (Texas Roadhouse): Watch, buy price $94 (Duet)
+
+- Company-owned value steakhouses: 737 company + 103 franchised stores (Q3 2026); $50m revolver, no other debt. ROE on start-of-year equity 30% avg (2021-25). [Fact/Inference, Webull, Q3 2026 10-Q]
+- Owner earnings ~$420m (TTM net income $419m, maintenance capex = D&A x 1.1, small margin recovery). EV/OE 28.6x at $182.68 (Dec 18 close).
+- 9% growth 5y, 7% 6-10y, 20x exit, 60% payout: 20%-a-year price **$93.75**; intrinsic $138 less 30% = $96. Expected return ~4%/yr.
+- 20-cent test per share 2019→2025: ~25.5c (passes); ~22c pre-tax / ~19c after tax on new operating capital (borderline). Tool's 134c distorted by the COVID 2020 base.
+- Risks: beef costs (net margin 8.1% → 6.9% in 2025), traffic +0.7% Q3 2026 with Sept comps +1.0% and Q4-to-date +1.5% [Reference], franchise buy-ins ~$14m per store, Bubba's 33 impairment.
+- Numbers: Webull, checked against the Q3 2026 10-Q. Write-up `industries/restaurants_leisure/TXRH/research.md`; Claude Doc https://claude.ai/artifact/8m2Ue9b9Rcr6KLwjLtBEA9. Review on Q4 2026 results (Feb 2027).
