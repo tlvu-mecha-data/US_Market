@@ -1,0 +1,66 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Figures are for COMMON shareholders: net income after preferred dividends; equity excludes the $540M Series A
+# preferred (issued in the Anixter deal, Jun 2020; redeemed for $540.3M cash Jun 2025, so 2020-2024 equity is total
+# shareholders' equity less ~$544M carrying value). Dividends and buybacks are common only (2025 buybacks exclude the
+# preferred redemption). 2020 equity jumps because ~$1.0B of new shares were issued to buy Anixter.
+# OE basis [Inference], UNLEVERED (EV already counts the debt):
+#   normal sales ~$26.0B (2026 guide $26.8-27.0B is lifted by the data-centre boom, +40%+, and price inflation)
+#   x 7.0% normal adjusted EBITDA margin (2022 7.9%, 2023 7.6%, 2024 7.1%, 2025 6.5%, 2026 guide ~7.2%) = ~$1,820M
+#   less stock pay ~$65M (Wesco's adjusted EBITDA adds it back; TTM $67.1M), less ~$90M a year of "digital
+#   transformation" (ERP) cost that adjusted figures leave out (TTM ~$122M incl. cloud amortisation; no end date given),
+#   less depreciation incl. cloud software ~$130M (upkeep capex ~$100-130M) = ~$1,535M operating; tax 25% => ~$1,150M.
+#   Amortisation of bought customer lists (Anixter) is added back, as for FERG and CNM.
+#   Check: 2026E GAAP profit ~$0.86B + after-tax interest ~$0.31B + after-tax amortisation ~$0.08B = ~$1.25B, so the
+#   normal figure is ~8% below this boom year.
+ticker: WCC
+name: WESCO International
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium-high
+tailwind: neutral
+updated: '2026-12-21'
+source: Webull annual and quarterly statements (SEC data site not used), checked against Wesco's FY2025 release (Feb 10 2026)
+  and Q3 2026 release (Oct 29 2026, incl. leverage and SBC tables); price Webull close Dec 18 2026.
+notes: 'Lean deep dive 2026-12-21 (Duet). Largest US distributor of electrical, datacom/networking and utility products
+  (Anixter merged in Jun 2020). Data centres ~23-25% of sales in 2026, +40%+; net margin ~3%.'
+market:
+  price: 320.06
+  price_date: '2026-12-18'
+  price_source: Webull close (pre_close on Dec 21 snapshot)
+  diluted_shares_m: 49.3
+balance_sheet:
+  period: 'Q3 2026 (Sep 30 2026)'
+  short_term_debt: 24.8
+  long_term_debt: 5982.8
+  lease_liabilities: 0        # TODO: need operating lease liability from the 10-K; rent is already a cost in EBITDA
+  cash: 842.5
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 8359, net_income: 223, dividends: 0, buybacks_net: 153, equity_end: 2265, d_and_a: 62, capex: 44}
+- {year: 2020, revenue: 12326, net_income: 70, dividends: 0, buybacks_net: 3, equity_end: 2800, d_and_a: 122, capex: 57}
+- {year: 2021, revenue: 18218, net_income: 408, dividends: 0, buybacks_net: 27, equity_end: 3238, d_and_a: 199, capex: 55}
+- {year: 2022, revenue: 21420, net_income: 803, dividends: 0, buybacks_net: 37, equity_end: 3910, d_and_a: 179, capex: 99}
+- {year: 2023, revenue: 22385, net_income: 708, dividends: 77, buybacks_net: 75, equity_end: 4493, d_and_a: 181, capex: 92}
+- {year: 2024, revenue: 21819, net_income: 646, dividends: 82, buybacks_net: 425, equity_end: 4427, d_and_a: 183, capex: 95}
+- {year: 2025, revenue: 23511, net_income: 646, dividends: 88, buybacks_net: 75, equity_end: 5032, d_and_a: 198, capex: 100}
+assumptions:
+  normalized_owner_earnings: 1150   # UNLEVERED, see header
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.07
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.65                # ~35% of OE goes into stock and receivables as sales grow (working capital ~21% of sales)
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

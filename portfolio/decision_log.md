@@ -1623,3 +1623,11 @@ Format:
 - Why not now: needs a ~65% fall; volume falling (−2.8% FY2025, −1.2% Q3 2026); recurring write-offs; Chiquita Canyon lawsuits (California AG Oct 2026, LA County) with no amount stated.
 - Numbers: Webull, checked against the FY2025 and Q3 2026 8-K exhibit 99.1. Write-up `industries/business_services/WCN/research.md`; Claude Doc https://claude.ai/artifact/DWci15rKDV3UwuWEpu2v5z.
 - Review on: FY2026 10-K (Feb 2027): Chiquita reserve, Item 3, 2027 FCF guide, volume.
+
+## 2026-12-21 — WCC (WESCO International): Watch, buy price $141 (Duet)
+
+- Decision: Watch. Intrinsic $322 (10% discount, 7%/5%/3% growth); 35% margin of safety (medium-high risk) → $209; 20%/yr price with 15x exit $141. Price $320.06 (close 2026-12-18), ~18.5x unlevered owner earnings (~$1.15B normal), ~6.7%/yr expected.
+- Quality: largest US electrical/datacom/utility distributor (Anixter merged 2020); ROE 14-25% on start common equity 2021-25, net margin ~3%, never a loss. 20c test fails: ~12c from 2021, ~13c per share 2019-25 (~17-18c counting 2026E); the tool's 30c starts from the 2020 merger year (profit $70M), ignore it. Free cash flow ~42% of profit 2021-25.
+- Why not now: price about at intrinsic value; data-centre boom (~25% of sales, +40-55%/yr, few big buyers) flatters 2026; debt $6.0B (2.8x EBITDA); 2025 FCF $54M and 2026 FCF guide cut to $300-600M; ERP costs ~$120M/yr left out of adjusted profit.
+- Numbers: Webull, checked against the FY2025 and Q3 2026 releases. Write-up `industries/business_services/WCC/research.md`; Claude Doc https://claude.ai/artifact/1Uq6pEoxM3mp23fFwF2wEB.
+- Review on: FY2026 results and 2027 outlook (Feb 2027): backlog shipping, FCF, ERP cost end date.
