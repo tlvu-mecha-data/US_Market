@@ -255,6 +255,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SITE](../industries/business_services/SITE/research.md) | business_services | neutral | $111.42 | 2026-12-18 | $72.23 | **$41.93** | 165.7% above | 0.6% | 16.9% | 2.8% | EV/OE 23.2x | 2026-12-21 |
 |  | [ATO](../industries/utilities/ATO/research.md) | utilities | tailwind | $162.72 | 2026-12-17 | $87.26 | **$61.08** | 166.4% above | 5.7% | 9.8% | 12.6% | P/B 1.79x | 2026-12-18 |
 |  | [KTB](../industries/apparel_luxury/KTB/research.md) | apparel_luxury | neutral | $72.56 | 2026-12-18 | $63.66 | **$27.14** | 167.4% above | 3.0% | 122.4% | 64.4% | EV/OE 17.2x | 2026-12-21 |
+|  | [NUE](../industries/materials/NUE/research.md) | materials | neutral | $265.70 | 2026-12-21 | $183.56 | **$98.90** | 168.7% above | -1.0% | 31.7% | 10.8% | EV/OE 18.6x | 2026-12-21 |
 |  | [SPGI](../industries/financial_data_exchanges/SPGI/research.md) | financial_data_exchanges | tailwind | $453.98 | 2026-12-17 | $240.80 | **$168.56** | 169.3% above | 0.9% | 41.6% | — | EV/OE 33.7x | 2026-12-17 |
 |  | [CDW](../industries/it_services/CDW/research.md) | it_services | neutral | $180.30 | 2026-12-17 | $131.48 | **$66.85** | 169.7% above | 3.0% | 80.2% | 25.6% | EV/OE 19.8x | 2026-12-18 |
 |  | [PLD](../industries/real_estate/PLD/research.md) | real_estate | neutral | $128.76 | 2026-12-21 | $67.58 | **$47.72** | 169.8% above | 4.0% | 7.6% | 111.7% | EV/OE 25.9x | 2026-12-21 |
