@@ -2016,3 +2016,11 @@ Format:
 - Why not now: needs a ~57% fall; European river low water hit Q3 2026; capacity +15% in 2027; founder control; capital-heavy growth.
 - Numbers: Webull, Q3 2026 results via Cruise Industry News (foreign filer; SEC blocked). Write-up `industries/restaurants_leisure/VIK/research.md`.
 - Review on: Q4 2026 results (Mar 2027).
+## 2026-12-21 — GHC (Graham Holdings): Watch, buy price $985 (Duet)
+
+- Decision: Watch. Intrinsic $1,445 (EV/owner earnings ~$320M unlevered, 4%/3%/2% growth, 10% discount, exit 12x) plus investments and half the after-tax pension surplus; 30% MOS (medium risk) → $1,011; 20%/yr price $985. Price $1,121.24, ~14% above; ~14.7%/yr expected.
+- Quality: GAAP ROE ~8% and 20c test fail, but profit is noisy (stock gains, $653M pension gain in 2024); shares -25% since 2016; healthcare op income 51 → 96, Kaplan 101 → 160, TV cyclical.
+- Key judgment: pension surplus ($2.77B) counted at 50% after tax; at zero the buy price is $727 (~7.4%/yr).
+- Numbers: Webull + FY2025 results release. Write-up `industries/conglomerates/GHC/research.md`.
+- Review on: FY2026 10-K (late Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/6ozrdcVtTGrxoMy6eoh5bt
