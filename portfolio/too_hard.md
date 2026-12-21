@@ -170,3 +170,12 @@ by the screening code; move one here when a person has looked at it.
 | TPG | asset_managers_brokers | 2026-12-19 | unpredictable earnings | 10-yr ROE ~3% (SEC data). Details: `industries/asset_managers_brokers/_industry.md`. | ROE >= 12% |
 | JEF | asset_managers_brokers | 2026-12-19 | unpredictable earnings | 10-yr ROE 6%, First Brands-related losses 2025 [Reference]. Details: `industries/asset_managers_brokers/_industry.md`. | ROE >= 12% |
 | VIRT | asset_managers_brokers | 2026-12-19 | unpredictable earnings | trading-volume boom-bust. Details: `industries/asset_managers_brokers/_industry.md`. | n/a |
+| PFE | pharma_biotech | 2026-12-21 | unpredictable earnings | patent cliff: Eliquis (2028), Ibrance, Xtandi, Prevnar pressure; 2027 sales guided lower [Reference]; COVID revenue gone. Details: `industries/pharma_biotech/_industry.md`. | 2028 earnings visible after cliff |
+| BMY | pharma_biotech | 2026-12-21 | unpredictable earnings | patent cliff 2028 (Eliquis, Opdivo) on ~half of sales; GAAP loss 2024 (Karuna IPR&D). Details: `industries/pharma_biotech/_industry.md`. | post-2028 earnings base clear |
+| BIIB | pharma_biotech | 2026-12-21 | unpredictable earnings | MS franchise falling, Alzheimer's (Leqembi) uncertain; per-share retained test negative. Details: `industries/pharma_biotech/_industry.md`. | new drugs replace MS decline |
+| TEVA | pharma_biotech | 2026-12-21 | unpredictable earnings | generic price wars, 10-yr ROE negative, debt 4x EBITDA, opioid settlements. Details: `industries/pharma_biotech/_industry.md`. | n/a |
+| VTRS | pharma_biotech | 2026-12-21 | unpredictable earnings | losses, generics, debt; FDA warning letter (Indore plant). Details: `industries/pharma_biotech/_industry.md`. | n/a |
+| OGN | pharma_biotech | 2026-12-21 | unpredictable earnings | negative equity, debt 7x EBITDA, 2025 sales-practice probe [Reference]. Details: `industries/pharma_biotech/_industry.md`. | n/a |
+| ELAN | pharma_biotech | 2026-12-21 | unpredictable earnings | losses, debt 7.6x EBITDA. Details: `industries/pharma_biotech/_industry.md`. | n/a |
+| JAZZ | pharma_biotech | 2026-12-21 | unpredictable earnings | losses 2025, Xywav generic risk. Details: `industries/pharma_biotech/_industry.md`. | n/a |
+| MRNA | pharma_biotech | 2026-12-21 | unpredictable earnings | losses since 2023 after COVID. Details: `industries/pharma_biotech/_industry.md`. | two profit years |

@@ -1587,6 +1587,16 @@ Format:
 - Method: EV/owner earnings; growth 8% then 6%, terminal 3%, payout 75%, exit 18x, MOS 30% (medium risk).
 - Review on: Q2 FY2027 results (late Jan 2027); FY2026 10-K leases still TODO.
 
+## 2026-12-21 — Pharma and biotech — industry study + 10 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (close 2026-12-18 → buy): ZTS 80.33→64 (~15%/yr, closest), UTHR 561.23→334 (~5%),
+  VRTX 524.96→233, ABBV 285.17→113, LLY 1315.00→534, GILD 156.56→56, IDXX 710.73→232, JNJ 254.11→93, AMGN 475.54→132,
+  MRK 136.02→33 (40% MOS, Keytruda 2028).
+- Why: wind neutral (Medicare price talks, 2025 MFN deals, patent cliffs vs new drug classes). Owner earnings deduct a third
+  of 10-yr deal spending as the cost of refilling pipelines. Animal health (ZTS, IDXX) fits our rules best; ZTS fell ~38% in 2026.
+- Too hard: PFE, BMY, BIIB, TEVA, VTRS, OGN, PRGO, BHC, ELAN, JAZZ, MRNA, pre-revenue biotech.
+- Adjusted 2026 EPS used for OE is from company guidance as remembered [Reference]; check against FY2026 8-Ks (Jan-Feb 2027).
+- Review on: FY2026 results (late Jan-Feb 2027).
 ## 2026-12-21 — MCK (McKesson): Watch at $557 (Duet)
 
 - Close 2026-12-18 $1,058.97 → buy price $557 (20%/yr price; intrinsic $874, less 30% = $612). Expected ~6%/yr at 18x exit.
