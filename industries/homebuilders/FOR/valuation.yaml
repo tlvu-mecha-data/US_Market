@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FOR"
+name: "Forestar Group Inc."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # controlled by D.R. Horton, which buys ~86% of its lots (related-party pricing); land developer; MOS 40%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end Sep 30) and 30 Sep 2026 balance sheet; Q4 FY2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 2026); Webull close 2026-12-21"
+notes: "FY2026 release: revenue 1,635.1, lots sold 13,545 at ~$111.2k, gross margin ~19.7%, pre-tax 192.1 (11.7%), net income 142.6, EPS $2.78; Q4 EPS $1.15. ~86% of FY2026 lots sold to D.R. Horton (11,629 of 13,545, derived). Lots owned 58,200 + controlled 26,200; 21,500 owned lots under contract (~$2.2B), 18,600 subject to D.R. Horton right of first offer. Cash 657, debt 794.2, net debt to capital 6.7%, liquidity $1.3B; real estate $2.53B. BVPS $37.56 (+8%). FY2027 guide: 12,000-13,000 lots, revenue $1.4-1.5B. No dividend."
+
+market:
+  price: 19.08
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 51.3    # 51.07m shares (Webull total), plus dilution
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 794
+  lease_liabilities: 0
+  cash: 657
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 1
+  non_operating_assets: 0
+
+# history: Webull; equity_end approximated as book value per share x shares (FY2026 actual).
+history:
+  - {year: 2019, revenue: 428, net_income: 33, dividends: 0, buybacks_net: , equity_end: 808, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 932, net_income: 61, dividends: 0, buybacks_net: , equity_end: 872, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1326, net_income: 110, dividends: 0, buybacks_net: , equity_end: 1003, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1519, net_income: 179, dividends: 0, buybacks_net: , equity_end: 1199, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1437, net_income: 167, dividends: 0, buybacks_net: , equity_end: 1374, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1509, net_income: 203, dividends: 0, buybacks_net: , equity_end: 1599, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1662, net_income: 168, dividends: 0, buybacks_net: , equity_end: 1777, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 1635, net_income: 143, dividends: 0, buybacks_net: , equity_end: 1916, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 150   # [Inference] ~10% net margin on ~$1.5B revenue (FY2021-26 8.3-13.5%); FY2027 guide $1.4-1.5B revenue.
+                                   # Cash flow is mostly reinvested in land; net income treated as owner earnings (land is working capital).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

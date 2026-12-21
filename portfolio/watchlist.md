@@ -42,6 +42,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [USB](../industries/banks/USB/research.md) | banks | neutral | $52.40 | 2026-12-18 | $59.21 | **$40.99** | 27.8% above | 13.6% | 12.1% | 15.8% | P/B 1.23x | 2026-12-19 |
 |  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $113.71 | 2026-12-18 | $135.52 | **$88.70** | 28.2% above | 13.8% | 17.8% | 20.3% | P/B 1.72x | 2026-12-19 |
 |  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $32.00 | 2026-12-17 | $39.99 | **$24.91** | 28.4% above | 13.2% | 16.6% | — | EV/OE 14.7x | 2026-12-18 |
+|  | [FOR](../industries/homebuilders/FOR/research.md) | homebuilders | neutral | $19.08 | 2026-12-21 | $36.80 | **$14.77** | 29.1% above | 14.2% | 13.0% | 4.0% | EV/OE 8.1x | 2026-12-21 |
 |  | [GRBK](../industries/homebuilders/GRBK/research.md) | homebuilders | neutral | $47.52 | 2026-12-21 | $74.86 | **$36.48** | 30.2% above | 13.7% | 27.3% | 15.9% | EV/OE 9.5x | 2026-12-21 |
 |  | [BKNG](../industries/internet_platforms/BKNG/research.md) | internet_platforms | tailwind | $148.21 | 2026-12-17 | $172.45 | **$112.77** | 31.4% above | 13.6% | 56.8% | — | EV/OE 17.1x | 2026-12-18 |
 |  | [NFLX](../industries/media_entertainment/NFLX/research.md) | media_entertainment | tailwind | $63.07 | 2026-12-21 | $68.41 | **$47.89** | 31.7% above | 13.7% | 37.5% | 54.7% | EV/OE 22.9x | 2026-12-21 |

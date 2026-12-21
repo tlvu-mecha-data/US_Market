@@ -2535,3 +2535,7 @@ Format:
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (pet coke terms, debt maturities).
 - Review on: FY2026 results (Feb 2027), or a price near $52-67.
 - Plain-English doc: to follow (daily document limit reached 2026-12-21).
+
+## 2026-12-21 — FOR — Watch, buy $14.77 (Duet)
+- Price $19.08 (Webull close), 0.51x book, 6.9x earnings. Intrinsic $37; 20%-a-year price $14.77 (MOS 40%); ~14%/yr on normal OE $150M, ~8% if $120M.
+- Controlled by D.R. Horton, which bought ~86% of FY2026 lots; ROE 8%; 20-cent test fails (8-10c). FY2027 revenue guide down. Research: `industries/homebuilders/FOR/`.
