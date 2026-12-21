@@ -2561,3 +2561,10 @@ Format:
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO.
 - Review on: FY2026 results (Feb 2027), the CCS permit, or a price near $6.40.
 - Plain-English doc: to follow (daily document limit reached 2026-12-21).
+
+## 2026-12-21 — ENVA (Enova): Watch, buy price $118.28 (Duet)
+
+- Decision: Watch. 20%/yr price $118.28 (tangible book $52.10, 25% ROTCE, EPS ~$13, 50% kept, exit 2.5x); intrinsic $205 less 40% = $123. Price $169.45 (close 2026-12-21), ~11%/yr expected; needs ~30% fall.
+- Quality: ROE ~22% avg, ~21c per $1 kept per share since 2016 (passes narrowly), big buybacks.
+- Why not now: record profit in a good credit year, loans +30%, ~8% of loans charged off each quarter, no deposits after the bank deal was withdrawn.
+- Numbers: Webull, checked against the Q3 2026 results release. Write-up `industries/consumer_finance/ENVA/research.md`.

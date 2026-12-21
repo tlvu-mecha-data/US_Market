@@ -1,0 +1,48 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ENVA"
+name: "Enova International, Inc."
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Online lender to small businesses (~68% of loans) and non-prime consumers (~32%); NCO ~8%;
+                           # funded by ~$5.4B of debt, no deposits (Grasshopper Bank purchase withdrawn Sep 2026).
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (Morningstar copy of the press release); pymnts (Oct 2026) for loan mix and the withdrawn bank deal; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Tangible book = equity $1,568.6m - goodwill $279.3m - intangibles $1.9m = $1,287.4m / 24.71m shares = $52.10 (Q3 2026). No dividend; capital returned by buybacks. equity_end = Webull book per share x diluted shares [Inference]; 2020 profit lifted by the switch to fair value accounting and the OnDeck purchase [Inference]."
+
+market:
+  price: 169.45            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 26.43  # Q3 2026 diluted average (Webull); 24.71m outstanding
+
+history:
+  - {year: 2016, net_income: 35, dividends: 0, buybacks_net: 0, equity_end: 243}
+  - {year: 2017, net_income: 29, dividends: 0, buybacks_net: 5, equity_end: 287}
+  - {year: 2018, net_income: 70, dividends: 0, buybacks_net: 11, equity_end: 364}
+  - {year: 2019, net_income: 37, dividends: 0, buybacks_net: 30, equity_end: 393}
+  - {year: 2020, net_income: 378, dividends: 0, buybacks_net: 56, equity_end: 931}
+  - {year: 2021, net_income: 256, dividends: 0, buybacks_net: 101, equity_end: 1152}
+  - {year: 2022, net_income: 207, dividends: 0, buybacks_net: 139, equity_end: 1272}
+  - {year: 2023, net_income: 175, dividends: 0, buybacks_net: 148, equity_end: 1361}
+  - {year: 2024, net_income: 209, dividends: 0, buybacks_net: 277, equity_end: 1308}
+  - {year: 2025, net_income: 308, dividends: 0, buybacks_net: 206, equity_end: 1448}
+
+financial:
+  bvps: 52.10              # tangible book per share, Q3 2026 (Webull balance sheet)
+  sustainable_roe: 0.25    # [Inference] normalized EPS ~$13 / $52.10: GAAP EPS $11.52 (2025), TTM ~$14.50 (ROTCE ~30%, a good year:
+                           # NCO 8.1%, loans +30%); ROE averaged ~22% 2016-2025 on total equity incl. goodwill
+  retention: 0.50          # [Fact] no dividend; buybacks at ~3x tangible book; [Inference] half of profit funds loan growth
+  eps_normalized: 13.0
+  growth_1_5: 0.08         # [Fact] Q3 2026 originations +31%, loans +30%; [Inference] 8% through a cycle
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.5             # ~10x normalized earnings [Guess]; today 3.3x tangible book, ~11.7x TTM EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
