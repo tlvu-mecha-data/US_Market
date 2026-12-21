@@ -1597,3 +1597,64 @@ Format:
 - Too hard: PFE, BMY, BIIB, TEVA, VTRS, OGN, PRGO, BHC, ELAN, JAZZ, MRNA, pre-revenue biotech.
 - Adjusted 2026 EPS used for OE is from company guidance as remembered [Reference]; check against FY2026 8-Ks (Jan-Feb 2027).
 - Review on: FY2026 results (late Jan-Feb 2027).
+## 2026-12-21 — MCK (McKesson): Watch at $557 (Duet)
+
+- Close 2026-12-18 $1,058.97 → buy price $557 (20%/yr price; intrinsic $874, less 30% = $612). Expected ~6%/yr at 18x exit.
+- Why: best US drug distributor (suppliers fund inventory, ~63c per $1 of capital used, steady volume, oncology and tech growth,
+  cash returned) but ~25.6x owner earnings; per-share growth now mostly from buybacks at high prices (20c test ~16c per share).
+- Review on: Q3 FY2027 results (early Feb 2027), FY2028 guide (May 2027), Med-Surg separation terms, drug-pricing laws.
+
+## 2026-12-21 — MCD (McDonald's): Watch, buy price $138 (Duet)
+
+- Decision: Watch. Intrinsic $184 (10% discount, 6%/4.5%/2.5% growth); 25% margin of safety (low risk) → $138; 20%/yr price with 20x exit $144. Price $282.60 (close 2026-12-18), ~23.7x unlevered owner earnings (~$10.2B), ~7%/yr expected.
+- Quality: equity negative, ROE not meaningful; return on assets ~15%, ROIC ~25%. 20c test fails: ~17c per share 2019-25, ~11c counting the extra $8.1B of debt.
+- Why not now: price needs to fall ~51%; US comparable sales -0.2% in Q3 2026, low-income customers squeezed, ~$42B debt, new units mostly low-royalty licensed markets.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1; 2026 outlook from the Q4 2025 call. Write-up `industries/restaurants_leisure/MCD/research.md`.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-21 — APD (Air Products) — Watch at $100 (Duet)
+
+- Decision: Watch. Buy price $100 (20%-a-year price $100.23; intrinsic $185 less 35% = $120). Close $289.32 (2026-12-18);
+  ~1.6%/yr expected at an 18x exit, ~8% if today's ~25x holds.
+- Why: same industrial-gas moat as Linde, core profit growing again (adj. EPS $13.45, +12%; FY2027 guide $14.15-14.50), but
+  ~$6.9B pre-tax written off on clean-hydrogen and other projects in FY2025-26, debt $3.3B → $17.8B since 2019, and NEOM
+  green ammonia (one-third owned, APD sells the output) still unproven. 20c test fails: ~17c per share on adjusted EPS before
+  write-offs, ~7-11c on all capital added.
+- Method: EV/unlevered owner earnings ~$3.05B; NEOM's own non-recourse debt and partners' equity netted out, APD's stake at
+  zero; growth 6% then 5%, payout 55%, exit 18x, MOS 35% (high risk). Numbers from Webull, checked against 8-K releases
+  (FY2025, Q3 FY2026, FY2026, Louisiana exit) and the FY2026 annual report.
+- Review on: Q1 FY2027 results (~early Feb 2027), NEOM start-up and first ammonia prices.
+- Plain-English doc: https://claude.ai/artifact/Q2rc4iPuw5nQYVjciWBrAw
+
+## 2026-12-21 — WCN (Waste Connections): Watch, buy price $59 (Duet)
+
+- Decision: Watch. Intrinsic $94 (10% discount, 8%/7%/3% growth); 30% margin of safety (medium risk) → $66; 20%/yr price with 20x exit $59. Price $169.62 (close 2026-12-18), ~32.4x unlevered owner earnings (~$1.61B), ~1.7%/yr expected (~11% if the multiple holds).
+- Quality: best margins of the big three (adj. EBITDA 34.0% Q3 2026), landfill moat. ROE 8-14% on start equity (GAAP, after write-offs). 20c test fails: ~17c per share 2018-25 and ~13c 2021-25 on adjusted EPS, ~9c counting ~$5B of added debt. The tool's 91.5c (2020-25) starts from a write-off year; ignore it.
+- Why not now: needs a ~65% fall; volume falling (−2.8% FY2025, −1.2% Q3 2026); recurring write-offs; Chiquita Canyon lawsuits (California AG Oct 2026, LA County) with no amount stated.
+- Numbers: Webull, checked against the FY2025 and Q3 2026 8-K exhibit 99.1. Write-up `industries/business_services/WCN/research.md`; Claude Doc https://claude.ai/artifact/DWci15rKDV3UwuWEpu2v5z.
+- Review on: FY2026 10-K (Feb 2027): Chiquita reserve, Item 3, 2027 FCF guide, volume.
+
+## 2026-12-21 — WCC (WESCO International): Watch, buy price $141 (Duet)
+
+- Decision: Watch. Intrinsic $322 (10% discount, 7%/5%/3% growth); 35% margin of safety (medium-high risk) → $209; 20%/yr price with 15x exit $141. Price $320.06 (close 2026-12-18), ~18.5x unlevered owner earnings (~$1.15B normal), ~6.7%/yr expected.
+- Quality: largest US electrical/datacom/utility distributor (Anixter merged 2020); ROE 14-25% on start common equity 2021-25, net margin ~3%, never a loss. 20c test fails: ~12c from 2021, ~13c per share 2019-25 (~17-18c counting 2026E); the tool's 30c starts from the 2020 merger year (profit $70M), ignore it. Free cash flow ~42% of profit 2021-25.
+- Why not now: price about at intrinsic value; data-centre boom (~25% of sales, +40-55%/yr, few big buyers) flatters 2026; debt $6.0B (2.8x EBITDA); 2025 FCF $54M and 2026 FCF guide cut to $300-600M; ERP costs ~$120M/yr left out of adjusted profit.
+- Numbers: Webull, checked against the FY2025 and Q3 2026 releases. Write-up `industries/business_services/WCC/research.md`; Claude Doc https://claude.ai/artifact/1Uq6pEoxM3mp23fFwF2wEB.
+- Review on: FY2026 results and 2027 outlook (Feb 2027): backlog shipping, FCF, ERP cost end date.
+
+## 2026-12-21 — LEN (Lennar): Watch, buy price $34
+
+- Asked by Murphy (price $61.98, near the 52-week low, ~0.68x book).
+- Decision: Watch. Normal (through-cycle) unlevered owner earnings ~$1.75B (17% gross margin, ~75,000 homes); ~10.4x EV/OE. Intrinsic $90 (bear $51, bull $129); 40% margin of safety (high risk) → $54; 20%/yr price with 9x exit $34 → buy price $34. Expected ~8%/yr at today's price if earnings return to normal.
+- Quality: ROE 3.8% FY2026 (14.5% average FY2019–26); 20c test fails (14.5c per share even FY2019→FY2024; ~3–6c on normal earnings).
+- Why not now: Q4 FY2026 EPS $0.06, home gross margin 12.2% (Q1 FY2027 guide ~11%) vs 21–25% at DHI/PHM/NVR; volume-first plus land-light (97% optioned, Millrose) squeezes margins when sales slow; orders −20%; buybacks + dividends 171% of FY2026 profit.
+- Numbers: Webull, checked against the FY2026 results release (16 Dec 2026) and Millrose spin-off release. Write-up `industries/homebuilders/LEN/research.md`.
+- Review on: Q1 FY2027 results (Mar 2027), FY2026 10-K (Jan 2027), dividend decision.
+
+## 2026-12-21 — YUM (Yum! Brands): Watch, buy price $60.51 (Duet)
+
+- Decision: Watch. Intrinsic $86 (10% discount, 7%/5%/2.5% growth); 30% margin of safety (medium risk) → $60.51; 20%/yr price with 20x exit $65. Price $165.65 (close 2026-12-18), ~29x unlevered owner earnings (~$1.85B pro forma without Pizza Hut), ~3%/yr expected (~10% if the multiple held).
+- Quality: ~98% franchised KFC + Taco Bell; ROA ~21%, ROIC ~50%; equity negative (ROE meaningless). 20c test fails: ~9c per share 2019-25 on GAAP EPS, ~12c on normalized EPS, ~7c counting new debt.
+- Why not now: needs a ~63% fall; Pizza Hut sold Aug-Sep 2026 ($2.38B proceeds, $1.68B gain inflates TTM EPS to $12.46); Taco Bell US comps -4% in Q3 2026 after a cyclospora outbreak; $11.6B debt; IRS claim reported at ~$4B+ over a 2014 reorganization with no reserve [Reference, to confirm].
+- Numbers: Webull, checked against the Q3 2026 10-Q, the 1 Sep 2026 8-K and the Q4 2025 release. Write-up `industries/restaurants_leisure/YUM/research.md`; Claude Doc https://claude.ai/artifact/JZ8tHfcrdqboMHcCsFYSjX.
+- Review on: Q4 2026 results (Feb 2027): Taco Bell US comps, 2027 outlook, use of Pizza Hut cash, IRS case in the 10-K.

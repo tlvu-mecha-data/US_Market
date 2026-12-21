@@ -1,0 +1,68 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MCD"
+name: "McDonald's Corporation"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # ~95% franchised, 45,000+ restaurants in 100+ countries, owns land/buildings under many stores (rent income);
+                           # most predictable earnings in the industry. Offsets: ~$42B debt (by design), US traffic weak in 2026.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked from this session); Q3 2026 checked against the 8-K exhibit 99.1 (sec.gov Archives, via web fetcher): revenue, operating income, net income, EPS, restructuring charges, comparable sales; FY2026 outlook from the Q4 2025 call (Feb 11 2026); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Equity is negative (-$0.34B at Q3 2026) because of debt-funded buybacks, so ROE is meaningless; judged on return on assets, ROIC and the per-share retained earnings test."
+
+market:
+  price: 282.60            # close 2026-12-18 (Webull pre_close on 12-21)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 708.3  # Q3 2026 diluted average (Webull / 8-K)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 42150    # $39,820m debt (Webull Q3 2026) + ~$2,330m finance leases (FY2025 level; TODO confirm Q3 2026 in 10-Q)
+  lease_liabilities: 0     # operating leases treated as rent: their cost is in net income
+  cash: 1193
+  short_term_investments: 0
+  operating_cash_needed: 500  # ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0  # affiliates (~$3.0B, incl. McDonald's China stake) earn income already counted in operating income
+
+# history: Webull annual statements. Equity negative every year; ROE not meaningful.
+history:
+  - {year: 2016, revenue: 24621.9, net_income: 4686.5, dividends: 3058.2, buybacks_net: 10871.6, equity_end: , d_and_a: 1516.5, capex: 1821.1, sbc: , interest_expense: 856.8, other_adjustments: 0}
+  - {year: 2017, revenue: 22820.4, net_income: 5192.3, dividends: 3089.2, buybacks_net: 4228.9, equity_end: , d_and_a: 1363.4, capex: 1853.7, sbc: , interest_expense: 940.3, other_adjustments: 0}
+  - {year: 2018, revenue: 21257.9, net_income: 5924.3, dividends: 3255.9, buybacks_net: 4804.5, equity_end: , d_and_a: 1482.0, capex: 2741.7, sbc: , interest_expense: 982.2, other_adjustments: 0}
+  - {year: 2019, revenue: 21364.4, net_income: 6025.4, dividends: 3581.9, buybacks_net: 4625.7, equity_end: -8210.3, d_and_a: 1617.9, capex: 2393.7, sbc: , interest_expense: 1036.9, other_adjustments: 0}
+  - {year: 2020, revenue: 19207.8, net_income: 4730.5, dividends: 3752.9, buybacks_net: 612.3, equity_end: -7824.9, d_and_a: 1751.4, capex: 1640.8, sbc: , interest_expense: 1197.1, other_adjustments: 0}
+  - {year: 2021, revenue: 23222.9, net_income: 7545.2, dividends: 3918.6, buybacks_net: 559.8, equity_end: -4601.0, d_and_a: 1868.1, capex: 2040.0, sbc: , interest_expense: 1213.8, other_adjustments: 0}
+  - {year: 2022, revenue: 23182.6, net_income: 6177.4, dividends: 4168.2, buybacks_net: 3647.8, equity_end: -6003.4, d_and_a: 1870.6, capex: 1899.2, sbc: , interest_expense: 1029.0, other_adjustments: 0}
+  - {year: 2023, revenue: 25493.7, net_income: 8468.8, dividends: 4532.8, buybacks_net: 2794.5, equity_end: -4706.7, d_and_a: 1978.2, capex: 2357.4, sbc: , interest_expense: 1155.8, other_adjustments: 0}
+  - {year: 2024, revenue: 25920.0, net_income: 8223.0, dividends: 4870.0, buybacks_net: 2496.0, equity_end: -3797.0, d_and_a: 2097.0, capex: 2775.0, sbc: , interest_expense: 1409.0, other_adjustments: 0}
+  - {year: 2025, revenue: 26885.0, net_income: 8563.0, dividends: 5115.0, buybacks_net: 1771.0, equity_end: -1791.0, d_and_a: 2199.0, capex: 3365.0, sbc: , interest_expense: 1540.0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10200  # UNLEVERED. TTM to Q3 2026 net income $8,994m; add back ~$160m after-tax restructuring
+                                    # ("Accelerating the Organization") -> ~$9,150m normal. D&A $2,274m TTM; maintenance capex taken as
+                                    # 1.1x D&A ($2,500m); the rest of capex ($3.7-3.9B guided for 2026) builds new US/IOM stores and is growth.
+                                    # Add after-tax interest: ~$1,630m x (1-22%) = ~$1,270m. Total ~$10,195m, taken as $10,200m.
+                                    # SBC already in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06                  # [Inference] operating income +5.5%/yr 2019-TTM; 2026 guide ~4.5% unit growth (mostly low-royalty
+                                    # licensed markets), comps +1.5% global / -0.2% US in Q3 2026; EPS +7% YTD incl. buybacks
+  growth_6_10: 0.045
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95                # [Fact pattern] dividends + buybacks ~ all of free cash flow
+  holding_years: 5
+  exit_ev_oe: 20                    # [Guess] below today's ~23.6x; the best-known franchisor growing mid-single digits
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

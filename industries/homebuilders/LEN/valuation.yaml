@@ -1,0 +1,71 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LEN"
+name: "Lennar Corporation"
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cyclical; housing "materially deteriorating" (Q4 FY2026); land-light model now pays to hold
+                           # optioned homesites longer (margin squeeze, impairments); gross margin 12.2% Q4, ~11% guided Q1
+                           # FY2027 vs ~21-25% at DHI/PHM/NVR; FY2027 deliveries guided down to ~70,000. 40% margin of safety.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2025 and quarters to Q3 FY2026 (data.sec.gov blocked); Lennar Q4/FY2026 results release 16 Dec 2026 (finviz copy); Millrose spin-off release Feb 2025; 10-Q Q3 FY2026 cover; Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends 30 Nov. Net income = attributable to Lennar. FY2025 equity fell ~$5.9B from the Millrose spin-off (Feb 2025: $5.5B land + $1.0B cash put into Millrose, ~80% handed to shareholders, the last 20% swapped for Lennar shares Nov 2025). FY2026 D&A/capex not yet available (10-K due ~Jan 2027): left 0."
+
+market:
+  price: 61.98             # Webull last trade 2026-12-21 (prior close $64.02)
+  price_date: "2026-12-21"
+  price_source: "Webull"
+  diluted_shares_m: 235.5  # Q4 FY2026 weighted basic shares per release; 237.9m at 31 Aug 2026 (207.9m A + 30.0m B)
+
+balance_sheet:
+  period: "FY2026 (30 Nov 2026), homebuilding only"
+  short_term_debt: 0
+  long_term_debt: 4272     # homebuilding senior notes and other debts (release). Financial-services warehouse lines left out: they fund mortgages held for sale.
+  lease_liabilities: 0
+  cash: 1287               # homebuilding cash (release)
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 137   # Q3 FY2026 balance sheet
+  non_operating_assets: 0  # ~$2.6B investments (land JVs, tech stakes) left out to stay conservative [Inference]
+
+# history: Webull annual statements; FY2026 from the release (dividends $484m, buybacks $940m).
+history:
+  - {year: 2017, revenue: 12646, net_income: 803, dividends: 38, buybacks_net: 26, equity_end: 7872, d_and_a: 66, capex: 112, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 20572, net_income: 1681, dividends: 49, buybacks_net: 297, equity_end: 14582, d_and_a: 91, capex: 130, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 22260, net_income: 1833, dividends: 51, buybacks_net: 523, equity_end: 15950, d_and_a: 92, capex: 86, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 22489, net_income: 2437, dividends: 195, buybacks_net: 322, equity_end: 17995, d_and_a: 95, capex: 73, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 27131, net_income: 4377, dividends: 310, buybacks_net: 1430, equity_end: 20816, d_and_a: 86, capex: 65, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 33671, net_income: 4562, dividends: 438, buybacks_net: 1039, equity_end: 24101, d_and_a: 87, capex: 57, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 34233, net_income: 3890, dividends: 431, buybacks_net: 1183, equity_end: 26581, d_and_a: 110, capex: 100, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 35441, net_income: 3894, dividends: 549, buybacks_net: 2256, equity_end: 27870, d_and_a: 116, capex: 172, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 34187, net_income: 2058, dividends: 521, buybacks_net: 1808, equity_end: 21959, d_and_a: 134, capex: 189, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 30252, net_income: 832, dividends: 484, buybacks_net: 940, equity_end: 21438, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+# interest: Lennar capitalises homebuilding interest into land and charges it through cost of homes, so it is not split out.
+
+assumptions:
+  normalized_owner_earnings: 1750 # UNLEVERED, through the cycle [Inference]. Normal year: ~75,000 deliveries x ~$370k = ~$27.8B
+                                  # home sales; gross margin 17% (FY2019 20.7% before land-light, FY2025 ~17.5%, FY2026 14.7%,
+                                  # peak FY2022 ~28%; the land-light model costs ~2-3 points for Millrose and other option
+                                  # payments); SG&A 8.8%; homebuilding ~$2.3B + financial services ~$0.4B - corporate/other
+                                  # ~$0.55B = ~$2.1B pre-tax; 25% tax = ~$1.6B; + ~$0.16B after-tax interest (capitalised,
+                                  # ~$4.3B debt at ~5%); ~= $1.75B. About $7.45/share levered (~$6.80 at 17% GM before interest add-back).
+                                  # Range: bear $1.1B (15% GM), bull $2.4B (19% GM).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03                # [Inference] housing shortage helps, but deliveries guided down ~10% for FY2027
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75              # ~25% of earnings must go back into homesites and homes to grow 3%
+  holding_years: 5
+  exit_ev_oe: 9                   # [Guess] homebuilders trade ~8-12x normal earnings; Lennar's 10y range is lower than peers
+  target_return: 0.20
+  margin_of_safety: 0.40          # high risk
+  buy_price_override:

@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WCN"
+name: "Waste Connections, Inc."
+industry: "business_services"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # landfill moat and recession-proof volume, but Chiquita Canyon lawsuits (CA Attorney General Oct 2026, LA County) have no amount yet; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; FY2025 and Q3 2026 figures checked against WCN's earnings releases (8-K exhibit 99.1, 11 Feb 2026 and 21 Oct 2026, sec.gov). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet thread). Q3 2026 (30 Sep 2026): long-term debt 9,427 + current 8, cash 96, equity 7,884, 250.2m shares outstanding, 251.9m Q3 diluted average. 2026 guide (raised twice): revenue ~$10.09B, adjusted EBITDA ~$3.345B, operating cash flow $2.637-2.687B, capex ~$1.25B, adjusted free cash flow $1.40-1.45B. 9M 2026 buybacks $944M. FY2016 includes Progressive Waste merger (June 2016)."
+
+market:
+  price: 169.62            # USD per share, close 2026-12-18 (Webull pre_close during 2026-12-21 session; $170.02 intraday)
+  price_date: "2026-12-18"
+  price_source: "Webull close"
+  diluted_shares_m: 251.9  # Q3 2026 weighted-average diluted (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8
+  long_term_debt: 9427     # includes finance leases
+  lease_liabilities: 0     # TODO: need operating lease liability from 10-K FY2025
+  cash: 96
+  short_term_investments: 0
+  operating_cash_needed: 100   # ~1% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. Net income = GAAP after big write-offs (2020 $477M, 2024 $639M impairments and other
+# operating items; 2024 mostly an early landfill closure). 2017 includes a $270M one-off tax reform gain.
+history:
+  - {year: 2016, revenue: 3376, net_income: 247, dividends: 93, buybacks_net: -20, equity_end: 5648, d_and_a: 464, capex: 345, sbc: , interest_expense: 92, other_adjustments: 0}
+  - {year: 2017, revenue: 4630, net_income: 577, dividends: 132, buybacks_net: -11, equity_end: 6269, d_and_a: 632, capex: 479, sbc: , interest_expense: 122, other_adjustments: 0}
+  - {year: 2018, revenue: 4923, net_income: 547, dividends: 153, buybacks_net: 56, equity_end: 6455, d_and_a: 680, capex: 546, sbc: , interest_expense: 126, other_adjustments: 0}
+  - {year: 2019, revenue: 5389, net_income: 567, dividends: 175, buybacks_net: -4, equity_end: 6934, d_and_a: 744, capex: 666, sbc: , interest_expense: 138, other_adjustments: 0}
+  - {year: 2020, revenue: 5446, net_income: 205, dividends: 200, buybacks_net: 105, equity_end: 6859, d_and_a: 752, capex: 665, sbc: , interest_expense: 157, other_adjustments: 0}
+  - {year: 2021, revenue: 6151, net_income: 618, dividends: 220, buybacks_net: 337, equity_end: 6989, d_and_a: 813, capex: 744, sbc: , interest_expense: 160, other_adjustments: 0}
+  - {year: 2022, revenue: 7212, net_income: 836, dividends: 243, buybacks_net: 421, equity_end: 7109, d_and_a: 919, capex: 913, sbc: , interest_expense: 196, other_adjustments: 0}
+  - {year: 2023, revenue: 8022, net_income: 763, dividends: 271, buybacks_net: -5, equity_end: 7693, d_and_a: 1003, capex: 934, sbc: , interest_expense: 265, other_adjustments: 0}
+  - {year: 2024, revenue: 8920, net_income: 618, dividends: 302, buybacks_net: -7, equity_end: 7860, d_and_a: 1164, capex: 1056, sbc: 78, interest_expense: 315, other_adjustments: 0}
+  - {year: 2025, revenue: 9467, net_income: 1077, dividends: 334, buybacks_net: 500, equity_end: 8245, d_and_a: 1232, capex: 1194, sbc: 79, interest_expense: 322, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1610  # UNLEVERED. Built in research.md §6: levered ~$1.33B on the 2026 guide (operating cash flow
+                                   # ~$2.66B - capex ~$1.25B, all treated as maintenance - SBC ~$0.08B) + after-tax interest
+                                   # ~$0.28B (~$0.36B x (1 - 23%)).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.08                 # [Inference] price ~5%/yr, volume flat to slightly down, tuck-in deals, ~1.5%/yr fewer shares
+  growth_6_10: 0.07                # [Inference] revenue +9.4%/yr 2017-25 with deals funded partly by debt; slower later
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] same exit as WM and RSG; below ~32x today
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk: Chiquita Canyon legal exposure not sized
+  buy_price_override:
