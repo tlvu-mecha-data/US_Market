@@ -338,6 +338,7 @@ _Generated 2026-12-21 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WWD](../industries/aerospace_defense/WWD/research.md) | aerospace_defense | tailwind | $361.25 | 2026-12-17 | $160.57 | **$112.40** | 221.4% above | -2.7% | 18.3% | — | EV/OE 44.4x | 2026-12-18 |
 |  | [LXU](../industries/materials/LXU/research.md) | materials | neutral | $9.95 | 2026-12-21 | $10.67 | **$3.09** | 222.4% above | 2.9% | 13.5% | — | EV/OE 13.7x | 2026-12-21 |
 |  | [NDAQ](../industries/financial_data_exchanges/NDAQ/research.md) | financial_data_exchanges | tailwind | $110.45 | 2026-12-17 | $49.64 | **$34.04** | 224.4% above | -1.9% | 15.6% | 41.6% | EV/OE 38.0x | 2026-12-18 |
+|  | [CRAI](../industries/business_services/CRAI/research.md) | business_services | neutral | $230.56 | 2026-12-21 | $109.74 | **$71.02** | 224.6% above | -3.9% | 21.4% | — | EV/OE 31.8x | 2026-12-21 |
 |  | [CSCO](../industries/tech_hardware/CSCO/research.md) | tech_hardware | neutral | $125.22 | 2026-12-17 | $57.62 | **$38.52** | 225.1% above | -6.5% | 26.9% | — | EV/OE 35.1x | 2026-12-18 |
 |  | [GE](../industries/aerospace_defense/GE/research.md) | aerospace_defense | tailwind | $331.85 | 2026-12-17 | $157.03 | **$102.07** | 225.1% above | -2.1% | 34.5% | — | EV/OE 44.5x | 2026-12-18 |
 |  | [POWL](../industries/electrical_equipment/POWL/research.md) | electrical_equipment | tailwind | $165.72 | 2026-12-17 | $84.36 | **$50.62** | 227.4% above | -9.5% | 27.6% | 65.4% | EV/OE 37.4x | 2026-12-18 |

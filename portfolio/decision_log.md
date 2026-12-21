@@ -2597,3 +2597,14 @@ Format:
 - Quality: credit improving (loss rate 6.40%), big buybacks at ~1.2x tangible book, deposits growing; 20c fails since 2016 (business changed), ~21c since 2022.
 - Why not now: most exposed to the 10% card rate cap push (card yield ~27%); partners taking more profit share.
 - Numbers: Webull, checked against the Q3 2026 results release (SEC exhibit). Write-up `industries/consumer_finance/BFH/research.md`.
+
+## 2026-12-21 — CRAI (CRA International) — Watch at $71.02 (Duet)
+
+- Decision: Watch. Buy price $71.02 (20%-a-year price with a 16x exit; intrinsic $109.74 less 30% is $76.82). Price $230.56
+  (2026-12-21); ~-4%/yr expected (~6% if today's ~28-32x holds).
+- Why: economics and antitrust expert consulting; revenue +9%/yr, EPS $2.53 -> $8.16 (2019-25) with shares -21%; ROE ~21%; passes
+  the per-share 20c test (~22c; tool n/a, pays out ~all). But operating cash flow fell ($22M 2025, -$44M 9M 2026) as forgivable
+  loans to experts and receivables grew; buybacks now partly debt-funded ($148M debt); ~32x ~$50M unlevered owner earnings.
+- Method: EV/owner earnings; growth 6% then 5%, 85% paid out, exit 16x, MOS 30%. Webull FY2018-25 + Q3 FY2026 8-K.
+- Review on: FY2026 results (Feb 2027): cash flow, loans, debt; buy below ~$71-77.
+- Plain-English doc: TODO (daily Doc limit reached; to be added)

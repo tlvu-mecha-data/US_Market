@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CRAI"
+name: "CRA International, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # well-run expert-witness consultant, but people business, falling cash conversion (forgivable loans, receivables), new debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2018-FY2025 and Q3 FY2026 balance sheet; Q3 FY2026 results and FY2026 guidance from CRA's 8-K ex. 99.1 (Nov 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-21 (Duet). 9M FY2026: revenue $626.7M (+13%), net income $38.5M, EPS $5.98 (non-GAAP $6.33), non-GAAP EBITDA 12.3%; operating cash flow -$43.9M (receivables $289.6M). FY2026 guide: revenue $830-840M, non-GAAP EBITDA 12.2-12.8%; forgivable loan amortization +~$15M. Dividend raised 17.5% to $0.67/qtr; buybacks $49.3M YTD. Debt $147.9M (revolver $75M + term loan $72.9M), cash $20.4M (3 Oct 2026). Utilization 78%."
+
+market:
+  price: 230.56            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 6.35   # 6.26M outstanding (Webull Q3 FY2026) plus ~0.1M dilution
+
+balance_sheet:
+  period: "Q3 FY2026 (3 Oct 2026)"
+  short_term_debt: 75
+  long_term_debt: 73
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K
+  cash: 20
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 451, net_income: 21, dividends: 7, buybacks_net: 15, equity_end: 198, d_and_a: 11, capex: 17, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2020, revenue: 508, net_income: 24, dividends: 8, buybacks_net: 11, equity_end: 209, d_and_a: 13, capex: 17, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 566, net_income: 42, dividends: 8, buybacks_net: 40, equity_end: 206, d_and_a: 13, capex: 3, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 591, net_income: 43, dividends: 10, buybacks_net: 26, equity_end: 211, d_and_a: 12, capex: 4, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2023, revenue: 624, net_income: 38, dividends: 11, buybacks_net: 31, equity_end: 212, d_and_a: 12, capex: 2, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2024, revenue: 687, net_income: 47, dividends: 12, buybacks_net: 33, equity_end: 212, d_and_a: 12, capex: 17, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2025, revenue: 752, net_income: 55, dividends: 14, buybacks_net: 47, equity_end: 214, d_and_a: 14, capex: 4, sbc: , interest_expense: 5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 50    # UNLEVERED. FY2026E net income ~$52M (9M $38.5M + Q4 ~$14M); but cash conversion is weak: CFO 2019-25 averaged
+                                   # ~$45M vs net income ~$38M, and 2025-26 CFO fell ($22M in 2025, -$44M 9M 2026) as forgivable loans to
+                                   # experts (long-term notes $48M -> $114M) and receivables grew. Levered ~$44M + after-tax interest ~$6M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.06                 # [Inference] revenue +9%/yr 2019-25, FY2026 guide +11%; margins flat ~12.5% EBITDA
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact-based] dividends + buybacks ~= 110% of profit 2021-25, recently with new debt
+  holding_years: 5
+  exit_ev_oe: 16                   # [Inference] quality consultant; ~32x today
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
