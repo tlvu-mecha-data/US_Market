@@ -1,0 +1,188 @@
+# Apparel, footwear and handbag deep dives, 2026-12-21 (US_Market). OE = owner earnings BEFORE interest, on a NORMAL operating
+# margin (10-year range from SEC data) x a realistic revenue base, taxed; stock pay is in GAAP operating income. Several brands
+# are at cyclical or fashion troughs (NKE, LULU) or peaks (DECK, TPR, RL), so today's margin is not used. Prices: Webull close
+# 2026-12-18. Balance sheet: latest 10-Q via data/latest_quarter.py + checks. Leases left out of debt for all (as in other studies).
+NKE:
+  name: NIKE, Inc.
+  status: watch
+  risk: high
+  price: 31.75
+  shares: 1484.2
+  oe: 3360
+  oe_note: '[Inference] Revenue base $42B (TTM Aug 2026 $45.9B; Q2 FY2027 -11% [Reference]) x normal 10% operating margin (10-yr range 8-15.5%; today ~7%) = $4.2B x 0.80 = $3.36B.'
+  bs:
+    short_term_debt: 2000
+    long_term_debt: 5893
+    lease_liabilities: 0
+    cash: 6903
+    short_term_investments: 2583
+    operating_cash_needed: 3000
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.04
+  payout: 0.85
+  exit: 18
+  mos: 0.4
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Turnaround under CEO Hill (since Oct 2024); Q2 FY2027 revenue -11% to $11.0B, Greater China -29%, digital -14% [Reference, Dec 2026 news].
+LULU:
+  name: lululemon athletica inc.
+  status: watch
+  risk: high
+  price: 90.66
+  shares: 110.1
+  oe: 1220
+  oe_note: '[Inference] Revenue base $10.0B (TTM $10.9B; Q3 FY2026 -9% [Reference]) x normal 17% operating margin (10-yr 16-24%) = $1.7B x 0.72 (tax ~28%) = $1.22B.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 0
+    lease_liabilities: 0
+    cash: 1160
+    short_term_investments: 0
+    operating_cash_needed: 400
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.05
+  payout: 0.85
+  exit: 15
+  mos: 0.4
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price; cash = CashCashEquivalentsRestrictedCash... at 2026-11-01
+  notes: Lean deep dive 2026-12-21. Q3 FY2026 revenue -9% to $2.34B, exits footwear, fourth guidance cut, 2027 a 'reset year' [Reference, Dec 2026 news].
+DECK:
+  name: Deckers Outdoor Corporation
+  status: watch
+  risk: high
+  price: 75.7
+  shares: 135.3
+  oe: 810
+  oe_note: '[Inference] TTM revenue $5.5B x normal 19% operating margin (10-yr 16-24%, TTM 24% at peak) = $1.05B x 0.77 = $0.81B.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 0
+    lease_liabilities: 0
+    cash: 1210
+    short_term_investments: 26
+    operating_cash_needed: 300
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.06
+  payout: 0.9
+  exit: 15
+  mos: 0.35
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. HOKA and UGG; HOKA growth slowed, outlooks cut, tariffs [Reference].
+RL:
+  name: Ralph Lauren Corporation
+  status: watch
+  risk: medium
+  price: 391.35
+  shares: 60.9
+  oe: 850
+  oe_note: '[Inference] TTM revenue $8.3B x normal 13% operating margin (TTM 15.6% is a 10-yr high; range 5-15%) = $1.08B x 0.79 = $0.85B.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 1240
+    lease_liabilities: 0
+    cash: 1426
+    short_term_investments: 396
+    operating_cash_needed: 500
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.06
+  payout: 0.9
+  exit: 16
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Brand elevation since 2017 (fewer discounts, fewer wholesale doors).
+TPR:
+  name: Tapestry, Inc.
+  status: watch
+  risk: medium
+  price: 121.13
+  shares: 204.5
+  oe: 1200
+  oe_note: '[Inference] TTM revenue ~$8.3B x normal 18% operating margin (10-yr ~11-18%; TTM 24% on the Coach boom) = $1.5B x 0.80 = $1.2B.'
+  bs:
+    short_term_debt: 597
+    long_term_debt: 2000
+    lease_liabilities: 0
+    cash: 599
+    short_term_investments: 183
+    operating_cash_needed: 300
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.06
+  payout: 0.9
+  exit: 15
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Coach (~80% of profit), Kate Spade; Capri deal blocked 2024; Stuart Weitzman sold 2025.
+LEVI:
+  name: Levi Strauss & Co.
+  status: watch
+  risk: medium
+  price: 21.65
+  shares: 390.6
+  oe: 508
+  oe_note: '[Inference] TTM revenue $6.35B x normal 10% operating margin (10-yr ~10%) = $635M x 0.80 = $508M.'
+  bs:
+    short_term_debt: 789
+    long_term_debt: 1044
+    lease_liabilities: 0
+    cash: 641
+    short_term_investments: 138
+    operating_cash_needed: 300
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.05
+  payout: 0.85
+  exit: 13
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Denim leader; Dockers sold 2025; Haas family controls votes.
+COLM:
+  name: Columbia Sportswear Company
+  status: watch
+  risk: medium
+  price: 67.15
+  shares: 50.9
+  oe: 265
+  oe_note: '[Inference] Revenue $3.4B x normal 10% operating margin (10-yr 5.5-14%, TTM 7.3%) = $340M x 0.78 = $265M.'
+  bs:
+    short_term_debt: 0
+    long_term_debt: 0
+    lease_liabilities: 0
+    cash: 217
+    short_term_investments: 13
+    operating_cash_needed: 150
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.04
+  payout: 0.9
+  exit: 13
+  mos: 0.3
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price; cash is the Q3 seasonal low (Jun 2026 $624M)
+  notes: Lean deep dive 2026-12-21. Columbia, Sorel, Mountain Hardwear, prAna; Boyle family controls; no debt.
+KTB:
+  name: Kontoor Brands, Inc.
+  status: watch
+  risk: high
+  price: 72.56
+  shares: 54.6
+  oe: 296
+  oe_note: '[Inference] TTM operating income $376M (incl. Helly Hansen, bought 2025) + amortisation $3M = $379M x 0.78 = $296M; margins near 10-yr norm.'
+  bs:
+    short_term_debt: 22
+    long_term_debt: 1118
+    lease_liabilities: 0
+    cash: 56
+    short_term_investments: 0
+    operating_cash_needed: 100
+    minority_interest: 0
+    non_operating_assets: 0
+  g: 0.04
+  payout: 0.9
+  exit: 12
+  mos: 0.35
+  source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
+  notes: Lean deep dive 2026-12-21. Wrangler, Lee, Helly Hansen; debt ~2.7x EBITDA after the deal.

@@ -184,3 +184,9 @@ by the screening code; move one here when a person has looked at it.
 | BRKR | life_science_tools | 2026-12-21 | unpredictable earnings | losses 2025-26, debt 5x EBITDA. Details: `industries/life_science_tools/_industry.md`. | n/a |
 | CRL | life_science_tools | 2026-12-21 | unpredictable earnings | losses 2025, FDA plan to phase out animal testing (2025) hits the core. Details: `industries/life_science_tools/_industry.md`. | n/a |
 | FTRE | life_science_tools | 2026-12-21 | unpredictable earnings | losses since 2023 spin-off. Details: `industries/life_science_tools/_industry.md`. | n/a |
+| UAA | apparel_luxury | 2026-12-21 | unpredictable earnings | losses 2025-26, brand decline since 2016, ROE ~3%. Details: `industries/apparel_luxury/_industry.md`. | two profit years with growth |
+| VFC | apparel_luxury | 2026-12-21 | unpredictable earnings | debt 3x EBITDA, Vans decline, low ROE. Details: `industries/apparel_luxury/_industry.md`. | Vans stabilises |
+| PVH | apparel_luxury | 2026-12-21 | unpredictable earnings | loss TTM 2026, China unreliable-entity listing 2025 [Reference]. Details: `industries/apparel_luxury/_industry.md`. | n/a |
+| CPRI | apparel_luxury | 2026-12-21 | unpredictable earnings | losses, Versace sold, brand decline. Details: `industries/apparel_luxury/_industry.md`. | n/a |
+| WWW | apparel_luxury | 2026-12-21 | unpredictable earnings | losses, debt. Details: `industries/apparel_luxury/_industry.md`. | n/a |
+| GIII | apparel_luxury | 2026-12-21 | unpredictable earnings | lost Calvin Klein/Tommy licences. Details: `industries/apparel_luxury/_industry.md`. | n/a |
