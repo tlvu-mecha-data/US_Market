@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TOL"
+name: "Toll Brothers, Inc."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical luxury builder; net debt to capital 10.9%; MOS 30%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end Oct 31) and Oct 31, 2026 balance sheet; Q4 FY2026 earnings release (8-K Ex. 99.1, sec.gov, Dec 2026); Webull close 2026-12-21"
+notes: "Q4 FY2026 release: FY2026 deliveries 10,484 (FY2025 11,292), ASP $1.008M, adjusted home sales GM 25.8% (27.3%), GAAP 23.7%, impairments and write-offs 109.8 (65.9), net signed contracts 9,862 units / $9.81B (flat), Q4 contracts -14.7% units, backlog $4.81B / 4,097 homes (-12%), buybacks $708.8M at ~$143. FY2027 guidance: 8,500-9,500 deliveries at $1.000-1.010M, adjusted GM 25.0%, SG&A 11.0%, 525-535 communities. Net debt to capital 10.9%; 73,900 lots, 41% owned."
+
+market:
+  price: 128.60
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 91.0    # 90.392m outstanding at 31 Oct 2026, plus small dilution
+
+balance_sheet:
+  period: "FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 2855
+  lease_liabilities: 0
+  cash: 1656
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 7
+  non_operating_assets: 843    # land, apartment and other joint ventures (Webull long-term investments)
+
+# history: Webull; equity_end approximated as book value per share x diluted shares (FY2026 actual equity).
+history:
+  - {year: 2019, revenue: 7224, net_income: 590, dividends: , buybacks_net: , equity_end: 5269, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 7078, net_income: 447, dividends: , buybacks_net: , equity_end: 5063, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 8790, net_income: 834, dividends: , buybacks_net: , equity_end: 5541, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 10276, net_income: 1287, dividends: , buybacks_net: , equity_end: 6465, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9995, net_income: 1372, dividends: , buybacks_net: , equity_end: 7269, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 10847, net_income: 1571, dividends: , buybacks_net: , equity_end: 8048, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 10967, net_income: 1347, dividends: 98, buybacks_net: , equity_end: 8708, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 10970, net_income: 1133, dividends: 98, buybacks_net: 709, equity_end: 8616, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1150  # [Inference] ~11% net margin on ~$10.5B revenue (FY2019-26 margins 6.3-14.5%, avg ~11%);
+                                   # FY2027 guidance (9,000 homes x ~$1.0M, GM 25%, SG&A 11%) points to ~$0.9-1.0B, so this is mid-cycle not trough.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

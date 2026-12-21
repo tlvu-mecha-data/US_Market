@@ -305,8 +305,8 @@ below are free for whichever worker runs out first (rule 5).
 | 75a | ~~DHI~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $86 (intrinsic $158; price $128.23, 11.6x normal earnings ~$3.2B, ~10%/yr). ROE ~21% 5y avg (12% FY2026); 20c ~8c per share; Q4 FY2026 GM ~19.5%, FY2027 closings flat to -6%. `industries/homebuilders/DHI/` | 2026-12-21 |
 | 75b | ~~PHM~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $84 (intrinsic $150; price $112.00, 10.7x normal earnings ~$2.0B, ~12.2%/yr). Q3 2026 home GM 24.8%, debt-to-capital 12%, ROE ~27% 5y; 20c ~13c per share. `industries/homebuilders/PHM/` | 2026-12-21 |
 | 75c | ~~NVR~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $3,455 (intrinsic $5,360; price $4,834.72, 12.8x normal earnings ~$1.05B, ~11%/yr). Land-light, ROE 33-53%, net cash; Q3 2026 GM 18.3%, 9M profit -30%. `industries/homebuilders/NVR/` | 2026-12-21 |
-| 75d | TOL | homebuilders | neutral | Duet | in progress | Luxury builder, ROE 9-23%, 1.35x book, P/E 10.8; screen ~12%/yr | 2026-12-21 |
-| 75e | MTH | homebuilders | neutral | Duet | to do | Entry-level, 0.70x book, ROE fell to 8.8% (2025); screen ~22%/yr | 2026-12-21 |
+| 75d | ~~TOL~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $94 (intrinsic $172; price $128.60, 11x normal earnings ~$1.15B, ~12%/yr). Luxury, adj GM 25.8%, net debt/cap 10.9%; 20c ~13c per share; FY2027 guide 8.5-9.5k homes. `industries/homebuilders/TOL/` | 2026-12-21 |
+| 75e | MTH | homebuilders | neutral | Duet | in progress | Entry-level, 0.70x book, ROE fell to 8.8% (2025); screen ~22%/yr | 2026-12-21 |
 | 75f | KBH | homebuilders | neutral | Duet | to do | Built-to-order, 0.60x book, ROE ~11%; screen ~27%/yr | 2026-12-21 |
 | 75g | MHO | homebuilders | neutral | Duet | to do | Small/mid: 0.87x book, book/share +22%/yr 2018-25, ROE 13%; screen ~25%/yr | 2026-12-21 |
 | 75h | GRBK | homebuilders | neutral | Duet | to do | Small/mid: Texas/Atlanta, ROE 17-29% since 2020, low debt, 1.0x book, P/E 7.6; screen ~24%/yr | 2026-12-21 |

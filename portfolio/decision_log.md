@@ -2347,3 +2347,8 @@ Format:
 - Numbers: Webull, Q3 2026 call via Benzinga; company filings TODO (sustaining capex, segment detail).
 - Review on: FY2026 results (Feb 2027), potash prices, or a price near $46.
 - Plain-English doc: https://claude.ai/artifact/DqtcQ9cmukREwCaPm2Q9P1
+
+## 2026-12-21 — TOL — Watch, buy $94 (Duet)
+- Price $128.60 (Webull close). Intrinsic $172; 20%-a-year price $94; expected ~12%/yr on normal owner earnings $1.15B (11% margin).
+- ROE 8.5-23% (13% FY2026); 20-cent test fails (~13c per share, gains mostly from buybacks). Net debt to capital 10.9%.
+- FY2027 guide: 8.5-9.5k homes, adj. GM 25%; Q4 contracts -15%. Research: `industries/homebuilders/TOL/`.
