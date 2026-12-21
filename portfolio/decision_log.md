@@ -2629,3 +2629,10 @@ Format:
 - Quality: profitable every year, below tangible book, ~4% dividend; but ROE ~12% and 20c fails (~9c).
 - Why not now: credit worsening (Q4 losses guided ~11.5%), 2026 guidance cut, debt 4.6x equity.
 - Numbers: Webull, checked against the Q3 2026 results release (SEC exhibit). Write-up `industries/consumer_finance/RM/research.md`.
+
+## 2026-12-21 — EZPW (EZCORP): Watch, buy price $13.69 (Duet)
+
+- Decision: Watch. 20%/yr price $13.69 (unlevered OE ~$180m, growth 7% then 5%, exit 12x, diluted shares plus all debt); intrinsic $35 less 35% = $23. Price $23.38 (close 2026-12-21), ~9%/yr expected; needs ~41% fall.
+- Quality: turnaround since 2021, record FY2026 (EPS +46%), 20c passes (~27c); but ROE below 8% through FY2023 and record gold prices flatter today.
+- Why not now: record-year earnings, deal-driven growth, controlled company.
+- Numbers: Webull, checked against the Q4 FY2026 results release (SEC exhibit). Write-up `industries/consumer_finance/EZPW/research.md`.

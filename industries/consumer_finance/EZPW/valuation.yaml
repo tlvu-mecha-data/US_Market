@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EZPW"
+name: "EZCORP, Inc."
+industry: "consumer_finance"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Second-largest listed pawn operator (1,590 stores: US 563, Latin America 922, SMG 105); thin profits
+                           # 2017-2023 (losses in 2020); voting control held by Class B shares [Reference]; Latin America ~1/3 of stores.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (Sept year-end; income, cash flow), quarters Q1-Q4 FY2026, Sept 30, 2026 balance sheet, indicators; Q4 FY2026 results release (SEC 8-K exhibit 99.1, Nov 2026); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends Sept 30. Conservative share count: diluted 84.8m (includes convertible notes on an if-converted basis) AND all $521m of debt counted, so the converts are counted twice [Inference: understates value a little]. equity_end left blank."
+
+market:
+  price: 23.38             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 84.78  # Q4 FY2026 diluted average (Webull); 61.35m shares issued (Webull)
+
+balance_sheet:
+  period: "FY2026 year-end (30 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 520
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 295
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 1
+  non_operating_assets: 26 # Cash Converters stake (equity method, $25.5m)
+
+history:
+  - {year: 2017, revenue: 748, net_income: 31, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 24, capex: 25, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2018, revenue: 812, net_income: 37, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 25, capex: 40, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2019, revenue: 847, net_income: 3, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 29, capex: 39, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2020, revenue: 823, net_income: -68, dividends: 0, buybacks_net: 5, equity_end: , d_and_a: 31, capex: 29, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2021, revenue: 730, net_income: 9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 31, capex: 24, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2022, revenue: 886, net_income: 50, dividends: 0, buybacks_net: 2, equity_end: , d_and_a: 32, capex: 32, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2023, revenue: 1049, net_income: 38, dividends: 0, buybacks_net: 17, equity_end: , d_and_a: 32, capex: 40, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2024, revenue: 1162, net_income: 83, dividends: 0, buybacks_net: 12, equity_end: , d_and_a: 33, capex: 36, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2025, revenue: 1274, net_income: 110, dividends: 0, buybacks_net: 7, equity_end: , d_and_a: 33, capex: 39, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2026, revenue: 1695, net_income: 166, dividends: 0, buybacks_net: 11, equity_end: , d_and_a: 38, capex: 45, sbc: , interest_expense: 31, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 180    # UNLEVERED. FY2026 net income $166m + after-tax interest (~$31m paid x 0.74 = ~$23m) = ~$189m;
+                                    # less ~$9m for capex above D&A that is maintenance-like [Inference] -> ~$180m. SBC already a cost.
+                                    # FY2026 is a record year (adj. EBITDA +47%, gold high), so this is not a low-point number.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.07                  # [Fact: Q4 FY2026 release] pawn loans +31% (16% same-store), 190 stores bought in FY2026;
+                                    # [Inference] 7% after the deal-driven jump
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30                # [Fact] no dividend; small buybacks ($11m FY2026); profits go to stores and deals
+  holding_years: 5
+  exit_ev_oe: 12                    # [Guess] below FirstCash: smaller, weaker record, controlled company
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
