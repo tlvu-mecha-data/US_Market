@@ -2375,3 +2375,14 @@ Format:
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (sustaining capex, NCI terms, leases).
 - Review on: FY2026 results (Feb 2027), Middle East supply, US gas prices, or a price near $71-90.
 - Plain-English doc: https://claude.ai/artifact/DBay4drVEf2NBibnaR3cXb
+
+## 2026-12-21 — EXPO (Exponent) — Watch at $36.81 (Duet)
+
+- Decision: Watch. Buy price $36.81 (intrinsic $49.08 less 25%, low risk; the 20%-a-year price is $44.61). Price $93.25
+  (2026-12-21); ~1.8%/yr expected (~9% if today's ~37x holds).
+- Why: best economics in the staffing/education/consulting group: no debt, EBITDA ~28%, capex ~2% of revenue, ROE ~28%, pays out
+  ~100% (dividends + buybacks); failure analysis and product testing demand is steady. But EPS growth only ~6%/yr 2020-25 (~12% in
+  2026), people business, and ~37x owner earnings (~$118M). 20c test n/a (keeps ~8%); per share ~11c.
+- Method: EV/owner earnings; growth 7% then 6%, 90% paid out, exit 25x, MOS 25%. Webull FY2019-25 + Q3 2026 release.
+- Review on: FY2026 10-K (Feb 2027); buy below ~$37-45.
+- Plain-English doc: TODO (daily Doc limit reached; to be added)
