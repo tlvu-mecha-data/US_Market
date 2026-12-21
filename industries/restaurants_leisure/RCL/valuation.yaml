@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RCL"
+name: "Royal Caribbean Cruises Ltd."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Capital-heavy cruise line (ships $1-2B each); lost ~$13.2B in 2020-22 and issued shares (+30%); $22.4B debt.
+                           # Record profits now, but net yield growth slowed to +0.6% (constant currency) in Q3 2026.
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (data.sec.gov blocked from this session); Q3 2026 8-K exhibit 99.1 (sec.gov Archives, via web fetcher); Webull price"
+notes: "Deep dive 2026-12-21 (Duet thread). Valued on below-peak owner earnings because 2026 is a record year in a cyclical, debt-heavy business."
+
+market:
+  price: 318.11            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 268.0  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2239
+  long_term_debt: 20116
+  lease_liabilities: 0
+  cash: 851
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 200
+  non_operating_assets: 0
+
+history:
+  - {year: 2016, revenue: 8496, net_income: 1283, dividends: 346, buybacks_net: 298, equity_end: , d_and_a: 895, capex: 2494, sbc: , interest_expense: 209, other_adjustments: 0}
+  - {year: 2017, revenue: 8778, net_income: 1625, dividends: 437, buybacks_net: 222, equity_end: , d_and_a: 951, capex: 564, sbc: , interest_expense: 48, other_adjustments: 0}
+  - {year: 2018, revenue: 9494, net_income: 1811, dividends: 527, buybacks_net: 571, equity_end: , d_and_a: 1034, capex: 3660, sbc: , interest_expense: 151, other_adjustments: 0}
+  - {year: 2019, revenue: 10951, net_income: 1879, dividends: 603, buybacks_net: 98, equity_end: , d_and_a: 1246, capex: 3025, sbc: , interest_expense: 149, other_adjustments: 0}
+  - {year: 2020, revenue: 2209, net_income: -5797, dividends: 326, buybacks_net: -1431, equity_end: , d_and_a: 1279, capex: 1965, sbc: , interest_expense: 1064, other_adjustments: 0}
+  - {year: 2021, revenue: 1532, net_income: -5260, dividends: 0, buybacks_net: -1622, equity_end: , d_and_a: 1293, capex: 2230, sbc: , interest_expense: 1272, other_adjustments: 0}
+  - {year: 2022, revenue: 8841, net_income: -2156, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 1407, capex: 2710, sbc: , interest_expense: 1178, other_adjustments: 0}
+  - {year: 2023, revenue: 13900, net_income: 1697, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 1455, capex: 3897, sbc: , interest_expense: 1045, other_adjustments: 0}
+  - {year: 2024, revenue: 16484, net_income: 2877, dividends: 107, buybacks_net: 0, equity_end: , d_and_a: 1600, capex: 3268, sbc: , interest_expense: 851, other_adjustments: 0}
+  - {year: 2025, revenue: 17935, net_income: 4268, dividends: 824, buybacks_net: 1159, equity_end: , d_and_a: 1718, capex: 5229, sbc: , interest_expense: 538, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4900   # UNLEVERED, below peak. 2026 adjusted EPS guide $17.85-17.95 [Fact: Q3 2026 8-K] x ~268m shares
+                                    # = ~$4.8B; we use ~$4.3B (EPS ~$16) as a normal year because yields are flattening and 2026 is a
+                                    # record. Maintenance capex taken as equal to D&A (~$1.87B TTM): ships wear out and must be replaced;
+                                    # non-new-ship capex is guided ~$1.5B for 2026, new ships are growth. Add interest ~$0.6B (little tax
+                                    # paid) -> ~$4.9B. SBC already a cost in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.05
+  growth_1_5: 0.07                  # [Fact: 8-K] capacity +6.6% in 2026, ~+4.5% in 2027; net yields +2.1% cc 2026 (+0.6% in Q3);
+                                    # [Inference] ~7%/yr, funded by new ships (growth capex not deducted)
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # [Inference] dividends + buybacks ~$2.8B in 2026 vs ~$4.8B profit; rest goes to new ships
+  holding_years: 5
+  exit_ev_oe: 15                    # [Guess] capital-heavy, cyclical, debt-heavy; below today's ~22x
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

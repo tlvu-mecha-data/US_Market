@@ -1972,3 +1972,11 @@ Format:
 - Numbers: Webull, business facts from FY2025 10-K. Write-up `industries/conglomerates/SEB/research.md`.
 - Review on: FY2026 10-K (Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/6yFHM7owXbGE2bASiuVmv5
+
+## 2026-12-21 — RCL (Royal Caribbean): Watch, buy price $111 (Duet)
+
+- Decision: Watch. 20%/yr price $111 (5 yrs, 15x exit, 60% paid out) is below intrinsic $243 less 40% ($146). Price $318.11 (close 2026-12-21), ~22x unlevered owner earnings on a below-peak ~$4.9B, ~2.6%/yr expected.
+- Quality: best margins among big cruise lines (ROA 10.9% 2025), but 20c test fails over the cycle: 2020-22 losses of $13.2B wiped out all earnings kept since 2016, and diluted shares rose from 210m to 268m.
+- Why not now: record year with yields flattening (Q3 2026 +0.6% cc); $22.4B debt; capital-heavy growth.
+- Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/RCL/research.md`.
+- Review on: Q4 2026 results (late Jan 2027).
