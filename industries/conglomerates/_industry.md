@@ -1,13 +1,3 @@
-# Industry: Conglomerates
-
-Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-21
-Valuation type: Financial (P/B tied to through-cycle ROE), because insurance float and investments dominate
-
-> **Verdict: neutral.** Only three listed US companies are filed here by their SEC code: Berkshire Hathaway, Loews and Icahn
-> Enterprises. Industrial "conglomerates" (HON, MMM, GE) were studied with machinery and aerospace. Both real candidates are
-> insurance-led holding companies, so they are valued on book value and a through-cycle return on equity.
-> Lean study by US_Market (queue row 68e), 2026-12-21. Labels: [Fact] · [Inference] · [Reference].
 # Industry: Conglomerates and diversified holding companies
 
 Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
@@ -34,24 +24,8 @@ Diversified, Cannae, Biglari Holdings and Brookfield Corporation are too hard (d
 complexity). None of the picks is near a 20%-a-year buy price. Seaboard is closest (~0.61x book, ~12%/yr if book grows ~7.5%
 and the price only reaches 0.9x book). Berkshire would earn ~7%/yr from here.
 
-## 1. Economics
+## 1. Industry economics
 
-- Value comes from capital allocation: cheap insurance float invested in whole businesses and stocks (BRK), or buybacks below
-  book value (L). The test is growth in book value per share across a full cycle.
-- [Fact, SEC] Berkshire equity $255.6B (2015) → $717.4B (2025) → $761.4B (Q3 2026): ~10.9%/yr with no dividends. GAAP profit
-  swings with unrealised gains (2022: -$22.8B; 2023: +$96.2B), so ROE is measured on book-value growth, not on GAAP profit.
-- [Fact, SEC] Loews equity roughly flat at $17.6-18.7B since 2015, but shares fell from 363M to 209M (diluted), so book per
-  share compounded ~6%/yr.
-
-## 2. Decisions (deep dives 2026-12-21)
-
-| Ticker | Price | Buy price | Intrinsic | P/B now | Exp. return/yr | Note |
-|---|---|---|---|---|---|---|
-| BRK-B | 577.74 | **275** | 366 | 1.64x | ~6.6% | Abel CEO since Jan 2026; ~$350B+ cash [Reference] |
-| L | 103.92 | **54** | 78 | 1.15x | ~5.9% | CNA-driven; buys back below book |
-
-- **Too hard:** IEP (Icahn Enterprises: losses, distribution cuts, 2023 short-seller report and SEC settlement over undisclosed
-  pledges [Reference]; price $2.44).
 - **How they make money.** (1) Owners of whole businesses plus a stock portfolio: Berkshire (insurance float, BNSF, BHE,
   manufacturers, retailers, ~$325B cash [Reference, Q3 2026]). (2) Family-controlled holding companies: Loews (~92% of CNA
   insurance, Boardwalk Pipelines, Loews Hotels), Seaboard (pork, commodity trading and milling in Africa/South America,
@@ -130,3 +104,16 @@ Rough 20%-a-year prices (10 years, growth and exit multiple as shown; deep dives
 | SXI | to do (Duet) | | |
 | GFF | to do (Duet) | | |
 | DJCO | to do (Duet) | | |
+
+## US_Market deep dives done in parallel (2026-12-21)
+
+Both workspaces claimed this industry within minutes of each other. US_Market had already valued two names before seeing
+Duet's study; they are kept so the work isn't lost (P/B model, 10% / 9% through-cycle ROE):
+
+| Ticker | Price | Buy price | Intrinsic | P/B now | Exp. return/yr | Files |
+|---|---|---|---|---|---|---|
+| BRK-B | 577.74 | **275** | 366 | 1.64x | ~6.6% | `BRK-B/` (B-equivalent share count is a [Reference] figure, TODO check 10-Q) |
+| L | 103.92 | **54** | 78 | 1.15x | ~5.9% | `L/` |
+
+US_Market also judged IEP Too hard (losses, distribution cuts, 2023 short-seller report and SEC settlement on share pledges).
+Duet's rows 74a (BRK-B) and 74b (L) can reuse or overwrite these files.
