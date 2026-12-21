@@ -32,6 +32,6 @@ conglomerates: {status: not_started, wind: neutral, updated: null, best: null, s
 tech_hardware: {status: done, wind: neutral, updated: "2026-12-18", best: [AAPL, APH, MSI], suggested: [NSSC, GRMN, FN]}
 food_household: {status: done, wind: headwind, updated: '2026-12-18', best: KO, suggested: [KO, PG, PEP, PM, COST, MNST, CASY, SFM, FIZZ, INGR]}  # consumer staples study incl. food/drug retail (Duet)
 autos: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
-materials: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
+materials: {status: in_progress, wind: headwind, updated: '2026-12-21', best: null, suggested: []}  # Duet: chemicals study done 2026-12-18 (industries/materials/_chemicals.md); packaging study in progress 2026-12-21
 telecom_cable: {status: in_progress, wind: headwind, updated: '2026-12-21', best: null, suggested: []}
 media_entertainment: {status: not_started, wind: headwind, updated: null, best: null, suggested: []}
