@@ -1,0 +1,65 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CCK"
+name: "Crown Holdings Inc"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # can oligopoly with pass-through, but ~$5.9B debt, valuable minority stakes owned by partners, asbestos tail, emerging markets
+tailwind: neutral          # packaging study 2026-12-21: metal cans neutral (cans keep taking share from plastic and glass)
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 and Q3 2026; checked against Crown FY2025 10-K (179 plants, 39 countries, beverage cans ~73% of sales, segment sales and income 2025, competitors, asbestos accrual $177M and $19M paid, debt ~$6B, 113.2M shares Feb 26 2026) and Q3 2026 10-Q (9M sales $10,638M, NI $645M, EPS $5.85, debt $5,853M, cash $629M, leases $204M, NCI equity $526M, buybacks $598M, asbestos $170M, pension liabilities $296M, Brazil tax assessments, 108.05M shares Oct 26 2026), sec.gov stored copies; Q3 2026 call summary and Dec 10 2026 buyback news (Benzinga via Webull); Webull close 2026-12-21"
+notes: "Deep dive 2026-12-21 (Duet thread). Net income is attributable to Crown (minority partners took ~$145M in 2025). equity_end = Webull book value per share x diluted shares (rough). Minority interest valued at ~12x its ~$150M share of profit, not at book ($526M). lease_liabilities line also carries asbestos ($170M) and pension/retiree liabilities ($296M) as debt-like items."
+
+market:
+  price: 118.41            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 108.6  # 108.05M outstanding Oct 26 2026 (10-Q cover) + ~0.5M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 142     # short-term $15 + current maturities $127
+  long_term_debt: 5711
+  lease_liabilities: 670   # operating leases $204 + asbestos accrual $170 + noncurrent pension/retiree $296 (debt-like)
+  cash: 629
+  short_term_investments: 0
+  operating_cash_needed: 280   # ~2% of ~$14B sales
+  minority_interest: 1800      # [Inference] partners' share of profit ~$145-150M x 12; book value $526M
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 11151, net_income: 439, dividends: 0, buybacks_net: 3, equity_end: 928, d_and_a: 425, capex: 462, maintenance_capex: 380, sbc: 0, interest_expense: 381, other_adjustments: 31}
+  - {year: 2019, revenue: 9559, net_income: 510, dividends: 0, buybacks_net: 3, equity_end: 1704, d_and_a: 431, capex: 432, maintenance_capex: 380, sbc: 0, interest_expense: 359, other_adjustments: -103}
+  - {year: 2020, revenue: 9392, net_income: 579, dividends: 0, buybacks_net: 64, equity_end: 2194, d_and_a: 422, capex: 587, maintenance_capex: 380, sbc: 0, interest_expense: 280, other_adjustments: -133}
+  - {year: 2021, revenue: 11394, net_income: -560, dividends: 105, buybacks_net: 948, equity_end: 1976, d_and_a: 447, capex: 816, maintenance_capex: 390, sbc: 0, interest_expense: 199, other_adjustments: 1100}
+  - {year: 2022, revenue: 12943, net_income: 727, dividends: 106, buybacks_net: 722, equity_end: 1871, d_and_a: 460, capex: 839, maintenance_capex: 400, sbc: 0, interest_expense: 285, other_adjustments: -31}
+  - {year: 2023, revenue: 12010, net_income: 450, dividends: 115, buybacks_net: 12, equity_end: 2391, d_and_a: 499, capex: 793, maintenance_capex: 400, sbc: 0, interest_expense: 424, other_adjustments: 86}
+  - {year: 2024, revenue: 11801, net_income: 424, dividends: 119, buybacks_net: 217, equity_end: 2778, d_and_a: 448, capex: 403, maintenance_capex: 400, sbc: 0, interest_expense: 129, other_adjustments: 450}
+  - {year: 2025, revenue: 12365, net_income: 738, dividends: 120, buybacks_net: 505, equity_end: 3060, d_and_a: 456, capex: 413, maintenance_capex: 410, sbc: 0, interest_expense: 365, other_adjustments: 73}
+
+assumptions:
+  normalized_owner_earnings: 1060  # UNLEVERED, after minority partners' share. Normal NI to Crown ~$820M: FY2026 GAAP
+                                   # ~$800M (9M $645M + Q4 ~$155M; adjusted guide $8.35-8.45 x ~110M = ~$925M excludes
+                                   # ~$100M intangible amortization and restructuring); cans volume +4-5% in 2026 but
+                                   # Middle East-linked inflation; 2025 GAAP $738M. OE = $820M + D&A ~$456M (incl. ~$100M
+                                   # amortization) - maintenance capex ~$410M (D&A ex-amortization x 1.15; 2024-25 capex
+                                   # ~$405-415M after the 2021-23 build-out) - WC ~$10M = ~$856M levered, + after-tax
+                                   # interest ~$225M (~$300M on $5.85B debt) = ~$1,080M; trimmed to $1,060M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Guess] global beverage can volumes +4-5% in 2026 (company); Americas ~3%, Asia faster; transit packaging flat
+  growth_6_10: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # dividend ~$1.40-2.10 + buybacks ~$600-800M a year ($2.5B authorized to end-2029)
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess] can makers trade ~9-10x EBITDA in normal times
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

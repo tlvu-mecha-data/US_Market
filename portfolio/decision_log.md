@@ -1980,3 +1980,19 @@ Format:
 - Why not now: record year with yields flattening (Q3 2026 +0.6% cc); $22.4B debt; capital-heavy growth.
 - Numbers: Webull, checked against the Q3 2026 8-K exhibit 99.1. Write-up `industries/restaurants_leisure/RCL/research.md`.
 - Review on: Q4 2026 results (late Jan 2027).
+
+## 2026-12-21 — CCK (Crown Holdings) — Watch at $22.48 (Duet)
+
+- Decision: Watch. Buy price $22.48 (20%-a-year price with a 15x exit; intrinsic $79 less 30% is $55.15). Close $118.41
+  (2026-12-21); ~2.9%/yr expected (~12% if today's ~19.7x multiple holds, because debt and buybacks amplify it).
+- Why: regional can oligopoly (Ball, Ardagh, Crown), aluminium passed through, cans taking share (global volumes +6% in
+  Q3 2026), 179 plants; buybacks cut shares 139M → 108M and a $2.5B authorization runs to 2029. But ~$5.9B debt (~2.6x
+  EBITDA), partners take ~$145M of yearly profit, asbestos ($170M accrued) and pension claims, Signode (~$3.9B, 2018)
+  earns ~5% on its price, and the 20c test fails (~11-13c per share GAAP, ~9c normalized; per-share growth mostly from
+  buybacks).
+- Method: EV/owner earnings on normal NI to Crown ~$820M (FY2026 GAAP ~$800M; adjusted guide $8.35-8.45), unlevered OE
+  ~$1,060M; EV includes minority stakes at ~$1.8B (12x their profit, book $526M), asbestos and pension liabilities;
+  growth 4% then 3.5%, payout 75%, exit 15x, MOS 30% (medium risk). Numbers from Webull, checked against the FY2025 10-K
+  and Q3 2026 10-Q (sec.gov stored copies). 2024 $546M other expense cause and debt maturities TODO.
+- Review on: FY2026 results (early Feb 2027), or a price near $22-55.
+- Plain-English doc: https://claude.ai/artifact/FvRacNZsgw7pDe1tfX4aqv
