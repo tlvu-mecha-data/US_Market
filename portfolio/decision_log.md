@@ -1670,6 +1670,14 @@ Format:
 - Review on: FY2026 results (late January 2027), or a price near $60-75.
 - Plain-English doc: https://claude.ai/artifact/2AW7PWDTKeR98dfqLmvCDo
 
+## 2026-12-21 — Life science tools — industry study + 8 deep dives (US_Market workspace)
+
+- Decision: all Watch. Buy prices (close 2026-12-18 → buy): IQV 268.91→74 (cheapest, 25x OE), MEDP 626.19→238, MTD 1666.55→548,
+  ULS 80.22→26, WAT 483.29→120 (40% MOS, BD merger), TMO 712.39→168, A 184.58→53, DHR 233.17→48.
+- Why: wide moats (installed base, process lock-in) but growth mostly bought; the group rallied in 2026 to 37-45x owner earnings.
+  Retained test fails for most from the COVID peak; MEDP passes.
+- Too hard: ILMN, AVTR, BRKR, CRL, FTRE, loss-making genomic testers.
+- Review on: FY2026 results (late Jan-Feb 2027); WAT pro forma OE is an estimate.
 ## 2026-12-21 — ROL (Rollins): Watch, buy price $15 (Duet)
 
 - Decision: Watch. Intrinsic $22 (10% discount, 7%/6%/3% growth); 30% margin of safety (medium risk) → $15.44; 20%/yr price with 20x exit and 60% payout $15.07. Price $38.06 (Webull 2026-12-21; $37.21 close 2026-12-18), ~32.3x unlevered owner earnings (~$585M), ~-0.3%/yr expected (~9% if the multiple holds).
