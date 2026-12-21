@@ -1,0 +1,67 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADR. Shares: millions of ADR equivalents (1 ADR = 2 ordinary shares).
+
+ticker: "BHP"
+name: "BHP Group Limited"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # price taker: iron ore ~half of profit, copper rising share; China demand
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2026 (June year-ends; data.sec.gov blocked); Webull ADR price"
+notes: "Deep dive 2026-12-21 (Duet thread). FY2022 petroleum business merged into Woodside and Woodside shares handed to BHP owners (~$19.6B in-specie distribution [Reference]; shown here as a dividend; FY2022 net income includes a $10.7B gain on it). FY2018 net income includes a $5.2B loss on the US onshore oil and gas sale. Samarco dam settlement (Brazil, 2024) treated as ~$6B debt-like [Reference]."
+
+market:
+  price: 75.62              # Webull ADR close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull ADR close"
+  diluted_shares_m: 2540    # 5,080m ordinary shares at 30 Jun 2026 / 2
+
+balance_sheet:
+  period: "FY2026 (30 Jun 2026)"
+  short_term_debt: 2684     # current debt and leases (Webull)
+  long_term_debt: 30437     # long-term debt and leases $24,437M + ~$6,000M Samarco settlement payments [Reference]
+  lease_liabilities: 0      # included above
+  cash: 18689
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0      # owner earnings below are BHP's share only (Escondida 42.5% and others excluded)
+  non_operating_assets: 0
+
+# history: Webull. Net income attributable to BHP incl. discontinued items. equity_end = BHP shareholders' equity
+# (book value per ADR x ADRs for FY2017-19 and FY2022-24; FY2020-21 from BHP annual reports [Reference]; FY2025-26 balance sheet).
+# dividends = cash dividends paid (includes some paid to minority partners); FY2022 adds the ~$19.6B Woodside share distribution.
+history:
+  - {year: 2017, revenue: 35740, net_income: 5890, dividends: 2921, buybacks_net: 108, equity_end: 57400, d_and_a: 6184, capex: 4663, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 43129, net_income: 3705, dividends: 5220, buybacks_net: 171, equity_end: 55700, d_and_a: 6288, capex: 5853, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 44288, net_income: 8306, dividends: 11395, buybacks_net: 5408, equity_end: 48500, d_and_a: 5829, capex: 7123, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 38924, net_income: 7956, dividends: 6876, buybacks_net: 143, equity_end: 52200, d_and_a: 6112, capex: 7640, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 56921, net_income: 11304, dividends: 7901, buybacks_net: 234, equity_end: 55600, d_and_a: 6824, capex: 7120, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 65098, net_income: 30900, dividends: 37451, buybacks_net: 149, equity_end: 45000, d_and_a: 5683, capex: 6111, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 53817, net_income: 12921, dividends: 13268, buybacks_net: 88, equity_end: 44600, d_and_a: 5061, capex: 7083, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 55658, net_income: 7897, dividends: 7675, buybacks_net: 0, equity_end: 44900, d_and_a: 5295, capex: 9273, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 51262, net_income: 9019, dividends: 6403, buybacks_net: 0, equity_end: 47665, d_and_a: 5540, capex: 9794, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 58760, net_income: 9833, dividends: 6756, buybacks_net: 0, equity_end: 50923, d_and_a: 6201, capex: 10257, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 11000 # UNLEVERED, BHP share, mid-cycle [Inference]: operating profit before one-offs averaged ~$24.6B FY2022-26
+                                   # and ~$21B over 10 years; use ~$22B x (1 - ~34% tax) = ~$14.5B + D&A $6.2B - sustaining capex ~$7.5B
+                                   # (FY2026 capex $10.3B includes Jansen potash and copper growth) = ~$13.2B; less ~15% to minority
+                                   # partners (Escondida 42.5%) = ~$11.2B, rounded to $11.0B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.03                 # [Inference] Jansen potash from FY2027, copper volumes; iron ore flat
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 12                   # [Guess] mid-cycle multiple for a large low-cost miner
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
