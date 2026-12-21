@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NTR"
+name: "Nutrien Ltd"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical fertilizer prices; ~$14B of debt; low-cost potash and the largest US farm retailer give some ballast
+tailwind: neutral          # farm inputs study 2026-12-21
+updated: "2026-12-21"
+source: "Webull annual statements FY2017-FY2025 and quarterly 2026 (Q3 2026 balance sheet: debt $14.1B incl. leases $0.96B, cash $0.92B, 475.2M shares); Q3 2026 call and Nov 4 2026 announcements (record potash volumes, Q3 adj. EBITDA $1.31B, retail EBITDA guide $1.72-1.85B, White Springs closing Q2 2027, Trinidad shut, Q4 impairments on assets carried at ~$430M and ~$760M) from Benzinga via Webull; Webull close 2026-12-21. Company filings not read in this lean pass (TODO 10-K)"
+notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares. other_adjustments add back impairments and remove gains from Webull's unusual line x (1 - 25%) [Inference]. maintenance_capex ~75% of capex [Guess; Nutrien reports sustaining capex, TODO]."
+
+market:
+  price: 66.78             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 477    # 475.2M Sep 30 2026 + dilution (Q3 diluted average 476.9M)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3740    # notes $1,972M + current long-term debt and leases $1,768M
+  long_term_debt: 9414
+  lease_liabilities: 964   # noncurrent finance and lease obligations (current part is in short_term_debt)
+  cash: 783
+  short_term_investments: 136
+  operating_cash_needed: 500   # retail business carries seasonal working capital
+  minority_interest: 40
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 19636, net_income: 3573, dividends: 952, buybacks_net: 1793, equity_end: 25083, d_and_a: 1592, capex: 1405, maintenance_capex: 1100, sbc: 0, interest_expense: 507, other_adjustments: -2100}
+  - {year: 2019, revenue: 20084, net_income: 992, dividends: 1022, buybacks_net: 1910, equity_end: 23276, d_and_a: 1799, capex: 1891, maintenance_capex: 1400, sbc: 0, interest_expense: 505, other_adjustments: 160}
+  - {year: 2020, revenue: 20908, net_income: 459, dividends: 1030, buybacks_net: 160, equity_end: 22382, d_and_a: 1989, capex: 1549, maintenance_capex: 1200, sbc: 0, interest_expense: 498, other_adjustments: 530}
+  - {year: 2021, revenue: 27712, net_income: 3153, dividends: 1045, buybacks_net: 835, equity_end: 24239, d_and_a: 1951, capex: 1783, maintenance_capex: 1400, sbc: 0, interest_expense: 491, other_adjustments: 200}
+  - {year: 2022, revenue: 37884, net_income: 7660, dividends: 1031, buybacks_net: 4352, equity_end: 27486, d_and_a: 2012, capex: 2438, maintenance_capex: 1600, sbc: 0, interest_expense: 482, other_adjustments: -545}
+  - {year: 2023, revenue: 29056, net_income: 1258, dividends: 1032, buybacks_net: 1014, equity_end: 25282, d_and_a: 2169, capex: 2671, maintenance_capex: 1700, sbc: 0, interest_expense: 729, other_adjustments: 800}
+  - {year: 2024, revenue: 25972, net_income: 674, dividends: 1060, buybacks_net: 166, equity_end: 24576, d_and_a: 2339, capex: 2154, maintenance_capex: 1600, sbc: 0, interest_expense: 740, other_adjustments: 640}
+  - {year: 2025, revenue: 26885, net_income: 2267, dividends: 1061, buybacks_net: 513, equity_end: 25562, d_and_a: 2369, capex: 2005, maintenance_capex: 1600, sbc: 0, interest_expense: 738, other_adjustments: 130}
+
+assumptions:
+  normalized_owner_earnings: 3300  # UNLEVERED, mid-cycle. Normal net income ~$2.1B (~$4.40 a share): 2019-2025 GAAP
+                                   # excluding the 2022 peak and adding back impairments averages ~$1.9B; TTM Q3 2026
+                                   # $2.2B with strong potash. OE = $2.1B + D&A ~$2.4B - maintenance capex ~$1.6B - working
+                                   # capital ~$0.1B ≈ $2.8B levered; + after-tax interest ~$0.55B ≈ $3.35B; rounded down.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03                 # [Guess] potash demand +2-3%/yr, retail growth, closing weak assets
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7                # dividend $2.20/share (~$1.05B) + buybacks
+  holding_years: 5
+  exit_ev_oe: 12                   # [Guess] ~13.8x today; fertilizer mid-cycle 10-13x
+  target_return: 0.20
+  margin_of_safety: 0.30           # medium risk
+  buy_price_override:

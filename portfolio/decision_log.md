@@ -2336,3 +2336,14 @@ Format:
 - Quality: data-driven card lender with cheap deposits and now its own network (Discover); ROTCE ~15% avg 2017-2024; 20c test fails (~10-14c).
 - Why not now: 10% card rate cap push (Trump Nov 21, 2026; Democratic Congress Jan 2027); integration of Discover and Brex; credit cycle.
 - Numbers: Webull, checked against the Q3 2026 earnings release on sec.gov. Write-up `industries/consumer_finance/COF/research.md`, doc https://claude.ai/artifact/M2iFyc1oY437wEnH6mZ5Sg
+
+## 2026-12-21 — NTR (Nutrien) — Watch at $25.55 (Duet)
+
+- Decision: Watch, medium risk. Buy price $25.55 = highest price for 20% a year (3% growth, 70% paid out, 12x exit);
+  intrinsic $65.95 less 30% = $46.17. Close $66.78 (2026-12-21); ~13.8x mid-cycle unlevered OE (~$3.3B); ~5.6%/yr.
+- Why: largest, lowest-cost potash producer plus nitrogen and the largest US farm retailer; closing weak assets (Trinidad,
+  White Springs) and buying back stock. But EPS swings $0.81-$14.18, impairments most years, ~$14B debt; 20c test fails over
+  the cycle (~14-17c per share from 2018; tool's 2020-25 window passes only from a trough).
+- Numbers: Webull, Q3 2026 call via Benzinga; company filings TODO (sustaining capex, segment detail).
+- Review on: FY2026 results (Feb 2027), potash prices, or a price near $46.
+- Plain-English doc: https://claude.ai/artifact/DqtcQ9cmukREwCaPm2Q9P1
