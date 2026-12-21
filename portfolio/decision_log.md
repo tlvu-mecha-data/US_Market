@@ -1952,3 +1952,15 @@ Format:
   FY2025 10-K and Q3 2026 10-Q (sec.gov stored copies). Leases [Guess $250M], environmental accruals, pension TODO.
 - Review on: FY2026 results (late Jan / early Feb 2027), or a price near $66-96.
 - Plain-English doc: https://claude.ai/artifact/Pwd4QvCZB3ceghYxauiDoi
+
+## 2026-12-21 — GM (General Motors) — Watch at $57.18 (Duet)
+
+- Decision: Watch. Buy price $57.18 (20%-a-year price with a 7x exit; intrinsic $125 less 35% is $81). Price $91.43 (2026-12-21);
+  ~7%/yr expected (~11% if today's ~9x holds).
+- Why: cheap (~8.9x ~$9.0B normalised levered earnings), strong US truck/SUV franchise, big buybacks (shares 1.4B -> 849M, new $20B
+  authorization), 2026 recovering (EPS guide $9.72-10.72). But ROE ~13.5%, EPS 2025 below 2019, repeated EV/restructuring charges,
+  tariffs, UAW, cyclical; 20c test fails (negative 2020-25, ~13c through 2026E).
+- Method: levered owner earnings vs market cap; GM Financial debt operating; auto net cash (~$7B) ignored. Growth 2%, payout 80%,
+  exit 7x, MOS 35% (high risk). Webull FY2019-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (~late Jan 2027), or a price near $55-65.
+- Plain-English doc: https://claude.ai/artifact/RdK9RxbpvHYeszP5JsJvkW
