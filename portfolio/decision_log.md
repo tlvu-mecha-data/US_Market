@@ -2608,3 +2608,10 @@ Format:
 - Method: EV/owner earnings; growth 6% then 5%, 85% paid out, exit 16x, MOS 30%. Webull FY2018-25 + Q3 FY2026 8-K.
 - Review on: FY2026 results (Feb 2027): cash flow, loans, debt; buy below ~$71-77.
 - Plain-English doc: TODO (daily Doc limit reached; to be added)
+
+## 2026-12-21 — SLM (Sallie Mae): Watch, buy price $13.17 (Duet)
+
+- Decision: Watch. 20%/yr price $13.17 (tangible common book $10.65, 20% ROTCE, EPS ~$2.13, 40% kept, exit 1.4x); intrinsic $30 less 40% = $18. Price $15.21 (close 2026-12-21), ~16%/yr expected; needs ~13% fall.
+- Quality: low-loss co-signed loans, federal PLUS caps add growth, huge buybacks; but profit leans on loan-sale gains and 20c fails (~12c).
+- Why not now: 2026 guidance cut twice, Q4 loan sale cancelled, CET1 down to 11.2%.
+- Numbers: Webull, checked against the Q3 2026 results release (SEC exhibit). Write-up `industries/consumer_finance/SLM/research.md`.

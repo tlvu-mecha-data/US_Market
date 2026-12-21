@@ -1,0 +1,48 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SLM"
+name: "SLM Corporation (Sallie Mae)"
+industry: "consumer_finance"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # Largest private student lender (bank funded by $20.8B deposits); profit leans on loan-sale gains;
+                           # 2026 EPS guide cut twice ($3.10-3.20 -> $1.95-2.05), charge-off guide raised; CET1 down to 11.2%.
+tailwind: headwind
+updated: "2026-12-21"
+source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (SEC 8-K exhibit 99.1, Oct 22, 2026); finviz/stockstory summaries (Oct 2026); Webull price and news"
+notes: "Deep dive 2026-12-21 (Duet thread). Tangible common book = equity $2,255.5m - preferred $251.1m - goodwill $56.1m - intangibles $1.8m = $1,946.5m / 182.8m shares = $10.65 (Q3 2026). equity_end = Webull book per share x diluted shares [Inference]."
+
+market:
+  price: 15.21             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 185.6  # Q3 2026 diluted average (Webull); 182.8m outstanding
+
+history:
+  - {year: 2016, net_income: 250, dividends: 21, buybacks_net: 0, equity_end: 2369}
+  - {year: 2017, net_income: 289, dividends: 16, buybacks_net: 165, equity_end: 2509}
+  - {year: 2018, net_income: 487, dividends: 16, buybacks_net: 0, equity_end: 3000}
+  - {year: 2019, net_income: 578, dividends: 68, buybacks_net: 167, equity_end: 3387}
+  - {year: 2020, net_income: 881, dividends: 56, buybacks_net: 626, equity_end: 2644}
+  - {year: 2021, net_income: 1161, dividends: 65, buybacks_net: 1531, equity_end: 2466}
+  - {year: 2022, net_income: 469, dividends: 122, buybacks_net: 713, equity_end: 1876}
+  - {year: 2023, net_income: 581, dividends: 119, buybacks_net: 350, equity_end: 1998}
+  - {year: 2024, net_income: 608, dividends: 117, buybacks_net: 248, equity_end: 2258}
+  - {year: 2025, net_income: 745, dividends: 123, buybacks_net: 369, equity_end: 2596}
+
+financial:
+  bvps: 10.65              # tangible common book per share, Q3 2026 (Webull balance sheet)
+  sustainable_roe: 0.20    # [Inference] normalized EPS ~$2.13 / $10.65; GAAP ROE 24-32% 2022-2025 was helped by loan-sale gains;
+                           # 2026 guide $1.95-2.05 (~18% on tangible book); TTM EPS $2.76
+  retention: 0.40          # [Fact] dividend $0.52/yr (~25% of normal EPS) plus big buybacks ($416m YTD 2026)
+  eps_normalized: 2.13
+  growth_1_5: 0.06         # [Fact] 2026 originations +12-14% (graduate loans +119% in Q3 after federal PLUS reform); [Inference] 6%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.4             # ~7x normalized earnings [Guess]; today 1.43x tangible book
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
