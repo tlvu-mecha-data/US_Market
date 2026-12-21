@@ -120,3 +120,18 @@ UFPI, CRS, ATI, MTRN.
 Too hard: CLF (debt, losses), AA, CENX, KALU (aluminum: losses and power costs), ALB, SQM (lithium price crash), MP (start-up,
 depends on a government deal), HCC (coal), B (Mali seizure), KGC, AU, PAAS (gold/silver price takers with weak ROE), CX (debt,
 Mexico), WS (thin profit).
+
+## 7. Deep-dive results (2026-12-21)
+
+| Ticker | Status | Buy price | Close | Expected return/yr | Note |
+|---|---|---|---|---|---|
+| BHP | Watch | $29.35/ADR | $75.62 | ~−1% (~8% if 19x holds) | low cost; pays out ~all |
+| NEM | Too hard | ref. $28.80 | $106.69 | ~−7% at mid-cycle gold | gold price; ROE 5% |
+| FCX | Watch | $12.63 | $51.53 | ~−7% | partners take ~45%; thin free cash |
+| WPM | Watch | $35.04 | $134.14 | ~−6% | best model; record metal prices |
+| NUE | Watch | $98.90 | $265.70 | ~−1% | tariff-boosted profit; 20c fails |
+| CRH | Watch | $38.63 | $87.12 | ~6% | fair value; debt-funded bolt-ons |
+| MLM | Watch | $135.33 | $547.21 | ~1% | Lhoist lime deal, debt $12.8B |
+| VMC | Watch | $101.54 | $279.10 | ~1% | ~31x |
+| MLI | Watch | $30.88 | $52.36 | ~5% (~11-12% if margins hold) | no debt; closest |
+| EXP | Watch | $94.47 | $168.24 | ~9% | ROE 29-40%; profit flat |
