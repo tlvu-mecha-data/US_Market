@@ -2509,3 +2509,6 @@ Format:
 - Numbers: Webull, Q4 FY2026 call via Benzinga; 10-K TODO (leases, covenants, customer concentration).
 - Review on: spring-season results (Q2 FY2027), leverage below 3x, or a price near $20.
 - Plain-English doc: to follow (daily document limit reached 2026-12-21).
+## 2026-12-21 — CVCO — Watch, buy $322 (Duet)
+- Price $650.08 (Webull close), 27.5x earnings. Intrinsic $477; 20%-a-year price $322 (MOS 25%); ~1.3%/yr expected on normal OE $200M growing 6%.
+- Factory-built homes, net cash, sales +18% (acquisition); 20-cent test borderline (18-20c). Great business, price too high. Research: `industries/homebuilders/CVCO/`.

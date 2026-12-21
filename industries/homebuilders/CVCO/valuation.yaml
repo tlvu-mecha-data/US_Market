@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CVCO"
+name: "Cavco Industries, Inc."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # net cash, factory model, affordability tailwind; still cyclical (consumer credit for chattel loans); MOS 25%
+tailwind: neutral
+updated: "2026-12-21"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late March) and Q2 FY2027 balance sheet; Q2 FY2027 earnings release (8-K Ex. 99.1, sec.gov, Oct 2026); Webull close 2026-12-21"
+notes: "Q2 FY2027 (to 26 Sep 2026): revenue 656.4 (+17.9%, includes American Homestar bought in prior-year Q3), homes sold 5,972 (+15.3%), factory-built GM 21.1% (22.9%), net income 55.4, EPS $7.17 (incl. ~$0.70 one-off insurance refund), backlog $348M (8-10 weeks), utilization ~75%, buybacks ~$30M. 6M: revenue 1,266.3 (+13.7%), EPS $12.59 ($12.96), capex 55.2. Cash 271.9 + 17.2 short-term investments, debt 7.3. No numeric guidance."
+
+market:
+  price: 650.08
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 7.75    # 7.63m shares (Webull total), plus dilution
+
+balance_sheet:
+  period: "Q2 FY2027 (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 7
+  lease_liabilities: 0
+  cash: 272
+  short_term_investments: 17
+  operating_cash_needed: 75
+  minority_interest: 0
+  non_operating_assets: 43     # Webull long-term investments; consumer loans (notes receivable) treated as operating
+
+# history: Webull; fiscal year = calendar year it ends in; equity_end approximated as book value per share x diluted shares.
+history:
+  - {year: 2019, revenue: 963, net_income: 69, dividends: 0, buybacks_net: , equity_end: 540, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1062, net_income: 75, dividends: 0, buybacks_net: , equity_end: 614, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1108, net_income: 77, dividends: 0, buybacks_net: , equity_end: 688, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1627, net_income: 198, dividends: 0, buybacks_net: , equity_end: 850, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2143, net_income: 241, dividends: 0, buybacks_net: , equity_end: 1005, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1795, net_income: 158, dividends: 0, buybacks_net: , equity_end: 1067, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2015, net_income: 171, dividends: 0, buybacks_net: , equity_end: 1098, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 2245, net_income: 191, dividends: 0, buybacks_net: , equity_end: 1133, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 200   # [Inference] ~8.3% net margin on ~$2.4B run-rate revenue (FY2019-21 ~7%, FY2022-23 11-12%, FY2024-26 8.5-8.8%);
+                                   # TTM ~$186M; capex ~$110M/yr now includes expansion, so not deducted beyond maintenance.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

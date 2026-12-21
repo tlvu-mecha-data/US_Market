@@ -310,8 +310,8 @@ below are free for whichever worker runs out first (rule 5).
 | 75f | ~~KBH~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $16.56 (intrinsic $59; price $37.70, 0.60x book, ~10%/yr on normal ~$400M, ~-1% if ~$250M). GM 16.5%, debt/cap 35.7%, MOS 40%; 20c fails. `industries/homebuilders/KBH/` | 2026-12-21 |
 | 75g | ~~MHO~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $101 (intrinsic $194; price $112.44, 0.87x book, ~17%/yr on normal ~$360M, ~10% if ~$275M). Net debt/cap ~2%, GM 21%; 20c 7-11c fails. Closest builder to buy. `industries/homebuilders/MHO/` | 2026-12-21 |
 | 75h | ~~GRBK~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $36.48 (intrinsic $75; price $47.52, 7.6x TTM, ~14%/yr on normal ~$250M, ~5% if $180M). GM 28%, net debt/cap ~10%, 80% lots owned; 20c 13-18c borderline. `industries/homebuilders/GRBK/` | 2026-12-21 |
-| 75i | CVCO | homebuilders | neutral | Duet | in progress | Small/mid: manufactured homes (affordability winner), ROE ~16-18%, but 27.5x earnings | 2026-12-21 |
-| 75j | FOR | homebuilders | neutral | Duet | to do | Small: lot developer ~majority-owned by DHI, 0.51x book, P/E 6.9; check related-party terms | 2026-12-21 |
+| 75i | ~~CVCO~~ | homebuilders | neutral | Duet | done | Done 2026-12-21: Watch, buy price $322 (intrinsic $477; price $650.08, 27.5x, ~1.3%/yr). Factory-built homes, net cash, sales +18%; 20c 18-20c borderline. `industries/homebuilders/CVCO/` | 2026-12-21 |
+| 75j | FOR | homebuilders | neutral | Duet | in progress | Small: lot developer ~majority-owned by DHI, 0.51x book, P/E 6.9; check related-party terms | 2026-12-21 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | later | Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
