@@ -6888,3 +6888,11 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: Too hard (just launched, no profit). What-if intrinsic ~$207 vs $174.10 (Dec 21 close) if launch reaches $1.5B owner earnings.
 - Why: losses ~$1.1B a year; launch size unknown.
 - Review on: first full year of Rasonque sales.
+
+
+## 2026-12-22 — BBWI (Bath & Body Works): Watch at $6.43
+
+- Decision: **Watch**, buy price $6.43 (20%/yr price; intrinsic $25.46, 35% MOS $16.55). Price $13.92 (Dec 21 close), ~11.7%/yr expected.
+- Why: strong brand and cash flow (~$865M CFO - capex FY2026), EV ~9x owner earnings; but $3.37B debt, negative equity, flat sales and margins under promotion pressure.
+- Main risk: discounting erodes margin; debt.
+- Lean pass on Webull numbers plus Benzinga news; 10-K not read. Plain-English doc: pending.

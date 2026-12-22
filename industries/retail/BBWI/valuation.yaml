@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BBWI"
+name: "Bath & Body Works, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~1,800 US/Canada stores selling its own soaps, lotions, scented candles and home fragrance, plus
+                           # international partners [Reference]; makes most products through a US supplier campus [Reference]
+tailwind: neutral          # mall traffic weak; frequent promotions [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (fiscal years end ~Jan 31) and quarters to Q3 2026 (Oct 31, 2026); Webull news (Benzinga) Dec 7, 2026; Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Q1-Q2 2026 included $148M of one-off gains (Webull unusual). JPMorgan cut the stock to Underweight on Dec 7, 2026 and expects FY2027 (year to Jan 2027) EPS ~$2.43 and operating margin ~11.6% [Reference: Benzinga via Webull]. Negative equity from the 2021 spin-off of Victoria's Secret and ~$3.7B of buybacks FY2022-26 (Webull). GAAP operating profit is after stock-based pay."
+
+market:
+  price: 13.92             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 202    # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 3367
+  lease_liabilities: 0
+  cash: 318
+  short_term_investments: 0
+  operating_cash_needed: 150  # [Inference]
+  minority_interest: 2
+  non_operating_assets: 35
+
+history:
+  - {year: 2022, revenue: 7882, net_income: 1333, dividends: 120, buybacks_net: 1881, equity_end: , d_and_a: 363, capex: 270, sbc: , interest_expense: 388, other_adjustments: 195}
+  - {year: 2023, revenue: 7560, net_income: 800, dividends: 186, buybacks_net: 1306, equity_end: , d_and_a: 221, capex: 328, sbc: , interest_expense: 348, other_adjustments: 0}
+  - {year: 2024, revenue: 7429, net_income: 878, dividends: 182, buybacks_net: 144, equity_end: , d_and_a: 269, capex: 298, sbc: , interest_expense: 345, other_adjustments: -26}
+  - {year: 2025, revenue: 7307, net_income: 798, dividends: 177, buybacks_net: 401, equity_end: , d_and_a: 282, capex: 226, sbc: , interest_expense: 312, other_adjustments: -10}
+  - {year: 2026, revenue: 7291, net_income: 649, dividends: 167, buybacks_net: 401, equity_end: , d_and_a: 254, capex: 237, sbc: , interest_expense: 276, other_adjustments: 30}
+
+assumptions:
+  normalized_owner_earnings: 680   # UNLEVERED [Inference]. Operating profit ~$900M (FY2026 $1,156M before charges; TTM ~$1,030M before
+                                   # $148M of gains; analyst view ~11.6% margin on ~$7.3B for the year to Jan 2027) x 0.76 = ~$684M
+                                   # + D&A ~$255M - capex ~$240M; already after stock-based pay; rounded down.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.01                 # [Inference] sales flat to slightly down since FY2022
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # dividend $0.80/yr (~5.7%) plus buybacks and debt paydown
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
