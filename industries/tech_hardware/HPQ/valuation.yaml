@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HPQ"
+name: "HP Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year ends Oct 31), FY2026 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2019-26 $2.07, 2.00, 5.36, 2.98, 3.26, 2.81, 2.65, 2.62. Net margin 4-6% (10% in FY2021). FY2026: operating cash 3,976, capex 791, dividends 1,095, buybacks 1,225. Equity was negative FY2019-25 after buybacks; FY2026 equity 527, debt 9,275, cash 4,392, 889m shares."
+
+market:
+  price: 31.09
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 889
+
+balance_sheet:
+  period: "FY2026 (31 Oct 2026)"
+  short_term_debt: 1320
+  long_term_debt: 7955
+  lease_liabilities: 0
+  cash: 4392
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 64300, net_income: 3203, dividends: 1037, buybacks_net: 4297, equity_end: -2920, d_and_a: 780, capex: 791, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 53800, net_income: 3263, dividends: 1037, buybacks_net: 100, equity_end: -1070, d_and_a: 850, capex: 609, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 53600, net_income: 2775, dividends: 1075, buybacks_net: 2100, equity_end: -1374, d_and_a: 830, capex: 592, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 55300, net_income: 2529, dividends: 1088, buybacks_net: 850, equity_end: -353, d_and_a: 916, capex: 897, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 60500, net_income: 2425, dividends: 1095, buybacks_net: 1225, equity_end: 527, d_and_a: 944, capex: 791, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01
+  growth_6_10: 0.0
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

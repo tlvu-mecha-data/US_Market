@@ -4809,3 +4809,7 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 - Price $130.23 (Webull close 2026-12-19), TTM EPS $15.50 (8.4x), book $98.91/share (1.32x). Expected ~11.5%/yr.
 - Dominant Puerto Rico bank; ROE 11-16% most years; 20c test fails per share (~17c). High risk, 35% margin.
 - Main risk: Puerto Rico's economy and hurricanes. Write-up: industries/banks/BPOP/.
+
+## 2026-12-22 — HPQ — Watch, buy price $12.20
+- Biggest risk: Printing decline; PC price wars and memory costs
+- Write-up: see the company folder (Duet tech lane).
