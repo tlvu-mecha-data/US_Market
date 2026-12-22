@@ -4187,3 +4187,10 @@ Format:
 - Method: EV/owner earnings ~$80M (adjusted EBITDA less D&A and stock pay, taxed, plus pre-opening); growth 22%/12%/4%, exit 25x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — CFG (Citizens Financial) — Watch at $31.04 (Duet)
+
+- Decision: Watch. Buy price $31.04 (20%-a-year price; intrinsic $47.49 less 30% is $33.24). Price $54.95; ~5.7%/yr expected.
+- Why: ROE ~8% for a decade, retained test fails, gate 3 fails a 3% loss year, 2022 CFPB consent order [Reference];
+  private-bank build-out may lift returns.
+- Method: P/B-ROE on tangible book $34.74, normal ROTCE 12% (EPS ~$4.17), growth 5%, exit 1.3x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).

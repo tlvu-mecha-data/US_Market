@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: CFG
+name: Citizens Financial Group, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Webull Q3 2026 balance sheet and Dec 22 snapshot (TTM EPS $4.96, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Northeast regional bank (spun out of RBS 2014-15). Valued on TANGIBLE common book: equity $25.16B less preferred $2.21B, goodwill $8.22B, intangibles
+  $0.10B = $14.63B / 421.2m = $34.74 (AOCI loss $2.8B included). 10-yr ROE avg 8.0%, worst 5.1%; per-share retained test 9.6c (fails). Normal ROTCE 12% [Inference].'
+market:
+  price: 54.95
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 432
+history:
+- year: 2015
+  net_income: 840.0
+  dividends: 214.0
+  buybacks_net: 0
+  equity_end: 19646.0
+- year: 2016
+  net_income: 1045.0
+  dividends: 241.0
+  buybacks_net: 0
+  equity_end: 19747.0
+- year: 2017
+  net_income: 1652.0
+  dividends: 322.0
+  buybacks_net: 0
+  equity_end: 20270.0
+- year: 2018
+  net_income: 1721.0
+  dividends: 471.0
+  buybacks_net: 0
+  equity_end: 20817.0
+- year: 2019
+  net_income: 1791.0
+  dividends: 617.0
+  buybacks_net: 0
+  equity_end: 22201.0
+- year: 2020
+  net_income: 1057.0
+  dividends: 672.0
+  buybacks_net: 0
+  equity_end: 22673.0
+- year: 2021
+  net_income: 2319.0
+  dividends: 670.0
+  buybacks_net: 0
+  equity_end: 23420.0
+- year: 2022
+  net_income: 2073.0
+  dividends: 779.0
+  buybacks_net: 0
+  equity_end: 23690.0
+- year: 2023
+  net_income: 1608.0
+  dividends: 808.0
+  buybacks_net: 0
+  equity_end: 24342.0
+- year: 2024
+  net_income: 1509.0
+  dividends: 769.0
+  buybacks_net: 0
+  equity_end: 24254.0
+- year: 2025
+  net_income: 1831.0
+  dividends: 755.0
+  buybacks_net: 0
+  equity_end: 26317.0
+financial:
+  bvps: 34.74
+  sustainable_roe: 0.12
+  retention: 0.4
+  eps_normalized: 4.17
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
