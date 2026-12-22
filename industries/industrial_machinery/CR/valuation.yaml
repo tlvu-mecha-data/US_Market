@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] FY2025 operating profit 424 (continuing); with the PSI sensors business bought from Baker Hughes (closed
+# 2026, ~$1.06B, debt-funded [Reference]) TTM operating profit ~490 (estimate) x (1-0.23) = ~377 + ~40 non-cash deal amortisation
+# - ~25 stock pay = ~390. Capex (54) close to depreciation. Net income below is continuing operations (Crane NXT split 2023).
+ticker: CR
+name: Crane Company
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2025, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Aerospace and electronics parts (sensors, brakes controls, power) and
+  process flow technologies (valves, pumps for chemicals and pharma); separated from Crane NXT in April 2023 [Reference]. Q3 2026
+  debt 929, cash 316. Equity history not loaded (2023 separation).
+market:
+  price: 227.12
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 58.6
+balance_sheet:
+  short_term_debt: 17
+  long_term_debt: 912
+  lease_liabilities: 0
+  cash: 316
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 2
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2063, net_income: 197, dividends: 101, buybacks_net: -14, equity_end: null, d_and_a: 38, capex: 35, sbc: 0}
+- {year: 2022, revenue: 1777, net_income: 166, dividends: 106, buybacks_net: -16, equity_end: null, d_and_a: 34, capex: 33, sbc: 0}
+- {year: 2023, revenue: 1862, net_income: 176, dividends: 31, buybacks_net: -22, equity_end: null, d_and_a: 35, capex: 39, sbc: 0}
+- {year: 2024, revenue: 2131, net_income: 268, dividends: 47, buybacks_net: 1, equity_end: null, d_and_a: 51, capex: 37, sbc: 0}
+- {year: 2025, revenue: 2305, net_income: 332, dividends: 53, buybacks_net: 5, equity_end: null, d_and_a: 50, capex: 54, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 390
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

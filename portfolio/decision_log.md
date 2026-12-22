@@ -3808,3 +3808,10 @@ Format:
   gate 3 borderline, per-share retained test 9c.
 - Method: P/B-ROE on tangible book $115.77, normal ROTCE 15% (EPS ~$17.40), growth 5%, exit 1.6x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+## 2026-12-22 — CR (Crane Company) — Watch at $81.97 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $81.97 (20%-a-year price; intrinsic $119.49). Price $227.12 (2026-12-19); negative expected return.
+- Why: aerospace/electronics parts and process valves; margins 12% -> 18%, EPS $2.91 -> $5.66 (2022-25), 20c passes (23.6c); PSI
+  purchase (~$1B, 2026) funded with debt; ~36x owner earnings.
+- Method: EV/owner earnings ~$390M incl. PSI (estimate); EV $14.0B = 35.8x; growth 8%, exit 20x, MOS 30%. Webull FY2021-25.
+- Review on: FY2026 results (late Jan 2027).

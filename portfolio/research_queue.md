@@ -641,8 +641,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-020 | ~~FTI~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $27.00 (price $61.24, ~1%/yr) | 2026-12-22 |
 | IMS-021 | ~~OVV~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $29.32 (price $56.24, ~6.6%/yr) | 2026-12-22 |
 | IMS-022 | ~~RRC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (same profile as AR/CNX in the energy study: 10y ROE 2%, worst -42%); added to too_hard.md | 2026-12-22 |
-| IMS-023 | CR | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Crane Co, public float $9.3B | 2026-12-22 |
-| IMS-024 | MOG-A | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: MOOG INC., public float $9.1B | 2026-12-22 |
+| IMS-023 | ~~CR~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $81.97 (price $227.12, negative return) | 2026-12-22 |
+| IMS-024 | MOG-A | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: MOOG INC., public float $9.1B | 2026-12-22 |
 | IMS-025 | SCCO | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: SOUTHERN COPPER CORP/, public float $9.0B | 2026-12-22 |
 | IMS-026 | TTC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TORO CO, public float $9.0B | 2026-12-22 |
 | IMS-027 | OGE | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: OGE ENERGY CORP., public float $8.9B | 2026-12-22 |
