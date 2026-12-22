@@ -7366,3 +7366,6 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — LUMN — Too hard (leverage; intrinsic below zero vs $5.28)
 - Biggest risk: decline, debt
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — HAYW — Watch $8.14 vs $14.92; ~17.7x owner earnings; ~7%/yr; 20c ~4c (fails)
+- Biggest risk: pool demand; $0.96B debt; flat per-share profit
+- Write-up: see the company folder (Duet mid/small cap lane).

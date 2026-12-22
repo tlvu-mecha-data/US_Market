@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Sep 2026 operating profit 254 (21.5% of 1,183 sales) x (1-0.22) = ~198 + deal amortisation ~30 (est.)
+# - stock pay ~15 (est.) = ~213. Capex small.
+ticker: HAYW
+name: Hayward Holdings, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Sep 2026, Sep 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Pool pumps, filters, heaters, cleaners and controls, mostly for
+  replacement on existing pools [Reference]. Private-equity owned until its 2021 listing; goodwill and intangibles ~1.93B.
+  Debt 956 vs cash and short-term investments 475. No dividend.
+market:
+  price: 14.92
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 216.5
+balance_sheet:
+  short_term_debt: 11
+  long_term_debt: 945
+  lease_liabilities: 0
+  cash: 236
+  short_term_investments: 239
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1402, net_income: 204, dividends: 0, buybacks_net: 0, equity_end: 1300, d_and_a: 33, capex: 0, sbc: 0}
+- {year: 2022, revenue: 1314, net_income: 179, dividends: 0, buybacks_net: 0, equity_end: 1300, d_and_a: 32, capex: 0, sbc: 0}
+- {year: 2023, revenue: 992, net_income: 81, dividends: 0, buybacks_net: 0, equity_end: 1380, d_and_a: 30, capex: 0, sbc: 0}
+- {year: 2024, revenue: 1052, net_income: 119, dividends: 0, buybacks_net: 0, equity_end: 1480, d_and_a: 29, capex: 0, sbc: 0}
+- {year: 2025, revenue: 1122, net_income: 152, dividends: 0, buybacks_net: 0, equity_end: 1550, d_and_a: 27, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 213
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
