@@ -3924,3 +3924,10 @@ Format:
   guidance withdrawn, CEO replaced, Alvarez & Marsal hired, Specialty sale suspended; net income $1.15B (2022) → ~$0.26B TTM.
 - Reference: owner earnings ~$0.6B, EV ~$8.0B = ~13x, intrinsic ~$17; with $3.7B debt the 20%-a-year price is ~$3.5.
 - Revisit after two stable quarters (from Q4 2026 results, Feb 2027). Research: `industries/autos/LKQ/`.
+## 2026-12-22 — VICI (VICI Properties) — Watch at $13.76 (Duet)
+
+- Decision: Watch. Buy price $13.76 (20%-a-year price; intrinsic $31.09 less 35% is $20.21). Price $23.52; ~12.7%/yr expected.
+- Why: irreplaceable casino real estate on long master leases, 12.7x EV/OE, 7.8% dividend; but Caesars and MGM pay most of
+  the rent (Caesars heavily indebted), 3-4% growth, rate-sensitive.
+- Method: EV/owner earnings ~$3.45B before interest (AFFO + interest), growth 3.5%, 75% paid out, exit 15x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).

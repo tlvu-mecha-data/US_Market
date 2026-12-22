@@ -1,0 +1,40 @@
+# VICI — VICI Properties Inc.
+
+| | |
+|---|---|
+| Industry | real_estate (casino and experiential net-lease REIT) |
+| Updated | 2026-12-22 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $31.09 (10% discount rate; 3.5% growth) |
+| Buy price (USD/share) | **$13.76** (price $23.52 on 2026-12-22; 20%-a-year price; intrinsic less 35% $20.21) |
+| Risk / margin of safety | high, 35% (two tenants pay most of the rent) |
+| ROE on start-of-year equity | ~7-9% GAAP (low leverage for a REIT; book $26.35/share, price 0.89x book) |
+| $ earned per $1 retained | n/a (REIT; grows with new shares and debt) |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet S&P 500 financials/real estate lane). Numbers: SEC companyfacts (cached `../data/`), Webull Q4 2025-
+> Q3 2026. Peer: GLPI (US_Market study, watch list).
+
+## 1. Business
+[Fact] Owns the land and buildings of Caesars Palace, MGM Grand, the Venetian and ~90 other casinos and venues, leased for
+decades on triple-net terms (tenant pays taxes, upkeep, insurance) with yearly rent rises. Revenue ~$4.2B TTM; net income
+TTM $2.35B (Webull). Debt $17.8B.
+
+## 2. Moat
+[Inference] Irreplaceable Las Vegas Strip real estate under master leases: a tenant cannot drop one weak casino without
+the whole lease. Rent is a small share of casino cash flow (good coverage) [Reference].
+
+## 3. Management and red flags
+[Inference] Spun out of the Caesars bankruptcy (2017); disciplined so far; growth funded by new shares (1.1B now).
+Leases are booked as loans, so GAAP profit swings with credit-loss allowances (Q3 2026 dip).
+
+## 4. Cycle and risks
+Tenant health: Caesars carries heavy debt [Reference]; a Las Vegas downturn; rates (VICI is priced like a bond);
+rent escalators may lag inflation.
+
+## 5. Valuation
+[Inference] OE ~$3.45B before interest (AFFO ~$2.38/share plus interest). EV $43.9B = 12.7x. With 3.5% growth, 75% paid out
+and a 15x exit, expected return ~12.7% a year (mostly the 7.8% dividend).
+
+## 6. Decision
+**Watch, buy price $13.76.** Cheapest REIT in the lane on cash earnings, but slow growth and tenant concentration.

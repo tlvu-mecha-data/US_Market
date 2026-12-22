@@ -590,8 +590,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-22 | ~~MTB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $134.02 (intrinsic $216; price $188.05, 1.62x tangible book $115.77, ~11.3%/yr). Conservative lender, CRE-heavy; ROTCE ~16.6% | 2026-12-22 |
 | 82-23 | ~~WRB~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $47.88 (intrinsic $68; price $72.69, 2.8x book, ~9.7%/yr). Specialty underwriter, ROE 20% 5y, 20c passes (28.6c) | 2026-12-22 |
 | 82-24 | ~~HBAN~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.21 (intrinsic $18; price $13.34, 1.49x tangible book $8.95, ~13%/yr). Two stock-paid deals; per-share 20c fails | 2026-12-22 |
-| 82-25 | VICI | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: VICI Properties, casino net-lease REIT, $26B | 2026-12-22 |
-| 82-26 | FISV | payments | neutral | Duet | open | S&P 500, no deep dive yet: Fiserv, payments/bank software, $26B (ticker now FISV) | 2026-12-22 |
+| 82-25 | ~~VICI~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.76 (intrinsic $31; price $23.52, 12.7x EV/OE ~$3.45B, ~12.7%/yr). Casino net leases, 7.8% dividend; Caesars/MGM concentration | 2026-12-22 |
+| 82-26 | FISV | payments | neutral | Duet | in progress | S&P 500, no deep dive yet: Fiserv, payments/bank software, $26B (ticker now FISV) | 2026-12-22 |
 | 82-27 | COIN | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Coinbase, crypto exchange, $26B | 2026-12-22 |
 | 82-28 | CFG | banks | neutral | Duet | open | S&P 500, no deep dive yet: Citizens Financial, regional bank, $23B | 2026-12-22 |
 | 82-29 | PFG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Principal Financial, retirement/asset mgmt, $21B | 2026-12-22 |

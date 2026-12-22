@@ -1,0 +1,128 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] AFFO ~ $2.38/share x 1.10B shares = ~$2.62B (pre-allowance run-rate of operating income ~$3.2B less interest ~$0.83B is similar) + interest ~$0.83B = ~$3.45B before interest.
+ticker: VICI
+name: VICI Properties Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2018-FY2025 (cached yearly CSV); Webull Q4 2025-Q3 2026 income and Q3 2026 balance sheet; Webull price
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Owns casino real estate (Caesars Palace, MGM Grand, Venetian, regional casinos) on very long triple-net leases with rent escalators; leases booked
+  as loans (sales-type leases), so GAAP profit swings with credit-loss allowance changes (Q3 2026 operating income fell to $563M from ~$800M on allowance changes [Inference]). Tenants: Caesars and MGM are
+  most of the rent.'
+market:
+  price: 23.52
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 1101
+balance_sheet:
+  short_term_debt: 16
+  long_term_debt: 16917
+  lease_liabilities: 845
+  cash: 270
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 428
+  non_operating_assets: 0
+history:
+- year: 2017
+  revenue: 187.6
+  net_income: 44.5
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 4691.5
+  d_and_a: 0.8
+  capex: null
+  sbc: null
+- year: 2018
+  revenue: 898.0
+  net_income: 523.6
+  dividends: 262.7
+  buybacks_net: -2001.5
+  equity_end: 6817.4
+  d_and_a: 3.7
+  capex: 0.9
+  sbc: 2.3
+- year: 2019
+  revenue: 894.8
+  net_income: 546.0
+  dividends: 504.0
+  buybacks_net: -1164.3
+  equity_end: 7965.2
+  d_and_a: 3.8
+  capex: 2.7
+  sbc: 5.2
+- year: 2020
+  revenue: 1225.6
+  net_income: 891.7
+  dividends: 612.2
+  buybacks_net: -1539.7
+  equity_end: 9415.8
+  d_and_a: 3.7
+  capex: null
+  sbc: 7.4
+- year: 2021
+  revenue: 1509.6
+  net_income: 1013.9
+  dividends: 758.8
+  buybacks_net: -2385.8
+  equity_end: 12108.3
+  d_and_a: 3.1
+  capex: null
+  sbc: 9.4
+- year: 2022
+  revenue: 2600.7
+  net_income: 1117.6
+  dividends: 1219.1
+  buybacks_net: -3219.1
+  equity_end: 21933.6
+  d_and_a: 3.2
+  capex: null
+  sbc: 13.0
+- year: 2023
+  revenue: 3612.0
+  net_income: 2513.5
+  dividends: 1583.8
+  buybacks_net: -2480.1
+  equity_end: 25255.9
+  d_and_a: 4.3
+  capex: null
+  sbc: 15.5
+- year: 2024
+  revenue: 3849.2
+  net_income: 2678.8
+  dividends: 1753.0
+  buybacks_net: -378.7
+  equity_end: 26538.0
+  d_and_a: 4.1
+  capex: null
+  sbc: 17.5
+- year: 2025
+  revenue: 4006.1
+  net_income: 2775.5
+  dividends: 1853.5
+  buybacks_net: -375.3
+  equity_end: 27797.6
+  d_and_a: 3.6
+  capex: null
+  sbc: 16.2
+assumptions:
+  normalized_owner_earnings: 3450
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
