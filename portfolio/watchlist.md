@@ -405,6 +405,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SSD](../industries/building_construction/SSD/research.md) | building_construction | neutral | $181.94 | 2026-12-19 | $153.58 | **$101.18** | 79.8% above | 4.8% | 22.7% | 17.2% | EV/OE 19.6x | 2026-12-22 |
 |  | [SNY](../industries/pharma_biotech/SNY/research.md) | pharma_biotech | tailwind | $52.29 | 2026-12-21 | $54.42 | **$29.08** | 79.8% above | 6.6% | — | -15.9% | EV/OE 14.8x | 2026-12-22 |
 |  | [BBY](../industries/retail/BBY/research.md) | retail | neutral | $91.88 | 2026-12-21 | $78.47 | **$51.09** | 79.8% above | 4.7% | — | -9.3% | EV/OE 14.1x | 2026-12-22 |
+|  | [CTRE](../industries/real_estate/CTRE/research.md) | real_estate | neutral | $39.25 | 2026-12-22 | $33.84 | **$21.82** | 79.8% above | 8.0% | — | — | EV/OE 21.0x | 2026-12-22 |
 |  | [ROST](../industries/retail/ROST/research.md) | retail | neutral | $198.21 | 2026-12-17 | $157.41 | **$110.19** | 79.9% above | 6.7% | 43.0% | 136.4% | EV/OE 25.4x | 2026-12-18 |
 |  | [LSTR](../industries/transportation/LSTR/research.md) | transportation | neutral | $147.28 | 2026-12-19 | $125.68 | **$81.69** | 80.3% above | 5.8% | 28.8% | -33.3% | EV/OE 18.3x | 2026-12-22 |
 |  | [VCYT](../industries/life_science_tools/VCYT/research.md) | life_science_tools | tailwind | $36.37 | 2026-12-21 | $31.21 | **$20.16** | 80.4% above | 4.2% | — | — | EV/OE 29.9x | 2026-12-22 |
