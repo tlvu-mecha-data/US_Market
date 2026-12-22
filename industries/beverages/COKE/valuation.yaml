@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "COKE"
+name: "Coca-Cola Consolidated, Inc."
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US Coca-Cola bottler, territories fixed by The Coca-Cola Company; aluminum and fuel costs;
+                           # Harrison family controls the vote via Class B shares
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Q3 2026 press release (shares, adjusted EPS); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Shares 66.6m (56.5m Common + 10.0m Class B, Q3 2026 release); Webull's diluted share count 76.8m is wrong. Equity is negative after the $2.4B repurchase of The Coca-Cola Company's stake in 2025, funded with debt. TODO: acquisition-related contingent consideration liability (distribution rights) not counted in net debt."
+
+market:
+  price: 218.85            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 66.6   # Q3 2026 release: Common diluted 66.64m incl. Class B conversion
+
+balance_sheet:
+  period: "Q3 2026 (2 Oct 2026)"
+  short_term_debt: 100
+  long_term_debt: 2414
+  lease_liabilities: 1
+  cash: 312
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 4827, net_income: 11, dividends: 9, buybacks_net: 0, equity_end: 347, d_and_a: 180, capex: 176, sbc: , interest_expense: 43, other_adjustments: 0}
+  - {year: 2020, revenue: 5007, net_income: 172, dividends: 9, buybacks_net: 0, equity_end: 513, d_and_a: 179, capex: 202, sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2021, revenue: 5563, net_income: 190, dividends: 9, buybacks_net: 0, equity_end: 712, d_and_a: 181, capex: 165, sbc: , interest_expense: 71, other_adjustments: 0}
+  - {year: 2022, revenue: 6201, net_income: 430, dividends: 9, buybacks_net: 0, equity_end: 1115, d_and_a: 172, capex: 329, sbc: , interest_expense: 141, other_adjustments: 0}
+  - {year: 2023, revenue: 6654, net_income: 408, dividends: 47, buybacks_net: 0, equity_end: 1436, d_and_a: 177, capex: 282, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2024, revenue: 6900, net_income: 633, dividends: 186, buybacks_net: 626, equity_end: 1418, d_and_a: 194, capex: 371, sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2025, revenue: 7228, net_income: 571, dividends: 87, buybacks_net: 2606, equity_end: -740, d_and_a: 219, capex: 312, sbc: , interest_expense: 93, other_adjustments: 0}
+  # interest_expense = interest paid (cash flow statement)
+
+assumptions:
+  normalized_owner_earnings: 630   # UNLEVERED. Adjusted net income TTM ~$620m (9M 2026 adjusted $482.5m + Q4 2025, less ~$23m from
+                                   # extra days) + after-tax interest ~$85m + D&A ~$230m - capex ~$300m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Inference] volume +1-3%, price +2-3%; margins already well above 2019-2021
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.09
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] steady bottler
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -3658,3 +3658,6 @@ Format:
 ## 2026-12-22 — DOCN (DigitalOcean) — Too hard (Duet)
 - Price: $83.59. Reason: shift to capital-heavy GPU cloud; free cash flow after capex and GPU leases ~zero; ~50x FY2025 normal profit.
 - Look again: two years of free cash flow after lease payments, or a price under ~$30.
+## 2026-12-22 — COKE (Coca-Cola Consolidated) — Watch, buy price $68.65 (Duet)
+- Price $218.85 (close 2026-12-21). Unlevered owner earnings ~$630m, EV/OE ~27x. Intrinsic ~$148. Expected ~−1%/yr at today's price.
+- Passes 20-cent test (~22c). Main risk: margins (13% operating vs ~4% in 2019) slipping as aluminum and fuel costs outrun price rises; $2.5B debt after buying out The Coca-Cola Company's stake.
