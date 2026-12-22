@@ -6237,3 +6237,5 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
 ## 2026-12-22 — NOK — Watch $3.45 vs $8.37; fails 20c (-20c); ~26x owner earnings
 - Biggest risk: telecom capex cuts, AI hopes priced in
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — IART (Integra LifeSciences) — Too hard (Duet small cap lane)
+- Plant quality problems cut operating profit from $235m (2022) to ~$82m TTM; $1.83B debt; tool buy price below zero. Price $13.54.
