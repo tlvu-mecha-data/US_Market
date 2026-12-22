@@ -1021,8 +1021,8 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-219 | ~~GSL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container ship leasing, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-220 | ~~FLNG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: LNG carriers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-221 | ~~LOMA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine cement, peso inflation accounting; no deep dive | 2026-12-22 |
-| IMS-222 | SEI | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Solaris Energy Infrastructure, Inc, $5.50B | 2026-12-22 |
-| IMS-223 | SNDR | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Schneider National, Inc, $4.77B | 2026-12-22 |
+| IMS-222 | ~~SEI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: power-rental build-out funded by debt, owner earnings negative so far; no deep dive | 2026-12-22 |
+| IMS-223 | SNDR | transportation | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Schneider National, Inc, $4.77B | 2026-12-22 |
 | IMS-224 | FA | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; First Advantage Corp, $3.61B | 2026-12-22 |
 | IMS-225 | PARR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Par Pacific Holdings, Inc, $3.22B | 2026-12-22 |
 | IMS-226 | ATRO | aerospace_defense | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Astronics Corp, $3.19B | 2026-12-22 |

@@ -8470,3 +8470,6 @@ Hudbay Minerals (Canada; copper and gold mines in Peru, Manitoba, British Columb
 ## 2026-12-22 — NOVT — Too hard (Duet)
 - NOVT: Too hard. Even adding back amortization and deal costs, it trades near 40x owner earnings; growth comes mostly from buying companies with debt.
 - Revisit: when GAAP profit catches up with 'adjusted' profit, or at ~25x owner earnings.
+
+## 2026-12-22 — SEI — Too hard; power rental build-out funded by debt ($71.93); no deep dive
+- Revenue $313M to $622M in 2025 as it rents gas turbines to data centers, but capex $647M vs cash from operations $209M and debt $2.61B; losses in 2020-21 in the old oilfield business; owner earnings negative so far (Duet mid/small lane, US small-float list).
