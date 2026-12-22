@@ -7039,3 +7039,10 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 ## 2026-12-22 — ASTS — Too hard (ref buy $25.15 vs $32.83)
 - Biggest risk: launch, Starlink, dilution
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — EYE (National Vision): Watch at $7.48
+
+- Decision: **Watch**, buy price $7.48 (20%/yr price; intrinsic $15.06, 30% MOS $10.54). Price $18.55 (Dec 21 close), ~1.8%/yr expected.
+- Why: recovering low-price optical chain (operating profit ~$104M TTM vs $59M 2025), debt down to $234M; but EV ~20x owner earnings and profit far below 2021.
+- Main risk: optometrist shortage and price competition.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
