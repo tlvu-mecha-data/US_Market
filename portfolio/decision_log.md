@@ -11263,3 +11263,7 @@ FOXF (Fox Factory Holding Corp.). Too hard: $571M of write-downs and a $545M los
 
 ## 2026-12-22 — WSFS (WSFS Financial) — Watch, buy $45.87 (Duet)
 - Price $68.15 (Webull close 2026-12-19), book $51.58/share (no preferred), ROE ~11% 2016-25, a third of revenue from trust, wealth and cash services; 20c test ~14c. ~10.5% a year at today's price. Write-up: industries/banks/WSFS/.
+## 2026-12-22 — ARCC — filing check (Duet)
+
+- Buy $12.76 held. Q3 2026 NAV $19.31 and core EPS $0.46 match our inputs; dividend now above core earnings, non-accruals up, MFIC purchase pending. Still Watch.
+

@@ -31,3 +31,10 @@ Financial model: NAV $19.32, sustainable ROE 9.5%, normal EPS $1.85, growth 1%, 
 
 ## 6. Decision
 Watch at $12.76. A well-run lender paying 10.6%, but returns depend on rates and credit, and the price is close to NAV.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results release (finviz copy): GAAP EPS $0.44, core EPS $0.46 (Q3 2025: $0.50); NAV $19.31 a share (FY2025 end: $19.94); total investment income $763M; non-accrual loans 2.4% of investments at cost, 1.4% at fair value (up from 1.8% / 1.2%); debt-to-equity 1.11x. Q4 dividend $0.48.
+- [Fact] Oct 26, 2026: agreed to buy MidCap Financial Investment Corp. (MFIC) for cash and new shares; terms are in an 8-K on the SEC site, blocked from here (TODO: price and share count).
+- [Inference] Our NAV $19.32 and normalised EPS $1.85 match (core $0.46 x 4 = $1.84). The $1.92 dividend is now above core earnings, so NAV is likely to keep slipping unless rates or credit improve; rising non-accruals support the 9.5% ROE and 1.0x exit.
+- Result: buy price **$12.76 held**; ~11% a year at $18.14. Still Watch. Recheck after the MFIC deal closes.
