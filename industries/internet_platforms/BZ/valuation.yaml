@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from Chinese yuan at ~7.1 per USD [Assumption]). Price: USD per ADS.
+# Shares: millions of ADS (1 ADS = 2 ordinary shares), diluted.
+
+ticker: "BZ"
+name: "KANZHUN LIMITED"
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # runs BOSS Zhipin, China's largest online recruiting app [Reference]; Chinese company held through an
+                           # offshore (VIE) structure; regulators reviewed it in 2021-2022; hiring swings with China's economy
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet, in CNY (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue CNY 4.26B (2021) -> 8.27B (2025), ~8.96B TTM. GAAP operating profit TTM ~CNY 3.02B (~34%) with stock pay kept as a cost. Non-operating results swing a lot (investment gains of ~CNY 1.6B in Q2 2026, losses of ~CNY 1.3B in Q3 2026), so they are left out. CNY 20.3B cash and short-term investments plus CNY 3.5B long-term investments; no debt. Employers prepay (~CNY 5.0B other current liabilities, mostly deferred revenue), so CNY 1.0B of cash is held back as needed for operations."
+
+market:
+  price: 15.38             # Webull 2026-12-22, per ADS (52-week range $12.12-$20.82)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 460    # ~920M diluted ordinary shares / 2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 2859               # CNY 20,296M / 7.1
+  short_term_investments: 0
+  operating_cash_needed: 141  # CNY 1,000M / 7.1
+  minority_interest: 0
+  non_operating_assets: 395   # CNY 3,502M long-term investments / 7.1 x 80%
+
+history:
+  - {year: 2021, revenue: 600, net_income: -151, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 635, net_income: 15, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 838, net_income: 155, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1036, net_income: 223, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1164, net_income: 385, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 349 # UNLEVERED. TTM operating profit ~CNY 3.02B x (1 - 18% tax) = ~CNY 2.48B ≈ $349M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.08               # [Inference] revenue +18% a year 2021-2025; ~+15% TTM; hiring tied to China's economy
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # dividends (~3.3% yield) and buybacks
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess] China discount
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -7786,3 +7786,8 @@ Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earn
 - Biggest risk: slow growth; industrial maintenance cycle
 - Write-up: see the company folder (Duet mid/small cap lane).
 Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner earnings ~$3.2B. EV $60B, 18.6x. Exit 8x, MOS 40%, discount 11%. Intrinsic $26.15. Expected ~-8.3%/yr. Q3 2026 EBITDA $2.02B, adjusted EPS $1.15; net debt $10.3B. Not a low-cost producer (rule 8); look again only after a downturn.
+
+## 2026-12-22 — BZ (Kanzhun (BOSS Zhipin)) — Watch, buy price $12.22 (Duet)
+- Price $15.38 (Webull 2026-12-22). Owner earnings ~$349M; EV ~$4.1B (~12x); no debt. Expected ~14.8%/yr.
+- Main risk: China's hiring slump or new rules for online platforms.
+- Write-up: industries/internet_platforms/BZ/.

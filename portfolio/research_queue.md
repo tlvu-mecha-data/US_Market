@@ -1099,8 +1099,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M143 | ~~YMM~~ | software | see industry | Duet | done | Watch (close to buy), buy $8.51 vs $9.20 (~16%/yr) | 2026-12-22 |
 | M144 | ~~CAE~~ | tech_hardware | see industry | Duet | done | Watch, buy $5.77 vs $29.69 (~-5.8%/yr) | 2026-12-22 |
 | M145 | ~~DSGX~~ | software | see industry | Duet | done | Watch, buy $44.21 vs $88.86 (~3.5%/yr) | 2026-12-22 |
-| M146 | BZ | internet_platforms | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Kanzhun Ltd, $7.24B | 2026-12-22 |
-| M147 | VEON | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; VEON Ltd., $5.15B | 2026-12-22 |
+| M146 | ~~BZ~~ | internet_platforms | see industry | Duet | done | Watch, buy $12.22 vs $15.38 (~14.8%/yr) | 2026-12-22 |
+| M147 | VEON | telecom_cable | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; VEON Ltd., $5.15B | 2026-12-22 |
 | M148 | TEO | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TELECOM ARGENTINA SA, $5.06B | 2026-12-22 |
 | M149 | JOYY | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; JOYY Inc., $4.12B | 2026-12-22 |
 | M150 | TKC | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TURKCELL ILETISIM HIZMETLERI A S, $3.51B | 2026-12-22 |
