@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PFE"
+name: "Pfizer Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # big, diversified drug maker, but ~$17B+ of sales lose patents 2026-2030 and growth depends on deals; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 statements; Q3 2026 earnings release (8-K Ex. 99, sec.gov stored copy, Nov 3, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 16,583 (flat; +7% ex Comirnaty/Paxlovid; launched and acquired products +32%), adjusted EPS $0.87 (flat), reported $0.56. 9M 2026: revenue 46.1B (+2%), adjusted EPS $2.39 (-7%). 2026 guide raised: revenue $62.0-64.0B, adjusted EPS $2.95-3.05 (incl. ~$0.10 Innovent IPR&D), ~$1.1B revenue lost to generics in 2026. Dividends 9M $7.3B ($1.72/yr per share, ~6.6% yield); no buybacks in 2026, $3.3B authorization left. 27 Sep 2026: cash and short-term investments 14,272, debt 62,671, goodwill 71,464, intangibles 45,956. TTM GAAP net income ~4.0B after big write-downs (Q4 2025 and Q2 2026)."
+
+market:
+  price: 26.11
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 5751    # Q3 2026 diluted average; 5,700m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 2674
+  long_term_debt: 59997
+  lease_liabilities: 0      # operating leases left out (rent inside owner earnings)
+  cash: 14272               # cash 1,824 + short-term investments 12,448
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 299
+  non_operating_assets: 1453   # long-term investments (Webull)
+
+# history: Webull; net income attributable incl. discontinued (Upjohn to Viatris 2020, Consumer to GSK JV 2019). equity_end = Pfizer shareholders' equity.
+history:
+  - {year: 2018, revenue: 40825, net_income: 11152, dividends: 7978, buybacks_net: 10939, equity_end: 63407, d_and_a: 6384, capex: 2196, sbc: , interest_expense: 1311, other_adjustments: 0}
+  - {year: 2019, revenue: 41172, net_income: 16272, dividends: 8043, buybacks_net: 8471, equity_end: 63144, d_and_a: 6010, capex: 2594, sbc: , interest_expense: 1587, other_adjustments: 0}
+  - {year: 2020, revenue: 41651, net_income: 9159, dividends: 8440, buybacks_net: -425, equity_end: 63238, d_and_a: 4777, capex: 2791, sbc: , interest_expense: 1641, other_adjustments: 0}
+  - {year: 2021, revenue: 81288, net_income: 21979, dividends: 8729, buybacks_net: 0, equity_end: 77200, d_and_a: 5191, capex: 2711, sbc: , interest_expense: 1467, other_adjustments: 0}
+  - {year: 2022, revenue: 101175, net_income: 31372, dividends: 8983, buybacks_net: 2000, equity_end: 95660, d_and_a: 5064, capex: 3236, sbc: , interest_expense: 1442, other_adjustments: 0}
+  - {year: 2023, revenue: 59554, net_income: 2119, dividends: 9247, buybacks_net: 0, equity_end: 89014, d_and_a: 6290, capex: 3907, sbc: , interest_expense: 2215, other_adjustments: 0}
+  - {year: 2024, revenue: 63627, net_income: 8031, dividends: 9512, buybacks_net: 0, equity_end: 88203, d_and_a: 7013, capex: 2909, sbc: , interest_expense: 3227, other_adjustments: 0}
+  - {year: 2025, revenue: 62579, net_income: 7771, dividends: 9771, buybacks_net: 0, equity_end: 86476, d_and_a: 6592, capex: 2629, sbc: , interest_expense: 2739, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 15000  # UNLEVERED [Inference]. 2026 adjusted EPS guide ~$3.00 x 5.75bn = ~$17.3B (adjusted excludes
+                                    # amortization of bought drugs) + after-tax interest ~$2.2B = ~$19.5B, less ~$4.5B a year treated as the
+                                    # recurring cost of buying new drugs to replace patents that expire (amortization of acquired intangibles
+                                    # ~$4.5-5B; Seagen $43B in 2023). Stock pay inside adjusted EPS.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: -0.02                 # [Inference] patent losses (Eliquis, Ibrance, Xtandi, Prevnar 13, Vyndaqel) vs launches and cost cuts
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85                # dividend ~$9.8B a year is most of free cash
+  holding_years: 5
+  exit_ev_oe: 10                    # [Inference] big pharma facing patent losses; now ~13x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -3016,3 +3016,12 @@ Format:
 ## 2026-12-22 — DUK (Duke Energy) — Watch at $49.08 (Duet)
 - Price $125.64 (Webull close 2026-12-21), 1.77x book, ~18.6x 2026 adjusted EPS guide $6.70-6.80; 5-7% growth to 2030 (Q3 2026 8-K). ROE ~10% adjusted, 7.7% GAAP avg 2021-25; debt $89.8B; dividends above GAAP profit most years.
 - P/B-ROE: BVPS $70.99, ROE 10%, growth 6.5%/5%, exit 1.8x, MOS 30%: intrinsic $70.12, buy price $49.08; ~7.6%/yr from here. Research: `industries/utilities/DUK/`.
+## 2026-12-22 — PFE (Pfizer) — Watch at $7.20 (Duet)
+
+- Decision: Watch. Buy price $7.20 (20%-a-year price; intrinsic $20.25 less 30% is $14.18). Price $26.11 (2026-12-21); ~0%/yr expected.
+- Why: ~13x unlevered owner earnings and 6.6% dividend, but patent cliff 2026-2030 and 20c fails (-5c; EPS no higher than 2018-20);
+  ROE 9% in 2024-25; debt $62.7B after Seagen.
+- Method: unlevered OE ~$15B (adjusted profit + interest, less ~$4.5B/yr to replace expiring drugs); EV $199B; growth -2% then +3%,
+  exit 10x, MOS 30%. Webull FY2018-25, Q3 2026 8-K Ex. 99.
+- Review on: Q4 2026 results and 2027 guide (Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/JFcHrRtJZ5ZTrfmS56VwK5
