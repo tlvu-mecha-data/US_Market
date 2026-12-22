@@ -1203,3 +1203,39 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-62 | ETD | building_construction | tailwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ETHAN ALLEN INTERIORS INC | 2026-12-22 |
 | CDS-63 | CAL | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CALERES INC | 2026-12-22 |
 | CDS-64 | BBW | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BUILD-A-BEAR WORKSHOP INC | 2026-12-22 |
+
+## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
+
+Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign banks' ADRs) that are not in the S&P 500 and not in the S&P 400/small cap Duet lane. Biggest first (market value, Webull 2026-12-22). TPG, BN already too hard.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| 83-1 | HSBC | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: HSBC Holdings (UK/Hong Kong bank, ADR), $264B | 2026-12-22 |
+| 83-2 | RY | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Royal Bank of Canada, $249B | 2026-12-22 |
+| 83-3 | MUFG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Mitsubishi UFJ Financial (Japan, ADR), $211B | 2026-12-22 |
+| 83-4 | TD | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Toronto-Dominion Bank, $175B | 2026-12-22 |
+| 83-5 | SAN | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Banco Santander (Spain, ADR), $161B | 2026-12-22 |
+| 83-6 | HDB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: HDFC Bank (India, ADR), $145B | 2026-12-22 |
+| 83-7 | SMFG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Sumitomo Mitsui Financial (Japan, ADR), $138B | 2026-12-22 |
+| 83-8 | UBS | banks | neutral | Duet | open | Large US-listed, no deep dive yet: UBS Group (Switzerland), $133B | 2026-12-22 |
+| 83-9 | IBN | banks | neutral | Duet | open | Large US-listed, no deep dive yet: ICICI Bank (India, ADR), $132B | 2026-12-22 |
+| 83-10 | BBVA | banks | neutral | Duet | open | Large US-listed, no deep dive yet: BBVA (Spain, ADR), $126B | 2026-12-22 |
+| 83-11 | MFG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Mizuho Financial (Japan, ADR), $113B | 2026-12-22 |
+| 83-12 | BMO | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Bank of Montreal, $101B | 2026-12-22 |
+| 83-13 | BNS | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Bank of Nova Scotia, $96B | 2026-12-22 |
+| 83-14 | CM | banks | neutral | Duet | open | Large US-listed, no deep dive yet: CIBC (Canada), $93B | 2026-12-22 |
+| 83-15 | ING | banks | neutral | Duet | open | Large US-listed, no deep dive yet: ING Groep (Netherlands, ADR), $82B | 2026-12-22 |
+| 83-16 | BAM | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Brookfield Asset Management, $82B | 2026-12-22 |
+| 83-17 | BCS | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Barclays (UK, ADR), $69B | 2026-12-22 |
+| 83-18 | LYG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Lloyds Banking Group (UK, ADR), $67B | 2026-12-22 |
+| 83-19 | MFC | insurance | neutral | Duet | open | Large US-listed, no deep dive yet: Manulife (Canada), $66B | 2026-12-22 |
+| 83-20 | NU | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Nu Holdings (Brazil digital bank), $63B | 2026-12-22 |
+| 83-21 | DB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Deutsche Bank, $60B | 2026-12-22 |
+| 83-22 | TRI | financial_data_exchanges | neutral | Duet | open | Large US-listed, no deep dive yet: Thomson Reuters, $44B | 2026-12-22 |
+| 83-23 | SLF | insurance | neutral | Duet | open | Large US-listed, no deep dive yet: Sun Life (Canada), $38B | 2026-12-22 |
+| 83-24 | ITUB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Itau Unibanco (Brazil, ADR) | 2026-12-22 |
+| 83-25 | AFRM | consumer_finance | neutral | Duet | open | Large US-listed, no deep dive yet: Affirm (buy now pay later), $23B | 2026-12-22 |
+| 83-26 | SOFI | consumer_finance | neutral | Duet | open | Large US-listed, no deep dive yet: SoFi Technologies, $17B | 2026-12-22 |
+| 83-27 | OWL | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Blue Owl Capital, $15B | 2026-12-22 |
+| 83-28 | WPC | real_estate | neutral | Duet | open | Large US-listed, no deep dive yet: W. P. Carey (net-lease REIT), $15B | 2026-12-22 |
+| 83-29 | CG | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Carlyle Group, $13B | 2026-12-22 |
