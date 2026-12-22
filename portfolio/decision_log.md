@@ -11234,3 +11234,6 @@ GT (The Goodyear Tire & Rubber Company). Too hard: losses in 2023 and 2025, inte
 - Price $14.89 (Webull close 2026-12-19). Cash flow per share no higher than in 2018, losses since 2021, shares more than doubled; debt $3.40bn. Returns about 0% a year at a sober multiple. Write-up: industries/real_estate/COLD/.
 ## 2026-12-22 — ADNT — Too hard (Duet, mid/small consumer)
 ADNT (Adient plc). Too hard: car-seat maker with ~2% operating margin and net losses in FY2025-26; much of the profit belongs to outside owners of the China joint ventures. Not valued. Source: Webull. Details: industries/autos/ADNT/.
+
+## 2026-12-22 — COUR — Too hard (Duet, mid/small consumer)
+COUR (Coursera, Inc.). Too hard: operating losses every year 2023-2025; online learning priced against free AI tools. Not valued. Source: Webull. Details: industries/business_services/COUR/.
