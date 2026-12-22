@@ -2341,3 +2341,17 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 | IMS-483 | ~~GNK~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk ship owner; no deep dive | 2026-12-22 |
 | IMS-484 | ~~IMC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: rare-earth developer; losses; no deep dive | 2026-12-22 |
 | IMS-485 | ~~KOS~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer; losses 2020, 2021, 2025; no deep dive | 2026-12-22 |
+
+## Duet lane (fifth group): US-listed financials and REITs over ~$5B with no write-up yet (added 2026-12-22)
+
+Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (Webull, Dec 22) that no queue row, folder or too-hard row covers. Biggest first.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| 86-1 | CTRE | real_estate | neutral | Duet | in progress | No write-up yet: CareTrust REIT (skilled nursing and senior housing), $10.1B | 2026-12-22 |
+| 86-2 | MAC | real_estate | neutral | Duet | open | No write-up yet: Macerich (mall REIT), $6.5B | 2026-12-22 |
+| 86-3 | OUT | real_estate | neutral | Duet | open | No write-up yet: OUTFRONT Media (billboard REIT), $6.0B | 2026-12-22 |
+| 86-4 | ACT | insurance | neutral | Duet | open | No write-up yet: Enact Holdings (mortgage insurer, ~81% Genworth), $5.6B | 2026-12-22 |
+| 86-5 | MAIN | asset_managers_brokers | neutral | Duet | open | No write-up yet: Main Street Capital (internally managed BDC), $5.5B | 2026-12-22 |
+| 86-6 | BXSL | asset_managers_brokers | neutral | Duet | open | No write-up yet: Blackstone Secured Lending (BDC), $5.2B | 2026-12-22 |
+| 86-7 | OBDC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Blue Owl Capital Corp (BDC), $5.2B | 2026-12-22 |
