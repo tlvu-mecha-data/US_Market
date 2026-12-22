@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "STE"
+name: "STERIS plc"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # steady hospital and sterilization services, ~75% recurring; ethylene oxide lawsuits; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end March) and Q2 FY2027 balance sheet (30 Sep 2026); STERIS Q2 FY2027 8-K exhibit 99.1 (Nov 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Bought Cantel Medical (Jun 2021, ~$4.6B, paid partly in shares: share count 86m -> 100m); sold Dental (2024) and the CECS business to fund debt paydown. Q2 FY27: revenue +9% (organic +8%), adjusted EPS $2.94; Healthcare +9%, AST +5%, Life Sciences +18% [Reference]. FY27 guide: revenue +7-8%, adjusted EPS $11.35-11.55 incl ~$0.18 tariff refunds; free cash flow ~$800M after ~$450M capex [Reference]. Proposed Xodus Medical acquisition pending. Debt $1.9B. Adjusted EPS leaves out ~$200M a year of deal amortization."
+
+market:
+  price: 248.71
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 97.6
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 243
+  long_term_debt: 1650
+  lease_liabilities: 0
+  cash: 531
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 14
+  non_operating_assets: 0
+
+# fiscal years end March of the year shown; equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 2782, net_income: 304, dividends: 113, buybacks_net: 68, equity_end: 3190, d_and_a: 226, capex: 190, sbc: , interest_expense: 44, other_adjustments: 0}
+  - {year: 2020, revenue: 3031, net_income: 408, dividends: 123, buybacks_net: 17, equity_end: 3420, d_and_a: 197, capex: 215, sbc: , interest_expense: 38, other_adjustments: 0}
+  - {year: 2021, revenue: 3108, net_income: 397, dividends: 134, buybacks_net: -12, equity_end: 3890, d_and_a: 219, capex: 239, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2022, revenue: 4223, net_income: 244, dividends: 163, buybacks_net: 46, equity_end: 6530, d_and_a: 553, capex: 288, sbc: , interest_expense: 85, other_adjustments: 0}
+  - {year: 2023, revenue: 4536, net_income: 107, dividends: 183, buybacks_net: 307, equity_end: 6100, d_and_a: 553, capex: 362, sbc: , interest_expense: 108, other_adjustments: 0}
+  - {year: 2024, revenue: 5139, net_income: 378, dividends: 201, buybacks_net: 1, equity_end: 6300, d_and_a: 565, capex: 360, sbc: , interest_expense: 142, other_adjustments: 0}
+  - {year: 2025, revenue: 5460, net_income: 615, dividends: 220, buybacks_net: 266, equity_end: 6610, d_and_a: 476, capex: 370, sbc: , interest_expense: 89, other_adjustments: 0}
+  - {year: 2026, revenue: 5936, net_income: 782, dividends: 242, buybacks_net: 328, equity_end: 7180, d_and_a: 487, capex: 369, sbc: , interest_expense: 65, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050   # UNLEVERED [Inference]. FY27 adjusted EPS ~$11.27 ex tariff refunds x 97.6m = ~$1.10B (adds back ~$0.15B
+                                    # after-tax deal amortization, fair since it is not a cash cost); + after-tax interest ~$0.05B;
+                                    # less ~$0.1B for capex above depreciation that is partly upkeep. Cross-check FCF $800M + interest + growth capex.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.235
+  growth_1_5: 0.08                  # [Inference] organic 6-7% plus small deals and buybacks
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40                # dividend ~$2.5/share + buybacks
+  holding_years: 5
+  exit_ev_oe: 18                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

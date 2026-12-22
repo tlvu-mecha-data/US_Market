@@ -4895,3 +4895,10 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
   (17c).
 - Method: EV/owner earnings ~$370M; EV $7.3B = 19.6x; growth 5%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — STE (STERIS) — Watch at $114.06 (Duet)
+- Decision: Watch. Buy price $114.06 vs $248.71 (Dec 21 close); ~3.4% a year; intrinsic ~$199.
+- Why: steady recurring business, little debt, 7-8% growth, but ~25x owner earnings; 20c passes on paper (Cantel paid in shares), ROE ~7%.
+- Method: unlevered owner earnings ~$1.05B, EV/OE 24.6x, growth 8%/6%, exit 18x, MOS 30%.
+- Review on: FY27 results (May 2027).
+- Plain-English doc: TODO (Doc limit).
