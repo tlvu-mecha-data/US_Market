@@ -36,3 +36,7 @@ and a 22x exit, expected return ~8.8% a year. Cheaper than WELL, with a weaker m
 
 ## 6. Decision
 **Watch, buy price $45.53.**
+
+## Filing check (2026-12-22, Duet)
+
+- [Inference] The valuation already rests on Q3 2026 results (see the owner-earnings note in valuation.yaml); no newer report since. Buy price **$45.53 held**.

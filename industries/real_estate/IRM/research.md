@@ -36,3 +36,7 @@ Leverage (~5x EBITDA) and rates, data centre oversupply, paper decline, AFFO def
 
 ## 6. Decision
 **Watch, buy price $48.30.** Great records moat, but heavy debt and aggressive data-centre growth; high risk.
+
+## Filing check (2026-12-22, Duet)
+
+- [Inference] The valuation already rests on Q3 2026 results (see the owner-earnings note in valuation.yaml); no newer report since. Buy price **$48.30 held**.
