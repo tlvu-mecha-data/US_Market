@@ -4761,3 +4761,7 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 - Price $86.68 (Webull close 2026-12-19), TTM EPS $9.40 (9.2x), book $93.51/share (0.93x). Expected ~14.3%/yr.
 - ROE 9.3-10.7% 2021-25 (goodwill from deals); 20c test passes 2020-25 off a low 2020 start.
 - Main risk: integrating the 2025 Texas acquisition; Sunbelt commercial real estate. Write-up: industries/banks/SSB/.
+## 2026-12-22 — ATEN (A10 Networks) — Watch, buy price $11.38 (Duet)
+- Price $45.55 (Webull 2026-12-22; 52-week low $16.64). Owner earnings ~$50M unlevered [Inference]; EV ~$3.4B = ~68x. Growth 12%/6%, exit 18x, MOS 30%: intrinsic $16, about −12%/yr expected.
+- Main risk: price far ahead of profit that has been flat for five years; few large telecom customers.
+- Write-up: `industries/tech_hardware/ATEN/`.

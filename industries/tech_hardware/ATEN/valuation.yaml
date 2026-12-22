@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ATEN"
+name: "A10 Networks, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # load balancers, DDoS protection and network security boxes/software for telecoms, cloud and AI
+                           # data centers; small company against F5, Cisco and cloud providers; customer orders are lumpy
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Stock went from $16.64 to $45.80 in a year (AI data-center demand). $220M convertible notes issued 2025; $360M cash and investments. FY2021 net income lifted by a $63M tax-asset release."
+
+market:
+  price: 45.55             # Webull intraday 2026-12-22 (52-week range $16.64-$45.80)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 75.7   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 219.9
+  lease_liabilities: 0
+  cash: 75.8
+  short_term_investments: 284.6
+  operating_cash_needed: 80    # deferred revenue funds part of cash
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 250.0, net_income: 94.9, dividends: 4.0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 280.3, net_income: 46.9, dividends: 16.3, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 251.7, net_income: 40.0, dividends: 18.1, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 261.7, net_income: 50.1, dividends: 17.8, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 290.6, net_income: 42.1, dividends: 17.6, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 50  # UNLEVERED. Operating profit (after stock pay) TTM $55M (Q3 2026 $18M) x (1 - 12% tax) = ~$49M;
+                                 # capex small (~$15M) ~ D&A; interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.12
+  growth_1_5: 0.12               # [Inference] revenue +3%/yr 2021-25, then ~+14% TTM and +14% y/y Q3 2026 (AI data centers)
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8              # dividend $0.24/share + buybacks
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
