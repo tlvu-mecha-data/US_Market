@@ -859,3 +859,90 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M65 | CLS | tech_hardware | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; CELESTICA INC, $30.7B | 2026-12-22 |
 | M66 | FLEX | tech_hardware | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; FLEX LTD., $32.3B | 2026-12-22 |
 | M67 | ALAB | semiconductors | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Astera Labs, Inc., $39.2B | 2026-12-22 |
+| FM-01 | MKL | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Markel, specialty insurer + Markel Ventures (baby Berkshire), 22.5B | 2026-12-22 |
+| FM-02 | FCNCA | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Citizens BancShares, bank (bought SVB), 21.6B | 2026-12-22 |
+| FM-03 | LPLA | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): LPL Financial, independent adviser broker, 19.3B | 2026-12-22 |
+| FM-04 | SOFI | consumer_finance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SoFi, online bank/lender, 16.9B | 2026-12-22 |
+| FM-05 | RGA | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Reinsurance Group of America, life reinsurer, 16.0B | 2026-12-22 |
+| FM-06 | JLL | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Jones Lang LaSalle, real estate services, 15.9B | 2026-12-22 |
+| FM-07 | LAMR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Lamar Advertising, billboard REIT, 15.4B | 2026-12-22 |
+| FM-08 | OHI | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Omega Healthcare, nursing home REIT, 14.6B | 2026-12-22 |
+| FM-09 | SUI | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Sun Communities, manufactured housing/RV REIT, 14.3B | 2026-12-22 |
+| FM-10 | EQH | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Equitable Holdings, life/retirement + AllianceBernstein, 13.2B | 2026-12-22 |
+| FM-11 | RNR | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): RenaissanceRe, property catastrophe reinsurer, 13.0B | 2026-12-22 |
+| FM-12 | PNFP | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Pinnacle Financial (merged with Synovus), regional bank, 12.9B | 2026-12-22 |
+| FM-13 | AFG | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): American Financial Group, specialty P&C, 12.0B | 2026-12-22 |
+| FM-14 | AMH | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): American Homes 4 Rent, single-family rental REIT, 11.8B | 2026-12-22 |
+| FM-15 | RYAN | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Ryan Specialty, wholesale insurance broker, 11.6B | 2026-12-22 |
+| FM-16 | UNM | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Unum, disability/group benefits insurer, 11.6B | 2026-12-22 |
+| FM-17 | FNF | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Fidelity National Financial, title insurer + F&G annuities, 11.4B | 2026-12-22 |
+| FM-18 | GLPI | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Gaming and Leisure Properties, casino net-lease REIT, 10.8B | 2026-12-22 |
+| FM-19 | EVR | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Evercore, advisory investment bank, 10.6B | 2026-12-22 |
+| FM-20 | JEF | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Jefferies, investment bank, 9.7B | 2026-12-22 |
+| FM-21 | CUBE | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): CubeSmart, self-storage REIT, 9.7B | 2026-12-22 |
+| FM-22 | SF | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Stifel, wealth broker + investment bank, 9.6B | 2026-12-22 |
+| FM-23 | FHN | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Horizon, regional bank, 9.5B | 2026-12-22 |
+| FM-24 | AMG | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Affiliated Managers Group, asset manager stakes, 9.5B | 2026-12-22 |
+| FM-25 | ADC | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Agree Realty, retail net-lease REIT, 9.4B | 2026-12-22 |
+| FM-26 | ORI | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Old Republic, specialty P&C + title, 9.1B | 2026-12-22 |
+| FM-27 | BRX | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Brixmor, shopping centre REIT, 9.0B | 2026-12-22 |
+| FM-28 | WTFC | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Wintrust, Chicago regional bank, 8.8B | 2026-12-22 |
+| FM-29 | RHP | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Ryman Hospitality, convention hotel REIT, 8.8B | 2026-12-22 |
+| FM-30 | UMBF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): UMB Financial, regional bank, 8.7B | 2026-12-22 |
+| FM-31 | SSB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SouthState, regional bank, 8.4B | 2026-12-22 |
+| FM-32 | BPOP | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Popular, Puerto Rico bank, 8.1B | 2026-12-22 |
+| FM-33 | VIRT | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Virtu Financial, market maker, 8.1B | 2026-12-22 |
+| FM-34 | ONB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Old National, Midwest regional bank, 8.0B | 2026-12-22 |
+| FM-35 | NNN | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): NNN REIT, retail net-lease REIT, 7.9B | 2026-12-22 |
+| FM-36 | VOYA | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Voya, retirement/benefits/asset mgmt, 7.9B | 2026-12-22 |
+| FM-37 | PRI | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Primerica, term life + mutual fund sales, 7.8B | 2026-12-22 |
+| FM-38 | THG | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Hanover Insurance, P&C, 7.7B | 2026-12-22 |
+| FM-39 | REXR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Rexford Industrial, LA industrial REIT, 7.6B | 2026-12-22 |
+| FM-40 | FR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Industrial, industrial REIT, 7.4B | 2026-12-22 |
+| FM-41 | PB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Prosperity Bancshares, Texas bank, 7.4B | 2026-12-22 |
+| FM-42 | AXS | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AXIS Capital, specialty insurer, 7.1B | 2026-12-22 |
+| FM-43 | STAG | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): STAG Industrial, industrial REIT, 7.1B | 2026-12-22 |
+| FM-44 | COLB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Columbia Banking, Northwest regional bank, 7.0B | 2026-12-22 |
+| FM-45 | VNO | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Vornado, NYC office REIT, 7.0B | 2026-12-22 |
+| FM-46 | VCTR | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Victory Capital, asset manager, 7.0B | 2026-12-22 |
+| FM-47 | HR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Healthcare Realty, medical office REIT, 6.8B | 2026-12-22 |
+| FM-48 | WAL | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Western Alliance, regional bank, 6.8B | 2026-12-22 |
+| FM-49 | BOKF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BOK Financial, Oklahoma bank, 6.7B | 2026-12-22 |
+| FM-50 | VLY | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Valley National, NJ regional bank, 6.7B | 2026-12-22 |
+| FM-51 | FAF | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First American, title insurer, 6.0B | 2026-12-22 |
+| FM-52 | SIGI | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Selective Insurance, P&C, 6.0B | 2026-12-22 |
+| FM-53 | SBRA | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Sabra Health Care, healthcare REIT, 5.7B | 2026-12-22 |
+| FM-54 | ESNT | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Essent, mortgage insurer, 5.6B | 2026-12-22 |
+| FM-55 | UBSI | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): United Bankshares, WV/VA bank, 5.5B | 2026-12-22 |
+| FM-56 | RYN | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Rayonier, timber REIT, 5.4B | 2026-12-22 |
+| FM-57 | FNB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): F.N.B., Pittsburgh regional bank, 5.3B | 2026-12-22 |
+| FM-58 | STEP | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): StepStone, private markets manager, 5.2B | 2026-12-22 |
+| FM-59 | MTG | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): MGIC, mortgage insurer, 5.2B | 2026-12-22 |
+| FM-60 | GBCI | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Glacier Bancorp, Mountain West bank, 5.1B | 2026-12-22 |
+| FM-61 | HOMB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Home BancShares, Arkansas bank, 5.1B | 2026-12-22 |
+| FM-62 | CUZ | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Cousins Properties, Sunbelt office REIT, 4.8B | 2026-12-22 |
+| FM-63 | ASB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Associated Banc-Corp, Wisconsin bank, 4.7B | 2026-12-22 |
+| FM-64 | WTM | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): White Mountains, insurance holding co, 4.7B | 2026-12-22 |
+| FM-65 | OZK | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Bank OZK, construction lender, 4.7B | 2026-12-22 |
+| FM-66 | KRG | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Kite Realty, shopping centre REIT, 4.7B | 2026-12-22 |
+| FM-67 | CNO | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): CNO Financial, middle-market life/health, 4.7B | 2026-12-22 |
+| FM-68 | RDN | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Radian, mortgage insurer, 4.6B | 2026-12-22 |
+| FM-69 | EPR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): EPR Properties, experiential REIT, 4.5B | 2026-12-22 |
+| FM-70 | HLNE | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Hamilton Lane, private markets manager, 4.3B | 2026-12-22 |
+| FM-71 | HWC | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Hancock Whitney, Gulf Coast bank, 4.1B | 2026-12-22 |
+| FM-72 | KRC | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Kilroy Realty, West Coast office REIT, 3.9B | 2026-12-22 |
+| FM-73 | PIPR | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Piper Sandler, investment bank, 3.9B | 2026-12-22 |
+| FM-74 | IBOC | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): International Bancshares, Texas border bank, 3.7B | 2026-12-22 |
+| FM-75 | SLG | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SL Green, NYC office REIT, 3.6B | 2026-12-22 |
+| FM-76 | IRT | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Independence Realty, apartment REIT, 3.6B | 2026-12-22 |
+| FM-77 | CVBF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): CVB Financial, California business bank, 3.4B | 2026-12-22 |
+| FM-78 | BANF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BancFirst, Oklahoma bank, 3.3B | 2026-12-22 |
+| FM-79 | CNS | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Cohen & Steers, listed real asset manager, 3.2B | 2026-12-22 |
+| FM-80 | FBP | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First BanCorp, Puerto Rico bank, 3.2B | 2026-12-22 |
+| FM-81 | AGO | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Assured Guaranty, bond insurer, 2.9B | 2026-12-22 |
+| FM-82 | NMIH | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): NMI Holdings, mortgage insurer, 2.8B | 2026-12-22 |
+| FM-83 | CBU | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Community Bank System, NY bank, 2.8B | 2026-12-22 |
+| FM-84 | KMPR | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Kemper, non-standard auto insurer, 1.6B | 2026-12-22 |
+| FM-85 | NLY | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Annaly, mortgage REIT, 14.3B | 2026-12-22 |
+| FM-86 | AGNC | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AGNC, mortgage REIT, 10.4B | 2026-12-22 |
+| FM-87 | STWD | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Starwood Property, commercial mortgage REIT, 4.0B | 2026-12-22 |
