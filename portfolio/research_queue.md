@@ -661,8 +661,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T97 | ~~TSEM~~ | semiconductors | see industry | Duet | done | Specialty foundry; photonics boom in 2026; net cash |  |
 | T98 | ~~MSTR~~ | software | see industry | Duet | done | Bitcoin vehicle, not valued on earnings |  |
 | T99 | ~~TIGO~~ | telecom_cable | see industry | Duet | done | LatAm telecom; Atlas-led turnaround; heavy debt |  |
-| T100 | ASTS | telecom_cable | see industry | Duet | in progress | AST SpaceMobile (~$11.9B) |  |
-| T101 | SKM | telecom_cable | see industry | Duet | to do | SK Telecom (~$11.5B) |  |
+| T100 | ~~ASTS~~ | telecom_cable | see industry | Duet | done | Pre-profit satellite cellular; heavy capex |  |
+| T101 | SKM | telecom_cable | see industry | Duet | in progress | SK Telecom (~$11.5B) |  |
 | T102 | TLK | telecom_cable | see industry | Duet | to do | Telkom Indonesia (~$11.4B) |  |
 | T103 | GSAT | telecom_cable | see industry | Duet | to do | Globalstar (~$11.3B) |  |
 | T104 | PCOR | software | see industry | Duet | to do | Procore (~$11.1B) |  |
