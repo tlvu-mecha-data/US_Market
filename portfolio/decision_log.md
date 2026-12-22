@@ -11718,3 +11718,5 @@ OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed d
 ## 2026-12-22 — SITM — second look, stays Too hard (Duet)
 
 - SiTime bought a large timing business in 2026: revenue jumped from ~$113M a quarter to $299M in Q3, with $21M of deal charges. Q3 operating profit $8M (~$30M before charges, ~$120M a year). Market value ~$14.8B, over 100x that. Too soon to judge the combined business. Stays Too hard. Source: Webull quarters and latest balance sheet.
+## 2026-12-22 — VAC — second look, Too hard to Watch at $3.68 (Duet)
+Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securitized debt ($2,422M, matched by $2,676M of owner loans). Owner earnings ~$390M (GAAP net income ~$260M plus after-tax corporate interest). Intrinsic $55.42, 20% price $3.68, price $123.51 (~20x). Details: industries/restaurants_leisure/VAC/.

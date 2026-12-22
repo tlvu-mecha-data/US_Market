@@ -5,12 +5,12 @@ ticker: "VAC"
 name: "Marriott Vacations Worldwide Corporation"
 industry: "restaurants_leisure"
 type: operating
-status: too_hard
-too_hard_reason: "Timeshare seller that lends to buyers: $5.4B debt (split between company debt and loan-backed debt not in Webull), $3.6B goodwill and intangibles, $731M of 2025 write-downs, free cash flow far below profit; cannot value with confidence without the 10-K"
+status: watch
+too_hard_reason: ""
 risk: high                 # timeshare sales lean on consumer loans and securitization; $5.4B debt; $731M of 2025 write-downs
 tailwind: neutral
 updated: "2026-12-22"
-source: "Webull annual statements 2021-2025, quarters Q1-Q3 2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+source: "Webull annual statements 2021-2025, quarters Q1-Q3 2026, balance sheets, cash flow, price; Q3 2026 results release (8-K on sec.gov). 10-K not read (lean pass)"
 notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Sells and manages vacation ownership (Marriott, Sheraton, Westin, Hyatt brands) and runs Interval International. Revenue $3.9B (2021), $4.7B, $4.7B, $5.0B, $5.0B (2025); operating profit $340M, $659M, $499M, $472M, -$177M (2025, after $731M of one-off charges) [Fact, Webull]. 2026 quarters: operating profit $88M, $161M, $153M; one-off lines $24M, $9M, $14M [Fact, Webull]. Free cash flow (operating cash flow less capex) $296M, $457M, $114M, $98M, -$29M, because timeshare loans to buyers grow [Fact, Webull]. Debt $5,399M (part of it securitized against $2,696M of loans to owners), cash $229M at Sep 2026 [Fact, Webull]."
 
 market:
@@ -22,13 +22,13 @@ market:
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 5199
+  long_term_debt: 2977      # corporate (recourse) debt per the Q3 2026 release; $2,422M securitized debt is matched by $2,676M of owner loans and its cost sits inside operating profit
   lease_liabilities: 200
   cash: 229
   short_term_investments: 0
   operating_cash_needed: 100
   minority_interest: 0
-  non_operating_assets: 2696   # [Inference] loans to timeshare owners, which back the securitized debt; treated as an offset to debt
+  non_operating_assets: 0
 
 history:
   - {year: 2021, revenue: 3890, net_income: 49, dividends: 23, buybacks_net: 8, equity_end: 2976, d_and_a: 146, capex: 47, sbc: , interest_expense: 164, other_adjustments: 0}
@@ -38,11 +38,10 @@ history:
   - {year: 2025, revenue: 5032, net_income: -308, dividends: 110, buybacks_net: 61, equity_end: 1993, d_and_a: 149, capex: 57, sbc: , interest_expense: 169, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 320   # UNLEVERED reference only [Inference]. Free cash flow averaged ~$187M in 2021-25 after interest; adding back ~$170M a
-                                   # year of corporate interest after tax (~$130M) gives ~$317M. Operating profit before one-offs is higher
-                                   # (~$560M run rate in 2026, x 0.74 = ~$415M), but loans to buyers soak up cash every year, so the cash
-                                   # figure is used. Stock pay is already inside operating cash flow; not subtracted separately here.
-                                   # TODO: need 10-K/10-Q to split securitized from corporate debt and to subtract stock pay from cash flow.
+  normalized_owner_earnings: 390   # UNLEVERED [Inference]. Nine months 2026 GAAP net income to common $181M, so ~$260M a year, plus ~$126M
+                                   # of after-tax interest on $3.0B of corporate debt = ~$386M. The company's adjusted free cash flow guidance
+                                   # ($410-430M, after corporate interest) is higher, but it excludes stock pay and other items, so the GAAP
+                                   # figure is used. Stock pay is inside net income, so it is not subtracted again.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
