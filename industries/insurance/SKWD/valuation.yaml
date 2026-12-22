@@ -9,12 +9,15 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $4.29 (14.8x), book $28.74/share (2.2x; no preferred stock), no dividend. ROE on start-of-year book 9.3% (2021-22), 15.9% (2023), 16.3% (2024), 18.9% (2025); EPS $1.02 (2021) to $4.07 (2025).
-  Listed January 2023; took a $100m+ reserve charge in 2020 when it exited weak lines.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $4.29 (14.8x), book $28.74/share (2.2x; no preferred stock), no dividend. ROE on start-of-year book 9.3% (2021-22), 15.9% (2023), 16.3% (2024), 18.9% (2025); EPS $1.02 (2021) to $4.07 (2025).
+  Listed January 2023; took a $100m+ reserve charge in 2020 when it exited weak lines. Filing check (Q3 2026 10-Q, Dec 22): bought Apollo Group Holdings (Lloyd''s syndicate business) on Jan 1, 2026 for
+  ~$197m cash plus about 3.9m new shares [Inference from the equity statement]; goodwill and intangibles rose to $469m from $88m, so tangible book is only ~$18.2/share; notes payable rose to $417m from
+  $100m. Nine-month EPS $3.26 vs $3.03; net earned premiums +36%; combined ratio ~90% both years (my calculation). 2026 profit is running at ~17% of average book. Two amended 2024 annual reports were filed
+  in Aug-Sep 2025; I could not read why. Buy price unchanged, but more of the book is now goodwill.'
 market:
   price: 63.29
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 44.4
 history:

@@ -6,7 +6,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $27.40 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$18.35** (price $27.35 on 2026-12-19; 20%-a-year price $18.35) |
+| Buy price (USD/share) | **$18.35** (price $27.35 on 2026-12-22; 20%-a-year price $18.35) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.9% |
 | $ earned per $1 retained (per share, last 5y) | 13.1% — per share 2020-25: EPS $1.38 to $2.51 on ~$7.9 kept (~14c); fails the 20c bar. DPS approximate. |

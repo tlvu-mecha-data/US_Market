@@ -9,11 +9,13 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $3.03 (9.0x), book $27.40/share (1.00x; no preferred stock), dividend ~$1.12 (4.1%). ROE on start-of-year book 5.9-16.2% 2016-25 (~10.7%); 2019-20 hit by a few large problem loans.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $3.03 (9.0x), book $27.40/share (1.00x; no preferred stock), dividend ~$1.12 (4.1%). ROE on start-of-year book 5.9-16.2% 2016-25 (~10.7%); 2019-20 hit by a few large problem loans. Filing
+  check (Q3 2026 10-Q, Dec 22): nine-month EPS $2.33 vs $1.82; provision $8.6m vs $12.5m; equity $808m on 29.5m shares, no preferred; goodwill $11m; unrealized bond losses $62m; bought back 0.5m shares
+  for $14m. Buy price unchanged.'
 market:
   price: 27.35
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 29.5
 history:

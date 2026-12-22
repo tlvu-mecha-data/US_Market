@@ -1876,7 +1876,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-119 | ~~CWK~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1.50 (~2.3%/yr at $13.37) | 2026-12-22 |
 | FM-120 | ~~RNST~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.72 (~11.7%/yr at $32.96 on Dec 22); filing check found no change | 2026-12-22 |
 | FM-121 | ~~FIBK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.69 (~11.2%/yr at $30.81 on Dec 22); filing check found no change | 2026-12-22 |
-| FM-122 | ~~SKWD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $34.49 (~10.5%/yr at $63.29) | 2026-12-22 |
+| FM-122 | ~~SKWD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $34.49 (~10.5%/yr at $63.29 on Dec 22); filing check found no change | 2026-12-22 |
 | FM-123 | ~~PRK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.29 (~8.5%/yr at $155.20) | 2026-12-22 |
 | FM-124 | ~~FFBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $19.82 (~12.8%/yr at $26.36 on Dec 22); filing check of Q3 10-Q found no change | 2026-12-22 |
 | FM-125 | ~~AKR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share flat since 2016; ROE under 4%; negative paper buy) | 2026-12-22 |
@@ -1900,7 +1900,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-143 | ~~BHF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (variable annuities; paper buy $20.58) | 2026-12-22 |
 | FM-144 | ~~GSHD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (negative book; needs owner-earnings study) | 2026-12-22 |
 | FM-145 | ~~CASH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $50.36 (~13.7%/yr at $63.86 on Dec 22); filing check of FY2026 10-K: no change, but 2025 amended reports to look into | 2026-12-22 |
-| FM-146 | ~~HAFC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $18.35 (~10%/yr at $27.35) | 2026-12-22 |
+| FM-146 | ~~HAFC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.35 (~10%/yr at $27.35 on Dec 22); filing check found no change | 2026-12-22 |
 | FM-147 | ~~AMSF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy $12.80 (~12%/yr at $17.55 on Dec 22, down 9.4% that day with no news) | 2026-12-22 |
 | FM-148 | ~~MBI~~ | insurance | neutral | Duet | done | Done 2026-12-22: Rejected (run-off, losses every year, negative book) | 2026-12-22 |
 ## Duet lane: mid and small cap health care and staples with no deep dive yet (added 2026-12-22)
