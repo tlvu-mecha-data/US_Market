@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DELL"
+name: "Dell Technologies Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end late Jan/early Feb), quarterly Q1-Q3 FY2027, Q3 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "Q1-Q3 FY2027 (to 30 Oct 2026): revenue 43,842 / 46,971 / 54,937; net income 3,438 / 4,133 / 5,673 (AI servers). TTM EPS 23.78. FY2026: operating cash 11,185, capex 2,633, dividends 1,459, buybacks 6,399, new debt 6,482. Q3 FY2027: debt 37,697 (part funds Dell Financial Services loans), cash 13,553, financing receivables 7,758 long-term + LT investments 2,703 (non-operating), equity -456."
+
+market:
+  price: 355.68
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 643
+
+balance_sheet:
+  period: "Q3 FY2027 (30 Oct 2026)"
+  short_term_debt: 6492
+  long_term_debt: 31205
+  lease_liabilities: 0
+  cash: 13553
+  short_term_investments: 0
+  operating_cash_needed: 5000
+  minority_interest: 0
+  non_operating_assets: 10461
+
+history:
+  - {year: 2024, revenue: 83420, net_income: 3195, dividends: 1072, buybacks_net: 2442, equity_end: -2270, d_and_a: 3303, capex: 2756, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 95135, net_income: 4576, dividends: 1275, buybacks_net: 3164, equity_end: -1490, d_and_a: 3123, capex: 2652, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 113500, net_income: 5936, dividends: 1459, buybacks_net: 6399, equity_end: -2580, d_and_a: 3029, capex: 2633, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 9000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

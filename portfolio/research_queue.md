@@ -550,8 +550,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T28 | ~~DDOG~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (owner earnings after stock pay near zero). Reference buy price $32.63 vs close $204.14. Cloud monitoring, revenue +~25%, net cash ~$4.2B. Claude Doc pending. `industries/software/DDOG/` | 2026-12-22 |
 | T29 | ~~SNDK~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $34.75 (intrinsic $67.63; close $91.85, ~27x mid-cycle OE ~$4B, ~-6%/yr). NAND flash at a record peak (TTM net income $19.4B, P/E ~6x) after three loss years; no debt; high risk, 40% MOS. Claude Doc pending. `industries/tech_hardware/SNDK/` | 2026-12-22 |
 | T30 | CRWV | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; CoreWeave, Inc. | 2026-12-22 |
-| T31 | DELL | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; Dell Technologies Inc. | 2026-12-22 |
-| T32 | HPE | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; Hewlett Packard Enterprise Co | 2026-12-22 |
+| T31 | ~~DELL~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $116.55 (intrinsic $241.76; close $355.68, ~27x normal OE ~$9B, ~-3.5%/yr). AI server boom (Q3 FY2027 revenue $54.9B, net income $5.7B; TTM EPS $23.78) on thin hardware margins; equity negative; high risk, 40% MOS. Claude Doc pending. `industries/tech_hardware/DELL/` | 2026-12-22 |
+| T32 | HPE | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; Hewlett Packard Enterprise Co | 2026-12-22 |
 | T33 | NET | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Cloudflare, Inc. | 2026-12-22 |
 | T34 | COHR | tech_hardware | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; COHERENT CORP. | 2026-12-22 |
 | T35 | EBAY | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; EBAY INC | 2026-12-22 |

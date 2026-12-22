@@ -4234,3 +4234,7 @@ Format:
   (MET/PRU are too hard), GAAP swings, retained test fails.
 - Method: EV/owner earnings ~$1.9B (normal EPS ~$8.50), net holding debt ~$2.3B, growth 5%, 80% returned, exit 11x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — DELL — Watch, buy price $116.55
+- Biggest risk: AI server demand is lumpy; thin margins
+- Write-up: see the company folder (Duet tech lane).
