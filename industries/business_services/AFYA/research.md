@@ -1,6 +1,6 @@
 # Afya Limited (AFYA): research
 
-Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$10.28** (price $11.76)
+Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Too hard** (was Watch; merging into Yduqs, see Filing check), buy price **$10.28** (price $11.76)
 
 ## 1. The business
 - [Reference] Largest group of private medical schools in Brazil, plus continuing medical education and digital tools for doctors. Medical school seats are licensed by the government, which limits new competition.
@@ -36,3 +36,8 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 
 ## 6. Verdict
 **Watch at $10.28.** One of the closest names to its buy price in this lane.
+
+## Filing check (2026-12-22)
+- [Fact] On Sep 23 2026 Afya agreed to merge into Yduqs Participações (Estácio, Ibmec): each Afya share becomes 6.408347 new Yduqs shares (Afya holders ~69% of the combined company, Bertelsmann 47.4%); the combined company will be listed only on B3 (Novo Mercado) and Afya leaves Nasdaq; only eligible holders (institutions, non-US persons) get shares, while other holders' shares are sold on B3 after closing and the cash passed on; needs both shareholder votes and Brazilian antitrust approval; must close by Mar 31 2028. Afya expects to pay out its adjusted free cash flow until closing. Source: merger press release (Business Wire, Sep 23 2026).
+- [Fact] Q3 2026 (results coverage): revenue R$985M (+6.1%), adjusted EBITDA R$434M (44.0%), net debt about R$1.2B (0.7x EBITDA) [Reference: Finviz/press summary].
+- **Outcome changed from Watch (buy $10.28) to Too hard.** Afya on its own was cheap (reference intrinsic $28.85), but owners will end up with B3-listed Yduqs shares or sale proceeds, so the value now rests on the combined company, which we haven't studied, and on antitrust approval. Revisit as Yduqs (B3 only, outside this repo's US-listed scope) or if the deal fails.

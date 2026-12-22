@@ -1043,3 +1043,4 @@ by the screening code; move one here when a person has looked at it.
 | GNK | business_services | 2026-12-22 | Screen: losses, short record or commodity | Genco Shipping & Trading: dry-bulk ship owner (Webull, Duet) | Profit steady for several years |
 | IMC | materials | 2026-12-22 | Screen: losses, short record or commodity | IMC Rare Earths: rare-earth developer; losses (Webull, Duet) | Profit steady for several years |
 | KOS | energy | 2026-12-22 | Screen: losses, short record or commodity | Kosmos Energy: oil producer; losses 2020, 2021, 2025 (Webull, Duet) | Profit steady for several years |
+| AFYA | business_services | 2026-12-22 | merger | Merging into Yduqs (B3-only listing, Nasdaq delisting; ineligible US holders get cash from a post-closing sale); was Watch $10.28, reference intrinsic $28.85 (Duet). Details: `industries/business_services/AFYA/` | revisit if the deal fails |

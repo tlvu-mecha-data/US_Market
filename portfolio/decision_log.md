@@ -10438,3 +10438,5 @@ Checked against Q3 2026 results: profit pace above our normal EPS; P/B method un
 
 ## 2026-12-22 — OMAB — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
 Checked against the 3Q26 BMV filing: cash Ps.3.95B (not 5.1B), shares match. Buy price $56.07 → $55.22.
+## 2026-12-22 — AFYA — Watch to Too hard (Duet, filing check)
+Afya agreed on Sep 23 2026 to merge into Yduqs (6.408347 Yduqs shares per Afya share; B3-only listing; Nasdaq delisting; ineligible US holders cashed out via a post-closing sale; antitrust approval pending). Was Watch at $10.28 vs $11.76. Source: merger release (Business Wire, Sep 23 2026).

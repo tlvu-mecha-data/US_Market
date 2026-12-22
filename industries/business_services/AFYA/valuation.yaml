@@ -8,8 +8,8 @@ ticker: "AFYA"
 name: "Afya Limited"
 industry: "business_services"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Merging into Yduqs (agreed Sep 23 2026): each share becomes 6.408 Yduqs shares listed only on B3, Nasdaq listing ends, and ineligible US holders get cash from a post-closing sale; value now depends on the combined company and antitrust approval"
 risk: high                 # Brazil: currency, interest rates ~15%, medical school regulation; ~$370M bank debt plus leases
 tailwind: neutral
 updated: "2026-12-22"
