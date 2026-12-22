@@ -1179,8 +1179,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M161 | ~~IMOS~~ | semiconductors | see industry | Duet | done | Watch, buy $6.79 vs $37.50 (~-10%/yr) | 2026-12-22 |
 | M162 | ~~WB~~ | internet_platforms | see industry | Duet | done | Watch, buy $2.72 vs $5.27 (~0%/yr); revised from $5.51 after checking the 20-F: investment stakes counted at zero | 2026-12-22 |
 | M163 | ~~OPRA~~ | software | see industry | Duet | done | Watch, buy $13.38 vs $14.45 (~17%/yr) | 2026-12-22 |
-| M164 | DCBO | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Docebo Inc., $0.95B | 2026-12-22 |
-| M165 | TUYA | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Tuya Inc., $0.93B | 2026-12-22 |
+| M164 | ~~DCBO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M165 | TUYA | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Tuya Inc., $0.93B | 2026-12-22 |
 | M166 | YALA | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Yalla Group Ltd, $0.92B | 2026-12-22 |
 | M167 | DDI | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; DoubleDown Interactive Co., Ltd., $0.80B | 2026-12-22 |
 | M168 | CGNT | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Cognyte Software Ltd., $0.62B | 2026-12-22 |

@@ -8148,3 +8148,7 @@ Watch, buy price $15.68 vs $20.23 (Dec 21 close, per ADS). Owner earnings ~$1.49
 - Decision: **Watch**, buy price $1.16 (20%/yr price; intrinsic $5.24, 40% MOS $3.15). Price $6.89 (Dec 21 close), ~-1%/yr expected.
 - Why: Pop! figures; losses 2022-2025, small profit in 2026 (TTM operating profit ~$33M); $196M debt; ~16x owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — DCBO — Too hard (Duet)
+- DCBO: Too hard. ~8% GAAP margin after stock pay; ~40x owner earnings.
+- Revisit: Two years of GAAP operating margin above ~15% with revenue still growing over ~10%.
