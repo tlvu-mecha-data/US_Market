@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "GTM"
+name: "ZoomInfo Technologies Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Shrinking revenue and falling cash flow; with $1.23B of debt the business is worth about what it owes; tax-receivable agreement adds complexity"
+risk: high                 # B2B contact and company data plus sales software (renamed GTM); revenue shrinking; AI tools and
+                           # cheaper data sources compete; debt and a tax-receivable agreement
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026 (income, cash flow) and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $5B missing a verdict). Revenue ~$1.25B TTM, quarterly $319M -> $309M. GAAP operating profit ~$181M TTM excluding a ~$669M Q2 2026 goodwill write-down; ~$52M restructuring TTM; stock pay ~$180M a year [Inference] kept as a cost. Cash from operations fell from $144M (Q4 2025) to $47M (Q3 2026). Debt $1.23B vs cash $140M. ~$3.75B other long-term assets and ~$2.98B other liabilities [Inference: deferred tax assets and tax-receivable agreement]. Buybacks large."
+
+market:
+  price: 2.30              # Webull 2026-12-22 (52-week range $2.14-$10.76)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 293
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5.9
+  long_term_debt: 1222.6
+  lease_liabilities: 0
+  cash: 140.0
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: 1250, net_income: 100, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}  # approximate [Inference]
+
+assumptions:
+  normalized_owner_earnings: 160 # UNLEVERED. TTM operating profit ex write-down ~$181M + restructuring ~$52M ≈ $233M
+                                 # × (1 − 25% tax) ≈ $175M; cash flow falling, so use $160M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: -0.05              # [Inference]
+  growth_6_10: -0.03
+  terminal_growth: -0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 6                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
