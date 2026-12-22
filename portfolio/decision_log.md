@@ -8003,3 +8003,5 @@ Too hard (unpredictable cash flow). Gold Fields (South Africa, Australia, Ghana,
 ## 2026-12-22 — GDS — Too hard (Duet)
 - GDS: Too hard (one-off profit). Profit came from gains tied to its overseas data-center stake.
 - Revisit: Two years of profit after interest without one-off gains, or a filing-based view of the DayOne stake's value.
+## 2026-12-22 — LBRT — Too hard; fracking services, losses in 2020 and 2021, operating profit $762M (2023) to $73M (2025) ($12.60); no deep dive
+- Same rule as other oil services with losses in 2020-22 (Duet mid/small cap lane).
