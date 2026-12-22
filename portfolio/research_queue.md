@@ -2568,3 +2568,4 @@ Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (We
 | 86-5 | ~~MAIN~~ | asset_managers_brokers | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $30.46 vs $58.81 (~3%/yr). Risk: small-borrower defaults, premium to NAV | 2026-12-22 |
 | 86-6 | ~~BXSL~~ | asset_managers_brokers | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $15.95 vs $22.34 (~11%/yr). Risk: lower rates, private-equity borrower defaults | 2026-12-22 |
 | 86-7 | ~~OBDC~~ | asset_managers_brokers | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $7.67 vs $10.60 (~14%/yr). Risk: falling earnings, manager confidence | 2026-12-22 |
+| 86-8 | ~~MET~~ | insurance | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: moved to Watch, buy $50.04 vs $90.37 (~5%/yr) on adjusted book $59.41. Risk: opaque reserves, private-credit holdings | 2026-12-22 |
