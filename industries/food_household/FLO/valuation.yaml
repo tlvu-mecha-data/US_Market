@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FLO"
+name: "Flowers Foods, Inc."
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Profit falling fast (operating income before one-offs ~$100m a quarter in 2025 to ~$40m in Q3 2026) with $1.68B of debt after the 2025 Simple Mills purchase; dividend cut in half in 2026; share price down to ~$4.56 from ~$11 in a year. Can't tell where bread profits settle"
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Too hard. Q4 2025 had $144m of one-off charges (Webull 'unusual'). Quarterly dividend $0.2475 -> $0.125 in 2026 [Fact: Webull dps]. Reference only; owner earnings set to a guess."
+
+market:
+  price: 4.56              # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 212.7  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (10 Oct 2026)"
+  short_term_debt: 6
+  long_term_debt: 1675
+  lease_liabilities: 0
+  cash: 72
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 4124, net_income: 165, dividends: 160, buybacks_net: 7, equity_end: , d_and_a: 144, capex: 104, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2020, revenue: 4388, net_income: 152, dividends: 167, buybacks_net: 1, equity_end: , d_and_a: 141, capex: 98, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2021, revenue: 4331, net_income: 206, dividends: 176, buybacks_net: 10, equity_end: , d_and_a: 137, capex: 146, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2022, revenue: 4806, net_income: 228, dividends: 187, buybacks_net: 35, equity_end: , d_and_a: 142, capex: 169, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2023, revenue: 5091, net_income: 123, dividends: 195, buybacks_net: 46, equity_end: , d_and_a: 152, capex: 129, sbc: , interest_expense: 35, other_adjustments: 0}
+  - {year: 2024, revenue: 5103, net_income: 248, dividends: 203, buybacks_net: 23, equity_end: , d_and_a: 159, capex: 132, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2025, revenue: 5256, net_income: 84, dividends: 209, buybacks_net: 5, equity_end: , d_and_a: 167, capex: 127, sbc: , interest_expense: 60, other_adjustments: 0}
+  # interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 150   # reference guess only: Q3 2026 run-rate operating income ~$160m before one-offs x (1 - 25%)
+                                   # + D&A ~$165m - capex ~$130m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic: 0.06
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

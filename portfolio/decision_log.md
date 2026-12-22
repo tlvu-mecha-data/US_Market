@@ -4357,3 +4357,5 @@ Format:
 - Price $192.22 (Webull 2026-12-22). Owner earnings ~$195M unlevered at a normal margin [Inference]; EV ~$5.35B = ~27x. Growth 7%/5%, exit 13x (EMS peers), MOS 30%: intrinsic $129, about −6%/yr expected.
 - ROE ~12%, 20-cent test ~18 cents. Main risk: thin EMS margins priced like growth; FY2026 cash flow only $62M.
 - Write-up: `industries/tech_hardware/PLXS/`.
+## 2026-12-22 — FLO (Flowers Foods) — Too hard (Duet)
+- Price $4.56 (close 2026-12-21). Operating profit collapsing in 2026 with $1.68B of debt; dividend halved. Can't tell where profit settles.
