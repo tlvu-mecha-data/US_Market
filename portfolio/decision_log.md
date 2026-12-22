@@ -5497,3 +5497,7 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
   retained test fails.
 - Method: P/B-ROE (type financial): ROE 7.5%, EPS $3.60, growth 5%/4%, exit 1.3x book, MOS 25%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — COHR — Watch, buy price $86.67
+- Biggest risk: AI optics cycle; Chinese competition; heavy capex
+- Write-up: see the company folder (Duet tech lane).

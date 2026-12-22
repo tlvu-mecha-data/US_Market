@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "COHR"
+name: "Coherent Corp."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year ends Jun 30), quarterly Q2 FY2026-Q1 FY2027, Q1 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2019-26 $1.63, -0.79, 2.26, 1.45, -2.93, -1.84, -0.52, 4.12; TTM $4.83. TTM revenue 7,908 (Q1 FY2027 alone 2,370), TTM net income ~963. FY2026: operating cash 80 (inventory build), capex 1,110, new shares 2,052. Q1 FY2027: debt 4,001, cash 1,753, inventory 3,341, equity 11,662 incl. minority 332, 197m shares."
+
+market:
+  price: 284.54
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 197
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 3981
+  lease_liabilities: 0
+  cash: 1553
+  short_term_investments: 200
+  operating_cash_needed: 400
+  minority_interest: 332
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 3317, net_income: 235, dividends: 35, buybacks_net: -18, equity_end: 5780, d_and_a: 287, capex: 314, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 5160, net_income: -259, dividends: 28, buybacks_net: -1424, equity_end: 7820, d_and_a: 682, capex: 436, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4708, net_income: -159, dividends: 0, buybacks_net: -42, equity_end: 7586, d_and_a: 560, capex: 347, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5810, net_income: 30, dividends: 11, buybacks_net: -50, equity_end: 8100, d_and_a: 554, capex: 441, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 7100, net_income: 787, dividends: 11, buybacks_net: -2052, equity_end: 10860, d_and_a: 522, capex: 1110, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1100
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
