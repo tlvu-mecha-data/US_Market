@@ -545,6 +545,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WST](../industries/medical_devices/WST/research.md) | medical_devices | tailwind | $377.83 | 2026-12-21 | $220.46 | **$154.32** | 144.8% above | 2.1% | 23.7% | 13.7% | EV/OE 40.1x | 2026-12-22 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
 |  | [LLY](../industries/pharma_biotech/LLY/research.md) | pharma_biotech | neutral | $1,315.00 | 2026-12-18 | $946.79 | **$534.30** | 146.1% above | 0.3% | 92.1% | 155.5% | EV/OE 40.2x | 2026-12-21 |
+|  | [RDVT](../industries/software/RDVT/research.md) | software | neutral | $71.41 | 2026-12-22 | $44.64 | **$29.01** | 146.1% above | 0.3% | — | 78.6% | EV/OE 60.6x | 2026-12-22 |
 |  | [GWRE](../industries/software/GWRE/research.md) | software | tailwind | $133.13 | 2026-12-22 | $77.15 | **$54.00** | 146.5% above | -0.8% | — | — | EV/OE 67.0x | 2026-12-22 |
 |  | [KMB](../industries/food_household/KMB/research.md) | food_household | headwind | $102.59 | 2026-12-21 | $79.89 | **$41.60** | 146.6% above | 4.5% | — | — | EV/OE 17.1x | 2026-12-22 |
 |  | [RTX](../industries/aerospace_defense/RTX/research.md) | aerospace_defense | tailwind | $196.59 | 2026-12-17 | $122.55 | **$79.65** | 146.8% above | 2.5% | 7.2% | — | EV/OE 30.1x | 2026-12-18 |
