@@ -5277,3 +5277,10 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 - Method: unlevered owner earnings ~$1.45B, EV/OE 18.5x, growth 5%, exit 14x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — THO (THOR Industries) — Watch at $38.46 (Duet)
+
+- Decision: Watch. Buy price $38.46 (20%-a-year price; intrinsic $82.69 less 40% is $49.62). Price $65.06 (2026-12-21); ~9.1%/yr if earnings recover to mid-cycle.
+- Why: ~0.8x book, debt halved, dividend ~3.3%; but net income $1.14B (FY2022) -> $178M (FY2026), Q1 FY2027 near zero; retained test fails.
+- Method: EV/owner earnings ~$380M unlevered mid-cycle; EV $4.14B = 10.9x; growth 3%/2%, exit 10x, MOS 40%.
+- Review on: Q2 FY2027 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

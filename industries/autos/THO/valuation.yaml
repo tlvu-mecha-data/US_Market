@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "THO"
+name: "THOR Industries, Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # world's largest RV maker (Airstream, Jayco, Keystone, Thor Motor Coach, Heartland; Erwin Hymer in Europe) [Reference];
+                           # very cyclical: sales $16.3B (FY2022) -> $9.6B (FY2026)
+tailwind: negative         # high rates and weak dealer orders since 2022; demand pulled forward by COVID camping boom [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end 31 July) and Q1 FY2027 (31 Oct 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal year ends 31 July (FY2026 = year to Jul 2026). Debt $912M (paid down from $1.79B in FY2022); cash $408M. Cash-flow D&A ($266M) includes ~$125M amortization of acquired intangibles (Erwin Hymer 2019, Airxcel 2021) [Inference: cash-flow D&A less income-statement depreciation]. Q1 FY2027 net income only $1.4M."
+
+market:
+  price: 65.06             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 52.0   # Q1 FY2027 diluted 51.8M
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 56
+  long_term_debt: 856
+  lease_liabilities: 0
+  cash: 408
+  short_term_investments: 0
+  operating_cash_needed: 250   # [Inference] ~2.5% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 8168, net_income: 223, dividends: 88, buybacks_net: 0, equity_end: 2320, d_and_a: 196, capex: 107, sbc: , interest_expense: 104, other_adjustments: 0}
+  - {year: 2021, revenue: 12317, net_income: 660, dividends: 91, buybacks_net: 0, equity_end: 2922, d_and_a: 231, capex: 129, sbc: , interest_expense: 94, other_adjustments: 0}
+  - {year: 2022, revenue: 16313, net_income: 1138, dividends: 95, buybacks_net: 165, equity_end: 3593, d_and_a: 284, capex: 242, sbc: , interest_expense: 90, other_adjustments: 0}
+  - {year: 2023, revenue: 11122, net_income: 374, dividends: 96, buybacks_net: 42, equity_end: 3976, d_and_a: 277, capex: 208, sbc: , interest_expense: 97, other_adjustments: 0}
+  - {year: 2024, revenue: 10043, net_income: 265, dividends: 102, buybacks_net: 68, equity_end: 4067, d_and_a: 277, capex: 140, sbc: , interest_expense: 94, other_adjustments: 0}
+  - {year: 2025, revenue: 9579, net_income: 259, dividends: 106, buybacks_net: 53, equity_end: 4288, d_and_a: 271, capex: 123, sbc: , interest_expense: 52, other_adjustments: 0}
+  - {year: 2026, revenue: 9608, net_income: 178, dividends: 109, buybacks_net: 115, equity_end: 4261, d_and_a: 266, capex: 152, sbc: , interest_expense: 36, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 380   # UNLEVERED, mid-cycle [Inference]. Net income ~$270M (FY2023-26 average $269M; FY2026 $178M; peak $1.1B)
+                                   # + after-tax amortization of acquired intangibles ~$95M + after-tax interest ~$30M; capex (~$150M) ~= depreciation.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] recovery from a low base offset by long-term flat RV demand
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # dividend $2.16/yr (~3.3% yield) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
