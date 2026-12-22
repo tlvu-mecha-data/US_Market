@@ -6491,3 +6491,7 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Why: cheap at ~8x normalized owner earnings, but Famous Footwear shrinking, adjusted margin ~3%, adjusted EPS guide $1.50-1.65 vs $3.30 in FY2025; $266M revolver debt; Q2 2026 GAAP profit boosted by $57M one-off tariff refunds.
 - Main risk: Famous Footwear decline and tariffs on a thin margin.
 - Webull numbers plus Q2 2026 8-K release; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — NBIS — Too hard (ref buy $33.35 vs $99.37)
+- Biggest risk: GPU obsolescence, debt, dilution
+- Write-up: see the company folder (Duet tech lane).

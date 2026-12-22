@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NBIS"
+name: "Nebius Group N.V."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Young AI cloud (GPU rental) business: revenue $10M (2023) to $530M (2025) to ~$980M a quarter, operating profit about zero, $4B+ a year of capex funded with ~$14B of debt and new shares; earnings 5-10 years out cannot be estimated in a reasonable range"
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual and quarterly statements 2023-Q3 2026 (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) 2023-25: 9.8, 91.5, 529.8; 2026 quarters 399.0, 582.3, 980.8. Operating income 2025 -611.7; Q3 2026 +0.9. Net income includes large non-operating gains (2025: 627.3 non-operating; Q1 2026: 723.5) and discontinued items. 2025 capex 4,066; new debt 4,162; new shares 1,158. Sep 2026: PP&E 21,476, cash 7,426, investments 1,604, debt 14,191, other liabilities 9,950, equity 12,299; 293m shares. 52-week range $73.52-299.86."
+
+market:
+  price: 99.37
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 298
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 188
+  long_term_debt: 14003
+  lease_liabilities: 0
+  cash: 7426
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 1
+  non_operating_assets: 1604
+
+history:
+  - {year: 2023, revenue: 10, net_income: -299, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 29, capex: 83, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 92, net_income: -352, dividends: 0, buybacks_net: -690, equity_end: , d_and_a: 77, capex: 808, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 530, net_income: 10, dividends: 0, buybacks_net: -1158, equity_end: , d_and_a: 418, capex: 4066, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
