@@ -1,7 +1,7 @@
 # Walmart Inc. (WMT) — research
 
 Updated: 2026-12-22 · Industry: retail (neutral; staples part) · Outcome: **Watch, buy price $37.54** (price $121.66, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit; to make later)
+Claude Doc: https://claude.ai/artifact/PLj2px9u9NBdLBErCnNmBn
 
 ## 1. The answer
 The best big retailer in the US: biggest grocer, low prices, growing online sales, and new high-margin income from ads and
