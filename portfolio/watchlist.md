@@ -159,6 +159,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IDT](../industries/telecom_cable/IDT/research.md) | telecom_cable | headwind | $79.14 | 2026-12-21 | $90.98 | **$53.00** | 49.3% above | 9.0% | 26.3% | -4.4% | EV/OE 19.3x | 2026-12-21 |
 |  | [DHI](../industries/homebuilders/DHI/research.md) | homebuilders | neutral | $128.23 | 2026-12-21 | $157.93 | **$85.77** | 49.5% above | 10.0% | 21.5% | -6.1% | EV/OE 11.6x | 2026-12-21 |
 |  | [WIT](../industries/it_services/WIT/research.md) | it_services | neutral | $2.12 | 2026-12-21 | $2.30 | **$1.42** | 49.7% above | 7.8% | 16.2% | 4.3% | EV/OE 13.5x | 2026-12-22 |
+|  | [KB](../industries/banks/KB/research.md) | banks | neutral | $104.61 | 2026-12-22 | $118.45 | **$69.87** | 49.7% above | 9.5% | 9.0% | 12.2% | P/B 0.86x | 2026-12-22 |
 |  | [LYG](../industries/banks/LYG/research.md) | banks | neutral | $4.71 | 2026-12-22 | $4.62 | **$3.14** | 49.9% above | 9.8% | 9.3% | 20.9% | P/B 1.11x | 2026-12-22 |
 |  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $103.72 | 2026-12-21 | $101.64 | **$68.94** | 50.4% above | 8.1% | 21.9% | 39.9% | EV/OE 20.5x | 2026-12-21 |
 |  | [SDHC](../industries/homebuilders/SDHC/research.md) | homebuilders | neutral | $6.88 | 2026-12-21 | $11.11 | **$4.56** | 50.9% above | 11.5% | — | -23.4% | EV/OE 10.0x | 2026-12-22 |
@@ -281,6 +282,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HSBC](../industries/banks/HSBC/research.md) | banks | neutral | $77.12 | 2026-12-22 | $68.12 | **$43.45** | 77.5% above | 5.5% | 11.3% | 15.6% | P/B 1.35x | 2026-12-22 |
 |  | [RY](../industries/banks/RY/research.md) | banks | neutral | $180.08 | 2026-12-22 | $141.54 | **$101.30** | 77.8% above | 5.9% | 15.0% | 8.9% | P/B 2.37x | 2026-12-22 |
 |  | [EXP](../industries/materials/EXP/research.md) | materials | tailwind | $168.24 | 2026-12-21 | $187.92 | **$94.47** | 78.1% above | 9.1% | 34.9% | 20.4% | EV/OE 14.5x | 2026-12-21 |
+|  | [IX](../industries/conglomerates/IX/research.md) | conglomerates | neutral | $32.87 | 2026-12-22 | $28.16 | **$18.41** | 78.5% above | 5.5% | — | — | P/B 1.09x | 2026-12-22 |
 |  | [BNY](../industries/asset_managers_brokers/BNY/research.md) | asset_managers_brokers | neutral | $140.05 | 2026-12-22 | $120.34 | **$78.28** | 78.9% above | 5.5% | 9.4% | 16.4% | P/B 2.40x | 2026-12-22 |
 |  | [BRC](../industries/industrial_machinery/BRC/research.md) | industrial_machinery | neutral | $76.66 | 2026-12-19 | $72.32 | **$42.82** | 79.0% above | 9.5% | 16.6% | 22.8% | EV/OE 14.1x | 2026-12-22 |
 |  | [VMI](../industries/industrial_machinery/VMI/research.md) | industrial_machinery | tailwind | $407.67 | 2026-12-19 | $376.17 | **$227.54** | 79.2% above | 6.8% | 20.1% | 62.2% | EV/OE 18.8x | 2026-12-22 |
