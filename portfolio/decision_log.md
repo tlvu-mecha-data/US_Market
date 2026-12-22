@@ -6301,3 +6301,10 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 - Why: tow-truck body leader with almost no debt, but thin margins, ROE ~11% average, fails the 20-cent retained test; sales fell 37% in 2025.
 - Main risk: distributor destocking and chassis supply swings.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — SXT (Sensient Technologies) — Watch at $38.20 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $38.20 (20%-a-year price; intrinsic $58.77). Price $125.11 (2026-12-19); ~-2%/yr expected.
+- Why: food colours and flavours, tailwind from the US shift to natural colours; margin ~15%, but ~32x owner earnings, weak cash
+  conversion (big inventory); 20c 12c to 2025, ~29c to TTM.
+- Method: EV/owner earnings ~$188M; EV ~$6.1B; growth 6%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
