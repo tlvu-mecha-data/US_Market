@@ -10834,3 +10834,6 @@ FIGS (medical scrubs). Owner earnings ~$60M (trailing operating profit $80.8M x 
 - Price $35.45 (Webull 2026-12-22). Flat cloud-storage business at ~19x owner earnings with $3.6B of debt. Expected ~-4.5%/yr.
 - Main risk: paying users falling faster while debt stays high.
 - Write-up: industries/software/DBX/.
+
+## 2026-12-22 — SG — Too hard (Duet, mid/small consumer)
+SG (Sweetgreen, Inc.). Too hard: operating losses every year 2022-2025 ($-193M to $-139M); TTM profit comes from a one-off gain. Not valued. Source: Webull. Details: industries/restaurants_leisure/SG/.
