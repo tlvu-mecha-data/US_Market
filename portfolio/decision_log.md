@@ -11423,3 +11423,9 @@ CATO (The Cato Corporation). Too hard: operating losses every year FY2024-2026 (
 
 ## 2026-12-22 — TRMK (Trustmark) — Watch, buy $23.72 (Duet)
 - Price $37.34 (Webull close 2026-12-19), book $36.21/share (no preferred), ROE ~9% 2016-25. ~8.8% a year at today's price. Write-up: industries/banks/TRMK/.
+## 2026-12-22 — MET (MetLife, Inc.) — Watch at $50.04 (Duet)
+
+- Decision: Watch. Buy price $50.04. Price $90.37; ~~5%/yr expected.
+- Why: Second look at a Too hard life insurer: value bracketed on adjusted book
+- Method: P/B tied to sustainable ROE (financial)
+- Review on: next annual results (early 2027).

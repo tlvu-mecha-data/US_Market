@@ -1,0 +1,62 @@
+ticker: MET
+name: MetLife, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Q3 2026 earnings release (stockanalysis.com copy of MetLife's PR), Webull FY2020-25 financial indicators, Dec 22 snapshot
+notes: Second look 2026-12-22 (Duet, Too hard names more work could value; first verdict was the insurance industry group row). Global life insurer and US group benefits (dental, disability, life through
+  employers), retirement and annuities, plus Asia and Latin America. Valued on adjusted book value excluding unrealized bond gains/losses ($59.41 a share at Q3 2026, company figure) because GAAP book ($30.73)
+  swings with interest rates. GAAP EPS $5.68 (FY2020) to $4.71 (FY2025), TTM $7.68 [Fact, Webull]; adjusted EPS nine months 2026 $7.63, Q3 $2.78, adjusted ROE 19.2% [Fact, Q3 2026 release]. Normalised EPS
+  $7.10 sits between GAAP average (~$5.4) and adjusted run-rate (~$10) [Inference]. History book per share is GAAP (Webull) and drops in 2022 from bond losses, so the ROE history is distorted.
+market:
+  price: 90.37
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 640.0
+history:
+- year: 2020
+  net_income: 5.68
+  dividends: null
+  buybacks_net: 0
+  equity_end: 83.5
+- year: 2021
+  net_income: 7.65
+  dividends: null
+  buybacks_net: 0
+  equity_end: 81.74
+- year: 2022
+  net_income: 6.3
+  dividends: null
+  buybacks_net: 0
+  equity_end: 38.35
+- year: 2023
+  net_income: 1.81
+  dividends: null
+  buybacks_net: 0
+  equity_end: 41.07
+- year: 2024
+  net_income: 5.94
+  dividends: null
+  buybacks_net: 0
+  equity_end: 39.82
+- year: 2025
+  net_income: 4.71
+  dividends: null
+  buybacks_net: 0
+  equity_end: 43.33
+financial:
+  bvps: 59.41
+  sustainable_roe: 0.12
+  retention: 0.35
+  eps_normalized: 7.1
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35
