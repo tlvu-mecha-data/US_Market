@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LWAY"
+name: "Lifeway Foods, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # margins swing with milk costs (gross margin 27% in 2025, 18% in Q2-Q3 2026); family-controlled; small
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, staples group). Largest US maker of kefir (fermented milk drink) and related cultured dairy; run by the founding Smolyansky family [Reference]. Revenue $102M (2020) to $212M (2025); operating profit $4.9M, $5.9M, $2.3M, $17.0M, $13.9M, $16.2M (2025); last four quarters $11.8M, with Q2-Q3 2026 at $0.6M and $1.1M [Fact, Webull]. Capex $27M in 2025 (plant expansion) and more in 2026; debt $0 to $24M in 2026 [Fact, Webull]. Danone, a large shareholder, made takeover offers in 2024-25 that the board rejected [Reference]."
+
+market:
+  price: 19.97             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 15.25  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 24.0
+  lease_liabilities: 0
+  cash: 7.0
+  short_term_investments: 0
+  operating_cash_needed: 5     # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 102.0, net_income: 3.2, dividends: 0, buybacks_net: 0.4, equity_end: 46.9, d_and_a: 3.2, capex: 1.9, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2021, revenue: 119.1, net_income: 3.3, dividends: 0, buybacks_net: 1.6, equity_end: 49.1, d_and_a: 2.9, capex: 1.9, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2022, revenue: 141.6, net_income: 0.9, dividends: 0, buybacks_net: 4.0, equity_end: 47.6, d_and_a: 3.0, capex: 3.4, sbc: , interest_expense: 0.3, other_adjustments: 0}
+  - {year: 2023, revenue: 160.1, net_income: 11.4, dividends: 0, buybacks_net: 0, equity_end: 60.4, d_and_a: 3.2, capex: 4.4, sbc: , interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2024, revenue: 186.8, net_income: 9.0, dividends: 0, buybacks_net: 0, equity_end: 71.9, d_and_a: 3.4, capex: 6.7, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2025, revenue: 212.5, net_income: 13.9, dividends: 0, buybacks_net: 0, equity_end: 85.8, d_and_a: 4.0, capex: 27.4, sbc: , interest_expense: 0.1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10    # UNLEVERED [Inference]. Operating profit ~$14M through milk-cost swings (2023-25 average $15.7M,
+                                   # last four quarters $11.8M) x 0.72 after tax; maintenance capex about equal to D&A (~$4-5M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.07                 # [Inference] sales grew ~13% a year 2020-25; new capacity coming on
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

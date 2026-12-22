@@ -9108,3 +9108,9 @@ NGVT (Ingevity, activated carbon for petrol-car fuel vapor canisters, pine chemi
 - Price $241.90 (Webull 2026-12-22). One-tenant NYC landlord, ~20x owner earnings with little growth. Expected ~0%/yr.
 - Main risk: Bloomberg shrinking or leaving when its lease ends.
 - Write-up: industries/real_estate/ALX/.
+
+## 2026-12-22 — LWAY: Watch at $5.28
+
+- Decision: **Watch**, buy price $5.28 (intrinsic $10.35). Price $19.97 (Dec 21 close), ~-6% a year expected.
+- Why: kefir leader, passes the 20-cent test (49c), but margins fell in 2026, new debt for a plant expansion, ~33x owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).
