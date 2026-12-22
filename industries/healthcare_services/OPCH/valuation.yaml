@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OPCH"
+name: "Option Care Health, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US independent home and alternate-site infusion provider; drug costs are ~80% of sales;
+                           # paid by insurers; margins pressured as drug mix shifts (biosimilars) [Inference]
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2019 = BioScrip merger year. Gross margin fell from ~23% (2023) to ~19% (TTM). Buybacks ~$840m 2023-Q3 2026."
+
+market:
+  price: 31.49             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 150.5  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7
+  long_term_debt: 1151
+  lease_liabilities: 0
+  cash: 299
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2310, net_income: -76, dividends: 0, buybacks_net: 5, equity_end: 907, d_and_a: 58, capex: 28, sbc: , interest_expense: 51, other_adjustments: 0}
+  - {year: 2020, revenue: 3033, net_income: -8, dividends: 0, buybacks_net: -118, equity_end: 1016, d_and_a: 78, capex: 27, sbc: , interest_expense: 98, other_adjustments: 0}
+  - {year: 2021, revenue: 3439, net_income: 140, dividends: 0, buybacks_net: 0, equity_end: 1176, d_and_a: 69, capex: 26, sbc: , interest_expense: 61, other_adjustments: 0}
+  - {year: 2022, revenue: 3945, net_income: 151, dividends: 0, buybacks_net: -21, equity_end: 1386, d_and_a: 65, capex: 35, sbc: , interest_expense: 50, other_adjustments: 0}
+  - {year: 2023, revenue: 4302, net_income: 267, dividends: 0, buybacks_net: 253, equity_end: 1422, d_and_a: 62, capex: 42, sbc: , interest_expense: 70, other_adjustments: 0}
+  - {year: 2024, revenue: 4998, net_income: 212, dividends: 0, buybacks_net: 265, equity_end: 1404, d_and_a: 63, capex: 36, sbc: , interest_expense: 72, other_adjustments: 0}
+  - {year: 2025, revenue: 5650, net_income: 208, dividends: 0, buybacks_net: 321, equity_end: 1326, d_and_a: 71, capex: 41, sbc: , interest_expense: 65, other_adjustments: 0}
+  # interest_expense = interest paid; 2023 net income includes a ~$90m one-off gain (Webull other income)
+
+assumptions:
+  normalized_owner_earnings: 260   # UNLEVERED [Inference]. TTM op. income $338m + amortization ~$30m = ~$368m x (1 - 26%) = ~$272m
+                                   # + depreciation ~$40m - capex ~$45m - working capital for growth ~$10m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.06                 # [Inference] home infusion demand grows; margin pressure offsets part
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
