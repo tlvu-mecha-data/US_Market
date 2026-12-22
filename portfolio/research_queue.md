@@ -1380,10 +1380,10 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M153 | ~~MNDY~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M154 | ~~ATHM~~ | it_services | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
 | M155 | ~~GDS~~ | internet_platforms | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
-| M156 | ~~PAGS~~ | it_services | see industry | Duet | done | Watch (close to buy), buy $7.24 vs $7.66 (~18%/yr); revised from $7.19 after checking the 3Q26 6-K | 2026-12-22 |
+| M156 | ~~PAGS~~ | it_services | see industry | Duet | done | Watch (close to buy), buy $7.24 vs $7.66 (~18%/yr); revised from $7.19 after checking the 3Q26 6-K Annual-report check 12-22: buy $7.24 held. | 2026-12-22 |
 | M157 | ~~KARO~~ | software | see industry | Duet | done | Watch, buy $31.33 vs $57.80 (~6%/yr) | 2026-12-22 |
 | M158 | ~~GLOB~~ | it_services | see industry | Duet | done | Watch, buy $17.41 vs $40.53 (~4.9%/yr) | 2026-12-22 |
-| M159 | ~~STNE~~ | it_services | see industry | Duet | done | Watch, buy $6.40 vs $7.29 (~16%/yr); revised from $7.24 after checking the 3Q26 6-K | 2026-12-22 |
+| M159 | ~~STNE~~ | it_services | see industry | Duet | done | Watch, buy $6.40 vs $7.29 (~16%/yr); revised from $7.24 after checking the 3Q26 6-K Annual-report check 12-22: buy $6.40 held. | 2026-12-22 |
 | M160 | ~~HIMX~~ | semiconductors | see industry | Duet | done | Watch, buy $4.70 vs $7.62 (~3.9%/yr) | 2026-12-22 |
 | M161 | ~~IMOS~~ | semiconductors | see industry | Duet | done | Watch, buy $6.79 vs $37.50 (~-10%/yr) | 2026-12-22 |
 | M162 | ~~WB~~ | internet_platforms | see industry | Duet | done | Watch, buy $2.72 vs $5.27 (~0%/yr); revised from $5.51 after checking the 20-F: investment stakes counted at zero | 2026-12-22 |
