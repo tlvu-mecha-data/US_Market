@@ -3201,3 +3201,11 @@ Format:
 - Why: #2 foodservice distributor, margins up, $1.8B buybacks 2024-25; but fails 20c (~16.5c), ROE ~9-15%, debt $5.4B, EV/OE ~27x.
 - Method: unlevered OE ~$1.07B; growth 9%/6%; exit 18x. Webull.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — CCL (Carnival) — Watch at $10.85 (Duet)
+
+- Price $31.09 (Webull close 2026-12-21). Owner earnings ~$4.2B unlevered (FY2027 guide adj. EBITDA ~$7.43B less maintenance capex ~D&A);
+  EV $65.0B = 15.5x. Growth 4%, 90% paid out/used for debt, exit 12x, MOS 40% → intrinsic $27.44, buy price $10.85, ~5.5%/yr expected.
+- Record FY2026 (adj. net income $3.13B, debt cut $3.6B to $23.1B, dividend restored and raised), but EPS $2.16 vs $4.32 in FY2019 as
+  shares doubled in the 2020–22 rescue; 20c fails; slow capacity growth (+0.5% in 2027).
+- Review on: Q1 FY2027 results (late Mar 2027). Research: `industries/restaurants_leisure/CCL/`.

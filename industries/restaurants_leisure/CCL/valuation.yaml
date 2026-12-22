@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CCL"
+name: "Carnival Corporation & plc"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # largest cruise operator, record profits, but $23B debt, near-collapse in 2020-22, shares doubled; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end 30 Nov), balance sheets FY2025-26, cash flow FY2022-25; FY2026 results and FY2027 guidance [Reference: Carnival release of 18 Dec 2026 as carried by Finviz]. SEC EDGAR companyfacts not used. TODO: check against the FY2026 10-K."
+notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue $27.7B, net income $2.97B, EPS $2.16 (adj. $2.28, adj. net income $3.13B), adj. EBITDA $7.17B, net yields ~+2.4% cc, op. cash flow $6.63B, capex $2.92B; debt cut $3.6B to $23.1B, net debt/EBITDA 3.1x; $2.2B returned ($819M dividends, 70M shares bought). FY2027 guide: net yields ~+2.8% cc, capacity ~+0.5%, adj. EPS ~$2.50, adj. net income ~$3.37B, adj. EBITDA ~$7.43B, capex ~$1.9B newbuild + ~$2.8B other, quarterly dividend $0.20 (+33%). Cash $0.8B (30 Nov 2026)."
+
+market:
+  price: 31.09             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 1374   # FY2026 diluted average (Webull); 1,335M shares outstanding
+
+balance_sheet:
+  period: "FY2026 year end (30 Nov 2026)"
+  short_term_debt: 1813
+  long_term_debt: 21269
+  lease_liabilities: 0
+  cash: 806
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 22
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 20825, net_income: 2990, dividends: 1387, buybacks_net: 0, equity_end: , d_and_a: 2160, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5595, net_income: -10236, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 2241, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1908, net_income: -9501, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 2233, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 12168, net_income: -6093, dividends: 0, buybacks_net: -1188, equity_end: , d_and_a: 2275, capex: 4940, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 21593, net_income: -74, dividends: 0, buybacks_net: -7, equity_end: , d_and_a: 2370, capex: 3284, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 25021, net_income: 1916, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 2557, capex: 4626, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 26622, net_income: 2760, dividends: 0, buybacks_net: 0, equity_end: 12284, d_and_a: 2790, capex: 3611, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 27726, net_income: 2973, dividends: 819, buybacks_net: 1381, equity_end: 13721, d_and_a: 2904, capex: 2920, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4200  # UNLEVERED. FY2027 guide adj. EBITDA ~$7.43B - maintenance capex ~$3.0B (~D&A; non-newbuild capex
+                                   # guided $2.8B) - cash tax ~$0.1B (tonnage tax) - SBC ~$0.1B = ~$4.2B. Cross-check: adj. net income
+                                   # ~$3.37B + interest ~$0.95B = ~$4.3B. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.02
+  growth_1_5: 0.04                 # [Inference] yields ~+3%, capacity ~+0.5-1%, small cost leverage
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # [Inference] free cash goes to debt paydown, dividends and buybacks (all count for owners)
+  holding_years: 5
+  exit_ev_oe: 12                   # [Inference] capital-heavy, cyclical; pre-2020 EV/EBIT ~12-14x [Reference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
