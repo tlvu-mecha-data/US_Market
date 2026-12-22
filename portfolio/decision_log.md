@@ -8241,3 +8241,8 @@ GFL Environmental (Canada, solid waste). Buy price $15.62 vs $38.45 (Dec 21 clos
 - Decision: **Too hard** (no price returns 20% a year). Price $2.44 (Dec 21 close); intrinsic $3.17, after 40% MOS $1.90.
 - Why: ~$501M debt against ~$85M operating profit; interest ~$47M; profit no higher than 2020; fails retained earnings test.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — MOMO (Hello Group) — Buy (price below buy price), buy price $5.48 (Duet)
+- Price $4.085 (Webull 2026-12-22). Owner earnings ~$95M (run rate); cash counted at 70%; EV negative; price 25% below buy. Expected above 20%/yr (EV is negative, so the tool gives no figure).
+- Main risk: profits keep falling fast and the cash stays stuck in China.
+- Write-up: industries/software/MOMO/.

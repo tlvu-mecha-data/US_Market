@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (RMB converted at 7.1). Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 Class A shares).
+
+ticker: "MOMO"
+name: "Hello Group Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Chinese social and dating apps (Momo, Tantan) with live streaming; China revenue shrinking
+                           # ~20% a year; overseas apps (Soulchill etc.) growing; VIE structure, cash held in China
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025 (RMB), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; Hello Group Q3 2026 earnings release (Dec 7 2026, via finviz news)"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue RMB12.7B (2022) -> RMB10.4B (2025) -> RMB9.86B TTM; Q3 2026 -9% (China -21%, overseas +39%); Q4 guide -13% to -17%. GAAP operating profit RMB1.08B TTM. Cash, deposits and short-term investments RMB8.98B ($1.26B) vs debt RMB0.41B. Cash counted at 70% because most of it sits in China and paying it out costs withholding tax; RMB1.56B long-term investments counted at zero. Buybacks $75M and dividends $42M in 9M 2026."
+
+market:
+  price: 4.085             # Webull 2026-12-22, per ADS
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 143.6  # 287.3M ordinary / 2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 57.3
+  long_term_debt: 0.4
+  lease_liabilities: 0
+  cash: 885                # 70% of RMB8,975M ($1,264M) [Inference: China holding + withholding tax haircut]
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 7.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1789.3, net_income: 209.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1690.5, net_income: 275.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1487.7, net_income: 146.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1460.2, net_income: 113.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 95  # UNLEVERED. Q3 2026 GAAP operating profit RMB233M × 4 ≈ RMB930M × (1 − 27% tax)
+                                 # ≈ RMB680M ≈ $96M; use $95M (run rate, since profit is falling) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: -0.08              # [Inference] China apps shrinking ~20%, overseas +39%
+  growth_6_10: -0.03
+  terminal_growth: -0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 4                  # [Guess] shrinking China internet
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
