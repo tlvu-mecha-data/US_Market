@@ -2821,3 +2821,14 @@ Format:
   + Q3 2026 8-K.
 - Review on: Q4 2026 results (Feb 2027); buy below ~$27.
 - Plain-English doc: https://claude.ai/artifact/W8MhoJpnn4X4e6JJmrEL1f
+
+## 2026-12-22 — BBSI (Barrett Business Services) — Watch at $19.37 (Duet)
+
+- Decision: Watch. Buy price $19.37 (20%-a-year price with a 13x exit; intrinsic $29.24 less 30% is $20.47). Price $28.42
+  (2026-12-21); ~8.9%/yr expected.
+- Why: small-business PEO in the West, self-insured workers' comp; no debt, ROE ~24%, steady buybacks; but growth slow (WSEs +1-2%),
+  workers' comp and benefit costs up in 2026, one-time $11.6M tax charge; 20c mixed (tool 51c from 2020 low, ~6c per share);
+  2018 SEC accounting-fraud case on workers' comp costs (old management).
+- Method: EV/owner earnings ~$45M; EV $0.64B = 14.3x; growth 4%, 90% paid out, exit 13x, MOS 30%. Webull FY2019-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (Feb 2027); buy below ~$19-20.
+- Plain-English doc: https://claude.ai/artifact/UfqMQt1dMpiPhKGC8oAM2C

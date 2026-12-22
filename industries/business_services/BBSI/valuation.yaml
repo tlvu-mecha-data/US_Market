@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BBSI"
+name: "Barrett Business Services, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # PEO with its own workers' compensation risk (self-insured, captive), West Coast concentration; no debt; 2018 SEC accounting case (old management); MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Q3 2026 results and 2026 outlook from BBSI's 8-K ex. 99.1 (Nov 2026, sec.gov stored copy); SEC press release 2018-205. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $334.1M (+5%), gross billings $2.40B (+3%), average WSEs +0.6%, net income $16.8M, EPS $0.69 (vs $0.79). 9M 2026: net income $14.8M, EPS $0.60 (non-GAAP $26.4M, $1.06, excluding an $11.6M one-time tax charge on prior-year wage-based credits). 2026 outlook: gross billings +3-4%, WSEs +1-2%, gross margin 2.70-2.75% of billings. Workers' comp 2.4% of billings (vs 2.2%); benefits 1.3% (vs 0.9%). Unrestricted cash and investments $73.7M, no debt (30 Sep 2026). Buybacks $9.0M in Q3; dividend $0.08/qtr; >$50M returned YTD."
+
+market:
+  price: 28.42             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 24.5   # 24.0M outstanding (Webull Q3 2026) plus ~0.5M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # office leases left out: rent is inside owner earnings
+  cash: 74                 # unrestricted cash and investments only; restricted investments back workers' comp claims
+  short_term_investments: 0
+  operating_cash_needed: 20    # payroll timing [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 942, net_income: 48, dividends: 8, buybacks_net: 2, equity_end: 172, d_and_a: 4, capex: 11, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 881, net_income: 34, dividends: 9, buybacks_net: 6, equity_end: 198, d_and_a: 5, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 955, net_income: 38, dividends: 9, buybacks_net: 18, equity_end: 209, d_and_a: 5, capex: 7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1054, net_income: 47, dividends: 9, buybacks_net: 48, equity_end: 178, d_and_a: 6, capex: 16, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1069, net_income: 51, dividends: 8, buybacks_net: 36, equity_end: 199, d_and_a: 7, capex: 12, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1145, net_income: 53, dividends: 8, buybacks_net: 33, equity_end: 221, d_and_a: 8, capex: 14, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1240, net_income: 54, dividends: 8, buybacks_net: 45, equity_end: 241, d_and_a: 8, capex: 19, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45    # After stock pay; no debt. Net income 2023-25 $51-54M (incl. ~$9M a year of investment income on the claims float);
+                                   # 2026E ~$40M ex the one-time tax charge as workers' comp and benefit costs rose. Capex above D&A by ~$8M
+                                   # (offices, systems). Use $45M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.04                 # [Inference] billings +3-4%, WSEs +1-2%
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Fact-based] dividends + buybacks ~80-120% of profit 2022-25
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] small PEO with insurance risk
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
