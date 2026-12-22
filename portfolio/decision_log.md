@@ -8216,3 +8216,8 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 - Decision: **Watch**, buy price $10.33 (intrinsic $17.22 after 40% MOS; 20%/yr price $11.57). Price $11.25 (Dec 21 close), ~22%/yr expected if profit holds, ~9% above buy price.
 - Why: teen mall retailer; profit down from $158M to ~$14-17M; no debt, ~$85-161M cash; shares cut 40% by buybacks.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — JOYY (JOYY) — Watch, buy price $53.94 (Duet)
+- Price $86.22 (Webull 2026-12-22). Owner earnings ~$90M; EV ~$1.39B (~15x) after $2.94B net cash; equity investments at zero. Expected ~10%/yr.
+- Main risk: very thin operating margins, and cash that may be partly held in China.
+- Write-up: industries/it_services/JOYY/.
