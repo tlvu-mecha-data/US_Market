@@ -8313,3 +8313,6 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 - Decision: **Too hard**. Price $6.51 (Dec 21 close); intrinsic $5.13, after 40% MOS $3.08, 20%/yr price $0.09.
 - Why: kitchenware brands; net losses five of six years; ~$148M debt; sales falling; tariffs.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — ALLT — Too hard (Duet)
+- ALLT: Too hard. Profit only just turned positive (~7% operating margin) and the stock is ~44x earnings; sales depend on a few big telecom customers.
+- Revisit: after two years of operating margin above ~15%, or a price near 12x owner earnings.
