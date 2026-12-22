@@ -7354,3 +7354,8 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: Too hard (losses every year). What-if intrinsic ~$78 vs $71.22 (Dec 21 close).
 - Why: never profitable; $1.35B convertibles; ~10x sales.
 - Review on: first year of positive free cash flow.
+
+## 2026-12-22 — BANF (BancFirst) — Watch, buy price $66.82 (Duet)
+- Price $98.75 (Webull close 2026-12-19), TTM EPS $7.54 (13.1x), book $59.40/share (1.66x). Expected ~11.2%/yr.
+- High-quality Oklahoma community-bank franchise: ROE ~15%, EPS ~14%/yr with almost no new shares; 20c test passes (~22c).
+- Main risk: Oklahoma energy and farm cycles and falling rates. Write-up: industries/banks/BANF/.
