@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: MSEX
+name: Middlesex Water Company
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2021-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Regulated water and sewer utility in New Jersey
+  and Delaware, plus contract operations [Reference]. Q3 2026 debt 437, equity 549 [Fact]. EPS 2021-25 $2.07, 2.39, 1.76,
+  2.47, 2.36; TTM $2.77 [Fact].
+market:
+  price: 54.63
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 19.2
+balance_sheet:
+  short_term_debt: 44
+  long_term_debt: 392
+  lease_liabilities: 0
+  cash: 2
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 143, net_income: 37, dividends: 19, buybacks_net: 0, equity_end: 390, d_and_a: 21, capex: 0, sbc: 0}
+- {year: 2022, revenue: 162, net_income: 42, dividends: 21, buybacks_net: 0, equity_end: 420, d_and_a: 23, capex: 0, sbc: 0}
+- {year: 2023, revenue: 166, net_income: 32, dividends: 23, buybacks_net: 0, equity_end: 440, d_and_a: 25, capex: 0, sbc: 0}
+- {year: 2024, revenue: 192, net_income: 44, dividends: 24, buybacks_net: 0, equity_end: 480, d_and_a: 24, capex: 0, sbc: 0}
+- {year: 2025, revenue: 195, net_income: 43, dividends: 25, buybacks_net: 0, equity_end: 520, d_and_a: 27, capex: 0, sbc: 0}
+financial:
+  bvps: 28.68               # [Fact] equity $549m at 30 Sep 2026 / 19.13m shares (Webull)
+  sustainable_roe: 0.09     # [Inference] 2023-25 EPS ~$2.20 average, TTM $2.77, on ~$27 book
+  retention: 0.47           # [Fact] dividend ~$1.45 a year vs normal EPS ~$2.70
+  eps_normalized: 2.65      # [Inference] between 2024-25 ($2.36-2.47) and TTM ($2.77)
+  growth_1_5: 0.055
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.5              # [Inference] trades at ~1.9x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated water)

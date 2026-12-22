@@ -1084,9 +1084,9 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-255 | ~~BKV~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas producer, losses 2021 and 2024; no deep dive | 2026-12-22 |
 | IMS-256 | ~~REX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.64 (price $33.67, ~3%/yr) | 2026-12-22 |
 | IMS-257 | ~~NPK~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $72.53 (price $156.49, ~1%/yr) | 2026-12-22 |
-| IMS-258 | MSEX | utilities | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Middlesex Water Co, $1.05B | 2026-12-22 |
-| IMS-259 | MYE | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Myers Industries Inc, $1.04B | 2026-12-22 |
-| IMS-260 | UTL | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Unitil Corp, $1.00B | 2026-12-22 |
+| IMS-258 | ~~MSEX~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.12 (price $54.63, ~2%/yr) | 2026-12-22 |
+| IMS-259 | MYE | materials | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Myers Industries Inc, $1.04B | 2026-12-22 |
+| IMS-260 | ~~UTL~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.13 (price $53.41, ~4.6%/yr) | 2026-12-22 |
 | IMS-261 | TRNS | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Transcat Inc, $1.00B | 2026-12-22 |
 | IMS-262 | GHM | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Graham Corp, $0.95B | 2026-12-22 |
 | IMS-263 | LNN | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Lindsay Corp, $0.94B | 2026-12-22 |

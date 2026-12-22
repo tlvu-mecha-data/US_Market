@@ -8970,3 +8970,9 @@ USAC (USA Compression Partners, gas compressor rental, Energy Transfer is GP). B
 - Decision: **Too hard** (accounting red flag). Price $11.54 (Dec 21 close). Not valued.
 - Why: material errors in FY2023-24 reports and control weaknesses disclosed Feb 2026; delayed FY2025 10-K; $1.69B of debt.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — MSEX — Watch, buy price $19.12 (Duet)
+- Price $54.63 (Dec 19 close), ~2%/yr. ~1.9x book for ~9% ROE; fails 20c. Details: `industries/utilities/MSEX/`.
+
+## 2026-12-22 — UTL — Watch, buy price $22.13 (Duet)
+- Price $53.41 (Dec 19 close), ~4.6%/yr. ~1.5x book for ~9% ROE; EPS up every year; fails 20c. Details: `industries/utilities/UTL/`.

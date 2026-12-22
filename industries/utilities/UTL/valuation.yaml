@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: UTL
+name: Unitil Corporation
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2021-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Small regulated electric and gas utility in New
+  Hampshire, Massachusetts and Maine; bought Maine Natural Gas and Bangor Natural Gas in 2024-25 [Reference]. Q3 2026 debt
+  990 (incl. 245 short-term), equity 641 [Fact]. EPS 2021-25 $2.34, 2.59, 2.81, 2.93, 2.99; TTM $3.10 [Fact].
+market:
+  price: 53.41
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 18.4
+balance_sheet:
+  short_term_debt: 254
+  long_term_debt: 736
+  lease_liabilities: 0
+  cash: 13
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 473, net_income: 36, dividends: 23, buybacks_net: 0, equity_end: 445, d_and_a: 60, capex: 0, sbc: 0}
+- {year: 2022, revenue: 563, net_income: 41, dividends: 25, buybacks_net: 0, equity_end: 465, d_and_a: 63, capex: 0, sbc: 0}
+- {year: 2023, revenue: 557, net_income: 45, dividends: 26, buybacks_net: 0, equity_end: 485, d_and_a: 67, capex: 0, sbc: 0}
+- {year: 2024, revenue: 495, net_income: 47, dividends: 27, buybacks_net: 0, equity_end: 510, d_and_a: 76, capex: 0, sbc: 0}
+- {year: 2025, revenue: 536, net_income: 50, dividends: 30, buybacks_net: 0, equity_end: 600, d_and_a: 89, capex: 0, sbc: 0}
+financial:
+  bvps: 34.91               # [Fact] equity $640.5m at 30 Sep 2026 / 18.35m shares (Webull)
+  sustainable_roe: 0.088    # [Inference] TTM EPS $3.10 on ~$35 book; steady 8.5-9.5% history
+  retention: 0.40           # [Fact] dividend ~$1.86 a year vs EPS ~$3.10
+  eps_normalized: 3.10      # [Fact] TTM
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.35             # [Inference] trades at ~1.5x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated)
