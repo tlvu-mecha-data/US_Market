@@ -5803,3 +5803,10 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 - Method: EV/owner earnings ~$45M; EV $1.50B = 33.4x; growth 4%/3%, exit 14x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — HXL (Hexcel) — Watch at $33.86 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $33.86 (20%-a-year price; intrinsic $52.64). Price $81.22 (2026-12-19); ~2.7%/yr expected.
+- Why: aircraft carbon fibre and composites with few rivals; revenue and margin still below 2019 as widebody output lags; ROE ~7-8%;
+  net income below 2019, retained test fails.
+- Method: EV/owner earnings ~$252M; EV ~$7.1B = ~28x; growth 8%, exit 18x, MOS 30%. Webull FY2019-25 and TTM.
+- Review on: Q4 2026 results (Jan 2027).

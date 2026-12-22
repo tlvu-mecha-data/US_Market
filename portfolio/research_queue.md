@@ -730,8 +730,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-073 | ~~LSTR~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $81.69 (price $147.28, ~5.8%/yr) | 2026-12-22 |
 | IMS-074 | ~~KNF~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $17.63 (price $51.56, ~5.5%/yr) | 2026-12-22 |
 | IMS-075 | ~~NOV~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.72 (price $17.64, ~1.5%/yr) | 2026-12-22 |
-| IMS-076 | HXL | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: HEXCEL CORP /DE/, public float $4.5B | 2026-12-22 |
-| IMS-077 | TKR | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TIMKEN CO, public float $4.5B | 2026-12-22 |
+| IMS-076 | ~~HXL~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $33.86 (price $81.22, ~2.7%/yr) | 2026-12-22 |
+| IMS-077 | TKR | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: TIMKEN CO, public float $4.5B | 2026-12-22 |
 | IMS-078 | SARO | aerospace_defense | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: StandardAero, Inc., public float $4.5B | 2026-12-22 |
 | IMS-079 | POR | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: PORTLAND GENERAL ELECTRIC CO /OR/, public float $4.4B | 2026-12-22 |
 | IMS-080 | SR | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: SPIRE INC, public float $4.4B | 2026-12-22 |

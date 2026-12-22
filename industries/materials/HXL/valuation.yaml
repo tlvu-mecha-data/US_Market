@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 246 + one-offs 17 = ~263 (13% margin); 2019 margin was 18%. Use ~15% x ~2,100
+# revenue = ~315 x (1-0.20) = ~252. Capex (73 in 2025) is below depreciation (~120); maintenance set to depreciation.
+ticker: HXL
+name: Hexcel Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Carbon fibre, honeycomb and composite materials for aircraft (Airbus
+  A350 and A320, Boeing 787, engines), defence and space [Reference]. Debt 935 vs cash 78 at Q3 2026; ~$700M of buybacks in 2024-25.
+market:
+  price: 81.22
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 76.7
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 933
+  lease_liabilities: 2
+  cash: 78
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1502, net_income: 32, dividends: 14, buybacks_net: 25, equity_end: 1540, d_and_a: 141, capex: 51, sbc: 0}
+- {year: 2021, revenue: 1325, net_income: 16, dividends: 0, buybacks_net: 0, equity_end: 1570, d_and_a: 138, capex: 28, sbc: 0}
+- {year: 2022, revenue: 1578, net_income: 126, dividends: 34, buybacks_net: 0, equity_end: 1610, d_and_a: 126, capex: 76, sbc: 0}
+- {year: 2023, revenue: 1789, net_income: 106, dividends: 42, buybacks_net: 30, equity_end: 1700, d_and_a: 125, capex: 108, sbc: 0}
+- {year: 2024, revenue: 1903, net_income: 132, dividends: 49, buybacks_net: 252, equity_end: 1530, d_and_a: 124, capex: 87, sbc: 0}
+- {year: 2025, revenue: 1894, net_income: 109, dividends: 54, buybacks_net: 454, equity_end: 1200, d_and_a: 122, capex: 73, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 252
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
