@@ -40,7 +40,7 @@ history:
 # RMB / 7.10 [Inference]
 
 assumptions:
-  normalized_owner_earnings: 775   # ~RMB5.5B: TTM op. income ~RMB8.2B + interest, ~21% tax, ex the Q2 2026 deconsolidation gain, trimmed for shrinking sales and the outlets now off the books; capex ~ D&A; GAAP deducts SBC. [Inference]
+  normalized_owner_earnings: 709   # (2026-12-22 fix: interest on cash (~RMB0.6B a year) taken out, since cash is added separately: ~RMB5.0B; was 775) ~RMB5.5B: TTM op. income ~RMB8.2B + interest, ~21% tax, ex the Q2 2026 deconsolidation gain, trimmed for shrinking sales and the outlets now off the books; capex ~ D&A; GAAP deducts SBC. [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

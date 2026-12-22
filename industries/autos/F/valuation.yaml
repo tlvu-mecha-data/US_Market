@@ -42,7 +42,7 @@ history:
   - {year: 2025, revenue: 187267, net_income: -8182, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 5000  # UNLEVERED (auto) incl. Ford Credit profit. Adjusted EBIT ~$10-11B in 2022-24 and 2026 guide, but
+  normalized_owner_earnings: 4550  # (2026-12-22 fix: after-tax interest on the credited cash (~$0.45B) taken out, since cash is added separately; was 5000) UNLEVERED (auto) incl. Ford Credit profit. Adjusted EBIT ~$10-11B in 2022-24 and 2026 guide, but
                                    # 'special items' have taken ~$4-5B a year on average (EV write-downs, restructuring, recalls,
                                    # pensions): GAAP net income 2018-25 excl. the 2021 Rivian gain averaged only ~$1.4B. We take
                                    # ~$6.5B pre-tax as a normal through-cycle figure x (1 - 23%) = ~$5.0B. [Inference]

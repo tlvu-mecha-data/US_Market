@@ -38,7 +38,7 @@ history:
   - {year: 2025, revenue: 962, net_income: 68, dividends: 0, buybacks_net: 71, equity_end: , d_and_a: 21, capex: 3, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 185   # TTM op. income $173M + ~$15M interest, ~10% tax, plus non-cash amortization of acquired intangibles; SBC kept as a cost; Q3 2026 tax benefit left out. [Inference]
+  normalized_owner_earnings: 171   # (2026-12-22 fix: interest on cash (~$15M) taken out, since cash is added separately; was 185) TTM op. income $173M + ~$15M interest, ~10% tax, plus non-cash amortization of acquired intangibles; SBC kept as a cost; Q3 2026 tax benefit left out. [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

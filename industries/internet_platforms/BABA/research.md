@@ -61,3 +61,7 @@ Peers: PDD, JD (this lane's queue), MELI and AMZN (studied by US_Market).
 
 - Webull annual statements FY2020–26, quarterly to Q2 FY2027, balance sheet 30 Sep 2026; price snapshot 22 Dec 2026 (prior close).
 - [FinChannel: Alibaba earnings rebound but AI spending deepens cash outflow](https://finchannel.com/alibaba-earnings-rebound-but-ai-spending-deepens-cash-outflow/142282/american-business-trends/stock-prices/2026/11/) [Reference].
+
+
+## Correction 2026-12-22 (interest on cash counted twice)
+- Owner earnings changed from 11000 to 9900 ($M): after-tax interest on cash (~RMB8B, ~$1.1B) taken out, since cash is added separately. Buy price $50.54 -> $47.80 (price $84.72).

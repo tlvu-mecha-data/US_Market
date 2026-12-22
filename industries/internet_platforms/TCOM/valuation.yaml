@@ -40,7 +40,7 @@ history:
 # RMB / 7.10 [Inference]. 2025 net income includes ~RMB20B non-operating gains.
 
 assumptions:
-  normalized_owner_earnings: 2042  # ~RMB14.5B: TTM op. income ex-fine ~RMB15.6B + ~RMB1.5B net interest/other, less ~17% tax.
+  normalized_owner_earnings: 1824  # (2026-12-22 fix: interest on cash taken out of owner earnings (cash is added separately): TTM op. income ex-fine RMB15.6B x (1-17%) = RMB12.95B; was 2042) ~RMB14.5B: TTM op. income ex-fine ~RMB15.6B + ~RMB1.5B net interest/other, less ~17% tax.
                                    # GAAP op. income already deducts SBC; capex (RMB0.8B) below D&A (RMB1.1B). [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0

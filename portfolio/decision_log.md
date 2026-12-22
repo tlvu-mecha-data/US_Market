@@ -10477,3 +10477,7 @@ Interest and investment income on cash was inside the trailing net income while 
 - GMED: balance sheet moved from FY2025 to Q3 2026 (cash 441, short-term 76, long-term investments 354); buy price $53.76 -> $55.53 vs $79.20.
 - ZTS: owner earnings 2,700 -> 2,675 (interest on excess cash was in adjusted EPS while the cash was also taken off EV); buy price $64.20 -> $63.42 vs $80.33.
 - All others held: owner earnings start from operating profit, interest income already removed, or insurer cash not counted.
+
+## 2026-12-22 — Fix: interest on cash counted twice (Duet consumer lane)
+- Owner earnings included interest earned on cash while the cash was also added to value. Removed the interest. Buy prices: TCOM $42.19 -> $38.89, EDU $45.43 -> $40.99, TAL $12.45 -> $11.55, VIPS $11.87 -> $11.10, ATAT $29.70 -> $28.95, GLBE $19.42 -> $18.00, F $5.16 -> $4.54; too-hard references TSLA $46.86 -> $31.65, BABA $50.54 -> $47.80.
+- Prices (Dec 21 close): TAL $9.97 (still below buy), VIPS $11.50 and EDU $45.15 (now above buy), TCOM $42.29.

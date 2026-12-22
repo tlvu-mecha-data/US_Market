@@ -82,3 +82,7 @@ Buy only at a crisis price, or if Ford shows several years of GAAP profit close 
 - Webull annual statements 2018–25 and quarterly to Q3 2026; price snapshot 2026-12-21.
 - [Ford: What to know about Ford's third quarter 2026](https://www.fromtheroad.ford.com/us/en/articles/2026/what-to-know-about-ford-third-quarter-2026), Oct 2026.
 - Peers: `industries/autos/GM/`, `TM/`.
+
+
+## Correction 2026-12-22 (interest on cash counted twice)
+- Owner earnings changed from 5000 to 4550 ($M): after-tax interest on the credited cash (~$0.45B) taken out, since cash is added separately. Buy price $5.16 -> $4.54 (price $12.50).

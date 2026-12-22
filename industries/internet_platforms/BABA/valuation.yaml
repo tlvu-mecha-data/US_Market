@@ -41,7 +41,7 @@ history:
 # history: fiscal years to 31 Mar, RMB / 7.10 [Inference]; net income includes large investment gains and losses
 
 assumptions:
-  normalized_owner_earnings: 11000 # Non-GAAP net income ~RMB20B a quarter (~RMB80B/yr, ~$11B) as a stand-in; this is generous because
+  normalized_owner_earnings: 9900 # (2026-12-22 fix: after-tax interest on cash (~RMB8B, ~$1.1B) taken out, since cash is added separately; was 11000) Non-GAAP net income ~RMB20B a quarter (~RMB80B/yr, ~$11B) as a stand-in; this is generous because
                                    # free cash flow is deeply negative while AI capex runs. [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0

@@ -40,7 +40,7 @@ history:
   - {year: 2025, revenue: 94827, net_income: 3794, dividends: 0, buybacks_net: 0, equity_end: 82137, d_and_a: 6148, capex: 8527, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 3000  # UNLEVERED, generous. TTM net income $3.2B already net of SBC (~$4.7B a year at Q3's pace);
+  normalized_owner_earnings: 1900  # (2026-12-22 fix: after-tax interest income (~$1.1B of the ~$1.4B) taken out, since cash is added separately; was 3000) UNLEVERED, generous. TTM net income $3.2B already net of SBC (~$4.7B a year at Q3's pace);
                                    # interest income (~$1.4B a year) roughly offsets nothing we add back. Capex (>$25B in 2026)
                                    # far above D&A (~$6.5B), so true free cash flow is negative; we give full credit for net income. [Inference]
   normalize_years: 1

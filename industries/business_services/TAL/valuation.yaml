@@ -39,7 +39,7 @@ history:
   - {year: 2026, revenue: 3009, net_income: 531, dividends: 0, buybacks_net: 644, equity_end: , d_and_a: 72, capex: 94, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 360   # TTM op. income $497M + ~$47M interest, taxed at ~30% (China tax plus withholding tax on profits paid out, per 6-K), ~$380M; less capex above D&A; investment gains/losses excluded; GAAP deducts SBC (small). [Inference]
+  normalized_owner_earnings: 326   # (2026-12-22 fix: interest on cash (~$47M) taken out, since cash is added separately: op. income $497M x 70% less capex above D&A; was 360) TTM op. income $497M + ~$47M interest, taxed at ~30% (China tax plus withholding tax on profits paid out, per 6-K), ~$380M; less capex above D&A; investment gains/losses excluded; GAAP deducts SBC (small). [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

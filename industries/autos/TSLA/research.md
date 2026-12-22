@@ -86,3 +86,7 @@ returns 20% a year. Revisit only if a new business (robotaxi or energy) shows se
 - Webull annual statements 2018–25, quarterly Q4 2025–Q3 2026, balance sheets; price snapshot 2026-12-21.
 - [Electrek: Tesla Q3 2026 financial results](https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/), 21 Oct 2026 [Reference].
 - Industry: `industries/autos/_study_autos.md`.
+
+
+## Correction 2026-12-22 (interest on cash counted twice)
+- Owner earnings changed from 3000 to 1900 ($M): after-tax interest income (~$1.1B of the ~$1.4B) taken out, since cash is added separately. Buy price $46.86 -> $31.65 (price $391.54).

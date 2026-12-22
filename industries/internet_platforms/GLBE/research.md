@@ -29,3 +29,7 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 
 ## Verdict
 **Watch at $19.42.** A fast-growing, asset-light business that has just turned profitable; the price is about twice our buy price.
+
+
+## Correction 2026-12-22 (interest on cash counted twice)
+- Owner earnings changed from 185 to 171 ($M): interest on cash (~$15M) taken out, since cash is added separately. Buy price $19.42 -> $18.00 (price $38.54).

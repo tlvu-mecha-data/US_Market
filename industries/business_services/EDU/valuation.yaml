@@ -39,7 +39,7 @@ history:
   - {year: 2026, revenue: 5661, net_income: 475, dividends: 96, buybacks_net: 250, equity_end: , d_and_a: 178, capex: 247, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 440   # TTM GAAP net income $508M (6-K: Q1 FY2027 $273.2M) + D&A $178M - capex $247M (FY2026; Q1 FY2027 capex $65.8M); GAAP deducts SBC. Not grossed up for FY2027 revenue guidance of +14-18%. [Fact-based]
+  normalized_owner_earnings: 380   # (2026-12-22 fix: interest earned on cash (~$80M pre-tax TTM) taken out, since cash is added separately; was 440) TTM GAAP net income $508M (6-K: Q1 FY2027 $273.2M) + D&A $178M - capex $247M (FY2026; Q1 FY2027 capex $65.8M); GAAP deducts SBC. Not grossed up for FY2027 revenue guidance of +14-18%. [Fact-based]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

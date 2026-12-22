@@ -43,3 +43,7 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 
 ## Verdict
 **Watch at $12.45; the price is below it.** A cash-rich business recovering fast after the ban. Worth a closer look at the 20-F before buying: segment profits, how the learning devices earn money, and what the $1.8B of long-term investments are.
+
+
+## Correction 2026-12-22 (interest on cash counted twice)
+- Owner earnings changed from 360 to 326 ($M): interest on cash (~$47M) taken out, since cash is added separately: op. income $497M x 70% less capex above D&A. Buy price $12.45 -> $11.55 (price $9.97).

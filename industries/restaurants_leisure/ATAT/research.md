@@ -1,6 +1,6 @@
 # Atour Lifestyle (ATAT, ADS) — research
 
-Updated: 2026-12-22 · Outcome: **Watch**, buy price **$28.95** per ADS (price $38.02, Dec 21 close) · Risk: high (MOS 40%) · Industry: hotels (China)
+Updated: 2026-12-22 · Outcome: **Watch**, buy price **$29.70** per ADS (price $38.02, Dec 21 close) · Risk: high (MOS 40%) · Industry: hotels (China)
 
 Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull statements (RMB). 1 ADS = 3 shares [Reference; TODO confirm]. FX ~RMB7.10/USD [Inference].
 
@@ -24,15 +24,15 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 
 ## Valuation
 - Owner earnings ~RMB1.94B (~$273M). Growth 12% then 7%; exit 14×.
-- Intrinsic value ~$52.8; the 20%/yr test gives **buy price $28.95**. At $38.02, ~12.8%/yr expected.
+- Intrinsic value ~$52.8; the 20%/yr test gives **buy price $29.70**. At $38.02, ~12.8%/yr expected.
 
 ## Risks
 - China hotel supply growth and room prices; the retail line may be a fad.
 - Cayman/China structure, FX.
 
 ## Verdict
-**Watch at $28.95.** A fast-growing, high-return hotel and retail business; price ~28% above the buy price.
+**Watch at $29.70.** A fast-growing, high-return hotel and retail business; price ~28% above the buy price.
 
-## Filing check (2026-12-22)
-- [Fact] Q3 2026 results (6-K exhibit 99.1, Nov 10 2026): revenue RMB3,429M (+30.5%), income from operations RMB664M, interest income RMB10.0M (9M RMB27.9M), net income RMB448M, stock pay RMB167M (vs RMB13M a year earlier; inside GAAP net income, excluded only from the company's adjusted figure), cash RMB2,747M plus short-term investments RMB3,510M, borrowings RMB237M, 2,288 hotels (2,271 manachised), 1 ADS = 3 shares (diluted ~136.5M ADS, as used), 9M dividends RMB492M and buybacks RMB820M; 2026 revenue guide +33-35%.
-- Change: the trailing net income used (RMB1.94B) included ~RMB81M of interest and investment income while the cash and investments that earn it are also counted in EV, so owner earnings were cut from $273M to $265M [Inference]. **Buy price changed from $29.70 to $28.95** (intrinsic $51.40; ~12%/yr at $38.02).
+
+## Correction 2026-12-22 (interest on cash counted twice)
+- Owner earnings changed from 273 to 265 ($M): interest on cash (~RMB81M pre-tax TTM) taken out, since cash is added separately: ~RMB1.88B. Buy price $29.70 -> $28.95 (price $38.02).

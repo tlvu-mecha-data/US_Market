@@ -24,7 +24,7 @@ Retained earnings test 2020–2025: retained 2,230, net income grew 188 → **8.
 | 2024 | 15,270 | 1,090 | 238 | 502 | 238 | 0 | 0 | 0 | **1,090** | 826 |
 | 2025 | 14,918 | 1,020 | 255 | 291 | 255 | 0 | 0 | 0 | **1,020** | 984 |
 
-Normalized owner earnings: **775.0** (manual override).
+Normalized owner earnings: **709.0** (manual override).
 
 ## Enterprise value now
 
@@ -38,7 +38,7 @@ Normalized owner earnings: **775.0** (manual override).
 | + Minority interest | 474 |
 | − Non-operating assets | 1,130 |
 | **EV** | **3,176** |
-| **EV/OE** | **4.1x** (OE yield 24.4%) |
+| **EV/OE** | **4.5x** (OE yield 22.3%) |
 
 ## Assumptions
 
@@ -51,19 +51,19 @@ Normalized owner earnings: **775.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $19.78 |
-| After 40% margin of safety | $11.87 |
-| Highest price for 20% a year | $13.71 |
-| **Buy price** | **$11.87** |
-| Price now | $11.50: price is 3.1% below the buy price |
-| Expected return at today's price | 29.4% |
+| Intrinsic value per share | $18.51 |
+| After 40% margin of safety | $11.10 |
+| Highest price for 20% a year | $12.96 |
+| **Buy price** | **$11.10** |
+| Price now | $11.50: price is 3.6% above the buy price |
+| Expected return at today's price | 26.4% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 2x | 5x | 8x | 11x | 14x |
 |---|---|---|---|---|---|
-| -6% | $9.53 | $10.97 | $12.40 | $13.84 | $15.28 |
-| -4% | $9.84 | $11.44 | $13.03 | $14.63 | $16.23 |
-| -2% | $10.17 | $11.94 | $13.71 | $15.48 | $17.25 |
-| 0% | $10.52 | $12.48 | $14.44 | $16.40 | $18.35 |
-| 2% | $10.89 | $13.06 | $15.22 | $17.38 | $19.54 |
+| -6% | $9.13 | $10.44 | $11.76 | $13.07 | $14.39 |
+| -4% | $9.41 | $10.88 | $12.34 | $13.80 | $15.26 |
+| -2% | $9.72 | $11.34 | $12.96 | $14.57 | $16.19 |
+| 0% | $10.04 | $11.83 | $13.62 | $15.41 | $17.20 |
+| 2% | $10.38 | $12.36 | $14.33 | $16.31 | $18.29 |

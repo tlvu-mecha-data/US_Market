@@ -405,12 +405,12 @@ below are free for whichever worker runs out first (rule 5).
 | 90-66 | ~~JAZZ~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $84.96 vs $239.32, ~1.6%/yr; intrinsic ~$207 | 2026-12-22 |
 | 90-67 | ~~TEM~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Too hard (losses); what-if ~$78 vs $71.22 | 2026-12-22 |
 | 90-68 | ~~MDGL~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (one drug, first profitable quarter); what-if ~$681 vs $459.97; recheck after 2 more profitable quarters | 2026-12-22 |
-| 90a | ~~TSLA~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (price rests on robotaxi/robots/AI; car profit shrinking, capex >$25B; generous-case reference buy $46.86 vs $391.54, ~-19%/yr). Research: industries/autos/TSLA/ | 2026-12-22 |
+| 90a | ~~TSLA~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (price rests on robotaxi/robots/AI; car profit shrinking, capex >$25B; generous-case reference buy $31.65 (interest fix; was $46.86) vs $391.54, ~-19%/yr). Research: industries/autos/TSLA/ | 2026-12-22 |
 | 90b | ~~LOW~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.49 (intrinsic $161; price $215.68, 19.8x EV/OE ~$7.8B, ~6%/yr; $37.5B debt, negative equity, flat sales). Research: industries/retail/LOW/ | 2026-12-22 |
 | 90c | ~~SBUX~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $39.95 (intrinsic $57; price $103.44, ~33x EV/OE ~$3.75B on FY2027 guide, ~1%/yr; turnaround comps +6%, margins still low, dividend > profit). Research: industries/restaurants_leisure/SBUX/ | 2026-12-22 |
 | 90d | ~~DASH~~ | internet_platforms | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $90.97 (intrinsic $152; price $175.56, ~49x EV/OE ~$1.5B, ~7%/yr; profitable only since 2024, heavy stock pay). Research: industries/internet_platforms/DASH/ | 2026-12-22 |
 | 90e | ~~CCL~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.85 (intrinsic $27; price $31.09, 15.5x EV/OE ~$4.2B, ~5.5%/yr; $23.1B debt, shares doubled since 2019). Research: industries/restaurants_leisure/CCL/ | 2026-12-22 |
-| 90f | ~~F~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy price $5.16 (intrinsic $12.28; price $12.50, ~11.4x normalised OE ~$5B, ~1%/yr; GAAP far below adjusted profit for years). Research: industries/autos/F/ | 2026-12-22 |
+| 90f | ~~F~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy price $4.54 (interest fix; was $5.16) (intrinsic $12.28; price $12.50, ~11.4x normalised OE ~$5B, ~1%/yr; GAAP far below adjusted profit for years). Research: industries/autos/F/ | 2026-12-22 |
 | 90g | EBAY | internet_platforms | tailwind | Duet | handed over | Also queued by the Duet tech lane (row T35); left to that lane to avoid double work | 2026-12-22 |
 | 90h | ~~GPC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $37.21 (intrinsic $72; price $116.81, ~20x EV/OE ~$1.0B, ~1%/yr; auto margins falling, splitting into GPC and Motion Q1 2027). Research: industries/business_services/GPC/ | 2026-12-22 |
 | 90i | ~~NCLH~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Too hard (leverage: debt $15.1B ~5.5x EBITDA, ~64% of EV; intrinsic ~$18 vs $19.24, no price returns 20%/yr). Research: industries/restaurants_leisure/NCLH/ | 2026-12-22 |
@@ -423,7 +423,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90p | ~~CZR~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Too hard (leverage: debt $24.7B incl. VICI leases, interest > operating profit, losses most years; business worth less than its debt on our numbers vs $29.50). Research: industries/restaurants_leisure/CZR/ | 2026-12-22 |
 | 90q | ~~BWA~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy price $22.34 (intrinsic $45; price $49.49, ~12.7x EV/OE ~$0.9B, ~2.6%/yr; repeated EV write-downs, core products in long decline). Research: industries/autos/BWA/ | 2026-12-22 |
 | 90r | ~~MHK~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy price $71.24 (intrinsic $146; price $134.43, ~12.7x EV/OE ~$0.7B, ~6%/yr; low debt but ROE ~5-7%, flat sales). Research: industries/building_construction/MHK/ | 2026-12-22 |
-| 91a | ~~BABA~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Too hard (AI capex race, FCF -RMB79B in 6 months, new shares issued, quick-commerce war, VIE risk; reference 20%/yr price ~$50.54 vs $84.72). Research: industries/internet_platforms/BABA/ | 2026-12-22 |
+| 91a | ~~BABA~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Too hard (AI capex race, FCF -RMB79B in 6 months, new shares issued, quick-commerce war, VIE risk; reference 20%/yr price ~$47.80 (interest fix; was $50.54) vs $84.72). Research: industries/internet_platforms/BABA/ | 2026-12-22 |
 | 91b | ~~SONY~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch, buy price $13.97 (intrinsic $22; price $26.23, ~20x EV/OE ~$7.4B, ~4.4%/yr; strong franchises, ~no net debt). Research: industries/media_entertainment/SONY/ | 2026-12-22 |
 | 91c | ~~PDD~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $82.39 (intrinsic $148; price $87.74, ~6.5% above, ~7x EV/OE ~$11.5B, ~17%/yr; passes 20c; China/VIE, Temu trade rules, no payouts). Research: industries/internet_platforms/PDD/ | 2026-12-22 |
 | 91d | ~~CVNA~~ | retail | see industry | Duet | done | Done 2026-12-22: Too hard (family control, related-party loan sales, 2022 near-failure; ~51x OE; generous-case reference buy ~$46 vs $81.05). Research: industries/retail/CVNA/ | 2026-12-22 |
@@ -432,7 +432,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91g | ~~JD~~ | internet_platforms | see industry | Duet | done | Watch $25.71 (price $26.25) | 2026-12-22 |
 | 91h | ~~SN~~ | building_construction | see industry | Duet | done | Watch $58.10 (price $253.36) | 2026-12-22 |
 | 91i | ~~CPNG~~ | internet_platforms | see industry | Duet | done | Too hard (thin, unpredictable profit; data leak fallout) | 2026-12-22 |
-| 91j | ~~TCOM~~ | internet_platforms | see industry | Duet | done | Watch $42.19 (price $42.29, at buy) | 2026-12-22 |
+| 91j | ~~TCOM~~ | internet_platforms | see industry | Duet | done | Watch $38.89 (interest fix; was $42.19) (price $42.29, at buy) | 2026-12-22 |
 | 91k | ~~RIVN~~ | autos | see industry | Duet | done | Too hard (never profitable) | 2026-12-22 |
 | 91l | ~~HTHT~~ | restaurants_leisure | see industry | Duet | done | Watch $32.43 (price $52.57) | 2026-12-22 |
 | 91m | ~~LI~~ | autos | see industry | Duet | done | Too hard (EV price war, losses) | 2026-12-22 |
@@ -445,17 +445,17 @@ below are free for whichever worker runs out first (rule 5).
 | 91t | ~~ARMK~~ | restaurants_leisure | see industry | Duet | done | Watch $8.41 (price $60.52) | 2026-12-22 |
 | 91u | ~~MGA~~ | autos | see industry | Duet | done | Watch $23.05 (price $60.42) | 2026-12-22 |
 | 92a | ~~VFS~~ | autos | see industry | Duet | done | Too hard (sells below cost, negative equity) | 2026-12-22 |
-| 92b | ~~EDU~~ | business_services | see industry | Duet | done | Watch $45.43 (price $45.15, just below buy; checked vs 6-K) | 2026-12-22 |
+| 92b | ~~EDU~~ | business_services | see industry | Duet | done | Watch $40.99 (interest fix; was $45.43) (price $45.15, just below buy; checked vs 6-K) | 2026-12-22 |
 | 92c | ~~NIO~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 92d | ~~GIL~~ | apparel_luxury | see industry | Duet | done | Watch $6.05 (price $34.46) | 2026-12-22 |
-| 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $12.45 (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
-| 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.87 (price $11.50, below buy; checked vs 6-K) | 2026-12-22 |
-| 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $29.70 (price $38.02) | 2026-12-22 |
+| 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $11.55 (interest fix; was $12.45) (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
+| 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, below buy; checked vs 6-K) | 2026-12-22 |
+| 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $28.95 (interest fix; was $29.70) (price $38.02) | 2026-12-22 |
 | 92h | ~~BIRK~~ | apparel_luxury | see industry | Duet | done | Watch $18.49 (price $26.92) | 2026-12-22 |
 | 92i | ~~MNSO~~ | retail | see industry | Duet | done | Watch $8.71 (price $9.76) | 2026-12-22 |
 | 92j | ~~ZGN~~ | apparel_luxury | see industry | Duet | done | Watch $1.58 (price $9.91) | 2026-12-22 |
 | 92k | ~~SRAD~~ | media_entertainment | see industry | Duet | done | Too hard (short-seller claims on illegal-market revenue) | 2026-12-22 |
-| 92l | ~~GLBE~~ | internet_platforms | see industry | Duet | done | Watch $19.42 (price $38.54) | 2026-12-22 |
+| 92l | ~~GLBE~~ | internet_platforms | see industry | Duet | done | Watch $18.00 (interest fix; was $19.42) (price $38.54) | 2026-12-22 |
 | 92m | ~~SGHC~~ | restaurants_leisure | see industry | Duet | done | Watch $7.35 (price $11.23) | 2026-12-22 |
 | IM-01 | ~~BA~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard (reference 20%/yr price $50.13 vs $161.18 12-21, ~1%/yr). Losses 2019-2024 and 9M 2026; 2025 profit only from ~$9.7B asset-sale gain; debt $45.9B vs cash $20.7B; output set by FAA, 777X 2027. Research in industries/aerospace_defense/BA | 2026-12-22 |
 | IM-02 | ~~HON~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard (agrees with 2026-12-18 industry study), reference buy price $95.05 (intrinsic $136; price $229.60 12-21, 28.1x EV/OE ~$2.9B, ~2.9%/yr). Now an automation company after the Solstice (2025) and Aerospace (2026) spin-offs; Q3 organic +7%, backlog ~$19B; whole-company profit flat 2019-25, fails 20c. Research in industries/industrial_machinery/HON | 2026-12-22 |

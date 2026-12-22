@@ -37,3 +37,7 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 
 ## Verdict
 **Watch at $45.43**, price is just below the buy price. A cash-rich, debt-free business that recovered well after 2021; the main risk is policy.
+
+
+## Correction 2026-12-22 (interest on cash counted twice)
+- Owner earnings changed from 440 to 380 ($M): interest earned on cash (~$80M pre-tax TTM) taken out, since cash is added separately. Buy price $45.43 -> $40.99 (price $45.15).
