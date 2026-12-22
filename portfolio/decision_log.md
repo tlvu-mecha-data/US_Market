@@ -4399,3 +4399,14 @@ Format:
 ## 2026-12-22 — MZTI (Marzetti) — Watch, buy price $53.45 (Duet)
 - Price $108.93 (close 2026-12-21). Unlevered owner earnings ~$165m [Inference], EV/OE ~19x. Intrinsic ~$99.59. Expected ~4%/yr. Low risk, 25% MOS.
 - Fails 20-cent test narrowly (~19c). Main risk: slow growth; grocery price pressure and partner concentration.
+
+
+## 2026-12-22 — URBN (Urban Outfitters) — Watch at $47.31 (Duet)
+
+- Decision: Watch. Buy price $47.31 (20%-a-year price with an 11x exit; intrinsic $84.69 less 40% is $50.81). Price $68.06 (2026-12-21),
+  ~44% above; ~9%/yr expected.
+- Why: no debt, ~$950M cash, margin up to ~10%, steady buybacks; but fashion swings (profit $1M in FY2020, $160M in FY2022), FY2026
+  helped by an unusual Q2 gross margin, capex 2x D&A. Retained test borderline (~15c from FY2018; 52c from the COVID year).
+- Method: EV/owner earnings ~$450M unlevered; EV $5.3B = 11.7x; growth 5%/3%/2%, exit 11x, MOS 40%.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

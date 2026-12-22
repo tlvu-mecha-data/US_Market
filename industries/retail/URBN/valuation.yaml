@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "URBN"
+name: "Urban Outfitters, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # fashion retail (Anthropologie, Free People/FP Movement, Urban Outfitters, Nuuly clothing rental); Urban
+                           # Outfitters brand weak; tariffs; founder Richard Hayne family controls a large stake [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (fiscal years end 31 Jan of the next year) and quarters to Q3 FY2026 (31 Oct 2026); Webull price. Company release not read (lean pass); Q2 FY2026 gross margin of 49% treated as including one-off tariff refunds [Inference]"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). No debt; cash and investments ~$947M (incl. $251M long-term). Revenue $3.95B (FY2018) -> $6.17B (FY2025). TTM net income $587M includes an unusual Q2 FY2026 (gross margin 49% vs ~37% normal)."
+
+market:
+  price: 68.06             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 86.8   # Q3 FY2026 diluted average; 85.7M outstanding
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 501
+  short_term_investments: 446    # $195M short-term + $251M long-term marketable securities
+  operating_cash_needed: 300     # [Inference] holiday inventory and seasonal swings
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 3951, net_income: 298, dividends: 0, buybacks_net: 118, equity_end: 1489, d_and_a: 118, capex: 115, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 3984, net_income: 168, dividends: 0, buybacks_net: 222, equity_end: 1455, d_and_a: 112, capex: 217, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 3450, net_income: 1, dividends: 0, buybacks_net: 10, equity_end: 1477, d_and_a: 104, capex: 159, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 4549, net_income: 311, dividends: 0, buybacks_net: 60, equity_end: 1746, d_and_a: 106, capex: 262, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 4795, net_income: 160, dividends: 0, buybacks_net: 118, equity_end: 1793, d_and_a: 102, capex: 200, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 5153, net_income: 288, dividends: 0, buybacks_net: 8, equity_end: 2113, d_and_a: 102, capex: 200, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 5551, net_income: 402, dividends: 0, buybacks_net: 67, equity_end: 2472, d_and_a: 115, capex: 183, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 6165, net_income: 465, dividends: 0, buybacks_net: 175, equity_end: 2815, d_and_a: 129, capex: 260, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 450   # UNLEVERED. Normal net income ~$500M (FY2025 $465M; TTM $587M incl. a one-off-looking Q2) less after-tax
+                                   # interest on cash (~$27M; cash counted in EV) less ~$25M of capex above D&A that is upkeep [Inference].
+                                   # Capex ~$260M vs D&A ~$130M: most of the gap is new stores, Nuuly and a new distribution centre.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05                 # [Inference] Free People, FP Movement, Anthropologie and Nuuly growing; Urban Outfitters brand weak
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # no dividend; buybacks (shares 92.3M -> 85.7M in 2026)
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
