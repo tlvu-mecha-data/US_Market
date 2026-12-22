@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FLEX"
+name: "Flex Ltd."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # contract manufacturing on ~5% operating margins; AI data-centre power and cooling gear is the growth
+                           # driver; $5.2B debt; customers can move work to Jabil, Celestica, Foxconn
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (years end Mar 31), quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Singapore-domiciled, US-run. Spun off Nextracker in FY2024 (one-time gains in FY2023-24 'extra items'). Shares cut from 483M (FY2022) to 374M. Owner earnings set at mid-cycle below TTM; capex runs above depreciation. Same method as JBL and CLS."
+
+market:
+  price: 83.48             # Webull intraday 2026-12-22 (down 4.6% on the day; 52-week range $55.16-$166.86)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 374.0  # diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (25 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 5213.0
+  lease_liabilities: 0
+  cash: 3083.0
+  short_term_investments: 0
+  operating_cash_needed: 1500    # ~5% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 24633, net_income: 936, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 28502, net_income: 793, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 26415, net_income: 1006, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 25813, net_income: 838, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 27914, net_income: 880, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1150 # UNLEVERED. TTM GAAP operating profit ~$1.62B (5.2% of ~$31B) + ~$30M one-offs + ~$70M acquired
+                                  # amortization = ~$1.72B x 0.78 = ~$1.34B, less ~$100M capex above depreciation = ~$1.24B;
+                                  # trimmed to mid-cycle $1.15B (FY2025-26 level) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.08               # [Inference] revenue +~20% y/y in Q2 FY2027 on data-centre power/cooling; flat FY2022-26 before
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # buybacks
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

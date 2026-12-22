@@ -5607,3 +5607,8 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Review on: Q4 2026 results (Feb 2027).
 ## 2026-12-22 — EPC (Edgewell) — Too hard (Duet)
 - Price $26.48 (close 2026-12-21). Profit before charges down every year since FY2023 ($289m to $149m), debt $1.28B; tool gives a negative 20%-a-year price.
+
+## 2026-12-22 — FLEX (Flex) — Watch, buy price $21.83 (Duet)
+- Price $83.48 (Webull 2026-12-22). Mid-cycle owner earnings ~$1.15B; EV ~$34.8B (~30x); $5.2B debt. Expected ~-5%/yr.
+- ~5% operating margin; data-centre power/cooling growth. Main risk: AI spending slowdown. High risk, 40% MOS.
+- Write-up: industries/tech_hardware/FLEX/.

@@ -893,8 +893,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M63 | ~~PLAB~~ | semiconductors | see industry | Duet | done | Watch, close to buy: buy $15.53 vs $18.91 (~11%/yr) | 2026-12-22 |
 | M64 | ~~ZM~~ | software | see industry | Duet | done | Watch, buy $57.26 vs $87.72 (~6%/yr) | 2026-12-22 |
 | M65 | ~~CLS~~ | tech_hardware | see industry | Duet | done | Watch, buy $99.70 vs $224.70 (~-2%/yr) | 2026-12-22 |
-| M66 | FLEX | tech_hardware | see industry | Duet | in progress | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; FLEX LTD., $32.3B | 2026-12-22 |
-| M67 | ALAB | semiconductors | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Astera Labs, Inc., $39.2B | 2026-12-22 |
+| M66 | ~~FLEX~~ | tech_hardware | see industry | Duet | done | Watch, buy $21.83 vs $83.48 (~-5%/yr) | 2026-12-22 |
+| M67 | ALAB | semiconductors | see industry | Duet | in progress | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Astera Labs, Inc., $39.2B | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |
