@@ -1,6 +1,6 @@
 # China Automotive Systems, Inc. (CAAS): research
 
-Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$1.22** (price $4.43)
+Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$1.22** (price $4.28, Dec 22)
 
 ## 1. The business
 - [Reference] Makes power-steering systems for Chinese carmakers, plus some exports, through joint ventures mostly in Hubei province. US-incorporated and Nasdaq-listed, but run from China and controlled by its founding family.
@@ -25,7 +25,7 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 ## 4. Valuation
 - Owner earnings (unlevered, incl. minority) ~$32M [Inference].
 - Market value ~$134M; EV ~$210M = ~6.5x owner earnings. P/E ~3.
-- Intrinsic value $12.67; after 40% margin $7.60; 20%-a-year price $1.22. Buy price **$1.22**. Expected return at today's price ~13%/yr.
+- Intrinsic value $7.94; after 40% margin $4.76; 20%-a-year price $1.22. Buy price **$1.22**. Expected return at today's price ~4%/yr (revised 2026-12-22, see Filing check).
 
 ## 5. Risks
 - Chinese car-price war; cash held in China; family control; little dividend history.
