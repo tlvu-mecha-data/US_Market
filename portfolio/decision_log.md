@@ -3417,3 +3417,10 @@ Format:
 - Method: unlevered OE ~$12.3B; EV $160B = 13.0x; growth 5%/4%, exit 11x, MOS 40%. Webull + Q3 2026 8-K Ex. 99.1.
 - Review on: Q4 2026 results and 2027 guide (Feb 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — HIG (The Hartford) — Watch at $86.01 (Duet)
+
+- Decision: Watch. Buy price $86.01 (20%-a-year price; intrinsic $154.80 less 30% is $108.36). Price $125.59; ~10.1%/yr expected.
+- Why: leading small-business insurer, ROE 17% (5y), retained test 23c passes; but commercial pricing softening,
+  social inflation, profits above normal (TTM EPS $16.53 vs normal ~$12).
+- Method: P/B-ROE, book $70.33, normal ROE 17%, EPS ~$12 growing 5%, exit 1.6x, MOS 30%.
+- Review on: Q4 2026 results (Jan/Feb 2027).

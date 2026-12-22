@@ -581,8 +581,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-13 | ~~AMP~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $383.45 (intrinsic $687; price $472.32, 11.4x normal earnings ~$3.7B, ~14.3%/yr). Shares 184M->98M since 2015; market-linked profit | 2026-12-22 |
 | 82-14 | ~~CBRE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $59.97 (intrinsic $112; price $135.37, 24x EV/OE ~$2.0B, ~5.2%/yr). Real estate services; cyclical deal fees, GAAP EPS below 2021 | 2026-12-22 |
 | 82-15 | ~~CCI~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $28.08 (intrinsic $46; price $89.96, 22x EV/OE ~$2.4B, ~3.3%/yr). Towers only after fiber sale; slow growth, EchoStar churn, negative equity | 2026-12-22 |
-| 82-16 | HIG | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Hartford, P&C + group benefits, $34B | 2026-12-22 |
-| 82-17 | IRM | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Iron Mountain, records + data centres, $33B | 2026-12-22 |
+| 82-16 | ~~HIG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $86.01 (intrinsic $155; price $125.59, 1.79x book, ~10.1%/yr). Small-business insurer, ROE 17% 5y, 20c passes (23c) | 2026-12-22 |
+| 82-17 | IRM | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Iron Mountain, records + data centres, $33B | 2026-12-22 |
 | 82-18 | WTW | insurance | neutral | Duet | open | S&P 500, no deep dive yet: WTW, insurance broker/consulting, $32B | 2026-12-22 |
 | 82-19 | RJF | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Raymond James, wealth broker, $29B | 2026-12-22 |
 | 82-20 | NTRS | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Northern Trust, custody/wealth bank, $28B | 2026-12-22 |

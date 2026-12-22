@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: HIG
+name: The Hartford Insurance Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV and peer metrics); Webull Dec 22 snapshot (book $70.33, TTM EPS $16.53, price)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Commercial P&C (small business, middle market, specialty), personal lines, group benefits, mutual funds. 10-yr ROE avg 11.1% (worst -18.5% on the 2017-18
+  life/annuity exit); 2025 ROE 23%. Normal ROE 17% x book $70.33 = ~$12.0 [Inference].
+market:
+  price: 125.59
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 271
+history:
+- year: 2015
+  net_income: 1682.0
+  dividends: 316.0
+  buybacks_net: 0
+  equity_end: 17642.0
+- year: 2016
+  net_income: 896.0
+  dividends: 334.0
+  buybacks_net: 0
+  equity_end: 16903.0
+- year: 2017
+  net_income: -3131.0
+  dividends: 341.0
+  buybacks_net: 0
+  equity_end: 13494.0
+- year: 2018
+  net_income: 1807.0
+  dividends: 379.0
+  buybacks_net: 0
+  equity_end: 13101.0
+- year: 2019
+  net_income: 2085.0
+  dividends: 433.0
+  buybacks_net: 0
+  equity_end: 16270.0
+- year: 2020
+  net_income: 1737.0
+  dividends: 457.0
+  buybacks_net: 0
+  equity_end: 18556.0
+- year: 2021
+  net_income: 2371.0
+  dividends: 485.0
+  buybacks_net: 0
+  equity_end: 17805.0
+- year: 2022
+  net_income: 1819.0
+  dividends: 506.0
+  buybacks_net: 0
+  equity_end: 13676.0
+- year: 2023
+  net_income: 2504.0
+  dividends: 528.0
+  buybacks_net: 0
+  equity_end: 15327.0
+- year: 2024
+  net_income: 3111.0
+  dividends: 556.0
+  buybacks_net: 0
+  equity_end: 16447.0
+- year: 2025
+  net_income: 3836.0
+  dividends: 592.0
+  buybacks_net: 0
+  equity_end: 18979.0
+financial:
+  bvps: 70.33
+  sustainable_roe: 0.17
+  retention: 0.35
+  eps_normalized: 12.0
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
