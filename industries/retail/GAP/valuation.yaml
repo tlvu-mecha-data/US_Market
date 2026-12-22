@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GAP"
+name: "The Gap, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # mass-market apparel (Old Navy ~60% of sales [Reference], Gap, Banana Republic, Athleta); fashion misses
+                           # caused losses in FY2020 and FY2022; tariffs on Asian sourcing; founder Fisher family owns a large stake [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) and quarters to Q3 FY2026 (31 Oct 2026); Gap Q3 FY2026 release (PR Newswire via morningstar.com, 19 Nov 2026): one-offs, comps by brand, outlook, buybacks; data.sec.gov not used; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Operating margin 3.8% FY2023 -> 7.4% FY2024 -> 7.3% FY2025 under CEO Richard Dickson (since 2023 [Reference]). TTM net income $1,322M includes a ~$313M pre-tax one-off gain (Q1 FY2026) and an unusual Q2 FY2026 gross margin (52.8%, likely tariff refunds [Inference]); normal net income taken at ~$850M. Note: Webull shows price $18.98 and market value ~$6.7B; P/E ~8 on normal earnings."
+
+market:
+  price: 18.98             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 356    # 352M outstanding 31 Oct 2026; Q3 diluted 360M (buybacks in 2026)
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 1493
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 2972               # cash $2,578M + short-term investments $394M
+  short_term_investments: 0
+  operating_cash_needed: 800   # [Inference] holiday inventory build and seasonal swings
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 16580, net_income: 1003, dividends: 373, buybacks_net: 352, equity_end: 3553, d_and_a: 578, capex: 705, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 16383, net_income: 351, dividends: 364, buybacks_net: 175, equity_end: 3316, d_and_a: 557, capex: 1045, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 13800, net_income: -665, dividends: 0, buybacks_net: -22, equity_end: 2614, d_and_a: 507, capex: 392, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 16670, net_income: 256, dividends: 226, buybacks_net: 147, equity_end: 2722, d_and_a: 504, capex: 694, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 15616, net_income: -202, dividends: 220, buybacks_net: 96, equity_end: 2233, d_and_a: 540, capex: 685, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 14889, net_income: 502, dividends: 222, buybacks_net: -27, equity_end: 2595, d_and_a: 522, capex: 420, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 15086, net_income: 844, dividends: 225, buybacks_net: 43, equity_end: 3264, d_and_a: 500, capex: 447, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 15366, net_income: 816, dividends: 247, buybacks_net: 130, equity_end: 3801, d_and_a: 496, capex: 470, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 840   # UNLEVERED. Normal net income ~$850M (FY2024-25 $816-844M) less after-tax net interest income (~$10M;
+                                   # cash counted in EV). Capex ($420-470M) a little below D&A (~$500M): maintenance taken at D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.01                 # [Inference] mature brands; flat to small sales growth
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Fact-based] dividend ~$250M + buybacks (heavier in 2026)
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

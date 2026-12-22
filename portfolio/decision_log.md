@@ -4021,3 +4021,13 @@ Format:
 ## 2026-12-22 — FTNT — Watch, buy price $69.83
 - Biggest risk: Firewall refresh cycle; price after a big run
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — GAP (The Gap) — Watch at $15.95 (Duet)
+
+- Decision: Watch. Buy price $15.95 (20%-a-year price with a 9x exit; intrinsic $28.39 less 40% is $17.03). Price $18.98
+  (2026-12-21), ~19% above; ~14.5%/yr expected.
+- Why: Old Navy-led turnaround, op margin ~7%, net cash ~$1.5B, dividend + $601M buybacks in 2026; but no growth (FY2026 guide cut to
+  flat), Athleta -15% comps, fashion history (losses FY2020, FY2022), 2026 GAAP profit inflated by a $313M legal gain and $420M tariff refunds.
+- Method: EV/owner earnings ~$840M (adjusted EPS guide); EV $6.1B = 7.2x; growth 1%, 70% paid out, exit 9x, MOS 40%.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
