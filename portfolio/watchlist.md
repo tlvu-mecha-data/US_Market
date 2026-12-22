@@ -188,6 +188,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LHX](../industries/aerospace_defense/LHX/research.md) | aerospace_defense | tailwind | $272.31 | 2026-12-21 | $240.64 | **$147.28** | 84.9% above | 7.7% | — | 7.2% | EV/OE 19.1x | 2026-12-22 |
 |  | [EVR](../industries/asset_managers_brokers/EVR/research.md) | asset_managers_brokers | neutral | $279.52 | 2026-12-19 | $215.62 | **$150.93** | 85.2% above | 6.3% | 31.8% | 15.2% | P/B 5.46x | 2026-12-22 |
 |  | [AIT](../industries/business_services/AIT/research.md) | business_services | neutral | $290.85 | 2026-12-18 | $237.00 | **$156.94** | 85.3% above | 5.4% | 26.0% | 27.8% | EV/OE 24.4x | 2026-12-21 |
+|  | [WAY](../industries/it_services/WAY/research.md) | it_services | neutral | $27.73 | 2026-12-22 | $26.88 | **$14.95** | 85.4% above | 8.4% | — | — | EV/OE 23.0x | 2026-12-22 |
 |  | [PR](../industries/energy/PR/research.md) | energy | neutral | $19.99 | 2026-12-19 | $19.72 | **$10.70** | 86.9% above | 6.5% | — | — | EV/OE 12.0x | 2026-12-22 |
 |  | [DJCO](../industries/conglomerates/DJCO/research.md) | conglomerates | neutral | $475.42 | 2026-12-21 | $423.79 | **$254.27** | 87.0% above | 6.9% | — | 77.1% | EV/OE 39.2x | 2026-12-21 |
 |  | [NSSC](../industries/tech_hardware/NSSC/research.md) | tech_hardware | neutral | $30.72 | 2026-12-17 | $23.47 | **$16.43** | 87.0% above | 3.6% | 26.1% | 30.6% | EV/OE 26.7x | 2026-12-18 |
@@ -410,6 +411,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WELL](../industries/real_estate/WELL/research.md) | real_estate | neutral | $255.56 | 2026-12-22 | $166.72 | **$100.03** | 155.5% above | 5.6% | 2.3% | — | EV/OE 41.6x | 2026-12-22 |
 |  | [AMKR](../industries/semiconductors/AMKR/research.md) | semiconductors | neutral | $32.41 | 2026-12-22 | $30.43 | **$12.66** | 155.9% above | 0.2% | 16.3% | 1.7% | EV/OE 17.0x | 2026-12-22 |
 |  | [DUK](../industries/utilities/DUK/research.md) | utilities | tailwind | $125.64 | 2026-12-21 | $70.12 | **$49.08** | 156.0% above | 7.6% | 7.7% | — | P/B 1.77x | 2026-12-22 |
+|  | [CMC](../industries/materials/CMC/research.md) | materials | headwind | $58.21 | 2026-12-19 | $54.67 | **$22.70** | 156.5% above | 5.2% | 21.3% | 12.1% | EV/OE 14.1x | 2026-12-22 |
 |  | [DCI](../industries/industrial_machinery/DCI/research.md) | industrial_machinery | tailwind | $86.19 | 2026-12-17 | $54.92 | **$33.56** | 156.8% above | 0.8% | 29.6% | 42.4% | EV/OE 24.5x | 2026-12-18 |
 |  | [IESC](../industries/building_construction/IESC/research.md) | building_construction | tailwind | $183.33 | 2026-12-17 | $126.65 | **$71.17** | 157.6% above | -2.4% | 39.9% | 76.3% | EV/OE 26.9x | 2026-12-18 |
 |  | [BHP](../industries/materials/BHP/research.md) | materials | headwind | $75.62 | 2026-12-21 | $51.52 | **$29.35** | 157.7% above | -0.7% | 28.5% | — | EV/OE 18.9x | 2026-12-21 |
@@ -428,6 +430,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MEDP](../industries/life_science_tools/MEDP/research.md) | life_science_tools | neutral | $626.19 | 2026-12-18 | $366.76 | **$238.39** | 162.7% above | -0.2% | 49.7% | — | EV/OE 38.5x | 2026-12-21 |
 |  | [EME](../industries/building_construction/EME/research.md) | building_construction | tailwind | $681.35 | 2026-12-17 | $412.60 | **$259.23** | 162.8% above | -3.4% | 30.6% | 137.8% | EV/OE 29.2x | 2026-12-18 |
 |  | [FCN](../industries/business_services/FCN/research.md) | business_services | neutral | $206.66 | 2026-12-21 | $118.84 | **$78.37** | 163.7% above | 0.7% | 14.8% | 8.2% | EV/OE 24.6x | 2026-12-21 |
+|  | [ADC](../industries/real_estate/ADC/research.md) | real_estate | neutral | $71.95 | 2026-12-19 | $56.80 | **$27.25** | 164.0% above | 5.5% | 3.6% | — | EV/OE 18.9x | 2026-12-22 |
 |  | [SNDK](../industries/tech_hardware/SNDK/research.md) | tech_hardware | neutral | $91.85 | 2026-12-21 | $67.63 | **$34.75** | 164.3% above | -5.9% | 124.9% | — | EV/OE 26.8x | 2026-12-22 |
 |  | [BWXT](../industries/aerospace_defense/BWXT/research.md) | aerospace_defense | tailwind | $133.09 | 2026-12-17 | $71.88 | **$50.32** | 164.5% above | 0.8% | 36.1% | 7.6% | EV/OE 34.8x | 2026-12-18 |
 |  | [LINC](../industries/business_services/LINC/research.md) | business_services | neutral | $26.61 | 2026-12-21 | $21.65 | **$10.04** | 165.0% above | -0.8% | 15.7% | -24.2% | EV/OE 21.8x | 2026-12-22 |
