@@ -1383,8 +1383,8 @@ Murphy said "Continue" (2026-12-22); next group after rows 83-*. US-listed names
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| 84-1 | NWG | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: NatWest Group (UK), $59B | 2026-12-22 |
-| 84-2 | RKT | consumer_finance | neutral | Duet | open | Large US-listed, no deep dive yet: Rocket Companies (mortgages, owns Mr. Cooper), $44B | 2026-12-22 |
+| 84-1 | ~~NWG~~ | banks | neutral | Duet | done | Large UK bank listed in the US. | 2026-12-22 |
+| 84-2 | RKT | consumer_finance | neutral | Duet | in progress | Large US-listed, no deep dive yet: Rocket Companies (mortgages, owns Mr. Cooper), $44B | 2026-12-22 |
 | 84-3 | KB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: KB Financial (Korea), $37B | 2026-12-22 |
 | 84-4 | IX | conglomerates | neutral | Duet | open | Large US-listed, no deep dive yet: ORIX (Japan, leasing and financial group), $35B | 2026-12-22 |
 | 84-5 | PUK | insurance | neutral | Duet | open | Large US-listed, no deep dive yet: Prudential plc (Asia and Africa life insurance), $30B | 2026-12-22 |

@@ -6877,3 +6877,10 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — STGW — Too hard (Duet)
 - Price $10.96 (Webull 2026-12-22). GAAP EPS $0.04 TTM, P/E ~300.
 - Revisit: Two years of GAAP net margin above ~4%.
+
+## 2026-12-22 — NWG (NatWest Group plc (ADR)) — Watch at $12.79 (Duet)
+
+- Decision: Watch. Buy price $12.79. Price $15.035; ~15.7/yr expected.
+- Why: Close: ~18% above buy price, ~16% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
