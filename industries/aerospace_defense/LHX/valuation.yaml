@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LHX"
+name: "L3Harris Technologies, Inc."
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # defense electronics, space, rocket motors (Aerojet); goodwill+intangibles $26.4B of $43.8B assets; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; L3Harris Q3 2026 results (8-K Ex. 99.1, sec.gov, Oct 29, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $6.06B (+7%, organic +9%), GAAP EPS $3.28 (+33%), FCF $1.26B (+195%), orders $19.3B, book-to-bill 3.2x, record backlog $53.2B. FY2026 guide: revenue $23.5-23.7B, GAAP EPS $12.25-12.35, FCF $3.0B. 9M 2026: $973M net from subsidiary Series A preferred (government strategic investment in the missile solutions unit); planned MSL public offering; buybacks $598M 9M. Debt $11.0B, cash $3.0B (2 Oct 2026)."
+
+market:
+  price: 272.31
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 188
+
+balance_sheet:
+  period: "Q3 2026 (2 Oct 2026)"
+  short_term_debt: 1815
+  long_term_debt: 9181
+  lease_liabilities: 1150      # used for the subsidiary preferred stock ($987M) and warrants ($163M)
+  cash: 2471
+  short_term_investments: 550
+  operating_cash_needed: 800
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull. 2019 is Harris alone (fiscal year to June 2019) before the L3 merger.
+history:
+  - {year: 2019, revenue: 6801, net_income: 947, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 18194, net_income: 1119, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 17814, net_income: 1846, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 17062, net_income: 1062, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 19419, net_income: 1227, dividends: , buybacks_net: , equity_end: , d_and_a: 687, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 21325, net_income: 1502, dividends: , buybacks_net: , equity_end: , d_and_a: 779, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 21865, net_income: 1606, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3200  # [Inference] unlevered: FY2026 FCF guide $3.0B (adds back deal amortization; GAAP net ~$2.3B) less ~$0.25B
+                                   # of stock pay, plus ~$0.45B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.15
+  growth_1_5: 0.06                 # [Inference] backlog $53.2B, book-to-bill 3.2x (missiles, rocket motors, space)
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

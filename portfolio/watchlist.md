@@ -183,6 +183,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LEN](../industries/homebuilders/LEN/research.md) | homebuilders | neutral | $61.98 | 2026-12-21 | $89.93 | **$33.81** | 83.3% above | 7.9% | 12.8% | -40.2% | EV/OE 10.4x | 2026-12-21 |
 |  | [PAYX](../industries/software/PAYX/research.md) | software | tailwind | $107.84 | 2026-12-17 | $85.67 | **$58.77** | 83.5% above | 6.6% | 46.5% | 68.1% | EV/OE 20.3x | 2026-12-18 |
 |  | [HD](../industries/retail/HD/research.md) | retail | neutral | $330.11 | 2026-12-17 | $261.03 | **$179.20** | 84.2% above | 7.5% | 642.3% | -25.6% | EV/OE 22.7x | 2026-12-18 |
+|  | [LHX](../industries/aerospace_defense/LHX/research.md) | aerospace_defense | tailwind | $272.31 | 2026-12-21 | $240.64 | **$147.28** | 84.9% above | 7.7% | — | 7.2% | EV/OE 19.1x | 2026-12-22 |
 |  | [EVR](../industries/asset_managers_brokers/EVR/research.md) | asset_managers_brokers | neutral | $279.52 | 2026-12-19 | $215.62 | **$150.93** | 85.2% above | 6.3% | 31.8% | 15.2% | P/B 5.46x | 2026-12-22 |
 |  | [AIT](../industries/business_services/AIT/research.md) | business_services | neutral | $290.85 | 2026-12-18 | $237.00 | **$156.94** | 85.3% above | 5.4% | 26.0% | 27.8% | EV/OE 24.4x | 2026-12-21 |
 |  | [PR](../industries/energy/PR/research.md) | energy | neutral | $19.99 | 2026-12-19 | $19.72 | **$10.70** | 86.9% above | 6.5% | — | — | EV/OE 12.0x | 2026-12-22 |

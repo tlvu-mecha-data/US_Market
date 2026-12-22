@@ -4238,3 +4238,6 @@ Format:
 ## 2026-12-22 — DELL — Watch, buy price $116.55
 - Biggest risk: AI server demand is lumpy; thin margins
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — LHX (L3Harris) — Watch at $147.28 (Duet)
+- Price $272.31 (Webull close 2026-12-21). Q3 2026 orders $19.3B (book-to-bill 3.2x), backlog $53.2B; FY2026 GAAP EPS $12.25-12.35, FCF $3.0B; subsidiary preferred $973M, MSL IPO planned (Q3 8-K).
+- Owner earnings ~$3.2B unlevered; EV ~$61B = 19.1x; growth 6%/4%, exit 16x, MOS 30%: intrinsic $240.64, buy price $147.28, ~7.7%/yr. Research: `industries/aerospace_defense/LHX/`.
