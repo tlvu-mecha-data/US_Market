@@ -4211,3 +4211,6 @@ Format:
 ## 2026-12-22 — SNDK — Watch, buy price $34.75
 - Biggest risk: Flash prices fall from a record peak
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — INSP (Inspire Medical) — Too hard (Duet)
+- Price $54.90 (close 2026-12-21). Losses again in 2026 after two thin profit years; sleep apnea implant demand at risk from weight-loss drugs [Inference]. No debt, $453m cash.

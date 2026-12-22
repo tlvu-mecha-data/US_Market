@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "INSP"
+name: "Inspire Medical Systems, Inc."
+industry: "medical_devices"
+type: operating
+status: too_hard
+too_hard_reason: "Back to operating losses in 2026 (Q3 2026 -$29m) after only two profitable years; sales stalled at ~$200m a quarter. Demand for its sleep apnea implant may shrink as weight-loss drugs (GLP-1) treat apnea [Inference]. No steady owner earnings to value"
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Too hard. 2025 net income $145m includes an $89m tax benefit. No debt; cash and investments $453m. Reference only; owner earnings set to TTM operating income after tax (~$12m)."
+
+market:
+  price: 54.90             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 28.9   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 453                # cash $191m + short-term $137m + long-term investments $125m
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 115, net_income: -57, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 233, net_income: -42, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 408, net_income: -45, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 625, net_income: -21, dividends: 0, buybacks_net: -31, equity_end: , d_and_a: 3, capex: 24, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 803, net_income: 54, dividends: 0, buybacks_net: 47, equity_end: , d_and_a: 7, capex: 39, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 912, net_income: 145, dividends: 0, buybacks_net: 160, equity_end: , d_and_a: 14, capex: 38, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12    # TTM operating income ~$16m after tax; reference only
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
