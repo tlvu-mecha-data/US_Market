@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CHEF"
+name: "The Chefs' Warehouse, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # specialty food distributor to fine-dining restaurants, hotels and caterers; thin margins;
+                           # grew by many deals; restaurant spending is cyclical (2020 loss)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Shares: basic 40.8m used with all debt counted ($729m incl. convertible notes, TODO split); Webull diluted 46.2m assumes the converts turn into shares. Stock near its 52-week high."
+
+market:
+  price: 117.86            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 40.8   # shares outstanding Q3 2026 (converts kept as debt)
+
+balance_sheet:
+  period: "Q3 2026 (25 Sep 2026)"
+  short_term_debt: 32
+  long_term_debt: 697
+  lease_liabilities: 0
+  cash: 165
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1592, net_income: 24, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1112, net_income: -83, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1746, net_income: -5, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2613, net_income: 28, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 38, capex: 46, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2023, revenue: 3434, net_income: 35, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 56, capex: 57, sbc: , interest_expense: 42, other_adjustments: 0}
+  - {year: 2024, revenue: 3794, net_income: 55, dividends: 0, buybacks_net: 17, equity_end: , d_and_a: 65, capex: 50, sbc: , interest_expense: 43, other_adjustments: 0}
+  - {year: 2025, revenue: 4150, net_income: 72, dividends: 0, buybacks_net: 15, equity_end: , d_and_a: 78, capex: 41, sbc: , interest_expense: 38, other_adjustments: 0}
+  # interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 175   # UNLEVERED [Inference]. TTM operating income $186m + one-offs $8m = ~$194m x (1 - 28%) = ~$140m
+                                   # + D&A ~$85m - capex ~$50m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.08                 # [Inference] share gains and small deals
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

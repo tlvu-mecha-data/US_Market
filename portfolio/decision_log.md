@@ -4724,3 +4724,6 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 - Write-up: `industries/tech_hardware/NATL/`.
 
 Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unlevered (2026 adjusted EPS $8.53-8.57 x 231M + after-tax interest; FCF ~124% of adjusted profit in Q3); EV ~$62.1B = 28.9x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~1.9%/yr. 20-cent test fails on EPS (~10.5c). Risks: serial acquisitions, goodwill.
+## 2026-12-22 — CHEF (The Chefs' Warehouse) — Watch, buy price $28.64 (Duet)
+- Price $117.86 (close 2026-12-21). Unlevered owner earnings ~$175m [Inference], EV/OE ~31x. Intrinsic ~$61.85. Expected ~−4.5%/yr.
+- Main risk: fine-dining spending in a recession on ~4% margins.

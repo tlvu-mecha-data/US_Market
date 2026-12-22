@@ -1020,8 +1020,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-46 | ~~CON~~ | healthcare_services | neutral | Duet | done | Watch, buy $10.90 vs $44.54 | 2026-12-22 |
 | HCS-47 | ~~BTSG~~ | healthcare_services | neutral | Duet | done | Watch, buy $14.94 vs $69.55 | 2026-12-22 |
 | HCS-48 | ~~ACAD~~ | pharma_biotech | neutral | Duet | done | Watch, buy $12.45 vs $18.37 | 2026-12-22 |
-| HCS-49 | CHEF | business_services | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Chefs' Warehouse, Inc., industrial and other distribution, public float $2.3B | 2026-12-22 |
-| HCS-50 | HAE | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Haemonetics Corp, medical devices and supplies, public float $2.2B | 2026-12-22 |
+| HCS-49 | ~~CHEF~~ | business_services | neutral | Duet | done | Watch, buy $28.64 vs $117.86 | 2026-12-22 |
+| HCS-50 | HAE | medical_devices | tailwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Haemonetics Corp, medical devices and supplies, public float $2.2B | 2026-12-22 |
 | HCS-51 | PGNY | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Progyny, Inc., home health and other health services, public float $1.9B | 2026-12-22 |
 | HCS-52 | BCRX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Biocryst Pharmaceuticals Inc, pharma and biotech, public float $1.9B | 2026-12-22 |
 | HCS-53 | PPC | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pilgrims Pride Corp, packaged food, public float $1.9B | 2026-12-22 |
