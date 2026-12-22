@@ -7642,3 +7642,7 @@ Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49,
 ## 2026-12-22 — ABM — Watch $15.84 vs $52.30; ~17x owner earnings; ~4.7%/yr; 20c ~15c (fails)
 - Biggest risk: $1.79B debt; ~4% margins; weak office demand
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — KMPR (Kemper) — Too hard (Duet)
+- Price $27.62 (Webull close 2026-12-19), TTM EPS -$7.18, book $36.20/share (0.76x).
+- Non-standard auto insurer with losses in 2021-23 and a $494m charge in 2026; normal earnings unknowable for now. Write-up: industries/insurance/KMPR/.

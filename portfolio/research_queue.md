@@ -1179,8 +1179,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-81 | ~~AGO~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $52.27 (~14.7%/yr at $64.99) | 2026-12-22 |
 | FM-82 | ~~NMIH~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $26.40 (~11.2%/yr at $37.33) | 2026-12-22 |
 | FM-83 | ~~CBU~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.23 (~10.3%/yr at $52.70) | 2026-12-22 |
-| FM-84 | KMPR | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Kemper, non-standard auto insurer, 1.6B | 2026-12-22 |
-| FM-85 | NLY | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Annaly, mortgage REIT, 14.3B | 2026-12-22 |
+| FM-84 | ~~KMPR~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (no steady underwriting profit; 2026 write-off) | 2026-12-22 |
+| FM-85 | NLY | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Annaly, mortgage REIT, 14.3B | 2026-12-22 |
 | FM-86 | AGNC | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AGNC, mortgage REIT, 10.4B | 2026-12-22 |
 | FM-87 | STWD | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Starwood Property, commercial mortgage REIT, 4.0B | 2026-12-22 |
 ## Duet lane: mid and small cap health care and staples with no deep dive yet (added 2026-12-22)
