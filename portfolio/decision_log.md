@@ -6093,3 +6093,9 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Method: unlevered owner earnings ~$1.95B, EV/OE 15x, growth 0% then 2.5%, exit 12x, MOS 30%.
 - Review on: Q3 FY2027 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — AROC (Archrock) — Watch at $8.30 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $8.30 (20%-a-year price; intrinsic $25.78). Price $27.93 (2026-12-19); ~3.6%/yr expected.
+- Why: Permian gas compression rental at a strong point (margin ~39%), heavy fleet capex, $2.3B debt, revenue flat in 2026.
+- Method: EV/owner earnings ~$453M before interest; EV ~$7.2B = ~16x; growth 5%, exit 11x, MOS 35%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 563 + one-offs 18 = ~581, before interest, x (1-0.22) = ~453. Depreciation
+# (~280) is treated as the cost of keeping the compressor fleet; capex above it (502 in 2025) is fleet growth.
+ticker: AROC
+name: Archrock, Inc.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rents natural gas compressors, with crews to run them, to producers and
+  pipelines, mostly in the Permian, on contracts [Reference]. Bought TOPS (Total Operations and Production Services) in 2024 with
+  debt and shares [Reference]. Debt 2,343 vs cash 4 at Q3 2026; equity built on past write-offs (accumulated deficit 2.15B).
+market:
+  price: 27.93
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 175
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2343
+  lease_liabilities: 0
+  cash: 4
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 875, net_income: -68, dividends: 89, buybacks_net: 1, equity_end: 850, d_and_a: 193, capex: 140, sbc: 0}
+- {year: 2021, revenue: 781, net_income: 28, dividends: 89, buybacks_net: -2, equity_end: 790, d_and_a: 179, capex: 98, sbc: 0}
+- {year: 2022, revenue: 846, net_income: 44, dividends: 90, buybacks_net: -2, equity_end: 760, d_and_a: 164, capex: 240, sbc: 0}
+- {year: 2023, revenue: 990, net_income: 105, dividends: 96, buybacks_net: 12, equity_end: 790, d_and_a: 166, capex: 299, sbc: 0}
+- {year: 2024, revenue: 1158, net_income: 172, dividends: 110, buybacks_net: -237, equity_end: 1100, d_and_a: 193, capex: 359, sbc: 0}
+- {year: 2025, revenue: 1490, net_income: 322, dividends: 142, buybacks_net: 84, equity_end: 1220, d_and_a: 257, capex: 502, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 453
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
