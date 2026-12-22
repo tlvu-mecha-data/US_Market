@@ -31,3 +31,8 @@ Financial model: book $4.23 per ADR, sustainable ROE 10.5%, normal EPS $0.44, gr
 
 ## 6. Decision
 Watch at $3.14. Cheap funding and steady, but returns near 10% and a UK-only book.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Fact: company report] Lloyds Q3 2026 statement: ordinary equity about 70p a share after leaving out £5.6bn of AT1; nine-month EPS 7.6p, RoTE 17.9%; motor-finance provision unchanged since the £800m charge in 2025.
+- Correction: Webull's book per ADR included AT1 bonds; the model now uses ordinary shareholders' book.
+  **Buy price changed from $3.14 to $2.93.** Still far above today's price.

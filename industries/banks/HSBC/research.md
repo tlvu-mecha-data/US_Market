@@ -31,3 +31,8 @@ Hong Kong/China property and politics, rates falling (lower interest income), UK
 
 ## 6. Decision
 **Watch, buy price $43.45.** Decent returns now, but a decade of single-digit ROE before 2023 and China exposure.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Fact: company report] HSBC 2026 interim report: NAV $10.08 and TNAV $9.36 per share (June 30), AT1 left out; H1 EPS $0.85, RoTE 18.2%; nine-month RoTE 18.0%, CET1 13.9%.
+- Correction: Webull's book per ADR included AT1 bonds; the model now uses ordinary shareholders' book.
+  **Buy price changed from $43.45 to $40.71.** Still far above today's price.
