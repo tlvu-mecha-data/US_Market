@@ -5034,3 +5034,10 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Price $66.39 (Webull 2026-12-22). Mid-cycle owner earnings ~$90M unlevered [Inference]; EV ~$2.0B (after $826M excess cash) = ~22x. Growth 4%/3%, exit 13x, MOS 40% (high risk): intrinsic $49, about −3%/yr expected.
 - Main risk: Chinese laser makers broke its margins (25% in 2021 to ~2% TTM).
 - Write-up: `industries/semiconductors/IPGP/`.
+## 2026-12-22 — KEX (Kirby) — Watch at $36.15 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $36.15 (20%-a-year price; intrinsic $73.87). Price $125.84 (2026-12-19); ~-3.2%/yr expected.
+- Why: largest US tank-barge fleet plus engine/power services; margin up to ~15%, buybacks; but losses 2020-21, 5-year ROE ~5%,
+  priced on a strong barge market (~24x owner earnings).
+- Method: EV/owner earnings ~$320M (between mid-cycle and today); EV $7.8B = 24.2x; growth 4%, exit 13x, MOS 35%. Webull FY2019-25.
+- Review on: Q4 2026 results (late Jan 2027).

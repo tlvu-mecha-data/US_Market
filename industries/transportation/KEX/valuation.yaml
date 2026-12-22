@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] cyclical, so between mid-cycle and today: operating margin 6.9% (2022) to 14.8% (2025), TTM 14.2%; losses in
+# 2020-21 with ~$0.9B of write-downs. ~12% x ~3,500 revenue = ~420 x (1-0.24) = ~320 after stock pay. Maintenance capex set to
+# depreciation (~280); capex 264-402 in 2023-25.
+ticker: KEX
+name: Kirby Corporation
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Largest US tank-barge operator on inland rivers and the Gulf coast
+  (chemicals, refined products), plus Distribution & Services (engines, transmissions, power generation equipment incl. for data
+  centers) [Reference]. Q3 2026 debt 1,072, cash 38. No dividend; buybacks.
+market:
+  price: 125.84
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 53
+balance_sheet:
+  short_term_debt: 5
+  long_term_debt: 1067
+  lease_liabilities: 0
+  cash: 38
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 3
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2171, net_income: -273, dividends: 0, buybacks_net: 0, equity_end: 3150, d_and_a: 220, capex: 148, sbc: 0}
+- {year: 2021, revenue: 2247, net_income: -247, dividends: 0, buybacks_net: 0, equity_end: 2930, d_and_a: 214, capex: 98, sbc: 0}
+- {year: 2022, revenue: 2785, net_income: 122, dividends: 0, buybacks_net: 19, equity_end: 3070, d_and_a: 201, capex: 173, sbc: 0}
+- {year: 2023, revenue: 3092, net_income: 223, dividends: 0, buybacks_net: 109, equity_end: 3200, d_and_a: 211, capex: 402, sbc: 0}
+- {year: 2024, revenue: 3266, net_income: 287, dividends: 0, buybacks_net: 165, equity_end: 3290, d_and_a: 240, capex: 343, sbc: 0}
+- {year: 2025, revenue: 3364, net_income: 355, dividends: 0, buybacks_net: 349, equity_end: 3390, d_and_a: 264, capex: 264, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 320
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
