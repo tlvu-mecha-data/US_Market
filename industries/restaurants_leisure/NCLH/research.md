@@ -46,7 +46,7 @@
 
 ## 6. Valuation (reference)
 
-- Owner earnings (unlevered): EBITDA ~$2.7B − maintenance capex ~$1.1B (≈ D&A) ≈ **$1.55B**; EV $8.85B + debt $15.1B − cash $0.3B =
+- Owner earnings (unlevered): EBITDA ~$2.7B − maintenance capex ~$1.1B (≈ D&A) ≈ **$1.6B** (corrected 2026-12-22: SBC was taken off twice); EV $8.85B + debt $15.1B − cash $0.3B =
   **$23.7B → 15.3x**. Growth 5% then 3%, discount 10% → intrinsic ~$18. With an 11x exit the debt takes most of the value: no positive
   price returns 20% a year (tool). [Inference]
 
