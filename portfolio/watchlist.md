@@ -528,6 +528,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MWA](../industries/industrial_machinery/MWA/research.md) | industrial_machinery | tailwind | $22.01 | 2026-12-17 | $17.54 | **$10.78** | 104.2% above | 2.4% | 17.3% | 52.6% | EV/OE 20.8x | 2026-12-18 |
 |  | [SRE](../industries/utilities/SRE/research.md) | utilities | tailwind | $78.05 | 2026-12-21 | $54.54 | **$38.18** | 104.5% above | 7.8% | — | -15.2% | P/B 1.53x | 2026-12-22 |
 |  | [FOXA](../industries/media_entertainment/FOXA/research.md) | media_entertainment | headwind | $71.76 | 2026-12-21 | $69.41 | **$35.09** | 104.5% above | 3.5% | 14.3% | -42.1% | EV/OE 15.2x | 2026-12-21 |
+|  | [VVX](../industries/business_services/VVX/research.md) | business_services | neutral | $77.92 | 2026-12-19 | $87.85 | **$38.06** | 104.7% above | 7.5% | 2.9% | — | EV/OE 14.3x | 2026-12-22 |
 |  | [MCD](../industries/restaurants_leisure/MCD/research.md) | restaurants_leisure | neutral | $282.60 | 2026-12-18 | $183.96 | **$137.97** | 104.8% above | 7.0% | — | 101.1% | EV/OE 23.7x | 2026-12-21 |
 |  | [VCTR](../industries/asset_managers_brokers/VCTR/research.md) | asset_managers_brokers | neutral | $109.60 | 2026-12-19 | $87.12 | **$53.50** | 104.9% above | 4.0% | 26.7% | 9.2% | EV/OE 18.1x | 2026-12-22 |
 |  | [SNDR](../industries/transportation/SNDR/research.md) | transportation | neutral | $27.67 | 2026-12-19 | $21.68 | **$13.50** | 105.0% above | 2.4% | 8.0% | -34.0% | EV/OE 19.8x | 2026-12-22 |
