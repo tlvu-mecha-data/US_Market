@@ -10662,3 +10662,6 @@ HVT: diluted shares 17.4M -> 16.3M (Q3 2026 net income / diluted EPS, after buyb
 
 ## 2026-12-22 — MNTN — annual-report check (Duet)
 - Checked against the FY2025 annual results (Feb 10, 2026; same figures as the 10-K): revenue $290.1M, GAAP operating profit $24.0M after $31.7M stock pay (Q4 alone $20.5M), net loss $6.4M from a $23M one-off charge around the listing, operating cash flow $56.5M, capitalised software $12.5M; cash $210.2M, convertible debt fully gone; weighted shares 50.9M for the year because the listing came mid-year, 80.1M diluted at Q3 2026 (used). Owner earnings use TTM operating profit ~$46M x 0.75. Buy price $5.96 held.
+
+## 2026-12-22 — BLBD, STRT — filing check (Duet)
+BLBD: diluted shares 33.0M -> 35.2M (2.7M exchangeable shares from the Micro Bird deal); buy $28.69 -> $26.90 (~12%/yr at $36.70). STRT: interest on cash was inside the net margin used; owner earnings $20M -> $17M, buy $45.37 -> $39.77 (~8%/yr at $57.78).

@@ -7,7 +7,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~28% above the buy price**) |
 | Intrinsic value (USD/share) | $59.79 (10% discount rate) |
-| Buy price (USD/share) | **$28.69** (20%/yr price; intrinsic less 40% is $35.87; price $36.70, Webull close 2026-12-21, near the 52-week low $36.36) |
+| Buy price (USD/share) | **$26.90** (20%/yr price; intrinsic less 40% is $35.87; price $36.70, Webull close 2026-12-21, near the 52-week low $36.36) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful before FY2024 (equity near zero or negative); 66% FY2024, 80% FY2025 |
 | $ earned per $1 retained | Not meaningful: equity was negative in FY2020–21. Net income went from ~$0 (FY2021) to ~$165M (FY2026 before a one-off gain) with little capital added [Fact: Webull; Inference]. |
@@ -43,7 +43,7 @@
 
 - Normal profit ~$155M through the cycle + D&A ~$25M − capex ~$32M → owner earnings ~$150M [Inference]; interest is tiny.
 - EV = $1.21B market cap + $114M debt − $92M excess cash = $1.23B → **8.2x** owner earnings.
-- Growth 3% then 2%, exit 9x, 70% paid out, 5-year hold, 40% margin of safety → intrinsic $59.79; 20%-a-year price $28.69.
+- Growth 3% then 2%, exit 9x, 70% paid out, 5-year hold, 40% margin of safety → intrinsic $59.79; 20%-a-year price $26.90.
 - At $36.70 the expected return is ~13.4% a year.
 
 ## 3. What would change the view
@@ -52,3 +52,7 @@
 - Orders and backlog holding up and margins staying near FY2026 levels → lower MOS.
 - Federal grant cuts or a sharp drop in orders → owner earnings back toward ~$80M; raise MOS.
 - Check the diluted share count (31.3M outstanding vs 35.5M diluted in Q4) and how Micro Bird was paid for.
+
+## Filing check (2026-12-22)
+- [Fact] FY2026 results (8-K exhibit 99.1, Dec 2026): sales $1,805.9M (+22%), GAAP operating profit $208.8M, net income $294.5M including a $159.7M one-off gain from revaluing its 50% Micro Bird stake when it bought the rest (Apr 1 2026), adjusted net income $162.4M, stock pay $7.2M, D&A $25.0M, operating cash flow $201.3M, capex $32.5M, cash $166.7M, long-term debt $85.1M plus finance leases ~$28.8M; 31.3M common plus 2.7M exchangeable shares at year end, diluted 35.2M in Q4; buybacks $42.1M. FY2027 called an 'investment year' (Ford chassis, ERP, EV powertrain; emissions costs, tariffs, EPA funding timing).
+- Starting figure: profit before the one-off gain (~$155M), consistent with the adjusted net income. Change: diluted shares raised from 33.0M to 35.2M to include the exchangeable shares. **Buy price changed from $28.69 to $26.90** (intrinsic $56.05; ~12%/yr at $36.70).

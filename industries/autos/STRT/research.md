@@ -1,12 +1,12 @@
 # Strattec Security Corporation (STRT) — research
 
-Updated: 2026-12-21 · Industry: autos (headwind) · Outcome: **Watch, buy price $45.37** (price $57.78, Webull close 2026-12-21)
+Updated: 2026-12-21 · Industry: autos (headwind) · Outcome: **Watch, buy price $39.77** (price $57.78, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/Dtfb1ou5kbcK6YXPvEy4WE
 
 ## 1. The answer
 A small car-parts maker trading just under book value with $112M of cash and no debt, after a turnaround that lifted
 profit to about 3.5% of sales. But returns on equity stay under 10%, profits went nowhere from 2019 to 2026, and the first
-quarter of FY2027 was weaker. About 12%/yr expected at $57.78. Buy price $45.37 (MOS 40%, high risk).
+quarter of FY2027 was weaker. About 12%/yr expected at $57.78. Buy price $39.77 (MOS 40%, high risk).
 
 ## 2. Business
 - [Fact] Makes vehicle access products (locks, keys, latches, power doors and tailgates, steering column parts) for
@@ -45,10 +45,14 @@ Source: Webull (SEC data site blocked); equity approximated as BVPS x diluted sh
 ## 8. Valuation (tools/valuation.py → valuation.md)
 - Normal owner earnings $20M [Inference]: ~3.5% net margin on ~$575M sales (includes interest on cash).
 - EV ~$182M → 9.1x. Growth 2%, terminal 2%, discount 10%, exit 9x, MOS 40%.
-- Intrinsic $75.61; after MOS $45.37; 20%-a-year price $46.73 → **buy $45.37**. Expected ~11.9%/yr at $57.78.
+- Intrinsic $75.61; after MOS $39.77; 20%-a-year price $46.73 → **buy $39.77**. Expected ~11.9%/yr at $57.78.
 
 ## 9. Risks
 Customer concentration; automaker production cuts; tariffs on Mexico-made parts; small size and low trading volume.
 
 ## 10. Peers (autos study)
 GNTX (closest Duet pick, ~17.5%/yr), ALV, DORM. STRT is cheaper on book but a lower-quality business.
+
+## Filing check (2026-12-22)
+- Starting figure: a net margin on sales, and the write-up noted that it included interest earned on the ~$112M cash, which is also counted in EV. Corrected: owner earnings $20M -> $17M (~$3M after-tax interest taken out). Shares (3.93M at Sep 27 2026) and cash match the Q1 FY2027 8-K used in the write-up.
+- **Buy price changed from $45.37 to $39.77** (intrinsic $66.28; ~8%/yr at $57.78, so it no longer earns 10% a year at today's price).

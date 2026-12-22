@@ -40,8 +40,9 @@ history:
   - {year: 2026, revenue: 579, net_income: 21, dividends: 0, buybacks_net: , equity_end: 247, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 20    # [Inference] ~3.5% net margin (to Strattec) on ~$575M sales; FY2024-26 3.0-3.6%, FY2019-23 average about 0.
-                                   # Includes interest income on ~$112M cash; capex assumed about equal to depreciation.
+  normalized_owner_earnings: 17    # [Inference] ~3.5% net margin (to Strattec) on ~$575M sales; FY2024-26 3.0-3.6%, FY2019-23 average about 0.
+                                   # Less ~$3M after-tax interest earned on the ~$112M cash, which is also counted in EV (corrected 2026-12-22, was 20);
+                                   # capex assumed about equal to depreciation.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

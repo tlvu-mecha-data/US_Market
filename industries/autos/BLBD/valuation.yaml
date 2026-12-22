@@ -11,14 +11,14 @@ risk: high                 # largest US school bus maker (diesel, propane, gas a
                            # budgets and federal clean-bus grants; few customers buy through dealers [Inference]
 tailwind: neutral          # old bus fleets need replacing vs. weaker school budgets and fewer electric-bus grants [Inference]
 updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2026 (fiscal years end ~1 Oct); Webull price. Company release not read (lean pass)"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end ~1 Oct); Webull price. FY2026 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal year ends ~1 Oct (FY2026 = year to 3 Oct 2026, reported Dec 2). FY2026 net income $294M includes ~$130M of other income, very likely a gain from taking full control of the Micro Bird joint venture (goodwill $19M -> $262M, the equity investment went to zero, intangibles $42M -> $173M) [Inference]. Debt $114M; cash $167M. Stock fell from a 52-week high of $83.39 to $36.70; it dropped ~23% on 3 Dec 2026 after FY2027 sales guidance of $1.75-1.85B (flat) came in below forecasts [Reference: Benzinga via Webull news]."
 
 market:
   price: 36.70             # Webull close 2026-12-21
   price_date: "2026-12-21"
   price_source: "Webull snapshot"
-  diluted_shares_m: 33.0   # 31.3M shares outstanding; Q4 FY2026 diluted 35.5M [check: may include shares for Micro Bird]
+  diluted_shares_m: 35.2   # Q4 FY2026 diluted (8-K); 31.3M common plus 2.7M exchangeable shares at year end plus awards; was 33.0 before the filing check
 
 balance_sheet:
   period: "FY2026 year end (3 Oct 2026)"
