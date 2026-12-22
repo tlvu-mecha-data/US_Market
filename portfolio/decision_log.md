@@ -6899,3 +6899,6 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — ATEX — Too hard (Duet)
 - Price $107.81 (Webull 2026-12-22). GAAP EPS $0.38 TTM, P/E ~280; value rests on spectrum, not earnings.
 - Revisit: Steady lease income covering costs for a full year.
+## 2026-12-22 — TU — Too hard (leverage; intrinsic ~0 vs $9.81)
+- Biggest risk: debt, dilution
+- Write-up: see the company folder (Duet tech lane).

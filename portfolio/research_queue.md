@@ -657,8 +657,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T93 | ~~VIV~~ | telecom_cable | see industry | Duet | done | Brazil's top mobile carrier; low bank debt; pays out profit |  |
 | T94 | ~~BCE~~ | telecom_cable | see industry | Duet | done | Bell Canada; flat, heavy debt, dividend cut |  |
 | T95 | ~~TME~~ | media_entertainment | see industry | Duet | done | China music streaming; profit tripled since 2021; net cash |  |
-| T96 | TU | telecom_cable | see industry | Duet | in progress | TELUS (~$15.6B) |  |
-| T97 | TSEM | semiconductors | see industry | Duet | to do | Tower Semiconductor (~$15.1B) |  |
+| T96 | ~~TU~~ | telecom_cable | see industry | Duet | done | Canada #3 telecom; dividend above free cash; heavy debt |  |
+| T97 | TSEM | semiconductors | see industry | Duet | in progress | Tower Semiconductor (~$15.1B) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
