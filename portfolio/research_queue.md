@@ -703,7 +703,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T104 | ~~PCOR~~ | software | see industry | Duet | done | Construction software; losses, stock pay |  |
 | T105 | ~~GRAB~~ | internet_platforms | see industry | Duet | done | SE Asia super app; just profitable |  |
 | T106 | ~~TIMB~~ | telecom_cable | see industry | Duet | done | Brazil #3 mobile; profit rising; high payout |  |
-| T107 | GTLB | software | see industry | Duet | in progress | GitLab (~$9.0B) |  |
+| T107 | ~~GTLB~~ | software | see industry | Duet | done | DevOps software; losses, stock pay |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 

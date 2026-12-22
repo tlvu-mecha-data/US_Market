@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GTLB"
+name: "GitLab Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year since listing (-$52M in FY2026); free cash flow (~$222M in FY2026) roughly offset by stock pay (~$270M non-cash items, TODO exact), so owner earnings are near zero; AI coding tools may change how developers buy DevOps software"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year to January) and Oct 2026 balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) FY22-26: 253, 424, 580, 759, 955; net loss -155, -173, -426 (tax charge), -6, -52. FY2026: operating cash 233, capex 11, non-cash items 289 (mostly stock pay). Oct 2026: cash and short investments 1,184, no debt, deferred revenue in other current liabilities ~579, equity 895; 166.3m shares. 52-week range $18.73-58.51."
+
+market:
+  price: 53.65
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 166.3
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 251
+  short_term_investments: 933
+  operating_cash_needed: 200
+  minority_interest: 47
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 253, net_income: -155, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 424, net_income: -173, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 580, net_income: -426, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 759, net_income: -6, dividends: 0, buybacks_net: -38, equity_end: , d_and_a: 11, capex: 4, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 955, net_income: -52, dividends: 0, buybacks_net: -36, equity_end: , d_and_a: 11, capex: 11, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.18
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
