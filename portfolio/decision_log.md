@@ -11272,3 +11272,9 @@ REAL (The RealReal, Inc.). Too hard: net losses every year 2023-2025 and equity 
 
 ## 2026-12-22 — CWH — Too hard (Duet, mid/small consumer)
 CWH (Camping World Holdings, Inc.). Too hard: RV dealer with net losses in 2024-2025, interest ~$200-235M a year against operating profit of $145-265M, and an Up-C structure with founder control. Not valued. Source: Webull. Details: industries/retail/CWH/.
+## 2026-12-22 — CARR — Too hard kept, reference buy price added (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
+Carrier: still Too hard after a revisit. The HVAC-only business made ~$2.4B a year of operating profit before charges in 2023-25, but it wrote down ~$3.1B (mostly goodwill from the ~$13B Viessmann deal of 2024) in Q3 2026 and has no clean record in its new shape. Reference: ~$49.9B EV on ~$2.3B normal unlevered owner earnings (~21.7x); intrinsic $33.96, buy price $16.88 vs $49.87 (Dec 22), ~1.5%/yr. Debt $11.5B, cash $1.35B (Sep 2026). Webull only; 10-K and Q3 10-Q TODO.
+
+
+## 2026-12-22 — BLDR — Too hard kept, reference buy price added (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
+Builders FirstSource: still Too hard after a revisit, but now close to a fair price on mid-cycle earnings. Price $46.57 (Dec 22) is ~10.7x EV on ~$900M mid-cycle unlevered owner earnings (6.5% margin on ~$15.5B sales); intrinsic $70.47, reference buy price $20.91 (40% margin of safety; the 20%-a-year price is lower because of the debt), ~10.6%/yr if mid-cycle margins return. Kept Too hard because 2026 margins (1.7-3.3%) are below the pre-boom 5.4% and debt is ~5x trailing EBITDA after $8.1B of buybacks in 2021-25. Webull only; 10-K TODO.

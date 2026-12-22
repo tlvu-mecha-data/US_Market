@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit 2019-25: 392, 544, 2,387, 3,770, 2,176,
+# 1,595, 786 (boom from lumber prices and the 2021 BMC merger); TTM to Sep 2026 only ~306 (1.7-3.3% margins, below the
+# pre-boom ~5.4%). Mid-cycle ~6.5% x ~$15.5B sales = ~1,010 x (1-0.24) = ~770 + deal amortisation after tax ~180 (D&A ~590
+# vs capex ~360) = ~950, trimmed to 900 because today's margins sit below 2019's. Stock pay inside GAAP operating profit.
+ticker: BLDR
+name: Builders FirstSource, Inc.
+industry: building_construction
+type: operating
+status: too_hard
+too_hard_reason: "Normal-cycle profit can't be pinned down yet: margins in 2026 (1.7-3.3%) are below the pre-boom 5.4%, and debt is ~5x trailing EBITDA after $8.1B of buybacks in 2021-25. Reference buy price kept."
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2018-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+notes: Duet revisit of a Too hard name (2026-12-22). Largest US supplier of lumber, trusses, wall panels, windows and doors to
+  home builders. Shares cut from ~207M (2021) to ~108M with buybacks; debt 4.62B, cash 0.06B (Sep 2026). Price fell from
+  $131.50 (52-week high) to $46.57.
+market:
+  price: 46.57
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 107.6
+balance_sheet:
+  short_term_debt: 4
+  long_term_debt: 4615
+  lease_liabilities: 0
+  cash: 55
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 7280, net_income: 222, dividends: 0, buybacks_net: 6, equity_end: 825, d_and_a: 100, capex: 113, sbc: 0}
+- {year: 2020, revenue: 8559, net_income: 314, dividends: 0, buybacks_net: 3, equity_end: 1153, d_and_a: 117, capex: 112, sbc: 0}
+- {year: 2021, revenue: 19894, net_income: 1725, dividends: 0, buybacks_net: 1714, equity_end: 4802, d_and_a: 547, capex: 228, sbc: 0}
+- {year: 2022, revenue: 22726, net_income: 2749, dividends: 0, buybacks_net: 2628, equity_end: 4963, d_and_a: 497, capex: 340, sbc: 0}
+- {year: 2023, revenue: 17097, net_income: 1541, dividends: 0, buybacks_net: 1847, equity_end: 4732, d_and_a: 558, capex: 476, sbc: 0}
+- {year: 2024, revenue: 16400, net_income: 1078, dividends: 0, buybacks_net: 1517, equity_end: 4296, d_and_a: 562, capex: 381, sbc: 0}
+- {year: 2025, revenue: 15191, net_income: 435, dividends: 0, buybacks_net: 414, equity_end: 4352, d_and_a: 591, capex: 363, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 900
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

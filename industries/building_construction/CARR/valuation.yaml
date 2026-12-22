@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] continuing (HVAC-only) GAAP operating profit before the
+# "unusual" line: 2,366 (2023), 2,485 (2024), 2,392 (2025), TTM to Sep 2026 ~2,300 (Q3 2026 also had a $3.1B write-down,
+# mostly goodwill from the 2024 Viessmann deal). ~2,350 x (1-0.21) = ~1,860 + deal amortisation after tax ~550 (D&A
+# ~1,270 vs capex ~400-520) = ~2,400, trimmed to 2,300 for weak homes demand. Stock pay inside GAAP operating profit.
+ticker: CARR
+name: Carrier Global Corporation
+industry: building_construction
+type: operating
+status: too_hard
+too_hard_reason: "Reshaped 2023-25 (sold fire, security and refrigeration, bought Viessmann for ~$13B) and wrote down ~$3.1B of the new goodwill in Q3 2026: no clean record of the current business and a costly deal. Reference buy price kept."
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+notes: Duet revisit of a Too hard name (2026-12-22). Heating, cooling and ventilation (Carrier, Toshiba Carrier, Viessmann heat
+  pumps) for homes, buildings and data centers. Debt 11.47B, cash 1.35B, equity stakes 1.39B, minority 0.37B (Sep 2026).
+  Bought back ~$4.8B of stock in 2024-25.
+market:
+  price: 49.87
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 822
+balance_sheet:
+  short_term_debt: 1482
+  long_term_debt: 9992
+  lease_liabilities: 0
+  cash: 1354
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 367
+  non_operating_assets: 1390
+history:
+- {year: 2020, revenue: 17456, net_income: 1982, dividends: 138, buybacks_net: 0, equity_end: 6252, d_and_a: 336, capex: 312, sbc: 0}
+- {year: 2021, revenue: 20613, net_income: 1664, dividends: 417, buybacks_net: 527, equity_end: 6767, d_and_a: 338, capex: 344, sbc: 0}
+- {year: 2022, revenue: 17288, net_income: 3534, dividends: 509, buybacks_net: 1380, equity_end: 7758, d_and_a: 328, capex: 317, sbc: 0}
+- {year: 2023, revenue: 18951, net_income: 1349, dividends: 620, buybacks_net: 62, equity_end: 8677, d_and_a: 491, capex: 439, sbc: 0}
+- {year: 2024, revenue: 22486, net_income: 5604, dividends: 670, buybacks_net: 1944, equity_end: 14081, d_and_a: 1232, capex: 519, sbc: 0}
+- {year: 2025, revenue: 21747, net_income: 1484, dividends: 772, buybacks_net: 2892, equity_end: 13804, d_and_a: 1274, capex: 392, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 2300
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
