@@ -31,3 +31,9 @@ Operating model: owner earnings $1,950M (FCF $2,017M less stock pay), 450M share
 
 ## 6. Decision
 Watch at $61.09. Excellent, steady subscription business, but at ~23x free cash flow the price needs a 40% fall to reach the buy price.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results release (Nov 3, 2026, PR Newswire copy on Morningstar): Q3 revenue $1,833M, organic growth 10%; adjusted EBITDA margin 35.5%; nine-month free cash flow $1,467M (up 7%); FY2026 free cash flow outlook ~$2.1B, organic growth 8.5-9.0%; net debt $2,747M (1.0x adjusted EBITDA); $600M buyback finished in July; sold 51% of Global Print to KKR for ~$500M, closed Oct 1, 2026.
+- [Inference] Our $1,950M owner earnings sit just below the $2.1B cash flow outlook less stock pay (amount still TODO: the release does not show it), so they hold. Our net claims (~$2.9B before side assets) are close to reported net debt.
+- Result: buy price **$61.09 held**; ~10% a year at $100.82. Still Watch.

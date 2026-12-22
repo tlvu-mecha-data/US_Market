@@ -11317,3 +11317,8 @@ SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and s
 
 ## 2026-12-22 — HIW (Highwoods Properties) — Rejected (Duet)
 - Price $28.73 (Webull close 2026-12-19). Office cash flow per share flat for ten years, heavy leasing costs, debt $3.51bn. About -5% a year at a sober multiple. Write-up: industries/real_estate/HIW/.
+## 2026-12-22 — TRI, BAM — filing check (Duet)
+
+- TRI: buy $61.09 held; FY2026 free cash flow outlook ~$2.1B, net debt $2.75B match our inputs.
+- BAM: buy $30.43 held; already built on the Q3 2026 release with stock pay deducted.
+

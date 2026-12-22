@@ -31,3 +31,7 @@ Operating model on distributable earnings: owner earnings $2,800M (LTM DE $2,939
 
 ## 6. Decision
 Watch at $30.43. A high-quality fee business growing 12-15% a year; the closest of the large non-S&P 500 names so far, but still about 40% above the buy price.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] The valuation already uses the Q3 2026 release (LTM distributable earnings $2,939M, fee-related earnings $3,311M) and deducts stock pay (owner earnings $2,800M). No newer report since. Buy price **$30.43 held**; ~12% a year at $51.39.
