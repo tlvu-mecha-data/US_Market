@@ -3786,3 +3786,7 @@ Format:
 - Price $33.02 (Webull close 2026-12-19). Owner earnings ~$950m before interest, EV/OE ~19.8x. Expected ~6.6%/yr.
 - Cash flow per share +8.3%/yr 2016-25; 20c test not meaningful (REIT). FTC fee settlement 2024 [Reference].
 - Main risk: laws against large investors owning houses; insurance and tax costs. Write-up: industries/real_estate/AMH/.
+
+## 2026-12-22 — DAR (Darling Ingredients) — Watch, buy price $8.00 (Duet)
+- Price $48.22 (close 2026-12-21). Unlevered owner earnings ~$600m [Inference], EV/OE ~18.5x. Intrinsic ~$31.50. Expected ~0%/yr. High risk, 40% MOS.
+- Fails 20-cent test (~7c). Main risk: renewable diesel profits depend on fuel-credit policy; $3.5B debt.

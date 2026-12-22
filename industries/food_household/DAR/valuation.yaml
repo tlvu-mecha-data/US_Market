@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DAR"
+name: "Darling Ingredients Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # renders animal by-products and used cooking oil into feed, food (collagen/gelatin) and fuel fats;
+                           # 50% of Diamond Green Diesel (with Valero), whose profit rides on US renewable fuel credits and tax credits
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Diamond Green Diesel is equity-accounted (investment $2.49B at Q3 2026); its share of profit swings from ~$0.1B to ~$0.4B a year. TTM net income $845m includes a very strong Q2 2026 (equity income $350m). Owner earnings use 2019-2025 average CFO less capex."
+
+market:
+  price: 48.22             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 160.1  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 74
+  long_term_debt: 3414
+  lease_liabilities: 0
+  cash: 122
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 63
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3364, net_income: 313, dividends: 0, buybacks_net: 19, equity_end: 2566, d_and_a: 326, capex: 359, sbc: , interest_expense: 79, other_adjustments: 0}
+  - {year: 2020, revenue: 3572, net_income: 297, dividends: 0, buybacks_net: 55, equity_end: 2892, d_and_a: 350, capex: 280, sbc: , interest_expense: 66, other_adjustments: 0}
+  - {year: 2021, revenue: 4741, net_income: 651, dividends: 0, buybacks_net: 168, equity_end: 3281, d_and_a: 316, capex: 274, sbc: , interest_expense: 58, other_adjustments: 0}
+  - {year: 2022, revenue: 6532, net_income: 738, dividends: 0, buybacks_net: 126, equity_end: 3809, d_and_a: 395, capex: 391, sbc: , interest_expense: 113, other_adjustments: 0}
+  - {year: 2023, revenue: 6788, net_income: 648, dividends: 0, buybacks_net: 53, equity_end: 4605, d_and_a: 502, capex: 555, sbc: , interest_expense: 261, other_adjustments: 0}
+  - {year: 2024, revenue: 5715, net_income: 279, dividends: 0, buybacks_net: 34, equity_end: 4378, d_and_a: 504, capex: 332, sbc: , interest_expense: 244, other_adjustments: 0}
+  - {year: 2025, revenue: 6136, net_income: 63, dividends: 0, buybacks_net: 34, equity_end: 4737, d_and_a: 509, capex: 380, sbc: , interest_expense: 203, other_adjustments: 0}
+  # interest_expense = interest paid (cash flow statement)
+
+assumptions:
+  normalized_owner_earnings: 600   # UNLEVERED [Inference]. 2019-2025 avg CFO less capex ~$390m (levered) + after-tax interest
+                                   # ~$150m (2023-2025 interest paid ~$200-260m) + some credit for 2026 strength = ~$600m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 13                   # [Guess] commodity-like, policy-driven
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
