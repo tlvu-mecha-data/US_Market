@@ -7555,3 +7555,8 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 - Revisit: Two years of GAAP operating margin above ~10%.
 ## 2026-12-22 — KRMN — Too hard (too expensive to value): 2025 listing, short record, ~100x earnings
 - No deep dive (Duet mid/small cap lane).
+
+## 2026-12-22 — NMIH (NMI Holdings) — Watch, buy price $26.40 (Duet)
+- Price $37.33 (Webull close 2026-12-19), TTM EPS $5.10 (7.3x), book $36.13/share (1.03x), no dividend. Expected ~11.2%/yr.
+- Mortgage insurer at peak-cycle returns (ROE ~17%), normalized to 12%; 20c test ~17c (fails). Never tested by a downturn.
+- Main risk: a housing downturn or recession. Write-up: industries/insurance/NMIH/.

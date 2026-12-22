@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NMIH
+name: NMI Holdings, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $5.10 (7.3x), book $36.13/share (1.03x), no dividend (buys back stock). ROE on start-of-year book 15-21% 2018-25, all in a benign housing-credit period; the youngest of the six US mortgage
+  insurers (founded 2011), so it has never been through a national housing downturn. EPS $1.05 (2016) to $4.92 (2025). Normal ROE 12%, as for MGIC, Essent and Radian.
+market:
+  price: 37.33
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 74.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.05
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.04
+- year: 2017
+  revenue: null
+  net_income: 0.35
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.41
+- year: 2018
+  revenue: null
+  net_income: 1.6
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.58
+- year: 2019
+  revenue: null
+  net_income: 2.47
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.61
+- year: 2020
+  revenue: null
+  net_income: 2.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.08
+- year: 2021
+  revenue: null
+  net_income: 2.66
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.25
+- year: 2022
+  revenue: null
+  net_income: 3.41
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.31
+- year: 2023
+  revenue: null
+  net_income: 3.84
+  dividends: 0
+  buybacks_net: null
+  equity_end: 23.81
+- year: 2024
+  revenue: null
+  net_income: 4.43
+  dividends: 0
+  buybacks_net: null
+  equity_end: 28.21
+- year: 2025
+  revenue: null
+  net_income: 4.92
+  dividends: 0
+  buybacks_net: null
+  equity_end: 33.98
+financial:
+  bvps: 36.13
+  sustainable_roe: 0.12
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35
