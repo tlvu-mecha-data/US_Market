@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] operating profit ~45 (2025 49; last four quarters 41) x (1-0.25) = ~34 + deal amortisation ~8 - stock pay
+# ~6 = ~36. Capex small and close to depreciation.
+ticker: LMB
+name: Limbach Holdings, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Mechanical, electrical and plumbing services for hospitals, data
+  centers, universities and factories, shifting to work direct for building owners [Reference]. Bought companies in 2024-26
+  (goodwill and intangibles ~190). No dividend. Shares fell from a 52-week high of $114.95 [Fact].
+market:
+  price: 57.80
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 12.04
+balance_sheet:
+  short_term_debt: 9
+  long_term_debt: 122
+  lease_liabilities: 23
+  cash: 29
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 490, net_income: 7, dividends: 0, buybacks_net: 0, equity_end: 80, d_and_a: 9, capex: 5, sbc: 0}
+- {year: 2022, revenue: 497, net_income: 7, dividends: 0, buybacks_net: 0, equity_end: 90, d_and_a: 9, capex: 5, sbc: 0}
+- {year: 2023, revenue: 516, net_income: 21, dividends: 0, buybacks_net: 0, equity_end: 115, d_and_a: 9, capex: 5, sbc: 0}
+- {year: 2024, revenue: 519, net_income: 31, dividends: 0, buybacks_net: 0, equity_end: 150, d_and_a: 10, capex: 6, sbc: 0}
+- {year: 2025, revenue: 647, net_income: 39, dividends: 0, buybacks_net: 0, equity_end: 190, d_and_a: 15, capex: 8, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 36
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

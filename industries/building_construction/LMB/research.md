@@ -1,0 +1,45 @@
+# LMB — Limbach Holdings, Inc.
+
+| | |
+|---|---|
+| Industry | building_construction (mechanical, electrical and plumbing services) |
+| Exchange | Nasdaq [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $46.74 |
+| Buy price (USD/share) | **$24.36** (20%-a-year price; close $57.80 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity | ~8% 2022, ~23% 2023, ~27% 2024, ~26% 2025 (equity and history D&A/capex approximate) |
+| $ earned per $1 retained | ~31 cents (EPS $0.66 in 2021 to $3.23 in 2025 on ~$8.20/share kept; no dividend). Passes |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+
+## 0. Thesis summary
+
+- **How it makes money:** installs, services and upgrades heating, cooling, electrical and plumbing systems for hospitals, data
+  centers, universities and factories; it is moving toward work direct for building owners, which earns higher margins
+  [Reference].
+- **What is good:** gross margin rose from ~17% (2021) to ~26% (2025); EPS grew about fivefold; passes the 20-cent test [Fact].
+- **What holds it back:** 2026 profit is lower (operating profit ~$41M over the last four quarters vs $49M in 2025); it has bought
+  companies, adding goodwill and intangibles of ~$190M; the shares halved from their 52-week high [Fact].
+- **Valuation:** owner earnings ~$36M; EV ~$0.84B = ~23x. At 8% growth and a 15x exit: intrinsic $46.74, 20%-a-year price **$24.36**;
+  expected return at $57.80 is ~4% a year [Inference].
+
+## 1. Numbers
+
+| Year | Sales $M | Op. profit $M | Net income $M | EPS |
+|---|---|---|---|---|
+| 2021 | 490 | 12 | 7 | 0.66 |
+| 2022 | 497 | 12 | 7 | 0.64 |
+| 2023 | 516 | 29 | 21 | 1.76 |
+| 2024 | 519 | 39 | 31 | 2.57 |
+| 2025 | 647 | 49 | 39 | 3.23 |
+| Last 4 quarters | 730 | 41 | 31 | 2.57 |
+
+## 2. Valuation
+
+See valuation.md.
+
+## 3. Verdict
+
+**Watch.** A well-run turnaround that passes the 20-cent test, but still ~23x owner earnings after the fall. Buy price $24.36.

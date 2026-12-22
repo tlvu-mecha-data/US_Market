@@ -8110,3 +8110,6 @@ Too hard (hard to understand). Brookfield Infrastructure Partners: Q3 2026 FFO $
 - Price $5.27 (Webull 2026-12-22). Owner earnings ~$225M; EV ~$0.6B with investments at half book; buy $5.51 (or $2.72 if investments are worth nothing). Expected ~26%/yr (0% if investments are worth nothing).
 - Main risk: shrinking ad revenue and investment stakes worth less than their book value.
 - Write-up: industries/internet_platforms/WB/.
+## 2026-12-22 — LMB — Watch $24.36 vs $57.80; ~23x owner earnings; ~4%/yr; 20c ~31c (passes)
+- Biggest risk: 2026 profit dip; buying companies
+- Write-up: see the company folder (Duet mid/small cap lane).
