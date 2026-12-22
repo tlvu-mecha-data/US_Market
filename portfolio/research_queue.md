@@ -882,8 +882,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-20 | ~~JEF~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.66 (~8.2%/yr at $42.24) | 2026-12-22 |
 | FM-21 | ~~CUBE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.40 (~6.2%/yr at $43.29) | 2026-12-22 |
 | FM-22 | ~~SF~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $42.30 (~11.5%/yr at $64.39) | 2026-12-22 |
-| FM-23 | FHN | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Horizon, regional bank, 9.5B | 2026-12-22 |
-| FM-24 | AMG | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Affiliated Managers Group, asset manager stakes, 9.5B | 2026-12-22 |
+| FM-23 | ~~FHN~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.83 (~10.3%/yr at $20.23) | 2026-12-22 |
+| FM-24 | AMG | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Affiliated Managers Group, asset manager stakes, 9.5B | 2026-12-22 |
 | FM-25 | ADC | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Agree Realty, retail net-lease REIT, 9.4B | 2026-12-22 |
 | FM-26 | ORI | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Old Republic, specialty P&C + title, 9.1B | 2026-12-22 |
 | FM-27 | BRX | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Brixmor, shopping centre REIT, 9.0B | 2026-12-22 |

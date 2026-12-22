@@ -4197,3 +4197,8 @@ Format:
 ## 2026-12-22 — D (Dominion Energy) — Watch at $27.16 (Duet)
 - Price $65.48 (Webull close 2026-12-21), 1.95x book. 2026 operating EPS $3.45-3.69 (top half); CVOW costs partly written off; dividend $2.67 since the 2020 cut (Q3 release). Fails 20c.
 - P/B-ROE: BVPS $33.58, ROE 10.5%, growth 6%/4.5%, exit 1.6x, MOS 30%: intrinsic $38.80, buy price $27.16, ~3%/yr. Research: `industries/utilities/D/`.
+
+## 2026-12-22 — FHN (First Horizon) — Watch, buy price $13.83 (Duet)
+- Price $20.23 (Webull close 2026-12-19), book $18.64/share (1.09x). Expected ~10.3%/yr.
+- ROE ~10% average; EPS flat for eight years after dilutive mergers; 20c test fails (0c).
+- Main risk: commercial real estate and margin squeeze from rate cuts. Write-up: industries/banks/FHN/.

@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FHN
+name: First Horizon Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $1.39 (14.6x), book $18.64/share (1.09x). ROE on start-of-year book 4.5-12.6% 2016-25 (~10% average). EPS about flat for a decade ($1.65 in 2018, $1.87 in 2025) after share-issuing mergers
+  (Capital Bank 2017, IBERIABANK 2020). Normal ROE 10.5%.
+market:
+  price: 20.23
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 470
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.94
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 10.31
+- year: 2017
+  revenue: null
+  net_income: 0.65
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 13.11
+- year: 2018
+  revenue: null
+  net_income: 1.65
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 14.09
+- year: 2019
+  revenue: null
+  net_income: 1.38
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 15.35
+- year: 2020
+  revenue: null
+  net_income: 1.89
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 14.44
+- year: 2021
+  revenue: null
+  net_income: 1.75
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 15.37
+- year: 2022
+  revenue: null
+  net_income: 1.53
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 15.36
+- year: 2023
+  revenue: null
+  net_income: 1.54
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 16.1
+- year: 2024
+  revenue: null
+  net_income: 1.36
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 16.82
+- year: 2025
+  revenue: null
+  net_income: 1.87
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 18.25
+financial:
+  bvps: 18.64
+  sustainable_roe: 0.105
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
