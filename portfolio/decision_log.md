@@ -6149,3 +6149,6 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Why: debt-free, $251M cash, strong brand, ~4.4% dividend; but profit fell from $151M (FY2023) to ~$71M TTM, ROE 19% → 10%, fails the 20-cent retained test (about -2 cents).
 - Main risk: weak home sales keep furniture demand down; repeated one-off charges.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — ASX — Watch $8.85 vs $32.99; fails 20c (-21c); capex tripled for AI packaging
+- Biggest risk: high risk, Taiwan, TSMC in-sourcing
+- Write-up: see the company folder (Duet tech lane).

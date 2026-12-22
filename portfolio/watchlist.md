@@ -846,6 +846,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ZBH](../industries/medical_devices/ZBH/research.md) | medical_devices | tailwind | $102.88 | 2026-12-21 | $91.64 | **$28.01** | 267.3% above | 2.1% | 5.3% | — | EV/OE 18.5x | 2026-12-22 |
 |  | [CNC](../industries/healthcare_services/CNC/research.md) | healthcare_services | headwind | $64.15 | 2026-12-21 | $82.32 | **$17.36** | 269.5% above | 3.4% | 1.7% | -485.2% | EV/OE 12.8x | 2026-12-22 |
 |  | [NHC](../industries/healthcare_services/NHC/research.md) | healthcare_services | tailwind | $185.00 | 2026-12-21 | $97.26 | **$50.01** | 269.9% above | -4.9% | — | 42.9% | EV/OE 28.0x | 2026-12-22 |
+|  | [ASX](../industries/semiconductors/ASX/research.md) | semiconductors | tailwind | $32.99 | 2026-12-21 | $17.17 | **$8.85** | 272.7% above | -4.3% | 9.4% | -21.0% | EV/OE 38.2x | 2026-12-22 |
 |  | [HEI](../industries/aerospace_defense/HEI/research.md) | aerospace_defense | tailwind | $344.27 | 2026-12-17 | $131.18 | **$91.83** | 274.9% above | -3.7% | 18.0% | 31.3% | EV/OE 50.9x | 2026-12-18 |
 |  | [SENEA](../industries/food_household/SENEA/research.md) | food_household | headwind | $35.94 | 2026-12-21 | $21.14 | **$9.53** | 277.1% above | -4.7% | — | -3.9% | EV/OE 18.7x | 2026-12-22 |
 |  | [IOT](../industries/software/IOT/research.md) | software | tailwind | $42.84 | 2026-12-21 | $17.46 | **$11.35** | 277.5% above | -7.4% | -16.3% | — | EV/OE 110.6x | 2026-12-22 |

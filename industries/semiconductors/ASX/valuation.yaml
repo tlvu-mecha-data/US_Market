@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ASX"
+name: "ASE Technology Holding Co., Ltd."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet (reported in TWD, converted at ~31.5 TWD per USD, an approximate rate, TODO check); ADR close 2026-12-21; ADS count from Webull (1 ADS = 2 shares)"
+notes: "Net income (TWD bn) 2021-25: 80.3, 81.6, 42.6, 41.7, 51.3; net margin 5-11%. TTM EPS ~$1.07 per ADS (Webull). 2025 (TWD bn): operating cash 142.2, capex 165.8 (AI packaging build-out), dividends 23.0, new debt 66.0. Q3 2026 (TWD bn): cash and investments 107.9, debt 396.3, minority 31.1, equity 453.9; ~2,244m ADS equivalents. 52-week range $15.14-47.93."
+
+market:
+  price: 32.99
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2244
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from TWD at 31.5"
+  short_term_debt: 2108
+  long_term_debt: 10472
+  lease_liabilities: 0
+  cash: 2807
+  short_term_investments: 620
+  operating_cash_needed: 1000
+  minority_interest: 987
+  non_operating_assets: 1100
+
+history:
+  - {year: 2021, revenue: 22750, net_income: 2550, dividends: 574, buybacks_net: 89, equity_end: 16580, d_and_a: 1731, capex: 2315, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 27984, net_income: 2591, dividends: 952, buybacks_net: -27, equity_end: 19284, d_and_a: 1760, capex: 2340, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 24814, net_income: 1352, dividends: 1201, buybacks_net: -37, equity_end: 19074, d_and_a: 1844, capex: 1733, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 24236, net_income: 1323, dividends: 713, buybacks_net: -35, equity_end: 20720, d_and_a: 1899, capex: 2593, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 25851, net_income: 1629, dividends: 731, buybacks_net: -110, equity_end: 22151, d_and_a: 2141, capex: 5265, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
