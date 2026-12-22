@@ -6799,3 +6799,6 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 ## 2026-12-22 — EDU (New Oriental ADS): Watch at $45.16 (at buy price)
 - Price $45.15 (Dec 21 close), ~23%/yr expected. High risk (China policy), MOS 40%.
 - Owner earnings ~$480M; cash $5.16B, no debt (keep $2.5B for prepaid tuition). Duet consumer lane (row 92b).
+## 2026-12-22 — KAI — Watch $141.58 vs $275.55; ~23.5x owner earnings; ~6%/yr; 20c ~10-13c (fails)
+- Biggest risk: price; growth by acquisition; paper and packaging capex cycle
+- Write-up: see the company folder (Duet mid/small cap lane).
