@@ -4850,3 +4850,6 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 - Method: unlevered owner earnings ~$2.05B (normal EPS ~$9.50), EV/OE 18.9x, growth 4%, exit 16x, MOS 30%.
 - Review on: 2026 results and 2027 guide (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — TRMB — Watch, buy price $29.79
+- Biggest risk: Flat per-share profit after acquisitions; construction cycle
+- Write-up: see the company folder (Duet tech lane).

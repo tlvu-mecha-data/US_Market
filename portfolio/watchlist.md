@@ -216,6 +216,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MHK](../industries/building_construction/MHK/research.md) | building_construction | neutral | $134.43 | 2026-12-21 | $146.06 | **$71.24** | 88.7% above | 6.0% | — | -8.8% | EV/OE 12.7x | 2026-12-22 |
 |  | [TSCO](../industries/retail/TSCO/research.md) | retail | neutral | $35.70 | 2026-12-17 | $32.52 | **$18.91** | 88.8% above | 6.6% | 52.0% | — | EV/OE 19.0x | 2026-12-18 |
 |  | [KFY](../industries/business_services/KFY/research.md) | business_services | neutral | $68.12 | 2026-12-21 | $83.03 | **$36.08** | 88.8% above | 7.4% | 15.4% | 31.5% | EV/OE 12.1x | 2026-12-21 |
+|  | [TRMB](../industries/tech_hardware/TRMB/research.md) | tech_hardware | neutral | $56.29 | 2026-12-21 | $47.00 | **$29.79** | 88.9% above | 5.4% | 16.0% | -1.6% | EV/OE 22.9x | 2026-12-22 |
 |  | [LOGI](../industries/tech_hardware/LOGI/research.md) | tech_hardware | neutral | $97.21 | 2026-12-22 | $73.46 | **$51.42** | 89.0% above | 3.0% | 26.5% | -55.2% | EV/OE 19.5x | 2026-12-22 |
 |  | [AFL](../industries/insurance/AFL/research.md) | insurance | neutral | $113.91 | 2026-12-22 | $86.02 | **$60.21** | 89.2% above | 6.3% | 20.1% | -6.0% | P/B 1.93x | 2026-12-22 |
 |  | [WTS](../industries/industrial_machinery/WTS/research.md) | industrial_machinery | tailwind | $349.15 | 2026-12-19 | $263.66 | **$184.56** | 89.2% above | 4.8% | 19.5% | 31.1% | EV/OE 24.8x | 2026-12-22 |

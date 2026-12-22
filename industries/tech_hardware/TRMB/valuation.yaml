@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TRMB"
+name: "Trimble Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull close 2026-12-21"
+notes: "EPS 2018-25 $1.12, 2.03, 1.55, 1.94, 1.80, 1.25, 6.09 (2024 gain from selling ag business into AGCO joint venture), 1.76. TTM GAAP loss after a $575M charge in Q2 2026. TTM revenue 3,849; operating profit before one-time items ~672. 2025 buybacks 864. Q3 2026: debt 1,534, cash 215, stake in AGCO JV ~608, equity 4,976, 230m shares."
+
+market:
+  price: 56.29
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 229.6
+
+balance_sheet:
+  period: "Q3 2026 (2 Oct 2026)"
+  short_term_debt: 90
+  long_term_debt: 1443
+  lease_liabilities: 0
+  cash: 215
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 600
+
+history:
+  - {year: 2022, revenue: 3676, net_income: 450, dividends: 0, buybacks_net: 408, equity_end: 4056, d_and_a: 172, capex: 43, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3801, net_income: 311, dividends: 0, buybacks_net: 93, equity_end: 4550, d_and_a: 251, capex: 42, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3684, net_income: 1504, dividends: 0, buybacks_net: 182, equity_end: 5730, d_and_a: 232, capex: 34, sbc: , interest_expense: , other_adjustments: -1300}
+  - {year: 2025, revenue: 3587, net_income: 424, dividends: 0, buybacks_net: 864, equity_end: 5880, d_and_a: 200, capex: 25, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
