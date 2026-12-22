@@ -811,8 +811,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M17 | ~~QLYS~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $100 (price $233.96, ~-1%/yr; ~38x for ~9% growth) | 2026-12-22 |
 | M18 | ~~AMKR~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $12.70 (price $32.41, ~0%/yr; fair value ~$30, capital-heavy) | 2026-12-22 |
 | M19 | ~~BB~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (losses and write-offs until FY2025; ~100x owner earnings at $13.39) | 2026-12-22 |
-| M20 | YOU | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Clear Secure, Inc., $7.5B | 2026-12-22 |
-| M21 | CVLT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; COMMVAULT SYSTEMS INC, $7.4B | 2026-12-22 |
+| M20 | ~~YOU~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $33 (price $57.14, ~6%/yr; TSA/airport rule risk) | 2026-12-22 |
+| M21 | CVLT | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; COMMVAULT SYSTEMS INC, $7.4B | 2026-12-22 |
 | M22 | APPF | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; APPFOLIO INC, $7.3B | 2026-12-22 |
 | M23 | ESE | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; ESCO TECHNOLOGIES INC, $7.1B | 2026-12-22 |
 | M24 | FORM | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; FORMFACTOR INC, $6.4B | 2026-12-22 |

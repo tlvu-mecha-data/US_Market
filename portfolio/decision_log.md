@@ -3973,3 +3973,8 @@ Format:
 - Price $37.22 (Webull close 2026-12-19), 8.7% yield. Owner earnings ~$1,550m before interest, EV/OE ~12.4x. Intrinsic $48.94 (above price) but expected only ~11.7%/yr vs the 20% target; buy price set by the 20% test.
 - ROE 14-27% every year 2016-25; tenants are licensed local casinos. 20c test not meaningful (REIT).
 - Main risk: tenant concentration (PENN ~1/3 of rent, Bally's leverage) and $8.1bn debt. Write-up: industries/real_estate/GLPI/.
+## 2026-12-22 — YOU (Clear Secure) — Watch, buy price $33 (Duet)
+- Price: $57.14  Buy price: $33  Intrinsic value: $48
+- Thesis: prepaid airport-identity memberships, revenue +22%, ~28% margin, no debt, buybacks.
+- Biggest risk: depends on TSA and airport permission; founder control.
+- Write-up: industries/software/YOU/research.md (Duet mid/small cap tech lane).

@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "YOU"
+name: "Clear Secure, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # CLEAR airport identity lanes (paid yearly memberships) plus identity checks for companies; depends on
+                           # airport and TSA rules and contracts; founders control the vote (Up-C with Class B/C units)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Up-C: ~30% of profit goes to unit holders (minority interest); valued on all 131.3M shares and units with full profit. Members prepay a year, so ~$600M of cash is funded by deferred revenue; only part counted as excess. FY2024 net income lifted by a $159M tax benefit."
+
+market:
+  price: 57.14             # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 131.3  # Class A + B + C shares and units outstanding, Q3 2026 (Webull); diluted average Class A 102.7m
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 35.4
+  short_term_investments: 597.6
+  operating_cash_needed: 300   # deferred membership revenue funds much of the cash
+  minority_interest: 0         # unit holders already counted in the share count
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 613.6, net_income: 49.9, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 21.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 900.8, net_income: 168.1, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 34.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 245 # UNLEVERED, all owners. Operating profit (after stock pay) TTM $282M, Q3 2026 x 4 = $332M; ~$310M
+                                 # x (1 - 21% tax) = ~$245M. Capex small (~$30M) ~ D&A. Interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12               # [Inference] revenue +17% FY2025, ~+22% y/y in Q3 2026; members and price rises; new airports
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85             # dividend + buybacks ($171M in Q3 2026)
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
