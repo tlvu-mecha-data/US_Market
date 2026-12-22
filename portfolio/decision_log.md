@@ -11675,3 +11675,7 @@ Callaway Golf. Q3 2026 release shows net cash ($433.5M cash, $76M debt) and a $1
 - Price $15.65 (Webull 2026-12-22). Second look: digital engineering and AI consulting at ~29.1x owner earnings (was Too hard). Expected ~-1%/yr.
 - Main risk: AI tools cutting the hours clients pay for.
 - Write-up: industries/it_services/GDYN/.
+
+## 2026-12-22 — IMMR — second look, stays Too hard (Duet)
+
+- Immersion now owns a controlling stake in Barnes & Noble Education and consolidates it: TTM revenue ~$1.75B, operating profit swings ($5.0M, -$3.9M, -$20.0M, $53.1M) with the college-textbook season, and $283M of the equity belongs to other BNED owners. Immersion's own share of equity (~$311M) is about its ~$314M market value. Two businesses in one statement, no clean owner earnings. Stays Too hard. Source: Webull quarters and latest balance sheet.

@@ -1392,7 +1392,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M137 | ~~KE~~ | tech_hardware | see industry | Duet | done | Watch, buy $1.48 vs $18.37 (~-3.7%/yr) | 2026-12-22 |
 | M138 | ~~CLFD~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M139 | ~~PMTS~~ | media_entertainment | see industry | Duet | done | Watch, buy $2.97 vs $27.78 (~1.7%/yr) | 2026-12-22 |
-| M140 | ~~IMMR~~ | tech_hardware | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
+| M140 | ~~IMMR~~ | tech_hardware | see industry | Duet | done | Too hard: changing shape Second look 2026-12-22: Immersion now owns a controlling stake in Barnes & Noble Education and consolidates it: TTM revenue ~$1.75B, operating profit swings ($5.0M, -$3.9M, -$20.0M, $53.1M) with the college-textbook season, and $283M of the equity belongs to other BNED owners. Immersion's own share of equity (~$311M) is about its ~$314M market value. Two businesses in one statement, no clean owner earnings. Stays Too hard. | 2026-12-22 |
 | M141 | ~~EGHT~~ | it_services | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M142 | ~~RBBN~~ | it_services | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
 | M-note3 | — | — | — | Duet | note | Added 2026-12-22 18:10 UTC (coordinator relay: any profitable US-listed tech/comm over ~$0.2B not in the queue, biggest first; then foreign listings under ~$15B). Left to other lanes by sector: HNGE (health care), SHLS, ACCO, QUAD, FA (industrials). | 2026-12-22 |
