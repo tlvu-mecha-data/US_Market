@@ -8172,3 +8172,9 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 ## 2026-12-22 — EMBJ — Watch $6.76 vs $19.72; ~38x owner earnings; ~-2%/yr; losses 2020-22, profitable since 2023
 - Biggest risk: price assumes long growth; thin margins; currency
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+
+## 2026-12-22 — JAKK: Watch at $17.79
+
+- Decision: **Watch**, buy price $17.79 (20%/yr price; intrinsic $31.47, 40% MOS $18.88). Price $30.75 (Dec 21 close), ~4%/yr expected.
+- Why: licensed toys and costumes; no debt, new dividend; revenue down 28% since 2022 and profit falling; hit-driven.
+- Plain-English doc: pending (Claude Docs daily limit).
