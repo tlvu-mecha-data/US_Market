@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# TC Energy reports in CAD; converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17, same rate as ENB, CNQ, SU).
+# Liquids pipelines (Keystone) spun off as South Bow on 1 Oct 2024; 2019-2024 history includes them.
+ticker: "TRP"
+name: "TC Energy Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~97% regulated or long-term contracted gas pipelines (Canada, US, Mexico) + Bruce Power nuclear stake;
+                           # very high debt (C$63B incl. hybrids, ~4.8x EBITDA); Coastal GasLink cost overrun history; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); TC Energy Q3 2026 results (5 Nov 2026, via BOE Report; 6-K on sec.gov); Webull close 2026-12-21. FX 1.4449 CAD/USD."
+notes: "Q3 2026 comparable EBITDA C$3.00B, comparable earnings C$0.98B (C$0.94/share); 9M C$9.04B and C$2.88/share. 2026 comparable EBITDA raised to C$11.8-12.0B; 2027 C$12.3-12.5B; 5-7%/yr EBITDA growth 2026-31; capex C$6-7B/yr. Debt/EBITDA 4.8x at end-2025 (target <4.75x). Dividend C$3.51/yr. Coastal GasLink Phase 2 approved (C$4.9B, mostly project-financed). Debt includes junior subordinated notes (hybrids)."
+
+market:
+  price: 67.44
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 1042
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CAD converted at 1.4449"
+  short_term_debt: 4137
+  long_term_debt: 39489
+  lease_liabilities: 1561          # preferred shares (C$2.26B), treated as debt-like
+  cash: 864
+  short_term_investments: 298
+  operating_cash_needed: 300
+  minority_interest: 6764
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 9174, net_income: 2865, dividends: , buybacks_net: , equity_end: , d_and_a: 1705, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 8996, net_income: 3195, dividends: , buybacks_net: , equity_end: , d_and_a: 1793, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 9265, net_income: 1353, dividends: , buybacks_net: , equity_end: , d_and_a: 1745, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 10365, net_income: 518, dividends: , buybacks_net: , equity_end: , d_and_a: 1788, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9182, net_income: 2022, dividends: , buybacks_net: , equity_end: , d_and_a: 1693, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 9531, net_income: 3251, dividends: , buybacks_net: , equity_end: , d_and_a: 1754, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 10547, net_income: 2435, dividends: , buybacks_net: , equity_end: , d_and_a: 1916, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5000  # [Inference] unlevered, whole company (same method as ENB/OKE): 2026 comparable earnings ~C$4.0B
+                                   # + preferred ~C$0.1B + minorities ~C$0.6B + after-tax interest ~C$2.3B ≈ C$7.0B; cross-check
+                                   # (EBITDA C$11.9B - D&A ~C$2.9B) x 0.8 ≈ C$7.2B. ≈ US$5.0B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Inference] company outlook 5-7%/yr EBITDA to 2031; needs C$6-7B/yr capex, mostly debt-funded
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
