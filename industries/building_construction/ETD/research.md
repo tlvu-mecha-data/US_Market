@@ -66,3 +66,7 @@ It keeps little: FY2021-FY2026 profit $425M, dividends ~$283M, small buybacks, s
 ## Outcome
 
 **Watch, buy price $13.56; price $13.34 is at the buy price** (~20%/yr only if profit returns to a normal ~$55M operating level; ~12%/yr if it stays where it is). The first name in this list at its buy price, but it rests on a recovery.
+
+## Filing check (2026-12-22)
+- [Fact] FY2026 results (8-K, Jul 29 2026): sales $579.5M, operating income $45.0M, net income $39.9M, diluted shares 25.58M, capex $11.0M, no debt, cash and investments $187.5M, operating lease liabilities $120.4M (rent is inside operating profit, so leases stay out of EV), dividends $46.3M, buybacks $4.8M. FY2025 10-K: D&A $15.5M, capex $11.3M, diluted shares 25.63M; cover shares 25.44M (Aug 15 2025).
+- All match the Webull figures used. Stock-based pay is still an estimate (~$3M; not found in the parts read). **Buy price holds at $13.56.**
