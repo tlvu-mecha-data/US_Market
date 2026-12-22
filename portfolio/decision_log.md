@@ -10712,3 +10712,6 @@ H1 2026 6-K: operating income $43.3M, double H1 2025. Normal operating profit se
 
 ## 2026-12-22 — RDDT — annual-report check (Duet)
 - Checked against the FY2025 annual results (Feb 5, 2026; same figures as the 10-K): revenue $2,203M (+69%), GAAP operating profit $442M after $343M stock pay, net income $530M with almost no tax, free cash flow $684M; cash and marketable securities $2,477M, no debt; diluted shares 202.1M for FY2025 and 202.9M in Q4 (201.9M used); $1B buyback approved. Owner earnings take the Q3 2026 operating profit x 4 (~$1,046M) taxed at 23%, ~$800M. On TTM operating profit ($908M) they would be ~$700M, so the buy price leans on growth holding up. Buy price $106.01 held.
+
+## 2026-12-22 — PATH — annual-report check (Duet)
+- Checked against the FY2026 annual results (year to Jan 31, 2026; Mar 11, 2026; same figures as the 10-K): revenue $1,611M, GAAP operating profit $57M after $291M stock pay, net income $282M lifted by interest and a tax benefit, free cash flow $372M; cash and marketable securities $1.69B, no debt; diluted shares 544.9M for FY2026, 530.2M in Q3 FY2027 after $329M of buybacks (used). TTM GAAP operating profit to Oct 2026 is $219.8M (80.3, 28.0, 31.6, 79.9 by quarter), as modelled. Buy price $6.18 held.

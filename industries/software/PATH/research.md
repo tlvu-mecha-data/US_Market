@@ -72,3 +72,7 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A.
 returns in this lane, but the AI threat makes it a medium-risk bet. Review on Q4 FY2027 results (March 2027).
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2026 annual results (year to Jan 31, 2026; Mar 11, 2026; same figures as the 10-K): revenue $1,611M, GAAP operating profit $57M after $291M stock pay, net income $282M lifted by interest and a tax benefit, free cash flow $372M; cash and marketable securities $1.69B, no debt; diluted shares 544.9M for FY2026, 530.2M in Q3 FY2027 after $329M of buybacks (used). TTM GAAP operating profit to Oct 2026 is $219.8M (80.3, 28.0, 31.6, 79.9 by quarter), as modelled. Buy price $6.18 held.
