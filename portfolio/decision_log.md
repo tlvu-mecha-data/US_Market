@@ -3460,3 +3460,10 @@ Format:
 - Why: operating income down four years running ($2.43B → $0.75B GAAP), debt $9.3B plus leases, equity $1.4B after a special
   dividend and debt-funded buybacks; grocery price war; Kroger dispute.
 - Review on: two years of stable operating income and lower debt.
+## 2026-12-22 — IRM (Iron Mountain) — Watch at $48.30 (Duet)
+
+- Decision: Watch. Buy price $48.30 (20%-a-year price; intrinsic $108.84 less 35% is $70.75). Price $112.17; ~8.8%/yr expected.
+- Why: records storage with near-zero churn and yearly price rises, growing data centres; but $18B debt, negative equity,
+  payout above GAAP profit, questions about AFFO/recurring capex [Reference].
+- Method: EV/owner earnings ~$2.35B before interest, growth 10%/6%, exit 18x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).
