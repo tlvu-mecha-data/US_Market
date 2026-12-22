@@ -6042,3 +6042,10 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Price $71.41 (Webull 2026-12-22). Owner earnings ~$16M; EV ~$0.97B (~60x); no debt. Expected ~0%/yr.
 - Revenue +~20%/yr, margin rising. Main risk: privacy rules or losing data sources.
 - Write-up: industries/software/RDVT/.
+
+## 2026-12-22 — SMFG (Sumitomo Mitsui Financial Group (ADR)) — Watch at $10.83 (Duet)
+
+- Decision: Watch. Buy price $10.83. Price $21.865; ~2.8%/yr expected.
+- Why: Japan's #2 bank, best megabank returns; ROE ~10% now, P/B 1.36x
+- Method: P/B-ROE per ADR, book $16.04, normal ROE 10% (EPS ~$1.60), growth 4%, exit 1.0x, MOS 30%
+- Review on: next annual results (early 2027).
