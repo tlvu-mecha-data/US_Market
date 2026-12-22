@@ -35,3 +35,7 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 
 ## 6. Verdict
 **Watch at $10.33.** Close to its buy price, mostly because the cash covers much of the market value. The business itself is in decline.
+
+## Filing check (2026-12-22)
+- [Fact] FY2025 results (8-K exhibit, Mar 12 2026, same figures as the 10-K summary): sales $929.1M, operating income $17.0M, net income $13.4M, stock-based pay $7.3M (already inside operating income), D&A $21.1M, capex $11.1M, diluted shares 17.2M (16.97M outstanding at Jan 31 2026, 15.27M by Oct 2026 after buybacks), cash and securities $160.6M, no debt, lease liabilities $199.3M (rent inside operating profit), buybacks $38.3M.
+- Matches the Webull figures used; owner earnings ~$18M still fits (upkeep capex $16M assumed vs $11M spent). **Buy price holds at $10.33.**
