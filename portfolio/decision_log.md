@@ -7571,3 +7571,26 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: debt-free premium boat maker, now merged with Marine Products (May 2026, mostly in shares); very cyclical; mid-cycle owner earnings ~$42M vs EV ~$490M.
 - Plain-English doc: pending (Claude Docs daily limit).
 Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$12B. EV $149B, 12.4x. Exit 10x, MOS 30%. Intrinsic $79.14. Expected ~5.0%/yr. H1 2026 underlying earnings $6.85B; net debt $14.1B. Fails 20-cent test (~1c): profit flat 2020-25 while capex doubled.
+## 2026-12-22 — CHYM (Chime Financial, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings, no profit yet). $32.90 (2026-12-22, Webull); market value ~$12.6B; 8.2x book.
+- Why: Net losses every year (2025 -$1.01B incl. IPO stock awards); ~$12.6B value.
+- Review when: Two years of GAAP profit after stock pay, and a price near 15-20x that profit
+
+## 2026-12-22 — CRCL (Circle Internet Group, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings (rates, Coinbase share)). $44.94 (2026-12-22, Webull); market value ~$11.5B; 3.0x book.
+- Why: Revenue is interest on USDC reserves, so profit swings with rates; most of it is shared with Coinbase; 2025 loss after IPO costs.
+- Review when: Several years of profit through a rate-cutting cycle and a better split with distributors
+
+## 2026-12-22 — KLAR (Klarna Group plc) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings, losses). $14.94 (2026-12-22, Webull); market value ~$5.7B; 2.4x book.
+- Why: Losses (FY EPS -$0.79, TTM -$0.33); buy-now-pay-later credit untested at scale in a US recession.
+- Review when: Two years of profit without one-offs, including a weaker credit year
+
+## 2026-12-22 — FIGR (Figure Technology Solutions, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings, short record). $24.71 (2026-12-22, Webull); market value ~$5.6B; 3.7x book.
+- Why: Short public record (IPO Sept 2025), lending profit tied to rates and loan sales; ~25x earnings.
+- Review when: Three years of profit through a slower housing market
