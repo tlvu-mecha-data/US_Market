@@ -4938,3 +4938,5 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Price $107.52 (Webull 2026-12-22). Owner earnings ~$47M unlevered [Inference]; EV ~$3.0B = ~63x. Growth 15%/8%, exit 20x, MOS 30%: intrinsic $50, about −7%/yr expected.
 - Main risk: priced for many years of fast growth; small vs Oracle in hotel software.
 - Write-up: `industries/it_services/AGYS/`.
+## 2026-12-22 — SUPN (Supernus, now merged with Indivior) — Too hard (Duet)
+- Price $33.21 (close 2026-12-21). Merger closed Nov 2026, no combined results yet; Indivior side has big legal charges most years and negative equity. Reference value ~$24.76, 20%-a-year price ~$14.86 [Inference].
