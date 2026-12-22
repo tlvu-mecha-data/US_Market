@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] normal net income ~48 (2021-25: 31, 39, 24, 56 incl. a ~$41M
+# sale-leaseback gain, 47; TTM ~65 after a snowy winter) + D&A ~15 - capex ~11 = ~52, + interest after tax ~10 = ~62, taken
+# as 60.
+ticker: PLOW
+name: Douglas Dynamics, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Snowplows and salt spreaders for pickup trucks
+  (Western, Fisher, Snowex) and truck bodies and upfitting for work trucks (Henderson, Dejana) [Reference]. Plow sales follow
+  snowfall; 2020 loss from a write-off [Fact]. Debt $233M; pays out most of its profit as dividends [Fact].
+market:
+  price: 36.41
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 23.6
+balance_sheet:
+  short_term_debt: 103
+  long_term_debt: 130
+  lease_liabilities: 0
+  cash: 5
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 541, net_income: 31, dividends: 26, buybacks_net: 0, equity_end: 250, d_and_a: 21, capex: 9, sbc: 0}
+- {year: 2022, revenue: 616, net_income: 39, dividends: 27, buybacks_net: 6, equity_end: 260, d_and_a: 21, capex: 12, sbc: 0}
+- {year: 2023, revenue: 568, net_income: 24, dividends: 27, buybacks_net: 0, equity_end: 255, d_and_a: 22, capex: 11, sbc: 0}
+- {year: 2024, revenue: 569, net_income: 56, dividends: 27, buybacks_net: 0, equity_end: 285, d_and_a: 18, capex: 8, sbc: 0}
+- {year: 2025, revenue: 656, net_income: 47, dividends: 28, buybacks_net: 6, equity_end: 300, d_and_a: 15, capex: 11, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 60
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

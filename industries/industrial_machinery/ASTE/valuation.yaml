@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] normal net income ~40 (2021-25: 18, 0, 34, 4, 39; TTM ~11) +
+# D&A ~36 - capex ~35 = ~41, + interest after tax ~18 (debt rose to $375M after buying TBEI in 2025 for ~$247M) = ~59.
+ticker: ASTE
+name: Astec Industries, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Asphalt plants, pavers, rock crushers and
+  screens for road building and quarries; bought TBEI (truck bodies and trailers) in 2025 [Reference/Fact]. Thin margins,
+  net income $0-39M on $1.1-1.4B sales [Fact].
+market:
+  price: 36.67
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 23.1
+balance_sheet:
+  short_term_debt: 30
+  long_term_debt: 345
+  lease_liabilities: 0
+  cash: 66
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 22
+history:
+- {year: 2021, revenue: 1097, net_income: 18, dividends: 10, buybacks_net: 0, equity_end: 680, d_and_a: 27, capex: 0, sbc: 0}
+- {year: 2022, revenue: 1275, net_income: 0, dividends: 11, buybacks_net: 10, equity_end: 620, d_and_a: 28, capex: 41, sbc: 0}
+- {year: 2023, revenue: 1338, net_income: 34, dividends: 12, buybacks_net: 0, equity_end: 640, d_and_a: 26, capex: 34, sbc: 0}
+- {year: 2024, revenue: 1305, net_income: 4, dividends: 12, buybacks_net: 0, equity_end: 630, d_and_a: 27, capex: 21, sbc: 0}
+- {year: 2025, revenue: 1410, net_income: 39, dividends: 12, buybacks_net: 0, equity_end: 660, d_and_a: 36, capex: 41, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 59
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

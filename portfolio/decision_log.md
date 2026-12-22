@@ -9096,3 +9096,11 @@ VSTS (Vestis, uniform and workplace supplies rental, Aramark spin-off 2023). Buy
 
 ## 2026-12-22 — NGVT — Watch, buy price $16.60 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 NGVT (Ingevity, activated carbon for petrol-car fuel vapor canisters, pine chemicals). Buy $16.60 vs $55.33 (Dec 21 close), expected ~4.0%/yr. EV ~$2.9B on ~$285M unlevered owner earnings (~10x) with slow decline assumed (EVs). Losses 2023-25 from ~$1.0B write-offs; cash flow strong ($331M 2025); debt ~$1.1B vs $63M equity. Lean pass on Webull only. High risk, MOS 35%.
+
+## 2026-12-22 — MTW — Too hard; losses 2020 and 2022, thin profit; no deep dive (Duet)
+
+## 2026-12-22 — PLOW — Watch, buy price $12.93 (Duet)
+- Price $36.41 (Dec 19 close), ~2%/yr. Firm owner earnings ~$60M vs EV ~$1.09B; snowfall-driven; debt $233M. Details: `industries/industrial_machinery/PLOW/`.
+
+## 2026-12-22 — ASTE — Watch, buy price $8.90 (Duet)
+- Price $36.67 (Dec 19 close), ~0%/yr. Thin profit, ROE under 6%, debt $375M after TBEI. Details: `industries/industrial_machinery/ASTE/`.
