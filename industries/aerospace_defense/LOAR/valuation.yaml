@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 145 + 13 one-offs = 158 x (1-0.24) = 120 + ~40 deal amortisation
+# - ~20 stock pay = ~140. Capex tiny (13 in 2025).
+ticker: LOAR
+name: Loar Holdings Inc.
+industry: aerospace_defense
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2022-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Buys and runs makers of niche aircraft parts (TransDigm-style
+  roll-up), IPO April 2024 [Reference]. Bought LMB Fans & Motors in 2025 with ~$0.45B new debt [Reference; Fact for the debt].
+  Q3 2026 debt 952, cash 159. Goodwill and intangibles 1,802 of 2,354 assets.
+market:
+  price: 80.80
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 96
+balance_sheet:
+  short_term_debt: 7
+  long_term_debt: 945
+  lease_liabilities: 0
+  cash: 159
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 239, net_income: -2, dividends: 0, buybacks_net: 0, equity_end: 400, d_and_a: 34, capex: 8, sbc: 0}
+- {year: 2023, revenue: 317, net_income: -5, dividends: 0, buybacks_net: 0, equity_end: 400, d_and_a: 38, capex: 12, sbc: 0}
+- {year: 2024, revenue: 403, net_income: 22, dividends: 0, buybacks_net: -637, equity_end: 1080, d_and_a: 43, capex: 9, sbc: 0}
+- {year: 2025, revenue: 496, net_income: 72, dividends: 0, buybacks_net: -2, equity_end: 1150, d_and_a: 51, capex: 13, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 140
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.15
+  growth_6_10: 0.10
+  terminal_growth: 0.04
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

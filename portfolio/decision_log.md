@@ -4256,3 +4256,10 @@ Format:
 - Price $384.35 (Webull close 2026-12-19), TTM EPS $28.10 (13.7x). Owner earnings ~$780m before interest, EV/OE ~16.8x. Expected ~4.9%/yr.
 - Cash flow per share doubled 2016-25 mainly from buying back ~60% of shares; business growth near zero.
 - Main risk: outflows from active stock-picking affiliates. Write-up: industries/asset_managers_brokers/AMG/.
+## 2026-12-22 — LOAR (Loar Holdings) — Watch at $26.68 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $26.68 (20%-a-year price; intrinsic $40.45). Price $80.80 (2026-12-19); ~-1.4%/yr expected.
+- Why: TransDigm-style aircraft parts roll-up, revenue +27%/yr, ~23% operating margin; but ~61x owner earnings, growth bought with
+  debt, goodwill-heavy.
+- Method: EV/owner earnings ~$140M; EV $8.6B; growth 15%/10%, exit 25x, MOS 30%. Webull FY2022-25 and TTM.
+- Review on: FY2026 results (Mar 2027).
