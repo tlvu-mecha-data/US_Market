@@ -7729,3 +7729,9 @@ Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.
 ## 2026-12-22 — ACLS — Watch $59.33 vs $105.15; ~19x mid-cycle owner earnings; ~5%/yr; 20c ~9-18c (fails in slump)
 - Biggest risk: chip-equipment cycle; silicon carbide and China demand
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — CTRN: Watch at $20.40
+
+- Decision: **Watch**, buy price $20.40 (20%/yr price; intrinsic $36.44, 40% MOS $21.86). Price $36.53 (Dec 21 close), ~3%/yr expected.
+- Why: discount apparel turnaround; nine quarters of comparable-sales growth but TTM operating profit only ~$6M; no debt, $50M cash; price assumes margins recover.
+- Plain-English doc: pending (Claude Docs daily limit).

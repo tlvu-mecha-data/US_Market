@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CTRN"
+name: "Citi Trends, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # turnaround: sales growing again but profit still near zero; low-income shoppers
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to Q3 FY2027 (31 Oct 2026), price; Webull news (Q3 results, 1 Dec 2026). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). ~597 discount apparel and home stores for mostly African American families in the South and Mid-Atlantic [Reference; count from Webull news]. Q3 (to 31 Oct 2026): sales $212.6M (+7.9%), comparable sales +7.3% (ninth straight quarter up), adjusted loss $0.52/share, gross margin 40%; full-year sales guidance $902-910M; no debt, cash $50M; will resume buybacks under ~$40M left and dropped a $100M shelf (Webull news). FY2023 operating profit includes a ~$64M gain (sale-leaseback of distribution centres [Inference]). Leases (~$192M other liabilities) treated as rent."
+
+market:
+  price: 36.53             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 8.3    # FY2026 diluted average (Q3 FY2027 basic 8.2M, a loss quarter)
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 50
+  short_term_investments: 0
+  operating_cash_needed: 25   # [Inference] stock build before the holidays
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 782, net_income: 17, dividends: 4, buybacks_net: 28, equity_end: 171, d_and_a: 19, capex: 24, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 783, net_income: 24, dividends: 1, buybacks_net: 33, equity_end: 164, d_and_a: 19, capex: 17, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 992, net_income: 62, dividends: 0, buybacks_net: 115, equity_end: 116, d_and_a: 20, capex: 30, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 795, net_income: 59, dividends: 0, buybacks_net: 10, equity_end: 166, d_and_a: 21, capex: 22, sbc: , interest_expense: 0, other_adjustments: -64}
+  - {year: 2024, revenue: 748, net_income: -12, dividends: 0, buybacks_net: 0, equity_end: 158, d_and_a: 19, capex: 15, sbc: , interest_expense: 0, other_adjustments: 1}
+  - {year: 2025, revenue: 753, net_income: -43, dividends: 0, buybacks_net: 4, equity_end: 113, d_and_a: 19, capex: 10, sbc: , interest_expense: 0, other_adjustments: 3}
+  - {year: 2026, revenue: 820, net_income: 5, dividends: 0, buybacks_net: 6, equity_end: 116, d_and_a: 18, capex: 20, sbc: , interest_expense: 0, other_adjustments: -11}
+
+assumptions:
+  normalized_owner_earnings: 20    # UNLEVERED [Inference]. Operating profit ~$27M (3% margin on ~$900M sales; FY2020 $19M, FY2021 $32M;
+                                   # TTM ~$6M) x 0.75 after tax = ~20, + D&A ~$21M - capex ~$21M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] comparable sales rising, store base steady
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
