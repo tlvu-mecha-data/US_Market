@@ -5140,3 +5140,8 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
   earnings.
 - Method: EV/owner earnings ~$235M; EV $5.3B = 22.5x; growth 5%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — POWI (Power Integrations) — Watch, buy price $15.67 (Duet)
+- Price $42.99 (Webull 2026-12-22, down 6.6% on the day). Mid-cycle owner earnings ~$56M [Inference]; EV ~$2.2B = ~39x. Growth 7%/5%, exit 16x, MOS 30%: intrinsic $22, about −7%/yr expected.
+- Main risk: deep consumer-electronics cycle and Chinese rivals; margin 28% (2022) to ~2% (2025).
+- Write-up: `industries/semiconductors/POWI/`.

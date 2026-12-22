@@ -862,8 +862,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M48 | ~~NTCT~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy $21.24 vs $38.79 (~0.5%/yr) | 2026-12-22 |
 | M49 | ~~FRSH~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $5.78 vs $10.92 (~2%/yr) | 2026-12-22 |
 | M50 | ~~SPSC~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $46.88 vs $75.94 (~7%/yr) | 2026-12-22 |
-| M51 | POWI | semiconductors | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; POWER INTEGRATIONS INC, $2.6B | 2026-12-22 |
-| M52 | BELFA | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BEL FUSE INC /NJ, $2.5B | 2026-12-22 |
+| M51 | ~~POWI~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy $15.67 vs $42.99 (~-7%/yr) | 2026-12-22 |
+| M52 | BELFA | tech_hardware | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; BEL FUSE INC /NJ, $2.5B | 2026-12-22 |
 | M53 | DGII | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; DIGI INTERNATIONAL INC, $2.4B | 2026-12-22 |
 | M54 | WLY | media_entertainment | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; JOHN WILEY & SONS, INC., $2.3B | 2026-12-22 |
 | M55 | BLKB | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BLACKBAUD INC, $2.1B | 2026-12-22 |
