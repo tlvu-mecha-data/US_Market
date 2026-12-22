@@ -3587,3 +3587,11 @@ Format:
   TTM $5.26); ~$1B NDS deal added debt ($1.77B).
 - Method: EV/owner earnings ~$520M; EV $9.8B = 18.8x; growth 6%, exit 16x, MOS 30%. Webull FY2020-26 + Q2 FY2027.
 - Review on: Q3 FY2027 results (early Feb 2027).
+## 2026-12-22 — REGN (Regeneron) — Watch at $748.04 (Duet)
+
+- Decision: Watch. Buy price $748.04 (20%-a-year price; intrinsic $1,094.94 less 30% is $766.46). Price $1,029.86 (2026-12-21); ~10.2%/yr expected.
+- Why: full Dupixent profit share since mid-2026 (Q3 non-GAAP EPS +70%), Eylea HD and Libtayo growing, net cash ~$16B; but Eylea
+  erodes, Dupixent is most of the profit, 20c mixed (5c tool, ~12c per share to 2025, ~26c on the 2026 run rate).
+- Method: forward unlevered OE ~$6.8B after stock pay; EV $95.5B = 14.1x; growth 6%/2%, exit 13x, MOS 30%. Webull + Q3 2026 8-K.
+- Review on: Q4 2026 results (early Feb 2027); buy below ~$750.
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

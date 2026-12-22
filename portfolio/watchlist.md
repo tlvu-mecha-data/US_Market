@@ -64,6 +64,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NOW](../industries/software/NOW/research.md) | software | tailwind | $78.59 | 2026-12-21 | $95.10 | **$57.90** | 35.7% above | 12.3% | 18.4% | 0.7% | EV/OE 28.3x | 2026-12-22 |
 |  | [TOL](../industries/homebuilders/TOL/research.md) | homebuilders | neutral | $128.60 | 2026-12-21 | $171.80 | **$94.28** | 36.4% above | 12.0% | 19.2% | 4.7% | EV/OE 10.8x | 2026-12-21 |
 |  | [TRS](../industries/materials/TRS/research.md) | materials | headwind | $38.16 | 2026-12-21 | $39.93 | **$27.95** | 36.5% above | 9.3% | 9.5% | — | EV/OE 13.5x | 2026-12-21 |
+|  | [REGN](../industries/pharma_biotech/REGN/research.md) | pharma_biotech | neutral | $1,029.86 | 2026-12-21 | $1,094.94 | **$748.04** | 37.7% above | 10.2% | 29.7% | 5.4% | EV/OE 14.1x | 2026-12-22 |
 |  | [LPLA](../industries/asset_managers_brokers/LPLA/research.md) | asset_managers_brokers | neutral | $247.39 | 2026-12-19 | $286.94 | **$178.96** | 38.2% above | 11.8% | 42.4% | 11.4% | P/B 3.33x | 2026-12-22 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $78.40 | 2026-12-18 | $84.64 | **$56.10** | 39.8% above | 11.3% | 11.7% | 31.7% | P/B 1.34x | 2026-12-19 |

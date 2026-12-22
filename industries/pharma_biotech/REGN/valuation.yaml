@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "REGN"
+name: "Regeneron Pharmaceuticals, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Dupixent (shared with Sanofi) now most of profit; Eylea losing to biosimilars; strong own R&D; net cash; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Oct 30, 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 5.12B (+36%); Sanofi collaboration revenue 2.72B (+68%) as the Sanofi development balance was fully repaid by end of Q2 2026 (structural, not one-off); Dupixent global sales 6.54B (+35%); US Eylea HD 699M (+62%), Eylea 400M (-41%); Libtayo 550M (+51%). GAAP EPS $18.45 (+35%), non-GAAP $20.07 (+70%); 9M non-GAAP $43.70 (+33%). Oct 2026: Sanofi alliance expanded ($1.0B upfront booked in Q4 2026, up to $7.0B milestones). 9M buybacks 2.3B; dividend $0.94/qtr. 30 Sep 2026: cash and marketable securities 18.86B, long-term debt 1.99B, finance leases 0.72B. Non-GAAP excludes stock pay (~$1B a year [Inference])."
+
+market:
+  price: 1029.86
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 107     # 106.6m outstanding 30 Sep 2026 (Webull), small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 720
+  long_term_debt: 1987
+  lease_liabilities: 0
+  cash: 9301                # cash 3,659 + short-term investments 5,642
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 0
+  non_operating_assets: 9557   # long-term marketable securities (part of the 18.86B cash and securities)
+
+# history: Webull. equity_end ~ BVPS x shares. 2020-22 include REGEN-COV COVID antibody sales.
+history:
+  - {year: 2018, revenue: 6711, net_income: 2444, dividends: 0, buybacks_net: -110, equity_end: 8600, d_and_a: 148, capex: 383, sbc: , interest_expense: 22, other_adjustments: 0}
+  - {year: 2019, revenue: 7863, net_income: 2116, dividends: 0, buybacks_net: 64, equity_end: 11000, d_and_a: 210, capex: 430, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2020, revenue: 8497, net_income: 3513, dividends: 0, buybacks_net: 3272, equity_end: 10800, d_and_a: 236, capex: 615, sbc: , interest_expense: 23, other_adjustments: 0}
+  - {year: 2021, revenue: 16072, net_income: 8075, dividends: 0, buybacks_net: -27, equity_end: 18500, d_and_a: 286, capex: 552, sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2022, revenue: 12173, net_income: 4338, dividends: 0, buybacks_net: 563, equity_end: 22300, d_and_a: 341, capex: 1617, sbc: , interest_expense: 54, other_adjustments: 0}
+  - {year: 2023, revenue: 13117, net_income: 3954, dividends: 0, buybacks_net: 1090, equity_end: 25900, d_and_a: 421, capex: 926, sbc: , interest_expense: 73, other_adjustments: 0}
+  - {year: 2024, revenue: 14202, net_income: 4413, dividends: 0, buybacks_net: 1138, equity_end: 28600, d_and_a: 483, capex: 882, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2025, revenue: 14343, net_income: 4505, dividends: 370, buybacks_net: 2803, equity_end: 30800, d_and_a: 544, capex: 1214, sbc: , interest_expense: 42, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 6800   # UNLEVERED [Inference], forward run rate. Non-GAAP EPS ~$20/quarter after the Sanofi balance was repaid
+                                    # -> ~$80 x 107m = ~$8.6B; less after-tax stock pay ~$0.85B (non-GAAP leaves it out), capex above D&A ~$0.3B,
+                                    # and after-tax interest income on the $18.9B cash pile ~$0.65B (the cash is taken off EV instead).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.06                  # [Inference] Dupixent +15-20% and Libtayo vs Eylea biosimilar erosion
+  growth_6_10: 0.02                 # Dupixent patents ~2031 [Reference]
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75                # buybacks ~$3B + dividends ~$0.4B
+  holding_years: 5
+  exit_ev_oe: 13                    # [Inference] big biotech with one main drug; now ~14x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
