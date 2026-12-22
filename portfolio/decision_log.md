@@ -11688,3 +11688,7 @@ Callaway Golf. Q3 2026 release shows net cash ($433.5M cash, $76M debt) and a $1
 
 ## 2026-12-22 — OPLN — second look, Too hard to Watch at $13.07 (Duet)
 OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed debt ($2.06B, matched by $2.76B of receivables); preferred stock retired. Owner earnings ~$195M (FY2026 net income guidance ~$173M plus after-tax corporate interest). Intrinsic $21.79, buy price $13.07, price $36.51 (~25x). Details: industries/autos/OPLN/.
+## 2026-12-22 — BXP — kept Too hard (Duet)
+
+- Second look: owner earnings ~$1.75B, EV ~$27B, debt ~9.7x; reference value ~$42 vs $62.72, no 20%-a-year price.
+

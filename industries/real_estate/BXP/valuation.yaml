@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings FY2025: net income $277M + one-off charges $180M - sale gains $174M + 85% of D&A $775M + interest $624M + minority share $107M = ~$1,790M; use $1,750M.
+ticker: BXP
+name: BXP, Inc.
+industry: real_estate
+type: operating
+status: too_hard
+too_hard_reason: 'Office demand still uncertain and debt ~9.7x owner earnings; reference value $42 vs $62.72, no price returns 20% a year'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Second look 2026-12-22 (Duet; first put in Too hard: office demand after work from home). Largest US owner of top-quality office towers (Boston, Manhattan, San Francisco, Washington DC, Los Angeles,
+  Seattle). Revenue $3,109M (FY2022) to $3,482M (FY2025); net income $849M (FY2022, gains), $190M, $14M, $277M [Fact, Webull]. Debt $16.9B, cash $1.5B, partner interests $2.6B at Sep 30, 2026; dividend
+  cut from $3.92 to $3.36 a share in 2025.'
+market:
+  price: 62.72
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 160
+balance_sheet:
+  short_term_debt: 750
+  long_term_debt: 16191
+  lease_liabilities: 0
+  cash: 1472
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 2612
+  non_operating_assets: 877
+history:
+- year: 2022
+  revenue: 3108.6
+  net_income: 848.9
+  d_and_a: 749.8
+  dividends: 770.0
+- year: 2023
+  revenue: 3273.6
+  net_income: 190.2
+  d_and_a: 830.8
+  dividends: 616.0
+- year: 2024
+  revenue: 3407.7
+  net_income: 14.3
+  d_and_a: 887.2
+  dividends: 615.0
+- year: 2025
+  revenue: 3482.3
+  net_income: 276.8
+  d_and_a: 912.1
+  dividends: 534.0
+assumptions:
+  normalized_owner_earnings: 1750
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

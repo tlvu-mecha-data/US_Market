@@ -195,7 +195,7 @@ by the screening code; move one here when a person has looked at it.
 | MPT | real_estate | 2026-12-21 | unpredictable earnings | tenant (Steward) bankruptcy 2024, losses. Details: `industries/real_estate/_industry.md`. | n/a |
 | ARE | real_estate | 2026-12-21 | unpredictable earnings | losses 2025, life-science office glut. Details: `industries/real_estate/_industry.md`. | occupancy recovers Second look 2026-12-22 (Duet): kept; reference value ~$24 vs $38.85, debt $12.9B plus $3.6B partner stakes leave no 20%-a-year price. Details: `industries/real_estate/ARE/research.md`. |
 | COLD | real_estate | 2026-12-21 | unpredictable earnings | losses, cold-storage oversupply. Details: `industries/real_estate/_industry.md`. | n/a |
-| BXP | real_estate | 2026-12-21 | unpredictable earnings | office demand (work from home). Details: `industries/real_estate/_industry.md`. | n/a |
+| BXP | real_estate | 2026-12-21 | unpredictable earnings | office demand (work from home). Details: `industries/real_estate/_industry.md`. | n/a Second look 2026-12-22 (Duet): kept; reference value ~$42 vs $62.72, debt ~9.7x owner earnings. Details: `industries/real_estate/BXP/research.md`. |
 | AGNC | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
 | NLY | real_estate | 2026-12-21 | unpredictable earnings | mortgage REIT: leverage, no moat. Details: `industries/real_estate/_industry.md`. | n/a |
 | IEP | conglomerates | 2026-12-21 | issues | losses, distribution cuts, 2023 short-seller report and SEC settlement over undisclosed share pledges [Reference]. Details: `industries/conglomerates/_industry.md`. | n/a |

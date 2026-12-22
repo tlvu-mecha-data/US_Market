@@ -2584,3 +2584,4 @@ Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (We
 | 86-14 | ~~APO~~ | asset_managers_brokers | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: kept Too hard (Athene marks drive GAAP losses; Q3 2026 GAAP -$1.78 vs adjusted +$2.07 a share) | 2026-12-22 |
 | 86-15 | ~~UNM~~ | insurance | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: moved to Watch, buy $45.12 vs $75.58 (~7.6%/yr) | 2026-12-22 |
 | 86-16 | ~~ARE~~ | real_estate | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: kept Too hard (reference value ~$24 vs $38.85; heavy debt, lab-office glut) | 2026-12-22 |
+| 86-17 | ~~BXP~~ | real_estate | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: kept Too hard (reference value ~$42 vs $62.72; heavy debt, office demand) | 2026-12-22 |
