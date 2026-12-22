@@ -280,6 +280,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DVN](../industries/energy/DVN/research.md) | energy | neutral | $42.06 | 2026-12-21 | $52.42 | **$25.81** | 63.0% above | 9.6% | — | — | EV/OE 11.1x | 2026-12-22 |
 |  | [ONTO](../industries/semiconductors/ONTO/research.md) | semiconductors | tailwind | $168.94 | 2026-12-22 | $169.73 | **$103.61** | 63.1% above | 7.8% | — | -15.8% | EV/OE 23.4x | 2026-12-22 |
 |  | [MSFT](../industries/software/MSFT/research.md) | software | tailwind | $439.20 | 2026-12-17 | $387.70 | **$269.20** | 63.1% above | 8.1% | 42.9% | 38.7% | EV/OE 25.0x | 2026-12-18 |
+|  | [GIC](../industries/business_services/GIC/research.md) | business_services | neutral | $44.96 | 2026-12-19 | $41.05 | **$27.54** | 63.2% above | 6.6% | 26.4% | 1.5% | EV/OE 18.2x | 2026-12-22 |
 |  | [KNSL](../industries/insurance/KNSL/research.md) | insurance | neutral | $403.56 | 2026-12-17 | $352.23 | **$246.56** | 63.7% above | 15.9% | 32.5% | 38.9% | P/B 4.73x | 2026-12-18 |
 |  | [ERIE](../industries/insurance/ERIE/research.md) | insurance | neutral | $256.55 | 2026-12-22 | $208.80 | **$156.60** | 63.8% above | 8.3% | 28.5% | 33.1% | EV/OE 23.2x | 2026-12-22 |
 |  | [FBP](../industries/banks/FBP/research.md) | banks | neutral | $21.39 | 2026-12-19 | $21.31 | **$13.05** | 63.9% above | 7.4% | 18.6% | 35.9% | P/B 1.72x | 2026-12-22 |
