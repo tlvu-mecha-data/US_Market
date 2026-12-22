@@ -7631,3 +7631,5 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $52.70 (Webull close 2026-12-19), TTM EPS $4.43 (11.9x), book $38.77/share (1.36x), 3.6% yield. Expected ~10.3%/yr.
 - Upstate New York bank plus benefits-administration, insurance and wealth fees; ROE ~10%; 20c test fails (~12c).
 - Main risk: slow-growth markets keep returns near 10%. Write-up: industries/banks/CBU/.
+## 2026-12-22 — MUR — Too hard (unpredictable): oil producer, losses 2020-21, EPS $6.14 (2022) to $0.72 (2025); ~0.77x book
+- No deep dive (Duet mid/small cap lane).
