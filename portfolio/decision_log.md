@@ -6163,3 +6163,8 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Main risk: AI replacing outsourced support work; one big client. High risk, 40% MOS.
 - Write-up: industries/it_services/TASK/.
 Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$790M (FY2026 FCF $760M). EV $20.1B, 25.5x. FY2026 adjusted EPS $12.00, FY2027 guide $12.85-13.55, backlog +36%. Exit 20x, MOS 30%. Intrinsic $230.27. Expected ~5.6%/yr. Fails 20-cent test (~7-11c).
+
+## 2026-12-22 — ASB (Associated Banc-Corp) — Watch, buy price $18.44 (Duet)
+- Price $25.56 (Webull close 2026-12-19), TTM EPS $2.90 (8.8x), book $29.49/share (0.87x), 3.8% yield. Expected ~11.8%/yr.
+- ROE ~7.5% average, ~10% after the 2024 balance-sheet clean-up; 20c test ~22c on paper but weak in substance.
+- Main risk: middling returns and the push into commercial lending. Write-up: industries/banks/ASB/.
