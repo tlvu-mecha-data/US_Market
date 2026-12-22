@@ -5357,3 +5357,10 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 ## 2026-12-22 — SNOW — Too hard, reference buy price $69.44
 - Biggest risk: Stock pay; competition from Databricks and cloud providers
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — MOH (Molina Healthcare) — Watch at $52.38 (Duet)
+- Decision: Watch, high risk. Buy price $52.38 vs $220.09 (Dec 21 close); ~0% a year; intrinsic ~$231 on normal EPS ~$15.
+- Why: EPS fell from ~$20 (2024) to ~$5.25+ guide (2026) as Medicaid costs outran rates; fails 20c.
+- Method: unlevered owner earnings ~$0.94B, EV/OE 16.5x, growth 6%/5%, exit 10x, MOS 40%; insurer cash treated as operating.
+- Review on: 2026 results and 2027 guide (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
