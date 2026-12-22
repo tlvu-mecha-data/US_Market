@@ -914,8 +914,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-33 | ~~VIRT~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $28.36 (~4.6%/yr at $52.21 on normal EPS) | 2026-12-22 |
 | FM-34 | ~~ONB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $15.60 (~12.3%/yr at $21.18) | 2026-12-22 |
 | FM-35 | ~~NNN~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.72 (~9%/yr at $40.80) | 2026-12-22 |
-| FM-36 | VOYA | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Voya, retirement/benefits/asset mgmt, 7.9B | 2026-12-22 |
-| FM-37 | PRI | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Primerica, term life + mutual fund sales, 7.8B | 2026-12-22 |
+| FM-36 | ~~VOYA~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $54.84 (~8%/yr at $87.93) | 2026-12-22 |
+| FM-37 | PRI | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Primerica, term life + mutual fund sales, 7.8B | 2026-12-22 |
 | FM-38 | THG | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Hanover Insurance, P&C, 7.7B | 2026-12-22 |
 | FM-39 | REXR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Rexford Industrial, LA industrial REIT, 7.6B | 2026-12-22 |
 | FM-40 | FR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Industrial, industrial REIT, 7.4B | 2026-12-22 |

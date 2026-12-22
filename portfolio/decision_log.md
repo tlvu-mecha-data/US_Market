@@ -4982,3 +4982,8 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 ## 2026-12-22 — FFIV — Watch, buy price $176.48
 - Biggest risk: Hardware refresh fading; cloud-native competition
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — VOYA (Voya Financial) — Watch, buy price $54.84 (Duet)
+- Price $87.93 (Webull close 2026-12-19), TTM EPS $6.22 (14x), book $42.48/share (2.07x). Normal EPS $7.5. Expected ~8%/yr.
+- Retirement recordkeeping + benefits; shares nearly halved since 2016 by buybacks. 20c test not meaningful (GAAP book swings).
+- Main risk: stop-loss claims and fee pressure. Write-up: industries/insurance/VOYA/.
