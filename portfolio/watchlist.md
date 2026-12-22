@@ -772,6 +772,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TWLO](../industries/software/TWLO/research.md) | software | neutral | $178.33 | 2026-12-21 | $84.70 | **$59.29** | 200.8% above | -8.4% | -3.5% | — | EV/OE 47.9x | 2026-12-22 |
 |  | [FWONA](../industries/media_entertainment/FWONA/research.md) | media_entertainment | headwind | $106.96 | 2026-12-21 | $53.00 | **$35.50** | 201.3% above | -0.9% | 3.0% | — | EV/OE 37.6x | 2026-12-21 |
 |  | [ITT](../industries/industrial_machinery/ITT/research.md) | industrial_machinery | tailwind | $229.67 | 2026-12-19 | $132.13 | **$76.22** | 201.3% above | -0.4% | 17.4% | 66.0% | EV/OE 29.5x | 2026-12-22 |
+|  | [LYB](../industries/materials/LYB/research.md) | materials | headwind | $47.30 | 2026-12-21 | $55.01 | **$15.69** | 201.5% above | 6.4% | — | -15.1% | EV/OE 11.6x | 2026-12-22 |
 |  | [CDNS](../industries/software/CDNS/research.md) | software | tailwind | $322.41 | 2026-12-21 | $142.11 | **$106.58** | 202.5% above | -3.5% | 30.9% | 23.9% | EV/OE 62.3x | 2026-12-22 |
 |  | [FICO](../industries/financial_data_exchanges/FICO/research.md) | financial_data_exchanges | tailwind | $633.13 | 2026-12-17 | $409.95 | **$209.09** | 202.8% above | 3.5% | 64.3% | — | EV/OE 22.2x | 2026-12-18 |
 |  | [LOAR](../industries/aerospace_defense/LOAR/research.md) | aerospace_defense | tailwind | $80.80 | 2026-12-19 | $40.45 | **$26.68** | 202.8% above | -1.4% | 3.6% | — | EV/OE 61.3x | 2026-12-22 |

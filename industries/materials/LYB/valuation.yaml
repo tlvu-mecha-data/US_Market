@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LYB"
+name: "LyondellBasell Industries N.V."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # commodity chemicals (polyethylene, polypropylene, propylene oxide, fuels, Houston refinery closed 2025); trough 2024-26; debt $12.3B; dividend halved 2026; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; LyondellBasell Q3 2026 results (Oct 30, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 net income $758M ($828M ex identified items), EPS $2.32 ($2.54 ex items), EBITDA $1.51B ex items; CFO ~$1.7B incl. working-capital release; capex $303M. Q3 dividends paid $224M (~$0.69/share, about half the 2025 rate: Inference from Webull share count). Select European O&P assets sold May 2026 ($734M loss in Q2). Cash Improvement Plan (Apr 2025) cutting fixed costs. Q4 operating rates: NA O&P ~85%, Europe ~60%. Equity-method JVs $3.8B on the balance sheet (earnings in net income)."
+
+market:
+  price: 47.30
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 324
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1138
+  long_term_debt: 11193
+  lease_liabilities: 0
+  cash: 3227
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 123
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 34727, net_income: 3390, dividends: , buybacks_net: , equity_end: , d_and_a: 1312, capex: 2694, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 27753, net_income: 1420, dividends: , buybacks_net: , equity_end: , d_and_a: 1385, capex: 1947, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 46173, net_income: 5610, dividends: , buybacks_net: , equity_end: , d_and_a: 1393, capex: 1959, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 50451, net_income: 3882, dividends: , buybacks_net: , equity_end: , d_and_a: 1267, capex: 1890, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 33336, net_income: 2107, dividends: , buybacks_net: , equity_end: , d_and_a: 1534, capex: 1531, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 33394, net_income: 1354, dividends: , buybacks_net: , equity_end: , d_and_a: 1522, capex: 1839, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 30153, net_income: -752, dividends: , buybacks_net: , equity_end: , d_and_a: 1390, capex: 1878, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2200  # [Inference] mid-cycle, unlevered: EPS ex items ~$6 (2023-24 ~$6-7; 2019 ~$9.6; 2021-22 peak; 2025 ~0)
+                                   # × 324M ≈ $1.95B, + ~$0.35B after-tax interest − ~$0.1B for capex above D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.20
+  growth_1_5: 0.02                 # [Inference] cost cuts and Europe exit lift margins; China oversupply caps prices
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

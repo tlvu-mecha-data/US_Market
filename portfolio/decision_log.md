@@ -6372,3 +6372,5 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $34.39 (Webull 2026-12-22), near book value ~$36. Owner earnings ~$48M (FY2022-26 average); EV ~$0.75B (~16x). Expected ~-2%/yr.
 - GAAP operating margin ~1% for three years. Main risk: margins not recovering.
 - Write-up: industries/media_entertainment/SCHL/.
+
+Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.2B (EPS ex items ~$6). EV $25.6B, 11.6x. Exit 10x, MOS 40% (high risk). Intrinsic $55.01. Expected ~6.4%/yr. Q3 2026 EPS ex items $2.54; European assets sold May 2026; dividend about halved. Fails 20-cent test.
