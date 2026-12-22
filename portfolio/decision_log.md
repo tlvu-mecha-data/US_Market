@@ -6366,3 +6366,5 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: beer volumes -3% to -5%; 2026 underlying EPS guide cut twice (-16% to -19%); $4.0B write-downs 2025; $6.0B debt; average ROE ~1%.
 - Method: unlevered owner earnings ~$1.0B, EV/OE 13x, growth -2% then 1%, exit 9x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
+## 2026-12-22 — NGVC (Natural Grocers) — Watch at $16.07 (Duet small cap lane)
+- Price $27.88; ~6.9%/yr. Passes 20c (35c), ROE ~20%, little debt; margins at a record, profit flat in FY2026.

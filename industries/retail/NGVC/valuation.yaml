@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NGVC"
+name: "Natural Grocers by Vitamin Cottage, Inc."
+industry: "retail"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (Sept year end) income, balance sheet, cash flow FY2024-FY2026; price Webull pre_close = close 2026-12-21"
+notes: "Deep dive 2026-12-22 (Duet small cap lane). Owner earnings ~$47m = FY2026 net income $47m + D&A $33m - maintenance capex ~ D&A $33m [Inference]. Store leases (~$240m operating lease liability) left out of debt; finance leases counted."
+
+market:
+  price: 27.88
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 23.25
+
+balance_sheet:
+  period: "FY2026 year end (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1.4
+  lease_liabilities: 44.8
+  cash: 32.1
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1056, net_income: 20.6, dividends: 6.4, buybacks_net: 0, equity_end: 142.7, d_and_a: 28.8, capex: , sbc: , interest_expense: 2.3, other_adjustments: 0}
+  - {year: 2022, revenue: 1090, net_income: 21.4, dividends: 9.1, buybacks_net: 0, equity_end: 155.8, d_and_a: 26.9, capex: , sbc: , interest_expense: 2.4, other_adjustments: 0}
+  - {year: 2023, revenue: 1141, net_income: 23.2, dividends: 11.4, buybacks_net: 0, equity_end: 170.8, d_and_a: 27.8, capex: , sbc: , interest_expense: 3.3, other_adjustments: 0}
+  - {year: 2024, revenue: 1242, net_income: 33.9, dividends: 31.9, buybacks_net: 0, equity_end: 174.3, d_and_a: 30.9, capex: 38.7, sbc: , interest_expense: 4.2, other_adjustments: 0}
+  - {year: 2025, revenue: 1331, net_income: 46.4, dividends: 11.0, buybacks_net: 0, equity_end: 212.4, d_and_a: 31.8, capex: 31.4, sbc: , interest_expense: 3.1, other_adjustments: 0}
+  - {year: 2026, revenue: 1355, net_income: 47.1, dividends: 13.8, buybacks_net: 0, equity_end: 248.2, d_and_a: 33.0, capex: 53.5, sbc: , interest_expense: 2.7, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 47
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
