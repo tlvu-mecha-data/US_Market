@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DOV"
+name: "Dover Corporation"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # diversified industrial (pumps, compressors components, refrigeration cases, marking, fueling equipment, biopharma connectors); bolt-on acquirer; goodwill+intangibles $7.0B of $13.7B assets; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Dover Q3 2026 results (8-K Ex. 99.1, Oct 22, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $2.23B (+8%, organic +7%), bookings $2.31B (+15%), GAAP EPS $2.50, adjusted $2.88 (+10%); FCF $383M (17.2% of revenue), YTD $703M. 2026 guide: GAAP EPS $8.93-9.08, adjusted $10.60-10.75 (adds back ~$1.1/share after-tax amortization), revenue +7-8%, organic +5-6%. Q3 buybacks >$330M; two bolt-ons in Q3. 2024 net income includes ~$1.3B gain from selling De-Sta-Co and Environmental Solutions Group."
+
+market:
+  price: 197.36
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 136
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 683
+  long_term_debt: 2581
+  lease_liabilities: 0
+  cash: 1693
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 7136, net_income: 678, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 6684, net_income: 683, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 7907, net_income: 1124, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 7844, net_income: 990, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7684, net_income: 944, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7746, net_income: 1400, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8093, net_income: 1097, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1470  # [Inference] unlevered. 2026 adjusted EPS ~$10.68 x 136M = $1.45B; FCF runs ~15% of ~$8.7B revenue
+                                   # (~$1.3B); use ~$1.38B levered + ~$0.09B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.07                 # [Inference] organic +5-6%, bookings +15%, bolt-ons, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

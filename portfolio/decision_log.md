@@ -5540,3 +5540,5 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
 ## 2026-12-22 — CRDO — Watch, buy price $60.57
 - Biggest risk: Customer concentration; optics replacing copper
 - Write-up: see the company folder (Duet tech lane).
+
+Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlevered (2026 adjusted EPS $10.60-10.75; FCF ~15% of revenue); EV ~$28.6B = 19.5x. Growth 7%/5%, exit 17x, MOS 30%. Expected ~8.8%/yr. Bookings +15% in Q3. 20-cent test fails.
