@@ -3484,3 +3484,8 @@ Format:
   dependence. EV/OE ~22x.
 - Method: unlevered OE ~$295m; growth 5%/4%; exit 15x. Webull.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — LAMR (Lamar Advertising) — Watch, buy price $75.69 (Duet)
+- Price $151.74 (Webull close 2026-12-19). Owner earnings ~$940m before interest (cash flow less maintenance capex), EV/OE ~20x. Expected ~6.7%/yr.
+- Cash flow per share +5.3%/yr 2016-25; local billboard monopolies. 20c test not meaningful (REIT pays out everything).
+- Main risk: ad spending cycles and interest on $3.5bn debt. Write-up: industries/real_estate/LAMR/.
