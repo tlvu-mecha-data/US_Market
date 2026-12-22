@@ -3,8 +3,8 @@ ticker: "MMM"
 name: "3M Company"
 industry: "industrial_machinery"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "PFAS and earplug settlement payments for years and PFAS claims still open; no growth since 2019. Industry study put it in the too hard pile on 2026-12-18; this deep dive agrees and keeps a reference buy price"
 risk: high                 # PFAS and earplug litigation payments for a decade, open PFAS personal-injury and state claims, low growth; MOS 40%
 tailwind: tailwind
 updated: "2026-12-22"

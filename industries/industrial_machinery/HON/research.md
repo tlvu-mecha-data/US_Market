@@ -5,7 +5,7 @@
 | Industry | industrial_machinery (building automation, process automation and technology incl. UOP, industrial automation) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-22 |
-| Status | Watch |
+| Status | **Too hard** (reference buy price kept; agrees with the 2026-12-18 industry study) |
 | Intrinsic value (USD/share) | $135.78 (10% discount rate) |
 | Buy price (USD/share) | **$95.05** (intrinsic less 30%; 20%-a-year price $100.57; price $229.60, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
@@ -31,7 +31,7 @@
   - Goodwill and intangibles $23B of $53B assets; debt $16.6B vs cash $6.2B. [Fact: Webull]
   - Quantinuum (quantum computing) equity losses. [Reference]
 - **Valuation:** owner earnings ~$2.9B unlevered; EV ~$81.6B = **28.1x**. Intrinsic ~$136; buy price **$95.05**; expected ~2.9%/yr at
-  $229.60. **Watch.**
+  $229.60. **Too hard** (agrees with the 2026-12-18 industry study).
 
 ## 1. Numbers (USD millions; whole company before spin-offs, not comparable with today)
 
@@ -66,7 +66,7 @@
 - EV $81.6B (320M × $229.60 + debt − cash above $1.5B − $4B of investments) = 28.1x. Growth 6% then 5%, exit 20x, MOS 30%.
 - Intrinsic $135.78; less 30% = $95.05; 20%-a-year price $100.57 → buy price **$95.05**. Expected ~2.9%/yr.
 
-## 5. Verdict: Watch at $95.05
+## 5. Verdict: Too hard (reference buy price $95.05)
 
 - A good automation business priced for much faster growth than it has shown. Re-check once a full year as Honeywell Technologies
   is reported (FY2026 10-K, early 2027).

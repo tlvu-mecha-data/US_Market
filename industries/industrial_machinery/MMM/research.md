@@ -5,7 +5,7 @@
 | Industry | industrial_machinery (diversified industrial: safety and industrial materials, transportation and electronics, consumer) |
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
-| Status | Watch |
+| Status | **Too hard** (reference buy price kept; agrees with the 2026-12-18 industry study) |
 | Intrinsic value (USD/share) | $110.73 (10% discount rate) |
 | Buy price (USD/share) | **$66.44** (intrinsic less 40%; 20%-a-year price $66.69; price $185.23, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
@@ -30,7 +30,7 @@
     manufacturing by end-2025. [Fact: Webull]
   - Equity is thin ($4.1B) and debt $15.0B. [Fact: Webull]
 - **Valuation:** owner earnings ~$5.0B unlevered; EV ~$118B incl. ~$9B for remaining settlements = **23.7x**. Intrinsic ~$111; buy price
-  **$66.44**; expected ~1.7%/yr at $185.23. **Watch.**
+  **$66.44**; expected ~1.7%/yr at $185.23. **Too hard** (agrees with the 2026-12-18 industry study).
 
 ## 1. Numbers (USD millions; fiscal years end 31 Dec)
 
@@ -60,7 +60,7 @@
 - Owner earnings ~$5.0B unlevered; EV $118B (525M × $185.23 + debt − cash above $1.5B + $1.0B minority + ~$9B settlement PV) = 23.7x.
 - Growth 5% then 4%, exit 16x, MOS 40% → intrinsic $110.73; buy price **$66.44**; expected ~1.7%/yr.
 
-## 5. Verdict: Watch at $66.44
+## 5. Verdict: Too hard (reference buy price $66.44)
 
 - Better-run than two years ago, but priced for success while it still pays for its past. Review on FY2026 10-K (litigation reserves).
 

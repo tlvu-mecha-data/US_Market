@@ -3,8 +3,8 @@ ticker: "HON"
 name: "Honeywell International Inc. (Honeywell Technologies after the 2026 aerospace spin-off)"
 industry: "industrial_machinery"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Split into three companies in 2025-26 (Solstice, Aerospace); history not comparable. Industry study put it in the too hard pile on 2026-12-18; this deep dive agrees and keeps a reference buy price"
 risk: medium               # Two spin-offs in a year (Solstice Oct 2025, Aerospace 2026): history no longer describes the company; goodwill-heavy; MOS 30%
 tailwind: tailwind
 updated: "2026-12-22"

@@ -3767,3 +3767,6 @@ Format:
 - Decision: Too hard. Appalachian gas producer with the same profile as AR and CNX, which the energy study already put in the too
   hard pile: 10-year ROE 2%, worst year -42%, profit follows gas prices (SEC data in `industries/energy/_industry.md`).
 - Price $45.50 (2026-12-19). Review if it earns steady profit through a gas slump.
+## 2026-12-22 — HON, MMM — status corrected to Too hard (Duet)
+- Both were already in the too hard pile from the 2026-12-18 machinery study (HON: three-way split, history not comparable; MMM: PFAS liabilities). Today's deep dives agree on the reasons, so they stay Too hard; the reference buy prices ($95.05 HON, $66.44 MMM) are kept in their research.
+- Also skipped (already too hard from 2026-12-18 studies, no new deep dive): CARR, BLDR, SWK, PCG, FE, EIX. BA's old too-hard row replaced by the 2026-12-22 deep-dive row.
