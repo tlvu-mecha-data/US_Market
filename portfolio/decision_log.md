@@ -4149,3 +4149,8 @@ Format:
 ## 2026-12-22 — PSX (Phillips 66) — Watch at $62.07 (Duet)
 - Price $248.60 (Webull close 2026-12-21). Q3 2026 earnings $5.6B ($14.08/share) in a refining boom; net debt $12.7B; Q3 buybacks $2.3B (release). Net income ranged -$4.0B (2020) to $11.0B (2022); EPS flat 2018-25.
 - Mid-cycle owner earnings ~$5.0B unlevered; EV ~$114B = 22.7x; growth 3%/2%, exit 11x, MOS 40%: intrinsic $119.59, buy price $62.07. Research: `industries/energy/PSX/`.
+
+## 2026-12-22 — SF (Stifel Financial) — Watch, buy price $42.30 (Duet)
+- Price $64.39 (Webull close 2026-12-19), TTM EPS $5.77 (11.2x), book $40.29/share (1.6x). Expected ~11.5%/yr.
+- ROE 10-18% every year 2018-25; normal 13.5%. 20c test fails per share 2020-25 (~10c).
+- Main risk: lower rates cut bank and cash income; deal cycles; adviser legal claims. Write-up: industries/asset_managers_brokers/SF/.
