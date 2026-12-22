@@ -3600,3 +3600,6 @@ Format:
 - Thesis: core systems for P&C insurers, very sticky, cloud shift lifting revenue (+23%) and margins.
 - Biggest risk: ~67x owner earnings after stock pay (~15% of revenue).
 - Write-up: industries/software/GWRE/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — NOC (Northrop Grumman) — Watch at $259.96 (Duet)
+- Price $566.83 (Webull close 2026-12-21). Backlog $109.6B (+20%); FY2026 MTM-adjusted EPS guide $29.35-29.75, adjusted FCF $3.1-3.5B; FY2027 sales +5-7% [Reference: Q3 summary]. 20c ~10c per share.
+- Owner earnings ~$4.2B unlevered; EV ~$95B = 22.7x; growth 6%/4%, exit 17x, MOS 30%: intrinsic $405.25, buy price $259.96, ~4.7%/yr. Research: `industries/aerospace_defense/NOC/`.

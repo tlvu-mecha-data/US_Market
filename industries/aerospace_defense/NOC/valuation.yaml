@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NOC"
+name: "Northrop Grumman Corporation"
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # US government customer, $110B backlog; fixed-price B-21 production risk; MOS 30% (policy on payouts)
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Northrop Q3 2026 results summary (Quartr, AI summary of the release) [Reference]; Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $11.12B (+7%), EPS $7.89 (+3%), operating margin 11.4%, adjusted FCF $1.81B (+44%, incl. $371M equipment sale), net awards $16.4B (book-to-bill 1.5x). Backlog $109.6B (+20% YoY). 9M EPS $21.72 (+14%). FY2026 guide: sales $43.75-44.25B, MTM-adjusted EPS $29.35-29.75, adjusted FCF $3.1-3.5B. FY2027: sales +5-7%, adjusted FCF $3.3-3.7B, capex ~4.5% of sales (~$2.1B). Cash $3.7B, debt $15.2B (30 Sep 2026)."
+
+market:
+  price: 566.83
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 143
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 764
+  long_term_debt: 14433
+  lease_liabilities: 2000      # used for the after-tax pension deficit [Inference: part of $5.6B other liabilities]
+  cash: 3744
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull. Net income includes pension mark-to-market swings (2019 loss; 2021 gain incl. IT services sale ~$1.9B).
+history:
+  - {year: 2019, revenue: 33841, net_income: 2248, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 528, other_adjustments: 0}
+  - {year: 2020, revenue: 36799, net_income: 3189, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 593, other_adjustments: 0}
+  - {year: 2021, revenue: 35667, net_income: 7005, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 556, other_adjustments: 0}
+  - {year: 2022, revenue: 36602, net_income: 4896, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 506, other_adjustments: 0}
+  - {year: 2023, revenue: 39290, net_income: 2056, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 545, other_adjustments: 0}
+  - {year: 2024, revenue: 41033, net_income: 4174, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 621, other_adjustments: 0}
+  - {year: 2025, revenue: 41954, net_income: 4182, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 665, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4200  # [Inference] unlevered: MTM-adjusted EPS ~$29.55 x 143M = ~$4.2B; adjusted FCF only $3.1-3.7B because
+                                   # capex (~4.5% of sales, B-21/Sentinel) runs above D&A; use ~$3.7B levered + ~$0.5B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.17
+  growth_1_5: 0.06                 # [Inference] backlog +20%, FY2027 sales +5-7%
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

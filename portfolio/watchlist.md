@@ -236,6 +236,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AWI](../industries/building_construction/AWI/research.md) | building_construction | tailwind | $176.81 | 2026-12-17 | $120.29 | **$81.42** | 117.2% above | 2.6% | 41.4% | — | EV/OE 23.7x | 2026-12-18 |
 |  | [NYT](../industries/media_entertainment/NYT/research.md) | media_entertainment | headwind | $77.05 | 2026-12-21 | $47.74 | **$35.38** | 117.7% above | -1.2% | 15.4% | 48.7% | EV/OE 33.7x | 2026-12-21 |
 |  | [ODC](../industries/materials/ODC/research.md) | materials | neutral | $68.96 | 2026-12-21 | $53.22 | **$31.66** | 117.8% above | 1.5% | 18.6% | 57.4% | EV/OE 21.5x | 2026-12-21 |
+|  | [NOC](../industries/aerospace_defense/NOC/research.md) | aerospace_defense | tailwind | $566.83 | 2026-12-21 | $405.25 | **$259.96** | 118.0% above | 4.7% | — | 4.7% | EV/OE 22.7x | 2026-12-22 |
 |  | [TPR](../industries/apparel_luxury/TPR/research.md) | apparel_luxury | neutral | $121.13 | 2026-12-18 | $92.42 | **$55.48** | 118.3% above | 2.8% | 57.5% | — | EV/OE 22.4x | 2026-12-21 |
 |  | [BSX](../industries/medical_devices/BSX/research.md) | medical_devices | tailwind | $45.34 | 2026-12-17 | $43.25 | **$20.76** | 118.5% above | 5.2% | 8.4% | — | EV/OE 18.3x | 2026-12-18 |
 |  | [PAYC](../industries/software/PAYC/research.md) | software | tailwind | $238.79 | 2026-12-17 | $167.55 | **$109.30** | 118.5% above | 0.8% | 31.5% | 40.9% | EV/OE 28.3x | 2026-12-18 |
