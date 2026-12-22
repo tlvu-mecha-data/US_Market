@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VCYT"
+name: "Veracyte, Inc."
+industry: "life_science_tools"
+type: operating
+status: watch
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Cancer gene tests (Decipher prostate, Afirma thyroid). Revenue $117m (2020) to $517m (2025), ~$582m TTM; profitable only since 2024. TTM operating income $104m; owner earnings ~$90m = operating income plus ~$13m intangible amortization after 21% tax [Inference on amortization]. Stock pay is inside GAAP costs. No debt, $371m cash and investments. 2026 net income helped by tax benefits."
+
+market:
+  price: 36.37             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 82.8   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 371
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 117, net_income: -35, dividends: 0, buybacks_net: , equity_end: , d_and_a: 7, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 220, net_income: -76, dividends: 0, buybacks_net: , equity_end: , d_and_a: 18, capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 297, net_income: -37, dividends: 0, buybacks_net: , equity_end: , d_and_a: 24, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 361, net_income: -74, dividends: 0, buybacks_net: , equity_end: , d_and_a: 25, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 446, net_income: 24, dividends: 0, buybacks_net: , equity_end: , d_and_a: 9, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 517, net_income: 66, dividends: 0, buybacks_net: , equity_end: , d_and_a: 8, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 90
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

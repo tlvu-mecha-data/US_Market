@@ -1030,8 +1030,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-55 | ~~SUPN~~ | pharma_biotech | neutral | Duet | done | Too hard: merged with Indivior Nov 2026, no combined record, legal charges, negative equity; ref $14.86 vs $33.21 | 2026-12-22 |
 | HCS-56 | ~~PRVA~~ | healthcare_services | neutral | Duet | done | Watch: buy $7.65 vs $27.18; ~66x owner earnings, thin margins | 2026-12-22 |
 | HCS-57 | ~~SHC~~ | healthcare_services | neutral | Duet | done | Watch: buy $3.08 vs $17.09; $2.2B debt, ethylene oxide suits | 2026-12-22 |
-| HCS-58 | VCYT | life_science_tools | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Veracyte, Inc., diagnostics labs, public float $1.7B | 2026-12-22 |
-| HCS-59 | COCO | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Vita Coco Company, Inc., beverages, public float $1.7B | 2026-12-22 |
+| HCS-58 | ~~VCYT~~ | life_science_tools | neutral | Duet | done | Watch: buy $20.16 vs $36.37; ~29x, payer risk | 2026-12-22 |
+| HCS-59 | COCO | beverages | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Vita Coco Company, Inc., beverages, public float $1.7B | 2026-12-22 |
 | HCS-60 | AMRX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Amneal Pharmaceuticals, Inc., pharma and biotech, public float $1.7B | 2026-12-22 |
 | HCS-61 | SPB | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Spectrum Brands Holdings, Inc., household and personal products, public float $1.6B | 2026-12-22 |
 | HCS-62 | LGND | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ligand Pharmaceuticals Inc, pharma and biotech, public float $1.6B | 2026-12-22 |

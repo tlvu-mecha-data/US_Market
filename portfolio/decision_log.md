@@ -5041,3 +5041,5 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
   priced on a strong barge market (~24x owner earnings).
 - Method: EV/owner earnings ~$320M (between mid-cycle and today); EV $7.8B = 24.2x; growth 4%, exit 13x, MOS 35%. Webull FY2019-25.
 - Review on: Q4 2026 results (late Jan 2027).
+## 2026-12-22 — VCYT (Veracyte) — Watch at $20.16 (Duet mid/small lane)
+- Price $36.37 (close 2026-12-21); ~4%/yr. Cancer gene tests, profitable since 2024, TTM operating income $104m, no debt. EV ~29x owner earnings ~$90m. Main risk: test payment rates.
