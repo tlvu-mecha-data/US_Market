@@ -6035,3 +6035,6 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Passes 20c (~29c 2021–25). Risks: growth slowed (FY2025 op. income −14%), Temu trade rules, no dividends/buybacks, VIE/China policy,
   thin disclosure. Read the 20-F before acting.
 - Research: `industries/internet_platforms/PDD/`.
+## 2026-12-22 — SPOT — Watch, buy price $328.44
+- Biggest risk: Label terms; price rises driving users away
+- Write-up: see the company folder (Duet tech lane).
