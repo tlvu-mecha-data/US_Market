@@ -3515,3 +3515,10 @@ Format:
 - Method: unlevered OE ~$3.2B; EV $85.5B (minority valued ~$3B); growth 5%/4%, exit 18x, MOS 25%. Webull + Q3 2026 8-K tables.
 - Review on: Q4 2026 results and 2027 guide (late Jan 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — BMRN (BioMarin) — Watch at $20.55 (Duet)
+
+- Decision: Watch. Buy price $20.55 (20%-a-year price; intrinsic ~$55). Price $64.76; ~2%/yr.
+- Why: rare-disease franchise, revenue doubled since 2019, but ROE ~4%, write-offs, a ~$4.8B debt-funded 2026 deal and Voxzogo
+  competition. EV/OE ~20x.
+- Method: unlevered OE ~$800m; growth 8%/5%; exit 14x; MOS 35%. Webull.
+- Review on: FY2026 results (Feb 2027).

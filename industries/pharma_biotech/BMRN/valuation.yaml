@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BMRN"
+name: "BioMarin Pharmaceutical Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # rare-disease drugs; Voxzogo faces a rival growth drug for achondroplasia (Ascendis) [Reference];
+                           # 2026 debt-funded acquisition (~$4.8B, Amicus [Reference]) adds $3.6B debt; past write-offs (Roctavian gene therapy)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21). TODO: confirm the 2026 acquisition (intangibles $0.32B -> $4.78B, debt $0.6B -> $4.2B) and one-off charges in the 10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Owner earnings use operating income before one-offs ($643m TTM: write-downs, deal costs) and acquisition amortization."
+
+market:
+  price: 64.76             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 193.6  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 659
+  long_term_debt: 3515
+  lease_liabilities: 0
+  cash: 736
+  short_term_investments: 0
+  operating_cash_needed: 180
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1704, net_income: -24, dividends: 0, buybacks_net: , equity_end: 3122, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1860, net_income: 859, dividends: 0, buybacks_net: , equity_end: 4106, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1846, net_income: -64, dividends: 0, buybacks_net: , equity_end: 4271, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2096, net_income: 142, dividends: 0, buybacks_net: , equity_end: 4603, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2419, net_income: 168, dividends: 0, buybacks_net: , equity_end: 4952, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2854, net_income: 427, dividends: 0, buybacks_net: , equity_end: 5658, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3221, net_income: 349, dividends: 0, buybacks_net: , equity_end: 6087, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800   # UNLEVERED. TTM op. income $114m + one-offs $643m + new deal amortization ~$0.2B = ~$1.0B x (1 - 20%)
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.08                 # [Inference] enzyme franchise steady, Voxzogo competition, acquired drugs growing
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 14                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
