@@ -6980,3 +6980,7 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $7.75 (Webull 2026-12-22). Owner earnings ~$210M; EV ~$5.8B (~27x); $1.32B debt. Expected ~3%/yr.
 - Main risk: slower growth as accident and repair volumes change, with $1.32B of debt.
 - Write-up: industries/software/CCC/.
+
+## 2026-12-22 — MSTR — Too hard (book net assets ~$131/share vs $57.98)
+- Biggest risk: bitcoin price, funding
+- Write-up: see the company folder (Duet tech lane).

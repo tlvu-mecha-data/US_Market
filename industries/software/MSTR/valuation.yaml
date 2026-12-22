@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MSTR"
+name: "Strategy Inc (formerly MicroStrategy)"
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Not an operating business to value on owner earnings: almost all value is bitcoin (~$70.8B at 30 Sep 2026, book value) funded with debt and preferred shares; results swing with the bitcoin price (2025 net loss $3.8B); the small software business loses money"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Q3 2026 balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) 2021-25: 511, 499, 496, 463, 477 (software). Net income -535, -1,470, 429, -1,167, -3,848 (bitcoin fair-value changes since 2025). Diluted shares 100m (2021) to 278m (2025); 422m now. Sep 2026: digital assets (intangibles) 70,824, cash and short investments 5,906, debt 6,715, redeemable preferred 13,056, deferred tax 1,404, equity 68,497. 52-week range $51.65-197.00."
+
+market:
+  price: 57.98
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 422
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1046
+  long_term_debt: 5670
+  lease_liabilities: 0
+  cash: 2501
+  short_term_investments: 3404
+  operating_cash_needed: 300
+  minority_interest: 13056
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 511, net_income: -535, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 499, net_income: -1470, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 496, net_income: 429, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 463, net_income: -1167, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 477, net_income: -3848, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 50
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.0
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

@@ -659,8 +659,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T95 | ~~TME~~ | media_entertainment | see industry | Duet | done | China music streaming; profit tripled since 2021; net cash |  |
 | T96 | ~~TU~~ | telecom_cable | see industry | Duet | done | Canada #3 telecom; dividend above free cash; heavy debt |  |
 | T97 | ~~TSEM~~ | semiconductors | see industry | Duet | done | Specialty foundry; photonics boom in 2026; net cash |  |
-| T98 | MSTR | software | see industry | Duet | in progress | Strategy (ex-MicroStrategy), bitcoin holder (~$24.6B) |  |
-| T99 | TIGO | telecom_cable | see industry | Duet | to do | Millicom, Latin America telecom (~$14.7B) |  |
+| T98 | ~~MSTR~~ | software | see industry | Duet | done | Bitcoin vehicle, not valued on earnings |  |
+| T99 | TIGO | telecom_cable | see industry | Duet | in progress | Millicom, Latin America telecom (~$14.7B) |  |
 | T100 | ASTS | telecom_cable | see industry | Duet | to do | AST SpaceMobile (~$11.9B) |  |
 | T101 | SKM | telecom_cable | see industry | Duet | to do | SK Telecom (~$11.5B) |  |
 | T102 | TLK | telecom_cable | see industry | Duet | to do | Telkom Indonesia (~$11.4B) |  |
