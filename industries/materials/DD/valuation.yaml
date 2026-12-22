@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DD"
+name: "DuPont de Nemours, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # specialty materials (Tyvek, water filtration membranes, medical packaging and devices, building products); PFAS "forever chemical" lawsuits shared with Corteva and Chemours; constant reshaping (Qnity spun Nov 2025, Aramids sold Apr 2026); MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025 (restated after spin-offs and 1-for-3 reverse split), Q3 2026 balance sheet; DuPont Q3 2026 results (PR Newswire, Nov 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $1,868M (+4%, organic +5%), GAAP EPS cont. $1.24, adjusted $2.09, operating EBITDA $469M (25.1%), transaction-adjusted FCF $341M; YTD FCF ~$0.8B. 2026 guide raised: sales ~$7.19B, operating EBITDA ~$1.785B, adjusted EPS $7.47-7.52, organic ~4.5%. Aramids (Kevlar, Nomex) sold Apr 1 2026: ~$1.2B cash + $300M note + $325M Arclin stake. 1-for-3 reverse split June 24 2026 (history restated). Buybacks: $250M ASR + $100M in Q3, $250M planned Q4. PFAS liabilities not quantified in the release; cost sharing with Corteva and Chemours. Net debt ~$1.44B."
+
+market:
+  price: 150.61
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 134
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 3094
+  lease_liabilities: 0
+  cash: 1652
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 117
+  non_operating_assets: 625      # [Fact-based] $300M note and $325M Arclin stake from the Aramids sale
+
+history:
+  - {year: 2022, revenue: 13017, net_income: 5868, dividends: , buybacks_net: , equity_end: , d_and_a: 590, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6614, net_income: 423, dividends: , buybacks_net: , equity_end: , d_and_a: 267, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6719, net_income: 703, dividends: , buybacks_net: , equity_end: , d_and_a: 294, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6849, net_income: -779, dividends: , buybacks_net: , equity_end: , d_and_a: 291, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050  # [Inference] unlevered. 2026 transaction-adjusted FCF ~$1.05-1.1B + ~$0.08B after-tax interest
+                                   # − ~$0.06B stock pay − ~$0.05B for PFAS and legacy costs outside adjusted FCF. Adjusted EPS
+                                   # ~$7.50 × 134M ≈ $1.0B (adds back amortization).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.05                 # [Inference] organic +4-5% (water, healthcare), margin gains, buybacks
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
