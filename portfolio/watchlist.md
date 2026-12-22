@@ -59,6 +59,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BIDU](../industries/internet_platforms/BIDU/research.md) | internet_platforms | neutral | $63.15 | 2026-12-21 | $88.29 | **$52.97** | 19.2% above | 14.0% | 5.8% | -8.0% | EV/OE 8.3x | 2026-12-22 |
 |  | [GDDY](../industries/software/GDDY/research.md) | software | tailwind | $101.27 | 2026-12-21 | $156.00 | **$84.31** | 20.1% above | 16.0% | 843.3% | -110.4% | EV/OE 12.4x | 2026-12-22 |
 |  | [KKR](../industries/asset_managers_brokers/KKR/research.md) | asset_managers_brokers | neutral | $93.78 | 2026-12-22 | $149.70 | **$77.75** | 20.6% above | 15.4% | 15.0% | 3.8% | EV/OE 15.8x | 2026-12-22 |
+|  | [OWL](../industries/asset_managers_brokers/OWL/research.md) | asset_managers_brokers | neutral | $9.53 | 2026-12-22 | $12.15 | **$7.90** | 20.7% above | 17.6% | — | — | EV/OE 18.2x | 2026-12-22 |
 |  | [HRB](../industries/business_services/HRB/research.md) | business_services | neutral | $48.37 | 2026-12-21 | $77.52 | **$39.77** | 21.6% above | 15.4% | 739.0% | — | EV/OE 9.5x | 2026-12-21 |
 |  | [PLAB](../industries/semiconductors/PLAB/research.md) | semiconductors | neutral | $18.91 | 2026-12-22 | $26.96 | **$15.53** | 21.8% above | 11.2% | — | 0.9% | EV/OE 8.1x | 2026-12-22 |
 |  | [AMP](../industries/asset_managers_brokers/AMP/research.md) | asset_managers_brokers | neutral | $472.32 | 2026-12-22 | $687.05 | **$383.45** | 23.2% above | 14.3% | 65.6% | — | EV/OE 11.4x | 2026-12-22 |
