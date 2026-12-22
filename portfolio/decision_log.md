@@ -5415,3 +5415,9 @@ Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026
 ## 2026-12-22 — MRVL — Watch, buy price $61.78
 - Biggest risk: Customer concentration in custom AI chips
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — BAX (Baxter) — Too hard (Duet)
+- Decision: Too hard (leverage). Intrinsic ~$20 vs $25.76 (Dec 21 close); 20%-a-year price ~$0.75; model ~-2.5% a year.
+- Why: debt $8.6B vs ~$13B share value after Hillrom; seven years without growth; FDA warning letter; dividend cut.
+- Method: unlevered owner earnings ~$1.15B, EV/OE 17.8x, growth 4%, exit 12x, MOS 40%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

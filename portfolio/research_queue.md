@@ -371,7 +371,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-32 | ~~ZBH~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy $28.01 vs $102.88, ~2%/yr; intrinsic ~$92 | 2026-12-22 |
 | 90-33 | ~~TSN~~ | food_household | headwind | Duet | done | Done 2026-12-22: Watch (high risk), buy $15.18 vs $62.22, ~0%/yr; intrinsic ~$51; meat cycle | 2026-12-22 |
 | 90-34 | ~~MOH~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $52.38 vs $220.09, ~0%/yr; intrinsic ~$231 on normal EPS ~$15 | 2026-12-22 |
-| 90-35 | BAX | medical_devices | tailwind | Duet | in progress | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
+| 90-35 | ~~BAX~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Too hard (leverage); intrinsic ~$20 vs $25.76; 20%-a-year price ~$0.75 | 2026-12-22 |
 | 90-36 | WST | medical_devices | tailwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-37 | SOLV | medical_devices | tailwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-38 | COO | medical_devices | tailwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |

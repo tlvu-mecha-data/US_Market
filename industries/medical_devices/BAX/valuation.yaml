@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BAX"
+name: "Baxter International Inc."
+industry: "medical_devices"
+type: operating
+status: too_hard
+too_hard_reason: "Debt ($8.6B) is large next to share value (~$13B) after the Hillrom deal; at normal profit the 20%-a-year price is about $0.75 and intrinsic ~$20 is below the price. FDA warning letter and seven years without growth."
+risk: high                 # overpaid for Hillrom (2021, ~$12.5B, mostly debt), big write-downs, sold Kidney Care (2025); FDA warning letter; dividend cut to $0.04/yr; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Baxter Q3 2026 8-K exhibit 99.1 (Oct 29, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Revenue ~$11.2B (2025) vs $11.1B (2018): no growth in 7 years; net losses in 2022, 2024, 2025 (Hillrom write-downs). Kidney Care sold in 2025 (~$3.8B cash, used to repay debt). Q3 2026: sales $2.98B (+5%, organic +5%), adjusted EPS $0.58 (-16%, higher tax rate) [Reference]. 2026 guide raised: organic +3-4%, adjusted EPS $2.05-2.15 [Reference]. Dividend cut to $0.01 a quarter; Q3 bought back $864M of bonds for $600M [Reference]. FDA warning letter listed among quality risks; Novum IQ pump issues [Reference]. Debt $8.6B, cash $2.0B."
+
+market:
+  price: 25.76
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 516
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 844
+  long_term_debt: 7757
+  lease_liabilities: 0
+  cash: 1975
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 11099, net_income: 1546, dividends: 376, buybacks_net: 2194, equity_end: 8230, d_and_a: 771, capex: 659, sbc: , interest_expense: 94, other_adjustments: 0}
+  - {year: 2019, revenue: 11362, net_income: 1001, dividends: 423, buybacks_net: 914, equity_end: 7930, d_and_a: 789, capex: 696, sbc: , interest_expense: 103, other_adjustments: 0}
+  - {year: 2020, revenue: 11673, net_income: 1102, dividends: 473, buybacks_net: 298, equity_end: 8690, d_and_a: 823, capex: 709, sbc: , interest_expense: 137, other_adjustments: 0}
+  - {year: 2021, revenue: 12146, net_income: 1284, dividends: 530, buybacks_net: 413, equity_end: 9100, d_and_a: 890, capex: 743, sbc: , interest_expense: 145, other_adjustments: 0}
+  - {year: 2022, revenue: 10057, net_income: -2433, dividends: 573, buybacks_net: -95, equity_end: 5830, d_and_a: 1403, capex: 679, sbc: , interest_expense: 355, other_adjustments: 0}
+  - {year: 2023, revenue: 10360, net_income: 2656, dividends: 586, buybacks_net: -95, equity_end: 8390, d_and_a: 1263, capex: 692, sbc: , interest_expense: 484, other_adjustments: 0}
+  - {year: 2024, revenue: 10636, net_income: -649, dividends: 590, buybacks_net: -71, equity_end: 6950, d_and_a: 997, capex: 446, sbc: , interest_expense: 223, other_adjustments: 0}
+  - {year: 2025, revenue: 11244, net_income: -957, dividends: 348, buybacks_net: -30, equity_end: 6110, d_and_a: 981, capex: 513, sbc: , interest_expense: 303, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1150   # UNLEVERED [Inference]. 2026 adjusted EPS ~$2.10 x 516m = ~$1.08B; less ~$0.15B after-tax restructuring that recurs;
+                                    # + after-tax interest ~$0.24B; less a little for capex. Cross-check: FCF ~$1.0B + after-tax interest = ~$1.25B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.04
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.20                # dividend almost gone; cash repays debt
+  holding_years: 5
+  exit_ev_oe: 12                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
