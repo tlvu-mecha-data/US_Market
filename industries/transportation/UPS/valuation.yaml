@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "UPS"
+name: "United Parcel Service, Inc."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # parcel volumes shrinking on purpose (largest customer), union labor cost, Amazon/USPS competition; dividend ~87% of adjusted EPS; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; UPS Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $22.9B (+6.7%), GAAP EPS $1.37, adjusted EPS $1.69 (vs $1.74), adjusted operating margin 9.0%; 9M FCF $4.22B. FY2026 outlook raised: revenue ~$92.6B, adjusted operating profit ~$8.75B, adjusted EPS ~$7.28, adjusted FCF ~$6.1B, capex ~$3.0B, dividends ~$5.4B, pension contributions $1.3B. Largest-customer volume cut completed Q2 2026. Transformation costs $1.4-1.6B in 2026 (Driver Choice Program $1.2B); program runs to Q4 2027. $182M goodwill impairment in Supply Chain Solutions (Q3). Cash $6.8B, debt $26.1B (30 Sep 2026)."
+
+market:
+  price: 112.34
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 851
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 957
+  long_term_debt: 25121
+  lease_liabilities: 6000      # used for the after-tax pension and retiree-health deficit [Inference: part of $13.1B other liabilities]
+  cash: 6837
+  short_term_investments: 0
+  operating_cash_needed: 3000
+  minority_interest: 32
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 74094, net_income: 4440, dividends: , buybacks_net: , equity_end: , d_and_a: 2360, capex: , sbc: , interest_expense: 654, other_adjustments: 0}
+  - {year: 2020, revenue: 84628, net_income: 1343, dividends: , buybacks_net: , equity_end: , d_and_a: 2698, capex: , sbc: , interest_expense: 701, other_adjustments: 0}
+  - {year: 2021, revenue: 97287, net_income: 12890, dividends: , buybacks_net: , equity_end: , d_and_a: 2953, capex: , sbc: , interest_expense: 694, other_adjustments: 0}
+  - {year: 2022, revenue: 100338, net_income: 11548, dividends: , buybacks_net: , equity_end: , d_and_a: 3188, capex: , sbc: , interest_expense: 704, other_adjustments: 0}
+  - {year: 2023, revenue: 90958, net_income: 6708, dividends: , buybacks_net: , equity_end: , d_and_a: 3366, capex: , sbc: , interest_expense: 785, other_adjustments: 0}
+  - {year: 2024, revenue: 91070, net_income: 5782, dividends: , buybacks_net: , equity_end: , d_and_a: 3609, capex: , sbc: , interest_expense: 866, other_adjustments: 0}
+  - {year: 2025, revenue: 88661, net_income: 5572, dividends: , buybacks_net: , equity_end: , d_and_a: 3746, capex: , sbc: , interest_expense: 1017, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 6500  # [Inference] unlevered: adjusted EPS ~$7.28 x 851M = ~$6.2B, less ~$0.4B after-tax recurring transformation
+                                   # costs, plus ~$0.8B after-tax interest; capex ~$3.0B below D&A ~$3.8B. FY2026 adjusted FCF ~$6.1B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.23
+  growth_1_5: 0.04                 # [Inference] cost savings (~$3B in 2026) and B2B/health-care growth vs shrinking low-margin volume
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

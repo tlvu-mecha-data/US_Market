@@ -3496,3 +3496,7 @@ Format:
   TRANZACT, softening insurance prices; 20x EV/OE.
 - Method: EV/owner earnings ~$1.9B, growth 6%, 90% returned, exit 18x, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — UPS (United Parcel Service) — Watch at $41.90 (Duet)
+- Price $112.34 (Webull close 2026-12-21). FY2026 outlook: adjusted EPS ~$7.28, adjusted FCF ~$6.1B, dividends ~$5.4B (Q3 8-K). EPS down from $13.20 (2022); fails 20c; debt $26.1B plus pension.
+- Owner earnings ~$6.5B unlevered; EV ~$124B = 19.1x; growth 4%/3%, exit 14x, MOS 30%: intrinsic $75.90, buy price $41.90, ~3.3%/yr. Research: `industries/transportation/UPS/`.
