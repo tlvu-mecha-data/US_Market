@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "FSV"
+name: "FirstService Corporation"
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Toronto-based; North America's largest manager of condo and homeowner associations
+                           # (FirstService Residential) plus home-service brands (Paul Davis, First Onsite restoration,
+                           # California Closets, CertaPro painters, roofing); grows by buying small firms
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, foreign real estate). Revenue $3.25B (2021), 3.75B, 4.33B, 5.22B, 5.50B (2025). Operating profit $214M (2021) to $338M (2025). Cash from operations $167M (2021), 106M, 280M, 286M, 446M (2025); capex $58-128M. Debt $1.55B, cash $161M. Managers of the subsidiaries own minority stakes ($542M on the balance sheet, ~$46M of 2025 profit), counted here like debt. Dividend $1.10 in 2025."
+
+market:
+  price: 152.73
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 45.8
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 13
+  long_term_debt: 1541
+  lease_liabilities: 0
+  cash: 161
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 542
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 3249, net_income: 135, dividends: 31, buybacks_net: -22, d_and_a: 99, capex: 58, sbc: , interest_expense: 15, other_adjustments: 0}
+  - {year: 2022, revenue: 3746, net_income: 121, dividends: 35, buybacks_net: -12, d_and_a: 110, capex: 78, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2023, revenue: 4335, net_income: 100, dividends: 39, buybacks_net: -34, d_and_a: 128, capex: 93, sbc: , interest_expense: 50, other_adjustments: 0}
+  - {year: 2024, revenue: 5217, net_income: 134, dividends: 44, buybacks_net: -58, d_and_a: 165, capex: 113, sbc: , interest_expense: 77, other_adjustments: 0}
+  - {year: 2025, revenue: 5498, net_income: 145, dividends: 49, buybacks_net: -62, d_and_a: 185, capex: 128, sbc: , interest_expense: 73, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 330 # UNLEVERED, all owners incl. subsidiary minorities. Cash from operations + after-tax interest
+                                  # − capex, without working-capital swings: ~$290M (2024), ~$330M (2025) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.09               # [Inference] ~6% organic plus small acquisitions (revenue +14%/yr 2021-25)
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 20                 # [Guess] steady service compounder
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

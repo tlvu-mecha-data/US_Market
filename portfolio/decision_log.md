@@ -9862,3 +9862,7 @@ Volaris: Mexican low-cost airline; ~$0.95B; reported losses (Webull). Too hard: 
 
 ## 2026-12-22 — VZLA — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
 Vizsla Silver: silver developer in Mexico, no production; ~$1.15B. Too hard: no revenue. Market value from Webull snapshot, Dec 22, 2026.
+## 2026-12-22 — FSV (FirstService) — Watch, buy price $53.94 (Duet)
+- Price $152.73 (Webull 2026-12-22). Property-management compounder, ~27x owner earnings. Expected ~4%/yr.
+- Main risk: paying too much for acquisitions while margins stay thin.
+- Write-up: industries/real_estate/FSV/.
