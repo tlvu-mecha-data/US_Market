@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AEP"
+name: "American Electric Power Company, Inc."
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # regulated in 11 states; $100B five-year capex (rate base +13%/yr) funded with debt and new equity; data-center load concentration
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; AEP Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Nov 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $2.18, operating EPS $2.23 (vs $1.80). 2026 operating EPS at or above the top of $6.25-6.55; 2027 $6.75-7.05; 2028 $7.40-7.70. Long-term operating EPS growth 9-11% a year 2027-2031 (>10% CAGR from $6.30). Capital plan $100B over five years to 2031; rate base +13%/yr to $162B. 15 GW of new load commitments signed in Q3; contracted load to 84 GW by 2031. Equity needs not stated in the release."
+
+market:
+  price: 124.05
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 545
+
+history:
+  - {year: 2019, revenue: 15561, net_income: 1921, dividends: 1341, buybacks_net: , equity_end: 19675, d_and_a: 2515, capex: }
+  - {year: 2020, revenue: 14919, net_income: 2200, dividends: 1412, buybacks_net: , equity_end: 20596, d_and_a: 2683, capex: }
+  - {year: 2021, revenue: 16792, net_income: 2488, dividends: 1505, buybacks_net: , equity_end: 22477, d_and_a: 2826, capex: }
+  - {year: 2022, revenue: 19640, net_income: 2307, dividends: 1628, buybacks_net: , equity_end: 23939, d_and_a: 3203, capex: }
+  - {year: 2023, revenue: 18982, net_income: 2208, dividends: 1779, buybacks_net: , equity_end: 25289, d_and_a: 3090, capex: }
+  - {year: 2024, revenue: 19721, net_income: 2967, dividends: 1923, buybacks_net: , equity_end: 26982, d_and_a: 3290, capex: }
+  - {year: 2025, revenue: 21876, net_income: 3580, dividends: 2034, buybacks_net: , equity_end: 31176, d_and_a: 3380, capex: }
+
+financial:
+  bvps: 60.33               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.11     # [Inference] 2026 operating EPS ~$6.55 / start-2026 BVPS ~$57.6 = 11.4%; GAAP ROE 9-13% 2021-25
+  retention: 0.42           # [Fact-based] dividend ~$3.80 vs EPS ~$6.55
+  eps_normalized: 6.55      # [Fact] top of 2026 operating guidance range (release says at or above it)
+  growth_1_5: 0.095         # [Fact] company target 9-11% a year 2027-31; trimmed for dilution risk
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.0              # [Inference] ~16-17x year-5 EPS; trades ~2.06x book, ~19x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

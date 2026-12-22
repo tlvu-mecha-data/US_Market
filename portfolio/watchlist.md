@@ -321,6 +321,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RSG](../industries/business_services/RSG/research.md) | business_services | neutral | $240.87 | 2026-12-17 | $147.88 | **$100.85** | 138.8% above | 3.7% | 17.6% | 36.6% | EV/OE 28.3x | 2026-12-21 |
 |  | [EGP](../industries/real_estate/EGP/research.md) | real_estate | neutral | $196.61 | 2026-12-21 | $122.84 | **$82.28** | 138.9% above | 2.7% | 10.2% | 8.4% | EV/OE 26.0x | 2026-12-21 |
 |  | [NVEC](../industries/semiconductors/NVEC/research.md) | semiconductors | tailwind | $83.12 | 2026-12-18 | $49.65 | **$34.75** | 139.2% above | 0.5% | 25.7% | — | EV/OE 25.8x | 2026-12-18 |
+|  | [AEP](../industries/utilities/AEP/research.md) | utilities | tailwind | $124.05 | 2026-12-21 | $73.92 | **$51.74** | 139.7% above | 7.2% | 11.3% | 35.2% | P/B 2.06x | 2026-12-22 |
 |  | [VST](../industries/utilities/VST/research.md) | utilities | tailwind | $148.67 | 2026-12-21 | $145.39 | **$61.94** | 140.0% above | 7.1% | — | 6.5% | EV/OE 15.1x | 2026-12-22 |
 |  | [PEP](../industries/beverages/PEP/research.md) | beverages | neutral | $136.47 | 2026-12-17 | $87.32 | **$56.76** | 140.4% above | 6.1% | 52.5% | 18.4% | EV/OE 22.1x | 2026-12-18 |
 |  | [FN](../industries/tech_hardware/FN/research.md) | tech_hardware | neutral | $393.01 | 2026-12-17 | $271.60 | **$162.96** | 141.2% above | -0.2% | 20.2% | 34.8% | EV/OE 36.3x | 2026-12-18 |

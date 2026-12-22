@@ -3895,3 +3895,7 @@ Format:
   ~$6.7B TTM); ~89% owned by Grupo Mexico; Peru permit and political risk.
 - Method: EV/owner earnings ~$3.25B mid-cycle; EV $128B = 39x; growth 4%, exit 15x, MOS 40% (high risk). Webull FY2018-25.
 - Review on: FY2026 results (late Jan 2027).
+
+## 2026-12-22 — AEP (American Electric Power) — Watch at $51.74 (Duet)
+- Price $124.05 (Webull close 2026-12-21), 2.06x book. 2026 operating EPS at or above $6.55; 2027 $6.75-7.05; 9-11% growth to 2031 on a $100B capital plan (Q3 8-K). ROE ~11%; debt $49B.
+- P/B-ROE: BVPS $60.33, ROE 11%, growth 9.5%/5%, exit 2.0x, MOS 30%: intrinsic $73.92, buy price $51.74, ~7%/yr. Research: `industries/utilities/AEP/`.
