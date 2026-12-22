@@ -2737,3 +2737,15 @@ Format:
   FY2019-25 + Q3 2026 8-K.
 - Review on: FY2026 results (Feb 2027), federal awards; buy below ~$36.
 - Plain-English doc: https://claude.ai/artifact/RynoKyXcqt6FmoLy5jDt2Z
+
+## 2026-12-22 — RHI (Robert Half) — Watch at $22.85 (Duet)
+
+- Decision: Watch. Buy price $22.85 (intrinsic $38.09 on normalized earnings less 40%; 20%-a-year price $24.76). Price $35.39
+  (2026-12-21); ~9.7%/yr expected only if profit recovers to the normalized ~$280M (TTM ~$125M).
+- Why: specialized staffing + Protiviti; no debt, ROE ~50% at the 2021-22 peak, staffing back to growth in Q3 2026. But revenue
+  $7.24B -> $5.38B (2022-25), net income $658M -> $133M; dividend (~$240M/yr, 6.7% yield) about 2x profit, cash $538M -> $321M;
+  AI risk to junior accounting/IT temps; 20c fails (EPS $3.90 -> $1.33).
+- Method: EV/owner earnings normalized over the cycle ~$280M; EV $3.40B = 12.2x; growth 2% then 3%, 95% paid out, exit 12x, MOS 40%.
+  Webull FY2018-25 + Q3 2026 release.
+- Review on: Q4 2026 results (Jan 2027): revenue trend, dividend; buy below ~$23-25.
+- Plain-English doc: https://claude.ai/artifact/4GqehCg4yS6oiZiat3ngo7

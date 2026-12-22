@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RHI"
+name: "Robert Half Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cyclical staffing (revenue -26% 2022-25), AI may shrink demand for junior accounting/IT temps; dividend > earnings; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results from Robert Half's release (Oct 22, 2026, PR Newswire via Morningstar). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $1.359B (+0.4%; -0.2% adjusted), net income $49.9M, EPS $0.49 (vs $0.43); contract talent $758.8M (+1.7%), permanent placement $116.9M (+6.2%), Protiviti $483.5M (-2.9%). First staffing growth since 2022 (CEO). 9M 2026: revenue $3.996B, net income $90M, EPS $0.90; dividends paid $179.8M (about 2x profit); buybacks $6.8M. Cash $321.3M, no debt (30 Sep 2026); cash was $537.6M end-2024."
+
+market:
+  price: 35.39             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 101.0  # 2025 diluted average 100.3M; 102.35M shares listed incl. unvested restricted stock
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # office leases left out: rent is inside owner earnings. TODO: amount from the 10-K
+  cash: 321
+  short_term_investments: 0
+  operating_cash_needed: 150   # payroll float for ~$3B of contract talent wages [Inference]
+  minority_interest: 0
+  non_operating_assets: 0      # deferred-comp trust assets (~$0.6B in other current assets) are matched by liabilities; left out
+
+history:
+  - {year: 2019, revenue: 6074, net_income: 454, dividends: 146, buybacks_net: 278, equity_end: 1144, d_and_a: 66, capex: 59, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5109, net_income: 306, dividends: 156, buybacks_net: 159, equity_end: 1205, d_and_a: 64, capex: 33, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6461, net_income: 599, dividends: 171, buybacks_net: 288, equity_end: 1381, d_and_a: 54, capex: 37, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 7238, net_income: 658, dividends: 189, buybacks_net: 320, equity_end: 1569, d_and_a: 49, capex: 61, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 6393, net_income: 411, dividends: 206, buybacks_net: 255, equity_end: 1588, d_and_a: 54, capex: 46, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 5796, net_income: 252, dividends: 220, buybacks_net: 276, equity_end: 1378, d_and_a: 53, capex: 56, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5379, net_income: 133, dividends: 238, buybacks_net: 92, equity_end: 1276, d_and_a: 52, capex: 53, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 280   # NORMALIZED OVER THE CYCLE, after stock pay. Net income 2018-25 averaged ~$405M (peak $658M 2022, low $133M 2025;
+                                   # TTM ~$125M). Revenue mid-cycle ~$6.0B x ~4.7% net margin = ~$280M, below the 2018-23 run-rate because
+                                   # AI and weaker small-business hiring may lower the ceiling. Capex ~ D&A. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.02                 # [Inference] from the normalized base; recovery from today's trough is not counted on top
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact-based] dividends + buybacks > 100% of profit every year 2019-25
+  holding_years: 5
+  exit_ev_oe: 12                   # [Inference] cyclical staffing on normalized earnings
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
