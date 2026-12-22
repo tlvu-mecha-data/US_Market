@@ -853,6 +853,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HLF](../industries/food_household/HLF/research.md) | food_household | headwind | $18.27 | 2026-12-21 | $17.42 | **$6.94** | 163.4% above | 8.3% | — | -9.4% | EV/OE 9.3x | 2026-12-22 |
 |  | [RUSHA](../industries/retail/RUSHA/research.md) | retail | neutral | $43.15 | 2026-12-21 | $33.20 | **$16.38** | 163.5% above | -1.0% | 18.9% | 16.9% | EV/OE 18.3x | 2026-12-22 |
 |  | [FCN](../industries/business_services/FCN/research.md) | business_services | neutral | $206.66 | 2026-12-21 | $118.84 | **$78.37** | 163.7% above | 0.7% | 14.8% | 8.2% | EV/OE 24.6x | 2026-12-21 |
+|  | [UGP](../industries/energy/UGP/research.md) | energy | neutral | $5.67 | 2026-12-19 | $5.12 | **$2.15** | 163.9% above | 4.6% | 14.4% | 13.2% | EV/OE 14.5x | 2026-12-22 |
 |  | [ADC](../industries/real_estate/ADC/research.md) | real_estate | neutral | $71.95 | 2026-12-19 | $56.80 | **$27.25** | 164.0% above | 5.5% | 3.6% | — | EV/OE 18.9x | 2026-12-22 |
 |  | [SNDK](../industries/tech_hardware/SNDK/research.md) | tech_hardware | neutral | $91.85 | 2026-12-21 | $67.63 | **$34.75** | 164.3% above | -5.9% | 124.9% | — | EV/OE 26.8x | 2026-12-22 |
 |  | [BWXT](../industries/aerospace_defense/BWXT/research.md) | aerospace_defense | tailwind | $133.09 | 2026-12-17 | $71.88 | **$50.32** | 164.5% above | 0.8% | 36.1% | 7.6% | EV/OE 34.8x | 2026-12-18 |
@@ -1176,6 +1177,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SJM](../industries/food_household/SJM/research.md) | food_household | neutral | $124.48 | 2026-12-21 | $89.96 | **$29.39** | 323.5% above | 2.2% | -0.2% | — | EV/OE 15.2x | 2026-12-22 |
 |  | [CEG](../industries/utilities/CEG/research.md) | utilities | tailwind | $268.03 | 2026-12-17 | $104.76 | **$62.86** | 326.4% above | -5.5% | 12.8% | 66.3% | P/B 2.88x | 2026-12-18 |
 |  | [BRX](../industries/real_estate/BRX/research.md) | real_estate | neutral | $29.42 | 2026-12-19 | $17.63 | **$6.86** | 328.7% above | 3.4% | 11.6% | — | EV/OE 20.3x | 2026-12-22 |
+|  | [SGC](../industries/apparel_luxury/SGC/research.md) | apparel_luxury | neutral | $13.78 | 2026-12-21 | $9.10 | **$3.16** | 336.0% above | -1.8% | 3.1% | -195.4% | EV/OE 17.2x | 2026-12-22 |
 |  | [SN](../industries/building_construction/SN/research.md) | building_construction | neutral | $253.36 | 2026-12-21 | $118.59 | **$58.10** | 336.1% above | -10.9% | — | 37.0% | EV/OE 45.8x | 2026-12-22 |
 |  | [VSAT](../industries/telecom_cable/VSAT/research.md) | telecom_cable | neutral | $64.20 | 2026-12-21 | $57.39 | **$14.70** | 336.7% above | 2.6% | — | — | EV/OE 16.5x | 2026-12-22 |
 |  | [VVV](../industries/retail/VVV/research.md) | retail | neutral | $37.76 | 2026-12-21 | $25.00 | **$8.62** | 338.1% above | 1.5% | 78.6% | — | EV/OE 23.7x | 2026-12-22 |
