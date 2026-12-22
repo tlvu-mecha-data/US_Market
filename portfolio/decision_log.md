@@ -7165,3 +7165,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — LEU — Too hard (unpredictable): uranium enrichment reseller and plant build; depends on Russian-supply waivers and government funding
 - No deep dive (Duet mid/small cap lane).
+
+## 2026-12-22 — SLG (SL Green Realty) — Too hard (Duet)
+- Price $51.20 (Webull close 2026-12-19), TTM EPS -$2.06, book $52.20/share. Operating cash flow per share fell from $8.09 (2020) to $1.17 (2025).
+- Value sits mostly in joint ventures with debt we can't see; Manhattan office outlook too uncertain. Write-up: industries/real_estate/SLG/.
