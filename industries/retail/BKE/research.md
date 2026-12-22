@@ -87,3 +87,6 @@ year.
 - TODO: need the 10-K (fiscal 2025) itself: store count by mall vs outdoor centre, private-label share, risk factors.
 - TODO: need the 2026 proxy: insider holdings, CEO succession, pay.
 - TODO: check whether the 52-week fall (high $56, now ~$40) was caused by anything other than slower comps.
+
+## Filing check (2026-12-22)
+- Already checked against the FY2025 results 8-K (Mar 13 2026) in the original write-up. Starting figure: operating income, so stock pay is inside and interest earned on the $332M of cash and investments is not double counted; no debt; diluted shares 51.04M. **Buy price holds at $34.88.**

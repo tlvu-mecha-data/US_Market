@@ -10654,3 +10654,6 @@ Checked against the Q2 FY2027 results (8-K): $298M of leases added. Buy price $3
 
 ## 2026-12-22 — EFOR — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
 Checked against the Q3 2026 results: figures match. Buy price $18.19 → $18.19.
+
+## 2026-12-22 — HVT, BKE — filing check (Duet)
+HVT: diluted shares 17.4M -> 16.3M (Q3 2026 net income / diluted EPS, after buybacks); buy $18.26 -> $19.49 (~16%/yr at $21.61). BKE: holds at $34.88.

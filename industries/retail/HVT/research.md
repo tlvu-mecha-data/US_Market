@@ -1,6 +1,6 @@
 # Haverty Furniture Companies, Inc. (HVT): research
 
-Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$18.26** (price $21.61)
+Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$19.49** (price $21.61)
 
 ## 1. The business
 - [Reference] About 130 mid-to-upper-priced furniture stores in the US South and Midwest, selling its own Havertys-branded furniture, with its own delivery network. Founded 1885; the Haverty family controls the voting Class A shares.
@@ -28,13 +28,17 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 ## 4. Valuation
 - Owner earnings (unlevered, mid-cycle) ~$32M [Inference]: operating profit ~$40M × 0.75 after tax + D&A ~$24M − capex ~$22M.
 - Price $21.61 (Dec 21 close) × 17.4M = ~$376M; EV ~$286M after surplus cash = ~9x mid-cycle owner earnings.
-- Tool: intrinsic ~$28.62; 35% margin of safety → $18.60; 20%-a-year price $18.26 → **buy price $18.26**. Expected return at today's price ~13-14% a year, including a ~6% dividend. See `valuation.md`.
+- Tool: intrinsic ~$28.62; 35% margin of safety → $18.60; 20%-a-year price $19.49 → **buy price $19.49**. Expected return at today's price ~13-14% a year, including a ~6% dividend. See `valuation.md`.
 
 ## 5. Risks
 - Home sales stay low for longer; dividend (~$1.32) is above trough earnings (~$1.15-1.40 a share). [Inference]
 - Family control of the voting shares. [Reference]
 
 ## 6. Verdict
-**Watch, buy price $18.26.** Debt-free, cash-rich and paying out its profit; about 16% above the buy price at a trough in furniture demand.
+**Watch, buy price $19.49.** Debt-free, cash-rich and paying out its profit; about 16% above the buy price at a trough in furniture demand.
 
 Revisit if: price near $18, or operating profit back above ~$50M.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 2026 results (8-K exhibit 99.1, Nov 2026): sales $203.2M (+4.5%, comparable +4.1%), operating income $7.6M (9M $19.1M), net interest income $1.0M, net income $6.3M, diluted EPS $0.39; 9M stock pay $7.8M (inside operating income), D&A $18.4M, capex $23.0M; cash $120.3M, no debt, leases $233.6M (rent inside operating profit); 723K shares bought back for $16.6M in 2026; 2026 capex ~$34M.
+- Starting figure: operating profit, so neither stock pay nor interest on cash is double counted. Change: diluted shares cut from 17.4M (Webull) to 16.3M (net income / diluted EPS). **Buy price changed from $18.26 to $19.49** (intrinsic $30.55; ~16%/yr at $21.61).
