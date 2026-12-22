@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ZUMZ"
+name: "Zumiez Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # mall-based teen retailer; profit collapsed from $158M (FY2022) to ~$14M; losses abroad (Europe, Australia) [Reference]
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to Q3 FY2027 (31 Oct 2026), balance sheets, price, news. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Skate/surf and streetwear clothing, shoes and hardgoods for teens and young adults, ~700 stores in the US, Canada, Europe (Blue Tomato) and Australia (Fast Times) [Reference]. No debt; cash plus short-term investments $85M at 31 Oct 2026 (seasonal low; $161M at 31 Jan 2026) [Fact, Webull]. Shares cut from 25.8M (FY2020) to 15.3M by buybacks [Fact, Webull]. FY2024 includes a ~$44M goodwill write-off [Fact, Webull unusual items]. Shares fell ~14% on 4 Dec 2026 after Q3 results [Reference: Benzinga]."
+
+market:
+  price: 11.25             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 15.27  # shares out 31 Oct 2026 (Q3 diluted average 14.86M) [Fact, Webull]
+
+balance_sheet:
+  period: "31 Oct 2026; cash set to the average of 31 Jan 2026 ($161M) and 31 Oct 2026 ($85M), seasonal"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 123
+  short_term_investments: 0
+  operating_cash_needed: 40   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 990.7, net_income: 76.2, dividends: 0, buybacks_net: 9.5, equity_end: 552.6, d_and_a: 24.1, capex: 9.1, sbc: , interest_expense: 0, other_adjustments: 1.4}
+  - {year: 2022, revenue: 1183.9, net_income: 119.3, dividends: 0, buybacks_net: 190.8, equity_end: 468.3, d_and_a: 22.9, capex: 15.7, sbc: , interest_expense: 0, other_adjustments: 0.1}
+  - {year: 2023, revenue: 958.4, net_income: 21.0, dividends: 0, buybacks_net: 86.7, equity_end: 407.3, d_and_a: 21.6, capex: 25.6, sbc: , interest_expense: 0, other_adjustments: 2.1}
+  - {year: 2024, revenue: 875.5, net_income: -62.6, dividends: 0, buybacks_net: -0.7, equity_end: 353.2, d_and_a: 22.8, capex: 20.4, sbc: , interest_expense: 0, other_adjustments: 44.0}
+  - {year: 2025, revenue: 889.2, net_income: -1.7, dividends: 0, buybacks_net: 24.6, equity_end: 329.0, d_and_a: 22.2, capex: 15.0, sbc: , interest_expense: 0, other_adjustments: 1.5}
+  - {year: 2026, revenue: 929.1, net_income: 13.4, dividends: 0, buybacks_net: 37.3, equity_end: 324.3, d_and_a: 21.1, capex: 11.1, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 18    # UNLEVERED [Inference]. Operating profit ~$18M (FY2026 $17M, TTM $14M; FY2020-22 $86-158M boom years
+                                   # not expected back) x 0.72 after tax = ~$13M; D&A ~$21M - upkeep capex ~$16M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.0                  # [Inference]
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

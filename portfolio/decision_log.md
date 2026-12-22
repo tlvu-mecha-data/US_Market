@@ -8209,3 +8209,10 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 ## 2026-12-22 — EGO — Too hard; gold miner, net losses 2021-22, profit rides the gold price ($29.05); no deep dive
 ## 2026-12-22 — SSL — Too hard; Sasol lost ZAR 44B in FY2024 after write-downs; oil, chemicals and rand swings ($11.14 ADS); no deep dive
 - Same rule as other commodity producers with losses in recent years (Duet mid/small cap lane, foreign list).
+
+
+## 2026-12-22 — ZUMZ: Watch at $10.33
+
+- Decision: **Watch**, buy price $10.33 (intrinsic $17.22 after 40% MOS; 20%/yr price $11.57). Price $11.25 (Dec 21 close), ~22%/yr expected if profit holds, ~9% above buy price.
+- Why: teen mall retailer; profit down from $158M to ~$14-17M; no debt, ~$85-161M cash; shares cut 40% by buybacks.
+- Plain-English doc: pending (Claude Docs daily limit).
