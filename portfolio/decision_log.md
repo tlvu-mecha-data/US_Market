@@ -11758,3 +11758,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 
 ## 2026-12-22 — FIBK, HTH, BKU — filing checks: buy prices unchanged (Duet)
 - First Interstate: EPS +14%, sold branches, big buybacks. Hilltop: nine-month EPS down 12% on weaker mortgage gains. BankUnited: EPS +6%, $209m buybacks; bond losses widened. Prices: Webull close 2026-12-22.
+
+## 2026-12-22 — ATEX — second look, stays Too hard (Duet)
+
+- Anterix: TTM GAAP earnings $0.38 a share but the price is ~280x sales; profit comes from one-off spectrum sale gains, not from a steady business. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.

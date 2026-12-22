@@ -1359,7 +1359,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M104 | ~~STGW~~ | media_entertainment | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Stagwell: TTM GAAP earnings $0.04 a share vs price $10.73 (P/E ~290) with heavy acquisition debt. Profits too thin to value. Stays Too hard. | 2026-12-22 |
 | M105 | ~~PENG~~ | semiconductors | see industry | Duet | done | Watch, buy $8.71 vs $38.95 (~-4%/yr) | 2026-12-22 |
 | M106 | ~~BHE~~ | tech_hardware | see industry | Duet | done | Watch, buy $16.08 vs $59.40 (~-9%/yr) | 2026-12-22 |
-| M107 | ~~ATEX~~ | telecom_cable | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M107 | ~~ATEX~~ | telecom_cable | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Anterix: TTM GAAP earnings $0.38 a share but the price is ~280x sales; profit comes from one-off spectrum sale gains, not from a steady business. No owner earnings to value. Stays Too hard. | 2026-12-22 |
 | M108 | ~~NLST~~ | semiconductors | see industry | Duet | done | Too hard: unpredictable cash flow | 2026-12-22 |
 | M109 | ~~NCNO~~ | software | see industry | Duet | done | Second look 2026-12-22: Watch, buy $2.90 vs $17.83 (~-9%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M110 | ~~UCTT~~ | semiconductors | see industry | Duet | done | Watch, buy $4.45 vs $36.73 (~-6%/yr) | 2026-12-22 |
