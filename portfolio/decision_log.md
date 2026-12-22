@@ -9258,3 +9258,7 @@ Planet Labs (fleet of small Earth-imaging satellites selling daily imagery and d
 - Decision: **Too hard** (unpredictable). Price $2.15 (Dec 21 close). Reference buy price $0.85.
 - Why: four loss years before 2025; profit now depends on Canadian cannabis prices and rules; heavy share issuance.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — BFS (Saul Centers) — Watch, buy price $8.23 (Duet)
+- Price $27.56 (Webull 2026-12-22). DC shopping-center REIT; value ~$13.71; debt makes the 20% price negative. Expected ~4%/yr.
+- Main risk: refinancing debt at higher rates while new apartments fill slowly.
+- Write-up: industries/real_estate/BFS/.
