@@ -5336,3 +5336,7 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 ## 2026-12-22 — IMKTA (Ingles Markets) — Watch at $35.08 (Duet mid/small lane)
 - Price $70.90 (close 2026-12-21); ~4%/yr. Operating income down from $377m (FY2022) to $133m; owns its stores (book $89.57/share). EV ~13x owner earnings ~$110m. Fails 20c.
+
+## 2026-12-22 — SHOP — Watch, buy price $39.45
+- Biggest risk: Price assumes years of fast growth
+- Write-up: see the company folder (Duet tech lane).

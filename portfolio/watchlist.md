@@ -763,6 +763,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BRX](../industries/real_estate/BRX/research.md) | real_estate | neutral | $29.42 | 2026-12-19 | $17.63 | **$6.86** | 328.7% above | 3.4% | 11.6% | — | EV/OE 20.3x | 2026-12-22 |
 |  | [VVV](../industries/retail/VVV/research.md) | retail | neutral | $37.76 | 2026-12-21 | $25.00 | **$8.62** | 338.1% above | 1.5% | 78.6% | — | EV/OE 23.7x | 2026-12-22 |
 |  | [VSXY](../industries/retail/VSXY/research.md) | retail | neutral | $77.94 | 2026-12-21 | $46.56 | **$17.76** | 338.9% above | -5.7% | 60.2% | — | EV/OE 21.3x | 2026-12-22 |
+|  | [SHOP](../industries/software/SHOP/research.md) | software | tailwind | $173.65 | 2026-12-21 | $56.36 | **$39.45** | 340.2% above | -10.2% | 1.5% | -49.6% | EV/OE 118.4x | 2026-12-22 |
 |  | [FIX](../industries/building_construction/FIX/research.md) | building_construction | tailwind | $1,209.93 | 2026-12-17 | $417.53 | **$273.80** | 341.9% above | -15.8% | 36.9% | 79.8% | EV/OE 58.4x | 2026-12-18 |
 |  | [TMDX](../industries/medical_devices/TMDX/research.md) | medical_devices | tailwind | $95.54 | 2026-12-21 | $37.71 | **$21.43** | 345.8% above | -5.7% | — | — | EV/OE 54.0x | 2026-12-22 |
 |  | [ANET](../industries/tech_hardware/ANET/research.md) | tech_hardware | neutral | $219.67 | 2026-12-17 | $69.83 | **$48.88** | 349.4% above | -13.2% | 35.3% | 50.0% | EV/OE 84.6x | 2026-12-18 |

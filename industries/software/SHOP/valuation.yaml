@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SHOP"
+name: "Shopify Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull close 2026-12-21"
+notes: "Net income swings with gains and losses on stakes in other companies: EPS 2021-25 $2.29, -2.73, 0.10, 1.55, 0.94; TTM $1.64. TTM revenue 14,167, TTM operating profit 2,069. 2025: operating cash 2,033, capex 26. Q3 2026: cash and short-term investments 4,727, long-term investments 5,973, no debt, equity 12,749, 1,286m shares."
+
+market:
+  price: 173.65
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1286
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1868
+  short_term_investments: 2859
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 5973
+
+history:
+  - {year: 2021, revenue: 4612, net_income: 2915, dividends: 0, buybacks_net: -1650, equity_end: 12183, d_and_a: 66, capex: 51, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5600, net_income: -3460, dividends: 0, buybacks_net: -18, equity_end: 8205, d_and_a: 91, capex: 50, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7059, net_income: 132, dividends: 0, buybacks_net: -60, equity_end: 9059, d_and_a: 70, capex: 39, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 8879, net_income: 2019, dividends: 0, buybacks_net: -61, equity_end: 11562, d_and_a: 36, capex: 19, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 11559, net_income: 1231, dividends: 0, buybacks_net: -232, equity_end: 13433, d_and_a: 31, capex: 26, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1800
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
