@@ -39,6 +39,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | tailwind | $113.44 | 2026-12-22 | $176.68 | **$106.01** | 7.0% above | 19.1% | -5.0% | — | EV/OE 25.1x | 2026-12-22 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $52.24 | 2026-12-21 | $88.15 | **$48.69** | 7.3% above | 17.8% | 4.9% | 17.7% | EV/OE 7.5x | 2026-12-22 |
 |  | [VLGEA](../industries/retail/VLGEA/research.md) | retail | neutral | $34.71 | 2026-12-21 | $51.85 | **$32.25** | 7.6% above | 17.2% | 11.4% | 24.3% | EV/OE 8.2x | 2026-12-22 |
+|  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.51 | 2026-12-22 | $2.34 | **$1.40** | 7.9% above | 73.4% | — | — | EV/OE 2.0x | 2026-12-22 |
 |  | [OPRA](../industries/software/OPRA/research.md) | software | neutral | $14.45 | 2026-12-22 | $23.65 | **$13.38** | 8.0% above | 17.4% | — | — | EV/OE 10.0x | 2026-12-22 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.20 | 2026-12-22 | $14.18 | **$8.51** | 8.1% above | 16.2% | — | — | EV/OE 8.9x | 2026-12-22 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.60 | 2026-12-21 | $29.58 | **$18.09** | 8.4% above | 17.5% | 17.8% | 10.3% | EV/OE 9.1x | 2026-12-21 |
@@ -950,6 +951,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ZBRA](../industries/tech_hardware/ZBRA/research.md) | tech_hardware | neutral | $327.53 | 2026-12-21 | $201.87 | **$112.56** | 191.0% above | -0.2% | 13.9% | -34.3% | EV/OE 25.7x | 2026-12-22 |
 |  | [RBC](../industries/industrial_machinery/RBC/research.md) | industrial_machinery | tailwind | $529.38 | 2026-12-19 | $267.72 | **$181.79** | 191.2% above | -2.8% | 7.2% | 11.0% | EV/OE 39.7x | 2026-12-22 |
 |  | [USFD](../industries/business_services/USFD/research.md) | business_services | neutral | $109.36 | 2026-12-21 | $77.70 | **$37.48** | 191.8% above | 2.2% | 9.0% | — | EV/OE 27.3x | 2026-12-22 |
+|  | [EMBJ](../industries/aerospace_defense/EMBJ/research.md) | aerospace_defense | tailwind | $19.72 | 2026-12-19 | $10.64 | **$6.76** | 191.8% above | -1.8% | 12.1% | 43.2% | EV/OE 38.2x | 2026-12-22 |
 |  | [GPI](../industries/retail/GPI/research.md) | retail | neutral | $262.55 | 2026-12-21 | $361.85 | **$89.85** | 192.2% above | 9.4% | 27.1% | 2.7% | EV/OE 12.0x | 2026-12-22 |
 |  | [MOG-A](../industries/industrial_machinery/MOG-A/research.md) | industrial_machinery | tailwind | $339.58 | 2026-12-19 | $191.02 | **$116.14** | 192.4% above | -1.4% | 14.1% | 39.3% | EV/OE 31.0x | 2026-12-22 |
 |  | [KNF](../industries/materials/KNF/research.md) | materials | neutral | $51.56 | 2026-12-19 | $46.71 | **$17.63** | 192.5% above | 5.5% | 13.0% | 4.3% | EV/OE 17.6x | 2026-12-22 |
