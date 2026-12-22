@@ -579,8 +579,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-11 | ~~STT~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $88.64 (intrinsic $133; price $155.83, 1.65x common book, ~5.7%/yr). Custodian + SPDR; ROE ~10%, retained test 7-8c fails | 2026-12-22 |
 | 82-12 | ~~FITB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $27.18 (intrinsic $54; price $46.69, 2.1x tangible book $22.01, ~6.3%/yr). Comerica deal (shares +37%), adj ROTCE 20.6%, retained test fails | 2026-12-22 |
 | 82-13 | ~~AMP~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $383.45 (intrinsic $687; price $472.32, 11.4x normal earnings ~$3.7B, ~14.3%/yr). Shares 184M->98M since 2015; market-linked profit | 2026-12-22 |
-| 82-14 | CBRE | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: CBRE, real estate services, $39B | 2026-12-22 |
-| 82-15 | CCI | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Crown Castle, tower REIT, $38B | 2026-12-22 |
+| 82-14 | ~~CBRE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $59.97 (intrinsic $112; price $135.37, 24x EV/OE ~$2.0B, ~5.2%/yr). Real estate services; cyclical deal fees, GAAP EPS below 2021 | 2026-12-22 |
+| 82-15 | CCI | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Crown Castle, tower REIT, $38B | 2026-12-22 |
 | 82-16 | HIG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Hartford, P&C + group benefits, $34B | 2026-12-22 |
 | 82-17 | IRM | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Iron Mountain, records + data centres, $33B | 2026-12-22 |
 | 82-18 | WTW | insurance | neutral | Duet | open | S&P 500, no deep dive yet: WTW, insurance broker/consulting, $32B | 2026-12-22 |

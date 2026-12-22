@@ -3367,3 +3367,11 @@ Format:
   earnings (fails 20c), China listing; EV/OE ~45x after the stock doubled.
 - Method: unlevered OE ~$820m; growth 7%/5%; exit 20x. Webull.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — CBRE (CBRE Group) — Watch at $59.97 (Duet)
+
+- Decision: Watch. Buy price $59.97 (20%-a-year price; intrinsic $112 less 30% is $78.40). Price $135.37; ~5.2%/yr expected.
+- Why: largest commercial real estate services firm, steadier facilities/project arm; but GAAP EPS below 2021, cyclical
+  transaction fees, $8.1B debt and deal goodwill; 24x EV/OE.
+- Method: EV/owner earnings ~$2.0B before interest, growth 9%/6%, exit 18x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).

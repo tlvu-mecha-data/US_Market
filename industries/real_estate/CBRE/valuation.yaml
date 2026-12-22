@@ -1,0 +1,83 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] GAAP net income 2025 $1.16B + deal amortisation/one-offs ~$0.5B = core ~$1.7B (2025); 2026 run-rate ~$1.85B (TTM GAAP EPS $4.67 + ~$1.6 amortisation per share x ~300M), plus after-tax net interest ~$0.15B = ~$2.0B before interest; ~$1B a year also goes to acquisitions.
+ticker: CBRE
+name: CBRE Group, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual income and cash flow FY2020-FY2025, Q3 2026 balance sheet, Dec 22 snapshot (TTM EPS $4.67, price); no SEC cache for CBRE
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). World's largest commercial real estate services firm (leasing, sales, property and facilities management, project management, investment management,
+  development). Not a REIT.
+market:
+  price: 135.37
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 300
+balance_sheet:
+  short_term_debt: 2281
+  long_term_debt: 5849
+  lease_liabilities: 0
+  cash: 1683
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 805
+  non_operating_assets: 0
+history:
+- year: 2020
+  revenue: 23826.2
+  net_income: 752.0
+  d_and_a: 501.7
+  capex: 266.6
+  buybacks_net: 93.9
+- year: 2021
+  revenue: 27746.0
+  net_income: 1836.6
+  d_and_a: 525.9
+  capex: 209.9
+  buybacks_net: 407.5
+- year: 2022
+  revenue: 30828.2
+  net_income: 1407.4
+  d_and_a: 613.1
+  capex: 260.1
+  buybacks_net: 1888.3
+- year: 2023
+  revenue: 31949.0
+  net_income: 986.0
+  d_and_a: 622.0
+  capex: 305.0
+  buybacks_net: 737.0
+- year: 2024
+  revenue: 35767.0
+  net_income: 968.0
+  d_and_a: 674.0
+  capex: 307.0
+  buybacks_net: 732.0
+- year: 2025
+  revenue: 40550.0
+  net_income: 1157.0
+  d_and_a: 928.0
+  capex: 366.0
+  buybacks_net: 968.0
+assumptions:
+  normalized_owner_earnings: 2000
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.09
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
