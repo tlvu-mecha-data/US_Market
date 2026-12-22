@@ -10810,3 +10810,8 @@ Buy price $9.60 vs $26.85 (Dec 22), ~2.6%/yr; intrinsic ~$16.48. Owner earnings 
 - Why: Billboard REIT with flat sales and heavy debt; priced for growth
 - Method: EV / owner earnings, REIT version
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — HNGE (Hinge Health) — Watch, buy price $37.53 (Duet)
+- Price $131.51 (Webull 2026-12-22). Digital physical therapy at ~80x owner earnings. Expected ~-4%/yr.
+- Main risk: growth slowing or employers dropping the benefit.
+- Write-up: industries/it_services/HNGE/.
