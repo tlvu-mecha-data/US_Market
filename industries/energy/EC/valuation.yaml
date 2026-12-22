@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Units: USD millions unless noted (history in COP billions). Price: USD per share. Shares: millions.
+# 1 EC ADR = 20 ordinary shares (41,117M shares = 2,055.8M ADRs). COP converted at ~3,334 COP per USD (implied by Webull BVPS
+# $12.85 per ADR vs common equity COP 88.07T / 2,055.8M ADRs). Colombian government owns ~88.5% [Reference].
+ticker: "EC"
+name: "Ecopetrol S.A. (ADR)"
+industry: "energy"
+type: operating
+status: too_hard
+too_hard_reason: "regulation / policy: state-controlled; Colombian government halted new exploration contracts; heavy debt and ISA minority leave little for shareholders at mid-cycle oil"
+risk: high                 # state-controlled Colombian oil company: government stopped new exploration contracts, board and CEO
+                           # turnover, fuel-price subsidy debts; owns 51.4% of ISA (power transmission, big minority interest);
+                           # high debt; Permian JV with Oxy; COP currency; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (COP); Webull snapshot and close 2026-12-21; Q3 2026 news (net income +86%, record refining margin US$45.6/bbl). Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "Net income to Ecopetrol COP 33.4T (2022), 19.1T (2023), 14.9T (2024), 9.0T (2025); 9M 2026 profit up ~83% on high oil and record refining margins [Reference: news]. Debt COP 119.5T (~US$36B), cash COP 15.9T; minority interests COP 28.9T (mostly ISA's other owners). Webull P/E 5.5, P/B 0.95. History in COP billions."
+
+market:
+  price: 12.03
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 2056
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), COP converted at 3,334"
+  short_term_debt: 5196
+  long_term_debt: 30428
+  lease_liabilities: 223
+  cash: 3986
+  short_term_investments: 773
+  operating_cash_needed: 1000
+  minority_interest: 8663          # book value; ISA's market value is higher (TODO)
+  non_operating_assets: 0
+
+history:   # COP billions
+  - {year: 2019, revenue: 70847, net_income: 13251, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 50027, net_income: 1688, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 91744, net_income: 16695, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 159474, net_income: 33406, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 143079, net_income: 19062, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 133328, net_income: 14935, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 119694, net_income: 9029, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5200  # [Inference] mid-cycle (~$70 Brent), unlevered, whole group: net income to Ecopetrol ~COP 10T
+                                   # (2025 COP 9.0T at ~$69 Brent) ≈ US$3.0B + minorities' share (~COP 3.9T ≈ US$1.2B, since minority
+                                   # interest is in EV) + after-tax interest (~COP 3.2T ≈ US$1.0B) ≈ US$5.2B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.35
+  growth_1_5: 0.0                  # [Inference] no new exploration contracts in Colombia; output flat to down outside the Permian
+  growth_6_10: -0.01
+  terminal_growth: 0.0
+  discount_rate: 0.12
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

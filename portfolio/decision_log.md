@@ -8083,3 +8083,5 @@ Too hard (unpredictable cash flow). Cameco: uranium mining (Cigar Lake, McArthur
 - Price $7.62 (Webull 2026-12-22). Mid-cycle owner earnings ~$80M; EV ~$1.07B (~13x). Expected ~3.9%/yr.
 - Main risk: another downturn in display chips.
 - Write-up: industries/semiconductors/HIMX/.
+## 2026-12-22 — EC — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Too hard (regulation / policy). Ecopetrol: Colombian state ~88.5%; government halted new exploration contracts; net income to Ecopetrol COP 33.4T (2022) to 9.0T (2025); debt ~US$36B, minority interests ~US$8.7B (ISA). Group unlevered owner earnings ~US$5.2B at $70 Brent, EV ~US$65B (12.6x); with no growth and a 12% discount rate, intrinsic ~$0.78 per ADR vs $12.03 (Dec 21 close). Write-up: industries/energy/EC/.
