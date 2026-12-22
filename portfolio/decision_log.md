@@ -11555,3 +11555,6 @@ Fortune Brands: read the Q3 2026 results release (8-K Ex. 99.1). 2026 guidance (
 
 ## 2026-12-22 — VYX — second look, stays Too hard (Duet)
 - NCR Voyix: TTM operating profit ~$54M; quarterly revenue $720M (Q4 2025) -> $539M (Q3 2026); CFO -$132M (2024), -$210M (2025); debt $1.10B + preferred $207M vs cash $275M; market value ~$1.12B. Webull 2026-12-22.
+
+## 2026-12-22 — VUZI — Too hard (Duet, mid/small consumer)
+VUZI (Vuzix Corporation). Too hard: losses every year; tiny revenue. Not valued. Source: Webull. Details: industries/tech_hardware/VUZI/.
