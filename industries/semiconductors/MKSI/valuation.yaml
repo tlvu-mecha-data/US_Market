@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MKSI"
+name: "MKS Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # chip-equipment parts and electronics chemicals; cyclical; $3.8B of debt from the 2022 Atotech purchase
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $2.95B (2021), $3.55B, $3.62B, $3.59B, $3.93B (2025), ~$4.77B TTM. Operating profit $699M, $617M, -$1,562M (2023 Atotech write-down $1.94B), $441M, $518M, ~$853M TTM after ~$250M a year of acquired amortization. Q3 2026 revenue $1.41B (+37% y/y) in a chip upcycle. Debt $3.78B ($1.40B due within a year), cash $676M. 67.6M shares out, 72.5M diluted (convertible notes). Dividend $1.00 a year."
+
+market:
+  price: 195.13             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 72.5   # diluted average Q3 2026 (convertible notes); 67.6M outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1400
+  long_term_debt: 2377
+  lease_liabilities: 0
+  cash: 676
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2949.6, net_income: 551.4, dividends: 48, buybacks_net: 0, d_and_a: 55, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3547, net_income: 333, dividends: 52, buybacks_net: 0, d_and_a: 216, capex: 164, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3622, net_income: -1841, dividends: 59, buybacks_net: 0, d_and_a: 397, capex: 87, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3586, net_income: 190, dividends: 59, buybacks_net: 9, d_and_a: 348, capex: 118, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3931, net_income: 295, dividends: 59, buybacks_net: 49, d_and_a: 344, capex: 148, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 740  # UNLEVERED. Mid-cycle operating profit before acquired amortization ~$950M (2021-2022 and 2025 ~$750-765M; TTM ~$1.1B at an upcycle; Q3 2026 run-rate ~$1.5B) less ~$50M of capex above depreciation = ~$900M x (1 - 18% tax) = ~$740M. Stock pay already a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.06               # [Inference] chip equipment demand grows with AI fabs; plating chemicals recurring
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

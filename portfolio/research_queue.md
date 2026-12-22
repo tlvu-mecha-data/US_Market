@@ -1678,8 +1678,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M423 | ~~AMC~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making, heavy debt | 2026-12-22 |
 | M424 | ~~RUM~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
 | M425 | ~~LILA~~ | telecom_cable | see industry | Duet | done | Too hard: loss-making, heavy debt | 2026-12-22 |
-| M426 | MKSI | semiconductors | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; MKS INC, $13.19B | 2026-12-22 |
-| M427 | SMTC | semiconductors | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; SEMTECH CORP, $10.99B | 2026-12-22 |
+| M426 | ~~MKSI~~ | semiconductors | see industry | Duet | done | Watch, buy $55.36 vs $195.13 (~0%/yr) | 2026-12-22 |
+| M427 | SMTC | semiconductors | see industry | Duet | in progress | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; SEMTECH CORP, $10.99B | 2026-12-22 |
 | M428 | HNGE | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; Hinge Health, Inc., $10.69B | 2026-12-22 |
 | M429 | DBX | software | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; DROPBOX, INC., $7.93B | 2026-12-22 |
 | M430 | VICR | tech_hardware | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; VICOR CORP, $6.12B | 2026-12-22 |

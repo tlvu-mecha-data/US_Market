@@ -10761,3 +10761,8 @@ DoorDash agreed in Oct 2026 to buy Instacart for ~$65 a share (at least 75% cash
 - Why: Mall REIT with four years of losses and heavy debt
 - Method: EV / owner earnings, REIT version
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — MKSI (MKS) — Watch, buy price $55.36 (Duet)
+- Price $195.13 (Webull 2026-12-22). Chip-tool parts and plating chemicals at ~23x mid-cycle owner earnings. Expected ~0%/yr.
+- Main risk: a chip-equipment downturn while debt is still high.
+- Write-up: industries/semiconductors/MKSI/.
