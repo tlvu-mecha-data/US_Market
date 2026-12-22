@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SNOW"
+name: "Snowflake Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year (TTM operating loss ~$1.2B); positive free cash flow comes only from adding back ~$1.6B+ of stock pay, so owners earn nothing yet. Reference price only."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (year ends Jan 31), quarterly Q4 FY2026-Q3 FY2027, Q3 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2021-26 -$1.87, -2.26, -2.50, -2.55, -3.86, -3.95; TTM -$2.96. TTM revenue 5,957 (+~30%), TTM operating loss -1,204. FY2026: operating cash 1,222, capex 105, buybacks 701. Q3 FY2027: cash and investments 5,393 plus long-term investments 2,487; convertible debt 6,271; equity 1,390; 355.9m shares."
+
+market:
+  price: 296.92
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 355.9
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 885
+  long_term_debt: 5387
+  lease_liabilities: 0
+  cash: 4850
+  short_term_investments: 542
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 2487
+
+history:
+  - {year: 2023, revenue: 2068, net_income: -798, dividends: 0, buybacks_net: -81, equity_end: 5456, d_and_a: 64, capex: 50, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2813, net_income: -838, dividends: 0, buybacks_net: 473, equity_end: 5180, d_and_a: 120, capex: 98, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3636, net_income: -1289, dividends: 0, buybacks_net: 1810, equity_end: 3000, d_and_a: 183, capex: 76, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 4675, net_income: -1329, dividends: 0, buybacks_net: 701, equity_end: 1912, d_and_a: 220, capex: 105, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

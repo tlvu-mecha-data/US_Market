@@ -5354,3 +5354,6 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 - Price $58.87 (Webull 2026-12-22). Owner earnings ~$88M; EV ~$1.66B (~19x). Expected ~3.4%/yr.
 - Revenue flat 2021-2025, ~17% operating margin, net cash; main risk: truck/car cycles.
 - Write-up: industries/tech_hardware/CTS/.
+## 2026-12-22 — SNOW — Too hard, reference buy price $69.44
+- Biggest risk: Stock pay; competition from Databricks and cloud providers
+- Write-up: see the company folder (Duet tech lane).
