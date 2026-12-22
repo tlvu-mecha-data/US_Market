@@ -6924,3 +6924,11 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 ## 2026-12-22 — TSEM — Watch $69.40 vs $146.41 (~35x owner earnings); fails 20c (6c) before 2026 jump
 - Biggest risk: photonics cycle, Israel
 - Write-up: see the company folder (Duet tech lane).
+
+
+## 2026-12-22 — PATK (Patrick Industries): Too hard
+
+- Decision: **Too hard** (pending merger with LCI Industries makes it a different, larger company; same call as LCII on Dec 21). Price $78.31 (Dec 21 close).
+- Standalone reference: intrinsic ~$63, 20%-a-year price ~$17, ~2%/yr; growth bought with ~$1.7B of deals; 20c test ~6c.
+- Would look again: after the merger closes, with the first combined 10-K.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
