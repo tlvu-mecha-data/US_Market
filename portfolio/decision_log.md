@@ -4303,3 +4303,8 @@ Format:
 - Method: unlevered combined owner earnings ~$4.8B (estimate, half of synergies), EV/OE 17x, growth 3%, exit 14x, MOS 40%.
 - Review on: first combined results / 2026 10-K (early 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — ADC (Agree Realty) — Watch, buy price $27.25 (Duet)
+- Price $71.95 (Webull close 2026-12-19). Owner earnings ~$700m before interest, EV/OE ~18.9x. Expected ~5.5%/yr.
+- Cash flow per share +6.6%/yr 2016-25, safe retail tenants; growth funded with new shares. 20c test not meaningful (REIT).
+- Main risk: a lower share price stops growth-by-issuing-shares; weaker tenants. Write-up: industries/real_estate/ADC/.
