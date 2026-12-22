@@ -2157,7 +2157,7 @@ Added 2026-12-22 night (IMS-292 onward): US-listed companies in Webull's industr
 | IMS-307 | ~~PUMP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$107M), 2021 (-$54M), 2024 (-$138M); TTM EPS -0.0061; no deep dive | 2026-12-22 |
 | IMS-308 | ~~SLSR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: copper explorer; losses 2020 (-$26M), 2021 (-$57M), 2022 (-$59M), 2023 (-$41M), 2024 (-$77M), 2025 (-$42M); TTM EPS -0.1368; no deep dive | 2026-12-22 |
 | IMS-309 | ~~HSLV~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: silver explorer; losses 2022 (-$0.5M), 2023 (-$3.8M), 2024 (-$1.5M); only 3 annual year(s); TTM EPS -0.0341; no deep dive | 2026-12-22 |
-| IMS-310 | APC | energy | neutral | Duet | in progress | Webull sector screen $0.3-1B, no verdict yet; ARKO Petroleum Corp., $0.78B | 2026-12-22 |
+| IMS-310 | ~~APC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: spun off from ARKO with 4 years of figures, profit down each year, $294M debt; no deep dive | 2026-12-22 |
 | IMS-311 | ~~KRO~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: TiO2 maker; losses 2023 (-$49M), 2025 (-$111M); TTM EPS -0.3273; no deep dive | 2026-12-22 |
 | IMS-312 | ~~FWRD~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2024 (-$817M), 2025 (-$108M); TTM EPS -8.0288; no deep dive | 2026-12-22 |
 | IMS-313 | ~~NEWP~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: silver explorer; losses 2021 (-$6.6M), 2022 (-$6.4M), 2023 (-$8.1M), 2024 (-$6.0M), 2025 (-$3.8M), 2026 (-$4.2M); TTM EPS -0.0263; no deep dive | 2026-12-22 |
@@ -2167,12 +2167,12 @@ Added 2026-12-22 night (IMS-292 onward): US-listed companies in Webull's industr
 | IMS-317 | ~~HTLD~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2024 (-$30M), 2025 (-$52M); TTM EPS -0.148; no deep dive | 2026-12-22 |
 | IMS-318 | ~~NWCL~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: only 2 annual year(s); TTM EPS -0.0001; no deep dive | 2026-12-22 |
 | IMS-319 | ~~AESI~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$34M), 2025 (-$50M); TTM EPS -1.1203; no deep dive | 2026-12-22 |
-| IMS-320 | ROCK | building_construction | neutral | Duet | to do | Webull sector screen $0.3-1B, no verdict yet; Gibraltar Inds Inc, $0.74B | 2026-12-22 |
+| IMS-320 | ROCK | building_construction | neutral | Duet | in progress | Webull sector screen $0.3-1B, no verdict yet; Gibraltar Inds Inc, $0.74B | 2026-12-22 |
 | IMS-321 | ~~TBN~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas explorer; losses 2021 (-$16M), 2022 (-$7.3M), 2023 (-$32M), 2024 (-$22M), 2025 (-$37M), 2026 (-$26M); TTM EPS -1.1595; no deep dive | 2026-12-22 |
 | IMS-322 | ~~SMC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2021 (-$37M), 2022 (-$141M), 2023 (-$52M), 2024 (-$122M), 2025 (-$5.9M); TTM EPS -0.3892; no deep dive | 2026-12-22 |
 | IMS-323 | ~~AEBI~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 annual year(s); no deep dive | 2026-12-22 |
-| IMS-324 | NX | building_construction | neutral | Duet | to do | Webull sector screen $0.3-1B, no verdict yet; Quanex Build, $0.70B | 2026-12-22 |
-| IMS-325 | CPAC | materials | neutral | Duet | to do | Webull sector screen $0.3-1B, no verdict yet; Cementos Pacasma, $0.70B | 2026-12-22 |
+| IMS-324 | ~~NX~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $4.19 vs $15.35, ~6.5%/yr | 2026-12-22 |
+| IMS-325 | ~~CPAC~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy $2.64 vs $8.33, ~2.8%/yr | 2026-12-22 |
 | IMS-326 | ~~MTUS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: steel maker; losses 2020 (-$62M), 2025 (-$1.2M); no deep dive | 2026-12-22 |
 | IMS-327 | ~~NVRI~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2023 (-$137M), 2024 (-$195M), 2025 (-$228M); only 3 annual year(s); TTM EPS -20.5339; no deep dive | 2026-12-22 |
 | IMS-328 | ~~TXO~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil & gas E&P; losses 2020 (-$163M), 2022 (-$7.7M), 2023 (-$104M), 2025 (-$22M); TTM EPS -1.3712; no deep dive | 2026-12-22 |
@@ -2183,7 +2183,7 @@ Added 2026-12-22 night (IMS-292 onward): US-listed companies in Webull's industr
 | IMS-333 | ~~ACDC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2023 (-$98M), 2024 (-$215M), 2025 (-$369M); TTM EPS -2.1551; no deep dive | 2026-12-22 |
 | IMS-334 | ~~PANL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk shipping; no deep dive | 2026-12-22 |
 | IMS-335 | ~~OI~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2023 (-$103M), 2024 (-$106M), 2025 (-$129M); TTM EPS -7.7972; no deep dive | 2026-12-22 |
-| IMS-336 | ULH | transportation | neutral | Duet | to do | Webull sector screen $0.3-1B, no verdict yet; Universal Logistics Hldgs Inc, $0.60B | 2026-12-22 |
+| IMS-336 | ~~ULH~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: $678M debt, capex above depreciation, 2025 loss of $100M; no deep dive | 2026-12-22 |
 | IMS-337 | ~~HMH~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: too hard; no deep dive | 2026-12-22 |
 | IMS-338 | ~~NRGV~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$24M), 2021 (-$31M), 2022 (-$78M), 2023 (-$98M), 2024 (-$136M), 2025 (-$104M); TTM EPS -0.6339; no deep dive | 2026-12-22 |
 | IMS-339 | ~~BW~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$10M), 2022 (-$23M), 2023 (-$197M), 2024 (-$60M), 2025 (-$36M); no deep dive | 2026-12-22 |
@@ -2204,7 +2204,7 @@ Added 2026-12-22 night (IMS-292 onward): US-listed companies in Webull's industr
 | IMS-354 | ~~SATL~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$22M), 2021 (-$96M), 2022 (-$37M), 2023 (-$61M), 2024 (-$116M), 2025 (-$4.8M); TTM EPS -0.5812; no deep dive | 2026-12-22 |
 | IMS-355 | ~~RMIX~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 annual year(s); TTM EPS -0.9662; no deep dive | 2026-12-22 |
 | IMS-356 | ~~WNC~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$97M), 2024 (-$284M); TTM EPS -3.4028; no deep dive | 2026-12-22 |
-| IMS-357 | CIX | industrial_machinery | neutral | Duet | to do | Webull sector screen $0.3-1B, no verdict yet; Compx Inter, $0.46B | 2026-12-22 |
+| IMS-357 | ~~CIX~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Watch, buy $17.90 vs $36.86, ~0%/yr | 2026-12-22 |
 | IMS-358 | ~~GSM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: ferroalloy/silicon metal maker; losses 2020 (-$246M), 2021 (-$111M), 2025 (-$171M); no deep dive | 2026-12-22 |
 | IMS-359 | ~~HNRG~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: coal miner + power; losses 2020 (-$6.2M), 2021 (-$3.8M), 2024 (-$226M); TTM EPS -0.6246; no deep dive | 2026-12-22 |
 | IMS-360 | ~~CMDB~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk ship owner; losses 2023 (-$148M), 2024 (-$98M), 2025 (-$37M); no deep dive | 2026-12-22 |

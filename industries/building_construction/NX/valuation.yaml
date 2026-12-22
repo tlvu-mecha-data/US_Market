@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. FY2026 (Oct) cash from operations $135M less capex $50M = $85M; profit $49M after ~$50M of acquired-intangible amortization. Equity owner earnings ~$70M plus after-tax interest ~$28M = ~$98M.
+ticker: NX
+name: Quanex Building Products
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes parts for window and door makers: insulating-glass spacers, vinyl and composite profiles, sealants, hardware and screens; bought Tyman in 2024 [Reference]. FY2025 loss of $251M came from write-downs [Inference]."
+market:
+  price: 15.35
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 45.8
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 636
+  lease_liabilities: 0
+  cash: 92
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1072, net_income: 57, dividends: 15, buybacks_net: 0, equity_end: , d_and_a: 40, capex: 30, sbc: 0}
+- {year: 2022, revenue: 1222, net_income: 88, dividends: 11, buybacks_net: 20, equity_end: , d_and_a: 40, capex: 35, sbc: 0}
+- {year: 2023, revenue: 1131, net_income: 83, dividends: 11, buybacks_net: 0, equity_end: , d_and_a: 40, capex: 35, sbc: 0}
+- {year: 2024, revenue: 1278, net_income: 33, dividends: 12, buybacks_net: 0, equity_end: , d_and_a: 60, capex: 37, sbc: 0}
+- {year: 2025, revenue: 1838, net_income: -251, dividends: 15, buybacks_net: 32, equity_end: , d_and_a: 103, capex: 63, sbc: 0}
+- {year: 2026, revenue: 1886, net_income: 49, dividends: 15, buybacks_net: 2, equity_end: 760, d_and_a: 98, capex: 50, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 98
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm in USD at ~3.5 soles per dollar. Profit 2021-25 PEN 153M, 177, 169, 199, 154 (~PEN 170M a year, ~$49M); depreciation PEN ~155M vs normal capex ~PEN 100M adds ~$11M; after-tax interest ~$11M. Taken as ~$71M. Debt PEN 1,347M, cash PEN 388M.
+ticker: CPAC
+name: Cementos Pacasmayo (ADR)
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Leading cement and concrete producer in northern Peru [Reference]. Reports in Peruvian soles; figures here converted at about 3.5 soles per dollar [Inference]. Each ADR is 5 common shares."
+market:
+  price: 8.33
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 85.6
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 385
+  lease_liabilities: 0
+  cash: 111
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 554, net_income: 44, dividends: 50, buybacks_net: 0, equity_end: , d_and_a: 40, capex: 20, sbc: 0}
+- {year: 2022, revenue: 605, net_income: 51, dividends: 50, buybacks_net: 0, equity_end: , d_and_a: 42, capex: 40, sbc: 0}
+- {year: 2023, revenue: 557, net_income: 48, dividends: 50, buybacks_net: 0, equity_end: , d_and_a: 41, capex: 83, sbc: 0}
+- {year: 2024, revenue: 565, net_income: 57, dividends: 50, buybacks_net: 0, equity_end: , d_and_a: 45, capex: 23, sbc: 0}
+- {year: 2025, revenue: 605, net_income: 44, dividends: 50, buybacks_net: 0, equity_end: 421, d_and_a: 46, capex: 34, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 71
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

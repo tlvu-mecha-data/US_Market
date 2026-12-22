@@ -9921,3 +9921,16 @@ Checked against the FY2025 10-K and the company's Dec 31, 2025 balance sheet: mi
 - Price $23.65 (Webull 2026-12-22). Alaska telecom; heavy capex leaves little owner cash; value ~$8.95. Expected ~-4%/yr.
 - Main risk: cuts to federal rural subsidies.
 - Write-up: industries/telecom_cable/GLIBA/.
+
+## 2026-12-22 — APC — Too hard; spin-off with a short record, profit falling (Duet)
+
+## 2026-12-22 — NX — Watch, buy price $4.19 (Duet)
+- Price $15.35 (Dec 19 close), ~6.5%/yr. Debt $636M after Tyman; FY2025 write-downs. Details: `industries/building_construction/NX/`.
+
+## 2026-12-22 — CPAC — Watch, buy price $2.64 (Duet)
+- Price $8.33 per ADR (Dec 19 close), ~2.8%/yr. Peru cement; 3.5 soles per dollar assumed. Details: `industries/materials/CPAC/`.
+
+## 2026-12-22 — ULH — Too hard; debt $678M, capex above depreciation, 2025 loss (Duet)
+
+## 2026-12-22 — CIX — Watch, buy price $17.90 (Duet)
+- Price $36.86 (Dec 19 close), ~0%/yr. No debt; 87% owned by NL. Details: `industries/industrial_machinery/CIX/`.
