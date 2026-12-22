@@ -659,6 +659,16 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T95 | ~~TME~~ | media_entertainment | see industry | Duet | done | China music streaming; profit tripled since 2021; net cash |  |
 | T96 | ~~TU~~ | telecom_cable | see industry | Duet | done | Canada #3 telecom; dividend above free cash; heavy debt |  |
 | T97 | ~~TSEM~~ | semiconductors | see industry | Duet | done | Specialty foundry; photonics boom in 2026; net cash |  |
+| T98 | MSTR | software | see industry | Duet | in progress | Strategy (ex-MicroStrategy), bitcoin holder (~$24.6B) |  |
+| T99 | TIGO | telecom_cable | see industry | Duet | to do | Millicom, Latin America telecom (~$14.7B) |  |
+| T100 | ASTS | telecom_cable | see industry | Duet | to do | AST SpaceMobile (~$11.9B) |  |
+| T101 | SKM | telecom_cable | see industry | Duet | to do | SK Telecom (~$11.5B) |  |
+| T102 | TLK | telecom_cable | see industry | Duet | to do | Telkom Indonesia (~$11.4B) |  |
+| T103 | GSAT | telecom_cable | see industry | Duet | to do | Globalstar (~$11.3B) |  |
+| T104 | PCOR | software | see industry | Duet | to do | Procore (~$11.1B) |  |
+| T105 | GRAB | internet_platforms | see industry | Duet | to do | Grab Holdings (~$10.9B) |  |
+| T106 | TIMB | telecom_cable | see industry | Duet | to do | TIM S.A. Brazil (~$9.1B) |  |
+| T107 | GTLB | software | see industry | Duet | to do | GitLab (~$9.0B) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
