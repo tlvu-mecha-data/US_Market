@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BJRI"
+name: "BJ's Restaurants, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~220 casual dining restaurants and brewhouses (pizza, beer, broad menu), all company-owned [Reference]
+tailwind: neutral          # casual dining traffic weak; value deals and remodels helping margins [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Debt $16M; cash $13M. Pays almost no income tax because of the FICA tip credit [Inference from near-zero tax]. Operating leases (~$360M other liabilities) treated as rent. No dividend since 2020; buybacks ($60M in 2025). Restaurant margin thin: operating profit $46M on $1.4B sales in 2025."
+
+market:
+  price: 65.82             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 22.6   # Q3 2026 diluted 22.6M; 21.9M total shares
+
+balance_sheet:
+  period: "Q3 2026 (29 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 16
+  lease_liabilities: 0
+  cash: 13
+  short_term_investments: 0
+  operating_cash_needed: 13
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1161, net_income: 45, dividends: 10, buybacks_net: 82, equity_end: 290, d_and_a: 72, capex: 82, sbc: , interest_expense: 5, other_adjustments: -1}
+  - {year: 2020, revenue: 779, net_income: -58, dividends: 0, buybacks_net: -52, equity_end: 294, d_and_a: 73, capex: 43, sbc: , interest_expense: 7, other_adjustments: 12}
+  - {year: 2021, revenue: 1087, net_income: -4, dividends: 0, buybacks_net: -33, equity_end: 334, d_and_a: 73, capex: 42, sbc: , interest_expense: 5, other_adjustments: 4}
+  - {year: 2022, revenue: 1284, net_income: 4, dividends: 0, buybacks_net: 2, equity_end: 346, d_and_a: 70, capex: 79, sbc: , interest_expense: 3, other_adjustments: 3}
+  - {year: 2023, revenue: 1333, net_income: 20, dividends: 0, buybacks_net: 10, equity_end: 366, d_and_a: 71, capex: 99, sbc: , interest_expense: 5, other_adjustments: 8}
+  - {year: 2024, revenue: 1357, net_income: 17, dividends: 0, buybacks_net: 25, equity_end: 370, d_and_a: 73, capex: 77, sbc: , interest_expense: 5, other_adjustments: 18}
+  - {year: 2025, revenue: 1399, net_income: 49, dividends: 0, buybacks_net: 60, equity_end: 366, d_and_a: 77, capex: 70, sbc: , interest_expense: 5, other_adjustments: 2}
+
+assumptions:
+  normalized_owner_earnings: 45    # UNLEVERED [Inference]. Net income ~$46M (TTM $46M; 2025 $49M) + D&A ~$82M - capex ~$70M - stock pay ~$12M.
+                                   # Tax stays near zero because of the tip credit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.05
+  growth_1_5: 0.04                 # [Inference] remodels, a few new restaurants, margin repair
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

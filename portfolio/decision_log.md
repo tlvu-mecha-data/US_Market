@@ -5796,3 +5796,10 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — CENT (Central Garden & Pet) — Watch at $21.01 (Duet mid/small lane)
 - Price $35.05 (close 2026-12-21); ~8%/yr. Margins up while sales shrink; small net debt ($1.19B debt vs $1.09B cash); EV ~11x owner earnings ~$210m. Fails 20c.
+## 2026-12-22 — BJRI (BJ's Restaurants) — Watch at $18.03 (Duet)
+
+- Decision: Watch. Buy price $18.03 (intrinsic $27.74 less 35%; 20%-a-year price $18.21). Price $65.82 (2026-12-21); about −9%/yr expected.
+- Why: almost no debt, profit recovering; but ~3% operating margin, profit no higher than 2019, ~33x owner earnings.
+- Method: EV/owner earnings ~$45M; EV $1.50B = 33.4x; growth 4%/3%, exit 14x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
