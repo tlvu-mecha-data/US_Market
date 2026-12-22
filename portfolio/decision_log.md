@@ -5025,3 +5025,8 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Method: EV/owner earnings ~$390M mid-cycle unlevered; EV $6.4B = 16.4x; growth 4%/3%/2%, exit 12x, MOS 40%.
 - Review on: Q4 2026 results (Jan 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — PRI (Primerica) — Watch, buy price $198.80 (Duet)
+- Price $258.07 (Webull close 2026-12-19), TTM EPS $25.32 (10.2x), book $92.67/share (2.78x). Expected ~13.1%/yr.
+- ROE 18.5-32% every year 2016-25; EPS +19%/yr; 20c test passes per share (~26c). Intrinsic $321 above price.
+- Main risk: agent recruiting and scrutiny of its sales model. Write-up: industries/insurance/PRI/.
