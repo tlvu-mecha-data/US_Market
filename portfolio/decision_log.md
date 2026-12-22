@@ -8093,3 +8093,10 @@ Too hard (regulation / policy). Ecopetrol: Colombian state ~88.5%; government ha
 - Price $37.50 (Webull 2026-12-22). Mid-cycle owner earnings ~$64M; EV ~$1.49B (~23x). Expected ~-10%/yr.
 - Main risk: memory prices falling again.
 - Write-up: industries/semiconductors/IMOS/.
+
+
+## 2026-12-22 — AFYA: Watch at $10.28
+
+- Decision: **Watch**, buy price $10.28 (20%/yr price; intrinsic $28.85, 40% MOS $17.31). Price $11.76 (Dec 21 close), ~17%/yr expected.
+- Why: Brazil's largest medical school group, 33% operating margin, passes retained earnings test (~24c); Brazil currency, rates and regulation risk.
+- Plain-English doc: pending (Claude Docs daily limit).

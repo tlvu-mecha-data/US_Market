@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Afya reports in Brazilian reais (BRL). All BRL figures below converted at 5.17 BRL per USD, the rate implied by
+# Webull's own USD per-share figures (book value per share $11.07 vs BRL 57.2; TTM EPS $1.71 vs BRL 8.84) [Inference].
+# History converted at today's rate, so ratios hold but past dollar amounts are not what was reported in dollars then.
+
+ticker: "AFYA"
+name: "Afya Limited"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Brazil: currency, interest rates ~15%, medical school regulation; ~$370M bank debt plus leases
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 (BRL), quarters Q4 2025-Q3 2026, balance sheets, price. 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Largest medical school group in Brazil; also continuing medical education and digital tools for doctors [Reference]. Revenue BRL 1.2B (2020) to BRL 3.7B (2025), operating margin ~33%, TTM revenue BRL 3.88B, operating profit BRL 1.27B [Fact, Webull]. Low tax rate (~11% in 2025) from Brazil's PROUNI scholarship tax break [Reference]. Leases on the balance sheet (IFRS 16), counted as debt here. Started paying dividends 2025 (Webull DPS BRL 3.60; cash flow shows only ~BRL 147M other financing outflow, so dividend amount TODO: need 20-F)."
+
+market:
+  price: 11.76             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 88.7   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), BRL converted at 5.17"
+  short_term_debt: 50.7
+  long_term_debt: 371.8
+  lease_liabilities: 199.7
+  cash: 249.3
+  short_term_investments: 0
+  operating_cash_needed: 40   # [Inference]
+  minority_interest: 8.0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 232, net_income: 56, dividends: 0, buybacks_net: -75, equity_end: 538, d_and_a: 21, capex: 27, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2021, revenue: 333, net_income: 43, dividends: 0, buybacks_net: 35, equity_end: 570, d_and_a: 30, capex: 54, sbc: , interest_expense: 31, other_adjustments: 0}
+  - {year: 2022, revenue: 450, net_income: 72, dividends: 0, buybacks_net: 29, equity_end: 619, d_and_a: 40, capex: 57, sbc: , interest_expense: 44, other_adjustments: 0}
+  - {year: 2023, revenue: 556, net_income: 75, dividends: 0, buybacks_net: 0, equity_end: 697, d_and_a: 56, capex: 47, sbc: , interest_expense: 64, other_adjustments: 0}
+  - {year: 2024, revenue: 639, net_income: 122, dividends: 0, buybacks_net: -2, equity_end: 826, d_and_a: 64, capex: 76, sbc: , interest_expense: 64, other_adjustments: 0}
+  - {year: 2025, revenue: 715, net_income: 146, dividends: 28, buybacks_net: 10, equity_end: 938, d_and_a: 72, capex: 70, sbc: , interest_expense: 67, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 200   # UNLEVERED [Inference]. TTM operating profit BRL 1,274M x 0.85 after tax (low tax from PROUNI)
+                                   # = BRL ~1,083M; D&A (~BRL 373M, much of it lease and acquired-intangible amortisation)
+                                   # roughly equals capex (~BRL 364M). = ~$210M at 5.17; trimmed to $200M for the TTM Q1 peak quarter.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.05                 # [Inference] in US dollars: ~10%/yr in reais less some currency loss
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

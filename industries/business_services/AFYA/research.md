@@ -1,0 +1,38 @@
+# Afya Limited (AFYA): research
+
+Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$10.28** (price $11.76)
+
+## 1. The business
+- [Reference] Largest group of private medical schools in Brazil, plus continuing medical education and digital tools for doctors. Medical school seats are licensed by the government, which limits new competition.
+- [Inference] A toll-road-like business: six-year courses, high fees, waiting lists for seats. Risks are Brazilian: currency, high interest rates and regulation. Industry call: neutral.
+
+## 2. Numbers (BRL millions; reported in reais)
+| Year | Revenue | Operating profit | Net income | Equity end | ROE (start equity) |
+|---|---|---|---|---|---|
+| 2020 | 1,201 | 363 | 292 | 2,782 | n/a |
+| 2021 | 1,719 | 441 | 223 | 2,948 | 8% |
+| 2022 | 2,329 | 664 | 374 | 3,199 | 13% |
+| 2023 | 2,876 | 767 | 386 | 3,602 | 12% |
+| 2024 | 3,304 | 1,012 | 632 | 4,270 | 18% |
+| 2025 | 3,697 | 1,213 | 752 | 4,852 | 18% |
+
+[Fact] Source: Webull annual statements. TTM to Q3 2026: revenue BRL 3,883M, operating profit BRL 1,274M (33% margin), net income BRL 793M.
+- Retained earnings test (in the tool, converted to USD at one rate): passes, ~24 cents of extra yearly profit per $1 kept, 2020-2025. [Inference]
+- ROE is held down by BRL ~5.6B of goodwill and licences from buying schools. [Inference]
+
+## 3. Balance sheet (30 Sep 2026)
+- [Fact] Bank debt BRL 2,185M, leases BRL 1,032M, cash BRL 1,289M. Equity BRL 5,056M. 88.4M shares. Source: Webull.
+- [Fact/Reference] New buyback of up to 4M shares to 30 Jun 2027 after finishing the fifth program (11 Dec 2026, Benzinga via Webull).
+
+## 4. Valuation (USD, at 5.17 BRL per USD, implied by Webull's USD per-share figures)
+- Owner earnings (unlevered) ~$200M [Inference]: operating profit BRL ~1,274M × 0.85 after tax; D&A about equals capex.
+- Price $11.76 × 88.7M = ~$1.04B; EV ~$1.46B with debt and leases, less cash = ~7.3x owner earnings.
+- Intrinsic value $28.85; after 40% margin $17.31; 20%-a-year price $10.28. Buy price **$10.28**, ~14% below today's price. Expected return at today's price ~17%/yr.
+
+## 5. Risks
+- The real falls against the dollar; returns in dollars lag returns in reais.
+- Government rules on medical school seats and exams could change.
+- Interest cost is high (BRL ~350M a year).
+
+## 6. Verdict
+**Watch at $10.28.** One of the closest names to its buy price in this lane.
