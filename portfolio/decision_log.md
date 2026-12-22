@@ -2836,6 +2836,7 @@ Format:
 ## 2026-12-22 — ORCL — Watch, buy price $43.50
 - Biggest risk: Debt-funded AI capex with few large customers
 - Write-up: see the company folder (Duet tech lane).
+
 ## 2026-12-22 — WMT (Walmart) — Watch at $37.54 (Duet)
 
 - Decision: Watch. Buy price $37.54 (intrinsic $50.05 less 25%; 20%-a-year price $40.85). Price $121.66 (2026-12-21); ~-2%/yr expected.
@@ -2843,6 +2844,7 @@ Format:
   but ~48x unlevered owner earnings. Capex doubled since FY2021 (automation, stores).
 - Method: unlevered OE ~$21.5B; EV ~$1,032B; growth 9%/7%, exit 25x, MOS 25% (low risk). Webull FY2019-26 + Q3 FY2027.
 - Review on: Q4 FY2027 results (Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/PLj2px9u9NBdLBErCnNmBn
 
 ## 2026-12-22 — BA (Boeing) — Too hard (Duet)
 - Price $161.18 (Webull close 2026-12-21). Net losses 2019-2024 (~$35B) and again in 9M 2026 (-$564M); 2025's $2.2B profit came from a ~$9.7B gain on selling digital units. Debt $45.9B vs cash $20.7B; $23.9B equity raised in 2024.
@@ -2864,4 +2866,3 @@ Format:
   funded by issuing shares (+63% in 5 years); GAAP ROE ~2-3%; occupancy and labour-cost cycle.
 - Method: EV/owner earnings ~$5.1B (2026 FFO guide less recurring capex, before interest); growth 15%/8%, exit 25x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
-- Plain-English doc: https://claude.ai/artifact/PLj2px9u9NBdLBErCnNmBn
