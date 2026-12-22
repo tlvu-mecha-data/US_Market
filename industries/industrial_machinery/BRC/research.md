@@ -54,3 +54,9 @@ implies, value falls fast: at $300M of OE and a 12x exit the 20%-a-year price is
 **Watch.** A good niche business now carrying a big, lower-margin purchase bought with debt. At ~14x estimated owner earnings it is
 one of the cheaper names in the lane, but the estimate rests on one messy quarter. Buy price $42.82; re-check after two more
 quarters show what the Honeywell business really earns.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$370M x 0.79 = $292M + ~$80M deal amortisation = ~$370M (was $345M).
+
+Result: buy price $42.82 → $47.79 (intrinsic $72.32 → $79.43; return at today's price 9.5% → 11.2%).

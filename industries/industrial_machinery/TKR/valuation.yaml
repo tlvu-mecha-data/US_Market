@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 529 + one-off costs 142 = ~671 (13.9% margin, about mid-cycle) x (1-0.24) =
 # ~510 + deal amortisation ~80 (Webull dna line) - stock pay ~30 (est.) = ~560. Capex (~150) about equals depreciation.
 ticker: TKR
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 4573, net_income: 353, dividends: 96, buybacks_net: 35, equity_end: 2900, d_and_a: 222, capex: 170, sbc: 0}
 - {year: 2025, revenue: 4582, net_income: 288, dividends: 98, buybacks_net: 56, equity_end: 3100, d_and_a: 230, capex: 148, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 560
+  normalized_owner_earnings: 590
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

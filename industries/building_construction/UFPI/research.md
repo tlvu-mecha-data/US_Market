@@ -55,3 +55,9 @@ fall. Review on Q4 2026 results (Feb 2027).
 [Fact] FY2025 results release (year to Dec 27, 2025): net sales $6,320M, net earnings to the company $294.8M, diluted EPS $5.00, stock pay $37.8M, capex $269.4M, buybacks $433M, dividends $82.4M, debt $229.8M. [Fact] Q3 2026 release: cash $677.4M (Webull showed $725M), debt $234.4M, no revolver borrowings, Q3 EPS $1.05 on $58.0M, so about 55M diluted shares (we had 54M); 2.17M shares bought back in 2026 to Q3 at $84.24; 2026 capex guide $150-175M. Changes: cash 725 → 677, shares 54 → 55, owner earnings 305 → 302 (stock pay $38M, not $35M), FY2025 net income 284 → 295. The 10-K itself (SEC site) could not be opened from here; the figures come from the company's results releases filed as 8-K exhibits.
 
 Result: buy price $56.88 → $54.49 (intrinsic $94.93 → $91.48; return at today's price 13.1% → 12.0%).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$450M mid-cycle operating profit x (1-0.24) = ~$340M (was $302M).
+
+Result: buy price $54.49 → $60.61 (intrinsic $91.48 → $102.26; return at today's price 12.0% → 15.1%).

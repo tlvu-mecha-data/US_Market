@@ -57,3 +57,9 @@ level. The risk is how long the slump lasts. Buy price $43.76.
 [Fact] Q3 2026 results release (8-K Ex. 99.1): nine-month net income $111.6M, diluted EPS $3.15; Q3 diluted shares 35.00M; cash $385.1M; debt $452.5M outstanding ($448.7M net) plus finance leases $43.8M (our $495M covers both); operating leases $57.1M (long-term part) were not counted; nine-month operating cash flow $146.3M, capex $90.4M, buybacks $114.5M, dividends $26.1M; 2026 capex guide $120-140M. Change: operating leases 0 → 57 counted as debt. Shares and cash matched.
 
 Result: buy price $43.76 → $42.14 (intrinsic $86.89 → $85.26; return at today's price 14.3% → 13.5%).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$360M mid-cycle operating profit x 0.75 = ~$270M (was $255M).
+
+Result: buy price $42.14 → $45.06 (intrinsic $85.26 → $90.73; return at today's price 13.5% → 15.1%).

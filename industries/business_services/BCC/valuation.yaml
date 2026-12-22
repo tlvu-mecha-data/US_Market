@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] mid-cycle operating profit ~360 (2020-2025 ranged 183-1,158; TTM to Q3 2026 184 at a housing low)
 # x (1-0.25) = ~270 - stock pay ~15 (est.) = ~255. Capex (~240) runs above D&A (~160) for new engineered-wood capacity; treated
 # as growth. On TTM profit OE would be ~125.
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 6724, net_income: 376, dividends: 229, buybacks_net: 195, equity_end: 2140, d_and_a: 147, capex: 230, sbc: 0}
 - {year: 2025, revenue: 6405, net_income: 133, dividends: 35, buybacks_net: 183, equity_end: 2060, d_and_a: 162, capex: 241, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 255
+  normalized_owner_earnings: 270
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

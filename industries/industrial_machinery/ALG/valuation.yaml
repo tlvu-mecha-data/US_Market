@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] usual operating profit ~160 (FY2022-2025: 149-198, ~10% of ~1.6B sales; Q3 2026 ~37 before ~33 of exit charges)
 # x (1-0.25) = ~120 + deal amortisation ~20 (est.) - stock pay ~8 (est.) = ~132.
 ticker: ALG
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 1629, net_income: 116, dividends: 13, buybacks_net: 0, equity_end: 1040, d_and_a: 16, capex: 0, sbc: 0}
 - {year: 2025, revenue: 1604, net_income: 104, dividends: 15, buybacks_net: 0, equity_end: 1130, d_and_a: 17, capex: 0, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 142
+  normalized_owner_earnings: 150
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

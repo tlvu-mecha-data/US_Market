@@ -50,3 +50,9 @@ See valuation.md.
 [Fact] Q3 2026 results (6-K Ex. 99.1): net profit $175.8M, basic EPS $4.29 on 40.93M shares (we use 41.0M); cash $189.7M + short-term investments $1,069.8M (our $1,259M matches) + long-term investments $351.9M (not counted, kept as a cushion); loans $214.3M current + $2,137.9M long-term; leases $68.5M current + $208.1M long-term; 2026 operating margin guide 16-17%, capacity +14.5%. Changes: current debt 283 → 214 and leases 208 → 277 (the current lease part had been put in debt); total unchanged.
 
 Result: buy price $86.83 → $86.83 (intrinsic $174.40 → $174.40; return at today's price 7.8% → 7.8%).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$780M x 0.87 = $679M - ~$100M aircraft upkeep above depreciation = ~$570M (was $560M).
+
+Result: buy price $86.83 → $88.95 (intrinsic $174.40 → $178.09; return at today's price 7.8% → 8.2%).

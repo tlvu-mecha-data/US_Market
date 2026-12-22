@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends Aug 31.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] FY2026 operating profit 714 x (1-0.22) = 557 + ~75 deal amortisation (QSC and others) - ~35 stock pay = ~600;
 # capex (78) about half of D&A (156). CFO less capex was 748 in FY2026, helped by working capital.
 ticker: AYI
@@ -37,7 +38,7 @@ history:
 - {year: 2025, revenue: 4346, net_income: 397, dividends: 21, buybacks_net: 90, equity_end: 2808, d_and_a: 133, capex: 68, sbc: 0}
 - {year: 2026, revenue: 4642, net_income: 531, dividends: 24, buybacks_net: 280, equity_end: 2974, d_and_a: 156, capex: 78, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 590
+  normalized_owner_earnings: 630
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

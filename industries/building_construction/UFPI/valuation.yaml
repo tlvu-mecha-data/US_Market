@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] cyclical (lumber prices and housing): operating margin 5.5% (2019) to 9.9% (2022), 5.9% in 2025 and ~4.9%
 # TTM. Mid-cycle ~7% x ~6.4B revenue = ~450 x (1-0.24) = ~340 - ~35 stock pay = ~305. Capex (269 in 2025) is above depreciation
 # (~161) for new plants; maintenance set to depreciation.
@@ -37,7 +38,7 @@ history:
 - {year: 2024, revenue: 6652, net_income: 398, dividends: 81, buybacks_net: 138, equity_end: 3200, d_and_a: 148, capex: 232, sbc: 0}
 - {year: 2025, revenue: 6320, net_income: 295, dividends: 82, buybacks_net: 431, equity_end: 3020, d_and_a: 161, capex: 269, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 302
+  normalized_owner_earnings: 340
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

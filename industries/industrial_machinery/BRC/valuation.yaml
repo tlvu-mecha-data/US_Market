@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] after buying Honeywell's PSS (closed Aug 3, 2026, ~1,342 cash). Q1 FY2027 operating profit 56 + deal costs 32
 # + inventory step-up 38 - business-sale gain 37 = ~89 a quarter, ~356-380 a year combined. ~370 x (1-0.21) = ~292
 # + deal amortisation ~80 (est., intangibles 781) - stock pay ~25 (est.) = ~347. ~345 used.
@@ -36,7 +37,7 @@ history:
 - {year: 2025, revenue: 1514, net_income: 189, dividends: 46, buybacks_net: 45, equity_end: 1240, d_and_a: 41, capex: 28, sbc: 0}
 - {year: 2026, revenue: 1662, net_income: 205, dividends: 46, buybacks_net: 31, equity_end: 1330, d_and_a: 45, capex: 51, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 345
+  normalized_owner_earnings: 370
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

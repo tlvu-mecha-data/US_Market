@@ -10356,3 +10356,35 @@ Q3 2026 release: TTM net income CHF440M included CHF52.6M US tariff refunds and 
 
 ## 2026-12-22 — Gap check of $1-8B names: 72 too hard, no deep dives (Duet)
 - Queue rows IMS-405 onward give each reason. Tickers: MBGL, FPS, CMBT, MWH, DPC, OGC, PRM, FRVO, GPGI, CAR, CE, MEOH, EQPT, LGN, TXR, WBI, XE, OKLO, AGLT, JOBY, BETA, FLY, ASH, AYA, ACCV, EROK, EFXT, CSQR, ACHR, AMBP, AVEX, AERO, USAR, LUNR, ALM, MFP, SMDS, TIC, WTTR, PPTA, LYNX, RUN, GFR, SSMR, WS, SIND, EROC, OLN, RDW, PLUG, BORR, AADX, HYMC, RYZ, TEN, HUN, VOYG, RHLD, PBT, FOIL, SEDG, FRMI, HOS, TK, AMPX, STDN, PDS, ELE, FEIM, GNK, IMC, KOS.
+
+## 2026-12-22 — UFPI — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $54.49 → $60.61.
+
+
+## 2026-12-22 — AYI — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $205.68 → $220.08.
+
+
+## 2026-12-22 — ALG — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $92.55 → $98.75.
+
+
+## 2026-12-22 — FUL — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $19.60 → $23.01.
+
+
+## 2026-12-22 — BCC — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $42.14 → $45.06.
+
+
+## 2026-12-22 — CPA — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $86.83 → $88.95.
+
+
+## 2026-12-22 — TKR — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $52.29 → $56.51.
+
+
+## 2026-12-22 — BRC — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
+Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $42.82 → $47.79.
+
