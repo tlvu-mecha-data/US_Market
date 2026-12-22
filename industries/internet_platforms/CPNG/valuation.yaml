@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CPNG"
+name: "Coupang, Inc."
+industry: "internet_platforms"
+type: operating
+status: too_hard
+too_hard_reason: "cannot estimate normal earnings: best year since listing was net income $208M on $34.5B revenue (2025; 2023's $1.36B was a one-off tax benefit), and 2026 brought a $1.34B net loss in nine months after the 33.7M-account data leak (Nov 2025), a record KRW624.7B (~$409M) privacy fine, a $248M warehouse fire, and Taiwan expansion losses of up to ~$1.1B a year with no peak date. Founder Bom Kim controls the vote through Class B shares [Reference]. Korea regulatory pressure on top."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2023-25; Q3 2026 detail [Reference: Inside Retail Asia, 9 Nov 2026]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $18.4B (2021) -> $34.5B (2025); 2026 Q1-Q3 $8.5B / $8.9B / $10.0B. Net income 2025 $208M; 2026 Q1-Q3 -$266M / -$570M / -$501M. Cash $5.44B, debt $1.76B (30 Sep 2026). CFO $1.77B vs capex $1.25B (2025). Diluted shares ~1,800M. Reference value only."
+
+market:
+  price: 18.46             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 1800
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1107
+  long_term_debt: 654
+  lease_liabilities: 0
+  cash: 5444
+  short_term_investments: 0
+  operating_cash_needed: 2500    # [Inference] supplier payables $7.5B fund much of the cash
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 18406, net_income: -1543, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 20583, net_income: -92, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 24383, net_income: 1360, dividends: 0, buybacks_net: , equity_end: , d_and_a: 275, capex: 896, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 30268, net_income: 154, dividends: 0, buybacks_net: 174, equity_end: , d_and_a: 433, capex: 879, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 34534, net_income: 208, dividends: 0, buybacks_net: 238, equity_end: , d_and_a: 517, capex: 1251, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700   # reference only: ~2% net margin on ~$35B if Korea recovers and Taiwan losses shrink [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.2
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

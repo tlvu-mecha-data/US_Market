@@ -6332,3 +6332,7 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: ROE ~11%, profit flat since 2021.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — CPNG (Coupang): Too hard
+- Best normal year 2025 net income $208M on $34.5B revenue; Q1-Q3 2026 net loss $1.34B after the 33.7M-account data leak, ~$409M privacy fine, $248M warehouse fire and Taiwan losses (up to ~$1.1B in 2026). Founder voting control.
+- Reference value $4.39 vs price $18.46. Duet consumer discretionary lane (row 91i).

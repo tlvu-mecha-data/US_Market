@@ -420,7 +420,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91f | ~~HMC~~ | autos | see industry | Duet | done | Watch $22.87 (price $34.96) | 2026-12-22 |
 | 91g | ~~JD~~ | internet_platforms | see industry | Duet | done | Watch $25.71 (price $26.25) | 2026-12-22 |
 | 91h | ~~SN~~ | building_construction | see industry | Duet | done | Watch $58.10 (price $253.36) | 2026-12-22 |
-| 91i | CPNG | internet_platforms | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; Coupang (Korea e-commerce), ~$33B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
+| 91i | ~~CPNG~~ | internet_platforms | see industry | Duet | done | Too hard (thin, unpredictable profit; data leak fallout) | 2026-12-22 |
 | 91j | TCOM | internet_platforms | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; Trip.com ADR, ~$28B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | 91k | RIVN | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; Rivian EVs, ~$20B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | 91l | HTHT | restaurants_leisure | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; H World hotels (China) ADR, ~$17B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
