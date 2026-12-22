@@ -8162,3 +8162,8 @@ Watch, buy price $17.51 vs $51.66 (Dec 21 close, per ADR). P/B-ROE: BVPS $129.96
 - Decision: **Watch**, buy price $18.30 (20%/yr price; intrinsic $31.20, 30% MOS $21.84). Price $28.69 (Dec 21 close), ~6%/yr expected.
 - Why: small kitchen appliances; operating profit flat at $31-39M a year since 2020; fails retained earnings test; almost no debt; Q2 2026 lifted by a likely one-off.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — TUYA (Tuya) — Watch (close to buy; price below its cash), buy price $1.40 (Duet)
+- Price $1.51 (Webull 2026-12-22). Owner earnings ~$29M; price below $976M cash; buy $1.40 (or $0.41 if the cash is tied up). Expected high if the cash is returned.
+- Main risk: cash held in China that can't be returned, and tariffs hitting its device-maker customers.
+- Write-up: industries/software/TUYA/.
