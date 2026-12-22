@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "CSR"
+name: "Centerspace"
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # apartment REIT, ~65 communities in the Midwest and Mountain West (Minneapolis, Denver, etc.)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; strategic review outcome from news (finviz, multifamilydive)"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Cash from operations $92M (2022), 90M, 98M, 98M (2025), flat; TTM $78M after selling properties. Interest paid $31-41M a year. 2026 strategic review ended with ~$245M of planned property sales instead of a sale of the company [Reference: news]. Q3 2026 included a $144M gain on sales; debt cut to $813M; cash $116M. Shares ~16.8M plus ~2M operating-partnership units."
+
+market:
+  price: 58.53
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 18.8   # common + partnership units [Inference from minority interest]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 819      # $813M debt + $6M preferred
+  lease_liabilities: 0
+  cash: 116
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 0, net_income: -18, dividends: 52, buybacks_net: 2, d_and_a: 106, capex: 161, sbc: , interest_expense: 31, other_adjustments: 0}
+  - {year: 2023, revenue: 0, net_income: 49, dividends: 51, buybacks_net: 12, d_and_a: 103, capex: 101, sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: -14, dividends: 51, buybacks_net: -10, d_and_a: 108, capex: 58, sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: 23, dividends: 52, buybacks_net: 14, d_and_a: 115, capex: 240, sbc: , interest_expense: 41, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 100 # UNLEVERED. Cash from operations + interest ≈ $130-139M a year to 2025, ~$115M TTM after
+                                  # sales; less ~$25M upkeep capex; use $100M for the smaller portfolio [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.025              # [Inference] Midwest rents rise slowly but steadily
+  growth_6_10: 0.025
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess] apartment REIT
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
