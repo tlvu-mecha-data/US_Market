@@ -1687,8 +1687,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-127 | ~~LE~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (new structure) | 2026-12-22 |
 | CDS-128 | ~~TLYS~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-129 | ~~CPHC~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $9.09 | 2026-12-22 |
-| CDS-130 | MLCO | restaurants_leisure | neutral | Duet | to do | Group 9 (added 2026-12-22, coordinator note: foreign consumer discretionary under $2B and US under $1B, profitable, not in queue): Melco Resorts (Macau and Cyprus casinos, ADR), $1.30B | 2026-12-22 |
-| CDS-131 | TRVG | internet_platforms | neutral | Duet | to do | Group 9 (added 2026-12-22, coordinator note: foreign consumer discretionary under $2B and US under $1B, profitable, not in queue): trivago (German hotel search, ADR), $0.38B | 2026-12-22 |
+| CDS-130 | ~~MLCO~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
+| CDS-131 | TRVG | internet_platforms | neutral | Duet | in progress | Group 9 (added 2026-12-22, coordinator note: foreign consumer discretionary under $2B and US under $1B, profitable, not in queue): trivago (German hotel search, ADR), $0.38B | 2026-12-22 |
 | CDS-132 | CDRO | restaurants_leisure | neutral | Duet | to do | Group 9 (added 2026-12-22, coordinator note: foreign consumer discretionary under $2B and US under $1B, profitable, not in queue): Codere Online (online betting in Spain and Latin America), $0.35B | 2026-12-22 |
 | CDS-133 | TBCH | tech_hardware | neutral | Duet | to do | Group 9 (added 2026-12-22, coordinator note: foreign consumer discretionary under $2B and US under $1B, profitable, not in queue): Turtle Beach (gaming headsets and controllers), $0.27B | 2026-12-22 |
 | CDS-134 | AOUT | restaurants_leisure | neutral | Duet | to do | Group 9 (added 2026-12-22, coordinator note: foreign consumer discretionary under $2B and US under $1B, profitable, not in queue): American Outdoor Brands (outdoor and shooting gear), $0.21B | 2026-12-22 |
