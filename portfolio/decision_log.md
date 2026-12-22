@@ -4687,3 +4687,4 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 - Method: EV/owner earnings ~$350M unlevered; EV $7.2B; growth 4%/3%/3%, exit 16x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4.7B unlevered (2019-25 avg net ~$3.9B, fewer shares); EV ~$106.5B = 22.7x. Growth 3%/2%, exit 11x, MOS 40% (high risk, like PSX). Expected ~-5%/yr on normal margins. Q3 2026 EPS $23.89 is a boom. Near-zero net debt; shares down a third since 2019.

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VLO"
+name: "Valero Energy Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # refining margins swing wildly (2020 loss, 2022 $11.5B profit); 2026 is a boom year on Middle East supply shocks; MOS 40% like PSX
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Valero Q3 2026 results (Zacks summary of the Oct 2026 release; 10-Q on sec.gov not read); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: EPS $23.89 (adjusted $23.90 vs $3.66); refining operating income $8.78B, margin $39.24/bbl vs $13.14; throughput 2.97M bbl/d. Renewable diesel (DGD JV) op. income $353M, ethanol $272M. Op. cash $6.93B; capex $432M; returned 52% of adjusted op. cash. Cash $9.84B, debt $8.58B + finance leases $2.42B; net debt/cap 4%. Minority = Darling's 50% of Diamond Green Diesel. Shares 279M (414M in 2019)."
+
+market:
+  price: 360.98
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 279
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 989
+  long_term_debt: 10012
+  lease_liabilities: 0
+  cash: 9840
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 3110
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 108324, net_income: 2422, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 64912, net_income: -1421, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 113977, net_income: 930, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 176383, net_income: 11528, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 144766, net_income: 8835, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 129881, net_income: 2770, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 122687, net_income: 2348, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4700  # [Inference] mid-cycle, unlevered: net income averaged ~$3.9B 2019-25 (range -$1.4B to +$11.5B);
+                                   # on today's lower share count and leaner balance sheet use ~$4.25B + ~$0.45B after-tax interest.
+                                   # 2026 is a boom year (Q3 EPS $23.89).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
