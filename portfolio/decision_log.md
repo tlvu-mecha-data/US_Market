@@ -4267,3 +4267,14 @@ Format:
 - Price $57.00 (Webull 2026-12-22). Owner earnings ~$310M unlevered, Parsons' share after JV partners [Inference]; EV ~$7.3B = ~23.5x. Growth 6%/5%, exit 15x, MOS 30%: intrinsic $40, ~0%/yr expected.
 - ROE ~9-10%. Main risk: fixed-price contract losses (Q2 2026 op profit $1M) and flat revenue after a big contract ended.
 - Write-up: `industries/it_services/PSN/`.
+
+## 2026-12-22 — LAD (Lithia & Driveway) — Watch at $136.58 (Duet)
+
+- Decision: Watch. Buy price $136.58 (20%-a-year price with a 12x exit; intrinsic $399.29 less 40% is $239.58). Price $292.71
+  (2026-12-21), ~114% above; ~10.7%/yr expected.
+- Why: largest US dealer, ~8x earnings, heavy buybacks; but net debt / adjusted EBITDA 3.07x, profit per car normalising (net income
+  $1.25B in 2022 -> ~$0.8B), in-house lender credit risk, retained test fails (~7-11c).
+- Method: EV/owner earnings ~$975M unlevered (normal NI ~$820M + after-tax non-vehicle interest); EV $11.6B (floor plan and finance-arm
+  debt excluded) = 11.9x; growth 4%/3%/2%, exit 12x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
