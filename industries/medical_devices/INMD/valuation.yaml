@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "INMD"
+name: "InMode Ltd."
+industry: "medical_devices"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; price Webull pre_close = close 2026-12-21"
+notes: "Deep dive 2026-12-22 (Duet small cap lane). Israeli maker of aesthetic (skin tightening, body shaping) devices. Owner earnings ~$55m = TTM operating income ~$66m after ~15% tax, interest on cash left out because cash is counted in EV [Inference]. Cyclical consumer spending: we use today's lower level, not the 2022-23 peak."
+
+market:
+  price: 12.14
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 58.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 513
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 206, net_income: 75, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 358, net_income: 165, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 454, net_income: 162, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 492, net_income: 198, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 395, net_income: 181, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 370, net_income: 94, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 55
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.0
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.11
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

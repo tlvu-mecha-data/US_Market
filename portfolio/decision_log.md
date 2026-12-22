@@ -6315,3 +6315,5 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 - Review on: Q3 FY2027 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
 Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.2B (adjusted EPS ~$2.4). EV $31.1B, 14.1x. Exit 12x, MOS 35% (high risk). Intrinsic $30.44. Expected ~6.9%/yr. YTD FCF $947M, buybacks $558M; North America falling, international growing.
+## 2026-12-22 — INMD (InMode) — Watch at $10.51 (Duet small cap lane)
+- Price $12.14, ~15% above buy. $513m net cash vs ~$700m market value; profit down from 2023 peak; fails 20c. High risk (Israel, cosmetic demand).
