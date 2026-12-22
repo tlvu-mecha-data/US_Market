@@ -5960,3 +5960,7 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Why: Canada's best bank (protected oligopoly, wealth arm), ROE ~15%; but 2.37x book; housing/household debt risk
 - Method: P/B-ROE, book $75.92 USD, normal ROE 15% (EPS ~$11.40), growth 5%, exit 1.9x, MOS 25%
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — SAP — Watch, buy price $125.53
+- Biggest risk: AI changing ERP; currency
+- Write-up: see the company folder (Duet tech lane).

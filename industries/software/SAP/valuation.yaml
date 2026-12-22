@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SAP"
+name: "SAP SE"
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet (reported in EUR, converted to USD at ~1.17 USD per EUR, the rate implied by Webull's USD EPS); ADR close 2026-12-21 (1 ADR = 1 share)"
+notes: "EPS (EUR) 2018-25: 3.42, 2.78, 4.35, 4.45, 1.94, 5.20, 2.65, 6.09; TTM ~$7.85 (USD, Webull). 2022 hit by Qualtrics write-down; 2023 includes Qualtrics sale gain; 2024 hit by ~EUR 3B restructuring (TODO check). 2025 (EUR): operating cash 9,156, capex 739, dividends 2,743, buybacks 1,937, repaid 3,488 of debt. Q3 2026 (EUR): cash 9,364, short-term investments 1,633, long-term investments 8,300, debt 10,588, equity 46,461. ~1,166m shares."
+
+market:
+  price: 201.15
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1166
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from EUR at 1.17"
+  short_term_debt: 2402
+  long_term_debt: 9986
+  lease_liabilities: 0
+  cash: 10956
+  short_term_investments: 1911
+  operating_cash_needed: 2000
+  minority_interest: 600
+  non_operating_assets: 5000
+
+history:
+  - {year: 2021, revenue: 33333, net_income: 6290, dividends: 2553, buybacks_net: -3309, equity_end: 45477, d_and_a: 2077, capex: 936, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 36153, net_income: 1998, dividends: 3352, buybacks_net: 1716, equity_end: 47131, d_and_a: 2218, capex: 1023, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 35474, net_income: 6978, dividends: 2802, buybacks_net: 1110, equity_end: 50521, d_and_a: 1606, capex: 918, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 40323, net_income: 3686, dividends: 3001, buybacks_net: 2464, equity_end: 53182, d_and_a: 1498, capex: 932, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 44046, net_income: 8571, dividends: 3209, buybacks_net: 2266, equity_end: 52099, d_and_a: 1534, capex: 865, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 9500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
