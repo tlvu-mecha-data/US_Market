@@ -3851,3 +3851,10 @@ Format:
 ## 2026-12-22 — NSC (Norfolk Southern) — Too hard (Duet)
 - Price $321.37 (Webull close 2026-12-21). Union Pacific deal: 1 UNP share + $88.82 cash; at UNP $282.65 the deal is worth ~$371.47 (15.6% gap). STB accepted the revised application May 28, 2026, no decision date (STB 26-13).
 - A regulatory bet, not a 10-year business holding. Standalone: 26.6x EV/OE, 20%-a-year price $82.46; fails 20c like the other rails. Revisit if the deal is blocked. Research: `industries/transportation/NSC/`.
+## 2026-12-22 — MOG-A (Moog) — Watch at $116.14 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $116.14 (20%-a-year price; intrinsic $191.02). Price $339.58 (2026-12-19); negative expected return.
+- Why: aerospace and defense flight controls; revenue up every year FY2021-26, FY2026 EPS jumped to $11.80 (from $7.33); thin margins
+  and weak cash conversion before; 20c passes (39c); ~31x owner earnings.
+- Method: EV/owner earnings ~$395M; EV $12.2B = 31x; growth 7%, exit 18x, MOS 30%. Webull FY2021-26.
+- Review on: Q1 FY2027 results (late Jan 2027).

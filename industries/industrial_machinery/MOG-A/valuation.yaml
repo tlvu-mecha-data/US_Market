@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends around Oct 1.
+# OE basis: [Inference] FY2026 profit before interest and tax = 484 (Webull op. line is after interest) + 66 interest - 21 one-off
+# gain = ~529 x (1-0.22) = ~413; maintenance capex ~ depreciation (capex 136 vs D&A 122); less ~20 stock pay = ~395.
+# Net income is continuing operations (FY2026 excludes a 42 gain on businesses sold).
+ticker: MOG-A
+name: Moog Inc. (Class A)
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (years end around Oct 1), FY2026 balance sheet, Webull price (symbol "MOG A"); equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Precision motion and flight controls for military and commercial aircraft,
+  space and defense, and industrial systems [Reference]. Oct 3, 2026 debt 1,051 incl. leases, cash 76.
+market:
+  price: 339.58
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 33.0
+balance_sheet:
+  short_term_debt: 68
+  long_term_debt: 817
+  lease_liabilities: 167
+  cash: 76
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2852, net_income: 157, dividends: 32, buybacks_net: 24, equity_end: 1409, d_and_a: 90, capex: 129, sbc: 0}
+- {year: 2022, revenue: 3036, net_income: 155, dividends: 33, buybacks_net: 32, equity_end: 1371, d_and_a: 88, capex: 139, sbc: 0}
+- {year: 2023, revenue: 3316, net_income: 175, dividends: 34, buybacks_net: 8, equity_end: 1553, d_and_a: 89, capex: 177, sbc: 0}
+- {year: 2024, revenue: 3609, net_income: 209, dividends: 35, buybacks_net: 16, equity_end: 1752, d_and_a: 96, capex: 152, sbc: 0}
+- {year: 2025, revenue: 3861, net_income: 235, dividends: 36, buybacks_net: 119, equity_end: 1912, d_and_a: 104, capex: 145, sbc: 0}
+- {year: 2026, revenue: 4523, net_income: 378, dividends: 38, buybacks_net: 134, equity_end: 2285, d_and_a: 122, capex: 136, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 395
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
