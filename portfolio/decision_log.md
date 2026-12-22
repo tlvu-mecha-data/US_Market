@@ -3090,3 +3090,10 @@ Format:
 - Thesis: sticky observability software, revenue +17%, ~28% cash flow margin before stock pay.
 - Biggest risk: ~49x owner earnings after stock pay (~15% of revenue); strong rivals; new $1.41B debt for buybacks.
 - Write-up: industries/software/DT/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — ALL (Allstate) — Watch at $153.82 (Duet)
+
+- Decision: Watch. Buy price $153.82 (20%-a-year price; intrinsic $263.60 less 30% is $184.52). Price $257.79; ~6.8%/yr expected.
+- Why: TTM EPS $44 (5.8x) is a peak after auto price rises and low catastrophes; ROE swung -5% to 48% in 5 years;
+  narrow moat vs Progressive; retained test passes (78c, flattered by 2025).
+- Method: P/B-ROE, book $129.76, normal ROE 16% (EPS ~$20.80), growth 5%, exit 1.6x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).

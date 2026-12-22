@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: ALL
+name: The Allstate Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, US_Market insurance study); Webull Dec 22 snapshot (book value, TTM EPS, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). US #2 car and #3 home insurer. TTM EPS $44.14 after very low catastrophe losses and auto price rises (price 5.8x TTM). ROE on start-of-year equity
+  swings: 2021 5%, 2022 -5%, 2023 -1%, 2024 26%, 2025 48%; 10-yr avg ~15%. Normal 16% x BVPS $129.76 = $20.8 [Inference].'
+market:
+  price: 257.79
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 247
+history:
+- year: 2015
+  net_income: 2171.0
+  dividends: 483.0
+  buybacks_net: 0
+  equity_end: 20025.0
+- year: 2016
+  net_income: 1877.0
+  dividends: 486.0
+  buybacks_net: 0
+  equity_end: 20573.0
+- year: 2017
+  net_income: 3554.0
+  dividends: 525.0
+  buybacks_net: 0
+  equity_end: 22551.0
+- year: 2018
+  net_income: 2160.0
+  dividends: 614.0
+  buybacks_net: 0
+  equity_end: 21312.0
+- year: 2019
+  net_income: 4847.0
+  dividends: 653.0
+  buybacks_net: 0
+  equity_end: 25998.0
+- year: 2020
+  net_income: 5576.0
+  dividends: 668.0
+  buybacks_net: 0
+  equity_end: 30217.0
+- year: 2021
+  net_income: 1614.0
+  dividends: 885.0
+  buybacks_net: 0
+  equity_end: 24944.0
+- year: 2022
+  net_income: -1289.0
+  dividends: 926.0
+  buybacks_net: 0
+  equity_end: 17488.0
+- year: 2023
+  net_income: -188.0
+  dividends: 925.0
+  buybacks_net: 0
+  equity_end: 17770.0
+- year: 2024
+  net_income: 4667.0
+  dividends: 962.0
+  buybacks_net: 0
+  equity_end: 21442.0
+- year: 2025
+  net_income: 10282.0
+  dividends: 1036.0
+  buybacks_net: 0
+  equity_end: 30610.0
+financial:
+  bvps: 129.76
+  sustainable_roe: 0.16
+  retention: 0.35
+  eps_normalized: 20.8
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
