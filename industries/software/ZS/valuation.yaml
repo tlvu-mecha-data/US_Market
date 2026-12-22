@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ZS"
+name: "Zscaler, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year (FY2026 EPS -$0.39); ~$0.8B free cash flow exists only after adding back ~$0.8B+ of stock pay. Reference price only."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year ends Jul 31), Q1 FY2027 balance sheet, snapshot TTM EPS -$0.49; Webull close 2026-12-21"
+notes: "EPS FY2022-26 -$2.77, -1.40, -0.39, -0.27, -0.39; TTM -$0.49. Revenue ~3.4B in FY2026 (+~25%, approximate). FY2026: operating cash 1,130, capex 351, acquisitions/investments ~2.3B. Q1 FY2027: cash and investments 3,891, convertible debt 1,697, equity 2,793, 164m shares."
+
+market:
+  price: 286.19
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 164.1
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 1697
+  lease_liabilities: 0
+  cash: 1195
+  short_term_investments: 2696
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 1617, net_income: -202, dividends: 0, buybacks_net: -46, equity_end: 715, d_and_a: 67, capex: 129, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2169, net_income: -58, dividends: 0, buybacks_net: -64, equity_end: 1254, d_and_a: 81, capex: 195, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2676, net_income: -41, dividends: 0, buybacks_net: -67, equity_end: 1762, d_and_a: 121, capex: 246, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 3361, net_income: -63, dividends: 0, buybacks_net: -63, equity_end: 2549, d_and_a: 192, capex: 351, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.18
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

@@ -5678,3 +5678,7 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
 - Price $98.89 (close 2026-12-21); about −7%/yr. Clinic partners own a big slice ($358m book); EV incl. partners ~35x owner earnings ~$59m. Fails 20c.
 
 Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE ~10.5%, 2026 adjusted EPS $6.07-6.12, 2027 $6.53-6.63, long-term 7-9%. Fair P/B 1.10x, intrinsic $65.84, MOS 30% (low risk). Expected ~2.3%/yr. Essential merger pending. 20-cent test fails (~16c).
+
+## 2026-12-22 — ZS — Too hard, reference buy price $120.08
+- Biggest risk: Stock pay; bundled competition
+- Write-up: see the company folder (Duet tech lane).
