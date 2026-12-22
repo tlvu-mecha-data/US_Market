@@ -7518,3 +7518,5 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Review when: several years of low inflation and stable peso with ROE above 15%.
 
 Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earnings ~$7.3B (~$70 Brent, ~$10 gas). EV $99B, 13.6x. Exit 10x, MOS 30%. Intrinsic $29.77. Expected ~2.7%/yr. Q3 2026 adjusted net income $2.86B at $92 liquids/$20 gas; net debt ratio 3.8%. 20-cent test n/a.
+## 2026-12-22 — NOG — Too hard (unpredictable): non-operated oil and gas stakes; losses 2020 and TTM, large write-downs, share count more than doubled
+- No deep dive (Duet mid/small cap lane).

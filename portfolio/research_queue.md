@@ -900,8 +900,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-123 | ~~BDC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $44.01 (price $105.56, ~8.7%/yr; Ruckus deal) | 2026-12-22 |
 | IMS-124 | ~~ARLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: coal miner, loss 2020, profit swings; no deep dive | 2026-12-22 |
 | IMS-125 | ~~WFRD~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: 2019 bankruptcy, losses 2020-21, sales falling; no deep dive | 2026-12-22 |
-| IMS-126 | NOG | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: NORTHERN OIL & GAS, INC., public float $2.7B | 2026-12-22 |
-| IMS-127 | CXT | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Crane NXT, Co., public float $2.6B | 2026-12-22 |
+| IMS-126 | ~~NOG~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas stakes, losses 2020 and TTM, write-downs; no deep dive | 2026-12-22 |
+| IMS-127 | CXT | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Crane NXT, Co., public float $2.6B | 2026-12-22 |
 | IMS-128 | KRMN | aerospace_defense | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Karman Holdings Inc., public float $2.6B | 2026-12-22 |
 | IMS-129 | VSEC | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: VSE CORP, public float $2.6B | 2026-12-22 |
 | IMS-130 | ~~HUBG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Skipped: already Too hard in the transportation study (restated 2023-24 reports, Nasdaq notice); no deep dive | 2026-12-22 |
