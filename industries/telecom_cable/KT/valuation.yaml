@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "KT"
+name: "KT Corporation"
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in KRW, converted at ~1,430 KRW per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); NYSE ADR close 2026-12-21 (1 ADS = 0.5 share; ~477m ADS)"
+notes: "Revenue (KRW trn) 2021-25: 24.9, 25.7, 26.4, 26.4, 28.2. Net income to common 1.35, 1.26, 1.01, 0.47 (restructuring year), 1.73. Webull normalised EPS 2025 KRW 6,767 per share. 2025: operating cash 4.94, capex 4.04, dividends 0.58, buybacks 0.25. Sep 2026 (KRW trn): cash and short investments 4.83, long-term investments 5.23, debt 12.42 incl leases, minority 1.91, equity 20.25. 52-week range $16.01-23.59."
+
+market:
+  price: 17.47
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 477.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from KRW at 1,430; long-term investments counted at half"
+  short_term_debt: 2909
+  long_term_debt: 5106
+  lease_liabilities: 668
+  cash: 2128
+  short_term_investments: 1247
+  operating_cash_needed: 300
+  minority_interest: 1334
+  non_operating_assets: 1828
+
+history:
+  - {year: 2021, revenue: 17411, net_income: 947, dividends: 245, buybacks_net: 135, equity_end: , d_and_a: 2551, capex: 2973, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 17937, net_income: 883, dividends: 333, buybacks_net: 0, equity_end: , d_and_a: 2595, capex: 2788, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 18445, net_income: 705, dividends: 368, buybacks_net: 210, equity_end: , d_and_a: 2705, capex: 2918, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 18483, net_income: 328, dividends: 610, buybacks_net: 19, equity_end: , d_and_a: 2748, capex: 2353, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 19751, net_income: 1210, dividends: 404, buybacks_net: 175, equity_end: , d_and_a: 2753, capex: 2826, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
