@@ -7791,3 +7791,10 @@ Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner e
 - Price $15.38 (Webull 2026-12-22). Owner earnings ~$349M; EV ~$4.1B (~12x); no debt. Expected ~14.8%/yr.
 - Main risk: China's hiring slump or new rules for online platforms.
 - Write-up: industries/internet_platforms/BZ/.
+
+
+## 2026-12-22 — FLXS: Watch at $36.63
+
+- Decision: **Watch**, buy price $36.63 (20%/yr price; intrinsic $67.11, 35% MOS $43.62). Price $57.83 (Dec 21 close), ~8%/yr expected.
+- Why: debt-free furniture maker; margins up to ~9% after the 2020-21 restructuring; ~$64M buyback in FY2026; Q1 FY2027 margin fell to 6%; tariff exposure (Mexico, Asia).
+- Plain-English doc: pending (Claude Docs daily limit).

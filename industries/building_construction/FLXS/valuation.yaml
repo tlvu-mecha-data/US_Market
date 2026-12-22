@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FLXS"
+name: "Flexsteel Industries, Inc."
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # no debt, but furniture demand is cyclical and production is in Mexico and Asia (tariffs)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end 30 June), quarters Q4 FY2026 and Q1 FY2027 (30 Sep 2026), price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Upholstered and case furniture sold through furniture stores and online, made in Juarez (Mexico) and sourced from Asia [Reference]. Restructured in FY2020-21 (closed US plants, exited hospitality/RV seating [Reference]); FY2020 included ~$21M one-off charges. Bought back ~$64M of shares in FY2026 (shares 5.3M to 4.1M); TODO: need 10-K to see whether this was a tender offer. Q1 FY2027 operating margin 6.0% vs 14.2% in Q4 FY2026. No debt; cash $4M at Q1 FY2027."
+
+market:
+  price: 57.83             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 4.37   # Q1 FY2027 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 4
+  short_term_investments: 0
+  operating_cash_needed: 4    # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 367, net_income: -27, dividends: 7, buybacks_net: 2, equity_end: 176, d_and_a: 8, capex: 4, sbc: , interest_expense: 0, other_adjustments: 21}
+  - {year: 2021, revenue: 479, net_income: 23, dividends: 3, buybacks_net: 30, equity_end: 168, d_and_a: 5, capex: 3, sbc: , interest_expense: 0, other_adjustments: -2}
+  - {year: 2022, revenue: 544, net_income: 2, dividends: 4, buybacks_net: 35, equity_end: 132, d_and_a: 5, capex: 4, sbc: , interest_expense: 1, other_adjustments: -1}
+  - {year: 2023, revenue: 394, net_income: 15, dividends: 3, buybacks_net: 4, equity_end: 142, d_and_a: 5, capex: 5, sbc: , interest_expense: 1, other_adjustments: -2}
+  - {year: 2024, revenue: 413, net_income: 11, dividends: 3, buybacks_net: 2, equity_end: 150, d_and_a: 4, capex: 5, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2025, revenue: 441, net_income: 20, dividends: 4, buybacks_net: 0, equity_end: 168, d_and_a: 4, capex: 3, sbc: , interest_expense: 0, other_adjustments: 5}
+  - {year: 2026, revenue: 459, net_income: 33, dividends: 4, buybacks_net: 64, equity_end: 133, d_and_a: 4, capex: 4, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 23    # UNLEVERED [Inference]. Operating profit ~$30M over the cycle (FY2021 $31M, FY2022-24 $7-17M,
+                                   # FY2025 $31M before one-offs, FY2026 $43M) x 0.77 after tax = ~23, + D&A ~$4M - capex ~$4M.
+                                   # Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

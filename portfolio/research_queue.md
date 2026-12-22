@@ -1461,8 +1461,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-94 | ~~GCO~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $13.26 | 2026-12-22 |
 | CDS-95 | ~~JACK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
 | CDS-96 | ~~JOUT~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $19.92 | 2026-12-22 |
-| CDS-97 | FLXS | building_construction | neutral | Duet | in progress | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Flexsteel Industries (furniture maker) | 2026-12-22 |
-| CDS-98 | DBI | retail | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Designer Brands (DSW shoe stores) | 2026-12-22 |
+| CDS-97 | ~~FLXS~~ | building_construction | neutral | Duet | done | done 2026-12-22, Watch at $36.63 | 2026-12-22 |
+| CDS-98 | DBI | retail | neutral | Duet | in progress | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Designer Brands (DSW shoe stores) | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
