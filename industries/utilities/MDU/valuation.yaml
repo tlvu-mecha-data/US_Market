@@ -1,0 +1,44 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: MDU
+name: MDU Resources Group, Inc.
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2022-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Now a regulated electric and gas utility in the Dakotas, Montana, Wyoming,
+  Oregon, Washington and Idaho plus a gas pipeline, after spinning off Knife River (2023) and Everus (2024) [Reference]. Q3 2026 debt
+  2,595, equity 2,971, 213.4M shares. Earnings seasonal (winter gas).
+market:
+  price: 18.14
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 212.7
+balance_sheet:
+  short_term_debt: 25
+  long_term_debt: 2570
+  lease_liabilities: 0
+  cash: 28
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2024, revenue: 1758, net_income: 181, dividends: 104, buybacks_net: 0, equity_end: 2750, d_and_a: 200, capex: 0, sbc: 0}
+- {year: 2025, revenue: 1875, net_income: 191, dividends: 111, buybacks_net: 0, equity_end: 2850, d_and_a: 207, capex: 0, sbc: 0}
+financial:
+  bvps: 13.92               # [Fact] equity $2,971m at 30 Sep 2026 / 213.4m shares (Webull)
+  sustainable_roe: 0.075    # [Inference] continuing-business ROE ~6.7-7% in 2024-25; allowed returns higher [Reference]
+  retention: 0.38           # [Fact] dividend ~$0.57 a year vs EPS ~$0.93
+  eps_normalized: 0.95      # [Inference] 2025 EPS $0.93 from continuing operations; TTM $0.92
+  growth_1_5: 0.06
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.2              # [Inference] ~16x year-5 EPS at ~7.5% ROE; trades at ~1.3x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated), but low earned returns

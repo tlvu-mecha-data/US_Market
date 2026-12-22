@@ -6942,3 +6942,6 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Review on: 2026 results (Feb 2027).
 ## 2026-12-22 — ALC (Alcon) — Watch at $30.00 (Duet foreign lane)
 - Price $76.80; ~23x owner earnings ~$1.75bn; low debt; profit flat since 2023. ~0.7%/yr.
+## 2026-12-22 — MDU — Watch $5.70 vs $18.14; 1.3x book at ~7% ROE; ~5%/yr
+- Biggest risk: low earned return vs price; debt and spending ahead
+- Write-up: see the company folder (Duet mid/small cap lane).
