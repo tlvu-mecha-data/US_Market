@@ -752,6 +752,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BMY](../industries/pharma_biotech/BMY/research.md) | pharma_biotech | neutral | $55.75 | 2026-12-21 | $44.61 | **$15.23** | 265.9% above | -2.3% | 14.8% | — | EV/OE 12.0x | 2026-12-22 |
 |  | [ZBH](../industries/medical_devices/ZBH/research.md) | medical_devices | tailwind | $102.88 | 2026-12-21 | $91.64 | **$28.01** | 267.3% above | 2.1% | 5.3% | — | EV/OE 18.5x | 2026-12-22 |
 |  | [CNC](../industries/healthcare_services/CNC/research.md) | healthcare_services | headwind | $64.15 | 2026-12-21 | $82.32 | **$17.36** | 269.5% above | 3.4% | 1.7% | -485.2% | EV/OE 12.8x | 2026-12-22 |
+|  | [NHC](../industries/healthcare_services/NHC/research.md) | healthcare_services | tailwind | $185.00 | 2026-12-21 | $97.26 | **$50.01** | 269.9% above | -4.9% | — | 42.9% | EV/OE 28.0x | 2026-12-22 |
 |  | [HEI](../industries/aerospace_defense/HEI/research.md) | aerospace_defense | tailwind | $344.27 | 2026-12-17 | $131.18 | **$91.83** | 274.9% above | -3.7% | 18.0% | 31.3% | EV/OE 50.9x | 2026-12-18 |
 |  | [CVX](../industries/energy/CVX/research.md) | energy | neutral | $204.29 | 2026-12-21 | $104.52 | **$53.89** | 279.1% above | -7.6% | 14.0% | — | EV/OE 27.0x | 2026-12-21 |
 |  | [FNV](../industries/materials/FNV/research.md) | materials | neutral | $251.72 | 2026-12-21 | $110.45 | **$66.27** | 279.8% above | -7.7% | 9.2% | 78.8% | EV/OE 43.7x | 2026-12-21 |
