@@ -11761,7 +11761,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 
 ## 2026-12-22 — ATEX — second look, stays Too hard (Duet)
 
-- Anterix: TTM GAAP earnings $0.38 a share but the price is ~280x sales; profit comes from one-off spectrum sale gains, not from a steady business. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+- Anterix: TTM GAAP earnings $0.38 a share but the price is ~280x sales; the latest quarter shows $4.83 a share, so earnings come from one-off items [Inference], not a steady business. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
 
 ## 2026-12-22 — VIAV — second look, stays Too hard (Duet)
 
