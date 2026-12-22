@@ -3194,4 +3194,10 @@ Format:
 - Why: naval nuclear, defense electronics and power equipment on long programmes; revenue up every year 2020-25, EPS $4.80 →
   $12.87, 20c passes (54c), buybacks, low debt. Priced at ~33x owner earnings.
 - Method: EV/owner earnings ~$600M; EV $19.5B = 32.6x; growth 8%, exit 20x, MOS 30%. Webull FY2020-25 + Q3 2026.
+
+## 2026-12-22 — USFD (US Foods) — Watch at $37.48 (Duet)
+
+- Decision: Watch. Buy price $37.48 (20%-a-year price; intrinsic ~$78). Price $109.36; ~2%/yr.
+- Why: #2 foodservice distributor, margins up, $1.8B buybacks 2024-25; but fails 20c (~16.5c), ROE ~9-15%, debt $5.4B, EV/OE ~27x.
+- Method: unlevered OE ~$1.07B; growth 9%/6%; exit 18x. Webull.
 - Review on: FY2026 results (Feb 2027).

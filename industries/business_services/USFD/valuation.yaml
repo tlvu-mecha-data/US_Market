@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "USFD"
+name: "US Foods Holding Corp."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # thin-margin food distribution to restaurants; restaurant traffic cycles; debt ~$5.4B; Sysco and PFGC compete
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price. TODO: check against the Q3 2026 10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane; consumer staples by GICS, business_services folder here). Owner earnings add back amortization of deal intangibles (~$0.1B) and one-off charges."
+
+market:
+  price: 109.36            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 217.7  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "FY2025 (27 Dec 2025); TODO Q3 2026 balance sheet"
+  short_term_debt: 305
+  long_term_debt: 5063
+  lease_liabilities: 0
+  cash: 41
+  short_term_investments: 0
+  operating_cash_needed: 400
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 25939, net_income: 385, dividends: 0, buybacks_net: -38, equity_end: 3709, d_and_a: 362, capex: 258, sbc: , interest_expense: 173, other_adjustments: 0}
+  - {year: 2020, revenue: 22885, net_income: -254, dividends: 0, buybacks_net: -512, equity_end: 4049, d_and_a: 422, capex: 189, sbc: , interest_expense: 216, other_adjustments: 0}
+  - {year: 2021, revenue: 29487, net_income: 121, dividends: 28, buybacks_net: -35, equity_end: 4269, d_and_a: 378, capex: 274, sbc: , interest_expense: 185, other_adjustments: 0}
+  - {year: 2022, revenue: 34057, net_income: 228, dividends: 37, buybacks_net: -23, equity_end: 4495, d_and_a: 372, capex: 265, sbc: , interest_expense: 243, other_adjustments: 0}
+  - {year: 2023, revenue: 35597, net_income: 499, dividends: 7, buybacks_net: 244, equity_end: 4749, d_and_a: 395, capex: 309, sbc: , interest_expense: 294, other_adjustments: 0}
+  - {year: 2024, revenue: 37877, net_income: 494, dividends: 0, buybacks_net: 905, equity_end: 4528, d_and_a: 438, capex: 341, sbc: , interest_expense: 284, other_adjustments: 0}
+  - {year: 2025, revenue: 39424, net_income: 676, dividends: 0, buybacks_net: 942, equity_end: 4307, d_and_a: 462, capex: 410, sbc: , interest_expense: 300, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1070  # UNLEVERED. TTM Q3 2026 operating income $1,351m + one-offs ~$54m + deal amortization ~$100m = ~$1.5B
+                                   # x (1 - 25.5%) = $1.12B + depreciation ~$0.37B - capex ~$0.42B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.255
+  growth_1_5: 0.09                 # [Inference] ~3-4% volume + margin gains; OE roughly tripled 2021-2025 off a pandemic low
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15          # [Inference]
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
