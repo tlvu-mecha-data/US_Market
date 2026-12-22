@@ -7553,3 +7553,5 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — OOMA — Too hard (Duet)
 - OOMA: Too hard. ~4% GAAP margin at ~55x earnings.
 - Revisit: Two years of GAAP operating margin above ~10%.
+## 2026-12-22 — KRMN — Too hard (too expensive to value): 2025 listing, short record, ~100x earnings
+- No deep dive (Duet mid/small cap lane).
