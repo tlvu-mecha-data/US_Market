@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# EV/OE (kept below for reference) gives a meaningless buy price for a debt-funded utility. Regulated utility: maintenance capex = depreciation, growth capex (rate base) funded with debt and new
+# shares. 2025 operating profit 921 x (1-0.21) = ~728 (book tax is near zero thanks to repair deductions; a normal rate is used).
+# Normal year 740.
+ticker: WTRG
+name: Essential Utilities, Inc.
+industry: utilities
+type: financial   # valued like WEC (P/B-ROE, two-stage EPS): growth is funded with new debt and shares, so EV/owner earnings misleads
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated water and wastewater (Aqua, 8 states) and Peoples gas
+  utility in Pennsylvania (bought 2020) [Reference]. Agreed in 2025 to an all-stock merger with American Water Works (AWK)
+  [Reference; TODO confirm terms and timing from the 8-K]. Q3 2026 debt 8,700, cash 9.
+market:
+  price: 45.92
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 286.4
+balance_sheet:
+  short_term_debt: 670
+  long_term_debt: 8030
+  lease_liabilities: 0
+  cash: 9
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1463, net_income: 285, dividends: 233, buybacks_net: -743, equity_end: 4860, d_and_a: 257, capex: 836, sbc: 0}
+- {year: 2021, revenue: 1878, net_income: 432, dividends: 259, buybacks_net: -317, equity_end: 5293, d_and_a: 298, capex: 1021, sbc: 0}
+- {year: 2022, revenue: 2288, net_income: 465, dividends: 289, buybacks_net: -81, equity_end: 5360, d_and_a: 321, capex: 1063, sbc: 0}
+- {year: 2023, revenue: 2054, net_income: 498, dividends: 317, buybacks_net: -335, equity_end: 5775, d_and_a: 344, capex: 1199, sbc: 0}
+- {year: 2024, revenue: 2086, net_income: 595, dividends: 346, buybacks_net: -50, equity_end: 6190, d_and_a: 370, capex: 1330, sbc: 0}
+- {year: 2025, revenue: 2475, net_income: 616, dividends: 374, buybacks_net: -314, equity_end: 6797, d_and_a: 417, capex: 1430, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 740
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
+financial:
+  bvps: 24.89               # [Fact] equity $7,127.9m at 30 Sep 2026 / 286.4m shares (Webull)
+  sustainable_roe: 0.095    # [Inference] ROE on start-of-year equity 8.7-9.8% 2021-25; allowed returns ~9.5-10% [Reference]
+  retention: 0.40           # [Fact] 2025 dividend $1.34 vs EPS $2.20 (61% paid out)
+  eps_normalized: 2.15      # [Inference] 2025 EPS $2.20 included gains; TTM $2.00 (Webull)
+  growth_1_5: 0.06          # [Reference] company targets ~5-7% EPS growth; rate base ~8%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.7              # [Inference] ~17-18x year-5 EPS at ~9.5% ROE; trades at P/B 1.86 now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated water)

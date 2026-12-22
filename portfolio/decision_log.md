@@ -3661,3 +3661,10 @@ Format:
 ## 2026-12-22 — COKE (Coca-Cola Consolidated) — Watch, buy price $68.65 (Duet)
 - Price $218.85 (close 2026-12-21). Unlevered owner earnings ~$630m, EV/OE ~27x. Intrinsic ~$148. Expected ~−1%/yr at today's price.
 - Passes 20-cent test (~22c). Main risk: margins (13% operating vs ~4% in 2019) slipping as aluminum and fuel costs outrun price rises; $2.5B debt after buying out The Coca-Cola Company's stake.
+## 2026-12-22 — WTRG (Essential Utilities) — Watch at $16.12 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $16.12 (intrinsic $21.49 less 25%; 20%-a-year price $25.01). Price $45.92 (2026-12-19); ~5%/yr.
+- Why: regulated water and gas; EPS up every year 2020-25, ROE ~9%, 20c fails (14c) as capex is funded with debt ($8.7B) and new
+  shares; all-stock merger with American Water agreed in 2025 [Reference].
+- Method: P/B-ROE (like WEC): BVPS $24.89, ROE 9.5%, EPS $2.15 growing 6%/5%, exit 1.7x book, MOS 25%. Webull FY2020-25 + Q3 2026.
+- Review on: merger close or FY2026 results (Feb 2027).
