@@ -752,8 +752,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-077 | ~~TKR~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $52.64 (price $108.13, ~6.3%/yr) | 2026-12-22 |
 | IMS-078 | ~~SARO~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $13.22 (price $29.23, ~5.7%/yr) | 2026-12-22 |
 | IMS-079 | ~~POR~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $19.18 (price $43.66, ~7.8%/yr) | 2026-12-22 |
-| IMS-080 | SR | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: SPIRE INC, public float $4.4B | 2026-12-22 |
-| IMS-081 | ST | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Sensata Technologies Holding plc, public float $4.3B | 2026-12-22 |
+| IMS-080 | ~~SR~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $27.41 (price $78.92, ~4.6%/yr) | 2026-12-22 |
+| IMS-081 | ST | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Sensata Technologies Holding plc, public float $4.3B | 2026-12-22 |
 | IMS-082 | HRI | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: HERC HOLDINGS INC, public float $4.3B | 2026-12-22 |
 | IMS-083 | ADT | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: ADT Inc., public float $4.3B | 2026-12-22 |
 | IMS-084 | AROC | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Archrock, Inc., public float $4.3B | 2026-12-22 |

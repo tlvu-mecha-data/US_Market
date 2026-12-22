@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Valued like OGE (type financial, P/B-ROE, two-stage EPS): growth is funded with new debt and shares, so EV / owner earnings misleads.
+# History: Webull net income to common (FY ends 30 Sep); equity approximate before FY2026.
+ticker: SR
+name: Spire Inc.
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (years end 30 Sep), FY2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated gas utilities in Missouri, Alabama and Mississippi, plus a
+  gas pipeline and storage [Reference]. Bought Piedmont's Tennessee gas business from Duke in 2026 with debt [Reference]. FY2026 net
+  income includes ~$325M of one-off gains (discontinued items, likely a business sale) [Fact]; EPS before them $2.62. Debt 7,641
+  (1,788 short term) vs equity 3,459 at Sep 2026.
+market:
+  price: 78.92
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 59.2
+balance_sheet:
+  short_term_debt: 1896
+  long_term_debt: 5745
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 5
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: null, net_income: 257, dividends: 135, buybacks_net: 0, equity_end: 2700, d_and_a: null, capex: null, sbc: 0}
+- {year: 2022, revenue: null, net_income: 206, dividends: 140, buybacks_net: 0, equity_end: 2750, d_and_a: null, capex: null, sbc: 0}
+- {year: 2023, revenue: null, net_income: 202, dividends: 152, buybacks_net: 0, equity_end: 2950, d_and_a: null, capex: null, sbc: 0}
+- {year: 2024, revenue: null, net_income: 236, dividends: 170, buybacks_net: 0, equity_end: 3100, d_and_a: null, capex: null, sbc: 0}
+- {year: 2025, revenue: null, net_income: 257, dividends: 184, buybacks_net: 0, equity_end: 3200, d_and_a: null, capex: null, sbc: 0}
+- {year: 2026, revenue: null, net_income: 480, dividends: 195, buybacks_net: 0, equity_end: 3459, d_and_a: null, capex: null, sbc: 0}
+financial:
+  bvps: 58.52               # [Fact] equity $3,459m at 30 Sep 2026 / 59.1m shares (Webull)
+  sustainable_roe: 0.075    # [Inference] ROE on start-of-year equity ~7-8% in FY2023-25 before one-offs
+  retention: 0.25           # [Fact] dividend $3.30 a year vs normal EPS ~$4.40
+  eps_normalized: 4.40      # [Inference] FY2025 EPS $4.37 incl. items; company's own adjusted figure ~$4.5 [Reference]; FY2026 $2.62 before one-off gains
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.25             # [Inference] ~16x year-5 EPS at ~7.5% ROE; trades at ~1.35x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated gas), more debt after the Tennessee deal

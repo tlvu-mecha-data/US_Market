@@ -5898,3 +5898,10 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 - Method: unlevered owner earnings ~$820M, EV/OE 18x, growth 1% then 3%, exit 15x, MOS 30%.
 - Review on: Q3 FY2027 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — SR (Spire) — Watch at $27.41 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $27.41 (intrinsic $36.55 less 25%). Price $78.92 (2026-12-19); ~4.6%/yr expected.
+- Why: Missouri/Alabama/Mississippi gas utility, added Tennessee in 2026 with debt ($7.6B, $1.8B short term); ROE ~7-8%,
+  EPS below FY2021; retained test fails.
+- Method: P/B-ROE (type financial): ROE 7.5%, EPS $4.40, growth 5%/4%, exit 1.25x book, MOS 25%. Webull FY2021-26.
+- Review on: Q1 FY2027 results (Feb 2027).
