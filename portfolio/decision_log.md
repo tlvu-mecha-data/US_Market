@@ -5490,3 +5490,10 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 - Price $62.88 (Webull close 2026-12-19), TTM EPS $9.11 (6.9x), book $70.87/share (0.89x). Expected ~19.9%/yr: price only 0.5% above the buy price.
 - ROE 12-21% every year 2016-25; EPS +15%/yr. 20c test fails per share 2020-25 (~12c) after the 2023 drop. High risk, 35% margin.
 - Main risk: large rate-sensitive deposits (2023 scare) and credit events (Oct 2025 fraud-linked loan loss [Reference]). Write-up: industries/banks/WAL/.
+## 2026-12-22 — SWX (Southwest Gas) — Watch at $22.43 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $22.43 (intrinsic $29.90 less 25%). Price $81.73 (2026-12-19); ~3.9%/yr expected.
+- Why: now a pure gas utility in AZ/NV/CA after selling Centuri; earns ~6.5% on equity vs ~9.5% allowed; EPS lower than 2020;
+  retained test fails.
+- Method: P/B-ROE (type financial): ROE 7.5%, EPS $3.60, growth 5%/4%, exit 1.3x book, MOS 25%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

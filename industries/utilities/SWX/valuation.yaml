@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Valued like OGE (type financial, P/B-ROE, two-stage EPS): growth is funded with new debt and shares, so EV / owner earnings misleads.
+# History: Webull net income including discontinued items; equity approximate before 2026.
+ticker: SWX
+name: Southwest Gas Holdings, Inc.
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated natural gas distribution in Arizona, Nevada and California
+  [Reference]. Sold its Centuri (utility contractor) stake in 2025-26, so it is now a pure gas utility; 2025 net income includes
+  ~$205M from that sale and 2022 a large loss on the MountainWest pipeline [Reference/Fact]. Q3 2026 debt 3,532, equity 4,102,
+  72.5M shares.
+market:
+  price: 81.73
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 72.8
+balance_sheet:
+  short_term_debt: 33
+  long_term_debt: 3499
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: null, net_income: 232, dividends: 128, buybacks_net: 0, equity_end: 3100, d_and_a: null, capex: null, sbc: 0}
+- {year: 2021, revenue: null, net_income: 201, dividends: 140, buybacks_net: 0, equity_end: 3500, d_and_a: null, capex: null, sbc: 0}
+- {year: 2022, revenue: null, net_income: -203, dividends: 162, buybacks_net: 0, equity_end: 3250, d_and_a: null, capex: null, sbc: 0}
+- {year: 2023, revenue: null, net_income: 151, dividends: 176, buybacks_net: 0, equity_end: 3500, d_and_a: null, capex: null, sbc: 0}
+- {year: 2024, revenue: null, net_income: 199, dividends: 179, buybacks_net: 0, equity_end: 3550, d_and_a: null, capex: null, sbc: 0}
+- {year: 2025, revenue: null, net_income: 440, dividends: 180, buybacks_net: 0, equity_end: 4000, d_and_a: null, capex: null, sbc: 0}
+financial:
+  bvps: 56.61               # [Fact] equity $4,102m at 30 Sep 2026 / 72.5m shares (Webull)
+  sustainable_roe: 0.075    # [Inference] utility EPS ~$3.6 TTM on ~$56 book = ~6.5%; allowed ROEs ~9.5% [Reference], earned less because rate cases lag
+  retention: 0.28           # [Fact] dividend $2.58 a year vs EPS ~$3.60
+  eps_normalized: 3.60      # [Fact] TTM EPS from continuing operations $3.63
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.3              # [Inference] ~17x year-5 EPS at ~7.5% ROE; trades at ~1.44x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated gas)
