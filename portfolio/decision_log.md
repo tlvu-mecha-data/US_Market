@@ -7722,3 +7722,7 @@ Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.
 - Decision: **Watch**, buy price $15.47 (20%/yr price; intrinsic $39.99, 35% MOS $26.00). Price $45.51 (Dec 21 close), ~3%/yr expected.
 - Why: work and western boots; debt from the 2021 Muck/XtraTuf deal cut to $116M; ROE ~8%, fails the retained earnings test; 2026 profit lifted by ~$20M of one-off gains.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — STWD (Starwood Property Trust, Inc.) — Too hard (Duet)
+- Price $11.08 (Webull close 2026-12-19), TTM EPS -$0.67, book $16.03 (P/B 0.69x).
+- A large, levered commercial real estate lender whose loan losses in office and multifamily are still being worked through; we cannot judge credit quality loan by loan. Write-up: industries/real_estate/STWD/.
