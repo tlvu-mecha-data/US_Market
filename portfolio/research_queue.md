@@ -1454,3 +1454,16 @@ Murphy said "Continue" (2026-12-22); next group after rows 83-*. US-listed names
 | 84-10 | ~~BCH~~ | banks | neutral | Duet | done | Large Chilean bank, US-listed. | 2026-12-22 |
 | 84-11 | ~~BSBR~~ | banks | neutral | Duet | done | Large Brazilian bank, US-listed. | 2026-12-22 |
 | 84-12 | ~~WF~~ | banks | neutral | Duet | done | Large Korean bank, US-listed. | 2026-12-22 |
+
+## Duet lane (fourth group): US-listed financials and REITs, $5-15B, not yet studied (added 2026-12-22)
+
+Murphy's standing plan (keep studying every company not done yet). Foreign and US names worth about $5-15B that no queue row or folder covers; checked against the S&P 400/small cap Duet lane (FM-* rows). Corebridge (CRBG) and Annaly (NLY) skipped: already too hard / in FM lane. Biggest first.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| 85-1 | ARCC | asset_managers_brokers | neutral | Duet | in progress | US-listed, no deep dive yet: Ares Capital (largest business development company), $13B | 2026-12-22 |
+| 85-2 | BBD | banks | neutral | Duet | open | US-listed, no deep dive yet: Banco Bradesco (Brazil), $13B | 2026-12-22 |
+| 85-3 | FUTU | asset_managers_brokers | neutral | Duet | open | US-listed, no deep dive yet: Futu Holdings (online broker, Hong Kong), $13B | 2026-12-22 |
+| 85-4 | CNA | insurance | neutral | Duet | open | US-listed, no deep dive yet: CNA Financial (commercial insurer, 92% Loews), $12.5B | 2026-12-22 |
+| 85-5 | AEG | insurance | neutral | Duet | open | US-listed, no deep dive yet: Aegon (Transamerica), $12B | 2026-12-22 |
+| 85-6 | BSAC | banks | neutral | Duet | open | US-listed, no deep dive yet: Banco Santander Chile, $14.5B | 2026-12-22 |
