@@ -6495,3 +6495,5 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 ## 2026-12-22 — NBIS — Too hard (ref buy $33.35 vs $99.37)
 - Biggest risk: GPU obsolescence, debt, dilution
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — NVS (Novartis) — Watch at $59.98 (Duet foreign lane)
+- Price $146.82; ~20x owner earnings ~$16bn; growing again after spin-offs; net debt ~$39bn. ~2.3%/yr.
