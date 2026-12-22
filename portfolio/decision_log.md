@@ -7594,3 +7594,8 @@ Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Decision: Too hard (unpredictable earnings, short record). $24.71 (2026-12-22, Webull); market value ~$5.6B; 3.7x book.
 - Why: Short public record (IPO Sept 2025), lending profit tied to rates and loan sales; ~25x earnings.
 - Review when: Three years of profit through a slower housing market
+
+## 2026-12-22 — LZ (LegalZoom) — Watch, buy price $2.58 (Duet)
+- Price $4.12 (Webull 2026-12-22). Owner earnings ~$37M; EV ~$0.54B (~14.5x); no debt. Expected ~5.5%/yr.
+- Main risk: AI tools and cheaper rivals taking new-business filings.
+- Write-up: industries/it_services/LZ/.

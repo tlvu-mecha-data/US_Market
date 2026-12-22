@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LZ"
+name: "LegalZoom.com, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # online legal paperwork for small businesses and families (LLC setup, registered agent, wills,
+                           # trademarks) plus subscriptions [Reference]; heavy stock pay; AI tools and cheap rivals
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, cash flow FY2024-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Revenue grew from $620M (2022) to ~$797M TTM. GAAP operating profit TTM ~$40M (~5%) after stock pay (~$90-100M non-cash items in cash flow, kept as a cost). No debt and $182M cash; customers pay up front (~$228M other current liabilities, mostly deferred revenue). Shares cut from 196M (2022) to 169M."
+
+market:
+  price: 4.12              # Webull 2026-12-22 (52-week range $3.82-$10.51)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 169.0  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 181.7
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 620.0, net_income: -48.7, dividends: 0, buybacks_net: 0, d_and_a: 13.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 660.7, net_income: 14.0, dividends: 0, buybacks_net: 0, d_and_a: 12.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 681.9, net_income: 30.0, dividends: 0, buybacks_net: 162.6, d_and_a: 34.9, capex: 35.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 756.0, net_income: 15.4, dividends: 0, buybacks_net: 34.8, d_and_a: 44.1, capex: 30.3, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 37  # UNLEVERED. TTM operating profit ~$40M (stock pay kept as a cost) + ~$10M acquired amortization,
+                                 # capex roughly equal to other depreciation = ~$50M x 0.75 ≈ $37M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04               # [Inference] revenue +6.5% a year 2022-2025; business formations steady
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8              # buybacks
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
