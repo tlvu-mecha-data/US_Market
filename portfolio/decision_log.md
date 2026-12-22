@@ -10609,3 +10609,6 @@ Checked owner earnings, debt, cash and share counts against the latest filings (
 - MBC: $288M of operating leases added to debt; buy price $2.45 → $1.35 (price $5.43, ~9.1%/yr). Net debt 4.3x EBITDA per management.
 - SGU: $93M of operating leases added; $81M captive insurance collateral is not spare cash; buy price $6.48 → $4.40 (price $12.84, ~5.9%/yr).
 - GENC and ARTNA: debt, cash and share count match the latest quarter; no change.
+
+## 2026-12-22: filing check of consumer Watch names near their buy price (Duet)
+- EDU $40.99, TAL $11.55, VIPS $11.10, PDD $82.39, SE $55.06, HTHT $32.43, LAD $136.58, CROX $93.37: all hold after checking the latest 20-F/10-K and quarterly filings. No change.
