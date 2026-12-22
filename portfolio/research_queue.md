@@ -966,7 +966,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-045 | ~~WTS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $184.56 (price $349.15, ~4.8%/yr) | 2026-12-22 |
 | IMS-046 | ~~AMTM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.31 (price $25.04, ~9.1%/yr) | 2026-12-22 |
 | IMS-047 | ~~SSD~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $101.18 (price $181.94, ~4.8%/yr) | 2026-12-22 |
-| IMS-048 | ~~VMI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $227.54 (price $407.67, ~6.8%/yr) | 2026-12-22 |
+| IMS-048 | ~~VMI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $227.54 (price $407.67, ~6.8%/yr) Stock pay fix 12-22: buy $227.54 → $239.10. | 2026-12-22 |
 | IMS-049 | ~~AM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.65 (price $20.98, ~-2%/yr) | 2026-12-22 |
 | IMS-050 | ~~R~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $96.85 (price $270.63, ~0.7%/yr) | 2026-12-22 |
 | IMS-051 | ~~KEX~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $36.15 (price $125.84, ~-3%/yr) | 2026-12-22 |
@@ -1011,7 +1011,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-090 | ~~MGY~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.65 (price $21.82, ~1.6%/yr; Q3 2026 deal to re-check) | 2026-12-22 |
 | IMS-091 | ~~HZN~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $24.60 (price $76.32, ~2.8%/yr; appears to be merged Black Hills + NorthWestern) | 2026-12-22 |
 | IMS-092 | ~~VRRM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (Avis contract repriced, CEO and CFO left, price $1.60; reference 20%/yr price $2.35 not relied on) | 2026-12-22 |
-| IMS-093 | ~~CSW~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $156.12 (price $283.88, ~7.9%/yr) | 2026-12-22 |
+| IMS-093 | ~~CSW~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $156.12 (price $283.88, ~7.9%/yr) Stock pay fix 12-22: buy $156.12 → $168.59. | 2026-12-22 |
 | IMS-094 | ~~NPO~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $124.29 (price $271.73, ~3%/yr) | 2026-12-22 |
 | IMS-095 | ~~FELE~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $50.19 (price $99.78, ~5%/yr) | 2026-12-22 |
 | IMS-096 | ~~HL~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: silver/gold miner, losses 2020, 2022-23 (as in the materials study); no deep dive | 2026-12-22 |
@@ -1026,7 +1026,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-105 | ~~NE~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: offshore driller, 2020 bankruptcy, profit swings with day rates; no deep dive | 2026-12-22 |
 | IMS-106 | ~~MDU~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $5.70 (price $18.14, ~5%/yr) | 2026-12-22 |
 | IMS-107 | ~~UNF~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: Cintas takeover (~$328/share) hangs on FTC; ~25x standalone; no deep dive | 2026-12-22 |
-| IMS-108 | ~~AZZ~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $69.77 (price $126.71, ~7%/yr) | 2026-12-22 |
+| IMS-108 | ~~AZZ~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $69.77 (price $126.71, ~7%/yr) Stock pay fix 12-22: buy $69.77 → $74.24. | 2026-12-22 |
 | IMS-109 | ~~GEO~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: detention demand set by federal policy; ~21x at peak; no deep dive | 2026-12-22 |
 | IMS-110 | ~~AIR~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $44.56 (price $111.90, ~2.4%/yr) | 2026-12-22 |
 | IMS-111 | ~~MGEE~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $33.02 (price $74.73, ~4.8%/yr) | 2026-12-22 |
@@ -1038,10 +1038,10 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-117 | ~~FUL~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $19.60 (price $46.79, ~9.6%/yr) Filing check 12-22: buy $19.60 → $19.60. Stock pay fix 12-22: buy $19.60 → $23.01. | 2026-12-22 |
 | IMS-118 | ~~WHD~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $29.88 (price $57.04, ~2.3%/yr) | 2026-12-22 |
 | IMS-119 | ~~AVNT~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $15.90 (price $41.37, ~5%/yr) | 2026-12-22 |
-| IMS-120 | ~~HAYW~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $8.14 (price $14.92, ~7%/yr) | 2026-12-22 |
+| IMS-120 | ~~HAYW~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $8.14 (price $14.92, ~7%/yr) Stock pay fix 12-22: buy $8.14 → $8.88. | 2026-12-22 |
 | IMS-121 | ~~AGX~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $147.86 (price $380.25, ~-5%/yr) | 2026-12-22 |
 | IMS-122 | ~~CPK~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $46.26 (price $130.94, ~4.5%/yr) | 2026-12-22 |
-| IMS-123 | ~~BDC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $44.01 (price $105.56, ~8.7%/yr; Ruckus deal) | 2026-12-22 |
+| IMS-123 | ~~BDC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $44.01 (price $105.56, ~8.7%/yr; Ruckus deal) Stock pay fix 12-22: buy $44.01 → $52.73. | 2026-12-22 |
 | IMS-124 | ~~ARLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: coal miner, loss 2020, profit swings; no deep dive | 2026-12-22 |
 | IMS-125 | ~~WFRD~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: 2019 bankruptcy, losses 2020-21, sales falling; no deep dive | 2026-12-22 |
 | IMS-126 | ~~NOG~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas stakes, losses 2020 and TTM, write-downs; no deep dive | 2026-12-22 |
@@ -1075,7 +1075,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-154 | ~~ARCB~~ | transportation | neutral | Duet | done | Done 2026-12-22: Skipped: already Too hard in the transportation study (margin 2%, retained test ~0c); no deep dive | 2026-12-22 |
 | IMS-155 | ~~GBX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $20.04 (price $32.17, ~14%/yr at mid-cycle) Filing check 12-22: buy $20.04 → $20.04. | 2026-12-22 |
 | IMS-156 | ~~MTRN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $54.44 (price $214.74, ~-7%/yr) | 2026-12-22 |
-| IMS-157 | ~~HNI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $26.91 (price $49.98, ~9%/yr) | 2026-12-22 |
+| IMS-157 | ~~HNI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $26.91 (price $49.98, ~9%/yr) Stock pay fix 12-22: buy $26.91 → $31.17. | 2026-12-22 |
 | IMS-158 | ~~NWN~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $18.52 (price $47.45, ~5%/yr) | 2026-12-22 |
 | IMS-159 | ~~CWT~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.83 (price $47.41, ~5%/yr) | 2026-12-22 |
 | IMS-160 | ~~LMB~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $24.36 (price $57.80, ~4%/yr) | 2026-12-22 |

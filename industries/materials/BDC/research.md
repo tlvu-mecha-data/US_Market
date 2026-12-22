@@ -50,3 +50,9 @@ is the new debt [Inference]. The stock is ~34% below its $159.71 52-week high [F
 
 **Watch.** A good industrial-networking business that just borrowed heavily to buy Ruckus. ~15x estimated owner earnings is fair, not
 cheap, with integration risk. Buy price $44.01; re-check after two more quarters.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$640M x 0.79 = ~$506M, ~$495M used with the same small haircut as before (was $460M).
+
+Result: buy price $44.01 → $52.73 (intrinsic $123.89 → $138.68; return at today's price 8.7% → 10.6%).

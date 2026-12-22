@@ -49,3 +49,9 @@ See valuation.md. OE = TTM operating profit 287 x (1 - 25% tax) + deal amortisat
 
 **Watch.** Now a simpler, less indebted coatings business with good margins. At ~18.6x owner earnings it is fairly priced, not
 cheap. Buy price $69.77.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: $287M x 0.75 = $215M + ~$30M deal amortisation = ~$245M (was $233M).
+
+Result: buy price $69.77 → $74.24 (intrinsic $118.47 → $125.45; return at today's price 7.1% → 8.3%).

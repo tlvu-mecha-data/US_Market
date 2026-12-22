@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Reasonably priced if the Steelcase savings come through. Buy price $26.91.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$450M x 0.75 = $338M + ~$45M deal amortisation after tax = ~$383M (was $350M).
+
+Result: buy price $26.91 → $31.17 (intrinsic $50.76 → $57.27; return at today's price 9.1% → 11.4%).

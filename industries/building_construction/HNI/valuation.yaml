@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] combined HNI + Steelcase operating profit before one-offs: Q2 2026 ~120, Q3 ~148, Q1 about breakeven
 # (seasonally weak, deal effects) = ~450 a year x (1-0.25) = ~338 + deal amortisation after tax ~45 - stock pay ~30 = ~350.
 # Capex close to depreciation.
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 2526, net_income: 140, dividends: 63, buybacks_net: 0, equity_end: 850, d_and_a: 80, capex: 60, sbc: 0}
 - {year: 2025, revenue: 2839, net_income: 54, dividends: 66, buybacks_net: 0, equity_end: 1880, d_and_a: 85, capex: 70, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 350
+  normalized_owner_earnings: 383
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

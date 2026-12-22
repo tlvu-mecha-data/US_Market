@@ -49,3 +49,9 @@ See valuation.md. OE = TTM operating profit 254 x (1 - 22% tax) + deal amortisat
 
 **Watch.** A high-margin pool-equipment maker with a steady replacement base, but its per-share profit has gone nowhere since 2021.
 Buy price $8.14.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: $254M x 0.78 = $198M + ~$30M deal amortisation = ~$228M (was $213M).
+
+Result: buy price $8.14 → $8.88 (intrinsic $13.81 → $14.95; return at today's price 7.3% → 9.0%).

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] TTM to Aug 2026 operating profit 287 (16.5% of 1,746 sales) x (1-0.25) = ~215 + deal amortisation ~30 (est.)
 # - stock pay ~12 (est.) = ~233. Capex (~81) below D&A (~90).
 ticker: AZZ
@@ -34,7 +35,7 @@ history:
 - {year: 2025, revenue: 1578, net_income: 52, dividends: 23, buybacks_net: -3, equity_end: 1080, d_and_a: 82, capex: 116, sbc: 0}
 - {year: 2026, revenue: 1650, net_income: 317, dividends: 23, buybacks_net: 16, equity_end: 1320, d_and_a: 90, capex: 81, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 233
+  normalized_owner_earnings: 245
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

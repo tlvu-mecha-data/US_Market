@@ -47,3 +47,9 @@ EV/owner earnings: OE ~$458M; growth 6%; exit 15x; buy price = lower of intrinsi
 ## 3. Verdict
 
 **Watch.** A good business with a grid tailwind, priced near our intrinsic value. Review on Q4 2026 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: $617M x 0.75 = $463M + ~$15M deal amortisation = ~$478M (was $458M).
+
+Result: buy price $227.54 → $239.10 (intrinsic $376.17 → $394.22; return at today's price 6.8% → 7.8%).

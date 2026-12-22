@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 611 + 6 one-offs = 617 x (1-0.25) = ~463 + ~15 deal amortisation - ~20
 # stock pay = ~458. TTM EPS $26.95 includes a ~$60M tax benefit in Q4 2025. Capex 145 (2025) vs depreciation ~85.
 ticker: VMI
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 4075, net_income: 348, dividends: 48, buybacks_net: 77, equity_end: 1460, d_and_a: 95, capex: 79, sbc: 0}
 - {year: 2025, revenue: 4104, net_income: 335, dividends: 52, buybacks_net: 205, equity_end: 1680, d_and_a: 89, capex: 145, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 458
+  normalized_owner_earnings: 478
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

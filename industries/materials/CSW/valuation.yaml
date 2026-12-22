@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] TTM to Sep 2026 operating profit 212 + one-offs 20 = ~232 x (1-0.24) = ~176 + deal amortisation ~65 (est.,
 # intangibles 873 after the FY2026 deals) - stock pay ~15 (est.) = ~226; ~245 used with a full year of the deals. Capex tiny (~17).
 ticker: CSW
@@ -36,7 +37,7 @@ history:
 - {year: 2025, revenue: 878, net_income: 137, dividends: 15, buybacks_net: -320, equity_end: 1110, d_and_a: 43, capex: 16, sbc: 0}
 - {year: 2026, revenue: 1083, net_income: 112, dividends: 18, buybacks_net: 133, equity_end: 1080, d_and_a: 67, capex: 17, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 245
+  normalized_owner_earnings: 260
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

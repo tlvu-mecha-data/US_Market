@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
 # OE basis: [Inference] TTM to Sep 2026 operating profit 254 (21.5% of 1,183 sales) x (1-0.22) = ~198 + deal amortisation ~30 (est.)
 # - stock pay ~15 (est.) = ~213. Capex small.
 ticker: HAYW
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 1052, net_income: 119, dividends: 0, buybacks_net: 0, equity_end: 1480, d_and_a: 29, capex: 0, sbc: 0}
 - {year: 2025, revenue: 1122, net_income: 152, dividends: 0, buybacks_net: 0, equity_end: 1550, d_and_a: 27, capex: 0, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 213
+  normalized_owner_earnings: 228
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
