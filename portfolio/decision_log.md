@@ -4765,3 +4765,6 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 - Price $45.55 (Webull 2026-12-22; 52-week low $16.64). Owner earnings ~$50M unlevered [Inference]; EV ~$3.4B = ~68x. Growth 12%/6%, exit 18x, MOS 30%: intrinsic $16, about −12%/yr expected.
 - Main risk: price far ahead of profit that has been flat for five years; few large telecom customers.
 - Write-up: `industries/tech_hardware/ATEN/`.
+## 2026-12-22 — HAE (Haemonetics) — Watch, buy price $27.36 (Duet)
+- Price $134.36 (close 2026-12-21). Unlevered owner earnings ~$205m [Inference], EV/OE ~35x. Intrinsic ~$68.75. Expected ~−6%/yr.
+- Fails 20-cent test on GAAP. Main risk: plasma customer concentration after a big share price run.

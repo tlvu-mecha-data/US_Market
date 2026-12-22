@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HAE"
+name: "Haemonetics Corporation"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # plasma collection machines and disposables (largest customer group: plasma companies), hospital
+                           # devices (blood clot tests, vascular closure, sensors) [Reference]; customer concentration
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (March years) and quarters to Sep 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). FY2026 had $91m of one-off charges (incl. $69m in the March 2026 quarter). Owner earnings strip one-offs and add back deal amortization (~$60m [Inference]). Stock up from ~$51 to ~$134 over the past year."
+
+market:
+  price: 134.36            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 46.5   # Sep 2026 quarter diluted average
+
+balance_sheet:
+  period: "Q2 FY2027 (26 Sep 2026)"
+  short_term_debt: 10
+  long_term_debt: 1114
+  lease_liabilities: 0
+  cash: 261
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 988, net_income: 77, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 870, net_income: 79, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 993, net_income: 43, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1169, net_income: 115, dividends: 0, buybacks_net: 68, equity_end: , d_and_a: 93, capex: 110, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2024, revenue: 1309, net_income: 118, dividends: 0, buybacks_net: -7, equity_end: , d_and_a: 97, capex: 66, sbc: , interest_expense: 21, other_adjustments: 0}
+  - {year: 2025, revenue: 1361, net_income: 168, dividends: 0, buybacks_net: 217, equity_end: , d_and_a: 116, capex: 60, sbc: , interest_expense: 17, other_adjustments: 0}
+  - {year: 2026, revenue: 1334, net_income: 97, dividends: 0, buybacks_net: 167, equity_end: , d_and_a: 112, capex: 85, sbc: , interest_expense: 17, other_adjustments: 0}
+  # years are fiscal years ending March; interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 205   # UNLEVERED [Inference]. TTM operating income before one-offs ~$249m + deal amortization ~$60m
+                                   # = ~$309m x (1 - 23%) = ~$238m + depreciation ~$50m - capex ~$85m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.07                 # [Inference] hospital devices growing; plasma flat
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.095
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
