@@ -936,8 +936,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | Too hard for now: just sold most of the business; remaining unit has 2 quarters of history; possibly cheap (cash ~$683M vs ~$0.85B value) | 2026-12-22 |
 | M76 | ~~UPWK~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.11 vs $7.19 (~11%/yr) | 2026-12-22 |
 | M77 | ~~MITK~~ | tech_hardware | see industry | Duet | done | Watch, buy $7.41 vs $17.57 (~-3%/yr) | 2026-12-22 |
-| M78 | YEXT | it_services | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Yext, Inc., $0.72B | 2026-12-22 |
-| M79 | CCSI | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Consensus Cloud Solutions, Inc., $0.63B | 2026-12-22 |
+| M78 | ~~YEXT~~ | it_services | see industry | Duet | done | Too hard: flat revenue, GAAP-profitable only since FY2026 (~10% margin) | 2026-12-22 |
+| M79 | CCSI | software | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Consensus Cloud Solutions, Inc., $0.63B | 2026-12-22 |
 | M80 | SCHL | media_entertainment | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; SCHOLASTIC CORP, $0.63B | 2026-12-22 |
 | M81 | NRDS | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; NERDWALLET, INC., $0.52B | 2026-12-22 |
 | M82 | IIIV | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; i3 Verticals, Inc., $0.51B | 2026-12-22 |

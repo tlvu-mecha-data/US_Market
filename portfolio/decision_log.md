@@ -6291,3 +6291,6 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 ## 2026-12-22 — SN (SharkNinja): Watch at $58.10
 - Price $253.36 (Dec 21 close), ~45x owner earnings; negative expected return on our assumptions. Medium risk, MOS 30%. Passes 20-cent test (37c).
 - Owner earnings ~$790M; growth 10% then 6%, exit 15x. Duet consumer discretionary lane (row 91h).
+## 2026-12-22 — YEXT (Yext) — Too hard (Duet)
+- Price $7.31 (Webull 2026-12-22). Flat revenue (~$445M); GAAP-profitable only since FY2026, ~10% margin after stock pay; buyback funded partly with $148M debt.
+- Revisit after two full years of GAAP operating margin above ~12%.
