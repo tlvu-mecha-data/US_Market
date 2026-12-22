@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MBUU"
+name: "Malibu Boats, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # very cyclical boats; new debt for Saxdor; open lawsuits (Batchelder insurers, Tommy's dealer group)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end 30 June), quarter Q1 FY2027 (30 Sep 2026), price; Q3 FY2026 results 8-K exhibit 99.1 (Saxdor terms, guidance, legal). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Brands: Malibu, Axis (wake), Pursuit and Cobalt (sport/fishing), and Saxdor Yachts bought 2 Mar 2026 for ~$137M cash + 1.52M shares + ~$33M possible earnout (8-K). Debt rose from $18M to $165M (revolver). FY2026 guidance (May 2026): sales ~$880-886M, adjusted EBITDA ~$72-74M. FY2024 included ~$97M of one-off charges (Webull unusual; litigation [Reference]). Tax receivable agreement payable ~$40M counted as debt. $70M buyback authorised for FY2027 [Reference, news headline]."
+
+market:
+  price: 19.73             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 19.9   # Q1 FY2027 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 5
+  long_term_debt: 208      # $168M bank debt + ~$40M tax receivable agreement payable (Q3 FY2026 release)
+  lease_liabilities: 0
+  cash: 40
+  short_term_investments: 0
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 4
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 653, net_income: 62, dividends: 0, buybacks_net: 13, equity_end: 255, d_and_a: 18, capex: 41, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2021, revenue: 927, net_income: 110, dividends: 0, buybacks_net: 0, equity_end: 373, d_and_a: 23, capex: 31, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2022, revenue: 1215, net_income: 158, dividends: 0, buybacks_net: 31, equity_end: 503, d_and_a: 26, capex: 55, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2023, revenue: 1388, net_income: 105, dividends: 0, buybacks_net: 7, equity_end: 608, d_and_a: 29, capex: 55, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2024, revenue: 829, net_income: -56, dividends: 0, buybacks_net: 29, equity_end: 530, d_and_a: 33, capex: 76, sbc: , interest_expense: 2, other_adjustments: 97}
+  - {year: 2025, revenue: 808, net_income: 15, dividends: 0, buybacks_net: 36, equity_end: 515, d_and_a: 39, capex: 28, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2026, revenue: 915, net_income: 2, dividends: 0, buybacks_net: 34, equity_end: 524, d_and_a: 44, capex: 25, sbc: , interest_expense: 4, other_adjustments: -1}
+
+assumptions:
+  normalized_owner_earnings: 70    # UNLEVERED, mid-cycle [Inference]. Sales ~$1.0B with Saxdor at a ~8% mid-cycle operating margin
+                                   # (FY2020-23 averaged ~14%, FY2026 ~0.5%) = ~$80M x 0.77 after tax = ~62, + D&A ~$44M - capex ~$35M.
+                                   # Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
