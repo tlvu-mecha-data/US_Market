@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ZM"
+name: "Zoom Communications, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # video meetings, phone, contact-centre and AI tools; huge net cash; slow growth; Microsoft Teams
+                           # bundling is the long-term threat
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (years end Jan 31), quarters Q4 FY2026-Q3 FY2027 and Q3 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Net income FY2026 and Q2 FY2027 inflated by large gains on strategic investments (e.g. $1.6B non-operating gain in Q2 FY2027); these are kept out of owner earnings, and the $3.84B of long-term investments is counted at book as a non-operating asset instead. Stock pay is large and stays in operating profit as a cost. First quarterly dividend $0.25 in Q3 FY2027."
+
+market:
+  price: 87.72             # Webull intraday 2026-12-22 (52-week range $70.50-$114.42)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 297.7  # diluted average Q3 FY2027
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 899.6
+  short_term_investments: 6393.5
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 3844.5   # long-term investments incl. strategic stakes, at book
+
+history:
+  - {year: 2022, revenue: 4099.9, net_income: 1375.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 4393.0, net_income: 103.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4527.2, net_income: 637.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4665.4, net_income: 1010.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 4868.8, net_income: 1900.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 960 # UNLEVERED. TTM GAAP operating profit ~$1,192M + ~$47M one-offs = ~$1,240M x (1 - 22% tax)
+                                 # = ~$965M; interest on cash and investment gains excluded (cash counted in EV) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04               # [Inference] revenue +4% a year; operating margin up from 12% (FY2024) to ~24% TTM
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # buybacks plus new dividend
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

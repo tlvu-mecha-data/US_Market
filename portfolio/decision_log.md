@@ -5542,3 +5542,8 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
 - Write-up: see the company folder (Duet tech lane).
 
 Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlevered (2026 adjusted EPS $10.60-10.75; FCF ~15% of revenue); EV ~$28.6B = 19.5x. Growth 7%/5%, exit 17x, MOS 30%. Expected ~8.8%/yr. Bookings +15% in Q3. 20-cent test fails.
+
+## 2026-12-22 — ZM (Zoom) — Watch, buy price $57.26 (Duet)
+- Price $87.72 (Webull 2026-12-22). Owner earnings ~$960M (operations only); EV ~$15.5B (~16x) after ~$10.6B cash and investments. Expected ~6%/yr.
+- Growth ~4%; GAAP margin ~24%; reported profit inflated by investment gains. Main risk: Teams bundling and AI pressure on prices.
+- Write-up: industries/software/ZM/.

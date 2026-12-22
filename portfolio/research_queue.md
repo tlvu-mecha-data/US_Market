@@ -878,8 +878,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M61 | ~~CRTO~~ | media_entertainment | see industry | Duet | done | Watch, buy $17.56 vs $26.58 (~6%/yr standalone); AppLovin cash offer $27.50 pending | 2026-12-22 |
 | M62 | ~~PRGS~~ | software | see industry | Duet | done | Watch, buy $7.13 vs $30.14 (~6%/yr, high debt) | 2026-12-22 |
 | M63 | ~~PLAB~~ | semiconductors | see industry | Duet | done | Watch, close to buy: buy $15.53 vs $18.91 (~11%/yr) | 2026-12-22 |
-| M64 | ZM | software | see industry | Duet | in progress | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Zoom Communications, Inc., $25.6B | 2026-12-22 |
-| M65 | CLS | tech_hardware | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; CELESTICA INC, $30.7B | 2026-12-22 |
+| M64 | ~~ZM~~ | software | see industry | Duet | done | Watch, buy $57.26 vs $87.72 (~6%/yr) | 2026-12-22 |
+| M65 | CLS | tech_hardware | see industry | Duet | in progress | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; CELESTICA INC, $30.7B | 2026-12-22 |
 | M66 | FLEX | tech_hardware | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; FLEX LTD., $32.3B | 2026-12-22 |
 | M67 | ALAB | semiconductors | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Astera Labs, Inc., $39.2B | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
