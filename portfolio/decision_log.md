@@ -8505,3 +8505,9 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 ## 2026-12-22 — AD — Too hard (Duet)
 - AD: Too hard. Its profits come from one-time spectrum sales while it winds down into a tower company; what holders get depends on sale prices and payouts the controlling owner decides.
 - Revisit: after the spectrum sales finish and the company says what it will keep and pay out.
+
+## 2026-12-22 — LE: Too hard
+
+- Decision: **Too hard** (business just changed shape). Price $7.21 (Dec 21 close).
+- Why: 2026 WHP Global brand JV; retailer near breakeven after royalties; president let go; market value below the book value of the brand stake, but terms not read.
+- Plain-English doc: pending (Claude Docs daily limit).
