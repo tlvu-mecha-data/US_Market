@@ -701,8 +701,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-057 | ~~GTES~~ | industrial_machinery | tailwind | Duet | done | Skipped 2026-12-22: already Too hard in the industrial_machinery industry study; no deep dive | 2026-12-22 |
 | IMS-058 | ~~ALK~~ | transportation | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the transportation industry study (airlines: operating margin -41% to -73% in 2020, unpredictable); no deep dive | 2026-12-22 |
 | IMS-059 | ~~CDE~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: gold/silver miner, losses 2021-23 (as in the materials study); no deep dive | 2026-12-22 |
-| IMS-060 | CHRD | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Chord Energy Corp, public float $5.5B | 2026-12-22 |
-| IMS-061 | MTDR | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Matador Resources Co, public float $5.5B | 2026-12-22 |
+| IMS-060 | ~~CHRD~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $66.51 (price $121.99, ~5.3%/yr mid-cycle) | 2026-12-22 |
+| IMS-061 | MTDR | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Matador Resources Co, public float $5.5B | 2026-12-22 |
 | IMS-062 | UFPI | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: UFP INDUSTRIES INC, public float $5.5B | 2026-12-22 |
 | IMS-063 | GXO | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: GXO Logistics, Inc., public float $5.5B | 2026-12-22 |
 | IMS-064 | FLS | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: FLOWSERVE CORP, public float $5.5B | 2026-12-22 |

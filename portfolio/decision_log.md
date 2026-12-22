@@ -5249,3 +5249,10 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
 Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlevered (2026 adjusted EPS $10.85-11.05 + after-tax interest); EV ~$54.7B = 28.1x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~2.5%/yr. 20-cent test passes (~23c). Backlog $31.4B. Risks: lumpy orders, cash conversion 69% YTD.
+## 2026-12-22 — CHRD (Chord Energy) — Watch at $66.51 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $66.51 (20%-a-year price; intrinsic $132.64 at ~$65 WTI). Price $121.99 (2026-12-19); ~5.3%/yr expected.
+- Why: largest Bakken oil producer, 0.79x book, low net debt, big payouts; but mature basin, free cash flow after capex fell to
+  $117M in 2025, $544M write-down.
+- Method: mid-cycle EV/owner earnings ~$790M before interest; EV $7.3B = 9.3x; no growth, exit 7x, MOS 40%. Webull FY2020-25.
+- Review on: Q4 2026 results (Feb 2027).

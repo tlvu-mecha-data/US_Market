@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] oil producer valued on free cash flow after all capex at mid-cycle oil (~$65 WTI), as for PR and OVV.
+# Reported CFO less capex: 553 (2023), 263 (2024), 117 (2025); Webull capex may include acreage purchases. Company-style
+# "adjusted free cash flow" ~$0.75B at mid-60s oil [Reference]. Use ~750 + ~40 after-tax interest = ~790 before interest.
+ticker: CHRD
+name: Chord Energy Corporation
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Largest oil producer in North Dakota's Williston (Bakken) basin, built
+  from Oasis Petroleum (bankrupt 2020), Whiting (2022) and Enerplus (2024) [Reference]. 2025 profit cut by a $544M write-down
+  [Fact]. Q3 2026 debt 1,482, cash 805. Base-plus-variable dividend (~4% base yield).
+market:
+  price: 121.99
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 53.7
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1482
+  lease_liabilities: 0
+  cash: 805
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1580, net_income: 320, dividends: 112, buybacks_net: 12, equity_end: 1700, d_and_a: 158, capex: 803, sbc: 0}
+- {year: 2022, revenue: 3647, net_income: 1856, dividends: 655, buybacks_net: 132, equity_end: 6500, d_and_a: 370, capex: 531, sbc: 0}
+- {year: 2023, revenue: 3897, net_income: 1020, dividends: 500, buybacks_net: 148, equity_end: 6800, d_and_a: 599, capex: 1267, sbc: 0}
+- {year: 2024, revenue: 5251, net_income: 845, dividends: 530, buybacks_net: 408, equity_end: 8900, d_and_a: 1108, capex: 1834, sbc: 0}
+- {year: 2025, revenue: 4877, net_income: 43, dividends: 318, buybacks_net: 364, equity_end: 8270, d_and_a: 1470, capex: 1924, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 790
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.0
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
