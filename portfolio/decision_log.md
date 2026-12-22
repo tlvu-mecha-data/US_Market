@@ -7639,3 +7639,6 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 - Write-up: industries/internet_platforms/TBLA/.
 
 Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49, sustainable ROE 11%, EPS ~$5.98 (FY2026/27 guide ~90p x5), growth 7%/yr, exit 1.5x book, MOS 30%. Intrinsic $65.61. Expected ~8.7%/yr. Fails 20-cent test (~9c, rights issue 2024).
+## 2026-12-22 — ABM — Watch $15.84 vs $52.30; ~17x owner earnings; ~4.7%/yr; 20c ~15c (fails)
+- Biggest risk: $1.79B debt; ~4% margins; weak office demand
+- Write-up: see the company folder (Duet mid/small cap lane).

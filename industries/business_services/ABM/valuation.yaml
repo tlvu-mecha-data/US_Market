@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] FY2026 (to Oct) operating profit 367 + one-offs ~21 = ~388 (4.2% of 9,279 sales) x (1-0.26) = ~287
+# + deal amortisation ~55 (est.) - stock pay ~30 (est.) - capex above depreciation ~28 = ~284. ~285 used.
+ticker: ABM
+name: ABM Industries Incorporated
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (October years), FY2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Janitorial, building maintenance, parking, airport and electrical/HVAC
+  services for offices, airports, schools and factories [Reference]. Low-margin, labor-heavy. Bought businesses for ~240 in FY2026.
+  Debt 1,786 vs cash 117.
+market:
+  price: 52.30
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 59.7
+balance_sheet:
+  short_term_debt: 44
+  long_term_debt: 1741
+  lease_liabilities: 0
+  cash: 117
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 7807, net_income: 230, dividends: 52, buybacks_net: 107, equity_end: 1700, d_and_a: 112, capex: 53, sbc: 0}
+- {year: 2023, revenue: 8096, net_income: 251, dividends: 58, buybacks_net: 149, equity_end: 1770, d_and_a: 121, capex: 65, sbc: 0}
+- {year: 2024, revenue: 8359, net_income: 81, dividends: 57, buybacks_net: 63, equity_end: 1780, d_and_a: 107, capex: 59, sbc: 0}
+- {year: 2025, revenue: 8746, net_income: 162, dividends: 66, buybacks_net: 130, equity_end: 1790, d_and_a: 106, capex: 79, sbc: 0}
+- {year: 2026, revenue: 9279, net_income: 198, dividends: 68, buybacks_net: 102, equity_end: 1848, d_and_a: 118, capex: 90, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 285
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

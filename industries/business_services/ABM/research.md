@@ -1,0 +1,48 @@
+# ABM — ABM Industries Incorporated
+
+| | |
+|---|---|
+| Industry | business_services (janitorial, building maintenance, parking and technical services) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $45.67 |
+| Buy price (USD/share) | **$15.84** (20%-a-year price; intrinsic less 30% is $31.97; close $52.30 on 2026-12-19) |
+| Risk / margin of safety | Medium (debt, thin margins) / 30% |
+| ROE on start-of-year equity | ~14-15% FY2022-2023, ~5% FY2024, ~9% FY2025, ~11% FY2026; equity years approximate |
+| $ earned per $1 retained | ~15 cents (EPS $1.86 in FY2021 to $3.31 in FY2026 on ~$9.4/share kept). Fails |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2021-2026 (years end October) and FY2026 balance sheet [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** cleans and maintains offices, airports, schools, hospitals and factories, runs parking, and installs and
+  services electrical, HVAC and EV-charging equipment [Reference].
+- **What is good:** large, steady contracts; sales up every year ($6.2B FY2021 to $9.3B FY2026); buys back ~2% of shares a year and
+  pays a ~2.5% dividend [Fact].
+- **What holds it back:** operating margin only ~4%; $1.79B of debt (~$110M interest a year); office demand is weak; labor costs rise
+  faster than prices at times [Fact/Inference].
+- **Valuation:** owner earnings ~$285M; EV ~$4.8B = ~17x. At 4% growth and a 13x exit: intrinsic $45.67, 20%-a-year price
+  **$15.84**; expected return at $52.30 is ~4.7% a year [Inference].
+
+## 1. Numbers
+
+| Fiscal year | Sales $M | Op. profit $M | Net income $M | Diluted EPS | Cash from ops $M | Capex $M |
+|---|---|---|---|---|---|---|
+| 2021 | 6,229 | 206 | 126 | 1.86 | 314 | 34 |
+| 2022 | 7,807 | 349 | 230 | 3.41 | 20 | 53 |
+| 2023 | 8,096 | 410 | 251 | 3.79 | 243 | 65 |
+| 2024 | 8,359 | 212 | 81 | 1.28 | 227 | 59 |
+| 2025 | 8,746 | 312 | 162 | 2.59 | 234 | 79 |
+| 2026 | 9,279 | 367 | 198 | 3.31 | 313 | 90 |
+
+[Fact] Webull. FY2024 included large legal and restructuring costs (non-cash items ~$133M in cash flow) [Fact/Inference].
+
+## 2. Valuation
+
+See valuation.md. Most of the gap between intrinsic ($46) and the 20%-a-year price ($16) is the debt [Inference].
+
+## 3. Verdict
+
+**Watch.** A steady, low-margin service business with too much debt to be cheap at ~17x owner earnings. Buy price $15.84.
