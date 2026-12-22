@@ -6142,3 +6142,10 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Method: unlevered owner earnings ~$1.3B, growth 8% then 5%, exit 18x, MOS 30%.
 - Review on: Q2 FY2027 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — LZB (La-Z-Boy): Watch at $19.79
+
+- Decision: **Watch**, buy price $19.79 (20%/yr price; intrinsic $30.87, 30% MOS $21.61). Price $22.26 (Dec 21 close), ~12.5% above, ~15.7%/yr expected.
+- Why: debt-free, $251M cash, strong brand, ~4.4% dividend; but profit fell from $151M (FY2023) to ~$71M TTM, ROE 19% → 10%, fails the 20-cent retained test (about -2 cents).
+- Main risk: weak home sales keep furniture demand down; repeated one-off charges.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

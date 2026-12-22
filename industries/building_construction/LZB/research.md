@@ -1,0 +1,66 @@
+# LZB — La-Z-Boy Incorporated
+
+| | |
+|---|---|
+| Industry | building_construction (furniture maker and retailer) |
+| Exchange | NYSE |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $30.87 |
+| Buy price (USD/share) | **$19.79** (20%/yr price; 30% margin of safety gives $21.61) |
+| Price | $22.26 (Webull close 2026-12-21), 12.5% above buy price, ~15.7%/yr expected |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity (5y avg) | 14.2% (19.4% FY2022 falling to 10.0% FY2026) |
+| $ earned per $1 retained (FY2021–FY2026) | about -$0.02 (fails the $0.20 hurdle) |
+
+> Labels: **[Fact]** with a source · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Lean pass: numbers from Webull statements; company 10-K and releases not read. Fiscal years end late April (FY2026 = year to Apr 25, 2026).
+
+## 0. Thesis summary
+
+- **How it makes money:** designs and makes recliners, sofas and chairs in its own US plants and sells them through La-Z-Boy Furniture Galleries (company-owned and independent dealers), other retailers and Joybird online [Reference]. Sales ~$2.1B, operating margin ~6-7% before one-off charges [Fact: Webull FY2026].
+- **Quality:** strong US brand and a debt-free balance sheet with $251M cash [Fact: Webull Q2 FY2027]. But profit has fallen from $151M (FY2023) to $102M (FY2026) and ~$71M over the last four quarters [Fact: Webull], and ROE fell from 19% to 10%.
+- **Capital allocation:** pays out about 70% of profit as dividends ($0.97/yr, ~4.4% yield) and buybacks; shares down from 45.9M (FY2020) to 39.4M [Fact: Webull]. The ~$250M kept since FY2021 went into stores and plants, and profit is lower than in FY2021, so it fails the retained earnings test.
+- **Biggest risk:** furniture demand follows home sales, which have been weak since 2022; repeated "one-off" charges (~$20M a year for three years) [Fact: Webull unusual items, reasons not read].
+- **Valuation:** normalized owner earnings ~$75M (unlevered) [Inference]; EV ~$676M, ~9x. Buy price $19.79 vs $22.26.
+
+## 1. Numbers (USD millions; fiscal years end late April)
+
+| FY | Revenue | Operating profit | One-off charges | Net income | Equity end | ROE (start equity) | Capex | D&A |
+|---|---|---|---|---|---|---|---|---|
+| 2021 | 1,734 | 137 | 0 | 106 | 773 | 15.2% | 38 | 33 |
+| 2022 | 2,357 | 207 | 0 | 150 | 811 | 19.4% | 77 | 40 |
+| 2023 | 2,349 | 211 | 0 | 151 | 942 | 18.6% | 69 | 40 |
+| 2024 | 2,047 | 151 | 0 | 123 | 1,003 | 13.1% | 54 | 49 |
+| 2025 | 2,109 | 136 | 21 | 100 | 1,021 | 10.0% | 74 | 47 |
+| 2026 | 2,127 | 129 | 17 | 102 | 1,050 | 10.0% | 76 | 47 |
+| TTM Q2 FY2027 | 2,114 | 87 | 43 | 71 | 1,004 | | | |
+
+[Fact: Webull annual and quarterly statements.] FY2026 equity is shareholders' equity excluding $12.7M minority interest.
+
+## 2. Moat and industry
+
+- Brand known for recliners; it owns its plants and a large part of its store network, which gives it more control than most US furniture firms [Inference].
+- Industry is cyclical and tied to housing turnover and consumer spending; much of US furniture is imported, so tariffs on imports may help a US maker somewhat, but La-Z-Boy also imports some cut-and-sew parts and casegoods [Reference / Inference].
+- Gross margin rose from ~39% (FY2022) to ~44.5% (FY2026) as company-owned stores took a bigger share, but store costs (SG&A) rose faster, so operating margin fell from ~9% to ~6% [Fact: Webull; Inference on cause].
+
+## 3. Retained earnings test
+
+FY2021-FY2026 net income $731M, dividends $180M, net buybacks $288M → about $250M kept. Net income went from $106M (FY2021) to $102M (FY2026) → about -$0.02 per $1 kept. **Fails.** Kept money went into new stores, acquired dealer stores and plants (capex above D&A every year) without adding profit so far [Inference].
+
+## 4. Valuation
+
+- Normalized owner earnings $75M (unlevered): operating profit before charges ~$130M × 0.75 = ~$97M, + D&A ~$48M − capex ~$60M − SBC ~$15M [Inference].
+- EV = $877M market cap − ($251M cash − $50M operating cash) + $12M minority = ~$688M; ~9x owner earnings.
+- Growth 3% a year, exit 11x after 5 years, 85% paid out → 20%/yr price **$19.79**; intrinsic value $30.87 with 30% margin of safety → $21.61. Buy price is the lower: **$19.79**.
+- At $22.26 the expected return is ~15.7% a year, so it is one of the closest names in this lane.
+
+## 5. Red flags / open questions
+
+- One-off charges every year since FY2025 (TODO: need 10-K to see what they are; store closures, plant moves or the Joybird business).
+- TODO: need 10-K for segment split (Wholesale, Retail, Joybird), lease totals and stock-based pay.
+- Profit trend is down; a further housing slump could push owner earnings well below $75M.
+
+## Outcome
+
+**Watch, buy price $19.79** (price $22.26 on 2026-12-21, ~12.5% above; ~15.7%/yr expected). Fails the retained earnings test, so it should keep paying out most of its profit.
