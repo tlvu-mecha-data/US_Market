@@ -7022,3 +7022,7 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: ROE ~8%, 0.69x book; ~11% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — TAL (TAL Education ADS): Watch at $12.45 (price below buy)
+- Price $9.97 (Dec 21 close), ~20% below buy, ~35%/yr expected. High risk (China policy), MOS 40%. Checked vs Q2 FY2027 6-K (3 ADS = 1 share, 551.9M ADS, deferred revenue $930M).
+- Owner earnings ~$360M (TTM op. income $497M, 30% tax, investment swings excluded). Low-growth case: buy ~$8.68. Duet consumer lane (row 92e).
