@@ -11491,3 +11491,6 @@ Louisiana-Pacific: still Too hard after a first deep dive. Strong balance sheet 
 
 ## 2026-12-22 — PETS — Too hard (Duet, mid/small consumer)
 PETS (PetMed Express, Inc.). Too hard: losses last year and TTM; online pet pharmacy losing share. Not valued. Source: Webull. Details: industries/retail/PETS/.
+
+## 2026-12-22 — BARK — Too hard (Duet, mid/small consumer)
+BARK (BARK, Inc.). Too hard: losses last year and TTM; dog toy and treat subscription boxes. Not valued. Source: Webull. Details: industries/retail/BARK/.

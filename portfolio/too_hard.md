@@ -1140,3 +1140,4 @@ by the screening code; move one here when a person has looked at it.
 | KOSS | tech_hardware | 2026-12-22 | unpredictable earnings | losses last year and TTM; tiny headphone maker that earns mainly from patent cases (Duet). Details: `industries/tech_hardware/KOSS/` | two years of operating profit |
 | TTSH | retail | 2026-12-22 | unpredictable earnings | losses last year and TTM; tile stores hit by a weak housing market (Duet). Details: `industries/retail/TTSH/` | two years of operating profit |
 | PETS | retail | 2026-12-22 | unpredictable earnings | losses last year and TTM; online pet pharmacy losing share (Duet). Details: `industries/retail/PETS/` | two years of operating profit |
+| BARK | retail | 2026-12-22 | unpredictable earnings | losses last year and TTM; dog toy and treat subscription boxes (Duet). Details: `industries/retail/BARK/` | two years of operating profit |
