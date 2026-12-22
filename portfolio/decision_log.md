@@ -8316,3 +8316,8 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 ## 2026-12-22 — ALLT — Too hard (Duet)
 - ALLT: Too hard. Profit only just turned positive (~7% operating margin) and the stock is ~44x earnings; sales depend on a few big telecom customers.
 - Revisit: after two years of operating margin above ~15%, or a price near 12x owner earnings.
+## 2026-12-22 — SSRM — Too hard; gold miner, losses 2023-24 after the Copler accident ($24.23); no deep dive
+## 2026-12-22 — WFG — Too hard; lumber, losses 2023-25 ($60.40); no deep dive
+## 2026-12-22 — GLNG — Too hard; floating LNG, losses 2020 and 2023, big swings ($45.19); no deep dive
+## 2026-12-22 — AQN — Too hard; utility restructuring, losses 2022 and 2024, dividend cut ($5.77); no deep dive
+- Same rule as other companies with losses in recent years (Duet mid/small cap lane, foreign list).
