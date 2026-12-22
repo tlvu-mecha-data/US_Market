@@ -10983,3 +10983,234 @@ SPHR (Sphere Entertainment Co.). Too hard: operating losses before one-off gains
 
 ## 2026-12-22 — HELE — Too hard (Duet, mid/small consumer)
 HELE (Helen of Troy Limited). Too hard: $889M of write-downs in FY2026 (Feb 2026), sales down three years, tariffs on China-made goods. Not valued. Source: Webull. Details: industries/food_household/HELE/.
+## 2026-12-22 — FROG — Too hard (Duet)
+- FROG: Too hard. Loss-making on Webull TTM (~$14.43B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — NAVN — Too hard (Duet)
+- NAVN: Too hard. Loss-making on Webull TTM (~$8.50B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — SLAB — Too hard (Duet)
+- SLAB: Too hard. Loss-making on Webull TTM (~$7.49B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — AUR — Too hard (Duet)
+- AUR: Too hard. Loss-making on Webull TTM (~$7.25B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — TTAN — Too hard (Duet)
+- TTAN: Too hard. Loss-making on Webull TTM (~$6.67B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — PI — Too hard (Duet)
+- PI: Too hard. Loss-making on Webull TTM (~$6.38B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — BRZE — Too hard (Duet)
+- BRZE: Too hard. Loss-making on Webull TTM (~$5.36B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — SYNA — Too hard (Duet)
+- SYNA: Too hard. Loss-making on Webull TTM (~$4.67B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — MXL — Too hard (Duet)
+- MXL: Too hard. Loss-making on Webull TTM (~$4.41B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — MBLY — Too hard (Duet)
+- MBLY: Too hard. Loss-making on Webull TTM (~$4.06B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — LION — Too hard (Duet)
+- LION: Too hard. Loss-making on Webull TTM (~$3.92B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — QBTS — Too hard (Duet)
+- QBTS: Too hard. Loss-making on Webull TTM (~$3.56B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — FSLY — Too hard (Duet)
+- FSLY: Too hard. Loss-making on Webull TTM (~$3.30B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — APLD — Too hard (Duet)
+- APLD: Too hard. Loss-making on Webull TTM (~$3.23B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — INTA — Too hard (Duet)
+- INTA: Too hard. Loss-making on Webull TTM (~$3.16B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — PPLI — Too hard (Duet)
+- PPLI: Too hard. Loss-making on Webull TTM (~$3.09B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — AAOI — Too hard (Duet)
+- AAOI: Too hard. Loss-making on Webull TTM (~$2.96B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — ONDS — Too hard (Duet)
+- ONDS: Too hard. No real operating profit (~$2.81B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — LASR — Too hard (Duet)
+- LASR: Too hard. Loss-making on Webull TTM (~$2.57B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — AMPL — Too hard (Duet)
+- AMPL: Too hard. Loss-making on Webull TTM (~$2.47B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — INFQ — Too hard (Duet)
+- INFQ: Too hard. Loss-making on Webull TTM (~$2.13B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — NVTS — Too hard (Duet)
+- NVTS: Too hard. Loss-making on Webull TTM (~$1.93B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — ASAN — Too hard (Duet)
+- ASAN: Too hard. Loss-making on Webull TTM (~$1.76B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — CERT — Too hard (Duet)
+- CERT: Too hard. Loss-making on Webull TTM (~$1.64B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — AMBA — Too hard (Duet)
+- AMBA: Too hard. Loss-making on Webull TTM (~$1.47B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — CLVT — Too hard (Duet)
+- CLVT: Too hard. Loss-making on Webull TTM (~$1.36B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — QUBT — Too hard (Duet)
+- QUBT: Too hard. Loss-making on Webull TTM (~$1.30B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — ALKT — Too hard (Duet)
+- ALKT: Too hard. Loss-making on Webull TTM (~$1.29B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — SOUN — Too hard (Duet)
+- SOUN: Too hard. Loss-making on Webull TTM (~$1.27B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — EVLV — Too hard (Duet)
+- EVLV: Too hard. Loss-making on Webull TTM (~$1.12B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — COUR — Too hard (Duet)
+- COUR: Too hard. Loss-making on Webull TTM (~$1.03B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — NABL — Too hard (Duet)
+- NABL: Too hard. Loss-making on Webull TTM (~$0.94B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — TRIP — Too hard (Duet)
+- TRIP: Too hard. Loss-making on Webull TTM (~$0.88B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — PAR — Too hard (Duet)
+- PAR: Too hard. Loss-making on Webull TTM (~$0.86B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — BBAI — Too hard (Duet)
+- BBAI: Too hard. Loss-making on Webull TTM (~$0.80B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — AI — Too hard (Duet)
+- AI: Too hard. Loss-making on Webull TTM (~$0.79B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — AOSL — Too hard (Duet)
+- AOSL: Too hard. Loss-making on Webull TTM (~$0.73B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — CEVA — Too hard (Duet)
+- CEVA: Too hard. Loss-making on Webull TTM (~$0.73B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — SABR — Too hard (Duet)
+- SABR: Too hard. Loss-making on Webull TTM (~$0.71B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — NTGR — Too hard (Duet)
+- NTGR: Too hard. Loss-making on Webull TTM (~$0.61B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — ADTN — Too hard (Duet)
+- ADTN: Too hard. Loss-making on Webull TTM (~$0.56B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — SPT — Too hard (Duet)
+- SPT: Too hard. Loss-making on Webull TTM (~$0.54B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — LPTH — Too hard (Duet)
+- LPTH: Too hard. Loss-making on Webull TTM (~$0.51B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — INDI — Too hard (Duet)
+- INDI: Too hard. Loss-making on Webull TTM (~$0.40B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — SLDP — Too hard (Duet)
+- SLDP: Too hard. Loss-making on Webull TTM (~$0.32B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — XPER — Too hard (Duet)
+- XPER: Too hard. Loss-making on Webull TTM (~$0.29B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — CMRC — Too hard (Duet)
+- CMRC: Too hard. Loss-making on Webull TTM (~$0.29B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — KDK — Too hard (Duet)
+- KDK: Too hard. Loss-making on Webull TTM (~$0.28B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — ENVX — Too hard (Duet)
+- ENVX: Too hard. Loss-making on Webull TTM (~$0.24B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — UIS — Too hard (Duet)
+- UIS: Too hard. Loss-making on Webull TTM (~$0.22B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — NNDM — Too hard (Duet)
+- NNDM: Too hard. Loss-making on Webull TTM (~$0.22B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — XRX — Too hard (Duet)
+- XRX: Too hard. Loss-making on Webull TTM (~$0.17B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — PDYN — Too hard (Duet)
+- PDYN: Too hard. Loss-making on Webull TTM (~$0.16B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — HUCK — Too hard (Duet)
+- HUCK: Too hard. No real operating profit (~$0.15B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — MVST — Too hard (Duet)
+- MVST: Too hard. Loss-making on Webull TTM, under ~$0.1B (~$0.10B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — NXTT — Too hard (Duet)
+- NXTT: Too hard. No real operating profit (~$0.10B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — MVIS — Too hard (Duet)
+- MVIS: Too hard. Loss-making on Webull TTM, under ~$0.1B (~$0.03B).
+- Revisit: after a year of GAAP operating profit.
+
+## 2026-12-22 — NEON — Too hard (Duet)
+- NEON: Too hard. Loss-making on Webull TTM, under ~$0.1B (~$0.01B).
+- Revisit: after a year of GAAP operating profit.
