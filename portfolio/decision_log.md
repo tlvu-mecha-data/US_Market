@@ -8076,3 +8076,6 @@ Too hard (unpredictable cash flow). Cameco: uranium mining (Cigar Lake, McArthur
 - Decision: **Watch**, buy price $3.81 (20%/yr price; intrinsic $10.49, 40% MOS $6.30). Price $14.33 (Dec 21 close), ~-1%/yr expected.
 - Why: Michael Kors shrinking, profit near zero; Versace sold, net debt down to $336M; fails retained earnings test after ~$2.3B buybacks.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — HNI — Watch $26.91 vs $49.98; ~14x owner earnings; ~9%/yr; 20c fails (deal charges)
+- Biggest risk: combining with Steelcase; office furniture demand
+- Write-up: see the company folder (Duet mid/small cap lane).
