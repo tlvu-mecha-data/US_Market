@@ -6795,3 +6795,7 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Why: timeshare seller that lends to buyers; $6.07B debt with company vs loan-backed split not available in the data read; equity about -$1.0B; profit depends on loan losses. All-debt EV method gives no buy price; equity cash-flow view ~10%/yr.
 - Would look again: 10-K showing modest company debt after netting the customer loans.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — EDU (New Oriental ADS): Watch at $45.16 (at buy price)
+- Price $45.15 (Dec 21 close), ~23%/yr expected. High risk (China policy), MOS 40%.
+- Owner earnings ~$480M; cash $5.16B, no debt (keep $2.5B for prepaid tuition). Duet consumer lane (row 92b).
