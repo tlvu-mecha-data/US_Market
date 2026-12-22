@@ -10885,3 +10885,8 @@ U-Haul Holding: truck and trailer rental, self-storage, and its own insurers; ~$
 - Why: Large senior-loan BDC at 0.88x NAV
 - Method: P/B tied to sustainable ROE (financial)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — PEGA (Pegasystems) — Watch, buy price $16.88 (Duet)
+- Price $28.06 (Webull 2026-12-22). Enterprise workflow software at ~17x owner earnings. Expected ~6%/yr.
+- Main risk: an adverse Appian retrial, or customers moving workflow to bigger platforms.
+- Write-up: industries/software/PEGA/.

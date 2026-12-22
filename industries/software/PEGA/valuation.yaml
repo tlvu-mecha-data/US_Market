@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PEGA"
+name: "Pegasystems Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # workflow and AI decisioning software for big companies; lumpy licence revenue; the Appian trade-secret case (the $2B verdict was thrown out, retrial pending) [Reference]; founder-controlled
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet and cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $1.21B (2021), $1.32B, $1.43B, $1.50B, $1.75B (2025), ~$1.75B TTM. Operating profit (stock pay kept as a cost) -$118M, -$167M, $80M, $123M, $263M, ~$173M TTM (Q4 carries most licence revenue: Q4 2025 $104M; 2026 quarters $37M, $17M, $15M). Operating cash flow $218M, $346M, $505M in 2023-2025 (annual billing). 2025 net income lifted by a $113M tax benefit. Cash and investments $331M, no debt (convertible notes repaid in 2025). Diluted shares 184.8M (2025) -> 168.6M (Q3 2026). Price reflects a 2-for-1 split in 2025 [Reference]."
+
+market:
+  price: 28.06             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 168.6   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 202.2
+  short_term_investments: 128.8
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1211.7, net_income: -63.0, dividends: 10, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1317.8, net_income: -345.6, dividends: 10, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1432.6, net_income: 67.8, dividends: 10, buybacks_net: -17, d_and_a: 19, capex: 17, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1497.2, net_income: 99.2, dividends: 10, buybacks_net: -14, d_and_a: 18, capex: 8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1745.8, net_income: 393.4, dividends: 15, buybacks_net: 351, d_and_a: 14, capex: 15, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 260  # UNLEVERED. Operating profit (stock pay ~$120M a year kept as a cost) averaged ~$220M over 2025 and TTM; annual billing lifts cash flow above that (2025 cash from operations $505M). Use ~$320M of pre-tax profit x (1 - 19% tax) = ~$260M; interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.19
+  growth_1_5: 0.06               # [Inference] cloud and AI decisioning growing; licence deals lumpy
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

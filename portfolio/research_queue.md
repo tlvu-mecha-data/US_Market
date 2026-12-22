@@ -1685,8 +1685,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M428 | ~~HNGE~~ | it_services | see industry | Duet | done | Watch, buy $37.53 vs $131.51 (~-4%/yr) | 2026-12-22 |
 | M429 | ~~DBX~~ | software | see industry | Duet | done | Watch, buy $6.04 vs $35.45 (~-4.5%/yr) | 2026-12-22 |
 | M430 | ~~VICR~~ | tech_hardware | see industry | Duet | done | Watch, buy $36.86 vs $132.67 (~-9%/yr) | 2026-12-22 |
-| M431 | PEGA | software | see industry | Duet | in progress | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; PEGASYSTEMS INC, $4.59B | 2026-12-22 |
-| M432 | KD | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; Kyndryl Holdings, Inc., $3.79B | 2026-12-22 |
+| M431 | ~~PEGA~~ | software | see industry | Duet | done | Watch, buy $16.88 vs $28.06 (~6%/yr) | 2026-12-22 |
+| M432 | KD | it_services | see industry | Duet | in progress | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; Kyndryl Holdings, Inc., $3.79B | 2026-12-22 |
 | M433 | DXC | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; DXC Technology Co, $2.31B | 2026-12-22 |
 | M434 | EVTC | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; EVERTEC, Inc., $1.75B | 2026-12-22 |
 | M435 | INOD | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; INNODATA INC, $1.11B | 2026-12-22 |
