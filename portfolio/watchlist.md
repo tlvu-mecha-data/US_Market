@@ -231,6 +231,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BOOT](../industries/retail/BOOT/research.md) | retail | neutral | $139.87 | 2026-12-17 | $175.54 | **$90.33** | 54.8% above | 9.3% | 27.1% | 21.4% | EV/OE 18.6x | 2026-12-18 |
 |  | [RHI](../industries/business_services/RHI/research.md) | business_services | headwind | $35.39 | 2026-12-21 | $38.09 | **$22.85** | 54.9% above | 9.7% | 29.8% | — | EV/OE 12.2x | 2026-12-22 |
 |  | [BOKF](../industries/banks/BOKF/research.md) | banks | neutral | $110.91 | 2026-12-19 | $104.29 | **$71.56** | 55.0% above | 9.5% | 10.8% | 10.5% | P/B 1.14x | 2026-12-22 |
+|  | [CINT](../industries/it_services/CINT/research.md) | it_services | neutral | $2.86 | 2026-12-22 | $5.01 | **$1.84** | 55.1% above | 11.4% | — | 29.6% | EV/OE 10.0x | 2026-12-22 |
 |  | [RLI](../industries/insurance/RLI/research.md) | insurance | neutral | $61.02 | 2026-12-17 | $53.55 | **$39.33** | 55.1% above | 9.1% | 29.8% | 34.8% | P/B 3.30x | 2026-12-18 |
 |  | [NEU](../industries/materials/NEU/research.md) | materials | headwind | $691.28 | 2026-12-17 | $688.18 | **$445.21** | 55.3% above | 10.3% | 37.2% | 39.2% | EV/OE 14.3x | 2026-12-18 |
 |  | [CF](../industries/materials/CF/research.md) | materials | neutral | $110.90 | 2026-12-21 | $143.58 | **$71.37** | 55.4% above | 11.0% | 41.7% | 59.0% | EV/OE 10.8x | 2026-12-21 |

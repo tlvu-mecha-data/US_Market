@@ -8358,3 +8358,7 @@ Brookfield Renewable Partners (LP units; BEPC is the corporate twin). Too hard l
 ## 2026-12-22 — CAAP — Watch $13.57 vs $24.69; ~17x owner earnings; ~6%/yr; mostly Argentina
 - Biggest risk: Argentina's economy, currency and rules
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+## 2026-12-22 — CINT (CI&T) — Watch, buy price $1.84 (Duet)
+- Price $2.86 (Webull 2026-12-22). Owner earnings ~$48M; EV ~$0.48B (~10x); buy price set by the 20%-a-year test. Expected ~11%/yr.
+- Main risk: AI tools shrinking demand for outsourced coding, plus $85M of debt due within a year.
+- Write-up: industries/it_services/CINT/.
