@@ -7489,3 +7489,10 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Why: North America comparable sales -8.3% in Q2 2026; dividend suspended; debt ~$747M and negative equity after debt-funded buybacks.
 - Revisit: positive North America comps for two quarters and debt below ~3x EBITDA.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — XP (XP Inc.) — Watch at $13.95 (Duet)
+
+- Decision: Watch. Buy price $13.95. Price $15.945; ~16.5/yr expected.
+- Why: Close: ~14% above buy price, ~16.5% a year.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
