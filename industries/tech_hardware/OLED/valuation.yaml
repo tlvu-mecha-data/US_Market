@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "OLED"
+name: "Universal Display Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # phosphorescent OLED materials and patent licenses for phone, TV and laptop screens; a few big
+                           # customers (Samsung, LG, BOE); key patents age over time
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue $617M (2022), $576M (2023), $648M (2024), $651M (2025), ~$628M TTM. Operating profit $267M, $217M, $239M, $249M, ~$217M TTM (~35%). No debt; cash and investments $903M ($433M short-term + $470M long-term). Dividend $2.00 a year; buybacks cut shares to 45.3M. Q3 2026 included ~$30M other income [one-off]."
+
+market:
+  price: 74.20             # Webull 2026-12-22 (52-week range $70.28-$131.41)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 45.8
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 433.5
+  short_term_investments: 469.6   # long-term investments (marketable securities) [Inference]
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 616.6, net_income: 208.8, dividends: 57, buybacks_net: 0, d_and_a: 17.5, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 576.4, net_income: 202.0, dividends: 67, buybacks_net: 0, d_and_a: 16.0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 647.7, net_income: 221.6, dividends: 76, buybacks_net: 0, d_and_a: 18.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 650.6, net_income: 241.9, dividends: 86, buybacks_net: 0, d_and_a: 18.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 185 # UNLEVERED. Operating profit ~$225M (average of 2023-2025 and TTM) × (1 − 18% tax) ≈ $185M;
+                                 # interest income left out because the cash is counted separately [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.05               # [Inference] OLED moving into laptops, tablets and cars
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
