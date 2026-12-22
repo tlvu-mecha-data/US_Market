@@ -7810,3 +7810,4 @@ Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner e
 - Why: DSW sales down three years; debt ~$414M after debt-funded buybacks; interest ~$45M a year eats most of the operating profit.
 - Revisit: debt below ~$200M with sales growing.
 - Plain-English doc: pending (Claude Docs daily limit).
+Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$1.3B (dividends from 407 ETR and Managed Lanes + construction cash). EV $42B ex project debt, 32.3x. Growth 9%/yr, exit 25x, MOS 30%. Intrinsic $46.84. Expected ~5.8%/yr. 9M 2026 adjusted EBITDA +21.8% LfL; parent net cash EUR 1.66B.

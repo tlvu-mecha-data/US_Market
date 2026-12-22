@@ -371,6 +371,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AIT](../industries/business_services/AIT/research.md) | business_services | neutral | $290.85 | 2026-12-18 | $237.00 | **$156.94** | 85.3% above | 5.4% | 26.0% | 27.8% | EV/OE 24.4x | 2026-12-21 |
 |  | [WAY](../industries/it_services/WAY/research.md) | it_services | neutral | $27.73 | 2026-12-22 | $26.88 | **$14.95** | 85.4% above | 8.4% | — | — | EV/OE 23.0x | 2026-12-22 |
 |  | [VIV](../industries/telecom_cable/VIV/research.md) | telecom_cable | neutral | $12.69 | 2026-12-21 | $12.50 | **$6.84** | 85.5% above | 4.6% | 7.5% | — | EV/OE 14.5x | 2026-12-22 |
+|  | [FER](../industries/transportation/FER/research.md) | transportation | tailwind | $60.88 | 2026-12-21 | $46.84 | **$32.79** | 85.7% above | 5.8% | — | — | EV/OE 32.3x | 2026-12-22 |
 |  | [XYL](../industries/industrial_machinery/XYL/research.md) | industrial_machinery | tailwind | $96.11 | 2026-12-21 | $82.63 | **$51.76** | 85.7% above | 6.7% | — | 27.7% | EV/OE 20.3x | 2026-12-22 |
 |  | [SPOT](../industries/media_entertainment/SPOT/research.md) | media_entertainment | tailwind | $611.14 | 2026-12-21 | $469.20 | **$328.44** | 86.1% above | 8.0% | 21.3% | — | EV/OE 35.6x | 2026-12-22 |
 |  | [SHOO](../industries/apparel_luxury/SHOO/research.md) | apparel_luxury | negative | $30.73 | 2026-12-21 | $28.39 | **$16.45** | 86.8% above | 5.3% | 19.5% | — | EV/OE 15.4x | 2026-12-22 |

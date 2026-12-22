@@ -1,0 +1,64 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Ferrovial SE (Dutch, listed Nasdaq/Madrid/Amsterdam since 2024) reports in EUR; converted at ~1.133 USD per EUR (same rate as Eni).
+# Holding company of toll-road and airport concessions + construction. Valued on cash reaching the parent (dividends from
+# projects + construction and services cash), so project-level non-recourse debt (in consolidated net debt) is not added;
+# parent net cash ex-infrastructure is added back.
+ticker: "FER"
+name: "Ferrovial SE"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # 407 ETR Toronto (~48%) and US Managed Lanes (NTE, LBJ, I-66, I-77) with pricing power; JFK New
+                           # Terminal One under construction; construction margins thin; del Pino family ~20% [Reference]; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual income statements 2019-2025 (EUR); Ferrovial 9M 2026 results (27 Oct 2026, via Finviz); Webull snapshot and close 2026-12-21. Foreign filer; SEC EDGAR not used. Webull quarterly balance sheet not available."
+notes: "9M 2026 revenue EUR 7.40B (+10.8% LfL), adjusted EBITDA EUR 1.21B (+21.8% LfL); Highways NA dividends to parent EUR 524M in 9M; 407 ETR approved C$1,050M dividend for Q4 2026. 407 ETR revenue per trip +20.7%, Managed Lanes revenue per transaction +10-17%. Net cash ex-infrastructure EUR 1.66B; consolidated net debt EUR 5.93B (mostly non-recourse project debt). Order book EUR 19.0B, construction EBIT margin 4.1%. New: I-24 (Tennessee), I-285 East (Georgia). 2024 net income includes Heathrow stake sale gain. Webull 720.6M total shares."
+
+market:
+  price: 60.88
+  price_date: "2026-12-21"
+  price_source: "Webull close (Nasdaq)"
+  diluted_shares_m: 721
+
+balance_sheet:
+  period: "9M 2026 (30 Sep 2026), parent level ex-infrastructure, EUR converted at 1.133"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1881                       # net cash ex-infrastructure EUR 1.66B [Fact: 9M results]
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0          # remaining airport stakes (Heathrow ~5%, AGS, Dalaman) not counted (TODO)
+
+history:   # EUR millions, consolidated
+  - {year: 2019, revenue: 6054, net_income: 268, dividends: , buybacks_net: , equity_end: , d_and_a: 180, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 6532, net_income: -424, dividends: , buybacks_net: , equity_end: , d_and_a: 233, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 6911, net_income: 1198, dividends: , buybacks_net: , equity_end: , d_and_a: 170, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 7551, net_income: 186, dividends: , buybacks_net: , equity_end: , d_and_a: 233, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 8514, net_income: 460, dividends: , buybacks_net: , equity_end: , d_and_a: 172, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 9147, net_income: 3239, dividends: , buybacks_net: , equity_end: , d_and_a: 254, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 9627, net_income: 888, dividends: , buybacks_net: , equity_end: , d_and_a: 299, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1300  # [Inference] cash to the parent per year: Highways NA dividends ~EUR 0.85-0.9B (EUR 524M in 9M + share
+                                   # of the C$1.05B Q4 407 dividend) + construction/other cash ~EUR 0.3B, less corporate costs ≈
+                                   # EUR 1.15B ≈ $1.3B. 2025 net income ex gains ~EUR 0.7-0.9B (normalized EPS EUR 1.01).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.09                 # [Inference] toll increases above inflation on 407 and Managed Lanes, new lanes (I-24, I-285), JFK T1
+                                   # from 2026-27
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.09
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
