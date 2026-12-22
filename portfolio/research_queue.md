@@ -964,8 +964,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M88 | ~~LSCC~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value, business changing shape | 2026-12-22 |
 | M89 | ~~IONQ~~ | tech_hardware | see industry | Duet | done | Too hard: unpredictable cash flow | 2026-12-22 |
 | M90 | ~~SITM~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M91 | ZETA | software | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 256.9); Zeta Global Holdings Corp., $9.80B | 2026-12-22 |
-| M92 | VIAV | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 145.3); VIAVI SOLUTIONS INC., $8.32B | 2026-12-22 |
+| M91 | ~~ZETA~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M92 | VIAV | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 145.3); VIAVI SOLUTIONS INC., $8.32B | 2026-12-22 |
 | M93 | NXST | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); NEXSTAR MEDIA GROUP, INC., $6.41B | 2026-12-22 |
 | M94 | ALGM | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 201.4); ALLEGRO MICROSYSTEMS, INC., $6.16B | 2026-12-22 |
 | M95 | RNG | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 9.2); RingCentral, Inc., $5.84B | 2026-12-22 |

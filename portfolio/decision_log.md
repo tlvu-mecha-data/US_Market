@@ -6698,3 +6698,6 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — ESI — Watch $12.02 vs $32.77; ~25x owner earnings; ~2.6%/yr; 20c borderline (15-21c)
 - Biggest risk: price; $2.1B debt; 2026 sales jump not explained (purchase or metal prices)
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — ZETA — Too hard (Duet)
+- Price $38.38 (Webull 2026-12-22). GAAP EPS $0.15 TTM, P/E ~257.
+- Revisit: Two years of GAAP operating margin above ~12%.
