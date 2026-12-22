@@ -1,0 +1,105 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SBRA
+name: Sabra Health Care REIT, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $0.28 (79x, write-downs), dividend $1.20 (5.5% yield). Owner earnings [Inference] ~$490m before interest = operating cash flow $349m (FY2025) + $111m interest paid, nudged up for growth in
+  its senior-housing operating portfolio. Operating cash flow per share fell from $2.02 (2018) to $1.39 (2025).
+market:
+  price: 21.91
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 262
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.92
+  dividends: 1.66
+  buybacks_net: null
+  equity_end: 15.56
+- year: 2017
+  revenue: null
+  net_income: 1.4
+  dividends: 1.73
+  buybacks_net: null
+  equity_end: 19.26
+- year: 2018
+  revenue: null
+  net_income: 1.51
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 18.23
+- year: 2019
+  revenue: null
+  net_income: 0.37
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 17.0
+- year: 2020
+  revenue: null
+  net_income: 0.67
+  dividends: 1.35
+  buybacks_net: null
+  equity_end: 16.19
+- year: 2021
+  revenue: null
+  net_income: -0.52
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 14.67
+- year: 2022
+  revenue: null
+  net_income: -0.34
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 13.23
+- year: 2023
+  revenue: null
+  net_income: 0.06
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 12.12
+- year: 2024
+  revenue: null
+  net_income: 0.54
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 11.54
+- year: 2025
+  revenue: null
+  net_income: 0.64
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 11.21
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2436
+  lease_liabilities: 0
+  cash: 36
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 490
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

@@ -5688,3 +5688,8 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 - Method: unlevered owner earnings ~$0.85B, EV/OE 24x, growth -3% then 5%, exit 12x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — SBRA (Sabra Health Care REIT) — Watch, buy price $8.49 (Duet)
+- Price $21.91 (Webull close 2026-12-19), 5.5% yield. Owner earnings ~$490m before interest, EV/OE ~16.6x. Expected ~5.5%/yr.
+- Cash flow per share down ~31% 2018-25; book per share falling; dividend cut 2020. High risk, 35% margin.
+- Main risk: nursing-home operators and Medicaid. Write-up: industries/real_estate/SBRA/.
