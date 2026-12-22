@@ -8523,3 +8523,7 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 
 ## 2026-12-22 — DKL — Watch, buy price $21.59 (Duet)
 - Price $51.33 (Dec 19 close), ~9%/yr mostly from the payout. Firm owner earnings ~$420M vs EV ~$5.1B; debt $2.16B; pays out above profit; sponsor Delek US. Details: `industries/energy/DKL/`.
+## 2026-12-22 — DLX (Deluxe) — Watch, buy price $3.34 (Duet)
+- Price $21.55 (Webull 2026-12-22). Owner earnings ~$220M; EV ~$3.0B (~14x); buy price = safety-margin price because of the debt. Expected ~0%/yr.
+- Main risk: heavy debt on a business whose largest product, checks, is shrinking.
+- Write-up: industries/media_entertainment/DLX/.
