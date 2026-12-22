@@ -3736,3 +3736,12 @@ Format:
 - Price $145.09 (Webull close 2026-12-19), TTM EPS $12.28 (11.8x), book $57.12/share (2.54x). Expected ~8.4%/yr.
 - ROE on start-of-year book 18-22% 2022-25; pays most profit out as specials (20c test not meaningful). Sustainable ROE 17%.
 - Main risk: casualty reserve inflation and softening prices. Write-up: industries/insurance/AFG/.
+## 2026-12-22 — FIVE (Five Below) — Watch at $111.09 (Duet)
+
+- Decision: Watch. Buy price $111.09 (20%-a-year price with an 18x exit; intrinsic $191.80 less 30% is $134.26). Price $182.93
+  (2026-12-21); ~7.4%/yr expected.
+- Why: debt-free store grower, never a loss, ROE ~20-30%, passes 20c (24.7c); risks: China sourcing and tariffs, FY2024 stumble,
+  unusual Q2 FY2026 margin not yet explained.
+- Method: EV/owner earnings ~$390M; EV $9.3B = 23.9x; growth 12%, 30% paid out, exit 18x, MOS 30%. Webull only.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

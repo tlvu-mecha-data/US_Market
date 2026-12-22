@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FIVE"
+name: "Five Below, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # teen/tween value store (~1,900+ stores [Reference], mostly $1-5 items, some higher); no debt; buys mostly from
+                           # China, so tariffs swing margins (Q2 FY2026 gross margin 48.5% vs 35.8% in Q3: likely a one-off, TODO);
+                           # FY2024 stumble (CEO left) then recovery
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) and quarters to Q3 FY2026 (31 Oct 2026); data.sec.gov not used; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. TTM net income $667M includes an unusual Q2 FY2026 (gross margin 48.5%, net income $221M on $1.26B sales), most likely tariff refunds or a one-off [Inference: TODO Q2 release]; normal earnings taken near FY2025's $359M grown ~15%. No debt; cash and investments $699M at 31 Oct 2026; first sizeable buyback in Q3 FY2026 (shares 55.2M -> 53.4M)."
+
+market:
+  price: 182.93            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 54.0   # 53.4M outstanding 31 Oct 2026 + small dilution
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 699                # cash $258M + short-term investments $441M
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 1560, net_income: 150, dividends: 0, buybacks_net: 6, equity_end: 615, d_and_a: 41, capex: 114, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 1847, net_income: 175, dividends: 0, buybacks_net: 43, equity_end: 760, d_and_a: 55, capex: 212, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1962, net_income: 123, dividends: 0, buybacks_net: 11, equity_end: 882, d_and_a: 69, capex: 200, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 2848, net_income: 279, dividends: 0, buybacks_net: 66, equity_end: 1120, d_and_a: 85, capex: 288, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3076, net_income: 262, dividends: 0, buybacks_net: 43, equity_end: 1362, d_and_a: 106, capex: 252, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3559, net_income: 301, dividends: 0, buybacks_net: 96, equity_end: 1585, d_and_a: 131, capex: 335, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3877, net_income: 254, dividends: 0, buybacks_net: 46, equity_end: 1808, d_and_a: 167, capex: 324, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4764, net_income: 359, dividends: 0, buybacks_net: 8, equity_end: 2193, d_and_a: 192, capex: 175, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 390   # UNLEVERED, no debt. Normal net income ~$415M (FY2025 $359M grown ~15%; excludes the unusual Q2 FY2026)
+                                   # less after-tax interest income on cash (~$25M; cash counted in EV). Maintenance capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.12                 # [Inference] ~8-10% more stores a year plus comparable sales
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30               # [Inference] buybacks starting (Q3 FY2026); most cash still builds stores
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
