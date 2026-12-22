@@ -20,6 +20,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $9.97 | 2026-12-21 | $20.75 | **$12.45** | 19.9% below | 35.2% | — | — | EV/OE 7.8x | 2026-12-22 |
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.34 | 2026-12-21 | $21.52 | **$13.56** | 1.6% below | 20.6% | 17.6% | -13.5% | EV/OE 7.3x | 2026-12-22 |
 | ✅ | [EDU](../industries/business_services/EDU/research.md) | business_services | neutral | $45.15 | 2026-12-21 | $75.71 | **$45.43** | 0.6% below | 25.4% | — | — | EV/OE 8.4x | 2026-12-22 |
 |  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $42.29 | 2026-12-21 | $74.59 | **$42.19** | 0.2% above | 19.9% | — | — | EV/OE 9.8x | 2026-12-22 |
