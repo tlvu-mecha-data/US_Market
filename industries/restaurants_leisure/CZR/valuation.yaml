@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CZR"
+name: "Caesars Entertainment, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "leverage: debt $24.7B (incl. $13.2B of lease financing obligations to VICI) against operating income ~$1.8B; interest ~$2.3B a year is larger than operating profit, so the company has lost money in 2021, 2022, 2024, 2025 and every quarter of 2026 (2023 profit came from a tax benefit). Reference intrinsic is far below the price."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026. No release or 10-Q read in this lean pass. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $11.72B, op. income $1.80B, interest ~$2.29B, net loss -$533M (EPS ~-$2.61). Debt $24.75B (long-term debt $11.44B + capital lease obligations $13.19B + current $0.11B), cash $0.86B, equity $3.45B incl. goodwill $10.4B and intangibles $3.9B (30 Sep 2026). 204M shares. No dividend."
+
+market:
+  price: 29.50             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 204
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 114
+  long_term_debt: 24632    # incl. $13.19B lease financing obligations (rent to VICI is recorded as interest) [Fact: Webull split]
+  lease_liabilities: 0
+  cash: 864
+  short_term_investments: 0
+  operating_cash_needed: 400
+  minority_interest: 169
+  non_operating_assets: 125
+
+history:
+  - {year: 2021, revenue: 9570, net_income: -1019, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1126, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 10821, net_income: -899, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1205, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 11528, net_income: 786, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1261, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 11245, net_income: -278, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1324, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11486, net_income: -502, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1417, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1600  # UNLEVERED. TTM op. income ~$1.80B (+ small one-offs) less maintenance capex above D&A and tax ~0 (losses) = ~$1.6B. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.05
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -4423,3 +4423,9 @@ Format:
 - Main risk: shrinking revenue carrying ~$5.8B debt (~2.9x cash profit).
 - Write-up: `industries/software/OTEX/`.
 Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unlevered at a normal ~16.5% EBITDA margin (2026 record ~18.2% gives ~$4.3B); EV ~$65.6B = 17.3x. Growth 7%/5%, exit 16x, MOS 30%. Expected ~10.5%/yr. 20-cent test borderline (~18c on EPS; market value passes). Risks: truck cycle, data-center generator wave, Accelera losses, emissions history.
+
+## 2026-12-22 — CZR (Caesars Entertainment) — Too hard (Duet)
+
+- Price $29.50 (Webull close 2026-12-21). Debt $24.7B (incl. $13.2B lease financing to VICI); operating income ~$1.8B < interest ~$2.3B;
+  net losses in 2021–22, 2024–25 and TTM (−$533M); equity mostly goodwill. On ~$1.6B owner earnings the business is worth less than its debt.
+- Research: `industries/restaurants_leisure/CZR/`.
