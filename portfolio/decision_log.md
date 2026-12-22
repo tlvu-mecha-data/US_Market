@@ -11217,3 +11217,6 @@ HELE (Helen of Troy Limited). Too hard: $889M of write-downs in FY2026 (Feb 2026
 ## 2026-12-22 — GL — filing check (Duet)
 
 - Buy $104.05 → $102.07 (book $85.35 at Q3 2026). FY2026 guidance cut on the health unit; our normalised EPS of $14 is still below it. Still Watch, ~11.7%/yr at $140.37.
+
+## 2026-12-22 — GT — Too hard (Duet, mid/small consumer)
+GT (The Goodyear Tire & Rubber Company). Too hard: losses in 2023 and 2025, interest ~$420-550M a year against thin operating profit, $1.6B tax charge in 2025. Not valued. Source: Webull. Details: industries/autos/GT/.
