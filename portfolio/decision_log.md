@@ -7276,3 +7276,10 @@ Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered ow
 - Decision: Too hard (not yet profitable, heavy debt). What-if intrinsic ~$130 vs $88.71 (Dec 21 close).
 - Why: near break-even; $3.4B debt plus $0.9B preferred; competes with Pfizer and Alnylam.
 - Review on: 2026 results (Feb 2027); revisit once operating profit is steady.
+
+## 2026-12-22 — ARCC (Ares Capital Corporation) — Watch at $12.76 (Duet)
+
+- Decision: Watch. Buy price $12.76. Price $18.14; ~11.0/yr expected.
+- Why: BDC near NAV; ~11% a year mostly dividend.
+- Method: P/B-ROE two-stage (NAV)
+- Review on: next annual results (early 2027).
