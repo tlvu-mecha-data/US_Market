@@ -3558,6 +3558,12 @@ Format:
 - Why: fee-based gas pipelines (spun off from DTE 2021); steady profit but ROE ~9%, 20c fails (12.5c), growth funded by capex,
   new shares (2024) and debt ($3.3B); ~27x owner earnings.
 - Method: EV/owner earnings ~$600M incl. JV income; EV $16.0B = 26.6x; growth 5%, exit 14x, MOS 30%. Webull FY2020-25 + Q3 2026.
+## 2026-12-22 — GMED (Globus Medical) — Watch at $53.76 (Duet)
+
+- Decision: Watch. Buy price $53.76 (20%-a-year price; intrinsic ~$91). Price $79.20; ~10%/yr.
+- Why: spine implants + robots, operating margin up to 22% after the NuVasive merger, no debt; but ROE ~9-13% and ~12c on
+  capital used (fails 20c). EV/OE ~16x.
+- Method: unlevered OE ~$640m; growth 7%/5%; exit 16x. Webull.
 - Review on: FY2026 results (Feb 2027).
 
 ## 2026-12-22 — EMR (Emerson Electric) — Watch at $71.73 (Duet)

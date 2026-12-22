@@ -972,8 +972,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-17 | ~~ACI~~ | retail | neutral | Duet | done | Done 2026-12-22: Too hard (profit falling, $9.3B debt); intrinsic ~$10 vs $10.64 | 2026-12-22 |
 | HCS-18 | ~~CHE~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $212.15 (price $502.74, ~0%/yr) | 2026-12-22 |
 | HCS-19 | ~~BMRN~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.55 (price $64.76, ~2%/yr) | 2026-12-22 |
-| HCS-20 | GMED | medical_devices | tailwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Globus Medical Inc, medical devices and supplies, public float $6.6B | 2026-12-22 |
-| HCS-21 | COKE | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Coca-Cola Consolidated, Inc., beverages, public float $6.5B | 2026-12-22 |
+| HCS-20 | ~~GMED~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $53.76 (price $79.20, ~10%/yr) | 2026-12-22 |
+| HCS-21 | COKE | beverages | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Coca-Cola Consolidated, Inc., beverages, public float $6.5B | 2026-12-22 |
 | HCS-22 | CORT | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Corcept Therapeutics Inc, pharma and biotech, public float $6.1B | 2026-12-22 |
 | HCS-23 | RGEN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Repligen Corp, pharma and biotech, public float $6.0B | 2026-12-22 |
 | HCS-24 | DAR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Darling Ingredients Inc., packaged food, public float $6.0B | 2026-12-22 |

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GMED"
+name: "Globus Medical, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # spine implants are a competitive, price-pressured market; growth came from the 2023 NuVasive all-stock merger;
+                           # robots (ExcelsiusGPS) help pull through implants
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Owner earnings add back deal amortization (~$125m/yr [Inference]); capex includes surgical instrument sets lent to hospitals. No debt."
+
+market:
+  price: 79.20             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 136.0  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025); TODO Q3 2026 balance sheet"
+  short_term_debt: 0
+  long_term_debt: 1
+  lease_liabilities: 0
+  cash: 629                # cash $526m + short-term $31m + long-term investments $72m
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 785, net_income: 155, dividends: 0, buybacks_net: , equity_end: 1402, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 789, net_income: 102, dividends: 0, buybacks_net: , equity_end: 1506, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 958, net_income: 149, dividends: 0, buybacks_net: , equity_end: 1741, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1023, net_income: 190, dividends: 0, buybacks_net: , equity_end: 1846, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1568, net_income: 123, dividends: 0, buybacks_net: 213, equity_end: 3998, d_and_a: 145, capex: 78, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2519, net_income: 103, dividends: 0, buybacks_net: -25, equity_end: 4177, d_and_a: 254, capex: 115, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2939, net_income: 538, dividends: 0, buybacks_net: 211, equity_end: 4573, d_and_a: 277, capex: 174, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 640   # UNLEVERED. TTM op. income $684m + one-offs ~$33m + deal amortization ~$125m = ~$840m x (1 - 21%)
+                                   # = $664m + depreciation ~$150m - capex ~$175m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.07                 # [Inference] spine market +3-4%, share gains with robots, margin gains after the merger
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.13
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
