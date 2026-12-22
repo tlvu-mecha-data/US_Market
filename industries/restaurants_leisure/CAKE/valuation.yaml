@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CAKE"
+name: "The Cheesecake Factory Incorporated"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # casual dining (Cheesecake Factory ~2/3 of sales; North Italia, Flower Child and Fox Restaurant Concepts growing);
+                           # thin ~5% operating margin; wage and food cost pressure; $564M convertible notes due within a year
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (29 Sep 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Bought Fox Restaurant Concepts in 2019 (~$300M+); issued $200M preferred in 2020 (since converted/redeemed). Q3 2026 diluted shares 51.5M (vs ~48.5M) likely include convertible-note shares [Inference]. Stock range $48.91-$120.78 over 52 weeks."
+
+market:
+  price: 93.03             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 51.5   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (29 Sep 2026)"
+  short_term_debt: 564     # convertible notes now current
+  long_term_debt: 0
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 249
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 2332, net_income: 99, dividends: 56, buybacks_net: 101, equity_end: 571, d_and_a: 96, capex: 106, sbc: , interest_expense: 12, other_adjustments: 18}
+  - {year: 2019, revenue: 2483, net_income: 127, dividends: 61, buybacks_net: 43, equity_end: 572, d_and_a: 88, capex: 76, sbc: , interest_expense: 0, other_adjustments: 24}
+  - {year: 2020, revenue: 1983, net_income: -253, dividends: 16, buybacks_net: -197, equity_end: 507, d_and_a: 91, capex: 51, sbc: , interest_expense: 9, other_adjustments: 241}
+  - {year: 2021, revenue: 2928, net_income: 72, dividends: 19, buybacks_net: 250, equity_end: 330, d_and_a: 90, capex: 68, sbc: , interest_expense: 11, other_adjustments: 43}
+  - {year: 2022, revenue: 3303, net_income: 43, dividends: 42, buybacks_net: 63, equity_end: 292, d_and_a: 92, capex: 113, sbc: , interest_expense: 6, other_adjustments: 45}
+  - {year: 2023, revenue: 3440, net_income: 101, dividends: 53, buybacks_net: 46, equity_end: 318, d_and_a: 93, capex: 153, sbc: , interest_expense: 9, other_adjustments: 41}
+  - {year: 2024, revenue: 3582, net_income: 157, dividends: 53, buybacks_net: 6, equity_end: 443, d_and_a: 101, capex: 161, sbc: , interest_expense: 10, other_adjustments: 16}
+  - {year: 2025, revenue: 3752, net_income: 148, dividends: 52, buybacks_net: 129, equity_end: 436, d_and_a: 109, capex: 147, sbc: , interest_expense: 10, other_adjustments: 53}
+
+assumptions:
+  normalized_owner_earnings: 215   # UNLEVERED. Normal net income ~$215M (2026 Q1-Q3 $179M; 2024-25 $148-157M after $16-53M of one-off charges)
+                                   # + small after-tax interest. Capex above D&A (~$40M) opens new restaurants.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.06                 # [Inference] ~6-7% new units a year (mostly North Italia, Flower Child) + small same-store growth
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # dividend $1.20/yr + buybacks
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -4878,3 +4878,13 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 ## 2026-12-22 — NTAP — Watch, buy price $97.49
 - Biggest risk: Storage price cycle; cloud providers building their own
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — CAKE (Cheesecake Factory) — Watch at $33.11 (Duet)
+
+- Decision: Watch. Buy price $33.11 (20%-a-year price with a 14x exit; intrinsic $59.73 less 30% is $41.81). Price $93.03 (2026-12-21),
+  ~181% above; ~-1.5%/yr expected.
+- Why: strong brand, 2026 profit up, growth concepts; but ~5% margins, ~24x owner earnings after a near-doubling of the stock, $564M
+  convertible notes due within a year.
+- Method: EV/owner earnings ~$215M unlevered; EV $5.2B = 24x; growth 6%/4%/2%, exit 14x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
