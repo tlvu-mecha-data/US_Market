@@ -6,7 +6,7 @@ name: "Norwegian Cruise Line Holdings Ltd."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: debt $15.1B is ~5.5x EBITDA and ~64% of enterprise value; on normal owner earnings (~$1.55B) and an 11x exit, no positive share price returns 20% a year. Shares doubled in 2020-22 and a big newbuild order book keeps debt high. Intrinsic (10% discount) ~$18 vs $19.24."
+too_hard_reason: "leverage: debt $15.1B is ~5.5x EBITDA and ~64% of enterprise value; on normal owner earnings (~$1.6B) and an 11x exit, no positive share price returns 20% a year. Shares doubled in 2020-22 and a big newbuild order book keeps debt high. Intrinsic (10% discount) ~$18 vs $19.24."
 risk: high                 # #3 cruise operator, $15.1B debt (~5.5x EBITDA), shares 2x since 2019, big newbuild order book; MOS 40%
 tailwind: neutral
 updated: "2026-12-22"
@@ -40,8 +40,8 @@ history:
   - {year: 2025, revenue: 9828, net_income: 423, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1079, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 1550  # UNLEVERED. TTM EBITDA ~$2.6B (op. income $1.41B + D&A $1.16B) plus a little for unusual items
-                                   # = ~$2.7B - maintenance capex ~$1.1B (~D&A; newbuilds treated as growth) - SBC/tax ~$0.05B.
+  normalized_owner_earnings: 1600  # UNLEVERED. (2026-12-22 fix: SBC no longer taken off twice; op. income is already after SBC.) TTM EBITDA ~$2.6B (op. income $1.41B + D&A $1.16B) plus a little for unusual items
+                                   # = ~$2.7B - maintenance capex ~$1.1B (~D&A; newbuilds treated as growth) (tax ~0, shipping).
                                    # Cross-check: TTM op. income $1.41B, tax ~0 (shipping). [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
