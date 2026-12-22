@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HON"
+name: "Honeywell International Inc. (Honeywell Technologies after the 2026 aerospace spin-off)"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Two spin-offs in a year (Solstice Oct 2025, Aerospace 2026): history no longer describes the company; goodwill-heavy; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 results as reported by 24/7 Wall St. (Oct 2026) [Reference]; Webull close 2026-12-21. SEC EDGAR not used."
+notes: "Q3 2026 (first quarter without Aerospace): sales $4.99B, organic +7%, segment profit $1.06B (+23%), adjusted EPS $2.27, GAAP EPS from continuing ops $2.40 (Webull), backlog ~$19B (+7%). Building Automation +8%, Process Automation & Technology +16%, Industrial Automation -23% (meter deferrals, divestitures). FY2026 adjusted EPS guide $8.40-8.45. Q2 2026 included a ~$5.9B gain (separation). Quantinuum equity losses flagged as a risk. Debt $16.6B, cash $6.2B (30 Sep 2026). Share count ~317M after the 2026 separation (Webull restates history to this basis)."
+
+market:
+  price: 229.60
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 320     # 317.4M outstanding (30 Sep 2026) + dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 6207
+  long_term_debt: 10343
+  lease_liabilities: 43
+  cash: 5694
+  short_term_investments: 492
+  operating_cash_needed: 1500
+  minority_interest: 237
+  non_operating_assets: 4000   # [Inference] part of the $8.4B long-term investments (incl. the Quantinuum stake), haircut
+
+# history: Webull, whole company before the spin-offs (not comparable with today's smaller Honeywell). Per-share data restated by Webull.
+history:
+  - {year: 2019, revenue: 36709, net_income: 6143, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 32637, net_income: 4779, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 34392, net_income: 5542, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 35466, net_income: 4966, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 33009, net_income: 5658, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 34717, net_income: 5705, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 37442, net_income: 4729, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2900  # [Inference] unlevered: run-rate ~$20B sales; adjusted EPS ~$8.8 x 320M = ~$2.8B, less recurring
+                                   # repositioning and stock pay (~$0.2B), plus after-tax interest (~$0.3B).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.20
+  growth_1_5: 0.06                 # [Inference] organic +5-7%, backlog +7%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

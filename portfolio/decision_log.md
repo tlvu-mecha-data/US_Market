@@ -2876,3 +2876,6 @@ Format:
 - Sustainable ROE 11% (10-yr ~10% on start-of-year book, lumpy from stock gains); book +10.4%/yr 2016-25, no dividend.
 - 20c test: passes just per share 2020-25 (~20c), ~16c over 10 years. Main risk: stock-market swings and casualty reserves.
 - Numbers: Webull copy of 10-K figures (SEC EDGAR blocked here). Write-up: industries/insurance/MKL/.
+## 2026-12-22 — HON (Honeywell) — Watch at $95.05 (Duet)
+- Price $229.60 (Webull close 2026-12-21). After the Solstice (Oct 2025) and Aerospace (2026) spin-offs, an automation company with ~$20B run-rate sales; Q3 2026 organic +7%, segment profit +23%, adjusted EPS $2.27, FY2026 guide $8.40-8.45 [Reference].
+- Owner earnings ~$2.9B unlevered; EV $81.6B = 28.1x; growth 6%/5%, exit 20x, MOS 30%: intrinsic $135.78, buy price $95.05, ~2.9%/yr from here. Whole-company profit flat 2019-25 (fails 20c). Review on FY2026 10-K. Research: `industries/industrial_machinery/HON/`.

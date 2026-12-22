@@ -14,6 +14,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, S&P 500 industrials lane. Numbers from Webull (FY2018–25, quarters to Q3 2026) and
 > Boeing's Q3 2026 earnings release. SEC EDGAR not used.
+> Plain-English write-up for Murphy (Claude Doc "Boeing (BA) deep dive"): https://claude.ai/artifact/MzdkuNfVZmN45oy4YGum5p
 
 ## 0. Thesis summary
 
