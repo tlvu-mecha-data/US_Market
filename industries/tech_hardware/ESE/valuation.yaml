@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ESE"
+name: "ESCO Technologies Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # parts for aircraft and Navy ships/submarines, test equipment (RF shielding, EMC), utility grid testing
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (Sep year-end), quarters FY2026 (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2025 bought Ultra Maritime's sonar/naval business (~$550M) and sold VACCO (gain $183M in FY2025 net income). Heavy acquired-intangible amortization (~$75M/yr) added back."
+
+market:
+  price: 225.25            # Webull intraday 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 26.0   # 25.9m outstanding Sep 2026; diluted average Q4 26.06m
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 1.6
+  long_term_debt: 14.0
+  lease_liabilities: 13.3
+  cash: 93.3
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 857.5, net_income: 82.3, dividends: 8.3, buybacks_net: 19.9, equity_end: 1048.2, d_and_a: 48.3, capex: 45.0, sbc: , interest_expense: 4.9, other_adjustments: 0}
+  - {year: 2023, revenue: 855.8, net_income: 92.5, dividends: 8.3, buybacks_net: 12.4, equity_end: 1131.1, d_and_a: 50.5, capex: 34.8, sbc: , interest_expense: 8.8, other_adjustments: 0}
+  - {year: 2024, revenue: 919.1, net_income: 101.9, dividends: 8.2, buybacks_net: 8.0, equity_end: 1237.4, d_and_a: 55.4, capex: 48.3, sbc: , interest_expense: 15.2, other_adjustments: 0}
+  - {year: 2025, revenue: 1095.4, net_income: 116.3, dividends: 8.3, buybacks_net: 0, equity_end: 1540.9, d_and_a: 75.0, capex: 52.2, sbc: , interest_expense: 17.5, other_adjustments: 0}
+  - {year: 2026, revenue: 1322.0, net_income: 146.2, dividends: 8.3, buybacks_net: 0, equity_end: 1677.0, d_and_a: 106.6, capex: 45.2, sbc: , interest_expense: 17.1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 215 # UNLEVERED. FY2026 operating profit $205M + acquired-intangible amortization ~$75M = ~$280M;
+                                 # less capex above depreciation (~$13M) = ~$267M x (1 - 21% tax) = ~$210M; Q4 run-rate higher [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.09               # [Inference] FY2026 revenue +21% (acquisition); organic ~8-10%; Navy and aircraft demand
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # small dividend; cash used to repay debt and buy businesses
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

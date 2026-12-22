@@ -4097,3 +4097,7 @@ Format:
 ## 2026-12-22 — SRE (Sempra) — Watch at $38.18 (Duet)
 - Price $78.05 (Webull close 2026-12-21), 1.53x book. 2026 adjusted EPS high end of $4.80-5.30; 2027 $5.10-5.70; 7-9% growth; $64.9B capex 2026-30; 45% of Sempra Infrastructure sold to KKR (Q3 8-K). ROE ~10%; fails 20c.
 - P/B-ROE: BVPS $50.96, ROE 10%, growth 7%/5%, exit 1.5x, MOS 30%: intrinsic $54.54, buy price $38.18, ~7.8%/yr. Research: `industries/utilities/SRE/`.
+## 2026-12-22 — ESE (ESCO Technologies) — Watch, buy price $111.74 (Duet)
+- Price $225.25 (Webull 2026-12-22). Owner earnings ~$215M unlevered (op profit + acquired amortization, after tax) [Inference]; EV ~$5.83B = ~27x. Growth 9%/6%, exit 18x, MOS 30%: intrinsic $173, ~3%/yr expected.
+- ROE ~9%, 20-cent test at the hurdle. Main risk: growth bought with acquisitions at low returns; Navy budget timing.
+- Write-up: `industries/tech_hardware/ESE/`.
