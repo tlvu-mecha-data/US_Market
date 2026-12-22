@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "KD"
+name: "Kyndryl Holdings, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # runs data centres, networks and mainframes for big companies (IBM spin-off, 2021); revenue shrinking; $4.1B debt; stock down sharply in 2026 (cause not checked)
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end Mar 31 from 2023), quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet and cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $18.7B (2021), $17.0B (FY2023), $16.1B, $15.1B, $15.1B (FY2026), ~$14.9B TTM. Operating profit (Webull puts ~$90-120M a year of interest inside it) -$1.92B, -$0.85B, -$0.17B, $0.44B, $0.41B, ~$0.27B TTM after ~$0.25B of restructuring. Cash from operations $0.45B, $0.94B, $0.95B (FY2024-FY2026) less capex ~$0.6B. Debt $4.06B, cash $1.66B. Diluted shares 239M (FY2025) -> 219M (Q2 FY2027) after buybacks. TODO: why the shares fell to ~$17 in 2026."
+
+market:
+  price: 17.39             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 219.1   # diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 778
+  long_term_debt: 3281
+  lease_liabilities: 0
+  cash: 1659
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 99
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 18657, net_income: -2319, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 17026, net_income: -1375, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 16052, net_income: -340, dividends: 0, buybacks_net: 22, d_and_a: 864, capex: 651, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 15057, net_income: 252, dividends: 0, buybacks_net: 138, d_and_a: 690, capex: 605, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 15092, net_income: 199, dividends: 0, buybacks_net: 398, d_and_a: 789, capex: 608, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400  # UNLEVERED. Free cash flow ~$340M a year (FY2025-FY2026: cash from operations ~$0.95B less capex ~$0.6B) plus after-tax interest (~$0.09B) = ~$430M; trimmed to ~$400M because revenue keeps shrinking. Stock pay already a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0               # [Inference] revenue drifting down; margins improving
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 2.74

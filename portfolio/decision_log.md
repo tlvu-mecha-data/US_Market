@@ -10917,3 +10917,7 @@ Polaris. Mid-cycle owner earnings ~$300M (operating profit before one-offs ~$400
 
 ## 2026-12-22 — AX (Axos Financial) — Watch, buy $64.63 (Duet)
 - Price $79.13 (Webull close 2026-12-19), book $57.92/share (no preferred), ROE 15-21% every year FY2017-26, no dividend; 20c test ~16c. ~15.1% a year at today's price. Write-up: industries/banks/AX/.
+## 2026-12-22 — KD (Kyndryl) — Watch, buy price $2.74 (Duet)
+- Price $17.39 (Webull 2026-12-22). Shrinking IT services firm at ~17x owner earnings with $4.1B debt. Expected ~-6%/yr.
+- Main risk: contract losses while $4B of debt remains, plus whatever caused the 2026 fall.
+- Write-up: industries/it_services/KD/.
