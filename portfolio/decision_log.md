@@ -6653,3 +6653,6 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 ## 2026-12-22 — AS (Amer Sports): Watch at $12.67
 - Price $30.50 (Dec 21 close), ~28x owner earnings, ~1%/yr expected. Medium risk, MOS 30%.
 - Owner earnings ~$600M (TTM net income $643M); growth 12% then 8%, exit 18x. Debt only leases after the 2024 IPO. Duet consumer lane (row 91s).
+## 2026-12-22 — IONQ — Too hard (Duet)
+- Price $33.48 (Webull 2026-12-22). Operating loss ~$1.27B TTM; net profit only from non-operating gains.
+- Revisit: A full year of positive GAAP operating profit.
