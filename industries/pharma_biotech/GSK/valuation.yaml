@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 2 shares).
+# history: GBP millions (ratios only). FX used: 1 GBP = 1.347 USD [Inference: same rate as implied for BTI; Webull's GSK book value per ADR looks inconsistent].
+
+ticker: "GSK"
+name: "GSK plc (ADR)"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (GBP) income, FY2025 balance sheet, cash flow 2023-2025; Webull snapshot 2,034m ADRs (pre_close = close 2026-12-21). TODO: need annual report check of core EPS, contingent consideration owed to Shionogi/Pfizer for ViiV, and the dolutegravir patent dates."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Consumer health (Haleon) spun off July 2022 (GBP 10.7bn extra item). Owner earnings ~GBP 6.0bn (~$8.1bn): core profit ~GBP 6.9bn (adjusted EPS GBP 1.69) cut toward free cash flow (GBP 4.8bn in 2025, after payments to ViiV partners and intangible purchases) [Inference]. ViiV contingent consideration (~GBP 6bn, TODO: need exact) treated as debt-like and put in minority_interest."
+
+market:
+  price: 47.78
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2059
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), GBP x 1.347"
+  short_term_debt: 4057     # GBP 3,012m
+  long_term_debt: 18878     # GBP 14,015m
+  lease_liabilities: 933    # GBP 693m
+  cash: 4255                # GBP 3,159m
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 8082   # debt-like: ViiV contingent consideration ~GBP 6bn [Inference; TODO]
+  non_operating_assets: 1517  # GBP 1,126m long-term investments
+
+history:
+  - {year: 2020, revenue: 24354, net_income: 4464, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 24696, net_income: 2805, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 29324, net_income: 4256, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 30328, net_income: 4928, dividends: 2247, buybacks_net: 0, equity_end: , d_and_a: 2294, capex: 2344, sbc: , interest_expense: 766, other_adjustments: 0}
+  - {year: 2024, revenue: 31376, net_income: 2575, dividends: 2444, buybacks_net: 0, equity_end: , d_and_a: 2551, capex: 2982, sbc: , interest_expense: 632, other_adjustments: 0}
+  - {year: 2025, revenue: 32667, net_income: 5716, dividends: 2564, buybacks_net: 1362, equity_end: 16377, d_and_a: 2314, capex: 2985, sbc: , interest_expense: 679, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 8100
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.04
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
