@@ -11214,3 +11214,6 @@ HELE (Helen of Troy Limited). Too hard: $889M of write-downs in FY2026 (Feb 2026
 ## 2026-12-22 — NEON — Too hard (Duet)
 - NEON: Too hard. Loss-making on Webull TTM, under ~$0.1B (~$0.01B).
 - Revisit: after a year of GAAP operating profit.
+## 2026-12-22 — GL — filing check (Duet)
+
+- Buy $104.05 → $102.07 (book $85.35 at Q3 2026). FY2026 guidance cut on the health unit; our normalised EPS of $14 is still below it. Still Watch, ~11.7%/yr at $140.37.

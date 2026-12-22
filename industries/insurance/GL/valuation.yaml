@@ -1,5 +1,3 @@
-# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# Duet S&P 500 financials/real estate lane, 2026-12-22.
 ticker: GL
 name: Globe Life Inc.
 industry: insurance
@@ -74,7 +72,7 @@ history:
   buybacks_net: 0
   equity_end: 5974.6
 financial:
-  bvps: 87.01
+  bvps: 85.35
   sustainable_roe: 0.16
   retention: 0.4
   eps_normalized: 14.0
