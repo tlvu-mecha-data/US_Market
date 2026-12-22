@@ -51,3 +51,7 @@ See valuation.md. EV ~$1.39B (market value ~$4.10B + $67M debt − ~$2.8B excess
 **Watch.** A cash-rich company paying out a lot, but its business barely earns money; fair value ~$90, so the price needs to fall about 37% to reach the buy price. Main risk: very thin operating margins, and cash that may be partly held in China.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 20-F): revenue $2,124.2M, GAAP operating profit $55.8M after $25.8M stock pay and $54.2M of acquired amortization, net income $222.5M mostly from interest and investment income; net cash $3,258M at year end (cash, deposits, short-term investments and $2,059M of long-term deposits and held-to-maturity securities, less $10.7M of loans), $3,007M by Q3 2026 after ~$332M of 2025 dividends and buybacks; equity investments $551.8M still counted at zero. Share count corrected to the Q3 2026 diluted average, 987.1M shares (49.4M ADS), from 47.6M. Buy price changed from $53.94 to $51.98 (intrinsic $86.63, ~8%/yr at $86.22).
