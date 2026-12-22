@@ -11877,3 +11877,8 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 - Price $8.01 (Webull 2026-12-22). Second look: local TV stations at ~14.1x owner earnings (was Too hard). Expected ~-5%/yr.
 - Main risk: refinancing the debt while the TV audience shrinks.
 - Write-up: industries/media_entertainment/GTN/.
+
+## 2026-12-22 — SAN — filing check (Duet)
+
+- Buy $6.75 held; underlying RoTE 16% (9M 2026) consistent with our 11% ROE on full book; Webster and TSB purchases closed in 2026.
+

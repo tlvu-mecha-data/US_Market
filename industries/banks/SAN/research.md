@@ -31,3 +31,9 @@ Financial model: USD per ADR book $8.91, sustainable ROE 11%, normal EPS $0.98, 
 
 ## 6. Decision
 Watch at $6.75. A decent, improving bank, but ROE below 15% and EM risk mean it only pays at a deep discount.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results press release (santander.com, Oct 2026): nine-month attributable profit €12,405M (up 20%, including a €1,895M gain on selling 49% of Santander Bank Polska to Erste, Jan 2026); underlying profit €11,176M; underlying return on tangible equity 16.0%; CET1 12.7% after a 147 bp hit from buying Webster (closed Aug 20, 2026); TSB bought Apr 30, 2026; cost of risk 1.16%, NPL ratio 2.90%; buybacks ~€9B toward a €10B+ plan.
+- [Inference] Our 11% ROE on Webull's book (which includes goodwill and likely AT1 bonds) lines up with ~16% on tangible equity, and $0.98 normalised EPS leaves out the Poland gain. Two large purchases in 2026 add goodwill and integration risk, which the 40% margin of safety already covers. Book basis (AT1 share) still TODO.
+- Result: buy price **$6.75 held**; price $11.23. Still Watch.
