@@ -124,6 +124,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IPI](../industries/materials/IPI/research.md) | materials | neutral | $32.10 | 2026-12-21 | $32.50 | **$19.50** | 64.6% above | 3.8% | 7.6% | — | EV/OE 13.6x | 2026-12-21 |
 |  | [FIVE](../industries/retail/FIVE/research.md) | retail | neutral | $182.93 | 2026-12-21 | $191.80 | **$111.09** | 64.7% above | 7.4% | 22.6% | 24.7% | EV/OE 23.9x | 2026-12-22 |
 |  | [CB](../industries/insurance/CB/research.md) | insurance | neutral | $352.82 | 2026-12-17 | $305.71 | **$213.83** | 65.0% above | 7.6% | 14.6% | 23.7% | P/B 1.84x | 2026-12-18 |
+|  | [RYAN](../industries/insurance/RYAN/research.md) | insurance | neutral | $46.22 | 2026-12-19 | $53.77 | **$28.00** | 65.0% above | 11.1% | 34.3% | -7.2% | EV/OE 19.6x | 2026-12-22 |
 |  | [LMAT](../industries/medical_devices/LMAT/research.md) | medical_devices | tailwind | $78.37 | 2026-12-17 | $68.36 | **$47.39** | 65.4% above | 6.0% | 13.4% | 21.6% | EV/OE 27.4x | 2026-12-18 |
 |  | [CINF](../industries/insurance/CINF/research.md) | insurance | neutral | $177.13 | 2026-12-22 | $146.33 | **$107.01** | 65.5% above | 7.8% | 15.5% | 20.7% | P/B 1.68x | 2026-12-22 |
 |  | [INGR](../industries/food_household/INGR/research.md) | food_household | headwind | $84.42 | 2026-12-17 | $110.73 | **$50.73** | 66.4% above | 9.1% | 15.5% | 42.3% | EV/OE 11.2x | 2026-12-18 |
@@ -395,6 +396,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MSM](../industries/business_services/MSM/research.md) | business_services | neutral | $118.07 | 2026-12-18 | $67.17 | **$43.62** | 170.7% above | -1.6% | 20.6% | — | EV/OE 24.8x | 2026-12-21 |
 |  | [TKO](../industries/media_entertainment/TKO/research.md) | media_entertainment | headwind | $220.40 | 2026-12-21 | $118.16 | **$81.15** | 171.6% above | -0.1% | 7.5% | -21.0% | EV/OE 38.1x | 2026-12-21 |
 |  | [AWR](../industries/utilities/AWR/research.md) | utilities | tailwind | $89.52 | 2026-12-17 | $43.89 | **$32.92** | 171.9% above | 4.3% | 14.6% | 14.3% | P/B 3.11x | 2026-12-18 |
+|  | [MUSA](../industries/retail/MUSA/research.md) | retail | neutral | $480.50 | 2026-12-21 | $312.21 | **$176.68** | 172.0% above | 2.1% | 67.5% | — | EV/OE 18.8x | 2026-12-22 |
 |  | [STLD](../industries/materials/STLD/research.md) | materials | neutral | $215.50 | 2026-12-21 | $156.13 | **$79.13** | 172.3% above | -0.5% | 39.0% | 13.3% | EV/OE 19.0x | 2026-12-21 |
 |  | [JNJ](../industries/pharma_biotech/JNJ/research.md) | pharma_biotech | neutral | $254.11 | 2026-12-18 | $153.92 | **$93.09** | 173.0% above | -1.9% | 32.2% | 46.9% | EV/OE 26.3x | 2026-12-21 |
 |  | [YUM](../industries/restaurants_leisure/YUM/research.md) | restaurants_leisure | neutral | $165.65 | 2026-12-18 | $86.44 | **$60.51** | 173.8% above | 3.1% | — | — | EV/OE 29.4x | 2026-12-21 |
@@ -438,6 +440,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DGX](../industries/healthcare_services/DGX/research.md) | healthcare_services | neutral | $271.81 | 2026-12-18 | $185.75 | **$94.01** | 189.1% above | 0.5% | 17.4% | -58.8% | EV/OE 24.4x | 2026-12-21 |
 |  | [RBC](../industries/industrial_machinery/RBC/research.md) | industrial_machinery | tailwind | $529.38 | 2026-12-19 | $267.72 | **$181.79** | 191.2% above | -2.8% | 7.2% | 11.0% | EV/OE 39.7x | 2026-12-22 |
 |  | [USFD](../industries/business_services/USFD/research.md) | business_services | neutral | $109.36 | 2026-12-21 | $77.70 | **$37.48** | 191.8% above | 2.2% | 9.0% | — | EV/OE 27.3x | 2026-12-22 |
+|  | [MOG-A](../industries/industrial_machinery/MOG-A/research.md) | industrial_machinery | tailwind | $339.58 | 2026-12-19 | $191.02 | **$116.14** | 192.4% above | -1.4% | 14.1% | 39.3% | EV/OE 31.0x | 2026-12-22 |
 |  | [NVDA](../industries/semiconductors/NVDA/research.md) | semiconductors | tailwind | $137.77 | 2026-12-17 | $85.18 | **$46.85** | 194.1% above | -3.4% | 105.9% | 172.4% | EV/OE 29.2x | 2026-12-18 |
 |  | [XOM](../industries/energy/XOM/research.md) | energy | neutral | $155.90 | 2026-12-21 | $97.40 | **$52.79** | 195.3% above | -4.2% | — | — | EV/OE 22.9x | 2026-12-21 |
 |  | [MDLZ](../industries/food_household/MDLZ/research.md) | food_household | headwind | $62.71 | 2026-12-21 | $38.38 | **$21.09** | 197.4% above | 1.5% | 13.6% | — | EV/OE 23.9x | 2026-12-22 |
