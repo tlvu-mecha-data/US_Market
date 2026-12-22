@@ -9351,3 +9351,8 @@ MTX (Minerals Technologies, bentonite, calcium carbonate, talc). Buy $11.97 vs $
 
 ## 2026-12-22 — WKC — Watch, buy price $11.40 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 WKC (World Kinect, formerly World Fuel Services; aviation, marine and land fuel distribution). Buy $11.40 vs $35.03 (Dec 21 close), expected ~1.8%/yr. EV ~$2.3B on ~$165M unlevered owner earnings (~14x). Normal net income ~$85M on ~$40B revenue; 2025 loss -$614M with ~$758M of charges; ~$3.1B receivables. Lean pass on Webull only. High risk, MOS 35%.
+
+## 2026-12-22 — CHCT (Community Healthcare Trust) — Watch, buy price $0.75 (Duet)
+- Price $15.75 (Webull 2026-12-22). Small medical-office REIT, ~13x owner earnings; dividend cut Q3 2026. Expected ~6%/yr.
+- Main risk: more tenants failing to pay.
+- Write-up: industries/real_estate/CHCT/.

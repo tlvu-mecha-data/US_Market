@@ -1451,8 +1451,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M277 | ~~TRTX~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
 | M278 | ~~XRN~~ | real_estate | see industry | Duet | done | Watch, buy $9.61 vs $37.57 (~3%/yr) | 2026-12-22 |
 | M279 | ~~OLP~~ | real_estate | see industry | Duet | done | Watch, buy $2.03 vs $20.59 (~6%/yr) | 2026-12-22 |
-| M280 | CHCT | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Community Healthcare Trust Inc, $0.45B | 2026-12-22 |
-| M281 | GOOD | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; GLADSTONE COMMERCIAL CORP, $0.42B | 2026-12-22 |
+| M280 | ~~CHCT~~ | real_estate | see industry | Duet | done | Watch, buy $0.75 vs $15.75 (~6%/yr) | 2026-12-22 |
+| M281 | GOOD | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; GLADSTONE COMMERCIAL CORP, $0.42B | 2026-12-22 |
 | M282 | TRC | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; TEJON RANCH CO, $0.42B | 2026-12-22 |
 | M283 | FPI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Farmland Partners Inc., $0.41B | 2026-12-22 |
 | M284 | ~~BRSP~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
