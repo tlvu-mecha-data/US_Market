@@ -8192,3 +8192,10 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 ## 2026-12-22 — ASR — Watch $60.68 vs $249.72 (ADS); ~24x owner earnings; ~2%/yr; profit flat since 2023, debt up
 - Biggest risk: regulated fees, concession end, Cancun tourism; more debt
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+
+
+## 2026-12-22 — JILL: Watch at $10.62
+
+- Decision: **Watch**, buy price $10.62 (20%/yr price; intrinsic $24.25, 40% MOS $14.55). Price $12.00 (Dec 21 close), ~17%/yr expected, ~13% above buy price.
+- Why: women's apparel retailer; restructured after 2020-21 losses; debt $72M vs cash $84.5M; ~5.5x owner earnings; profit falling three years.
+- Plain-English doc: pending (Claude Docs daily limit).

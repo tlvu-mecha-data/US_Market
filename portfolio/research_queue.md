@@ -1538,8 +1538,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-109 | ~~HBB~~ | building_construction | neutral | Duet | done | done 2026-12-22, Watch $18.30 | 2026-12-22 |
 | CDS-110 | ~~JAKK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $17.79 | 2026-12-22 |
 | CDS-111 | ~~ESCA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $9.14 | 2026-12-22 |
-| CDS-112 | JILL | apparel_luxury | neutral | Duet | in progress | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): J.Jill (women's apparel); US, $0.18B | 2026-12-22 |
-| CDS-113 | ZUMZ | retail | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Zumiez (skate and surf apparel stores); US, $0.17B | 2026-12-22 |
+| CDS-112 | ~~JILL~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $10.62 | 2026-12-22 |
+| CDS-113 | ZUMZ | retail | neutral | Duet | in progress | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Zumiez (skate and surf apparel stores); US, $0.17B | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 

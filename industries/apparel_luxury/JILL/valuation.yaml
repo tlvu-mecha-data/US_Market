@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "JILL"
+name: "J.Jill, Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # women's apparel retailer, sales flat to down, profit falling three years; private-equity (TowerBrook) influence [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to Q3 FY2027 (31 Oct 2026), balance sheets, price, news. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Women's clothing for ages ~45+, ~200 stores plus online and catalogue [Reference]. Near-bankrupt in 2020-21 (losses $129M and $139M, negative equity FY2021-FY2023) then restructured; debt cut from $243M to $72M [Fact, Webull]. Started a dividend in FY2025 ($0.09/quarter now). Operating profit fell from $79M (FY2023) to $47M (FY2026); TTM ~$43M [Fact, Webull]. Q3 FY2027 sales $151.0M (+0.3%), adjusted EPS $0.67 missed; shares fell ~28% on 9 Dec 2026; Jefferies downgraded to Hold [Reference: Benzinga]. Equity left blank for years it was negative."
+
+market:
+  price: 12.00             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 15.45  # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 1.0
+  long_term_debt: 71.1
+  lease_liabilities: 0
+  cash: 84.5
+  short_term_investments: 0
+  operating_cash_needed: 25   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 426.7, net_income: -139.4, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 33.7, capex: 3.8, sbc: , interest_expense: 14.2, other_adjustments: 66.3}
+  - {year: 2022, revenue: 585.2, net_income: -28.1, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 29.3, capex: 5.5, sbc: , interest_expense: 14.0, other_adjustments: 0}
+  - {year: 2023, revenue: 618.5, net_income: 42.2, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 25.8, capex: 15.1, sbc: , interest_expense: 11.7, other_adjustments: 1.4}
+  - {year: 2024, revenue: 608.0, net_income: 36.2, dividends: 0, buybacks_net: 0, equity_end: 37.2, d_and_a: 22.9, capex: 16.9, sbc: , interest_expense: 25.9, other_adjustments: 12.9}
+  - {year: 2025, revenue: 610.9, net_income: 39.5, dividends: 2.9, buybacks_net: -28.9, equity_end: 105.8, d_and_a: 21.3, capex: 17.8, sbc: , interest_expense: 15.4, other_adjustments: 9.3}
+  - {year: 2026, revenue: 596.5, net_income: 27.9, dividends: 4.9, buybacks_net: 10.4, equity_end: 121.5, d_and_a: 21.2, capex: 18.9, sbc: , interest_expense: 9.0, other_adjustments: 3.8}
+
+assumptions:
+  normalized_owner_earnings: 36    # UNLEVERED [Inference]. Operating profit ~$48M (FY2026 $47M + $4M one-offs; TTM $43M; falling)
+                                   # x 0.73 after tax = ~$35M; D&A ~$21M a bit above capex ~$19M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.0                  # [Inference] profit falling three years running
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
