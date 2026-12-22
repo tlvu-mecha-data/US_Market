@@ -4785,3 +4785,10 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 - Main risk: GAAP profitable only since 2025; small-bank mergers shrink the customer base.
 - Write-up: `industries/software/QTWO/`.
 Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0B before interest and preferred (~$70 oil); EV ~$69.7B incl. preferred at 110% = 17.4x. Growth 2%, exit 10x, MOS 35% (like COP). Expected ~-2%/yr. Debt cut to $10.0B principal in 2026 with OxyChem sale cash. 20-cent test fails (Anadarko deal). Risks: oil price, preferred, past costly deals.
+
+## 2026-12-22 — STZ (Constellation Brands) — Watch at $45.20 (Duet)
+- Decision: Watch. Buy price $45.20 vs $132.95 (Dec 21 close); ~4.7% a year; intrinsic ~$113.
+- Why: strong 39%-margin beer franchise but sales stalled (depletions -0.6%, FY27 beer -1% to +1%); 20c n/a (paid out more than earned); ROE ~9% after write-downs.
+- Method: unlevered owner earnings ~$2.2B, EV/OE 15.1x, growth 2%/3%, exit 13x, MOS 30%.
+- Review on: Q3 FY27 results (early Jan 2027).
+- Plain-English doc: TODO (Doc limit).

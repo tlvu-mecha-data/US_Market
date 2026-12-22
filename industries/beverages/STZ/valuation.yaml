@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "STZ"
+name: "Constellation Brands, Inc."
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Modelo/Corona US import rights are a strong franchise, but beer sales stalled and it brews in Mexico (tariff and border risk); MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end Feb) and Q2 FY2027 balance sheet (31 Aug 2026); Constellation Q2 FY2027 8-K exhibit 99.1 (Oct 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Beer is ~94% of sales and nearly all profit (39% operating margin). Q2 FY27: net sales $2.63B (+6%), beer shipments +5.5% but depletions -0.6% (Modelo Especial and Corona down) [Reference]. FY27 guide: comparable EPS $11.20-11.90, beer net sales -1% to +1%, free cash flow $1.6-1.7B, capex ~$800M [Reference]. Net leverage target ~3.0x; buybacks $530M YTD; dividend $4.12/yr [Reference]. GAAP losses in FY2020/22/23/25 came from Canopy Growth (cannabis) write-downs and wine write-downs and sale of mainstream wine brands. Ohio/Mexico brewery building is mostly done; capex falling."
+
+market:
+  price: 132.95
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 171
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Aug 2026)"
+  short_term_debt: 1219
+  long_term_debt: 9096
+  lease_liabilities: 0
+  cash: 99
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 293
+  non_operating_assets: 0
+
+# fiscal years end late Feb of the year shown; equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 8116, net_income: 3436, dividends: 558, buybacks_net: 441, equity_end: 12600, d_and_a: 333, capex: 886, sbc: , interest_expense: 325, other_adjustments: 0}
+  - {year: 2020, revenue: 8344, net_income: -12, dividends: 569, buybacks_net: -28, equity_end: 12250, d_and_a: 332, capex: 727, sbc: , interest_expense: 449, other_adjustments: 0}
+  - {year: 2021, revenue: 8615, net_income: 1998, dividends: 575, buybacks_net: -59, equity_end: 13600, d_and_a: 299, capex: 865, sbc: , interest_expense: 419, other_adjustments: 0}
+  - {year: 2022, revenue: 8821, net_income: -40, dividends: 573, buybacks_net: 1213, equity_end: 11700, d_and_a: 342, capex: 1027, sbc: , interest_expense: 369, other_adjustments: 0}
+  - {year: 2023, revenue: 9453, net_income: -71, dividends: 588, buybacks_net: 3158, equity_end: 8400, d_and_a: 400, capex: 1035, sbc: , interest_expense: 386, other_adjustments: 0}
+  - {year: 2024, revenue: 9962, net_income: 1727, dividends: 654, buybacks_net: 145, equity_end: 9750, d_and_a: 429, capex: 1269, sbc: , interest_expense: 419, other_adjustments: 0}
+  - {year: 2025, revenue: 10209, net_income: -81, dividends: 732, buybacks_net: 1050, equity_end: 6900, d_and_a: 446, capex: 1214, sbc: , interest_expense: 416, other_adjustments: 0}
+  - {year: 2026, revenue: 9139, net_income: 1687, dividends: 716, buybacks_net: 916, equity_end: 8000, d_and_a: 419, capex: 875, sbc: , interest_expense: 346, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2200   # UNLEVERED [Inference]. FY27 comparable EPS ~$11.55 x ~172m = ~$1.99B; + after-tax interest ~$0.28B;
+                                    # less ~$0.1B for maintenance capex above depreciation. Cross-check: FCF guide $1.65B + $0.28B interest
+                                    # + ~$0.3B growth capex = ~$2.2B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02                  # [Inference] beer depletions flat to slightly down; price +1-2%
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                # dividend ~$0.7B + buybacks
+  holding_years: 5
+  exit_ev_oe: 13                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
