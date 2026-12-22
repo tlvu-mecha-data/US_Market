@@ -4410,3 +4410,10 @@ Format:
 - Method: EV/owner earnings ~$450M unlevered; EV $5.3B = 11.7x; growth 5%/3%/2%, exit 11x, MOS 40%.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — TTEK (Tetra Tech) — Watch at $19.08 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $19.08 (20%-a-year price; intrinsic $29.87). Price $34.23 (2026-12-19); ~6.8%/yr expected.
+- Why: capital-light water/environment consulting, ROE ~21%, 20c passes (38c); but government budget risk (USAID cuts: ~$207M
+  charges FY2025, revenue -7% FY2026), ~20x owner earnings.
+- Method: EV/owner earnings ~$480M; EV $9.5B = 19.8x; growth 6%, exit 16x, MOS 30%. Webull FY2020-26.
+- Review on: Q1 FY2027 results (late Jan 2027).

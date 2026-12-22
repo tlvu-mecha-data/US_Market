@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends late Sep/early Oct.
+# OE basis: [Inference] FY2026 operating profit 631 less a 12 one-off gain = 619 x (1-0.25) = 464 + ~35 deal amortisation - ~30
+# stock pay = ~470; CFO less capex 503. Use 480. Capex tiny (consulting firm).
+ticker: TTEK
+name: Tetra Tech, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2026, FY2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Water, environment and infrastructure consulting and engineering for
+  US federal, state and local governments, plus commercial and international clients [Reference]. FY2025 profit hit by ~$207M of
+  charges, largely after US foreign-aid (USAID) contracts were cut [Fact for charges; Reference for cause]. Debt 892, cash 235.
+market:
+  price: 34.23
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 256
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 892
+  lease_liabilities: 0
+  cash: 235
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 1
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2995, net_income: 174, dividends: 35, buybacks_net: 107, equity_end: 1061, d_and_a: 25, capex: 12, sbc: 0}
+- {year: 2021, revenue: 3214, net_income: 233, dividends: 40, buybacks_net: 49, equity_end: 1250, d_and_a: 24, capex: 9, sbc: 0}
+- {year: 2022, revenue: 3504, net_income: 263, dividends: 46, buybacks_net: 198, equity_end: 1210, d_and_a: 27, capex: 11, sbc: 0}
+- {year: 2023, revenue: 4523, net_income: 273, dividends: 52, buybacks_net: 51, equity_end: 1414, d_and_a: 61, capex: 27, sbc: 0}
+- {year: 2024, revenue: 5199, net_income: 333, dividends: 59, buybacks_net: -3, equity_end: 1846, d_and_a: 74, capex: 18, sbc: 0}
+- {year: 2025, revenue: 5443, net_income: 248, dividends: 65, buybacks_net: 250, equity_end: 1819, d_and_a: 58, capex: 19, sbc: 0}
+- {year: 2026, revenue: 5077, net_income: 440, dividends: 71, buybacks_net: 301, equity_end: 1884, d_and_a: 56, capex: 20, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 480
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
