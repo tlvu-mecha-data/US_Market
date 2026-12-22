@@ -7265,3 +7265,6 @@ Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered ow
 ## 2026-12-22 — GTLB — Too hard (ref buy $23.60 vs $53.65)
 - Biggest risk: GitHub, AI, dilution
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — FUL — Watch $19.60 vs $46.79; ~14x owner earnings; ~9.6%/yr; 20c ~4-10c (fails)
+- Biggest risk: $2.06B debt; acquisitions not lifting per-share profit; industrial demand
+- Write-up: see the company folder (Duet mid/small cap lane).

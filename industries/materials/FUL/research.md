@@ -1,0 +1,52 @@
+# FUL — H.B. Fuller Company
+
+| | |
+|---|---|
+| Industry | materials (industrial adhesives) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $57.16 |
+| Buy price (USD/share) | **$19.60** (20%-a-year price; intrinsic less 30% is $40.01; close $46.79 on 2026-12-19) |
+| Risk / margin of safety | Medium (debt) / 30% |
+| ROE on start-of-year equity | ~7-10% in 2021-2025; equity years approximate |
+| $ earned per $1 retained | ~4 cents reported (EPS $2.36 in FY2020 to $2.75 in FY2025 on ~$9.9/share kept); ~10 cents on Webull normalized EPS. Fails |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2020-2025 (years end November), quarters to Aug 2026 and Aug 2026 balance sheet [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** makes industrial glues and sealants used in packaging, diapers and hygiene products, building materials,
+  cars, electronics and solar panels [Reference].
+- **What is good:** gross margin up from ~27% to ~33% (2020 to TTM); profit before one-offs rising in 2026 (Q2-Q3 operating profit
+  ~$115M a quarter); EV only ~14x owner earnings [Fact/Inference].
+- **What holds it back:** $2.06B of debt (~$130M of interest a year); growth by buying companies has not raised profit per share
+  much; volumes tied to industrial demand; steady one-off restructuring charges [Fact].
+- **Valuation:** owner earnings ~$330M; EV ~$4.6B = ~14x. At 4% growth and a 13x exit: intrinsic $57.16, 20%-a-year price
+  **$19.60**; expected return at $46.79 is ~9.6% a year [Inference].
+
+## 1. Numbers
+
+| Fiscal year | Sales $M | Op. profit $M | Net income $M | Diluted EPS | Cash from ops $M | Capex $M |
+|---|---|---|---|---|---|---|
+| 2020 | 2,790 | 218 | 124 | 2.36 | 332 | 93 |
+| 2021 | 3,278 | 253 | 161 | 2.97 | 213 | 96 |
+| 2022 | 3,749 | 319 | 180 | 3.26 | 257 | 130 |
+| 2023 | 3,511 | 355 | 145 | 2.59 | 378 | 119 |
+| 2024 | 3,569 | 301 | 130 | 2.30 | 302 | 139 |
+| 2025 | 3,474 | 318 | 152 | 2.75 | 263 | 142 |
+| TTM Aug 2026 | 3,554 | 344 | 198 | 3.59 | n/a | n/a |
+
+[Fact] Webull. One-off charges inside operating profit: ~$69M FY2024, ~$54M FY2025, ~$58M TTM [Fact].
+
+## 2. Valuation
+
+See valuation.md. OE = (TTM operating profit 344 + one-offs ~58) x (1 - 25% tax) + deal amortisation ~80 (est.) - stock pay ~25
+- capex above depreciation ~30 = ~$330M [Inference]. The gap between intrinsic ($57) and the 20%-a-year price ($20) comes from the
+debt [Inference]. The stock sits near its 52-week low ($44.92; high $67.72) [Fact].
+
+## 3. Verdict
+
+**Watch.** Cheap on owner earnings and near its low, but heavy debt and a weak record of turning retained profit into per-share
+growth. Buy price $19.60; intrinsic less 30% is $40.

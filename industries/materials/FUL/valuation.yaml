@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Aug 2026 operating profit 344 + one-offs ~58 = ~402 (11.3% of 3,554 sales) x (1-0.25) = ~301
+# + deal amortisation ~80 (est.) - stock pay ~25 (est.) - capex above depreciation ~30 = ~326. ~330 used.
+ticker: FUL
+name: H.B. Fuller Company
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025 (Nov years), quarters to Aug 2026, Aug 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Industrial adhesives for packaging, hygiene products, construction, cars,
+  electronics and solar [Reference]. Buys small companies most years (~200-270 a year 2022-2024). Debt 2,055 vs cash 97 at Aug 2026.
+market:
+  price: 46.79
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 54.9
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2055
+  lease_liabilities: 0
+  cash: 97
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 3278, net_income: 161, dividends: 35, buybacks_net: -30, equity_end: 1700, d_and_a: 143, capex: 96, sbc: 0}
+- {year: 2022, revenue: 3749, net_income: 180, dividends: 39, buybacks_net: -26, equity_end: 1800, d_and_a: 147, capex: 130, sbc: 0}
+- {year: 2023, revenue: 3511, net_income: 145, dividends: 43, buybacks_net: -12, equity_end: 1950, d_and_a: 160, capex: 119, sbc: 0}
+- {year: 2024, revenue: 3569, net_income: 130, dividends: 48, buybacks_net: 4, equity_end: 1950, d_and_a: 175, capex: 139, sbc: 0}
+- {year: 2025, revenue: 3474, net_income: 152, dividends: 50, buybacks_net: 51, equity_end: 2050, d_and_a: 178, capex: 142, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 330
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
