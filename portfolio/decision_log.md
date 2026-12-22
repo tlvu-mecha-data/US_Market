@@ -8744,7 +8744,7 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 - Revisit: after a full year of GAAP profit.
 
 ## 2026-12-22 — PSQL — Too hard (Duet)
-- PSQL: Too hard. Loss-making new listing with little history and a stock that has fallen ~75% from its high.
+- PSQL (Pasqal): Too hard. Loss-making quantum-computer new listing with little history and a stock that has fallen ~75% from its high.
 - Revisit: after two years of results and a profit.
 
 ## 2026-12-22 — PONY — Too hard (Duet)
@@ -8796,7 +8796,7 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 - Revisit: after a full year of profit.
 
 ## 2026-12-22 — HQ — Too hard (Duet)
-- HQ: Too hard. Pre-revenue new listing with negative equity.
+- HQ (Horizon Quantum): Too hard. Pre-revenue quantum-software new listing with negative equity.
 - Revisit: when it has real revenue and profit.
 
 ## 2026-12-22 — SSYS — Too hard (Duet)
