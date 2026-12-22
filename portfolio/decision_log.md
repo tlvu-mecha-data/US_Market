@@ -6239,3 +6239,10 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — IART (Integra LifeSciences) — Too hard (Duet small cap lane)
 - Plant quality problems cut operating profit from $235m (2022) to ~$82m TTM; $1.83B debt; tool buy price below zero. Price $13.54.
+
+## 2026-12-22 — WGO (Winnebago): Watch at $12.95
+
+- Decision: **Watch**, buy price $12.95 (20%/yr price on mid-cycle owner earnings ~$105M; intrinsic $35.25, 40% MOS $21.15). Price $22.61 (Dec 21 close), ~11.6%/yr expected.
+- Why: cyclical RV maker, operating profit $583M at the FY2022 peak vs $65M in FY2026 and a Q1 FY2027 loss; fails the 20-cent retained test; debt cut to $444M.
+- Main risk: RV slump lasts; dividend ($1.44) now above earnings.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
