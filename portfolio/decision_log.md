@@ -9215,3 +9215,8 @@ Expro Group (oilfield services in ~60 countries; merged with Frank's Internation
 - Write-up: industries/real_estate/MMI/.
 ## 2026-12-22 — ECVT — Watch, buy price $2.84 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 ECVT (Ecovyst, sulfuric acid regeneration for refineries; formerly PQ Group). Buy $2.84 vs $9.98 (Dec 21 close), expected ~2.3%/yr. EV ~$1.5B on ~$90M unlevered owner earnings (~17x). Continuing net income ~$50M; reported losses 2020, 2021, 2024, 2025 from business sales; debt cut to $0.49B after the 2025 sale. Lean pass on Webull only. Medium risk, MOS 30%.
+
+## 2026-12-22 — PSTL (Postal Realty) — Watch, buy price $8.40 (Duet)
+- Price $22.68 (Webull 2026-12-22). USPS landlord, ~21x owner earnings. Expected ~5%/yr.
+- Main risk: the Postal Service closing sites to cut its losses.
+- Write-up: industries/real_estate/PSTL/.
