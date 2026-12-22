@@ -11372,3 +11372,7 @@ CLAR (Clarus Corporation). Too hard: outdoor gear maker with operating losses ev
 - Price $4.65 (Webull 2026-12-22). Second look (corrected with the Q3 2026 release): RUCKUS also sold, Aurora is the business; $1.50 paid Nov 6; buy $3.94. Expected ~13%/yr.
 - Main risk: cable operators delaying orders again, or the share count being higher than used.
 - Write-up: industries/tech_hardware/VISN/.
+## 2026-12-22 — HIG — filing check (Duet)
+
+- Buy $86.01 → $83.54 (diluted book $68.31 at Q3 2026). Q3 net income boosted by a one-time asbestos cover gain; core earnings flat. Still Watch.
+

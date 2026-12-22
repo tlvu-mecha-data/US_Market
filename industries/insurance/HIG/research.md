@@ -36,3 +36,9 @@ Expected ~10.1% a year.
 
 ## 6. Decision
 **Watch, buy price $86.01.** Good insurer at a fair price; needs ~30% fall.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results (InsuranceNewsNet copy of the release): net income $4.82 a diluted share (includes a $497M pre-tax gain from ending the asbestos and environmental reinsurance cover), core earnings $3.50 ($3.59 a year ago); trailing ROE 25.0% on net income, 17.9% on core earnings; book value $68.31 a diluted share ($82.47 excluding unrealized bond losses); combined ratio 91.3 business insurance, 93.2 personal; catastrophe losses $198M; $475M of buybacks.
+- [Inference] The one-time asbestos gain is not part of normal earnings; our $12.00 normalised EPS and 17% ROE stay below core levels (~$14 TTM). Book updated $70.33 → $68.31 (diluted basis).
+- Result: buy price $86.01 → **$83.54**; ~9.4% a year at $125.59. Still Watch.
