@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HII"
+name: "Huntington Ingalls Industries, Inc."
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # sole US builder of aircraft carriers, co-builder of nuclear submarines; one customer (US Navy); thin, labor-constrained shipbuilding margins; pension income inflates GAAP profit; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; HII Q3 2026 results (Oct 29, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 revenue $3.54B (+10.8%), EPS $5.48 (vs $3.68); margins Ingalls 6.7%, Newport News 6.9%, Mission Technologies 9.0%. FCF Q3 $429M, YTD -$182M. 2026 guide: shipbuilding revenue $10.5-10.7B, shipbuilding margin 6.0-6.5%, FCF $500-600M, capex ~$500M; FCF 2026-27 cumulative $1.2-1.3B. Awards $43.1B YTD; ~90% of shipbuilding revenue through 2030 secured. Non-service pension income (~$0.2B a year in other income) is non-cash."
+
+market:
+  price: 317.98
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 39.4
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2704
+  lease_liabilities: 0
+  cash: 387
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 8899, net_income: 549, dividends: , buybacks_net: , equity_end: , d_and_a: 227, capex: 530, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 9361, net_income: 696, dividends: , buybacks_net: , equity_end: , d_and_a: 247, capex: 353, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 9524, net_income: 544, dividends: , buybacks_net: , equity_end: , d_and_a: 293, capex: 331, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 10676, net_income: 579, dividends: , buybacks_net: , equity_end: , d_and_a: 358, capex: 284, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 11454, net_income: 681, dividends: , buybacks_net: , equity_end: , d_and_a: 347, capex: 292, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 11535, net_income: 550, dividends: , buybacks_net: , equity_end: , d_and_a: 326, capex: 367, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 12484, net_income: 605, dividends: , buybacks_net: , equity_end: , d_and_a: 329, capex: 402, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 720   # [Inference] unlevered. FCF 2026-27 guide ~$0.62B a year (after ~$0.5B capex, part of it for growth) +
+                                   # ~$0.08B after-tax interest + ~$0.05B for growth capex above upkeep − ~$0.03B stock pay.
+                                   # GAAP net income (~$0.6-0.7B) includes ~$0.2B non-cash pension income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.07                 # [Inference] record awards, submarine ramp, margin recovery toward ~8%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

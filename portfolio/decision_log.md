@@ -6828,3 +6828,4 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Why: online casino/sports betting, sales doubled since 2022, profitable since 2024 (TTM operating profit $160M after stock pay), no debt; EV ~24x owner earnings.
 - Main risk: state gaming tax rises and rules; short profit record.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$720M (FCF guide $1.2-1.3B for 2026-27). EV $15.0B, 20.9x. Exit 15x, MOS 30%. Intrinsic $275.21. Expected ~4.8%/yr. Awards $43.1B YTD, ~90% of shipbuilding revenue to 2030 secured; shipbuilding margin 6-6.5%. Fails 20-cent test (~3c).
