@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "COR"
+name: "Cencora, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # one of three US drug wholesalers; thin margins, opioid settlement payments to ~2038, debt-funded physician-practice deals; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end 30 Sept) and 30 Sep 2026 balance sheet; Q4 FY2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Nov 4, 2026); Webull close 2026-12-21. Equity left blank: ~$3.5B after buybacks, so ROE is not meaningful."
+notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue 337.4B (+5.0%), GAAP EPS $17.95 (incl. ~$4.30 OneOncology remeasurement gain, $1.52 LIFO credit, $0.32 antitrust gains), adjusted EPS $17.97 (+12.3%). U.S. Healthcare Solutions operating income 3.79B (+15.5%), International 636M (+8.2%). FY2027 guide: adjusted EPS $19.40-19.75 (+8-10%), revenue +3-5%, adjusted FCF ~$3.5B (3.8B in FY2026). FY2026 buybacks 1.0B; dividend raised 10% to $0.66/qtr. OneOncology (Feb 2026) funded with $3.0B notes + $1.5B term loans; Retina Consultants of America (Jan 2025) with $3.3B debt. 30 Sep 2026: cash 4.88B, debt 11.27B."
+
+market:
+  price: 350.14
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 193     # 190.8m outstanding 30 Sep 2026; FY2026 diluted average 194.1m
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 203
+  long_term_debt: 11063
+  lease_liabilities: 0
+  cash: 4880
+  short_term_investments: 0
+  operating_cash_needed: 2000   # [Inference] wholesaler working-capital timing
+  minority_interest: 194
+  non_operating_assets: 0
+
+# history: Webull; fiscal years end 30 Sept. FY2020 loss = opioid settlement charge (~$6.6B pre-tax [Reference]). FY2026 includes OneOncology gain.
+history:
+  - {year: 2019, revenue: 179589, net_income: 855, dividends: 339, buybacks_net: 598, equity_end: , d_and_a: 498, capex: 310, sbc: , interest_expense: 167, other_adjustments: 0}
+  - {year: 2020, revenue: 189894, net_income: -3409, dividends: 344, buybacks_net: 195, equity_end: , d_and_a: 408, capex: 370, sbc: , interest_expense: 151, other_adjustments: 0}
+  - {year: 2021, revenue: 213989, net_income: 1540, dividends: 367, buybacks_net: -117, equity_end: , d_and_a: 515, capex: 438, sbc: , interest_expense: 171, other_adjustments: 0}
+  - {year: 2022, revenue: 238587, net_income: 1699, dividends: 392, buybacks_net: 390, equity_end: , d_and_a: 710, capex: 496, sbc: , interest_expense: 220, other_adjustments: 0}
+  - {year: 2023, revenue: 262173, net_income: 1745, dividends: 399, buybacks_net: 1120, equity_end: , d_and_a: 981, capex: 458, sbc: , interest_expense: 271, other_adjustments: 0}
+  - {year: 2024, revenue: 293959, net_income: 1509, dividends: 416, buybacks_net: 1454, equity_end: , d_and_a: 1119, capex: 487, sbc: , interest_expense: 250, other_adjustments: 0}
+  - {year: 2025, revenue: 321333, net_income: 1554, dividends: 437, buybacks_net: 406, equity_end: , d_and_a: 1068, capex: 668, sbc: , interest_expense: 357, other_adjustments: 0}
+  - {year: 2026, revenue: 337397, net_income: 3484, dividends: 477, buybacks_net: 1000, equity_end: , d_and_a: 1079, capex: 910, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3800   # UNLEVERED [Inference]. FY2027 adjusted EPS guide ~$19.58 x 193m = ~$3.78B; less ~$0.3B a year of opioid
+                                    # settlement payments (cash, excluded from adjusted EPS); + after-tax interest ~$0.35B. Adjusted EPS leaves
+                                    # out amortization of bought intangibles (not a cash cost). Capex ~ D&A ex amortization.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08                  # [Inference] specialty drugs, GLP-1 volume, oncology/retina practices (MSOs)
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.55                # dividends ~$0.5B + buybacks ~$1B; rest to practice deals and debt
+  holding_years: 5
+  exit_ev_oe: 16                    # [Inference] same as CAH; MCK used 18x; now ~20x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

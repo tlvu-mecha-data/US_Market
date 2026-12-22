@@ -4034,3 +4034,12 @@ Format:
 ## 2026-12-22 — TMDX (TransMedics) — Watch, buy price $21.43 (Duet)
 - Price $95.54 (close 2026-12-21). Owner earnings ~$80m [Inference], EV/OE ~53x. Intrinsic ~$38. Expected ~−6%/yr. High risk, 40% MOS.
 - No 20-cent test (losses to 2023). Main risk: short profit record and slowing growth with heavy aircraft costs.
+
+## 2026-12-22 — COR (Cencora) — Watch at $181.48 (Duet)
+
+- Decision: Watch. Buy price $181.48 (20%-a-year price; intrinsic $348.86 less 30% is $244.20). Price $350.14 (2026-12-21); ~6.5%/yr expected.
+- Why: specialty-heavy drug wholesaler, adjusted EPS +12% in FY2026, FY2027 guide $19.40-19.75; 20c passes; but ~20x unlevered
+  owner earnings, debt-funded practice deals (OneOncology, RCA), opioid payments.
+- Method: unlevered OE ~$3.8B; EV $76.2B; growth 8%/6%, exit 16x, MOS 30%. Webull + Q4 FY2026 8-K.
+- Review on: Q1 FY2027 results (early Feb 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
