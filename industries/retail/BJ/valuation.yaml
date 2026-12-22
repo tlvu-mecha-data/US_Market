@@ -17,14 +17,14 @@ market:
   price: 93.54             # close 2026-12-21 (Webull)
   price_date: "2026-12-21"
   price_source: "Webull close"
-  diluted_shares_m: 126.8  # Q3 FY2027 diluted average
+  diluted_shares_m: 126.8  # Q3 diluted average; 126.29m outstanding 19 Nov 2026 [Fact: 10-Q]
 
 balance_sheet:
-  period: "FY2026 (31 Jan 2026); TODO Q3 FY2027 balance sheet"
-  short_term_debt: 132
-  long_term_debt: 516
+  period: "Q3 FY2027 (31 Oct 2026), checked against the 10-Q"
+  short_term_debt: 70     # ABL revolver [Fact: 10-Q Oct 2026]
+  long_term_debt: 400     # first lien term loan [Fact: 10-Q]
   lease_liabilities: 0
-  cash: 46
+  cash: 29               # [Fact: 10-Q]
   short_term_investments: 0
   operating_cash_needed: 200
   minority_interest: 0
@@ -40,8 +40,8 @@ history:
   - {year: 2026, revenue: 21457, net_income: 578, dividends: 0, buybacks_net: 273, equity_end: 2198, d_and_a: 289, capex: 702, sbc: , interest_expense: 32, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 680   # UNLEVERED. TTM Q3 FY2027 operating income $952m x (1 - 26%) = $705m + D&A ~$300m - maintenance capex
-                                   # ~$300m = ~$700m; trimmed for a strong gas-margin year
+  normalized_owner_earnings: 540   # UNLEVERED. TTM operating income $952m includes a ~$240m net interchange-fee settlement gain in Q3 FY2027 [Fact: 10-Q]; ex-gain $712m x (1 - 26%) = $527m + D&A ~$315m - maintenance capex ~$300m
+                                   # (old note: $680m before the 10-Q check)
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

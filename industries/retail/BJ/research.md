@@ -7,7 +7,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$94 (tool DCF, growth 7% then 5%, 10% discount) |
-| Buy price (USD/share) | **$58.80** (highest price for 20%/yr; intrinsic less 25% = $70.80). Price $93.54 (Webull close 2026-12-21) |
+| Buy price (USD/share) | **$47.04** (highest price for 20%/yr; intrinsic $75.32; was $58.80 before the 10-Q check). Price $93.54 (Webull close 2026-12-21), ~4%/yr |
 | Risk / margin of safety | Medium-low / 25% |
 | ROE on start-of-year equity | 66% 5-yr avg (equity small after the 2018 buyout re-IPO); FY2026 31%, FY2025 37% |
 | $ earned per $1 retained | **Borderline**: tool 9c from pandemic-boosted FY2021; ~20c from FY2020 (net income $187m → $578m on ~$2.0B kept); ~24c to TTM |
@@ -45,3 +45,13 @@
 
 **Watch, buy price $58.80.** Steady membership model with high ROE, fairly priced; needs ~37% fall. Review at Q4 FY2026
 results (March 2027).
+
+## Filing check (2026-12-22, 10-Q for the quarter to 31 Oct 2026)
+
+- Q3 operating income $313.8m includes a ~$240m net gain from the card interchange-fee settlement, booked as lower SG&A
+  [Fact: 10-Q]. Taking it out, trailing operating income is ~$712m, not $952m, so owner earnings fall from $680m to
+  $540m and the buy price from $58.80 to $47.04.
+- Debt $470m ($70m revolver + $400m term loan), cash $29m, shares 126.3m [Fact: 10-Q]. Store leases (~$2.2bn) stay in
+  rent, as before.
+- No interest income to double count (net interest is a cost).
+- Buybacks $366m in the year to date; stock pay rose to $55m [Fact: 10-Q].

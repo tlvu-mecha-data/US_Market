@@ -1758,7 +1758,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-05 | ~~RPRX~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $16.01 (generous $23.11; price $66.81) | 2026-12-22 |
 | HCS-06 | ~~ICLR~~ | life_science_tools | neutral | Duet | done | Done 2026-12-22: Too hard (accounting probe, material weaknesses); reference 20% price $50.63 vs $214.85 | 2026-12-22 |
 | HCS-07 | ~~THC~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.04 (price $304.07, ~6%/yr) | 2026-12-22 |
-| HCS-08 | ~~BJ~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $58.80 (price $93.54, ~9%/yr) | 2026-12-22 |
+| HCS-08 | ~~BJ~~ | retail | neutral | Duet | done | Watch: buy $47.04 vs $93.54 (10-Q check: settlement gain removed) | 2026-12-22 |
 | HCS-09 | ~~USFD~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $37.48 (price $109.36, ~2%/yr) | 2026-12-22 |
 | HCS-10 | ~~PFGC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.88 (price $111.01, ~0%/yr) | 2026-12-22 |
 | HCS-11 | ~~PEN~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $105.75 (price $325.60, ~-3%/yr) | 2026-12-22 |
