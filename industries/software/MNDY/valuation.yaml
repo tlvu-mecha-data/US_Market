@@ -1,0 +1,53 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MNDY"
+name: "monday.com Ltd."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # work-management software (Israel); growth slowing; heavy stock pay; AI tools may change how teams plan work
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2024-FY2025 cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier as too expensive to value). Revenue ~$1.43B TTM (quarters $334M, $351M, $365M, $378M; ~+15-20% y/y). GAAP operating profit (stock pay kept as a cost) $2.4M, $19.8M, -$1.5M, $31.2M; ~$83M TTM before ~$31M of charges. Q4 2025 net income lifted by a $61M tax benefit. Cash from operations $311M (2024), $334M (2025), mostly stock pay added back and customers paying ahead. Cash and investments $1.10B, no debt. Diluted shares 52.8M (Q4 2025) -> 43.8M (Q3 2026) after a large buyback [Inference]. Stock down from a 52-week high of $151."
+
+market:
+  price: 68.17             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 43.75   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 869.6
+  short_term_investments: 229.8
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: , net_income: 32.4, dividends: 0, buybacks_net: -55, d_and_a: 12, capex: 15, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 118.7, dividends: 0, buybacks_net: 108, d_and_a: 14, capex: 24, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 100  # UNLEVERED. GAAP operating profit before charges ~$83M TTM and ~$165M on the Q3 2026 run-rate (stock pay ~$180M a year kept as a cost); use ~$118M x (1 - 15% tax) = ~$100M; interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.15               # [Inference] revenue up ~13% from Q4 2025 to Q3 2026 (~17% a year); slowing
+  growth_6_10: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 20                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

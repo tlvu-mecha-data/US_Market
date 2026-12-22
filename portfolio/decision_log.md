@@ -11484,3 +11484,7 @@ KOSS (Koss Corporation). Too hard: losses last year and TTM; tiny headphone make
 TTSH (Tile Shop Holdings, Inc.). Too hard: losses last year and TTM; tile stores hit by a weak housing market. Not valued. Source: Webull. Details: industries/retail/TTSH/.
 ## 2026-12-22 — LPX — Too hard kept, reference buy price added (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
 Louisiana-Pacific: still Too hard after a first deep dive. Strong balance sheet (debt $349M, cash $265M) and growing SmartSide siding, but OSB prices still set much of the profit: operating profit before charges was $67M (2019), $1.74B (2021) and ~$147M TTM (Sep 2026). Reference: ~$4.8B EV on ~$340M normal unlevered owner earnings (~14x); intrinsic $68.84, buy price $32.57 vs $68.05 (Dec 22), ~2.1%/yr. Webull only; 10-K TODO.
+## 2026-12-22 — MNDY (monday.com) — Watch, buy price $54.64 (Duet)
+- Price $68.17 (Webull 2026-12-22). Second look: work-management software at ~20x owner earnings after the share price halved (was Too hard). Expected ~16%/yr.
+- Main risk: growth slowing faster, or AI tools replacing seat-based software.
+- Write-up: industries/software/MNDY/.
