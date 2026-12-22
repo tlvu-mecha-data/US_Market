@@ -1366,7 +1366,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M111 | ~~DBD~~ | tech_hardware | see industry | Duet | done | Watch, buy $10.72 vs $50.44 (~1.6%/yr) | 2026-12-22 |
 | M112 | ~~WOLF~~ | semiconductors | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
 | M113 | ~~PDFS~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M114 | ~~RPD~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M114 | ~~RPD~~ | software | see industry | Duet | done | Second look 2026-12-22: Watch, buy $1.42 vs $20.19 (~-23%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M115 | ~~BAND~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M116 | ~~CXM~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M117 | ~~SBGI~~ | media_entertainment | see industry | Duet | done | Too hard: leverage | 2026-12-22 |
