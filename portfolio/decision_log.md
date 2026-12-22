@@ -6779,3 +6779,9 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 - Write-up: see the company folder (Duet tech lane).
 
 Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 EPS $5.05-5.25, growth 5-7%, sales +8-10%/yr, 5.8 GW committed load. Fair P/B 0.78x, intrinsic $48.28, MOS 30%. Expected ~3.9%/yr. Fails 20-cent test (~15c). Rate case asks 10.70% ROE and formula rate.
+## 2026-12-22 — WPC (W. P. Carey Inc.) — Watch at $21.54 (Duet)
+
+- Decision: Watch. Buy price $21.54. Price $65.005; ~6.3/yr expected.
+- Why: Steady REIT, ~6% a year; dividend cut 2023.
+- Method: EV / owner earnings (REIT)
+- Review on: next annual results (early 2027).

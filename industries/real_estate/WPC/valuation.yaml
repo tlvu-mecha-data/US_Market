@@ -1,0 +1,71 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings: FY2025 net income $466M less sale gains $194M plus 85% of D&A ($443M) plus interest (~$310M normal; Webull non-operating line -$460M includes other items) = ~$1,025M; cross-check AFFO ~ $4.9/share x 221M (~$1,080M) + ~$310M interest = ~$1,390M. Use $1,300M.
+ticker: WPC
+name: W. P. Carey Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2021-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Diversified net-lease REIT: warehouses, factories, retail, self-storage in the US and Europe, leases mostly linked to inflation [Reference].
+  Spun off office properties (Net Lease Office Properties) and cut the dividend in Nov 2023 [Reference]. Debt $8,784M, cash $143M at Sep 30, 2026 [Fact, Webull].'
+market:
+  price: 65.005
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 230
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 8784
+  lease_liabilities: 0
+  cash: 143
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 16
+  non_operating_assets: 0
+history:
+- year: 2021
+  revenue: 1331.5
+  net_income: 410.0
+  d_and_a: 476.0
+  dividends: 768.0
+- year: 2022
+  revenue: 1479.1
+  net_income: 599.1
+  d_and_a: 503.4
+  dividends: 848.0
+- year: 2023
+  revenue: 1741.4
+  net_income: 708.3
+  d_and_a: 574.2
+  dividends: 1032.0
+- year: 2024
+  revenue: 1583.0
+  net_income: 460.8
+  d_and_a: 487.7
+  dividends: 719.0
+- year: 2025
+  revenue: 1716.5
+  net_income: 466.4
+  d_and_a: 521.1
+  dividends: 766.0
+assumptions:
+  normalized_owner_earnings: 1300
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
