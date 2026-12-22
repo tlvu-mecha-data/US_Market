@@ -6844,3 +6844,5 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 - Decision: Too hard (no profit yet). What-if intrinsic ~$132 vs $325.06 (Dec 21 close).
 - Why: losses every year; ~20x sales; growth priced in.
 - Review on: first year of GAAP profit.
+## 2026-12-22 — FMX (FEMSA) — Watch at $30.49 (Duet foreign lane)
+- Price $120.90; ~28x owner earnings ~$1.66bn (own share); own-share profit fell in 2024-25. ~-4%/yr.

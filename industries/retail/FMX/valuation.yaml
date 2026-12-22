@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 10 units = 50 shares).
+# history: MXN billions (ratios only). FX used: USD/MXN 18.08 [Inference: Webull's USD book value per ADR vs MXN book value].
+
+ticker: "FMX"
+name: "Fomento Economico Mexicano, S.A.B. de C.V. (FEMSA, ADR)"
+industry: "retail"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (MXN) income, cash flow 2023-2025, Q3 2026 balance sheet; Webull snapshot 340.7m ADRs (pre_close = close 2026-12-21). TODO: need 20-F check of OXXO and Coca-Cola FEMSA segment profit, the remaining Heineken stake and what lifted trailing EPS to $5.77."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Holding company: OXXO convenience stores and fuel (100%), ~47% of Coca-Cola FEMSA (KOF, consolidated), health stores, digital (Spin). Sold most of its Heineken stake in 2023 (MXN 32bn extra item). Outside holders (mainly KOF's public owners) take ~41% of group profit. Owner earnings ~MXN 30bn (~$1.66bn) = operating profit MXN 70bn after ~30% tax, capex ~ D&A, less the outside holders' share [Inference]."
+
+market:
+  price: 120.90
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 340.7
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), MXN / 18.08"
+  short_term_debt: 1697     # MXN 30.7bn
+  long_term_debt: 6949      # MXN 125.6bn
+  lease_liabilities: 5400   # MXN 97.6bn
+  cash: 6555                # MXN 118.5bn
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0      # outside holders taken out of owner earnings
+  non_operating_assets: 2361  # MXN 42.7bn long-term investments
+
+history:
+  - {year: 2020, revenue: 493, net_income: -1.9, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 556, net_income: 28.5, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 597, net_income: 22.5, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 703, net_income: 33.5, dividends: 18.8, buybacks_net: 0, equity_end: , d_and_a: 34.0, capex: 38.9, sbc: , interest_expense: 17.3, other_adjustments: 0}
+  - {year: 2024, revenue: 782, net_income: 26.6, dividends: 25.1, buybacks_net: 20.3, equity_end: , d_and_a: 39.3, capex: 47.7, sbc: , interest_expense: 16.2, other_adjustments: 0}
+  - {year: 2025, revenue: 841, net_income: 17.9, dividends: 49.9, buybacks_net: 12.4, equity_end: , d_and_a: 44.1, capex: 42.0, sbc: , interest_expense: 17.1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1660
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.07
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.11
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
