@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] operating margin 4.4% (2023), 5.0% (2024), 5.4% (2025), but only 2.4% TTM after losses on some projects in
+# Q2 2026. Normal ~4.5% x ~7,000 revenue = ~315 x (1-0.27) = ~230 + deal amortisation ~30 (est.) = ~260. Capex (~130) a little
+# above depreciation; maintenance set to depreciation.
+ticker: PRIM
+name: Primoris Services Corporation
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds and maintains power lines, substations, gas pipelines, solar farms
+  and power plants for utilities and energy companies [Reference]. Q2 2026 operating loss of $27M on project problems [Fact]; the
+  stock fell from a 52-week high of $205 to ~$74. Debt 784 vs cash 204 at Q3 2026.
+market:
+  price: 74.47
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 54.1
+balance_sheet:
+  short_term_debt: 43
+  long_term_debt: 742
+  lease_liabilities: 0
+  cash: 204
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 3491, net_income: 105, dividends: 12, buybacks_net: 11, equity_end: 750, d_and_a: 82, capex: 64, sbc: 0}
+- {year: 2021, revenue: 3498, net_income: 116, dividends: 13, buybacks_net: -164, equity_end: 1030, d_and_a: 106, capex: 134, sbc: 0}
+- {year: 2022, revenue: 4421, net_income: 133, dividends: 13, buybacks_net: 5, equity_end: 1150, d_and_a: 99, capex: 95, sbc: 0}
+- {year: 2023, revenue: 5715, net_income: 126, dividends: 13, buybacks_net: -1, equity_end: 1270, d_and_a: 107, capex: 103, sbc: 0}
+- {year: 2024, revenue: 6367, net_income: 181, dividends: 13, buybacks_net: 0, equity_end: 1440, d_and_a: 96, capex: 127, sbc: 0}
+- {year: 2025, revenue: 7575, net_income: 275, dividends: 17, buybacks_net: 0, equity_end: 1700, d_and_a: 92, capex: 130, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 260
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

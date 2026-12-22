@@ -6126,3 +6126,10 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Why: ROE ~12% below the 15% bar and emerging-market risk; trades 1.26x book.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — PRIM (Primoris Services) — Watch at $30.96 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $30.96 (20%-a-year price; intrinsic $70.65). Price $74.47 (2026-12-19); ~2.9%/yr expected.
+- Why: utility and energy contractor, revenue doubled since 2020, but ~2-5% margins and a Q2 2026 project loss (stock $205 -> $74);
+  20c passes narrowly (23c) to strong 2025.
+- Method: EV/owner earnings ~$260M at a normal margin; EV ~$4.6B = ~18x; growth 6%, exit 12x, MOS 35%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
