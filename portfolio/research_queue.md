@@ -933,8 +933,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M72 | ~~EVER~~ | internet_platforms | see industry | Duet | done | Watch, buy $19.39 vs $28.67 (~7%/yr) | 2026-12-22 |
 | M73 | ~~OSPN~~ | it_services | see industry | Duet | done | Watch, buy $8.70 vs $26.76 (~-7.5%/yr) | 2026-12-22 |
 | M74 | ~~TASK~~ | it_services | see industry | Duet | done | Watch, buy $4.81 vs $10.08 (~7.5%/yr) | 2026-12-22 |
-| M75 | VISN | tech_hardware | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Vistance Networks, Inc., $0.91B | 2026-12-22 |
-| M76 | UPWK | internet_platforms | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; UPWORK, INC, $0.90B | 2026-12-22 |
+| M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | Too hard for now: just sold most of the business; remaining unit has 2 quarters of history; possibly cheap (cash ~$683M vs ~$0.85B value) | 2026-12-22 |
+| M76 | UPWK | internet_platforms | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; UPWORK, INC, $0.90B | 2026-12-22 |
 | M77 | MITK | tech_hardware | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; MITEK SYSTEMS INC, $0.80B | 2026-12-22 |
 | M78 | YEXT | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Yext, Inc., $0.72B | 2026-12-22 |
 | M79 | CCSI | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Consensus Cloud Solutions, Inc., $0.63B | 2026-12-22 |

@@ -6174,3 +6174,7 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Why: Oklahoma/Kansas/Texas gas utility, steady EPS growth, ROE ~8%, $3.5B debt; ~18x earnings, 1.5x book.
 - Method: P/B-ROE (type financial): ROE 8.3%, EPS $4.60, growth 5%/4%, exit 1.3x book, MOS 25%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — VISN (former CommScope) — Too hard for now (Duet)
+- Price $4.49 (Webull 2026-12-22). Sold most of the company in 2025-26; remaining business has 2 quarters of history, operating profit near zero, unclear share count. No debt, ~$683M cash vs ~$0.8-0.9B market value, so possibly cheap.
+- Revisit after the first full-year report of the remaining business.
