@@ -8628,3 +8628,6 @@ Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles
 
 ## 2026-12-22 — GIC — Watch, buy price $27.54 (Duet)
 - Price $44.96 (Dec 19 close), ~6.6%/yr. Owner earnings ~$90M vs EV ~$1.6B; no debt; ROE ~20-30%; fails 20c (flat profit). Details: `industries/business_services/GIC/`.
+## 2026-12-22 — TOYO — Too hard (Duet)
+- TOYO: Too hard. A solar-panel maker whose profit fell from $36M to $5M a quarter within 2026; results hinge on US trade and tax rules.
+- Revisit: after two years of steady margins under settled US solar trade rules.

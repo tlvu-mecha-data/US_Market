@@ -1320,8 +1320,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M194 | ~~MKTW~~ | software | see industry | Duet | done | Too hard: shrinking; complex ownership | 2026-12-22 |
 | M195 | ~~RDCM~~ | tech_hardware | see industry | Duet | done | Too hard: core business about break-even | 2026-12-22 |
 | M196 | ~~CXDO~~ | telecom_cable | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
-| M197 | TOYO | semiconductors | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TOYO Co., Ltd, $0.15B | 2026-12-22 |
-| M198 | ESP | tech_hardware | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ESPEY MFG & ELECTRONICS CORP, $0.13B | 2026-12-22 |
+| M197 | ~~TOYO~~ | semiconductors | see industry | Duet | done | Too hard: profits depend on trade policy; margins collapsing | 2026-12-22 |
+| M198 | ESP | tech_hardware | see industry | Duet | in progress | US small company under $1B, profitable on Webull TTM; no deep dive yet; ESPEY MFG & ELECTRONICS CORP, $0.13B | 2026-12-22 |
 | M199 | EGAN | software | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; EGAIN Corp, $0.12B | 2026-12-22 |
 | M200 | TRAK | it_services | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ReposiTrak, Inc., $0.10B | 2026-12-22 |
 | M201 | MWC | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Micware Co., Ltd., $0.10B | 2026-12-22 |
