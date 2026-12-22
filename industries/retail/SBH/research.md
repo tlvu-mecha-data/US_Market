@@ -49,3 +49,7 @@
 
 - Sales growing 3%+ a year (new products, salon business) → higher value.
 - Price near $9–12 (52-week low was $11.54) → closer to a buy.
+
+## Filing check (2026-12-22)
+- [Fact] FY2026 results (8-K exhibit 99.1, Nov 2026): sales $3.73B (+0.9%), GAAP operating earnings $326M, interest expense $56.4M, net earnings $200.1M, stock pay $23.6M (inside net earnings), D&A $100.9M, operating cash flow $323M, capex $112.4M, free cash flow $210M, cash $158M, debt $788M, lease liabilities $727M (rent inside operating profit), diluted shares 96.1M in Q4 (91.6M total shares by Dec 2026 after buybacks; 93.0M used), buybacks $113M; FY2027 guide: adjusted operating earnings $334-347M, capex ~$140M, free cash flow ~$200M.
+- Starting figure: GAAP net earnings plus after-tax interest (~$42M); interest earned on its small cash balance is negligible, so no double count. Free cash flow plus after-tax interest (~$252M) is above the $230M used. **Buy price holds at $8.39.**
