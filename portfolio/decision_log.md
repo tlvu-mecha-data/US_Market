@@ -2797,3 +2797,15 @@ Format:
   + Q3 2026 release.
 - Review on: FY2026 results (Mar 2027); buy below ~$28.
 - Plain-English doc: https://claude.ai/artifact/8cT6GmQyE1rHDAhQXBaYK9
+
+## 2026-12-22 — LINC (Lincoln Tech) — Watch at $10.04 (Duet)
+
+- Decision: Watch. Buy price $10.04 (20%-a-year price with a 13x exit; intrinsic $21.65 less 40% is $12.99). Price $26.61
+  (2026-12-21), above full intrinsic value; ~-1%/yr expected.
+- Why: trade and health schools growing fast (revenue $273M 2019 -> ~$603M 2026E, starts +10-12%), but profit thin (2026 net income
+  guide $23-26M, new campuses lose ~$10M), capex $95-100M, cash $20.6M; past profit flattered by a tax benefit and property gains;
+  20c fails (~12-15c); federal aid risk.
+- Method: EV/owner earnings ~$40M unlevered (before growth spending); EV $0.87B = 21.8x; growth 8% then 5%, 30% paid out, exit 13x,
+  MOS 40%. Webull FY2019-25 + Q3 2026 8-K.
+- Review on: FY2026 results (early 2027), new-campus returns; buy below ~$10-13.
+- Plain-English doc: https://claude.ai/artifact/RX2uL59AA2AEthZahEK5vp

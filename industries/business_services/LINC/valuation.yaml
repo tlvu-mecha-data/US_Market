@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LINC"
+name: "Lincoln Educational Services Corporation"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # for-profit trade and nursing schools paid mostly with federal student aid; big new-campus program ($95-100M capex in 2026) with thin current profit; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Q3 2026 results and FY2026 guidance from Lincoln's 8-K ex. 99.1 (Nov 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $159.2M (+12.6%), starts 7,362 (+14.2% on an adjusted base), net income $4.7M, EPS $0.15, adj. EBITDA $17.4M. 9M 2026: revenue $445.7M (+18.7%), net income $11.0M, EPS $0.35, adj. EBITDA $45.6M, operating cash flow $61.5M, capex $67.4M. FY2026 guide: revenue $600-605M, adj. EBITDA $76-80M incl. ~$10M new-campus losses, net income $23-26M, EPS $0.74-0.83, capex $95-100M, starts +10-12%, SBC ~$6.2M. New campuses: Hicksville NY (Nov 2026), Rowlett TX (building), Suitland MD (Q4 2027), Tempe AZ (Q1 2028), Houston. Cash $20.6M, revolver $10M drawn of $115M, debt incl. mortgage and finance leases ~$55.8M (30 Sep 2026). Buybacks ~$21M in Q3 (871k shares); authorization $70M, >$37M left."
+
+market:
+  price: 26.61             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 31.5   # 30.85M outstanding (Webull Q3 2026) plus ~0.65M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 55
+  lease_liabilities: 0     # operating leases left out: rent is inside owner earnings; finance leases (~$30M) are in debt
+  cash: 21
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 273, net_income: 2, dividends: 0, buybacks_net: -13, equity_end: 55, d_and_a: 8, capex: 5, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2020, revenue: 293, net_income: 49, dividends: 1, buybacks_net: 0, equity_end: 103, d_and_a: 7, capex: 6, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 335, net_income: 35, dividends: 1, buybacks_net: 0, equity_end: 141, d_and_a: 7, capex: 8, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2022, revenue: 348, net_income: 13, dividends: 1, buybacks_net: 9, equity_end: 145, d_and_a: 6, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 378, net_income: 26, dividends: 0, buybacks_net: 1, equity_end: 167, d_and_a: 7, capex: 41, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 440, net_income: 10, dividends: 0, buybacks_net: 0, equity_end: 178, d_and_a: 13, capex: 57, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2025, revenue: 518, net_income: 20, dividends: 0, buybacks_net: 0, equity_end: 200, d_and_a: 21, capex: 87, sbc: , interest_expense: 3, other_adjustments: 0}
+  # 2020 net income includes a ~$35M tax benefit; 2021 and 2023 include gains on property sales (~$22M, ~$27M). Dividends were on preferred stock (converted 2022).
+
+assumptions:
+  normalized_owner_earnings: 40    # UNLEVERED, after stock pay, before growth spending. FY2026E adj. EBITDA ~$78M + ~$10M new-campus losses = ~$88M,
+                                   # less SBC ~$6M and maintenance capex ~$25M = ~$57M pre-tax, ~$42M after 27% tax. Use $40M; the rest of the
+                                   # $95-100M capex is growth (new campuses). [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.08                 # [Inference] starts +10-12%, revenue +16% in 2026; new campuses add capacity through 2028; haircut for aid risk
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30               # [Inference] most cash goes into campuses; some buybacks
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] for-profit trade school
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
