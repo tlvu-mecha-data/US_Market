@@ -11587,3 +11587,9 @@ Good Times Restaurants. Owner earnings ~$1.3M (FY2022-25 operating profit before
 
 ## 2026-12-22 — ARW — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
 Arrow: Q3 2026 release read; record sales $10.7B and Q4 guided higher (near a cycle peak), Q3 operating cash -$441M from working capital; mid-cycle owner earnings held. Buy price $90.85 → $90.85.
+## 2026-12-22 — AIG (American International Group, Inc.) — Watch at $56.94 (Duet)
+
+- Decision: Watch. Buy price $56.94. Price $75.87; ~~12.4%/yr expected.
+- Why: Second look at a Too hard insurer: simpler after Corebridge exit
+- Method: P/B tied to sustainable ROE (adjusted tangible)
+- Review on: next annual results (early 2027).

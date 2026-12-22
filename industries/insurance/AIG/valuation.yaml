@@ -1,0 +1,63 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: AIG
+name: American International Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Q3 2026 earnings release (stockanalysis.com copy), Webull FY2020-25 financial indicators, Dec 22 snapshot
+notes: 'Second look 2026-12-22 (Duet; first put in Too hard for poor returns: 10-year ROE ~3%, a decade of restructuring). Now a pure property-casualty insurer after selling the last Corebridge (life and
+  retirement) shares in May 2026 [Fact, Q3 2026 release]. Valued on adjusted TANGIBLE book $73.37 a share (excludes unrealized bond gains/losses and goodwill), sustainable ROE 11.5% vs core operating ROE
+  11.4% for nine months 2026 [Fact, release]. GAAP EPS history is distorted by Corebridge gains and losses (Webull).'
+market:
+  price: 75.87
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 519.0
+history:
+- year: 2020
+  net_income: -6.87
+  dividends: null
+  buybacks_net: 0
+  equity_end: 77.03
+- year: 2021
+  net_income: 11.95
+  dividends: null
+  buybacks_net: 0
+  equity_end: 80.56
+- year: 2022
+  net_income: 12.94
+  dividends: null
+  buybacks_net: 0
+  equity_end: 55.81
+- year: 2023
+  net_income: 4.98
+  dividends: null
+  buybacks_net: 0
+  equity_end: 65.84
+- year: 2024
+  net_income: -2.19
+  dividends: null
+  buybacks_net: 0
+  equity_end: 70.15
+- year: 2025
+  net_income: 5.43
+  dividends: null
+  buybacks_net: 0
+  equity_end: 76.44
+financial:
+  bvps: 73.37
+  sustainable_roe: 0.115
+  retention: 0.4
+  eps_normalized: 8.4
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
