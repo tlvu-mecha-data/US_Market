@@ -775,6 +775,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UDR](../industries/real_estate/UDR/research.md) | real_estate | neutral | $37.19 | 2026-12-22 | $20.77 | **$9.68** | 284.1% above | 3.8% | — | — | EV/OE 21.2x | 2026-12-22 |
 |  | [TRGP](../industries/energy/TRGP/research.md) | energy | tailwind | $308.51 | 2026-12-21 | $166.43 | **$80.17** | 284.8% above | -0.6% | — | — | EV/OE 25.8x | 2026-12-22 |
 |  | [CLX](../industries/food_household/CLX/research.md) | food_household | headwind | $104.45 | 2026-12-21 | $63.97 | **$27.03** | 286.5% above | 1.5% | — | — | EV/OE 19.5x | 2026-12-22 |
+|  | [PNTG](../industries/healthcare_services/PNTG/research.md) | healthcare_services | tailwind | $34.71 | 2026-12-21 | $24.28 | **$8.95** | 287.9% above | -1.1% | — | 22.6% | EV/OE 33.6x | 2026-12-22 |
 |  | [XPO](../industries/transportation/XPO/research.md) | transportation | neutral | $188.44 | 2026-12-19 | $88.85 | **$48.28** | 290.3% above | -4.3% | 21.1% | 25.6% | EV/OE 39.1x | 2026-12-22 |
 |  | [OSIS](../industries/tech_hardware/OSIS/research.md) | tech_hardware | neutral | $193.06 | 2026-12-22 | $131.56 | **$48.69** | 296.5% above | -1.4% | 16.4% | 13.8% | EV/OE 23.8x | 2026-12-22 |
 |  | [STRL](../industries/building_construction/STRL/research.md) | building_construction | tailwind | $318.27 | 2026-12-17 | $143.04 | **$80.14** | 297.2% above | -10.9% | 32.0% | 46.2% | EV/OE 41.3x | 2026-12-18 |

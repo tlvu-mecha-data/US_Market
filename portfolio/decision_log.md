@@ -5583,3 +5583,5 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Price $224.70 (Webull 2026-12-22). Mid-cycle owner earnings ~$900M; EV ~$24.4B (~27x); net cash. Expected ~-2%/yr.
 - AI switch/server boom tripled revenue since 2022. Main risk: cloud customers cutting orders. High risk, 40% MOS.
 - Write-up: industries/tech_hardware/CLS/.
+## 2026-12-22 — PNTG (Pennant Group) — Watch at $8.95 (Duet mid/small lane)
+- Price $34.71 (close 2026-12-21); about −1%/yr. Fast growth by acquisition, 5.8% operating margin, EV ~33x owner earnings ~$45m.

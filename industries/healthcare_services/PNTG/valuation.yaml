@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PNTG"
+name: "The Pennant Group, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Home health, hospice and senior living, spun off from Ensign in 2019; grows by buying local agencies. Revenue $391m (2020) to $948m (2025), ~$1.17B TTM. TTM operating income $68m. Owner earnings ~$45m = operating income after 25% tax, less ~$7m for minority partners [Inference]. Debt $205m, cash $18m."
+
+market:
+  price: 34.71             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 36.4   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 11
+  long_term_debt: 193
+  lease_liabilities: 0
+  cash: 18
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 44
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 391, net_income: 16, dividends: 0, buybacks_net: , equity_end: , d_and_a: 5, capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 440, net_income: 3, dividends: 0, buybacks_net: , equity_end: , d_and_a: 5, capex: , sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2022, revenue: 473, net_income: 7, dividends: 0, buybacks_net: , equity_end: , d_and_a: 5, capex: , sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2023, revenue: 545, net_income: 13, dividends: 0, buybacks_net: , equity_end: , d_and_a: 5, capex: , sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2024, revenue: 695, net_income: 23, dividends: 0, buybacks_net: , equity_end: , d_and_a: 6, capex: , sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2025, revenue: 948, net_income: 30, dividends: 0, buybacks_net: , equity_end: , d_and_a: 9, capex: , sbc: , interest_expense: 7, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.12
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

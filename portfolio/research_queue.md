@@ -1067,8 +1067,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-76 | ~~NHC~~ | healthcare_services | neutral | Duet | done | Watch: buy $50.01 vs $185.00; ~27x | 2026-12-22 |
 | HCS-77 | ~~MD~~ | healthcare_services | neutral | Duet | done | Watch: buy $13.32 vs $28.49; flat revenue | 2026-12-22 |
 | HCS-78 | ~~HCSG~~ | healthcare_services | neutral | Duet | done | Watch: buy $12.09 vs $25.40; nursing home customers | 2026-12-22 |
-| HCS-79 | PNTG | healthcare_services | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Pennant Group, Inc., physician and outpatient services, public float $1.0B | 2026-12-22 |
-| HCS-80 | EPC | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Edgewell Personal Care Co, household and personal products, public float $1.0B | 2026-12-22 |
+| HCS-79 | ~~PNTG~~ | healthcare_services | neutral | Duet | done | Watch: buy $8.95 vs $34.71; ~33x | 2026-12-22 |
+| HCS-80 | EPC | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Edgewell Personal Care Co, household and personal products, public float $1.0B | 2026-12-22 |
 | HCS-81 | WMK | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Weis Markets Inc, grocery, public float $0.7B | 2026-12-22 |
 | HCS-82 | UVV | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Universal Corp /Va/, industrial and other distribution, public float $1.4B | 2026-12-22 |
 | HCS-83 | USPH | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: U S Physical Therapy Inc /Nv, physician and outpatient services, public float $0.7B | 2026-12-22 |
