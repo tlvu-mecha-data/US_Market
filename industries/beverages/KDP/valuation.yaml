@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "KDP"
+name: "Keurig Dr Pepper Inc."
+industry: "beverages"
+type: operating
+status: too_hard
+too_hard_reason: "Leverage and a business in flux: JDE Peet's bought Apr 2026 with debt and $4.5B convertible preferred (net debt 4.1x EBITDA), and a planned split into Beverage Co and Global Coffee Co with no date. Equity is a thin slice of EV, so the 20%-a-year price is below zero at a 14x exit. We cannot say within a reasonable range what each new company earns"
+risk: high                 # JDE Peet's bought Apr 2026 with debt and preferred stock (leverage 4.1x), planned split into two companies, coffee costs; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Oct 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: net sales 7.34B (+70.6%; legacy KDP +8.6%); U.S. Refreshment Beverages 3.0B (+10.9%), U.S. Coffee 1.0B (+2.7%), International 644M (+11.0%), JDE Peet's 2.6B (acquired Apr 1, 2026). GAAP EPS $0.59 (+20%), adjusted $0.66 (+22%). 2026 guide: net sales $25.9-26.4B, adjusted EPS growth low double digits cc (legacy KDP +3-5%, JDE Peet's +7-8 pts). Debt principal 29.2B; pro forma leverage 4.1x (net debt 27.9B / adj. EBITDA 6.8B). $4.5B convertible preferred issued (net $4.4B). Minority interest 4.2B. Planned separation into Beverage Co and Global Coffee Co (no date given)."
+
+market:
+  price: 32.62
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1365    # 1,361m outstanding 30 Sep 2026 (convertible preferred counted as debt below)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8403     # 5,412 short-term borrowings + 2,991 current long-term debt
+  long_term_debt: 21595
+  lease_liabilities: 837    # finance leases
+  cash: 1290
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 8623   # 4,205 non-controlling interests + 4,418 convertible preferred (treated as debt-like claims)
+  non_operating_assets: 1358   # long-term investments (Webull)
+
+# history: Webull. 2018 = Dr Pepper Snapple + Keurig merger (July 2018). equity_end ~ BVPS x shares.
+history:
+  - {year: 2018, revenue: 7442, net_income: 586, dividends: 232, buybacks_net: -9003, equity_end: 22500, d_and_a: 462, capex: 180, sbc: , interest_expense: 180, other_adjustments: 0}
+  - {year: 2019, revenue: 11120, net_income: 1254, dividends: 844, buybacks_net: 0, equity_end: 23300, d_and_a: 698, capex: 365, sbc: , interest_expense: 521, other_adjustments: 0}
+  - {year: 2020, revenue: 11618, net_income: 1325, dividends: 846, buybacks_net: 0, equity_end: 23800, d_and_a: 495, capex: 517, sbc: , interest_expense: 515, other_adjustments: 0}
+  - {year: 2021, revenue: 12683, net_income: 2146, dividends: 955, buybacks_net: -140, equity_end: 25000, d_and_a: 544, capex: 455, sbc: , interest_expense: 477, other_adjustments: 0}
+  - {year: 2022, revenue: 14057, net_income: 1436, dividends: 1080, buybacks_net: 379, equity_end: 25300, d_and_a: 537, capex: 379, sbc: , interest_expense: 363, other_adjustments: 0}
+  - {year: 2023, revenue: 14814, net_income: 2181, dividends: 1142, buybacks_net: 706, equity_end: 25700, d_and_a: 539, capex: 481, sbc: , interest_expense: 443, other_adjustments: 0}
+  - {year: 2024, revenue: 15351, net_income: 1441, dividends: 1194, buybacks_net: 1110, equity_end: 24300, d_and_a: 555, capex: 622, sbc: , interest_expense: 494, other_adjustments: 0}
+  - {year: 2025, revenue: 16603, net_income: 2079, dividends: 1250, buybacks_net: 9, equity_end: 25500, d_and_a: 593, capex: 503, sbc: , interest_expense: 594, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3900   # UNLEVERED [Inference] from pro forma adjusted EBITDA $6.8B: less D&A ~$1.1B = EBIT ~$5.7B; less tax at
+                                    # ~23% = ~$4.4B; less ~$0.25B for outside owners' share and ~$0.2B capex above D&A. Stock pay inside EBITDA
+                                    # is small. Cross-check: legacy KDP adjusted profit ~$2.8B + JDE Peet's ~$0.9B + after-tax interest ~$0.9B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                  # [Inference] soda/energy share gains, coffee pods flat, JDE Peet's low growth
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # dividend ~$1.25B; rest to pay down debt
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference] staples with high debt; now ~21x
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

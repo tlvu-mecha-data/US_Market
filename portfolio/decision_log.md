@@ -3978,3 +3978,11 @@ Format:
 - Thesis: prepaid airport-identity memberships, revenue +22%, ~28% margin, no debt, buybacks.
 - Biggest risk: depends on TSA and airport permission; founder control.
 - Write-up: industries/software/YOU/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — KDP (Keurig Dr Pepper) — Too hard (Duet)
+
+- Decision: Too hard. Price $32.62 (2026-12-21). Reference: intrinsic ~$13.49; 20%-a-year price below zero; ~-0.6%/yr expected.
+- Why: JDE Peet's bought Apr 2026 with debt and $4.5B convertible preferred (net debt 4.1x EBITDA); planned split into Beverage Co
+  and Global Coffee Co with no date; ROE ~7.5% on merger goodwill. Equity is a thin slice of EV (~$82B).
+- Method: unlevered OE ~$3.9B from pro forma EBITDA $6.8B; EV/OE 21x; growth 4%/3%, exit 14x, MOS 40%. Webull + Q3 2026 8-K.
+- Review on: after the split, with a clean year for each company and net debt below ~3x EBITDA.
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
