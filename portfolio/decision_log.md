@@ -11558,3 +11558,10 @@ Fortune Brands: read the Q3 2026 results release (8-K Ex. 99.1). 2026 guidance (
 
 ## 2026-12-22 — VUZI — Too hard (Duet, mid/small consumer)
 VUZI (Vuzix Corporation). Too hard: losses every year; tiny revenue. Not valued. Source: Webull. Details: industries/tech_hardware/VUZI/.
+
+## 2026-12-22 — ZION (Zions Bancorporation, N.A.) — Watch at $41.96 (Duet)
+
+- Decision: Watch. Buy price $41.96. Price $55.61; ~~12.6%/yr expected.
+- Why: Second look at a Too hard bank: 2023 pressures eased
+- Method: P/B tied to sustainable ROE (tangible)
+- Review on: next annual results (early 2027).
