@@ -300,6 +300,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VCYT](../industries/life_science_tools/VCYT/research.md) | life_science_tools | tailwind | $36.37 | 2026-12-21 | $31.21 | **$20.16** | 80.4% above | 4.2% | — | — | EV/OE 29.9x | 2026-12-22 |
 |  | [ADMA](../industries/pharma_biotech/ADMA/research.md) | pharma_biotech | tailwind | $12.91 | 2026-12-21 | $13.10 | **$7.15** | 80.5% above | 6.9% | — | — | EV/OE 20.1x | 2026-12-22 |
 |  | [AZO](../industries/retail/AZO/research.md) | retail | neutral | $2,962.94 | 2026-12-17 | $2,977.78 | **$1,633.81** | 81.4% above | 8.2% | — | — | EV/OE 18.5x | 2026-12-18 |
+|  | [AZZ](../industries/industrial_machinery/AZZ/research.md) | industrial_machinery | tailwind | $126.71 | 2026-12-19 | $118.47 | **$69.77** | 81.6% above | 7.1% | 14.3% | 203.9% | EV/OE 18.6x | 2026-12-22 |
 |  | [JKHY](../industries/payments/JKHY/research.md) | payments | tailwind | $149.49 | 2026-12-17 | $115.87 | **$82.23** | 81.8% above | 5.4% | 25.2% | 39.5% | EV/OE 22.5x | 2026-12-18 |
 |  | [CSW](../industries/materials/CSW/research.md) | materials | neutral | $283.88 | 2026-12-19 | $247.37 | **$156.12** | 81.8% above | 7.9% | 15.9% | 11.5% | EV/OE 22.1x | 2026-12-22 |
 |  | [GFF](../industries/conglomerates/GFF/research.md) | conglomerates | neutral | $94.92 | 2026-12-21 | $83.86 | **$52.16** | 82.0% above | 7.3% | — | — | EV/OE 16.5x | 2026-12-21 |
