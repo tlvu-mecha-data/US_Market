@@ -1,5 +1,7 @@
-# DASH — reading log
+# DASH — Reading log
 
-- 2026-12-22 (Duet): Webull annual 2020–25, quarterly Q4 2025–Q3 2026, balance sheet 30 Sep 2026.
-- TODO next check: Q3 2026 shareholder letter (orders, GOV, adj. EBITDA, SBC, Deliveroo), 2025 10-K (SBC, share classes, gig-worker
-  legal risks), Q4 2026 results.
+Running notes, newest first.
+
+| Date | Document | Key points | Effect on thesis |
+|---|---|---|---|
+| 2026-12-22 | Webull annual statements 2021-2025, quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull close 2026-12-21 | Revenue TTM $17.1B; profitable since 2024; Deliveroo bought 2025 | Watch $61.48 |

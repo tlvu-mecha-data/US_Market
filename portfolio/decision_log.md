@@ -3334,3 +3334,7 @@ Format:
   ~2031. EV/OE ~20x.
 - Method: unlevered OE ~$790m; growth 6% then 0%; exit 11x. Webull.
 - Review on: FY2026 results (Feb 2027); zanzalintinib approval.
+
+## 2026-12-22 — DASH — Watch, buy price $61.48
+- Biggest risk: Thin profit after stock pay; driver-pay rules
+- Write-up: see the company folder (Duet tech lane).
