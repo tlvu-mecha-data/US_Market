@@ -1348,7 +1348,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M93 | ~~NXST~~ | media_entertainment | see industry | Duet | done | Watch, buy $53.57 vs $207.91 (~1.5%/yr) | 2026-12-22 |
 | M94 | ~~ALGM~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Allegro MicroSystems: TTM GAAP earnings $0.16 a share vs price $33.43 (P/E ~205); latest quarter a loss. Chip cycle still near the bottom; profits too thin to value. Stays Too hard. | 2026-12-22 |
 | M95 | ~~RNG~~ | software | see industry | Duet | done | Watch, buy $8.73 vs $69.22 (~-10%/yr) | 2026-12-22 |
-| M96 | ~~TENB~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M96 | ~~TENB~~ | software | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Tenable: TTM GAAP earnings $0.14 a share vs price $54.62 (P/E ~400); latest quarter a loss and equity below zero. Profits too thin to value. Stays Too hard. | 2026-12-22 |
 | M97 | ~~KVYO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M98 | ~~BILL~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M99 | ~~CCC~~ | software | see industry | Duet | done | Watch, buy $2.82 vs $7.75 (~3%/yr) | 2026-12-22 |

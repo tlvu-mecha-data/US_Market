@@ -11735,3 +11735,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — ALGM — second look, stays Too hard (Duet)
 
 - Allegro MicroSystems: TTM GAAP earnings $0.16 a share vs price $33.43 (P/E ~205); latest quarter a loss. Chip cycle still near the bottom; profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — TENB — second look, stays Too hard (Duet)
+
+- Tenable: TTM GAAP earnings $0.14 a share vs price $54.62 (P/E ~400); latest quarter a loss and equity below zero. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
