@@ -4263,3 +4263,7 @@ Format:
   debt, goodwill-heavy.
 - Method: EV/owner earnings ~$140M; EV $8.6B; growth 15%/10%, exit 25x, MOS 30%. Webull FY2022-25 and TTM.
 - Review on: FY2026 results (Mar 2027).
+## 2026-12-22 — PSN (Parsons) — Watch, buy price $18.07 (Duet)
+- Price $57.00 (Webull 2026-12-22). Owner earnings ~$310M unlevered, Parsons' share after JV partners [Inference]; EV ~$7.3B = ~23.5x. Growth 6%/5%, exit 15x, MOS 30%: intrinsic $40, ~0%/yr expected.
+- ROE ~9-10%. Main risk: fixed-price contract losses (Q2 2026 op profit $1M) and flat revenue after a big contract ended.
+- Write-up: `industries/it_services/PSN/`.

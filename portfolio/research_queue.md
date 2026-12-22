@@ -819,8 +819,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M24 | ~~FORM~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy $30 vs $75.30 (~-3%/yr) | 2026-12-22 |
 | M25 | ~~SAIC~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy $56 vs $150.32 (~4%/yr) | 2026-12-22 |
 | M26 | ~~BOX~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $8.75 vs $45.92 (~-10%/yr) | 2026-12-22 |
-| M27 | PSN | it_services | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; PARSONS CORP, $6.0B | 2026-12-22 |
-| M28 | WAY | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Waystar Holding Corp., $5.3B | 2026-12-22 |
+| M27 | ~~PSN~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy $18 vs $57.00 (~0%/yr) | 2026-12-22 |
+| M28 | WAY | it_services | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Waystar Holding Corp., $5.3B | 2026-12-22 |
 | M29 | PLXS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PLEXUS CORP, $5.3B | 2026-12-22 |
 | M30 | OTEX | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; OPEN TEXT CORP, $5.2B | 2026-12-22 |
 | M31 | PATH | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; UiPath, Inc., $4.8B | 2026-12-22 |
