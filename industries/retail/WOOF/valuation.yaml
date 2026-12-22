@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WOOF"
+name: "Petco Health and Wellness Company, Inc."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Debt: $1.4B of debt (~4x EBITDA) takes almost all operating profit in interest; intrinsic ~$0.50 vs $1.35 and the 20%-a-year price is below zero; sales shrinking"
+risk: high                 # debt $1.4B (~4x EBITDA), interest uses almost all operating profit, sales shrinking, competition from Chewy and mass retailers
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end ~31 January), quarters Q4 FY2026-Q3 FY2027, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Pet supplies, food and services retailer with ~1,400 US stores, vet clinics and grooming [Reference]. Revenue $4.9B (FY2021), $5.8B, $6.0B, $6.3B, $6.1B, $6.0B (FY2026); operating profit $177M, $245M, $226M, -$1,181M (incl. $1.23B goodwill write-off), $7M, $120M (FY2026); last four quarters ~$120M [Fact, Webull]. Interest ~$125M a year. D&A ~$197M, capex cut from $278M (FY2023) to $127M (FY2026) [Fact, Webull cash flow]. Debt $1.40B, cash $208M, equity $1.21B (Oct 2026); debt repaid ~$101M in FY2026 [Fact, Webull]."
+
+market:
+  price: 1.35              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 326    # Class A and B shares outstanding per Webull total shares [Inference: diluted average 287M looks to exclude some class]
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 2.8
+  long_term_debt: 1399.8
+  lease_liabilities: 0       # store leases treated as operating costs
+  cash: 207.9
+  short_term_investments: 0
+  operating_cash_needed: 100 # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 5807.1, net_income: 164.4, dividends: 0, buybacks_net: 0, equity_end: 2255.8, d_and_a: 172.4, capex: 239.1, sbc: , interest_expense: 77.3, other_adjustments: 31.2}
+  - {year: 2023, revenue: 6036.0, net_income: 90.8, dividends: 0, buybacks_net: 0, equity_end: 2381.5, d_and_a: 193.8, capex: 278.0, sbc: , interest_expense: 100.6, other_adjustments: 2.2}
+  - {year: 2024, revenue: 6255.3, net_income: -1280.2, dividends: 0, buybacks_net: -4.2, equity_end: 1184.4, d_and_a: 200.8, capex: 225.6, sbc: , interest_expense: 147.5, other_adjustments: 1226.1}
+  - {year: 2025, revenue: 6116.5, net_income: -101.8, dividends: 0, buybacks_net: -6.3, equity_end: 1113.6, d_and_a: 199.7, capex: 128.0, sbc: , interest_expense: 139.8, other_adjustments: 8.4}
+  - {year: 2026, revenue: 5961.5, net_income: 9.1, dividends: 0, buybacks_net: -3.7, equity_end: 1164.3, d_and_a: 196.7, capex: 127.1, sbc: , interest_expense: 124.9, other_adjustments: 2.5}
+
+assumptions:
+  normalized_owner_earnings: 130   # UNLEVERED [Inference]. Operating profit ~$120M x 0.75 after tax = $90M, plus D&A ~$197M
+                                   # minus maintenance capex ~$155M (above the cut-back $127M) = ~$130M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

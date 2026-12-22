@@ -8846,3 +8846,9 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 ## 2026-12-22 — VLN — Too hard (Duet)
 - VLN: Too hard. Small chip maker with large losses.
 - Revisit: after a full year of profit.
+
+## 2026-12-22 — WOOF: Too hard
+
+- Decision: **Too hard** (debt). Price $1.35 (Dec 21 close).
+- Why: $1.4B of debt; interest about equal to operating profit; intrinsic ~$0.50; 20%-a-year price below zero.
+- Plain-English doc: pending (Claude Docs daily limit).
