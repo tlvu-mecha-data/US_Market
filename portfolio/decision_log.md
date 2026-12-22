@@ -6674,3 +6674,8 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 - Revisit: GAAP operating margin above ~15% for a full year and a price under ~40x owner earnings.
 ## 2026-12-22 — BTI (British American Tobacco) — Watch at $17.40 (Duet foreign lane)
 - Price $56.87; ~14.5x owner earnings ~$11.2bn, flat; net debt ~$41bn; tobacco volume decline. ~0.5%/yr.
+## 2026-12-22 — VTRS (Viatris) — Too hard (Duet)
+- Decision: Too hard (debt plus shrinking generics). Reference intrinsic ~$9.60 vs $19.59 (Dec 21 close); 20%-a-year price below zero.
+- Why: ~$15B debt after Pacira; generic price erosion; Nashik plant FDA action; GAAP losses.
+- Method: unlevered owner earnings ~$2.25B, EV/OE 16x, growth 0% then 2%, exit 10x, MOS 40%.
+- Review on: 2026 results (Feb 2027).

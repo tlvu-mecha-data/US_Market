@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VTRS"
+name: "Viatris"
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "leverage"
+risk: high                 # generic and off-patent drugs with yearly price erosion; India plant FDA problems; $13.3B debt plus Pacira deal; GAAP losses from write-downs; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet; Viatris Q3 2026 8-K exhibit 99.1 (5 Nov 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Formed Nov 2020 from Mylan plus Pfizer's Upjohn (Lipitor, Viagra, Norvasc). GAAP losses most years from write-downs ($4.2B in 2025); amortization ~$2B a year. Sold biosimilars to Biocon (2022) and other units (2024). Q3 2026: revenue $3.75B (flat), adjusted EBITDA $1.20B, adjusted EPS $0.71, free cash flow $814M [Reference]. 2026 guide raised: revenue $14.7-14.9B, adjusted EBITDA $4.45-4.55B, adjusted EPS $2.56-2.63, free cash flow excl. deal costs $2.225-2.375B [Reference]. Nashik (India) plant got FDA 'Official Action Indicated', production paused until Q1 2027 (~$100M sales a quarter lost) [Reference]. Buying Pacira BioSciences for $1.65B cash (closing ~end Nov 2026) [Reference], added to debt here. Debt $13.3B, cash $1.9B; gross leverage 2.9x. Buybacks ~$300M YTD; dividend $0.48/yr."
+
+market:
+  price: 19.59
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1150
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), plus Pacira purchase"
+  short_term_debt: 1725
+  long_term_debt: 13238         # $11,588M + $1,650M for Pacira [Inference: assumed debt or cash funded]
+  lease_liabilities: 300        # [Inference]
+  cash: 1789
+  short_term_investments: 110
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull). Viatris formed Nov 2020.
+history:
+  - {year: 2020, revenue: 11946, net_income: -670, dividends: 0, buybacks_net: -1, equity_end: 22995, d_and_a: 2216, capex: 681, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 17886, net_income: -1269, dividends: 399, buybacks_net: 0, equity_end: 20500, d_and_a: 4507, capex: 509, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 16263, net_income: 2079, dividends: 582, buybacks_net: -3, equity_end: 21058, d_and_a: 3028, capex: 443, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 15427, net_income: 55, dividends: 576, buybacks_net: 247, equity_end: 20375, d_and_a: 2741, capex: 475, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 14739, net_income: -634, dividends: 575, buybacks_net: 248, equity_end: 18420, d_and_a: 2893, capex: 347, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 14300, net_income: -3515, dividends: 561, buybacks_net: 498, equity_end: 14824, d_and_a: 2798, capex: 465, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2250   # UNLEVERED [Inference]. 2026 free cash flow excl. deal costs ~$2.3B (after interest and capex); less ~$0.15B of restructuring that recurs;
+                                    # less ~$0.3B a year for buying products to replace eroding generics (pharma rule); plus after-tax interest ~$0.38B (debt in EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.00                  # [Inference] generic price erosion offset by new products
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # dividend ~25% plus buybacks and deals
+  holding_years: 5
+  exit_ev_oe: 10                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
