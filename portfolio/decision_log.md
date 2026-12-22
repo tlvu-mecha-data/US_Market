@@ -5905,3 +5905,7 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
   EPS below FY2021; retained test fails.
 - Method: P/B-ROE (type financial): ROE 7.5%, EPS $4.40, growth 5%/4%, exit 1.25x book, MOS 25%. Webull FY2021-26.
 - Review on: Q1 FY2027 results (Feb 2027).
+
+## 2026-12-22 — STEP (StepStone Group) — Too hard (Duet)
+- Price $42.83 (Webull close 2026-12-19), TTM EPS -$3.93, book -$7.73/share.
+- Up-C structure, carried-interest and staff-award accounting make owner earnings unreadable from the data available. Write-up: industries/asset_managers_brokers/STEP/.

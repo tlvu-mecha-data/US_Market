@@ -999,8 +999,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-55 | ~~UBSI~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.80 (~8.5%/yr at $40.96) | 2026-12-22 |
 | FM-56 | ~~RYN~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.82 (~3.4%/yr at $18.37) | 2026-12-22 |
 | FM-57 | ~~FNB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.08 (~14.5%/yr at $15.03) | 2026-12-22 |
-| FM-58 | STEP | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): StepStone, private markets manager, 5.2B | 2026-12-22 |
-| FM-59 | MTG | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): MGIC, mortgage insurer, 5.2B | 2026-12-22 |
+| FM-58 | ~~STEP~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Too hard (Up-C structure, negative book, can't measure owner earnings) | 2026-12-22 |
+| FM-59 | MTG | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): MGIC, mortgage insurer, 5.2B | 2026-12-22 |
 | FM-60 | GBCI | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Glacier Bancorp, Mountain West bank, 5.1B | 2026-12-22 |
 | FM-61 | HOMB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Home BancShares, Arkansas bank, 5.1B | 2026-12-22 |
 | FM-62 | CUZ | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Cousins Properties, Sunbelt office REIT, 4.8B | 2026-12-22 |
