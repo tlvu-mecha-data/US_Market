@@ -8558,3 +8558,10 @@ Sunoco LP (fuel distribution in the US and, since the Parkland deal, Canada and 
 - Price $13.55 (Webull 2026-12-22). Owner earnings ~$46M; EV ~$0.75B (~16x). Expected ~1%/yr.
 - Main risk: thin margins and new debt from buying companies.
 - Write-up: industries/tech_hardware/LYTS/.
+
+## 2026-12-22 — NESR, FLOC — Too hard; no deep dive (Duet)
+- NESR ($20.71): oilfield services, losses 2021-22, late restated accounts.
+- FLOC ($22.44): formed by a 2024 merger, listed Jan 2025; short record in an oilfield business.
+
+## 2026-12-22 — KMT — Watch, buy price $6.19 (Duet)
+- Price $24.84 (Dec 19 close), ~2.3%/yr on mid-cycle profit. Tungsten windfall (net income $350M FY2026) left out: cash from operations -$4M as inventory rose to $1.6B; debt $1.13B. Details: `industries/industrial_machinery/KMT/`.

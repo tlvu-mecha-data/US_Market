@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] mid-cycle net income ~120 (FY2022-25: 145, 118, 109, 93) +
+# depreciation ~135 - capex ~95 = ~160, + interest after tax ~20 = ~180. FY2026 and the Sep 2026 quarter (net income $350M
+# and $272M) are left out as a tungsten price windfall: cash from operations was -$4M in FY2026 as inventory rose to $1.6B.
+ticker: KMT
+name: Kennametal Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-26 (June years), Sep 2026 quarter and balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Carbide cutting tools and wear parts, plus
+  tungsten carbide powders [Reference]. Profit jumped in 2026 with tungsten prices (gross margin 33% to 67% in a year) but the
+  gain sits in inventory, not cash [Fact]. Debt $1.13B. Webull P/E ~3.3 on the windfall.
+market:
+  price: 24.84
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 78.1
+balance_sheet:
+  short_term_debt: 40
+  long_term_debt: 1094
+  lease_liabilities: 0
+  cash: 273
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 45
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 2012, net_income: 145, dividends: 67, buybacks_net: 86, equity_end: 1370, d_and_a: 132, capex: 97, sbc: 0}
+- {year: 2023, revenue: 2078, net_income: 118, dividends: 65, buybacks_net: 49, equity_end: 1290, d_and_a: 134, capex: 94, sbc: 0}
+- {year: 2024, revenue: 2047, net_income: 109, dividends: 63, buybacks_net: 66, equity_end: 1270, d_and_a: 135, capex: 108, sbc: 0}
+- {year: 2025, revenue: 1967, net_income: 93, dividends: 62, buybacks_net: 60, equity_end: 1240, d_and_a: 136, capex: 89, sbc: 0}
+- {year: 2026, revenue: 2357, net_income: 342, dividends: 61, buybacks_net: 10, equity_end: 1600, d_and_a: 143, capex: 77, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 180
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
