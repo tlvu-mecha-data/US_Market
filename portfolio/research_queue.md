@@ -1757,7 +1757,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-136 | ~~VNCE~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-137 | ~~WOOF~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
 | CDS-138 | ~~DAO~~ | business_services | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
-| CDS-139 | DRVN | restaurants_leisure | neutral | Duet | in progress | Group 10 (added 2026-12-22, coordinator note: cover every company not yet done, size limits aside): Driven Brands (car wash, oil change and auto repair franchisor), $2.0B | 2026-12-22 |
+| CDS-139 | ~~DRVN~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (restatement) | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
