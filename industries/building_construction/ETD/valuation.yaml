@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ETD"
+name: "Ethan Allen Interiors Inc."
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # makes most of its furniture in its own plants (US, Mexico, Honduras) and sells it through ~170
+                           # company-run design centers plus independent retailers [Reference]; demand tied to home sales
+tailwind: neutral          # furniture demand weak since 2023 with low home sales [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end June 30) and quarters to Q1 FY2027 (Sep 2026); Q1 FY2027 earnings release (Nov 9, 2026); Webull price. 10-K not read"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), lean pass on Webull numbers plus the Q1 FY2027 release (Nov 9, 2026, read via stockanalysis.com copy). No debt. Paid special dividends of $3.25 a share in Q1 FY2027 ($0.25 on Aug 26 and $3.00 on Sep 17, 2026), so cash and investments fell from $187.5M to $92.2M. Q1 FY2027 sales -11.8% and adjusted operating margin 2.2%; new 10-12.5% tariffs from Jul 24, 2026 hurt margins. Cyclical: valued on operating profit normalized over FY2020-FY2026, not the FY2022-23 peak. If owner earnings stay near the TTM level (~$28M) the 20%-a-year price is ~$10.63."
+
+market:
+  price: 13.34             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 25.4   # Q1 FY2027 diluted average 25.36M
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 92
+  short_term_investments: 0
+  operating_cash_needed: 30   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 590, net_income: 9, dividends: 21, buybacks_net: 24, equity_end: 328, d_and_a: 17, capex: 16, sbc: , interest_expense: 0, other_adjustments: 2}
+  - {year: 2021, revenue: 685, net_income: 60, dividends: 43, buybacks_net: 0, equity_end: 351, d_and_a: 16, capex: 12, sbc: , interest_expense: 0, other_adjustments: 3}
+  - {year: 2022, revenue: 818, net_income: 103, dividends: 48, buybacks_net: 0, equity_end: 407, d_and_a: 16, capex: 13, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 791, net_income: 106, dividends: 46, buybacks_net: 0, equity_end: 471, d_and_a: 16, capex: 14, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 646, net_income: 64, dividends: 50, buybacks_net: 0, equity_end: 483, d_and_a: 16, capex: 10, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 615, net_income: 52, dividends: 50, buybacks_net: 0, equity_end: 482, d_and_a: 16, capex: 11, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 579, net_income: 40, dividends: 46, buybacks_net: 5, equity_end: 472, d_and_a: 15, capex: 11, sbc: , interest_expense: 0, other_adjustments: 1}
+
+assumptions:
+  normalized_owner_earnings: 38    # UNLEVERED [Inference]. Operating profit normalized ~$55M (FY2020-26 average $79M incl. the FY2022-23 boom;
+                                   # FY2026 $45M; TTM $37M) x 0.75 = ~$41M + D&A ~$15M - capex ~$13M - SBC ~$3M [Inference, not shown] - cushion.
+                                   # Interest income on cash left out (cash counted in EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference] sales down five years in a row
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # pays out about all profit as dividends
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -6417,3 +6417,10 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — IIIV (i3 Verticals) — Too hard (Duet)
 - Price $20.15 (Webull 2026-12-22). GAAP operating loss TTM after the 2024 sale of its merchant-payments arm; $118.5M debt vs $3.7M cash; complex holding structure with minority partners.
 - Revisit after a full year of GAAP operating margin above ~10%.
+
+## 2026-12-22 — ETD (Ethan Allen): Watch at $13.56 (price at buy price)
+
+- Decision: **Watch**, buy price $13.56 (20%/yr price on normalized owner earnings ~$38M; intrinsic $21.52, 30% MOS $15.06). Price $13.34 (Dec 21 close) is ~2% below the buy price.
+- Why: no debt, ~60% gross margin, pays out nearly all profit (plus $3.25 special dividends in Aug-Sep 2026); EV ~7x normalized owner earnings.
+- Main risk: sales down five years and Q1 FY2027 adjusted margin 2.2% with new tariffs; if profit stays at today's level the 20%/yr price is ~$10.63 (~12%/yr from $13.34).
+- Numbers from Webull plus the Q1 FY2027 release (Nov 9, 2026); 10-K not read. Plain-English doc: pending.

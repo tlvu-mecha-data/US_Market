@@ -1,0 +1,68 @@
+# ETD — Ethan Allen Interiors Inc.
+
+| | |
+|---|---|
+| Industry | building_construction (furniture maker and retailer) |
+| Exchange | NYSE |
+| Updated | 2026-12-22 |
+| Status | **Watch (at buy price)** |
+| Intrinsic value (USD/share) | $21.52 (normalized over the cycle) |
+| Buy price (USD/share) | **$13.56** (20%/yr price; 30% margin of safety gives $15.06) |
+| Price | $13.34 (Webull close 2026-12-21), ~2% below buy price, ~20.6%/yr expected on normalized earnings |
+| Downside case | if owner earnings stay at today's level (~$28M): 20%/yr price ~$10.63, ~12%/yr from $13.34 |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity (5y avg) | 17.6% (29% at the FY2022-23 peak, 8.3% FY2026) |
+| $ earned per $1 retained (FY2021–FY2026) | about -$0.14 (fails; it pays out nearly everything, so little is kept) |
+
+> Labels: **[Fact]** with a source · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Lean pass: numbers from Webull statements plus the Q1 FY2027 release (Nov 9, 2026); 10-K not read. Fiscal years end June 30.
+
+## 0. Thesis summary
+
+- **How it makes money:** designs and makes most of its own furniture (plants in the US, Mexico and Honduras) and sells it through 172 design centers (142 company-run, 30 independent) plus a small wholesale arm [Fact: Q1 FY2027 release; plants Reference]. Gross margin ~60% because it owns both the making and the selling [Fact: Webull/release].
+- **Quality:** no debt for years; pays out about all profit as regular dividends ($0.39 a quarter) and frequent special dividends, including $3.25 a share in Aug-Sep 2026 [Fact: Q1 FY2027 release]. Shares flat at ~25M [Fact: Webull].
+- **Problem:** sales fell five years in a row, from $818M (FY2022) to $579M (FY2026), and Q1 FY2027 sales were -11.8% with an adjusted operating margin of 2.2% [Fact: release]. New 10-12.5% tariffs from Jul 24, 2026 squeeze margins [Fact: release].
+- **Biggest risk:** the weak furniture market lasts and profit stays near today's ~$37M operating level; then the fair price is nearer $10-11 [Inference].
+- **Valuation:** normalized owner earnings ~$38M (unlevered) [Inference]; EV ~$277M, ~7x. Buy price $13.56 vs $13.34.
+
+## 1. Numbers (USD millions; fiscal years end June 30)
+
+| FY | Revenue | Operating profit | Net income | Dividends paid | Equity end | ROE (start equity) |
+|---|---|---|---|---|---|---|
+| 2020 | 590 | 15 | 9 | 21 | 328 | |
+| 2021 | 685 | 77 | 60 | 43 | 351 | 18.3% |
+| 2022 | 818 | 138 | 103 | 48 | 407 | 29.4% |
+| 2023 | 791 | 137 | 106 | 46 | 471 | 26.0% |
+| 2024 | 646 | 78 | 64 | 50 | 483 | 13.5% |
+| 2025 | 615 | 62 | 52 | 50 | 482 | 10.7% |
+| 2026 | 579 | 45 | 40 | 46 | 472 | 8.3% |
+| Q1 FY2027 | 130 | 1.6 | 1.7 | 92 (incl. $3.25 special) | 380 | |
+
+[Fact: Webull annual and quarterly statements; Q1 FY2027 release.] Cash and investments $92.2M at Sep 30, 2026, no debt, $121.5M of unused credit [Fact: release].
+
+## 2. Moat and industry
+
+- Owning both plants and stores gives control of design, quality and price, and a high gross margin; but the store base and plants are fixed costs, so profit swings hard with sales [Inference].
+- Furniture demand follows home sales and big-ticket spending; the FY2022-23 peak was a pandemic boom [Inference].
+- Written orders in Q1 FY2027 were roughly flat (retail -1.2%, wholesale -1.3%), and October retail orders +0.3% [Fact: release], so the fall may be slowing.
+
+## 3. Retained earnings test
+
+It keeps little: FY2021-FY2026 profit $425M, dividends ~$283M, small buybacks, so ~$148M kept, and net income fell from $60M to $40M. **Fails**, but the company already pays out almost everything, which is the right answer for a business that cannot reinvest well [Inference].
+
+## 4. Valuation (normalized over the cycle)
+
+- Normalized owner earnings $38M (unlevered): operating profit ~$55M (FY2020-26 average $79M including the boom; FY2026 $45M) × 0.75 = ~$41M, + D&A ~$15M − capex ~$13M − SBC ~$3M [Inference].
+- EV = $339M market cap − ($92M cash − $30M) = ~$277M; ~7x.
+- Growth 2%, exit 10x after 5 years, ~95% paid out → 20%/yr price **$13.56**; intrinsic $21.52 × 0.7 = $15.06. Buy price is the lower: **$13.56**.
+- Downside check: with owner earnings flat at ~$28M (today's level), intrinsic ~$16.50, 20%/yr price ~$10.63, expected return ~12%/yr at $13.34.
+
+## 5. Red flags / open questions
+
+- Profit is still falling; Q1 FY2027 adjusted EPS $0.10 vs $0.43 a year before [Fact: release]. The higher marketing spend planned for the rest of FY2027 [Fact: release] may hold margins down.
+- Special dividends reduce the cash cushion: $92M left vs $187.5M in June [Fact: release].
+- TODO: need 10-K for lease totals, stock-based pay and plant footprint.
+
+## Outcome
+
+**Watch, buy price $13.56; price $13.34 is at the buy price** (~20%/yr only if profit returns to a normal ~$55M operating level; ~12%/yr if it stays where it is). The first name in this list at its buy price, but it rests on a recovery.
