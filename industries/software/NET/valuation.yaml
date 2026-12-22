@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NET"
+name: "Cloudflare, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year (TTM EPS -$0.67); free cash flow exists only after adding back large stock pay; price ~50x sales leaves no way to value owner earnings. Reference price only."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025, Q3 2026 balance sheet, snapshot TTM EPS -$0.67; Webull close 2026-12-21"
+notes: "EPS 2022-25 -$0.59, -0.55, -0.23, -0.29; TTM -$0.67. Revenue ~2.2B in 2025 (+~30%). 2025: operating cash 603, capex 343, borrowed ~2.0B (convertible notes). Q3 2026: cash and investments 5,129, debt 4,442, equity 1,465, 358m shares. Market value ~$140B."
+
+market:
+  price: 398.0
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 358.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 4442
+  lease_liabilities: 0
+  cash: 1970
+  short_term_investments: 3159
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 975, net_income: -193, dividends: 0, buybacks_net: -10, equity_end: 624, d_and_a: 102, capex: 163, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1296, net_income: -184, dividends: 0, buybacks_net: -15, equity_end: 762, d_and_a: 136, capex: 135, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1669, net_income: -79, dividends: 0, buybacks_net: -33, equity_end: 1040, d_and_a: 128, capex: 214, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2167, net_income: -102, dividends: 0, buybacks_net: -59, equity_end: 1451, d_and_a: 190, capex: 343, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

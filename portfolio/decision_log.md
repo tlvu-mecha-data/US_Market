@@ -5468,3 +5468,6 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 - Method: unlevered owner earnings ~$0.66B, EV/OE 40x, growth 10%/8%, exit 25x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — NET — Too hard, reference buy price $84.71
+- Biggest risk: Valuation; stock pay
+- Write-up: see the company folder (Duet tech lane).
