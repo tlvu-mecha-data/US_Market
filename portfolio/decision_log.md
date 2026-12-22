@@ -5997,3 +5997,7 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Price $50.66 (Webull 2026-12-22). Sold a division in Q2 2026; remaining business has continuing GAAP operating losses TTM after recurring impairments/restructuring; AI search cutting ad traffic.
 - Revisit after a full clean year with GAAP operating margin above ~10%.
 Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.09B (TTM FCF $1,062M). EV $22.6B, 20.7x. 2026 adjusted EPS $3.10-3.14 (~+15%), ~13% of shares bought back since the Ralliant spin. Exit 17x, MOS 30%. Intrinsic $56.43. Expected ~7.3%/yr. 20-cent test not comparable (two spin-offs).
+
+## 2026-12-22 — ARM — Watch, buy price $27.67
+- Biggest risk: Valuation; RISC-V; licensee disputes
+- Write-up: see the company folder (Duet tech lane).
