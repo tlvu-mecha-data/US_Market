@@ -7999,3 +7999,7 @@ Too hard (unpredictable cash flow). Gold Fields (South Africa, Australia, Ghana,
 - Decision: **Watch**, buy price $21.06 (20%/yr price; intrinsic $42.51, 40% MOS $25.51). Price $35.65 (Dec 21 close), ~10%/yr expected if margins recover.
 - Why: auto parts is a good industry, but Advance's margin fell from ~7.5% to ~4%; Worldpac sold, stores closed; debt $3.39B vs cash $3.09B.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — GDS — Too hard (Duet)
+- GDS: Too hard (one-off profit). Profit came from gains tied to its overseas data-center stake.
+- Revisit: Two years of profit after interest without one-off gains, or a filing-based view of the DayOne stake's value.
