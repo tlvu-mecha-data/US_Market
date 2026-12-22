@@ -3084,3 +3084,9 @@ Format:
   exit 11x, MOS 40%. Webull FY2018-25, Q3 2026 8-K Ex. 99.1.
 - Review on: Q4 2026 results and 2027 guide (late Jan 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+
+## 2026-12-22 — DT (Dynatrace) — Watch, buy price $25 (Duet)
+- Price: $51.57  Buy price: $25  Intrinsic value: $36
+- Thesis: sticky observability software, revenue +17%, ~28% cash flow margin before stock pay.
+- Biggest risk: ~49x owner earnings after stock pay (~15% of revenue); strong rivals; new $1.41B debt for buybacks.
+- Write-up: industries/software/DT/research.md (Duet mid/small cap tech lane).

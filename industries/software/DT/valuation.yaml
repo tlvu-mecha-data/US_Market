@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DT"
+name: "Dynatrace, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # subscription software that watches companies' apps and cloud systems (observability); ~95%
+                           # recurring; strong rivals (Datadog, Splunk/Cisco); heavy stock pay (~15% of revenue)
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (year to March 31), quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Fiscal year ends March 31; FY2027 = year to Mar 2027. FY2025 net income lifted by a $393M deferred-tax release. Q2 FY2027: borrowed $1.41B and paid ~$419M in other financing (likely an accelerated buyback; TODO 10-Q); shares out 294.7m (Mar 2026) -> 286.3m (Sep 2026)."
+
+market:
+  price: 51.57             # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 296.0  # Q2 FY2027 diluted average 301.7m less part of the ~8m share drop not yet in the average [Inference]
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1411.2
+  lease_liabilities: 0
+  cash: 2075.6
+  short_term_investments: 56.5
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 703.5, net_income: 75.7, dividends: 0, buybacks_net: -22.2, equity_end: 1113.6, d_and_a: 61.0, capex: 14.1, sbc: , interest_expense: 12.5, other_adjustments: 0}
+  - {year: 2022, revenue: 929.4, net_income: 52.5, dividends: 0, buybacks_net: -39.3, equity_end: 1304.4, d_and_a: 56.9, capex: 17.7, sbc: , interest_expense: 8.4, other_adjustments: 0}
+  - {year: 2023, revenue: 1158.5, net_income: 108.0, dividends: 0, buybacks_net: -50.7, equity_end: 1604.9, d_and_a: 54.6, capex: 21.5, sbc: , interest_expense: 7.1, other_adjustments: 0}
+  - {year: 2024, revenue: 1430.5, net_income: 154.6, dividends: 0, buybacks_net: -50.7, equity_end: 2015.5, d_and_a: 54.9, capex: 31.7, sbc: , interest_expense: 0.9, other_adjustments: 0}
+  - {year: 2025, revenue: 1698.7, net_income: 483.7, dividends: 0, buybacks_net: 130.5, equity_end: 2621.1, d_and_a: 48.1, capex: 28.8, sbc: , interest_expense: 0.8, other_adjustments: 0}
+  - {year: 2026, revenue: 2018.4, net_income: 162.7, dividends: 0, buybacks_net: 447.8, equity_end: 2611.4, d_and_a: 24.1, capex: 32.4, sbc: , interest_expense: 0.7, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300 # UNLEVERED. Q2 FY2027 GAAP operating profit $95.6M x 4 = ~$382M (TTM $277M), after ~$320M a
+                                 # year of stock pay, x (1 - 23% tax) = ~$295M. Cross-check: TTM cash from operations $607M -
+                                 # capex $29M - stock pay ~$320M = ~$260M (helped by upfront billing) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.15               # [Inference] revenue +17% y/y in Q2 FY2027; margins still rising as stock pay falls as a share of sales
+  growth_6_10: 0.10
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85             # needs little capital; cash goes to buybacks
+  holding_years: 5
+  exit_ev_oe: 25                 # [Guess] quality software growing ~10% in year 5
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
