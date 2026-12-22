@@ -330,6 +330,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AAON](../industries/industrial_machinery/AAON/research.md) | industrial_machinery | tailwind | $89.34 | 2026-12-19 | $69.01 | **$47.15** | 89.5% above | 5.7% | 20.5% | 7.1% | EV/OE 31.5x | 2026-12-22 |
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $51.41 | 2026-12-17 | $38.72 | **$27.10** | 89.7% above | 10.1% | 15.3% | 45.8% | P/B 1.99x | 2026-12-18 |
 |  | [MCK](../industries/healthcare_services/MCK/research.md) | healthcare_services | neutral | $1,058.97 | 2026-12-18 | $873.69 | **$556.98** | 90.1% above | 6.0% | — | — | EV/OE 25.6x | 2026-12-21 |
+|  | [ALLE](../industries/building_construction/ALLE/research.md) | building_construction | neutral | $180.44 | 2026-12-21 | $143.70 | **$94.77** | 90.4% above | 6.3% | — | 13.8% | EV/OE 22.7x | 2026-12-22 |
 |  | [FND](../industries/retail/FND/research.md) | retail | neutral | $43.17 | 2026-12-21 | $42.09 | **$22.66** | 90.5% above | 4.5% | 17.2% | 1.1% | EV/OE 20.5x | 2026-12-22 |
 |  | [MFC](../industries/insurance/MFC/research.md) | insurance | neutral | $40.17 | 2026-12-22 | $30.08 | **$21.05** | 90.8% above | 6.5% | 8.2% | 1.3% | P/B 1.75x | 2026-12-22 |
 |  | [CTS](../industries/tech_hardware/CTS/research.md) | tech_hardware | neutral | $58.87 | 2026-12-22 | $52.01 | **$30.82** | 91.0% above | 3.4% | 11.9% | — | EV/OE 18.8x | 2026-12-22 |

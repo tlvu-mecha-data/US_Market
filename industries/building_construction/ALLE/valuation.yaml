@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ALLE"
+name: "Allegion plc"
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # door locks, exit devices, door closers and access control (Schlage, LCN, Von Duprin); non-residential construction and renovation; bolt-on deals; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Allegion Q3 2026 results (8-K Ex. 99.1, Oct 22, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 revenue $1,173M (+9.6%, organic +7.2%), GAAP EPS $2.59, adjusted $2.60 (+13%). 2026 guide raised: adjusted EPS $9.05-9.10 (reported $8.35-8.40), organic +5-6%, available cash flow 85-95% of adjusted net income. YTD available cash flow $539M. Buybacks $280M in 9 months; $75M acquisitions. Net debt ~$1.64B."
+
+market:
+  price: 180.44
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 86
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2032
+  lease_liabilities: 0
+  cash: 388
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2854, net_income: 402, dividends: , buybacks_net: , equity_end: , d_and_a: 83, capex: 66, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2720, net_income: 314, dividends: , buybacks_net: , equity_end: , d_and_a: 81, capex: 47, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 2867, net_income: 483, dividends: , buybacks_net: , equity_end: , d_and_a: 83, capex: 45, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 3272, net_income: 458, dividends: , buybacks_net: , equity_end: , d_and_a: 98, capex: 64, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3651, net_income: 540, dividends: , buybacks_net: , equity_end: , d_and_a: 112, capex: 84, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3772, net_income: 598, dividends: , buybacks_net: , equity_end: , d_and_a: 119, capex: 92, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4067, net_income: 644, dividends: , buybacks_net: , equity_end: , d_and_a: 133, capex: 98, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 760   # [Inference] unlevered. 2026 adjusted net income ~$9.07 × 86M ≈ $0.78B; available cash flow guide 85-95%
+                                   # ≈ $0.70B + ~$0.08B after-tax interest − ~$0.02B stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.17
+  growth_1_5: 0.07                 # [Inference] organic +5-6% (electronic locks), bolt-ons, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

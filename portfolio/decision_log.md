@@ -6628,3 +6628,4 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 - Why: leading online pet supplier with sticky repeat orders, but GAAP operating margin ~3% after stock pay; EV ~40x owner earnings.
 - Main risk: thin margins against Amazon and Walmart; new debt and an acquisition in 2026.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$760M (available cash flow ~$0.70B). EV $17.3B, 22.7x. 2026 adjusted EPS raised to $9.05-9.10, organic +5-6%. Exit 18x, MOS 30%. Intrinsic $143.70. Expected ~6.3%/yr. Fails 20-cent test narrowly (~12c).
