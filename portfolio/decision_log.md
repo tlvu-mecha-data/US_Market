@@ -6513,3 +6513,5 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 - Why: ROE ~11%, profit per share flat; 1.7x book.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+## 2026-12-22 — AZN (AstraZeneca) — Watch at $69.53 (Duet foreign lane)
+- Price $173.85; ~24x owner earnings ~$12.5bn; growing ~9%/yr; net debt ~$26bn. ~1.6%/yr.

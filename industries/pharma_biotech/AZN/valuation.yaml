@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per US-listed share (Webull counts 1,551m shares at the US price). Shares: millions.
+
+ticker: "AZN"
+name: "AstraZeneca PLC"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: low
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 income (USD), cash flow 2023-2025, Q3 2026 balance sheet; Webull snapshot market value $271.6bn on 1,551m shares (pre_close = close 2026-12-21). TODO: need annual report check of core EPS and the US listing ratio."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Alexion bought 2021, so 2020 is pre-deal. Owner earnings ~$12.5bn = net income $10.2bn plus part of the ~$4bn amortisation of bought drug rights, less capex above depreciation, plus after-tax interest [Inference]. Free cash flow only $8.7bn in 2025 because capex and working capital are rising with growth."
+
+market:
+  price: 173.85
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1562
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5076
+  long_term_debt: 26465
+  lease_liabilities: 2332
+  cash: 8166
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 86
+  non_operating_assets: 2944
+
+history:
+  - {year: 2020, revenue: 26617, net_income: 3196, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 37417, net_income: 112, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 44351, net_income: 3288, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 45811, net_income: 5955, dividends: 4481, buybacks_net: 0, equity_end: , d_and_a: 5387, capex: 3778, sbc: , interest_expense: 1081, other_adjustments: 0}
+  - {year: 2024, revenue: 54073, net_income: 7035, dividends: 4629, buybacks_net: 0, equity_end: , d_and_a: 6688, capex: 4586, sbc: , interest_expense: 1313, other_adjustments: 0}
+  - {year: 2025, revenue: 58739, net_income: 10225, dividends: 4971, buybacks_net: 481, equity_end: , d_and_a: 5733, capex: 5905, sbc: , interest_expense: 1316, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

@@ -1148,8 +1148,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-105 | ~~VLGEA~~ | retail | neutral | Duet | done | Watch: buy $32.25 vs $34.71; close | 2026-12-22 |
 | HCS-106 | ~~RHHBY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $20.79 vs $58.27 per ADR | 2026-12-22 |
 | HCS-107 | ~~NVS~~ | pharma_biotech | neutral | Duet | done | Watch: buy $59.98 vs $146.82 | 2026-12-22 |
-| HCS-108 | AZN | pharma_biotech | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: AstraZeneca (ADR) | 2026-12-22 |
-| HCS-109 | NVO | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Novo Nordisk (ADR) | 2026-12-22 |
+| HCS-108 | ~~AZN~~ | pharma_biotech | neutral | Duet | done | Watch: buy $69.53 vs $173.85 | 2026-12-22 |
+| HCS-109 | NVO | pharma_biotech | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Novo Nordisk (ADR) | 2026-12-22 |
 | HCS-110 | BUD | beverages | headwind | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Anheuser-Busch InBev (ADR) | 2026-12-22 |
 | HCS-111 | UL | food_household | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Unilever (ADR) | 2026-12-22 |
 | HCS-112 | SNY | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Sanofi (ADR) | 2026-12-22 |
