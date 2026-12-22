@@ -11565,3 +11565,5 @@ VUZI (Vuzix Corporation). Too hard: losses every year; tiny revenue. Not valued.
 - Why: Second look at a Too hard bank: 2023 pressures eased
 - Method: P/B tied to sustainable ROE (tangible)
 - Review on: next annual results (early 2027).
+## 2026-12-22 — PRPL — Too hard (Duet, mid/small consumer)
+PRPL (Purple Innovation, Inc.). Too hard: losses last year and TTM, equity below zero. Not valued. Source: Webull. Details: industries/retail/PRPL/.
