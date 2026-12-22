@@ -5932,3 +5932,11 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Method: EV/owner earnings ~$150M; EV $1.23B = 8.2x; growth 3%/2%, exit 9x, MOS 40%.
 - Review on: Q1 FY2027 results (Feb 2027), or price near $29.
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — BABA (Alibaba) — Too hard (Duet)
+
+- Price $84.72 per ADS (Webull close 2026-12-21). AI capex race (RMB50.5B capex in the Sept 2026 quarter, FCF −RMB79.1B in six months),
+  quick-commerce price war (op. income RMB142B FY2025 → RMB49.6B FY2026), ~HK$80B new shares issued, GAAP profit driven by investment
+  gains, China e-commerce revenue −5%, VIE/policy risk.
+- Reference: ~$11B owner-earnings stand-in, EV ~$152B (~14x), intrinsic ~$91, 20%-a-year price ~$50.54.
+- Revisit when capex peaks and FCF turns positive. Research: `industries/internet_platforms/BABA/`.

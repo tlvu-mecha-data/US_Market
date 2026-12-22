@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (1 ADS = 8 ordinary shares).
+
+ticker: "BABA"
+name: "Alibaba Group Holding Limited (ADS)"
+industry: "internet_platforms"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow: Alibaba is in an AI-capex race (capex RMB50.5B in the Sept 2026 quarter, free cash flow -RMB79.1B in six months) and a costly quick-commerce price war; it issued ~HK$80B of new shares in 2026 instead of buying back; AI Labs losses widened to RMB10.5B a quarter; core China e-commerce revenue fell 5%. Reported profit is dominated by investment gains (Sept quarter GAAP RMB64.5B vs non-GAAP RMB19.9B). China VIE structure and policy risk on top. On ~$11B normal owner earnings the business looks cheap, but we cannot say what it will earn or spend in 5-10 years."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end 31 Mar, RMB), quarterly to Q2 FY2027 (30 Sep 2026), balance sheet 30 Sep 2026; Sept 2026 quarter detail [Reference: FinChannel summary of the 25 Nov 2026 results]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). FY2026 (to 31 Mar 2026): revenue RMB1,023.7B, op. income RMB49.6B (FY2025: RMB142.1B), net income RMB105.9B incl. investment gains. Sept 2026 quarter: revenue RMB271.5B (+10%), non-GAAP net income RMB19.9B, GAAP RMB64.5B; China e-commerce revenue -5%; cloud revenue RMB61.0B (+53%), cloud adj. EBITA RMB8.8B; AI Labs adj. EBITA -RMB10.5B; capex RMB50.5B; FCF -RMB34.5B (6M -RMB79.1B); cash and liquid investments RMB487.9B vs borrowings ~RMB267.2B; HK$80B of new shares in the half; diluted shares 19,777M ordinary (2,472M ADS). Long-term investments RMB595.8B (incl. ~33% of Ant Group [Reference])."
+
+market:
+  price: 84.72             # USD per ADS, Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 2472
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026), RMB converted at ~7.10"
+  short_term_debt: 3275
+  long_term_debt: 34360
+  lease_liabilities: 0
+  cash: 60175              # cash and short-term investments RMB427.2B (Webull); company counts RMB487.9B of liquid investments
+  short_term_investments: 0
+  operating_cash_needed: 15000   # [Inference] merchant and customer funds, working capital
+  minority_interest: 8978
+  non_operating_assets: 58700    # long-term investments RMB595.8B (~$83.9B) at 70% of book [Inference]
+
+history:
+  - {year: 2020, revenue: 71790, net_income: 21023, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 101027, net_income: 21170, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 120150, net_income: 8727, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 122350, net_income: 10213, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 132559, net_income: 11231, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 140331, net_income: 18235, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 144179, net_income: 14916, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+# history: fiscal years to 31 Mar, RMB / 7.10 [Inference]; net income includes large investment gains and losses
+
+assumptions:
+  normalized_owner_earnings: 11000 # Non-GAAP net income ~RMB20B a quarter (~RMB80B/yr, ~$11B) as a stand-in; this is generous because
+                                   # free cash flow is deeply negative while AI capex runs. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
