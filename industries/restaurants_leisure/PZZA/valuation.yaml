@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PZZA"
+name: "Papa John's International, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "North America sales falling 8%, dividend suspended for a turnaround; ~$747M debt and negative equity on ~$85M owner earnings; no price returns 20% a year"
+risk: high                 # North America sales falling, dividend suspended, debt ~$747M with negative equity
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026, balance sheet Q3 2026, price; Q2 2026 results release (franchising.com copy of the company release, 6 Aug 2026). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Pizza delivery chain, mostly franchised. Q2 2026: North America comparable sales -8.3%, international +1.5%, adjusted EBITDA $52.7M (flat); dividend suspended from Q3 2026 to fund an 'Enterprise Transformation Plan'; company ruled out a near-term sale (news headlines). 85 company restaurants refranchised in Q4 2025. Equity negative after ~$580M of buybacks 2021-23 funded mostly with debt. Equity history not pulled (blank)."
+
+market:
+  price: 16.29             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 33.1   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 21
+  long_term_debt: 725
+  lease_liabilities: 0
+  cash: 27
+  short_term_investments: 0
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 8
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1619, net_income: 5, dividends: 39, buybacks_net: -269, equity_end: , d_and_a: 47, capex: 38, sbc: , interest_expense: 19, other_adjustments: -5}
+  - {year: 2020, revenue: 1813, net_income: 58, dividends: 43, buybacks_net: -28, equity_end: , d_and_a: 50, capex: 36, sbc: , interest_expense: 15, other_adjustments: 0}
+  - {year: 2021, revenue: 2068, net_income: 120, dividends: 47, buybacks_net: 249, equity_end: , d_and_a: 49, capex: 69, sbc: , interest_expense: 17, other_adjustments: 13}
+  - {year: 2022, revenue: 2102, net_income: 68, dividends: 55, buybacks_net: 121, equity_end: , d_and_a: 52, capex: 78, sbc: , interest_expense: 25, other_adjustments: 29}
+  - {year: 2023, revenue: 2136, net_income: 82, dividends: 58, buybacks_net: 208, equity_end: , d_and_a: 64, capex: 77, sbc: , interest_expense: 43, other_adjustments: 9}
+  - {year: 2024, revenue: 2059, net_income: 83, dividends: 61, buybacks_net: 1, equity_end: , d_and_a: 69, capex: 72, sbc: , interest_expense: 43, other_adjustments: 33}
+  - {year: 2025, revenue: 2054, net_income: 31, dividends: 61, buybacks_net: 0, equity_end: , d_and_a: 92, capex: 74, sbc: , interest_expense: 41, other_adjustments: 20}
+
+assumptions:
+  normalized_owner_earnings: 85    # UNLEVERED [Inference]. TTM operating profit ~$83M + ~$22M one-offs = ~$105M x 0.75 after tax = ~79,
+                                   # + D&A ~$85M - capex ~$74M = ~90, less a cushion (part of the capex is upkeep of technology). After stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.00                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # dividend suspended; debt paydown counts as return to owners
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

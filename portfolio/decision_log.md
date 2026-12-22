@@ -7481,3 +7481,11 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Price $16.99 (Webull 2026-12-22). Owner earnings ~$90M; EV ~$1.29B (~14x); slow growth. Expected ~4.5%/yr.
 - Main risk: dealers cutting ad spending or moving to CarGurus.
 - Write-up: industries/internet_platforms/CARS/.
+
+
+## 2026-12-22 — PZZA: Too hard
+
+- Decision: **Too hard** (leverage, turnaround). Price $16.29 (Dec 21 close); intrinsic ~$7.50; no price returns 20% a year.
+- Why: North America comparable sales -8.3% in Q2 2026; dividend suspended; debt ~$747M and negative equity after debt-funded buybacks.
+- Revisit: positive North America comps for two quarters and debt below ~3x EBITDA.
+- Plain-English doc: pending (Claude Docs daily limit).

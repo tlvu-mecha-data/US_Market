@@ -1408,8 +1408,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-82 | ~~SWBI~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $5.06 | 2026-12-22 |
 | CDS-83 | ~~RGR~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $22.23 | 2026-12-22 |
 | CDS-84 | ~~MOV~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $17.11 | 2026-12-22 |
-| CDS-85 | PZZA | restaurants_leisure | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Papa John's | 2026-12-22 |
-| CDS-86 | CSV | business_services | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Carriage Services (funeral homes) | 2026-12-22 |
+| CDS-85 | ~~PZZA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage, turnaround) | 2026-12-22 |
+| CDS-86 | CSV | business_services | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Carriage Services (funeral homes) | 2026-12-22 |
 | CDS-87 | MCFT | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: MasterCraft (ski boats) | 2026-12-22 |
 | CDS-88 | LOCO | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: El Pollo Loco | 2026-12-22 |
 
