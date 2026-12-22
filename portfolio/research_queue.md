@@ -942,8 +942,8 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-160 | ~~LMB~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $24.36 (price $57.80, ~4%/yr) | 2026-12-22 |
 | IMS-161 | ~~GLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.08 (price $43.42, ~5%/yr) | 2026-12-22 |
 | IMS-162 | ~~LTM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: airline, bankrupt 2020-22, debt and leases ~$9.2B; no deep dive | 2026-12-22 |
-| IMS-163 | EMBJ | aerospace_defense | tailwind | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Embraer (Brazil), $14.0B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-164 | SQM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Sociedad Quimica y Minera (Chile, lithium), $13.9B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-163 | ~~EMBJ~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $6.76 (price $19.72, ~-2%/yr) | 2026-12-22 |
+| IMS-164 | SQM | materials | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Sociedad Quimica y Minera (Chile, lithium), $13.9B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-165 | PAAS | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Pan American Silver (Canada), $13.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-166 | PAC | transportation | tailwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario del Pacifico (Mexico), $13.3B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-167 | CX | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Cemex (Mexico), $13.2B (Webull 2026-12-22) | 2026-12-22 |

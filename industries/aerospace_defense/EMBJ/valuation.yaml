@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions (converted from BRL at 5.73 per USD, FRED Dec 11 2026); price USD/share.
+# OE basis: [Inference] last four quarters operating profit BRL 4,318m (~$754m) x (1-0.30 tax) = ~$528m - development and other
+# capex above depreciation and amortisation ~$100m (est.; capitalised development BRL ~14.9B on the balance sheet) - stock pay
+# ~$30m = ~$400m. Eve (eVTOL subsidiary) losses are inside operating profit.
+ticker: EMBJ
+name: Embraer S.A.
+industry: aerospace_defense
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025 and 2026 quarters (BRL), Sep 2026 balance sheet, Webull price; FRED USD/BRL
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Brazilian maker of regional jets, business jets and defense
+  aircraft, plus services, and controls eVTOL maker Eve [Reference]. Lost money 2020-2022, profitable since 2023 [Fact]. Customer
+  advances are large (other current liabilities BRL 23.3B), so much of the cash is not spare [Inference].
+market:
+  price: 19.72
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 711.8
+balance_sheet:
+  short_term_debt: 119
+  long_term_debt: 2070
+  lease_liabilities: 0
+  cash: 2332
+  short_term_investments: 0
+  operating_cash_needed: 1050
+  minority_interest: 340
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: 4557, net_income: 137, dividends: 0, buybacks_net: 0, equity_end: 2700, d_and_a: 200, capex: 400, sbc: 0}
+- {year: 2024, revenue: 6182, net_income: 335, dividends: 0, buybacks_net: 0, equity_end: 2900, d_and_a: 220, capex: 450, sbc: 0}
+- {year: 2025, revenue: 7309, net_income: 341, dividends: 105, buybacks_net: 0, equity_end: 3100, d_and_a: 240, capex: 480, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.10
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
