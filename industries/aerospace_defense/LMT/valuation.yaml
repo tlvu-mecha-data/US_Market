@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LMT"
+name: "Lockheed Martin Corporation"
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # US government customer, $292B backlog; fixed-price program losses and F-35 funding gaps are the risk; MOS 25-30% -> use 30% (pension, policy)
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and quarters to Q3 2026; Lockheed Martin Q3 2026 results release (Oct 22, 2026, via Morningstar/PR Newswire); Webull close 2026-12-21. SEC EDGAR not used."
+notes: "Q3 2026: sales $20.7B (+11%), EPS $7.97 (vs $6.95), free cash flow $3.0B, backlog record $292.0B (incl. $52.5B PAC-3 MSE award). FY2026 outlook raised: sales $80.0-82.0B, EPS $30.35-30.75, free cash flow $7.8-8.0B. No buybacks in 9M 2026 (vs $2.25B in 9M 2025); dividends $2.41B. Cash $5.96B, long-term debt $20.5B (27 Sep 2026). F-35 Lot 20 costs running ahead of funding. No reach-forward losses in 9M 2026 vs $1.6B in 9M 2025. Release lists presidential executive orders among factors affecting buybacks and dividends."
+
+market:
+  price: 609.81
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 232
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 20498
+  lease_liabilities: 5000      # used here for the after-tax net pension deficit [Inference: part of $9.3B other liabilities at end-2025]
+  cash: 5960
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 59812, net_income: 6230, dividends: 2556, buybacks_net: 1200, equity_end: 3127, d_and_a: 1189, capex: 1484, sbc: , interest_expense: 653, other_adjustments: 0}
+  - {year: 2020, revenue: 65398, net_income: 6833, dividends: 2764, buybacks_net: 1100, equity_end: 6015, d_and_a: 1290, capex: 1766, sbc: , interest_expense: 591, other_adjustments: 0}
+  - {year: 2021, revenue: 67044, net_income: 6315, dividends: 2940, buybacks_net: 4087, equity_end: 10959, d_and_a: 1364, capex: 1522, sbc: , interest_expense: 304, other_adjustments: 0}
+  - {year: 2022, revenue: 65984, net_income: 5732, dividends: 3016, buybacks_net: 7900, equity_end: 9266, d_and_a: 1404, capex: 1670, sbc: , interest_expense: 737, other_adjustments: 0}
+  - {year: 2023, revenue: 67571, net_income: 6920, dividends: 3056, buybacks_net: 6000, equity_end: 6835, d_and_a: 1430, capex: 1691, sbc: , interest_expense: 980, other_adjustments: 0}
+  - {year: 2024, revenue: 71043, net_income: 5336, dividends: 3059, buybacks_net: 3700, equity_end: 6333, d_and_a: 1559, capex: 1685, sbc: , interest_expense: 1014, other_adjustments: 0}
+  - {year: 2025, revenue: 75048, net_income: 5017, dividends: 3131, buybacks_net: 3000, equity_end: 6721, d_and_a: 1687, capex: 1649, sbc: , interest_expense: 1063, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7400  # [Inference] unlevered: 2026E net income ~$7.1B (EPS ~$30.5 x 232M) + after-tax interest ~$0.85B,
+                                   # less ~$0.5B for program charges in a normal year (2024-25 had $1.6B+ of losses); 2026 FCF guide $7.8-8.0B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.16
+  growth_1_5: 0.05                 # [Inference] record backlog, 2026 sales +8%
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

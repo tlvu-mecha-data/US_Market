@@ -2926,3 +2926,7 @@ Format:
   cycle, Global Atlantic insurance leverage, GAAP retained test 3.8c, valuation relies on company earnings measure.
 - Method: EV/owner earnings = after-tax ANI ~$5.5B, net claims 0, growth 12%/8%, 25% paid out, exit 17x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027); buy below ~$78.
+
+## 2026-12-22 — LMT (Lockheed Martin) — Watch at $285.32 (Duet)
+- Price $609.81 (Webull close 2026-12-21). Record backlog $292B; FY2026 outlook EPS $30.35-30.75, FCF $7.8-8.0B (Q3 release). EPS flat 2019-25 ($21.95 → $21.49) after $1.6B+ program losses; 20c ~10c per share. No buybacks in 9M 2026; F-35 Lot 20 costs ahead of funding.
+- Owner earnings ~$7.4B unlevered; EV ~$163B = 22.0x; growth 5%/4%, exit 17x, MOS 30%: intrinsic $436.45, buy price $285.32, ~4.5%/yr from here. Research: `industries/aerospace_defense/LMT/`.
