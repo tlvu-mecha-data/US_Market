@@ -6904,3 +6904,5 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — ABEV (Ambev) — Watch at $1.90 (Duet foreign lane)
 - Price $2.62; ~10x owner earnings ~$3.5bn; net cash; currency risk (MOS 35%). ~10.6%/yr in USD if the real holds.
+## 2026-12-22 — NE — Too hard (unpredictable): offshore driller, 2020 bankruptcy, profit falling (TTM EPS $0.32 vs $2.96 in 2024)
+- No deep dive (Duet mid/small cap lane).
