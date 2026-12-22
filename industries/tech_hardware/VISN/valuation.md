@@ -14,21 +14,21 @@ Average payout (dividends + net buybacks) / net income: 0%.
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026 | — | 299 | 0 | 0 | 0 | 0 | 0 | 0 | **299** | 299 |
 
-Normalized owner earnings: **55.0** (manual override).
+Normalized owner earnings: **80.0** (manual override).
 
 ## Enterprise value now
 
 | Item | Value |
 |---|---|
 | Price (2026-12-22) | $4.65 |
-| Diluted shares (m) | 203.6 |
-| Market cap | 947 |
+| Diluted shares (m) | 200.0 |
+| Market cap | 930 |
 | + Debt and leases | 0 |
-| − Excess cash | 563 |
+| − Excess cash | 303 |
 | + Minority interest | 0 |
 | − Non-operating assets | 0 |
-| **EV** | **384** |
-| **EV/OE** | **7.0x** (OE yield 14.3%) |
+| **EV** | **627** |
+| **EV/OE** | **7.8x** (OE yield 12.8%) |
 
 ## Assumptions
 
@@ -41,19 +41,19 @@ Normalized owner earnings: **55.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $6.46 |
-| After 40% margin of safety | $3.88 |
-| Highest price for 20% a year | $4.41 |
-| **Buy price** | **$3.88** |
-| Price now | $4.65: price is 20.0% above the buy price |
-| Expected return at today's price | 16.0% |
+| Intrinsic value per share | $6.98 |
+| After 40% margin of safety | $4.19 |
+| Highest price for 20% a year | $3.94 |
+| **Buy price** | **$3.94** |
+| Price now | $4.65: price is 17.9% above the buy price |
+| Expected return at today's price | 12.8% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 2x | 5x | 8x | 11x | 14x |
 |---|---|---|---|---|---|
-| -2% | $3.57 | $3.87 | $4.16 | $4.46 | $4.75 |
-| 0% | $3.63 | $3.95 | $4.28 | $4.61 | $4.93 |
-| 2% | $3.69 | $4.05 | $4.41 | $4.77 | $5.13 |
-| 4% | $3.75 | $4.14 | $4.54 | $4.94 | $5.33 |
-| 6% | $3.81 | $4.25 | $4.68 | $5.12 | $5.56 |
+| -2% | $2.71 | $3.15 | $3.59 | $4.02 | $4.46 |
+| 0% | $2.79 | $3.28 | $3.76 | $4.24 | $4.72 |
+| 2% | $2.88 | $3.41 | $3.94 | $4.48 | $5.01 |
+| 4% | $2.97 | $3.56 | $4.14 | $4.73 | $5.32 |
+| 6% | $3.07 | $3.71 | $4.36 | $5.00 | $5.65 |

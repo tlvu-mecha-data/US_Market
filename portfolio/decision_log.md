@@ -11368,3 +11368,7 @@ CPS (Cooper-Standard Holdings Inc.). Too hard: car-seal maker with net losses in
 
 ## 2026-12-22 — CLAR — Too hard (Duet, mid/small consumer)
 CLAR (Clarus Corporation). Too hard: outdoor gear maker with operating losses every year 2023-2025 and $38-51M a year of write-downs. Not valued. Source: Webull. Details: industries/restaurants_leisure/CLAR/.
+## 2026-12-22 — VISN (Vistance) — Watch, buy price $3.94 (Duet)
+- Price $4.65 (Webull 2026-12-22). Second look (corrected with the Q3 2026 release): RUCKUS also sold, Aurora is the business; $1.50 paid Nov 6; buy $3.94. Expected ~13%/yr.
+- Main risk: cable operators delaying orders again, or the share count being higher than used.
+- Write-up: industries/tech_hardware/VISN/.
