@@ -5198,3 +5198,8 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 - Review on: Q4 2026 results (late Feb 2027).
 ## 2026-12-22 — SAM (Boston Beer) — Watch at $90.86 (Duet mid/small lane)
 - Price $212.26 (close 2026-12-21); about −3%/yr. No debt, buybacks, but sales shrinking, $221m Q1 2026 charge, fails 20c. EV ~19x owner earnings ~$100m.
+
+## 2026-12-22 — DGII (Digi International) — Watch, buy price $25.83 (Duet)
+- Price $61.13 (Webull 2026-12-22). Owner earnings ~$92M unlevered (acquired amortization added back) [Inference]; EV ~$2.46B = ~27x. Growth 8%/5%, exit 16x, MOS 30%: intrinsic $44, ~0%/yr expected.
+- ROE ~6%; 20-cent test passes (32 cents). Main risk: growth bought with acquisitions; hardware cycles.
+- Write-up: `industries/tech_hardware/DGII/`.
