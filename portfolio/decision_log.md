@@ -11814,3 +11814,7 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 ## 2026-12-22 — DSP — second look, stays Too hard (Duet)
 
 - Viant Technology: GAAP operating profit about zero TTM ($12.7M, -$4.0M, -$3.9M, $1.9M in Q4 2025-Q3 2026, ~$7M on ~$413M revenue), and most of the equity sits with the founders' operating units (Up-C structure). No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — RBBN — second look, stays Too hard (Duet)
+
+- Ribbon Communications: GAAP operating loss TTM ($9.3M, -$31.7M, -$12.2M, $5.6M; ~-$29M), and interest of ~$11M a quarter. Last year's profit was a tax benefit. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
