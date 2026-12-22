@@ -1,2 +1,3 @@
 # NEXN reading log
 - 2026-12-22: Webull annual statements and cash flow FY2022-2025, quarters Q4 2025-Q3 2026 and the Q3 2026 balance sheet; snapshot $10.17. Buy $8.28, ~14%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (Mar 4, 2026; same figures as the 20-F): revenue $364.8M, GAAP operating profit $32.4M after $18.0M stock pay, D&A $63.1M, operating cash flow $110.1M, capex and capitalised software $29.7M, $20M paid into the V (VIDAA) stake; cash $133.3M, no bank debt ($50M revolver undrawn); diluted shares 61.1M for FY2025, 57.9M at Q3 2026 after $101.7M of 2025 buybacks (used). Both owner-earnings cross-checks in the write-up still hold. Buy price $8.28 held.

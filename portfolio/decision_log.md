@@ -10673,3 +10673,6 @@ Checked book value (common only), full-cycle ROE, credit losses, unrealized bond
 - None is at or below its buy price after the check.
 ## 2026-12-22 — TUYA — annual-report check (Duet)
 - Checked against the FY2025 annual results (Mar 3, 2026; same figures as the 20-F): revenue $321.8M, first GAAP operating profit $11.5M after $22.3M stock pay, net income $57.9M mostly from interest on cash, operating cash flow $81.0M; cash, deposits and treasuries ~$1.02B, no interest-bearing debt; diluted shares 613.8M (615.8M used). Owner earnings use the higher TTM operating profit (~$34M) as 2026 improved, with interest left out; most of the value is the cash. Buy price $1.40 held.
+
+## 2026-12-22 — NEXN — annual-report check (Duet)
+- Checked against the FY2025 annual results (Mar 4, 2026; same figures as the 20-F): revenue $364.8M, GAAP operating profit $32.4M after $18.0M stock pay, D&A $63.1M, operating cash flow $110.1M, capex and capitalised software $29.7M, $20M paid into the V (VIDAA) stake; cash $133.3M, no bank debt ($50M revolver undrawn); diluted shares 61.1M for FY2025, 57.9M at Q3 2026 after $101.7M of 2025 buybacks (used). Both owner-earnings cross-checks in the write-up still hold. Buy price $8.28 held.
