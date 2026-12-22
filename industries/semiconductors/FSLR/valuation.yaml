@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FSLR"
+name: "First Solar, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $17.28; Webull close 2026-12-21"
+notes: "EPS 2018-25 $1.36, -1.09, 3.73, 4.38, -0.41, 7.74, 12.02, 14.21; TTM $17.28. Capex 2023-25: 1,387, 1,526, 870 (new US factories). 2025 operating cash 2,057. No dividends or buybacks. Q3 2026: cash 1,624, debt 144, long-term receivables 1,698 (likely tax credits sold, TODO), equity 10,881, 107.5m shares. 52-week range $135-321."
+
+market:
+  price: 153.15
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 107.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 111
+  long_term_debt: 33
+  lease_liabilities: 0
+  cash: 1576
+  short_term_investments: 48
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2924, net_income: 469, dividends: 0, buybacks_net: 0, equity_end: 5970, d_and_a: 260, capex: 540, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2613, net_income: -44, dividends: 0, buybacks_net: 0, equity_end: 5836, d_and_a: 270, capex: 904, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3319, net_income: 831, dividends: 0, buybacks_net: 0, equity_end: 6691, d_and_a: 308, capex: 1387, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4206, net_income: 1292, dividends: 0, buybacks_net: 0, equity_end: 7973, d_and_a: 423, capex: 1526, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5219, net_income: 1528, dividends: 0, buybacks_net: 0, equity_end: 9528, d_and_a: 529, capex: 870, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.0
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

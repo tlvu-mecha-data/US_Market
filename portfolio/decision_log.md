@@ -5268,3 +5268,6 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 - Write-up: `industries/software/BLKB/`.
 ## 2026-12-22 — ANIP (ANI Pharmaceuticals) — Watch at $52.83 (Duet mid/small lane)
 - Price $76.60 (close 2026-12-21); ~12%/yr on our numbers. Cortrophin Gel drives profit; EV ~11x owner earnings ~$170m; debt $607m, cash $436m. Main risk: one drug's pricing.
+## 2026-12-22 — FSLR — Watch, buy price $100.09
+- Biggest risk: US policy on solar credits and tariffs
+- Write-up: see the company folder (Duet tech lane).
