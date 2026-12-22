@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 246 + 6 one-offs = 252; 2023-25 average ~285. Use ~265 x (1-0.25) = ~199
+# - ~12 stock pay = ~190. Capex (234 in 2025, 237 in 2024, new Arkansas plant) is far above depreciation (~63); maintenance set to
+# depreciation.
+ticker: TREX
+name: Trex Company, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Largest maker of wood-alternative composite decking and railing, made
+  largely from recycled plastic film and sawdust, sold through home-improvement stores and lumber dealers [Reference]. Building a
+  second large plant in Arkansas [Reference]. Q3 2026 debt 170 (revolver), cash 3.
+market:
+  price: 48.55
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 101.8
+balance_sheet:
+  short_term_debt: 170
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 3
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 881, net_income: 176, dividends: 0, buybacks_net: 43, equity_end: 610, d_and_a: 18, capex: 173, sbc: 0}
+- {year: 2021, revenue: 1197, net_income: 209, dividends: 0, buybacks_net: 81, equity_end: 730, d_and_a: 36, capex: 159, sbc: 0}
+- {year: 2022, revenue: 1106, net_income: 185, dividends: 0, buybacks_net: 397, equity_end: 530, d_and_a: 44, capex: 176, sbc: 0}
+- {year: 2023, revenue: 1095, net_income: 204, dividends: 0, buybacks_net: 17, equity_end: 720, d_and_a: 50, capex: 166, sbc: 0}
+- {year: 2024, revenue: 1151, net_income: 238, dividends: 0, buybacks_net: 105, equity_end: 850, d_and_a: 55, capex: 237, sbc: 0}
+- {year: 2025, revenue: 1174, net_income: 190, dividends: 0, buybacks_net: 53, equity_end: 990, d_and_a: 63, capex: 234, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 190
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

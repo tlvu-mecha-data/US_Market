@@ -5189,3 +5189,10 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 ## 2026-12-22 — MTCH — Watch, buy price $13.77
 - Biggest risk: Tinder paying users falling; app store fees
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — TREX (Trex) — Watch at $21.71 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $21.71 (intrinsic $31.02 less 30%). Price $48.55 (2026-12-19); ~2.0%/yr expected.
+- Why: leading composite-decking brand, ROE ~31%, little debt; but sales and profit flat since 2021, 20c fails (4c) during a big
+  plant build, ~27x owner earnings.
+- Method: EV/owner earnings ~$190M; EV $5.1B = 26.9x; growth 6%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (late Feb 2027).
