@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PCOR"
+name: "Procore Technologies, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year (-$101M in 2025) with heavy stock pay; free cash flow ($213M in 2025) is roughly offset by stock-based compensation, so owner earnings are near zero; value rests on long-run margins we cannot estimate in a reasonable range"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Q3 2026 balance sheet (USD); NYSE close 2026-12-21"
+notes: "Revenue ($m) 2021-25: 515, 720, 950, 1,152, 1,323; net loss -265, -287, -190, -106, -101. 2025: operating cash 300, capex 87, non-cash items 237 (mostly stock pay, TODO exact), buybacks 91. Sep 2026: cash and investments 614, debt 928 (new in 2026, TODO terms), goodwill 1,255 and intangibles 546 (acquisitions), equity 1,085; 149.5m shares. 52-week range $38.03-82.95."
+
+market:
+  price: 74.56
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 150
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 928
+  lease_liabilities: 0
+  cash: 540
+  short_term_investments: 74
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 515, net_income: -265, dividends: 0, buybacks_net: -718, equity_end: , d_and_a: 36, capex: 28, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 720, net_income: -287, dividends: 0, buybacks_net: -44, equity_end: , d_and_a: 63, capex: 49, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 950, net_income: -190, dividends: 0, buybacks_net: -43, equity_end: , d_and_a: 72, capex: 53, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1152, net_income: -106, dividends: 0, buybacks_net: -40, equity_end: , d_and_a: 90, capex: 72, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1323, net_income: -101, dividends: 0, buybacks_net: 91, equity_end: , d_and_a: 111, capex: 87, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

@@ -7171,3 +7171,6 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Value sits mostly in joint ventures with debt we can't see; Manhattan office outlook too uncertain. Write-up: industries/real_estate/SLG/.
 ## 2026-12-22 — RDY (Dr. Reddy's) — Watch at $4.06 (Duet foreign lane)
 - Price $14.61; ~37x owner earnings ~$0.33bn after the Revlimid windfall ended; roughly net cash. ~-8%/yr.
+## 2026-12-22 — PCOR — Too hard (ref buy $22.85 vs $74.56)
+- Biggest risk: construction cycle, dilution
+- Write-up: see the company folder (Duet tech lane).
