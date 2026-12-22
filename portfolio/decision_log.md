@@ -8100,3 +8100,6 @@ Too hard (regulation / policy). Ecopetrol: Colombian state ~88.5%; government ha
 - Decision: **Watch**, buy price $10.28 (20%/yr price; intrinsic $28.85, 40% MOS $17.31). Price $11.76 (Dec 21 close), ~17%/yr expected.
 - Why: Brazil's largest medical school group, 33% operating margin, passes retained earnings test (~24c); Brazil currency, rates and regulation risk.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — CWT — Watch $15.83 vs $47.41; ~5%/yr; ROE ~8%; 20c ~5c (fails); EPS swings with California rate timing
+- Biggest risk: California rate decisions; ~1.6x book
+- Write-up: see the company folder (Duet mid/small cap lane).

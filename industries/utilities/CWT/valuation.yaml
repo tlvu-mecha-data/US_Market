@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: CWT
+name: California Water Service Group (Watermark Utilities)
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated water utility, mostly California, plus Washington, New Mexico,
+  Hawaii and Texas; queue lists it as Watermark Utilities [Reference]. EPS swings with the timing of California rate decisions
+  (2023 $0.91, 2024 $3.25 with catch-up, 2025 $2.15) [Fact]. Q3 2026 debt 1,647, equity 1,904.
+market:
+  price: 47.41
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 62.9
+balance_sheet:
+  short_term_debt: 175
+  long_term_debt: 1472
+  lease_liabilities: 0
+  cash: 45
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 3
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 791, net_income: 101, dividends: 48, buybacks_net: 0, equity_end: 1250, d_and_a: 109, capex: 0, sbc: 0}
+- {year: 2022, revenue: 846, net_income: 96, dividends: 54, buybacks_net: 0, equity_end: 1400, d_and_a: 115, capex: 0, sbc: 0}
+- {year: 2023, revenue: 795, net_income: 52, dividends: 59, buybacks_net: 0, equity_end: 1450, d_and_a: 121, capex: 0, sbc: 0}
+- {year: 2024, revenue: 1037, net_income: 191, dividends: 66, buybacks_net: 0, equity_end: 1620, d_and_a: 132, capex: 0, sbc: 0}
+- {year: 2025, revenue: 1000, net_income: 128, dividends: 72, buybacks_net: 0, equity_end: 1780, d_and_a: 144, capex: 0, sbc: 0}
+financial:
+  bvps: 30.28               # [Fact] equity $1,904m at 30 Sep 2026 / 62.88m shares (Webull)
+  sustainable_roe: 0.085    # [Inference] 2023-25 average EPS ~$2.10 on book; allowed ROE ~10% [Reference]
+  retention: 0.48           # [Fact] dividend $1.20 a year vs normal EPS ~$2.30
+  eps_normalized: 2.30      # [Inference] 2023-25 average $2.10; TTM $2.24
+  growth_1_5: 0.055
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.4              # [Inference] trades at ~1.57x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated water)
