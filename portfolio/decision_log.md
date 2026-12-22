@@ -11432,3 +11432,7 @@ CATO (The Cato Corporation). Too hard: operating losses every year FY2024-2026 (
 
 ## 2026-12-22 — SRI — Too hard (Duet, mid/small consumer)
 SRI (Stoneridge, Inc.). Too hard: losses last year and TTM; car and truck electronics with thin margins. Not valued. Source: Webull. Details: industries/autos/SRI/.
+## 2026-12-22 — YEXT (Yext) — Watch, buy price $2.30 (Duet)
+- Price $7.27 (Webull 2026-12-22). Second look: flat listings software at ~20x owner earnings (was Too hard). Expected ~-3%/yr.
+- Main risk: AI search making listings management less needed.
+- Write-up: industries/it_services/YEXT/.

@@ -1,0 +1,53 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "YEXT"
+name: "Yext, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # keeps company listings and reviews accurate across search, maps and AI answers; revenue flat; AI search may help or hurt
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 FY2026-Q3 FY2027 (years end Jan 31), Q3 FY2027 balance sheet and FY2025-FY2026 cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier for flat revenue and a short profit record). Revenue ~$443M TTM (quarters $112M, $108M, $111M, $112M; flat). GAAP operating profit (stock pay kept as a cost) $6.0M, $5.6M, $17.6M, $16.0M, TTM ~$45M after ~$8.5M of charges. Cash from operations $50M (FY2025), $56M (FY2026); capex ~$2-3M. Debt $148M (borrowed in FY2026), cash $83M, equity only $47M after buybacks. Diluted shares 128.7M (Q4 FY2026) -> 102.3M (Q3 FY2027)."
+
+market:
+  price: 7.27             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 102.3   # diluted average Q3 FY2027
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 148
+  lease_liabilities: 0
+  cash: 83.4
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: , net_income: -27.9, dividends: 0, buybacks_net: 13, d_and_a: 19, capex: 2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: , net_income: 37.9, dividends: 0, buybacks_net: 62, d_and_a: 27, capex: 3, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 42  # UNLEVERED. Operating profit ~$54M a year before ~$8.5M of charges (Q2-Q3 FY2027 run-rate ~$67M) with stock pay as a cost; use ~$53M x (1 - 21% tax) = ~$42M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02               # [Inference] flat revenue; margins improving
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 
