@@ -5779,3 +5779,10 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 ## 2026-12-22 — OKTA — Watch, buy price $37.86
 - Biggest risk: Microsoft bundling; slowing growth
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — NOV (NOV Inc.) — Watch at $6.72 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $6.72 (20%-a-year price; intrinsic $14.95 mid-cycle). Price $17.64 (2026-12-19); ~1.5%/yr expected.
+- Why: drilling rigs, equipment and parts; trades near book but earns little through the cycle (margin -2% to 10%), $2.5B loss in
+  2020; retained test fails.
+- Method: mid-cycle EV/owner earnings ~$500M; EV ~$7.3B = ~14.6x; growth 3%, exit 10x, MOS 40%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
