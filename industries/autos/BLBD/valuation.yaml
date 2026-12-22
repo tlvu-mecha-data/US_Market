@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BLBD"
+name: "Blue Bird Corporation"
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # largest US school bus maker (diesel, propane, gas and electric buses) [Reference]; demand depends on school district
+                           # budgets and federal clean-bus grants; few customers buy through dealers [Inference]
+tailwind: neutral          # old bus fleets need replacing vs. weaker school budgets and fewer electric-bus grants [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end ~1 Oct); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal year ends ~1 Oct (FY2026 = year to 3 Oct 2026, reported Dec 2). FY2026 net income $294M includes ~$130M of other income, very likely a gain from taking full control of the Micro Bird joint venture (goodwill $19M -> $262M, the equity investment went to zero, intangibles $42M -> $173M) [Inference]. Debt $114M; cash $167M. Stock fell from a 52-week high of $83.39 to $36.70; it dropped ~23% on 3 Dec 2026 after FY2027 sales guidance of $1.75-1.85B (flat) came in below forecasts [Reference: Benzinga via Webull news]."
+
+market:
+  price: 36.70             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 33.0   # 31.3M shares outstanding; Q4 FY2026 diluted 35.5M [check: may include shares for Micro Bird]
+
+balance_sheet:
+  period: "FY2026 year end (3 Oct 2026)"
+  short_term_debt: 1
+  long_term_debt: 113
+  lease_liabilities: 0
+  cash: 167
+  short_term_investments: 0
+  operating_cash_needed: 75   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 879, net_income: 12, dividends: 0, buybacks_net: -1, equity_end: -53, d_and_a: 14, capex: 19, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2021, revenue: 684, net_income: 0, dividends: 0, buybacks_net: -1, equity_end: -33, d_and_a: 13, capex: 12, sbc: , interest_expense: 10, other_adjustments: 1}
+  - {year: 2022, revenue: 801, net_income: -46, dividends: 0, buybacks_net: -74, equity_end: 1, d_and_a: 14, capex: 6, sbc: , interest_expense: 15, other_adjustments: 1}
+  - {year: 2023, revenue: 1133, net_income: 24, dividends: 0, buybacks_net: -1, equity_end: 40, d_and_a: 16, capex: 9, sbc: , interest_expense: 17, other_adjustments: 8}
+  - {year: 2024, revenue: 1347, net_income: 106, dividends: 0, buybacks_net: 7, equity_end: 160, d_and_a: 15, capex: 15, sbc: , interest_expense: 6, other_adjustments: 5}
+  - {year: 2025, revenue: 1480, net_income: 128, dividends: 0, buybacks_net: 45, equity_end: 255, d_and_a: 16, capex: 23, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2026, revenue: 1806, net_income: 294, dividends: 0, buybacks_net: 44, equity_end: 682, d_and_a: 25, capex: 32, sbc: , interest_expense: 2, other_adjustments: -130}
+
+assumptions:
+  normalized_owner_earnings: 150   # UNLEVERED [Inference]. FY2026 profit before the ~$130M one-off gain ~$165M after tax (Q4 $49M); normal
+                                   # ~$155M across the cycle + D&A ~$25M - capex ~$32M. Interest is tiny.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] bus replacement cycle and Micro Bird (Canada) added; margins may fall from peak
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # no dividend; buybacks and debt paydown
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

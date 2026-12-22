@@ -5924,3 +5924,11 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Price $12.94 (Webull 2026-12-22). Owner earnings ~$300M; EV ~$4.9B (~16x); $2.56B debt; fair value ~$8. Expected ~2%/yr.
 - 20%-a-year formula goes below zero because of debt; buy price set at the 35% margin-of-safety price. Main risk: school budgets/AI with high debt.
 - Write-up: industries/media_entertainment/MH/.
+
+## 2026-12-22 — BLBD (Blue Bird) — Watch at $28.69 (Duet)
+
+- Decision: Watch. Buy price $28.69 (20%-a-year price; intrinsic $59.79 less 40% is $35.87). Price $36.70 (2026-12-21); ~13.4%/yr expected.
+- Why: ~8x owner earnings after a strong turnaround, little debt; but FY2027 sales guide flat, stock fell ~23% on 3 Dec, record margins, grant risk.
+- Method: EV/owner earnings ~$150M; EV $1.23B = 8.2x; growth 3%/2%, exit 9x, MOS 40%.
+- Review on: Q1 FY2027 results (Feb 2027), or price near $29.
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
