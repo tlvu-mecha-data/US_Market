@@ -6497,3 +6497,7 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — NVS (Novartis) — Watch at $59.98 (Duet foreign lane)
 - Price $146.82; ~20x owner earnings ~$16bn; growing again after spin-offs; net debt ~$39bn. ~2.3%/yr.
+## 2026-12-22 — IA (Innovative Solutions and Support) — Watch, buy price $10.14 (Duet)
+- Price $27.71 (Webull 2026-12-22). Owner earnings ~$24M; EV ~$0.55B (~23x). Expected ~0%/yr.
+- Cockpit electronics; ~29% margin. Main risk: losing a big program in a tiny company.
+- Write-up: industries/it_services/IA/.
