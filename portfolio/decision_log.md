@@ -5158,3 +5158,5 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 - Price $55.69 (Webull close 2026-12-19). Owner earnings ~$490m before interest, EV/OE ~20.9x. Expected ~5.4%/yr.
 - Cash flow per share +10%/yr 2016-25 with few new shares; GAAP ROE 9-15%. Good business, full price.
 - Main risk: warehouse oversupply and slower trade. Write-up: industries/real_estate/FR/.
+## 2026-12-22 — LGND (Ligand) — Watch at $36.27 (Duet mid/small lane)
+- Price $289.00 (close 2026-12-21); about −13%/yr. Royalty holder with ~$65-80m of real operating profit against EV ~$6.3B (~79x); $1.13B convertible notes.

@@ -1034,8 +1034,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-59 | ~~COCO~~ | beverages | neutral | Duet | done | Watch: buy $24.19 vs $55.22; margin swings | 2026-12-22 |
 | HCS-60 | ~~AMRX~~ | pharma_biotech | neutral | Duet | done | Watch: buy $1.97 vs $21.84; $3.2B debt | 2026-12-22 |
 | HCS-61 | ~~SPB~~ | food_household | headwind | Duet | done | Watch: buy $25.70 vs $69.34; shrinking sales | 2026-12-22 |
-| HCS-62 | LGND | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Ligand Pharmaceuticals Inc, pharma and biotech, public float $1.6B | 2026-12-22 |
-| HCS-63 | SAM | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Boston Beer Co Inc, beverages, public float $1.6B | 2026-12-22 |
+| HCS-62 | ~~LGND~~ | pharma_biotech | neutral | Duet | done | Watch: buy $36.27 vs $289.00; ~79x owner earnings | 2026-12-22 |
+| HCS-63 | SAM | beverages | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Boston Beer Co Inc, beverages, public float $1.6B | 2026-12-22 |
 | HCS-64 | VITL | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Vital Farms, Inc., packaged food, public float $1.4B | 2026-12-22 |
 | HCS-65 | HRMY | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Harmony Biosciences Holdings, Inc., pharma and biotech, public float $1.3B | 2026-12-22 |
 | HCS-66 | TPB | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Turning Point Brands, Inc., tobacco, public float $1.3B | 2026-12-22 |
