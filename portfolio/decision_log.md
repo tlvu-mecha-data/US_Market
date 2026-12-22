@@ -8221,3 +8221,6 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 - Price $86.22 (Webull 2026-12-22). Owner earnings ~$90M; EV ~$1.39B (~15x) after $2.94B net cash; equity investments at zero. Expected ~10%/yr.
 - Main risk: very thin operating margins, and cash that may be partly held in China.
 - Write-up: industries/it_services/JOYY/.
+## 2026-12-22 — OR — Watch $12.40 vs $34.45; ~31x owner earnings at a lower gold price; ~2%/yr
+- Biggest risk: gold price falling from near a record
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).

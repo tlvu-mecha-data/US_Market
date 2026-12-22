@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] last four quarters operating profit ~293 before a 7.6 gain, taken down to ~260 because gold is near a
+# record (royalty income follows the gold price) x (1-0.17 tax) = ~216 - stock pay ~8 = ~205. Depletion of royalties is kept as
+# a cost, as new royalties must be bought to replace them.
+ticker: OR
+name: OR Royalties Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2022-2025, 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Canadian gold royalty and streaming company (formerly
+  Osisko Gold Royalties); Canadian Malartic royalty is the largest asset [Reference]. Losses in 2022-23 came from the former mining
+  arm Osisko Development and write-downs [Fact/Inference]. Holds ~204 of shares in other companies (treated as non-operating).
+market:
+  price: 34.45
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 187.5
+balance_sheet:
+  short_term_debt: 1
+  long_term_debt: 228
+  lease_liabilities: 3
+  cash: 77
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 204
+history:
+- {year: 2024, revenue: 191, net_income: 16, dividends: 33, buybacks_net: 0, equity_end: 1250, d_and_a: 45, capex: 60, sbc: 0}
+- {year: 2025, revenue: 277, net_income: 206, dividends: 31, buybacks_net: 0, equity_end: 1420, d_and_a: 50, capex: 60, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 205
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
