@@ -1,2 +1,3 @@
 # TRAK reading log
 - 2026-12-22: Webull annual statements FY2023-FY2026 (June years), quarters to Sep 2026 and the Sep 2026 balance sheet; snapshot $5.365. Buy $3.83, ~11%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2026 annual results (Sept 28, 2026; same figures as the 10-K): revenue $23.3M, operating profit $7.84M after $0.44M stock pay, operating cash flow $8.2M, capitalised software $1.0M; cash $27.3M plus $3.5M of equity securities, no bank debt (notes and leases $0.3M, Series B preferred counted as debt); diluted shares 19.0M, 18.8M used after $1.8M of buybacks. Owner earnings $5.9M (operating profit ~$7.6M x 0.78) match. Buy price $3.83 held.
