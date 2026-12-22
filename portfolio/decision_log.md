@@ -6294,3 +6294,10 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 ## 2026-12-22 — YEXT (Yext) — Too hard (Duet)
 - Price $7.31 (Webull 2026-12-22). Flat revenue (~$445M); GAAP-profitable only since FY2026, ~10% margin after stock pay; buyback funded partly with $148M debt.
 - Revisit after two full years of GAAP operating margin above ~12%.
+
+## 2026-12-22 — MLR (Miller Industries): Watch at $25.67
+
+- Decision: **Watch**, buy price $25.67 (20%/yr price on cycle-average owner earnings ~$35M; intrinsic $44.86, 30% MOS $31.40). Price $42.11 (Dec 21 close), ~5.9%/yr expected.
+- Why: tow-truck body leader with almost no debt, but thin margins, ROE ~11% average, fails the 20-cent retained test; sales fell 37% in 2025.
+- Main risk: distributor destocking and chassis supply swings.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

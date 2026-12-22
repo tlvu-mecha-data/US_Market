@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MLR"
+name: "Miller Industries, Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # world's largest maker of tow truck bodies and car carriers (Century, Vulcan, Holmes) sold through
+                           # distributors [Reference]; cyclical and tied to truck chassis supply; almost no debt
+tailwind: neutral          # [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Cyclical: sales jumped to $1.26B in 2024 when truck chassis supply caught up, then fell to $790M in 2025 as distributors cut stock (Webull figures; cause [Inference]). Valued on operating profit averaged over 2019-2025. Debt repaid from $65M (2024) to $3.5M (Sep 2026)."
+
+market:
+  price: 42.11             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 11.5   # Q3 2026 diluted average 11.49M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2.5
+  long_term_debt: 1.0
+  lease_liabilities: 0
+  cash: 60
+  short_term_investments: 0
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 818, net_income: 39, dividends: 8, buybacks_net: 0, equity_end: 258, d_and_a: 9, capex: 17, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2020, revenue: 651, net_income: 30, dividends: 8, buybacks_net: 0, equity_end: 282, d_and_a: 10, capex: 18, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 717, net_income: 16, dividends: 8, buybacks_net: 0, equity_end: 285, d_and_a: 11, capex: 9, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2022, revenue: 848, net_income: 20, dividends: 8, buybacks_net: 0, equity_end: 293, d_and_a: 12, capex: 29, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2023, revenue: 1153, net_income: 58, dividends: 8, buybacks_net: 0, equity_end: 348, d_and_a: 13, capex: 12, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2024, revenue: 1258, net_income: 63, dividends: 9, buybacks_net: 3, equity_end: 401, d_and_a: 14, capex: 15, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2025, revenue: 790, net_income: 23, dividends: 9, buybacks_net: 6, equity_end: 421, d_and_a: 15, capex: 14, sbc: , interest_expense: 0, other_adjustments: 3}
+
+assumptions:
+  normalized_owner_earnings: 35    # UNLEVERED [Inference]. Operating profit averaged 2019-2025 ~$48M (range $24-84M; TTM $26M) x 0.77
+                                   # = ~$37M + D&A ~$15M - capex ~$15M - SBC ~$2M [Inference, not shown separately].
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03                 # [Inference]
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # dividend $0.84/yr (~2%) plus small buybacks; rest kept as cash
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
