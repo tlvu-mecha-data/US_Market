@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CMPR"
+name: "Cimpress plc"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Vistaprint and other custom printing businesses (cards, signs, labels, packaging, promo items);
+                           # ~6% GAAP operating margin; $1.7B debt; negative equity from years of buybacks
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (June years), cash flow FY2024-FY2026, quarters Q2 FY2026-Q1 FY2027 and Q1 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Fiscal year ends June 30. Revenue grew from $2.89B to $3.74B over four years; operating profit ~$225-250M in the last three years. Capex plus capitalized software (~$195M in FY2026) runs above D&A ($152M). Minority owners' equity ($98M) treated as a claim ahead of shareholders."
+
+market:
+  price: 51.71             # Webull 2026-12-22 (52-week range $48.00-$106.58)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 25.0   # FY2026 diluted average 25.3; 24.6 shares out at Q1 FY2027
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 62.6
+  long_term_debt: 1637.6
+  lease_liabilities: 0
+  cash: 120.1
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 98.2
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2887.6, net_income: -54.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3079.6, net_income: -186.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3291.9, net_income: 173.7, dividends: 0, buybacks_net: 154.9, d_and_a: 151.8, capex: 113.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3403.1, net_income: 15.0, dividends: 0, buybacks_net: 76.4, d_and_a: 141.1, capex: 153.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 3736.6, net_income: 95.9, dividends: 0, buybacks_net: 47.4, d_and_a: 151.8, capex: 167.3, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 172 # UNLEVERED. Operating profit ~$240M + ~$20M acquired amortization - ~$30M capex/software above
+                                 # D&A = ~$230M x 0.75 ≈ $172M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04               # [Inference] revenue grew ~6.5% a year FY2022-FY2026, partly currency
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # buybacks and debt paydown
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override: 17.65     # debt makes the 20% formula negative; set to the margin-of-safety price ($27.16 x 0.65)

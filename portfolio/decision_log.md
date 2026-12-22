@@ -7428,3 +7428,7 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — CPK — Watch $46.26 vs $130.94; 1.87x book at ~9.5% ROE; ~4.5%/yr; 20c ~13c (fails)
 - Biggest risk: price; debt refinancing; rate approvals
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — CMPR (Cimpress) — Watch, buy price $17.65 (margin-of-safety price; debt makes the 20% formula negative) (Duet)
+- Price $51.71 (Webull 2026-12-22). Owner earnings ~$172M; EV ~$3.1B (~18x); buy price set to the MOS price. Expected ~-1.4%/yr.
+- Main risk: $1.7B of debt on a ~6% margin if small-business spending slows.
+- Write-up: industries/media_entertainment/CMPR/.
