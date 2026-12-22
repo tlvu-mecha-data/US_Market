@@ -1068,8 +1068,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M116 | ~~CXM~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M117 | ~~SBGI~~ | media_entertainment | see industry | Duet | done | Too hard: leverage | 2026-12-22 |
 | M118 | ~~GDYN~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M119 | CRSR | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 31.0); Corsair Gaming, Inc., $1.27B | 2026-12-22 |
-| M120 | CMPR | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.3); CIMPRESS plc, $1.27B | 2026-12-22 |
+| M119 | ~~CRSR~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M120 | CMPR | media_entertainment | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.3); CIMPRESS plc, $1.27B | 2026-12-22 |
 | M121 | VYX | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 12.1); NCR Voyix Corp, $1.12B | 2026-12-22 |
 | M122 | ~~ICHR~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M123 | EVC | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 36.1); ENTRAVISION COMMUNICATIONS CORP, $1.01B | 2026-12-22 |

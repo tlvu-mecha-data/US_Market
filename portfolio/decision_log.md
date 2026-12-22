@@ -7404,3 +7404,6 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $62.39 (Webull close 2026-12-19), TTM EPS $3.26 (19.1x), 4.0% yield. EV ~$3.0bn is ~20x owner earnings (~$150m after tax, inferred). Expected ~5.2%/yr.
 - Capital-light real-assets manager that pays out nearly all profit; EPS grew ~4%/yr 2016-25.
 - Main risk: outflows from active funds and REIT bear markets. Write-up: industries/asset_managers_brokers/CNS/.
+## 2026-12-22 — CRSR — Too hard (Duet)
+- CRSR: Too hard. ~3% GAAP margin, losses in two of five years, ~31x earnings.
+- Revisit: Two years of GAAP operating margin above ~8% through a full gaming cycle.
