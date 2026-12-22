@@ -1164,6 +1164,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RDY](../industries/pharma_biotech/RDY/research.md) | pharma_biotech | tailwind | $14.61 | 2026-12-21 | $8.01 | **$4.06** | 259.9% above | -8.1% | — | 13.0% | EV/OE 36.5x | 2026-12-22 |
 |  | [AMGN](../industries/pharma_biotech/AMGN/research.md) | pharma_biotech | neutral | $475.54 | 2026-12-18 | $273.91 | **$132.00** | 260.3% above | -3.4% | 108.1% | — | EV/OE 24.5x | 2026-12-21 |
 |  | [ESAB](../industries/industrial_machinery/ESAB/research.md) | industrial_machinery | neutral | $76.99 | 2026-12-19 | $53.64 | **$21.31** | 261.3% above | 3.6% | 12.9% | -1.0% | EV/OE 20.7x | 2026-12-22 |
+|  | [HASI](../industries/energy/HASI/research.md) | energy | tailwind | $36.69 | 2026-12-21 | $15.60 | **$10.14** | 261.8% above | -3.5% | 8.0% | 17.2% | P/B 1.79x | 2026-12-22 |
 |  | [PFE](../industries/pharma_biotech/PFE/research.md) | pharma_biotech | neutral | $26.11 | 2026-12-21 | $20.25 | **$7.20** | 262.6% above | -0.4% | 19.1% | -5.3% | EV/OE 13.3x | 2026-12-22 |
 |  | [SWX](../industries/utilities/SWX/research.md) | utilities | neutral | $81.73 | 2026-12-19 | $29.90 | **$22.43** | 264.5% above | 3.9% | 4.7% | — | P/B 1.44x | 2026-12-22 |
 |  | [IQV](../industries/life_science_tools/IQV/research.md) | life_science_tools | neutral | $268.91 | 2026-12-18 | $164.62 | **$73.76** | 264.6% above | 0.6% | 20.5% | 153.6% | EV/OE 24.7x | 2026-12-21 |

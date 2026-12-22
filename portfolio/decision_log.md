@@ -8855,3 +8855,6 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 
 ## 2026-12-22 — TNC — Watch, buy price $38.76 (Duet)
 - Price $71.82 (Dec 19 close), ~8%/yr if profit returns to normal. Profit fell from $110M (2023) to $44M (2025), TTM EPS $1.35; debt $359M; fails 20c. Details: `industries/industrial_machinery/TNC/`.
+
+## 2026-12-22 — HASI — Watch, buy price $10.14 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+HASI (HA Sustainable Infrastructure, clean-energy project finance). Valued as a lender: buy $10.14 vs $36.69 (Dec 21 close), expected ~-3.5%/yr. ~1.8x book ($20.50) for ~8.5% GAAP ROE. Dividend $2.10 vs GAAP EPS $1.34 (2025); shares +70% since 2020; debt $5.07B vs equity $2.66B. Lean pass on Webull only. High risk, MOS 35%.

@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# HASI (formerly Hannon Armstrong) lends to and invests in clean-energy projects, funded ~2x by debt, so it is valued like a lender.
+ticker: "HASI"
+name: "HA Sustainable Infrastructure Capital, Inc."
+industry: "energy"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: high                 # debt ~1.9x equity; profit relies on equity-method (HLBV) accounting of project stakes; dividend above GAAP profit; MOS 35%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025 and the 2026-12-22 snapshot (book value per share). No 10-K read this pass."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass, US $1-5B). Shares 74m (2020) -> 128m (2025), +70%: growth funded by new stock and debt. Dividend $2.10 (2025) vs GAAP EPS $1.34; dividend is set off 'distributable earnings' (non-GAAP), not read this pass."
+
+market:
+  price: 36.69
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 138
+
+history:
+  - {year: 2020, revenue: 187, net_income: 82, dividends: , buybacks_net: , equity_end: 1203, d_and_a: , capex: }
+  - {year: 2021, revenue: 213, net_income: 127, dividends: , buybacks_net: , equity_end: 1545, d_and_a: , capex: }
+  - {year: 2022, revenue: 240, net_income: 42, dividends: , buybacks_net: , equity_end: 1629, d_and_a: , capex: }
+  - {year: 2023, revenue: 320, net_income: 149, dividends: , buybacks_net: , equity_end: 2092, d_and_a: , capex: }
+  - {year: 2024, revenue: 384, net_income: 200, dividends: , buybacks_net: , equity_end: 2337, d_and_a: , capex: }
+  - {year: 2025, revenue: 401, net_income: 185, dividends: , buybacks_net: , equity_end: 2575, d_and_a: , capex: }
+
+financial:
+  bvps: 20.50               # [Fact-based] Webull snapshot book value per share (latest quarter), 2026-12-22
+  sustainable_roe: 0.085    # [Inference] GAAP ROE on start equity 7.9-10.5% in 2021, 2023-25; 2.7% in 2022
+  retention: 0.0            # [Fact-based] dividend is above GAAP profit every year; growth comes from new shares
+  eps_normalized: 1.60      # [Inference] 2021-25 GAAP EPS $0.47-1.52, TTM $1.01; ~8.5% of book
+  growth_1_5: 0.02          # [Inference] per-share growth small: new shares are sold to fund growth
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  exit_pb: 1.1              # [Inference] for a ~8-9% ROE lender
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35
