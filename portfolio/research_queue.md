@@ -431,7 +431,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91q | ~~DKNG~~ | restaurants_leisure | see industry | Duet | done | Too hard (no proven earnings) | 2026-12-22 |
 | 91r | ~~XPEV~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 91s | ~~AS~~ | apparel_luxury | see industry | Duet | done | Watch $12.67 (price $30.50) | 2026-12-22 |
-| 91t | ARMK | restaurants_leisure | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (over ~$15B), no deep dive yet; Aramark food and facilities services, ~$15.9B (Duet consumer lane, part 3) | 2026-12-22 |
+| 91t | ~~ARMK~~ | restaurants_leisure | see industry | Duet | done | Watch $8.41 (price $60.52) | 2026-12-22 |
 | 91u | MGA | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (over ~$15B), no deep dive yet; Magna International auto parts, ~$15.6B (Duet consumer lane, part 3) | 2026-12-22 |
 | IM-01 | ~~BA~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard (reference 20%/yr price $50.13 vs $161.18 12-21, ~1%/yr). Losses 2019-2024 and 9M 2026; 2025 profit only from ~$9.7B asset-sale gain; debt $45.9B vs cash $20.7B; output set by FAA, 777X 2027. Research in industries/aerospace_defense/BA | 2026-12-22 |
 | IM-02 | ~~HON~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard (agrees with 2026-12-18 industry study), reference buy price $95.05 (intrinsic $136; price $229.60 12-21, 28.1x EV/OE ~$2.9B, ~2.9%/yr). Now an automation company after the Solstice (2025) and Aerospace (2026) spin-offs; Q3 organic +7%, backlog ~$19B; whole-company profit flat 2019-25, fails 20c. Research in industries/industrial_machinery/HON | 2026-12-22 |

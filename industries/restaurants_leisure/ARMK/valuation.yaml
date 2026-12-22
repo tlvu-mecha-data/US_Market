@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ARMK"
+name: "Aramark"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # contract food service: thin margins, long client contracts, $5.2B debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end ~1 Oct), balance sheets FY2021-FY2026, cash flow FY2022-26. No 10-K read in this lean pass (TODO: segment margins US vs International, client retention, acquisition intangibles amortization, SBC). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). FY2026 (to 2 Oct 2026): revenue $20.09B, op. income $917M, net income $434M, D&A $534M, capex $488M, interest paid $306M, dividends $126M. Revenue $12.1B (FY2021) -> $20.1B. FY2023 net income includes Vestis (uniforms) spun off in Sept 2023. Debt $5.23B, cash $688M. Diluted shares 268M."
+
+market:
+  price: 60.52             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 268
+
+balance_sheet:
+  period: "FY2026 year-end (2 Oct 2026)"
+  short_term_debt: 33
+  long_term_debt: 5198
+  lease_liabilities: 0
+  cash: 688
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 73
+  non_operating_assets: 102      # LT investments $170M at 60%
+
+history:
+  - {year: 2021, revenue: 12096, net_income: -91, dividends: 112, buybacks_net: , equity_end: 2723, d_and_a: 551, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 13687, net_income: 194, dividends: 113, buybacks_net: -43, equity_end: 3030, d_and_a: 398, capex: 312, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 16083, net_income: 674, dividends: 115, buybacks_net: -46, equity_end: 3713, d_and_a: 410, capex: 384, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 17401, net_income: 263, dividends: 100, buybacks_net: -37, equity_end: 3039, d_and_a: 436, capex: 427, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 18506, net_income: 326, dividends: 111, buybacks_net: 127, equity_end: 3148, d_and_a: 476, capex: 489, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 20090, net_income: 434, dividends: 126, buybacks_net: 41, equity_end: 3492, d_and_a: 534, capex: 488, sbc: , interest_expense: 0, other_adjustments: 0}
+# FY2023 net income includes Vestis before the spin-off; FY2024 equity fell after it.
+
+assumptions:
+  normalized_owner_earnings: 720   # UNLEVERED: net income $434M + D&A $534M - capex $488M (~$480M) + after-tax interest ~$240M. GAAP deducts SBC. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -6691,3 +6691,7 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 - Why: ROE ~6%, price needs returns to triple; 2.9x above buy price.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — ARMK (Aramark): Watch at $8.41
+- Price $60.52 (Dec 21 close), ~33x levered owner earnings; negative expected return. Medium risk, MOS 30%. ROE ~12%.
+- Unlevered owner earnings ~$720M; debt $5.23B. Duet consumer lane (row 91t).
