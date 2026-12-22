@@ -7227,3 +7227,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Why: operating profit $898M (FY2022) to ~$240M TTM; ~$2.0B buybacks funded with debt; debt $3.28B vs equity $116M; interest ~$214M a year.
 - Would look again: debt below ~$1.5B or operating profit back above ~$600M.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — SMMT (Summit Therapeutics) — Too hard (Duet)
+- Decision: Too hard (one unapproved drug, no sales). What-if intrinsic ~$36 vs $22.51 (Dec 21 close).
+- Why: binary approval risk; loses ~$1.1B a year; $630M cash.
+- Review on: FDA decision on ivonescimab.
