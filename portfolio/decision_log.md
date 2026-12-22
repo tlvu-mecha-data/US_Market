@@ -7798,3 +7798,7 @@ Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner e
 - Decision: **Watch**, buy price $36.63 (20%/yr price; intrinsic $67.11, 35% MOS $43.62). Price $57.83 (Dec 21 close), ~8%/yr expected.
 - Why: debt-free furniture maker; margins up to ~9% after the 2020-21 restructuring; ~$64M buyback in FY2026; Q1 FY2027 margin fell to 6%; tariff exposure (Mexico, Asia).
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — VEON (VEON) — Watch, buy price $4.21 (Duet)
+- Price $75.71 (Webull 2026-12-22). Owner earnings ~$780M; EV ~$9.0B (~11.5x); frontier-market risk. Expected ~0.6%/yr.
+- Main risk: currency falls in Pakistan, Ukraine and Kazakhstan, and the war in Ukraine.
+- Write-up: industries/telecom_cable/VEON/.
