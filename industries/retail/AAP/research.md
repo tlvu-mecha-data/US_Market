@@ -34,3 +34,7 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 **Watch, buy price $21.06.** A good industry and a cheap price on recovered margins, but the turnaround is early and margins are about half of 2021.
 
 Revisit if: operating margin before one-offs back above ~6%, or price near $21-25.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 2026 results (Nov 5 2026, 12 weeks to Oct 10 2026): sales $2,012M (comparable -1.2%), GAAP operating income $47M, adjusted $91M (adjustments are restructuring, accelerated depreciation and impairments, not stock pay); year to date: GAAP operating income $218M, adjusted $302M, D&A $188M, stock pay $29M, operating cash flow $311M, capex $202M, free cash flow $109M, no buybacks; cash $3,085M, debt $3,388M, operating lease liabilities ~$2.2B (rent inside operating profit); diluted shares 60.9M. FY2026 guide: adjusted operating margin 4.0-4.3%, free cash flow ~$150M, capex ~$300M, ~$105M pre-tax interest income.
+- Starting figure: operating profit before one-off charges (~$350M, in line with the guide's ~4.15% of ~$8.6B sales), so stock pay is inside and the ~$105M of interest earned on the cash is not double counted. Restructuring has now run for two years; if part of it keeps recurring the $240M is generous. **Buy price holds at $21.06.**
