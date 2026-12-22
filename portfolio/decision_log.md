@@ -6038,3 +6038,7 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 ## 2026-12-22 — SPOT — Watch, buy price $328.44
 - Biggest risk: Label terms; price rises driving users away
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — RDVT (Red Violet) — Watch, buy price $29.01 (Duet)
+- Price $71.41 (Webull 2026-12-22). Owner earnings ~$16M; EV ~$0.97B (~60x); no debt. Expected ~0%/yr.
+- Revenue +~20%/yr, margin rising. Main risk: privacy rules or losing data sources.
+- Write-up: industries/software/RDVT/.
