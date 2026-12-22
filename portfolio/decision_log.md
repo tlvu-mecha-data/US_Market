@@ -6058,3 +6058,10 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Method: EV/owner earnings ~$65M unlevered (growth capex excluded); EV $1.19B = 18.3x; growth 10%/7%, exit 14x, MOS 35%.
 - Review on: Q4 2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — MFG (Mizuho Financial Group (ADR)) — Watch at $4.00 (Duet)
+
+- Decision: Watch. Buy price $4.00. Price $9.255; ~-0.1%/yr expected.
+- Why: Japan's #3 bank; US GAAP losses FY2022-23, 2021 system failures; P/B 1.56x
+- Method: P/B-ROE per ADR, book $5.93, normal ROE 10% (EPS ~$0.59), growth 4%, exit 1.0x, MOS 30%
+- Review on: next annual results (early 2027).
