@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CMI"
+name: "Cummins Inc."
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # truck engines are cyclical; 2026 margin a record on data-center generator demand; Accelera (hydrogen/electric) still loses money; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Cummins Q3 2026 results release (8-K Ex. 99.1, Nov 5, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $9.44B (+13%), EBITDA $1.79B (record 18.9%), GAAP EPS $8.25 incl. $0.54 tax benefit. Power Systems sales $2.3B (+15%), EBITDA 25.4%. 2026 guide: revenue ~+10%, EBITDA ~18.2% excl. fuel-cell charges ($199M Q1 charge on selling low-pressure fuel cell unit). YTD op. cash $3.21B, capex $741M, buybacks $827M, dividends $854M; dividend raised to $2.20/qtr. 2024 net income includes Atmus split-off gain."
+
+market:
+  price: 440.11
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 137
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 885
+  long_term_debt: 6634
+  lease_liabilities: 0
+  cash: 3571
+  short_term_investments: 614
+  operating_cash_needed: 1000
+  minority_interest: 1015
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 23571, net_income: 2260, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 19811, net_income: 1789, dividends: 782, buybacks_net: 553, equity_end: , d_and_a: 673, capex: 575, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 24021, net_income: 2131, dividends: 809, buybacks_net: 1346, equity_end: , d_and_a: 662, capex: 786, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 28074, net_income: 2151, dividends: 855, buybacks_net: 374, equity_end: , d_and_a: 784, capex: 916, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 34065, net_income: 735, dividends: 921, buybacks_net: 0, equity_end: , d_and_a: 1024, capex: 1213, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 34102, net_income: 3946, dividends: 969, buybacks_net: 0, equity_end: , d_and_a: 1065, capex: 1208, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 33670, net_income: 2843, dividends: 1055, buybacks_net: , equity_end: , d_and_a: 1105, capex: 1235, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3800  # [Inference] unlevered. 2026 run-rate: revenue ~$37B x 18.2% EBITDA = $6.7B, less D&A ~$1.15B,
+                                   # tax 23%, minority ~$0.12B = ~$4.05B to Cummins + ~$0.23B after-tax interest = ~$4.3B at a record
+                                   # margin. Normalized at ~16.5% EBITDA margin = ~$3.8B. Capex ~D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.23
+  growth_1_5: 0.07                 # [Inference] data-center generators, engine recovery, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

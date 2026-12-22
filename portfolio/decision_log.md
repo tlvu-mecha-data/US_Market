@@ -4422,3 +4422,4 @@ Format:
 - Price $21.36 (Webull 2026-12-22). Owner earnings ~$1.0B unlevered (op profit + acquired amortization + special charges, after tax; checks with FCF) [Inference]; EV ~$10.3B = ~10x. Growth −1%/1%, exit 9x, MOS 40% (high risk): intrinsic $22, ~6%/yr expected.
 - Main risk: shrinking revenue carrying ~$5.8B debt (~2.9x cash profit).
 - Write-up: `industries/software/OTEX/`.
+Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unlevered at a normal ~16.5% EBITDA margin (2026 record ~18.2% gives ~$4.3B); EV ~$65.6B = 17.3x. Growth 7%/5%, exit 16x, MOS 30%. Expected ~10.5%/yr. 20-cent test borderline (~18c on EPS; market value passes). Risks: truck cycle, data-center generator wave, Accelera losses, emissions history.

@@ -102,6 +102,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DHI](../industries/homebuilders/DHI/research.md) | homebuilders | neutral | $128.23 | 2026-12-21 | $157.93 | **$85.77** | 49.5% above | 10.0% | 21.5% | -6.1% | EV/OE 11.6x | 2026-12-21 |
 |  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $103.72 | 2026-12-21 | $101.64 | **$68.94** | 50.4% above | 8.1% | 21.9% | 39.9% | EV/OE 20.5x | 2026-12-21 |
 |  | [SDHC](../industries/homebuilders/SDHC/research.md) | homebuilders | neutral | $6.88 | 2026-12-21 | $11.11 | **$4.56** | 50.9% above | 11.5% | — | -23.4% | EV/OE 10.0x | 2026-12-22 |
+|  | [CMI](../industries/industrial_machinery/CMI/research.md) | industrial_machinery | tailwind | $440.11 | 2026-12-21 | $475.64 | **$290.80** | 51.3% above | 10.5% | — | 25.4% | EV/OE 17.3x | 2026-12-22 |
 |  | [RGA](../industries/insurance/RGA/research.md) | insurance | neutral | $246.37 | 2026-12-19 | $258.48 | **$162.43** | 51.7% above | 10.0% | 8.6% | 29.3% | P/B 1.38x | 2026-12-22 |
 |  | [LAUR](../industries/business_services/LAUR/research.md) | business_services | neutral | $34.17 | 2026-12-21 | $39.34 | **$22.51** | 51.8% above | 9.3% | 17.8% | — | EV/OE 15.0x | 2026-12-22 |
 |  | [WRB](../industries/insurance/WRB/research.md) | insurance | neutral | $72.69 | 2026-12-22 | $67.98 | **$47.88** | 51.8% above | 9.7% | 20.4% | 28.6% | P/B 2.81x | 2026-12-22 |
