@@ -5340,3 +5340,7 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 ## 2026-12-22 — SHOP — Watch, buy price $39.45
 - Biggest risk: Price assumes years of fast growth
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — VNO (Vornado Realty Trust) — Too hard (Duet)
+- Price $37.48 (Webull close 2026-12-19), TTM EPS -$0.28, book $31.27/share. Paper EV/owner earnings ~25x.
+- Owner earnings hinge on Manhattan office demand, Penn District lease-up and the 350 Park tower; too wide a range. Write-up: industries/real_estate/VNO/.

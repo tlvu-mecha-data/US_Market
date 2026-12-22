@@ -926,8 +926,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-42 | ~~AXS~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $71.24 (~11.9%/yr at $99.12) | 2026-12-22 |
 | FM-43 | ~~STAG~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.04 (~5.6%/yr at $36.66) | 2026-12-22 |
 | FM-44 | ~~COLB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.37 (~10.1%/yr at $25.51) | 2026-12-22 |
-| FM-45 | VNO | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Vornado, NYC office REIT, 7.0B | 2026-12-22 |
-| FM-46 | VCTR | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Victory Capital, asset manager, 7.0B | 2026-12-22 |
+| FM-45 | ~~VNO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (Manhattan office transition and big developments; paper EV/OE ~25x) | 2026-12-22 |
+| FM-46 | VCTR | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Victory Capital, asset manager, 7.0B | 2026-12-22 |
 | FM-47 | HR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Healthcare Realty, medical office REIT, 6.8B | 2026-12-22 |
 | FM-48 | WAL | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Western Alliance, regional bank, 6.8B | 2026-12-22 |
 | FM-49 | BOKF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BOK Financial, Oklahoma bank, 6.7B | 2026-12-22 |
