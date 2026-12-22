@@ -1313,8 +1313,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M187 | ~~XZO~~ | software | see industry | Duet | done | Watch, buy $10.84 vs $14.01 (~11%/yr) | 2026-12-22 |
 | M188 | ~~DLX~~ | media_entertainment | see industry | Duet | done | Watch, buy $3.34 vs $21.55 (~0%/yr) | 2026-12-22 |
 | M189 | ~~GDRX~~ | internet_platforms | see industry | Duet | done | Too hard (accounting restatement), buy $1.88 vs $2.09 (—) | 2026-12-22 |
-| M190 | LYTS | tech_hardware | see industry | Duet | in progress | US small company under $1B, profitable on Webull TTM; no deep dive yet; LSI INDUSTRIES INC, $0.51B | 2026-12-22 |
-| M191 | EBF | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ENNIS, INC., $0.47B | 2026-12-22 |
+| M190 | ~~LYTS~~ | tech_hardware | see industry | Duet | done | Watch, buy $2.65 vs $13.55 (~1%/yr) | 2026-12-22 |
+| M191 | EBF | media_entertainment | see industry | Duet | in progress | US small company under $1B, profitable on Webull TTM; no deep dive yet; ENNIS, INC., $0.47B | 2026-12-22 |
 | M192 | ACCO | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ACCO BRANDS Corp, $0.44B | 2026-12-22 |
 | M193 | QUAD | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; Quad/Graphics, Inc., $0.35B | 2026-12-22 |
 | M194 | MKTW | software | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; MARKETWISE, INC., $0.31B | 2026-12-22 |

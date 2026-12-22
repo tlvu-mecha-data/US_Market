@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "LYTS"
+name: "LSI Industries Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # commercial lighting and digital/printed displays for gas stations, grocers, restaurants and
+                           # retailers; growth by acquisitions
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (June years), quarters to Sep 2026 and Sep 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B). Revenue $497M (FY2023), $470M, $573M, $689M (FY2026), ~$758M TTM after a large acquisition in early 2026 [Inference: revenue and debt jumped in the Jun 2026 quarter]. GAAP operating profit ~$36-38M a year, ~$42M TTM (~5.5%). Debt $240M vs cash $13M; intangibles $245M and goodwill $170M. Dividend $0.20 a year."
+
+market:
+  price: 13.55             # Webull 2026-12-22 (52-week range $13.12-$27.20)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 37.9
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 10.0
+  long_term_debt: 230.2
+  lease_liabilities: 0
+  cash: 12.8
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 497.0, net_income: 25.8, dividends: 6.0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 469.6, net_income: 25.0, dividends: 6.0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 573.4, net_income: 24.4, dividends: 6.2, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 689.4, net_income: 22.6, dividends: 6.7, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 46  # UNLEVERED. TTM operating profit ~$42M + ~$20M acquired amortization [Guess] ≈ $62M
+                                 # × (1 − 26% tax) ≈ $46M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.05               # [Inference]
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

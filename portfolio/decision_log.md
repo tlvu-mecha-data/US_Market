@@ -8554,3 +8554,7 @@ Viper Energy (Permian mineral and royalty interests, Diamondback-controlled). Bu
 - Plain-English doc: pending (Claude Docs daily limit).
 ## 2026-12-22 — SUN — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Sunoco LP (fuel distribution in the US and, since the Parkland deal, Canada and the Caribbean; terminals and pipelines). Too hard on the same grounds as Energy Transfer, which controls it: ET's general-partner stake and incentive distribution rights take a large share of profit (2026 quarters: $252M, $154M, $214M of $644M, $283M, $499M, Webull 'net income adjustments'); units 85m (2023) to ~205m incl. exchangeable units after the Parkland deal; debt $13.2B plus $1.5B preferred (Sep 2026); K-1 partnership. Hard to tell what the common units will earn after the GP's cut. Price $66.46 (Dec 21 close), ~$13.7B.
+## 2026-12-22 — LYTS (LSI) — Watch, buy price $2.65 (Duet)
+- Price $13.55 (Webull 2026-12-22). Owner earnings ~$46M; EV ~$0.75B (~16x). Expected ~1%/yr.
+- Main risk: thin margins and new debt from buying companies.
+- Write-up: industries/tech_hardware/LYTS/.
