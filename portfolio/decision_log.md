@@ -8646,3 +8646,7 @@ JBT Marel (food processing machinery, parts and service; JBT bought Marel in Jan
 
 ## 2026-12-22 — KALU — Watch, buy price $13.06 (Duet)
 - Price $107.60 (Dec 19 close), ~-1%/yr. Mid-cycle firm owner earnings ~$135M vs EV ~$2.7B; losses 2021-22; debt $1.04B; 2026 profit lifted by metal timing. Details: `industries/materials/KALU/`.
+## 2026-12-22 — ESP (Espey) — Watch, buy price $26.93 (Duet)
+- Price $41.55 (Webull 2026-12-22). Owner earnings ~$8.3M; EV ~$0.10B (~12x). Expected ~7%/yr.
+- Main risk: lumpy defense orders at a very small company.
+- Write-up: industries/tech_hardware/ESP/.
