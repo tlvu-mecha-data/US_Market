@@ -618,8 +618,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T78 | ~~NTES~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch (close), buy price $94.90 (intrinsic $158.17; ADR close $107.09, ~9x OE ~$4.9B after ~$26B net cash, ~19.6%/yr, needs ~11% fall). Chinese online games; ~30% net margins; 20c passes (56c); China, VIE and game-rule risk; high risk, 40% MOS. Claude Doc pending. `industries/media_entertainment/NTES/` | 2026-12-22 |
 | T79 | ~~ASX~~ | semiconductors | see industry | Duet | done | Biggest chip packager; AI capex boom; cyclical, debt rising | 2026-12-22 |
 | T80 | ~~INFY~~ | it_services | see industry | Duet | done | Indian IT services; no debt, pays out most profit; AI risk to billable hours | 2026-12-22 |
-| T81 | NOK | tech_hardware | see industry | Duet | in progress | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Nokia Oyj (ADR) (tech lane claims it) | 2026-12-22 |
-| T82 | STM | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; STMicroelectronics N.V. (tech lane claims it) | 2026-12-22 |
+| T81 | ~~NOK~~ | tech_hardware | see industry | Duet | done | Telecom gear + patents; net cash; profit flat-to-down since 2021 | 2026-12-22 |
+| T82 | STM | semiconductors | see industry | Duet | in progress | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; STMicroelectronics N.V. (tech lane claims it) | 2026-12-22 |
 | T83 | ERIC | tech_hardware | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Ericsson (ADR) (tech lane claims it) | 2026-12-22 |
 | T84 | UMC | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; United Microelectronics (ADR) (tech lane claims it) | 2026-12-22 |
 | T85 | NBIS | software | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Nebius Group N.V. (tech lane claims it) | 2026-12-22 |

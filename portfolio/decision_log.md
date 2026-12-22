@@ -6234,3 +6234,6 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
 - Why: $7.76B debt (~4x); FY2027 adjusted EPS $1.40-1.50 vs ~$2.8 in FY2023; $2.93B write-downs; fails 20c test.
 - Method: unlevered owner earnings ~$950M, EV/OE 15x, growth -1% then 1.5%, exit 10x, MOS 40%.
 - Review on: Q2 FY2027 results (Jan 2027).
+## 2026-12-22 — NOK — Watch $3.45 vs $8.37; fails 20c (-20c); ~26x owner earnings
+- Biggest risk: telecom capex cuts, AI hopes priced in
+- Write-up: see the company folder (Duet tech lane).

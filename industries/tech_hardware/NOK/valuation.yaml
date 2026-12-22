@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NOK"
+name: "Nokia Oyj"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in EUR, converted at ~1.17 USD per EUR, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); ADR close 2026-12-21 (1 ADS = 1 share)"
+notes: "Net income (EUR m) 2021-25: 1,645, 4,259 (incl. tax asset recognition), 679, 1,284, 660; net margin 3-7% outside 2022. 2025 (EUR m): operating cash 2,071, capex 606, D&A 1,119, dividends 759. Sep 2026 (EUR m): cash and short investments 5,006, long-term investments 1,858, debt 3,374 incl leases, equity 21,333; 5,659m shares. ADR 52-week range $5.95-17.30."
+
+market:
+  price: 8.37
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 5659
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from EUR at 1.17"
+  short_term_debt: 901
+  long_term_debt: 2182
+  lease_liabilities: 865
+  cash: 4737
+  short_term_investments: 1120
+  operating_cash_needed: 1000
+  minority_interest: 113
+  non_operating_assets: 2174
+
+history:
+  - {year: 2021, revenue: 26329, net_income: 1929, dividends: 11, buybacks_net: 0, equity_end: 20329, d_and_a: 1281, capex: 655, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 27853, net_income: 4995, dividends: 413, buybacks_net: 351, equity_end: 25107, d_and_a: 1334, capex: 703, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 25220, net_income: 796, dividends: 727, buybacks_net: 351, equity_end: 24135, d_and_a: 1272, capex: 763, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 22624, net_income: 1506, dividends: 846, buybacks_net: 796, equity_end: 24289, d_and_a: 1186, capex: 552, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 23614, net_income: 774, dividends: 888, buybacks_net: -275, equity_end: 24520, d_and_a: 1309, capex: 709, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
