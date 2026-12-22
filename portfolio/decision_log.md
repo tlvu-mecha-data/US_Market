@@ -5885,3 +5885,10 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 ## 2026-12-22 — SNAP — Too hard, reference buy price $3.56
 - Biggest risk: Ad competition; stock pay
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CRI (Carter's) — Watch at $18.27 (Duet)
+
+- Decision: Watch. Buy price $18.27 (20%-a-year price; intrinsic $40.05 less 35% is $26.03). Price $33.49 (2026-12-21); ~6.8%/yr expected.
+- Why: ~9x owner earnings, cash nearly covers debt; but sales and profit shrinking (net income $264M 2019 -> $92M 2025), dividend cut.
+- Method: EV/owner earnings ~$155M unlevered; EV $1.43B = 9.3x; growth 0%/1%, exit 8x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
