@@ -5471,3 +5471,10 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 ## 2026-12-22 — NET — Too hard, reference buy price $84.71
 - Biggest risk: Valuation; stock pay
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — PHIN (PHINIA) — Watch at $22.55 (Duet)
+
+- Decision: Watch. Buy price $22.55 (20%-a-year price; intrinsic $48.63 less 40% is $29.18). Price $69.64 (2026-12-21); ~1%/yr expected.
+- Why: steady cash and buybacks (shares 47M -> 36M); but engine parts shrink with electric cars, debt rose to $1.09B, retained test fails.
+- Method: EV/owner earnings ~$250M unlevered; EV $3.38B = 13.5x; growth 1%/0%, exit 9x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

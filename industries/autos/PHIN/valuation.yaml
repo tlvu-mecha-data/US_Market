@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PHIN"
+name: "PHINIA Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # fuel injection systems for petrol/diesel engines and starters/alternators; ~40% aftermarket (Delphi, Delco Remy brands)
+                           # [Reference]; spun off from BorgWarner July 2023 (ex-Delphi Technologies)
+tailwind: negative         # long-term shift to electric cars shrinks the engine parts market; hybrids and aftermarket slow the decline [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. 2021-22 figures are carve-out financials from BorgWarner. Debt $1.09B; cash $436M. Tax rate jumps around (58% in 2024, 4% in Q3 2026). Unusual charges each year (spin costs, restructuring: $92M 2023, $59M 2024, $69M 2025). Shares 47.0M at spin -> 36.0M."
+
+market:
+  price: 69.64             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 37.0   # Q3 2026 diluted 37.1M; 36.0M total shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 124
+  long_term_debt: 969
+  lease_liabilities: 0
+  cash: 436
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Inference] ~4% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 3227, net_income: 152, dividends: 0, buybacks_net: 0, equity_end: 1712, d_and_a: 204, capex: 146, sbc: , interest_expense: 27, other_adjustments: 62}
+  - {year: 2022, revenue: 3348, net_income: 262, dividends: 0, buybacks_net: 0, equity_end: 1643, d_and_a: 170, capex: 107, sbc: , interest_expense: 3, other_adjustments: 42}
+  - {year: 2023, revenue: 3500, net_income: 102, dividends: 23, buybacks_net: 24, equity_end: 1887, d_and_a: 171, capex: 150, sbc: , interest_expense: 33, other_adjustments: 92}
+  - {year: 2024, revenue: 3403, net_income: 79, dividends: 44, buybacks_net: 212, equity_end: 1574, d_and_a: 160, capex: 105, sbc: , interest_expense: 72, other_adjustments: 59}
+  - {year: 2025, revenue: 3445, net_income: 130, dividends: 42, buybacks_net: 202, equity_end: 1587, d_and_a: 157, capex: 124, sbc: , interest_expense: 52, other_adjustments: 69}
+
+assumptions:
+  normalized_owner_earnings: 250   # UNLEVERED [Inference]. Normal net income ~$190M (TTM $189M; 2025 before charges ~$175M) + after-tax interest
+                                   # ~$45M + ~$15M of D&A above capex (part is amortization of acquired intangibles), less recurring restructuring.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.01                 # [Inference] engine parts slowly shrinking; aftermarket and new uses (aerospace, gensets) growing
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # dividend ~$1.20/yr plus buybacks
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

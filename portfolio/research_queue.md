@@ -1115,8 +1115,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-38 | ~~GPI~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $89.85 vs $262.55 (~9.4%/yr) | 2026-12-22 |
 | CDS-39 | ~~OSW~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $13.11 vs $30.99 (~1.6%/yr) | 2026-12-22 |
 | CDS-40 | ~~SHAK~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $29.75 vs $65.96 (~2%/yr) | 2026-12-22 |
-| CDS-41 | PHIN | autos | headwind | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: PHINIA INC. | 2026-12-22 |
-| CDS-42 | YETI | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: YETI Holdings, Inc. | 2026-12-22 |
+| CDS-41 | ~~PHIN~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy $22.55 vs $69.64 (~1%/yr) | 2026-12-22 |
+| CDS-42 | YETI | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: YETI Holdings, Inc. | 2026-12-22 |
 | CDS-43 | SHOO | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: STEVEN MADDEN, LTD. | 2026-12-22 |
 | CDS-44 | VC | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: VISTEON CORP | 2026-12-22 |
 | CDS-45 | DAN | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: DANA Inc | 2026-12-22 |
