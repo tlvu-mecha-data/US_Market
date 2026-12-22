@@ -10847,3 +10847,5 @@ W (Wayfair Inc.). Too hard: operating losses every year 2022-2025 and equity bel
 - Infosys buy $8.03 → $7.57: owner earnings now start from operating profit; net income held ~INR 35B a year of other income on its cash and investments, which the value also adds.
 - UMC buy $9.21 → $8.58: mid-cycle operating profit after tax (~TWD 52B) in place of mid-cycle net income, which included interest and investment income on the cash and stakes also added.
 - Held after check: Telkom Indonesia (interest already added back with debt subtracted), Gartner (net debt; interest is a cost).
+## 2026-12-22 — PENN — Too hard (Duet, mid/small consumer)
+PENN (PENN Entertainment, Inc.). Too hard: losses 2023-2025, $786M of write-downs in 2025 from the online betting push, heavy lease and debt load. Not valued. Source: Webull. Details: industries/restaurants_leisure/PENN/.
