@@ -6,3 +6,5 @@
 - 2026-12-22 filing check: - [Fact] FY2026 results (8-K, Jul 29 2026): sales $579.5M, operating income $45.0M, net income $39.9M, diluted shares 25.58M, capex $11.0M, no debt, cash and investments $187.5M, operating lease liabi
 
 - 2026-12-22: corrected double-counted stock-based pay in owner earnings and revalued.
+
+- 2026-12-22 filing check: - Starting figure for the stock-pay correction: GAAP operating profit (normalized), so stock pay was already a cost inside it and the correction stands.

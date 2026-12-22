@@ -67,3 +67,7 @@ FY2021-FY2026 net income $731M, dividends $180M, net buybacks $288M → about $2
 
 ## Correction (2026-12-22)
 - Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $30.87 -> $36.08, buy price $19.79 -> $22.79. Owner earnings now ~$90M; expected return at the current price ~20.9% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.
+
+## Filing check (2026-12-22)
+- Starting figure: GAAP operating profit before one-off charges (FY2026 adjusted operating income $150.7M adds back only goodwill impairment, restructuring, purchase accounting and a sale-leaseback gain, not stock pay), so stock pay ($15.7M in FY2026) was already a cost and the Dec 22 correction stands. Source: FY2026 Q4 results release (Jun 16 2026): sales $2,126.6M, GAAP operating income $129.2M, net income $102.0M, stock pay $15.7M, D&A $47.4M, cash from operations $204.1M, capex $76.3M, diluted shares 41.3M, cash $303.2M, no debt.
+- Cash-flow cross-check [Inference]: operating cash flow averaged ~$183M over FY2024-26 (Webull); less ~$50M upkeep capex (about D&A), ~$16M stock pay and ~$8M after-tax interest on cash = ~$109M, above the $90M used (would give a $26.58 buy price). **Buy price $22.79 holds** (the lower, operating-profit figure is kept).
