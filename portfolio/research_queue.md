@@ -1085,11 +1085,11 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-256 | ~~REX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.64 (price $33.67, ~3%/yr) | 2026-12-22 |
 | IMS-257 | ~~NPK~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $72.53 (price $156.49, ~1%/yr) | 2026-12-22 |
 | IMS-258 | ~~MSEX~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.12 (price $54.63, ~2%/yr) | 2026-12-22 |
-| IMS-259 | MYE | materials | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Myers Industries Inc, $1.04B | 2026-12-22 |
+| IMS-259 | ~~MYE~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.91 (price $27.76, ~3%/yr) | 2026-12-22 |
 | IMS-260 | ~~UTL~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.13 (price $53.41, ~4.6%/yr) | 2026-12-22 |
-| IMS-261 | TRNS | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Transcat Inc, $1.00B | 2026-12-22 |
-| IMS-262 | GHM | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Graham Corp, $0.95B | 2026-12-22 |
-| IMS-263 | LNN | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Lindsay Corp, $0.94B | 2026-12-22 |
+| IMS-261 | ~~TRNS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $29.09 (price $106.98, ~-4.6%/yr) | 2026-12-22 |
+| IMS-262 | ~~GHM~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $25.25 (price $82.61, ~-7%/yr) | 2026-12-22 |
+| IMS-263 | LNN | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Lindsay Corp, $0.94B | 2026-12-22 |
 | IMS-264 | MRTN | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Marten Transport Ltd, $0.94B | 2026-12-22 |
 | IMS-265 | MLKN | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Millerknoll, Inc, $0.92B | 2026-12-22 |
 | IMS-266 | DEC | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Diversified Energy Co, $0.90B | 2026-12-22 |

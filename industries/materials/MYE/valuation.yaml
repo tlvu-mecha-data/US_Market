@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] cash from operations less capex 2023 63, 2024 55, 2025 67;
+# taken as ~62 to shareholders (D&A ~$39M includes ~$20M amortisation of the Signature purchase), + interest after tax ~20
+# (paid $28M in 2025) = ~80 (rounded down from ~82).
+ticker: MYE
+name: Myers Industries, Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Plastic and metal products (reusable crates,
+  bins, fuel containers, ground-protection mats from Signature Systems, bought Feb 2024 for ~$350M with debt) and a tire repair
+  supply distribution arm [Reference/Fact]. Debt $300M vs cash $54M [Fact].
+market:
+  price: 27.76
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 37.6
+balance_sheet:
+  short_term_debt: 13
+  long_term_debt: 286
+  lease_liabilities: 0
+  cash: 54
+  short_term_investments: 0
+  operating_cash_needed: 25
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 761, net_income: 34, dividends: 20, buybacks_net: 0, equity_end: 250, d_and_a: 20, capex: 22, sbc: 0}
+- {year: 2022, revenue: 900, net_income: 60, dividends: 20, buybacks_net: 0, equity_end: 290, d_and_a: 21, capex: 23, sbc: 0}
+- {year: 2023, revenue: 813, net_income: 49, dividends: 20, buybacks_net: -2, equity_end: 290, d_and_a: 23, capex: 23, sbc: 0}
+- {year: 2024, revenue: 836, net_income: 7, dividends: 20, buybacks_net: -3, equity_end: 280, d_and_a: 39, capex: 24, sbc: 0}
+- {year: 2025, revenue: 826, net_income: 35, dividends: 20, buybacks_net: 1, equity_end: 295, d_and_a: 39, capex: 20, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 80
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

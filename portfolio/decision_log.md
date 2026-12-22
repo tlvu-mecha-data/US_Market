@@ -8985,3 +8985,12 @@ ARIS is now Aris Mining Corp (Vancouver; Segovia and Marmato gold mines in Colom
 - Price $10.57 (Webull 2026-12-22). Cyclical broker; EV ~18x owner earnings. Expected ~3%/yr.
 - Main risk: a long freeze in commercial property deals if rates stay high.
 - Write-up: industries/real_estate/NMRK/.
+
+## 2026-12-22 — MYE — Watch, buy price $10.91 (Duet)
+- Price $27.76 (Dec 19 close), ~3%/yr. Firm owner earnings ~$80M vs EV ~$1.29B; $300M debt from the Signature deal; fails 20c. Details: `industries/materials/MYE/`.
+
+## 2026-12-22 — TRNS — Watch, buy price $29.09 (Duet)
+- Price $106.98 (Dec 19 close), ~-4.6%/yr. Owner earnings ~$28M vs EV ~$1.12B (~40x); EPS falling; fails 20c. Details: `industries/industrial_machinery/TRNS/`.
+
+## 2026-12-22 — GHM — Watch, buy price $25.25 (Duet)
+- Price $82.61 (Dec 19 close), ~-7%/yr. Owner earnings ~$16M vs EV ~$0.9B (~56x); Navy growth; loss FY2022. Details: `industries/industrial_machinery/GHM/`.
