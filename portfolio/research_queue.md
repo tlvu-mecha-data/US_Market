@@ -624,10 +624,10 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-37 | ~~EG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $300.09 (intrinsic $512; price $391.17, 1.03x book, ~13.2%/yr). Reinsurer; reserve charges 2024-25, cat risk; 20c passes | 2026-12-22 |
 | 82-38 | ~~DOC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.69 (intrinsic $12; price $20.34, 17.9x EV/OE ~$1.45B, ~4%/yr). Medical office + lab glut; debt + $2.9B minority interest | 2026-12-22 |
 | 82-39 | ~~MAA~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $56.21 (intrinsic $96; price $118.34, 17.4x EV/OE ~$1.13B, ~8.4%/yr). Sun Belt apartments, supply wave easing | 2026-12-22 |
-| 82-40 | WY | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Weyerhaeuser, timber REIT, $13B | 2026-12-22 |
-| 82-41 | ERIE | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Erie Indemnity, insurance manager, $13B | 2026-12-22 |
-| 82-42 | REG | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Regency Centers, grocery centre REIT, $13B | 2026-12-22 |
-| 82-43 | UDR | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: UDR, apartment REIT, $12B | 2026-12-22 |
+| 82-40 | ~~WY~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.35 (intrinsic $18; price $18.72, 15x mid-cycle OE ~$1.25B, ~8.5%/yr). Timberland + mills, lumber near lows | 2026-12-22 |
+| 82-41 | ~~ERIE~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $156.60 (intrinsic $209; price $256.55, 23x EV/OE ~$540M, ~8.3%/yr). 25% fee on Erie Exchange, ROE ~28%, 20c passes; family control | 2026-12-22 |
+| 82-42 | REG | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Regency Centers, grocery centre REIT, $13B | 2026-12-22 |
+| 82-43 | UDR | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: UDR, apartment REIT, $12B | 2026-12-22 |
 | 82-44 | GL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Globe Life, life/health insurer, $11B | 2026-12-22 |
 | 82-45 | CPT | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Camden, Sunbelt apartment REIT, $10B | 2026-12-22 |
 | 82-46 | FRT | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Federal Realty, shopping centre REIT, $9B | 2026-12-22 |

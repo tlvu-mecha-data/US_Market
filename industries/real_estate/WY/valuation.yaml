@@ -1,0 +1,64 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Mid-cycle: 2020-25 average net income $1.14B + interest ~$0.24B = $1.38B; 2024-25 trough ~$0.6B. Used $1.25B.
+ticker: WY
+name: Weyerhaeuser Company
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual income FY2020-FY2025 and Q3 2026 balance sheet; Webull price (no SEC cache for WY)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Timber REIT: ~10 million acres of US timberlands, wood products mills (lumber, OSB, engineered wood), real estate/energy/natural resources (land sales,
+  carbon credits). Profit follows lumber prices and US housing: net income $0.80B (2020), $2.61B (2021), $1.88B (2022), $0.84B (2023), $0.40B (2024), $0.32B (2025).'
+market:
+  price: 18.72
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 724
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 5354
+  lease_liabilities: 0
+  cash: 349
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2020
+  revenue: 7532.0
+  net_income: 797.0
+- year: 2021
+  revenue: 10201.0
+  net_income: 2607.0
+- year: 2022
+  revenue: 10184.0
+  net_income: 1880.0
+- year: 2023
+  revenue: 7674.0
+  net_income: 839.0
+- year: 2024
+  revenue: 7124.0
+  net_income: 396.0
+- year: 2025
+  revenue: 6905.0
+  net_income: 324.0
+assumptions:
+  normalized_owner_earnings: 1250
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

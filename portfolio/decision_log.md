@@ -4561,3 +4561,17 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 - Method: unlevered owner earnings ~$4.1B (normal EPS ~$30), EV/OE 16x, growth 7%/5%, exit 12x, MOS 40%; insurer cash treated as operating.
 - Review on: 2026 results and 2027 guide (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — WY (Weyerhaeuser) — Watch at $9.35 (Duet)
+
+- Decision: Watch. Buy price $9.35 (20%-a-year price; intrinsic $18.22 less 30% is $12.75). Price $18.72; ~8.5%/yr expected.
+- Why: 10M acres of timberland plus mills; lumber cycle near lows (net income $0.32B in 2025 vs $2.61B in 2021); 15x mid-cycle OE.
+- Method: EV/owner earnings ~$1.25B before interest (2020-25 average), growth 3%, exit 15x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — ERIE (Erie Indemnity) — Watch at $156.60 (Duet)
+
+- Decision: Watch. Buy price $156.60 (intrinsic $208.80 less 25%; 20%-a-year price $166.98). Price $256.55; ~8.3%/yr expected.
+- Why: fee of up to 25% on Erie Insurance Exchange premiums, ROE ~28%, retained test 33c passes, no debt; but family-controlled
+  related-party fee, growth slowing after big rate rises; 23x EV/OE.
+- Method: EV/owner earnings ~$540M, ~$0.9B cash as side assets, growth 7%, 90% paid out, exit 20x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).

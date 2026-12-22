@@ -1,0 +1,101 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] TTM EPS $9.99 x ~52.3M equivalent shares = ~$522M; normalized $540M. Cash and investments (~$0.9B, TODO exact) treated as non-operating.
+ticker: ERIE
+name: Erie Indemnity Company
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metrics); Webull Dec 22 snapshot (TTM EPS $9.99, price, shares)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Manages the Erie Insurance Exchange (a policyholder-owned P&C insurer in 12 states + DC) for a fee of up to 25% of the Exchange''s premiums; carries
+  no underwriting risk. No debt. Controlled by the Hagen family through Class B voting shares. 10-yr ROE avg 28.6%, worst 22.2%. Shares: ~46.2M Class A plus Class B (each converts to 2,400 A) = ~52.3M equivalent.'
+market:
+  price: 256.55
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 52.3
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 900
+history:
+- year: 2015
+  revenue: 1505.5
+  net_income: 174.7
+  dividends: 126.9
+  equity_end: 769.5
+- year: 2016
+  revenue: 1596.6
+  net_income: 210.4
+  dividends: 136.0
+  equity_end: 816.9
+- year: 2017
+  revenue: 1691.8
+  net_income: 197.0
+  dividends: 145.8
+  equity_end: 857.3
+- year: 2018
+  revenue: 2382.2
+  net_income: 288.2
+  dividends: 156.5
+  equity_end: 973.7
+- year: 2019
+  revenue: 2477.3
+  net_income: 316.8
+  dividends: 167.7
+  equity_end: 1133.3
+- year: 2020
+  revenue: 2536.5
+  net_income: 293.3
+  dividends: 272.9
+  equity_end: 1188.0
+- year: 2021
+  revenue: 2634.0
+  net_income: 297.9
+  dividends: 192.8
+  equity_end: 1342.5
+- year: 2022
+  revenue: 2840.1
+  net_income: 298.6
+  dividends: 206.8
+  equity_end: 1448.4
+- year: 2023
+  revenue: 3268.9
+  net_income: 446.1
+  dividends: 221.7
+  equity_end: 1662.8
+- year: 2024
+  revenue: 3795.1
+  net_income: 600.3
+  dividends: 237.5
+  equity_end: 1987.3
+- year: 2025
+  revenue: 4067.3
+  net_income: 559.3
+  dividends: 254.3
+  equity_end: 2283.4
+assumptions:
+  normalized_owner_earnings: 540
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
