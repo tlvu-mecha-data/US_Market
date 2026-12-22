@@ -6001,3 +6001,5 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 ## 2026-12-22 — ARM — Watch, buy price $27.67
 - Biggest risk: Valuation; RISC-V; licensee disputes
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CRVL (CorVel) — Watch at $41.71 (Duet small cap / foreign lane)
+- Price $84.14 (close 2026-12-21); ~2%/yr. High quality: 13%/yr growth, no debt, buybacks; but EV ~38x owner earnings ~$108m.

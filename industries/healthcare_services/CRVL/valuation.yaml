@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CRVL"
+name: "CorVel Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+risk: low
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (March year end), snapshot TTM EPS, Q2 FY2027 balance sheet (Sep 2026) (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Manages workers' compensation and auto injury claims for employers and insurers: bill review, case management, pharmacy and a claims-handling service (TPA). Revenue $553m (FY2021) to $959m (FY2026), ~13%/yr; operating income $59m to $143m. TTM EPS $2.38. Owner earnings ~$108m = ~$121m TTM net income less after-tax interest on cash; software spending about equals depreciation [Inference]. No debt, $270m cash. Steady buybacks (treasury stock $928m); founder family owns a large stake."
+
+market:
+  price: 84.14             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 51.6   # FY2026 diluted average
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 270
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 553, net_income: 46, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 646, net_income: 66, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 719, net_income: 66, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 795, net_income: 76, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 896, net_income: 95, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 959, net_income: 110, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 108
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.12
+  growth_6_10: 0.09
+  terminal_growth: 0.035
+  discount_rate: 0.09
+  reinvestment_roic: 0.25
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

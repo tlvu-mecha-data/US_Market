@@ -325,6 +325,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RVLV](../industries/apparel_luxury/RVLV/research.md) | apparel_luxury | neutral | $19.88 | 2026-12-21 | $14.49 | **$9.87** | 101.4% above | -0.8% | 20.6% | 1.8% | EV/OE 27.2x | 2026-12-22 |
 |  | [ELS](../industries/real_estate/ELS/research.md) | real_estate | neutral | $61.98 | 2026-12-21 | $41.96 | **$30.77** | 101.4% above | 7.2% | 23.3% | 29.8% | EV/OE 22.3x | 2026-12-21 |
 |  | [ESE](../industries/tech_hardware/ESE/research.md) | tech_hardware | neutral | $225.25 | 2026-12-22 | $173.16 | **$111.74** | 101.6% above | 3.3% | 9.2% | 20.0% | EV/OE 27.1x | 2026-12-22 |
+|  | [CRVL](../industries/healthcare_services/CRVL/research.md) | healthcare_services | tailwind | $84.14 | 2026-12-21 | $73.11 | **$41.71** | 101.7% above | 2.3% | — | 18.3% | EV/OE 38.0x | 2026-12-22 |
 |  | [ADSK](../industries/software/ADSK/research.md) | software | tailwind | $215.97 | 2026-12-21 | $165.31 | **$106.95** | 101.9% above | 4.3% | 60.3% | 64.3% | EV/OE 28.7x | 2026-12-22 |
 |  | [BX](../industries/asset_managers_brokers/BX/research.md) | asset_managers_brokers | neutral | $113.67 | 2026-12-18 | $86.57 | **$56.27** | 102.0% above | 6.8% | 40.5% | — | EV/OE 25.5x | 2026-12-19 |
 |  | [CVCO](../industries/homebuilders/CVCO/research.md) | homebuilders | neutral | $650.08 | 2026-12-21 | $477.14 | **$321.72** | 102.1% above | 1.3% | 21.3% | 13.5% | EV/OE 23.9x | 2026-12-21 |
