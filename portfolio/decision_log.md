@@ -7709,3 +7709,6 @@ Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Price $8.15 (Webull close 2026-12-19), TTM EPS $0.02, book $9.16 (P/B 0.89x).
 - Owner earnings depend on interest-rate spreads and hedging, not on a business we can judge; book value per share has halved since 2016. Write-up: industries/real_estate/AGNC/.
 Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.0B. EV US$121B incl. preferreds and minorities, 24.3x. Exit 15x, MOS 30%. Intrinsic $32.99. Expected ~-0.4%/yr. 2026 comparable EBITDA C$11.8-12.0B; 5-7%/yr growth to 2031. 20-cent test n/a.
+## 2026-12-22 — CQP — Watch $20.77 vs $61.13; ~14.7x owner earnings; ~4.6%/yr; pays out all
+- Biggest risk: $14.4B debt; GP incentive share; controlled by Cheniere
+- Write-up: see the company folder (Duet mid/small cap lane).
