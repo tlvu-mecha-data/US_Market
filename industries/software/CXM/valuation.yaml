@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CXM"
+name: "Sprinklr, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # customer-experience and social-media management software for big companies; revenue flat; heavy stock pay
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 FY2026-Q3 FY2027 (years end Jan 31), Q3 FY2027 balance sheet and price (data.sec.gov blocked from Duet)"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; was Too hard as too expensive to value). Revenue ~$869M TTM (quarters $221M, $219M, $214M, $216M; flat to down). GAAP operating profit $14.2M, $10.6M, $10.0M, $13.2M; TTM ~$48M (~5.5%) after stock pay. Cash and investments $458M, no debt, equity $542M. Diluted shares 251M -> 239M after buybacks."
+
+market:
+  price: 5.92             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 239.0   # diluted average Q3 FY2027
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 359.5
+  short_term_investments: 98.8
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2027, revenue: , net_income: 26.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 38  # UNLEVERED. TTM GAAP operating profit ~$48M x (1 - 21% tax) = ~$38M; stock pay kept as a cost; interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02               # [Inference]
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

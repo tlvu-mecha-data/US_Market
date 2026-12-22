@@ -11705,3 +11705,7 @@ OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed d
 
 ## 2026-12-22 — PFS (Provident Financial Services) — filing check: Watch, buy $14.12 unchanged (Duet)
 - Q3 2026 10-Q: nine-month EPS +9%; no preferred; provision up on loan growth and specific reserves; tangible book ~$16.16. Price $19.08 (Webull close 2026-12-22). Write-up: industries/banks/PFS/.
+## 2026-12-22 — CXM (Sprinklr) — Watch, buy price $2.29 (Duet)
+- Price $5.92 (Webull 2026-12-22). Second look: customer-experience software at ~27.3x owner earnings (was Too hard). Expected ~-10%/yr.
+- Main risk: customers moving to bigger suites or cheaper AI tools.
+- Write-up: industries/software/CXM/.
