@@ -23,7 +23,7 @@ balance_sheet:
   long_term_debt: 2273
   lease_liabilities: 29
   cash: 3233
-  short_term_investments: 1825
+  short_term_investments: 4131   # current term deposits RMB12.72B + non-current term deposits RMB16.14B (Q3 2026 release; the second was missing before) at 7.0
   operating_cash_needed: 300
   minority_interest: 406
   non_operating_assets: 1599
@@ -36,7 +36,7 @@ history:
   - {year: 2025, revenue: 4700, net_income: 1579, dividends: 283, buybacks_net: -6, equity_end: 11441, d_and_a: 196, capex: 170, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 1300
+  normalized_owner_earnings: 1270  # UNLEVERED (annual-report check 2026-12-22). TTM operating profit RMB11.2B (9M 2026 RMB8.40B + Q4 2025 RMB2.84B) less ~RMB0.7B of other gains = ~RMB10.5B x (1 - 15% tax) = ~RMB8.9B (~$1.27B). IFRS operating profit already counts stock pay; interest on cash left out because cash is counted separately.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
