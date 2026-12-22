@@ -7305,3 +7305,6 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 - Why: Price below buy price ($2.44 vs $2.59), ~22% a year; Brazil turnaround risk.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — WHD — Watch $29.88 vs $57.04; ~17x owner earnings; ~2.3%/yr; 20c ~21c (borderline)
+- Biggest risk: US drilling cycle; new Baker Hughes venture terms
+- Write-up: see the company folder (Duet mid/small cap lane).
