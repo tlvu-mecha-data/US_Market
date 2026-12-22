@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (EUR figures converted at 1.17 USD per EUR, the rate implied by Webull's USD per-ADS EPS).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 5 Class A shares), diluted.
+
+ticker: "TRVG"
+name: "trivago N.V."
+industry: "internet_platforms"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: hotel search site that spends almost all its revenue on advertising; operating profit near zero since 2022 (EUR 1.5M in 2025); depends on Google traffic and on Expedia and Booking as its main customers; Expedia controls it"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 (EUR), quarters Q4 2025-Q3 2026, balance sheets, price. 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Germany-based hotel price comparison site, paid per click by online travel agencies and hotels; Expedia Group is the controlling shareholder [Reference]. Revenue EUR 361M (2021), 535M (2022), 485M (2023), 461M (2024), 549M (2025); operating profit EUR 10M (2021), then losses from impairments (2022 -120M, 2023 -157M, 2024 -32M), EUR 1.5M (2025); last four quarters ~EUR 1.3M [Fact, Webull]. Sales and marketing ~87% of revenue [Fact, Webull]. No debt; cash and investments EUR 140M (Sep 2026). Paid a EUR 184M special dividend in 2023 [Fact, Webull cash flow]."
+
+market:
+  price: 5.34              # Webull close 2026-12-21 (pre_close), per ADS
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 72     # ~354M Class A shares / 5 = 70.8M ADS outstanding, plus options [Inference]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), EUR x 1.17"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 82.7
+  short_term_investments: 81.0
+  operating_cash_needed: 30    # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 626.0, net_income: -148.8, dividends: 0, buybacks_net: 22.8, equity_end: 657.2, d_and_a: 7.2, capex: 4.7, sbc: , interest_expense: 0, other_adjustments: 216.0}
+  - {year: 2023, revenue: 567.5, net_income: -192.4, dividends: 215.7, buybacks_net: 0, equity_end: 251.6, d_and_a: 5.3, capex: 4.1, sbc: , interest_expense: 0, other_adjustments: 229.5}
+  - {year: 2024, revenue: 539.2, net_income: -27.7, dividends: 0, buybacks_net: 0, equity_end: 231.2, d_and_a: 4.4, capex: 3.3, sbc: , interest_expense: 0, other_adjustments: 35.3}
+  - {year: 2025, revenue: 642.2, net_income: 13.1, dividends: 0, buybacks_net: 0, equity_end: 249.6, d_and_a: 6.9, capex: 5.3, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 15    # UNLEVERED [Inference], reference only. ~3% operating margin on ~$640M revenue after tax;
+                                   # 2025 margin was 0.3%.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

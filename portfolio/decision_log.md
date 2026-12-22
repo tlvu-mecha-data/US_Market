@@ -8615,3 +8615,10 @@ Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles
 ## 2026-12-22 — RDCM — Too hard (Duet)
 - RDCM: Too hard. Sales dropped in 2026 and the business now runs at about break-even; most of the value is cash, and it depends on a few big phone carriers.
 - Revisit: after a full year of operating profit, or if the price falls near cash (~$6.50).
+
+
+## 2026-12-22 — TRVG: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $5.34 per ADS (Dec 21 close). Reference buy price $2.68.
+- Why: profit near zero; big buyers and Google control its economics; Expedia controls the company.
+- Plain-English doc: pending (Claude Docs daily limit).
