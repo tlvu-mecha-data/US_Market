@@ -6348,3 +6348,9 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: ROE ~13%, 1.9x book.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+## 2026-12-22 — PTLO (Portillo's): Too hard
+
+- Decision: **Too hard** (leverage, thin profit). Reference intrinsic ~$1.02 vs price $5.24 (Dec 21 close); 20%-a-year price below zero.
+- Why: operating profit ~$40M TTM, flat since 2020 despite ~$90M a year of new-restaurant capex; debt $325M plus ~$690M of leases; ROE ~7%; fails the 20-cent retained test.
+- Would look again: two years of operating profit above ~$75M with debt falling.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

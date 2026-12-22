@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PTLO"
+name: "Portillo's Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "Thin profit and ~$325M debt; owner earnings ~$25M at ~29x EV; 20%-a-year price below zero"
+risk: high                 # Chicago-style hot dog and Italian beef chain, ~100 large company-owned restaurants, most in the Chicago area,
+                           # expanding to Texas, Arizona and Florida [Reference]; thin profit, debt, new-market openings so far weaker
+tailwind: neutral          # [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026; Webull price. Company 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. IPO Oct 2021 (Berkshire Partners private equity owner [Reference]); the minority interest has shrunk from $252M (2021) to $30M as the old owners swapped units for shares (Webull). Capex ~$90M a year (2023-25) for new restaurants, well above D&A ~$30M. Operating leases sit in other liabilities (~$692M) and are treated as rent, not debt, as for other lean passes. 2025 had $12.3M of one-off charges (Webull unusual)."
+
+market:
+  price: 5.24              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 73.4   # Q3 2026 diluted average 73.4M; 76.0M Class A shares out
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 93
+  long_term_debt: 232
+  lease_liabilities: 0
+  cash: 25
+  short_term_investments: 0
+  operating_cash_needed: 10   # [Inference]
+  minority_interest: 30
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 587, net_income: 11, dividends: 0, buybacks_net: 0, equity_end: 256, d_and_a: 21, capex: 47, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2023, revenue: 680, net_income: 18, dividends: 0, buybacks_net: 0, equity_end: 322, d_and_a: 24, capex: 88, sbc: , interest_expense: 27, other_adjustments: 4}
+  - {year: 2024, revenue: 711, net_income: 30, dividends: 0, buybacks_net: 0, equity_end: 401, d_and_a: 27, capex: 88, sbc: , interest_expense: 25, other_adjustments: 2}
+  - {year: 2025, revenue: 732, net_income: 19, dividends: 0, buybacks_net: 0, equity_end: 468, d_and_a: 29, capex: 90, sbc: , interest_expense: 23, other_adjustments: 12}
+
+assumptions:
+  normalized_owner_earnings: 25    # UNLEVERED [Inference]. TTM operating profit ~$40M (+ ~$4M one-off charges) x 0.75 = ~$33M
+                                   # + D&A ~$34M - upkeep capex ~$34M (total capex ~$90M is mostly new restaurants) - SBC ~$8M [Inference].
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06                 # [Inference] new restaurants, but weak new-market sales so far
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50               # no dividend; cash goes to new restaurants and debt
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
