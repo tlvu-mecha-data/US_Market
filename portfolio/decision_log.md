@@ -11482,3 +11482,5 @@ KOSS (Koss Corporation). Too hard: losses last year and TTM; tiny headphone make
 - Price $12.28 (Webull close 2026-12-19). Cash flow per share down from $1.31 (2016) to $0.96 (2025); heavy renovation capex; $228m preferred. Low return at a sober multiple. Write-up: industries/real_estate/SHO/.
 ## 2026-12-22 — TTSH — Too hard (Duet, mid/small consumer)
 TTSH (Tile Shop Holdings, Inc.). Too hard: losses last year and TTM; tile stores hit by a weak housing market. Not valued. Source: Webull. Details: industries/retail/TTSH/.
+## 2026-12-22 — LPX — Too hard kept, reference buy price added (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
+Louisiana-Pacific: still Too hard after a first deep dive. Strong balance sheet (debt $349M, cash $265M) and growing SmartSide siding, but OSB prices still set much of the profit: operating profit before charges was $67M (2019), $1.74B (2021) and ~$147M TTM (Sep 2026). Reference: ~$4.8B EV on ~$340M normal unlevered owner earnings (~14x); intrinsic $68.84, buy price $32.57 vs $68.05 (Dec 22), ~2.1%/yr. Webull only; 10-K TODO.

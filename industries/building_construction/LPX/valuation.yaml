@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] OSB (a commodity board) plus SmartSide siding. GAAP operating
+# profit before the "unusual" line 2018-25: 547, 67, 647, 1,741, 1,237, 336, 539, 261; TTM to Sep 2026 ~147. The 2021-22
+# boom came from record OSB prices. Normal ~450 x (1-0.25) = ~340; capex above depreciation is siding growth, so it is not
+# cut. Stock pay is inside GAAP operating profit.
+ticker: LPX
+name: Louisiana-Pacific Corporation
+industry: building_construction
+type: operating
+status: too_hard
+too_hard_reason: "OSB prices set much of the profit (operating profit $67M in 2019, $1.74B in 2021, ~$0.15B TTM), so a normal year can't be pinned within a reasonable range. Reference buy price kept."
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2018-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+notes: Duet revisit of a Too hard name (2026-12-22). Siding (SmartSide, the growing part) and OSB sheathing for US homes, plus
+  South America. Strong balance sheet - debt 0.35B, cash 0.27B (Sep 2026). Shares cut from 144M (2018) to 70M.
+market:
+  price: 68.05
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 70.0
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 349
+  lease_liabilities: 0
+  cash: 265
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 2310, net_income: -5, dividends: 65, buybacks_net: 638, equity_end: 991, d_and_a: 123, capex: 163, sbc: 0}
+- {year: 2020, revenue: 2399, net_income: 499, dividends: 65, buybacks_net: 200, equity_end: 1234, d_and_a: 111, capex: 77, sbc: 0}
+- {year: 2021, revenue: 3915, net_income: 1377, dividends: 66, buybacks_net: 1300, equity_end: 1235, d_and_a: 119, capex: 254, sbc: 0}
+- {year: 2022, revenue: 3854, net_income: 1086, dividends: 69, buybacks_net: 900, equity_end: 1433, d_and_a: 129, capex: 412, sbc: 0}
+- {year: 2023, revenue: 2581, net_income: 178, dividends: 69, buybacks_net: 0, equity_end: 1557, d_and_a: 119, capex: 380, sbc: 0}
+- {year: 2024, revenue: 2941, net_income: 420, dividends: 74, buybacks_net: 212, equity_end: 1671, d_and_a: 126, capex: 183, sbc: 0}
+- {year: 2025, revenue: 2708, net_income: 146, dividends: 78, buybacks_net: 61, equity_end: 1731, d_and_a: 145, capex: 291, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 340
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
