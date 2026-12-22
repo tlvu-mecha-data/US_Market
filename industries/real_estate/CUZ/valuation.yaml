@@ -1,0 +1,82 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CUZ
+name: Cousins Properties Incorporated
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $0.09 (GAAP hit by depreciation on recently bought towers). Owner earnings [Inference] ~$420m before interest = operating cash flow $402m (FY2025) + $141m interest - ~$120m recurring leasing
+  and building capex (tenant improvements and commissions; total capex $515m includes development and purchases). Operating cash flow per share flat at $2.36-2.62 2020-25. Bought trophy towers in Austin,
+  Atlanta and Charlotte in 2024-26 partly with new shares.
+market:
+  price: 29.26
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 165
+history:
+- year: 2020
+  revenue: null
+  net_income: 1.6
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 30.07
+- year: 2021
+  revenue: null
+  net_income: 1.87
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 30.71
+- year: 2022
+  revenue: null
+  net_income: 1.11
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 30.54
+- year: 2023
+  revenue: null
+  net_income: 0.55
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 29.8
+- year: 2024
+  revenue: null
+  net_income: 0.3
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 28.91
+- year: 2025
+  revenue: null
+  net_income: 0.24
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 27.86
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3580
+  lease_liabilities: 0
+  cash: 5
+  short_term_investments: 0
+  minority_interest: 9
+assumptions:
+  normalized_owner_earnings: 420
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

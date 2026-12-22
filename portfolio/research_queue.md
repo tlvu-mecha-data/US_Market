@@ -1003,8 +1003,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-59 | ~~MTG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.58 (~10%/yr at $25.91) | 2026-12-22 |
 | FM-60 | ~~GBCI~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $23.36 (~7.3%/yr at $38.92) | 2026-12-22 |
 | FM-61 | ~~HOMB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.82 (~12.5%/yr at $25.44) | 2026-12-22 |
-| FM-62 | CUZ | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Cousins Properties, Sunbelt office REIT, 4.8B | 2026-12-22 |
-| FM-63 | ASB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Associated Banc-Corp, Wisconsin bank, 4.7B | 2026-12-22 |
+| FM-62 | ~~CUZ~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.37 (~1.7%/yr at $29.26) | 2026-12-22 |
+| FM-63 | ASB | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Associated Banc-Corp, Wisconsin bank, 4.7B | 2026-12-22 |
 | FM-64 | WTM | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): White Mountains, insurance holding co, 4.7B | 2026-12-22 |
 | FM-65 | OZK | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Bank OZK, construction lender, 4.7B | 2026-12-22 |
 | FM-66 | KRG | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Kite Realty, shopping centre REIT, 4.7B | 2026-12-22 |

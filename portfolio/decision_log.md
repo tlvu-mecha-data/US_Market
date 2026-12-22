@@ -6115,3 +6115,8 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Flat revenue; main risk: hardware tokens fading faster than software grows.
 - Write-up: industries/it_services/OSPN/.
 Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870M (2026 adjusted EPS ~$4.70, plus Taco guess). EV $13.5B incl. $1.4B Taco debt, 15.5x. Exit 16x, MOS 30%. Intrinsic $70.95. Expected ~11%/yr. Pool -18% in Q3 on distributor inventory cut. 20-cent test borderline fail (~12-15c).
+
+## 2026-12-22 — CUZ (Cousins Properties) — Watch, buy price $2.37 (Duet)
+- Price $29.26 (Webull close 2026-12-19). EV ~$8.4bn is ~20x owner earnings (~$420m before interest, inferred). Expected ~1.7%/yr; debt makes the equity very sensitive to the multiple.
+- Sun Belt trophy office; cash flow per share flat 2020-25.
+- Main risk: office demand and heavy tenant-improvement costs. Write-up: industries/real_estate/CUZ/.
