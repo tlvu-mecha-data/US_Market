@@ -11244,3 +11244,8 @@ COUR (Coursera, Inc.). Too hard: operating losses every year 2023-2025; online l
 
 ## 2026-12-22 — FUN — Too hard (Duet, mid/small consumer)
 FUN (Six Flags Entertainment Corporation). Too hard: $1.6B of write-downs and a $1.6B loss in 2025 after the Cedar Fair and Six Flags merger; equity below zero; interest ~$360M a year. Not valued. Source: Webull. Details: industries/restaurants_leisure/FUN/.
+
+## 2026-12-22 — TRIP (Tripadvisor) — Watch, buy price $1.77 (Duet)
+- Price $7.50 (Webull 2026-12-22). Travel site with shrinking traffic at ~16x owner earnings; re-valued from Too hard. Expected ~-7%/yr.
+- Main risk: AI search cutting traffic faster, while debt stays.
+- Write-up: industries/internet_platforms/TRIP/.

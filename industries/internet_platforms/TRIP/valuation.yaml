@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TRIP"
+name: "Tripadvisor, Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # travel reviews and bookings (Tripadvisor, Viator, TheFork); free search traffic shrinking as AI answers replace clicks; Liberty TripAdvisor control removed in 2025 [Reference]
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2023-FY2025 cash flows; FY2025 revenue from the internet platforms industry study (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier the same day as loss-making). TTM revenue ~$1.67B (quarters $411M, $382M, $442M, $436M). TTM GAAP operating loss -$358M is mostly a $374M write-down in Q3 2026 (likely the Tripadvisor brand segment [Inference]); before write-downs and charges, TTM operating profit is ~$54M after stock pay. Cash from operations $235M, $144M, $245M (2023-2025), capex $63-82M. Debt $860M incl. convertible notes, cash $707M (part is owed to Viator and TheFork partners [Inference]). Diluted shares 117.5M after ~$0.5B of buybacks in 2025."
+
+market:
+  price: 7.5             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 117.5   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 16
+  long_term_debt: 844
+  lease_liabilities: 0
+  cash: 706.8
+  short_term_investments: 0
+  operating_cash_needed: 350
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: , net_income: 10, dividends: 0, buybacks_net: 100, d_and_a: 87, capex: 63, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 5, dividends: 0, buybacks_net: 25, d_and_a: 85, capex: 74, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1891, net_income: 40, dividends: 0, buybacks_net: 501, d_and_a: 92, capex: 82, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 85  # UNLEVERED. Free cash flow ~$160M (2025: $245M from operations less $82M capex) less ~$90M of stock pay treated as a cost, plus ~$45M after-tax interest = ~$115M; operating profit before write-downs is only ~$54M TTM; use ~$85M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0               # [Inference] Viator and TheFork growing, Tripadvisor brand shrinking
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 8                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 1.77
