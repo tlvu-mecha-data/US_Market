@@ -8725,3 +8725,6 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 - Price $25.99 (Webull 2026-12-22). Owner earnings ~$1.25B; EV ~$12.9B (~10x); buy price = safety-margin price because of the debt. Expected ~-2%/yr.
 - Main risk: continued client losses and AI shrinking agency fees while debt stays high.
 - Write-up: industries/media_entertainment/WPP/.
+
+## 2026-12-22 — ALNT — Watch, buy price $35.00 (Duet)
+- Price $84.23 (Dec 19 close), ~1.5%/yr. Firm owner earnings ~$63M vs EV ~$1.56B (~25x); ROE 5-10%; fails 20c. Details: `industries/industrial_machinery/ALNT/`.

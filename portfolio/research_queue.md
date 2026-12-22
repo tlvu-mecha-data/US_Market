@@ -1062,9 +1062,9 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-243 | ~~INVX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: oilfield tools, 2024 Dril-Quip merger, losses 2021-22; no deep dive | 2026-12-22 |
 | IMS-244 | ~~HLIO~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $26.88 (price $45.95, ~8.8%/yr) | 2026-12-22 |
 | IMS-245 | ~~HLMN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: losses 2021-23, thin profit, debt; no deep dive | 2026-12-22 |
-| IMS-246 | ALNT | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Allient Inc, $1.34B | 2026-12-22 |
+| IMS-246 | ~~ALNT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $35.00 (price $84.23, ~1.5%/yr) | 2026-12-22 |
 | IMS-247 | ~~DMLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.29 (price $25.54, ~3.3%/yr) | 2026-12-22 |
-| IMS-248 | PLPC | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Preformed Line Products Co, $1.26B | 2026-12-22 |
+| IMS-248 | PLPC | building_construction | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Preformed Line Products Co, $1.26B | 2026-12-22 |
 | IMS-249 | TNC | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Tennant Co, $1.22B | 2026-12-22 |
 | IMS-250 | MNR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Mach Natural Resources Lp, $1.22B | 2026-12-22 |
 | IMS-251 | VTOL | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Bristow Group Inc, $1.17B | 2026-12-22 |

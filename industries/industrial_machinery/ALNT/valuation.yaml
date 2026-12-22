@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] TTM net income ~37 (EPS $2.22 x 16.9M) + D&A ~25 (about half
+# amortisation of bought intangibles) - capex ~8 = ~54, + interest after tax ~9 = ~63. 2021-25 net income was only $13-24M.
+ticker: ALNT
+name: Allient Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Small precision motors, drives and motion
+  controls for medical, defense, vehicle and industrial machines, formerly Allied Motion, built by buying companies
+  [Reference]. Debt $174M [Fact].
+market:
+  price: 84.23
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 16.9
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 174
+  lease_liabilities: 0
+  cash: 40
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 404, net_income: 24, dividends: 1, buybacks_net: 0, equity_end: 230, d_and_a: 18, capex: 14, sbc: 0}
+- {year: 2022, revenue: 503, net_income: 17, dividends: 2, buybacks_net: 0, equity_end: 240, d_and_a: 25, capex: 16, sbc: 0}
+- {year: 2023, revenue: 579, net_income: 24, dividends: 2, buybacks_net: 0, equity_end: 265, d_and_a: 25, capex: 12, sbc: 0}
+- {year: 2024, revenue: 530, net_income: 13, dividends: 2, buybacks_net: 0, equity_end: 275, d_and_a: 26, capex: 10, sbc: 0}
+- {year: 2025, revenue: 554, net_income: 22, dividends: 2, buybacks_net: 0, equity_end: 300, d_and_a: 25, capex: 7, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 63
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
