@@ -9606,3 +9606,114 @@ NovaGold Resources (stake in the Donlin gold project in Alaska, not yet built). 
 
 ## 2026-12-22 — BYND — Too hard (Duet, loss-making staples pass)
 BYND (Beyond Meat, Inc.). Too hard: Sales falling since 2021; operating losses before a $448M 2025 debt-exchange gain; negative equity. Not valued. Source: Webull. Details: industries/food_household/BYND/.
+## 2026-12-22 — DEI — Too hard (Duet)
+- DEI: Too hard. Office and apartment landlord, heavy debt.
+- Revisit: if office leasing in Los Angeles recovers and debt per share falls.
+
+## 2026-12-22 — ESRT — Too hard (Duet)
+- ESRT: Too hard. Manhattan offices, GAAP loss.
+- Revisit: after a year of GAAP profit with rising occupancy.
+
+## 2026-12-22 — ESBA — Too hard (Duet)
+- ESBA: Too hard. Same company as ESRT.
+- Revisit: with ESRT.
+
+## 2026-12-22 — NHP — Too hard (Duet)
+- NHP: Too hard. Healthcare REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — GNL — Too hard (Duet)
+- GNL: Too hard. Heavily indebted net-lease REIT.
+- Revisit: after debt falls and GAAP profit returns.
+
+## 2026-12-22 — PDM — Too hard (Duet)
+- PDM: Too hard. Office REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — OPEN — Too hard (Duet)
+- OPEN: Too hard. Loss-making home flipper.
+- Revisit: after a year of operating profit.
+
+## 2026-12-22 — INN — Too hard (Duet)
+- INN: Too hard. Hotel REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — JBGS — Too hard (Duet)
+- JBGS: Too hard. Office and apartment landlord, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — SKYH — Too hard (Duet)
+- SKYH: Too hard. Early-stage, not yet profitable.
+- Revisit: after its hangars produce steady profit.
+
+## 2026-12-22 — SVC — Too hard (Duet)
+- SVC: Too hard. Hotel and net-lease REIT, heavy losses.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — BDN — Too hard (Duet)
+- BDN: Too hard. Office REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — FVR — Too hard (Duet)
+- FVR: Too hard. New REIT, GAAP loss.
+- Revisit: after two years of GAAP profit.
+
+## 2026-12-22 — AHRT — Too hard (Duet)
+- AHRT: Too hard. Mixed-use REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — HPP — Too hard (Duet)
+- HPP: Too hard. Office REIT, heavy losses.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — AGNT — Too hard (Duet)
+- AGNT: Too hard. Loss-making brokerage.
+- Revisit: after a year of operating profit.
+
+## 2026-12-22 — ILPT — Too hard (Duet)
+- ILPT: Too hard. Warehouse REIT, very heavy debt.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — ACTG — Too hard (Duet)
+- ACTG: Too hard. Not real estate; GAAP loss.
+- Revisit: if it settles into a few steady businesses.
+
+## 2026-12-22 — NXRT — Too hard (Duet)
+- NXRT: Too hard. Apartment REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — BOC — Too hard (Duet)
+- BOC: Too hard. Not real estate; GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — REAX — Too hard (Duet)
+- REAX: Too hard. Loss-making brokerage.
+- Revisit: after a year of operating profit.
+
+## 2026-12-22 — OPI — Too hard (Duet)
+- OPI: Too hard. Office REIT, heavy losses.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — MLP — Too hard (Duet)
+- MLP: Too hard. Loss-making land company.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — LAND — Too hard (Duet)
+- LAND: Too hard. Farmland REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — BRT — Too hard (Duet)
+- BRT: Too hard. Apartment REIT, GAAP loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — NXDT — Too hard (Duet)
+- NXDT: Too hard. Holding company, big losses.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — ONL — Too hard (Duet)
+- ONL: Too hard. Office wind-down, losses.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — BHR — Too hard (Duet)
+- BHR: Too hard. Hotel REIT, heavy losses.
+- Revisit: no revisit planned.
