@@ -8483,3 +8483,5 @@ Hudbay Minerals (Canada; copper and gold mines in Peru, Manitoba, British Columb
 - Price $154.555 (Webull 2026-12-22). Owner earnings ~$280M (mid-cycle); EV ~$5.65B (~20x). Expected ~3%/yr.
 - Main risk: the memory cycle turning, which has cut its profit by 80% before.
 - Write-up: industries/semiconductors/SIMO/.
+## 2026-12-22 — SNDR — Watch, buy price $13.50 (Duet)
+- Price $27.67 (Dec 19 close), ~2.4%/yr. Mid-cycle owner earnings ~$250M, EV ~20x; fails the 20c test (EPS $1.19 to $0.59 since 2020). Little debt. Details: `industries/transportation/SNDR/`.

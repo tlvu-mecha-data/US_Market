@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] mid-cycle operating profit ~340 (2020-25: 287, 534, 600, 296, 165, 169; last four quarters lower,
+# TTM EPS $0.80) x (1-0.25) = ~255, rounded to 250. Truck and trailer replacement taken as equal to depreciation
+# (capex 2020-25 ~420-810 vs depreciation 290-450, the extra being fleet growth and the 2024 Cowan purchase).
+ticker: SNDR
+name: Schneider National, Inc.
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). US truckload, intermodal and logistics carrier,
+  controlled by the Schneider family through Class A shares [Reference]. Profit fell from $458M (2022) to $104M (2025) in a long
+  freight downturn [Fact]. Little debt ($393M vs $360M cash).
+market:
+  price: 27.67
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 176
+balance_sheet:
+  short_term_debt: 12
+  long_term_debt: 381
+  lease_liabilities: 0
+  cash: 360
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 5609, net_income: 405, dividends: 50, buybacks_net: 0, equity_end: 2750, d_and_a: 296, capex: 541, sbc: 0}
+- {year: 2022, revenue: 6604, net_income: 458, dividends: 56, buybacks_net: 0, equity_end: 2950, d_and_a: 350, capex: 694, sbc: 0}
+- {year: 2023, revenue: 5499, net_income: 239, dividends: 64, buybacks_net: 67, equity_end: 3040, d_and_a: 383, capex: 808, sbc: 0}
+- {year: 2024, revenue: 5291, net_income: 117, dividends: 67, buybacks_net: 30, equity_end: 3040, d_and_a: 414, capex: 539, sbc: 0}
+- {year: 2025, revenue: 5674, net_income: 104, dividends: 67, buybacks_net: 15, equity_end: 3060, d_and_a: 450, capex: 455, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
