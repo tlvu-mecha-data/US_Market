@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. USD millions (converted from BRL at 5.2 per USD). Price: USD per ADS (1 ADS = 1 preferred share).
+ticker: "GGB"
+name: "Gerdau S.A."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cyclical long steel, Brazil (cheap Chinese imports), BRL; North America is the profit engine; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (BRL) and Q3 2026 balance sheet. No company release read this pass; numbers not checked against the 20-F."
+notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Long steel (rebar, beams, special bar) in Brazil, US/Canada and South America; controlled by the Gerdau Johannpeter family. Sep 2026: debt BRL 14.4B + current 1.1B (incl. leases 1.2B), cash 6.0B, investments in JVs 3.5B, equity BRL 54.7B (~0.8x book). Profit fell from BRL 15.5B (2021) to 1.4B (2025, incl. ~BRL 2.0B one-off charges). Buys back ~BRL 1.2B a year (shares 2.14B -> 1.96B)."
+
+market:
+  price: 4.33              # USD per ADS, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1961.7
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), BRL at 5.2"
+  short_term_debt: 205
+  long_term_debt: 2534
+  lease_liabilities: 239
+  cash: 1162
+  short_term_investments: 0
+  operating_cash_needed: 260  # ~2% of sales
+  minority_interest: 37
+  non_operating_assets: 678   # BRL 3.5B investments in joint ventures and associates
+
+# history: BRL at 5.2; equity_end left blank (annual balance sheets not pulled this pass).
+history:
+  - {year: 2019, revenue: 7624, net_income: 231, dividends: 93, buybacks_net: 0, equity_end: , d_and_a: 399, capex: 336, sbc: , interest_expense: 198, other_adjustments: 0}
+  - {year: 2020, revenue: 8426, net_income: 455, dividends: 53, buybacks_net: 0, equity_end: , d_and_a: 481, capex: 317, sbc: , interest_expense: 220, other_adjustments: 0}
+  - {year: 2021, revenue: 15066, net_income: 2976, dividends: 1027, buybacks_net: 0, equity_end: , d_and_a: 511, capex: 582, sbc: , interest_expense: 225, other_adjustments: 0}
+  - {year: 2022, revenue: 15849, net_income: 2190, dividends: 1133, buybacks_net: 206, equity_end: , d_and_a: 551, capex: 825, sbc: , interest_expense: 203, other_adjustments: 0}
+  - {year: 2023, revenue: 13253, net_income: 1446, dividends: 516, buybacks_net: 0, equity_end: , d_and_a: 586, capex: 1002, sbc: , interest_expense: 190, other_adjustments: 0}
+  - {year: 2024, revenue: 12890, net_income: 912, dividends: 319, buybacks_net: 230, equity_end: , d_and_a: 601, capex: 1111, sbc: , interest_expense: 207, other_adjustments: 0}
+  - {year: 2025, revenue: 13434, net_income: 276, dividends: 247, buybacks_net: 225, equity_end: , d_and_a: 708, capex: 1285, sbc: , interest_expense: 305, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1060  # UNLEVERED. [Inference] mid-cycle net income ~BRL 4.5B (2019-25 average BRL 6.3B with the 2021-22
+                                   # boom, ~BRL 3.5B without it; 2025 BRL 1.4B after ~2.0B one-offs), maintenance capex ~ D&A,
+                                   # + after-tax interest ~BRL 1.0B = ~BRL 5.5B ≈ US$1.06B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8                    # [Guess] cyclical, Brazil; same as Ternium
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -596,7 +596,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-137 | ~~TX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $29.56 (price $51.96, ~5.5%/yr) | 2026-12-22 |
 | IM-138 | ~~STN~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $53.47 (price $90.67, ~9.0%/yr) | 2026-12-22 |
 | IM-139 | ~~IAG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): gold miner, price taker; losses 2021-22, net income $664M in 2025 only as gold rose and Côté started; no deep dive | 2026-12-22 |
-| IM-140 | GGB | materials | neutral | Duet | to do | Large lane, no write-up yet: Gerdau (Brazil, steel), $9.0B; from IMS-178 (Webull 2026-12-22) | 2026-12-22 |
+| IM-140 | ~~GGB~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.86 (price $4.33, ~10.3%/yr if profit recovers) | 2026-12-22 |
 | IM-141 | ~~HMY~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): South African gold miner, price taker; ZAR -1.1B loss (FY2022) to ZAR 29.3B profit (FY2026) as the rand gold price rose; no deep dive | 2026-12-22 |
 | IM-142 | HBM | materials | neutral | Duet | to do | Large lane, no write-up yet: Hudbay Minerals (Canada, copper), $8.2B; from IMS-180 (Webull 2026-12-22) | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |

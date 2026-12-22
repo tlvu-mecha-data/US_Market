@@ -8447,3 +8447,6 @@ Harmony Gold (South Africa, deep-level gold mines plus copper projects; fiscal y
 - Price $69.25 (Webull 2026-12-22). Owner earnings ~$420M; EV ~$8.4B (~20x); buy price set by the 20%-a-year test. Expected ~4%/yr.
 - Main risk: an AI hardware downturn hitting a debt-carrying, capital-heavy manufacturer.
 - Write-up: industries/tech_hardware/TTMI/.
+
+## 2026-12-22 — GGB — Watch, buy price $2.86 (Duet, large industrials/materials/energy/utilities lane)
+Gerdau (Brazil/US long steel, preferred ADS). Buy price $2.86 vs $4.33 (Dec 21 close), expected ~10.3%/yr if profit returns to mid-cycle. ~9x mid-cycle unlevered owner earnings of ~$1.06B (net income ~BRL 4.5B + after-tax interest). Low debt, ~0.8x book, buybacks; but profit fell every year from BRL 15.5B (2021) to 1.4B (2025) while capex rose to 6.7B. Lean pass on Webull only. High risk, MOS 40%, exit 8x, 11% discount.
