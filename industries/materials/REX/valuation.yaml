@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted (after the 2024 3-for-1 split).
+# OE basis: [Inference] net income to REX FY2023-26 (Jan years): 28, 61, 58, 83; normal ~60. Depreciation ~$17M taken as
+# upkeep; capex above it ($68-71M in FY2025-26) is plant expansion and carbon capture. No debt; cash and short-term
+# investments $390M plus $47M long-term investments; ~25% of One Earth Energy belongs to partners (minority interest $105M).
+ticker: REX
+name: REX American Resources Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-26, Oct 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Majority owner of ethanol plants in Illinois
+  (One Earth) and Iowa (NuGen) [Reference]. Profit follows the spread between ethanol and corn prices; FY2021 profit was only
+  $3M [Fact]. Large cash pile and no debt.
+market:
+  price: 33.67
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 33.2
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3
+  lease_liabilities: 0
+  cash: 63
+  short_term_investments: 327
+  operating_cash_needed: 40
+  minority_interest: 105
+  non_operating_assets: 47
+history:
+- {year: 2022, revenue: 775, net_income: 52, dividends: 0, buybacks_net: 13, equity_end: 480, d_and_a: 18, capex: 16, sbc: 0}
+- {year: 2023, revenue: 855, net_income: 28, dividends: 0, buybacks_net: 13, equity_end: 500, d_and_a: 18, capex: 16, sbc: 0}
+- {year: 2024, revenue: 833, net_income: 61, dividends: 0, buybacks_net: 0, equity_end: 560, d_and_a: 18, capex: 38, sbc: 0}
+- {year: 2025, revenue: 642, net_income: 58, dividends: 0, buybacks_net: 15, equity_end: 600, d_and_a: 16, capex: 71, sbc: 0}
+- {year: 2026, revenue: 650, net_income: 83, dividends: 0, buybacks_net: 33, equity_end: 650, d_and_a: 17, capex: 68, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 60
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

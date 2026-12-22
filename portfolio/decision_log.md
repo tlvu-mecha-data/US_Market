@@ -8954,3 +8954,11 @@ CNR (Core Natural Resources, coal; CONSOL + Arch merger Jan 2025). Buy $46.24 vs
 - Decision: **Too hard** (unpredictable). Price $16.31 per ADS (Dec 21 close). Reference buy price $1.59.
 - Why: big losses to 2023; small profit since; ~54x owner earnings; China education rules; parent-controlled with negative equity.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — BKV — Too hard; gas producer, losses 2021 and 2024; no deep dive (Duet)
+
+## 2026-12-22 — REX — Watch, buy price $20.64 (Duet)
+- Price $33.67 (Dec 19 close), ~3%/yr. Ethanol; no debt, $390M cash and investments; normal owner earnings ~$60M. Details: `industries/materials/REX/`.
+
+## 2026-12-22 — NPK — Watch, buy price $72.53 (Duet)
+- Price $156.49 (Dec 19 close), ~1%/yr. No debt; defense growth but cash from operations negative 2024-25 on inventory; fails 20c. Details: `industries/industrial_machinery/NPK/`.

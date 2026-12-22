@@ -1081,10 +1081,10 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-252 | ~~WLDN~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020-22, profit only since 2023; no deep dive | 2026-12-22 |
 | IMS-253 | ~~AMRC~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Too hard: debt-funded plant building, debt $2.01B, profit leans on tax credits; no deep dive | 2026-12-22 |
 | IMS-254 | ~~SHLS~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $2.16 (price $7.05, ~-2.6%/yr) | 2026-12-22 |
-| IMS-255 | BKV | energy | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Bkv Corp, $1.13B | 2026-12-22 |
-| IMS-256 | REX | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Rex American Resources Corp, $1.12B | 2026-12-22 |
-| IMS-257 | NPK | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; National Presto Industries Inc, $1.11B | 2026-12-22 |
-| IMS-258 | MSEX | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Middlesex Water Co, $1.05B | 2026-12-22 |
+| IMS-255 | ~~BKV~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas producer, losses 2021 and 2024; no deep dive | 2026-12-22 |
+| IMS-256 | ~~REX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.64 (price $33.67, ~3%/yr) | 2026-12-22 |
+| IMS-257 | ~~NPK~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $72.53 (price $156.49, ~1%/yr) | 2026-12-22 |
+| IMS-258 | MSEX | utilities | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Middlesex Water Co, $1.05B | 2026-12-22 |
 | IMS-259 | MYE | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Myers Industries Inc, $1.04B | 2026-12-22 |
 | IMS-260 | UTL | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Unitil Corp, $1.00B | 2026-12-22 |
 | IMS-261 | TRNS | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Transcat Inc, $1.00B | 2026-12-22 |
