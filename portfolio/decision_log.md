@@ -8199,3 +8199,6 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 - Decision: **Watch**, buy price $10.62 (20%/yr price; intrinsic $24.25, 40% MOS $14.55). Price $12.00 (Dec 21 close), ~17%/yr expected, ~13% above buy price.
 - Why: women's apparel retailer; restructured after 2020-21 losses; debt $72M vs cash $84.5M; ~5.5x owner earnings; profit falling three years.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — TFII — Watch $35.19 vs $92.65; ~19x mid-cycle owner earnings; ~5%/yr; 20c ~3c (fails)
+- Biggest risk: freight downturn lasting; debt ~$3.0B
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).

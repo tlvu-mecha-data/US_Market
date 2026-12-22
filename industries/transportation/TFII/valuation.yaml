@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] mid-cycle operating profit before gains ~700 (2021-25 excl. sale gains: ~660, ~950, ~747, ~740, ~555;
+# last four quarters ~624) x (1-0.25) = ~525 + deal amortisation after tax ~80 - stock pay ~20 - lease and equipment upkeep
+# already in depreciation = ~560 (rounded down from ~585 for freight downturn risk). Net capex ~280-400 vs equipment depreciation
+# ~350.
+ticker: TFII
+name: TFI International Inc.
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Canadian trucking group (less-than-truckload incl. TForce
+  Freight in the US, truckload, logistics, package delivery), grown by buying companies [Reference]. Profit fell from 2022 peak
+  in a freight downturn; operating profit ~$624M over the last four quarters [Fact]. Debt ~$3.0B incl. leases.
+market:
+  price: 92.65
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 82.4
+balance_sheet:
+  short_term_debt: 340
+  long_term_debt: 2222
+  lease_liabilities: 415
+  cash: 187
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 7220, net_income: 754, dividends: 90, buybacks_net: 0, equity_end: 2400, d_and_a: 393, capex: 250, sbc: 0}
+- {year: 2022, revenue: 8812, net_income: 823, dividends: 106, buybacks_net: 400, equity_end: 2600, d_and_a: 431, capex: 300, sbc: 0}
+- {year: 2023, revenue: 7521, net_income: 505, dividends: 121, buybacks_net: 322, equity_end: 2600, d_and_a: 442, capex: 364, sbc: 0}
+- {year: 2024, revenue: 8397, net_income: 422, dividends: 134, buybacks_net: 93, equity_end: 2700, d_and_a: 582, capex: 399, sbc: 0}
+- {year: 2025, revenue: 7885, net_income: 311, dividends: 151, buybacks_net: 236, equity_end: 2650, d_and_a: 611, capex: 283, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 560
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
