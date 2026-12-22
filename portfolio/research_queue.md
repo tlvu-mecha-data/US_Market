@@ -1459,8 +1459,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-92 | ~~RCKY~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $15.47 | 2026-12-22 |
 | CDS-93 | ~~CTRN~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $20.40 | 2026-12-22 |
 | CDS-94 | ~~GCO~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $13.26 | 2026-12-22 |
-| CDS-95 | JACK | restaurants_leisure | neutral | Duet | in progress | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Jack in the Box (burgers) | 2026-12-22 |
-| CDS-96 | JOUT | restaurants_leisure | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Johnson Outdoors (fishing electronics, camping, diving) | 2026-12-22 |
+| CDS-95 | ~~JACK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
+| CDS-96 | JOUT | restaurants_leisure | neutral | Duet | in progress | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Johnson Outdoors (fishing electronics, camping, diving) | 2026-12-22 |
 | CDS-97 | FLXS | building_construction | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Flexsteel Industries (furniture maker) | 2026-12-22 |
 | CDS-98 | DBI | retail | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Designer Brands (DSW shoe stores) | 2026-12-22 |
 

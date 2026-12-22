@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "JACK"
+name: "Jack in the Box Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "~$1.43B debt and negative equity after debt-funded buybacks and the failed Del Taco deal; same-store sales falling; no price returns 20% a year"
+risk: high                 # ~$1.43B securitised debt, negative equity, falling same-store sales, CFO change
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end ~30 Sep), balance sheet FY2026, price; Webull news (Q4 FY2026 results 9 Dec 2026, CFO change). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). ~2,200 Jack in the Box restaurants, ~95% franchised [Reference]. Bought Del Taco in 2022 with ~$560M of new debt and later sold it (losses from discontinued business $159M FY2024, $167M FY2025, $21M FY2026; ~$238M investing inflow FY2026, Webull). Dividend stopped in FY2026. Q4 FY2026 adjusted EPS $0.18 vs $0.30 a year earlier; sales $253M (Webull news). New CFO from 11 Jan 2027. Equity history negative (blank)."
+
+market:
+  price: 14.13             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 19.4   # FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 year end (27 Sep 2026)"
+  short_term_debt: 49
+  long_term_debt: 1380
+  lease_liabilities: 0
+  cash: 21
+  short_term_investments: 0
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1144, net_income: 166, dividends: 37, buybacks_net: 193, equity_end: , d_and_a: 47, capex: 41, sbc: , interest_expense: 67, other_adjustments: -9}
+  - {year: 2022, revenue: 1468, net_income: 116, dividends: 37, buybacks_net: 25, equity_end: , d_and_a: 56, capex: 46, sbc: , interest_expense: 86, other_adjustments: -3}
+  - {year: 2023, revenue: 1692, net_income: 131, dividends: 36, buybacks_net: 90, equity_end: , d_and_a: 62, capex: 75, sbc: , interest_expense: 82, other_adjustments: -6}
+  - {year: 2024, revenue: 1197, net_income: -37, dividends: 34, buybacks_net: 70, equity_end: , d_and_a: 38, capex: 93, sbc: , interest_expense: 80, other_adjustments: 21}
+  - {year: 2025, revenue: 1154, net_income: -81, dividends: 17, buybacks_net: 5, equity_end: , d_and_a: 40, capex: 84, sbc: , interest_expense: 79, other_adjustments: 21}
+  - {year: 2026, revenue: 1115, net_income: 31, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 47, capex: 52, sbc: , interest_expense: 78, other_adjustments: 6}
+
+assumptions:
+  normalized_owner_earnings: 105   # UNLEVERED [Inference]. Operating profit ~$150M (FY2026 $162M, falling) x 0.75 after tax = ~112,
+                                   # + D&A ~$47M - capex ~$52M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.00                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

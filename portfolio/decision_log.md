@@ -7756,3 +7756,10 @@ Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$
 ## 2026-12-22 — EFOR — Watch $9.92 vs $37.51; ~14x owner earnings; ~6.6%/yr; 20c negative (fails)
 - Biggest risk: falling IT staffing demand (AI); $1.39B debt
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — JACK: Too hard
+
+- Decision: **Too hard** (leverage). Price $14.13 (Dec 21 close); intrinsic below zero; no price returns 20% a year.
+- Why: ~$1.43B debt and negative equity; operating profit down from $290M to $162M; Del Taco bought with debt in 2022 and sold at a loss; dividend stopped; new CFO Jan 2027.
+- Revisit: debt below ~$900M with same-store sales growing.
+- Plain-English doc: pending (Claude Docs daily limit).
