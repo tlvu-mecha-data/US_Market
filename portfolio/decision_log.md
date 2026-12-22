@@ -9066,3 +9066,10 @@ KWR (Quaker Houghton, metalworking fluids). Buy $44.77 vs $142.90 (Dec 21 close)
 
 ## 2026-12-22 — ALGT — Watch, no buy price for now (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 ALGT (Allegiant Travel, now with Sun Country). Watch with no buy price for now: intrinsic $51.07 vs $86.60 (Dec 21 close); the 20%-a-year price is negative (-$23), expected ~-5.2%/yr. EV ~$4.4B before leases on ~$270M mid-cycle unlevered owner earnings. Losses 2020, 2024 (Sunseeker write-offs), 2025; merger closed ~Q2 2026 (shares 18M to 27.3M). Lean pass on Webull only. High risk, MOS 40%.
+
+
+## 2026-12-22 — HNST: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $4.55 (Dec 21 close).
+- Why: never had an operating profit as a public company; 2026 net profit is a one-off tax credit; sales falling in 2026.
+- Plain-English doc: pending (Claude Docs daily limit).
