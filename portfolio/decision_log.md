@@ -8388,3 +8388,7 @@ Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: 
 ## 2026-12-22 — CIG — Watch $1.49 vs $1.97 (ADS); ~12%/yr, mostly dividends; ~6.5x earnings, below book
 - Biggest risk: state control and Brazilian politics; the real
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+
+## 2026-12-22 — SOHU — Too hard (Duet)
+- SOHU: Too hard. The business has lost money every year since 2022, and 2025's profit was a one-off tax gain. The price is far below its cash, but that cash is in China and keeps funding the losses.
+- Revisit: after a full year of operating profit, or if management commits to returning the cash.
