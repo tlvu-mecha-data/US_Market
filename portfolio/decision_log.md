@@ -6522,3 +6522,9 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 - Why: Great returns but 4.4x book; Brazil credit risk.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — HLNE (Hamilton Lane) — Watch, buy price $84.12; price below it (Duet)
+- Price $76.65 (Webull close 2026-12-19), TTM EPS $6.74 (11.4x). EV ~$4.2bn is ~12x inferred owner earnings (~$350m after tax), before counting $1.7bn of its own fund stakes. Expected ~22.5%/yr.
+- Capital-light private-markets manager; ROE 17-30%; 20c test passes (~29c). Stock halved in the past year.
+- In the buy zone on paper; check fee-related earnings and carry in the 10-K before acting.
+- Main risk: a private-markets slowdown and redemptions from its evergreen funds. Write-up: industries/asset_managers_brokers/HLNE/.

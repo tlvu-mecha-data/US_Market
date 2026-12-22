@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HLNE
+name: Hamilton Lane Incorporated
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $6.74 (11.4x); FY2026 (March) EPS $5.92 on ~54.5m diluted shares including partnership units. Owner earnings [Inference] ~$350m after tax, with little capital needed: operating income $325m
+  (mostly management and advisory fees) taxed at ~20% = ~$260m, plus a normal level of carried interest and returns on its own fund stakes (~$90m; FY2026 had $136m of such income). Operating cash flow $425m
+  FY2026. Shares include ~16m partnership units held by insiders (Up-C structure); $1.69bn of its own fund investments on the balance sheet not separately valued (a margin of safety). Stock fell from ~$151
+  to ~$77 in the past year.'
+market:
+  price: 76.65
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 55.8
+history:
+- year: 2019
+  revenue: null
+  net_income: 1.38
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 2.17
+- year: 2020
+  revenue: null
+  net_income: 2.14
+  dividends: 1.25
+  buybacks_net: null
+  equity_end: 2.98
+- year: 2021
+  revenue: null
+  net_income: 2.81
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 4.49
+- year: 2022
+  revenue: null
+  net_income: 3.98
+  dividends: 1.5
+  buybacks_net: null
+  equity_end: 6.51
+- year: 2023
+  revenue: null
+  net_income: 3.01
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 7.69
+- year: 2024
+  revenue: null
+  net_income: 3.69
+  dividends: 1.78
+  buybacks_net: null
+  equity_end: 9.69
+- year: 2025
+  revenue: null
+  net_income: 5.41
+  dividends: 1.96
+  buybacks_net: null
+  equity_end: 12.88
+- year: 2026
+  revenue: null
+  net_income: 5.92
+  dividends: 2.16
+  buybacks_net: null
+  equity_end: 16.48
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 269
+  lease_liabilities: 0
+  cash: 340
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 350
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
