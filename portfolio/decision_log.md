@@ -10690,3 +10690,5 @@ FOR: interest earned on $657M cash was inside the net margin used; owner earning
 
 ## 2026-12-22 — NRDS — annual-report check (Duet)
 - Checked against the FY2025 annual results (Feb 25, 2026; same figures as the 10-K): revenue $836.6M, GAAP operating profit $65.2M after $28.6M stock pay, operating cash flow $131.6M, capitalised software $16.9M; cash $98.3M, only a small warehouse line for its loan business (counted as debt); diluted shares 75.9M for FY2025, down to 64.7M in Q3 2026 after buybacks (confirmed on the Q3 statement, used). TTM operating profit $73.0M matches. Buy price $6.04 held.
+## 2026-12-22 — CAAS — filing check, buy price $2.91 -> $4.26 (Duet)
+H1 2026 6-K: operating income $43.3M, double H1 2025; normal operating profit raised to ~$60M, owner earnings $32M -> $40M. ~19%/yr at $4.43, about 4% above the buy price. Now a 20-F filer (no 2026 quarters in Webull).
