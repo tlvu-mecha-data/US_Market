@@ -6379,3 +6379,8 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $51.00 (Webull close 2026-12-19), TTM EPS $4.38 (11.6x), book ex-unrealized losses ~$37/share (1.4x; inferred). Expected ~5.4%/yr.
 - Middle-income life and health insurer; growth per share mostly from buybacks; 20c test weak.
 - Main risk: long-term-care claims and credit losses in the bond portfolio. Write-up: industries/insurance/CNO/.
+
+## 2026-12-22 — TCOM (Trip.com ADS): Watch at $42.19 (at buy price)
+- Price $42.29 (Dec 21 close), ~20%/yr expected. High risk, MOS 40%.
+- Owner earnings ~RMB14.5B (TTM op. income ex the RMB5.18B SAMR antitrust fine, plus net interest, after tax). Net cash ~RMB50B; shares down ~8% in 2026.
+- Key risk: antitrust remedies on commissions. Duet consumer discretionary lane (row 91j).
