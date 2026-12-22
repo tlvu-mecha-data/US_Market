@@ -612,6 +612,19 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T72 | ~~RBRK~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $49.24 at ~$0.5B future owner earnings; close $139.40). Backup and ransomware recovery software growing ~48%; big GAAP losses, negative equity. `industries/software/RBRK/` | 2026-12-22 |
 | T73 | ~~IOT~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $11.35 (intrinsic $17.46; close $42.84, ~111x OE ~$220M, ~-7%/yr). Fleet and equipment sensors plus software; revenue +30% (TTM ~$2.0B); just turned GAAP profitable; no debt; high risk, 35% MOS. Claude Doc pending. `industries/software/IOT/` | 2026-12-22 |
 | T74 | ~~SNAP~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $3.56 at ~$0.6B future owner earnings; close $5.81). Snapchat ads; GAAP losses every year after ~$1B stock pay; losses narrowing. `industries/internet_platforms/SNAP/` | 2026-12-22 |
+| T75 | SAP | software | see industry | Duet | in progress | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; SAP SE (ADR) (tech lane claims it) | 2026-12-22 |
+| T76 | ARM | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Arm Holdings plc (ADR) (tech lane claims it) | 2026-12-22 |
+| T77 | SPOT | media_entertainment | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Spotify Technology S.A. (tech lane claims it) | 2026-12-22 |
+| T78 | NTES | media_entertainment | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; NetEase, Inc. (ADR) (tech lane claims it) | 2026-12-22 |
+| T79 | ASX | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; ASE Technology Holding (ADR) (tech lane claims it) | 2026-12-22 |
+| T80 | INFY | it_services | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Infosys Limited (ADR) (tech lane claims it) | 2026-12-22 |
+| T81 | NOK | tech_hardware | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Nokia Oyj (ADR) (tech lane claims it) | 2026-12-22 |
+| T82 | STM | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; STMicroelectronics N.V. (tech lane claims it) | 2026-12-22 |
+| T83 | ERIC | tech_hardware | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Ericsson (ADR) (tech lane claims it) | 2026-12-22 |
+| T84 | UMC | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; United Microelectronics (ADR) (tech lane claims it) | 2026-12-22 |
+| T85 | NBIS | software | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Nebius Group N.V. (tech lane claims it) | 2026-12-22 |
+| T86 | BIDU | internet_platforms | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Baidu, Inc. (ADR) (tech lane claims it) | 2026-12-22 |
+| T87 | GFS | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; GlobalFoundries Inc. (tech lane claims it) | 2026-12-22 |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
