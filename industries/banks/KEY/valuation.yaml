@@ -1,0 +1,63 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: KEY
+name: KeyCorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Q3 2026 earnings release (finviz copy), Webull FY2020-25 financial indicators, Dec 22 snapshot
+notes: 'Second look 2026-12-22 (Duet; first put in Too hard under bank gate 1 for a loss year and large securities losses). Valued on TANGIBLE common book $12.35 a share at Sep 30, 2026 (company figure).
+  Q3 2026: EPS $0.51, ROTCE 15.1%, CET1 11.1% (9.0% counting bond losses), net charge-offs 0.32%, nonperforming loans 0.55%, bond and pension losses in equity $3.2B (up from $2.2B in Q2), preferred $1.9B,
+  $320M buybacks [Fact, Q3 2026 release via finviz]. History book per share is GAAP incl. preferred (Webull).'
+market:
+  price: 17.9
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 1058.0
+history:
+- year: 2020
+  net_income: 1.27
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.43
+- year: 2021
+  net_income: 2.63
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.76
+- year: 2022
+  net_income: 1.93
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.42
+- year: 2023
+  net_income: 0.88
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.63
+- year: 2024
+  net_income: -0.32
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.42
+- year: 2025
+  net_income: 1.52
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.49
+financial:
+  bvps: 12.35
+  sustainable_roe: 0.14
+  retention: 0.4
+  eps_normalized: 1.73
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

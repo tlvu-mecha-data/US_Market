@@ -11546,3 +11546,9 @@ PLBY (Playboy, Inc.). Too hard: loss last year; TTM profit is near zero. Not val
 GPRO (GoPro, Inc.). Too hard: losses last year and TTM, equity below zero. Not valued. Source: Webull. Details: industries/tech_hardware/GPRO/.
 ## 2026-12-22 — FBIN — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
 Fortune Brands: read the Q3 2026 results release (8-K Ex. 99.1). 2026 guidance (free cash flow $380-410M, EPS before charges $3.20-3.30) implies ~$470M of unlevered owner earnings, so normal was cut from $600M to $540M. Year-to-date charges: $303M of impairments (mostly Fiberon, now being sold for $160M), $44M of governance and leadership costs. Buy price $24.91 → $20.56 (intrinsic $48.03; ~7.5%/yr at $44.89).
+## 2026-12-22 — KEY (KeyCorp) — Watch at $12.53 (Duet)
+
+- Decision: Watch. Buy price $12.53. Price $17.90; ~~11%/yr expected.
+- Why: Second look at a Too hard bank: passes gate 1 now, just
+- Method: P/B tied to sustainable ROE (tangible)
+- Review on: next annual results (early 2027).
