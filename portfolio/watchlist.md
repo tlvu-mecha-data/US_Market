@@ -711,6 +711,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [JJSF](../industries/food_household/JJSF/research.md) | food_household | neutral | $90.67 | 2026-12-21 | $59.38 | **$36.50** | 148.4% above | -2.7% | — | 27.8% | EV/OE 25.5x | 2026-12-22 |
 |  | [LTH](../industries/restaurants_leisure/LTH/research.md) | restaurants_leisure | neutral | $43.48 | 2026-12-21 | $49.20 | **$17.48** | 148.7% above | 3.2% | -2.9% | — | EV/OE 22.5x | 2026-12-22 |
 |  | [HRL](../industries/food_household/HRL/research.md) | food_household | headwind | $18.41 | 2026-12-21 | $15.43 | **$7.40** | 148.7% above | 4.5% | 9.5% | -32.7% | EV/OE 16.2x | 2026-12-22 |
+|  | [CXT](../industries/industrial_machinery/CXT/research.md) | industrial_machinery | neutral | $52.61 | 2026-12-19 | $49.10 | **$21.14** | 148.9% above | 5.5% | 17.5% | -4.7% | EV/OE 16.4x | 2026-12-22 |
 |  | [GWW](../industries/business_services/GWW/research.md) | business_services | neutral | $1,401.25 | 2026-12-17 | $801.17 | **$560.82** | 149.9% above | 0.2% | 65.3% | 72.1% | EV/OE 34.1x | 2026-12-19 |
 |  | [PAG](../industries/retail/PAG/research.md) | retail | neutral | $213.41 | 2026-12-21 | $167.77 | **$85.38** | 149.9% above | 2.4% | 26.9% | 14.1% | EV/OE 18.2x | 2026-12-22 |
 |  | [PCTY](../industries/software/PCTY/research.md) | software | tailwind | $174.13 | 2026-12-17 | $112.24 | **$69.66** | 150.0% above | -1.6% | 22.1% | 45.5% | EV/OE 32.5x | 2026-12-18 |
