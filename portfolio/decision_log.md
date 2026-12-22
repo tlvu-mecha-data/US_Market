@@ -9568,3 +9568,38 @@ BRCC (BRC Inc.). Too hard: Losses every year since listing; sales flat since 202
 
 ## 2026-12-22 — LMNR — Too hard (Duet, loss-making staples pass)
 LMNR (Limoneira Company). Too hard: Farming loses money most years; value rests on land, water and housing sales we can't forecast. Not valued. Source: Webull. Details: industries/food_household/LMNR/.
+## 2026-12-22 — TAC — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+TransAlta (Alberta merchant power plus contracted hydro, wind and gas in Canada, the US and Australia). Too hard: net income to common 2020-25 was C$-336M, -576M, +4M, +644M, +177M, -190M (Webull); profit follows Alberta wholesale power prices and coal-to-gas conversion write-offs. Price $15.40 (Dec 21 close), ~$4.9B.
+
+## 2026-12-22 — BTE — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Baytex Energy (oil in western Canada and the Eagle Ford; sold the US assets in 2025, per the discontinued-operations line). Too hard: net income 2020-25 was C$-2,439M, +1,614M (write-back), +856M, -233M, +237M, -604M (Webull), driven by write-downs and reversals; shares ~561M (2020) to ~699M. Price $3.86 (Dec 21 close), ~$2.8B.
+
+## 2026-12-22 — BBUC — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Brookfield Business Corporation (corporate share class of Brookfield Business Partners: industrial, services and infrastructure-services businesses bought with heavy debt). Too hard, as for the other Brookfield vehicles: losses (EPS -$12.67 last fiscal year, TTM -$2.51, Webull snapshot), complex structure with most economics shared with BBU units and Brookfield, results driven by deals and debt. Price $28.41 (Dec 21 close), ~$5.8B incl. exchangeable units.
+
+## 2026-12-22 — BEPC — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Brookfield Renewable Corporation (corporate share class of Brookfield Renewable Partners, BEP, which is already Too hard). Same reason: sponsor fees, heavy project debt, losses per share (EPS -$6.27 last fiscal year, TTM -$3.58, Webull snapshot) and negative book value. Price $36.35 (Dec 21 close), ~$5.4B.
+
+## 2026-12-22 — AG — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+First Majestic Silver (silver and gold mines in Mexico and Nevada; bought Gatos Silver 2025). Too hard, as for the other gold and silver miners: a price taker whose profit follows the silver price (EPS $0.34 last fiscal year, TTM $0.79, Webull snapshot), shares ~493M after stock-paid deals, Mexican tax and permit risk. Price $11.50 (Dec 21 close), ~$5.6B.
+
+## 2026-12-22 — CGAU — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Centerra Gold (Mount Milligan gold-copper mine in BC, Öksüt in Turkey, molybdenum business; lost Kumtor to the Kyrgyz government in 2021). Too hard, as for the other gold miners: price taker; country risk shown by the Kumtor seizure. Profitable now (EPS $2.84 last fiscal year, Webull snapshot) at high gold prices. Price $18.83 (Dec 21 close), ~$3.7B.
+
+## 2026-12-22 — EXK — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Endeavour Silver (silver mines in Mexico; Terronera mine new; bought a Peruvian mine 2025). Too hard, as for the other silver miners: loss last fiscal year (EPS -$0.42), TTM $0.40 (Webull snapshot), price ~21x TTM earnings and 3.4x book. Price $8.77 (Dec 21 close), ~$2.5B.
+
+## 2026-12-22 — TGB — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Taseko Mines (Gibraltar copper-molybdenum mine in British Columbia; Florence in-situ copper project in Arizona ramping up). Too hard: a price taker with thin profit (EPS -$0.07 last fiscal year, TTM $0.15, Webull snapshot), ~41x TTM earnings and 3.5x book; one mine now, a second starting. Price $6.07 (Dec 21 close), ~$2.2B.
+
+## 2026-12-22 — ECO — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Okeanis Eco Tankers (VLCC and Suezmax crude tankers, Greek-run, listed in Oslo and New York). Too hard, as for the other shipping companies in too_hard.md: profit swings with tanker day-rates (EPS $3.77 last fiscal year, TTM $17.65 at peak rates, Webull snapshot); price 3.5x book. Price $84.08 (Dec 21 close), ~$3.4B.
+
+## 2026-12-22 — SKE — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Skeena Resources (restarting the Eskay Creek gold-silver mine in British Columbia). Too hard: no production yet and losses (EPS -$1.16 last fiscal year, TTM -$1.52, Webull snapshot); value rests on building the mine on budget and on the gold price. Price $28.54 (Dec 21 close), ~$3.4B.
+
+## 2026-12-22 — SA — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+Seabridge Gold (KSM and other large undeveloped gold-copper projects in British Columbia). Too hard: no production or revenue; reported profit swings with non-cash items (EPS -$0.38 last fiscal year, Webull snapshot). Value depends on finding a partner to build a multi-billion-dollar mine. Price $21.74 (Dec 21 close), ~$2.3B.
+
+## 2026-12-22 — NG — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+NovaGold Resources (stake in the Donlin gold project in Alaska, not yet built). Too hard: no revenue and losses (EPS -$0.25 last fiscal year, Webull snapshot); value depends on a very large mine being financed and built. Price $5.29 (Dec 21 close), ~$2.1B.

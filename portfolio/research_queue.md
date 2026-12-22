@@ -664,18 +664,18 @@ below are free for whichever worker runs out first (rule 5).
 | IM-205 | ~~RES~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.38 (price $5.27, ~-2.4%/yr). US oilfield services with no debt; profit swings with drilling; Rollins family control | 2026-12-22 |
 | IM-207 | ~~ENLT~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $0 for now (rule price negative; intrinsic $14.97; price $81.05, ~-8.1%/yr). Renewable developer (Israel, Europe, US); capex ~$1.8B/yr on debt; ~120x earnings | 2026-12-22 |
 | IM-208 | ~~SOBO~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.97 (price $36.16, ~3.7%/yr). Keystone crude pipeline (TC Energy spin-off 2024); ~15x owner earnings; debt ~$5.4B | 2026-12-22 |
-| IM-209 | BBUC | conglomerates | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-210 | AG | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-211 | BEPC | utilities | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-212 | TAC | utilities | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-213 | CGAU | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-214 | ECO | transportation | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-215 | SKE | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-216 | BTE | energy | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-217 | EXK | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-218 | SA | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-219 | TGB | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
-| IM-220 | NG | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-209 | ~~BBUC~~ | conglomerates | neutral | Duet | done | Done 2026-12-22: Too hard (Brookfield structure, losses): Brookfield Business Corp, a listed vehicle for Brookfield's private-equity style businesses; net loss (EPS -$12.67 last year, TTM -$2.51); same reason as other Brookfield vehicles in too_hard.md; no deep dive | 2026-12-22 |
+| IM-210 | ~~AG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (silver miner): First Majestic Silver (Mexico, US); profit follows the silver price; same reason as other gold and silver miners; ~$5.6B; no deep dive | 2026-12-22 |
+| IM-211 | ~~BEPC~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (Brookfield structure): corporate share class of Brookfield Renewable (BEP already too hard); losses (EPS TTM -$3.58), negative book value; no deep dive | 2026-12-22 |
+| IM-212 | ~~TAC~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (unsteady profit): Canadian power producer (hydro, wind, gas, Alberta merchant power); net loss to common in 3 of 6 years 2020-25, profit swings with Alberta power prices; ~$4.9B; no deep dive | 2026-12-22 |
+| IM-213 | ~~CGAU~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner): Centerra Gold (Canada, Turkey, BC); profit follows the gold price; same reason as other gold miners; ~$3.7B; no deep dive | 2026-12-22 |
+| IM-214 | ~~ECO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping): Okeanis Eco Tankers (Greek-run crude tankers); profit follows tanker rates; same reason as the other shipping names marked too hard; ~$3.4B; no deep dive | 2026-12-22 |
+| IM-215 | ~~SKE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue yet): Skeena Resources, developer of the Eskay Creek gold-silver mine in BC; losses; ~$3.4B; no deep dive | 2026-12-22 |
+| IM-216 | ~~BTE~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (poor record, unsteady profit): Canadian and Eagle Ford oil producer; huge write-downs (C$-2.4B 2020, -C$0.6B 2025); losses in 3 of 6 years; shares up ~37% after the Ranger deal; no deep dive | 2026-12-22 |
+| IM-217 | ~~EXK~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (silver miner): Endeavour Silver (Mexico, Peru); thin and swinging profit (EPS TTM $0.40 after a loss); ~$2.5B; no deep dive | 2026-12-22 |
+| IM-218 | ~~SA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue): Seabridge Gold, owner of large undeveloped gold-copper deposits (KSM, BC); no production; ~$2.3B; no deep dive | 2026-12-22 |
+| IM-219 | ~~TGB~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (thin profit, commodity price): Taseko Mines (Gibraltar copper mine in BC, Florence copper in Arizona starting); loss last year, EPS TTM $0.15, ~41x; ~$2.2B; no deep dive | 2026-12-22 |
+| IM-220 | ~~NG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue): NovaGold, half-owner of the undeveloped Donlin gold project in Alaska; losses; ~$2.1B; no deep dive | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
