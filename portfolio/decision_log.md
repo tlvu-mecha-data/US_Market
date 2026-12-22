@@ -3691,3 +3691,8 @@ Format:
 - Method: EV/owner earnings ~$500M unlevered; EV $11.3B = 22.5x; growth 12%, nothing paid out, exit 15x, MOS 40%. Webull only.
 - Review on: FY2026 10-K (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — PNFP (Pinnacle Financial, merged with Synovus) — Watch, buy price $71.54 (Duet)
+- Price $85.13 (Webull close 2026-12-19), book $96.76/share (0.88x), TTM EPS $7.46 with merger costs. Expected ~15.5%/yr.
+- Normal ROE 10.5% on combined book (old Pinnacle 6.7-10.4%, goodwill-heavy). 20c test fails per share (~15c).
+- Main risk: Synovus merger integration and Southeast commercial real estate. Write-up: industries/banks/PNFP/.
