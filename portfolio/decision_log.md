@@ -8976,3 +8976,5 @@ USAC (USA Compression Partners, gas compressor rental, Energy Transfer is GP). B
 
 ## 2026-12-22 — UTL — Watch, buy price $22.13 (Duet)
 - Price $53.41 (Dec 19 close), ~4.6%/yr. ~1.5x book for ~9% ROE; EPS up every year; fails 20c. Details: `industries/utilities/UTL/`.
+## 2026-12-22 — DK — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Delek US (oil refiner in Texas, Arkansas, Louisiana; consolidates Delek Logistics). Too hard: net income 2020-25 was -$608M, -$128M, +$257M, +$20M, -$560M, -$23M (sum ~-$1.04B, Webull). TTM EPS ~$18.9 comes almost all from Q3 2026 ($1.13B net income on sharply lower cost of sales, likely a one-off regulatory credit; TODO confirm in the 10-Q). Small refineries without a clear cost edge; debt $3.39B vs equity $1.67B (Q3 2026). Price $56.05 (Dec 21 close), ~$3.4B.
