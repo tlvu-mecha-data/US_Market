@@ -1248,8 +1248,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-114 | ~~GSK~~ | pharma_biotech | neutral | Duet | done | Watch: buy $18.35 vs $47.78 | 2026-12-22 |
 | HCS-115 | ~~TAK~~ | pharma_biotech | neutral | Duet | done | Watch: buy $3.27 vs $21.23; debt | 2026-12-22 |
 | HCS-116 | ~~DEO~~ | beverages | headwind | Duet | done | Watch: buy $35.37 vs $96.66 | 2026-12-22 |
-| HCS-117 | CCEP | beverages | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Coca-Cola Europacific Partners | 2026-12-22 |
-| HCS-118 | FMX | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: FEMSA (ADR) | 2026-12-22 |
+| HCS-117 | ~~CCEP~~ | beverages | neutral | Duet | done | Watch: buy $25.84 vs $113.86 | 2026-12-22 |
+| HCS-118 | FMX | beverages | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: FEMSA (ADR) | 2026-12-22 |
 | HCS-119 | HLN | food_household | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Haleon (ADR) | 2026-12-22 |
 | HCS-120 | ABEV | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Ambev (ADR) | 2026-12-22 |
 | HCS-121 | ALC | medical_devices | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Alcon | 2026-12-22 |
