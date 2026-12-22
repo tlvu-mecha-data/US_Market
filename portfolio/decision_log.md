@@ -4047,3 +4047,8 @@ Format:
 ## 2026-12-22 — WDAY — Watch, buy price $79.52
 - Biggest risk: AI may cut headcount-based pricing; stock pay
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — JEF (Jefferies Financial) — Watch, buy price $21.66 (Duet)
+- Price $42.24 (Webull close 2026-12-19), book $46.65/share (0.91x). Expected ~8.2%/yr.
+- ROE ~7% average on start-of-year book (below our 12% bar); 20c test fails (~2c). High risk, 35% margin.
+- Main risk: trading/credit losses (2025 First Brands exposure in its Point Bonita fund [Reference]). Write-up: industries/asset_managers_brokers/JEF/.
