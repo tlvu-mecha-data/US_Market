@@ -7652,3 +7652,7 @@ Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49,
 - Decision: **Watch**, buy price $10.80 (20%/yr price; intrinsic $34.95, 40% MOS $20.97). Price $19.73 (Dec 21 close), ~10%/yr expected if mid-cycle profit returns.
 - Why: leading wake-boat maker; profit near zero in FY2026; bought Saxdor (Mar 2026) with ~$137M cash, debt now ~$173M; EV ~8x mid-cycle owner earnings of ~$70M.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — MNTN (MNTN) — Watch (close to buy), buy price $5.96 (Duet)
+- Price $6.28 (Webull 2026-12-22). Owner earnings ~$35M; EV ~$0.25B (~7x); price ~5% above buy. Expected ~17.6%/yr.
+- Main risk: growth stalling as Amazon and others sell streaming ads to small businesses.
+- Write-up: industries/media_entertainment/MNTN/.
