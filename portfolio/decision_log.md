@@ -4727,3 +4727,11 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 ## 2026-12-22 — CHEF (The Chefs' Warehouse) — Watch, buy price $28.64 (Duet)
 - Price $117.86 (close 2026-12-21). Unlevered owner earnings ~$175m [Inference], EV/OE ~31x. Intrinsic ~$61.85. Expected ~−4.5%/yr.
 - Main risk: fine-dining spending in a recession on ~4% margins.
+
+## 2026-12-22 — VMRK (Vivmark Residential, ex EQR + AVB) — Watch at $27.73 (Duet)
+
+- Decision: Watch. Buy price $27.73 (20%-a-year price; intrinsic $43.55 less 25% is $32.66). Price $66.335; ~5.8%/yr expected.
+- Why: largest US apartment REIT after the Aug 2026 EQR/AvalonBay merger, coastal high-barrier markets; 20x EV/OE, 3.5% growth,
+  integration risk.
+- Method: EV/owner earnings ~$3.4B before interest (combined core FFO basis), growth 3.5%, exit 18x, MOS 25%.
+- Review on: FY2026 results (Feb 2027) and first full combined year.

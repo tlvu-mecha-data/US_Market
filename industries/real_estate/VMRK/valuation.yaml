@@ -1,0 +1,46 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Combined run-rate: EQR core FFO ~$1.52B + AVB core FFO ~$1.60B = ~$3.12B, less ~$0.30B recurring capex, plus ~$0.65B interest = ~$3.47B; NOI-based check ~$3.4B. Used $3.4B before interest, before merger savings.
+ticker: VMRK
+name: Vivmark Residential (Equity Residential + AvalonBay)
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull Q3 2026 income, balance sheet and Dec 22 price; merger launch release (Aug 17, 2026, via finviz) - no SEC cache for the combined company
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Largest US apartment REIT: Equity Residential and AvalonBay merged Aug 17, 2026 (each AVB share = 2.793 new shares), >184,000 apartments in coastal
+  markets plus expansion cities. Q3 2026 GAAP loss -$735M includes ~$472M of merger costs and only ~6 weeks of AvalonBay. Trades as VMRK (old EQR/AVB tickers retired).'
+market:
+  price: 66.335
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 775
+balance_sheet:
+  short_term_debt: 1021
+  long_term_debt: 15981
+  lease_liabilities: 17
+  cash: 112
+  short_term_investments: 0
+  operating_cash_needed: 112
+  minority_interest: 731
+  non_operating_assets: 0
+history: null
+assumptions:
+  normalized_owner_earnings: 3400
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

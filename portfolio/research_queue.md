@@ -631,6 +631,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-44 | ~~GL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $104.05 (intrinsic $183; price $140.37, 1.6x book, ~9.4x EPS, ~12.2%/yr). DOJ/SEC probes closed 2025; agent-practice risk | 2026-12-22 |
 | 82-45 | ~~CPT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.44 (intrinsic $68; price $97.73, 19.4x EV/OE ~$0.74B, ~5.9%/yr). Sun Belt apartments, low debt | 2026-12-22 |
 | 82-46 | ~~FRT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $41.14 (intrinsic $80; price $108.10, 18.7x EV/OE ~$0.78B, ~7.2%/yr). Best suburban retail sites, low debt | 2026-12-22 |
+| 82-47 | ~~VMRK~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $27.73 (intrinsic $44; price $66.335, 20.3x EV/OE ~$3.4B, ~5.8%/yr). EQR + AvalonBay merged Aug 2026 | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap industrials, materials, energy and utilities with no deep dive yet (added 2026-12-22)
 
