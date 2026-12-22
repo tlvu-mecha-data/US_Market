@@ -677,8 +677,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-037 | ~~SPXC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $78.33 (price $159.58, ~5.6%/yr) | 2026-12-22 |
 | IMS-038 | ~~ESAB~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $21.31 (price $76.99, ~3.6%/yr) | 2026-12-22 |
 | IMS-039 | ~~DY~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $71.25 (price $181.07, ~6.6%/yr) | 2026-12-22 |
-| IMS-040 | AXTA | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Axalta Coating Systems Ltd., public float $7.5B | 2026-12-22 |
-| IMS-041 | AAL | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: American Airlines Group Inc., public float $7.4B | 2026-12-22 |
+| IMS-040 | ~~AXTA~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $16.12 (price $37.24, ~5.5%/yr; AkzoNobel merger pending) | 2026-12-22 |
+| IMS-041 | AAL | transportation | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: American Airlines Group Inc., public float $7.4B | 2026-12-22 |
 | IMS-042 | CWST | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: CASELLA WASTE SYSTEMS INC, public float $7.2B | 2026-12-22 |
 | IMS-043 | BMI | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: BADGER METER INC, public float $7.2B | 2026-12-22 |
 | IMS-044 | KNX | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Knight-Swift Transportation Holdings Inc., public float $7.1B | 2026-12-22 |

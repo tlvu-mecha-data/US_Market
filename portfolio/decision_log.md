@@ -4707,3 +4707,10 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 - Why: best suburban retail locations, 55+ years of dividend raises; but 18.7x EV/OE, ~4% growth.
 - Method: EV/owner earnings ~$0.78B before interest, growth 4%, 90% paid out, exit 17x, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — AXTA (Axalta) — Watch at $16.12 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $16.12 (20%-a-year price; intrinsic $31.69 stand-alone). Price $37.24 (2026-12-19); ~5.5%/yr expected.
+- Why: refinish paint franchise, margin 7% -> 14%; but sales flat since 2022, debt $3.0B, and an all-stock merger with AkzoNobel
+  pending (EU cleared with a divestiture).
+- Method: EV/owner earnings ~$640M; EV $10.6B = 16.6x; growth 3%, exit 14x, MOS 30%. Webull FY2020-25.
+- Review on: merger close; then study the combined company.
