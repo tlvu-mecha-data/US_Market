@@ -7192,3 +7192,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Why: losing Calvin Klein/Tommy Hilfiger licenses; operating profit before one-offs $301M (FY2025) to ~$58M TTM; $459M of investments on the balance sheet; modest debt.
 - Main risk: owned brands may not replace lost licenses.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — MNSO (MINISO ADS): Watch at $8.71
+- Price $9.76 (Dec 21 close), ~12% above buy, ~17.7%/yr expected. High risk, MOS 40%.
+- Core unlevered owner earnings ~RMB2.5B; debt-funded ~29% Yonghui stake is a capital-allocation red flag (net income halved in 2025). Duet consumer lane (row 92i).
