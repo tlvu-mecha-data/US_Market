@@ -8324,3 +8324,16 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 
 ## 2026-12-22 — CX — Watch, buy price $4.74 (Duet, large industrials/materials/energy/utilities lane)
 Cemex (Mexico, cement; ADS = 10 CPOs). Buy price $4.74 vs $9.06 (Dec 21 close), expected ~8.9%/yr. ~11x a cautious mid-cycle unlevered owner earnings of ~$1.7B (EBITDA ~$3.4B less capex, cash tax, leases); 9M 2026 EBITDA +22%, FCF from operations ~$1.4B. Debt cut from $11.2B (2019) to $6.1B; $1B perpetual notes treated as debt. Cyclical, Mexico-heavy, long history of over-borrowing. High risk, MOS 40%, exit 9x, 11% discount.
+## 2026-12-22 — HAFN — Too hard; product tankers, profit follows charter rates ($8.54); no deep dive
+## 2026-12-22 — DHT — Too hard; crude tankers, profit follows charter rates ($22.45); no deep dive
+## 2026-12-22 — STNG — Too hard; product tankers, profit follows charter rates ($78.85); no deep dive
+## 2026-12-22 — ZIM — Too hard; container shipping, profit follows charter rates ($33.12); no deep dive
+## 2026-12-22 — TRMD — Too hard; product tankers, profit follows charter rates ($37.11); no deep dive
+## 2026-12-22 — SBLK — Too hard; dry bulk ships, profit follows charter rates ($28.06); no deep dive
+## 2026-12-22 — TNK — Too hard; tankers, profit follows charter rates ($90.73); no deep dive
+## 2026-12-22 — DAC — Too hard; container ship leasing, profit follows charter rates ($147.17); no deep dive
+## 2026-12-22 — CMRE — Too hard; container and dry bulk ships, profit follows charter rates ($13.57); no deep dive
+## 2026-12-22 — NAT — Too hard; crude tankers, profit follows charter rates ($6.87); no deep dive
+## 2026-12-22 — GSL — Too hard; container ship leasing, profit follows charter rates ($41.13); no deep dive
+## 2026-12-22 — FLNG — Too hard; LNG carriers, profit follows charter rates ($20.97); no deep dive
+- Same rule as INSW in the transportation study (Duet mid/small cap lane, foreign list).

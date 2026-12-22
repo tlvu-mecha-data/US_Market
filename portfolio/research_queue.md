@@ -994,30 +994,30 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-194 | ~~OMAB~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.07 (price $98.70, ~9%/yr) | 2026-12-22 |
 | IMS-195 | ~~SSRM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner, losses 2023-24 (Copler accident); no deep dive | 2026-12-22 |
 | IMS-196 | ~~WFG~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: lumber, losses 2023-25; no deep dive | 2026-12-22 |
-| IMS-197 | HAFN | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Hafnia (tankers), $4.7B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-197 | ~~HAFN~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-198 | ~~GLNG~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: floating LNG, losses 2020 and 2023; no deep dive | 2026-12-22 |
 | IMS-199 | ~~AQN~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2022 and 2024, restructuring; no deep dive | 2026-12-22 |
-| IMS-200 | DHT | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: DHT Holdings (tankers), $4.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-201 | STNG | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Scorpio Tankers, $4.1B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-202 | CAAP | transportation | tailwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Corporacion America Airports, $4.0B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-203 | ZIM | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: ZIM Integrated Shipping (Israel), $4.0B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-200 | ~~DHT~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: crude tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
+| IMS-201 | ~~STNG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
+| IMS-202 | CAAP | transportation | tailwind | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Corporacion America Airports, $4.0B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-203 | ~~ZIM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container shipping, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-204 | PAM | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Pampa Energia (Argentina), $3.9B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-205 | TRMD | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: TORM (tankers), $3.9B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-205 | ~~TRMD~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-206 | TGS | energy | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Transportadora de Gas del Sur (Argentina), $3.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-207 | CIG | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Cemig (Brazil), $3.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-208 | KEN | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Kenon Holdings (Israel, power), $3.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-209 | SBLK | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Star Bulk Carriers, $3.3B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-210 | TNK | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Teekay Tankers, $3.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-211 | DAC | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Danaos (container ships), $2.7B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-209 | ~~SBLK~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: dry bulk ships, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
+| IMS-210 | ~~TNK~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
+| IMS-211 | ~~DAC~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container ship leasing, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-212 | FSM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Fortuna Mining (silver and gold), $2.4B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-213 | ERO | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Ero Copper (Brazil), $2.1B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-214 | CEPU | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Central Puerto (Argentina), $1.8B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-215 | ATS | industrial_machinery | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: ATS Corporation (Canada, automation), $1.7B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-216 | CMRE | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Costamare (container ships), $1.7B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-217 | NAT | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Nordic American Tankers, $1.5B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-216 | ~~CMRE~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container and dry bulk ships, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
+| IMS-217 | ~~NAT~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: crude tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-218 | SVM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Silvercorp Metals, $1.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-219 | GSL | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Global Ship Lease, $1.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-220 | FLNG | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: FLEX LNG (LNG ships), $1.2B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-219 | ~~GSL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container ship leasing, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
+| IMS-220 | ~~FLNG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: LNG carriers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-221 | LOMA | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Loma Negra (Argentina, cement), $1.1B (Webull 2026-12-22) | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap tech and communication companies with no deep dive yet (added 2026-12-22)
