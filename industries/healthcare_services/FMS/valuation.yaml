@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 0.5 share).
+# history: EUR millions (ratios only). FX used: 1 EUR = 1.174 USD [Inference: implied from Webull data for UL and SNY].
+
+ticker: "FMS"
+name: "Fresenius Medical Care AG (ADR)"
+industry: "healthcare_services"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2023-2025; price Webull pre_close = close 2026-12-21. Webull's snapshot book value and P/B look per share, not per ADR [Inference]. TODO: need 20-F check of minority distributions and lease payments."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~EUR 1.15bn (~$1.35bn) = operating profit EUR 1.83bn after 22% tax (EUR 1.43bn), capex ~ D&A after lease depreciation, less ~EUR 0.2-0.3bn owed to clinic partners [Inference]. Clinic leases (EUR 2.9bn) counted as debt."
+
+market:
+  price: 21.24
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 558.6
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), EUR x 1.174"
+  short_term_debt: 2580     # EUR 2,197m
+  long_term_debt: 6682      # EUR 5,692m
+  lease_liabilities: 3412   # EUR 2,906m
+  cash: 2173                # EUR 1,851m
+  short_term_investments: 0
+  operating_cash_needed: 600
+  minority_interest: 0      # partners' share taken out of owner earnings
+  non_operating_assets: 1554  # EUR 1,323m long-term investments
+
+history:
+  - {year: 2020, revenue: 17859, net_income: 1164, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 17619, net_income: 969, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 19398, net_income: 673, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 19454, net_income: 499, dividends: 329, buybacks_net: 0, equity_end: , d_and_a: 1752, capex: 711, sbc: , interest_expense: 395, other_adjustments: 0}
+  - {year: 2024, revenue: 19336, net_income: 538, dividends: 349, buybacks_net: 0, equity_end: , d_and_a: 1742, capex: 722, sbc: , interest_expense: 381, other_adjustments: 0}
+  - {year: 2025, revenue: 19628, net_income: 978, dividends: 423, buybacks_net: 585, equity_end: 13310, d_and_a: 1500, capex: 937, sbc: , interest_expense: 360, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1350
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

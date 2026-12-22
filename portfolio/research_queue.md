@@ -1266,7 +1266,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-122 | ~~PHG~~ | medical_devices | neutral | Duet | done | Too hard: recall, consent decree | 2026-12-22 |
 | HCS-123 | ~~KOF~~ | beverages | neutral | Duet | done | Watch: buy $44.10 vs $112.10 | 2026-12-22 |
 | HCS-124 | ~~SNN~~ | medical_devices | neutral | Duet | done | Watch: buy $12.15 vs $31.60 | 2026-12-22 |
-| HCS-125 | FMS | healthcare_services | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Fresenius Medical Care (ADR) | 2026-12-22 |
+| HCS-125 | ~~FMS~~ | healthcare_services | neutral | Duet | done | Watch: buy $0.77 vs $21.24; intrinsic $14.10 | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
 

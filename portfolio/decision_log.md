@@ -7074,3 +7074,5 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 ## 2026-12-22 — ONDS — Too hard (Duet)
 - Price $4.88 (Webull 2026-12-22). Operating loss ~$360M TTM; profit only from one-time gains.
 - Revisit: A full year of positive GAAP operating profit.
+## 2026-12-22 — FMS (Fresenius Medical Care) — Watch at $0.77 (Duet foreign lane)
+- Price $21.24; ~15x owner earnings ~$1.35bn; net debt incl. leases ~$10.5bn; flat sales; fails 20c. ~1%/yr; intrinsic $14.10.
