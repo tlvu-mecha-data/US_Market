@@ -252,6 +252,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HBB](../industries/building_construction/HBB/research.md) | building_construction | neutral | $28.69 | 2026-12-21 | $31.20 | **$18.30** | 56.8% above | 6.4% | 21.7% | -19.8% | EV/OE 11.6x | 2026-12-22 |
 |  | [AEO](../industries/retail/AEO/research.md) | retail | neutral | $19.49 | 2026-12-21 | $22.76 | **$12.39** | 57.3% above | 7.9% | 17.6% | — | EV/OE 10.6x | 2026-12-22 |
 |  | [MOV](../industries/apparel_luxury/MOV/research.md) | apparel_luxury | negative | $26.91 | 2026-12-21 | $28.52 | **$17.11** | 57.3% above | 7.4% | 11.6% | — | EV/OE 10.4x | 2026-12-22 |
+|  | [MRTN](../industries/transportation/MRTN/research.md) | transportation | neutral | $11.77 | 2026-12-19 | $10.81 | **$7.48** | 57.4% above | 6.9% | 8.1% | -31.1% | EV/OE 14.8x | 2026-12-22 |
 |  | [NFG](../industries/utilities/NFG/research.md) | utilities | tailwind | $68.63 | 2026-12-19 | $70.31 | **$43.49** | 57.8% above | 8.8% | 19.4% | 30.2% | P/B 1.64x | 2026-12-22 |
 |  | [FLXS](../industries/building_construction/FLXS/research.md) | building_construction | neutral | $57.83 | 2026-12-21 | $67.11 | **$36.63** | 57.9% above | 7.8% | 10.7% | — | EV/OE 11.0x | 2026-12-22 |
 |  | [TM](../industries/autos/TM/research.md) | autos | headwind | $217.56 | 2026-12-21 | $278.91 | **$137.61** | 58.1% above | 8.1% | 12.7% | 14.4% | EV/OE 11.1x | 2026-12-21 |
