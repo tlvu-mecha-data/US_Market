@@ -3993,3 +3993,7 @@ Format:
 ## 2026-12-22 — TEL — Watch, buy price $112.48
 - Biggest risk: Car and industrial cycle
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — CVLT (Commvault) — Too hard (Duet)
+- Price: $180.92. Reason: revenue flat for four quarters; GAAP operating margin ~7% after stock pay (~16% of revenue); ~90x owner earnings.
+- Look again: growth back above ~10% with GAAP operating margin above ~15%.
