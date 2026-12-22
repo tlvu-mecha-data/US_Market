@@ -51,3 +51,7 @@ See valuation.md. EV ~$0.93B (market value ~$1.25B − ~$0.32B excess cash and i
 **Watch.** Very profitable and debt-free, but relies on its parent as its main customer; it needs to fall about 23% to reach the buy price. Main risk: dependence on its controlling parent HCI as its main customer.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 25, 2026; same figures as the 10-K): revenue $217.0M, operating profit $106.0M after only $2.6M stock pay, net income $82.7M, operating cash flow $100.3M; cash $305.4M at year end ($350M of cash and investments at Q3 2026, as modelled), no debt; diluted shares 80.2M for FY2025 vs 89.5M used, which is the more careful count. Almost all revenue still comes from HCI Group, its former parent. Buy price $10.84 held.

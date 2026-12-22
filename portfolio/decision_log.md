@@ -10695,3 +10695,6 @@ H1 2026 6-K: operating income $43.3M, double H1 2025; normal operating profit ra
 
 ## 2026-12-22 — JOYY — annual-report check (Duet)
 - Checked against the FY2025 annual results (same figures as the 20-F): revenue $2,124.2M, GAAP operating profit $55.8M after $25.8M stock pay and $54.2M of acquired amortization, net income $222.5M mostly from interest and investment income; net cash $3,258M at year end (cash, deposits, short-term investments and $2,059M of long-term deposits and held-to-maturity securities, less $10.7M of loans), $3,007M by Q3 2026 after ~$332M of 2025 dividends and buybacks; equity investments $551.8M still counted at zero. Share count corrected to the Q3 2026 diluted average, 987.1M shares (49.4M ADS), from 47.6M. Buy price changed from $53.94 to $51.98 (intrinsic $86.63, ~8%/yr at $86.22).
+
+## 2026-12-22 — XZO — annual-report check (Duet)
+- Checked against the FY2025 annual results (Feb 25, 2026; same figures as the 10-K): revenue $217.0M, operating profit $106.0M after only $2.6M stock pay, net income $82.7M, operating cash flow $100.3M; cash $305.4M at year end ($350M of cash and investments at Q3 2026, as modelled), no debt; diluted shares 80.2M for FY2025 vs 89.5M used, which is the more careful count. Almost all revenue still comes from HCI Group, its former parent. Buy price $10.84 held.
