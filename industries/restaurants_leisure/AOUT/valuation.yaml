@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AOUT"
+name: "American Outdoor Brands, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: operating loss in FY2022-FY2026 (only FY2021 was profitable, in the pandemic boom); last four quarters about breakeven; products made in Asia are exposed to tariffs"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end 30 April), quarters Q3 FY2026-Q2 FY2027, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Outdoor, hunting, fishing and shooting-accessory brands (e.g. Caldwell, BUBBA, Crimson Trace, Hooyman, Grilla) spun off from Smith & Wesson in 2020 [Reference]. Revenue $277M (FY2021), $248M, $191M, $201M, $222M, $191M (FY2026); operating profit $23.5M (FY2021), then -$56.5M (incl. $67.8M write-off), -$12.7M, -$12.5M, -$0.2M, -$9.0M (incl. $3.4M one-offs); last four quarters ~-$0.1M [Fact, Webull]. No debt; cash $31M (Oct 2026). Buybacks $3-14M a year [Fact, Webull cash flow]."
+
+market:
+  price: 16.78             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 12.96  # Q2 FY2027 diluted average
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 31.1
+  short_term_investments: 0
+  operating_cash_needed: 15    # [Inference] seasonal inventory
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 276.7, net_income: 18.4, dividends: 0, buybacks_net: -0.4, equity_end: 279.9, d_and_a: 19.8, capex: 4.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 247.5, net_income: -64.9, dividends: 0, buybacks_net: 14.2, equity_end: 203.0, d_and_a: 17.0, capex: 6.6, sbc: , interest_expense: 0.3, other_adjustments: 67.8}
+  - {year: 2023, revenue: 191.2, net_income: -12.0, dividends: 0, buybacks_net: 2.9, equity_end: 191.9, d_and_a: 16.5, capex: 4.9, sbc: , interest_expense: 0.8, other_adjustments: 0}
+  - {year: 2024, revenue: 201.1, net_income: -12.2, dividends: 0, buybacks_net: 5.3, equity_end: 177.9, d_and_a: 16.1, capex: 6.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 222.3, net_income: -0.1, dividends: 0, buybacks_net: 3.2, equity_end: 177.6, d_and_a: 13.3, capex: 3.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 190.5, net_income: -9.2, dividends: 0, buybacks_net: 4.5, equity_end: 165.9, d_and_a: 12.4, capex: 2.5, sbc: , interest_expense: 0.3, other_adjustments: 3.4}
+
+assumptions:
+  normalized_owner_earnings: 8     # UNLEVERED [Inference], reference only. Operating profit ~breakeven plus ~$8M amortization of
+                                   # bought brands (non-cash); depreciation ~ capex; little tax due to past losses.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.10
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

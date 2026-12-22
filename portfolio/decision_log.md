@@ -8685,3 +8685,9 @@ Rocket Lab (Electron small launch, Neutron medium rocket in development, spacecr
 - Price $5.365 (Webull 2026-12-22). Owner earnings ~$5.9M; EV ~$0.075B (~13x). Expected ~11%/yr.
 - Main risk: slow growth at a very small company.
 - Write-up: industries/it_services/TRAK/.
+
+## 2026-12-22 — AOUT: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $16.78 (Dec 21 close). Reference buy price $4.95.
+- Why: no operating profit since FY2021; about breakeven now; priced at ~25x owner earnings that it isn't yet earning.
+- Plain-English doc: pending (Claude Docs daily limit).
