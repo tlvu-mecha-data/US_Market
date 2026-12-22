@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MRVL"
+name: "Marvell Technology, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year ends late Jan), quarterly Q4 FY2026-Q3 FY2027, Q3 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "GAAP EPS FY2021-26 $2.34 (gain), -0.41, -0.53, -0.19, -1.08, -1.02, 3.07 (FY2026 includes gain on selling the auto Ethernet unit, investing inflow ~2.5B); TTM $1.58. TTM revenue 10,531 (Q3 FY2027 alone 3,155); TTM operating profit 1,847 after ~$0.9-1.0B of acquisition amortization. FY2026: operating cash 1,751, capex 359, dividends 205, buybacks 1,961. Q3 FY2027: debt 4,965, cash 3,922, goodwill 13,979, equity 19,065, 878m shares (922m diluted)."
+
+market:
+  price: 174.9
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 900
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 4965
+  lease_liabilities: 0
+  cash: 3922
+  short_term_investments: 0
+  operating_cash_needed: 400
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 4508, net_income: -421, dividends: 191, buybacks_net: -245, equity_end: 15768, d_and_a: 1245, capex: 187, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 5920, net_income: -164, dividends: 204, buybacks_net: 24, equity_end: 15620, d_and_a: 1392, capex: 217, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 5508, net_income: -933, dividends: 207, buybacks_net: 51, equity_end: 14840, d_and_a: 1398, capex: 350, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5767, net_income: -885, dividends: 208, buybacks_net: 637, equity_end: 13430, d_and_a: 1357, capex: 292, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 8195, net_income: 2670, dividends: 205, buybacks_net: 1961, equity_end: 14610, d_and_a: 1291, capex: 359, sbc: , interest_expense: , other_adjustments: -1800}
+
+assumptions:
+  normalized_owner_earnings: 2600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
