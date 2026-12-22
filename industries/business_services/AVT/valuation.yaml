@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal years end late June.
+# OE basis (to the whole firm, since EV is used): [Inference] chip distribution is cyclical: GAAP operating profit before the
+# "unusual" line was 366, 970, 1,215, 897, 622, 860 in FY2021-26; the Sep 2026 quarter alone made ~498 on a memory and AI
+# upswing (revenue 10.7B). Mid-cycle ~900 (FY2022-26 average) x (1-0.23) = ~690. Stock pay is inside GAAP operating profit. Capex ~75-225.
+ticker: AVT
+name: Avnet, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (June years), quarters to Sep 2026, Sep 2026 balance sheet, Webull price; no 10-K read
+notes: Lean deep dive 2026-12-22 (Duet eighth pass). Distributes chips and other electronic components (Avnet, Farnell). ~3%
+  operating margin; ~$8B inventory and ~$7.8B receivables. Debt 4.17B, cash 0.24B (Oct 3, 2026); interest ~$250M a year.
+market:
+  price: 76.01
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 86.0
+balance_sheet:
+  short_term_debt: 861
+  long_term_debt: 3306
+  lease_liabilities: 0
+  cash: 237
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 19535, net_income: 193, dividends: 84, buybacks_net: 0, equity_end: 4084, d_and_a: 132, capex: 50, sbc: 0}
+- {year: 2022, revenue: 24311, net_income: 692, dividends: 98, buybacks_net: 184, equity_end: 4193, d_and_a: 102, capex: 49, sbc: 0}
+- {year: 2023, revenue: 26537, net_income: 771, dividends: 106, buybacks_net: 222, equity_end: 4752, d_and_a: 89, capex: 195, sbc: 0}
+- {year: 2024, revenue: 23757, net_income: 499, dividends: 112, buybacks_net: 163, equity_end: 4926, d_and_a: 87, capex: 226, sbc: 0}
+- {year: 2025, revenue: 22201, net_income: 240, dividends: 113, buybacks_net: 303, equity_end: 5011, d_and_a: 72, capex: 147, sbc: 0}
+- {year: 2026, revenue: 27633, net_income: 334, dividends: 114, buybacks_net: 138, equity_end: 5023, d_and_a: 77, capex: 74, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 690
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

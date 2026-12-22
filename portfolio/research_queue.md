@@ -725,10 +725,10 @@ below are free for whichever worker runs out first (rule 5).
 | IM-263 | ~~AA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (losses over the cycle); Alcoa: aluminum and alumina, bauxite mines; no deep dive | 2026-12-22 |
 | IM-264 | ~~SNX~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $84.19 vs $238.41 (Dec 21), ~2.1%/yr | 2026-12-22 |
 | IM-265 | ~~ARW~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $90.85 vs $172.88 (Dec 21), ~7.9%/yr | 2026-12-22 |
-| IM-266 | LFUS | electrical_equipment | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
-| IM-267 | UHAL | transportation | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
-| IM-268 | WSC | business_services | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
-| IM-269 | AVT | business_services | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
+| IM-266 | ~~LFUS~~ | electrical_equipment | neutral | Duet | done | Done 2026-12-22: Watch, buy price $158.22 vs $388.19 (Dec 21), ~-1%/yr | 2026-12-22 |
+| IM-267 | ~~UHAL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (can't estimate owner earnings: ~$3B/yr capex mixes fleet upkeep and storage growth, free cash flow negative 5 years, profit down from $1.12B to $83M); no deep dive | 2026-12-22 |
+| IM-268 | ~~WSC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy price $1.49 vs $17.21 (Dec 21), ~5%/yr (intrinsic $14.77) | 2026-12-22 |
+| IM-269 | ~~AVT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.72 vs $76.01 (Dec 21), ~1.5%/yr (intrinsic $70.03) | 2026-12-22 |
 | IM-270 | ~~SYM~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard (thin profit, short record); Symbotic: warehouse robots, mostly for Walmart; no deep dive | 2026-12-22 |
 | IM-271 | REZI | building_construction | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
 | IM-272 | ~~RAL~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard (short record); Ralliant: test and measurement business spun off from Fortive in mid-2025; no deep dive | 2026-12-22 |

@@ -10867,3 +10867,15 @@ Reviewed owner earnings, cash and debt for the lane's remaining Watch names (WMT
 
 ## 2026-12-22 — NWL — Too hard (Duet, mid/small consumer)
 NWL (Newell Brands Inc.). Too hard: sales falling since 2022 ($9.5B to $7.2B), losses 2023-2025, interest cost ~$330M a year against operating profit of $38M. Not valued. Source: Webull. Details: industries/food_household/NWL/.
+
+## 2026-12-22 — LFUS — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Littelfuse: Watch, buy price $158.22 vs $388.19 (Dec 21), ~-1%/yr. ~$9.8B EV on ~$385M mid-cycle unlevered owner earnings (~25x); 2026 upswing not counted. Net cash. Charges every year ($320M in 2025); fails the retained test. Webull only; 10-K TODO.
+
+## 2026-12-22 — AVT — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Avnet: Watch, buy price $12.72 vs $76.01 (Dec 21), ~1.5%/yr (intrinsic $70.03). ~$10.3B EV on ~$690M mid-cycle unlevered owner earnings (~15x). Debt $4.17B, cash $0.24B (Oct 2026); fails the retained test (14c). Webull only; 10-K TODO.
+
+## 2026-12-22 — WSC — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+WillScot: Watch (high risk), buy price $1.49 vs $17.21 (Dec 21), ~5%/yr (intrinsic $14.77). ~$6.6B EV on ~$480M normal unlevered owner earnings (~14x); profit falling, $371M and $348M charges in 2024-25, debt $3.45B vs equity $0.96B. Webull only; 10-K TODO.
+
+## 2026-12-22 — UHAL — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+U-Haul Holding: truck and trailer rental, self-storage, and its own insurers; ~$10.0B at $51.47 (Dec 21; ~194M shares). Net income fell from $1,124M (FY2022, March year) to $924M, $629M, $367M and $83M (FY2026) as depreciation rose from $483M to $1,183M and truck resale gains faded. Capex runs ~$3.0-3.5B a year against cash from operations of ~$1.5-1.8B, so free cash flow has been negative for five years; we cannot split that spending between upkeep of the truck fleet and growth in storage, so owner earnings cannot be estimated in a reasonable range. Debt $8.2B, cash $1.0B (Sep 2026); insurance subsidiaries hold ~$3.0B of investments. Webull annual statements and Sep 2026 balance sheet.

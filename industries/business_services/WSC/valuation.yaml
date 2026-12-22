@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] rents mobile offices and portable storage. GAAP operating profit
+# before the "unusual" line: 684 (2023), 635 (2024), 524 (2025), TTM to Sep 2026 ~477 (falling). Normal ~490 x (1-0.25) =
+# ~370 + amortisation of deal intangibles after tax ~70 = ~440; unlevered free cash flow averaged ~550 in 2023-25 (cash from operations less fleet capex plus after-tax interest), so ~480. Fleet capex (250-490) roughly equals fleet depreciation
+# (~330), so no further cut. Stock pay inside GAAP operating profit. "Unusual" charges were 371M (2024) and 348M (2025).
+ticker: WSC
+name: WillScot Holdings Corporation
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; no 10-K read
+notes: Lean deep dive 2026-12-22 (Duet eighth pass). Biggest US renter of mobile offices and storage boxes (after the 2020
+  Mobile Mini merger). Bought back ~$2.3B of stock 2021-25 with borrowed money; debt 3.45B, cash 0.02B, equity 0.96B (Sep 2026).
+market:
+  price: 17.21
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 181.8
+balance_sheet:
+  short_term_debt: 35
+  long_term_debt: 3414
+  lease_liabilities: 0
+  cash: 15
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1273, net_income: 74, dividends: 0, buybacks_net: 11, equity_end: 2064, d_and_a: 247, capex: 189, sbc: 0}
+- {year: 2021, revenue: 1673, net_income: 160, dividends: 0, buybacks_net: 356, equity_end: 1997, d_and_a: 318, capex: 309, sbc: 0}
+- {year: 2022, revenue: 2143, net_income: 340, dividends: 0, buybacks_net: 741, equity_end: 1565, d_and_a: 344, capex: 487, sbc: 0}
+- {year: 2023, revenue: 2365, net_income: 476, dividends: 0, buybacks_net: 818, equity_end: 1261, d_and_a: 339, capex: 249, sbc: 0}
+- {year: 2024, revenue: 2396, net_income: 28, dividends: 0, buybacks_net: 270, equity_end: 1019, d_and_a: 385, capex: 299, sbc: 0}
+- {year: 2025, revenue: 2281, net_income: -53, dividends: 51, buybacks_net: 90, equity_end: 856, d_and_a: 430, capex: 342, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 480
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

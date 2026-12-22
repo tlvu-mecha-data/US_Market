@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit before the "unusual" line (restructuring,
+# impairments; it recurs every year at 9-108M, 320M in 2025 with a goodwill write-down) was 206, 394, 544, 389, 267, 358 in
+# 2020-25; 2026 is running ~600 on a data-center and industrial upswing. Mid-cycle ~430 (after ~40/yr of recurring
+# restructuring) x (1-0.21) = ~340 + deal amortisation after tax ~45 = ~385. Stock pay is inside GAAP operating profit.
+ticker: LFUS
+name: Littelfuse, Inc.
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; no 10-K read
+notes: Lean deep dive 2026-12-22 (Duet eighth pass). Fuses, circuit protection, power semiconductors and sensors for
+  electronics, cars and industry. 2025 loss came from $320M of charges (mostly impairment). Debt 0.63B, cash 0.83B (Sep 2026).
+market:
+  price: 388.19
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 25.7
+balance_sheet:
+  short_term_debt: 100
+  long_term_debt: 530
+  lease_liabilities: 0
+  cash: 825
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1446, net_income: 130, dividends: 47, buybacks_net: 4, equity_end: 1609, d_and_a: 96, capex: 56, sbc: 0}
+- {year: 2021, revenue: 2080, net_income: 284, dividends: 50, buybacks_net: 0, equity_end: 1893, d_and_a: 99, capex: 91, sbc: 0}
+- {year: 2022, revenue: 2514, net_income: 373, dividends: 56, buybacks_net: 1, equity_end: 2211, d_and_a: 121, capex: 104, sbc: 0}
+- {year: 2023, revenue: 2363, net_income: 259, dividends: 62, buybacks_net: 0, equity_end: 2480, d_and_a: 137, capex: 86, sbc: 0}
+- {year: 2024, revenue: 2191, net_income: 100, dividends: 67, buybacks_net: 35, equity_end: 2413, d_and_a: 130, capex: 76, sbc: 0}
+- {year: 2025, revenue: 2386, net_income: -72, dividends: 72, buybacks_net: 5, equity_end: 2426, d_and_a: 135, capex: 68, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 385
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
