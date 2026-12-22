@@ -8622,3 +8622,6 @@ Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles
 - Decision: **Too hard** (unpredictable). Price $5.34 per ADS (Dec 21 close). Reference buy price $2.68.
 - Why: profit near zero; big buyers and Google control its economics; Expedia controls the company.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — CXDO — Too hard (Duet)
+- CXDO: Too hard. Profit margin is about 4% and the stock is ~41x earnings; growth now comes partly from an acquisition.
+- Revisit: after operating margin passes ~12%, or at ~15x owner earnings.
