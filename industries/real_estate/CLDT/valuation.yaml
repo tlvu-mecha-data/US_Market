@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "CLDT"
+name: "Chatham Lodging Trust"
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # hotel REIT, ~35 upscale extended-stay and select-service hotels (Residence Inn, Homewood,
+                           # Hampton); hotel profits swing with travel and wages
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Cash from operations $72M (2022), 76M, 74M, 64M (2025), TTM $80M. Interest paid $24-29M a year, TTM $23M. Capex $25-74M a year; Q1 2026's $98M looks like a hotel purchase funded with $85M of new debt [Inference]. Debt $405M, preferred ~$120M (4.8M shares at $25, counted as debt), cash $14M. Shares 46.6M plus ~2M partnership and long-term incentive units [Inference]."
+
+market:
+  price: 13.06
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 48.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 525      # $405M debt + ~$120M preferred stock
+  lease_liabilities: 0
+  cash: 14
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 0, net_income: 10, dividends: 8, buybacks_net: 0, d_and_a: 59, capex: 50, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2023, revenue: 0, net_income: 2, dividends: 22, buybacks_net: 0, d_and_a: 58, capex: 28, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: 4, dividends: 22, buybacks_net: 0, d_and_a: 61, capex: 74, sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: 15, dividends: 26, buybacks_net: 9, d_and_a: 60, capex: 25, sbc: , interest_expense: 24, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 75  # UNLEVERED. Cash from operations + interest ≈ $97-103M a year, less ~$25-30M hotel
+                                  # upkeep capex [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.02               # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess] hotel REIT
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

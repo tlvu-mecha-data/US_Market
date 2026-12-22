@@ -9285,3 +9285,8 @@ DNOW Inc. (distributes pipe, valves, fittings and pumps to oil, gas, chemical an
 
 ## 2026-12-22 — TALO — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 Talos Energy (offshore Gulf of Mexico oil and gas, Zama discovery stake in Mexico). Too hard: net income 2020-25 was -$466M, -$183M, +$382M, +$187M, -$76M, -$494M (Webull, 2025 incl. ~$451M unusual charges); shares rose from ~68M to ~175M with the EnVen and QuarterNorth deals. Profit depends on oil prices and hurricane-prone deepwater wells. Price $13.80 (Dec 21 close), ~$2.3B.
+
+## 2026-12-22 — CLDT (Chatham Lodging) — Watch, buy price $0.71 (Duet)
+- Price $13.06 (Webull 2026-12-22). Hotel REIT, ~15x owner earnings with little growth. Expected ~1%/yr.
+- Main risk: a travel slowdown while wages rise.
+- Write-up: industries/real_estate/CLDT/.

@@ -1443,8 +1443,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M269 | ~~CTO~~ | real_estate | see industry | Duet | done | Watch, buy $6.86 vs $18.92 (~3%/yr) | 2026-12-22 |
 | M270 | ~~PMT~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and servicing-rights bet | 2026-12-22 |
 | M271 | ~~BFS~~ | real_estate | see industry | Duet | done | Watch, buy $8.23 vs $27.56 (~4%/yr) | 2026-12-22 |
-| M272 | CLDT | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Chatham Lodging Trust, $0.61B | 2026-12-22 |
-| M273 | SAFE | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Safehold Inc., $0.60B | 2026-12-22 |
+| M272 | ~~CLDT~~ | real_estate | see industry | Duet | done | Watch, buy $0.71 vs $13.06 (~1%/yr) | 2026-12-22 |
+| M273 | SAFE | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Safehold Inc., $0.60B | 2026-12-22 |
 | M274 | FPH | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Five Point Holdings, LLC, $0.60B | 2026-12-22 |
 | M275 | ~~CRESY~~ | real_estate | see industry | Duet | done | Too hard: Argentina, holding company | 2026-12-22 |
 | M276 | UHT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; UNIVERSAL HEALTH REALTY INCOME TRUST, $0.52B | 2026-12-22 |
