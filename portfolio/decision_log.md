@@ -5522,3 +5522,10 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
 - Method: unlevered owner earnings ~$1.25B, EV/OE 16.2x, growth 4%, exit 13x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — ROAD (Construction Partners) — Watch at $15.54 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $15.54 (20%-a-year price; intrinsic $48.74). Price $74.23 (2026-12-19); ~0.3%/yr expected.
+- Why: Southeast and Texas road paving roll-up; revenue $0.9B -> $3.7B, margin ~3% -> ~8%; 20c passes (54c) but growth bought with
+  ~$1.6B of new debt; stock down ~50% from its high and still ~25x OE.
+- Method: EV/owner earnings ~$236M; EV ~$6.0B; growth 8%, exit 14x, MOS 30%. Webull FY2021-26.
+- Review on: Q1 FY2027 results (Feb 2027).
