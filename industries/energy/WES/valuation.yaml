@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/unit; units millions.
+# OE basis: [Inference] MLP, little entity tax. 2025 operating profit 1,601 + 146 one-offs = ~1,750 (2024: 1,976 less a ~296 gain
+# = ~1,680); plus ~$120M from Aris Water (bought Oct 2025 with cash and new units [Reference]) = ~1,870. Maintenance capex is
+# reported well below depreciation (711) [Reference]; half the gap (~230) is credited: OE ~2,100 before interest.
+ticker: WES
+name: Western Midstream Partners, LP
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per unit x units
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Gas, crude and produced-water gathering and processing, mostly in the
+  Delaware Basin; Occidental owns about half the units and supplies most of the volumes [Reference]. Q3 2026 debt 9,155, cash 45,
+  413M units. Distribution $3.64 in 2025 (~8.8% yield).
+market:
+  price: 41.90
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 413
+balance_sheet:
+  short_term_debt: 271
+  long_term_debt: 8884
+  lease_liabilities: 0
+  cash: 45
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 140
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2773, net_income: 516, dividends: 696, buybacks_net: 0, equity_end: 3200, d_and_a: 491, capex: 423, sbc: 0}
+- {year: 2021, revenue: 2877, net_income: 896, dividends: 534, buybacks_net: 217, equity_end: 3300, d_and_a: 552, capex: 314, sbc: 0}
+- {year: 2022, revenue: 3252, net_income: 1190, dividends: 736, buybacks_net: 488, equity_end: 3200, d_and_a: 582, capex: 487, sbc: 0}
+- {year: 2023, revenue: 3106, net_income: 999, dividends: 978, buybacks_net: 135, equity_end: 3200, d_and_a: 601, capex: 735, sbc: 0}
+- {year: 2024, revenue: 3605, net_income: 1537, dividends: 1246, buybacks_net: 0, equity_end: 3500, d_and_a: 650, capex: 834, sbc: 0}
+- {year: 2025, revenue: 3843, net_income: 1154, dividends: 1431, buybacks_net: 0, equity_end: 4100, d_and_a: 711, capex: 728, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 2100
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

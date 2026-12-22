@@ -4214,3 +4214,11 @@ Format:
 
 ## 2026-12-22 — INSP (Inspire Medical) — Too hard (Duet)
 - Price $54.90 (close 2026-12-21). Losses again in 2026 after two thin profit years; sleep apnea implant demand at risk from weight-loss drugs [Inference]. No debt, $453m cash.
+## 2026-12-22 — WES (Western Midstream) — Watch at $18.36 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $18.36 (20%-a-year price; intrinsic $46.12). Price $41.90 (2026-12-19); ~7.9%/yr expected, mostly
+  the ~8.8% distribution.
+- Why: Delaware Basin gathering and processing, operating profit doubled since 2020; but Occidental supplies most volumes, one
+  basin, debt $9.2B, pays out nearly all cash.
+- Method: EV/owner earnings ~$2.1B before interest; EV $26.8B = 12.7x; growth 3%, exit 11x, MOS 35%. Webull FY2020-25.
+- Review on: FY2026 results (Feb 2027).
