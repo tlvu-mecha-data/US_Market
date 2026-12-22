@@ -4751,3 +4751,8 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 - Method: unlevered owner earnings ~$2.9B (through-cycle EPS ~$5), EV/OE 13.2x, growth 3%, exit 11x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — CWST (Casella Waste) — Too hard (Duet mid/small cap lane)
+
+- Price $95.28 (2026-12-19). Reason: GAAP loss TTM, profit falling since 2022 while ~$1.0B of new shares and $1.38B debt fund
+  deals; free cash flow ~$84M vs ~$7.4B EV (~58x).
+- Look again: several years of rising profit and free cash flow per share.
