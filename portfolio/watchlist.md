@@ -49,6 +49,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.97 | 2026-12-21 | $57.74 | **$26.73** | 8.4% above | 17.8% | 15.8% | 23.3% | P/B 0.77x | 2026-12-21 |
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.25 | 2026-12-21 | $17.22 | **$10.33** | 8.9% above | 21.7% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.18 | 2026-12-21 | $15.57 | **$9.34** | 8.9% above | 19.9% | 11.8% | 107.7% | EV/OE 10.2x | 2026-12-22 |
+|  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.37 | 2026-12-21 | $16.09 | **$9.50** | 9.1% above | 16.2% | 9.3% | -12.3% | EV/OE 7.1x | 2026-12-22 |
 |  | [ONON](../industries/apparel_luxury/ONON/research.md) | apparel_luxury | neutral | $28.50 | 2026-12-21 | $46.14 | **$25.90** | 10.1% above | 17.5% | — | 38.5% | EV/OE 17.1x | 2026-12-22 |
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $34.65 | 2026-12-18 | $44.75 | **$31.32** | 10.6% above | 18.7% | 18.3% | 12.5% | P/B 1.86x | 2026-12-19 |
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $94.13 | 2026-12-18 | $125.64 | **$84.74** | 11.1% above | 16.1% | 24.0% | -23.6% | EV/OE 9.2x | 2026-12-19 |
@@ -349,6 +350,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CNS](../industries/asset_managers_brokers/CNS/research.md) | asset_managers_brokers | neutral | $62.39 | 2026-12-19 | $52.12 | **$36.30** | 71.9% above | 5.2% | 57.8% | 29.7% | EV/OE 20.0x | 2026-12-22 |
 |  | [CM](../industries/banks/CM/research.md) | banks | neutral | $103.68 | 2026-12-22 | $84.93 | **$60.07** | 72.6% above | 6.6% | 12.9% | 10.6% | P/B 1.93x | 2026-12-22 |
 |  | [JAKK](../industries/restaurants_leisure/JAKK/research.md) | restaurants_leisure | neutral | $30.75 | 2026-12-21 | $31.47 | **$17.79** | 72.8% above | 3.9% | 31.2% | — | EV/OE 12.4x | 2026-12-22 |
+|  | [WLFC](../industries/business_services/WLFC/research.md) | business_services | tailwind | $37.95 | 2026-12-19 | $37.38 | **$21.95** | 72.9% above | 7.2% | 12.4% | — | P/B 1.19x | 2026-12-22 |
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [NGVC](../industries/retail/NGVC/research.md) | retail | neutral | $27.88 | 2026-12-21 | $27.63 | **$16.07** | 73.4% above | 6.9% | 19.7% | 35.0% | EV/OE 14.4x | 2026-12-22 |
@@ -1284,6 +1286,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SPG](../industries/real_estate/SPG/research.md) | real_estate | neutral | $219.53 | 2026-12-21 | $118.98 | **$46.18** | 375.3% above | -0.4% | 89.1% | 36.4% | EV/OE 21.8x | 2026-12-21 |
 |  | [DTM](../industries/energy/DTM/research.md) | energy | neutral | $124.10 | 2026-12-19 | $56.63 | **$26.02** | 377.0% above | -3.6% | 9.0% | 12.5% | EV/OE 26.6x | 2026-12-22 |
 |  | [ROAD](../industries/building_construction/ROAD/research.md) | building_construction | tailwind | $74.23 | 2026-12-19 | $48.74 | **$15.54** | 377.8% above | 0.3% | 11.5% | 54.0% | EV/OE 25.9x | 2026-12-22 |
+|  | [AAT](../industries/real_estate/AAT/research.md) | real_estate | headwind | $19.18 | 2026-12-22 | $6.69 | **$4.01** | 378.3% above | 0.0% | — | — | EV/OE 17.8x | 2026-12-22 |
 |  | [PAA](../industries/energy/PAA/research.md) | energy | neutral | $24.01 | 2026-12-19 | $21.20 | **$5.01** | 379.2% above | 4.7% | 8.5% | — | EV/OE 14.4x | 2026-12-22 |
 |  | [CCS](../industries/homebuilders/CCS/research.md) | homebuilders | neutral | $41.97 | 2026-12-21 | $68.01 | **$8.72** | 381.5% above | 7.9% | 19.7% | -3.4% | EV/OE 11.1x | 2026-12-22 |
 |  | [ALX](../industries/real_estate/ALX/research.md) | real_estate | neutral | $241.90 | 2026-12-22 | $96.54 | **$50.08** | 383.0% above | 0.3% | — | — | EV/OE 20.0x | 2026-12-22 |
