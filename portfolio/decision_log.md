@@ -7013,3 +7013,6 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — PDFS — Too hard (Duet)
 - Price $34.37 (Webull 2026-12-22). GAAP EPS $0.38 TTM, P/E ~91.
 - Revisit: GAAP operating margin above ~15% for a full year.
+## 2026-12-22 — TIGO — Too hard (leverage; IV $54.63 vs $86.99, no positive buy)
+- Biggest risk: debt, LatAm FX
+- Write-up: see the company folder (Duet tech lane).
