@@ -4907,3 +4907,8 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 - Price $21.18 (Webull close 2026-12-19), TTM EPS $2.44 (8.7x), book $21.91/share (0.97x). Expected ~12.3%/yr.
 - ROE ~9-11%; EPS +5.6%/yr 2016-25 with dilutive mergers; 20c test fails per share (~8c).
 - Main risk: integrating Bremer (2025). Write-up: industries/banks/ONB/.
+
+## 2026-12-22 — OSIS (OSI Systems) — Watch, buy price $48.69 (Duet)
+- Price $193.06 (Webull 2026-12-22). Owner earnings ~$165M unlevered after working-capital drag [Inference]; EV ~$3.9B = ~24x. Growth 6%/5%, exit 14x, MOS 30%: intrinsic $132, about −1%/yr expected.
+- ROE ~16%; 20-cent test fails (14 cents). Main risk: profit outrunning cash on big government contracts; ~$1.0B convertible debt.
+- Write-up: `industries/tech_hardware/OSIS/`.

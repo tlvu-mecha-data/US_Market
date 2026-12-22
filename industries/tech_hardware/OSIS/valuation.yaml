@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OSIS"
+name: "OSI Systems, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # security scanners for airports, ports and borders (Rapiscan; big government contracts incl. Mexico),
+                           # optoelectronics parts, patient monitors (Spacelabs); lumpy orders; slow-paying government customers
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (June year-end), quarters Q4 FY2026-Q1 FY2027 and Q1 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Cash from operations lagged profit for years (receivables up from $291M to $747M on big government contracts); FY2026 CFO $276M was the first strong year. ~$1.0B convertible notes; $265M buybacks in FY2026."
+
+market:
+  price: 193.06            # Webull intraday 2026-12-22 (52-week range $184.41-$311.72)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 16.25  # diluted average Q1 FY2027
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 1.3
+  long_term_debt: 998.3
+  lease_liabilities: 0
+  cash: 236.3
+  short_term_investments: 65.7
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1183.2, net_income: 115.3, dividends: 0, buybacks_net: 106.8, equity_end: 638.4, d_and_a: 38.7, capex: 30.5, sbc: , interest_expense: 9.0, other_adjustments: 0}
+  - {year: 2023, revenue: 1278.4, net_income: 91.8, dividends: 0, buybacks_net: 27.0, equity_end: 726.2, d_and_a: 38.5, capex: 32.3, sbc: , interest_expense: 20.0, other_adjustments: 0}
+  - {year: 2024, revenue: 1538.8, net_income: 128.2, dividends: 0, buybacks_net: -6.2, equity_end: 863.5, d_and_a: 42.2, capex: 39.4, sbc: , interest_expense: 27.8, other_adjustments: 0}
+  - {year: 2025, revenue: 1713.2, net_income: 149.6, dividends: 0, buybacks_net: 72.4, equity_end: 951.1, d_and_a: 43.6, capex: 41.5, sbc: , interest_expense: 31.4, other_adjustments: 0}
+  - {year: 2026, revenue: 1786.0, net_income: 154.7, dividends: 0, buybacks_net: 264.6, equity_end: 833.0, d_and_a: 42.7, capex: 48.6, sbc: , interest_expense: 26.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 165 # UNLEVERED. Operating profit ~$215M (FY2026 $219M, 12% margin) + acquired amortization ~$15M = ~$230M
+                                 # x (1 - 20% tax) = ~$184M; less ~$20M a year for working capital that government contracts tie up [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.06               # [Inference] revenue +9%/yr FY2021-26, but +4% in FY2026; Q1 FY2027 lower y/y
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # buybacks
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
