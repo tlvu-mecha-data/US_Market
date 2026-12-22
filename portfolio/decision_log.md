@@ -5728,3 +5728,8 @@ Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 re
 ## 2026-12-22 — P — Watch, buy price $16.51
 - Biggest risk: Valuation far ahead of profit
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — ESNT (Essent Group) — Watch, buy price $45.72 (Duet)
+- Price $63.42 (Webull close 2026-12-19), TTM EPS $7.32 (8.7x), book $62.58/share (1.01x). Expected ~11.7%/yr.
+- ROE 12-23% every year 2016-25 but never through a housing bust; normal 12%. 20c test fails per share (~11c). High risk, 35% margin.
+- Main risk: a recession with falling house prices; Fannie/Freddie changes. Write-up: industries/insurance/ESNT/.
