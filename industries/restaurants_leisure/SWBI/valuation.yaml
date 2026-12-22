@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SWBI"
+name: "Smith & Wesson Brands, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # firearms: demand swings with elections, unrest and laws; product liability and regulation risk [Inference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end 30 April), quarters to Q2 FY2027 (31 Oct 2026); Webull price and news; Savage deal terms from a news report (grafa.com) [Reference]. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Cyclical: sales $1,059M (FY2021 boom) vs ~$475-535M in normal years. Bought Savage Arms on 21 Oct 2026 for ~$160M: ~9.0M new shares at $13.62 plus $37.5M cash; Savage ~$160M sales, company expects ~$18M extra yearly EBITDAS [Reference]; seller JDH Capital now owns ~16.7% with a board seat. FY2027 sales guidance raised to $681M (Webull news). American Outdoor Brands spun off Aug 2020 (equity drop FY2021)."
+
+market:
+  price: 16.14             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 54.0   # shares outstanding after the Savage deal (Webull total shares 53.99M)
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Oct 2026)"
+  short_term_debt: 2
+  long_term_debt: 109
+  lease_liabilities: 32    # finance lease (Webull capital lease obligations), counted as debt
+  cash: 23
+  short_term_investments: 7
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 530, net_income: -61, dividends: 0, buybacks_net: -2, equity_end: 387, d_and_a: 32, capex: 13, sbc: , interest_expense: 12, other_adjustments: 89}
+  - {year: 2021, revenue: 1059, net_income: 252, dividends: 8, buybacks_net: 107, equity_end: 266, d_and_a: 32, capex: 23, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2022, revenue: 864, net_income: 194, dividends: 15, buybacks_net: 88, equity_end: 361, d_and_a: 30, capex: 24, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2023, revenue: 479, net_income: 37, dividends: 18, buybacks_net: -2, equity_end: 385, d_and_a: 31, capex: 90, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 536, net_income: 41, dividends: 22, buybacks_net: 9, equity_end: 398, d_and_a: 33, capex: 91, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2025, revenue: 475, net_income: 13, dividends: 23, buybacks_net: 24, equity_end: 372, d_and_a: 32, capex: 22, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2026, revenue: 524, net_income: 18, dividends: 23, buybacks_net: -2, equity_end: 377, d_and_a: 31, capex: 24, sbc: , interest_expense: 5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 55    # UNLEVERED, over the cycle [Inference]. Normal-year operating profit ~$37M (FY2023-26 average)
+                                   # + Savage ~$14M, + some credit for demand surges (FY2021-22 earned $250-320M) = ~$60M;
+                                   # x 0.75 after tax = ~45, + D&A ~35 - capex ~27 = ~53. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

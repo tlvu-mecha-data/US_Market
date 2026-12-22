@@ -7369,3 +7369,9 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — HAYW — Watch $8.14 vs $14.92; ~17.7x owner earnings; ~7%/yr; 20c ~4c (fails)
 - Biggest risk: pool demand; $0.96B debt; flat per-share profit
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — SWBI: Watch at $5.06
+
+- Decision: **Watch**, buy price $5.06 (20%/yr price; intrinsic $11.08, 40% MOS $6.65). Price $16.14 (Dec 21 close), about 0%/yr expected.
+- Why: firearms cycle; normal-year profit ~$25-50M and ROE 3-11%; bought Savage Arms (Oct 2026) for ~$160M mostly in shares; owner earnings ~$55M over the cycle vs EV ~$990M.
+- Plain-English doc: pending (Claude Docs daily limit).
