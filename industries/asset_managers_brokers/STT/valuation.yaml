@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: STT
+name: State Street Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV and peer metrics); Webull Dec 22 snapshot (book value, TTM EPS, price)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Custody bank + SPDR ETFs (State Street Investment Management). Webull book $105.23/share includes ~$2.9B preferred [Inference]; common book ~$94.50
+  used. TTM EPS $12.29 (2026 strong markets); ROE 10-yr avg 10.2%, worst 7.7%; per-share retained test 7.7c (fails).
+market:
+  price: 155.83
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 276
+history:
+- year: 2015
+  net_income: 1980.0
+  dividends: 655.0
+  buybacks_net: 0
+  equity_end: 21103.0
+- year: 2016
+  net_income: 2143.0
+  dividends: 723.0
+  buybacks_net: 0
+  equity_end: 21193.0
+- year: 2017
+  net_income: 2156.0
+  dividends: 768.0
+  buybacks_net: 0
+  equity_end: 22270.0
+- year: 2018
+  net_income: 2593.0
+  dividends: 828.0
+  buybacks_net: 0
+  equity_end: 24737.0
+- year: 2019
+  net_income: 2242.0
+  dividends: 930.0
+  buybacks_net: 0
+  equity_end: 24431.0
+- year: 2020
+  net_income: 2420.0
+  dividends: 889.0
+  buybacks_net: 0
+  equity_end: 26200.0
+- year: 2021
+  net_income: 2693.0
+  dividends: 866.0
+  buybacks_net: 0
+  equity_end: 27363.0
+- year: 2022
+  net_income: 2774.0
+  dividends: 972.0
+  buybacks_net: 0
+  equity_end: 25191.0
+- year: 2023
+  net_income: 1944.0
+  dividends: 970.0
+  buybacks_net: 0
+  equity_end: 23799.0
+- year: 2024
+  net_income: 2687.0
+  dividends: 1033.0
+  buybacks_net: 0
+  equity_end: 25326.0
+- year: 2025
+  net_income: 2945.0
+  dividends: 1120.0
+  buybacks_net: 0
+  equity_end: 27841.0
+financial:
+  bvps: 94.5
+  sustainable_roe: 0.12
+  retention: 0.3
+  eps_normalized: 11.5
+  growth_1_5: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

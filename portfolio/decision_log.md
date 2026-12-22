@@ -3269,3 +3269,9 @@ Format:
 ## 2026-12-22 — MMM (3M) — Watch at $66.44 (Duet)
 - Price $185.23 (Webull close 2026-12-21). Q3 2026 adjusted organic +3.3%, margin 26.2%, FY2026 adjusted EPS $9.10-9.15, adjusted FCF ~$4.8B; litigation/PFAS-exit cash payments $2.0B YTD (Q3 8-K). No growth since 2019; fails 20c.
 - Owner earnings ~$5.0B unlevered; EV ~$118B incl. ~$9B settlement PV = 23.7x; growth 5%/4%, exit 16x, MOS 40%: intrinsic $110.73, buy price $66.44, ~1.7%/yr. Research: `industries/industrial_machinery/MMM/`.
+## 2026-12-22 — STT (State Street) — Watch at $88.64 (Duet)
+
+- Decision: Watch. Buy price $88.64 (20%-a-year price; intrinsic $133.03 less 30% is $93.12). Price $155.83; ~5.7%/yr expected.
+- Why: #2 custodian + SPDR ETFs, sticky clients; but ROE ~10% for a decade, retained test 7-8c (fails), fee pressure.
+- Method: P/B-ROE on common book ~$94.50, normal ROE 12%, EPS $11.50 growing 6%, exit 1.4x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).
