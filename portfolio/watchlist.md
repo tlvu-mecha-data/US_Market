@@ -41,6 +41,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $90.66 | 2026-12-18 | $127.30 | **$76.38** | 18.7% above | 15.5% | 39.6% | 43.7% | EV/OE 10.8x | 2026-12-21 |
 |  | [PNFP](../industries/banks/PNFP/research.md) | banks | neutral | $85.13 | 2026-12-19 | $103.67 | **$71.54** | 19.0% above | 15.5% | 9.6% | 14.9% | P/B 0.88x | 2026-12-22 |
 |  | [GAP](../industries/retail/GAP/research.md) | retail | neutral | $18.98 | 2026-12-21 | $28.39 | **$15.95** | 19.0% above | 14.5% | 16.5% | — | EV/OE 7.2x | 2026-12-22 |
+|  | [GDDY](../industries/software/GDDY/research.md) | software | tailwind | $101.27 | 2026-12-21 | $156.00 | **$84.31** | 20.1% above | 16.0% | 843.3% | -110.4% | EV/OE 12.4x | 2026-12-22 |
 |  | [KKR](../industries/asset_managers_brokers/KKR/research.md) | asset_managers_brokers | neutral | $93.78 | 2026-12-22 | $149.70 | **$77.75** | 20.6% above | 15.4% | 15.0% | 3.8% | EV/OE 15.8x | 2026-12-22 |
 |  | [HRB](../industries/business_services/HRB/research.md) | business_services | neutral | $48.37 | 2026-12-21 | $77.52 | **$39.77** | 21.6% above | 15.4% | 739.0% | — | EV/OE 9.5x | 2026-12-21 |
 |  | [AMP](../industries/asset_managers_brokers/AMP/research.md) | asset_managers_brokers | neutral | $472.32 | 2026-12-22 | $687.05 | **$383.45** | 23.2% above | 14.3% | 65.6% | — | EV/OE 11.4x | 2026-12-22 |

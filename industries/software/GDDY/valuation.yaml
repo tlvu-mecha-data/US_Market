@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GDDY"
+name: "GoDaddy Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet, snapshot TTM EPS $7.31; Webull close 2026-12-21"
+notes: "2025: net income 875, operating cash 1,599, capex 24, non-cash items (mostly stock pay) 347, buybacks 1,571. 2023 net income included a ~993 deferred tax benefit. TTM EPS 7.31. Q3 2026: cash 1,120, debt 3,771, goodwill 3,602, equity -139, 122.3m shares."
+
+market:
+  price: 101.27
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 124
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 15
+  long_term_debt: 3756
+  lease_liabilities: 0
+  cash: 1120
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 57
+
+history:
+  - {year: 2023, revenue: 4256, net_income: 1376, dividends: 0, buybacks_net: 1221, equity_end: 60, d_and_a: 171, capex: 77, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4573, net_income: 937, dividends: 0, buybacks_net: 638, equity_end: 700, d_and_a: 135, capex: 27, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4952, net_income: 875, dividends: 0, buybacks_net: 1571, equity_end: 210, d_and_a: 117, capex: 24, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

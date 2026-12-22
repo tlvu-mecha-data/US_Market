@@ -4579,3 +4579,7 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 - Price $38.22 (Webull 2026-12-22). Normal-year owner earnings ~$300M unlevered (2026 boom TTM ~$410M) [Inference]; EV ~$6.0B = ~20x normal. Growth 2%/2%, exit 11x, MOS 30%: intrinsic $17, about −4%/yr expected.
 - Main risk: attendance still below 2019; the strong 2026 box office may not repeat; ~$2.0B debt plus leases.
 - Write-up: `industries/media_entertainment/CNK/`.
+
+## 2026-12-22 — GDDY — Watch, buy price $84.31 (close)
+- Biggest risk: AI website builders; debt
+- Write-up: see the company folder (Duet tech lane).
