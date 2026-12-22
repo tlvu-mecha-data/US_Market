@@ -3603,3 +3603,10 @@ Format:
 ## 2026-12-22 — NOC (Northrop Grumman) — Watch at $259.96 (Duet)
 - Price $566.83 (Webull close 2026-12-21). Backlog $109.6B (+20%); FY2026 MTM-adjusted EPS guide $29.35-29.75, adjusted FCF $3.1-3.5B; FY2027 sales +5-7% [Reference: Q3 summary]. 20c ~10c per share.
 - Owner earnings ~$4.2B unlevered; EV ~$95B = 22.7x; growth 6%/4%, exit 17x, MOS 30%: intrinsic $405.25, buy price $259.96, ~4.7%/yr. Research: `industries/aerospace_defense/NOC/`.
+## 2026-12-22 — NTRS (Northern Trust) — Watch at $76.49 (Duet)
+
+- Decision: Watch. Buy price $76.49 (20%-a-year price; intrinsic $119.20 less 30% is $83.44). Price $153.96; ~2.7%/yr expected.
+- Why: strong wealth franchise and sticky custody, but ROE ~13%, retained test fails (13c / 8c per share), sub-scale
+  custody costs; price 2.2x book with takeover hope (BNY approach 2025 [Reference]).
+- Method: P/B-ROE on common book ~$68.80, normal ROE 14% (EPS ~$9.60), growth 6%, exit 1.6x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).

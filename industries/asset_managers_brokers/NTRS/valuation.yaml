@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: NTRS
+name: Northern Trust Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Webull Dec 22 snapshot (book $73.78, TTM EPS $12.76, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Custody for institutions + wealth management for rich families. Webull book includes ~$0.9B preferred [Inference]; common book ~$68.80 used. TTM EPS
+  $12.76 likely includes one-off gains [Inference: 2025 EPS $8.74]; normal EPS ~$9.60 (14% ROE). 10-yr ROE avg 13.0%, worst 9.8%; per-share retained test 8.2c (fails).'
+market:
+  price: 153.96
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 192
+history:
+- year: 2015
+  net_income: 973.8
+  dividends: 321.4
+  buybacks_net: 0
+  equity_end: 8705.9
+- year: 2016
+  net_income: 1032.5
+  dividends: 333.0
+  buybacks_net: 0
+  equity_end: 9770.4
+- year: 2017
+  net_income: 1199.0
+  dividends: 356.8
+  buybacks_net: 0
+  equity_end: 10216.2
+- year: 2018
+  net_income: 1556.4
+  dividends: 405.4
+  buybacks_net: 0
+  equity_end: 10508.3
+- year: 2019
+  net_income: 1492.2
+  dividends: 529.7
+  buybacks_net: 0
+  equity_end: 11080.9
+- year: 2020
+  net_income: 1209.3
+  dividends: 584.6
+  buybacks_net: 0
+  equity_end: 11688.3
+- year: 2021
+  net_income: 1545.3
+  dividends: 583.3
+  buybacks_net: 0
+  equity_end: 12016.8
+- year: 2022
+  net_income: 1336.0
+  dividends: 750.2
+  buybacks_net: 0
+  equity_end: 11259.5
+- year: 2023
+  net_income: 1107.3
+  dividends: 621.5
+  buybacks_net: 0
+  equity_end: 11897.9
+- year: 2024
+  net_income: 2031.1
+  dividends: 602.3
+  buybacks_net: 0
+  equity_end: 12788.4
+- year: 2025
+  net_income: 1736.9
+  dividends: 591.6
+  buybacks_net: 0
+  equity_end: 12957.9
+financial:
+  bvps: 68.8
+  sustainable_roe: 0.14
+  retention: 0.35
+  eps_normalized: 9.6
+  growth_1_5: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
