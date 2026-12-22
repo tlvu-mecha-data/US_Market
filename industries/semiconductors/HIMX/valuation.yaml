@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 ordinary shares), diluted.
+
+ticker: "HIMX"
+name: "Himax Technologies, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Taiwanese designer of display-driver and timing chips for TVs, laptops, phones and car screens, plus
+                           # optics for AR and AI glasses [Reference]; very cyclical; profit fell ~90% from 2021 to 2025
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $1.55B (2021 peak) -> $0.83B (2025), ~$0.88B TTM; operating profit $545M (2021) -> $44M (2025), ~$64M TTM. Owner earnings use mid-cycle operating profit 2022-TTM (~$95M). Short-term loans ($613M) are largely backed by pledged time deposits held in other current assets ($666M) [Inference], so debt is netted against them. Long-term investments counted at 80%."
+
+market:
+  price: 7.615             # Webull 2026-12-22, per ADS (52-week range $6.79-$24.66)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 174.4  # 348.9M ordinary shares / 2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 619
+  long_term_debt: 18
+  lease_liabilities: 0
+  cash: 885                # $285M cash + ~$600M pledged deposits in other current assets [Inference]
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 10.4
+  non_operating_assets: 105  # $131.7M long-term investments x 80%
+
+history:
+  - {year: 2021, revenue: 1547.1, net_income: 436.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1201.3, net_income: 237.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 945.4, net_income: 50.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 906.8, net_income: 79.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 832.2, net_income: 43.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 80  # UNLEVERED. Mid-cycle operating profit ~$95M (2022-TTM: 258, 41, 68, 44, 64) x (1 - 16% tax) ≈ $80M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.04               # [Inference] car displays and AI-glasses optics vs shrinking TV and laptop chips
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # pays most profit as a yearly dividend
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

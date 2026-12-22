@@ -8064,3 +8064,9 @@ Watch, buy price $32.74 vs $58.31 (Dec 21 close, per ADR). Mid-cycle owner earni
 
 ## 2026-12-22 — CCJ — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Too hard (unpredictable cash flow). Cameco: uranium mining (Cigar Lake, McArthur River) + fuel services + 49% of Westinghouse. Net income C$-53M (2020), C$-103M (2021), C$89M (2022), C$361M (2023), C$172M (2024), C$590M (2025); 9M 2026 adjusted net earnings C$279M (down from C$410M), Q3 adjusted loss C$2M. Price $67.38 (Dec 21) x 435.5M shares ≈ $29.3B, ~45-50x a generous US$0.6B of owner earnings. Profit 5-10 years out depends on uranium prices and the nuclear build-out, which we can't estimate within a reasonable range. Webull FY2019-25, Q3 2026 balance sheet; 9M 2026 results (Vermögenszentrum news summary).
+
+## 2026-12-22 — STNE (StoneCo) — revised: Watch, buy price $6.40 (was $7.24) (Duet)
+- Checked against the 3Q26 6-K: intangibles are 22% of equity; valued on tangible book $6.00/share with a 22% sustainable return (adjusted ROE 21-23.5%; loans over 90 days late rising to 9.92%). Price $7.29, ~16%/yr expected.
+
+## 2026-12-22 — PAGS (PagSeguro) — revised: Watch (close to buy), buy price $7.24 (was $7.19) (Duet)
+- Checked against the 3Q26 6-K: 275.6M shares; intangibles 21% of equity; valued on tangible book $8.38/share with a 16% sustainable return (LTM ROAE 14.5-16.2%). Price $7.66, ~18%/yr expected.
