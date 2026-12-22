@@ -532,6 +532,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HXL](../industries/materials/HXL/research.md) | materials | tailwind | $81.22 | 2026-12-19 | $52.64 | **$33.86** | 139.8% above | 2.7% | 6.1% | — | EV/OE 28.4x | 2026-12-22 |
 |  | [TYL](../industries/software/TYL/research.md) | software | tailwind | $404.27 | 2026-12-21 | $243.25 | **$168.23** | 140.3% above | 0.4% | 9.1% | 27.9% | EV/OE 37.6x | 2026-12-22 |
 |  | [PEP](../industries/beverages/PEP/research.md) | beverages | neutral | $136.47 | 2026-12-17 | $87.32 | **$56.76** | 140.4% above | 6.1% | 52.5% | 18.4% | EV/OE 22.1x | 2026-12-18 |
+|  | [PRIM](../industries/building_construction/PRIM/research.md) | building_construction | tailwind | $74.47 | 2026-12-19 | $70.65 | **$30.96** | 140.6% above | 2.9% | 14.5% | 22.8% | EV/OE 18.3x | 2026-12-22 |
 |  | [ACIW](../industries/software/ACIW/research.md) | software | neutral | $43.82 | 2026-12-22 | $33.70 | **$18.20** | 140.7% above | 2.5% | 13.2% | 79.4% | EV/OE 20.6x | 2026-12-22 |
 |  | [ARHS](../industries/retail/ARHS/research.md) | retail | negative | $11.17 | 2026-12-21 | $7.13 | **$4.64** | 141.0% above | -2.5% | 139.0% | 15.1% | EV/OE 32.8x | 2026-12-22 |
 |  | [D](../industries/utilities/D/research.md) | utilities | tailwind | $65.48 | 2026-12-21 | $38.80 | **$27.16** | 141.1% above | 3.1% | — | — | P/B 1.95x | 2026-12-22 |
