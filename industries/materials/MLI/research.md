@@ -53,4 +53,4 @@ Growth 3%, 13x exit, 35% margin of safety → intrinsic $47.51, 20%-a-year price
 **Watch, closest of the ten picks.** A cash-rich, high-return business; the open question is how much of today's margin is
 normal. Interesting near $31-35. Review on FY2026 results (early February 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/JtNbmP5U5bb3dJvR5nurWe

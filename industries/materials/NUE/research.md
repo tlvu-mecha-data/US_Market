@@ -55,4 +55,4 @@ EV = market value $59.8B + debt $7.1B − spare cash $3.1B + minority $1.3B = **
 **Watch.** Best-run US steel maker, but today's price reflects tariff-boosted peak-ish profit. Interesting near $100-130 in a
 steel downturn. Review on Q4 2026 results (late January 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/Hi2sVbwkkDB5HhmwvHCctG

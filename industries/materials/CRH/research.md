@@ -52,4 +52,4 @@ of safety → intrinsic $87, 20%-a-year price **$38.63**.
 **Watch.** Good business at about fair value, not at a 20%-a-year price. Interesting below ~$50 in a building slump.
 Review on FY2026 results (late February 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/GYkmGiEKd3ptNtFuU4MM38

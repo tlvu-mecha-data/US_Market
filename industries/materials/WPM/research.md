@@ -53,4 +53,4 @@ prices held, owner earnings would be ~$2.4B (TTM) and the stock ~26x [Inference]
 **Watch.** The best business model in precious metals, but priced for record metal prices. Review on FY2026 results
 (March 2027) and the new Antamina stream's first deliveries.
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/PkgBmDP91cjTvwWekgGHez

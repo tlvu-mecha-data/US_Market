@@ -53,4 +53,4 @@ D&A $26M, sustaining capex ~$25M). Growth 8% then 6%, 18x exit, 30% margin of sa
 **Watch.** One of the best small businesses in materials, priced about at fair value. Interesting near $70. Review on FY2026
 results (February 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/31uicggJVHeZBDzC1iuZW9

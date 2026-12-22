@@ -52,4 +52,4 @@ safety → intrinsic $188, 20%-a-year price **$94.47**.
 **Watch.** High-return, fairly priced; profit is stalling with housing. Interesting near $95-115. Review on Q3 FY2027 results
 (late January 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/3Dc9EQbiwd3ah84fgaAfin

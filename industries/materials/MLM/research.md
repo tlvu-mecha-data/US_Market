@@ -54,4 +54,4 @@ intrinsic $233, 20%-a-year price **$135.33**.
 **Watch.** Great quarries, but priced at ~31x and recent deals earn too little on the money spent. Review on FY2026 results
 (February 2027): first look at the Lhoist lime business for a full quarter.
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/2V6MT5voXa5uuQ5diVQDdC

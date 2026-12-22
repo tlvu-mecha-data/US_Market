@@ -52,4 +52,4 @@ $156, 20%-a-year price **$79.13**.
 **Watch.** Strong operator in a cyclical, price-taking business; priced near the top of its range. Review on Q4 2026 results
 (late January 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/L5AYRAeKaiadpHNpUttMAT

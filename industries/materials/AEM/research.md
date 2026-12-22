@@ -50,4 +50,4 @@ EV = market value $85.0B − spare cash $3.1B − investments $1.6B + debt $0.3B
 **Too hard (gold price).** Best of the gold miners if we ever want one; look again in a gold slump near $50-70.
 Review on Q4 2026 results (February 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/1MtUjH44JVYBYD8pkDx5Ao

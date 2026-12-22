@@ -51,4 +51,4 @@ EV = market value $48.6B − spare cash $1.2B − equity stakes $1.4B = **~$45.9
 **Watch.** Excellent, debt-free business priced for record gold. Review on FY2026 results (March 2027) and any news on
 Cobre Panama restarting.
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/XxzbUX9gipRXzgphUgaFYo

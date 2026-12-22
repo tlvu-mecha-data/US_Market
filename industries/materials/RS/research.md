@@ -53,4 +53,4 @@ profit ~$1.3B, 23.5% tax, D&A $0.28B, sustaining capex ~$0.25B). Growth 4%, 14x 
 **Watch.** Best-run business in steel distribution, but not a compounder at today's price. Review on Q4 2026 results
 (February 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/6kfGUcYAj5izTPB3uRf5NG

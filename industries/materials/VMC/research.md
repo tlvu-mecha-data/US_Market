@@ -54,4 +54,4 @@ price **$101.54**.
 **Watch.** Excellent quarries, but priced at ~31x and returns on the money kept are only middling. Review on FY2026 results
 (February 2027).
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/EM45ZxdNwrv9o64TgGins7

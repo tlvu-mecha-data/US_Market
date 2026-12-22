@@ -54,4 +54,4 @@ Growth 5% then 4%, 15x exit, 40% margin of safety → intrinsic $23.41, 20%-a-ye
 **Watch.** The copper story is real, but the stock prices in a lot of it while partners and heavy spending take most of the
 cash. Review on Q4 2026 results (late January 2027) and Grasberg's return to full output.
 
-Plain-English doc: (doc to follow: daily doc limit reached, resets 00:00 UTC)
+Plain-English doc: https://claude.ai/artifact/Ux93e77CCWUoibgtw6dGy9
