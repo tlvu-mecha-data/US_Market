@@ -1,0 +1,87 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VIRT
+name: Virtu Financial, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $6.82 (7.7x) in a high-volatility, high-volume year; EPS -$0.53 (2019) to $5.16 (2020) and $5.13 (2025). Normal EPS ~$3.6 (2018-25 average). Shares include the founder's LLC units (Up-C).
+  ROE on start-of-year book -4% to 42%.
+market:
+  price: 52.21
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 155
+history:
+- year: 2017
+  revenue: null
+  net_income: 0.03
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 4.43
+- year: 2018
+  revenue: null
+  net_income: 2.78
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 5.55
+- year: 2019
+  revenue: null
+  net_income: -0.53
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 4.87
+- year: 2020
+  revenue: null
+  net_income: 5.16
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 7.64
+- year: 2021
+  revenue: null
+  net_income: 3.91
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 8.48
+- year: 2022
+  revenue: null
+  net_income: 2.44
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 8.0
+- year: 2023
+  revenue: null
+  net_income: 1.42
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 7.62
+- year: 2024
+  revenue: null
+  net_income: 2.97
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 8.16
+- year: 2025
+  revenue: null
+  net_income: 5.13
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 10.34
+financial:
+  bvps: 12.96
+  sustainable_roe: 0.25
+  retention: 0.2
+  eps_normalized: 3.6
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

@@ -4853,3 +4853,8 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 ## 2026-12-22 — TRMB — Watch, buy price $29.79
 - Biggest risk: Flat per-share profit after acquisitions; construction cycle
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — VIRT (Virtu Financial) — Watch, buy price $28.36 (Duet)
+- Price $52.21 (Webull close 2026-12-19), TTM EPS $6.82 (7.7x, high-volatility year). Normal EPS ~$3.6. Expected ~4.6%/yr on normal earnings.
+- Profit swings with market volatility; 20c test not meaningful. High risk, 35% margin.
+- Main risk: quiet markets and rules on retail order routing. Write-up: industries/asset_managers_brokers/VIRT/.
