@@ -9251,3 +9251,10 @@ Planet Labs (fleet of small Earth-imaging satellites selling daily imagery and d
 - Price $18.92 (Webull 2026-12-22). Sunbelt shopping-center REIT; value ~$11.44; debt makes the 20% price negative. Expected ~3%/yr.
 - Main risk: refinancing at higher rates while issuing more shares.
 - Write-up: industries/real_estate/CTO/.
+
+
+## 2026-12-22 — VFF: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $2.15 (Dec 21 close). Reference buy price $0.85.
+- Why: four loss years before 2025; profit now depends on Canadian cannabis prices and rules; heavy share issuance.
+- Plain-English doc: pending (Claude Docs daily limit).

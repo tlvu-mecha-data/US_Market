@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VFF"
+name: "Village Farms International, Inc."
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: operating losses 2021-2024; the profit since 2025 comes mostly from Canadian cannabis, where prices, export rules and taxes change often; we can't estimate 5-10 year earnings"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, staples group 2). Greenhouse grower: cannabis in Canada (Pure Sunfarms) and the Netherlands, plus greenhouse produce; exited much of its US tomato business [Reference]. Revenue $170M (2020) to $216M (2025); operating profit $14M (2020, incl. a $28M gain), -$9M, -$88M, -$30M, -$28M, then $27M (2025); last four quarters $34M [Fact, Webull]. Debt $39M, cash $79M (Sep 2026); shares 61M (2020) to ~125M [Fact, Webull]."
+
+market:
+  price: 2.15              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 126.0  # 2026 diluted averages 125-131M [Fact, Webull]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5.3
+  long_term_debt: 33.4
+  lease_liabilities: 0
+  cash: 79.3
+  short_term_investments: 0
+  operating_cash_needed: 10    # [Inference]
+  minority_interest: 6.4
+  non_operating_assets: 6.3
+
+history:
+  - {year: 2021, revenue: 268.0, net_income: -9.1, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 3.2, other_adjustments: 0}
+  - {year: 2022, revenue: 293.6, net_income: -101.1, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 5.3, other_adjustments: 43.3}
+  - {year: 2023, revenue: 285.6, net_income: -34.8, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 2.9, other_adjustments: 14.0}
+  - {year: 2024, revenue: 195.9, net_income: -35.9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 5.3, other_adjustments: 12.4}
+  - {year: 2025, revenue: 215.9, net_income: 32.4, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: -11.1}
+
+assumptions:
+  normalized_owner_earnings: 15    # UNLEVERED [Inference], reference only. About half the last four quarters' operating profit
+                                   # ($34M) after tax, given cannabis price swings.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
