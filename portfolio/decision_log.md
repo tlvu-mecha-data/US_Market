@@ -11331,3 +11331,6 @@ KRUS (Kura Sushi USA, Inc.). Too hard: operating losses every year FY2024-2026 (
 - Price $4.65 (Webull 2026-12-22). Second look: ex-CommScope with $683M cash and ~$55M owner earnings at ~7x EV. Expected ~16%/yr.
 - Main risk: losses in the remaining units eating the cash, or the share count being higher than shown.
 - Write-up: industries/tech_hardware/VISN/.
+
+## 2026-12-22 — MNRO — Too hard (Duet, mid/small consumer)
+MNRO (Monro, Inc.). Too hard: operating profit fell from $71M (FY2024) to $13-20M, net loss in FY2025, interest takes most of what is left. Not valued. Source: Webull. Details: industries/retail/MNRO/.
