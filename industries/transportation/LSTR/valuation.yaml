@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] cyclical (truck freight): operating margin 7.3% (2019), 7.7% (2022), 3.2% (2025), ~4% TTM. Mid-cycle ~6.5% x
+# ~5,300 revenue = ~345 x (1-0.24) = ~262 + small gap of depreciation (~45) over capex (~25) treated as maintenance = ~270.
+ticker: LSTR
+name: Landstar System, Inc.
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Asset-light trucking, independent agents find loads and independent
+  owner-operators and other carriers haul them; Landstar takes a cut [Reference]. Cash 351 vs debt 151 (mostly equipment leases) at Q3 2026.
+market:
+  price: 147.28
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 33.9
+balance_sheet:
+  short_term_debt: 94
+  long_term_debt: 0
+  lease_liabilities: 57
+  cash: 351
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 4136, net_income: 192, dividends: 110, buybacks_net: 115, equity_end: 860, d_and_a: 46, capex: 31, sbc: 0}
+- {year: 2021, revenue: 6540, net_income: 382, dividends: 112, buybacks_net: 123, equity_end: 980, d_and_a: 50, capex: 23, sbc: 0}
+- {year: 2022, revenue: 7440, net_income: 431, dividends: 116, buybacks_net: 286, equity_end: 1000, d_and_a: 57, capex: 26, sbc: 0}
+- {year: 2023, revenue: 5313, net_income: 264, dividends: 117, buybacks_net: 54, equity_end: 1100, d_and_a: 58, capex: 26, sbc: 0}
+- {year: 2024, revenue: 4834, net_income: 196, dividends: 120, buybacks_net: 81, equity_end: 1000, d_and_a: 57, capex: 31, sbc: 0}
+- {year: 2025, revenue: 4757, net_income: 115, dividends: 125, buybacks_net: 180, equity_end: 850, d_and_a: 46, capex: 10, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 270
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

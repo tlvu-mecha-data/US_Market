@@ -727,8 +727,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-070 | ~~HESM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.47 (price $30.10, ~7.4%/yr) | 2026-12-22 |
 | IMS-071 | ~~AAON~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $47.15 (price $89.34, ~5.7%/yr) | 2026-12-22 |
 | IMS-072 | ~~MIR~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $3.49 (price $20.43, ~-6.5%/yr) | 2026-12-22 |
-| IMS-073 | LSTR | transportation | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: LANDSTAR SYSTEM INC, public float $4.8B | 2026-12-22 |
-| IMS-074 | KNF | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Knife River Corp, public float $4.6B | 2026-12-22 |
+| IMS-073 | ~~LSTR~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $81.69 (price $147.28, ~5.8%/yr) | 2026-12-22 |
+| IMS-074 | KNF | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Knife River Corp, public float $4.6B | 2026-12-22 |
 | IMS-075 | NOV | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: NOV Inc., public float $4.6B | 2026-12-22 |
 | IMS-076 | HXL | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: HEXCEL CORP /DE/, public float $4.5B | 2026-12-22 |
 | IMS-077 | TKR | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TIMKEN CO, public float $4.5B | 2026-12-22 |

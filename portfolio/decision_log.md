@@ -5717,3 +5717,10 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 ## 2026-12-22 — PAHC (Phibro Animal Health) — Watch at $9.32 (Duet mid/small lane)
 - Price $35.75 (close 2026-12-21); ~3%/yr. Profit up after the debt-funded Zoetis feed-additive deal; EV ~16x owner earnings ~$135m; debt $735m.
 Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 recurring EPS $4.62-4.70, growth 5-7%. Fair P/B 1.10x, intrinsic $48.31, MOS 30%. Expected ~4.8%/yr. 20-cent test fails (offshore wind losses). Aquarion sold for $1.7B net.
+## 2026-12-22 — LSTR (Landstar System) — Watch at $81.69 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $81.69 (intrinsic $125.68 mid-cycle less 35%). Price $147.28 (2026-12-19); ~5.8%/yr expected.
+- Why: capital-light agent and owner-operator trucking, net cash, ROE ~29%, pays back all profit; EPS $11.76 (2022) -> $3.31 (2025)
+  -> ~$4.72 TTM; retained test fails across the freight cycle.
+- Method: mid-cycle EV/owner earnings ~$270M; EV ~$4.85B = ~18x; growth 4%, exit 15x, MOS 35%. Webull FY2019-25 and TTM.
+- Review on: Q4 2026 results (Jan 2027).
