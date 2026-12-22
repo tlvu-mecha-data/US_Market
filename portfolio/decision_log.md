@@ -6287,3 +6287,7 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 - Why: ROE ~11% after the Bank of the West purchase; 1.6x book.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — SN (SharkNinja): Watch at $58.10
+- Price $253.36 (Dec 21 close), ~45x owner earnings; negative expected return on our assumptions. Medium risk, MOS 30%. Passes 20-cent test (37c).
+- Owner earnings ~$790M; growth 10% then 6%, exit 15x. Duet consumer discretionary lane (row 91h).
