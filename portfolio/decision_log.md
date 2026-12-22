@@ -5446,3 +5446,7 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
 ## 2026-12-22 — CRWV — Too hard, no positive buy price
 - Biggest risk: Debt refinancing; GPU obsolescence; few customers
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CRTO (Criteo) — Watch, buy price $17.56; pending takeover at $27.50 (Duet)
+- Price $26.58 (Webull 2026-12-22). AppLovin binding cash offer $27.50 (2026-12-16, Benzinga [Reference]); close mid-2027 if agreed.
+- Standalone: owner earnings ~$110M mid-cycle, EV ~$1.13B (~10x), revenue shrinking; ~6%/yr. Main risk: deal fails and business keeps shrinking.
+- Write-up: industries/media_entertainment/CRTO/.

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CRTO"
+name: "Criteo S.A."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # ad tech: retargeting ads on the open web and "retail media" ads for big retailers; depends on a
+                           # few large clients and on browser/privacy rules; revenue down ~7% in 2026; reports in USD
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "PENDING TAKEOVER: AppLovin made a binding $27.50 cash offer on 2026-12-16 (Benzinga [Reference]); closing expected mid-2027 if agreed. Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Revenue includes what Criteo pays publishers (traffic costs), so gross profit (~$0.95B) is the better size measure. GAAP operating profit fell from $203M (2025) to ~$119M TTM. Mid-cycle owner earnings set below 2025. Q3 2026 tax charge unusually high."
+
+market:
+  price: 26.58             # Webull intraday 2026-12-22 (52-week range $13.95-$26.73)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 49.8   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8.5
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 274.8
+  short_term_investments: 28.0
+  operating_cash_needed: 75
+  minority_interest: 38.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2254.2, net_income: 134.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2017.0, net_income: 9.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1949.4, net_income: 53.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1933.3, net_income: 111.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1944.9, net_income: 144.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 110 # UNLEVERED. Mid-cycle GAAP operating profit ~$120M (between TTM $119M and 2024-25 $151-203M)
+                                 # + ~$30M acquired amortization = ~$150M x (1 - 25% tax) = ~$112M; stock pay left in [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0                # [Inference] revenue falling in 2026; retail media growth offsets shrinking retargeting at best
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # large buybacks: diluted shares 64.2M (2021) -> 49.8M
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
