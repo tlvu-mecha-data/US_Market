@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ES"
+name: "Eversource Energy"
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # New England wires and gas (CT, MA, NH); hostile Connecticut regulator (PURA); ~$2B+ offshore wind write-offs 2023-24 with obligations to settle in 2027; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Eversource Q3 2026 call highlights (Nasdaq, Nov 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 EPS $0.92 GAAP and recurring (vs $1.19 recurring). 2026 recurring EPS guide narrowed to $4.62-4.70; long-term growth 5-7%, upper half by 2028. Capital plan $26.5B through 2030 (+$0.7B transmission award). Equity needs $0.8-1.1B through 2030; Aquarion water sale done ($1.7B net). Offshore wind: obligations to the buyer to settle in 2027, reserve held. CL&P rate case decision expected June 2027; appealing PURA storm-cost decision. 2023 loss from offshore wind impairments."
+
+market:
+  price: 68.85
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 377
+
+history:
+  - {year: 2019, revenue: 8522, net_income: 909, dividends: , buybacks_net: , equity_end: , d_and_a: 885, capex: }
+  - {year: 2020, revenue: 8904, net_income: 1205, dividends: , buybacks_net: , equity_end: , d_and_a: 981, capex: }
+  - {year: 2021, revenue: 9863, net_income: 1221, dividends: , buybacks_net: , equity_end: , d_and_a: 1103, capex: }
+  - {year: 2022, revenue: 12289, net_income: 1405, dividends: , buybacks_net: , equity_end: , d_and_a: 1194, capex: }
+  - {year: 2023, revenue: 11911, net_income: -442, dividends: , buybacks_net: , equity_end: , d_and_a: 1306, capex: }
+  - {year: 2024, revenue: 11901, net_income: 812, dividends: , buybacks_net: , equity_end: , d_and_a: 1434, capex: }
+  - {year: 2025, revenue: 13547, net_income: 1692, dividends: , buybacks_net: , equity_end: , d_and_a: 1569, capex: }
+
+financial:
+  bvps: 43.98               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.10     # [Inference] 2026 recurring EPS ~$4.66 / start-2026 BVPS ~$43 = 10.8%; trimmed for Connecticut regulation
+  retention: 0.32           # [Fact-based] dividend ~$3.15 vs EPS ~$4.66
+  eps_normalized: 4.66      # [Fact] midpoint of 2026 recurring guidance $4.62-4.70
+  growth_1_5: 0.055         # [Fact] long-term 5-7%
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.35             # [Inference] ~13-14x year-5 EPS; trades ~1.57x book, ~14.8x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

@@ -5716,3 +5716,4 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 ## 2026-12-22 — PAHC (Phibro Animal Health) — Watch at $9.32 (Duet mid/small lane)
 - Price $35.75 (close 2026-12-21); ~3%/yr. Profit up after the debt-funded Zoetis feed-additive deal; EV ~16x owner earnings ~$135m; debt $735m.
+Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 recurring EPS $4.62-4.70, growth 5-7%. Fair P/B 1.10x, intrinsic $48.31, MOS 30%. Expected ~4.8%/yr. 20-cent test fails (offshore wind losses). Aquarion sold for $1.7B net.
