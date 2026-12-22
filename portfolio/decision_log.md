@@ -5153,3 +5153,8 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 - Method: EV/owner earnings ~$550M unlevered (floor plan excluded); EV $7.1B = 12.9x; growth 3%, exit 12x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — FR (First Industrial Realty) — Watch, buy price $21.98 (Duet)
+- Price $55.69 (Webull close 2026-12-19). Owner earnings ~$490m before interest, EV/OE ~20.9x. Expected ~5.4%/yr.
+- Cash flow per share +10%/yr 2016-25 with few new shares; GAAP ROE 9-15%. Good business, full price.
+- Main risk: warehouse oversupply and slower trade. Write-up: industries/real_estate/FR/.

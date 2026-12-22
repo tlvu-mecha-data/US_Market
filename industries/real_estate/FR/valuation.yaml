@@ -1,0 +1,105 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FR
+name: First Industrial Realty Trust, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $2.69 (21x), dividend ~$2.00 (3.6% yield). Owner earnings [Inference] ~$490m before interest = operating cash flow $461m (FY2025) + $69m interest paid - ~$60m recurring capex and leasing
+  costs, nudged up for 2026. Shares include ~4.5m operating partnership units. Operating cash flow per share $1.48 (2016) to $3.48 (2025), 10% a year.
+market:
+  price: 55.69
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 137
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.05
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 10.6
+- year: 2017
+  revenue: null
+  net_income: 1.69
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 11.91
+- year: 2018
+  revenue: null
+  net_income: 1.31
+  dividends: 0.87
+  buybacks_net: null
+  equity_end: 13.03
+- year: 2019
+  revenue: null
+  net_income: 1.88
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 13.89
+- year: 2020
+  revenue: null
+  net_income: 1.53
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 14.74
+- year: 2021
+  revenue: null
+  net_income: 2.09
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 16.66
+- year: 2022
+  revenue: null
+  net_income: 2.72
+  dividends: 1.18
+  buybacks_net: null
+  equity_end: 18.61
+- year: 2023
+  revenue: null
+  net_income: 2.07
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 19.37
+- year: 2024
+  revenue: null
+  net_income: 2.17
+  dividends: 1.48
+  buybacks_net: null
+  equity_end: 20.14
+- year: 2025
+  revenue: null
+  net_income: 1.87
+  dividends: 1.78
+  buybacks_net: null
+  equity_end: 20.17
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2641
+  lease_liabilities: 0
+  cash: 42
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 490
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.65
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
