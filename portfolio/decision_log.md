@@ -5617,3 +5617,9 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Price $58.96 (Webull close 2026-12-19), TTM EPS $7.10 (8.3x), book $52.71/share (1.12x), 4.2% yield. Expected ~12.3%/yr.
 - ROE ~11.5% through the cycle (3-23%); 20c test fails 2020-25 (housing slump).
 - Main risk: home sales volumes and cyber incidents (2023). Write-up: industries/insurance/FAF/.
+## 2026-12-22 — RVTY (Revvity) — Watch at $53.34 (Duet)
+- Decision: Watch. Buy price $53.34 vs $158.39 (Dec 21 close); ~-1% a year; intrinsic ~$84.
+- Why: growing again (organic +5-7%) but ~33x owner earnings; profit below 2019 after Covid boom/bust; ROE ~10%; fails 20c.
+- Method: unlevered owner earnings ~$0.62B, EV/OE 33x, growth 7%/6%, exit 20x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
