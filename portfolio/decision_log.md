@@ -4282,3 +4282,7 @@ Format:
 ## 2026-12-22 — HPE — Watch, buy price $15.99
 - Biggest risk: Thin server margins; Juniper integration
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — KRYS (Krystal Biotech) — Watch, buy price $116.61 (Duet)
+- Price $348.37 (close 2026-12-21). Unlevered owner earnings ~$225m [Inference], EV/OE ~42x. Intrinsic ~$194. Expected ~−3%/yr. High risk, 40% MOS.
+- Main risk: one rare-disease product; pipeline unproven.

@@ -498,6 +498,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [OPCH](../industries/healthcare_services/OPCH/research.md) | healthcare_services | tailwind | $31.49 | 2026-12-21 | $23.41 | **$10.59** | 197.4% above | 1.1% | 15.1% | — | EV/OE 21.9x | 2026-12-22 |
 |  | [MAT](../industries/restaurants_leisure/MAT/research.md) | restaurants_leisure | neutral | $13.67 | 2026-12-21 | $12.30 | **$4.58** | 198.3% above | 5.0% | 45.3% | 16.9% | EV/OE 13.1x | 2026-12-21 |
 |  | [HLT](../industries/restaurants_leisure/HLT/research.md) | restaurants_leisure | neutral | $351.77 | 2026-12-21 | $168.45 | **$117.91** | 198.3% above | 2.1% | — | — | EV/OE 36.2x | 2026-12-21 |
+|  | [KRYS](../industries/pharma_biotech/KRYS/research.md) | pharma_biotech | tailwind | $348.37 | 2026-12-21 | $194.35 | **$116.61** | 198.8% above | -3.2% | — | — | EV/OE 42.6x | 2026-12-22 |
 |  | [TGT](../industries/retail/TGT/research.md) | retail | neutral | $159.19 | 2026-12-21 | $113.98 | **$53.13** | 199.6% above | -0.2% | 32.5% | — | EV/OE 21.8x | 2026-12-22 |
 |  | [MGRC](../industries/business_services/MGRC/research.md) | business_services | neutral | $123.83 | 2026-12-21 | $97.16 | **$41.18** | 200.7% above | 0.9% | 15.8% | 13.5% | EV/OE 20.8x | 2026-12-21 |
 |  | [FWONA](../industries/media_entertainment/FWONA/research.md) | media_entertainment | headwind | $106.96 | 2026-12-21 | $53.00 | **$35.50** | 201.3% above | -0.9% | 3.0% | — | EV/OE 37.6x | 2026-12-21 |

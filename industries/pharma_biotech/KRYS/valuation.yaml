@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "KRYS"
+name: "Krystal Biotech, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # one product: Vyjuvek, a gene therapy gel for the rare skin disease dystrophic epidermolysis bullosa
+                           # [Reference]; launched 2023; pipeline (lung, cystic fibrosis) unproven
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Profitable since its 2023 launch; 2023 included an $87.5m one-off gain (sale of a priority review voucher [Reference]). No debt; cash and investments $1.19B."
+
+market:
+  price: 348.37            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 30.8   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1194               # cash $463m + short-term $449m + long-term investments $282m
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 0, net_income: -140, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 51, net_income: 11, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 291, net_income: 89, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 389, net_income: 205, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  # 2025 net income includes a ~$15m tax benefit; TODO cash flow and equity history
+
+assumptions:
+  normalized_owner_earnings: 225   # UNLEVERED [Inference]. Q3 2026 operating income $71m x 4 = ~$285m x (1 - 21%); interest on cash
+                                   # left out (cash counted in EV)
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15                 # [Inference] more patients, Europe and Japan launches
+  growth_6_10: 0.06
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] single rare-disease product
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
