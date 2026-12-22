@@ -219,6 +219,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ALL](../industries/insurance/ALL/research.md) | insurance | neutral | $257.79 | 2026-12-22 | $263.60 | **$153.82** | 67.6% above | 6.8% | 14.7% | 78.3% | P/B 1.99x | 2026-12-22 |
 |  | [UTHR](../industries/pharma_biotech/UTHR/research.md) | pharma_biotech | neutral | $561.23 | 2026-12-18 | $514.08 | **$334.15** | 68.0% above | 4.9% | 18.7% | 24.7% | EV/OE 19.4x | 2026-12-21 |
 |  | [ENS](../industries/electrical_equipment/ENS/research.md) | electrical_equipment | tailwind | $136.43 | 2026-12-19 | $159.05 | **$81.09** | 68.2% above | 8.3% | 13.9% | 27.9% | EV/OE 14.4x | 2026-12-22 |
+|  | [BAM](../industries/asset_managers_brokers/BAM/research.md) | asset_managers_brokers | neutral | $51.39 | 2026-12-22 | $43.47 | **$30.43** | 68.9% above | 12.0% | — | — | EV/OE 29.7x | 2026-12-22 |
 |  | [APEI](../industries/business_services/APEI/research.md) | business_services | neutral | $46.59 | 2026-12-21 | $47.50 | **$27.58** | 69.0% above | 5.0% | -3.8% | — | EV/OE 15.7x | 2026-12-22 |
 |  | [THO](../industries/autos/THO/research.md) | autos | negative | $65.06 | 2026-12-21 | $82.69 | **$38.46** | 69.1% above | 9.1% | 13.3% | -25.7% | EV/OE 10.9x | 2026-12-22 |
 |  | [AFG](../industries/insurance/AFG/research.md) | insurance | neutral | $145.09 | 2026-12-19 | $114.24 | **$85.68** | 69.3% above | 8.4% | 21.7% | 12.7% | P/B 2.54x | 2026-12-22 |
