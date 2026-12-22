@@ -11695,3 +11695,7 @@ OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed d
 
 ## 2026-12-22 — CASH (Pathward Financial) — filing check: Watch, buy $50.36 unchanged (Duet)
 - FY2026 10-K: 94% of deposits from payments partners; net charge-offs ~1.4% of loans; no preferred beyond $13.7m trust preferred. Amended FY2024 reports filed Aug-Sep 2025 (reason not read). Price $63.86 (Webull close 2026-12-22). Write-up: industries/banks/CASH/.
+## 2026-12-22 — CRSR (Corsair) — Watch, buy price $2.72 (Duet)
+- Price $11.58 (Webull 2026-12-22). Second look: PC gaming gear and streaming hardware at ~29.3x owner earnings (was Too hard). Expected ~-10%/yr.
+- Main risk: a weak PC gaming cycle.
+- Write-up: industries/tech_hardware/CRSR/.
