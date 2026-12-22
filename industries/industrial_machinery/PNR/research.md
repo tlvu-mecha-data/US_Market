@@ -64,3 +64,9 @@ See valuation.md.
 ## 6. Verdict
 
 **Watch, buy price $40.92 vs $65.63.** Expected ~11%/yr. 20-cent test is a borderline fail.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] This write-up was already built from Pentair's Q3 2026 8-K results release; the $1.4B Taco purchase, paid with debt, was confirmed closed on Oct 1, 2026 in Pentair's completion release. These are the latest filings; re-read against our file, nothing differs. No change.
+
+Result: buy price $40.92 → $40.92 (intrinsic $70.95 → $70.95; return at today's price 11.0% → 11.0%).

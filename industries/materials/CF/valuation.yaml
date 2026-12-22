@@ -9,8 +9,8 @@ status: watch
 too_hard_reason: ""
 risk: medium               # cyclical nitrogen prices (now near a war-driven peak); low-cost US gas position and a strong balance sheet
 tailwind: neutral          # farm inputs study 2026-12-21
-updated: "2026-12-21"
-source: "Webull annual statements FY2017-FY2025 and Q3 2026 balance sheet (cash $0.82B + short-term investments $2.0B, debt $3.22B, noncontrolling interest $3.17B, 148.7M shares); Q3 2026 results and call (9M net earnings $1.8B, EPS $11.60; Q3 EPS $2.87; ~35% of European ammonia curtailed; Blue Point and CCS projects +$400M mid-cycle EBITDA by 2030; $1.3B returned in 12 months, shares -6%) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read in this lean pass (TODO)"
+updated: '2026-12-22'
+source: "Webull annual statements FY2017-FY2025 and Q3 2026 balance sheet (cash $0.82B + short-term investments $2.0B, debt $3.22B, noncontrolling interest $3.17B, 148.7M shares); Q3 2026 results and call (9M net earnings $1.8B, EPS $11.60; Q3 EPS $2.87; ~35% of European ammonia curtailed; Blue Point and CCS projects +$400M mid-cycle EBITDA by 2030; $1.3B returned in 12 months, shares -6%) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read in this lean pass (TODO); leases checked 2026-12-22 against FY2025 10-K lease note (XBRL via edgar.tools)"
 notes: "Deep dive 2026-12-21 (Duet thread). Net income is attributable to CF; noncontrolling interest (CHS's ~11% of CF Nitrogen, Blue Point partners) earns ~$250-350M a year, so owner earnings are taken consolidated and the NCI is added to EV at book [Inference]. equity_end = Webull book value per share x diluted shares (CF holders only)."
 
 market:
@@ -23,7 +23,7 @@ balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 3217
-  lease_liabilities: 300   # [Guess] operating leases (railcars, barges); not read
+  lease_liabilities: 421   # [Guess] operating leases (railcars, barges); not read
   cash: 824                # cash $710M + cash equivalents $114M
   short_term_investments: 1996
   operating_cash_needed: 300

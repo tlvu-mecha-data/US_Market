@@ -11,7 +11,7 @@ status: watch
 too_hard_reason: ""
 risk: medium
 tailwind: tailwind
-updated: "2026-12-18"
+updated: '2026-12-22'
 source: "SEC EDGAR companyfacts; NJR 10-K FY2026 (Sept year end); FY2026 results (8-K Nov 2026); Webull price"
 notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): 15%. See research.md."
 

@@ -122,3 +122,9 @@ Review on: Q4 2026 results (Feb 2027) or a price below ~$500.
 - NewMarket 8-K exhibit 99.1, Q3 2026 earnings release (2026-10-28), sec.gov archive.
 - NewMarket 2026 proxy statement (DEF 14A, 2026-03-12), newmarket.com.
 - AMPAC acquisition announcement (2023-12-04) and completion (2024-01-15), Business Wire.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] This write-up was already built from NewMarket's Q3 2026 8-K results release (debt $830.1M, cash $77.3M, 9.16M diluted shares). These are the latest filings; re-read against our file, nothing differs. No change.
+
+Result: buy price $445.21 → $445.21 (intrinsic $688.18 → $688.18; return at today's price 10.3% → 10.3%).

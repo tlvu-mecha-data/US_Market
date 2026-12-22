@@ -10254,3 +10254,23 @@ Checked against the FY2025 results balance sheet: mine closing $693M + retiree h
 
 ## 2026-12-22 — TCOM — annual-report check (Duet)
 - Checked against Trip.com's FY2025 annual results (same figures as the 20-F; prnasia copy): income from operations RMB15.77B (owner earnings ~RMB14.5B rests on this), stock pay RMB2.27B already in it; cash + restricted cash + short-term investments RMB78.5B; debt RMB19.3B short + RMB11.4B long = RMB30.8B (Q3 2026 RMB30.6B used); 2025 net income RMB33.3B included a RMB19.9B investment gain, which we leave out; diluted shares 698M in 2025, ~640-645M by Q3 2026. The 'Investments' line includes RMB27.3B of held-to-maturity deposits, so our 70% haircut on long-term investments is conservative. Inputs hold; buy price $42.19 unchanged.
+## 2026-12-22 — DVN — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): debt $10.6B and ~1.14B shares match; cash $0.4B (below the $0.5B kept for operations, so no effect). Buy price $25.81 → $25.81.
+
+## 2026-12-22 — CF — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Leases checked against the FY2025 10-K: $421M, not the $300M guessed. Buy price $71.37 → $70.54.
+
+## 2026-12-22 — GBX — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2026 results release (8-K): book value, debt, cash and shares match; FY2027 EPS guide $2.75-3.75 brackets our $3.40. Buy price $20.04 → $20.04.
+
+## 2026-12-22 — NEU — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Already built from the Q3 2026 8-K; nothing differs. Buy price $445.21 → $445.21.
+
+## 2026-12-22 — UAN — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Already built from the Q3 2026 results; nothing differs. Buy price $52.50 → $52.50.
+
+## 2026-12-22 — NJR — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Already built from the FY2026 10-K and results 8-K; nothing differs. Buy price $27.10 → $27.10.
+
+## 2026-12-22 — PNR — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Already built from the Q3 2026 8-K with the $1.4B Taco debt; completion on Oct 1 confirmed. Buy price $40.92 → $40.92.

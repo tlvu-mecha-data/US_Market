@@ -9,7 +9,7 @@ status: watch
 too_hard_reason: ""
 risk: high                 # two nitrogen plants only; controlled by CVR Energy (Icahn) through the general partner; pays out all cash; K-1 partnership
 tailwind: neutral          # farm inputs study 2026-12-21
-updated: "2026-12-21"
+updated: '2026-12-22'
 source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet (debt $569M incl. finance leases $20M, cash $158M, 10.57M units); Q3 2026 results and call (sales $146M, net loss $11M, EBITDA $20M, distribution $1.79/unit, East Dubuque turnaround, 2026 capex $95-104M) from Benzinga via Webull; Webull close 2026-12-21. 10-K not read (TODO)"
 notes: "Deep dive 2026-12-21 (Duet thread). A partnership: no entity-level income tax, so net income ≈ pre-tax. equity_end = Webull book value per unit x units. Coffeyville makes ammonia from pet coke bought from CVR Energy's refinery; East Dubuque uses natural gas [Reference: company descriptions, TODO 10-K]."
 

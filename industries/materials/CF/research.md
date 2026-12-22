@@ -82,3 +82,9 @@ Noncontrolling interest (mostly CHS's stake in CF Industries Nitrogen) took $259
 buying back stock. On mid-cycle earnings it is the cheapest quality name in farm inputs (~11x owner earnings, ~11% a year
 expected), but today's profits are near a war-driven peak and the case depends on US gas staying cheap versus Europe. Buy near
 $71; interesting below ~$90. Review on FY2026 results (Feb 2027), Middle East supply, and US gas prices.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2025 10-K lease note (XBRL data, read through the edgar.tools mirror because the SEC site is blocked here): operating lease liabilities $421M at Dec 31, 2025 ($110M current + $311M long-term). We had guessed $300M. Debt, cash, investments, non-controlling interest and shares were already taken from the Q3 2026 results and balance sheet. Change: leases 300 → 421.
+
+Result: buy price $71.37 → $70.54 (intrinsic $143.58 → $142.75; return at today's price 11.0% → 10.9%).

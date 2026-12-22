@@ -72,3 +72,9 @@ Debt Sep 30, 2026: $569M (incl. $20M finance leases); cash $158M. [Fact: Webull]
 money in bad ones. At ~10x mid-cycle owner earnings it offers ~10% a year, mostly as distributions, but with two plants, a
 controlling parent and no retained capital the margin of safety must be large. Buy near $52; interesting near $67. Review on
 FY2026 results (Feb 2027) and Q4 utilization (guided 88–93%).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] This write-up was already built from CVR Partners' Q3 2026 results (debt $569M incl. $20M finance leases, cash $158M, 10.57M units). These are the latest filings; re-read against our file, nothing differs. No change.
+
+Result: buy price $52.50 → $52.50 (intrinsic $112.18 → $112.18; return at today's price 9.9% → 9.9%).

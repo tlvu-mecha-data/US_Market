@@ -9,7 +9,7 @@ too_hard_reason: ''
 risk: high
 tailwind: headwind
 updated: '2026-12-22'
-source: Webull annual statements FY2021-2026 (August years), FY2026 quarters and Aug 2026 balance sheet, Webull price
+source: Webull annual statements FY2021-2026 (August years), FY2026 quarters and Aug 2026 balance sheet, Webull price; checked 2026-12-22 against the FY2026 results release (8-K Ex. 99.1)
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds and repairs railcars in North America, Europe and Brazil and leases
   a growing fleet [Reference]. Orders fell; FY2026 sales -24% and Q4 operating profit $25.5M [Fact]. Debt 1,837 includes lease-fleet
   loans [Fact/Inference]. Trades at ~0.63x book.
@@ -25,7 +25,7 @@ balance_sheet:
   cash: 235
   short_term_investments: 0
   operating_cash_needed: 60
-  minority_interest: 148
+  minority_interest: 118
   non_operating_assets: 0
 history:
 - {year: 2022, revenue: 2978, net_income: 47, dividends: 36, buybacks_net: 0, equity_end: 1330, d_and_a: 100, capex: 230, sbc: 0}

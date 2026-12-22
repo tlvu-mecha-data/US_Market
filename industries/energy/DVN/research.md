@@ -71,3 +71,9 @@
 - Webull statements and snapshot (2026-12-21).
 - Q3 2026 summary: https://247wallst.com/cards/devon-energy-q3-2026-earnings-dvn-01m6px9ant74gegd8pjp5h2q7q
 - Q3 2026 10-Q (not read): https://www.sec.gov/Archives/edgar/data/0001090012/000119312526451216/dvn-20260930.htm
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (8-K Ex. 99.1, first full quarter after the Coterra merger): net earnings $1.0B ($0.88 a share), core earnings $1.6B ($1.42 a share), which implies ~1.14B diluted shares (we use 1,141M); debt $10.6B (we had $10.68B), cash $0.4B (we had $61M from Webull), net debt $10.2B; Q3 capex $1.50B, adjusted free cash flow $2.0B, buybacks $414M for 8.9M shares, $7.4B authorization left. Change: cash 61 → 400. This replaces the third-party summary we used before.
+
+Result: buy price $25.81 → $25.81 (intrinsic $52.42 → $52.42; return at today's price 9.6% → 9.6%).

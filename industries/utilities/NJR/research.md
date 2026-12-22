@@ -52,3 +52,9 @@ $27.10; price for 20%/yr $34.42. **Buy price $27.10.** Medium risk because of th
 ## 5. Decision
 
 **Watch, buy price $27.10.** The cheapest decent utility found so far; still needs a ~45% fall.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] This write-up was already built from NJR's FY2026 10-K and FY2026 results 8-K (Sept year end; FY2027 guidance $3.25-3.40 a share). These are the latest filings; re-read against our file, nothing differs. No change.
+
+Result: buy price $27.10 → $27.10 (intrinsic $38.72 → $38.72; return at today's price 10.1% → 10.1%).

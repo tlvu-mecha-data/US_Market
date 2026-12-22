@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Below book in a railcar downturn; the return depends on orders recovering. Buy price $20.04.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2026 results release (8-K Ex. 99.1, year to Aug 31, 2026): net earnings to Greenbrier $79.0M, diluted EPS $2.49 on 31.77M shares; cash $235.1M; debt $1,837.4M ($771.9M recourse + $1,065.5M non-recourse, mostly lease fleet); Greenbrier equity $1,573.5M, partners' share $117.7M; backlog 14,000 railcars worth $2.1B; FY2027 guide EPS $2.75-3.75, capex $225-275M. Our book value ($50.86 a share), debt, cash and shares matched; partners' share 148 → 118 (not used in the P/B method). Normal EPS $3.40 sits inside the FY2027 guide. No change to the method.
+
+Result: buy price $20.04 → $20.04 (intrinsic $30.83 → $30.83; return at today's price 14.5% → 14.5%).
