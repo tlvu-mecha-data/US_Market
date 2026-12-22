@@ -7841,3 +7841,7 @@ Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnin
 ## 2026-12-22 — TGLS — Watch $24.85 vs $55.94; ~22x owner earnings; ~2%/yr; 20c ~16c (fails); margin fell to ~10% in Q3 2026
 - Biggest risk: margins falling (costs, tariffs); family control and related-party claims
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — CLBT (Cellebrite) — Watch, buy price $5.31 (Duet)
+- Price $11.88 (Webull 2026-12-22). Owner earnings ~$63M; EV ~$2.5B (~40x); no debt. Expected ~-1.8%/yr.
+- Main risk: government budget cuts or rules limiting phone-unlocking tools.
+- Write-up: industries/software/CLBT/.
