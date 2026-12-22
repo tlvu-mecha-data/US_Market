@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 1 class B share).
+# history: EUR millions (ratios only). FX used: 1 EUR = 1.174 USD [Inference: implied from Webull data for UL and SNY].
+
+ticker: "GRFS"
+name: "Grifols, S.A. (class B ADR)"
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "Accounting and governance red flag: a 2024 short-seller report questioned how Grifols showed debt and profit at linked companies (Scranton, Haier stake), and Spain's market regulator later required changes to past reporting [Reference; TODO: need regulator ruling]. Founding families control the votes. Net debt ~EUR 8.8bn is about 7x operating profit. Too hard however cheap"
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2023-2025; Webull snapshot (pre_close = close 2026-12-21). Short report and regulator findings from public reports [Reference]."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Too hard. Reference only: owner earnings ~EUR 0.75bn (~$0.88bn) = operating profit EUR 1.24bn after 22% tax, capex ~ D&A, less outside holders' share [Inference]. All 687.6m A and B shares counted at the B-share ADR price (A shares trade higher)."
+
+market:
+  price: 6.68
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 687.6
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), EUR x 1.174"
+  short_term_debt: 556
+  long_term_debt: 9622
+  lease_liabilities: 1138
+  cash: 983
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0      # outside holders taken out of owner earnings
+  non_operating_assets: 715
+
+history:
+  - {year: 2020, revenue: 5340, net_income: 657, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 4933, net_income: 189, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 6064, net_income: 185, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6592, net_income: 42, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 446, capex: 310, sbc: , interest_expense: 529, other_adjustments: 0}
+  - {year: 2024, revenue: 7212, net_income: 157, dividends: 1, buybacks_net: 0, equity_end: , d_and_a: 438, capex: 371, sbc: , interest_expense: 571, other_adjustments: 0}
+  - {year: 2025, revenue: 7524, net_income: 402, dividends: 128, buybacks_net: 0, equity_end: 5271, d_and_a: 450, capex: 423, sbc: , interest_expense: 532, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 880   # reference only [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

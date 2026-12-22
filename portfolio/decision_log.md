@@ -7234,3 +7234,5 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — AVA — Watch $16.68 vs $35.68; 1.06x book at ~7% ROE; ~8%/yr (mostly 5.5% dividend)
 - Biggest risk: low earned returns; share sales; wildfire suits
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — GRFS (Grifols) — Too hard (Duet foreign lane)
+- Accounting questions (2024 short report, regulator findings, reported); family control; net debt ~7x operating profit. Price $6.68.
