@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: BXSL
+name: Blackstone Secured Lending Fund
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2021-25 financial indicators, Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet fifth group). BDC managed by Blackstone; lends mostly first-lien senior secured loans to large private (often private-equity-owned) US companies [Reference]. NAV
+  per share flat: $26.79 (FY2021) to $26.92 (FY2025), down to $25.25 at Sep 2026; EPS $2.77, $2.44, $3.65, $3.45, $2.46; TTM $1.20 [Fact, Webull]. Normalised ROE 9.5% like ARCC [Inference].'
+market:
+  price: 22.34
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 233.3
+history:
+- year: 2021
+  net_income: 2.77
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.79
+- year: 2022
+  net_income: 2.44
+  dividends: null
+  buybacks_net: 0
+  equity_end: 25.93
+- year: 2023
+  net_income: 3.65
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.66
+- year: 2024
+  net_income: 3.45
+  dividends: null
+  buybacks_net: 0
+  equity_end: 27.39
+- year: 2025
+  net_income: 2.46
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.92
+financial:
+  bvps: 25.25
+  sustainable_roe: 0.095
+  retention: 0.2
+  eps_normalized: 2.4
+  growth_1_5: 0.01
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

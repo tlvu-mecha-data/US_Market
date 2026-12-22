@@ -10879,3 +10879,9 @@ WillScot: Watch (high risk), buy price $1.49 vs $17.21 (Dec 21), ~5%/yr (intrins
 
 ## 2026-12-22 — UHAL — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
 U-Haul Holding: truck and trailer rental, self-storage, and its own insurers; ~$10.0B at $51.47 (Dec 21; ~194M shares). Net income fell from $1,124M (FY2022, March year) to $924M, $629M, $367M and $83M (FY2026) as depreciation rose from $483M to $1,183M and truck resale gains faded. Capex runs ~$3.0-3.5B a year against cash from operations of ~$1.5-1.8B, so free cash flow has been negative for five years; we cannot split that spending between upkeep of the truck fleet and growth in storage, so owner earnings cannot be estimated in a reasonable range. Debt $8.2B, cash $1.0B (Sep 2026); insurance subsidiaries hold ~$3.0B of investments. Webull annual statements and Sep 2026 balance sheet.
+## 2026-12-22 — BXSL (Blackstone Secured Lending Fund) — Watch at $15.95 (Duet)
+
+- Decision: Watch. Buy price $15.95. Price $22.34; ~~11%/yr expected.
+- Why: Large senior-loan BDC at 0.88x NAV
+- Method: P/B tied to sustainable ROE (financial)
+- Review on: next annual results (early 2027).
