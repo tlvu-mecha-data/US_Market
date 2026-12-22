@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: SAN
+name: Banco Santander, S.A. (ADR)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual indicators FY2020-25 (EUR), Dec 22 snapshot (USD)
+notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History per share in EUR; valuation in USD per ADR (Webull snapshot book $8.91, TTM EPS $1.25). Spain, UK, Brazil, Mexico, US consumer finance;
+  2020 loss on goodwill write-downs. Normal ROE 11% [Inference]. 2019 book set equal to 2020 (no data).
+market:
+  price: 11.225
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 14800.0
+history:
+- year: 2020
+  net_income: -0.51
+  dividends: null
+  buybacks_net: 0
+  equity_end: 4.71
+- year: 2021
+  net_income: 0.47
+  dividends: null
+  buybacks_net: 0
+  equity_end: 5.09
+- year: 2022
+  net_income: 0.57
+  dividends: null
+  buybacks_net: 0
+  equity_end: 5.38
+- year: 2023
+  net_income: 0.68
+  dividends: null
+  buybacks_net: 0
+  equity_end: 6.01
+- year: 2024
+  net_income: 0.81
+  dividends: null
+  buybacks_net: 0
+  equity_end: 6.51
+- year: 2025
+  net_income: 0.94
+  dividends: null
+  buybacks_net: 0
+  equity_end: 7.03
+financial:
+  bvps: 8.91
+  sustainable_roe: 0.11
+  retention: 0.5
+  eps_normalized: 0.98
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

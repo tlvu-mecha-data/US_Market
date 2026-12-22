@@ -6120,3 +6120,9 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Price $29.26 (Webull close 2026-12-19). EV ~$8.4bn is ~20x owner earnings (~$420m before interest, inferred). Expected ~1.7%/yr; debt makes the equity very sensitive to the multiple.
 - Sun Belt trophy office; cash flow per share flat 2020-25.
 - Main risk: office demand and heavy tenant-improvement costs. Write-up: industries/real_estate/CUZ/.
+## 2026-12-22 — SAN (Banco Santander, S.A. (ADR)) — Watch at $6.75 (Duet)
+
+- Decision: Watch. Buy price $6.75. Price $11.225; ~7.3/yr expected.
+- Why: ROE ~12% below the 15% bar and emerging-market risk; trades 1.26x book.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
