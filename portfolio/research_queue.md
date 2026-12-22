@@ -685,8 +685,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-044 | ~~KNX~~ | transportation | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the transportation industry study (truckload: ROE near zero in 2025, commodity pricing); no deep dive | 2026-12-22 |
 | IMS-045 | ~~WTS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $184.56 (price $349.15, ~4.8%/yr) | 2026-12-22 |
 | IMS-046 | ~~AMTM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.31 (price $25.04, ~9.1%/yr) | 2026-12-22 |
-| IMS-047 | SSD | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Simpson Manufacturing Co., Inc., public float $6.5B | 2026-12-22 |
-| IMS-048 | VMI | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: VALMONT INDUSTRIES INC, public float $6.4B | 2026-12-22 |
+| IMS-047 | ~~SSD~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $101.18 (price $181.94, ~4.8%/yr) | 2026-12-22 |
+| IMS-048 | VMI | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: VALMONT INDUSTRIES INC, public float $6.4B | 2026-12-22 |
 | IMS-049 | AM | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Antero Midstream Corp, public float $6.4B | 2026-12-22 |
 | IMS-050 | R | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: RYDER SYSTEM INC, public float $6.3B | 2026-12-22 |
 | IMS-051 | KEX | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: KIRBY CORP, public float $6.3B | 2026-12-22 |

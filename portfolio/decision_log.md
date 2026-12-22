@@ -4888,3 +4888,10 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 - Method: EV/owner earnings ~$215M unlevered; EV $5.2B = 24x; growth 6%/4%/2%, exit 14x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — SSD (Simpson Manufacturing) — Watch at $101.18 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $101.18 (20%-a-year price; intrinsic $153.58). Price $181.94 (2026-12-19); ~4.8%/yr expected.
+- Why: code-specified Strong-Tie connectors, ROE ~23%, little net debt; but tied to housing, profit flat 2022-25, 20c fails narrowly
+  (17c).
+- Method: EV/owner earnings ~$370M; EV $7.3B = 19.6x; growth 5%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
