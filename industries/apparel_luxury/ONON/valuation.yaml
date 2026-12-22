@@ -10,7 +10,7 @@ too_hard_reason: ""
 risk: medium               # young brand in a fashion-driven category; founders and early holders keep extra votes through voting-right shares [Reference]; MOS 30%
 tailwind: neutral
 updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025 (CHF), quarterly to Q3 2026 (30 Sep 2026), balance sheet 30 Sep 2026, cash flow FY2023-25. No 20-F/annual report read in this lean pass (TODO: SBC, channel mix DTC vs wholesale, region growth). SEC EDGAR companyfacts not used."
+source: "Webull annual statements FY2021-FY2025 (CHF), quarterly to Q3 2026 (30 Sep 2026), balance sheet 30 Sep 2026, cash flow FY2023-25. Q3 2026 results release checked 2026-12-22; 20-F not read (TODO: SBC, channel mix DTC vs wholesale, region growth). SEC EDGAR companyfacts not used."
 notes: "Deep dive 2026-12-22 (Duet). Revenue CHF0.72B (2021) -> 1.22B (2022) -> 1.79B (2023) -> 2.32B (2024) -> 3.01B (2025), TTM CHF3.36B. Gross margin ~63% FY2025, 72.6% Q3 2026. Net income CHF203.7M in 2025 after a CHF171M FX loss; TTM CHF440M. Cash CHF1.43B, lease liabilities CHF0.73B, almost no other debt (30 Sep 2026). Diluted shares ~336M. Price fell from $51 to $28.50 in the past year [Webull 52-week range]."
 
 market:
@@ -38,7 +38,10 @@ history:
 # CHF x 1.25 [Inference]. 2025 net income after a CHF171M FX/finance loss.
 
 assumptions:
-  normalized_owner_earnings: 525   # ~CHF420M: TTM net income CHF440M less lease principal, capex below D&A; GAAP already deducts SBC. [Inference]
+  normalized_owner_earnings: 450   # ~CHF360M [Inference]. TTM net income CHF440M less one-offs found in the Q3 2026 release: CHF52.6M of US tariff refunds
+                                   # and CHF17M of FX gains (9M 2026), plus back the Q4 2025 FX loss (~CHF10M), = ~CHF390M underlying; less ~CHF32M after-tax
+                                   # interest income on cash (cash is counted in EV) = ~CHF360M x 1.25 USD/CHF. Stock pay (CHF50.6M in 9M 2026) is inside net income.
+                                   # Was 525 before the filing check on 2026-12-22.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

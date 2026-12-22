@@ -10351,3 +10351,5 @@ Checked against the Q3 2026 results release: debt $2,774M (not $2,864M). Buy pri
 
 ## 2026-12-22 — ENS — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
 Checked against the Q2 FY2027 results: factory tax credits ~$180M a year (not ~$150M), so owner earnings cut to $378M. Buy price $81.09 → $76.85.
+## 2026-12-22 — ONON — filing check, buy price $25.90 -> $22.46 (Duet)
+Q3 2026 release: TTM net income CHF440M included CHF52.6M US tariff refunds and FX gains; owner earnings cut $525M -> $450M (also excluding interest on cash counted in EV). Intrinsic $46.14 -> $39.81; ~14%/yr at $28.50.
