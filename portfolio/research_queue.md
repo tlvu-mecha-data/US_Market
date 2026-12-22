@@ -1325,7 +1325,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M199 | ~~EGAN~~ | software | see industry | Duet | done | Watch, buy $2.75 vs $4.695 (~6%/yr) | 2026-12-22 |
 | M200 | ~~TRAK~~ | it_services | see industry | Duet | done | Watch, buy $3.83 vs $5.365 (~11%/yr) | 2026-12-22 |
 | M201 | ~~MWC~~ | it_services | see industry | Duet | done | Too hard: new listing, tiny float, can't check | 2026-12-22 |
-| M202 | CCLD | software | see industry | Duet | in progress | US small company under $1B, profitable on Webull TTM; no deep dive yet; CareCloud, Inc., $0.10B | 2026-12-22 |
+| M202 | ~~CCLD~~ | software | see industry | Duet | done | Too hard: turnaround, preferred stock ahead of common | 2026-12-22 |
 | M-note5 | — | — | — | Duet | note | Added 2026-12-22 18:00 UTC: tech and comm companies with no deep dive, from data/company_industries.csv checked against Webull (market value 2026-12-22). Mid caps first (missed by earlier lists), then US companies under $1B, biggest first, down to ~$0.1B. Left out as loss-making on Webull TTM: TDAY, KOPN, VPG, BKSY, AIOT, ANGI, SSTK, SPIR, TBCH, AVNW, DDD, AMCX, THRY, IBTA, HLIT, APPN; blank-check companies; and names under ~$0.1B. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
