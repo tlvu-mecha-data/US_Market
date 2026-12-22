@@ -1,0 +1,102 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Normal EPS ~$8.50 (TTM GAAP $9.01; 2025 GAAP $5.25 with market-related losses) x ~222M diluted shares = ~$1.9B.
+ticker: PFG
+name: Principal Financial Group, Inc.
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metrics); Webull Dec 22 snapshot (TTM EPS $9.01, book $55.54, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Retirement plan recordkeeping, asset management (Principal Asset Management), specialty benefits (dental, disability), life insurance; retail fixed
+  annuities reinsured out (2022). Valued on normal earnings as owner earnings; holding-company debt ~$3.9B less ~$1.6B holding cash counted as net claims [Inference, TODO: exact from 10-Q]. 10-yr ROE avg
+  14.1%, worst 6.2% (GAAP swings with investment marks).'
+market:
+  price: 96.58
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 222
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3900
+  lease_liabilities: 0
+  cash: 1600
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 11964.4
+  net_income: 1234.0
+  dividends: 441.0
+  equity_end: 9311.6
+- year: 2016
+  revenue: 12394.1
+  net_income: 1316.5
+  dividends: 464.9
+  equity_end: 10227.3
+- year: 2017
+  revenue: 14093.2
+  net_income: 2310.4
+  dividends: 540.0
+  equity_end: 12849.3
+- year: 2018
+  revenue: 14237.2
+  net_income: 1546.5
+  dividends: 598.6
+  equity_end: 11390.0
+- year: 2019
+  revenue: 16222.1
+  net_income: 1394.2
+  dividends: 606.0
+  equity_end: 14618.0
+- year: 2020
+  revenue: 14741.7
+  net_income: 1395.8
+  dividends: 614.5
+  equity_end: 16558.9
+- year: 2021
+  revenue: 14427.8
+  net_income: 1580.2
+  dividends: 654.1
+  equity_end: 16069.4
+- year: 2022
+  revenue: 17536.1
+  net_income: 4756.9
+  dividends: 642.3
+  equity_end: 9976.7
+- year: 2023
+  revenue: 13665.8
+  net_income: 623.2
+  dividends: 625.5
+  equity_end: 10916.0
+- year: 2024
+  revenue: 16127.7
+  net_income: 1571.0
+  dividends: 658.4
+  equity_end: 11086.4
+- year: 2025
+  revenue: 15625.5
+  net_income: 1185.1
+  dividends: 684.0
+  equity_end: 11883.9
+assumptions:
+  normalized_owner_earnings: 1890
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

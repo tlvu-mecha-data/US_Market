@@ -4226,3 +4226,11 @@ Format:
 - Price $45.92 (Webull 2026-12-22). Owner earnings ~$105M unlevered on GAAP profit (stock pay ~$230M counted as cost) [Inference]; EV ~$7.2B incl. $495M preferred = ~68x. Growth 12%/6%, exit 20x, MOS 30%: intrinsic $13, about −10%/yr expected.
 - Main risk: stock pay larger than profit; ~9% growth against Microsoft/Google bundles.
 - Write-up: `industries/software/BOX/`.
+
+## 2026-12-22 — PFG (Principal Financial) — Watch at $60.90 (Duet)
+
+- Decision: Watch. Buy price $60.90 (20%-a-year price; intrinsic $130 less 35% is $84.72). Price $96.58; ~9.3%/yr expected.
+- Why: small-business retirement and benefits leader, ~11x normal EPS; but life-insurer reserves and investment marks
+  (MET/PRU are too hard), GAAP swings, retained test fails.
+- Method: EV/owner earnings ~$1.9B (normal EPS ~$8.50), net holding debt ~$2.3B, growth 5%, 80% returned, exit 11x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).

@@ -1,0 +1,39 @@
+# PFG — Principal Financial Group, Inc.
+
+| | |
+|---|---|
+| Industry | insurance (retirement, asset management, benefits, life) |
+| Updated | 2026-12-22 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $130.34 (10% discount rate) |
+| Buy price (USD/share) | **$60.90** (price $96.58 on 2026-12-22; 20%-a-year price; intrinsic less 35% $84.72) |
+| Risk / margin of safety | high, 35% (life-insurer reserves and investment marks are hard to see into) |
+| ROE on start-of-year equity (5y avg) | 14.1% (worst 6.2%; GAAP swings with market marks) |
+| $ earned per $1 retained | -3.1c company 2020-25 (fails; buybacks not netted and 2025 marks depressed profit) |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet S&P 500 financials/real estate lane). Numbers: SEC companyfacts (cached `../data/`), Webull Dec 22.
+> US_Market put the big life insurers MET and PRU in the too hard pile; PFG is mostly fee-based but shares some of that risk.
+
+## 1. Business
+[Fact] Retirement plan recordkeeping for small and mid-size US employers, Principal Asset Management, specialty benefits
+(dental, vision, disability), individual life insurance, Latin American pensions. Revenue $15.6B, net income $1.19B (2025);
+TTM EPS $9.01 (Webull).
+
+## 2. Moat
+[Inference] Strong position in small-business 401(k) plans (sticky, bundled with benefits); scale in recordkeeping.
+Fee pressure in recordkeeping and active funds.
+
+## 3. Management and red flags
+[Inference] Reinsured retail fixed annuities out (2022) to cut balance-sheet risk; steady buybacks. No legal red flags
+found in this lean pass; GAAP results jump around with investment and hedge marks.
+
+## 4. Cycle and risks
+Stock and bond markets (fees on assets, investment portfolio incl. commercial mortgages), interest rates, life reserves.
+
+## 5. Valuation
+[Inference] OE ~$1.9B (normal EPS ~$8.50), price ~11x normal EPS; EV $50B = 12.6x. With 5% growth, 80% returned and an
+11x exit, expected return ~9.3% a year.
+
+## 6. Decision
+**Watch, buy price $60.90.** Cheap-looking, but life-insurance-style risk justifies the wide margin.

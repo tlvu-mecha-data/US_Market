@@ -595,8 +595,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-26 | ~~FISV~~ | payments | neutral | Duet | done | Done 2026-12-22: Too hard (turnaround). Organic revenue flat/down, margin 37%->31%, $6.45B impairment, debt $27B; reference intrinsic ~$41 at flat earnings; price $48.72 | 2026-12-22 |
 | 82-27 | ~~COIN~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable earnings). Net income -$2.6B to +$3.6B with crypto cycle, TTM loss, shares +30% since 2021 | 2026-12-22 |
 | 82-28 | ~~CFG~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.04 (intrinsic $47; price $54.95, 1.58x tangible book $34.74, ~5.7%/yr). ROE ~8% for a decade, retained test fails, gate 3 fails | 2026-12-22 |
-| 82-29 | PFG | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Principal Financial, retirement/asset mgmt, $21B | 2026-12-22 |
-| 82-30 | RF | banks | neutral | Duet | open | S&P 500, no deep dive yet: Regions Financial, regional bank, $20B | 2026-12-22 |
+| 82-29 | ~~PFG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $60.90 (intrinsic $130; price $96.58, ~11x normal EPS ~$8.50, ~9.3%/yr). Retirement + benefits; life-insurer risk, GAAP swings | 2026-12-22 |
+| 82-30 | RF | banks | neutral | Duet | in progress | S&P 500, no deep dive yet: Regions Financial, regional bank, $20B | 2026-12-22 |
 | 82-31 | SBAC | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: SBA Communications, tower REIT, $20B | 2026-12-22 |
 | 82-32 | ESS | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Essex, West Coast apartment REIT, $17B | 2026-12-22 |
 | 82-33 | KIM | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Kimco, shopping centre REIT, $16B | 2026-12-22 |
