@@ -11884,3 +11884,8 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 - Buy $6.75 held; underlying RoTE 16% (9M 2026) consistent with our 11% ROE on full book; Webster and TSB purchases closed in 2026.
 
+
+## 2026-12-22 — ING — filing check (Duet)
+
+- Buy price held; Q3 2026 four-quarter RoTE 14.8%, EPS run-rate ~€2.40 consistent with our inputs.
+

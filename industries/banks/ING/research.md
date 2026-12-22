@@ -31,3 +31,9 @@ Financial model: book $19.92 per ADR, sustainable ROE 12%, normal EPS $2.39, gro
 
 ## 6. Decision
 Watch at $16.80. Efficient bank, but returns depend on interest rates and average about 11%.
+
+## Filing check (2026-12-22, Duet)
+
+- [Reference] Q3 2026 results as reported by Idéal Investisseur and TipRanks/TheFly: net result €1,850M (up 3.5%), €0.60 a share; return on tangible equity 16.3% in the quarter, 14.8% over four quarters; CET1 13.3%; new €1.9B distribution (€1.65B buyback plus €0.25B cash); 2026 income outlook above €24.5B; investor day June 14, 2027.
+- [Inference] Q3 x 4 = ~€2.40 a share, at or above our $2.39 normalised EPS in USD terms; our 12% ROE on Webull's full book (which likely includes AT1 bonds) fits ~15% on tangible equity. Book basis still TODO, but nothing points to overstated value.
+- Result: buy price held. Still Watch.
