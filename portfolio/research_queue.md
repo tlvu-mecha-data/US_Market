@@ -621,7 +621,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-162 | ~~CNR~~ | energy | headwind | Duet | done | Done 2026-12-22: Watch, buy price $46.24 (price $77.17, ~6.3%/yr). Coal (CONSOL + Arch); valued on normalized owner earnings ~$480M; headwind industry | 2026-12-22 |
 | IM-163 | ~~USAC~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $3.37 (price $24.95, ~3.5%/yr). Compressor rental MLP; debt ~$3.0B, ~16x owner earnings; pays out more than profit | 2026-12-22 |
 | IM-164 | ~~DK~~ | energy | headwind | Duet | done | Done 2026-12-22: Too hard (poor record, one-off profit): small oil refiner; net loss in 4 of 6 years 2020-25 (sum ~-$1.0B); 2026 profit lifted by a one-quarter $1.13B gain (Q3 2026); debt $3.4B; no deep dive | 2026-12-22 |
-| IM-165 | ARIS | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-165 | ~~ARIS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner, single-country risk): the ARIS ticker is now Aris Mining (Canada-based, gold mines in Colombia), not Aris Water, which Western Midstream bought in 2025; same reason as other gold miners in too_hard.md; no deep dive | 2026-12-22 |
 | IM-166 | GEF | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-167 | KWR | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-168 | ALGT | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
