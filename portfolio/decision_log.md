@@ -5103,3 +5103,10 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 - Method: EV/owner earnings ~$285M unlevered; EV $6.7B = 23.7x; growth 8%/5%/2%, exit 16x, MOS 30%.
 - Review on: Q1 FY2027 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — CLX (Clorox) — Watch at $27.03 (Duet)
+- Decision: Watch. Buy price $27.03 vs $104.45 (Dec 21 close); ~1.5% a year; intrinsic ~$64.
+- Why: profit lower than 2019, pays out more than it earns (20c n/a), debt nearly doubled for GOJO (Purell) with a rating cut.
+- Method: unlevered owner earnings ~$0.92B, EV/OE 19.5x, growth 3%, exit 14x, MOS 30%.
+- Review on: FY27 Q2 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

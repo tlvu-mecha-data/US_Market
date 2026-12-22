@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CLX"
+name: "The Clorox Company"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # strong US brands, but profit flat-to-down since 2020 (cyberattack 2023, ERP switch 2025-26) and debt up after GOJO; MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end June) and Q1 FY2027 balance sheet (30 Sep 2026); Clorox Q1 FY2027 8-K exhibit 99.1 (Nov 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Bought GOJO Industries (Purell) on Apr 1, 2026; price not in the release; FY2026 cash flow shows ~$2.1B spent on investing beyond capex and ~$2.6B new debt [Inference]. S&P cut the credit rating [Reference]. Q1 FY27: sales +33% (organic +18%, lapping ERP-related destocking), adjusted EPS $1.55 [Reference]. FY27 guide: sales +13-14% (GOJO ~9.5 points), organic +3.5-4.5%, adjusted EPS $5.70-6.00, likely low end [Reference]. Adjusted EPS was $7.37 in FY2020 (Covid peak) and ~$6.3 in FY2019. Book equity about zero after buybacks and write-downs, so equity left blank. Debt $5.2B."
+
+market:
+  price: 104.45
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 122
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 1176
+  long_term_debt: 3982
+  lease_liabilities: 0
+  cash: 184
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 160
+  non_operating_assets: 0
+
+# fiscal years end June; equity left blank (book equity near zero).
+history:
+  - {year: 2019, revenue: 6214, net_income: 820, dividends: 490, buybacks_net: 514, equity_end: , d_and_a: 180, capex: 206, sbc: , interest_expense: 87, other_adjustments: 0}
+  - {year: 2020, revenue: 6721, net_income: 939, dividends: 533, buybacks_net: 86, equity_end: , d_and_a: 180, capex: 254, sbc: , interest_expense: 89, other_adjustments: 0}
+  - {year: 2021, revenue: 7341, net_income: 710, dividends: 558, buybacks_net: 802, equity_end: , d_and_a: 211, capex: 331, sbc: , interest_expense: 89, other_adjustments: 0}
+  - {year: 2022, revenue: 7107, net_income: 462, dividends: 571, buybacks_net: 20, equity_end: , d_and_a: 224, capex: 251, sbc: , interest_expense: 89, other_adjustments: 0}
+  - {year: 2023, revenue: 7389, net_income: 149, dividends: 583, buybacks_net: -33, equity_end: , d_and_a: 236, capex: 228, sbc: , interest_expense: 99, other_adjustments: 0}
+  - {year: 2024, revenue: 7093, net_income: 280, dividends: 595, buybacks_net: -1, equity_end: , d_and_a: 235, capex: 212, sbc: , interest_expense: 102, other_adjustments: 0}
+  - {year: 2025, revenue: 7104, net_income: 810, dividends: 602, buybacks_net: 306, equity_end: , d_and_a: 219, capex: 220, sbc: , interest_expense: 97, other_adjustments: 0}
+  - {year: 2026, revenue: 6720, net_income: 587, dividends: 602, buybacks_net: 279, equity_end: , d_and_a: 247, capex: 207, sbc: , interest_expense: 122, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 920    # UNLEVERED [Inference]. Adjusted EPS ~$6.00-6.50 once GOJO savings come in x 122m = ~$0.75B;
+                                    # + after-tax interest ~$0.18B ($5.2B debt at ~4.5%). FY27 guide low end $5.70 gives ~$0.88B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                  # [Inference] organic 3-4%, GOJO savings, little else
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85                # dividend ~$4.96/share takes most of the profit
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
