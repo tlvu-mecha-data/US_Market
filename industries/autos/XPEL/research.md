@@ -52,3 +52,7 @@
 ## Outcome
 
 **Watch, buy price $25.59** (price $35.43, ~12.3%/yr expected). One of the better-quality businesses in this group.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 2026 results (8-K, Nov 2026): 9M revenue $398.2M (+12.5%), operating income $57.3M, net income to holders $44.7M, stock pay $3.4M (inside operating income), D&A $11.6M, capex $76.7M (mostly the San Antonio plant, growth), operating cash flow $59.3M, cash $45.7M, debt $44.4M, minority interest $12.8M, diluted shares 27.65M, buybacks $5.9M; Q4 revenue guide $125-127M.
+- Starting figure: operating profit (TTM ~$73M), so no double count; debt, cash, minority and shares match. **Buy price holds at $25.59.**

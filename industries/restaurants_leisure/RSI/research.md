@@ -50,3 +50,7 @@
 ## Outcome
 
 **Watch, buy price $8.40** (price $13.60, ~9.8%/yr expected). Fast-growing and newly profitable, but a short record and high regulatory risk.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 2026 results (8-K exhibit 99.1, Oct 2026): 9M revenue $1,150.0M, operating income $131.7M (after $21.4M stock pay), net income $84.2M, D&A $34.0M, capitalized software and intangibles ~$35M, cash $381.9M, no borrowings; 115.3M Class A and 115.8M Class V shares, diluted 236.8M counting the founders' units (236M used); 9M buybacks ~$42M; 2026 guide revenue $1.56-1.60B, adjusted EBITDA $245-265M.
+- Starting figure: operating profit, so neither stock pay nor interest on the cash is double counted; capex assumption (~$40M) fits. **Buy price holds at $8.40.**

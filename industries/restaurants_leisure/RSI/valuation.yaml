@@ -11,7 +11,7 @@ risk: high                 # online casino and sports betting (BetRivers) in US 
                            # and new rules can cut profit fast; founders control through an Up-C share structure [Reference]
 tailwind: positive         # more states allowing online casino games [Inference]
 updated: "2026-12-22"
-source: "Webull annual statements 2020-2025 and quarters to Q3 2026; Webull price. 10-K not read (lean pass)"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026; Webull price. Q3 2026 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Up-C structure: Class A shares (~120M diluted in Q3 2026 for the A-share count) plus founders' units; the full-exchange share count was ~236M in 2025 (Webull diluted), so shares use ~236M and the $167M minority interest is not added to EV. First profitable year 2024. 2025 had a -$108M non-operating item and an $85M tax benefit (likely the tax-receivable agreement and deferred tax release [Inference]). GAAP operating profit is after stock-based pay."
 
 market:
