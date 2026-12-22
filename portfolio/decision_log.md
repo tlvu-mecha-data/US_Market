@@ -5060,3 +5060,13 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Price $38.79 (Webull 2026-12-22). Owner earnings ~$140M unlevered [Inference]; EV ~$2.4B = ~17x. Growth 2%/2%, exit 12x, MOS 30%: intrinsic $31, ~0.5%/yr expected.
 - Main risk: no growth for six years; lumpy telecom spending; past acquisitions written down ~$660M.
 - Write-up: `industries/it_services/NTCT/`.
+
+## 2026-12-22 — GTX (Garrett Motion) — Watch at $6.80 (Duet)
+
+- Decision: Watch. Buy price $6.80 (20%-a-year price with an 8x exit; intrinsic $14.97 less 40% is $8.98). Price $22.80 (2026-12-21);
+  intrinsic below price; ~-1%/yr expected.
+- Why: ~20% operating margin and ~$400M operating cash flow, big buybacks; but turbo demand set to shrink with electric cars, debt
+  $1.37B, negative equity, flat revenue since 2021.
+- Method: EV/owner earnings ~$430M unlevered; EV $5.6B = 12.9x; growth 0% then -2%, exit 8x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

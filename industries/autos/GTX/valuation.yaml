@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GTX"
+name: "Garrett Motion Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # turbochargers for cars and trucks (spun off from Honeywell 2018, bankrupt 2020); demand shrinks as cars go
+                           # electric (hybrids still use turbos); developing e-compressors and e-motors; negative equity; debt $1.37B
+tailwind: negative         # long-term shift from combustion engines to battery-electric cars
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Chapter 11 in 2020 over Honeywell indemnity payments; emerged 2021 with preferred stock, converted to common in 2023-24. Buybacks ~$1.3B since 2022; shares ~238M (2023) -> 185M. Shareholders' equity negative (-$618M). 2022-23 'net income to common' was cut by preferred dividends."
+
+market:
+  price: 22.80             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 189.0  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7
+  long_term_debt: 1359
+  lease_liabilities: 0
+  cash: 211
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3248, net_income: 313, dividends: 0, buybacks_net: 0, equity_end: -2133, d_and_a: 73, capex: 102, sbc: , interest_expense: 68, other_adjustments: 0}
+  - {year: 2020, revenue: 3034, net_income: 80, dividends: 0, buybacks_net: 0, equity_end: -2308, d_and_a: 86, capex: 80, sbc: , interest_expense: 36, other_adjustments: 73}
+  - {year: 2021, revenue: 3633, net_income: 495, dividends: 0, buybacks_net: -1081, equity_end: -468, d_and_a: 92, capex: 72, sbc: , interest_expense: 89, other_adjustments: -125}
+  - {year: 2022, revenue: 3603, net_income: 390, dividends: 83, buybacks_net: 388, equity_end: -116, d_and_a: 84, capex: 91, sbc: , interest_expense: 1, other_adjustments: 8}
+  - {year: 2023, revenue: 3886, net_income: 261, dividends: 42, buybacks_net: 793, equity_end: -735, d_and_a: 90, capex: 83, sbc: , interest_expense: 151, other_adjustments: 0}
+  - {year: 2024, revenue: 3475, net_income: 282, dividends: 0, buybacks_net: 296, equity_end: -673, d_and_a: 90, capex: 91, sbc: , interest_expense: 155, other_adjustments: -27}
+  - {year: 2025, revenue: 3584, net_income: 310, dividends: 52, buybacks_net: 208, equity_end: -802, d_and_a: 99, capex: 72, sbc: , interest_expense: 103, other_adjustments: 41}
+
+assumptions:
+  normalized_owner_earnings: 430   # UNLEVERED. Normal net income ~$350M (2024-25 $282-310M; TTM $377M incl. small one-off gains) + after-tax
+                                   # interest (~$105M pre-tax, ~$84M after). Capex (~$75M) below D&A (~$100M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.0                  # [Inference] hybrids hold turbo demand for now; battery-electric share keeps rising
+  growth_6_10: -0.02
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # buybacks + $0.32/yr dividend
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
