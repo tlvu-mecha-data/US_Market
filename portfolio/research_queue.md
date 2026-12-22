@@ -356,7 +356,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-17 | ~~KMB~~ | food_household | headwind | Duet | done | Done 2026-12-22: Watch (high risk), buy $41.60 vs $102.59, ~4.5%/yr; Kenvue deal closed Nov 2 | 2026-12-22 |
 | 90-18 | ~~SYY~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $15.47 vs $77.07, ~5%/yr, intrinsic ~$70; Jetro deal closed Dec 16 | 2026-12-22 |
 | 90-19 | ~~GEHC~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy $36.03 vs $77.82, ~6.3%/yr, intrinsic ~$77.60; fails 20c (3c) | 2026-12-22 |
-| 90-20 | HUM | healthcare_services | neutral | Duet | in progress | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
+| 90-20 | ~~HUM~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $174.01 vs $439.91, ~4%/yr on normal EPS ~$30; 2028 target $42+ | 2026-12-22 |
 | 90-21 | CNC | healthcare_services | neutral | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-22 | ADM | food_household | headwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-23 | STZ | beverages | neutral | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |

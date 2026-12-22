@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HUM"
+name: "Humana Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Medicare Advantage is ~85% of the business; profit swings on star ratings and government rates; MOS 40% (same as UNH/CI/ELV/CVS)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Humana Q3 2026 8-K exhibit 99.1; Fierce Healthcare on Dec 2026 investor update; Finviz/Zacks on Q3 call [Reference]; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Adjusted EPS fell from ~$25 (2020) to ~$15 (2025) and ~$9.50 (2026 guide, star-rating cut) [Reference]. Bonus year 2028 stars: ~95% of members in 4+ star plans (4.17) [Reference]. Dec 2026 update: 2027 adjusted EPS at least $20; 2028 at least $42; 11-15% a year after [Reference]. 2027 cost trend 8-9%, Part D 14-15% [Reference]. Insurer treatment as UNH/CI/ELV/CVS: all cash and investments treated as needed to back policies (not taken off EV)."
+
+market:
+  price: 439.91
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 121
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 949
+  long_term_debt: 11555
+  lease_liabilities: 0
+  cash: 0                   # insurer: cash 6,935 and investments 19,401 back policy liabilities
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 63
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 56912, net_income: 1683, dividends: 265, buybacks_net: 1045, equity_end: 10270, d_and_a: 534, capex: 612, sbc: , interest_expense: 195, other_adjustments: 0}
+  - {year: 2019, revenue: 64888, net_income: 2707, dividends: 291, buybacks_net: 1012, equity_end: 12060, d_and_a: 575, capex: 736, sbc: , interest_expense: 212, other_adjustments: 0}
+  - {year: 2020, revenue: 77155, net_income: 3367, dividends: 323, buybacks_net: 1771, equity_end: 13770, d_and_a: 616, capex: 964, sbc: , interest_expense: 258, other_adjustments: 0}
+  - {year: 2021, revenue: 83064, net_income: 2933, dividends: 354, buybacks_net: 58, equity_end: 16050, d_and_a: 713, capex: 1316, sbc: , interest_expense: 285, other_adjustments: 0}
+  - {year: 2022, revenue: 92870, net_income: 2806, dividends: 392, buybacks_net: 2087, equity_end: 15410, d_and_a: 845, capex: 1120, sbc: , interest_expense: 354, other_adjustments: 0}
+  - {year: 2023, revenue: 106374, net_income: 2489, dividends: 431, buybacks_net: 1724, equity_end: 16180, d_and_a: 917, capex: 1004, sbc: , interest_expense: 394, other_adjustments: 0}
+  - {year: 2024, revenue: 117761, net_income: 1207, dividends: 431, buybacks_net: 925, equity_end: 16370, d_and_a: 968, capex: 575, sbc: , interest_expense: 584, other_adjustments: 0}
+  - {year: 2025, revenue: 129664, net_income: 1188, dividends: 430, buybacks_net: 151, equity_end: 17610, d_and_a: 824, capex: 546, sbc: , interest_expense: 628, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4100   # UNLEVERED [Inference]. Normal adjusted EPS taken as ~$30 (between 2027 guide $20 and 2028 target $42;
+                                    # 2020-21 earned ~$25 on a smaller business) x 121m = ~$3.6B; + after-tax interest ~$0.5B. Capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.07                  # [Inference] margin repair plus 5-8% Medicare Advantage growth
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40
+  holding_years: 5
+  exit_ev_oe: 12                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

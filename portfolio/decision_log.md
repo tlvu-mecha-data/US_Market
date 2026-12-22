@@ -4554,3 +4554,10 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unlevered in a normal year (~$3.85B 2026 run-rate); EV ~$83.9B = 24.0x. Growth 7%/5%, exit 15x, MOS 30%. Expected ~1.7%/yr. 20-cent test fails on EPS (~15c), passes on market value. Risks: construction cycle, fleet reinvestment, debt.
+
+## 2026-12-22 — HUM (Humana) — Watch at $174.01 (Duet)
+- Decision: Watch, high risk. Buy price $174.01 vs $439.91 (Dec 21 close); ~4% a year on normal profit; intrinsic ~$525.
+- Why: profit fell from ~$25/share to ~$9.50 on star cuts; company targets $20+ in 2027 and $42+ in 2028; fails 20c.
+- Method: unlevered owner earnings ~$4.1B (normal EPS ~$30), EV/OE 16x, growth 7%/5%, exit 12x, MOS 40%; insurer cash treated as operating.
+- Review on: 2026 results and 2027 guide (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

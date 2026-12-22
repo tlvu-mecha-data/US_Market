@@ -427,6 +427,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CL](../industries/food_household/CL/research.md) | food_household | headwind | $94.53 | 2026-12-21 | $53.73 | **$37.51** | 152.0% above | 1.4% | — | — | EV/OE 26.7x | 2026-12-22 |
 |  | [ROL](../industries/business_services/ROL/research.md) | business_services | neutral | $38.06 | 2026-12-21 | $22.06 | **$15.07** | 152.6% above | -0.3% | 37.1% | 65.3% | EV/OE 32.3x | 2026-12-21 |
 |  | [ABBV](../industries/pharma_biotech/ABBV/research.md) | pharma_biotech | neutral | $285.17 | 2026-12-18 | $216.08 | **$112.85** | 152.7% above | 1.5% | 72.3% | — | EV/OE 22.2x | 2026-12-21 |
+|  | [HUM](../industries/healthcare_services/HUM/research.md) | healthcare_services | neutral | $439.91 | 2026-12-21 | $524.89 | **$174.01** | 152.8% above | 4.0% | 13.9% | -50.6% | EV/OE 16.0x | 2026-12-22 |
 |  | [MO](../industries/food_household/MO/research.md) | food_household | headwind | $75.80 | 2026-12-21 | $49.90 | **$29.94** | 153.2% above | 3.8% | 49.9% | — | EV/OE 14.2x | 2026-12-22 |
 |  | [VRT](../industries/electrical_equipment/VRT/research.md) | electrical_equipment | tailwind | $190.33 | 2026-12-17 | $125.23 | **$75.14** | 153.3% above | 3.1% | 28.0% | — | EV/OE 37.1x | 2026-12-18 |
 |  | [EXPO](../industries/business_services/EXPO/research.md) | business_services | neutral | $93.25 | 2026-12-21 | $49.08 | **$36.81** | 153.3% above | 1.8% | 27.9% | — | EV/OE 37.3x | 2026-12-21 |
