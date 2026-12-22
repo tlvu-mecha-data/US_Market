@@ -8259,3 +8259,8 @@ Emera (Canada, regulated utilities, mostly Tampa Electric). Buy price $19.90 vs 
 - Decision: **Watch**, buy price $3.16 (20%/yr price; intrinsic $9.10, 30% MOS $6.37). Price $13.78 (Dec 21 close), ~-2%/yr expected.
 - Why: uniforms, promo products and call centres; operating profit $51M (2020) down to $13M (2025); fails retained earnings test; ~17x owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — SQM — Too hard (Duet, large industrials/materials/energy/utilities lane)
+SQM (Chile, lithium, iodine, specialty fertilizer). Too hard: lithium prices swing several-fold, so profit swings: net income $165M (2020), $585M (2021), $3,906M (2022), $2,047M (2023), -$404M (2024, $1.1B Chilean tax charge), $588M (2025) (Webull). Low-cost brine producer, but the Codelco partnership (from 2025) cuts SQM's share of Salar de Atacama profits after 2030 and Tianqi (~22% holder) disputes it. Can't say what it earns in 5-10 years within a reasonable range. Price $49.28 (Dec 21 close), ~$13.9B.
+
+## 2026-12-22 — PAAS — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemala). Too hard like the other precious-metal miners: price taker; net income $178M (2020), $97M (2021), -$342M (2022), -$104M (2023, Yamana assets bought with shares), $112M (2024), $978M (2025) (Webull). Shares up from 210m to 382m since 2021. Escobal mine in Guatemala still shut. Price $33.65 (Dec 21 close), ~$13.7B.
