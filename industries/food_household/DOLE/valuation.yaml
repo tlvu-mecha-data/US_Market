@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DOLE"
+name: "Dole plc"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # thin margins (~2.5% operating), weather and shipping costs, but debt has come down
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 10-K/20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, staples group 2). Irish-listed grower, shipper and distributor of fresh fruit (bananas, pineapples) and vegetables, formed in 2021 when Total Produce merged with Dole Food [Reference]. Revenue $5.9B (2021, part year) to $9.2B (2025); operating profit -$9M (2021), $175M, $272M (incl. $52M gains), $281M (incl. $37M), $236M (2025, incl. $17M); last four quarters $232M incl. a $48M Q3 2026 gain [Fact, Webull]. Losses from discontinued businesses $21-56M a year [Fact, Webull]. Debt cut from $1.36B (2021) to $0.78B; cash $0.30B (Sep 2026) [Fact, Webull]."
+
+market:
+  price: 13.74             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 94.9   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 64.4
+  long_term_debt: 716.8
+  lease_liabilities: 0
+  cash: 295.8
+  short_term_investments: 6.9
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 131.8     # book value [Fact, Webull]
+  non_operating_assets: 145.6  # stakes in associates [Fact, Webull long-term investments]
+
+history:
+  - {year: 2021, revenue: 5943.7, net_income: -7.2, dividends: 17.1, buybacks_net: -405.9, equity_end: 1080.6, d_and_a: 65.5, capex: 58.6, sbc: , interest_expense: 16.0, other_adjustments: 50.1}
+  - {year: 2022, revenue: 8024.4, net_income: 86.5, dividends: 30.4, buybacks_net: 0, equity_end: 1161.1, d_and_a: 109.6, capex: 85.6, sbc: , interest_expense: 48.0, other_adjustments: 44.8}
+  - {year: 2023, revenue: 8245.3, net_income: 124.1, dividends: 30.4, buybacks_net: 0, equity_end: 1249.5, d_and_a: 104.2, capex: 78.0, sbc: , interest_expense: 74.8, other_adjustments: -30.1}
+  - {year: 2024, revenue: 8475.3, net_income: 125.5, dividends: 30.6, buybacks_net: 0, equity_end: 1293.3, d_and_a: 98.8, capex: 82.4, sbc: , interest_expense: 51.1, other_adjustments: -8.0}
+  - {year: 2025, revenue: 9172.9, net_income: 51.3, dividends: 31.6, buybacks_net: 0, equity_end: 1364.1, d_and_a: 112.7, capex: 121.5, sbc: , interest_expense: 73.3, other_adjustments: 29.2}
+
+assumptions:
+  normalized_owner_earnings: 155   # UNLEVERED [Inference]. Operating profit before gains ~$220M (2023-25 average $224M) x 0.67
+                                   # after its ~33% tax rate = $147M, plus D&A ~$110M minus maintenance capex ~$95M = ~$162M;
+                                   # trimmed to $155M. Outside holders' share is handled through minority interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.33
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

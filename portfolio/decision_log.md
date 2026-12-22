@@ -9195,3 +9195,9 @@ Expro Group (oilfield services in ~60 countries; merged with Frank's Internation
 
 ## 2026-12-22 — LEGH — Watch, buy price $18.50 (Duet)
 - Price $26.97 (Dec 19 close), ~9%/yr. No debt; $381M of loans to buyers and parks; profit flat; fails 20c. Details: `industries/building_construction/LEGH/`.
+
+## 2026-12-22 — DOLE: Watch at $3.66
+
+- Decision: **Watch**, buy price $3.66 (intrinsic $14.87). Price $13.74 (Dec 21 close), ~2% a year expected.
+- Why: trading near intrinsic value; thin produce margins, ROE ~8%, debt now down to $0.78B.
+- Plain-English doc: pending (Claude Docs daily limit).
