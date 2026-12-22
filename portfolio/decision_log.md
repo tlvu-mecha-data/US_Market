@@ -3048,3 +3048,14 @@ Format:
 ## 2026-12-22 — NOW — Watch, buy price $57.90
 - Biggest risk: AI agents could shrink per-seat pricing; new debt-funded deals
 - Write-up: see the company folder (Duet tech lane).
+
+
+## 2026-12-22 — PAG (Penske Automotive) — Watch at $85.38 (Duet)
+
+- Decision: Watch. Buy price $85.38 (20%-a-year price with a 13x exit; intrinsic $167.77 less 30% is $117.44). Price $213.41
+  (2026-12-21); ~2.4%/yr expected.
+- Why: steady premium car and truck dealer + 28.9% of Penske Transportation Solutions; ROE 17-36% since 2020, dividend up every
+  quarter; but cyclical (2018-19 profit half of today's), floor-plan + $2.4B other debt, 20c test fails (14c), family control.
+- Method: EV/owner earnings ~$900M unlevered (floor plan as working capital); EV $16.4B = 18x; growth 5%, 65% paid out, exit 13x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PAG"
+name: "Penske Automotive Group, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # car and truck dealer (US, UK, Australia) + 28.9% of Penske Transportation Solutions (truck leasing);
+                           # profit fell from the 2022 car-shortage peak; floor-plan debt $4.3B finances inventory; Penske family ~50%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov not used); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Floor-plan notes ($4.26B at 30 Sep 2026) are treated as operating (they fund vehicle inventory of $5.02B) and left out of debt; non-vehicle debt ~$2.37B counted. Equity income from the Penske Transportation Solutions stake is inside net income, so the stake ($2.0B book) is not added again. The retail study (row 62) did not name PAG."
+
+market:
+  price: 213.41            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 65.7   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 298     # current portion of long-term debt
+  long_term_debt: 2070     # non-vehicle long-term debt
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 68
+  short_term_investments: 0
+  operating_cash_needed: 68
+  minority_interest: 18
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 22785, net_income: 471, dividends: 121, buybacks_net: 69, equity_end: 2609, d_and_a: 104, capex: 306, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 23179, net_income: 436, dividends: 131, buybacks_net: 169, equity_end: 2793, d_and_a: 110, capex: 245, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 20444, net_income: 544, dividends: 68, buybacks_net: 29, equity_end: 3302, d_and_a: 116, capex: 186, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 25555, net_income: 1188, dividends: 143, buybacks_net: 281, equity_end: 4070, d_and_a: 122, capex: 249, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 27815, net_income: 1380, dividends: 154, buybacks_net: 869, equity_end: 4148, d_and_a: 127, capex: 283, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 30917, net_income: 1109, dividends: 189, buybacks_net: 359, equity_end: 4726, d_and_a: 144, capex: 386, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 31865, net_income: 969, dividends: 274, buybacks_net: 59, equity_end: 5401, d_and_a: 161, capex: 378, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 31809, net_income: 935, dividends: 344, buybacks_net: 159, equity_end: 5562, d_and_a: 172, capex: 325, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 900   # UNLEVERED. TTM to Q3 2026 net income $944M (2023-25: $935M-1.11B; 2022 peak $1.38B in the car
+                                   # shortage; 2018-19 ~$450M). Normal ~$880M; add after-tax non-vehicle interest ~$75M; deduct capex
+                                   # above D&A for upkeep ~$50M (TTM capex ~$330M vs D&A ~$180M; rest is new dealerships). ~$900M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.05                 # [Inference] dealer acquisitions, service and parts growth; new-car margins still normalizing
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.65               # [Fact-based] dividends ~35-40% + buybacks ~10-20%; rest buys dealerships
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] dealers trade ~10-15x through the cycle
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

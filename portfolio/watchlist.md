@@ -278,6 +278,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UHS](../industries/healthcare_services/UHS/research.md) | healthcare_services | neutral | $182.51 | 2026-12-17 | $211.72 | **$73.56** | 148.1% above | 7.4% | 16.0% | 67.2% | EV/OE 13.6x | 2026-12-18 |
 |  | [UFPT](../industries/medical_devices/UFPT/research.md) | medical_devices | tailwind | $319.39 | 2026-12-17 | $227.77 | **$128.63** | 148.3% above | 0.5% | 18.0% | 31.0% | EV/OE 30.9x | 2026-12-18 |
 |  | [GWW](../industries/business_services/GWW/research.md) | business_services | neutral | $1,401.25 | 2026-12-17 | $801.17 | **$560.82** | 149.9% above | 0.2% | 65.3% | 72.1% | EV/OE 34.1x | 2026-12-19 |
+|  | [PAG](../industries/retail/PAG/research.md) | retail | neutral | $213.41 | 2026-12-21 | $167.77 | **$85.38** | 149.9% above | 2.4% | 26.9% | 14.1% | EV/OE 18.2x | 2026-12-22 |
 |  | [PCTY](../industries/software/PCTY/research.md) | software | tailwind | $174.13 | 2026-12-17 | $112.24 | **$69.66** | 150.0% above | -1.6% | 22.1% | 45.5% | EV/OE 32.5x | 2026-12-18 |
 |  | [NEE](../industries/utilities/NEE/research.md) | utilities | tailwind | $81.33 | 2026-12-17 | $50.02 | **$32.51** | 150.1% above | 3.7% | 13.6% | 28.6% | P/B 2.77x | 2026-12-18 |
 |  | [EXR](../industries/real_estate/EXR/research.md) | real_estate | neutral | $155.20 | 2026-12-21 | $102.18 | **$62.04** | 150.2% above | 4.8% | 19.5% | — | EV/OE 21.0x | 2026-12-21 |
