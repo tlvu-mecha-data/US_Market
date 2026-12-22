@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NTCT"
+name: "NetScout Systems, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # network monitoring and DDoS protection (Arbor) for telecom carriers and large companies; lumpy
+                           # telecom orders; revenue flat for years; big goodwill write-downs in FY2024-25
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (March year-end), quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2024-25 losses were ~$660M of goodwill write-downs (non-cash). No debt. Acquired-intangible amortization ~$45M/yr added back. Quarterly profit is lumpy (Dec quarter strongest)."
+
+market:
+  price: 38.79             # Webull intraday 2026-12-22 (52-week range $26.16-$45.28)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 73.9   # diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 438.4
+  short_term_investments: 132.9  # 78.4 short-term + 54.5 long-term investments
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 855.6, net_income: 35.9, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 59.7, capex: 0, sbc: , interest_expense: 8.0, other_adjustments: 0}
+  - {year: 2023, revenue: 914.5, net_income: 59.6, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 55.4, capex: 0, sbc: , interest_expense: 2.5, other_adjustments: 0}
+  - {year: 2026, revenue: 859.5, net_income: 95.5, dividends: 0, buybacks_net: 60.8, equity_end: 0, d_and_a: 56.5, capex: 9.1, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 140 # UNLEVERED. Operating profit TTM $136M (15%) + acquired amortization ~$45M = ~$181M x (1 - 20% tax)
+                                 # = ~$145M; capex tiny; trimmed for lumpy telecom years. Cross-check FY2026 free cash $285M (helped
+                                 # by working capital) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.02               # [Inference] revenue ~$830-915M for six years; TTM $886M
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8              # buybacks
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

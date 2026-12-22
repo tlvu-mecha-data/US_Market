@@ -5055,3 +5055,8 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Review on: Q4 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
 Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unlevered before growth capex (Q3 run-rate net income + after-tax interest); EV ~$86.6B = 25.8x. Growth 7%/4%, exit 14x, MOS 30%. Expected ~-0.6%/yr. 2026 EBITDA at least $6.0B, 2027 dividend +20%. Risks: debt-funded growth, Permian cycle.
+
+## 2026-12-22 — NTCT (NetScout) — Watch, buy price $21.24 (Duet)
+- Price $38.79 (Webull 2026-12-22). Owner earnings ~$140M unlevered [Inference]; EV ~$2.4B = ~17x. Growth 2%/2%, exit 12x, MOS 30%: intrinsic $31, ~0.5%/yr expected.
+- Main risk: no growth for six years; lumpy telecom spending; past acquisitions written down ~$660M.
+- Write-up: `industries/it_services/NTCT/`.
