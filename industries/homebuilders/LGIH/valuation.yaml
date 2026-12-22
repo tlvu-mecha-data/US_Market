@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LGIH"
+name: "LGI Homes, Inc."
+industry: "homebuilders"
+type: operating
+status: too_hard
+too_hard_reason: "Land-heavy and debt-funded: ~50,300 owned lots (about 10 years of closings at the 2026 pace), net debt 40.6% of capital, operating cash flow negative 2022-2025, 49% cancellation rate in 9M 2026; value depends on land prices more than on earnings"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Nov 3, 2026); Webull close 2026-12-21"
+notes: "Q3 2026 release: homebuilding revenue 437.5, closings 1,189, ASP $368.0k, GM 20.2% (adjusted 23.7%), SG&A 62.1, net income 24.6, EPS $1.05. 9M: revenue 1,258.8, closings 3,435, GM 19.7%, EPS $2.31, net orders 2,869, cancellation rate 48.9%; backlog 685 homes / $273.7M; 151 communities; owned lots 50,270 + controlled 8,130. Cash 69.4, notes payable 1,544.5, debt to capital 41.7% (net 40.6%). No buybacks in 2026. FY2026 guide: 4,600-4,800 closings, ASP $360-370k, GM 19-21%, SG&A 15-16% of revenue. Webull operating cash flow per share negative 2022-2025."
+
+market:
+  price: 33.38
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 23.4    # 23.27m shares at 30 Sep 2026 (Webull), plus dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1544
+  lease_liabilities: 0
+  cash: 69
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull; equity_end approximated as BVPS x diluted shares.
+history:
+  - {year: 2018, revenue: 1504, net_income: 155, dividends: 0, buybacks_net: , equity_end: 719, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 1838, net_income: 179, dividends: 0, buybacks_net: , equity_end: 848, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2368, net_income: 324, dividends: 0, buybacks_net: , equity_end: 1157, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3050, net_income: 430, dividends: 0, buybacks_net: , equity_end: 1454, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2304, net_income: 327, dividends: 0, buybacks_net: , equity_end: 1672, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2359, net_income: 199, dividends: 0, buybacks_net: , equity_end: 1861, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2203, net_income: 196, dividends: 0, buybacks_net: , equity_end: 2056, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1706, net_income: 73, dividends: 0, buybacks_net: , equity_end: 2107, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 110   # [Inference] for reference only: ~6% net margin on ~$1.8B revenue; TTM ~$71M (EPS $3.05).
+                                   # Reported profit has not turned into cash (operating cash flow negative 2022-2025).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.265
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

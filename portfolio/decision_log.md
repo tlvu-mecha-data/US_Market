@@ -2680,3 +2680,8 @@ Format:
   Webull FY2019-25 + Q3 2026 8-K.
 - Review on: FY2026 results (Feb 2027): cash flow, debt, managed-services margins; buy below ~$75-93.
 - Plain-English doc: https://claude.ai/artifact/FGZCntR4oBp37Yh3VTRbvG
+
+
+## 2026-12-22 — LGIH — Too hard (Duet)
+- Price $33.38 (Webull close 2026-12-21), 0.36x book. ~50,300 owned lots (~10 years of closings), net debt 40.6% of capital, operating cash flow negative 2022-2025, 48.9% cancellations in 9M 2026.
+- On normal earnings (~$110M) the debt exceeds the value; it trades on land value. Revisit after two years of positive cash flow and debt <25% of capital. Research: `industries/homebuilders/LGIH/`.
