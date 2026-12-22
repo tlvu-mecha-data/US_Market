@@ -1,0 +1,82 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: IRT
+name: Independence Realty Trust, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $0.26 (GAAP held down by depreciation from the 2021 STAR merger). Owner earnings [Inference] ~$315m before interest = operating cash flow $282m (FY2025) + $83m interest - ~$50m recurring
+  apartment capex (total capex $154m includes value-add renovations that raise rents). Operating cash flow per share flat at $1.11-1.19 2022-25. Issued ~$130m of new shares in 2025. Dividend ~$0.70 a year
+  (4.6%).
+market:
+  price: 15.27
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 235.7
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.16
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 6.96
+- year: 2021
+  revenue: null
+  net_income: 0.41
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 15.77
+- year: 2022
+  revenue: null
+  net_income: 0.53
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 16.05
+- year: 2023
+  revenue: null
+  net_income: -0.08
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 15.27
+- year: 2024
+  revenue: null
+  net_income: 0.17
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 14.91
+- year: 2025
+  revenue: null
+  net_income: 0.24
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 14.58
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2401
+  lease_liabilities: 0
+  cash: 16
+  short_term_investments: 0
+  minority_interest: 127
+assumptions:
+  normalized_owner_earnings: 315
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

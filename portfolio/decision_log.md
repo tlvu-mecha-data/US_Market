@@ -7236,3 +7236,8 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Write-up: see the company folder (Duet mid/small cap lane).
 ## 2026-12-22 — GRFS (Grifols) — Too hard (Duet foreign lane)
 - Accounting questions (2024 short report, regulator findings, reported); family control; net debt ~7x operating profit. Price $6.68.
+
+## 2026-12-22 — IRT (Independence Realty Trust) — Watch, buy price $3.39 (Duet)
+- Price $15.27 (Webull close 2026-12-19), 4.6% yield. EV ~$6.1bn is ~19x owner earnings (~$315m before interest, inferred). Expected ~4.8%/yr.
+- Sun Belt middle-income apartments; cash flow per share flat since the 2021 merger.
+- Main risk: new apartment supply holding rents down. Write-up: industries/real_estate/IRT/.
