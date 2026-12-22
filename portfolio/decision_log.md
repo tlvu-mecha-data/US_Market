@@ -5284,3 +5284,5 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 - Method: EV/owner earnings ~$380M unlevered mid-cycle; EV $4.14B = 10.9x; growth 3%/2%, exit 10x, MOS 40%.
 - Review on: Q2 FY2027 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlevered (between adjusted profit ~$1.27B and FCF ~$0.91B); EV ~$25.0B = 20.3x. Growth 6%/5%, exit 17x, MOS 30%. Expected ~6.7%/yr. 20-cent test borderline (13-20c). Risks: flat 2026 sales, divestitures, utility project delays.

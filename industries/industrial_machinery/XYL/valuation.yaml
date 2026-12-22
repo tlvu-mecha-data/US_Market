@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "XYL"
+name: "Xylem Inc."
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # water pumps, treatment, smart meters; sales flat in 2026, guidance cut; reshaping (two divestitures, new segments 2027); goodwill $8.5B of $17.3B assets; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Xylem Q3 2026 results (Oct 2026, via Finviz); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $2.2B (-3%, organic flat), orders $2.3B (+10% organic), adjusted EBITDA margin 23.9%, GAAP EPS $1.25, adjusted $1.44 (+5%). 2026 guide cut: revenue ~$8.95B (organic flat), adjusted EPS $5.40-5.45 (from $5.55-5.70), FCF margin ~10.2%. Plans to sell Applied Water International and Specialty Flow Control; three segments from Jan 2027. Buybacks $1.58B in nine months. Evoqua bought in 2023 for shares (~60M new shares)."
+
+market:
+  price: 96.11
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 233
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 530
+  long_term_debt: 2365
+  lease_liabilities: 0
+  cash: 708
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 242
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 5249, net_income: 401, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4876, net_income: 254, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5195, net_income: 427, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5522, net_income: 355, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7364, net_income: 609, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 8562, net_income: 890, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 9035, net_income: 957, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1230  # [Inference] unlevered. 2026 adjusted EPS ~$5.43 x 233M = $1.27B (adds back Evoqua amortization) but FCF
+                                   # only ~$0.91B (10.2% of sales); use ~$1.15B levered + ~$0.08B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.06                 # [Inference] orders +10% organic in Q3; water infrastructure need; buybacks; sales flat this year
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -227,6 +227,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EVR](../industries/asset_managers_brokers/EVR/research.md) | asset_managers_brokers | neutral | $279.52 | 2026-12-19 | $215.62 | **$150.93** | 85.2% above | 6.3% | 31.8% | 15.2% | P/B 5.46x | 2026-12-22 |
 |  | [AIT](../industries/business_services/AIT/research.md) | business_services | neutral | $290.85 | 2026-12-18 | $237.00 | **$156.94** | 85.3% above | 5.4% | 26.0% | 27.8% | EV/OE 24.4x | 2026-12-21 |
 |  | [WAY](../industries/it_services/WAY/research.md) | it_services | neutral | $27.73 | 2026-12-22 | $26.88 | **$14.95** | 85.4% above | 8.4% | — | — | EV/OE 23.0x | 2026-12-22 |
+|  | [XYL](../industries/industrial_machinery/XYL/research.md) | industrial_machinery | tailwind | $96.11 | 2026-12-21 | $82.63 | **$51.76** | 85.7% above | 6.7% | — | 27.7% | EV/OE 20.3x | 2026-12-22 |
 |  | [PR](../industries/energy/PR/research.md) | energy | neutral | $19.99 | 2026-12-19 | $19.72 | **$10.70** | 86.9% above | 6.5% | — | — | EV/OE 12.0x | 2026-12-22 |
 |  | [DJCO](../industries/conglomerates/DJCO/research.md) | conglomerates | neutral | $475.42 | 2026-12-21 | $423.79 | **$254.27** | 87.0% above | 6.9% | — | 77.1% | EV/OE 39.2x | 2026-12-21 |
 |  | [NSSC](../industries/tech_hardware/NSSC/research.md) | tech_hardware | neutral | $30.72 | 2026-12-17 | $23.47 | **$16.43** | 87.0% above | 3.6% | 26.1% | 30.6% | EV/OE 26.7x | 2026-12-18 |
