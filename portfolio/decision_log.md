@@ -8694,3 +8694,6 @@ Rocket Lab (Electron small launch, Neutron medium rocket in development, spacecr
 
 ## 2026-12-22 — TILE — Watch, buy price $17.70 (Duet)
 - Price $28.26 (Dec 19 close), ~8.5%/yr. Firm owner earnings ~$135M vs EV ~$1.73B; debt $141M; 20c borderline (20c). Details: `industries/building_construction/TILE/`.
+## 2026-12-22 — MWC — Too hard (Duet)
+- MWC: Too hard. A new listing with little trading history, a tiny free float and wild price swings; too little data to value it.
+- Revisit: after two years of results as a listed company.

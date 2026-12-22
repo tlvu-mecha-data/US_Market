@@ -155,6 +155,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AXS](../industries/insurance/AXS/research.md) | insurance | neutral | $99.12 | 2026-12-19 | $112.36 | **$71.24** | 39.1% above | 11.9% | 11.7% | — | P/B 1.13x | 2026-12-22 |
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $78.40 | 2026-12-18 | $84.64 | **$56.10** | 39.8% above | 11.3% | 11.7% | 31.7% | P/B 1.34x | 2026-12-19 |
 |  | [NVR](../industries/homebuilders/NVR/research.md) | homebuilders | neutral | $4,834.72 | 2026-12-21 | $5,358.65 | **$3,454.81** | 39.9% above | 11.0% | 39.1% | 6.2% | EV/OE 12.8x | 2026-12-21 |
+|  | [TRAK](../industries/it_services/TRAK/research.md) | it_services | tailwind | $5.37 | 2026-12-22 | $6.38 | **$3.83** | 40.2% above | 10.5% | — | 18.0% | EV/OE 12.8x | 2026-12-22 |
 |  | [RDN](../industries/insurance/RDN/research.md) | insurance | neutral | $36.64 | 2026-12-19 | $46.00 | **$26.14** | 40.2% above | 11.4% | 14.8% | 15.9% | P/B 1.02x | 2026-12-22 |
 |  | [MTB](../industries/banks/MTB/research.md) | banks | neutral | $188.05 | 2026-12-22 | $216.04 | **$134.02** | 40.3% above | 11.3% | 10.6% | 21.9% | P/B 1.62x | 2026-12-22 |
 |  | [FFIN](../industries/banks/FFIN/research.md) | banks | neutral | $25.23 | 2026-12-18 | $23.91 | **$17.93** | 40.7% above | 12.3% | 14.7% | 8.0% | P/B 1.97x | 2026-12-19 |
