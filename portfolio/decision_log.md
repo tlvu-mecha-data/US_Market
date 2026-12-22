@@ -3535,3 +3535,9 @@ Format:
 - Price $48.00 (Webull close 2026-12-19), 5.6% yield. Owner earnings ~$1,120m before interest, EV/OE ~16.7x. Expected ~7%/yr.
 - Cash flow per share flat for ten years; growth funded with new shares. 20c test not meaningful (pays out more than profit).
 - Main risk: nursing-home operators failing to pay rent, Medicaid cuts. High risk, 35% margin. Write-up: industries/real_estate/OHI/.
+## 2026-12-22 — RJF (Raymond James) — Watch at $89.26 (Duet)
+
+- Decision: Watch. Buy price $89.26 (20%-a-year price; intrinsic $147.96 less 30% is $103.57). Price $152.81; ~6.6%/yr expected.
+- Why: adviser-led wealth firm, ROE ~19% (5y); but 2.2x book, retained test fails, market/rate sensitive.
+- Method: P/B-ROE, book $68.37, normal ROE 16%, EPS ~$11 growing 7%, exit 1.8x, MOS 30%.
+- Review on: FY2027 Q1 results (Jan 2027).

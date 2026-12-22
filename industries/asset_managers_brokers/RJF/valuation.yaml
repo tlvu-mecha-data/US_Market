@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: RJF
+name: Raymond James Financial, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2026 (cached yearly CSV; fiscal year ends Sept 30); Webull Dec 22 snapshot (book $68.37, TTM EPS $11.91, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Adviser-led wealth management (~8,800 advisers), Raymond James Bank, capital markets. ROE ~15-18% in recent years; US_Market study table: retained
+  test 10c company / 17c per share. Normal ROE 16% x book $68.37 = ~$11 [Inference].'
+market:
+  price: 152.81
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 202
+history:
+- year: 2016
+  net_income: 529.4
+  dividends: 113.4
+  buybacks_net: 0
+  equity_end: 4916.5
+- year: 2017
+  net_income: 636.0
+  dividends: 127.0
+  buybacks_net: 0
+  equity_end: 5581.7
+- year: 2018
+  net_income: 857.0
+  dividends: 151.0
+  buybacks_net: 0
+  equity_end: 6368.0
+- year: 2019
+  net_income: 1034.0
+  dividends: 191.0
+  buybacks_net: 0
+  equity_end: 6581.0
+- year: 2020
+  net_income: 818.0
+  dividends: 205.0
+  buybacks_net: 0
+  equity_end: 7114.0
+- year: 2021
+  net_income: 1403.0
+  dividends: 218.0
+  buybacks_net: 0
+  equity_end: 8245.0
+- year: 2022
+  net_income: 1509.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 9458.0
+- year: 2023
+  net_income: 1739.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10214.0
+- year: 2024
+  net_income: 2068.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11673.0
+- year: 2025
+  net_income: 2135.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12503.0
+- year: 2026
+  net_income: 2368.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13128.0
+financial:
+  bvps: 68.37
+  sustainable_roe: 0.16
+  retention: 0.4
+  eps_normalized: 11.0
+  growth_1_5: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
