@@ -1089,8 +1089,8 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-260 | ~~UTL~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.13 (price $53.41, ~4.6%/yr) | 2026-12-22 |
 | IMS-261 | ~~TRNS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $29.09 (price $106.98, ~-4.6%/yr) | 2026-12-22 |
 | IMS-262 | ~~GHM~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $25.25 (price $82.61, ~-7%/yr) | 2026-12-22 |
-| IMS-263 | LNN | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Lindsay Corp, $0.94B | 2026-12-22 |
-| IMS-264 | MRTN | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Marten Transport Ltd, $0.94B | 2026-12-22 |
+| IMS-263 | ~~LNN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $69.30 (price $90.85, ~12.4%/yr) | 2026-12-22 |
+| IMS-264 | MRTN | transportation | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Marten Transport Ltd, $0.94B | 2026-12-22 |
 | IMS-265 | MLKN | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Millerknoll, Inc, $0.92B | 2026-12-22 |
 | IMS-266 | DEC | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Diversified Energy Co, $0.90B | 2026-12-22 |
 | IMS-267 | APOG | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Apogee Enterprises, Inc, $0.89B | 2026-12-22 |
