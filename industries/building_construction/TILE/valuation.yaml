@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] TTM net income ~140 (EPS $2.37 x 59M) + depreciation ~42 -
+# capex ~45 = ~137, + interest after tax ~8 = ~145; taken as ~135 since 2025-26 margins are the best in years (2023 was 45).
+ticker: TILE
+name: Interface, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Oct 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Carpet tiles and rubber and vinyl flooring
+  for offices, schools and hospitals, sold worldwide [Reference]. Debt cut from ~$560M to $141M since 2020 [Fact/Inference].
+  Loss in 2020 from a goodwill write-off [Fact].
+market:
+  price: 28.26
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 59.2
+balance_sheet:
+  short_term_debt: 12
+  long_term_debt: 129
+  lease_liabilities: 0
+  cash: 81
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1200, net_income: 55, dividends: 2, buybacks_net: 0, equity_end: 360, d_and_a: 52, capex: 28, sbc: 0}
+- {year: 2022, revenue: 1298, net_income: 20, dividends: 2, buybacks_net: 17, equity_end: 360, d_and_a: 45, capex: 18, sbc: 0}
+- {year: 2023, revenue: 1261, net_income: 45, dividends: 2, buybacks_net: 0, equity_end: 420, d_and_a: 46, capex: 26, sbc: 0}
+- {year: 2024, revenue: 1316, net_income: 87, dividends: 2, buybacks_net: 0, equity_end: 490, d_and_a: 45, capex: 34, sbc: 0}
+- {year: 2025, revenue: 1387, net_income: 116, dividends: 4, buybacks_net: 18, equity_end: 600, d_and_a: 42, capex: 46, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 135
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

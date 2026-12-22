@@ -8691,3 +8691,6 @@ Rocket Lab (Electron small launch, Neutron medium rocket in development, spacecr
 - Decision: **Too hard** (unpredictable). Price $16.78 (Dec 21 close). Reference buy price $4.95.
 - Why: no operating profit since FY2021; about breakeven now; priced at ~25x owner earnings that it isn't yet earning.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — TILE — Watch, buy price $17.70 (Duet)
+- Price $28.26 (Dec 19 close), ~8.5%/yr. Firm owner earnings ~$135M vs EV ~$1.73B; debt $141M; 20c borderline (20c). Details: `industries/building_construction/TILE/`.
