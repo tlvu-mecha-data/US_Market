@@ -1012,11 +1012,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M115 | BAND | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 186.0); Bandwidth Inc., $1.40B | 2026-12-22 |
 | M116 | CXM | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.4); Sprinklr, Inc., $1.37B | 2026-12-22 |
 | M117 | SBGI | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 13.3); Sinclair, Inc., $1.34B | 2026-12-22 |
-| M118 | GDYN | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 164.7); GRID DYNAMICS HOLDINGS, INC., $1.27B | 2026-12-22 |
+| M118 | ~~GDYN~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M119 | CRSR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 31.0); Corsair Gaming, Inc., $1.27B | 2026-12-22 |
 | M120 | CMPR | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.3); CIMPRESS plc, $1.27B | 2026-12-22 |
 | M121 | VYX | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 12.1); NCR Voyix Corp, $1.12B | 2026-12-22 |
-| M122 | ICHR | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 692.7); ICHOR HOLDINGS, LTD., $1.07B | 2026-12-22 |
+| M122 | ICHR | semiconductors | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 692.7); ICHOR HOLDINGS, LTD., $1.07B | 2026-12-22 |
 | M123 | EVC | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 36.1); ENTRAVISION COMMUNICATIONS CORP, $1.01B | 2026-12-22 |
 | M124 | CARS | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.6); Cars.com Inc., $0.88B | 2026-12-22 |
 | M125 | IBEX | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); IBEX Ltd, $0.83B | 2026-12-22 |

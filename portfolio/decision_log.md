@@ -6854,3 +6854,6 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 - Why: timeshare seller that lends to buyers; $7.78B debt, $3.56B goodwill and intangibles; free cash flow $154-237M a year vs buybacks $351-572M; net income $81M in 2025.
 - Would look again: 10-K showing modest company debt after netting customer loans, and free cash flow near profit.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — GDYN — Too hard (Duet)
+- Price $15.78 (Webull 2026-12-22). GAAP EPS $0.10 TTM, P/E ~165.
+- Revisit: GAAP operating margin above ~10% for a full year.
