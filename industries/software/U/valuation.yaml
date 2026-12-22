@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "U"
+name: "Unity Software Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Losses every year since listing (-$403M in 2025), heavy stock pay and share count up ~50% since 2021 (282m to 444m), revenue no higher than 2023; 2023 runtime-fee pricing reversal hurt developer trust and the CEO left"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 (USD) and Q3 2026 balance sheet; NYSE close 2026-12-21"
+notes: "Revenue ($m) 2021-25: 1,111, 1,391, 2,187, 1,813, 1,850; net loss -533, -921, -822, -664, -403. 2025: operating cash 423, capex 22, non-cash items 345 (mostly stock pay, TODO exact). Diluted shares 282m (2021) to 421m (2025); 444m now. Sep 2026: cash 2,646, debt 2,238 (convertible notes), minority 280, goodwill 3,156 of 6,964 assets. 52-week range $16.78-56.21."
+
+market:
+  price: 54.13
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 444
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 558
+  long_term_debt: 1681
+  lease_liabilities: 0
+  cash: 2646
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 280
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1111, net_income: -533, dividends: 0, buybacks_net: -67, equity_end: , d_and_a: 65, capex: 42, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1391, net_income: -921, dividends: 0, buybacks_net: 1437, equity_end: , d_and_a: 212, capex: 57, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2187, net_income: -822, dividends: 0, buybacks_net: 174, equity_end: , d_and_a: 564, capex: 56, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1813, net_income: -664, dividends: 0, buybacks_net: -77, equity_end: , d_and_a: 409, capex: 42, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1850, net_income: -403, dividends: 0, buybacks_net: -119, equity_end: , d_and_a: 461, capex: 22, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

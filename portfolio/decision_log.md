@@ -6701,3 +6701,6 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — ZETA — Too hard (Duet)
 - Price $38.38 (Webull 2026-12-22). GAAP EPS $0.15 TTM, P/E ~257.
 - Revisit: Two years of GAAP operating margin above ~12%.
+## 2026-12-22 — U — Too hard (ref buy $9.86 vs $54.13)
+- Biggest risk: dilution, AppLovin competition
+- Write-up: see the company folder (Duet tech lane).
