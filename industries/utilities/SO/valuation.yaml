@@ -1,0 +1,43 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SO"
+name: "The Southern Company"
+industry: "utilities"
+type: financial            # valued like WEC (P/B-ROE, two-stage EPS): growth funded with new debt and shares
+status: watch
+too_hard_reason: ""
+risk: medium               # regulated (Georgia, Alabama, Mississippi, gas LDCs); net debt ~$71B; huge data-center build; Georgia PSC politics
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Southern Q3 2026 earnings call highlights (GuruFocus, Nov 2026) [Reference]; Webull snapshot 2026-12-21 (BVPS, shares). SEC EDGAR not used."
+notes: "Q3 2026 adjusted EPS $1.94 (+$0.34); 2026 adjusted EPS outlook raised to $4.70 (+9%); 9M adjusted $4.40. Capital plan $81B base + ~$4B, possibly ~$100B over five years; ~$2B equity still needed through 2030 after $5.3B forward equity settled ($1.2B in Q3 at ~$95). Large-load contracts 21 GW signed, 7 GW late stage. Alabama and Georgia base rates flat until at least 2029; Georgia rate case expected 2028; Georgia PSC changed party control. FFO/debt target 17% by 2029; ~$27B DOE loans available. [Reference]"
+
+market:
+  price: 92.14
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1164    # Webull total shares after 2026 equity settlements
+
+# history: Webull; net_income = GAAP to common; equity_end = common equity (total shareholders' equity less noncontrolling).
+history:
+  - {year: 2019, revenue: 21419, net_income: 4739, dividends: 2593, buybacks_net: , equity_end: 27796, d_and_a: 3038, capex: }
+  - {year: 2020, revenue: 20375, net_income: 3119, dividends: 2705, buybacks_net: , equity_end: 28263, d_and_a: 3518, capex: }
+  - {year: 2021, revenue: 23113, net_income: 2393, dividends: 2798, buybacks_net: , equity_end: 28165, d_and_a: 3565, capex: }
+  - {year: 2022, revenue: 29279, net_income: 3524, dividends: 2908, buybacks_net: , equity_end: 30408, d_and_a: 3663, capex: }
+  - {year: 2023, revenue: 25253, net_income: 3976, dividends: 3074, buybacks_net: , equity_end: 31444, d_and_a: 4525, capex: }
+  - {year: 2024, revenue: 26724, net_income: 4401, dividends: 3174, buybacks_net: , equity_end: 33208, d_and_a: 4755, capex: }
+  - {year: 2025, revenue: 29553, net_income: 4341, dividends: 3283, buybacks_net: , equity_end: 36016, d_and_a: 5501, capex: }
+
+# ---------------------- financial companies (type: financial) ----------------------
+financial:
+  bvps: 36.12               # [Fact] Webull snapshot BVPS (after 2026 equity settlements)
+  sustainable_roe: 0.12     # [Inference] adjusted EPS $4.70 on start-of-2026 BVPS ~$32.8 = ~14%, but rates frozen to 2029 and more equity coming; trimmed
+  retention: 0.36           # [Fact-based] 2026 dividend ~$3.00 vs EPS $4.70
+  eps_normalized: 4.70      # [Reference] 2026 adjusted EPS outlook
+  growth_1_5: 0.07          # [Inference] historic target 5-7%, data-center load may lift it; 2026 +9%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.2              # [Inference] ~16-17x year-5 EPS; SO trades ~2.55x book, ~19.6x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

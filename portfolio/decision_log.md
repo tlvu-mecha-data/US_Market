@@ -2978,3 +2978,7 @@ Format:
 - Turnaround working (FY2026 comps +6.2%, Q4 +7.2%) but GAAP op. margin 9.7% vs 16–18% in FY2021–23; dividend $2.8B > profit $2.5B;
   $13.3B debt, negative equity; China 60% sold (net proceeds $2.54B). 20c test n/a (paid out more than earned; EPS below FY2019).
 - Review on: Q1 FY2027 results (late Jan 2027). Research: `industries/restaurants_leisure/SBUX/`.
+
+## 2026-12-22 — SO (Southern Company) — Watch at $38.65 (Duet)
+- Price $92.14 (Webull close 2026-12-21), 2.55x book, ~19.6x 2026 adjusted EPS outlook $4.70 (+9%). 21 GW large-load contracts signed; capital plan $81B+; ~$2B equity still needed; base rates frozen in Georgia and Alabama to 2029 [Reference: Q3 call].
+- P/B-ROE: BVPS $36.12, ROE 12%, growth 7%/5%, exit 2.2x, MOS 30%: intrinsic $55.22, buy price $38.65; ~5-7%/yr at today's price. Research: `industries/utilities/SO/`.

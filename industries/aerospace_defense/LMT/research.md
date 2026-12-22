@@ -15,6 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, S&P 500 industrials lane (moved from the "later" row: the Jan 2026 event has passed).
 > Webull FY2019–25 and quarters to Q3 2026; Lockheed's Q3 2026 results release. SEC EDGAR not used.
+> Plain-English write-up for Murphy (Claude Doc "Lockheed Martin (LMT) deep dive"): https://claude.ai/artifact/DkCJEoWeXzwRTYeR2d3Hp3
 
 ## 0. Thesis summary
 
