@@ -9246,3 +9246,8 @@ NexGen Energy (Vancouver; Arrow uranium deposit, Rook I project, Saskatchewan, s
 
 ## 2026-12-22 — PL — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 Planet Labs (fleet of small Earth-imaging satellites selling daily imagery and data to governments and companies). Too hard: never profitable (EPS -$0.80 last fiscal year, TTM -$0.95, Webull snapshot); price ~12x sales and ~8.7x book. Price $14.14 (Dec 21 close), ~$4.9B.
+
+## 2026-12-22 — CTO (CTO Realty) — Watch, buy price $6.86 (Duet)
+- Price $18.92 (Webull 2026-12-22). Sunbelt shopping-center REIT; value ~$11.44; debt makes the 20% price negative. Expected ~3%/yr.
+- Main risk: refinancing at higher rates while issuing more shares.
+- Write-up: industries/real_estate/CTO/.
