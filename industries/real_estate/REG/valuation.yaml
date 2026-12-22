@@ -1,0 +1,144 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: net income $79M less sale gains $24M plus one-off charges $65M + minority $3M + 85% of D&A $108M ($92M) + interest $39M = ~$254M a quarter = ~$1.01B; NAREIT FFO ~$4.70/share less recurring capex plus interest = ~$0.92B. Used $0.97B.
+ticker: REG
+name: Regency Centers Corporation
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~480 grocery-anchored shopping centres in affluent suburbs (Publix, Kroger, Whole Foods); bought Urstadt Biddle (2023). Preferred $225M counted as debt.
+market:
+  price: 72.555
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 184
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 4887
+  lease_liabilities: 225
+  cash: 135
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 273
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: null
+  net_income: 152.5
+  dividends: null
+  buybacks_net: -12.8
+  equity_end: 2082.6
+  d_and_a: null
+  capex: null
+  sbc: null
+- year: 2016
+  revenue: null
+  net_income: 167.0
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 2624.5
+  d_and_a: null
+  capex: null
+  sbc: null
+- year: 2017
+  revenue: 984.3
+  net_income: 176.1
+  dividends: 322.6
+  buybacks_net: -88.5
+  equity_end: 6733.1
+  d_and_a: 334.2
+  capex: null
+  sbc: 20.5
+- year: 2018
+  revenue: 1121.0
+  net_income: 249.1
+  dividends: 376.0
+  buybacks_net: 213.9
+  equity_end: 6398.0
+  d_and_a: 359.7
+  capex: null
+  sbc: 13.6
+- year: 2019
+  revenue: 1133.1
+  net_income: 239.4
+  dividends: 390.6
+  buybacks_net: 32.8
+  equity_end: 6213.3
+  d_and_a: 374.3
+  capex: null
+  sbc: 14.3
+- year: 2020
+  revenue: 1016.2
+  net_income: 44.9
+  dividends: 300.5
+  buybacks_net: -125.6
+  equity_end: 5984.9
+  d_and_a: 345.9
+  capex: null
+  sbc: 13.6
+- year: 2021
+  revenue: 1166.2
+  net_income: 361.4
+  dividends: 403.1
+  buybacks_net: -82.5
+  equity_end: 6037.4
+  d_and_a: 303.3
+  capex: null
+  sbc: 12.5
+- year: 2022
+  revenue: 1224.0
+  net_income: 482.9
+  dividends: 428.3
+  buybacks_net: 14.1
+  equity_end: 6097.0
+  d_and_a: 319.7
+  capex: null
+  sbc: 16.5
+- year: 2023
+  revenue: 1322.5
+  net_income: 364.6
+  dividends: 453.1
+  buybacks_net: 20.0
+  equity_end: 7032.7
+  d_and_a: 352.3
+  capex: null
+  sbc: 20.1
+- year: 2024
+  revenue: 1453.9
+  net_income: 400.4
+  dividends: 490.4
+  buybacks_net: 200.1
+  equity_end: 6724.1
+  d_and_a: 394.7
+  capex: null
+  sbc: 23.5
+- year: 2025
+  revenue: 1553.5
+  net_income: 527.5
+  dividends: 511.6
+  buybacks_net: -98.2
+  equity_end: 6906.9
+  d_and_a: 405.0
+  capex: null
+  sbc: 19.5
+assumptions:
+  normalized_owner_earnings: 970
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

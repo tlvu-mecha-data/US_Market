@@ -4610,3 +4610,16 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 - Method: EV/owner earnings ~$420M unlevered; EV $8.3B; growth 4%/3%/3%, exit 16x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — REG (Regency Centers) — Watch at $30.78 (Duet)
+
+- Decision: Watch. Buy price $30.78 (20%-a-year price; intrinsic $53.41 less 25% is $40.05). Price $72.555; ~6.6%/yr expected.
+- Why: best-located grocery centres, low debt; but 19x EV/OE and ~4% growth.
+- Method: EV/owner earnings ~$0.97B before interest, growth 4%, 90% paid out, exit 17x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — UDR (UDR) — Watch at $9.68 (Duet)
+
+- Decision: Watch. Buy price $9.68 (20%-a-year price; intrinsic $20.77 less 25% is $15.58). Price $37.19; ~3.8%/yr expected.
+- Why: diversified apartments, but 21x EV/OE, 3.5% growth, $0.8B minority interest.
+- Method: EV/owner earnings ~$0.88B before interest (Q3 2026 run-rate ex gain), growth 3.5%, exit 17x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).

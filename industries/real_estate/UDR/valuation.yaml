@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026 excluding the ~$190M gain: net income $27M + minority $15M + 85% of D&A $165M ($140M) + interest $39M = ~$221M a quarter = ~$0.88B; FFO-based cross-check ~$0.89B.
+ticker: UDR
+name: UDR, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull Q3 2026 income and balance sheet; Webull price (no SEC cache for UDR)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~60,000 apartments split between coastal markets and the Sun Belt. Q3 2026 net income includes a ~$190M property-sale gain. Minority interest $0.80B
+  (OP units).
+market:
+  price: 37.19
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 324
+balance_sheet:
+  short_term_debt: 727
+  long_term_debt: 5030
+  lease_liabilities: 43
+  cash: 1
+  short_term_investments: 0
+  operating_cash_needed: 1
+  minority_interest: 800
+  non_operating_assets: 0
+history:
+- year: 2026  # Q3 2026 x 4 excluding the sale gain (Webull), rough
+  revenue: 1712.0
+  net_income: 106.0
+  d_and_a: 660.0
+assumptions:
+  normalized_owner_earnings: 880
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

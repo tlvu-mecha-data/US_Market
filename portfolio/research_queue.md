@@ -626,10 +626,10 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-39 | ~~MAA~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $56.21 (intrinsic $96; price $118.34, 17.4x EV/OE ~$1.13B, ~8.4%/yr). Sun Belt apartments, supply wave easing | 2026-12-22 |
 | 82-40 | ~~WY~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.35 (intrinsic $18; price $18.72, 15x mid-cycle OE ~$1.25B, ~8.5%/yr). Timberland + mills, lumber near lows | 2026-12-22 |
 | 82-41 | ~~ERIE~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $156.60 (intrinsic $209; price $256.55, 23x EV/OE ~$540M, ~8.3%/yr). 25% fee on Erie Exchange, ROE ~28%, 20c passes; family control | 2026-12-22 |
-| 82-42 | REG | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Regency Centers, grocery centre REIT, $13B | 2026-12-22 |
-| 82-43 | UDR | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: UDR, apartment REIT, $12B | 2026-12-22 |
-| 82-44 | GL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Globe Life, life/health insurer, $11B | 2026-12-22 |
-| 82-45 | CPT | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Camden, Sunbelt apartment REIT, $10B | 2026-12-22 |
+| 82-42 | ~~REG~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $30.78 (intrinsic $53; price $72.555, 19.2x EV/OE ~$0.97B, ~6.6%/yr). Grocery centres in wealthy suburbs, low debt | 2026-12-22 |
+| 82-43 | ~~UDR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.68 (intrinsic $21; price $37.19, 21x EV/OE ~$0.88B, ~3.8%/yr). Apartments coastal + Sun Belt | 2026-12-22 |
+| 82-44 | GL | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Globe Life, life/health insurer, $11B | 2026-12-22 |
+| 82-45 | CPT | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Camden, Sunbelt apartment REIT, $10B | 2026-12-22 |
 | 82-46 | FRT | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Federal Realty, shopping centre REIT, $9B | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap industrials, materials, energy and utilities with no deep dive yet (added 2026-12-22)
