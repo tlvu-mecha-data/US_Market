@@ -9190,3 +9190,8 @@ SPH (Suburban Propane Partners, retail propane MLP). Buy $2.85 vs $17.62 (Dec 21
 - Revisit: after several years of stable peso and inflation under ~20%.
 ## 2026-12-22 — XPRO — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 Expro Group (oilfield services in ~60 countries; merged with Frank's International in 2021). Too hard: net income 2020-25 was -$156M, -$132M, -$20M, -$23M, +$52M, +$52M (Webull) and TTM EPS ~$0.01 on $1.6B revenue; profit too thin and unsteady to estimate through the oil cycle. Price $10.84 (Dec 21 close), ~$1.2B.
+
+## 2026-12-22 — PKOH — Too hard; losses 2020-22, debt $667M; no deep dive (Duet)
+
+## 2026-12-22 — LEGH — Watch, buy price $18.50 (Duet)
+- Price $26.97 (Dec 19 close), ~9%/yr. No debt; $381M of loans to buyers and parks; profit flat; fails 20c. Details: `industries/building_construction/LEGH/`.

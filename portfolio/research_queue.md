@@ -1114,9 +1114,9 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-277 | ~~INR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas producer listed Jan 2025, short record; no deep dive | 2026-12-22 |
 | IMS-278 | ~~WLKP~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.94 (price $19.64, ~5.7%/yr mostly payout) | 2026-12-22 |
 | IMS-279 | ~~DAKT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $10.04 (price $14.16, ~8.5%/yr) | 2026-12-22 |
-| IMS-280 | LEGH | building_construction | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Legacy Housing Corp, $0.64B | 2026-12-22 |
-| IMS-281 | PKOH | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Park Ohio Holdings Corp, $0.63B | 2026-12-22 |
-| IMS-282 | CAPL | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Crossamerica Partners Lp, $0.59B | 2026-12-22 |
+| IMS-280 | ~~LEGH~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $18.50 (price $26.97, ~9%/yr) | 2026-12-22 |
+| IMS-281 | ~~PKOH~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: losses 2020-22, debt $667M; no deep dive | 2026-12-22 |
+| IMS-282 | CAPL | business_services | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Crossamerica Partners Lp, $0.59B | 2026-12-22 |
 | IMS-283 | PKE | aerospace_defense | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Park Aerospace Corp, $0.55B | 2026-12-22 |
 | IMS-284 | YORW | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; York Water Co, $0.50B | 2026-12-22 |
 | IMS-285 | GNE | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Genie Energy Ltd., $0.49B | 2026-12-22 |
