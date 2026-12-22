@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CNK"
+name: "Cinemark Holdings, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # movie theaters (US and Latin America); depends on studio film output and the theater-only window;
+                           # streaming competition; debt ~$2.0B plus ~$1B of theater leases
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Owner earnings at a normal box-office year (2023-2024 and 2019 operating profit ~$340-350M), not the strong 2026 run (TTM $540M). Theater rent is inside operating profit, so leases are not added to EV. Shares fell from ~155M to ~116M as convertible notes were settled and stock bought back in 2025."
+
+market:
+  price: 38.22             # Webull intraday 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 116.4  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 23.3
+  long_term_debt: 1870.1
+  lease_liabilities: 80.6      # finance leases only; operating leases stay in rent
+  cash: 555.5
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 9.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3283.1, net_income: 191.4, dividends: 158.6, buybacks_net: 0, equity_end: 0, d_and_a: 261.2, capex: 0, sbc: , interest_expense: 64.6, other_adjustments: 0}
+  - {year: 2023, revenue: 3066.7, net_income: 188.2, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 209.5, capex: 149.5, sbc: , interest_expense: 130.8, other_adjustments: 0}
+  - {year: 2024, revenue: 3049.5, net_income: 309.7, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 197.5, capex: 150.8, sbc: , interest_expense: 99.6, other_adjustments: 0}
+  - {year: 2025, revenue: 3115.0, net_income: 138.2, dividends: 38.9, buybacks_net: 373.0, equity_end: 0, d_and_a: 201.9, capex: 218.9, sbc: , interest_expense: 138.5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300 # UNLEVERED. Normal-year operating profit ~$390M (2023-24 ~$352M; 2025 $342M before $49M one-offs;
+                                 # 2026 boom ~$540M) x (1 - 24% tax) = ~$296M; capex ~ D&A (~$200M) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.02               # [Inference] box office ~flat vs 2019; price and food per visitor rise
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # dividend restarted 2025 ($0.36/yr) + buybacks + debt paydown
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

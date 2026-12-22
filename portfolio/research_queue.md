@@ -843,8 +843,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M30 | ~~OTEX~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $4.63 vs $21.36 (~6%/yr; debt) | 2026-12-22 |
 | M31 | ~~PATH~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $6.18 vs $8.98 (~10%/yr) | 2026-12-22 |
 | M32 | ~~MGNI~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy $9.62 vs $32.77 (~-5%/yr) | 2026-12-22 |
-| M33 | CNK | media_entertainment | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Cinemark Holdings, Inc., $4.5B | 2026-12-22 |
-| M34 | ACIW | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; ACI WORLDWIDE, INC., $4.4B | 2026-12-22 |
+| M33 | ~~CNK~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch, buy $6.33 vs $38.22 (~-4%/yr) | 2026-12-22 |
+| M34 | ACIW | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; ACI WORLDWIDE, INC., $4.4B | 2026-12-22 |
 | M35 | AVPT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AvePoint, Inc., $4.0B | 2026-12-22 |
 | M36 | DIOD | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; DIODES INC /DEL/, $3.9B | 2026-12-22 |
 | M37 | NATL | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; NCR Atleos Corp, $3.7B | 2026-12-22 |
