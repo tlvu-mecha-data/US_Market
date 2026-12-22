@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HCSG"
+name: "Healthcare Services Group, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Cleaning, laundry and kitchen services for nursing homes. Revenue $1.64B (2021) to $1.84B (2025), ~$1.88B TTM. Operating income fell from $117m (2020) to $45-58m (2021-2025), back to $114m TTM. Owner earnings ~$85m = TTM operating income after 25% tax; little equipment [Inference]. No debt, $169m cash and investments; receivables $334m from nursing homes. Dividend stopped in 2023; buybacks cut shares to 67m."
+
+market:
+  price: 25.40             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 69.4   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 169
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1760, net_income: 99, dividends: 61, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 1642, net_income: 49, dividends: 62, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 1690, net_income: 34, dividends: 63, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2023, revenue: 1671, net_income: 38, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2024, revenue: 1716, net_income: 39, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1837, net_income: 59, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 85
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

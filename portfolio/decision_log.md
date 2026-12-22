@@ -5554,3 +5554,5 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Method: EV/owner earnings ~$155M unlevered; EV $2.38B = 15.4x; growth 4%/3%, exit 12x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — HCSG (Healthcare Services Group) — Watch at $12.09 (Duet mid/small lane)
+- Price $25.40 (close 2026-12-21); ~0%/yr. Profit recovering to $114m operating TTM, no debt, but customers are cash-tight nursing homes ($334m receivables). EV ~19x owner earnings ~$85m. Fails 20c.
