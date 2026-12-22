@@ -16,7 +16,7 @@
 > Deep dive done in Duet (2026-12-21), lean pass. FY2020–26 (June year-end) and Q1 FY2027 balance sheet from Webull; Q1 FY2027
 > results and FY2027 guidance from Stride's 8-K ex. 99.1 (20 Oct 2026); CEO change and enrolment causes from a Finviz report
 > [Reference]. SEC EDGAR structured data not used.
-> Plain-English write-up for Murphy (Claude Doc "Stride (LRN) deep dive"): TODO (daily Doc limit reached 2026-12-21; to be added)
+> Plain-English write-up for Murphy (Claude Doc "Stride (LRN) deep dive"): https://claude.ai/artifact/9kUy4uBNH9sp3tSbGBtXJy
 
 ## 0. Thesis summary
 

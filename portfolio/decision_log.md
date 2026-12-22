@@ -2385,7 +2385,7 @@ Format:
   2026), people business, and ~37x owner earnings (~$118M). 20c test n/a (keeps ~8%); per share ~11c.
 - Method: EV/owner earnings; growth 7% then 6%, 90% paid out, exit 25x, MOS 25%. Webull FY2019-25 + Q3 2026 release.
 - Review on: FY2026 10-K (Feb 2027); buy below ~$37-45.
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/FDG5RuhNqkMtYmmebPoQK8
 ## 2026-12-21 — MTH — Watch, buy $38 (Duet)
 - Price $54.76 (Webull close), 0.70x book. Intrinsic $89; 20%-a-year price $38; ~13%/yr on normal OE $500M (8.5% margin), ~6% if margins stay ~6%.
 - 20-cent test fails badly (3-9c). Q3 2026 GM 17.4%, orders -15%, EPS -25%. Net debt to capital 18.9%. Research: `industries/homebuilders/MTH/`.
@@ -2419,7 +2419,7 @@ Format:
   per share ~17c). ~12.1x ~$370M unlevered owner earnings.
 - Method: EV/owner earnings; growth 4% then 3%, 60% paid out, exit 11x, MOS 35%. Webull FY2019-26 + Q2 FY2027 8-K + AMS announcement.
 - Review on: FY2027 results (June 2027): AMS EBITDA vs ~$140M target, debt paydown.
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/Ju8bZBUVdVLcaDon7DeRWM
 
 ## 2026-12-21 — KBH — Watch, buy $16.56 (Duet)
 - Price $37.70 (Webull close), 0.60x book. Intrinsic $59; 20%-a-year price $16.56 (MOS 40%); ~10%/yr on normal OE $400M, ~-1% if earnings stay ~$250M.
@@ -2457,7 +2457,7 @@ Format:
   unlevered owner earnings.
 - Method: EV/owner earnings; growth 4%, 70% paid out/kept as cash, exit 11x, MOS 40%. Webull FY2020-26 + Q1 FY2027 8-K.
 - Review on: Q2 FY2027 (Jan 2027), fall 2027 enrolment, convertible settlement.
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/9kUy4uBNH9sp3tSbGBtXJy
 
 ## 2026-12-21 — OMF (OneMain): Watch, buy price $40.37 (Duet)
 
@@ -2491,7 +2491,7 @@ Format:
   (tool 32c, ~13-18c per share). ~11.3x ~$460M unlevered owner earnings.
 - Method: EV/owner earnings with pro forma debt; growth 4% then 3%, 70% paid out, exit 10x, MOS 35%. Webull + GovConWire/Finviz (reference).
 - Review on: Q1 FY2027 (Feb 2027): collections, Agile deal terms (TODO 8-K/10-K).
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/LUdaFD4y3iq2SJHtzSJr4X
 
 ## 2026-12-21 — CACC (Credit Acceptance): Watch, buy price $307.45 (Duet)
 
@@ -2523,7 +2523,7 @@ Format:
   20c n/a (pays out >100%); per share ~6-9c. ~11.3x ~$245M owner earnings.
 - Method: EV/owner earnings; growth 5% then 4%, 100% paid out, exit 12x, MOS 35%. Webull FY2018-25 + Q3 2026 release.
 - Review on: earnings-test results (early 2027), FY2026 10-K; buy below ~$96.
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/1bDPMJ8HbjQPAUQZPzfnYL
 
 ## 2026-12-21 — UAN (CVR Partners) — Watch at $52.50 (Duet)
 
@@ -2549,7 +2549,7 @@ Format:
   per share (~3c since 2019; tool 65c from the COVID low). ~11.5x ~$310M unlevered owner earnings.
 - Method: EV/owner earnings (leases excluded, rent in costs); growth 5% then 4%, 80% paid out, exit 12x, MOS 35%. Webull + Q3 2026 8-K.
 - Review on: FY2026 10-K (Feb 2027); buy below ~$31.
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/SoGwRT2hiXXkzKFaVoCcot
 
 ## 2026-12-21 — LXU (LSB Industries) — Watch at $3.09 (Duet)
 
@@ -2589,7 +2589,7 @@ Format:
   fees up in 2026; 2027 earnings test. 20c test fails (7c tool, ~14c per share; cash piles up).
 - Method: EV/owner earnings; growth 2%, 80% paid out, exit 8x, MOS 40%. Webull + Q3 2026 release; Republic Report and FTC (reference).
 - Look again: FCA case dismissed, earnings-test results clean, several clean years.
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/WRtzxVbPr1vVJVPaxN3gok
 
 ## 2026-12-21 — BFH (Bread Financial): Watch, buy price $73.87 (Duet)
 
@@ -2607,7 +2607,7 @@ Format:
   loans to experts and receivables grew; buybacks now partly debt-funded ($148M debt); ~32x ~$50M unlevered owner earnings.
 - Method: EV/owner earnings; growth 6% then 5%, 85% paid out, exit 16x, MOS 30%. Webull FY2018-25 + Q3 FY2026 8-K.
 - Review on: FY2026 results (Feb 2027): cash flow, loans, debt; buy below ~$71-77.
-- Plain-English doc: TODO (daily Doc limit reached; to be added)
+- Plain-English doc: https://claude.ai/artifact/Kw6Nqu1w3ZA32oZ9qrvXrt
 
 ## 2026-12-21 — SLM (Sallie Mae): Watch, buy price $13.17 (Duet)
 

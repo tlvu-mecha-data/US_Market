@@ -15,7 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. FY2019–26 (April year-end) and Q2 FY2027 balance sheet from Webull; Q2 FY2027 results
 > and Q3 outlook from Korn Ferry's 8-K ex. 99.1 (Dec 2026); AMS terms from Korn Ferry's June 2026 announcement. SEC EDGAR data not used.
-> Plain-English write-up for Murphy (Claude Doc "Korn Ferry (KFY) deep dive"): TODO (daily Doc limit reached 2026-12-21; to be added)
+> Plain-English write-up for Murphy (Claude Doc "Korn Ferry (KFY) deep dive"): https://claude.ai/artifact/Ju8bZBUVdVLcaDon7DeRWM
 
 ## 0. Thesis summary
 

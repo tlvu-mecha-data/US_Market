@@ -15,7 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. FY2018–25 and Q3 2026 balance sheet from Webull; 9M 2026 and FY2026 guidance from
 > GCE's Q3 2026 release (4 Nov 2026). Regulatory history from GCU news and press reports [Reference]. SEC EDGAR data not used.
-> Plain-English write-up for Murphy (Claude Doc "Grand Canyon Education (LOPE) deep dive"): TODO (daily Doc limit reached 2026-12-21; to be added)
+> Plain-English write-up for Murphy (Claude Doc "Grand Canyon Education (LOPE) deep dive"): https://claude.ai/artifact/1bDPMJ8HbjQPAUQZPzfnYL
 
 ## 0. Thesis summary
 

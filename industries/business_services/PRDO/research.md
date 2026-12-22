@@ -16,7 +16,7 @@
 > Deep dive done in Duet (2026-12-21), lean pass. FY2018–25 and Q3 2026 balance sheet from Webull; 9M 2026 and FY2026 outlook from
 > Perdoceo's Q3 2026 release (Nov 2026, via Finviz); legal history from Republic Report (Jan 2026) and the FTC case page [Reference].
 > SEC EDGAR structured data not used.
-> Plain-English write-up for Murphy (Claude Doc "Perdoceo Education (PRDO) deep dive"): TODO (daily Doc limit reached 2026-12-21; to be added)
+> Plain-English write-up for Murphy (Claude Doc "Perdoceo Education (PRDO) deep dive"): https://claude.ai/artifact/WRtzxVbPr1vVJVPaxN3gok
 
 ## 0. Thesis summary
 

@@ -15,7 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. FY2019–26 (September year-end) from Webull; FY2026 results and FY2027 guidance from
 > GovConWire and Finviz reports of the Q4 FY2026 release [Reference; TODO check the 8-K]. SEC EDGAR structured data not used.
-> Plain-English write-up for Murphy (Claude Doc "Maximus (MMS) deep dive"): TODO (daily Doc limit reached 2026-12-21; to be added)
+> Plain-English write-up for Murphy (Claude Doc "Maximus (MMS) deep dive"): https://claude.ai/artifact/LUdaFD4y3iq2SJHtzSJr4X
 
 ## 0. Thesis summary
 

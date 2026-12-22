@@ -15,7 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. FY2019–25 and Q3 2026 balance sheet from Webull; 9M 2026 and FY2026 outlook from
 > Exponent's Q3 2026 release (29 Oct 2026). SEC EDGAR structured data not used.
-> Plain-English write-up for Murphy (Claude Doc "Exponent (EXPO) deep dive"): TODO (daily Doc limit reached 2026-12-21; to be added)
+> Plain-English write-up for Murphy (Claude Doc "Exponent (EXPO) deep dive"): https://claude.ai/artifact/FDG5RuhNqkMtYmmebPoQK8
 
 ## 0. Thesis summary
 

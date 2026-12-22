@@ -15,7 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. FY2018–25 and Q3 FY2026 balance sheet from Webull; 9M FY2026 and FY2026 guidance
 > from CRA's 8-K ex. 99.1 (Nov 2026). SEC EDGAR structured data not used.
-> Plain-English write-up for Murphy (Claude Doc "CRA International (CRAI) deep dive"): TODO (daily Doc limit reached 2026-12-21; to be added)
+> Plain-English write-up for Murphy (Claude Doc "CRA International (CRAI) deep dive"): https://claude.ai/artifact/Kw6Nqu1w3ZA32oZ9qrvXrt
 
 ## 0. Thesis summary
 
