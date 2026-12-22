@@ -2910,3 +2910,11 @@ Format:
   no retained profits to test, goodwill 2x equity, legal payments, AUSTEDO Medicare price from 2027. EV/OE ~22x.
 - Method: unlevered OE ~$2.8B from 2026 FCF guide ($2.1-2.4B) less stock pay plus after-tax interest. Webull + Q3 2026 release.
 - Review on: FY2026 results and 2027 outlook (late Jan 2027).
+
+## 2026-12-22 — LOW (Lowe's) — Watch at $98.49 (Duet)
+
+- Price $215.68 (Webull close 2026-12-21). Owner earnings ~$7.8B unlevered (FY2026 outlook: ~$92.5B sales × ~11.1% op. margin, 24.5% tax);
+  EV $154.8B = 19.8x. Growth 5%, 95% paid out, exit 16x, MOS 30% → intrinsic $160.52, buy price $98.49, ~6%/yr expected.
+- Good, steady business (op. margin ~11–13%, high return on capital) but sales flat since FY2021, comps ~+0.5% in FY2026, $37.5B debt,
+  negative equity; EPS growth came from debt-funded buybacks (20c fails per share, ~14c). Bought FBM/ADG (~$10.1B) in 2025.
+- Review on: Q4 FY2026 results (late Feb 2027). Research: `industries/retail/LOW/`.

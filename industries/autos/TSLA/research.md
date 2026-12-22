@@ -14,6 +14,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass. FY2018–25 and quarters to Q3 2026 from Webull statements; Q3 2026 capex, free cash
 > flow, SBC and 2026 capex guidance from Electrek's report of the Q3 letter (21 Oct 2026) [Reference]. TODO: check against the Q3 2026 10-Q.
+> Plain-English write-up for Murphy (Claude Doc "Tesla (TSLA) deep dive"): https://claude.ai/artifact/XFRcGfBRBKgsAscgNLnBYi
 
 ## 0. Thesis summary
 

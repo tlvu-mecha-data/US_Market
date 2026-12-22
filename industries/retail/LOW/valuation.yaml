@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LOW"
+name: "Lowe's Companies, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # #2 home improvement retailer, steady, but $37.5B debt and negative equity; housing turnover weak; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (fiscal years end late Jan/early Feb; Webull labels them by end year), quarterly Q4 FY2025-Q3 FY2026, balance sheet 30 Oct 2026; Q3 FY2026 results and FY2026 outlook [Reference: Stocktwits summary of the 18 Nov 2026 release]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Years below are Lowe's fiscal years (FY2025 = year to 30 Jan 2026). Q3 FY2026: sales $22.76B (+9.3%, mostly FBM/ADG acquisitions), comps +1.8%, EPS $2.98 (adj. $3.10 incl. $0.34 tariff refund), op. margin 11.3%. FY2026 outlook: sales ~$92.5B, comps ~+0.5%, op. margin ~11.1% (adj. 11.5%), EPS ~$11.75 (adj. ~$12.25), net interest ~$1.5B, capex up to $2.5B. FY2025: ~$10.1B spent on acquisitions (FBM, ADG), funded partly with debt; buybacks paused. Debt $37.5B, cash $3.4B, equity -$6.4B (30 Oct 2026)."
+
+market:
+  price: 215.68            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 560
+
+balance_sheet:
+  period: "Q3 FY2026 (30 Oct 2026)"
+  short_term_debt: 3070
+  long_term_debt: 34478
+  lease_liabilities: 0     # TODO: operating lease liabilities (~$4B) from the 10-Q; Webull debt may include finance leases only
+  cash: 3428
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 72148, net_income: 4281, dividends: 1618, buybacks_net: 4195, equity_end: , d_and_a: 1410, capex: 1484, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 89597, net_income: 5835, dividends: 1704, buybacks_net: 4819, equity_end: , d_and_a: 1594, capex: 1791, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 96250, net_income: 8442, dividends: 1984, buybacks_net: 12880, equity_end: , d_and_a: 1882, capex: 1853, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 97059, net_income: 6437, dividends: 2370, buybacks_net: 13973, equity_end: , d_and_a: 1981, capex: 1829, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 86377, net_income: 7726, dividends: 2531, buybacks_net: 5997, equity_end: , d_and_a: 1923, capex: 1964, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 83674, net_income: 6957, dividends: 2566, buybacks_net: 3894, equity_end: , d_and_a: 1972, capex: 1927, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 86286, net_income: 6654, dividends: 2636, buybacks_net: 62, equity_end: , d_and_a: 2194, capex: 2213, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7800  # UNLEVERED. FY2026 outlook: sales ~$92.5B x GAAP op. margin ~11.1% = ~$10.3B EBIT x (1 - 24.5% tax)
+                                   # = ~$7.8B. SBC (~$0.25B) already in EBIT. Capex (~$2.5B) ~= D&A (~$2.3B incl. acquisition
+                                   # amortization). FY2026 includes ~$250M one-time tariff refunds; we use GAAP margin, not adjusted. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.05                 # [Inference] housing turnover recovery + Pro (FBM/ADG) growth; comps were negative 2023-25
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact-based] dividends ~$2.7B + buybacks historically ~all of free cash flow
+  holding_years: 5
+  exit_ev_oe: 16                   # [Inference] below today's ~20x; HD trades higher
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
