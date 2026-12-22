@@ -78,6 +78,7 @@ listings (ONEG, BXBL, FBGL, SPHL, LRE, LGPS). Not homebuilders here: IBP (buildi
 | KBH | Watch | $16.56 | [research](KBH/research.md) (2026-12-21: price $37.70, ~10%/yr; GM 16.5%, debt/cap 35.7%, MOS 40%) |
 | CVCO | Watch | $322 | [research](CVCO/research.md) (2026-12-21: price $650.08, ~1%/yr; great factory-built business, 27.5x) |
 | CCS | Watch | $8.72 | [research](CCS/research.md) (2026-12-22: price $41.97, ~8%/yr; debt/cap 36.8%, highest studied) |
+| SKY | Watch | $53.73 | [research](SKY/research.md) (2026-12-22: price $92.28, ~4.4%/yr; factory-built, CVCO rival, net cash) |
 | LEN | Watch | $34 | [research](LEN/research.md) (2026-12-21: ROE ~4% FY2026, gross margin 12.2% Q4 vs 21–25% at DHI/PHM/NVR; 20c test fails) |
 
 ## 6. Deep dive results (2026-12-21)

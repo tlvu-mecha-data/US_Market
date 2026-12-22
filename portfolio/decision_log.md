@@ -2663,3 +2663,8 @@ Format:
 ## 2026-12-22 — CCS — Watch, buy $8.72 (Duet)
 - Price $41.97 (Webull close 2026-12-21), 0.46x book. Intrinsic $68; 20%-a-year price $8.72 (MOS 40%); ~8%/yr on normal OE $240M, ~-3% if $150M.
 - Homebuilding debt to capital 36.8% (highest studied), Q3 GM 15.0%, FY2026 guide cut; 20-cent test fails (1-8c). Research: `industries/homebuilders/CCS/`.
+
+
+## 2026-12-22 — SKY — Watch, buy $53.73 (Duet)
+- Price $92.28 (Webull close 2026-12-21), ~21x owner earnings ($215M normal). Intrinsic $78; 20%-a-year price $53.73 (MOS 25%); ~4.4%/yr expected.
+- Factory-built homes (CVCO rival), net cash ~$590M, ROE ~13%; 20-cent test fails (~13c). Research: `industries/homebuilders/SKY/`.

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SKY"
+name: "Champion Homes, Inc. (formerly Skyline Champion)"
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # net cash ~$590M, factory model, affordability tailwind; consumer credit and retailer risk; MOS 25% (same as CVCO)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late March) and Q2 FY2027 balance sheet; Q2 FY2027 earnings release (8-K Ex. 99.1, sec.gov, Nov 2026); Webull close 2026-12-21"
+notes: "Q2 FY2027 (to 26 Sep 2026): net sales 727.0 (+6.2%), US homes sold 6,724 (+2.3%), US ASP $102.7k (+4.1%), gross margin 25.5%, SG&A 119.8 (adjusted 16.3% of sales), net income 52.7, EPS $0.97 ($1.03), adjusted EBITDA margin 10.5%, buybacks $50M; backlog ~$500M; 46 plants, 95 retail locations. 6M: sales 1,437.3, EPS $1.86, buybacks $100M, acquisitions $53.9M; Timberline Homes deal planned. Cash 702.8, floor plan payable 96.3, long-term debt 12.4. No guidance."
+
+market:
+  price: 92.28
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 54.1    # 53.75m shares at 26 Sep 2026 (Webull), plus dilution
+
+balance_sheet:
+  period: "Q2 FY2027 (26 Sep 2026)"
+  short_term_debt: 96       # floor plan payable (retail inventory financing)
+  long_term_debt: 12
+  lease_liabilities: 0
+  cash: 703
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull; fiscal year = calendar year it ends in; equity_end approximated as BVPS x diluted shares.
+history:
+  - {year: 2019, revenue: 1360, net_income: -58, dividends: 0, buybacks_net: , equity_end: 389, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1370, net_income: 58, dividends: 0, buybacks_net: , equity_end: 475, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1421, net_income: 85, dividends: 0, buybacks_net: , equity_end: 572, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2207, net_income: 248, dividends: 0, buybacks_net: , equity_end: 832, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2607, net_income: 402, dividends: 0, buybacks_net: , equity_end: 1239, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2025, net_income: 147, dividends: 0, buybacks_net: , equity_end: 1427, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2483, net_income: 198, dividends: 0, buybacks_net: , equity_end: 1571, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 2664, net_income: 207, dividends: 0, buybacks_net: , equity_end: 1620, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 215   # [Inference] ~7.8% net margin on ~$2.75B run-rate sales (FY2024-26 7.2-8.0%; FY2022-23 boom 11-15%);
+                                   # TTM ~$190M (EPS $3.36); includes interest on cash.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
