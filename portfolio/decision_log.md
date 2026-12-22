@@ -11867,3 +11867,6 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 - Price $18.14 (Webull 2026-12-22). Second look: local TV stations at ~14.3x owner earnings (was Too hard). Expected ~-6%/yr.
 - Main risk: debt while the TV audience shrinks.
 - Write-up: industries/media_entertainment/SBGI/.
+
+## 2026-12-22 — WD (Walker & Dunlop) — second look: stays Too hard (Duet)
+- Q3 2026 10-Q: $80m of 2026 costs for repurchased or indemnified loans ($63m in Q3) and Fannie loss-sharing reserve up to $63m from $38m; causes not in the pages read. Servicing fees still growing. Paper buy updated with Sept book ($47.85). Price $47.62 (Webull close 2026-12-22). Write-up: industries/real_estate/WD/.

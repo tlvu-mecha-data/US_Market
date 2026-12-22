@@ -5,17 +5,20 @@ name: Walker & Dunlop, Inc.
 industry: real_estate
 type: financial
 status: too_hard
-too_hard_reason: Profit fell from $8.15/share (2021) to $1.65 (2025) and turned to losses in Q4 2025 and Q3 2026 on large one-off charges, operating cash flow swings by tens of dollars a share with loans
-  held for sale, and it shares losses on agency loans; normal earnings can't be pinned down now.
+too_hard_reason: 'Second look (Q3 2026 10-Q): $80m of costs in 2026 for loans it had to repurchase or indemnify ($63m in Q3 alone, vs $5m in 2025) and its reserve for shared losses on Fannie Mae loans rose
+  to $63m from $38m; the filing pages I could read do not say what caused them, so it is not yet clear whether these are one-off. Before that: profit fell from $8.15/share (2021) to $1.65 (2025) and turned
+  to losses in Q4 2025 and Q3 2026 on large one-off charges, operating cash flow swings by tens of dollars a share with loans held for sale, and it shares losses on agency loans; normal earnings can''t
+  be pinned down now.'
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS -$1.00 (charges of $74m in Q4 2025 and $63m in Q3 2026), book $49.69/share (0.96x), dividend ~$2.72 (5.7%). EPS $3.57 (2016), $8.15 (2021), $1.65 (2025). ROE on start-of-year book 18-30%
-  2016-21, then 3-13% as rate rises cut property-finance volumes.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS -$1.00 (charges of $74m in Q4 2025 and $63m in Q3 2026), book $49.69/share (0.96x), dividend ~$2.72 (5.7%). EPS $3.57 (2016), $8.15 (2021), $1.65 (2025). ROE on start-of-year book 18-30%
+  2016-21, then 3-13% as rate rises cut property-finance volumes. Second look (Q3 2026 10-Q, Dec 22): nine-month revenue $906m vs $894m; servicing fees $260m vs $251m and rising; net loss to W&D -$18m (EPS
+  -$0.63) vs +$70m; equity $1.65bn on 34.5m shares ($47.85/share); corporate notes $805m; goodwill $869m, so tangible book is low; mortgage servicing rights valued at $1.4bn.'
 market:
   price: 47.62
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 34.5
 history:
@@ -80,7 +83,7 @@ history:
   buybacks_net: null
   equity_end: 51.93
 financial:
-  bvps: 49.69
+  bvps: 47.85
   sustainable_roe: 0.1
   retention: 0.5
   terminal_growth: 0.03
