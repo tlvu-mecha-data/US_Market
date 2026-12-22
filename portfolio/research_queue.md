@@ -1092,8 +1092,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-19 | ~~URBN~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $47.31 (price $68.06, ~44% above, ~9%/yr); no debt, fashion swings | 2026-12-22 |
 | CDS-20 | ~~OLLI~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $53.20 (price $98.18, ~85% above, ~4.5%/yr); good grower, 23x | 2026-12-22 |
 | CDS-21 | ~~AN~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $76.80 (price $177.05, ~130% above, ~9.6%/yr); leverage, profits normalising | 2026-12-22 |
-| CDS-22 | WH | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: WYNDHAM HOTELS & RESORTS, INC. | 2026-12-22 |
-| CDS-23 | CHH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CHOICE HOTELS INTERNATIONAL INC /DE | 2026-12-22 |
+| CDS-22 | ~~WH~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $24.70 (price $75.54, ~3x, ~4.8%/yr); flat profit, rising debt | 2026-12-22 |
+| CDS-23 | CHH | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: CHOICE HOTELS INTERNATIONAL INC /DE | 2026-12-22 |
 | CDS-24 | RRR | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Red Rock Resorts, Inc. | 2026-12-22 |
 | CDS-25 | RUSHA | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: RUSH ENTERPRISES INC \TX\ | 2026-12-22 |
 | CDS-26 | LEA | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: LEAR CORP | 2026-12-22 |

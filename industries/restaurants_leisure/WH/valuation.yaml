@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WH"
+name: "Wyndham Hotels & Resorts, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # asset-light hotel franchisor (Super 8, Days Inn, La Quinta, Wyndham etc., ~9,000+ hotels [Reference]);
+                           # economy US hotels sensitive to lower-income travellers; debt ~$2.7B (~3.5x operating income)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Spun off from Wyndham Worldwide in 2018; sold hotel ownership/management, now nearly pure franchising. Unusual charges $107M in 2025 (incl. $88M in Q4 2025) and $66M in 2024 [Fact: Webull; nature not checked]. Equity only $475M after $1.9B of buybacks."
+
+market:
+  price: 75.54             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 74.3   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 23
+  long_term_debt: 2704
+  lease_liabilities: 0
+  cash: 71
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 1868, net_income: 162, dividends: 77, buybacks_net: 117, equity_end: 1418, d_and_a: 99, capex: 73, sbc: , interest_expense: 60, other_adjustments: 113}
+  - {year: 2019, revenue: 2053, net_income: 157, dividends: 112, buybacks_net: 242, equity_end: 1212, d_and_a: 109, capex: 50, sbc: , interest_expense: 100, other_adjustments: 157}
+  - {year: 2020, revenue: 1300, net_income: -132, dividends: 53, buybacks_net: 50, equity_end: 963, d_and_a: 98, capex: 33, sbc: , interest_expense: 112, other_adjustments: 254}
+  - {year: 2021, revenue: 1565, net_income: 244, dividends: 82, buybacks_net: 90, equity_end: 1089, d_and_a: 95, capex: 37, sbc: , interest_expense: 93, other_adjustments: 27}
+  - {year: 2022, revenue: 1498, net_income: 355, dividends: 116, buybacks_net: 444, equity_end: 962, d_and_a: 77, capex: 39, sbc: , interest_expense: 80, other_adjustments: -32}
+  - {year: 2023, revenue: 1397, net_income: 289, dividends: 118, buybacks_net: 393, equity_end: 746, d_and_a: 76, capex: 37, sbc: , interest_expense: 102, other_adjustments: 15}
+  - {year: 2024, revenue: 1408, net_income: 289, dividends: 122, buybacks_net: 288, equity_end: 650, d_and_a: 71, capex: 49, sbc: , interest_expense: 124, other_adjustments: 66}
+  - {year: 2025, revenue: 1429, net_income: 193, dividends: 127, buybacks_net: 254, equity_end: 468, d_and_a: 62, capex: 46, sbc: , interest_expense: 139, other_adjustments: 107}
+
+assumptions:
+  normalized_owner_earnings: 420   # UNLEVERED. Normal net income ~$320M (2026 Q1-Q3 $262M with small one-offs; 2022-24 $289-355M) + after-tax
+                                   # interest (~$145M pre-tax, ~$108M after) - ~$10M for development advances to owners beyond capex [Inference].
+                                   # Capex ~$45M is below D&A (~$60M, partly intangible amortisation).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] ~4% net room growth, flat US economy RevPAR, international growth
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # dividend $1.72/yr + buybacks; little reinvestment needed
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

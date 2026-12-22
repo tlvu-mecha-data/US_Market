@@ -4599,3 +4599,14 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
   2026.
 - Method: EV/owner earnings ~$350M; EV $7.2B = 20.7x; growth 5%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+
+## 2026-12-22 — WH (Wyndham Hotels & Resorts) — Watch at $24.70 (Duet)
+
+- Decision: Watch. Buy price $24.70 (20%-a-year price with a 16x exit; intrinsic $50.38 less 30% is $35.26). Price $75.54 (2026-12-21),
+  ~3x; ~4.8%/yr expected.
+- Why: asset-light franchisor, ~40% margins, big buybacks; but profit flat (~$290M 2023-24, $193M 2025 after one-offs), debt rising to $2.73B,
+  ~20x owner earnings. Retained test not testable (paid out ~150%).
+- Method: EV/owner earnings ~$420M unlevered; EV $8.3B; growth 4%/3%/3%, exit 16x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
