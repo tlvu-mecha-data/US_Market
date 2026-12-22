@@ -1121,8 +1121,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-71 | ~~HWC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $41.02 (~14.7%/yr at $50.64) | 2026-12-22 |
 | FM-72 | ~~KRC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (expected ~1.7%/yr; paper buy price below zero) | 2026-12-22 |
 | FM-73 | ~~PIPR~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.05 (~2.4%/yr at $55.25) | 2026-12-22 |
-| FM-74 | IBOC | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): International Bancshares, Texas border bank, 3.7B | 2026-12-22 |
-| FM-75 | SLG | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SL Green, NYC office REIT, 3.6B | 2026-12-22 |
+| FM-74 | ~~IBOC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.71 (~13.2%/yr at $58.98) | 2026-12-22 |
+| FM-75 | SLG | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SL Green, NYC office REIT, 3.6B | 2026-12-22 |
 | FM-76 | IRT | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Independence Realty, apartment REIT, 3.6B | 2026-12-22 |
 | FM-77 | CVBF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): CVB Financial, California business bank, 3.4B | 2026-12-22 |
 | FM-78 | BANF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BancFirst, Oklahoma bank, 3.3B | 2026-12-22 |

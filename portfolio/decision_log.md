@@ -7091,3 +7091,8 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — NLST — Too hard (Duet)
 - Price $5.13 (Webull 2026-12-22). Profit depends on one-off patent income.
 - Revisit: Two years of steady GAAP operating profit from products, not settlements.
+
+## 2026-12-22 — IBOC (International Bancshares) — Watch, buy price $44.71 (Duet)
+- Price $58.98 (Webull close 2026-12-19), TTM EPS $6.74 (8.7x), book $53.70/share (1.10x). Expected ~13.2%/yr.
+- ROA ~2.5% on a very large capital cushion; 20c test passes 2020-25 (~22c) but EPS flat since 2023.
+- Main risk: falling rates and US-Mexico trade policy; founder-era CEO succession. Write-up: industries/banks/IBOC/.

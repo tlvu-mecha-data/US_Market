@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: IBOC
+name: International Bancshares Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $6.74 (8.7x), book $53.70/share (1.10x), dividend $1.40 (2.4%, paid twice a year). ROE on start-of-year book 7.8-18.3% 2016-25 (~12% average); ROA 2.5-2.7% in 2023-25, among the highest of
+  any US bank, on a very large equity cushion (~20% of assets). EPS $2.02 (2016) to $6.62 (2025). Profit jumped with higher rates in 2022-23 and has been flat since. Normal ROE 12.5%, below 2023-25 because
+  lower rates would cut margins.
+market:
+  price: 58.98
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 62.2
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.02
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 26.14
+- year: 2017
+  revenue: null
+  net_income: 2.36
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 27.83
+- year: 2018
+  revenue: null
+  net_income: 3.24
+  dividends: 0.75
+  buybacks_net: null
+  equity_end: 29.56
+- year: 2019
+  revenue: null
+  net_income: 3.12
+  dividends: 1.05
+  buybacks_net: null
+  equity_end: 32.49
+- year: 2020
+  revenue: null
+  net_income: 2.62
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 34.42
+- year: 2021
+  revenue: null
+  net_income: 4.0
+  dividends: 1.15
+  buybacks_net: null
+  equity_end: 36.43
+- year: 2022
+  revenue: null
+  net_income: 4.78
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 32.9
+- year: 2023
+  revenue: null
+  net_income: 6.62
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 39.43
+- year: 2024
+  revenue: null
+  net_income: 6.57
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 44.96
+- year: 2025
+  revenue: null
+  net_income: 6.62
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 52.3
+financial:
+  bvps: 53.7
+  sustainable_roe: 0.125
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.15
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
