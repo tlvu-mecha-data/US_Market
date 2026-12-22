@@ -5271,3 +5271,9 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 ## 2026-12-22 — FSLR — Watch, buy price $100.09
 - Biggest risk: US policy on solar credits and tariffs
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ZBH (Zimmer Biomet) — Watch at $28.01 (Duet)
+- Decision: Watch. Buy price $28.01 vs $102.88 (Dec 21 close); ~2% a year; intrinsic ~$92.
+- Why: knee/hip leader but sales flat since 2019, yearly restructuring, ROE ~5%; 20c n/a (window starts in a loss year).
+- Method: unlevered owner earnings ~$1.45B, EV/OE 18.5x, growth 5%, exit 14x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

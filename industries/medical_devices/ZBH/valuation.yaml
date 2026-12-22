@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ZBH"
+name: "Zimmer Biomet Holdings, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # #1 in knees and hips, aging patients; slow growth, restructuring every year, Biomet goodwill; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Zimmer Biomet Q3 2026 8-K exhibit 99.1 (Nov 4, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $8.0B (2019) -> $8.2B (2025): flat for six years (spun off dental/spine as ZimVie in 2022). Q3 2026: sales +3.1% (cc +3.7%), knees -2.6% cc, hips +7.0% cc; adjusted EPS $1.90 flat; GAAP $1.00 [Reference]. 2026 guide: organic +3.0-3.5%, adjusted EPS $8.50-8.60 [Reference]. New global restructuring program started Sep 2026 [Reference]. Bought Paragon 28 (Apr 2025, ~$1.1B) [Inference]. Debt $7.5B, cash $0.4B. Adjusted EPS leaves out ~$0.6B of amortization and restructuring that recurs; owner earnings sit below it."
+
+market:
+  price: 102.88
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 190
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1288
+  long_term_debt: 6217
+  lease_liabilities: 0
+  cash: 400
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 10
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 7933, net_income: -379, dividends: 195, buybacks_net: -108, equity_end: 11270, d_and_a: 1041, capex: 439, sbc: , interest_expense: 283, other_adjustments: 0}
+  - {year: 2019, revenue: 7982, net_income: 1132, dividends: 197, buybacks_net: -158, equity_end: 12390, d_and_a: 1006, capex: 721, sbc: , interest_expense: 227, other_adjustments: 0}
+  - {year: 2020, revenue: 6128, net_income: -139, dividends: 199, buybacks_net: -130, equity_end: 12160, d_and_a: 898, capex: 371, sbc: , interest_expense: 193, other_adjustments: 0}
+  - {year: 2021, revenue: 6827, net_income: 402, dividends: 200, buybacks_net: -123, equity_end: 12660, d_and_a: 938, capex: 417, sbc: , interest_expense: 219, other_adjustments: 0}
+  - {year: 2022, revenue: 6940, net_income: 231, dividends: 201, buybacks_net: 48, equity_end: 12080, d_and_a: 926, capex: 446, sbc: , interest_expense: 162, other_adjustments: 0}
+  - {year: 2023, revenue: 7394, net_income: 1024, dividends: 201, buybacks_net: 591, equity_end: 12630, d_and_a: 952, capex: 689, sbc: , interest_expense: 201, other_adjustments: 0}
+  - {year: 2024, revenue: 7679, net_income: 904, dividends: 196, buybacks_net: 786, equity_end: 12460, d_and_a: 996, capex: 597, sbc: , interest_expense: 201, other_adjustments: 0}
+  - {year: 2025, revenue: 8232, net_income: 705, dividends: 190, buybacks_net: 447, equity_end: 12860, d_and_a: 1094, capex: 577, sbc: , interest_expense: 298, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1450   # UNLEVERED [Inference]. 2026 adjusted EPS ~$8.55 x 194m = ~$1.66B; less ~$0.2B after-tax restructuring that recurs
+                                    # every year; less ~$0.2B for the steady cost of buying companies; + after-tax interest ~$0.25B.
+                                    # Cross-check: free cash flow ~$1.2B + after-tax interest = ~$1.45B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.05                  # [Inference] organic 3-4%, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.45                # small dividend + buybacks
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
