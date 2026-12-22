@@ -8676,3 +8676,8 @@ Plains GP Holdings (owns Plains All American units and the general partner; file
 
 ## 2026-12-22 — DMLP — Watch, buy price $12.29 (Duet)
 - Price $25.54 (Dec 19 close). Debt-free royalty owner; normal owner earnings ~$85M after depletion, ~14.7x; value follows oil and gas prices. Details: `industries/energy/DMLP/`.
+## 2026-12-22 — BE — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Bloom Energy (solid-oxide fuel cell power servers, now sold for on-site power at AI data centers). Too hard: revenue grew from $794M (2020) to $2.02B (2025) but net income was negative every year: -$158M, -$164M, -$301M, -$302M, -$29M, -$88M (Webull); trailing EPS turned positive in 2026 ($1.61). At ~$59.5B the price is ~125x trailing earnings and ~29x revenue: a bet on years of data-center demand, not on earnings we can estimate. Price $210.72 (Dec 21 close).
+
+## 2026-12-22 — RKLB — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Rocket Lab (Electron small launch, Neutron medium rocket in development, spacecraft and components). Too hard: revenue $62M (2021) to $602M (2025) but net loss every year: -$117M, -$136M, -$183M, -$190M, -$198M (Webull); shares ~450m to ~630m. At ~$35.6B the price is ~59x 2025 revenue: a bet on Neutron and space defense contracts, not on earnings we can estimate. Price $61.12 (Dec 21 close).

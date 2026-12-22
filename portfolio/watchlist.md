@@ -231,6 +231,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ZM](../industries/software/ZM/research.md) | software | neutral | $87.72 | 2026-12-22 | $81.80 | **$57.26** | 53.2% above | 5.9% | — | 16.8% | EV/OE 16.1x | 2026-12-22 |
 |  | [LDOS](../industries/it_services/LDOS/research.md) | it_services | neutral | $134.74 | 2026-12-17 | $159.90 | **$87.62** | 53.8% above | 11.6% | 20.6% | 72.2% | EV/OE 14.4x | 2026-12-18 |
 |  | [NKE](../industries/apparel_luxury/NKE/research.md) | apparel_luxury | neutral | $31.75 | 2026-12-18 | $34.36 | **$20.61** | 54.0% above | 14.3% | 33.4% | — | EV/OE 14.4x | 2026-12-21 |
+|  | [ESP](../industries/tech_hardware/ESP/research.md) | tech_hardware | tailwind | $41.55 | 2026-12-22 | $49.37 | **$26.93** | 54.3% above | 6.5% | — | 56.8% | EV/OE 12.1x | 2026-12-22 |
 |  | [CROX](../industries/apparel_luxury/CROX/research.md) | apparel_luxury | neutral | $144.07 | 2026-12-21 | $179.58 | **$93.37** | 54.3% above | 10.3% | 852.9% | -28.8% | EV/OE 11.0x | 2026-12-22 |
 |  | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $48.08 | 2026-12-21 | $72.34 | **$31.08** | 54.7% above | 13.0% | 9.2% | 64.8% | EV/OE 11.5x | 2026-12-21 |
 |  | [WF](../industries/banks/WF/research.md) | banks | neutral | $65.63 | 2026-12-22 | $79.02 | **$42.41** | 54.8% above | 8.6% | 10.3% | 15.8% | P/B 0.67x | 2026-12-22 |
