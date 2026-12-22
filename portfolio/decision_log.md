@@ -11488,3 +11488,6 @@ Louisiana-Pacific: still Too hard after a first deep dive. Strong balance sheet 
 - Price $68.17 (Webull 2026-12-22). Second look: work-management software at ~20x owner earnings after the share price halved (was Too hard). Expected ~16%/yr.
 - Main risk: growth slowing faster, or AI tools replacing seat-based software.
 - Write-up: industries/software/MNDY/.
+
+## 2026-12-22 — PETS — Too hard (Duet, mid/small consumer)
+PETS (PetMed Express, Inc.). Too hard: losses last year and TTM; online pet pharmacy losing share. Not valued. Source: Webull. Details: industries/retail/PETS/.
