@@ -135,6 +135,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ZION](../industries/banks/ZION/research.md) | banks | neutral | $55.61 | 2026-12-22 | $70.52 | **$41.96** | 32.5% above | 12.6% | 13.3% | 12.0% | P/B 1.28x | 2026-12-22 |
 |  | [FFBC](../industries/banks/FFBC/research.md) | banks | neutral | $26.36 | 2026-12-19 | $27.39 | **$19.82** | 33.0% above | 12.8% | 10.4% | 16.4% | P/B 0.96x | 2026-12-22 |
 |  | [SFM](../industries/retail/SFM/research.md) | retail | neutral | $47.36 | 2026-12-17 | $61.92 | **$35.58** | 33.1% above | 12.8% | 30.5% | 37.3% | EV/OE 12.7x | 2026-12-18 |
+|  | [AIG](../industries/insurance/AIG/research.md) | insurance | neutral | $75.87 | 2026-12-22 | $92.57 | **$56.94** | 33.2% above | 12.4% | 9.0% | — | P/B 1.03x | 2026-12-22 |
 |  | [CHA](../industries/restaurants_leisure/CHA/research.md) | restaurants_leisure | neutral | $14.16 | 2026-12-22 | $17.71 | **$10.63** | 33.3% above | 11.2% | 666.9% | — | EV/OE 9.5x | 2026-12-22 |
 |  | [COLM](../industries/apparel_luxury/COLM/research.md) | apparel_luxury | neutral | $67.15 | 2026-12-18 | $82.76 | **$50.23** | 33.7% above | 12.0% | 13.9% | — | EV/OE 12.6x | 2026-12-21 |
 |  | [PHM](../industries/homebuilders/PHM/research.md) | homebuilders | neutral | $112.00 | 2026-12-21 | $149.85 | **$83.71** | 33.8% above | 12.2% | 27.3% | 7.6% | EV/OE 10.7x | 2026-12-21 |
