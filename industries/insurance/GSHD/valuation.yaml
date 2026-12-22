@@ -1,0 +1,73 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: GSHD
+name: Goosehead Insurance, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: Book value is negative after a debt-funded special dividend, so the bank and insurer method doesn't apply; it is a fast-growing franchise insurance agency whose reported EPS is cut by an
+  Up-C structure and big stock pay, and its value rests on how long franchise renewals keep growing. Needs an owner-earnings study from its filings before a buy price.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: '2025 diluted EPS $1.04 (38x), operating cash flow per share $2.51 (16x), book -$3.16/share per Webull snapshot. Operating cash flow per share rose every year: $0.59 (2019) to $2.51 (2025). Debt
+  was more than total assets at end-2025 (Webull debt-to-assets 1.39).'
+market:
+  price: 40.06
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 37.5
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.22
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.25
+- year: 2020
+  revenue: null
+  net_income: 0.51
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.13
+- year: 2021
+  revenue: null
+  net_income: 0.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.38
+- year: 2022
+  revenue: null
+  net_income: 0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.28
+- year: 2023
+  revenue: null
+  net_income: 0.37
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.49
+- year: 2024
+  revenue: null
+  net_income: 1.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.18
+- year: 2025
+  revenue: null
+  net_income: 1.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: -2.61
+financial:
+  bvps: 0.5
+  sustainable_roe: 0.2
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

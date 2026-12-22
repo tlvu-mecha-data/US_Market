@@ -1,0 +1,34 @@
+# WD — Walker & Dunlop, Inc.
+
+| | |
+|---|---|
+| Industry | real_estate |
+| Updated | 2026-12-22 |
+| Status | Too hard |
+| Intrinsic value (USD/share) | $49.69 (10% discount rate, normal-cycle ROE 10.0%) |
+| Buy price (USD/share) | **$29.81** (price $47.62 on 2026-12-19; 20%-a-year price $33.55) |
+| Risk / margin of safety | high, 40% |
+| ROE on start-of-year equity (5y avg, per share) | 9.9% |
+| $ earned per $1 retained (per share, last 5y) | -34.3% — fails: EPS fell 80% from 2021 to 2025 while book per share was flat. DPS approximate. |
+| Expected return at today's price | 11.0% a year |
+
+> Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
+> **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
+
+## 1. Business
+[Fact] Bethesda, Maryland commercial real estate finance firm: originates and services Fannie Mae, Freddie Mac and HUD multifamily loans (sharing some losses on Fannie loans), brokers property sales, and runs an investment-management arm; (Webull copy of 10-K).
+
+## 2. Moat and record
+[Inference] A top Fannie and Freddie multifamily lender with a large, sticky servicing book that earns steady fees, but origination and sales income swing hard with interest rates.
+
+## 3. Management and red flags
+[Inference] Founder-era CEO Willy Walker; grew by buying brokers (Alliant, GeoPhy, Zelman); the recent charges need explaining in its filings.
+
+## 4. Cycle and risks
+[Inference] Loss-sharing on agency loans if multifamily values fall; low transaction volumes; changes to Fannie and Freddie.
+
+## 5. Valuation
+Paper value only: P/B tied to ROE, sustainable ROE 10%, keeps 50%, exit P/B 1.0x, 40% margin of safety. Expected return at today's price: 11.0% a year, against the 20% target.
+
+## 6. Decision
+**Too hard**: Profit fell from $8.15/share (2021) to $1.65 (2025) and turned to losses in Q4 2025 and Q3 2026 on large one-off charges, operating cash flow swings by tens of dollars a share with loans held for sale, and it shares losses on agency loans; normal earnings can't be pinned down now.

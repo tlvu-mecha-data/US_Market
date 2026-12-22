@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CASH
+name: Pathward Financial, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $8.14 (7.8x), book $39.53/share (1.62x; no preferred stock), dividend $0.20 (0.3%); returns most profit through buybacks (shares down from ~38m in 2019 to ~21m). Fiscal year ends September
+  30. ROE on start-of-year book 12-25% FY2019-26 (~20%); EPS $1.62 (FY2017) to $8.14 (FY2026), split-adjusted. Price down from a 52-week high of $101.
+market:
+  price: 63.86
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 20.7
+history:
+- year: 2017
+  revenue: null
+  net_income: 1.62
+  dividends: 0.17
+  buybacks_net: null
+  equity_end: 15.05
+- year: 2018
+  revenue: null
+  net_income: 1.67
+  dividends: 0.17
+  buybacks_net: null
+  equity_end: 19.0
+- year: 2019
+  revenue: null
+  net_income: 2.49
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 22.22
+- year: 2020
+  revenue: null
+  net_income: 2.94
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 24.55
+- year: 2021
+  revenue: null
+  net_income: 4.38
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 27.49
+- year: 2022
+  revenue: null
+  net_income: 5.26
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 22.41
+- year: 2023
+  revenue: null
+  net_income: 5.24
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 24.89
+- year: 2024
+  revenue: null
+  net_income: 7.2
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 33.1
+- year: 2025
+  revenue: null
+  net_income: 7.87
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 37.68
+- year: 2026
+  revenue: null
+  net_income: 8.14
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 39.53
+financial:
+  bvps: 39.53
+  sustainable_roe: 0.18
+  retention: 0.4
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

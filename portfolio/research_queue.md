@@ -1892,17 +1892,17 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-135 | ~~BOH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.76 (~6.2%/yr at $58.46) | 2026-12-22 |
 | FM-136 | ~~SHO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share down since 2016; heavy hotel capex) | 2026-12-22 |
 | FM-137 | ~~TRMK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $23.72 (~8.8%/yr at $37.34) | 2026-12-22 |
-| FM-138 | HMN | insurance | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-138 | ~~HMN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy $26.33 (~7%/yr at $45.88) | 2026-12-22 |
 | FM-139 | ~~TBBK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $29.12 (~8.9%/yr at $44.76) | 2026-12-22 |
 | FM-140 | ~~HTH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.82 (~11.0%/yr at $30.95) | 2026-12-22 |
 | FM-141 | ~~WAFD~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.30 (~18.6%/yr at $23.57; 6% above buy) | 2026-12-22 |
-| FM-142 | WD | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-143 | BHF | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-144 | GSHD | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-145 | CASH | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-146 | HAFC | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-147 | AMSF | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-148 | MBI | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-142 | ~~WD~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (earnings collapsed, large charges; paper buy $29.81) | 2026-12-22 |
+| FM-143 | ~~BHF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (variable annuities; paper buy $20.58) | 2026-12-22 |
+| FM-144 | ~~GSHD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (negative book; needs owner-earnings study) | 2026-12-22 |
+| FM-145 | ~~CASH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $50.36 (~13.7%/yr at $63.86) | 2026-12-22 |
+| FM-146 | ~~HAFC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $18.35 (~10%/yr at $27.35) | 2026-12-22 |
+| FM-147 | ~~AMSF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy $12.80 (~12%/yr at $17.55) | 2026-12-22 |
+| FM-148 | ~~MBI~~ | insurance | neutral | Duet | done | Done 2026-12-22: Rejected (run-off, losses every year, negative book) | 2026-12-22 |
 ## Duet lane: mid and small cap health care and staples with no deep dive yet (added 2026-12-22)
 
 S&P 400 and good small caps in health care and consumer staples, plus a few bigger names no other lane listed (foreign filers, new

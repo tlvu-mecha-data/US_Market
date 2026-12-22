@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HMN
+name: Horace Mann Educators Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $4.29 (10.7x), book $35.11/share (1.31x; no preferred stock; book includes unrealized bond losses), dividend ~$1.44 (3.1%). ROE on start-of-year book 1.3-12.9% 2016-25 (~8%); 2022-23 hit
+  by auto and home claims inflation, 2025 back to 11.7%. Book per share fell from $43.66 to $26.85 in 2022 on bond marks.
+market:
+  price: 45.88
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 40.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.02
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 32.15
+- year: 2017
+  revenue: null
+  net_income: 4.08
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 36.88
+- year: 2018
+  revenue: null
+  net_income: 0.44
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 31.5
+- year: 2019
+  revenue: null
+  net_income: 4.4
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 38.01
+- year: 2020
+  revenue: null
+  net_income: 3.17
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 43.22
+- year: 2021
+  revenue: null
+  net_income: 4.04
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 43.66
+- year: 2022
+  revenue: null
+  net_income: 0.47
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 26.85
+- year: 2023
+  revenue: null
+  net_income: 1.09
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 28.78
+- year: 2024
+  revenue: null
+  net_income: 2.48
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 31.51
+- year: 2025
+  revenue: null
+  net_income: 3.9
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 36.47
+financial:
+  bvps: 35.11
+  sustainable_roe: 0.1
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

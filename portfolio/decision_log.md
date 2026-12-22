@@ -11518,3 +11518,27 @@ PLBY (Playboy, Inc.). Too hard: loss last year; TTM profit is near zero. Not val
 - Price $5.17 (Webull 2026-12-22). Second look: satellite ground equipment at ~10x owner earnings (was Too hard). Expected ~6%/yr.
 - Main risk: whatever caused the 2026 collapse (contract loss or guidance cut) getting worse.
 - Write-up: industries/tech_hardware/GILT/.
+
+## 2026-12-22 — HMN (Horace Mann Educators) — Watch, buy $26.33 (Duet)
+- Price $45.88 (Webull close 2026-12-19). Book $35.11/share, no preferred; ROE ~8% over 10 years, 11.7% in 2025; fails the 20c test. ~7%/yr at today's price. Write-up: industries/insurance/HMN/.
+
+## 2026-12-22 — CASH (Pathward Financial) — Watch, buy $50.36 (Duet)
+- Price $63.86. Card-issuing bank, ROE ~20%, book $39.53, no preferred; shares down ~45% since 2019 via buybacks; passes the 20c test. ~13.7%/yr at today's price. Write-up: industries/banks/CASH/.
+
+## 2026-12-22 — HAFC (Hanmi Financial) — Watch, buy $18.35 (Duet)
+- Price $27.35. Book $27.40, no preferred; ROE ~10.7%; fails the 20c test. ~10%/yr at today's price. Write-up: industries/banks/HAFC/.
+
+## 2026-12-22 — WD (Walker & Dunlop) — Too hard (Duet)
+- Price $47.62. EPS fell from $8.15 (2021) to $1.65 (2025), TTM loss after large charges; agency loss-sharing; paper buy $29.81. Write-up: industries/real_estate/WD/.
+
+## 2026-12-22 — AMSF (AMERISAFE) — Watch, buy $12.80 (Duet)
+- Price $17.55. Workers' comp insurer, ROE ~18% but margins shrinking in 2026; pays out more than it earns via specials. ~12%/yr at today's price. Write-up: industries/insurance/AMSF/.
+
+## 2026-12-22 — BHF (Brighthouse Financial) — Too hard (Duet)
+- Price $25.94. Variable-annuity book; GAAP profit swings with hedge marks; paper buy $20.58. Write-up: industries/insurance/BHF/.
+
+## 2026-12-22 — GSHD (Goosehead Insurance) — Too hard (Duet)
+- Price $40.06. Negative book after debt-funded payout; franchise agency needs an owner-earnings study. Write-up: industries/insurance/GSHD/.
+
+## 2026-12-22 — MBI (MBIA) — Rejected (Duet)
+- Price $4.04. Bond insurer in run-off, losses every year 2020-25, book -$44/share. Write-up: industries/insurance/MBI/.

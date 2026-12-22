@@ -1,0 +1,55 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BHF
+name: Brighthouse Financial, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'Variable-annuity and life book spun off from MetLife: GAAP profit swings by billions with hedge and reserve marks, and capital ratios have been under pressure; same treatment as Equitable,
+  Jackson and Lincoln.'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: Diluted EPS $51.30 (2022), -$18.39 (2023), $4.64 (2024), $5.71 (2025); book $87.13/share per Webull snapshot (0.30x; Webull year-end figure $118.38 may include preferred), no common dividend. ROE
+  between -21% and +36% 2017-25. Operating cash flow per share fell from $28.35 (2017) to $4.53 (2025).
+market:
+  price: 25.94
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 57.5
+history:
+- year: 2022
+  revenue: null
+  net_income: 51.3
+  dividends: 0
+  buybacks_net: null
+  equity_end: 81.04
+- year: 2023
+  revenue: null
+  net_income: -18.39
+  dividends: 0
+  buybacks_net: null
+  equity_end: 77.84
+- year: 2024
+  revenue: null
+  net_income: 4.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 84.58
+- year: 2025
+  revenue: null
+  net_income: 5.71
+  dividends: 0
+  buybacks_net: null
+  equity_end: 87.13
+financial:
+  bvps: 87.13
+  sustainable_roe: 0.08
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

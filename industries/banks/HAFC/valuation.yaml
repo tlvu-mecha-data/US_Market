@@ -1,0 +1,89 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HAFC
+name: Hanmi Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $3.03 (9.0x), book $27.40/share (1.00x; no preferred stock), dividend ~$1.12 (4.1%). ROE on start-of-year book 5.9-16.2% 2016-25 (~10.7%); 2019-20 hit by a few large problem loans.
+market:
+  price: 27.35
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 29.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.75
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 16.42
+- year: 2017
+  revenue: null
+  net_income: 1.68
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 17.34
+- year: 2018
+  revenue: null
+  net_income: 1.79
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 17.87
+- year: 2019
+  revenue: null
+  net_income: 1.06
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 18.29
+- year: 2020
+  revenue: null
+  net_income: 1.38
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 18.79
+- year: 2021
+  revenue: null
+  net_income: 3.22
+  dividends: 0.47
+  buybacks_net: null
+  equity_end: 21.16
+- year: 2022
+  revenue: null
+  net_income: 3.32
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 20.91
+- year: 2023
+  revenue: null
+  net_income: 2.62
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 23.11
+- year: 2024
+  revenue: null
+  net_income: 2.05
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 24.25
+- year: 2025
+  revenue: null
+  net_income: 2.51
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 26.64
+financial:
+  bvps: 27.4
+  sustainable_roe: 0.1
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

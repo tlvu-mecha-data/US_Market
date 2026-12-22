@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WD
+name: Walker & Dunlop, Inc.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: Profit fell from $8.15/share (2021) to $1.65 (2025) and turned to losses in Q4 2025 and Q3 2026 on large one-off charges, operating cash flow swings by tens of dollars a share with loans
+  held for sale, and it shares losses on agency loans; normal earnings can't be pinned down now.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS -$1.00 (charges of $74m in Q4 2025 and $63m in Q3 2026), book $49.69/share (0.96x), dividend ~$2.72 (5.7%). EPS $3.57 (2016), $8.15 (2021), $1.65 (2025). ROE on start-of-year book 18-30%
+  2016-21, then 3-13% as rate rises cut property-finance volumes.
+market:
+  price: 47.62
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 34.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.57
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.65
+- year: 2017
+  revenue: null
+  net_income: 6.47
+  dividends: 0
+  buybacks_net: null
+  equity_end: 26.97
+- year: 2018
+  revenue: null
+  net_income: 4.96
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 30.58
+- year: 2019
+  revenue: null
+  net_income: 5.45
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 34.48
+- year: 2020
+  revenue: null
+  net_income: 7.69
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 38.99
+- year: 2021
+  revenue: null
+  net_income: 8.15
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 48.37
+- year: 2022
+  revenue: null
+  net_income: 6.36
+  dividends: 2.4
+  buybacks_net: null
+  equity_end: 52.15
+- year: 2023
+  revenue: null
+  net_income: 3.18
+  dividends: 2.52
+  buybacks_net: null
+  equity_end: 52.44
+- year: 2024
+  revenue: null
+  net_income: 3.19
+  dividends: 2.6
+  buybacks_net: null
+  equity_end: 52.66
+- year: 2025
+  revenue: null
+  net_income: 1.65
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 51.93
+financial:
+  bvps: 49.69
+  sustainable_roe: 0.1
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
