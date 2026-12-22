@@ -8543,3 +8543,6 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 - Price $2.09 (Webull 2026-12-22). Set aside: restatement and material weaknesses; on reported numbers buy price would be $1.88. Expected —.
 - Main risk: the accounts may not be reliable, and the core coupon business is shrinking.
 - Write-up: industries/internet_platforms/GDRX/.
+
+## 2026-12-22 — VNOM — Watch, buy price $25.66 (Duet, large industrials/materials/energy/utilities lane)
+Viper Energy (Permian mineral and royalty interests, Diamondback-controlled). Buy price $25.66 vs $38.99 (Dec 21 close), expected ~10.7%/yr. ~11.5x unlevered owner earnings of ~$1.43B at 2026 prices (run-rate revenue ~$2.67B less costs, cash tax and depletion as replacement cost); all 361.6m units counted. Oil price taker, grows by buying royalties with shares, related-party deals with Diamondback. Lean pass on Webull only. Medium risk, MOS 35%, exit 12x, 9% discount.

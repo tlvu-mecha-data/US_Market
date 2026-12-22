@@ -217,6 +217,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WTM](../industries/insurance/WTM/research.md) | insurance | neutral | $1,986.07 | 2026-12-19 | $2,242.77 | **$1,308.40** | 51.8% above | 10.4% | 12.1% | 29.0% | P/B 0.89x | 2026-12-22 |
 |  | [LAUR](../industries/business_services/LAUR/research.md) | business_services | neutral | $34.17 | 2026-12-21 | $39.34 | **$22.51** | 51.8% above | 9.3% | 17.8% | — | EV/OE 15.0x | 2026-12-22 |
 |  | [WRB](../industries/insurance/WRB/research.md) | insurance | neutral | $72.69 | 2026-12-22 | $67.98 | **$47.88** | 51.8% above | 9.7% | 20.4% | 28.6% | P/B 2.81x | 2026-12-22 |
+|  | [VNOM](../industries/energy/VNOM/research.md) | energy | neutral | $38.99 | 2026-12-21 | $42.55 | **$25.66** | 52.0% above | 10.7% | — | — | EV/OE 11.5x | 2026-12-22 |
 |  | [CI](../industries/healthcare_services/CI/research.md) | healthcare_services | neutral | $253.76 | 2026-12-17 | $374.49 | **$166.95** | 52.0% above | 12.8% | 11.7% | — | EV/OE 12.0x | 2026-12-18 |
 |  | [MKL](../industries/insurance/MKL/research.md) | insurance | neutral | $1,838.85 | 2026-12-19 | $1,726.67 | **$1,208.67** | 52.1% above | 10.5% | 12.4% | 20.5% | P/B 1.22x | 2026-12-22 |
 |  | [SF](../industries/asset_managers_brokers/SF/research.md) | asset_managers_brokers | neutral | $64.39 | 2026-12-19 | $60.44 | **$42.30** | 52.2% above | 11.5% | 11.6% | 9.6% | P/B 1.60x | 2026-12-22 |

@@ -600,7 +600,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-141 | ~~HMY~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): South African gold miner, price taker; ZAR -1.1B loss (FY2022) to ZAR 29.3B profit (FY2026) as the rand gold price rose; no deep dive | 2026-12-22 |
 | IM-142 | ~~HBM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): copper-gold miner, price taker, not a low-cost producer; losses 2019-21, ~$70M profit 2022-24, $569M in 2025 incl. a ~$329M one-off gain; shares 261m to ~444m; no deep dive | 2026-12-22 |
 | IM-143 | ~~ESLT~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $276.01 (price $856.68, ~-2%/yr) | 2026-12-22 |
-| IM-144 | VNOM | energy | neutral | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: Viper Energy (mineral and royalty interests, Diamondback-controlled), $14.2B (Webull 2026-12-22) | 2026-12-22 |
+| IM-144 | ~~VNOM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.66 (price $38.99, ~10.7%/yr) | 2026-12-22 |
 | IM-145 | SUN | energy | neutral | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: Sunoco LP (fuel distribution, pipelines and terminals), $13.7B (Webull 2026-12-22) | 2026-12-22 |
 | IM-146 | QXO | building_construction | neutral | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: QXO (building products distribution, owns Beacon Roofing), $10.8B (Webull 2026-12-22) | 2026-12-22 |
 | IM-147 | RIG | energy | headwind | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: Transocean (offshore drilling), $10.7B (Webull 2026-12-22) | 2026-12-22 |
