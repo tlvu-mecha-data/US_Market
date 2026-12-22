@@ -8665,3 +8665,8 @@ Plains GP Holdings (owns Plains All American units and the general partner; file
 - Decision: **Watch**, buy price $1.90 (intrinsic $8.03). Price $15.18 (Dec 21 close), ~-6% a year expected.
 - Why: cyclical gaming-accessory maker; losses in 2022-23 and H1 2026; $80M debt from the PDP purchase; priced for a full recovery.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — EGAN (eGain) — Watch, buy price $2.75 (Duet)
+- Price $4.695 (Webull 2026-12-22). Owner earnings ~$5.4M; EV ~$0.07B (~13x). Expected ~6%/yr.
+- Main risk: shrinking sales as bigger AI customer-service tools compete.
+- Write-up: industries/software/EGAN/.

@@ -1322,8 +1322,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M196 | ~~CXDO~~ | telecom_cable | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M197 | ~~TOYO~~ | semiconductors | see industry | Duet | done | Too hard: profits depend on trade policy; margins collapsing | 2026-12-22 |
 | M198 | ~~ESP~~ | tech_hardware | see industry | Duet | done | Watch, buy $26.93 vs $41.55 (~7%/yr) | 2026-12-22 |
-| M199 | EGAN | software | see industry | Duet | in progress | US small company under $1B, profitable on Webull TTM; no deep dive yet; EGAIN Corp, $0.12B | 2026-12-22 |
-| M200 | TRAK | it_services | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ReposiTrak, Inc., $0.10B | 2026-12-22 |
+| M199 | ~~EGAN~~ | software | see industry | Duet | done | Watch, buy $2.75 vs $4.695 (~6%/yr) | 2026-12-22 |
+| M200 | TRAK | it_services | see industry | Duet | in progress | US small company under $1B, profitable on Webull TTM; no deep dive yet; ReposiTrak, Inc., $0.10B | 2026-12-22 |
 | M201 | MWC | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Micware Co., Ltd., $0.10B | 2026-12-22 |
 | M202 | CCLD | software | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; CareCloud, Inc., $0.10B | 2026-12-22 |
 | M-note5 | — | — | — | Duet | note | Added 2026-12-22 18:00 UTC: tech and comm companies with no deep dive, from data/company_industries.csv checked against Webull (market value 2026-12-22). Mid caps first (missed by earlier lists), then US companies under $1B, biggest first, down to ~$0.1B. Left out as loss-making on Webull TTM: TDAY, KOPN, VPG, BKSY, AIOT, ANGI, SSTK, SPIR, TBCH, AVNW, DDD, AMCX, THRY, IBTA, HLIT, APPN; blank-check companies; and names under ~$0.1B. | 2026-12-22 |
