@@ -5211,3 +5211,5 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3B unlevered (normal-fuel adjusted EPS ~$6.50); EV ~$68.1B incl. ~$7B leases, net of $3.8B investments = 15.8x. Growth 4%/3%, exit 9x, MOS 35%. Expected ~-0.5%/yr. 2026 adjusted EPS $5.10-5.60 on fuel. 20-cent test fails.
+## 2026-12-22 — HRMY (Harmony Biosciences) — Watch at $30.10 (Duet mid/small lane)
+- Price $41.21 (close 2026-12-21); ~6.6%/yr. Wakix one-drug company, $1.05B cash, EV under 8x owner earnings ~$200m; generic copies expected ~2030 [Reference].

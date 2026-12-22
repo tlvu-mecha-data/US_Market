@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HRMY"
+name: "Harmony Biosciences Holdings, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Sells Wakix (pitolisant) for narcolepsy; nearly all revenue. Revenue $160m (2020) to $868m (2025), ~$989m TTM. TTM operating income $219m after $57m of license and deal charges. Owner earnings ~$200m: operating income plus most of those charges, after 21% tax, less an allowance because buying drug licenses is part of its business [Inference]. Cash and investments $1.05B, debt $149m. Generic Wakix expected around 2030 under patent settlements [Reference, not verified], so growth turns negative in years 6-10."
+
+market:
+  price: 41.21             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 59.7   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 129
+  lease_liabilities: 0
+  cash: 771
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 280   # long-term investments
+
+history:
+  - {year: 2020, revenue: 160, net_income: -37, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2021, revenue: 305, net_income: 35, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2022, revenue: 438, net_income: 181, dividends: 0, buybacks_net: , equity_end: , d_and_a: 23, capex: , sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2023, revenue: 582, net_income: 129, dividends: 0, buybacks_net: , equity_end: , d_and_a: 24, capex: , sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2024, revenue: 715, net_income: 145, dividends: 0, buybacks_net: , equity_end: , d_and_a: 24, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 868, net_income: 159, dividends: 0, buybacks_net: , equity_end: , d_and_a: 24, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: -0.08
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 6
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

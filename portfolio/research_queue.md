@@ -1040,8 +1040,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-62 | ~~LGND~~ | pharma_biotech | neutral | Duet | done | Watch: buy $36.27 vs $289.00; ~79x owner earnings | 2026-12-22 |
 | HCS-63 | ~~SAM~~ | beverages | neutral | Duet | done | Watch: buy $90.86 vs $212.26; shrinking, fails 20c | 2026-12-22 |
 | HCS-64 | VITL | food_household | headwind | Duet | skipped | Skipped: loss-making (TTM EPS -$0.55, Webull) and small (~$420m value) | 2026-12-22 |
-| HCS-65 | HRMY | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Harmony Biosciences Holdings, Inc., pharma and biotech, public float $1.3B | 2026-12-22 |
-| HCS-66 | TPB | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Turning Point Brands, Inc., tobacco, public float $1.3B | 2026-12-22 |
+| HCS-65 | ~~HRMY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $30.10 vs $41.21 (~6.6%/yr); one drug, generics ~2030 | 2026-12-22 |
+| HCS-66 | TPB | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Turning Point Brands, Inc., tobacco, public float $1.3B | 2026-12-22 |
 | HCS-67 | ANIP | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ani Pharmaceuticals Inc, pharma and biotech, public float $1.3B | 2026-12-22 |
 | HCS-68 | INVA | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Innoviva, Inc., pharma and biotech, public float $1.3B | 2026-12-22 |
 | HCS-69 | IMKTA | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ingles Markets Inc, grocery, public float $1.3B | 2026-12-22 |
