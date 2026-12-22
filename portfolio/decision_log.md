@@ -7983,3 +7983,7 @@ Watch, buy price $6.48 vs $20.98 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 ## 2026-12-22 — MNDY — Too hard (Duet)
 - MNDY: Too hard. ~4% GAAP margin after stock pay; ~44x owner earnings.
 - Revisit: Two years of GAAP operating margin above ~12% with revenue still growing over ~15%.
+
+## 2026-12-22 — ATHM — Too hard (Duet)
+- ATHM: Too hard (changing shape). Core business near break-even; price is mostly cash.
+- Revisit: Two years of stable revenue and operating margin back above ~15%, or a clear plan to return the cash.
