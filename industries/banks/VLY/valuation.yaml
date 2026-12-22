@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VLY
+name: Valley National Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $1.27 (9.6x), book $14.34/share (0.84x). ROE on start-of-year book 5.4-9.9% 2016-25 (~8% average). EPS $0.63 (2016) to $1.01 (2025). Heavy commercial real estate lender in New York and New
+  Jersey. Normal ROE 8.5%, below our 12% bar.
+market:
+  price: 12.1
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 560
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.63
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 9.02
+- year: 2017
+  revenue: null
+  net_income: 0.58
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 9.58
+- year: 2018
+  revenue: null
+  net_income: 0.75
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 10.11
+- year: 2019
+  revenue: null
+  net_income: 0.87
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 10.87
+- year: 2020
+  revenue: null
+  net_income: 0.93
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 11.37
+- year: 2021
+  revenue: null
+  net_income: 1.12
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 12.06
+- year: 2022
+  revenue: null
+  net_income: 1.14
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 12.64
+- year: 2023
+  revenue: null
+  net_income: 0.95
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 13.2
+- year: 2024
+  revenue: null
+  net_income: 0.69
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 13.31
+- year: 2025
+  revenue: null
+  net_income: 1.01
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 14.03
+financial:
+  bvps: 14.34
+  sustainable_roe: 0.085
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35
