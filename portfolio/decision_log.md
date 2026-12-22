@@ -9104,3 +9104,7 @@ NGVT (Ingevity, activated carbon for petrol-car fuel vapor canisters, pine chemi
 
 ## 2026-12-22 — ASTE — Watch, buy price $8.90 (Duet)
 - Price $36.67 (Dec 19 close), ~0%/yr. Thin profit, ROE under 6%, debt $375M after TBEI. Details: `industries/industrial_machinery/ASTE/`.
+## 2026-12-22 — ALX (Alexander's) — Watch, buy price $50.08 (Duet)
+- Price $241.90 (Webull 2026-12-22). One-tenant NYC landlord, ~20x owner earnings with little growth. Expected ~0%/yr.
+- Main risk: Bloomberg shrinking or leaving when its lease ends.
+- Write-up: industries/real_estate/ALX/.

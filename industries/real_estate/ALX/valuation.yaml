@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "ALX"
+name: "Alexander's, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # a handful of New York City properties, led by 731 Lexington Avenue (Bloomberg's head office);
+                           # managed by Vornado, which owns ~32%; one tenant is most of the rent
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Quarterly revenue ~$53-55M through Q2 2026, $72M in Q3 2026 (cause not checked). Operating profit plus depreciation ~$23M a quarter before Q3. Q2 2026 had a $148M gain on a property sale. Cash from operations $103M (2022), 109M, 54M, 73M (2025); interest paid $48-60M a year. Debt $837M, cash $300M. Pays $18 a share a year, more than it earns, using cash."
+
+market:
+  price: 241.9
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 5.14
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 837
+  lease_liabilities: 0
+  cash: 300
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 0, net_income: 58, dividends: 92, buybacks_net: 0, d_and_a: 31, capex: 14, sbc: , interest_expense: 26, other_adjustments: 0}
+  - {year: 2023, revenue: 0, net_income: 102, dividends: 92, buybacks_net: 0, d_and_a: 35, capex: 5, sbc: , interest_expense: 54, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: 43, dividends: 92, buybacks_net: 0, d_and_a: 38, capex: 20, sbc: , interest_expense: 60, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: 28, dividends: 92, buybacks_net: 0, d_and_a: 38, capex: 21, sbc: , interest_expense: 48, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 90  # UNLEVERED. Operating profit + depreciation ~$95-100M a year (before the Q3 2026 jump), less
+                                  # ~$10M upkeep capex; cash from operations + interest was $114-122M in 2024-2025 [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.02               # [Inference] fixed Bloomberg lease with small steps
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess] trophy office but one tenant
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
