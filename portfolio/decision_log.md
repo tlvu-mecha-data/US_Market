@@ -4507,3 +4507,6 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 - Why: medical offices are sticky, but lab oversupply, 2% growth, debt $9.4B plus $2.9B minority interest; GAAP profit ~0.
 - Method: EV/owner earnings ~$1.45B before interest, growth 2%, 90% paid out, exit 15x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — CIEN — Watch, buy price $38.55
+- Biggest risk: AI optical orders fall back; cyclical
+- Write-up: see the company folder (Duet tech lane).

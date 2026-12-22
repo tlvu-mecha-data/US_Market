@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CIEN"
+name: "Ciena Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late Oct/early Nov), FY2026 balance sheet; Webull close 2026-12-21"
+notes: "FY2026: net income 849 (EPS 5.81, record; AI data-centre optics), operating cash 944, capex 260, new debt 2,864 and other financing -2,531 (TODO: likely convertible/debt refinancing). EPS FY2019-25: 1.61, 2.32, 3.19, 1.00, 1.71, 0.58, 0.85 (average FY2019-26 $2.13). Year-end FY2026: cash and investments 2,348 + 310 long-term, debt 3,271, equity 3,138, 141.9m shares."
+
+market:
+  price: 293.56
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 145
+
+balance_sheet:
+  period: "FY2026 (31 Oct 2026)"
+  short_term_debt: 5
+  long_term_debt: 3265
+  lease_liabilities: 0
+  cash: 2107
+  short_term_investments: 242
+  operating_cash_needed: 400
+  minority_interest: 0
+  non_operating_assets: 310
+
+history:
+  - {year: 2024, revenue: 4017, net_income: 84, dividends: 0, buybacks_net: 220, equity_end: 2850, d_and_a: 133, capex: 137, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4762, net_income: 123, dividends: 0, buybacks_net: 299, equity_end: 2750, d_and_a: 140, capex: 141, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 6468, net_income: 849, dividends: 0, buybacks_net: -460, equity_end: 3140, d_and_a: 191, capex: 260, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
