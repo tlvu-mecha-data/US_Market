@@ -5320,3 +5320,10 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 - Method: unlevered owner earnings ~$1.85B (through-cycle), EV/OE 15.9x, growth 3%, exit 11x, MOS 40%.
 - Review on: FY27 Q1 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — UFPI (UFP Industries) — Watch at $56.88 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $56.88 (20%-a-year price; intrinsic $94.93 mid-cycle). Price $71.27 (2026-12-19); ~13.1%/yr expected.
+- Why: wood products for retail, packaging and builders; net cash, buybacks; profit near a cycle low (EPS $10.97 in 2022 -> $4.12
+  TTM), 20c fails (3c) measured from the boom.
+- Method: mid-cycle EV/owner earnings ~$305M; EV $3.5B = 11.4x; growth 4%, exit 12x, MOS 35%. Webull FY2019-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

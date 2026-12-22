@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] cyclical (lumber prices and housing): operating margin 5.5% (2019) to 9.9% (2022), 5.9% in 2025 and ~4.9%
+# TTM. Mid-cycle ~7% x ~6.4B revenue = ~450 x (1-0.24) = ~340 - ~35 stock pay = ~305. Capex (269 in 2025) is above depreciation
+# (~161) for new plants; maintenance set to depreciation.
+ticker: UFPI
+name: UFP Industries, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Treated lumber, decking, fencing and other wood products for home-improvement
+  stores (Retail), pallets and crates (Packaging) and trusses and wall panels for builders (Construction) [Reference]. Net cash, with cash
+  725 vs debt 234 at Q3 2026; ~$430M of buybacks in 2025.
+market:
+  price: 71.27
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 54
+balance_sheet:
+  short_term_debt: 5
+  long_term_debt: 229
+  lease_liabilities: 0
+  cash: 725
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 21
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 5154, net_income: 240, dividends: 31, buybacks_net: 28, equity_end: 1700, d_and_a: 73, capex: 89, sbc: 0}
+- {year: 2021, revenue: 8636, net_income: 518, dividends: 40, buybacks_net: -2, equity_end: 2200, d_and_a: 98, capex: 151, sbc: 0}
+- {year: 2022, revenue: 9627, net_income: 665, dividends: 59, buybacks_net: 93, equity_end: 2700, d_and_a: 114, capex: 174, sbc: 0}
+- {year: 2023, revenue: 7218, net_income: 489, dividends: 68, buybacks_net: 79, equity_end: 3100, d_and_a: 132, capex: 180, sbc: 0}
+- {year: 2024, revenue: 6652, net_income: 398, dividends: 81, buybacks_net: 138, equity_end: 3200, d_and_a: 148, capex: 232, sbc: 0}
+- {year: 2025, revenue: 6320, net_income: 284, dividends: 82, buybacks_net: 431, equity_end: 3020, d_and_a: 161, capex: 269, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 305
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
