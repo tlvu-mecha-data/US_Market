@@ -1,0 +1,2 @@
+# BGS notes
+- 2026-12-22: Webull annual 2021-25, Oct 2026 balance sheet. 10-K not read.
