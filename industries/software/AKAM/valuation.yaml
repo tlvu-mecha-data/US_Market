@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AKAM"
+name: "Akamai Technologies, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $2.58; Webull close 2026-12-21"
+notes: "EPS 2018-25 $1.76, 2.90, 3.37, 3.93, 3.26, 3.52, 3.27, 3.07; TTM $2.58. Capex ~$820-850M a year since 2023 vs D&A ~$570-710M. 2025: operating cash 1,519, capex 849, buybacks 738. Q3 2026: debt 7,568 (incl. convertible notes and leases), cash and investments 3,519 plus long-term investments 719, equity 5,149, 144m shares."
+
+market:
+  price: 119.34
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 144.1
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1148
+  long_term_debt: 6419
+  lease_liabilities: 0
+  cash: 1149
+  short_term_investments: 2370
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 700
+
+history:
+  - {year: 2021, revenue: 3461, net_income: 652, dividends: 0, buybacks_net: 463, equity_end: 4572, d_and_a: 551, capex: 545, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 3617, net_income: 524, dividends: 0, buybacks_net: 552, equity_end: 4374, d_and_a: 593, capex: 458, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3811, net_income: 548, dividends: 0, buybacks_net: 591, equity_end: 4590, d_and_a: 571, capex: 851, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3991, net_income: 505, dividends: 0, buybacks_net: 496, equity_end: 4878, d_and_a: 648, capex: 818, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4209, net_income: 452, dividends: 0, buybacks_net: 738, equity_end: 5022, d_and_a: 709, capex: 849, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 550
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

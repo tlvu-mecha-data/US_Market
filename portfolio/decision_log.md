@@ -5129,3 +5129,6 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 - Write-up: `industries/software/SPSC/`.
 ## 2026-12-22 — SPB (Spectrum Brands) — Watch at $25.70 (Duet mid/small lane)
 - Price $69.34 (close 2026-12-21); ~2%/yr. Sales shrinking, one-time charges most years, fails 20c. EV ~14x owner earnings ~$139m; debt $614m.
+## 2026-12-22 — AKAM — Watch, buy price $14.50
+- Biggest risk: Delivery shrinking; cloud capex returns
+- Write-up: see the company folder (Duet tech lane).
