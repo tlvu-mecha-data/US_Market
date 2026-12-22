@@ -7009,3 +7009,7 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
 ## 2026-12-22 — KOF (Coca-Cola FEMSA) — Watch at $44.10 (Duet foreign lane)
 - Price $112.10; ~19x owner earnings ~$1.36bn; passes 20c (21c); modest debt; heavy capex. ~0.6%/yr.
+
+## 2026-12-22 — PDFS — Too hard (Duet)
+- Price $34.37 (Webull 2026-12-22). GAAP EPS $0.38 TTM, P/E ~91.
+- Revisit: GAAP operating margin above ~15% for a full year.
