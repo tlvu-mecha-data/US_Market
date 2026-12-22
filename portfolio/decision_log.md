@@ -6810,3 +6810,6 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Price $207.91 (Webull 2026-12-22). Combined-company owner earnings ~$1.5B; EV ~$17.5B (~12x); ~$11.4B debt; fair value ~$89; buy price set at margin-of-safety price because the 20% formula goes negative. Expected ~1.5%/yr.
 - Main risk: pay-TV bundles shrinking faster while ~$11.4B of debt is outstanding.
 - Write-up: industries/media_entertainment/NXST/.
+
+## 2026-12-22 — NIO (NIO ADS): Too hard
+- Losses every year (RMB15.6B in 2025); equity down to RMB4.1B; shares up ~50% since 2022; payables exceed cash. Price $2.75, no reference value. Duet consumer lane (row 92c).

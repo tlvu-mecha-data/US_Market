@@ -446,7 +446,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91u | ~~MGA~~ | autos | see industry | Duet | done | Watch $23.05 (price $60.42) | 2026-12-22 |
 | 92a | ~~VFS~~ | autos | see industry | Duet | done | Too hard (sells below cost, negative equity) | 2026-12-22 |
 | 92b | ~~EDU~~ | business_services | see industry | Duet | done | Watch $45.16 (price $45.15, at buy) | 2026-12-22 |
-| 92c | NIO | autos | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; NIO EVs (China), ~$6.9B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |
+| 92c | ~~NIO~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 92d | GIL | apparel_luxury | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Gildan Activewear (Canada), ~$6.3B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |
 | 92e | TAL | business_services | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; TAL Education (China), ~$5.6B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |
 | 92f | VIPS | internet_platforms | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Vipshop discount e-commerce (China), ~$5.5B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |

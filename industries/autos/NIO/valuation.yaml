@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (1 ADS = 1 Class A share).
+
+ticker: "NIO"
+name: "NIO Inc. (ADS)"
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "no earnings: net losses every year (RMB14.6B 2022, 21.1B 2023, 22.7B 2024, 15.6B 2025); shareholders' equity down to RMB4.1B (Jun 2026) after cumulative losses, kept going by repeated share issues (diluted shares 1,637M in 2022 -> 2,273M in 2025 -> ~2,506M now) and state-linked investors; supplier payables RMB60.4B exceed its RMB43.1B of cash and short-term investments. China EV price war; headwind industry."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025 (RMB), balance sheet 30 Jun 2026, snapshot. No 20-F read in this lean pass. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue RMB49.3B (2022) -> 55.6B -> 65.7B -> 87.5B (2025); gross margin 6-14%. Debt RMB17.6B, cash + ST investments RMB43.1B, payables RMB60.4B, minority interest RMB10.2B (NIO China investors), equity RMB4.1B (30 Jun 2026). No reference value."
+
+market:
+  price: 2.75              # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 2506
+
+balance_sheet:
+  period: "Q2 2026 (30 Jun 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 6939, net_income: -2051, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 7833, net_income: -2978, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 9258, net_income: -3191, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 12322, net_income: -2193, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 0
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
