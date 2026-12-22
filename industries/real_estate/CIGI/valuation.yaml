@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "CIGI"
+name: "Colliers International Group Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Toronto-based commercial real estate services: leasing, sales, property management,
+                           # engineering and design (Colliers Engineering) and investment management (Harrison Street);
+                           # partners own large minority stakes in many units
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, foreign real estate). Revenue $4.09B (2021), 4.46B, 4.34B, 4.82B, 5.56B (2025). Operating profit $332M (2022), 301M, 389M, 371M (2025); 2021 loss from a one-off charge. Cash from operations $67M (2022), 166M, 326M, 330M (2025), held down by working capital each year; capex $58-85M. Debt $2.53B, cash $239M. Minority interests $1.34B (partners in subsidiaries and Harrison Street), taking ~$121M of 2025 profit; counted here like debt. Stock down from $150 to $94 this year."
+
+market:
+  price: 93.61
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 51.1
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 118
+  long_term_debt: 2410
+  lease_liabilities: 0
+  cash: 239
+  short_term_investments: 0
+  operating_cash_needed: 90
+  minority_interest: 1342
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 4089, net_income: -390, dividends: 4, buybacks_net: -14, d_and_a: 145, capex: 58, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2022, revenue: 4459, net_income: 46, dividends: 13, buybacks_net: 149, d_and_a: 177, capex: 68, sbc: , interest_expense: 50, other_adjustments: 0}
+  - {year: 2023, revenue: 4335, net_income: 66, dividends: 14, buybacks_net: -42, d_and_a: 203, capex: 85, sbc: , interest_expense: 96, other_adjustments: 0}
+  - {year: 2024, revenue: 4822, net_income: 162, dividends: 15, buybacks_net: -332, d_and_a: 222, capex: 65, sbc: , interest_expense: 90, other_adjustments: 0}
+  - {year: 2025, revenue: 5558, net_income: 103, dividends: 15, buybacks_net: -45, d_and_a: 256, capex: 79, sbc: , interest_expense: 89, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400 # UNLEVERED, all owners incl. minorities. Cash from operations with half the working-capital
+                                  # drag added back + after-tax interest − capex ≈ $386M (2024), ~$400M (2025) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.07               # [Inference] recurring services and investment-management fees grow; deal fees cyclical
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

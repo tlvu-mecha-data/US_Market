@@ -1427,6 +1427,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PBH](../industries/food_household/PBH/research.md) | food_household | neutral | $49.17 | 2026-12-21 | $31.72 | **$1.45** | 3287.5% above | 2.1% | — | 4.0% | EV/OE 16.7x | 2026-12-22 |
 |  | [MTDR](../industries/energy/MTDR/research.md) | energy | neutral | $43.87 | 2026-12-19 | $24.92 | **$1.28** | 3321.6% above | 2.4% | 38.3% | — | EV/OE 14.3x | 2026-12-22 |
 |  | [SON](../industries/materials/SON/research.md) | materials | headwind | $43.75 | 2026-12-21 | $40.26 | **$1.21** | 3504.4% above | 3.7% | 18.7% | — | EV/OE 13.7x | 2026-12-21 |
+|  | [CIGI](../industries/real_estate/CIGI/research.md) | real_estate | neutral | $93.61 | 2026-12-22 | $72.43 | **$1.80** | 5105.1% above | 1.5% | — | — | EV/OE 21.3x | 2026-12-22 |
 |  | [USPH](../industries/healthcare_services/USPH/research.md) | healthcare_services | tailwind | $98.89 | 2026-12-21 | $31.88 | **$1.44** | 6748.9% above | -7.2% | — | -17.9% | EV/OE 34.9x | 2026-12-22 |
 |  | [TRP](../industries/energy/TRP/research.md) | energy | neutral | $67.44 | 2026-12-21 | $32.99 | **$0.98** | 6804.9% above | -0.4% | — | -7.4% | EV/OE 24.3x | 2026-12-22 |
 |  | [MTN](../industries/restaurants_leisure/MTN/research.md) | restaurants_leisure | neutral | $125.97 | 2026-12-21 | $45.39 | **$1.40** | 8918.8% above | -1.3% | 27.1% | — | EV/OE 20.3x | 2026-12-22 |

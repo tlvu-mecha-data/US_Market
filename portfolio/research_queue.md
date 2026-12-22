@@ -1580,8 +1580,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M348 | ~~AOMR~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and credit bet | 2026-12-22 |
 | M349 | ~~LFT~~ | real_estate | see industry | Duet | done | Too hard: levered apartment-loan lender with big losses | 2026-12-22 |
 | M350 | ~~FSV~~ | real_estate | see industry | Duet | done | Watch, buy $53.94 vs $152.73 (~4%/yr) | 2026-12-22 |
-| M351 | CIGI | real_estate | see industry | Duet | in progress | Foreign-listed real estate company with no verdict yet (any size); Colliers International Group Inc., $4.78B | 2026-12-22 |
-| M352 | VTMX | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); Vesta Real Estate Corporation, S.A.B. de C.V., $3.35B | 2026-12-22 |
+| M351 | ~~CIGI~~ | real_estate | see industry | Duet | done | Watch, buy $1.80 vs $93.61 (~2%/yr) | 2026-12-22 |
+| M352 | VTMX | real_estate | see industry | Duet | in progress | Foreign-listed real estate company with no verdict yet (any size); Vesta Real Estate Corporation, S.A.B. de C.V., $3.35B | 2026-12-22 |
 | M353 | LND | materials | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); BrasilAgro - Brazilian Agricultural Real Estate Co, $0.30B | 2026-12-22 |
 | M354 | SRL | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); Scully Royalty Ltd., $0.08B | 2026-12-22 |
 | M355 | DUO | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); Fangdd Network Group Ltd., $0.02B | 2026-12-22 |

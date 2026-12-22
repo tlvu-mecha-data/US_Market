@@ -9866,3 +9866,8 @@ Vizsla Silver: silver developer in Mexico, no production; ~$1.15B. Too hard: no 
 - Price $152.73 (Webull 2026-12-22). Property-management compounder, ~27x owner earnings. Expected ~4%/yr.
 - Main risk: paying too much for acquisitions while margins stay thin.
 - Write-up: industries/real_estate/FSV/.
+
+## 2026-12-22 — CIGI (Colliers) — Watch, buy price $1.80 (Duet)
+- Price $93.61 (Webull 2026-12-22). Real estate services group; debt and minorities absorb most value. Expected ~2%/yr.
+- Main risk: a long slump in commercial property deals while it carries debt and minority buyouts.
+- Write-up: industries/real_estate/CIGI/.
