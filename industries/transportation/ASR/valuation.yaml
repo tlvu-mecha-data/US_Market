@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions (converted from MXN at 20.06 per USD, FRED Dec 18 2026); price USD per ADS (10 shares).
+# OE basis: [Inference] last four quarters operating profit MXN 16.3B x (1-0.28 tax) = ~11.7B - partners' share ~0.45B - required
+# airport investment above depreciation counted as maintenance ~2.25B (capex 7.8B vs D&A 3.3B in 2025; half treated as upkeep)
+# = ~9.0B MXN = ~$449m. Partners' book stake MXN 6.8B (~$340m) included in EV.
+ticker: ASR
+name: Grupo Aeroportuario del Sureste
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025 and 2026 quarters (MXN), Sep 2026 balance sheet, Webull price; FRED USD/MXN
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Runs Cancun and eight other airports in SE Mexico under
+  concessions to about 2048, plus San Juan (Puerto Rico) and six Colombian airports [Reference]. Debt rose to MXN 77.8B after a
+  MXN 24B dividend and new borrowing in 2025 [Fact]. Profit flat since 2023 [Fact].
+market:
+  price: 249.72
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 30.0
+balance_sheet:
+  short_term_debt: 953
+  long_term_debt: 2603
+  lease_liabilities: 323
+  cash: 1015
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 340
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 1262, net_income: 498, dividends: 0, buybacks_net: 0, equity_end: 2300, d_and_a: 90, capex: 100, sbc: 0}
+- {year: 2023, revenue: 1287, net_income: 509, dividends: 298, buybacks_net: 0, equity_end: 2500, d_and_a: 103, capex: 68, sbc: 0}
+- {year: 2024, revenue: 1562, net_income: 676, dividends: 313, buybacks_net: 0, equity_end: 2900, d_and_a: 116, capex: 219, sbc: 0}
+- {year: 2025, revenue: 1856, net_income: 523, dividends: 1196, buybacks_net: 0, equity_end: 2100, d_and_a: 163, capex: 389, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 449
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

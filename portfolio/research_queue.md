@@ -960,8 +960,8 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-178 | GGB | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
 | IMS-179 | HMY | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
 | IMS-180 | HBM | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
-| IMS-181 | ASR | transportation | tailwind | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario del Sureste (Mexico), $7.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-182 | TFII | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: TFI International (Canada, trucking), $7.5B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-181 | ~~ASR~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $60.68 (price $249.72, ~2%/yr) | 2026-12-22 |
+| IMS-182 | TFII | transportation | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: TFI International (Canada, trucking), $7.5B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-183 | EGO | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Eldorado Gold (Canada), $7.4B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-184 | SSL | materials | headwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Sasol (South Africa, chemicals and fuels), $7.3B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-185 | OR | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: OR Royalties (Canada, gold royalties), $6.4B (Webull 2026-12-22) | 2026-12-22 |

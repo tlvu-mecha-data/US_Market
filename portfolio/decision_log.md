@@ -8189,3 +8189,6 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 - Decision: **Watch**, buy price $9.14 (20%/yr price; intrinsic $16.37, 30% MOS $11.46). Price $19.59 (Dec 21 close), ~1%/yr expected.
 - Why: home sporting goods; sales down 24% since 2021-22; fails retained earnings test; debt cut to $13M; ~16x owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — ASR — Watch $60.68 vs $249.72 (ADS); ~24x owner earnings; ~2%/yr; profit flat since 2023, debt up
+- Biggest risk: regulated fees, concession end, Cancun tourism; more debt
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).
