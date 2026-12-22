@@ -394,7 +394,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-55 | ~~VTRS~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (debt plus shrinking generics); ref intrinsic ~$9.60 vs $19.59 | 2026-12-22 |
 | 90-56 | ~~CRL~~ | life_science_tools | neutral | Duet | done | Done 2026-12-22: Watch, buy $92.03 vs $350.07, ~-3%/yr; intrinsic ~$168; price ~32x owner earnings | 2026-12-22 |
 | 90-57 | ~~MDT~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy $42.13 vs $92.70, ~4.6%/yr | 2026-12-22 |
-| 90-58 | NTRA | healthcare_services | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$46B market value, Dec 22); biggest first | 2026-12-22 |
+| 90-58 | NTRA | healthcare_services | neutral | Duet | in progress | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$46B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-59 | RVMD | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$37B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-60 | INSM | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$37B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-61 | ROIV | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$31B market value, Dec 22); biggest first | 2026-12-22 |
