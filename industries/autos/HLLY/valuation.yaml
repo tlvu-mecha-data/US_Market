@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HLLY"
+name: "Holley Inc."
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "~$500M debt against ~$85M operating profit and ~$47M a year of interest; profit no higher than 2020; no price returns 20% a year"
+risk: high                 # ~$500M debt vs ~$85M operating profit; enthusiast spending is cyclical; private-equity (Sentinel) controlled [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance sheets, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Aftermarket performance parts for car enthusiasts (fuel injection, exhaust, tuners, safety gear) sold online and through dealers [Reference]. Listed via SPAC merger in 2021; 2021-22 results include warrant gains/losses [Fact, Webull other income]. Revenue $504M (2020), peak $693M (2021), $614M (2025). Operating profit before one-offs ~$85M (2025) [Fact, Webull]. Debt cut from $675M (2020) to $501M (Sep 2026) [Fact, Webull]. 2026 Q2 has $29.1M of one-off charges, TODO: need 10-Q. No dividends or buybacks."
+
+market:
+  price: 2.44              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 120.9  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 8.2
+  long_term_debt: 492.7
+  lease_liabilities: 0
+  cash: 49.9
+  short_term_investments: 0
+  operating_cash_needed: 15   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 504.2, net_income: 32.9, dividends: 0, buybacks_net: 0, equity_end: 240.4, d_and_a: 19.0, capex: 9.5, sbc: , interest_expense: 39.9, other_adjustments: 15.8}
+  - {year: 2021, revenue: 692.8, net_income: -27.1, dividends: 0, buybacks_net: 0, equity_end: 304.5, d_and_a: 25.5, capex: 15.2, sbc: , interest_expense: 38.1, other_adjustments: 63.1}
+  - {year: 2022, revenue: 688.4, net_income: 73.8, dividends: 0, buybacks_net: -0.4, equity_end: 416.0, d_and_a: 24.8, capex: 13.6, sbc: , interest_expense: 36.9, other_adjustments: 6.9}
+  - {year: 2023, revenue: 659.7, net_income: 19.2, dividends: 0, buybacks_net: 0, equity_end: 441.2, d_and_a: 24.9, capex: 5.9, sbc: , interest_expense: 64.7, other_adjustments: 1.9}
+  - {year: 2024, revenue: 602.2, net_income: -23.2, dividends: 0, buybacks_net: 0, equity_end: 421.2, d_and_a: 24.4, capex: 6.8, sbc: , interest_expense: 52.2, other_adjustments: 59.3}
+  - {year: 2025, revenue: 613.5, net_income: 19.2, dividends: 0, buybacks_net: 0, equity_end: 448.9, d_and_a: 23.5, capex: 32.6, sbc: , interest_expense: 46.6, other_adjustments: 2.8}
+
+assumptions:
+  normalized_owner_earnings: 62    # UNLEVERED [Inference]. Operating profit before one-offs ~$85M (2025 $85M; TTM ~$93M) x 0.76 after tax
+                                   # = ~$65M; D&A ~$23M (about half brand amortisation) roughly covers upkeep capex ~$12-15M (2025's $33M
+                                   # looks like one-off projects); trimmed to $62M because one-off charges recur most years.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference]
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

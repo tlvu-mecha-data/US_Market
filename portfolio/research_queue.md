@@ -1558,8 +1558,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-111 | ~~ESCA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $9.14 | 2026-12-22 |
 | CDS-112 | ~~JILL~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $10.62 | 2026-12-22 |
 | CDS-113 | ~~ZUMZ~~ | retail | neutral | Duet | done | done 2026-12-22, Watch $10.33 | 2026-12-22 |
-| CDS-114 | HLLY | autos | neutral | Duet | in progress | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Holley (aftermarket performance car parts), $0.29B | 2026-12-22 |
-| CDS-115 | SGC | apparel_luxury | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Superior Group of Companies (uniforms, promo products, call centres), $0.22B | 2026-12-22 |
+| CDS-114 | ~~HLLY~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
+| CDS-115 | SGC | apparel_luxury | neutral | Duet | in progress | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Superior Group of Companies (uniforms, promo products, call centres), $0.22B | 2026-12-22 |
 | CDS-116 | RICK | restaurants_leisure | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): RCI Hospitality (nightclubs, Bombshells restaurants), $0.17B | 2026-12-22 |
 | CDS-117 | BSET | building_construction | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Bassett Furniture, $0.16B | 2026-12-22 |
 | CDS-118 | LCUT | building_construction | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Lifetime Brands (kitchenware), $0.15B | 2026-12-22 |

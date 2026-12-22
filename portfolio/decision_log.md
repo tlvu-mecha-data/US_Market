@@ -8234,3 +8234,10 @@ GFL Environmental (Canada, solid waste). Buy price $15.62 vs $38.45 (Dec 21 clos
 - Biggest risk: airline swings (fuel, fares, Latin American currencies)
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
 ## 2026-12-22 — BTG — Too hard; gold miner, $630M loss in 2024, Mali disputes, profit rides gold price ($4.83); no deep dive
+
+
+## 2026-12-22 — HLLY: Too hard
+
+- Decision: **Too hard** (no price returns 20% a year). Price $2.44 (Dec 21 close); intrinsic $3.17, after 40% MOS $1.90.
+- Why: ~$501M debt against ~$85M operating profit; interest ~$47M; profit no higher than 2020; fails retained earnings test.
+- Plain-English doc: pending (Claude Docs daily limit).
