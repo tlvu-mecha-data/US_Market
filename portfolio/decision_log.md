@@ -5008,3 +5008,7 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 - Review on: Q4 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
 Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 adjusted EPS $4.35-4.45, growth ~8%. Fair P/B 1.17x, intrinsic $49.27, MOS 30%. Expected ~2.0%/yr. 20-cent test fails (~9c). Risks: hurricanes, dilution ($2.1B forward equity), Meta/Google concentration.
+
+## 2026-12-22 — GEN — Watch, buy price $11.60
+- Biggest risk: High debt; built-in OS security
+- Write-up: see the company folder (Duet tech lane).

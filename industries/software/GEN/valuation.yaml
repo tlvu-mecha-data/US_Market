@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GEN"
+name: "Gen Digital Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (year ends around Apr 1), quarterly Q1-Q2 FY2027, Q2 FY2027 balance sheet, snapshot TTM EPS $1.98; Webull close 2026-12-21"
+notes: "EPS FY2021-26 $0.92, 1.41, 2.16 (gains), 0.95, 1.03, 1.57; TTM $1.98. Q2 FY2027 revenue 1,369, operating profit 507, interest ~121 a quarter. FY2026: operating cash 1,545, capex 22, dividends 312, buybacks 621, acquisition ~989. Q2 FY2027: debt 8,116, cash 583, equity 2,741, goodwill 10,930, ~593m shares."
+
+market:
+  price: 32.26
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 593
+
+balance_sheet:
+  period: "Q2 FY2027 (2 Oct 2026)"
+  short_term_debt: 1080
+  long_term_debt: 7036
+  lease_liabilities: 0
+  cash: 583
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2796, net_income: 836, dividends: 303, buybacks_net: -14, equity_end: -93, d_and_a: 140, capex: 6, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3338, net_income: 1349, dividends: 314, buybacks_net: 892, equity_end: 2200, d_and_a: 329, capex: 6, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3857, net_income: 616, dividends: 323, buybacks_net: 429, equity_end: 2130, d_and_a: 485, capex: 20, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3935, net_income: 643, dividends: 313, buybacks_net: 261, equity_end: 2262, d_and_a: 419, capex: 15, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 5000, net_income: 973, dividends: 312, buybacks_net: 621, equity_end: 2620, d_and_a: 493, capex: 22, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1650
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
