@@ -10829,3 +10829,8 @@ FIGS (medical scrubs). Owner earnings ~$60M (trailing operating profit $80.8M x 
 - Why: Mortgage insurer at 1.1x book after a run of very low losses
 - Method: P/B tied to sustainable ROE (financial)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — DBX (Dropbox) — Watch, buy price $6.04 (Duet)
+- Price $35.45 (Webull 2026-12-22). Flat cloud-storage business at ~19x owner earnings with $3.6B of debt. Expected ~-4.5%/yr.
+- Main risk: paying users falling faster while debt stays high.
+- Write-up: industries/software/DBX/.
