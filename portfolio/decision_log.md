@@ -8400,3 +8400,9 @@ Suzano (Brazil, eucalyptus pulp). Watch, not buyable: the 20%-a-year price is be
 - Decision: **Too hard** (accounting red flag). Price $5.76 (Dec 21 close). Reference: 20%/yr price ~$6.50 if operating profit recovers to ~$15M.
 - Why: SEC settlement (Nov 2024) over hidden expenses; sales falling, big Q3 FY2027 loss, plan reset.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — FSM — Too hard; gold and silver miner, losses 2022-23 ($8.27); no deep dive
+## 2026-12-22 — ERO — Too hard; copper miner, loss 2024 ($20.10); no deep dive
+## 2026-12-22 — CEPU — Too hard; Argentine power, loss 2021, peso inflation accounting ($11.96 ADS); no deep dive
+## 2026-12-22 — SVM — Too hard; silver miner in China, loss FY2026 ($6.97); no deep dive
+## 2026-12-22 — LOMA — Too hard; Argentine cement, peso inflation accounting ($9.97 ADS); no deep dive
+- Same rules as other commodity producers and Argentine names (Duet mid/small cap lane, foreign list).
