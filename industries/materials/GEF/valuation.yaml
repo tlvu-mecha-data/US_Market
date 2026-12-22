@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Two share classes: Class A (GEF, ~26M) and Class B (GEF-B, ~21M, more votes, bigger dividend). Valued on all 47.5M shares at the
+# Class A price; Class B usually trades a little higher.
+ticker: "GEF"
+name: "Greif, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # industrial packaging follows factory output; sold containerboard and timber in 2025 and cut debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (FY2025 missing: fiscal year moved from October to September end), FY2026 balance sheet (30 Sep 2026), 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Steel, plastic and fibre drums, intermediate bulk containers (IBCs), and closures for chemical and food customers. Sold the containerboard business to Packaging Corp (2025) and timberland, then cut debt (total debt $1.12B, Sep 2026) and bought back $225M of stock in FY2026. FY2026 operating income includes ~$98M of one-off gains."
+
+market:
+  price: 58.77
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 47.5
+
+balance_sheet:
+  period: "FY2026 year-end (30 Sep 2026)"
+  short_term_debt: 345
+  long_term_debt: 756
+  lease_liabilities: 23     # TODO: operating leases from the 10-K
+  cash: 295
+  short_term_investments: 0
+  operating_cash_needed: 90
+  minority_interest: 129
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 4515, net_income: 109, dividends: 104, buybacks_net: 0, equity_end: , d_and_a: 243, capex: 137, sbc: , interest_expense: 116, other_adjustments: 94}
+  - {year: 2021, revenue: 5556, net_income: 391, dividends: 106, buybacks_net: 0, equity_end: , d_and_a: 234, capex: 147, sbc: , interest_expense: 93, other_adjustments: -58}
+  - {year: 2022, revenue: 6350, net_income: 377, dividends: 111, buybacks_net: 86, equity_end: , d_and_a: 217, capex: 183, sbc: , interest_expense: 61, other_adjustments: 109}
+  - {year: 2023, revenue: 5219, net_income: 359, dividends: 117, buybacks_net: 64, equity_end: , d_and_a: 231, capex: 220, sbc: , interest_expense: 96, other_adjustments: -9}
+  - {year: 2024, revenue: 4355, net_income: 269, dividends: 121, buybacks_net: 0, equity_end: , d_and_a: 261, capex: 192, sbc: , interest_expense: 46, other_adjustments: -29}
+  - {year: 2026, revenue: 4377, net_income: 259, dividends: 133, buybacks_net: 225, equity_end: , d_and_a: 233, capex: 173, sbc: , interest_expense: 37, other_adjustments: -98}
+
+assumptions:
+  normalized_owner_earnings: 260   # UNLEVERED. [Inference] continuing business after the 2025 sales: FY2026 net income ~$205M without
+                                   # ~$98M one-off gains (after tax and minority share), + D&A $233M - maintenance capex ~$180M - stock
+                                   # pay ~$25M, + after-tax interest ~$27M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 12                   # [Inference] industrial packaging peers (Sonoco, Silgan) ~11-14x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
