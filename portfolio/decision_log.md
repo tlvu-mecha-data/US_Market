@@ -5649,3 +5649,5 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
 - Price $206.28 (Webull 2026-12-22). Run-rate owner earnings ~$600M; EV ~$36.7B (~61x); net cash. Expected ~3%/yr even at 25% growth.
 - Main risk: AI server orders slowing or customers designing their own parts. High risk, 40% MOS.
 - Write-up: industries/semiconductors/ALAB/.
+## 2026-12-22 — UVV (Universal Corp) — Watch at $14.68 (Duet mid/small lane)
+- Price $34.82 (close 2026-12-21); ~7%/yr mostly dividend. Leaf tobacco, profit falling, dividend $3.28 > EPS $1.30. EV ~11x owner earnings ~$135m. Fails 20c.
