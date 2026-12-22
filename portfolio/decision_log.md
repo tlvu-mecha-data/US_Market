@@ -8604,3 +8604,6 @@ MSA Safety (firefighter breathing apparatus, gas detection, head protection). Bu
 ## 2026-12-22 — MKTW — Too hard (Duet)
 - MKTW: Too hard. Sales and profits are shrinking, most of the profit goes to the founders' units, and the company has spent customers' prepaid subscriptions.
 - Revisit: if subscriber numbers stop falling and the ownership structure is simplified.
+
+## 2026-12-22 — GRC — Watch, buy price $34.68 (Duet)
+- Price $68.48 (Dec 19 close), ~5.5%/yr. Firm owner earnings ~$96M vs EV ~$2.0B (~21x); passes 20c (31c); debt $250M and falling. Details: `industries/industrial_machinery/GRC/`.

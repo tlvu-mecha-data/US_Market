@@ -1053,8 +1053,8 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-234 | ~~KMT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $6.19 (price $24.84, ~2.3%/yr; tungsten windfall left out) | 2026-12-22 |
 | IMS-235 | ~~IOSP~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $59.74 (price $76.51, ~12.5%/yr) | 2026-12-22 |
 | IMS-236 | ~~PRLB~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $31.03 (price $79.12, ~-3%/yr) | 2026-12-22 |
-| IMS-237 | GRC | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Gorman Rupp Co, $1.79B | 2026-12-22 |
-| IMS-238 | GIC | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Global Industrial Co, $1.73B | 2026-12-22 |
+| IMS-237 | ~~GRC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $34.68 (price $68.48, ~5.5%/yr) | 2026-12-22 |
+| IMS-238 | GIC | business_services | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Global Industrial Co, $1.73B | 2026-12-22 |
 | IMS-239 | KALU | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Kaiser Aluminum Corp, $1.72B | 2026-12-22 |
 | IMS-240 | KRP | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Kimbell Royalty Partners, Lp, $1.66B | 2026-12-22 |
 | IMS-241 | TILE | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Interface Inc, $1.64B | 2026-12-22 |
