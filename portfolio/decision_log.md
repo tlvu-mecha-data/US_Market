@@ -11786,3 +11786,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — WOLF — second look, stays Too hard (Duet)
 
 - Wolfspeed: TTM GAAP earnings of $26.89 a share are about the whole $26.96 price, a one-off gain from its 2026 debt restructuring; the business still loses money. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — ECHO — second look, stays Too hard (Duet)
+
+- EchoStar: TTM GAAP earnings $27.39 a share but the latest quarter lost $50.41 a share; results swing on one-off spectrum deals and write-downs. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
