@@ -1137,3 +1137,4 @@ by the screening code; move one here when a person has looked at it.
 | MPAA | autos | 2026-12-22 | unpredictable earnings | TTM loss; remanufactured car parts with thin, unsteady margins (Duet). Details: `industries/autos/MPAA/` | two years of operating profit |
 | PRTS | retail | 2026-12-22 | unpredictable earnings | losses last year and TTM (Duet). Details: `industries/retail/PRTS/` | two years of operating profit |
 | UEIC | tech_hardware | 2026-12-22 | unpredictable earnings | losses last year and TTM; remote controls for TV and pay-TV companies with falling demand (Duet). Details: `industries/tech_hardware/UEIC/` | two years of operating profit |
+| KOSS | tech_hardware | 2026-12-22 | unpredictable earnings | losses last year and TTM; tiny headphone maker that earns mainly from patent cases (Duet). Details: `industries/tech_hardware/KOSS/` | two years of operating profit |

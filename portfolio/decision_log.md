@@ -11465,3 +11465,6 @@ UEIC (Universal Electronics Inc.). Too hard: losses last year and TTM; remote co
 
 - Second look: adjusted book $102.39 a share would allow a valuation, but Japan's regulator suspended Prudential of Japan's new sales (Oct 13, 2026 to Jan 31, 2027) and issued improvement orders over employee fraud. Serious red flag, rule 7. Revisit after the halt lifts and sales recover.
 
+
+## 2026-12-22 — KOSS — Too hard (Duet, mid/small consumer)
+KOSS (Koss Corporation). Too hard: losses last year and TTM; tiny headphone maker that earns mainly from patent cases. Not valued. Source: Webull. Details: industries/tech_hardware/KOSS/.
