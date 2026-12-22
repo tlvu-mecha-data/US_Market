@@ -137,6 +137,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BPOP](../industries/banks/BPOP/research.md) | banks | neutral | $130.23 | 2026-12-19 | $141.30 | **$91.85** | 41.8% above | 11.5% | 15.2% | 17.1% | P/B 1.32x | 2026-12-22 |
 |  | [ARCC](../industries/asset_managers_brokers/ARCC/research.md) | asset_managers_brokers | neutral | $18.14 | 2026-12-22 | $18.61 | **$12.76** | 42.2% above | 11.0% | 12.7% | 6.6% | P/B 0.94x | 2026-12-22 |
 |  | [CIB](../industries/banks/CIB/research.md) | banks | neutral | $80.73 | 2026-12-22 | $89.69 | **$56.70** | 42.4% above | 10.8% | 8.1% | 35.0% | P/B 1.05x | 2026-12-22 |
+|  | [CVBF](../industries/banks/CVBF/research.md) | banks | neutral | $19.54 | 2026-12-19 | $19.11 | **$13.70** | 42.6% above | 11.0% | 10.4% | 6.2% | P/B 1.10x | 2026-12-22 |
 |  | [SHG](../industries/banks/SHG/research.md) | banks | neutral | $62.08 | 2026-12-22 | $72.84 | **$43.46** | 42.8% above | 10.7% | 8.5% | 8.1% | P/B 0.69x | 2026-12-22 |
 |  | [EPAM](../industries/it_services/EPAM/research.md) | it_services | neutral | $149.23 | 2026-12-17 | $174.00 | **$104.46** | 42.9% above | 9.9% | 15.7% | 2.9% | EV/OE 14.8x | 2026-12-18 |
 |  | [MTH](../industries/homebuilders/MTH/research.md) | homebuilders | neutral | $54.76 | 2026-12-21 | $89.39 | **$38.31** | 42.9% above | 13.1% | 21.2% | 0.9% | EV/OE 9.7x | 2026-12-21 |
@@ -1131,6 +1132,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LGND](../industries/pharma_biotech/LGND/research.md) | pharma_biotech | tailwind | $289.00 | 2026-12-21 | $92.98 | **$36.27** | 696.9% above | -12.7% | — | — | EV/OE 79.3x | 2026-12-22 |
 |  | [ATI](../industries/materials/ATI/research.md) | materials | headwind | $216.01 | 2026-12-19 | $55.73 | **$26.73** | 708.2% above | -17.6% | 30.4% | — | EV/OE 62.5x | 2026-12-22 |
 |  | [AKAM](../industries/software/AKAM/research.md) | software | neutral | $119.34 | 2026-12-21 | $36.52 | **$14.50** | 723.1% above | -10.1% | 11.1% | — | EV/OE 37.7x | 2026-12-22 |
+|  | [UCTT](../industries/semiconductors/UCTT/research.md) | semiconductors | neutral | $36.73 | 2026-12-22 | $20.70 | **$4.45** | 724.9% above | -6.4% | — | -197.2% | EV/OE 24.2x | 2026-12-22 |
 |  | [MPC](../industries/energy/MPC/research.md) | energy | neutral | $362.50 | 2026-12-21 | $179.65 | **$43.93** | 725.2% above | -7.9% | 34.2% | — | EV/OE 22.8x | 2026-12-21 |
 |  | [P](../industries/tech_hardware/P/research.md) | tech_hardware | tailwind | $137.17 | 2026-12-21 | $25.39 | **$16.51** | 731.1% above | -23.6% | 9.7% | — | EV/OE 157.4x | 2026-12-22 |
 |  | [T](../industries/telecom_cable/T/research.md) | telecom_cable | headwind | $23.57 | 2026-12-21 | $15.31 | **$2.83** | 734.2% above | 5.3% | 10.7% | — | EV/OE 16.1x | 2026-12-21 |
