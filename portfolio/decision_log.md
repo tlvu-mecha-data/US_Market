@@ -3712,3 +3712,11 @@ Format:
 ## 2026-12-22 — CORT (Corcept Therapeutics) — Watch, buy price $29.06 (Duet)
 - Price $83.99 (close 2026-12-21). Unlevered owner earnings ~$300m [Inference], EV/OE ~32x. Intrinsic ~$48. Expected ~−3.5%/yr. High risk, 40% MOS.
 - Fails 20-cent test on reported profit (~9c). Main risk: two drugs on one mechanism; Korlym generics and the Cushing's FDA decision (moved to March 2027).
+## 2026-12-22 — KR (Kroger) — Watch at $19.68 (Duet)
+
+- Decision: Watch. Buy price $19.68 (20%-a-year price; intrinsic $47.03 less 30% is $32.92). Price $67.39 (2026-12-21); ~2.9%/yr expected.
+- Why: biggest traditional grocer, adjusted EPS guide $5.20-5.35, ROE ~20% on thin equity; but identical sales flat (+0.1% Q3),
+  EPS growth mostly from debt-funded buybacks (shares 720m → 583m), 20c n/a (pays out more than it earns).
+- Method: unlevered OE ~$3.3B; EV $57.2B = 17.3x; growth 3%, exit 13x, MOS 30%. Webull + Q3 FY2026 8-K.
+- Review on: Q4 FY2026 results (early Mar 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

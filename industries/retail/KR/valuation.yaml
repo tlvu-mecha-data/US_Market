@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "KR"
+name: "The Kroger Co."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest traditional US grocer; flat same-store sales, Walmart/Costco/Aldi pressure, debt-funded buybacks; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (Kroger fiscal years, ending late Jan/early Feb of the next year) and Q3 FY2026 balance sheet (7 Nov 2026); Q3 FY2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Dec 3, 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 FY2026 (to 7 Nov 2026): sales 34.9B, identical sales ex fuel +0.1% (vs +2.6%), GAAP EPS $1.11 (vs -$2.02 after a $2.585B e-commerce fulfillment-center impairment a year earlier), adjusted $1.23 (+17%), adjusted FIFO operating profit 1.121B; e-commerce +16%, retail media +27%. FY2026 guide: adjusted EPS $5.20-5.35 (raised on lower LIFO), identical sales +0.2-0.8% (low end), adjusted FIFO operating profit $5.0-5.2B (low end), FCF $2.7-2.9B, capex $3.8-4.0B. New $2B buyback to end of FY2027; net debt/adjusted EBITDA 2.06. Shares fell from ~720m to 583m after the $7.5B ASR that followed the blocked Albertsons merger (Dec 2024). CEO Greg Foran."
+
+market:
+  price: 67.39
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 590     # 583m outstanding 7 Nov 2026, plus dilution
+
+balance_sheet:
+  period: "Q3 FY2026 (7 Nov 2026)"
+  short_term_debt: 1008
+  long_term_debt: 15513
+  lease_liabilities: 1222   # finance leases; operating leases left out (rent inside owner earnings)
+  cash: 1310
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 19
+  non_operating_assets: 0
+
+# history: Webull; year = Kroger fiscal year (e.g. 2025 = Feb 2025-Jan 2026). equity_end ~ BVPS x shares.
+history:
+  - {year: 2018, revenue: 121162, net_income: 3076, dividends: 437, buybacks_net: 1945, equity_end: 7900, d_and_a: 2465, capex: 2967, sbc: , interest_expense: 614, other_adjustments: 0}
+  - {year: 2019, revenue: 122286, net_income: 1640, dividends: 486, buybacks_net: 410, equity_end: 8600, d_and_a: 2649, capex: 3128, sbc: , interest_expense: 523, other_adjustments: 0}
+  - {year: 2020, revenue: 132498, net_income: 2556, dividends: 534, buybacks_net: 1197, equity_end: 9600, d_and_a: 2747, capex: 2865, sbc: , interest_expense: 564, other_adjustments: 0}
+  - {year: 2021, revenue: 137888, net_income: 1639, dividends: 589, buybacks_net: 1475, equity_end: 9500, d_and_a: 2824, capex: 2614, sbc: , interest_expense: 607, other_adjustments: 0}
+  - {year: 2022, revenue: 148258, net_income: 2224, dividends: 682, buybacks_net: 859, equity_end: 10100, d_and_a: 2965, capex: 3078, sbc: , interest_expense: 545, other_adjustments: 0}
+  - {year: 2023, revenue: 150039, net_income: 2146, dividends: 796, buybacks_net: 12, equity_end: 11600, d_and_a: 3125, capex: 3904, sbc: , interest_expense: 488, other_adjustments: 0}
+  - {year: 2024, revenue: 147123, net_income: 2645, dividends: 883, buybacks_net: 5029, equity_end: 8300, d_and_a: 3246, capex: 4017, sbc: , interest_expense: 252, other_adjustments: 0}
+  - {year: 2025, revenue: 147642, net_income: 1009, dividends: 885, buybacks_net: 2517, equity_end: 6200, d_and_a: 3332, capex: 3855, sbc: , interest_expense: 633, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3300   # UNLEVERED [Inference]. FY2026 adjusted EPS guide ~$5.28 x ~600m = ~$3.15B; + after-tax interest ~$0.5B;
+                                    # less ~$0.3B of capex above D&A treated as store upkeep (capex $3.8-4.0B vs D&A ~$3.4B).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03                  # [Inference] identical sales ~0-2%, retail media and pharmacy help; before buybacks
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85                # dividends ~$0.85B + buybacks ~$2B a year
+  holding_years: 5
+  exit_ev_oe: 13                    # [Inference] slow-growing grocer; now ~17x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
