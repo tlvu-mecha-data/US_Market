@@ -6802,3 +6802,7 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 ## 2026-12-22 — KAI — Watch $141.58 vs $275.55; ~23.5x owner earnings; ~6%/yr; 20c ~10-13c (fails)
 - Biggest risk: price; growth by acquisition; paper and packaging capex cycle
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — VIV — Watch $6.84 vs $12.69 (~4.6%/yr in USD); 20c n/a (pays out)
+- Biggest risk: BRL, tax, controlling owner
+- Write-up: see the company folder (Duet tech lane).
