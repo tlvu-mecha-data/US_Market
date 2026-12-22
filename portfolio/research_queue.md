@@ -961,9 +961,9 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M86 | ~~BKTI~~ | tech_hardware | see industry | Duet | done | Watch, buy $32.07 vs $60.42 (~3%/yr) | 2026-12-22 |
 | M-note2 | — | — | — | Duet | note | Added 2026-12-22 17:45 UTC: next tier down. Left out as losses on Webull TTM: AMCX, TBCH, DDD, TZOO; under ~$0.2B: ESP, TRAK, EGAN; HBB (consumer); KOPN, PAAI (odd figures). | 2026-12-22 |
 | M87 | ~~ECHO~~ | telecom_cable | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
-| M88 | LSCC | semiconductors | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 581.8); LATTICE SEMICONDUCTOR CORP, $26.20B | 2026-12-22 |
+| M88 | ~~LSCC~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value, business changing shape | 2026-12-22 |
 | M89 | IONQ | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 49.8); IonQ, Inc., $15.50B | 2026-12-22 |
-| M90 | SITM | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 508.4); SITIME Corp, $14.63B | 2026-12-22 |
+| M90 | SITM | semiconductors | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 508.4); SITIME Corp, $14.63B | 2026-12-22 |
 | M91 | ZETA | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 256.9); Zeta Global Holdings Corp., $9.80B | 2026-12-22 |
 | M92 | VIAV | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 145.3); VIAVI SOLUTIONS INC., $8.32B | 2026-12-22 |
 | M93 | NXST | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); NEXSTAR MEDIA GROUP, INC., $6.41B | 2026-12-22 |
