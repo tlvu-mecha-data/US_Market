@@ -3395,3 +3395,9 @@ Format:
 ## 2026-12-22 — CDNS — Watch, buy price $106.58
 - Biggest risk: Price; China export limits
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — HIMS (Hims & Hers) — Too hard (Duet)
+
+- Decision: Too hard. Price $13.50 (2026-12-21).
+- Why: growth came largely from compounded GLP-1 drugs now under FDA action and a Novo Nordisk lawsuit (Feb 2026); losses every
+  quarter of 2026. Earnings five years out can't be estimated.
+- Review on: two years of profit from clearly legal products.
