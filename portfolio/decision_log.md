@@ -8981,3 +8981,7 @@ Delek US (oil refiner in Texas, Arkansas, Louisiana; consolidates Delek Logistic
 
 ## 2026-12-22 — ARIS — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 ARIS is now Aris Mining Corp (Vancouver; Segovia and Marmato gold mines in Colombia, Toroparu project in Guyana, Soto Norte project), not Aris Water Solutions. Too hard, as for the other gold miners: profit follows the gold price (net income $186M 2021, ~$0-25M 2022-24, $78M 2025, Webull); shares 61m (2020) to 207m (Q3 2026) from deals and new stock; Colombian mining, tax and security risk. Price $13.51 (Dec 21 close), ~$2.8B.
+## 2026-12-22 — NMRK (Newmark) — Watch, buy price $4.03 (Duet)
+- Price $10.57 (Webull 2026-12-22). Cyclical broker; EV ~18x owner earnings. Expected ~3%/yr.
+- Main risk: a long freeze in commercial property deals if rates stay high.
+- Write-up: industries/real_estate/NMRK/.
