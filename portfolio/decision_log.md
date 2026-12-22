@@ -6321,3 +6321,7 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — ERIC — Watch $8.23 vs $10.49 (~12%/yr); 20c n/a (paid out more than earned)
 - Biggest risk: 5G spend cuts, governance
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CCSI (Consensus Cloud Solutions) — Watch, buy price $8.49 (Duet)
+- Price $35.59 (Webull 2026-12-22). Owner earnings ~$110M; EV ~$1.14B (~10x); $550M debt. Expected ~3%/yr.
+- ~40% margins, flat-to-shrinking fax revenue. Main risk: faster fax decline while debt must be refinanced.
+- Write-up: industries/software/CCSI/.

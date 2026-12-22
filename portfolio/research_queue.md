@@ -937,8 +937,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M76 | ~~UPWK~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.11 vs $7.19 (~11%/yr) | 2026-12-22 |
 | M77 | ~~MITK~~ | tech_hardware | see industry | Duet | done | Watch, buy $7.41 vs $17.57 (~-3%/yr) | 2026-12-22 |
 | M78 | ~~YEXT~~ | it_services | see industry | Duet | done | Too hard: flat revenue, GAAP-profitable only since FY2026 (~10% margin) | 2026-12-22 |
-| M79 | CCSI | software | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Consensus Cloud Solutions, Inc., $0.63B | 2026-12-22 |
-| M80 | SCHL | media_entertainment | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; SCHOLASTIC CORP, $0.63B | 2026-12-22 |
+| M79 | ~~CCSI~~ | software | see industry | Duet | done | Watch, buy $8.49 vs $35.59 (~3%/yr, debt) | 2026-12-22 |
+| M80 | SCHL | media_entertainment | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; SCHOLASTIC CORP, $0.63B | 2026-12-22 |
 | M81 | NRDS | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; NERDWALLET, INC., $0.52B | 2026-12-22 |
 | M82 | IIIV | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; i3 Verticals, Inc., $0.51B | 2026-12-22 |
 | M-note | — | — | — | Duet | note | Added 2026-12-22 16:30 UTC: profitable small caps ~$0.5-2.5B (Webull). Left to other lanes by sector: DOCS, HSTM, GDRX (health care), SN (consumer), DLX, EBF, LYTS (industrials). Left out as losses on Webull TTM: GTM, AIOT, SSTK, BYRN, ANGI, UNIT. | 2026-12-22 |

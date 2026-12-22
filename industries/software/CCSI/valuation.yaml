@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CCSI"
+name: "Consensus Cloud Solutions, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # online fax (eFax) for small users and health-care document exchange for hospitals; small-user fax
+                           # base shrinking; $550M of debt
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Spun off from Ziff Davis (then J2 Global) in Oct 2021 with ~$800M of debt, since cut to ~$550M. Very high ~40% GAAP operating margin. Capitalized software and equipment spending assumed about equal to depreciation [Inference]. Equity is only $48M because of the spin-off debt."
+
+market:
+  price: 35.59             # Webull intraday 2026-12-22 (52-week range $20.78-$45.68)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 19.06  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 549.6
+  lease_liabilities: 0
+  cash: 106.7
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 352.7, net_income: 109.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 14.2, other_adjustments: 0}
+  - {year: 2022, revenue: 362.4, net_income: 72.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 51.4, other_adjustments: 0}
+  - {year: 2023, revenue: 362.6, net_income: 77.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 46.5, other_adjustments: 0}
+  - {year: 2024, revenue: 350.4, net_income: 89.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 38.0, other_adjustments: 0}
+  - {year: 2025, revenue: 349.7, net_income: 84.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 32.1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 110 # UNLEVERED. TTM GAAP operating profit ~$145M (~40% of ~$358M) x (1 - 24% tax) = ~$110M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: -0.01              # [Inference] revenue ~flat 2021-2026; corporate/health-care growth offsets shrinking small-user fax
+  growth_6_10: -0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # debt paydown and buybacks
+  holding_years: 5
+  exit_ev_oe: 8                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
