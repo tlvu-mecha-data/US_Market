@@ -6619,3 +6619,6 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 - Why: ROE ~14%; 2x book.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+## 2026-12-22 — CHT — Watch $14.84 vs $52.71; ~33x owner earnings; 20c n/a (pays out all)
+- Biggest risk: price; government owner; Taiwan
+- Write-up: see the company folder (Duet tech lane).

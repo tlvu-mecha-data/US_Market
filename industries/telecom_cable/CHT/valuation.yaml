@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CHT"
+name: "Chunghwa Telecom Co., Ltd."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in TWD, converted at ~31.35 TWD per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); ADR close 2026-12-21 (1 ADS = 10 shares; ~776m ADS)"
+notes: "Revenue (TWD bn) 2021-25: 210.5, 216.7, 223.2, 230.0, 236.1; net income 35.8, 36.5, 36.9, 37.2, 38.7; net margin 16-17%; ROE 9-10%; pays out ~100% (dividend TWD 5.20 per share 2025). 2025: operating cash 77.4, capex 27.8, D&A 40.2. Sep 2026 (TWD bn): cash and short investments 51.7, debt 39.1 incl leases, minority 16.2, equity 394.3. ADR 52-week range $37.83-52.83."
+
+market:
+  price: 52.71
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 776
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from TWD at 31.35"
+  short_term_debt: 586
+  long_term_debt: 445
+  lease_liabilities: 217
+  cash: 1039
+  short_term_investments: 610
+  operating_cash_needed: 300
+  minority_interest: 515
+  non_operating_assets: 616
+
+history:
+  - {year: 2021, revenue: 6714, net_income: 1140, dividends: 1066, buybacks_net: 0, equity_end: 12099, d_and_a: 1225, capex: 1135, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 6913, net_income: 1164, dividends: 1140, buybacks_net: 0, equity_end: 12158, d_and_a: 1258, capex: 1066, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7120, net_income: 1178, dividends: 1163, buybacks_net: 0, equity_end: 12194, d_and_a: 1265, capex: 988, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7335, net_income: 1187, dividends: 1177, buybacks_net: 0, equity_end: 12278, d_and_a: 1264, capex: 925, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7532, net_income: 1235, dividends: 1237, buybacks_net: 0, equity_end: 12320, d_and_a: 1283, capex: 888, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
