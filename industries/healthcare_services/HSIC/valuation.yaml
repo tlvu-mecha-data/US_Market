@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HSIC"
+name: "Henry Schein"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest dental and office-based medical supply distributor; thin margins, profit flat since 2019, activist-style KKR partnership, steady small deals; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance sheet; Henry Schein Q3 2026 8-K exhibit 99.1 (Nov 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Non-GAAP EPS (excludes acquired-intangible amortization, restructuring, advisory costs): 2025 ~$4.80 [Inference from guide history]; 2026 guide raised to $5.50-5.56, includes ~$0.19 one-time tariff refund [Reference]. Q3 2026: sales $3.47B (+4.0%); dental $1.81B (+5.4%), medical $1.14B (+1.1%), technology +5.2%; GAAP EPS $1.06, non-GAAP $1.56; buybacks $450M YTD at ~$79.50 [Reference]. KKR strategic partnership since Jan 2025 (stake size not in release). Restructuring every year (~$100-130M pre-tax). Redeemable minority interests $1.57B (partly owned units). October 2023 cyberattack."
+
+market:
+  price: 86.10
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 112
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 1142          # notes $1,000M + current long-term debt and leases $142M
+  long_term_debt: 2382
+  lease_liabilities: 300         # [Inference] non-current operating leases, not split out by Webull
+  cash: 184
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 1572
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 9418, net_income: 536, dividends: 0, buybacks_net: 197, equity_end: 2970, d_and_a: 144, capex: 71, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 9986, net_income: 695, dividends: 0, buybacks_net: 164, equity_end: 3050, d_and_a: 185, capex: 76, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 10119, net_income: 404, dividends: 0, buybacks_net: 74, equity_end: 3350, d_and_a: 186, capex: 49, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 12401, net_income: 631, dividends: 0, buybacks_net: 401, equity_end: 3450, d_and_a: 210, capex: 79, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 12647, net_income: 538, dividends: 0, buybacks_net: 483, equity_end: 3500, d_and_a: 212, capex: 96, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 12339, net_income: 416, dividends: 0, buybacks_net: 249, equity_end: 3650, d_and_a: 248, capex: 187, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 12673, net_income: 390, dividends: 0, buybacks_net: 379, equity_end: 3390, d_and_a: 297, capex: 187, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 13184, net_income: 398, dividends: 0, buybacks_net: 598, equity_end: 3310, d_and_a: 311, capex: 191, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 610    # UNLEVERED [Inference]. 2026 non-GAAP EPS ~$5.35 without the tariff refund x ~118m = ~$630M (after minority share);
+                                    # less ~$40M for restructuring that recurs every year, less ~$100M a year of small deals needed just to keep share; plus after-tax interest ~$90M (debt in EV); capex ~ depreciation.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                # no dividend; buybacks
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -5851,3 +5851,9 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
   listed Oct 2024 with Carlyle still selling.
 - Method: EV/owner earnings ~$545M; EV ~$12.0B = ~22x; growth 8%, exit 16x, MOS 30%. Webull FY2022-25 and TTM.
 - Review on: Q4 2026 results (Feb-Mar 2027).
+## 2026-12-22 — HSIC (Henry Schein) — Watch at $6.09 (Duet)
+- Decision: Watch. Buy price $6.09 vs $86.10 (Dec 21 close); ~-2% a year at today's price; intrinsic ~$42.
+- Why: steady dental/medical distributor, but GAAP profit flat since 2019, fails 20c test (-0.8c); EV includes $3.8B debt and leases and $1.6B minority interests.
+- Method: unlevered owner earnings ~$610M, EV/OE 24.6x, growth 5% then 4%, exit 14x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
