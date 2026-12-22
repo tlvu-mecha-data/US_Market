@@ -287,6 +287,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FITB](../industries/banks/FITB/research.md) | banks | neutral | $46.69 | 2026-12-22 | $54.18 | **$27.18** | 71.8% above | 6.3% | 12.3% | 17.1% | P/B 2.12x | 2026-12-22 |
 |  | [ING](../industries/banks/ING/research.md) | banks | neutral | $28.88 | 2026-12-22 | $26.38 | **$16.80** | 71.9% above | 6.5% | 11.3% | 21.4% | P/B 1.45x | 2026-12-22 |
 |  | [BURL](../industries/retail/BURL/research.md) | retail | neutral | $221.60 | 2026-12-21 | $237.79 | **$128.92** | 71.9% above | 8.8% | 51.2% | — | EV/OE 21.0x | 2026-12-22 |
+|  | [CNS](../industries/asset_managers_brokers/CNS/research.md) | asset_managers_brokers | neutral | $62.39 | 2026-12-19 | $52.12 | **$36.30** | 71.9% above | 5.2% | 57.8% | 29.7% | EV/OE 20.0x | 2026-12-22 |
 |  | [CM](../industries/banks/CM/research.md) | banks | neutral | $103.68 | 2026-12-22 | $84.93 | **$60.07** | 72.6% above | 6.6% | 12.9% | 10.6% | P/B 1.93x | 2026-12-22 |
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |

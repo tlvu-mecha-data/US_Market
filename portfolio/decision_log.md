@@ -7418,3 +7418,6 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: debt-free firearms maker that pays out most profit; margins shrinking since 2021; owner earnings ~$38M over the cycle vs EV ~$760M (~20x).
 - Plain-English doc: pending (Claude Docs daily limit).
 Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$10.5B (~$70 Brent, after planned cost cuts). EV $158B incl. hybrids and Castrol proceeds, 15.0x. Exit 10x, MOS 35% (high risk). Intrinsic $34.89. Expected ~2.4%/yr. Q3 2026 underlying RC profit $8.5B at ~$100 Brent; net debt $13.9B. 20-cent test n/a (payouts exceeded income).
+## 2026-12-22 — RGTI — Too hard (ref buy $4.63)
+- Biggest risk: dilution, technology, debt
+- Write-up: see the company folder (Duet tech lane).
