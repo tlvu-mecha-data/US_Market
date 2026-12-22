@@ -32,3 +32,14 @@ P/B tied to ROE: sustainable ROE 13%, keeps 80%, exit P/B 1.2x. Expected return 
 
 ## 6. Decision
 **Watch, buy price $62.59** (price $62.88 is 0% above).
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Q3 2026 earnings release via finviz] EPS $2.45 (Q3), ROTCE 15.5%, book value per common share $68.14,
+  tangible book $62.22. Net charge-offs 0.30% (0.37% in Q2); nonaccruals down 14% to $485M; reserve 118% of nonaccruals;
+  CET1 10.9%. Bought back $92M of stock in Q3.
+- [Reference: finviz analysis] Third straight cut to growth guidance: loan growth now about $4B for 2026 (from $6B at the
+  start of the year), deposit growth $3.5-4B (from $8B); net interest income growth 11-12%.
+- Correction: Webull's book per share ($70.87) includes preferred stock; the model now uses common book of $68.14.
+  **Buy price changed from $62.59 to $60.18**; price $61.98 (Dec 22), about 3% above. ~19% a year at today's price.
+- What could go wrong: more problem loans (repossessed assets rose to $165M, early delinquencies ticked up), mortgage
+  warehouse and deposit swings when rates move, and thin tangible capital (TCE ratio 6.9%).

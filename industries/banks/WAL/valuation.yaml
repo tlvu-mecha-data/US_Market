@@ -1,5 +1,3 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
 ticker: WAL
 name: Western Alliance Bancorporation
 industry: banks
@@ -10,12 +8,13 @@ risk: high
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $9.11 (6.9x), book $70.87/share (0.89x). ROE on start-of-year book 12.3-21.5% every year 2016-25 (~16% average; 12-13% since the 2023 regional-bank scare). EPS $2.50 (2016) to $8.73 (2025).
-  Normal ROE 13%.
+notes: 'TTM EPS $9.11 (6.9x), book $70.87/share (0.89x). ROE on start-of-year book 12.3-21.5% every year 2016-25 (~16% average; 12-13% since the 2023 regional-bank scare). EPS $2.50 (2016) to $8.73 (2025).
+  Normal ROE 13%. Filing check 2026-12-22 (Duet): Q3 2026 release (via finviz) shows common book $68.14 and tangible book $62.22 per share; Webull''s $70.87 includes preferred stock, so common book used.
+  Q3 EPS $2.45 (ROTCE 15.5%), net charge-offs 0.30%, nonaccruals down 14% to $485M; loan and deposit growth guidance cut a third time [Reference: finviz].'
 market:
-  price: 62.88
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 61.98
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
   diluted_shares_m: 110
 history:
 - year: 2016
@@ -79,7 +78,7 @@ history:
   buybacks_net: null
   equity_end: 69.88
 financial:
-  bvps: 70.87
+  bvps: 68.14
   sustainable_roe: 0.13
   retention: 0.8
   terminal_growth: 0.03
