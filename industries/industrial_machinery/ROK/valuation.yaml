@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ROK"
+name: "Rockwell Automation, Inc."
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # factory automation is cyclical (sales fell in FY2024-25); strong brand (Allen-Bradley); equity only $3.5B after buybacks; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end 30 Sep), Q3 FY2026 balance sheet; Rockwell Q4/FY2026 results (8-K Ex. 99, Nov 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "FY2026: sales $8.99B (+8%, organic +8%), segment margin 22.2%, GAAP EPS $12.54, adjusted $13.42 (+27%); FCF $1.70B (113% conversion, incl. $108M tariff refunds); buybacks $1.25B (3.1M shares). Debt $3.28B, cash $0.43B at 30 Sep 2026. FY2027 guide: organic +6-9%, reported +4.5-7.5% (divestitures -1.5%), adjusted EPS $14.50-15.50, GAAP $13.78-14.78. Sensia JV dissolved in FY2026."
+
+market:
+  price: 398.02
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 112
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 711
+  long_term_debt: 2569
+  lease_liabilities: 0
+  cash: 433
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 6330, net_income: 1022, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 6997, net_income: 1356, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 7760, net_income: 929, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9058, net_income: 1382, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 8264, net_income: 948, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8342, net_income: 867, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 8989, net_income: 1405, dividends: , buybacks_net: , equity_end: 3494, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1750  # [Inference] unlevered. FY2027 adjusted EPS midpoint $15.00 x 112M = $1.68B; FY2026 FCF $1.70B incl.
+                                   # ~$0.1B one-off tariff refunds; + ~$0.1B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.20
+  growth_1_5: 0.08                 # [Inference] organic +6-9% guide, buybacks; cyclical
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

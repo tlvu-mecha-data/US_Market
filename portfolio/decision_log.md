@@ -4873,3 +4873,4 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 - Price $64.15 (Webull 2026-12-22). Owner earnings ~$125M unlevered [Inference]; EV ~$3.1B = ~25x. Growth 7%/5%, exit 16x, MOS 30%: intrinsic $48, ~1.5%/yr expected.
 - ROE ~15%; 20-cent test passes (61 cents). Main risk: slowing growth; depends on security dealers.
 - Write-up: `industries/software/ALRM/`.
+Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlevered (FY2027 adjusted EPS $14.50-15.50; FY2026 FCF $1.70B); EV ~$47.7B = 27.3x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~3.6%/yr. 20-cent test fails/borderline. Risks: automation cycle, competition, small equity after buybacks.
