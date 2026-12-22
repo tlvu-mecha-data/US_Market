@@ -5054,3 +5054,4 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Method: unlevered owner earnings ~$1.65B, EV/OE 20.6x, growth 8%/5%, exit 15x, MOS 30%.
 - Review on: Q4 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
+Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unlevered before growth capex (Q3 run-rate net income + after-tax interest); EV ~$86.6B = 25.8x. Growth 7%/4%, exit 14x, MOS 30%. Expected ~-0.6%/yr. 2026 EBITDA at least $6.0B, 2027 dividend +20%. Risks: debt-funded growth, Permian cycle.
