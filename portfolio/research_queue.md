@@ -1878,7 +1878,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-121 | ~~FIBK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.69 (~11.2%/yr at $30.81) | 2026-12-22 |
 | FM-122 | ~~SKWD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $34.49 (~10.5%/yr at $63.29) | 2026-12-22 |
 | FM-123 | ~~PRK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.29 (~8.5%/yr at $155.20) | 2026-12-22 |
-| FM-124 | ~~FFBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.82 (~12.8%/yr at $26.36) | 2026-12-22 |
+| FM-124 | ~~FFBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $19.82 (~12.8%/yr at $26.36 on Dec 22); filing check of Q3 10-Q found no change | 2026-12-22 |
 | FM-125 | ~~AKR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share flat since 2016; ROE under 4%; negative paper buy) | 2026-12-22 |
 | FM-126 | ~~SBCF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.65 (~7.9%/yr at $27.32) | 2026-12-22 |
 | FM-127 | ~~BKU~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.64 (~10.8%/yr at $37.25) | 2026-12-22 |
@@ -1886,7 +1886,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-129 | ~~APAM~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.36 after Q3 filing check (AUM down 8%, growth cut to 2%); price $31.25 on Dec 22 is just below it (~20%/yr) | 2026-12-22 |
 | FM-130 | ~~UE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.36 (~2.0%/yr at $20.00) | 2026-12-22 |
 | FM-131 | ~~FCPT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.35 (~8.5%/yr at $22.65) | 2026-12-22 |
-| FM-132 | ~~PFS~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.12 (~12.4%/yr at $19.08) | 2026-12-22 |
+| FM-132 | ~~PFS~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $14.12 (~12.4%/yr at $19.08 on Dec 22); filing check of Q3 10-Q found no change | 2026-12-22 |
 | FM-133 | ~~CUBI~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $51.24 (~12.6%/yr at $70.55) | 2026-12-22 |
 | FM-134 | ~~BANC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.35 (~10.7%/yr at $14.55) | 2026-12-22 |
 | FM-135 | ~~BOH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.76 (~6.2%/yr at $58.46) | 2026-12-22 |

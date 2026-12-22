@@ -11699,3 +11699,9 @@ OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed d
 - Price $11.58 (Webull 2026-12-22). Second look: PC gaming gear and streaming hardware at ~29.3x owner earnings (was Too hard). Expected ~-10%/yr.
 - Main risk: a weak PC gaming cycle.
 - Write-up: industries/tech_hardware/CRSR/.
+
+## 2026-12-22 — FFBC (First Financial Bancorp) — filing check: Watch, buy $19.82 unchanged (Duet)
+- Q3 2026 10-Q: nine-month EPS +9%; two small bank purchases completed (~6m new shares); unrealized bond losses in book $387m (from $190m); tangible book ~$15.65. Price $26.36 (Webull close 2026-12-22). Write-up: industries/banks/FFBC/.
+
+## 2026-12-22 — PFS (Provident Financial Services) — filing check: Watch, buy $14.12 unchanged (Duet)
+- Q3 2026 10-Q: nine-month EPS +9%; no preferred; provision up on loan growth and specific reserves; tangible book ~$16.16. Price $19.08 (Webull close 2026-12-22). Write-up: industries/banks/PFS/.

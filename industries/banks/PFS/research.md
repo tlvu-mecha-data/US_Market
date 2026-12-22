@@ -6,7 +6,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $18.82 (10% discount rate, normal-cycle ROE 9.0%) |
-| Buy price (USD/share) | **$14.12** (price $19.08 on 2026-12-19; 20%-a-year price $14.12) |
+| Buy price (USD/share) | **$14.12** (price $19.08 on 2026-12-22; 20%-a-year price $14.12) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 9.0% |
 | $ earned per $1 retained (per share, last 5y) | 21.2% — per share 2020-25: EPS $1.39 to $2.23 on ~$4.6 kept; book per share is about where it was in 2019 because the Lakeland deal was paid in shares. DPS approximate. |
