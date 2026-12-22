@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (EUR figures converted at 1.17 USD per EUR, the rate implied by Webull's USD EPS).
+# Price: USD per share. Shares: millions, diluted.
+
+ticker: "NOMD"
+name: "Nomad Foods Limited"
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Debt: about $2.4B of net debt (~4x EBITDA) on a business with flat sales; the price that returns 20% a year is below zero, though intrinsic value ($12.30) is near the price"
+risk: high                 # net debt ~4x EBITDA; sales flat since 2022; restructuring charges every year
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 (EUR), quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, staples group 2). Europe's largest frozen-food company: Birds Eye (UK), iglo (Germany and others), Findus (Italy, Nordics), Goodfella's and others; built by acquisitions since 2015 [Reference]. Revenue EUR 2.52B (2020) to 3.03B (2025), flat since 2023; operating profit before one-off charges EUR 380M, 388M, 424M, 413M, 457M, 404M (2025); last four quarters EUR 386M [Fact, Webull]. One-off charges appear every year (EUR 17-154M) [Fact, Webull]. Debt EUR 2.31B, cash EUR 0.28B (Sep 2026); goodwill and brands EUR 4.56B of EUR 6.44B assets [Fact, Webull]. Buybacks EUR 27-608M a year; dividend since 2024 (~EUR 0.58 a share) [Fact, Webull]."
+
+market:
+  price: 11.65             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 140.3  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), EUR x 1.17"
+  short_term_debt: 39.7
+  long_term_debt: 2666.7
+  lease_liabilities: 0
+  cash: 322.5
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 2944, net_income: 263.5, dividends: 0, buybacks_net: 711.4, equity_end: 2487, d_and_a: 79.1, capex: 68.7, sbc: , interest_expense: 76.1, other_adjustments: 19.4}
+  - {year: 2021, revenue: 3050, net_income: 211.8, dividends: 0, buybacks_net: 90.8, equity_end: 2690, d_and_a: 83.8, capex: 92.7, sbc: , interest_expense: 91.0, other_adjustments: 84.0}
+  - {year: 2022, revenue: 3439, net_income: 292.3, dividends: 0, buybacks_net: 31.4, equity_end: 3049, d_and_a: 103.7, capex: 92.5, sbc: , interest_expense: 60.4, other_adjustments: 57.0}
+  - {year: 2023, revenue: 3562, net_income: 225.5, dividends: 0, buybacks_net: 200.0, equity_end: 3033, d_and_a: 111.2, capex: 96.4, sbc: , interest_expense: 112.0, other_adjustments: 64.9}
+  - {year: 2024, revenue: 3627, net_income: 265.7, dividends: 104.4, buybacks_net: 138.9, equity_end: 3115, d_and_a: 113.4, capex: 94.0, sbc: , interest_expense: 145.7, other_adjustments: 57.8}
+  - {year: 2025, revenue: 3548, net_income: 159.9, dividends: 106.8, buybacks_net: 228.9, equity_end: 2921, d_and_a: 128.0, capex: 91.8, sbc: , interest_expense: 115.7, other_adjustments: 180.5}
+
+assumptions:
+  normalized_owner_earnings: 360   # UNLEVERED [Inference]. Operating profit before one-offs ~EUR 400M less ~EUR 30M a year of
+                                   # charges that keep recurring = EUR 370M x 0.80 after tax = EUR 296M, plus D&A above capex
+                                   # ~EUR 25M = ~EUR 320M = ~$375M; trimmed to $360M for flat sales.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.01
+  growth_6_10: 0.015
+  terminal_growth: 0.015
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

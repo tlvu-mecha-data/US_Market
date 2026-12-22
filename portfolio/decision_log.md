@@ -9160,3 +9160,9 @@ CDRE (Cadre Holdings, Safariland body armor, holsters, bomb disposal gear). Buy 
 - Price $58.53 (Webull 2026-12-22). Apartment REIT, ~18x owner earnings; strategic review ended with asset sales, not a buyout. Expected ~4%/yr.
 - Main risk: rents stalling while costs rise.
 - Write-up: industries/real_estate/CSR/.
+
+## 2026-12-22 — NOMD: Too hard
+
+- Decision: **Too hard** (debt). Price $11.65 (Dec 21 close). Intrinsic $12.30; 20%-a-year price below zero.
+- Why: ~4x EBITDA of net debt, flat sales, restructuring charges every year.
+- Plain-English doc: pending (Claude Docs daily limit).
