@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VSXY"
+name: "Victoria's Secret & Co."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # fashion/brand turnaround after years of decline; profit fell from $646M (FY2021) to ~$160M (FY2024-25);
+                           # 2026 helped by tariff refunds; debt ~$1.0B; ~1,460 stores; Adore Me being wound down
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025 (fiscal years end ~31 Jan of the next year) and quarters to Q3 FY2026 (31 Oct 2026); Victoria's Secret Q3 2026 release (SEC 8-K, 3 Dec 2026): comps, adjusted operating income, FY2026 guide, tariff refunds; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). FY2026 guide: sales $7.20-7.24B, adjusted operating income $566-587M, adjusted EPS $4.55-4.70; GAAP includes $142M pre-tax IEEPA tariff refunds YTD and a coming $115-130M Adore Me tax benefit. Q3 comps +10%."
+
+market:
+  price: 77.94             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 83     # Q2 FY2026 diluted 84M; Q3 81M (loss quarter); 79.9M total shares Dec 2026
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 4
+  long_term_debt: 1000
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 274                # seasonal low before the holiday quarter (FY2025 year-end cash $518M)
+  short_term_investments: 0
+  operating_cash_needed: 200   # [Inference]
+  minority_interest: 60
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 5413, net_income: -72, dividends: 0, buybacks_net: 0, equity_end: 891, d_and_a: 326, capex: 127, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2021, revenue: 6785, net_income: 646, dividends: 0, buybacks_net: 245, equity_end: 257, d_and_a: 303, capex: 169, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2022, revenue: 6344, net_income: 348, dividends: 0, buybacks_net: 245, equity_end: 383, d_and_a: 274, capex: 164, sbc: , interest_expense: 60, other_adjustments: 0}
+  - {year: 2023, revenue: 6182, net_income: 109, dividends: 0, buybacks_net: 122, equity_end: 417, d_and_a: 284, capex: 256, sbc: , interest_expense: 94, other_adjustments: 0}
+  - {year: 2024, revenue: 6230, net_income: 165, dividends: 0, buybacks_net: -5, equity_end: 640, d_and_a: 258, capex: 178, sbc: , interest_expense: 81, other_adjustments: 0}
+  - {year: 2025, revenue: 6553, net_income: 161, dividends: 0, buybacks_net: -4, equity_end: 856, d_and_a: 238, capex: 187, sbc: , interest_expense: 70, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 350   # UNLEVERED. Adjusted operating income: FY2026 guide ~$577M (strong year, +10% comps); FY2022-25 ~$300-480M.
+                                   # Normal taken at ~$480M x (1 - 25% tax) = ~$360M, less ~$10-20M for the minority partner. Capex (~$190M)
+                                   # is below D&A (~$240M), so no extra deduction.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] international growing ~20%, North America stores recovering
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50               # no dividend; buybacks paused since 2023, debt paydown
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

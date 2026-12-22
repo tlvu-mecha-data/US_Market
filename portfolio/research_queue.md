@@ -1070,8 +1070,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-15 | ~~CROX~~ | apparel_luxury | neutral | Duet | done | Done 2026-12-22: Watch, buy price $93.37 (price $144.07, ~54% above, ~10%/yr); fad risk, HEYDUDE write-down | 2026-12-22 |
 | CDS-16 | ~~CAVA~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.97 (price $54.99, ~162% above, ~-3%/yr); ~77x owner earnings | 2026-12-22 |
 | CDS-17 | ~~LAD~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $136.58 (price $292.71, ~114% above, ~10.7%/yr); debt 3.07x EBITDA, fails 20c | 2026-12-22 |
-| CDS-18 | VSXY | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Victoria's Secret & Co. | 2026-12-22 |
-| CDS-19 | URBN | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: URBAN OUTFITTERS INC | 2026-12-22 |
+| CDS-18 | ~~VSXY~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.76 (price $77.94, ~4x, ~-6%/yr); turnaround priced in | 2026-12-22 |
+| CDS-19 | URBN | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: URBAN OUTFITTERS INC | 2026-12-22 |
 | CDS-20 | OLLI | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Ollie's Bargain Outlet Holdings, Inc. | 2026-12-22 |
 | CDS-21 | AN | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: AUTONATION, INC. | 2026-12-22 |
 | CDS-22 | WH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: WYNDHAM HOTELS & RESORTS, INC. | 2026-12-22 |

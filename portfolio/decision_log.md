@@ -4339,3 +4339,13 @@ Format:
 - Why: Sun Belt apartments, 17.4x EV/OE, conservative debt; rents held back by record new supply (now falling).
 - Method: EV/owner earnings ~$1.13B before interest, growth 3.5%, 90% paid out, exit 17x, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — VSXY (Victoria's Secret) — Watch at $17.76 (Duet)
+
+- Decision: Watch. Buy price $17.76 (20%-a-year price with an 11x exit; intrinsic $46.56 less 40% is $27.94). Price $77.94 (2026-12-21),
+  ~339% above; ~-6%/yr expected on normal earnings.
+- Why: turnaround working (Q3 comps +10%, FY2026 adjusted EPS guide $4.55-4.70), but profit fell from $646M (FY2021) to ~$160M before
+  2026; 2026 GAAP helped by $142M tariff refunds; price ~21x normal owner earnings. Retained test fails (EPS $7.18 -> $1.93).
+- Method: EV/owner earnings ~$350M unlevered (normal adjusted operating income ~$480M); EV $7.5B; growth 4%/2%, exit 11x, MOS 40%.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
