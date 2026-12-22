@@ -6917,3 +6917,7 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Decision: Too hard (rule 8, cannot normalise a cyclical). Price $15.68, ~$44.5B market value.
 - Why: pre-tax profit swung from $9.5B (2020) to losses (2023, 2025); bought Redfin and Mr. Cooper in 2025, so normal earnings are unknown; 2022-25 average pre-tax ~$0.2B.
 - Review when: two full years of combined results with servicing profit through a slow mortgage year.
+
+## 2026-12-22 — VREX — Too hard (Duet)
+- Price $18.23 (Webull 2026-12-22). GAAP EPS $0.09 TTM, P/E ~211.
+- Revisit: GAAP operating margin above ~8% for a full year.

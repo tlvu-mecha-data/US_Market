@@ -1021,7 +1021,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M124 | CARS | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.6); Cars.com Inc., $0.88B | 2026-12-22 |
 | M125 | IBEX | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); IBEX Ltd, $0.83B | 2026-12-22 |
 | M126 | GTN | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.3); GRAY MEDIA, INC, $0.81B | 2026-12-22 |
-| M127 | VREX | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 211.0); Varex Imaging Corp, $0.77B | 2026-12-22 |
+| M127 | ~~VREX~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M128 | MCS | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 30.8); MARCUS CORP, $0.77B | 2026-12-22 |
 | M129 | OOMA | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.8); OOMA INC, $0.71B | 2026-12-22 |
 | M130 | LZ | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 35.2); LEGALZOOM.COM, INC., $0.68B | 2026-12-22 |
@@ -1032,7 +1032,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M135 | FAC | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 17.7); Factorial Energy Inc., $0.47B | 2026-12-22 |
 | M136 | ATNI | telecom_cable | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 2.7); ATN International, Inc., $0.47B | 2026-12-22 |
 | M137 | KE | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.2ONDS); Kimball Electronics, Inc., $0.44B | 2026-12-22 |
-| M138 | CLFD | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 209.2); Clearfield, Inc., $0.37B | 2026-12-22 |
+| M138 | CLFD | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 209.2); Clearfield, Inc., $0.37B | 2026-12-22 |
 | M139 | PMTS | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 20.5); CPI Card Group Inc., $0.33B | 2026-12-22 |
 | M140 | IMMR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.5); IMMERSION CORP, $0.31B | 2026-12-22 |
 | M141 | EGHT | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 36.7); 8X8 INC /DE/, $0.27B | 2026-12-22 |
