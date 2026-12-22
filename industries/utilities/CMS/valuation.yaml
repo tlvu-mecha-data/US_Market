@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CMS"
+name: "CMS Energy Corporation"
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Consumers Energy (Michigan electric and gas) plus NorthStar Clean Energy (non-utility, being restructured with write-downs); Michigan regulators; new shares for capex
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; CMS Energy Q3 2026 results (8-K Ex. 99.1, Oct 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $0.39 (NorthStar impairment and restructuring -$1.08/share), adjusted $1.44 (vs $0.93). 2026 adjusted EPS $3.83-3.90 and 2027 $4.08-4.17 reaffirmed; long-term adjusted EPS growth 6-8%, toward the high end. Capital plan, equity needs and data-center deals not in the release (TODO: call slides). 2021 gain from selling EnerBank."
+
+market:
+  price: 69.10
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 313
+
+history:
+  - {year: 2019, revenue: 6624, net_income: 600, dividends: , buybacks_net: , equity_end: , d_and_a: 989, capex: }
+  - {year: 2020, revenue: 6418, net_income: 662, dividends: , buybacks_net: , equity_end: , d_and_a: 1043, capex: }
+  - {year: 2021, revenue: 7329, net_income: 696, dividends: , buybacks_net: , equity_end: , d_and_a: 1114, capex: }
+  - {year: 2022, revenue: 8596, net_income: 758, dividends: , buybacks_net: , equity_end: , d_and_a: 1126, capex: }
+  - {year: 2023, revenue: 7462, net_income: 836, dividends: , buybacks_net: , equity_end: , d_and_a: 1180, capex: }
+  - {year: 2024, revenue: 7515, net_income: 950, dividends: , buybacks_net: , equity_end: , d_and_a: 1240, capex: }
+  - {year: 2025, revenue: 8539, net_income: 1019, dividends: , buybacks_net: , equity_end: , d_and_a: 1306, capex: }
+
+financial:
+  bvps: 31.01               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.12     # [Inference] 2026 adjusted EPS ~$3.87 / start-2026 BVPS ~$30 = 12.9%; GAAP ~11-12%; trimmed
+  retention: 0.41           # [Fact-based] dividend ~$2.28 vs EPS ~$3.87
+  eps_normalized: 3.87      # [Fact] midpoint of 2026 adjusted guidance $3.83-3.90
+  growth_1_5: 0.07          # [Fact] 2027 guide ~+6.5%; long-term 6-8%, toward the high end
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.9              # [Inference] ~16x year-5 EPS; trades ~2.23x book, ~17.9x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

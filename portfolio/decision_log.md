@@ -5743,3 +5743,5 @@ Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 re
 - Method: EV/owner earnings ~$45M; EV $1.47B = 32.8x; growth 8%/6%, exit 18x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 adjusted EPS $3.83-3.90, 2027 $4.08-4.17, growth 6-8%. Fair P/B 1.46x, intrinsic $45.26, MOS 30%. Expected ~5.0%/yr. 20-cent test passes (~24c). Q3 GAAP hit by NorthStar impairment.

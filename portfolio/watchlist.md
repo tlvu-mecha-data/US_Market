@@ -384,6 +384,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NOC](../industries/aerospace_defense/NOC/research.md) | aerospace_defense | tailwind | $566.83 | 2026-12-21 | $405.25 | **$259.96** | 118.0% above | 4.7% | — | 4.7% | EV/OE 22.7x | 2026-12-22 |
 |  | [STE](../industries/medical_devices/STE/research.md) | medical_devices | tailwind | $248.71 | 2026-12-21 | $198.76 | **$114.06** | 118.1% above | 3.4% | 7.1% | 165.9% | EV/OE 24.6x | 2026-12-22 |
 |  | [DLTR](../industries/retail/DLTR/research.md) | retail | neutral | $145.50 | 2026-12-21 | $145.77 | **$66.72** | 118.1% above | 3.8% | 3.7% | — | EV/OE 19.9x | 2026-12-22 |
+|  | [CMS](../industries/utilities/CMS/research.md) | utilities | tailwind | $69.10 | 2026-12-21 | $45.26 | **$31.68** | 118.1% above | 5.0% | — | 9.1% | P/B 2.23x | 2026-12-22 |
 |  | [TPR](../industries/apparel_luxury/TPR/research.md) | apparel_luxury | neutral | $121.13 | 2026-12-18 | $92.42 | **$55.48** | 118.3% above | 2.8% | 57.5% | — | EV/OE 22.4x | 2026-12-21 |
 |  | [BSX](../industries/medical_devices/BSX/research.md) | medical_devices | tailwind | $45.34 | 2026-12-17 | $43.25 | **$20.76** | 118.5% above | 5.2% | 8.4% | — | EV/OE 18.3x | 2026-12-18 |
 |  | [PAYC](../industries/software/PAYC/research.md) | software | tailwind | $238.79 | 2026-12-17 | $167.55 | **$109.30** | 118.5% above | 0.8% | 31.5% | 40.9% | EV/OE 28.3x | 2026-12-18 |
