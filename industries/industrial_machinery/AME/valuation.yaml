@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AME"
+name: "AMETEK, Inc."
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # serial acquirer: goodwill + intangibles $16.7B of $22.4B assets; growth leans on buying companies at full prices; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (income, cash flow), Q3 2026 balance sheet; AMETEK Q3 2026 results (8-K Ex. 99.1, Nov 3, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $2.22B (+17%), GAAP op. margin 26.3%, adjusted 26.8%; GAAP EPS $1.85, adjusted $2.21 (+17%); op. cash $561M, FCF $527M (124% conversion). 2026 guide raised: sales up mid-teens, adjusted EPS $8.53-8.57 (+15%), GAAP $7.29-7.33. Indicor Instrumentation bought in Q3 2026 (price not in release). Adjusted EPS adds back acquired-intangible amortization (~$0.26/share a quarter after tax)."
+
+market:
+  price: 241.49
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 231
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 640
+  long_term_debt: 6030
+  lease_liabilities: 0
+  cash: 666
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 5159, net_income: 861, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4540, net_income: 872, dividends: 165, buybacks_net: -60, equity_end: , d_and_a: 255, capex: 74, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5547, net_income: 990, dividends: 185, buybacks_net: -46, equity_end: , d_and_a: 292, capex: 111, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 6151, net_income: 1160, dividends: 202, buybacks_net: 283, equity_end: , d_and_a: 319, capex: 139, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6597, net_income: 1313, dividends: 230, buybacks_net: -43, equity_end: , d_and_a: 338, capex: 136, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6941, net_income: 1376, dividends: 259, buybacks_net: 145, equity_end: , d_and_a: 383, capex: 127, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7401, net_income: 1480, dividends: 285, buybacks_net: 398, equity_end: , d_and_a: 423, capex: 130, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2150  # [Inference] unlevered. 2026 adjusted EPS ~$8.55 x 231M = ~$1.98B (adds back deal amortization; FCF
+                                   # runs at or above adjusted profit), + ~$0.17B after-tax interest; small lift from a full year of Indicor.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.08                 # [Inference] mid-single-digit organic plus acquisitions
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

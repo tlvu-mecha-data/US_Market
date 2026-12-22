@@ -4722,3 +4722,5 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 - Price $49.87 (Webull 2026-12-22, near 52-week high). Owner earnings ~$400M unlevered [Inference]; EV ~$6.2B = ~15.4x. Growth 3%/2%, exit 11x, MOS 30%: intrinsic $35, ~3%/yr expected.
 - Main risk: ~$2.5B debt on a business tied to falling cash use.
 - Write-up: `industries/tech_hardware/NATL/`.
+
+Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unlevered (2026 adjusted EPS $8.53-8.57 x 231M + after-tax interest; FCF ~124% of adjusted profit in Q3); EV ~$62.1B = 28.9x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~1.9%/yr. 20-cent test fails on EPS (~10.5c). Risks: serial acquisitions, goodwill.
