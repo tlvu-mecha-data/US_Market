@@ -391,6 +391,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IDXX](../industries/pharma_biotech/IDXX/research.md) | pharma_biotech | neutral | $710.73 | 2026-12-18 | $309.58 | **$232.18** | 206.1% above | -1.3% | 96.3% | 44.2% | EV/OE 47.5x | 2026-12-21 |
 |  | [VRSK](../industries/financial_data_exchanges/VRSK/research.md) | financial_data_exchanges | tailwind | $204.88 | 2026-12-17 | $102.51 | **$66.63** | 207.5% above | 0.5% | 314.1% | — | EV/OE 34.5x | 2026-12-17 |
 |  | [DXPE](../industries/business_services/DXPE/research.md) | business_services | neutral | $164.47 | 2026-12-18 | $115.97 | **$53.45** | 207.7% above | 1.1% | 15.4% | — | EV/OE 23.3x | 2026-12-21 |
+|  | [PEN](../industries/medical_devices/PEN/research.md) | medical_devices | tailwind | $325.60 | 2026-12-21 | $151.07 | **$105.75** | 207.9% above | -3.0% | 5.3% | — | EV/OE 88.9x | 2026-12-22 |
 |  | [AMT](../industries/real_estate/AMT/research.md) | real_estate | neutral | $199.07 | 2026-12-21 | $108.14 | **$64.41** | 209.1% above | 3.6% | 50.5% | 60.2% | EV/OE 23.2x | 2026-12-21 |
 |  | [EQIX](../industries/real_estate/EQIX/research.md) | real_estate | neutral | $1,055.02 | 2026-12-21 | $495.47 | **$341.28** | 209.1% above | 0.2% | 7.2% | 34.0% | EV/OE 33.3x | 2026-12-21 |
 |  | [ULS](../industries/life_science_tools/ULS/research.md) | life_science_tools | neutral | $80.22 | 2026-12-18 | $37.07 | **$25.95** | 209.2% above | -2.1% | 36.6% | — | EV/OE 39.9x | 2026-12-21 |

@@ -3252,3 +3252,11 @@ Format:
 - Thesis: hybrid-cloud software winning VMware customers; cash-rich; GAAP margin rising to ~18%.
 - Biggest risk: ~37x owner earnings after stock pay (~13% of revenue); profitable only since FY2025.
 - Write-up: industries/software/NTNX/research.md (Duet mid/small cap tech lane).
+
+## 2026-12-22 — PEN (Penumbra) — Watch at $105.75 (Duet)
+
+- Decision: Watch. Buy price $105.75 (intrinsic ~$151 less 30%; 20%-a-year price $120.76). Price $325.60; ~−3%/yr.
+- Why: clot-removal leader growing ~19%/yr, no debt; but operating margin ~12%, ROE avg 5%, growth funded partly by new shares;
+  EV/OE ~89x.
+- Method: unlevered OE ~$140m; growth 20%/12%; exit 30x. Webull.
+- Review on: FY2026 results (Feb 2027).

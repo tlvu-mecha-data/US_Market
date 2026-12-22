@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PEN"
+name: "Penumbra, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # clot-removal catheters (stroke, pulmonary embolism, leg veins); rivals (Inari/Stryker, Medtronic, Imperative Care);
+                           # China sales collapsed 2024 (write-down); thin operating margin so far
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21). TODO: D&A, capex and stock pay from the 10-K cash flow"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). No debt, ~$0.55B cash and investments. Stock pay is a real cost and already in operating income."
+
+market:
+  price: 325.60            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 39.6   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025); TODO Q3 2026 balance sheet"
+  short_term_debt: 2
+  long_term_debt: 21       # finance leases
+  lease_liabilities: 0
+  cash: 545                # incl. $358m short-term investments
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 547, net_income: 48, dividends: 0, buybacks_net: 0, equity_end: 486, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 560, net_income: -16, dividends: 0, buybacks_net: 0, equity_end: 641, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 748, net_income: 5, dividends: 0, buybacks_net: 0, equity_end: 954, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 847, net_income: -2, dividends: 0, buybacks_net: 0, equity_end: 999, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1059, net_income: 91, dividends: 0, buybacks_net: 0, equity_end: 1179, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1195, net_income: 14, dividends: 0, buybacks_net: 0, equity_end: 1151, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1404, net_income: 178, dividends: 0, buybacks_net: 0, equity_end: 1428, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 140   # UNLEVERED. TTM op. income $189m x (1 - 24%) = $144m; D&A roughly equal to upkeep capex [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.20                 # [Inference] revenue +15-17%/yr and op. margin rising from ~12% toward 18-20%
+  growth_6_10: 0.12
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.25          # [Inference]
+  holding_years: 5
+  exit_ev_oe: 30                   # [Guess] still a fast grower at year 5
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
