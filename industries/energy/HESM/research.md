@@ -55,3 +55,9 @@ EV/owner earnings on all 206M shares and units: OE ~$830M; growth 2%; exit 10x; 
 [Fact] Q3 2026 results (8-K Ex. 99.1): net income $179.1M, adjusted EBITDA $319.9M, adjusted free cash flow $247.9M; $180M drawn on the revolver; 2026 guide net income $650-675M, adjusted EBITDA $1,225-1,250M, adjusted free cash flow $910-935M. These fit our owner earnings of $830M. Cash, total debt and share counts are not in the release: TODO from the 10-Q. No change.
 
 Result: buy price $12.47 → $12.47 (intrinsic $33.87 → $33.87; return at today's price 7.4% → 7.4%).
+
+## Filing check (2026-12-22, Duet): Q3 2026 10-Q balance sheet
+
+[Fact: 10-Q] Sep 30, 2026: cash $1.0M; debt $3,599.0M ($519.2M current, $3,079.8M noncurrent; $180M drawn on the revolver); 128,350,881 Class A shares and 77,827,485 Class B units (206.2M in all); 2026 buybacks $60.0M. All match the valuation. Lease liabilities not found in what we read. No change.
+
+Result: buy price $12.47 → $12.47 (intrinsic $33.87 → $33.87; return at today's price 7.4% → 7.4%).

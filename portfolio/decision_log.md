@@ -11603,3 +11603,9 @@ CALY (Callaway Golf Company (formerly Topgolf Callaway Brands)). Too hard: Topgo
 - Write-up: industries/tech_hardware/EXTR/.
 ## 2026-12-22 — DCH — Too hard (Duet, mid/small consumer)
 DCH (Dauch Corporation (formerly American Axle & Manufacturing)). Too hard: axle and driveline maker with ~2% operating margin, net losses in 2023 and 2025, interest $108-177M a year, and the large Dowlais purchase adding debt. Not valued. Source: Webull. Details: industries/autos/DCH/.
+
+## 2026-12-22 — VMI — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Valmont: Q3 2026 10-Q read; $139M of lease liabilities now counted as debt, shares 19.4M → 19.2M. Buy price $239.10 → $234.35.
+
+## 2026-12-22 — HESM — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Hess Midstream: Q3 2026 10-Q read; debt, cash and unit counts match; held. Buy price $12.47 → $12.47.

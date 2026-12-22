@@ -995,7 +995,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-045 | ~~WTS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $184.56 (price $349.15, ~4.8%/yr) | 2026-12-22 |
 | IMS-046 | ~~AMTM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.63 (price $25.04, ~9.1%/yr) Filing check 12-22: buy $13.63 → $13.63. | 2026-12-22 |
 | IMS-047 | ~~SSD~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $101.18 (price $181.94, ~4.8%/yr) | 2026-12-22 |
-| IMS-048 | ~~VMI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $227.54 (price $407.67, ~6.8%/yr) Stock pay fix 12-22: buy $227.54 → $239.10. Filing check 12-22: buy $239.10 → $239.10. | 2026-12-22 |
+| IMS-048 | ~~VMI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $227.54 (price $407.67, ~6.8%/yr) Stock pay fix 12-22: buy $227.54 → $239.10. Filing check 12-22: buy $239.10 → $239.10. Filing check 12-22: buy $239.10 → $234.35. | 2026-12-22 |
 | IMS-049 | ~~AM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.01 (price $20.98, ~-2%/yr) | 2026-12-22 |
 | IMS-050 | ~~R~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $96.85 (price $270.63, ~0.7%/yr) | 2026-12-22 |
 | IMS-051 | ~~KEX~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $36.15 (price $125.84, ~-3%/yr) | 2026-12-22 |
@@ -1017,7 +1017,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-067 | ~~ROAD~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $19.57 (price $74.23, ~0.3%/yr) | 2026-12-22 |
 | IMS-068 | ~~CGNX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $18.86 (price $50.24, ~0.8%/yr) | 2026-12-22 |
 | IMS-069 | ~~ORA~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $8.86 (price $91.14, ~-1.7%/yr) | 2026-12-22 |
-| IMS-070 | ~~HESM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.47 (price $30.10, ~7.4%/yr) Filing check 12-22: buy $12.47 → $12.47. | 2026-12-22 |
+| IMS-070 | ~~HESM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.47 (price $30.10, ~7.4%/yr) Filing check 12-22: buy $12.47 → $12.47. Filing check 12-22: buy $12.47 → $12.47. | 2026-12-22 |
 | IMS-071 | ~~AAON~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $47.15 (price $89.34, ~5.7%/yr) | 2026-12-22 |
 | IMS-072 | ~~MIR~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $4.94 (price $20.43, ~-6.5%/yr) | 2026-12-22 |
 | IMS-073 | ~~LSTR~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $81.69 (price $147.28, ~5.8%/yr) | 2026-12-22 |
