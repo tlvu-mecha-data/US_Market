@@ -1353,6 +1353,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CSR](../industries/real_estate/CSR/research.md) | real_estate | neutral | $58.53 | 2026-12-22 | $32.36 | **$11.94** | 390.0% above | 3.6% | — | — | EV/OE 18.1x | 2026-12-22 |
 |  | [OXY](../industries/energy/OXY/research.md) | energy | neutral | $50.98 | 2026-12-21 | $32.30 | **$10.40** | 390.4% above | -2.2% | — | — | EV/OE 17.4x | 2026-12-22 |
 |  | [HAE](../industries/medical_devices/HAE/research.md) | medical_devices | neutral | $134.36 | 2026-12-21 | $68.75 | **$27.36** | 391.1% above | -6.1% | — | 7.3% | EV/OE 34.9x | 2026-12-22 |
+|  | [LFST](../industries/healthcare_services/LFST/research.md) | healthcare_services | tailwind | $15.16 | 2026-12-21 | $6.27 | **$3.09** | 391.2% above | -11.6% | — | — | EV/OE 67.0x | 2026-12-22 |
 |  | [PLTR](../industries/software/PLTR/research.md) | software | tailwind | $207.04 | 2026-12-21 | $70.09 | **$42.05** | 392.3% above | -10.5% | 18.2% | — | EV/OE 177.3x | 2026-12-22 |
 |  | [GLW](../industries/tech_hardware/GLW/research.md) | tech_hardware | neutral | $110.73 | 2026-12-21 | $41.82 | **$22.49** | 392.3% above | -11.0% | 8.6% | — | EV/OE 52.0x | 2026-12-22 |
 |  | [SYY](../industries/business_services/SYY/research.md) | business_services | neutral | $77.07 | 2026-12-21 | $70.02 | **$15.47** | 398.2% above | 5.0% | 101.4% | — | EV/OE 18.8x | 2026-12-22 |
