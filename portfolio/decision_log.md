@@ -9453,3 +9453,5 @@ BGS (B&G Foods, Inc.). Too hard: Net losses 2022-25 on brand write-downs; sales 
 ## 2026-12-22 — AXR — Too hard (Duet)
 - AXR: Too hard. Tiny land developer; earnings come in uneven sales.
 - Revisit: after three years of steady land and home sales.
+## 2026-12-22 — USNA — Watch, buy price $9.61 (Duet, loss-making staples pass)
+USNA (USANA). Buy $9.61 vs $18.24, expected ~0%/yr. No debt, $179M cash; operating profit fell from $170M (FY2021) to about zero over the last four quarters; owner earnings ~$24M, EV ~$260M (11x). Fails the retained earnings test. Source: Webull. Details: industries/food_household/USNA/.
