@@ -7748,3 +7748,8 @@ Watch, buy price $7.92 vs $16.41 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 - Plain-English doc: pending (Claude Docs daily limit).
 
 Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$2.8B (~US$66 WTI). EV US$56B, 19.9x. Exit 10x, MOS 30%. Intrinsic $66.73. Expected ~-3.8%/yr. Q3 2026 record net income C$2.45B; shares down ~38% since 2019. 20-cent test n/a.
+
+## 2026-12-22 — YMM (Full Truck Alliance) — Watch (close to buy), buy price $8.51 (Duet)
+- Price $9.20 (Webull 2026-12-22). Owner earnings ~$578M; EV ~$4.6B (~8x); price ~8% above buy. Expected ~16%/yr.
+- Main risk: Chinese rules or the offshore ownership structure; a slowing Chinese economy.
+- Write-up: industries/software/YMM/.

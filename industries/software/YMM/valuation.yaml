@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from Chinese yuan at ~7.1 per USD [Assumption]). Price: USD per ADS.
+# Shares: millions of ADS (1 ADS = 20 ordinary shares), diluted.
+
+ticker: "YMM"
+name: "Full Truck Alliance Co. Ltd."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # China's largest online freight-matching app for truck drivers and shippers [Reference];
+                           # Chinese company held through an offshore (VIE) structure; Chinese regulators reviewed it in 2021
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet, all in CNY (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue CNY 4.66B (2021) -> 12.49B (2025), ~13.0B TTM; GAAP operating profit TTM ~CNY 5.13B (~39%) with stock pay kept as a cost. Large cash pile: CNY 28.6B cash and short-term investments plus CNY 7.8B long-term investments, no debt. Interest income (~CNY 0.9B a year) left out of owner earnings because the cash is counted separately. Long-term investments counted at 80% as non-operating assets."
+
+market:
+  price: 9.195             # Webull 2026-12-22, per ADS (52-week range $7.31-$11.34)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 1042   # 20,842.5M diluted ordinary shares Q3 2026 / 20
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 4031               # CNY 28,622M cash and short-term investments / 7.1
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 198   # CNY 1,408M / 7.1
+  non_operating_assets: 878  # CNY 7,793M long-term investments / 7.1 x 80%
+
+history:
+  - {year: 2021, revenue: 656, net_income: -515, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 948, net_income: 57, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1188, net_income: 312, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1583, net_income: 432, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1759, net_income: 621, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 578 # UNLEVERED. TTM operating profit ~CNY 5.13B x (1 - 20% tax) = ~CNY 4.10B ≈ $578M; capex small [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.08               # [Inference] revenue +28% a year 2021-2025; slowing; more fees from transaction commissions
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # dividends (~3.7% yield) and buybacks
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess] China discount
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
