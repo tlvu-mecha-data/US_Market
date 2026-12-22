@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PSMT"
+name: "PriceSmart, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # membership warehouse clubs in Central America, the Caribbean and Colombia; currency swings
+                           # (FX losses each year), local politics; new club openings need heavy capex
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (August years) and quarters (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Fiscal year ends August. Capex $211m in FY2026 vs D&A $100m: about half is new clubs and distribution [Inference]. FX and other losses ~$30m/yr sit below operating income and are treated as a real cost."
+
+market:
+  price: 166.99            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 30.24  # FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 (31 Aug 2026)"
+  short_term_debt: 66
+  long_term_debt: 126
+  lease_liabilities: 0
+  cash: 332                # cash $221m + short-term investments $111m
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 3329, net_income: 77, dividends: 21, buybacks_net: 4, equity_end: 832, d_and_a: 61, capex: 100, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2021, revenue: 3620, net_income: 97, dividends: 22, buybacks_net: 6, equity_end: 915, d_and_a: 65, capex: 113, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2022, revenue: 4066, net_income: 103, dividends: 27, buybacks_net: 6, equity_end: 991, d_and_a: 68, capex: 121, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2023, revenue: 4412, net_income: 108, dividends: 29, buybacks_net: 13, equity_end: 1107, d_and_a: 73, capex: 143, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2024, revenue: 4914, net_income: 137, dividends: 66, buybacks_net: 73, equity_end: 1123, d_and_a: 83, capex: 169, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2025, revenue: 5270, net_income: 145, dividends: 39, buybacks_net: 7, equity_end: 1247, d_and_a: 88, capex: 158, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2026, revenue: 5876, net_income: 163, dividends: 43, buybacks_net: 9, equity_end: 1455, d_and_a: 100, capex: 211, sbc: , interest_expense: 12, other_adjustments: 0}
+  # years are fiscal years ending August; interest_expense = interest paid; FY2024 dividends include a special dividend
+
+assumptions:
+  normalized_owner_earnings: 165   # UNLEVERED [Inference]. FY2026 net income $167m + D&A $100m - maintenance capex ~$110m + after-tax
+                                   # interest ~$8m; growth capex (new clubs) left out
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.10                 # [Inference] new clubs, comparable sales growth
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -4127,3 +4127,6 @@ Format:
   Retained test per share ~25c (passes, buyback-aided).
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — PSMT (PriceSmart) — Watch, buy price $73.83 (Duet)
+- Price $166.99 (close 2026-12-21). Unlevered owner earnings ~$165m [Inference], EV/OE ~30x. Intrinsic ~$144. Expected ~1.7%/yr.
+- Fails 20-cent test narrowly (~16c). Main risk: currencies and politics in its small Latin American markets.
