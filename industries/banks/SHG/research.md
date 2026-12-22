@@ -31,3 +31,9 @@ Financial model: book $90.04 per ADR, sustainable ROE 8.5%, normal EPS $7.65, gr
 
 ## 6. Decision
 Watch at $43.46. Cheap at 0.69x book, but returns of 8% mean it should trade below book.
+
+## Filing check (2026-12-22, Duet)
+
+- [Reference] Q3 2026 earnings call (transcript on Webull news): Q3 net income KRW 1,584.6B (down 12.9% on Q2); group ROE 11.9%, return on tangible common equity 13.4%; CET1 13.62%; 2026 buybacks KRW 1.6T (KRW 450B newly approved, part by January 2027); Q3 dividend KRW 740 a share; management aims for ROE of 10-12%.
+- [Inference] The company's 11.9% ROE is well above the 7.7-9.1% we computed from Webull, which suggests Webull's book per share ($90.04) includes hybrid capital bonds or minority interests. Book per share on the company's own basis is still TODO (6-K on the SEC site, blocked here). Our normalised EPS of $7.65 is below the TTM $7.93, so earnings are not overstated; the open question is only which book to use.
+- Result: buy price **$43.46 held** for now; ~10.7% a year at $62.08. Still Watch, flagged as unconfirmed.

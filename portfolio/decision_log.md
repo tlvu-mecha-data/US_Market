@@ -11297,3 +11297,8 @@ SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and s
 
 ## 2026-12-22 — MC (Moelis & Company) — Watch, buy $38.55 (Duet)
 - Price $44.82 (Webull close 2026-12-19). Owner earnings ~$250m for all holders (mid-cycle); no debt; ~84m shares incl. partnership units. EV ~13.9x; ~15.6% a year at today's price. Write-up: industries/asset_managers_brokers/MC/.
+## 2026-12-22 — SHG, CIB — filing check (Duet)
+
+- SHG: buy $43.46 held; reported ROE 11.9% above our 8.5%, book basis still unconfirmed (6-K blocked).
+- CIB: buy $56.70 held; Q3 2026 profit down on higher provisions, our 12% ROE stays conservative.
+

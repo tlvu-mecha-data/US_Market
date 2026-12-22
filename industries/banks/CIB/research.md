@@ -31,3 +31,9 @@ Financial model: book $77.05 per ADR, sustainable ROE 12%, normal EPS $8.00 (bet
 
 ## 6. Decision
 Watch at $56.70. Near book value with a high dividend, but profit fell in 2025 and Colombia is risky.
+
+## Filing check (2026-12-22, Duet)
+
+- [Reference] Q3 2026 results as summarised by Panabee (AI-written summary, may hold errors): net income to shareholders COP 2.08T, down 23.8% on Q2 and 3.0% on Q3 2025; quarterly ROE ~21.8% annualised; provisions COP 1.195T, up 16.8%, from credit cards, inflation-linked mortgages and one-off corporate cases; 30-day past-due ratio ~3.5-3.9%.
+- [Inference] Our 12% sustainable ROE stays well below reported levels, which suits Colombia's political and currency risk. The ADR is a preferred share with the same dividend as the common, so counting all shares in book per share is right. Book on the company's basis is TODO (6-K blocked here).
+- Result: buy price **$56.70 held**; ~10.8% a year at $80.73. Still Watch.
