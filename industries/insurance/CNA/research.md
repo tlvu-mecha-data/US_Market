@@ -31,3 +31,9 @@ Financial model: book $37.80, sustainable ROE 11.5%, normal EPS $4.40, growth 3%
 
 ## 6. Decision
 Watch at $31.25. Steady insurer, fairly priced; Loews (buy $54) gives the same exposure plus other businesses.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results release (Webull news copy): net income $0.72 a share, core income $0.75 (Q3 2025: $1.50); nine-month core $2.77 ($3.76); P&C combined ratio 97.0% (underlying 94.2% vs 91.3%); catastrophe losses $78M; core ROE 6.5% in Q3, 8.0% for nine months; long-term care reserve update cut core income by $137M after tax; book value $37.80 a share ($46.11 excluding unrealized bond losses); $3.44 a share of dividends paid in 2026 (includes the special).
+- [Inference] Underlying underwriting has worsened by about 3 points in a year and long-term care keeps costing money. Normalised EPS cut $4.40 → $4.20 and ROE 11.5% → 11%.
+- Result: buy price $31.25 → **$30.63**; ~9.7% a year at $46.11. Still Watch.
