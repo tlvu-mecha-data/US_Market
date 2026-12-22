@@ -7470,3 +7470,10 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 21 close). Unlevered owner earnings ~US$8.0B. EV US$192B incl. preferreds, 24.0x. Exit 15x, MOS 30%. Intrinsic $23.54. Expected ~0%/yr. Debt/EBITDA 5.1x; dividend exceeds EPS; 20-cent test n/a.
 ## 2026-12-22 — ARLP — Too hard (unpredictable): coal miner, loss in 2020, profit swings, shrinking long-run demand
 - No deep dive (Duet mid/small cap lane).
+
+## 2026-12-22 — KSPI (Kaspi.kz JSC (ADR)) — Watch at $95.33 (Duet)
+
+- Decision: Watch. Buy price $95.33. Price $87.87; ~22.2/yr expected.
+- Why: Below buy price ($87.87 vs $95.33), ~22% a year; Kazakhstan and short-report risk.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).

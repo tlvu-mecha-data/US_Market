@@ -1481,6 +1481,6 @@ Murphy's standing plan (keep studying every company not done yet). Foreign and U
 | 85-5 | ~~AEG~~ | insurance | neutral | Duet | done | US-listed life insurer (Transamerica). | 2026-12-22 |
 | 85-6 | ~~BSAC~~ | banks | neutral | Duet | done | Large Chilean bank, US-listed. | 2026-12-22 |
 | 85-7 | ~~BEKE~~ | real_estate | neutral | Duet | done | Too hard: China housing cycle | 2026-12-22 |
-| 85-8 | KSPI | banks | neutral | Duet | in progress | US-listed, no deep dive yet: Kaspi.kz (Kazakhstan payments, marketplace and bank), $16.7B | 2026-12-22 |
-| 85-9 | XP | asset_managers_brokers | neutral | Duet | open | US-listed, no deep dive yet: XP Inc. (Brazil broker and investment platform), $8.3B | 2026-12-22 |
+| 85-8 | ~~KSPI~~ | banks | neutral | Duet | done | Large Kazakh payments and banking platform, Nasdaq-listed. | 2026-12-22 |
+| 85-9 | XP | asset_managers_brokers | neutral | Duet | in progress | US-listed, no deep dive yet: XP Inc. (Brazil broker and investment platform), $8.3B | 2026-12-22 |
 | 85-10 | GGAL | banks | neutral | Duet | open | US-listed, no deep dive yet: Grupo Financiero Galicia (Argentina), $5.2B | 2026-12-22 |

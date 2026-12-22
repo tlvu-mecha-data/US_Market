@@ -1,0 +1,33 @@
+# KSPI — Kaspi.kz JSC (ADR)
+
+| | |
+|---|---|
+| Industry | banks |
+| Updated | 2026-12-22 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $187.11 (10% discount rate) |
+| Buy price (USD/share) | **$95.33** (price $87.87 on 2026-12-22) |
+| Risk / margin of safety | high, 40 |
+| ROE on start-of-year equity | ROE (Webull, KZT): 2020 76%, 2021 96%, 2022 88%, 2023 87%, 2024 78%, 2025 51% (book jumped in 2025). Exceptional returns for a lender, because most profit comes from payments and its marketplace. |
+| $ earned per $1 retained | Passes: 2020-2025 EPS rose KZT 4,245 per ADR on about KZT 16,400 kept by this measure, about 26 cents per tenge, while also paying large dividends [Inference]. |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet large non-S&P 500 lane). Sources: Webull annual financial indicators FY2020-25 (KZT per ADR) and Dec 22, 2026 snapshot (USD); intellinews and D&O Diary on the short report and lawsuit. 20-F not read: SEC site blocked; TODO: lawsuit status and Hepsiburada effect on book.. Peers: NU ($6.88), BBD ($2.59), ITUB ($5.30)..
+
+## 1. Business
+Kazakhstan's 'super app': payments (most Kazakhs pay through Kaspi), an online marketplace, travel and government services, and consumer lending and deposits through Kaspi Bank. Bought control of Hepsiburada (Turkish e-commerce) in 2025 [Reference].
+
+## 2. Moat
+Network effect: buyers and merchants both use Kaspi, so rivals struggle; very low cost of deposits and data on almost every adult in the country [Inference].
+
+## 3. Management and red flags
+Founder-managers Mikheil Lomtadze (CEO) and Vyacheslav Kim own large stakes; Kim has sold some shares [Reference]. Pays out most profit as dividends (yield ~8.9%, Webull).
+
+## 4. Cycle and risks
+Kazakhstan politics, tenge and dependence on one small economy; Turkey expansion; a 2024 short-seller report (Culper Research) claimed Kaspi misled investors about Russia links, which Kaspi and Kazakhstan's regulator denied, and a US securities class action followed [Reference: intellinews, D&O Diary]; H1 2026 profit slightly down [Reference: Moscow Times].
+
+## 5. Valuation
+Financial model: book $32.32 per ADR, sustainable ROE 35% (on the larger post-deal book), normal EPS $11.00, growth 8% in dollars, exit P/B 2.5x, margin of safety 40% (high risk). Intrinsic value $187.11, buy price $95.33 vs $87.87; ~22% a year. Expected return at today's price: 22.2 a year.
+
+## 6. Decision
+Watch; price ($87.87) is about 8% below the buy price of $95.33. An outstanding business at about 7x earnings, but this is a country and governance bet: read the 20-F on the Russia claims and the class action before acting.
