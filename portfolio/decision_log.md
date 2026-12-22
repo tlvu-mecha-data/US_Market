@@ -6051,3 +6051,10 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — ICUI (ICU Medical) — Watch at $38.37 (Duet small cap / foreign lane)
 - Price $168.50 (close 2026-12-21); about −4%/yr. Smiths Medical deal still not paying off; EV ~26x owner earnings ~$190m; debt $1.16B. Fails 20c.
+## 2026-12-22 — FWRG (First Watch) — Watch at $5.57 (Duet)
+
+- Decision: Watch. Buy price $5.57 (20%-a-year price; intrinsic $18.63 less 35% is $12.11). Price $14.32 (2026-12-21); ~5.6%/yr expected.
+- Why: revenue doubling with new restaurants; but pretax profit ~$11M TTM, ROE ~3%, debt rising to fund capex.
+- Method: EV/owner earnings ~$65M unlevered (growth capex excluded); EV $1.19B = 18.3x; growth 10%/7%, exit 14x, MOS 35%.
+- Review on: Q4 2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

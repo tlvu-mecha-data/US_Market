@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FWRG"
+name: "First Watch Restaurant Group, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~600 daytime-only breakfast and lunch restaurants, mostly company-owned [Reference]; Advent International is the
+                           # largest holder [Reference]; buying back franchised units
+tailwind: neutral          # brunch demand growing vs. food (egg, coffee) and labour costs [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. IPO Oct 2021. Debt $291M (incl. $15M finance leases); cash $21M. Operating leases (~$700M) treated as rent. Capex $158M in 2025 vs D&A $75M: mostly new restaurants (growth). Net income tiny: ~$20M TTM, helped by tax credits; pretax ~$11M TTM. 2020 left out of the history table (no capex figure fetched)."
+
+market:
+  price: 14.32             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 62.6   # Q3 2026 diluted 62.6M; 61.7M total shares
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 16
+  long_term_debt: 275
+  lease_liabilities: 0
+  cash: 21
+  short_term_investments: 0
+  operating_cash_needed: 21
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 601, net_income: -2, dividends: 0, buybacks_net: -182, equity_end: 504, d_and_a: 32, capex: 36, sbc: , interest_expense: 20, other_adjustments: 2}
+  - {year: 2022, revenue: 730, net_income: 7, dividends: 0, buybacks_net: -1, equity_end: 523, d_and_a: 34, capex: 63, sbc: , interest_expense: 5, other_adjustments: 7}
+  - {year: 2023, revenue: 892, net_income: 25, dividends: 0, buybacks_net: -6, equity_end: 561, d_and_a: 41, capex: 85, sbc: , interest_expense: 8, other_adjustments: 7}
+  - {year: 2024, revenue: 1016, net_income: 19, dividends: 0, buybacks_net: -6, equity_end: 595, d_and_a: 58, capex: 128, sbc: , interest_expense: 13, other_adjustments: 6}
+  - {year: 2025, revenue: 1223, net_income: 19, dividends: 0, buybacks_net: -1, equity_end: 626, d_and_a: 75, capex: 158, sbc: , interest_expense: 17, other_adjustments: 6}
+
+assumptions:
+  normalized_owner_earnings: 65    # UNLEVERED [Inference]. Net income ~$20M + D&A ~$88M - maintenance capex ~$40M (rest builds new restaurants)
+                                   # - stock pay ~$15M + after-tax interest ~$15M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.10                 # [Inference] ~10% more restaurants a year; margins recovering
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.20               # no dividend; cash goes into new restaurants
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
