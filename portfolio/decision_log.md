@@ -4828,3 +4828,4 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 ## 2026-12-22 — PPC (Pilgrim's Pride) — Watch, buy price $5.74 (Duet)
 - Price $29.20 (close 2026-12-21). Mid-cycle owner earnings ~$600m [Inference], EV/OE ~16x. Intrinsic ~$24. Expected ~−1%/yr. High risk, 35% MOS.
 - Fails 20-cent test. Main risk: chicken down-cycle; JBS control.
+Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 ongoing EPS $4.10-4.16, 2027 $4.48-4.62, long-term 6-8+%. Fair P/B 1.11x, intrinsic $44.42, MOS 30%. Expected ~4.9%/yr. 20-cent test fails. Risks: wildfires, dilution, ~$70B capex plan.

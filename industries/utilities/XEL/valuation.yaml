@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "XEL"
+name: "Xcel Energy Inc."
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP, EXC, PEG (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # regulated in 8 states (MN, CO, TX/NM, WI and others); wildfire liability (Marshall Fire CO 2021, Smokehouse Creek TX 2024); heavy new-share issuance to fund a very large capex plan
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Xcel Q3 2026 earnings release (Oct 29, 2026, via Finviz); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP and ongoing EPS $1.52 (vs ongoing $1.24). 2026 ongoing EPS guide narrowed to $4.10-4.16; 2027 initiated $4.48-4.62. Long-term EPS growth 6-8+%, dividend growth 4-6%. Five-year plan reported at ~$70B [Reference: headline]. $2.2B convertible notes priced Nov 2, 2026. Marshall Fire: $287M charge in Q3 2025. Shares 641M vs 520M in 2019."
+
+market:
+  price: 78.22
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 641
+
+history:
+  - {year: 2019, revenue: 11529, net_income: 1372, dividends: , buybacks_net: , equity_end: , d_and_a: 1765, capex: }
+  - {year: 2020, revenue: 11526, net_income: 1473, dividends: , buybacks_net: , equity_end: , d_and_a: 1948, capex: }
+  - {year: 2021, revenue: 13431, net_income: 1597, dividends: , buybacks_net: , equity_end: , d_and_a: 2121, capex: }
+  - {year: 2022, revenue: 15310, net_income: 1736, dividends: , buybacks_net: , equity_end: , d_and_a: 2413, capex: }
+  - {year: 2023, revenue: 14206, net_income: 1771, dividends: , buybacks_net: , equity_end: , d_and_a: 2448, capex: }
+  - {year: 2024, revenue: 13441, net_income: 1936, dividends: , buybacks_net: , equity_end: , d_and_a: 2744, capex: }
+  - {year: 2025, revenue: 14669, net_income: 2018, dividends: , buybacks_net: , equity_end: , d_and_a: 2953, capex: }
+
+financial:
+  bvps: 40.15               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.105    # [Inference] 2026 ongoing EPS ~$4.13 / start-2026 BVPS ~$38.5 = 10.7%; GAAP ~9-10% 2021-25
+  retention: 0.42           # [Fact-based] dividend ~$2.38 vs EPS ~$4.13
+  eps_normalized: 4.13      # [Fact] midpoint of 2026 ongoing guidance $4.10-4.16
+  growth_1_5: 0.07          # [Fact] 2027 guide midpoint +10%; long-term 6-8+%; trimmed for new shares
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.7              # [Inference] ~15-16x year-5 EPS; trades ~1.95x book, ~19x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30
