@@ -1725,6 +1725,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-134 | ~~AOUT~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-135 | ~~CURI~~ | media_entertainment | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-136 | ~~VNCE~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
+| CDS-137 | WOOF | retail | neutral | Duet | to do | Group 9 add-on (added 2026-12-22, coordinator note: US under $1B, profitable, not in queue): Petco (pet supplies and vet care), $0.43B | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
