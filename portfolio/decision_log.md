@@ -7523,3 +7523,9 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — GTN — Too hard (Duet)
 - GTN: Too hard (leverage). $5.8B debt + $0.6B preferred vs ~$0.8B market value.
 - Revisit: Debt and preferred below ~$4B, or two years of steady cash flow paying debt down.
+
+## 2026-12-22 — CSV: Watch at $2.10
+
+- Decision: **Watch**, buy price $2.10 (20%/yr price; intrinsic $32.12, 35% MOS $20.88). Price $32.61 (Dec 21 close), ~5%/yr expected.
+- Why: steady funeral business, but debt ~$530M (~4x EBITDA) takes most of the value; 2026 guidance cut twice on weak cemetery sales.
+- Plain-English doc: pending (Claude Docs daily limit).

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CSV"
+name: "Carriage Services, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # steady funeral demand, but debt ~4x EBITDA and cemetery sales execution problems in 2026
+tailwind: positive         # ageing US population raises deaths over time [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026, price; Q3 2026 results summary (finviz.com news article) [Reference]. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Funeral homes and cemeteries (~170 funeral homes, ~30 cemeteries [Reference]). Q3 2026: revenue $100.3M (-2.4%), adjusted EBITDA $27.7M (from $33.0M), cemetery revenue -7.8%, funeral contracts +2.3%. 2026 guidance cut twice: revenue $415-420M, adjusted EBITDA $125-130M, adjusted EPS $2.90-3.05; year-end leverage 4.0-4.1x [Reference]. ~$137M buyback in 2021 funded with debt. Preneed and perpetual-care trust assets (~$322M long-term investments) are matched by deferred revenue and care-fund liabilities, so not counted as surplus."
+
+market:
+  price: 32.61             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 15.8   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5
+  long_term_debt: 525
+  lease_liabilities: 0
+  cash: 8
+  short_term_investments: 0
+  operating_cash_needed: 5    # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 274, net_income: 15, dividends: 5, buybacks_net: 8, equity_end: 227, d_and_a: 18, capex: 15, sbc: , interest_expense: 26, other_adjustments: 4}
+  - {year: 2020, revenue: 329, net_income: 16, dividends: 6, buybacks_net: -1, equity_end: 241, d_and_a: 19, capex: 15, sbc: , interest_expense: 33, other_adjustments: 21}
+  - {year: 2021, revenue: 376, net_income: 33, dividends: 7, buybacks_net: 137, equity_end: 128, d_and_a: 22, capex: 25, sbc: , interest_expense: 25, other_adjustments: 24}
+  - {year: 2022, revenue: 370, net_income: 41, dividends: 7, buybacks_net: 35, equity_end: 137, d_and_a: 21, capex: 26, sbc: , interest_expense: 26, other_adjustments: -1}
+  - {year: 2023, revenue: 383, net_income: 33, dividends: 7, buybacks_net: -1, equity_end: 173, d_and_a: 23, capex: 18, sbc: , interest_expense: 36, other_adjustments: 1}
+  - {year: 2024, revenue: 404, net_income: 33, dividends: 7, buybacks_net: -3, equity_end: 209, d_and_a: 24, capex: 16, sbc: , interest_expense: 32, other_adjustments: 2}
+  - {year: 2025, revenue: 417, net_income: 52, dividends: 7, buybacks_net: -2, equity_end: 255, d_and_a: 26, capex: 21, sbc: , interest_expense: 28, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 73    # UNLEVERED [Inference]. TTM operating profit ~$93M (2026 adjusted EBITDA guidance $125-130M less D&A ~$26M
+                                   # gives ~$100M) x 0.73 after tax = ~68, + D&A ~$26M - capex ~$21M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03                 # [Inference] deaths rising slowly plus price and small acquisitions
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
