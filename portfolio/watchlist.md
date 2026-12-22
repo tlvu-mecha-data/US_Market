@@ -86,6 +86,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WTFC](../industries/banks/WTFC/research.md) | banks | neutral | $130.65 | 2026-12-19 | $138.91 | **$97.24** | 34.4% above | 13.1% | 11.3% | 20.3% | P/B 1.21x | 2026-12-22 |
 |  | [GL](../industries/insurance/GL/research.md) | insurance | neutral | $140.37 | 2026-12-22 | $182.76 | **$104.05** | 34.9% above | 12.2% | 25.3% | 10.0% | P/B 1.61x | 2026-12-22 |
 |  | [FCNCA](../industries/banks/FCNCA/research.md) | banks | neutral | $1,953.84 | 2026-12-19 | $2,080.55 | **$1,446.53** | 35.1% above | 12.1% | 15.1% | 22.9% | P/B 1.01x | 2026-12-22 |
+|  | [NRDS](../industries/it_services/NRDS/research.md) | it_services | headwind | $8.16 | 2026-12-22 | $10.07 | **$6.04** | 35.1% above | 10.6% | — | — | EV/OE 9.6x | 2026-12-22 |
 |  | [HOMB](../industries/banks/HOMB/research.md) | banks | neutral | $25.44 | 2026-12-19 | $27.61 | **$18.82** | 35.2% above | 12.5% | 11.1% | 20.0% | P/B 1.12x | 2026-12-22 |
 |  | [FAF](../industries/insurance/FAF/research.md) | insurance | neutral | $58.96 | 2026-12-19 | $64.00 | **$43.60** | 35.2% above | 12.3% | 9.9% | -1.2% | P/B 1.12x | 2026-12-22 |
 |  | [NOW](../industries/software/NOW/research.md) | software | tailwind | $78.59 | 2026-12-21 | $95.10 | **$57.90** | 35.7% above | 12.3% | 18.4% | 0.7% | EV/OE 28.3x | 2026-12-22 |
@@ -236,6 +237,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ULTA](../industries/retail/ULTA/research.md) | retail | neutral | $620.21 | 2026-12-17 | $520.59 | **$362.02** | 71.3% above | 7.0% | 59.0% | — | EV/OE 22.0x | 2026-12-18 |
 |  | [SKY](../industries/homebuilders/SKY/research.md) | homebuilders | neutral | $92.28 | 2026-12-21 | $77.66 | **$53.73** | 71.8% above | 4.4% | 26.1% | 11.3% | EV/OE 20.9x | 2026-12-22 |
 |  | [FITB](../industries/banks/FITB/research.md) | banks | neutral | $46.69 | 2026-12-22 | $54.18 | **$27.18** | 71.8% above | 6.3% | 12.3% | 17.1% | P/B 2.12x | 2026-12-22 |
+|  | [ING](../industries/banks/ING/research.md) | banks | neutral | $28.88 | 2026-12-22 | $26.38 | **$16.80** | 71.9% above | 6.5% | 11.3% | 21.4% | P/B 1.45x | 2026-12-22 |
 |  | [BURL](../industries/retail/BURL/research.md) | retail | neutral | $221.60 | 2026-12-21 | $237.79 | **$128.92** | 71.9% above | 8.8% | 51.2% | — | EV/OE 21.0x | 2026-12-22 |
 |  | [CM](../industries/banks/CM/research.md) | banks | neutral | $103.68 | 2026-12-22 | $84.93 | **$60.07** | 72.6% above | 6.6% | 12.9% | 10.6% | P/B 1.93x | 2026-12-22 |
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
@@ -803,6 +805,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TER](../industries/semiconductors/TER/research.md) | semiconductors | tailwind | $255.20 | 2026-12-17 | $126.65 | **$82.32** | 210.0% above | -2.8% | 27.7% | 96.6% | EV/OE 44.8x | 2026-12-18 |
 |  | [THC](../industries/healthcare_services/THC/research.md) | healthcare_services | neutral | $304.07 | 2026-12-21 | $354.99 | **$98.04** | 210.1% above | 6.2% | 718.1% | 22.7% | EV/OE 13.3x | 2026-12-22 |
 |  | [CHH](../industries/restaurants_leisure/CHH/research.md) | restaurants_leisure | neutral | $114.87 | 2026-12-21 | $73.57 | **$37.04** | 210.2% above | 3.5% | 375.1% | — | EV/OE 20.7x | 2026-12-22 |
+|  | [HZN](../industries/utilities/HZN/research.md) | utilities | tailwind | $76.32 | 2026-12-19 | $32.80 | **$24.60** | 210.3% above | 2.8% | 8.0% | 11.9% | P/B 1.48x | 2026-12-22 |
 |  | [FSS](../industries/industrial_machinery/FSS/research.md) | industrial_machinery | tailwind | $121.83 | 2026-12-17 | $68.11 | **$38.99** | 212.5% above | -3.4% | 18.1% | 29.1% | EV/OE 31.5x | 2026-12-18 |
 |  | [GPC](../industries/business_services/GPC/research.md) | business_services | neutral | $116.81 | 2026-12-21 | $71.80 | **$37.21** | 213.9% above | 1.1% | — | — | EV/OE 20.5x | 2026-12-22 |
 |  | [KEYS](../industries/tech_hardware/KEYS/research.md) | tech_hardware | neutral | $330.58 | 2026-12-17 | $150.15 | **$105.10** | 214.5% above | -5.8% | 22.1% | 41.2% | EV/OE 38.3x | 2026-12-18 |
