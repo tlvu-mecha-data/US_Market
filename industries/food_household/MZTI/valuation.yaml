@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MZTI"
+name: "The Marzetti Company"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # formerly Lancaster Colony: Marzetti dressings and dips, New York Bakery garlic bread, Sister Schubert's
+                           # rolls, licensed sauces (Olive Garden, Chick-fil-A) for grocers; dressings and buns for restaurants;
+                           # family-influenced, little debt, 60+ years of dividend raises [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (June years) and quarters to Sep 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). FY2026 operating income includes a $16m one-off gain. FY2026 spent ~$392m on a purchase (Webull 'other investing'; TODO what) funded partly with ~$197m of new debt."
+
+market:
+  price: 108.93            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 27.3   # Sep 2026 quarter diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 10
+  long_term_debt: 187
+  lease_liabilities: 0
+  cash: 18
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1334, net_income: 137, dividends: 76, buybacks_net: 5, equity_end: , d_and_a: 38, capex: 83, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1467, net_income: 142, dividends: 81, buybacks_net: 9, equity_end: , d_and_a: 45, capex: 88, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1676, net_income: 90, dividends: 87, buybacks_net: 8, equity_end: , d_and_a: 46, capex: 132, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1823, net_income: 111, dividends: 92, buybacks_net: 9, equity_end: , d_and_a: 51, capex: 90, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1872, net_income: 159, dividends: 98, buybacks_net: 8, equity_end: , d_and_a: 56, capex: 68, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1909, net_income: 167, dividends: 104, buybacks_net: 8, equity_end: , d_and_a: 62, capex: 58, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1930, net_income: 192, dividends: 109, buybacks_net: 36, equity_end: , d_and_a: 71, capex: 78, sbc: , interest_expense: 2, other_adjustments: 0}
+  # years are fiscal years ending June; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 165   # UNLEVERED [Inference]. FY2026 op. income $239m less $16m one-off = $223m x (1 - 22%) = ~$174m
+                                   # + D&A $71m - capex ~$80m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04                 # [Inference] licensed brands, price, the FY2026 purchase
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.085
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

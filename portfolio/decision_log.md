@@ -4395,3 +4395,7 @@ Format:
 - Method: unlevered combined owner earnings ~$4.2B (estimate), EV/OE 18.8x, growth 6%/5%, exit 15x, MOS 40%.
 - Review on: Q2 FY27 results (early Feb 2027) with first post-deal debt figures.
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — MZTI (Marzetti) — Watch, buy price $53.45 (Duet)
+- Price $108.93 (close 2026-12-21). Unlevered owner earnings ~$165m [Inference], EV/OE ~19x. Intrinsic ~$99.59. Expected ~4%/yr. Low risk, 25% MOS.
+- Fails 20-cent test narrowly (~19c). Main risk: slow growth; grocery price pressure and partner concentration.

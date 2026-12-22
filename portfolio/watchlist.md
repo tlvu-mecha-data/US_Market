@@ -246,6 +246,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [OHI](../industries/real_estate/OHI/research.md) | real_estate | neutral | $48.00 | 2026-12-19 | $40.78 | **$23.65** | 103.0% above | 7.0% | 10.0% | — | EV/OE 16.7x | 2026-12-22 |
 |  | [GGG](../industries/industrial_machinery/GGG/research.md) | industrial_machinery | tailwind | $69.30 | 2026-12-17 | $48.69 | **$34.08** | 103.3% above | 4.0% | 26.1% | 14.3% | EV/OE 23.5x | 2026-12-18 |
 |  | [RMBS](../industries/semiconductors/RMBS/research.md) | semiconductors | tailwind | $96.78 | 2026-12-22 | $67.97 | **$47.58** | 103.4% above | 3.2% | 16.2% | — | EV/OE 37.2x | 2026-12-22 |
+|  | [MZTI](../industries/food_household/MZTI/research.md) | food_household | neutral | $108.93 | 2026-12-21 | $99.59 | **$53.45** | 103.8% above | 4.1% | — | 30.3% | EV/OE 19.2x | 2026-12-22 |
 |  | [WINA](../industries/retail/WINA/research.md) | retail | neutral | $245.41 | 2026-12-17 | $171.99 | **$120.39** | 103.8% above | 6.9% | 239.6% | — | EV/OE 23.0x | 2026-12-18 |
 |  | [CAMT](../industries/semiconductors/CAMT/research.md) | semiconductors | tailwind | $92.46 | 2026-12-18 | $75.55 | **$45.33** | 104.0% above | 4.2% | 25.3% | 35.2% | EV/OE 30.2x | 2026-12-18 |
 |  | [BR](../industries/financial_data_exchanges/BR/research.md) | financial_data_exchanges | tailwind | $190.98 | 2026-12-17 | $138.67 | **$93.62** | 104.0% above | 5.5% | 35.0% | 48.7% | EV/OE 22.9x | 2026-12-17 |
