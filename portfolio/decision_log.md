@@ -8302,3 +8302,7 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 ## 2026-12-22 — OMAB — Watch $56.07 vs $98.70 (ADS); ~19x owner earnings; ~9%/yr; profit up every year since 2020
 - Biggest risk: regulated fees and concession end; required airport building
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+## 2026-12-22 — GRVY (Gravity) — Watch (close to buy price), buy price $68.99 (Duet)
+- Price $72.98 (Webull 2026-12-22). Owner earnings ~$45M (normalized); EV ~$0.11B (~2.4x); checked against Q3 2026 release. Expected ~33%/yr.
+- Main risk: profits swing with each Ragnarok launch, and the controlling owner decides how much cash is paid out.
+- Write-up: industries/it_services/GRVY/.

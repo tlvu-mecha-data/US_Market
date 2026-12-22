@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (KRW converted at 1,430 per USD, the rate implied by Webull's USD book value per share).
+# Price: USD per ADS (1 ADS = 1 common share). Shares: millions.
+
+ticker: "GRVY"
+name: "Gravity Co., Ltd."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Korean game publisher living off one franchise (Ragnarok Online) in PC and mobile versions;
+                           # hit-driven; ~59% owned by Japan's GungHo Online [Reference]; thinly traded
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025 (KRW), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue KRW464B (2022), 726B (2023 peak), 501B (2024), 561B (2025), ~634B TTM; operating profit KRW105B, 160B, 85B, 77B, ~99B TTM. Cash and short-term investments KRW623B (~$435M), no debt. Paid a ~KRW4,958 (~$3.47) dividend in Q2 2026."
+
+market:
+  price: 72.98             # Webull 2026-12-22 (last trade; thin volume)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 6.9489
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 435.5              # KRW622.7B / 1,430
+  short_term_investments: 0
+  operating_cash_needed: 35
+  minority_interest: 0.3
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 324.2, net_income: 58.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 507.4, net_income: 92.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 350.2, net_income: 59.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 392.0, net_income: 47.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45  # UNLEVERED. Average operating profit 2022-TTM ~KRW105B; use KRW85B (below average,
+                                 # because results swing with game launches) ≈ $59M × (1 − 24% tax) ≈ $45M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.0                # [Inference] one ageing franchise
+  growth_6_10: -0.02
+  terminal_growth: -0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 5                  # [Guess] hit-driven, controlled
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
