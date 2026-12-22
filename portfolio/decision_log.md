@@ -6787,3 +6787,11 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — DEO (Diageo) — Watch at $35.37 (Duet foreign lane)
 - Price $96.66; ~16x owner earnings ~$4.3bn; profit falling, dividend cut; net debt ~$20bn. ~3%/yr.
+
+
+## 2026-12-22 — TNL (Travel + Leisure): Too hard
+
+- Decision: **Too hard** (hidden leverage). Price $78.58 (Dec 21 close).
+- Why: timeshare seller that lends to buyers; $6.07B debt with company vs loan-backed split not available in the data read; equity about -$1.0B; profit depends on loan losses. All-debt EV method gives no buy price; equity cash-flow view ~10%/yr.
+- Would look again: 10-K showing modest company debt after netting the customer loans.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
