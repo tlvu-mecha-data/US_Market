@@ -10590,3 +10590,6 @@ Checked against the latest results release. Buy price $6.48 → $6.48.
 ## 2026-12-22 — TRS, SNA, SAIA, ODFL, AOS, DOV, GNRC, LHX, FTV, TXT, HAL, SRE, EXC, AEP, DUK, TDG, EMN, NGG, WEC — buy prices held (Duet, industrials/materials/energy/utilities quality check)
 These write-ups were already built from the latest company results filings, and their owner earnings start from cash flow or adjusted figures, so stock pay is not counted twice. PBR and PKX are still to be checked against their own filings (TODO).
 
+## 2026-12-22 — $1-8B gap names: 6 Watch, 3 too hard (Duet)
+- ALH Watch $7.09 ($27.10), MDA Watch $6.70 ($33.59), ECG Watch $53.22 ($92.64, ~7.4%), DCO Watch $42.27 ($153.85), TTAM Watch $4.75 ($9.83, ~6.7%), MBC Watch $2.45 ($5.43, ~11%, high risk).
+- Too hard: ELPC (data out of date), NSP (profit collapsed), GOLD (bullion dealer).

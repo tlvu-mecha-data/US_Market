@@ -2260,22 +2260,22 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| IMS-405 | ELPC | utilities | neutral | Duet | in progress | Webull sector screen $1-8B, no verdict yet; Companhia Paranaense de Energia (Copel), $7.88B | 2026-12-22 |
+| IMS-405 | ~~ELPC~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: Webull figures end at Q3 2025 and are in reais; can not set a reliable value; no deep dive | 2026-12-22 |
 | IMS-406 | ~~MBGL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 years of figures; no deep dive | 2026-12-22 |
 | IMS-407 | ~~FPS~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 years, loss 2024; no deep dive | 2026-12-22 |
 | IMS-408 | ~~CMBT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: ship owner (tankers, bulkers); no deep dive | 2026-12-22 |
 | IMS-409 | ~~MWH~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2022-23, short record; no deep dive | 2026-12-22 |
 | IMS-410 | ~~DPC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
 | IMS-411 | ~~OGC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner; no deep dive | 2026-12-22 |
-| IMS-412 | ALH | business_services | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Alliance Laundry Holdings, $5.23B | 2026-12-22 |
-| IMS-413 | MDA | aerospace_defense | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; MDA Space, $5.22B | 2026-12-22 |
+| IMS-412 | ~~ALH~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy $7.09 vs $27.10, ~0%/yr | 2026-12-22 |
+| IMS-413 | ~~MDA~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Watch, buy $6.70 vs $33.59, ~-11%/yr | 2026-12-22 |
 | IMS-414 | ~~PRM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2021, 2024, 2025; no deep dive | 2026-12-22 |
 | IMS-415 | ~~FRVO~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
 | IMS-416 | ~~GPGI~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020, 2024, 2025; no deep dive | 2026-12-22 |
 | IMS-417 | ~~CAR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020, 2024, 2025; car rental; no deep dive | 2026-12-22 |
 | IMS-418 | ~~CE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2024-25 ($1.5B, $1.2B), heavy debt; no deep dive | 2026-12-22 |
 | IMS-419 | ~~MEOH~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: methanol, a commodity chemical; loss 2020; no deep dive | 2026-12-22 |
-| IMS-420 | ECG | building_construction | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Everus Construction Group, $4.62B | 2026-12-22 |
+| IMS-420 | ~~ECG~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $53.22 vs $92.64, ~7.4%/yr | 2026-12-22 |
 | IMS-421 | ~~EQPT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: thin profit, short record as a public company; no deep dive | 2026-12-22 |
 | IMS-422 | ~~LGN~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year 2022-25; no deep dive | 2026-12-22 |
 | IMS-423 | ~~TXR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner; no deep dive | 2026-12-22 |
@@ -2300,7 +2300,7 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 | IMS-442 | ~~LUNR~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses in 5 of 6 years; no deep dive | 2026-12-22 |
 | IMS-443 | ~~ALM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: tungsten miner; losses every year; no deep dive | 2026-12-22 |
 | IMS-444 | ~~MFP~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 years of figures; no deep dive | 2026-12-22 |
-| IMS-445 | DCO | aerospace_defense | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Ducommun, $2.31B | 2026-12-22 |
+| IMS-445 | ~~DCO~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Watch, buy $42.27 vs $153.85, ~-5%/yr | 2026-12-22 |
 | IMS-446 | ~~SMDS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: figures stop in 2024 (bought by International Paper); unclear listing; no deep dive | 2026-12-22 |
 | IMS-447 | ~~TIC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2023-25; no deep dive | 2026-12-22 |
 | IMS-448 | ~~WTTR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020-21; oilfield water services; no deep dive | 2026-12-22 |
@@ -2308,13 +2308,13 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 | IMS-450 | ~~LYNX~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
 | IMS-451 | ~~RUN~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses in 4 of 6 years; no deep dive | 2026-12-22 |
 | IMS-452 | ~~GFR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil sands producer; loss 2023; no deep dive | 2026-12-22 |
-| IMS-453 | TTAM | building_construction | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Titan America, $1.81B | 2026-12-22 |
+| IMS-453 | ~~TTAM~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $4.75 vs $9.83, ~6.7%/yr | 2026-12-22 |
 | IMS-454 | ~~SSMR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
 | IMS-455 | ~~WS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: steel processor; profit follows steel prices, TTM loss; no deep dive | 2026-12-22 |
 | IMS-456 | ~~SIND~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
 | IMS-457 | ~~EROC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: no usable record; no deep dive | 2026-12-22 |
 | IMS-458 | ~~OLN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: chlor-alkali commodity chemicals; losses 2020, 2025; no deep dive | 2026-12-22 |
-| IMS-459 | NSP | business_services | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Insperity, $1.63B | 2026-12-22 |
+| IMS-459 | ~~NSP~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: profit fell from $179M (2022) to about zero as benefit costs rose; cash mixes client money; no deep dive | 2026-12-22 |
 | IMS-460 | ~~RDW~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
 | IMS-461 | ~~PLUG~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
 | IMS-462 | ~~BORR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: offshore driller; losses 2020-22; no deep dive | 2026-12-22 |
@@ -2336,8 +2336,8 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 | IMS-478 | ~~PDS~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: land driller; losses 2020-22; no deep dive | 2026-12-22 |
 | IMS-479 | ~~ELE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: metals royalty; losses 2020-24; no deep dive | 2026-12-22 |
 | IMS-480 | ~~FEIM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses FY2022, FY2023, FY2026; no deep dive | 2026-12-22 |
-| IMS-481 | GOLD | materials | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Gold.com, $1.11B | 2026-12-22 |
-| IMS-482 | MBC | building_construction | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; MasterBrand, $1.09B | 2026-12-22 |
+| IMS-481 | ~~GOLD~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: bullion dealer, EPS $0.71-8.90 with metal demand, $1.1B short-term debt; no deep dive | 2026-12-22 |
+| IMS-482 | ~~MBC~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $2.45 vs $5.43, ~11%/yr (high risk) | 2026-12-22 |
 | IMS-483 | ~~GNK~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk ship owner; no deep dive | 2026-12-22 |
 | IMS-484 | ~~IMC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: rare-earth developer; losses; no deep dive | 2026-12-22 |
 | IMS-485 | ~~KOS~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer; losses 2020, 2021, 2025; no deep dive | 2026-12-22 |

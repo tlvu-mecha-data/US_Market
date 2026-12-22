@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] in USD at ~1.38 CAD per USD. Last four quarters operating profit CAD 152M x (1-0.26) = ~CAD 112M (~$81M); capex (CAD 275M in 2025) runs far above depreciation as it builds satellite capacity, so no amortisation is added back. Taken as ~$80M.
+ticker: MDA
+name: MDA Space Ltd.
+industry: aerospace_defense
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Canadian space company: satellite systems (large constellation contracts), robotics (Canadarm3) and geointelligence [Reference]. Reports in Canadian dollars; converted here at about 1.38 CAD per USD [Inference]. Cash CAD 2.15B includes customer prepayments, so $800M is held back [Inference]."
+market:
+  price: 33.59
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 162.2
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 695
+  lease_liabilities: 0
+  cash: 1560
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 346, net_income: 2, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 55, capex: 130, sbc: 0}
+- {year: 2022, revenue: 464, net_income: 19, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 55, capex: 130, sbc: 0}
+- {year: 2023, revenue: 586, net_income: 35, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 57, capex: 140, sbc: 0}
+- {year: 2024, revenue: 783, net_income: 58, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 66, capex: 146, sbc: 0}
+- {year: 2025, revenue: 1183, net_income: 79, dividends: 0, buybacks_net: 0, equity_end: 2210, d_and_a: 102, capex: 199, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 80
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.1
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

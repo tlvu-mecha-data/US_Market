@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $233M x (1-0.25) = ~$175M; capex ($161M) above depreciation ($109M) is growth, so upkeep is set to depreciation.
+ticker: TTAM
+name: Titan America SA
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes cement, aggregates, ready-mix concrete and blocks in Florida and the US Mid-Atlantic; majority owned by Titan Cement of Greece [Reference]. Debt $580M vs cash $70M [Fact]."
+market:
+  price: 9.83
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 184.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 580
+  lease_liabilities: 0
+  cash: 70
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1152, net_income: 59, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 85, capex: 90, sbc: 0}
+- {year: 2022, revenue: 1364, net_income: 63, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 88, capex: 125, sbc: 0}
+- {year: 2023, revenue: 1592, net_income: 155, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 91, capex: 117, sbc: 0}
+- {year: 2024, revenue: 1634, net_income: 166, dividends: 0, buybacks_net: 52, equity_end: , d_and_a: 100, capex: 135, sbc: 0}
+- {year: 2025, revenue: 1664, net_income: 185, dividends: 30, buybacks_net: -144, equity_end: 1123, d_and_a: 109, capex: 161, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 175
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

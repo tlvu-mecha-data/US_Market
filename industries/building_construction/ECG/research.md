@@ -1,0 +1,42 @@
+# ECG — Everus Construction Group
+
+| | |
+|---|---|
+| Industry | building_construction (electrical, mechanical and power-line contracting) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $88.27 |
+| Buy price (USD/share) | **$53.22** (20%-a-year price; close $92.64 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity | ~19% 2024, ~25% 2025 (equity approximate) |
+| $ earned per $1 retained | Passes: profit $109M (2021) to $202M (2025), TTM ~$290M, on little capital kept |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+
+## 0. Thesis summary
+
+- **How it makes money:** does electrical and mechanical work on data centers, hospitals and factories, and builds power transmission and distribution lines, mostly in the western US [Reference].
+- **What is good:** profit up every year 2021-25, revenue $2.05B to $3.75B, TTM EPS $5.65 [Fact].
+- **What holds it back:** contract work can swing with big projects; debt $566M vs cash $264M [Fact]; data-center work may be near a peak [Inference].
+- **Valuation:** owner earnings to the whole firm ~$290M, 7% growth, 14x exit, minus ~$400M net debt: intrinsic $88.27, 20%-a-year price **$53.22**; ~7.4% a year at $92.64 [Inference].
+
+## 1. Numbers
+
+| Year | Revenue $M | Net income $M | EPS |
+|---|---|---|---|
+| 2021 | 2,052 | 109 | 2.15 |
+| 2022 | 2,699 | 125 | 2.45 |
+| 2023 | 2,854 | 137 | 2.69 |
+| 2024 | 2,850 | 143 | 2.81 |
+| 2025 | 3,746 | 202 | 3.95 |
+
+Source: Webull annual statements and latest quarter [Fact]; figures rounded.
+
+## 2. Valuation
+
+See `valuation.md` (operating type; assumptions in `valuation.yaml`).
+
+## 3. Verdict
+
+**Watch.** A strong grower near fair value. It would need about a 43% fall to reach the buy price.

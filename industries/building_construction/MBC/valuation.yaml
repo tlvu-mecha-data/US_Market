@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm for the combined company. MasterBrand operating profit was $230-306M in 2023-24 and American Woodmark's ~$150M; cabinets are in a slump and merger costs run through 2026. Taken as ~$250M after tax, well below the two companies' 2023-24 total.
+ticker: MBC
+name: MasterBrand Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Largest North American maker of kitchen and bath cabinets (Mantra, Diamond, Omega); merged with American Woodmark on May 28, 2026, which took shares from ~127M to ~204M [Reference: Business Wire; Fact]. Losses in each of the last four quarters with merger costs [Fact]. Debt $1.23B vs cash $140M [Fact]."
+market:
+  price: 5.43
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 203.5
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1231
+  lease_liabilities: 0
+  cash: 140
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2469, net_income: 146, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 60, capex: 40, sbc: 0}
+- {year: 2021, revenue: 2855, net_income: 183, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 62, capex: 50, sbc: 0}
+- {year: 2022, revenue: 3276, net_income: 155, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 65, capex: 56, sbc: 0}
+- {year: 2023, revenue: 2726, net_income: 182, dividends: 0, buybacks_net: 22, equity_end: , d_and_a: 64, capex: 57, sbc: 0}
+- {year: 2024, revenue: 2700, net_income: 126, dividends: 0, buybacks_net: 7, equity_end: , d_and_a: 77, capex: 81, sbc: 0}
+- {year: 2025, revenue: 2735, net_income: 27, dividends: 0, buybacks_net: 18, equity_end: 1964, d_and_a: 94, capex: 78, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

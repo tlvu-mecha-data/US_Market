@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $79M plus $17M of one-offs = ~$96M x (1-0.25) = ~$72M + ~$10M amortisation of acquired intangibles. 2021 profit included a $133M gain on a sale.
+ticker: DCO
+name: Ducommun Inc.
+industry: aerospace_defense
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Contract maker of electronic assemblies and aerostructures for defense programs and Boeing/Airbus jets [Reference]. 2025 loss of $34M came from a $110M one-off charge (cause not checked) [Fact]."
+market:
+  price: 153.85
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 15.1
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 250
+  lease_liabilities: 0
+  cash: 39
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 629, net_income: 29, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 31, capex: 15, sbc: 0}
+- {year: 2021, revenue: 645, net_income: 136, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 31, capex: 15, sbc: 0}
+- {year: 2022, revenue: 713, net_income: 29, dividends: 0, buybacks_net: 1, equity_end: , d_and_a: 31, capex: 20, sbc: 0}
+- {year: 2023, revenue: 757, net_income: 16, dividends: 0, buybacks_net: -82, equity_end: , d_and_a: 33, capex: 134, sbc: 0}
+- {year: 2024, revenue: 787, net_income: 32, dividends: 0, buybacks_net: 3, equity_end: , d_and_a: 33, capex: 14, sbc: 0}
+- {year: 2025, revenue: 825, net_income: -34, dividends: 0, buybacks_net: 3, equity_end: 713, d_and_a: 34, capex: 15, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 80
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

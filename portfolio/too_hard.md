@@ -1044,3 +1044,6 @@ by the screening code; move one here when a person has looked at it.
 | IMC | materials | 2026-12-22 | Screen: losses, short record or commodity | IMC Rare Earths: rare-earth developer; losses (Webull, Duet) | Profit steady for several years |
 | KOS | energy | 2026-12-22 | Screen: losses, short record or commodity | Kosmos Energy: oil producer; losses 2020, 2021, 2025 (Webull, Duet) | Profit steady for several years |
 | AFYA | business_services | 2026-12-22 | merger | Merging into Yduqs (B3-only listing, Nasdaq delisting; ineligible US holders get cash from a post-closing sale); was Watch $10.28, reference intrinsic $28.85 (Duet). Details: `industries/business_services/AFYA/` | revisit if the deal fails |
+| ELPC | utilities | 2026-12-22 | Data out of date | Copel (Brazil): Webull figures end at Q3 2025, in reais; profit 2019-24 BRL 1.1-5.0B (Webull, Duet) | Current filings in hand |
+| NSP | business_services | 2026-12-22 | Profit collapsed | Insperity: profit 2020-25 $138M, 124, 179, 171, 91, -7; last four quarters about zero; dividend above earnings (Webull, Duet) | Profit back above ~$100M |
+| GOLD | materials | 2026-12-22 | Commodity-driven profit | Gold.com (A-Mark): EPS FY2021-26 $8.90, 5.45, 6.34, 2.84, 0.71, 3.02; $1.1B short-term debt funds bullion stock (Webull, Duet) | Not for this method |
