@@ -823,8 +823,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-101 | ~~KAI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $141.58 (price $275.55, ~6%/yr) | 2026-12-22 |
 | IMS-102 | ~~BRC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $42.82 (price $76.66, ~9.5%/yr) | 2026-12-22 |
 | IMS-103 | ~~CNX~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
-| IMS-104 | DRS | aerospace_defense | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Leonardo DRS, Inc., public float $3.5B | 2026-12-22 |
-| IMS-105 | NE | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Noble Corp plc, public float $3.4B | 2026-12-22 |
+| IMS-104 | ~~DRS~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.57 (price $38.41, ~1%/yr) | 2026-12-22 |
+| IMS-105 | NE | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Noble Corp plc, public float $3.4B | 2026-12-22 |
 | IMS-106 | MDU | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: MDU RESOURCES GROUP INC, public float $3.4B | 2026-12-22 |
 | IMS-107 | UNF | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: UNIFIRST CORP, public float $3.4B | 2026-12-22 |
 | IMS-108 | AZZ | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: AZZ INC, public float $3.3B | 2026-12-22 |

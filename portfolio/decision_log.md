@@ -6870,3 +6870,6 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 - Revisit: GAAP operating margin above ~8% for a full year.
 ## 2026-12-22 — HLN (Haleon) — Watch at $3.24 (Duet foreign lane)
 - Price $9.27; ~20x owner earnings ~$2.6bn; sales flat in GBP; fails 20c. ~2.2%/yr.
+## 2026-12-22 — DRS — Watch $15.57 vs $38.41; ~34x owner earnings; ~1%/yr; 20c ~18c (34c TTM)
+- Biggest risk: price; Leonardo owns ~72%; cash conversion lags profit
+- Write-up: see the company folder (Duet mid/small cap lane).
