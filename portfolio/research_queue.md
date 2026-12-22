@@ -1406,7 +1406,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M150 | ~~TKC~~ | telecom_cable | see industry | Duet | done | Too hard: hyperinflation accounts | 2026-12-22 |
 | M151 | ~~PHI~~ | telecom_cable | see industry | Duet | done | Watch, buy $10.90 (margin-of-safety price; debt makes the 20% formula negative) vs $14.92 (~2.6%/yr) | 2026-12-22 |
 | M152 | ~~CLBT~~ | software | see industry | Duet | done | Watch, buy $5.31 vs $11.88 (~-1.8%/yr) | 2026-12-22 |
-| M153 | ~~MNDY~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M153 | ~~MNDY~~ | software | see industry | Duet | done | Second look 2026-12-22: Watch, buy $54.64 vs $68.17 (~16%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M154 | ~~ATHM~~ | it_services | see industry | Duet | done | Too hard: changing shape Second look 2026-12-22: operating profit is about zero TTM (RMB32M, -109M, 53M, 23M in Q4 2025-Q3 2026; revenue down from RMB7.2B in 2023 to ~RMB5.0B TTM). Cash and short-term investments RMB16.1B (~$2.3B), no debt, vs ~$2.65B market value; the price is mostly the cash. No owner earnings to value; stays Too hard. | 2026-12-22 |
 | M155 | ~~GDS~~ | internet_platforms | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
 | M156 | ~~PAGS~~ | it_services | see industry | Duet | done | Watch (close to buy), buy $7.24 vs $7.66 (~18%/yr); revised from $7.19 after checking the 3Q26 6-K Annual-report check 12-22: buy $7.24 held. | 2026-12-22 |
