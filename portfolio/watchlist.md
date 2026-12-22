@@ -340,6 +340,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MCD](../industries/restaurants_leisure/MCD/research.md) | restaurants_leisure | neutral | $282.60 | 2026-12-18 | $183.96 | **$137.97** | 104.8% above | 7.0% | — | 101.1% | EV/OE 23.7x | 2026-12-21 |
 |  | [VCTR](../industries/asset_managers_brokers/VCTR/research.md) | asset_managers_brokers | neutral | $109.60 | 2026-12-19 | $87.12 | **$53.50** | 104.9% above | 4.0% | 26.7% | 9.2% | EV/OE 18.1x | 2026-12-22 |
 |  | [FRPT](../industries/food_household/FRPT/research.md) | food_household | tailwind | $62.40 | 2026-12-21 | $57.63 | **$30.38** | 105.4% above | 4.5% | — | — | EV/OE 24.2x | 2026-12-22 |
+|  | [TKR](../industries/industrial_machinery/TKR/research.md) | industrial_machinery | neutral | $108.13 | 2026-12-19 | $98.71 | **$52.64** | 105.4% above | 6.3% | 13.6% | 0.4% | EV/OE 16.8x | 2026-12-22 |
 |  | [BSY](../industries/software/BSY/research.md) | software | tailwind | $37.51 | 2026-12-22 | $24.94 | **$18.25** | 105.5% above | 4.7% | 36.1% | 14.7% | EV/OE 37.0x | 2026-12-22 |
 |  | [GOOGL](../industries/internet_platforms/GOOGL/research.md) | internet_platforms | tailwind | $279.92 | 2026-12-17 | $209.39 | **$136.20** | 105.5% above | 2.1% | 32.6% | 117.3% | EV/OE 29.8x | 2026-12-18 |
 |  | [DT](../industries/software/DT/research.md) | software | tailwind | $51.57 | 2026-12-22 | $35.83 | **$25.08** | 105.6% above | 3.1% | 10.6% | 9.6% | EV/OE 49.1x | 2026-12-22 |
