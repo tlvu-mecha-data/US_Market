@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SIG"
+name: "Signet Jewelers Limited"
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # largest diamond jewellery retailer (Kay, Zales, Jared, Blue Nile, James Allen, Banter); sales tied to
+                           # engagements and gifting; lab-grown diamonds pushing prices down; ~2,600 stores [Reference]
+tailwind: negative         # falling diamond prices (lab-grown) and fewer mall visits [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (fiscal years end ~31 Jan of the next year) and quarters to Q3 FY2026 (31 Oct 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). No debt; cash $875M at FY2025 year-end, $341M at 31 Oct 2026 (holiday inventory build). Redeemed the $655M convertible preferred (Leonard Green) in FY2024 and bought back ~$1.2B of stock FY2024-25. FY2024 included $383M of write-downs (Blue Nile/digital banners [Inference])."
+
+market:
+  price: 99.25             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 38.5   # Q3 FY2026 diluted 38.2M; 37.1M total shares Dec 2026
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 341
+  short_term_investments: 0
+  operating_cash_needed: 200   # [Inference] seasonal
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 6137, net_income: 106, dividends: 109, buybacks_net: 0, equity_end: 1840, d_and_a: 178, capex: 136, sbc: , interest_expense: 36, other_adjustments: 159}
+  - {year: 2020, revenue: 5227, net_income: -15, dividends: 27, buybacks_net: 0, equity_end: 1833, d_and_a: 176, capex: 83, sbc: , interest_expense: 32, other_adjustments: 214}
+  - {year: 2021, revenue: 7826, net_income: 770, dividends: 44, buybacks_net: 312, equity_end: 2216, d_and_a: 164, capex: 130, sbc: , interest_expense: 17, other_adjustments: 0}
+  - {year: 2022, revenue: 7842, net_income: 377, dividends: 70, buybacks_net: 376, equity_end: 2232, d_and_a: 165, capex: 139, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2023, revenue: 7171, net_income: 810, dividends: 73, buybacks_net: 139, equity_end: 2822, d_and_a: 162, capex: 126, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 6704, net_income: 61, dividends: 67, buybacks_net: 952, equity_end: 1852, d_and_a: 148, capex: 153, sbc: , interest_expense: 0, other_adjustments: 384}
+  - {year: 2025, revenue: 6814, net_income: 294, dividends: 52, buybacks_net: 205, equity_end: 1966, d_and_a: 148, capex: 154, sbc: , interest_expense: 0, other_adjustments: 118}
+
+assumptions:
+  normalized_owner_earnings: 370   # UNLEVERED. Normal net income ~$380M (TTM $383M; FY2025 adjusted ~$385M; FY2023 GAAP included a ~$170M tax
+                                   # benefit) less small after-tax interest income (cash counted in EV). Capex ~= D&A (~$150M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.01                 # [Inference] flat jewellery demand; lab-grown lowers average prices
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # dividend $1.40/yr + large buybacks
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

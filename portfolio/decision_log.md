@@ -5203,3 +5203,10 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 - Price $61.13 (Webull 2026-12-22). Owner earnings ~$92M unlevered (acquired amortization added back) [Inference]; EV ~$2.46B = ~27x. Growth 8%/5%, exit 16x, MOS 30%: intrinsic $44, ~0%/yr expected.
 - ROE ~6%; 20-cent test passes (32 cents). Main risk: growth bought with acquisitions; hardware cycles.
 - Write-up: `industries/tech_hardware/DGII/`.
+## 2026-12-22 — SIG (Signet Jewelers) — Watch at $66.75 (Duet)
+
+- Decision: Watch. Buy price $66.75 (20%-a-year price; intrinsic $111.51 less 40% is $66.91). Price $99.25 (2026-12-21); ~8.5%/yr expected.
+- Why: no debt, ~10x owner earnings, big buybacks (shares ~52M -> ~37M); but sales $7.8B -> $6.8B and lab-grown diamonds push prices down.
+- Method: EV/owner earnings ~$370M unlevered; EV $3.68B = 9.9x; growth 1%, exit 9x, MOS 40%.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

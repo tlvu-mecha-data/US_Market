@@ -1105,8 +1105,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-31 | ~~GTX~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy price $6.80 (price $22.80; intrinsic $14.97, ~-1%/yr); EV shift, debt | 2026-12-22 |
 | CDS-32 | ~~VVV~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.62 (price $37.76; intrinsic $25.00, ~1.5%/yr); 24x, debt after Breeze | 2026-12-22 |
 | CDS-33 | ~~ABG~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.10 (price $206.58; intrinsic $231.34, ~5.7%/yr); debt, fails 20c | 2026-12-22 |
-| CDS-34 | SIG | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: SIGNET JEWELERS LTD | 2026-12-22 |
-| CDS-35 | ASO | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Academy Sports & Outdoors, Inc. | 2026-12-22 |
+| CDS-34 | ~~SIG~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $66.75 vs $99.25 (~8.5%/yr) | 2026-12-22 |
+| CDS-35 | ASO | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Academy Sports & Outdoors, Inc. | 2026-12-22 |
 | CDS-36 | THO | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: THOR INDUSTRIES INC | 2026-12-22 |
 | CDS-37 | AEO | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: AMERICAN EAGLE OUTFITTERS INC | 2026-12-22 |
 | CDS-38 | GPI | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GROUP 1 AUTOMOTIVE INC | 2026-12-22 |
