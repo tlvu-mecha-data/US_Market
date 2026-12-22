@@ -7399,3 +7399,8 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — AGX — Watch $147.86 vs $380.25; ~35x owner earnings; ~-5%/yr; 20c ~51c (passes)
 - Biggest risk: record contractor margins may fall; a few large fixed-price projects
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — CNS (Cohen & Steers) — Watch, buy price $36.30 (Duet)
+- Price $62.39 (Webull close 2026-12-19), TTM EPS $3.26 (19.1x), 4.0% yield. EV ~$3.0bn is ~20x owner earnings (~$150m after tax, inferred). Expected ~5.2%/yr.
+- Capital-light real-assets manager that pays out nearly all profit; EPS grew ~4%/yr 2016-25.
+- Main risk: outflows from active funds and REIT bear markets. Write-up: industries/asset_managers_brokers/CNS/.

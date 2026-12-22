@@ -1,0 +1,106 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CNS
+name: Cohen & Steers, Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $3.26 (19.1x); dividend $2.48+ a year (4.0%). Owner earnings [Inference] ~$150m after tax = operating income $186m (FY2025) taxed at ~23% (~$144m) plus a little from its own seed investments;
+  no debt and little capital needed. Cash and seed investments net of what is needed to run the firm taken as ~$200m [Inference; balance-sheet detail not checked in this pass]. EPS $2.00 (2016) to $2.97
+  (2025), with a peak of $4.31 in 2021 when REIT funds boomed. Revenue $565m FY2025.
+market:
+  price: 62.39
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 51.4
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.0
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 5.79
+- year: 2017
+  revenue: null
+  net_income: 1.96
+  dividends: 1.12
+  buybacks_net: null
+  equity_end: 5.95
+- year: 2018
+  revenue: null
+  net_income: 2.4
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 4.76
+- year: 2019
+  revenue: null
+  net_income: 2.79
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 4.52
+- year: 2020
+  revenue: null
+  net_income: 1.57
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 3.65
+- year: 2021
+  revenue: null
+  net_income: 4.31
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 5.29
+- year: 2022
+  revenue: null
+  net_income: 3.47
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 6.93
+- year: 2023
+  revenue: null
+  net_income: 2.6
+  dividends: 2.28
+  buybacks_net: null
+  equity_end: 7.76
+- year: 2024
+  revenue: null
+  net_income: 2.97
+  dividends: 2.36
+  buybacks_net: null
+  equity_end: 10.12
+- year: 2025
+  revenue: null
+  net_income: 2.97
+  dividends: 2.48
+  buybacks_net: null
+  equity_end: 11.01
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 200
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 150
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
