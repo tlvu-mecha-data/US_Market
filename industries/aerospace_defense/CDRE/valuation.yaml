@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "CDRE"
+name: "Cadre Holdings, Inc."
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # police and military safety gear; steady but small; growth by debt and stock-funded deals; founder controls; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Safariland body armor, holsters, bomb disposal suits and gear. IPO Nov 2021. Deals: ~$55M (2022), ~$142M (2024), ~$90M (2025), funded by new shares ($91.8M in 2024) and debt (+$84M in 2024 and 2025). Shares 34.6M (2020) -> 42.9M (Sep 2026). Chairman/CEO Warren Kanders controls the company."
+
+market:
+  price: 32.26
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 43.4
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 349
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 64
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 405, net_income: 38, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 15, capex: 5, sbc: , interest_expense: 24, other_adjustments: 6}
+  - {year: 2021, revenue: 427, net_income: 13, dividends: 13, buybacks_net: -83, equity_end: , d_and_a: 14, capex: 3, sbc: , interest_expense: 16, other_adjustments: 19}
+  - {year: 2022, revenue: 458, net_income: 6, dividends: 12, buybacks_net: -56, equity_end: , d_and_a: 16, capex: 4, sbc: , interest_expense: 6, other_adjustments: 4}
+  - {year: 2023, revenue: 483, net_income: 39, dividends: 12, buybacks_net: 0, equity_end: , d_and_a: 16, capex: 7, sbc: , interest_expense: 5, other_adjustments: 2}
+  - {year: 2024, revenue: 568, net_income: 36, dividends: 14, buybacks_net: -92, equity_end: , d_and_a: 16, capex: 6, sbc: , interest_expense: 8, other_adjustments: 6}
+  - {year: 2025, revenue: 610, net_income: 44, dividends: 15, buybacks_net: -3, equity_end: , d_and_a: 19, capex: 7, sbc: , interest_expense: 12, other_adjustments: 8}
+
+assumptions:
+  normalized_owner_earnings: 60    # UNLEVERED. [Inference] net income ~$45M + D&A ~$19M - capex ~$7M - stock pay ~$12M (TODO: 10-K)
+                                   # + after-tax interest ~$12M + ~$3M of deal costs.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.06                 # [Inference] police budgets, NATO armor demand, small deals
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 18                   # [Inference] niche safety brands
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -9153,3 +9153,6 @@ SCL (Stepan, surfactants and polyols). Buy $9.17 vs $61.90 (Dec 21 close), expec
 
 ## 2026-12-22 — WLFC — Watch, buy price $21.95 (Duet)
 - Price $37.95 (Dec 19 close), ~7%/yr. Engine lessor, debt $2.52B vs ~$730M common equity; profit falling in 2026; price halved since June. Details: `industries/business_services/WLFC/`.
+
+## 2026-12-22 — CDRE — Watch, buy price $8.43 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+CDRE (Cadre Holdings, Safariland body armor, holsters, bomb disposal gear). Buy $8.43 vs $32.26 (Dec 21 close), expected ~-1.2%/yr. EV ~$1.7B on ~$60M unlevered owner earnings (~28x). Revenue $405M to $610M (2020-25) but EPS flat ($1.11 to $1.02); shares up ~25% from deals. Lean pass on Webull only. Medium risk, MOS 30%.

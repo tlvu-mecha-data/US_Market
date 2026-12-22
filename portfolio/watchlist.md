@@ -1216,6 +1216,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CRL](../industries/life_science_tools/CRL/research.md) | life_science_tools | neutral | $350.07 | 2026-12-21 | $168.09 | **$92.03** | 280.4% above | -3.1% | 9.9% | -30.9% | EV/OE 32.2x | 2026-12-22 |
 |  | [BC](../industries/restaurants_leisure/BC/research.md) | restaurants_leisure | neutral | $69.51 | 2026-12-21 | $56.68 | **$18.18** | 282.3% above | 2.0% | 18.8% | -98.1% | EV/OE 16.4x | 2026-12-22 |
 |  | [FLEX](../industries/tech_hardware/FLEX/research.md) | tech_hardware | tailwind | $83.48 | 2026-12-22 | $47.92 | **$21.83** | 282.4% above | -5.3% | — | -1.6% | EV/OE 30.3x | 2026-12-22 |
+|  | [CDRE](../industries/aerospace_defense/CDRE/research.md) | aerospace_defense | tailwind | $32.26 | 2026-12-21 | $15.55 | **$8.43** | 282.7% above | -1.2% | — | 1.9% | EV/OE 28.7x | 2026-12-22 |
 |  | [WPM](../industries/materials/WPM/research.md) | materials | neutral | $134.14 | 2026-12-21 | $58.41 | **$35.04** | 282.8% above | -5.8% | 11.9% | 50.8% | EV/OE 41.5x | 2026-12-21 |
 |  | [PAHC](../industries/pharma_biotech/PAHC/research.md) | pharma_biotech | neutral | $35.75 | 2026-12-21 | $30.48 | **$9.32** | 283.5% above | 2.7% | — | 50.5% | EV/OE 15.9x | 2026-12-22 |
 |  | [UDR](../industries/real_estate/UDR/research.md) | real_estate | neutral | $37.19 | 2026-12-22 | $20.77 | **$9.68** | 284.1% above | 3.8% | — | — | EV/OE 21.2x | 2026-12-22 |
