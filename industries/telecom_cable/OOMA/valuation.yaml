@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OOMA"
+name: "Ooma, Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # internet phone service for homes and small businesses; thin margins; competition from mobile and Microsoft Teams
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 FY2026-Q3 FY2027 (years end Jan 31) and Q3 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; was Too hard as too expensive to value). Revenue ~$325M TTM (quarters $74.6M, $81.1M, $83.2M, $86.1M; ~+13% y/y incl. acquisitions). GAAP operating profit $2.1M, $3.5M, $4.0M, $4.6M; TTM ~$14.2M after stock pay. Debt $43M, cash $16M. Diluted shares ~29.0M."
+
+market:
+  price: 25.76             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 29.0   # diluted average Q3 FY2027
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 1.4
+  long_term_debt: 41.9
+  lease_liabilities: 0
+  cash: 15.8
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2027, revenue: , net_income: 9.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 15  # UNLEVERED. TTM GAAP operating profit ~$14M plus ~$5M of acquired amortization [Guess] = ~$19M x (1 - 21% tax) = ~$15M; stock pay kept as a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08               # [Inference]
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

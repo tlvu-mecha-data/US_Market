@@ -1501,6 +1501,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CDP](../industries/real_estate/CDP/research.md) | real_estate | neutral | $31.63 | 2026-12-19 | $21.53 | **$4.42** | 615.0% above | 3.3% | 6.0% | — | EV/OE 18.0x | 2026-12-22 |
 |  | [EXTR](../industries/tech_hardware/EXTR/research.md) | tech_hardware | neutral | $32.96 | 2026-12-22 | $8.69 | **$4.58** | 619.0% above | -20.3% | — | — | EV/OE 68.8x | 2026-12-22 |
 |  | [ARMK](../industries/restaurants_leisure/ARMK/research.md) | restaurants_leisure | neutral | $60.52 | 2026-12-21 | $29.83 | **$8.41** | 619.6% above | -4.8% | 12.2% | — | EV/OE 29.2x | 2026-12-22 |
+|  | [OOMA](../industries/telecom_cable/OOMA/research.md) | telecom_cable | neutral | $25.76 | 2026-12-22 | $8.40 | **$3.52** | 632.7% above | -17.2% | — | — | EV/OE 52.3x | 2026-12-22 |
 |  | [LUV](../industries/transportation/LUV/research.md) | transportation | neutral | $42.20 | 2026-12-21 | $22.70 | **$5.75** | 634.5% above | -8.1% | — | — | EV/OE 23.6x | 2026-12-22 |
 |  | [MSGE](../industries/media_entertainment/MSGE/research.md) | media_entertainment | neutral | $79.93 | 2026-12-22 | $21.78 | **$10.82** | 638.8% above | -12.3% | — | -7.3% | EV/OE 39.7x | 2026-12-22 |
 |  | [USAC](../industries/energy/USAC/research.md) | energy | neutral | $24.95 | 2026-12-21 | $16.94 | **$3.37** | 639.4% above | 3.5% | — | — | EV/OE 16.1x | 2026-12-22 |

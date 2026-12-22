@@ -11627,3 +11627,7 @@ OPLN (OPENLANE, Inc. (formerly KAR Auction Services)). Too hard: online used-car
 
 ## 2026-12-22 — BRSL — Too hard (Duet, mid/small consumer)
 Brightstar Lottery (formerly IGT). Lottery licences, $4.4B debt, $1.1B outside partners in Italy, 2025 cash flow negative. Reference owner earnings ~$330M; 20% price below zero. Source: Webull. Details: industries/restaurants_leisure/BRSL/.
+## 2026-12-22 — OOMA (Ooma) — Watch, buy price $3.52 (Duet)
+- Price $25.76 (Webull 2026-12-22). Second look: internet phone service for homes and small businesses at ~52.3x owner earnings (was Too hard). Expected ~-17%/yr.
+- Main risk: customers dropping home and office phone lines.
+- Write-up: industries/telecom_cable/OOMA/.
