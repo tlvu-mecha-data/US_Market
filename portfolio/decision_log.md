@@ -6837,3 +6837,6 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 ## 2026-12-22 — BCE — Too hard (leverage; no positive buy, IV $11.87 vs $20.88)
 - Biggest risk: debt, regulation
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — BRC — Watch $42.82 vs $76.66; ~14x estimated owner earnings; ~9.5%/yr; 20c ~13-17c (fails narrowly)
+- Biggest risk: $1.34B Honeywell PSS purchase (Aug 2026) on ~$1.6B new debt; its profit not yet clear
+- Write-up: see the company folder (Duet mid/small cap lane).

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] after buying Honeywell's PSS (closed Aug 3, 2026, ~1,342 cash). Q1 FY2027 operating profit 56 + deal costs 32
+# + inventory step-up 38 - business-sale gain 37 = ~89 a quarter, ~356-380 a year combined. ~370 x (1-0.21) = ~292
+# + deal amortisation ~80 (est., intangibles 781) - stock pay ~25 (est.) = ~347. ~345 used.
+ticker: BRC
+name: Brady Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (July years), Q1 FY2027 quarter and balance sheet, Q1 FY2027 10-Q (sec.gov), Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Safety signs, labels, label printers and ID products; since Aug 2026 also
+  Honeywell's former mobile computer, scanner and printer business (PSS, now the IPS segment, ~296 of sales a quarter) [Fact, 10-Q].
+  Funded with a 500 term loan, ~305 revolver and 800 of notes at 5.4-5.9%. Debt 1,600 vs cash 459 at Oct 31, 2026.
+market:
+  price: 76.66
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 47.5
+balance_sheet:
+  short_term_debt: 76
+  long_term_debt: 1524
+  lease_liabilities: 0
+  cash: 459
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 1302, net_income: 150, dividends: 46, buybacks_net: 108, equity_end: 1080, d_and_a: 34, capex: 43, sbc: 0}
+- {year: 2023, revenue: 1332, net_income: 175, dividends: 45, buybacks_net: 71, equity_end: 1130, d_and_a: 32, capex: 19, sbc: 0}
+- {year: 2024, revenue: 1341, net_income: 197, dividends: 45, buybacks_net: 64, equity_end: 1170, d_and_a: 30, capex: 80, sbc: 0}
+- {year: 2025, revenue: 1514, net_income: 189, dividends: 46, buybacks_net: 45, equity_end: 1240, d_and_a: 41, capex: 28, sbc: 0}
+- {year: 2026, revenue: 1662, net_income: 205, dividends: 46, buybacks_net: 31, equity_end: 1330, d_and_a: 45, capex: 51, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 345
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
