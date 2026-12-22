@@ -7016,3 +7016,9 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — TIGO — Too hard (leverage; IV $54.63 vs $86.99, no positive buy)
 - Biggest risk: debt, LatAm FX
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — SHG (Shinhan Financial Group Co., Ltd. (ADR)) — Watch at $43.46 (Duet)
+
+- Decision: Watch. Buy price $43.46. Price $62.075; ~10.7/yr expected.
+- Why: ROE ~8%, 0.69x book; ~11% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
