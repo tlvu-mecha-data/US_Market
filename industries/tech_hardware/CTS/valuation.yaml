@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CTS"
+name: "CTS Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # sensors, actuators and ceramic parts for cars/trucks, medical devices (ultrasound), defense and
+                           # industrial gear; moving away from autos toward medical and defense; cyclical end markets
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and balance sheets (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). 2021 net loss came from a $136M pension settlement charge (non-cash). Q3 2026 had a $12M non-operating gain and a high tax charge. Acquired-intangible amortization ~$15M/yr added back."
+
+market:
+  price: 58.87             # Webull intraday 2026-12-22 (52-week range $42.56-$69.46)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 28.9   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 55.0
+  lease_liabilities: 0
+  cash: 143.9
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 512.9, net_income: -41.9, dividends: 5.2, buybacks_net: 0, equity_end: 463.6, d_and_a: 0, capex: 0, sbc: , interest_expense: 1.3, other_adjustments: 0}
+  - {year: 2022, revenue: 586.9, net_income: 59.6, dividends: 5.2, buybacks_net: 21.4, equity_end: 506.2, d_and_a: 0, capex: 0, sbc: , interest_expense: 0.9, other_adjustments: 0}
+  - {year: 2023, revenue: 550.4, net_income: 60.5, dividends: 6.3, buybacks_net: 41.3, equity_end: 526.8, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 514.8, net_income: 55.5, dividends: 4.9, buybacks_net: 43.0, equity_end: 528.2, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 541.3, net_income: 65.3, dividends: 4.8, buybacks_net: 56.7, equity_end: 551.8, d_and_a: 0, capex: 0, sbc: , interest_expense: 2.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 88  # UNLEVERED. Operating profit TTM $97M (17%) + acquired amortization ~$15M = ~$112M x (1 - 21% tax)
+                                 # = ~$88M; capex ~ depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05               # [Inference] revenue ~flat 2021-25 ($513-587M); ~+9% y/y Q3 2026 (medical, defense)
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # small dividend + buybacks
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

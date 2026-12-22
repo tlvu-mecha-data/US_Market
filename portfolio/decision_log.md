@@ -5349,3 +5349,8 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 - The VST deep dive earlier today marked it Watch, but the 2026-12-18 utilities industry study had already put VST and NRG in the too hard pile (merchant power, hedge swings, debt-funded buybacks). Status changed to Too hard to match; reference buy price $61.94 kept. NRG skipped (no new deep dive).
 ## 2026-12-22 — ANDE (The Andersons) — Watch at $13.67 (Duet mid/small lane)
 - Price $43.01 (close 2026-12-21); ~3%/yr. Grain, ethanol, fertilizer; profit ~$110m a year, TTM lifted by likely tax credits. EV ~14x owner earnings ~$145m.
+
+## 2026-12-22 — CTS (CTS Corporation) — Watch, buy price $30.82 (Duet)
+- Price $58.87 (Webull 2026-12-22). Owner earnings ~$88M; EV ~$1.66B (~19x). Expected ~3.4%/yr.
+- Revenue flat 2021-2025, ~17% operating margin, net cash; main risk: truck/car cycles.
+- Write-up: industries/tech_hardware/CTS/.
