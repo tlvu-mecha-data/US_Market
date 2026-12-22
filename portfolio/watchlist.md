@@ -651,6 +651,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NOK](../industries/tech_hardware/NOK/research.md) | tech_hardware | neutral | $8.37 | 2026-12-21 | $5.34 | **$3.45** | 142.6% above | -3.9% | 9.3% | -20.2% | EV/OE 26.1x | 2026-12-22 |
 |  | [ST](../industries/industrial_machinery/ST/research.md) | industrial_machinery | neutral | $37.70 | 2026-12-19 | $32.69 | **$15.54** | 142.6% above | 5.3% | 5.1% | -42.9% | EV/OE 15.0x | 2026-12-22 |
 |  | [BMI](../industries/industrial_machinery/BMI/research.md) | industrial_machinery | tailwind | $159.22 | 2026-12-19 | $93.59 | **$65.51** | 143.0% above | 2.3% | 20.7% | 35.2% | EV/OE 34.2x | 2026-12-22 |
+|  | [SHEL](../industries/energy/SHEL/research.md) | energy | neutral | $95.28 | 2026-12-21 | $80.28 | **$39.20** | 143.1% above | 2.2% | — | — | EV/OE 13.9x | 2026-12-22 |
 |  | [CW](../industries/industrial_machinery/CW/research.md) | industrial_machinery | tailwind | $509.75 | 2026-12-19 | $299.45 | **$209.61** | 143.2% above | 1.2% | 16.8% | 54.2% | EV/OE 32.6x | 2026-12-22 |
 |  | [DLR](../industries/real_estate/DLR/research.md) | real_estate | neutral | $172.42 | 2026-12-22 | $106.91 | **$70.79** | 143.6% above | 6.0% | 5.3% | — | EV/OE 29.1x | 2026-12-22 |
 |  | [MH](../industries/media_entertainment/MH/research.md) | media_entertainment | neutral | $12.94 | 2026-12-22 | $8.16 | **$5.31** | 143.7% above | 1.8% | — | — | EV/OE 16.3x | 2026-12-22 |

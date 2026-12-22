@@ -7249,3 +7249,4 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Price $59.40 (Webull 2026-12-22). Owner earnings ~$82M; EV ~$2.0B (~25x); thin margins. Expected ~-9%/yr.
 - Main risk: chip-equipment customers cutting orders in the next downturn.
 - Write-up: industries/tech_hardware/BHE/.
+Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered owner earnings ~$23B (adjusted earnings ~$20B at ~$70 Brent). EV $319B incl. leases, 13.9x. Exit 10x, MOS 30%. Intrinsic $80.28. Expected ~2.2%/yr. Q3 2026 adjusted earnings $10.8B on record refining margins; ARC Resources bought ($14B). Fails 20-cent test narrowly (~14c).

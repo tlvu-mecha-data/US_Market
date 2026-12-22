@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Per ADR: 1 Shell ADR = 2 ordinary shares. Shares below are ADR equivalents; Webull EPS figures are per ordinary share.
+ticker: "SHEL"
+name: "Shell plc (ADR)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # integrated oil and gas major: upstream, world's largest LNG portfolio, refining and chemicals, marketing; profit follows oil, gas and refining margins; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (per ordinary share), Q3 2026 balance sheet; Shell Q3 2026 results via Oil & Gas Journal (Oct 29 2026); Webull close 2026-12-21. Foreign filer (20-F, quarterly 6-K); SEC EDGAR not used."
+notes: "Q3 2026 adjusted earnings $10.81B (vs $5.43B a year earlier), income $12.06B, CFFO $21.0B, FCF $16.3B; net debt $39.7B, gearing 16.6%; new $5B buyback; dividend $0.3906 per ordinary share a quarter. 2026 cash capex $23-25B. Bought ARC Resources ($14B, Sep 2 2026, ~370k boe/d). LNG Canada Phase 2 FID. Q3 helped by record refining margin ($42/bbl) and liquids ~$84/bbl: 2026 is above mid-cycle. Debt includes ~$27B leases."
+
+market:
+  price: 95.28
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 2840
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8941
+  long_term_debt: 67134
+  lease_liabilities: 0
+  cash: 36425
+  short_term_investments: 0
+  operating_cash_needed: 8000
+  minority_interest: 1078
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 344877, net_income: 15842, dividends: , buybacks_net: , equity_end: , d_and_a: 25109, capex: 22971, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 180543, net_income: -21680, dividends: , buybacks_net: , equity_end: , d_and_a: 24981, capex: 16585, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 261504, net_income: 20101, dividends: , buybacks_net: , equity_end: , d_and_a: 22903, capex: 19000, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 381314, net_income: 42309, dividends: , buybacks_net: , equity_end: , d_and_a: 22393, capex: 22600, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 316620, net_income: 19359, dividends: , buybacks_net: , equity_end: , d_and_a: 23105, capex: 22993, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 284312, net_income: 16094, dividends: , buybacks_net: , equity_end: , d_and_a: 22703, capex: 19601, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 266886, net_income: 17837, dividends: , buybacks_net: , equity_end: , d_and_a: 22166, capex: 18947, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 23000 # [Inference] mid-cycle (~$70 Brent, normal refining), unlevered: adjusted earnings ~$20B (2023-25 ran
+                                   # ~$18-28B; 2026 ~$40B annualized at peak margins) + ~$3B after-tax interest incl. leases. Capex
+                                   # $23-25B ≈ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.40
+  growth_1_5: 0.02                 # [Inference] LNG growth, ARC volumes, buybacks; oil decline offsets
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

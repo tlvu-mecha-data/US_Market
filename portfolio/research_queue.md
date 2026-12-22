@@ -546,7 +546,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-90 | ~~CTRA~~ | energy | neutral | Duet | skipped | Skipped 2026-12-22: Coterra merged into Devon in 2026 (see industries/energy/DVN); no separate deep dive | 2026-12-22 |
 | IM-91 | ~~AOS~~ | building_construction | tailwind | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $38.70 vs $60.45 (~8.8%/yr; EV ~17x owner earnings ex-China; 20c narrow fail ~14c). Risk: housing, flat profit, China sale timing | 2026-12-22 |
 | IM-92 | ~~AES~~ | utilities | tailwind | Duet | skipped | Skipped 2026-12-22: AES was taken private by a GIP and EQT group in 2026 and is no longer listed | 2026-12-22 |
-| IM-93 | SHEL | energy | neutral | Duet | to do | US-listed, worth over ~$15B, not yet studied (Duet 2026-12-22, second pass: incl. foreign listings): Shell plc ADR, ~$277B; biggest first | 2026-12-22 |
+| IM-93 | ~~SHEL~~ | energy | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $39.20 vs $95.28 per ADR (~2.2%/yr; EV ~13.9x mid-cycle owner earnings; 20c narrow fail). Risk: 2026 profit at peak margins, oil and gas cycle | 2026-12-22 |
 | IM-94 | GEV | electrical_equipment | neutral | Duet | to do | US-listed, worth over ~$15B, not yet studied (Duet 2026-12-22, second pass: incl. foreign listings): GE Vernova, ~$210B; biggest first | 2026-12-22 |
 | IM-95 | TTE | energy | neutral | Duet | to do | US-listed, worth over ~$15B, not yet studied (Duet 2026-12-22, second pass: incl. foreign listings): TotalEnergies ADR, ~$187B; biggest first | 2026-12-22 |
 | IM-96 | BP | energy | neutral | Duet | to do | US-listed, worth over ~$15B, not yet studied (Duet 2026-12-22, second pass: incl. foreign listings): BP plc ADR, ~$114B; biggest first | 2026-12-22 |
