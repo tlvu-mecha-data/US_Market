@@ -35,3 +35,7 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 
 ## 6. Verdict
 **Watch at $10.62.** Cheap after the December drop; one of the closest names to its buy price, but only if profit stops falling.
+
+## Filing check (2026-12-22)
+- [Fact] FY2025 results (8-K exhibit 99.1, Mar 31 2026): sales $596.5M (-2.3%), GAAP operating income $50.6M, net income $27.9M, stock pay $5.4M (added back only in the company's adjusted figures, which are not used), D&A $21.2M, operating cash flow $42.1M, capex $18.9M, diluted shares 15.34M, cash $41.0M, debt $73.3M (new $75M five-year term loan, Dec 2025), lease liabilities $151.5M (rent inside operating profit), buybacks $10.4M; Q4 operating loss from ~$4.5M of tariff costs.
+- Starting figure: GAAP operating profit (~$48M with one-offs added back), so no double count. Cash-flow cross-check [Inference]: operating cash flow plus after-tax interest, less capex and stock pay, was ~$24M in FY2025 (working capital used $21M) and ~$54-61M in FY2023-24; the $36M used sits between. Debt, shares and cash match. **Buy price holds at $10.62.**
