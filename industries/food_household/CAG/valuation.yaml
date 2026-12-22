@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CAG"
+name: "Conagra Brands"
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "leverage"
+risk: high                 # frozen and shelf-stable food volumes falling, $2.9B write-downs in FY2026, ~4x net debt to EBITDA; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late May), indicators and Q1 FY2027 balance sheet; Conagra Q1 FY2027 results release (Sep 2026, via Finviz copy); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Bought Pinnacle Foods in FY2019 with debt. FY2026: net sales $11.28B, net loss $1.92B after $2.93B goodwill and brand write-downs. Q1 FY2027 (Aug 2026): net sales $2.6B (-1.1% organic, volume -2.1%); adjusted operating margin 11.5%; adjusted EPS $0.41; GAAP EPS $0.36 [Reference]. FY2027 guide: organic sales -3% to -1%, adjusted operating margin 10-10.5%, adjusted EPS $1.40-1.50, net leverage ~4.0x [Reference]. Dividend $1.40/share (~95% of adjusted EPS). Debt $7.76B, net $7.39B. Sold Chef Boyardee in FY2026. Owns part of Ardent Mills (flour) whose profit is in adjusted EPS; stake left in EV."
+
+market:
+  price: 12.82
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 479
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Aug 2026)"
+  short_term_debt: 820
+  long_term_debt: 6940
+  lease_liabilities: 250         # [Inference] operating leases, not split out by Webull
+  cash: 372
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 9538, net_income: 678, dividends: 356, buybacks_net: -554, equity_end: 7398, d_and_a: 333, capex: 353, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 11054, net_income: 840, dividends: 414, buybacks_net: -5, equity_end: 7875, d_and_a: 389, capex: 370, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 11185, net_income: 1299, dividends: 475, buybacks_net: 298, equity_end: 8565, d_and_a: 388, capex: 506, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 11536, net_income: 888, dividends: 582, buybacks_net: 61, equity_end: 8790, d_and_a: 375, capex: 464, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 12277, net_income: 684, dividends: 624, buybacks_net: 148, equity_end: 8755, d_and_a: 370, capex: 362, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 12051, net_income: 347, dividends: 659, buybacks_net: 14, equity_end: 8437, d_and_a: 401, capex: 388, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11613, net_income: 1152, dividends: 669, buybacks_net: 85, equity_end: 8944, d_and_a: 390, capex: 389, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 11282, net_income: -1916, dividends: 670, buybacks_net: 35, equity_end: 6352, d_and_a: 396, capex: 423, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950    # UNLEVERED [Inference]. FY2027 adjusted EPS ~$1.45 x 479m = ~$695M; plus after-tax interest ~$0.30B (debt in EV);
+                                    # less ~$40M after tax for restructuring that recurs; capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: -0.01                 # [Inference] volumes falling 2% a year
+  growth_6_10: 0.015
+  terminal_growth: 0.015
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 10                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

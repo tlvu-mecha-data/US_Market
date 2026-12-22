@@ -6229,3 +6229,8 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
 - Price $7.19 (Webull 2026-12-22), ~69% below 52-week high. Owner earnings ~$95M; EV ~$0.67B (~7x); no debt. Expected ~11%/yr even with revenue shrinking 3%/yr.
 - Main risk: AI replacing freelance work. High risk, 40% MOS.
 - Write-up: industries/internet_platforms/UPWK/.
+## 2026-12-22 — CAG (Conagra Brands) — Too hard (Duet)
+- Decision: Too hard (leverage with falling volumes). Reference intrinsic ~$5 vs $12.82 (Dec 21 close); 20%-a-year price below zero.
+- Why: $7.76B debt (~4x); FY2027 adjusted EPS $1.40-1.50 vs ~$2.8 in FY2023; $2.93B write-downs; fails 20c test.
+- Method: unlevered owner earnings ~$950M, EV/OE 15x, growth -1% then 1.5%, exit 10x, MOS 40%.
+- Review on: Q2 FY2027 results (Jan 2027).
