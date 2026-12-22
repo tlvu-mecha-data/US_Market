@@ -778,8 +778,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-090 | ~~MGY~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.65 (price $21.82, ~1.6%/yr; Q3 2026 deal to re-check) | 2026-12-22 |
 | IMS-091 | ~~HZN~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $24.60 (price $76.32, ~2.8%/yr; appears to be merged Black Hills + NorthWestern) | 2026-12-22 |
 | IMS-092 | ~~VRRM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (Avis contract repriced, CEO and CFO left, price $1.60; reference 20%/yr price $2.35 not relied on) | 2026-12-22 |
-| IMS-093 | CSW | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: CSW INDUSTRIALS, INC., public float $4.0B | 2026-12-22 |
-| IMS-094 | NPO | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Enpro Inc., public float $4.0B | 2026-12-22 |
+| IMS-093 | ~~CSW~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $156.12 (price $283.88, ~7.9%/yr) | 2026-12-22 |
+| IMS-094 | NPO | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Enpro Inc., public float $4.0B | 2026-12-22 |
 | IMS-095 | FELE | electrical_equipment | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: FRANKLIN ELECTRIC CO INC, public float $3.9B | 2026-12-22 |
 | IMS-096 | ~~HL~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: silver/gold miner, losses 2020, 2022-23 (as in the materials study); no deep dive | 2026-12-22 |
 | IMS-097 | ESI | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Element Solutions Inc, public float $3.9B | 2026-12-22 |

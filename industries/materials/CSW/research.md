@@ -2,111 +2,48 @@
 
 | | |
 |---|---|
-| Industry | materials |
-| Exchange | TODO (NYSE / Nasdaq) |
+| Industry | materials (parts and chemicals for heating, cooling and plumbing contractors) |
+| Exchange | Nasdaq [Reference] |
 | Updated | 2026-12-22 |
-| Status | Researching  <!-- Watch / Hold / Too hard / Rejected --> |
-| Intrinsic value (USD/share) | TODO |
-| Buy price (USD/share) | TODO |
-| Risk / margin of safety | TODO (low 25% / medium 30% / high 40%) |
-| ROE on start-of-year equity (5y avg) | TODO |
-| $ earned per $1 retained (5y) | TODO (hurdle $0.20) |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $247.37 |
+| Buy price (USD/share) | **$156.12** (20%-a-year price; intrinsic less 30% is $173.16; close $283.88 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity (5y avg) | 15.9% (equity years approximate) |
+| $ earned per $1 retained | 11.5c (FY2021-26, tool): fails, measured to FY2026 when deal costs and interest cut profit |
 
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2021-2026 (years end 31 Mar), quarters to Sep 2026 and Sep 2026 balance sheet [Fact].
 
-## 0. Thesis summary (write last, ≤ 10 lines)
+## 0. Thesis summary
 
-- How it makes money:
-- Why it is a great business (vs peers):
-- Management:
-- Biggest risk:
-- Valuation and buy price:
+- **How it makes money:** sells small, must-have parts and chemicals (drain pans, condensate pumps, line sets, refrigerant and
+  drain chemicals) through distributors to heating, air-conditioning and plumbing contractors, plus engineered building products [Reference].
+- **What is good:** ~42% gross margin, tiny capex (~$17M a year), revenue $0.42B (FY2021) to ~$1.25B TTM; mostly repair and
+  replacement demand [Fact/Reference].
+- **What holds it back:** spent ~$1.0B on deals in FY2026 with ~$870M of new debt, so debt is now $0.76B and amortisation is large;
+  sales are seasonal and FY2026 profit fell; the price (~22x owner earnings) assumes the deals pay off [Fact/Inference].
+- **Valuation:** owner earnings ~$245M with a full year of the deals; EV ~$5.4B = ~22x. At 8% growth and an 18x exit: intrinsic
+  $247.37, 20%-a-year price **$156.12**; expected return at $283.88 is ~7.9% a year [Inference].
 
-## 1. How the business makes money
+## 1. Numbers
 
-### 1.1 Products, customers, channels
-### 1.2 Revenue and operating profit by segment (5–10 years)
+| Year (Mar) | Revenue | Operating profit | Net income | EPS | CFO | Capex |
+|---|---|---|---|---|---|---|
+| FY2021 | 419 | 59 | 40 | 2.65 | 66 | 9 |
+| FY2022 | 626 | 97 | 66 | 4.20 | 69 | 16 |
+| FY2023 | 758 | 139 | 96 | 6.20 | 121 | 14 |
+| FY2024 | 793 | 159 | 102 | 6.52 | 164 | 17 |
+| FY2025 | 878 | 180 | 137 | 8.38 | 168 | 16 |
+| FY2026 | 1,083 | 169 | 112 | 6.70 | 150 | 17 |
+| TTM Sep 2026 | 1,254 | 212 | 128 | 7.78 | | |
 
-| Segment | 20XX | 20XX | 20XX | Operating margin | Source |
-|---|---|---|---|---|---|
+[Fact: Webull; USD millions except per share.]
 
-### 1.3 Revenue drivers (volume × price) and cost structure
-### 1.4 Capital needs: working capital, maintenance vs growth capex
+## 2. Valuation (detail in `valuation.md`)
 
-## 2. Industry and competitive position
+EV/owner earnings: OE ~$245M; growth 8%; exit 18x; buy price = lower of intrinsic less 30% and the 20%-a-year price → **$156.12**.
 
-### 2.1 Industry structure, size, growth, regulation; tailwind or headwind
-### 2.2 Peers (from `../_industry.md`)
+## 3. Verdict
 
-| Metric (5y avg) | CSW | Peer 1 | Peer 2 | Peer 3 |
-|---|---|---|---|---|
-| Gross margin | | | | |
-| Operating margin | | | | |
-| ROIC | | | | |
-| ROE (start-of-year equity) | | | | |
-| $ per $1 retained | | | | |
-| Net debt / EBITDA | | | | |
-| CFO / net income | | | | |
-| SBC / revenue | | | | |
-| Industry KPI | | | | |
-
-### 2.3 Moat and the numbers that prove it
-### 2.4 (Cyclicals) Cost position, results in bad years
-
-## 3. Management and capital allocation
-
-### 3.1 Ownership, board, insiders' stake (proxy statement)
-### 3.2 Honesty: guidance vs results
-
-| Year | Guidance | Actual | Hit? | Company's explanation |
-|---|---|---|---|---|
-
-### 3.3 Capital allocation, 10 years (where the cash went)
-
-| Period | Operating cash flow | Capex | Acquisitions | Dividends | Buybacks (net of issuance) | SBC | Change in debt |
-|---|---|---|---|---|---|---|---|
-
-### 3.4 Pay, SBC, related parties, insider trades
-
-## 4. Financials and owner earnings
-
-### 4.1 10-year summary (USD millions)
-
-| Year | Revenue | Net income | CFO | D&A | Capex | SBC | Owner earnings | Equity (end) | ROE (start equity) | Diluted shares (m) | OE/share |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-
-### 4.2 Earnings quality, one-offs, GAAP vs adjusted
-### 4.3 Balance sheet, debt, ability to survive bad years
-
-## 5. Invert: what makes this investment fail?
-
-1.
-2.
-3.
-4.
-5.
-
-### Red flags checked (`methodology/04_red_flags.md`)
-
-- [ ] No serious (★) red flag found
-- Notes:
-
-## 6. Valuation
-
-- Normalised owner earnings: ... USD m (method: ...)
-- EV now: ... → EV/OE ...x (history: low ... / median ... / high ...; industry: ...)
-- Assumptions: growth ...%, reinvestment ROIC ...%, exit EV/OE ...x, discount rate ...%
-- Intrinsic value: ... USD/share; margin of safety ...% → ... USD/share
-- Highest price for 20% a year: ... USD/share
-- **Buy price: ... USD/share** (details: `valuation.md`)
-
-## 7. Decision and what would change it
-
-- Decision:
-- What to watch each quarter:
-- What would prove the thesis wrong (sell / reject):
-
-## Sources read
-
-| Document | Year | Link / file | Notes |
-|---|---|---|---|
+**Watch.** A good niche business, now with debt from a big deal year. Review on Q3 FY2027 results (Jan-Feb 2027).

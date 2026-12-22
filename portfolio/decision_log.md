@@ -6541,3 +6541,10 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 ## 2026-12-22 — BIDU — Watch $52.97 vs $63.15 (~14%/yr, after haircut on China cash); fails 20c (-8c)
 - Biggest risk: regulation, VIE, cash kept, 2025 negative cash flow
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CSW (CSW Industrials) — Watch at $156.12 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $156.12 (20%-a-year price; intrinsic $247.37). Price $283.88 (2026-12-19); ~7.9%/yr expected.
+- Why: HVAC and plumbing contractor parts and chemicals, ~42% gross margin, tiny capex; ~$1.0B of deals in FY2026 with ~$870M new
+  debt; ROE ~16%; retained test fails (11.5c) measured to deal-hit FY2026.
+- Method: EV/owner earnings ~$245M; EV ~$5.4B = ~22x; growth 8%, exit 18x, MOS 30%. Webull FY2021-26 and TTM.
+- Review on: Q3 FY2027 results (Jan-Feb 2027).
