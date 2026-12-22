@@ -37,3 +37,7 @@ See `valuation.md`: intrinsic $88.29, buy price $52.97, expected return 14.0%, E
 
 ## 9. Verdict
 Watch. Statistically cheap with a large cash pile, but the core is shrinking and management keeps the cash instead of returning it.
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 20-F): revenue RMB129.1B, GAAP operating loss RMB5.8B after a RMB16.2B write-down of the core search assets, so RMB10.4B before it; stock pay RMB3.6B (already a cost); operating cash flow -RMB3.0B; debt RMB89.6B at year end, RMB105.1B at Q3 2026 as modelled; diluted shares ~2.74B ordinary (343M ADS) vs 340M used. 2026 operating profit has kept falling (RMB3.2B, 3.0B, 0.6B in Q1-Q3; TTM RMB8.3B). The old owner earnings ($2.0B) came from normalised net income, which includes interest and investment income on the cash and stakes the model already counts. Restated unlevered at ~$1.05B. Buy price changed from $52.97 to $31.94 (intrinsic $53.24); at $63.15 it no longer earns a return.

@@ -36,7 +36,7 @@ history:
   - {year: 2025, revenue: 18440, net_income: 666, dividends: 0, buybacks_net: 778, equity_end: 37630, d_and_a: 3050, capex: 1917, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 2000
+  normalized_owner_earnings: 1050  # UNLEVERED (annual-report check 2026-12-22). GAAP operating profit excluding the RMB16.2B write-down was RMB10.4B in FY2025; TTM to Q3 2026 only RMB8.3B (Q3 RMB0.6B). Use ~RMB9.3B x (1 - 21% tax) = ~RMB7.4B (~$1.05B at 7.0). Stock pay already a cost. Was $2.0B from normalised net income, which includes interest and investment income on cash and stakes the model already counts.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
