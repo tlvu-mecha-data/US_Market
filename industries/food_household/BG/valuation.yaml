@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BG"
+name: "Bunge Global"
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "leverage"
+risk: high                 # crop crushing and grain trading margins swing with harvests, trade wars and biofuel rules; $16.7B debt after Viterra; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance sheet; Bunge Q3 2026 8-K exhibit 99.1 (29 Oct 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Merged with Viterra (grain handler) in July 2025, paid mostly in shares: shares rose from ~134M to ~192M. Adjusted EPS by year (Webull normalized): 2018 $1.44, 2019 -$1.04, 2020 $7.49, 2021 $13.14, 2022 $11.07, 2023 $15.60, 2024 $7.95, 2025 $5.89; 2026 guide $9.25-9.75 kept in Q3 [Reference]. Q3 2026: adjusted EPS $2.56, adjusted EBIT $846M; YTD adjusted funds from operations $2.0B; capex 2026 toward top of $1.5-1.7B; D&A ~$975M; net interest $640-670M; YTD buybacks $249M, dividends $414M [Reference]. $82M charge on selling Brazil sugarcane mill; Ukraine war charges [Reference]. Readily marketable inventories $14.7B (not counted as cash; they back much of the $6.5B short-term debt). Equity stakes ($1.6B) left in EV."
+
+market:
+  price: 87.50
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 194
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7802          # short-term notes $6,471M + current long-term debt and leases $1,331M
+  long_term_debt: 8944
+  lease_liabilities: 0           # in the debt lines above
+  cash: 524
+  short_term_investments: 1635
+  operating_cash_needed: 500
+  minority_interest: 1584
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 45743, net_income: 233, dividends: 305, buybacks_net: -11, equity_end: 6170, d_and_a: 622, capex: 493, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 41140, net_income: -1322, dividends: 317, buybacks_net: -17, equity_end: 5900, d_and_a: 548, capex: 524, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 41404, net_income: 1121, dividends: 316, buybacks_net: 91, equity_end: 6880, d_and_a: 435, capex: 365, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 59152, net_income: 2044, dividends: 323, buybacks_net: -16, equity_end: 8700, d_and_a: 424, capex: 399, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 67232, net_income: 1610, dividends: 349, buybacks_net: 108, equity_end: 10560, d_and_a: 408, capex: 555, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 59540, net_income: 2243, dividends: 383, buybacks_net: 591, equity_end: 10830, d_and_a: 451, capex: 1122, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 53108, net_income: 1137, dividends: 378, buybacks_net: 1089, equity_end: 9920, d_and_a: 468, capex: 1376, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 70329, net_income: 816, dividends: 459, buybacks_net: 551, equity_end: 16030, d_and_a: 703, capex: 1723, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2200   # UNLEVERED [Inference]. Through-cycle adjusted EPS ~$9 (2026 guide ~$9.50; 2021-23 boom $11-16; 2024-25 $6-8) x 192m = ~$1.73B,
+                                    # plus after-tax net interest ~$0.5B (all debt counted in EV). Assumes upkeep capex ~ D&A (~$1.0B); the rest of the $1.6B capex is growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50                # dividend ~$2.80/share plus buybacks
+  holding_years: 5
+  exit_ev_oe: 11                    # [Inference] same as ADM
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

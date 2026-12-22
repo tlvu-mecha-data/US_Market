@@ -5810,3 +5810,8 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
   net income below 2019, retained test fails.
 - Method: EV/owner earnings ~$252M; EV ~$7.1B = ~28x; growth 8%, exit 18x, MOS 30%. Webull FY2019-25 and TTM.
 - Review on: Q4 2026 results (Jan 2027).
+## 2026-12-22 — BG (Bunge Global) — Too hard (Duet)
+- Decision: Too hard (leverage plus commodity swings). Reference intrinsic ~$75 vs $87.50 (Dec 21 close); 20%-a-year price below zero.
+- Why: $16.7B debt and $1.6B minority after Viterra; adjusted EPS swings widely; fails 20c test (-6.7c).
+- Method: unlevered owner earnings ~$2.2B, EV/OE 15x, growth 3%, exit 11x, MOS 40%. Counting half of marketable inventories as cash gives intrinsic ~$111, buy ~$27.
+- Review on: 2026 results (Feb 2027).
