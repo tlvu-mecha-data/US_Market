@@ -8575,3 +8575,9 @@ QXO (Brad Jacobs' roll-up of building products distribution; bought Beacon Roofi
 
 ## 2026-12-22 — IOSP — Watch, buy price $59.74 (Duet)
 - Price $76.51 (Dec 19 close), ~12.5%/yr, ~22% above the buy price. Owner earnings ~$140M vs EV ~$1.63B; no debt; 20c borderline (21c adjusted). Details: `industries/materials/IOSP/`.
+
+## 2026-12-22 — RIG — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Transocean (offshore deepwater drilling rigs). Too hard: deep-cycle business with net losses every year: -$1,255M (2019), -$567M (2020), -$592M (2021), -$621M (2022), -$954M (2023), -$512M (2024), -$2,915M (2025, incl. $3.0B write-downs) (Webull); diluted shares 612m (2019) to 960m (2025) and ~2.2B total shares in Dec 2026 after debt swaps and a merger; large debt. Fails the basic test of earning money across a cycle. Price $4.93 (Dec 21 close), ~$10.7B.
+
+## 2026-12-22 — WLK — Watch, buy price $26.40 (Duet, large industrials/materials/energy/utilities lane)
+Westlake (PVC, caustic soda, polyethylene plus housing products; Chao family ~74%). Buy price $26.40 vs $56.75 (Dec 21 close), expected ~6.8%/yr if profit returns to mid-cycle. ~11x mid-cycle unlevered owner earnings of ~$0.87B (net income ~$750M + after-tax interest). Deep trough: 2025 loss $1.5B after $1.37B write-downs, 2026 near break-even. Lean pass on Webull only. Medium risk, MOS 35%, exit 9x.

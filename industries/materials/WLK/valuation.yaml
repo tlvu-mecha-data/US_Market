@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions. Price: USD per share. Shares: millions, diluted.
+ticker: "WLK"
+name: "Westlake Corporation"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical commodity chemicals (PVC, caustic soda, polyethylene) plus steadier housing products; Chao family controls ~74%; MOS 35%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, 2026 quarters and Q3 2026 balance sheet. No company release read this pass; numbers not checked against the 10-K."
+notes: "Lean deep dive 2026-12-22 (Duet large lane, US $5-15B list). Two segments: Performance and Essential Materials (chlor-alkali, PVC, polyethylene) and Housing and Infrastructure Products (pipe, siding, roofing). 2025 loss after $1.37B of write-downs; 2026 quarters -$168M, +$259M, +$6M. Sep 2026: debt $5.08B, cash and short-term investments $1.97B, equity investments $1.04B, minority $0.51B (Westlake Chemical Partners). Buys back a little, dividend ~$2.13/share."
+
+market:
+  price: 56.75             # USD per share, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 128.0
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 13
+  long_term_debt: 5064
+  lease_liabilities: 0     # TODO: need operating lease liabilities from the 10-K
+  cash: 1971
+  short_term_investments: 0
+  operating_cash_needed: 230  # ~2% of sales
+  minority_interest: 506
+  non_operating_assets: 1040  # equity-method investments
+
+# history: Webull annual; 2025 write-downs of $1,367M added back. equity_end left blank.
+history:
+  - {year: 2019, revenue: 8118, net_income: 419, dividends: 132, buybacks_net: -33, equity_end: , d_and_a: 713, capex: 787, sbc: , interest_expense: 116, other_adjustments: 0}
+  - {year: 2020, revenue: 7504, net_income: 329, dividends: 137, buybacks_net: 54, equity_end: , d_and_a: 773, capex: 525, sbc: , interest_expense: 140, other_adjustments: 0}
+  - {year: 2021, revenue: 11778, net_income: 2005, dividends: 145, buybacks_net: 30, equity_end: , d_and_a: 840, capex: 658, sbc: , interest_expense: 130, other_adjustments: 0}
+  - {year: 2022, revenue: 15794, net_income: 2235, dividends: 169, buybacks_net: 101, equity_end: , d_and_a: 1056, capex: 1108, sbc: , interest_expense: 172, other_adjustments: 0}
+  - {year: 2023, revenue: 12548, net_income: 476, dividends: 221, buybacks_net: -21, equity_end: , d_and_a: 1097, capex: 1034, sbc: , interest_expense: 159, other_adjustments: 0}
+  - {year: 2024, revenue: 12142, net_income: 599, dividends: 264, buybacks_net: 47, equity_end: , d_and_a: 1114, capex: 1008, sbc: , interest_expense: 153, other_adjustments: 0}
+  - {year: 2025, revenue: 11170, net_income: -1501, dividends: 272, buybacks_net: 63, equity_end: , d_and_a: 1178, capex: 995, sbc: , interest_expense: 157, other_adjustments: 1367}
+
+assumptions:
+  normalized_owner_earnings: 870   # UNLEVERED. [Inference] mid-cycle net income ~$750M (2019-20 and 2023-24 ~$0.33-0.6B, adjusted
+                                   # 2023 ~$0.9B; 2021-22 boom ~$2.1B; 2025-26 trough ~$0), maintenance capex ~ D&A, + after-tax
+                                   # interest ~$0.12B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9                    # [Guess] commodity chemicals; LyondellBasell and Dow use similar exits
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
