@@ -10755,9 +10755,9 @@ Madison Square Garden Entertainment. Owner earnings ~$110M (operating profit bef
 DoorDash agreed in Oct 2026 to buy Instacart for ~$65 a share (at least 75% cash), close expected late 2027 or 1H 2028 after antitrust review. Price $56.33 (Dec 22). Standalone reference: owner earnings ~$480M, intrinsic ~$47, buy ~$28. No debt; guidance withdrawn. Revisit if the deal is dropped.
 ## 2026-12-22 — LFST (LifeStance) — Watch at $3.09 (Duet lane)
 - Price $15.16; ~66x owner earnings ~$90m; first profits in 2025; revenue +20%/yr. ~-12%/yr.
-## 2026-12-22 — MAC (The Macerich Company) — Watch at $n/a (Duet)
+## 2026-12-22 — MAC (The Macerich Company) — Rejected (Duet)
 
-- Decision: Watch. Buy price $n/a. Price $22.90; ~about -2%/yr expected.
+- Decision: Rejected (poor business). No buy price: no price returns 20% a year. Price $22.90; ~about -2%/yr expected.
 - Why: Mall REIT with four years of losses and heavy debt
 - Method: EV / owner earnings, REIT version
 - Review on: next annual results (early 2027).

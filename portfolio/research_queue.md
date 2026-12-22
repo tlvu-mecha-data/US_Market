@@ -2521,8 +2521,8 @@ Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (We
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| 86-1 | ~~CTRE~~ | real_estate | neutral | Duet | done | 86-1 | 2026-12-22 |
-| 86-2 | ~~MAC~~ | real_estate | neutral | Duet | done | 86-2 | 2026-12-22 |
+| 86-1 | ~~CTRE~~ | real_estate | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $21.82 vs $39.25 (~8%/yr). Risk: Medicaid cuts on nursing-home tenants, growth paid with new shares | 2026-12-22 |
+| 86-2 | ~~MAC~~ | real_estate | neutral | Duet | done | Deep dive done Duet 2026-12-22: Rejected (losses FY2022-25, $5.2B debt, malls a headwind; no price returns 20%/yr) | 2026-12-22 |
 | 86-3 | OUT | real_estate | neutral | Duet | in progress | No write-up yet: OUTFRONT Media (billboard REIT), $6.0B | 2026-12-22 |
 | 86-4 | ACT | insurance | neutral | Duet | open | No write-up yet: Enact Holdings (mortgage insurer, ~81% Genworth), $5.6B | 2026-12-22 |
 | 86-5 | MAIN | asset_managers_brokers | neutral | Duet | open | No write-up yet: Main Street Capital (internally managed BDC), $5.5B | 2026-12-22 |
