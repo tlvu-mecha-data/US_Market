@@ -1181,8 +1181,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-83 | ~~CBU~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.23 (~10.3%/yr at $52.70) | 2026-12-22 |
 | FM-84 | ~~KMPR~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (no steady underwriting profit; 2026 write-off) | 2026-12-22 |
 | FM-85 | ~~NLY~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (levered mortgage-rate bet; book per share down by half since 2016) | 2026-12-22 |
-| FM-86 | AGNC | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AGNC, mortgage REIT, 10.4B | 2026-12-22 |
-| FM-87 | STWD | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Starwood Property, commercial mortgage REIT, 4.0B | 2026-12-22 |
+| FM-86 | ~~AGNC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (levered mortgage-rate bet; book per share halved since 2016) | 2026-12-22 |
+| FM-87 | STWD | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Starwood Property, commercial mortgage REIT, 4.0B | 2026-12-22 |
 ## Duet lane: mid and small cap health care and staples with no deep dive yet (added 2026-12-22)
 
 S&P 400 and good small caps in health care and consumer staples, plus a few bigger names no other lane listed (foreign filers, new

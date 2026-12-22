@@ -7704,3 +7704,7 @@ Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — EGHT — Too hard (Duet)
 - EGHT: Too hard. ~3% GAAP margin, flat revenue.
 - Revisit: Two years of GAAP operating margin above ~8% with revenue growing again.
+
+## 2026-12-22 — AGNC (AGNC Investment Corp.) — Too hard (Duet)
+- Price $8.15 (Webull close 2026-12-19), TTM EPS $0.02, book $9.16 (P/B 0.89x).
+- Owner earnings depend on interest-rate spreads and hedging, not on a business we can judge; book value per share has halved since 2016. Write-up: industries/real_estate/AGNC/.
