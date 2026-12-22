@@ -11782,3 +11782,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — PDFS — second look, stays Too hard (Duet)
 
 - PDF Solutions: TTM GAAP earnings $0.38 a share vs price $34.11 (P/E ~90); latest quarter a small loss. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — WOLF — second look, stays Too hard (Duet)
+
+- Wolfspeed: TTM GAAP earnings of $26.89 a share are about the whole $26.96 price, a one-off gain from its 2026 debt restructuring; the business still loses money. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
