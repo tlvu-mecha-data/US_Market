@@ -7007,3 +7007,5 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: turnaround working (operating profit ~$220M TTM, debt down to $547M), but long record of write-offs and losses; Q3 2026 margin may include one-off tariff refunds.
 - Main risk: shoe fashion cycles and tariffs.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — KOF (Coca-Cola FEMSA) — Watch at $44.10 (Duet foreign lane)
+- Price $112.10; ~19x owner earnings ~$1.36bn; passes 20c (21c); modest debt; heavy capex. ~0.6%/yr.
