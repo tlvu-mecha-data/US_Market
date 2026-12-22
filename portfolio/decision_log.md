@@ -6107,3 +6107,5 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Shopee/Garena/Monee turned from −$2.0B (2021) to +$1.76B TTM net income; risks: TikTok Shop competition, one hit game, ~$10B loan book,
   founder control. 20c too early (accumulated deficit).
 - Research: `industries/internet_platforms/SE/`.
+## 2026-12-22 — ATRC (AtriCure) — Too hard (Duet)
+- Price $62.49 (close 2026-12-21). Just turned profitable (TTM operating income ~$17m on ~$590m revenue); ~$3.1B value rests on future margins.

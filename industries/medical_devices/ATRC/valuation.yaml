@@ -1,0 +1,51 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ATRC"
+name: "AtriCure, Inc."
+industry: "medical_devices"
+type: operating
+status: too_hard
+too_hard_reason: "Only just profitable: operating income ~$17m over the last four quarters on ~$590m of revenue, after years of losses (retained earnings -$400m). No steady owner earnings to value; at ~$3.1B the price depends entirely on future margins"
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Devices for treating atrial fibrillation during heart surgery (ablation, AtriClip left atrial appendage clip) and nerve-freezing pain relief. Revenue ~$590m TTM, growing ~10-15%; TTM operating income $17m. Debt $91m, cash $187m. Reference only: owner earnings set to ~$13m (TTM operating income after 23% tax)."
+
+market:
+  price: 62.49             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 49.8   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2
+  long_term_debt: 61
+  lease_liabilities: 28
+  cash: 187
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2026, revenue: 590, net_income: 15, dividends: 0, buybacks_net: , equity_end: 533, d_and_a: , capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 13
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.12
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
