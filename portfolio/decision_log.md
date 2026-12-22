@@ -6133,3 +6133,5 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
   20c passes narrowly (23c) to strong 2025.
 - Method: EV/owner earnings ~$260M at a normal margin; EV ~$4.6B = ~18x; growth 6%, exit 12x, MOS 35%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — OMCL (Omnicell) — Watch at $19.14 (Duet small cap / foreign lane)
+- Price $32.75 (close 2026-12-21); ~4.6%/yr. Profit recovering from near zero (2022-25); net cash; EV ~16x owner earnings ~$80m. Fails 20c.
