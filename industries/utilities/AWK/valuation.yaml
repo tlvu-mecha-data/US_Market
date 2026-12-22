@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AWK"
+name: "American Water Works Company, Inc."
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS); standalone, before the Essential Utilities merger
+status: watch
+too_hard_reason: ""
+risk: low                  # largest US regulated water and wastewater utility (~14 states); very stable demand; pending all-stock merger with Essential Utilities (close target end Q1 2027); MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; American Water Q3 2026 results (8-K Ex. 99.1, Oct 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $1.94, adjusted $2.00 (vs $1.89). 2026 adjusted EPS narrowed to $6.07-6.12; standalone 2027 $6.53-6.63 (~+8%). Long-term standalone: EPS +7-9%, rate base +8-9%, dividend +7-9%. Capex ~$3.7B 2026, $4.1B 2027, $20B+ 2026-30. ~$284M of new annual revenue authorized in 2026; $360M more pending. Essential Utilities merger: fixed exchange ratio, three states approved, settlements in PA, NC, TX; target close by end Q1 2027."
+
+market:
+  price: 151.50
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 199
+
+history:
+  - {year: 2019, revenue: 3610, net_income: 621, dividends: , buybacks_net: , equity_end: , d_and_a: 582, capex: }
+  - {year: 2020, revenue: 3777, net_income: 709, dividends: , buybacks_net: , equity_end: , d_and_a: 604, capex: }
+  - {year: 2021, revenue: 3930, net_income: 1263, dividends: , buybacks_net: , equity_end: , d_and_a: 636, capex: }
+  - {year: 2022, revenue: 3792, net_income: 820, dividends: , buybacks_net: , equity_end: , d_and_a: 649, capex: }
+  - {year: 2023, revenue: 4234, net_income: 944, dividends: , buybacks_net: , equity_end: , d_and_a: 704, capex: }
+  - {year: 2024, revenue: 4684, net_income: 1051, dividends: , buybacks_net: , equity_end: , d_and_a: 788, capex: }
+  - {year: 2025, revenue: 5140, net_income: 1111, dividends: , buybacks_net: , equity_end: , d_and_a: 894, capex: }
+
+financial:
+  bvps: 59.92               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.105    # [Inference] 2026 adjusted EPS ~$6.10 / start-2026 BVPS ~$58 = 10.5%; GAAP ~9.5-10% 2022-25
+  retention: 0.42           # [Fact-based] dividend ~$3.54 vs EPS ~$6.10
+  eps_normalized: 6.10      # [Fact] narrowed 2026 adjusted guidance $6.07-6.12
+  growth_1_5: 0.075         # [Fact] standalone target 7-9%; 2027 guide ~+8%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.0              # [Inference] ~19x year-5 EPS (water utilities trade richer); trades ~2.53x book, ~24.8x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30
