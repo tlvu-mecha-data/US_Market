@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "YUMC"
+name: "Yum China Holdings, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # all profit from mainland China (US-China tension, US listing risk, consumer deflation, RMB);
+                           # same-store sales down (-1% YTD, -3% Q3 2026); $1.55B short-term loan for the Pizza Hut brand
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov not used); Q3 2026 results press release (PR Newswire stored copy, 3 Nov 2026): Pizza Hut brand purchase, balance sheet, 2026 outlook, 2027-28 return plan; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Bought the Pizza Hut brand for mainland China on 7 Aug 2026 (intangibles +$1.27B, 'acquisition of intangible assets' $1,202M YTD), paid with short-term borrowings ($1,549M at 30 Sep). Ends the Pizza Hut license fee to Yum! Brands [Inference: ~3% of Pizza Hut sales]. Equity raised $2.2B in the 2020 Hong Kong listing; large cash pile keeps ROE low."
+
+market:
+  price: 51.56             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 342    # 339M outstanding 30 Sep 2026; Q3 diluted average 343M; buybacks continuing
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1549    # short-term bank borrowings (Pizza Hut brand)
+  long_term_debt: 53       # finance leases
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 2337               # cash $535M + short-term investments $1,132M + long-term bank deposits and notes $670M
+  short_term_investments: 0
+  operating_cash_needed: 300   # [Inference] restaurants run on negative working capital; keep a buffer
+  minority_interest: 0     # owner earnings below are after minority interests, so minorities are left out of EV
+  non_operating_assets: 400    # other long-term investments ~$497M (equity stakes); taken at ~$400M
+
+history:
+  - {year: 2018, revenue: 8415, net_income: 708, dividends: 161, buybacks_net: 307, equity_end: 2873, d_and_a: 445, capex: 470, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 8776, net_income: 713, dividends: 181, buybacks_net: 265, equity_end: 3077, d_and_a: 428, capex: 435, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 8263, net_income: 784, dividends: 95, buybacks_net: -2187, equity_end: 6206, d_and_a: 450, capex: 419, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 9853, net_income: 990, dividends: 203, buybacks_net: 75, equity_end: 7056, d_and_a: 516, capex: 689, sbc: , interest_expense: 0, other_adjustments: -450}  # ~$594m pre-tax gain on the Hangzhou KFC step-up, ~$450m after tax [Inference]
+  - {year: 2022, revenue: 9569, net_income: 442, dividends: 202, buybacks_net: 466, equity_end: 6482, d_and_a: 602, capex: 679, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 10978, net_income: 827, dividends: 216, buybacks_net: 613, equity_end: 6405, d_and_a: 453, capex: 710, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 11303, net_income: 911, dividends: 248, buybacks_net: 1249, equity_end: 5728, d_and_a: 476, capex: 705, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11797, net_income: 929, dividends: 353, buybacks_net: 1144, equity_end: 5379, d_and_a: 448, capex: 626, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000  # UNLEVERED, after minorities and stock pay. TTM to Q3 2026 net income $1,004M (FY2025 $929M).
+                                   # Remove after-tax net interest income (~$31M; cash is counted in EV). Add the Pizza Hut license
+                                   # fee no longer paid, not yet in TTM (~$45M after tax) [Inference]. Maintenance capex ~ D&A
+                                   # (~$480M); the rest of capex ($600-700M) builds new stores. 2026 profit helped by a stronger RMB.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.06                 # [Inference] stores +12% in 2026 but new stores are smaller (KCOFFEE, Pizza Hut WOW), more
+                                   # franchised, and same-store sales are falling; operating profit +6% ex-FX YTD
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Fact] plans to return ~100% of free cash flow 2027-28 ($0.9B to >$1B a year)
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] China discount; ~17x today
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk: China and US-listing risk
+  buy_price_override:

@@ -2937,3 +2937,12 @@ Format:
   on goodwill-heavy equity, net debt ~$6.0B. Retained test not meaningful (carve-out accounts).
 - Method: EV/owner earnings ~$1.5B unlevered; EV $29.9B = 19.9x; growth 5%, exit 15x, MOS 30%. Webull FY2022-25 + Q3 2026.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — YUMC (Yum China) — Watch at $32.09 (Duet)
+
+- Decision: Watch. Buy price $32.09 (20%-a-year price with a 13x exit; intrinsic $54.46 less 40% is $32.68). Price $51.56
+  (2026-12-21); ~7%/yr expected.
+- Why: China's biggest restaurant group (KFC, Pizza Hut), net cash ~$0.8B, returns ~all free cash; bought the Pizza Hut China brand
+  (Aug 2026, $1.55B short-term loans); but same-store sales falling (-3% Q3), all profit in China, 20c test fails (5-7c).
+- Method: EV/owner earnings ~$1.0B; EV $16.8B = 16.8x; growth 6%, 90% paid out, exit 13x, MOS 40%. Webull FY2018-25 + Q3 2026 release.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/4x2UVo3JNB3JgjzGyD1iTv
