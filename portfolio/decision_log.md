@@ -4422,6 +4422,8 @@ Format:
 - Price $21.36 (Webull 2026-12-22). Owner earnings ~$1.0B unlevered (op profit + acquired amortization + special charges, after tax; checks with FCF) [Inference]; EV ~$10.3B = ~10x. Growth −1%/1%, exit 9x, MOS 40% (high risk): intrinsic $22, ~6%/yr expected.
 - Main risk: shrinking revenue carrying ~$5.8B debt (~2.9x cash profit).
 - Write-up: `industries/software/OTEX/`.
+
+## 2026-12-22 — CMI — Watch, buy price $290.80 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unlevered at a normal ~16.5% EBITDA margin (2026 record ~18.2% gives ~$4.3B); EV ~$65.6B = 17.3x. Growth 7%/5%, exit 16x, MOS 30%. Expected ~10.5%/yr. 20-cent test borderline (~18c on EPS; market value passes). Risks: truck cycle, data-center generator wave, Accelera losses, emissions history.
 
 ## 2026-12-22 — CZR (Caesars Entertainment) — Too hard (Duet)
@@ -4492,6 +4494,8 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
   ~$0.25B recurring charges, 24% tax); EV ~$11.4B = ~12.7x. Growth 2%, exit 9x, MOS 40% → intrinsic $45.16, buy price $22.34, ~2.6%/yr.
 - EV-related write-downs $747M (2024) and $925M (2025); GAAP EPS $4.44 (2018) → $1.28 (2025); 20c fails. Net debt ~$1.4B.
 - Review on: Q4 2026 results (Feb 2027). Research: `industries/autos/BWA/`.
+
+## 2026-12-22 — EXC — Watch, buy price $20.93 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 split. BVPS $29.11, ROE ~10%, 2026 adjusted EPS $2.85-2.91, growth near top of 5-7%. Fair P/B 1.03x, intrinsic $29.90, MOS 30%. Expected ~7.6%/yr. 20-cent test borderline (~23c since split). Risks: low allowed ROEs, regulators, $53B debt.
 ## 2026-12-22 — EG (Everest Group) — Watch at $300.09 (Duet)
 
@@ -4553,6 +4557,8 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 - Method: EV/owner earnings ~$820M unlevered; EV $10.1B (floor plan and AN Finance debt excluded) = 12.3x; growth 3%, exit 12x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — URI — Watch, buy price $399.63 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unlevered in a normal year (~$3.85B 2026 run-rate); EV ~$83.9B = 24.0x. Growth 7%/5%, exit 15x, MOS 30%. Expected ~1.7%/yr. 20-cent test fails on EPS (~15c), passes on market value. Risks: construction cycle, fleet reinvestment, debt.
 
 ## 2026-12-22 — HUM (Humana) — Watch at $174.01 (Duet)
@@ -4623,6 +4629,8 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 - Why: diversified apartments, but 21x EV/OE, 3.5% growth, $0.8B minority interest.
 - Method: EV/owner earnings ~$0.88B before interest (Q3 2026 run-rate ex gain), growth 3.5%, exit 17x, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — PEG — Watch, buy price $35.53 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 operating EPS $4.28-4.40, growth 6-8% to 2030, $24-28B capex with no new equity. Fair P/B 1.46x, intrinsic $50.76, MOS 30%. Expected ~6.0%/yr. 20-cent test unclear (GAAP noisy, fossil sale). Risks: nuclear prices/tax credit, NJ regulation, debt.
 ## 2026-12-22 — LYV — Too hard (reference $8.85)
 - Biggest risk: Ticketmaster antitrust case
@@ -4687,6 +4695,8 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 - Method: EV/owner earnings ~$350M unlevered; EV $7.2B; growth 4%/3%/3%, exit 16x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — VLO — Watch, buy price $114.40 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4.7B unlevered (2019-25 avg net ~$3.9B, fewer shares); EV ~$106.5B = 22.7x. Growth 3%/2%, exit 11x, MOS 40% (high risk, like PSX). Expected ~-5%/yr on normal margins. Q3 2026 EPS $23.89 is a boom. Near-zero net debt; shares down a third since 2019.
 ## 2026-12-22 — DIOD (Diodes) — Watch, buy price $35.27 (Duet)
 - Price $79.78 (Webull 2026-12-22, down 6.5% on the day). Mid-cycle owner earnings ~$170M unlevered [Inference]; EV ~$3.6B = ~21x. Growth 6%/5%, exit 14x, MOS 30%: intrinsic $68, ~0%/yr expected.
@@ -4723,6 +4733,7 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 - Main risk: ~$2.5B debt on a business tied to falling cash use.
 - Write-up: `industries/tech_hardware/NATL/`.
 
+## 2026-12-22 — AME — Watch, buy price $99.08 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unlevered (2026 adjusted EPS $8.53-8.57 x 231M + after-tax interest; FCF ~124% of adjusted profit in Q3); EV ~$62.1B = 28.9x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~1.9%/yr. 20-cent test fails on EPS (~10.5c). Risks: serial acquisitions, goodwill.
 ## 2026-12-22 — CHEF (The Chefs' Warehouse) — Watch, buy price $28.64 (Duet)
 - Price $117.86 (close 2026-12-21). Unlevered owner earnings ~$175m [Inference], EV/OE ~31x. Intrinsic ~$61.85. Expected ~−4.5%/yr.
@@ -4784,6 +4795,8 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 - Price $59.11 (Webull 2026-12-22). Owner earnings ~$105M unlevered after stock pay [Inference]; EV ~$3.7B = ~35x. Growth 12%/7%, exit 18x, MOS 30%: intrinsic $41, ~1%/yr expected.
 - Main risk: GAAP profitable only since 2025; small-bank mergers shrink the customer base.
 - Write-up: `industries/software/QTWO/`.
+
+## 2026-12-22 — OXY — Watch, buy price $10.40 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0B before interest and preferred (~$70 oil); EV ~$69.7B incl. preferred at 110% = 17.4x. Growth 2%, exit 10x, MOS 35% (like COP). Expected ~-2%/yr. Debt cut to $10.0B principal in 2026 with OxyChem sale cash. 20-cent test fails (Anadarko deal). Risks: oil price, preferred, past costly deals.
 
 ## 2026-12-22 — STZ (Constellation Brands) — Watch at $45.20 (Duet)
@@ -4828,6 +4841,8 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 ## 2026-12-22 — PPC (Pilgrim's Pride) — Watch, buy price $5.74 (Duet)
 - Price $29.20 (close 2026-12-21). Mid-cycle owner earnings ~$600m [Inference], EV/OE ~16x. Intrinsic ~$24. Expected ~−1%/yr. High risk, 35% MOS.
 - Fails 20-cent test. Main risk: chicken down-cycle; JBS control.
+
+## 2026-12-22 — XEL — Watch, buy price $31.10 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 ongoing EPS $4.10-4.16, 2027 $4.48-4.62, long-term 6-8+%. Fair P/B 1.11x, intrinsic $44.42, MOS 30%. Expected ~4.9%/yr. 20-cent test fails. Risks: wildfires, dilution, ~$70B capex plan.
 
 ## 2026-12-22 — LIF (Life360) — Too hard (Duet)
@@ -4873,6 +4888,8 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 - Price $64.15 (Webull 2026-12-22). Owner earnings ~$125M unlevered [Inference]; EV ~$3.1B = ~25x. Growth 7%/5%, exit 16x, MOS 30%: intrinsic $48, ~1.5%/yr expected.
 - ROE ~15%; 20-cent test passes (61 cents). Main risk: slowing growth; depends on security dealers.
 - Write-up: `industries/software/ALRM/`.
+
+## 2026-12-22 — ROK — Watch, buy price $189.81 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlevered (FY2027 adjusted EPS $14.50-15.50; FY2026 FCF $1.70B); EV ~$47.7B = 27.3x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~3.6%/yr. 20-cent test fails/borderline. Risks: automation cycle, competition, small equity after buybacks.
 
 ## 2026-12-22 — NTAP — Watch, buy price $97.49
@@ -4915,6 +4932,8 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 ## 2026-12-22 — PTC — Watch, buy price $87.13
 - Biggest risk: Manufacturing slowdown; heavy stock pay
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — OTIS — Watch, buy price $32.77 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlevered (2026 adjusted EPS $4.01-4.05, adjusted FCF ~$1.5B); EV ~$34.9B = 19.9x. Growth 5%/4%, exit 17x, MOS 30%. Expected ~6.7%/yr. 20-cent test fails (~14c). Risks: China, thin new-equipment margins, negative equity.
 ## 2026-12-22 — VMI (Valmont) — Watch at $227.54 (Duet mid/small cap lane)
 
@@ -4968,6 +4987,7 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Method: EV/owner earnings ~$630M before interest (taxed); EV $13.1B = 20.8x; growth 3%, exit 12x, MOS 35%. Webull FY2020-25.
 - Review on: Q4 2026 results (Feb 2027).
 
+## 2026-12-22 — BKR — Watch, buy price $20.33 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevered (adjusted EPS ~$2.85 with Chart + after-tax interest); EV ~$62.0B = 18.2x. Growth 6%/4%, exit 13x, MOS 30%. Expected ~5.0%/yr. Record IET backlog $39.4B. Risks: Chart debt, oilfield cycle, GE-era write-offs.
 
 ## 2026-12-22 — MTN (Vail Resorts) — Watch at $1.40 (Duet)
@@ -5007,6 +5027,8 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 - Method: unlevered owner earnings ~$1.5B (underlying EPS ~$7.50), EV/OE 19.9x, growth 8%/6%, exit 15x, MOS 30%.
 - Review on: Q4 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — ETR — Watch, buy price $34.49 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 adjusted EPS $4.35-4.45, growth ~8%. Fair P/B 1.17x, intrinsic $49.27, MOS 30%. Expected ~2.0%/yr. 20-cent test fails (~9c). Risks: hurricanes, dilution ($2.1B forward equity), Meta/Google concentration.
 
 ## 2026-12-22 — GEN — Watch, buy price $11.60
@@ -5054,6 +5076,8 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Method: unlevered owner earnings ~$1.65B, EV/OE 20.6x, growth 8%/5%, exit 15x, MOS 30%.
 - Review on: Q4 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — TRGP — Watch, buy price $80.17 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unlevered before growth capex (Q3 run-rate net income + after-tax interest); EV ~$86.6B = 25.8x. Growth 7%/4%, exit 14x, MOS 30%. Expected ~-0.6%/yr. 2026 EBITDA at least $6.0B, 2027 dividend +20%. Risks: debt-funded growth, Permian cycle.
 
 ## 2026-12-22 — NTCT (NetScout) — Watch, buy price $21.24 (Duet)
@@ -5086,6 +5110,8 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Price $10.92 (Webull 2026-12-22). Owner earnings ~$70M unlevered after stock pay [Inference]; EV ~$2.4B = ~34x. Growth 12%/7%, exit 18x, MOS 30%: intrinsic $8.26, ~2%/yr expected. Webull P/E ~15 is a 2025 tax-asset release.
 - Main risk: profit only just positive and swinging; AI could cut paid help-desk seats.
 - Write-up: `industries/software/FRSH/`.
+
+## 2026-12-22 — ED — Watch, buy price $40.47 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 adjusted EPS $6.05-6.15, growth ~5.5%. Fair P/B 0.82x, intrinsic $57.82, MOS 30% (low risk). Expected ~3.4%/yr. 20-cent test fails. Risks: low ROE, New York politics, new shares.
 
 ## 2026-12-22 — SMCI — Too hard, reference buy price $5.79
@@ -5132,6 +5158,8 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 ## 2026-12-22 — AKAM — Watch, buy price $14.50
 - Biggest risk: Delivery shrinking; cloud capex returns
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — EQT — Watch, buy price $13.87 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner earnings ~$2.35B unlevered (~$3.50 gas, incl. midstream JV minority); EV ~$38.1B = 16.2x. Growth 3%/2%, exit 10x, MOS 35% (like COP). Expected ~0.4%/yr. Pending all-stock Range deal (0.987 ratio, Range holders ~27%, close Q1 2027). 20-cent test fails. Risks: gas prices, share issuance for deals.
 ## 2026-12-22 — ITRI (Itron) — Watch at $38.76 (Duet mid/small cap lane)
 
@@ -5169,6 +5197,7 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 - Biggest risk: Apple share losses; merger integration and debt
 - Write-up: see the company folder (Duet tech lane).
 
+## 2026-12-22 — IR — Watch, buy price $43.08 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlevered (2026 adjusted EPS $3.58-3.70 less stock pay + after-tax interest); EV ~$37.3B = 24.4x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~5.6%/yr. 20-cent test fails. Risks: serial deals, goodwill $8.6B, modest organic growth.
 
 ## 2026-12-22 — BELFA/BELFB (Bel Fuse) — Watch, buy price $89.31 (Duet)
@@ -5210,6 +5239,8 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 - Method: EV/owner earnings ~$370M unlevered; EV $3.68B = 9.9x; growth 1%, exit 9x, MOS 40%.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — DAL — Watch, buy price $24.59 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3B unlevered (normal-fuel adjusted EPS ~$6.50); EV ~$68.1B incl. ~$7B leases, net of $3.8B investments = 15.8x. Growth 4%/3%, exit 9x, MOS 35%. Expected ~-0.5%/yr. 2026 adjusted EPS $5.10-5.60 on fuel. 20-cent test fails.
 ## 2026-12-22 — HRMY (Harmony Biosciences) — Watch at $30.10 (Duet mid/small lane)
 - Price $41.21 (close 2026-12-21); ~6.6%/yr. Wakix one-drug company, $1.05B cash, EV under 8x owner earnings ~$200m; generic copies expected ~2030 [Reference].
@@ -5248,6 +5279,7 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
+## 2026-12-22 — WAB — Watch, buy price $118.97 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlevered (2026 adjusted EPS $10.85-11.05 + after-tax interest); EV ~$54.7B = 28.1x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~2.5%/yr. 20-cent test passes (~23c). Backlog $31.4B. Risks: lumpy orders, cash conversion 69% YTD.
 ## 2026-12-22 — CHRD (Chord Energy) — Watch at $66.51 (Duet mid/small cap lane)
 
@@ -5285,6 +5317,7 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 - Review on: Q2 FY2027 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
+## 2026-12-22 — XYL — Watch, buy price $51.76 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlevered (between adjusted profit ~$1.27B and FCF ~$0.91B); EV ~$25.0B = 20.3x. Growth 6%/5%, exit 17x, MOS 30%. Expected ~6.7%/yr. 20-cent test borderline (13-20c). Risks: flat 2026 sales, divestitures, utility project delays.
 ## 2026-12-22 — MTDR (Matador Resources) — Watch at $1.28 (Duet mid/small cap lane)
 
@@ -5313,6 +5346,7 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 ## 2026-12-22 — INVA (Innoviva) — Watch at $17.37 (Duet mid/small lane)
 - Price $18.12 (close 2026-12-21), about 4% above the buy price. Cash $590m and stakes $527m vs $259m notes leave EV ~3x owner earnings ~$145m, but GSK royalties fall ~9%/yr and stake values swing (Armata). Fails 20c.
 
+## 2026-12-22 — DTE — Watch, buy price $58.22 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026 operating EPS ~$7.2 (high end), growth >9%/yr target to 2031 (8% used). Fair P/B 1.37x, intrinsic $83.17, MOS 30%. Expected ~3.7%/yr. 20-cent test fails. Data centers: Oracle 1.4 GW, Google 1 GW.
 ## 2026-12-22 — TSN (Tyson Foods) — Watch at $15.18 (Duet)
 - Decision: Watch, high risk. Buy price $15.18 vs $62.22 (Dec 21 close); ~0% a year; intrinsic ~$51.
@@ -5375,6 +5409,7 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 ## 2026-12-22 — CNMD (CONMED) — Watch at $14.76 (Duet mid/small lane)
 - Price $43.96 (close 2026-12-21); ~6.7%/yr. Surgical tools, sales flat in 2026, dividend stopped, debt $816m. EV ~14x owner earnings ~$150m. Fails 20c.
 
+## 2026-12-22 — AEE — Watch, buy price $41.24 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026 EPS $5.35-5.55 (raised), 2027 $5.70-5.90, long-term 8-10%. Fair P/B 1.15x, intrinsic $58.91, MOS 30%. Expected ~4.0%/yr. 20-cent test borderline fail (~18c).
 
 ## 2026-12-22 — RBLX — Too hard, reference buy price $30.88
@@ -5421,6 +5456,8 @@ Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026
 - Method: unlevered owner earnings ~$1.15B, EV/OE 17.8x, growth 4%, exit 12x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — FANG — Watch, buy price $58.44 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.9B unlevered (~$70 oil, incl. Viper minority); EV ~$67.1B = 13.7x. Growth 2%, exit 10x, MOS 35% (like COP). Expected ~3.3%/yr. Q3 2026 realized oil $87.30. 20-cent test borderline (~19c).
 ## 2026-12-22 — FLS (Flowserve) — Watch at $37.12 (Duet mid/small cap lane)
 
@@ -5453,6 +5490,7 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
 ## 2026-12-22 — HLF (Herbalife) — Watch at $6.94 (Duet mid/small lane)
 - Price $18.27 (close 2026-12-21); ~8%/yr on our numbers. EV ~9x owner earnings ~$390m, but sales shrinking since 2021, debt $1.93B, negative equity, MLM regulatory risk; MOS 40%. Fails 20c.
 
+## 2026-12-22 — VLTO — Watch, buy price $55.21 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unlevered (2026 adjusted EPS $4.49-4.52; FCF >105% of GAAP); EV ~$29.9B = 26.0x. Growth 7%/6%, exit 18x, MOS 30% (low risk). Expected ~3.2%/yr. 20-cent test too short (spun Oct 2023).
 ## 2026-12-22 — VNT (Vontier) — Watch at $17.94 (Duet mid/small cap lane)
 
@@ -5503,6 +5541,8 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — NHC (National HealthCare) — Watch at $50.01 (Duet mid/small lane)
 - Price $185.00 (close 2026-12-21); about −5%/yr. Owns its nursing homes, operating income up to $155m TTM, debt $502m since White Oak. EV ~27x owner earnings ~$116m.
+
+## 2026-12-22 — UAL — Watch, buy price $8.80 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0B unlevered; EV ~$53.3B incl. ~$5B leases = 17.8x. Growth 4%/3%, exit 9x, MOS 35%. Intrinsic $74.71 but debt takes most of the value at a 9x exit. Expected ~-3%/yr. 20-cent test fails.
 ## 2026-12-22 — YETI (YETI Holdings) — Watch at $19.83 (Duet)
 
@@ -5541,6 +5581,7 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
 - Biggest risk: Customer concentration; optics replacing copper
 - Write-up: see the company folder (Duet tech lane).
 
+## 2026-12-22 — DOV — Watch, buy price $121.60 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlevered (2026 adjusted EPS $10.60-10.75; FCF ~15% of revenue); EV ~$28.6B = 19.5x. Growth 7%/5%, exit 17x, MOS 30%. Expected ~8.8%/yr. Bookings +15% in Q3. 20-cent test fails.
 
 ## 2026-12-22 — ZM (Zoom) — Watch, buy price $57.26 (Duet)
@@ -5597,6 +5638,8 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 ## 2026-12-22 — TEAM — Too hard, reference buy price $63.60
 - Biggest risk: Stock pay; AI reducing seats
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — CNP — Watch, buy price $14.45 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 non-GAAP EPS $1.90-1.92 (raised), 2027 $2.07-2.09. Fair P/B 1.17x, intrinsic $20.64, MOS 30%. Expected ~3.2%/yr. 20-cent test passes on paper (low 2019 base, dilution).
 ## 2026-12-22 — ORA (Ormat Technologies) — Watch at $8.86 (Duet mid/small cap lane)
 
@@ -5637,6 +5680,7 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Review on: two years of steady after-tax profit.
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
+## 2026-12-22 — TDY — Watch, buy price $294.18 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlevered (2026 non-GAAP EPS $25.40-25.50, GAAP $21.71-21.87); EV ~$33.4B = 28.1x. Growth 7%/6%, exit 18x, MOS 30%. Expected ~1.5%/yr. 20-cent test fails on EPS (~9c), passes on market value.
 ## 2026-12-22 — HESM (Hess Midstream) — Watch at $12.47 (Duet mid/small cap lane)
 
@@ -5677,6 +5721,7 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
 ## 2026-12-22 — USPH (U.S. Physical Therapy) — Watch at $1.44 (Duet mid/small lane)
 - Price $98.89 (close 2026-12-21); about −7%/yr. Clinic partners own a big slice ($358m book); EV incl. partners ~35x owner earnings ~$59m. Fails 20c.
 
+## 2026-12-22 — AWK — Watch, buy price $46.09 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE ~10.5%, 2026 adjusted EPS $6.07-6.12, 2027 $6.53-6.63, long-term 7-9%. Fair P/B 1.10x, intrinsic $65.84, MOS 30% (low risk). Expected ~2.3%/yr. Essential merger pending. 20-cent test fails (~16c).
 
 ## 2026-12-22 — ZS — Too hard, reference buy price $120.08
@@ -5716,6 +5761,8 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 ## 2026-12-22 — PAHC (Phibro Animal Health) — Watch at $9.32 (Duet mid/small lane)
 - Price $35.75 (close 2026-12-21); ~3%/yr. Profit up after the debt-funded Zoetis feed-additive deal; EV ~16x owner earnings ~$135m; debt $735m.
+
+## 2026-12-22 — ES — Watch, buy price $33.82 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 recurring EPS $4.62-4.70, growth 5-7%. Fair P/B 1.10x, intrinsic $48.31, MOS 30%. Expected ~4.8%/yr. 20-cent test fails (offshore wind losses). Aquarion sold for $1.7B net.
 ## 2026-12-22 — LSTR (Landstar System) — Watch at $81.69 (Duet mid/small cap lane)
 
@@ -5744,6 +5791,7 @@ Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 re
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
+## 2026-12-22 — CMS — Watch, buy price $31.68 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 adjusted EPS $3.83-3.90, 2027 $4.08-4.17, growth 6-8%. Fair P/B 1.46x, intrinsic $45.26, MOS 30%. Expected ~5.0%/yr. 20-cent test passes (~24c). Q3 GAAP hit by NorthStar impairment.
 ## 2026-12-22 — KNF (Knife River) — Watch at $17.63 (Duet mid/small cap lane)
 
@@ -5789,6 +5837,7 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 ## 2026-12-22 — SENEA (Seneca Foods) — Watch at $9.53 (Duet mid/small lane)
 - Price $35.94 (close 2026-12-21); about −5%/yr on average profit (P/E ~10 on peak FY2026). Operating income swings $21m-$181m; EV ~19x average owner earnings ~$75m. Fails 20c.
 
+## 2026-12-22 — DVN — Watch, buy price $25.81 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed mid-2026). Mid-cycle owner earnings ~$5.3B unlevered; EV ~$58.7B = 11.1x. Growth 3%/2%, exit 10x, MOS 35%. Expected ~9.6%/yr (rough; Q3 from a press summary, check 10-Q). Buybacks $8B program, synergies >=$1B by 2027.
 
 ## 2026-12-22 — DOCU — Watch, buy price $27.20
@@ -5833,6 +5882,8 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 - Price $18.37 (Webull close 2026-12-19). EV ~$7.0bn is ~22x owner earnings (~$320m before interest, inferred from 2026 cash flow after the PotlatchDeltic merger). 5.7% dividend yield. Expected ~3.4%/yr.
 - Timberland is a durable asset but returns on it are low; the merger adds lumber mills.
 - Main risk: lumber and log prices tied to housing starts, plus lumpy land sales. Write-up: industries/real_estate/RYN/.
+
+## 2026-12-22 — NI — Watch, buy price $15.62 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 adjusted EPS upper half of $2.02-2.07, 2027 $2.22-2.30, 6-8% base growth / 10-11% with data centers, $40B capex 2027-33. Fair P/B 1.12x, intrinsic $22.32, MOS 30%. Expected ~4.8%/yr. 20-cent test borderline (share count up ~28% since 2019).
 ## 2026-12-22 — PRKS (United Parks & Resorts) — Too hard (Duet)
 
@@ -5881,6 +5932,7 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 - Method: P/B-ROE (type financial): ROE 8%, EPS $2.90, growth 5%/4%, exit 1.25x book, MOS 25%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
 
+## 2026-12-22 — IFF — Watch, buy price $15.42 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevered (credit EBITDA ~$2.1B less capex, tax, restructuring). EV $25.9B, 27x. 2026 continuing guide: sales $7.5-7.6B, adjusted EBITDA $1.55-1.60B. Exit 16x, MOS 35% (high risk). Intrinsic $35.70. Expected ~-2.8%/yr. Fails 20-cent test (EPS $4.00 in 2019 to -$1.41 in 2025). Food Ingredients sale due by Q2 2027.
 ## 2026-12-22 — SNAP — Too hard, reference buy price $3.56
 - Biggest risk: Ad competition; stock pay
@@ -5919,6 +5971,7 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 ## 2026-12-22 — TFX (Teleflex) — Watch at $45.82 (Duet small cap / foreign lane)
 - Price $162.71 (close 2026-12-21); about −2%/yr. Selling units (OEM sold $1.5B, Acute Care pending), ~20% adjusted margin on ~$2.27B; EV ~23x owner earnings ~$335m. Fails 20c.
 
+## 2026-12-22 — DOW — Watch, buy price $6.17 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.8B (operating EPS ~$3). EV $34.7B, 12.4x. Exit 10x, MOS 40% (high risk). Intrinsic $29.55. Expected ~5.9%/yr. Q3 2026 operating EPS $0.71, FCF $1.13B; >$1B cost uplift targeted. Fails 20-cent test.
 ## 2026-12-22 — MH (McGraw Hill) — Watch, buy price $5.31 (manual) (Duet)
 - Price $12.94 (Webull 2026-12-22). Owner earnings ~$300M; EV ~$4.9B (~16x); $2.56B debt; fair value ~$8. Expected ~2%/yr.
@@ -5996,6 +6049,8 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 ## 2026-12-22 — ZD (Ziff Davis) — Too hard (Duet)
 - Price $50.66 (Webull 2026-12-22). Sold a division in Q2 2026; remaining business has continuing GAAP operating losses TTM after recurring impairments/restructuring; AI search cutting ad traffic.
 - Revisit after a full clean year with GAAP operating margin above ~10%.
+
+## 2026-12-22 — FTV — Watch, buy price $34.26 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.09B (TTM FCF $1,062M). EV $22.6B, 20.7x. 2026 adjusted EPS $3.10-3.14 (~+15%), ~13% of shares bought back since the Ralliant spin. Exit 17x, MOS 30%. Intrinsic $56.43. Expected ~7.3%/yr. 20-cent test not comparable (two spin-offs).
 
 ## 2026-12-22 — ARM — Watch, buy price $27.67
@@ -6065,6 +6120,8 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Why: Japan's #3 bank; US GAAP losses FY2022-23, 2021 system failures; P/B 1.56x
 - Method: P/B-ROE per ADR, book $5.93, normal ROE 10% (EPS ~$0.59), growth 4%, exit 1.0x, MOS 30%
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — LUV — Watch, buy price $5.75 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B (2026 adjusted EPS $2.60-2.85 less aircraft-sale gains). EV $25.9B, 23.6x. Exit 9x, MOS 35% (high risk). Intrinsic $22.70. Expected ~-8%/yr. Fails 20-cent test (EPS $4.21 in 2019, $0.79 in 2025). Multi-year targets due March 2, 2027.
 
 ## 2026-12-22 — HOMB (Home BancShares) — Watch, buy price $18.82 (Duet)
@@ -6114,6 +6171,8 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Price $26.76 (Webull 2026-12-22), near 52-week high after ~tripling; no news on Webull. Owner earnings ~$36M; EV ~$1.0B (~28x). Expected ~-7.5%/yr.
 - Flat revenue; main risk: hardware tokens fading faster than software grows.
 - Write-up: industries/it_services/OSPN/.
+
+## 2026-12-22 — PNR — Watch, buy price $40.92 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870M (2026 adjusted EPS ~$4.70, plus Taco guess). EV $13.5B incl. $1.4B Taco debt, 15.5x. Exit 16x, MOS 30%. Intrinsic $70.95. Expected ~11%/yr. Pool -18% in Q3 on distributor inventory cut. 20-cent test borderline fail (~12-15c).
 
 ## 2026-12-22 — CUZ (Cousins Properties) — Watch, buy price $2.37 (Duet)
@@ -6162,6 +6221,8 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Price $10.08 (Webull 2026-12-22). Owner earnings ~$115M; EV ~$1.24B (~11x); $486M debt. Expected ~7.5%/yr.
 - Main risk: AI replacing outsourced support work; one big client. High risk, 40% MOS.
 - Write-up: industries/it_services/TASK/.
+
+## 2026-12-22 — NDSN — Watch, buy price $161.19 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$790M (FY2026 FCF $760M). EV $20.1B, 25.5x. FY2026 adjusted EPS $12.00, FY2027 guide $12.85-13.55, backlog +36%. Exit 20x, MOS 30%. Intrinsic $230.27. Expected ~5.6%/yr. Fails 20-cent test (~7-11c).
 
 ## 2026-12-22 — ASB (Associated Banc-Corp) — Watch, buy price $18.44 (Duet)
@@ -6217,6 +6278,8 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
   but profit nearly vanished in 2022-23 (pilot shortage), heavy jet capex, $2.4B debt.
 - Method: EV/owner earnings ~$350M before interest; EV ~$4.9B = ~14x; growth 4%, exit 10x, MOS 40%. Webull FY2019-25 and TTM.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — EVRG — Watch, buy price $30.81 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 adjusted EPS raised to $4.35-4.50, growth 6-8%+ through 2030. Fair P/B 0.94x, intrinsic $44.01, MOS 30%. Expected ~5.1%/yr. 20-cent test borderline (17-25c). 1.4 GW Digital Realty letter of intent.
 
 ## 2026-12-22 — UBS (UBS Group AG) — Watch at $19.95 (Duet)
@@ -6258,6 +6321,8 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
   45X tax credits that phase down after 2029 (only partly counted); 20c passes (28c).
 - Method: EV/owner earnings ~$395M; EV ~$5.6B = ~14x; growth 5%, exit 12x, MOS 30%. Webull FY2021-26 and TTM.
 - Review on: Q3 FY2027 results (Feb 2027).
+
+## 2026-12-22 — LNT — Watch, buy price $27.70 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 ongoing EPS $3.41-3.46, 2027 $3.63-3.73, capex $15.9B 2027-30, 3.4 GW data-center contracts. Fair P/B 1.31x, intrinsic $39.57, MOS 30%. Expected ~4.7%/yr. Fails 20-cent test (~12-14c).
 
 ## 2026-12-22 — MITK (Mitek Systems) — Watch, buy price $7.41 (Duet)
@@ -6314,6 +6379,8 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 - Method: unlevered owner earnings ~$1.33B, EV/OE 15x, growth 1% then 2.5%, exit 12x, MOS 30%.
 - Review on: Q3 FY2027 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — HAL — Watch, buy price $15.17 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.2B (adjusted EPS ~$2.4). EV $31.1B, 14.1x. Exit 12x, MOS 35% (high risk). Intrinsic $30.44. Expected ~6.9%/yr. YTD FCF $947M, buybacks $558M; North America falling, international growing.
 ## 2026-12-22 — INMD (InMode) — Watch at $10.51 (Duet small cap lane)
 - Price $12.14, ~15% above buy. $513m net cash vs ~$700m market value; profit down from 2023 peak; fails 20c. High risk (Israel, cosmetic demand).
@@ -6373,6 +6440,7 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - GAAP operating margin ~1% for three years. Main risk: margins not recovering.
 - Write-up: industries/media_entertainment/SCHL/.
 
+## 2026-12-22 — LYB — Watch, buy price $15.69 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.2B (EPS ex items ~$6). EV $25.6B, 11.6x. Exit 10x, MOS 40% (high risk). Intrinsic $55.01. Expected ~6.4%/yr. Q3 2026 EPS ex items $2.54; European assets sold May 2026; dividend about halved. Fails 20-cent test.
 
 ## 2026-12-22 — CNO (CNO Financial) — Watch, buy price $28.76 (Duet)
@@ -6430,6 +6498,8 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: Quality fee business, ~12% a year at today's price; 40% above buy price.
 - Method: EV / distributable earnings, 5-year hold
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — J — Watch, buy price $59.57 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$820M (FCF $0.53-0.61B FY2025-26, FY2027 guide ~$0.92B). EV $19.9B, 24x. FY2026 adjusted EPS $7.32, GAAP $3.37; FY2027 adjusted $8.05-8.45; backlog $28.7B. Exit 16x, MOS 30%. Intrinsic $105.88. Expected ~2.6%/yr.
 
 ## 2026-12-22 — RDN (Radian Group) — Watch, buy price $26.14 (Duet)
@@ -6505,6 +6575,8 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 ## 2026-12-22 — FLUT (Flutter): Too hard
 - Debt $12.3B vs 2026 adj. EBITDA guide $2.49B (cut three times); $873M Brazil impairment; GAAP losses 3 of last 4 years; profit set by tax/licensing decisions.
 - Reference $34.44 vs price $71.74. Duet consumer discretionary lane (row 91n).
+
+## 2026-12-22 — TXT — Watch, buy price $42.40 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950M (2026 manufacturing cash flow before pension $0.8-0.9B). EV $16.4B, 17.3x. 2026 adjusted EPS raised to $6.55-6.65. Exit 15x, MOS 30%. Intrinsic $79.02. Expected ~7.2%/yr. Fails 20-cent test (~7c; buyback-driven).
 
 ## 2026-12-22 — MFC (Manulife Financial Corporation) — Watch at $21.05 (Duet)
@@ -6552,6 +6624,8 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 ## 2026-12-22 — ONON (On Holding): Watch at $25.90
 - Price $28.50 (Dec 21 close), ~10% above buy, ~17.5%/yr expected. Medium risk, MOS 30%. Passes 20-cent test (38.5c).
 - Owner earnings ~CHF420M (~$525M); growth 15% then 8%, exit 18x. Net cash. Duet consumer discretionary lane (row 91o).
+
+## 2026-12-22 — MAS — Watch, buy price $34.35 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900M (2026 adjusted EPS $4.65-4.75). EV $18.2B, 20x. Exit 16x, MOS 30%. Intrinsic $60.16. Expected ~4.7%/yr. Sales down from $8.7B (2022) to $7.6B (2025); buybacks $852M in 9 months; negative book equity. Fails 20-cent test (~11c).
 ## 2026-12-22 — NVO (Novo Nordisk) — Watch at $16.71 (Duet foreign lane)
 - Price $38.14; ~17x owner earnings ~$10.8bn assumed flat; profit falling in 2026 on US prices and Lilly. High risk, MOS 35%. ~1.4%/yr.
@@ -6588,6 +6662,7 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
 ## 2026-12-22 — BUD (AB InBev) — Watch at $15.46 (Duet foreign lane)
 - Price $75.06; EV ~20x owner earnings ~$10.5bn; net debt ~$64bn; sales flat since 2022. ~0%/yr.
 
+## 2026-12-22 — IEX — Watch, buy price $103.34 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$660M (2026 FCF ~$0.64B). EV $18.5B, 28x. 2026 adjusted EPS raised to $8.91-8.96, orders +13%. Exit 20x, MOS 30%. Intrinsic $147.62. Expected ~3.5%/yr. Fails 20-cent test (~3-8c).
 
 ## 2026-12-22 — DKNG (DraftKings): Too hard
@@ -6628,6 +6703,8 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 - Why: leading online pet supplier with sticky repeat orders, but GAAP operating margin ~3% after stock pay; EV ~40x owner earnings.
 - Main risk: thin margins against Amazon and Walmart; new debt and an acquisition in 2026.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — ALLE — Watch, buy price $94.77 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$760M (available cash flow ~$0.70B). EV $17.3B, 22.7x. 2026 adjusted EPS raised to $9.05-9.10, organic +5-6%. Exit 18x, MOS 30%. Intrinsic $143.70. Expected ~6.3%/yr. Fails 20-cent test narrowly (~12c).
 ## 2026-12-22 — LSCC — Too hard (Duet)
 - Price $184.21 (Webull 2026-12-22), near its 52-week high. Big acquisition in Q3 2026; ~8% GAAP margin; over 100x owner earnings.
@@ -6668,6 +6745,7 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 - Main risk: buyers moving to Amazon, Temu and social shopping.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
 
+## 2026-12-22 — DD — Watch, buy price $76.47 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split June 2026). Unlevered owner earnings ~$1.05B (2026 FCF ~$1.05-1.1B). EV $21.4B, 20.4x. 2026 adjusted EPS raised to $7.47-7.52. Exit 16x, MOS 35% (PFAS). Intrinsic $120.29. Expected ~4.6%/yr. Aramids sold Apr 2026, Qnity spun Nov 2025.
 ## 2026-12-22 — SITM — Too hard (Duet)
 - Price $161.38 (Webull 2026-12-22). GAAP EPS $0.32 TTM, P/E ~508.
@@ -6740,6 +6818,7 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 - Biggest risk: AI, share loss, rupee
 - Write-up: see the company folder (Duet tech lane).
 
+## 2026-12-22 — CHRW — Watch, buy price $64.91 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner earnings ~$760M (2026 adjusted EPS ~$6.45). EV $18.8B, 24.8x. Exit 18x, MOS 30%. Intrinsic $95.56. Expected ~3.3%/yr. Pending RXO purchase ($17.25 cash + 0.0856 share per RXO share, ~$5.8B). Fails 20-cent test (~4c).
 ## 2026-12-22 — CRL (Charles River Laboratories) — Watch at $92.03 (Duet)
 - Decision: Watch. Buy price $92.03 vs $350.07 (Dec 21 close); ~-3% a year at today's price; intrinsic ~$168.
@@ -6778,6 +6857,7 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 - Biggest risk: debt, competition, family control
 - Write-up: see the company folder (Duet tech lane).
 
+## 2026-12-22 — PNW — Watch, buy price $33.80 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 EPS $5.05-5.25, growth 5-7%, sales +8-10%/yr, 5.8 GW committed load. Fair P/B 0.78x, intrinsic $48.28, MOS 30%. Expected ~3.9%/yr. Fails 20-cent test (~15c). Rate case asks 10.70% ROE and formula rate.
 ## 2026-12-22 — WPC (W. P. Carey Inc.) — Watch at $21.54 (Duet)
 
@@ -6828,6 +6908,8 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Why: online casino/sports betting, sales doubled since 2022, profitable since 2024 (TTM operating profit $160M after stock pay), no debt; EV ~24x owner earnings.
 - Main risk: state gaming tax rises and rules; short profit record.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — HII — Watch, buy price $143.13 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$720M (FCF guide $1.2-1.3B for 2026-27). EV $15.0B, 20.9x. Exit 15x, MOS 30%. Intrinsic $275.21. Expected ~4.8%/yr. Awards $43.1B YTD, ~90% of shipbuilding revenue to 2030 secured; shipbuilding margin 6-6.5%. Fails 20-cent test (~3c).
 ## 2026-12-22 — RNG (RingCentral) — Watch, buy price $8.73 (Duet)
 - Price $69.22 (Webull 2026-12-22). Owner earnings ~$175M; EV ~$7.2B (~41x); Webull P/E inflated by a $542M tax benefit. Expected ~-10%/yr.
@@ -6864,6 +6946,8 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 ## 2026-12-22 — TME — Watch $9.34 vs $10.18 (~20%/yr, ~9% above buy); passes 20c
 - Biggest risk: China regulation, VIE, Tencent control
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — EMN — Watch, buy price $17.21 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earnings ~$880M (adjusted EPS ~$6.8). EV $11.2B, 12.7x. 2026 adjusted EPS $6.00-6.20, CFO ~$850M. Exit 11x, MOS 35% (high risk). Intrinsic $62.99. Expected ~6.9%/yr. Fails 20-cent test.
 ## 2026-12-22 — ICHR — Too hard (Duet)
 - Price $28.54 (Webull 2026-12-22). GAAP EPS $0.04 TTM, P/E ~690.
@@ -6910,6 +6994,8 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — BAND — Too hard (Duet)
 - Price $43.26 (Webull 2026-12-22). GAAP EPS $0.23 TTM, P/E ~186.
 - Revisit: Two years of GAAP operating margin above ~8%.
+
+## 2026-12-22 — GNRC — Watch, buy price $135.14 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$620M (2026 adjusted EBITDA ~$1.0B). EV $14.7B, 23.7x. Data-center backlog ~$4.5B incl. Amazon ~$2.4B 2027-28. Growth 10% yrs 1-5, exit 18x, MOS 35% (high risk). Intrinsic $207.90. Expected ~8.3%/yr. Fails 20-cent test.
 
 ## 2026-12-22 — RKT (Rocket Companies) — Too hard (Duet)
@@ -6971,6 +7057,8 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - No deep dive (Duet mid/small cap lane).
 ## 2026-12-22 — PHG (Philips) — Too hard (Duet foreign lane)
 - Respironics recall: losses 2022-24, US consent decree, injury settlement; free cash flow ~EUR 0.5bn. Price $28.65.
+
+## 2026-12-22 — APA — Watch, buy price $13.87 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earnings ~$1.5B (~$70 oil; adjusted EPS ~$3.8). EV $19.6B incl. ~$1.5B decommissioning (Inference), 13.1x. Exit 10x, MOS 35% (high risk). Intrinsic $36.26. Expected ~3.6%/yr. Q3 2026 release text not retrieved (TODO).
 
 ## 2026-12-22 — GIL (Gildan): Watch at $6.05
@@ -7026,6 +7114,8 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — TAL (TAL Education ADS): Watch at $12.45 (price below buy)
 - Price $9.97 (Dec 21 close), ~20% below buy, ~35%/yr expected. High risk (China policy), MOS 40%. Checked vs Q2 FY2027 6-K (3 ADS = 1 share, 551.9M ADS, deferred revenue $930M).
 - Owner earnings ~$360M (TTM op. income $497M, 30% tax, investment swings excluded). Low-growth case: buy ~$8.68. Duet consumer lane (row 92e).
+
+## 2026-12-22 — PPL — Watch, buy price $13.46 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 ongoing EPS $1.92-1.96, growth raised to 7-9% through 2030, capex $25B 2027-30, 11.4 GW signed data-center load in PA. Fair P/B 0.95x, intrinsic $19.22, MOS 30%. Expected ~4.5%/yr. 20-cent test not comparable (UK sale 2021).
 ## 2026-12-22 — GEO — Too hard (unpredictable): detention demand set by federal policy; ~21x estimated owner earnings at today's peak
 - No deep dive (Duet mid/small cap lane).
@@ -7086,6 +7176,8 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 - Why: operating profit $153M (FY2022) to about zero underlying in FY2026 (after a $47M gain); dividend cut to $1.00; debt $342M plus growing leases.
 - Would look again: two years of operating profit above ~$120M without one-off gains.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — FDX — Watch, buy price $69.07 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.4B after the Freight spin (standalone adjusted EPS ~$17). EV $96.6B incl. ~$16B leases (Inference), less $3.3B Freight stake; 21.9x. Calendar 2026 adjusted EPS $18.00-18.60. Exit 13x, MOS 30%. Intrinsic $180.09. Expected ~-0.7%/yr. Fails 20-cent test (~0c).
 
 ## 2026-12-22 — NLST — Too hard (Duet)
@@ -7155,6 +7247,8 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — BIRK (Birkenstock): Watch at $18.49
 - Price $26.92 (Dec 21 close), ~13.7%/yr expected. Medium risk, MOS 30%. Passes 20-cent test (22c).
 - Unlevered owner earnings ~EUR411M; debt EUR1.9B after debt-funded buybacks. Duet consumer lane (row 92h).
+
+## 2026-12-22 — AOS — Watch, buy price $38.70 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-China ~$500M (2026 adjusted EPS ex-China $3.42-3.52). EV $8.5B net of ~$450M China value, 17x. Exit 16x, MOS 30%. Intrinsic $58.81. Expected ~8.8%/yr. China 81% sale to CPE (~$400M) closes 1H 2027. Fails 20-cent test narrowly (~14c).
 
 ## 2026-12-22 — BSBR (Banco Santander (Brasil) S.A. (ADR)) — Watch at $2.46 (Duet)
@@ -7249,6 +7343,8 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Price $59.40 (Webull 2026-12-22). Owner earnings ~$82M; EV ~$2.0B (~25x); thin margins. Expected ~-9%/yr.
 - Main risk: chip-equipment customers cutting orders in the next downturn.
 - Write-up: industries/tech_hardware/BHE/.
+
+## 2026-12-22 — SHEL — Watch, buy price $39.20 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered owner earnings ~$23B (adjusted earnings ~$20B at ~$70 Brent). EV $319B incl. leases, 13.9x. Exit 10x, MOS 30%. Intrinsic $80.28. Expected ~2.2%/yr. Q3 2026 adjusted earnings $10.8B on record refining margins; ARC Resources bought ($14B). Fails 20-cent test narrowly (~14c).
 
 
@@ -7287,6 +7383,8 @@ Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered ow
 ## 2026-12-22 — SRAD (Sportradar): Too hard
 - April 2026 short-seller claims (Muddy Waters, Callisto) that 20-40% of revenue comes from unregulated/illegal sportsbooks; unresolved in what we read. Thin GAAP profit; founder control.
 - Reference $6.89 vs price $13.58. Duet consumer lane (row 92k).
+
+## 2026-12-22 — GEV — Watch, buy price $366.07 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4.4B (2026 adjusted EBITDA ~$6.6B), not the $16-17B FCF boosted by deposits. EV $222B, 50x. Growth 18% yrs 1-5, 8% yrs 6-10, exit 25x, MOS 30%. Intrinsic $522.96. Expected ~5.1%/yr. Backlog $197B; Trench ~$9B pending.
 
 ## 2026-12-22 — UCTT (Ultra Clean) — Watch, buy price $4.45 (Duet)
@@ -7327,6 +7425,8 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 - Method: unlevered owner earnings ~$1.2B, EV/OE 15x, growth 3%, exit 12x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — TTE — Watch, buy price $38.56 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earnings ~$17B (~$70 Brent). EV $223B, 13.1x. Exit 10x, MOS 30%. Intrinsic $79.06. Expected ~4.6%/yr. Q3 2026 adjusted net income $9.1B at $97 Brent; gearing 9.1%. 20-cent test borderline (12-18c).
 
 ## 2026-12-22 — KT — Watch $6.26 vs $17.47 (IV $19.36, ~6.5%/yr); passes 20c (28c)
@@ -7417,6 +7517,8 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $22.23 (20%/yr price; intrinsic $34.69, 35% MOS $22.55). Price $51.53 (Dec 21 close), below 0%/yr expected.
 - Why: debt-free firearms maker that pays out most profit; margins shrinking since 2021; owner earnings ~$38M over the cycle vs EV ~$760M (~20x).
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — BP — Watch, buy price $12.70 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$10.5B (~$70 Brent, after planned cost cuts). EV $158B incl. hybrids and Castrol proceeds, 15.0x. Exit 10x, MOS 35% (high risk). Intrinsic $34.89. Expected ~2.4%/yr. Q3 2026 underlying RC profit $8.5B at ~$100 Brent; net debt $13.9B. 20-cent test n/a (payouts exceeded income).
 ## 2026-12-22 — RGTI — Too hard (ref buy $4.63)
 - Biggest risk: dilution, technology, debt
@@ -7467,6 +7569,8 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Biggest risk: AI seat loss, competition
 - Write-up: see the company folder (Duet tech lane).
 
+
+## 2026-12-22 — ENB — Watch, not buyable (buy price $0) (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 21 close). Unlevered owner earnings ~US$8.0B. EV US$192B incl. preferreds, 24.0x. Exit 15x, MOS 30%. Intrinsic $23.54. Expected ~0%/yr. Debt/EBITDA 5.1x; dividend exceeds EPS; 20-cent test n/a.
 ## 2026-12-22 — ARLP — Too hard (unpredictable): coal miner, loss in 2020, profit swings, shrinking long-run demand
 - No deep dive (Duet mid/small cap lane).
@@ -7517,6 +7621,7 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Why: Argentine inflation and currency swings; ROE 40% (2024) to 3% (2025).
 - Review when: several years of low inflation and stable peso with ROE above 15%.
 
+## 2026-12-22 — EQNR — Watch, buy price $17.74 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earnings ~$7.3B (~$70 Brent, ~$10 gas). EV $99B, 13.6x. Exit 10x, MOS 30%. Intrinsic $29.77. Expected ~2.7%/yr. Q3 2026 adjusted net income $2.86B at $92 liquids/$20 gas; net debt ratio 3.8%. 20-cent test n/a.
 ## 2026-12-22 — NOG — Too hard (unpredictable): non-operated oil and gas stakes; losses 2020 and TTM, large write-downs, share count more than doubled
 - No deep dive (Duet mid/small cap lane).
@@ -7570,6 +7675,8 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $12.05 (20%/yr price; intrinsic $23.15, 40% MOS $13.89). Price $21.16 (Dec 21 close), ~5%/yr expected.
 - Why: debt-free premium boat maker, now merged with Marine Products (May 2026, mostly in shares); very cyclical; mid-cycle owner earnings ~$42M vs EV ~$490M.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — RIO — Watch, buy price $37.96 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$12B. EV $149B, 12.4x. Exit 10x, MOS 30%. Intrinsic $79.14. Expected ~5.0%/yr. H1 2026 underlying earnings $6.85B; net debt $14.1B. Fails 20-cent test (~1c): profit flat 2020-25 while capex doubled.
 ## 2026-12-22 — CHYM (Chime Financial, Inc.) — Too hard (Duet)
 
@@ -7614,6 +7721,7 @@ Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - DSP: Too hard. ~2% GAAP margin; 2025 profit leaned on a tax benefit.
 - Revisit: Two years of GAAP operating margin above ~10%.
 
+## 2026-12-22 — CNQ — Watch, buy price $16.09 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$6.05B (~US$66 WTI). EV US$103B, 17.0x. Exit 10x, MOS 30%. Intrinsic $31.76. Expected ~-1.4%/yr. Q3 2026 adjusted earnings C$3.43B at US$85.7 WTI; net debt C$12.1B, 100% of FCF to buybacks. 20-cent test n/a (2020 loss).
 ## 2026-12-22 — LINE (Lineage) — Rejected (Duet)
 
@@ -7638,6 +7746,7 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 - Main risk: publishers losing traffic to AI search, or losing a big partner.
 - Write-up: industries/internet_platforms/TBLA/.
 
+## 2026-12-22 — NGG — Watch, buy price $45.93 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49, sustainable ROE 11%, EPS ~$5.98 (FY2026/27 guide ~90p x5), growth 7%/yr, exit 1.5x book, MOS 30%. Intrinsic $65.61. Expected ~8.7%/yr. Fails 20-cent test (~9c, rights issue 2024).
 ## 2026-12-22 — ABM — Watch $15.84 vs $52.30; ~17x owner earnings; ~4.7%/yr; 20c ~15c (fails)
 - Biggest risk: $1.79B debt; ~4% margins; weak office demand
@@ -7660,6 +7769,7 @@ Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49,
 - Biggest risk: gas prices and drilling on its land; depleting reserves
 - Write-up: see the company folder (Duet mid/small cap lane).
 
+## 2026-12-22 — SU — Watch, buy price $25.91 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $25.91 vs $66.55 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$4.65B. EV US$82B, 17.5x. Exit 10x, MOS 30%. Intrinsic $42.84. Expected ~-1.7%/yr. Q3 2026 record AFFO C$6.71B; company net debt C$1.75B; buybacks C$750M/month. 20-cent test n/a.
 
 ## 2026-12-22 — FAC — Too hard (Duet)
@@ -7683,6 +7793,8 @@ Watch, buy price $25.91 vs $66.55 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — NLY (Annaly Capital Management, Inc.) — Too hard (Duet)
 - Price $18.11 (Webull close 2026-12-19), TTM EPS $1.42, book $20.16 (P/B 0.90x).
 - Owner earnings depend on interest-rate spreads and hedging, not on a business we can judge; book value per share has fallen by more than half since 2016. Write-up: industries/real_estate/NLY/.
+
+## 2026-12-22 — E — Watch, buy price $12.97 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$6.6B (~$70 Brent). EV $104B, 15.8x. Exit 10x, MOS 30%. Intrinsic $32.80. Expected ~0.2%/yr. Q3 2026 adjusted net profit EUR 2.8B; buyback EUR 3.8B + EUR 0.46 extra dividend. 20-cent test n/a.
 
 ## 2026-12-22 — PMTS (CPI Card Group) — Watch, buy price $2.97 (Duet)
@@ -7708,6 +7820,8 @@ Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — AGNC (AGNC Investment Corp.) — Too hard (Duet)
 - Price $8.15 (Webull close 2026-12-19), TTM EPS $0.02, book $9.16 (P/B 0.89x).
 - Owner earnings depend on interest-rate spreads and hedging, not on a business we can judge; book value per share has halved since 2016. Write-up: industries/real_estate/AGNC/.
+
+## 2026-12-22 — TRP — Watch, buy price $0.98 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.0B. EV US$121B incl. preferreds and minorities, 24.3x. Exit 15x, MOS 30%. Intrinsic $32.99. Expected ~-0.4%/yr. 2026 comparable EBITDA C$11.8-12.0B; 5-7%/yr growth to 2031. 20-cent test n/a.
 ## 2026-12-22 — CQP — Watch $20.77 vs $61.13; ~14.7x owner earnings; ~4.6%/yr; pays out all
 - Biggest risk: $14.4B debt; GP incentive share; controlled by Cheniere
@@ -7735,6 +7849,8 @@ Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.
 - Decision: **Watch**, buy price $20.40 (20%/yr price; intrinsic $36.44, 40% MOS $21.86). Price $36.53 (Dec 21 close), ~3%/yr expected.
 - Why: discount apparel turnaround; nine quarters of comparable-sales growth but TTM operating profit only ~$6M; no debt, $50M cash; price assumes margins recover.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — PBR — Watch, buy price $7.92 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $7.92 vs $16.41 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~US$18.5B (~$70 Brent). EV US$166B incl. FPSO leases, 9.0x. Exit 8x, MOS 40%, discount 12% (state control). Intrinsic $17.69. Expected ~9.1%/yr. Q3 2026 net income ex one-offs US$9.3B; record 3.51M boe/d.
 ## 2026-12-22 — TRN — Watch $12.75 vs $27.40; 1.9x book at ~12% ROE incl. sale gains; ~1%/yr
 - Biggest risk: $5.3B debt; profit depends on railcar sale gains; builder cycle
@@ -7747,6 +7863,7 @@ Watch, buy price $7.92 vs $16.41 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 - Why: Journeys owner; thin profit for three years (adjusted EPS guidance $2.00-2.40); ROE ~6% despite heavy buybacks; little year-end debt.
 - Plain-English doc: pending (Claude Docs daily limit).
 
+## 2026-12-22 — IMO — Watch, buy price $43.64 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$2.8B (~US$66 WTI). EV US$56B, 19.9x. Exit 10x, MOS 30%. Intrinsic $66.73. Expected ~-3.8%/yr. Q3 2026 record net income C$2.45B; shares down ~38% since 2019. 20-cent test n/a.
 
 ## 2026-12-22 — YMM (Full Truck Alliance) — Watch (close to buy), buy price $8.51 (Duet)
@@ -7765,6 +7882,8 @@ Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$
 - Plain-English doc: pending (Claude Docs daily limit).
 ## 2026-12-22 — TDW — Too hard (unpredictable): offshore vessels, 2017 bankruptcy, losses 2020-22, short profitable record
 - No deep dive (Duet mid/small cap lane).
+
+## 2026-12-22 — CVE — Watch, buy price $10.71 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$3.3B (~US$66 WTI). EV US$52B, 15.7x. Exit 10x, MOS 30%. Intrinsic $18.66. Expected ~0.4%/yr. Q3 2026 net earnings C$3.36B; net debt C$3.0B. Re-value after Athabasca deal closes.
 
 ## 2026-12-22 — CAE (CAE) — Watch, buy price $5.77 (Duet)
@@ -7785,6 +7904,8 @@ Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — EPAC — Watch $19.51 vs $34.21; ~18.5x owner earnings; ~6%/yr; 20c ~17c (fails narrowly)
 - Biggest risk: slow growth; industrial maintenance cycle
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — MT — Watch, buy price $5.70 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner earnings ~$3.2B. EV $60B, 18.6x. Exit 8x, MOS 40%, discount 11%. Intrinsic $26.15. Expected ~-8.3%/yr. Q3 2026 EBITDA $2.02B, adjusted EPS $1.15; net debt $10.3B. Not a low-cost producer (rule 8); look again only after a downturn.
 
 ## 2026-12-22 — BZ (Kanzhun (BOSS Zhipin)) — Watch, buy price $12.22 (Duet)
@@ -7810,6 +7931,8 @@ Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner e
 - Why: DSW sales down three years; debt ~$414M after debt-funded buybacks; interest ~$45M a year eats most of the operating profit.
 - Revisit: debt below ~$200M with sales growing.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — FER — Watch, buy price $32.79 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$1.3B (dividends from 407 ETR and Managed Lanes + construction cash). EV $42B ex project debt, 32.3x. Growth 9%/yr, exit 25x, MOS 30%. Intrinsic $46.84. Expected ~5.8%/yr. 9M 2026 adjusted EBITDA +21.8% LfL; parent net cash EUR 1.66B.
 ## 2026-12-22 — TEO — Too hard (Duet)
 - TEO: Too hard (hyperinflation accounts). Peso figures restated for inflation; profit swings.
@@ -7826,6 +7949,8 @@ Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$
 ## 2026-12-22 — OII — Too hard; offshore oil services, losses in 2020 and 2021, work follows oil spending ($33.41); no deep dive
 - Same rule as other oil services with losses in 2020-22 (Duet mid/small cap lane).
 
+
+## 2026-12-22 — VALE — Watch, buy price $3.35 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$5.5B. EV US$59B incl. expanded net debt US$16.4B, 10.8x. Exit 8x, MOS 40%, discount 11%. Intrinsic $8.96. Expected ~3.5%/yr. Q3 2026 pro forma EBITDA US$3.5B (-20%). Fails 20-cent test.
 ## 2026-12-22 — PHI (PLDT) — Watch, buy price $10.90 (margin-of-safety price; debt makes the 20% formula negative) (Duet)
 - Price $14.92 (Webull 2026-12-22). Owner earnings ~$724M; EV ~$8.8B (~12x); buy price set to the MOS price. Expected ~2.6%/yr.
@@ -7846,6 +7971,7 @@ Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnin
 - Main risk: government budget cuts or rules limiting phone-unlocking tools.
 - Write-up: industries/software/CLBT/.
 
+## 2026-12-22 — WDS — Watch, buy price $6.48 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $6.48 vs $20.98 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$3.4B. EV $53B, 15.6x. Exit 10x, MOS 30%. Intrinsic $16.24. Expected ~1.7%/yr. H1 2026 underlying NPAT $1.33B; gearing 20.6%; Scarborough first LNG Q4 2026.
 
 
