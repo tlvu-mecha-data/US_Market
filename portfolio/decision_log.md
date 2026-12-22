@@ -7216,3 +7216,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Price $38.95 (Webull 2026-12-22). Mid-cycle owner earnings ~$130M; EV ~$2.7B (~21x); $789M debt + $203M preferred. Expected ~-4%/yr.
 - Main risk: lumpy AI orders from a few big customers drying up.
 - Write-up: industries/semiconductors/PENG/.
+
+## 2026-12-22 — ZGN (Zegna): Watch at $1.58
+- Price $9.91 (Dec 21 close), intrinsic ~$6.40, ~-2%/yr expected. Medium risk, MOS 30%. Op. margin ~7%, sales flat since 2023.
+- Unlevered owner earnings ~EUR135M after lease payments [Inference]. Duet consumer lane (row 92j).

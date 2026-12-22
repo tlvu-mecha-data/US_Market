@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from EUR at ~1.17 USD per EUR [Inference; TODO exact rate]). Price: USD per share. Shares: millions, diluted.
+
+ticker: "ZGN"
+name: "Ermenegildo Zegna N.V."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # luxury menswear (Zegna, Tom Ford Fashion, Thom Browne); China luxury slowdown; Zegna family control [Reference]; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 (EUR), balance sheet 31 Dec 2025, cash flow FY2023-25. 2026 quarterly figures not available in Webull (TODO: H1 2026 report, lease principal, segment results, family stake). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue EUR1.29B (2021) -> 1.49B -> 1.90B -> 1.95B -> 1.92B (2025, slight fall). Op. income EUR148M (2022), 208M, 167M, 139M (2025). Net income EUR51M, 122M, 77M, 99M. D&A EUR260M incl. store leases. Debt EUR978M incl. EUR591M leases, cash + ST investments EUR298M (31 Dec 2025). Dividend EUR0.12. Diluted shares ~261M."
+
+market:
+  price: 9.91              # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 262
+
+balance_sheet:
+  period: "FY2025 year-end (31 Dec 2025), EUR converted at ~1.17; TODO 30 Jun 2026"
+  short_term_debt: 263
+  long_term_debt: 881            # incl. leases
+  lease_liabilities: 0
+  cash: 348
+  short_term_investments: 0
+  operating_cash_needed: 59
+  minority_interest: 80
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1512, net_income: -159, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1747, net_income: 60, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2228, net_income: 142, dividends: 29, buybacks_net: -9, equity_end: , d_and_a: 228, capex: 91, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2278, net_income: 90, dividends: 35, buybacks_net: 0, equity_end: , d_and_a: 276, capex: 147, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2243, net_income: 115, dividends: 36, buybacks_net: -125, equity_end: , d_and_a: 304, capex: 120, sbc: , interest_expense: 0, other_adjustments: 0}
+# EUR x 1.17 [Inference]
+
+assumptions:
+  normalized_owner_earnings: 158   # UNLEVERED ~EUR135M: net income EUR99M + D&A EUR260M - capex EUR103M - store lease principal ~EUR150M [Inference] + after-tax interest ~EUR30M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.4
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
