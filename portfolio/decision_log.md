@@ -7499,3 +7499,5 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 ## 2026-12-22 — LBTYA — Too hard (complex structure, leverage)
 - Biggest risk: debt, structure
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — WFRD — Too hard (unpredictable): 2019 bankruptcy, losses 2020-21, sales falling in 2025; ~14x earnings
+- No deep dive (Duet mid/small cap lane).
