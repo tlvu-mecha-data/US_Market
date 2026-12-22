@@ -562,8 +562,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T40 | HUBS | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; HUBSPOT INC | 2026-12-22 |
 | T41 | ~~TYL~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $168.23 (intrinsic $243.25; close $404.27, ~38x OE ~$0.48B, ~0.4%/yr). US state/local government software, very sticky, revenue +~10%; ROE 6-12%; 20c mixed (7c since 2018, 28c 2023-25); low risk, 25% MOS. Claude Doc pending. `industries/software/TYL/` | 2026-12-22 |
 | T42 | ~~GDDY~~ | software | see industry | Duet | done | Done 2026-12-22: Watch (close), buy price $84.31 (intrinsic $156.00; close $101.27, ~12x OE ~$1.25B after stock pay, ~16%/yr, needs ~17% fall). Largest domain registrar + small-business websites; FCF ~$1.6B; buys back ~10% of shares a year; equity ~0, debt $3.8B; AI site-builder risk; medium risk, 30% MOS. Claude Doc pending. `industries/software/GDDY/` | 2026-12-22 |
-| T43 | LYV | media_entertainment | see industry | Duet | in progress | S&P 500; no deep dive yet; Live Nation Entertainment, Inc. | 2026-12-22 |
-| T44 | JBL | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; JABIL INC | 2026-12-22 |
+| T43 | ~~LYV~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Too hard (little profit reaches shareholders after minority partners; antitrust suit to split off Ticketmaster). Reference buy price $8.85 vs close $190.85. Claude Doc pending. `industries/media_entertainment/LYV/` | 2026-12-22 |
+| T44 | JBL | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; JABIL INC | 2026-12-22 |
 | T45 | ON | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; ON SEMICONDUCTOR CORP | 2026-12-22 |
 | T46 | Q | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; Qnity Electronics, Inc. | 2026-12-22 |
 | T47 | HPQ | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; HP INC | 2026-12-22 |

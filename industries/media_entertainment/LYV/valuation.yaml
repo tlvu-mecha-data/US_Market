@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LYV"
+name: "Live Nation Entertainment, Inc."
+industry: "media_entertainment"
+type: operating
+status: too_hard
+too_hard_reason: "Earnings for shareholders are small and murky (2025 EPS -$0.24 despite $0.69B group profit, after minority partners and redeemable interests); the US government's antitrust case seeks to split off Ticketmaster; much of the cash belongs to artists and venues. Reference price only."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet; Webull close 2026-12-21"
+notes: "2025: group net income 691 (EPS attributable -0.24), operating cash 1,395, capex 1,090 (venues), D&A 639. 2024 group net income 1,131 (EPS 2.74) incl. a ~709 deferred tax benefit. Q3 2026: cash 8,257 (largely ticket money owed to artists/venues; 5,000 treated as operating cash), debt 9,750, minority interest 1,878, shareholders' equity 457, 233m shares."
+
+market:
+  price: 190.85
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 235
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1860
+  long_term_debt: 7889
+  lease_liabilities: 0
+  cash: 8257
+  short_term_investments: 0
+  operating_cash_needed: 5000
+  minority_interest: 1878
+  non_operating_assets: 710
+
+history:
+  - {year: 2023, revenue: , net_income: 704, dividends: 0, buybacks_net: -19, equity_end: -50, d_and_a: 517, capex: 475, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 1131, dividends: 0, buybacks_net: -26, equity_end: 170, d_and_a: 550, capex: 655, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 691, dividends: 0, buybacks_net: 18, equity_end: 270, d_and_a: 639, capex: 1090, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
