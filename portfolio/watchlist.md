@@ -193,6 +193,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ALNY](../industries/pharma_biotech/ALNY/research.md) | pharma_biotech | neutral | $173.27 | 2026-12-21 | $197.98 | **$113.75** | 52.3% above | 10.1% | — | — | EV/OE 24.8x | 2026-12-22 |
 |  | [UGI](../industries/utilities/UGI/research.md) | utilities | neutral | $31.53 | 2026-12-19 | $33.55 | **$20.67** | 52.5% above | 9.3% | 6.2% | -175.7% | P/B 1.31x | 2026-12-22 |
 |  | [HMC](../industries/autos/HMC/research.md) | autos | headwind | $34.96 | 2026-12-21 | $46.63 | **$22.87** | 52.8% above | 6.1% | — | -27.3% | EV/OE 8.1x | 2026-12-22 |
+|  | [SGHC](../industries/restaurants_leisure/SGHC/research.md) | restaurants_leisure | neutral | $11.23 | 2026-12-21 | $15.76 | **$7.35** | 52.9% above | 8.8% | — | — | EV/OE 14.0x | 2026-12-22 |
 |  | [FSLR](../industries/semiconductors/FSLR/research.md) | semiconductors | neutral | $153.15 | 2026-12-21 | $190.58 | **$100.09** | 53.0% above | 7.0% | 13.0% | 41.6% | EV/OE 10.2x | 2026-12-22 |
 |  | [ZM](../industries/software/ZM/research.md) | software | neutral | $87.72 | 2026-12-22 | $81.80 | **$57.26** | 53.2% above | 5.9% | — | 16.8% | EV/OE 16.1x | 2026-12-22 |
 |  | [LDOS](../industries/it_services/LDOS/research.md) | it_services | neutral | $134.74 | 2026-12-17 | $159.90 | **$87.62** | 53.8% above | 11.6% | 20.6% | 72.2% | EV/OE 14.4x | 2026-12-18 |
