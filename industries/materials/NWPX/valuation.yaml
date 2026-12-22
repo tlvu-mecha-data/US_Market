@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] net income 2021-25: 12, 31, 21, 34, 35; TTM ~54 (EPS $5.45 x
+# 9.9M). Normal ~48 with depreciation (~$20M) about equal to capex (~$20M), + interest after tax ~2 = ~50.
+ticker: NWPX
+name: NWPX Infrastructure, Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Formerly Northwest Pipe; large-diameter steel
+  water pipe for water agencies and precast concrete products (Geneva Pipe and Precast) [Reference]. Little debt ($28M);
+  pays no dividend, buys back shares [Fact].
+market:
+  price: 86.68
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 9.9
+balance_sheet:
+  short_term_debt: 3
+  long_term_debt: 25
+  lease_liabilities: 0
+  cash: 6
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 333, net_income: 12, dividends: 0, buybacks_net: 0, equity_end: 310, d_and_a: 15, capex: 0, sbc: 0}
+- {year: 2022, revenue: 458, net_income: 31, dividends: 0, buybacks_net: 0, equity_end: 345, d_and_a: 17, capex: 23, sbc: 0}
+- {year: 2023, revenue: 444, net_income: 21, dividends: 0, buybacks_net: 1, equity_end: 365, d_and_a: 16, capex: 18, sbc: 0}
+- {year: 2024, revenue: 493, net_income: 34, dividends: 0, buybacks_net: 4, equity_end: 395, d_and_a: 19, capex: 21, sbc: 0}
+- {year: 2025, revenue: 526, net_income: 35, dividends: 0, buybacks_net: 18, equity_end: 415, d_and_a: 19, capex: 20, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 50
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

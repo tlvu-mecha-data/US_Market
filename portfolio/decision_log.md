@@ -9123,3 +9123,10 @@ AIN (Albany International, paper-machine fabrics and aerospace composites). Buy 
 
 ## 2026-12-22 — GEL — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 Genesis Energy LP (offshore Gulf of Mexico oil pipelines, marine barges and tankers; sold its soda ash business in 2025). Too hard: net income to common units 2020-25 was -$491M, -$240M, -$5M, +$27M, -$152M, -$513M (Webull, after ~$75-91M a year of preferred distributions); 2025 includes a ~$424M loss on the soda ash sale. Debt $3.53B (Sep 2026); common equity -$368M. Distribution $0.675 a unit (2025). Price $12.19 (Dec 21 close), ~$1.5B.
+## 2026-12-22 — TTI — Too hard; oilfield chemicals, losses 2020-21, thin profit; no deep dive (Duet)
+
+## 2026-12-22 — NWPX — Watch, buy price $44.37 (Duet)
+- Price $86.68 (Dec 19 close), ~3.7%/yr. Little debt; owner earnings ~$50M vs EV ~$0.88B; fails 20c. Details: `industries/materials/NWPX/`.
+
+## 2026-12-22 — CVLG — Watch, buy price $9.08 (Duet)
+- Price $32.15 (Dec 19 close), ~-2%/yr. Freight slump, profit $109M (2022) to $7M (2025), debt $288M. Details: `industries/transportation/CVLG/`.
