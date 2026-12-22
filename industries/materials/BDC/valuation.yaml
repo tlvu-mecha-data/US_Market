@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] after buying Ruckus Networks (closed Jul 1, 2026, ~1,870). Q3 2026 operating profit 17 + inventory step-up 56
+# + other one-offs 52 + amortisation 55 = ~180 before amortisation; Q3 is seasonally strong, so ~160 a quarter = ~640 a year,
+# x (1-0.21) = ~506 - stock pay ~35 (est.) = ~470. ~460 used.
+ticker: BDC
+name: Belden Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Sep 2026, Sep 2026 balance sheet, Q3 2026 10-Q (sec.gov), Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Industrial networking, cables and connectivity for factories, buildings and
+  broadband; since Jul 2026 also Ruckus Networks (Wi-Fi access points, switches, software) bought for ~1,870 with new term loans [Fact,
+  10-Q]. Debt 3,059 vs cash 381. Ruckus intangibles add ~44 of amortisation a quarter.
+market:
+  price: 105.56
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 39.1
+balance_sheet:
+  short_term_debt: 21
+  long_term_debt: 3038
+  lease_liabilities: 0
+  cash: 381
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2301, net_income: 198, dividends: 9, buybacks_net: 0, equity_end: 1100, d_and_a: 88, capex: 95, sbc: 0}
+- {year: 2022, revenue: 2606, net_income: 268, dividends: 9, buybacks_net: 146, equity_end: 1230, d_and_a: 89, capex: 105, sbc: 0}
+- {year: 2023, revenue: 2512, net_income: 243, dividends: 8, buybacks_net: 186, equity_end: 1330, d_and_a: 99, capex: 117, sbc: 0}
+- {year: 2024, revenue: 2461, net_income: 198, dividends: 8, buybacks_net: 125, equity_end: 1290, d_and_a: 116, capex: 129, sbc: 0}
+- {year: 2025, revenue: 2715, net_income: 238, dividends: 8, buybacks_net: 184, equity_end: 1360, d_and_a: 129, capex: 136, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 460
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

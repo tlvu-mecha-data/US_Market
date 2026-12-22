@@ -1,0 +1,52 @@
+# BDC — Belden Inc.
+
+| | |
+|---|---|
+| Industry | materials (industrial networking, cable and connectivity; since Jul 2026 Ruckus Wi-Fi) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $123.89 |
+| Buy price (USD/share) | **$44.01** (20%-a-year price; intrinsic less 35% is $80.53; close $105.56 on 2026-12-19) |
+| Risk / margin of safety | Medium (new large purchase, debt) / 35% |
+| ROE on start-of-year equity | ~18-22% in 2022-2025; equity years approximate |
+| $ earned per $1 retained | ~17 cents (continuing EPS $1.58 in 2020 to $5.91 in 2025 on ~$25.7/share kept, much of it spent on buybacks); ~18 cents normalized. Fails narrowly |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2020-2025, quarters to Sep 2026 and Sep 2026 balance sheet; Q3 2026 10-Q read on sec.gov [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** sells industrial Ethernet switches, cables, connectors and software for factories, utilities and
+  buildings, broadband fiber and cable gear, and since July 2026 Ruckus Wi-Fi access points, switches and network software [Fact, 10-Q].
+- **What is good:** ~38-40% gross margin; profit per share up strongly since 2020 as it sold low-margin units and bought back ~15%
+  of its shares; Ruckus adds a wireless line that fits its networking business [Fact/Inference].
+- **What holds it back:** debt jumped from ~$1.3B to ~$3.06B to pay ~$1.87B for Ruckus; Q3 2026 showed a loss after a $56M inventory
+  step-up and other one-offs; Ruckus's real profit is not yet clear [Fact].
+- **Valuation:** combined owner earnings ~$460M (estimate); EV ~$6.9B = ~15x. At 5% growth and a 13x exit: intrinsic $123.89,
+  20%-a-year price **$44.01**; expected return at $105.56 is ~8.7% a year if the estimate holds [Inference].
+
+## 1. Numbers
+
+| Year | Sales $M | Op. profit $M | Continuing net income $M | Continuing EPS | Cash from ops $M | Capex $M |
+|---|---|---|---|---|---|---|
+| 2020 | 1,752 | 150 | 71 | 1.58 | 173 | 90 |
+| 2021 | 2,301 | 258 | 198 | 4.37 | 272 | 95 |
+| 2022 | 2,606 | 357 | 268 | 6.01 | 281 | 105 |
+| 2023 | 2,512 | 318 | 243 | 5.66 | 320 | 117 |
+| 2024 | 2,461 | 266 | 198 | 4.80 | 352 | 129 |
+| 2025 | 2,715 | 316 | 238 | 5.91 | 355 | 136 |
+| Q3 2026 | 966 | 17 | -11 | -0.29 | n/a | n/a |
+
+[Fact] Webull and Q3 2026 10-Q. Ruckus added $168M of Q3 sales and ~$44M of quarterly amortisation [Fact, 10-Q].
+
+## 2. Valuation
+
+See valuation.md. OE = combined profit before amortisation ~$640M a year (Q3 2026 adjusted for one-offs, ~$180M, scaled down for
+season) x (1 - 21% tax) - stock pay ~35 = ~$460M [Inference]. Most of the gap between intrinsic ($124) and the 20%-a-year price ($44)
+is the new debt [Inference]. The stock is ~34% below its $159.71 52-week high [Fact].
+
+## 3. Verdict
+
+**Watch.** A good industrial-networking business that just borrowed heavily to buy Ruckus. ~15x estimated owner earnings is fair, not
+cheap, with integration risk. Buy price $44.01; re-check after two more quarters.

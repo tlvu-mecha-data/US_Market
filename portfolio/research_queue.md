@@ -897,8 +897,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-120 | ~~HAYW~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $8.14 (price $14.92, ~7%/yr) | 2026-12-22 |
 | IMS-121 | ~~AGX~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $147.86 (price $380.25, ~-5%/yr) | 2026-12-22 |
 | IMS-122 | ~~CPK~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $46.26 (price $130.94, ~4.5%/yr) | 2026-12-22 |
-| IMS-123 | BDC | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: BELDEN INC., public float $2.8B | 2026-12-22 |
-| IMS-124 | ARLP | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: ALLIANCE RESOURCE PARTNERS LP, public float $2.8B | 2026-12-22 |
+| IMS-123 | ~~BDC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $44.01 (price $105.56, ~8.7%/yr; Ruckus deal) | 2026-12-22 |
+| IMS-124 | ARLP | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: ALLIANCE RESOURCE PARTNERS LP, public float $2.8B | 2026-12-22 |
 | IMS-125 | WFRD | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Weatherford International Corp, public float $2.7B | 2026-12-22 |
 | IMS-126 | NOG | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: NORTHERN OIL & GAS, INC., public float $2.7B | 2026-12-22 |
 | IMS-127 | CXT | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Crane NXT, Co., public float $2.6B | 2026-12-22 |

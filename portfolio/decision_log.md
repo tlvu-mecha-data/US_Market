@@ -7459,3 +7459,6 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Price $21.39 (Webull close 2026-12-19), TTM EPS $2.38 (9.0x), book $12.43/share (1.72x), 3.6% yield. Expected ~7.4%/yr.
 - ROE ~19% 2023-25 (normalized 15%); 20c test passes (~36c, helped by buybacks and recovery).
 - Main risk: the Puerto Rico economy, hurricanes and federal funding. Write-up: industries/banks/FBP/.
+## 2026-12-22 — BDC — Watch $44.01 vs $105.56; ~15x estimated owner earnings; ~8.7%/yr; 20c ~17c (fails narrowly)
+- Biggest risk: ~$1.87B Ruckus purchase on new debt (total ~$3.06B); its profit not yet clear
+- Write-up: see the company folder (Duet mid/small cap lane).
