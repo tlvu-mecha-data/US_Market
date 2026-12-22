@@ -1,2 +1,3 @@
 # MNTN reading log
 - 2026-12-22: Webull annual statements FY2023-2025, quarters Q4 2025-Q3 2026 (income and cash flow) and the Q3 2026 balance sheet; snapshot $6.28. Buy $5.96, ~17.6%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (Feb 10, 2026; same figures as the 10-K): revenue $290.1M, GAAP operating profit $24.0M after $31.7M stock pay (Q4 alone $20.5M), net loss $6.4M from a $23M one-off charge around the listing, operating cash flow $56.5M, capitalised software $12.5M; cash $210.2M, convertible debt fully gone; weighted shares 50.9M for the year because the listing came mid-year, 80.1M diluted at Q3 2026 (used). Owner earnings use TTM operating profit ~$46M x 0.75. Buy price $5.96 held.

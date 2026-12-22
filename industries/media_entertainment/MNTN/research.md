@@ -50,3 +50,7 @@ See valuation.md. EV ~$0.25B (market value ~$0.48B − ~$222M excess cash).
 **Watch (close to buy).** Profitable, cash-rich and cheap on today's numbers; the question is whether growth holds against much bigger rivals. Main risk: growth stalling as Amazon and others sell streaming ads to small businesses.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 10, 2026; same figures as the 10-K): revenue $290.1M, GAAP operating profit $24.0M after $31.7M stock pay (Q4 alone $20.5M), net loss $6.4M from a $23M one-off charge around the listing, operating cash flow $56.5M, capitalised software $12.5M; cash $210.2M, convertible debt fully gone; weighted shares 50.9M for the year because the listing came mid-year, 80.1M diluted at Q3 2026 (used). Owner earnings use TTM operating profit ~$46M x 0.75. Buy price $5.96 held.
