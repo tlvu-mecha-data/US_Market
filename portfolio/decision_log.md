@@ -6606,3 +6606,6 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 - Price $76.65 is ~16% above the new buy price; expected ~16%/yr. Now Watch, not in the buy zone.
 ## 2026-12-22 — UL (Unilever) — Watch at $21.09 (Duet foreign lane)
 - Price $64.23; ~21.5x owner earnings ~$7.75bn; profit flat since 2020, fails 20c. ~0%/yr.
+
+## 2026-12-22 — XPEV (XPeng ADS): Too hard
+- Losses every year (RMB4.0B in 9M 2026); debt RMB40.8B vs cash RMB32.9B; China EV price war. Price $10.08, no reference value. Duet consumer discretionary lane (row 91r).
