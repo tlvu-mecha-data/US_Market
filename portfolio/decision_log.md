@@ -9273,3 +9273,15 @@ Seadrill Ltd (offshore drillships and rigs; Bermuda-registered, Houston-run). To
 
 ## 2026-12-22 — CECO — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 CECO Environmental (industrial air quality and fluid handling equipment). Too hard for now: revenue $316M (2020) to $774M (2025) and net income $1-50M a year (2025 includes a ~$50M gain); in Q2 2026 a large stock-paid merger lifted shares from ~36M to ~59M and goodwill plus intangibles to ~$2.5B (Webull Q3 2026), with small losses in 2026. At ~$3.8B ($67.00, Dec 21 close) the price assumes the combined company earns several times what CECO ever has. Wait for a year or two of combined results.
+
+## 2026-12-22 — UEC — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Uranium Energy Corp (in-situ uranium projects in Texas and Wyoming, Canadian projects, physical uranium holdings). Too hard: a loss every year (EPS -$0.28 last fiscal year, TTM -$0.38, Webull snapshot) and sales tiny next to its value (~72x sales). Its value rests on uranium prices and future production. Price $5.63 (Dec 21 close), ~$2.7B.
+
+## 2026-12-22 — CLMT — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Calumet Inc. (specialty lubricants, waxes and solvents; Montana Renewables renewable diesel and jet fuel). Too hard: net income 2020-25 was -$149M, -$260M, -$173M, +$48M, -$222M, -$34M (Webull); interest costs ~$207-258M a year swamp operating profit; book value negative (-$9.89 a share, Webull snapshot). Price $28.73 (Dec 21 close), ~$2.5B.
+
+## 2026-12-22 — DNOW — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+DNOW Inc. (distributes pipe, valves, fittings and pumps to oil, gas, chemical and utility customers; merged with MRC Global in 2025). Too hard for now: net income 2020-25 was -$427M, +$5M, +$128M, +$247M (incl. a tax gain), +$81M, -$89M (Webull, 2025 incl. ~$211M merger and write-down charges); shares rose from ~107M to ~180M with the stock-paid MRC deal. Wait for a year or two of combined results. Price $13.17 (Dec 21 close), ~$2.4B.
+
+## 2026-12-22 — TALO — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Talos Energy (offshore Gulf of Mexico oil and gas, Zama discovery stake in Mexico). Too hard: net income 2020-25 was -$466M, -$183M, +$382M, +$187M, -$76M, -$494M (Webull, 2025 incl. ~$451M unusual charges); shares rose from ~68M to ~175M with the EnVen and QuarterNorth deals. Profit depends on oil prices and hurricane-prone deepwater wells. Price $13.80 (Dec 21 close), ~$2.3B.
