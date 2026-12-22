@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SYY"
+name: "Sysco Corporation"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # just closed the $29.1B Jetro Restaurant Depot deal (Dec 16, 2026), ~$21B of new debt; thin 2% net margins; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end late June) and Q1 FY2027 balance sheet (26 Sep 2026); Sysco Q1 FY2027 8-K press release; deal announcement and completion releases (Mar and Dec 16, 2026) [Reference]; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). FY2026: sales $84.6B, net income $1.76B, adjusted EPS ~$4.57. Q1 FY2027: sales $21.7B (+2.8%), US local cases +2.7%, adjusted EPS $1.19 (+3.5%); FY2027 guide adjusted EPS +9-11%, sales growth at low end of 6-7% [Reference]. Jetro Restaurant Depot (166 cash-and-carry stores for independent restaurants) bought Dec 16, 2026: $21.6B cash + 91.5m Sysco shares (~$29.1B); funded with ~$21B new debt and hybrids; $250M net cost synergies in 3 years; mid-to-high single-digit adjusted EPS accretion year 1 [Reference]. Sysco plans to cut net leverage by at least 1.0x within 24 months [Reference]. Jetro profit not disclosed: estimated from the accretion guide at ~$1.9B operating profit [Inference]."
+
+market:
+  price: 77.07
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 587     # 491.9m + 91.5m issued to Jetro holders + dilution
+
+balance_sheet:
+  period: "Q1 FY2027 (26 Sep 2026) plus Jetro deal financing [Inference]"
+  short_term_debt: 960
+  long_term_debt: 33860     # 12,860 + ~21,000 new debt and hybrids [Reference for the plan; amount at close not yet reported]
+  lease_liabilities: 0      # operating leases left out, as in other distributors
+  cash: 2200                # 3,171 less ~1,000 used for the deal [Inference]
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: standalone Sysco. equity_end ~ BVPS x shares (Webull); tiny after buybacks.
+history:
+  - {year: 2019, revenue: 60114, net_income: 1674, dividends: 775, buybacks_net: 769, equity_end: 2490, d_and_a: 764, capex: 692, sbc: , interest_expense: 347, other_adjustments: 0}
+  - {year: 2020, revenue: 52893, net_income: 215, dividends: 856, buybacks_net: 617, equity_end: 1160, d_and_a: 806, capex: 720, sbc: , interest_expense: 325, other_adjustments: 0}
+  - {year: 2021, revenue: 51298, net_income: 524, dividends: 918, buybacks_net: -130, equity_end: 1550, d_and_a: 738, capex: 471, sbc: , interest_expense: 878, other_adjustments: 0}
+  - {year: 2022, revenue: 68636, net_income: 1359, dividends: 959, buybacks_net: 372, equity_end: 1370, d_and_a: 773, capex: 633, sbc: , interest_expense: 498, other_adjustments: 0}
+  - {year: 2023, revenue: 76325, net_income: 1770, dividends: 996, buybacks_net: 421, equity_end: 2010, d_and_a: 776, capex: 793, sbc: , interest_expense: 511, other_adjustments: 0}
+  - {year: 2024, revenue: 78844, net_income: 1955, dividends: 1008, buybacks_net: 1112, equity_end: 1870, d_and_a: 873, capex: 832, sbc: , interest_expense: 557, other_adjustments: 0}
+  - {year: 2025, revenue: 81370, net_income: 1828, dividends: 1000, buybacks_net: 1140, equity_end: 1850, d_and_a: 945, capex: 906, sbc: , interest_expense: 629, other_adjustments: 0}
+  - {year: 2026, revenue: 84553, net_income: 1757, dividends: 1037, buybacks_net: 63, equity_end: 2710, d_and_a: 976, capex: 700, sbc: , interest_expense: 670, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4200   # UNLEVERED, combined [Inference]. Pre-tax: Sysco adjusted operating profit ~$3.7B (Q1 $927M x 4)
+                                    # less ~$0.15B of restructuring that recurs; Jetro ~$1.9B operating profit (backed out of the
+                                    # accretion guide) + half the $250M synergies = ~$5.55B; tax 24%.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06                  # [Inference] cases +2.5%, food inflation ~2%, Jetro store openings, some margin
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # dividend ~$1.25B; rest goes to paying down debt for 2 years
+  holding_years: 5
+  exit_ev_oe: 15                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

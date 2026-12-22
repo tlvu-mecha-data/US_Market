@@ -4389,3 +4389,9 @@ Format:
 ## 2026-12-22 — CSGP — Too hard (reference $22.00)
 - Biggest risk: Homes.com spending continues
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — SYY (Sysco) — Watch at $15.47 (Duet)
+- Decision: Watch, high risk. Buy price $15.47 vs $77.07 (Dec 21 close); ~5% a year at today's price; intrinsic ~$70.
+- Why: closed the $29.1B Jetro Restaurant Depot deal Dec 16 with ~$21B new debt, so the equity slice is thin; 20c n/a (paid out more than earned).
+- Method: unlevered combined owner earnings ~$4.2B (estimate), EV/OE 18.8x, growth 6%/5%, exit 15x, MOS 40%.
+- Review on: Q2 FY27 results (early Feb 2027) with first post-deal debt figures.
+- Plain-English doc: TODO (Doc limit).
