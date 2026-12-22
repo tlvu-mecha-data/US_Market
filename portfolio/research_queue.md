@@ -1072,8 +1072,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-81 | ~~WMK~~ | retail | neutral | Duet | done | Watch: buy $32.31 vs $70.82; shrinking margin | 2026-12-22 |
 | HCS-82 | ~~UVV~~ | business_services | neutral | Duet | done | Watch: buy $14.68 vs $34.82; dividend > EPS | 2026-12-22 |
 | HCS-83 | ~~USPH~~ | healthcare_services | neutral | Duet | done | Watch: buy $1.44 vs $98.89; ~35x incl. partners | 2026-12-22 |
-| HCS-84 | AMPH | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Amphastar Pharmaceuticals, Inc., pharma and biotech, public float $0.6B | 2026-12-22 |
-| HCS-85 | PAHC | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Phibro Animal Health Corp, pharma and biotech, public float $0.8B | 2026-12-22 |
+| HCS-84 | ~~AMPH~~ | pharma_biotech | neutral | Duet | done | Watch: buy $14.46 vs $29.46 (~7.5%/yr); generic price pressure | 2026-12-22 |
+| HCS-85 | PAHC | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Phibro Animal Health Corp, pharma and biotech, public float $0.8B | 2026-12-22 |
 | HCS-86 | TR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Tootsie Roll Industries Inc, packaged food, public float $0.6B | 2026-12-22 |
 | HCS-87 | JBSS | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Sanfilippo John B & Son Inc, packaged food, public float $0.6B | 2026-12-22 |
 | HCS-88 | SENEA | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Seneca Foods Corp, packaged food, public float $0.3B | 2026-12-22 |

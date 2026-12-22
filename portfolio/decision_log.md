@@ -5693,3 +5693,5 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 - Price $21.91 (Webull close 2026-12-19), 5.5% yield. Owner earnings ~$490m before interest, EV/OE ~16.6x. Expected ~5.5%/yr.
 - Cash flow per share down ~31% 2018-25; book per share falling; dividend cut 2020. High risk, 35% margin.
 - Main risk: nursing-home operators and Medicaid. Write-up: industries/real_estate/SBRA/.
+## 2026-12-22 — AMPH (Amphastar) — Watch at $14.46 (Duet mid/small lane)
+- Price $29.46 (close 2026-12-21); ~7.5%/yr. Injectables and Baqsimi; operating income $140m after $205m in 2024; EV ~12x owner earnings ~$142m; debt $613m.
