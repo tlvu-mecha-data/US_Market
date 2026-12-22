@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Betterware reports in Mexican pesos (MXN). MXN figures converted at 18.1 MXN per USD, the rate implied by Webull's own
+# USD per-share figures (book value per share $3.41 vs MXN 61.8; TTM EPS $1.89 vs MXN 34.2) [Inference]. The Q3 2026
+# release used 18.49 for its dividend.
+
+ticker: "BWMX"
+name: "Betterware de Mexico, S.A.P.I. de C.V."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Mexico; direct selling (Jafra shrinking); two debt-funded deals since 2022; net debt ~1.65x EBITDA; family controlled
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 (MXN), quarters Q4 2025-Q3 2026, balance sheets, price; Q3 2026 release (6-K Ex 99.1, SEC). 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Sells home goods (Betterware) and beauty products (Jafra, bought 2022) through ~1 million independent sellers in Mexico [Reference]. Bought Tupperware's Mexico and Brazil business, closed June 2026, paid with debt and new shares (capital stock MXN 321M to 929M; shares 37.3M to 39.5M) [Fact: 6-K]. Q3 2026: revenue MXN 4,832M (+43%, organic +2.3%), EBITDA MXN 1,008M (20.9%), net income MXN 390M; net debt MXN 6,818M = 1.65x EBITDA [Fact: 6-K]. 2026 guidance: revenue +24-26%, organic +4-5%, EBITDA margin 19%, tax rate mid-30s% [Fact: 6-K]. Pays nearly all profit as dividends (MXN 250M declared for Q4 2026)."
+
+market:
+  price: 13.80             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 39.5   # Q3 2026 weighted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), MXN converted at 18.1"
+  short_term_debt: 67.9
+  long_term_debt: 326.6
+  lease_liabilities: 11.1
+  cash: 28.8
+  short_term_investments: 0
+  operating_cash_needed: 15   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 401.1, net_income: 18.7, dividends: 45.9, buybacks_net: 0.0, equity_end: 50.9, d_and_a: 2.4, capex: 34.1, sbc: , interest_expense: 6.7, other_adjustments: 0.0}
+  - {year: 2021, revenue: 554.7, net_income: 99.7, dividends: 77.3, buybacks_net: 0.0, equity_end: 71.4, d_and_a: 4.5, capex: 22.2, sbc: , interest_expense: 2.7, other_adjustments: 0.0}
+  - {year: 2022, revenue: 635.8, net_income: 48.2, dividends: 52.5, buybacks_net: 1.4, equity_end: 60.6, d_and_a: 15.9, capex: 9.7, sbc: , interest_expense: 27.8, other_adjustments: 0.0}
+  - {year: 2023, revenue: 718.8, net_income: 57.4, dividends: 35.8, buybacks_net: 0.0, equity_end: 80.9, d_and_a: 20.7, capex: 7.2, sbc: , interest_expense: 36.0, other_adjustments: 0.0}
+  - {year: 2024, revenue: 779.0, net_income: 39.3, dividends: 55.1, buybacks_net: 0.0, equity_end: 64.3, d_and_a: 21.7, capex: 10.0, sbc: , interest_expense: 33.4, other_adjustments: 38.5}
+  - {year: 2025, revenue: 786.9, net_income: 58.6, dividends: 47.0, buybacks_net: 0.0, equity_end: 75.2, d_and_a: 21.5, capex: 6.3, sbc: , interest_expense: 27.8, other_adjustments: 0.0}
+
+assumptions:
+  normalized_owner_earnings: 105   # UNLEVERED [Inference]. With Tupperware for a full year: EBITDA ~19% of ~MXN 19B = ~MXN 3.6B,
+                                   # less D&A ~MXN 0.55B = operating profit ~MXN 3.0B x 0.65 after tax (mid-30s% rate) = ~MXN 1.95B;
+                                   # D&A excluding acquired-brand amortisation roughly equals capex. = ~$108M; trimmed for Jafra decline.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.35
+  growth_1_5: 0.03                 # [Inference] organic 4-5% in pesos, less some currency loss
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

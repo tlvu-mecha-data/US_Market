@@ -8126,3 +8126,9 @@ Watch, buy price $1.69 vs $4.91 (Dec 21 close, per ADR). P/B-ROE: BVPS $2.578, r
 ## 2026-12-22 — GLP — Watch $5.08 vs $43.42; ~13x owner earnings; ~5%/yr mostly payout; pays out more than it earns
 - Biggest risk: debt ~$1.6B; shrinking fuel demand
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — BWMX: Watch at $7.30
+
+- Decision: **Watch**, buy price $7.30 (20%/yr price; intrinsic $26.49, 40% MOS $15.89). Price $13.80 (Dec 21 close), ~11%/yr expected.
+- Why: catalogue seller networks in Mexico (Betterware, Jafra, now Tupperware Latam, closed June 2026); pays nearly all profit as dividends; net debt 1.65x EBITDA; Jafra shrinking.
+- Plain-English doc: pending (Claude Docs daily limit).
