@@ -7739,3 +7739,10 @@ Watch, buy price $7.92 vs $16.41 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 ## 2026-12-22 — TRN — Watch $12.75 vs $27.40; 1.9x book at ~12% ROE incl. sale gains; ~1%/yr
 - Biggest risk: $5.3B debt; profit depends on railcar sale gains; builder cycle
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+
+## 2026-12-22 — GCO: Watch at $13.26
+
+- Decision: **Watch**, buy price $13.26 (20%/yr price; intrinsic $31.92, 40% MOS $19.15). Price $26.73 (Dec 21 close), ~7%/yr expected.
+- Why: Journeys owner; thin profit for three years (adjusted EPS guidance $2.00-2.40); ROE ~6% despite heavy buybacks; little year-end debt.
+- Plain-English doc: pending (Claude Docs daily limit).

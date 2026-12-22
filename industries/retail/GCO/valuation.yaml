@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GCO"
+name: "Genesco Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # teen fashion footwear stores (Journeys) depend on a few vendors and trends; thin margins
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to Q3 FY2027 (31 Oct 2026), price; Webull news (guidance, 3 Dec 2026). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Journeys (teen footwear stores), Schuh (UK), Johnston & Murphy, and Genesco Brands (licensed footwear) [Reference]. Lids sold in 2019. FY ending Jan 2027 guidance: adjusted EPS $2.00-2.40, GAAP EPS $2.99-3.42 (Webull news, 3 Dec 2026). FY2025 net loss came from a ~$29M tax charge on ~$9M pre-tax profit (likely a valuation allowance [Inference]). No dividend; buybacks ~$400M FY2020-24 at higher prices. Leases (~$561M other liabilities) treated as rent. Q3 debt $78M is a seasonal borrowing before the holidays; year-end cash was $105M with ~$3M debt (Jan 2026)."
+
+market:
+  price: 26.73             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 10.8   # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 20
+  long_term_debt: 58
+  lease_liabilities: 0
+  cash: 32
+  short_term_investments: 0
+  operating_cash_needed: 30   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 2197, net_income: 61, dividends: 0, buybacks_net: 190, equity_end: 619, d_and_a: 50, capex: 30, sbc: , interest_expense: 1, other_adjustments: 13}
+  - {year: 2021, revenue: 1787, net_income: -56, dividends: 0, buybacks_net: 0, equity_end: 567, d_and_a: 46, capex: 24, sbc: , interest_expense: 5, other_adjustments: 98}
+  - {year: 2022, revenue: 2422, net_income: 115, dividends: 0, buybacks_net: 78, equity_end: 602, d_and_a: 43, capex: 54, sbc: , interest_expense: 2, other_adjustments: 2}
+  - {year: 2023, revenue: 2385, net_income: 72, dividends: 0, buybacks_net: 77, equity_end: 607, d_and_a: 43, capex: 60, sbc: , interest_expense: 3, other_adjustments: 2}
+  - {year: 2024, revenue: 2325, net_income: -17, dividends: 0, buybacks_net: 32, equity_end: 571, d_and_a: 49, capex: 60, sbc: , interest_expense: 8, other_adjustments: 30}
+  - {year: 2025, revenue: 2325, net_income: -19, dividends: 0, buybacks_net: 10, equity_end: 547, d_and_a: 52, capex: 41, sbc: , interest_expense: 4, other_adjustments: 3}
+  - {year: 2026, revenue: 2436, net_income: 13, dividends: 0, buybacks_net: 13, equity_end: 567, d_and_a: 53, capex: 62, sbc: , interest_expense: 4, other_adjustments: 8}
+
+assumptions:
+  normalized_owner_earnings: 33    # UNLEVERED [Inference]. Operating profit ~$45M (this year's adjusted EPS $2.00-2.40 implies ~$32M;
+                                   # FY2020 $97M and FY2023 $95M before one-offs) x 0.75 after tax = ~34, + D&A ~$54M - capex ~$55M.
+                                   # Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
