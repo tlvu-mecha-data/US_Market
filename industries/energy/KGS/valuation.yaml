@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] Q3 2026 operating profit 138 + one-offs 2 = ~140 a quarter, ~560 a year (includes DPS bought Apr 2026)
+# x (1-0.23 tax) = ~433 - stock pay ~31 - capex above depreciation counted as maintenance ~30 (capex ~725 a year vs D&A ~300;
+# most is new compressors) = ~370.
+ticker: KGS
+name: Kodiak Gas Services, Inc.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Q3 2026 10-Q (sec.gov stored copy), Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rents and runs large natural gas compressors under multi-year contracts,
+  mostly in the Permian [Reference]. Bought Distributed Power Solutions for $720M on Apr 1 2026 and sold 12.1M new shares for $836M
+  in Q2 2026 [Fact]. Debt ~2.8B.
+market:
+  price: 46.75
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 102.2
+balance_sheet:
+  short_term_debt: 3
+  long_term_debt: 2761
+  lease_liabilities: 44
+  cash: 87
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 708, net_income: 106, dividends: 0, buybacks_net: 0, equity_end: 1200, d_and_a: 174, capex: 259, sbc: 0}
+- {year: 2023, revenue: 850, net_income: 20, dividends: 72, buybacks_net: -278, equity_end: 1400, d_and_a: 183, capex: 220, sbc: 0}
+- {year: 2024, revenue: 1159, net_income: 50, dividends: 134, buybacks_net: 40, equity_end: 1300, d_and_a: 260, capex: 337, sbc: 0}
+- {year: 2025, revenue: 1308, net_income: 81, dividends: 160, buybacks_net: 104, equity_end: 1200, d_and_a: 276, capex: 315, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 370
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

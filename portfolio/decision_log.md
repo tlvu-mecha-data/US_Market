@@ -7987,3 +7987,6 @@ Watch, buy price $6.48 vs $20.98 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 ## 2026-12-22 — ATHM — Too hard (Duet)
 - ATHM: Too hard (changing shape). Core business near break-even; price is mostly cash.
 - Revisit: Two years of stable revenue and operating margin back above ~15%, or a clear plan to return the cash.
+## 2026-12-22 — KGS — Watch $7.85 vs $46.75; ~20x owner earnings; ~1%/yr; 20c fails; debt ~$2.8B
+- Biggest risk: debt and heavy capex; dividend above earnings
+- Write-up: see the company folder (Duet mid/small cap lane).

@@ -925,8 +925,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-145 | ~~SM~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas producer, lost $765M in 2020; no deep dive | 2026-12-22 |
 | IMS-146 | ~~OII~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: offshore oil services, losses in 2020 and 2021; no deep dive | 2026-12-22 |
 | IMS-147 | ~~TGLS~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $24.85 (price $55.94, ~2%/yr) | 2026-12-22 |
-| IMS-148 | KGS | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Kodiak Gas Services, Inc., public float $1.9B | 2026-12-22 |
-| IMS-149 | LBRT | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Liberty Energy Inc., public float $1.8B | 2026-12-22 |
+| IMS-148 | ~~KGS~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.85 (price $46.75, ~1%/yr) | 2026-12-22 |
+| IMS-149 | LBRT | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Liberty Energy Inc., public float $1.8B | 2026-12-22 |
 | IMS-150 | CSTM | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: CONSTELLIUM SE, public float $1.8B | 2026-12-22 |
 | IMS-151 | ~~INSW~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: tanker shipping, ROE -18% to 35% (as in the transportation study); no deep dive | 2026-12-22 |
 | IMS-152 | HTO | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: H2O AMERICA, public float $1.8B | 2026-12-22 |
