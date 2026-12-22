@@ -3986,3 +3986,6 @@ Format:
 - Method: unlevered OE ~$3.9B from pro forma EBITDA $6.8B; EV/OE 21x; growth 4%/3%, exit 14x, MOS 40%. Webull + Q3 2026 8-K.
 - Review on: after the split, with a clean year for each company and net debt below ~3x EBITDA.
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — HALO (Halozyme) — Watch, buy price $31.81 (Duet)
+- Price $101.73 (close 2026-12-21). Unlevered owner earnings ~$930m [Inference], EV/OE ~15.7x. Intrinsic ~$78. Expected ~0%/yr. High risk, 35% MOS.
+- Passes 20-cent test (~38c). Main risk: royalties end as ENHANZE patents expire; $3.25B convertible debt.

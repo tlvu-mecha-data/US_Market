@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HALO"
+name: "Halozyme Therapeutics, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # royalties from ENHANZE (enzyme that lets IV cancer and immune drugs be given as a shot under the skin),
+                           # led by J&J's Darzalex Faspro [Reference]; royalties end as patents expire around 2030 and after;
+                           # rival enzyme and patent fights [Reference, not verified]; plus Antares auto-injector business
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Q4 2025 had a $353m one-off charge (Webull 'unusual'; TODO confirm, likely a deal write-off). 2025 capex $295m is far above other years (TODO what it bought). Debt $3.25B (mostly convertible notes); equity negative after buybacks."
+
+market:
+  price: 101.73            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 122.6  # Q3 2026 diluted average (basic shares out 113.9m)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 306
+  long_term_debt: 2945
+  lease_liabilities: 0
+  cash: 1074               # cash $1,030m + short-term investments $44m
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 196, net_income: -72, dividends: 0, buybacks_net: 186, equity_end: , d_and_a: 4, capex: 4, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2020, revenue: 268, net_income: 129, dividends: 0, buybacks_net: 87, equity_end: , d_and_a: 3, capex: 3, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2021, revenue: 443, net_income: 403, dividends: 0, buybacks_net: 338, equity_end: , d_and_a: 3, capex: 1, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2022, revenue: 660, net_income: 202, dividends: 0, buybacks_net: 186, equity_end: , d_and_a: 50, capex: 5, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2023, revenue: 829, net_income: 282, dividends: 0, buybacks_net: 395, equity_end: , d_and_a: 85, capex: 15, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2024, revenue: 1015, net_income: 444, dividends: 0, buybacks_net: 219, equity_end: , d_and_a: 81, capex: 11, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 1397, net_income: 317, dividends: 0, buybacks_net: 321, equity_end: , d_and_a: 88, capex: 295, sbc: , interest_expense: 11, other_adjustments: 0}
+  # 2021 net income includes a $154m tax benefit; interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 930   # UNLEVERED [Inference]. TTM op. income before the Q4 2025 one-off ~$1,021m + deal amortization
+                                   # ~$118m = ~$1,139m x (1 - 18%) = ~$934m; normal capex ~$15m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.08                 # [Inference] royalties still growing (Q3 2026 revenue +~30% y/y [Fact: Webull])
+  growth_6_10: -0.03               # [Inference] patent expiries start to bite
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess] royalty stream with a known end
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

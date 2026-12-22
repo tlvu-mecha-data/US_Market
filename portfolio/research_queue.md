@@ -981,8 +981,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-26 | ~~OPCH~~ | healthcare_services | neutral | Duet | done | Watch, buy $10.59 vs $31.49 | 2026-12-22 |
 | HCS-27 | ~~ELF~~ | food_household | headwind | Duet | done | Watch, buy $33.20 vs $101.29 | 2026-12-22 |
 | HCS-28 | ~~ALKS~~ | pharma_biotech | neutral | Duet | done | Too hard (pipeline and debt-funded deal); ref $6.23 vs $66.60 | 2026-12-22 |
-| HCS-29 | HALO | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Halozyme Therapeutics, Inc., pharma and biotech, public float $4.5B | 2026-12-22 |
-| HCS-30 | TMDX | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Transmedics Group, Inc., medical devices and supplies, public float $4.4B | 2026-12-22 |
+| HCS-29 | ~~HALO~~ | pharma_biotech | neutral | Duet | done | Watch, buy $31.81 vs $101.73 | 2026-12-22 |
+| HCS-30 | TMDX | medical_devices | tailwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Transmedics Group, Inc., medical devices and supplies, public float $4.4B | 2026-12-22 |
 | HCS-31 | LNTH | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Lantheus Holdings, Inc., pharma and biotech, public float $4.3B | 2026-12-22 |
 | HCS-32 | ADMA | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Adma Biologics, Inc., pharma and biotech, public float $4.2B | 2026-12-22 |
 | HCS-33 | PSMT | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pricesmart Inc, warehouse clubs and general merchandise, public float $4.1B | 2026-12-22 |
