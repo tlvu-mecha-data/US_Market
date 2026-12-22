@@ -8411,3 +8411,10 @@ Suzano (Brazil, eucalyptus pulp). Watch, not buyable: the 20%-a-year price is be
 - Price $9.975 (Webull 2026-12-22). Owner earnings ~$11M; EV ~$0.22B (~19.5x). Expected ~0%/yr.
 - Main risk: shrinking hardware sales and dependence on Microsoft.
 - Write-up: industries/tech_hardware/AUDC/.
+
+
+## 2026-12-22 — BDL: Watch at $16.17
+
+- Decision: **Watch**, buy price $16.17 (20%/yr price; intrinsic $41.14, 30% MOS $28.80). Price $39.76 (Dec 21 close), ~4%/yr expected.
+- Why: South Florida restaurants and liquor stores; owns property; ROE ~8-13%; fails retained earnings test (17c); tiny and illiquid.
+- Plain-English doc: pending (Claude Docs daily limit).
