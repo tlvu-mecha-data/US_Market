@@ -8715,3 +8715,9 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 
 ## 2026-12-22 — HLIO — Watch, buy price $26.88 (Duet)
 - Price $45.95 (Dec 19 close), ~8.8%/yr. Firm owner earnings ~$120M vs EV ~$1.8B; ROE 4-5%; fails 20c (12c); debt $328M. Details: `industries/industrial_machinery/HLIO/`.
+
+## 2026-12-22 — VNCE: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $6.21 (Dec 21 close). Reference buy price $1.75.
+- Why: thin underlying profit for five years; no longer owns its brand; results driven by one-off gains and charges.
+- Plain-English doc: pending (Claude Docs daily limit).

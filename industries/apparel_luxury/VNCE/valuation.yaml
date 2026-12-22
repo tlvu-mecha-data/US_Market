@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VNCE"
+name: "Vince Holding Corp."
+industry: "apparel_luxury"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: underlying operating profit (before one-off gains and charges) was about -$1M to +$7M a year over FY2022-FY2026; it sold its brand rights in 2023 and now pays royalties; small, with a new controlling owner"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end ~31 January), quarters Q4 FY2026-Q3 FY2027, Q3 FY2027 balance sheet, news, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Premium women's and men's apparel sold wholesale, in its own stores and online [Reference]. In 2023 it sold its brand rights to a venture with Authentic Brands Group, keeping a minority stake and paying royalties [Reference]. Revenue $220M (FY2021) to $300M (FY2026); reported operating profit -$61M, $0.5M, -$25M, $32M (incl. $33M gain), -$17M (incl. $24M charges), $11M (incl. $7M gain); last four quarters $14M incl. $10M gain [Fact, Webull]. Q3 FY2027 sales $98.2M (+15%) [Reference: Benzinga via Webull]. Debt $28.9M, cash $10.1M, long-term investments $25.8M, equity $62.9M (Oct 2026) [Fact, Webull]."
+
+market:
+  price: 6.21              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 13.25  # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0.7
+  long_term_debt: 28.1
+  lease_liabilities: 0          # store leases treated as operating costs
+  cash: 10.1
+  short_term_investments: 0
+  operating_cash_needed: 10     # [Inference]
+  minority_interest: 0
+  non_operating_assets: 25.8    # stake in the brand venture, at book [Fact, Webull long-term investments; Inference on what it is]
+
+history:
+  - {year: 2022, revenue: 322.7, net_income: -12.7, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 8.6, other_adjustments: 0}
+  - {year: 2023, revenue: 357.4, net_income: -38.3, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 9.9, other_adjustments: 2.0}
+  - {year: 2024, revenue: 292.9, net_income: 25.4, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 11.1, other_adjustments: -32.8}
+  - {year: 2025, revenue: 293.5, net_income: -19.0, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 6.6, other_adjustments: 24.3}
+  - {year: 2026, revenue: 300.0, net_income: 6.4, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 3.4, other_adjustments: -7.2}
+
+assumptions:
+  normalized_owner_earnings: 4.5   # UNLEVERED [Inference], reference only. Underlying operating profit ~$6M x 0.75 after tax;
+                                   # D&A assumed about equal to capex (TODO: need cash flow statement).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

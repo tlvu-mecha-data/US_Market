@@ -1724,7 +1724,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-133 | ~~TBCH~~ | tech_hardware | neutral | Duet | done | done 2026-12-22, Watch $1.90 | 2026-12-22 |
 | CDS-134 | ~~AOUT~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-135 | ~~CURI~~ | media_entertainment | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
-| CDS-136 | VNCE | apparel_luxury | neutral | Duet | in progress | Group 9 (added 2026-12-22, coordinator note: foreign consumer discretionary under $2B and US under $1B, profitable, not in queue): Vince Holding (premium apparel), $0.08B | 2026-12-22 |
+| CDS-136 | ~~VNCE~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
