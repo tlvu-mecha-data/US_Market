@@ -1,6 +1,6 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
 # Duet S&P 500 financials/real estate lane, 2026-12-22.
-# OE basis: [Inference] Q3 2026 ARI $449.6M ($1.26/share) x 4 = ~$1.8B on ~357M ARI shares (Class A + units).
+# OE basis: [Inference] Q3 2026 ARI $449.6M ($1.26/share) x 4 = ~$1.8B, less stock pay ~$450M pre-tax (~$350M after tax; GAAP equity comp $353M FY2024, $741M FY2025) because ARI leaves it out = ~$1.45B. Filing check 2026-12-22.
 ticker: ARES
 name: Ares Management Corporation
 industry: asset_managers_brokers
@@ -128,7 +128,7 @@ history:
   capex: null
   sbc: 740.5
 assumptions:
-  normalized_owner_earnings: 1800
+  normalized_owner_earnings: 1450
   normalize_years: 2
   maintenance_capex_factor: 1.1
   add_back_interest: false

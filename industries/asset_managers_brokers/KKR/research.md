@@ -41,3 +41,9 @@ investments. Price = 15.8x ANI. With 12%/yr ANI growth for 5 years and a 17x exi
 ## 6. Decision
 **Watch, buy price $77.75** (about 17% below today). Closest so far in this lane, but the valuation leans on management's
 own earnings measure and on continued strong growth. High risk.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] KKR's Q3 2026 results were released Nov 9, 2026; the full release is a PDF on its investor site and the 10-Q is on the SEC site, both out of reach from here. Q3 adjusted net income ~$1.6B [Reference: press summaries], in line with the $1.645B used.
+- [Inference] KKR's adjusted net income is a company measure. GAAP equity-based compensation was $722M in FY2025 [Fact, SEC companyfacts history in valuation.yaml]. Whether ANI already counts all of it is TODO (need the non-GAAP definitions in the 10-Q). Our rule counts stock pay as a cost, so to stay safe owner earnings are cut from $5.5B to $4.95B (~$560M after tax).
+- Result: buy price $77.75 → **$69.97**; intrinsic $134.73; ~13% a year at $93.78. Still Watch. If the 10-Q shows ANI already deducts stock pay, the old $77.75 stands.

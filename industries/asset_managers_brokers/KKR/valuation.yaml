@@ -1,6 +1,6 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
 # Duet S&P 500 financials/real estate lane, 2026-12-22.
-# OE basis: [Inference] TTM ANI $5.92 per adjusted share x ~924M adjusted shares (Q3 ANI $1.645B / $1.78) = $5.47B; normalized $5.5B (realized carry in a middling exit market).
+# OE basis: [Inference] TTM ANI $5.92 per adjusted share x ~924M adjusted shares (Q3 ANI $1.645B / $1.78) = $5.47B; normalized $5.5B (realized carry in a middling exit market). Filing check 2026-12-22: less ~$560M after tax for stock pay (GAAP equity comp $722M FY2025) because ANI may leave part of it out (definition TODO: SEC 10-Q blocked here) = $4.95B.
 ticker: KKR
 name: KKR & Co. Inc.
 industry: asset_managers_brokers
@@ -128,7 +128,7 @@ history:
   capex: null
   sbc: 722.1
 assumptions:
-  normalized_owner_earnings: 5500
+  normalized_owner_earnings: 4950
   normalize_years: 2
   maintenance_capex_factor: 1.1
   add_back_interest: false

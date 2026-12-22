@@ -10949,3 +10949,9 @@ HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consum
 - Price $29.56 (Webull 2026-12-22). Puerto Rico payment network at ~15x owner earnings with $1.3B debt. Expected ~4%/yr.
 - Main risk: losing or repricing the Popular contract, or a weaker Brazilian real.
 - Write-up: industries/it_services/EVTC/.
+
+## 2026-12-22 — ARES, KKR — filing check, buy prices cut for stock pay (Duet)
+
+- ARES: buy $91.80 → $73.95 (price $131.76, ~10%/yr). Realized income leaves out equity compensation ($741M in FY2025); now deducted (~$350M after tax).
+- KKR: buy $77.75 → $69.97 (price $93.78, ~13%/yr). Adjusted net income may leave out part of $722M stock pay; deducted ~$560M after tax to be safe. TODO: confirm in the 10-Q.
+- Lesson: company "adjusted" or "realized" income at alternative managers often excludes stock pay; check before using it as owner earnings.

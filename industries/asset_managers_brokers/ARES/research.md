@@ -38,3 +38,9 @@ expected return ~15% a year; much lower if growth slows to 10%.
 
 ## 6. Decision
 **Watch, buy price $91.80** (about 30% below today). Best growth in the group, but priced for it and credit risk is rising.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 earnings release (Oct 29, 2026, PR Newswire copy on Morningstar): after-tax realized income $449.6M, $1.26 per Class A share; fee related earnings $524.2M. Matches the figures used.
+- [Inference] Realized income is a company measure that leaves out equity compensation (Ares lists it as a reconciling item to GAAP; TODO: confirm the wording in the Q3 2026 10-Q, which is on the SEC site that is blocked from here). GAAP equity compensation was $353M in FY2024 and $741M in FY2025 [Fact, SEC companyfacts history in valuation.yaml]. Our rule counts stock pay as a cost, so owner earnings are cut from $1.8B to ~$1.45B (taking ~$450M a year before tax, ~$350M after).
+- Result: buy price $91.80 → **$73.95**; intrinsic $123.25; ~10% a year at $131.76. Still Watch.
