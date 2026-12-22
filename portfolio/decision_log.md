@@ -6430,3 +6430,4 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: Quality fee business, ~12% a year at today's price; 40% above buy price.
 - Method: EV / distributable earnings, 5-year hold
 - Review on: next annual results (early 2027).
+Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$820M (FCF $0.53-0.61B FY2025-26, FY2027 guide ~$0.92B). EV $19.9B, 24x. FY2026 adjusted EPS $7.32, GAAP $3.37; FY2027 adjusted $8.05-8.45; backlog $28.7B. Exit 16x, MOS 30%. Intrinsic $105.88. Expected ~2.6%/yr.
