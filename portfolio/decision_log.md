@@ -2713,3 +2713,15 @@ Format:
   Webull FY2020-25 + Q3 2026 8-K.
 - Review on: FY2026 results (Feb 2027), currency; buy below ~$22-24.
 - Plain-English doc: https://claude.ai/artifact/6x1HSKx1Gweb9DNdBpRo12
+
+## 2026-12-22 — STRA (Strategic Education) — Watch at $48.69 (Duet)
+
+- Decision: Watch, close. Buy price $48.69 (20%-a-year price with a 9x exit; intrinsic $88.15 less 35% is $57.30). Price $52.24
+  (2026-12-21), 7% above; ~17.8%/yr expected.
+- Why: Strayer, Capella, Torrens and employer education services; no debt, ~$150M yearly free cash flow, 4.6% dividend plus buybacks
+  (about all free cash). But US enrollment -1%, Torrens written down $134.1M (Q3 2026, visa limits), GAAP ROE only ~5-8% (merger
+  goodwill), 20c borderline (tool 17.7c, ~26c per share), Feb 2026 data breach, federal aid rules.
+- Method: EV/owner earnings ~$135M unlevered; EV $1.02B = 7.5x; growth 2% then 3%, 95% paid out, exit 9x, MOS 35%. Webull FY2019-25 +
+  Q3 2026 8-K.
+- Review on: Q4 2026 results (Feb 2027): 2027 outlook, enrollment; buy below $48.69.
+- Plain-English doc: https://claude.ai/artifact/PuU87xS3NVnQEBP1STiPFW

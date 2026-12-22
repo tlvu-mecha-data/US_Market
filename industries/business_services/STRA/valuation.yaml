@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "STRA"
+name: "Strategic Education, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # no debt, steady cash, but US enrollment slipping, federal aid rules, Australia visa caps (Torrens write-down), Feb 2026 data breach; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and quarters Q4 2025-Q3 2026; Q3 2026 results from STRA's 8-K ex. 99.1 (Nov 5, 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $325.1M (+1.6%); USHE $213.7M (+0.3%), op. margin 10.3%; ANZ (Torrens) $68.6M (-7.2% constant currency), 15.8%; Education Technology Services $42.8M (+11.9%), 42.5%. $134.1M non-cash impairment of Torrens goodwill/intangibles (international student limits). GAAP net loss $98.3M; adj. EPS $1.72. Enrollment USHE 84,725 (-1.1%; employer-affiliated 34.7%, healthcare 54%), ANZ 17,101 (-9.1%). 9M 2026: CFO $173.5M, capex $36.8M ($44.8M incl. cloud), FCF $136.7M, SBC $16.0M, buybacks $101.3M (1.26M shares). Dividend $0.60/qtr. Cash $138.6M, no debt (30 Sep 2026). No 2027 guidance."
+
+market:
+  price: 52.24             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 21.0   # Q3 2026 diluted average 21.03M (Webull); 21.9M shares listed incl. unvested restricted stock
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # campus/office leases left out: rent is inside owner earnings. TODO: amount from the 10-K
+  cash: 134
+  short_term_investments: 5
+  operating_cash_needed: 60    # tuition received ahead; ~$143M other current liabilities [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 997, net_income: 81, dividends: 47, buybacks_net: 0, equity_end: 1463, d_and_a: 105, capex: 39, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1028, net_income: 86, dividends: 56, buybacks_net: -220, equity_end: 1748, d_and_a: 109, capex: 47, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 1132, net_income: 55, dividends: 59, buybacks_net: 6, equity_end: 1714, d_and_a: 103, capex: 49, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2022, revenue: 1065, net_income: 47, dividends: 59, buybacks_net: 40, equity_end: 1636, d_and_a: 63, capex: 43, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2023, revenue: 1133, net_income: 70, dividends: 59, buybacks_net: 10, equity_end: 1653, d_and_a: 57, capex: 37, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2024, revenue: 1220, net_income: 113, dividends: 59, buybacks_net: 12, equity_end: 1662, d_and_a: 44, capex: 41, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2025, revenue: 1268, net_income: 127, dividends: 58, buybacks_net: 139, equity_end: 1646, d_and_a: 48, capex: 44, sbc: , interest_expense: 1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 135   # UNLEVERED (no debt), after SBC. 2025: CFO $198M - capex $44M = $154M, less SBC ~$23M and capitalized cloud
+                                   # spending ~$8M = ~$123M; 9M 2026 FCF $136.7M less SBC $16M = ~$121M (full year ~$150-160M less SBC ~$21M).
+                                   # Net income ex-impairment 2025-26 ~$127-135M. Use $135M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.02                 # [Inference] USHE enrollment -1%, ANZ -9%, ETS +12%; management says growth resumes ~2028
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact-based] dividend ~$50M/yr + buybacks ~$100-140M/yr, about all free cash flow
+  holding_years: 5
+  exit_ev_oe: 9                    # [Inference] shrinking-enrollment for-profit school; ~7.5x today
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
