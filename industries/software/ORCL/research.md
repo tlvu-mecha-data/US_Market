@@ -1,6 +1,7 @@
 # Oracle Corporation (ORCL) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $43.50** (price $120.98, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/NMB1VEzF4jREfEwwzwZzee
 
 ## 1. The answer
 Oracle's old database and apps business is a strong, sticky cash machine, but the company is now borrowing heavily to build AI data centres for a few very large customers. At $120.98 it costs about 28.0x owner earnings and the expected return is about 3.5% a year. Buy price $43.50 (high risk, 40% margin of safety).

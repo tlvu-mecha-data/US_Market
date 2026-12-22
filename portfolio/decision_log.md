@@ -2866,3 +2866,7 @@ Format:
   funded by issuing shares (+63% in 5 years); GAAP ROE ~2-3%; occupancy and labour-cost cycle.
 - Method: EV/owner earnings ~$5.1B (2026 FFO guide less recurring capex, before interest); growth 15%/8%, exit 25x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — PLTR — Watch, buy price $42.05
+- Biggest risk: Price assumes years of very fast growth
+- Write-up: see the company folder (Duet tech lane).

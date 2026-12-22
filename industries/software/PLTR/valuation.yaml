@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PLTR"
+name: "Palantir Technologies Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarterly Q4 2025-Q3 2026; Webull close 2026-12-21"
+notes: "TTM to Q3 2026: revenue 7,288, pre-tax income 3,739, net income 3,670 (tax ~1% thanks to stock-option deductions/NOLs). Cash and short-term investments 10,562, no debt. Q3 2026 revenue 2,313 vs 1,407 in Q4 2025."
+
+market:
+  price: 207.04
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2574
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 3619
+  short_term_investments: 6942
+  operating_cash_needed: 700
+  minority_interest: 117
+  non_operating_assets: 217
+
+history:
+  - {year: 2022, revenue: 1892, net_income: -371, dividends: 0, buybacks_net: -86, equity_end: 2580, d_and_a: 23, capex: 40, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2305, net_income: 217, dividends: 0, buybacks_net: -218, equity_end: 3480, d_and_a: 33, capex: 15, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2901, net_income: 468, dividends: 0, buybacks_net: -681, equity_end: 5000, d_and_a: 32, capex: 13, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4502, net_income: 1635, dividends: 0, buybacks_net: -54, equity_end: 7300, d_and_a: 26, capex: 34, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2950
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.3
+  growth_6_10: 0.12
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
