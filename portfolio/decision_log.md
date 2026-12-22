@@ -8607,3 +8607,8 @@ MSA Safety (firefighter breathing apparatus, gas detection, head protection). Bu
 
 ## 2026-12-22 — GRC — Watch, buy price $34.68 (Duet)
 - Price $68.48 (Dec 19 close), ~5.5%/yr. Firm owner earnings ~$96M vs EV ~$2.0B (~21x); passes 20c (31c); debt $250M and falling. Details: `industries/industrial_machinery/GRC/`.
+## 2026-12-22 — AVAV — Too hard (Duet, large industrials/materials/energy/utilities lane)
+AeroVironment (small drones, Switchblade loitering munitions, space and counter-drone after the 2025 BlueHalo merger; fiscal year ends April). Too hard: profit has never been steady or large: net income $41M (FY2020), $23M (FY2021), -$4M (FY2022), -$176M (FY2023), $60M (FY2024), $44M (FY2025), -$265M (FY2026, incl. $289M of write-downs) (Webull); diluted shares 24m (FY2020) to ~49m after the all-share BlueHalo deal. Demand is real (Ukraine, Army drone programs), but we can't estimate what it will earn in 5-10 years. Price $143.27 (Dec 21 close), ~$7.1B.
+
+## 2026-12-22 — KTOS — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles, rocket motors, satellite ground systems). Too hard: revenue grew from $718M (2019) to $1.35B (2025) but net income stayed near zero: $13M, $80M (2020, tax benefit), -$2M, -$37M, -$9M, $16M, $22M (Webull); shares 109m to ~188m from stock sales. Price ~280x trailing earnings: a bet on future contracts, not on earnings we can estimate. Price $34.78 (Dec 21 close), ~$6.4B.
