@@ -10797,3 +10797,7 @@ TD SYNNEX: Watch, buy price $84.19 vs $238.41 (Dec 21), ~2.1%/yr. ~$23.7B EV on 
 
 ## 2026-12-22 — ARW — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
 Arrow Electronics: Watch, buy price $90.85 vs $172.88 (Dec 21), ~7.9%/yr. ~$11.5B EV on ~$990M mid-cycle unlevered owner earnings (~11.6x). Fails the retained test (2025 profit ~ 2020's). Debt $2.75B, cash $0.22B (Q3 2026). Webull only; 10-K TODO.
+
+## 2026-12-22 — NTSK — Too hard: losses every year, heavy stock pay
+- Biggest risk: dilution and losses
+- Write-up: see the company folder (Duet tech lane).

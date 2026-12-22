@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NTSK"
+name: "Netskope, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Operating losses every year ($253-653M; TTM about -$383M), stock pay about half of revenue in FY2026 (IPO awards), equity only $79M after $3.0B of past losses; 19x sales"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2024-FY2026 (year to January), quarters to Q3 FY2027 and Oct 2026 balance sheet (USD); Nasdaq close 2026-12-22"
+notes: "Revenue ($m) FY2024-26: 407, 538, 709; quarters Q4 FY26-Q3 FY27: 196, 202, 221, 233. Operating loss -313, -256, -653 (IPO stock awards in Q3 FY26: -447 that quarter); last 4 quarters -114, -109, -90, -71. Operating cash last 4 quarters 18, -54, -17, 35; capex ~11 a quarter. Non-cash items (mostly stock pay) 53, 105, 107, 165 a quarter. Oct 2026: cash 252, short-term investments 838, debt 765 (TODO terms), equity 79; 416.3m shares. Listed Sept 2025."
+
+market:
+  price: 38.89
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 430
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 765
+  lease_liabilities: 0
+  cash: 252
+  short_term_investments: 838
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 407, net_income: -345, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 538, net_income: -355, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 709, net_income: -679, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 150
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
