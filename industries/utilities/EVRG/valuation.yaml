@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EVRG"
+name: "Evergy, Inc."
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Kansas and Missouri electric utility; big data-center load (Google, Meta, Panasonic, Digital Realty LOI 1.4 GW); Kansas/Missouri regulators historically tough; new plants and shares
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Evergy Q3 2026 results (8-K Ex. 99.1, Nov 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $2.59, adjusted $2.58 (vs $2.03). 2026 adjusted EPS raised to $4.35-4.50 (was $4.14-4.34). Long-term adjusted EPS growth 6-8%+ through 2030 from $4.24, above 8% in 2028-2030. ~250 MW added via contract amendments; 1.4 GW Digital Realty letter of intent. Dividend $0.7225 quarterly (+4%), payout target 50-60%. Capital plan, rate base growth and equity needs not in the release (TODO)."
+
+market:
+  price: 82.46
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 235
+
+history:
+  - {year: 2019, revenue: 5148, net_income: 670, dividends: , buybacks_net: , equity_end: , d_and_a: 862, capex: }
+  - {year: 2020, revenue: 4913, net_income: 618, dividends: , buybacks_net: , equity_end: , d_and_a: 880, capex: }
+  - {year: 2021, revenue: 5587, net_income: 880, dividends: , buybacks_net: , equity_end: , d_and_a: 896, capex: }
+  - {year: 2022, revenue: 5859, net_income: 753, dividends: , buybacks_net: , equity_end: , d_and_a: 929, capex: }
+  - {year: 2023, revenue: 5508, net_income: 731, dividends: , buybacks_net: , equity_end: , d_and_a: 1077, capex: }
+  - {year: 2024, revenue: 5847, net_income: 874, dividends: , buybacks_net: , equity_end: , d_and_a: 1114, capex: }
+  - {year: 2025, revenue: 5962, net_income: 856, dividends: , buybacks_net: , equity_end: , d_and_a: 1163, capex: }
+
+financial:
+  bvps: 46.95               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.095    # [Inference] 2026 adjusted EPS ~$4.43 / start-2026 BVPS ~$45.5 = ~9.7%; trimmed
+  retention: 0.35           # [Fact-based] dividend ~$2.89 vs EPS ~$4.43
+  eps_normalized: 4.43      # [Fact] midpoint of raised 2026 adjusted guidance $4.35-4.50
+  growth_1_5: 0.075         # [Fact] 6-8%+ through 2030, >8% 2028-30
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.6              # [Inference] ~16x year-5 EPS; trades ~1.76x book, ~18.6x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30
