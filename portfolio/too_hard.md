@@ -971,3 +971,75 @@ by the screening code; move one here when a person has looked at it.
 | AMC | media_entertainment | 2026-12-22 | loss-making, heavy debt | AMC Entertainment (largest US movie-theater chain): $3.54, negative book value, EPS TTM -$0.36, ~$3.16B market value; years of losses and heavy debt and lease costs; share count multiplied many times since 2020. Webull snapshot 2026-12-22 (Duet small-cap lane). | after a year of GAAP profit and lower debt |
 | RUM | internet_platforms | 2026-12-22 | loss-making | Rumble (video platform and cloud services; founder holds control, Tether a large stake): $4.29, P/B 1.60, EPS TTM -$0.71, ~$2.12B, about 11x sales. Webull snapshot 2026-12-22 (Duet small-cap lane). | after a year of GAAP profit |
 | LILA | telecom_cable | 2026-12-22 | loss-making, heavy debt | Liberty Latin America (cable and mobile in Puerto Rico, Panama, Costa Rica, Chile and the Caribbean): $10.99, P/B 4.69, EPS TTM -$0.94, 2025 loss $611M on revenue $4.44B (SEC data), ~$2.05B market value against debt several times larger. Webull snapshot 2026-12-22 (Duet small-cap lane). | after Puerto Rico losses stop and debt falls |
+| MBGL | business_services | 2026-12-22 | Screen: losses, short record or commodity | Mobility Global: only 3 years of figures (Webull, Duet) | Profit steady for several years |
+| FPS | business_services | 2026-12-22 | Screen: losses, short record or commodity | Forgent Power Solutions: only 3 years, loss 2024 (Webull, Duet) | Profit steady for several years |
+| CMBT | business_services | 2026-12-22 | Screen: losses, short record or commodity | CMB.Tech: ship owner (tankers, bulkers) (Webull, Duet) | Profit steady for several years |
+| MWH | building_construction | 2026-12-22 | Screen: losses, short record or commodity | Solv Energy: losses 2022-23, short record (Webull, Duet) | Profit steady for several years |
+| DPC | materials | 2026-12-22 | Screen: losses, short record or commodity | DPC Holdings: losses, short record (Webull, Duet) | Profit steady for several years |
+| OGC | materials | 2026-12-22 | Screen: losses, short record or commodity | OceanaGold: gold miner (Webull, Duet) | Profit steady for several years |
+| PRM | materials | 2026-12-22 | Screen: losses, short record or commodity | Perimeter Group (Perimeter Solutions): losses 2021, 2024, 2025 (Webull, Duet) | Profit steady for several years |
+| FRVO | utilities | 2026-12-22 | Screen: losses, short record or commodity | Fervo Energy: losses, short record (Webull, Duet) | Profit steady for several years |
+| GPGI | business_services | 2026-12-22 | Screen: losses, short record or commodity | GPGI Inc: losses 2020, 2024, 2025 (Webull, Duet) | Profit steady for several years |
+| CAR | business_services | 2026-12-22 | Screen: losses, short record or commodity | Avis Budget: losses 2020, 2024, 2025; car rental (Webull, Duet) | Profit steady for several years |
+| CE | materials | 2026-12-22 | Screen: losses, short record or commodity | Celanese: losses 2024-25 ($1.5B, $1.2B), heavy debt (Webull, Duet) | Profit steady for several years |
+| MEOH | materials | 2026-12-22 | Screen: losses, short record or commodity | Methanex: methanol, a commodity chemical; loss 2020 (Webull, Duet) | Profit steady for several years |
+| EQPT | business_services | 2026-12-22 | Screen: losses, short record or commodity | EquipmentShare.com: thin profit, short record as a public company (Webull, Duet) | Profit steady for several years |
+| LGN | building_construction | 2026-12-22 | Screen: losses, short record or commodity | Legence Corp: losses every year 2022-25 (Webull, Duet) | Profit steady for several years |
+| TXR | materials | 2026-12-22 | Screen: losses, short record or commodity | Torex Gold Resources: gold miner (Webull, Duet) | Profit steady for several years |
+| WBI | utilities | 2026-12-22 | Screen: losses, short record or commodity | WaterBridge Infrastructure: only 3 years of figures (Webull, Duet) | Profit steady for several years |
+| XE | business_services | 2026-12-22 | Screen: losses, short record or commodity | X-Energy: losses, short record (Webull, Duet) | Profit steady for several years |
+| OKLO | utilities | 2026-12-22 | Screen: losses, short record or commodity | Oklo: losses every year (Webull, Duet) | Profit steady for several years |
+| AGLT | business_services | 2026-12-22 | Screen: losses, short record or commodity | Agility Robotics: no usable record (Webull, Duet) | Profit steady for several years |
+| JOBY | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Joby Aviation: losses every year (Webull, Duet) | Profit steady for several years |
+| BETA | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Beta Technologies: losses every year (Webull, Duet) | Profit steady for several years |
+| FLY | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Firefly Aerospace: losses every year (Webull, Duet) | Profit steady for several years |
+| ASH | materials | 2026-12-22 | Screen: losses, short record or commodity | Ashland: loss 2025 (-$845M), TTM EPS ~0 (Webull, Duet) | Profit steady for several years |
+| AYA | materials | 2026-12-22 | Screen: losses, short record or commodity | Aya Gold & Silver: silver miner (Webull, Duet) | Profit steady for several years |
+| ACCV | business_services | 2026-12-22 | Screen: losses, short record or commodity | Accelevation Holdings: only 2 years of figures (Webull, Duet) | Profit steady for several years |
+| EROK | energy | 2026-12-22 | Screen: losses, short record or commodity | EagleRock Land: losses, short record (Webull, Duet) | Profit steady for several years |
+| EFXT | business_services | 2026-12-22 | Screen: losses, short record or commodity | Enerflex: losses 2022-23 (Webull, Duet) | Profit steady for several years |
+| CSQR | business_services | 2026-12-22 | Screen: losses, short record or commodity | Csquare Inc: losses 2023, 2025 (Webull, Duet) | Profit steady for several years |
+| ACHR | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Archer Aviation: losses every year (Webull, Duet) | Profit steady for several years |
+| AMBP | materials | 2026-12-22 | Screen: losses, short record or commodity | Ardagh Metal Packaging: losses 2021, 2023, 2024 (Webull, Duet) | Profit steady for several years |
+| AVEX | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Aevex Corp: only 2 years, loss 2025 (Webull, Duet) | Profit steady for several years |
+| AERO | business_services | 2026-12-22 | Screen: losses, short record or commodity | Grupo Aeromexico: airline; losses 2021-22 (Webull, Duet) | Profit steady for several years |
+| USAR | materials | 2026-12-22 | Screen: losses, short record or commodity | USA Rare Earth: losses every year (Webull, Duet) | Profit steady for several years |
+| LUNR | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Intuitive Machines: losses in 5 of 6 years (Webull, Duet) | Profit steady for several years |
+| ALM | materials | 2026-12-22 | Screen: losses, short record or commodity | Almonty Industries: tungsten miner; losses every year (Webull, Duet) | Profit steady for several years |
+| MFP | business_services | 2026-12-22 | Screen: losses, short record or commodity | Midera Food Processing: only 3 years of figures (Webull, Duet) | Profit steady for several years |
+| SMDS | materials | 2026-12-22 | Screen: losses, short record or commodity | DS Smith: figures stop in 2024 (bought by International Paper); unclear listing (Webull, Duet) | Profit steady for several years |
+| TIC | business_services | 2026-12-22 | Screen: losses, short record or commodity | TIC Solutions: losses 2023-25 (Webull, Duet) | Profit steady for several years |
+| WTTR | business_services | 2026-12-22 | Screen: losses, short record or commodity | Select Water Solutions: losses 2020-21; oilfield water services (Webull, Duet) | Profit steady for several years |
+| PPTA | materials | 2026-12-22 | Screen: losses, short record or commodity | Perpetua Resources: gold developer; losses every year (Webull, Duet) | Profit steady for several years |
+| LYNX | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Lyntris Inc: losses, short record (Webull, Duet) | Profit steady for several years |
+| RUN | energy | 2026-12-22 | Screen: losses, short record or commodity | Sunrun: losses in 4 of 6 years (Webull, Duet) | Profit steady for several years |
+| GFR | energy | 2026-12-22 | Screen: losses, short record or commodity | Greenfire Resources: oil sands producer; loss 2023 (Webull, Duet) | Profit steady for several years |
+| SSMR | materials | 2026-12-22 | Screen: losses, short record or commodity | Sunshine Silver Mining & Refining: losses, short record (Webull, Duet) | Profit steady for several years |
+| WS | materials | 2026-12-22 | Screen: losses, short record or commodity | Worthington Steel: steel processor; profit follows steel prices, TTM loss (Webull, Duet) | Profit steady for several years |
+| SIND | materials | 2026-12-22 | Screen: losses, short record or commodity | Sinda Ltd: losses, short record (Webull, Duet) | Profit steady for several years |
+| EROC | business_services | 2026-12-22 | Screen: losses, short record or commodity | ERock Inc: no usable record (Webull, Duet) | Profit steady for several years |
+| OLN | materials | 2026-12-22 | Screen: losses, short record or commodity | Olin: chlor-alkali commodity chemicals; losses 2020, 2025 (Webull, Duet) | Profit steady for several years |
+| RDW | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Redwire: losses every year (Webull, Duet) | Profit steady for several years |
+| PLUG | energy | 2026-12-22 | Screen: losses, short record or commodity | Plug Power: losses every year (Webull, Duet) | Profit steady for several years |
+| BORR | business_services | 2026-12-22 | Screen: losses, short record or commodity | Borr Drilling: offshore driller; losses 2020-22 (Webull, Duet) | Profit steady for several years |
+| AADX | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Applied Aerospace & Defense: losses, short record (Webull, Duet) | Profit steady for several years |
+| HYMC | materials | 2026-12-22 | Screen: losses, short record or commodity | Hycroft Mining: gold miner; losses every year (Webull, Duet) | Profit steady for several years |
+| RYZ | materials | 2026-12-22 | Screen: losses, short record or commodity | Ryerson Holding: metals service center; losses 2020, 2024, 2025 (Webull, Duet) | Profit steady for several years |
+| TEN | business_services | 2026-12-22 | Screen: losses, short record or commodity | Tsakos Energy Navigation: tanker owner (Webull, Duet) | Profit steady for several years |
+| HUN | materials | 2026-12-22 | Screen: losses, short record or commodity | Huntsman: losses 2024-25; commodity chemicals (Webull, Duet) | Profit steady for several years |
+| VOYG | aerospace_defense | 2026-12-22 | Screen: losses, short record or commodity | Voyager Technologies: losses every year (Webull, Duet) | Profit steady for several years |
+| RHLD | business_services | 2026-12-22 | Screen: losses, short record or commodity | Resolute Holdings Management: losses, short record (Webull, Duet) | Profit steady for several years |
+| PBT | energy | 2026-12-22 | Screen: losses, short record or commodity | Permian Basin Royalty Trust: oil and gas royalty trust (Webull, Duet) | Profit steady for several years |
+| FOIL | business_services | 2026-12-22 | Screen: losses, short record or commodity | Londian Wason New Energy Tech: only 1 year of figures (Webull, Duet) | Profit steady for several years |
+| SEDG | energy | 2026-12-22 | Screen: losses, short record or commodity | SolarEdge Technologies: losses 2024-25 ($1.8B, $0.4B) (Webull, Duet) | Profit steady for several years |
+| FRMI | utilities | 2026-12-22 | Screen: losses, short record or commodity | Fermi Inc: losses, short record (Webull, Duet) | Profit steady for several years |
+| HOS | business_services | 2026-12-22 | Screen: losses, short record or commodity | Hornbeck Offshore Services: offshore vessels; losses 2021-23 (Webull, Duet) | Profit steady for several years |
+| TK | business_services | 2026-12-22 | Screen: losses, short record or commodity | Teekay Corp: tanker owner (through Teekay Tankers) (Webull, Duet) | Profit steady for several years |
+| AMPX | business_services | 2026-12-22 | Screen: losses, short record or commodity | Amprius Technologies: losses every year (Webull, Duet) | Profit steady for several years |
+| STDN | materials | 2026-12-22 | Screen: losses, short record or commodity | Standard Nuclear: losses, short record (Webull, Duet) | Profit steady for several years |
+| PDS | business_services | 2026-12-22 | Screen: losses, short record or commodity | Precision Drilling: land driller; losses 2020-22 (Webull, Duet) | Profit steady for several years |
+| ELE | materials | 2026-12-22 | Screen: losses, short record or commodity | Elemental Royalty: metals royalty; losses 2020-24 (Webull, Duet) | Profit steady for several years |
+| FEIM | business_services | 2026-12-22 | Screen: losses, short record or commodity | Frequency Electronics: losses FY2022, FY2023, FY2026 (Webull, Duet) | Profit steady for several years |
+| GNK | business_services | 2026-12-22 | Screen: losses, short record or commodity | Genco Shipping & Trading: dry-bulk ship owner (Webull, Duet) | Profit steady for several years |
+| IMC | materials | 2026-12-22 | Screen: losses, short record or commodity | IMC Rare Earths: rare-earth developer; losses (Webull, Duet) | Profit steady for several years |
+| KOS | energy | 2026-12-22 | Screen: losses, short record or commodity | Kosmos Energy: oil producer; losses 2020, 2021, 2025 (Webull, Duet) | Profit steady for several years |

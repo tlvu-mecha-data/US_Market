@@ -10353,3 +10353,6 @@ Checked against the Q3 2026 results release: debt $2,774M (not $2,864M). Buy pri
 Checked against the Q2 FY2027 results: factory tax credits ~$180M a year (not ~$150M), so owner earnings cut to $378M. Buy price $81.09 → $76.85.
 ## 2026-12-22 — ONON — filing check, buy price $25.90 -> $22.46 (Duet)
 Q3 2026 release: TTM net income CHF440M included CHF52.6M US tariff refunds and FX gains; owner earnings cut $525M -> $450M (also excluding interest on cash counted in EV). Intrinsic $46.14 -> $39.81; ~14%/yr at $28.50.
+
+## 2026-12-22 — Gap check of $1-8B names: 72 too hard, no deep dives (Duet)
+- Queue rows IMS-405 onward give each reason. Tickers: MBGL, FPS, CMBT, MWH, DPC, OGC, PRM, FRVO, GPGI, CAR, CE, MEOH, EQPT, LGN, TXR, WBI, XE, OKLO, AGLT, JOBY, BETA, FLY, ASH, AYA, ACCV, EROK, EFXT, CSQR, ACHR, AMBP, AVEX, AERO, USAR, LUNR, ALM, MFP, SMDS, TIC, WTTR, PPTA, LYNX, RUN, GFR, SSMR, WS, SIND, EROC, OLN, RDW, PLUG, BORR, AADX, HYMC, RYZ, TEN, HUN, VOYG, RHLD, PBT, FOIL, SEDG, FRMI, HOS, TK, AMPX, STDN, PDS, ELE, FEIM, GNK, IMC, KOS.

@@ -2255,3 +2255,89 @@ Added 2026-12-22 night (IMS-292 onward): US-listed companies in Webull's industr
 | IMS-402 | ~~TWIN~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2021 (-$30M), 2025 (-$0.7M); no deep dive | 2026-12-22 |
 | IMS-403 | ~~CTGO~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: silver/gold miner; losses 2020 (-$9.2M), 2022 (-$24M), 2023 (-$40M), 2024 (-$38M), 2025 (-$36M); TTM EPS -2.9452; no deep dive | 2026-12-22 |
 | IMS-404 | ~~GENC~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Watch, buy $14.37 vs $19.90, ~8.1%/yr Filing check 12-22: buy $14.37 → $14.37. | 2026-12-22 |
+
+Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, materials, energy and utility sectors for US-listed names worth $1-8B with no verdict in the repo (82 found; RAL left for the large lane at $8.75B). Most are 2025-26 listings, loss-makers or commodity producers.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| IMS-405 | ELPC | utilities | neutral | Duet | in progress | Webull sector screen $1-8B, no verdict yet; Companhia Paranaense de Energia (Copel), $7.88B | 2026-12-22 |
+| IMS-406 | ~~MBGL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 years of figures; no deep dive | 2026-12-22 |
+| IMS-407 | ~~FPS~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 years, loss 2024; no deep dive | 2026-12-22 |
+| IMS-408 | ~~CMBT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: ship owner (tankers, bulkers); no deep dive | 2026-12-22 |
+| IMS-409 | ~~MWH~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2022-23, short record; no deep dive | 2026-12-22 |
+| IMS-410 | ~~DPC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-411 | ~~OGC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner; no deep dive | 2026-12-22 |
+| IMS-412 | ALH | business_services | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Alliance Laundry Holdings, $5.23B | 2026-12-22 |
+| IMS-413 | MDA | aerospace_defense | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; MDA Space, $5.22B | 2026-12-22 |
+| IMS-414 | ~~PRM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2021, 2024, 2025; no deep dive | 2026-12-22 |
+| IMS-415 | ~~FRVO~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-416 | ~~GPGI~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020, 2024, 2025; no deep dive | 2026-12-22 |
+| IMS-417 | ~~CAR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020, 2024, 2025; car rental; no deep dive | 2026-12-22 |
+| IMS-418 | ~~CE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2024-25 ($1.5B, $1.2B), heavy debt; no deep dive | 2026-12-22 |
+| IMS-419 | ~~MEOH~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: methanol, a commodity chemical; loss 2020; no deep dive | 2026-12-22 |
+| IMS-420 | ECG | building_construction | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Everus Construction Group, $4.62B | 2026-12-22 |
+| IMS-421 | ~~EQPT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: thin profit, short record as a public company; no deep dive | 2026-12-22 |
+| IMS-422 | ~~LGN~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year 2022-25; no deep dive | 2026-12-22 |
+| IMS-423 | ~~TXR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner; no deep dive | 2026-12-22 |
+| IMS-424 | ~~WBI~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 years of figures; no deep dive | 2026-12-22 |
+| IMS-425 | ~~XE~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-426 | ~~OKLO~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-427 | ~~AGLT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: no usable record; no deep dive | 2026-12-22 |
+| IMS-428 | ~~JOBY~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-429 | ~~BETA~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-430 | ~~FLY~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-431 | ~~ASH~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: loss 2025 (-$845M), TTM EPS ~0; no deep dive | 2026-12-22 |
+| IMS-432 | ~~AYA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: silver miner; no deep dive | 2026-12-22 |
+| IMS-433 | ~~ACCV~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 2 years of figures; no deep dive | 2026-12-22 |
+| IMS-434 | ~~EROK~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-435 | ~~EFXT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2022-23; no deep dive | 2026-12-22 |
+| IMS-436 | ~~CSQR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2023, 2025; no deep dive | 2026-12-22 |
+| IMS-437 | ~~ACHR~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-438 | ~~AMBP~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2021, 2023, 2024; no deep dive | 2026-12-22 |
+| IMS-439 | ~~AVEX~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: only 2 years, loss 2025; no deep dive | 2026-12-22 |
+| IMS-440 | ~~AERO~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: airline; losses 2021-22; no deep dive | 2026-12-22 |
+| IMS-441 | ~~USAR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-442 | ~~LUNR~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses in 5 of 6 years; no deep dive | 2026-12-22 |
+| IMS-443 | ~~ALM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: tungsten miner; losses every year; no deep dive | 2026-12-22 |
+| IMS-444 | ~~MFP~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 3 years of figures; no deep dive | 2026-12-22 |
+| IMS-445 | DCO | aerospace_defense | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Ducommun, $2.31B | 2026-12-22 |
+| IMS-446 | ~~SMDS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: figures stop in 2024 (bought by International Paper); unclear listing; no deep dive | 2026-12-22 |
+| IMS-447 | ~~TIC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2023-25; no deep dive | 2026-12-22 |
+| IMS-448 | ~~WTTR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020-21; oilfield water services; no deep dive | 2026-12-22 |
+| IMS-449 | ~~PPTA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold developer; losses every year; no deep dive | 2026-12-22 |
+| IMS-450 | ~~LYNX~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-451 | ~~RUN~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses in 4 of 6 years; no deep dive | 2026-12-22 |
+| IMS-452 | ~~GFR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil sands producer; loss 2023; no deep dive | 2026-12-22 |
+| IMS-453 | TTAM | building_construction | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Titan America, $1.81B | 2026-12-22 |
+| IMS-454 | ~~SSMR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-455 | ~~WS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: steel processor; profit follows steel prices, TTM loss; no deep dive | 2026-12-22 |
+| IMS-456 | ~~SIND~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-457 | ~~EROC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: no usable record; no deep dive | 2026-12-22 |
+| IMS-458 | ~~OLN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: chlor-alkali commodity chemicals; losses 2020, 2025; no deep dive | 2026-12-22 |
+| IMS-459 | NSP | business_services | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Insperity, $1.63B | 2026-12-22 |
+| IMS-460 | ~~RDW~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-461 | ~~PLUG~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-462 | ~~BORR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: offshore driller; losses 2020-22; no deep dive | 2026-12-22 |
+| IMS-463 | ~~AADX~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-464 | ~~HYMC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner; losses every year; no deep dive | 2026-12-22 |
+| IMS-465 | ~~RYZ~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: metals service center; losses 2020, 2024, 2025; no deep dive | 2026-12-22 |
+| IMS-466 | ~~TEN~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: tanker owner; no deep dive | 2026-12-22 |
+| IMS-467 | ~~HUN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2024-25; commodity chemicals; no deep dive | 2026-12-22 |
+| IMS-468 | ~~VOYG~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-469 | ~~RHLD~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-470 | ~~PBT~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas royalty trust; no deep dive | 2026-12-22 |
+| IMS-471 | ~~FOIL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: only 1 year of figures; no deep dive | 2026-12-22 |
+| IMS-472 | ~~SEDG~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2024-25 ($1.8B, $0.4B); no deep dive | 2026-12-22 |
+| IMS-473 | ~~FRMI~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-474 | ~~HOS~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: offshore vessels; losses 2021-23; no deep dive | 2026-12-22 |
+| IMS-475 | ~~TK~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: tanker owner (through Teekay Tankers); no deep dive | 2026-12-22 |
+| IMS-476 | ~~AMPX~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year; no deep dive | 2026-12-22 |
+| IMS-477 | ~~STDN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses, short record; no deep dive | 2026-12-22 |
+| IMS-478 | ~~PDS~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: land driller; losses 2020-22; no deep dive | 2026-12-22 |
+| IMS-479 | ~~ELE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: metals royalty; losses 2020-24; no deep dive | 2026-12-22 |
+| IMS-480 | ~~FEIM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses FY2022, FY2023, FY2026; no deep dive | 2026-12-22 |
+| IMS-481 | GOLD | materials | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; Gold.com, $1.11B | 2026-12-22 |
+| IMS-482 | MBC | building_construction | neutral | Duet | to do | Webull sector screen $1-8B, no verdict yet; MasterBrand, $1.09B | 2026-12-22 |
+| IMS-483 | ~~GNK~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk ship owner; no deep dive | 2026-12-22 |
+| IMS-484 | ~~IMC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: rare-earth developer; losses; no deep dive | 2026-12-22 |
+| IMS-485 | ~~KOS~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer; losses 2020, 2021, 2025; no deep dive | 2026-12-22 |
