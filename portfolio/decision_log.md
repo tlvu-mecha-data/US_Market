@@ -9878,3 +9878,31 @@ MICC (Magnum Ice Cream, demerged from Unilever Dec 2025). Buy $6.07 vs $20.08, e
 - Price $36.04 (Webull 2026-12-22). Mexican industrial landlord, ~22x owner earnings. Expected ~4%/yr.
 - Main risk: US trade policy turning against Mexican factories.
 - Write-up: industries/real_estate/VTMX/.
+
+## 2026-12-22 — LND — Too hard (Duet)
+- LND: Too hard. Brazilian farmland company; earnings come from uneven farm sales and crop prices.
+- Revisit: after several years of steady farming profit apart from land sales.
+
+## 2026-12-22 — SRL — Too hard (Duet)
+- SRL: Too hard. Small holding company tied to one idle iron ore mine; thin float.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — DUO — Too hard (Duet)
+- DUO: Too hard. Tiny loss-making Chinese property platform.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — LGPS — Too hard (Duet)
+- LGPS: Too hard (size). Tiny Japanese property company.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — PETZ — Too hard (Duet)
+- PETZ: Too hard. Tiny loss-making company that keeps changing business.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — RITR — Too hard (Duet)
+- RITR: Too hard. Tiny Hong Kong company whose shares collapsed.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — OMSW — Too hard (Duet)
+- OMSW: Too hard. Collapsed micro cap.
+- Revisit: no revisit planned.

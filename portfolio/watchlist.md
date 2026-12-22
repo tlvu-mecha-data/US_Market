@@ -1172,6 +1172,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LIVN](../industries/medical_devices/LIVN/research.md) | medical_devices | tailwind | $95.47 | 2026-12-21 | $50.79 | **$29.01** | 229.1% above | -5.0% | — | — | EV/OE 36.6x | 2026-12-22 |
 |  | [RHP](../industries/real_estate/RHP/research.md) | real_estate | neutral | $127.32 | 2026-12-19 | $102.20 | **$38.66** | 229.3% above | 5.1% | 48.2% | — | EV/OE 17.9x | 2026-12-22 |
 |  | [ABM](../industries/business_services/ABM/research.md) | business_services | neutral | $52.30 | 2026-12-19 | $45.67 | **$15.84** | 230.2% above | 4.7% | 9.9% | — | EV/OE 17.0x | 2026-12-22 |
+|  | [MICC](../industries/food_household/MICC/research.md) | food_household | neutral | $20.07 | 2026-12-22 | $14.51 | **$6.07** | 230.6% above | 2.2% | 17.7% | -24.6% | EV/OE 23.4x | 2026-12-22 |
 |  | [RLJ](../industries/real_estate/RLJ/research.md) | real_estate | neutral | $11.73 | 2026-12-22 | $5.88 | **$3.53** | 232.4% above | 0.0% | — | — | EV/OE 16.4x | 2026-12-22 |
 |  | [NGVT](../industries/materials/NGVT/research.md) | materials | headwind | $55.33 | 2026-12-21 | $33.06 | **$16.60** | 233.4% above | 4.0% | — | — | EV/OE 10.5x | 2026-12-22 |
 |  | [EQT](../industries/energy/EQT/research.md) | energy | tailwind | $46.35 | 2026-12-21 | $35.38 | **$13.87** | 234.1% above | 0.4% | — | — | EV/OE 16.2x | 2026-12-22 |

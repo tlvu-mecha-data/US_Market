@@ -1582,13 +1582,13 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M350 | ~~FSV~~ | real_estate | see industry | Duet | done | Watch, buy $53.94 vs $152.73 (~4%/yr) | 2026-12-22 |
 | M351 | ~~CIGI~~ | real_estate | see industry | Duet | done | Watch, buy $1.80 vs $93.61 (~2%/yr) | 2026-12-22 |
 | M352 | ~~VTMX~~ | real_estate | see industry | Duet | done | Watch, buy $13.17 vs $36.04 (~4%/yr) | 2026-12-22 |
-| M353 | LND | materials | see industry | Duet | in progress | Foreign-listed real estate company with no verdict yet (any size); BrasilAgro - Brazilian Agricultural Real Estate Co, $0.30B | 2026-12-22 |
-| M354 | SRL | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); Scully Royalty Ltd., $0.08B | 2026-12-22 |
-| M355 | DUO | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); Fangdd Network Group Ltd., $0.02B | 2026-12-22 |
-| M356 | LGPS | homebuilders | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); LOGPROSTYLE INC., $0.01B | 2026-12-22 |
-| M357 | PETZ | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); TDH Holdings, Inc., $0.01B | 2026-12-22 |
-| M358 | RITR | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); Reitar Logtech Holdings Ltd, $0.00B | 2026-12-22 |
-| M359 | OMSW | real_estate | see industry | Duet | open | Foreign-listed real estate company with no verdict yet (any size); Ohmyswift Ltd, $0.00B | 2026-12-22 |
+| M353 | ~~LND~~ | materials | see industry | Duet | done | Too hard: lumpy farm sales, Brazil | 2026-12-22 |
+| M354 | ~~SRL~~ | real_estate | see industry | Duet | done | Too hard: not real estate; royalty holding company | 2026-12-22 |
+| M355 | ~~DUO~~ | real_estate | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M356 | ~~LGPS~~ | homebuilders | see industry | Duet | done | Too hard: micro cap | 2026-12-22 |
+| M357 | ~~PETZ~~ | real_estate | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M358 | ~~RITR~~ | real_estate | see industry | Duet | done | Too hard: micro cap, collapse | 2026-12-22 |
+| M359 | ~~OMSW~~ | real_estate | see industry | Duet | done | Too hard: micro cap, collapse | 2026-12-22 |
 | M-note10 | — | — | — | Duet | note | Added 2026-12-22 21:10 UTC (coordinator: foreign US-listed real estate and REITs of any size with no verdict, then US communication services under $2B). Checked every foreign filer in data/company_industries.csv with a real estate SEC code or name. Already done: BEKE, IRS, CRESY, LPA, BN (too hard 2026-12-21; BNH/BNJ are its notes), BAM. Left out: BPYPM-BPYPP (preferred units of Brookfield Property Partners), VMET (mineral royalties), LRE (not on Webull). No other lane owns these rows. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
