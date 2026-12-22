@@ -6865,3 +6865,6 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 - Biggest risk: China regulation, VIE, Tencent control
 - Write-up: see the company folder (Duet tech lane).
 Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earnings ~$880M (adjusted EPS ~$6.8). EV $11.2B, 12.7x. 2026 adjusted EPS $6.00-6.20, CFO ~$850M. Exit 11x, MOS 35% (high risk). Intrinsic $62.99. Expected ~6.9%/yr. Fails 20-cent test.
+## 2026-12-22 — ICHR — Too hard (Duet)
+- Price $28.54 (Webull 2026-12-22). GAAP EPS $0.04 TTM, P/E ~690.
+- Revisit: GAAP operating margin above ~8% for a full year.
