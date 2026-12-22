@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal years end Nov 30.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit FY2022-25 1,051-1,415; TTM to Aug 2026 ~2,050
+# on a boom in AI servers and PCs. Normal ~1,600 x (1-0.23) = ~1,230 + deal amortisation after tax ~180 (intangibles from Tech
+# Data) = ~1,410, trimmed to ~1,350. Stock pay is already inside GAAP operating profit. Capex (~140-175) is far below D&A (~415).
+ticker: SNX
+name: TD SYNNEX Corporation
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025 (Nov years), quarters to Aug 2026, Aug 2026 balance sheet, Webull price; no 10-K read
+notes: Lean deep dive 2026-12-22 (Duet eighth pass). Biggest IT distributor (PCs, servers, software, cloud) after the 2021 Tech Data
+  merger; thin margins (~2.3% operating) on huge sales. Debt 5.5B, cash 0.75B at Aug 2026; ~$600M a year of buybacks.
+market:
+  price: 238.41
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 79.4
+balance_sheet:
+  short_term_debt: 1926
+  long_term_debt: 3595
+  lease_liabilities: 0
+  cash: 749
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 19977, net_income: 334, dividends: 21, buybacks_net: 6, equity_end: 4339, d_and_a: 342, capex: 198, sbc: 0}
+- {year: 2021, revenue: 31614, net_income: 395, dividends: 50, buybacks_net: -3, equity_end: 7906, d_and_a: 152, capex: 55, sbc: 0}
+- {year: 2022, revenue: 62344, net_income: 651, dividends: 115, buybacks_net: 128, equity_end: 8026, d_and_a: 463, capex: 117, sbc: 0}
+- {year: 2023, revenue: 57555, net_income: 627, dividends: 130, buybacks_net: 631, equity_end: 8183, d_and_a: 418, capex: 150, sbc: 0}
+- {year: 2024, revenue: 58452, net_income: 689, dividends: 138, buybacks_net: 625, equity_end: 8035, d_and_a: 408, capex: 175, sbc: 0}
+- {year: 2025, revenue: 62508, net_income: 828, dividends: 146, buybacks_net: 594, equity_end: 8450, d_and_a: 414, capex: 142, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 1350
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

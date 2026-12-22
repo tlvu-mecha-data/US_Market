@@ -10792,3 +10792,8 @@ IMAX Corporation. Owner earnings ~$85M (normal-year operating profit before one-
 - Price $117.24 (Webull 2026-12-22). Data-centre optical chips at ~48x owner earnings. Expected ~-2%/yr.
 - Main risk: AI networking orders slowing, or another costly acquisition.
 - Write-up: industries/semiconductors/SMTC/.
+## 2026-12-22 — SNX — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+TD SYNNEX: Watch, buy price $84.19 vs $238.41 (Dec 21), ~2.1%/yr. ~$23.7B EV on ~$1.35B normal unlevered owner earnings (~17.5x); FY2026 boom profits not counted. ROE ~9% (Tech Data goodwill); passes the retained test (~58c). Debt $5.5B, cash $0.75B (Aug 2026). Webull only; 10-K TODO.
+
+## 2026-12-22 — ARW — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Arrow Electronics: Watch, buy price $90.85 vs $172.88 (Dec 21), ~7.9%/yr. ~$11.5B EV on ~$990M mid-cycle unlevered owner earnings (~11.6x). Fails the retained test (2025 profit ~ 2020's). Debt $2.75B, cash $0.22B (Q3 2026). Webull only; 10-K TODO.

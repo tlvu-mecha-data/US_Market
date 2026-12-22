@@ -723,8 +723,8 @@ below are free for whichever worker runs out first (rule 5).
 | IM-261 | ~~ITRG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); Integra Resources: gold developer; no deep dive | 2026-12-22 |
 | IM-262 | ~~THM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); International Tower Hill: undeveloped Alaska gold deposit; no deep dive | 2026-12-22 |
 | IM-263 | ~~AA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (losses over the cycle); Alcoa: aluminum and alumina, bauxite mines; no deep dive | 2026-12-22 |
-| IM-264 | SNX | business_services | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
-| IM-265 | ARW | business_services | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
+| IM-264 | ~~SNX~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $84.19 vs $238.41 (Dec 21), ~2.1%/yr | 2026-12-22 |
+| IM-265 | ~~ARW~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $90.85 vs $172.88 (Dec 21), ~7.9%/yr | 2026-12-22 |
 | IM-266 | LFUS | electrical_equipment | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
 | IM-267 | UHAL | transportation | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
 | IM-268 | WSC | business_services | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |

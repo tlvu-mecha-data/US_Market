@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] chip and IT distribution is cyclical: GAAP operating profit 2020-25
+# 896, 1,557, 2,068, 1,471, 767, 822; TTM to Q3 2026 ~1,460 on a memory and server upswing. Mid-cycle ~1,250 x (1-0.22) =
+# ~975 + small deal amortisation ~15 = ~990. Stock pay is inside GAAP operating profit. Capex (~80-125) below D&A (~140-190).
+ticker: ARW
+name: Arrow Electronics, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; no 10-K read
+notes: Lean deep dive 2026-12-22 (Duet eighth pass). Distributes electronic components (chips, passives) and enterprise IT;
+  ~3% operating margin. Cut shares from ~79M (2020) to ~51.6M with buybacks; no dividend. Debt 2.75B, cash 0.22B at Q3 2026.
+market:
+  price: 172.88
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 51.6
+balance_sheet:
+  short_term_debt: 110
+  long_term_debt: 2641
+  lease_liabilities: 0
+  cash: 216
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 73
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 28673, net_income: 584, dividends: 0, buybacks_net: 463, equity_end: 5089, d_and_a: 189, capex: 124, sbc: 0}
+- {year: 2021, revenue: 34477, net_income: 1108, dividends: 0, buybacks_net: 865, equity_end: 5282, d_and_a: 195, capex: 83, sbc: 0}
+- {year: 2022, revenue: 37124, net_income: 1427, dividends: 0, buybacks_net: 1032, equity_end: 5546, d_and_a: 187, capex: 79, sbc: 0}
+- {year: 2023, revenue: 33107, net_income: 904, dividends: 0, buybacks_net: 753, equity_end: 5805, d_and_a: 181, capex: 83, sbc: 0}
+- {year: 2024, revenue: 27923, net_income: 392, dividends: 0, buybacks_net: 260, equity_end: 5761, d_and_a: 163, capex: 93, sbc: 0}
+- {year: 2025, revenue: 30853, net_income: 571, dividends: 0, buybacks_net: 158, equity_end: 6585, d_and_a: 138, capex: 101, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 990
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
