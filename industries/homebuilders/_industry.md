@@ -80,8 +80,11 @@ listings (ONEG, BXBL, FBGL, SPHL, LRE, LGPS). Not homebuilders here: IBP (buildi
 | CCS | Watch | $8.72 | [research](CCS/research.md) (2026-12-22: price $41.97, ~8%/yr; debt/cap 36.8%, highest studied) |
 | SKY | Watch | $53.73 | [research](SKY/research.md) (2026-12-22: price $92.28, ~4.4%/yr; factory-built, CVCO rival, net cash) |
 | LGIH | Too hard | — | [research](LGIH/research.md) (2026-12-22: 0.36x book but ~10 years of owned land on debt; cash flow negative 2022-25) |
+| SDHC | Watch | $4.56 | [research](SDHC/research.md) (2026-12-22: price $6.88, ~11.5%/yr; land-light but profit near zero in 2026) |
 | LEN | Watch | $34 | [research](LEN/research.md) (2026-12-21: ROE ~4% FY2026, gross margin 12.2% Q4 vs 21–25% at DHI/PHM/NVR; 20c test fails) |
 
 ## 6. Deep dive results (2026-12-21)
 
 All ten picks done, all Watch, none at its buy price yet. Closest: **MHO** (buy $101 vs $112.44, ~17%/yr), then GRBK and FOR (~14%/yr). Best businesses: NVR and CVCO, but neither is cheap. Every builder fails the 20-cent test on this cycle (GRBK and CVCO borderline).
+
+Extra names from section 4 done 2026-12-22 (Duet): CCS Watch $8.72 (~8%/yr), SKY Watch $53.73 (~4.4%), LGIH Too hard, SDHC Watch $4.56 (~11.5%). The study has no unpicked names left (HOV, DFH stay too hard).

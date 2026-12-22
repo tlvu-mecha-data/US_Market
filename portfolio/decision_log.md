@@ -2697,3 +2697,7 @@ Format:
   (high risk). Webull FY2020-26 + FY2026 8-K.
 - Review on: starts each quarter, FY2027 results (Nov 2027), new campuses filling; buy below ~$11-13.
 - Plain-English doc: https://claude.ai/artifact/VWjqSpQbH7wpRK3G8qyiKW
+
+## 2026-12-22 — SDHC — Watch, buy $4.56 (Duet)
+- Price $6.88 (Webull close 2026-12-21), at its 52-week low. Intrinsic $11; 20%-a-year price $4.56 (MOS 40%); ~11.5%/yr on normal OE $45M, ~-2.6% if $25M.
+- 92% of lots optioned, debt 18.8% of capital, but 9M 2026 pretax only $9.5M; founder control via Class B; IPO 2024. Research: `industries/homebuilders/SDHC/`.

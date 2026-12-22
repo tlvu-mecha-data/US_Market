@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SDHC"
+name: "Smith Douglas Homes Corp."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # small (~$350M), profit near zero in 2026, founder control through Class B, short public record (IPO Jan 2024); MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Nov 4, 2026); Webull close 2026-12-21"
+notes: "Up-C structure: 8.36M Class A (public) + 42.44M Class B (founder, exchangeable 1:1) at 30 Sep 2026; valued on all 50.8M economic shares, so the non-controlling interest (Class B) is not deducted again. Q3 2026: home closing revenue 262.5, closings 831, ASP $316k, GM 16.3%, SG&A ~15.4%, pretax 3.3, net income 3.0 (0.6 to Class A), EPS $0.07; net new orders 777, cancellations 11.3%; backlog 947 homes / $305.3M; 113 communities. 9M: revenue 742.0, GM ~17.7%, pretax 9.5, adjusted net income 6.9. Lots 24,724 controlled, 91.8% optioned. Cash 5.9, notes payable 101.4, debt to book capital 18.8%. Pre-2024 results are from the private partnership (no income tax)."
+
+market:
+  price: 6.88
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 50.8    # Class A 8.36m + Class B 42.44m (economic shares)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 101
+  lease_liabilities: 0
+  cash: 6
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0         # Class B counted in the share count instead
+  non_operating_assets: 0      # Webull long-term investments (~141) look like land option deposits; treated as operating
+
+# history: Webull; net income here is total (before Class B share), pre-2024 untaxed partnership; equity = total equity incl. Class B.
+history:
+  - {year: 2023, revenue: 765, net_income: 123, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 975, net_income: 112, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 971, net_income: 68, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45    # [Inference] ~4.5% fully taxed net margin on ~$1.0B revenue. 2025 pretax ~7% (~5.3% if taxed);
+                                   # 2026 TTM near zero (9M pretax $9.5M); 2022-23 boom pretax 16-19%. Gross margin now ~16-18%, SG&A ~15-16%.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
