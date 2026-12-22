@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "MMI"
+name: "Marcus & Millichap, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # largest US broker of small and mid-size investment property sales (apartments, retail,
+                           # self-storage); commissions swing hard with rates; no debt
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $1.30B (2021), 1.30B, 0.65B, 0.70B, 0.76B (2025); TTM $0.83B. Operating profit $189M (2021), 137M, -59M, -33M, -14M (2025); TTM ~$11M. No debt; cash and securities $373M ($189M cash, $57M current and $127M non-current marketable securities, per the Q3 2026 release). Buys back stock and pays $0.50 a year. Founder George Marcus family owns a large stake."
+
+market:
+  price: 21.82
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 38.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 246                # $189M cash + $57M current marketable securities (Q3 2026 release)
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 127  # non-current marketable debt securities (Q3 2026 release)
+
+history:
+  - {year: 2021, revenue: 1296, net_income: 142, dividends: 0, buybacks_net: -1, d_and_a: 12, capex: 7, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 1302, net_income: 104, dividends: 60, buybacks_net: 28, d_and_a: 13, capex: 12, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2023, revenue: 646, net_income: -34, dividends: 20, buybacks_net: 39, d_and_a: 14, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 696, net_income: -12, dividends: 20, buybacks_net: 0, d_and_a: 17, capex: 8, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2025, revenue: 755, net_income: -2, dividends: 21, buybacks_net: 25, d_and_a: 12, capex: 8, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45  # UNLEVERED, excluding interest on its cash. Operating profit averages ~$55-60M a year across
+                                  # the 2019-2025 cycle (boom $189M, bust -$59M) × (1 − 25% tax) ≈ $45M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08               # [Inference] deal volume still well below 2021-22; recovery from the bottom
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess] cyclical broker with no debt
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

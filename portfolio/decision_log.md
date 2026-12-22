@@ -9208,3 +9208,8 @@ Expro Group (oilfield services in ~60 countries; merged with Frank's Internation
 - Decision: **Too hard** (business changed shape). Price $8.55 (Dec 21 close). Not valued.
 - Why: Profertil purchase, ~40% more shares, $2.8B debt, commodity and Argentina exposure, new controlling owner.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — MMI (Marcus & Millichap) — Watch, buy price $18.12 (Duet)
+- Price $21.82 (Webull 2026-12-22). Cyclical broker at a trough; $373M cash and securities, no debt. Expected ~16%/yr.
+- Main risk: rates staying high so property sales stay slow for years.
+- Write-up: industries/real_estate/MMI/.

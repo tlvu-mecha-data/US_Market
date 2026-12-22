@@ -1410,8 +1410,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M264 | ~~DEA~~ | real_estate | see industry | Duet | done | Watch, buy $4.95 vs $20.71 (~1%/yr) | 2026-12-22 |
 | M265 | ~~IRS~~ | real_estate | see industry | Duet | done | Too hard: Argentina, inflation-adjusted accounts | 2026-12-22 |
 | M266 | ~~ORC~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage-rate bet | 2026-12-22 |
-| M267 | MMI | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Marcus & Millichap, Inc., $0.83B | 2026-12-22 |
-| M268 | PSTL | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Postal Realty Trust, Inc., $0.76B | 2026-12-22 |
+| M267 | ~~MMI~~ | real_estate | see industry | Duet | done | Watch, buy $18.12 vs $21.82 (~16%/yr) | 2026-12-22 |
+| M268 | PSTL | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Postal Realty Trust, Inc., $0.76B | 2026-12-22 |
 | M269 | CTO | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CTO Realty Growth, Inc., $0.73B | 2026-12-22 |
 | M270 | ~~PMT~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and servicing-rights bet | 2026-12-22 |
 | M271 | BFS | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; SAUL CENTERS, INC., $0.68B | 2026-12-22 |
