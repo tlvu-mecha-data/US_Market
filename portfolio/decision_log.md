@@ -3949,3 +3949,5 @@ Format:
 ## 2026-12-22 — ROP — Watch, buy price $230.43
 - Biggest risk: Overpaying for deals with debt; low returns on money kept
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ALKS (Alkermes) — Too hard (Duet)
+- Price $66.60 (close 2026-12-21). Value rests on a late-stage narcolepsy drug and the debt-funded Avadel purchase; TTM operating profit $64m. Reference 20%-a-year price $6.23.
