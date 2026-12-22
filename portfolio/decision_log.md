@@ -6984,3 +6984,7 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — MSTR — Too hard (book net assets ~$131/share vs $57.98)
 - Biggest risk: bitcoin price, funding
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ROIV (Roivant Sciences) — Too hard (Duet)
+- Decision: Too hard (almost no sales). What-if intrinsic ~$44 vs $42.00 (Dec 21 close).
+- Why: value rests on trials, approvals and a patent lawsuit.
+- Review on: brepocitinib approval decision.

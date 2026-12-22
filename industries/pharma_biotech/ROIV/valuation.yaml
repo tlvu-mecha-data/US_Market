@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ROIV"
+name: "Roivant Sciences"
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow"
+risk: high                 # drug-development holding company with almost no sales; value rests on trials and a patent lawsuit; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2024-FY2026 (March years) and Sep 2026 balance sheet; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Holding company of drug developers (Priovant: brepocitinib; Immunovant: FcRn antibodies, majority owned; Genevant: lipid nanoparticle patents, suing Moderna and Pfizer) [Inference: from memory, not checked]. Sold Telavant to Roche in FY2024 (one-time gain; FY2024 net income $4.35B). Revenue only $8M in FY2026; net loss $300M. Cash and investments $4.2B plus $0.5B long-term, no debt; minority interests $575M. Market value ~$30B at $42.00 (Dec 21), so ~$24B rests on drugs not yet approved. What-if only: $1.0B owner earnings growing 15%."
+
+market:
+  price: 42.00
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 724
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1642
+  short_term_investments: 2565
+  operating_cash_needed: 500
+  minority_interest: 575
+  non_operating_assets: 505
+
+history:
+  - {year: 2025, revenue: 29, net_income: -172, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 8, net_income: -300, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000   # WHAT-IF ONLY [Inference]: profit if its lead drugs win approval and sell well; today it loses ~$0.3-0.5B a year.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
