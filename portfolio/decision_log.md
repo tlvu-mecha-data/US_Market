@@ -11659,3 +11659,7 @@ LUCK (Lucky Strike Entertainment Corporation). Too hard: losses last year and TT
 
 ## 2026-12-22 — HOG — second look, stays Too hard (Duet)
 Read Q3 2026 results release (8-K Ex. 99.1). Finance arm now small after KKR/PIMCO deal; motorcycle operating income guided at $25-55M for 2026. Reason updated to the motorcycle profit collapse. Cash $2.08B, debt $2.34B, equity $3.05B at Sep 2026.
+
+## 2026-12-22 — BAND — second look, stays Too hard (Duet)
+
+- GAAP operating profit about zero TTM (-$3.9M, $2.7M, $0.6M, $2.6M in Q4 2025-Q3 2026 on ~$870M revenue, and helped by gains in 'unusual' items). Debt $311M vs cash $176M; diluted shares jumped 32M to 40M in Q3. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
