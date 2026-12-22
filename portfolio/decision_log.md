@@ -5529,3 +5529,8 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
   ~$1.6B of new debt; stock down ~50% from its high and still ~25x OE.
 - Method: EV/owner earnings ~$236M; EV ~$6.0B; growth 8%, exit 14x, MOS 30%. Webull FY2021-26.
 - Review on: Q1 FY2027 results (Feb 2027).
+
+## 2026-12-22 — BOKF (BOK Financial) — Watch, buy price $71.56 (Duet)
+- Price $110.91 (Webull close 2026-12-19), TTM EPS $11.05 (10x), book $97.34/share (1.14x). Expected ~9.5%/yr.
+- ROE steady ~10%; EPS +11%/yr 2016-25; diversified fees. 20c test fails per share (~11c).
+- Main risk: energy-loan cycles. Write-up: industries/banks/BOKF/.

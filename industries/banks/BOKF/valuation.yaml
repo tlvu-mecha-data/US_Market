@@ -1,0 +1,89 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BOKF
+name: BOK Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $11.05 (10x), book $97.34/share (1.14x). ROE on start-of-year book 7.1-11.6% 2016-25 (~10% average). EPS $3.53 (2016) to $9.17 (2025). Controlled by George Kaiser (~55%). Normal ROE 10.5%.
+market:
+  price: 110.91
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 61
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.53
+  dividends: 1.73
+  buybacks_net: null
+  equity_end: 50.12
+- year: 2017
+  revenue: null
+  net_income: 5.11
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 53.45
+- year: 2018
+  revenue: null
+  net_income: 6.63
+  dividends: 1.95
+  buybacks_net: null
+  equity_end: 61.45
+- year: 2019
+  revenue: null
+  net_income: 7.03
+  dividends: 2.04
+  buybacks_net: null
+  equity_end: 68.8
+- year: 2020
+  revenue: null
+  net_income: 6.19
+  dividends: 2.06
+  buybacks_net: null
+  equity_end: 75.62
+- year: 2021
+  revenue: null
+  net_income: 8.95
+  dividends: 2.08
+  buybacks_net: null
+  equity_end: 78.34
+- year: 2022
+  revenue: null
+  net_income: 7.68
+  dividends: 2.12
+  buybacks_net: null
+  equity_end: 69.93
+- year: 2023
+  revenue: null
+  net_income: 8.02
+  dividends: 2.16
+  buybacks_net: null
+  equity_end: 79.15
+- year: 2024
+  revenue: null
+  net_income: 8.14
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 86.53
+- year: 2025
+  revenue: null
+  net_income: 9.17
+  dividends: 2.28
+  buybacks_net: null
+  equity_end: 97.63
+financial:
+  bvps: 97.34
+  sustainable_roe: 0.105
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
