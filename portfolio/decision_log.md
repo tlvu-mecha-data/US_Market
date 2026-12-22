@@ -10978,3 +10978,5 @@ HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consum
 - Price $32.22 (Webull 2026-12-22). AI training-data services at ~26x owner earnings. Expected ~1.5%/yr.
 - Main risk: a big AI customer cutting spending or moving the work in-house.
 - Write-up: industries/it_services/INOD/.
+## 2026-12-22 — SPHR — Too hard (Duet, mid/small consumer)
+SPHR (Sphere Entertainment Co.). Too hard: operating losses before one-off gains in FY2023-2025; the Las Vegas Sphere is one costly new venue; MSG Networks carries the debt. Not valued. Source: Webull. Details: industries/media_entertainment/SPHR/.
