@@ -635,8 +635,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-014 | ~~BAH~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.21 (price $107.32, ~1%/yr) | 2026-12-22 |
 | IMS-015 | ~~DTM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $26.02 (price $124.10, negative return) | 2026-12-22 |
 | IMS-016 | ~~ACM~~ | business_services | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the building_construction industry study; no deep dive | 2026-12-22 |
-| IMS-017 | WMS | building_construction | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ADVANCED DRAINAGE SYSTEMS, INC., public float $10.7B | 2026-12-22 |
-| IMS-018 | PR | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Permian Resources Corp, public float $10.5B | 2026-12-22 |
+| IMS-017 | ~~WMS~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $54.61 (price $113.68, ~6%/yr) | 2026-12-22 |
+| IMS-018 | PR | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Permian Resources Corp, public float $10.5B | 2026-12-22 |
 | IMS-019 | WTRG | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Essential Utilities, Inc., public float $10.4B | 2026-12-22 |
 | IMS-020 | FTI | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: TechnipFMC plc, public float $9.8B | 2026-12-22 |
 | IMS-021 | OVV | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Ovintiv Inc., public float $9.8B | 2026-12-22 |

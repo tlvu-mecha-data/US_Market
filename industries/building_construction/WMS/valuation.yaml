@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends March 31.
+# OE basis: [Inference] FY2026 operating profit 619 + 19 one-offs = 638 x (1-0.24) = 485 + ~60 non-cash amortisation - ~25 stock
+# pay = ~520; maintenance capex = depreciation (~156; capex 250 includes growth). TTM EPS $5.26 vs $5.44 FY2026: no uplift.
+ticker: WMS
+name: Advanced Drainage Systems, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2026 (March years), Q2 FY2027 balance sheet, Webull price; equity = Webull book value per share x diluted shares (approximate)
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Plastic stormwater and drainage pipe, Infiltrator septic systems,
+  bought National Diversified Sales (~$1B, FY2026) [Reference]. Sept 30, 2026 debt 1,773 incl. leases, cash 158; ~70.5M shares out.
+market:
+  price: 113.68
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 71
+balance_sheet:
+  short_term_debt: 48
+  long_term_debt: 1603
+  lease_liabilities: 121
+  cash: 158
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 25
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1674, net_income: -205, dividends: 23, buybacks_net: 0, equity_end: 711, d_and_a: 150, capex: 80, sbc: 0}
+- {year: 2021, revenue: 1983, net_income: 185, dividends: 32, buybacks_net: -8, equity_end: 1050, d_and_a: 146, capex: 79, sbc: 0}
+- {year: 2022, revenue: 2769, net_income: 230, dividends: 38, buybacks_net: 287, equity_end: 1097, d_and_a: 142, capex: 149, sbc: 0}
+- {year: 2023, revenue: 3071, net_income: 507, dividends: 40, buybacks_net: 569, equity_end: 1171, d_and_a: 145, capex: 167, sbc: 0}
+- {year: 2024, revenue: 2874, net_income: 510, dividends: 44, buybacks_net: 201, equity_end: 1407, d_and_a: 155, capex: 184, sbc: 0}
+- {year: 2025, revenue: 2904, net_income: 450, dividends: 50, buybacks_net: 60, equity_end: 1761, d_and_a: 183, capex: 213, sbc: 0}
+- {year: 2026, revenue: 3050, net_income: 427, dividends: 56, buybacks_net: 85, equity_end: 2085, d_and_a: 216, capex: 250, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 520
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

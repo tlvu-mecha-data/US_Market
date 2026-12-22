@@ -3580,3 +3580,10 @@ Format:
 - Price $119.74 (Webull close 2026-12-19). Owner earnings ~$880m before interest (estimate after the 2025 marina sale), EV/OE ~20x. Expected ~6%/yr.
 - Cash flow per share doubled 2016-25; land-lease communities are hard to copy. TTM GAAP loss from write-downs (TODO: check 10-Q).
 - Main risks: rent rules, UK/RV weakness, governance after the 2024 review and CEO change. Write-up: industries/real_estate/SUI/.
+## 2026-12-22 — WMS (Advanced Drainage Systems) — Watch at $54.61 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $54.61 (20%-a-year price; intrinsic $104.47). Price $113.68 (2026-12-19); ~6%/yr expected.
+- Why: largest US plastic drainage pipe maker; ROE 24-48%, 20c passes (42.5c), buybacks; profit slipping since FY2024 (EPS $6.45 ->
+  TTM $5.26); ~$1B NDS deal added debt ($1.77B).
+- Method: EV/owner earnings ~$520M; EV $9.8B = 18.8x; growth 6%, exit 16x, MOS 30%. Webull FY2020-26 + Q2 FY2027.
+- Review on: Q3 FY2027 results (early Feb 2027).
