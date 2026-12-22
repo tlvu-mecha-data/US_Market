@@ -7,7 +7,7 @@ status: watch
 too_hard_reason: ""
 risk: high                 # cyclical cement, Mexico ~half of EBITDA, near-bankruptcy 2009-2017 and no dividend 2018-2023; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
+updated: '2026-12-22'
 source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Cemex Q3 2026 results (6-K exhibit 1, 26 Oct 2026, sec.gov); redemption/issue notices for subordinated notes (Apr 2025, Oct 2025, via TipRanks/Investing.com). SEC EDGAR companyfacts not used."
 notes: "Q3 2026: sales $4,590M (+8%), operating EBITDA $990M (+12%), margin 21.6%; 9M EBITDA $2,802M (+22%), 9M FCF from operations ~$1.4B; Mexico margin 37%, US EBITDA -5% YTD. Asset sales (Atlanta ready-mix done; SE France with Vicat in talks). 9.125% $1B subordinated notes redeemed Apr 2025; new $1B perpetual subordinated notes Oct 2025 (in equity under IFRS, treated as debt here). TODO: whether the 2021 5.125% $1B subordinated notes are still outstanding; maintenance capex for 2026."
 

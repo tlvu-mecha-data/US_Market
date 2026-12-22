@@ -10281,3 +10281,24 @@ Stock-based pay had been subtracted a second time from operating profit (it is a
 - Checked against the FY2025 annual results (Mar 9, 2026; same figures as the 20-F): operating income $122.2M, no borrowings (leases $1.5M), diluted shares 180.1M for FY2025 and 178.1M in Q4, falling to 173.6M by Q3 2026 after $56.6M of 2025 buybacks. Model's TTM operating profit (~$95M) is lower than FY2025 because 2026 is weaker, which is the more careful base. Long-term investments ($82M at FY2025, $140M at Q3 2026) still counted at zero. Buy price $5.98 held.
 ## 2026-12-22 — Correction: stock pay counted twice in nine more consumer-lane valuations (Duet)
 Same mistake as the six above: SBC subtracted from operating profit, where it is already a cost. Fixed and revalued (buy price old -> new): LZB $19.79 -> $22.79 (price $22.26 is now below the buy price, ~21%/yr); ETD $13.56 -> $14.44; CAL $5.53 -> $7.47; BBW $14.47 -> $17.15; WGO $12.95 -> $16.00; SMP $11.18 -> $14.54; MLR $25.67 -> $26.95. Too hard references: PTLO intrinsic $1.02 -> $2.82; PATK $63.03 -> $71.41 (status unchanged). TNL and HGV start from free cash flow, so their SBC deduction is right and was left alone.
+
+## 2026-12-22 — FUL — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 FY2026 results release (8-K): shares, cash and debt match. Buy price $19.60 → $19.60.
+
+## 2026-12-22 — BCC — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): $57M of operating leases added. Buy price $43.76 → $42.14.
+
+## 2026-12-22 — STN — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 report (6-K): debt and leases re-split, 112.1M diluted shares (not 110.7M). Buy price $53.47 → $52.81.
+
+## 2026-12-22 — CPA — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (6-K): cash, investments, debt and leases match in total. Buy price $86.83 → $86.83.
+
+## 2026-12-22 — TKR — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): cash $410M (not $434M); debt, partners' share and shares match. Buy price $52.64 → $52.29.
+
+## 2026-12-22 — JBI — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): 134.4M shares; debt and cash match; guidance cut still fits our owner earnings. Buy price $1.39 → $1.36.
+
+## 2026-12-22 — CX — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Already built from the Q3 2026 6-K; nothing differs. Buy price $4.74 → $4.74.

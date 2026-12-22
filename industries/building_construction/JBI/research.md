@@ -40,3 +40,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** Cheap on cash flow, but the debt makes the buy price very low; a small change in profit moves the share value a lot. The Q3 2026 loss came from an $18.3M non-cash write-down of goodwill and brand names (BETCO, Kiwi II, DBCI, ACT), and management cut 2026 adjusted EBITDA guidance by 23% to about $130M as self-storage repair and renovation demand stayed weak (core self-storage revenue -10.6%) [Reference: Panabee summary of the Q3 2026 release].
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (8-K, quarter to Oct 3, 2026): revenue $213.1M, net loss $13.3M, 134.44M shares; cash $99.9M, debt $6.0M current + $508.2M long-term (match); nine-month operating cash flow $94.6M, capex $8.1M, buybacks $42.5M; 2026 guide cut to revenue $855-865M and adjusted EBITDA $127-133M (shares fell 29% on the news). Our owner earnings of ~$80M still fit that guide [Inference: EBITDA $130M less ~$11M capex and ~$21M tax, before stock pay]. Change: shares 132 → 134.4.
+
+Result: buy price $1.39 → $1.36 (intrinsic $4.89 → $4.80; return at today's price 9.7% → 9.4%).

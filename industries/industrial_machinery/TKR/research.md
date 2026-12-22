@@ -47,3 +47,9 @@ EV/owner earnings: OE ~$560M; growth 4%; exit 14x; buy price = lower of intrinsi
 ## 3. Verdict
 
 **Watch.** A solid industrial at a fair price, but money kept back has not grown earnings. Review on Q4 2026 results (Feb 2027).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (8-K Ex. 99.1): net income to Timken $93.8M, diluted EPS $1.34 (adjusted $1.65) on 69.83M shares; cash $410.2M (we had $434M); short-term debt $189.5M, long-term debt $1,745.2M, non-controlling interest $171.6M (all match); nine-month operating cash flow $402.5M, capex $100.1M, buybacks $111.8M; 2026 guide adjusted EPS $6.35-6.50, GAAP $4.05-4.20; Q3 included a $12.4M one-off tariff refund. Change: cash 434 → 410.
+
+Result: buy price $52.64 → $52.29 (intrinsic $98.71 → $98.37; return at today's price 6.3% → 6.2%).

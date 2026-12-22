@@ -64,3 +64,9 @@ See valuation.md. 4% growth for five years then 3%, exit 9x, 11% discount rate, 
 ## 6. Verdict
 
 **Watch, buy price $4.74 vs $9.06.** Expected ~8.9%/yr; would need a ~48% fall.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] This write-up was already built from Cemex's Q3 2026 results (6-K exhibit 1, Oct 26, 2026) and its notices on the subordinated notes; these are the latest filings and nothing differs. No change.
+
+Result: buy price $4.74 → $4.74 (intrinsic $10.91 → $10.91; return at today's price 8.9% → 8.9%).

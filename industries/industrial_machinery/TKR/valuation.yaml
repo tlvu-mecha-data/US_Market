@@ -10,7 +10,7 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate; checked 2026-12-22 against the Q3 2026 results release (8-K Ex. 99.1)
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Engineered bearings (rail, wind, heavy industry, aerospace, cars) and
   industrial motion products such as gear drives, couplings, lubrication systems and linear motion [Reference]. Debt 1,935 vs cash 434
   at Q3 2026; minority 172 (mostly India listed unit).
@@ -23,7 +23,7 @@ balance_sheet:
   short_term_debt: 190
   long_term_debt: 1745
   lease_liabilities: 0
-  cash: 434
+  cash: 410
   short_term_investments: 0
   operating_cash_needed: 150
   minority_interest: 172

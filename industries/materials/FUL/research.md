@@ -50,3 +50,9 @@ debt [Inference]. The stock sits near its 52-week low ($44.92; high $67.72) [Fac
 
 **Watch.** Cheap on owner earnings and near its low, but heavy debt and a weak record of turning retained profit into per-share
 growth. Buy price $19.60; intrinsic less 30% is $40.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 FY2026 results release (8-K, quarter to Aug 29, 2026): net income $79.2M, diluted EPS $1.44 on 54.91M shares; cash $97.2M; debt $2,054.5M (all long-term); nine-month operating cash flow $182.6M, capex $141.7M; FY2026 guide adjusted EPS $4.70-4.85, adjusted EBITDA $655-670M. Shares, cash and debt all matched. Leases are not in the release: TODO from the 10-K. No change.
+
+Result: buy price $19.60 → $19.60 (intrinsic $57.16 → $57.16; return at today's price 9.6% → 9.6%).

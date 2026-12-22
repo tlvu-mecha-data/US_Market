@@ -62,3 +62,9 @@ See valuation.md. 9% growth for five years then 7%, exit 18x (Tetra Tech 16x), 1
 ## 6. Verdict
 
 **Watch, buy price $53.47 vs $90.67.** Expected ~9%/yr; a good business that would need a ~41% fall.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 report (6-K Ex. 99.1), C$: cash 448.1; bank debt 12.4 + current debt 155.8 + long-term debt 1,845.4 = 2,013.6; leases 715.8 (119.7 current + 596.1 long-term); net debt 1,565.5 before leases; Q3 diluted shares 112.11M; nine-month operating cash flow 508.6; bought Niche (Australia) for 54.2 in Aug 2026. Changes: short-term debt C$288 → C$168 ($199M → $116M), leases C$596 → C$716 ($413M → $495M; we had left out the current part), diluted shares 110.7 → 112.1. Total debt-like amount almost unchanged.
+
+Result: buy price $53.47 → $52.81 (intrinsic $86.16 → $85.10; return at today's price 9.0% → 8.8%).
