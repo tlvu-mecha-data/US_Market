@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HURN"
+name: "Huron Consulting Group Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # good health-system and university consultant, but people business, debt-funded buybacks (debt $814M, ~2.9x adj. EBITDA), weak 2026 cash flow; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and quarterly Q4 2025-Q3 2026; Q3 2026 and FY2025 results from Huron's 8-K ex. 99.1 (sec.gov stored copies). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: RBR $482.5M (+11.6%), adj. EBITDA $77.3M (16.0%), adj. EPS $2.62, net income $28.4M incl. $5.9M credit loss. FY2026 guide: RBR $1.855-1.885B, adj. EBITDA 14.5-15.0% of RBR, adj. EPS $9.20-9.40. Buybacks $234.9M YTD (1.73M shares, 10% of shares); authorization $1.1B to end-2028. Debt $813.9M, cash $25.6M (30 Sep 2026). YTD operating cash flow $15.3M (vs $67.0M), receivables $482M. SBC $46.5M 2025, $40.0M 9M 2026 (not added back in adj. EBITDA). RelateCare bought Q2 2026 (~1,100 managed-services staff)."
+
+market:
+  price: 179.22            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 16.3   # Q3 2026 diluted average 16.27M (Webull); 15.78M outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 794
+  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K (rent is inside owner earnings)
+  cash: 26
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0  # ~$22M long-term investments (Shorelight convertible notes) left out
+
+history:
+  - {year: 2019, revenue: 965, net_income: 42, dividends: 0, buybacks_net: 12, equity_end: 585, d_and_a: 34, capex: 24, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2020, revenue: 871, net_income: -24, dividends: 0, buybacks_net: 26, equity_end: 552, d_and_a: 30, capex: 16, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2021, revenue: 927, net_income: 63, dividends: 0, buybacks_net: 64, equity_end: 572, d_and_a: 26, capex: 16, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2022, revenue: 1159, net_income: 76, dividends: 0, buybacks_net: 119, equity_end: 552, d_and_a: 27, capex: 24, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2023, revenue: 1399, net_income: 62, dividends: 0, buybacks_net: 120, equity_end: 533, d_and_a: 25, capex: 35, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2024, revenue: 1522, net_income: 117, dividends: 0, buybacks_net: 121, equity_end: 561, d_and_a: 25, capex: 33, sbc: 45, interest_expense: 23, other_adjustments: 0}
+  - {year: 2025, revenue: 1699, net_income: 105, dividends: 0, buybacks_net: 162, equity_end: 529, d_and_a: 32, capex: 31, sbc: 47, interest_expense: 45, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 160   # UNLEVERED, after SBC. FY2026E adj. EBITDA ~$276M (14.75% x $1.87B RBR; SBC not added back) less capex ~$37M
+                                   # = ~$239M pre-tax, ~$177M after 26% tax; but working capital eats cash as it grows (receivables $382M -> $482M
+                                   # in 9M 2026, YTD CFO $15M). History: unlevered FCF less SBC ~$144M 2024 and ~$147M 2025. Use $160M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.08                 # [Inference] RBR +12%/yr 2021-26 incl. small deals; healthcare +16% 2026; managed services lower margin
+  growth_6_10: 0.06
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact-based] no dividend; buybacks ~110-150% of net income 2022-26, partly with new debt
+  holding_years: 5
+  exit_ev_oe: 16                   # [Inference] quality consultant; ~23x today
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

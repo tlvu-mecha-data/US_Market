@@ -2668,3 +2668,15 @@ Format:
 ## 2026-12-22 — SKY — Watch, buy $53.73 (Duet)
 - Price $92.28 (Webull close 2026-12-21), ~21x owner earnings ($215M normal). Intrinsic $78; 20%-a-year price $53.73 (MOS 25%); ~4.4%/yr expected.
 - Factory-built homes (CVCO rival), net cash ~$590M, ROE ~13%; 20-cent test fails (~13c). Research: `industries/homebuilders/SKY/`.
+
+## 2026-12-22 — HURN (Huron Consulting) — Watch at $75.15 (Duet)
+
+- Decision: Watch. Buy price $75.15 (20%-a-year price with a 16x exit; intrinsic $133.12 less 30% is $93.19). Price $179.22
+  (2026-12-21); ~4.9%/yr expected (~11.8% if ~23x holds).
+- Why: hospital, university and commercial consulting plus managed services; revenue ~$0.93B (2021) -> ~$1.87B (2026E), adj. EBITDA
+  ~14.75%; ROE 15.3% avg 2021-25 (~21% TTM). But buybacks are debt-funded (debt $510M -> $814M in 9M 2026, ~2.9x adj. EBITDA),
+  9M 2026 operating cash flow only $15M (receivables up), 20c borderline (~19c per share). Old 2009 restatement / 2012 SEC case noted.
+- Method: EV/owner earnings ~$160M unlevered after stock pay; EV $3.71B = 23.2x; growth 8% then 6%, 85% paid out, exit 16x, MOS 30%.
+  Webull FY2019-25 + Q3 2026 8-K.
+- Review on: FY2026 results (Feb 2027): cash flow, debt, managed-services margins; buy below ~$75-93.
+- Plain-English doc: https://claude.ai/artifact/FGZCntR4oBp37Yh3VTRbvG

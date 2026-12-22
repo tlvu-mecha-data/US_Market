@@ -228,6 +228,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EXPD](../industries/transportation/EXPD/research.md) | transportation | neutral | $199.37 | 2026-12-17 | $119.98 | **$83.98** | 137.4% above | 1.7% | 37.3% | — | EV/OE 29.9x | 2026-12-18 |
 |  | [LIN](../industries/materials/LIN/research.md) | materials | neutral | $492.24 | 2026-12-17 | $276.32 | **$207.24** | 137.5% above | 2.7% | 15.8% | — | EV/OE 31.8x | 2026-12-19 |
 |  | [KRT](../industries/materials/KRT/research.md) | materials | headwind | $35.88 | 2026-12-21 | $23.13 | **$15.07** | 138.1% above | 1.0% | 29.6% | 10.7% | EV/OE 25.6x | 2026-12-21 |
+|  | [HURN](../industries/business_services/HURN/research.md) | business_services | neutral | $179.22 | 2026-12-21 | $133.12 | **$75.15** | 138.5% above | 4.9% | 15.3% | — | EV/OE 23.2x | 2026-12-22 |
 |  | [DPZ](../industries/restaurants_leisure/DPZ/research.md) | restaurants_leisure | neutral | $361.44 | 2026-12-17 | $232.38 | **$151.37** | 138.8% above | 6.5% | — | — | EV/OE 22.3x | 2026-12-19 |
 |  | [COST](../industries/retail/COST/research.md) | retail | neutral | $1,019.70 | 2026-12-17 | $569.26 | **$426.95** | 138.8% above | 0.4% | 31.8% | 43.6% | EV/OE 49.7x | 2026-12-18 |
 |  | [RSG](../industries/business_services/RSG/research.md) | business_services | neutral | $240.87 | 2026-12-17 | $147.88 | **$100.85** | 138.8% above | 3.7% | 17.6% | 36.6% | EV/OE 28.3x | 2026-12-21 |
