@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TXT"
+name: "Textron Inc."
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # conglomerate: Cessna/Beechcraft business jets (cyclical), Bell helicopters incl. Army MV-75 program, Textron Systems, Industrial (Kautex fuel tanks, E-Z-GO; reported sale to Kingswood for $1.2B); MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet; Textron Q3 2026 results (Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 revenue $3.75B (+4%), GAAP EPS $1.56, adjusted $1.76. 2026 guide raised: adjusted EPS $6.55-6.65, GAAP $5.64-5.74, manufacturing cash flow before pension $800-900M (was $700-800M) after Congress funded MV-75. Aviation +14% (51 jets), Bell -9% (MV-75 timing), Systems +16%, Industrial +1%. Backlogs: Aviation $8.0B, Bell $7.6B, Systems $3.5B. Buybacks $616M YTD. Industrial segment sale to Kingswood Capital for $1.2B reported in press, not confirmed in the release (TODO). Shares cut from 229M (2020) to ~170M."
+
+market:
+  price: 80.27
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 172
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 355
+  long_term_debt: 3449
+  lease_liabilities: 0
+  cash: 1696
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 11651, net_income: 309, dividends: , buybacks_net: , equity_end: , d_and_a: 391, capex: 317, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 12382, net_income: 746, dividends: , buybacks_net: , equity_end: , d_and_a: 390, capex: 375, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 12869, net_income: 861, dividends: , buybacks_net: , equity_end: , d_and_a: 397, capex: 354, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 13683, net_income: 921, dividends: , buybacks_net: , equity_end: , d_and_a: 395, capex: 402, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 13702, net_income: 824, dividends: , buybacks_net: , equity_end: , d_and_a: 382, capex: 364, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 14799, net_income: 921, dividends: , buybacks_net: , equity_end: , d_and_a: 401, capex: 383, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950   # [Inference] unlevered. 2026 manufacturing cash flow before pension $0.8-0.9B + ~$0.11B after-tax
+                                   # interest − ~$0.05B for pension and stock pay. Adjusted EPS ~$6.60 × 172M ≈ $1.14B is higher;
+                                   # cash conversion has lagged.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.19
+  growth_1_5: 0.05                 # [Inference] jet deliveries, MV-75 ramp later in the decade, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
