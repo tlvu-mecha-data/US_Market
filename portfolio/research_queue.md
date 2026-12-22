@@ -999,9 +999,9 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-199 | ~~AQN~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2022 and 2024, restructuring; no deep dive | 2026-12-22 |
 | IMS-200 | ~~DHT~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: crude tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-201 | ~~STNG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
-| IMS-202 | CAAP | transportation | tailwind | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Corporacion America Airports, $4.0B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-202 | ~~CAAP~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $13.57 (price $24.69, ~6%/yr) | 2026-12-22 |
 | IMS-203 | ~~ZIM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container shipping, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
-| IMS-204 | PAM | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Pampa Energia (Argentina), $3.9B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-204 | PAM | utilities | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Pampa Energia (Argentina), $3.9B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-205 | ~~TRMD~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-206 | TGS | energy | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Transportadora de Gas del Sur (Argentina), $3.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-207 | CIG | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Cemig (Brazil), $3.7B (Webull 2026-12-22) | 2026-12-22 |

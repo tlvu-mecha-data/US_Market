@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Debt and cash from the Sep 2026 balance
+# sheet in Argentine pesos converted at ~1,550 per USD (2025 average implied by the USD and ARS reports); treat as approximate.
+# OE basis: [Inference] 2025 operating profit $407m + about half of $81m other charges = ~450 x (1-0.30 tax) = ~315 - partners'
+# share ~10 - required airport investment above amortisation ~50 = ~255.
+ticker: CAAP
+name: Corporacion America Airports S.A.
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2023-2025 (USD and ARS), Sep 2026 balance sheet (ARS), Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Runs ~50 airports, mostly Argentina (Aeropuertos
+  Argentina 2000, concession to 2038) plus Italy, Armenia, Uruguay, Brazil and Ecuador [Reference]. Argentine peso and inflation
+  accounting make figures hard to compare [Inference]. 2024 profit lifted by a ~$265m financial gain [Fact].
+market:
+  price: 24.69
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 163.2
+balance_sheet:
+  short_term_debt: 91
+  long_term_debt: 389
+  lease_liabilities: 0
+  cash: 139
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 1
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: 1400, net_income: 240, dividends: 0, buybacks_net: 0, equity_end: 1100, d_and_a: 100, capex: 200, sbc: 0}
+- {year: 2024, revenue: 1843, net_income: 283, dividends: 0, buybacks_net: 0, equity_end: 1300, d_and_a: 100, capex: 200, sbc: 0}
+- {year: 2025, revenue: 1962, net_income: 248, dividends: 0, buybacks_net: 0, equity_end: 1400, d_and_a: 110, capex: 220, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 255
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

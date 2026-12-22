@@ -8355,3 +8355,6 @@ Alamos Gold (Canada; mines in Canada and Mexico). Too hard like the other gold m
 
 ## 2026-12-22 — BEP — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Brookfield Renewable Partners (LP units; BEPC is the corporate twin). Too hard like the other Brookfield entities: layered structure with partners owning most of each asset (minority interests took $749M of 2025 profit), Brookfield fees, net loss to unitholders every year 2020-25 (-$184M to -$71M) while distributions paid ~$1.3-2.1 a unit, funded by asset sales and new capital (Webull). Price $36.29 (Dec 21 close), ~$11.2B (BEP units).
+## 2026-12-22 — CAAP — Watch $13.57 vs $24.69; ~17x owner earnings; ~6%/yr; mostly Argentina
+- Biggest risk: Argentina's economy, currency and rules
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).
