@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] 2025 operating profit 614 + ~131 equity income from pipeline joint ventures (netted inside Webull's
+# non-operating line: -21 net = ~-152 interest paid + ~131) = ~745 x (1-0.23) = ~574; maintenance capex = depreciation (capex 426
+# includes growth projects). TTM EPS $4.59 vs $4.30 -> normal year 600.
+ticker: DTM
+name: DT Midstream, Inc.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Natural gas pipelines, storage and gathering (Haynesville, Marcellus/
+  Utica, Midwest); spun off from DTE Energy in 2021; bought three ONEOK pipelines in 2024 [Reference]. Q3 2026 debt 3,277, cash
+  231, JV stakes 1,220 (their income is in owner earnings, so not added again), minority 140.
+market:
+  price: 124.10
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 102.2
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3277
+  lease_liabilities: 0
+  cash: 231
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 140
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 754, net_income: 312, dividends: 0, buybacks_net: -252, equity_end: 4074, d_and_a: 152, capex: 518, sbc: 0}
+- {year: 2021, revenue: 840, net_income: 307, dividends: 559, buybacks_net: 0, equity_end: 3879, d_and_a: 166, capex: 140, sbc: 0}
+- {year: 2022, revenue: 920, net_income: 370, dividends: 244, buybacks_net: 3, equity_end: 4025, d_and_a: 170, capex: 338, sbc: 0}
+- {year: 2023, revenue: 922, net_income: 384, dividends: 263, buybacks_net: 0, equity_end: 4162, d_and_a: 182, capex: 772, sbc: 0}
+- {year: 2024, revenue: 981, net_income: 354, dividends: 280, buybacks_net: -406, equity_end: 4494, d_and_a: 209, capex: 350, sbc: 0}
+- {year: 2025, revenue: 1243, net_income: 441, dividends: 324, buybacks_net: 0, equity_end: 4775, d_and_a: 258, capex: 426, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 600
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

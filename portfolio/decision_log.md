@@ -3552,3 +3552,10 @@ Format:
 - Thesis: 661M users with shopping intent; $1.26B free cash flow, but ~$1.0B a year of stock pay leaves ~$300M for owners.
 - Biggest risk: stock pay; slowing growth (18% -> 12%); debt-funded buyback.
 - Write-up: industries/internet_platforms/PINS/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — DTM (DT Midstream) — Watch at $26.02 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $26.02 (20%-a-year price; intrinsic $56.63). Price $124.10 (2026-12-19); negative expected return.
+- Why: fee-based gas pipelines (spun off from DTE 2021); steady profit but ROE ~9%, 20c fails (12.5c), growth funded by capex,
+  new shares (2024) and debt ($3.3B); ~27x owner earnings.
+- Method: EV/owner earnings ~$600M incl. JV income; EV $16.0B = 26.6x; growth 5%, exit 14x, MOS 30%. Webull FY2020-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).
