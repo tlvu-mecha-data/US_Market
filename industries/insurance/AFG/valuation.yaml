@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AFG
+name: American Financial Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $12.28 (P/E 11.8), book $57.12/share (P/B 2.54x). ROE on start-of-year book 2022-25: 17.8-22.2%; 2021 boosted by the gain on selling the annuity business. Pays out most profit as regular
+  plus special dividends; normal ROE 17%.'
+market:
+  price: 145.09
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 83.8
+history:
+- year: 2016
+  revenue: null
+  net_income: 7.33
+  dividends: 1.21
+  buybacks_net: null
+  equity_end: 56.55
+- year: 2017
+  revenue: null
+  net_income: 5.56
+  dividends: 3.38
+  buybacks_net: null
+  equity_end: 60.38
+- year: 2018
+  revenue: null
+  net_income: 5.85
+  dividends: 3.95
+  buybacks_net: null
+  equity_end: 55.66
+- year: 2019
+  revenue: null
+  net_income: 9.86
+  dividends: 5.0
+  buybacks_net: null
+  equity_end: 69.42
+- year: 2020
+  revenue: null
+  net_income: 8.21
+  dividends: 3.8
+  buybacks_net: null
+  equity_end: 78.63
+- year: 2021
+  revenue: null
+  net_income: 23.31
+  dividends: 16.0
+  buybacks_net: null
+  equity_end: 59.02
+- year: 2022
+  revenue: null
+  net_income: 10.53
+  dividends: 14.52
+  buybacks_net: null
+  equity_end: 47.56
+- year: 2023
+  revenue: null
+  net_income: 10.05
+  dividends: 6.66
+  buybacks_net: null
+  equity_end: 50.91
+- year: 2024
+  revenue: null
+  net_income: 10.57
+  dividends: 6.96
+  buybacks_net: null
+  equity_end: 53.18
+- year: 2025
+  revenue: null
+  net_income: 10.08
+  dividends: 5.2
+  buybacks_net: null
+  equity_end: 57.78
+financial:
+  bvps: 57.12
+  sustainable_roe: 0.17
+  retention: 0.35
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

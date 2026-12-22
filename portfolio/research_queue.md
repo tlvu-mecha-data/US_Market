@@ -871,8 +871,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-10 | ~~EQH~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (negative book, GAAP profit swings with annuity hedges) | 2026-12-22 |
 | FM-11 | ~~RNR~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $226.49 (~11.7%/yr at $320.48) | 2026-12-22 |
 | FM-12 | ~~PNFP~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $71.54 (~15.5%/yr at $85.13) | 2026-12-22 |
-| FM-13 | AFG | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): American Financial Group, specialty P&C, 12.0B | 2026-12-22 |
-| FM-14 | AMH | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): American Homes 4 Rent, single-family rental REIT, 11.8B | 2026-12-22 |
+| FM-13 | ~~AFG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $85.68 (~8.4%/yr at $145.09) | 2026-12-22 |
+| FM-14 | AMH | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): American Homes 4 Rent, single-family rental REIT, 11.8B | 2026-12-22 |
 | FM-15 | RYAN | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Ryan Specialty, wholesale insurance broker, 11.6B | 2026-12-22 |
 | FM-16 | UNM | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Unum, disability/group benefits insurer, 11.6B | 2026-12-22 |
 | FM-17 | FNF | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Fidelity National Financial, title insurer + F&G annuities, 11.4B | 2026-12-22 |

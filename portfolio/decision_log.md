@@ -3731,3 +3731,8 @@ Format:
   EV ~$19.7B = ~14x. Growth 2%, 95% paid out, exit 11x, MOS 30% → intrinsic $78.47, buy price $51.09, ~5%/yr expected.
 - Debt-light, pays out ~everything (shares 281M → 209M), but revenue $51.8B (FY2021) → $41.7B (FY2025), op. margin 3–5%; 20c fails (~7c).
 - Review on: Q4 FY2026 results (Mar 2027). Research: `industries/retail/BBY/`.
+
+## 2026-12-22 — AFG (American Financial Group) — Watch, buy price $85.68 (Duet)
+- Price $145.09 (Webull close 2026-12-19), TTM EPS $12.28 (11.8x), book $57.12/share (2.54x). Expected ~8.4%/yr.
+- ROE on start-of-year book 18-22% 2022-25; pays most profit out as specials (20c test not meaningful). Sustainable ROE 17%.
+- Main risk: casualty reserve inflation and softening prices. Write-up: industries/insurance/AFG/.
