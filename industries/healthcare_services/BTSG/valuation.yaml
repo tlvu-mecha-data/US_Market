@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BTSG"
+name: "BrightSpring Health Services, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # specialty and infusion pharmacy plus home health, hospice and care for people with disabilities;
+                           # most revenue from Medicaid, Medicare and drug margins; KKR-controlled, IPO 2024 [Reference]
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026 and annual cash flows 2023-2025 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Losses 2023-2024; profitable from 2025. Diluted shares 220m include convertible units (TEUs); basic 199m. 2026 'extra items' include a ~$74m gain from discontinued operations (business sale, TODO). Debt $2.20B."
+
+market:
+  price: 69.55             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 220.2  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 41
+  long_term_debt: 2158
+  lease_liabilities: 0
+  cash: 718
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 9
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: , net_income: -157, dividends: 0, buybacks_net: 11, equity_end: , d_and_a: 202, capex: 74, sbc: , interest_expense: 304, other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: -21, dividends: 0, buybacks_net: -1045, equity_end: , d_and_a: 204, capex: 81, sbc: , interest_expense: 211, other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 189, dividends: 0, buybacks_net: 43, equity_end: , d_and_a: 164, capex: 95, sbc: , interest_expense: 184, other_adjustments: 0}
+  # net income from cash flow statement; 2024 IPO raised ~$1.0B used to repay debt; interest_expense = interest paid; TODO revenue
+
+assumptions:
+  normalized_owner_earnings: 435   # UNLEVERED [Inference]. TTM operating income $520m x (1 - 24%) = ~$395m + D&A ~$140m - capex ~$100m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.12                 # [Inference] specialty pharmacy (cancer drugs) growth; revenue +19% Q3 2026 vs Q4 2025 run-rate
+  growth_6_10: 0.06
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

@@ -4653,3 +4653,6 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 ## 2026-12-22 — JBL — Watch, buy price $90.60
 - Biggest risk: AI build orders fall; thin margins
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — BTSG (BrightSpring) — Watch, buy price $14.94 (Duet)
+- Price $69.55 (close 2026-12-21). Unlevered owner earnings ~$435m [Inference], EV/OE ~39x. Intrinsic ~$35.57. Expected ~−6%/yr. High risk, 35% MOS.
+- Main risk: government payment rates and drug pricing rules; profitable only since 2025.
