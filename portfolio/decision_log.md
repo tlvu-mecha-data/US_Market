@@ -6592,3 +6592,10 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 
 ## 2026-12-22 — DKNG (DraftKings): Too hard
 - Losses 2022-24, break-even 2025, $515M net loss in 9M 2026 ($493M op. loss in Q3); debt $2.19B vs $0.18B equity; profit set by state taxes. Price $17.41, no reference value. Duet consumer discretionary lane (row 91q).
+
+## 2026-12-22 — TRI (Thomson Reuters Corporation) — Watch at $61.09 (Duet)
+
+- Decision: Watch. Buy price $61.09. Price $100.82; ~10.3/yr expected.
+- Why: Great subscription business at ~23x free cash flow; ~10% a year.
+- Method: EV / owner earnings (FCF)
+- Review on: next annual results (early 2027).

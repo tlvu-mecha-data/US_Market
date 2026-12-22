@@ -1,0 +1,89 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Fact, Webull] FY2025 operating cash flow $2,651M less capex $634M = FCF $2,017M (2024 $1,850M, 2023 $1,797M). [Inference] Owner earnings $1,950M after stock pay (TODO: SBC amount from 40-F).
+ticker: TRI
+name: Thomson Reuters Corporation
+industry: financial_data_exchanges
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual income statement and cash flow FY2020-25, Q3 2026 balance sheet, Dec 22 snapshot
+notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Legal (Westlaw, Practical Law), Tax & Accounting, Corporates, Reuters News; ~80% recurring subscription revenue [Reference]. Net income 2021-24
+  includes large gains on selling LSEG shares (2021 $5.7B net income), so FCF is used for owner earnings. Woodbridge (Thomson family) owns about 70% [Reference].
+market:
+  price: 100.82
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 450
+balance_sheet:
+  short_term_debt: 628
+  long_term_debt: 3412
+  lease_liabilities: 0
+  cash: 1400
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 643
+history:
+- year: 2020
+  revenue: 5984.0
+  net_income: 1120.0
+  d_and_a: 792.0
+  capex: 504.0
+  dividends: 732.0
+  buybacks_net: 200.0
+- year: 2021
+  revenue: 6348.0
+  net_income: 5687.0
+  d_and_a: 770.0
+  capex: 487.0
+  dividends: 775.0
+  buybacks_net: 1400.0
+- year: 2022
+  revenue: 6627.0
+  net_income: 1335.0
+  d_and_a: 724.0
+  capex: 595.0
+  dividends: 837.0
+  buybacks_net: 1282.0
+- year: 2023
+  revenue: 6794.0
+  net_income: 2690.0
+  d_and_a: 725.0
+  capex: 544.0
+  dividends: 892.0
+  buybacks_net: 3124.0
+- year: 2024
+  revenue: 7258.0
+  net_income: 2205.0
+  d_and_a: 822.0
+  capex: 607.0
+  dividends: 949.0
+  buybacks_net: 639.0
+- year: 2025
+  revenue: 7476.0
+  net_income: 1498.0
+  d_and_a: 930.0
+  capex: 634.0
+  dividends: 1039.0
+  buybacks_net: 1000.0
+assumptions:
+  normalized_owner_earnings: 1950
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 24
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
