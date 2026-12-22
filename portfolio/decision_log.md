@@ -5266,3 +5266,5 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 - Price $48.07 (Webull 2026-12-22). Owner earnings ~$190M unlevered [Inference]; EV ~$3.2B = ~17x. Growth 3%/3%, exit 12x, MOS 30%: intrinsic $35, ~3%/yr expected.
 - Main risk: flat revenue with ~$1.0B debt used for buybacks; 2020 breach fallout.
 - Write-up: `industries/software/BLKB/`.
+## 2026-12-22 — ANIP (ANI Pharmaceuticals) — Watch at $52.83 (Duet mid/small lane)
+- Price $76.60 (close 2026-12-21); ~12%/yr on our numbers. Cortrophin Gel drives profit; EV ~11x owner earnings ~$170m; debt $607m, cash $436m. Main risk: one drug's pricing.

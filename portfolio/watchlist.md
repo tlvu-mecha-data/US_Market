@@ -96,6 +96,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [URBN](../industries/retail/URBN/research.md) | retail | neutral | $68.06 | 2026-12-21 | $84.69 | **$47.31** | 43.9% above | 9.2% | 16.8% | 51.6% | EV/OE 11.7x | 2026-12-22 |
 |  | [PGR](../industries/insurance/PGR/research.md) | insurance | neutral | $225.81 | 2026-12-17 | $223.31 | **$156.31** | 44.5% above | 11.4% | 26.8% | 35.6% | P/B 3.79x | 2026-12-18 |
 |  | [PNC](../industries/banks/PNC/research.md) | banks | neutral | $199.09 | 2026-12-18 | $198.37 | **$137.62** | 44.7% above | 10.5% | 10.9% | 29.6% | P/B 1.27x | 2026-12-19 |
+|  | [ANIP](../industries/pharma_biotech/ANIP/research.md) | pharma_biotech | neutral | $76.60 | 2026-12-21 | $135.58 | **$52.83** | 45.0% above | 12.3% | — | — | EV/OE 11.6x | 2026-12-22 |
 |  | [PATH](../industries/software/PATH/research.md) | software | neutral | $8.98 | 2026-12-22 | $8.82 | **$6.18** | 45.4% above | 10.3% | — | — | EV/OE 21.3x | 2026-12-22 |
 |  | [BAC](../industries/banks/BAC/research.md) | banks | neutral | $46.56 | 2026-12-18 | $46.88 | **$31.93** | 45.8% above | 10.2% | 10.2% | 13.2% | P/B 1.09x | 2026-12-19 |
 |  | [HIG](../industries/insurance/HIG/research.md) | insurance | neutral | $125.59 | 2026-12-22 | $154.80 | **$86.01** | 46.0% above | 10.1% | 17.0% | 23.3% | P/B 1.79x | 2026-12-22 |

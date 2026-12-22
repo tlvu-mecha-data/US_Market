@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ANIP"
+name: "ANI Pharmaceuticals, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Rare-disease brands led by Cortrophin Gel, eye drugs from the 2024 Alimera deal, and generics. Revenue $208m (2020) to $883m (2025), ~$1.04B TTM; losses until 2023. TTM operating income $166m after ~$82m of depreciation and amortization. Owner earnings ~$170m = operating income plus ~$70m amortization of bought drug rights, after 24% tax, less ~$8m preferred and partner payouts [Inference]. Debt $607m (mostly convertible notes), cash $436m. Shares: Webull total 22.7m used to allow for dilution."
+
+market:
+  price: 76.60             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 22.7   # Webull total shares (Q3 2026 diluted average 21.7m)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 23
+  long_term_debt: 584
+  lease_liabilities: 0
+  cash: 436
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 208, net_income: -23, dividends: 0, buybacks_net: , equity_end: , d_and_a: 45, capex: , sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2021, revenue: 216, net_income: -43, dividends: 0, buybacks_net: , equity_end: , d_and_a: 47, capex: , sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2022, revenue: 316, net_income: -48, dividends: 0, buybacks_net: , equity_end: , d_and_a: 57, capex: , sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2023, revenue: 487, net_income: 19, dividends: 0, buybacks_net: , equity_end: , d_and_a: 60, capex: , sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2024, revenue: 614, net_income: -19, dividends: 0, buybacks_net: , equity_end: , d_and_a: 68, capex: , sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 883, net_income: 78, dividends: 0, buybacks_net: , equity_end: , d_and_a: 91, capex: , sbc: , interest_expense: 17, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 170
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.10
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
