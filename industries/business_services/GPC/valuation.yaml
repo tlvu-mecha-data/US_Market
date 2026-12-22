@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GPC"
+name: "Genuine Parts Company"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # NAPA auto parts + Motion industrial distribution, 70 years of dividend raises, but margins falling, debt rising, split in Q1 2027; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026; Q3 2026 results, FY2026 outlook and separation plan from GPC's 8-K ex. 99.1 (20 Oct 2026, sec.gov). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: sales $6.5B (+4.2%, comps +2.9%), EPS $1.62 (adj. $2.07); segment EBITDA margins: NA automotive 7.6% (-40 bps), international automotive 9.0%, industrial (Motion) 13.2% (+60 bps); restructuring $64.5M + separation $21.2M in the quarter. FY2026 outlook: sales +3-5.5%, adj. EPS $7.50-7.75, GAAP EPS $5.60-5.85, op. cash flow $1.0-1.2B, FCF $550-700M. Separation into GPC (automotive) and Motion (industrial), announced 17 Feb 2026, launch planned Q1 2027. Debt $5.11B, cash $0.76B (30 Sep 2026). 2025 GAAP EPS $0.47 after ~$1.0B of charges (Q4 2025 -$609M)."
+
+market:
+  price: 116.81            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 138.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 638
+  long_term_debt: 4472
+  lease_liabilities: 0     # TODO: operating leases (~$1.5B+) from the 10-Q
+  cash: 763
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 10
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 17522, net_income: 621, dividends: 447, buybacks_net: , equity_end: , d_and_a: 257, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 16537, net_income: -29, dividends: 457, buybacks_net: , equity_end: , d_and_a: 273, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 18871, net_income: 899, dividends: 470, buybacks_net: , equity_end: , d_and_a: 291, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 22096, net_income: 1183, dividends: 510, buybacks_net: , equity_end: , d_and_a: 348, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 23091, net_income: 1317, dividends: 536, buybacks_net: , equity_end: , d_and_a: 351, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 23487, net_income: 904, dividends: 559, buybacks_net: , equity_end: , d_and_a: 408, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 24300, net_income: 66, dividends: 574, buybacks_net: , equity_end: , d_and_a: 538, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+# dividends above = Webull DPS x diluted shares [Inference]
+
+assumptions:
+  normalized_owner_earnings: 1000  # UNLEVERED. 2026 adj. EPS ~$7.6 (adj. net income ~$1.05B) vs GAAP ~$5.7 ($0.79B); restructuring has
+                                   # recurred since 2024, so we take ~$7.0/share (~$0.97B) + after-tax interest ~$0.14B = ~$1.1B, then
+                                   # trim to ~$1.0B because FCF ($550-700M guide) has lagged earnings (capex and inventory). [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Inference] sales +3-5%, some margin recovery from cost cuts
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # [Fact-based] dividend $4.25/share (~$590M) plus small buybacks
+  holding_years: 5
+  exit_ev_oe: 14                   # [Inference] distributors 13-18x; below today's ~20x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

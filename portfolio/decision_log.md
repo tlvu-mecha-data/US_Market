@@ -3375,3 +3375,11 @@ Format:
   transaction fees, $8.1B debt and deal goodwill; 24x EV/OE.
 - Method: EV/owner earnings ~$2.0B before interest, growth 9%/6%, exit 18x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — GPC (Genuine Parts) — Watch at $37.21 (Duet)
+
+- Price $116.81 (Webull close 2026-12-21). Owner earnings ~$1.0B unlevered (normal EPS ~$7.0 between GAAP ~$5.7 and adj. ~$7.6, weak
+  cash conversion); EV $20.5B = ~20x. Growth 4%, 80% paid out, exit 14x, MOS 30% → intrinsic $71.80, buy price $37.21, ~1%/yr expected.
+- NA automotive margins falling (EBITDA 7.6%), ~$1.0B of charges in 2025 (GAAP EPS $0.47), debt $3.5B → $5.1B in 2026, FCF guide only
+  $550–700M. 20c fails (~7c per share). Splits into GPC (auto) and Motion (industrial) in Q1 2027: restudy both after.
+- Research: `industries/business_services/GPC/`.
