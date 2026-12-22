@@ -467,6 +467,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TPR](../industries/apparel_luxury/TPR/research.md) | apparel_luxury | neutral | $121.13 | 2026-12-18 | $92.42 | **$55.48** | 118.3% above | 2.8% | 57.5% | — | EV/OE 22.4x | 2026-12-21 |
 |  | [BSX](../industries/medical_devices/BSX/research.md) | medical_devices | tailwind | $45.34 | 2026-12-17 | $43.25 | **$20.76** | 118.5% above | 5.2% | 8.4% | — | EV/OE 18.3x | 2026-12-18 |
 |  | [PAYC](../industries/software/PAYC/research.md) | software | tailwind | $238.79 | 2026-12-17 | $167.55 | **$109.30** | 118.5% above | 0.8% | 31.5% | 40.9% | EV/OE 28.3x | 2026-12-18 |
+|  | [NPO](../industries/industrial_machinery/NPO/research.md) | industrial_machinery | tailwind | $271.73 | 2026-12-19 | $184.36 | **$124.29** | 118.6% above | 3.0% | 2.3% | -25.0% | EV/OE 28.0x | 2026-12-22 |
 |  | [AMAT](../industries/semiconductors/AMAT/research.md) | semiconductors | tailwind | $326.57 | 2026-12-17 | $252.14 | **$149.34** | 118.7% above | 1.3% | 47.9% | 49.3% | EV/OE 30.7x | 2026-12-18 |
 |  | [LOW](../industries/retail/LOW/research.md) | retail | neutral | $215.68 | 2026-12-21 | $160.52 | **$98.49** | 119.0% above | 6.0% | — | — | EV/OE 19.9x | 2026-12-22 |
 |  | [WMK](../industries/retail/WMK/research.md) | retail | neutral | $70.82 | 2026-12-21 | $54.60 | **$32.31** | 119.2% above | -2.8% | — | -6.7% | EV/OE 19.6x | 2026-12-22 |
