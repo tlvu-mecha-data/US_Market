@@ -4471,3 +4471,9 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 - Method: EV/owner earnings ~$240M unlevered; EV $5.5B = 23x; growth 10%/7%/3%, exit 16x, MOS 30%.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — GEHC (GE HealthCare) — Watch at $36.03 (Duet)
+- Decision: Watch. Buy price $36.03 vs $77.82 (Dec 21 close); ~6.3% a year at today's price; intrinsic ~$77.60.
+- Why: steady imaging leader with $23.7B backlog, but free cash flow lags profit; fails 20c (3c, short record since 2023 spin).
+- Method: unlevered owner earnings ~$2.35B, EV/OE 18.6x, growth 7%/5%, exit 16x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
