@@ -32,3 +32,7 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 
 ## Verdict
 **Watch at $18.49.** A great brand at a fair price; about 31% above our buy price.
+
+## Filing check (2026-12-22)
+- [Fact] FY2026 results (6-K exhibit 99.1, Dec 2026, IFRS, EUR): revenue EUR2,350M (+12%), operating profit EUR573M, net finance cost EUR108M, net profit EUR327M, D&A EUR134M, capex ~EUR113M, operating cash flow EUR427M, cash EUR312M, loans EUR1,619M plus leases EUR277M (EUR1,896M, as used at 1.17), 165M shares at year end after buying back 19M for EUR661M (166M used); FY2027 guide: constant-currency growth 5-6%, adjusted EBITDA at least EUR790M, buybacks up to US$200M. Stock pay not shown in the release; it is inside IFRS profit.
+- Starting figure: net income plus after-tax interest (finance cost is mostly interest on debt, so no interest income on cash is double counted); cross-check from operating profit EUR573M x 0.70 + D&A - capex = ~EUR422M vs EUR411M used. **Buy price holds at $18.49.**
