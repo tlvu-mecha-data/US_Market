@@ -1370,7 +1370,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M115 | ~~BAND~~ | software | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: GAAP operating profit about zero TTM (-$3.9M, $2.7M, $0.6M, $2.6M in Q4 2025-Q3 2026 on ~$870M revenue, and helped by gains in 'unusual' items). Debt $311M vs cash $176M; diluted shares jumped 32M to 40M in Q3. No owner earnings to value. Stays Too hard. | 2026-12-22 |
 | M116 | ~~CXM~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M117 | ~~SBGI~~ | media_entertainment | see industry | Duet | done | Too hard: leverage | 2026-12-22 |
-| M118 | ~~GDYN~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M118 | ~~GDYN~~ | software | see industry | Duet | done | Second look 2026-12-22: Watch, buy $7.50 vs $15.65 (~-1%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M119 | ~~CRSR~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M120 | ~~CMPR~~ | media_entertainment | see industry | Duet | done | Watch, buy $17.65 (margin-of-safety price; debt makes the 20% formula negative) vs $51.71 (~-1.4%/yr) | 2026-12-22 |
 | M121 | ~~VYX~~ | tech_hardware | see industry | Duet | done | Too hard: changing shape Second look 2026-12-22: operating profit only ~$54M TTM (Q4 2025-Q3 2026: $17M, -$19M, $14M, $42M) on falling revenue ($720M -> $539M a quarter); cash from operations -$132M (2024) and -$210M (2025, incl. $316M of tax on the digital-banking sale); $1.10B debt plus $207M preferred. No reliable owner earnings yet; stays Too hard. | 2026-12-22 |
