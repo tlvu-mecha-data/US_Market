@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Valued like OGE (type financial, P/B-ROE, two-stage EPS): growth is funded with new debt and shares, so EV / owner earnings misleads.
+# History: Webull net income; equity approximate before 2026.
+ticker: POR
+name: Portland General Electric Company
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated electric utility for Portland and northwest Oregon [Reference].
+  Shares grew from ~90M (2022) to ~119M to fund building; Oregon wildfire lawsuits are a risk [Reference]. Q3 2026 debt 5,290,
+  equity 4,332, 118.9M shares.
+market:
+  price: 43.66
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 118.7
+balance_sheet:
+  short_term_debt: 27
+  long_term_debt: 5263
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: null, net_income: 155, dividends: 142, buybacks_net: 0, equity_end: 2450, d_and_a: null, capex: null, sbc: 0}
+- {year: 2021, revenue: null, net_income: 244, dividends: 152, buybacks_net: 0, equity_end: 2550, d_and_a: null, capex: null, sbc: 0}
+- {year: 2022, revenue: null, net_income: 233, dividends: 160, buybacks_net: 0, equity_end: 2650, d_and_a: null, capex: null, sbc: 0}
+- {year: 2023, revenue: null, net_income: 228, dividends: 185, buybacks_net: 0, equity_end: 3300, d_and_a: null, capex: null, sbc: 0}
+- {year: 2024, revenue: null, net_income: 313, dividends: 206, buybacks_net: 0, equity_end: 3700, d_and_a: null, capex: null, sbc: 0}
+- {year: 2025, revenue: null, net_income: 306, dividends: 230, buybacks_net: 0, equity_end: 4050, d_and_a: null, capex: null, sbc: 0}
+financial:
+  bvps: 36.43               # [Fact] equity $4,332m at 30 Sep 2026 / 118.9m shares (Webull)
+  sustainable_roe: 0.08     # [Inference] ROE on start-of-year equity ~7.5-8.5% in 2023-25; allowed ~9.5% [Reference]
+  retention: 0.25           # [Fact] dividend $2.205 a year vs normal EPS ~$2.90
+  eps_normalized: 2.90      # [Inference] 2025 EPS $2.76 ($3.09 before one-offs); TTM $2.34 hurt by a weak Q4 2025 and Q1 2026
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.25             # [Inference] ~15x year-5 EPS at ~8% ROE; trades at ~1.2x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated electric), wildfire suits noted

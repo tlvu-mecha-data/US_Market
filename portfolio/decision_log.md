@@ -5874,3 +5874,9 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 - Price $15.03 (Webull close 2026-12-19), TTM EPS $1.69 (8.9x), book $19.42/share (0.77x), 3.2% yield. Expected ~14.5%/yr.
 - ROE ~8-9% on goodwill-heavy book; 20c test borderline pass (~20c). Near its 52-week low.
 - Main risk: commercial real estate loans and more share-issuing acquisitions. Write-up: industries/banks/FNB/.
+## 2026-12-22 — POR (Portland General Electric) — Watch at $19.18 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $19.18 (intrinsic $25.58 less 25%). Price $43.66 (2026-12-19); ~7.8%/yr expected.
+- Why: Oregon electric utility, data-centre demand; ROE ~8%, EPS flat since 2021 as new shares fund capex; wildfire suit risk.
+- Method: P/B-ROE (type financial): ROE 8%, EPS $2.90, growth 5%/4%, exit 1.25x book, MOS 25%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
