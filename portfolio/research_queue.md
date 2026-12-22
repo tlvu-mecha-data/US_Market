@@ -839,7 +839,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T103 | ~~GSAT~~ | telecom_cable | see industry | Duet | done | Satellite operator tied to Apple; losses |  |
 | T104 | ~~PCOR~~ | software | see industry | Duet | done | Construction software; losses, stock pay |  |
 | T105 | ~~GRAB~~ | internet_platforms | see industry | Duet | done | SE Asia super app; just profitable |  |
-| T106 | ~~TIMB~~ | telecom_cable | see industry | Duet | done | Brazil #3 mobile; profit rising; high payout Annual-report check 12-22: buy $16.09 held. |  |
+| T106 | ~~TIMB~~ | telecom_cable | see industry | Duet | done | Brazil #3 mobile; profit rising; high payout Annual-report check 12-22: buy $15.95 stands (479M ADS confirmed). |  |
 | T107 | ~~GTLB~~ | software | see industry | Duet | done | DevOps software; losses, stock pay |  |
 | T108 | ~~VSAT~~ | telecom_cable | see industry | Duet | done | Satellite broadband + defense; losses, debt |  |
 | T109 | ~~KT~~ | telecom_cable | see industry | Duet | done | Korea #2 telecom; steady, low returns |  |
