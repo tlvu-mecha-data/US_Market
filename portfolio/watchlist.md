@@ -265,6 +265,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IRMD](../industries/medical_devices/IRMD/research.md) | medical_devices | tailwind | $87.67 | 2026-12-17 | $54.15 | **$37.90** | 131.3% above | 0.9% | 21.8% | 91.0% | EV/OE 46.4x | 2026-12-18 |
 |  | [AON](../industries/insurance/AON/research.md) | insurance | neutral | $319.74 | 2026-12-22 | $212.34 | **$138.17** | 131.4% above | 7.1% | — | — | EV/OE 24.4x | 2026-12-22 |
 |  | [VIK](../industries/restaurants_leisure/VIK/research.md) | restaurants_leisure | neutral | $96.44 | 2026-12-21 | $79.31 | **$41.58** | 131.9% above | 3.2% | — | — | EV/OE 29.0x | 2026-12-21 |
+|  | [NVT](../industries/electrical_equipment/NVT/research.md) | electrical_equipment | tailwind | $121.46 | 2026-12-19 | $77.45 | **$52.31** | 132.2% above | 1.9% | 12.0% | — | EV/OE 31.7x | 2026-12-22 |
 |  | [VYLR](../industries/materials/VYLR/research.md) | materials | neutral | $68.18 | 2026-12-21 | $41.94 | **$29.36** | 132.2% above | 3.8% | 4.6% | -5.5% | EV/OE 28.9x | 2026-12-21 |
 |  | [IRM](../industries/real_estate/IRM/research.md) | real_estate | neutral | $112.17 | 2026-12-22 | $108.84 | **$48.30** | 132.2% above | 8.8% | — | — | EV/OE 22.1x | 2026-12-22 |
 |  | [KLAC](../industries/semiconductors/KLAC/research.md) | semiconductors | tailwind | $147.23 | 2026-12-18 | $99.26 | **$63.28** | 132.7% above | 0.3% | 131.7% | 109.3% | EV/OE 39.3x | 2026-12-18 |
