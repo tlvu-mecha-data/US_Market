@@ -1252,8 +1252,8 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-11 | ~~MFG~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.00 (intrinsic $6.10; price $9.255, 1.56x book, ~0%/yr). Weakest megabank | 2026-12-22 |
 | 83-12 | ~~BMO~~ | banks | neutral | Duet | done | Large Canadian bank. | 2026-12-22 |
 | 83-13 | ~~BNS~~ | banks | neutral | Duet | done | Large Canadian bank. | 2026-12-22 |
-| 83-14 | CM | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: CIBC (Canada), $93B | 2026-12-22 |
-| 83-15 | ING | banks | neutral | Duet | open | Large US-listed, no deep dive yet: ING Groep (Netherlands, ADR), $82B | 2026-12-22 |
+| 83-14 | ~~CM~~ | banks | neutral | Duet | done | Large Canadian bank. | 2026-12-22 |
+| 83-15 | ING | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: ING Groep (Netherlands, ADR), $82B | 2026-12-22 |
 | 83-16 | BAM | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Brookfield Asset Management, $82B | 2026-12-22 |
 | 83-17 | BCS | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Barclays (UK, ADR), $69B | 2026-12-22 |
 | 83-18 | LYG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Lloyds Banking Group (UK, ADR), $67B | 2026-12-22 |

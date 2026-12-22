@@ -6341,3 +6341,10 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $23.92 (Webull close 2026-12-19), 4.6% yield. EV ~$7.6bn is ~17x owner earnings (~$440m before interest, inferred). Expected ~4.5%/yr.
 - Sun Belt open-air shopping centers; selling weaker centers and buying back stock.
 - Main risk: big-box tenant bankruptcies and slow growth. Write-up: industries/real_estate/KRG/.
+
+## 2026-12-22 — CM (Canadian Imperial Bank of Commerce) — Watch at $60.07 (Duet)
+
+- Decision: Watch. Buy price $60.07. Price $103.68; ~6.6/yr expected.
+- Why: ROE ~13%, 1.9x book.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
