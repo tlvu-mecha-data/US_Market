@@ -9736,3 +9736,129 @@ SOWG (Sow Good Inc.). Too hard: No revenue in 2024-25; losses; negative book val
 
 ## 2026-12-22 — HAIN — Too hard (Duet, loss-making staples pass)
 HAIN (The Hain Celestial Group, Inc.). Too hard: Losses FY2023-26 with $1B of write-downs; all $586M of debt due within a year; shares at $0.13. Not valued. Source: Webull. Details: industries/food_household/HAIN/.
+
+## 2026-12-22 — AAUC — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Allied Gold: African gold mines (Mali, Côte d'Ivoire, Ethiopia); ~$3.0B; reported losses (Webull). Too hard: gold miner, losses, high country risk. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — ASC — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Ardmore Shipping: product and chemical tankers; ~$0.8B. Too hard by the shipping convention. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — ASM — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Avino Silver & Gold, Mexico; ~$0.65B. Too hard by the silver miner rule. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — ASTL — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Algoma Steel, Canada; ~$0.56B; losses, hit by US tariffs. Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — AUGO — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Aura Minerals: gold and copper mines in Brazil, Honduras and Mexico; ~$5.6B (missed in the sixth pass). Too hard by the lane rule for gold miners: profit follows the gold price, mines deplete, and we can't estimate earnings 5-10 years out. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — AZUL — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Azul: Brazilian airline in Chapter 11 restructuring; ~$0.7B. Too hard: bankruptcy, shares at risk. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — BWLP — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+BW LPG: very large gas carrier fleet and LPG trading; ~$3.5B (missed in the sixth pass). Too hard by the shipping convention: charter rates swing hard and the fleet needs constant renewal. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — CMCL — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Caledonia Mining: Zimbabwe gold; ~$0.35B. Too hard by the gold rule and country risk. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — DRD — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+DRDGOLD: South African gold tailings retreatment; ~$1.9B. Too hard by the gold miner rule: profit follows the gold price and the rand. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — DSX — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Diana Shipping: dry bulk ships; ~$0.35B. Too hard by the shipping convention. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — EDN — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Edenor: Buenos Aires power distributor; ~$0.7B. Reported profit comes mostly from inflation and financial gains, not operations: 2025 operating profit ARS 143B vs other gains ARS 434B (Webull). Tariffs are set by the government and have been frozen before. Too hard: profit set by Argentine politics and inflation accounting. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — ESEA — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Euroseas: container ships; ~$0.45B. Too hard by the shipping convention. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — GAU — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Galiano Gold, Ghana; ~$0.5B. Too hard by the gold rule. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — GORO — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Gold Resource; ~$0.5B; losses. Too hard by the gold rule. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — GPRK — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+GeoPark: oil producer in Colombia and Argentina; ~$0.8B. Net income fell from $224M (2022) to $50M (2025) (Webull). In Nov 2026 it entered Venezuela (Bare block, 25-year contract with the state oil company) and issued 42.1M new shares to Grupo Gilinski, which became controlling shareholder; it also issued $550M of new notes (company Q3 2026 results, via Benzinga summary [Reference]). The share count rose from ~52M to ~65M and more. Too hard: Venezuela exposure, a new controlling owner and falling Colombian output make 5-10 year earnings unpredictable. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — GROY — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Gold Royalty; ~$0.6B. Too hard by the gold rule; small royalty income. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — GTE — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Gran Tierra Energy: Colombian and Ecuadorian oil; ~$0.37B; losses. Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — HSHP — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Himalaya Shipping: Newcastlemax dry bulk ships; ~$0.8B. Too hard by the shipping convention. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — IAUX — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+i-80 Gold: Nevada gold projects; ~$0.9B; losses (Webull). Too hard: gold miner, losses. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — ITRG — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Integra Resources: gold developer; ~$0.31B. Too hard by the gold rule. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — JKS — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+JinkoSolar: Chinese solar panel maker; ~$0.37B; losses (Webull). Too hard: losses, panel price war, US trade rules, China. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — KNOP — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+KNOT Offshore Partners: shuttle tankers; ~$0.4B. Too hard by the shipping convention. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — LAR — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Lithium Argentina; ~$0.6B; losses. Too hard: lithium price, losses, Argentina. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — MTA — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Metalla Royalty: precious metals royalties, mostly on mines not yet producing; ~$0.6B. Too hard: gold rule, little revenue. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — MUX — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+McEwen Mining: gold and silver mines; ~$0.6B. Too hard by the gold miner rule; history of losses. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — NEXA — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Nexa Resources: zinc mines and smelters in Peru and Brazil, controlled by Votorantim; ~$1.3B. Net income summed over 2020-2025 was a loss of about $750M (-$559M, +$114M, +$50M, -$292M, -$205M, +$133M; Webull annual statements). A business that loses money across a whole cycle fails the low-cost producer test for cyclicals. Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — NFGC — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+New Found Gold: Newfoundland gold explorer; ~$0.5B; no revenue. Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — NMM — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Navios Maritime Partners: dry bulk, container and tanker ships; ~$2.6B. Too hard by the shipping convention; Navios group related-party dealings add to it. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — NVGS — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Navigator Holdings: small gas carriers and an ethylene export terminal; ~$1.2B. Too hard by the shipping convention. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — OBE — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Obsidian Energy: Alberta oil producer; ~$0.6B. Net income swung from -C$772M (2020) to +C$810M (2022) to -C$203M (2024) and +C$35M (2025), driven by write-downs and their reversals (Webull). Revenue fell from C$779M (2022) to C$568M (2025). Too hard: we can't set a normal level of earnings over the cycle with confidence. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — RNW — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+ReNew Energy Global: Indian wind and solar producer; ~$2.5B. FY2026 (year to Mar 2026) net profit INR 9.8B on equity of INR 112.6B at the start of the year, an ROE of about 9% in rupees; losses in FY2022-23; total debt INR 780B, over 5x equity; interest INR 56B a year took most of operating profit of INR 70B (Webull annual statements). Growth needs constant new borrowing, so owner earnings after growth spending are negative. At ~14x after-tax operating profit the business is worth about the same as its net debt, leaving little for shareholders. Majority holders have tried to take it private before. Too hard: too much debt, low return, can't predict what is left for shareholders. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — SFL — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+SFL Corp: ship and rig leasing; ~$1.8B. Too hard by the shipping convention: charter renewals and rig contracts swing, high debt. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — SGML — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Sigma Lithium, Brazil; ~$0.46B; losses. Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — SHIP — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Seanergy Maritime: Capesize ships; ~$0.36B. Too hard by the shipping convention. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — SID — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Companhia Siderurgica Nacional: Brazilian steel, iron ore and cement; ~$0.7B; losses (Webull). Too hard: losses, high debt, Brazil. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — THM — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+International Tower Hill: undeveloped Alaska gold deposit; ~$0.3B; no revenue. Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — TMC — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+The Metals Company: deep-sea nodule mining plans, no revenue; ~$0.9B. Too hard: no revenue, permits uncertain. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — UROY — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Uranium Royalty: uranium royalties and physical uranium trading; ~$0.9B. Profit jumped from a loss of $4.5M (FY2025) to $40M (FY2026) on revenue that went from $11M to $187M, mostly uranium sales (Webull). Profit depends on uranium prices and trading. Too hard, same as UEC and NXE. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — USAS — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Americas Gold and Silver; ~$0.7B; losses (Webull). Too hard: silver miner, losses. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — VET — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Vermilion Energy: Canadian and European oil and gas producer; ~$1.6B; reported losses (Webull). Too hard: losses, write-downs, profit set by gas prices in Europe. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — VLRS — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Volaris: Mexican low-cost airline; ~$0.95B; reported losses (Webull). Too hard: airline, losses, engine problems grounding planes, peso and fuel exposure. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — VZLA — Too hard (Duet, industrials/materials/energy/utilities lane, seventh pass foreign under $2B)
+Vizsla Silver: silver developer in Mexico, no production; ~$1.15B. Too hard: no revenue. Market value from Webull snapshot, Dec 22, 2026.

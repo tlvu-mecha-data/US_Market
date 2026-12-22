@@ -676,48 +676,48 @@ below are free for whichever worker runs out first (rule 5).
 | IM-218 | ~~SA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue): Seabridge Gold, owner of large undeveloped gold-copper deposits (KSM, BC); no production; ~$2.3B; no deep dive | 2026-12-22 |
 | IM-219 | ~~TGB~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (thin profit, commodity price): Taseko Mines (Gibraltar copper mine in BC, Florence copper in Arizona starting); loss last year, EPS TTM $0.15, ~41x; ~$2.2B; no deep dive | 2026-12-22 |
 | IM-220 | ~~NG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue): NovaGold, half-owner of the undeveloped Donlin gold project in Alaska; losses; ~$2.1B; no deep dive | 2026-12-22 |
-| IM-221 | AUGO | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-222 | BWLP | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-223 | AAUC | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-224 | NMM | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-225 | RNW | utilities | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-226 | DRD | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-227 | SFL | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-228 | VET | energy | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-229 | NEXA | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-230 | NVGS | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-231 | VZLA | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-232 | VLRS | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-233 | TMC | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-234 | IAUX | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-235 | UROY | energy | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-236 | GPRK | energy | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-237 | ASC | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-238 | HSHP | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-239 | AZUL | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-240 | SID | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-241 | USAS | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-242 | EDN | utilities | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-243 | ASM | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-244 | MUX | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-245 | MTA | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-246 | LAR | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-247 | GROY | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-248 | OBE | energy | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-249 | ASTL | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-250 | GORO | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-251 | NFGC | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-252 | GAU | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-253 | SGML | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-254 | ESEA | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-255 | KNOP | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-256 | JKS | electrical_equipment | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-257 | GTE | energy | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-258 | DSX | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-259 | SHIP | transportation | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-260 | CMCL | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-261 | ITRG | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
-| IM-262 | THM | materials | neutral | Duet | to do | Seventh pass: foreign US-listed company worth under $2B (or $2-15B missed in the sixth pass) | 2026-12-22 |
+| IM-221 | ~~AUGO~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner); Aura Minerals: gold and copper mines in Brazil, Honduras and Mexico; no deep dive | 2026-12-22 |
+| IM-222 | ~~BWLP~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); BW LPG: very large gas carrier fleet and LPG trading; no deep dive | 2026-12-22 |
+| IM-223 | ~~AAUC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold, losses); Allied Gold: African gold mines (Mali, Côte d'Ivoire, Ethiopia); no deep dive | 2026-12-22 |
+| IM-224 | ~~NMM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); Navios Maritime Partners: dry bulk, container and tanker ships; no deep dive | 2026-12-22 |
+| IM-225 | ~~RNW~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (debt, low return); ReNew Energy Global: Indian wind and solar producer | 2026-12-22 |
+| IM-226 | ~~DRD~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner); DRDGOLD: South African gold tailings retreatment; no deep dive | 2026-12-22 |
+| IM-227 | ~~SFL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); SFL Corp: ship and rig leasing; no deep dive | 2026-12-22 |
+| IM-228 | ~~VET~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (losses); Vermilion Energy: Canadian and European oil and gas producer; no deep dive | 2026-12-22 |
+| IM-229 | ~~NEXA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (losses over the cycle); Nexa Resources: zinc mines and smelters in Peru and Brazil, controlled by Votorantim; no deep dive | 2026-12-22 |
+| IM-230 | ~~NVGS~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); Navigator Holdings: small gas carriers and an ethylene export terminal; no deep dive | 2026-12-22 |
+| IM-231 | ~~VZLA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); Vizsla Silver: silver developer in Mexico, no production; no deep dive | 2026-12-22 |
+| IM-232 | ~~VLRS~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (airline, losses); Volaris: Mexican low-cost airline; no deep dive | 2026-12-22 |
+| IM-233 | ~~TMC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); The Metals Company: deep-sea nodule mining plans, no revenue; no deep dive | 2026-12-22 |
+| IM-234 | ~~IAUX~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold, losses); i-80 Gold: Nevada gold projects; no deep dive | 2026-12-22 |
+| IM-235 | ~~UROY~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (uranium); Uranium Royalty: uranium royalties and physical uranium trading; no deep dive | 2026-12-22 |
+| IM-236 | ~~GPRK~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (big change in control); GeoPark: oil producer in Colombia and Argentina | 2026-12-22 |
+| IM-237 | ~~ASC~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); Ardmore Shipping: product and chemical tankers; no deep dive | 2026-12-22 |
+| IM-238 | ~~HSHP~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); Himalaya Shipping: Newcastlemax dry bulk ships; no deep dive | 2026-12-22 |
+| IM-239 | ~~AZUL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (bankruptcy); Azul: Brazilian airline in Chapter 11 restructuring; no deep dive | 2026-12-22 |
+| IM-240 | ~~SID~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (losses); Companhia Siderurgica Nacional: Brazilian steel, iron ore and cement; no deep dive | 2026-12-22 |
+| IM-241 | ~~USAS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (silver, losses); Americas Gold and Silver; no deep dive | 2026-12-22 |
+| IM-242 | ~~EDN~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (Argentina); Edenor: Buenos Aires power distributor; no deep dive | 2026-12-22 |
+| IM-243 | ~~ASM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (silver miner); Avino Silver & Gold, Mexico; no deep dive | 2026-12-22 |
+| IM-244 | ~~MUX~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner); McEwen Mining: gold and silver mines; no deep dive | 2026-12-22 |
+| IM-245 | ~~MTA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold royalties); Metalla Royalty: precious metals royalties, mostly on mines not yet producing; no deep dive | 2026-12-22 |
+| IM-246 | ~~LAR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (lithium, losses); Lithium Argentina; no deep dive | 2026-12-22 |
+| IM-247 | ~~GROY~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold royalties); Gold Royalty; no deep dive | 2026-12-22 |
+| IM-248 | ~~OBE~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (profit swings); Obsidian Energy: Alberta oil producer; no deep dive | 2026-12-22 |
+| IM-249 | ~~ASTL~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (losses); Algoma Steel, Canada; no deep dive | 2026-12-22 |
+| IM-250 | ~~GORO~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold, losses); Gold Resource; no deep dive | 2026-12-22 |
+| IM-251 | ~~NFGC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); New Found Gold: Newfoundland gold explorer; no deep dive | 2026-12-22 |
+| IM-252 | ~~GAU~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner); Galiano Gold, Ghana; no deep dive | 2026-12-22 |
+| IM-253 | ~~SGML~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (lithium, losses); Sigma Lithium, Brazil; no deep dive | 2026-12-22 |
+| IM-254 | ~~ESEA~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); Euroseas: container ships; no deep dive | 2026-12-22 |
+| IM-255 | ~~KNOP~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); KNOT Offshore Partners: shuttle tankers; no deep dive | 2026-12-22 |
+| IM-256 | ~~JKS~~ | electrical_equipment | neutral | Duet | done | Done 2026-12-22: Too hard (losses); JinkoSolar: Chinese solar panel maker; no deep dive | 2026-12-22 |
+| IM-257 | ~~GTE~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (losses); Gran Tierra Energy: Colombian and Ecuadorian oil; no deep dive | 2026-12-22 |
+| IM-258 | ~~DSX~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); Diana Shipping: dry bulk ships; no deep dive | 2026-12-22 |
+| IM-259 | ~~SHIP~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (shipping); Seanergy Maritime: Capesize ships; no deep dive | 2026-12-22 |
+| IM-260 | ~~CMCL~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner); Caledonia Mining: Zimbabwe gold; no deep dive | 2026-12-22 |
+| IM-261 | ~~ITRG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); Integra Resources: gold developer; no deep dive | 2026-12-22 |
+| IM-262 | ~~THM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); International Tower Hill: undeveloped Alaska gold deposit; no deep dive | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |

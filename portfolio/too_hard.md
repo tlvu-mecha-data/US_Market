@@ -751,3 +751,45 @@ by the screening code; move one here when a person has looked at it.
 | ZVIA | beverages | 2026-12-22 | losses | Losses every year since listing; sales flat since 2022 (Duet). Details: `industries/beverages/ZVIA/` | revisit after a profitable year |
 | SOWG | food_household | 2026-12-22 | no business | No revenue in 2024-25; losses; negative book value (Duet). Details: `industries/food_household/SOWG/` | revisit if a new business appears |
 | HAIN | food_household | 2026-12-22 | debt, distress | Losses FY2023-26 with $1B of write-downs; all $586M of debt due within a year; shares at $0.13 (Duet). Details: `industries/food_household/HAIN/` | revisit only after refinancing |
+| AAUC | materials | 2026-12-22 | gold, losses | Allied Gold: African gold mines (Mali, Côte d'Ivoire, Ethiopia) (Duet, Webull) | revisit after two profitable years |
+| ASC | transportation | 2026-12-22 | shipping | Ardmore Shipping: product and chemical tankers (Duet, Webull) | revisit not expected |
+| ASM | materials | 2026-12-22 | silver miner | Avino Silver & Gold, Mexico (Duet, Webull) | revisit not expected |
+| ASTL | materials | 2026-12-22 | losses | Algoma Steel, Canada (Duet, Webull) | revisit after two profitable years |
+| AUGO | materials | 2026-12-22 | gold miner | Aura Minerals: gold and copper mines in Brazil, Honduras and Mexico (Duet, Webull) | revisit not expected |
+| AZUL | transportation | 2026-12-22 | bankruptcy | Azul: Brazilian airline in Chapter 11 restructuring (Duet, Webull) | not expected |
+| BWLP | transportation | 2026-12-22 | shipping | BW LPG: very large gas carrier fleet and LPG trading (Duet, Webull) | revisit not expected |
+| CMCL | materials | 2026-12-22 | gold miner | Caledonia Mining: Zimbabwe gold (Duet, Webull) | revisit not expected |
+| DRD | materials | 2026-12-22 | gold miner | DRDGOLD: South African gold tailings retreatment (Duet, Webull) | revisit not expected |
+| DSX | transportation | 2026-12-22 | shipping | Diana Shipping: dry bulk ships (Duet, Webull) | revisit not expected |
+| EDN | utilities | 2026-12-22 | Argentina | Edenor: Buenos Aires power distributor (Duet, Webull) | revisit not expected |
+| ESEA | transportation | 2026-12-22 | shipping | Euroseas: container ships (Duet, Webull) | revisit not expected |
+| GAU | materials | 2026-12-22 | gold miner | Galiano Gold, Ghana (Duet, Webull) | revisit not expected |
+| GORO | materials | 2026-12-22 | gold, losses | Gold Resource (Duet, Webull) | revisit not expected |
+| GPRK | energy | 2026-12-22 | big change in control | GeoPark: oil producer in Colombia and Argentina (Duet, Webull) | revisit after two years under the new owner |
+| GROY | materials | 2026-12-22 | gold royalties | Gold Royalty (Duet, Webull) | revisit not expected |
+| GTE | energy | 2026-12-22 | losses | Gran Tierra Energy: Colombian and Ecuadorian oil (Duet, Webull) | revisit after two profitable years |
+| HSHP | transportation | 2026-12-22 | shipping | Himalaya Shipping: Newcastlemax dry bulk ships (Duet, Webull) | revisit not expected |
+| IAUX | materials | 2026-12-22 | gold, losses | i-80 Gold: Nevada gold projects (Duet, Webull) | revisit not expected |
+| ITRG | materials | 2026-12-22 | no revenue | Integra Resources: gold developer (Duet, Webull) | revisit not expected |
+| JKS | electrical_equipment | 2026-12-22 | losses | JinkoSolar: Chinese solar panel maker (Duet, Webull) | revisit after two profitable years |
+| KNOP | transportation | 2026-12-22 | shipping | KNOT Offshore Partners: shuttle tankers (Duet, Webull) | revisit not expected |
+| LAR | materials | 2026-12-22 | lithium, losses | Lithium Argentina (Duet, Webull) | revisit not expected |
+| MTA | materials | 2026-12-22 | gold royalties | Metalla Royalty: precious metals royalties, mostly on mines not yet producing (Duet, Webull) | revisit not expected |
+| MUX | materials | 2026-12-22 | gold miner | McEwen Mining: gold and silver mines (Duet, Webull) | revisit not expected |
+| NEXA | materials | 2026-12-22 | losses over the cycle | Nexa Resources: zinc mines and smelters in Peru and Brazil, controlled by Votorantim (Duet, Webull) | revisit after a full cycle of profits |
+| NFGC | materials | 2026-12-22 | no revenue | New Found Gold: Newfoundland gold explorer (Duet, Webull) | revisit not expected |
+| NMM | transportation | 2026-12-22 | shipping | Navios Maritime Partners: dry bulk, container and tanker ships (Duet, Webull) | revisit not expected |
+| NVGS | transportation | 2026-12-22 | shipping | Navigator Holdings: small gas carriers and an ethylene export terminal (Duet, Webull) | revisit not expected |
+| OBE | energy | 2026-12-22 | profit swings | Obsidian Energy: Alberta oil producer (Duet, Webull) | revisit after reading the 10-K/annual report |
+| RNW | utilities | 2026-12-22 | debt, low return | ReNew Energy Global: Indian wind and solar producer (Duet, Webull) | revisit if debt falls below 3x equity |
+| SFL | transportation | 2026-12-22 | shipping | SFL Corp: ship and rig leasing (Duet, Webull) | revisit not expected |
+| SGML | materials | 2026-12-22 | lithium, losses | Sigma Lithium, Brazil (Duet, Webull) | revisit not expected |
+| SHIP | transportation | 2026-12-22 | shipping | Seanergy Maritime: Capesize ships (Duet, Webull) | revisit not expected |
+| SID | materials | 2026-12-22 | losses | Companhia Siderurgica Nacional: Brazilian steel, iron ore and cement (Duet, Webull) | revisit after two profitable years |
+| THM | materials | 2026-12-22 | no revenue | International Tower Hill: undeveloped Alaska gold deposit (Duet, Webull) | revisit not expected |
+| TMC | materials | 2026-12-22 | no revenue | The Metals Company: deep-sea nodule mining plans, no revenue (Duet, Webull) | revisit not expected |
+| UROY | energy | 2026-12-22 | uranium | Uranium Royalty: uranium royalties and physical uranium trading (Duet, Webull) | revisit not expected |
+| USAS | materials | 2026-12-22 | silver, losses | Americas Gold and Silver (Duet, Webull) | revisit not expected |
+| VET | energy | 2026-12-22 | losses | Vermilion Energy: Canadian and European oil and gas producer (Duet, Webull) | revisit after two profitable years |
+| VLRS | transportation | 2026-12-22 | airline, losses | Volaris: Mexican low-cost airline (Duet, Webull) | revisit after two profitable years |
+| VZLA | materials | 2026-12-22 | no revenue | Vizsla Silver: silver developer in Mexico, no production (Duet, Webull) | revisit not expected |
