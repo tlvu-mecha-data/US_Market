@@ -8861,3 +8861,7 @@ HASI (HA Sustainable Infrastructure, clean-energy project finance). Valued as a 
 
 ## 2026-12-22 — MNR, VTOL, WLDN — Too hard; no deep dive (Duet)
 - MNR ($7.02): oil and gas producer, profit follows prices, short record, unit-funded growth. VTOL ($40.08): losses through 2023. WLDN ($76.80): losses 2020-22, profit only since 2023.
+## 2026-12-22 — GTM (ZoomInfo) — Too hard (shrinking, value about equal to debt), buy price $— (Duet)
+- Price $2.30 (Webull 2026-12-22). Set aside: shrinking, value about equal to $1.23B debt; tax-receivable agreement adds complexity. Expected —.
+- Main risk: AI and cheaper data shrinking its sales while debt stays fixed.
+- Write-up: industries/software/GTM/.

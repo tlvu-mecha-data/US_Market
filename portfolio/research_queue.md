@@ -1368,7 +1368,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M231 | ~~XNET~~ | software | see industry | Duet | done | Too hard: profit from one-offs; now loss-making | 2026-12-22 |
 | M232 | ~~VLN~~ | semiconductors | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
 | M-note6 | — | — | — | Duet | note | Added 2026-12-22 18:20 UTC (coordinator: foreign tech/comm up to $15B with no verdict). Every remaining foreign name above ~$0.1B on Webull is loss-making TTM (the profitable ones were done in M143-M179), so these get a quick check, mostly for Too hard. Under ~$0.1B left out. | 2026-12-22 |
-| M233 | APPN | software | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; APPIAN CORP, $4.08B | 2026-12-22 |
+| M233 | APPN | software | see industry | Duet | in progress | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; APPIAN CORP, $4.08B | 2026-12-22 |
 | M234 | VERX | software | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; Vertex, Inc., $2.80B | 2026-12-22 |
 | M235 | IBTA | media_entertainment | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; Ibotta, Inc., $1.31B | 2026-12-22 |
 | M236 | HLIT | tech_hardware | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; HARMONIC INC., $1.20B | 2026-12-22 |
@@ -1376,7 +1376,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M238 | TDAY | media_entertainment | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; USA TODAY Co., Inc., $0.93B | 2026-12-22 |
 | M239 | BKSY | tech_hardware | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; BlackSky Technology Inc., $0.79B | 2026-12-22 |
 | M240 | VPG | tech_hardware | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; Vishay Precision Group, Inc., $0.70B | 2026-12-22 |
-| M241 | GTM | software | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; ZoomInfo Technologies Inc., $0.67B | 2026-12-22 |
+| M241 | ~~GTM~~ | software | see industry | Duet | done | Too hard (shrinking, value about equal to debt), buy $— vs $2.30 (—) | 2026-12-22 |
 | M242 | KOPN | semiconductors | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; KOPIN CORP, $0.51B | 2026-12-22 |
 | M243 | AMCX | telecom_cable | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; AMC Global Media Inc., $0.38B | 2026-12-22 |
 | M244 | GOGO | telecom_cable | see industry | Duet | open | US tech/comm under $5B with no verdict yet; loss-making on Webull TTM (or near zero profit), so a quick check; Gogo Inc., $0.36B | 2026-12-22 |
