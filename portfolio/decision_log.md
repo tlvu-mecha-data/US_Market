@@ -7532,3 +7532,6 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — CXT — Watch $21.14 vs $52.61; ~16.4x owner earnings; ~5.5%/yr; 20c negative (fails)
 - Biggest risk: shrinking cash use; debt-funded purchases not lifting EPS
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — MCS — Too hard (Duet)
+- MCS: Too hard. ~5% GAAP margin, ~40x owner earnings; value rests on real estate.
+- Revisit: GAAP operating margin above ~10% for two years with capex back near D&A, or a clear real estate value from filings.

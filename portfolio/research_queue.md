@@ -1080,8 +1080,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M125 | ~~IBEX~~ | it_services | see industry | Duet | done | Watch, buy $25.58 vs $61.78 (~-1.7%/yr) | 2026-12-22 |
 | M126 | ~~GTN~~ | media_entertainment | see industry | Duet | done | Too hard: leverage | 2026-12-22 |
 | M127 | ~~VREX~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M128 | MCS | media_entertainment | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 30.8); MARCUS CORP, $0.77B | 2026-12-22 |
-| M129 | OOMA | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.8); OOMA INC, $0.71B | 2026-12-22 |
+| M128 | ~~MCS~~ | media_entertainment | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M129 | OOMA | it_services | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.8); OOMA INC, $0.71B | 2026-12-22 |
 | M130 | LZ | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 35.2); LEGALZOOM.COM, INC., $0.68B | 2026-12-22 |
 | M131 | DSP | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 29.3); Viant Technology Inc., $0.65B | 2026-12-22 |
 | M132 | ZIP | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 14.2); ZIPRECRUITER, INC., $0.60B | 2026-12-22 |
