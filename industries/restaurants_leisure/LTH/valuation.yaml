@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LTH"
+name: "Life Time Group Holdings, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # premium "athletic country clubs" (~185 clubs [Reference]); capital heavy (capex ~$1.1B a year), funded partly by
+                           # sale-leasebacks that add rent; debt $1.5B + large lease liabilities; private-equity owners (LGP, TPG) still big holders;
+                           # losses 2020-22; IPO Oct 2021
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and quarters to Q3 2026 (data.sec.gov not used); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Revenue $1.90B (2019) -> $3.00B (2025) -> ~$3.29B TTM; net income $374M in 2025 (incl. ~$94M other gains), TTM $419M. Capex $0.89B in 2025, ~$1.12B TTM, vs D&A ~$326M; sale-leaseback proceeds ~$0.2-0.35B a year (other investing inflows). The travel & leisure study (row 70) had it on 'watch, not now'."
+
+market:
+  price: 43.48             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 229    # Q3 2026 diluted average 229.1M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 42
+  long_term_debt: 1462
+  lease_liabilities: 0     # operating leases (sale-leasebacks) treated as rent
+  cash: 296
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1900, net_income: 30, dividends: 0, buybacks_net: -82, equity_end: 1750, d_and_a: 220, capex: 624, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 948, net_income: -360, dividends: 0, buybacks_net: -90, equity_end: 1481, d_and_a: 248, capex: 266, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1318, net_income: -579, dividends: 0, buybacks_net: -702, equity_end: 2091, d_and_a: 235, capex: 329, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1823, net_income: -2, dividends: 0, buybacks_net: -4, equity_end: 2124, d_and_a: 229, capex: 591, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2217, net_income: 76, dividends: 0, buybacks_net: -19, equity_end: 2254, d_and_a: 244, capex: 694, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2621, net_income: 156, dividends: 0, buybacks_net: -153, equity_end: 2610, d_and_a: 275, capex: 525, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2995, net_income: 374, dividends: 0, buybacks_net: -47, equity_end: 3126, d_and_a: 296, capex: 891, sbc: , interest_expense: 0, other_adjustments: -70}  # ~$94M pre-tax other gains
+
+assumptions:
+  normalized_owner_earnings: 500   # UNLEVERED. TTM net income $419M less one-off gains -> ~$390M; add after-tax interest ~$50M. Most D&A is
+                                   # on owned buildings that last decades, so upkeep capex is taken at ~60% of D&A (adds back ~$60M after
+                                   # tax) [Inference: TODO 10-K maintenance capex]. ~$500M. Stock pay already in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.12                 # [Inference] revenue +15%/yr 2023-25, 10-14 new clubs a year, membership dues rising
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0                # no dividend; all cash goes into new clubs
+  holding_years: 5
+  exit_ev_oe: 15                   # [Inference] capital-heavy leisure; ~22x today
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

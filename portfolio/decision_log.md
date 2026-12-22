@@ -3681,3 +3681,13 @@ Format:
 - Price $81.34 (Webull close 2026-12-21). Debt $10.7B (~6x EBITDA ~$1.7B), negative equity, ~28% of Macau owned by Wynn Macau minority
   holders, UAE resort under construction. Owner earnings ~$1.15B unlevered, EV ~$17.4B = ~15x; intrinsic ~$78, 20%-a-year price ~$3.
 - Revisit after the UAE opening and debt below ~4x EBITDA. Research: `industries/restaurants_leisure/WYNN/`.
+
+## 2026-12-22 — LTH (Life Time) — Watch at $17.48 (Duet)
+
+- Decision: Watch. Buy price $17.48 (20%-a-year price with a 15x exit; intrinsic $49.20 less 40% is $29.52). Price $43.48
+  (2026-12-21); ~3.2%/yr expected.
+- Why: premium athletic clubs, revenue +58% since 2019, profit now ~$420M TTM, debt down; but capex ~$1.1B a year, sale-leasebacks,
+  big COVID losses (2020-21), 20c test not measurable.
+- Method: EV/owner earnings ~$500M unlevered; EV $11.3B = 22.5x; growth 12%, nothing paid out, exit 15x, MOS 40%. Webull only.
+- Review on: FY2026 10-K (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

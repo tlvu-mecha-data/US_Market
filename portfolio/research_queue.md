@@ -1059,8 +1059,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-05 | ~~SGI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $17.02 (price $58.93, ~1.7%/yr); levered roll-up (Mattress Firm, Leggett & Platt), legacy sales falling | 2026-12-22 |
 | CDS-06 | ~~DKS~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $67.00 (price $129.50, ~7.4%/yr); passes 20c (22c), Foot Locker drag and debt-funded buyback | 2026-12-22 |
 | CDS-07 | ~~GME~~ | retail | neutral | Duet | done | Done 2026-12-22: Too hard (reference ~$19.8 vs $20.32); mostly cash + 43M eBay shares, possible eBay deal, stores shrinking | 2026-12-22 |
-| CDS-08 | LTH | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Life Time Group Holdings, Inc. | 2026-12-22 |
-| CDS-09 | FIVE | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: FIVE BELOW, INC | 2026-12-22 |
+| CDS-08 | ~~LTH~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.48 (price $43.48, ~3.2%/yr); premium clubs, capital heavy (capex ~$1.1B/yr), COVID losses | 2026-12-22 |
+| CDS-09 | FIVE | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: FIVE BELOW, INC | 2026-12-22 |
 | CDS-10 | EAT | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BRINKER INTERNATIONAL, INC | 2026-12-22 |
 | CDS-11 | MUSA | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Murphy USA Inc. | 2026-12-22 |
 | CDS-12 | ANF | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ABERCROMBIE & FITCH CO /DE/ | 2026-12-22 |
