@@ -629,12 +629,12 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-008 | ~~ITT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $76.22 (price $229.67, ~0%/yr) | 2026-12-22 |
 | IMS-009 | ~~RBC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $181.79 (price $529.38, negative return) | 2026-12-22 |
 | IMS-010 | ~~ATI~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $26.73 (price $216.01, peak-cycle profit) | 2026-12-22 |
-| IMS-011 | AR | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: ANTERO RESOURCES Corp, public float $11.7B | 2026-12-22 |
-| IMS-012 | RGLD | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: ROYAL GOLD INC, public float $11.7B | 2026-12-22 |
+| IMS-011 | ~~AR~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit: losses 2019-21, EPS $5.69 2022 then $0.19 2024); no deep dive | 2026-12-22 |
+| IMS-012 | RGLD | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ROYAL GOLD INC, public float $11.7B | 2026-12-22 |
 | IMS-013 | NVT | electrical_equipment | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: nVent Electric plc, public float $11.7B | 2026-12-22 |
 | IMS-014 | BAH | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Booz Allen Hamilton Holding Corp, public float $11.5B | 2026-12-22 |
 | IMS-015 | DTM | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: DT Midstream, Inc., public float $11.0B | 2026-12-22 |
-| IMS-016 | ACM | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: AECOM, public float $10.8B | 2026-12-22 |
+| IMS-016 | ~~ACM~~ | business_services | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the building_construction industry study; no deep dive | 2026-12-22 |
 | IMS-017 | WMS | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ADVANCED DRAINAGE SYSTEMS, INC., public float $10.7B | 2026-12-22 |
 | IMS-018 | PR | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Permian Resources Corp, public float $10.5B | 2026-12-22 |
 | IMS-019 | WTRG | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Essential Utilities, Inc., public float $10.4B | 2026-12-22 |
@@ -675,7 +675,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-054 | ITRI | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ITRON, INC., public float $5.9B | 2026-12-22 |
 | IMS-055 | TXNM | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TXNM ENERGY INC, public float $5.9B | 2026-12-22 |
 | IMS-056 | TREX | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TREX CO INC, public float $5.8B | 2026-12-22 |
-| IMS-057 | GTES | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Gates Industrial Corp Ltd., public float $5.8B | 2026-12-22 |
+| IMS-057 | ~~GTES~~ | industrial_machinery | tailwind | Duet | done | Skipped 2026-12-22: already Too hard in the industrial_machinery industry study; no deep dive | 2026-12-22 |
 | IMS-058 | ALK | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: ALASKA AIR GROUP, INC., public float $5.7B | 2026-12-22 |
 | IMS-059 | CDE | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Coeur Mining, Inc., public float $5.6B | 2026-12-22 |
 | IMS-060 | CHRD | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Chord Energy Corp, public float $5.5B | 2026-12-22 |
@@ -717,11 +717,11 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-096 | HL | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: HECLA MINING CO/DE/, public float $3.9B | 2026-12-22 |
 | IMS-097 | ESI | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Element Solutions Inc, public float $3.9B | 2026-12-22 |
 | IMS-098 | CBT | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: CABOT CORP, public float $3.9B | 2026-12-22 |
-| IMS-099 | CRC | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: California Resources Corp, public float $3.8B | 2026-12-22 |
+| IMS-099 | ~~CRC~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
 | IMS-100 | BCO | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: BRINKS CO, public float $3.7B | 2026-12-22 |
 | IMS-101 | KAI | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: KADANT INC, public float $3.7B | 2026-12-22 |
 | IMS-102 | BRC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: BRADY CORP, public float $3.6B | 2026-12-22 |
-| IMS-103 | CNX | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: CNX Resources Corp, public float $3.6B | 2026-12-22 |
+| IMS-103 | ~~CNX~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
 | IMS-104 | DRS | aerospace_defense | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Leonardo DRS, Inc., public float $3.5B | 2026-12-22 |
 | IMS-105 | NE | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Noble Corp plc, public float $3.4B | 2026-12-22 |
 | IMS-106 | MDU | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: MDU RESOURCES GROUP INC, public float $3.4B | 2026-12-22 |
