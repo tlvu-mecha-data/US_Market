@@ -1303,7 +1303,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-127 | ~~RDY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $4.06 vs $14.61; Revlimid windfall over | 2026-12-22 |
 | HCS-128 | ~~QGEN~~ | life_science_tools | neutral | Duet | done | Watch: buy $16.94 vs $48.59 | 2026-12-22 |
 | HCS-129 | ~~GRFS~~ | pharma_biotech | neutral | Duet | done | Too hard: accounting questions, debt | 2026-12-22 |
-| HCS-note2 | — | — | — | Duet | note | Added 2026-12-22 16:58 UTC: foreign US-listed health care and staples ~$2-15B (Webull snapshot). Skipped as losses on Webull TTM: BLCO, BHC; HCM barely profitable (TTM EPS $0.10). Under $2B: NOMD, CCU, DOLE, AGRO. Over $15B and not in range: GMAB, ARGX, BNTX (loss). | 2026-12-22 |
+| HCS-note2 | — | — | — | Duet | note | Added 2026-12-22 16:58 UTC: foreign US-listed health care and staples ~$2-15B (Webull snapshot). Skipped as losses on Webull TTM: BLCO, BHC; HCM barely profitable (TTM EPS $0.10). Under $2B: NOMD, CCU, DOLE, AGRO. Over $15B and not in range: GMAB, ARGX, ASND, BNTX (loss). Also checked 17:05 UTC: ALVO, IMCR (losses), ODD (<$1B). List finished. | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
 
