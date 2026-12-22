@@ -7782,3 +7782,6 @@ Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $88.86 (Webull 2026-12-22). Owner earnings ~$242M; EV ~$7.4B (~30x); no debt. Expected ~3.5%/yr.
 - Main risk: paying too much for purchases, or growth slowing with world trade.
 - Write-up: industries/software/DSGX/.
+## 2026-12-22 — EPAC — Watch $19.51 vs $34.21; ~18.5x owner earnings; ~6%/yr; 20c ~17c (fails narrowly)
+- Biggest risk: slow growth; industrial maintenance cycle
+- Write-up: see the company folder (Duet mid/small cap lane).

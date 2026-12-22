@@ -920,8 +920,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-140 | ~~TRN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $12.75 (price $27.40, ~1%/yr) | 2026-12-22 |
 | IMS-141 | ~~EFOR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.92 (price $37.51, ~6.6%/yr) | 2026-12-22 |
 | IMS-142 | ~~TDW~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: offshore vessels, losses 2020-22, short profitable record; no deep dive | 2026-12-22 |
-| IMS-143 | EPAC | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ENERPAC TOOL GROUP CORP, public float $2.1B | 2026-12-22 |
-| IMS-144 | SLVM | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Sylvamo Corp, public float $2.0B | 2026-12-22 |
+| IMS-143 | ~~EPAC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $19.51 (price $34.21, ~6%/yr) | 2026-12-22 |
+| IMS-144 | SLVM | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Sylvamo Corp, public float $2.0B | 2026-12-22 |
 | IMS-145 | SM | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: SM Energy Co, public float $2.0B | 2026-12-22 |
 | IMS-146 | OII | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: OCEANEERING INTERNATIONAL INC, public float $2.0B | 2026-12-22 |
 | IMS-147 | TGLS | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Tecnoglass Holdings Inc., public float $2.0B | 2026-12-22 |

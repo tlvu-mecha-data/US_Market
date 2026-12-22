@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] FY2026 (to Aug) operating profit 129 + one-offs ~3 = ~133 (20.3% of 652 sales) x (1-0.24) = ~101
+# + deal amortisation ~10 (est.) - stock pay ~12 (est.) = ~99.
+ticker: EPAC
+name: Enerpac Tool Group Corp.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (August years), FY2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). High-pressure hydraulic tools (jacks, pumps, bolting, lifting) and service for
+  infrastructure, wind, oil and gas and industrial maintenance; formerly Actuant, sold its other units by 2020 [Reference]. Debt 182 vs
+  cash 175. Buys back ~2-4% of shares a year.
+market:
+  price: 34.21
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 52.2
+balance_sheet:
+  short_term_debt: 10
+  long_term_debt: 172
+  lease_liabilities: 0
+  cash: 175
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 571, net_income: 20, dividends: 2, buybacks_net: 0, equity_end: 400, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2023, revenue: 598, net_income: 54, dividends: 2, buybacks_net: 0, equity_end: 400, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2024, revenue: 590, net_income: 82, dividends: 2, buybacks_net: 0, equity_end: 400, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2025, revenue: 617, net_income: 93, dividends: 2, buybacks_net: 0, equity_end: 420, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2026, revenue: 652, net_income: 90, dividends: 2, buybacks_net: 0, equity_end: 453, d_and_a: 0, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 99
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

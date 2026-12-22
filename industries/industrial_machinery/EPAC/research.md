@@ -1,0 +1,50 @@
+# EPAC — Enerpac Tool Group Corp.
+
+| | |
+|---|---|
+| Industry | industrial_machinery (high-pressure hydraulic tools and service) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $30.44 |
+| Buy price (USD/share) | **$19.51** (20%-a-year price; intrinsic less 30% is $21.31; close $34.21 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity | ~13% FY2023, ~20% FY2024, ~23% FY2025, ~21% FY2026; equity years approximate |
+| $ earned per $1 retained | ~17-18 cents (EPS $0.67 in FY2021 to $1.72 in FY2026 on ~$6.0/share kept). Fails narrowly |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2021-2026 (years end August) and FY2026 balance sheet [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** makes hydraulic cylinders, pumps, bolting and lifting tools used to build and maintain bridges, wind
+  turbines, refineries, mines and factories, plus tool rental and service [Reference].
+- **What is good:** ~49% gross margin and ~20% operating margin, up from ~9% in FY2021 after a clean-up; almost no net debt; buys back
+  shares [Fact].
+- **What holds it back:** sales growth is slow (~4-6% a year); FY2026 operating profit slightly below FY2025; demand tied to industrial
+  and energy maintenance spending [Fact/Inference].
+- **Valuation:** owner earnings ~$99M; EV ~$1.8B = ~18.5x. At 5% growth and a 15x exit: intrinsic $30.44, 20%-a-year price
+  **$19.51**; expected return at $34.21 is ~6% a year [Inference].
+
+## 1. Numbers
+
+| Fiscal year | Sales $M | Op. profit $M | Continuing net income $M | Continuing EPS |
+|---|---|---|---|---|
+| 2021 | 529 | 51 | 40 | 0.67 |
+| 2022 | 571 | 31 | 20 | 0.33 |
+| 2023 | 598 | 84 | 54 | 0.94 |
+| 2024 | 590 | 122 | 82 | 1.50 |
+| 2025 | 617 | 133 | 93 | 1.70 |
+| 2026 | 652 | 129 | 90 | 1.72 |
+
+[Fact] Webull. One-off charges ~$37M FY2023, ~$15M FY2024 [Fact]. The stock is near its 52-week low ($32.31; high $43.92) [Fact].
+
+## 2. Valuation
+
+See valuation.md. OE = FY2026 operating profit ~133 before one-offs x (1 - 24% tax) + amortisation ~10 - stock pay ~12 = ~$99M
+[Inference].
+
+## 3. Verdict
+
+**Watch.** A high-margin, debt-light tool maker after a successful clean-up, but growth is slow and the price is fair, not cheap.
+Buy price $19.51.
