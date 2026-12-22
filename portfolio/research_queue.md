@@ -662,6 +662,21 @@ below are free for whichever worker runs out first (rule 5).
 | IM-203 | ~~SMR~~ | electrical_equipment | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue to speak of): small modular nuclear reactor designer; losses every year, ~440x sales; ~$1.2B; no deep dive | 2026-12-22 |
 | IM-204 | ~~NBR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (poor record): land drilling rigs; net loss to common 2020-24 every year; 2025 profit came from a ~$426M gain on a sale; heavy debt; no deep dive | 2026-12-22 |
 | IM-205 | ~~RES~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.38 (price $5.27, ~-2.4%/yr). US oilfield services with no debt; profit swings with drilling; Rollins family control | 2026-12-22 |
+| IM-206 | EMBJ | aerospace_defense | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-207 | ENLT | utilities | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-208 | SOBO | energy | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-209 | BBUC | conglomerates | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-210 | AG | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-211 | BEPC | utilities | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-212 | TAC | utilities | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-213 | CGAU | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-214 | ECO | transportation | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-215 | SKE | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-216 | BTE | energy | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-217 | EXK | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-218 | SA | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-219 | TGB | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-220 | NG | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
