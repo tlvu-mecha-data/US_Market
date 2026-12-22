@@ -1045,3 +1045,74 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-90 | CENT | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Central Garden & Pet Co, industrial and other distribution, public float $0.0B | 2026-12-22 |
 | HCS-91 | SMPL | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Simply Good Foods Co, packaged food, public float $0.0B | 2026-12-22 |
 | HCS-92 | PTCT | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ptc Therapeutics, Inc., pharma and biotech, public float $0.0B | 2026-12-22 |
+
+## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
+
+Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lanes at once. This Duet lane takes **S&P 400 and small caps** in consumer discretionary (retail, restaurants, travel and leisure, apparel, autos and parts, home durables) with no deep dive yet; the S&P 500 names are rows 90a-90r. Biggest first (Webull market value 2026-12-22). Left out: names already in `too_hard.md` or sent there by an industry study (rows 62, 64, 70, 73), and loss-makers too unprofitable to value (W, DKNG, PII, HOG, PENN, UAA, WHR, FUN, GT, HELE, CWH, PLAY, KRUS, MNRO, ADNT, DCH, LCID, RIVN, OPLN, VAC, PVH). Large names outside the S&P 500 that neither consumer lane lists yet: CVNA, CPNG, SN, TKO (FLUT, DKNG already too hard).
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| CDS-01 | YUMC | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Yum China Holdings, Inc. | 2026-12-22 |
+| CDS-02 | H | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Hyatt Hotels Corp | 2026-12-22 |
+| CDS-03 | PAG | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: PENSKE AUTOMOTIVE GROUP, INC. | 2026-12-22 |
+| CDS-04 | BURL | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Burlington Stores, Inc. | 2026-12-22 |
+| CDS-05 | SGI | building_construction | tailwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: SOMNIGROUP INTERNATIONAL INC. | 2026-12-22 |
+| CDS-06 | DKS | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: DICK'S SPORTING GOODS, INC. | 2026-12-22 |
+| CDS-07 | GME | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GameStop Corp. | 2026-12-22 |
+| CDS-08 | LTH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Life Time Group Holdings, Inc. | 2026-12-22 |
+| CDS-09 | FIVE | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: FIVE BELOW, INC | 2026-12-22 |
+| CDS-10 | EAT | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BRINKER INTERNATIONAL, INC | 2026-12-22 |
+| CDS-11 | MUSA | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Murphy USA Inc. | 2026-12-22 |
+| CDS-12 | ANF | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ABERCROMBIE & FITCH CO /DE/ | 2026-12-22 |
+| CDS-13 | DDS | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Dillard's | 2026-12-22 |
+| CDS-14 | GAP | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GAP INC | 2026-12-22 |
+| CDS-15 | CROX | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Crocs, Inc. | 2026-12-22 |
+| CDS-16 | CAVA | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CAVA GROUP, INC. | 2026-12-22 |
+| CDS-17 | LAD | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: LITHIA MOTORS INC | 2026-12-22 |
+| CDS-18 | VSXY | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Victoria's Secret & Co. | 2026-12-22 |
+| CDS-19 | URBN | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: URBAN OUTFITTERS INC | 2026-12-22 |
+| CDS-20 | OLLI | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Ollie's Bargain Outlet Holdings, Inc. | 2026-12-22 |
+| CDS-21 | AN | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: AUTONATION, INC. | 2026-12-22 |
+| CDS-22 | WH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: WYNDHAM HOTELS & RESORTS, INC. | 2026-12-22 |
+| CDS-23 | CHH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CHOICE HOTELS INTERNATIONAL INC /DE | 2026-12-22 |
+| CDS-24 | RRR | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Red Rock Resorts, Inc. | 2026-12-22 |
+| CDS-25 | RUSHA | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: RUSH ENTERPRISES INC \TX\ | 2026-12-22 |
+| CDS-26 | LEA | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: LEAR CORP | 2026-12-22 |
+| CDS-27 | CAKE | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CHEESECAKE FACTORY INC | 2026-12-22 |
+| CDS-28 | FND | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Floor & Decor Holdings, Inc. | 2026-12-22 |
+| CDS-29 | MTN | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: VAIL RESORTS INC | 2026-12-22 |
+| CDS-30 | BC | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BRUNSWICK CORP | 2026-12-22 |
+| CDS-31 | GTX | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Garrett Motion Inc. | 2026-12-22 |
+| CDS-32 | VVV | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Valvoline | 2026-12-22 |
+| CDS-33 | ABG | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ASBURY AUTOMOTIVE GROUP INC | 2026-12-22 |
+| CDS-34 | SIG | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: SIGNET JEWELERS LTD | 2026-12-22 |
+| CDS-35 | ASO | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Academy Sports & Outdoors, Inc. | 2026-12-22 |
+| CDS-36 | THO | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: THOR INDUSTRIES INC | 2026-12-22 |
+| CDS-37 | AEO | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: AMERICAN EAGLE OUTFITTERS INC | 2026-12-22 |
+| CDS-38 | GPI | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GROUP 1 AUTOMOTIVE INC | 2026-12-22 |
+| CDS-39 | OSW | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ONESPAWORLD HOLDINGS Ltd | 2026-12-22 |
+| CDS-40 | SHAK | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Shake Shack Inc. | 2026-12-22 |
+| CDS-41 | PHIN | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: PHINIA INC. | 2026-12-22 |
+| CDS-42 | YETI | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: YETI Holdings, Inc. | 2026-12-22 |
+| CDS-43 | SHOO | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: STEVEN MADDEN, LTD. | 2026-12-22 |
+| CDS-44 | VC | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: VISTEON CORP | 2026-12-22 |
+| CDS-45 | DAN | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: DANA Inc | 2026-12-22 |
+| CDS-46 | WEN | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Wendy's Co | 2026-12-22 |
+| CDS-47 | SAH | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: SONIC AUTOMOTIVE INC | 2026-12-22 |
+| CDS-48 | ARHS | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Arhaus, Inc. | 2026-12-22 |
+| CDS-49 | SBH | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Sally Beauty Holdings, Inc. | 2026-12-22 |
+| CDS-50 | BJRI | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BJs RESTAURANTS INC | 2026-12-22 |
+| CDS-51 | PRKS | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: United Parks & Resorts Inc. | 2026-12-22 |
+| CDS-52 | RVLV | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Revolve Group, Inc. | 2026-12-22 |
+| CDS-53 | CRI | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CARTERS INC | 2026-12-22 |
+| CDS-54 | BLBD | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Blue Bird Corp | 2026-12-22 |
+| CDS-55 | ACEL | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Accel Entertainment, Inc. | 2026-12-22 |
+| CDS-56 | FWRG | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: First Watch Restaurant Group, Inc. | 2026-12-22 |
+| CDS-57 | LZB | building_construction | tailwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: LA-Z-BOY INC | 2026-12-22 |
+| CDS-58 | SMP | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: STANDARD MOTOR PRODUCTS, INC. | 2026-12-22 |
+| CDS-59 | WGO | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: WINNEBAGO INDUSTRIES INC | 2026-12-22 |
+| CDS-60 | MLR | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: MILLER INDUSTRIES INC /TN/ | 2026-12-22 |
+| CDS-61 | PTLO | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Portillo's Inc. | 2026-12-22 |
+| CDS-62 | ETD | building_construction | tailwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ETHAN ALLEN INTERIORS INC | 2026-12-22 |
+| CDS-63 | CAL | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CALERES INC | 2026-12-22 |
+| CDS-64 | BBW | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BUILD-A-BEAR WORKSHOP INC | 2026-12-22 |
