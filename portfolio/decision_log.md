@@ -4933,3 +4933,8 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Method: EV/owner earnings ~$220M unlevered; EV $4.5B = 20.5x; growth 8%/6%/3%, exit 16x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — AGYS (Agilysys) — Watch, buy price $33.60 (Duet)
+- Price $107.52 (Webull 2026-12-22). Owner earnings ~$47M unlevered [Inference]; EV ~$3.0B = ~63x. Growth 15%/8%, exit 20x, MOS 30%: intrinsic $50, about −7%/yr expected.
+- Main risk: priced for many years of fast growth; small vs Oracle in hotel software.
+- Write-up: `industries/it_services/AGYS/`.

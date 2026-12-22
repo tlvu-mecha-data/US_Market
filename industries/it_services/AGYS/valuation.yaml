@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AGYS"
+name: "Agilysys, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # hotel, casino and cruise software (property management, point of sale, inventory); depends on hotel
+                           # spending; competes with Oracle Opera; MAK Capital owns a large stake
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (March year-end), quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2024 net income lifted by a $66M tax-asset release. Bought Book4Time in 2024 (~$140M). No debt; preferred stock converted in 2023."
+
+market:
+  price: 107.52            # Webull 2026-12-22 (52-week range $61.50-$126.00)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 28.6   # diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 137.6
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 198.1, net_income: 12.7, dividends: 1.8, buybacks_net: 0, equity_end: 0, d_and_a: 3.5, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 319.3, net_income: 38.8, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 9.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 47  # UNLEVERED. Operating profit (after stock pay) TTM $49M (14%) + acquired amortization ~$8M = ~$57M
+                                 # x (1 - 20% tax) = ~$46M; capex small ~ depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.15               # [Inference] revenue +17%/yr FY2023-26; subscription revenue growing faster; margin rising
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # no dividend now; small buybacks; acquisitions
+  holding_years: 5
+  exit_ev_oe: 20                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
