@@ -117,6 +117,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CF](../industries/materials/CF/research.md) | materials | neutral | $110.90 | 2026-12-21 | $143.58 | **$71.37** | 55.4% above | 11.0% | 41.7% | 59.0% | EV/OE 10.8x | 2026-12-21 |
 |  | [NFG](../industries/utilities/NFG/research.md) | utilities | tailwind | $68.63 | 2026-12-19 | $70.31 | **$43.49** | 57.8% above | 8.8% | 19.4% | 30.2% | P/B 1.64x | 2026-12-22 |
 |  | [TM](../industries/autos/TM/research.md) | autos | headwind | $217.56 | 2026-12-21 | $278.91 | **$137.61** | 58.1% above | 8.1% | 12.7% | 14.4% | EV/OE 11.1x | 2026-12-21 |
+|  | [PFG](../industries/insurance/PFG/research.md) | insurance | neutral | $96.58 | 2026-12-22 | $130.34 | **$60.90** | 58.6% above | 9.3% | 14.1% | -3.1% | EV/OE 12.6x | 2026-12-22 |
 |  | [BJ](../industries/retail/BJ/research.md) | retail | neutral | $93.54 | 2026-12-21 | $94.40 | **$58.80** | 59.1% above | 9.2% | 66.2% | 9.4% | EV/OE 18.4x | 2026-12-22 |
 |  | [GM](../industries/autos/GM/research.md) | autos | headwind | $91.43 | 2026-12-21 | $124.99 | **$57.18** | 59.9% above | 7.3% | 13.5% | -19.3% | EV/OE 8.9x | 2026-12-21 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
@@ -597,6 +598,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AMN](../industries/business_services/AMN/research.md) | business_services | neutral | $31.91 | 2026-12-21 | $28.27 | **$6.38** | 400.4% above | -0.0% | 13.4% | — | EV/OE 14.9x | 2026-12-22 |
 |  | [VZ](../industries/telecom_cable/VZ/research.md) | telecom_cable | headwind | $50.18 | 2026-12-21 | $32.56 | **$10.02** | 400.8% above | 4.6% | 21.5% | -1.7% | EV/OE 16.2x | 2026-12-21 |
 |  | [PANW](../industries/software/PANW/research.md) | software | tailwind | $493.26 | 2026-12-21 | $148.73 | **$96.67** | 410.2% above | -12.8% | 13.0% | -59.8% | EV/OE 136.0x | 2026-12-22 |
+|  | [BOX](../industries/software/BOX/research.md) | software | neutral | $45.92 | 2026-12-22 | $12.94 | **$8.75** | 424.8% above | -9.9% | — | — | EV/OE 68.6x | 2026-12-22 |
 |  | [CCK](../industries/materials/CCK/research.md) | materials | neutral | $118.41 | 2026-12-21 | $78.79 | **$22.48** | 426.8% above | 2.9% | 15.9% | — | EV/OE 19.7x | 2026-12-21 |
 |  | [SMG](../industries/materials/SMG/research.md) | materials | neutral | $52.57 | 2026-12-21 | $35.85 | **$9.86** | 433.0% above | 4.0% | -43.3% | — | EV/OE 16.3x | 2026-12-21 |
 |  | [MU](../industries/semiconductors/MU/research.md) | semiconductors | tailwind | $859.81 | 2026-12-17 | $305.01 | **$156.17** | 450.6% above | -23.2% | 37.1% | 383.9% | EV/OE 60.0x | 2026-12-18 |
