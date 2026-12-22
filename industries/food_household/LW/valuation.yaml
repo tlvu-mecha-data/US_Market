@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LW"
+name: "Lamb Weston Holdings"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # world's #2 frozen fries maker; industry overbuilt capacity pushed prices down; Europe weak; ~$3.9B debt (~3.4x EBITDA); MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (May years), indicators and Q1 FY2027 balance sheet; Lamb Weston Q1 FY2027 8-K exhibit 99.1 (Oct 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Spun off from Conagra in 2016 with debt (negative equity at first; ROE figures distorted). Bought the rest of its European joint venture in FY2023 (non-cash gain $460M that year). FY2024 peak: net income $726M, adjusted EPS ~$6.2 [Inference]. FY2026: net sales $6.61B, net income $290M, adjusted EPS ~$2.80 (Webull normalized). Q1 FY2027 (Aug 2026): net sales $1.67B (+1%; volume +2.2%, price/mix -1.8%); adjusted EBITDA $286M (-5%); North America EBITDA +11%, International -54%; adjusted EPS $0.75; $33M legal accrual excluded [Reference]. FY2027 guide raised: adjusted EBITDA $1.125-1.215B, adjusted EPS $3.05-3.35, capex $380-410M, interest $185-190M [Reference]. No buybacks in Q1; dividend $1.52/yr. Debt $3.93B, cash $166M."
+
+market:
+  price: 50.07
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 139
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Aug 2026)"
+  short_term_debt: 350
+  long_term_debt: 3579
+  lease_liabilities: 150        # [Inference]
+  cash: 166
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull). Equity was ~zero after the 2016 spin-off.
+history:
+  - {year: 2019, revenue: 3757, net_income: 468, dividends: 113, buybacks_net: 36, equity_end: -5, d_and_a: 162, capex: 334, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 3792, net_income: 366, dividends: 121, buybacks_net: 29, equity_end: 240, d_and_a: 184, capex: 208, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3671, net_income: 318, dividends: 135, buybacks_net: 36, equity_end: 480, d_and_a: 189, capex: 163, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 4099, net_income: 201, dividends: 138, buybacks_net: 158, equity_end: 363, d_and_a: 192, capex: 306, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 5351, net_income: 1009, dividends: 146, buybacks_net: 52, equity_end: 1405, d_and_a: 223, capex: 736, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 6468, net_income: 726, dividends: 174, buybacks_net: 225, equity_end: 1792, d_and_a: 307, capex: 992, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 6451, net_income: 357, dividends: 207, buybacks_net: 294, equity_end: 1760, d_and_a: 408, capex: 672, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 6612, net_income: 290, dividends: 208, buybacks_net: 123, equity_end: 1833, d_and_a: 397, capex: 410, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 560    # UNLEVERED [Inference]. FY2027 adjusted EPS ~$3.20 x 139m = ~$445M; plus after-tax interest ~$143M (debt in EV);
+                                    # less ~$30M of restructuring and legal costs that recur; capex ~ D&A now that the big expansions are done.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                  # [Inference] cost savings and volume, prices soft until capacity is absorbed
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70                # dividend ~48% of adjusted profit plus buybacks/debt paydown
+  holding_years: 5
+  exit_ev_oe: 12                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

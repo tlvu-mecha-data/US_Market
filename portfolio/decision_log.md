@@ -6466,3 +6466,9 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 ## 2026-12-22 — LI (Li Auto ADS): Too hard
 - Profitable only 2023-24; revenue RMB144.5B (2024) -> 112.3B (2025); RMB4.3B net loss in 9M 2026 in China's EV price war. Founder voting control.
 - Reference $8.95 vs price $12.24. Duet consumer discretionary lane (row 91m).
+## 2026-12-22 — LW (Lamb Weston Holdings) — Watch at $2.78 (Duet)
+- Decision: Watch. Buy price $2.78 vs $50.07 (Dec 21 close); ~-2% a year at today's price; intrinsic ~$28.
+- Why: fries industry overbuilt, prices falling; net income $726M (FY2024) -> $290M (FY2026); $3.9B debt; fails 20c test (-2.7c).
+- Method: unlevered owner earnings ~$560M, EV/OE 20x, growth 3%, exit 12x, MOS 30%.
+- Review on: Q2 FY2027 results (7 Jan 2027).
+- Plain-English doc: TODO (Doc limit).
