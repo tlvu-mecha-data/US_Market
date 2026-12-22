@@ -1225,8 +1225,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-55 | ~~ACEL~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $2.45 vs $13.09 (about 0%/yr) | 2026-12-22 |
 | CDS-56 | ~~FWRG~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $5.57 vs $14.32 (~5.6%/yr) | 2026-12-22 |
 | CDS-57 | ~~LZB~~ | building_construction | tailwind | Duet | done | Watch: buy $19.79 vs $22.26; ~15.7%/yr, profit falling, no debt | 2026-12-22 |
-| CDS-58 | SMP | autos | headwind | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: STANDARD MOTOR PRODUCTS, INC. | 2026-12-22 |
-| CDS-59 | WGO | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: WINNEBAGO INDUSTRIES INC | 2026-12-22 |
+| CDS-58 | ~~SMP~~ | autos | headwind | Duet | done | Watch: buy $11.18 vs $39.86; ~2.9%/yr, asbestos charges, debt for Nissens | 2026-12-22 |
+| CDS-59 | WGO | autos | headwind | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: WINNEBAGO INDUSTRIES INC | 2026-12-22 |
 | CDS-60 | MLR | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: MILLER INDUSTRIES INC /TN/ | 2026-12-22 |
 | CDS-61 | PTLO | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Portillo's Inc. | 2026-12-22 |
 | CDS-62 | ETD | building_construction | tailwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ETHAN ALLEN INTERIORS INC | 2026-12-22 |

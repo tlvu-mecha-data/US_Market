@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SMP"
+name: "Standard Motor Products, Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # replacement engine-management, temperature-control and engineered parts sold mostly to US parts retailers
+                           # (AutoZone, O'Reilly, Advance, NAPA) [Reference]; customer concentration; old asbestos claims
+tailwind: neutral          # US car fleet getting older helps repair parts; electric cars need fewer engine parts over time [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Bought Nissens (Denmark, heating and cooling parts) in late 2024 for ~$375M cash, funded with new debt (Webull 2024 investing outflow $375M, debt raised $393M). Every year Webull shows a charge below continuing profit (discontinued operations, $8-38M after tax; most likely old asbestos claims [Inference]); treated as an ongoing cost. Debt $487M at Sep 2026, down from $619M at Dec 2025."
+
+market:
+  price: 39.86             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 23.0   # Q3 2026 diluted average 22.97M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 71
+  long_term_debt: 416
+  lease_liabilities: 0
+  cash: 105
+  short_term_investments: 0
+  operating_cash_needed: 40   # [Inference]
+  minority_interest: 15
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1129, net_income: 57, dividends: 11, buybacks_net: 13, equity_end: 550, d_and_a: 26, capex: 18, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2021, revenue: 1299, net_income: 91, dividends: 22, buybacks_net: 27, equity_end: 602, d_and_a: 27, capex: 26, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2022, revenue: 1372, net_income: 55, dividends: 23, buybacks_net: 30, equity_end: 610, d_and_a: 28, capex: 26, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2023, revenue: 1358, net_income: 34, dividends: 25, buybacks_net: 0, equity_end: 635, d_and_a: 29, capex: 29, sbc: , interest_expense: 15, other_adjustments: 0}
+  - {year: 2024, revenue: 1464, net_income: 28, dividends: 25, buybacks_net: 10, equity_end: 616, d_and_a: 31, capex: 44, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2025, revenue: 1791, net_income: 41, dividends: 27, buybacks_net: 0, equity_end: 684, d_and_a: 44, capex: 39, sbc: , interest_expense: 33, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 90    # UNLEVERED [Inference]. TTM operating profit $157M (sales $1,846M) x 0.74 = ~$116M + D&A ~$46M
+                                   # - capex ~$40M - SBC ~$10M [Inference, not shown separately] - asbestos/discontinued ~$22M after tax.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.03                 # [Inference] older cars, Nissens in Europe, price increases for tariffs
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # dividend $1.32/yr (~3.3%) and debt paydown
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

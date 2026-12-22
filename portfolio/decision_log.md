@@ -6182,3 +6182,11 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 ## 2026-12-22 — INFY — Watch $7.80 vs $12.13 (~7%/yr); passes 20c (47c)
 - Biggest risk: AI, visas, rupee
 - Write-up: see the company folder (Duet tech lane).
+
+
+## 2026-12-22 — SMP (Standard Motor Products): Watch at $11.18
+
+- Decision: **Watch**, buy price $11.18 (20%/yr price; intrinsic $33.04, 30% MOS $23.13). Price $39.86 (Dec 21 close), ~2.9%/yr expected.
+- Why: steady replacement-parts business, but ROE ~8.5%, fails the 20-cent retained test, yearly asbestos-type charges, debt up to ~$487M after the Nissens deal.
+- Main risk: big parts chains hold pricing power; asbestos charges; slow shift to electric cars.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
