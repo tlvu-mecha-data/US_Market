@@ -1,0 +1,46 @@
+# CPA — Copa Holdings, S.A.
+
+| | |
+|---|---|
+| Industry | transportation (airline, Panama hub) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $174.40 |
+| Buy price (USD/share) | **$86.83** (20%-a-year price; close $156.43 on 2026-12-19) |
+| Risk / margin of safety | High / 35% |
+| ROE on start-of-year equity | ~25-28% 2023-2025 (equity approximate) |
+| $ earned per $1 retained | ~39 cents from 2021 to 2025, flattered by the recovery after 2020. Passes, with that caveat |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+
+## 0. Thesis summary
+
+- **How it makes money:** runs a hub in Panama City that connects North, Central and South America and the Caribbean, plus the
+  low-cost Wingo in Colombia [Reference].
+- **What is good:** one of the most profitable airlines (operating margin ~22-23% in 2023-25); profit $514-672M a year since 2023;
+  net debt modest after cash of $1.26B; dividend ~4.4% [Fact].
+- **What holds it back:** airline risks (fuel, fares, Latin American currencies and politics); lost $607M in 2020; Q2 2026 operating
+  profit dropped to $92M; heavy aircraft spending [Fact/Inference].
+- **Valuation:** owner earnings ~$560M; EV ~$7.7B = ~14x. At 5% growth and an 11x exit: intrinsic $174.40, 20%-a-year price
+  **$86.83**; expected return at $156.43 is ~8% a year [Inference].
+
+## 1. Numbers
+
+| Year | Sales $M | Op. profit $M | Net income $M | EPS | Dividend |
+|---|---|---|---|---|---|
+| 2020 | 801 | -461 | -607 | -14.28 | 2.44 |
+| 2021 | 1,510 | 152 | 44 | 1.03 | 4.86 |
+| 2022 | 2,965 | 450 | 348 | 8.58 | 0 |
+| 2023 | 3,457 | 807 | 514 | 12.78 | ~3.3 |
+| 2024 | 3,446 | 753 | 608 | 14.55 | 3.22 |
+| 2025 | 3,618 | 819 | 672 | 16.28 | 6.44 |
+| Last 4 quarters | 4,279 | 791 | 629 | 15.30 | 6.84 |
+
+## 2. Valuation
+
+See valuation.md.
+
+## 3. Verdict
+
+**Watch.** A high-quality airline at a fair price; still an airline. Buy price $86.83.

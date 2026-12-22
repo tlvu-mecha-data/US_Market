@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] operating profit ~780 (2023-25: 807, 753, 819; last four quarters 791) x (1-0.13 tax, Panama) = ~679 -
+# aircraft spending above depreciation counted as upkeep ~100 (capex 630-850 vs D&A 306-365; most is fleet growth) - stock pay
+# ~10 = ~570, taken as ~560. Airlines need spare cash: ~300 of cash kept as operating cash (tickets sold ahead ~1.2B).
+ticker: CPA
+name: Copa Holdings, S.A.
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Panama-based airline running a hub that connects North,
+  Central and South America, plus low-cost Wingo in Colombia [Reference]. Lost $607M in 2020 (pandemic) but no bankruptcy; profit
+  $508-672M a year since 2023 [Fact]. Q2 2026 operating profit fell to $92M [Fact]. Long-term investments 352 (deposits and other)
+  treated as non-operating.
+market:
+  price: 156.43
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 41.0
+balance_sheet:
+  short_term_debt: 283
+  long_term_debt: 2138
+  lease_liabilities: 208
+  cash: 1259
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 352
+history:
+- {year: 2022, revenue: 2965, net_income: 348, dividends: 0, buybacks_net: 0, equity_end: 1900, d_and_a: 268, capex: 450, sbc: 0}
+- {year: 2023, revenue: 3457, net_income: 514, dividends: 134, buybacks_net: 106, equity_end: 2200, d_and_a: 306, capex: 630, sbc: 0}
+- {year: 2024, revenue: 3446, net_income: 608, dividends: 269, buybacks_net: 87, equity_end: 2450, d_and_a: 331, capex: 656, sbc: 0}
+- {year: 2025, revenue: 3618, net_income: 672, dividends: 266, buybacks_net: 9, equity_end: 2850, d_and_a: 365, capex: 847, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 560
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.13
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
