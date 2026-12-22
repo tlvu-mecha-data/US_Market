@@ -1852,6 +1852,23 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-149 | ~~AVO~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $1.08 | 2026-12-22 |
 | CDS-150 | ~~VFF~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-151 | ~~DDL~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (business sold) | 2026-12-22 |
+| CDS-152 | ~~GO~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (39x owner earnings, write-downs) | 2026-12-22 |
+| CDS-153 | WEST | beverages | neutral | Duet | in progress | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-154 | DNUT | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-155 | VITL | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22); takes over HCS-64, which skipped it | 2026-12-22 |
+| CDS-156 | OTLY | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-157 | BGS | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-158 | USNA | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-159 | CLW | materials | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-160 | NUS | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22); takes over HCS-89, which skipped it | 2026-12-22 |
+| CDS-161 | BRCC | beverages | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-162 | LMNR | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-163 | BYND | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-164 | MED | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-165 | ZVIA | beverages | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-166 | LFVN | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-167 | SOWG | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-168 | HAIN | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 

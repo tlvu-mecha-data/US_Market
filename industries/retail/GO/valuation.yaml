@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GO"
+name: "Grocery Outlet Holding Corp."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Profit too thin for the price: about $40M of owner earnings against a ~$1.5B EV (39x); two goodwill write-downs ($309M FY2025, $176M Q1 FY2026); 20%-a-year price below zero"
+risk: high                 # two goodwill write-downs in a row, thin margins, profit falling
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 FY2025-Q3 FY2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, loss-making staples pass). Discount grocer selling closeouts and overstock through ~550 independently operated stores (California and the West) [Reference]. Revenue $3.08B (FY2021) to $4.69B (FY2025); operating profit $89M, $94M, $120M, $78M, then -$222M in FY2025 after $309M of one-time charges (mostly goodwill, which fell from $783M to $634M), and -$178M in Q1 FY2026 after $176M more (goodwill $476M by Oct 2026) [Fact, Webull]. Before those charges, operating profit was ~$87M in FY2025 and ~$67M over the last four quarters [Inference, from Webull]. Debt $502M, cash $60M (Oct 2026). Stock-based pay not shown in Webull: TODO: need 10-K."
+
+market:
+  price: 10.88             # Webull 2026-12-22 intraday
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 100.3  # Q3 FY2026 diluted average
+
+balance_sheet:
+  period: "Q3 FY2026 (3 Oct 2026)"
+  short_term_debt: 15.0
+  long_term_debt: 487.0
+  lease_liabilities: 0     # operating leases left out: rent is already inside operating profit
+  cash: 59.8
+  short_term_investments: 0
+  operating_cash_needed: 40    # [Inference] till cash across ~550 stores
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 3079.6, net_income: 62.3, dividends: 0, buybacks_net: 0, equity_end: 1009.3, d_and_a: 68.4, capex: 0, sbc: , interest_expense: 15.6, other_adjustments: 0}
+  - {year: 2022, revenue: 3578.1, net_income: 65.1, dividends: 0.1, buybacks_net: -3.4, equity_end: 1110.2, d_and_a: 78.3, capex: 130.5, sbc: , interest_expense: 18.0, other_adjustments: 0}
+  - {year: 2023, revenue: 3969.5, net_income: 79.4, dividends: 0, buybacks_net: -0.1, equity_end: 1219.3, d_and_a: 88.0, capex: 169.0, sbc: , interest_expense: 16.3, other_adjustments: 0}
+  - {year: 2024, revenue: 4371.5, net_income: 39.5, dividends: 0, buybacks_net: 72.5, equity_end: 1197.4, d_and_a: 108.2, capex: 186.6, sbc: , interest_expense: 22.1, other_adjustments: 0}
+  - {year: 2025, revenue: 4688.8, net_income: -224.9, dividends: 0, buybacks_net: -0.7, equity_end: 983.7, d_and_a: 130.4, capex: 198.3, sbc: , interest_expense: 27.5, other_adjustments: 308.7}
+
+assumptions:
+  normalized_owner_earnings: 40    # UNLEVERED [Inference]. Operating profit before one-time charges ~$75M (FY2021-25 average ~$94M,
+                                   # last four quarters ~$67M) x 0.75 after tax = $56M, plus D&A ~$130M minus ~$120M of upkeep capex,
+                                   # less ~$25M stock-based pay (estimate; TODO: need 10-K) = ~$40M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -9373,3 +9373,5 @@ Energy Fuels (US uranium mills and mines, rare-earth processing, heavy-mineral s
 
 ## 2026-12-22 — SMR — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 NuScale Power (small modular nuclear reactor design; no plant yet built). Too hard: tiny revenue (~440x sales) and losses every year (EPS -$2.17 last fiscal year, Webull snapshot); value depends on first orders and on building the first plants. Price $3.01 (Dec 21 close), ~$1.2B.
+## 2026-12-22 — GO — Too hard (Duet, loss-making staples pass)
+GO (Grocery Outlet). Too hard: owner earnings ~$40M against EV ~$1.5B (39x); $309M and $176M of one-time charges (mostly goodwill) in FY2025 and Q1 FY2026; 4-year ROE -0.5%, fails the retained earnings test. Reference intrinsic $1.06 vs $10.88; 20%-a-year price below zero. Source: Webull. Details: industries/retail/GO/.

@@ -663,3 +663,4 @@ by the screening code; move one here when a person has looked at it.
 | NEXT | energy | 2026-12-22 | no revenue | NextDecade: LNG terminal under construction; no revenue yet (Webull snapshot, Duet) | after the first trains run for a few years |
 | UUUU | energy | 2026-12-22 | no record | Energy Fuels: uranium and rare earths; losses, ~13.5x sales (Webull snapshot, Duet) | several years of profitable production |
 | SMR | electrical_equipment | 2026-12-22 | no revenue | NuScale Power: reactor designer, no plant built; losses, ~440x sales (Webull snapshot, Duet) | after paid plant orders and deliveries |
+| GO | retail | 2026-12-22 | valuation | Profit too thin for the price (~39x owner earnings), two goodwill write-downs FY2025-26; reference intrinsic $1.06 vs $10.88 (Duet). Details: `industries/retail/GO/` | revisit if operating profit > $150M |
