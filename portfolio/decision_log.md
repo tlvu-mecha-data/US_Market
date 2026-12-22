@@ -7661,3 +7661,7 @@ Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49,
 - Write-up: see the company folder (Duet mid/small cap lane).
 
 Watch, buy price $25.91 vs $66.55 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$4.65B. EV US$82B, 17.5x. Exit 10x, MOS 30%. Intrinsic $42.84. Expected ~-1.7%/yr. Q3 2026 record AFFO C$6.71B; company net debt C$1.75B; buybacks C$750M/month. 20-cent test n/a.
+
+## 2026-12-22 — FAC — Too hard (Duet)
+- FAC: Too hard. No operating record in the data (looks like a former blank-check company).
+- Revisit: Two years of reported results from the operating business.
