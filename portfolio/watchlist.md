@@ -1098,6 +1098,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [INCY](../industries/pharma_biotech/INCY/research.md) | pharma_biotech | neutral | $116.26 | 2026-12-21 | $63.38 | **$38.03** | 205.7% above | -13.3% | 19.5% | — | EV/OE 23.9x | 2026-12-22 |
 |  | [WH](../industries/restaurants_leisure/WH/research.md) | restaurants_leisure | neutral | $75.54 | 2026-12-21 | $50.38 | **$24.70** | 205.8% above | 4.8% | 31.3% | — | EV/OE 19.8x | 2026-12-22 |
 |  | [IDXX](../industries/pharma_biotech/IDXX/research.md) | pharma_biotech | neutral | $710.73 | 2026-12-18 | $309.58 | **$232.18** | 206.1% above | -1.3% | 96.3% | 44.2% | EV/OE 47.5x | 2026-12-21 |
+|  | [WKC](../industries/energy/WKC/research.md) | energy | neutral | $35.03 | 2026-12-21 | $24.60 | **$11.40** | 207.4% above | 1.8% | — | — | EV/OE 14.5x | 2026-12-22 |
 |  | [VRSK](../industries/financial_data_exchanges/VRSK/research.md) | financial_data_exchanges | tailwind | $204.88 | 2026-12-17 | $102.51 | **$66.63** | 207.5% above | 0.5% | 314.1% | — | EV/OE 34.5x | 2026-12-17 |
 |  | [OSPN](../industries/it_services/OSPN/research.md) | it_services | headwind | $26.76 | 2026-12-22 | $13.38 | **$8.70** | 207.6% above | -7.5% | — | — | EV/OE 27.8x | 2026-12-22 |
 |  | [DXPE](../industries/business_services/DXPE/research.md) | business_services | neutral | $164.47 | 2026-12-18 | $115.97 | **$53.45** | 207.7% above | 1.1% | 15.4% | — | EV/OE 23.3x | 2026-12-21 |
@@ -1300,6 +1301,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IRT](../industries/real_estate/IRT/research.md) | real_estate | neutral | $15.27 | 2026-12-19 | $9.01 | **$3.39** | 350.8% above | 4.8% | 2.3% | — | EV/OE 19.4x | 2026-12-22 |
 |  | [AM](../industries/energy/AM/research.md) | energy | neutral | $20.98 | 2026-12-19 | $11.28 | **$4.65** | 351.4% above | -2.2% | 17.2% | — | EV/OE 20.8x | 2026-12-22 |
 |  | [NATL](../industries/tech_hardware/NATL/research.md) | tech_hardware | headwind | $49.87 | 2026-12-22 | $34.63 | **$10.93** | 356.2% above | 3.1% | — | — | EV/OE 15.4x | 2026-12-22 |
+|  | [MTX](../industries/materials/MTX/research.md) | materials | neutral | $55.03 | 2026-12-21 | $42.81 | **$11.97** | 359.8% above | 2.1% | — | -32.5% | EV/OE 14.9x | 2026-12-22 |
 |  | [SWIM](../industries/restaurants_leisure/SWIM/research.md) | restaurants_leisure | neutral | $8.66 | 2026-12-21 | $4.36 | **$1.88** | 360.1% above | -5.1% | — | — | EV/OE 24.6x | 2026-12-22 |
 |  | [OTEX](../industries/software/OTEX/research.md) | software | neutral | $21.36 | 2026-12-22 | $21.59 | **$4.63** | 361.2% above | 6.1% | — | — | EV/OE 10.3x | 2026-12-22 |
 |  | [SCCO](../industries/materials/SCCO/research.md) | materials | headwind | $142.96 | 2026-12-19 | $51.55 | **$30.93** | 362.2% above | -10.7% | — | 118.2% | EV/OE 39.4x | 2026-12-22 |

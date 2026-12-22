@@ -9346,3 +9346,8 @@ AMR (Alpha Metallurgical Resources, Appalachian met coal). Buy $111.24 vs $142.3
 - Price $20.59 (Webull 2026-12-22). Small industrial net-lease REIT, ~15x owner earnings. Expected ~6%/yr.
 - Main risk: a dividend cut if sale gains stop.
 - Write-up: industries/real_estate/OLP/.
+## 2026-12-22 — MTX — Watch, buy price $11.97 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+MTX (Minerals Technologies, bentonite, calcium carbonate, talc). Buy $11.97 vs $55.03 (Dec 21 close), expected ~2.1%/yr. EV ~$2.5B counting ~$0.2B for talc claims, on ~$175M unlevered owner earnings (~14x). Profitable 2020-24; 2025 loss -$18M after a ~$215M talc charge; debt ~$0.96B. Lean pass on Webull only. High risk, MOS 35%.
+
+## 2026-12-22 — WKC — Watch, buy price $11.40 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+WKC (World Kinect, formerly World Fuel Services; aviation, marine and land fuel distribution). Buy $11.40 vs $35.03 (Dec 21 close), expected ~1.8%/yr. EV ~$2.3B on ~$165M unlevered owner earnings (~14x). Normal net income ~$85M on ~$40B revenue; 2025 loss -$614M with ~$758M of charges; ~$3.1B receivables. Lean pass on Webull only. High risk, MOS 35%.

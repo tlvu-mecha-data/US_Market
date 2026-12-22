@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "MTX"
+name: "Minerals Technologies Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # talc injury claims (BMI Oldco bankruptcy, 2023-) behind the 2025 loss; cyclical industrial minerals; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Bentonite clays (cat litter, foundry, drilling), calcium carbonate made at paper mills, talc, and refractory/environmental products. Net income $84-171M (2020-24); 2025 loss -$18M after a ~$215M charge (talc claims, Webull 'other operating expense'). Debt $958M, cash $379M (Oct 2026). Shares 34.2M (2020) -> 31.1M. TODO: talc settlement amount and timing from the 10-K."
+
+market:
+  price: 55.03
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 31.4
+
+balance_sheet:
+  period: "Q3 2026 (4 Oct 2026)"
+  short_term_debt: 6
+  long_term_debt: 1167      # $952M debt + ~$215M counted for the talc settlement charge taken in 2025 [Inference; TODO: 10-K]
+  lease_liabilities: 0      # TODO: operating leases from the 10-K
+  cash: 372
+  short_term_investments: 7
+  operating_cash_needed: 60
+  minority_interest: 33
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1595, net_income: 112, dividends: 7, buybacks_net: 38, equity_end: , d_and_a: 94, capex: 76, sbc: , interest_expense: 38, other_adjustments: 21}
+  - {year: 2021, revenue: 1858, net_income: 164, dividends: 7, buybacks_net: 62, equity_end: , d_and_a: 95, capex: 280, sbc: , interest_expense: 37, other_adjustments: 5}
+  - {year: 2022, revenue: 2126, net_income: 122, dividends: 7, buybacks_net: 50, equity_end: , d_and_a: 94, capex: 82, sbc: , interest_expense: 44, other_adjustments: 48}
+  - {year: 2023, revenue: 2170, net_income: 84, dividends: 8, buybacks_net: 9, equity_end: , d_and_a: 95, capex: 94, sbc: , interest_expense: 59, other_adjustments: 108}
+  - {year: 2024, revenue: 2119, net_income: 167, dividends: 13, buybacks_net: 48, equity_end: , d_and_a: 95, capex: 90, sbc: , interest_expense: 56, other_adjustments: 1}
+  - {year: 2025, revenue: 2073, net_income: -18, dividends: 14, buybacks_net: 56, equity_end: , d_and_a: 91, capex: 107, sbc: , interest_expense: 55, other_adjustments: 240}
+
+assumptions:
+  normalized_owner_earnings: 175   # UNLEVERED. [Inference] normal net income ~$140M (2020-24 average $130M without the 2023 and 2025
+                                   # charges) + D&A ~$93M - capex ~$90M - stock pay ~$12M, + after-tax interest ~$44M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

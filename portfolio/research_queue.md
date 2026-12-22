@@ -651,10 +651,10 @@ below are free for whichever worker runs out first (rule 5).
 | IM-192 | NGL | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-193 | ULCC | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-194 | ~~AMR~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $111.24 (price $142.33, ~12.6%/yr). Met coal; no debt, shares cut by a third since 2022; ~6x normalized owner earnings | 2026-12-22 |
-| IM-195 | WKC | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-195 | ~~WKC~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.40 (price $35.03, ~1.8%/yr). Fuel distributor on ~0.2-0.3% margins; 2025 loss from ~$758M write-downs; ~14x owner earnings | 2026-12-22 |
 | IM-196 | DNN | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-197 | NEXT | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-198 | MTX | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-198 | ~~MTX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.97 (price $55.03, ~2.1%/yr). Industrial minerals; 2025 loss from a ~$215M talc claims charge; ~14x owner earnings | 2026-12-22 |
 | IM-199 | CC | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-200 | UUUU | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-201 | WERN | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
