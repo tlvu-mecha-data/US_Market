@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CHWY"
+name: "Chewy, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US online pet supplies seller; ~80% of sales on Autoship repeat orders, plus pet pharmacy and
+                           # vet clinics [Reference]; thin margin, big stock-based pay; BC Partners still a large owner [Reference]
+tailwind: positive         # pet spending keeps rising; more pet food and medicine bought online [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (fiscal years end ~Feb 1) and quarters to Q3 2026 (Nov 1, 2026); Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Feb 1, 2026). Operating profit is after stock-based pay (GAAP), so SBC is already deducted. FY2025 net income $393M included a ~$257M tax benefit (deferred tax release, Webull). Between Feb and Nov 2026 goodwill and intangibles rose by ~$440M (an acquisition; TODO: need 10-Q for what was bought) and $588M of debt appeared; buybacks of ~$1.2B over FY2025-26 (Webull)."
+
+market:
+  price: 28.10             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 402.2  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (1 Nov 2026)"
+  short_term_debt: 4.5
+  long_term_debt: 588
+  lease_liabilities: 0
+  cash: 611
+  short_term_investments: 2
+  operating_cash_needed: 300  # [Inference] large payables-funded working capital
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 8967, net_income: -75, dividends: 0, buybacks_net: -42, equity_end: 15, d_and_a: 55, capex: 193, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2023, revenue: 10119, net_income: 50, dividends: 0, buybacks_net: 0, equity_end: 160, d_and_a: 83, capex: 230, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2024, revenue: 11148, net_income: 40, dividends: 0, buybacks_net: 0, equity_end: 510, d_and_a: 110, capex: 143, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2025, revenue: 11861, net_income: 393, dividends: 0, buybacks_net: 943, equity_end: 261, d_and_a: 115, capex: 144, sbc: , interest_expense: 0, other_adjustments: -257}
+  - {year: 2026, revenue: 12602, net_income: 223, dividends: 0, buybacks_net: 263, equity_end: 498, d_and_a: 129, capex: 129, sbc: , interest_expense: 2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 285   # UNLEVERED [Inference]. TTM GAAP operating profit $396M less a $24M one-off gain = ~$372M (already after
+                                   # stock-based pay) x 0.76 = ~$283M + D&A ~$145M - capex ~$140M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.09                 # [Inference] ~6% sales growth plus slowly rising margin
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # no dividend; buybacks
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -6622,3 +6622,9 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 ## 2026-12-22 — CHT — Watch $14.84 vs $52.71; ~33x owner earnings; 20c n/a (pays out all)
 - Biggest risk: price; government owner; Taiwan
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CHWY (Chewy): Watch at $9.84
+
+- Decision: **Watch**, buy price $9.84 (intrinsic $14.06 less 30%; 20%/yr price $11.09). Price $28.10 (Dec 21 close), about -1%/yr expected.
+- Why: leading online pet supplier with sticky repeat orders, but GAAP operating margin ~3% after stock pay; EV ~40x owner earnings.
+- Main risk: thin margins against Amazon and Walmart; new debt and an acquisition in 2026.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
