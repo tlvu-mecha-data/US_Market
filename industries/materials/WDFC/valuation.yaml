@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] FY2026 (to Aug) operating profit 109 (15.8% of 688 sales) x (1-0.23) = ~84 - stock pay ~8 (est.)
+# + small amortisation = ~78. ~80 used. Capex (~7) below D&A (~12).
+ticker: WDFC
+name: WD-40 Company
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (August years), FY2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). WD-40 multi-use spray and Specialist maintenance products, plus smaller home
+  care brands it is selling [Reference]. Outsources manufacturing; ~55% gross margin. Debt 86 vs cash 71. Pays ~65% of profit as dividends.
+market:
+  price: 228.13
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 13.5
+balance_sheet:
+  short_term_debt: 1
+  long_term_debt: 85
+  lease_liabilities: 0
+  cash: 71
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 519, net_income: 67, dividends: 42, buybacks_net: 29, equity_end: 210, d_and_a: 8, capex: 8, sbc: 0}
+- {year: 2023, revenue: 537, net_income: 66, dividends: 45, buybacks_net: 10, equity_end: 220, d_and_a: 8, capex: 7, sbc: 0}
+- {year: 2024, revenue: 591, net_income: 70, dividends: 47, buybacks_net: 8, equity_end: 230, d_and_a: 11, capex: 4, sbc: 0}
+- {year: 2025, revenue: 620, net_income: 91, dividends: 50, buybacks_net: 12, equity_end: 260, d_and_a: 10, capex: 5, sbc: 0}
+- {year: 2026, revenue: 688, net_income: 82, dividends: 54, buybacks_net: 30, equity_end: 273, d_and_a: 12, capex: 7, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 80
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

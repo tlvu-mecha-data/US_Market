@@ -7203,3 +7203,6 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Method: unlevered owner earnings ~$950M, EV/OE 25x, growth 15% then 8%, exit 20x, MOS 40%.
 - Review on: 2026 results and 2027 guidance (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — WDFC — Watch $75.89 vs $228.13; ~39x owner earnings; ~-2%/yr; 20c ~11c (fails, pays out most)
+- Biggest risk: price; slow profit growth
+- Write-up: see the company folder (Duet mid/small cap lane).
