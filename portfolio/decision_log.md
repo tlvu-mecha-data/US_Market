@@ -7771,3 +7771,10 @@ Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $29.69 (Webull 2026-12-22). Owner earnings ~$375M; EV ~$11.2B (~30x). Expected ~-5.8%/yr.
 - Main risk: high capital spending and debt while defense and airline demand swing.
 - Write-up: industries/tech_hardware/CAE/.
+
+
+## 2026-12-22 — JOUT: Watch at $19.92
+
+- Decision: **Watch**, buy price $19.92 (40% MOS on intrinsic $33.20; 20%/yr price $21.35). Price $24.54 (Dec 21 close), ~14%/yr expected if margins recover to ~5%.
+- Why: debt-free with $127M cash; strong fishing-electronics brands; but losses before one-offs for three years and Q4 FY2026 sales -23%.
+- Plain-English doc: pending (Claude Docs daily limit).
