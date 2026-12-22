@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NATR"
+name: "Nature's Sunshine Products, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # direct-selling (network of independent sellers) rules, China and Asia exposure; no debt, steady sales
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, staples group). Herbal supplements and vitamins sold through independent distributors and online in Asia, Europe and North America [Reference]. Revenue $385M (2020) to $480M (2025); operating profit $21.5M, $34.7M, $16.3M, $18.7M, $20.1M, $24.7M; last four quarters $25.6M [Fact, Webull]. No debt; cash $89M (Sep 2026). Buybacks $6-16M a year since 2021 and a $19.9M special dividend in 2021; shares down from 20.3M (2021) to 17.9M [Fact, Webull]. Tax rate high (~30-60% of pre-tax profit in some years) [Fact, Webull]. Q3 2026: sales -9% (Asia -15%), operating profit $5.3M vs $9.0M; 2026 outlook cut to sales $460-470M and adjusted EBITDA $44-48M; CEO Ken Romanzi (Terrence Moorehead said in Jun 2025 he would step down) [Reference: Q3 2026 release via Morningstar/GlobeNewswire; RTTNews Jun 2025]."
+
+market:
+  price: 10.365            # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 17.87  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 89.4
+  short_term_investments: 0
+  operating_cash_needed: 25    # [Inference] working cash across ~40 countries
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 385.2, net_income: 21.3, dividends: 0, buybacks_net: -0.5, equity_end: 155.4, d_and_a: 10.7, capex: 4.9, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2021, revenue: 444.1, net_income: 28.9, dividends: 19.9, buybacks_net: 9.7, equity_end: 158.2, d_and_a: 11.2, capex: 6.7, sbc: , interest_expense: 0.2, other_adjustments: 0}
+  - {year: 2022, revenue: 421.9, net_income: -0.4, dividends: 0, buybacks_net: 13.6, equity_end: 142.9, d_and_a: 11.0, capex: 7.6, sbc: , interest_expense: 0.3, other_adjustments: 0}
+  - {year: 2023, revenue: 445.3, net_income: 15.1, dividends: 0, buybacks_net: 6.4, equity_end: 154.1, d_and_a: 11.8, capex: 10.5, sbc: , interest_expense: 0.5, other_adjustments: 5.7}
+  - {year: 2024, revenue: 454.4, net_income: 7.7, dividends: 0, buybacks_net: 8.9, equity_end: 155.3, d_and_a: 14.2, capex: 11.0, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2025, revenue: 480.1, net_income: 19.5, dividends: 0, buybacks_net: 16.3, equity_end: 161.6, d_and_a: 13.8, capex: 6.5, sbc: , interest_expense: 0.1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 17    # UNLEVERED [Inference]. Operating profit ~$22M (2023-TTM average $22M; Q3 2026 down 41%) x 0.68
+                                   # after its high tax rate = $15M, plus D&A ~$14M minus maintenance capex ~$10M, less ~$2M for 2026 decline = ~$17M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.32
+  growth_1_5: 0.02
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

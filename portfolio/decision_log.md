@@ -9130,3 +9130,10 @@ Genesis Energy LP (offshore Gulf of Mexico oil pipelines, marine barges and tank
 
 ## 2026-12-22 — CVLG — Watch, buy price $9.08 (Duet)
 - Price $32.15 (Dec 19 close), ~-2%/yr. Freight slump, profit $109M (2022) to $7M (2025), debt $288M. Details: `industries/transportation/CVLG/`.
+
+
+## 2026-12-22 — NATR: Watch at $9.50
+
+- Decision: **Watch**, buy price $9.50 (intrinsic $16.09). Price $10.37 (Dec 21 close), about 9% above; ~16% a year expected.
+- Why: debt-free, ~7x owner earnings, steady buybacks; but flat profit, fails the 20-cent test, 2026 sales falling in Asia.
+- Plain-English doc: pending (Claude Docs daily limit).
