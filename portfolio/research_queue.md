@@ -560,6 +560,24 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T38 | ~~TTD~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $8.51 (intrinsic $14.18; close $15.29, ~19x OE ~$0.32B after stock pay, ~6%/yr). Largest independent ad-buying platform; shares down from $40.90 high as growth slows and Amazon competes; no debt, $1.65B cash; high risk, 40% MOS. Claude Doc pending. `industries/internet_platforms/TTD/` | 2026-12-22 |
 | T39 | CRDO | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
 | T40 | HUBS | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; HUBSPOT INC | 2026-12-22 |
+| T41 | TYL | software | see industry | Duet | open | S&P 500; no deep dive yet; TYLER TECHNOLOGIES INC | 2026-12-22 |
+| T42 | GDDY | software | see industry | Duet | open | S&P 500; no deep dive yet; GoDaddy Inc. | 2026-12-22 |
+| T43 | LYV | media_entertainment | see industry | Duet | open | S&P 500; no deep dive yet; Live Nation Entertainment, Inc. | 2026-12-22 |
+| T44 | JBL | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; JABIL INC | 2026-12-22 |
+| T45 | ON | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; ON SEMICONDUCTOR CORP | 2026-12-22 |
+| T46 | Q | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; Qnity Electronics, Inc. | 2026-12-22 |
+| T47 | HPQ | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; HP INC | 2026-12-22 |
+| T48 | TRMB | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; TRIMBLE INC. | 2026-12-22 |
+| T49 | NTAP | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; NetApp, Inc. | 2026-12-22 |
+| T50 | PTC | software | see industry | Duet | open | S&P 500; no deep dive yet; PTC INC. | 2026-12-22 |
+| T51 | VRSN | software | see industry | Duet | open | S&P 500; no deep dive yet; VERISIGN INC/CA | 2026-12-22 |
+| T52 | FFIV | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; F5, INC. | 2026-12-22 |
+| T53 | GEN | software | see industry | Duet | open | S&P 500; no deep dive yet; Gen Digital Inc. | 2026-12-22 |
+| T54 | ZBRA | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; ZEBRA TECHNOLOGIES CORP | 2026-12-22 |
+| T55 | SMCI | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; Super Micro Computer, Inc. | 2026-12-22 |
+| T56 | AKAM | software | see industry | Duet | open | S&P 500; no deep dive yet; AKAMAI TECHNOLOGIES INC | 2026-12-22 |
+| T57 | SWKS | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; SKYWORKS SOLUTIONS, INC. | 2026-12-22 |
+| T58 | MTCH | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Match Group, Inc. | 2026-12-22 |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
