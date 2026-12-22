@@ -771,8 +771,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-083 | ~~ADT~~ | business_services | neutral | Duet | done | Skipped 2026-12-22: price jumped from ~$6.90 to ~$9.86 in the week of 30 Oct 2026 and has sat at $9.87-$9.98 since on heavy volume, which looks like a pending cash takeover near $10 a share [Inference; no deal news found in Webull's feed]; little upside left, check again if a deal fails | 2026-12-22 |
 | IMS-084 | ~~AROC~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.30 (price $27.93, ~3.6%/yr) | 2026-12-22 |
 | IMS-085 | ~~PRIM~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $30.96 (price $74.47, ~2.9%/yr) | 2026-12-22 |
-| IMS-086 | OGS | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ONE Gas, Inc., public float $4.2B | 2026-12-22 |
-| IMS-087 | SKYW | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: SKYWEST INC, public float $4.2B | 2026-12-22 |
+| IMS-086 | ~~OGS~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $31.39 (price $84.06, ~4.0%/yr) | 2026-12-22 |
+| IMS-087 | SKYW | transportation | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: SKYWEST INC, public float $4.2B | 2026-12-22 |
 | IMS-088 | ENS | electrical_equipment | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: EnerSys, public float $4.2B | 2026-12-22 |
 | IMS-089 | SXT | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: SENSIENT TECHNOLOGIES CORP, public float $4.1B | 2026-12-22 |
 | IMS-090 | MGY | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Magnolia Oil & Gas Corp, public float $4.1B | 2026-12-22 |

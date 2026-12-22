@@ -6168,3 +6168,9 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Price $25.56 (Webull close 2026-12-19), TTM EPS $2.90 (8.8x), book $29.49/share (0.87x), 3.8% yield. Expected ~11.8%/yr.
 - ROE ~7.5% average, ~10% after the 2024 balance-sheet clean-up; 20c test ~22c on paper but weak in substance.
 - Main risk: middling returns and the push into commercial lending. Write-up: industries/banks/ASB/.
+## 2026-12-22 — OGS (ONE Gas) — Watch at $31.39 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $31.39 (intrinsic $41.85 less 25%). Price $84.06 (2026-12-19); ~4.0%/yr expected.
+- Why: Oklahoma/Kansas/Texas gas utility, steady EPS growth, ROE ~8%, $3.5B debt; ~18x earnings, 1.5x book.
+- Method: P/B-ROE (type financial): ROE 8.3%, EPS $4.60, growth 5%/4%, exit 1.3x book, MOS 25%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
