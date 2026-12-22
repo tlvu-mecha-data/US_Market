@@ -11249,3 +11249,5 @@ FUN (Six Flags Entertainment Corporation). Too hard: $1.6B of write-downs and a 
 - Price $7.50 (Webull 2026-12-22). Travel site with shrinking traffic at ~16x owner earnings; re-valued from Too hard. Expected ~-7%/yr.
 - Main risk: AI search cutting traffic faster, while debt stays.
 - Write-up: industries/internet_platforms/TRIP/.
+## 2026-12-22 — FOXF — Too hard (Duet, mid/small consumer)
+FOXF (Fox Factory Holding Corp.). Too hard: $571M of write-downs and a $545M loss in 2025; profit fell from $121M (2023) to near zero before that; debt from acquisitions. Not valued. Source: Webull. Details: industries/autos/FOXF/.
