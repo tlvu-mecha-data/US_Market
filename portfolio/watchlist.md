@@ -62,6 +62,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.78 | 2026-12-21 | $150.88 | **$96.36** | 17.0% above | 15.3% | 25.1% | — | EV/OE 11.3x | 2026-12-21 |
 |  | [NWG](../industries/banks/NWG/research.md) | banks | neutral | $15.04 | 2026-12-22 | $20.94 | **$12.79** | 17.6% above | 15.7% | 12.1% | 25.2% | P/B 1.03x | 2026-12-22 |
 |  | [BCS](../industries/banks/BCS/research.md) | banks | neutral | $20.68 | 2026-12-22 | $26.98 | **$17.53** | 17.9% above | 16.6% | 7.7% | 24.7% | P/B 0.68x | 2026-12-22 |
+|  | [HVT](../industries/retail/HVT/research.md) | retail | neutral | $21.61 | 2026-12-21 | $28.62 | **$18.26** | 18.3% above | 13.6% | 20.6% | — | EV/OE 8.9x | 2026-12-22 |
 |  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $90.66 | 2026-12-18 | $127.30 | **$76.38** | 18.7% above | 15.5% | 39.6% | 43.7% | EV/OE 10.8x | 2026-12-21 |
 |  | [PNFP](../industries/banks/PNFP/research.md) | banks | neutral | $85.13 | 2026-12-19 | $103.67 | **$71.54** | 19.0% above | 15.5% | 9.6% | 14.9% | P/B 0.88x | 2026-12-22 |
 |  | [GAP](../industries/retail/GAP/research.md) | retail | neutral | $18.98 | 2026-12-21 | $28.39 | **$15.95** | 19.0% above | 14.5% | 16.5% | — | EV/OE 7.2x | 2026-12-22 |
@@ -1191,6 +1192,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KHC](../industries/food_household/KHC/research.md) | food_household | headwind | $23.54 | 2026-12-21 | $13.77 | **$2.67** | 783.0% above | -0.4% | 1.3% | — | EV/OE 15.1x | 2026-12-22 |
 |  | [BCO](../industries/transportation/BCO/research.md) | transportation | neutral | $125.16 | 2026-12-19 | $81.48 | **$13.58** | 821.5% above | 1.0% | 41.6% | — | EV/OE 20.9x | 2026-12-22 |
 |  | [KMI](../industries/energy/KMI/research.md) | energy | neutral | $33.10 | 2026-12-21 | $15.53 | **$3.56** | 829.6% above | -3.2% | 8.1% | — | EV/OE 23.1x | 2026-12-21 |
+|  | [PMTS](../industries/media_entertainment/PMTS/research.md) | media_entertainment | neutral | $27.78 | 2026-12-22 | $29.99 | **$2.97** | 833.8% above | 1.7% | — | -1.0% | EV/OE 12.7x | 2026-12-22 |
 |  | [ORA](../industries/utilities/ORA/research.md) | utilities | tailwind | $91.14 | 2026-12-19 | $12.66 | **$8.86** | 928.6% above | -1.7% | 4.5% | 3.9% | P/B 2.13x | 2026-12-22 |
 |  | [AMRX](../industries/pharma_biotech/AMRX/research.md) | pharma_biotech | neutral | $21.84 | 2026-12-21 | $12.72 | **$1.97** | 1006.2% above | -3.6% | — | — | EV/OE 21.7x | 2026-12-22 |
 |  | [GIS](../industries/food_household/GIS/research.md) | food_household | headwind | $30.07 | 2026-12-21 | $18.54 | **$2.67** | 1027.5% above | 2.1% | 20.0% | — | EV/OE 15.0x | 2026-12-22 |
