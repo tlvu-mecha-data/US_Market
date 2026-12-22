@@ -601,10 +601,10 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-32 | ~~ESS~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $100.79 (intrinsic $165; price $271.48, 21x EV/OE ~$1.15B, ~5%/yr). West Coast apartments, low supply | 2026-12-22 |
 | 82-33 | ~~KIM~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.76 (intrinsic $19; price $24.46, 17.3x EV/OE ~$1.42B, ~6.9%/yr). Grocery-anchored centres, 3% growth | 2026-12-22 |
 | 82-34 | ~~HST~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.98 (intrinsic $21; price $23.85, 16.3x EV/OE ~$1.25B, ~4%/yr). Luxury hotels, low debt, cyclical | 2026-12-22 |
-| 82-35 | INVH | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Invitation Homes, single-family rental REIT, $16B | 2026-12-22 |
-| 82-36 | AIZ | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Assurant, specialty insurer, $15B | 2026-12-22 |
-| 82-37 | EG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Everest Group, reinsurer, $14B | 2026-12-22 |
-| 82-38 | DOC | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Healthpeak, healthcare REIT, $14B | 2026-12-22 |
+| 82-35 | ~~INVH~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.96 (intrinsic $21; price $27.12, 18.4x EV/OE ~$1.35B, ~7.7%/yr). Single-family rentals; FTC 2024 fee settlement | 2026-12-22 |
+| 82-36 | ~~AIZ~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $170.21 (intrinsic $262; price $300.49, 2.47x book, ~5.8%/yr). Device protection/warranties; customer concentration | 2026-12-22 |
+| 82-37 | EG | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Everest Group, reinsurer, $14B | 2026-12-22 |
+| 82-38 | DOC | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Healthpeak, healthcare REIT, $14B | 2026-12-22 |
 | 82-39 | ~~MAA~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $56.21 (intrinsic $96; price $118.34, 17.4x EV/OE ~$1.13B, ~8.4%/yr). Sun Belt apartments, supply wave easing | 2026-12-22 |
 | 82-40 | WY | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Weyerhaeuser, timber REIT, $13B | 2026-12-22 |
 | 82-41 | ERIE | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Erie Indemnity, insurance manager, $13B | 2026-12-22 |

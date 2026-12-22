@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: AIZ
+name: Assurant, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metrics); Webull Dec 22 snapshot (book $121.88, TTM EPS $23.75, price)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Phone and device protection (carrier programmes), vehicle service contracts, renters and lender-placed homeowners insurance. 10-yr ROE avg 12.2%, worst
+  5.1%; 2025 17.1%. Normal ROE 16% x book = ~$19.50 [Inference].
+market:
+  price: 300.49
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 50.5
+history:
+- year: 2015
+  net_income: 141.6
+  dividends: 94.2
+  buybacks_net: 0
+  equity_end: 4524.0
+- year: 2016
+  net_income: 565.4
+  dividends: 125.3
+  buybacks_net: 0
+  equity_end: 4098.1
+- year: 2017
+  net_income: 519.6
+  dividends: 119.0
+  buybacks_net: 0
+  equity_end: 4270.6
+- year: 2018
+  net_income: 251.0
+  dividends: 133.8
+  buybacks_net: 0
+  equity_end: 5112.0
+- year: 2019
+  net_income: 382.6
+  dividends: 151.4
+  buybacks_net: 0
+  equity_end: 5652.8
+- year: 2020
+  net_income: 440.8
+  dividends: 154.6
+  buybacks_net: 0
+  equity_end: 5951.4
+- year: 2021
+  net_income: 1361.8
+  dividends: 157.6
+  buybacks_net: 0
+  equity_end: 5464.1
+- year: 2022
+  net_income: 276.6
+  dividends: 150.2
+  buybacks_net: 0
+  equity_end: 4228.7
+- year: 2023
+  net_income: 642.5
+  dividends: 152.3
+  buybacks_net: 0
+  equity_end: 4809.5
+- year: 2024
+  net_income: 760.2
+  dividends: 155.9
+  buybacks_net: 0
+  equity_end: 5106.7
+- year: 2025
+  net_income: 872.7
+  dividends: 168.4
+  buybacks_net: 0
+  equity_end: 5871.6
+financial:
+  bvps: 121.88
+  sustainable_roe: 0.16
+  retention: 0.35
+  eps_normalized: 19.5
+  growth_1_5: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

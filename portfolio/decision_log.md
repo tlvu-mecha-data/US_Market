@@ -4429,3 +4429,17 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 - Price $29.50 (Webull close 2026-12-21). Debt $24.7B (incl. $13.2B lease financing to VICI); operating income ~$1.8B < interest ~$2.3B;
   net losses in 2021–22, 2024–25 and TTM (−$533M); equity mostly goodwill. On ~$1.6B owner earnings the business is worth less than its debt.
 - Research: `industries/restaurants_leisure/CZR/`.
+## 2026-12-22 — INVH (Invitation Homes) — Watch at $10.96 (Duet)
+
+- Decision: Watch. Buy price $10.96 (20%-a-year price; intrinsic $20.80 less 25% is $15.60). Price $27.12; ~7.7%/yr expected.
+- Why: largest single-family rental landlord; but 18x EV/OE, 4% growth, few barriers, 2024 FTC fee settlement [Reference].
+- Method: EV/owner earnings ~$1.35B before interest, growth 4%, 90% paid out, exit 17x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — AIZ (Assurant) — Watch at $170.21 (Duet)
+
+- Decision: Watch. Buy price $170.21 (20%-a-year price; intrinsic $262 less 30% is $183.60). Price $300.49; ~5.8%/yr expected.
+- Why: embedded device-protection and warranty programmes, buybacks; but customer concentration, hurricane exposure,
+  2.47x book, retained test fails.
+- Method: P/B-ROE, book $121.88, normal ROE 16% (EPS ~$19.50), growth 7%, exit 2.0x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).

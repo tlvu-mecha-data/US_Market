@@ -1,0 +1,144 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: net income $158M less home-sale gains $136M = $22M + 85% of D&A $196M ($166M) + interest $124M = ~$313M a quarter = ~$1.25B; AFFO ~$1.65/share x 589M + ~$0.5B interest = ~$1.47B. Used $1.35B.
+ticker: INVH
+name: Invitation Homes Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2017-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Largest US single-family rental landlord (~85,000 homes, Sun Belt and West). FTC settlement in 2024 ($48M) over hidden fees and deposit handling [Reference].
+market:
+  price: 27.12
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 589
+balance_sheet:
+  short_term_debt: 2
+  long_term_debt: 8740
+  lease_liabilities: 18
+  cash: 79
+  short_term_investments: 0
+  operating_cash_needed: 79
+  minority_interest: 39
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 59.5
+  net_income: -160.2
+  dividends: 682.5
+  buybacks_net: 0.0
+  equity_end: 1887.0
+  d_and_a: 250.2
+  capex: 2.0
+  sbc: 27.9
+- year: 2016
+  revenue: 922.6
+  net_income: -78.2
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 1957.4
+  d_and_a: 267.7
+  capex: 3.9
+  sbc: 10.2
+- year: 2017
+  revenue: 1054.5
+  net_income: -105.3
+  dividends: 69.0
+  buybacks_net: 0.0
+  equity_end: 8498.1
+  d_and_a: 309.6
+  capex: 4.1
+  sbc: 81.2
+- year: 2018
+  revenue: 1723.0
+  net_income: -4.9
+  dividends: 230.1
+  buybacks_net: 0.0
+  equity_end: 8229.1
+  d_and_a: 560.5
+  capex: 4.0
+  sbc: 29.5
+- year: 2019
+  revenue: 1764.7
+  net_income: 145.5
+  dividends: 276.7
+  buybacks_net: -55.3
+  equity_end: 8214.4
+  d_and_a: 533.7
+  capex: 57.4
+  sbc: 18.2
+- year: 2020
+  revenue: 1822.8
+  net_income: 196.2
+  dividends: 332.2
+  buybacks_net: -686.7
+  equity_end: 8504.8
+  d_and_a: 552.5
+  capex: 98.8
+  sbc: 17.1
+- year: 2021
+  revenue: 1996.6
+  net_income: 261.4
+  dividends: 393.8
+  buybacks_net: -933.8
+  equity_end: 9797.7
+  d_and_a: 592.1
+  capex: 77.4
+  sbc: 27.2
+- year: 2022
+  revenue: 2238.1
+  net_income: 383.3
+  dividends: 539.0
+  buybacks_net: -98.4
+  equity_end: 10291.3
+  d_and_a: 638.1
+  capex: 122.4
+  sbc: 29.0
+- year: 2023
+  revenue: 2432.3
+  net_income: 519.5
+  dividends: 638.1
+  buybacks_net: 0.0
+  equity_end: 10156.0
+  d_and_a: 674.3
+  capex: 30.2
+  sbc: 29.5
+- year: 2024
+  revenue: 2618.9
+  net_income: 453.9
+  dividends: 689.2
+  buybacks_net: 0.0
+  equity_end: 9756.8
+  d_and_a: 714.3
+  capex: 30.6
+  sbc: 27.9
+- year: 2025
+  revenue: 2729.3
+  net_income: 587.9
+  dividends: 712.8
+  buybacks_net: 53.2
+  equity_end: 9530.1
+  d_and_a: 746.9
+  capex: 28.3
+  sbc: 27.8
+assumptions:
+  normalized_owner_earnings: 1350
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
