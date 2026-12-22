@@ -4865,3 +4865,7 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
   record since the 2024 merger, $3.5B debt, goodwill-heavy.
 - Method: EV/owner earnings ~$780M; EV $9.4B = 12.0x; growth 3%, exit 11x, MOS 35%. Webull FY2022-26.
 - Review on: Q1 FY2027 results (Feb 2027).
+
+## 2026-12-22 — BRBR (BellRing Brands) — Watch, buy price $6.33 (Duet)
+- Price $17.24 (close 2026-12-21). Unlevered owner earnings ~$218m [Inference], EV/OE ~14x. Intrinsic ~$18.39. Expected ~6%/yr. High risk, 35% MOS.
+- Main risk: shrinking margins from rival shakes and protein costs; $1.05B debt.

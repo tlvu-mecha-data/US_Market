@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BRBR"
+name: "BellRing Brands, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Premier Protein shakes and powders (Dymatize); made by contract makers; few big retail customers
+                           # (Costco, Walmart, Amazon) [Reference]; rising protein costs and new rivals squeezed margins in FY2026
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (September years) and quarters (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Spun out of Post Holdings 2022. Gross margin fell from ~33% (FY2025) to ~27% (FY2026); operating income $388m (FY2024) to $278m (FY2026). Equity negative after ~$760m of buybacks FY2024-FY2026. Stock down from ~$30 to ~$17 over the year."
+
+market:
+  price: 17.24             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 116.5  # Q4 FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1046
+  lease_liabilities: 0
+  cash: 20
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 1996, net_income: 247, dividends: 0, buybacks_net: 147, equity_end: , d_and_a: 37, capex: 2, sbc: , interest_expense: 60, other_adjustments: 0}
+  - {year: 2025, revenue: 2317, net_income: 216, dividends: 0, buybacks_net: 475, equity_end: , d_and_a: 19, capex: 5, sbc: , interest_expense: 68, other_adjustments: 0}
+  - {year: 2026, revenue: 2398, net_income: 147, dividends: 0, buybacks_net: 137, equity_end: -426, d_and_a: 20, capex: 9, sbc: , interest_expense: 79, other_adjustments: 0}
+  # years are fiscal years ending September; interest_expense = interest paid; earlier years had Post as majority owner
+
+assumptions:
+  normalized_owner_earnings: 218   # UNLEVERED [Inference]. FY2026 operating income $278m x (1 - 25%) = ~$208m + D&A $20m - capex ~$10m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.095
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 12                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
