@@ -1414,7 +1414,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-85 | ~~PZZA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage, turnaround) | 2026-12-22 |
 | CDS-86 | ~~CSV~~ | business_services | neutral | Duet | done | done 2026-12-22, Watch at $2.10 | 2026-12-22 |
 | CDS-87 | ~~MCFT~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $12.05 | 2026-12-22 |
-| CDS-88 | LOCO | restaurants_leisure | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: El Pollo Loco | 2026-12-22 |
+| CDS-88 | ~~LOCO~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $8.05 | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 

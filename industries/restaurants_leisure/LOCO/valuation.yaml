@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LOCO"
+name: "El Pollo Loco Holdings, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # regional chain (mostly California); labour costs; slow unit growth
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026, price. Webull news empty. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Fire-grilled chicken chain, ~500 restaurants, about 40% company-run, mostly in California [Reference]. Revenue $442M (2019) to $490M (2025); operating profit $30-42M a year. $55.6M special dividend in 2022; buybacks $58M (2023), $19M (2024). Debt cut from $84M (2023) to $24M (Q3 2026). Leases (~$178M other liabilities) treated as rent."
+
+market:
+  price: 15.63             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 30.2   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 24
+  lease_liabilities: 0
+  cash: 3
+  short_term_investments: 0
+  operating_cash_needed: 3    # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 442, net_income: 25, dividends: 0, buybacks_net: 47, equity_end: 246, d_and_a: 18, capex: 15, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2020, revenue: 426, net_income: 24, dividends: 0, buybacks_net: -6, equity_end: 278, d_and_a: 17, capex: 7, sbc: , interest_expense: 3, other_adjustments: 5}
+  - {year: 2021, revenue: 454, net_income: 29, dividends: 0, buybacks_net: -1, equity_end: 311, d_and_a: 15, capex: 17, sbc: , interest_expense: 2, other_adjustments: 3}
+  - {year: 2022, revenue: 470, net_income: 21, dividends: 56, buybacks_net: -2, equity_end: 281, d_and_a: 14, capex: 20, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2023, revenue: 469, net_income: 26, dividends: 0, buybacks_net: 58, equity_end: 251, d_and_a: 15, capex: 21, sbc: , interest_expense: 5, other_adjustments: -3}
+  - {year: 2024, revenue: 473, net_income: 26, dividends: 0, buybacks_net: 19, equity_end: 261, d_and_a: 16, capex: 19, sbc: , interest_expense: 6, other_adjustments: 1}
+  - {year: 2025, revenue: 490, net_income: 26, dividends: 0, buybacks_net: 1, equity_end: 291, d_and_a: 16, capex: 23, sbc: , interest_expense: 4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 34    # UNLEVERED [Inference]. TTM operating profit ~$51M (Q4 2025-Q3 2026) x 0.72 after tax = ~37,
+                                   # + D&A ~$17M - upkeep capex ~$20M (part of $23M capex is new restaurants). Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.03                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
