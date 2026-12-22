@@ -1366,6 +1366,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GLW](../industries/tech_hardware/GLW/research.md) | tech_hardware | neutral | $110.73 | 2026-12-21 | $41.82 | **$22.49** | 392.3% above | -11.0% | 8.6% | — | EV/OE 52.0x | 2026-12-22 |
 |  | [IMAX](../industries/media_entertainment/IMAX/research.md) | media_entertainment | neutral | $49.30 | 2026-12-22 | $17.20 | **$9.98** | 394.0% above | -9.2% | 6.1% | — | EV/OE 37.3x | 2026-12-22 |
 |  | [SYY](../industries/business_services/SYY/research.md) | business_services | neutral | $77.07 | 2026-12-21 | $70.02 | **$15.47** | 398.2% above | 5.0% | 101.4% | — | EV/OE 18.8x | 2026-12-22 |
+|  | [ASTH](../industries/healthcare_services/ASTH/research.md) | healthcare_services | tailwind | $29.29 | 2026-12-22 | $28.70 | **$5.86** | 400.1% above | 1.5% | — | -22.0% | EV/OE 22.0x | 2026-12-22 |
 |  | [AMN](../industries/business_services/AMN/research.md) | business_services | neutral | $31.91 | 2026-12-21 | $28.27 | **$6.38** | 400.4% above | -0.0% | 13.4% | — | EV/OE 14.9x | 2026-12-22 |
 |  | [VZ](../industries/telecom_cable/VZ/research.md) | telecom_cable | headwind | $50.18 | 2026-12-21 | $32.56 | **$10.02** | 400.8% above | 4.6% | 21.5% | -1.7% | EV/OE 16.2x | 2026-12-21 |
 |  | [MDA](../industries/aerospace_defense/MDA/research.md) | aerospace_defense | tailwind | $33.59 | 2026-12-19 | $10.30 | **$6.70** | 401.6% above | -11.5% | — | 67.5% | EV/OE 67.3x | 2026-12-22 |

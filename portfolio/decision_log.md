@@ -10815,3 +10815,5 @@ Buy price $9.60 vs $26.85 (Dec 22), ~2.6%/yr; intrinsic ~$16.48. Owner earnings 
 - Price $131.51 (Webull 2026-12-22). Digital physical therapy at ~80x owner earnings. Expected ~-4%/yr.
 - Main risk: growth slowing or employers dropping the benefit.
 - Write-up: industries/it_services/HNGE/.
+## 2026-12-22 — ASTH (Astrana Health) — Watch at $5.86 (Duet lane)
+- Price $29.29; ~22x owner earnings ~$95m; debt $925m after deals; EPS down since 2021 (fails 20c). ~1.5%/yr.
