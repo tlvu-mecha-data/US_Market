@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "IIPR"
+name: "Innovative Industrial Properties, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # REIT owning ~110 buildings leased to state-licensed cannabis growers; tenants pay all costs;
+                           # several tenants have stopped paying since 2023; now also invests in life-science property
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual cash flow FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Cash from operations $189M (2021), 234M, 256M, 258M (2024), 198M (2025), TTM $200M as tenants defaulted. Interest paid ~$16-27M a year. Quarterly revenue ~$63-69M in 2026. Debt $696M plus $142M preferred (counted as debt); cash $142M. $417M of other investments (loans and preferred stakes, incl. life-science) earn interest already in cash flow. Dividend $7.60 a share."
+
+market:
+  price: 44.585
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 28.0
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 838      # $696M debt + $142M preferred stock
+  lease_liabilities: 0
+  cash: 142
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 0, net_income: 114, dividends: 132, buybacks_net: 0, d_and_a: 42, capex: 662, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2022, revenue: 0, net_income: 154, dividends: 185, buybacks_net: -352, d_and_a: 61, capex: 524, sbc: , interest_expense: 17, other_adjustments: 0}
+  - {year: 2023, revenue: 0, net_income: 166, dividends: 204, buybacks_net: -10, d_and_a: 67, capex: 185, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: 162, dividends: 214, buybacks_net: -21, d_and_a: 71, capex: 82, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: 118, dividends: 220, buybacks_net: -4, d_and_a: 74, capex: 31, sbc: , interest_expense: 17, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 215 # UNLEVERED. Cash from operations + interest paid ≈ $215M (2025), ~$227M TTM; tenants pay
+                                  # upkeep; trimmed for more defaults [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: -0.03              # [Inference] more tenant defaults and lower rents on re-leased buildings
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8                  # [Guess] special-use buildings with weak tenants
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

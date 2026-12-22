@@ -9116,3 +9116,7 @@ NGVT (Ingevity, activated carbon for petrol-car fuel vapor canisters, pine chemi
 - Plain-English doc: pending (Claude Docs daily limit).
 ## 2026-12-22 — AIN — Watch, buy price $24.63 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 AIN (Albany International, paper-machine fabrics and aerospace composites). Buy $24.63 vs $61.87 (Dec 21 close), expected ~3.3%/yr. EV ~$2.1B on ~$128M unlevered owner earnings (~16x). Normal net income ~$105M, flat since 2020; 2025 loss -$57M from composites charges; fails the retained earnings test. Lean pass on Webull only. Medium risk, MOS 30%.
+## 2026-12-22 — IIPR (Innovative Industrial) — Watch, buy price $15.07 (Duet)
+- Price $44.59 (Webull 2026-12-22). Cannabis landlord, ~9x owner earnings but shrinking. Expected ~5%/yr.
+- Main risk: more cannabis tenants failing and buildings that sit empty.
+- Write-up: industries/real_estate/IIPR/.
