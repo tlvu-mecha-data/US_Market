@@ -31,3 +31,16 @@ Financial model: book $3.38 per ADR (BRL 17.15, checked against total shares of 
 
 ## 6. Decision
 Watch, and the price ($2.44) is now about 6% below the buy price of $2.59. Cheap at about 0.7x book and 6x earnings. The risks are Brazil and whether the turnaround holds; returns are still below Itaú's 20%.
+
+## Filing check (2026-12-22, later the same day)
+- [Reference: InfoMoney, NeoFeed, Oct 2026] Q3 2026 recurring net income R$7.1B (+14.6% y/y), ROAE 15.6% (16.1% before the
+  new capital), efficiency ratio 45.4% (50.1% a year earlier). Loans R$1.15T (+11.1% y/y). Expanded loan-loss provisions
+  R$10.64B (+24.3% y/y); 90-day NPL 4.6% vs 4.1% a year earlier, rising in small-business loans. R$4.1B of interest on
+  capital approved; new buyback.
+- [Reference: Times Brasil/CNBC, Sep 17, 2026] Capital increase of up to R$10B: first stage raised R$6.54B at R$17.64 per
+  preferred share (about book value), with the controlling holders committing up to R$8B. About 400-600M new shares
+  (~4-6% more), so book per share is about unchanged and ROE dips slightly.
+- At the Q3 pace (~R$28B a year on ~11B shares, ~R$2.55 a share, ~$0.50) the model's normal EPS of $0.43 and ROE of 13% stay
+  conservative against the full-cycle average of ~12.7% (2020-25). **Buy price held at $2.59.** 20-F not read (SEC site blocked).
+- What could go wrong: bad loans keep rising (NPL 4.6% and climbing), Brazil's high Selic rate slows the economy, higher
+  taxes on banks or on interest-on-capital payments, the real falls, and the turnaround stalls.
