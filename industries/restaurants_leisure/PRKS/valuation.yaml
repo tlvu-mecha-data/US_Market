@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PRKS"
+name: "United Parks & Resorts Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "leverage: $2.26B debt, negative equity, ~$230M owner earnings after the capex rides need; the 20%-a-year price is below zero"
+risk: high                 # theme parks: SeaWorld, Busch Gardens, Sesame Place, Aquatica [Reference]; weather, tourism and animal-welfare
+                           # controversy; Hill Path Capital is the largest holder [Reference]
+tailwind: neutral          # attendance flat to down; new rides and price increases [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. (Formerly SeaWorld Entertainment.) Debt $2.26B; cash $26M; equity negative (-$533M) after ~$1.8B of buybacks since 2021 (shares 78M -> 45M). Capex $200-300M a year, above D&A, part for new rides that keep visitors coming (treated mostly as maintenance) [Inference]."
+
+market:
+  price: 31.45             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 46.0   # Q3 2026 diluted 46.0M; 45.4M total shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 15
+  long_term_debt: 2249
+  lease_liabilities: 0
+  cash: 26
+  short_term_investments: 0
+  operating_cash_needed: 26
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1398, net_income: 89, dividends: 0, buybacks_net: 146, equity_end: 211, d_and_a: 161, capex: 195, sbc: , interest_expense: 84, other_adjustments: 36}
+  - {year: 2020, revenue: 432, net_income: -312, dividends: 0, buybacks_net: 9, equity_end: -106, d_and_a: 151, capex: 109, sbc: , interest_expense: 101, other_adjustments: 3}
+  - {year: 2021, revenue: 1504, net_income: 257, dividends: 0, buybacks_net: 210, equity_end: -34, d_and_a: 149, capex: 129, sbc: , interest_expense: 117, other_adjustments: 60}
+  - {year: 2022, revenue: 1731, net_income: 291, dividends: 0, buybacks_net: 691, equity_end: -438, d_and_a: 153, capex: 201, sbc: , interest_expense: 118, other_adjustments: 0}
+  - {year: 2023, revenue: 1727, net_income: 234, dividends: 0, buybacks_net: 15, equity_end: -208, d_and_a: 154, capex: 305, sbc: , interest_expense: 147, other_adjustments: 1}
+  - {year: 2024, revenue: 1725, net_income: 227, dividends: 0, buybacks_net: 481, equity_end: -462, d_and_a: 163, capex: 248, sbc: , interest_expense: 168, other_adjustments: 5}
+  - {year: 2025, revenue: 1663, net_income: 168, dividends: 0, buybacks_net: 159, equity_end: -436, d_and_a: 174, capex: 217, sbc: , interest_expense: 134, other_adjustments: 1}
+
+assumptions:
+  normalized_owner_earnings: 230   # UNLEVERED [Inference]. Normal net income ~$150M (2025 $168M; TTM $124M) + after-tax interest ~$100M
+                                   # + D&A ~$180M - capex ~$200M (new rides needed to keep attendance).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference] price rises vs flat attendance
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -1138,8 +1138,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-48 | ~~ARHS~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $4.64 vs $11.17 (about -2.5%/yr) | 2026-12-22 |
 | CDS-49 | ~~SBH~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $8.39 vs $16.64 (~8.6%/yr) | 2026-12-22 |
 | CDS-50 | ~~BJRI~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $18.03 vs $65.82 (about -9%/yr) | 2026-12-22 |
-| CDS-51 | PRKS | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: United Parks & Resorts Inc. | 2026-12-22 |
-| CDS-52 | RVLV | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Revolve Group, Inc. | 2026-12-22 |
+| CDS-51 | ~~PRKS~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Too hard (leverage; ref ~$14.53 vs $31.45) | 2026-12-22 |
+| CDS-52 | RVLV | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Revolve Group, Inc. | 2026-12-22 |
 | CDS-53 | CRI | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CARTERS INC | 2026-12-22 |
 | CDS-54 | BLBD | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Blue Bird Corp | 2026-12-22 |
 | CDS-55 | ACEL | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Accel Entertainment, Inc. | 2026-12-22 |

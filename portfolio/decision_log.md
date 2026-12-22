@@ -5834,3 +5834,10 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 - Timberland is a durable asset but returns on it are low; the merger adds lumber mills.
 - Main risk: lumber and log prices tied to housing starts, plus lumpy land sales. Write-up: industries/real_estate/RYN/.
 Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 adjusted EPS upper half of $2.02-2.07, 2027 $2.22-2.30, 6-8% base growth / 10-11% with data centers, $40B capex 2027-33. Fair P/B 1.12x, intrinsic $22.32, MOS 30%. Expected ~4.8%/yr. 20-cent test borderline (share count up ~28% since 2019).
+## 2026-12-22 — PRKS (United Parks & Resorts) — Too hard (Duet)
+
+- Decision: Too hard (leverage). No buy price: the 20%-a-year price is below zero; reference intrinsic ~$14.53. Price $31.45 (2026-12-21).
+- Why: $2.26B debt, $26M cash, negative equity after debt-funded buybacks; net income $291M (2022) -> ~$124M TTM; heavy capex.
+- Method: reference EV/owner earnings ~$230M unlevered; EV $3.71B = 16.1x; growth 2%, exit 10x, MOS 40%.
+- Review on: debt below $1.5B or attendance growth.
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
