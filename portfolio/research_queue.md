@@ -2573,3 +2573,5 @@ Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (We
 | 86-8 | ~~MET~~ | insurance | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: moved to Watch, buy $50.04 vs $90.37 (~5%/yr) on adjusted book $59.41. Risk: opaque reserves, private-credit holdings | 2026-12-22 |
 | 86-9 | ~~PRU~~ | insurance | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: kept Too hard (Japan sales halt and improvement orders over employee fraud, Oct 2026 to Jan 2027) | 2026-12-22 |
 | 86-10 | ~~TFC~~ | banks | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: moved to Watch, buy $30.12 vs $42.19 (~11%/yr) on tangible book $33.09 | 2026-12-22 |
+| 86-11 | ~~KEY~~ | banks | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: moved to Watch, buy $12.53 vs $17.90 (~11%/yr) on tangible book $12.35 | 2026-12-22 |
+| 86-12 | ~~ZION~~ | banks | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: moved to Watch, buy $41.96 vs $55.61 (~12.6%/yr) on tangible book $43.50 | 2026-12-22 |
