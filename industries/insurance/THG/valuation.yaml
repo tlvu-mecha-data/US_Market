@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: THG
+name: The Hanover Insurance Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $20.89 (10.8x), book $97.22/share (2.32x). ROE on start-of-year book 1.5-20.7% 2016-25 (~11% average): weak 2022-23 (auto inflation, storms), strong 2024-25 after price rises. Normal EPS
+  $13 (~13% on book).'
+market:
+  price: 225.09
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 36
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.59
+  dividends: 1.78
+  buybacks_net: null
+  equity_end: 67.39
+- year: 2017
+  revenue: null
+  net_income: 4.33
+  dividends: 1.98
+  buybacks_net: null
+  equity_end: 70.53
+- year: 2018
+  revenue: null
+  net_income: 9.09
+  dividends: 2.12
+  buybacks_net: null
+  equity_end: 69.85
+- year: 2019
+  revenue: null
+  net_income: 10.47
+  dividends: 2.36
+  buybacks_net: null
+  equity_end: 75.94
+- year: 2020
+  revenue: null
+  net_income: 9.41
+  dividends: 2.56
+  buybacks_net: null
+  equity_end: 87.97
+- year: 2021
+  revenue: null
+  net_income: 11.5
+  dividends: 2.76
+  buybacks_net: null
+  equity_end: 88.59
+- year: 2022
+  revenue: null
+  net_income: 3.21
+  dividends: 2.96
+  buybacks_net: null
+  equity_end: 65.55
+- year: 2023
+  revenue: null
+  net_income: 0.98
+  dividends: 3.2
+  buybacks_net: null
+  equity_end: 68.87
+- year: 2024
+  revenue: null
+  net_income: 11.7
+  dividends: 3.36
+  buybacks_net: null
+  equity_end: 79.16
+- year: 2025
+  revenue: null
+  net_income: 18.15
+  dividends: 3.52
+  buybacks_net: null
+  equity_end: 100.89
+financial:
+  bvps: 97.22
+  sustainable_roe: 0.13
+  retention: 0.7
+  eps_normalized: 13.0
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -5070,3 +5070,8 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Method: EV/owner earnings ~$430M unlevered; EV $5.6B = 12.9x; growth 0% then -2%, exit 8x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — THG (Hanover Insurance Group) — Watch, buy price $107.23 (Duet)
+- Price $225.09 (Webull close 2026-12-19), TTM EPS $20.89 (10.8x, strong year), book $97.22/share (2.32x). Normal EPS $13. Expected ~5.6%/yr.
+- ROE ~11% average, 1.5-20.7% range; 20c test passes only off strong 2025.
+- Main risk: storms and auto repair inflation. Write-up: industries/insurance/THG/.
