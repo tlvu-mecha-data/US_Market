@@ -638,8 +638,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-017 | ~~WMS~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $54.61 (price $113.68, ~6%/yr) | 2026-12-22 |
 | IMS-018 | ~~PR~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.70 (price $19.99, ~6.5%/yr) | 2026-12-22 |
 | IMS-019 | ~~WTRG~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $16.12 (price $45.92, ~5%/yr) | 2026-12-22 |
-| IMS-020 | FTI | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: TechnipFMC plc, public float $9.8B | 2026-12-22 |
-| IMS-021 | OVV | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Ovintiv Inc., public float $9.8B | 2026-12-22 |
+| IMS-020 | ~~FTI~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $27.00 (price $61.24, ~1%/yr) | 2026-12-22 |
+| IMS-021 | OVV | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Ovintiv Inc., public float $9.8B | 2026-12-22 |
 | IMS-022 | RRC | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: RANGE RESOURCES CORP, public float $9.6B | 2026-12-22 |
 | IMS-023 | CR | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Crane Co, public float $9.3B | 2026-12-22 |
 | IMS-024 | MOG-A | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: MOOG INC., public float $9.1B | 2026-12-22 |

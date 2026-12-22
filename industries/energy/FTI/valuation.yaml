@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] cyclical oilfield equipment: 2025 operating profit 1,320 + 73 one-offs = 1,393; TTM ~1,750 (TTM EPS $3.17 vs
+# $2.30). After 24% tax: 2025 ~1,060, TTM ~1,330; less ~60 stock pay; capex (317) below D&A (442). Losses 2020-22, so a normal
+# year is set at 1,150, between 2025 and TTM.
+ticker: FTI
+name: TechnipFMC plc
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Subsea production systems for offshore oil and gas (integrated iEPCI
+  projects) and surface wellheads; spun off Technip Energies in 2021 [Reference]. Q3 2026 debt 482 incl. finance leases, cash
+  1,049 (partly customer prepayments). Equity history not loaded (2020 write-down of $3.4B distorts ROE).
+market:
+  price: 61.24
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 393
+balance_sheet:
+  short_term_debt: 150
+  long_term_debt: 283
+  lease_liabilities: 49
+  cash: 1049
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 7
+  non_operating_assets: 233
+history:
+- {year: 2020, revenue: 6531, net_income: -3288, dividends: 59, buybacks_net: 0, equity_end: null, d_and_a: 447, capex: 292, sbc: 0}
+- {year: 2021, revenue: 6404, net_income: 13, dividends: 0, buybacks_net: 0, equity_end: null, d_and_a: 385, capex: 192, sbc: 0}
+- {year: 2022, revenue: 6700, net_income: -107, dividends: 0, buybacks_net: 100, equity_end: null, d_and_a: 377, capex: 158, sbc: 0}
+- {year: 2023, revenue: 7824, net_income: 56, dividends: 44, buybacks_net: 205, equity_end: null, d_and_a: 378, capex: 225, sbc: 0}
+- {year: 2024, revenue: 9083, net_income: 843, dividends: 86, buybacks_net: 400, equity_end: null, d_and_a: 393, capex: 282, sbc: 0}
+- {year: 2025, revenue: 9933, net_income: 964, dividends: 82, buybacks_net: 918, equity_end: null, d_and_a: 442, capex: 317, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 1150
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

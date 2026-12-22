@@ -3701,3 +3701,10 @@ Format:
 - Thesis: conservative contract manufacturer with buybacks (20-cent test passes); ZT Systems AI racks doubled revenue.
 - Biggest risk: thin margins, lumpy AI rack demand from a few customers, $2.1B new debt.
 - Write-up: industries/tech_hardware/SANM/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — FTI (TechnipFMC) — Watch at $27.00 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $27.00 (intrinsic $45.00 less 40%; 20%-a-year price $29.24). Price $61.24 (2026-12-19); ~1%/yr.
+- Why: subsea equipment leader; recovery to $1.32B operating profit (2025), net cash, big buybacks; but cyclical (2020 $3.3B loss,
+  little profit 2021-23), 2019 bribery settlement on the Technip side [Reference]; TTM EPS near the top of its history.
+- Method: EV/owner earnings ~$1.15B normal year; EV $23.8B = 20.7x; growth 5%, exit 13x, MOS 40% (high risk). Webull FY2020-25.
+- Review on: FY2026 results (Feb 2027).
