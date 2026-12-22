@@ -616,6 +616,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EW](../industries/medical_devices/EW/research.md) | medical_devices | tailwind | $105.85 | 2026-12-21 | $68.28 | **$47.80** | 121.5% above | 3.7% | 30.9% | 4.7% | EV/OE 37.2x | 2026-12-22 |
 |  | [BWA](../industries/autos/BWA/research.md) | autos | headwind | $49.49 | 2026-12-21 | $45.16 | **$22.34** | 121.5% above | 2.6% | — | -9.9% | EV/OE 12.7x | 2026-12-22 |
 |  | [SHAK](../industries/restaurants_leisure/SHAK/research.md) | restaurants_leisure | neutral | $65.96 | 2026-12-21 | $44.65 | **$29.75** | 121.7% above | 2.0% | 2.1% | — | EV/OE 37.1x | 2026-12-22 |
+|  | [TTMI](../industries/tech_hardware/TTMI/research.md) | tech_hardware | tailwind | $69.25 | 2026-12-22 | $73.31 | **$31.22** | 121.8% above | 4.4% | — | — | EV/OE 20.0x | 2026-12-22 |
 |  | [CHRW](../industries/transportation/CHRW/research.md) | transportation | neutral | $144.15 | 2026-12-21 | $95.56 | **$64.91** | 122.1% above | 3.3% | — | 2.6% | EV/OE 24.8x | 2026-12-22 |
 |  | [HII](../industries/aerospace_defense/HII/research.md) | aerospace_defense | tailwind | $317.98 | 2026-12-21 | $275.21 | **$143.13** | 122.2% above | 4.8% | — | -3.0% | EV/OE 20.9x | 2026-12-22 |
 |  | [DXCM](../industries/medical_devices/DXCM/research.md) | medical_devices | tailwind | $79.50 | 2026-12-17 | $59.61 | **$35.76** | 122.3% above | 2.0% | 24.3% | 87.7% | EV/OE 31.3x | 2026-12-18 |

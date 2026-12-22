@@ -8464,3 +8464,6 @@ Gerdau (Brazil/US long steel, preferred ADS). Buy price $2.86 vs $4.33 (Dec 21 c
 
 ## 2026-12-22 — LPG — Too hard; LPG carriers, profit follows charter rates ($48.09); no deep dive
 - Same rule as INSW in the transportation study (Duet mid/small cap lane, US small-float list).
+
+## 2026-12-22 — HBM — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Hudbay Minerals (Canada; copper and gold mines in Peru, Manitoba, British Columbia; Copper World project in Arizona). Too hard: price taker without the low-cost edge of FCX or SCCO; net income -$344M (2019), -$145M (2020), -$244M (2021), $70M (2022), $66M (2023), $77M (2024), $569M (2025, incl. ~$329M of one-off gains) (Webull). Shares 261m (2021) to ~444m (2026) from the Copper Mountain deal and a 2024 share sale; Copper World needs large capex. Price $18.69 (Dec 21 close), ~$8.2B.

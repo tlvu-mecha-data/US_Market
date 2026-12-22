@@ -598,7 +598,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-139 | ~~IAG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): gold miner, price taker; losses 2021-22, net income $664M in 2025 only as gold rose and Côté started; no deep dive | 2026-12-22 |
 | IM-140 | ~~GGB~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.86 (price $4.33, ~10.3%/yr if profit recovers) | 2026-12-22 |
 | IM-141 | ~~HMY~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): South African gold miner, price taker; ZAR -1.1B loss (FY2022) to ZAR 29.3B profit (FY2026) as the rand gold price rose; no deep dive | 2026-12-22 |
-| IM-142 | HBM | materials | neutral | Duet | to do | Large lane, no write-up yet: Hudbay Minerals (Canada, copper), $8.2B; from IMS-180 (Webull 2026-12-22) | 2026-12-22 |
+| IM-142 | ~~HBM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): copper-gold miner, price taker, not a low-cost producer; losses 2019-21, ~$70M profit 2022-24, $569M in 2025 incl. a ~$329M one-off gain; shares 261m to ~444m; no deep dive | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
