@@ -6158,3 +6158,7 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Why: Good bank at 1.9x book; return ~4% at today's price; emerging-market risk.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — TASK (TaskUs) — Watch, buy price $4.81 (Duet)
+- Price $10.08 (Webull 2026-12-22). Owner earnings ~$115M; EV ~$1.24B (~11x); $486M debt. Expected ~7.5%/yr.
+- Main risk: AI replacing outsourced support work; one big client. High risk, 40% MOS.
+- Write-up: industries/it_services/TASK/.

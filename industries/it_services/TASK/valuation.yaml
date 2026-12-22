@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TASK"
+name: "TaskUs, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # outsourced customer support, content moderation and AI training-data work, mostly from the
+                           # Philippines and India; one social-media client is a large share of revenue [Reference]; AI agents
+                           # could replace much of this work; controlled by Blackstone and the founders [Reference]
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price and news"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Only ~18M of ~92M shares trade freely [Webull]. ~$15M/yr of acquired-intangible amortization added back. Dec 2026 news: AI voice-translation and compliance partnerships (Benzinga via Webull)."
+
+market:
+  price: 10.08             # Webull intraday 2026-12-22 (52-week range $4.47-$10.31)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 93.3   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 23.3
+  long_term_debt: 462.9
+  lease_liabilities: 0
+  cash: 189.7
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 760.7, net_income: -58.7, dividends: 0, buybacks_net: 0, d_and_a: 47.9, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 960.5, net_income: 40.4, dividends: 0, buybacks_net: 0, d_and_a: 57.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 924.4, net_income: 45.7, dividends: 0, buybacks_net: 0, d_and_a: 60.7, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 995.0, net_income: 45.9, dividends: 0, buybacks_net: 0, d_and_a: 60.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1183.5, net_income: 102.3, dividends: 0, buybacks_net: 0, d_and_a: 61.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 115 # UNLEVERED. TTM GAAP operating profit ~$142M (11.4% of ~$1.24B) + ~$15M acquired amortization
+                                 # = ~$157M x (1 - 25% tax) = ~$118M; capex ~ depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05               # [Inference] AI data and trust-and-safety work growing, plain support work at risk from AI
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # debt paydown and buybacks
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
