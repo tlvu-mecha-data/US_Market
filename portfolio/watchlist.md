@@ -436,6 +436,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HWKN](../industries/materials/HWKN/research.md) | materials | neutral | $143.14 | 2026-12-18 | $84.67 | **$57.16** | 150.4% above | 1.6% | 19.9% | 19.2% | EV/OE 33.4x | 2026-12-21 |
 |  | [CTAS](../industries/business_services/CTAS/research.md) | business_services | neutral | $223.62 | 2026-12-21 | $128.52 | **$89.29** | 150.4% above | -0.6% | 39.9% | 111.3% | EV/OE 41.1x | 2026-12-21 |
 |  | [KIM](../industries/real_estate/KIM/research.md) | real_estate | neutral | $24.46 | 2026-12-22 | $18.99 | **$9.76** | 150.5% above | 6.9% | 6.6% | -103.0% | EV/OE 17.3x | 2026-12-22 |
+|  | [ADM](../industries/food_household/ADM/research.md) | food_household | headwind | $61.19 | 2026-12-21 | $67.32 | **$24.40** | 150.8% above | 4.4% | 11.9% | -23.0% | EV/OE 13.2x | 2026-12-22 |
 |  | [CLH](../industries/business_services/CLH/research.md) | business_services | neutral | $285.27 | 2026-12-18 | $183.22 | **$113.69** | 150.9% above | 2.4% | 19.0% | 20.6% | EV/OE 28.8x | 2026-12-21 |
 |  | [OMC](../industries/media_entertainment/OMC/research.md) | media_entertainment | headwind | $87.50 | 2026-12-21 | $107.85 | **$34.86** | 151.0% above | 5.0% | 33.7% | -72.0% | EV/OE 11.9x | 2026-12-21 |
 |  | [KFRC](../industries/business_services/KFRC/research.md) | business_services | headwind | $51.76 | 2026-12-21 | $36.05 | **$20.59** | 151.4% above | 0.4% | 33.8% | — | EV/OE 18.8x | 2026-12-22 |

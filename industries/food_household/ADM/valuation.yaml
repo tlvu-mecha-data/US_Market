@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ADM"
+name: "Archer-Daniels-Midland Company"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # crop processing margins swing with harvests, trade and biofuel rules; 2024 accounting problem in Nutrition; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; ADM Q3 2026 8-K exhibit 99.1 (Nov 3, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Adjusted EPS by year (Webull normalized): 2018 $3.15, 2019 $3.07, 2020 $3.72, 2021 $5.08, 2022 $7.87, 2023 $7.03, 2024 $5.69, 2025 $4.39; 2026 guide raised to ~$5.50-5.80 [Reference]. Q3 2026: segment operating profit $1.38B (+64%); Ag Services & Oilseeds +105%, Carbohydrate +40%, Nutrition +3% [Reference]. Capex 2026 $1.2-1.3B. Buybacks $358M YTD. In 2024 ADM restated Nutrition segment figures after an internal review of sales between segments; SEC and DOJ looked into it [Inference from public reports; outcome not checked; TODO]. Inventories ($11.7B) are mostly readily marketable grain, not counted as cash. Wilmar and other equity stakes ($6.0B book) left in EV because their profit is inside adjusted EPS."
+
+market:
+  price: 61.19
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 480
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1309
+  long_term_debt: 7429
+  lease_liabilities: 0
+  cash: 756
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 300
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 64341, net_income: 1810, dividends: 758, buybacks_net: 77, equity_end: 19100, d_and_a: 941, capex: 842, sbc: , interest_expense: 351, other_adjustments: 0}
+  - {year: 2019, revenue: 64656, net_income: 1379, dividends: 789, buybacks_net: 150, equity_end: 19200, d_and_a: 993, capex: 828, sbc: , interest_expense: 373, other_adjustments: 0}
+  - {year: 2020, revenue: 64355, net_income: 1772, dividends: 809, buybacks_net: 133, equity_end: 20100, d_and_a: 976, capex: 823, sbc: , interest_expense: 345, other_adjustments: 0}
+  - {year: 2021, revenue: 85249, net_income: 2709, dividends: 834, buybacks_net: 0, equity_end: 22600, d_and_a: 996, capex: 1169, sbc: , interest_expense: 276, other_adjustments: 0}
+  - {year: 2022, revenue: 101556, net_income: 4340, dividends: 899, buybacks_net: 1450, equity_end: 24200, d_and_a: 1028, capex: 1319, sbc: , interest_expense: 409, other_adjustments: 0}
+  - {year: 2023, revenue: 93935, net_income: 3483, dividends: 977, buybacks_net: 2673, equity_end: 24000, d_and_a: 1059, capex: 1494, sbc: , interest_expense: 711, other_adjustments: 0}
+  - {year: 2024, revenue: 85530, net_income: 1800, dividends: 985, buybacks_net: 2327, equity_end: 22200, d_and_a: 1141, capex: 1563, sbc: , interest_expense: 710, other_adjustments: 0}
+  - {year: 2025, revenue: 80269, net_income: 1078, dividends: 987, buybacks_net: 0, equity_end: 22800, d_and_a: 1181, capex: 1248, sbc: , interest_expense: 629, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2900   # UNLEVERED [Inference]. Through-cycle adjusted EPS ~$5.00 (2018-2026 average ~$5.10) x 480m = ~$2.4B;
+                                    # + after-tax interest ~$0.5B. Capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.19
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # dividend ~$2.06/share (~$1.0B) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 11                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

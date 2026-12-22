@@ -4745,3 +4745,9 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 - Method: EV/owner earnings ~$500M unlevered on all 105.5M economic shares; EV $8.8B = 17.6x; growth 5%/3%/2%, exit 13x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — ADM (Archer-Daniels-Midland) — Watch at $24.40 (Duet)
+- Decision: Watch, high risk. Buy price $24.40 vs $61.19 (Dec 21 close); ~4.4% a year; intrinsic ~$67.
+- Why: cyclical crop processor, adjusted EPS $3-8 over 2018-2025; fails 20c; 2024 Nutrition accounting problem.
+- Method: unlevered owner earnings ~$2.9B (through-cycle EPS ~$5), EV/OE 13.2x, growth 3%, exit 11x, MOS 40%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
