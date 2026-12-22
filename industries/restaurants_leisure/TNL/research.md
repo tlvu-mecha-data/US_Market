@@ -45,3 +45,11 @@
 ## Outcome
 
 **Too hard.** Would look again with the 10-K: company (recourse) debt vs loan-backed debt, loan-loss history through 2008-09 and 2020, and the Q4 2025 charge. If company debt is modest after netting the loans, the stock could be worth a fresh valuation.
+
+## Second look (2026-12-22): debt split from the Q3 2026 release
+- [Fact, 8-K Q3 2026 results, sec.gov] Sep 30, 2026: corporate debt $4,041M; non-recourse vacation ownership debt $2,025M; owner loans (vacation ownership contract receivables) $2,687M; cash $306M; total equity -$1,007M. Nine months 2026: net income $296M, diluted EPS $4.66; cash from operations $388M; adjusted free cash flow $254M; buybacks $250M; dividends $114M. FY2026 adjusted EBITDA guidance $1.070-1.085B.
+- Owner earnings ~$500M a year (unlevered): net income ~$400M a year and adjusted free cash flow ~$340M a year, plus ~$180M of after-tax interest on corporate debt, rounded down for stock pay and timeshare inventory spending. Only corporate debt goes into EV; the loan-backed debt is matched by owner loans.
+- EV at $78.58: ~$8.8B (62.6M diluted shares). That is ~17.5x owner earnings.
+- Tool result: intrinsic $48.14, $28.88 after a 40% margin of safety, $14.10 for 20% a year. **Buy price $14.10.**
+- [Inference] Equity is below zero because buybacks were paid with debt; that is a warning, not a sign of dishonesty.
+- Verdict changed: **Watch, buy price $14.10** (was Too hard before the debt split). Recheck if corporate debt falls below $3B.

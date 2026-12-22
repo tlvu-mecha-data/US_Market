@@ -29,3 +29,8 @@
 ## Outcome
 
 **Too hard.** Would look again with the 10-K showing company debt after netting customer loans, steady loan losses, and free cash flow close to profit.
+
+## Second look (2026-12-22): debt split from the Q3 2026 release
+- [Fact, 8-K Ex. 99.1, Q3 2026 results, sec.gov] Sep 30, 2026: corporate (recourse) debt $4,885M; non-recourse debt $2,891M; timeshare financing receivables $3,676M; cash $227M. Nine months 2026: net income $369M (Q3 $291M), diluted EPS $4.54; cash from operations $349M; adjusted free cash flow $206M; buybacks $410M. FY2026 adjusted EBITDA guidance lowered to $1.165-1.180B (was $1.225-1.265B).
+- With only corporate debt in EV and owner earnings ~$500M (adjusted free cash flow plus after-tax corporate interest): intrinsic ~$24.53 and 20% price -$2.58, against a price of $37.73.
+- Verdict unchanged: **Too hard.** Even after the split, corporate debt leaves nothing for a 20% return, and buybacks run ahead of free cash flow. Revisit if corporate debt falls below $3.5B.

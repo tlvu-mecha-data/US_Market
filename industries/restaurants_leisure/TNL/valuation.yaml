@@ -5,13 +5,13 @@ ticker: "TNL"
 name: "Travel + Leisure Co."
 industry: "restaurants_leisure"
 type: operating
-status: too_hard
-too_hard_reason: "Timeshare seller that lends to buyers: $6.1B debt (split between company debt and loan-backed debt not in Webull), negative equity, earnings depend on loan losses; cannot value with confidence without the 10-K"
+status: watch
+too_hard_reason: ""
 risk: high                 # largest US timeshare seller (Club Wyndham, WorldMark) that lends to many of its buyers, plus the RCI
                            # timeshare exchange [Reference]; $6.1B debt (part secured on timeshare loans), negative equity
 tailwind: neutral          # [Inference]
 updated: "2026-12-22"
-source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. 10-K not read (lean pass)"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. 10-K not read (lean pass); Q3 2026 results release (8-K on sec.gov) for the debt split"
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Timeshare sales are partly paid with loans the company makes; receivables $2.87B at Sep 2026 are funded partly by securitized debt inside the $6.07B total (split TODO: need 10-Q). Because receivable growth runs through operating cash flow, owner earnings are built from free cash flow (CFO - capex, 2021-25 average ~$400M after interest) plus after-tax interest. Q4 2025 was a loss quarter (gross profit $322M vs ~$550M in other quarters; $27M one-off charges) - reason TODO (likely a loan-loss provision) [Inference]. Equity negative after ~$1.4B of buybacks 2019-25."
 
 market:
@@ -23,7 +23,7 @@ market:
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 6066
+  long_term_debt: 4041   # corporate debt per the Q3 2026 release; $2,025M non-recourse debt is matched by $2,687M of owner loans and its cost sits inside operating profit
   lease_liabilities: 0
   cash: 306
   short_term_investments: 0
@@ -41,9 +41,9 @@ history:
   - {year: 2025, revenue: 4021, net_income: 230, dividends: 149, buybacks_net: 267, equity_end: -981, d_and_a: 124, capex: 118, sbc: , interest_expense: 223, other_adjustments: 29}
 
 assumptions:
-  normalized_owner_earnings: 500   # UNLEVERED [Inference]. Free cash flow (CFO - capex) 2021-25 average ~$400M after interest and after
-                                   # funding timeshare loans, - SBC ~$40M [Inference, not shown], + after-tax interest ~$160M ($213M paid 2025 x 0.75)
-                                   # = ~$520M, rounded down for loan-loss risk.
+  normalized_owner_earnings: 500   # UNLEVERED [Inference]. Second look 2026-12-22. Nine months 2026 net income $296M (~$400M a year)
+                                   # and adjusted free cash flow $254M (~$340M a year), plus ~$180M of after-tax interest on $4.0B of
+                                   # corporate debt = ~$520-580M; ~$500M used to allow for stock pay and timeshare inventory spending.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

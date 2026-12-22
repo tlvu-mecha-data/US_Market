@@ -6,11 +6,11 @@ name: "Hilton Grand Vacations Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "Timeshare seller that lends to buyers and grew by debt-funded deals: $7.8B debt (company vs loan-backed split not checked), $3.6B goodwill and intangibles, free cash flow far below profit; cannot value with confidence without the 10-K"
+too_hard_reason: "Timeshare seller and lender: $4.9B of corporate debt after the Bluegreen purchase (plus $2.9B loan-backed), free cash flow well below profit, buybacks larger than free cash flow; the 20% price is below zero even on the debt split"
 risk: high                 # timeshares under Hilton, Diamond and Bluegreen brands, with loans to buyers [Reference]
 tailwind: neutral          # [Inference]
 updated: "2026-12-22"
-source: "Webull annual income and cash flow 2019-2025, quarters to Q3 2026, balance sheet Sep 30, 2026; Webull price. 10-K not read (lean pass)"
+source: "Webull annual income and cash flow 2019-2025, quarters to Q3 2026, balance sheet Sep 30, 2026; Webull price. 10-K not read (lean pass); Q3 2026 results release (8-K Ex. 99.1 on sec.gov) for the debt split"
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Bought Diamond Resorts (2021) and Bluegreen (2024) with debt (Webull investing outflows ~$1.6B and ~$1.4B). Customer loans (long-term notes receivable) $3.68B and timeshare inventory $2.39B at Sep 2026. Free cash flow (CFO - capex) was $154M (2025), $183M (2024), $237M (2023) while buybacks were $351-572M a year. Reference value only; no buy price."
 
 market:
@@ -22,7 +22,7 @@ market:
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 7776
+  long_term_debt: 4885   # corporate (recourse) debt per the Q3 2026 release; $2,891M non-recourse debt is matched by $3,676M of timeshare loans and its cost sits inside operating profit
   lease_liabilities: 0
   cash: 227
   short_term_investments: 0
@@ -38,8 +38,10 @@ history:
   - {year: 2025, revenue: 5047, net_income: 81, dividends: 0, buybacks_net: 572, equity_end: , d_and_a: 273, capex: 146, sbc: , interest_expense: 292, other_adjustments: 101}
 
 assumptions:
-  normalized_owner_earnings: 370   # UNLEVERED reference only [Inference]: free cash flow ~$190M (2023-25 average CFO - capex)
-                                   # - SBC ~$40M [Inference, not shown] + after-tax interest ~$220M ($297M paid 2025 x 0.75).
+  normalized_owner_earnings: 500   # UNLEVERED reference only [Inference]. Second look 2026-12-22. Adjusted free cash flow $206M in nine months 2026
+                                   # (~$275M a year, after corporate interest) plus ~$238M of after-tax interest on $4.9B of corporate debt
+                                   # = ~$513M; GAAP net income (nine months $369M, Q3 $291M) is lumpier. ~$500M used. Stock pay is not
+                                   # in free cash flow; ~$40M a year is held back inside the round number. TODO: need 10-K stock pay figure.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

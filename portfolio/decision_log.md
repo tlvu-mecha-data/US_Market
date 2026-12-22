@@ -11802,3 +11802,8 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — IONQ — second look, stays Too hard (Duet)
 
 - IonQ: TTM GAAP earnings $0.67 a share against a latest-quarter loss of $1.82; the TTM figure comes from one-off gains, and the business loses money. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+## 2026-12-22 — TNL — second look, Too hard to Watch at $14.10 (Duet)
+Travel + Leisure. Q3 2026 release: corporate debt $4,041M; non-recourse $2,025M matched by $2,687M of owner loans. Owner earnings ~$500M unlevered. Intrinsic $48.14, buy price $14.10, price $78.58 (~17.5x). Equity -$1.0B from debt-funded buybacks. Details: industries/restaurants_leisure/TNL/.
+
+## 2026-12-22 — HGV — second look, stays Too hard (Duet)
+Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2,891M. With the split, intrinsic ~$24.53 and 20% price -$2.58 vs price $37.73. Buybacks $410M vs adjusted free cash flow $206M in nine months. Details: industries/restaurants_leisure/HGV/.
