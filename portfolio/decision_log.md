@@ -8011,3 +8011,7 @@ Too hard (unpredictable cash flow). Gold Fields (South Africa, Australia, Ghana,
 - Decision: **Watch**, buy price $1.88 (20%/yr price; intrinsic $4.36, 40% MOS $2.62). Price $8.66 (Dec 21 close), below 0%/yr expected.
 - Why: largest US pool maker; operating profit only ~$30M on ~$550M sales after the post-2022 slump; debt $295M; EV ~24x mid-cycle owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — PAGS (PagSeguro) — Watch (close to buy), buy price $7.19 (Duet)
+- Price $7.66 (Webull 2026-12-22). Book $10.10/share, ROE ~13-14%; price ~0.76x book; ~6.5% above buy. Expected ~18%/yr.
+- Main risk: Brazil's interest rates and currency, and price wars in payments.
+- Write-up: industries/it_services/PAGS/.

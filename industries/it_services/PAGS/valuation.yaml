@@ -1,0 +1,35 @@
+# Input for tools/valuation.py (Duet tech lane, foreign listings). Valued as a financial: PagSeguro runs card payments plus
+# PagBank, a licensed digital bank, so its balance sheet is mostly card receivables funded by deposits.
+# History is PER SHARE in USD (BRL converted at ~5.4 per USD [Assumption]): net_income = diluted EPS, dividends = DPS.
+ticker: PAGS
+name: PagSeguro Digital Ltd.
+industry: it_services
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-FY2025 and Q3 2026 balance sheet in BRL (data.sec.gov blocked from Duet); Webull price and book value per share
+notes: Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Brazilian card-payment company for small merchants plus PagBank. Net income BRL 1.17B (2021) to 2.12B (2025); equity BRL 15.2B, so ROE ~14%. Funding costs move with Brazil's very high interest rates (net financial expense BRL 5.2B in 2025). Book value per share $10.10 (Webull). Started paying dividends in 2025 and buys back shares (diluted shares 332M to ~291M).
+market:
+  price: 7.66
+  price_date: '2026-12-22'
+  price_source: Webull
+  diluted_shares_m: 291
+history:
+- {year: 2021, revenue: null, net_income: 0.65, dividends: 0.0, buybacks_net: null, equity_end: null}
+- {year: 2022, revenue: null, net_income: 0.85, dividends: 0.0, buybacks_net: null, equity_end: null}
+- {year: 2023, revenue: null, net_income: 0.95, dividends: 0.0, buybacks_net: null, equity_end: null}
+- {year: 2024, revenue: null, net_income: 1.23, dividends: 0.0, buybacks_net: null, equity_end: null}
+- {year: 2025, revenue: null, net_income: 1.32, dividends: 0.14, buybacks_net: null, equity_end: 9.67}
+financial:
+  bvps: 10.10
+  sustainable_roe: 0.13
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.40
