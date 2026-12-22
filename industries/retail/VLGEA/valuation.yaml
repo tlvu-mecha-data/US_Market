@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VLGEA"
+name: "Village Super Market, Inc. (Class A)"
+industry: "retail"
+type: operating
+status: watch
+risk: low
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (late July year end) income and balance sheet, cash flow FY2024-FY2026; price Webull pre_close = close 2026-12-21"
+notes: "Deep dive 2026-12-22 (Duet small cap lane). ShopRite member of the Wakefern co-op. Owner earnings ~$46m = FY2026 operating income $64m after 28% tax (D&A ~ maintenance capex); interest on Wakefern notes and cash left out because they are counted separately [Inference]. Class A and B shares counted together; Sumas family holds the 10-vote Class B. Store leases left out of debt; finance leases counted."
+
+market:
+  price: 34.71
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 14.8
+
+balance_sheet:
+  period: "FY2026 year end (25 Jul 2026)"
+  short_term_debt: 0
+  long_term_debt: 45.6
+  lease_liabilities: 27.1
+  cash: 130.8
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 119.3   # notes receivable from Wakefern
+
+history:
+  - {year: 2021, revenue: 2030, net_income: 20.0, dividends: 14.4, buybacks_net: , equity_end: 341.5, d_and_a: 34.2, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2061, net_income: 26.8, dividends: 13.0, buybacks_net: , equity_end: 372.1, d_and_a: 33.1, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2167, net_income: 49.7, dividends: 13.2, buybacks_net: , equity_end: 410.2, d_and_a: 34.0, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2237, net_income: 50.5, dividends: 13.3, buybacks_net: 2.2, equity_end: 447.6, d_and_a: 35.5, capex: 63.1, sbc: , interest_expense: 4.1, other_adjustments: 0}
+  - {year: 2025, revenue: 2321, net_income: 56.4, dividends: 13.3, buybacks_net: 0, equity_end: 492.0, d_and_a: 36.7, capex: 66.9, sbc: , interest_expense: 3.8, other_adjustments: 0}
+  - {year: 2026, revenue: 2406, net_income: 52.5, dividends: 13.3, buybacks_net: 8.2, equity_end: 527.2, d_and_a: 36.6, capex: 58.2, sbc: , interest_expense: 3.4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 46
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

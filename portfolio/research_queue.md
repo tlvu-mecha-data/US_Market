@@ -1140,8 +1140,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-102 | ~~HSTM~~ | healthcare_services | neutral | Duet | done | Watch: buy $10.99 vs $25.52 | 2026-12-22 |
 | HCS-103 | ~~INMD~~ | medical_devices | neutral | Duet | done | Watch: buy $10.51 vs $12.14; mostly cash | 2026-12-22 |
 | HCS-104 | ~~NGVC~~ | retail | neutral | Duet | done | Watch: buy $16.07 vs $27.88; passes 35c | 2026-12-22 |
-| HCS-105 | VLGEA | retail | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Village Super Market | 2026-12-22 |
-| HCS-106 | RHHBY | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Roche (ADR) | 2026-12-22 |
+| HCS-105 | ~~VLGEA~~ | retail | neutral | Duet | done | Watch: buy $32.25 vs $34.71; close | 2026-12-22 |
+| HCS-106 | RHHBY | pharma_biotech | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Roche (ADR) | 2026-12-22 |
 | HCS-107 | NVS | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Novartis (ADR) | 2026-12-22 |
 | HCS-108 | AZN | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: AstraZeneca (ADR) | 2026-12-22 |
 | HCS-109 | NVO | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Novo Nordisk (ADR) | 2026-12-22 |

@@ -6384,3 +6384,5 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $42.29 (Dec 21 close), ~20%/yr expected. High risk, MOS 40%.
 - Owner earnings ~RMB14.5B (TTM op. income ex the RMB5.18B SAMR antitrust fine, plus net interest, after tax). Net cash ~RMB50B; shares down ~8% in 2026.
 - Key risk: antitrust remedies on commissions. Duet consumer discretionary lane (row 91j).
+## 2026-12-22 — VLGEA (Village Super Market) — Watch at $32.25 (Duet small cap lane)
+- Price $34.71, ~7.6% above buy; ~17%/yr. Net cash plus Wakefern notes ~$220m; passes 20c (24c); ROE ~11%.
