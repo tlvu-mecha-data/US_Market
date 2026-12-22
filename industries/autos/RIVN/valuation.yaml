@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RIVN"
+name: "Rivian Automotive, Inc."
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "no earnings to value: operating losses every year ($6.9B 2022, $5.7B 2023, $4.8B 2024, $3.6B 2025, $2.6B in 9M 2026); gross margin only ~8-11% in 2026; shares outstanding up from 913M (2022) to 1,446M (Q3 2026) as losses are funded by new shares and partners (VW joint venture). Whether the cheaper R2 makes money is a guess, so we cannot say what it earns in 5-10 years."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarterly to Q3 2026, balance sheet 30 Sep 2026. No 10-K read in this lean pass. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $1.66B (2022) -> $5.39B (2025); 2026 Q1-Q3 $1.38B / $1.66B / $2.16B. Net loss 2025 $3.65B; 9M 2026 $2.16B (Q1 helped by $478M other income). Cash + ST investments $5.50B, debt $4.55B (30 Sep 2026). Reference value set to zero: no positive owner earnings to normalise."
+
+market:
+  price: 13.86             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 1446
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 4446
+  lease_liabilities: 99
+  cash: 5502
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 27
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1658, net_income: -6752, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 4434, net_income: -5432, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4970, net_income: -4747, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5387, net_income: -3646, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 0     # no positive earnings to normalise
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

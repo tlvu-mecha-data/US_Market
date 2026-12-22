@@ -6411,3 +6411,6 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Method: unlevered owner earnings ~$825M, EV/OE 16x, growth 3%, exit 13x, MOS 30%.
 - Review on: Q1 FY2027 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — RIVN (Rivian): Too hard
+- Losses every year ($3.6B 2025, $2.6B op. loss in 9M 2026); shares 913M -> 1,446M. No earnings to value. Price $13.86. Duet consumer discretionary lane (row 91k).
