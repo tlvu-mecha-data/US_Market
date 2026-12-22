@@ -11651,3 +11651,8 @@ LUCK (Lucky Strike Entertainment Corporation). Too hard: losses last year and TT
 - Why: Second look at a Too hard insurer: long-term care risk smaller
 - Method: P/B tied to sustainable ROE (book excluding AOCI)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — MCS (Marcus) — Watch, buy price $5.66 (Duet)
+- Price $25.04 (Webull 2026-12-22). Second look: movie theatres and hotels at ~20.2x owner earnings (was Too hard). Expected ~-6%/yr.
+- Main risk: a weak film slate or more films going straight to streaming.
+- Write-up: industries/media_entertainment/MCS/.

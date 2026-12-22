@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MCS"
+name: "The Marcus Corporation"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # Midwest movie theatres and hotels; box office depends on the studios' release slate; owns much of its real estate
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2023-FY2025 cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech and comm lane; was Too hard as too expensive to value). Revenue ~$817M TTM (quarters $193M, $154M, $232M, $238M; seasonal). GAAP operating profit $1.7M, -$19.3M, $27.1M, $30.3M; TTM ~$40M after ~$70M a year of D&A. Cash from operations $103M, $104M, $84M (2023-2025), capex $39M, $79M, $83M (theatre and hotel upgrades). Debt $159M, cash $60M; property and equipment $816M at cost less depreciation. Diluted shares ~31.5M. Dividend ~$0.32 a year."
+
+market:
+  price: 25.04             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 31.5   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2.5
+  long_term_debt: 156.4
+  lease_liabilities: 0
+  cash: 60.2
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: , net_income: 14.8, dividends: 7, buybacks_net: 0, d_and_a: 67, capex: 39, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: -7.8, dividends: 9, buybacks_net: 8, d_and_a: 68, capex: 79, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 12.7, dividends: 9, buybacks_net: 19, d_and_a: 70, capex: 83, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45  # UNLEVERED. TTM operating profit ~$40M plus ~$70M of D&A less ~$50M of upkeep capex [Guess; total capex $80M a year includes upgrades] = ~$60M x (1 - 25% tax) = ~$45M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03               # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 
