@@ -9336,3 +9336,8 @@ BTU (Peabody Energy, largest US coal miner). Buy $10.66 vs $16.36 (Dec 21 close)
 
 ## 2026-12-22 — AMR — Watch, buy price $111.24 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 AMR (Alpha Metallurgical Resources, Appalachian met coal). Buy $111.24 vs $142.33 (Dec 21 close), expected ~12.6%/yr. EV ~$1.75B counting ~$0.28B of closing liabilities as debt, on ~$280M normalized unlevered owner earnings (~6x); exit 6x, discount 11%. No debt; ~$1.2B buybacks 2022-25 cut shares from ~18.9M to ~12.7M; 2025 loss -$62M with weak met coal prices. Lean pass on Webull only. High risk, MOS 40%.
+
+## 2026-12-22 — XRN (Chiron Real Estate) — Watch, buy price $9.61 (Duet)
+- Price $37.57 (Webull 2026-12-22). Medical-office REIT (ex-Global Medical REIT); value ~$16.01; debt makes the 20% price negative. Expected ~3%/yr.
+- Main risk: refinancing at higher rates.
+- Write-up: industries/real_estate/XRN/.
