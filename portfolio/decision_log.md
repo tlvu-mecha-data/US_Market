@@ -8167,3 +8167,5 @@ Watch, buy price $17.51 vs $51.66 (Dec 21 close, per ADR). P/B-ROE: BVPS $129.96
 - Price $1.51 (Webull 2026-12-22). Owner earnings ~$29M; price below $976M cash; buy $1.40 (or $0.41 if the cash is tied up). Expected high if the cash is returned.
 - Main risk: cash held in China that can't be returned, and tariffs hitting its device-maker customers.
 - Write-up: industries/software/TUYA/.
+## 2026-12-22 — YPF — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state owns 51%; net income ARS -70B (2020), 0.3B (2021), 289B (2022), -1.56T (2023), 2.08T (2024), -1.09T (2025, write-downs of mature fields); figures in a currency that lost most of its value, so trends can't be read; government has controlled fuel prices and FX before. Vaca Muerta shale growth is real, but we can't put earnings 5-10 years out in a reasonable range. Price $37.25 (Dec 21), ~393M ADRs ≈ $14.6B. Webull FY2020-25 (ARS).
