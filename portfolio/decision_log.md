@@ -6641,3 +6641,6 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 - Why: ROE ~20% at 8x earnings; Brazil risk; 28% above buy price.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — FELE — Watch $50.19 vs $99.78; ~21x owner earnings; ~5%/yr; 20c ~8c (fails)
+- Biggest risk: price; sales flat 2022-2025; housing and farm demand
+- Write-up: see the company folder (Duet mid/small cap lane).

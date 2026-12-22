@@ -793,9 +793,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-092 | ~~VRRM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (Avis contract repriced, CEO and CFO left, price $1.60; reference 20%/yr price $2.35 not relied on) | 2026-12-22 |
 | IMS-093 | ~~CSW~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $156.12 (price $283.88, ~7.9%/yr) | 2026-12-22 |
 | IMS-094 | ~~NPO~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $124.29 (price $271.73, ~3%/yr) | 2026-12-22 |
-| IMS-095 | FELE | electrical_equipment | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: FRANKLIN ELECTRIC CO INC, public float $3.9B | 2026-12-22 |
+| IMS-095 | ~~FELE~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $50.19 (price $99.78, ~5%/yr) | 2026-12-22 |
 | IMS-096 | ~~HL~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: silver/gold miner, losses 2020, 2022-23 (as in the materials study); no deep dive | 2026-12-22 |
-| IMS-097 | ESI | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Element Solutions Inc, public float $3.9B | 2026-12-22 |
+| IMS-097 | ESI | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Element Solutions Inc, public float $3.9B | 2026-12-22 |
 | IMS-098 | CBT | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: CABOT CORP, public float $3.9B | 2026-12-22 |
 | IMS-099 | ~~CRC~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
 | IMS-100 | BCO | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: BRINKS CO, public float $3.7B | 2026-12-22 |

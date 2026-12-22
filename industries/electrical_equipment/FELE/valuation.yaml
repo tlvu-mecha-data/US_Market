@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 280 + one-offs ~15 = ~295 (13.0% of 2,264 sales) x (1-0.24) = ~224
+# + deal amortisation ~20 (est.) - stock pay ~15 (est.) = ~229. ~230 used. Capex (~45) below depreciation (~63).
+ticker: FELE
+name: Franklin Electric Co., Inc.
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Water well pumps and motors, water treatment, fuel station pumping systems,
+  and a pump distribution arm [Reference]. Sales flat at ~2.0-2.1B in 2022-2025, then ~2.26B TTM; operating margin ~12-13% [Fact].
+  Debt 561 vs cash 159 at Q3 2026. 2025 had a ~54 non-operating charge.
+market:
+  price: 99.78
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 44.6
+balance_sheet:
+  short_term_debt: 127
+  long_term_debt: 433
+  lease_liabilities: 0
+  cash: 159
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 4
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1662, net_income: 153, dividends: 33, buybacks_net: 10, equity_end: 1000, d_and_a: 45, capex: 30, sbc: 0}
+- {year: 2022, revenue: 2044, net_income: 187, dividends: 37, buybacks_net: 37, equity_end: 1130, d_and_a: 50, capex: 42, sbc: 0}
+- {year: 2023, revenue: 2065, net_income: 193, dividends: 42, buybacks_net: 34, equity_end: 1250, d_and_a: 52, capex: 41, sbc: 0}
+- {year: 2024, revenue: 2021, net_income: 180, dividends: 47, buybacks_net: 54, equity_end: 1300, d_and_a: 56, capex: 42, sbc: 0}
+- {year: 2025, revenue: 2131, net_income: 147, dividends: 50, buybacks_net: 160, equity_end: 1290, d_and_a: 63, capex: 45, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 230
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
