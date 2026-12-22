@@ -6477,3 +6477,9 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Price $58.80 (Webull close 2026-12-19), 6.2% yield. EV ~$8.1bn (incl. preferred) is ~15x owner earnings (~$540m before interest, inferred). Expected ~4.9%/yr.
 - Experiential net lease (theaters ~1/3 of rent); cash flow per share flat since 2019.
 - Main risk: movie-theater decline and weak tenants, with high leverage. Write-up: industries/real_estate/EPR/.
+## 2026-12-22 — LYG (Lloyds Banking Group plc (ADR)) — Watch at $3.14 (Duet)
+
+- Decision: Watch. Buy price $3.14. Price $4.705; ~9.8/yr expected.
+- Why: ROE ~10%; motor-finance provisions; 1.1x book.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
