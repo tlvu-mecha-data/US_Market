@@ -10823,3 +10823,9 @@ FIGS (medical scrubs). Owner earnings ~$60M (trailing operating profit $80.8M x 
 ## 2026-12-22 — FROG — Too hard: owner earnings near zero after stock pay
 - Biggest risk: valuation far ahead of business
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ACT (Enact Holdings, Inc.) — Watch at $27.98 (Duet)
+
+- Decision: Watch. Buy price $27.98. Price $41.77; ~~10%/yr expected.
+- Why: Mortgage insurer at 1.1x book after a run of very low losses
+- Method: P/B tied to sustainable ROE (financial)
+- Review on: next annual results (early 2027).
