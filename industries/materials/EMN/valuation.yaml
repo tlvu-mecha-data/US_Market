@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EMN"
+name: "Eastman Chemical Company"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # specialty and commodity chemicals (copolyesters, interlayers, additives, acetate tow, intermediates); cyclical; debt $5.2B; molecular recycling bet (Kingsport running, Texas plant paused); MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Eastman Q3 2026 results (Business Wire via Finviz, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $2,385M (+8%), GAAP EPS $2.19, adjusted $1.84 (vs $1.14); CFO $290M, 9-month CFO only $377M. 2026 guide: adjusted EPS $6.00-6.20, operating cash flow ~$850M with Q4 working-capital release. Fibers (acetate tow) EBIT down on contract pricing; intermediates helped by Middle East supply tightness. Net debt ~$4.45B. Adjusted EPS history: ~$7.1 (2019), ~$7.3 (2022), ~$8.2 (2024), ~$5.2 (2025)."
+
+market:
+  price: 55.48
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 115
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 764
+  long_term_debt: 4454
+  lease_liabilities: 0
+  cash: 768
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 59
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 9273, net_income: 759, dividends: , buybacks_net: , equity_end: , d_and_a: 611, capex: 425, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 8473, net_income: 478, dividends: , buybacks_net: , equity_end: , d_and_a: 574, capex: 383, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 10476, net_income: 857, dividends: , buybacks_net: , equity_end: , d_and_a: 538, capex: 555, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 10580, net_income: 793, dividends: , buybacks_net: , equity_end: , d_and_a: 477, capex: 624, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9210, net_income: 894, dividends: , buybacks_net: , equity_end: , d_and_a: 498, capex: 828, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 9382, net_income: 905, dividends: , buybacks_net: , equity_end: , d_and_a: 509, capex: 599, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8752, net_income: 441, dividends: , buybacks_net: , equity_end: , d_and_a: 513, capex: 546, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 880   # [Inference] mid-cycle, unlevered: adjusted EPS ~$6.8 × 115M ≈ $0.78B (adds back some amortization)
+                                   # − ~$0.07B for capex above D&A and recurring charges + ~$0.17B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.18
+  growth_1_5: 0.03                 # [Inference] recovery from 2025 trough; acetate tow decline offsets specialty growth
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

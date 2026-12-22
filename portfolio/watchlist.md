@@ -890,6 +890,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CCI](../industries/real_estate/CCI/research.md) | real_estate | neutral | $89.96 | 2026-12-22 | $46.41 | **$28.08** | 220.4% above | 3.3% | 0.1% | -11.3% | EV/OE 22.4x | 2026-12-22 |
 |  | [DUOL](../industries/software/DUOL/research.md) | software | neutral | $177.41 | 2026-12-22 | $92.25 | **$55.35** | 220.5% above | -5.2% | — | — | EV/OE 57.8x | 2026-12-22 |
 |  | [WWD](../industries/aerospace_defense/WWD/research.md) | aerospace_defense | tailwind | $361.25 | 2026-12-17 | $160.57 | **$112.40** | 221.4% above | -2.7% | 18.3% | — | EV/OE 44.4x | 2026-12-18 |
+|  | [EMN](../industries/materials/EMN/research.md) | materials | neutral | $55.48 | 2026-12-21 | $62.99 | **$17.21** | 222.4% above | 6.9% | — | -0.9% | EV/OE 12.7x | 2026-12-22 |
 |  | [LXU](../industries/materials/LXU/research.md) | materials | neutral | $9.95 | 2026-12-21 | $10.67 | **$3.09** | 222.4% above | 2.9% | 13.5% | — | EV/OE 13.7x | 2026-12-21 |
 |  | [WMT](../industries/retail/WMT/research.md) | retail | neutral | $121.66 | 2026-12-21 | $50.05 | **$37.54** | 224.1% above | -2.2% | 19.7% | 64.5% | EV/OE 48.0x | 2026-12-22 |
 |  | [NDAQ](../industries/financial_data_exchanges/NDAQ/research.md) | financial_data_exchanges | tailwind | $110.45 | 2026-12-17 | $49.64 | **$34.04** | 224.4% above | -1.9% | 15.6% | 41.6% | EV/OE 38.0x | 2026-12-18 |
