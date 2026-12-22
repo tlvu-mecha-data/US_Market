@@ -8178,3 +8178,8 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 - Decision: **Watch**, buy price $17.79 (20%/yr price; intrinsic $31.47, 40% MOS $18.88). Price $30.75 (Dec 21 close), ~4%/yr expected.
 - Why: licensed toys and costumes; no debt, new dividend; revenue down 28% since 2022 and profit falling; hit-driven.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — YALA (Yalla) — Watch (at buy price), buy price $5.98 (Duet)
+- Price $6.03 (Webull 2026-12-22). Owner earnings ~$87M; EV ~$0.33B (~3.5x); investments counted at zero; price within 1% of buy. Expected ~28%/yr.
+- Main risk: falling profit as growth stalls, and dependence on a few apps in one region.
+- Write-up: industries/internet_platforms/YALA/.

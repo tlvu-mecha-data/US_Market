@@ -1181,8 +1181,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M163 | ~~OPRA~~ | software | see industry | Duet | done | Watch, buy $13.38 vs $14.45 (~17%/yr) | 2026-12-22 |
 | M164 | ~~DCBO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M165 | ~~TUYA~~ | software | see industry | Duet | done | Watch (close to buy; price below its cash), buy $1.40 vs $1.51 (high if the cash is returned) | 2026-12-22 |
-| M166 | YALA | internet_platforms | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Yalla Group Ltd, $0.92B | 2026-12-22 |
-| M167 | DDI | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; DoubleDown Interactive Co., Ltd., $0.80B | 2026-12-22 |
+| M166 | ~~YALA~~ | internet_platforms | see industry | Duet | done | Watch (at buy price), buy $5.98 vs $6.03 (~28%/yr) | 2026-12-22 |
+| M167 | DDI | it_services | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; DoubleDown Interactive Co., Ltd., $0.80B | 2026-12-22 |
 | M168 | CGNT | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Cognyte Software Ltd., $0.62B | 2026-12-22 |
 | M169 | MOMO | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Hello Group Inc., $0.59B | 2026-12-22 |
 | M170 | NEXN | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Nexxen International Ltd., $0.57B | 2026-12-22 |

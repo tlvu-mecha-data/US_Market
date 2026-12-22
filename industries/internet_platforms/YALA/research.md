@@ -1,0 +1,53 @@
+# YALA — Yalla Group Limited
+
+| | |
+|---|---|
+| Industry | internet_platforms (voice-chat rooms and casual games for Arabic speakers) |
+| Exchange | NYSE (ADS) [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch (at buy price)** |
+| Intrinsic value (USD/share) | $9.96 |
+| Buy price (USD/share) | **$5.98** (price $6.03 on 2026-12-22) |
+| Risk / margin of safety | High / 40% |
+| ROE on start-of-year equity | ~17% on ~$0.90B equity, most of it cash [Inference from Webull] |
+| $ earned per $1 retained | Passes: net income rose from $80M (2022) to $150M (2025) with no debt |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2022-2025, quarters Q4 2025-Q3 2026 and the Q3 2026 balance sheet; Yalla Q3 2026 earnings release (via Webull news, 2026-11-17) (data.sec.gov blocked from Duet) [Fact via Webull]. TODO: what the $140M of long-term investments are; why operating profit fell in Q3 2026; how much of the 24M diluted extra shares are low-cost options.
+
+## 0. Thesis summary
+
+- **How it makes money:** users join free voice-chat rooms and play Ludo and other casual games, and pay for virtual gifts, memberships and in-game items [Reference].
+- **Why good:** ~28% GAAP operating margin; $772M of cash, deposits and short-term investments with no debt; buying back shares; paying users +6% y/y [Fact; release].
+- **What could go wrong:** revenue flat (Q3 2026 +0.9% y/y) and operating profit down 24% y/y; depends on a few apps in one region; founder control; stock pay rising [Fact; release].
+- **Valuation:** owner earnings ~$87M. EV ~$0.3B after $722M of excess cash (long-term investments counted at zero) is ~3.5x. At 2% growth and a 7x exit, fair value is ~$9.96 per ADS and the buy price is **$5.98**, within 1% of the $6.03 price. About 28% a year at today's price. **Watch, at the buy price.**
+
+## 1. Numbers ($M)
+
+| Year | Revenue | GAAP operating profit | Net income |
+|---|---|---|---|
+| 2022 | 304 | 78 | 80 |
+| 2023 | 319 | 94 | 117 |
+| 2024 | 340 | 121 | 136 |
+| 2025 | 342 | 122 | 150 |
+| TTM Q3'26 | 336 | 95 | 129 |
+
+Q3 2026: revenue $90.4M (+0.9%), operating income $25.7M (vs $33.8M), stock pay $4.8M (vs $2.4M); Q4 2026 revenue guidance $83-90M; 12.1M paying users, 47.2M monthly users [Fact; release].
+
+## 2. Owner earnings
+
+TTM operating profit ~$95M × (1 − 9% UAE tax) ≈ **$87M**; interest income left out because the cash is counted separately [Inference].
+
+## 3. Moat and management
+
+Narrow: the leading Arabic voice-chat community, with social ties that keep users, but rivals and app-store rules can hurt it [Inference].
+
+## 4. Valuation
+
+See valuation.md. EV ~$0.33B (diluted market value ~$1.05B − ~$722M excess cash).
+
+## 5. Verdict
+
+**Watch (at buy price).** Very cash-rich and still highly profitable, priced at our buy level; the risk is that profit keeps slipping. Main risk: falling profit as growth stalls, and dependence on a few apps in one region.
+
+Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
