@@ -5986,3 +5986,10 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Method: EV/owner earnings ~$75M unlevered; EV $1.56B = 20.8x; growth 5%/4%, exit 13x, MOS 35%.
 - Review on: Q4 2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — SONY (Sony Group) — Watch at $13.97 (Duet)
+
+- Price $26.23 per ADS (Webull close 2026-12-21). Owner earnings ~$7.4B (normal continuing net income ~JPY1.15T at ~155/USD); EV ~$150B
+  = ~20x. Growth 6% then 5%, exit 16x, MOS 30% → intrinsic $22.07, buy price $13.97, ~4.4%/yr expected.
+- Strong franchises (PlayStation, music, anime), ~zero net debt, buybacks; Sony Financial spun off FY2026. Hits-driven; yen risk.
+- Review on: Q3 FY2026 results (Feb 2027). Research: `industries/media_entertainment/SONY/`.
