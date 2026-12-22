@@ -1421,4 +1421,4 @@ Murphy said "Continue" (2026-12-22); next group after rows 83-*. US-listed names
 | 84-9 | ~~CIB~~ | banks | neutral | Duet | done | Largest Colombian bank, US-listed. | 2026-12-22 |
 | 84-10 | ~~BCH~~ | banks | neutral | Duet | done | Large Chilean bank, US-listed. | 2026-12-22 |
 | 84-11 | ~~BSBR~~ | banks | neutral | Duet | done | Large Brazilian bank, US-listed. | 2026-12-22 |
-| 84-12 | WF | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Woori Financial (Korea), $16B | 2026-12-22 |
+| 84-12 | ~~WF~~ | banks | neutral | Duet | done | Large Korean bank, US-listed. | 2026-12-22 |

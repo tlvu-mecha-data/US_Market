@@ -7178,3 +7178,10 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Price $56.12 (Webull 2026-12-22). Mid-cycle owner earnings ~$145M; EV ~$2.6B (~18x); no debt. Expected ~2%/yr.
 - Main risk: the next chip downturn cutting orders as sharply as in FY2023-25.
 - Write-up: industries/semiconductors/KLIC/.
+
+## 2026-12-22 — WF (Woori Financial Group Inc. (ADR)) — Watch at $42.41 (Duet)
+
+- Decision: Watch. Buy price $42.41. Price $65.63; ~8.6/yr expected.
+- Why: 0.59x book; governance red flags; ~9% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).

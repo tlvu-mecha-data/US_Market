@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: WF
+name: Woori Financial Group Inc. (ADR)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual financial indicators FY2020-25 (KRW), Dec 22 snapshot (USD)
+notes: 'Lean deep dive 2026-12-22 (Duet third group). History in KRW per ADR (1 ADR = 3 shares) FY2020-23 (Webull book missing 2024-25); EPS 2024 KRW 11,851, 2025 KRW 12,156. ROE 5.0% (2020), 7.7-10.4%
+  since. Valuation in USD (Webull book $97.89, EPS $8.51, TTM $8.17). Sustainable ROE 8.5% [Inference]. Governance red flags: improper loans to a former chair''s relatives (found 2024) and a 2022 employee
+  embezzlement [Reference]; margin of safety raised to 40%. 2019 book set equal to 2020.'
+market:
+  price: 65.63
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 243.0
+history:
+- year: 2020
+  net_income: 5229.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 95755.0
+- year: 2021
+  net_income: 10449.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 106533.0
+- year: 2022
+  net_income: 12568.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 118570.0
+- year: 2023
+  net_income: 9694.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 126918.0
+financial:
+  bvps: 97.89
+  sustainable_roe: 0.085
+  retention: 0.5
+  eps_normalized: 8.3
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
