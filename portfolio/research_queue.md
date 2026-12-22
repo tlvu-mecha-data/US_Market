@@ -1099,8 +1099,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-25 | ~~RUSHA~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $16.38 (price $43.15, ~164% above, ~-1%/yr); truck cycle, fails 20c | 2026-12-22 |
 | CDS-26 | ~~LEA~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy price $35.27 (price $98.11, ~178% above, ~5%/yr); thin margins, ROE ~10% | 2026-12-22 |
 | CDS-27 | ~~CAKE~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.11 (price $93.03, ~181% above, ~-1.5%/yr); 24x, thin margins | 2026-12-22 |
-| CDS-28 | FND | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Floor & Decor Holdings, Inc. | 2026-12-22 |
-| CDS-29 | MTN | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: VAIL RESORTS INC | 2026-12-22 |
+| CDS-28 | ~~FND~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.66 (price $43.17, ~90% above, ~4.5%/yr); housing slump, fails 20c | 2026-12-22 |
+| CDS-29 | MTN | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: VAIL RESORTS INC | 2026-12-22 |
 | CDS-30 | BC | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BRUNSWICK CORP | 2026-12-22 |
 | CDS-31 | GTX | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Garrett Motion Inc. | 2026-12-22 |
 | CDS-32 | VVV | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Valvoline | 2026-12-22 |

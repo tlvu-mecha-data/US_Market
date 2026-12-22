@@ -4923,3 +4923,13 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
   farm-cycle exposure.
 - Method: EV/owner earnings ~$458M; EV $8.6B = 18.8x; growth 6%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+
+## 2026-12-22 — FND (Floor & Decor) — Watch at $22.66 (Duet)
+
+- Decision: Watch. Buy price $22.66 (20%-a-year price with a 16x exit; intrinsic $42.09 less 30% is $29.46). Price $43.17 (2026-12-21,
+  near the 52-week low), ~90% above; ~4.5%/yr expected.
+- Why: low debt, strong growth concept; but net income flat ~$200M since 2021 despite ~$1.3B reinvested (retained test ~1c), housing slump.
+- Method: EV/owner earnings ~$220M unlevered; EV $4.5B = 20.5x; growth 8%/6%/3%, exit 16x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

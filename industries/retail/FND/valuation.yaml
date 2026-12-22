@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FND"
+name: "Floor & Decor Holdings, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # big-box hard-surface flooring stores (tile, wood, laminate, stone) for homeowners and pros; sales tied to
+                           # existing-home sales and remodelling, which have been weak since 2022; imports from Asia (tariffs)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (24 Sep 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Stock at its 52-week low ($42.58-$77.46). Q2 2026 gross margin 48.2% vs ~44-45% normal, likely tariff refunds [Inference]. Little debt ($196M) and $392M cash; started buying back shares in 2026 (107.8M -> 105.4M)."
+
+market:
+  price: 43.17             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 106.7  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (24 Sep 2026)"
+  short_term_debt: 2
+  long_term_debt: 194
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 392
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 1710, net_income: 116, dividends: 0, buybacks_net: -11, equity_end: 584, d_and_a: 52, capex: 151, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2019, revenue: 2045, net_income: 151, dividends: 0, buybacks_net: -21, equity_end: 764, d_and_a: 74, capex: 196, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2020, revenue: 2426, net_income: 195, dividends: 0, buybacks_net: -22, equity_end: 997, d_and_a: 92, capex: 212, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2021, revenue: 3434, net_income: 283, dividends: 0, buybacks_net: -18, equity_end: 1323, d_and_a: 118, capex: 408, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2022, revenue: 4264, net_income: 298, dividends: 0, buybacks_net: -12, equity_end: 1657, d_and_a: 155, capex: 457, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2023, revenue: 4414, net_income: 246, dividends: 0, buybacks_net: -16, equity_end: 1931, d_and_a: 202, capex: 548, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2024, revenue: 4456, net_income: 206, dividends: 0, buybacks_net: -16, equity_end: 2170, d_and_a: 232, capex: 447, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2025, revenue: 4684, net_income: 209, dividends: 0, buybacks_net: -9, equity_end: 2409, d_and_a: 241, capex: 318, sbc: , interest_expense: 3, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 220   # UNLEVERED. Normal net income ~$220M (2024-25 $206-209M; TTM $240M incl. an unusually high Q2 gross
+                                   # margin). Upkeep capex taken at D&A ($241M), which is conservative: much of D&A is on young stores [Inference].
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.08                 # [Inference] ~8-10% new stores a year; comps near flat until housing turnover recovers
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30               # no dividend; buybacks just started; most cash funds new stores
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
