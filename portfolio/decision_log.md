@@ -5593,3 +5593,7 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Method: EV/owner earnings ~$150M unlevered; EV $2.22B = 14.8x; growth 3%/2%, exit 10x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — TEAM — Too hard, reference buy price $63.60
+- Biggest risk: Stock pay; AI reducing seats
+- Write-up: see the company folder (Duet tech lane).

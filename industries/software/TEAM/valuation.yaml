@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TEAM"
+name: "Atlassian Corporation"
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year through FY2026 (TTM EPS only $0.36); free cash flow of ~$1.3B exists only after adding back ~$1.5B of stock pay, so owners have earned nothing yet. Reference price only."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year ends Jun 30), Q1 FY2027 balance sheet, snapshot TTM EPS $0.36; Webull close 2026-12-21"
+notes: "EPS FY2022-26 -$2.05, -1.90, -1.16, -0.98, -0.21; TTM $0.36. Revenue ~6.6B in FY2026 (approximate). FY2026: operating cash 1,353, capex 34, buybacks 1,800. Q1 FY2027: cash 1,121, debt 990, equity 911, 252m shares. 52-week range $56-230."
+
+market:
+  price: 129.55
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 252
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 990
+  lease_liabilities: 0
+  cash: 1121
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 193
+
+history:
+  - {year: 2023, revenue: 3535, net_income: -487, dividends: 0, buybacks_net: 150, equity_end: 655, d_and_a: 61, capex: 26, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4362, net_income: -301, dividends: 0, buybacks_net: 395, equity_end: 1031, d_and_a: 79, capex: 33, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5217, net_income: -257, dividends: 0, buybacks_net: 779, equity_end: 1340, d_and_a: 92, capex: 45, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 6564, net_income: -54, dividends: 0, buybacks_net: 1800, equity_end: 1086, d_and_a: 141, capex: 34, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
