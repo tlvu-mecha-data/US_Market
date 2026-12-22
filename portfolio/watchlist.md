@@ -591,6 +591,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HLT](../industries/restaurants_leisure/HLT/research.md) | restaurants_leisure | neutral | $351.77 | 2026-12-21 | $168.45 | **$117.91** | 198.3% above | 2.1% | — | — | EV/OE 36.2x | 2026-12-21 |
 |  | [KRYS](../industries/pharma_biotech/KRYS/research.md) | pharma_biotech | tailwind | $348.37 | 2026-12-21 | $194.35 | **$116.61** | 198.8% above | -3.2% | — | — | EV/OE 42.6x | 2026-12-22 |
 |  | [TGT](../industries/retail/TGT/research.md) | retail | neutral | $159.19 | 2026-12-21 | $113.98 | **$53.13** | 199.6% above | -0.2% | 32.5% | — | EV/OE 21.8x | 2026-12-22 |
+|  | [ETR](../industries/utilities/ETR/research.md) | utilities | tailwind | $103.65 | 2026-12-21 | $49.27 | **$34.49** | 200.6% above | 2.0% | — | 5.3% | P/B 2.46x | 2026-12-22 |
 |  | [MGRC](../industries/business_services/MGRC/research.md) | business_services | neutral | $123.83 | 2026-12-21 | $97.16 | **$41.18** | 200.7% above | 0.9% | 15.8% | 13.5% | EV/OE 20.8x | 2026-12-21 |
 |  | [FWONA](../industries/media_entertainment/FWONA/research.md) | media_entertainment | headwind | $106.96 | 2026-12-21 | $53.00 | **$35.50** | 201.3% above | -0.9% | 3.0% | — | EV/OE 37.6x | 2026-12-21 |
 |  | [ITT](../industries/industrial_machinery/ITT/research.md) | industrial_machinery | tailwind | $229.67 | 2026-12-19 | $132.13 | **$76.22** | 201.3% above | -0.4% | 17.4% | 66.0% | EV/OE 29.5x | 2026-12-22 |

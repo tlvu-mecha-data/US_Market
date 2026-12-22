@@ -5007,3 +5007,4 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 - Method: unlevered owner earnings ~$1.5B (underlying EPS ~$7.50), EV/OE 19.9x, growth 8%/6%, exit 15x, MOS 30%.
 - Review on: Q4 results (Mar 2027).
 - Plain-English doc: TODO (Doc limit).
+Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 adjusted EPS $4.35-4.45, growth ~8%. Fair P/B 1.17x, intrinsic $49.27, MOS 30%. Expected ~2.0%/yr. 20-cent test fails (~9c). Risks: hurricanes, dilution ($2.1B forward equity), Meta/Google concentration.

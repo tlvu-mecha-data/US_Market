@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ETR"
+name: "Entergy Corporation"
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP, EXC, PEG, XEL (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Gulf Coast utility (LA, AR, MS, TX, New Orleans): hurricane and storm costs; huge data-center build (Meta, Google) funded with new shares; legal challenge to the Meta plants
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (split-adjusted, 2-for-1 Dec 2024); Entergy Q3 2026 release (Nov 2, 2026, via Finviz); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP and adjusted EPS $1.98 (vs $1.53). 2026 adjusted EPS guide narrowed to $4.35-4.45. Dividend raised 6% to $0.68/qtr. $2.144B of equity sold forward, not yet settled, at 30 Sep 2026. Google expanded agreement in Arkansas; Meta Richland Parish data center with seven new gas plants approved; activists challenging it. Winter Storm Fern costs to be securitized in Mississippi. Long-term outlook raised per headlines (not read)."
+
+market:
+  price: 103.65
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 478
+
+history:
+  - {year: 2019, revenue: 10879, net_income: 1241, dividends: , buybacks_net: , equity_end: , d_and_a: 1480, capex: }
+  - {year: 2020, revenue: 10114, net_income: 1388, dividends: , buybacks_net: , equity_end: , d_and_a: 1613, capex: }
+  - {year: 2021, revenue: 11743, net_income: 1118, dividends: , buybacks_net: , equity_end: , d_and_a: 1684, capex: }
+  - {year: 2022, revenue: 13764, net_income: 1103, dividends: , buybacks_net: , equity_end: , d_and_a: 1761, capex: }
+  - {year: 2023, revenue: 12147, net_income: 2357, dividends: , buybacks_net: , equity_end: , d_and_a: 1845, capex: }
+  - {year: 2024, revenue: 11880, net_income: 1056, dividends: , buybacks_net: , equity_end: , d_and_a: 2013, capex: }
+  - {year: 2025, revenue: 12947, net_income: 1758, dividends: , buybacks_net: , equity_end: , d_and_a: 2078, capex: }
+
+financial:
+  bvps: 42.09               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.11     # [Inference] 2026 adjusted EPS ~$4.40 / start-2026 BVPS ~$40 = 11%; GAAP 6-13% swings (2023 tax benefit)
+  retention: 0.38           # [Fact-based] dividend $2.72 vs EPS ~$4.40
+  eps_normalized: 4.40      # [Fact] midpoint of 2026 adjusted guidance $4.35-4.45
+  growth_1_5: 0.08          # [Inference] company has guided ~8%+ growth on data-center load; trimmed for new shares
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.9              # [Inference] ~16-17x year-5 EPS; trades ~2.46x book, ~23.5x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30
