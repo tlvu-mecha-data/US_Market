@@ -1,0 +1,37 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: IX
+name: ORIX Corporation (ADR)
+industry: conglomerates
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual financial indicators FY2021-26 (JPY), Dec 22 snapshot (USD)
+notes: Lean deep dive 2026-12-22 (Duet third group). Webull per-share data changed basis in FY2025 (book 685 -> 3,588 JPY), so only FY2025-26 are used; fiscal year ends March. ROE 6.2% (FY2021) to 10.2%
+  (FY2026) [Fact, Webull]. Valuation in USD per ADR (Webull book $30.20; FY EPS $2.47; TTM $6.01 likely includes asset-sale gains [Inference]). Sustainable ROE 9.5% [Inference].
+market:
+  price: 32.87
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 1080.0
+history:
+- year: 2026
+  net_income: 391.5
+  dividends: null
+  buybacks_net: 0
+  equity_end: 4069.0
+financial:
+  bvps: 30.2
+  sustainable_roe: 0.095
+  retention: 0.5
+  eps_normalized: 2.8
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

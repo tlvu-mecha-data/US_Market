@@ -6960,3 +6960,10 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Why: no debt and back to profit in FY2026 ($90M), but losses FY2023-25, flat sales since 2020, EV ~34x normalized owner earnings.
 - Main risk: uneven hardware profits; strong rivals.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — IX (ORIX Corporation (ADR)) — Watch at $18.41 (Duet)
+
+- Decision: Watch. Buy price $18.41. Price $32.87; ~5.5/yr expected.
+- Why: ROE ~10%, 1.1x book.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).

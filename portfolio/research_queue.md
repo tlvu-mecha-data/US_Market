@@ -1396,8 +1396,8 @@ Murphy said "Continue" (2026-12-22); next group after rows 83-*. US-listed names
 | 84-1 | ~~NWG~~ | banks | neutral | Duet | done | Large UK bank listed in the US. | 2026-12-22 |
 | 84-2 | ~~RKT~~ | consumer_finance | neutral | Duet | done | Too hard: cyclical, two 2025 mergers | 2026-12-22 |
 | 84-3 | ~~KB~~ | banks | neutral | Duet | done | Largest Korean bank listed in the US. | 2026-12-22 |
-| 84-4 | IX | conglomerates | neutral | Duet | in progress | Large US-listed, no deep dive yet: ORIX (Japan, leasing and financial group), $35B | 2026-12-22 |
-| 84-5 | PUK | insurance | neutral | Duet | open | Large US-listed, no deep dive yet: Prudential plc (Asia and Africa life insurance), $30B | 2026-12-22 |
+| 84-4 | ~~IX~~ | conglomerates | neutral | Duet | done | Large Japanese financial group listed in the US. | 2026-12-22 |
+| 84-5 | PUK | insurance | neutral | Duet | in progress | Large US-listed, no deep dive yet: Prudential plc (Asia and Africa life insurance), $30B | 2026-12-22 |
 | 84-6 | SHG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Shinhan Financial (Korea), $29B | 2026-12-22 |
 | 84-7 | BAP | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Credicorp (Peru), $27B | 2026-12-22 |
 | 84-8 | NMR | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Nomura Holdings (Japan), $25B | 2026-12-22 |
