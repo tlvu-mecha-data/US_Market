@@ -11,7 +11,7 @@ risk: high                 # Famous Footwear (~850 family shoe stores, ~55% of s
                            # Naturalizer, Allen Edmonds, Vionic, Stuart Weitzman) [Reference]; shoes made in Asia, tariffs; revolver debt
 tailwind: negative         # mall shoe retail losing share; tariffs on imported shoes [Inference]
 updated: "2026-12-22"
-source: "Webull annual statements FY2019-FY2025 (fiscal years end ~Jan 31; Webull labels them FY2020-FY2026) and quarters to Q3 2026 (Oct 31, 2026); Q2 2026 release (8-K exhibit 99.1, Sep 9, 2026); Webull price. 10-K not read"
+source: "Webull annual statements FY2019-FY2025 (fiscal years end ~Jan 31; Webull labels them FY2020-FY2026) and quarters to Q3 2026 (Oct 31, 2026); Q2 2026 release (8-K exhibit 99.1, Sep 9, 2026); Webull price. Q3 2026 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Year labels here follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026, the company's 'fiscal 2025'). Q2 2026 included $57.4M pre-tax of IEEPA tariff refunds ($1.24 a share), a one-off; adjusted operating earnings were $22.1M (3.2%). Company guide for fiscal 2026 (year to Jan 2027): adjusted EPS $1.50-1.65, GAAP EPS $2.80-2.95, capex $50-55M (Q2 release). Bought Stuart Weitzman in 2025 (Webull FY2026 investing outflow ~$94M other than capex; price not in the release). Operating leases sit in other liabilities (~$519M) and are treated as rent, not debt, as for other lean passes."
 
 market:

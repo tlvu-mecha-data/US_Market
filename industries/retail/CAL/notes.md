@@ -4,3 +4,5 @@
 - Q2 2026 release, 8-K exhibit 99.1 filed Sep 9, 2026 (sec.gov): sales $695.5M (+5.6%; -0.8% without Stuart Weitzman), Famous Footwear comps -5.9%, IEEPA tariff recoveries $55.6M in cost of goods ($57.4M pre-tax incl. interest, $1.24 EPS), adjusted operating earnings $22.1M, revolver $288M, full-year adjusted EPS guide $1.50-1.65, GAAP $2.80-2.95, capex $50-55M.
 
 - 2026-12-22: corrected double-counted stock-based pay in owner earnings and revalued.
+
+- 2026-12-22 filing check: - [Fact] Q3 2026 results (8-K exhibit 99.1, Dec 2026): Q3 sales $792.2M (+0.3%; Famous Footwear -3.3%), operating earnings $23.3M GAAP / $30.6M adjusted; year to date GAAP operating earnings $124.8M i

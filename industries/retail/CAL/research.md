@@ -59,3 +59,7 @@
 
 ## Correction (2026-12-22)
 - Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $15.76 -> $19.17, buy price $5.53 -> $7.47. Owner earnings now ~$80M; expected return at the current price ~17.3% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 2026 results (8-K exhibit 99.1, Dec 2026): Q3 sales $792.2M (+0.3%; Famous Footwear -3.3%), operating earnings $23.3M GAAP / $30.6M adjusted; year to date GAAP operating earnings $124.8M including $55.6M of tariff refund recoveries, adjusted $74.4M (adjustments are the tariff refunds and Stuart Weitzman deal costs, not stock pay); operating cash flow $75.4M, capex ~$30.6M, cash $36.7M, revolver $266.4M, diluted shares 32.9M. FY2026 guide: adjusted EPS $1.40-1.50, interest $16-17M, capex $52-55M.
+- Starting figure: normal operating profit (~$100M; FY2023-25 $150-214M, FY2026 ~$76M adjusted) after stock pay; tariff refunds excluded; debt, cash and shares match. **Buy price holds at $7.47**, though FY2026 is running below the normal level assumed.
