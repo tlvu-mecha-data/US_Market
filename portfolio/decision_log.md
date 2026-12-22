@@ -2832,3 +2832,7 @@ Format:
 - Method: EV/owner earnings ~$45M; EV $0.64B = 14.3x; growth 4%, 90% paid out, exit 13x, MOS 30%. Webull FY2019-25 + Q3 2026 8-K.
 - Review on: Q4 2026 results (Feb 2027); buy below ~$19-20.
 - Plain-English doc: https://claude.ai/artifact/UfqMQt1dMpiPhKGC8oAM2C
+
+## 2026-12-22 — ORCL — Watch, buy price $43.50
+- Biggest risk: Debt-funded AI capex with few large customers
+- Write-up: see the company folder (Duet tech lane).

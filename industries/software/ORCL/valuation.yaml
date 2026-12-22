@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ORCL"
+name: "Oracle Corporation"
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 May) and Q1-Q2 FY2027 (to 30 Nov 2026); Webull close 2026-12-21"
+notes: "Q2 FY2027: revenue 22,089, operating income 7,430, net income 4,958, EPS $1.58; total debt 145,366 incl. leases; preferred 4,954 added to long-term debt. FY2026 capex 55,663 vs operating cash 31,977."
+
+market:
+  price: 120.98
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 3180
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Nov 2026)"
+  short_term_debt: 10750
+  long_term_debt: 129881
+  lease_liabilities: 9689
+  cash: 34738
+  short_term_investments: 0
+  operating_cash_needed: 3000
+  minority_interest: 478
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 40477, net_income: 13746, dividends: 3063, buybacks_net: 19814, equity_end: 5400, d_and_a: 2916, capex: 2135, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 42432, net_income: 6717, dividends: 3457, buybacks_net: 16859, equity_end: -6500, d_and_a: 3122, capex: 4511, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 49959, net_income: 8503, dividends: 3668, buybacks_net: 1311, equity_end: 1100, d_and_a: 6108, capex: 8695, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 52971, net_income: 10467, dividends: 4391, buybacks_net: 2500, equity_end: 8900, d_and_a: 6139, capex: 6866, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 57394, net_income: 12443, dividends: 4743, buybacks_net: 847, equity_end: 20900, d_and_a: 6174, capex: 21215, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 67351, net_income: 17087, dividends: 5787, buybacks_net: -6197, equity_end: 43200, d_and_a: 9294, capex: 55663, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 18000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

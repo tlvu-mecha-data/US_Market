@@ -519,7 +519,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| T1 | ORCL | software | see industry | Duet | in progress | S&P 500; no deep dive yet; ORACLE CORP | 2026-12-22 |
+| T1 | ~~ORCL~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $43.50 (intrinsic $95.93; close $120.98, 28x OE ~$18B, ~3.5%/yr). AI data-centre build: FY2026 capex $55.7B, FCF -$23.7B, debt $145B; 20c ~17c fails; high risk, 40% MOS. `industries/software/ORCL/` | 2026-12-22 |
 | T2 | PLTR | software | see industry | Duet | open | S&P 500; no deep dive yet; Palantir Technologies Inc. | 2026-12-22 |
 | T3 | IBM | software | see industry | Duet | open | S&P 500; no deep dive yet; INTERNATIONAL BUSINESS MACHINES CORP | 2026-12-22 |
 | T4 | AMD | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; ADVANCED MICRO DEVICES INC | 2026-12-22 |
@@ -559,7 +559,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T38 | TTD | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Trade Desk, Inc. | 2026-12-22 |
 | T39 | CRDO | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
 | T40 | HUBS | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; HUBSPOT INC | 2026-12-22 |
-| T1 | ORCL | software | see industry | Duet | in progress | No deep dive yet; ORACLE CORP | 2026-12-22 |
+| T1 | ~~ORCL~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $43.50 (intrinsic $95.93; close $120.98, 28x OE ~$18B, ~3.5%/yr). AI data-centre build: FY2026 capex $55.7B, FCF -$23.7B, debt $145B; 20c ~17c fails; high risk, 40% MOS. `industries/software/ORCL/` | 2026-12-22 |
 | T2 | PLTR | software | see industry | Duet | open | No deep dive yet; Palantir Technologies Inc. | 2026-12-22 |
 | T3 | IBM | software | see industry | Duet | open | No deep dive yet; INTERNATIONAL BUSINESS MACHINES CORP | 2026-12-22 |
 | T4 | AMD | semiconductors | see industry | Duet | open | No deep dive yet; ADVANCED MICRO DEVICES INC | 2026-12-22 |
