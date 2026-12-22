@@ -11324,3 +11324,6 @@ SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and s
 
 ## 2026-12-22 — WRBY — Too hard (Duet, mid/small consumer)
 WRBY (Warby Parker Inc.). Too hard: operating losses 2023-2025 ($-72M to $-5M); TTM profit is near zero against a $2.3B market value. Not valued. Source: Webull. Details: industries/retail/WRBY/.
+
+## 2026-12-22 — KRUS — Too hard (Duet, mid/small consumer)
+KRUS (Kura Sushi USA, Inc.). Too hard: operating losses every year FY2024-2026 (Aug years) while it opens restaurants; Japanese parent controls it. Not valued. Source: Webull. Details: industries/restaurants_leisure/KRUS/.
