@@ -4297,3 +4297,9 @@ Format:
 ## 2026-12-22 — SLB (SLB/Schlumberger) — Watch at $15.00 (Duet)
 - Price $45.76 (Webull close 2026-12-21). Q3 2026 revenue $9.45B (+6%), EPS ex charges $0.64 (-7%), 9M FCF $1.52B, buybacks $1.76B, net debt $9.25B (8-K). Cyclical; 2019-20 write-offs; fails 20c.
 - Mid-cycle owner earnings ~$3.65B unlevered; EV ~$80B = 21.8x; growth 4%/3%, exit 13x, MOS 35%: intrinsic $27.19, buy price $15.00. Research: `industries/energy/SLB/`.
+## 2026-12-22 — KMB (Kimberly-Clark) — Watch at $41.60 (Duet)
+- Decision: Watch, high risk. Buy price $41.60 vs $102.59 (Dec 21 close); ~4.5% a year at today's price.
+- Why: just closed the Kenvue deal (shares ~doubled, debt ~3x, Tylenol suits); standalone profit flat for years; 20c n/a (pays out ~92%).
+- Method: unlevered combined owner earnings ~$4.8B (estimate, half of synergies), EV/OE 17x, growth 3%, exit 14x, MOS 40%.
+- Review on: first combined results / 2026 10-K (early 2027).
+- Plain-English doc: TODO (Doc limit).

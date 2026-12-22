@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "KMB"
+name: "Kimberly-Clark Corporation"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # just closed the $48.7B Kenvue deal (Nov 2, 2026): ~3x the shares' size of change, much more debt, Tylenol lawsuits come with it, no combined numbers yet; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; KMB Q3 2026 earnings release (8-K ex-99.1, Nov 2026); deal completion coverage (Pulse 2.0, Dec 2026) [Reference]; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Standalone KMB: sales fell 18.5B (2018) to 16.4B (2025) after selling businesses; profit flat ~1.5-2.2B. IFP (international tissue) moved into Arbex joint venture with Suzano on Jul 1, 2026 (~$1.4B pre-tax gain) [Reference]. Q3 2026: sales $4.1B (-0.4%), organic -1.3% (China), adjusted EPS $1.70 [Reference]. Kenvue (Tylenol, Neutrogena, Listerine, Band-Aid) bought Nov 2, 2026 for $3.50 cash + 0.14625 KMB share per Kenvue share [Reference]; ~1.92B Kenvue shares implies ~281M new KMB shares and ~$6.7B cash [Inference]. Synergies target $2.1B a year ($1.9B cost in 3 years, $0.5B revenue less $0.3B reinvestment) [Reference]; integration program ~$3.1B [Reference]. Recast 2025 sales ~$31.6B combined [Reference]. Debt after close not yet reported: estimated KMB 6.5B + Kenvue ~8.6B + ~6.8B new for the cash part = ~21.9B [Inference; TODO check Q4 10-K]."
+
+market:
+  price: 102.59
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 614     # 332.6m + ~281m issued to Kenvue holders [Inference]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026) plus estimated Kenvue deal effects [Inference]"
+  short_term_debt: 621
+  long_term_debt: 21300     # 5,892 KMB + ~8,600 Kenvue + ~6,800 new [Inference]
+  lease_liabilities: 0
+  cash: 2500                # KMB 1,874 + Kenvue cash, net of deal costs [Inference]
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 142
+  non_operating_assets: 1592   # long-term investments incl. Arbex stake
+
+# history: standalone KMB (before Kenvue). equity left blank: book equity is ~$1-3B after decades of buybacks, so ROE is not meaningful.
+history:
+  - {year: 2018, revenue: 18486, net_income: 1410, dividends: 1386, buybacks_net: 738, equity_end: , d_and_a: 882, capex: 877, sbc: , interest_expense: 264, other_adjustments: 0}
+  - {year: 2019, revenue: 18450, net_income: 2157, dividends: 1408, buybacks_net: 572, equity_end: , d_and_a: 917, capex: 1209, sbc: , interest_expense: 255, other_adjustments: 0}
+  - {year: 2020, revenue: 19140, net_income: 2352, dividends: 1451, buybacks_net: 483, equity_end: , d_and_a: 796, capex: 1217, sbc: , interest_expense: 245, other_adjustments: 0}
+  - {year: 2021, revenue: 19440, net_income: 1814, dividends: 1516, buybacks_net: 335, equity_end: , d_and_a: 766, capex: 1007, sbc: , interest_expense: 243, other_adjustments: 0}
+  - {year: 2022, revenue: 20175, net_income: 1934, dividends: 1558, buybacks_net: 6, equity_end: , d_and_a: 754, capex: 876, sbc: , interest_expense: 270, other_adjustments: 0}
+  - {year: 2023, revenue: 17146, net_income: 1764, dividends: 1588, buybacks_net: 128, equity_end: , d_and_a: 753, capex: 766, sbc: , interest_expense: 277, other_adjustments: 0}
+  - {year: 2024, revenue: 16805, net_income: 2545, dividends: 1628, buybacks_net: 864, equity_end: , d_and_a: 781, capex: 721, sbc: , interest_expense: 268, other_adjustments: 0}
+  - {year: 2025, revenue: 16447, net_income: 2021, dividends: 1660, buybacks_net: 101, equity_end: , d_and_a: 805, capex: 1138, sbc: , interest_expense: 248, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4800   # UNLEVERED, combined [Inference]. Pre-tax: KMB continuing adjusted operating profit ~$2.6B + Kenvue ~$3.2B
+                                    # + ~$1.0B of synergies actually kept (half the $2.1B target; history of savings being reinvested)
+                                    # - ~$0.3B capex above depreciation = ~$6.5B; less ~22% tax and recurring restructuring = ~$4.8B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03                  # [Inference] categories grow ~2%; KMB has lagged its categories
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85                # dividend ~$3.9B on 614m shares eats most of the profit while debt is paid down
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

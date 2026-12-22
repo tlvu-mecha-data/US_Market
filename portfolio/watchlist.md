@@ -374,6 +374,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
 |  | [LLY](../industries/pharma_biotech/LLY/research.md) | pharma_biotech | neutral | $1,315.00 | 2026-12-18 | $946.79 | **$534.30** | 146.1% above | 0.3% | 92.1% | 155.5% | EV/OE 40.2x | 2026-12-21 |
 |  | [GWRE](../industries/software/GWRE/research.md) | software | tailwind | $133.13 | 2026-12-22 | $77.15 | **$54.00** | 146.5% above | -0.8% | — | — | EV/OE 67.0x | 2026-12-22 |
+|  | [KMB](../industries/food_household/KMB/research.md) | food_household | headwind | $102.59 | 2026-12-21 | $79.89 | **$41.60** | 146.6% above | 4.5% | — | — | EV/OE 17.1x | 2026-12-22 |
 |  | [RTX](../industries/aerospace_defense/RTX/research.md) | aerospace_defense | tailwind | $196.59 | 2026-12-17 | $122.55 | **$79.65** | 146.8% above | 2.5% | 7.2% | — | EV/OE 30.1x | 2026-12-18 |
 |  | [EPD](../industries/energy/EPD/research.md) | energy | neutral | $37.10 | 2026-12-21 | $35.95 | **$15.03** | 146.8% above | 6.2% | — | 8.4% | EV/OE 15.9x | 2026-12-21 |
 |  | [MRSH](../industries/insurance/MRSH/research.md) | insurance | neutral | $205.65 | 2026-12-17 | $142.07 | **$83.31** | 146.8% above | 3.3% | 31.9% | 39.5% | EV/OE 23.7x | 2026-12-18 |
