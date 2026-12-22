@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADS (1 ADS = 4 ordinary shares). Shares: millions of ADS.
+
+ticker: "SIMO"
+name: "Silicon Motion Technology Corporation"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Taiwan-run designer of NAND flash controllers for SSDs, phones and data centers; earnings swing
+                           # hard with the memory cycle; Taiwan/China exposure
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech; listed among mid caps missed earlier). Revenue $946M (2022), $639M (2023), $804M (2024), $886M (2025), ~$1.63B TTM; Q3 2026 $560M (double Q4 2025). Operating profit $214M, $40M, $91M, $114M, ~$369M TTM; Q3 2026 $163M. New long-term debt ~$1.13B in 2026 [Inference: convertible notes; non-operating swings of +/-$75M look like fair-value changes]. Cash $846M; inventory $871M."
+
+market:
+  price: 154.555           # Webull 2026-12-22 (52-week range $87-$353)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 34.1   # 136.5M diluted ordinary / 4
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1126.5
+  lease_liabilities: 0
+  cash: 845.9
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 945.9, net_income: 172.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 639.1, net_income: 52.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 803.6, net_income: 89.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 885.6, net_income: 122.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 280 # UNLEVERED. Operating profit: 2022-2025 average ~$115M, TTM ~$369M, Q3 2026 run rate ~$650M.
+                                 # Use ~$330M (between cycle average and boom) × (1 − 15% tax) ≈ $280M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.08               # [Inference] data-center SSD demand, but memory cycles
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.4
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

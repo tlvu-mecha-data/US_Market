@@ -8479,3 +8479,7 @@ Hudbay Minerals (Canada; copper and gold mines in Peru, Manitoba, British Columb
 - Decision: **Too hard** (debt). Price $3.26 (Dec 21 close); intrinsic ~$0.32.
 - Why: convenience stores and fuel; ~$826M debt plus preferred and leases vs ~$105M operating profit; interest ~$87M.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — SIMO (Silicon Motion) — Watch, buy price $68.82 (Duet)
+- Price $154.555 (Webull 2026-12-22). Owner earnings ~$280M (mid-cycle); EV ~$5.65B (~20x). Expected ~3%/yr.
+- Main risk: the memory cycle turning, which has cut its profit by 80% before.
+- Write-up: industries/semiconductors/SIMO/.
