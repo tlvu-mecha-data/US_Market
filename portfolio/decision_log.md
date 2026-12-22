@@ -11723,3 +11723,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 
 ## 2026-12-22 — RNST, CATY, SNEX — filing checks: buy prices unchanged (Duet)
 - Renasant: 2026 profit up after 2025 merger costs; 4.5m shares bought back; a 2025 10-K/A to look into. Cathay: nine-month EPS +27%, no preferred. StoneX: FY2026 10-K shows R.J. O'Brien funded partly with $625m of 2032 notes. Prices: Webull close 2026-12-22.
+
+## 2026-12-22 — LSCC — second look, stays Too hard (Duet)
+
+- Lattice Semiconductor: TTM GAAP earnings $0.32 a share vs price $187.38 (P/E ~590, ~33x sales); Q3 2026 EPS $0.02. Profits too thin to value; the price prices in a long AI-driven boom. Stays Too hard. Source: Webull quarters and latest balance sheet.

@@ -1340,7 +1340,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M86 | ~~BKTI~~ | tech_hardware | see industry | Duet | done | Watch, buy $32.07 vs $60.42 (~3%/yr) | 2026-12-22 |
 | M-note2 | — | — | — | Duet | note | Added 2026-12-22 17:45 UTC: next tier down. Left out as losses on Webull TTM: AMCX, TBCH, DDD, TZOO; under ~$0.2B: ESP, TRAK, EGAN; HBB (consumer); KOPN, PAAI (odd figures). | 2026-12-22 |
 | M87 | ~~ECHO~~ | telecom_cable | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
-| M88 | ~~LSCC~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value, business changing shape | 2026-12-22 |
+| M88 | ~~LSCC~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value, business changing shape Second look 2026-12-22: Lattice Semiconductor: TTM GAAP earnings $0.32 a share vs price $187.38 (P/E ~590, ~33x sales); Q3 2026 EPS $0.02. Profits too thin to value; the price prices in a long AI-driven boom. Stays Too hard. | 2026-12-22 |
 | M89 | ~~IONQ~~ | tech_hardware | see industry | Duet | done | Too hard: unpredictable cash flow | 2026-12-22 |
 | M90 | ~~SITM~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: SiTime bought a large timing business in 2026: revenue jumped from ~$113M a quarter to $299M in Q3, with $21M of deal charges. Q3 operating profit $8M (~$30M before charges, ~$120M a year). Market value ~$14.8B, over 100x that. Too soon to judge the combined business. Stays Too hard. | 2026-12-22 |
 | M91 | ~~ZETA~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
