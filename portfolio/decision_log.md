@@ -6730,3 +6730,6 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 - Why: Titleist/FootJoy brands, ROE ~22%, margin ~12%; but EV ~24x owner earnings and buybacks funded partly with debt ($877M).
 - Main risk: golf demand cooling; tariffs.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — TENB — Too hard (Duet)
+- Price $55.11 (Webull 2026-12-22). GAAP EPS $0.14 TTM, P/E ~403.
+- Revisit: Two years of GAAP operating margin above ~12%.
