@@ -8588,3 +8588,7 @@ Westlake (PVC, caustic soda, polyethylene plus housing products; Chao family ~74
 
 ## 2026-12-22 — PRLB — Watch, buy price $31.03 (Duet)
 - Price $79.12 (Dec 19 close), ~-3%/yr. Owner earnings ~$50M vs EV ~$1.7B (~34x); no debt; ROE 2-4%; fails 20c. Details: `industries/industrial_machinery/PRLB/`.
+## 2026-12-22 — QUAD (Quad) — Too hard (shrinking, thin margin, debt), buy price $— (Duet)
+- Price $6.85 (Webull 2026-12-22). Set aside: thin margin, shrinking sales, value about equal to debt; fair value ~$1.93. Expected —.
+- Main risk: print volumes keep falling faster than costs can be cut, with debt still owed.
+- Write-up: industries/media_entertainment/QUAD/.

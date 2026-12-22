@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "QUAD"
+name: "Quad/Graphics, Inc."
+industry: "media_entertainment"
+type: operating
+status: too_hard
+too_hard_reason: "Thin ~3.5% operating margin on print revenue shrinking ~8% a year, with debt about equal to what the business is worth"
+risk: high                 # commercial printer of catalogs, magazines, retail inserts and packaging, repositioning as a
+                           # marketing-services company; print volumes falling; family control
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements and cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B). Revenue $3.22B (2022), $2.96B, $2.67B, $2.42B (2025), ~$2.38B TTM. GAAP operating profit $54M, $26M, $19M, $97M, ~$84M TTM (~3.5%), after restructuring charges every year. Debt $444M vs cash $23M. 2025: cash from operations $98M, capex $45M, interest paid $40M; dividend $0.40 a year."
+
+market:
+  price: 6.85              # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 50.4
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 52.6
+  long_term_debt: 391.7
+  lease_liabilities: 0
+  cash: 22.8
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 3217.0, net_income: 9.3, dividends: 0, buybacks_net: 0, d_and_a: 141.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2957.7, net_income: -55.4, dividends: 2.4, buybacks_net: 0, d_and_a: 128.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2672.2, net_income: -50.9, dividends: 9.4, buybacks_net: 0, d_and_a: 102.5, capex: 57.2, sbc: , interest_expense: 52.9, other_adjustments: 0}
+  - {year: 2025, revenue: 2419.9, net_income: 27.0, dividends: 14.4, buybacks_net: 8.0, d_and_a: 78.6, capex: 45.2, sbc: , interest_expense: 40.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 80  # UNLEVERED. 2025 cash from operations $98M − capex $45M + after-tax interest ~$30M ≈ $83M;
+                                 # TTM operating profit ~$84M + ~$40M restructuring ≈ $124M − capex above depreciation
+                                 # (none) × (1 − 25% tax) ≈ $93M; use $80M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: -0.05              # [Inference] print revenue falling ~8% a year
+  growth_6_10: -0.04
+  terminal_growth: -0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 5                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
