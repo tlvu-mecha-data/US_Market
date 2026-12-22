@@ -5954,3 +5954,9 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Review on: Q2 FY2027 results (Mar 2027).
 ## 2026-12-22 — LIVN (LivaNova) — Watch at $29.01 (Duet small cap / foreign lane)
 - Price $95.47 (close 2026-12-21); about −5%/yr. Profitable only since 2023; ~$154m owner earnings vs EV ~$5.5B incl. a ~$365m legal claim (~36x).
+## 2026-12-22 — RY (Royal Bank of Canada) — Watch at $101.30 (Duet)
+
+- Decision: Watch. Buy price $101.30. Price $180.08; ~5.9%/yr expected.
+- Why: Canada's best bank (protected oligopoly, wealth arm), ROE ~15%; but 2.37x book; housing/household debt risk
+- Method: P/B-ROE, book $75.92 USD, normal ROE 15% (EPS ~$11.40), growth 5%, exit 1.9x, MOS 25%
+- Review on: next annual results (early 2027).

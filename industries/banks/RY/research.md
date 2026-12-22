@@ -1,0 +1,33 @@
+# RY — Royal Bank of Canada
+
+| | |
+|---|---|
+| Industry | banks (Canada) |
+| Updated | 2026-12-22 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $141.54 (10% discount rate) |
+| Buy price (USD/share) | **$101.30** (price $180.08 on 2026-12-22) |
+| Risk / margin of safety | low, 25% |
+| ROE on start-of-year equity | 15.0% avg FY2022-26 (13.1-17.3%) |
+| $ earned per $1 retained | n/a in this data (dividends not included); book per share CAD 69.30 (FY2021) → 106.10 (FY2026), +8.9%/yr while paying ~45% out |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet large non-S&P 500 lane). Sources: Webull annual indicators FY2021-26 (CAD), Dec 22 snapshot (USD). Peers: TD, BMO, BNS, CM (this lane), JPM.
+
+## 1. Business
+[Fact] Canada's largest bank: retail banking, wealth management (incl. City National in the US), capital markets, insurance. EPS CAD 11.06 (FY2021) → 16.18 (FY2026) (Webull). Bought HSBC Canada (2024).
+
+## 2. Moat
+[Inference] Canadian banking is a protected oligopoly of six banks with cheap deposits and strict regulation; RY is the strongest, with the biggest wealth arm.
+
+## 3. Management and red flags
+[Inference] Steady, conservative. City National (US) had weak years [Reference]. No serious red flags found.
+
+## 4. Cycle and risks
+Canadian housing and household debt, trade tariffs, capital markets cycle.
+
+## 5. Valuation
+[Inference] Book $75.92 USD (P/B 2.37x), normal ROE 15% (EPS ~$11.40), growth 5%, exit 1.9x, MOS 25%. Expected return at today's price: 5.9% a year.
+
+## 6. Decision
+**Watch, buy price $101.30.** Best Canadian bank; priced at a premium.
