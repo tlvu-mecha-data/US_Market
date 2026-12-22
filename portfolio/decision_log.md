@@ -6774,3 +6774,6 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 ## 2026-12-22 — BCO — Watch $13.58 vs $125.16; ~21x owner earnings; ~1%/yr; 20c not meaningful (buybacks)
 - Biggest risk: $4.2B debt; cash use shrinking; 2026 profit slipping
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — RCI — Too hard (leverage; no positive buy, IV $2.53 vs $37.37)
+- Biggest risk: debt, competition, family control
+- Write-up: see the company folder (Duet tech lane).

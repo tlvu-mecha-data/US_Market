@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "RCI"
+name: "Rogers Communications Inc."
+industry: "telecom_cable"
+type: operating
+status: too_hard
+too_hard_reason: "Leverage: about CAD 47B of debt and leases plus CAD 6B of minority interests against ~CAD 3.7B of debt-free owner earnings; on that basis the debt absorbs almost all the value (no positive buy price)"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in CAD, converted at ~1.372 CAD per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the annual report); NYSE close 2026-12-21 (Class B)"
+notes: "Revenue (CAD bn) 2021-25: 14.7, 15.4, 19.3 (Shaw from April 2023), 20.6, 21.7. Net income 1.56, 1.68, 0.85, 1.73, 6.89 (2025 includes CAD 2.98bn non-operating gains). 2025: operating cash 6.06 (after CAD 2.07bn interest), capex 3.81, dividends 0.91; CAD 6.5bn from other financing (likely the backhaul stake sale, TODO). Sep 2026 (CAD bn): cash 3.2, debt 46.6 incl leases, minority interests 6.2, equity 22.7. 52-week range $28.86-39.47."
+
+market:
+  price: 37.37
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 540
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from CAD at 1.372"
+  short_term_debt: 4746
+  long_term_debt: 27310
+  lease_liabilities: 1937
+  cash: 2297
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 4508
+  non_operating_assets: 953
+
+history:
+  - {year: 2021, revenue: 10682, net_income: 1136, dividends: 736, buybacks_net: 0, equity_end: 7678, d_and_a: 1883, capex: 2071, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 11222, net_income: 1224, dividends: 736, buybacks_net: 0, equity_end: 7357, d_and_a: 1878, capex: 2276, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 14073, net_income: 619, dividends: 700, buybacks_net: 0, equity_end: 7624, d_and_a: 3004, capex: 2921, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 15017, net_income: 1264, dividends: 539, buybacks_net: 0, equity_end: 7566, d_and_a: 3364, capex: 2998, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 15825, net_income: 5025, dividends: 665, buybacks_net: 0, equity_end: 12933, d_and_a: 3563, capex: 2778, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
