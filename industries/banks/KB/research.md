@@ -31,3 +31,9 @@ Financial model: book $122.01 per ADR, sustainable ROE 10%, normal EPS $11.50, g
 
 ## 6. Decision
 Watch at $69.87. Cheap at 0.86x book, but returns near 9-10% keep it from being a bargain.
+
+## Filing check (2026-12-22, Duet)
+
+- [Reference] Q3 2026 results as summarised by Quartr: nine-month net profit KRW 5,792.1B (up 13.1%); nine-month ROE 13.89%; cost-to-income 36.4%; a KRW 231B one-off tax benefit from selling subsidiary shares.
+- [Inference] The company's ~13.9% ROE is well above the 8-10% we computed from Webull, so Webull's book ($122.01 a share) likely includes hybrid capital bonds or minority interests, as with Shinhan. TTM EPS $12.14 is above our $11.50 normalised figure, so earnings are not overstated; the open question is the book basis (TODO: BPS from KB's own Q3 2026 report; SEC 6-K blocked here).
+- Result: buy price **$69.87 held** for now; ~9.5% a year at $104.61. Still Watch, flagged as unconfirmed.

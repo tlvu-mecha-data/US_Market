@@ -11852,3 +11852,7 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 - Price $10.24 (Webull 2026-12-22). Second look: Spanish-language TV, radio and digital advertising at ~21.3x owner earnings (was Too hard). Expected ~-8%/yr.
 - Main risk: ad sales falling back in 2027 after the election.
 - Write-up: industries/media_entertainment/EVC/.
+## 2026-12-22 — KB — filing check (Duet)
+
+- Buy $69.87 held; company ROE 13.9% (nine months 2026) vs our ~9-10% means Webull book likely includes hybrid capital; book basis still unconfirmed.
+
