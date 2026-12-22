@@ -7341,3 +7341,6 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — AVNT — Watch $15.90 vs $41.37; ~17x owner earnings; ~5%/yr; 20c not meaningful (pays out all)
 - Biggest risk: $1.83B debt; flat sales; restructuring charges
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — SGHC (Super Group): Watch at $7.35
+- Price $11.23 (Dec 21 close), ~8.8%/yr expected. High risk, MOS 40%. Owner earnings ~$390M; little debt; Africa-heavy betting exposure. Duet consumer lane (row 92m).

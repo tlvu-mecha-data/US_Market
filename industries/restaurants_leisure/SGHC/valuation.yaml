@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SGHC"
+name: "Super Group (SGHC) Limited"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # online betting: tax and licence changes country by country, Africa-heavy (Betway South Africa) [Reference], FX; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2025 (USD), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2024-25. No 20-F read in this lean pass (TODO: revenue by country, player balances held, US exit costs, SBC, founder stakes). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $1.56B (2023) -> $1.84B (2024) -> $2.23B (2025); TTM $2.49B. Op. income $44M (2023), $213M, $357M (2025); TTM $558M. Net income -$10M, $123M, $217M; TTM $416M. CFO $360M (2025), capex $114M. Cash $602M (part player money [Inference]), debt $78M incl. leases (30 Sep 2026). Dividends $156M in 2025 (incl. special), $0.05 a quarter in 2026. Diluted shares ~512M."
+
+market:
+  price: 11.23             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 512
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5
+  long_term_debt: 73
+  lease_liabilities: 0
+  cash: 602
+  short_term_investments: 0
+  operating_cash_needed: 250     # [Inference] player balances
+  minority_interest: 0
+  non_operating_assets: 5
+
+history:
+  - {year: 2023, revenue: 1555, net_income: -10, dividends: 0, buybacks_net: , equity_end: , d_and_a: 89, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1835, net_income: 123, dividends: 50, buybacks_net: 0, equity_end: , d_and_a: 84, capex: 99, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2231, net_income: 217, dividends: 156, buybacks_net: 0, equity_end: , d_and_a: 74, capex: 114, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 390   # TTM net income $416M + D&A ~$93M - capex ~$120M; GAAP deducts SBC. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
