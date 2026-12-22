@@ -5556,3 +5556,6 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 ## 2026-12-22 — HCSG (Healthcare Services Group) — Watch at $12.09 (Duet mid/small lane)
 - Price $25.40 (close 2026-12-21); ~0%/yr. Profit recovering to $114m operating TTM, no debt, but customers are cash-tight nursing homes ($334m receivables). EV ~19x owner earnings ~$85m. Fails 20c.
+## 2026-12-22 — HUBS — Watch, buy price $91.74
+- Biggest risk: AI agents cutting seats; thin GAAP margins
+- Write-up: see the company folder (Duet tech lane).

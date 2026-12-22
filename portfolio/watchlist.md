@@ -205,6 +205,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [YOU](../industries/software/YOU/research.md) | software | neutral | $57.14 | 2026-12-22 | $47.96 | **$32.80** | 74.2% above | 5.6% | — | — | EV/OE 29.3x | 2026-12-22 |
+|  | [HUBS](../industries/software/HUBS/research.md) | software | headwind | $160.94 | 2026-12-21 | $141.14 | **$91.74** | 75.4% above | 7.3% | -5.1% | — | EV/OE 27.5x | 2026-12-22 |
 |  | [STT](../industries/asset_managers_brokers/STT/research.md) | asset_managers_brokers | neutral | $155.83 | 2026-12-22 | $133.03 | **$88.64** | 75.8% above | 5.7% | 10.2% | 6.7% | P/B 1.65x | 2026-12-22 |
 |  | [PLNT](../industries/restaurants_leisure/PLNT/research.md) | restaurants_leisure | neutral | $53.76 | 2026-12-21 | $63.64 | **$30.50** | 76.3% above | 11.7% | — | — | EV/OE 17.2x | 2026-12-21 |
 |  | [AIZ](../industries/insurance/AIZ/research.md) | insurance | neutral | $300.49 | 2026-12-22 | $262.29 | **$170.21** | 76.5% above | 5.8% | 15.2% | 15.9% | P/B 2.47x | 2026-12-22 |

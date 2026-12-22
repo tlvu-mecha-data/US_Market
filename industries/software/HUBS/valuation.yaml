@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HUBS"
+name: "HubSpot, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull close 2026-12-21"
+notes: "EPS 2020-25 -$1.90, -1.66, -2.23, -3.30, 0.09, 0.86; TTM $4.13. TTM revenue 3,587 (+~18%), TTM operating profit ~185, net income ~213. 2025: operating cash 761, capex 184, buybacks 429, repaid ~460 of convertibles. Diluted shares fell from 55.4m (Q4 2025) to 49.5m (Q3 2026). Q3 2026: cash and investments 1,297, no debt, equity 1,628, 48.8m shares. 52-week range $156-407."
+
+market:
+  price: 160.94
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 49.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1121
+  short_term_investments: 175
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1819, net_income: -113, dividends: 0, buybacks_net: -40, equity_end: 974, d_and_a: 58, capex: 92, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2326, net_income: -176, dividends: 0, buybacks_net: -48, equity_end: 1316, d_and_a: 73, capex: 100, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2630, net_income: 5, dividends: 0, buybacks_net: -76, equity_end: 1906, d_and_a: 97, capex: 129, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3123, net_income: 46, dividends: 0, buybacks_net: 429, equity_end: 2045, d_and_a: 136, capex: 184, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
