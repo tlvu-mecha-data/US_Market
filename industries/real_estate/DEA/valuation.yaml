@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "DEA"
+name: "Easterly Government Properties, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # REIT owning ~100 buildings leased mainly to US government agencies (FBI, VA, DEA and others)
+                           # through the GSA; risk of agencies shrinking office space
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Cash from operations $126M (2022), 114M, 163M, 259M (2025, including $115M from working capital); TTM $161M incl. ~$18M working capital. Interest paid $40M (2022) to $75M TTM. Capex $35-151M a year (upkeep, tenant work and development). Debt $1.67B, cash $3M, $294M joint-venture stake (its cash payouts are already in cash flow). Shares 47.3M after a 2025 reverse split, plus ~1.7M partnership units."
+
+market:
+  price: 20.71
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 49.0
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1674
+  lease_liabilities: 0
+  cash: 3
+  short_term_investments: 0
+  operating_cash_needed: 3
+  minority_interest: 0     # partnership units in share count
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 0, net_income: 36, dividends: 109, buybacks_net: -10, d_and_a: 98, capex: 35, sbc: , interest_expense: 40, other_adjustments: 0}
+  - {year: 2023, revenue: 0, net_income: 21, dividends: 112, buybacks_net: -86, d_and_a: 91, capex: 46, sbc: , interest_expense: 48, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: 21, dividends: 116, buybacks_net: -72, d_and_a: 96, capex: 151, sbc: , interest_expense: 57, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: 14, dividends: 95, buybacks_net: -64, d_and_a: 114, capex: 111, sbc: , interest_expense: 69, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 163 # UNLEVERED. Cash from operations without working-capital swings (~$143M TTM) + interest
+                                  # ($75M) − ~$55M upkeep and tenant work [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.02               # [Inference] small rent bumps; agencies trimming space
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess] government office REIT
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override: 4.95       # MOS price (intrinsic $8.25 × 0.6); the 20%-a-year price is negative because of debt

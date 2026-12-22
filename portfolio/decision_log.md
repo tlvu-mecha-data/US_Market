@@ -9174,3 +9174,7 @@ CDRE (Cadre Holdings, Safariland body armor, holsters, bomb disposal gear). Buy 
 
 ## 2026-12-22 — DAKT — Watch, buy price $10.04 (Duet)
 - Price $14.16 (Dec 19 close), ~8.5%/yr. Net cash $140M; owner earnings ~$42M vs EV ~$0.54B. Details: `industries/industrial_machinery/DAKT/`.
+## 2026-12-22 — DEA (Easterly Government) — Watch, buy price $4.95 (Duet)
+- Price $20.71 (Webull 2026-12-22). Government-office REIT; value ~$8.25; debt makes the 20% price negative. Expected ~1%/yr.
+- Main risk: agencies giving back space as leases end.
+- Write-up: industries/real_estate/DEA/.
