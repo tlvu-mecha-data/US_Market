@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PANW"
+name: "Palo Alto Networks, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (fiscal years end 31 July, split-adjusted), quarterly Q2 FY2026-Q1 FY2027, Q1 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "TTM to Q1 FY2027 (31 Oct 2026): revenue 12,451, operating income 482, net income 455 (Q1 FY2027 had a 457 tax benefit). FY2026 operating cash 4,553, capex 440, non-cash items (stock pay, amortization) 2,831. CyberArk deal added goodwill (22,559 total) and shares (diluted 711m in Q2 FY2026 to 838m). Long-term investments 6,080 counted as non-operating; convertible debt 1,930."
+
+market:
+  price: 493.26
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 840
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 1930
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 2594
+  short_term_investments: 461
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 6080
+
+history:
+  - {year: 2024, revenue: 8027, net_income: 2578, dividends: 0, buybacks_net: 283, equity_end: 5170, d_and_a: 283, capex: 157, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 9219, net_income: 1134, dividends: 0, buybacks_net: -371, equity_end: 7730, d_and_a: 343, capex: 246, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 11498, net_income: 307, dividends: 0, buybacks_net: 735, equity_end: 27320, d_and_a: 855, capex: 440, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.12
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

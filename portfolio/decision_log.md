@@ -3178,3 +3178,6 @@ Format:
   ~20c from FY2020). EV/OE ~18x.
 - Method: unlevered OE ~$680m; growth 7%/5%; exit 17x; MOS 25%. Webull.
 - Review on: Q4 FY2026 results (March 2027).
+## 2026-12-22 — PANW — Watch, buy price $96.67
+- Biggest risk: Price assumes years of fast growth; CyberArk integration
+- Write-up: see the company folder (Duet tech lane).
