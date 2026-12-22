@@ -4692,3 +4692,7 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 - Price $79.78 (Webull 2026-12-22, down 6.5% on the day). Mid-cycle owner earnings ~$170M unlevered [Inference]; EV ~$3.6B = ~21x. Growth 6%/5%, exit 14x, MOS 30%: intrinsic $68, ~0%/yr expected.
 - Main risk: deep chip cycles (op profit $408M in 2022, $43M in 2025); China/Taiwan exposure.
 - Write-up: `industries/semiconductors/DIOD/`.
+
+## 2026-12-22 — ON — Watch, buy price $29.88
+- Biggest risk: Slow EV demand; silicon carbide price war
+- Write-up: see the company folder (Duet tech lane).
