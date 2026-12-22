@@ -280,6 +280,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [JPM](../industries/banks/JPM/research.md) | banks | neutral | $304.23 | 2026-12-18 | $260.74 | **$184.94** | 64.5% above | 7.6% | 16.3% | 17.9% | P/B 2.17x | 2026-12-19 |
 |  | [IPI](../industries/materials/IPI/research.md) | materials | neutral | $32.10 | 2026-12-21 | $32.50 | **$19.50** | 64.6% above | 3.8% | 7.6% | — | EV/OE 13.6x | 2026-12-21 |
 |  | [FIVE](../industries/retail/FIVE/research.md) | retail | neutral | $182.93 | 2026-12-21 | $191.80 | **$111.09** | 64.7% above | 7.4% | 22.6% | 24.7% | EV/OE 23.9x | 2026-12-22 |
+|  | [BSET](../industries/building_construction/BSET/research.md) | building_construction | neutral | $19.33 | 2026-12-21 | $16.99 | **$11.73** | 64.8% above | 1.8% | 9.6% | — | EV/OE 15.1x | 2026-12-22 |
 |  | [CB](../industries/insurance/CB/research.md) | insurance | neutral | $352.82 | 2026-12-17 | $305.71 | **$213.83** | 65.0% above | 7.6% | 14.6% | 23.7% | P/B 1.84x | 2026-12-18 |
 |  | [TRI](../industries/financial_data_exchanges/TRI/research.md) | financial_data_exchanges | neutral | $100.82 | 2026-12-22 | $81.46 | **$61.09** | 65.0% above | 10.3% | — | 17.1% | EV/OE 24.4x | 2026-12-22 |
 |  | [RYAN](../industries/insurance/RYAN/research.md) | insurance | neutral | $46.22 | 2026-12-19 | $53.77 | **$28.00** | 65.0% above | 11.1% | 34.3% | -7.2% | EV/OE 19.6x | 2026-12-22 |
