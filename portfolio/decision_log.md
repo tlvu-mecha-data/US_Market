@@ -5170,3 +5170,8 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 - Write-up: see the company folder (Duet tech lane).
 
 Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlevered (2026 adjusted EPS $3.58-3.70 less stock pay + after-tax interest); EV ~$37.3B = 24.4x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~5.6%/yr. 20-cent test fails. Risks: serial deals, goodwill $8.6B, modest organic growth.
+
+## 2026-12-22 — BELFA/BELFB (Bel Fuse) — Watch, buy price $89.31 (Duet)
+- Prices Class A $164.46, Class B $202.53 (Webull 2026-12-22; blended $196.60). Owner earnings ~$95M unlevered, Bel's share after Enercon partners [Inference]; EV ~$2.6B = ~27x. Growth 8%/5%, exit 15x, MOS 30%: intrinsic $146, about −1%/yr expected.
+- Main risk: customer inventory cycles; 20% partners in Enercon take ~$36M/yr.
+- Write-up: `industries/tech_hardware/BELFA/`.

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BELFA"
+name: "Bel Fuse Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # power supplies, connectors and magnetics for data centers, defense/aerospace, rail and networking;
+                           # cyclical (inventory swings); two share classes (Class A voting ~2.1M, Class B ~12.3M)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Valued on the blended price of both classes (~$196: Class A $164.46, Class B $202.53). Bought 80% of Enercon (defense power) in Nov 2024; the 20% partners take ~$36M a year of profit, so their share is taken out of owner earnings and not added to EV. Acquired-intangible amortization ~$20M/yr added back."
+
+market:
+  price: 196.6             # blended: (2.1M x $164.46 + 12.3M x $202.53) / 14.44M, Webull intraday 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull (both classes)"
+  diluted_shares_m: 14.44  # Class A + Class B, diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 333.1
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0          # partners' share taken out of owner earnings instead
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 543.5, net_income: 24.8, dividends: 3.7, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 3.5, other_adjustments: 0}
+  - {year: 2022, revenue: 654.2, net_income: 52.7, dividends: 2.3, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 3.1, other_adjustments: 0}
+  - {year: 2023, revenue: 639.8, net_income: 73.8, dividends: 3.1, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0.5, other_adjustments: 0}
+  - {year: 2024, revenue: 534.8, net_income: 41.0, dividends: 3.1, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 675.5, net_income: 61.5, dividends: 3.1, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 16.0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 95  # UNLEVERED, Bel's share. Operating profit TTM $128M (16%; Q3 2026 $40M) -> ~$140M + acquired amortization
+                                 # ~$20M = ~$160M x (1 - 18% tax) = ~$131M; less partners' 20% share of Enercon ~$36M = ~$95M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.08               # [Inference] revenue $466M (2020) -> $786M TTM incl. Enercon; data-center and defense demand
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # small dividend; debt repaid; acquisitions
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
