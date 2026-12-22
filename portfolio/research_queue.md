@@ -923,8 +923,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-143 | ~~EPAC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $19.51 (price $34.21, ~6%/yr) | 2026-12-22 |
 | IMS-144 | ~~SLVM~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: shrinking paper demand, net debt ~6x owner earnings, 20%-a-year price below zero | 2026-12-22 |
 | IMS-145 | ~~SM~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas producer, lost $765M in 2020; no deep dive | 2026-12-22 |
-| IMS-146 | OII | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: OCEANEERING INTERNATIONAL INC, public float $2.0B | 2026-12-22 |
-| IMS-147 | TGLS | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Tecnoglass Holdings Inc., public float $2.0B | 2026-12-22 |
+| IMS-146 | ~~OII~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: offshore oil services, losses in 2020 and 2021; no deep dive | 2026-12-22 |
+| IMS-147 | TGLS | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Tecnoglass Holdings Inc., public float $2.0B | 2026-12-22 |
 | IMS-148 | KGS | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Kodiak Gas Services, Inc., public float $1.9B | 2026-12-22 |
 | IMS-149 | LBRT | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Liberty Energy Inc., public float $1.8B | 2026-12-22 |
 | IMS-150 | CSTM | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: CONSTELLIUM SE, public float $1.8B | 2026-12-22 |
