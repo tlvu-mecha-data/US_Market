@@ -1081,6 +1081,39 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-90 | ~~CENT~~ | business_services | neutral | Duet | done | Watch: buy $21.01 vs $35.05 (~8%/yr); shrinking sales | 2026-12-22 |
 | HCS-91 | ~~SMPL~~ | food_household | headwind | Duet | done | Watch: buy $6.29 vs $12.98; Atkins shrinking, FY27 sales down | 2026-12-22 |
 | HCS-92 | PTCT | pharma_biotech | neutral | Duet | skipped | Skipped: loss-making on operations (TTM EPS -$1.38, negative equity; 2025 profit was a one-time royalty sale gain, Webull) | 2026-12-22 |
+| HCS-93 | TFX | medical_devices | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Teleflex | 2026-12-22 |
+| HCS-94 | LIVN | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: LivaNova | 2026-12-22 |
+| HCS-95 | CRVL | healthcare_services | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: CorVel | 2026-12-22 |
+| HCS-96 | ICUI | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: ICU Medical | 2026-12-22 |
+| HCS-97 | UNFI | business_services | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: United Natural Foods | 2026-12-22 |
+| HCS-98 | ATRC | medical_devices | tailwind | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: AtriCure | 2026-12-22 |
+| HCS-99 | OMCL | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Omnicell | 2026-12-22 |
+| HCS-100 | IRWD | pharma_biotech | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Ironwood Pharmaceuticals | 2026-12-22 |
+| HCS-101 | IART | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Integra LifeSciences | 2026-12-22 |
+| HCS-102 | HSTM | healthcare_services | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: HealthStream | 2026-12-22 |
+| HCS-103 | INMD | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: InMode | 2026-12-22 |
+| HCS-104 | NGVC | retail | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Natural Grocers | 2026-12-22 |
+| HCS-105 | VLGEA | retail | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Village Super Market | 2026-12-22 |
+| HCS-106 | RHHBY | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Roche (ADR) | 2026-12-22 |
+| HCS-107 | NVS | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Novartis (ADR) | 2026-12-22 |
+| HCS-108 | AZN | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: AstraZeneca (ADR) | 2026-12-22 |
+| HCS-109 | NVO | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Novo Nordisk (ADR) | 2026-12-22 |
+| HCS-110 | BUD | beverages | headwind | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Anheuser-Busch InBev (ADR) | 2026-12-22 |
+| HCS-111 | UL | food_household | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Unilever (ADR) | 2026-12-22 |
+| HCS-112 | SNY | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Sanofi (ADR) | 2026-12-22 |
+| HCS-113 | BTI | food_household | headwind | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: British American Tobacco (ADR) | 2026-12-22 |
+| HCS-114 | GSK | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: GSK (ADR) | 2026-12-22 |
+| HCS-115 | TAK | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Takeda (ADR) | 2026-12-22 |
+| HCS-116 | DEO | beverages | headwind | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Diageo (ADR) | 2026-12-22 |
+| HCS-117 | CCEP | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Coca-Cola Europacific Partners | 2026-12-22 |
+| HCS-118 | FMX | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: FEMSA (ADR) | 2026-12-22 |
+| HCS-119 | HLN | food_household | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Haleon (ADR) | 2026-12-22 |
+| HCS-120 | ABEV | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Ambev (ADR) | 2026-12-22 |
+| HCS-121 | ALC | medical_devices | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Alcon | 2026-12-22 |
+| HCS-122 | PHG | medical_devices | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Philips (ADR) | 2026-12-22 |
+| HCS-123 | KOF | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Coca-Cola FEMSA (ADR) | 2026-12-22 |
+| HCS-124 | SNN | medical_devices | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Smith & Nephew (ADR) | 2026-12-22 |
+| HCS-125 | FMS | healthcare_services | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Fresenius Medical Care (ADR) | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
 
