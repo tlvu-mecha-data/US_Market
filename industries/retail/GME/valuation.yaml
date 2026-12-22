@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GME"
+name: "GameStop Corp."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Value is mostly cash and a 43M-share eBay stake, run by a CEO who trades crypto and hints at an eBay transaction; the shrinking store business turned profitable only in 2025-26. Cannot predict what the money will be used for. Reference price only."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and quarters to Q3 FY2026 (31 Oct 2026); GameStop Q3 FY2026 release (Business Wire via morningstar.com, 8 Dec 2026): eBay stake, digital assets sold, convertible exchange, segment sales; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), lean pass, Too hard. Reference sum of parts: cash and securities $5.19B, eBay 43.4M shares ~$5.3B, less convertible notes $2.78B (0% due 2030 and 2032) = ~$7.7B (~$15.2/share on 505M shares, before any conversion); store business adjusted EBITDA $178M in Q3 (collectibles half of sales)."
+
+market:
+  price: 20.32             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 505    # 504.9M outstanding 31 Oct 2026; convertibles left out (conversion prices TODO)
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 2780     # 0% convertible notes due 2030 ($1.1B) and 2032 ($1.7B)
+  lease_liabilities: 0
+  cash: 5192
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 5278   # eBay shares (43.4M) at market, 31 Oct 2026
+
+history:
+  - {year: 2019, revenue: 6466, net_income: -471, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5090, net_income: -215, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6011, net_income: -381, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 5927, net_income: -313, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 5273, net_income: 7, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3823, net_income: 131, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3630, net_income: 418, dividends: 0, buybacks_net: 0, equity_end: 7646, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  # equity history not entered (Too hard; huge share sales in 2021 and 2024-25 make ROE meaningless). Net income FY2023-25 mostly interest income.
+
+assumptions:
+  normalized_owner_earnings: 300   # [Inference] store business only: adjusted operating income ~$450-600M a year in 2026 (collectibles,
+                                   # cost cuts), taxed and haircut for decline -> ~$300M. Interest and eBay dividends excluded
+                                   # (cash and eBay counted in EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: -0.02
+  growth_6_10: -0.02
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

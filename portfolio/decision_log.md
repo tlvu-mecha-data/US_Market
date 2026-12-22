@@ -3631,3 +3631,10 @@ Format:
 - Thesis: DDR5 server memory-interface chips with 36% margins, no debt, revenue tripled since 2020.
 - Biggest risk: ~37x owner earnings in a cyclical industry; few powerful customers.
 - Write-up: industries/semiconductors/RMBS/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — GME (GameStop) — Too hard (reference ~$19.8) (Duet)
+
+- Decision: Too hard. Reference sum of parts ~$19.8/share (cash $5.19B + eBay stake ~$5.3B - converts $2.78B + store business ~$2.9B)
+  vs $20.32 (2026-12-21); 40% margin price $11.90.
+- Why: value mostly cash and an eBay stake with a possible deal flagged; bitcoin bought and sold; store sales halved since FY2019 but
+  now profitable (collectibles); share count doubled since 2021.
+- Review on: any eBay transaction; FY2026 10-K (Mar 2027).
