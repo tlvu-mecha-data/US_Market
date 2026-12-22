@@ -1022,6 +1022,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CNI](../industries/transportation/CNI/research.md) | transportation | neutral | $118.01 | 2026-12-17 | $60.34 | **$42.24** | 179.4% above | 2.1% | 23.6% | — | EV/OE 27.6x | 2026-12-18 |
 |  | [R](../industries/transportation/R/research.md) | transportation | neutral | $270.63 | 2026-12-19 | $148.99 | **$96.85** | 179.4% above | 0.7% | 20.0% | — | P/B 3.47x | 2026-12-22 |
 |  | [FTNT](../industries/software/FTNT/research.md) | software | tailwind | $195.13 | 2026-12-21 | $99.75 | **$69.83** | 179.5% above | -3.6% | 123.5% | 254.7% | EV/OE 61.0x | 2026-12-22 |
+|  | [ELAN](../industries/pharma_biotech/ELAN/research.md) | pharma_biotech | neutral | $26.85 | 2026-12-22 | $16.48 | **$9.60** | 179.6% above | 2.6% | — | — | EV/OE 29.2x | 2026-12-22 |
 |  | [SHW](../industries/materials/SHW/research.md) | materials | headwind | $336.50 | 2026-12-17 | $171.82 | **$120.28** | 179.8% above | 3.6% | 69.4% | — | EV/OE 32.9x | 2026-12-19 |
 |  | [MYRG](../industries/building_construction/MYRG/research.md) | building_construction | tailwind | $315.02 | 2026-12-19 | $186.80 | **$112.52** | 180.0% above | -2.9% | 14.7% | 19.3% | EV/OE 30.4x | 2026-12-22 |
 |  | [RHHBY](../industries/pharma_biotech/RHHBY/research.md) | pharma_biotech | tailwind | $58.27 | 2026-12-21 | $36.31 | **$20.79** | 180.3% above | -1.9% | 39.8% | -3.2% | EV/OE 25.4x | 2026-12-22 |

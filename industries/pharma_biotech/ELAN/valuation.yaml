@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ELAN"
+name: "Elanco Animal Health Incorporated"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # $3.7B debt (2.9x EBITDA), GAAP losses in 4 of the last 6 years, Seresto collar lawsuits, generic and Zoetis competition, fails the 20-cent test; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, quarters to Q3 2026, Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Nov 6, 2026); Webull close 2026-12-22."
+notes: "Deep dive 2026-12-22 (Duet, phase 2c). Spun out of Eli Lilly (2018-19); bought Bayer Animal Health in 2020 for ~$7.6B with debt and new stock. Q3 2026 revenue $1,265M (+9% organic), adjusted EPS $0.27, adjusted EBITDA $243M; 2026 guide revenue $5.16-5.18B, adjusted EBITDA $1.05-1.065B, adjusted EPS $1.17-1.20. New drugs Credelio Quattro and Zenrelia growing fast. Net debt $3.0B."
+
+market:
+  price: 26.85
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 507    # Q3 2026 diluted average 506.5m; 499.7m outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 74
+  long_term_debt: 3633
+  lease_liabilities: 0
+  cash: 465
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Guess] ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull. buybacks_net = minus net stock issued (2020 Bayer deal funded partly with stock). No dividends.
+history:
+  - {year: 2018, revenue: 3067, net_income: 87, dividends: 0, buybacks_net: , equity_end: , d_and_a: 197, capex: , sbc: , interest_expense: 30, other_adjustments: 0}
+  - {year: 2019, revenue: 3071, net_income: 68, dividends: 0, buybacks_net: , equity_end: , d_and_a: 200, capex: , sbc: , interest_expense: 79, other_adjustments: 0}
+  - {year: 2020, revenue: 3271, net_income: -560, dividends: 0, buybacks_net: -1220, equity_end: , d_and_a: 517, capex: 311, sbc: , interest_expense: 150, other_adjustments: 0}
+  - {year: 2021, revenue: 4764, net_income: -472, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 716, capex: 197, sbc: , interest_expense: 236, other_adjustments: 0}
+  - {year: 2022, revenue: 4411, net_income: -78, dividends: 0, buybacks_net: , equity_end: , d_and_a: 682, capex: 184, sbc: , interest_expense: 241, other_adjustments: 0}
+  - {year: 2023, revenue: 4417, net_income: -1231, dividends: 0, buybacks_net: , equity_end: , d_and_a: 694, capex: 154, sbc: , interest_expense: 277, other_adjustments: 0}
+  - {year: 2024, revenue: 4439, net_income: 338, dividends: 0, buybacks_net: , equity_end: , d_and_a: 662, capex: 161, sbc: , interest_expense: 235, other_adjustments: 0}
+  - {year: 2025, revenue: 4715, net_income: -232, dividends: 0, buybacks_net: , equity_end: , d_and_a: 680, capex: 276, sbc: , interest_expense: 220, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 580    # UNLEVERED [Inference]. 2026 adjusted EPS ~$1.185 x 507m = ~$600M after interest; + after-tax interest
+                                    # ~$180M ($230M paid) = ~$780M; less ~$100M a year of charges that keep coming back (restructuring,
+                                    # Seresto and other legal) and ~$100M a year of buying drugs and companies (pharma rule; AHV 2026).
+                                    # Check: 2025 operating cash $560M + $180M after-tax interest - ~$160M maintenance capex = ~$580M.
+                                    # Stock pay already a cost in adjusted EPS.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.09                  # [Inference] organic revenue +7-9% from Credelio Quattro and Zenrelia, some margin gain
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                # no dividend; free cash pays down debt
+  holding_years: 5
+  exit_ev_oe: 18                    # [Inference] below Zoetis
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

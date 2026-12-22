@@ -3,7 +3,7 @@
 Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
 
 ## 1. The answer
-**Too hard (pending sale to DoorDash). DoorDash agreed in October 2026 to buy Instacart for about $65 a share; the stock is $56.33 (Dec 22 close), so the market prices about a 13% chance-weighted gap until a close expected late 2027 or the first half of 2028.** On its own, Instacart is worth about $47 a share (reference), so the price now rests on the deal, not the business. If antitrust review blocks the deal, the stock would likely fall toward the standalone value.
+**Too hard (pending sale to DoorDash). DoorDash agreed in October 2026 to buy Instacart for about $65 a share; the stock is $56.33 (Dec 22 close), about 15% below the deal price, with a close expected late 2027 or the first half of 2028.** On its own, Instacart is worth about $47 a share (reference), so the price now rests on the deal, not the business. If antitrust review blocks the deal, the stock would likely fall toward the standalone value.
 
 ## 2. The business
 Online grocery ordering and delivery from about 1,800 retail partners, plus a fast-growing ad business sold to food and consumer brands (30% of revenue), and software for grocers [Inference]. Takes a fee per order; shoppers are contractors.
