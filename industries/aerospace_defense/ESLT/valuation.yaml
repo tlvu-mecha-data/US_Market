@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions (Elbit reports in US$). Price: USD per share (Nasdaq). Shares: millions, diluted.
+ticker: "ESLT"
+name: "Elbit Systems Ltd."
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Israel's war and politics, export licences and boycotts, big working capital, thin margins; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet and trailing EPS. No company release read this pass; numbers not checked against the 20-F."
+notes: "Lean deep dive 2026-12-22 (Duet large lane, found on a final check for US-listed lane names over $15B). Israeli defense electronics, drones, munitions, artillery, C4I; customers Israel MoD, Europe, US (Elbit America). Revenue $4.5B (2019) to $7.9B (2025); net income $228M to $534M. 2025: ~$573M raised in a share offering (shares 44.5m -> 46.4m). Sep 2026: cash and short-term deposits $1.23B, debt $0.33B. Webull trailing EPS $14.17 (~$0.66B)."
+
+market:
+  price: 856.68            # USD per share, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 46.9
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 150     # 65 short-term + 86 current long-term
+  long_term_debt: 177
+  lease_liabilities: 0     # TODO: need operating lease liabilities from the 20-F
+  cash: 1229               # cash 174 + short-term deposits 1,055
+  short_term_investments: 0
+  operating_cash_needed: 160  # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 141   # investments in affiliates
+
+history:
+  - {year: 2019, revenue: 4508, net_income: 228, dividends: 63, buybacks_net: -185, equity_end: 2141, d_and_a: 137, capex: 138, sbc: , interest_expense: 35, other_adjustments: 0}
+  - {year: 2020, revenue: 4663, net_income: 174, dividends: 78, buybacks_net: 0, equity_end: 2218, d_and_a: 144, capex: 132, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2021, revenue: 5279, net_income: 274, dividends: 79, buybacks_net: 0, equity_end: 2532, d_and_a: 153, capex: 189, sbc: , interest_expense: 19, other_adjustments: 0}
+  - {year: 2022, revenue: 5512, net_income: 275, dividends: 87, buybacks_net: 0, equity_end: 2755, d_and_a: 161, capex: 205, sbc: , interest_expense: 26, other_adjustments: 0}
+  - {year: 2023, revenue: 5975, net_income: 215, dividends: 89, buybacks_net: 0, equity_end: 2948, d_and_a: 165, capex: 187, sbc: , interest_expense: 67, other_adjustments: 0}
+  - {year: 2024, revenue: 6828, net_income: 321, dividends: 89, buybacks_net: 0, equity_end: 3278, d_and_a: 158, capex: 215, sbc: , interest_expense: 76, other_adjustments: 0}
+  - {year: 2025, revenue: 7939, net_income: 534, dividends: 112, buybacks_net: -573, equity_end: 4130, d_and_a: 171, capex: 226, sbc: , interest_expense: 37, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 620   # UNLEVERED (net cash). [Inference] trailing net income ~$0.66B + D&A ~$0.18B - capex ~$0.24B
+                                   # = ~$0.60B, plus a little after-tax interest; working capital needs are large and not deducted.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.15                 # [Inference] record backlog, European rearmament; revenue +16% in 2025, EPS +59%
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25                   # [Guess] defense primes trade ~20-30x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

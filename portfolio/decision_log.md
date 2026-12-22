@@ -8492,3 +8492,6 @@ Hudbay Minerals (Canada; copper and gold mines in Peru, Manitoba, British Columb
 - Decision: **Watch**, buy price $4.70 (20%/yr price; intrinsic $7.80, 30% MOS $5.46). Price $10.86 (Dec 21 close), ~-3%/yr expected.
 - Why: jewelry/gold re-commerce and IT recycling; nearly debt-free; 2026 profit boosted by gold; ~22x normalised owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — ESLT — Watch, buy price $276.01 (Duet, large industrials/materials/energy/utilities lane)
+Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.01 vs $856.68 (Dec 21 close), expected ~-2%/yr. ~63x unlevered owner earnings of ~$620m (trailing net income ~$0.66B + D&A - capex); net cash ~$0.9B. Revenue $4.5B to $7.9B, net income $228M to $534M 2019-25; passes the retained earnings test (43c). Israel war and export risk, thin margins, $573M share sale in 2025. Medium risk, MOS 30%, exit 25x, growth 15% then 8%. Found on a final check for US-listed lane names over $15B.
