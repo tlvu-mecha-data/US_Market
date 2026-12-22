@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (EUR figures converted at 1.17 USD per EUR). Price: USD per share. Shares: millions, diluted.
+
+ticker: "MICC"
+name: "The Magnum Ice Cream Company N.V."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # new stand-alone company since Dec 2025 demerger from Unilever, debt from the split, weather-driven
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 (EUR, carve-out years before the Dec 2025 demerger), cash flow, price; H1 2026 results (SEC 6-K, 30 Jul 2026). Annual report not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, foreign staples $2-15B pass). World's largest ice cream maker (Magnum, Ben & Jerry's, Wall's/Heartbrand, Cornetto), demerged from Unilever in Dec 2025, listed in Amsterdam, London and New York [Reference]. Revenue EUR 7.5-7.9B 2022-25; operating profit EUR 735M, 732M, 764M, 568M after one-time items of EUR 124M, 134M, 201M, 349M [Fact, Webull]. H1 2026: turnover EUR 4,691M (organic +4.7%), adjusted EBIT EUR 716M (15.3%), operating profit EUR 587M, free cash flow EUR 273M, net debt EUR 3,264M; separation costs EUR 110M and restructuring EUR 19M; FY2026 guidance organic growth 3-5% and adjusted EBITDA margin +40-60bps; EUR 500M productivity target; Turkish competition order on freezer space [Fact, 6-K 30 Jul 2026]. Equity only EUR 625M after taking on ~EUR 3B of debt in the split, so ROE history is not meaningful."
+
+market:
+  price: 20.075            # Webull 2026-12-22 intraday (1 ADS = 1 share)
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 612.3
+
+balance_sheet:
+  period: "30 Jun 2026 (net debt EUR 3,264M per H1 6-K)"
+  short_term_debt: 0
+  long_term_debt: 3819     # net debt EUR 3,264M x 1.17, entered as debt with cash set to zero
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 10
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 8782, net_income: 596, dividends: 0, buybacks_net: 0, equity_end: 2937, d_and_a: 435, capex: 345, sbc: , interest_expense: 32, other_adjustments: 145}
+  - {year: 2023, revenue: 8913, net_income: 576, dividends: 0, buybacks_net: 0, equity_end: 2937, d_and_a: 418, capex: 328, sbc: , interest_expense: 8, other_adjustments: 157}
+  - {year: 2024, revenue: 9298, net_income: 677, dividends: 819, buybacks_net: 0, equity_end: 3250, d_and_a: 440, capex: 376, sbc: , interest_expense: 2, other_adjustments: 235}
+  - {year: 2025, revenue: 9255, net_income: 343, dividends: 3296, buybacks_net: 0, equity_end: 731, d_and_a: 395, capex: 421, sbc: , interest_expense: 149, other_adjustments: 408}
+
+assumptions:
+  normalized_owner_earnings: 690   # UNLEVERED [Inference]. Adjusted EBIT ~EUR 950M (EUR 866M 2023, 965M 2024, ~917M 2025,
+                                   # H1 2026 +7.5%) less ~EUR 100M a year of continuing restructuring = EUR 850M x 0.73 after tax
+                                   # = EUR 620M; D&A ~EUR 340M about equal to capex; less ~EUR 30M stock-based pay (estimate;
+                                   # TODO: need annual report) = ~EUR 590M = ~USD 690M. 2024-25 "dividends" are cash and debt paid to Unilever in the split.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.09
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

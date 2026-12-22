@@ -9871,3 +9871,5 @@ Vizsla Silver: silver developer in Mexico, no production; ~$1.15B. Too hard: no 
 - Price $93.61 (Webull 2026-12-22). Real estate services group; debt and minorities absorb most value. Expected ~2%/yr.
 - Main risk: a long slump in commercial property deals while it carries debt and minority buyouts.
 - Write-up: industries/real_estate/CIGI/.
+## 2026-12-22 — MICC — Watch, buy price $6.07 (Duet, foreign staples $2-15B pass)
+MICC (Magnum Ice Cream, demerged from Unilever Dec 2025). Buy $6.07 vs $20.08, expected ~2%/yr. Owner earnings ~$690M (adjusted EBIT ~EUR 950M less ongoing restructuring), EV ~$16.1B with EUR 3.3B net debt (23x). ROE and retained earnings test distorted by the split. Source: Webull; H1 2026 6-K. Details: industries/food_household/MICC/.
