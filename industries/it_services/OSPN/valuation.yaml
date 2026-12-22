@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OSPN"
+name: "OneSpan Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # sign-in security and e-signature software for banks, plus old hardware security tokens (Digipass)
+                           # that are slowly fading; flat revenue
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Turned GAAP-profitable in 2024 after cost cuts by activist-backed management. 2024-25 net income lifted by tax benefits ($34M in Q4 2025). Cash fell to $51M and goodwill rose to $128M in 2026, which points to an acquisition [Inference]. Pays $0.52 a year."
+
+market:
+  price: 26.76             # Webull intraday 2026-12-22 (52-week range $9.79-$27.87)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 39.0   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 5.0
+  lease_liabilities: 0
+  cash: 51.4
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 11.8
+
+history:
+  - {year: 2021, revenue: 214.5, net_income: -30.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 219.0, net_income: -14.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 235.1, net_income: -29.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 243.2, net_income: 57.1, dividends: 4.7, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 243.2, net_income: 72.9, dividends: 19.1, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 36  # UNLEVERED. TTM GAAP operating profit ~$45M (18% of ~$253M) x (1 - 20% tax) = ~$36M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.03               # [Inference] software subscriptions growing, hardware tokens shrinking; revenue ~flat 2024-25
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8              # dividend plus buybacks
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

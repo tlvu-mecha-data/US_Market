@@ -6109,3 +6109,8 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Research: `industries/internet_platforms/SE/`.
 ## 2026-12-22 — ATRC (AtriCure) — Too hard (Duet)
 - Price $62.49 (close 2026-12-21). Just turned profitable (TTM operating income ~$17m on ~$590m revenue); ~$3.1B value rests on future margins.
+
+## 2026-12-22 — OSPN (OneSpan) — Watch, buy price $8.70 (Duet)
+- Price $26.76 (Webull 2026-12-22), near 52-week high after ~tripling; no news on Webull. Owner earnings ~$36M; EV ~$1.0B (~28x). Expected ~-7.5%/yr.
+- Flat revenue; main risk: hardware tokens fading faster than software grows.
+- Write-up: industries/it_services/OSPN/.
