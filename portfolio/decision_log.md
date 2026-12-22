@@ -11644,3 +11644,10 @@ LUCK (Lucky Strike Entertainment Corporation). Too hard: losses last year and TT
 
 ## 2026-12-22 — WAFD (WaFd) — filing check: Too hard (was Watch, buy $22.30) (Duet)
 - FY2026 10-K shows a pending all-stock merger with EverBank: ~107.3m new WaFd shares, today's holders ~41% of the combined bank. Per-share value depends on EverBank's numbers, which I couldn't read. Standalone paper buy $22.30; price $23.57 (Webull close 2026-12-22). Write-up: industries/banks/WAFD/.
+
+## 2026-12-22 — UNM (Unum Group) — Watch at $45.12 (Duet)
+
+- Decision: Watch. Buy price $45.12. Price $75.58; ~~7.6%/yr expected.
+- Why: Second look at a Too hard insurer: long-term care risk smaller
+- Method: P/B tied to sustainable ROE (book excluding AOCI)
+- Review on: next annual results (early 2027).

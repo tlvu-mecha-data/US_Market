@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
 ticker: UNM
 name: Unum Group
 industry: insurance
@@ -9,87 +9,56 @@ too_hard_reason: ''
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $1.41 and 2025 EPS $4.27 are cut by losses on moving long-term care (LTC) blocks to reinsurers [Inference; TODO: confirm in 10-Q]. Core earning power ~$8/share (2024 EPS $9.46). ROE on start-of-year
-  book 5.7-17.3% 2017-25 (average ~11%). Normal 12% on today''s GAAP book. Checked against the Sept 2026 10-Q: book $68.90/share on ~156m shares (bought back $807m in 2026); Q3 2026 net loss of $420m came
-  from $853m of realized investment and transaction losses; on Nov 3, 2026 the company cut 2026 adjusted EPS guidance to $8.30-8.50 from $8.60-8.90 after a jump in long-term disability claims [Reference:
-  news report]. Normal EPS $8.0 stays below that guidance.'
+source: Q3 2026 earnings release (finviz copy), Webull FY2020-25 financial indicators, Dec 22 snapshot
+notes: 'Second look 2026-12-22 (Duet; first put in Too hard: disability and long-term care, long-dated opaque reserves). Valued on book value excluding unrealized bond gains/losses, $76.73 a share at Sep
+  30, 2026 [Fact, Q3 2026 release via finviz]. Core business (US group disability, life, dental; UK; Colonial Life) earns ~21% adjusted ROE, but the long-term care Closed Block is now left out of the company''s
+  adjusted income (Q3 2026 Closed Block loss $135.6M pre-tax) [Fact]. Normalised EPS $7.00 = 2026 adjusted guidance $8.30-8.50 less the $0.33 notable item and a deduction for Closed Block losses [Inference].
+  Part of the long-term care block moved to Fortitude Re (2026). History book is GAAP (Webull).'
 market:
-  price: 74.77
-  price_date: '2026-12-19'
-  price_source: Webull close
-  diluted_shares_m: 172
+  price: 75.58
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 155.0
 history:
-- year: 2016
-  revenue: null
-  net_income: 3.95
-  dividends: 0.8
-  buybacks_net: null
-  equity_end: 39.02
-- year: 2017
-  revenue: null
-  net_income: 4.37
-  dividends: 0.88
-  buybacks_net: null
-  equity_end: 43.02
-- year: 2018
-  revenue: null
-  net_income: 2.38
-  dividends: 0.98
-  buybacks_net: null
-  equity_end: 40.18
-- year: 2019
-  revenue: null
-  net_income: 5.24
-  dividends: 1.09
-  buybacks_net: null
-  equity_end: 49.1
 - year: 2020
-  revenue: null
   net_income: 3.89
-  dividends: 1.14
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 53.37
 - year: 2021
-  revenue: null
   net_income: 4.79
-  dividends: 1.17
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 56.37
 - year: 2022
-  revenue: null
   net_income: 6.96
-  dividends: 1.26
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 44.17
 - year: 2023
-  revenue: null
   net_income: 6.5
-  dividends: 1.4
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 49.91
 - year: 2024
-  revenue: null
   net_income: 9.46
-  dividends: 1.58
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 61.38
 - year: 2025
-  revenue: null
   net_income: 4.27
-  dividends: 1.78
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 67.11
 financial:
-  bvps: 68.9
-  sustainable_roe: 0.12
-  retention: 0.45
-  eps_normalized: 8.0
-  growth_1_5: 0.04
-  growth_6_10: null
+  bvps: 76.73
+  sustainable_roe: 0.092
+  retention: 0.4
+  eps_normalized: 7.0
+  growth_1_5: 0.03
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.1
+  exit_pb: 0.9
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.35

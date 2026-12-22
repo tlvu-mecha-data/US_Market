@@ -5,30 +5,29 @@
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $89.69 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$54.48** (price $74.77 on 2026-12-19; 20%-a-year price $54.48) |
+| Intrinsic value (USD/share) | $69.41 (10% discount rate) |
+| Buy price (USD/share) | **$45.12** (price $75.58 on 2026-12-22) |
 | Risk / margin of safety | high, 35% |
-| ROE on start-of-year equity (5y avg, per share) | 12.4% |
-| $ earned per $1 retained (per share, last 5y) | 1.5% — fails on GAAP per share 2020-25 (~2c) because 2025 is cut by LTC charges; on 2024 EPS it would pass (rough). GAAP book swings with bond prices; DPS approximate. |
-| Expected return at today's price | 11.7% a year |
+| ROE on start-of-year equity | GAAP (Webull): 7.6% (FY2020), 8.8%, 14.0%, 14.0%, 17.3%, 6.7% (FY2025); core operations adjusted ROE 21.3% in Q3 2026, but that leaves out the long-term care Closed Block [Fact, release] |
+| $ earned per $1 retained | Mixed: EPS $3.89 (FY2020) to $9.46 (FY2024) then $4.27 (FY2025) on long-term care charges; shares cut from ~204M to 156M by buybacks [Inference from Webull and release] |
 
-> Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
-> **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet large non-S&P 500 lane). Sources: Q3 2026 earnings release (finviz copy), Webull FY2020-25 financial indicators and snapshot; SEC site blocked from here. Peers: MET, PFG, GL, AFL.
 
 ## 1. Business
-[Fact] Chattanooga, Tennessee insurer: largest US seller of group disability insurance through employers, plus group life, dental and vision, and Colonial Life voluntary benefits; also Unum UK and Poland (10-K; Webull). [Fact] Carries a closed block of old long-term care policies that it has been reinsuring away (2025 deal).
+[Fact] Biggest US seller of group disability insurance through employers, plus group life, dental and vision, Colonial Life voluntary benefits and Unum UK. Q3 2026: GAAP loss $2.65 a share ($853M pre-tax investment losses, mostly write-downs tied to moving assets to Fortitude Re), adjusted operating income $2.20; book value $68.90 a share, $76.73 excluding unrealized bond losses; $202M of buybacks; 156.2M shares; risk-based capital ~485%. 2026 adjusted EPS guidance $8.30-8.50 [release via finviz].
 
-## 2. Moat and record
-[Fact] EPS rose from $3.95 (2016) to $9.46 (2024) with dips in 2018 and 2020 (LTC reserve charges, COVID); diluted shares cut steadily. [Inference] Scale and claim-handling data in disability give a real cost edge; core business earns mid-teens returns, held back by LTC.
+## 2. Moat
+[Inference] Real edge in group disability: scale, claims data and employer relationships give steady 20%+ returns on the core book.
 
 ## 3. Management and red flags
-[Inference] Steady buybacks (~$1bn a year) and dividend growth; reducing LTC risk is the right move. Past LTC reserve misses (2018, 2020 charges) are the main credibility question.
+[Inference] Long-term care written decades ago kept producing reserve charges; the 2026 Fortitude Re deal moves part of it out, but the company now reports adjusted income without the Closed Block, which flatters the headline. No dishonesty flag found in this lean pass.
 
 ## 4. Cycle and risks
-[Inference] Long-term care reserves are the big tail risk (people live longer in care, low interest rates); recession lifts disability claims; GAAP book swings with bond prices. 35% margin of safety.
+[Inference] Long-term care reserves (people living longer in care, low interest rates), disability claims in a recession, and the remaining Closed Block.
 
 ## 5. Valuation
-P/B tied to ROE with two-stage earnings: core EPS $8 grows 4% a year, sustainable ROE 12%, keeps 45% (rest dividends and buybacks), exit P/B 1.1x. Expected return at today's price: 11.7% a year, against the 20% target.
+P/B-ROE on book excluding bond-price swings: $76.73 (Sep 2026), sustainable ROE 9.2% (normalised EPS $7.00 after the Closed Block drag), retention 40%, growth 3%, exit 0.9x, 35% margin of safety. Intrinsic $69.41; 20%-a-year price $45.12. Expected return at today's price: ~7.6% a year.
 
 ## 6. Decision
-**Watch, buy price $54.48** (price $74.77 is 37% above).
+**Watch**, buy price **$45.12** vs $75.58 (moved out of Too hard after a second look: the Fortitude Re deal shrinks the long-term care risk enough to bracket value with a wide margin). About 7.6% a year at today's price.
