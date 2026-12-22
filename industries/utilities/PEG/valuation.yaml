@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PEG"
+name: "Public Service Enterprise Group Incorporated"
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP, EXC (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # mostly regulated New Jersey wires and gas (PSE&G) plus ~3.7 GW of merchant nuclear (Salem, Hope Creek) backed by federal tax credits; $25.6B debt
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; PSEG Q3 2026 results (8-K Ex. 99, sec.gov, Nov 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $0.76 (mark-to-market losses at PSEG Power), non-GAAP operating EPS $1.15 (vs $1.13). 2026 non-GAAP operating EPS $4.28-4.40 reaffirmed. Long-term operating earnings growth 6-8% a year through 2030. Five-year capital plan $24-28B, funded without new equity or asset sales. Nuclear capacity factor 95.5% in Q3. 2021 loss from selling fossil plants."
+
+market:
+  price: 73.77
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 501
+
+history:
+  - {year: 2019, revenue: 10076, net_income: 1693, dividends: , buybacks_net: , equity_end: , d_and_a: 1248, capex: }
+  - {year: 2020, revenue: 9603, net_income: 1905, dividends: , buybacks_net: , equity_end: , d_and_a: 1285, capex: }
+  - {year: 2021, revenue: 9722, net_income: -648, dividends: , buybacks_net: , equity_end: , d_and_a: 1216, capex: }
+  - {year: 2022, revenue: 9800, net_income: 1031, dividends: , buybacks_net: , equity_end: , d_and_a: 1100, capex: }
+  - {year: 2023, revenue: 11237, net_income: 2563, dividends: , buybacks_net: , equity_end: , d_and_a: 1135, capex: }
+  - {year: 2024, revenue: 10290, net_income: 1772, dividends: , buybacks_net: , equity_end: , d_and_a: 1182, capex: }
+  - {year: 2025, revenue: 12168, net_income: 2111, dividends: , buybacks_net: , equity_end: , d_and_a: 1257, capex: }
+
+financial:
+  bvps: 34.86               # [Fact] Webull snapshot BVPS (equity $17.36B / 498M shares at 30 Sep 2026)
+  sustainable_roe: 0.12     # [Inference] 2026 operating EPS ~$4.34 / start-2026 BVPS ~$33.9 = 12.8%; trimmed (nuclear profit can swing)
+  retention: 0.38           # [Fact-based] dividend ~$2.68 vs EPS ~$4.34
+  eps_normalized: 4.34      # [Fact] midpoint of 2026 non-GAAP guidance $4.28-4.40
+  growth_1_5: 0.07          # [Fact] company target 6-8% a year to 2030, no new equity
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.9              # [Inference] ~15-16x year-5 EPS; trades ~2.1x book, ~17x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

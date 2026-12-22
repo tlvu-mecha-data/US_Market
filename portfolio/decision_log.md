@@ -4623,3 +4623,4 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 - Why: diversified apartments, but 21x EV/OE, 3.5% growth, $0.8B minority interest.
 - Method: EV/owner earnings ~$0.88B before interest (Q3 2026 run-rate ex gain), growth 3.5%, exit 17x, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027).
+Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 operating EPS $4.28-4.40, growth 6-8% to 2030, $24-28B capex with no new equity. Fair P/B 1.46x, intrinsic $50.76, MOS 30%. Expected ~6.0%/yr. 20-cent test unclear (GAAP noisy, fossil sale). Risks: nuclear prices/tax credit, NJ regulation, debt.
