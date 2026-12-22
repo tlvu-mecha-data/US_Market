@@ -7407,3 +7407,7 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — CRSR — Too hard (Duet)
 - CRSR: Too hard. ~3% GAAP margin, losses in two of five years, ~31x earnings.
 - Revisit: Two years of GAAP operating margin above ~8% through a full gaming cycle.
+
+## 2026-12-22 — WULF — Too hard (ref buy $3.63)
+- Biggest risk: dilution, technology, debt
+- Write-up: see the company folder (Duet tech lane).

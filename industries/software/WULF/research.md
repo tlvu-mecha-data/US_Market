@@ -15,7 +15,7 @@ TeraWulf mined bitcoin with low-carbon power in New York and is converting and b
 Source: Webull (SEC data site blocked).
 
 ## 3. Retained earnings test
-- Not meaningful: losses. Tool result: ?.
+- Not meaningful: losses. Tool result: n/a.
 
 ## 4. Balance sheet
 - [Fact] Sep 2026: cash $1.6B, PP&E $4.8B, debt $5.2B, equity $0.87B (Webull).
