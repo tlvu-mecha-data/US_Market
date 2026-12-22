@@ -8485,3 +8485,10 @@ Hudbay Minerals (Canada; copper and gold mines in Peru, Manitoba, British Columb
 - Write-up: industries/semiconductors/SIMO/.
 ## 2026-12-22 — SNDR — Watch, buy price $13.50 (Duet)
 - Price $27.67 (Dec 19 close), ~2.4%/yr. Mid-cycle owner earnings ~$250M, EV ~20x; fails the 20c test (EPS $1.19 to $0.59 since 2020). Little debt. Details: `industries/transportation/SNDR/`.
+
+
+## 2026-12-22 — ELA: Watch at $4.70
+
+- Decision: **Watch**, buy price $4.70 (20%/yr price; intrinsic $7.80, 30% MOS $5.46). Price $10.86 (Dec 21 close), ~-3%/yr expected.
+- Why: jewelry/gold re-commerce and IT recycling; nearly debt-free; 2026 profit boosted by gold; ~22x normalised owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).
