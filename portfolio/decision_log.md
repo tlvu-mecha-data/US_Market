@@ -3875,3 +3875,10 @@ Format:
 - Thesis: debt-free security software with 34% margins after stock pay; all cash to buybacks; EPS up ~4x since 2018.
 - Biggest risk: ~38x owner earnings for ~8-10% growth; bundling by bigger platforms.
 - Write-up: industries/software/QLYS/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — HBAN (Huntington) — Watch at $10.21 (Duet)
+
+- Decision: Watch. Buy price $10.21 (20%-a-year price; intrinsic $18.12 less 30% is $12.69). Price $13.34; ~13%/yr expected.
+- Why: good Midwest franchise at 1.49x tangible book; but two stock-paid deals (Veritex, Cadence), per-share retained test
+  5.5c fails, gate 3 borderline.
+- Method: P/B-ROE on tangible book $8.95, normal ROTCE 16% (EPS ~$1.43), growth 5%, exit 1.5x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).

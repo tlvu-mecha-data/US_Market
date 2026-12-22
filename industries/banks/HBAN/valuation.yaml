@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: HBAN
+name: Huntington Bancshares Incorporated
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Webull Q3 2026 balance sheet and Dec 22 snapshot (TTM EPS $1.22, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Midwest regional bank that bought Veritex and Cadence (Texas/South) with stock in 2025-26; shares ~1.50B -> 2.02B. Valued on TANGIBLE common book:
+  equity $32.18B less preferred $2.88B, goodwill $9.53B, intangibles $1.73B = $18.04B / 2,015m = $8.95. 10-yr ROE avg 12.1%, worst 7.7%; per-share retained test 5.5c (fails). Normal ROTCE 16% [Inference].'
+market:
+  price: 13.34
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 2030
+history:
+- year: 2015
+  net_income: 693.0
+  dividends: 193.0
+  buybacks_net: 0
+  equity_end: 6595.0
+- year: 2016
+  net_income: 712.0
+  dividends: 245.0
+  buybacks_net: 0
+  equity_end: 10308.0
+- year: 2017
+  net_income: 1186.0
+  dividends: 349.0
+  buybacks_net: 0
+  equity_end: 10814.0
+- year: 2018
+  net_income: 1393.0
+  dividends: 514.0
+  buybacks_net: 0
+  equity_end: 11102.0
+- year: 2019
+  net_income: 1411.0
+  dividends: 597.0
+  buybacks_net: 0
+  equity_end: 11795.0
+- year: 2020
+  net_income: 817.0
+  dividends: 614.0
+  buybacks_net: 0
+  equity_end: 12993.0
+- year: 2021
+  net_income: 1295.0
+  dividends: 750.0
+  buybacks_net: 0
+  equity_end: 19297.0
+- year: 2022
+  net_income: 2238.0
+  dividends: 897.0
+  buybacks_net: 0
+  equity_end: 17731.0
+- year: 2023
+  net_income: 1951.0
+  dividends: 900.0
+  buybacks_net: 0
+  equity_end: 19353.0
+- year: 2024
+  net_income: 1940.0
+  dividends: 903.0
+  buybacks_net: 0
+  equity_end: 19740.0
+- year: 2025
+  net_income: 2211.0
+  dividends: 908.0
+  buybacks_net: 0
+  equity_end: 24342.0
+financial:
+  bvps: 8.95
+  sustainable_roe: 0.16
+  retention: 0.4
+  eps_normalized: 1.43
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
