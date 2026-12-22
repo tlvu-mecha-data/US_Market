@@ -6440,3 +6440,6 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 ## 2026-12-22 — HTHT (H World ADS): Watch at $32.43
 - Price $52.57 (Dec 21 close), ~7%/yr expected. High risk, MOS 40%.
 - Owner earnings ~RMB5.6B (TTM net income RMB5.37B); net cash ~RMB7.7B; pays out ~90% of profit. Duet consumer discretionary lane (row 91l).
+## 2026-12-22 — UMC — Watch $9.21 vs $13.26 (~9%/yr); fails 20c (-13c)
+- Biggest risk: Chinese capacity, cycle, Taiwan
+- Write-up: see the company folder (Duet tech lane).

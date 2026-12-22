@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "UMC"
+name: "United Microelectronics Corporation"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual and quarterly income statements, cash flows 2021-2025 and Sep 2026 balance sheet (reported in TWD, converted at ~31.35 TWD per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); ADR close 2026-12-21 (1 ADS = 5 shares; ~2,508m ADS)"
+notes: "Revenue (TWD bn) 2021-25: 213.0, 278.7, 222.5, 232.3, 237.6; net income 55.8, 87.2, 61.0, 47.2, 41.7. 2026 quarters: revenue 61.0, 68.7, 74.2; net income 16.2, 42.3 (incl. ~TWD 29.9bn non-operating income in Q2), 16.4. Sep 2026 (TWD bn): cash 142.6, long-term investments 153.5, debt 79.6 incl leases, equity 470.9. ADR 52-week range $7.57-28.47."
+
+market:
+  price: 13.26
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2508
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from TWD at 31.35"
+  short_term_debt: 404
+  long_term_debt: 1961
+  lease_liabilities: 174
+  cash: 4549
+  short_term_investments: 286
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 4896
+
+history:
+  - {year: 2021, revenue: 6795, net_income: 1779, dividends: 634, buybacks_net: 0, equity_end: 9011, d_and_a: 1502, capex: 1594, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 8890, net_income: 2781, dividends: 1194, buybacks_net: 0, equity_end: 10727, d_and_a: 1409, capex: 2644, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7098, net_income: 1945, dividends: 1436, buybacks_net: 0, equity_end: 11477, d_and_a: 1291, capex: 2999, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7410, net_income: 1506, dividends: 1199, buybacks_net: 0, equity_end: 12045, d_and_a: 1536, capex: 2914, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7577, net_income: 1331, dividends: 1141, buybacks_net: 0, equity_end: 12077, d_and_a: 1890, capex: 1618, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1800
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
