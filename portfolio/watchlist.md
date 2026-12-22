@@ -506,6 +506,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SSNC](../industries/software/SSNC/research.md) | software | tailwind | $81.28 | 2026-12-22 | $82.76 | **$40.68** | 99.8% above | 8.2% | 11.8% | 17.0% | EV/OE 17.6x | 2026-12-22 |
 |  | [MS](../industries/asset_managers_brokers/MS/research.md) | asset_managers_brokers | neutral | $168.21 | 2026-12-18 | $120.25 | **$84.18** | 99.8% above | 4.4% | 12.8% | 16.6% | P/B 2.25x | 2026-12-19 |
 |  | [WY](../industries/real_estate/WY/research.md) | real_estate | neutral | $18.72 | 2026-12-22 | $18.22 | **$9.35** | 100.3% above | 8.5% | — | -7.3% | EV/OE 15.0x | 2026-12-22 |
+|  | [PLPC](../industries/building_construction/PLPC/research.md) | building_construction | tailwind | $269.59 | 2026-12-19 | $198.62 | **$134.51** | 100.4% above | 2.5% | 12.1% | -0.7% | EV/OE 23.9x | 2026-12-22 |
 |  | [LAMR](../industries/real_estate/LAMR/research.md) | real_estate | neutral | $151.74 | 2026-12-19 | $109.01 | **$75.69** | 100.5% above | 6.7% | 39.0% | — | EV/OE 20.3x | 2026-12-22 |
 |  | [DSGX](../industries/software/DSGX/research.md) | software | tailwind | $88.86 | 2026-12-22 | $64.81 | **$44.21** | 101.0% above | 3.5% | — | 17.3% | EV/OE 31.1x | 2026-12-22 |
 |  | [REXR](../industries/real_estate/REXR/research.md) | real_estate | neutral | $36.06 | 2026-12-19 | $29.57 | **$17.93** | 101.1% above | 7.8% | 3.0% | — | EV/OE 17.1x | 2026-12-22 |
