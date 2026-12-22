@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EAT"
+name: "Brinker International, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # casual dining (Chili's ~1,600 restaurants, Maggiano's [Reference]); profit tripled on a value-menu traffic surge
+                           # since 2024 - margins now far above history; equity near zero or negative for years from buybacks; leases
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late June; FY2026 = year to 24 Jun 2026) and quarters to Q1 FY2027 (23 Sep 2026); data.sec.gov not used; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Operating margin 4-7% FY2019-24, 9.5% FY2025, 10.7% FY2026; TTM net income $501M. Valued on normal earnings below today's (~$420M) because the Chili's surge may fade [Inference]. Equity negative FY2019-23, so ROE is not usable; judged per share. The restaurant study (row 64) had it on 'watch, not now'."
+
+market:
+  price: 219.67            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 43.0   # Q1 FY2027 diluted average; 41.9M outstanding
+
+balance_sheet:
+  period: "Q1 FY2027 (23 Sep 2026)"
+  short_term_debt: 34
+  long_term_debt: 451      # notes + finance leases
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 31
+  short_term_investments: 0
+  operating_cash_needed: 31
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3218, net_income: 155, dividends: 60, buybacks_net: 165, equity_end: -778, d_and_a: 148, capex: 168, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 3079, net_income: 24, dividends: 57, buybacks_net: -116, equity_end: -479, d_and_a: 162, capex: 105, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3338, net_income: 132, dividends: 2, buybacks_net: -27, equity_end: -303, d_and_a: 150, capex: 94, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3804, net_income: 118, dividends: 1, buybacks_net: 101, equity_end: -268, d_and_a: 164, capex: 150, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 4133, net_income: 103, dividends: 1, buybacks_net: -8, equity_end: -144, d_and_a: 169, capex: 185, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4415, net_income: 155, dividends: 0, buybacks_net: -2, equity_end: 39, d_and_a: 171, capex: 199, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5384, net_income: 383, dividends: 0, buybacks_net: 82, equity_end: 371, d_and_a: 207, capex: 265, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 5807, net_income: 487, dividends: 0, buybacks_net: 443, equity_end: 444, d_and_a: 219, capex: 232, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 450   # UNLEVERED. TTM net income $501M at a record ~10.7% operating margin; normal taken at ~$420M (margin ~9%)
+                                   # [Inference]; add after-tax interest ~$30M. Capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.03                 # [Inference] mature chain; little unit growth
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Fact-based] buybacks ~$440M in FY2026 (~90% of profit); no dividend
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

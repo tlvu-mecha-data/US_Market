@@ -3790,3 +3790,14 @@ Format:
 ## 2026-12-22 — DAR (Darling Ingredients) — Watch, buy price $8.00 (Duet)
 - Price $48.22 (close 2026-12-21). Unlevered owner earnings ~$600m [Inference], EV/OE ~18.5x. Intrinsic ~$31.50. Expected ~0%/yr. High risk, 40% MOS.
 - Fails 20-cent test (~7c). Main risk: renewable diesel profits depend on fuel-credit policy; $3.5B debt.
+
+
+## 2026-12-22 — EAT (Brinker International) — Watch at $77.71 (Duet)
+
+- Decision: Watch. Buy price $77.71 (20%-a-year price with a 12x exit; intrinsic $132.06 less 40% is $79.23). Price $219.67
+  (2026-12-21); about -3.5%/yr expected if margins fall back to ~9%.
+- Why: Chili's turnaround tripled profit (op margin 5% -> 10.7%, FY2024-26), debt cut, buybacks back; but margins far above history,
+  Q1 FY2027 profit lower, casual dining cyclical, equity negative for years.
+- Method: EV/owner earnings ~$450M unlevered (normalised); EV $9.9B = 22x; growth 3%, 90% paid out, exit 12x, MOS 40%. Webull only.
+- Review on: Q2 FY2027 results (Jan 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
