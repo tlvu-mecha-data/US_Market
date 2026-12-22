@@ -7550,3 +7550,6 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: ~47x owner earnings; ~1% a year.
 - Method: EV / owner earnings (REIT)
 - Review on: next annual results (early 2027).
+## 2026-12-22 — OOMA — Too hard (Duet)
+- OOMA: Too hard. ~4% GAAP margin at ~55x earnings.
+- Revisit: Two years of GAAP operating margin above ~10%.
