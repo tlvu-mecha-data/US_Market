@@ -868,8 +868,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M51 | ~~POWI~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy $15.67 vs $42.99 (~-7%/yr) | 2026-12-22 |
 | M52 | ~~BELFA~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy $89 vs $164 (A) / $203 (B) (~-1%/yr) | 2026-12-22 |
 | M53 | ~~DGII~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy $25.83 vs $61.13 (~0%/yr) | 2026-12-22 |
-| M54 | WLY | media_entertainment | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; JOHN WILEY & SONS, INC., $2.3B | 2026-12-22 |
-| M55 | BLKB | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BLACKBAUD INC, $2.1B | 2026-12-22 |
+| M54 | ~~WLY~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch, buy $13.64 vs $46.54 (~4%/yr) | 2026-12-22 |
+| M55 | BLKB | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; BLACKBAUD INC, $2.1B | 2026-12-22 |
 | M56 | PBI | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PITNEY BOWES INC /DE/, $2.0B | 2026-12-22 |
 | M57 | FIVN | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Five9, Inc., $2.0B | 2026-12-22 |
 | M58 | CTS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; CTS CORP, $1.7B | 2026-12-22 |

@@ -5229,3 +5229,8 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 - Method: unlevered owner earnings ~$1.5B (non-GAAP less recurring cost of buying drugs), EV/OE 33x, growth 5%/4%, exit 15x, MOS 40%.
 - Review on: 2026 results (Feb 2027) and lupus Phase 3 data.
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — WLY (John Wiley & Sons) — Watch, buy price $13.64 (Duet)
+- Price $46.54 (Webull 2026-12-22). Owner earnings ~$250M unlevered [Inference]; EV ~$3.7B = ~14.9x. Growth 2%/2%, exit 12x, MOS 30%: intrinsic $36, ~4%/yr expected.
+- Main risk: low growth plus ~$1.36B debt; repeated one-off charges; open access and AI changing journal economics.
+- Write-up: `industries/media_entertainment/WLY/`.

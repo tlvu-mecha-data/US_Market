@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WLY"
+name: "John Wiley & Sons, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # scientific and medical journals (Research, ~2/3 of sales) plus professional and learning books;
+                           # open-access shift and AI change how research is paid for; family-controlled (Class B)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (April year-end), quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Sold University Services and other units in FY2024-25 (revenue $2.08B -> $1.68B), with $355M write-downs in FY2024. One-off restructuring charges most years (~$25-50M). AI content-licensing deals add income [Reference]."
+
+market:
+  price: 46.54             # Webull intraday 2026-12-22 (Class A; 52-week range $27.72-$57.03)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 51.2   # Class A + Class B, diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Oct 2026)"
+  short_term_debt: 15.0
+  long_term_debt: 1348.2
+  lease_liabilities: 0
+  cash: 101.0
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2082.9, net_income: 148.3, dividends: 77.2, buybacks_net: 30.0, equity_end: 0, d_and_a: 180.0, capex: 88.8, sbc: , interest_expense: 13.3, other_adjustments: 0}
+  - {year: 2023, revenue: 2019.9, net_income: 17.2, dividends: 77.3, buybacks_net: 35.0, equity_end: 0, d_and_a: 180.9, capex: 81.2, sbc: , interest_expense: 36.9, other_adjustments: 0}
+  - {year: 2024, revenue: 1873.0, net_income: -200.3, dividends: 77.0, buybacks_net: 45.1, equity_end: 0, d_and_a: 154.2, capex: 77.9, sbc: , interest_expense: 52.0, other_adjustments: 0}
+  - {year: 2025, revenue: 1677.6, net_income: 84.2, dividends: 76.1, buybacks_net: 60.4, equity_end: 0, d_and_a: 130.5, capex: 69.1, sbc: , interest_expense: 60.7, other_adjustments: 0}
+  - {year: 2026, revenue: 1676.5, net_income: 221.6, dividends: 74.4, buybacks_net: 100.1, equity_end: 0, d_and_a: 127.4, capex: 51.2, sbc: , interest_expense: 50.4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 250 # UNLEVERED. Operating profit ~$300M before one-offs (FY2026 $272M + $24M; TTM $252M + $47M) + acquired
+                                 # amortization ~$50M = ~$350M x (1 - 25% tax) = ~$262M; capex and content spending ~ other D&A; a
+                                 # little off for repeat "one-off" charges. Cross-check FY2026 free cash $209M + after-tax interest ~$38M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02               # [Inference] continuing revenue roughly flat to +2-3%; Q2 FY2027 +~3% y/y
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # dividend $1.43/share (~3%) + buybacks + debt paydown
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
