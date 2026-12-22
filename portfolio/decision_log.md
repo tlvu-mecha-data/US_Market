@@ -11609,3 +11609,5 @@ Valmont: Q3 2026 10-Q read; $139M of lease liabilities now counted as debt, shar
 
 ## 2026-12-22 — HESM — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
 Hess Midstream: Q3 2026 10-Q read; debt, cash and unit counts match; held. Buy price $12.47 → $12.47.
+## 2026-12-22 — OPLN — Too hard (Duet, mid/small consumer)
+OPLN (OPENLANE, Inc. (formerly KAR Auction Services)). Too hard: online used-car auctions joined to AFC, a lender to car dealers whose interest income is inside operating profit; preferred-stock payments turned 2025 profit into a loss for common holders. Not valued. Source: Webull. Details: industries/autos/OPLN/.
