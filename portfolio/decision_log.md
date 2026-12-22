@@ -10225,3 +10225,6 @@ Checked against the 4Q25 results release: 2025 adjusted profit R$4.15B vs report
 ## 2026-12-22 — JBI and ERII — follow-up checks (Duet)
 - JBI: Q3 2026 charge was an $18.3M non-cash write-down of goodwill and brand names; 2026 EBITDA guidance cut 23% to ~$130M. Verdict unchanged (Watch $1.39).
 - ERII: Q3 2026 revenue -65% to $11.2M, nine-month loss $21.8M; company blamed the war in Iran for lost desalination projects. Verdict unchanged (Watch $4.05), which assumes those orders come back.
+
+## 2026-12-22 — VIPS — annual-report check (Duet)
+- Checked against Vipshop's FY2025 annual results (same figures as the 20-F; prnasia copy of the Feb 2026 release): income from operations RMB8.14B, operating cash RMB7.45B, capex RMB2.07B, free cash RMB5.35B (~$754M) vs our owner earnings ~RMB5.5B ($775M); cash RMB23.0B + ST investments RMB5.8B, short-term loans RMB5.8B at YE2025 (Q3 2026: RMB6.9B, used here); diluted ADS 512M average in 2025, 477M by Q3 2026 after buybacks. Inputs hold; buy price $11.87 unchanged.

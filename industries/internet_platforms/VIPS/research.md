@@ -36,3 +36,7 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 
 ## Verdict
 **Watch at $11.87; the price is just below it.** A shrinking but cash-generating retailer that returns nearly all profit through dividends and buybacks.
+
+## Annual-report check (2026-12-22)
+
+Checked against Vipshop's FY2025 annual results (same figures as the 20-F; prnasia copy of the Feb 2026 release): income from operations RMB8.14B, operating cash RMB7.45B, capex RMB2.07B, free cash RMB5.35B (~$754M) vs our owner earnings ~RMB5.5B ($775M); cash RMB23.0B + ST investments RMB5.8B, short-term loans RMB5.8B at YE2025 (Q3 2026: RMB6.9B, used here); diluted ADS 512M average in 2025, 477M by Q3 2026 after buybacks. Inputs hold; buy price $11.87 unchanged.
