@@ -11863,3 +11863,7 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 - Buy $203.69 held; Q3 2026 organic growth 4%, adjusted margin 21.9%, inputs consistent.
 
+## 2026-12-22 — SBGI (Sinclair) — Watch, buy price $3.20 (Duet)
+- Price $18.14 (Webull 2026-12-22). Second look: local TV stations at ~14.3x owner earnings (was Too hard). Expected ~-6%/yr.
+- Main risk: debt while the TV audience shrinks.
+- Write-up: industries/media_entertainment/SBGI/.

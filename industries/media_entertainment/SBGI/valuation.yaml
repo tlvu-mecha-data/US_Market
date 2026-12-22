@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SBGI"
+name: "Sinclair, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # local TV station owner; profits swing with election years; $4.0B of debt; cord-cutting cuts retransmission fees over time
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull FY2023-FY2025 income and cash flow, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and price (data.sec.gov blocked from Duet)"
+notes: "Second look 2026-12-22 (Duet, mid/small comm lane; was Too hard as too expensive to value). Revenue $3.13B, $3.55B, $3.17B (2023-2025; even years lifted by election ads); TTM ~$3.38B. GAAP operating profit -$316M (write-downs), $552M, $111M; TTM $308M. D&A ~$323M a year, capex $74-92M. Cash from operations $235M, $98M, $189M after interest of ~$300M a year. Debt $4.04B, cash $659M, other investments $381M. Diluted shares ~72.5M. Dividend $1.00 a year."
+
+market:
+  price: 18.14             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 72.5   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 22
+  long_term_debt: 4013
+  lease_liabilities: 0
+  cash: 659
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: -77
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 3134, net_income: -291, dividends: 65, buybacks_net: 343, d_and_a: 351, capex: 92, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3548, net_income: 310, dividends: 66, buybacks_net: 0, d_and_a: 324, capex: 84, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3169, net_income: -112, dividends: 69, buybacks_net: 0, d_and_a: 323, capex: 74, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 330  # UNLEVERED, averaged over an election and non-election year. Cash from operations plus after-tax interest, less capex: ~$360M (2025) and ~$240M (2024, after a $550M working-capital swing); operating profit + D&A - capex averages ~$575M pretax, ~$430M after 25% tax. Use ~$330M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0               # [Inference]
+  growth_6_10: -0.01
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 8                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 3.2
