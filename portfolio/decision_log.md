@@ -6704,3 +6704,7 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — U — Too hard (ref buy $9.86 vs $54.13)
 - Biggest risk: dilution, AppLovin competition
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — KRC (Kilroy Realty) — Rejected (Duet)
+- Price $33.73 (Webull close 2026-12-19), 6.4% yield. EV ~$8.4bn is ~16x owner earnings (~$520m before interest, inferred); cash flow per share down since 2023.
+- With little growth and heavy debt, the expected return is ~1.7%/yr and the paper buy price is below zero. Main risk: West Coast office vacancy. Write-up: industries/real_estate/KRC/.

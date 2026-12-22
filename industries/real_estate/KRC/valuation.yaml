@@ -1,0 +1,82 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: KRC
+name: Kilroy Realty Corporation
+industry: real_estate
+type: operating
+status: rejected
+too_hard_reason: 'Poor value for the risk: West Coast office cash flow per share has fallen since 2023 with no growth in sight, and with $4.4bn of debt the shares are worth little at a sober multiple (expected
+  ~1.7% a year; paper buy price below zero).'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $0.24 (2025 EPS $2.32 included gains on sales). Owner earnings [Inference] ~$520m before interest = operating cash flow $566m (FY2025) + $116m interest paid - ~$160m recurring tenant-improvement,
+  leasing and building capex (total capex $688m includes development such as Kilroy Oyster Point and the Flower Mart). Operating cash flow per share $3.93-5.14 2020-25. Dividend $2.16 a year (6.4%).
+market:
+  price: 33.73
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 116.3
+history:
+- year: 2020
+  revenue: null
+  net_income: 1.63
+  dividends: 1.97
+  buybacks_net: null
+  equity_end: 43.35
+- year: 2021
+  revenue: null
+  net_income: 5.36
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 46.71
+- year: 2022
+  revenue: null
+  net_income: 1.97
+  dividends: 2.11
+  buybacks_net: null
+  equity_end: 46.52
+- year: 2023
+  revenue: null
+  net_income: 1.8
+  dividends: 2.16
+  buybacks_net: null
+  equity_end: 46.3
+- year: 2024
+  revenue: null
+  net_income: 1.77
+  dividends: 2.16
+  buybacks_net: null
+  equity_end: 45.59
+- year: 2025
+  revenue: null
+  net_income: 2.32
+  dividends: 2.16
+  buybacks_net: null
+  equity_end: 45.79
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 4377
+  lease_liabilities: 0
+  cash: 94
+  short_term_investments: 0
+  minority_interest: 221
+assumptions:
+  normalized_owner_earnings: 520
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
