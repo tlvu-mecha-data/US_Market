@@ -5133,3 +5133,10 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 - Biggest risk: Delivery shrinking; cloud capex returns
 - Write-up: see the company folder (Duet tech lane).
 Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner earnings ~$2.35B unlevered (~$3.50 gas, incl. midstream JV minority); EV ~$38.1B = 16.2x. Growth 3%/2%, exit 10x, MOS 35% (like COP). Expected ~0.4%/yr. Pending all-stock Range deal (0.987 ratio, Range holders ~27%, close Q1 2027). 20-cent test fails. Risks: gas prices, share issuance for deals.
+## 2026-12-22 — ITRI (Itron) — Watch at $38.76 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $38.76 (20%-a-year price; intrinsic $69.27). Price $100.95 (2026-12-19); ~1.7%/yr expected.
+- Why: smart meters and grid networks, margin -0.4% (2022) -> ~14%; but revenue flat/down since 2024, losses 2020-22, ~22x owner
+  earnings.
+- Method: EV/owner earnings ~$235M; EV $5.3B = 22.5x; growth 5%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

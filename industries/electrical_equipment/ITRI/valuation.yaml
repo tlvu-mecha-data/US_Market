@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 318 x (1-0.23) = 245 + ~25 deal amortisation - ~35 stock pay = ~235.
+# Capex ~25 vs depreciation ~30.
+ticker: ITRI
+name: Itron, Inc.
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Smart electricity, gas and water meters, the radio networks that read
+  them and grid software for utilities [Reference]. Losses 2020-22 during restructuring; margins rose since [Fact]. Debt 1,577 is
+  mostly low-interest convertible notes [Reference]; cash 840 at Q3 2026.
+market:
+  price: 100.95
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 44.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1577
+  lease_liabilities: 0
+  cash: 840
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 21
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2173, net_income: -58, dividends: 0, buybacks_net: -9, equity_end: 1010, d_and_a: 97, capex: 46, sbc: 0}
+- {year: 2021, revenue: 1982, net_income: -81, dividends: 0, buybacks_net: -432, equity_end: 1270, d_and_a: 84, capex: 35, sbc: 0}
+- {year: 2022, revenue: 1796, net_income: -10, dividends: 0, buybacks_net: 14, equity_end: 1230, d_and_a: 67, capex: 20, sbc: 0}
+- {year: 2023, revenue: 2174, net_income: 97, dividends: 0, buybacks_net: -4, equity_end: 1350, d_and_a: 56, capex: 27, sbc: 0}
+- {year: 2024, revenue: 2441, net_income: 239, dividends: 0, buybacks_net: 92, equity_end: 1450, d_and_a: 56, capex: 31, sbc: 0}
+- {year: 2025, revenue: 2367, net_income: 301, dividends: 0, buybacks_net: 93, equity_end: 1650, d_and_a: 50, capex: 23, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 235
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

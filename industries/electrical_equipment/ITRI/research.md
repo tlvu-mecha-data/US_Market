@@ -1,0 +1,50 @@
+# ITRI — Itron, Inc.
+
+| | |
+|---|---|
+| Industry | electrical_equipment (smart meters, utility networks and grid software) |
+| Exchange | Nasdaq [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $69.27 |
+| Buy price (USD/share) | **$38.76** (20%-a-year price; intrinsic less 30% is $48.49; close $100.95 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity (5y avg) | 7.5% (losses 2020-22; ~20% in 2025) |
+| $ earned per $1 retained | not meaningful: losses in 2020-22 |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2020-2025, quarters to Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** smart electricity, gas and water meters, the radio networks that read them and software that helps
+  utilities run the grid; long multi-year utility contracts [Reference].
+- **What is good:** turned around: operating margin -0.4% (2022) → ~14% TTM; EPS $6.18 TTM; cash $840M against mostly cheap
+  convertible debt ($1.58B) [Fact; Reference].
+- **What holds it back:** revenue flat to down since 2024 ($2.44B → $2.32B TTM); losses as recently as 2022; utility project timing
+  makes sales lumpy [Fact; Inference].
+- **Valuation:** owner earnings ~$235M; EV $5.3B = 22.5x. At 5% growth and a 15x exit: intrinsic $69.27, 20%-a-year price
+  **$38.76**; expected return at $100.95 is ~1.7% a year [Inference].
+
+## 1. Numbers
+
+| Year | Revenue | Operating profit | Net income | EPS | CFO | Capex |
+|---|---|---|---|---|---|---|
+| 2020 | 2,173 | -10 | -58 | -1.44 | 110 | 46 |
+| 2021 | 1,982 | -79 | -81 | -1.83 | 145 | 35 |
+| 2022 | 1,796 | -7 | -10 | -0.22 | 25 | 20 |
+| 2023 | 2,174 | 129 | 97 | 2.11 | 125 | 27 |
+| 2024 | 2,441 | 264 | 239 | 5.18 | 238 | 31 |
+| 2025 | 2,367 | 313 | 301 | 6.50 | 406 | 23 |
+| TTM Q3 2026 | 2,321 | 318 | 280 | 6.18 | | |
+
+[Fact: Webull; USD millions except per share.]
+
+## 2. Valuation (detail in `valuation.md`)
+
+EV/owner earnings: OE ~$235M; growth 5%; exit 15x; buy price = lower of intrinsic less 30% and the 20%-a-year price → **$38.76**.
+
+## 3. Verdict
+
+**Watch.** A successful turnaround, but sales have stalled and the price already reflects the better margins. Review on Q4 2026
+results (Feb 2027).
