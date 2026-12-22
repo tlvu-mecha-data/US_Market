@@ -904,6 +904,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [STZ](../industries/beverages/STZ/research.md) | beverages | neutral | $132.95 | 2026-12-21 | $113.25 | **$45.20** | 194.1% above | 4.7% | 8.7% | — | EV/OE 15.1x | 2026-12-22 |
 |  | [APA](../industries/energy/APA/research.md) | energy | neutral | $40.82 | 2026-12-21 | $36.26 | **$13.87** | 194.2% above | 3.6% | — | — | EV/OE 13.1x | 2026-12-22 |
 |  | [XOM](../industries/energy/XOM/research.md) | energy | neutral | $155.90 | 2026-12-21 | $97.40 | **$52.79** | 195.3% above | -4.2% | — | — | EV/OE 22.9x | 2026-12-21 |
+|  | [AHR](../industries/real_estate/AHR/research.md) | real_estate | neutral | $64.55 | 2026-12-22 | $31.15 | **$21.80** | 196.1% above | 0.8% | — | — | EV/OE 47.9x | 2026-12-22 |
 |  | [RVTY](../industries/life_science_tools/RVTY/research.md) | life_science_tools | neutral | $158.39 | 2026-12-21 | $84.22 | **$53.34** | 196.9% above | -0.8% | 9.9% | -22.1% | EV/OE 32.9x | 2026-12-22 |
 |  | [MDLZ](../industries/food_household/MDLZ/research.md) | food_household | headwind | $62.71 | 2026-12-21 | $38.38 | **$21.09** | 197.4% above | 1.5% | 13.6% | — | EV/OE 23.9x | 2026-12-22 |
 |  | [DE](../industries/industrial_machinery/DE/research.md) | industrial_machinery | tailwind | $613.52 | 2026-12-17 | $343.80 | **$206.28** | 197.4% above | -2.9% | 32.4% | -11.3% | EV/OE 28.7x | 2026-12-18 |
