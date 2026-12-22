@@ -634,6 +634,34 @@ below are free for whichever worker runs out first (rule 5).
 | IM-175 | ~~SPH~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.85 (price $17.62, ~5.3%/yr). Retail propane MLP; ~11.5x owner earnings, debt ~$1.2B; volumes drifting down | 2026-12-22 |
 | IM-176 | ~~XPRO~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (thin, unsteady profit): oilfield services (well construction, flow testing, subsea); net loss 2020-23, ~$52M profit 2024-25, near zero TTM; no deep dive | 2026-12-22 |
 | IM-177 | ~~ECVT~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.84 (price $9.98, ~2.3%/yr). Sulfuric acid regeneration for refiners; small continuing profit, many write-offs; ~17x owner earnings | 2026-12-22 |
+| IM-178 | XMTR | business_services | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-179 | NXE | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-180 | RXO | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-181 | PL | aerospace_defense | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-182 | CRGY | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-183 | PTEN | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-184 | CECO | industrial_machinery | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-185 | HP | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-186 | SDRL | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-187 | UEC | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-188 | CLMT | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-189 | DNOW | industrial_machinery | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-190 | TALO | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-191 | BTU | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-192 | NGL | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-193 | ULCC | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-194 | AMR | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-195 | WKC | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-196 | DNN | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-197 | NEXT | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-198 | MTX | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-199 | CC | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-200 | UUUU | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-201 | WERN | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-202 | JBLU | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-203 | SMR | electrical_equipment | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-204 | NBR | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-205 | RES | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
