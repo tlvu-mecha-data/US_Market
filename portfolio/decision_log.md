@@ -7185,3 +7185,10 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Why: 0.59x book; governance red flags; ~9% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — GIII (G-III Apparel): Watch at $18.22
+
+- Decision: **Watch**, buy price $18.22 (20%/yr price; intrinsic $28.23, 35% MOS $18.35). Price $26.39 (Dec 21 close), ~6.3%/yr expected.
+- Why: losing Calvin Klein/Tommy Hilfiger licenses; operating profit before one-offs $301M (FY2025) to ~$58M TTM; $459M of investments on the balance sheet; modest debt.
+- Main risk: owned brands may not replace lost licenses.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

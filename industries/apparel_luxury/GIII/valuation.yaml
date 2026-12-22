@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GIII"
+name: "G-III Apparel Group, Ltd."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # makes and wholesales clothing under owned brands (DKNY, Donna Karan, Karl Lagerfeld, Vilebrequin) and licensed
+                           # brands [Reference]; its large Calvin Klein and Tommy Hilfiger licenses are being taken back by PVH [Reference]
+tailwind: negative         # department store channel shrinking [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end Jan 31) and quarters to Q3 2026 (Oct 31, 2026); Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Profit falling as licensed Calvin Klein and Tommy Hilfiger lines end [Reference]: operating profit before one-offs $301M (FY2025), $157M (FY2026), ~$58M TTM. Q1 2026 had a $120M one-off gain (Webull unusual; reason TODO). Long-term investments $459M (Webull; likely its stake in All We Wear Group [Inference]) counted as non-operating. GAAP operating profit is after stock-based pay."
+
+market:
+  price: 26.39             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 43.4   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (31 Oct 2026)"
+  short_term_debt: 1
+  long_term_debt: 284
+  lease_liabilities: 0
+  cash: 170
+  short_term_investments: 0
+  operating_cash_needed: 75   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 459
+
+history:
+  - {year: 2020, revenue: 3160, net_income: 144, dividends: 0, buybacks_net: 35, equity_end: , d_and_a: 39, capex: 38, sbc: , interest_expense: 44, other_adjustments: 19}
+  - {year: 2021, revenue: 2055, net_income: 24, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 39, capex: 16, sbc: , interest_expense: 50, other_adjustments: 20}
+  - {year: 2022, revenue: 2767, net_income: 201, dividends: 0, buybacks_net: 17, equity_end: , d_and_a: 28, capex: 32, sbc: , interest_expense: 43, other_adjustments: -1}
+  - {year: 2023, revenue: 3227, net_income: -133, dividends: 0, buybacks_net: 27, equity_end: , d_and_a: 28, capex: 22, sbc: , interest_expense: 34, other_adjustments: 355}
+  - {year: 2024, revenue: 3098, net_income: 176, dividends: 0, buybacks_net: 26, equity_end: , d_and_a: 28, capex: 25, sbc: , interest_expense: 45, other_adjustments: 12}
+  - {year: 2025, revenue: 3181, net_income: 194, dividends: 0, buybacks_net: 60, equity_end: , d_and_a: 27, capex: 42, sbc: , interest_expense: 24, other_adjustments: 8}
+  - {year: 2026, revenue: 2957, net_income: 67, dividends: 4, buybacks_net: 50, equity_end: , d_and_a: 29, capex: 35, sbc: , interest_expense: 0, other_adjustments: 49}
+
+assumptions:
+  normalized_owner_earnings: 75    # UNLEVERED [Inference]. Operating profit before one-offs ~$110M (between ~$58M TTM and $157M FY2026, as
+                                   # owned brands grow while licenses end) x 0.72 = ~$79M + D&A ~$34M - capex ~$35M, less a cushion.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # small dividend ($0.40/yr) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
