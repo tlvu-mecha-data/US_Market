@@ -10864,3 +10864,6 @@ PENN (PENN Entertainment, Inc.). Too hard: losses 2023-2025, $786M of write-down
 - Write-up: industries/tech_hardware/VICR/.
 ## 2026-12-22 — Filing check: other health care and staples Watch names (Duet)
 Reviewed owner earnings, cash and debt for the lane's remaining Watch names (WMT, PFE, MO, BMY, MDLZ, CL, CAH, KR, EW, TGT, COR, BDX, KMB, SYY, GEHC, HUM, CNC, ADM, STZ, HSY, STE, CHD, DLTR, DG, CLX, BIIB, ZBH, TSN, MOH, WST, SOLV, RVTY, INCY, HSIC, BF-B, KHC, GIS, EL, SJM, HRL, LW, CRL, MDT, JAZZ). Five counted interest earned on excess cash twice (added back gross interest while also taking the cash off EV); fixed: PFE buy $7.20 -> $6.78, BMY $15.23 -> $14.41, CAH $135.80 -> $130.46, COR $181.48 -> $176.12, JAZZ $84.96 -> $75.95. The rest held (net interest used, interest income already removed, or little spare cash). None at or below its buy price.
+
+## 2026-12-22 — NWL — Too hard (Duet, mid/small consumer)
+NWL (Newell Brands Inc.). Too hard: sales falling since 2022 ($9.5B to $7.2B), losses 2023-2025, interest cost ~$330M a year against operating profit of $38M. Not valued. Source: Webull. Details: industries/food_household/NWL/.
