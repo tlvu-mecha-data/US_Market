@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ENR"
+name: "Energizer Holdings, Inc."
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Debt $3.25B is ~8x yearly owner earnings (~$280m) while sales have not grown since FY2021 and one-time charges hit every year; at a no-growth, 11x view almost all value goes to lenders, so the tool gives no positive buy price"
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (Sept year end), FY2026 year-end balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Energizer and Rayovac batteries, Armor All and STP car care. Sales ~$2.9-3.1B every year since FY2021, no growth. Webull puts interest ($160m) inside operating costs. Profit before interest and one-time charges ~$384m in FY2026 (FY2026 charges $76m; charges every year, $33-576m). Owner earnings ~$280m unlevered after 22% tax, allowing for recurring charges [Inference]. Debt $3.25B, cash $191m; equity only $267m."
+
+market:
+  price: 26.34             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 69.2   # FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 year end (30 Sep 2026)"
+  short_term_debt: 10
+  long_term_debt: 3192
+  lease_liabilities: 47
+  cash: 191
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 3022, net_income: 161, dividends: 82, buybacks_net: , equity_end: , d_and_a: 61, capex: , sbc: , interest_expense: 167, other_adjustments: 0}
+  - {year: 2022, revenue: 3050, net_income: -232, dividends: 84, buybacks_net: , equity_end: , d_and_a: 61, capex: , sbc: , interest_expense: 165, other_adjustments: 0}
+  - {year: 2023, revenue: 2960, net_income: 141, dividends: 87, buybacks_net: , equity_end: , d_and_a: 61, capex: , sbc: , interest_expense: 177, other_adjustments: 0}
+  - {year: 2024, revenue: 2887, net_income: 38, dividends: 87, buybacks_net: , equity_end: , d_and_a: 60, capex: , sbc: , interest_expense: 177, other_adjustments: 0}
+  - {year: 2025, revenue: 2953, net_income: 239, dividends: 86, buybacks_net: , equity_end: , d_and_a: 62, capex: , sbc: , interest_expense: 153, other_adjustments: 0}
+  - {year: 2026, revenue: 2950, net_income: 116, dividends: 83, buybacks_net: , equity_end: 267, d_and_a: 54, capex: , sbc: , interest_expense: 160, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 280
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

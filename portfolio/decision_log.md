@@ -5429,3 +5429,5 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
   by a ~$250M one-off gain in 2025.
 - Method: EV/owner earnings ~$535M; EV ~$12.1B = ~22.6x; growth 6%, exit 16x, MOS 30%. Webull FY2020-25 and 2026 quarters.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — ENR (Energizer) — Too hard (Duet)
+- Price $26.34 (close 2026-12-21). Debt $3.25B (~8x owner earnings ~$280m), no sales growth since FY2021, charges every year; tool value ~$0 at no growth.
