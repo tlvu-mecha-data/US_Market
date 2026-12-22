@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FULT
+name: Fulton Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $2.15 (9.2x), common book $18.46/share (1.08x) after taking out $193m of preferred stock (Webull''s $19.48 includes it), dividend ~$0.80 (4.0%). ROE on start-of-year book 7.2-11.7% 2016-25
+  (~10%). Sept 2026: equity $3.69bn, unrealized securities loss $366m in equity, 189.3m shares. Bought Republic First''s branches from the FDIC in April 2024.'
+market:
+  price: 19.85
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 189.3
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.93
+  dividends: 0.41
+  buybacks_net: null
+  equity_end: 12.18
+- year: 2017
+  revenue: null
+  net_income: 0.98
+  dividends: 0.47
+  buybacks_net: null
+  equity_end: 12.73
+- year: 2018
+  revenue: null
+  net_income: 1.18
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 13.21
+- year: 2019
+  revenue: null
+  net_income: 1.35
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 14.26
+- year: 2020
+  revenue: null
+  net_income: 1.08
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 16.11
+- year: 2021
+  revenue: null
+  net_income: 1.62
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 16.9
+- year: 2022
+  revenue: null
+  net_income: 1.67
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 15.39
+- year: 2023
+  revenue: null
+  net_income: 1.64
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 16.85
+- year: 2024
+  revenue: null
+  net_income: 1.57
+  dividends: 0.69
+  buybacks_net: null
+  equity_end: 17.56
+- year: 2025
+  revenue: null
+  net_income: 2.08
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 19.4
+financial:
+  bvps: 18.46
+  sustainable_roe: 0.105
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

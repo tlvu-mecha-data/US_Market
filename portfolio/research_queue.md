@@ -1852,12 +1852,12 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-100 | ~~BWIN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (losses every year; deal-built broker; paper buy $1.57) | 2026-12-22 |
 | FM-101 | ~~APLE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.82 (~1.9%/yr at $18.72) | 2026-12-22 |
 | FM-102 | ~~HHH~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (lumpy land sales; new holding-company plan under Pershing Square; paper buy $21.39) | 2026-12-22 |
-| FM-103 | COLD | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-104 | SKT | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-105 | EBC | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-103 | ~~COLD~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share flat since 2018, losses since 2021, $3.4bn debt) | 2026-12-22 |
+| FM-104 | SKT | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-105 | ~~EBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.94 (~6.3%/yr at $18.24) | 2026-12-22 |
 | FM-106 | LAZ | asset_managers_brokers | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-107 | FULT | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-108 | UCB | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-107 | ~~FULT~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.65 (~10.7%/yr at $19.85) | 2026-12-22 |
+| FM-108 | ~~UCB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.18 (~11.3%/yr at $30.05) | 2026-12-22 |
 | FM-109 | CDP | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-110 | CURB | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-111 | CATY | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |

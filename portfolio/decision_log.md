@@ -11220,3 +11220,15 @@ HELE (Helen of Troy Limited). Too hard: $889M of write-downs in FY2026 (Feb 2026
 
 ## 2026-12-22 — GT — Too hard (Duet, mid/small consumer)
 GT (The Goodyear Tire & Rubber Company). Too hard: losses in 2023 and 2025, interest ~$420-550M a year against thin operating profit, $1.6B tax charge in 2025. Not valued. Source: Webull. Details: industries/autos/GT/.
+
+## 2026-12-22 — EBC — Watch, buy $9.94 (Duet)
+- Price $18.24 (Webull close 2026-12-19), book $18.56/share (no preferred), ROE 1-9% 2020-25 with one-off gains and losses and very high capital; assumes 8% ROE. ~6.3% a year at today's price. Write-up: industries/banks/EBC/.
+
+## 2026-12-22 — FULT — Watch, buy $13.65 (Duet)
+- Price $19.85 (Webull close 2026-12-19). Common book $18.46/share after removing $193m preferred (Webull's $19.48 included it). ROE ~10% 2016-25; 20c test ~18c. ~10.7% a year at today's price. Write-up: industries/banks/FULT/.
+
+## 2026-12-22 — UCB — Watch, buy $21.18 (Duet)
+- Price $30.05 (Webull close 2026-12-19), book $29.27/share (no preferred). TTM EPS $1.19 depressed by a Q3 2026 bond-sale loss; ROE ~9.5% 2016-25. ~11.3% a year at today's price. Write-up: industries/banks/UCB/.
+
+## 2026-12-22 — COLD — Rejected (Duet)
+- Price $14.89 (Webull close 2026-12-19). Cash flow per share no higher than in 2018, losses since 2021, shares more than doubled; debt $3.40bn. Returns about 0% a year at a sober multiple. Write-up: industries/real_estate/COLD/.

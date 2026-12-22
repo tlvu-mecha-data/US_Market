@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: UCB
+name: United Community Banks, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $1.19 (25x) is held down by a Q3 2026 loss of $1.16/share from selling low-yield bonds (non-interest income -$263m); before that, quarterly EPS ran $0.69-0.95. Book $29.27/share (1.03x; no
+  preferred stock left in Sept 2026 equity), dividend $1.04 (3.5%). ROE on start-of-year book 5.7-12.8% 2016-25 (~9.5%).
+market:
+  price: 30.05
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 119.8
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.4
+  dividends: 0.38
+  buybacks_net: null
+  equity_end: 15.17
+- year: 2017
+  revenue: null
+  net_income: 0.92
+  dividends: 0.38
+  buybacks_net: null
+  equity_end: 16.8
+- year: 2018
+  revenue: null
+  net_income: 2.07
+  dividends: 0.58
+  buybacks_net: null
+  equity_end: 18.4
+- year: 2019
+  revenue: null
+  net_income: 2.31
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 20.7
+- year: 2020
+  revenue: null
+  net_income: 1.91
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 23.16
+- year: 2021
+  revenue: null
+  net_income: 2.97
+  dividends: 0.77
+  buybacks_net: null
+  equity_end: 24.87
+- year: 2022
+  revenue: null
+  net_income: 2.52
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 25.42
+- year: 2023
+  revenue: null
+  net_income: 1.54
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 27.41
+- year: 2024
+  revenue: null
+  net_income: 2.04
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 28.75
+- year: 2025
+  revenue: null
+  net_income: 2.62
+  dividends: 0.97
+  buybacks_net: null
+  equity_end: 30.17
+financial:
+  bvps: 29.27
+  sustainable_roe: 0.1
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

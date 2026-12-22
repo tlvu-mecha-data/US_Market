@@ -1,0 +1,66 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: EBC
+name: Eastern Bankshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $1.74 (10.5x), book $18.56/share (0.98x; no preferred stock), dividend ~$0.60 (3.3%). ROE on start-of-year book 0.9-8.9% 2020-25 (2023 lifted by the $0.4bn gain on selling its insurance agency;
+  2024-25 held down by securities-sale losses and HarborOne merger costs). Very high capital after its 2020 IPO, which keeps ROE low.
+market:
+  price: 18.24
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 224.6
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.11
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 17.0
+- year: 2021
+  revenue: null
+  net_income: 0.9
+  dividends: 0.31
+  buybacks_net: null
+  equity_end: 18.28
+- year: 2022
+  revenue: null
+  net_income: 1.21
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 14.03
+- year: 2023
+  revenue: null
+  net_income: 1.43
+  dividends: 0.42
+  buybacks_net: null
+  equity_end: 16.86
+- year: 2024
+  revenue: null
+  net_income: 0.66
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 16.89
+- year: 2025
+  revenue: null
+  net_income: 0.43
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 18.42
+financial:
+  bvps: 18.56
+  sustainable_roe: 0.08
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
