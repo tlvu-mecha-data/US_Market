@@ -4518,3 +4518,7 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 - Price $130.65 (Webull close 2026-12-19), TTM EPS $13.04 (10x), book $108.04/share (1.21x). Expected ~13.1%/yr.
 - EPS +12%/yr 2016-25; ROE rising to ~12%; 20c test passes per share 2020-25 (~20c).
 - Main risk: Chicago commercial real estate and rate cuts. Write-up: industries/banks/WTFC/.
+## 2026-12-22 — MGNI (Magnite) — Watch, buy price $9.62 (Duet)
+- Price $32.77 (Webull 2026-12-22; 52-week low $10.82). Owner earnings ~$105M unlevered after stock pay [Inference]; EV ~$5.2B = ~50x. Growth 13%/7%, exit 18x, MOS 30%: intrinsic $16, about −5%/yr expected.
+- Main risk: a few big streaming partners; ad cycles; price already tripled.
+- Write-up: `industries/internet_platforms/MGNI/`.
