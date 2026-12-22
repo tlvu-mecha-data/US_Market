@@ -8867,3 +8867,9 @@ HASI (HA Sustainable Infrastructure, clean-energy project finance). Valued as a 
 - Write-up: industries/software/GTM/.
 ## 2026-12-22 — EE — Watch, buy price $15.58 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 EE (Excelerate Energy, floating LNG import terminals). Buy $15.58 vs $42.85 (Dec 21 close), expected ~1.3%/yr. Valued as the whole company (Class A + Class B = 113M units): EV ~$5.7B on ~$290M unlevered owner earnings (~20x). Bought New Fortress Jamaica in 2025. Lean pass on Webull only. Medium risk, MOS 30%.
+
+## 2026-12-22 — AMRC — Too hard; debt-funded plant building, profit leans on tax credits (Duet)
+- Ameresco ($22.45): debt $2.01B; no deep dive.
+
+## 2026-12-22 — SHLS — Watch, buy price $2.16 (Duet)
+- Price $7.05 (Dec 19 close), ~-2.6%/yr. Firm owner earnings ~$47M vs EV ~$1.34B (~28x); warranty repairs and patent disputes; fails 20c. Details: `industries/electrical_equipment/SHLS/`.

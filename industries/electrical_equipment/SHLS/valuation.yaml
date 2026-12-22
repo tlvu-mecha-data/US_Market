@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] TTM net income ~37 (EPS $0.22 x 168M) + D&A ~14 - upkeep capex
+# ~12 (2025 capex $33M includes a new plant) = ~40, + interest after tax ~7 = ~47. 2022 net income included a one-off gain
+# of ~$104M.
+ticker: SHLS
+name: Shoals Technologies Group, Inc.
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2021-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Wiring, combiners and connectors that link
+  solar panels to inverters (electrical balance of system) for US solar farms, also battery storage [Reference]. Has paid to
+  fix wire harnesses that shrank in the field and is in patent fights [Reference]. Debt $164M, cash $8M [Fact].
+market:
+  price: 7.05
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 168.5
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 164
+  lease_liabilities: 0
+  cash: 8
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 327, net_income: 128, dividends: 0, buybacks_net: 0, equity_end: 480, d_and_a: 9, capex: 3, sbc: 0}
+- {year: 2023, revenue: 489, net_income: 40, dividends: 0, buybacks_net: 0, equity_end: 560, d_and_a: 11, capex: 11, sbc: 0}
+- {year: 2024, revenue: 399, net_income: 24, dividends: 0, buybacks_net: 25, equity_end: 570, d_and_a: 13, capex: 8, sbc: 0}
+- {year: 2025, revenue: 475, net_income: 34, dividends: 0, buybacks_net: 0, equity_end: 610, d_and_a: 14, capex: 33, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 47
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
