@@ -8088,3 +8088,8 @@ Too hard (regulation / policy). Ecopetrol: Colombian state ~88.5%; government ha
 ## 2026-12-22 — NWN — Watch $18.52 vs $47.45; ~5%/yr mostly dividend; ROE ~6-8.5%; 20c ~10c (fails)
 - Biggest risk: gas-use policy in Oregon; slow per-share growth
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — IMOS (ChipMOS) — Watch, buy price $6.79 (Duet)
+- Price $37.50 (Webull 2026-12-22). Mid-cycle owner earnings ~$64M; EV ~$1.49B (~23x). Expected ~-10%/yr.
+- Main risk: memory prices falling again.
+- Write-up: industries/semiconductors/IMOS/.

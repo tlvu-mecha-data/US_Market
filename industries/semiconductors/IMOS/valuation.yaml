@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from New Taiwan dollars at ~32 TWD per USD [Assumption]). Price: USD per ADS.
+# Shares: millions of ADS (1 ADS = 20 common shares), diluted.
+
+ticker: "IMOS"
+name: "ChipMOS TECHNOLOGIES INC."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Taiwanese tester and packager of memory and display-driver chips for other companies [Reference];
+                           # capital-heavy and very cyclical
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet, in TWD (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Operating profit TWD 5.56B (2021 peak) -> 1.13B (2025), then a sharp 2026 upturn (Q3 2026 alone TWD 1.66B; TTM ~3.76B) as memory prices rose. Owner earnings use a mid-cycle operating profit of ~TWD 2.5B, with capex assumed equal to depreciation (gross plant TWD 90.8B shows how capital-heavy it is)."
+
+market:
+  price: 37.50             # Webull 2026-12-22, per ADS (52-week range $27.85-$83.84)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 35.1   # 701.6M diluted common shares / 20
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 110     # TWD 3,522M / 32
+  long_term_debt: 328      # TWD 10,496M incl. leases / 32
+  lease_liabilities: 0
+  cash: 311                # TWD 9,956M / 32
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 16   # TWD 635M long-term investments / 32 x 80%
+
+history:
+  - {year: 2021, revenue: 856, net_income: 158.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 735, net_income: 105.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 667, net_income: 59.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 709, net_income: 44.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 748, net_income: 15.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 64  # UNLEVERED. Mid-cycle operating profit ~TWD 2.5B (2021-TTM: 5.56, 3.22, 1.91, 1.27, 1.13, 3.76)
+                                 # x (1 - 18% tax) ≈ TWD 2.05B ≈ $64M; capex = depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.04               # [Inference] memory and display-driver volumes; cyclical
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # pays a yearly cash dividend
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
