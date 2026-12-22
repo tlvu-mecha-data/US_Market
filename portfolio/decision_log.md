@@ -8670,3 +8670,9 @@ Plains GP Holdings (owns Plains All American units and the general partner; file
 - Price $4.695 (Webull 2026-12-22). Owner earnings ~$5.4M; EV ~$0.07B (~13x). Expected ~6%/yr.
 - Main risk: shrinking sales as bigger AI customer-service tools compete.
 - Write-up: industries/software/EGAN/.
+
+## 2026-12-22 — KRP, NRP — Too hard; no deep dive (Duet)
+- KRP ($13.17): oil and gas royalties, loss 2020, heavy unit issuance. NRP ($118.98): coal royalties, loss 2020, profit follows coal prices.
+
+## 2026-12-22 — DMLP — Watch, buy price $12.29 (Duet)
+- Price $25.54 (Dec 19 close). Debt-free royalty owner; normal owner earnings ~$85M after depletion, ~14.7x; value follows oil and gas prices. Details: `industries/energy/DMLP/`.

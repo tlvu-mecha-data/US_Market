@@ -1056,14 +1056,14 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-237 | ~~GRC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $34.68 (price $68.48, ~5.5%/yr) | 2026-12-22 |
 | IMS-238 | ~~GIC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $27.54 (price $44.96, ~6.6%/yr) | 2026-12-22 |
 | IMS-239 | ~~KALU~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.06 (price $107.60, ~-1%/yr) | 2026-12-22 |
-| IMS-240 | KRP | energy | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Kimbell Royalty Partners, Lp, $1.66B | 2026-12-22 |
-| IMS-241 | TILE | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Interface Inc, $1.64B | 2026-12-22 |
-| IMS-242 | NRP | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Natural Resource Partners Lp, $1.59B | 2026-12-22 |
+| IMS-240 | ~~KRP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas royalties, loss 2020, heavy unit issuance; no deep dive | 2026-12-22 |
+| IMS-241 | TILE | building_construction | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Interface Inc, $1.64B | 2026-12-22 |
+| IMS-242 | ~~NRP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: coal royalties, loss 2020, profit follows coal prices; no deep dive | 2026-12-22 |
 | IMS-243 | INVX | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Innovex International, Inc, $1.51B | 2026-12-22 |
 | IMS-244 | HLIO | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Helios Technologies, Inc, $1.48B | 2026-12-22 |
 | IMS-245 | HLMN | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Hillman Solutions Corp., $1.36B | 2026-12-22 |
 | IMS-246 | ALNT | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Allient Inc, $1.34B | 2026-12-22 |
-| IMS-247 | DMLP | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Dorchester Minerals, L.P., $1.29B | 2026-12-22 |
+| IMS-247 | ~~DMLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.29 (price $25.54, ~3.3%/yr) | 2026-12-22 |
 | IMS-248 | PLPC | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Preformed Line Products Co, $1.26B | 2026-12-22 |
 | IMS-249 | TNC | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Tennant Co, $1.22B | 2026-12-22 |
 | IMS-250 | MNR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Mach Natural Resources Lp, $1.22B | 2026-12-22 |

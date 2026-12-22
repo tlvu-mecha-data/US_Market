@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/unit; units millions.
+# OE basis: [Inference] mineral and royalty owner with no debt and almost no capex; depletion (~$66M in 2025, rising as it buys
+# acreage for new units) is kept as a cost, as for the royalty companies (OR, TFPM). Net income 2021-25: 70, 131, 114, 92, 57
+# at oil ~$60-95 and gas ~$2-6. Normal taken as ~85 at middling prices. Cash ~$40M assumed (no debt) [Inference].
+ticker: DMLP
+name: Dorchester Minerals, L.P.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Webull price and market value
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Owns oil and gas mineral and royalty interests
+  in about 600 US counties and pays out nearly all cash each quarter; grows by swapping new units for acreage [Reference].
+  No debt [Reference]. Profit follows oil and gas prices.
+market:
+  price: 25.54
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 50.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 40
+  short_term_investments: 0
+  operating_cash_needed: 5
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 93, net_income: 70, dividends: 54, buybacks_net: 0, equity_end: 130, d_and_a: 10, capex: 0, sbc: 0}
+- {year: 2022, revenue: 171, net_income: 131, dividends: 132, buybacks_net: 0, equity_end: 160, d_and_a: 19, capex: 0, sbc: 0}
+- {year: 2023, revenue: 164, net_income: 114, dividends: 171, buybacks_net: 0, equity_end: 240, d_and_a: 26, capex: 0, sbc: 0}
+- {year: 2024, revenue: 162, net_income: 92, dividends: 135, buybacks_net: 0, equity_end: 360, d_and_a: 43, capex: 0, sbc: 0}
+- {year: 2025, revenue: 153, net_income: 57, dividends: 133, buybacks_net: 0, equity_end: 380, d_and_a: 66, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 85
+  normalize_years: 1
+  maintenance_capex_factor: 0.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.0
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
