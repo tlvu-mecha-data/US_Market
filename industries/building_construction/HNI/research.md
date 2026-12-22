@@ -49,3 +49,9 @@ See valuation.md.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$450M x 0.75 = $338M + ~$45M deal amortisation after tax = ~$383M (was $350M).
 
 Result: buy price $26.91 → $31.17 (intrinsic $50.76 → $57.27; return at today's price 9.1% → 11.4%).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (quarter to Oct 3, 2026): net income $90.0M, diluted EPS $1.23, adjusted $1.62, on 72.5M shares; cash $110.3M + $3.7M investments; debt $22.7M + $1,331.8M; leases $303.2M (operating $289.8M + finance $13.4M), which we had not counted; partners' share $6.4M; Steelcase savings expected to reach at least $130M of operating profit. Changes: debt 1,368 → 1,355, leases 0 → 303.
+
+Result: buy price $31.17 → $27.17 (intrinsic $57.27 → $53.27; return at today's price 11.4% → 9.9%).

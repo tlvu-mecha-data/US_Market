@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A leader in its niche going through a profit slump; the value depends on profit recovering. Buy price $38.76.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (filing via last10k): net income $19.5M, diluted EPS $1.12 on 17.17M shares; cash $75.3M; debt $0.4M + $358.3M (matches); operating leases $36.4M long-term (not counted before); partners' share $1.7M; 2026 guide GAAP EPS $2.15-2.80, adjusted $3.80-4.45, adjusted EBITDA $155-170M, capex ~$25M. Changes: leases 0 → 36, shares 17.3 → 17.2.
+
+Result: buy price $38.76 → $36.89 (intrinsic $67.55 → $65.85; return at today's price 8.0% → 7.6%).

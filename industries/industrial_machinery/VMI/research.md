@@ -53,3 +53,9 @@ EV/owner earnings: OE ~$458M; growth 6%; exit 15x; buy price = lower of intrinsi
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: $617M x 0.75 = $463M + ~$15M deal amortisation = ~$478M (was $458M).
 
 Result: buy price $227.54 → $239.10 (intrinsic $376.17 → $394.22; return at today's price 6.8% → 7.8%).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (filing summary via last10k): diluted EPS $6.24, sales $1.10B, operating income $172.8M (15.7%), cash $122.0M (matches), net leverage ~0.9x. Debt, leases and share count were not in the part we could read: TODO from the 10-Q. No change from this check.
+
+Result: buy price $239.10 → $239.10 (intrinsic $394.22 → $394.22; return at today's price 7.8% → 7.8%).

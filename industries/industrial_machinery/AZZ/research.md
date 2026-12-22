@@ -55,3 +55,9 @@ cheap. Buy price $69.77.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: $287M x 0.75 = $215M + ~$30M deal amortisation = ~$245M (was $233M).
 
 Result: buy price $69.77 → $74.24 (intrinsic $118.47 → $125.45; return at today's price 7.1% → 8.3%).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q2 FY2027 results (8-K Ex. 99.1, quarter to Aug 31, 2026): six-month net income $110.5M, diluted EPS $3.66 on 30.15M shares; cash ~$2M; gross debt $500.0M plus $45.7M of finance leases; equity income from the AVAIL joint venture only $7.3M in the half (vs $232.9M a year earlier, which had one-off gains); FY2027 guide adjusted EPS $7.00-7.30, adjusted EBITDA $380-420M. Change: debt 514 → 546 (adds the finance leases). Shares and cash match.
+
+Result: buy price $74.24 → $73.18 (intrinsic $125.45 → $124.39; return at today's price 8.3% → 8.2%).

@@ -10443,3 +10443,21 @@ Afya agreed on Sep 23 2026 to merge into Yduqs (6.408347 Yduqs shares per Afya s
 
 ## 2026-12-22 — SE — annual-report check (Duet)
 - Checked against the FY2025 annual results (same figures as the 20-F): revenue $22.9B, operating profit $1.99B after $625M stock pay, net income $1.61B; cash $4.16B and short-term investments $6.41B, restricted cash $2.26B left out; convertible notes $1.05B (all due within a year) and other borrowings $0.79B; diluted shares 638M for FY2025 vs 630M at Q3 2026. Owner earnings use TTM operating profit $2.48B x 0.75 with interest left out, and $4B of cash is held back for the Monee lending book. Buy price $55.06 held.
+
+## 2026-12-22 — VMI — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Partly checked against the Q3 2026 filing: cash matches; debt and leases TODO. Buy price $239.10 → $239.10.
+
+## 2026-12-22 — AZZ — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q2 FY2027 results (8-K): $45.7M finance leases added. Buy price $74.24 → $73.18.
+
+## 2026-12-22 — CSW — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q2 FY2027 results (8-K): everything matches. Buy price $168.59 → $168.59.
+
+## 2026-12-22 — HAYW — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): everything matches. Buy price $8.88 → $8.88.
+
+## 2026-12-22 — HNI — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release: $303M of leases (mostly offices and showrooms) now counted as debt. Buy price $31.17 → $27.17.
+
+## 2026-12-22 — TNC — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 filing: $36M of leases added, 17.2M shares. Buy price $38.76 → $36.89.

@@ -53,3 +53,9 @@ EV/owner earnings: OE ~$245M; growth 8%; exit 18x; buy price = lower of intrinsi
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$232M x 0.76 = $176M + ~$65M deal amortisation = ~$241M, ~$260M with a full year of the FY2026 deals (was $245M).
 
 Result: buy price $156.12 → $168.59 (intrinsic $247.37 → $265.43; return at today's price 7.9% → 9.3%).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q2 FY2027 results (8-K, quarter to Sep 30, 2026): six-month net income to CSW $97.1M, diluted EPS $5.94 on 16.35M shares; cash $37.2M; debt $29.5M current + $735.1M long-term; redeemable minority $19.6M. Everything matches. No change.
+
+Result: buy price $168.59 → $168.59 (intrinsic $265.43 → $265.43; return at today's price 9.3% → 9.3%).

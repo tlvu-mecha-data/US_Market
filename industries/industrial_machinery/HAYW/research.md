@@ -55,3 +55,9 @@ Buy price $8.14.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: $254M x 0.78 = $198M + ~$30M deal amortisation = ~$228M (was $213M).
 
 Result: buy price $8.14 → $8.88 (intrinsic $13.81 → $14.95; return at today's price 7.3% → 9.0%).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): nine-month net income $101.4M, diluted EPS $0.46 on 219.9M shares (Q3 216.5M); cash $236.3M + short-term investments $239.2M; debt $964.9M ($10.8M current + $945.6M long-term + $3.7M finance leases); 2026 adjusted EPS guide raised to $0.86-0.88. Everything matches. No change.
+
+Result: buy price $8.88 → $8.88 (intrinsic $14.95 → $14.95; return at today's price 9.0% → 9.0%).

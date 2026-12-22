@@ -22,9 +22,9 @@ market:
   price_source: Webull close
   diluted_shares_m: 72.5
 balance_sheet:
-  short_term_debt: 27
-  long_term_debt: 1341
-  lease_liabilities: 0
+  short_term_debt: 23
+  long_term_debt: 1332
+  lease_liabilities: 303
   cash: 114
   short_term_investments: 0
   operating_cash_needed: 60
