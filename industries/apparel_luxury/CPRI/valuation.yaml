@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CPRI"
+name: "Capri Holdings Limited"
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Michael Kors brand shrinking; profit fell from ~$0.9B to near zero; equity almost nil after buybacks and write-offs
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end ~late Mar), quarters to Q2 FY2027 (26 Sep 2026), balance sheet Q2 FY2027, price; 8-K Ex 99.1 Q2 FY2027 (SEC). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Michael Kors and Jimmy Choo; Versace sold to Prada (agreed 10 Apr 2025, closed 2 Dec 2025), shown as discontinued, so FY2024 onward revenue is restated without Versace and FY2020-23 are not [Fact: 8-K Q2 FY2027]. Debt cut to $461M, cash $125M, net debt $336M at 26 Sep 2026 [Fact: 8-K]. FY2027 outlook (adjusted): revenue ~$3.42B, operating income ~$175M, EPS ~$2.20, diluted shares ~108M (Q3 ~103M) [Fact: 8-K]. Q2 bought back 10.3M shares for $150M at ~$14.56; $721M left in the program [Fact: 8-K]. Equity history not pulled (blank); equity at 26 Sep 2026 only $65M."
+
+market:
+  price: 14.33             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 103.0  # company outlook for Q3 FY2027 diluted shares
+
+balance_sheet:
+  period: "Q2 FY2027 (26 Sep 2026)"
+  short_term_debt: 19
+  long_term_debt: 442
+  lease_liabilities: 0
+  cash: 125
+  short_term_investments: 0
+  operating_cash_needed: 100  # [Inference]
+  minority_interest: 5
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 5551, net_income: -223, dividends: 0, buybacks_net: 102, equity_end: , d_and_a: 249, capex: 223, sbc: , interest_expense: 80, other_adjustments: 750}
+  - {year: 2021, revenue: 4060, net_income: -62, dividends: 0, buybacks_net: -2, equity_end: , d_and_a: 212, capex: 111, sbc: , interest_expense: 52, other_adjustments: 382}
+  - {year: 2022, revenue: 5654, net_income: 822, dividends: 0, buybacks_net: 644, equity_end: , d_and_a: 193, capex: 131, sbc: , interest_expense: 37, other_adjustments: 91}
+  - {year: 2023, revenue: 5619, net_income: 616, dividends: 0, buybacks_net: 1358, equity_end: , d_and_a: 179, capex: 226, sbc: , interest_expense: 58, other_adjustments: 129}
+  - {year: 2024, revenue: 4140, net_income: -229, dividends: 0, buybacks_net: 106, equity_end: , d_and_a: 188, capex: 189, sbc: , interest_expense: 96, other_adjustments: 312}
+  - {year: 2025, revenue: 3621, net_income: -1182, dividends: 0, buybacks_net: 4, equity_end: , d_and_a: 193, capex: 128, sbc: , interest_expense: 87, other_adjustments: 141}
+  - {year: 2026, revenue: 3474, net_income: 137, dividends: 0, buybacks_net: 81, equity_end: , d_and_a: 121, capex: 63, sbc: , interest_expense: 45, other_adjustments: 19}
+
+assumptions:
+  normalized_owner_earnings: 130   # UNLEVERED [Inference]. Company's adjusted operating profit outlook ~$175M for FY2027,
+                                   # but GAAP has one-off charges every year (TTM GAAP operating profit only ~$47M).
+                                   # Use ~$160M x 0.75 after tax = ~120, + D&A ~$120M - capex ~$110M (upkeep, above FY2026's $63M low).
+                                   # Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0                  # [Inference] Michael Kors still shrinking (Q2 -8.6%), Jimmy Choo growing
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

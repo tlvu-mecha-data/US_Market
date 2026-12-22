@@ -8070,3 +8070,9 @@ Too hard (unpredictable cash flow). Cameco: uranium mining (Cigar Lake, McArthur
 
 ## 2026-12-22 — PAGS (PagSeguro) — revised: Watch (close to buy), buy price $7.24 (was $7.19) (Duet)
 - Checked against the 3Q26 6-K: 275.6M shares; intangibles 21% of equity; valued on tangible book $8.38/share with a 16% sustainable return (LTM ROAE 14.5-16.2%). Price $7.66, ~18%/yr expected.
+
+## 2026-12-22 — CPRI: Watch at $3.81
+
+- Decision: **Watch**, buy price $3.81 (20%/yr price; intrinsic $10.49, 40% MOS $6.30). Price $14.33 (Dec 21 close), ~-1%/yr expected.
+- Why: Michael Kors shrinking, profit near zero; Versace sold, net debt down to $336M; fails retained earnings test after ~$2.3B buybacks.
+- Plain-English doc: pending (Claude Docs daily limit).
