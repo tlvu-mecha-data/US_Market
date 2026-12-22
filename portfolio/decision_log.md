@@ -9934,3 +9934,7 @@ Checked against the FY2025 10-K and the company's Dec 31, 2025 balance sheet: mi
 
 ## 2026-12-22 — CIX — Watch, buy price $17.90 (Duet)
 - Price $36.86 (Dec 19 close), ~0%/yr. No debt; 87% owned by NL. Details: `industries/industrial_machinery/CIX/`.
+## 2026-12-22 — NMAX (Newsmax) — Watch, buy price $1.44 (Duet)
+- Price $6.80 (Webull 2026-12-22). News network at ~60x owner earnings. Expected ~-22%/yr.
+- Main risk: cable carriage losses and new lawsuits.
+- Write-up: industries/media_entertainment/NMAX/.

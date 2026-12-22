@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "NMAX"
+name: "Newsmax Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # conservative cable and streaming news network; listed 2025; defamation suits from its 2020
+                           # election coverage; profits swing with election-year advertising
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; 2025 annual figures from data/company_industries.csv"
+notes: "Deep dive 2026-12-22 (Duet, small US communication services). Revenue $189M (2025, loss $99M incl. legal costs); quarters $52M (Q4 2025), 52M, 54M, 69M (Q3 2026, midterm-election ads). Operating profit -$4.7M, -4.5M, +1.3M, +14.3M; TTM ~$6M. No debt; cash and short-term investments $138M. 129M shares."
+
+market:
+  price: 6.795
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 129.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 138
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: 189, net_income: -99, dividends: 0, buybacks_net: 0, d_and_a: 2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12  # UNLEVERED. Operating profit TTM ~$6M; non-election years lose money, election years
+                                  # earn more; use ~$15M pre-tax across the cycle × (1 − 21%) ≈ $12M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06               # [Inference] cable carriage fees and streaming growth
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

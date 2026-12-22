@@ -1591,8 +1591,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M359 | ~~OMSW~~ | real_estate | see industry | Duet | done | Too hard: micro cap, collapse | 2026-12-22 |
 | M-note10 | — | — | — | Duet | note | Added 2026-12-22 21:10 UTC (coordinator: foreign US-listed real estate and REITs of any size with no verdict, then US communication services under $2B). Checked every foreign filer in data/company_industries.csv with a real estate SEC code or name. Already done: BEKE, IRS, CRESY, LPA, BN (too hard 2026-12-21; BNH/BNJ are its notes), BAM. Left out: BPYPM-BPYPP (preferred units of Brookfield Property Partners), VMET (mineral royalties), LRE (not on Webull). No other lane owns these rows. | 2026-12-22 |
 | M360 | ~~GLIBA~~ | telecom_cable | see industry | Duet | done | Watch, buy $5.37 vs $23.65 (~-4%/yr) | 2026-12-22 |
-| M361 | NMAX | media_entertainment | see industry | Duet | in progress | US communication services under $2B with no verdict yet, profitable on Webull TTM; Newsmax Inc., $0.88B | 2026-12-22 |
-| M362 | XMAX | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; XMax Inc., $0.40B | 2026-12-22 |
+| M361 | ~~NMAX~~ | media_entertainment | see industry | Duet | done | Watch, buy $1.44 vs $6.80 (~-22%/yr) | 2026-12-22 |
+| M362 | XMAX | internet_platforms | see industry | Duet | in progress | US communication services under $2B with no verdict yet, profitable on Webull TTM; XMax Inc., $0.40B | 2026-12-22 |
 | M363 | KVHI | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; KVH INDUSTRIES INC \DE\, $0.15B | 2026-12-22 |
 | M364 | PXLW | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; PIXELWORKS, INC, $0.04B | 2026-12-22 |
 | M365 | SWAG | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; Stran & Company, Inc., $0.03B | 2026-12-22 |
