@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: NMR
+name: Nomura Holdings, Inc. (ADR)
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual financial indicators FY2021-26 (JPY), Dec 22 snapshot (USD)
+notes: Lean deep dive 2026-12-22 (Duet third group). History in JPY per ADR (1 ADR = 1 share), fiscal year ends March; valuation in USD (Webull book $8.27, EPS $0.75, TTM $0.88). ROE 3.0-5.6% (FY2021-24),
+  9.7% (FY2025-26). Sustainable ROE 8% [Inference]. 2020 book set equal to 2021 (no data).
+market:
+  price: 8.685
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 2923.0
+history:
+- year: 2021
+  net_income: 48.6
+  dividends: null
+  buybacks_net: 0
+  equity_end: 879.8
+- year: 2022
+  net_income: 45.3
+  dividends: null
+  buybacks_net: 0
+  equity_end: 965.8
+- year: 2023
+  net_income: 29.8
+  dividends: null
+  buybacks_net: 0
+  equity_end: 1048.2
+- year: 2024
+  net_income: 52.7
+  dividends: null
+  buybacks_net: 0
+  equity_end: 1127.7
+- year: 2025
+  net_income: 111.1
+  dividends: null
+  buybacks_net: 0
+  equity_end: 1174.1
+- year: 2026
+  net_income: 119.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 1278.0
+financial:
+  bvps: 8.27
+  sustainable_roe: 0.08
+  retention: 0.5
+  eps_normalized: 0.66
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

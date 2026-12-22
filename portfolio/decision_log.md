@@ -7063,3 +7063,10 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 ## 2026-12-22 — AIR — Watch $44.56 vs $111.90; ~26x owner earnings; ~2.4%/yr; 20c ~22c (passes on normalized)
 - Biggest risk: weak cash conversion (inventory build); thin margins; price
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — NMR (Nomura Holdings, Inc. (ADR)) — Watch at $3.95 (Duet)
+
+- Decision: Watch. Buy price $3.95. Price $8.685; ~2.7/yr expected.
+- Why: ROE 3-10% over the cycle; ~3% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
