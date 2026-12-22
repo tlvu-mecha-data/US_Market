@@ -1,0 +1,67 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings FY2025: net loss -$197M + impairments ~$151M - sale gains $28M + 85% of D&A $303M + interest ~$284M = ~$510M; use $500M.
+ticker: MAC
+name: The Macerich Company
+industry: real_estate
+type: operating
+status: rejected
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet fifth group). Owns and runs about 40 large regional malls and outlet centres in the US, many with joint-venture partners [Reference]. GAAP net loss every year FY2022-25
+  (-$66M, -$274M, -$194M, -$197M) mostly from impairments and depreciation; retained earnings -$4.0B; debt $5.17B consolidated plus TODO: need share of joint-venture debt from 10-K [Fact, Webull].'
+market:
+  price: 22.9
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 284
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 5168
+  lease_liabilities: 0
+  cash: 561
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 77
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: 859.2
+  net_income: -66.1
+  d_and_a: 291.6
+  dividends: 123.0
+- year: 2023
+  revenue: 884.1
+  net_income: -274.1
+  d_and_a: 282.4
+  dividends: 78.0
+- year: 2024
+  revenue: 918.2
+  net_income: -194.1
+  d_and_a: 294.8
+  dividends: 71.0
+- year: 2025
+  revenue: 1014.0
+  net_income: -197.1
+  d_and_a: 357.1
+  dividends: 173.0
+assumptions:
+  normalized_owner_earnings: 500
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
