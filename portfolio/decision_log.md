@@ -11790,3 +11790,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — ECHO — second look, stays Too hard (Duet)
 
 - EchoStar: TTM GAAP earnings $27.39 a share but the latest quarter lost $50.41 a share; results swing on one-off spectrum deals and write-downs. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — ATNI — second look, stays Too hard (Duet)
+
+- ATN International: TTM GAAP earnings $11.20 a share against a latest-quarter loss of $1.38; the TTM figure is a one-off gain. No steady owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.

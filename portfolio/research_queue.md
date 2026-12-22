@@ -1388,7 +1388,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M133 | ~~TBLA~~ | internet_platforms | see industry | Duet | done | Watch, buy $1.11 vs $1.95 (~4.8%/yr) | 2026-12-22 |
 | M134 | ~~MNTN~~ | media_entertainment | see industry | Duet | done | Watch (close to buy), buy $5.96 vs $6.28 (~17.6%/yr) Annual-report check 12-22: buy $5.96 held. | 2026-12-22 |
 | M135 | ~~FAC~~ | tech_hardware | see industry | Duet | done | Too hard: no operating history | 2026-12-22 |
-| M136 | ~~ATNI~~ | telecom_cable | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
+| M136 | ~~ATNI~~ | telecom_cable | see industry | Duet | done | Too hard: business changing shape Second look 2026-12-22: ATN International: TTM GAAP earnings $11.20 a share against a latest-quarter loss of $1.38; the TTM figure is a one-off gain. No steady owner earnings to value. Stays Too hard. | 2026-12-22 |
 | M137 | ~~KE~~ | tech_hardware | see industry | Duet | done | Watch, buy $1.48 vs $18.37 (~-3.7%/yr) | 2026-12-22 |
 | M138 | ~~CLFD~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Clearfield: TTM GAAP earnings $0.13 a share vs price $27.04 (P/E ~205). Profits too thin to value. Stays Too hard. | 2026-12-22 |
 | M139 | ~~PMTS~~ | media_entertainment | see industry | Duet | done | Watch, buy $2.97 vs $27.78 (~1.7%/yr) | 2026-12-22 |
