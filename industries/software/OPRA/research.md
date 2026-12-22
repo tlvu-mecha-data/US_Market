@@ -20,7 +20,7 @@
 - **How it makes money:** gives away browsers and earns from search partners (mainly Google) and ads shown in the browsers and its news feed [Reference].
 - **Why good:** revenue up ~25% a year since 2021; ~17% GAAP operating margin; almost no debt; ~5.5% dividend yield [Fact].
 - **What could go wrong:** depends on a few search partners; small share of a market led by Chrome and Safari; controlled by a Chinese owner; part of the value is in a Nigerian payments stake [Reference; Inference].
-- **Valuation:** owner earnings ~$105M. EV ~$1.0B (counting the investment stakes at 60% of book) is ~9.5x. At 8% growth and an 11x exit, fair value is ~$23.65 per ADS and the buy price is **$13.38**, ~7% below the $14.45 price. About 17% a year at today's price. If the stakes are worth nothing, the buy price is ~$11.88. **Watch.**
+- **Valuation:** owner earnings ~$105M. EV ~$1.0B (counting the investment stakes at 60% of book) is ~9.5x. At 8% growth and an 11x exit, fair value is ~$23.65 per ADS and the buy price is **$13.38**, ~7% below the $14.45 price. About 17% a year at today's price. If the stakes are worth nothing, the buy price is ~$11.33. **Watch.**
 
 ## 1. Numbers ($M)
 
