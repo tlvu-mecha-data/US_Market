@@ -54,3 +54,9 @@ $9.92; intrinsic less 30% is $28.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~40) is removed: owner earnings 200 → 240.
 
 Result: buy price $9.92 → $18.19 (intrinsic $40.14 → $54.46; return at today's price 6.6% → 11.1%).
+
+## Filing check by the large industrials/materials/energy/utilities lane (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release: nine-month net income $42.8M, diluted EPS $1.04 (adjusted $2.70) on 41.2M shares; cash $147.5M; long-term debt $1,391.0M; no buybacks in Q3. Debt, cash and shares match. Leases are not in the release: TODO. No change.
+
+Result: buy price $18.19 → $18.19 (intrinsic $54.46 → $54.46; return at today's price 11.1% → 11.1%).

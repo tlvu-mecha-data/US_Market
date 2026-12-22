@@ -69,3 +69,9 @@ discount reflects real government risk.
 ## Filing check (2026-12-22, Duet)
 
 Not checked this pass: our Q3 2026 figures came from a third-party summary. TODO: read Petrobras' 3Q26 results (6-K). No change.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] 3Q26 results (company release via Brazil Energy Insight [Reference]; the 6-K itself was not opened): net income BRL 39.8B (US$7.7B), recurring BRL 47.9B (US$9.3B); gross debt US$70.0B (Petrobras counts leases inside it; our $11.3B + $24.2B + $34.2B = $69.7B), net debt US$57.8B (our cash + investments $12.0B fits); BRL 15.3B of payouts for the quarter. Matches our file. No change.
+
+Result: buy price $7.92 → $7.92 (intrinsic $17.69 → $17.69; return at today's price 9.1% → 9.1%).

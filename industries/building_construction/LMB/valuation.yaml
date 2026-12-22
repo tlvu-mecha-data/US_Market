@@ -22,8 +22,8 @@ market:
   diluted_shares_m: 12.04
 balance_sheet:
   short_term_debt: 9
-  long_term_debt: 122
-  lease_liabilities: 23
+  long_term_debt: 145
+  lease_liabilities: 22
   cash: 29
   short_term_investments: 0
   operating_cash_needed: 20
@@ -36,7 +36,7 @@ history:
 - {year: 2024, revenue: 519, net_income: 31, dividends: 0, buybacks_net: 0, equity_end: 150, d_and_a: 10, capex: 6, sbc: 0}
 - {year: 2025, revenue: 647, net_income: 39, dividends: 0, buybacks_net: 0, equity_end: 190, d_and_a: 15, capex: 8, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 42
+  normalized_owner_earnings: 48
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

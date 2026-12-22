@@ -49,3 +49,9 @@ See valuation.md.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~6) is removed: owner earnings 36 → 42.
 
 Result: buy price $24.36 → $30.43 (intrinsic $46.74 → $56.54; return at today's price 3.8% → 7.4%).
+
+## Filing check by the large industrials/materials/energy/utilities lane (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): nine-month net income $18.6M, diluted EPS $1.54 on 12.03M shares; cash $29.1M (+$7.0M restricted); debt $9.0M + $145.3M; operating leases $21.7M. In Q3 Limbach bought 1901 Inc. ($66.0M) and CYMCOR ($29.9M), ~$96M in total; 2026 guide adjusted EBITDA $78-84M. Changes: long-term debt 122 → 145, leases 23 → 22, owner earnings 42 → 48 (adds ~$6M for the two deals [Inference: about 1/15 of the price; their profit is not given]).
+
+Result: buy price $30.43 → $34.67 (intrinsic $56.54 → $64.51; return at today's price 7.4% → 10.0%).

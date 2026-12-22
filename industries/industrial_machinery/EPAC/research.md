@@ -54,3 +54,9 @@ Buy price $19.51.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~12) is removed: owner earnings 99 → 111.
 
 Result: buy price $19.51 → $21.98 (intrinsic $30.44 → $34.24; return at today's price 6.2% → 8.9%).
+
+## Filing check by the large industrials/materials/energy/utilities lane (2026-12-22, Duet)
+
+[Fact] FY2026 results (8-K Ex. 99.1, year to Aug 31, 2026): net earnings $89.7M, diluted EPS $1.72 on 52.2M shares (Q4 51.5M); cash $174.7M, debt $10.0M + $172.3M. [Fact] Company release: SFE Group (fabrication and welding tools) bought for ~$472M (10.6x TTM adjusted EBITDA of ~$44M on ~$170M sales), closed Oct 28, 2026, paid with cash and the credit line; FY2027 guide adjusted EBITDA $195-205M, adjusted EPS $2.00-2.15. Changes: debt 172 → 644 (adds the $472M as borrowed; cash kept), owner earnings 111 → 141 (adds ~$30M for SFE [Inference: $44M EBITDA less ~$4M capex and ~$10M tax]). Leases not in the release: TODO.
+
+Result: buy price $21.98 → $19.13 (intrinsic $34.24 → $34.70; return at today's price 8.9% → 9.2%).

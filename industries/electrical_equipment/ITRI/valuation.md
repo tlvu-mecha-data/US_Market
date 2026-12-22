@@ -41,12 +41,12 @@ Normalized owner earnings: **270.0** (manual override).
 | Price (2026-12-19) | $100.95 |
 | Diluted shares (m) | 44.4 |
 | Market cap | 4,482 |
-| + Debt and leases | 1,577 |
+| + Debt and leases | 1,618 |
 | − Excess cash | 790 |
 | + Minority interest | 21 |
 | − Non-operating assets | 0 |
-| **EV** | **5,290** |
-| **EV/OE** | **19.6x** (OE yield 5.1%) |
+| **EV** | **5,331** |
+| **EV/OE** | **19.7x** (OE yield 5.1%) |
 
 ## Assumptions
 
@@ -59,19 +59,19 @@ Normalized owner earnings: **270.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $82.30 |
-| After 30% margin of safety | $57.61 |
-| Highest price for 20% a year | $47.25 |
-| **Buy price** | **$47.25** |
-| Price now | $100.95: price is 113.7% above the buy price |
-| Expected return at today's price | 4.9% |
+| Intrinsic value per share | $81.38 |
+| After 30% margin of safety | $56.96 |
+| Highest price for 20% a year | $46.32 |
+| **Buy price** | **$46.32** |
+| Price now | $100.95: price is 117.9% above the buy price |
+| Expected return at today's price | 4.7% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 9x | 12x | 15x | 18x | 21x |
 |---|---|---|---|---|---|
-| 1% | $21.72 | $29.43 | $37.13 | $44.84 | $52.55 |
-| 3% | $25.01 | $33.51 | $42.01 | $50.51 | $59.01 |
-| 5% | $28.53 | $37.89 | $47.25 | $56.61 | $65.96 |
-| 7% | $32.31 | $42.59 | $52.87 | $63.16 | $73.44 |
-| 9% | $36.34 | $47.62 | $58.90 | $70.18 | $81.46 |
+| 1% | $20.80 | $28.51 | $36.21 | $43.92 | $51.62 |
+| 3% | $24.09 | $32.59 | $41.09 | $49.59 | $58.08 |
+| 5% | $27.61 | $36.97 | $46.32 | $55.68 | $65.04 |
+| 7% | $31.38 | $41.67 | $51.95 | $62.23 | $72.51 |
+| 9% | $35.42 | $46.70 | $57.98 | $69.26 | $80.54 |

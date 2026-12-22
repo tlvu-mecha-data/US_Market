@@ -26,7 +26,7 @@ market:
 balance_sheet:
   short_term_debt: 48
   long_term_debt: 2771
-  lease_liabilities: 0
+  lease_liabilities: 238
   cash: 203
   short_term_investments: 0
   operating_cash_needed: 100

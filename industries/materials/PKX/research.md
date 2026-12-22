@@ -61,3 +61,9 @@ See valuation.md (P/B–ROE: a business earning below its cost of capital is wor
 ## 6. Verdict
 
 **Watch, buy price $17.51 vs $51.66.** Cheap on book, not on earnings.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] 3Q26 results (6-K, provisional): 9M26 net profit to owners KRW 1.39T (Q3 KRW 0.24T), operating profit KRW 2.47T; equity to owners KRW 56.16T; 79.24M shares. A full year at this pace is ~KRW 1.85T, a 3.3% return on equity. [Inference] At ~KRW 1,400 per US$ and 4 ADRs per share, that is ~$4.2 per ADR and book ~$127 per ADR (we use Webull's $129.96). Changes: normal EPS $4.5 → $4.2, sustainable ROE 4% → 3.5%.
+
+Result: buy price $17.51 → $14.79 (intrinsic $29.19 → $24.65; return at today's price 8.4% → 7.3%).

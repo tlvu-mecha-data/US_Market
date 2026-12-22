@@ -56,3 +56,9 @@ EV/owner earnings: OE ~$480M; growth 6%; exit 13x; buy price = lower of intrinsi
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~40) is removed: owner earnings 480 → 520.
 
 Result: buy price $71.25 → $84.68 (intrinsic $188.41 → $211.61; return at today's price 6.6% → 8.5%).
+
+## Filing check by the large industrials/materials/energy/utilities lane (2026-12-22, Duet)
+
+[Fact] Q3 FY2027 results (8-K Ex. 99.1, quarter to Oct 31, 2026): net income $96.2M, diluted EPS $3.19 on 30.21M shares; cash $202.8M; debt $47.6M + $2,771.1M (match); operating leases $45.4M current + $192.5M long-term = $238M, not counted before; FY2027 guide revenue $7.66-7.73B. Change: leases 0 → 238.
+
+Result: buy price $84.68 → $76.80 (intrinsic $211.61 → $203.72; return at today's price 8.5% → 7.8%).

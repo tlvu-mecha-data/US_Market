@@ -52,3 +52,9 @@ results (Feb 2027).
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~40) is removed: owner earnings 780 → 820.
 
 Result: buy price $12.31 → $13.63 (intrinsic $29.70 → $31.90; return at today's price 9.1% → 10.4%).
+
+## Filing check by the large industrials/materials/energy/utilities lane (2026-12-22, Duet)
+
+Checked by this lane, which does not change the mid/small lane's stock pay fix: the FY2026 results (8-K Ex. 99.1) show cash $521M, debt $53M + $3,478M, non-controlling interests $92M and 245M diluted shares, all as in our file. Leases are not in the release: TODO. No change.
+
+Result: buy price $13.63 → $13.63 (intrinsic $31.90 → $31.90; return at today's price 10.4% → 10.4%).

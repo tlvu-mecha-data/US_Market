@@ -10624,3 +10624,33 @@ Checked owner earnings, debt, cash and share counts against the latest filings (
 GNTX: stock pay was subtracted again from GAAP EBIT; owner earnings $400M -> $422M, buy $18.09 -> $18.98 (~19%/yr at $19.60). MHO: interest earned on $621M cash was inside the net margin used; owner earnings $360M -> $345M, buy $101.04 -> $96.61 (~16%/yr at $112.44).
 ## 2026-12-22 — CARG — annual-report check (Duet)
 - Checked against the FY2025 annual results (Feb 19, 2026; same figures as the 10-K): revenue $907.0M from continuing operations, operating profit $244.4M after ~$49M stock pay, net income $196.7M from continuing operations (CarOffer wound down, $40.8M loss in discontinued operations), operating cash flow $295.3M, capex and capitalised software $29.3M; cash $190.5M, no debt; diluted shares 100.4M for FY2025 and 96.8M in Q4, ~90M after 2026 buybacks (90.1M used). Unlevered check: $244M x 0.78 = ~$191M vs $188M used. Buy price $24.91 held.
+
+## 2026-12-22 — PBR — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against Petrobras' 3Q26 results: gross debt incl. leases US$70.0B and net debt match. Buy price $7.92 → $7.92.
+
+## 2026-12-22 — PKX — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the 3Q26 6-K: profit pace ~3.3% on equity, so normal EPS cut to $4.2 per ADR. Buy price $17.51 → $14.79.
+
+## 2026-12-22 — AMTM — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Large lane check after the mid/small lane's fix: figures match. Buy price $13.63 → $13.63.
+
+## 2026-12-22 — EPAC — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against FY2026 results and the SFE deal release: $472M deal on debt, ~$30M of SFE owner earnings added. Buy price $21.98 → $19.13.
+
+## 2026-12-22 — DY — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 FY2027 results (8-K): $238M of leases added. Buy price $84.68 → $76.80.
+
+## 2026-12-22 — KAI — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): figures match. Buy price $155.15 → $155.15.
+
+## 2026-12-22 — LMB — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): debt $154M after two deals (~$96M); ~$6M of their profit added (estimate). Buy price $30.43 → $34.67.
+
+## 2026-12-22 — ITRI — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): $41M of leases added. Buy price $47.25 → $46.32.
+
+## 2026-12-22 — BAH — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q2 FY2027 results (8-K): $298M of leases added. Buy price $38.63 → $36.15.
+
+## 2026-12-22 — EFOR — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results: figures match. Buy price $18.19 → $18.19.

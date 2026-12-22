@@ -56,3 +56,9 @@ Q3 FY2027 results (late Jan 2027).
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~90) is removed: owner earnings 800 → 890.
 
 Result: buy price $31.21 → $38.63 (intrinsic $63.30 → $74.33; return at today's price 1.0% → 3.4%).
+
+## Filing check by the large industrials/materials/energy/utilities lane (2026-12-22, Duet)
+
+[Fact] Q2 FY2027 results (8-K Ex. 99.1, quarter to Sep 30, 2026): six-month net income $379M, diluted EPS $3.13 (adjusted $3.57) on 119.9M shares; cash $334M; debt $19M + $4,391M (match); operating leases $46M + $252M = $298M, not counted before; FY2027 guide adjusted EPS $6.50-6.70, free cash flow $850-925M. Change: leases 0 → 298.
+
+Result: buy price $38.63 → $36.15 (intrinsic $74.33 → $71.85; return at today's price 3.4% → 3.0%).

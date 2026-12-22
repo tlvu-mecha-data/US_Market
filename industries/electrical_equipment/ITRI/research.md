@@ -54,3 +54,9 @@ results (Feb 2027).
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~35) is removed: owner earnings 235 → 270.
 
 Result: buy price $38.76 → $47.25 (intrinsic $69.27 → $82.30; return at today's price 1.7% → 4.9%).
+
+## Filing check by the large industrials/materials/energy/utilities lane (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): nine-month net income to Itron $178.1M, diluted EPS $3.97 on 44.83M shares (Q3 44.41M); cash $840.3M; debt $1,577.0M (convertible notes); operating leases $40.9M long-term; partners' share $20.6M; $514.9M spent on acquisitions (Urbint, Locusview) in 2026; 2026 guide non-GAAP EPS $6.72-6.82. Change: leases 0 → 41.
+
+Result: buy price $47.25 → $46.32 (intrinsic $82.30 → $81.38; return at today's price 4.9% → 4.7%).
