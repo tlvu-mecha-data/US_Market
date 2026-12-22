@@ -52,3 +52,7 @@ See valuation.md. EV ~$4.1B (market value ~$7.24B − ~$2.72B excess cash − ~$
 **Watch.** A dominant, very profitable platform at a China-discount price, but not yet at a buy price. Main risk: China's hiring slump or new rules for online platforms.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 20-F): revenue RMB8.27B, GAAP operating profit RMB2.46B after RMB0.91B stock pay, net income RMB2.69B, operating cash flow RMB4.55B; cash, short-term investments and deposits RMB19.9B plus RMB0.78B long-term deposits and RMB1.90B long-term investments, no borrowings; diluted shares 927M (463M ADS) vs 460M used. Owner earnings use TTM operating profit RMB3.02B x 0.82, interest left out. Buy price $12.22 held.

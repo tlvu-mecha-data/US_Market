@@ -1,2 +1,3 @@
 # BZ reading log
 - 2026-12-22: Webull annual statements FY2021-2025, quarters Q4 2025-Q3 2026 and the Q3 2026 balance sheet, in Chinese yuan; converted at ~7.1 yuan per US dollar [Assumption]; snapshot $15.38. Buy $12.22, ~14.8%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (same figures as the 20-F): revenue RMB8.27B, GAAP operating profit RMB2.46B after RMB0.91B stock pay, net income RMB2.69B, operating cash flow RMB4.55B; cash, short-term investments and deposits RMB19.9B plus RMB0.78B long-term deposits and RMB1.90B long-term investments, no borrowings; diluted shares 927M (463M ADS) vs 460M used. Owner earnings use TTM operating profit RMB3.02B x 0.82, interest left out. Buy price $12.22 held.
