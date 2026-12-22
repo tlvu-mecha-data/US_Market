@@ -2870,3 +2870,9 @@ Format:
 ## 2026-12-22 — PLTR — Watch, buy price $42.05
 - Biggest risk: Price assumes years of very fast growth
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — MKL (Markel Group) — Watch, buy price $1,208.67 (Duet)
+- Price $1,838.85 (Webull close 2026-12-19), book $1,510.84/share, P/B 1.22x. Expected ~10.5%/yr at today's price.
+- Sustainable ROE 11% (10-yr ~10% on start-of-year book, lumpy from stock gains); book +10.4%/yr 2016-25, no dividend.
+- 20c test: passes just per share 2020-25 (~20c), ~16c over 10 years. Main risk: stock-market swings and casualty reserves.
+- Numbers: Webull copy of 10-K figures (SEC EDGAR blocked here). Write-up: industries/insurance/MKL/.

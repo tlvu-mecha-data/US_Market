@@ -1,0 +1,89 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MKL
+name: Markel Group Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $140.76; 9-yr ROE on start-of-year book ~10% (worst -2.2% in 2022), very lumpy because equity gains run through profit. Book value per share +10.4%/yr 2016-25, no dividend.
+market:
+  price: 1838.85
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 12.3
+history:
+- year: 2016
+  revenue: null
+  net_income: 31.27
+  dividends: 0
+  buybacks_net: null
+  equity_end: 606.3
+- year: 2017
+  revenue: null
+  net_income: 25.81
+  dividends: 0
+  buybacks_net: null
+  equity_end: 683.58
+- year: 2018
+  revenue: null
+  net_income: -9.55
+  dividends: 0
+  buybacks_net: null
+  equity_end: 653.86
+- year: 2019
+  revenue: null
+  net_income: 129.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 802.58
+- year: 2020
+  revenue: null
+  net_income: 55.63
+  dividends: 0
+  buybacks_net: null
+  equity_end: 928.67
+- year: 2021
+  revenue: null
+  net_income: 176.38
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1079.62
+- year: 2022
+  revenue: null
+  net_income: -23.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 979.74
+- year: 2023
+  revenue: null
+  net_income: 146.98
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1141.02
+- year: 2024
+  revenue: null
+  net_income: 199.32
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1322.59
+- year: 2025
+  revenue: null
+  net_income: 169.22
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1477.18
+financial:
+  bvps: 1510.84
+  sustainable_roe: 0.11
+  retention: 0.9
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

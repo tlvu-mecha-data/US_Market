@@ -79,6 +79,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SDHC](../industries/homebuilders/SDHC/research.md) | homebuilders | neutral | $6.88 | 2026-12-21 | $11.11 | **$4.56** | 50.9% above | 11.5% | — | -23.4% | EV/OE 10.0x | 2026-12-22 |
 |  | [LAUR](../industries/business_services/LAUR/research.md) | business_services | neutral | $34.17 | 2026-12-21 | $39.34 | **$22.51** | 51.8% above | 9.3% | 17.8% | — | EV/OE 15.0x | 2026-12-22 |
 |  | [CI](../industries/healthcare_services/CI/research.md) | healthcare_services | neutral | $253.76 | 2026-12-17 | $374.49 | **$166.95** | 52.0% above | 12.8% | 11.7% | — | EV/OE 12.0x | 2026-12-18 |
+|  | [MKL](../industries/insurance/MKL/research.md) | insurance | neutral | $1,838.85 | 2026-12-19 | $1,726.67 | **$1,208.67** | 52.1% above | 10.5% | 12.4% | 20.5% | P/B 1.22x | 2026-12-22 |
 |  | [LDOS](../industries/it_services/LDOS/research.md) | it_services | neutral | $134.74 | 2026-12-17 | $159.90 | **$87.62** | 53.8% above | 11.6% | 20.6% | 72.2% | EV/OE 14.4x | 2026-12-18 |
 |  | [NKE](../industries/apparel_luxury/NKE/research.md) | apparel_luxury | neutral | $31.75 | 2026-12-18 | $34.36 | **$20.61** | 54.0% above | 14.3% | 33.4% | — | EV/OE 14.4x | 2026-12-21 |
 |  | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $48.08 | 2026-12-21 | $72.34 | **$31.08** | 54.7% above | 13.0% | 9.2% | 64.8% | EV/OE 11.5x | 2026-12-21 |
