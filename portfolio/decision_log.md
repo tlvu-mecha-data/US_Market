@@ -3075,3 +3075,12 @@ Format:
 - US delivery leader, revenue $2.9B (2020) → $17.1B TTM, profitable only since 2024; stock pay heavy, shares 319M → 440M; Deliveroo
   (~$3.8B, 2025) partly debt-funded; gig-worker regulation risk. 20c test n/a (accumulated deficit).
 - Review on: Q4 2026 results (Feb 2027). Research: `industries/internet_platforms/DASH/`.
+## 2026-12-22 — MO (Altria) — Watch at $29.94 (Duet)
+
+- Decision: Watch. Buy price $29.94 (intrinsic $49.90 less 40%; 20%-a-year price $37.81). Price $75.80 (2026-12-21); ~3.8%/yr expected.
+- Why: Marlboro cash machine paying out ~100% (5.9% yield), adjusted EPS +5% a year from price and buybacks; but cigarette volume
+  ~-5% a year, negative equity, failed bets (JUUL, Cronos, NJOY ACE blocked). ROE and 20c not measurable (pays out more than it earns).
+- Method: unlevered OE ~$9.8B (ex ABI income; ABI/Cronos stakes $9.3B as non-operating); EV $139B = 14.2x; growth +1% then -1%,
+  exit 11x, MOS 40%. Webull FY2018-25, Q3 2026 8-K Ex. 99.1.
+- Review on: Q4 2026 results and 2027 guide (late Jan 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
