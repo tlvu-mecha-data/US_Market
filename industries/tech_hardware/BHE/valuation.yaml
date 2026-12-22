@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BHE"
+name: "Benchmark Electronics, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # contract manufacturer for chip-equipment makers, medical, aerospace/defense and industrial customers;
+                           # ~3-4% operating margin; revenue flat for four years, rising again in 2026
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Same method as JBL, CLS, FLEX and SANM (contract manufacturing, high risk). 2025 net income cut by a high tax charge. Pays $0.68 a year."
+
+market:
+  price: 59.40             # Webull 2026-12-22 (52-week range $42.38-$100.21)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 36.4   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3.75
+  long_term_debt: 154.1
+  lease_liabilities: 0
+  cash: 290.7
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2255.3, net_income: 35.8, dividends: 24, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2886.3, net_income: 68.2, dividends: 24, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2839.0, net_income: 68.9, dividends: 24, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2656.1, net_income: 61.1, dividends: 25, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2659.1, net_income: 24.9, dividends: 25, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 82  # UNLEVERED. TTM GAAP operating profit ~$103M (3.5% of ~$2.95B) + ~$9M one-offs + ~$5M amortization
+                                 # = ~$117M x (1 - 25% tax) = ~$88M; trimmed to ~$82M for capex above depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05               # [Inference] chip-equipment and defense customers recovering; Q3 2026 revenue ~22% above the 2025 quarterly average
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # dividend plus some buybacks
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

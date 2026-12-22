@@ -7245,3 +7245,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — TIMB — Watch $16.09 vs $19.22 (~15%/yr); passes 20c (39c)
 - Biggest risk: BRL, controlling owner
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — BHE (Benchmark Electronics) — Watch, buy price $16.08 (Duet)
+- Price $59.40 (Webull 2026-12-22). Owner earnings ~$82M; EV ~$2.0B (~25x); thin margins. Expected ~-9%/yr.
+- Main risk: chip-equipment customers cutting orders in the next downturn.
+- Write-up: industries/tech_hardware/BHE/.
