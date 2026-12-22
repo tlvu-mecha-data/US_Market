@@ -9120,3 +9120,6 @@ AIN (Albany International, paper-machine fabrics and aerospace composites). Buy 
 - Price $44.59 (Webull 2026-12-22). Cannabis landlord, ~9x owner earnings but shrinking. Expected ~5%/yr.
 - Main risk: more cannabis tenants failing and buildings that sit empty.
 - Write-up: industries/real_estate/IIPR/.
+
+## 2026-12-22 — GEL — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Genesis Energy LP (offshore Gulf of Mexico oil pipelines, marine barges and tankers; sold its soda ash business in 2025). Too hard: net income to common units 2020-25 was -$491M, -$240M, -$5M, +$27M, -$152M, -$513M (Webull, after ~$75-91M a year of preferred distributions); 2025 includes a ~$424M loss on the soda ash sale. Debt $3.53B (Sep 2026); common equity -$368M. Distribution $0.675 a unit (2025). Price $12.19 (Dec 21 close), ~$1.5B.
