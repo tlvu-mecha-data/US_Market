@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "OKTA"
+name: "Okta, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year ends Jan 31), quarterly Q4 FY2026-Q3 FY2027, Q3 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2022-26 -$5.73, -5.16, -2.17, 0.16, 1.37; TTM $2.17. TTM revenue 3,165 (+~11%), TTM operating profit 312 (Q3 FY2027: 103), interest income ~84. FY2026: operating cash 884, capex 21, repaid 510 of convertibles. Q3 FY2027: cash and investments 2,251, no debt, goodwill 5,578, equity 7,074, 175.3m shares (181m diluted)."
+
+market:
+  price: 224.23
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 181
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 536
+  short_term_investments: 1715
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 1858, net_income: -815, dividends: 0, buybacks_net: -48, equity_end: 5354, d_and_a: 114, capex: 23, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2263, net_income: -355, dividends: 0, buybacks_net: -54, equity_end: 5813, d_and_a: 84, capex: 24, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2617, net_income: 28, dividends: 0, buybacks_net: -69, equity_end: 6352, d_and_a: 88, capex: 20, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 2919, net_income: 235, dividends: 0, buybacks_net: 20, equity_end: 6906, d_and_a: 96, capex: 21, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

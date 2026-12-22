@@ -154,6 +154,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NFG](../industries/utilities/NFG/research.md) | utilities | tailwind | $68.63 | 2026-12-19 | $70.31 | **$43.49** | 57.8% above | 8.8% | 19.4% | 30.2% | P/B 1.64x | 2026-12-22 |
 |  | [TM](../industries/autos/TM/research.md) | autos | headwind | $217.56 | 2026-12-21 | $278.91 | **$137.61** | 58.1% above | 8.1% | 12.7% | 14.4% | EV/OE 11.1x | 2026-12-21 |
 |  | [PFG](../industries/insurance/PFG/research.md) | insurance | neutral | $96.58 | 2026-12-22 | $130.34 | **$60.90** | 58.6% above | 9.3% | 14.1% | -3.1% | EV/OE 12.6x | 2026-12-22 |
+|  | [UBSI](../industries/banks/UBSI/research.md) | banks | neutral | $40.96 | 2026-12-19 | $34.41 | **$25.80** | 58.7% above | 8.5% | 8.3% | 13.6% | P/B 1.02x | 2026-12-22 |
 |  | [BJ](../industries/retail/BJ/research.md) | retail | neutral | $93.54 | 2026-12-21 | $94.40 | **$58.80** | 59.1% above | 9.2% | 66.2% | 9.4% | EV/OE 18.4x | 2026-12-22 |
 |  | [GM](../industries/autos/GM/research.md) | autos | headwind | $91.43 | 2026-12-21 | $124.99 | **$57.18** | 59.9% above | 7.3% | 13.5% | -19.3% | EV/OE 8.9x | 2026-12-21 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
@@ -870,6 +871,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MIR](../industries/industrial_machinery/MIR/research.md) | industrial_machinery | tailwind | $20.43 | 2026-12-19 | $5.82 | **$3.49** | 484.9% above | -6.5% | -2.4% | — | EV/OE 57.0x | 2026-12-22 |
 |  | [ICL](../industries/materials/ICL/research.md) | materials | neutral | $4.52 | 2026-12-21 | $3.92 | **$0.77** | 486.7% above | 1.3% | 18.1% | 12.5% | EV/OE 14.6x | 2026-12-21 |
 |  | [PFGC](../industries/business_services/PFGC/research.md) | business_services | neutral | $111.01 | 2026-12-21 | $69.16 | **$18.88** | 488.1% above | -0.2% | 9.1% | 23.9% | EV/OE 28.6x | 2026-12-22 |
+|  | [OKTA](../industries/software/OKTA/research.md) | software | neutral | $224.23 | 2026-12-21 | $54.09 | **$37.86** | 492.2% above | -20.6% | -0.8% | — | EV/OE 96.3x | 2026-12-22 |
 |  | [CSX](../industries/transportation/CSX/research.md) | transportation | neutral | $47.20 | 2026-12-17 | $16.18 | **$7.88** | 498.8% above | -6.0% | 28.2% | — | EV/OE 40.4x | 2026-12-18 |
 |  | [DAR](../industries/food_household/DAR/research.md) | food_household | neutral | $48.22 | 2026-12-21 | $31.50 | **$8.00** | 502.5% above | -0.1% | 13.9% | -10.7% | EV/OE 18.7x | 2026-12-22 |
 |  | [CNK](../industries/media_entertainment/CNK/research.md) | media_entertainment | neutral | $38.22 | 2026-12-22 | $17.45 | **$6.33** | 503.3% above | -3.8% | — | -10.0% | EV/OE 20.1x | 2026-12-22 |

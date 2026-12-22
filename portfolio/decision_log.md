@@ -5775,3 +5775,7 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 - Method: EV/owner earnings ~$230M unlevered; EV $2.28B = 9.9x; growth 1%, exit 9x, MOS 35%.
 - Review on: Q1 FY2027 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — OKTA — Watch, buy price $37.86
+- Biggest risk: Microsoft bundling; slowing growth
+- Write-up: see the company folder (Duet tech lane).
