@@ -1,0 +1,146 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] TTM ANI $5.92 per adjusted share x ~924M adjusted shares (Q3 ANI $1.645B / $1.78) = $5.47B; normalized $5.5B (realized carry in a middling exit market).
+ticker: KKR
+name: KKR & Co. Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached yearly CSV); Q3 2026 results coverage (Pulse 2.0, from the Oct 2026 8-K); Webull price and shares
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Valued on after-tax adjusted net income (ANI, company measure) per adjusted share; GAAP consolidates funds and Global Atlantic insurance and is noisy.
+  Corporate debt is counted as offset by KKR's own balance-sheet investments (net claims set to 0) [Inference].
+market:
+  price: 93.78
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 924
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: null
+  net_income: 488.5
+  dividends: 706.6
+  buybacks_net: 161.9
+  equity_end: null
+  d_and_a: 15.4
+  capex: 169.4
+  sbc: 261.6
+- year: 2016
+  revenue: 2040.0
+  net_income: 309.3
+  dividends: 285.4
+  buybacks_net: 296.8
+  equity_end: null
+  d_and_a: 16.0
+  capex: 62.7
+  sbc: 264.9
+- year: 2017
+  revenue: 3557.3
+  net_income: 1018.3
+  dividends: 312.0
+  buybacks_net: 0.0
+  equity_end: 7185.9
+  d_and_a: 15.3
+  capex: 97.1
+  sbc: 334.8
+- year: 2018
+  revenue: 2395.8
+  net_income: 1131.1
+  dividends: 322.3
+  buybacks_net: 173.1
+  equity_end: 8649.6
+  d_and_a: 15.0
+  capex: 102.7
+  sbc: 331.7
+- year: 2019
+  revenue: 4220.9
+  net_income: 2005.0
+  dividends: 271.5
+  buybacks_net: 72.1
+  equity_end: 10807.5
+  d_and_a: -34.5
+  capex: 194.6
+  sbc: 297.7
+- year: 2020
+  revenue: 4230.9
+  net_income: 2002.5
+  dividends: 297.3
+  buybacks_net: 246.2
+  equity_end: 13716.8
+  d_and_a: -64.2
+  capex: null
+  sbc: 326.8
+- year: 2021
+  revenue: 16226.0
+  net_income: 4732.4
+  dividends: 331.4
+  buybacks_net: 231.2
+  equity_end: 17582.2
+  d_and_a: 386.9
+  capex: null
+  sbc: 529.8
+- year: 2022
+  revenue: 5704.2
+  net_income: -521.7
+  dividends: 444.3
+  buybacks_net: 346.7
+  equity_end: 18807.8
+  d_and_a: 364.2
+  capex: null
+  sbc: 730.2
+- year: 2023
+  revenue: 14499.3
+  net_income: 3732.3
+  dividends: 563.3
+  buybacks_net: 289.8
+  equity_end: 22858.7
+  d_and_a: 68.3
+  capex: null
+  sbc: 618.5
+- year: 2024
+  revenue: 21878.7
+  net_income: 3076.2
+  dividends: 612.1
+  buybacks_net: 0.0
+  equity_end: 23651.6
+  d_and_a: -119.3
+  capex: null
+  sbc: 746.4
+- year: 2025
+  revenue: 19464.3
+  net_income: 2370.5
+  dividends: 649.9
+  buybacks_net: 3.4
+  equity_end: 30902.6
+  d_and_a: -162.5
+  capex: null
+  sbc: 722.1
+assumptions:
+  normalized_owner_earnings: 5500
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.12
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.25
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

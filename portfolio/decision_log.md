@@ -2918,3 +2918,11 @@ Format:
 - Good, steady business (op. margin ~11–13%, high return on capital) but sales flat since FY2021, comps ~+0.5% in FY2026, $37.5B debt,
   negative equity; EPS growth came from debt-funded buybacks (20c fails per share, ~14c). Bought FBM/ADG (~$10.1B) in 2025.
 - Review on: Q4 FY2026 results (late Feb 2027). Research: `industries/retail/LOW/`.
+
+## 2026-12-22 — KKR (KKR & Co.) — Watch at $77.75 (Duet)
+
+- Decision: Watch. Buy price $77.75 (20%-a-year price; intrinsic $149.70 less 40% is $89.82). Price $93.78; ~15.4%/yr expected.
+- Why: AUM $804B, fee earnings +27%, TTM ANI $5.92/share (+18%), price 15.8x ANI after a fall from $136; but performance-fee
+  cycle, Global Atlantic insurance leverage, GAAP retained test 3.8c, valuation relies on company earnings measure.
+- Method: EV/owner earnings = after-tax ANI ~$5.5B, net claims 0, growth 12%/8%, 25% paid out, exit 17x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027); buy below ~$78.
