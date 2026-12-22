@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CART"
+name: "Maplebear Inc. (Instacart)"
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "hard to understand: agreed (Oct 2026) to be bought by DoorDash for about $65 a share (at least 75% cash, the rest DoorDash stock), close expected late 2027 or 1H 2028 after antitrust review. The stock now trades on whether the deal closes, not on Instacart's own earnings. Guidance withdrawn. Reference values below are standalone."
+risk: high                 # pending DoorDash deal and antitrust review; competition from DoorDash, Uber, Amazon, Walmart; big grocers building their own delivery; stock pay ~$450M a year
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, quarters to Q3 2026, Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Nov 2026); deal terms from news reports of the Oct 2026 agreement; Webull close 2026-12-22."
+notes: "Deep dive 2026-12-22 (Duet, phase 2c). Q3 2026: GTV $10.5B (+15%), orders 91.4M (+10%), revenue $1,095M (+17%; ads $331M +23%), GAAP net income $147M, adjusted EBITDA $342M, stock pay $120M, free cash flow $307M, buybacks ~$230M. No debt. 2023 loss came from ~$2.8B of stock pay at the IPO."
+
+market:
+  price: 56.33
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 248    # Q3 2026 diluted average 247.6m; 237.1m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 830
+  short_term_investments: 105   # $97M short-term + $8M long-term marketable securities
+  operating_cash_needed: 85     # [Guess] ~2% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull. buybacks_net = minus net stock issued/retired (cash flow).
+history:
+  - {year: 2021, revenue: 1834, net_income: -73, dividends: 0, buybacks_net: , equity_end: , d_and_a: 8, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2551, net_income: 428, dividends: 0, buybacks_net: -49, equity_end: , d_and_a: 34, capex: 26, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3042, net_income: -1622, dividends: 0, buybacks_net: -546, equity_end: , d_and_a: 43, capex: 56, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3378, net_income: 457, dividends: 0, buybacks_net: 1322, equity_end: , d_and_a: 56, capex: 64, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3742, net_income: 447, dividends: 0, buybacks_net: 1378, equity_end: , d_and_a: 91, capex: 61, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 480    # UNLEVERED, STANDALONE [Inference]. TTM GAAP operating income $596M (after ~$450M stock pay)
+                                    # x (1 - 22% tax) = ~$465M; 2026 operating income ~$620M -> ~$485M. D&A ($123M TTM) ~ capex plus
+                                    # capitalized software (~$135M). Interest on cash left out (cash is taken off EV). 2022 tax benefit ignored.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.10                  # [Inference] GTV +10-15%, ads growing faster; competition caps margins
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # no dividend; buys back stock with most free cash
+  holding_years: 5
+  exit_ev_oe: 18                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

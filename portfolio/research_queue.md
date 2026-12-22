@@ -405,6 +405,8 @@ below are free for whichever worker runs out first (rule 5).
 | 90-66 | ~~JAZZ~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $84.96 vs $239.32, ~1.6%/yr; intrinsic ~$207 | 2026-12-22 |
 | 90-67 | ~~TEM~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Too hard (losses); what-if ~$78 vs $71.22 | 2026-12-22 |
 | 90-68 | ~~MDGL~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (one drug, first profitable quarter); what-if ~$681 vs $459.97; recheck after 2 more profitable quarters | 2026-12-22 |
+| 90-69 | ~~CART~~ | retail | neutral | Duet | done | Done 2026-12-22: Too hard (pending DoorDash deal at ~$65, close late 2027-1H 2028); standalone ref ~$47 vs $56.33 | 2026-12-22 |
+| 90-70 | ELAN | pharma_biotech | neutral | Duet | open | Phase 2c: US animal health over $10B not yet studied | 2026-12-22 |
 | 90a | ~~TSLA~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (price rests on robotaxi/robots/AI; car profit shrinking, capex >$25B; generous-case reference buy $31.65 (interest fix; was $46.86) vs $391.54, ~-19%/yr). Research: industries/autos/TSLA/ | 2026-12-22 |
 | 90b | ~~LOW~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.49 (intrinsic $161; price $215.68, 19.8x EV/OE ~$7.8B, ~6%/yr; $37.5B debt, negative equity, flat sales). Research: industries/retail/LOW/ | 2026-12-22 |
 | 90c | ~~SBUX~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $39.95 (intrinsic $57; price $103.44, ~33x EV/OE ~$3.75B on FY2027 guide, ~1%/yr; turnaround comps +6%, margins still low, dividend > profit). Research: industries/restaurants_leisure/SBUX/ | 2026-12-22 |

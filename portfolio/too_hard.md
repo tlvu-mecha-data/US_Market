@@ -1054,3 +1054,4 @@ by the screening code; move one here when a person has looked at it.
 | SOC | energy | 2026-12-22 | distress | Sable Offshore: restarting an offshore California oil field (Duet, Webull) | revisit not expected |
 | SYM | industrial_machinery | 2026-12-22 | thin profit, short record | Symbotic: warehouse robots, mostly for Walmart (Duet, Webull) | revisit after three profitable years |
 | VECO | industrial_machinery | 2026-12-22 | big merger | Veeco: chip and thin-film equipment (Duet, Webull) | revisit after the merger closes |
+| CART | retail | 2026-12-22 | hard to understand | Instacart: agreed Oct 2026 to be bought by DoorDash for ~$65 a share, close late 2027 or 1H 2028; price trades on the deal; standalone reference ~$47 (Webull, Q3 2026 release, Duet) | Deal dropped, then value standalone |

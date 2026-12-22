@@ -10750,3 +10750,6 @@ Veeco: chip and thin-film equipment; ~$2.2B; profit fell to EPS TTM $0.40 (P/E ~
 
 ## 2026-12-22 — MSGE — Watch at $10.82 (Duet, mid/small consumer)
 Madison Square Garden Entertainment. Owner earnings ~$110M (operating profit before one-offs ~$145M x 0.75, stock pay inside). Intrinsic $21.78, 20% price $10.82, price $79.93 (~37x). High risk: Dolan control, related-party arena deal, $571M debt. Source: Webull. Details: industries/media_entertainment/MSGE/.
+
+## 2026-12-22 — CART (Instacart): Too hard (pending DoorDash deal) (Duet)
+DoorDash agreed in Oct 2026 to buy Instacart for ~$65 a share (at least 75% cash), close expected late 2027 or 1H 2028 after antitrust review. Price $56.33 (Dec 22). Standalone reference: owner earnings ~$480M, intrinsic ~$47, buy ~$28. No debt; guidance withdrawn. Revisit if the deal is dropped.
