@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] cyclical: mid-cycle operating margin ~11% (2019 8%, 2020-21 losses/near zero, 2025 14%) on ~$4.7B sales
+# = ~520 x (1-0.22) = ~405; maintenance capex = depreciation (capex 281 in 2025 vs D&A 168 includes growth). TTM-level profit
+# would give ~600; normal year set at 500.
+ticker: ATI
+name: ATI Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x diluted shares (approximate)
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Titanium, nickel alloys and forgings for jet engines, airframes and
+  defense (formerly Allegheny Technologies); left commodity stainless steel 2020-21 [Reference]. Q3 2026 debt 1,858, cash 442,
+  minority 127.
+market:
+  price: 216.01
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 137
+balance_sheet:
+  short_term_debt: 50
+  long_term_debt: 1808
+  lease_liabilities: 0
+  cash: 442
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 127
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 4123, net_income: 258, dividends: 0, buybacks_net: 0, equity_end: 2429, d_and_a: 150, capex: 160, sbc: 0}
+- {year: 2020, revenue: 2982, net_income: -1573, dividends: 0, buybacks_net: 0, equity_end: 520, d_and_a: 143, capex: 137, sbc: 0}
+- {year: 2021, revenue: 2800, net_income: 185, dividends: 0, buybacks_net: 0, equity_end: 823, d_and_a: 144, capex: 153, sbc: 0}
+- {year: 2022, revenue: 3836, net_income: 324, dividends: 0, buybacks_net: 140, equity_end: 1233, d_and_a: 143, capex: 131, sbc: 0}
+- {year: 2023, revenue: 4174, net_income: 411, dividends: 0, buybacks_net: 85, equity_end: 1623, d_and_a: 146, capex: 201, sbc: 0}
+- {year: 2024, revenue: 4362, net_income: 368, dividends: 0, buybacks_net: 260, equity_end: 1919, d_and_a: 152, capex: 239, sbc: 0}
+- {year: 2025, revenue: 4587, net_income: 404, dividends: 0, buybacks_net: 470, equity_end: 1882, d_and_a: 168, capex: 281, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 500
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

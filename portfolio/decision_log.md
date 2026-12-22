@@ -3383,3 +3383,11 @@ Format:
 - NA automotive margins falling (EBITDA 7.6%), ~$1.0B of charges in 2025 (GAAP EPS $0.47), debt $3.5B → $5.1B in 2026, FCF guide only
   $550–700M. 20c fails (~7c per share). Splits into GPC (auto) and Motion (industrial) in Q1 2027: restudy both after.
 - Research: `industries/business_services/GPC/`.
+## 2026-12-22 — ATI (ATI Inc.) — Watch at $26.73 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $26.73 (20%-a-year price; intrinsic $55.73 mid-cycle). Price $216.01 (2026-12-19); strongly negative
+  expected return.
+- Why: titanium and nickel alloys for aerospace at a boom (op. profit $641M 2025, TTM EPS $4.01) after a $1.57B loss in 2020;
+  cyclical; ~62x mid-cycle owner earnings.
+- Method: EV/owner earnings ~$500M mid-cycle; EV $31.2B = 62x; growth 7%, exit 15x, MOS 40% (high risk). Webull FY2019-25.
+- Review on: FY2026 results (Feb 2027).

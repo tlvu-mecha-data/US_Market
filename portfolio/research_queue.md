@@ -628,8 +628,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-007 | ~~APG~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.87 (price $45.96, ~0%/yr) | 2026-12-22 |
 | IMS-008 | ~~ITT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $76.22 (price $229.67, ~0%/yr) | 2026-12-22 |
 | IMS-009 | ~~RBC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $181.79 (price $529.38, negative return) | 2026-12-22 |
-| IMS-010 | ATI | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ATI INC, public float $12.0B | 2026-12-22 |
-| IMS-011 | AR | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: ANTERO RESOURCES Corp, public float $11.7B | 2026-12-22 |
+| IMS-010 | ~~ATI~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $26.73 (price $216.01, peak-cycle profit) | 2026-12-22 |
+| IMS-011 | AR | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: ANTERO RESOURCES Corp, public float $11.7B | 2026-12-22 |
 | IMS-012 | RGLD | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: ROYAL GOLD INC, public float $11.7B | 2026-12-22 |
 | IMS-013 | NVT | electrical_equipment | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: nVent Electric plc, public float $11.7B | 2026-12-22 |
 | IMS-014 | BAH | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Booz Allen Hamilton Holding Corp, public float $11.5B | 2026-12-22 |
