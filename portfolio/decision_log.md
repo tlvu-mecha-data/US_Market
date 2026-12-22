@@ -4385,3 +4385,7 @@ Format:
 - Why: prime luxury hotels and low debt; but hotel profits follow the economy, heavy renovation capex, Q3 2026 profit fell.
 - Method: EV/owner earnings ~$1.25B before interest (70% of D&A as maintenance), growth 3%, exit 13x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — CSGP — Too hard (reference $22.00)
+- Biggest risk: Homes.com spending continues
+- Write-up: see the company folder (Duet tech lane).
