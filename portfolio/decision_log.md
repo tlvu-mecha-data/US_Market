@@ -5443,3 +5443,6 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
 ## 2026-12-22 — HR (Healthcare Realty Trust) — Rejected (Duet)
 - Price $20.21 (Webull close 2026-12-19). Cash flow per share down from $1.77 (2020) to $1.30 (2025); book down on write-downs after the 2022 HTA merger; dividend cut 2025.
 - Even on generous owner earnings (~$560m before interest, EV/OE ~20x) the expected return is ~1%/yr (paper buy price $2.68). Write-up: industries/real_estate/HR/.
+## 2026-12-22 — CRWV — Too hard, no positive buy price
+- Biggest risk: Debt refinancing; GPU obsolescence; few customers
+- Write-up: see the company folder (Duet tech lane).
