@@ -698,8 +698,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T102 | ~~TLK~~ | telecom_cable | see industry | Duet | done | Indonesia's state telecom; profit falling |  |
 | T103 | ~~GSAT~~ | telecom_cable | see industry | Duet | done | Satellite operator tied to Apple; losses |  |
 | T104 | ~~PCOR~~ | software | see industry | Duet | done | Construction software; losses, stock pay |  |
-| T105 | GRAB | internet_platforms | see industry | Duet | in progress | Grab Holdings (~$10.9B) |  |
-| T106 | TIMB | telecom_cable | see industry | Duet | to do | TIM S.A. Brazil (~$9.1B) |  |
+| T105 | ~~GRAB~~ | internet_platforms | see industry | Duet | done | SE Asia super app; just profitable |  |
+| T106 | TIMB | telecom_cable | see industry | Duet | in progress | TIM S.A. Brazil (~$9.1B) |  |
 | T107 | GTLB | software | see industry | Duet | to do | GitLab (~$9.0B) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GRAB"
+name: "Grab Holdings Limited"
+industry: "internet_platforms"
+type: operating
+status: too_hard
+too_hard_reason: "Only just profitable: operating income turned positive in 2025 ($65M) after $1.4-1.9B losses in 2021-22; most 2025-26 net income is interest and other non-operating income on its cash; ride-hailing, delivery and lending across eight Southeast Asian countries with fierce competition; long-run margins cannot be estimated in a reasonable range"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual and quarterly statements 2021-Q3 2026 and Q3 2026 balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) 2021-25: 675, 1,433, 2,359, 2,797, 3,370; 2026 quarters 955, 997, 1,112. Operating income -1,908, -1,373, -519, -168, 65; 2026 quarters 22, 19, 96. Net income 2025 268 (non-operating income 173). 2025 operating cash 79 (loan book growth -520 working capital), new debt 1,381, buybacks 274. Sep 2026: cash and short investments 5,658, long-term investments 1,850, loans and receivables ~1,956 current plus 1,055 long-term, debt 2,070, minority 503, equity 7,255; ~4.04bn shares (4.39bn diluted). 52-week range $2.64-5.36."
+
+market:
+  price: 2.69
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 4392
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026); long-term investments counted at half; $1B of cash treated as needed for payments and deposits"
+  short_term_debt: 1618
+  long_term_debt: 452
+  lease_liabilities: 0
+  cash: 2848
+  short_term_investments: 2810
+  operating_cash_needed: 1000
+  minority_interest: 503
+  non_operating_assets: 925
+
+history:
+  - {year: 2021, revenue: 675, net_income: -3449, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1433, net_income: -1683, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2359, net_income: -434, dividends: 0, buybacks_net: -10, equity_end: , d_and_a: 145, capex: 92, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2797, net_income: -105, dividends: 0, buybacks_net: 226, equity_end: , d_and_a: 147, capex: 113, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3370, net_income: 268, dividends: 0, buybacks_net: 274, equity_end: , d_and_a: 177, capex: 123, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 350
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

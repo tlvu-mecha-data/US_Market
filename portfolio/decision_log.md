@@ -7208,3 +7208,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Write-up: see the company folder (Duet mid/small cap lane).
 ## 2026-12-22 — QGEN (QIAGEN) — Watch at $16.94 (Duet foreign lane)
 - Price $48.59; ~22.5x owner earnings ~$480m; profit flat since 2021; fails 20c. ~-1%/yr.
+
+## 2026-12-22 — GRAB — Too hard (ref buy $1.86 vs $2.69)
+- Biggest risk: competition, lending, FX
+- Write-up: see the company folder (Duet tech lane).
