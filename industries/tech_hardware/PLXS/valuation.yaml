@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PLXS"
+name: "Plexus Corp."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # contract manufacturer (EMS) for medical, industrial, aerospace/defense and chip-equipment makers;
+                           # thin margins; customers can move work; cycles in chip equipment
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (Sep/Oct year-end) (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2026 revenue +23%, but cash from operations only $62M (inventory and receivables up ~$770M). Owner earnings set near the 5-year average margin, not the FY2026 high."
+
+market:
+  price: 192.22            # Webull intraday 2026-12-22 (down 3.5% on the day)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 27.3   # diluted average FY2026
+
+balance_sheet:
+  period: "FY2026 (3 Oct 2026)"
+  short_term_debt: 179.5
+  long_term_debt: 51.0
+  lease_liabilities: 30.3
+  cash: 281.2
+  short_term_investments: 0
+  operating_cash_needed: 120
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 3811.4, net_income: 138.2, dividends: 0, buybacks_net: 49.9, equity_end: 1095.7, d_and_a: 62.7, capex: 101.6, sbc: , interest_expense: 15.3, other_adjustments: 0}
+  - {year: 2023, revenue: 4210.3, net_income: 139.1, dividends: 0, buybacks_net: 40.9, equity_end: 1214.4, d_and_a: 69.8, capex: 104.0, sbc: , interest_expense: 30.2, other_adjustments: 0}
+  - {year: 2024, revenue: 3960.8, net_income: 111.8, dividends: 0, buybacks_net: 55.5, equity_end: 1324.8, d_and_a: 77.8, capex: 95.2, sbc: , interest_expense: 25.0, other_adjustments: 0}
+  - {year: 2025, revenue: 4033.0, net_income: 172.9, dividends: 0, buybacks_net: 65.3, equity_end: 1454.6, d_and_a: 77.8, capex: 95.3, sbc: , interest_expense: 7.7, other_adjustments: 0}
+  - {year: 2026, revenue: 4965.0, net_income: 202.5, dividends: 0, buybacks_net: 85.4, equity_end: 1573.1, d_and_a: 77.0, capex: 90.7, sbc: , interest_expense: 11.0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 195 # UNLEVERED. FY2026 operating profit $264M (5.3% margin) vs ~4.7% average; ~$245M normalized x (1 - 18% tax)
+                                 # = ~$200M; capex above depreciation (~$15M); working capital needs grow with sales [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.07               # [Inference] revenue +8%/yr FY2021-26; FY2026 +23% (chip equipment and aerospace ramps)
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.4              # buybacks; most cash goes to inventory and plants
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
