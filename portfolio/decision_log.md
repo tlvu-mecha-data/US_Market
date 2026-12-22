@@ -9417,3 +9417,9 @@ WEST (Westrock Coffee Company). Too hard: Losses every year since listing; 06M d
 - Revisit: no revisit planned; minority holders have little say.
 ## 2026-12-22 — DNUT — Too hard (Duet, loss-making staples pass)
 DNUT (Krispy Kreme, Inc.). Too hard: Net losses in 4 of 5 years; operating loss in 2026; 68M debt; 37M charges in 2025. Not valued. Source: Webull. Details: industries/food_household/DNUT/.
+
+## 2026-12-22 — WERN — Watch, buy price $2.60 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+WERN (Werner Enterprises, truckload carrier). Buy $2.60 vs $26.20 (Dec 21 close), expected ~-1.5%/yr. EV ~$2.4B on ~$147M mid-cycle unlevered owner earnings (~16x). Net income $261M (2021) to -$14M (2025) in the freight slump; debt ~$0.85B; fails the retained earnings test. Lean pass on Webull only. Medium risk, MOS 30%.
+
+## 2026-12-22 — RES — Watch, buy price $2.38 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+RES (RPC Inc., US oilfield services). Buy $2.38 vs $5.27 (Dec 21 close), expected ~-2.4%/yr. EV ~$1.0B on ~$80M mid-cycle unlevered owner earnings (~13x). No debt, $0.18B cash; net income $218M (2022) to $32M (2025); family controls ~70%. Lean pass on Webull only. High risk, MOS 35%.

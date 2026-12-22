@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Truckload carrier: value on owner earnings normalized over the freight cycle.
+ticker: "WERN"
+name: "Werner Enterprises, Inc."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # truckload freight cycle (three-year slump since 2023); used-truck prices; debt rose to ~$0.85B; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). One-way and dedicated truckload plus logistics brokerage. Net income $169-261M (2020-22) -> $112M (2023) -> $34M (2024) -> -$14M (2025) in the freight slump. Capex net of truck sales ~$170-440M a year; D&A ~$285M. Shares 69M (2020) -> 60M after buybacks. Debt $847M, cash $39M (Sep 2026). Founding Werner family still large holders [Reference]."
+
+market:
+  price: 26.20
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 60.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 25
+  long_term_debt: 803
+  lease_liabilities: 20
+  cash: 39
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 2372, net_income: 169, dividends: 25, buybacks_net: 57, equity_end: , d_and_a: 263, capex: 263, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2021, revenue: 2734, net_income: 259, dividends: 29, buybacks_net: 104, equity_end: , d_and_a: 268, capex: 397, sbc: , interest_expense: -37, other_adjustments: 2}
+  - {year: 2022, revenue: 3290, net_income: 241, dividends: 32, buybacks_net: 110, equity_end: , d_and_a: 280, capex: 514, sbc: , interest_expense: -2, other_adjustments: 0}
+  - {year: 2023, revenue: 3283, net_income: 112, dividends: 34, buybacks_net: 0, equity_end: , d_and_a: 300, capex: 435, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2024, revenue: 3030, net_income: 34, dividends: 35, buybacks_net: 67, equity_end: , d_and_a: 290, capex: 241, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2025, revenue: 2974, net_income: -14, dividends: 34, buybacks_net: 56, equity_end: , d_and_a: 286, capex: 172, sbc: , interest_expense: 33, other_adjustments: 67}
+
+assumptions:
+  normalized_owner_earnings: 147   # UNLEVERED. [Inference] mid-cycle net income ~$130M (2020-25 average ~$134M incl. one-offs); fleet
+                                   # replacement ~ D&A, so owner earnings ~ net income; less stock pay ~$15M; + after-tax interest ~$32M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] truckload carriers ~9-13x mid-cycle
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

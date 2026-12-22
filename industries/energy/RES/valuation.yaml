@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Oilfield services: value on owner earnings normalized over the drilling cycle.
+ticker: "RES"
+name: "RPC, Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # US land oilfield services (fracking, coiled tubing, rentals); no moat; controlled by the Rollins family; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Net income -$212M (2020), $7M, $218M, $195M, $91M, $32M (2021-25); TTM slightly negative. Almost no debt ($32M) and $177M cash (Sep 2026); bought Pintail Completions in 2025 (~$125M other investing). Class of shares: Rollins family controls ~70% [Reference]. Shares ~212-222M."
+
+market:
+  price: 5.27
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 221.6
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 11
+  long_term_debt: 21
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 177
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 598, net_income: -212, dividends: 0, buybacks_net: 1, equity_end: , d_and_a: 95, capex: 65, sbc: , interest_expense: 0, other_adjustments: 208}
+  - {year: 2021, revenue: 865, net_income: 7, dividends: 0, buybacks_net: 1, equity_end: , d_and_a: 73, capex: 68, sbc: , interest_expense: 2, other_adjustments: -11}
+  - {year: 2022, revenue: 1602, net_income: 218, dividends: 9, buybacks_net: 1, equity_end: , d_and_a: 84, capex: 140, sbc: , interest_expense: -1, other_adjustments: -6}
+  - {year: 2023, revenue: 1617, net_income: 195, dividends: 35, buybacks_net: 21, equity_end: , d_and_a: 108, capex: 181, sbc: , interest_expense: -8, other_adjustments: 9}
+  - {year: 2024, revenue: 1415, net_income: 91, dividends: 34, buybacks_net: 10, equity_end: , d_and_a: 133, capex: 220, sbc: , interest_expense: -12, other_adjustments: -8}
+  - {year: 2025, revenue: 1627, net_income: 32, dividends: 35, buybacks_net: 3, equity_end: , d_and_a: 181, capex: 148, sbc: , interest_expense: -5, other_adjustments: 12}
+
+assumptions:
+  normalized_owner_earnings: 80    # UNLEVERED. [Inference] mid-cycle net income ~$100M (2021-25 average $109M; 2020 loss) + D&A ~$150M
+                                   # - maintenance capex ~$160M - stock pay ~$10M; no debt.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
