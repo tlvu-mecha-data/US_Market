@@ -10602,3 +10602,5 @@ Our filing check found the FY2026 figures matched (buy $12.31). The mid/small la
 
 ## 2026-12-22 — Filing check: health care and staples Watch names at ~7-10% a year (Duet)
 Checked owner earnings, debt, cash and share counts against the latest filings (Q3 2026, or fiscal year end) for RMD, ADUS, INGR, COO, ENSG, ELV, DVA, UHS, CVS (ALGN done earlier; HCS-lane names left to that lane). Two small fixes for interest on cash counted twice: ResMed owner earnings $1,550M -> $1,510M (buy $148.01 -> $144.28, -2.5%); CVS $12,300M -> $12,213M (buy $28.46 -> $27.94, -1.8%). All others held. None at or below its buy price.
+## 2026-12-22 — CHCI — annual-report check (Duet)
+- Checked against the FY2025 annual results (Mar 16, 2026; 10-K filed Mar 17): revenue $62.9M, operating profit $11.9M after $1.1M stock pay, net income $17.1M lifted by a $4.2M tax benefit (deferred tax assets now $18.9M, counted at zero); cash $31.3M, no debt; diluted shares 10.47M, no buybacks. Owner earnings $10M (operating profit ~$12M, trimmed for tax later) match. Buy price $11.81 held.

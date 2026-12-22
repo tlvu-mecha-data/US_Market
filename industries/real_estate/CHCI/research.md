@@ -50,3 +50,7 @@ See valuation.md. EV ~$108M (10.5M shares × $14.91 − $18M spare cash − $26M
 **Watch.** Cheap and growing with no debt, but the business depends on the CEO's own companies; about 26% above the buy price. Main risk: the CEO's companies cutting fees or moving work in-house.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Mar 16, 2026; 10-K filed Mar 17): revenue $62.9M, operating profit $11.9M after $1.1M stock pay, net income $17.1M lifted by a $4.2M tax benefit (deferred tax assets now $18.9M, counted at zero); cash $31.3M, no debt; diluted shares 10.47M, no buybacks. Owner earnings $10M (operating profit ~$12M, trimmed for tax later) match. Buy price $11.81 held.
