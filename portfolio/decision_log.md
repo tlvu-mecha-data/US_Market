@@ -6760,3 +6760,6 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 - Why: Close: ~17% above buy price, ~18% a year; private-credit risk.
 - Method: EV / distributable earnings less stock pay
 - Review on: next annual results (early 2027).
+## 2026-12-22 — BILL — Too hard (Duet)
+- Price $61.61 (Webull 2026-12-22). GAAP EPS $0.50 TTM, P/E ~124.
+- Revisit: Two years of GAAP operating margin above ~12%.
