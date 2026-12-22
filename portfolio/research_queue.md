@@ -987,8 +987,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-31 | ~~LNTH~~ | pharma_biotech | neutral | Duet | done | Watch, buy $36.93 vs $102.44 | 2026-12-22 |
 | HCS-32 | ~~ADMA~~ | pharma_biotech | neutral | Duet | done | Watch, buy $7.15 vs $12.91 | 2026-12-22 |
 | HCS-33 | ~~PSMT~~ | retail | neutral | Duet | done | Watch, buy $73.83 vs $166.99 | 2026-12-22 |
-| HCS-34 | POST | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Post Holdings, Inc., packaged food, public float $3.9B | 2026-12-22 |
-| HCS-35 | INSP | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Inspire Medical Systems, Inc., medical devices and supplies, public float $3.8B | 2026-12-22 |
+| HCS-34 | ~~POST~~ | food_household | headwind | Duet | done | Too hard (leverage, ~5.3x net debt/EBITDA); ~6%/yr at $74.21 | 2026-12-22 |
+| HCS-35 | INSP | medical_devices | tailwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Inspire Medical Systems, Inc., medical devices and supplies, public float $3.8B | 2026-12-22 |
 | HCS-36 | CALM | materials | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Cal-Maine Foods Inc, agriculture, public float $3.8B | 2026-12-22 |
 | HCS-37 | KRYS | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Krystal Biotech, Inc., pharma and biotech, public float $3.5B | 2026-12-22 |
 | HCS-38 | FRPT | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Freshpet, Inc., packaged food, public float $3.3B | 2026-12-22 |

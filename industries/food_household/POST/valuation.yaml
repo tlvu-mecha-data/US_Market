@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "POST"
+name: "Post Holdings, Inc."
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Leverage: net debt ~$7.3B (~5.3x EBITDA) against a ~$3.2B share value; at a 20%-a-year target the tool price is below zero. Cereal volumes shrinking; growth comes from debt-funded deals and buybacks"
+risk: high                 # cereal (Post, Weetabix), pet food, eggs and potatoes for foodservice (Michael Foods), refrigerated
+                           # sides; run as a deal-maker holding company with high debt; cereal volumes shrinking [Inference]
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (September years) (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Fiscal year ends September. Shares 43.1m at FY2026 year end after ~$1.0B of buybacks in FY2026; Webull diluted average (53.8m) includes convertible notes, which are counted in debt here. Net debt ~$7.3B (~5.3x EBITDA). No dividend."
+
+market:
+  price: 74.21             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 43.1   # shares outstanding 30 Sep 2026 (converts counted as debt)
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 574
+  long_term_debt: 7061
+  lease_liabilities: 0
+  cash: 330
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 11
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 4711, net_income: 1, dividends: 0, buybacks_net: 61, equity_end: , d_and_a: 370, capex: 235, sbc: , interest_expense: 349, other_adjustments: 0}
+  - {year: 2021, revenue: 4981, net_income: 167, dividends: 0, buybacks_net: 85, equity_end: , d_and_a: 420, capex: 193, sbc: , interest_expense: 384, other_adjustments: 0}
+  - {year: 2022, revenue: 5851, net_income: 757, dividends: 0, buybacks_net: 443, equity_end: , d_and_a: 380, capex: 255, sbc: , interest_expense: 320, other_adjustments: 0}
+  - {year: 2023, revenue: 6991, net_income: 301, dividends: 0, buybacks_net: 700, equity_end: , d_and_a: 407, capex: 303, sbc: , interest_expense: 300, other_adjustments: 0}
+  - {year: 2024, revenue: 7923, net_income: 367, dividends: 0, buybacks_net: 300, equity_end: , d_and_a: 477, capex: 430, sbc: , interest_expense: 321, other_adjustments: 0}
+  - {year: 2025, revenue: 8158, net_income: 336, dividends: 0, buybacks_net: 709, equity_end: 3753, d_and_a: 524, capex: 510, sbc: , interest_expense: 370, other_adjustments: 0}
+  - {year: 2026, revenue: 8120, net_income: 317, dividends: 0, buybacks_net: 1016, equity_end: 3086, d_and_a: 569, capex: 394, sbc: , interest_expense: 418, other_adjustments: 0}
+  # FY2022 net income includes a large gain from the BellRing spin-off; interest_expense = interest paid; TODO earlier equity
+
+assumptions:
+  normalized_owner_earnings: 850   # UNLEVERED [Inference]. FY2026 cash from operations $958m + after-tax interest ~$318m - capex $394m
+                                   # = ~$880m; trimmed for working capital swings
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.0                  # [Inference] cereal decline vs pet and foodservice growth; deals add but cost debt
+  growth_6_10: 0.0
+  terminal_growth: 0.01
+  discount_rate: 0.09
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

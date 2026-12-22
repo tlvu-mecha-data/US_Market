@@ -4162,3 +4162,6 @@ Format:
 ## 2026-12-22 — DDOG — Too hard (reference $32.63)
 - Biggest risk: Stock pay eats nearly all cash flow
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — POST (Post Holdings) — Too hard, leverage (Duet)
+- Price $74.21 (close 2026-12-21). Net debt ~$7.3B (~5.3x EBITDA); tool's 20%-a-year price is below zero; ~6%/yr expected. Equity cash yield ~17% only if the debt holds.
