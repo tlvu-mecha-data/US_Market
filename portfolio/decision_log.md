@@ -4940,3 +4940,8 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Write-up: `industries/it_services/AGYS/`.
 ## 2026-12-22 — SUPN (Supernus, now merged with Indivior) — Too hard (Duet)
 - Price $33.21 (close 2026-12-21). Merger closed Nov 2026, no combined results yet; Indivior side has big legal charges most years and negative equity. Reference value ~$24.76, 20%-a-year price ~$14.86 [Inference].
+
+## 2026-12-22 — NNN (NNN REIT) — Watch, buy price $17.72 (Duet)
+- Price $40.80 (Webull close 2026-12-19), 6.1% yield. Owner earnings ~$880m before interest, EV/OE ~14.7x. Intrinsic $41.02 (about the price); expected ~9%/yr.
+- Cash flow per share +2.5%/yr; 35+ years of dividend increases. 20c test not meaningful (REIT).
+- Main risk: tenant failures and interest rates. Write-up: industries/real_estate/NNN/.
