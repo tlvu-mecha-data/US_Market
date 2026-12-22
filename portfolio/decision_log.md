@@ -9341,3 +9341,8 @@ AMR (Alpha Metallurgical Resources, Appalachian met coal). Buy $111.24 vs $142.3
 - Price $37.57 (Webull 2026-12-22). Medical-office REIT (ex-Global Medical REIT); value ~$16.01; debt makes the 20% price negative. Expected ~3%/yr.
 - Main risk: refinancing at higher rates.
 - Write-up: industries/real_estate/XRN/.
+
+## 2026-12-22 — OLP (One Liberty) — Watch, buy price $2.03 (Duet)
+- Price $20.59 (Webull 2026-12-22). Small industrial net-lease REIT, ~15x owner earnings. Expected ~6%/yr.
+- Main risk: a dividend cut if sale gains stop.
+- Write-up: industries/real_estate/OLP/.
