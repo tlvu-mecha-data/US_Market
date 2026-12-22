@@ -1561,8 +1561,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-114 | ~~HLLY~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
 | CDS-115 | ~~SGC~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $3.16 | 2026-12-22 |
 | CDS-116 | ~~RICK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (management) | 2026-12-22 |
-| CDS-117 | BSET | building_construction | neutral | Duet | in progress | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Bassett Furniture, $0.16B | 2026-12-22 |
-| CDS-118 | LCUT | building_construction | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Lifetime Brands (kitchenware), $0.15B | 2026-12-22 |
+| CDS-117 | ~~BSET~~ | building_construction | neutral | Duet | done | done 2026-12-22, Watch $11.73 | 2026-12-22 |
+| CDS-118 | LCUT | building_construction | neutral | Duet | in progress | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Lifetime Brands (kitchenware), $0.15B | 2026-12-22 |
 | CDS-119 | CAAS | autos | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): China Automotive Systems (steering parts); foreign (China), $0.13B | 2026-12-22 |
 | CDS-120 | HOFT | building_construction | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Hooker Furnishings, $0.13B | 2026-12-22 |
 | CDS-121 | LOVE | retail | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Lovesac (modular sofas), $0.08B | 2026-12-22 |

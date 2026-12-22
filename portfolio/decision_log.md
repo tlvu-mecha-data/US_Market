@@ -8292,3 +8292,10 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 ## 2026-12-22 — SBSW — Too hard; miner with net losses 2023-2025 after write-downs ($7.70 ADS); no deep dive
 ## 2026-12-22 — BVN — Too hard; Peruvian miner with losses 2020-22, profit rides metal prices ($20.83 ADS); no deep dive
 - Same rule as other commodity producers with losses in recent years (Duet mid/small cap lane, foreign list).
+
+
+## 2026-12-22 — BSET: Watch at $11.73
+
+- Decision: **Watch**, buy price $11.73 (20%/yr price; intrinsic $16.99, 30% MOS $11.89). Price $19.33 (Dec 21 close), ~2%/yr expected.
+- Why: Virginia furniture maker and retailer; no debt, $53M cash; operating profit swings between losses and ~$35M; ROE ~10%.
+- Plain-English doc: pending (Claude Docs daily limit).
