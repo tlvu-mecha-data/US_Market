@@ -35,7 +35,7 @@ history:
   - {year: 2026, revenue: 1335, net_income: 472, dividends: 0, buybacks_net: -743, equity_end: 2003, d_and_a: 35, capex: 57, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 520
+  normalized_owner_earnings: 490  # UNLEVERED (annual-report check 2026-12-22). TTM GAAP operating profit $570M (Q3 FY2026-Q2 FY2027: 150, 156, 121, 144; stock pay ~$180M a year already a cost) x (1 - 15% tax, a minimum-tax level; it pays ~1% now) = ~$485M; Q2 FY2027 run-rate gives ~$490M. Was $520M from net income, which includes interest on the cash the model already counts.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
