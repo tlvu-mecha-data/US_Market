@@ -50,3 +50,5 @@ aggregate prices, infrastructure spending), exit 15x, 30% margin of safety → i
 
 **Watch.** A solid, hard-to-copy asset base, but low returns on its goodwill-heavy equity and no profit growth since 2022. Only
 interesting near $16-20, which would need a deep housing and construction slump. Review on FY2026 results (Feb 2027).
+
+Plain-English doc: https://claude.ai/artifact/4LVawS6aVLyVrJgcEpCZ4K

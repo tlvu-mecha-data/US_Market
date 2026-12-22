@@ -3134,3 +3134,10 @@ Format:
 - Method: unlevered OE ~$12B; EV $144B; growth -4% then +3%, exit 9x, MOS 30%. Webull FY2018-25, Q3 2026 8-K Ex. 99.1.
 - Review on: Q4 2026 results and 2027 guide (Feb 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — RBA (RB Global) — Watch at $37.06 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $37.06 (20%-a-year price; intrinsic $61.54). Price $90.56 (2026-12-19); ~3.6%/yr expected.
+- Why: Ritchie Bros equipment auctions + IAA salvage car auctions; strong marketplace, but the share-funded IAA deal left ROE ~7%,
+  per-share profit growth slow since 2020 (20c fails per share, 22.5c company level); debt $3.2B + $482M preferred.
+- Method: EV/owner earnings ~$850M; EV $20.3B = 23.9x; growth 6%, exit 18x, MOS 30%. Webull FY2020-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).

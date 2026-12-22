@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] 2025 operating profit 713 + one-offs 27 = 740 x (1-0.22) = 577, plus ~200 non-cash amortisation of IAA
+# deal intangibles (D&A 483 in total; depreciation ~280 taken as maintenance capex) = ~780; TTM EPS +27% vs FY2025, so a normal
+# year is set at 850. Capex 375 in 2025 includes yard growth.
+ticker: RBA
+name: RB Global, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity before 2026 = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Ritchie Bros auctions + IAA salvage car auctions (bought 2023 with
+  shares and debt). Q3 2026 debt 3,214 (leases not included, TODO), cash 512, redeemable preferred 482 (treated as debt).
+market:
+  price: 90.56
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 186.9
+balance_sheet:
+  short_term_debt: 98
+  long_term_debt: 3598
+  lease_liabilities: 0
+  cash: 512
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1377, net_income: 170, dividends: 92, buybacks_net: 9, equity_end: 999, d_and_a: 75, capex: 43, sbc: 0}
+- {year: 2021, revenue: 1417, net_income: 152, dividends: 104, buybacks_net: -16, equity_end: 1071, d_and_a: 88, capex: 43, sbc: 0}
+- {year: 2022, revenue: 1734, net_income: 320, dividends: 115, buybacks_net: -6, equity_end: 1289, d_and_a: 97, capex: 72, sbc: 0}
+- {year: 2023, revenue: 3680, net_income: 175, dividends: 328, buybacks_net: -541, equity_end: 5473, d_and_a: 352, capex: 346, sbc: 0}
+- {year: 2024, revenue: 4284, net_income: 373, dividends: 240, buybacks_net: -76, equity_end: 5684, d_and_a: 444, capex: 277, sbc: 0}
+- {year: 2025, revenue: 4591, net_income: 382, dividends: 258, buybacks_net: -51, equity_end: 6024, d_and_a: 483, capex: 376, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 850
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
