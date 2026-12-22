@@ -5364,3 +5364,11 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 - Method: unlevered owner earnings ~$0.94B, EV/OE 16.5x, growth 6%/5%, exit 10x, MOS 40%; insurer cash treated as operating.
 - Review on: 2026 results and 2027 guide (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — GPI (Group 1 Automotive) — Watch at $89.85 (Duet)
+
+- Decision: Watch. Buy price $89.85 (20%-a-year price; intrinsic $361.85 less 40% is $217.11). Price $262.55 (2026-12-21); ~9.4%/yr expected.
+- Why: ~8x earnings, ~1x book, shares 18.6M -> 11.95M; but non-vehicle debt ~$3.9B, net income $752M (2022) -> $325M (2025), retained test fails (2.7c).
+- Method: EV/owner earnings ~$520M unlevered (floor plan excluded); EV $6.24B = 12.0x; growth 4%/3%, exit 11x, MOS 40%.
+- Review on: Q4 2026 results (Jan 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

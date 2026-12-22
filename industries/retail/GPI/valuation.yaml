@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GPI"
+name: "Group 1 Automotive, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # car dealer group in the US (~2/3 of sales) and UK (~1/3) [Reference]; heavy non-vehicle debt after UK purchases
+tailwind: neutral          # parts and service steady; new-car margins coming down from 2021-22 peaks; weak UK market [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Floor plan ($2.12B, notes_st_debt) excluded from EV as working capital for cars. Non-vehicle debt = long-term debt $3.62B + current portion $0.26B (includes real estate mortgages and ~$0.28B finance leases). Cash $881M at Q3 2026 vs $33M at end 2025 [unexplained; may be temporary, Inference]. Bought Inchcape UK retail (2024) and other UK and US stores. Q4 2025 had $70M of charges (Webull unusual), 2025 total $214M."
+
+market:
+  price: 262.55            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 11.95  # 11.95M total shares Dec 2026; Q3 diluted 11.9M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 262
+  long_term_debt: 3624
+  lease_liabilities: 0
+  cash: 881
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 12044, net_income: 174, dividends: 20, buybacks_net: 1, equity_end: 1256, d_and_a: 72, capex: 192, sbc: , interest_expense: 137, other_adjustments: 0}
+  - {year: 2020, revenue: 10600, net_income: 286, dividends: 11, buybacks_net: 80, equity_end: 1450, d_and_a: 76, capex: 103, sbc: , interest_expense: 101, other_adjustments: 0}
+  - {year: 2021, revenue: 13482, net_income: 552, dividends: 24, buybacks_net: 211, equity_end: 1825, d_and_a: 79, capex: 144, sbc: , interest_expense: 83, other_adjustments: 0}
+  - {year: 2022, revenue: 16222, net_income: 752, dividends: 24, buybacks_net: 521, equity_end: 2238, d_and_a: 89, capex: 156, sbc: , interest_expense: 105, other_adjustments: 0}
+  - {year: 2023, revenue: 17874, net_income: 602, dividends: 25, buybacks_net: 173, equity_end: 2674, d_and_a: 92, capex: 185, sbc: , interest_expense: 164, other_adjustments: 0}
+  - {year: 2024, revenue: 19934, net_income: 498, dividends: 25, buybacks_net: 162, equity_end: 2974, d_and_a: 113, capex: 245, sbc: , interest_expense: 250, other_adjustments: 0}
+  - {year: 2025, revenue: 22571, net_income: 325, dividends: 26, buybacks_net: 555, equity_end: 2789, d_and_a: 121, capex: 270, sbc: , interest_expense: 284, other_adjustments: 214}
+
+assumptions:
+  normalized_owner_earnings: 520   # UNLEVERED [Inference]. Normal net income ~$420M (TTM $380M; TTM before one-offs ~$410M; 2025 before charges
+                                   # ~$470M) + after-tax non-vehicle interest ~$130M (floor plan interest stays as an operating cost)
+                                   # - ~$30M of capex above D&A treated as maintenance (rest is buying dealership property).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Inference] dealership purchases plus parts and service growth
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # small dividend, big buybacks (shares 18.6M in 2019 -> 11.95M)
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
