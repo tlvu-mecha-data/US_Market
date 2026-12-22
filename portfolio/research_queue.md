@@ -536,9 +536,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T15 | SNOW | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Snowflake Inc. | 2026-12-22 |
 | T16 | RBLX | media_entertainment | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Roblox Corp | 2026-12-22 |
 | T17 | ~~STX~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $100.75 (intrinsic $193.29; close $611.68, ~60x mid-cycle OE ~$2.4B (EPS ~$10), ~-18%/yr). Hard-drive duopoly at an AI-driven peak (FY2026 EPS $13.90, TTM $19.04; loss in FY2023); equity was negative after buybacks; high risk, 40% MOS. Claude Doc pending. `industries/tech_hardware/STX/` | 2026-12-22 |
-| T18 | ADSK | software | see industry | Duet | in progress | S&P 500; no deep dive yet; Autodesk, Inc. | 2026-12-22 |
+| T18 | ~~ADSK~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $106.95 (intrinsic $165.31; close $215.97, ~29x OE ~$1.7B after stock pay, ~4.3%/yr). Design software standard (AutoCAD, Revit); revenue +~10%; 20c passes (small amount kept); medium risk, 30% MOS. Claude Doc pending. `industries/software/ADSK/` | 2026-12-22 |
 | T19 | MRVL | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Marvell Technology, Inc. | 2026-12-22 |
-| T20 | ROP | software | see industry | Duet | open | S&P 500; no deep dive yet; ROPER TECHNOLOGIES INC | 2026-12-22 |
+| T20 | ROP | software | see industry | Duet | in progress | S&P 500; no deep dive yet; ROPER TECHNOLOGIES INC | 2026-12-22 |
 | T21 | SNPS | software | see industry | Duet | open | S&P 500; no deep dive yet; SYNOPSYS INC | 2026-12-22 |
 | T22 | TEL | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; TE Connectivity plc | 2026-12-22 |
 | T23 | FTNT | software | see industry | Duet | open | S&P 500; no deep dive yet; Fortinet, Inc. | 2026-12-22 |

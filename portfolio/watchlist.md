@@ -198,6 +198,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CMCSA](../industries/telecom_cable/CMCSA/research.md) | telecom_cable | headwind | $26.23 | 2026-12-21 | $35.37 | **$13.03** | 101.3% above | 10.6% | 16.6% | — | EV/OE 9.0x | 2026-12-21 |
 |  | [NTRS](../industries/asset_managers_brokers/NTRS/research.md) | asset_managers_brokers | neutral | $153.96 | 2026-12-22 | $119.20 | **$76.49** | 101.3% above | 2.7% | 13.0% | 12.9% | P/B 2.24x | 2026-12-22 |
 |  | [ELS](../industries/real_estate/ELS/research.md) | real_estate | neutral | $61.98 | 2026-12-21 | $41.96 | **$30.77** | 101.4% above | 7.2% | 23.3% | 29.8% | EV/OE 22.3x | 2026-12-21 |
+|  | [ADSK](../industries/software/ADSK/research.md) | software | tailwind | $215.97 | 2026-12-21 | $165.31 | **$106.95** | 101.9% above | 4.3% | 60.3% | 64.3% | EV/OE 28.7x | 2026-12-22 |
 |  | [BX](../industries/asset_managers_brokers/BX/research.md) | asset_managers_brokers | neutral | $113.67 | 2026-12-18 | $86.57 | **$56.27** | 102.0% above | 6.8% | 40.5% | — | EV/OE 25.5x | 2026-12-19 |
 |  | [CVCO](../industries/homebuilders/CVCO/research.md) | homebuilders | neutral | $650.08 | 2026-12-21 | $477.14 | **$321.72** | 102.1% above | 1.3% | 21.3% | 13.5% | EV/OE 23.9x | 2026-12-21 |
 |  | [ISRG](../industries/medical_devices/ISRG/research.md) | medical_devices | tailwind | $410.22 | 2026-12-17 | $289.74 | **$202.82** | 102.3% above | 5.5% | 15.9% | 27.2% | EV/OE 43.2x | 2026-12-18 |

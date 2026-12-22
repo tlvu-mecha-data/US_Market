@@ -3622,3 +3622,6 @@ Format:
 - Method: owner earnings = FCF after all capex at mid-cycle oil + after-tax interest ~$1.65B; EV $19.8B = 12x; growth 2%, exit
   10x, MOS 40% (high risk). Webull FY2020-25 + Q3 2026.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — ADSK — Watch, buy price $106.95
+- Biggest risk: Stock pay; AI design tools; 2024 cash-flow timing finding
+- Write-up: see the company folder (Duet tech lane).

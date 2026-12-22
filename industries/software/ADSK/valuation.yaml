@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ADSK"
+name: "Autodesk, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 Jan), Q3 FY2027 balance sheet, snapshot TTM EPS $8.80; Webull close 2026-12-21"
+notes: "FY2026: operating cash 2,452, capex 76, non-cash items (mostly stock pay) 1,333, buybacks 1,265. TTM EPS 8.80 vs FY2026 5.23 (TODO: likely a one-time gain or tax item in FY2027; not used). Q3 FY2027: cash 1,713, debt 4,469, goodwill 7,445."
+
+market:
+  price: 215.97
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 212
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 1492
+  long_term_debt: 2977
+  lease_liabilities: 0
+  cash: 1677
+  short_term_investments: 36
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 188
+
+history:
+  - {year: 2023, revenue: 5006, net_income: 823, dividends: 0, buybacks_net: 977, equity_end: 1155, d_and_a: 150, capex: 46, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 5498, net_income: 906, dividends: 0, buybacks_net: 665, equity_end: 1865, d_and_a: 139, capex: 61, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6130, net_income: 1112, dividends: 0, buybacks_net: 731, equity_end: 2630, d_and_a: 180, capex: 102, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 7205, net_income: 1124, dividends: 0, buybacks_net: 1265, equity_end: 3060, d_and_a: 195, capex: 76, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
