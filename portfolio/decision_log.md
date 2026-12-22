@@ -7633,3 +7633,7 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 - Main risk: slow-growth markets keep returns near 10%. Write-up: industries/banks/CBU/.
 ## 2026-12-22 — MUR — Too hard (unpredictable): oil producer, losses 2020-21, EPS $6.14 (2022) to $0.72 (2025); ~0.77x book
 - No deep dive (Duet mid/small cap lane).
+## 2026-12-22 — TBLA (Taboola) — Watch, buy price $1.11 (Duet)
+- Price $1.95 (Webull 2026-12-22). Owner earnings ~$60M; EV ~$0.52B (~8.6x); unexplained 66% stock fall. Expected ~4.8%/yr.
+- Main risk: publishers losing traffic to AI search, or losing a big partner.
+- Write-up: industries/internet_platforms/TBLA/.
