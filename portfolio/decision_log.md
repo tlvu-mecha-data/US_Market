@@ -9240,3 +9240,9 @@ Crescent Energy (US oil and gas producer, Eagle Ford and Uinta; built by acquisi
 
 ## 2026-12-22 — YORW — Watch, buy price $10.78 (Duet)
 - Price $30.44 (Dec 19 close), ~3.4%/yr. Regulated water; ROE ~8.5%; fails 20c. Details: `industries/utilities/YORW/`.
+
+## 2026-12-22 — NXE — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+NexGen Energy (Vancouver; Arrow uranium deposit, Rook I project, Saskatchewan, still in permitting and construction). Too hard: no revenue and a loss every year (EPS -$0.38 last fiscal year, Webull snapshot); value depends on uranium prices, the build cost and timing. Price $7.46 (Dec 21 close), ~$5.0B.
+
+## 2026-12-22 — PL — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Planet Labs (fleet of small Earth-imaging satellites selling daily imagery and data to governments and companies). Too hard: never profitable (EPS -$0.80 last fiscal year, TTM -$0.95, Webull snapshot); price ~12x sales and ~8.7x book. Price $14.14 (Dec 21 close), ~$4.9B.
