@@ -11494,3 +11494,9 @@ PETS (PetMed Express, Inc.). Too hard: losses last year and TTM; online pet phar
 
 ## 2026-12-22 — BARK — Too hard (Duet, mid/small consumer)
 BARK (BARK, Inc.). Too hard: losses last year and TTM; dog toy and treat subscription boxes. Not valued. Source: Webull. Details: industries/retail/BARK/.
+## 2026-12-22 — TFC (Truist Financial Corporation) — Watch at $30.12 (Duet)
+
+- Decision: Watch. Buy price $30.12. Price $42.19; ~~11%/yr expected.
+- Why: Second look at a Too hard bank: 2023 problems cleared
+- Method: P/B tied to sustainable ROE (tangible)
+- Review on: next annual results (early 2027).

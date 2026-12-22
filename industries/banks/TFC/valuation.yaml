@@ -1,0 +1,64 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: TFC
+name: Truist Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2020-25 financial indicators and Dec 22 snapshot; stockanalysis.com balance sheet (Jun 2026); Quartr summary of the Q3 2026 release
+notes: 'Second look 2026-12-22 (Duet; first put in Too hard under bank gate 1 for the 2023 goodwill write-off and securities losses). Valued on TANGIBLE common book: $33.09 a share at Jun 30, 2026 (equity
+  $64.1B less preferred $5.4B, goodwill $17.1B, intangibles $1.1B) [Reference, stockanalysis.com]. History in GAAP book per share incl. preferred and goodwill (Webull), so history ROE is understated. Q3
+  2026: adjusted EPS $1.16, reported $0.56 after $1.45B of bond-sale losses to reposition the securities book and loss on selling its Regional Acceptance auto-loan unit; adjusted ROTCE 14.6%; targets 15%
+  in 2027 [Reference, Quartr summary]. Sustainable ROTCE 12.5% [Inference].'
+market:
+  price: 42.19
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 1222.0
+history:
+- year: 2020
+  net_income: 3.08
+  dividends: null
+  buybacks_net: 0
+  equity_end: 52.49
+- year: 2021
+  net_income: 4.47
+  dividends: null
+  buybacks_net: 0
+  equity_end: 52.17
+- year: 2022
+  net_income: 4.43
+  dividends: null
+  buybacks_net: 0
+  equity_end: 45.61
+- year: 2023
+  net_income: -1.09
+  dividends: null
+  buybacks_net: 0
+  equity_end: 44.31
+- year: 2024
+  net_income: 3.36
+  dividends: null
+  buybacks_net: 0
+  equity_end: 48.39
+- year: 2025
+  net_income: 3.82
+  dividends: null
+  buybacks_net: 0
+  equity_end: 51.64
+financial:
+  bvps: 33.09
+  sustainable_roe: 0.125
+  retention: 0.4
+  eps_normalized: 4.1
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
