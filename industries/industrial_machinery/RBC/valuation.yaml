@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends late March/early April.
+# OE basis: [Inference] TTM Q2 FY2027 operating profit ~490 (FY2026 421 + one-offs; TTM EPS $11.18 vs $9.09 FY2026) x (1-0.22)
+# = 382 + ~75 non-cash amortisation of acquired intangibles (cash-flow D&A 129, capex 73) - ~20 stock pay = ~440.
+ticker: RBC
+name: RBC Bearings Incorporated
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2026 (March years), Q2 FY2027 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Precision bearings and parts for aircraft, defense and industry; bought
+  Dodge mechanical power transmission (2021, with new shares, preferred and debt) and VACCO (2025) [Reference]. Sept 26, 2026 debt
+  716, cash 89.
+market:
+  price: 529.38
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 31.7
+balance_sheet:
+  short_term_debt: 6
+  long_term_debt: 710
+  lease_liabilities: 0
+  cash: 89
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 727, net_income: 126, dividends: 0, buybacks_net: 0, equity_end: 1077, d_and_a: 30, capex: 30, sbc: 0}
+- {year: 2021, revenue: 609, net_income: 90, dividends: 0, buybacks_net: -5, equity_end: 1226, d_and_a: 33, capex: 12, sbc: 0}
+- {year: 2022, revenue: 943, net_income: 43, dividends: 0, buybacks_net: -1060, equity_end: 2243, d_and_a: 66, capex: 30, sbc: 0}
+- {year: 2023, revenue: 1469, net_income: 144, dividends: 0, buybacks_net: -4, equity_end: 2540, d_and_a: 115, capex: 42, sbc: 0}
+- {year: 2024, revenue: 1560, net_income: 187, dividends: 0, buybacks_net: -9, equity_end: 2750, d_and_a: 119, capex: 33, sbc: 0}
+- {year: 2025, revenue: 1636, net_income: 234, dividends: 0, buybacks_net: -25, equity_end: 2829, d_and_a: 120, capex: 50, sbc: 0}
+- {year: 2026, revenue: 1871, net_income: 288, dividends: 0, buybacks_net: -10, equity_end: 3361, d_and_a: 129, capex: 73, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 440
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.09
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -3345,3 +3345,10 @@ Format:
   market levels and rates; active asset management shrinking; annuity guarantees.
 - Method: EV/owner earnings = normalized net income ~$3.7B, net claims 0, growth 5%, 90% returned, exit 12x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027); buy below ~$383.
+## 2026-12-22 — RBC (RBC Bearings) — Watch at $181.79 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $181.79 (20%-a-year price; intrinsic $267.72). Price $529.38 (2026-12-19); negative expected return.
+- Why: precision bearings for aerospace/defense with ~22% operating margin; Dodge deal (2021) paid with new shares, preferred and
+  debt left ROE ~9% and 20c failing (11c); ~40x owner earnings.
+- Method: EV/owner earnings ~$440M; EV $17.5B = 39.7x; growth 9%, exit 20x, MOS 30%. Webull FY2020-26 + Q2 FY2027.
+- Review on: FY2027 results (May 2027).
