@@ -2256,6 +2256,22 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-199 | ~~DLTH~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-200 | ~~TDUP~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-201 | ~~CATO~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
+| CDS-202 | SRI | autos | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-203 | MPAA | autos | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-204 | PRTS | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-205 | UEIC | tech_hardware | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-206 | KOSS | tech_hardware | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-207 | TTSH | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-208 | PETS | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-209 | BARK | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-210 | CHGG | business_services | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-211 | NDLS | restaurants_leisure | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-212 | RRGB | restaurants_leisure | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-213 | PLBY | apparel_luxury | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-214 | GPRO | tech_hardware | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-215 | VUZI | tech_hardware | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-217 | PRPL | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-218 | GTIM | restaurants_leisure | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
