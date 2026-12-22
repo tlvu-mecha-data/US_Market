@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 418 + 3 one-offs = 421 x (1-0.23) = ~325 + ~70 deal amortisation - ~20
+# stock pay = ~375. Capex 92 in 2025 (new factory) vs depreciation ~40.
+ticker: SPXC
+name: SPX Technologies, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). HVAC (Marley cooling towers, boilers and heaters, data-center cooling)
+  and Detection & Measurement (pipe locators, transit fare systems, aids to navigation) [Reference]. Sold shares for ~$544M in
+  2025 and buys companies regularly; goodwill and intangibles 3,116 of 4,852 assets. Q3 2026 debt 1,335, cash 119.
+market:
+  price: 159.58
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 50.6
+balance_sheet:
+  short_term_debt: 87
+  long_term_debt: 1248
+  lease_liabilities: 0
+  cash: 119
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1128, net_income: 74, dividends: 0, buybacks_net: -2, equity_end: 870, d_and_a: 42, capex: 22, sbc: 0}
+- {year: 2021, revenue: 1220, net_income: 59, dividends: 0, buybacks_net: 3, equity_end: 1250, d_and_a: 42, capex: 10, sbc: 0}
+- {year: 2022, revenue: 1461, net_income: 20, dividends: 0, buybacks_net: 37, equity_end: 1250, d_and_a: 46, capex: 16, sbc: 0}
+- {year: 2023, revenue: 1741, net_income: 145, dividends: 0, buybacks_net: 1, equity_end: 1380, d_and_a: 63, capex: 24, sbc: 0}
+- {year: 2024, revenue: 1984, net_income: 202, dividends: 0, buybacks_net: -1, equity_end: 1590, d_and_a: 92, capex: 38, sbc: 0}
+- {year: 2025, revenue: 2265, net_income: 246, dividends: 0, buybacks_net: -544, equity_end: 2330, d_and_a: 123, capex: 92, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 375
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

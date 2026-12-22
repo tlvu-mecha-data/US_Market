@@ -4535,3 +4535,10 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 ## 2026-12-22 — NVST (Envista) — Watch, buy price $12.26 (Duet)
 - Price $23.43 (close 2026-12-21). Unlevered owner earnings ~$300m [Inference], EV/OE ~13.7x. Intrinsic ~$24.29. Expected ~6%/yr.
 - Fails 20-cent test. Main risk: flat dental demand and a record of deals written down.
+## 2026-12-22 — SPXC (SPX Technologies) — Watch at $78.33 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $78.33 (20%-a-year price; intrinsic $123.02). Price $159.58 (2026-12-19); ~5.6%/yr expected.
+- Why: HVAC (cooling towers, data-center cooling) and detection equipment; margin 8.6% -> 16%, EPS ~3.7x since 2020, 20c passes
+  (37c); but ~25x owner earnings, growth funded partly with new shares and debt, goodwill-heavy.
+- Method: EV/owner earnings ~$375M; EV $9.3B = 24.9x; growth 8%/6%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (late Feb 2027).
