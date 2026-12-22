@@ -7827,3 +7827,7 @@ Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$
 - Same rule as other oil services with losses in 2020-22 (Duet mid/small cap lane).
 
 Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$5.5B. EV US$59B incl. expanded net debt US$16.4B, 10.8x. Exit 8x, MOS 40%, discount 11%. Intrinsic $8.96. Expected ~3.5%/yr. Q3 2026 pro forma EBITDA US$3.5B (-20%). Fails 20-cent test.
+## 2026-12-22 — PHI (PLDT) — Watch, buy price $10.90 (margin-of-safety price; debt makes the 20% formula negative) (Duet)
+- Price $14.92 (Webull 2026-12-22). Owner earnings ~$724M; EV ~$8.8B (~12x); buy price set to the MOS price. Expected ~2.6%/yr.
+- Main risk: peso weakness and heavy capex while debt stays high.
+- Write-up: industries/telecom_cable/PHI/.

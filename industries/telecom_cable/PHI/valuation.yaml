@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from Philippine pesos at ~58 PHP per USD [Assumption]). Price: USD per ADS.
+# Shares: millions of ADS (1 ADS = 1 common share), diluted.
+
+ticker: "PHI"
+name: "PLDT Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # largest phone, mobile (Smart) and fiber company in the Philippines [Reference]; heavy capex and debt;
+                           # a past capex overrun investigation (2022) and a loss-making fintech stake (Maya)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, cash flow FY2024-FY2025 and Q3 2026 balance sheet, in PHP (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue PHP 192B (2021) -> 218B (2025), slow growth. GAAP operating profit PHP 53-55B in 2024-2025 (2022 was cut by ~PHP 44B of extra depreciation). Capex PHP 63-68B a year runs above D&A (PHP 56-59B). Owner earnings = operating profit + D&A - capex - taxes. Long-term investments (PHP 59B, mostly fintech and other stakes) counted at 50%."
+
+market:
+  price: 14.92             # Webull 2026-12-22, per ADS (52-week range $13.62-$22.75)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 216.1
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 705     # PHP 40.9B / 58
+  long_term_debt: 5539     # PHP 321.3B incl. leases / 58
+  lease_liabilities: 0
+  cash: 257                # PHP 14.9B / 58
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 32    # PHP 1.35B minority + PHP 0.51B preferred / 58
+  non_operating_assets: 512  # PHP 59.4B long-term investments / 58 x 50%
+
+history:
+  - {year: 2021, revenue: 3314, net_income: 455, dividends: 313, buybacks_net: 0, d_and_a: 946, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3524, net_income: 181, dividends: 338, buybacks_net: 0, d_and_a: 1704, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3637, net_income: 459, dividends: 345, buybacks_net: 0, d_and_a: 1011, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3739, net_income: 557, dividends: 359, buybacks_net: 0, d_and_a: 969, capex: 1177, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3765, net_income: 517, dividends: 355, buybacks_net: 0, d_and_a: 1026, capex: 1088, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 724 # UNLEVERED. Operating profit ~PHP 55B + D&A ~PHP 59B - capex ~PHP 63B - taxes ~PHP 9B
+                                 # = ~PHP 42B ≈ $724M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02               # [Inference] revenue +3% a year 2021-2025
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # high dividend (~10% yield at today's price)
+  holding_years: 5
+  exit_ev_oe: 8                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override: 10.90     # debt makes the 20% formula negative; set to the margin-of-safety price ($16.77 x 0.65)
