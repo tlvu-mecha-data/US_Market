@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADS (1 ADS = 1 Class A share). Shares: millions, diluted.
+
+ticker: "SE"
+name: "Sea Limited (ADS)"
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Shopee e-commerce, Garena games, Monee fintech in SE Asia/Brazil; profitable only since 2023, TikTok Shop competition, credit risk; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026. No 20-F/6-K read in this lean pass (TODO: segment EBITDA, Monee loan book and deposits, Garena bookings). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $30.32B, op. income $2.48B (8.2%), net income $1.76B, EPS ~$2.80. Q3 2026: revenue $8.58B, op. income $664M. 2025: revenue $22.9B (+36%), op. income $2.01B, net income $1.58B. Cash+ST inv $8.02B, LT investments $3.27B, debt $1.22B; receivables $10.75B (mostly Monee consumer/merchant loans) funded largely by other current liabilities $11.49B (deposits/payables) [Inference] (30 Sep 2026). 630M diluted shares. No dividend."
+
+market:
+  price: 75.74             # USD per ADS, Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 630
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 454
+  long_term_debt: 762
+  lease_liabilities: 0
+  cash: 2905
+  short_term_investments: 5113
+  operating_cash_needed: 4000    # [Inference] seller funds, fintech liquidity buffer
+  minority_interest: 150
+  non_operating_assets: 2618     # LT investments $3.27B at 80%
+
+history:
+  - {year: 2021, revenue: 9955, net_income: -2047, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 12450, net_income: -1651, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 13064, net_income: 151, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 16820, net_income: 444, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 22938, net_income: 1578, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1850  # UNLEVERED. TTM op. income $2.48B (after SBC) x (1 - 25%) = ~$1.86B; interest income excluded. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.15                 # [Inference] revenue +36% in 2025, margins rising from low levels
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

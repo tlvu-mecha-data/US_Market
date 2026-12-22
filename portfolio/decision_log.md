@@ -6099,3 +6099,11 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Why: Permian gas compression rental at a strong point (margin ~39%), heavy fleet capex, $2.3B debt, revenue flat in 2026.
 - Method: EV/owner earnings ~$453M before interest; EV ~$7.2B = ~16x; growth 5%, exit 11x, MOS 35%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — SE (Sea Limited) — Watch at $55.06 (Duet)
+
+- Price $75.74 per ADS (Webull close 2026-12-21; 52-week low $62.39). Owner earnings ~$1.85B unlevered (TTM op. income $2.48B, 25% tax);
+  EV ~$42.5B = ~23x. Growth 15% then 8%, exit 18x, MOS 40% → intrinsic $91.77, buy price $55.06, ~12%/yr expected.
+- Shopee/Garena/Monee turned from −$2.0B (2021) to +$1.76B TTM net income; risks: TikTok Shop competition, one hit game, ~$10B loan book,
+  founder control. 20c too early (accumulated deficit).
+- Research: `industries/internet_platforms/SE/`.
