@@ -839,8 +839,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-107 | ~~UNF~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: Cintas takeover (~$328/share) hangs on FTC; ~25x standalone; no deep dive | 2026-12-22 |
 | IMS-108 | ~~AZZ~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $69.77 (price $126.71, ~7%/yr) | 2026-12-22 |
 | IMS-109 | ~~GEO~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: detention demand set by federal policy; ~21x at peak; no deep dive | 2026-12-22 |
-| IMS-110 | AIR | aerospace_defense | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: AAR CORP, public float $3.2B | 2026-12-22 |
-| IMS-111 | MGEE | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: MGE ENERGY INC, public float $3.2B | 2026-12-22 |
+| IMS-110 | ~~AIR~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $44.56 (price $111.90, ~2.4%/yr) | 2026-12-22 |
+| IMS-111 | MGEE | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: MGE ENERGY INC, public float $3.2B | 2026-12-22 |
 | IMS-112 | BCC | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: BOISE CASCADE Co, public float $3.2B | 2026-12-22 |
 | IMS-113 | LEU | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: CENTRUS ENERGY CORP, public float $3.2B | 2026-12-22 |
 | IMS-114 | WDFC | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: WD 40 CO, public float $3.2B | 2026-12-22 |

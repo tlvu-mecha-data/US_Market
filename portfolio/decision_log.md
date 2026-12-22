@@ -7060,3 +7060,6 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 ## 2026-12-22 — ATNI — Too hard (Duet)
 - Price $30.30 (Webull 2026-12-22). One-time gain behind TTM profit; thin operating margin.
 - Revisit: A full year of GAAP operating margin above ~10% without one-time gains.
+## 2026-12-22 — AIR — Watch $44.56 vs $111.90; ~26x owner earnings; ~2.4%/yr; 20c ~22c (passes on normalized)
+- Biggest risk: weak cash conversion (inventory build); thin margins; price
+- Write-up: see the company folder (Duet mid/small cap lane).

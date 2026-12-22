@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Aug 2026 operating profit 315 less a ~35 one-off gain plus ~5 one-off costs = ~285 (8.2% of 3,486 sales)
+# x (1-0.25) = ~214 + deal amortisation ~35 (est.) - stock pay ~20 (est.) = ~229, less ~30 of inventory and receivables growth
+# that cash from operations shows each year (FY2026 cash from ops 99 vs net income 188) = ~200 used.
+ticker: AIR
+name: AAR Corp.
+industry: aerospace_defense
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (May years), quarters to Aug 2026, Aug 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Aircraft parts distribution and repair, maintenance hangars, and logistics
+  for airlines and the US military [Reference]. Bought Triumph's product support business in FY2024 (~729 with debt); sold ~285 of new
+  shares in FY2026. Debt 880 vs cash 105; inventory ~1,009.
+market:
+  price: 111.90
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 39.9
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 880
+  lease_liabilities: 0
+  cash: 105
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 1820, net_income: 79, dividends: 0, buybacks_net: 26, equity_end: 1000, d_and_a: 33, capex: 17, sbc: 0}
+- {year: 2023, revenue: 1991, net_income: 90, dividends: 2, buybacks_net: 32, equity_end: 1080, d_and_a: 28, capex: 30, sbc: 0}
+- {year: 2024, revenue: 2319, net_income: 46, dividends: 0, buybacks_net: -15, equity_end: 1140, d_and_a: 41, capex: 30, sbc: 0}
+- {year: 2025, revenue: 2781, net_income: 13, dividends: 0, buybacks_net: 14, equity_end: 1150, d_and_a: 55, capex: 35, sbc: 0}
+- {year: 2026, revenue: 3308, net_income: 188, dividends: 0, buybacks_net: -285, equity_end: 1690, d_and_a: 72, capex: 37, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
