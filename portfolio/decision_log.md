@@ -11542,3 +11542,5 @@ PLBY (Playboy, Inc.). Too hard: loss last year; TTM profit is near zero. Not val
 
 ## 2026-12-22 — MBI (MBIA) — Rejected (Duet)
 - Price $4.04. Bond insurer in run-off, losses every year 2020-25, book -$44/share. Write-up: industries/insurance/MBI/.
+## 2026-12-22 — GPRO — Too hard (Duet, mid/small consumer)
+GPRO (GoPro, Inc.). Too hard: losses last year and TTM, equity below zero. Not valued. Source: Webull. Details: industries/tech_hardware/GPRO/.

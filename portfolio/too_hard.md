@@ -1145,3 +1145,4 @@ by the screening code; move one here when a person has looked at it.
 | NDLS | restaurants_leisure | 2026-12-22 | unpredictable earnings | losses last year and TTM, equity below zero (Duet). Details: `industries/restaurants_leisure/NDLS/` | two years of operating profit |
 | RRGB | restaurants_leisure | 2026-12-22 | unpredictable earnings | losses last year and TTM, equity below zero, heavy leases and debt (Duet). Details: `industries/restaurants_leisure/RRGB/` | two years of operating profit |
 | PLBY | apparel_luxury | 2026-12-22 | unpredictable earnings | loss last year; TTM profit is near zero (Duet). Details: `industries/apparel_luxury/PLBY/` | two years of operating profit |
+| GPRO | tech_hardware | 2026-12-22 | unpredictable earnings | losses last year and TTM, equity below zero (Duet). Details: `industries/tech_hardware/GPRO/` | two years of operating profit |
