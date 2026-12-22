@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WEN"
+name: "The Wendy's Company"
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "leverage: ~$2.8B securitized debt against ~$260M owner earnings and falling profit; the 20%-a-year price is below zero"
+risk: high                 # ~7,000+ burger restaurants, ~95% franchised [Reference]; earns royalties, rent from franchisees and company-store sales;
+                           # heavy securitized debt
+tailwind: negative         # US same-store sales falling, value price war among burger chains [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Debt counted = securitized notes $2.71B + current $58M. Finance lease obligations ($648M) left out because most are leases Wendy's re-rents to franchisees [Inference]. Cash $374M (part restricted for the securitization). Equity only $124M after years of buybacks. Dividend cut in 2025 (paid $0.67 in 2025 vs $1.00 in 2024; $0.07/quarter in Q3 2026). Net income fell to $15M in Q3 2026."
+
+market:
+  price: 9.70              # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 192.0  # Q3 2026 diluted 191.8M; 191.2M total shares
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 58
+  long_term_debt: 2713
+  lease_liabilities: 0
+  cash: 374
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference] includes restricted cash
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1709, net_income: 137, dividends: 96, buybacks_net: 189, equity_end: 516, d_and_a: 132, capex: 74, sbc: , interest_expense: 91, other_adjustments: 31}
+  - {year: 2020, revenue: 1734, net_income: 118, dividends: 65, buybacks_net: 39, equity_end: 550, d_and_a: 133, capex: 69, sbc: , interest_expense: 118, other_adjustments: 21}
+  - {year: 2021, revenue: 1897, net_income: 200, dividends: 95, buybacks_net: 239, equity_end: 436, d_and_a: 126, capex: 78, sbc: , interest_expense: 109, other_adjustments: -5}
+  - {year: 2022, revenue: 2096, net_income: 177, dividends: 107, buybacks_net: 47, equity_end: 466, d_and_a: 136, capex: 86, sbc: , interest_expense: 120, other_adjustments: -11}
+  - {year: 2023, revenue: 2182, net_income: 204, dividends: 209, buybacks_net: 175, equity_end: 310, d_and_a: 149, capex: 85, sbc: , interest_expense: 124, other_adjustments: 15}
+  - {year: 2024, revenue: 2246, net_income: 194, dividends: 204, buybacks_net: 45, equity_end: 259, d_and_a: 158, capex: 94, sbc: , interest_expense: 124, other_adjustments: 18}
+  - {year: 2025, revenue: 2177, net_income: 165, dividends: 130, buybacks_net: 199, equity_end: 117, d_and_a: 171, capex: 102, sbc: , interest_expense: 126, other_adjustments: 6}
+
+assumptions:
+  normalized_owner_earnings: 260   # UNLEVERED [Inference]. Net income ~$110M (TTM $97M, falling) + after-tax interest ~$100M + D&A ~$178M -
+                                   # capex ~$100M - stock pay ~$20M - ~$10M for franchise support. Royalty business needs little capital.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.01                 # [Inference] new restaurants abroad vs falling US same-store sales
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -1133,8 +1133,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-43 | ~~SHOO~~ | apparel_luxury | neutral | Duet | done | Done 2026-12-22: Watch, buy $16.45 vs $30.73 (~5.3%/yr) | 2026-12-22 |
 | CDS-44 | ~~VC~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy $39.49 vs $84.79 (~1.7%/yr) | 2026-12-22 |
 | CDS-45 | ~~DAN~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (continuing business unprofitable after tax; ref ~$10 vs $21.21) | 2026-12-22 |
-| CDS-46 | WEN | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Wendy's Co | 2026-12-22 |
-| CDS-47 | SAH | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: SONIC AUTOMOTIVE INC | 2026-12-22 |
+| CDS-46 | ~~WEN~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Too hard (leverage; ref ~$2.19 vs $9.70) | 2026-12-22 |
+| CDS-47 | SAH | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: SONIC AUTOMOTIVE INC | 2026-12-22 |
 | CDS-48 | ARHS | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Arhaus, Inc. | 2026-12-22 |
 | CDS-49 | SBH | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Sally Beauty Holdings, Inc. | 2026-12-22 |
 | CDS-50 | BJRI | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BJs RESTAURANTS INC | 2026-12-22 |

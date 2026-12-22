@@ -5667,3 +5667,10 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
   receivables jumped; ROE ~20%; 20c 7c to 2025, ~29c to TTM.
 - Method: EV/owner earnings ~$250M; EV ~$7.9B = ~31x; growth 12%, exit 20x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb-Mar 2027).
+## 2026-12-22 — WEN (Wendy's) — Too hard (Duet)
+
+- Decision: Too hard (leverage). No buy price: the 20%-a-year price is below zero; reference intrinsic ~$2.19. Price $9.70 (2026-12-21).
+- Why: ~$2.8B securitized debt vs ~$260M unlevered owner earnings; net income $204M (2023) -> ~$97M TTM; dividend cut 2025; equity $124M.
+- Method: reference EV/owner earnings; EV $4.36B = 16.8x; growth 1%, exit 11x, MOS 40%.
+- Review on: debt well below $2B or two years of US sales growth.
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
