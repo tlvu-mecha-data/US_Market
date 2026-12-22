@@ -6202,3 +6202,5 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Why: High quality but 19x earnings; US GAAP ROE ~8% after the HDFC Ltd merger.
 - Method: P/B-ROE two-stage, per ADR, US GAAP
 - Review on: next annual results (early 2027).
+## 2026-12-22 — IRWD (Ironwood) — Too hard (Duet small cap lane)
+- One drug (Linzess); Medicare price from 2027, generics reported from 2029; negative equity, $325m debt. Price $6.50.

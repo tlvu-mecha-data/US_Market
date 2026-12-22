@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "IRWD"
+name: "Ironwood Pharmaceuticals, Inc."
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "Almost all profit is its share of one drug, Linzess (with AbbVie). 2026 revenue jumped after a list price cut lowered rebates, but Medicare's negotiated price starts in 2027 and generic copies are reported to be allowed from 2029. Equity is negative (-$97m) with $325m debt. Can't say what it earns in 5-10 years"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Ironwood FY2026 guidance $450-475m revenue (Yahoo copy of company release); price Webull pre_close = close 2026-12-21"
+notes: "Deep dive 2026-12-22 (Duet small cap lane). Too hard. Reference only: owner earnings after the 2027 price cut guessed at $120m and shrinking [Inference]."
+
+market:
+  price: 6.495
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 168.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 325
+  lease_liabilities: 0
+  cash: 86
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 390, net_income: 106, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2021, revenue: 414, net_income: 528, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 32, other_adjustments: 0}
+  - {year: 2022, revenue: 411, net_income: 175, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 443, net_income: -1002, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2024, revenue: 351, net_income: 1, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2025, revenue: 296, net_income: 24, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 29, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 120   # after 2027 Medicare price, reference only [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: -0.10
+  growth_6_10: -0.20
+  terminal_growth: -0.05
+  discount_rate: 0.11
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
