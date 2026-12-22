@@ -592,7 +592,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-133 | ~~BEP~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (hard to understand): Brookfield structure (LP units, BEPC shares, many partly owned funds); losses to unitholders every year 2020-25 while paying ~$1.3-2.1/unit; no deep dive | 2026-12-22 |
 | IM-134 | ~~FRO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): crude tanker owner earning spot rates; net income -$15M (2021) to $656M (2023); trailing EPS ~$9.4 vs $1.70 for 2025 as rates spiked in 2026; no deep dive | 2026-12-22 |
 | IM-135 | ~~EQX~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): gold miner, price taker; losses or tiny profit 2022-23 and 2025 continuing ops; shares 304m to ~1.2B since 2022 (Calibre, Greenstone deals); no deep dive | 2026-12-22 |
-| IM-136 | SUZ | materials | neutral | Duet | to do | Large lane, no write-up yet: Suzano (Brazil, pulp), $10.3B; from IMS-173 (Webull 2026-12-22) | 2026-12-22 |
+| IM-136 | ~~SUZ~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, not buyable (buy price $0; intrinsic $8.75; price $8.44, ~5.9%/yr) | 2026-12-22 |
 | IM-137 | TX | materials | neutral | Duet | to do | Large lane, no write-up yet: Ternium (steel, Mexico/Brazil/Argentina), $10.2B; from IMS-174 (Webull 2026-12-22) | 2026-12-22 |
 | IM-138 | STN | business_services | neutral | Duet | to do | Large lane, no write-up yet: Stantec (Canada, engineering design), $10.0B; from IMS-175 (Webull 2026-12-22) | 2026-12-22 |
 | IM-139 | IAG | materials | neutral | Duet | to do | Large lane, no write-up yet: IAMGOLD (Canada), $9.5B; from IMS-177 (Webull 2026-12-22) | 2026-12-22 |

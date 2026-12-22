@@ -8392,3 +8392,5 @@ Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: 
 ## 2026-12-22 — SOHU — Too hard (Duet)
 - SOHU: Too hard. The business has lost money every year since 2022, and 2025's profit was a one-off tax gain. The price is far below its cash, but that cash is in China and keeps funding the losses.
 - Revisit: after a full year of operating profit, or if management commits to returning the cash.
+## 2026-12-22 — SUZ — Watch, not buyable (buy price $0) (Duet, large industrials/materials/energy/utilities lane)
+Suzano (Brazil, eucalyptus pulp). Watch, not buyable: the 20%-a-year price is below zero (-$0.66) because net debt ~US$16B exceeds the ~$10.4B market value; intrinsic ~$8.75 (intrinsic less 40% $5.25) vs $8.44 (Dec 21 close), expected ~5.9%/yr. ~12x mid-cycle unlevered owner earnings of ~$2.3B (EBITDA ~BRL 22.7B less sustaining capex, tax, leases). Lowest-cost producer, but reported profit swings with BRL on dollar debt. Lean pass on Webull only; TODO read 20-F. High risk, MOS 40%, exit 9x, 11% discount.

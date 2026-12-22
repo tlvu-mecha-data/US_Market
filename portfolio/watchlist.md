@@ -1304,6 +1304,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TRP](../industries/energy/TRP/research.md) | energy | neutral | $67.44 | 2026-12-21 | $32.99 | **$0.98** | 6804.9% above | -0.4% | — | -7.4% | EV/OE 24.3x | 2026-12-22 |
 |  | [MTN](../industries/restaurants_leisure/MTN/research.md) | restaurants_leisure | neutral | $125.97 | 2026-12-21 | $45.39 | **$1.40** | 8918.8% above | -1.3% | 27.1% | — | EV/OE 20.3x | 2026-12-22 |
 |  | [ENB](../industries/energy/ENB/research.md) | energy | neutral | $48.26 | 2026-12-21 | $23.54 | **$0.00** | target ≤ 0 | -0.2% | — | — | EV/OE 24.0x | 2026-12-22 |
+|  | [SUZ](../industries/materials/SUZ/research.md) | materials | neutral | $8.44 | 2026-12-21 | $8.75 | **$0.00** | target ≤ 0 | 5.9% | 68.5% | — | EV/OE 12.0x | 2026-12-22 |
 
 ### Held or tracked without a buy price
 
