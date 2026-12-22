@@ -4656,3 +4656,9 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 ## 2026-12-22 — BTSG (BrightSpring) — Watch, buy price $14.94 (Duet)
 - Price $69.55 (close 2026-12-21). Unlevered owner earnings ~$435m [Inference], EV/OE ~39x. Intrinsic ~$35.57. Expected ~−6%/yr. High risk, 35% MOS.
 - Main risk: government payment rates and drug pricing rules; profitable only since 2025.
+## 2026-12-22 — CNC (Centene) — Watch at $17.36 (Duet)
+- Decision: Watch, high risk. Buy price $17.36 vs $64.15 (Dec 21 close); ~3.4% a year; intrinsic ~$82 on normal EPS ~$6.50.
+- Why: 1-2% margins, $6.7B loss in 2025, marketplace members down 42%; ROE ~2% average; fails 20c.
+- Method: unlevered owner earnings ~$3.7B, EV/OE 12.8x, growth 4%, exit 10x, MOS 40%; insurer cash treated as operating.
+- Review on: 2026 results and 2027 guide (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CNC"
+name: "Centene Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Medicaid and ACA marketplace insurer on ~1-2% margins; state rates and federal subsidy rules decide profit; lost $6.7B in 2025; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Centene Q3 2026 8-K exhibit 99.1 (Oct 27, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). 2025: net loss $6.67B after ~$7.3B of goodwill write-downs and marketplace losses (subsidy expiry, sicker members) [Inference from unusual items]. 2026 guide raised: adjusted EPS > $5.20, GAAP > $3.46, revenue $196.5-200.5B, benefit ratio 90.4-91.1% [Reference]. Membership 30 Sep 2026 vs a year earlier: Medicaid 11.9m (12.7m), Marketplace 3.4m (5.8m), Medicare 0.95m, PDP 8.9m [Reference]. Debt $15.5B, debt to capital 41.1%; only $175M of cash free at the parent; buying back 2027-28 bonds [Reference]. Insurer treatment as UNH/CI/ELV/CVS/HUM: cash and investments back policies, not taken off EV."
+
+market:
+  price: 64.15
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 495
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 88
+  long_term_debt: 15454
+  lease_liabilities: 0
+  cash: 0                   # insurer: $39.9B cash and investments, $38.4B of it regulated
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 100
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 60116, net_income: 900, dividends: 0, buybacks_net: -2708, equity_end: 10900, d_and_a: 495, capex: 675, sbc: , interest_expense: 323, other_adjustments: 0}
+  - {year: 2019, revenue: 74639, net_income: 1321, dividends: 0, buybacks_net: 75, equity_end: 12550, d_and_a: 643, capex: 730, sbc: , interest_expense: 374, other_adjustments: 0}
+  - {year: 2020, revenue: 111115, net_income: 1808, dividends: 0, buybacks_net: 626, equity_end: 25800, d_and_a: 1259, capex: 869, sbc: , interest_expense: 725, other_adjustments: 0}
+  - {year: 2021, revenue: 125982, net_income: 1347, dividends: 0, buybacks_net: 297, equity_end: 26800, d_and_a: 1476, capex: 910, sbc: , interest_expense: 658, other_adjustments: 0}
+  - {year: 2022, revenue: 144547, net_income: 1202, dividends: 0, buybacks_net: 3026, equity_end: 24300, d_and_a: 1553, capex: 1004, sbc: , interest_expense: 657, other_adjustments: 0}
+  - {year: 2023, revenue: 153999, net_income: 2702, dividends: 0, buybacks_net: 1589, equity_end: 25800, d_and_a: 1293, capex: 799, sbc: , interest_expense: 688, other_adjustments: 0}
+  - {year: 2024, revenue: 163071, net_income: 3305, dividends: 0, buybacks_net: 3078, equity_end: 26500, d_and_a: 1241, capex: 644, sbc: , interest_expense: 688, other_adjustments: 0}
+  - {year: 2025, revenue: 194777, net_income: -6674, dividends: 0, buybacks_net: 438, equity_end: 19960, d_and_a: 1275, capex: 767, sbc: , interest_expense: 647, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3700   # UNLEVERED [Inference]. Normal adjusted EPS ~$6.50 (2022-24 ran $6.40-7.10; 2026 guide > $5.20)
+                                    # x 495m = ~$3.2B; + after-tax interest ~$0.5B. Adjusted EPS leaves out ~$0.3B of amortization a year.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                  # [Inference] Medicaid rates catch up; marketplace smaller
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50                # no dividend; buybacks and debt paydown
+  holding_years: 5
+  exit_ev_oe: 10                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
