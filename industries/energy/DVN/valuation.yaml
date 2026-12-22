@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DVN"
+name: "Devon Energy Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # oil and gas producer: profits follow oil and gas prices (2020 loss $2.7B); merged with Coterra in 2026 (all stock, shares ~1.8x); MOS 35% like COP
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (Devon alone), Q3 2026 balance sheet (combined); Devon Q3 2026 results summary (24/7 Wall St., Nov 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Coterra merger closed mid-2026; Q3 2026 first full combined quarter. Q3: adjusted EPS $1.42, adjusted FCF $2.01B, production 1,668 MBoe/d; returned $1.53B (buybacks $617M); $8B buyback program ($7.4B left). Synergy target >= $1B/yr by end 2027. Pending $4.2B Eagle Ford sale (~$3.5B net for buybacks and debt). Gross debt target $9B early 2027. Shares 1,141M (633M for Devon alone in 2025)."
+
+market:
+  price: 42.06
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1141
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 834
+  long_term_debt: 9844
+  lease_liabilities: 0
+  cash: 61
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 6220, net_income: -357, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4828, net_income: -2684, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 12206, net_income: 2783, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 19169, net_income: 5958, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 15258, net_income: 3747, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 15940, net_income: 2891, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 17188, net_income: 2642, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5300  # [Inference] mid-cycle (~$70 oil, ~$3.50 gas), unlevered, combined: Q3 adjusted EPS $1.42 x 4 x 1,141M =
+                                   # ~$6.5B at ~$85 oil; less ~$2.3B after tax for lower oil, plus ~$0.7B for higher gas than Q3's weak
+                                   # prices = ~$4.9B + ~$0.45B after-tax interest. Synergies (>=$1B/yr by 2027) shown as growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
