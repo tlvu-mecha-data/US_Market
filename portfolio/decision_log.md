@@ -3778,3 +3778,6 @@ Format:
 - Method: unlevered OE ~$1.55B; EV $57.7B; growth 10%/8%, exit 25x, MOS 30%. Webull + Q3 2026 8-K Ex. 99.1.
 - Review on: Q4 2026 results and 2027 guide (early Feb 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — ESTC (Elastic) — Too hard (Duet)
+- Price: $80.70. Reason: no owner earnings after stock pay (~24% of revenue); GAAP operating profit ~zero; FY2026 profit was a tax release.
+- Look again: GAAP operating margin above ~10% with stock pay below ~15% of revenue.
