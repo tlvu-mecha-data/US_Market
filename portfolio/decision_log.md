@@ -9562,3 +9562,6 @@ SOBO (South Bow, Keystone crude pipeline, spun off from TC Energy 2024). Buy $9.
 ## 2026-12-22 — LFT — Too hard (Duet)
 - LFT: Too hard. Levered apartment-loan lender with big losses; same call as NLY, AGNC and STWD.
 - Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — BRCC — Too hard (Duet, loss-making staples pass)
+BRCC (BRC Inc.). Too hard: Losses every year since listing; sales flat since 2023; founders hold most units. Not valued. Source: Webull. Details: industries/beverages/BRCC/.
