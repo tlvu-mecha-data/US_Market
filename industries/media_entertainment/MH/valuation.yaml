@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MH"
+name: "McGraw Hill, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # K-12 and college course materials, mostly digital now; $2.56B debt; controlled by private-equity
+                           # owner Platinum Equity (only ~25M of ~191M shares trade); school budgets and AI tools are risks
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2024-FY2026 (years end Mar 31), quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Listed July 2025 [Reference]. Very seasonal (back-to-school quarters Jun and Sep are strongest). D&A ~$360M/yr includes both amortization of acquired intangibles (added back in part) and amortization of course content it creates (a real cost, kept). Interest ~$185M/yr TTM."
+
+market:
+  price: 12.94             # Webull intraday 2026-12-22 (52-week range $8.95-$17.48)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 191.5  # diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 19.2
+  long_term_debt: 2513.6
+  lease_liabilities: 27.0
+  cash: 233.0
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 1960.5, net_income: -193.0, dividends: 0, buybacks_net: 0, d_and_a: 366.4, capex: 0, sbc: , interest_expense: 326.4, other_adjustments: 0}
+  - {year: 2025, revenue: 2101.3, net_income: -85.8, dividends: 0, buybacks_net: 0, d_and_a: 362.4, capex: 0, sbc: , interest_expense: 293.4, other_adjustments: 0}
+  - {year: 2026, revenue: 2102.8, net_income: 35.3, dividends: 0, buybacks_net: 0, d_and_a: 361.9, capex: 0, sbc: , interest_expense: 207.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300 # UNLEVERED. TTM GAAP operating profit ~$268M + ~$40M one-offs + ~$140M amortization of acquired
+                                 # intangibles = ~$450M x (1 - 24% tax) = ~$340M; trimmed for capex and content spending [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03               # [Inference] revenue flat FY2025-26, up ~8% in H1 FY2027 on K-12 adoptions
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # debt paydown
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override: 5.31       # the 20%-a-year formula goes below zero because debt is ~half of EV; use the 35% margin-of-safety price instead [Inference]

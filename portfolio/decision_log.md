@@ -5920,3 +5920,7 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 - Price $162.71 (close 2026-12-21); about −2%/yr. Selling units (OEM sold $1.5B, Acute Care pending), ~20% adjusted margin on ~$2.27B; EV ~23x owner earnings ~$335m. Fails 20c.
 
 Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.8B (operating EPS ~$3). EV $34.7B, 12.4x. Exit 10x, MOS 40% (high risk). Intrinsic $29.55. Expected ~5.9%/yr. Q3 2026 operating EPS $0.71, FCF $1.13B; >$1B cost uplift targeted. Fails 20-cent test.
+## 2026-12-22 — MH (McGraw Hill) — Watch, buy price $5.31 (manual) (Duet)
+- Price $12.94 (Webull 2026-12-22). Owner earnings ~$300M; EV ~$4.9B (~16x); $2.56B debt; fair value ~$8. Expected ~2%/yr.
+- 20%-a-year formula goes below zero because of debt; buy price set at the 35% margin-of-safety price. Main risk: school budgets/AI with high debt.
+- Write-up: industries/media_entertainment/MH/.

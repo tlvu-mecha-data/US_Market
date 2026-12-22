@@ -926,8 +926,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M65 | ~~CLS~~ | tech_hardware | see industry | Duet | done | Watch, buy $99.70 vs $224.70 (~-2%/yr) | 2026-12-22 |
 | M66 | ~~FLEX~~ | tech_hardware | see industry | Duet | done | Watch, buy $21.83 vs $83.48 (~-5%/yr) | 2026-12-22 |
 | M67 | ~~ALAB~~ | semiconductors | see industry | Duet | done | Watch, buy $91.80 vs $206.28 (~3%/yr) | 2026-12-22 |
-| M68 | MH | media_entertainment | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; McGraw Hill, Inc., $2.48B | 2026-12-22 |
-| M69 | ADEA | telecom_cable | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Adeia Inc., $1.93B | 2026-12-22 |
+| M68 | ~~MH~~ | media_entertainment | see industry | Duet | done | Watch, buy $5.31 (manual) vs $12.94 (~2%/yr, high debt) | 2026-12-22 |
+| M69 | ADEA | telecom_cable | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Adeia Inc., $1.93B | 2026-12-22 |
 | M70 | ZD | telecom_cable | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; ZIFF DAVIS, INC., $1.68B | 2026-12-22 |
 | M71 | RDVT | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Red Violet, Inc., $1.15B | 2026-12-22 |
 | M72 | EVER | internet_platforms | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; EverQuote, Inc., $1.02B | 2026-12-22 |
