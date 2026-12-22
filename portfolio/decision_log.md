@@ -2946,3 +2946,6 @@ Format:
 - Method: EV/owner earnings ~$1.0B; EV $16.8B = 16.8x; growth 6%, 90% paid out, exit 13x, MOS 40%. Webull FY2018-25 + Q3 2026 release.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/4x2UVo3JNB3JgjzGyD1iTv
+## 2026-12-22 — AMD — Watch, buy price $179.93
+- Biggest risk: AI chip demand and Nvidia; price assumes fast growth
+- Write-up: see the company folder (Duet tech lane).
