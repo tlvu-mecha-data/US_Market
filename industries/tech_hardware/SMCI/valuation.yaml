@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SMCI"
+name: "Super Micro Computer, Inc."
+industry: "tech_hardware"
+type: operating
+status: too_hard
+too_hard_reason: "Profits do not turn into cash (operating cash -$6.8B in FY2026 as inventory and receivables grew ~$9.6B), funded by $5.7B of new shares and $4.2B of redeemable preferred; history of accounting problems. Reference price only."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year ends Jun 30), quarterly Q2 FY2026-Q1 FY2027, Q1 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2019-26 $0.14, 0.16, 0.21, 0.53, 1.14, 1.91, 1.67, 3.26 (split-adjusted). TTM revenue 53,991 (Q1 FY2027 alone 19,946), TTM net income 3,656 before preferred. Operating cash FY2022-26: -441, 664, -2,486, 1,660, -6,810. Q1 FY2027: inventory 15,054, receivables 9,954, debt 8,646, redeemable preferred 4,226, cash 6,913, 659m shares (749m diluted)."
+
+market:
+  price: 26.45
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 749
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 1963
+  long_term_debt: 10909
+  lease_liabilities: 0
+  cash: 6913
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 5194, net_income: 285, dividends: 0, buybacks_net: -21, equity_end: 1457, d_and_a: 32, capex: 45, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7127, net_income: 640, dividends: 0, buybacks_net: 120, equity_end: 2000, d_and_a: 35, capex: 37, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 14990, net_income: 1153, dividends: 0, buybacks_net: -2343, equity_end: 5420, d_and_a: 41, capex: 124, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 21990, net_income: 1049, dividends: 0, buybacks_net: 179, equity_end: 6330, d_and_a: 58, capex: 127, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 39060, net_income: 2230, dividends: 0, buybacks_net: -5685, equity_end: 14000, d_and_a: 54, capex: 162, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

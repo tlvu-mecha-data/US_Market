@@ -5087,3 +5087,7 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Main risk: profit only just positive and swinging; AI could cut paid help-desk seats.
 - Write-up: `industries/software/FRSH/`.
 Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 adjusted EPS $6.05-6.15, growth ~5.5%. Fair P/B 0.82x, intrinsic $57.82, MOS 30% (low risk). Expected ~3.4%/yr. 20-cent test fails. Risks: low ROE, New York politics, new shares.
+
+## 2026-12-22 — SMCI — Too hard, reference buy price $5.79
+- Biggest risk: Profits not turning into cash; accounting history
+- Write-up: see the company folder (Duet tech lane).
