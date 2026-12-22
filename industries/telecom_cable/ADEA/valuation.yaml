@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ADEA"
+name: "Adeia Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # licenses patents on TV/video software (pay-TV guides, streaming) and chip bonding; revenue is lumpy
+                           # and depends on renewing deals or winning lawsuits; some patents expire over time
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Split from Xperi in Oct 2022 (2022 'extra items' loss is the spin-off). Q4 2025 revenue $183M included large catch-up/settlement payments; 2026 quarters ran $80-105M. Owner earnings use a 2023-2025 average with acquired-patent amortization (~$60M/yr) partly added back."
+
+market:
+  price: 17.45             # Webull intraday 2026-12-22 (52-week range $12.64-$34.08)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 114.3  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 21.0
+  long_term_debt: 359.8
+  lease_liabilities: 0
+  cash: 64.3
+  short_term_investments: 63.4
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 388.8, net_income: 67.4, dividends: 21, buybacks_net: 0, d_and_a: 93.7, capex: 0, sbc: , interest_expense: 62.6, other_adjustments: 0}
+  - {year: 2024, revenue: 376.0, net_income: 64.6, dividends: 22, buybacks_net: 0, d_and_a: 70.7, capex: 0, sbc: , interest_expense: 52.5, other_adjustments: 0}
+  - {year: 2025, revenue: 443.4, net_income: 111.1, dividends: 22, buybacks_net: 0, d_and_a: 56.6, capex: 0, sbc: , interest_expense: 40.4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 150 # UNLEVERED. Average GAAP operating profit 2023-25 ~$146M + ~$45M of patent amortization (part of
+                                 # it, since new patents must be bought or developed) = ~$190M x (1 - 20% tax) = ~$150M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.03               # [Inference] streaming and chip-bonding licenses growing; old pay-TV licenses shrinking
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # dividend $0.20, debt paydown, buybacks
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

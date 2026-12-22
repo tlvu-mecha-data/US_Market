@@ -5964,3 +5964,7 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 ## 2026-12-22 — SAP — Watch, buy price $125.53
 - Biggest risk: AI changing ERP; currency
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ADEA (Adeia) — Watch, buy price $8.07 (Duet)
+- Price $17.45 (Webull 2026-12-22). Owner earnings ~$150M (2023-25 avg); EV ~$2.27B (~15x). Expected ~3.5%/yr.
+- Patent licensing; lumpy settlements; 2026 revenue below 2025. Main risk: licensees not renewing.
+- Write-up: industries/telecom_cable/ADEA/.
