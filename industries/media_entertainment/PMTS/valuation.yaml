@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PMTS"
+name: "CPI Card Group Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # makes and personalizes debit, credit and prepaid cards for US banks and fintechs [Reference];
+                           # $251M debt; negative equity; demand tied to card reissue cycles
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, cash flow FY2024-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Revenue $375M (2021) to $544M (2025), ~$608M TTM after the 2025 Arroweye purchase (~$47M). Operating profit has stayed ~$55-60M since 2023, so margins fell from ~17% (2022) to ~9%. Interest takes ~$30M a year. Capex $18M vs D&A $22M in 2025."
+
+market:
+  price: 27.78             # Webull 2026-12-22 (52-week range $10.81-$31.25)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 12.2   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 251.1
+  lease_liabilities: 0
+  cash: 15.2
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 375.1, net_income: 15.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 30.6, other_adjustments: 0}
+  - {year: 2022, revenue: 475.7, net_income: 36.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 29.6, other_adjustments: 0}
+  - {year: 2023, revenue: 444.5, net_income: 24.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 26.9, other_adjustments: 0}
+  - {year: 2024, revenue: 480.6, net_income: 19.5, dividends: 0, buybacks_net: 8.7, d_and_a: 16.4, capex: 9.3, sbc: , interest_expense: 34.1, other_adjustments: 0}
+  - {year: 2025, revenue: 543.5, net_income: 15.0, dividends: 0, buybacks_net: 0, d_and_a: 22.5, capex: 18.2, sbc: , interest_expense: 32.5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 46  # UNLEVERED. TTM operating profit ~$57M + ~$5M acquired amortization, capex a little below
+                                 # D&A = ~$62M x 0.75 ≈ $46M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03               # [Inference] revenue +9.7% a year 2021-2025 partly from buying Arroweye; profit flat since 2023
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # debt paydown
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
