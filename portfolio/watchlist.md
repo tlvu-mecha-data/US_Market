@@ -680,6 +680,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AMG](../industries/asset_managers_brokers/AMG/research.md) | asset_managers_brokers | neutral | $384.35 | 2026-12-19 | $323.49 | **$166.30** | 131.1% above | 4.9% | 22.7% | 24.7% | EV/OE 16.8x | 2026-12-22 |
 |  | [IRMD](../industries/medical_devices/IRMD/research.md) | medical_devices | tailwind | $87.67 | 2026-12-17 | $54.15 | **$37.90** | 131.3% above | 0.9% | 21.8% | 91.0% | EV/OE 46.4x | 2026-12-18 |
 |  | [AON](../industries/insurance/AON/research.md) | insurance | neutral | $319.74 | 2026-12-22 | $212.34 | **$138.17** | 131.4% above | 7.1% | — | — | EV/OE 24.4x | 2026-12-22 |
+|  | [AUDC](../industries/tech_hardware/AUDC/research.md) | tech_hardware | neutral | $9.97 | 2026-12-22 | $7.18 | **$4.31** | 131.7% above | -0.2% | — | -105.4% | EV/OE 19.5x | 2026-12-22 |
 |  | [SANM](../industries/tech_hardware/SANM/research.md) | tech_hardware | neutral | $183.08 | 2026-12-22 | $159.83 | **$79.02** | 131.7% above | 2.6% | 13.5% | 31.1% | EV/OE 18.8x | 2026-12-22 |
 |  | [RGR](../industries/restaurants_leisure/RGR/research.md) | restaurants_leisure | neutral | $51.53 | 2026-12-21 | $34.69 | **$22.23** | 131.8% above | -4.3% | 21.3% | — | EV/OE 20.0x | 2026-12-22 |
 |  | [VIK](../industries/restaurants_leisure/VIK/research.md) | restaurants_leisure | neutral | $96.44 | 2026-12-21 | $79.31 | **$41.58** | 131.9% above | 3.2% | — | — | EV/OE 29.0x | 2026-12-21 |
@@ -764,6 +765,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NVS](../industries/pharma_biotech/NVS/research.md) | pharma_biotech | tailwind | $146.82 | 2026-12-21 | $117.85 | **$59.98** | 144.8% above | 2.3% | — | 21.3% | EV/OE 19.8x | 2026-12-22 |
 |  | [WST](../industries/medical_devices/WST/research.md) | medical_devices | tailwind | $377.83 | 2026-12-21 | $220.46 | **$154.32** | 144.8% above | 2.1% | 23.7% | 13.7% | EV/OE 40.1x | 2026-12-22 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
+|  | [BDL](../industries/restaurants_leisure/BDL/research.md) | restaurants_leisure | neutral | $39.76 | 2026-12-21 | $41.14 | **$16.17** | 145.8% above | 4.1% | 12.7% | 17.0% | EV/OE 13.3x | 2026-12-22 |
 |  | [LLY](../industries/pharma_biotech/LLY/research.md) | pharma_biotech | neutral | $1,315.00 | 2026-12-18 | $946.79 | **$534.30** | 146.1% above | 0.3% | 92.1% | 155.5% | EV/OE 40.2x | 2026-12-21 |
 |  | [RDVT](../industries/software/RDVT/research.md) | software | neutral | $71.41 | 2026-12-22 | $44.64 | **$29.01** | 146.1% above | 0.3% | — | 78.6% | EV/OE 60.6x | 2026-12-22 |
 |  | [GFL](../industries/business_services/GFL/research.md) | business_services | neutral | $38.45 | 2026-12-21 | $29.07 | **$15.62** | 146.2% above | 6.3% | 5.6% | — | EV/OE 24.2x | 2026-12-22 |
@@ -919,6 +921,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CR](../industries/industrial_machinery/CR/research.md) | industrial_machinery | tailwind | $227.12 | 2026-12-19 | $119.49 | **$81.97** | 177.1% above | -1.6% | — | 23.6% | EV/OE 35.8x | 2026-12-22 |
 |  | [LNTH](../industries/pharma_biotech/LNTH/research.md) | pharma_biotech | neutral | $102.44 | 2026-12-21 | $56.97 | **$36.93** | 177.4% above | -3.9% | — | — | EV/OE 24.5x | 2026-12-22 |
 |  | [FAST](../industries/business_services/FAST/research.md) | business_services | neutral | $51.84 | 2026-12-17 | $25.77 | **$18.66** | 177.8% above | -3.6% | 35.1% | 41.1% | EV/OE 43.2x | 2026-12-19 |
+|  | [ATS](../industries/industrial_machinery/ATS/research.md) | industrial_machinery | neutral | $18.28 | 2026-12-19 | $15.09 | **$6.58** | 177.9% above | 5.5% | 5.2% | -18.7% | EV/OE 17.1x | 2026-12-22 |
 |  | [MOS](../industries/materials/MOS/research.md) | materials | neutral | $21.98 | 2026-12-21 | $13.19 | **$7.91** | 177.9% above | -1.6% | 13.0% | -4.0% | EV/OE 16.5x | 2026-12-21 |
 |  | [OR](../industries/materials/OR/research.md) | materials | neutral | $34.45 | 2026-12-19 | $17.71 | **$12.40** | 177.9% above | 2.3% | 16.5% | — | EV/OE 31.3x | 2026-12-22 |
 |  | [CVS](../industries/healthcare_services/CVS/research.md) | healthcare_services | neutral | $79.11 | 2026-12-21 | $101.81 | **$28.46** | 177.9% above | 6.8% | 7.5% | -48.1% | EV/OE 13.0x | 2026-12-22 |
