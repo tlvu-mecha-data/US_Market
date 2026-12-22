@@ -3025,3 +3025,11 @@ Format:
   exit 10x, MOS 30%. Webull FY2018-25, Q3 2026 8-K Ex. 99.
 - Review on: Q4 2026 results and 2027 guide (Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/JFcHrRtJZ5ZTrfmS56VwK5
+
+## 2026-12-22 — ONC (BeOne Medicines) — Watch at $262 per ADS (Duet)
+
+- Decision: Watch. Buy price $262.27 per ADS (20%-a-year price; intrinsic ~$440 less 35%). Price $447.76; ~6.5%/yr.
+- Why: Brukinsa-led growth, profitable since 2025 (op. margin 22% in Q3 2026), net cash $3.8B; but one drug, US-China risk,
+  no retained profits to test (deficit −$7.5B). EV/OE ~38x.
+- Method: unlevered OE ~$1.3B; growth 20%/10%; exit 20x; MOS 35%. Webull.
+- Review on: FY2026 results (Feb 2027).

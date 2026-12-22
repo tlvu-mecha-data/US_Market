@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS, diluted (1 ADS = 13 ordinary shares).
+
+ticker: "ONC"
+name: "BeOne Medicines Ltd."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # one drug (Brukinsa) is most of revenue; China and US-China policy risk; profitable only since 2025
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price per ADS. TODO: check against the Q3 2026 10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). Formerly BeiGene; Swiss-domiciled since 2025. Units are ADS (1 ADS = 13 shares): Q3 2026 diluted 1,525m shares = 117.3m ADS. Stock pay already a cost in operating income."
+
+market:
+  price: 447.76            # USD per ADS, close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 117.3  # ADS equivalent of 1,525m diluted shares (Q3 2026)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 355
+  long_term_debt: 1632
+  lease_liabilities: 0
+  cash: 5781
+  short_term_investments: 0
+  operating_cash_needed: 330   # [Guess] ~5% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 2459, net_income: -882, dividends: 0, buybacks_net: 0, equity_end: 3537, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3810, net_income: -645, dividends: 0, buybacks_net: 0, equity_end: 3332, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5343, net_income: 287, dividends: 0, buybacks_net: 0, equity_end: 4361, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1300  # UNLEVERED. TTM operating income $1,179m, Q3 2026 run-rate $1,675m; midpoint ~$1.4B x (1 - 15% tax)
+                                   # = $1.2B + D&A ~$0.18B - capex ~$0.16B = ~$1.2-1.3B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.20                 # [Inference] revenue +40% in 2025, +~30% TTM; margins rising from 18% toward 25-30%
+  growth_6_10: 0.10
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.25          # [Inference]
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] Brukinsa patents into the 2030s; pipeline unproven
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

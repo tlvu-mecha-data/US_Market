@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~7% (2024, 2025) on buyout equity (goodwill + intangibles $21.5B of $40B assets) |
 | $ earned per $1 retained | **Not meaningful yet**: 2021 buyout, 2025 IPO; tool's 64c comes from a weak 2023 base |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/NWiy9YQXrAdiYuGTgdfwTG
+
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive in Duet (2026-12-22), lean pass. Numbers: Webull annual 2022-2025 and quarters to Q3 2026. Not on the S&P 500
 > lane's list. TODO: check against the 10-Q and IPO prospectus.
