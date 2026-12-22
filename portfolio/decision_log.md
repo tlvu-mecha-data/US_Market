@@ -7350,3 +7350,7 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: Too hard (rule 7 regulatory red flag; rule 2 boom earnings). Price $90.98, 2.4x book, 9x 2025 EPS.
 - Why: China's regulator (Dec 2022) called its cross-border service to mainland clients illegal; 2025 profit doubled in a trading boom.
 - Review when: legal path for mainland clients, and results through a quiet market.
+## 2026-12-22 — TEM (Tempus AI) — Too hard (Duet)
+- Decision: Too hard (losses every year). What-if intrinsic ~$78 vs $71.22 (Dec 21 close).
+- Why: never profitable; $1.35B convertibles; ~10x sales.
+- Review on: first year of positive free cash flow.
