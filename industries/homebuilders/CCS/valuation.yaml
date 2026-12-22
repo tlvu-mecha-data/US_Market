@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CCS"
+name: "Century Communities, Inc."
+industry: "homebuilders"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # entry-level, thin margins (15% gross Q3 2026), homebuilding debt to capital 36.8%; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 28, 2026); Webull close 2026-12-21"
+notes: "Q3 2026 release: home sales revenue 842.5, deliveries 2,442 (-1.8%), ASP $345.0k (-10.2%), homebuilding GM 15.0% (17.3% ex $19.6M impairment; adjusted 19.3%), SG&A 14.1%, net income 12.6, EPS $0.44 (adjusted $1.01); net new contracts 2,284 (-4.3%); backlog 1,106 homes / $414M; 343 communities; lots 60,969 (33,473 owned). Cash 86.1; homebuilding debt 1,491.9; homebuilding debt to capital 36.8%, net 34.9%; BVPS $90.61; buybacks $11.6M. 9M EPS $2.54 (adjusted $3.22). FY2026 guide: 9,350-9,650 deliveries (incl. 100 from HistoryMaker acquisition), home sales revenue $3.3-3.4B."
+
+market:
+  price: 41.97
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 28.6    # 28.26m shares (Webull), plus dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1492      # homebuilding debt only; mortgage warehouse lines (~$320M) excluded, matched by mortgage loans held for sale
+  lease_liabilities: 0
+  cash: 86
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull; equity_end approximated as BVPS x diluted shares.
+history:
+  - {year: 2018, revenue: 2147, net_income: 96, dividends: 0, buybacks_net: , equity_end: 866, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 2536, net_income: 113, dividends: 0, buybacks_net: , equity_end: 1002, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3161, net_income: 206, dividends: 0, buybacks_net: , equity_end: 1290, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 4216, net_income: 499, dividends: 15, buybacks_net: , equity_end: 1798, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4506, net_income: 525, dividends: 26, buybacks_net: , equity_end: 2233, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3692, net_income: 259, dividends: 30, buybacks_net: , equity_end: 2419, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4398, net_income: 334, dividends: 33, buybacks_net: , equity_end: 2717, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4118, net_income: 148, dividends: 35, buybacks_net: , equity_end: 2712, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 240   # [Inference] ~6.3% net margin on ~$3.8B revenue (2018-19 4.5%, 2021-22 ~11.7%, 2023-24 7.0-7.6%, 2025 3.6%);
+                                   # FY2026 likely ~$95M (EPS ~$3.3) on guidance.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

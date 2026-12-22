@@ -2658,3 +2658,8 @@ Format:
 ## 2026-12-21 — OSK — Watch, buy $68.90 (Duet)
 - Price $134.15 (Webull close), ~15x normal owner earnings ($600M). Intrinsic $129; 20%-a-year price $68.90; ~5%/yr expected.
 - Record $15.1B backlog but 2026 guide cut (adj. EPS $8.50-9.50); margins ~6%; 20-cent test fails (7-10c). Research: `industries/autos/OSK/`.
+
+
+## 2026-12-22 — CCS — Watch, buy $8.72 (Duet)
+- Price $41.97 (Webull close 2026-12-21), 0.46x book. Intrinsic $68; 20%-a-year price $8.72 (MOS 40%); ~8%/yr on normal OE $240M, ~-3% if $150M.
+- Homebuilding debt to capital 36.8% (highest studied), Q3 GM 15.0%, FY2026 guide cut; 20-cent test fails (1-8c). Research: `industries/homebuilders/CCS/`.
