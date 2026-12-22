@@ -808,6 +808,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GPI](../industries/retail/GPI/research.md) | retail | neutral | $262.55 | 2026-12-21 | $361.85 | **$89.85** | 192.2% above | 9.4% | 27.1% | 2.7% | EV/OE 12.0x | 2026-12-22 |
 |  | [MOG-A](../industries/industrial_machinery/MOG-A/research.md) | industrial_machinery | tailwind | $339.58 | 2026-12-19 | $191.02 | **$116.14** | 192.4% above | -1.4% | 14.1% | 39.3% | EV/OE 31.0x | 2026-12-22 |
 |  | [KNF](../industries/materials/KNF/research.md) | materials | neutral | $51.56 | 2026-12-19 | $46.71 | **$17.63** | 192.5% above | 5.5% | 13.0% | 4.3% | EV/OE 17.6x | 2026-12-22 |
+|  | [PNW](../industries/utilities/PNW/research.md) | utilities | tailwind | $98.85 | 2026-12-21 | $48.28 | **$33.80** | 192.5% above | 3.9% | — | 3.1% | P/B 1.60x | 2026-12-22 |
 |  | [DOCU](../industries/software/DOCU/research.md) | software | neutral | $79.60 | 2026-12-21 | $38.85 | **$27.20** | 192.7% above | -7.0% | 21.6% | — | EV/OE 35.9x | 2026-12-22 |
 |  | [FANG](../industries/energy/FANG/research.md) | energy | neutral | $171.13 | 2026-12-21 | $154.61 | **$58.44** | 192.8% above | 3.3% | — | — | EV/OE 13.7x | 2026-12-22 |
 |  | [NVDA](../industries/semiconductors/NVDA/research.md) | semiconductors | tailwind | $137.77 | 2026-12-17 | $85.18 | **$46.85** | 194.1% above | -3.4% | 105.9% | 172.4% | EV/OE 29.2x | 2026-12-18 |
