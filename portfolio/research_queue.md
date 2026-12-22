@@ -1383,7 +1383,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M128 | ~~MCS~~ | media_entertainment | see industry | Duet | done | Second look 2026-12-22: Watch, buy $5.66 vs $25.04 (~-6%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M129 | ~~OOMA~~ | it_services | see industry | Duet | done | Second look 2026-12-22: Watch, buy $3.52 vs $25.76 (~-17%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M130 | ~~LZ~~ | it_services | see industry | Duet | done | Watch, buy $2.58 vs $4.12 (~5.5%/yr) | 2026-12-22 |
-| M131 | ~~DSP~~ | internet_platforms | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M131 | ~~DSP~~ | internet_platforms | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Viant Technology: GAAP operating profit about zero TTM ($12.7M, -$4.0M, -$3.9M, $1.9M in Q4 2025-Q3 2026, ~$7M on ~$413M revenue), and most of the equity sits with the founders' operating units (Up-C structure). No owner earnings to value. Stays Too hard. | 2026-12-22 |
 | M132 | ~~ZIP~~ | internet_platforms | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
 | M133 | ~~TBLA~~ | internet_platforms | see industry | Duet | done | Watch, buy $1.11 vs $1.95 (~4.8%/yr) | 2026-12-22 |
 | M134 | ~~MNTN~~ | media_entertainment | see industry | Duet | done | Watch (close to buy), buy $5.96 vs $6.28 (~17.6%/yr) Annual-report check 12-22: buy $5.96 held. | 2026-12-22 |

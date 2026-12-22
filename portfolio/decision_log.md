@@ -11810,3 +11810,7 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 ## 2026-12-22 — SFNC, WSFS, INDB — filing checks: buy prices unchanged (Duet)
 - Simmons: back to profit after the 2025 bond-sale loss. WSFS: EPS +34%, $213m buybacks; $597m unrealized bond losses in book. Independent Bank: EPS +82% as 2025 deal costs fell away. Prices: Webull close 2026-12-22.
+
+## 2026-12-22 — DSP — second look, stays Too hard (Duet)
+
+- Viant Technology: GAAP operating profit about zero TTM ($12.7M, -$4.0M, -$3.9M, $1.9M in Q4 2025-Q3 2026, ~$7M on ~$413M revenue), and most of the equity sits with the founders' operating units (Up-C structure). No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
