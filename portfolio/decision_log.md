@@ -6443,3 +6443,10 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 ## 2026-12-22 — UMC — Watch $9.21 vs $13.26 (~9%/yr); fails 20c (-13c)
 - Biggest risk: Chinese capacity, cycle, Taiwan
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — VRRM (Verra Mobility) — Too hard (Duet mid/small cap lane)
+
+- Decision: Too hard (unpredictable). Price $1.60 (2026-12-19). Reference 20%-a-year price $2.35, not relied on.
+- Why: Avis contract ended then repriced much lower in 2026, CEO and CFO left; price under 1.5x the company's own adjusted EPS
+  guidance means the market expects much worse; debt $1.03B vs ~$0.25B market value.
+- Method: reference EV/owner earnings ~$220M, no growth, exit 8x, MOS 50%.
+- Look again when: Q4 2026 results and the new CEO's plan, with contract terms and debt maturities clear.

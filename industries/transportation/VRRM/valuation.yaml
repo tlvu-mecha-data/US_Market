@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Too hard: future profit can't be estimated with confidence (see notes). Numbers kept for reference only.
+# OE reference: [Inference] TTM to Q3 2026 operating profit 127 + one-off costs 107 = ~234 x (1-0.27) = ~171 + deal amortisation
+# ~50 (est.) = ~220, before the lower-priced Avis deal is fully in the numbers.
+ticker: VRRM
+name: Verra Mobility Corporation
+industry: transportation
+type: operating
+status: too_hard
+too_hard_reason: 'unpredictable: lost or repriced its biggest rental-car contract, CEO and CFO left in 2026, debt about 4x the share price value'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price and news headlines
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Toll and traffic-fine handling for rental car fleets (Hertz, Avis,
+  Enterprise), red-light and speed cameras for cities and school zones, and parking software [Reference]. May 2026 Avis said it would
+  end its contract (about $135-145M of yearly revenue); July 2026 a new framework deal on much worse terms; CEO left June 2026, CFO
+  left Nov 2026 [Reference, news headlines]. Stock $23.40 high to $1.60. Debt 1,033 vs cash 141 at Q3 2026.
+market:
+  price: 1.60
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 152
+balance_sheet:
+  short_term_debt: 10
+  long_term_debt: 1023
+  lease_liabilities: 0
+  cash: 141
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 551, net_income: 41, dividends: 0, buybacks_net: 0, equity_end: 470, d_and_a: 117, capex: 25, sbc: 0}
+- {year: 2022, revenue: 742, net_income: 92, dividends: 0, buybacks_net: -1, equity_end: 560, d_and_a: 139, capex: 48, sbc: 0}
+- {year: 2023, revenue: 817, net_income: 57, dividends: 0, buybacks_net: -67, equity_end: 690, d_and_a: 113, capex: 57, sbc: 0}
+- {year: 2024, revenue: 879, net_income: 31, dividends: 0, buybacks_net: 196, equity_end: 530, d_and_a: 109, capex: 71, sbc: 0}
+- {year: 2025, revenue: 979, net_income: 137, dividends: 0, buybacks_net: 132, equity_end: 540, d_and_a: 114, capex: 119, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 220
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.0
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.2
+  margin_of_safety: 0.5
+  buy_price_override: null
