@@ -5714,3 +5714,5 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 - Method: reference EV/owner earnings ~$285M unlevered (floor plan excluded); EV $4.0B = 14.0x; growth 3%/2%, exit 10x, MOS 40%.
 - Review on: non-vehicle debt below ~$1.2B.
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — PAHC (Phibro Animal Health) — Watch at $9.32 (Duet mid/small lane)
+- Price $35.75 (close 2026-12-21); ~3%/yr. Profit up after the debt-funded Zoetis feed-additive deal; EV ~16x owner earnings ~$135m; debt $735m.

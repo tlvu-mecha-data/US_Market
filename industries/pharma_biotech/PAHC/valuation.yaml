@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PAHC"
+name: "Phibro Animal Health Corporation"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (June year end), Q1 FY2027 balance sheet (Sep 2026) (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Medicated feed additives, vaccines and nutrition for poultry, pigs and cattle, plus mineral nutrition and performance products; bought Zoetis's feed-additive line in 2024 with debt. Revenue $833m (FY2021) to $1.52B (FY2026). Operating income $53m (FY2024) to $194m (FY2026). Owner earnings ~$135m unlevered = FY2026 operating income after 27% tax, less extra plant spending [Inference]. Debt $735m, cash $83m. Family controls through Class B shares."
+
+market:
+  price: 35.75             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 41.0   # FY2026 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 25
+  long_term_debt: 710
+  lease_liabilities: 0
+  cash: 83
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 13
+
+history:
+  - {year: 2021, revenue: 833, net_income: 54, dividends: 19, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2022, revenue: 942, net_income: 49, dividends: 19, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2023, revenue: 978, net_income: 33, dividends: 19, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 18, other_adjustments: 0}
+  - {year: 2024, revenue: 1018, net_income: 2, dividends: 19, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 42, other_adjustments: 0}
+  - {year: 2025, revenue: 1296, net_income: 48, dividends: 19, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 42, other_adjustments: 0}
+  - {year: 2026, revenue: 1518, net_income: 100, dividends: 20, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 57, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 135
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
