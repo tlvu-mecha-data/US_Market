@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LUV"
+name: "Southwest Airlines Co."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # airline: fuel, labor, Boeing-only fleet; business model changed 2025-26 (bag fees, assigned seats, premium seats) under Elliott pressure; profit leans on credit-card deal and aircraft sale gains; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Southwest Q3 2026 results (Oct 21, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 revenue $8.4B (+21%, RASM +21.6% record), GAAP EPS $0.55, adjusted $0.66, adjusted operating margin 5.4% despite +$821M fuel. Q3 included $214M gains on asset sales ($118M sale-leaseback). 2026 adjusted EPS $2.60-2.85; Q4 $0.55-0.80 at ~$4.55/gal fuel. Net capex 2026 $2.5-2.75B; 67 Boeing 737 deliveries in 2026. $1.25B buybacks in 9 months, none in Q3; $1.5B new debt. Liquidity $5.6B. Capital Markets Day March 2, 2027 with multi-year targets. Operating lease liabilities not in Webull debt (~$1.5B, Inference, TODO: 10-K)."
+
+market:
+  price: 42.20
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 490
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2153
+  long_term_debt: 3734
+  lease_liabilities: 1500
+  cash: 3624
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 22428, net_income: 2300, dividends: , buybacks_net: , equity_end: , d_and_a: 1219, capex: 1027, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 9048, net_income: -3074, dividends: , buybacks_net: , equity_end: , d_and_a: 1255, capex: 515, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 15790, net_income: 977, dividends: , buybacks_net: , equity_end: , d_and_a: 1272, capex: 511, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 23814, net_income: 539, dividends: , buybacks_net: , equity_end: , d_and_a: 1351, capex: 3946, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 26091, net_income: 465, dividends: , buybacks_net: , equity_end: , d_and_a: 1522, capex: 3553, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 27483, net_income: 465, dividends: , buybacks_net: , equity_end: , d_and_a: 1657, capex: 2080, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 28063, net_income: 441, dividends: , buybacks_net: , equity_end: , d_and_a: 1560, capex: 2673, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1100  # [Inference] unlevered. 2026 adjusted EPS ~$2.72 × ~490M ≈ $1.33B, less ~$0.35B of asset-sale
+                                   # gains, plus small net interest; maintenance capex taken as D&A (~$1.6B) though fleet capex runs
+                                   # $2.5B+. 2023-25 net income only ~$0.45-0.47B a year.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.23
+  growth_1_5: 0.05                 # [Inference] new fees and premium seats lift margins from a low base; fuel and labor offset
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
