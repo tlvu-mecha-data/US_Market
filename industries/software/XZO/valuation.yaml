@@ -1,0 +1,53 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "XZO"
+name: "Exzeo Group, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # insurance software (policy, claims, underwriting) spun out of HCI Group, which still owns most of
+                           # it and supplies most of its revenue [Reference]; Florida property insurance exposure
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; data/company_industries.csv (FY2025 revenue $217M, net income $83M)"
+notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue ~$222M TTM, GAAP operating profit ~$106.5M TTM (~48%). No debt; cash $116M and long-term investments $234M. Listed in 2026 [Inference: IPO; diluted shares jumped from 48.6M to ~87.5M]. Public float small (~11M shares)."
+
+market:
+  price: 14.01             # Webull 2026-12-22 (52-week range $12.36-$24.60)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 89.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 116.4
+  short_term_investments: 233.8   # long-term investments [Inference: securities]
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: 217.0, net_income: 82.7, dividends: 0, buybacks_net: 0, d_and_a: 0.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 81  # UNLEVERED. TTM operating profit ~$106.5M × (1 − 24% tax) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06               # [Inference] growth depends on outside insurers adopting the software
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess] one dominant related-party customer
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

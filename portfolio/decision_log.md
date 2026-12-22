@@ -8516,3 +8516,7 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 - PARR ($64.32): refiner, losses in 2020, 2021 and 2024; profit follows refining margins.
 - ATRO ($74.89): losses every year 2020-24; only 2025 profitable.
 - CENX ($27.97): aluminum smelter, losses 2020-23; 2024 profit mainly a one-off gain.
+## 2026-12-22 — XZO (Exzeo) — Watch, buy price $10.84 (Duet)
+- Price $14.01 (Webull 2026-12-22). Owner earnings ~$81M; EV ~$0.93B (~11.5x). Expected ~11%/yr.
+- Main risk: dependence on its controlling parent HCI as its main customer.
+- Write-up: industries/software/XZO/.
