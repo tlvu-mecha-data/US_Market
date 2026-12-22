@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] FY2025 operating profit 682 + 23 one-offs = 705, plus ~230 from the SPX FLOW purchase (TODO: confirm the
+# deal's profit from the 8-K/10-Q) = ~935 x (1-0.23) = ~720, plus ~80 non-cash amortisation of acquired intangibles = ~800.
+# Capex (121) close to depreciation. TTM EPS $4.85 vs $6.11 FY2025 reflects deal costs and amortisation [Inference].
+ticker: ITT
+name: ITT Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Pumps and valves for industry and energy, brake pads (Motion
+  Technologies), connectors and aerospace parts; bought SPX FLOW (2026) with new shares and debt [Reference]. Q3 2026 debt
+  3,513, cash 558; shares out 89.2M vs 79.9M diluted average in 2025.
+market:
+  price: 229.67
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 89.5
+balance_sheet:
+  short_term_debt: 707
+  long_term_debt: 2806
+  lease_liabilities: 0
+  cash: 558
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 9
+  non_operating_assets: 45
+history:
+- {year: 2020, revenue: 2478, net_income: 73, dividends: 59, buybacks_net: 80, equity_end: 2146, d_and_a: 112, capex: 64, sbc: 0}
+- {year: 2021, revenue: 2765, net_income: 316, dividends: 76, buybacks_net: 115, equity_end: 2252, d_and_a: 113, capex: 88, sbc: 0}
+- {year: 2022, revenue: 2988, net_income: 367, dividends: 88, buybacks_net: 254, equity_end: 2275, d_and_a: 107, capex: 104, sbc: 0}
+- {year: 2023, revenue: 3283, net_income: 412, dividends: 96, buybacks_net: 67, equity_end: 2547, d_and_a: 109, capex: 108, sbc: 0}
+- {year: 2024, revenue: 3631, net_income: 520, dividends: 105, buybacks_net: 119, equity_end: 2806, d_and_a: 137, capex: 124, sbc: 0}
+- {year: 2025, revenue: 3939, net_income: 488, dividends: 111, buybacks_net: -779, equity_end: 3799, d_and_a: 143, capex: 121, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 800
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

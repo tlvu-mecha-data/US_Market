@@ -3319,3 +3319,10 @@ Format:
 ## 2026-12-22 — INTC — Too hard (reference $9.14)
 - Biggest risk: Foundry turnaround may never earn a return
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ITT (ITT Inc.) — Watch at $76.22 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $76.22 (20%-a-year price; intrinsic $132.13). Price $229.67 (2026-12-19); ~0%/yr expected.
+- Why: pumps, valves, brake pads; revenue and profit up every year 2020-25, ROE ~17%, 20c passes; SPX FLOW deal (2026) doubled
+  debt to $3.5B and added new shares; TTM EPS $4.85 vs $6.11; ~47x TTM EPS.
+- Method: EV/owner earnings ~$800M incl. SPX FLOW (estimate); EV $23.6B = 29.5x; growth 7%, exit 18x, MOS 30%. Webull FY2020-25.
+- Review on: FY2026 results (Feb 2027).
