@@ -1,0 +1,46 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] TTM operating income $5.87B less Q4 2025 one-off gain $1.06B plus restructuring $0.33B = ~$5.1B, plus deal amortisation ~$0.45B = ~$5.55B; x 0.77 after tax = $4.27B; less ~$0.35B a year of bolt-on deals = ~$3.9B.
+ticker: AON
+name: Aon plc
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached broker CSV, US_Market insurance study); Webull Q4 2025-Q3 2026 income and Q3 2026 balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Insurance and reinsurance broker, risk/health/wealth consulting; bought NFP in 2024 with debt. Equity was negative in 2022-23 from buybacks, so ROE
+  is not meaningful; judged on EV/owner earnings.
+market:
+  price: 319.74
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 213
+balance_sheet:
+  short_term_debt: 1722
+  long_term_debt: 26319
+  lease_liabilities: 0
+  cash: 2017
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 116
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 3900
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

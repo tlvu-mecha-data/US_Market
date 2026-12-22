@@ -2962,3 +2962,10 @@ Format:
   Shares halved after the Aug 2026 guidance cut on type 2 drop-out; competition from other tubeless pumps.
 - Method: unlevered OE ~$400m (TTM op. income after tax + D&A − maintenance capex), EV $10.4B (26x). Webull.
 - Review on: Q4 2026 results and 2027 guide (Feb 2027).
+## 2026-12-22 — AON (Aon plc) — Watch at $138.17 (Duet)
+
+- Decision: Watch. Buy price $138.17 (20%-a-year price; intrinsic $212.34 less 25% is $159.25). Price $319.74; ~7.1%/yr expected.
+- Why: #2 global broker, capital-light, shares -25% since 2015; but debt $28B after NFP, equity negative 2022-23 (ROE n/m),
+  insurance pricing softening in 2026; 24x EV/OE.
+- Method: EV/owner earnings ~$3.9B (adjusted operating income after tax less bolt-on deals), growth 7%, exit 20x, MOS 25%.
+- Review on: Q4 2026 results (Jan 2027).
