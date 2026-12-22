@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Oct 2026 operating profit 214 (~15.8% of 1,350 sales, a record margin for a contractor) x (1-0.21)
+# = ~169 - stock pay ~10 (est.) = ~159. At a more normal ~10-12% margin OE is ~110-130. ~140 used. Interest on cash excluded.
+ticker: AGX
+name: Argan, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (January years), quarters to Oct 2026, Oct 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds natural-gas and renewable power plants for utilities and developers
+  (Gemma Power Systems), plus industrial and telecom work [Reference]. No debt; cash and investments 1,183, but ~720 is customer money
+  paid ahead (billings above work done), treated as needed. Stock fell from $803 to ~$366 in a year.
+market:
+  price: 380.25
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 14.13
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 432
+  short_term_investments: 750
+  operating_cash_needed: 720
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 509, net_income: 38, dividends: 16, buybacks_net: 0, equity_end: 350, d_and_a: 3, capex: 1, sbc: 0}
+- {year: 2023, revenue: 455, net_income: 33, dividends: 14, buybacks_net: 0, equity_end: 300, d_and_a: 2, capex: 1, sbc: 0}
+- {year: 2024, revenue: 573, net_income: 32, dividends: 15, buybacks_net: 0, equity_end: 310, d_and_a: 2, capex: 1, sbc: 0}
+- {year: 2025, revenue: 874, net_income: 85, dividends: 19, buybacks_net: 0, equity_end: 370, d_and_a: 2, capex: 2, sbc: 0}
+- {year: 2026, revenue: 945, net_income: 138, dividends: 25, buybacks_net: 0, equity_end: 450, d_and_a: 3, capex: 3, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 140
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

@@ -7396,3 +7396,6 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — IREN — Too hard (ref buy $10.11)
 - Biggest risk: dilution, technology, debt
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — AGX — Watch $147.86 vs $380.25; ~35x owner earnings; ~-5%/yr; 20c ~51c (passes)
+- Biggest risk: record contractor margins may fall; a few large fixed-price projects
+- Write-up: see the company folder (Duet mid/small cap lane).
