@@ -803,8 +803,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M9 | ~~BSY~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $18 (price $37.51, ~5%/yr; priced for quality) | 2026-12-22 |
 | M10 | ~~GWRE~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $54 (price $133.13, ~-1%/yr; ~67x owner earnings) | 2026-12-22 |
 | M11 | ~~RMBS~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $48 (price $96.78, ~3%/yr; cyclical, ~37x) | 2026-12-22 |
-| M12 | DOCN | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; DigitalOcean Holdings, Inc., $9.9B | 2026-12-22 |
-| M13 | SANM | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; SANMINA CORP, $9.7B | 2026-12-22 |
+| M12 | ~~DOCN~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (GPU cloud capex and leases leave ~no free cash flow; ~50x profit at $83.59) | 2026-12-22 |
+| M13 | SANM | tech_hardware | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; SANMINA CORP, $9.7B | 2026-12-22 |
 | M14 | AEIS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; ADVANCED ENERGY INDUSTRIES INC, $9.4B | 2026-12-22 |
 | M15 | ESTC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Elastic N.V., $8.5B | 2026-12-22 |
 | M16 | DUOL | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Duolingo, Inc., $8.4B | 2026-12-22 |

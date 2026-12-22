@@ -3655,3 +3655,6 @@ Format:
 ## 2026-12-22 — VST (Vistra) — Watch at $61.94 (Duet)
 - Price $146.13 (Webull close 2026-12-21). 2026 adjusted EBITDA guide $7.1-7.5B, 2027 $7.7-8.5B; FCF before growth $4.3-5.1B; Cogentrix (5.5 GW gas) closed Oct 2026 (Q3 release). GAAP swings with hedges; 2021 Uri loss; debt ~$24B + $2.5B preferred.
 - Owner earnings ~$5.0B unlevered (normalised); EV ~$74B = 14.9x; growth 5%/3%, exit 12x, MOS 40%: intrinsic $145.39, buy price $61.94, ~7.4%/yr. Research: `industries/utilities/VST/`.
+## 2026-12-22 — DOCN (DigitalOcean) — Too hard (Duet)
+- Price: $83.59. Reason: shift to capital-heavy GPU cloud; free cash flow after capex and GPU leases ~zero; ~50x FY2025 normal profit.
+- Look again: two years of free cash flow after lease payments, or a price under ~$30.
