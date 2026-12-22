@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GRND"
+name: "Grindr Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # dating/social app for gay, bi and trans men; app-store fees; privacy rules and past data fines;
+                           # controlling shareholders (Zage, Lu) proposed taking it private in 2025; Q3 2026 costs jumped
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2024 net loss came from a $185M warrant revaluation (non-cash). Q3 2026 operating profit only $4M as SG&A jumped to $80M (vs ~$40-50M) — cause not checked (deal costs or stock pay). Equity slightly negative after buybacks. Owner earnings use a normal margin, not Q3."
+
+market:
+  price: 18.73             # Webull intraday 2026-12-22 (52-week high $18.75)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 174.0  # diluted average Q3 2026 ~173.9m
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20.0
+  long_term_debt: 361.6
+  lease_liabilities: 0
+  cash: 49.4
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 259.7, net_income: -55.8, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 25.7, capex: 0, sbc: , interest_expense: 46.0, other_adjustments: 0}
+  - {year: 2024, revenue: 344.6, net_income: -131.0, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 16.9, capex: 0, sbc: , interest_expense: 25.6, other_adjustments: 0}
+  - {year: 2025, revenue: 439.9, net_income: 94.8, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 8.9, capex: 0, sbc: , interest_expense: 17.6, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 115 # UNLEVERED. Normal operating margin ~27% (2025 29%; H1 2026 ~28%; Q3 2026 3%) on ~$540M revenue
+                                 # = ~$145M x (1 - 21% tax) = ~$115M; capex tiny [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.14               # [Inference] revenue +28% FY2025, ~+12-15% y/y in 2026
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # buybacks (shares 187M -> 174M in 2026)
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35         # medium-high risk: control and governance, Q3 cost jump unexplained
+  buy_price_override:

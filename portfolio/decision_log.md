@@ -4813,3 +4813,8 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 ## 2026-12-22 — HPQ — Watch, buy price $12.20
 - Biggest risk: Printing decline; PC price wars and memory costs
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — GRND (Grindr) — Watch, buy price $9.74 (Duet)
+- Price $18.73 (Webull 2026-12-22, at 52-week high). Owner earnings ~$115M unlevered at a normal ~27% margin [Inference]; EV ~$3.6B = ~31x. Growth 14%/7%, exit 18x, MOS 35% (medium-high risk): intrinsic $15, ~6%/yr expected.
+- Main risk: controlling holders/take-private history and an unexplained Q3 2026 cost jump (op profit $4M).
+- Write-up: `industries/internet_platforms/GRND/`.

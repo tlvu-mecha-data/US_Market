@@ -851,8 +851,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M37 | ~~NATL~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy $11 vs $49.87 (~3%/yr) | 2026-12-22 |
 | M38 | ~~ATEN~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy $11.38 vs $45.55 (~-12%/yr) | 2026-12-22 |
 | M39 | ~~QTWO~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $27.48 vs $59.11 (~1%/yr) | 2026-12-22 |
-| M40 | GRND | internet_platforms | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Grindr Inc., $3.3B | 2026-12-22 |
-| M41 | LIF | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Life360, Inc., $3.3B | 2026-12-22 |
+| M40 | ~~GRND~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy $9.74 vs $18.73 (~6%/yr) | 2026-12-22 |
+| M41 | LIF | it_services | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Life360, Inc., $3.3B | 2026-12-22 |
 | M42 | ALRM | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Alarm.com Holdings, Inc., $3.1B | 2026-12-22 |
 | M43 | OSIS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; OSI SYSTEMS INC, $3.1B | 2026-12-22 |
 | M44 | AGYS | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AGILYSYS INC, $3.0B | 2026-12-22 |
