@@ -1001,7 +1001,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M104 | ~~STGW~~ | media_entertainment | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M105 | PENG | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.2); Penguin Solutions, Inc., $2.36B | 2026-12-22 |
 | M106 | BHE | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 38.5); BENCHMARK ELECTRONICS INC, $2.12B | 2026-12-22 |
-| M107 | ATEX | telecom_cable | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 280.2); Anterix Inc., $2.12B | 2026-12-22 |
+| M107 | ~~ATEX~~ | telecom_cable | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M108 | NLST | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 21.7); NETLIST INC, $1.99B | 2026-12-22 |
 | M109 | NCNO | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 58.4); nCino, Inc., $1.87B | 2026-12-22 |
 | M110 | UCTT | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 64.7); Ultra Clean Holdings, Inc., $1.76B | 2026-12-22 |
@@ -1009,7 +1009,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M112 | WOLF | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 1.0); WOLFSPEED, INC., $1.47B | 2026-12-22 |
 | M113 | PDFS | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 90.7); PDF SOLUTIONS INC, $1.45B | 2026-12-22 |
 | M114 | RPD | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 100.1); Rapid7, Inc., $1.40B | 2026-12-22 |
-| M115 | BAND | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 186.0); Bandwidth Inc., $1.40B | 2026-12-22 |
+| M115 | BAND | software | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 186.0); Bandwidth Inc., $1.40B | 2026-12-22 |
 | M116 | CXM | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.4); Sprinklr, Inc., $1.37B | 2026-12-22 |
 | M117 | SBGI | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 13.3); Sinclair, Inc., $1.34B | 2026-12-22 |
 | M118 | ~~GDYN~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
