@@ -4222,3 +4222,7 @@ Format:
   basin, debt $9.2B, pays out nearly all cash.
 - Method: EV/owner earnings ~$2.1B before interest; EV $26.8B = 12.7x; growth 3%, exit 11x, MOS 35%. Webull FY2020-25.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — BOX (Box) — Watch, buy price $8.75 (Duet)
+- Price $45.92 (Webull 2026-12-22). Owner earnings ~$105M unlevered on GAAP profit (stock pay ~$230M counted as cost) [Inference]; EV ~$7.2B incl. $495M preferred = ~68x. Growth 12%/6%, exit 20x, MOS 30%: intrinsic $13, about −10%/yr expected.
+- Main risk: stock pay larger than profit; ~9% growth against Microsoft/Google bundles.
+- Write-up: `industries/software/BOX/`.
