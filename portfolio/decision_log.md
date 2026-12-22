@@ -8511,3 +8511,8 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 - Decision: **Too hard** (business just changed shape). Price $7.21 (Dec 21 close).
 - Why: 2026 WHP Global brand JV; retailer near breakeven after royalties; president let go; market value below the book value of the brand stake, but terms not read.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — PARR, ATRO, CENX — Too hard; no deep dive (Duet mid/small lane, US small-float list)
+- PARR ($64.32): refiner, losses in 2020, 2021 and 2024; profit follows refining margins.
+- ATRO ($74.89): losses every year 2020-24; only 2025 profitable.
+- CENX ($27.97): aluminum smelter, losses 2020-23; 2024 profit mainly a one-off gain.
