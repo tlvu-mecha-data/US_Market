@@ -3541,3 +3541,8 @@ Format:
 - Why: adviser-led wealth firm, ROE ~19% (5y); but 2.2x book, retained test fails, market/rate sensitive.
 - Method: P/B-ROE, book $68.37, normal ROE 16%, EPS ~$11 growing 7%, exit 1.8x, MOS 30%.
 - Review on: FY2027 Q1 results (Jan 2027).
+## 2026-12-22 — MANH (Manhattan Associates) — Watch, buy price $84 (Duet)
+- Price: $231.30  Buy price: $84  Intrinsic value: $111
+- Thesis: leading warehouse/supply-chain software, no debt, all cash to buybacks, EPS ~22%/yr FY2020-25.
+- Biggest risk: ~56x owner earnings; growth slowed to 4% in FY2025.
+- Write-up: industries/software/MANH/research.md (Duet mid/small cap tech lane).

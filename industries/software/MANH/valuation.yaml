@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MANH"
+name: "Manhattan Associates, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # warehouse, transport and store software for big retailers and distributors; moving customers to
+                           # cloud subscriptions; no debt; ~1/2 of revenue is consulting services
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Pays no dividend; all spare cash goes to buybacks (FY2025 $315M). Equity is small ($201M) because of buybacks, so ROE is very high."
+
+market:
+  price: 231.30            # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 58.7   # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 199.4
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 559.2, net_income: 104.7, dividends: 0, buybacks_net: 149.3, equity_end: 147.1, d_and_a: 8.6, capex: 7.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 617.9, net_income: 85.8, dividends: 0, buybacks_net: 121.5, equity_end: 142.3, d_and_a: 8.0, capex: 15.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 586.4, net_income: 87.2, dividends: 0, buybacks_net: 43.6, equity_end: 218.9, d_and_a: 8.9, capex: 2.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 663.6, net_income: 110.5, dividends: 0, buybacks_net: 120.4, equity_end: 250.6, d_and_a: 7.9, capex: 4.0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 767.1, net_income: 129.0, dividends: 0, buybacks_net: 204.5, equity_end: 226.8, d_and_a: 6.7, capex: 6.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 928.7, net_income: 176.6, dividends: 0, buybacks_net: 196.0, equity_end: 278.3, d_and_a: 5.8, capex: 4.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1042.4, net_income: 218.4, dividends: 0, buybacks_net: 286.4, equity_end: 299.1, d_and_a: 6.3, capex: 8.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1081.4, net_income: 219.9, dividends: 0, buybacks_net: 315.2, equity_end: 314.8, d_and_a: 6.3, capex: 15.5, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 240 # UNLEVERED. Q3 2026 operating profit $81.0M x 4 = $324M (TTM $279M), after ~$110M a year of
+                                 # stock pay, x (1 - 24% tax) = ~$245M; rounded to $240M. Capex ~ D&A. Interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.11               # [Inference] FY2018-25 revenue CAGR ~10%, EPS ~13%; cloud revenue growing ~20%, services slower
+  growth_6_10: 0.08
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95             # all spare cash to buybacks
+  holding_years: 5
+  exit_ev_oe: 28                 # [Guess] best-in-class niche software; has traded 40-70x
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
