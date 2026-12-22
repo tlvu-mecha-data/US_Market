@@ -7103,3 +7103,7 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — MGEE — Watch $33.02 vs $74.73; 1.9x book at ~10.5% ROE; ~4.8%/yr; 20c ~14c (fails)
 - Biggest risk: price; rate approvals
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — VIPS (Vipshop ADS): Watch at $11.87 (price just below)
+- Price $11.50 (Dec 21 close), ~3% below buy, ~29%/yr expected (mostly payouts). High risk, MOS 40%. Fails retained earnings test (8.4c), but pays out ~all profit.
+- Checked vs Q3 2026 6-K (5 ADS = 1 share, 477.2M ADS). Owner earnings ~RMB5.5B, shrinking 2%/yr. Duet consumer lane (row 92f).

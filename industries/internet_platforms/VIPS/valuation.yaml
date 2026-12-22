@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (5 ADS = 1 ordinary share [Fact, Q3 2026 results 6-K]).
+
+ticker: "VIPS"
+name: "Vipshop Holdings Limited (ADS)"
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # China consumer, shrinking revenue, competition from PDD/Douyin/Taobao, VIE; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025 (RMB), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2022-25. Checked against the Q3 2026 results 6-K (SEC, Nov 2026): 477.2M diluted ADS; Q3 revenue -4.4%, active customers 38.3M (40.1M), Q4 guide -5% to -10%; Zhengzhou and Harbin Shan Shan outlets deconsolidated in June 2026 (equity-method investees rose from RMB3.1B to RMB7.7B, which explains the Q2 non-operating gain [Inference]); SBC RMB236M a quarter; special dividend $0.73 per ADS; $300M bought back in 2026 so far. No 20-F read. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue RMB101.9B (2020), 117.1B (2021), 103.2B, 112.9B, 108.4B, 105.9B (2025); 2026 Q1-Q3 RMB26.6B / 24.7B / 20.4B. Op. income RMB5.8B (2020) -> 9.1B (2023-24) -> 8.1B (2025); 2026 Q1-Q3 2.50B / 1.50B / 1.31B. Net income 2025 RMB7.24B; Q2 2026 RMB4.31B incl. a RMB5.7B non-operating gain. Cash + ST investments RMB26.7B, LT investments RMB13.4B, ST debt RMB6.9B, payables RMB10.2B (30 Sep 2026). Dividends RMB1.8B + buybacks RMB4.9B in 2025. Diluted shares 138.7M ordinary (2021) -> 95.4M (Q3 2026) = ~477M ADS."
+
+market:
+  price: 11.50             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 477.2   # 6-K Q3 2026 diluted ADS
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), RMB converted at ~7.10"
+  short_term_debt: 975
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 3758
+  short_term_investments: 0
+  operating_cash_needed: 1127    # [Inference] RMB8B kept back for supplier payables
+  minority_interest: 474
+  non_operating_assets: 1130     # LT investments RMB13.4B (~$1.88B) at 60% [Inference]
+
+history:
+  - {year: 2020, revenue: 14346, net_income: 832, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 16487, net_income: 659, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 14528, net_income: 887, dividends: 0, buybacks_net: 881, equity_end: , d_and_a: 199, capex: 437, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 15895, net_income: 1143, dividends: 0, buybacks_net: 719, equity_end: , d_and_a: 214, capex: 737, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 15270, net_income: 1090, dividends: 237, buybacks_net: 544, equity_end: , d_and_a: 238, capex: 502, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 14918, net_income: 1020, dividends: 253, buybacks_net: 696, equity_end: , d_and_a: 255, capex: 291, sbc: , interest_expense: 0, other_adjustments: 0}
+# RMB / 7.10 [Inference]
+
+assumptions:
+  normalized_owner_earnings: 775   # ~RMB5.5B: TTM op. income ~RMB8.2B + interest, ~21% tax, ex the Q2 2026 deconsolidation gain, trimmed for shrinking sales and the outlets now off the books; capex ~ D&A; GAAP deducts SBC. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.02
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9                # 2025 dividends + buybacks ~93% of net income
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
