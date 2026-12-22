@@ -893,8 +893,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-116 | ~~AVA~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $16.68 (price $35.68, ~8%/yr mostly dividend) | 2026-12-22 |
 | IMS-117 | ~~FUL~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $19.60 (price $46.79, ~9.6%/yr) | 2026-12-22 |
 | IMS-118 | ~~WHD~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $29.88 (price $57.04, ~2.3%/yr) | 2026-12-22 |
-| IMS-119 | AVNT | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: AVIENT CORP, public float $3.0B | 2026-12-22 |
-| IMS-120 | HAYW | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Hayward Holdings, Inc., public float $2.9B | 2026-12-22 |
+| IMS-119 | ~~AVNT~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $15.90 (price $41.37, ~5%/yr) | 2026-12-22 |
+| IMS-120 | HAYW | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Hayward Holdings, Inc., public float $2.9B | 2026-12-22 |
 | IMS-121 | AGX | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ARGAN INC, public float $2.8B | 2026-12-22 |
 | IMS-122 | CPK | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: CHESAPEAKE UTILITIES CORP, public float $2.8B | 2026-12-22 |
 | IMS-123 | BDC | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: BELDEN INC., public float $2.8B | 2026-12-22 |

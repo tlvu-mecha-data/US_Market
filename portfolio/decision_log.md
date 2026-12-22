@@ -7338,3 +7338,6 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: ROE ~10%; ~10% a year; 92% owned by Loews.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+## 2026-12-22 — AVNT — Watch $15.90 vs $41.37; ~17x owner earnings; ~5%/yr; 20c not meaningful (pays out all)
+- Biggest risk: $1.83B debt; flat sales; restructuring charges
+- Write-up: see the company folder (Duet mid/small cap lane).

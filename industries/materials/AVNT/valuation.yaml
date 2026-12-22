@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 330 + ~25 of Q4 2025 one-offs = ~355 (10.4% of 3,416 sales) x (1-0.25) = ~266
+# + deal amortisation ~70 (est., intangibles 1,396) - stock pay ~20 (est.) = ~316. ~315 used. Capex (~107) near depreciation.
+ticker: AVNT
+name: Avient Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Color and additive concentrates for plastics, specialty compounds, and
+  Dyneema ultra-strong fiber (bought from DSM in 2022 for ~1.5B) [Reference]. Formerly PolyOne; sold distribution in 2022 (~620 gain).
+  Debt 1,827 vs cash 446. 2025 had ~118 of one-off charges.
+market:
+  price: 41.37
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 92.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1827
+  lease_liabilities: 0
+  cash: 446
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 14
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 3316, net_income: 152, dividends: 78, buybacks_net: 4, equity_end: 2100, d_and_a: 144, capex: 103, sbc: 0}
+- {year: 2022, revenue: 3397, net_income: 83, dividends: 87, buybacks_net: 36, equity_end: 2350, d_and_a: 158, capex: 106, sbc: 0}
+- {year: 2023, revenue: 3143, net_income: 76, dividends: 90, buybacks_net: 0, equity_end: 2300, d_and_a: 187, capex: 119, sbc: 0}
+- {year: 2024, revenue: 3240, net_income: 170, dividends: 94, buybacks_net: 0, equity_end: 2350, d_and_a: 180, capex: 122, sbc: 0}
+- {year: 2025, revenue: 3260, net_income: 82, dividends: 99, buybacks_net: 0, equity_end: 2380, d_and_a: 186, capex: 107, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 315
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
