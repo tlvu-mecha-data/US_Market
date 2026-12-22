@@ -3307,3 +3307,12 @@ Format:
   retained test fails (17c / 6c per share), 2.1x tangible book.
 - Method: P/B-ROE on tangible book $22.01, normal ROTCE 17%, EPS ~$4.20 growing 5%, exit 1.6x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — F (Ford) — Watch at $5.16 (Duet)
+
+- Price $12.50 (Webull close 2026-12-21). Owner earnings normalised to ~$5.0B (adjusted EBIT ~$10–11B less ~$4B a year of recurring
+  special items, 23% tax); auto EV ~$57B (debt/cash estimated, TODO 10-Q) = ~11.4x. Growth 1%, 70% paid out, exit 8x, MOS 40% →
+  intrinsic $12.28, buy price $5.16, ~1%/yr expected.
+- GAAP profit far below adjusted for years (2018–25 GAAP total $20.5B incl. ~$9B Rivian gain; 2025 loss $8.2B on EV write-downs).
+  20c fails. FY2026 adj. EBIT guide $10.5–11.0B.
+- Review on: Q4 2026 results (Feb 2027). Research: `industries/autos/F/`.

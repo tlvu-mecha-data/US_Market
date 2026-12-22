@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "F"
+name: "Ford Motor Company"
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cyclical, unionised, recurring 'special' charges, EV losses, Ford Credit leverage; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarterly Q4 2025-Q3 2026; Q3 2026 adjusted EBIT, adjusted FCF, liquidity and FY2026 guidance from Ford's own CFO article (From the Road, Oct 2026) [Fact: company]. Automotive debt and cash split NOT read (TODO 10-Q); figures below are estimates [Inference]."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $187.0B, GAAP net income -$7.8B (Q4 2025 -$11.1B incl. ~$9.2B special charges, mostly EV-related [Reference]); 9M 2026 net income $3.27B. Q3 2026: revenue $49.5B (-2%), adj. EBIT $2.7B, adj. FCF $4.7B, liquidity >$46B. FY2026 adj. EBIT guide $10.5-11.0B (raised three times). Dividend $0.15 a quarter. 4.0B diluted shares."
+
+market:
+  price: 12.50             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 4000
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), automotive only, estimated"
+  short_term_debt: 0
+  long_term_debt: 20000    # [Inference] automotive debt ~$20B excl. Ford Credit; TODO exact from the 10-Q
+  lease_liabilities: 0
+  cash: 28000              # [Inference] liquidity >$46B [Fact] less ~$18B undrawn credit lines [Reference] ; TODO exact
+  short_term_investments: 0
+  operating_cash_needed: 15000   # [Inference] Ford says it needs ~$15B+ of cash to run the auto business through a downturn
+  minority_interest: 0
+  non_operating_assets: 0
+
+# dividends: TODO from cash flow statements (Webull DPS: 2018-19 $0.60, 2020 $0.15, 2021 $0.10, 2022 $1.15?, 2023 $0.78, 2024 $0.75, 2025 $0.60 incl. supplementals)
+history:
+  - {year: 2018, revenue: 160338, net_income: 3677, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 155900, net_income: 47, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 127144, net_income: -1279, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 136341, net_income: 17937, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 158057, net_income: -1981, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 176191, net_income: 4347, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 184992, net_income: 5879, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 187267, net_income: -8182, dividends: , buybacks_net: 0, equity_end: , d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5000  # UNLEVERED (auto) incl. Ford Credit profit. Adjusted EBIT ~$10-11B in 2022-24 and 2026 guide, but
+                                   # 'special items' have taken ~$4-5B a year on average (EV write-downs, restructuring, recalls,
+                                   # pensions): GAAP net income 2018-25 excl. the 2021 Rivian gain averaged only ~$1.4B. We take
+                                   # ~$6.5B pre-tax as a normal through-cycle figure x (1 - 23%) = ~$5.0B. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7                # [Fact-based] regular dividend $0.60/share ($2.4B) plus supplemental dividends in good years
+  holding_years: 5
+  exit_ev_oe: 8                    # [Inference] carmakers trade at 5-8x earnings through the cycle
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
