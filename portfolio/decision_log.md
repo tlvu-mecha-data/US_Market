@@ -7609,3 +7609,7 @@ Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Decision: **Watch**, buy price $8.05 (20%/yr price; intrinsic $14.18, 30% MOS $9.93). Price $15.63 (Dec 21 close), ~4%/yr expected.
 - Why: steady regional chicken chain, debt cut to $24M, most profit paid out; but slow growth and TTM profit already a record. EV ~$495M ~15x owner earnings of ~$34M.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — DSP — Too hard (Duet)
+- DSP: Too hard. ~2% GAAP margin; 2025 profit leaned on a tax benefit.
+- Revisit: Two years of GAAP operating margin above ~10%.
