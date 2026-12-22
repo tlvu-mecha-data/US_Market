@@ -143,6 +143,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ONC](../industries/pharma_biotech/ONC/research.md) | pharma_biotech | neutral | $447.76 | 2026-12-21 | $439.59 | **$262.27** | 70.7% above | 6.5% | -4.8% | — | EV/OE 37.7x | 2026-12-22 |
 |  | [EZPW](../industries/consumer_finance/EZPW/research.md) | consumer_finance | headwind | $23.38 | 2026-12-21 | $34.90 | **$13.69** | 70.8% above | 8.9% | — | 62.3% | EV/OE 12.4x | 2026-12-21 |
 |  | [SLGN](../industries/materials/SLGN/research.md) | materials | neutral | $37.42 | 2026-12-21 | $31.27 | **$21.89** | 70.9% above | 3.2% | 19.5% | -2.1% | EV/OE 16.1x | 2026-12-21 |
+|  | [VICI](../industries/real_estate/VICI/research.md) | real_estate | neutral | $23.52 | 2026-12-22 | $31.09 | **$13.76** | 70.9% above | 12.7% | 10.5% | 15.3% | EV/OE 12.7x | 2026-12-22 |
 |  | [ALV](../industries/autos/ALV/research.md) | autos | headwind | $117.09 | 2026-12-21 | $145.68 | **$68.43** | 71.1% above | 8.9% | 22.1% | 196.4% | EV/OE 12.8x | 2026-12-21 |
 |  | [WTW](../industries/insurance/WTW/research.md) | insurance | neutral | $348.54 | 2026-12-22 | $298.34 | **$203.69** | 71.1% above | 8.8% | 15.3% | 11.3% | EV/OE 20.0x | 2026-12-22 |
 |  | [RJF](../industries/asset_managers_brokers/RJF/research.md) | asset_managers_brokers | neutral | $152.81 | 2026-12-22 | $147.96 | **$89.26** | 71.2% above | 6.6% | 18.8% | 11.2% | P/B 2.24x | 2026-12-22 |
