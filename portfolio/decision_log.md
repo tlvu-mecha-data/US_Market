@@ -5294,3 +5294,7 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 - Method: EV/owner earnings ~$755M before interest (CFO - all capex + after-tax interest); EV $10.8B = 14.3x; growth 2%, exit 10x,
   MOS 40%. Webull FY2020-25.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — PBI (Pitney Bowes) — Too hard (Duet)
+- Price $15.28 (Webull 2026-12-22). Shrinking mail-equipment business with its own bank funding ~$1.26B of leases; debt ~$1.9B plus deposits; negative equity. Rough value ~$1-5 a share depending on how the bank's debt is counted, so too uncertain to set a buy price from Webull data.
+- Revisit with a 10-K split of the bank and lease book.
