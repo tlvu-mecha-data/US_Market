@@ -1417,8 +1417,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-88 | ~~LOCO~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $8.05 | 2026-12-22 |
 | CDS-89 | ~~MBUU~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $10.80 | 2026-12-22 |
 | CDS-90 | ~~OXM~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $10.29 | 2026-12-22 |
-| CDS-91 | HVT | retail | neutral | Duet | in progress | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Haverty Furniture (furniture stores) | 2026-12-22 |
-| CDS-92 | RCKY | apparel_luxury | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Rocky Brands (work and western boots) | 2026-12-22 |
+| CDS-91 | ~~HVT~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $18.26 | 2026-12-22 |
+| CDS-92 | RCKY | apparel_luxury | neutral | Duet | in progress | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Rocky Brands (work and western boots) | 2026-12-22 |
 | CDS-93 | CTRN | retail | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Citi Trends (discount apparel stores) | 2026-12-22 |
 | CDS-94 | GCO | retail | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Genesco (Journeys shoe stores) | 2026-12-22 |
 | CDS-95 | JACK | restaurants_leisure | neutral | Duet | to do | Next group 4 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Jack in the Box (burgers) | 2026-12-22 |

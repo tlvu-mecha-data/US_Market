@@ -7689,3 +7689,9 @@ Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Price $27.78 (Webull 2026-12-22). Owner earnings ~$46M; EV ~$0.57B (~12.4x); $251M debt. Expected ~1.7%/yr.
 - Main risk: digital wallets cutting plastic card orders while debt stays high.
 - Write-up: industries/media_entertainment/PMTS/.
+
+## 2026-12-22 — HVT: Watch at $18.26
+
+- Decision: **Watch**, buy price $18.26 (20%/yr price; intrinsic $28.62, 35% MOS $18.60). Price $21.61 (Dec 21 close), ~13-14%/yr expected; ~18% above the buy price.
+- Why: debt-free furniture retailer with $120M cash, pays out nearly all profit (~6% dividend); profit at a trough (~$29M TTM vs ~$118M in 2021-22).
+- Plain-English doc: pending (Claude Docs daily limit).

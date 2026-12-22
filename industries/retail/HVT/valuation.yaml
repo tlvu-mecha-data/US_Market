@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HVT"
+name: "Haverty Furniture Companies, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # no debt and ~$120M cash, but furniture sales swing with home sales
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). ~130 furniture stores in the US South [Reference]. Sales $1.05B peak (2022) to $723M (2024), $759M (2025). Gross margin ~60-61%. No debt in any year; leases (~$222M other liabilities) treated as rent. Pays a regular dividend (~$1.32/yr) plus specials in 2020-21. 2020 operating profit includes a ~$35M gain (sale of property [Inference]). Two share classes; diluted count 17.4M vs 15.6M common shares outstanding (Webull)."
+
+market:
+  price: 21.61             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 17.4   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 120
+  short_term_investments: 0
+  operating_cash_needed: 30   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 802, net_income: 22, dividends: 15, buybacks_net: 30, equity_end: 261, d_and_a: 21, capex: 17, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 748, net_income: 59, dividends: 51, buybacks_net: 20, equity_end: 253, d_and_a: 18, capex: 11, sbc: , interest_expense: 0, other_adjustments: -35}
+  - {year: 2021, revenue: 1013, net_income: 91, dividends: 52, buybacks_net: 42, equity_end: 256, d_and_a: 16, capex: 34, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1047, net_income: 89, dividends: 34, buybacks_net: 30, equity_end: 289, d_and_a: 17, capex: 28, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 862, net_income: 56, dividends: 35, buybacks_net: 7, equity_end: 308, d_and_a: 19, capex: 53, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 723, net_income: 20, dividends: 20, buybacks_net: 5, equity_end: 308, d_and_a: 22, capex: 32, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 759, net_income: 20, dividends: 21, buybacks_net: 5, equity_end: 308, d_and_a: 24, capex: 20, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 32    # UNLEVERED, mid-cycle [Inference]. Operating profit ~$40M (2019 $27M, 2024-25 $20-22M, TTM $29M;
+                                   # 2021-22 boom ~$118M) x 0.75 after tax = 30, + D&A ~$24M - capex ~$22M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
