@@ -1105,6 +1105,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SWBI](../industries/restaurants_leisure/SWBI/research.md) | restaurants_leisure | neutral | $16.14 | 2026-12-21 | $11.08 | **$5.06** | 218.7% above | -2.1% | 20.4% | -104.0% | EV/OE 18.3x | 2026-12-22 |
 |  | [COKE](../industries/beverages/COKE/research.md) | beverages | neutral | $218.85 | 2026-12-21 | $147.67 | **$68.65** | 218.8% above | -1.1% | 43.7% | 42.1% | EV/OE 26.9x | 2026-12-22 |
 |  | [EBAY](../industries/internet_platforms/EBAY/research.md) | internet_platforms | tailwind | $99.05 | 2026-12-21 | $58.80 | **$31.07** | 218.8% above | -5.0% | 34.7% | — | EV/OE 23.7x | 2026-12-22 |
+|  | [KWR](../industries/materials/KWR/research.md) | materials | neutral | $142.90 | 2026-12-21 | $105.78 | **$44.77** | 219.2% above | 1.3% | — | -24.3% | EV/OE 17.8x | 2026-12-22 |
 |  | [UNP](../industries/transportation/UNP/research.md) | transportation | neutral | $278.78 | 2026-12-17 | $135.89 | **$87.33** | 219.2% above | -0.6% | 45.6% | — | EV/OE 31.2x | 2026-12-18 |
 |  | [MTCH](../industries/internet_platforms/MTCH/research.md) | internet_platforms | headwind | $43.97 | 2026-12-21 | $31.86 | **$13.77** | 219.2% above | 0.8% | — | — | EV/OE 17.4x | 2026-12-22 |
 |  | [HALO](../industries/pharma_biotech/HALO/research.md) | pharma_biotech | tailwind | $101.73 | 2026-12-21 | $78.34 | **$31.81** | 219.8% above | 0.1% | — | 80.0% | EV/OE 15.9x | 2026-12-22 |

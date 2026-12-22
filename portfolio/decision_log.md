@@ -9010,3 +9010,5 @@ GEF (Greif, industrial packaging). Buy $20.94 vs $58.77 (Dec 21 close), expected
 
 ## 2026-12-22 — LNN — Watch, buy price $69.30 (Duet)
 - Price $90.85 (Dec 19 close), ~12.4%/yr, ~24% above the buy price. Firm owner earnings ~$68M vs EV ~$0.86B; net cash; ROE 10-18%; fails 20c. Details: `industries/industrial_machinery/LNN/`.
+## 2026-12-22 — KWR — Watch, buy price $44.77 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+KWR (Quaker Houghton, metalworking fluids). Buy $44.77 vs $142.90 (Dec 21 close), expected ~1.3%/yr. EV ~$3.2B on ~$175M unlevered owner earnings (~18x). Normal EPS ~$7, flat since 2021; write-offs ~$110M (2022) and ~$141M (2025); fails the retained earnings test. Lean pass on Webull only. Medium risk, MOS 30%.

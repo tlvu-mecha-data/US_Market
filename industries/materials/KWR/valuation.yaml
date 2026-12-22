@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "KWR"
+name: "Quaker Chemical Corporation (Quaker Houghton)"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # specialty fluids for steel, aluminium and car makers; volumes follow industrial output; profit flat since 2021; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). 2022 and 2025 losses come from write-offs (~$110M and ~$141M unusual charges, mostly goodwill/intangibles). GAAP EPS without them ~$6.3-7.6 (2021, 2023-24); TTM $5.62. Debt $0.89B (Sep 2026) after 2025 purchases (~$158M other investing)."
+
+market:
+  price: 142.90
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 17.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 21
+  long_term_debt: 871
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 167
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 3
+  non_operating_assets: 118  # equity-method stakes (Korea JV and others)
+
+history:
+  - {year: 2020, revenue: 1418, net_income: 40, dividends: 28, buybacks_net: -4, equity_end: , d_and_a: 83, capex: 18, sbc: , interest_expense: 33, other_adjustments: 73}
+  - {year: 2021, revenue: 1761, net_income: 121, dividends: 29, buybacks_net: -1, equity_end: , d_and_a: 87, capex: 21, sbc: , interest_expense: 26, other_adjustments: 25}
+  - {year: 2022, revenue: 1944, net_income: -16, dividends: 30, buybacks_net: 0, equity_end: , d_and_a: 80, capex: 29, sbc: , interest_expense: 42, other_adjustments: 110}
+  - {year: 2023, revenue: 1953, net_income: 113, dividends: 32, buybacks_net: 3, equity_end: , d_and_a: 82, capex: 39, sbc: , interest_expense: 65, other_adjustments: 5}
+  - {year: 2024, revenue: 1840, net_income: 117, dividends: 33, buybacks_net: 52, equity_end: , d_and_a: 84, capex: 42, sbc: , interest_expense: 43, other_adjustments: 8}
+  - {year: 2025, revenue: 1889, net_income: -2, dividends: 34, buybacks_net: 43, equity_end: , d_and_a: 93, capex: 56, sbc: , interest_expense: 50, other_adjustments: 141}
+
+assumptions:
+  normalized_owner_earnings: 175   # UNLEVERED. [Inference] normal net income ~$120M (2021, 2023-24 without write-offs) + D&A ~$88M
+                                   # - capex ~$50M - stock pay ~$15M, + after-tax interest ~$33M ... less ~$0 for minority.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 14                   # [Inference] specialty chemicals peers ~13-16x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
