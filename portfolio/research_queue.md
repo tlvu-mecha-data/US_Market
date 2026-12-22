@@ -947,6 +947,63 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M85 | ~~MPTI~~ | tech_hardware | see industry | Duet | done | Watch, buy $38.11 vs $65.25 (~-1%/yr) | 2026-12-22 |
 | M86 | ~~BKTI~~ | tech_hardware | see industry | Duet | done | Watch, buy $32.07 vs $60.42 (~3%/yr) | 2026-12-22 |
 | M-note2 | — | — | — | Duet | note | Added 2026-12-22 17:45 UTC: next tier down. Left out as losses on Webull TTM: AMCX, TBCH, DDD, TZOO; under ~$0.2B: ESP, TRAK, EGAN; HBB (consumer); KOPN, PAAI (odd figures). | 2026-12-22 |
+| M87 | ECHO | telecom_cable | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 3.6); EchoStar CORP, $28.89B | 2026-12-22 |
+| M88 | LSCC | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 581.8); LATTICE SEMICONDUCTOR CORP, $26.20B | 2026-12-22 |
+| M89 | IONQ | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 49.8); IonQ, Inc., $15.50B | 2026-12-22 |
+| M90 | SITM | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 508.4); SITIME Corp, $14.63B | 2026-12-22 |
+| M91 | ZETA | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 256.9); Zeta Global Holdings Corp., $9.80B | 2026-12-22 |
+| M92 | VIAV | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 145.3); VIAVI SOLUTIONS INC., $8.32B | 2026-12-22 |
+| M93 | NXST | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); NEXSTAR MEDIA GROUP, INC., $6.41B | 2026-12-22 |
+| M94 | ALGM | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 201.4); ALLEGRO MICROSYSTEMS, INC., $6.16B | 2026-12-22 |
+| M95 | RNG | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 9.2); RingCentral, Inc., $5.84B | 2026-12-22 |
+| M96 | TENB | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 403.4); Tenable Holdings, Inc., $5.76B | 2026-12-22 |
+| M97 | KVYO | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 757.3); Klaviyo, Inc., $5.44B | 2026-12-22 |
+| M98 | BILL | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 124.2); BILL Holdings, Inc., $5.30B | 2026-12-22 |
+| M99 | CCC | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 63.0); CCC Intelligent Solutions Holdings Inc., $4.58B | 2026-12-22 |
+| M100 | EXTR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 83.3); EXTREME NETWORKS INC, $4.26B | 2026-12-22 |
+| M101 | VSH | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 40.8); VISHAY INTERTECHNOLOGY INC, $3.86B | 2026-12-22 |
+| M102 | WK | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 55.3); WORKIVA INC, $3.38B | 2026-12-22 |
+| M103 | KLIC | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 16.4); KULICKE & SOFFA INDUSTRIES INC, $2.97B | 2026-12-22 |
+| M104 | STGW | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 299.3); Stagwell Inc, $2.72B | 2026-12-22 |
+| M105 | PENG | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.2); Penguin Solutions, Inc., $2.36B | 2026-12-22 |
+| M106 | BHE | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 38.5); BENCHMARK ELECTRONICS INC, $2.12B | 2026-12-22 |
+| M107 | ATEX | telecom_cable | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 280.2); Anterix Inc., $2.12B | 2026-12-22 |
+| M108 | NLST | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 21.7); NETLIST INC, $1.99B | 2026-12-22 |
+| M109 | NCNO | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 58.4); nCino, Inc., $1.87B | 2026-12-22 |
+| M110 | UCTT | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 64.7); Ultra Clean Holdings, Inc., $1.76B | 2026-12-22 |
+| M111 | DBD | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 23.7); DIEBOLD NIXDORF, Inc, $1.70B | 2026-12-22 |
+| M112 | WOLF | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 1.0); WOLFSPEED, INC., $1.47B | 2026-12-22 |
+| M113 | PDFS | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 90.7); PDF SOLUTIONS INC, $1.45B | 2026-12-22 |
+| M114 | RPD | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 100.1); Rapid7, Inc., $1.40B | 2026-12-22 |
+| M115 | BAND | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 186.0); Bandwidth Inc., $1.40B | 2026-12-22 |
+| M116 | CXM | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.4); Sprinklr, Inc., $1.37B | 2026-12-22 |
+| M117 | SBGI | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 13.3); Sinclair, Inc., $1.34B | 2026-12-22 |
+| M118 | GDYN | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 164.7); GRID DYNAMICS HOLDINGS, INC., $1.27B | 2026-12-22 |
+| M119 | CRSR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 31.0); Corsair Gaming, Inc., $1.27B | 2026-12-22 |
+| M120 | CMPR | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.3); CIMPRESS plc, $1.27B | 2026-12-22 |
+| M121 | VYX | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 12.1); NCR Voyix Corp, $1.12B | 2026-12-22 |
+| M122 | ICHR | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 692.7); ICHOR HOLDINGS, LTD., $1.07B | 2026-12-22 |
+| M123 | EVC | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 36.1); ENTRAVISION COMMUNICATIONS CORP, $1.01B | 2026-12-22 |
+| M124 | CARS | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.6); Cars.com Inc., $0.88B | 2026-12-22 |
+| M125 | IBEX | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); IBEX Ltd, $0.83B | 2026-12-22 |
+| M126 | GTN | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.3); GRAY MEDIA, INC, $0.81B | 2026-12-22 |
+| M127 | VREX | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 211.0); Varex Imaging Corp, $0.77B | 2026-12-22 |
+| M128 | MCS | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 30.8); MARCUS CORP, $0.77B | 2026-12-22 |
+| M129 | OOMA | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.8); OOMA INC, $0.71B | 2026-12-22 |
+| M130 | LZ | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 35.2); LEGALZOOM.COM, INC., $0.68B | 2026-12-22 |
+| M131 | DSP | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 29.3); Viant Technology Inc., $0.65B | 2026-12-22 |
+| M132 | ZIP | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 14.2); ZIPRECRUITER, INC., $0.60B | 2026-12-22 |
+| M133 | TBLA | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 4.4); Taboola.com Ltd., $0.52B | 2026-12-22 |
+| M134 | MNTN | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 8.3); MNTN, Inc., $0.48B | 2026-12-22 |
+| M135 | FAC | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 17.7); Factorial Energy Inc., $0.47B | 2026-12-22 |
+| M136 | ATNI | telecom_cable | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 2.7); ATN International, Inc., $0.47B | 2026-12-22 |
+| M137 | KE | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.2ONDS); Kimball Electronics, Inc., $0.44B | 2026-12-22 |
+| M138 | CLFD | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 209.2); Clearfield, Inc., $0.37B | 2026-12-22 |
+| M139 | PMTS | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 20.5); CPI Card Group Inc., $0.33B | 2026-12-22 |
+| M140 | IMMR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.5); IMMERSION CORP, $0.31B | 2026-12-22 |
+| M141 | EGHT | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 36.7); 8X8 INC /DE/, $0.27B | 2026-12-22 |
+| M142 | RBBN | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.2); Ribbon Communications Inc., $0.23B | 2026-12-22 |
+| M-note3 | — | — | — | Duet | note | Added 2026-12-22 18:10 UTC (coordinator relay: any profitable US-listed tech/comm over ~$0.2B not in the queue, biggest first; then foreign listings under ~$15B). Left to other lanes by sector: HNGE (health care), SHLS, ACCO, QUAD, FA (industrials). | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |
