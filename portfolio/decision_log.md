@@ -5160,3 +5160,7 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 - Main risk: warehouse oversupply and slower trade. Write-up: industries/real_estate/FR/.
 ## 2026-12-22 — LGND (Ligand) — Watch at $36.27 (Duet mid/small lane)
 - Price $289.00 (close 2026-12-21); about −13%/yr. Royalty holder with ~$65-80m of real operating profit against EV ~$6.3B (~79x); $1.13B convertible notes.
+## 2026-12-22 — TXNM (TXNM Energy) — skipped, cash takeover pending (Duet mid/small cap lane)
+
+- Blackstone Infrastructure agreed to buy TXNM for $61.25 a share in cash (May 2025) [Reference]; price $59.22 (2026-12-19) trades
+  just under that, so there is no long-term holding to value.

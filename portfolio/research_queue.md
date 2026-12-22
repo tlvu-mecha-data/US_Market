@@ -693,8 +693,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-052 | ~~GPK~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard (leverage; debt $5.5B vs ~$3.0B market value, EPS $0.25 TTM) | 2026-12-22 |
 | IMS-053 | ~~ZWS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $22.82 (price $45.16, ~3.8%/yr) | 2026-12-22 |
 | IMS-054 | ~~ITRI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $38.76 (price $100.95, ~1.7%/yr) | 2026-12-22 |
-| IMS-055 | TXNM | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: TXNM ENERGY INC, public float $5.9B | 2026-12-22 |
-| IMS-056 | TREX | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TREX CO INC, public float $5.8B | 2026-12-22 |
+| IMS-055 | ~~TXNM~~ | utilities | tailwind | Duet | done | Skipped 2026-12-22: being bought for cash by Blackstone Infrastructure ($61.25 a share, agreed May 2025 [Reference]); price $59.22 sits just under the deal price, 52-week range $54.84-$59.59; no deep dive | 2026-12-22 |
+| IMS-056 | TREX | building_construction | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: TREX CO INC, public float $5.8B | 2026-12-22 |
 | IMS-057 | ~~GTES~~ | industrial_machinery | tailwind | Duet | done | Skipped 2026-12-22: already Too hard in the industrial_machinery industry study; no deep dive | 2026-12-22 |
 | IMS-058 | ~~ALK~~ | transportation | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the transportation industry study (airlines: operating margin -41% to -73% in 2020, unpredictable); no deep dive | 2026-12-22 |
 | IMS-059 | CDE | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Coeur Mining, Inc., public float $5.6B | 2026-12-22 |
