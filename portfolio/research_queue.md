@@ -780,3 +780,82 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-159 | CWT | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Watermark Utilities, public float $1.6B | 2026-12-22 |
 | IMS-160 | LMB | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Limbach Holdings, Inc., public float $1.5B | 2026-12-22 |
 | IMS-161 | GLP | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: GLOBAL PARTNERS LP, public float $1.5B | 2026-12-22 |
+
+## Duet lane: S&P 400 and small cap tech and communication companies with no deep dive yet (added 2026-12-22)
+
+Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lanes at once. This Duet lane takes mid and small
+companies (about $1-25B market value, Webull 2026-12-22) in software, semis, hardware, IT services, internet, media and telecom
+that are profitable enough to value, biggest first. S&P 500 members are left to the S&P 500 lane above, including smaller S&P
+500 names not yet listed there (for example ON, JBL, GDDY, FFIV, NTAP, PTC, VRSN, GEN, ZBRA, TRMB, AKAM, SWKS, MTCH). Left out:
+loss-makers and names under ~$1B; SN (consumer goods) and DOCS (health care) for their sectors' lanes; IRDM not found on Webull.
+ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane takes them last unless the S&P 500 lane claims them.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| M1 | ENTG | semiconductors | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; ENTEGRIS INC, $24.0B | 2026-12-22 |
+| M2 | RDDT | internet_platforms | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Reddit, Inc., $21.9B | 2026-12-22 |
+| M3 | SSNC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; SS&C Technologies Holdings Inc, $19.1B | 2026-12-22 |
+| M4 | DT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Dynatrace, Inc., $14.8B | 2026-12-22 |
+| M5 | LOGI | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; LOGITECH INTERNATIONAL S.A., $13.8B | 2026-12-22 |
+| M6 | NTNX | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Nutanix, Inc., $13.8B | 2026-12-22 |
+| M7 | MANH | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; MANHATTAN ASSOCIATES INC, $13.4B | 2026-12-22 |
+| M8 | PINS | internet_platforms | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PINTEREST, INC., $11.7B | 2026-12-22 |
+| M9 | BSY | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BENTLEY SYSTEMS INC, $11.3B | 2026-12-22 |
+| M10 | GWRE | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Guidewire Software, Inc., $11.0B | 2026-12-22 |
+| M11 | RMBS | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; RAMBUS INC, $10.5B | 2026-12-22 |
+| M12 | DOCN | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; DigitalOcean Holdings, Inc., $9.9B | 2026-12-22 |
+| M13 | SANM | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; SANMINA CORP, $9.7B | 2026-12-22 |
+| M14 | AEIS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; ADVANCED ENERGY INDUSTRIES INC, $9.4B | 2026-12-22 |
+| M15 | ESTC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Elastic N.V., $8.5B | 2026-12-22 |
+| M16 | DUOL | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Duolingo, Inc., $8.4B | 2026-12-22 |
+| M17 | QLYS | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; QUALYS, INC., $8.2B | 2026-12-22 |
+| M18 | AMKR | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AMKOR TECHNOLOGY, INC., $8.0B | 2026-12-22 |
+| M19 | BB | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BLACKBERRY Ltd, $7.8B | 2026-12-22 |
+| M20 | YOU | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Clear Secure, Inc., $7.5B | 2026-12-22 |
+| M21 | CVLT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; COMMVAULT SYSTEMS INC, $7.4B | 2026-12-22 |
+| M22 | APPF | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; APPFOLIO INC, $7.3B | 2026-12-22 |
+| M23 | ESE | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; ESCO TECHNOLOGIES INC, $7.1B | 2026-12-22 |
+| M24 | FORM | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; FORMFACTOR INC, $6.4B | 2026-12-22 |
+| M25 | SAIC | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Science Applications International Corp, $6.3B | 2026-12-22 |
+| M26 | BOX | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BOX INC, $6.2B | 2026-12-22 |
+| M27 | PSN | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PARSONS CORP, $6.0B | 2026-12-22 |
+| M28 | WAY | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Waystar Holding Corp., $5.3B | 2026-12-22 |
+| M29 | PLXS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PLEXUS CORP, $5.3B | 2026-12-22 |
+| M30 | OTEX | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; OPEN TEXT CORP, $5.2B | 2026-12-22 |
+| M31 | PATH | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; UiPath, Inc., $4.8B | 2026-12-22 |
+| M32 | MGNI | internet_platforms | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; MAGNITE, INC., $4.8B | 2026-12-22 |
+| M33 | CNK | media_entertainment | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Cinemark Holdings, Inc., $4.5B | 2026-12-22 |
+| M34 | ACIW | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; ACI WORLDWIDE, INC., $4.4B | 2026-12-22 |
+| M35 | AVPT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AvePoint, Inc., $4.0B | 2026-12-22 |
+| M36 | DIOD | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; DIODES INC /DEL/, $3.9B | 2026-12-22 |
+| M37 | NATL | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; NCR Atleos Corp, $3.7B | 2026-12-22 |
+| M38 | ATEN | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; A10 Networks, Inc., $3.6B | 2026-12-22 |
+| M39 | QTWO | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Q2 Holdings, Inc., $3.6B | 2026-12-22 |
+| M40 | GRND | internet_platforms | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Grindr Inc., $3.3B | 2026-12-22 |
+| M41 | LIF | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Life360, Inc., $3.3B | 2026-12-22 |
+| M42 | ALRM | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Alarm.com Holdings, Inc., $3.1B | 2026-12-22 |
+| M43 | OSIS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; OSI SYSTEMS INC, $3.1B | 2026-12-22 |
+| M44 | AGYS | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AGILYSYS INC, $3.0B | 2026-12-22 |
+| M45 | KN | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Knowles Corp, $3.0B | 2026-12-22 |
+| M46 | TDC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; TERADATA CORP /DE/, $2.9B | 2026-12-22 |
+| M47 | IPGP | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; IPG PHOTONICS CORP, $2.9B | 2026-12-22 |
+| M48 | NTCT | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; NETSCOUT SYSTEMS INC, $2.9B | 2026-12-22 |
+| M49 | FRSH | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Freshworks Inc., $2.8B | 2026-12-22 |
+| M50 | SPSC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; SPS COMMERCE INC, $2.7B | 2026-12-22 |
+| M51 | POWI | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; POWER INTEGRATIONS INC, $2.6B | 2026-12-22 |
+| M52 | BELFA | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BEL FUSE INC /NJ, $2.5B | 2026-12-22 |
+| M53 | DGII | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; DIGI INTERNATIONAL INC, $2.4B | 2026-12-22 |
+| M54 | WLY | media_entertainment | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; JOHN WILEY & SONS, INC., $2.3B | 2026-12-22 |
+| M55 | BLKB | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BLACKBAUD INC, $2.1B | 2026-12-22 |
+| M56 | PBI | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PITNEY BOWES INC /DE/, $2.0B | 2026-12-22 |
+| M57 | FIVN | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Five9, Inc., $2.0B | 2026-12-22 |
+| M58 | CTS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; CTS CORP, $1.7B | 2026-12-22 |
+| M59 | BL | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BLACKLINE, INC., $1.5B | 2026-12-22 |
+| M60 | PD | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PagerDuty, Inc., $1.3B | 2026-12-22 |
+| M61 | CRTO | media_entertainment | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Criteo S.A., $1.3B | 2026-12-22 |
+| M62 | PRGS | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PROGRESS SOFTWARE CORP /MA, $1.2B | 2026-12-22 |
+| M63 | PLAB | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PHOTRONICS INC, $1.2B | 2026-12-22 |
+| M64 | ZM | software | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Zoom Communications, Inc., $25.6B | 2026-12-22 |
+| M65 | CLS | tech_hardware | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; CELESTICA INC, $30.7B | 2026-12-22 |
+| M66 | FLEX | tech_hardware | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; FLEX LTD., $32.3B | 2026-12-22 |
+| M67 | ALAB | semiconductors | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Astera Labs, Inc., $39.2B | 2026-12-22 |
