@@ -40,9 +40,11 @@ history:
   - {year: 2025, revenue: 48194, net_income: 7054, dividends: 5045, buybacks_net: 0, equity_end: 18700, d_and_a: 4011, capex: 1311, sbc: , interest_expense: 2100, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 12000  # UNLEVERED [Inference]. 2026 non-GAAP EPS guide ~$6.45 x 2,050m = ~$13.2B (already net of ~$1.2B
+  normalized_owner_earnings: 11670  # UNLEVERED [Inference]. 2026 non-GAAP EPS guide ~$6.45 x 2,050m = ~$13.2B (already net of ~$1.2B
                                     # acquired IPRD) + after-tax interest ~$1.7B = ~$14.9B, less ~$3B a year treated as the recurring
                                     # cost of buying drugs (non-GAAP leaves out amortization of Celgene and other bought drugs).
+                                    # 2026-12-22 filing check: less ~$330M after-tax interest earned on the ~$10.6B of excess cash, which is
+                                    # taken off EV (was counted twice).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

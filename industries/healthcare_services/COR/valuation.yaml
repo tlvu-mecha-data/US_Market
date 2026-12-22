@@ -40,9 +40,11 @@ history:
   - {year: 2026, revenue: 337397, net_income: 3484, dividends: 477, buybacks_net: 1000, equity_end: , d_and_a: 1079, capex: 910, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 3800   # UNLEVERED [Inference]. FY2027 adjusted EPS guide ~$19.58 x 193m = ~$3.78B; less ~$0.3B a year of opioid
+  normalized_owner_earnings: 3710   # UNLEVERED [Inference]. FY2027 adjusted EPS guide ~$19.58 x 193m = ~$3.78B; less ~$0.3B a year of opioid
                                     # settlement payments (cash, excluded from adjusted EPS); + after-tax interest ~$0.35B. Adjusted EPS leaves
                                     # out amortization of bought intangibles (not a cash cost). Capex ~ D&A ex amortization.
+                                    # 2026-12-22 filing check: less ~$90M after-tax interest earned on the ~$2.9B of excess cash, which is
+                                    # taken off EV (was counted twice).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

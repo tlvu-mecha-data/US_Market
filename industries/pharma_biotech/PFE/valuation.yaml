@@ -40,10 +40,12 @@ history:
   - {year: 2025, revenue: 62579, net_income: 7771, dividends: 9771, buybacks_net: 0, equity_end: 86476, d_and_a: 6592, capex: 2629, sbc: , interest_expense: 2739, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 15000  # UNLEVERED [Inference]. 2026 adjusted EPS guide ~$3.00 x 5.75bn = ~$17.3B (adjusted excludes
+  normalized_owner_earnings: 14600  # UNLEVERED [Inference]. 2026 adjusted EPS guide ~$3.00 x 5.75bn = ~$17.3B (adjusted excludes
                                     # amortization of bought drugs) + after-tax interest ~$2.2B = ~$19.5B, less ~$4.5B a year treated as the
                                     # recurring cost of buying new drugs to replace patents that expire (amortization of acquired intangibles
                                     # ~$4.5-5B; Seagen $43B in 2023). Stock pay inside adjusted EPS.
+                                    # 2026-12-22 filing check: less ~$400M after-tax interest earned on the ~$12.3B of excess cash, which is
+                                    # taken off EV (was counted twice).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -3,7 +3,10 @@
 Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
 
 ## 1. The answer
-**Watch (high risk). Buy price $84.96 vs $239.32 (Dec 21 close); about 1.6% a year at today's price.** Intrinsic about $207. It brings in about $1.4B of operating cash a year, but it keeps spending heavily on buying new drugs (often with debt), its sleep franchise faces generics, and GAAP profit has been negative in three of the last five years.
+
+Filing check 2026-12-22: buy price $75.95 (was $84.96) after taking out interest on spare cash that was counted twice; intrinsic about $189.49; about 0.1% a year at the Dec 21 price.
+
+**Watch (high risk). Buy price $75.95 vs $239.32 (Dec 21 close); about 1.6% a year at today's price.** Intrinsic about $207. It brings in about $1.4B of operating cash a year, but it keeps spending heavily on buying new drugs (often with debt), its sleep franchise faces generics, and GAAP profit has been negative in three of the last five years.
 
 ## 2. The business
 Sleep (Xywav, Xyrem), epilepsy (Epidiolex) and cancer drugs (Rylaze, Zepzelca, Ziihera, Modeyso) [Inference].
@@ -27,7 +30,7 @@ Debt $5.57B, cash and investments $2.86B.
 About $1.2B unlevered [Inference]: operating cash flow less capex and a yearly allowance for buying drugs, plus after-tax interest. EV $18.5B = 15x.
 
 ## 7. Value
-Growth 3%; exit 12x; MOS 40%. Intrinsic $206.61; after MOS $123.96; 20%-a-year price $84.96. **Buy price $84.96.**
+Growth 3%; exit 12x; MOS 40%. Intrinsic $206.61; after MOS $123.96; 20%-a-year price $75.95. **Buy price $75.95.**
 
 ## 8. Risks
 Main risk: generic competition erodes the sleep drugs faster than the cancer drugs grow, while it keeps paying up for new drugs.

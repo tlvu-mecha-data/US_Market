@@ -1,12 +1,15 @@
 # Cardinal Health, Inc. (CAH) — research
 
-Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $135.80** (price $270.18, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $130.46** (price $270.18, Webull close 2026-12-21)
+
+Filing check 2026-12-22: buy price $130.46 (was $135.80) after taking out interest on spare cash that was counted twice; intrinsic about $232.71; about 4.4% a year at the Dec 21 price.
+
 Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
 
 ## 1. The answer
 One of the three US drug wholesalers, now growing fast in specialty drugs (FY2027 non-GAAP EPS guide raised to $12.80-13.00,
 +17-19%). But it has negative equity after buybacks and write-downs, pays opioid settlements for years, and the medical-products
-unit barely earns. ~23x unlevered owner earnings; ~5%/yr expected at $270.18. Buy price $135.80.
+unit barely earns. ~23x unlevered owner earnings; ~5%/yr expected at $270.18. Buy price $130.46.
 
 ## 2. Business
 - [Fact] Q1 FY2027 (Jul-Sep 2026): revenue $67.5B (+5%); Pharmaceutical and Specialty Solutions profit $783M (+17%) on $62.6B
@@ -46,7 +49,7 @@ Source: Webull. FY2020 opioid charge (~$5.6B [Reference]); FY2022-23 medical-pro
 - Unlevered owner earnings $3.0B [Inference]: non-GAAP profit ~$3.03B − opioid payments ~$0.35B + after-tax interest ~$0.3B.
   EV $69.2B → 23.1x.
 - Growth 9% then 6%, terminal 3%, discount 10%, exit 16x, 70% paid out, MOS 30%.
-- Intrinsic $241.57; after MOS $169.10; 20%-a-year price $135.80 → **buy $135.80**. Expected ~5.1%/yr at $270.18.
+- Intrinsic $241.57; after MOS $169.10; 20%-a-year price $130.46 → **buy $130.46**. Expected ~5.1%/yr at $270.18.
 
 ## 9. Risks
 Drug-price laws and big pharmacy/PBM customers squeezing margins; opioid payments; medical-products losses; generic deflation.

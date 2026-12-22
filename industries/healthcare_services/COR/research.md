@@ -1,12 +1,15 @@
 # Cencora, Inc. (COR) — research
 
-Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $181.48** (price $350.14, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $176.12** (price $350.14, Webull close 2026-12-21)
+
+Filing check 2026-12-22: buy price $176.12 (was $181.48) after taking out interest on spare cash that was counted twice; intrinsic about $339.54; about 5.9% a year at the Dec 21 price.
+
 Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
 
 ## 1. The answer
 The largest of the three US drug wholesalers by specialty mix (formerly AmerisourceBergen), growing adjusted EPS ~10-12% a year
 and buying oncology and retina physician practices. Good business, but ~20x unlevered owner earnings. ~6.5%/yr expected at $350.14.
-Buy price $181.48.
+Buy price $176.12.
 
 ## 2. Business
 - [Fact] FY2026 (to 30 Sep 2026): revenue $337.4B (+5.0%); adjusted EPS $17.97 (+12.3%); U.S. Healthcare Solutions operating income
@@ -43,10 +46,10 @@ ROE not meaningful (equity ~$3.5B after buybacks).
 - Unlevered owner earnings $3.8B [Inference]: FY2027 adjusted profit ~$3.78B − opioid payments ~$0.3B + after-tax interest ~$0.35B.
   EV $76.2B → 20.0x.
 - Growth 8% then 6%, terminal 3%, discount 10%, exit 16x, 55% paid out, MOS 30%.
-- Intrinsic $348.86; after MOS $244.20; 20%-a-year price $181.48 → **buy $181.48**. Expected ~6.5%/yr at $350.14.
+- Intrinsic $348.86; after MOS $244.20; 20%-a-year price $176.12 → **buy $176.12**. Expected ~6.5%/yr at $350.14.
 
 ## 9. Risks
 Drug-price laws; customer concentration (Walgreens, Express Scripts); physician-practice deals with debt; opioid payments.
 
 ## 10. Peers
-MCK buy $557 (~6%/yr), CAH buy $135.80 (~5%/yr). All three wholesalers are priced for steady growth.
+MCK buy $557 (~6%/yr), CAH buy $130.46 (~5%/yr). All three wholesalers are priced for steady growth.

@@ -39,8 +39,10 @@ history:
   - {year: 2025, revenue: 4268, net_income: -356, dividends: 0, buybacks_net: 17, equity_end: 4288, d_and_a: 696, capex: 210, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 1200   # UNLEVERED [Inference]. Operating cash flow ~$1.4B less capex ~$0.1B less ~$0.3B a year for the drugs it keeps buying (pharma rule) = ~$1.0B;
+  normalized_owner_earnings: 1120   # UNLEVERED [Inference]. Operating cash flow ~$1.4B less capex ~$0.1B less ~$0.3B a year for the drugs it keeps buying (pharma rule) = ~$1.0B;
                                     # plus after-tax interest ~$0.2B (debt in EV).
+                                    # 2026-12-22 filing check: less ~$80M after-tax interest earned on the ~$2.4B of excess cash, which is
+                                    # taken off EV (was counted twice).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

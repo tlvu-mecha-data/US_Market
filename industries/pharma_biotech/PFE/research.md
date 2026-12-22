@@ -1,11 +1,14 @@
 # Pfizer Inc. (PFE) — research
 
-Updated: 2026-12-22 · Industry: pharma_biotech (neutral) · Outcome: **Watch, buy price $7.20** (price $26.11, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: pharma_biotech (neutral) · Outcome: **Watch, buy price $6.78** (price $26.11, Webull close 2026-12-21)
+
+Filing check 2026-12-22: buy price $6.78 (was $7.20) after taking out interest on spare cash that was counted twice; intrinsic about $19.48; about -1% a year at the Dec 21 price.
+
 Claude Doc: https://claude.ai/artifact/JFcHrRtJZ5ZTrfmS56VwK5
 
 ## 1. The answer
 Cheap-looking (~13x unlevered owner earnings, 6.6% dividend) but shrinking into a patent cliff, and the money kept since 2020
-has not raised earnings (20c test fails). About 0%/yr expected at $26.11. Intrinsic ~$20; 20%-a-year price $7.20.
+has not raised earnings (20c test fails). About 0%/yr expected at $26.11. Intrinsic ~$20; 20%-a-year price $6.78.
 
 ## 2. Business
 - [Fact] 2026 guide: revenue $62.0-64.0B, adjusted EPS $2.95-3.05 (raised Nov 3, 2026; Q3 2026 8-K Ex. 99).
@@ -46,7 +49,7 @@ TTM GAAP net income ~$4.0B after big write-downs in Q4 2025 and Q2 2026.
 - Unlevered owner earnings $15.0B [Inference]: adjusted net income ~$17.3B + after-tax interest ~$2.2B, less ~$4.5B a year as the
   recurring cost of buying drugs to replace expiring ones. EV $199.4B → 13.3x.
 - Growth -2% (years 1-5), +3% (6-10), terminal 2%, discount 10%, exit 10x, 85% paid out, MOS 30%.
-- Intrinsic $20.25; after MOS $14.18; 20%-a-year price $7.20 → **buy $7.20**. Expected ~-0.4%/yr at $26.11.
+- Intrinsic $20.25; after MOS $14.18; 20%-a-year price $6.78 → **buy $6.78**. Expected ~-0.4%/yr at $26.11.
 
 ## 9. Risks
 Patent cliff 2026-2030; deals that overpay; US drug-price rules (Medicare negotiation, most-favored-nation pricing); debt $62.7B.
