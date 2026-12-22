@@ -2274,6 +2274,10 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-215 | ~~VUZI~~ | tech_hardware | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-217 | ~~PRPL~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-218 | ~~GTIM~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $0.50 | 2026-12-22 |
+| CDS-219 | CALY | restaurants_leisure | neutral | Duet | to do | mid/small consumer, renamed ticker, no write-up yet | 2026-12-22 |
+| CDS-220 | DCH | autos | neutral | Duet | to do | mid/small consumer, renamed ticker, no write-up yet | 2026-12-22 |
+| CDS-221 | OPLN | autos | neutral | Duet | to do | mid/small consumer, renamed ticker, no write-up yet | 2026-12-22 |
+| CDS-222 | BRSL | restaurants_leisure | neutral | Duet | to do | mid/small consumer, renamed ticker, no write-up yet | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
