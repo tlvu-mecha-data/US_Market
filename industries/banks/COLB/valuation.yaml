@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: COLB
+name: Columbia Banking System, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $2.89 (8.8x), book $25.62/share (1.0x), dividend $1.44 (6% yield). ROE on start-of-year book 6.8-10.6% 2016-25 (~9% average). Merged with Umpqua in 2023 and bought Pacific Premier in 2025
+  with shares; Webull history before 2023 is the legacy company's. Normal ROE 10%.
+market:
+  price: 25.51
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 275
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.81
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 21.55
+- year: 2017
+  revenue: null
+  net_income: 1.86
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 26.7
+- year: 2018
+  revenue: null
+  net_income: 2.36
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 27.76
+- year: 2019
+  revenue: null
+  net_income: 2.68
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 29.95
+- year: 2020
+  revenue: null
+  net_income: 2.17
+  dividends: 1.12
+  buybacks_net: null
+  equity_end: 32.79
+- year: 2021
+  revenue: null
+  net_income: 2.78
+  dividends: 1.18
+  buybacks_net: null
+  equity_end: 32.97
+- year: 2022
+  revenue: null
+  net_income: 3.2
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 28.14
+- year: 2023
+  revenue: null
+  net_income: 1.78
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 23.95
+- year: 2024
+  revenue: null
+  net_income: 2.55
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 24.43
+- year: 2025
+  revenue: null
+  net_income: 2.3
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 26.54
+financial:
+  bvps: 25.62
+  sustainable_roe: 0.1
+  retention: 0.45
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

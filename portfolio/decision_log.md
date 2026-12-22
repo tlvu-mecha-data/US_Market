@@ -5301,3 +5301,8 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 ## 2026-12-22 — ENPH — Watch, buy price $13.31
 - Biggest risk: US home solar demand without tax credits
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — COLB (Columbia Banking System) — Watch, buy price $17.37 (Duet)
+- Price $25.51 (Webull close 2026-12-19), TTM EPS $2.89 (8.8x), book $25.62/share (1.0x), 6% yield. Expected ~10.1%/yr.
+- ROE ~9%; EPS flat per share since 2018 through two big mergers; 20c test fails (~2c).
+- Main risk: integrating Umpqua and Pacific Premier. Write-up: industries/banks/COLB/.
