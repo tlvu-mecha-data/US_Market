@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GIL"
+name: "Gildan Activewear Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # HanesBrands takeover (debt-funded, integration), tariffs on Central American/Asian production; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarterly to Q3 2026 (27 Sep 2026), balance sheet 27 Sep 2026, cash flow FY2022-25. No 10-K/40-F read in this lean pass (TODO: Hanes deal terms and closing date, synergy target, discontinued items, reason for the 2026 share fall). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Standalone revenue $2.9-3.6B (2021-25), net income $607M, $542M, $534M, $401M, $399M. 2026 quarters with Hanes [Reference]: revenue $1.17B / $1.58B / $1.47B; continuing net income -$55M / $90M / $253M (discontinued -$11M / -$140M / +$6M). Debt $4.29B (from $1.9B at end-2024 [Inference]), cash $350M. Diluted shares 198M (2020) -> 153M (2025) -> 185M (Q3 2026, shares issued for Hanes). Dividend $0.249 a quarter."
+
+market:
+  price: 34.46             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 185.2
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 446
+  long_term_debt: 3844           # incl. $254M leases
+  lease_liabilities: 0
+  cash: 350
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1981, net_income: -225, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 2923, net_income: 607, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3240, net_income: 542, dividends: 124, buybacks_net: 442, equity_end: , d_and_a: 125, capex: 245, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3196, net_income: 534, dividends: 132, buybacks_net: 332, equity_end: , d_and_a: 122, capex: 208, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3271, net_income: 401, dividends: 133, buybacks_net: 776, equity_end: , d_and_a: 138, capex: 150, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3619, net_income: 399, dividends: 135, buybacks_net: 218, equity_end: , d_and_a: 148, capex: 114, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700   # UNLEVERED for the combined Gildan + Hanes: levered ~$500M (2026 Q2+Q3 continuing net income $343M; Webull adjusted EPS ~$3.2 x 185M = ~$590M) plus ~$195M after-tax interest. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

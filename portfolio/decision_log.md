@@ -6972,3 +6972,7 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 ## 2026-12-22 — PHG (Philips) — Too hard (Duet foreign lane)
 - Respironics recall: losses 2022-24, US consent decree, injury settlement; free cash flow ~EUR 0.5bn. Price $28.65.
 Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earnings ~$1.5B (~$70 oil; adjusted EPS ~$3.8). EV $19.6B incl. ~$1.5B decommissioning (Inference), 13.1x. Exit 10x, MOS 35% (high risk). Intrinsic $36.26. Expected ~3.6%/yr. Q3 2026 release text not retrieved (TODO).
+
+## 2026-12-22 — GIL (Gildan): Watch at $6.05
+- Price $34.46 (Dec 21 close), ~2.6%/yr expected. High risk, MOS 40%. Fails retained earnings test (standalone NI $607M 2021 -> $399M 2025).
+- HanesBrands deal: debt $4.29B, shares 153M -> 185M. Unlevered owner earnings ~$700M [Inference]. Duet consumer lane (row 92d).
