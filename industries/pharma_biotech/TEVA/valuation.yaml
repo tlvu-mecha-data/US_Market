@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TEVA"
+name: "Teva Pharmaceutical Industries Limited"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # GAAP losses 6 of 7 years 2019-2025 (impairments, opioid and price-fixing settlements); debt $16.7B;
+                           # Austedo (~15% of revenue, most of the profit growth) faces Medicare price setting from 2027; generics price erosion
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Q3 2026 revenue $4,395m, debt $16,718m, cash $4,085m, 2026 outlook (revenue $16.7-17.0B, FCF $2.1-2.4B, non-GAAP EPS $1.92-2.11 incl. $0.71 IPR&D) from Teva's Q3 2026 results release (finviz copy, 2026-11-03) and match Webull; Q3 2026 10-Q on sec.gov"
+notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). Owner earnings from free cash flow, not GAAP: GAAP is distorted by impairments and legal charges, non-GAAP leaves out legal payments that are real cash. Teva's FCF counts cash collected on sold receivables (~$1.2B/yr in investing) and is after interest, tax and legal settlement payments."
+
+market:
+  price: 39.70             # USD per share, close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1183   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4038
+  long_term_debt: 12680
+  lease_liabilities: 0
+  cash: 4085
+  short_term_investments: 0
+  operating_cash_needed: 1000   # [Guess] ~6% of revenue
+  minority_interest: 5
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net = net stock repurchased (negative = net issued).
+history:
+  - {year: 2019, revenue: 16887, net_income: -999, dividends: 52, buybacks_net: 0, equity_end: 13972, d_and_a: 1722, capex: 525, sbc: , interest_expense: 840, other_adjustments: 0}
+  - {year: 2020, revenue: 16659, net_income: -3990, dividends: 0, buybacks_net: 0, equity_end: 10026, d_and_a: 1557, capex: 578, sbc: , interest_expense: 846, other_adjustments: 0}
+  - {year: 2021, revenue: 15878, net_income: 417, dividends: 0, buybacks_net: 0, equity_end: 10278, d_and_a: 1330, capex: 562, sbc: , interest_expense: 913, other_adjustments: 0}
+  - {year: 2022, revenue: 14925, net_income: -2446, dividends: 0, buybacks_net: 0, equity_end: 7804, d_and_a: 1308, capex: 548, sbc: , interest_expense: 948, other_adjustments: 0}
+  - {year: 2023, revenue: 15846, net_income: -559, dividends: 0, buybacks_net: 0, equity_end: 7506, d_and_a: 1153, capex: 526, sbc: , interest_expense: 1078, other_adjustments: 0}
+  - {year: 2024, revenue: 16544, net_income: -1639, dividends: 0, buybacks_net: 0, equity_end: 5373, d_and_a: 1059, capex: 498, sbc: , interest_expense: 1004, other_adjustments: 0}
+  - {year: 2025, revenue: 17258, net_income: 1410, dividends: 0, buybacks_net: 0, equity_end: 7910, d_and_a: 1002, capex: 501, sbc: , interest_expense: 950, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2800  # UNLEVERED. 2026 FCF guide midpoint $2.25B (after ~$0.85B interest, tax, legal payments) less stock pay
+                                   # ~$0.16B = ~$2.1B levered; + after-tax interest ~$0.7B = ~$2.8B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.04                 # [Inference] branded drugs +20-30%/yr vs generics flat/down and Austedo Medicare price from 2027
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10          # [Inference] no retained profits to test; past deals (Actavis) destroyed value
+  holding_years: 5
+  exit_ev_oe: 12                   # [Guess] drug company with patent cliffs and debt
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk
+  buy_price_override:

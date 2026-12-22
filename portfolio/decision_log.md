@@ -2901,3 +2901,12 @@ Format:
 - Sustainable ROE 10.5% (2025/TTM level; 2017-22 10.7-14.1%). 2023 profit included ~$9.8B one-time gain on buying SVB.
 - 20c test passes on paper (23c) but driven by the CIT and SVB deals. Main risk: SVB venture deposits and tech lending.
 - Numbers: Webull copy of 10-K figures (SEC EDGAR blocked here). Write-up: industries/banks/FCNCA/.
+
+## 2026-12-22 — TEVA (Teva Pharmaceutical) — Watch at $7.08 (Duet)
+
+- Decision: Watch, high risk. Buy price $7.08 (20%-a-year price; intrinsic ~$22 less 40% = $13.37). Generous case $14.89.
+  Price $39.70 (Webull close 2026-12-21); ~−4%/yr expected (generous ~+4%).
+- Why: turnaround working (branded drugs +33%, debt $26.9B → $16.7B, investment grade again) but GAAP losses 6 of 7 years,
+  no retained profits to test, goodwill 2x equity, legal payments, AUSTEDO Medicare price from 2027. EV/OE ~22x.
+- Method: unlevered OE ~$2.8B from 2026 FCF guide ($2.1-2.4B) less stock pay plus after-tax interest. Webull + Q3 2026 release.
+- Review on: FY2026 results and 2027 outlook (late Jan 2027).
