@@ -11798,3 +11798,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — PXLW — second look, stays Too hard (Duet)
 
 - Pixelworks: TTM GAAP earnings $10.98 a share against a latest-quarter loss of $4.08; the TTM figure is a one-off gain. No steady owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — IONQ — second look, stays Too hard (Duet)
+
+- IonQ: TTM GAAP earnings $0.67 a share against a latest-quarter loss of $1.82; the TTM figure comes from one-off gains, and the business loses money. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
