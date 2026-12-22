@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MGA"
+name: "Magna International Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical auto supplier, EV write-downs, US tariffs; balance sheet moderate (net debt <1x EBITDA); MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarterly to Q3 2026 (30 Sep 2026), balance sheets FY2020-FY2025, cash flow FY2021-25. No 40-F/annual report read in this lean pass (TODO: Q3 2026 balance sheet, segment margins, restructuring charges, tariff recovery). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $32.6B (2020) -> $42.0B (2025); 2026 Q1-Q3 $10.4B / $11.0B / $10.1B. Net income $757M (2020), $1,514M (2021), $592M (2022), $1,213M (2023), $1,009M (2024), $829M (2025); Q1 2026 -$12M after $431M charges, Q2 $469M, Q3 $383M. Adjusted EPS ~$5.4-5.8 (Webull normalised). FCF (CFO - capex): $1.57B, $0.41B, $0.65B, $1.46B, $2.29B (2021-25). Debt $4.71B, cash $1.61B (end 2025). Dividends ~$544M a year; diluted shares 303M (2021) -> 266M (Q3 2026)."
+
+market:
+  price: 60.42             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 266
+
+balance_sheet:
+  period: "FY2025 year-end (31 Dec 2025); TODO Q3 2026"
+  short_term_debt: 27
+  long_term_debt: 4685
+  lease_liabilities: 0
+  cash: 1612
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 346
+  non_operating_assets: 662      # LT investments $1.10B at 60%
+
+history:
+  - {year: 2020, revenue: 32647, net_income: 757, dividends: , buybacks_net: , equity_end: 11370, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 36242, net_income: 1514, dividends: 514, buybacks_net: 371, equity_end: 11836, d_and_a: 1512, capex: 1372, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 37840, net_income: 592, dividends: 514, buybacks_net: 772, equity_end: 10935, d_and_a: 1419, capex: 1681, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 42797, net_income: 1213, dividends: 522, buybacks_net: -7, equity_end: 11884, d_and_a: 1524, capex: 2500, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 42836, net_income: 1009, dividends: 539, buybacks_net: 177, equity_end: 11522, d_and_a: 1622, capex: 2178, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 42010, net_income: 829, dividends: 544, buybacks_net: 135, equity_end: 12493, d_and_a: 1658, capex: 1313, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1600  # UNLEVERED, normalised over the cycle: FCF averaged ~$1.3B (2021-25) with capex now falling below D&A; adjusted net income ~$1.5B; plus ~$0.2B after-tax interest. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

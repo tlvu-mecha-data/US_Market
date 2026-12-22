@@ -6720,3 +6720,7 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — ALGM — Too hard (Duet)
 - Price $33.03 (Webull 2026-12-22). GAAP EPS $0.16 TTM, P/E ~201.
 - Revisit: GAAP operating margin back above ~15%.
+
+## 2026-12-22 — MGA (Magna): Watch at $23.05
+- Price $60.42 (Dec 21 close), ~2%/yr expected. Medium risk, MOS 30%. Fails 20-cent test (4.3c); ROE ~9%.
+- Unlevered owner earnings ~$1.6B normalised; debt $4.7B, cash $1.6B. Duet consumer lane (row 91u).
