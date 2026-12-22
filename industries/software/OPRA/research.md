@@ -2,111 +2,53 @@
 
 | | |
 |---|---|
-| Industry | software |
-| Exchange | TODO (NYSE / Nasdaq) |
+| Industry | software (web browsers (Opera, Opera GX) earning from search deals and ads) |
+| Exchange | Nasdaq (ADS) [Reference] |
 | Updated | 2026-12-22 |
-| Status | Researching  <!-- Watch / Hold / Too hard / Rejected --> |
-| Intrinsic value (USD/share) | TODO |
-| Buy price (USD/share) | TODO |
-| Risk / margin of safety | TODO (low 25% / medium 30% / high 40%) |
-| ROE on start-of-year equity (5y avg) | TODO |
-| $ earned per $1 retained (5y) | TODO (hurdle $0.20) |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $23.65 |
+| Buy price (USD/share) | **$13.38** (price $14.45 on 2026-12-22) |
+| Risk / margin of safety | High / 40% |
+| ROE on start-of-year equity | ~11% on ~$0.97B equity, much of it goodwill and investments [Inference from Webull] |
+| $ earned per $1 retained | Passes since 2022: operating profit rose from $42M (2022) to ~$118M TTM with almost no debt |
 
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2021-2025, quarters Q4 2025-Q3 2026 and the Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact via Webull]. TODO: what the $308M of long-term investments are worth (mainly the OPay stake); share of revenue from Google search deals; Kunlun's plans as controlling owner.
 
-## 0. Thesis summary (write last, ≤ 10 lines)
+## 0. Thesis summary
 
-- How it makes money:
-- Why it is a great business (vs peers):
-- Management:
-- Biggest risk:
-- Valuation and buy price:
+- **How it makes money:** gives away browsers and earns from search partners (mainly Google) and ads shown in the browsers and its news feed [Reference].
+- **Why good:** revenue up ~25% a year since 2021; ~17% GAAP operating margin; almost no debt; ~5.5% dividend yield [Fact].
+- **What could go wrong:** depends on a few search partners; small share of a market led by Chrome and Safari; controlled by a Chinese owner; part of the value is in a Nigerian payments stake [Reference; Inference].
+- **Valuation:** owner earnings ~$105M. EV ~$1.0B (counting the investment stakes at 60% of book) is ~9.5x. At 8% growth and an 11x exit, fair value is ~$23.65 per ADS and the buy price is **$13.38**, ~7% below the $14.45 price. About 17% a year at today's price. If the stakes are worth nothing, the buy price is ~$11.88. **Watch.**
 
-## 1. How the business makes money
+## 1. Numbers ($M)
 
-### 1.1 Products, customers, channels
-### 1.2 Revenue and operating profit by segment (5–10 years)
-
-| Segment | 20XX | 20XX | 20XX | Operating margin | Source |
-|---|---|---|---|---|---|
-
-### 1.3 Revenue drivers (volume × price) and cost structure
-### 1.4 Capital needs: working capital, maintenance vs growth capex
-
-## 2. Industry and competitive position
-
-### 2.1 Industry structure, size, growth, regulation; tailwind or headwind
-### 2.2 Peers (from `../_industry.md`)
-
-| Metric (5y avg) | OPRA | Peer 1 | Peer 2 | Peer 3 |
-|---|---|---|---|---|
-| Gross margin | | | | |
-| Operating margin | | | | |
-| ROIC | | | | |
-| ROE (start-of-year equity) | | | | |
-| $ per $1 retained | | | | |
-| Net debt / EBITDA | | | | |
-| CFO / net income | | | | |
-| SBC / revenue | | | | |
-| Industry KPI | | | | |
-
-### 2.3 Moat and the numbers that prove it
-### 2.4 (Cyclicals) Cost position, results in bad years
-
-## 3. Management and capital allocation
-
-### 3.1 Ownership, board, insiders' stake (proxy statement)
-### 3.2 Honesty: guidance vs results
-
-| Year | Guidance | Actual | Hit? | Company's explanation |
-|---|---|---|---|---|
-
-### 3.3 Capital allocation, 10 years (where the cash went)
-
-| Period | Operating cash flow | Capex | Acquisitions | Dividends | Buybacks (net of issuance) | SBC | Change in debt |
-|---|---|---|---|---|---|---|---|
-
-### 3.4 Pay, SBC, related parties, insider trades
-
-## 4. Financials and owner earnings
-
-### 4.1 10-year summary (USD millions)
-
-| Year | Revenue | Net income | CFO | D&A | Capex | SBC | Owner earnings | Equity (end) | ROE (start equity) | Diluted shares (m) | OE/share |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-
-### 4.2 Earnings quality, one-offs, GAAP vs adjusted
-### 4.3 Balance sheet, debt, ability to survive bad years
-
-## 5. Invert: what makes this investment fail?
-
-1.
-2.
-3.
-4.
-5.
-
-### Red flags checked (`methodology/04_red_flags.md`)
-
-- [ ] No serious (★) red flag found
-- Notes:
-
-## 6. Valuation
-
-- Normalised owner earnings: ... USD m (method: ...)
-- EV now: ... → EV/OE ...x (history: low ... / median ... / high ...; industry: ...)
-- Assumptions: growth ...%, reinvestment ROIC ...%, exit EV/OE ...x, discount rate ...%
-- Intrinsic value: ... USD/share; margin of safety ...% → ... USD/share
-- Highest price for 20% a year: ... USD/share
-- **Buy price: ... USD/share** (details: `valuation.md`)
-
-## 7. Decision and what would change it
-
-- Decision:
-- What to watch each quarter:
-- What would prove the thesis wrong (sell / reject):
-
-## Sources read
-
-| Document | Year | Link / file | Notes |
+| Year | Revenue | GAAP operating profit | Net income |
 |---|---|---|---|
+| 2021 | 251 | −124 | −44 |
+| 2022 | 332 | 42 | 15 |
+| 2023 | 397 | 63 | 153 (stake gains) |
+| 2024 | 483 | 92 | 81 |
+| 2025 | 614 | 90 | 108 |
+| TTM Q3'26 | 713 | 118 | 136 |
+
+Quarterly revenue Q4'25-Q3'26: 177, 176, 178, 183 [Fact via Webull].
+
+## 2. Owner earnings
+
+(Operating profit ~$118M + ~$8M acquired amortization) × (1 − 17% tax) ≈ **$105M** [Inference].
+
+## 3. Moat and management
+
+Narrow: loyal niche users (gamers with Opera GX, users in Africa and Europe), but browsers are free to switch [Inference].
+
+## 4. Valuation
+
+See valuation.md. EV ~$1.0B (market value ~$1.26B + $7M debt − ~$80M excess cash − ~$185M investments at 60% of book).
+
+## 5. Verdict
+
+**Watch.** A cheap, growing, cash-rich browser business; close to the buy price but tied to search-partner deals. Main risk: losing or renegotiating search-partner deals.
+
+Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
