@@ -31,3 +31,7 @@ Financial model: book $97.89 per ADR, sustainable ROE 8.5%, normal EPS $8.30, gr
 
 ## 6. Decision
 Watch at $42.41. Cheap at 0.59x book, but weak controls and 8% returns. If more insider-lending problems appear, move to Too hard.
+
+## Book value check (2026-12-22, Duet)
+
+- [Inference] Like KB and Shinhan, Woori counts hybrid capital bonds (perpetual securities) in equity under Korean accounting, so Webull's book per share likely runs a little high (TODO: the company's own book per share). Earnings inputs are unaffected and the price is ~55% above the buy price, so the verdict stands.

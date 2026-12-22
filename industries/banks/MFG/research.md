@@ -31,3 +31,7 @@ Bank of Japan policy and bond losses, cross-shareholding sales, overseas credit,
 
 ## 6. Decision
 **Watch, buy price $4.00.** Weakest megabank at the highest P/B of the three.
+
+## Book value check (2026-12-22, Duet)
+
+- [Inference] Japanese megabanks report under Japanese accounting, where additional Tier 1 and Tier 2 capital is issued as perpetual or dated subordinated bonds and sits in liabilities, not equity, and they have no listed preferred shares. So Webull's book per share should already be close to common book; the preferred/AT1 error found at European and Canadian banks is unlikely here (TODO: confirm book per share against the company's own results). Price is still more than twice the buy price, so the verdict does not depend on it.
