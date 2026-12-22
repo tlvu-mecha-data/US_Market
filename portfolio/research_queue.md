@@ -1137,8 +1137,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-99 | ~~OMCL~~ | medical_devices | neutral | Duet | done | Watch: buy $19.14 vs $32.75; recovery | 2026-12-22 |
 | HCS-100 | ~~IRWD~~ | pharma_biotech | neutral | Duet | done | Too hard: one drug, 2027 price cut, 2029 generics | 2026-12-22 |
 | HCS-101 | ~~IART~~ | medical_devices | neutral | Duet | done | Too hard: quality problems, debt | 2026-12-22 |
-| HCS-102 | HSTM | healthcare_services | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: HealthStream | 2026-12-22 |
-| HCS-103 | INMD | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: InMode | 2026-12-22 |
+| HCS-102 | ~~HSTM~~ | healthcare_services | neutral | Duet | done | Watch: buy $10.99 vs $25.52 | 2026-12-22 |
+| HCS-103 | INMD | medical_devices | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: InMode | 2026-12-22 |
 | HCS-104 | NGVC | retail | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Natural Grocers | 2026-12-22 |
 | HCS-105 | VLGEA | retail | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Village Super Market | 2026-12-22 |
 | HCS-106 | RHHBY | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Roche (ADR) | 2026-12-22 |

@@ -6278,3 +6278,5 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 ## 2026-12-22 — STM — Watch $21.95 vs $47.11; fails 20c peak to trough; ~26x mid-cycle owner earnings
 - Biggest risk: cycle, China competition, fab spending
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — HSTM (HealthStream) — Watch at $10.99 (Duet small cap lane)
+- Price $25.52; ~27x owner earnings ~$26m; no debt; fails 20c (6.9c). Expected ~-1%/yr at today's price.

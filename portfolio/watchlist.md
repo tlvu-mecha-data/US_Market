@@ -505,6 +505,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NVT](../industries/electrical_equipment/NVT/research.md) | electrical_equipment | tailwind | $121.46 | 2026-12-19 | $77.45 | **$52.31** | 132.2% above | 1.9% | 12.0% | — | EV/OE 31.7x | 2026-12-22 |
 |  | [VYLR](../industries/materials/VYLR/research.md) | materials | neutral | $68.18 | 2026-12-21 | $41.94 | **$29.36** | 132.2% above | 3.8% | 4.6% | -5.5% | EV/OE 28.9x | 2026-12-21 |
 |  | [IRM](../industries/real_estate/IRM/research.md) | real_estate | neutral | $112.17 | 2026-12-22 | $108.84 | **$48.30** | 132.2% above | 8.8% | — | — | EV/OE 22.1x | 2026-12-22 |
+|  | [HSTM](../industries/healthcare_services/HSTM/research.md) | healthcare_services | neutral | $25.52 | 2026-12-21 | $14.85 | **$10.99** | 132.2% above | -1.3% | 4.2% | 6.9% | EV/OE 27.5x | 2026-12-22 |
 |  | [KLAC](../industries/semiconductors/KLAC/research.md) | semiconductors | tailwind | $147.23 | 2026-12-18 | $99.26 | **$63.28** | 132.7% above | 0.3% | 131.7% | 109.3% | EV/OE 39.3x | 2026-12-18 |
 |  | [WMG](../industries/media_entertainment/WMG/research.md) | media_entertainment | headwind | $33.34 | 2026-12-21 | $26.12 | **$14.27** | 133.6% above | 5.0% | 477.4% | 108.7% | EV/OE 21.1x | 2026-12-21 |
 |  | [SAM](../industries/beverages/SAM/research.md) | beverages | headwind | $212.26 | 2026-12-21 | $129.79 | **$90.86** | 133.6% above | -2.7% | — | -20.5% | EV/OE 19.2x | 2026-12-22 |
