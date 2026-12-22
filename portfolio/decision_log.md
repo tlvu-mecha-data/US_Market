@@ -10858,3 +10858,7 @@ PENN (PENN Entertainment, Inc.). Too hard: losses 2023-2025, $786M of write-down
 ## 2026-12-22 — Too hard names revisited (Duet)
 - Now Watch: WFRD $35.00 ($82.47, ~1%/yr), CWST $18.60 ($95.28), HLMN $0.59 ($7.11), WLDN $34.34 ($76.80), TWIN $7.09 ($22.56). Their too_hard.md rows removed.
 - Still too hard: MTW and NGS (negative buy price from debt), BV ($512M redeemable preferred on top of $931M debt), MG (cash buyout at $20.35 by H.I.G. Capital).
+## 2026-12-22 — VICR (Vicor) — Watch, buy price $36.86 (Duet)
+- Price $132.67 (Webull 2026-12-22). AI power modules at ~67x owner earnings. Expected ~-9%/yr.
+- Main risk: losing a big AI customer or licence income drying up.
+- Write-up: industries/tech_hardware/VICR/.
