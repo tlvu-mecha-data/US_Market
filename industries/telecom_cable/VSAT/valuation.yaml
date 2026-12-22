@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VSAT"
+name: "Viasat, Inc."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year to March) and Sep 2026 balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) FY22-26: 2,417, 2,556, 4,284 (Inmarsat from June 2023), 4,520, 4,640. Net income to common (ex discontinued) -115, -218, -1,058 (impairments), -575, -34. FY2026: operating cash 1,590 (after 327 interest), capex 993, debt repaid 633. Sep 2026: debt 6,440, cash 1,759, goodwill 1,624 and intangibles 2,308, equity 4,592; 139.1m shares. 52-week range $33.72-93.03."
+
+market:
+  price: 64.2
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 139.1
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 659
+  long_term_debt: 5781
+  lease_liabilities: 0
+  cash: 1759
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 87
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2417, net_income: -115, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2556, net_income: -218, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4284, net_income: -1058, dividends: 0, buybacks_net: -8, equity_end: , d_and_a: 1158, capex: 1539, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4520, net_income: -575, dividends: 0, buybacks_net: -13, equity_end: , d_and_a: 1361, capex: 1030, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 4640, net_income: -34, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 1354, capex: 993, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 850
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

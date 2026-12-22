@@ -704,8 +704,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T105 | ~~GRAB~~ | internet_platforms | see industry | Duet | done | SE Asia super app; just profitable |  |
 | T106 | ~~TIMB~~ | telecom_cable | see industry | Duet | done | Brazil #3 mobile; profit rising; high payout |  |
 | T107 | ~~GTLB~~ | software | see industry | Duet | done | DevOps software; losses, stock pay |  |
-| T108 | VSAT | telecom_cable | see industry | Duet | in progress | Viasat (~$8.8B) |  |
-| T109 | KT | telecom_cable | see industry | Duet | to do | KT Corp (~$8.3B) |  |
+| T108 | ~~VSAT~~ | telecom_cable | see industry | Duet | done | Satellite broadband + defense; losses, debt |  |
+| T109 | KT | telecom_cable | see industry | Duet | in progress | KT Corp (~$8.3B) |  |
 | T110 | ~~GLBE~~ | internet_platforms | see industry | Duet | skipped | Already queued by the Duet consumer lane (row 92l) |  |
 | T111 | LUMN | telecom_cable | see industry | Duet | to do | Lumen Technologies (~$5.3B) |  |
 | T112 | IREN | software | see industry | Duet | to do | IREN, AI cloud and bitcoin mining (~$5.2B) |  |

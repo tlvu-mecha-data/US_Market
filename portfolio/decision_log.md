@@ -7308,3 +7308,6 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 ## 2026-12-22 — WHD — Watch $29.88 vs $57.04; ~17x owner earnings; ~2.3%/yr; 20c ~21c (borderline)
 - Biggest risk: US drilling cycle; new Baker Hughes venture terms
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — VSAT — Watch $14.70 vs $64.20 (IV $57.39, ~2.6%/yr)
+- Biggest risk: Starlink, debt
+- Write-up: see the company folder (Duet tech lane).
