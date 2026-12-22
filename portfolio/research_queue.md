@@ -1417,7 +1417,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M161 | ~~IMOS~~ | semiconductors | see industry | Duet | done | Watch, buy $6.79 vs $37.50 (~-10%/yr) | 2026-12-22 |
 | M162 | ~~WB~~ | internet_platforms | see industry | Duet | done | Watch, buy $2.72 vs $5.27 (~0%/yr); revised from $5.51 after checking the 20-F: investment stakes counted at zero | 2026-12-22 |
 | M163 | ~~OPRA~~ | software | see industry | Duet | done | Watch, buy $13.38 vs $14.45 (~17%/yr) Annual-report check 12-22: buy $13.38 held. | 2026-12-22 |
-| M164 | ~~DCBO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M164 | ~~DCBO~~ | software | see industry | Duet | done | Second look 2026-12-22: Watch, buy $6.78 vs $38.71 (~-12%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M165 | ~~TUYA~~ | software | see industry | Duet | done | Watch (close to buy; price below its cash), buy $1.40 vs $1.51 (high if the cash is returned) Annual-report check 12-22: buy $1.40 held. | 2026-12-22 |
 | M166 | ~~YALA~~ | internet_platforms | see industry | Duet | done | Watch (at buy price), buy $5.98 vs $6.03 (~28%/yr) Annual-report check 12-22: buy $5.98 held. | 2026-12-22 |
 | M167 | ~~DDI~~ | it_services | see industry | Duet | done | Too hard (being bought out at $16.25), buy $17.97 vs $16.22 (~0.2% to the deal price) | 2026-12-22 |

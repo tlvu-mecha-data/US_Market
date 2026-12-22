@@ -1464,6 +1464,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TEVA](../industries/pharma_biotech/TEVA/research.md) | pharma_biotech | neutral | $39.70 | 2026-12-21 | $22.29 | **$7.08** | 461.0% above | -3.9% | -4.5% | — | EV/OE 21.6x | 2026-12-22 |
 |  | [PANW](../industries/software/PANW/research.md) | software | tailwind | $493.26 | 2026-12-21 | $134.59 | **$87.49** | 463.8% above | -14.6% | 13.0% | -59.8% | EV/OE 151.2x | 2026-12-22 |
 |  | [GIL](../industries/apparel_luxury/GIL/research.md) | apparel_luxury | neutral | $34.46 | 2026-12-21 | $32.18 | **$6.05** | 469.8% above | 2.6% | — | — | EV/OE 14.9x | 2026-12-22 |
+|  | [DCBO](../industries/software/DCBO/research.md) | software | neutral | $38.71 | 2026-12-22 | $15.03 | **$6.78** | 470.8% above | -11.9% | — | — | EV/OE 50.6x | 2026-12-22 |
 |  | [OKE](../industries/energy/OKE/research.md) | energy | neutral | $91.18 | 2026-12-21 | $55.84 | **$15.91** | 473.3% above | 2.5% | — | 29.2% | EV/OE 18.7x | 2026-12-22 |
 |  | [WDC](../industries/tech_hardware/WDC/research.md) | tech_hardware | neutral | $366.45 | 2026-12-21 | $117.79 | **$63.36** | 478.3% above | -18.5% | 93.2% | — | EV/OE 60.2x | 2026-12-22 |
 |  | [UHT](../industries/real_estate/UHT/research.md) | real_estate | neutral | $37.10 | 2026-12-22 | $23.09 | **$6.40** | 480.2% above | 3.7% | — | — | EV/OE 16.2x | 2026-12-22 |
