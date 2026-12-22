@@ -576,8 +576,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T54 | ~~ZBRA~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $112.56 (intrinsic $201.87; close $327.53, ~26x OE ~$700M, ~0%/yr). Scanners, rugged mobile computers, label printers; cyclical (EPS $15.53 in 2021, $5.72 in 2023, TTM $12.39); $2.1B debt due within a year; 20c fails (-34c); medium risk, 30% MOS. Claude Doc pending. `industries/tech_hardware/ZBRA/` | 2026-12-22 |
 | T55 | ~~SMCI~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $5.79 at ~$1.5B cash owner earnings; close $26.45, ~6x TTM EPS ~$4.6). AI servers; operating cash -$6.8B in FY2026 as inventory/receivables grew $9.6B; $5.7B new shares and $4.2B preferred; past accounting problems. `industries/tech_hardware/SMCI/` | 2026-12-22 |
 | T56 | ~~AKAM~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $14.50 (intrinsic $36.52; close $119.34, ~38x OE ~$550M, ~-10%/yr). Content delivery, web security and edge cloud; EPS $3.93 (2021) to $2.58 TTM; capex ~$850M a year; 20c n/a/not passed; medium risk, 30% MOS. Claude Doc pending. `industries/software/AKAM/` | 2026-12-22 |
-| T57 | SWKS | semiconductors | see industry | Duet | in progress | S&P 500; no deep dive yet; SKYWORKS SOLUTIONS, INC. | 2026-12-22 |
-| T58 | MTCH | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Match Group, Inc. | 2026-12-22 |
+| T57 | ~~SWKS~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $25.44 at ~$1.2B rough combined owner earnings; close $79.30). Phone radio chips; Qorvo merger closed (no combined record yet); stand-alone EPS $7.81 (FY22) to $1.14 (FY26). `industries/semiconductors/SWKS/` | 2026-12-22 |
+| T58 | MTCH | internet_platforms | see industry | Duet | in progress | S&P 500; no deep dive yet; Match Group, Inc. | 2026-12-22 |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 

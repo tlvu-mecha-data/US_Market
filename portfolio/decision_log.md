@@ -5164,3 +5164,7 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 
 - Blackstone Infrastructure agreed to buy TXNM for $61.25 a share in cash (May 2025) [Reference]; price $59.22 (2026-12-19) trades
   just under that, so there is no long-term holding to value.
+
+## 2026-12-22 — SWKS — Too hard, reference buy price $25.44
+- Biggest risk: Apple share losses; merger integration and debt
+- Write-up: see the company folder (Duet tech lane).

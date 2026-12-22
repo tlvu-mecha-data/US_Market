@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SWKS"
+name: "Skyworks Solutions, Inc. (now combined with Qorvo)"
+industry: "semiconductors"
+type: operating
+status: too_hard
+too_hard_reason: "Merger with Qorvo appears to have closed after Oct 2026 (Qorvo no longer listed; share count ~235m vs 149m); no combined financial record yet, and stand-alone Skyworks profit fell from $7.81 to $1.14 a share in four years. Reference price only."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year ends early Oct), FY2026 balance sheet (before the merger closed), snapshot shares 234.9m; Webull close 2026-12-21"
+notes: "Stand-alone EPS FY2019-26 $4.89, 4.80, 8.97, 7.81, 6.13, 3.69, 3.08, 1.14. FY2026: operating cash 550, capex 351, dividends 320, borrowed 1,480. Oct 2026 (pre-close): cash 2,606, debt 2,473, equity 5,716, 149m shares. Webull now shows ~235m shares and QRVO no longer exists."
+
+market:
+  price: 79.3
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 234.9
+
+balance_sheet:
+  period: "FY2026 (2 Oct 2026), adjusted roughly for the Qorvo deal"
+  short_term_debt: 0
+  long_term_debt: 3970
+  lease_liabilities: 0
+  cash: 600
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 5485, net_income: 1275, dividends: 373, buybacks_net: 940, equity_end: 5462, d_and_a: 690, capex: 510, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4773, net_income: 983, dividends: 405, buybacks_net: 174, equity_end: 6064, d_and_a: 614, capex: 236, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4177, net_income: 596, dividends: 439, buybacks_net: 80, equity_end: 6342, d_and_a: 451, capex: 183, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4088, net_income: 477, dividends: 433, buybacks_net: 842, equity_end: 5808, d_and_a: 463, capex: 225, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 3956, net_income: 172, dividends: 320, buybacks_net: 125, equity_end: 5716, d_and_a: 463, capex: 351, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
