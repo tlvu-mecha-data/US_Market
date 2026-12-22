@@ -3181,3 +3181,10 @@ Format:
 ## 2026-12-22 — PANW — Watch, buy price $96.67
 - Biggest risk: Price assumes years of fast growth; CyberArk integration
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — VTR (Ventas) — Watch at $45.53 (Duet)
+
+- Decision: Watch. Buy price $45.53 (intrinsic $70.04 less 35%; 20%-a-year price $47.76). Price $90.31; ~8.8%/yr expected.
+- Why: senior housing recovery and ageing tailwind; but GAAP profit near zero, shares +34% since 2021, life-science
+  oversupply, occupancy/wage cycle; 26x EV/OE.
+- Method: EV/owner earnings ~$2.25B before interest, growth 10%/6%, exit 22x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).
