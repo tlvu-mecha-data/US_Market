@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] mid-cycle operating profit ~180 (2023 123, 2024 129, 2025 193;
+# last four quarters ~345 helped by metal price timing gains) x (1-0.25) = ~135. Upkeep capex taken as equal to depreciation
+# (~$120M); capex above it (2023-25: $137-181M) is the Warrick coating line and other growth.
+ticker: KALU
+name: Kaiser Aluminum Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Rolls and extrudes aluminum plate, sheet,
+  bar and can stock for aircraft, cars, packaging and industry; buys metal and passes most of its price on, so it is a
+  converter, not a smelter [Reference]. Losses 2021-22 after buying Warrick (2021, $670M) [Fact]. Debt $1.04B.
+market:
+  price: 107.60
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 16.9
+balance_sheet:
+  short_term_debt: 3
+  long_term_debt: 1039
+  lease_liabilities: 0
+  cash: 117
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2622, net_income: -19, dividends: 47, buybacks_net: 0, equity_end: 700, d_and_a: 92, capex: 97, sbc: 0}
+- {year: 2022, revenue: 3428, net_income: -30, dividends: 50, buybacks_net: 0, equity_end: 650, d_and_a: 107, capex: 143, sbc: 0}
+- {year: 2023, revenue: 3087, net_income: 68, dividends: 50, buybacks_net: 0, equity_end: 670, d_and_a: 109, capex: 143, sbc: 0}
+- {year: 2024, revenue: 3024, net_income: 66, dividends: 51, buybacks_net: 0, equity_end: 680, d_and_a: 116, capex: 181, sbc: 0}
+- {year: 2025, revenue: 3373, net_income: 113, dividends: 51, buybacks_net: 0, equity_end: 790, d_and_a: 123, capex: 137, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 135
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

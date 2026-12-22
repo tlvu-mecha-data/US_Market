@@ -8643,3 +8643,6 @@ Clearway Energy (contracted wind, solar and gas plants; Class A and Class C shar
 
 ## 2026-12-22 — JBTM — Watch, buy price $56.58 (Duet, large industrials/materials/energy/utilities lane)
 JBT Marel (food processing machinery, parts and service; JBT bought Marel in Jan 2025). Buy price $56.58 vs $129.55 (Dec 21 close), expected ~5.1%/yr. ~23x unlevered owner earnings of ~$360m (trailing operating cash flow $437M less capex and SBC, plus after-tax interest). Merger doubled the company (shares 32m to 52m), 2025 loss, goodwill and intangibles $5.3B; standalone JBT profit was flat 2019-24. Lean pass on Webull only. Medium risk, MOS 30%, exit 17x.
+
+## 2026-12-22 — KALU — Watch, buy price $13.06 (Duet)
+- Price $107.60 (Dec 19 close), ~-1%/yr. Mid-cycle firm owner earnings ~$135M vs EV ~$2.7B; losses 2021-22; debt $1.04B; 2026 profit lifted by metal timing. Details: `industries/materials/KALU/`.
