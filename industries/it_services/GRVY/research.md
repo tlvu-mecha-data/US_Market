@@ -51,3 +51,7 @@ See valuation.md. EV ~$0.11B (market value $0.51B − ~$0.40B excess cash, at KR
 **Watch (close to buy price).** Cash is most of the price and the game business earns ~$45M a year; the price is about 6% above the buy price. Main risk: profits swing with each Ragnarok launch, and the controlling owner decides how much cash is paid out.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 13, 2026; 20-F filed later): revenue KRW560B, operating profit KRW77B (FY2024 KRW85B), cash and short-term financial instruments KRW618.6B at year end (KRW622.7B at Q3 2026), no borrowings, about 6.95M ADS and no buybacks. Owner earnings base of KRW85B sits between FY2025 and the ~KRW99B TTM. Buy price $68.99 held.

@@ -1,2 +1,3 @@
 # GRVY reading log
 - 2026-12-22: Webull annual statements FY2022-2025 (KRW), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; Gravity Q3 2026 earnings release (Nov 13 2026, via finviz news); snapshot $72.98. Buy $68.99, ~33%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (Feb 13, 2026; 20-F filed later): revenue KRW560B, operating profit KRW77B (FY2024 KRW85B), cash and short-term financial instruments KRW618.6B at year end (KRW622.7B at Q3 2026), no borrowings, about 6.95M ADS and no buybacks. Owner earnings base of KRW85B sits between FY2025 and the ~KRW99B TTM. Buy price $68.99 held.
