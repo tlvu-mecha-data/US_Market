@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: CPK
+name: Chesapeake Utilities Corporation
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated natural gas distribution and pipelines on the Delmarva Peninsula
+  and in Florida (Florida City Gas bought 2023 for ~0.9B), plus propane and small electric [Reference]. Shares grew from ~17.6M (2021)
+  to ~24.3M. Q3 2026 debt 1,765, equity 1,701.
+market:
+  price: 130.94
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 23.8
+balance_sheet:
+  short_term_debt: 458
+  long_term_debt: 1307
+  lease_liabilities: 0
+  cash: 9
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 570, net_income: 83, dividends: 32, buybacks_net: 0, equity_end: 820, d_and_a: 63, capex: 0, sbc: 0}
+- {year: 2022, revenue: 681, net_income: 90, dividends: 46, buybacks_net: 0, equity_end: 880, d_and_a: 69, capex: 0, sbc: 0}
+- {year: 2023, revenue: 671, net_income: 87, dividends: 42, buybacks_net: 0, equity_end: 1240, d_and_a: 66, capex: 0, sbc: 0}
+- {year: 2024, revenue: 787, net_income: 119, dividends: 57, buybacks_net: 0, equity_end: 1400, d_and_a: 66, capex: 0, sbc: 0}
+- {year: 2025, revenue: 930, net_income: 140, dividends: 63, buybacks_net: 0, equity_end: 1600, d_and_a: 92, capex: 0, sbc: 0}
+financial:
+  bvps: 70.14               # [Fact] equity $1,701m at 30 Sep 2026 / 24.26m shares (Webull)
+  sustainable_roe: 0.095    # [Inference] ROE on start-of-year equity ~9.5-10% in 2021-25 (lower in 2023 after the share sale)
+  retention: 0.55           # [Fact] dividend ~$2.80 a year vs EPS ~$6.30
+  eps_normalized: 6.20      # [Inference] 2025 EPS $5.97, TTM $6.34
+  growth_1_5: 0.07
+  growth_6_10: 0.055
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.6              # [Inference] ~17x year-5 EPS at ~9.5% ROE; trades at ~1.87x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated gas), growing Florida service area

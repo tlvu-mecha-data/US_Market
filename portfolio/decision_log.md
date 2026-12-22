@@ -7425,3 +7425,6 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Decision: Too hard (one drug, first profitable quarter only). What-if intrinsic ~$681 vs $459.97 (Dec 21 close).
 - Why: single product; profit only in Q3 2026; weight-loss drugs also approved for MASH.
 - Review on: Q4 2026 and Q1 2027 results; recheck first among the phase 2b names.
+## 2026-12-22 — CPK — Watch $46.26 vs $130.94; 1.87x book at ~9.5% ROE; ~4.5%/yr; 20c ~13c (fails)
+- Biggest risk: price; debt refinancing; rate approvals
+- Write-up: see the company folder (Duet mid/small cap lane).
