@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TLK"
+name: "PT Telkom Indonesia (Persero) Tbk"
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Dec 2025 balance sheet (latest Webull has; reported in IDR, converted at ~16,600 IDR per USD [Reference, approximate; Webull's USD EPS for this ADR looks wrong]; TODO check against the 20-F); NYSE ADR close 2026-12-21 (1 ADS = 100 shares; ~990.6m ADS)"
+notes: "Revenue (IDR trn) 2021-25: 143.2, 147.3, 149.2, 150.0, 146.7. Net income to owners 24.9, 20.7, 23.1, 22.4, 17.5; minority interests 6.5-9.2 a year (Telkomsel partner). 2025: operating cash 63.8, capex 26.9, dividends 21.0, lease and other financing 7.4. Dec 2025 (IDR trn): cash 35.3, debt 75.3 incl leases 18.5, minority 19.6, equity 149.7. 52-week range $10.15-21.69."
+
+market:
+  price: 11.6
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 990.6
+
+balance_sheet:
+  period: "FY2025 year end (31 Dec 2025), converted from IDR at 16,600"
+  short_term_debt: 1845
+  long_term_debt: 1572
+  lease_liabilities: 1117
+  cash: 2128
+  short_term_investments: 19
+  operating_cash_needed: 300
+  minority_interest: 1178
+  non_operating_assets: 445
+
+history:
+  - {year: 2021, revenue: 8627, net_income: 1499, dividends: 1003, buybacks_net: -1112, equity_end: , d_and_a: 1910, capex: 2001, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 8874, net_income: 1249, dividends: 895, buybacks_net: 38, equity_end: , d_and_a: 1996, capex: 2305, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 8989, net_income: 1389, dividends: 1000, buybacks_net: -177, equity_end: , d_and_a: 2064, capex: 2203, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 9034, net_income: 1347, dividends: 1065, buybacks_net: 23, equity_end: , d_and_a: 2056, capex: 1807, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8840, net_income: 1053, dividends: 1268, buybacks_net: -10, equity_end: , d_and_a: 2268, capex: 1620, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

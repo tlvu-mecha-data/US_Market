@@ -21,6 +21,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $9.97 | 2026-12-21 | $20.75 | **$12.45** | 19.9% below | 35.2% | — | — | EV/OE 7.8x | 2026-12-22 |
+| ✅ | [VIPS](../industries/internet_platforms/VIPS/research.md) | internet_platforms | headwind | $11.50 | 2026-12-21 | $19.78 | **$11.87** | 3.1% below | 29.4% | — | 8.4% | EV/OE 4.1x | 2026-12-22 |
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.34 | 2026-12-21 | $21.52 | **$13.56** | 1.6% below | 20.6% | 17.6% | -13.5% | EV/OE 7.3x | 2026-12-22 |
 | ✅ | [EDU](../industries/business_services/EDU/research.md) | business_services | neutral | $45.15 | 2026-12-21 | $75.71 | **$45.43** | 0.6% below | 25.4% | — | — | EV/OE 8.4x | 2026-12-22 |
 |  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $42.29 | 2026-12-21 | $74.59 | **$42.19** | 0.2% above | 19.9% | — | — | EV/OE 9.8x | 2026-12-22 |
@@ -318,6 +319,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VIRT](../industries/asset_managers_brokers/VIRT/research.md) | asset_managers_brokers | neutral | $52.21 | 2026-12-19 | $46.61 | **$28.36** | 84.1% above | 4.6% | 39.9% | -0.3% | P/B 4.03x | 2026-12-22 |
 |  | [HD](../industries/retail/HD/research.md) | retail | neutral | $330.11 | 2026-12-17 | $261.03 | **$179.20** | 84.2% above | 7.5% | 642.3% | -25.6% | EV/OE 22.7x | 2026-12-18 |
 |  | [TPB](../industries/food_household/TPB/research.md) | food_household | neutral | $55.27 | 2026-12-21 | $61.13 | **$30.00** | 84.2% above | 6.6% | — | 12.8% | EV/OE 18.2x | 2026-12-22 |
+|  | [TLK](../industries/telecom_cable/TLK/research.md) | telecom_cable | neutral | $11.60 | 2026-12-21 | $14.34 | **$6.29** | 84.5% above | 8.3% | — | -16.2% | EV/OE 11.9x | 2026-12-22 |
 |  | [OLLI](../industries/retail/OLLI/research.md) | retail | positive | $98.18 | 2026-12-21 | $95.75 | **$53.20** | 84.5% above | 4.5% | 12.1% | -0.3% | EV/OE 23.0x | 2026-12-22 |
 |  | [BNS](../industries/banks/BNS/research.md) | banks | neutral | $79.03 | 2026-12-22 | $61.09 | **$42.76** | 84.8% above | 5.8% | 10.6% | 1.4% | P/B 1.54x | 2026-12-22 |
 |  | [LHX](../industries/aerospace_defense/LHX/research.md) | aerospace_defense | tailwind | $272.31 | 2026-12-21 | $240.64 | **$147.28** | 84.9% above | 7.7% | — | 7.2% | EV/OE 19.1x | 2026-12-22 |

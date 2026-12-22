@@ -7113,3 +7113,7 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Why: Near book, 8.5% yield; 2025 profit drop; ~11% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — TLK — Watch $6.29 vs $11.60 (IV $14.34, ~8%/yr); fails 20c
+- Biggest risk: rupiah, state control
+- Write-up: see the company folder (Duet tech lane).
