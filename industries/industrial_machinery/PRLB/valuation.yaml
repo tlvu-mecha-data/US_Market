@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM net income ~35 (EPS $1.44 x 24M) + depreciation ~34 - capex ~15-20 (2024-25: 9-15; 2021-23:
+# 22-34) = ~50. Stock pay (~$18M a year) is already a cost in net income. No debt.
+ticker: PRLB
+name: Proto Labs, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Quick-turn custom parts (injection molding,
+  CNC machining, 3D printing, sheet metal) ordered online, plus a network of outside shops [Reference]. Sales flat at
+  ~$490-530M since 2021; $125M goodwill write-off in 2022 [Fact]. No debt, $175M cash and investments.
+market:
+  price: 79.12
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 24.2
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 151
+  short_term_investments: 24
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 488, net_income: 33, dividends: 0, buybacks_net: 17, equity_end: 860, d_and_a: 40, capex: 34, sbc: 0}
+- {year: 2022, revenue: 488, net_income: -103, dividends: 0, buybacks_net: 26, equity_end: 740, d_and_a: 39, capex: 22, sbc: 0}
+- {year: 2023, revenue: 504, net_income: 17, dividends: 0, buybacks_net: 40, equity_end: 730, d_and_a: 38, capex: 28, sbc: 0}
+- {year: 2024, revenue: 501, net_income: 17, dividends: 0, buybacks_net: 56, equity_end: 690, d_and_a: 36, capex: 9, sbc: 0}
+- {year: 2025, revenue: 533, net_income: 21, dividends: 0, buybacks_net: 37, equity_end: 690, d_and_a: 34, capex: 15, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 50
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

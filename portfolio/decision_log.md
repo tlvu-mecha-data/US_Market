@@ -8585,3 +8585,6 @@ Westlake (PVC, caustic soda, polyethylene plus housing products; Chao family ~74
 - Price $4.80 (Webull 2026-12-22). Owner earnings ~$120M; EV ~$1.2B (~10x); buy price = safety-margin price because of the debt. Expected ~1%/yr.
 - Main risk: shrinking office-supply demand with $878M of debt.
 - Write-up: industries/media_entertainment/ACCO/.
+
+## 2026-12-22 — PRLB — Watch, buy price $31.03 (Duet)
+- Price $79.12 (Dec 19 close), ~-3%/yr. Owner earnings ~$50M vs EV ~$1.7B (~34x); no debt; ROE 2-4%; fails 20c. Details: `industries/industrial_machinery/PRLB/`.
