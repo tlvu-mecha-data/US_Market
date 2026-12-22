@@ -5239,3 +5239,11 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — TPB (Turning Point Brands) — Watch at $30.00 (Duet mid/small lane)
 - Price $55.27 (close 2026-12-21); ~6.6%/yr. Zig-Zag and Stoker's steady, pouch launch spending cut TTM operating income to $53m. EV ~18x owner earnings ~$65m; no net debt; 20c 12.8c fails.
+
+## 2026-12-22 — ASO (Academy Sports and Outdoors) — Watch at $37.86 (Duet)
+
+- Decision: Watch. Buy price $37.86 (20%-a-year price; intrinsic $76.39 less 35% is $49.66). Price $57.24 (2026-12-21); ~10.6%/yr expected.
+- Why: debt $1.46B -> $495M, shares 91M -> 61M, ~9x earnings; but net income $671M (FY2021) -> ~$340M normal, retained test fails (5.2c).
+- Method: EV/owner earnings ~$360M unlevered; EV $3.97B = 11.0x; growth 4%/3%, exit 11x, MOS 35%.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ASO"
+name: "Academy Sports and Outdoors, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~300+ big-box sporting goods stores in the South and Midwest (sports gear, outdoor, hunting/fishing incl. firearms,
+                           # footwear, apparel) [Reference]; private label ~20% of sales [Reference]
+tailwind: neutral          # new stores in growing Sun Belt states vs weak spending on discretionary gear and tariff costs [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (fiscal years end ~31 Jan of the next year) and quarters to Q3 FY2026 (1 Nov 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). IPO Oct 2020 (KKR). Debt $495M notes; cash $200M at Q3 (holiday stock build), $330M at year end. Operating leases (~$1.3B) treated as rent. Q2 FY2026 had a one-off gain (~$64M after tax by Webull's normalized EPS) [Inference]."
+
+market:
+  price: 57.24             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 61.5   # 60.7M total shares Dec 2026; Q3 diluted 62.7M
+
+balance_sheet:
+  period: "Q3 FY2026 (1 Nov 2026)"
+  short_term_debt: 0
+  long_term_debt: 495
+  lease_liabilities: 0
+  cash: 200
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 4830, net_income: 120, dividends: 0, buybacks_net: 0, equity_end: 991, d_and_a: 117, capex: 63, sbc: , interest_expense: 94, other_adjustments: 0}
+  - {year: 2020, revenue: 5689, net_income: 309, dividends: 0, buybacks_net: -207, equity_end: 1112, d_and_a: 105, capex: 41, sbc: , interest_expense: 87, other_adjustments: 0}
+  - {year: 2021, revenue: 6773, net_income: 671, dividends: 0, buybacks_net: 359, equity_end: 1467, d_and_a: 105, capex: 76, sbc: , interest_expense: 45, other_adjustments: 0}
+  - {year: 2022, revenue: 6395, net_income: 628, dividends: 25, buybacks_net: 463, equity_end: 1628, d_and_a: 107, capex: 109, sbc: , interest_expense: 43, other_adjustments: 0}
+  - {year: 2023, revenue: 6159, net_income: 519, dividends: 27, buybacks_net: 181, equity_end: 1955, d_and_a: 111, capex: 208, sbc: , interest_expense: 45, other_adjustments: 0}
+  - {year: 2024, revenue: 5933, net_income: 418, dividends: 31, buybacks_net: 355, equity_end: 2004, d_and_a: 118, capex: 200, sbc: , interest_expense: 35, other_adjustments: 0}
+  - {year: 2025, revenue: 6053, net_income: 377, dividends: 35, buybacks_net: 189, equity_end: 2171, d_and_a: 123, capex: 213, sbc: , interest_expense: 35, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 360   # UNLEVERED. Normal net income ~$340M [Inference: FY2025 $377M; TTM ex Q2 one-off ~$330M] plus after-tax
+                                   # interest ~$26M. Maintenance capex taken as ~D&A ($125M); the rest of capex (~$90M) is new stores (growth).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04                 # [Inference] ~20-25 new stores a year on ~300; same-store sales flat to down since 2022
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # dividend $0.60/yr plus buybacks; part of cash goes to new stores
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
