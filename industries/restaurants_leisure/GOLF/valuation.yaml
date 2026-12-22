@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GOLF"
+name: "Acushnet Holdings Corp."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Titleist golf balls and clubs, FootJoy shoes and gloves [Reference]; leading golf ball brand; tied to
+                           # golf participation, which rose sharply in 2020-21; Fila Holdings (Korea) owns a large stake [Reference]
+tailwind: neutral          # [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Very seasonal: Q4 is a loss quarter (Q4 2025 -$35M operating). 2025 had $17M of one-off charges (Webull unusual). Debt rose from $315M (2021) to $877M (Sep 2026) to fund buybacks (~$1.0B 2022-25) (Webull). GAAP operating profit is after stock-based pay."
+
+market:
+  price: 82.35             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 59.5   # Q3 2026 diluted average 59.48M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 22
+  long_term_debt: 854
+  lease_liabilities: 0
+  cash: 107
+  short_term_investments: 0
+  operating_cash_needed: 50   # [Inference]
+  minority_interest: 3.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1681, net_income: 121, dividends: 43, buybacks_net: 29, equity_end: 918, d_and_a: 43, capex: 33, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2020, revenue: 1612, net_income: 96, dividends: 46, buybacks_net: 7, equity_end: 984, d_and_a: 42, capex: 25, sbc: , interest_expense: 16, other_adjustments: 27}
+  - {year: 2021, revenue: 2148, net_income: 179, dividends: 49, buybacks_net: 65, equity_end: 1043, d_and_a: 41, capex: 38, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2022, revenue: 2270, net_income: 199, dividends: 52, buybacks_net: 189, equity_end: 939, d_and_a: 42, capex: 126, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2023, revenue: 2382, net_income: 198, dividends: 52, buybacks_net: 334, equity_end: 864, d_and_a: 51, capex: 101, sbc: , interest_expense: 41, other_adjustments: 0}
+  - {year: 2024, revenue: 2457, net_income: 214, dividends: 54, buybacks_net: 173, equity_end: 765, d_and_a: 56, capex: 75, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2025, revenue: 2559, net_income: 189, dividends: 56, buybacks_net: 212, equity_end: 784, d_and_a: 55, capex: 74, sbc: , interest_expense: 58, other_adjustments: 17}
+
+assumptions:
+  normalized_owner_earnings: 240   # UNLEVERED [Inference]. TTM operating profit $342M (+$17M one-off in Q4 2025), 2025 $299M before charges;
+                                   # ~$345M x 0.77 = ~$266M + D&A ~$55M - capex ~$75M (already after stock-based pay) - cushion.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05                 # [Inference] price increases, steady golf participation
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # dividend $1.02/yr (~1.2%) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

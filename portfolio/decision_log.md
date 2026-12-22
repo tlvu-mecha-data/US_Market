@@ -6724,3 +6724,9 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — MGA (Magna): Watch at $23.05
 - Price $60.42 (Dec 21 close), ~2%/yr expected. Medium risk, MOS 30%. Fails 20-cent test (4.3c); ROE ~9%.
 - Unlevered owner earnings ~$1.6B normalised; debt $4.7B, cash $1.6B. Duet consumer lane (row 91u).
+## 2026-12-22 — GOLF (Acushnet): Watch at $31.66
+
+- Decision: **Watch**, buy price $31.66 (20%/yr price; intrinsic $50.31, 30% MOS $35.22). Price $82.35 (Dec 21 close), ~1.6%/yr expected.
+- Why: Titleist/FootJoy brands, ROE ~22%, margin ~12%; but EV ~24x owner earnings and buybacks funded partly with debt ($877M).
+- Main risk: golf demand cooling; tariffs.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

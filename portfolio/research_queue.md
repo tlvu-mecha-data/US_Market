@@ -1309,8 +1309,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-64 | ~~BBW~~ | retail | neutral | Duet | done | Watch: buy $14.47 vs $19.69; ~11.3%/yr, sales guide cut | 2026-12-22 |
 | CDS-65 | ~~CHWY~~ | retail | neutral | Duet | done | Watch: buy $9.84 vs $28.10; about -1%/yr, ~40x owner earnings | 2026-12-22 |
 | CDS-66 | ~~ETSY~~ | internet_platforms | neutral | Duet | done | Watch: buy $34.88 vs $74.30; ~4%/yr, flat sales, converts | 2026-12-22 |
-| CDS-67 | GOLF | restaurants_leisure | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Acushnet (Titleist golf) | 2026-12-22 |
-| CDS-68 | TNL | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Travel + Leisure (timeshares) | 2026-12-22 |
+| CDS-67 | ~~GOLF~~ | restaurants_leisure | neutral | Duet | done | Watch: buy $31.66 vs $82.35; ~1.6%/yr, ~24x owner earnings | 2026-12-22 |
+| CDS-68 | TNL | restaurants_leisure | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Travel + Leisure (timeshares) | 2026-12-22 |
 | CDS-69 | RSI | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Rush Street Interactive (online betting) | 2026-12-22 |
 | CDS-70 | HGV | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Hilton Grand Vacations (timeshares) | 2026-12-22 |
 | CDS-71 | BBWI | retail | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Bath & Body Works | 2026-12-22 |
