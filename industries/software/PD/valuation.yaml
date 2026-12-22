@@ -1,0 +1,53 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PD"
+name: "PagerDuty, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # incident-alerting software for IT teams; growth slowed to low single digits; stock pay large
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 FY2026-Q3 FY2027 (years end Jan 31), Q3 FY2027 balance sheet and FY2025-FY2026 cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier for being GAAP-profitable only since FY2026). Revenue ~$496M TTM (quarters $125M, $121M, $124M, $126M; ~+3% y/y). GAAP operating profit (stock pay kept as a cost) $4.5M, $9.2M, $10.2M, $12.6M, TTM ~$36.5M. FY2026 net income $174M was lifted by a tax benefit [Inference]. Cash from operations $118M (FY2025), $115M (FY2026); capex ~$10-12M. Cash and investments $470M, convertible notes $398M, minority (PagerDuty Japan) $22M. Diluted shares 89.5M -> 81.7M after buybacks."
+
+market:
+  price: 16.88             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 81.7   # diluted average Q3 FY2027
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 397.5
+  lease_liabilities: 0
+  cash: 230.8
+  short_term_investments: 239.0
+  operating_cash_needed: 50
+  minority_interest: 22.3
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: , net_income: -54.5, dividends: 0, buybacks_net: 87, d_and_a: 21, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: , net_income: 173.9, dividends: 0, buybacks_net: 124, d_and_a: 13, capex: 12, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 32  # UNLEVERED. TTM GAAP operating profit ~$36.5M (Q3 FY2027 run-rate ~$50M) with stock pay as a cost; use ~$40M x (1 - 21% tax) = ~$32M; interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04               # [Inference] growth ~3%; margins still rising
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 
