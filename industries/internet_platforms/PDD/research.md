@@ -66,3 +66,7 @@ and any capital-return plan. Review on Q4 2026 results (Mar 2027).
 ## Sources
 
 - Webull annual statements 2020–25, quarterly Q4 2025–Q3 2026, balance sheet 30 Sep 2026; price snapshot 22 Dec 2026 (prior close).
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 20-F): revenue RMB431.8B, GAAP operating profit RMB94.6B (after RMB7.9B stock pay), operating cash flow RMB106.9B; cash and short-term investments RMB422.3B (RMB455.4B at Q3 2026), restricted cash (merchant money) left out; no borrowings, convertible bonds fully gone; diluted shares 5,930M (1,482M ADS) vs 1,474M ADS used. Other non-current assets RMB104.7B are time deposits and debt securities, so the 70% credit holds. Owner earnings use TTM operating profit RMB104.7B x 0.8, above FY2025's RMB75.7B but backed by 2026 results. Buy price $82.39 held.
