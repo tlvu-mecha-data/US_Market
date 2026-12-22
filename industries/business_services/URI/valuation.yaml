@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "URI"
+name: "United Rentals, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # equipment rental is tied to non-residential construction and industrial spending; fleet bought with debt ($14.7B); MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (income, cash flow), Q3 2026 balance sheet; United Rentals Q3 2026 results (8-K Ex. 99.1, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $4.89B, rental revenue $4.32B (+17.8%), adjusted EBITDA $2.33B (47.6%), GAAP EPS $14.77, adjusted EPS $15.55 (vs $11.70). 2026 outlook raised: revenue $18.0-18.2B, adjusted EBITDA $8.3-8.4B, net rental capex $3.75-4.05B (gross $5.2-5.5B), operating cash $6.25-6.85B, FCF $2.15-2.45B, buybacks $1.5B. Net leverage 1.8x. YTD $53M gain on partial sale of scaffolding unit; $527M spent on small acquisitions."
+
+market:
+  price: 1107.24
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 62.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1607
+  long_term_debt: 13064
+  lease_liabilities: 0
+  cash: 153
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 8530, net_income: 890, dividends: 0, buybacks_net: 285, equity_end: , d_and_a: 1988, capex: 1158, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 9716, net_income: 1386, dividends: 0, buybacks_net: 34, equity_end: , d_and_a: 1983, capex: 3198, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 11642, net_income: 2105, dividends: 0, buybacks_net: 1068, equity_end: , d_and_a: 2217, capex: 3690, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 14332, net_income: 2424, dividends: 406, buybacks_net: 1070, equity_end: , d_and_a: 2781, capex: 4070, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 15345, net_income: 2575, dividends: 434, buybacks_net: 1571, equity_end: , d_and_a: 2903, capex: 4127, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 16099, net_income: 2494, dividends: 464, buybacks_net: 1969, equity_end: , d_and_a: 3108, capex: 4528, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3500  # [Inference] unlevered. 2026 guide: FCF ~$2.3B after ~$1.0B of fleet growth (net rental capex ~$3.9B
+                                   # vs ~$2.9B fleet depreciation) = ~$3.3B levered, + ~$0.57B after-tax interest = ~$3.85B near
+                                   # a strong point in the cycle; cut ~10% for a normal year.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.07                 # [Inference] rental growth, small acquisitions, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

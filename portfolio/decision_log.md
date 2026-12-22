@@ -4553,3 +4553,4 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 - Method: EV/owner earnings ~$820M unlevered; EV $10.1B (floor plan and AN Finance debt excluded) = 12.3x; growth 3%, exit 12x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unlevered in a normal year (~$3.85B 2026 run-rate); EV ~$83.9B = 24.0x. Growth 7%/5%, exit 15x, MOS 30%. Expected ~1.7%/yr. 20-cent test fails on EPS (~15c), passes on market value. Risks: construction cycle, fleet reinvestment, debt.
