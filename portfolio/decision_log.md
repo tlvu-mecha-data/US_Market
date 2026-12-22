@@ -7128,3 +7128,7 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Price $25.15 (Webull 2026-12-22). Mid-cycle owner earnings ~$180M; EV ~$3.8B (~21x); net cash. Expected ~-4%/yr.
 - Main risk: another downturn in car and industrial demand while the plant-building programme continues.
 - Write-up: industries/tech_hardware/VSH/.
+
+## 2026-12-22 — ATAT (Atour ADS): Watch at $29.70
+- Price $38.02 (Dec 21 close), ~12.8%/yr expected. High risk, MOS 40%. Passes 20-cent test (83c).
+- Owner earnings ~RMB1.94B; net cash; pays out ~2/3 of profit. Duet consumer lane (row 92g).

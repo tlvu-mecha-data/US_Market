@@ -450,7 +450,7 @@ below are free for whichever worker runs out first (rule 5).
 | 92d | ~~GIL~~ | apparel_luxury | see industry | Duet | done | Watch $6.05 (price $34.46) | 2026-12-22 |
 | 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $12.45 (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
 | 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.87 (price $11.50, below buy; checked vs 6-K) | 2026-12-22 |
-| 92g | ATAT | restaurants_leisure | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Atour hotels (China), ~$5.1B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |
+| 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $29.70 (price $38.02) | 2026-12-22 |
 | 92h | BIRK | apparel_luxury | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Birkenstock (Germany), ~$4.5B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |
 | 92i | MNSO | retail | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; MINISO (China), ~$2.9B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |
 | 92j | ZGN | apparel_luxury | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Ermenegildo Zegna (Italy), ~$2.7B (Duet consumer lane, part 4; US mid/small names stay with the mid/small consumer lane) | 2026-12-22 |
