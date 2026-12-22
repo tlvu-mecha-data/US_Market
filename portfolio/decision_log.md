@@ -10817,3 +10817,5 @@ Buy price $9.60 vs $26.85 (Dec 22), ~2.6%/yr; intrinsic ~$16.48. Owner earnings 
 - Write-up: industries/it_services/HNGE/.
 ## 2026-12-22 — ASTH (Astrana Health) — Watch at $5.86 (Duet lane)
 - Price $29.29; ~22x owner earnings ~$95m; debt $925m after deals; EPS down since 2021 (fails 20c). ~1.5%/yr.
+## 2026-12-22 — FIGS — Watch at $4.42 (Duet, mid/small consumer)
+FIGS (medical scrubs). Owner earnings ~$60M (trailing operating profit $80.8M x 0.75; stock pay inside; interest income out). Intrinsic $7.37, buy price $4.42 (margin of safety binds), price $22.61 (~67x). ROE 6.4%. No debt. Source: Webull. Details: industries/apparel_luxury/FIGS/.
