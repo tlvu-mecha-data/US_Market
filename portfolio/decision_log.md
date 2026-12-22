@@ -4833,3 +4833,14 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 ## 2026-12-22 — LIF (Life360) — Too hard (Duet)
 - Price $40.11 (Webull 2026-12-22). Revenue $622M TTM (+~30%) but GAAP operating profit ~$9M (~1.5%) after stock pay; 2025 profit was a tax-asset release. No owner earnings to value.
 - Revisit if GAAP operating margin passes ~15% for a full year.
+
+
+## 2026-12-22 — LEA (Lear) — Watch at $35.27 (Duet)
+
+- Decision: Watch. Buy price $35.27 (20%-a-year price with a 9x exit; intrinsic $123.22 less 40% is $73.93). Price $98.11 (2026-12-21),
+  ~178% above; ~5%/yr expected.
+- Why: ~1x book, ~3% dividend, steady buybacks; but ~3-4% margins, revenue flat at ~$23B, recurring restructuring, ROE ~9.6%,
+  net income $1.15B (2018) -> $437M (2025); retained test fails.
+- Method: EV/owner earnings ~$670M unlevered; EV $7.3B = 10.9x; growth 2%, exit 9x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

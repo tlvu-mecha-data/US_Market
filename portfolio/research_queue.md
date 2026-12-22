@@ -1097,8 +1097,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-23 | ~~CHH~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $37.04 (price $114.87, ~3x, ~3.5%/yr); weak 2026, rising debt | 2026-12-22 |
 | CDS-24 | ~~RRR~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.13 (price $47.77; intrinsic $35.05, ~2%/yr); debt $3.78B | 2026-12-22 |
 | CDS-25 | ~~RUSHA~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $16.38 (price $43.15, ~164% above, ~-1%/yr); truck cycle, fails 20c | 2026-12-22 |
-| CDS-26 | LEA | autos | headwind | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: LEAR CORP | 2026-12-22 |
-| CDS-27 | CAKE | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CHEESECAKE FACTORY INC | 2026-12-22 |
+| CDS-26 | ~~LEA~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy price $35.27 (price $98.11, ~178% above, ~5%/yr); thin margins, ROE ~10% | 2026-12-22 |
+| CDS-27 | CAKE | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: CHEESECAKE FACTORY INC | 2026-12-22 |
 | CDS-28 | FND | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Floor & Decor Holdings, Inc. | 2026-12-22 |
 | CDS-29 | MTN | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: VAIL RESORTS INC | 2026-12-22 |
 | CDS-30 | BC | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BRUNSWICK CORP | 2026-12-22 |

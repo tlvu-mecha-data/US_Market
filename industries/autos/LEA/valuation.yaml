@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LEA"
+name: "Lear Corporation"
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # auto parts (car seats ~3/4 of sales, E-Systems wiring/electronics); thin ~4% margins; depends on GM, Ford,
+                           # Stellantis, VW etc. production; restructuring charges every year; EV programme delays; tariffs
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (3 Oct 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Restructuring and other unusual charges recur every year ($146-277M in 2023-25); Webull 'normalised' EPS (adds them back) $13.91 in 2025 vs GAAP $8.15. Revenue ~$23B flat since 2023. Shares 62.9M (2018) -> 48.2M."
+
+market:
+  price: 98.11             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 49.9   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 671     # incl. current portion of long-term debt $641M
+  long_term_debt: 2075
+  lease_liabilities: 0
+  cash: 890
+  short_term_investments: 6
+  operating_cash_needed: 400   # [Inference] global working cash
+  minority_interest: 144
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 21149, net_income: 1150, dividends: 186, buybacks_net: 705, equity_end: 4201, d_and_a: 484, capex: 677, sbc: , interest_expense: 84, other_adjustments: 87}
+  - {year: 2019, revenue: 19810, net_income: 754, dividends: 186, buybacks_net: 385, equity_end: 4350, d_and_a: 510, capex: 604, sbc: , interest_expense: 92, other_adjustments: 209}
+  - {year: 2020, revenue: 17046, net_income: 159, dividends: 67, buybacks_net: 70, equity_end: 4467, d_and_a: 540, capex: 452, sbc: , interest_expense: 120, other_adjustments: 183}
+  - {year: 2021, revenue: 19263, net_income: 374, dividends: 107, buybacks_net: 100, equity_end: 4643, d_and_a: 574, capex: 585, sbc: , interest_expense: 117, other_adjustments: 150}
+  - {year: 2022, revenue: 20892, net_income: 328, dividends: 186, buybacks_net: 100, equity_end: 4679, d_and_a: 577, capex: 638, sbc: , interest_expense: 119, other_adjustments: 214}
+  - {year: 2023, revenue: 23467, net_income: 573, dividends: 182, buybacks_net: 297, equity_end: 4919, d_and_a: 604, capex: 627, sbc: , interest_expense: 156, other_adjustments: 146}
+  - {year: 2024, revenue: 23306, net_income: 507, dividends: 174, buybacks_net: 417, equity_end: 4452, d_and_a: 621, capex: 559, sbc: , interest_expense: 128, other_adjustments: 173}
+  - {year: 2025, revenue: 23259, net_income: 437, dividends: 165, buybacks_net: 325, equity_end: 5035, d_and_a: 604, capex: 562, sbc: , interest_expense: 141, other_adjustments: 277}
+
+assumptions:
+  normalized_owner_earnings: 670   # UNLEVERED. Normal net income ~$600M: between GAAP (2023-25 $437-573M; TTM $584M) and adjusted (~$800M),
+                                   # because restructuring recurs every year. + after-tax interest (~$100M pre-tax, ~$77M after).
+                                   # Capex (~$560M) slightly below D&A (~$600M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02                 # [Inference] flat global auto output; E-Systems content growth
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # dividend $3.08/yr + buybacks
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
