@@ -6397,3 +6397,10 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: ROE ~12%, rate-dependent; 1.45x book.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — HZN (Bright Horizon Energy) — Watch at $24.60 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $24.60 (intrinsic $32.80 less 25%). Price $76.32 (2026-12-19); ~2.8%/yr expected.
+- Why: appears to be the combined Black Hills + NorthWestern Energy utility (Webull data, not confirmed); ROE ~7.7%, EPS flat for
+  years, ~1.5x book.
+- Method: P/B-ROE (type financial): ROE 7.7%, combined EPS ~$3.85 (estimate), growth 5%/4%, exit 1.25x book, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027), first combined report.

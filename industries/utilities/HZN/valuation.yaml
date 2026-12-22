@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Valued like OGE (type financial, P/B-ROE, two-stage EPS). [Inference] Webull's statements to Q3 2026 show 76.5M shares and match
+# Black Hills Corp (EPS ~$4, dividend ~$2.70), while Webull's quote shows 136.7M shares and book per share $51.65: this fits the
+# Black Hills and NorthWestern Energy all-share merger closing after Q3 2026 and the combined company trading as HZN. Not confirmed
+# from a filing. Combined figures below are estimates.
+ticker: HZN
+name: Bright Horizon Energy Corporation
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2022-2025 and quarters to Q3 2026 (pre-merger company), Webull quote (shares, book per share), Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated electric and gas utilities in the Mountain West and Great
+  Plains (South Dakota, Wyoming, Colorado, Nebraska, Iowa, Kansas, Arkansas, Montana) [Inference, see header]. Pre-merger debt 4,467
+  vs equity 3,953 at Q3 2026; combined debt not yet reported.
+market:
+  price: 76.32
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 136.7
+balance_sheet:
+  short_term_debt: 472
+  long_term_debt: 3995
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 80
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: null, net_income: 258, dividends: 157, buybacks_net: 0, equity_end: 3200, d_and_a: null, capex: null, sbc: 0}
+- {year: 2023, revenue: null, net_income: 262, dividends: 168, buybacks_net: 0, equity_end: 3450, d_and_a: null, capex: null, sbc: 0}
+- {year: 2024, revenue: null, net_income: 273, dividends: 182, buybacks_net: 0, equity_end: 3700, d_and_a: null, capex: null, sbc: 0}
+- {year: 2025, revenue: null, net_income: 292, dividends: 198, buybacks_net: 0, equity_end: 3850, d_and_a: null, capex: null, sbc: 0}
+financial:
+  bvps: 51.65               # [Fact] Webull quote book per share (combined company)
+  sustainable_roe: 0.077    # [Inference] Black Hills ROE on start-of-year equity ~7.5-8% in 2022-25; NorthWestern similar [Reference]
+  retention: 0.27           # [Fact] dividend $2.81 a year (0.703 a quarter) vs EPS ~$3.85
+  eps_normalized: 3.85      # [Inference] combined profit ~$525M (Black Hills ~$300M + NorthWestern ~$225M [Reference]) / 136.7M shares
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.25             # [Inference] ~16x year-5 EPS at ~7.7% ROE; trades at ~1.48x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated), merger integration noted
