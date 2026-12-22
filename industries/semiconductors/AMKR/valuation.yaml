@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AMKR"
+name: "Amkor Technology, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # chip packaging and testing (OSAT) for Apple, Qualcomm, NVIDIA and car-chip makers; capital-heavy
+                           # (capex ~11-13% of sales), cyclical; building an Arizona plant; Kim family controls ~half the shares
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). D&A ~$640M a year; maintenance capex taken as D&A, the rest growth (Arizona, Vietnam). Debt rose to $2.51B in 2026 for the Arizona build (TODO: CHIPS Act grants, 10-Q). Webull price $32.41 vs a 52-week high of ~$96 (TODO: check for a share split or data error before acting)."
+
+market:
+  price: 32.41             # Webull last close before 2026-12-22 open (52-week high $96.25: TODO check)
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 249.5  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 193.3
+  long_term_debt: 2317.7
+  lease_liabilities: 0
+  cash: 1603.0
+  short_term_investments: 773.2
+  operating_cash_needed: 400
+  minority_interest: 36.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 4316.5, net_income: 127.1, dividends: 0, buybacks_net: -1.1, equity_end: 1830.5, d_and_a: 572.0, capex: 547.1, sbc: , interest_expense: 77.6, other_adjustments: 0}
+  - {year: 2019, revenue: 4052.7, net_income: 120.9, dividends: 0, buybacks_net: -11.4, equity_end: 1963.7, d_and_a: 524.2, capex: 472.4, sbc: , interest_expense: 66.0, other_adjustments: 0}
+  - {year: 2020, revenue: 5050.6, net_income: 338.1, dividends: 0, buybacks_net: -17.6, equity_end: 2325.7, d_and_a: 510.4, capex: 553.0, sbc: , interest_expense: 61.3, other_adjustments: 0}
+  - {year: 2021, revenue: 6138.3, net_income: 643.0, dividends: 51.2, buybacks_net: -12.8, equity_end: 2942.3, d_and_a: 563.6, capex: 779.8, sbc: , interest_expense: 46.9, other_adjustments: 0}
+  - {year: 2022, revenue: 7091.6, net_income: 765.8, dividends: 55.1, buybacks_net: -5.6, equity_end: 3668.8, d_and_a: 612.7, capex: 908.3, sbc: , interest_expense: 54.4, other_adjustments: 0}
+  - {year: 2023, revenue: 6503.1, net_income: 359.8, dividends: 74.7, buybacks_net: -3.6, equity_end: 3962.3, d_and_a: 631.5, capex: 749.5, sbc: , interest_expense: 54.3, other_adjustments: 0}
+  - {year: 2024, revenue: 6317.7, net_income: 354.0, dividends: 178.6, buybacks_net: -5.0, equity_end: 4149.5, d_and_a: 594.7, capex: 743.8, sbc: , interest_expense: 60.3, other_adjustments: 0}
+  - {year: 2025, revenue: 6708.0, net_income: 373.9, dividends: 81.9, buybacks_net: -2.3, equity_end: 4471.1, d_and_a: 642.0, capex: 904.6, sbc: , interest_expense: 73.6, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 510 # UNLEVERED. Normal revenue ~$7.5B (TTM $7.46B) x ~8% operating margin (FY2023-25 6.9-7.3%,
+                                 # FY2021-22 12.4-12.6%, TTM 9.5%) = ~$600M, x (1 - 15% tax) = ~$510M. Maintenance capex = D&A [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.06               # [Inference] advanced packaging for AI and phones; FY2018-25 revenue CAGR ~6%
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40             # growth capex (Arizona, Vietnam) takes most of the cash
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess] capital-heavy cyclical
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

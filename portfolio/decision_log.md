@@ -3911,3 +3911,9 @@ Format:
 ## 2026-12-22 — ELF (e.l.f. Beauty) — Watch, buy price $33.20 (Duet)
 - Price $101.29 (close 2026-12-21). Unlevered owner earnings ~$215m [Inference], EV/OE ~30x. Intrinsic ~$60. Expected ~−1.6%/yr. High risk, 35% MOS.
 - Fails 20-cent test narrowly (~19c). Main risk: fashion-driven demand and China tariffs; $825m debt after Rhode.
+
+## 2026-12-22 — AMKR (Amkor) — Watch, buy price $12.70 (Duet)
+- Price: $32.41  Buy price: $12.66  Intrinsic value: $30.43
+- Thesis: #2 chip packager, AI advanced packaging; fair value about today's price.
+- Biggest risk: capital-heavy cyclical; retained profits earned 2c per $1; Arizona plant debt.
+- Write-up: industries/semiconductors/AMKR/research.md (Duet mid/small cap tech lane).
