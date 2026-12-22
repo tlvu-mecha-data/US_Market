@@ -309,6 +309,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FTV](../industries/industrial_machinery/FTV/research.md) | industrial_machinery | neutral | $64.38 | 2026-12-21 | $56.43 | **$34.26** | 87.9% above | 7.3% | — | -21.1% | EV/OE 20.7x | 2026-12-22 |
 |  | [APTV](../industries/autos/APTV/research.md) | autos | headwind | $37.59 | 2026-12-21 | $56.87 | **$19.95** | 88.4% above | 9.2% | — | -21.5% | EV/OE 10.1x | 2026-12-22 |
 |  | [NBIX](../industries/pharma_biotech/NBIX/research.md) | pharma_biotech | neutral | $162.92 | 2026-12-21 | $139.90 | **$86.43** | 88.5% above | 4.0% | 13.5% | 5.8% | EV/OE 22.8x | 2026-12-22 |
+|  | [NU](../industries/consumer_finance/NU/research.md) | consumer_finance | neutral | $12.97 | 2026-12-22 | $17.30 | **$6.88** | 88.6% above | 4.3% | 19.8% | — | P/B 4.38x | 2026-12-22 |
 |  | [MHK](../industries/building_construction/MHK/research.md) | building_construction | neutral | $134.43 | 2026-12-21 | $146.06 | **$71.24** | 88.7% above | 6.0% | — | -8.8% | EV/OE 12.7x | 2026-12-22 |
 |  | [TSCO](../industries/retail/TSCO/research.md) | retail | neutral | $35.70 | 2026-12-17 | $32.52 | **$18.91** | 88.8% above | 6.6% | 52.0% | — | EV/OE 19.0x | 2026-12-18 |
 |  | [KFY](../industries/business_services/KFY/research.md) | business_services | neutral | $68.12 | 2026-12-21 | $83.03 | **$36.08** | 88.8% above | 7.4% | 15.4% | 31.5% | EV/OE 12.1x | 2026-12-21 |
@@ -323,6 +324,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $51.41 | 2026-12-17 | $38.72 | **$27.10** | 89.7% above | 10.1% | 15.3% | 45.8% | P/B 1.99x | 2026-12-18 |
 |  | [MCK](../industries/healthcare_services/MCK/research.md) | healthcare_services | neutral | $1,058.97 | 2026-12-18 | $873.69 | **$556.98** | 90.1% above | 6.0% | — | — | EV/OE 25.6x | 2026-12-21 |
 |  | [FND](../industries/retail/FND/research.md) | retail | neutral | $43.17 | 2026-12-21 | $42.09 | **$22.66** | 90.5% above | 4.5% | 17.2% | 1.1% | EV/OE 20.5x | 2026-12-22 |
+|  | [MFC](../industries/insurance/MFC/research.md) | insurance | neutral | $40.17 | 2026-12-22 | $30.08 | **$21.05** | 90.8% above | 6.5% | 8.2% | 1.3% | P/B 1.75x | 2026-12-22 |
 |  | [CTS](../industries/tech_hardware/CTS/research.md) | tech_hardware | neutral | $58.87 | 2026-12-22 | $52.01 | **$30.82** | 91.0% above | 3.4% | 11.9% | — | EV/OE 18.8x | 2026-12-22 |
 |  | [NVST](../industries/medical_devices/NVST/research.md) | medical_devices | neutral | $23.43 | 2026-12-21 | $24.29 | **$12.26** | 91.1% above | 6.0% | — | — | EV/OE 14.2x | 2026-12-22 |
 |  | [L](../industries/conglomerates/L/research.md) | conglomerates | neutral | $103.92 | 2026-12-21 | $77.65 | **$54.35** | 91.2% above | 5.9% | 8.4% | — | P/B 1.15x | 2026-12-21 |
