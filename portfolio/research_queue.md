@@ -1834,10 +1834,10 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-85 | ~~NLY~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (levered mortgage-rate bet; book per share down by half since 2016) | 2026-12-22 |
 | FM-86 | ~~AGNC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (levered mortgage-rate bet; book per share halved since 2016) | 2026-12-22 |
 | FM-87 | ~~STWD~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (levered commercial real estate lender; loan quality unknowable) | 2026-12-22 |
-| FM-88 | JXN | insurance | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-89 | LNC | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-90 | TRNO | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-91 | MAC | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-88 | ~~JXN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (variable-annuity hedge marks swing profit and book; paper buy $76.58) | 2026-12-22 |
+| FM-89 | ~~LNC~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (annuity and life guarantees; profit and book swing with marks; paper buy $25.45) | 2026-12-22 |
+| FM-90 | ~~TRNO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $28.64 (~3.3%/yr at $64.21) | 2026-12-22 |
+| FM-91 | MAC | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-92 | EPRT | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-93 | ACT | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-94 | PECO | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |

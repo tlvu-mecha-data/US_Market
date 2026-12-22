@@ -1,0 +1,61 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: JXN
+name: Jackson Financial Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: GAAP profit and book value swing by billions with variable-annuity hedge marks (EPS $69.75 in 2022, -$0.24 in 2025), so neither P/B-ROE nor owner earnings can be pinned down; same treatment
+  as Equitable.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $12.16 (9.1x), book $127.63/share (0.87x, includes preferred), dividend $3.20 (2.9%). EPS swings with hedging: $36.17 (2021), $69.75 (2022), $10.76 (2023), $11.74 (2024), -$0.24 (2025).
+  Share count down from 94m (2021) to 66m on heavy buybacks.'
+market:
+  price: 110.77
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 66.1
+history:
+- year: 2021
+  revenue: null
+  net_income: 36.17
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 126.34
+- year: 2022
+  revenue: null
+  net_income: 69.75
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 104.56
+- year: 2023
+  revenue: null
+  net_income: 10.76
+  dividends: 2.48
+  buybacks_net: null
+  equity_end: 129.29
+- year: 2024
+  revenue: null
+  net_income: 11.74
+  dividends: 2.8
+  buybacks_net: null
+  equity_end: 133.06
+- year: 2025
+  revenue: null
+  net_income: -0.24
+  dividends: 3.2
+  buybacks_net: null
+  equity_end: 148.94
+financial:
+  bvps: 127.63
+  sustainable_roe: 0.1
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

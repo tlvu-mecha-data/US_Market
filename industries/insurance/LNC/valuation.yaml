@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: LNC
+name: Lincoln National Corporation
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'Variable-annuity and universal-life book: GAAP profit swings with hedge and reserve marks (EPS -$4.92 in 2023, $18.41 in 2024), book per share fell from $117 to $30 in 2022, and big reinsurance
+  deals reshape the balance sheet; can''t value with P/B-ROE or owner earnings.'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $16.22 (2.4x, lifted by marks), book $49.49/share per Webull (0.79x; includes preferred), dividend $1.80 (4.6%). EPS $5.03 (2016), $19.96 (2021), -$4.92 (2023), $18.41 (2024), $5.84 (2025).
+  Book per share $63.97 (2016), $117.13 (2021), $30.15 (2022), $57.38 (2025).
+market:
+  price: 38.89
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 190.4
+history:
+- year: 2016
+  revenue: null
+  net_income: 5.03
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 63.97
+- year: 2017
+  revenue: null
+  net_income: 9.19
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 79.43
+- year: 2018
+  revenue: null
+  net_income: 7.47
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 69.71
+- year: 2019
+  revenue: null
+  net_income: 4.38
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 100.11
+- year: 2020
+  revenue: null
+  net_income: 2.57
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 118.02
+- year: 2021
+  revenue: null
+  net_income: 19.96
+  dividends: 1.71
+  buybacks_net: null
+  equity_end: 117.13
+- year: 2022
+  revenue: null
+  net_income: 7.79
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 30.15
+- year: 2023
+  revenue: null
+  net_income: -4.92
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 40.63
+- year: 2024
+  revenue: null
+  net_income: 18.41
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 48.53
+- year: 2025
+  revenue: null
+  net_income: 5.84
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 57.38
+financial:
+  bvps: 49.49
+  sustainable_roe: 0.09
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

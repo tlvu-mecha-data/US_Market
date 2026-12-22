@@ -10766,3 +10766,12 @@ DoorDash agreed in Oct 2026 to buy Instacart for ~$65 a share (at least 75% cash
 - Price $195.13 (Webull 2026-12-22). Chip-tool parts and plating chemicals at ~23x mid-cycle owner earnings. Expected ~0%/yr.
 - Main risk: a chip-equipment downturn while debt is still high.
 - Write-up: industries/semiconductors/MKSI/.
+
+## 2026-12-22 — JXN (Jackson Financial) — Too hard (Duet)
+- Price $110.77 (Webull close 2026-12-19), TTM EPS $12.16, book $127.63/share per Webull (includes preferred). GAAP EPS swings with variable-annuity hedges ($69.75 in 2022, -$0.24 in 2025). Same treatment as Equitable. Paper buy $76.58. Write-up: industries/insurance/JXN/.
+
+## 2026-12-22 — LNC (Lincoln National) — Too hard (Duet)
+- Price $38.89 (Webull close 2026-12-19), TTM EPS $16.22 (lifted by marks), book $49.49/share per Webull (includes preferred). EPS -$4.92 (2023) to $18.41 (2024); book per share fell from $117 to $30 in 2022. Paper buy $25.45. Write-up: industries/insurance/LNC/.
+
+## 2026-12-22 — TRNO (Terreno Realty) — Watch, buy $28.64 (Duet)
+- Price $64.21 (Webull close 2026-12-19). Owner earnings ~$330m before interest; debt $893m, cash $88m, 109.7m shares (Sept 2026 balance sheet). EV ~23.8x owner earnings; ~3.3% a year at today's price. Coastal infill industrial, low debt, growth funded with new shares. Write-up: industries/real_estate/TRNO/.
