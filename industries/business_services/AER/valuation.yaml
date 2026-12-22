@@ -8,7 +8,7 @@ status: watch
 too_hard_reason: ""
 risk: medium               # world's largest aircraft lessor; ~2.3x debt to equity; airline credit risk; Russia write-off 2022 now mostly recovered; MOS 30%
 tailwind: tailwind
-updated: "2026-12-22"
+updated: '2026-12-22'
 source: "Webull annual statements FY2019-FY2025, 2025-2026 quarterly income and Q3 2026 balance sheet. Foreign filer (20-F/6-K); no company release read this pass."
 notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign US-listed over $15B). Bought GECAS in Nov 2021 (shares ~130m -> ~245m); bought back ~40% since (151.9m shares, Sep 2026). 2022 loss after ~$2.7B Russia write-off; 2023 and 2025 profits include insurance recoveries (unusual gains $1.2B and $1.4B). Quarterly 2026 EPS $4.96, $4.59, $6.17 incl. aircraft sale gains ($0.22-0.35B a quarter); Webull normalized EPS $3.29-4.38 a quarter. Sep 2026: equity $18.62B, debt $43.27B, cash $2.53B."
 

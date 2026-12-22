@@ -50,3 +50,9 @@ price is lower → **$20.67**.
 
 **Watch.** Cheap on paper with a high dividend, but a shrinking propane business and heavy debt make it a slow grower. Review on
 Q1 FY2027 results (early Feb 2027) and any AmeriGas sale.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2026 results release (year to Sep 30, 2026): GAAP diluted EPS $3.12, adjusted $3.00 (net income $692M GAAP, $665M adjusted) on 221.9M diluted shares; leverage 3.8x; FY2027 adjusted EPS guide $2.90-3.20. Our normal EPS of $3.00 and 222M shares match. No change.
+
+Result: buy price $20.67 → $20.67 (intrinsic $33.55 → $33.55; return at today's price 9.3% → 9.3%).

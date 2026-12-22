@@ -63,3 +63,9 @@ See valuation.md. Two-stage P/B–ROE: 12% ROE, EPS growth 7% then 5%, exit 1.2x
 ## 6. Verdict
 
 **Watch, buy price $103.42 vs $172.04.** Expected ~7.3%/yr. A well-run lessor priced for continued aircraft shortages.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (6-K): nine-month net income $2,493M, adjusted EPS $17.06 (GAAP $15.69), including $866M of gains on aircraft sales and $28M of Ukraine insurance recoveries; equity $18,622M; book value $124.89 per share excluding unvested shares (our $122.62 uses all 151.86M shares); 153.9M diluted shares in Q3; $2.26B of buybacks in 2026; full-year adjusted EPS guide ~$20.70 before Q4 sale gains. Our normal EPS of $14 strips out most sale gains, as before. No change.
+
+Result: buy price $103.42 → $103.42 (intrinsic $162.40 → $162.40; return at today's price 7.3% → 7.3%).

@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A clean, debt-free carrier in a deep slump; buy only well below value. Buy price $7.48.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): nine-month net income $9.6M, diluted EPS $0.12 on 81.63M shares; cash $91.5M; no debt; nine-month operating cash flow $83.3M, net investing $21.0M. Cash, no debt and shares match ours. Profit is at a cyclical low; our owner earnings are mid-cycle. No change.
+
+Result: buy price $7.48 → $7.48 (intrinsic $10.81 → $10.81; return at today's price 6.9% → 6.9%).

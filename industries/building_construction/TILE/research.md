@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Better run than five years ago and paying down debt; fairly priced for steady times. Buy price $17.70.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (quarter to Oct 4, 2026): nine-month net income $114.2M, diluted EPS $1.95 on 58.6M shares; cash $81.1M; debt $130.2M ($8.8M current + $121.4M long-term); operating leases $94.8M; nine-month operating cash flow $138.2M, capex $31.6M, buybacks $20.8M, stock pay $13.0M; 2026 guide 58.5M shares, capex $60M, sales cut to $1.440-1.455B. Changes: debt 141 → 130, leases 0 → 95, shares 59.2 → 58.5.
+
+Result: buy price $17.70 → $16.48 (intrinsic $29.09 → $28.00; return at today's price 8.5% → 7.6%).

@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Cash-rich with improving margins, but a short record of good profit. Buy price $10.04.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q2 FY2027 results (8-K Ex. 99.1, quarter to Oct 31, 2026): six-month net income $18.9M, diluted EPS $0.39 on 48.75M shares; cash $150.4M; debt $10.2M; six-month operating cash flow $43.5M, capex $10.9M + $1.8M software, stock pay $2.7M; Q2 had $12.4M of restructuring and other one-offs and $4.6M of tariff refunds. Change: shares 49.4 → 48.7; cash and debt match.
+
+Result: buy price $10.04 → $10.18 (intrinsic $14.66 → $14.87; return at today's price 8.5% → 8.9%).

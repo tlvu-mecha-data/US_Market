@@ -10316,3 +10316,38 @@ Each write-up started from GAAP operating profit (Webull operating income, with 
 
 ## 2026-12-22 — OPRA — annual-report check (Duet)
 - Checked against the FY2025 annual results (same figures as the 20-F): revenue $614.8M, operating profit $90.1M after $31.3M stock pay, free cash flow $97.7M; cash $155.5M, no borrowings (leases $8.4M); OPay stake carried at $294.6M (model counts 60% of the Q3 2026 $308M); diluted shares 91.0M for FY2025 vs 90.5M used. Owner earnings rest on the higher TTM operating profit (~$118M) as revenue grew ~16%; on FY2025 alone they would be ~$81M, so the price leans on 2026 holding up. Buy price $13.38 held.
+## 2026-12-22 — GNE — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): cash, securities, debt and shares match. Buy price $14.11 → $14.11.
+
+## 2026-12-22 — GENC — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2026 results release: cash, securities, no debt and shares match. Buy price $14.37 → $14.37.
+
+## 2026-12-22 — DAKT — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q2 FY2027 results (8-K): 48.7M diluted shares (not 49.4M). Buy price $10.04 → $10.18.
+
+## 2026-12-22 — LEGH — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release: cash and no debt match. Buy price $18.50 → $18.50.
+
+## 2026-12-22 — USLM — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): 28.78M diluted shares, no debt. Buy price $68.94 → $68.73.
+
+## 2026-12-22 — UGI — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2026 results release: adjusted EPS $3.00 and 222M shares match. Buy price $20.67 → $20.67.
+
+## 2026-12-22 — MRTN — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): cash, no debt and shares match. Buy price $7.48 → $7.48.
+
+## 2026-12-22 — NFG — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2026 results (8-K): book value, debt and shares match; FY2027 guide above our normal EPS. Buy price $43.49 → $43.49.
+
+## 2026-12-22 — TILE — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release: $95M of leases added, debt $130M, 58.5M shares. Buy price $17.70 → $16.48.
+
+## 2026-12-22 — AER — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (6-K): equity, shares and adjusted EPS fit our normal figures. Buy price $103.42 → $103.42.
+
+## 2026-12-22 — DINO — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release: debt $2,774M (not $2,864M). Buy price $52.18 → $52.49.
+
+## 2026-12-22 — ENS — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q2 FY2027 results: factory tax credits ~$180M a year (not ~$150M), so owner earnings cut to $378M. Buy price $81.09 → $76.85.

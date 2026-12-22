@@ -54,3 +54,9 @@ D&A $26M, sustaining capex ~$25M). Growth 8% then 6%, 18x exit, 30% margin of sa
 results (February 2027).
 
 Plain-English doc: https://claude.ai/artifact/31uicggJVHeZBDzC1iuZW9
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): nine-month net income $103.1M, diluted EPS $3.58 on 28.78M shares; no debt; equity $733.8M; current assets $543.3M. Cash is not in the release (Webull $439M kept). Change: shares 28.69 → 28.78 (diluted average).
+
+Result: buy price $68.94 → $68.73 (intrinsic $101.64 → $101.32; return at today's price 8.1% → 8.0%).

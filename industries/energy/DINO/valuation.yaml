@@ -23,7 +23,7 @@ market:
   diluted_shares_m: 175
 balance_sheet:
   short_term_debt: 15
-  long_term_debt: 2849
+  long_term_debt: 2759
   lease_liabilities: 0
   cash: 3333
   short_term_investments: 0

@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Debt-free and profitable, but kept earnings have gone into loans rather than growth. Buy price $18.50.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release: nine-month net income $54.5M, diluted EPS $2.29 (implies ~23.8M shares; we use 24.0M); cash and short-term investments $36.1M; nothing drawn on the credit line. Matches ours. Loans receivable not in the excerpt: TODO from the 10-Q. No change.
+
+Result: buy price $18.50 → $18.50 (intrinsic $30.33 → $30.33; return at today's price 9.3% → 9.3%).

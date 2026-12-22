@@ -50,3 +50,9 @@ EV/owner earnings at mid-cycle: OE ~$1.45B; growth 1%; exit 9x; buy price = lowe
 
 **Watch.** A decent refiner priced for normal margins plus a bit; it would be interesting near $52 in a weak refining year. Review
 on Q4 2026 results (Feb 2027).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release: Q3 net income $2,015M (adjusted $2,079M, $11.75 a share) on very high refining margins; 175.9M diluted shares; cash $3,333M; total debt $2,774M (we had $2,864M); equity $11,784M; Q3 buybacks $479M. Change: debt 2,864 → 2,774. Owner earnings stay mid-cycle, well below this year's run rate.
+
+Result: buy price $52.18 → $52.49 (intrinsic $86.97 → $87.48; return at today's price 6.9% → 7.0%).

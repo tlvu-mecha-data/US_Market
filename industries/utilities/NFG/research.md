@@ -51,3 +51,9 @@ intrinsic $70.31; the 20%-a-year price is lower → **$43.49**.
 
 **Watch.** A solid, partly regulated gas company, but the gas half makes profit swing and the price assumes today's gas prices
 hold. Review on Q1 FY2027 results (early Feb 2027) and the Ohio utility deal's effect on earnings.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2026 results (8-K Ex. 99, year to Sep 30, 2026): GAAP diluted EPS $7.02, adjusted $7.55, no write-downs (FY2025 had $141.8M); 94.78M diluted shares, 95.06M outstanding; equity $3,988.0M; debt ~$3,948M ($3,268.2M long-term + $300M current + $380M short-term notes); FY2027 adjusted EPS guide $6.00-6.40 ($5.60-6.00 at $2.50 gas). Our book value, debt and shares match; our normal EPS of $5.80 sits below the guide, which fits a mid-cycle gas price. No change.
+
+Result: buy price $43.49 → $43.49 (intrinsic $70.31 → $70.31; return at today's price 8.8% → 8.8%).

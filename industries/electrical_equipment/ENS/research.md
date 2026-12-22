@@ -49,3 +49,9 @@ Counting the full tax credits (OE ~$510M) the 20%-a-year price would be roughly 
 
 **Watch.** One of the closer names in this lane (~8%/yr), but the tax-credit share of profit needs care. Review on Q3 FY2027
 results (Feb 2027).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q2 FY2027 results (quarter to Oct 4, 2026): net earnings $89.6M, diluted EPS $2.42, adjusted $3.22, of which ~$1.20 a share is US factory tax credits (45X; gross margin 29.9% with, 25.2% without, so ~$45M a quarter or ~$180M a year, not the ~$150M we assumed); 36.96M diluted shares; cash $275.5M, debt $28.7M + $786.2M; six-month operating cash flow $372.8M, capex $24.8M, buybacks $180.0M, stock pay $14.1M. A purchase of Ultralife is pending (price not in the release: TODO). Change: owner earnings 395 → 378 (counting a fifth of ~$180M of credits instead of ~$150M). Debt, cash and shares match.
+
+Result: buy price $81.09 → $76.85 (intrinsic $159.05 → $151.46; return at today's price 8.3% → 7.2%).

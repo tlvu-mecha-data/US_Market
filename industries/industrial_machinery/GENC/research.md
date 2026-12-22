@@ -41,3 +41,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** Trading at about our value, with cash covering half the price. It would need about a 28% fall to reach the buy price.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2026 results release (year to Sep 30, 2026): revenue $119.2M, operating income $18.5M, net income $17.6M ($1.20 a share), of which ~$3.7M is investment income; cash $22.2M, marketable securities $137.6M, no debt; 14.66M shares (12.34M common + 2.32M Class B); backlog $87.3M at Dec 1, 2026 vs $23.6M a year earlier. Everything matches ours. No change.
+
+Result: buy price $14.37 → $14.37 (intrinsic $20.53 → $20.53; return at today's price 8.1% → 8.1%).

@@ -40,3 +40,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** Close to fair value with lots of cash, but its profit depends on power prices it can't control. It would need about a 25% fall to reach the buy price.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): cash $185.2M, marketable securities $19.8M, restricted cash $8.9M (not counted), debt $6.7M, partners' deficit -$6.4M; nine-month net income $24.3M, diluted EPS $0.93 on 26.12M shares, including ~$5M of investment gains; stock pay $2.0M. Cash, securities, debt and shares match ours (26.2M). No change.
+
+Result: buy price $14.11 → $14.11 (intrinsic $20.73 → $20.73; return at today's price 9.0% → 9.0%).
