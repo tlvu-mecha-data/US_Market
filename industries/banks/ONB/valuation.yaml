@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ONB
+name: Old National Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $2.44 (8.7x), book $21.91/share (0.97x). ROE on start-of-year book 4.8-10.9% 2016-25 (~9% average). Many share-issuing mergers: First Midwest (2022), Bremer (2025). Normal ROE 10.5% on the
+  larger, more profitable combined bank.'
+market:
+  price: 21.18
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 378
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.05
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 13.42
+- year: 2017
+  revenue: null
+  net_income: 0.69
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 14.17
+- year: 2018
+  revenue: null
+  net_income: 1.22
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 15.36
+- year: 2019
+  revenue: null
+  net_income: 1.38
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 16.82
+- year: 2020
+  revenue: null
+  net_income: 1.36
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 17.98
+- year: 2021
+  revenue: null
+  net_income: 1.67
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 18.16
+- year: 2022
+  revenue: null
+  net_income: 1.5
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 17.51
+- year: 2023
+  revenue: null
+  net_income: 1.94
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 19.01
+- year: 2024
+  revenue: null
+  net_income: 1.68
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 19.88
+- year: 2025
+  revenue: null
+  net_income: 1.79
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 21.8
+financial:
+  bvps: 21.91
+  sustainable_roe: 0.105
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.05
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

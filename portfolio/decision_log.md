@@ -4902,3 +4902,8 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 - Method: unlevered owner earnings ~$1.05B, EV/OE 24.6x, growth 8%/6%, exit 18x, MOS 30%.
 - Review on: FY27 results (May 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — ONB (Old National Bancorp) — Watch, buy price $15.60 (Duet)
+- Price $21.18 (Webull close 2026-12-19), TTM EPS $2.44 (8.7x), book $21.91/share (0.97x). Expected ~12.3%/yr.
+- ROE ~9-11%; EPS +5.6%/yr 2016-25 with dilutive mergers; 20c test fails per share (~8c).
+- Main risk: integrating Bremer (2025). Write-up: industries/banks/ONB/.
