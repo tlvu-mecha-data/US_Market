@@ -1080,6 +1080,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [OSIS](../industries/tech_hardware/OSIS/research.md) | tech_hardware | neutral | $193.06 | 2026-12-22 | $131.56 | **$48.69** | 296.5% above | -1.4% | 16.4% | 13.8% | EV/OE 23.8x | 2026-12-22 |
 |  | [STRL](../industries/building_construction/STRL/research.md) | building_construction | tailwind | $318.27 | 2026-12-17 | $143.04 | **$80.14** | 297.2% above | -10.9% | 32.0% | 46.2% | EV/OE 41.3x | 2026-12-18 |
 |  | [APH](../industries/tech_hardware/APH/research.md) | tech_hardware | neutral | $77.40 | 2026-12-17 | $27.74 | **$19.42** | 298.6% above | -7.5% | 32.0% | 58.7% | EV/OE 47.1x | 2026-12-18 |
+|  | [E](../industries/energy/E/research.md) | energy | neutral | $51.75 | 2026-12-21 | $32.80 | **$12.97** | 299.0% above | 0.2% | — | — | EV/OE 15.8x | 2026-12-22 |
 |  | [ATEN](../industries/tech_hardware/ATEN/research.md) | tech_hardware | neutral | $45.55 | 2026-12-22 | $16.36 | **$11.38** | 300.3% above | -11.7% | — | -30.1% | EV/OE 67.8x | 2026-12-22 |
 |  | [PSX](../industries/energy/PSX/research.md) | energy | neutral | $248.60 | 2026-12-21 | $119.59 | **$62.07** | 300.5% above | -5.4% | — | — | EV/OE 22.7x | 2026-12-22 |
 |  | [WAT](../industries/life_science_tools/WAT/research.md) | life_science_tools | neutral | $483.29 | 2026-12-18 | $200.33 | **$120.20** | 302.1% above | -3.9% | 141.8% | 6.6% | EV/OE 40.1x | 2026-12-21 |

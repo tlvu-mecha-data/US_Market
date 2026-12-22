@@ -7683,3 +7683,4 @@ Watch, buy price $25.91 vs $66.55 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — NLY (Annaly Capital Management, Inc.) — Too hard (Duet)
 - Price $18.11 (Webull close 2026-12-19), TTM EPS $1.42, book $20.16 (P/B 0.90x).
 - Owner earnings depend on interest-rate spreads and hedging, not on a business we can judge; book value per share has fallen by more than half since 2016. Write-up: industries/real_estate/NLY/.
+Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$6.6B (~$70 Brent). EV $104B, 15.8x. Exit 10x, MOS 30%. Intrinsic $32.80. Expected ~0.2%/yr. Q3 2026 adjusted net profit EUR 2.8B; buyback EUR 3.8B + EUR 0.46 extra dividend. 20-cent test n/a.
