@@ -7363,3 +7363,6 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $50.44 (Webull 2026-12-22). Owner earnings ~$220M; EV ~$2.6B (~12x); flat sales, post-bankruptcy. Expected ~1.6%/yr.
 - Main risk: cash and bank branches keep shrinking while it carries $949M of debt.
 - Write-up: industries/tech_hardware/DBD/.
+## 2026-12-22 — LUMN — Too hard (leverage; intrinsic below zero vs $5.28)
+- Biggest risk: decline, debt
+- Write-up: see the company folder (Duet tech lane).

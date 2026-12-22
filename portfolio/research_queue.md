@@ -707,8 +707,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T108 | ~~VSAT~~ | telecom_cable | see industry | Duet | done | Satellite broadband + defense; losses, debt |  |
 | T109 | ~~KT~~ | telecom_cable | see industry | Duet | done | Korea #2 telecom; steady, low returns |  |
 | T110 | ~~GLBE~~ | internet_platforms | see industry | Duet | skipped | Already queued by the Duet consumer lane (row 92l) |  |
-| T111 | LUMN | telecom_cable | see industry | Duet | in progress | Lumen Technologies (~$5.3B) |  |
-| T112 | IREN | software | see industry | Duet | to do | IREN, AI cloud and bitcoin mining (~$5.2B) |  |
+| T111 | ~~LUMN~~ | telecom_cable | see industry | Duet | done | Shrinking legacy telecom; negative equity |  |
+| T112 | IREN | software | see industry | Duet | in progress | IREN, AI cloud and bitcoin mining (~$5.2B) |  |
 | T113 | BILI | internet_platforms | see industry | Duet | to do | Bilibili (~$5.2B) |  |
 | T114 | NICE | software | see industry | Duet | to do | NICE Ltd (~$5.2B) |  |
 | T115 | WULF | software | see industry | Duet | to do | TeraWulf (~$4.9B) |  |
