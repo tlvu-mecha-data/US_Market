@@ -1,0 +1,64 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: BBD
+name: Banco Bradesco S.A. (ADR)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual financial indicators FY2020-25 (BRL), Dec 22 snapshot (USD); stockanalysis.com balance sheet (share count check)
+notes: 'Lean deep dive 2026-12-22 (Duet fourth group). History in BRL per share (1 ADR = 1 preferred share). Webull''s book per share uses ~5.3B shares while EPS uses ~10.6B (common + preferred); checked
+  against stockanalysis.com balance sheet: equity BRL 178,949M and 10,577M shares at end-2025 (book BRL 16.87), BRL 182,737M and 10,571M shares at Jun 30, 2026 (book BRL 17.15) [Reference]. ROE 8.7% (2023)
+  to 15.6% (2021), 13.6% in 2025 (Webull). Valuation in USD: book $3.38 (BRL 17.15 at the ~5.08 rate implied by Webull''s figures), EPS $0.41-0.48 TTM. Sustainable ROE 13% [Inference]. 2019 book set equal
+  to 2020.'
+market:
+  price: 2.44
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 10571.0
+history:
+- year: 2020
+  net_income: 1.48
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13.57
+- year: 2021
+  net_income: 2.17
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.0
+- year: 2022
+  net_income: 1.97
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.92
+- year: 2023
+  net_income: 1.34
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.58
+- year: 2024
+  net_income: 1.63
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.89
+- year: 2025
+  net_income: 2.24
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.87
+financial:
+  bvps: 3.38
+  sustainable_roe: 0.13
+  retention: 0.5
+  eps_normalized: 0.43
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

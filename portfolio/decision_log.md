@@ -7298,3 +7298,10 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 - Price $19.54 (Webull close 2026-12-19), TTM EPS $1.51 (12.9x), book $17.84/share (1.10x), 4.1% yield. Expected ~11%/yr.
 - ROE ~10% every year with very cheap deposits; 20c test fails (~6c, EPS flat since 2021).
 - Main risk: slow growth and California commercial property. Write-up: industries/banks/CVBF/.
+
+## 2026-12-22 — BBD (Banco Bradesco S.A. (ADR)) — Watch at $2.59 (Duet)
+
+- Decision: Watch. Buy price $2.59. Price $2.44; ~21.7/yr expected.
+- Why: Price below buy price ($2.44 vs $2.59), ~22% a year; Brazil turnaround risk.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
