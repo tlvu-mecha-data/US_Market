@@ -1,5 +1,6 @@
 # Input for tools/valuation.py. Units: USD millions unless noted (history in BRL millions). Price: USD per share. Shares: millions.
-# 1 SBS ADR = 1 share; ~3,507M shares (after a 5-for-1 split, judging by Webull's share history). BRL converted at ~5.17 per USD
+# 1 SBS ADR = 1 share; ~3,507M shares after the 1-for-5 split (B3 ex-split 29 Apr 2026, ADRs ex-split 7 May 2026, ratio stays 1:1).
+# Price check: Webull close $4.91 (2026-12-21); Investing.com ~$4.83 (recent close, market value ~$17.1B, ~3.5B shares) — consistent. BRL converted at ~5.17 per USD
 # (implied by Webull BVPS $2.578 vs equity BRL 46.72B / 3,506.7M shares). Privatised July 2024: Equatorial ~15%, São Paulo state ~18% [Reference].
 ticker: "SBS"
 name: "Companhia de Saneamento Básico do Estado de São Paulo - Sabesp (ADR)"

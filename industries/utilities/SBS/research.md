@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Industry | utilities (water and sewage for São Paulo state, ~28 million people) |
-| Exchange | NYSE (1 ADR = 1 share; main listing B3 São Paulo) |
+| Exchange | NYSE (1 ADR = 1 share, also after the 1-for-5 split of May 2026; main listing B3 São Paulo). Price checked: Webull $4.91, Investing.com ~$4.83 |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $2.60 (12% discount rate) |
