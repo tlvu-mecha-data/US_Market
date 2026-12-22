@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (GBP converted at 1.35, the rate implied by Webull's USD book value per ADS).
+# Price: USD per ADS (1 ADS = 5 ordinary shares). Shares: millions of ADS.
+
+ticker: "WPP"
+name: "WPP plc"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # world's largest advertising holding company (Ogilvy, VML, GroupM/WPP Media); losing big
+                           # clients, revenue shrinking; AI may cut the work agencies are paid for
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements and cash flow FY2022-FY2025 (GBP) and FY2025 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech/comm with no verdict). Revenue GBP14.43B (2022), 14.84B, 14.74B, 13.55B (2025). GAAP operating profit GBP1.22B, 0.57B, 1.32B, 0.38B (2025, after write-downs); TTM GAAP loss. Cash from operations GBP1.24B, 1.41B, 0.72B (2025); capex ~GBP0.2B; interest paid ~GBP0.38B. Debt GBP6.83B incl. GBP1.67B leases; cash GBP2.69B. Dividend cut to 15p in 2025."
+
+market:
+  price: 25.99             # Webull 2026-12-22, per ADS
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 215.8
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025)"
+  short_term_debt: 1418    # GBP1,045M × 1.35
+  long_term_debt: 7812     # GBP5,787M × 1.35 (incl. leases)
+  lease_liabilities: 0
+  cash: 3637               # GBP2,694M × 1.35
+  short_term_investments: 0
+  operating_cash_needed: 1350  # agencies hold client money through payables [Inference]
+  minority_interest: 313
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 19479, net_income: 922, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 20040, net_income: 149, dividends: 571, buybacks_net: 0, d_and_a: 0, capex: 293, sbc: , interest_expense: 509, other_adjustments: 0}
+  - {year: 2024, revenue: 19900, net_income: 732, dividends: 574, buybacks_net: 0, d_and_a: 667, capex: 319, sbc: , interest_expense: 541, other_adjustments: 0}
+  - {year: 2025, revenue: 18293, net_income: -290, dividends: 463, buybacks_net: 0, d_and_a: 603, capex: 251, sbc: , interest_expense: 509, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1250 # UNLEVERED. Unlevered free cash flow: (cash from operations − capex + after-tax interest)
+                                  # ≈ GBP1.31B (2023), 1.47B (2024), 0.82B (2025); use ~GBP0.93B ≈ $1.25B, leaning on the
+                                  # weaker recent year [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: -0.03              # [Inference] client losses and AI pressure
+  growth_6_10: -0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 7                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override: 9.70        # MOS price (intrinsic $16.17 × 0.6); the 20%-a-year price is negative because of the debt

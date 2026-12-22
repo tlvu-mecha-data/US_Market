@@ -8721,3 +8721,7 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 - Decision: **Too hard** (unpredictable). Price $6.21 (Dec 21 close). Reference buy price $1.75.
 - Why: thin underlying profit for five years; no longer owns its brand; results driven by one-off gains and charges.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — WPP (WPP) — Watch, buy price $9.70 (Duet)
+- Price $25.99 (Webull 2026-12-22). Owner earnings ~$1.25B; EV ~$12.9B (~10x); buy price = safety-margin price because of the debt. Expected ~-2%/yr.
+- Main risk: continued client losses and AI shrinking agency fees while debt stays high.
+- Write-up: industries/media_entertainment/WPP/.
