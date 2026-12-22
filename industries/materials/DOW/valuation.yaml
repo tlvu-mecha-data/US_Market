@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DOW"
+name: "Dow Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # commodity chemicals (polyethylene, intermediates, silicones); deep cycle trough 2024-26; $17.5B debt plus pension and other long-term liabilities; dividend halved in 2025; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; Dow Q3 2026 results (press release Oct 22, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $11.3B (+13%), operating EPS $0.71 (vs -$0.19), GAAP $0.62, operating EBIT $887M (+$707M), CFO $1.84B, FCF $1.13B. Dividends paid $253M in Q3 (~$0.35/share, implied; dividend cut from $0.70 in 2025 per Webull DPS). Cost program and Transform to Outperform: >$1B EBITDA uplift in 2026 and 2027; first of three European shutdowns done. No Q4 guidance in release. Net debt ~$12.8B (debt $17.5B less cash and ST investments $4.7B). Other long-term liabilities $14.7B include pensions (TODO: unfunded amount from 10-K)."
+
+market:
+  price: 26.11
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 725
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 761
+  long_term_debt: 16778
+  lease_liabilities: 0
+  cash: 4142
+  short_term_investments: 558
+  operating_cash_needed: 1500
+  minority_interest: 1479
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 42951, net_income: -1359, dividends: , buybacks_net: , equity_end: , d_and_a: 2938, capex: 1970, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 38542, net_income: 1216, dividends: , buybacks_net: , equity_end: , d_and_a: 2874, capex: 1257, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 54968, net_income: 6279, dividends: , buybacks_net: , equity_end: , d_and_a: 2842, capex: 2195, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 56902, net_income: 4558, dividends: , buybacks_net: , equity_end: , d_and_a: 2758, capex: 1830, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 44622, net_income: 578, dividends: , buybacks_net: , equity_end: , d_and_a: 2611, capex: 2363, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 42964, net_income: 1104, dividends: , buybacks_net: , equity_end: , d_and_a: 2894, capex: 2940, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 39968, net_income: -2634, dividends: , buybacks_net: , equity_end: , d_and_a: 2834, capex: 2519, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2800  # [Inference] unlevered mid-cycle. Mid-cycle operating EPS ~$3 (2019 and 2023-24 ~$2.3-3.4,
+                                   # 2021-22 peak, 2025 loss) ≈ $2.1B levered + ~$0.7B after-tax interest; maintenance capex ~ D&A;
+                                   # includes part of the >$1B cost-cut uplift.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.03                 # [Inference] recovery from trough plus cost cuts; long-run volume growth ~2-3%
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

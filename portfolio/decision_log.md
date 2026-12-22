@@ -5918,3 +5918,5 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — TFX (Teleflex) — Watch at $45.82 (Duet small cap / foreign lane)
 - Price $162.71 (close 2026-12-21); about −2%/yr. Selling units (OEM sold $1.5B, Acute Care pending), ~20% adjusted margin on ~$2.27B; EV ~23x owner earnings ~$335m. Fails 20c.
+
+Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.8B (operating EPS ~$3). EV $34.7B, 12.4x. Exit 10x, MOS 40% (high risk). Intrinsic $29.55. Expected ~5.9%/yr. Q3 2026 operating EPS $0.71, FCF $1.13B; >$1B cost uplift targeted. Fails 20-cent test.
