@@ -51,3 +51,12 @@ See valuation.md. EV about -$0.13B (market value $0.59B + $58M debt − ~$0.79B 
 **Buy (price below buy price).** The price is below its cash even after a 30% cut, so the shrinking business comes for free; worth a small position at most. Main risk: profits keep falling fast and the cash stays stuck in China.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Revision 2026-12-22 (check against the 2025 20-F and Q3 2026 release)
+- **Where the cash is:** at Dec 31 2025, RMB6.34B of RMB8.56B cash, deposits and short-term investments (~74%) sat in the PRC companies; ~26% was offshore [Fact; 20-F consolidating schedule, my arithmetic].
+- **Getting it out:** PRC dividends to the offshore parent pay 10% withholding tax; in 2025 Beijing Momo IT paid out RMB800M with RMB80M tax, plus RMB400M after a tax reassessment [Fact; 20-F]. A RMB598M deferred tax liability on the Q3 2026 balance sheet likely covers more of this [Inference].
+- **Loans:** none at end 2025 (the RMB2.37B 2024 loan was repaid). RMB406M short-term loan at Sep 30 2026, while restricted cash rose from RMB121M to RMB455M, so the loan is probably backed by that deposit [Inference]. Either way the loan is already subtracted.
+- **Shares:** 2 Class A shares per ADS [Fact; 20-F]; 303.6M shares at end 2025, 287.3M at Sep 30 2026 after buybacks → 143.6M ADS.
+- **Payouts:** $47.9M dividends in 2025; 2026 to Sep: RMB280.6M dividends and RMB505.1M buybacks [Fact].
+- **Still profitable:** Q3 2026 GAAP operating income RMB232.7M [Fact].
+- **Result:** leaving out the restricted cash and the loan together and counting the rest at 70% gives ~$0.84B of usable cash, the same as before (~$0.83B). **Buy price $5.48 holds.**
