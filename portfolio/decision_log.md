@@ -8612,3 +8612,6 @@ AeroVironment (small drones, Switchblade loitering munitions, space and counter-
 
 ## 2026-12-22 — KTOS — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles, rocket motors, satellite ground systems). Too hard: revenue grew from $718M (2019) to $1.35B (2025) but net income stayed near zero: $13M, $80M (2020, tax benefit), -$2M, -$37M, -$9M, $16M, $22M (Webull); shares 109m to ~188m from stock sales. Price ~280x trailing earnings: a bet on future contracts, not on earnings we can estimate. Price $34.78 (Dec 21 close), ~$6.4B.
+## 2026-12-22 — RDCM — Too hard (Duet)
+- RDCM: Too hard. Sales dropped in 2026 and the business now runs at about break-even; most of the value is cash, and it depends on a few big phone carriers.
+- Revisit: after a full year of operating profit, or if the price falls near cash (~$6.50).
