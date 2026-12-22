@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CHRW"
+name: "C.H. Robinson Worldwide, Inc."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # truck freight brokerage and global forwarding; freight cycle; pending ~$5.8B RXO purchase (57% cash on new debt, ~11% new shares), close 1H 2027; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; C.H. Robinson Q3 2026 results (8-K Ex. 99.1, Oct 28, 2026); RXO deal release (8-K Ex. 99.1, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 revenue $5.36B (+29.5%), adjusted gross profit $808M (+14.5%), adjusted operating margin 33.6%, GAAP EPS $1.67, adjusted $1.80 (+29%). YTD adjusted EPS $4.75; CFO only $229M YTD (working capital up on higher freight rates). Headcount -10% y/y (AI productivity). Buybacks $640M YTD. RXO deal: $17.25 cash + 0.0856 CHRW share per RXO share (~$30.25), implied $5.8B, ~$300M synergies, close 1H 2027. Valued standalone here; re-value after close."
+
+market:
+  price: 144.15
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 118
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 426
+  long_term_debt: 1443
+  lease_liabilities: 0
+  cash: 193
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 15310, net_income: 577, dividends: , buybacks_net: , equity_end: , d_and_a: 100, capex: 70, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 16207, net_income: 506, dividends: , buybacks_net: , equity_end: , d_and_a: 102, capex: 54, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 23102, net_income: 844, dividends: , buybacks_net: , equity_end: , d_and_a: 91, capex: 71, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 24697, net_income: 941, dividends: , buybacks_net: , equity_end: , d_and_a: 93, capex: 128, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 17596, net_income: 325, dividends: , buybacks_net: , equity_end: , d_and_a: 99, capex: 84, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 17725, net_income: 466, dividends: , buybacks_net: , equity_end: , d_and_a: 97, capex: 74, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 16233, net_income: 587, dividends: , buybacks_net: , equity_end: , d_and_a: 103, capex: 71, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 760   # [Inference] unlevered, standalone. 2026 adjusted EPS ~$6.45 × 118M ≈ $0.76B; mid-cycle net income
+                                   # 2019-25 averages ~$0.61B with 2021-22 peak; + ~$0.06B after-tax interest − ~$0.06B stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.19
+  growth_1_5: 0.06                 # [Inference] freight recovery, fewer staff per load, buybacks; RXO excluded
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

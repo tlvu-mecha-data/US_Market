@@ -6739,3 +6739,5 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — WIT — Watch $1.42 vs $2.12 (~8%/yr); fails 20c (4c)
 - Biggest risk: AI, share loss, rupee
 - Write-up: see the company folder (Duet tech lane).
+
+Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner earnings ~$760M (2026 adjusted EPS ~$6.45). EV $18.8B, 24.8x. Exit 18x, MOS 30%. Intrinsic $95.56. Expected ~3.3%/yr. Pending RXO purchase ($17.25 cash + 0.0856 share per RXO share, ~$5.8B). Fails 20-cent test (~4c).
