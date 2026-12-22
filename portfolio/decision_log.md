@@ -6806,3 +6806,7 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 ## 2026-12-22 — VIV — Watch $6.84 vs $12.69 (~4.6%/yr in USD); 20c n/a (pays out)
 - Biggest risk: BRL, tax, controlling owner
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — NXST (Nexstar) — Watch, buy price $53.57 (Duet)
+- Price $207.91 (Webull 2026-12-22). Combined-company owner earnings ~$1.5B; EV ~$17.5B (~12x); ~$11.4B debt; fair value ~$89; buy price set at margin-of-safety price because the 20% formula goes negative. Expected ~1.5%/yr.
+- Main risk: pay-TV bundles shrinking faster while ~$11.4B of debt is outstanding.
+- Write-up: industries/media_entertainment/NXST/.
