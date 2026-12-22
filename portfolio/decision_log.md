@@ -6462,3 +6462,7 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Price $5.97 (Webull 2026-12-22). Owner earnings ~$78M; EV ~$1.47B (~19x); $520M debt; fair value ~$4. Expected ~0%/yr.
 - Main risk: slow growth with high debt; PE-controlled.
 - Write-up: industries/software/EVCM/.
+
+## 2026-12-22 — LI (Li Auto ADS): Too hard
+- Profitable only 2023-24; revenue RMB144.5B (2024) -> 112.3B (2025); RMB4.3B net loss in 9M 2026 in China's EV price war. Founder voting control.
+- Reference $8.95 vs price $12.24. Duet consumer discretionary lane (row 91m).

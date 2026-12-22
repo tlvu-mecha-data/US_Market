@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 Class A shares).
+
+ticker: "LI"
+name: "Li Auto Inc. (ADS)"
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable earnings in a price war: profitable only in 2023-2024 (net income RMB11.7B, 8.0B); revenue fell from RMB144.5B (2024) to RMB112.3B (2025) and ~RMB106B TTM, with a RMB4.3B net loss in the first nine months of 2026 as China's EV price war and new models from Xiaomi, Huawei-backed brands and BYD squeezed its range-extender SUVs. Founder Li Xiang controls the vote through Class B shares [Reference]. Cash is large (RMB86.1B vs RMB10.7B debt) but much of it is owed to suppliers (payables RMB54.1B)."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 (RMB), quarterly to Q3 2026 (30 Sep 2026), balance sheet 30 Sep 2026. No 20-F read in this lean pass. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue RMB27.0B (2021), 45.3B (2022), 123.9B (2023), 144.5B (2024), 112.3B (2025); 2026 Q1-Q3 RMB23.0B / 25.7B / 28.8B. Gross margin ~20% (2024) -> 8% (Q1 2026) -> 17% (Q3 2026). Net income 2026 Q1-Q3 -RMB2.29B / -1.70B / -0.31B. Diluted shares ~1,951M (Q3 2026) = ~975M ADS. Reference value from normalised RMB5B owner earnings only."
+
+market:
+  price: 12.24             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 975
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), RMB converted at ~7.10"
+  short_term_debt: 43
+  long_term_debt: 1469
+  lease_liabilities: 0
+  cash: 12124                    # cash + short-term investments RMB86.1B
+  short_term_investments: 0
+  operating_cash_needed: 5634    # [Inference] RMB40B kept back: supplier payables RMB54.1B fund much of the cash
+  minority_interest: 76
+  non_operating_assets: 516      # LT investments RMB6.1B at 60%
+
+history:
+  - {year: 2021, revenue: 3804, net_income: -45, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 6378, net_income: -283, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 17444, net_income: 1648, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 20346, net_income: 1131, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 15819, net_income: 158, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+# RMB / 7.10 [Inference]
+
+assumptions:
+  normalized_owner_earnings: 704   # reference only: ~RMB5B, ~4.5% net margin on ~RMB110B if the price war eases [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
