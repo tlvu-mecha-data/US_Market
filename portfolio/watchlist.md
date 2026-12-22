@@ -263,6 +263,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MMS](../industries/business_services/MMS/research.md) | business_services | neutral | $60.99 | 2026-12-21 | $86.66 | **$25.28** | 141.3% above | 8.2% | 16.7% | 32.3% | EV/OE 11.3x | 2026-12-21 |
 |  | [HON](../industries/industrial_machinery/HON/research.md) | industrial_machinery | tailwind | $229.60 | 2026-12-21 | $135.78 | **$95.05** | 141.6% above | 2.9% | — | -0.2% | EV/OE 28.1x | 2026-12-22 |
 |  | [NXPI](../industries/semiconductors/NXPI/research.md) | semiconductors | tailwind | $269.43 | 2026-12-18 | $179.11 | **$111.43** | 141.8% above | 2.0% | 32.3% | — | EV/OE 25.4x | 2026-12-18 |
+|  | [DLR](../industries/real_estate/DLR/research.md) | real_estate | neutral | $172.42 | 2026-12-22 | $106.91 | **$70.79** | 143.6% above | 6.0% | 5.3% | — | EV/OE 29.1x | 2026-12-22 |
 |  | [ATR](../industries/materials/ATR/research.md) | materials | neutral | $132.52 | 2026-12-21 | $94.28 | **$54.37** | 143.8% above | 3.2% | 14.0% | 21.6% | EV/OE 23.3x | 2026-12-21 |
 |  | [GATX](../industries/transportation/GATX/research.md) | transportation | neutral | $175.11 | 2026-12-17 | $110.38 | **$71.75** | 144.1% above | 3.6% | 10.8% | 34.9% | P/B 2.19x | 2026-12-18 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
