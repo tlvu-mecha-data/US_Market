@@ -1,66 +1,63 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
 ticker: SOFI
 name: SoFi Technologies, Inc.
 industry: consumer_finance
 type: financial
-status: too_hard
-too_hard_reason: Only two profitable years (2024-25, ROE 6-8%), 2024 profit lifted by a one-time tax benefit, operating cash flow negative every year, shares keep rising. Can't predict 5-10 year earnings
-  yet.
+status: watch
+too_hard_reason: ''
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $0.54 (P/E 24), book $8.71/share, P/B 1.5x. Losses 2020-23; ROE on start-of-year book 7.3% 2024, 6.5% 2025. No dividend; growth funded by new shares.
+source: Webull annual financial indicators FY2020-25, Dec 22 snapshot
+notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). USD. Bank holding company since 2022 (bought Golden Pacific Bancorp). Losses to 2023; 2024 EPS includes a large tax benefit from releasing
+  a valuation allowance [Reference]; 2025 book jump mainly from share sales [Reference]. TTM EPS $0.54; normal EPS $0.60 [Inference]. Sustainable ROE 12% (as it matures), growth 10% [Inference]. 2019 book
+  set equal to 2020.
 market:
-  price: 13.06
-  price_date: '2026-12-19'
-  price_source: Webull close
-  diluted_shares_m: 1290
+  price: 12.9501
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 1298.0
 history:
 - year: 2020
-  revenue: null
   net_income: -0.4
-  dividends: 0
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 3.84
 - year: 2021
-  revenue: null
   net_income: -1.0
-  dividends: 0
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 5.67
 - year: 2022
-  revenue: null
   net_income: -0.4
-  dividends: 0
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 5.92
 - year: 2023
-  revenue: null
   net_income: -0.36
-  dividends: 0
-  buybacks_net: null
+  dividends: null
+  buybacks_net: 0
   equity_end: 5.69
 - year: 2024
-  revenue: null
-  net_income: 0.44
-  dividends: 0
-  buybacks_net: null
+  net_income: 0.435
+  dividends: null
+  buybacks_net: 0
   equity_end: 5.96
 - year: 2025
-  revenue: null
-  net_income: 0.39
-  dividends: 0
-  buybacks_net: null
+  net_income: 0.386
+  dividends: null
+  buybacks_net: 0
   equity_end: 8.26
 financial:
   bvps: 8.71
-  sustainable_roe: 0.09
-  retention: 1.0
+  sustainable_roe: 0.12
+  retention: 0.3
+  eps_normalized: 0.6
+  growth_1_5: 0.1
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.5
+  exit_pb: 1.8
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.4

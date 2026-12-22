@@ -6684,3 +6684,10 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 - Decision: Too hard (rule 2, unpredictable earnings). Price $66.77, 3.9x book, ~60x normal after-tax earnings.
 - Why: first real profit in FY2026 (pre-tax $493M; GAAP $1.93B incl. $1.44B tax benefit); credit book untested in a downturn at this size.
 - Review when: three clean profit years incl. a credit downturn, price 15-20x normal earnings.
+
+## 2026-12-22 — SOFI (SoFi Technologies, Inc.) — Watch at $4.43 (Duet)
+
+- Decision: Watch. Buy price $4.43. Price $12.9501; ~12.9/yr expected.
+- Why: ROE ~6%, price needs returns to triple; 2.9x above buy price.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
