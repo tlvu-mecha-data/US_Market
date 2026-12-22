@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "NGVT"
+name: "Ingevity Corporation"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # main profit is activated carbon for petrol-car fuel vapor canisters (shrinks as EVs grow); big write-offs 2023-25; debt ~$1.1B vs equity $63M; MOS 35%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Write-offs and losses on the pine chemicals business: unusual items $57M (2023), $330M (2024), $317M (2025) plus discontinued-operation losses ($111M, $309M, $17M). Cash from operations held up ($205M, $129M, $331M). Bought back $56M of stock in 2025 and cut debt $194M. Shares 41.5M (2020) -> 34.0M (Sep 2026)."
+
+market:
+  price: 55.33
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 34.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 156
+  long_term_debt: 989
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 85
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1216, net_income: 181, dividends: 0, buybacks_net: 88, equity_end: , d_and_a: 100, capex: 82, sbc: , interest_expense: 36, other_adjustments: 22}
+  - {year: 2021, revenue: 1392, net_income: 118, dividends: 0, buybacks_net: 109, equity_end: , d_and_a: 110, capex: 104, sbc: , interest_expense: 51, other_adjustments: 102}
+  - {year: 2022, revenue: 1668, net_income: 212, dividends: 0, buybacks_net: 145, equity_end: , d_and_a: 109, capex: 143, sbc: , interest_expense: 57, other_adjustments: 19}
+  - {year: 2023, revenue: 1216, net_income: -5, dividends: 0, buybacks_net: 92, equity_end: , d_and_a: 123, capex: 110, sbc: , interest_expense: 71, other_adjustments: 168}
+  - {year: 2024, revenue: 1200, net_income: -430, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 108, capex: 78, sbc: , interest_expense: 95, other_adjustments: 639}
+  - {year: 2025, revenue: 1168, net_income: -167, dividends: 0, buybacks_net: 56, equity_end: , d_and_a: 106, capex: 58, sbc: , interest_expense: 91, other_adjustments: 334}
+
+assumptions:
+  normalized_owner_earnings: 285   # UNLEVERED. [Inference] 2025 cash from operations $331M - capex $58M = $273M levered free cash;
+                                   # + after-tax interest ~$55M; less stock pay ~$15M and a cushion for lower pine chemical results.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: -0.02                # [Inference] fewer petrol cars over time; carbon content per car rising for now
+  growth_6_10: -0.04
+  terminal_growth: -0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9                    # [Inference] shrinking but cash-rich niche
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

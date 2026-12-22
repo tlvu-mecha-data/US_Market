@@ -9093,3 +9093,6 @@ VSTS (Vestis, uniform and workplace supplies rental, Aramark spin-off 2023). Buy
 - Decision: **Watch**, buy price $3.20 (intrinsic $5.33). Price $9.85 (Dec 21 close), ~-15% a year expected.
 - Why: fast sales growth but thin, falling margins; fails the 20-cent test; ~57x owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — NGVT — Watch, buy price $16.60 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+NGVT (Ingevity, activated carbon for petrol-car fuel vapor canisters, pine chemicals). Buy $16.60 vs $55.33 (Dec 21 close), expected ~4.0%/yr. EV ~$2.9B on ~$285M unlevered owner earnings (~10x) with slow decline assumed (EVs). Losses 2023-25 from ~$1.0B write-offs; cash flow strong ($331M 2025); debt ~$1.1B vs $63M equity. Lean pass on Webull only. High risk, MOS 35%.
