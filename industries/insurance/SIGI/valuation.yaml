@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SIGI
+name: Selective Insurance Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $8.32 (12.2x), book $58.41/share (1.74x). ROE on start-of-year book 6.5-15.6% 2016-25 (~12% average); 2024 hit by reserve increases for older liability claims. EPS $2.70 (2016) to $7.49 (2025).
+  Normal ROE 12.5%.
+market:
+  price: 101.48
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 61
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.7
+  dividends: 0.61
+  buybacks_net: null
+  equity_end: 26.42
+- year: 2017
+  revenue: null
+  net_income: 2.84
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 29.28
+- year: 2018
+  revenue: null
+  net_income: 3.0
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 30.4
+- year: 2019
+  revenue: null
+  net_income: 4.53
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 36.91
+- year: 2020
+  revenue: null
+  net_income: 4.09
+  dividends: 0.93
+  buybacks_net: null
+  equity_end: 45.72
+- year: 2021
+  revenue: null
+  net_income: 6.5
+  dividends: 1.01
+  buybacks_net: null
+  equity_end: 49.56
+- year: 2022
+  revenue: null
+  net_income: 3.54
+  dividends: 1.12
+  buybacks_net: null
+  equity_end: 41.89
+- year: 2023
+  revenue: null
+  net_income: 5.84
+  dividends: 1.22
+  buybacks_net: null
+  equity_end: 48.72
+- year: 2024
+  revenue: null
+  net_income: 3.23
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 51.28
+- year: 2025
+  revenue: null
+  net_income: 7.49
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 60.07
+financial:
+  bvps: 58.41
+  sustainable_roe: 0.125
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

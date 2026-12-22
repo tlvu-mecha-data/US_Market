@@ -5655,3 +5655,8 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
 ## 2026-12-22 — TWLO — Watch, buy price $59.29
 - Biggest risk: Thin new margins; carrier fees
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — SIGI (Selective Insurance) — Watch, buy price $55.49 (Duet)
+- Price $101.48 (Webull close 2026-12-19), TTM EPS $8.32 (12.2x), book $58.41/share (1.74x). Expected ~8.3%/yr.
+- ROE ~12% average; 2024 reserve charges; 20c test just fails per share (~19c).
+- Main risk: liability claims inflation. Write-up: industries/insurance/SIGI/.

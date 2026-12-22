@@ -946,8 +946,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-49 | ~~BOKF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $71.56 (~9.5%/yr at $110.91) | 2026-12-22 |
 | FM-50 | ~~VLY~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.32 (~10.4%/yr at $12.10) | 2026-12-22 |
 | FM-51 | ~~FAF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $43.60 (~12.3%/yr at $58.96) | 2026-12-22 |
-| FM-52 | SIGI | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Selective Insurance, P&C, 6.0B | 2026-12-22 |
-| FM-53 | SBRA | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Sabra Health Care, healthcare REIT, 5.7B | 2026-12-22 |
+| FM-52 | ~~SIGI~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $55.49 (~8.3%/yr at $101.48) | 2026-12-22 |
+| FM-53 | SBRA | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Sabra Health Care, healthcare REIT, 5.7B | 2026-12-22 |
 | FM-54 | ESNT | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Essent, mortgage insurer, 5.6B | 2026-12-22 |
 | FM-55 | UBSI | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): United Bankshares, WV/VA bank, 5.5B | 2026-12-22 |
 | FM-56 | RYN | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Rayonier, timber REIT, 5.4B | 2026-12-22 |
