@@ -6940,3 +6940,5 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Decision: Too hard (fast launch, no profit). What-if intrinsic ~$194 vs $170.12 (Dec 21 close).
 - Why: still losing money; drug size unknown.
 - Review on: 2026 results (Feb 2027).
+## 2026-12-22 — ALC (Alcon) — Watch at $30.00 (Duet foreign lane)
+- Price $76.80; ~23x owner earnings ~$1.75bn; low debt; profit flat since 2023. ~0.7%/yr.

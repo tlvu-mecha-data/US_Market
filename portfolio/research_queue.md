@@ -1252,8 +1252,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-118 | ~~FMX~~ | beverages | neutral | Duet | done | Watch: buy $30.49 vs $120.90 | 2026-12-22 |
 | HCS-119 | ~~HLN~~ | food_household | neutral | Duet | done | Watch: buy $3.24 vs $9.27 | 2026-12-22 |
 | HCS-120 | ~~ABEV~~ | beverages | neutral | Duet | done | Watch: buy $1.90 vs $2.62; net cash, BRL risk | 2026-12-22 |
-| HCS-121 | ALC | medical_devices | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Alcon | 2026-12-22 |
-| HCS-122 | PHG | medical_devices | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Philips (ADR) | 2026-12-22 |
+| HCS-121 | ~~ALC~~ | medical_devices | neutral | Duet | done | Watch: buy $30.00 vs $76.80 | 2026-12-22 |
+| HCS-122 | PHG | medical_devices | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Philips (ADR) | 2026-12-22 |
 | HCS-123 | KOF | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Coca-Cola FEMSA (ADR) | 2026-12-22 |
 | HCS-124 | SNN | medical_devices | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Smith & Nephew (ADR) | 2026-12-22 |
 | HCS-125 | FMS | healthcare_services | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Fresenius Medical Care (ADR) | 2026-12-22 |

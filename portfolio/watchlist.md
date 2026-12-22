@@ -689,6 +689,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WELL](../industries/real_estate/WELL/research.md) | real_estate | neutral | $255.56 | 2026-12-22 | $166.72 | **$100.03** | 155.5% above | 5.6% | 2.3% | — | EV/OE 41.6x | 2026-12-22 |
 |  | [AMKR](../industries/semiconductors/AMKR/research.md) | semiconductors | neutral | $32.41 | 2026-12-22 | $30.43 | **$12.66** | 155.9% above | 0.2% | 16.3% | 1.7% | EV/OE 17.0x | 2026-12-22 |
 |  | [DUK](../industries/utilities/DUK/research.md) | utilities | tailwind | $125.64 | 2026-12-21 | $70.12 | **$49.08** | 156.0% above | 7.6% | 7.7% | — | P/B 1.77x | 2026-12-22 |
+|  | [ALC](../industries/medical_devices/ALC/research.md) | medical_devices | tailwind | $76.80 | 2026-12-21 | $58.42 | **$30.00** | 156.0% above | 0.7% | — | — | EV/OE 23.6x | 2026-12-22 |
 |  | [CMC](../industries/materials/CMC/research.md) | materials | headwind | $58.21 | 2026-12-19 | $54.67 | **$22.70** | 156.5% above | 5.2% | 21.3% | 12.1% | EV/OE 14.1x | 2026-12-22 |
 |  | [DCI](../industries/industrial_machinery/DCI/research.md) | industrial_machinery | tailwind | $86.19 | 2026-12-17 | $54.92 | **$33.56** | 156.8% above | 0.8% | 29.6% | 42.4% | EV/OE 24.5x | 2026-12-18 |
 |  | [FFIV](../industries/tech_hardware/FFIV/research.md) | tech_hardware | neutral | $453.54 | 2026-12-21 | $252.12 | **$176.48** | 157.0% above | -4.1% | 19.5% | 110.2% | EV/OE 32.5x | 2026-12-22 |
