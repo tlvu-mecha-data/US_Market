@@ -7746,3 +7746,5 @@ Watch, buy price $7.92 vs $16.41 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 - Decision: **Watch**, buy price $13.26 (20%/yr price; intrinsic $31.92, 40% MOS $19.15). Price $26.73 (Dec 21 close), ~7%/yr expected.
 - Why: Journeys owner; thin profit for three years (adjusted EPS guidance $2.00-2.40); ROE ~6% despite heavy buybacks; little year-end debt.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$2.8B (~US$66 WTI). EV US$56B, 19.9x. Exit 10x, MOS 30%. Intrinsic $66.73. Expected ~-3.8%/yr. Q3 2026 record net income C$2.45B; shares down ~38% since 2019. 20-cent test n/a.

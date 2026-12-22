@@ -811,6 +811,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SNDK](../industries/tech_hardware/SNDK/research.md) | tech_hardware | neutral | $91.85 | 2026-12-21 | $67.63 | **$34.75** | 164.3% above | -5.9% | 124.9% | — | EV/OE 26.8x | 2026-12-22 |
 |  | [BWXT](../industries/aerospace_defense/BWXT/research.md) | aerospace_defense | tailwind | $133.09 | 2026-12-17 | $71.88 | **$50.32** | 164.5% above | 0.8% | 36.1% | 7.6% | EV/OE 34.8x | 2026-12-18 |
 |  | [LINC](../industries/business_services/LINC/research.md) | business_services | neutral | $26.61 | 2026-12-21 | $21.65 | **$10.04** | 165.0% above | -0.8% | 15.7% | -24.2% | EV/OE 21.8x | 2026-12-22 |
+|  | [IMO](../industries/energy/IMO/research.md) | energy | neutral | $115.83 | 2026-12-21 | $66.73 | **$43.64** | 165.4% above | -3.8% | — | — | EV/OE 19.9x | 2026-12-22 |
 |  | [VSH](../industries/tech_hardware/VSH/research.md) | tech_hardware | neutral | $25.15 | 2026-12-22 | $18.07 | **$9.47** | 165.6% above | -3.6% | — | -38.6% | EV/OE 21.0x | 2026-12-22 |
 |  | [CRM](../industries/software/CRM/research.md) | software | tailwind | $159.24 | 2026-12-17 | $131.79 | **$59.95** | 165.6% above | 3.3% | 6.7% | — | EV/OE 20.3x | 2026-12-18 |
 |  | [SITE](../industries/business_services/SITE/research.md) | business_services | neutral | $111.42 | 2026-12-18 | $72.23 | **$41.93** | 165.7% above | 0.6% | 16.9% | 2.8% | EV/OE 23.2x | 2026-12-21 |

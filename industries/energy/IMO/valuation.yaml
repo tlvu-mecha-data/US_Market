@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Imperial reports in CAD; converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17, same rate as CNQ, SU).
+# ExxonMobil owns ~69.6% [Reference] and takes part in buybacks to keep its share.
+ticker: "IMO"
+name: "Imperial Oil Limited"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # integrated Canadian oil (Kearl oil sands mine, Cold Lake in-situ, 25% Syncrude) + three refineries +
+                           # Esso; almost no debt; controlled by ExxonMobil; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Imperial Q3 2026 results (30 Oct 2026, via Investing News; 8-K on sec.gov); Webull close 2026-12-21. FX 1.4449 CAD/USD."
+notes: "Q3 2026 record net income C$2.45B (C$5.11/share), CFO C$3.23B, capex C$0.67B, FCF C$2.57B; buybacks C$2.09B (11.6M shares), accelerated NCIB to finish by year end; dividend C$0.87/qtr. 9M 2026 net income C$5.58B. Kearl 2026 target cut to 280 kbbl/d gross. Cash C$2.89B, debt C$3.98B. Shares down from 765M (2019) to 472M (Sep 2026)."
+
+market:
+  price: 115.83
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE American, USD)"
+  diluted_shares_m: 472
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CAD converted at 1.4449"
+  short_term_debt: 13
+  long_term_debt: 2386
+  lease_liabilities: 359
+  cash: 2002
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0          # asset retirement obligations (in other liabilities) not counted (TODO)
+
+history:
+  - {year: 2019, revenue: 23532, net_income: 1523, dividends: 437, buybacks_net: 950, equity_end: , d_and_a: 1106, capex: 1132, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 15423, net_income: -1285, dividends: 449, buybacks_net: 190, equity_end: , d_and_a: 1206, capex: 601, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 25959, net_income: 1716, dividends: 489, buybacks_net: 1554, equity_end: , d_and_a: 1368, capex: 767, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 41119, net_income: 5080, dividends: 589, buybacks_net: 4426, equity_end: , d_and_a: 1313, capex: 1056, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 35090, net_income: 3384, dividends: 763, buybacks_net: 2630, equity_end: , d_and_a: 1320, capex: 1235, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 35545, net_income: 3315, dividends: 857, buybacks_net: 1855, equity_end: , d_and_a: 1372, capex: 1292, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 32471, net_income: 2262, dividends: 970, buybacks_net: 2238, equity_end: , d_and_a: 1785, capex: 1388, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2800  # [Inference] mid-cycle (~US$66 WTI, normal cracks): net income ex items ~C$4.0B (2024 C$4.79B at
+                                   # ~US$76 WTI; 2025 ex items ~C$3.8B at ~US$65; 2023 C$4.89B) ≈ US$2.8B; interest tiny.
+                                   # Capex ~C$2B vs D&A ~C$2.6B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] buybacks shrink share count ~5%/yr; flat production
+  growth_6_10: 0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
