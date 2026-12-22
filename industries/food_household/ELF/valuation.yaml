@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ELF"
+name: "e.l.f. Beauty, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # mass-market cosmetics and skin care (e.l.f., Naturium, Rhode bought 2025); fashion-driven;
+                           # most products made in China, so tariffs hit margins [Inference]
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (March years) and quarters to Sep 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Fiscal year ends March. FY2026 includes the Rhode deal ($585m new debt) and a $57.6m 'other operating' charge in the March 2026 quarter (TODO: confirm, likely deal-related). Stock pay is large and is treated as a cost."
+
+market:
+  price: 101.29            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 60.1   # Sep 2026 quarter diluted average
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 30
+  long_term_debt: 795
+  lease_liabilities: 0
+  cash: 351
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 283, net_income: 18, dividends: 0, buybacks_net: 6, equity_end: 242, d_and_a: 23, capex: 9, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2021, revenue: 318, net_income: 6, dividends: 0, buybacks_net: -2, equity_end: 270, d_and_a: 25, capex: 6, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2022, revenue: 392, net_income: 22, dividends: 0, buybacks_net: -2, equity_end: 312, d_and_a: 27, capex: 5, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2023, revenue: 579, net_income: 62, dividends: 0, buybacks_net: -8, equity_end: 411, d_and_a: 22, capex: 2, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2024, revenue: 1024, net_income: 128, dividends: 0, buybacks_net: -6, equity_end: 643, d_and_a: 36, capex: 9, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 1314, net_income: 112, dividends: 0, buybacks_net: 66, equity_end: 761, d_and_a: 44, capex: 19, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2026, revenue: 1636, net_income: 26, dividends: 0, buybacks_net: 44, equity_end: 1131, d_and_a: 79, capex: 22, sbc: , interest_expense: 37, other_adjustments: 0}
+  # years are fiscal years ending March; interest_expense = interest paid
+
+assumptions:
+  normalized_owner_earnings: 215   # UNLEVERED [Inference]. TTM op. income $172m + March-2026 one-off $58m + deal amortization ~$40m
+                                   # = ~$270m x (1 - 25%) = ~$202m + depreciation ~$35m - capex ~$22m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] growth slowed from 40-70% to ~10-15% with Rhode; tariffs
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

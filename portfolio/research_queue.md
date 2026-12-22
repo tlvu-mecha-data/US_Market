@@ -979,8 +979,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-24 | ~~DAR~~ | food_household | headwind | Duet | done | Watch, buy $8.00 vs $48.22 | 2026-12-22 |
 | HCS-25 | ~~MMSI~~ | medical_devices | tailwind | Duet | done | Watch, buy $35.06 vs $87.06 | 2026-12-22 |
 | HCS-26 | ~~OPCH~~ | healthcare_services | neutral | Duet | done | Watch, buy $10.59 vs $31.49 | 2026-12-22 |
-| HCS-27 | ELF | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: E.L.F. Beauty, Inc., household and personal products, public float $5.2B | 2026-12-22 |
-| HCS-28 | ALKS | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Alkermes Plc., pharma and biotech, public float $4.7B | 2026-12-22 |
+| HCS-27 | ~~ELF~~ | food_household | headwind | Duet | done | Watch, buy $33.20 vs $101.29 | 2026-12-22 |
+| HCS-28 | ALKS | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Alkermes Plc., pharma and biotech, public float $4.7B | 2026-12-22 |
 | HCS-29 | HALO | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Halozyme Therapeutics, Inc., pharma and biotech, public float $4.5B | 2026-12-22 |
 | HCS-30 | TMDX | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Transmedics Group, Inc., medical devices and supplies, public float $4.4B | 2026-12-22 |
 | HCS-31 | LNTH | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Lantheus Holdings, Inc., pharma and biotech, public float $4.3B | 2026-12-22 |

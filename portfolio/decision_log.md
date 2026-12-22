@@ -3908,3 +3908,6 @@ Format:
 - Method: EV/owner earnings ~$400M (normal margins); EV $7.2B = 17.9x; growth 4%, 90% paid out, exit 11x, MOS 40%. Webull only.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — ELF (e.l.f. Beauty) — Watch, buy price $33.20 (Duet)
+- Price $101.29 (close 2026-12-21). Unlevered owner earnings ~$215m [Inference], EV/OE ~30x. Intrinsic ~$60. Expected ~−1.6%/yr. High risk, 35% MOS.
+- Fails 20-cent test narrowly (~19c). Main risk: fashion-driven demand and China tariffs; $825m debt after Rhode.
