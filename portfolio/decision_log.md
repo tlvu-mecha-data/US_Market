@@ -6003,3 +6003,9 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — CRVL (CorVel) — Watch at $41.71 (Duet small cap / foreign lane)
 - Price $84.14 (close 2026-12-21); ~2%/yr. High quality: 13%/yr growth, no debt, buybacks; but EV ~38x owner earnings ~$108m.
+## 2026-12-22 — HRI (Herc Holdings) — Too hard (Duet mid/small cap lane)
+
+- Decision: Too hard (leverage). No buy price: the 20%-a-year price is below zero. Price $149.29 (2026-12-19); intrinsic $63.71 for reference.
+- Why: equipment rental; bought H&E in 2025 mostly with debt; debt $8.1B vs equity $2.0B, interest ~$510M vs ~$650M operating profit.
+- Method: EV/owner earnings ~$620M before interest; EV ~$13.1B = ~21x; growth 5%, exit 12x, MOS 40%.
+- Look again when: debt below ~3x operating profit before depreciation.

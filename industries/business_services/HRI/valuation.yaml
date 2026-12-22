@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 653 + one-offs 23 = ~676 x (1-0.25) = ~507 + deal amortisation ~115 (est., from
+# the H&E deal) = ~620, before interest. Fleet capex is mostly replacement; maintenance set to depreciation.
+ticker: HRI
+name: Herc Holdings Inc.
+industry: business_services
+type: operating
+status: too_hard
+too_hard_reason: 'leverage: debt ~4x operating profit before depreciation after the H&E deal; 20%-a-year price below zero'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rents construction and industrial equipment in North America; bought
+  H&E Equipment Services in 2025 for about $4B, mostly with new debt [Reference]. Debt 8,128 vs cash 66 and equity 1,984 at Q3 2026;
+  interest ~$510M a year, close to operating profit.
+market:
+  price: 149.29
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 33.5
+balance_sheet:
+  short_term_debt: 32
+  long_term_debt: 8096
+  lease_liabilities: 0
+  cash: 66
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1781, net_income: 74, dividends: 0, buybacks_net: -8, equity_end: 1050, d_and_a: 466, capex: 386, sbc: 0}
+- {year: 2021, revenue: 2073, net_income: 224, dividends: 15, buybacks_net: -5, equity_end: 1300, d_and_a: 489, capex: 642, sbc: 0}
+- {year: 2022, revenue: 2739, net_income: 330, dividends: 68, buybacks_net: 111, equity_end: 1450, d_and_a: 631, capex: 1272, sbc: 0}
+- {year: 2023, revenue: 3282, net_income: 347, dividends: 73, buybacks_net: 113, equity_end: 1650, d_and_a: 755, capex: 1476, sbc: 0}
+- {year: 2024, revenue: 3568, net_income: 211, dividends: 77, buybacks_net: -7, equity_end: 1800, d_and_a: 806, capex: 1209, sbc: 0}
+- {year: 2025, revenue: 4376, net_income: 1, dividends: 87, buybacks_net: -6, equity_end: 1950, d_and_a: 1080, capex: 1254, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 620
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

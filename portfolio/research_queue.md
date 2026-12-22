@@ -767,8 +767,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-079 | ~~POR~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $19.18 (price $43.66, ~7.8%/yr) | 2026-12-22 |
 | IMS-080 | ~~SR~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $27.41 (price $78.92, ~4.6%/yr) | 2026-12-22 |
 | IMS-081 | ~~ST~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.54 (price $37.70, ~5.3%/yr) | 2026-12-22 |
-| IMS-082 | HRI | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: HERC HOLDINGS INC, public float $4.3B | 2026-12-22 |
-| IMS-083 | ADT | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: ADT Inc., public float $4.3B | 2026-12-22 |
+| IMS-082 | ~~HRI~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard (leverage after H&E deal; price $149.29) | 2026-12-22 |
+| IMS-083 | ADT | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: ADT Inc., public float $4.3B | 2026-12-22 |
 | IMS-084 | AROC | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Archrock, Inc., public float $4.3B | 2026-12-22 |
 | IMS-085 | PRIM | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Primoris Services Corp, public float $4.2B | 2026-12-22 |
 | IMS-086 | OGS | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ONE Gas, Inc., public float $4.2B | 2026-12-22 |
