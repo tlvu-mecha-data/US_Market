@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "OXY"
+name: "Occidental Petroleum Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # oil producer: profits follow oil prices; heavy debt after the 2019 Anadarko deal (being cut fast); $8.3B Berkshire preferred ahead of common; MOS 35% like COP
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Occidental Q3 2026 results (8-K Ex. 99.1, Nov 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: net income to common $1.64B ($1.61/share), adjusted EPS $1.91; op. cash before working capital $4.1B, FCF $2.8B, capex $1.3B; production 1,427 Mboe/d; realized oil $85.91/bbl (elevated by Middle East supply shocks). Principal debt cut $1.8B in Q3 to $10.0B; $10.4B repaid in 2026. Q1 2026 had $3.1B income from discontinued operations (OxyChem sale to Berkshire). Preferred $8.29B (Berkshire, 8%) still outstanding; Q3 preferred dividends + redemption premiums $169M."
+
+market:
+  price: 50.98
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1000
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 205
+  long_term_debt: 11625
+  lease_liabilities: 9116      # [Inference] Berkshire preferred $8,287M at 110% redemption value, treated as debt
+  cash: 3884
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 639
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 20911, net_income: -985, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 17809, net_income: -15675, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 25956, net_income: 1522, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 36634, net_income: 12504, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 23156, net_income: 3752, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 22019, net_income: 2364, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 21593, net_income: 1612, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4000  # [Inference] mid-cycle (~$70 WTI), unlevered and before preferred dividends: adjusted income to common
+                                   # ~$2.8B (2023-25 averaged ~$2.6B incl. OxyChem; less OxyChem, plus interest saved on $10B repaid)
+                                   # + ~$0.66B preferred dividends + ~$0.5B after-tax interest. 2026 run-rate is higher on ~$86 oil.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

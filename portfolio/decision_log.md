@@ -4784,3 +4784,4 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 - Price $59.11 (Webull 2026-12-22). Owner earnings ~$105M unlevered after stock pay [Inference]; EV ~$3.7B = ~35x. Growth 12%/7%, exit 18x, MOS 30%: intrinsic $41, ~1%/yr expected.
 - Main risk: GAAP profitable only since 2025; small-bank mergers shrink the customer base.
 - Write-up: `industries/software/QTWO/`.
+Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0B before interest and preferred (~$70 oil); EV ~$69.7B incl. preferred at 110% = 17.4x. Growth 2%, exit 10x, MOS 35% (like COP). Expected ~-2%/yr. Debt cut to $10.0B principal in 2026 with OxyChem sale cash. 20-cent test fails (Anadarko deal). Risks: oil price, preferred, past costly deals.

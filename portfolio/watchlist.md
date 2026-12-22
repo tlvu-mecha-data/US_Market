@@ -680,6 +680,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CCS](../industries/homebuilders/CCS/research.md) | homebuilders | neutral | $41.97 | 2026-12-21 | $68.01 | **$8.72** | 381.5% above | 7.9% | 19.7% | -3.4% | EV/OE 11.1x | 2026-12-22 |
 |  | [AJG](../industries/insurance/AJG/research.md) | insurance | neutral | $275.30 | 2026-12-17 | $107.63 | **$56.33** | 388.7% above | -5.5% | 11.9% | 5.0% | EV/OE 36.2x | 2026-12-18 |
 |  | [DHR](../industries/life_science_tools/DHR/research.md) | life_science_tools | neutral | $233.17 | 2026-12-18 | $69.84 | **$47.64** | 389.5% above | -7.2% | 11.2% | -0.2% | EV/OE 45.3x | 2026-12-21 |
+|  | [OXY](../industries/energy/OXY/research.md) | energy | neutral | $50.98 | 2026-12-21 | $32.30 | **$10.40** | 390.4% above | -2.2% | — | — | EV/OE 17.4x | 2026-12-22 |
 |  | [HAE](../industries/medical_devices/HAE/research.md) | medical_devices | neutral | $134.36 | 2026-12-21 | $68.75 | **$27.36** | 391.1% above | -6.1% | — | 7.3% | EV/OE 34.9x | 2026-12-22 |
 |  | [PLTR](../industries/software/PLTR/research.md) | software | tailwind | $207.04 | 2026-12-21 | $70.09 | **$42.05** | 392.3% above | -10.5% | 18.2% | — | EV/OE 177.3x | 2026-12-22 |
 |  | [GLW](../industries/tech_hardware/GLW/research.md) | tech_hardware | neutral | $110.73 | 2026-12-21 | $41.82 | **$22.49** | 392.3% above | -11.0% | 8.6% | — | EV/OE 52.0x | 2026-12-22 |
