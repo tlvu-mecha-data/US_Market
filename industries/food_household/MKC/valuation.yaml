@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MKC"
+name: "McCormick & Company, Incorporated"
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Pending $44.8B combination with Unilever Foods (Hellmann's, Knorr), closing mid-2027: Unilever holders get 55.1% of the company and McCormick pays $15.7B cash (new debt). Today's share is a 45% stake in a company with no combined figures yet. Numbers below are McCormick alone, for reference."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (years end Nov) and Q3 2026 balance sheet (31 Aug 2026); McCormick Q3 2026 8-K press release (Oct 1, 2026); Food Dive on the Unilever Foods deal (Mar 31, 2026) [Reference]; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). McCormick alone: sales $6.84B (2025), net income $0.79B, adjusted EPS ~$3.04. Took control of McCormick de Mexico (50% -> 75%) on Jan 2, 2026 for ~$0.73B cash [Reference]. Q3 2026: sales +17.4% (organic +1.9%, volume -0.3%), adjusted EPS $0.86 (+1%) [Reference]. 2026 guide: adjusted EPS $3.05-3.13 [Reference]. Unilever Foods deal (announced Mar 31, 2026): $44.8B total, $15.7B cash + $29.1B in shares, Unilever holders 55.1%, ~$600M savings by year 3, combined sales ~$20B, close mid-2027 [Reference]. Debt $5.0B now."
+
+market:
+  price: 45.56
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 270
+
+balance_sheet:
+  period: "Q3 2026 (31 Aug 2026), McCormick alone"
+  short_term_debt: 2112
+  long_term_debt: 2906
+  lease_liabilities: 0
+  cash: 331
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 584
+  non_operating_assets: 0
+
+# fiscal years end Nov; equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 5303, net_income: 933, dividends: 273, buybacks_net: -16, equity_end: 3170, d_and_a: 151, capex: 169, sbc: , interest_expense: 180, other_adjustments: 0}
+  - {year: 2019, revenue: 5347, net_income: 703, dividends: 302, buybacks_net: 4, equity_end: 3430, d_and_a: 159, capex: 174, sbc: , interest_expense: 170, other_adjustments: 0}
+  - {year: 2020, revenue: 5601, net_income: 747, dividends: 330, buybacks_net: -9, equity_end: 3930, d_and_a: 165, capex: 225, sbc: , interest_expense: 134, other_adjustments: 0}
+  - {year: 2021, revenue: 6318, net_income: 755, dividends: 363, buybacks_net: -5, equity_end: 4410, d_and_a: 186, capex: 278, sbc: , interest_expense: 136, other_adjustments: 0}
+  - {year: 2022, revenue: 6351, net_income: 682, dividends: 397, buybacks_net: -3, equity_end: 4680, d_and_a: 201, capex: 262, sbc: , interest_expense: 149, other_adjustments: 0}
+  - {year: 2023, revenue: 6662, net_income: 681, dividends: 419, buybacks_net: 19, equity_end: 5060, d_and_a: 199, capex: 264, sbc: , interest_expense: 204, other_adjustments: 0}
+  - {year: 2024, revenue: 6724, net_income: 789, dividends: 451, buybacks_net: 36, equity_end: 5290, d_and_a: 209, capex: 275, sbc: , interest_expense: 210, other_adjustments: 0}
+  - {year: 2025, revenue: 6840, net_income: 789, dividends: 483, buybacks_net: 14, equity_end: 5730, d_and_a: 231, capex: 222, sbc: , interest_expense: 193, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1030   # UNLEVERED, McCormick alone [Inference]. 2026 adjusted EPS ~$3.09 x 270m = ~$0.83B; + after-tax interest
+                                    # ~$0.2B (Mexico deal added debt). Mexico's 25% minority share is added to EV.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 15                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -5175,3 +5175,9 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 - Prices Class A $164.46, Class B $202.53 (Webull 2026-12-22; blended $196.60). Owner earnings ~$95M unlevered, Bel's share after Enercon partners [Inference]; EV ~$2.6B = ~27x. Growth 8%/5%, exit 15x, MOS 30%: intrinsic $146, about −1%/yr expected.
 - Main risk: customer inventory cycles; 20% partners in Enercon take ~$36M/yr.
 - Write-up: `industries/tech_hardware/BELFA/`.
+## 2026-12-22 — MKC (McCormick) — Too hard (Duet)
+- Decision: Too hard until the Unilever Foods deal closes (mid-2027). Reference buy price $15.50 vs $45.56 (Dec 21 close), McCormick alone; intrinsic ~$40.
+- Why: Unilever holders will own 55.1% and McCormick pays $15.7B cash; no combined figures. Alone it fails 20c (2.5c).
+- Method: unlevered owner earnings ~$1.03B (alone), EV/OE 17.2x, growth 4%, exit 15x, MOS 40%.
+- Review on: deal close (mid-2027).
+- Plain-English doc: TODO (Doc limit).
