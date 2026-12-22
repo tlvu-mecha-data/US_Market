@@ -6564,3 +6564,7 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
 - Price $60.42 (Webull 2026-12-22). Owner earnings ~$12.5M; EV ~$0.22B (~17x); no debt. Expected ~3%/yr.
 - Main risk: losing agency orders to Motorola Solutions.
 - Write-up: industries/tech_hardware/BKTI/.
+
+## 2026-12-22 — GFS — Watch $16.43 vs $39.38; 20c n/a (window starts in loss)
+- Biggest risk: flat revenue, China, controlling owner
+- Write-up: see the company folder (Duet tech lane).

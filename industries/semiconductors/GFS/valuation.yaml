@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GFS"
+name: "GlobalFoundries Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 (USD) and Q3 2026 balance sheet; Nasdaq close 2026-12-21"
+notes: "Revenue ($m) 2021-25: 6,585, 8,108, 7,392, 6,750, 6,791; net income -250, 1,448, 1,020, -265 (incl. $942m unusual charges), 885. TTM EPS $0.35. 2025: operating cash 1,731, capex 722, D&A 1,314, debt repaid 840. Sep 2026: cash and short investments 2,255, long-term investments 1,223, debt 1,716 incl leases, equity 11,986; 557m shares, only ~157m publicly floated (Mubadala holds the rest). 52-week range $33.95-91.91."
+
+market:
+  price: 39.38
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 557
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 155
+  long_term_debt: 1037
+  lease_liabilities: 524
+  cash: 997
+  short_term_investments: 1258
+  operating_cash_needed: 500
+  minority_interest: 57
+  non_operating_assets: 1223
+
+history:
+  - {year: 2021, revenue: 6585, net_income: -250, dividends: 0, buybacks_net: -1444, equity_end: 8000, d_and_a: 1619, capex: 1766, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 8108, net_income: 1448, dividends: 0, buybacks_net: -168, equity_end: 10004, d_and_a: 1623, capex: 3059, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7392, net_income: 1020, dividends: 0, buybacks_net: -42, equity_end: 11133, d_and_a: 1451, capex: 1804, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6750, net_income: -265, dividends: 0, buybacks_net: 177, equity_end: 10798, d_and_a: 1568, capex: 625, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6791, net_income: 885, dividends: 0, buybacks_net: 5, equity_end: 11909, d_and_a: 1314, capex: 722, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 850
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

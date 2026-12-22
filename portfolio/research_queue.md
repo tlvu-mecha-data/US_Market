@@ -624,7 +624,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T84 | ~~UMC~~ | semiconductors | see industry | Duet | done | Mature-node foundry; net cash, high payout; profit halved since 2022 | 2026-12-22 |
 | T85 | ~~NBIS~~ | software | see industry | Duet | done | AI cloud, too young and capital hungry to value | 2026-12-22 |
 | T86 | ~~BIDU~~ | internet_platforms | see industry | Duet | done | China search + AI cloud; huge cash pile; ads shrinking | 2026-12-22 |
-| T87 | GFS | semiconductors | see industry | Duet | in progress | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; GlobalFoundries Inc. (tech lane claims it) | 2026-12-22 |
+| T87 | ~~GFS~~ | semiconductors | see industry | Duet | done | Mature-node foundry, Mubadala controlled; revenue flat | 2026-12-22 |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
