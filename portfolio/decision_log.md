@@ -5082,3 +5082,7 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Price $10.04 (2026-12-19). Reason: leverage: $5.5B debt vs ~$3.0B market value while TTM EPS fell to $0.25; mid-cycle value
   ~$8.90, 20%-a-year price below zero.
 - Look again: debt well below 3x normal operating profit and earnings recovering.
+## 2026-12-22 — FRSH (Freshworks) — Watch, buy price $5.78 (Duet)
+- Price $10.92 (Webull 2026-12-22). Owner earnings ~$70M unlevered after stock pay [Inference]; EV ~$2.4B = ~34x. Growth 12%/7%, exit 18x, MOS 30%: intrinsic $8.26, ~2%/yr expected. Webull P/E ~15 is a 2025 tax-asset release.
+- Main risk: profit only just positive and swinging; AI could cut paid help-desk seats.
+- Write-up: `industries/software/FRSH/`.

@@ -860,8 +860,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M46 | ~~TDC~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $11.06 vs $31.96 (~-7%/yr) | 2026-12-22 |
 | M47 | ~~IPGP~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy $29.60 vs $66.39 (~-3%/yr) | 2026-12-22 |
 | M48 | ~~NTCT~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy $21.24 vs $38.79 (~0.5%/yr) | 2026-12-22 |
-| M49 | FRSH | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Freshworks Inc., $2.8B | 2026-12-22 |
-| M50 | SPSC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; SPS COMMERCE INC, $2.7B | 2026-12-22 |
+| M49 | ~~FRSH~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $5.78 vs $10.92 (~2%/yr) | 2026-12-22 |
+| M50 | SPSC | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; SPS COMMERCE INC, $2.7B | 2026-12-22 |
 | M51 | POWI | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; POWER INTEGRATIONS INC, $2.6B | 2026-12-22 |
 | M52 | BELFA | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BEL FUSE INC /NJ, $2.5B | 2026-12-22 |
 | M53 | DGII | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; DIGI INTERNATIONAL INC, $2.4B | 2026-12-22 |
