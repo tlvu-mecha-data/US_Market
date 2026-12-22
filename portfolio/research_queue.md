@@ -2525,6 +2525,6 @@ Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (We
 | 86-2 | ~~MAC~~ | real_estate | neutral | Duet | done | Deep dive done Duet 2026-12-22: Rejected (losses FY2022-25, $5.2B debt, malls a headwind; no price returns 20%/yr) | 2026-12-22 |
 | 86-3 | ~~OUT~~ | real_estate | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $8.16 vs $33.99 (~1%/yr). Risk: flat sales, $2.5B debt, ad recessions | 2026-12-22 |
 | 86-4 | ~~ACT~~ | insurance | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $27.98 vs $41.77 (~10%/yr). Risk: housing slump claims, Genworth control | 2026-12-22 |
-| 86-5 | MAIN | asset_managers_brokers | neutral | Duet | in progress | No write-up yet: Main Street Capital (internally managed BDC), $5.5B | 2026-12-22 |
-| 86-6 | BXSL | asset_managers_brokers | neutral | Duet | open | No write-up yet: Blackstone Secured Lending (BDC), $5.2B | 2026-12-22 |
+| 86-5 | ~~MAIN~~ | asset_managers_brokers | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $30.46 vs $58.81 (~3%/yr). Risk: small-borrower defaults, premium to NAV | 2026-12-22 |
+| 86-6 | BXSL | asset_managers_brokers | neutral | Duet | in progress | No write-up yet: Blackstone Secured Lending (BDC), $5.2B | 2026-12-22 |
 | 86-7 | OBDC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Blue Owl Capital Corp (BDC), $5.2B | 2026-12-22 |

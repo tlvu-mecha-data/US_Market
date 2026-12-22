@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: MAIN
+name: Main Street Capital Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2021-25 financial indicators, Dec 22 snapshot (NAV $34.22 a share at Sep 2026)
+notes: 'Lean deep dive 2026-12-22 (Duet fifth group). Internally managed business development company (BDC): lends to and takes equity stakes in small and mid-sized US private companies. Net asset value
+  per share $25.30 (FY2021) to $33.33 (FY2025), $34.22 at Sep 2026; EPS (includes gains on investments) $4.80, $3.24, $5.23, $5.85, $5.52 [Fact, Webull]. Normalised earnings set at ~$4.10 a share (12% on
+  NAV) because gains are lumpy [Inference]; internal management keeps costs low [Reference].'
+market:
+  price: 58.81
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 90.2
+history:
+- year: 2021
+  net_income: 4.8
+  dividends: null
+  buybacks_net: 0
+  equity_end: 25.3
+- year: 2022
+  net_income: 3.24
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.87
+- year: 2023
+  net_income: 5.23
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.2
+- year: 2024
+  net_income: 5.85
+  dividends: null
+  buybacks_net: 0
+  equity_end: 31.65
+- year: 2025
+  net_income: 5.52
+  dividends: null
+  buybacks_net: 0
+  equity_end: 33.33
+financial:
+  bvps: 34.22
+  sustainable_roe: 0.12
+  retention: 0.3
+  eps_normalized: 4.1
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

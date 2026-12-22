@@ -10849,3 +10849,9 @@ W (Wayfair Inc.). Too hard: operating losses every year 2022-2025 and equity bel
 - Held after check: Telkom Indonesia (interest already added back with debt subtracted), Gartner (net debt; interest is a cost).
 ## 2026-12-22 — PENN — Too hard (Duet, mid/small consumer)
 PENN (PENN Entertainment, Inc.). Too hard: losses 2023-2025, $786M of write-downs in 2025 from the online betting push, heavy lease and debt load. Not valued. Source: Webull. Details: industries/restaurants_leisure/PENN/.
+## 2026-12-22 — MAIN (Main Street Capital Corporation) — Watch at $30.46 (Duet)
+
+- Decision: Watch. Buy price $30.46. Price $58.81; ~~3.4%/yr expected.
+- Why: Low-cost BDC at 1.7x NAV
+- Method: P/B tied to sustainable ROE (financial)
+- Review on: next annual results (early 2027).
