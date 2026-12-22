@@ -12,7 +12,7 @@
 | ROE on start-of-year equity | 17, 33, 9, 1, 5% (FY2021–FY2025); TTM a loss |
 | $ earned per $1 retained | **Fails.** Tool 2020–25: −4c; per share FY2018→FY2025 normal EPS ~$1.5 → ~$1.7–2.2 on ~$15 kept ≈ 1–5c. [Inference] |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/TODO
+> Plain-English Claude Doc: https://claude.ai/artifact/WgtosuAmzSiYKsyQa9qrmT
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. **Numbers:** Webull annual and quarterly statements; Q3 2026 call facts from

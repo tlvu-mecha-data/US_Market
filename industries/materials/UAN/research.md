@@ -12,7 +12,7 @@
 | ROE on start-of-year equity | 24, 84, 42, 20, 34% (FY2021–FY2025) on a small, shrinking equity base |
 | $ earned per $1 retained | **Not applicable**: it distributes all available cash (distributions exceeded profit in 2021 and 2023–25), so nothing is kept. |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/TODO
+> Plain-English Claude Doc: https://claude.ai/artifact/1vw4RNmhd1y4XEprDZmG3W
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. **Numbers:** Webull annual statements and Q3 2026 balance sheet; Q3 2026 call

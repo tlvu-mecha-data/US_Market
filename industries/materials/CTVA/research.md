@@ -12,7 +12,7 @@
 | ROE on start-of-year equity | Crop-protection proxy ~1–5% (FY2023–FY2025, GAAP after restructuring and legacy charges) [Inference] |
 | $ earned per $1 retained | **Not measurable** (new company; history is a carve-out proxy; the old company returned more than it earned) |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/TODO
+> Plain-English Claude Doc: https://claude.ai/artifact/98EUiaFucBs8vLXLD1d94a
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. **Numbers:** combined Corteva (Webull) minus the Vylor seed carve-out (Webull);

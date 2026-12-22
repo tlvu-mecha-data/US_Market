@@ -12,7 +12,7 @@
 | ROE on start-of-year equity | 10, 50, 5, −4, 5% (FY2021–FY2025) |
 | $ earned per $1 retained | **Fails.** Losses 2018–20 and 2024; the 2021 preferred exchange roughly doubled the share count; normal EPS (~$0.55) is below what shareholders' capital earned a decade ago. [Fact: Webull; Inference] |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/TODO
+> Plain-English Claude Doc: https://claude.ai/artifact/3GnAhTLuwGZzK2YCENCWs1
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. **Numbers:** Webull annual statements and Q3 2026 balance sheet; Q3 2026 call

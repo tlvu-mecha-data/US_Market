@@ -12,7 +12,7 @@
 | ROE on start-of-year equity | ~4% average over 2021–25 after removing tax-allowance swings; losses in 2020, 2023 and 2024 |
 | $ earned per $1 retained | **Fails.** Normal profit (~$11–15M) is about where it was in 2018–19, despite ~$300M of capex since. [Fact: Webull; Inference] |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/TODO
+> Plain-English Claude Doc: https://claude.ai/artifact/2tzLpH2owHWjJUpz9bUnYc
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. **Numbers:** Webull annual statements and Q3 2026 balance sheet; Q3 2026 call

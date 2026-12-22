@@ -2407,7 +2407,7 @@ Format:
   strong; asset review; 0.62x book is not a margin of safety.
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (AROs, Ma'aden stake value).
 - Review on: FY2026 results (Feb 2027), the asset review, or a price near $8.
-- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Plain-English doc: https://claude.ai/artifact/WgtosuAmzSiYKsyQa9qrmT
 
 ## 2026-12-21 — KFY (Korn Ferry) — Watch at $36.08 (Duet)
 
@@ -2434,7 +2434,7 @@ Format:
   2025), 20c test fails, and the Dead Sea concession ends in 2030 [Reference]; Israeli security risk.
 - Numbers: Webull, 2026 quarters via Benzinga; 20-F TODO (segments, concession terms).
 - Review on: FY2026 results (Feb 2027), concession news, or a price near $2.35.
-- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Plain-English doc: https://claude.ai/artifact/3aq1fn9p6b4fH6BBdt7kYh
 
 ## 2026-12-21 — ALLY (Ally Financial): Watch, buy price $32.29 (Duet)
 
@@ -2476,7 +2476,7 @@ Format:
   20c not measurable.
 - Numbers: combined Webull less Vylor carve-out; Q3 2026 10-Q; post-spin debt split inferred (TODO FY2026 10-K).
 - Review on: FY2026 10-K (post-spin debt, legacy reserves), the states' suit, or a price near $4.80.
-- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Plain-English doc: https://claude.ai/artifact/98EUiaFucBs8vLXLD1d94a
 ## 2026-12-21 — GRBK — Watch, buy $36.48 (Duet)
 - Price $47.52 (Webull close), 7.6x TTM EPS, 1.0x book. Intrinsic $75; 20%-a-year price $36.48; ~14%/yr on normal OE $250M (12.5% margin), ~5% if $180M.
 - Highest margins of the group (GM 28%), net debt to capital ~10%, but 80% of lots owned and margins falling; 20-cent test borderline (13-18c). Research: `industries/homebuilders/GRBK/`.
@@ -2508,7 +2508,7 @@ Format:
   Hawthorne cannabis detour left ~$2.0B debt and negative equity; the $2.64 dividend took borrowing in weak years; 20c fails.
 - Numbers: Webull, Q4 FY2026 call via Benzinga; 10-K TODO (leases, covenants, customer concentration).
 - Review on: spring-season results (Q2 FY2027), leverage below 3x, or a price near $20.
-- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Plain-English doc: https://claude.ai/artifact/8cDBuPQ7WpzsMc6nzxFx9a
 ## 2026-12-21 — CVCO — Watch, buy $322 (Duet)
 - Price $650.08 (Webull close), 27.5x earnings. Intrinsic $477; 20%-a-year price $322 (MOS 25%); ~1.3%/yr expected on normal OE $200M growing 6%.
 - Factory-built homes, net cash, sales +18% (acquisition); 20-cent test borderline (18-20c). Great business, price too high. Research: `industries/homebuilders/CVCO/`.
@@ -2534,7 +2534,7 @@ Format:
   two-plant outage risk (Q3 2026 loss in a turnaround); controlled by CVR Energy (Icahn); K-1. 20c not applicable.
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO (pet coke terms, debt maturities).
 - Review on: FY2026 results (Feb 2027), or a price near $52-67.
-- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Plain-English doc: https://claude.ai/artifact/1vw4RNmhd1y4XEprDZmG3W
 
 ## 2026-12-21 — FOR — Watch, buy $14.77 (Duet)
 - Price $19.08 (Webull close), 0.51x book, 6.9x earnings. Intrinsic $37; 20%-a-year price $14.77 (MOS 40%); ~14%/yr on normal OE $150M, ~8% if $120M.
@@ -2560,7 +2560,7 @@ Format:
   2021 dilution; 20c fails.
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO.
 - Review on: FY2026 results (Feb 2027), the CCS permit, or a price near $6.40.
-- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Plain-English doc: https://claude.ai/artifact/3GnAhTLuwGZzK2YCENCWs1
 
 ## 2026-12-21 — ENVA (Enova): Watch, buy price $118.28 (Duet)
 
@@ -2577,7 +2577,7 @@ Format:
   high-cost potash with thin or negative profits most years (tax-allowance swings in 2021 and 2024); 20c fails.
 - Numbers: Webull, Q3 2026 call via Benzinga; 10-K TODO.
 - Review on: FY2026 results (~Mar 2027), the SOP project, or a price near $19.50.
-- Plain-English doc: to follow (daily document limit reached 2026-12-21).
+- Plain-English doc: https://claude.ai/artifact/2tzLpH2owHWjJUpz9bUnYc
 - Farm inputs list (77a-77j) finished: all ten Watch, none near the buy price; closest CF (~11%/yr) and UAN (~10%/yr).
 
 ## 2026-12-21 — PRDO (Perdoceo Education) — Too hard (Duet)

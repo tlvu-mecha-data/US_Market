@@ -12,7 +12,7 @@
 | ROE on start-of-year equity | n/m (equity negative since FY2023) |
 | $ earned per $1 retained | **Fails.** FY2020–FY2026 it paid out ~$18 a share in dividends against ~$4.7 of EPS, funding the gap with debt; profit per share fell from ~$7.8 (FY2019) to ~$3.3 GAAP / $4.48 adjusted (FY2026) after the Hawthorne cannabis losses. [Fact: Webull; Inference] |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/TODO
+> Plain-English Claude Doc: https://claude.ai/artifact/8cDBuPQ7WpzsMc6nzxFx9a
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. **Numbers:** Webull annual statements (Sep fiscal year) and FY2026 balance

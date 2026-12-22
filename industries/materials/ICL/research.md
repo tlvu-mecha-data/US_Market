@@ -12,7 +12,7 @@
 | ROE on start-of-year equity | 20, 48, 12, 7, 4% (FY2021–FY2025); tool average 18.1% |
 | $ earned per $1 retained | **Fails.** Tool 2020–25: 12.5c (and that window starts in the 2020 trough); per share FY2018→FY2025 profit fell (2019 $0.37 → 2025 $0.18). |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/TODO
+> Plain-English Claude Doc: https://claude.ai/artifact/3aq1fn9p6b4fH6BBdt7kYh
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-21), lean pass. **Numbers:** Webull annual statements and Q3 2026 balance sheet; 2026 quarterly
