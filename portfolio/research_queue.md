@@ -652,8 +652,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-030 | ~~PAA~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.01 (price $24.01, ~4.7%/yr) | 2026-12-22 |
 | IMS-031 | ~~WES~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.36 (price $41.90, ~7.9%/yr) | 2026-12-22 |
 | IMS-032 | ~~LOAR~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $26.68 (price $80.80, ~-1.4%/yr) | 2026-12-22 |
-| IMS-033 | CMC | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: COMMERCIAL METALS Co, public float $8.1B | 2026-12-22 |
-| IMS-034 | UGI | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: UGI CORP /PA/, public float $7.8B | 2026-12-22 |
+| IMS-033 | ~~CMC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $22.70 (price $58.21, ~5.2%/yr mid-cycle) | 2026-12-22 |
+| IMS-034 | UGI | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: UGI CORP /PA/, public float $7.8B | 2026-12-22 |
 | IMS-035 | TTEK | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: TETRA TECH INC, public float $7.7B | 2026-12-22 |
 | IMS-036 | DINO | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: HF Sinclair Corp, public float $7.7B | 2026-12-22 |
 | IMS-037 | SPXC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: SPX Technologies, Inc., public float $7.6B | 2026-12-22 |

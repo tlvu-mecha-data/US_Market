@@ -4318,3 +4318,10 @@ Format:
 ## 2026-12-22 — FRPT (Freshpet) — Watch, buy price $30.38 (Duet)
 - Price $62.40 (close 2026-12-21). Unlevered owner earnings ~$130m [Inference], EV/OE ~24x. Intrinsic ~$57.63. Expected ~4.5%/yr. High risk, 35% MOS.
 - Main risk: short profit record and slowing growth for a premium pet food after heavy plant spending.
+## 2026-12-22 — CMC (Commercial Metals) — Watch at $22.70 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $22.70 (20%-a-year price; intrinsic $54.67 mid-cycle). Price $58.21 (2026-12-19); ~5.2%/yr expected.
+- Why: rebar mini-mills plus new precast concrete; deeply cyclical (margin 2.6%-14.5%), 20c fails (12c), debt up to $3.4B for the
+  ~$2.5B precast deals.
+- Method: mid-cycle EV/owner earnings ~$650M; EV $9.1B = 14.1x; growth 3%, exit 11x, MOS 40%. Webull FY2017-26.
+- Review on: Q1 FY2027 results (early Jan 2027).

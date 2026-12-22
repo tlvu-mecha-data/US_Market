@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends Aug 31.
+# OE basis: [Inference] cyclical, so mid-cycle: operating margin FY2017-26 averaged ~8% (2.6% to 14.5%; FY2025 adjusted for the
+# $367M write-down). Revenue ~$9.9B after the 2026 precast concrete purchases x 8.5% = ~840 x (1-0.23) = ~650; deal amortisation
+# and stock pay roughly offset. Capex (580) is above depreciation (396) while new micro mills are built; maintenance set to D&A.
+ticker: CMC
+name: Commercial Metals Company
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2017-2026 (August years), Aug 31 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Recycles scrap into rebar and merchant bar in electric-arc mills in
+  the US and Poland; in FY2026 bought Foley Products and Concrete Pipe & Precast for ~$2.5B with new debt [Reference; Fact for
+  the ~$1.95B debt raised]. Aug 31, 2026 debt 3,381, cash 776.
+market:
+  price: 58.21
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 111
+balance_sheet:
+  short_term_debt: 67
+  long_term_debt: 3314
+  lease_liabilities: 0
+  cash: 776
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 5829, net_income: 198, dividends: 57, buybacks_net: 0, equity_end: 1640, d_and_a: 150, capex: 150, sbc: 0}
+- {year: 2020, revenue: 5476, net_income: 280, dividends: 57, buybacks_net: 3, equity_end: 1905, d_and_a: 166, capex: 188, sbc: 0}
+- {year: 2021, revenue: 6730, net_income: 413, dividends: 58, buybacks_net: 3, equity_end: 2321, d_and_a: 168, capex: 184, sbc: 0}
+- {year: 2022, revenue: 8913, net_income: 1217, dividends: 68, buybacks_net: 171, equity_end: 3423, d_and_a: 175, capex: 450, sbc: 0}
+- {year: 2023, revenue: 8800, net_income: 860, dividends: 75, buybacks_net: 114, equity_end: 4195, d_and_a: 219, capex: 607, sbc: 0}
+- {year: 2024, revenue: 7926, net_income: 485, dividends: 79, buybacks_net: 191, equity_end: 4415, d_and_a: 280, capex: 324, sbc: 0}
+- {year: 2025, revenue: 7798, net_income: 85, dividends: 81, buybacks_net: 208, equity_end: 4302, d_and_a: 286, capex: 403, sbc: 0}
+- {year: 2026, revenue: 9394, net_income: 656, dividends: 84, buybacks_net: 106, equity_end: 4697, d_and_a: 396, capex: 580, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 650
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
