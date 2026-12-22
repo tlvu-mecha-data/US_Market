@@ -3275,3 +3275,7 @@ Format:
 - Why: #2 custodian + SPDR ETFs, sticky clients; but ROE ~10% for a decade, retained test 7-8c (fails), fee pressure.
 - Method: P/B-ROE on common book ~$94.50, normal ROE 12%, EPS $11.50 growing 6%, exit 1.4x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — APP — Watch, buy price $400.35
+- Biggest risk: Ad platform rules, data-practice questions, growth must stay high
+- Write-up: see the company folder (Duet tech lane).
