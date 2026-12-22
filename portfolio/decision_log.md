@@ -11685,3 +11685,6 @@ Callaway Golf. Q3 2026 release shows net cash ($433.5M cash, $76M debt) and a $1
 
 ## 2026-12-22 — AX (Axos Financial) — filing check: Watch, buy $64.63 unchanged (Duet)
 - Q1 FY2027 10-Q and call: EPS $2.25 (+16%), NIM 4.64%; two business-loan charge-offs (1.09% annualized), reserve down to $304m from $347m; Capital One IRA deposits ($1.8bn) added. Price $79.13 (Webull close 2026-12-22). Write-up: industries/banks/AX/.
+
+## 2026-12-22 — OPLN — second look, Too hard to Watch at $13.07 (Duet)
+OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed debt ($2.06B, matched by $2.76B of receivables); preferred stock retired. Owner earnings ~$195M (FY2026 net income guidance ~$173M plus after-tax corporate interest). Intrinsic $21.79, buy price $13.07, price $36.51 (~25x). Details: industries/autos/OPLN/.
