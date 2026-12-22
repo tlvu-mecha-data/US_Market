@@ -1592,67 +1592,67 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M-note10 | — | — | — | Duet | note | Added 2026-12-22 21:10 UTC (coordinator: foreign US-listed real estate and REITs of any size with no verdict, then US communication services under $2B). Checked every foreign filer in data/company_industries.csv with a real estate SEC code or name. Already done: BEKE, IRS, CRESY, LPA, BN (too hard 2026-12-21; BNH/BNJ are its notes), BAM. Left out: BPYPM-BPYPP (preferred units of Brookfield Property Partners), VMET (mineral royalties), LRE (not on Webull). No other lane owns these rows. | 2026-12-22 |
 | M360 | ~~GLIBA~~ | telecom_cable | see industry | Duet | done | Watch, buy $5.37 vs $23.65 (~-4%/yr) | 2026-12-22 |
 | M361 | ~~NMAX~~ | media_entertainment | see industry | Duet | done | Watch, buy $1.44 vs $6.80 (~-22%/yr) | 2026-12-22 |
-| M362 | XMAX | internet_platforms | see industry | Duet | in progress | US communication services under $2B with no verdict yet, profitable on Webull TTM; XMax Inc., $0.40B | 2026-12-22 |
-| M363 | KVHI | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; KVH INDUSTRIES INC \DE\, $0.15B | 2026-12-22 |
-| M364 | PXLW | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; PIXELWORKS, INC, $0.04B | 2026-12-22 |
-| M365 | SWAG | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; Stran & Company, Inc., $0.03B | 2026-12-22 |
-| M366 | TOON | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, profitable on Webull TTM; Kartoon Studios, Inc., $0.03B | 2026-12-22 |
-| M367 | WBTN | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; WEBTOON Entertainment Inc., $1.24B | 2026-12-22 |
-| M368 | PUBM | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; PubMatic, Inc., $1.12B | 2026-12-22 |
-| M369 | NXDR | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Nextdoor Holdings, Inc., $1.08B | 2026-12-22 |
-| M370 | ANGX | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Angel Studios, Inc., $1.04B | 2026-12-22 |
-| M371 | BMBL | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Bumble Inc., $0.93B | 2026-12-22 |
-| M372 | PLTK | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Playtika Holding Corp., $0.76B | 2026-12-22 |
-| M373 | DJT | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Trump Media & Technology Group Corp., $0.69B | 2026-12-22 |
-| M374 | FUBO | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; FuboTV Inc., $0.62B | 2026-12-22 |
-| M375 | SHEN | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; SHENANDOAH TELECOMMUNICATIONS CO/VA/, $0.59B | 2026-12-22 |
-| M376 | GRPN | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Groupon, Inc., $0.53B | 2026-12-22 |
-| M377 | STRZ | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; STARZ ENTERTAINMENT CORP /CN/, $0.42B | 2026-12-22 |
-| M378 | SSP | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; E.W. SCRIPPS Co, $0.39B | 2026-12-22 |
-| M379 | CCOI | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; COGENT COMMUNICATIONS HOLDINGS, INC., $0.21B | 2026-12-22 |
-| M380 | LEE | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; LEE ENTERPRISES, Inc, $0.16B | 2026-12-22 |
-| M381 | NCMI | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; National CineMedia, Inc., $0.16B | 2026-12-22 |
-| M382 | BLND | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Blend Labs, Inc., $0.15B | 2026-12-22 |
-| M383 | OPTU | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Optimum Communications, Inc., $0.15B | 2026-12-22 |
-| M384 | TTGT | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; TechTarget, Inc., $0.12B | 2026-12-22 |
-| M385 | FLNT | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Fluent, Inc., $0.11B | 2026-12-22 |
-| M386 | SIDU | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Sidus Space Inc., $0.10B | 2026-12-22 |
-| M387 | HCAT | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Health Catalyst, Inc., $0.10B | 2026-12-22 |
-| M388 | DSC | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; DSC Holdings Ltd., $0.07B | 2026-12-22 |
-| M389 | PODC | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; PodcastOne, Inc., $0.07B | 2026-12-22 |
-| M390 | BZFD | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; BuzzFeed, Inc., $0.07B | 2026-12-22 |
-| M391 | IHRT | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; iHeartMedia, Inc., $0.06B | 2026-12-22 |
-| M392 | TZOO | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; TRAVELZOO, $0.06B | 2026-12-22 |
-| M393 | MDIA | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Mediaco Holding Inc., $0.05B | 2026-12-22 |
-| M394 | CNVS | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Cineverse Corp., $0.05B | 2026-12-22 |
-| M395 | IZEA | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; IZEA Worldwide, Inc., $0.04B | 2026-12-22 |
-| M396 | RDI | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; READING INTERNATIONAL INC, $0.04B | 2026-12-22 |
-| M397 | SGA | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; SAGA COMMUNICATIONS INC, $0.04B | 2026-12-22 |
-| M398 | GAIA | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; GAIA, INC, $0.03B | 2026-12-22 |
-| M399 | THRY | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Thryv Holdings, Inc., $0.02B | 2026-12-22 |
-| M400 | TSQ | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Townsquare Media, Inc., $0.02B | 2026-12-22 |
-| M401 | GOAI | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Eva Live Inc, $0.02B | 2026-12-22 |
-| M402 | ELWT | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Elauwit Connection, Inc., $0.02B | 2026-12-22 |
-| M403 | IPM | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; INTELLIGENT PROTECTION MANAGEMENT CORP., $0.02B | 2026-12-22 |
-| M404 | CABO | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Cable One, Inc., $0.02B | 2026-12-22 |
-| M405 | BBGI | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; BEASLEY BROADCAST GROUP INC, $0.02B | 2026-12-22 |
-| M406 | NXPL | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; NextPlat Corp, $0.02B | 2026-12-22 |
-| M407 | PAAI | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Paradium.AI, Inc., $0.02B | 2026-12-22 |
-| M408 | TEAD | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Teads Holding Co., $0.01B | 2026-12-22 |
-| M409 | FABC | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Fabric.AI, Inc., $0.01B | 2026-12-22 |
-| M410 | UONE | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; URBAN ONE, INC., $0.01B | 2026-12-22 |
-| M411 | IQST | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; iQSTEL Inc, $0.01B | 2026-12-22 |
-| M412 | GITS | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Global Interactive Technologies, Inc., $0.01B | 2026-12-22 |
-| M413 | CDLX | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Cardlytics, Inc., $0.01B | 2026-12-22 |
-| M414 | SURG | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; SurgePays, Inc., $0.01B | 2026-12-22 |
-| M415 | YYAI | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; AIRWA INC., $0.00B | 2026-12-22 |
-| M416 | TWAV | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; TaoWeave, Inc., $0.00B | 2026-12-22 |
-| M417 | INUV | media_entertainment | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Inuvo, Inc., $0.00B | 2026-12-22 |
-| M418 | MYSE | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Myseum.AI, Inc., $0.00B | 2026-12-22 |
-| M419 | CNET | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; ZW Data Action Technologies Inc., $0.00B | 2026-12-22 |
-| M420 | CSAI | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; CLOUDASTRUCTURE, INC., $0.00B | 2026-12-22 |
-| M421 | OBAI | telecom_cable | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Our Bond, Inc., $0.00B | 2026-12-22 |
-| M422 | IPDN | internet_platforms | see industry | Duet | open | US communication services under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Professional Diversity Network, Inc., $0.00B | 2026-12-22 |
+| M362 | ~~XMAX~~ | internet_platforms | see industry | Duet | done | Too hard: tiny revenue, rich price | 2026-12-22 |
+| M363 | ~~KVHI~~ | telecom_cable | see industry | Duet | done | Too hard: about break-even | 2026-12-22 |
+| M364 | ~~PXLW~~ | media_entertainment | see industry | Duet | done | Too hard: one-off profit, shrinking | 2026-12-22 |
+| M365 | ~~SWAG~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, thin profit | 2026-12-22 |
+| M366 | ~~TOON~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, one-off profit | 2026-12-22 |
+| M367 | ~~WBTN~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M368 | ~~PUBM~~ | internet_platforms | see industry | Duet | done | Too hard: about break-even | 2026-12-22 |
+| M369 | ~~NXDR~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M370 | ~~ANGX~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M371 | ~~BMBL~~ | internet_platforms | see industry | Duet | done | Too hard: heavy losses | 2026-12-22 |
+| M372 | ~~PLTK~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making, heavy debt | 2026-12-22 |
+| M373 | ~~DJT~~ | media_entertainment | see industry | Duet | done | Too hard: heavy losses | 2026-12-22 |
+| M374 | ~~FUBO~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M375 | ~~SHEN~~ | telecom_cable | see industry | Duet | done | Too hard: loss-making, heavy fiber spending | 2026-12-22 |
+| M376 | ~~GRPN~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making, negative equity | 2026-12-22 |
+| M377 | ~~STRZ~~ | media_entertainment | see industry | Duet | done | Too hard: heavy losses | 2026-12-22 |
+| M378 | ~~SSP~~ | media_entertainment | see industry | Duet | done | Too hard: heavy losses and debt | 2026-12-22 |
+| M379 | ~~CCOI~~ | telecom_cable | see industry | Duet | done | Too hard: heavy losses, negative equity | 2026-12-22 |
+| M380 | ~~LEE~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making, negative equity | 2026-12-22 |
+| M381 | ~~NCMI~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M382 | ~~BLND~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M383 | ~~OPTU~~ | telecom_cable | see industry | Duet | done | Too hard: huge losses and debt | 2026-12-22 |
+| M384 | ~~TTGT~~ | telecom_cable | see industry | Duet | done | Too hard: heavy losses | 2026-12-22 |
+| M385 | ~~FLNT~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M386 | ~~SIDU~~ | telecom_cable | see industry | Duet | done | Too hard: loss-making, early stage | 2026-12-22 |
+| M387 | ~~HCAT~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M388 | ~~DSC~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M389 | ~~PODC~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M390 | ~~BZFD~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M391 | ~~IHRT~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M392 | ~~TZOO~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M393 | ~~MDIA~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M394 | ~~CNVS~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M395 | ~~IZEA~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M396 | ~~RDI~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M397 | ~~SGA~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M398 | ~~GAIA~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M399 | ~~THRY~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M400 | ~~TSQ~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M401 | ~~GOAI~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M402 | ~~ELWT~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M403 | ~~IPM~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M404 | ~~CABO~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M405 | ~~BBGI~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M406 | ~~NXPL~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M407 | ~~PAAI~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M408 | ~~TEAD~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M409 | ~~FABC~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M410 | ~~UONE~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M411 | ~~IQST~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M412 | ~~GITS~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M413 | ~~CDLX~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M414 | ~~SURG~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M415 | ~~YYAI~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M416 | ~~TWAV~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M417 | ~~INUV~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M418 | ~~MYSE~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M419 | ~~CNET~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M420 | ~~CSAI~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M421 | ~~OBAI~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
+| M422 | ~~IPDN~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
 | M-note11 | — | — | — | Duet | note | Added 2026-12-22 21:40 UTC (coordinator: US communication services under $2B with no verdict: media, publishing, advertising, telecom, cable, entertainment). From media_entertainment, telecom_cable and internet_platforms in data/company_industries.csv, US filers only. Left out: over $2B (LILA $2.05B, RUM, AMC, CSQR, PPLI, LION, BSP, SPCX), SPACs (BIII, TRAD, WTG), CTGG (Qwest notes). No other lane owns these rows. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |

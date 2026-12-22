@@ -9940,3 +9940,247 @@ Checked against the FY2025 10-K and the company's Dec 31, 2025 balance sheet: mi
 - Write-up: industries/media_entertainment/NMAX/.
 ## 2026-12-22 — CHA — Watch, buy price $10.63 (Duet, foreign restaurant)
 CHA (Chagee, Chinese tea chain). Buy $10.63 vs $14.17, expected ~11%/yr. Owner earnings ~$215M, EV ~$1.85B after ~$0.8B net cash (9.5x); special dividend ~$1.95 paid Dec 2026, 50%+ payout policy 2027-29; China same-store GMV +2.1%; new CEO Nov 30 2026. Source: Webull; Q3 2026 release. Details: industries/restaurants_leisure/CHA/.
+
+## 2026-12-22 — XMAX — Too hard (Duet)
+- XMAX: Too hard. Tiny revenue, rich price.
+- Revisit: after two years of profit at real scale.
+
+## 2026-12-22 — KVHI — Too hard (Duet)
+- KVHI: Too hard. About break-even.
+- Revisit: after a year of real operating profit.
+
+## 2026-12-22 — SWAG — Too hard (Duet)
+- SWAG: Too hard. Micro cap, thin profit.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — TOON — Too hard (Duet)
+- TOON: Too hard. Micro cap, one-off profit.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — PXLW — Too hard (Duet)
+- PXLW: Too hard. One-off profit, shrinking.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — WBTN — Too hard (Duet)
+- WBTN: Too hard. Loss-making.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — PUBM — Too hard (Duet)
+- PUBM: Too hard. About break-even.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — NXDR — Too hard (Duet)
+- NXDR: Too hard. Loss-making.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — ANGX — Too hard (Duet)
+- ANGX: Too hard. Loss-making.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — BMBL — Too hard (Duet)
+- BMBL: Too hard. Heavy losses.
+- Revisit: after a year of GAAP profit and stable paying users.
+
+## 2026-12-22 — PLTK — Too hard (Duet)
+- PLTK: Too hard. Loss-making, heavy debt.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — DJT — Too hard (Duet)
+- DJT: Too hard. Heavy losses.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — FUBO — Too hard (Duet)
+- FUBO: Too hard. Loss-making.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — SHEN — Too hard (Duet)
+- SHEN: Too hard. Loss-making, heavy fiber spending.
+- Revisit: when fiber spending falls and profit returns.
+
+## 2026-12-22 — GRPN — Too hard (Duet)
+- GRPN: Too hard. Loss-making, negative equity.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — STRZ — Too hard (Duet)
+- STRZ: Too hard. Heavy losses.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — SSP — Too hard (Duet)
+- SSP: Too hard. Heavy losses and debt.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — CCOI — Too hard (Duet)
+- CCOI: Too hard. Heavy losses, negative equity.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — LEE — Too hard (Duet)
+- LEE: Too hard. Loss-making, negative equity.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — NCMI — Too hard (Duet)
+- NCMI: Too hard. Loss-making.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — BLND — Too hard (Duet)
+- BLND: Too hard. Loss-making.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — OPTU — Too hard (Duet)
+- OPTU: Too hard. Huge losses and debt.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — TTGT — Too hard (Duet)
+- TTGT: Too hard. Heavy losses.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — FLNT — Too hard (Duet)
+- FLNT: Too hard. Loss-making.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — SIDU — Too hard (Duet)
+- SIDU: Too hard. Loss-making, early stage.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — HCAT — Too hard (Duet)
+- HCAT: Too hard. Loss-making.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — DSC — Too hard (Duet)
+- DSC: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — PODC — Too hard (Duet)
+- PODC: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — BZFD — Too hard (Duet)
+- BZFD: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — IHRT — Too hard (Duet)
+- IHRT: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — TZOO — Too hard (Duet)
+- TZOO: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — MDIA — Too hard (Duet)
+- MDIA: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — CNVS — Too hard (Duet)
+- CNVS: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — IZEA — Too hard (Duet)
+- IZEA: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — RDI — Too hard (Duet)
+- RDI: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — SGA — Too hard (Duet)
+- SGA: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — GAIA — Too hard (Duet)
+- GAIA: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — THRY — Too hard (Duet)
+- THRY: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — TSQ — Too hard (Duet)
+- TSQ: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — GOAI — Too hard (Duet)
+- GOAI: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — ELWT — Too hard (Duet)
+- ELWT: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — IPM — Too hard (Duet)
+- IPM: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — CABO — Too hard (Duet)
+- CABO: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — BBGI — Too hard (Duet)
+- BBGI: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — NXPL — Too hard (Duet)
+- NXPL: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — PAAI — Too hard (Duet)
+- PAAI: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — TEAD — Too hard (Duet)
+- TEAD: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — FABC — Too hard (Duet)
+- FABC: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — UONE — Too hard (Duet)
+- UONE: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — IQST — Too hard (Duet)
+- IQST: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — GITS — Too hard (Duet)
+- GITS: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — CDLX — Too hard (Duet)
+- CDLX: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — SURG — Too hard (Duet)
+- SURG: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — YYAI — Too hard (Duet)
+- YYAI: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — TWAV — Too hard (Duet)
+- TWAV: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — INUV — Too hard (Duet)
+- INUV: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — MYSE — Too hard (Duet)
+- MYSE: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — CNET — Too hard (Duet)
+- CNET: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — CSAI — Too hard (Duet)
+- CSAI: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — OBAI — Too hard (Duet)
+- OBAI: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — IPDN — Too hard (Duet)
+- IPDN: Too hard. Loss-making micro cap under $0.1B.
+- Revisit: no revisit planned.
