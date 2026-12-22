@@ -1716,7 +1716,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M458 | ~~ASAN~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M459 | ~~CERT~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M460 | ~~AMBA~~ | semiconductors | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
-| M461 | ~~CLVT~~ | it_services | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
+| M461 | ~~CLVT~~ | it_services | see industry | Duet | done | Too hard: loss-making on Webull TTM. Second look 2026-12-22: valued on cash flow (~$400M owner earnings vs ~$5.3B EV), but the $4.1B of debt is worth more than the business; stays Too hard. | 2026-12-22 |
 | M462 | ~~QUBT~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M463 | ~~ALKT~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M464 | ~~SOUN~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
