@@ -7695,3 +7695,5 @@ Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Decision: **Watch**, buy price $18.26 (20%/yr price; intrinsic $28.62, 35% MOS $18.60). Price $21.61 (Dec 21 close), ~13-14%/yr expected; ~18% above the buy price.
 - Why: debt-free furniture retailer with $120M cash, pays out nearly all profit (~6% dividend); profit at a trough (~$29M TTM vs ~$118M in 2021-22).
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — CXW — Too hard (unpredictable): detention demand set by federal policy, as for GEO; TTM profit distorted by a one-off
+- No deep dive (Duet mid/small cap lane).
