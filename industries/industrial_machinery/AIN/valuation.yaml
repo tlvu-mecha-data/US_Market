@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "AIN"
+name: "Albany International Corp."
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # paper-machine fabrics are a strong niche; aerospace composites had contract losses in 2025; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Two segments: Machine Clothing (fabrics and belts for paper, tissue and packaging machines) and Engineered Composites (3D-woven parts for jet engines, helicopters, defense). 2025 loss -$57M from charges in composites (gross margin fell from 33% to 21%). Bought back $186M of stock in 2025 (shares 31.3M -> 28.4M), partly with new debt (+$125M). TTM EPS $3.09."
+
+market:
+  price: 61.87
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 28.6
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 422
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 79
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 6
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 901, net_income: 99, dividends: 25, buybacks_net: 0, equity_end: , d_and_a: 73, capex: 42, sbc: , interest_expense: 27, other_adjustments: 6}
+  - {year: 2021, revenue: 929, net_income: 118, dividends: 26, buybacks_net: 23, equity_end: , d_and_a: 74, capex: 54, sbc: , interest_expense: 14, other_adjustments: -5}
+  - {year: 2022, revenue: 1035, net_income: 96, dividends: 26, buybacks_net: 85, equity_end: , d_and_a: 69, capex: 96, sbc: , interest_expense: 4, other_adjustments: 46}
+  - {year: 2023, revenue: 1148, net_income: 111, dividends: 31, buybacks_net: 0, equity_end: , d_and_a: 77, capex: 84, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2024, revenue: 1231, net_income: 88, dividends: 32, buybacks_net: 14, equity_end: , d_and_a: 89, capex: 81, sbc: , interest_expense: 12, other_adjustments: 13}
+  - {year: 2025, revenue: 1183, net_income: -57, dividends: 32, buybacks_net: 186, equity_end: , d_and_a: 88, capex: 72, sbc: , interest_expense: 26, other_adjustments: 14}
+
+assumptions:
+  normalized_owner_earnings: 128   # UNLEVERED. [Inference] normal net income ~$105M (2020-24 average $102M; 2025 hit by composites
+                                   # charges) + D&A ~$88M - capex ~$78M - stock pay ~$8M, + after-tax interest ~$18M ... minus ~$0.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 14                   # [Inference] niche industrial with a strong core
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

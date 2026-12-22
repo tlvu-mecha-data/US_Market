@@ -9114,3 +9114,5 @@ NGVT (Ingevity, activated carbon for petrol-car fuel vapor canisters, pine chemi
 - Decision: **Watch**, buy price $5.28 (intrinsic $10.35). Price $19.97 (Dec 21 close), ~-6% a year expected.
 - Why: kefir leader, passes the 20-cent test (49c), but margins fell in 2026, new debt for a plant expansion, ~33x owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — AIN — Watch, buy price $24.63 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+AIN (Albany International, paper-machine fabrics and aerospace composites). Buy $24.63 vs $61.87 (Dec 21 close), expected ~3.3%/yr. EV ~$2.1B on ~$128M unlevered owner earnings (~16x). Normal net income ~$105M, flat since 2020; 2025 loss -$57M from composites charges; fails the retained earnings test. Lean pass on Webull only. Medium risk, MOS 30%.
