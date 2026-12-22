@@ -1487,8 +1487,8 @@ Murphy's standing plan (keep studying every company not done yet). Foreign and U
 | 85-8 | ~~KSPI~~ | banks | neutral | Duet | done | Large Kazakh payments and banking platform, Nasdaq-listed. | 2026-12-22 |
 | 85-9 | ~~XP~~ | asset_managers_brokers | neutral | Duet | done | Largest Brazilian investment platform, US-listed. | 2026-12-22 |
 | 85-10 | ~~GGAL~~ | banks | neutral | Duet | done | Too hard: Argentina | 2026-12-22 |
-| 85-11 | AHR | real_estate | neutral | Duet | in progress | US-listed, no deep dive yet: American Healthcare REIT (senior housing, medical offices), $15.0B | 2026-12-22 |
-| 85-12 | CHYM | consumer_finance | neutral | Duet | open | US-listed, no deep dive yet: Chime Financial (app-based banking, IPO 2025), $12.6B | 2026-12-22 |
+| 85-11 | ~~AHR~~ | real_estate | neutral | Duet | done | Large healthcare REIT, listed 2024. | 2026-12-22 |
+| 85-12 | CHYM | consumer_finance | neutral | Duet | in progress | US-listed, no deep dive yet: Chime Financial (app-based banking, IPO 2025), $12.6B | 2026-12-22 |
 | 85-13 | CRCL | payments | neutral | Duet | open | US-listed, no deep dive yet: Circle Internet Group (USDC stablecoin, IPO 2025), $11.5B | 2026-12-22 |
 | 85-14 | LINE | real_estate | neutral | Duet | open | US-listed, no deep dive yet: Lineage (cold-storage REIT, IPO 2024), $6.7B | 2026-12-22 |
 | 85-15 | KLAR | consumer_finance | neutral | Duet | open | US-listed, no deep dive yet: Klarna (buy now, pay later, IPO 2025), $5.7B | 2026-12-22 |

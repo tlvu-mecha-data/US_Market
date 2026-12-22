@@ -7543,3 +7543,10 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — S — Too hard (ref buy $11.14)
 - Biggest risk: losses, dilution
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — AHR (American Healthcare REIT, Inc.) — Watch at $21.80 (Duet)
+
+- Decision: Watch. Buy price $21.80. Price $64.545; ~0.8/yr expected.
+- Why: ~47x owner earnings; ~1% a year.
+- Method: EV / owner earnings (REIT)
+- Review on: next annual results (early 2027).
