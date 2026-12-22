@@ -6548,3 +6548,7 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
   debt; ROE ~16%; retained test fails (11.5c) measured to deal-hit FY2026.
 - Method: EV/owner earnings ~$245M; EV ~$5.4B = ~22x; growth 8%, exit 18x, MOS 30%. Webull FY2021-26 and TTM.
 - Review on: Q3 FY2027 results (Jan-Feb 2027).
+
+## 2026-12-22 — ONON (On Holding): Watch at $25.90
+- Price $28.50 (Dec 21 close), ~10% above buy, ~17.5%/yr expected. Medium risk, MOS 30%. Passes 20-cent test (38.5c).
+- Owner earnings ~CHF420M (~$525M); growth 15% then 8%, exit 18x. Net cash. Duet consumer discretionary lane (row 91o).

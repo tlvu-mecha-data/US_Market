@@ -426,7 +426,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91l | ~~HTHT~~ | restaurants_leisure | see industry | Duet | done | Watch $32.43 (price $52.57) | 2026-12-22 |
 | 91m | ~~LI~~ | autos | see industry | Duet | done | Too hard (EV price war, losses) | 2026-12-22 |
 | 91n | ~~FLUT~~ | restaurants_leisure | see industry | Duet | done | Too hard (leverage, regulation) | 2026-12-22 |
-| 91o | ONON | apparel_luxury | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; On Holding (shoes), ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
+| 91o | ~~ONON~~ | apparel_luxury | see industry | Duet | done | Watch $25.90 (price $28.50) | 2026-12-22 |
 | 91p | STLA | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; Stellantis, ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | 91q | DKNG | restaurants_leisure | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; DraftKings, ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | 91r | XPEV | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; XPeng ADR, ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
