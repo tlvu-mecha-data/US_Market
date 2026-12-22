@@ -8962,3 +8962,5 @@ CNR (Core Natural Resources, coal; CONSOL + Arch merger Jan 2025). Buy $46.24 vs
 
 ## 2026-12-22 — NPK — Watch, buy price $72.53 (Duet)
 - Price $156.49 (Dec 19 close), ~1%/yr. No debt; defense growth but cash from operations negative 2024-25 on inventory; fails 20c. Details: `industries/industrial_machinery/NPK/`.
+## 2026-12-22 — USAC — Watch, buy price $3.37 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+USAC (USA Compression Partners, gas compressor rental, Energy Transfer is GP). Buy $3.37 vs $24.95 (Dec 21 close), expected ~3.5%/yr. EV ~$6.6B on ~$410M unlevered owner earnings (~16x); debt $3.0B against ~$0.26B equity; units +50% since 2020. Lean pass on Webull only. Medium risk, MOS 30%.

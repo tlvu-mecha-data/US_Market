@@ -1313,6 +1313,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WMB](../industries/energy/WMB/research.md) | energy | neutral | $73.68 | 2026-12-21 | $27.58 | **$10.32** | 614.2% above | -4.2% | 19.5% | — | EV/OE 31.0x | 2026-12-21 |
 |  | [ARMK](../industries/restaurants_leisure/ARMK/research.md) | restaurants_leisure | neutral | $60.52 | 2026-12-21 | $29.83 | **$8.41** | 619.6% above | -4.8% | 12.2% | — | EV/OE 29.2x | 2026-12-22 |
 |  | [LUV](../industries/transportation/LUV/research.md) | transportation | neutral | $42.20 | 2026-12-21 | $22.70 | **$5.75** | 634.5% above | -8.1% | — | — | EV/OE 23.6x | 2026-12-22 |
+|  | [USAC](../industries/energy/USAC/research.md) | energy | neutral | $24.95 | 2026-12-21 | $16.94 | **$3.37** | 639.4% above | 3.5% | — | — | EV/OE 16.1x | 2026-12-22 |
 |  | [DOC](../industries/real_estate/DOC/research.md) | real_estate | neutral | $20.34 | 2026-12-22 | $11.92 | **$2.69** | 655.6% above | 4.0% | — | — | EV/OE 17.9x | 2026-12-22 |
 |  | [CIEN](../industries/tech_hardware/CIEN/research.md) | tech_hardware | neutral | $293.56 | 2026-12-21 | $67.88 | **$38.55** | 661.5% above | -20.1% | 17.6% | — | EV/OE 87.2x | 2026-12-22 |
 |  | [AMCR](../industries/materials/AMCR/research.md) | materials | headwind | $40.60 | 2026-12-21 | $27.04 | **$5.19** | 682.0% above | 3.7% | 16.4% | — | EV/OE 17.2x | 2026-12-21 |
