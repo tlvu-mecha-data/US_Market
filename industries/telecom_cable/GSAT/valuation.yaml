@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GSAT"
+name: "Globalstar, Inc."
+industry: "telecom_cable"
+type: operating
+status: too_hard
+too_hard_reason: "Small satellite operator dependent on one customer (Apple funds its new satellites and takes most capacity); losses every year 2022-2025 on $149-273M of revenue; ~$1.7B of other liabilities (customer prepayments, TODO); priced at ~41x sales"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 and Q3 2026 balance sheet (USD); NYSE close 2026-12-21"
+notes: "Revenue ($m) 2022-25: 149, 224, 250, 273; net loss to common -258, -35, -74, -19. 2025: operating cash 622 (mostly customer prepayments in working capital, +491), capex 550. Sep 2026: cash 330, debt 353, other liabilities 1,689, equity 277; 129.6m shares. 52-week range $53.67-87.86."
+
+market:
+  price: 87.25
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 129.6
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 59
+  long_term_debt: 294
+  lease_liabilities: 0
+  cash: 330
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 149, net_income: -258, dividends: 1, buybacks_net: 0, equity_end: , d_and_a: 94, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 224, net_income: -35, dividends: 11, buybacks_net: 0, equity_end: , d_and_a: 88, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 250, net_income: -74, dividends: 11, buybacks_net: -178, equity_end: , d_and_a: 89, capex: 251, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 273, net_income: -19, dividends: 11, buybacks_net: -2, equity_end: , d_and_a: 87, capex: 550, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 150
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

@@ -664,8 +664,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T100 | ~~ASTS~~ | telecom_cable | see industry | Duet | done | Pre-profit satellite cellular; heavy capex |  |
 | T101 | ~~SKM~~ | telecom_cable | see industry | Duet | done | Korea's top carrier; 2025 breach hit; recovering |  |
 | T102 | ~~TLK~~ | telecom_cable | see industry | Duet | done | Indonesia's state telecom; profit falling |  |
-| T103 | GSAT | telecom_cable | see industry | Duet | in progress | Globalstar (~$11.3B) |  |
-| T104 | PCOR | software | see industry | Duet | to do | Procore (~$11.1B) |  |
+| T103 | ~~GSAT~~ | telecom_cable | see industry | Duet | done | Satellite operator tied to Apple; losses |  |
+| T104 | PCOR | software | see industry | Duet | in progress | Procore (~$11.1B) |  |
 | T105 | GRAB | internet_platforms | see industry | Duet | to do | Grab Holdings (~$10.9B) |  |
 | T106 | TIMB | telecom_cable | see industry | Duet | to do | TIM S.A. Brazil (~$9.1B) |  |
 | T107 | GTLB | software | see industry | Duet | to do | GitLab (~$9.0B) |  |

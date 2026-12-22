@@ -7137,3 +7137,7 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — BCC — Watch $43.76 vs $54.82; ~8x mid-cycle, ~17x today; ~14%/yr if mid-cycle returns; below book
 - Biggest risk: housing slump length; wood prices
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — GSAT — Too hard (ref buy $20.68 vs $87.25)
+- Biggest risk: one customer, competition
+- Write-up: see the company folder (Duet tech lane).
