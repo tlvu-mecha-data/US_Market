@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: MTB
+name: M&T Bank Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Webull Q3 2026 balance sheet and Dec 22 snapshot (TTM EPS $19.17, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Valued on TANGIBLE common book: equity $28.16B less preferred $3.02B, goodwill $8.47B, intangibles $0.04B = $16.64B / 143.7m shares = $115.77 (Q3 2026,
+  Webull). TTM ROTCE ~16.6%. 10-yr ROE avg 11.1%, worst 8.8%; per-share retained test 9c (fails).'
+market:
+  price: 188.05
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 150
+history:
+- year: 2015
+  net_income: 1079.7
+  dividends: 375.0
+  buybacks_net: 0
+  equity_end: 16173.3
+- year: 2016
+  net_income: 1315.1
+  dividends: 441.9
+  buybacks_net: 0
+  equity_end: 16486.6
+- year: 2017
+  net_income: 1408.3
+  dividends: 457.4
+  buybacks_net: 0
+  equity_end: 16250.8
+- year: 2018
+  net_income: 1918.1
+  dividends: 510.4
+  buybacks_net: 0
+  equity_end: 15460.2
+- year: 2019
+  net_income: 1929.1
+  dividends: 552.1
+  buybacks_net: 0
+  equity_end: 15716.6
+- year: 2020
+  net_income: 1353.2
+  dividends: 568.1
+  buybacks_net: 0
+  equity_end: 16187.0
+- year: 2021
+  net_income: 1859.0
+  dividends: 580.0
+  buybacks_net: 0
+  equity_end: 17903.0
+- year: 2022
+  net_income: 1992.0
+  dividends: 784.0
+  buybacks_net: 0
+  equity_end: 25318.0
+- year: 2023
+  net_income: 2741.0
+  dividends: 868.0
+  buybacks_net: 0
+  equity_end: 26957.0
+- year: 2024
+  net_income: 2588.0
+  dividends: 895.0
+  buybacks_net: 0
+  equity_end: 29027.0
+- year: 2025
+  net_income: 2851.0
+  dividends: 899.0
+  buybacks_net: 0
+  equity_end: 29177.0
+financial:
+  bvps: 115.77
+  sustainable_roe: 0.15
+  retention: 0.4
+  eps_normalized: 17.4
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

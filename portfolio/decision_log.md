@@ -3801,3 +3801,10 @@ Format:
 - Method: EV/owner earnings ~$450M unlevered (normalised); EV $9.9B = 22x; growth 3%, 90% paid out, exit 12x, MOS 40%. Webull only.
 - Review on: Q2 FY2027 results (Jan 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — MTB (M&T Bank) — Watch at $134.02 (Duet)
+
+- Decision: Watch. Buy price $134.02 (20%-a-year price; intrinsic $216 less 30% is $151.23). Price $188.05; ~11.3%/yr expected.
+- Why: conservative lender with a long low-loss record, TTM ROTCE ~16.6%; but CRE-heavy loan book, through-cycle ROE ~11%,
+  gate 3 borderline, per-share retained test 9c.
+- Method: P/B-ROE on tangible book $115.77, normal ROTCE 15% (EPS ~$17.40), growth 5%, exit 1.6x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).
