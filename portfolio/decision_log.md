@@ -5110,3 +5110,10 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 - Method: unlevered owner earnings ~$0.92B, EV/OE 19.5x, growth 3%, exit 14x, MOS 30%.
 - Review on: FY27 Q2 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — ZWS (Zurn Elkay) — Watch at $22.82 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $22.82 (20%-a-year price; intrinsic $33.07). Price $45.16 (2026-12-19); ~3.8%/yr expected.
+- Why: commercial plumbing and drinking-water products, margin 8% -> ~22%, low debt, buybacks; but ~24x owner earnings,
+  commercial-building exposure, ROE ~10% on merger-inflated equity.
+- Method: EV/owner earnings ~$330M; EV $7.8B = 23.7x; growth 6%, exit 17x, MOS 30%. Webull FY2021-25 and TTM.
+- Review on: Q4 2026 results (early Feb 2027).

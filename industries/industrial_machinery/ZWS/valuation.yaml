@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 403 + 8 one-offs = 411; Q2 2026 gross margin (59%) looks unusually high, so
+# use ~380 x (1-0.24) = ~289 + ~58 deal amortisation (cash-flow D&A 88 vs depreciation ~30) - ~25 stock pay = ~322; use 330.
+# Capex tiny (~30).
+ticker: ZWS
+name: Zurn Elkay Water Solutions Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Commercial drains, flush valves, backflow preventers, water filtration
+  and Elkay drinking fountains and bottle fillers [Reference]. Formed when Rexnord spun off its motion-control business (Oct 2021)
+  and merged with Elkay (July 2022, all stock) [Reference]. Q3 2026 debt 500, cash 307. FY2020 below is the old Rexnord (March year).
+market:
+  price: 45.16
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 168
+balance_sheet:
+  short_term_debt: 2
+  long_term_debt: 498
+  lease_liabilities: 0
+  cash: 307
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 1282, net_income: 62, dividends: 33, buybacks_net: 22, equity_end: 1670, d_and_a: 55, capex: 8, sbc: 0}
+- {year: 2023, revenue: 1531, net_income: 113, dividends: 50, buybacks_net: 121, equity_end: 1610, d_and_a: 88, capex: 21, sbc: 0}
+- {year: 2024, revenue: 1567, net_income: 160, dividends: 57, buybacks_net: 142, equity_end: 1610, d_and_a: 88, capex: 22, sbc: 0}
+- {year: 2025, revenue: 1696, net_income: 198, dividends: 64, buybacks_net: 152, equity_end: 1660, d_and_a: 89, capex: 30, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 330
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
