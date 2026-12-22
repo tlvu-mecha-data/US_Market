@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CPB"
+name: "The Campbell's Company"
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "leverage"
+risk: high                 # packaged-food volumes falling (snacks -8%), costs rising, ~$7.1B debt (~5.8x adjusted EBIT); MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end ~Aug 1), indicators and Q1 FY2027 balance sheet; Campbell's Q1 FY2027 8-K exhibit 99.1 (Dec 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Bought Sovos (Rao's) for ~$2.7B in FY2024 with debt. FY2026: net sales $9.74B, adjusted EBIT $1.18B, adjusted EPS $2.17, GAAP EPS $1.33 (Kettle and Cape Cod write-downs $117M). Q1 FY2027 (Nov 2026): net sales $2.64B (-1.5% organic); Meals & Beverages +2.4% organic, Snacks -8.3%; adjusted EBIT $279M (-27%); adjusted EPS $0.45 (-42%) [Reference]. FY2027 guide: sales -4% to -2%, adjusted EBIT -12% to -7%, adjusted EPS $1.65-1.80 [Reference]. Cost savings target $500M by FY2030. La Regina 49% stake bought May 2026; $140M deferred payment due May 2027 (added to debt here). Debt $7.08B, cash $283M, minority interest $311M."
+
+market:
+  price: 19.77
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 300
+
+balance_sheet:
+  period: "Q1 FY2027 (1 Nov 2026)"
+  short_term_debt: 788           # short-term borrowings $648M + La Regina deferred payment $140M
+  long_term_debt: 6432
+  lease_liabilities: 200         # [Inference] operating leases, not split out by Webull
+  cash: 283
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 311
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull). 2020 net income includes $1.04B gain from selling international and fresh businesses.
+history:
+  - {year: 2019, revenue: 8107, net_income: 211, dividends: 423, buybacks_net: 0, equity_end: 1107, d_and_a: 446, capex: 384, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 8691, net_income: 1628, dividends: 426, buybacks_net: -23, equity_end: 2580, d_and_a: 328, capex: 299, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 8476, net_income: 1002, dividends: 439, buybacks_net: 34, equity_end: 3183, d_and_a: 317, capex: 275, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 8562, net_income: 757, dividends: 451, buybacks_net: 164, equity_end: 3364, d_and_a: 337, capex: 242, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 9357, net_income: 858, dividends: 447, buybacks_net: 120, equity_end: 3698, d_and_a: 387, capex: 370, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 9636, net_income: 567, dividends: 445, buybacks_net: 65, equity_end: 3820, d_and_a: 411, capex: 517, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 10253, net_income: 602, dividends: 459, buybacks_net: 62, equity_end: 3928, d_and_a: 434, capex: 426, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 9744, net_income: 398, dividends: 470, buybacks_net: 26, equity_end: 3876, d_and_a: 413, capex: 361, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700    # UNLEVERED [Inference]. FY2027 adjusted EPS ~$1.72 x 300m = ~$515M; plus after-tax interest ~$245M (debt in EV);
+                                    # less ~$60M after tax for cost-savings and other charges that recur every year; capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.00                  # [Inference] volumes falling, savings program offsets
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # dividend ~90% of adjusted profit
+  holding_years: 5
+  exit_ev_oe: 11                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

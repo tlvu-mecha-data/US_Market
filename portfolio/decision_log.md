@@ -5947,3 +5947,8 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
   retained test fails.
 - Method: EV/owner earnings ~$505M; EV ~$7.4B = ~14.7x; growth 3%, exit 12x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — CPB (The Campbell's Company) — Too hard (Duet)
+- Decision: Too hard (leverage with falling profit). Reference intrinsic ~$2 vs $19.77 (Dec 21 close); 20%-a-year price below zero.
+- Why: $7.08B debt (~5.8x adjusted EBIT); FY2027 adjusted EPS guided down 17-24%; snacks volume -8%; fails 20c test (-55c).
+- Method: unlevered owner earnings ~$700M, EV/OE 19x, growth 0% then 2%, exit 11x, MOS 40%.
+- Review on: Q2 FY2027 results (Mar 2027).
