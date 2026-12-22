@@ -7445,3 +7445,8 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Decision: **Watch**, buy price $17.11 (40% MOS on intrinsic $28.52; 20%/yr price $19.65). Price $26.91 (Dec 21 close), ~7%/yr expected.
 - Why: no debt, $207M cash, ~5% dividend; but fashion watches are shrinking, many brands are licensed, and ROE is 4-9% recently. EV ~$455M is ~10x owner earnings of ~$44M.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — BEKE (KE Holdings) — Too hard (Duet)
+
+- Decision: Too hard (rule 2). Price $18.89, ~$21.5B, ~23x TTM earnings.
+- Why: profit tied to China's housing market (losses 2021-22, operating profit halved 2023-25); offshore VIE structure.
+- Review when: two stable years of China home sales and operating profit above CNY 5B.
