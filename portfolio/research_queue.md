@@ -1405,8 +1405,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M259 | ~~ALX~~ | real_estate | see industry | Duet | done | Watch, buy $50.08 vs $241.90 (~0%/yr) | 2026-12-22 |
 | M260 | ~~IIPR~~ | real_estate | see industry | Duet | done | Watch, buy $15.07 vs $44.59 (~5%/yr) | 2026-12-22 |
 | M261 | ~~AAT~~ | real_estate | see industry | Duet | done | Watch, buy $4.01 vs $19.18 (~0%/yr) | 2026-12-22 |
-| M262 | LADR | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Ladder Capital Corp, $1.16B | 2026-12-22 |
-| M263 | CSR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CENTERSPACE, $0.98B | 2026-12-22 |
+| M262 | ~~LADR~~ | real_estate | see industry | Duet | done | Too hard: commercial real estate lender | 2026-12-22 |
+| M263 | CSR | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CENTERSPACE, $0.98B | 2026-12-22 |
 | M264 | DEA | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Easterly Government Properties, Inc., $0.98B | 2026-12-22 |
 | M265 | IRS | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; IRSA INVESTMENTS & REPRESENTATIONS INC, $0.97B | 2026-12-22 |
 | M266 | ~~ORC~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage-rate bet | 2026-12-22 |

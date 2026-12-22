@@ -9144,3 +9144,6 @@ Genesis Energy LP (offshore Gulf of Mexico oil pipelines, marine barges and tank
 
 ## 2026-12-22 — SCL — Watch, buy price $9.17 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 SCL (Stepan, surfactants and polyols). Buy $9.17 vs $61.90 (Dec 21 close), expected ~-2.2%/yr. EV ~$1.95B on ~$105M unlevered owner earnings (~19x). Net income $127-147M (2020-22) to $40-50M (2023-25), TTM EPS $0.18, after ~$1.1B of capex; fails the retained earnings test; $292M debt due within a year. Lean pass on Webull only. Medium risk, MOS 35%.
+## 2026-12-22 — LADR — Too hard (Duet)
+- LADR: Too hard. Best-run of the small property lenders, but its value rests on loan losses outsiders can't check.
+- Revisit: if it trades well below book (~P/B 0.6) with loan losses still low.
