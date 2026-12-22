@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TSLA"
+name: "Tesla, Inc."
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "hard to understand: the price ($1.55T, ~470x TTM net income) rests on robotaxis, humanoid robots and AI that earn almost nothing today. The car business that does earn money is shrinking in profit (net income $12.6B 2022 -> $3.2B TTM). We cannot say within a reasonable range what Tesla earns in 5-10 years (rule 2). Fails the 20-cent test badly. Reference value below uses a generous growth case."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026, balance sheet Q3 2026; Q3 2026 figures and capex guidance [Reference: Electrek, 21 Oct 2026, from Tesla's Q3 letter]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $103.9B, op. income $3.47B (3.3%), net income $3.22B, EPS $0.91. Q3 2026: revenue $28.4B (Webull; $28.05B per Electrek), op. margin 2.6%, net income $787M, FCF $1.53B, capex $4.73B (YTD $13.0B), 2026 capex guided >$25B, SBC $1.17B in the quarter incl. 2025 CEO award [Reference]. Cash+investments $45.4B, debt $9.5B (30 Sep 2026). Shares 3,953M on the Q3 balance sheet vs 3,751M at end 2025 (CEO award shares) [Fact: Webull; cause Inference]."
+
+market:
+  price: 391.54            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 3953   # shares on the Q3 2026 balance sheet (Webull); diluted avg in Q3 only 3,541M, so award shares not yet in EPS
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1387
+  long_term_debt: 8136
+  lease_liabilities: 0
+  cash: 17853
+  short_term_investments: 27594
+  operating_cash_needed: 0
+  minority_interest: 600
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 24578, net_income: -870, dividends: 0, buybacks_net: 0, equity_end: 6618, d_and_a: 2154, capex: 1327, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 31536, net_income: 690, dividends: 0, buybacks_net: 0, equity_end: 22225, d_and_a: 2322, capex: 3157, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 53823, net_income: 5524, dividends: 0, buybacks_net: 0, equity_end: 30189, d_and_a: 2911, capex: 8014, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 81462, net_income: 12583, dividends: 0, buybacks_net: 0, equity_end: 44704, d_and_a: 3747, capex: 7172, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 96773, net_income: 14999, dividends: 0, buybacks_net: 0, equity_end: 62634, d_and_a: 4667, capex: 8899, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 97690, net_income: 7130, dividends: 0, buybacks_net: 0, equity_end: 72913, d_and_a: 5368, capex: 11342, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 94827, net_income: 3794, dividends: 0, buybacks_net: 0, equity_end: 82137, d_and_a: 6148, capex: 8527, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3000  # UNLEVERED, generous. TTM net income $3.2B already net of SBC (~$4.7B a year at Q3's pace);
+                                   # interest income (~$1.4B a year) roughly offsets nothing we add back. Capex (>$25B in 2026)
+                                   # far above D&A (~$6.5B), so true free cash flow is negative; we give full credit for net income. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.35                 # [Inference] generous: robotaxi/energy/robots succeed
+  growth_6_10: 0.20
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0                # no dividends or buybacks
+  holding_years: 5
+  exit_ev_oe: 40                   # [Inference] still a growth multiple at year 5
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

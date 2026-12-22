@@ -2847,3 +2847,13 @@ Format:
 ## 2026-12-22 — BA (Boeing) — Too hard (Duet)
 - Price $161.18 (Webull close 2026-12-21). Net losses 2019-2024 (~$35B) and again in 9M 2026 (-$564M); 2025's $2.2B profit came from a ~$9.7B gain on selling digital units. Debt $45.9B vs cash $20.7B; $23.9B equity raised in 2024.
 - Recovery case (~$6B unlevered OE, +8%, exit 18x): intrinsic ~$100, 20%-a-year price $50.13, ~1%/yr from here. Revisit after two years of real profit and free cash flow with 737 at 42+/month. Research: `industries/aerospace_defense/BA/`.
+
+## 2026-12-22 — TSLA (Tesla) — Too hard (Duet)
+
+- Decision: Too hard. $1.55T market value (3,953M shares × $391.54, Webull close 2026-12-21) on TTM net income $3.2B (~470x). The price
+  rests on robotaxis, Optimus robots and AI that earn almost nothing yet; the car business is shrinking in profit (net income $12.6B in
+  2022 → $3.2B TTM, op. margin 16.7% → 3.3%) while 2026 capex is guided above $25B [Reference].
+- Reference: generous case (35%/yr growth 5 years, 40x exit) gives intrinsic $78, buy price $46.86, expected −18.7%/yr at today's price.
+  20c test fails (7.6c company level 2020–25; EPS $1.63 in 2021 → $0.91 TTM). Net cash ~$36B.
+- Numbers: Webull, Q3 2026 details from Electrek's report of the Q3 letter [Reference]. TODO: check against the 10-Q.
+- Review on: several years of reported profit from robotaxi or energy, or a price near the reference.
