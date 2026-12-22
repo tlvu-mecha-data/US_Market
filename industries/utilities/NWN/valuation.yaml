@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: NWN
+name: Northwest Natural Holding Company
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated gas utility in Oregon and SW Washington, plus small water
+  utilities and the SiEnergy gas utility in Texas [Reference]. Shares grew from ~30.6M (2020) to ~42.2M. Q3 2026 debt 2,788, equity
+  1,514. Dividend ~$1.97, ~4.2% yield. Oregon climate rules may cut gas use over time [Reference].
+market:
+  price: 47.45
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 42.2
+balance_sheet:
+  short_term_debt: 247
+  long_term_debt: 2541
+  lease_liabilities: 0
+  cash: 30
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 860, net_income: 79, dividends: 59, buybacks_net: 0, equity_end: 1000, d_and_a: 114, capex: 0, sbc: 0}
+- {year: 2022, revenue: 1037, net_income: 86, dividends: 66, buybacks_net: 0, equity_end: 1100, d_and_a: 117, capex: 0, sbc: 0}
+- {year: 2023, revenue: 1197, net_income: 94, dividends: 70, buybacks_net: 0, equity_end: 1290, d_and_a: 126, capex: 0, sbc: 0}
+- {year: 2024, revenue: 1153, net_income: 79, dividends: 76, buybacks_net: 0, equity_end: 1340, d_and_a: 138, capex: 0, sbc: 0}
+- {year: 2025, revenue: 1289, net_income: 113, dividends: 80, buybacks_net: 0, equity_end: 1450, d_and_a: 166, capex: 0, sbc: 0}
+financial:
+  bvps: 35.90               # [Fact] equity $1,514m at 30 Sep 2026 / 42.19m shares (Webull)
+  sustainable_roe: 0.08     # [Inference] ROE on start-of-year equity ~6-8.5% in 2021-25
+  retention: 0.3            # [Fact] dividend ~$1.97 a year vs normal EPS ~$2.80
+  eps_normalized: 2.80      # [Inference] 2025 EPS $2.77; TTM $3.02
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.2              # [Inference] trades at ~1.3x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated), gas-use rules noted

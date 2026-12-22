@@ -8085,3 +8085,6 @@ Too hard (unpredictable cash flow). Cameco: uranium mining (Cigar Lake, McArthur
 - Write-up: industries/semiconductors/HIMX/.
 ## 2026-12-22 — EC — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Too hard (regulation / policy). Ecopetrol: Colombian state ~88.5%; government halted new exploration contracts; net income to Ecopetrol COP 33.4T (2022) to 9.0T (2025); debt ~US$36B, minority interests ~US$8.7B (ISA). Group unlevered owner earnings ~US$5.2B at $70 Brent, EV ~US$65B (12.6x); with no growth and a 12% discount rate, intrinsic ~$0.78 per ADR vs $12.03 (Dec 21 close). Write-up: industries/energy/EC/.
+## 2026-12-22 — NWN — Watch $18.52 vs $47.45; ~5%/yr mostly dividend; ROE ~6-8.5%; 20c ~10c (fails)
+- Biggest risk: gas-use policy in Oregon; slow per-share growth
+- Write-up: see the company folder (Duet mid/small cap lane).
