@@ -11709,3 +11709,8 @@ OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed d
 - Price $5.92 (Webull 2026-12-22). Second look: customer-experience software at ~27.3x owner earnings (was Too hard). Expected ~-10%/yr.
 - Main risk: customers moving to bigger suites or cheaper AI tools.
 - Write-up: industries/software/CXM/.
+
+## 2026-12-22 — CRBG (Corebridge) — kept Too hard (Duet)
+
+- Second look: adjusted ROAE 12.1% in Q3 2026, operating EPS $1.22, but GAAP results swing with Fortitude Re derivative marks and a merger with Equitable Holdings (negative book) is pending. Revisit once the deal terms settle.
+
