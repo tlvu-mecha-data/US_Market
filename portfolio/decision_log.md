@@ -3858,3 +3858,11 @@ Format:
   and weak cash conversion before; 20c passes (39c); ~31x owner earnings.
 - Method: EV/owner earnings ~$395M; EV $12.2B = 31x; growth 7%, exit 18x, MOS 30%. Webull FY2021-26.
 - Review on: Q1 FY2027 results (late Jan 2027).
+## 2026-12-22 — TGT (Target) — Watch at $53.13 (Duet)
+
+- Decision: Watch. Buy price $53.13 (20%-a-year price; intrinsic $113.98 less 30% is $79.78). Price $159.19 (2026-12-21); ~0%/yr expected.
+- Why: comeback under way (Q3 comps +5.6%, margin 6.2%), ROE ~25-35%; but FY2026 EPS includes ~$2.14 of one-off tariff refunds,
+  FY2027 capex $5-6B, 20c n/a (pays out ~all; ~18c per share); ~22x unlevered owner earnings on ~$8.90 underlying EPS.
+- Method: unlevered OE ~$3.9B; EV $85.1B; growth 5%/4%, exit 14x, MOS 30%. Webull + Q3 FY2026 release.
+- Review on: Q4 FY2026 results (early Mar 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

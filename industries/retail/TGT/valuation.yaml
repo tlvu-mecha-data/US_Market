@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TGT"
+name: "Target Corporation"
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # general merchandise + food; turnaround under way (comps +5.6% Q3 2026) after 2023-25 slump; Walmart/Amazon competition; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (Target fiscal years, ending late Jan/early Feb of the next year) and Q3 FY2026 statements (31 Oct 2026); Q3 FY2026 earnings release (corporate.target.com, Nov 18, 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 FY2026: net sales 27.1B (+7.1%), comparable sales +5.6% (stores +4.6%, digital +9.8%), GAAP and adjusted EPS $2.65 (vs $1.78 adjusted), operating margin 6.2%; included $301M pretax tariff refunds ($0.50/share). FY2026 guide: sales ~+6%, operating margin ~6.2% (~1.1 pt from tariff refunds), EPS $10.65-11.40 incl. ~$2.14 of tariff refunds (so ~$8.50-9.25 underlying). Q3 buybacks $251M at $155.49; $8.0B authorization left; dividend $4.64/yr. FY2027 capex plan $5-6B. 31 Oct 2026: debt 15.3B, cash 4.46B."
+
+market:
+  price: 159.19
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 457     # Q3 FY2026 diluted average; 452.7m outstanding
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 1143
+  long_term_debt: 14187
+  lease_liabilities: 0      # operating leases left out (rent inside owner earnings)
+  cash: 4464
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull; year = Target fiscal year (e.g. 2025 = Feb 2025-Jan 2026). equity_end ~ BVPS x shares.
+history:
+  - {year: 2018, revenue: 75356, net_income: 2937, dividends: 1335, buybacks_net: 2028, equity_end: 11500, d_and_a: 2474, capex: 3516, sbc: , interest_expense: 476, other_adjustments: 0}
+  - {year: 2019, revenue: 78112, net_income: 3281, dividends: 1330, buybacks_net: 1492, equity_end: 11800, d_and_a: 2604, capex: 3027, sbc: , interest_expense: 492, other_adjustments: 0}
+  - {year: 2020, revenue: 93561, net_income: 4368, dividends: 1343, buybacks_net: 722, equity_end: 14400, d_and_a: 2485, capex: 2649, sbc: , interest_expense: 939, other_adjustments: 0}
+  - {year: 2021, revenue: 106005, net_income: 6946, dividends: 1548, buybacks_net: 7348, equity_end: 12800, d_and_a: 2642, capex: 3544, sbc: , interest_expense: 414, other_adjustments: 0}
+  - {year: 2022, revenue: 109120, net_income: 2780, dividends: 1836, buybacks_net: 2822, equity_end: 11200, d_and_a: 2700, capex: 5528, sbc: , interest_expense: 449, other_adjustments: 0}
+  - {year: 2023, revenue: 107412, net_income: 4138, dividends: 2011, buybacks_net: 0, equity_end: 13400, d_and_a: 2801, capex: 4806, sbc: , interest_expense: 605, other_adjustments: 0}
+  - {year: 2024, revenue: 106566, net_income: 4091, dividends: 2046, buybacks_net: 1007, equity_end: 14700, d_and_a: 2981, capex: 2891, sbc: , interest_expense: 615, other_adjustments: 0}
+  - {year: 2025, revenue: 104780, net_income: 3705, dividends: 2053, buybacks_net: 408, equity_end: 16200, d_and_a: 3134, capex: 3727, sbc: , interest_expense: 629, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3900   # UNLEVERED [Inference]. FY2026 EPS guide $10.65-11.40 less ~$2.14 of one-off tariff refunds = ~$8.90
+                                    # underlying x 457m = ~$4.07B; + after-tax interest ~$0.35B; less ~$0.5B of capex above D&A treated as
+                                    # store upkeep (FY2027 capex plan $5-6B vs D&A ~$3.1B; the rest is new stores and remodels).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05                  # [Inference] comps recovering (+5.6% Q3), margin back toward 6%
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.65                # dividends ~$2.1B + some buybacks; heavy capex in FY2027
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference] big-box retailer; now ~22x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
