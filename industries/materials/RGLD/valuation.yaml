@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] streams and royalties deplete, so depletion is treated as a real cost (OE ~ net income). TTM net income
+# ~830 (TTM EPS $9.92 x 84M shares) at record gold prices; at a mid-cycle gold price (~$2,500/oz, ~35-40% below today's level
+# [Inference]) net income would be ~500-550. Normal year set at 520 (interest is small: debt 146).
+ticker: RGLD
+name: Royal Gold, Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025 (June years to 2021, then calendar), Q3 2026 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Gold-focused precious metals streams and royalties; bought Sandstorm
+  Gold and Horizon Copper in Oct 2025 mostly with new shares (shares 65.8M -> 84.5M) [Reference; Fact for shares]. Q3 2026 debt
+  146, cash 185.
+market:
+  price: 256.34
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 84.6
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 146
+  lease_liabilities: 0
+  cash: 185
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 46
+  non_operating_assets: 164
+history:
+- {year: 2019, revenue: 423, net_income: 94, dividends: 68, buybacks_net: 0, equity_end: 2139, d_and_a: 163, capex: 163, sbc: 0}
+- {year: 2020, revenue: 499, net_income: 127, dividends: 71, buybacks_net: 4, equity_end: 2276, d_and_a: 175, capex: 175, sbc: 0}
+- {year: 2021, revenue: 616, net_income: 303, dividends: 76, buybacks_net: 1, equity_end: 2494, d_and_a: 184, capex: 184, sbc: 0}
+- {year: 2022, revenue: 603, net_income: 239, dividends: 92, buybacks_net: 1, equity_end: 2745, d_and_a: 179, capex: 179, sbc: 0}
+- {year: 2023, revenue: 606, net_income: 239, dividends: 99, buybacks_net: 1, equity_end: 2893, d_and_a: 165, capex: 165, sbc: 0}
+- {year: 2024, revenue: 719, net_income: 332, dividends: 105, buybacks_net: 5, equity_end: 3124, d_and_a: 144, capex: 144, sbc: 0}
+- {year: 2025, revenue: 1030, net_income: 466, dividends: 119, buybacks_net: 19, equity_end: 7115, d_and_a: 177, capex: 177, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 520
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

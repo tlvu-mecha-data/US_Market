@@ -3446,3 +3446,11 @@ Format:
 - Price $347.44 (Webull close 2026-12-19), TTM EPS $23.11 (near peak). Mid-cycle owner earnings ~$990m before interest, EV/OE 17.4x. Expected ~4.5%/yr.
 - ROE on start-of-year book ~10% average (3.6-15.6%). 20c test fails (~10-16c).
 - Main risk: deal and leasing fees swing with rates and the property cycle. Write-up: industries/real_estate/JLL/.
+## 2026-12-22 — RGLD (Royal Gold) — Watch at $71.99 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $71.99 (intrinsic $102.85 less 30%; 20%-a-year price $76.89). Price $256.34 (2026-12-19); negative
+  expected return at mid-cycle gold.
+- Why: gold streams and royalties, 40-49% net margins, little debt; profit tied to record gold; Sandstorm/Horizon deal (Oct 2025)
+  paid mostly with new shares (65.8M -> 84.5M). 20c passes (43c), mostly on gold prices.
+- Method: owner earnings ~$520M at mid-cycle gold (depletion counted as a cost); EV $21.6B = 41.5x; growth 5%, exit 20x, MOS 30%.
+- Review on: FY2026 results (Feb 2027).
