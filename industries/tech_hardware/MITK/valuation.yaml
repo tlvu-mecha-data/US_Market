@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MITK"
+name: "Mitek Systems, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # software behind phone-camera check deposits at most US banks, plus identity and fraud checks;
+                           # check use is slowly falling; deposit licences renew in lumps; patent fights with USAA in the past
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (years end Sep 30), quarters FY2026 and Q4 FY2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Folder per company_industries.csv (it is a software company). Quarterly revenue jumps with multi-year licence renewals (Q2-Q3 FY2026 $54-55M vs $44-48M). ~$10M/yr of acquired-intangible amortization added back. Convertible notes mostly refinanced into a ~$49M term loan [Inference]."
+
+market:
+  price: 17.57             # Webull intraday 2026-12-22 (52-week range $9.51-$21.05)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 51.1   # diluted average Q4 FY2026
+
+balance_sheet:
+  period: "Q4 FY2026 (30 Sep 2026)"
+  short_term_debt: 3.1
+  long_term_debt: 45.6
+  lease_liabilities: 0
+  cash: 111.4
+  short_term_investments: 5.7
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 4.5
+
+history:
+  - {year: 2022, revenue: 144.8, net_income: 3.7, dividends: 0, buybacks_net: 0, d_and_a: 13.5, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 172.6, net_income: 8.0, dividends: 0, buybacks_net: 0, d_and_a: 17.0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 172.1, net_income: 3.3, dividends: 0, buybacks_net: 0, d_and_a: 15.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 179.7, net_income: 8.8, dividends: 0, buybacks_net: 0, d_and_a: 14.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 200.6, net_income: 24.6, dividends: 0, buybacks_net: 0, d_and_a: 13.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 34  # UNLEVERED. FY2026 GAAP operating profit $34.9M (17%) + ~$10M acquired amortization = ~$45M
+                                 # x (1 - 24% tax) = ~$34M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06               # [Inference] identity/fraud products growing; check deposit flat to down; revenue +8%/yr FY2022-26
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # buybacks [Reference]
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
