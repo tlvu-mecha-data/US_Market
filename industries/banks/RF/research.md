@@ -34,3 +34,10 @@ Expected ~11.7% a year.
 
 ## 5. Decision
 **Watch, buy price $17.49.** Good Sun Belt franchise; buy below ~$17.50.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Q3 2026 release via finviz] Net income to common $611M; EPS $0.71 ($0.73 adjusted); ROATCE 21.3% (21.7%
+  adjusted); tangible common book $12.65 a share; net charge-offs 0.29%; non-performing loans 0.59%; CET1 10.8%.
+- The model's book ($12.60) matches the reported $12.65 and its 18% ROTCE sits below the 21-22% earned. **Buy price held at
+  $17.49.**
+- What could go wrong: Southeast commercial real estate, deposit costs if rates stay high, slower loan growth.

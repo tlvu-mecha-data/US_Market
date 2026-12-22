@@ -38,3 +38,10 @@ and a 15x exit, expected return ~12.7% a year (mostly the 7.8% dividend).
 
 ## 6. Decision
 **Watch, buy price $13.76.** Cheapest REIT in the lane on cash earnings, but slow growth and tenant concentration.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Earnings Whispers via finviz] Q3 2026 AFFO $0.62 a share; 2026 guide raised to $2.47-2.48. A $458M credit-loss
+  provision ($313M tied to Caesars) after Caesars' merger and a Moody's downgrade; rent still paid. Management now says the
+  Caesars regional lease may be reworked or sold. First $2B buyback authorized. About $1.5B of debt due Feb 2027.
+- The model's $2.38 AFFO base stays below guidance. **Buy price held at $13.76.**
+- What could go wrong: a cut to Caesars' regional rent, higher refinancing costs (new debt ~5.4%), casino weakness.
