@@ -3454,3 +3454,9 @@ Format:
   paid mostly with new shares (65.8M -> 84.5M). 20c passes (43c), mostly on gold prices.
 - Method: owner earnings ~$520M at mid-cycle gold (depletion counted as a cost); EV $21.6B = 41.5x; growth 5%, exit 20x, MOS 30%.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — ACI (Albertsons) — Too hard (Duet)
+
+- Decision: Too hard (leverage + shrinking profit). Price $10.64; intrinsic ~$10.34 on flat profit; no positive 20%-a-year price.
+- Why: operating income down four years running ($2.43B → $0.75B GAAP), debt $9.3B plus leases, equity $1.4B after a special
+  dividend and debt-funded buybacks; grocery price war; Kroger dispute.
+- Review on: two years of stable operating income and lower debt.

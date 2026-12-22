@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ACI"
+name: "Albertsons Companies, Inc."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Profit falling four years in a row with $9.3B debt plus store leases: even with no further decline, no positive price gives 20% a year (tool) and intrinsic ~$10 is below the price"
+risk: high                 # profit falling four years in a row (op. income $2.43B FY2022 -> ~$0.44B TTM GAAP, ~$1.6B before one-offs);
+                           # debt $9.3B plus large store leases; Walmart/Costco/Amazon price pressure; legal fight with Kroger after the failed merger
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (Feb year end) and quarters to Q2 FY2027 (Sep 2026; Q1 is 16 weeks); data.sec.gov structured data blocked for scripts; Webull price (pre_close = close 2026-12-21). TODO: one-off charges in Q4 FY2026 ($883m) and the dividend status from the 10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Store leases are in operating costs (rent), so lease liabilities left out of EV. Owner earnings use EBIT before one-offs."
+
+market:
+  price: 10.64             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 488.2  # Q2 FY2027 diluted average
+
+balance_sheet:
+  period: "Q2 FY2027 (12 Sep 2026)"
+  short_term_debt: 882
+  long_term_debt: 8446
+  lease_liabilities: 0
+  cash: 291
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 69690, net_income: 850, dividends: 160, buybacks_net: 201, equity_end: , d_and_a: 1537, capex: 1630, sbc: , interest_expense: 574, other_adjustments: 0}
+  - {year: 2022, revenue: 71887, net_income: 1284, dividends: 322, buybacks_net: 0, equity_end: , d_and_a: 1681, capex: 1607, sbc: , interest_expense: 480, other_adjustments: 0}
+  - {year: 2023, revenue: 77650, net_income: 1210, dividends: 4237, buybacks_net: 0, equity_end: , d_and_a: 1807, capex: 2154, sbc: , interest_expense: 395, other_adjustments: 0}
+  - {year: 2024, revenue: 79238, net_income: 1295, dividends: 277, buybacks_net: 0, equity_end: , d_and_a: 1779, capex: 2031, sbc: , interest_expense: 484, other_adjustments: 0}
+  - {year: 2025, revenue: 80391, net_income: 959, dividends: 295, buybacks_net: 83, equity_end: , d_and_a: 1818, capex: 1931, sbc: , interest_expense: 444, other_adjustments: 0}
+  - {year: 2026, revenue: 83173, net_income: 217, dividends: 323, buybacks_net: 1478, equity_end: , d_and_a: 1914, capex: 1839, sbc: , interest_expense: 448, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1300  # UNLEVERED. TTM EBIT before one-offs ~$1.63B x (1 - 24%) = $1.24B + D&A ~$1.76B - capex ~$1.7B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.00                 # [Inference] margins still falling; pharmacy and digital growth offset by price investment
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
