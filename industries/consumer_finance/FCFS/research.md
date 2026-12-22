@@ -12,7 +12,7 @@
 | ROE | 6-15% 2016-2025 (goodwill-heavy), ~17% TTM |
 | $ earned per $1 retained (per share) | ~20 cents since 2017 (~22c since 2016). Borderline pass |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/Q2gZuvqkGzLhPEA2ZwKehs
 
 
 ## 0. Thesis summary

@@ -12,7 +12,7 @@
 | ROE | 25.5% average 2021-2025 (14-46% since 2016), no goodwill |
 | $ earned per $1 retained (per share) | ~4 cents 2016 to TTM (no dividends; buybacks at ~3x book). Fails |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/HCTht1G477XoG7wQEpaAmw
 
 ## 0. Thesis summary
 

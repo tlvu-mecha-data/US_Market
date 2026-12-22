@@ -12,7 +12,7 @@
 | ROE | 25.6% avg 2021-2025 on book; ~40% on tangible book |
 | $ earned per $1 retained (per share) | ~18 cents 2016 to TTM; ~2 cents since 2019. Fails |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/6QMzFLK8P8WCpLvn7S1Nd5
 
 ## 0. Thesis summary
 

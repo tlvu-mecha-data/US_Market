@@ -12,7 +12,7 @@
 | ROTCE (start-of-year tangible equity) | ~25% average 2017-2025 (11% to 43%) |
 | $ earned per $1 retained (per share) | ~13 cents 2016 to TTM (~10 from 2019); company-wide 76c from 2020. Warning |
 
-> Claude Doc: pending (Claude Doc daily limit reached at 23:33 UTC; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/5vkxPSqCRixLEsckrqotBZ
 
 ## 0. Thesis summary
 

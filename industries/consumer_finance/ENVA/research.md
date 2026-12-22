@@ -12,7 +12,7 @@
 | ROE | ~22% average 2016-2025 (10-58%); ~30% on tangible book TTM |
 | $ earned per $1 retained (per share) | ~21 cents 2016 to TTM (no dividends). Passes narrowly |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/15oJNJUUTqLQMqftCQLFYy
 
 
 ## 0. Thesis summary

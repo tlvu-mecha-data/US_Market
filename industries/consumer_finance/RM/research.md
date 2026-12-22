@@ -12,7 +12,7 @@
 | ROE | ~12% 2024-2025 (5-32% since 2016) |
 | $ earned per $1 retained (per share) | ~9 cents since 2016. Fails |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/4UgkvRwXiZJvfMW9Ac2ef4
 
 
 ## 0. Thesis summary

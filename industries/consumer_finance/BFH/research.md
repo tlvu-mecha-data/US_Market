@@ -12,7 +12,7 @@
 | ROE | ~16% average 2022-2025 (9-28%); ~21% on tangible book TTM |
 | $ earned per $1 retained (per share) | ~6 cents since 2016 (fails; Alliance Data era); ~21 cents since 2022 |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/NbzrK7798Ht66Du3qyAdEu
 
 
 ## 0. Thesis summary

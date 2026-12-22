@@ -12,7 +12,7 @@
 | ROE | 11-15% FY2024-26; below 8% FY2017-23 |
 | $ earned per $1 retained (per share) | ~27 cents FY2017-FY2026 (no dividends). Passes, late |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/BqjhC3aiM85MXnVhC2m9pv
 
 
 ## 0. Thesis summary

@@ -12,7 +12,7 @@
 | ROE | ~13% average FY2017-FY2026 (6-22%) |
 | $ earned per $1 retained (per share) | ~2 cents FY2017 to TTM. Fails |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/3Rrrc8qaeCYw5oM23gXVgA
 
 
 ## 0. Thesis summary

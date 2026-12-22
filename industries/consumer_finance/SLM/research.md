@@ -12,7 +12,7 @@
 | ROE | 24-32% 2022-2025 (helped by loan-sale gains); ~25% TTM |
 | $ earned per $1 retained (per share) | ~12 cents since 2016 (~10c since 2019). Fails |
 
-> Claude Doc: pending (Claude Doc daily limit reached; doc to be added after 00:00 UTC Dec 22)
+> Claude Doc: https://claude.ai/artifact/4VhK5nSqLDPMqGt79D8Sdr
 
 
 ## 0. Thesis summary
