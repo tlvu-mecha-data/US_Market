@@ -4251,3 +4251,8 @@ Format:
 - Why: low-cost Sun Belt deposits, TTM ROTCE ~23%; but through-cycle ROE ~11-12%, retained test fails, heavy 2008-10 losses.
 - Method: P/B-ROE on tangible book ~$12.60 (AOCI added back), normal ROTCE 18% (EPS ~$2.27), growth 5%, exit 1.8x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — AMG (Affiliated Managers Group) — Watch, buy price $166.30 (Duet)
+- Price $384.35 (Webull close 2026-12-19), TTM EPS $28.10 (13.7x). Owner earnings ~$780m before interest, EV/OE ~16.8x. Expected ~4.9%/yr.
+- Cash flow per share doubled 2016-25 mainly from buying back ~60% of shares; business growth near zero.
+- Main risk: outflows from active stock-picking affiliates. Write-up: industries/asset_managers_brokers/AMG/.
