@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AXS
+name: AXIS Capital Holdings Limited
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $13.08 (7.6x), book $87.39/share (1.13x). ROE on start-of-year book -6.4% to 19.1% 2016-25 (~7.6% average): losses or near-zero in 2017, 2018, 2020; 16-19% in 2024-25 after a turnaround.
+  Normal ROE 12%, between the poor record and the new level.'
+market:
+  price: 99.12
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 80
+history:
+- year: 2016
+  revenue: null
+  net_income: 5.08
+  dividends: 1.43
+  buybacks_net: null
+  equity_end: 72.56
+- year: 2017
+  revenue: null
+  net_income: -4.94
+  dividends: 1.53
+  buybacks_net: null
+  equity_end: 64.23
+- year: 2018
+  revenue: null
+  net_income: 0.0
+  dividends: 1.57
+  buybacks_net: null
+  equity_end: 60.18
+- year: 2019
+  revenue: null
+  net_income: 3.34
+  dividends: 1.61
+  buybacks_net: null
+  equity_end: 66.03
+- year: 2020
+  revenue: null
+  net_income: -1.79
+  dividends: 1.65
+  buybacks_net: null
+  equity_end: 62.78
+- year: 2021
+  revenue: null
+  net_income: 6.9
+  dividends: 1.69
+  buybacks_net: null
+  equity_end: 63.82
+- year: 2022
+  revenue: null
+  net_income: 2.25
+  dividends: 1.73
+  buybacks_net: null
+  equity_end: 54.8
+- year: 2023
+  revenue: null
+  net_income: 4.02
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 61.71
+- year: 2024
+  revenue: null
+  net_income: 12.35
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 73.38
+- year: 2025
+  revenue: null
+  net_income: 12.35
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 85.74
+financial:
+  bvps: 87.39
+  sustainable_roe: 0.12
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.15
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

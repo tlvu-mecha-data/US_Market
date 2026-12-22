@@ -5218,3 +5218,8 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 - Coeur and Hecla (gold/silver miners), International Seaways (tankers), Comstock and Gulfport (gas producers): price-taker profit
   with loss years in 2020-24; same verdict as the materials, transportation and energy studies. Rows added to too_hard.md.
 - Hub Group and ArcBest: already Too hard in the transportation study.
+
+## 2026-12-22 — AXS (AXIS Capital) — Watch, buy price $71.24 (Duet)
+- Price $99.12 (Webull close 2026-12-19), TTM EPS $13.08 (7.6x), book $87.39/share (1.13x). Expected ~11.9%/yr.
+- Weak 10-year record (ROE ~7.6% average, three loss/zero years) but 16-19% in 2024-25 after exiting reinsurance; normal 12%. High risk, 35% margin.
+- Main risk: the turnaround not lasting; catastrophes. Write-up: industries/insurance/AXS/.
