@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VRSN"
+name: "VeriSign, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $9.28; Webull close 2026-12-21"
+notes: "EPS 2018-25 $4.75, 5.15, 7.07, 7.00, 6.24, 7.90, 8.00, 8.80; TTM $9.28. Net margin ~50%. 2025: operating cash 1,091, capex 23, dividends 215 (first year), buybacks 869. Equity negative since before 2018 after buybacks. Q3 2026: cash and investments 476, debt 1,786, equity -2,285, ~90m shares."
+
+market:
+  price: 332.69
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 89.8
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1786
+  lease_liabilities: 0
+  cash: 207
+  short_term_investments: 269
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1328, net_income: 785, dividends: 0, buybacks_net: 710, equity_end: -1255, d_and_a: 48, capex: 53, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1425, net_income: 674, dividends: 0, buybacks_net: 1036, equity_end: -1560, d_and_a: 47, capex: 27, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1493, net_income: 818, dividends: 0, buybacks_net: 889, equity_end: -1560, d_and_a: 44, capex: 46, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1557, net_income: 786, dividends: 0, buybacks_net: 1213, equity_end: -1980, d_and_a: 37, capex: 28, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1657, net_income: 826, dividends: 215, buybacks_net: 869, equity_end: -2180, d_and_a: 31, capex: 23, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 860
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

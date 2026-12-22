@@ -4945,3 +4945,7 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Price $40.80 (Webull close 2026-12-19), 6.1% yield. Owner earnings ~$880m before interest, EV/OE ~14.7x. Intrinsic $41.02 (about the price); expected ~9%/yr.
 - Cash flow per share +2.5%/yr; 35+ years of dividend increases. 20c test not meaningful (REIT).
 - Main risk: tenant failures and interest rates. Write-up: industries/real_estate/NNN/.
+
+## 2026-12-22 — VRSN — Watch, buy price $102.10
+- Biggest risk: Limits on .com price rises; flat name count
+- Write-up: see the company folder (Duet tech lane).
