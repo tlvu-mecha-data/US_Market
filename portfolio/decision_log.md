@@ -7697,3 +7697,6 @@ Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Plain-English doc: pending (Claude Docs daily limit).
 ## 2026-12-22 — CXW — Too hard (unpredictable): detention demand set by federal policy, as for GEO; TTM profit distorted by a one-off
 - No deep dive (Duet mid/small cap lane).
+## 2026-12-22 — IMMR — Too hard (Duet)
+- IMMR: Too hard (changing shape). Now mostly a college-bookstore business through Barnes & Noble Education.
+- Revisit: Two full years of steady results after the bookstore purchase, with clear figures for each business.
