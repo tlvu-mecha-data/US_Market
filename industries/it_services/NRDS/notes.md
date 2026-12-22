@@ -1,2 +1,3 @@
 # NRDS reading log
 - 2026-12-22: Webull income FY2021-25 + 4 quarters, Q3'26 balance sheet, snapshot ($8.16, range $6.90-$14.61). Buy $6.04, ~11%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (Feb 25, 2026; same figures as the 10-K): revenue $836.6M, GAAP operating profit $65.2M after $28.6M stock pay, operating cash flow $131.6M, capitalised software $16.9M; cash $98.3M, only a small warehouse line for its loan business (counted as debt); diluted shares 75.9M for FY2025, down to 64.7M in Q3 2026 after buybacks (confirmed on the Q3 statement, used). TTM operating profit $73.0M matches. Buy price $6.04 held.

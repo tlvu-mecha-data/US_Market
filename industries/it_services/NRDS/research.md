@@ -56,3 +56,7 @@ See valuation.md. EV ~$0.48B (market value ~$0.53B + $4M debt − ~$54M excess c
 fees depend on.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 25, 2026; same figures as the 10-K): revenue $836.6M, GAAP operating profit $65.2M after $28.6M stock pay, operating cash flow $131.6M, capitalised software $16.9M; cash $98.3M, only a small warehouse line for its loan business (counted as debt); diluted shares 75.9M for FY2025, down to 64.7M in Q3 2026 after buybacks (confirmed on the Q3 statement, used). TTM operating profit $73.0M matches. Buy price $6.04 held.
