@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CURI"
+name: "CuriosityStream Inc."
+industry: "media_entertainment"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: operating losses every year 2020-2025; profit only in Q2-Q3 2026 after a jump in licensing sales; dividends ($22M in 2025) larger than cash from operations ($13M), cash down to $7M"
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Factual and documentary streaming service, also licenses its film library to other platforms [Reference]. Revenue $40M (2020), $71M, $78M, $57M, $51M, $72M (2025); operating profit -$39M, -$52M, -$55M, -$44M, -$13M, -$7M (2025); last four quarters +$8M with Q2 2026 at $9.2M on $23.2M revenue [Fact, Webull]. No debt; cash and short-term investments $7.0M plus long-term notes receivable $9.1M (Sep 2026). Dividends $4.1M (2024), $22.0M (2025), $0.08-0.085 a quarter in 2026 [Fact, Webull]."
+
+market:
+  price: 2.67              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 60.4   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 5.5
+  short_term_investments: 1.5
+  operating_cash_needed: 5     # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 71.3, net_income: -37.6, dividends: 0, buybacks_net: -149.5, equity_end: 161.9, d_and_a: 28.5, capex: 0.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 78.0, net_income: -50.9, dividends: 0, buybacks_net: 0, equity_end: 117.6, d_and_a: 40.0, capex: 0.1, sbc: , interest_expense: 0, other_adjustments: 3.6}
+  - {year: 2023, revenue: 56.9, net_income: -48.9, dividends: 0, buybacks_net: 0, equity_end: 72.6, d_and_a: 23.4, capex: 0, sbc: , interest_expense: 0, other_adjustments: 19.8}
+  - {year: 2024, revenue: 51.1, net_income: -12.9, dividends: 4.1, buybacks_net: 0.3, equity_end: 57.8, d_and_a: 19.5, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0.2}
+  - {year: 2025, revenue: 71.7, net_income: -6.4, dividends: 22.0, buybacks_net: 0, equity_end: 41.5, d_and_a: 14.7, capex: 0.1, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5     # UNLEVERED [Inference], reference only. Assumes the 2026 licensing gains partly last
+                                   # (last four quarters $8M operating profit); content spending about equal to amortization.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.10
+  growth_1_5: 0.00
+  growth_6_10: 0.00
+  terminal_growth: 0.00
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

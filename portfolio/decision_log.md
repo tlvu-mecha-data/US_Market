@@ -8703,3 +8703,9 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 ## 2026-12-22 — CCLD — Too hard (Duet)
 - CCLD: Too hard. A recent turnaround where preferred holders and lenders come first; profit left for common shareholders is small and uneven.
 - Revisit: after two clean years of profit to common holders and the preferred stock retired.
+
+## 2026-12-22 — CURI: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $2.67 (Dec 21 close). Reference buy price $0.50.
+- Why: losses every year to 2025; profit only from lumpy 2026 licensing; dividend not covered by cash flow; cash down to $7M.
+- Plain-English doc: pending (Claude Docs daily limit).
