@@ -59,3 +59,7 @@ See valuation.md. Not used for a financial; price is ~0.94x total book and ~1.2x
 **Watch (at buy price).** Priced at our buy level on book value and returns; the swing factors are Brazil's rates, the real and competition. Main risk: Brazil's interest rates and currency, and price wars in payments.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Mar 2-3, 2026; same figures as the 20-F): adjusted net income R$2.61B, Q4 2025 ROE 26%, R$3.0B of buybacks retiring 40.3M shares (228M diluted at Q3 2026, used). The credit book doubled to ~R$2.9B with 90-day NPLs up to 5.2% (from 3.5%), and 2027 guidance was cut ~29%; 2026 guidance is adjusted EPS R$10.8-11.4. The model's 22% ROE on tangible book (from the later Q3 2026 6-K) is below what that guidance implies, so it already allows for the weaker outlook. Buy price $6.40 held.

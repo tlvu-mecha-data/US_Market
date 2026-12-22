@@ -10703,3 +10703,6 @@ H1 2026 6-K: operating income $43.3M, double H1 2025. Normal operating profit se
 
 ## 2026-12-22 — CINT — annual-report check (Duet)
 - Checked against the FY2025 annual figures (6-K with FY2025 statements, IFRS, US$): net revenue $489.7M, operating profit $65.6M after $5.0M stock pay, net profit $40.6M; cash $47.9M; loans $122.6M plus $5.2M owed for acquisitions ($127.2M used); diluted shares 133.5M (134.6M used). Acquired amortization was $8.2M, a little under the ~$10M guessed, which would trim owner earnings by about $1M (2%), too small to move the buy price. Buy price $1.84 held.
+
+## 2026-12-22 — STNE — annual-report check (Duet)
+- Checked against the FY2025 annual results (Mar 2-3, 2026; same figures as the 20-F): adjusted net income R$2.61B, Q4 2025 ROE 26%, R$3.0B of buybacks retiring 40.3M shares (228M diluted at Q3 2026, used). The credit book doubled to ~R$2.9B with 90-day NPLs up to 5.2% (from 3.5%), and 2027 guidance was cut ~29%; 2026 guidance is adjusted EPS R$10.8-11.4. The model's 22% ROE on tangible book (from the later Q3 2026 6-K) is below what that guidance implies, so it already allows for the weaker outlook. Buy price $6.40 held.
