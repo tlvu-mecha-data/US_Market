@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Pembina reports in CAD; converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17, same rate as ENB, TRP).
+# Debt on a proportionate basis (incl. share of joint-venture debt): 3.8x x ~C$4.5B adjusted EBITDA ≈ C$17.1B.
+ticker: "PBA"
+name: "Pembina Pipeline Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # western Canadian midstream: crude and NGL pipelines, gas processing (PGI JV), fractionation, export
+                           # terminals; Cedar LNG (late 2028); ~80%+ fee-based [Reference]; marketing arm swings with NGL prices; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Pembina 2027 guidance release (15 Dec 2026, 6-K on sec.gov); Webull close 2026-12-21. FX 1.4449 CAD/USD."
+notes: "TTM adjusted EBITDA C$4.40B (Sep 2026); 2026 at upper end of guidance; 2027 guidance C$4.4-4.7B (incl. ~C$600M Marketing & New Ventures); 2027 capital C$1.27B. Proportionate debt/EBITDA 3.8x (3.7-4.0x exit-2027). Net finance costs C$616M TTM. Cedar LNG in service late 2028; GLEC H2 2030. Preferred shares C$1.72B. Dividend C$2.82 (2025) above EPS C$2.66."
+
+market:
+  price: 51.44
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 582
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), proportionate debt, CAD converted at 1.4449"
+  short_term_debt: 0
+  long_term_debt: 11835            # proportionate debt ~C$17.1B (3.8x EBITDA) [Fact-based: Dec 2026 release]
+  lease_liabilities: 1192          # preferred shares C$1.72B, treated as debt-like
+  cash: 174
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:   # CAD millions
+  - {year: 2019, revenue: 6372, net_income: 1507, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 5953, net_income: -316, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 8627, net_income: 1242, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 11611, net_income: 2971, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6331, net_income: 1776, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7384, net_income: 1864, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7778, net_income: 1694, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1660  # [Inference] unlevered, whole company incl. JV share (same method as ENB/TRP): net income ~C$1.7B
+                                   # (2023-25 average C$1.78B incl. preferred dividends) + ~C$0.47B after-tax interest + share of JV
+                                   # interest ≈ C$2.3-2.5B ≈ US$1.66B. Cross-check (EBITDA C$4.5B - D&A ~C$1.2B) x 0.77 ≈ C$2.5B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Inference] Cedar LNG (2028), Nipisi, Hythe, PGI expansions; ~3-5%/yr EBITDA
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

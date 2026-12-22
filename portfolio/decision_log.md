@@ -8049,3 +8049,6 @@ Watch, buy price $20.65 vs $58.18 (Dec 21 close). P/B-ROE: common BVPS US$30.27,
 - Price $7.29 (Webull 2026-12-22). Book $7.76/share, sustainable ROE ~18%; price within 1% of buy. Expected ~20%/yr.
 - Main risk: Brazil's interest rates and currency, and price wars in payments.
 - Write-up: industries/it_services/STNE/.
+
+## 2026-12-22 — PBA — Watch, buy price $6.41 (Duet, large industrials/materials/energy/utilities lane)
+Watch, buy price $6.41 vs $51.44 (Dec 21 close). Unlevered owner earnings ~US$1.66B. EV US$43B incl. proportionate debt and preferreds, 25.8x. Exit 15x, MOS 30%. Intrinsic $24.64. Expected ~-2.7%/yr. 2027 adjusted EBITDA guide C$4.4-4.7B; leverage 3.8x.

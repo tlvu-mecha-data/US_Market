@@ -1217,6 +1217,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LVS](../industries/restaurants_leisure/LVS/research.md) | restaurants_leisure | neutral | $35.58 | 2026-12-21 | $24.98 | **$4.53** | 685.5% above | 2.8% | — | — | EV/OE 18.7x | 2026-12-21 |
 |  | [RNG](../industries/software/RNG/research.md) | software | neutral | $69.22 | 2026-12-22 | $21.49 | **$8.73** | 693.0% above | -10.4% | — | — | EV/OE 41.3x | 2026-12-22 |
 |  | [LGND](../industries/pharma_biotech/LGND/research.md) | pharma_biotech | tailwind | $289.00 | 2026-12-21 | $92.98 | **$36.27** | 696.9% above | -12.7% | — | — | EV/OE 79.3x | 2026-12-22 |
+|  | [PBA](../industries/energy/PBA/research.md) | energy | neutral | $51.44 | 2026-12-21 | $24.64 | **$6.41** | 701.9% above | -2.7% | — | — | EV/OE 25.8x | 2026-12-22 |
 |  | [ATI](../industries/materials/ATI/research.md) | materials | headwind | $216.01 | 2026-12-19 | $55.73 | **$26.73** | 708.2% above | -17.6% | 30.4% | — | EV/OE 62.5x | 2026-12-22 |
 |  | [AKAM](../industries/software/AKAM/research.md) | software | neutral | $119.34 | 2026-12-21 | $36.52 | **$14.50** | 723.1% above | -10.1% | 11.1% | — | EV/OE 37.7x | 2026-12-22 |
 |  | [UCTT](../industries/semiconductors/UCTT/research.md) | semiconductors | neutral | $36.73 | 2026-12-22 | $20.70 | **$4.45** | 724.9% above | -6.4% | — | -197.2% | EV/OE 24.2x | 2026-12-22 |
