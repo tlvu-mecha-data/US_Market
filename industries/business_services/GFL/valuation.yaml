@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# GFL reports in Canadian dollars (IFRS). All C$ figures converted at C$1.4449 per US$ (Bank of Canada, 17 Dec 2026),
+# including the history, so growth rates are not distorted by the exchange rate.
+
+ticker: "GFL"
+name: "GFL Environmental Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # GAAP losses every year but 2023 (tiny) and 2025 (sale gain), deal-driven growth, ~3.8x net leverage, founder control; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025 (CAD) and Q3 2026 balance sheet; Q3 2026 earnings release (6-K exhibit 99.1, Oct 2026) and 10 Nov 2026 release on the take-private review (6-K exhibit 99.1), sec.gov. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet thread). Q3 2026 (30 Sep 2026, C$): long-term debt 11,657, leases 606, cash 297, equity 11,724, NCI 176, investments 1,851 (mostly the retained stake in GFL Environmental Services, sold Mar 2025). SECURE Waste Infrastructure bought in Q3 2026 with ~75m new shares (shares out 386m -> 461m). Diluted shares incl. preferred as converted 468.5m. 2026 guide (raised 3 times): revenue C$8.055-8.075B, adjusted EBITDA C$2.49B, adjusted FCF ~C$1.02B."
+
+market:
+  price: 38.45             # USD per share, close 2026-12-21 (Webull pre_close during 2026-12-22 session; $38.95 intraday)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 468.5  # 30 Sep 2026 diluted incl. preferred as converted (Q3 2026 release)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted at 1.4449"
+  short_term_debt: 79      # C$114 current debt and leases
+  long_term_debt: 8068     # C$11,657
+  lease_liabilities: 419   # C$606
+  cash: 205                # C$297
+  short_term_investments: 0
+  operating_cash_needed: 55   # ~1% of sales
+  minority_interest: 122   # C$176
+  non_operating_assets: 1281  # C$1,851 long-term investments, mostly the GFL Environmental Services stake [Inference]
+
+# history: Webull annual, C$ converted at 1.4449. Net income GAAP (losses from amortisation of acquired intangibles,
+# debt refinancing, write-downs). 2025 includes a C$3.57B gain on selling Environmental Services (removed in other_adjustments).
+# buybacks_net negative = new shares issued (IPO and follow-ons 2020-21).
+history:
+  - {year: 2020, revenue: 2904, net_income: -763, dividends: 9, buybacks_net: -2797, equity_end: 3930, d_and_a: 857, capex: 296, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3824, net_income: -420, dividends: 12, buybacks_net: -258, equity_end: 3998, d_and_a: 926, capex: 448, sbc: , interest_expense: 222, other_adjustments: 0}
+  - {year: 2022, revenue: 4679, net_income: -216, dividends: 14, buybacks_net: 0, equity_end: 4183, d_and_a: 1050, capex: 540, sbc: , interest_expense: 289, other_adjustments: 0}
+  - {year: 2023, revenue: 5201, net_income: 31, dividends: 17, buybacks_net: 0, equity_end: 5112, d_and_a: 1028, capex: 730, sbc: , interest_expense: 385, other_adjustments: 0}
+  - {year: 2024, revenue: 4249, net_income: -500, dividends: 20, buybacks_net: 0, equity_end: 4998, d_and_a: 1080, capex: 826, sbc: , interest_expense: 357, other_adjustments: 0}
+  - {year: 2025, revenue: 4579, net_income: 2654, dividends: 22, buybacks_net: 2054, equity_end: 5180, d_and_a: 911, capex: 790, sbc: , interest_expense: 315, other_adjustments: -2472}
+
+assumptions:
+  normalized_owner_earnings: 1045  # UNLEVERED, US$. research.md §6: 2027 run-rate adjusted FCF ~C$1.25B (2026 guide C$1.02B
+                                   # + ~8 more months of SECURE + growth) - SBC ~C$0.12B - ~C$0.08B for "one-off" items that recur
+                                   # = levered ~C$1.05B; + after-tax interest ~C$0.46B (~C$0.61B x 0.75) = ~C$1.51B = US$1.045B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] price 5-6%/yr, volume flat, SECURE savings C$25M + C$25-50M, tuck-in deals
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] below WM/RSG/WCN (20x) for leverage, GAAP losses and deal dependence
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

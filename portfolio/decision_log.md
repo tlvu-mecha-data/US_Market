@@ -8228,3 +8228,5 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 ## 2026-12-22 — CGNT — Too hard (Duet)
 - CGNT: Too hard. Profit only just turned positive (~6% operating margin) and the stock is ~56x earnings; customers are governments, so sales are lumpy and politically sensitive.
 - Revisit: after two more years of operating margin above ~12%, or a price near 10x owner earnings (~).
+## 2026-12-22 — GFL — Watch, buy price $15.62 (Duet, large industrials/materials/energy/utilities lane)
+GFL Environmental (Canada, solid waste). Buy price $15.62 vs $38.45 (Dec 21 close), expected ~6.3%/yr. ~24x unlevered owner earnings of ~US$1.05B (2027 run-rate adjusted FCF ~C$1.25B less SBC and recurring one-offs, plus after-tax interest). GAAP losses most years, fails the retained earnings test, 3.8x net leverage, SECURE bought with ~75m new shares in Q3 2026, board rejected buyout offers Nov 2026. High risk, MOS 40%, exit 18x.

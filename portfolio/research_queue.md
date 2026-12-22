@@ -581,6 +581,24 @@ below are free for whichever worker runs out first (rule 5).
 | IM-122 | ~~ZTO~~ | transportation | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $15.68 vs $20.23 (~11.9%/yr; EV ~9x owner earnings; net cash; ~22% above buy price, closest in this lane). Risk: China parcel price wars, China/US and VIE structure | 2026-12-22 |
 | IM-123 | ~~PKX~~ | materials | neutral | Duet | done | Lean pass Duet 2026-12-22: Watch, buy $17.51 vs $51.66 per ADR (~8.4%/yr; P/B 0.39 but ROE ~1-2% in 2024-25; fails 20c). Risk: Chinese steel exports, money-losing battery materials | 2026-12-22 |
 | IM-124 | ~~YPF~~ | energy | neutral | Duet | done | Done Duet 2026-12-22: Too hard (unpredictable cash flow / regulation): Argentine state 51%, losses in 2020, 2023 and 2025 (ARS 1.09T loss in 2025 after write-downs), ARS inflation makes history unreadable, fuel-price and FX controls; Vaca Muerta growth real but 5-10 year profit not estimable | 2026-12-22 |
+| IM-125 | ~~GFL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $15.62 (price $38.45, ~6.3%/yr) | 2026-12-22 |
+| IM-126 | EMA | utilities | tailwind | Duet | to do | Large lane, no write-up yet: Emera (Canada, utilities incl. Tampa Electric), $15.7B (Webull 2026-12-22) | 2026-12-22 |
+| IM-127 | SQM | materials | neutral | Duet | to do | Large lane, no write-up yet: SQM (Chile, lithium, iodine, fertilizer), $13.9B; from IMS-164 (Webull 2026-12-22) | 2026-12-22 |
+| IM-128 | PAAS | materials | neutral | Duet | to do | Large lane, no write-up yet: Pan American Silver (Canada), $13.7B; from IMS-165 (Webull 2026-12-22) | 2026-12-22 |
+| IM-129 | PAC | transportation | tailwind | Duet | to do | Large lane, no write-up yet: Grupo Aeroportuario del Pacifico (Mexico, airports), $13.3B; from IMS-166 (Webull 2026-12-22) | 2026-12-22 |
+| IM-130 | CX | materials | neutral | Duet | to do | Large lane, no write-up yet: Cemex (Mexico, cement), $13.2B; from IMS-167 (Webull 2026-12-22) | 2026-12-22 |
+| IM-131 | KEP | utilities | neutral | Duet | to do | Large lane, no write-up yet: Korea Electric Power, $12.5B; from IMS-168 (Webull 2026-12-22) | 2026-12-22 |
+| IM-132 | AGI | materials | neutral | Duet | to do | Large lane, no write-up yet: Alamos Gold (Canada), $11.5B; from IMS-169 (Webull 2026-12-22) | 2026-12-22 |
+| IM-133 | BEP | utilities | neutral | Duet | to do | Large lane, no write-up yet: Brookfield Renewable Partners, $11.2B; from IMS-170 (Webull 2026-12-22) | 2026-12-22 |
+| IM-134 | FRO | transportation | neutral | Duet | to do | Large lane, no write-up yet: Frontline (tankers), $11.1B; from IMS-171 (Webull 2026-12-22) | 2026-12-22 |
+| IM-135 | EQX | materials | neutral | Duet | to do | Large lane, no write-up yet: Equinox Gold (Canada), $10.9B; from IMS-172 (Webull 2026-12-22) | 2026-12-22 |
+| IM-136 | SUZ | materials | neutral | Duet | to do | Large lane, no write-up yet: Suzano (Brazil, pulp), $10.3B; from IMS-173 (Webull 2026-12-22) | 2026-12-22 |
+| IM-137 | TX | materials | neutral | Duet | to do | Large lane, no write-up yet: Ternium (steel, Mexico/Brazil/Argentina), $10.2B; from IMS-174 (Webull 2026-12-22) | 2026-12-22 |
+| IM-138 | STN | business_services | neutral | Duet | to do | Large lane, no write-up yet: Stantec (Canada, engineering design), $10.0B; from IMS-175 (Webull 2026-12-22) | 2026-12-22 |
+| IM-139 | IAG | materials | neutral | Duet | to do | Large lane, no write-up yet: IAMGOLD (Canada), $9.5B; from IMS-177 (Webull 2026-12-22) | 2026-12-22 |
+| IM-140 | GGB | materials | neutral | Duet | to do | Large lane, no write-up yet: Gerdau (Brazil, steel), $9.0B; from IMS-178 (Webull 2026-12-22) | 2026-12-22 |
+| IM-141 | HMY | materials | neutral | Duet | to do | Large lane, no write-up yet: Harmony Gold (South Africa), $8.9B; from IMS-179 (Webull 2026-12-22) | 2026-12-22 |
+| IM-142 | HBM | materials | neutral | Duet | to do | Large lane, no write-up yet: Hudbay Minerals (Canada, copper), $8.2B; from IMS-180 (Webull 2026-12-22) | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
