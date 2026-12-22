@@ -9445,3 +9445,11 @@ OTLY (Oatly Group AB). Too hard: Losses every year; negative equity; $365M of it
 - Write-up: industries/real_estate/CHCI/.
 ## 2026-12-22 — BGS — Too hard (Duet, loss-making staples pass)
 BGS (B&G Foods, Inc.). Too hard: Net losses 2022-25 on brand write-downs; sales falling; $2.04B debt against a ~$364M market value. Not valued. Source: Webull. Details: industries/food_household/BGS/.
+
+## 2026-12-22 — DOUG — Too hard (Duet)
+- DOUG: Too hard. Home-sales broker that loses money outside one-off gains.
+- Revisit: after a full year of operating profit without one-off items.
+
+## 2026-12-22 — AXR — Too hard (Duet)
+- AXR: Too hard. Tiny land developer; earnings come in uneven sales.
+- Revisit: after three years of steady land and home sales.

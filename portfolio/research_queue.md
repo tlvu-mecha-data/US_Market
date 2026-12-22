@@ -1466,8 +1466,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M292 | ~~SEVN~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
 | M293 | ~~CHCI~~ | real_estate | see industry | Duet | done | Watch, buy $11.81 vs $14.91 (~11%/yr) | 2026-12-22 |
 | M294 | ~~SUNS~~ | real_estate | see industry | Duet | done | Too hard: commercial real estate lender, too new | 2026-12-22 |
-| M295 | DOUG | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Douglas Elliman Inc., $0.13B | 2026-12-22 |
-| M296 | AXR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; AMREP CORP., $0.10B | 2026-12-22 |
+| M295 | ~~DOUG~~ | real_estate | see industry | Duet | done | Too hard: loss-making except one-off gains | 2026-12-22 |
+| M296 | ~~AXR~~ | real_estate | see industry | Duet | done | Too hard: lumpy land sales | 2026-12-22 |
 | M297 | ~~NLOP~~ | real_estate | see industry | Duet | done | Too hard: in wind-down | 2026-12-22 |
 | M-note8 | — | — | — | Duet | note | Added 2026-12-22 19:05 UTC (coordinator: tech is finished, switch to US-listed REITs and real estate under $2B with no verdict, profitable first, biggest first). The financials & REITs mid/small lane (FM rows) had no open rows on any of these names when added. Left out: VMET (mineral royalties, not real estate), loss-makers (later list). Mortgage REITs kept in size order. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
