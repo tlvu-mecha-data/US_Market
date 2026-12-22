@@ -11596,3 +11596,8 @@ Arrow: Q3 2026 release read; record sales $10.7B and Q4 guided higher (near a cy
 
 ## 2026-12-22 — CALY — Too hard (Duet, mid/small consumer)
 CALY (Callaway Golf Company (formerly Topgolf Callaway Brands)). Too hard: Topgolf was split off and shown as a discontinued business with $448M and $1.54B losses in 2025 and 2024; the remaining golf business's debt and cash after the split are not clear from Webull. Not valued. Source: Webull. Details: industries/restaurants_leisure/CALY/.
+
+## 2026-12-22 — EXTR (Extreme Networks) — Watch, buy price $4.58 (Duet)
+- Price $32.96 (Webull 2026-12-22). Second look: enterprise network switches and Wi-Fi at ~68.8x owner earnings (was Too hard). Expected ~-20%/yr.
+- Main risk: an IT spending slowdown hitting orders.
+- Write-up: industries/tech_hardware/EXTR/.
