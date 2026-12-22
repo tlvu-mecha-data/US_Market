@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends Sep 30.
+# Valued on book value and ROE (type financial) like the other utilities. GAAP profit swings with marks on commodity hedges and
+# write-downs (FY2021 high, FY2023 loss of $1.5B on AmeriGas goodwill and hedges); Webull "normal" EPS FY2024-26 was $2.94-3.29.
+ticker: UGI
+name: UGI Corporation
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2026 (September years), Sep 30 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Four parts, gas utility in Pennsylvania and West Virginia, AmeriGas
+  US propane (volumes falling), UGI International LPG in Europe, and Appalachian gas gathering and storage [Reference]. Sep 30,
+  2026 debt 7,216, cash 483.
+market:
+  price: 31.53
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 222
+balance_sheet:
+  short_term_debt: 1102
+  long_term_debt: 6114
+  lease_liabilities: 0
+  cash: 483
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 8
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 6559, net_income: 532, dividends: 275, buybacks_net: 0, equity_end: 4158, d_and_a: 484, capex: 0, sbc: 0}
+- {year: 2021, revenue: 7447, net_income: 1467, dividends: 286, buybacks_net: 0, equity_end: 5599, d_and_a: 502, capex: 0, sbc: 0}
+- {year: 2022, revenue: 10106, net_income: 1073, dividends: 304, buybacks_net: 0, equity_end: 6247, d_and_a: 518, capex: 0, sbc: 0}
+- {year: 2023, revenue: 8928, net_income: -1502, dividends: 308, buybacks_net: 0, equity_end: 4393, d_and_a: 532, capex: 0, sbc: 0}
+- {year: 2024, revenue: 7210, net_income: 269, dividends: 323, buybacks_net: 0, equity_end: 4357, d_and_a: 551, capex: 0, sbc: 0}
+- {year: 2025, revenue: 7287, net_income: 678, dividends: 323, buybacks_net: 0, equity_end: 4881, d_and_a: 561, capex: 0, sbc: 0}
+- {year: 2026, revenue: 7256, net_income: 692, dividends: 322, buybacks_net: 0, equity_end: 5154, d_and_a: 556, capex: 0, sbc: 0}
+financial:
+  bvps: 24.03               # [Fact] equity $5,154m at Sep 30, 2026 / 214.5m shares
+  sustainable_roe: 0.125    # [Inference] normal EPS ~$3.1 on start-of-year book ~$22.3 = ~14%; trimmed for AmeriGas decline
+  retention: 0.50           # [Fact] dividend $1.50 vs normal EPS ~$3.0
+  eps_normalized: 3.00      # [Inference] Webull normal EPS FY2024-26 $2.94, $3.19, $3.29
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.2              # [Inference] ~10x year-5 EPS at 12.5% ROE; trades at 1.3x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # medium-high: propane decline, $7.2B debt, hedge-driven profit swings

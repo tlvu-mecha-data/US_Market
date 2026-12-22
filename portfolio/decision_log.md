@@ -4359,3 +4359,11 @@ Format:
 - Write-up: `industries/tech_hardware/PLXS/`.
 ## 2026-12-22 — FLO (Flowers Foods) — Too hard (Duet)
 - Price $4.56 (close 2026-12-21). Operating profit collapsing in 2026 with $1.68B of debt; dividend halved. Can't tell where profit settles.
+## 2026-12-22 — UGI (UGI Corp) — Watch at $20.67 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $20.67 (20%-a-year price; intrinsic $33.55). Price $31.53 (2026-12-19); ~9.3%/yr expected, mostly the
+  4.8% dividend.
+- Why: gas utility plus AmeriGas propane (shrinking), European LPG and midstream; normal EPS ~$3.2; FY2023 $1.5B loss, debt $7.2B,
+  20c fails on GAAP.
+- Method: P/B-ROE: book $24.03, ROE 12.5%, EPS $3.00, growth 3%, exit 1.2x book, MOS 35%. Webull FY2020-26.
+- Review on: Q1 FY2027 results (early Feb 2027).
