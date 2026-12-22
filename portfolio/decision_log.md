@@ -10959,3 +10959,18 @@ HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consum
 ## 2026-12-22 — More too hard names revisited (Duet)
 - Now Watch: TDW $11.72 ($71.48), MLKN $1.26 ($13.10, ~7%/yr; guidance cut Dec 16), INVX $13.01 ($21.74, ~5%/yr), VTOL $7.17 ($40.08), CTRI $3.70 ($25.40). Their too_hard.md rows removed.
 - Still too hard: PKOH (negative buy price from debt). HMH reason reworded.
+
+## 2026-12-22 — SNEX (StoneX Group) — Watch, buy $25.47 (Duet)
+- Price $36.86 (Webull close 2026-12-19), book $24.24/share (no preferred), ROE 14-25% FY2020-26, no dividend; 20c test ~22c (passes). ~11.5% a year at today's price. Write-up: industries/asset_managers_brokers/SNEX/.
+
+## 2026-12-22 — RITM (Rithm Capital) — Too hard (Duet)
+- Price $8.64 (Webull close 2026-12-19). Levered mortgage REIT, servicer and asset manager; earnings ride on servicing-right marks and funding; book per share flat since 2016. Same treatment as Annaly, AGNC, Starwood. Paper buy $7.50. Write-up: industries/real_estate/RITM/.
+
+## 2026-12-22 — APLE (Apple Hospitality REIT) — Watch, buy $5.82 (Duet)
+- Price $18.72 (Webull close 2026-12-19). Owner earnings ~$365m before interest; debt $1.59bn, 236.1m shares (Sept 2026). Cash flow per share flat for ten years; ~1.9% a year at today's price. Write-up: industries/real_estate/APLE/.
+
+## 2026-12-22 — BWIN (Baldwin Insurance Group) — Too hard (Duet)
+- Price $32.36 (Webull close 2026-12-19). GAAP losses every year 2018-25, operating cash flow near zero, book mostly goodwill. Paper buy $1.57. Write-up: industries/insurance/BWIN/.
+
+## 2026-12-22 — HHH (Howard Hughes Holdings) — Too hard (Duet)
+- Price $73.55 (Webull close 2026-12-19). Lumpy land sales, ROE 2-8%, book per share flat since 2016; Pershing Square is turning it into a holding company. Write-up: industries/real_estate/HHH/.

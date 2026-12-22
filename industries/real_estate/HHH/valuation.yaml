@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HHH
+name: Howard Hughes Holdings Inc.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: Lumpy land and condo sales make yearly profit swing (EPS -$11.13 in 2023, $3.96 in 2024), ROE has been 2-8%, and in 2025 Pershing Square took control to turn it into a diversified holding
+  company, so the future business is not yet known.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $2.90 (25x), book $83.20/share (0.88x), no dividend. EPS $4.73 (2016), -$11.13 (2023, Seaport write-down), $2.21 (2025). Book per share $64.53 (2016) to $63.59 (2025), then up after Pershing
+  Square bought 9m new shares at $100 in May 2025 [Reference]. Spun off Seaport Entertainment in 2024.
+market:
+  price: 73.55
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 59.7
+history:
+- year: 2016
+  revenue: null
+  net_income: 4.73
+  dividends: 0
+  buybacks_net: null
+  equity_end: 64.53
+- year: 2017
+  revenue: null
+  net_income: 3.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 73.56
+- year: 2018
+  revenue: null
+  net_income: 1.32
+  dividends: 0
+  buybacks_net: null
+  equity_end: 72.86
+- year: 2019
+  revenue: null
+  net_income: 1.71
+  dividends: 0
+  buybacks_net: null
+  equity_end: 73.92
+- year: 2020
+  revenue: null
+  net_income: -0.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 67.57
+- year: 2021
+  revenue: null
+  net_income: 1.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 68.62
+- year: 2022
+  revenue: null
+  net_income: 3.65
+  dividends: 0
+  buybacks_net: null
+  equity_end: 71.09
+- year: 2023
+  revenue: null
+  net_income: -11.13
+  dividends: 0
+  buybacks_net: null
+  equity_end: 59.81
+- year: 2024
+  revenue: null
+  net_income: 3.96
+  dividends: 0
+  buybacks_net: null
+  equity_end: 55.4
+- year: 2025
+  revenue: null
+  net_income: 2.21
+  dividends: 0
+  buybacks_net: null
+  equity_end: 63.59
+financial:
+  bvps: 83.2
+  sustainable_roe: 0.06
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

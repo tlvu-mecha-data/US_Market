@@ -1844,15 +1844,15 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-92 | ~~EPRT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.84 (~8.3%/yr at $28.48) | 2026-12-22 |
 | FM-93 | ~~ACT~~ | insurance | neutral | Duet | done | Done 2026-12-22: covered by row 86-4 (another Duet lane): Watch, buy $27.98 | 2026-12-22 |
 | FM-94 | ~~PECO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.78 (~4.4%/yr at $39.49) | 2026-12-22 |
-| FM-95 | RITM | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-95 | ~~RITM~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (levered mortgage REIT; servicing-right marks; paper buy $7.50) | 2026-12-22 |
 | FM-96 | ~~ABCB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.21 (~9.4%/yr at $68.84) | 2026-12-22 |
 | FM-97 | ~~AUB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.78 (~11.4%/yr at $32.10) | 2026-12-22 |
 | FM-98 | ~~AX~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $64.63 (~15.1%/yr at $79.13) | 2026-12-22 |
-| FM-99 | SNEX | asset_managers_brokers | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-100 | BWIN | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-101 | APLE | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-102 | HHH | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-103 | COLD | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-99 | ~~SNEX~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.47 (~11.5%/yr at $36.86) | 2026-12-22 |
+| FM-100 | ~~BWIN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (losses every year; deal-built broker; paper buy $1.57) | 2026-12-22 |
+| FM-101 | ~~APLE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.82 (~1.9%/yr at $18.72) | 2026-12-22 |
+| FM-102 | ~~HHH~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (lumpy land sales; new holding-company plan under Pershing Square; paper buy $21.39) | 2026-12-22 |
+| FM-103 | COLD | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-104 | SKT | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-105 | EBC | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-106 | LAZ | asset_managers_brokers | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |

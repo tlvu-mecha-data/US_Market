@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: RITM
+name: Rithm Capital Corp.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: 'Levered mortgage REIT and asset manager: earnings ride on mortgage-servicing-right marks, rates and funding; book per share is no higher than in 2016 and dropped 26% in 2020; same treatment
+  as Annaly, AGNC, Starwood and Blackstone Mortgage.'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $0.63 (13.7x), book $15.44/share per Webull (includes ~$1.6bn of preferred stock [Reference]; common book roughly $12.50 [Inference]), dividend $1.00 (11.6%). EPS $2.12 (2016), -$3.52 (2020),
+  $1.04 (2025). Operating cash flow negative in 2024 and 2025. Bought asset manager Sculptor (2023) and office owner Paramount Group (2025).
+market:
+  price: 8.64
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 558.4
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.12
+  dividends: 1.98
+  buybacks_net: null
+  equity_end: 13.0
+- year: 2017
+  revenue: null
+  net_income: 3.15
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 15.26
+- year: 2018
+  revenue: null
+  net_income: 2.81
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 16.25
+- year: 2019
+  revenue: null
+  net_income: 1.34
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 17.23
+- year: 2020
+  revenue: null
+  net_income: -3.52
+  dividends: 0.65
+  buybacks_net: null
+  equity_end: 12.83
+- year: 2021
+  revenue: null
+  net_income: 1.51
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 14.15
+- year: 2022
+  revenue: null
+  net_income: 1.8
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 14.66
+- year: 2023
+  revenue: null
+  net_income: 1.1
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 14.5
+- year: 2024
+  revenue: null
+  net_income: 1.67
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 14.97
+- year: 2025
+  revenue: null
+  net_income: 1.04
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 15.17
+financial:
+  bvps: 12.5
+  sustainable_roe: 0.1
+  retention: 0.2
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
