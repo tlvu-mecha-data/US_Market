@@ -2685,3 +2685,15 @@ Format:
 ## 2026-12-22 — LGIH — Too hard (Duet)
 - Price $33.38 (Webull close 2026-12-21), 0.36x book. ~50,300 owned lots (~10 years of closings), net debt 40.6% of capital, operating cash flow negative 2022-2025, 48.9% cancellations in 9M 2026.
 - On normal earnings (~$110M) the debt exceeds the value; it trades on land value. Revisit after two years of positive cash flow and debt <25% of capital. Research: `industries/homebuilders/LGIH/`.
+
+## 2026-12-22 — UTI (Universal Technical Institute) — Watch at $11.40 (Duet)
+
+- Decision: Watch. Buy price $11.40 (20%-a-year price with a 15x exit; intrinsic $21.71 less 40% is $13.03). Price $26.13
+  (2026-12-21); ~1%/yr expected (~9.5% if growth 15%/yr and 18x exit).
+- Why: trade and healthcare schools (UTI + Concorde); revenue $301M FY2020 -> $897M FY2026, starts +7%; ROE 24% in FY2025 but
+  10% in FY2026 as start-up costs for new campuses hit; FY2027 net income guided $0-5M, capex $113M, adj. FCF -$12.6M; 20c fails
+  (tool 14.5c, ~16c per share); federal aid rules risk; shares up 71% since FY2020 (preferred converted).
+- Method: EV/owner earnings ~$60M unlevered (before growth spending); EV $1.45B = 24.2x; growth 10% then 6%, exit 15x, MOS 40%
+  (high risk). Webull FY2020-26 + FY2026 8-K.
+- Review on: starts each quarter, FY2027 results (Nov 2027), new campuses filling; buy below ~$11-13.
+- Plain-English doc: https://claude.ai/artifact/VWjqSpQbH7wpRK3G8qyiKW
