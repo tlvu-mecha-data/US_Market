@@ -7811,3 +7811,6 @@ Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner e
 - Revisit: debt below ~$200M with sales growing.
 - Plain-English doc: pending (Claude Docs daily limit).
 Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$1.3B (dividends from 407 ETR and Managed Lanes + construction cash). EV $42B ex project debt, 32.3x. Growth 9%/yr, exit 25x, MOS 30%. Intrinsic $46.84. Expected ~5.8%/yr. 9M 2026 adjusted EBITDA +21.8% LfL; parent net cash EUR 1.66B.
+## 2026-12-22 — TEO — Too hard (Duet)
+- TEO: Too hard (hyperinflation accounts). Peso figures restated for inflation; profit swings.
+- Revisit: Two years of low inflation in Argentina and steady dollar-equivalent profit.
