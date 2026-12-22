@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FBP
+name: First BanCorp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $2.38 (9.0x), book $12.43/share (1.72x), dividend ~$0.78 (3.6%). ROE on start-of-year book 3.7-10% 2016-20, 12.8-21.5% 2021-25 (lifted partly because unrealized bond losses shrank book in
+  2022). Diluted shares cut from ~218m (2020) to ~149m (2026) by buybacks. EPS $0.43 (2016) to $2.15 (2025). Normal ROE 15%, below 2023-25 as book rebuilds.
+market:
+  price: 21.39
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 149
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.43
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.21
+- year: 2017
+  revenue: null
+  net_income: 0.3
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.64
+- year: 2018
+  revenue: null
+  net_income: 0.92
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 9.41
+- year: 2019
+  revenue: null
+  net_income: 0.76
+  dividends: 0.12
+  buybacks_net: null
+  equity_end: 10.25
+- year: 2020
+  revenue: null
+  net_income: 0.46
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 10.43
+- year: 2021
+  revenue: null
+  net_income: 1.31
+  dividends: 0.31
+  buybacks_net: null
+  equity_end: 10.41
+- year: 2022
+  revenue: null
+  net_income: 1.59
+  dividends: 0.46
+  buybacks_net: null
+  equity_end: 7.25
+- year: 2023
+  revenue: null
+  net_income: 1.71
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 8.85
+- year: 2024
+  revenue: null
+  net_income: 1.81
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 10.19
+- year: 2025
+  revenue: null
+  net_income: 2.15
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 12.56
+financial:
+  bvps: 12.43
+  sustainable_roe: 0.15
+  retention: 0.4
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

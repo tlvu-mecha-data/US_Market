@@ -1172,8 +1172,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-77 | ~~CVBF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.70 (~11%/yr at $19.54) | 2026-12-22 |
 | FM-78 | ~~BANF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $66.82 (~11.2%/yr at $98.75) | 2026-12-22 |
 | FM-79 | ~~CNS~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $36.30 (~5.2%/yr at $62.39) | 2026-12-22 |
-| FM-80 | FBP | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First BanCorp, Puerto Rico bank, 3.2B | 2026-12-22 |
-| FM-81 | AGO | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Assured Guaranty, bond insurer, 2.9B | 2026-12-22 |
+| FM-80 | ~~FBP~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.05 (~7.4%/yr at $21.39) | 2026-12-22 |
+| FM-81 | AGO | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Assured Guaranty, bond insurer, 2.9B | 2026-12-22 |
 | FM-82 | NMIH | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): NMI Holdings, mortgage insurer, 2.8B | 2026-12-22 |
 | FM-83 | CBU | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Community Bank System, NY bank, 2.8B | 2026-12-22 |
 | FM-84 | KMPR | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Kemper, non-standard auto insurer, 1.6B | 2026-12-22 |

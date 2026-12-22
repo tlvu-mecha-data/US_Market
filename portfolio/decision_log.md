@@ -7454,3 +7454,8 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — EVC — Too hard (Duet)
 - EVC: Too hard (changing shape). Losses 2023-2025; 2026 profit leans on election-year ads.
 - Revisit: Two years of profit, including an off-election year, after the digital sales are finished.
+
+## 2026-12-22 — FBP (First BanCorp, Puerto Rico) — Watch, buy price $13.05 (Duet)
+- Price $21.39 (Webull close 2026-12-19), TTM EPS $2.38 (9.0x), book $12.43/share (1.72x), 3.6% yield. Expected ~7.4%/yr.
+- ROE ~19% 2023-25 (normalized 15%); 20c test passes (~36c, helped by buybacks and recovery).
+- Main risk: the Puerto Rico economy, hurricanes and federal funding. Write-up: industries/banks/FBP/.
