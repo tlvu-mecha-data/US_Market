@@ -3761,3 +3761,9 @@ Format:
 - Thesis: precision power for chip tools and AI data centres; record Q3 2026; net cash.
 - Biggest risk: double cycle (chip tools + data centres) at a peak; 20-cent test fails across FY2020-25.
 - Write-up: industries/tech_hardware/AEIS/research.md (Duet mid/small cap tech lane).
+
+## 2026-12-22 — RRC (Range Resources) — Too hard (Duet mid/small cap lane)
+
+- Decision: Too hard. Appalachian gas producer with the same profile as AR and CNX, which the energy study already put in the too
+  hard pile: 10-year ROE 2%, worst year -42%, profit follows gas prices (SEC data in `industries/energy/_industry.md`).
+- Price $45.50 (2026-12-19). Review if it earns steady profit through a gas slump.
