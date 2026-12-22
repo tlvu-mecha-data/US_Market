@@ -3546,3 +3546,9 @@ Format:
 - Thesis: leading warehouse/supply-chain software, no debt, all cash to buybacks, EPS ~22%/yr FY2020-25.
 - Biggest risk: ~56x owner earnings; growth slowed to 4% in FY2025.
 - Write-up: industries/software/MANH/research.md (Duet mid/small cap tech lane).
+
+## 2026-12-22 — PINS (Pinterest) — Watch, buy price $7.50 (Duet)
+- Price: $20.46  Buy price: $7.47  Intrinsic value: $12.45
+- Thesis: 661M users with shopping intent; $1.26B free cash flow, but ~$1.0B a year of stock pay leaves ~$300M for owners.
+- Biggest risk: stock pay; slowing growth (18% -> 12%); debt-funded buyback.
+- Write-up: industries/internet_platforms/PINS/research.md (Duet mid/small cap tech lane).

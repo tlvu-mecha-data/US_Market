@@ -40,22 +40,22 @@ history:
   - {year: 2025, revenue: 4221.8, net_income: 416.9, dividends: 0, buybacks_net: 0, equity_end: 4745.2, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 550 # UNLEVERED. TTM free cash flow: cash from operations $1,328M - capex $66M = $1,262M; less stock
-                                 # pay ~$650M a year (TODO exact; non-cash items are larger in 2026 because of one-off charges) and
-                                 # a normal tax on profit (~$60M more than the ~$20M it pays now) -> ~$550M. GAAP operating profit
-                                 # TTM is only $196M after 2026 charges; FY2025 $320M [Inference]
+  normalized_owner_earnings: 300 # UNLEVERED, after stock pay as a real cost. Stock pay and other non-cash costs ran ~$1.08B over
+                                 # the last 4 quarters (Q3 2026 adjusted EBITDA $339M vs GAAP operating profit $30M). GAAP operating
+                                 # profit TTM $196M (with ~$48M of 2026 charges), FY2025 $320M; normal ~$380M x (1 - 21% tax) =
+                                 # ~$300M. Cross-check: TTM free cash flow $1,262M - ~$1,000M stock pay = ~$260M [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.10               # [Inference] revenue +16% FY2025, ~+11% TTM Q3 2026; ad prices and international users growing
+  growth_1_5: 0.12               # [Inference] revenue +12% in Q3 2026 (Q4 guide +8-12%); profit can grow faster if stock pay falls as a share of sales
   growth_6_10: 0.06
   terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
   payout_ratio: 0.85             # little capital needed; buybacks
   holding_years: 5
-  exit_ev_oe: 15                 # [Guess]
+  exit_ev_oe: 18                 # [Guess] ad platform still growing ~8-10% in year 5
   target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

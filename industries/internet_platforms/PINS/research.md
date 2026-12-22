@@ -2,111 +2,73 @@
 
 | | |
 |---|---|
-| Industry | internet_platforms |
-| Exchange | TODO (NYSE / Nasdaq) |
+| Industry | internet_platforms (visual search and shopping ideas, advertising) |
+| Exchange | NYSE [Reference] |
 | Updated | 2026-12-22 |
-| Status | Researching  <!-- Watch / Hold / Too hard / Rejected --> |
-| Intrinsic value (USD/share) | TODO |
-| Buy price (USD/share) | TODO |
-| Risk / margin of safety | TODO (low 25% / medium 30% / high 40%) |
-| ROE on start-of-year equity (5y avg) | TODO |
-| $ earned per $1 retained (5y) | TODO (hurdle $0.20) |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $12 |
+| Buy price (USD/share) | **$7.50** (close $20.46 before 2026-12-22) |
+| Risk / margin of safety | High / 40% |
+| ROE on start-of-year equity | Low: FY2025 8.8%; FY2024 39% only because of a $1.57B tax release; losses FY2020, 2022, 2023 |
+| $ earned per $1 retained | Not meaningful: accumulated deficit until 2025; GAAP profit small and swinging |
 
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2020-2025, quarters Q4 2025-Q3 2026 and the Q3 2026 balance sheet (data.sec.gov blocked
+> from Duet) [Fact via Webull]; Q3 2026 users, adjusted EBITDA and Q4 guide from a news summary of the Q3 2026 release
+> (Dealroom) [Reference]. TODO: 10-Q for stock pay, 2026 charges and the 2026 acquisition (goodwill +$375M).
 
-## 0. Thesis summary (write last, ≤ 10 lines)
+## 0. Thesis summary
 
-- How it makes money:
-- Why it is a great business (vs peers):
-- Management:
-- Biggest risk:
-- Valuation and buy price:
+- **How it makes money:** ads shown to 661M monthly users who save and search ideas for shopping, home, food and style
+  [Reference: Q3 2026 release summary]. Revenue $4.68B TTM, +12% in Q3 2026; Q4 guide +8-12% [Reference].
+- **Why good:** large, growing user base with buying intent; free cash flow $1.26B TTM; little capital needed [Fact].
+- **What holds it back:** stock pay and other non-cash costs ~$1.0B a year, so real profit is small: Q3 2026 adjusted EBITDA
+  $339M vs GAAP operating profit $30M [Fact; Reference]. Europe ad prices falling; growth slowing from 18% to 12% [Reference].
+  Q1 2026 bought back $1.95B of stock (shares down ~14%), partly with $985M of new debt [Fact].
+- **Valuation:** ~39x owner earnings after stock pay (~$300M). At 12% growth and an 18x exit, 20% a year needs **$8.67**;
+  intrinsic value less 40% is **$7.47**. Expected about −1% a year at $20.46. **Watch.** (Before counting stock pay as a cost,
+  the stock looks cheap at ~9x free cash flow; we don't value it that way.)
 
-## 1. How the business makes money
+## 1. Numbers
 
-### 1.1 Products, customers, channels
-### 1.2 Revenue and operating profit by segment (5–10 years)
-
-| Segment | 20XX | 20XX | 20XX | Operating margin | Source |
-|---|---|---|---|---|---|
-
-### 1.3 Revenue drivers (volume × price) and cost structure
-### 1.4 Capital needs: working capital, maintenance vs growth capex
-
-## 2. Industry and competitive position
-
-### 2.1 Industry structure, size, growth, regulation; tailwind or headwind
-### 2.2 Peers (from `../_industry.md`)
-
-| Metric (5y avg) | PINS | Peer 1 | Peer 2 | Peer 3 |
+| FY | Revenue | Operating profit | Net income | Diluted EPS |
 |---|---|---|---|---|
-| Gross margin | | | | |
-| Operating margin | | | | |
-| ROIC | | | | |
-| ROE (start-of-year equity) | | | | |
-| $ per $1 retained | | | | |
-| Net debt / EBITDA | | | | |
-| CFO / net income | | | | |
-| SBC / revenue | | | | |
-| Industry KPI | | | | |
+| 2021 | 2,578 | 326 | 316 | 0.51 |
+| 2022 | 2,803 | −102 | −96 | −0.14 |
+| 2023 | 3,055 | −126 | −36 | −0.05 |
+| 2024 | 3,646 | 180 | 1,862 (tax release) | 2.38 |
+| 2025 | 4,222 | 320 | 417 | 0.68 |
+| TTM Q3 2026 | 4,680 | 196 | 179 | ~0.30 |
 
-### 2.3 Moat and the numbers that prove it
-### 2.4 (Cyclicals) Cost position, results in bad years
+[Fact: Webull; USD millions except per share.] Cash from operations TTM $1,328M, capex $66M [Fact].
 
-## 3. Management and capital allocation
+## 2. Quality tests
 
-### 3.1 Ownership, board, insiders' stake (proxy statement)
-### 3.2 Honesty: guidance vs results
+- ROE and the 20-cent test fail or can't be applied: GAAP profit is small after stock pay [Fact; Inference].
 
-| Year | Guidance | Actual | Hit? | Company's explanation |
-|---|---|---|---|---|
+## 3. Valuation (detail in `valuation.md`)
 
-### 3.3 Capital allocation, 10 years (where the cash went)
+| Item | Value |
+|---|---|
+| Market cap at $20.46 × 582.7m | $11,922m |
+| + debt $982m − excess cash $1,170m | |
+| EV | ~$11.7B |
+| EV / owner earnings | 39x (2.6% yield) |
+| Growth 1-5 / 6-10 / terminal | 12% / 6% / 3% |
+| Intrinsic value (10% discount) | $12.45 |
+| Highest price for 20%/yr (18x exit) | $8.67; buy price after 40% margin **$7.47** |
+| Expected return at $20.46 | about −1%/yr |
 
-| Period | Operating cash flow | Capex | Acquisitions | Dividends | Buybacks (net of issuance) | SBC | Change in debt |
-|---|---|---|---|---|---|---|---|
+## 4. Red flags and issues
 
-### 3.4 Pay, SBC, related parties, insider trades
+1. Stock pay ~20%+ of revenue [Inference from non-cash items; TODO exact].
+2. Debt-funded buyback in 2026 [Fact].
+3. GAAP losses in Q1-Q2 2026 with unexplained charges and an acquisition (TODO 10-Q) [Fact].
+No signs of dishonest management found in what was read. TODO: 10-K Item 1A.
 
-## 4. Financials and owner earnings
+## 5. Verdict
 
-### 4.1 10-year summary (USD millions)
+**Watch, buy price $7.50** (vs $20.46). Big user base and strong cash flow, but nearly all of it is paid to staff in stock, so
+owners keep little. Revisit if stock pay falls well below 15% of revenue. Review on Q4 2026 results (February 2027).
 
-| Year | Revenue | Net income | CFO | D&A | Capex | SBC | Owner earnings | Equity (end) | ROE (start equity) | Diluted shares (m) | OE/share |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-
-### 4.2 Earnings quality, one-offs, GAAP vs adjusted
-### 4.3 Balance sheet, debt, ability to survive bad years
-
-## 5. Invert: what makes this investment fail?
-
-1.
-2.
-3.
-4.
-5.
-
-### Red flags checked (`methodology/04_red_flags.md`)
-
-- [ ] No serious (★) red flag found
-- Notes:
-
-## 6. Valuation
-
-- Normalised owner earnings: ... USD m (method: ...)
-- EV now: ... → EV/OE ...x (history: low ... / median ... / high ...; industry: ...)
-- Assumptions: growth ...%, reinvestment ROIC ...%, exit EV/OE ...x, discount rate ...%
-- Intrinsic value: ... USD/share; margin of safety ...% → ... USD/share
-- Highest price for 20% a year: ... USD/share
-- **Buy price: ... USD/share** (details: `valuation.md`)
-
-## 7. Decision and what would change it
-
-- Decision:
-- What to watch each quarter:
-- What would prove the thesis wrong (sell / reject):
-
-## Sources read
-
-| Document | Year | Link / file | Notes |
-|---|---|---|---|
+Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)

@@ -799,8 +799,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M5 | ~~LOGI~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $51 (price $97.21, ~3%/yr; slow growth, tariffs) | 2026-12-22 |
 | M6 | ~~NTNX~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $28 (price $50.61, ~7%/yr; stock pay ~13% of revenue) | 2026-12-22 |
 | M7 | ~~MANH~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $84 (price $231.30, ~-1%/yr; ~56x owner earnings) | 2026-12-22 |
-| M8 | PINS | internet_platforms | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; PINTEREST, INC., $11.7B | 2026-12-22 |
-| M9 | BSY | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BENTLEY SYSTEMS INC, $11.3B | 2026-12-22 |
+| M8 | ~~PINS~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $7.50 (price $20.46, ~-1%/yr; stock pay ~$1B a year eats most cash flow) | 2026-12-22 |
+| M9 | BSY | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; BENTLEY SYSTEMS INC, $11.3B | 2026-12-22 |
 | M10 | GWRE | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Guidewire Software, Inc., $11.0B | 2026-12-22 |
 | M11 | RMBS | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; RAMBUS INC, $10.5B | 2026-12-22 |
 | M12 | DOCN | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; DigitalOcean Holdings, Inc., $9.9B | 2026-12-22 |
