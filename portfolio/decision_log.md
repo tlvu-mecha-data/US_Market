@@ -8625,3 +8625,6 @@ Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles
 ## 2026-12-22 — CXDO — Too hard (Duet)
 - CXDO: Too hard. Profit margin is about 4% and the stock is ~41x earnings; growth now comes partly from an acquisition.
 - Revisit: after operating margin passes ~12%, or at ~15x owner earnings.
+
+## 2026-12-22 — GIC — Watch, buy price $27.54 (Duet)
+- Price $44.96 (Dec 19 close), ~6.6%/yr. Owner earnings ~$90M vs EV ~$1.6B; no debt; ROE ~20-30%; fails 20c (flat profit). Details: `industries/business_services/GIC/`.

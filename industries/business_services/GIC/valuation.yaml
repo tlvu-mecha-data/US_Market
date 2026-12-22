@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] net income 2021-25 ~61-79 (ex-2021 one-off gain), TTM ~92 (EPS $2.40 x 38.4M) + depreciation ~8 -
+# capex ~4 = ~90 taken as normal. No debt.
+ticker: GIC
+name: Global Industrial Company
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Sells industrial and facility supplies
+  (shelving, carts, tools, janitorial) online and by catalog to businesses; controlled by the Leeds family [Reference]. No
+  debt, $119M cash [Fact].
+market:
+  price: 44.96
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 38.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 119
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1063, net_income: 70, dividends: 63, buybacks_net: -6, equity_end: 230, d_and_a: 4, capex: 3, sbc: 0}
+- {year: 2022, revenue: 1166, net_income: 78, dividends: 28, buybacks_net: -2, equity_end: 260, d_and_a: 4, capex: 7, sbc: 0}
+- {year: 2023, revenue: 1274, net_income: 71, dividends: 31, buybacks_net: -2, equity_end: 290, d_and_a: 6, capex: 4, sbc: 0}
+- {year: 2024, revenue: 1316, net_income: 61, dividends: 38, buybacks_net: -3, equity_end: 310, d_and_a: 8, capex: 4, sbc: 0}
+- {year: 2025, revenue: 1379, net_income: 72, dividends: 40, buybacks_net: 5, equity_end: 335, d_and_a: 8, capex: 3, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 90
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
