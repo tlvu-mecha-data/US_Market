@@ -4455,3 +4455,8 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 ## 2026-12-22 — PBH (Prestige Consumer Healthcare) — Watch, buy price $1.45 (Duet)
 - Price $49.17 (close 2026-12-21). Unlevered owner earnings ~$265m [Inference], EV/OE ~16.6x. Intrinsic ~$31.72. Expected ~2%/yr.
 - Fails 20-cent test (~9c). Main risk: debt doubled to $2.1B for a 2026 brand purchase; slow growth.
+
+## 2026-12-22 — PATH (UiPath) — Watch, buy price $6.18 (Duet)
+- Price $8.98 (Webull 2026-12-22, near 52-week low $8.84). Owner earnings ~$175M unlevered on GAAP profit (stock pay as cost) [Inference]; EV ~$3.7B = ~21x. Growth 9%/6%, exit 18x, MOS 30%: intrinsic $8.82, ~10%/yr expected.
+- Main risk: AI agents from bigger rivals making simple automation cheap; founder voting control.
+- Write-up: `industries/software/PATH/`.

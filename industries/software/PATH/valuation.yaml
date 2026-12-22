@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PATH"
+name: "UiPath Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # software robots that automate office tasks (RPA), moving to AI agents; AI could make simple bots
+                           # cheap; founder holds super-voting Class B shares
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (Jan year-end), quarters Q4 FY2026-Q3 FY2027 and Q3 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). GAAP operating profit (after ~$300M/yr stock pay) only turned positive in FY2026. FY2026 net income lifted by a $182M tax-asset release. ~$1.43B cash and investments, no debt."
+
+market:
+  price: 8.98              # Webull intraday 2026-12-22 (52-week range $8.84-$18.83)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 530.2  # diluted average Q3 FY2027
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 601.2
+  short_term_investments: 831.4  # 603.6 short-term + 227.8 long-term investments
+  operating_cash_needed: 400     # customers prepay; deferred revenue funds part of cash
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 1308.1, net_income: -89.9, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1610.6, net_income: 282.3, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 175 # UNLEVERED. GAAP operating profit (after stock pay) TTM $220M (12% margin) x (1 - 21% tax) = ~$174M;
+                                 # capex tiny; interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.09               # [Inference] revenue +13% FY2026; GAAP margin rising from ~0% to ~12% in two years
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # buybacks (~$270M in H1 FY2027)
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
