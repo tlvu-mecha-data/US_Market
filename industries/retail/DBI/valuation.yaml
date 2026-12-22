@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DBI"
+name: "Designer Brands Inc."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Shrinking sales, ~$414M debt after debt-funded buybacks, thin margins; no price returns 20% a year"
+risk: high                 # sales shrinking since FY2023; ~$414M debt after debt-funded buybacks; thin margins
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to Q3 FY2027 (31 Oct 2026), balance sheet Q3 FY2027, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). DSW Designer Shoe Warehouse stores (US), The Shoe Company/DSW Canada, and owned brands (Topo Athletic, Keds, Vince Camuto licence) [Reference]. Sales $3.3B (FY2023) to $2.9B (FY2026). Q2 FY2027 operating profit includes a ~$35.5M one-off gain (Webull unusual). ~$318M of buybacks FY2023-25 while debt rose from ~$0 to ~$400M+. Equity history not pulled (blank). Leases (~$633M other liabilities) treated as rent."
+
+market:
+  price: 3.83              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 58.5   # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 7
+  long_term_debt: 407
+  lease_liabilities: 0
+  cash: 36
+  short_term_investments: 0
+  operating_cash_needed: 30   # [Inference]
+  minority_interest: 7
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 3493, net_income: 94, dividends: 73, buybacks_net: 142, equity_end: , d_and_a: 87, capex: 78, sbc: , interest_expense: 7, other_adjustments: 18}
+  - {year: 2021, revenue: 2235, net_income: -489, dividends: 7, buybacks_net: 0, equity_end: , d_and_a: 88, capex: 31, sbc: , interest_expense: 24, other_adjustments: 160}
+  - {year: 2022, revenue: 3197, net_income: 154, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 78, capex: 33, sbc: , interest_expense: 32, other_adjustments: 1}
+  - {year: 2023, revenue: 3315, net_income: 163, dividends: 13, buybacks_net: 148, equity_end: , d_and_a: 81, capex: 55, sbc: , interest_expense: 15, other_adjustments: 20}
+  - {year: 2024, revenue: 3075, net_income: 29, dividends: 12, buybacks_net: 102, equity_end: , d_and_a: 66, capex: 55, sbc: , interest_expense: 32, other_adjustments: 10}
+  - {year: 2025, revenue: 3009, net_income: -11, dividends: 10, buybacks_net: 69, equity_end: , d_and_a: 64, capex: 51, sbc: , interest_expense: 45, other_adjustments: 24}
+  - {year: 2026, revenue: 2893, net_income: -8, dividends: 10, buybacks_net: 0, equity_end: , d_and_a: 59, capex: 32, sbc: , interest_expense: 45, other_adjustments: 14}
+
+assumptions:
+  normalized_owner_earnings: 70    # UNLEVERED [Inference]. Operating profit before one-offs ~$65M (TTM ~$98M less a ~$35M gain;
+                                   # FY2026 ~$62M) x 0.75 after tax = ~49, + D&A ~$59M - capex ~$38M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.00                 # [Inference]
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # dividend small; most cash should go to debt
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

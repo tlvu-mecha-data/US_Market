@@ -7802,3 +7802,11 @@ Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner e
 - Price $75.71 (Webull 2026-12-22). Owner earnings ~$780M; EV ~$9.0B (~11.5x); frontier-market risk. Expected ~0.6%/yr.
 - Main risk: currency falls in Pakistan, Ukraine and Kazakhstan, and the war in Ukraine.
 - Write-up: industries/telecom_cable/VEON/.
+
+
+## 2026-12-22 — DBI: Too hard
+
+- Decision: **Too hard** (leverage, shrinking sales). Price $3.83 (Dec 21 close); intrinsic ~$5.78; no price returns 20% a year.
+- Why: DSW sales down three years; debt ~$414M after debt-funded buybacks; interest ~$45M a year eats most of the operating profit.
+- Revisit: debt below ~$200M with sales growing.
+- Plain-English doc: pending (Claude Docs daily limit).
