@@ -6873,3 +6873,7 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — DRS — Watch $15.57 vs $38.41; ~34x owner earnings; ~1%/yr; 20c ~18c (34c TTM)
 - Biggest risk: price; Leonardo owns ~72%; cash conversion lags profit
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — STGW — Too hard (Duet)
+- Price $10.96 (Webull 2026-12-22). GAAP EPS $0.04 TTM, P/E ~300.
+- Revisit: Two years of GAAP net margin above ~4%.
