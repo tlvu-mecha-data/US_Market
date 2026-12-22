@@ -9458,3 +9458,8 @@ USNA (USANA). Buy $9.61 vs $18.24, expected ~0%/yr. No debt, $179M cash; operati
 
 ## 2026-12-22 — CLW — Too hard (Duet, loss-making staples pass)
 CLW (Clearwater Paper Corporation). Too hard: Paperboard losses before interest 2024-26 after selling tissue; $275M of $567M debt due within a year. Not valued. Source: Webull. Details: industries/materials/CLW/.
+
+## 2026-12-22 — STRW (Strawberry Fields) — Watch, buy price $3.21 (Duet)
+- Price $12.29 (Webull 2026-12-22). Nursing-home REIT, ~11x owner earnings but heavy debt and related-party tenants. Expected ~9%/yr.
+- Main risk: Medicaid cuts hurting tenants, plus currency swings on the shekel bonds.
+- Write-up: industries/real_estate/STRW/.

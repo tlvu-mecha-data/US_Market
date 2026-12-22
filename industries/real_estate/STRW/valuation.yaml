@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "STRW"
+name: "Strawberry Fields REIT, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # REIT owning ~100 skilled-nursing and long-term care homes in the Midwest and South, leased to
+                           # operators (several linked to founder Moishe Gubin); part of its debt is Israeli shekel bonds
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual cash flow FY2022-FY2025, Q3 2026 balance sheet; Q3 2026 results release (finviz copy)"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Cash from operations $51M (2022), 55M, 59M, 90M (2025); interest paid $22M (2022) to $48M (2025). Q3 2026: AFFO $18.8M ($0.34 per share and partnership unit, so ~55M units), FFO negative after a $24.6M currency loss on the shekel bonds [Fact: release]. Only ~14.4M Class A shares are listed; the founder holds most of the ~41M partnership units [Inference from AFFO per unit]. Debt $755M, cash $14M. 2026 acquisition target $100-150M."
+
+market:
+  price: 12.29
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 55     # Class A plus partnership units, from AFFO per unit [Inference]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 755
+  lease_liabilities: 0
+  cash: 14
+  short_term_investments: 0
+  operating_cash_needed: 4
+  minority_interest: 0     # partnership units in share count
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 0, net_income: 16, dividends: 1, buybacks_net: 0, d_and_a: 29, capex: 1, sbc: , interest_expense: 22, other_adjustments: 0}
+  - {year: 2023, revenue: 0, net_income: 20, dividends: 3, buybacks_net: 0, d_and_a: 29, capex: 108, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: 27, dividends: 4, buybacks_net: -31, d_and_a: 34, capex: 114, sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: 33, dividends: 8, buybacks_net: 1, d_and_a: 46, capex: 110, sbc: , interest_expense: 48, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 125 # UNLEVERED. AFFO ~$75M a year (Q3 2026 $18.8M × 4) + interest ~$50M; cash from operations +
+                                  # interest was $138M in 2025; tenants pay upkeep [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.04               # [Inference] rent bumps plus $100-150M of purchases a year
+  growth_6_10: 0.025
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess] nursing-home REIT with related-party tenants
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
