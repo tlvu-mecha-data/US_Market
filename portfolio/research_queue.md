@@ -1467,7 +1467,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-100 | ~~PTON~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $2.69 | 2026-12-22 |
 | CDS-101 | ~~AAP~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $21.06 | 2026-12-22 |
 | CDS-102 | ~~SWIM~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $1.88 | 2026-12-22 |
-| CDS-103 | WEYS | apparel_luxury | neutral | Duet | in progress | Next group 5 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Weyco Group (Florsheim, Nunn Bush shoes) | 2026-12-22 |
+| CDS-103 | ~~WEYS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $27.64 | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 

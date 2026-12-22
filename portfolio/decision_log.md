@@ -8025,3 +8025,10 @@ Watch, buy price $29.55 vs $60.64 (Dec 21 close, per ADR). Through-cycle owner e
 - Price $57.80 (Webull 2026-12-22). Owner earnings ~$65M; EV ~$1.85B (~28x). Expected ~6%/yr.
 - Main risk: rand weakness and slower subscriber growth.
 - Write-up: industries/software/KARO/.
+
+
+## 2026-12-22 — WEYS: Watch at $27.64
+
+- Decision: **Watch**, buy price $27.64 (20%/yr price; intrinsic $39.17, 25% MOS $29.38). Price $42.80 (Dec 21 close), ~5%/yr expected.
+- Why: Florsheim, Nunn Bush, BOGS; no debt, $93M cash; flat profit ~$21-30M a year; 2026 lifted by a likely tariff refund.
+- Plain-English doc: pending (Claude Docs daily limit).

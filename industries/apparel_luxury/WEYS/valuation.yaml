@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WEYS"
+name: "Weyco Group, Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # no debt, ~$93M cash, steady men's shoe brands; family-run for generations
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026, balance sheets, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Men's dress and casual shoes: Florsheim, Nunn Bush, Stacy Adams, BOGS and BOGS/Forsake outdoor; Florsheim Australia retail [Reference]. Florsheim family (Thomas Florsheim Jr.) runs it [Reference]. Q2 2026 shows cost of goods of only $3.1M on $62.2M sales plus a $15.3M one-off expense (Webull) - likely a large tariff refund booked in cost of goods [Inference]; TODO: need the 10-Q. Q3 2026 operating margin 17.8% vs ~10-13% normally. 2024 cash flow shows ~$22M other financing outflow (possibly a special dividend [Inference])."
+
+market:
+  price: 42.80             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 9.65   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 91
+  short_term_investments: 2
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 2     # long-term marketable securities (Webull lt investments)
+
+history:
+  - {year: 2019, revenue: 304, net_income: 21, dividends: 9, buybacks_net: 5, equity_end: 210, d_and_a: 3, capex: 7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 195, net_income: -8, dividends: 12, buybacks_net: 2, equity_end: 188, d_and_a: 3, capex: 3, sbc: , interest_expense: 0, other_adjustments: 3}
+  - {year: 2021, revenue: 268, net_income: 21, dividends: 9, buybacks_net: 3, equity_end: 201, d_and_a: 3, capex: 1, sbc: , interest_expense: 0, other_adjustments: 1}
+  - {year: 2022, revenue: 352, net_income: 30, dividends: 7, buybacks_net: 4, equity_end: 224, d_and_a: 3, capex: 2, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2023, revenue: 318, net_income: 30, dividends: 9, buybacks_net: 4, equity_end: 244, d_and_a: 3, capex: 3, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2024, revenue: 290, net_income: 30, dividends: 10, buybacks_net: 1, equity_end: 246, d_and_a: 3, capex: 1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 276, net_income: 23, dividends: 8, buybacks_net: 5, equity_end: 240, d_and_a: 3, capex: 2, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 27    # UNLEVERED [Inference]. Operating profit ~$35M (2022-24 $37-41M, 2025 $29M; 2026 lifted by one-offs)
+                                   # x 0.75 after tax = ~26, + D&A ~$3M - capex ~$2M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.01                 # [Inference]
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
