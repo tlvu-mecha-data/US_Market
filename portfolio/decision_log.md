@@ -7715,3 +7715,10 @@ Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.
 ## 2026-12-22 — RBBN — Too hard (Duet)
 - RBBN: Too hard. Operating losses in 2026; 2025 profit was a tax benefit.
 - Revisit: Two years of GAAP operating profit above ~8% of revenue without tax benefits.
+
+
+## 2026-12-22 — RCKY: Watch at $15.47
+
+- Decision: **Watch**, buy price $15.47 (20%/yr price; intrinsic $39.99, 35% MOS $26.00). Price $45.51 (Dec 21 close), ~3%/yr expected.
+- Why: work and western boots; debt from the 2021 Muck/XtraTuf deal cut to $116M; ROE ~8%, fails the retained earnings test; 2026 profit lifted by ~$20M of one-off gains.
+- Plain-English doc: pending (Claude Docs daily limit).

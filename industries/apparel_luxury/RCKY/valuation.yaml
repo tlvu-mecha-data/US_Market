@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RCKY"
+name: "Rocky Brands, Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # debt from the 2021 Muck/XtraTuf purchase, cut from $270M to $116M; tariffs on imported boots
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Work, western, outdoor and military boots: Rocky, Georgia Boot, Durango, Lehigh (safety shoe programs), and Muck, XtraTuf, Servus, NEOS bought from Honeywell in 2021 for ~$230M with debt [Reference]. Q2 and Q3 2026 include one-off gains of $18.0M and $2.5M (Webull unusual; possibly tariff refunds [Inference], TODO: need 10-Q). Plants in the Dominican Republic and Puerto Rico plus sourcing from Asia [Reference]."
+
+market:
+  price: 45.51             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 7.62   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8
+  long_term_debt: 108
+  lease_liabilities: 0
+  cash: 2
+  short_term_investments: 0
+  operating_cash_needed: 2    # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 270, net_income: 17, dividends: 4, buybacks_net: 1, equity_end: 165, d_and_a: 5, capex: 8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 277, net_income: 21, dividends: 4, buybacks_net: 3, equity_end: 180, d_and_a: 5, capex: 12, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 514, net_income: 21, dividends: 4, buybacks_net: -1, equity_end: 198, d_and_a: 11, capex: 21, sbc: , interest_expense: 8, other_adjustments: 12}
+  - {year: 2022, revenue: 615, net_income: 20, dividends: 5, buybacks_net: -1, equity_end: 215, d_and_a: 12, capex: 7, sbc: , interest_expense: 18, other_adjustments: 5}
+  - {year: 2023, revenue: 462, net_income: 10, dividends: 5, buybacks_net: -1, equity_end: 224, d_and_a: 11, capex: 4, sbc: , interest_expense: 21, other_adjustments: 4}
+  - {year: 2024, revenue: 454, net_income: 11, dividends: 5, buybacks_net: -1, equity_end: 232, d_and_a: 10, capex: 5, sbc: , interest_expense: 14, other_adjustments: 7}
+  - {year: 2025, revenue: 482, net_income: 22, dividends: 5, buybacks_net: -1, equity_end: 252, d_and_a: 10, capex: 7, sbc: , interest_expense: 7, other_adjustments: 7}
+
+assumptions:
+  normalized_owner_earnings: 33    # UNLEVERED [Inference]. Operating profit before one-offs ~$40M (2022 $49M, 2023 $40M, 2024 $35M,
+                                   # 2025 $41M, TTM ~$35M) x 0.79 after tax = ~32, + D&A ~$10M - capex ~$8M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # dividend small; most cash goes to debt paydown
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
