@@ -51,3 +51,6 @@ No proof yet that profit recovers; founder control; small and thinly traded.
 
 ## 10. Peers
 Land-light like NVR, far lower returns. Better small-builder value: MHO ($101, ~17%), GRBK ($36.48, ~14%).
+
+## Filing check (2026-12-22)
+- Built from the company's latest results release in the original write-up (see source line). Rechecked the starting figure: operating profit or normal net income plus after-tax interest only on debt that is counted in EV, with stock pay left inside and no interest earned on cash counted twice (cash is small, or net interest was added back). **Buy price holds at $4.56.**

@@ -92,3 +92,6 @@ Margin of safety 35% (medium-high risk): unique assets, but leveraged and expose
 ## 8. Decision
 
 **Watch, buy price $41.13** (close $93.29 on Dec 21, 2026; needs a fall of about 56%). Fairly priced on our intrinsic value and about 10% a year from here, but short of the 20% target, with heavy debt and stalled growth. Review on Q4 2026 results (Feb 2027).
+
+## Filing check (2026-12-22)
+- Built from the company's latest results release in the original write-up (see source line). Rechecked the starting figure: operating profit or normal net income plus after-tax interest only on debt that is counted in EV, with stock pay left inside and no interest earned on cash counted twice (cash is small, or net interest was added back). **Buy price holds at $41.13.**

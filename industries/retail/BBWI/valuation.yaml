@@ -11,7 +11,7 @@ risk: medium               # ~1,800 US/Canada stores selling its own soaps, loti
                            # international partners [Reference]; makes most products through a US supplier campus [Reference]
 tailwind: neutral          # mall traffic weak; frequent promotions [Inference]
 updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2026 (fiscal years end ~Jan 31) and quarters to Q3 2026 (Oct 31, 2026); Webull news (Benzinga) Dec 7, 2026; Webull price. 10-K not read (lean pass)"
+source: "Webull annual statements FY2021-FY2026 (fiscal years end ~Jan 31) and quarters to Q3 2026 (Oct 31, 2026); Webull news (Benzinga) Dec 7, 2026; Webull price. Q3 2026 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Q1-Q2 2026 included $148M of one-off gains (Webull unusual). JPMorgan cut the stock to Underweight on Dec 7, 2026 and expects FY2027 (year to Jan 2027) EPS ~$2.43 and operating margin ~11.6% [Reference: Benzinga via Webull]. Negative equity from the 2021 spin-off of Victoria's Secret and ~$3.7B of buybacks FY2022-26 (Webull). GAAP operating profit is after stock-based pay."
 
 market:

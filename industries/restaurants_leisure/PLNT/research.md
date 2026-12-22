@@ -94,3 +94,6 @@ Margin of safety 35% (medium-high risk): a simple, growing brand, but leveraged 
 ## 8. Decision
 
 **Watch, buy price $30.50** (close $53.76 on Dec 21, 2026; needs a fall of about 43%). The closest pick in this group to a buy price, but the 20-cent test fails once debt is counted. Review on Q4 2026 results (late Feb 2027).
+
+## Filing check (2026-12-22)
+- Built from the company's latest results release in the original write-up (see source line). Rechecked the starting figure: operating profit or normal net income plus after-tax interest only on debt that is counted in EV, with stock pay left inside and no interest earned on cash counted twice (cash is small, or net interest was added back). **Buy price holds at $30.50.**

@@ -69,3 +69,6 @@ write-down; 2025 includes $159M of unusual charges.
 
 - Webull statements and snapshot (2026-12-21/22).
 - Q3 2026 release: https://www.sec.gov/Archives/edgar/data/0000350698/000162828026068426/anearningsrelease93026ex991.htm
+
+## Filing check (2026-12-22)
+- Built from the company's latest results release in the original write-up (see source line). Rechecked the starting figure: operating profit or normal net income plus after-tax interest only on debt that is counted in EV, with stock pay left inside and no interest earned on cash counted twice (cash is small, or net interest was added back). **Buy price holds at $76.80.**

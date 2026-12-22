@@ -39,3 +39,6 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 **Watch, buy price $10.80.** Cheap on mid-cycle earnings, but today's profit is near zero and the company just added debt for a deal.
 
 Revisit if: operating profit back above ~$80M a year, or price near $11-13.
+
+## Filing check (2026-12-22)
+- Built from the company's latest results release in the original write-up (see source line). Rechecked the starting figure: operating profit or normal net income plus after-tax interest only on debt that is counted in EV, with stock pay left inside and no interest earned on cash counted twice (cash is small, or net interest was added back). **Buy price holds at $10.80.**

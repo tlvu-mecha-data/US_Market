@@ -55,3 +55,6 @@ Thin margins; rising debt; rate-sensitive buyers; heavy incentives.
 
 ## 10. Peers
 TOL $94 (~12%), PHM $84 (~12%), DHI $86 (~10%), NVR $3,455 (~11%), MTH $38 (~13%/~6%), LEN $34 (~8%), KBH $16.56 (~10%/~-1%).
+
+## Filing check (2026-12-22)
+- Built from the company's latest results release in the original write-up (see source line). Rechecked the starting figure: operating profit or normal net income plus after-tax interest only on debt that is counted in EV, with stock pay left inside and no interest earned on cash counted twice (cash is small, or net interest was added back). **Buy price holds at $16.56.**

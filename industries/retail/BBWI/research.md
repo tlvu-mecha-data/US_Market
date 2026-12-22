@@ -50,3 +50,7 @@
 ## Outcome
 
 **Watch, buy price $6.43** (price $13.92, ~11.7%/yr expected). Cheap on cash flow but heavily indebted with margins under pressure.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 2026 results (8-K exhibit 99.1, Nov 2026): Q3 sales $1,577M (-1.0%), operating income $108M reported / $121M adjusted; year to date operating income $555M reported including an $88M interchange settlement gain, $497M adjusted; operating cash flow $251M, capex $155M; cash $318M, long-term debt $3,367M ($542M repaid), diluted shares 202M, buybacks $59M plus a new $500M program. FY2026 guide: adjusted EPS $2.60-2.80, free cash flow $600M.
+- Starting figure: operating profit before one-off gains, after stock pay; cash is modest, so no interest double count. Cross-check [Inference]: guided free cash flow $600M less ~$50M stock pay plus ~$220M after-tax interest = ~$770M, above the $680M used. Debt, cash and shares match. **Buy price holds at $6.43.**
