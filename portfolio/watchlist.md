@@ -301,6 +301,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [NGVC](../industries/retail/NGVC/research.md) | retail | neutral | $27.88 | 2026-12-21 | $27.63 | **$16.07** | 73.4% above | 6.9% | 19.7% | 35.0% | EV/OE 14.4x | 2026-12-22 |
+|  | [NGG](../industries/utilities/NGG/research.md) | utilities | tailwind | $79.74 | 2026-12-21 | $65.61 | **$45.93** | 73.6% above | 8.7% | 14.1% | 9.4% | P/B 1.52x | 2026-12-22 |
 |  | [YOU](../industries/software/YOU/research.md) | software | neutral | $57.14 | 2026-12-22 | $47.96 | **$32.80** | 74.2% above | 5.6% | — | — | EV/OE 29.3x | 2026-12-22 |
 |  | [WGO](../industries/autos/WGO/research.md) | autos | negative | $22.61 | 2026-12-21 | $35.25 | **$12.95** | 74.6% above | 11.6% | 12.0% | -67.7% | EV/OE 9.9x | 2026-12-22 |
 |  | [SLF](../industries/insurance/SLF/research.md) | insurance | neutral | $67.72 | 2026-12-22 | $55.76 | **$38.67** | 75.1% above | 6.3% | 13.6% | 7.8% | P/B 1.99x | 2026-12-22 |

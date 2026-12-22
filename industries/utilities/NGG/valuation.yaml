@@ -1,0 +1,45 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# 1 NGG ADR = 5 ordinary shares. Fiscal year ends 31 March (FY2026 = year to Mar 2026). History in GBP (whole company);
+# per-ADR valuation in USD at ~1.328 USD per GBP (implied by Webull BVPS $52.49 vs book £39.3B / 995M ADRs).
+ticker: "NGG"
+name: "National Grid plc (ADR)"
+industry: "utilities"
+type: financial            # valued like other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # regulated UK electricity transmission (RIIO) and US networks (New York, Massachusetts); £70B+ five-year
+                           # capex; 2024 £7B rights issue and scrip dividends dilute; regulatory gearing ~61%; FX
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (GBP, March year-end); National Grid half-year results 2026/27 (Nov 2026, via James Sharp RNS copy); Webull snapshot (BVPS) and close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "H1 2026/27 underlying EPS 36.5p (+22%), underlying operating profit £2.59B, capital investment £6.7B (+33%). FY2026/27 underlying EPS guided +15-16% from 78.0p (FY2025/26). Five-year frame to 2030/31: >=£70B capex, ~10%/yr asset growth, 8-10%/yr underlying EPS growth; dividend grows with UK CPIH. Grain LNG and US renewables sold in FY2025/26. Share count rose from ~3.65B (2022) to ~4.97B after the 2024 rights issue and scrip."
+
+market:
+  price: 79.74
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 1005
+
+history:   # GBP millions, whole company, fiscal years ending March
+  - {year: 2020, revenue: 14540, net_income: 1264, dividends: , buybacks_net: , equity_end: 19771, d_and_a: 1640, capex: }
+  - {year: 2021, revenue: 13665, net_income: 1640, dividends: , buybacks_net: , equity_end: 19839, d_and_a: 1485, capex: }
+  - {year: 2022, revenue: 18260, net_income: 2353, dividends: , buybacks_net: , equity_end: 23833, d_and_a: 1782, capex: }
+  - {year: 2023, revenue: 21659, net_income: 7797, dividends: , buybacks_net: , equity_end: 29538, d_and_a: 1984, capex: }
+  - {year: 2024, revenue: 19850, net_income: 2290, dividends: , buybacks_net: , equity_end: 29867, d_and_a: 2061, capex: }
+  - {year: 2025, revenue: 18378, net_income: 2902, dividends: , buybacks_net: , equity_end: 37803, d_and_a: 2175, capex: }
+  - {year: 2026, revenue: 17687, net_income: 3241, dividends: , buybacks_net: , equity_end: 39299, d_and_a: 2247, capex: }
+
+financial:
+  bvps: 52.49               # [Fact] Webull snapshot BVPS (USD per ADR)
+  sustainable_roe: 0.11     # [Inference] FY2026/27 underlying EPS ~90p x5 = £4.50/ADR ≈ $5.98 on $52.49 book ≈ 11.4%;
+                            # statutory ROE 8-10% most years (FY2023 boosted by the UK gas transmission sale)
+  retention: 0.46           # [Inference] dividend ~48.5p vs EPS ~90p
+  eps_normalized: 5.98      # [Fact-based] FY2026/27 guide: 78.0p +15.5% ≈ 90.1p per share x5 = £4.50 per ADR at 1.328
+  growth_1_5: 0.07          # [Inference] company targets 8-10%/yr; trimmed for scrip dilution, rate-review and FX risk
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  exit_pb: 1.5              # [Inference] trades ~1.53x book, ~13x FY2027 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

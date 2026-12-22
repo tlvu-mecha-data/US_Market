@@ -7637,3 +7637,5 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $1.95 (Webull 2026-12-22). Owner earnings ~$60M; EV ~$0.52B (~8.6x); unexplained 66% stock fall. Expected ~4.8%/yr.
 - Main risk: publishers losing traffic to AI search, or losing a big partner.
 - Write-up: industries/internet_platforms/TBLA/.
+
+Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49, sustainable ROE 11%, EPS ~$5.98 (FY2026/27 guide ~90p x5), growth 7%/yr, exit 1.5x book, MOS 30%. Intrinsic $65.61. Expected ~8.7%/yr. Fails 20-cent test (~9c, rights issue 2024).
