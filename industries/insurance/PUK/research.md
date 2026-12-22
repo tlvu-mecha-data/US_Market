@@ -31,3 +31,9 @@ Financial model: book $15.77 per ADR, sustainable ROE 13%, normal EPS $2.05, gro
 
 ## 6. Decision
 Watch at $16.44. Good Asian growth franchise at a fair price; needs about a 32% fall.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] HY2026 fact sheet (prudentialplc.com, Aug 26, 2026): adjusted operating profit after tax $1.5B, up 17%; gross operating free surplus generation $1.8B, up 15%; average shares down 4% from buybacks; 2026 buyback raised to $1.2B (extra ~$0.3B tied to selling part of the ICICI Prudential asset-management stake); dividend up 15%.
+- [Inference] Half-year operating profit x 2 = ~$3.0B, about $2.35 a US ADR (1 ADR = 2 shares, ~2.55B shares, TODO: exact count from the half-year report), above our $2.05 normalised EPS. Our 13% ROE stays below the ~15% this implies. No perpetual debt is mentioned in equity.
+- Result: buy price **$16.44 held**; ~10% a year at $24.12. Still Watch.
