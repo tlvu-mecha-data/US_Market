@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SWIM"
+name: "Latham Group, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # new-pool installs swing with housing and rates; ~$295M debt; private-equity owners since 2018 IPO 2021
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters to Q3 2026, balance sheet Q3 2026, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Largest US maker of in-ground pools: fibreglass pools, vinyl liners and steel kits, plus pool covers, sold through dealers [Reference]. IPO April 2021; Pamlico Capital and Wynnchurch remain large holders [Reference]. Sales $696M peak (2022) to $509M (2024), $546M (2025). Very seasonal (Q1 and Q4 losses). Operating profit includes ~$22M a year of intangible amortisation from the 2018 buyout [Inference from D&A gap]. Interest ~$20M a year."
+
+market:
+  price: 8.66              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 119.8  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 3
+  long_term_debt: 292
+  lease_liabilities: 0
+  cash: 95
+  short_term_investments: 0
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 28    # equity-method investment (Webull long-term investments)
+
+history:
+  - {year: 2020, revenue: 403, net_income: 16, dividends: 0, buybacks_net: -66, equity_end: , d_and_a: 25, capex: 16, sbc: , interest_expense: 18, other_adjustments: 0}
+  - {year: 2021, revenue: 630, net_income: -62, dividends: 110, buybacks_net: -118, equity_end: , d_and_a: 32, capex: 25, sbc: , interest_expense: 22, other_adjustments: 0}
+  - {year: 2022, revenue: 696, net_income: -6, dividends: 0, buybacks_net: 23, equity_end: , d_and_a: 38, capex: 40, sbc: , interest_expense: 12, other_adjustments: 3}
+  - {year: 2023, revenue: 566, net_income: -2, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 41, capex: 33, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2024, revenue: 509, net_income: -18, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 44, capex: 20, sbc: , interest_expense: 21, other_adjustments: 0}
+  - {year: 2025, revenue: 546, net_income: 11, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 51, capex: 37, sbc: , interest_expense: 21, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 50    # UNLEVERED, mid-cycle [Inference]. Operating profit ~$45M (2020 $40M, 2022 $38M, 2025 $31M, TTM ~$31M
+                                   # before one-offs) x 0.76 after tax = ~34, + D&A ~$51M (incl. ~$22M amortisation) - capex ~$35M.
+                                   # Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Inference] recovery in new pools and fibreglass share gains
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

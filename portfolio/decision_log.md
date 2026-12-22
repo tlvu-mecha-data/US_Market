@@ -8005,3 +8005,9 @@ Too hard (unpredictable cash flow). Gold Fields (South Africa, Australia, Ghana,
 - Revisit: Two years of profit after interest without one-off gains, or a filing-based view of the DayOne stake's value.
 ## 2026-12-22 — LBRT — Too hard; fracking services, losses in 2020 and 2021, operating profit $762M (2023) to $73M (2025) ($12.60); no deep dive
 - Same rule as other oil services with losses in 2020-22 (Duet mid/small cap lane).
+
+## 2026-12-22 — SWIM: Watch at $1.88
+
+- Decision: **Watch**, buy price $1.88 (20%/yr price; intrinsic $4.36, 40% MOS $2.62). Price $8.66 (Dec 21 close), below 0%/yr expected.
+- Why: largest US pool maker; operating profit only ~$30M on ~$550M sales after the post-2022 slump; debt $295M; EV ~24x mid-cycle owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).
