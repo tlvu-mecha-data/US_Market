@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DAN"
+name: "Dana Incorporated"
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow: continuing business lost money after tax 2022-25 and TTM; value depends on a turnaround after the Off-Highway sale"
+risk: high                 # axles, driveshafts, transmissions parts, seals and heat management for light vehicles and trucks [Reference];
+                           # sold its Off-Highway business (to Allison Transmission, closed Q1 2026) [Reference; Webull shows a $1.1B gain in Q1 2026]
+tailwind: neutral          # truck/pickup volumes and EV programs cut back; cost cutting under way [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Continuing operations lost money after tax in 2022-2025 and TTM (-$68M) because of charges (~$180M TTM) and a very high tax rate (taxes owed in profitable countries, losses elsewhere) [Fact: Webull; Inference]. Off-Highway sale cash was used to cut debt ($3.2B -> $1.6B) and buy back stock (~145M -> 97.5M shares). Pension and other liabilities not checked. Close to too hard."
+
+market:
+  price: 21.21             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 98.0   # 97.5M total shares Dec 2026; Q3 diluted 105.5M (before later buybacks)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 736
+  long_term_debt: 839
+  lease_liabilities: 0
+  cash: 321
+  short_term_investments: 0
+  operating_cash_needed: 250   # [Inference] ~3% of sales
+  minority_interest: 60
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 8620, net_income: 226, dividends: 58, buybacks_net: 25, equity_end: 1873, d_and_a: 339, capex: 426, sbc: , interest_expense: 112, other_adjustments: 326}
+  - {year: 2020, revenue: 7106, net_income: -31, dividends: 15, buybacks_net: 0, equity_end: 1758, d_and_a: 365, capex: 326, sbc: , interest_expense: 129, other_adjustments: 113}
+  - {year: 2021, revenue: 8945, net_income: 197, dividends: 58, buybacks_net: 23, equity_end: 1922, d_and_a: 389, capex: 369, sbc: , interest_expense: 122, other_adjustments: -17}
+  - {year: 2022, revenue: 10156, net_income: -242, dividends: 58, buybacks_net: 25, equity_end: 1551, d_and_a: 388, capex: 440, sbc: , interest_expense: 117, other_adjustments: 198}
+  - {year: 2023, revenue: 7613, net_income: 38, dividends: 58, buybacks_net: 0, equity_end: 1575, d_and_a: 416, capex: 501, sbc: , interest_expense: 137, other_adjustments: 29}
+  - {year: 2024, revenue: 7734, net_income: -57, dividends: 58, buybacks_net: 0, equity_end: 1333, d_and_a: 422, capex: 380, sbc: , interest_expense: 145, other_adjustments: 99}
+  - {year: 2025, revenue: 7500, net_income: 85, dividends: 54, buybacks_net: 650, equity_end: 840, d_and_a: 357, capex: 214, sbc: , interest_expense: 171, other_adjustments: 60}
+
+assumptions:
+  normalized_owner_earnings: 220   # UNLEVERED [Inference]. Continuing operating profit TTM $218M after ~$180M of charges; normal ~$350M before
+                                   # interest, less ~35% effective tax (taxes owed where profitable) ~= $230M; D&A (~$280M) about covers
+                                   # capex (~$220M) with some left for pensions and restructuring cash.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.35
+  growth_1_5: 0.02                 # [Inference] cost cuts vs flat car and truck volumes
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

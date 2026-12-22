@@ -5629,3 +5629,10 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — WMK (Weis Markets) — Watch at $32.31 (Duet mid/small lane)
 - Price $70.82 (close 2026-12-21); about −3%/yr. No debt, but operating income down from $163m (2020) to $114m (2025). EV ~19x owner earnings ~$80m. Fails 20c.
+## 2026-12-22 — DAN (Dana) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). No buy price: the 20%-a-year price is below zero; reference intrinsic ~$10.31. Price $21.21 (2026-12-21).
+- Why: after the Off-Highway sale the remaining business lost money after tax (TTM ~-$68M), charges every year, very high tax rate; debt $1.6B.
+- Method: reference EV/owner earnings ~$220M unlevered if normal; EV $3.64B = 16.6x; growth 2%/1%, exit 9x, MOS 40%.
+- Review on: two years of steady after-tax profit.
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
