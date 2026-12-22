@@ -6902,3 +6902,5 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — TU — Too hard (leverage; intrinsic ~0 vs $9.81)
 - Biggest risk: debt, dilution
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ABEV (Ambev) — Watch at $1.90 (Duet foreign lane)
+- Price $2.62; ~10x owner earnings ~$3.5bn; net cash; currency risk (MOS 35%). ~10.6%/yr in USD if the real holds.

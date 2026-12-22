@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 1 share).
+# history: BRL billions (ratios only). FX used: USD/BRL 5.168 [Inference: Webull's USD book value per ADR vs BRL book value].
+
+ticker: "ABEV"
+name: "Ambev S.A. (ADR)"
+industry: "beverages"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (BRL) income, cash flow 2023-2025, Q3 2026 balance sheet; Webull snapshot (pre_close = close 2026-12-21). TODO: need 20-F check of normalized EBITDA and Brazil tax disputes."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). ~62% owned by AB InBev [Reference]. Owner earnings ~BRL 18.3bn (~$3.54bn) = operating profit BRL 22.8bn after ~22% tax (low thanks to interest-on-equity deductions), plus D&A above capex in part, less outside holders [Inference]. Net cash ~BRL 19bn. Value in USD falls when the real weakens, hence 35% margin of safety."
+
+market:
+  price: 2.62
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 15684
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), BRL / 5.168"
+  short_term_debt: 193      # BRL 1.0bn
+  long_term_debt: 42        # BRL 0.2bn
+  lease_liabilities: 291    # BRL 1.5bn
+  cash: 4240                # BRL 21.9bn
+  short_term_investments: 0
+  operating_cash_needed: 600
+  minority_interest: 106
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 58.4, net_income: 11.4, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 72.9, net_income: 12.7, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 79.7, net_income: 14.5, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 79.7, net_income: 14.5, dividends: 11.9, buybacks_net: 0.1, equity_end: , d_and_a: 6.4, capex: 6.0, sbc: , interest_expense: 0.7, other_adjustments: 0}
+  - {year: 2024, revenue: 89.5, net_income: 14.4, dividends: 4.1, buybacks_net: 0.5, equity_end: , d_and_a: 7.1, capex: 4.7, sbc: , interest_expense: 0.7, other_adjustments: 0}
+  - {year: 2025, revenue: 88.2, net_income: 15.5, dividends: 20.5, buybacks_net: 1.9, equity_end: 90.9, d_and_a: 6.8, capex: 4.6, sbc: , interest_expense: 0.9, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3540
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
