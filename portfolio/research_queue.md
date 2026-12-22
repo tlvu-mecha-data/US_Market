@@ -625,8 +625,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-004 | ~~CW~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $209.61 (price $509.75, ~1%/yr) | 2026-12-22 |
 | IMS-005 | ~~CRS~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $78.25 (price $319.48, peak-cycle profit) | 2026-12-22 |
 | IMS-006 | ~~XPO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $48.28 (price $188.44, negative return) | 2026-12-22 |
-| IMS-007 | APG | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: APi Group Corp, public float $12.7B | 2026-12-22 |
-| IMS-008 | ITT | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ITT INC., public float $12.2B | 2026-12-22 |
+| IMS-007 | ~~APG~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.87 (price $45.96, ~0%/yr) | 2026-12-22 |
+| IMS-008 | ITT | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ITT INC., public float $12.2B | 2026-12-22 |
 | IMS-009 | RBC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: RBC Bearings INC, public float $12.2B | 2026-12-22 |
 | IMS-010 | ATI | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: ATI INC, public float $12.0B | 2026-12-22 |
 | IMS-011 | AR | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: ANTERO RESOURCES Corp, public float $11.7B | 2026-12-22 |

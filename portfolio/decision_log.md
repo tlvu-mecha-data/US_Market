@@ -3287,3 +3287,10 @@ Format:
 - Method: unlevered OE ~$7.0B; EV $113B = 16.2x; growth 7%/5%, exit 13x, MOS 40% (high risk, like UNH and CI). Webull + Q3 2026 8-K.
 - Review on: Q4 2026 results and 2027 guide (late Jan 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — APG (APi Group) — Watch at $14.87 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $14.87 (20%-a-year price; intrinsic $27.24). Price $45.96 (2026-12-19); ~0%/yr expected.
+- Why: fire and safety inspection and service, grown by deals (Chubb 2022) paid with new shares and debt ($3.9B); preferred stock
+  paid in new shares left net income to common negative 2023-25; ~30x owner earnings.
+- Method: EV/owner earnings ~$780M; EV $23.4B = 30x; growth 8%, exit 18x, MOS 30%. Webull FY2021-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).

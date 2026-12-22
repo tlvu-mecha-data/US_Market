@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] FY2025 operating profit 554 + 138 one-offs = 692 x (1-0.24) = 526 + ~228 non-cash amortisation of acquired
+# intangibles (D&A 327, depreciation ~100 = capex 96) = ~754; TTM ~10% higher; less ~40 stock pay -> normal year 780.
+# Common holders also lose value to the Series A preferred's yearly dividend paid in new shares (net income to common was
+# negative 2023-25 after these charges: -161, -224, -288); not added to OE: see research.md.
+ticker: APG
+name: APi Group Corporation
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2025, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Fire protection, life safety and security inspection, service and
+  installation (Chubb bought 2022) [Reference]. Q3 2026 debt 3,893 incl. leases 218 (+ current portion), cash 373.
+market:
+  price: 45.96
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 430
+balance_sheet:
+  short_term_debt: 462
+  long_term_debt: 3213
+  lease_liabilities: 218
+  cash: 373
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 3940, net_income: -137, dividends: 0, buybacks_net: -676, equity_end: null, d_and_a: 202, capex: 55, sbc: 0}
+- {year: 2022, revenue: 6558, net_income: 29, dividends: 0, buybacks_net: -753, equity_end: null, d_and_a: 304, capex: 79, sbc: 0}
+- {year: 2023, revenue: 6928, net_income: -161, dividends: 0, buybacks_net: 41, equity_end: null, d_and_a: 303, capex: 86, sbc: 0}
+- {year: 2024, revenue: 7018, net_income: -224, dividends: 0, buybacks_net: 142, equity_end: null, d_and_a: 302, capex: 84, sbc: 0}
+- {year: 2025, revenue: 7911, net_income: -288, dividends: 0, buybacks_net: 75, equity_end: null, d_and_a: 327, capex: 96, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 780
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
