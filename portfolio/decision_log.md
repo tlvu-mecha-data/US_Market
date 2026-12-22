@@ -8533,3 +8533,9 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 - Decision: **Too hard** (unpredictable). Price $2.67 (Dec 21 close). Reference buy price $1.44.
 - Why: three straight loss years; earnings can't be estimated 5-10 years out; no debt is the one strength.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — CTRI — Too hard; thin, irregular profit (Duet)
+- Centuri ($25.40): losses 2022-24, $22M profit on $3.0B sales in 2025, debt $816M. No deep dive.
+
+## 2026-12-22 — VVX — Watch, buy price $38.06 (Duet)
+- Price $77.92 (Dec 19 close), ~7.5%/yr. Firm owner earnings ~$235M vs EV ~$3.2B; debt $1.05B from the 2022 merger; fails 20c. Details: `industries/business_services/VVX/`.

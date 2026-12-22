@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] cash from operations less capex: 2023 163, 2024 242,
+# 2025 170; taken as ~175 to shareholders (2024 helped by working capital), + interest after tax ~60 (paid $78M in 2025)
+# = ~235. D&A ~$112M is mostly amortisation of contracts bought in the 2022 Vertex merger; capex only ~$12M.
+ticker: VVX
+name: V2X, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2021-2025, Oct 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Runs bases, maintains aircraft and supplies
+  logistics for the US military and other governments; formed by the Vectrus and Vertex merger in July 2022 [Reference].
+  Losses 2022-23 from merger costs and interest, profit $78M in 2025 [Fact]. Debt $1.05B vs cash $261M.
+market:
+  price: 77.92
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 31.8
+balance_sheet:
+  short_term_debt: 18
+  long_term_debt: 1034
+  lease_liabilities: 0
+  cash: 261
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 2891, net_income: -14, dividends: 0, buybacks_net: 0, equity_end: 1000, d_and_a: 62, capex: 12, sbc: 0}
+- {year: 2023, revenue: 3963, net_income: -23, dividends: 0, buybacks_net: 0, equity_end: 1000, d_and_a: 113, capex: 25, sbc: 0}
+- {year: 2024, revenue: 4322, net_income: 35, dividends: 0, buybacks_net: 0, equity_end: 1050, d_and_a: 115, capex: 12, sbc: 0}
+- {year: 2025, revenue: 4480, net_income: 78, dividends: 0, buybacks_net: 29, equity_end: 1100, d_and_a: 113, capex: 12, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 235
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

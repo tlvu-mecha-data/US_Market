@@ -1045,10 +1045,10 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-226 | ~~ATRO~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard: losses every year 2020-24, only 2025 profitable; no deep dive | 2026-12-22 |
 | IMS-227 | ~~DKL~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.59 (price $51.33, ~9%/yr mostly payout) | 2026-12-22 |
 | IMS-228 | ~~CENX~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: aluminum smelter, losses 2020-23, 2024 profit a one-off gain; no deep dive | 2026-12-22 |
-| IMS-229 | CTRI | utilities | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Centuri Holdings, Inc, $2.55B | 2026-12-22 |
-| IMS-230 | VVX | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; V2X, Inc, $2.42B | 2026-12-22 |
+| IMS-229 | ~~CTRI~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2022-24, $22M profit on $3.0B sales in 2025, debt $816M; no deep dive | 2026-12-22 |
+| IMS-230 | ~~VVX~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.06 (price $77.92, ~7.5%/yr) | 2026-12-22 |
 | IMS-231 | ~~LPG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: LPG carriers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
-| IMS-232 | NESR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; National Energy Services Reunited Corp., $2.08B | 2026-12-22 |
+| IMS-232 | NESR | energy | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; National Energy Services Reunited Corp., $2.08B | 2026-12-22 |
 | IMS-233 | FLOC | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Flowco Holdings Inc, $2.03B | 2026-12-22 |
 | IMS-234 | KMT | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Kennametal Inc, $1.91B | 2026-12-22 |
 | IMS-235 | IOSP | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Innospec Inc, $1.87B | 2026-12-22 |
