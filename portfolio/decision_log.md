@@ -5327,3 +5327,10 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
   TTM), 20c fails (3c) measured from the boom.
 - Method: mid-cycle EV/owner earnings ~$305M; EV $3.5B = 11.4x; growth 4%, exit 12x, MOS 35%. Webull FY2019-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — AEO (American Eagle Outfitters) — Watch at $12.39 (Duet)
+
+- Decision: Watch. Buy price $12.39 (20%-a-year price; intrinsic $22.76 less 35% is $14.79). Price $19.49 (2026-12-21); ~7.9%/yr expected.
+- Why: almost no debt, ~10x earnings, buybacks; but net income flat since FY2019 and repeated write-downs; payout above earnings.
+- Method: EV/owner earnings ~$320M unlevered; EV $3.40B = 10.6x; growth 2%, exit 9x, MOS 35%.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

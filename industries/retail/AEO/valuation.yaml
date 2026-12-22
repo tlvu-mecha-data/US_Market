@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AEO"
+name: "American Eagle Outfitters, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # teen/young adult apparel: American Eagle (jeans) and Aerie (intimates, activewear OFFLINE) [Reference]; ~1,100+ stores
+tailwind: neutral          # Aerie growing; mall traffic and fashion swings; tariffs on imported clothes [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (fiscal years end ~31 Jan of the next year) and quarters to Q3 FY2026 (1 Nov 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). Almost no debt ($66.5M revolver drawn at Q3 for holiday stock); cash $80M at Q3, $239M at Jan 2026. Operating leases treated as rent. Write-downs: FY2020 $280M (COVID), FY2023 $153M, FY2025 $102M (Webull unusual items). Shares 206M (FY2021, after convertible settlement) -> 168M."
+
+market:
+  price: 19.49             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 171.0  # Q3 FY2026 diluted 171.5M; 167.7M total shares Dec 2026
+
+balance_sheet:
+  period: "Q3 FY2026 (1 Nov 2026)"
+  short_term_debt: 0
+  long_term_debt: 66.5
+  lease_liabilities: 0
+  cash: 79.6
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 3759, net_income: -209, dividends: 23, buybacks_net: 22, equity_end: 1087, d_and_a: 166, capex: 129, sbc: , interest_expense: 25, other_adjustments: 280}
+  - {year: 2021, revenue: 5011, net_income: 420, dividends: 114, buybacks_net: 11, equity_end: 1424, d_and_a: 171, capex: 236, sbc: , interest_expense: 35, other_adjustments: 0}
+  - {year: 2022, revenue: 4990, net_income: 125, dividends: 65, buybacks_net: 208, equity_end: 1599, d_and_a: 212, capex: 261, sbc: , interest_expense: 79, other_adjustments: 22}
+  - {year: 2023, revenue: 5262, net_income: 170, dividends: 84, buybacks_net: 23, equity_end: 1737, d_and_a: 235, capex: 187, sbc: , interest_expense: 0, other_adjustments: 153}
+  - {year: 2024, revenue: 5329, net_income: 329, dividends: 96, buybacks_net: 201, equity_end: 1767, d_and_a: 221, capex: 233, sbc: , interest_expense: 0, other_adjustments: 18}
+  - {year: 2025, revenue: 5547, net_income: 192, dividends: 85, buybacks_net: 257, equity_end: 1691, d_and_a: 222, capex: 261, sbc: , interest_expense: 4, other_adjustments: 102}
+
+assumptions:
+  normalized_owner_earnings: 320   # UNLEVERED. Normal net income ~$320M [Inference: FY2024 $329M; FY2025 before write-downs ~$268M; TTM $321M
+                                   # (~$395M before one-offs)]. Interest is tiny. Capex (~$250M) a bit above D&A ($222M); maintenance taken as D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference] Aerie growth offset by flat American Eagle brand
+  growth_6_10: 0.02
+  terminal_growth: 0.015
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # dividend $0.50/yr (~2.6%) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

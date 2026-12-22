@@ -1111,8 +1111,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-34 | ~~SIG~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $66.75 vs $99.25 (~8.5%/yr) | 2026-12-22 |
 | CDS-35 | ~~ASO~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $37.86 vs $57.24 (~10.6%/yr) | 2026-12-22 |
 | CDS-36 | ~~THO~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy $38.46 vs $65.06 (~9.1%/yr mid-cycle) | 2026-12-22 |
-| CDS-37 | AEO | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: AMERICAN EAGLE OUTFITTERS INC | 2026-12-22 |
-| CDS-38 | GPI | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GROUP 1 AUTOMOTIVE INC | 2026-12-22 |
+| CDS-37 | ~~AEO~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $12.39 vs $19.49 (~7.9%/yr) | 2026-12-22 |
+| CDS-38 | GPI | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: GROUP 1 AUTOMOTIVE INC | 2026-12-22 |
 | CDS-39 | OSW | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ONESPAWORLD HOLDINGS Ltd | 2026-12-22 |
 | CDS-40 | SHAK | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Shake Shack Inc. | 2026-12-22 |
 | CDS-41 | PHIN | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: PHINIA INC. | 2026-12-22 |
