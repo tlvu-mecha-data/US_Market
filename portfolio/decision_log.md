@@ -8681,3 +8681,7 @@ Bloom Energy (solid-oxide fuel cell power servers, now sold for on-site power at
 
 ## 2026-12-22 — RKLB — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Rocket Lab (Electron small launch, Neutron medium rocket in development, spacecraft and components). Too hard: revenue $62M (2021) to $602M (2025) but net loss every year: -$117M, -$136M, -$183M, -$190M, -$198M (Webull); shares ~450m to ~630m. At ~$35.6B the price is ~59x 2025 revenue: a bet on Neutron and space defense contracts, not on earnings we can estimate. Price $61.12 (Dec 21 close).
+## 2026-12-22 — TRAK (ReposiTrak) — Watch, buy price $3.83 (Duet)
+- Price $5.365 (Webull 2026-12-22). Owner earnings ~$5.9M; EV ~$0.075B (~13x). Expected ~11%/yr.
+- Main risk: slow growth at a very small company.
+- Write-up: industries/it_services/TRAK/.

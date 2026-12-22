@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "TRAK"
+name: "ReposiTrak, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # subscription software for grocery and food suppliers to track food safety, supplier documents
+                           # and traceability (new FDA rule); tiny; founder-led
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (June years), quarters to Sep 2026 and Sep 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B). Revenue $19.1M (FY2023) -> $23.3M (FY2026); operating profit $5.1M, $5.0M, $6.2M, $7.8M (~34%). Q1 FY2027 revenue $5.8M, operating profit $1.7M. Cash $24.5M plus $6.8M long-term investments; debt $2.8M. Small dividend ($0.08 a year); preferred stock dividends."
+
+market:
+  price: 5.365             # Webull 2026-12-22 (52-week range $5.36-$13.36)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 18.8
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 0.9
+  long_term_debt: 1.9
+  lease_liabilities: 0
+  cash: 24.5
+  short_term_investments: 6.8
+  operating_cash_needed: 3
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 19.1, net_income: 5.0, dividends: 1.1, buybacks_net: 0, d_and_a: 1.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 20.5, net_income: 5.4, dividends: 1.2, buybacks_net: 0, d_and_a: 1.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 22.6, net_income: 6.6, dividends: 1.4, buybacks_net: 0, d_and_a: 1.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 23.3, net_income: 7.4, dividends: 1.5, buybacks_net: 0, d_and_a: 0.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5.9 # UNLEVERED. Operating profit ~$7.6M (FY2026 and TTM) × (1 − 22% tax) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06               # [Inference] FDA traceability rule may help
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
