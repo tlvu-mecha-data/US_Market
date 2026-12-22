@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 270 x (1-0.23) = ~208; Q3 2026 alone ran at ~400 a year (~308 after tax).
+# Blended ~250 incl. ~10 deal amortisation. Capex (205 in 2025) far above depreciation (~80) is growth spending (new plants for
+# data-centre cooling); maintenance set to depreciation.
+ticker: AAON
+name: AAON, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rooftop heating and cooling units for buildings, and liquid-cooling and
+  air-handling equipment for data centres (BASX) [Reference]. Debt 416 vs cash nil at Q3 2026; receivables 677 (up sharply), cash from
+  operations near zero in 2025.
+market:
+  price: 89.34
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 83.6
+balance_sheet:
+  short_term_debt: 8
+  long_term_debt: 408
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 515, net_income: 79, dividends: 20, buybacks_net: 9, equity_end: 420, d_and_a: 26, capex: 68, sbc: 0}
+- {year: 2021, revenue: 535, net_income: 59, dividends: 20, buybacks_net: 0, equity_end: 470, d_and_a: 30, capex: 55, sbc: 0}
+- {year: 2022, revenue: 889, net_income: 100, dividends: 23, buybacks_net: -10, equity_end: 570, d_and_a: 35, capex: 54, sbc: 0}
+- {year: 2023, revenue: 1169, net_income: 178, dividends: 26, buybacks_net: -8, equity_end: 750, d_and_a: 46, capex: 109, sbc: 0}
+- {year: 2024, revenue: 1201, net_income: 169, dividends: 26, buybacks_net: 68, equity_end: 820, d_and_a: 63, capex: 213, sbc: 0}
+- {year: 2025, revenue: 1442, net_income: 108, dividends: 33, buybacks_net: 13, equity_end: 900, d_and_a: 79, capex: 205, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.12
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

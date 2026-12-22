@@ -5660,3 +5660,10 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
 - Price $101.48 (Webull close 2026-12-19), TTM EPS $8.32 (12.2x), book $58.41/share (1.74x). Expected ~8.3%/yr.
 - ROE ~12% average; 2024 reserve charges; 20c test just fails per share (~19c).
 - Main risk: liability claims inflation. Write-up: industries/insurance/SIGI/.
+## 2026-12-22 — AAON (AAON) — Watch at $47.15 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $47.15 (20%-a-year price; intrinsic $69.01). Price $89.34 (2026-12-19); ~5.7%/yr expected.
+- Why: rooftop HVAC plus data-centre liquid cooling; revenue $0.5B -> $2.3B TTM; 2025 margin dip and ~nil operating cash flow as
+  receivables jumped; ROE ~20%; 20c 7c to 2025, ~29c to TTM.
+- Method: EV/owner earnings ~$250M; EV ~$7.9B = ~31x; growth 12%, exit 20x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb-Mar 2027).
