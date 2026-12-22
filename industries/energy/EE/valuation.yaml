@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Up-C company: ~30M public Class A shares plus ~83M Class B units held by the Kaiser family. Valued for the whole company:
+# shares = all Class A + Class B (113M), so the Class B minority interest is NOT deducted again.
+ticker: "EE"
+name: "Excelerate Energy, Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # long-term FSRU charters with state buyers (Bangladesh, Brazil, Argentina, Iraq); founder family controls; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read this pass."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Floating LNG import terminals (FSRUs) leased to countries on long charters, plus LNG/gas sales. Bought New Fortress Energy's Jamaica business in 2025 (~$1.02B cash outflow). Total units 113.2M (Q3 2026)."
+
+market:
+  price: 42.85
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 113.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 61
+  long_term_debt: 1041
+  lease_liabilities: 126
+  cash: 357
+  short_term_investments: 28
+  operating_cash_needed: 30
+  minority_interest: 0       # Class B units counted in the share total instead
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 889, net_income: 41, dividends: 0, buybacks_net: , equity_end: , d_and_a: 105, capex: 36, sbc: , interest_expense: 78, other_adjustments: 0}
+  - {year: 2022, revenue: 2473, net_income: 80, dividends: 1, buybacks_net: , equity_end: , d_and_a: 97, capex: 119, sbc: , interest_expense: 57, other_adjustments: 29}
+  - {year: 2023, revenue: 1159, net_income: 127, dividends: 3, buybacks_net: , equity_end: , d_and_a: 114, capex: 313, sbc: , interest_expense: 66, other_adjustments: 0}
+  - {year: 2024, revenue: 851, net_income: 153, dividends: 3, buybacks_net: 50, equity_end: , d_and_a: 99, capex: 113, sbc: , interest_expense: 59, other_adjustments: 0}
+  - {year: 2025, revenue: 1228, net_income: 167, dividends: 9, buybacks_net: -202, equity_end: , d_and_a: 111, capex: 163, sbc: , interest_expense: 92, other_adjustments: 34}
+
+assumptions:
+  normalized_owner_earnings: 290   # UNLEVERED, whole company. [Inference] 2025 net income $167M (all owners) + $34M one-off deal costs,
+                                   # plus a full year of Jamaica (~+$40M) ≈ $230M; maintenance capex ~ D&A; + after-tax interest ~$70M,
+                                   # less ~$10M for stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06                 # [Inference] new FSRU (2026) and Iraq charter; long contracts
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] contracted infrastructure, but country risk
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

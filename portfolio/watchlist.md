@@ -944,6 +944,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NI](../industries/utilities/NI/research.md) | utilities | tailwind | $42.91 | 2026-12-21 | $22.32 | **$15.62** | 174.7% above | 4.8% | — | — | P/B 2.15x | 2026-12-22 |
 |  | [VMC](../industries/materials/VMC/research.md) | materials | tailwind | $279.10 | 2026-12-21 | $145.05 | **$101.54** | 174.9% above | 1.3% | 11.9% | 20.9% | EV/OE 31.0x | 2026-12-21 |
 |  | [ITW](../industries/industrial_machinery/ITW/research.md) | industrial_machinery | tailwind | $271.24 | 2026-12-17 | $148.14 | **$98.63** | 175.0% above | -0.5% | 94.5% | — | EV/OE 27.9x | 2026-12-18 |
+|  | [EE](../industries/energy/EE/research.md) | energy | neutral | $42.85 | 2026-12-21 | $34.77 | **$15.58** | 175.1% above | 1.3% | — | 36.6% | EV/OE 19.7x | 2026-12-22 |
 |  | [CCC](../industries/software/CCC/research.md) | software | neutral | $7.75 | 2026-12-22 | $5.73 | **$2.82** | 175.3% above | 2.8% | — | — | EV/OE 27.4x | 2026-12-22 |
 |  | [CSL](../industries/building_construction/CSL/research.md) | building_construction | tailwind | $397.48 | 2026-12-17 | $241.13 | **$144.18** | 175.7% above | 0.6% | 30.7% | — | EV/OE 25.0x | 2026-12-18 |
 |  | [CNP](../industries/utilities/CNP/research.md) | utilities | tailwind | $39.88 | 2026-12-21 | $20.64 | **$14.45** | 176.0% above | 3.2% | — | 19.7% | P/B 2.25x | 2026-12-22 |

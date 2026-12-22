@@ -8865,3 +8865,5 @@ HASI (HA Sustainable Infrastructure, clean-energy project finance). Valued as a 
 - Price $2.30 (Webull 2026-12-22). Set aside: shrinking, value about equal to $1.23B debt; tax-receivable agreement adds complexity. Expected —.
 - Main risk: AI and cheaper data shrinking its sales while debt stays fixed.
 - Write-up: industries/software/GTM/.
+## 2026-12-22 — EE — Watch, buy price $15.58 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+EE (Excelerate Energy, floating LNG import terminals). Buy $15.58 vs $42.85 (Dec 21 close), expected ~1.3%/yr. Valued as the whole company (Class A + Class B = 113M units): EV ~$5.7B on ~$290M unlevered owner earnings (~20x). Bought New Fortress Jamaica in 2025. Lean pass on Webull only. Medium risk, MOS 30%.

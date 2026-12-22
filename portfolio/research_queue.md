@@ -617,7 +617,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-158 | ~~RKLB~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard (no record of profit): launch and spacecraft; net loss every year (-$117M to -$198M, 2021-25), Neutron rocket still in development; ~$35.6B, ~59x 2025 revenue; no deep dive | 2026-12-22 |
 | IM-159 | ~~AER~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $103.42 (price $172.04, ~7.3%/yr) | 2026-12-22 |
 | IM-160 | ~~HASI~~ | energy | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $10.14 (price $36.69, ~-3.5%/yr). Clean-energy lender; GAAP ROE ~8-10%, ~1.8x book; dividend above GAAP profit, growth from new shares | 2026-12-22 |
-| IM-161 | EE | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-161 | ~~EE~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $15.58 (price $42.85, ~1.3%/yr). Floating LNG terminals on long charters; ~20x owner earnings; family control | 2026-12-22 |
 | IM-162 | CNR | energy | headwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-163 | USAC | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-164 | DK | energy | headwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
