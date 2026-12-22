@@ -6921,3 +6921,6 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 ## 2026-12-22 — VREX — Too hard (Duet)
 - Price $18.23 (Webull 2026-12-22). GAAP EPS $0.09 TTM, P/E ~211.
 - Revisit: GAAP operating margin above ~8% for a full year.
+## 2026-12-22 — TSEM — Watch $69.40 vs $146.41 (~35x owner earnings); fails 20c (6c) before 2026 jump
+- Biggest risk: photonics cycle, Israel
+- Write-up: see the company folder (Duet tech lane).

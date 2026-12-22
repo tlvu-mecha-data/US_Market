@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TSEM"
+name: "Tower Semiconductor Ltd."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, 2026 quarters and Q3 2026 balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) 2021-25: 1,508, 1,678, 1,423, 1,436, 1,566; 2026 quarters 414, 460, 526. Net income 150, 265, 518 (incl. ~$353m Intel merger termination fee), 208, 220; 2026 quarters 65, 91, 120. Capex 314-445 a year vs D&A 258-303. Sep 2026: cash and short deposits 1,473, debt 154, equity 3,208; ~114.5m diluted shares. 52-week range $108.43-319.94."
+
+market:
+  price: 146.41
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 114.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 13
+  long_term_debt: 140
+  lease_liabilities: 0
+  cash: 251
+  short_term_investments: 1222
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1508, net_income: 150, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 271, capex: 314, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1678, net_income: 265, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 293, capex: 366, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1423, net_income: 518, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 258, capex: 445, sbc: , interest_expense: , other_adjustments: -353}
+  - {year: 2024, revenue: 1436, net_income: 208, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 266, capex: 436, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1566, net_income: 220, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 303, capex: 444, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 450
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
