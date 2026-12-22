@@ -7821,3 +7821,5 @@ Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$
 ## 2026-12-22 — TKC — Too hard (Duet)
 - TKC: Too hard (hyperinflation accounts); possibly cheap at ~8x earnings.
 - Revisit: Turkish inflation below ~15% for two years, or a filing-based dollar bridge of cash flow, capex and debt.
+## 2026-12-22 — SM — Too hard; oil and gas producer, lost $765M in 2020, profit follows oil prices; shares ~doubled after Civitas merger ($29.46); no deep dive
+- Same rule as other producers with losses in 2020-22 (Duet mid/small cap lane).
