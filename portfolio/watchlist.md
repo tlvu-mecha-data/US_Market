@@ -491,6 +491,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BROS](../industries/restaurants_leisure/BROS/research.md) | restaurants_leisure | neutral | $32.51 | 2026-12-17 | $26.30 | **$14.51** | 124.0% above | 3.9% | 9.3% | — | EV/OE 41.6x | 2026-12-18 |
 |  | [ELV](../industries/healthcare_services/ELV/research.md) | healthcare_services | neutral | $378.87 | 2026-12-21 | $455.06 | **$168.95** | 124.2% above | 7.1% | 16.0% | 10.1% | EV/OE 16.2x | 2026-12-22 |
 |  | [IPGP](../industries/semiconductors/IPGP/research.md) | semiconductors | headwind | $66.39 | 2026-12-22 | $49.34 | **$29.60** | 124.3% above | -2.7% | — | -58.1% | EV/OE 22.4x | 2026-12-22 |
+|  | [IEX](../industries/industrial_machinery/IEX/research.md) | industrial_machinery | neutral | $232.15 | 2026-12-21 | $147.62 | **$103.34** | 124.7% above | 3.5% | — | 4.2% | EV/OE 28.1x | 2026-12-22 |
 |  | [DIS](../industries/media_entertainment/DIS/research.md) | media_entertainment | headwind | $130.73 | 2026-12-21 | $109.44 | **$58.18** | 124.7% above | 4.5% | 6.5% | 49.0% | EV/OE 21.5x | 2026-12-21 |
 |  | [ALAB](../industries/semiconductors/ALAB/research.md) | semiconductors | tailwind | $206.28 | 2026-12-22 | $153.00 | **$91.80** | 124.7% above | 2.8% | — | — | EV/OE 61.2x | 2026-12-22 |
 |  | [MAS](../industries/building_construction/MAS/research.md) | building_construction | neutral | $77.24 | 2026-12-21 | $60.16 | **$34.35** | 124.9% above | 4.7% | — | -9.7% | EV/OE 20.2x | 2026-12-22 |

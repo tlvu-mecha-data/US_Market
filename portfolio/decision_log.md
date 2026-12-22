@@ -6587,3 +6587,5 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
 - Price $3.09 (~0.13x book); no reference value. Duet consumer discretionary lane (row 91p).
 ## 2026-12-22 — BUD (AB InBev) — Watch at $15.46 (Duet foreign lane)
 - Price $75.06; EV ~20x owner earnings ~$10.5bn; net debt ~$64bn; sales flat since 2022. ~0%/yr.
+
+Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$660M (2026 FCF ~$0.64B). EV $18.5B, 28x. 2026 adjusted EPS raised to $8.91-8.96, orders +13%. Exit 20x, MOS 30%. Intrinsic $147.62. Expected ~3.5%/yr. Fails 20-cent test (~3-8c).
