@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OTEX"
+name: "Open Text Corporation"
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # enterprise content, records and business-network software (Canada); revenue shrinking; debt ~$5.8B
+                           # (~2.9x cash profit) from the 2023 Micro Focus purchase; growth history is by acquisition
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (June year-end), quarters Q2 FY2026-Q1 FY2027 and Q1 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Owner earnings from operating profit + acquired-intangible amortization (~$400M/yr) + special charges, after tax and capex; cross-checked with free cash flow (~$810M levered, ~$1.05B unlevered FY2026). Sold the AMC unit in 2024 and repaid ~$2.6B debt."
+
+market:
+  price: 21.36             # Webull intraday 2026-12-22 (52-week range $19.30-$32.48)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 242.1  # diluted average Q1 FY2027
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 36.2
+  long_term_debt: 5730.5
+  lease_liabilities: 0
+  cash: 983.3
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 2.0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 3493.8, net_income: 397.1, dividends: 237.7, buybacks_net: 221.4, equity_end: 0, d_and_a: 504.0, capex: 93.1, sbc: , interest_expense: 90.9, other_adjustments: 0}
+  - {year: 2023, revenue: 4485.0, net_income: 150.4, dividends: 259.5, buybacks_net: -17.4, equity_end: 0, d_and_a: 657.4, capex: 123.8, sbc: , interest_expense: 268.0, other_adjustments: 0}
+  - {year: 2024, revenue: 5769.6, net_income: 465.1, dividends: 267.4, buybacks_net: 136.2, equity_end: 0, d_and_a: 807.9, capex: 159.3, sbc: , interest_expense: 500.7, other_adjustments: 0}
+  - {year: 2025, revenue: 5168.4, net_income: 435.9, dividends: 271.5, buybacks_net: 508.5, equity_end: 0, d_and_a: 641.2, capex: 143.2, sbc: , interest_expense: 381.1, other_adjustments: 0}
+  - {year: 2026, revenue: 5246.4, net_income: 643.0, dividends: 268.4, buybacks_net: 412.9, equity_end: 0, d_and_a: 607.2, capex: 199.3, sbc: , interest_expense: 252.8, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000 # UNLEVERED. TTM operating profit $1,121M + acquired amortization ~$400M + special charges ~$90M = ~$1.6B
+                                  # x (1 - 26% tax) = ~$1.19B; less capex above depreciation (~$30M) and a haircut for repeat "special"
+                                  # charges -> ~$1.0B. Cross-check FY2026 free cash $808M + after-tax interest ~$240M = ~$1.05B [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: -0.01              # [Inference] revenue roughly flat to shrinking without acquisitions; Q1 FY2027 lower y/y
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95             # dividend $1.10/share (~5%) + buybacks + debt repayment
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40         # high risk: shrinking revenue plus heavy debt
+  buy_price_override:

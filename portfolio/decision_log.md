@@ -4417,3 +4417,8 @@ Format:
   charges FY2025, revenue -7% FY2026), ~20x owner earnings.
 - Method: EV/owner earnings ~$480M; EV $9.5B = 19.8x; growth 6%, exit 16x, MOS 30%. Webull FY2020-26.
 - Review on: Q1 FY2027 results (late Jan 2027).
+
+## 2026-12-22 — OTEX (Open Text) — Watch, buy price $4.63 (Duet)
+- Price $21.36 (Webull 2026-12-22). Owner earnings ~$1.0B unlevered (op profit + acquired amortization + special charges, after tax; checks with FCF) [Inference]; EV ~$10.3B = ~10x. Growth −1%/1%, exit 9x, MOS 40% (high risk): intrinsic $22, ~6%/yr expected.
+- Main risk: shrinking revenue carrying ~$5.8B debt (~2.9x cash profit).
+- Write-up: `industries/software/OTEX/`.
