@@ -7033,3 +7033,5 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 ## 2026-12-22 — RPD — Too hard (Duet)
 - Price $20.40 (Webull 2026-12-22). GAAP EPS $0.20 TTM, P/E ~100.
 - Revisit: Two years of GAAP operating margin above ~10%.
+## 2026-12-22 — SNN (Smith & Nephew) — Watch at $12.15 (Duet foreign lane)
+- Price $31.60; ~17x owner earnings ~$0.95bn; margin recovery under way; fails 20c. ~2.8%/yr.

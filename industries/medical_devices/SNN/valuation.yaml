@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADR (1 ADR = 2 shares). Shares: millions of ADRs.
+
+ticker: "SNN"
+name: "Smith & Nephew plc (ADR)"
+industry: "medical_devices"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 income (USD), FY2025 balance sheet, cash flow 2023-2025; Webull snapshot (pre_close = close 2026-12-21). TODO: need annual report check of trading profit margin and amortisation."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~$0.95bn = free cash flow $0.85bn (2025) plus after-tax interest ~$0.1bn; cross-check: trading profit ~$1.2bn after 18% tax ~ $1.0bn [Inference]."
+
+market:
+  price: 31.60
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 436.5
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025)"
+  short_term_debt: 150
+  long_term_debt: 3028
+  lease_liabilities: 149
+  cash: 557
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 151
+
+history:
+  - {year: 2020, revenue: 4560, net_income: 448, dividends: , buybacks_net: , equity_end: 5279, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5212, net_income: 524, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5215, net_income: 223, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 5549, net_income: 263, dividends: 327, buybacks_net: 0, equity_end: , d_and_a: 683, capex: 427, sbc: , interest_expense: 104, other_adjustments: 0}
+  - {year: 2024, revenue: 5810, net_income: 412, dividends: 327, buybacks_net: 0, equity_end: , d_and_a: 645, capex: 381, sbc: , interest_expense: 140, other_adjustments: 0}
+  - {year: 2025, revenue: 6164, net_income: 625, dividends: 330, buybacks_net: 490, equity_end: 5289, d_and_a: 573, capex: 433, sbc: , interest_expense: 142, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
