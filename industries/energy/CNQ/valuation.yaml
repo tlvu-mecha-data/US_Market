@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Canadian Natural reports in CAD; converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17, same rate as CNI and ENB).
+ticker: "CNQ"
+name: "Canadian Natural Resources Limited"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest Canadian producer; oil sands mining/upgrading (Horizon, Albian) are long-life, low-decline, low
+                           # sustaining capex; heavy oil price spreads and pipeline access; strong balance sheet; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Canadian Natural Q3 2026 results (6-K on sec.gov, Nov 2026); Webull close 2026-12-21. FX 1.4449 CAD/USD."
+notes: "Q3 2026 adjusted net earnings C$3.43B (C$1.67/share), adjusted funds flow C$5.52B, net capex C$1.88B, FCF C$2.10B at US$85.7 WTI; YTD adjusted earnings C$10.4B at US$83.6 WTI. Net debt C$12.1B (below C$13B target) so 100% of free cash flow now goes to buybacks (~C$800M/month Nov-Dec 2026). Dividend C$2.50/yr, 26 years of increases. Production ~1.65M boe/d. 2024 capex includes Chevron oil sands/Duvernay purchase (~C$8.8B); 2025 net income includes a ~C$3.3B gain on Albian interest swap."
+
+market:
+  price: 44.89
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 2046
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CAD converted at 1.4449"
+  short_term_debt: 1455
+  long_term_debt: 10285
+  lease_liabilities: 1808
+  cash: 3125
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0          # asset retirement obligations (~C$9B in other liabilities) not counted (TODO)
+
+history:
+  - {year: 2019, revenue: 15829, net_income: 3748, dividends: 1206, buybacks_net: 402, equity_end: , d_and_a: 3838, capex: 2497, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 11691, net_income: -301, dividends: 1350, buybacks_net: 113, equity_end: , d_and_a: 4184, capex: 1772, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 20802, net_income: 5304, dividends: 1502, buybacks_net: 605, equity_end: , d_and_a: 3962, capex: 3110, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 29274, net_income: 7569, dividends: 3409, buybacks_net: 3550, equity_end: , d_and_a: 5089, capex: 3555, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 24893, net_income: 5698, dividends: 2693, buybacks_net: 2039, equity_end: , d_and_a: 4438, capex: 3397, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 24677, net_income: 4226, dividends: 3065, buybacks_net: 1647, equity_end: , d_and_a: 4624, capex: 10067, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 26827, net_income: 7488, dividends: 3371, buybacks_net: 820, equity_end: , d_and_a: 5265, capex: 4700, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 6050  # [Inference] mid-cycle (~US$66 WTI, ~$70 Brent), unlevered: 2025 adjusted earnings ~C$8.1B
+                                   # (Webull normalized EPS C$3.88 x 2,098M shares; WTI averaged ~US$65) + ~C$0.75B after-tax
+                                   # interest ≈ C$8.75B ≈ US$6.05B. Capex (ex acquisitions) ~C$6.5B a year vs D&A ~C$7.6B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] production +2%/yr, buybacks with 100% of free cash flow
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

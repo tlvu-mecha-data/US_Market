@@ -851,6 +851,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WING](../industries/restaurants_leisure/WING/research.md) | restaurants_leisure | neutral | $150.90 | 2026-12-17 | $90.41 | **$54.24** | 178.2% above | 6.9% | — | — | EV/OE 35.5x | 2026-12-19 |
 |  | [AAPL](../industries/tech_hardware/AAPL/research.md) | tech_hardware | neutral | $328.73 | 2026-12-17 | $157.52 | **$118.14** | 178.3% above | -1.2% | 175.3% | — | EV/OE 36.9x | 2026-12-18 |
 |  | [KT](../industries/telecom_cable/KT/research.md) | telecom_cable | neutral | $17.47 | 2026-12-21 | $19.36 | **$6.26** | 178.9% above | 6.5% | — | 27.9% | EV/OE 12.8x | 2026-12-22 |
+|  | [CNQ](../industries/energy/CNQ/research.md) | energy | neutral | $44.89 | 2026-12-21 | $31.76 | **$16.09** | 178.9% above | -1.4% | — | — | EV/OE 17.0x | 2026-12-22 |
 |  | [ECL](../industries/materials/ECL/research.md) | materials | headwind | $302.02 | 2026-12-18 | $154.64 | **$108.24** | 179.0% above | 2.8% | 20.5% | 41.6% | EV/OE 38.7x | 2026-12-21 |
 |  | [CNI](../industries/transportation/CNI/research.md) | transportation | neutral | $118.01 | 2026-12-17 | $60.34 | **$42.24** | 179.4% above | 2.1% | 23.6% | — | EV/OE 27.6x | 2026-12-18 |
 |  | [R](../industries/transportation/R/research.md) | transportation | neutral | $270.63 | 2026-12-19 | $148.99 | **$96.85** | 179.4% above | 0.7% | 20.0% | — | P/B 3.47x | 2026-12-22 |
