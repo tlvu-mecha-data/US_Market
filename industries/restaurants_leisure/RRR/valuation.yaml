@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RRR"
+name: "Red Rock Resorts, Inc. (Station Casinos)"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Las Vegas locals casino operator (Station Casinos: Red Rock, Green Valley Ranch, Durango etc.); one city;
+                           # debt $3.7B (~4.5x EBITDA); Fertitta family controls the votes through Class B shares; heavy building capex
+tailwind: positive         # Las Vegas valley population growth; new Durango casino (opened Dec 2023) and more planned [Reference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 2026); CDC Gaming Reports summary of the Q3 2026 release (3 Nov 2026); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Up-C structure: ~59M Class A public shares plus ~47M LLC units held by the Fertittas; valued on all 105.5M economic shares (Webull total), so the LLC minority interest is not added again. Q3 2026 net loss from $79.1M one-off 50th-anniversary stock awards; adjusted EBITDA $182.6M (-4.3%)."
+
+market:
+  price: 47.77             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 105.5  # Class A + Class B / LLC units (Webull total shares)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 33
+  long_term_debt: 3746
+  lease_liabilities: 0
+  cash: 128
+  short_term_investments: 0
+  operating_cash_needed: 100     # casino cage cash [Inference]
+  minority_interest: 0           # LLC units already in the share count
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 1681, net_income: 219, dividends: 28, buybacks_net: -5, equity_end: 817, d_and_a: 180, capex: 615, sbc: , interest_expense: 128, other_adjustments: 35}
+  - {year: 2019, revenue: 1857, net_income: -7, dividends: 28, buybacks_net: -7, equity_end: 783, d_and_a: 222, capex: 411, sbc: , interest_expense: 174, other_adjustments: 102}
+  - {year: 2020, revenue: 1182, net_income: -175, dividends: 7, buybacks_net: 0, equity_end: 605, d_and_a: 231, capex: 58, sbc: , interest_expense: 149, other_adjustments: 36}
+  - {year: 2021, revenue: 1618, net_income: 355, dividends: 204, buybacks_net: 501, equity_end: 50, d_and_a: 158, capex: 66, sbc: , interest_expense: 100, other_adjustments: 172}
+  - {year: 2022, revenue: 1664, net_income: 390, dividends: 117, buybacks_net: 142, equity_end: 32, d_and_a: 128, capex: 561, sbc: , interest_expense: 126, other_adjustments: 32}
+  - {year: 2023, revenue: 1724, net_income: 338, dividends: 59, buybacks_net: 0, equity_end: 244, d_and_a: 133, capex: 702, sbc: , interest_expense: 178, other_adjustments: 32}
+  - {year: 2024, revenue: 1939, net_income: 291, dividends: 118, buybacks_net: 4, equity_end: 307, d_and_a: 187, capex: 299, sbc: , interest_expense: 226, other_adjustments: 21}
+  - {year: 2025, revenue: 2011, net_income: 356, dividends: 121, buybacks_net: 79, equity_end: 332, d_and_a: 197, capex: 321, sbc: , interest_expense: 204, other_adjustments: 11}
+
+assumptions:
+  normalized_owner_earnings: 500   # UNLEVERED, all owners (Class A + LLC units). Normal operating income ~$560M (2025 $606M; 2026 run-rate
+                                   # ~$540M before one-off anniversary costs) taxed at ~21% = ~$442M, plus D&A above upkeep capex (~$220M D&A
+                                   # vs ~$150M upkeep [Inference]) = ~$510M; trimmed to $500M. Net income in history includes the LLC holders' share.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05                 # [Inference] Las Vegas growth + new and expanded casinos
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50               # dividend $1.04/yr plus specials; large building programme
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

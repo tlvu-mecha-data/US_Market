@@ -4735,3 +4735,13 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
   integration risk.
 - Method: EV/owner earnings ~$3.4B before interest (combined core FFO basis), growth 3.5%, exit 18x, MOS 25%.
 - Review on: FY2026 results (Feb 2027) and first full combined year.
+
+
+## 2026-12-22 — RRR (Red Rock Resorts) — Watch at $4.13 (Duet)
+
+- Decision: Watch. Buy price $4.13 (20%-a-year price with a 13x exit; intrinsic $35.05 less 40% is $21.03). Price $47.77 (2026-12-21);
+  intrinsic is also below the price; ~2%/yr expected.
+- Why: leading Las Vegas locals casino operator, but debt $3.78B vs ~$5.0B market value; Q3 2026 adjusted EBITDA -4.3%; Fertitta control.
+- Method: EV/owner earnings ~$500M unlevered on all 105.5M economic shares; EV $8.8B = 17.6x; growth 5%/3%/2%, exit 13x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
