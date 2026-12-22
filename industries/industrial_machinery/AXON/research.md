@@ -6,7 +6,7 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-22 |
 | Status | **Too hard** |
-| Reference value (USD/share) | ~$249 on a 30%-growth case; 20%-a-year price ~$164; price $447.47 (Webull close 2026-12-21) |
+| Reference value (USD/share) | ~$249 on a 30%-growth case; 20%-a-year price ~$164; price $445.76 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Low: GAAP net income $125M (2025) on ~$2.7B equity; most "profit" is before stock pay |
 | $ earned per $1 retained | n/a: growth paid with new shares and convertible debt, not retained earnings |
@@ -25,7 +25,7 @@
     operating loss in 2025; operating cash flow $8M and FCF −$75M in 9M 2026. [Fact: 8-K, Webull]
   - The price needs 10+ years of fast growth and much higher margins; we can't pin earnings in 5–10 years to a range. [Inference]
   - Customers are governments; politics around policing and AI surveillance can shift. [Inference]
-- **Reference:** on a generous case (OE ×~3.7 in 5 years, exit 30x) intrinsic ~$249, 20%-a-year price ~$164; at $447 the expected
+- **Reference:** on a generous case (OE ×~3.7 in 5 years, exit 30x) intrinsic ~$249, 20%-a-year price ~$164; at $446 the expected
   return is about −1.6%/yr. **Too hard.**
 
 ## 1. Numbers (USD millions; fiscal years end 31 Dec)

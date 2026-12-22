@@ -12,7 +12,7 @@ source: "Webull annual statements FY2019-FY2025, cash flow FY2022-25, Q3 2026 ba
 notes: "Q3 2026: revenue $908.6M (+28%), GAAP net income $57.0M ($0.68/share), adjusted EBITDA $235.7M (25.9%), stock-based compensation $156.4M (9M $435.1M). 9M operating cash flow $8.2M, FCF -$74.5M. FY2026 guide: revenue $3.61-3.63B (~+30%), adjusted EBITDA $924-929M. ARR $1.75B (+40%); future contracted bookings $15.8B (+39%). Convertible debt $2.87B; cash and investments $1.66B short-term + $0.92B long-term (30 Sep 2026)."
 
 market:
-  price: 447.47
+  price: 445.76
   price_date: "2026-12-21"
   price_source: "Webull close"
   diluted_shares_m: 84

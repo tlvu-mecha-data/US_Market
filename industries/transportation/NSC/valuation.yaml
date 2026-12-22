@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NSC"
+name: "Norfolk Southern Corporation"
+industry: "transportation"
+type: operating
+status: too_hard
+too_hard_reason: "Being bought by Union Pacific (1 UNP share + $88.82 cash per NSC share, agreed July 2025); the STB accepted the revised application in May 2026 with no decision date. The price now tracks the deal and UNP's shares, not NSC's own earnings. Standalone it is a rail that fails the 20c test like its peers"
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; STB press release 26-13 (May 28, 2026); Webull closes 2026-12-21 (NSC $321.37, UNP $282.65). Deal terms [Reference: company announcement July 2025, as recorded in the repo's UNP research]."
+notes: "STB found the original application incomplete (Jan 16, 2026); revised application filed Apr 30, accepted May 28, 2026; proceedings in abeyance pending supplemental information due Jul 27, 2026; no final decision date. Deal value at Dec 21 closes: $282.65 + $88.82 = $371.47 per NSC share vs $321.37 (15.6% spread). East Palestine derailment (2023) costs ~$1B+ in 2023-24 charges."
+
+market:
+  price: 321.37
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 225
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 649
+  long_term_debt: 15964
+  lease_liabilities: 0
+  cash: 1598
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 11296, net_income: 2717, dividends: , buybacks_net: , equity_end: , d_and_a: 1138, capex: , sbc: , interest_expense: 535, other_adjustments: 0}
+  - {year: 2020, revenue: 9789, net_income: 2010, dividends: , buybacks_net: , equity_end: , d_and_a: 1154, capex: , sbc: , interest_expense: 540, other_adjustments: 0}
+  - {year: 2021, revenue: 11142, net_income: 3003, dividends: , buybacks_net: , equity_end: , d_and_a: 1181, capex: , sbc: , interest_expense: 629, other_adjustments: 0}
+  - {year: 2022, revenue: 12745, net_income: 3268, dividends: , buybacks_net: , equity_end: , d_and_a: 1221, capex: , sbc: , interest_expense: 769, other_adjustments: 0}
+  - {year: 2023, revenue: 12156, net_income: 1824, dividends: , buybacks_net: , equity_end: , d_and_a: 1298, capex: , sbc: , interest_expense: 657, other_adjustments: 0}
+  - {year: 2024, revenue: 12123, net_income: 2619, dividends: , buybacks_net: , equity_end: , d_and_a: 1353, capex: , sbc: , interest_expense: 790, other_adjustments: 0}
+  - {year: 2025, revenue: 12180, net_income: 2870, dividends: , buybacks_net: , equity_end: 16730, d_and_a: 1393, capex: , sbc: , interest_expense: 772, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3300  # [Inference] standalone, unlevered: net income ~$2.9B + after-tax interest ~$0.6B, less ~$0.2B as capex (~$2.2B)
+                                   # runs above D&A (~$1.4B) partly for maintenance
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

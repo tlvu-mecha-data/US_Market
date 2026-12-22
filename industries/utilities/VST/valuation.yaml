@@ -12,7 +12,7 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Vistr
 notes: "Q3 2026: GAAP net income $1,140M (incl. $559M unrealized hedge gain), Ongoing Operations Adjusted EBITDA $2,378M (vs $1,581M). 2026 guide: adjusted EBITDA $7.1-7.5B, adjusted FCF before growth $4.3-4.7B. 2027 guide: EBITDA $7.7-8.5B, FCF before growth $4.3-5.1B. Buybacks: $2.5B authorization left to end-2028; ~$6.7B bought since Nov 2021 (shares -30% to ~339M). Hedged ~100% 2026, 98% 2027, 78% 2028. Cogentrix (~5,500 MW gas) closed Oct 2026: ~$2.2B cash + ~$1.7B assumed debt repaid; Lotus gas plants added. Liquidity $8.9B (30 Sep) → ~$5.4B pro forma."
 
 market:
-  price: 146.13
+  price: 148.67
   price_date: "2026-12-21"
   price_source: "Webull close"
   diluted_shares_m: 340

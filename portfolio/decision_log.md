@@ -3653,8 +3653,8 @@ Format:
 - Through-cycle ROE ~10.6% (three loss years since 2017), 20-43% in 2023-25 hard market; normal 12% used. High risk, 35% margin.
 - Main risk: a big catastrophe year and softening reinsurance prices. Write-up: industries/insurance/RNR/.
 ## 2026-12-22 — VST (Vistra) — Watch at $61.94 (Duet)
-- Price $146.13 (Webull close 2026-12-21). 2026 adjusted EBITDA guide $7.1-7.5B, 2027 $7.7-8.5B; FCF before growth $4.3-5.1B; Cogentrix (5.5 GW gas) closed Oct 2026 (Q3 release). GAAP swings with hedges; 2021 Uri loss; debt ~$24B + $2.5B preferred.
-- Owner earnings ~$5.0B unlevered (normalised); EV ~$74B = 14.9x; growth 5%/3%, exit 12x, MOS 40%: intrinsic $145.39, buy price $61.94, ~7.4%/yr. Research: `industries/utilities/VST/`.
+- Price $148.67 (Webull close 2026-12-21). 2026 adjusted EBITDA guide $7.1-7.5B, 2027 $7.7-8.5B; FCF before growth $4.3-5.1B; Cogentrix (5.5 GW gas) closed Oct 2026 (Q3 release). GAAP swings with hedges; 2021 Uri loss; debt ~$24B + $2.5B preferred.
+- Owner earnings ~$5.0B unlevered (normalised); EV ~$75B = 15.1x; growth 5%/3%, exit 12x, MOS 40%: intrinsic $145.39, buy price $61.94, ~7.1%/yr. Research: `industries/utilities/VST/`.
 ## 2026-12-22 — DOCN (DigitalOcean) — Too hard (Duet)
 - Price: $83.59. Reason: shift to capital-heavy GPU cloud; free cash flow after capex and GPU leases ~zero; ~50x FY2025 normal profit.
 - Look again: two years of free cash flow after lease payments, or a price under ~$30.
@@ -3722,7 +3722,7 @@ Format:
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
 
 ## 2026-12-22 — AXON (Axon Enterprise) — Too hard (Duet)
-- Price $447.47 (Webull close 2026-12-21). FY2026 guide revenue $3.61-3.63B (+30%), adjusted EBITDA ~$926M; stock pay $435M in 9M 2026; FCF -$75M in 9M (Q3 8-K).
+- Price $445.76 (Webull close 2026-12-21). FY2026 guide revenue $3.61-3.63B (+30%), adjusted EBITDA ~$926M; stock pay $435M in 9M 2026; FCF -$75M in 9M (Q3 8-K).
 - After stock pay owner earnings ~$0.3B on a $36B company; generous growth case gives intrinsic ~$249, 20%-a-year price ~$164. Revisit when FCF after stock pay passes ~$1B. Research: `industries/industrial_machinery/AXON/`.
 
 ## 2026-12-22 — BBY (Best Buy) — Watch at $51.09 (Duet)
@@ -3847,3 +3847,7 @@ Format:
 - Method: EV/owner earnings ~$580M unlevered (normal margins); EV $10.8B = 18.8x; growth 4%, 85% paid out, exit 13x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — NSC (Norfolk Southern) — Too hard (Duet)
+- Price $321.37 (Webull close 2026-12-21). Union Pacific deal: 1 UNP share + $88.82 cash; at UNP $282.65 the deal is worth ~$371.47 (15.6% gap). STB accepted the revised application May 28, 2026, no decision date (STB 26-13).
+- A regulatory bet, not a 10-year business holding. Standalone: 26.6x EV/OE, 20%-a-year price $82.46; fails 20c like the other rails. Revisit if the deal is blocked. Research: `industries/transportation/NSC/`.

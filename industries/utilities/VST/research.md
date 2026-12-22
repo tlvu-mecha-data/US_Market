@@ -7,7 +7,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $145.39 (10% discount rate) |
-| Buy price (USD/share) | **$61.94** (20%-a-year price; intrinsic less 40% is $87.24; price $146.13, Webull close 2026-12-21) |
+| Buy price (USD/share) | **$61.94** (20%-a-year price; intrinsic less 40% is $87.24; price $148.67, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful: GAAP profit swings with hedge marks (losses 2021–22), equity $6.3B after buybacks |
 | $ earned per $1 retained | n/a: buybacks (~$6.7B since 2021) exceed retained profit; EPS $1.86 (2019) → $2.18 (2025) GAAP |
@@ -26,8 +26,8 @@
   - Commodity business: Winter Storm Uri (2021) caused a ~$1.6B loss [Reference]; GAAP losses 2021–22. [Fact: Webull]
   - Debt ~$23–24B after the Cogentrix purchase plus $2.5B preferred; growth bought with deals at the top of the power cycle. [Fact; Inference]
   - Today's EBITDA reflects the best power prices in years; we normalise down ~10%. [Inference]
-- **Valuation:** owner earnings ~$5.0B unlevered (normalised); EV ~$74B = **14.9x**. Intrinsic ~$145; buy price **$61.94**; expected
-  ~7.4%/yr at $146.13. **Watch.**
+- **Valuation:** owner earnings ~$5.0B unlevered (normalised); EV ~$74B = **15.1x**. Intrinsic ~$145; buy price **$61.94**; expected
+  ~7.1%/yr at $148.67. **Watch.**
 
 ## 1. Numbers (USD millions; fiscal years end 31 Dec)
 
@@ -56,8 +56,8 @@
 ## 4. Valuation (`valuation.md`)
 
 - Owner earnings ~$5.0B unlevered (FCF before growth ~$4.6B + after-tax interest, trimmed for the cycle).
-- EV $74.5B (340M × $146.13 + ~$23.7B debt + $2.5B preferred − cash above $1.5B) = 14.9x. Growth 5% then 3%, exit 12x, MOS 40%.
-- Intrinsic $145.39; less 40% = $87.24; 20%-a-year price **$61.94** → buy price. Expected ~7.4%/yr.
+- EV $75.4B (340M × $148.67 + ~$23.7B debt + $2.5B preferred − cash above $1.5B) = 15.1x. Growth 5% then 3%, exit 12x, MOS 40%.
+- Intrinsic $145.39; less 40% = $87.24; 20%-a-year price **$61.94** → buy price. Expected ~7.1%/yr.
 
 ## 5. Verdict: Watch at $61.94
 
