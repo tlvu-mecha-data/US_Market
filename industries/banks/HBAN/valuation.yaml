@@ -1,5 +1,3 @@
-# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# Duet S&P 500 financials/real estate lane, 2026-12-22.
 ticker: HBAN
 name: Huntington Bancshares Incorporated
 industry: banks
@@ -11,7 +9,9 @@ tailwind: neutral
 updated: '2026-12-22'
 source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Webull Q3 2026 balance sheet and Dec 22 snapshot (TTM EPS $1.22, price)
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Midwest regional bank that bought Veritex and Cadence (Texas/South) with stock in 2025-26; shares ~1.50B -> 2.02B. Valued on TANGIBLE common book:
-  equity $32.18B less preferred $2.88B, goodwill $9.53B, intangibles $1.73B = $18.04B / 2,015m = $8.95. 10-yr ROE avg 12.1%, worst 7.7%; per-share retained test 5.5c (fails). Normal ROTCE 16% [Inference].'
+  equity $32.18B less preferred $2.88B, goodwill $9.53B, intangibles $1.73B = $18.04B / 2,015m = $8.95. 10-yr ROE avg 12.1%, worst 7.7%; per-share retained test 5.5c (fails). Normal ROTCE 16% [Inference].
+  Filing check 2026-12-22 (Duet): Q3 2026 release (PR Newswire via Morningstar): tangible book per common share $9.47 ($9.65 in Q2), diluted EPS $0.33 ($0.38 adjusted), ROTCE 14.6% (16.6% adjusted), net
+  charge-offs 0.31%, NPA 0.90%, CET1 10.1% (8.9% including bond losses). Model now uses the reported TBV.'
 market:
   price: 13.34
   price_date: '2026-12-22'
@@ -74,7 +74,7 @@ history:
   buybacks_net: 0
   equity_end: 24342.0
 financial:
-  bvps: 8.95
+  bvps: 9.47
   sustainable_roe: 0.16
   retention: 0.4
   eps_normalized: 1.43

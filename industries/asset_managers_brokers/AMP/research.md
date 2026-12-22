@@ -38,3 +38,10 @@ expected return ~14.3% a year. Buybacks turn that growth into ~10% a year per sh
 ## 6. Decision
 **Watch, buy price $383.45** (about 19% below today). Good capital allocator at a reasonable price; closest-to-buy type
 in this lane so far, but profit is tied to market levels.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Earnings Whispers via finviz] Q3 2026 EPS $12.07 (+21.7%), ROE ex-unlocking 56%, wrap assets $729B (+12%),
+  $1.0B returned to holders in the quarter, new $5.5B buyback authorization; questions about adviser retention payments.
+- Q3 pace (~$48 a share a year) is above the $3.7B (~$42 a share) normal owner earnings used, which already allows for
+  weaker markets. **Buy price held at $383.45.**
+- What could go wrong: a market fall cuts fees, adviser departures, lower cash balances and rates.

@@ -33,3 +33,10 @@ exit 1.5x. Expected ~13% a year.
 
 ## 5. Decision
 **Watch, buy price $10.21.** Reasonable price, but per-share value creation has been weak because of stock-paid deals.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Q3 2026 release via Morningstar/PR Newswire] Net income to common $680M; diluted EPS $0.33 ($0.38 before
+  notable items); ROTCE 14.6% (16.6% adjusted); tangible book $9.47 per share; net charge-offs 0.31%; NPA 0.90%; CET1 10.1%
+  (8.9% counting bond losses).
+- Change: model now uses the reported tangible book of $9.47 (was $8.95 from Webull data). See valuation.md for the buy price.
+- What could go wrong: integrating Veritex and Cadence (Texas, South), CET1 near 9% counting bond losses, credit in a slowdown.
