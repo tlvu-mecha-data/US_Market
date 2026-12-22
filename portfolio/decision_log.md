@@ -2761,3 +2761,15 @@ Format:
   Webull FY2018-25 + Q3 2026 release.
 - Review on: Q4 2026 results and new CEO's plan (Jan 2027); buy below ~$18.
 - Plain-English doc: https://claude.ai/artifact/DZv5VA3GWtLjYWuAbWkwXH
+
+## 2026-12-22 — KFRC (Kforce) — Watch at $20.59 (Duet)
+
+- Decision: Watch. Buy price $20.59 (20%-a-year price with a 12x exit; intrinsic $36.05 on normalized earnings less 40% is $21.63).
+  Price $51.76 (2026-12-21); ~0.4%/yr expected.
+- Why: US IT staffing (~93% technology); pays out everything (3.1% yield + buybacks), so ROE looks high (~34%), but continuing profit
+  fell $75M (2021-22) -> $35M (2025); 9M 2026 operating cash flow only $2.8M while payouts continued, debt $66M -> $108M; 20c fails
+  (EPS $2.30 -> $1.96); AI weighs on client hiring.
+- Method: EV/owner earnings normalized over the cycle ~$55M; EV $1.04B = 18.8x; growth 3%, 95% paid out, exit 12x, MOS 40%.
+  Webull FY2018-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results (Feb 2027); buy below ~$21.
+- Plain-English doc: https://claude.ai/artifact/78EFDvmQFGcWv95FDvzWVf
