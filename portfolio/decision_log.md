@@ -3997,3 +3997,10 @@ Format:
 ## 2026-12-22 — CVLT (Commvault) — Too hard (Duet)
 - Price: $180.92. Reason: revenue flat for four quarters; GAAP operating margin ~7% after stock pay (~16% of revenue); ~90x owner earnings.
 - Look again: growth back above ~10% with GAAP operating margin above ~15%.
+
+## 2026-12-22 — MGM (MGM Resorts) — Too hard (Duet)
+
+- Price $33.13 (Webull close 2026-12-21). Rents most casinos after selling its real estate: ~$24B of lease/long-term obligations plus $5.9B
+  debt (~6–7x EBITDAR); Q3 2026 net loss; Macau shared with MGM China minority holders. Owner earnings ~$0.8B, EV ~$11.8B = ~15x,
+  intrinsic ~$32, 20%-a-year price ~$12.
+- Revisit on steady GAAP profit and a stable Las Vegas. Research: `industries/restaurants_leisure/MGM/`.
