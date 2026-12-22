@@ -15,6 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, S&P 500 utilities lane. Valued like WEC (`../WEC/`). Webull FY2019–25; Q3 2026 call
 > highlights via GuruFocus [Reference]. SEC EDGAR not used.
+> Plain-English write-up for Murphy (Claude Doc "Southern Company (SO) deep dive"): https://claude.ai/artifact/2FFXfP96RUNDM7GqQ9Rmdq
 
 ## 0. Thesis summary
 

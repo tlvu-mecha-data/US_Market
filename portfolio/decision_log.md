@@ -3012,3 +3012,7 @@ Format:
 - Method: EV/owner earnings ~$650M (adj. FCF guide + after-tax interest - stock pay); EV $20.8B = 32x; growth 8%, exit 20x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/UvPQrv7EXWgWCtrFPaca6v
+
+## 2026-12-22 — DUK (Duke Energy) — Watch at $49.08 (Duet)
+- Price $125.64 (Webull close 2026-12-21), 1.77x book, ~18.6x 2026 adjusted EPS guide $6.70-6.80; 5-7% growth to 2030 (Q3 2026 8-K). ROE ~10% adjusted, 7.7% GAAP avg 2021-25; debt $89.8B; dividends above GAAP profit most years.
+- P/B-ROE: BVPS $70.99, ROE 10%, growth 6.5%/5%, exit 1.8x, MOS 30%: intrinsic $70.12, buy price $49.08; ~7.6%/yr from here. Research: `industries/utilities/DUK/`.

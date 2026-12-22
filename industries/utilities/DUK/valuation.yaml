@@ -1,0 +1,42 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DUK"
+name: "Duke Energy Corporation"
+industry: "utilities"
+type: financial            # valued like WEC and SO (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # regulated (Carolinas, Florida, Midwest, gas); debt ~$90B; $19B goodwill; storm and coal-ash history
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Duke Q3 2026 earnings release (8-K, sec.gov, Nov 2026); Webull snapshot 2026-12-21 (BVPS). SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP and adjusted EPS $1.99 (vs $1.81). 2026 adjusted EPS guidance narrowed to $6.70-6.80. Long-term adjusted EPS growth 5-7% through 2030 from the 2025 midpoint $6.30, top half from 2028. Record generation build: 16 GW by 2031. Piedmont Tennessee sale closed Mar 31, 2026 (~$368M gain, excluded). YTD 2026 $248M pretax legal/regulatory settlements excluded from adjusted."
+
+market:
+  price: 125.64
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 779
+
+# history: Webull; net_income = GAAP to common; equity_end = shareholders' equity less preferred (~$1.0B, $2.0B before 2024).
+history:
+  - {year: 2019, revenue: 25079, net_income: 3707, dividends: 2730, buybacks_net: , equity_end: 44860, d_and_a: 4548, capex: }
+  - {year: 2020, revenue: 23366, net_income: 1270, dividends: 2812, buybacks_net: , equity_end: 46002, d_and_a: 4504, capex: }
+  - {year: 2021, revenue: 24621, net_income: 3802, dividends: 2999, buybacks_net: , equity_end: 47334, d_and_a: 4762, capex: }
+  - {year: 2022, revenue: 28768, net_income: 2444, dividends: 3065, buybacks_net: , equity_end: 47360, d_and_a: 5086, capex: }
+  - {year: 2023, revenue: 29060, net_income: 2735, dividends: 3147, buybacks_net: , equity_end: 47150, d_and_a: 5253, capex: }
+  - {year: 2024, revenue: 30357, net_income: 4402, dividends: 3205, buybacks_net: , equity_end: 49154, d_and_a: 5793, capex: }
+  - {year: 2025, revenue: 32237, net_income: 4912, dividends: 3283, buybacks_net: , equity_end: 50869, d_and_a: 6324, capex: }
+
+financial:
+  bvps: 70.99               # [Fact] Webull snapshot BVPS; includes ~$19B goodwill (~$24/share)
+  sustainable_roe: 0.10     # [Inference] 2026 adjusted EPS $6.75 / start-2026 common BVPS ~$65.4 = 10.3%; GAAP ROE 5-10% 2020-25
+  retention: 0.37           # [Fact-based] dividend ~$4.26 vs EPS $6.75
+  eps_normalized: 6.75      # [Fact] 2026 guidance midpoint (Q3 2026 8-K)
+  growth_1_5: 0.065         # [Fact] 5-7% target through 2030, top half from 2028
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.8              # [Inference] ~16x year-5 EPS; trades 1.77x book, ~18.6x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30
