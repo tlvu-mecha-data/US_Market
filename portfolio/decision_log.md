@@ -6988,3 +6988,10 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: Too hard (almost no sales). What-if intrinsic ~$44 vs $42.00 (Dec 21 close).
 - Why: value rests on trials, approvals and a patent lawsuit.
 - Review on: brepocitinib approval decision.
+
+## 2026-12-22 — PUK (Prudential plc (ADR)) — Watch at $16.44 (Duet)
+
+- Decision: Watch. Buy price $16.44. Price $24.115; ~10.4/yr expected.
+- Why: Asian growth insurer, ~10% a year; 1.5x book.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
