@@ -912,8 +912,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-132 | ~~MUR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer, losses 2020-21, profit falling; no deep dive | 2026-12-22 |
 | IMS-133 | ~~ABM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $15.84 (price $52.30, ~4.7%/yr) | 2026-12-22 |
 | IMS-134 | ~~BSM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.43 (price $13.02, ~2%/yr) | 2026-12-22 |
-| IMS-135 | ALG | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ALAMO GROUP INC, public float $2.2B | 2026-12-22 |
-| IMS-136 | CXW | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: CoreCivic, Inc., public float $2.2B | 2026-12-22 |
+| IMS-135 | ~~ALG~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $97.98 (price $144.15, ~10%/yr) | 2026-12-22 |
+| IMS-136 | CXW | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: CoreCivic, Inc., public float $2.2B | 2026-12-22 |
 | IMS-137 | CQP | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Cheniere Energy Partners, L.P., public float $2.2B | 2026-12-22 |
 | IMS-138 | ~~CRK~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas producer like AR/CNX/RRC, loss in 2024; no deep dive | 2026-12-22 |
 | IMS-139 | ACLS | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: AXCELIS TECHNOLOGIES INC, public float $2.2B | 2026-12-22 |

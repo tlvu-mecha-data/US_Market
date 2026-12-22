@@ -7676,3 +7676,6 @@ Watch, buy price $25.91 vs $66.55 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $18.37 (Webull 2026-12-22). Mid-cycle owner earnings ~$42M; EV ~$0.60B (~14x). Expected ~-3.7%/yr.
 - Main risk: car-electronics orders falling again while margins stay thin.
 - Write-up: industries/tech_hardware/KE/.
+## 2026-12-22 — ALG — Watch $97.98 vs $144.15; ~13.6x usual owner earnings; ~10%/yr; 20c ~9c (fails)
+- Biggest risk: weak farm and mowing demand; Q3 2026 exit charges (~$33M)
+- Write-up: see the company folder (Duet mid/small cap lane).
