@@ -3943,3 +3943,6 @@ Format:
   $4.00), 20c fails (-9c).
 - Method: EV/owner earnings ~$450M; EV $9.4B = 20.8x; growth 4%, exit 15x, MOS 30%. Webull FY2020-26.
 - Review on: Q1 FY2027 results (early Mar 2027).
+## 2026-12-22 — BB (BlackBerry) — Too hard (Duet)
+- Price: $13.39. Reason: years of losses and write-offs; profit only recently positive (~$84M TTM operating); ~100x owner earnings.
+- Look again: three years of steady QNX-led profit growth at a sane price.
