@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 165 + 2 one-offs = 168 x (1-0.25) = 126 + ~15 deal amortisation - ~8 stock
+# pay = ~133. Capex tiny (~14).
+ticker: BMI
+name: Badger Meter, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Water meters for utilities, mostly cellular smart meters with the BEACON
+  software service, plus flow and water-quality instruments; bought SmartCover (sewer monitoring) in 2025 for ~$185M [Reference;
+  Fact for the ~$184M cash spent]. No debt, cash 68 at Q3 2026. TTM revenue 881 vs 917 in 2025.
+market:
+  price: 159.22
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 28.9
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 68
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 426, net_income: 49, dividends: 20, buybacks_net: 2, equity_end: 360, d_and_a: 25, capex: 9, sbc: 0}
+- {year: 2021, revenue: 505, net_income: 61, dividends: 22, buybacks_net: -2, equity_end: 400, d_and_a: 28, capex: 7, sbc: 0}
+- {year: 2022, revenue: 566, net_income: 66, dividends: 25, buybacks_net: 0, equity_end: 440, d_and_a: 26, capex: 6, sbc: 0}
+- {year: 2023, revenue: 704, net_income: 93, dividends: 29, buybacks_net: -1, equity_end: 500, d_and_a: 28, capex: 12, sbc: 0}
+- {year: 2024, revenue: 827, net_income: 125, dividends: 36, buybacks_net: -1, equity_end: 590, d_and_a: 32, capex: 13, sbc: 0}
+- {year: 2025, revenue: 917, net_income: 142, dividends: 44, buybacks_net: 14, equity_end: 680, d_and_a: 35, capex: 14, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 133
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

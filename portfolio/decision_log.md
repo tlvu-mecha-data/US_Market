@@ -4772,3 +4772,10 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 ## 2026-12-22 — Q — Watch, buy price $50.04
 - Biggest risk: Chip-cycle downturn; customer concentration; spin-off costs
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — BMI (Badger Meter) — Watch at $65.51 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $65.51 (intrinsic $93.59 less 30%). Price $159.22 (2026-12-19); ~2.3%/yr expected.
+- Why: smart water meters, no debt, ROE ~21%, 20c passes (35c); but revenue and EPS fell in 2026 and it trades at ~34x owner
+  earnings.
+- Method: EV/owner earnings ~$133M; EV $4.6B = 34.2x; growth 8%/6%, exit 22x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (late Jan 2027).

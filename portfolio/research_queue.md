@@ -681,9 +681,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-040 | ~~AXTA~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $16.12 (price $37.24, ~5.5%/yr; AkzoNobel merger pending) | 2026-12-22 |
 | IMS-041 | ~~AAL~~ | transportation | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the transportation industry study (airlines: operating margin -41% to -73% in 2020, unpredictable); no deep dive | 2026-12-22 |
 | IMS-042 | ~~CWST~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard (GAAP loss TTM, growth bought with new shares and debt, ~58x free cash flow) | 2026-12-22 |
-| IMS-043 | BMI | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: BADGER METER INC, public float $7.2B | 2026-12-22 |
+| IMS-043 | ~~BMI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $65.51 (price $159.22, ~2.3%/yr) | 2026-12-22 |
 | IMS-044 | ~~KNX~~ | transportation | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the transportation industry study (truckload: ROE near zero in 2025, commodity pricing); no deep dive | 2026-12-22 |
-| IMS-045 | WTS | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: WATTS WATER TECHNOLOGIES INC, public float $6.7B | 2026-12-22 |
+| IMS-045 | WTS | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: WATTS WATER TECHNOLOGIES INC, public float $6.7B | 2026-12-22 |
 | IMS-046 | AMTM | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Amentum Holdings, Inc., public float $6.6B | 2026-12-22 |
 | IMS-047 | SSD | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Simpson Manufacturing Co., Inc., public float $6.5B | 2026-12-22 |
 | IMS-048 | VMI | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: VALMONT INDUSTRIES INC, public float $6.4B | 2026-12-22 |
