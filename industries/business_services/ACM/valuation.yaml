@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal years end Sep 30.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit before the "unusual" line FY2021-26: 678,
+# 754, 512, 926, 1,086, 759. FY2026 had a gross loss in the Jun 2026 quarter (-$34M) from project charges; the other three
+# quarters ran ~$250-310M. Normal ~1,000 x (1-0.25) = ~750, less ~$70M a year for project losses that keep coming back
+# (FY2020, FY2023, FY2026) = ~680, rounded to 700. Minority holders are in EV. Stock pay inside GAAP operating profit.
+ticker: ACM
+name: AECOM
+industry: business_services
+type: operating
+status: too_hard
+too_hard_reason: "Fixed-price project losses keep coming back (a gross loss in the Jun 2026 quarter, charges in FY2020 and FY2023), so earnings in a given year are hard to pin down. Reference buy price kept."
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2026 (Sep years), quarters to Sep 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+notes: Duet revisit of a Too hard name (2026-12-22). Engineering, design and program management for transport, water and
+  government clients. Shares cut from 157M (2020) to 129M. Debt 2.72B, cash 1.24B, minority 0.20B (Sep 2026).
+market:
+  price: 81.55
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 129.9
+balance_sheet:
+  short_term_debt: 63
+  long_term_debt: 2654
+  lease_liabilities: 0
+  cash: 1242
+  short_term_investments: 0
+  operating_cash_needed: 600
+  minority_interest: 205
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 13240, net_income: -186, dividends: 0, buybacks_net: 161, equity_end: 3293, d_and_a: 237, capex: 115, sbc: 0}
+- {year: 2021, revenue: 13341, net_income: 173, dividends: 0, buybacks_net: 837, equity_end: 2712, d_and_a: 176, capex: 136, sbc: 0}
+- {year: 2022, revenue: 13148, net_income: 311, dividends: 63, buybacks_net: 446, equity_end: 2477, d_and_a: 171, capex: 137, sbc: 0}
+- {year: 2023, revenue: 14378, net_income: 55, dividends: 96, buybacks_net: 340, equity_end: 2212, d_and_a: 176, capex: 106, sbc: 0}
+- {year: 2024, revenue: 16105, net_income: 402, dividends: 115, buybacks_net: 442, equity_end: 2184, d_and_a: 179, capex: 120, sbc: 0}
+- {year: 2025, revenue: 16140, net_income: 562, dividends: 134, buybacks_net: 346, equity_end: 2493, d_and_a: 176, capex: 137, sbc: 0}
+- {year: 2026, revenue: 15096, net_income: 294, dividends: 155, buybacks_net: 405, equity_end: 2298, d_and_a: 224, capex: 192, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

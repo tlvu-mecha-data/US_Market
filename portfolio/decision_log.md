@@ -11399,3 +11399,6 @@ DLTH (Duluth Holdings Inc.). Too hard: operating losses every year FY2024-2026 (
 - Price $31.25 (Webull close 2026-12-19), ~4% below the buy price. Owner earnings ~$300m (operating income taxed, excluding seed-investment gains; TTM operating income ~$421m); 81.1m shares incl. units; debt $189m offset by cash. EV ~8.4x; ~21% a year at today's price. Risk: active-fund outflows and market falls cut fees at once. Write-up: industries/asset_managers_brokers/APAM/.
 ## 2026-12-22 — TDUP — Too hard (Duet, mid/small consumer)
 TDUP (ThredUp Inc.). Too hard: operating losses every year 2023-2025. Not valued. Source: Webull. Details: industries/retail/TDUP/.
+
+## 2026-12-22 — ACM — Too hard kept, reference buy price added (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
+AECOM: still Too hard after a first deep dive. Normal operating profit before charges is ~$1.0B (FY2024-25 ran $0.93-1.09B), but project losses keep coming back (gross loss in the Jun 2026 quarter; charges in FY2020 and FY2023). Reference: ~$12.2B EV on ~$700M unlevered owner earnings after an allowance for project losses (~17x); intrinsic $71.50, buy price $35.84 vs $81.55 (Dec 22), ~4.5%/yr. Debt $2.72B, cash $1.24B (Sep 2026). Webull only; 10-K TODO.
