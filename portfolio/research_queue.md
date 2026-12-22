@@ -625,6 +625,16 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T85 | ~~NBIS~~ | software | see industry | Duet | done | AI cloud, too young and capital hungry to value | 2026-12-22 |
 | T86 | ~~BIDU~~ | internet_platforms | see industry | Duet | done | China search + AI cloud; huge cash pile; ads shrinking | 2026-12-22 |
 | T87 | ~~GFS~~ | semiconductors | see industry | Duet | done | Mature-node foundry, Mubadala controlled; revenue flat | 2026-12-22 |
+| T88 | CHT | telecom_cable | see industry | Duet | in progress | Chunghwa Telecom, Taiwan's largest carrier (~$40.8B) |  |
+| T89 | VOD | telecom_cable | see industry | Duet | to do | Vodafone (~$37.3B) |  |
+| T90 | U | software | see industry | Duet | to do | Unity Software (~$23.4B) |  |
+| T91 | WIT | it_services | see industry | Duet | to do | Wipro (~$21.0B) |  |
+| T92 | RCI | telecom_cable | see industry | Duet | to do | Rogers Communications (~$20.3B) |  |
+| T93 | VIV | telecom_cable | see industry | Duet | to do | Telefonica Brasil (~$20.1B) |  |
+| T94 | BCE | telecom_cable | see industry | Duet | to do | BCE (~$19.5B) |  |
+| T95 | TME | media_entertainment | see industry | Duet | to do | Tencent Music (~$16.4B) |  |
+| T96 | TU | telecom_cable | see industry | Duet | to do | TELUS (~$15.6B) |  |
+| T97 | TSEM | semiconductors | see industry | Duet | to do | Tower Semiconductor (~$15.1B) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
