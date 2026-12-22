@@ -5314,3 +5314,9 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 - Price $18.12 (close 2026-12-21), about 4% above the buy price. Cash $590m and stakes $527m vs $259m notes leave EV ~3x owner earnings ~$145m, but GSK royalties fall ~9%/yr and stake values swing (Armata). Fails 20c.
 
 Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026 operating EPS ~$7.2 (high end), growth >9%/yr target to 2031 (8% used). Fair P/B 1.37x, intrinsic $83.17, MOS 30%. Expected ~3.7%/yr. 20-cent test fails. Data centers: Oracle 1.4 GW, Google 1 GW.
+## 2026-12-22 — TSN (Tyson Foods) — Watch at $15.18 (Duet)
+- Decision: Watch, high risk. Buy price $15.18 vs $62.22 (Dec 21 close); ~0% a year; intrinsic ~$51.
+- Why: meat-cycle business; beef losing money, chicken profit falling in FY27; ROE ~5%; fails 20c.
+- Method: unlevered owner earnings ~$1.85B (through-cycle), EV/OE 15.9x, growth 3%, exit 11x, MOS 40%.
+- Review on: FY27 Q1 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

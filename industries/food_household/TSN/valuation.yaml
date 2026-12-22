@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TSN"
+name: "Tyson Foods, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # meat margins swing with cattle, hog and grain cycles; beef losing money; price-fixing lawsuits; Tyson family control; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end ~Oct 1) and FY2026 year-end balance sheet; Tyson FY2026 Q4 8-K exhibit 99.1 (Nov 16, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). FY2026: sales $56.4B, adjusted operating income $1.98B (-14%): beef -$654M, pork $228M, chicken $1.86B, prepared foods $1.33B; adjusted EPS $3.44, GAAP $1.28 incl $455M restructuring and legal accruals [Reference]. FY2027 guide: adjusted operating income $1.7-2.15B, beef -$300M to +$100M, chicken $1.3-1.6B (down), sales -3.5% to -5.5%, capex $1.1-1.4B, free cash flow $0.8-1.3B; dividend $2.08 [Reference]. Net debt $6.9B, 2.1x EBITDA [Reference]. Adjusted operating income ran ~$3.0B (2019-20), ~$4.3B (2021-22), ~$0.8B (2023)."
+
+market:
+  price: 62.22
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 352
+
+balance_sheet:
+  period: "FY2026 year end (3 Oct 2026)"
+  short_term_debt: 848
+  long_term_debt: 6902
+  lease_liabilities: 0
+  cash: 824
+  short_term_investments: 0
+  operating_cash_needed: 400
+  minority_interest: 105
+  non_operating_assets: 0
+
+# fiscal years end ~Oct 1; equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 42405, net_income: 1980, dividends: 537, buybacks_net: 153, equity_end: 13900, d_and_a: 1098, capex: 1259, sbc: , interest_expense: 419, other_adjustments: 0}
+  - {year: 2020, revenue: 43185, net_income: 2061, dividends: 601, buybacks_net: 177, equity_end: 15200, d_and_a: 1192, capex: 1199, sbc: , interest_expense: 536, other_adjustments: 0}
+  - {year: 2021, revenue: 47049, net_income: 3047, dividends: 636, buybacks_net: 26, equity_end: 17600, d_and_a: 1214, capex: 1209, sbc: , interest_expense: 444, other_adjustments: 0}
+  - {year: 2022, revenue: 53282, net_income: 3238, dividends: 653, buybacks_net: 576, equity_end: 19500, d_and_a: 1202, capex: 1887, sbc: , interest_expense: 363, other_adjustments: 0}
+  - {year: 2023, revenue: 52881, net_income: -648, dividends: 670, buybacks_net: 343, equity_end: 18100, d_and_a: 1339, capex: 1939, sbc: , interest_expense: 340, other_adjustments: 0}
+  - {year: 2024, revenue: 53309, net_income: 800, dividends: 684, buybacks_net: 35, equity_end: 18400, d_and_a: 1400, capex: 1132, sbc: , interest_expense: 460, other_adjustments: 0}
+  - {year: 2025, revenue: 54441, net_income: 474, dividends: 697, buybacks_net: 175, equity_end: 18000, d_and_a: 1361, capex: 978, sbc: , interest_expense: 402, other_adjustments: 0}
+  - {year: 2026, revenue: 56777, net_income: 453, dividends: 704, buybacks_net: 387, equity_end: 17600, d_and_a: 1398, capex: 770, sbc: , interest_expense: 437, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1850   # UNLEVERED [Inference]. Through-cycle adjusted operating income ~$2.6B (2019-2027 range $0.8-4.4B), less ~$0.15B
+                                    # of restructuring that keeps recurring = ~$2.45B; less 25% tax. Capex roughly equals depreciation.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.55                # dividend ~$0.7B + some buybacks
+  holding_years: 5
+  exit_ev_oe: 11                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

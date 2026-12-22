@@ -750,6 +750,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CON](../industries/healthcare_services/CON/research.md) | healthcare_services | neutral | $44.54 | 2026-12-21 | $27.15 | **$10.90** | 308.6% above | -0.8% | — | -3.4% | EV/OE 24.7x | 2026-12-22 |
 |  | [PKG](../industries/materials/PKG/research.md) | materials | headwind | $227.71 | 2026-12-21 | $111.75 | **$55.69** | 308.9% above | -3.4% | 22.6% | 27.3% | EV/OE 27.2x | 2026-12-21 |
 |  | [UI](../industries/tech_hardware/UI/research.md) | tech_hardware | neutral | $786.14 | 2026-12-17 | $319.66 | **$191.80** | 309.9% above | -9.1% | 3080.7% | 36.4% | EV/OE 49.4x | 2026-12-18 |
+|  | [TSN](../industries/food_household/TSN/research.md) | food_household | neutral | $62.22 | 2026-12-21 | $50.87 | **$15.18** | 309.9% above | -0.1% | 4.9% | -107.4% | EV/OE 15.9x | 2026-12-22 |
 |  | [CHEF](../industries/food_household/CHEF/research.md) | food_household | neutral | $117.86 | 2026-12-21 | $61.85 | **$28.64** | 311.6% above | -4.5% | — | — | EV/OE 31.0x | 2026-12-22 |
 |  | [HWM](../industries/aerospace_defense/HWM/research.md) | aerospace_defense | tailwind | $240.92 | 2026-12-17 | $89.64 | **$58.27** | 313.5% above | -5.8% | 20.7% | 126.0% | EV/OE 53.6x | 2026-12-18 |
 |  | [O](../industries/real_estate/O/research.md) | real_estate | neutral | $58.23 | 2026-12-21 | $38.01 | **$14.05** | 314.6% above | 2.7% | 3.0% | 5.3% | EV/OE 19.0x | 2026-12-21 |
