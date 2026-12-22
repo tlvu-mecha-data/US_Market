@@ -1177,6 +1177,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UAL](../industries/transportation/UAL/research.md) | transportation | neutral | $106.51 | 2026-12-21 | $74.71 | **$8.80** | 1110.9% above | -3.1% | — | — | EV/OE 17.8x | 2026-12-22 |
 |  | [CUZ](../industries/real_estate/CUZ/research.md) | real_estate | neutral | $29.26 | 2026-12-19 | $13.62 | **$2.37** | 1135.8% above | 1.7% | 2.7% | — | EV/OE 20.0x | 2026-12-22 |
 |  | [HSIC](../industries/healthcare_services/HSIC/research.md) | healthcare_services | neutral | $86.10 | 2026-12-21 | $42.13 | **$6.09** | 1313.7% above | -1.9% | 13.7% | -0.8% | EV/OE 24.6x | 2026-12-22 |
+|  | [CSV](../industries/business_services/CSV/research.md) | business_services | positive | $32.61 | 2026-12-21 | $32.12 | **$2.10** | 1449.9% above | 4.8% | 22.8% | — | EV/OE 14.3x | 2026-12-22 |
 |  | [LW](../industries/food_household/LW/research.md) | food_household | headwind | $50.07 | 2026-12-21 | $28.22 | **$2.78** | 1701.6% above | -2.1% | 81.6% | -2.7% | EV/OE 19.6x | 2026-12-22 |
 |  | [FMS](../industries/healthcare_services/FMS/research.md) | healthcare_services | neutral | $21.24 | 2026-12-21 | $14.10 | **$0.77** | 2662.3% above | 1.0% | — | -5.9% | EV/OE 15.9x | 2026-12-22 |
 |  | [PBH](../industries/food_household/PBH/research.md) | food_household | neutral | $49.17 | 2026-12-21 | $31.72 | **$1.45** | 3287.5% above | 2.1% | — | 4.0% | EV/OE 16.7x | 2026-12-22 |
