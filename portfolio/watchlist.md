@@ -501,6 +501,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [JBSS](../industries/food_household/JBSS/research.md) | food_household | neutral | $57.58 | 2026-12-21 | $53.86 | **$26.80** | 114.9% above | 4.0% | — | 0.8% | EV/OE 13.5x | 2026-12-22 |
 |  | [QTWO](../industries/software/QTWO/research.md) | software | neutral | $59.11 | 2026-12-22 | $41.24 | **$27.48** | 115.1% above | 1.3% | — | — | EV/OE 35.1x | 2026-12-22 |
 |  | [ICFI](../industries/business_services/ICFI/research.md) | business_services | neutral | $78.35 | 2026-12-21 | $92.94 | **$36.41** | 115.2% above | 6.0% | 9.7% | 21.5% | EV/OE 12.3x | 2026-12-22 |
+|  | [TTE](../industries/energy/TTE/research.md) | energy | neutral | $83.24 | 2026-12-21 | $79.06 | **$38.56** | 115.9% above | 4.6% | — | — | EV/OE 13.1x | 2026-12-22 |
 |  | [GEHC](../industries/medical_devices/GEHC/research.md) | medical_devices | tailwind | $77.82 | 2026-12-21 | $77.60 | **$36.03** | 116.0% above | 6.3% | 23.1% | 3.1% | EV/OE 18.6x | 2026-12-22 |
 |  | [ADEA](../industries/telecom_cable/ADEA/research.md) | telecom_cable | neutral | $17.45 | 2026-12-22 | $13.99 | **$8.07** | 116.2% above | 3.5% | — | 49.1% | EV/OE 15.2x | 2026-12-22 |
 |  | [ASML](../industries/semiconductors/ASML/research.md) | semiconductors | tailwind | $1,396.20 | 2026-12-17 | $921.84 | **$645.29** | 116.4% above | 3.5% | 59.0% | 117.3% | EV/OE 42.5x | 2026-12-18 |

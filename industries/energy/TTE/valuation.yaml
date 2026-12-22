@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# 1 TotalEnergies ADR = 1 share (NYSE listing since 2024).
+ticker: "TTE"
+name: "TotalEnergies SE (ADR)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # integrated major: oil and gas, LNG (2nd largest), refining, Integrated Power (renewables, gas plants); Mozambique LNG and Middle East exposure; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; TotalEnergies Q3 2026 results (Oct 2026, via Finviz); Webull close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "Q3 2026 adjusted net income $9.1B (+51% q/q), adjusted EPS $4.03, CFFO $12.3B, DACF $12.6B; gearing 9.1%. Brent averaged $97 in Q3 and $103.8 in Q2 2026 (Middle East conflict). Buybacks $2.5B for Q4 2026-Q1 2027; interim dividend EUR 0.90 (+5.9%); payout policy 40% of cash flow. 2026 net investment $15B. Production 2,474 kboe/d; >3%/yr growth target to 2030. Integrated Power adjusted NOI $602M. 2026 is a high-price year; valued on ~$70 Brent."
+
+market:
+  price: 83.24
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 2224
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 13901
+  long_term_debt: 49090
+  lease_liabilities: 0
+  cash: 37803
+  short_term_investments: 0
+  operating_cash_needed: 8000
+  minority_interest: 4268
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 176249, net_income: 10914, dividends: , buybacks_net: , equity_end: , d_and_a: 15077, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 119704, net_income: -7550, dividends: , buybacks_net: , equity_end: , d_and_a: 13655, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 184634, net_income: 15664, dividends: , buybacks_net: , equity_end: , d_and_a: 13136, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 263310, net_income: 20195, dividends: , buybacks_net: , equity_end: , d_and_a: 12658, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 218945, net_income: 21090, dividends: , buybacks_net: , equity_end: , d_and_a: 12406, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 195610, net_income: 15486, dividends: , buybacks_net: , equity_end: , d_and_a: 11595, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 182344, net_income: 12807, dividends: , buybacks_net: , equity_end: , d_and_a: 12947, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 17000 # [Inference] mid-cycle (~$70 Brent), unlevered: adjusted net income ~$15.5-16B (2025 ~$15.6B at ~$69
+                                   # Brent; 2024 ~$18.3B at ~$80) + ~$1.2B after-tax interest. Net investment ~$15-17B vs D&A ~$13B
+                                   # includes growth projects.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.40
+  growth_1_5: 0.03                 # [Inference] production +3%/yr to 2030, LNG and power growth, buybacks
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

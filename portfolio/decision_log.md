@@ -7327,3 +7327,4 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 - Method: unlevered owner earnings ~$1.2B, EV/OE 15x, growth 3%, exit 12x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earnings ~$17B (~$70 Brent). EV $223B, 13.1x. Exit 10x, MOS 30%. Intrinsic $79.06. Expected ~4.6%/yr. Q3 2026 adjusted net income $9.1B at $97 Brent; gearing 9.1%. 20-cent test borderline (12-18c).
