@@ -4136,3 +4136,7 @@ Format:
 - Why: organic revenue flat/down, margins down 6 points, $6.45B goodwill impairment, FCF down ~30%, debt $27B; questions over
   past disclosures. Reference intrinsic ~$41 if owner earnings stay flat at ~$3.9B.
 - Review when: two years of stable growth and margins.
+
+## 2026-12-22 — GLW — Watch, buy price $22.49
+- Biggest risk: AI fibre boom could fade; low returns on capital
+- Write-up: see the company folder (Duet tech lane).

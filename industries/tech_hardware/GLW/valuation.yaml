@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GLW"
+name: "Corning Incorporated"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $2.46; Webull close 2026-12-21"
+notes: "2025: net income 1,742, operating cash 2,695, capex 1,282, D&A 1,347, dividends 999. TTM EPS 2.46. Q3 2026: debt 8,200, cash 2,537, equity 14,288 (minority 617), 906m shares out."
+
+market:
+  price: 110.73
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 880
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 933
+  long_term_debt: 7267
+  lease_liabilities: 0
+  cash: 2537
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 617
+  non_operating_assets: 470
+
+history:
+  - {year: 2022, revenue: 14951, net_income: 1386, dividends: 932, buybacks_net: 688, equity_end: 12330, d_and_a: 1452, capex: 1604, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 14026, net_income: 648, dividends: 989, buybacks_net: 465, equity_end: 12020, d_and_a: 1369, capex: 1390, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 15337, net_income: 592, dividends: 986, buybacks_net: 89, equity_end: 11260, d_and_a: 1350, capex: 965, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 17062, net_income: 1742, dividends: 999, buybacks_net: 122, equity_end: 12520, d_and_a: 1347, capex: 1282, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
