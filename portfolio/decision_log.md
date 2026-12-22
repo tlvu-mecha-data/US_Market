@@ -3126,3 +3126,11 @@ Format:
   ~15.6x normal EPS.
 - Method: P/B-ROE, book $59.08, normal ROE 13% (EPS ~$7.30), growth 5%, exit 1.7x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — BMY (Bristol-Myers Squibb) — Watch at $15.23 (Duet)
+
+- Decision: Watch. Buy price $15.23 (20%-a-year price; intrinsic $44.61 less 30% is $31.23). Price $55.75 (2026-12-21); ~-2%/yr expected.
+- Why: ~12x unlevered OE, 4.5% dividend, Growth Portfolio +12%; but Eliquis/Opdivo patents ~2028, Revlimid/Pomalyst collapsing,
+  Cobenfy weak; average ROE 14.8%; per-share earnings barely up after ~$90B of deals (20c fails per share).
+- Method: unlevered OE ~$12B; EV $144B; growth -4% then +3%, exit 9x, MOS 30%. Webull FY2018-25, Q3 2026 8-K Ex. 99.1.
+- Review on: Q4 2026 results and 2027 guide (Feb 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

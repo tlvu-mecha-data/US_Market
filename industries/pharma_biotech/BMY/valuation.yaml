@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BMY"
+name: "Bristol-Myers Squibb Company"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # big pharma, but Eliquis and Opdivo lose US patents ~2028 and Legacy Portfolio (~42% of sales) erodes; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Oct 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 13.1B (+7%); Growth Portfolio 7.7B (+12%; Opdivo Qvantig, Breyanzi, Reblozyl, Camzyos, Opdualag); Legacy 5.4B (+1%; Eliquis +25% to 4.7B, Revlimid -47%, Pomalyst -81%, Opdivo -6%). GAAP EPS $1.05, non-GAAP $1.35 (-17%) after $1.6B acquired IPRD. 2026 guide: revenue $49.75-50.25B (raised), non-GAAP EPS $6.35-6.55 (cut from $6.75-7.00; incl. -$0.60 IPRD). Cobenfy 9M sales only $176M. 30 Sep 2026: cash and marketable securities 13.0B, debt 42.9B, net debt 29.9B (34.0B at end-2025). Dividend $2.48/yr (~4.5% yield)."
+
+market:
+  price: 55.75
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2050    # 2,044m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1028
+  long_term_debt: 41849
+  lease_liabilities: 0
+  cash: 12581
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 0
+  non_operating_assets: 2320    # long-term investments (Webull)
+
+# history: Webull; 2019-20 Celgene ($74B, Nov 2019), 2024 Karuna ($14B, written off as IPRD). equity_end ~ BVPS x shares.
+history:
+  - {year: 2018, revenue: 22561, net_income: 4920, dividends: 2613, buybacks_net: 320, equity_end: 14100, d_and_a: 637, capex: 951, sbc: , interest_expense: 212, other_adjustments: 0}
+  - {year: 2019, revenue: 26145, net_income: 3439, dividends: 2679, buybacks_net: 7300, equity_end: 51600, d_and_a: 1746, capex: 836, sbc: , interest_expense: 414, other_adjustments: 0}
+  - {year: 2020, revenue: 42518, net_income: -9015, dividends: 4075, buybacks_net: 1546, equity_end: 37800, d_and_a: 10380, capex: 753, sbc: , interest_expense: 1600, other_adjustments: 0}
+  - {year: 2021, revenue: 46385, net_income: 6994, dividends: 4396, buybacks_net: 6287, equity_end: 37000, d_and_a: 10686, capex: 973, sbc: , interest_expense: 1500, other_adjustments: 0}
+  - {year: 2022, revenue: 46159, net_income: 6327, dividends: 4634, buybacks_net: 8001, equity_end: 31100, d_and_a: 10276, capex: 1118, sbc: , interest_expense: 1400, other_adjustments: 0}
+  - {year: 2023, revenue: 45006, net_income: 8025, dividends: 4744, buybacks_net: 5155, equity_end: 29400, d_and_a: 9760, capex: 1209, sbc: , interest_expense: 1200, other_adjustments: 0}
+  - {year: 2024, revenue: 48300, net_income: -8948, dividends: 4863, buybacks_net: 0, equity_end: 16300, d_and_a: 9600, capex: 1248, sbc: , interest_expense: 1800, other_adjustments: 0}
+  - {year: 2025, revenue: 48194, net_income: 7054, dividends: 5045, buybacks_net: 0, equity_end: 18700, d_and_a: 4011, capex: 1311, sbc: , interest_expense: 2100, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12000  # UNLEVERED [Inference]. 2026 non-GAAP EPS guide ~$6.45 x 2,050m = ~$13.2B (already net of ~$1.2B
+                                    # acquired IPRD) + after-tax interest ~$1.7B = ~$14.9B, less ~$3B a year treated as the recurring
+                                    # cost of buying drugs (non-GAAP leaves out amortization of Celgene and other bought drugs).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: -0.04                 # [Inference] Eliquis and Opdivo US patents ~2028; Revlimid/Pomalyst gone; Growth Portfolio +12%
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                # dividend ~$5.1B; rest paid down debt in 2025-26
+  holding_years: 5
+  exit_ev_oe: 9                     # [Inference] pharma past a patent cliff; now ~12x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
