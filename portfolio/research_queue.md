@@ -731,12 +731,12 @@ below are free for whichever worker runs out first (rule 5).
 | IM-268 | ~~WSC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy price $1.49 vs $17.21 (Dec 21), ~5%/yr (intrinsic $14.77) | 2026-12-22 |
 | IM-269 | ~~AVT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.72 vs $76.01 (Dec 21), ~1.5%/yr (intrinsic $70.03) | 2026-12-22 |
 | IM-270 | ~~SYM~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard (thin profit, short record); Symbotic: warehouse robots, mostly for Walmart; no deep dive | 2026-12-22 |
-| IM-271 | REZI | building_construction | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
+| IM-271 | ~~REZI~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Too hard (company split in 2026: ADI distribution arm left, remaining business has no standalone record; $1.0B charge in 2025; preferred stock); no deep dive | 2026-12-22 |
 | IM-272 | ~~RAL~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard (short record); Ralliant: test and measurement business spun off from Fortive in mid-2025; no deep dive | 2026-12-22 |
-| IM-273 | PLUS | business_services | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
+| IM-273 | ~~PLUS~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $52.90 vs $102.30 (Dec 21), ~1.2%/yr (intrinsic $90.61) | 2026-12-22 |
 | IM-274 | ~~NN~~ | aerospace_defense | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue); NextNav: 3D positioning and spectrum plans; no deep dive | 2026-12-22 |
 | IM-275 | ~~OUST~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard (losses); Ouster: lidar sensors; no deep dive | 2026-12-22 |
-| IM-276 | ROG | materials | neutral | Duet | to do | Eighth pass (Dec 22 evening): US company worth over ~$1B in our sectors with no write-up or verdict yet (SEC company list) | 2026-12-22 |
+| IM-276 | ~~ROG~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $46.47 vs $119.74 (Dec 21), ~-5%/yr (intrinsic $74.78) | 2026-12-22 |
 | IM-277 | ~~VECO~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard (big merger); Veeco: chip and thin-film equipment; no deep dive | 2026-12-22 |
 | IM-278 | ~~SOC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (distress); Sable Offshore: restarting an offshore California oil field; no deep dive | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |

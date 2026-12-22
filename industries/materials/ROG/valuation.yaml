@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit before the "unusual" line was 80, 120, 69,
+# 100, 49, 52 in 2020-25 (2022 also had a $162M gain from DuPont's ended takeover, which is inside "unusual"); TTM to Sep
+# 2026 ~80 and rising. Normal ~85 x (1-0.25) = ~64 + deal amortisation after tax ~13 = ~77, trimmed to ~75. Stock pay is
+# inside GAAP operating profit. Capex (30-117) vs D&A (43-71).
+ticker: ROG
+name: Rogers Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; no 10-K read
+notes: Lean deep dive 2026-12-22 (Duet eighth pass). Engineered materials (circuit-board laminates for radar and 5G, ceramic
+  substrates for electric-car power modules, foams such as Poron). Sales fell from 971M (2022) to 811M (2025). Net cash ~229M.
+market:
+  price: 119.74
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 17.9
+balance_sheet:
+  short_term_debt: 1
+  long_term_debt: 6
+  lease_liabilities: 0
+  cash: 236
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 803, net_income: 50, dividends: 0, buybacks_net: -1, equity_end: 1021, d_and_a: 71, capex: 40, sbc: 0}
+- {year: 2021, revenue: 933, net_income: 108, dividends: 0, buybacks_net: -2, equity_end: 1119, d_and_a: 43, capex: 71, sbc: 0}
+- {year: 2022, revenue: 971, net_income: 117, dividends: 0, buybacks_net: 24, equity_end: 1172, d_and_a: 46, capex: 117, sbc: 0}
+- {year: 2023, revenue: 908, net_income: 57, dividends: 0, buybacks_net: 0, equity_end: 1259, d_and_a: 51, capex: 57, sbc: 0}
+- {year: 2024, revenue: 830, net_income: 26, dividends: 0, buybacks_net: 18, equity_end: 1252, d_and_a: 49, capex: 56, sbc: 0}
+- {year: 2025, revenue: 811, net_income: -62, dividends: 0, buybacks_net: 51, equity_end: 1196, d_and_a: 54, capex: 30, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 75
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

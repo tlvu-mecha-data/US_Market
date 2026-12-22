@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal years end March 31.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit (continuing business, after the lease
+# finance arm was sold in FY2025-26) was 106, 147, 166, 134, 100, 166 in FY2021-26; TTM to Sep 2026 ~176. Normal ~150 x
+# (1-0.27) = ~110 + deal amortisation after tax ~15 = ~125. Stock pay is inside GAAP operating profit. Capex tiny (~5-25).
+ticker: PLUS
+name: ePlus inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (March years), quarters to Sep 2026, Sep 2026 balance sheet, Webull price; no 10-K read
+notes: Lean deep dive 2026-12-22 (Duet eighth pass). IT reseller and services firm (Cisco, networking, security, cloud,
+  data-center gear) for mid-size and large US customers. No debt, cash 381M (Sep 2026). Net income includes the sold
+  financing arm (discontinued items 21M FY2024, 28M FY2025, 9M FY2026).
+market:
+  price: 102.30
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 25.9
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 381
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1568, net_income: 74, dividends: 0, buybacks_net: 7, equity_end: 562, d_and_a: 20, capex: 12, sbc: 0}
+- {year: 2022, revenue: 1821, net_income: 106, dividends: 0, buybacks_net: 14, equity_end: 661, d_and_a: 24, capex: 23, sbc: 0}
+- {year: 2023, revenue: 2068, net_income: 119, dividends: 0, buybacks_net: 7, equity_end: 782, d_and_a: 19, capex: 9, sbc: 0}
+- {year: 2024, revenue: 2178, net_income: 118, dividends: 0, buybacks_net: 7, equity_end: 902, d_and_a: 26, capex: 9, sbc: 0}
+- {year: 2025, revenue: 2000, net_income: 105, dividends: 0, buybacks_net: 43, equity_end: 971, d_and_a: 30, capex: 7, sbc: 0}
+- {year: 2026, revenue: 2443, net_income: 133, dividends: 20, buybacks_net: 27, equity_end: 1069, d_and_a: 28, capex: 4, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 125
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

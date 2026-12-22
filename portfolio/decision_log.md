@@ -10927,3 +10927,12 @@ Polaris. Mid-cycle owner earnings ~$300M (operating profit before one-offs ~$400
 - New buy prices: Palantir $42.05 → $37.74, Fortinet $69.83 → $65.52, Spotify $328.44 → $266.40 (also a one-time tax benefit), Arm $27.67 → $22.61, Trade Desk $8.51 → $8.08, HubSpot $91.74 → $76.27, DocuSign $27.20 → $25.67, Palo Alto $96.67 → $87.49, F5 $176.48 → $170.11, Tower $69.40 → $62.33, Everpure $16.51 → $14.78, Samsara $11.35 → $9.06.
 - All still far above their buy prices; Spotify's expected return falls from ~8% to ~2.7% a year and HubSpot's from ~7.3% to ~2.2%.
 - Reviewed Too hard names (SWKS, BILI, GRAB, TTWO, LYV and the loss-makers): none can be valued with more work yet; each waits on an event (first combined Skyworks-Qorvo quarter, Bilibili FY2026 results, GTA VI sales).
+
+## 2026-12-22 — PLUS — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+ePlus: Watch, buy price $52.90 vs $102.30 (Dec 21), ~1.2%/yr (intrinsic $90.61). ~$2.4B EV on ~$125M normal unlevered owner earnings (~19x). No debt, $381M cash; ROE ~15.5%; fails the retained test (13c). Webull only; 10-K TODO.
+
+## 2026-12-22 — ROG — Watch (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Rogers: Watch, buy price $46.47 vs $119.74 (Dec 21), ~-5%/yr (intrinsic $74.78). ~$1.9B EV on ~$75M normal unlevered owner earnings (~26x). Sales falling since 2022, ROE ~4.6%, fails the retained test; net cash. Webull only; 10-K TODO.
+
+## 2026-12-22 — REZI — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Resideo: home comfort and security products (thermostats, valves, detectors) plus, until 2026, the ADI electronics distribution arm; ~$3.1B at $20.36 (Dec 21; ~152M shares). The company changed shape in 2026: total assets fell from $8.4B (Dec 2025) to $4.1B (Oct 2026) and quarterly sales from $1.98B to $0.73B, so the ADI business has left; the remaining products business has no standalone record we can read yet. 2025 also had a $1.0B charge and cash from operations of -$1.14B (consistent with ending the Honeywell indemnity payments), and there is $337M of preferred stock. Debt $2.07B, cash $0.23B (Oct 2026). Webull annual and quarterly statements.
