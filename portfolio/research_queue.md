@@ -634,11 +634,11 @@ below are free for whichever worker runs out first (rule 5).
 | IM-175 | ~~SPH~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.85 (price $17.62, ~5.3%/yr). Retail propane MLP; ~11.5x owner earnings, debt ~$1.2B; volumes drifting down | 2026-12-22 |
 | IM-176 | ~~XPRO~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (thin, unsteady profit): oilfield services (well construction, flow testing, subsea); net loss 2020-23, ~$52M profit 2024-25, near zero TTM; no deep dive | 2026-12-22 |
 | IM-177 | ~~ECVT~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.84 (price $9.98, ~2.3%/yr). Sulfuric acid regeneration for refiners; small continuing profit, many write-offs; ~17x owner earnings | 2026-12-22 |
-| IM-178 | XMTR | business_services | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-178 | ~~XMTR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard (no record of profit): online marketplace for custom manufactured parts; net loss every year 2021-25 (-$50M to -$79M); ~$6.8B, ~10x 2025 revenue; no deep dive | 2026-12-22 |
 | IM-179 | NXE | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-180 | RXO | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-180 | ~~RXO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (thin, falling profit): truck freight brokerage spun off from XPO in 2022; bought Coyote (2024) with new shares; net loss 2024-25 (-$290M, -$100M), ~$4M profit 2023; no deep dive | 2026-12-22 |
 | IM-181 | PL | aerospace_defense | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-182 | CRGY | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-182 | ~~CRGY~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (unsteady profit, heavy share issuance): oil and gas producer built by stock-paid deals (KKR-backed); shares ~42M (2021) to ~422M; net income swings (-$359M to +$133M) with large write-downs; no deep dive | 2026-12-22 |
 | IM-183 | PTEN | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-184 | CECO | industrial_machinery | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-185 | HP | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |

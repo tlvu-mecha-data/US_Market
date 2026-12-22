@@ -9225,3 +9225,11 @@ ECVT (Ecovyst, sulfuric acid regeneration for refineries; formerly PQ Group). Bu
 - Decision: **Watch**, buy price $1.08 (intrinsic $6.11). Price $11.21 (Dec 21 close), ~-6% a year expected.
 - Why: avocado leader with a demand tailwind, but ROE ~1.5%, fails the 20-cent test, a large FY2026 purchase with new shares and debt.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — XMTR — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Xometry (online marketplace that matches buyers of custom machined, molded and printed parts with manufacturers). Too hard: revenue $218M (2021) to $687M (2025) but net loss every year: -$61M, -$79M, -$67M, -$50M, -$62M (Webull). At ~$6.8B (price $123.55, Dec 21 close) it is ~10x 2025 revenue: a bet on future margins, not on earnings we can estimate.
+
+## 2026-12-22 — RXO — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+RXO (truck freight brokerage, spun off from XPO Nov 2022; bought UPS's Coyote Logistics in 2024). Too hard: net income 2021-25 was +$150M, +$92M, +$4M, -$290M, -$100M (Webull); shares 115M to ~165M after the Coyote deal. A low-margin broker (gross margin ~16%) in a long freight slump; ~$4.9B at $29.48 (Dec 21 close) with no recent profit to value.
+
+## 2026-12-22 — CRGY — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Crescent Energy (US oil and gas producer, Eagle Ford and Uinta; built by acquisitions, KKR affiliate manages it). Too hard: net income to Class A 2021-25 was -$359M, +$97M, +$68M, -$115M, +$133M (Webull), with ~$150-300M of unusual items most years; share count up about tenfold (~42M to ~422M incl. Class B) from stock-paid deals. Per-share results are too unsteady to estimate. Price $10.07 (Dec 21 close), ~$4.3B.
