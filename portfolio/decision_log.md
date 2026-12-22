@@ -5310,3 +5310,5 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 ## 2026-12-22 — FIVN (Five9) — Too hard (Duet)
 - Price $26.72 (Webull 2026-12-22). Revenue $1.24B TTM (+~10%) but GAAP operating profit only ~$54M (~4%) after stock pay; GAAP-profitable only since 2025; AI agents may shrink seat-based pricing.
 - Revisit if GAAP operating margin passes ~12% for a full year.
+## 2026-12-22 — INVA (Innoviva) — Watch at $17.37 (Duet mid/small lane)
+- Price $18.12 (close 2026-12-21), about 4% above the buy price. Cash $590m and stakes $527m vs $259m notes leave EV ~3x owner earnings ~$145m, but GSK royalties fall ~9%/yr and stake values swing (Armata). Fails 20c.

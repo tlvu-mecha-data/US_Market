@@ -1043,8 +1043,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-65 | ~~HRMY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $30.10 vs $41.21 (~6.6%/yr); one drug, generics ~2030 | 2026-12-22 |
 | HCS-66 | ~~TPB~~ | food_household | headwind | Duet | done | Watch: buy $30.00 vs $55.27 (~6.6%/yr); pouch spending | 2026-12-22 |
 | HCS-67 | ~~ANIP~~ | pharma_biotech | neutral | Duet | done | Watch: buy $52.83 vs $76.60 (~12%/yr); Cortrophin dependence | 2026-12-22 |
-| HCS-68 | INVA | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Innoviva, Inc., pharma and biotech, public float $1.3B | 2026-12-22 |
-| HCS-69 | IMKTA | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ingles Markets Inc, grocery, public float $1.3B | 2026-12-22 |
+| HCS-68 | ~~INVA~~ | pharma_biotech | neutral | Duet | done | Watch: buy $17.37 vs $18.12 (~4% above); royalties fading, Armata stake | 2026-12-22 |
+| HCS-69 | IMKTA | retail | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Ingles Markets Inc, grocery, public float $1.3B | 2026-12-22 |
 | HCS-70 | ANDE | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Andersons, Inc., agribusiness, public float $1.2B | 2026-12-22 |
 | HCS-71 | CNMD | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Conmed Corp, medical devices and supplies, public float $1.2B | 2026-12-22 |
 | HCS-72 | JJSF | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: J&J Snack Foods Corp, packaged food, public float $1.2B | 2026-12-22 |

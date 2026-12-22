@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "INVA"
+name: "Innoviva, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Collects royalties from GSK inhalers (Breo, Anoro, Trelegy) and since 2022 sells hospital drugs (Giapreza, Xerava, Zevtera); also holds stakes in other drug companies at fair value, so net income swings (Q2-Q3 2026 investment losses $140-159m a quarter). TTM revenue $438m, operating income $170m. Owner earnings ~$145m = operating income plus ~$15m amortization after 21% tax [Inference]. Debt $259m convertible notes; cash $590m; long-term investments $527m (counted at book, volatile). Shares fell from 85m to 72m in 2026."
+
+market:
+  price: 18.12             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 72.1   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 259
+  lease_liabilities: 0
+  cash: 590
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 527   # stakes in other drug companies, fair value
+
+history:
+  - {year: 2020, revenue: 337, net_income: 224, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 392, net_income: 266, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 331, net_income: 214, dividends: 0, buybacks_net: , equity_end: , d_and_a: 6, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 310, net_income: 180, dividends: 0, buybacks_net: , equity_end: , d_and_a: 22, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 359, net_income: 23, dividends: 0, buybacks_net: , equity_end: , d_and_a: 26, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 411, net_income: 271, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 145
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.02
+  growth_6_10: -0.08
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 6
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
