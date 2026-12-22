@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: CIB
+name: Grupo Cibest S.A. (Bancolombia) (ADR)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual financial indicators FY2020-25 (COP), Dec 22 snapshot (USD)
+notes: Lean deep dive 2026-12-22 (Duet third group). History in COP per ADR (1 ADR = 4 shares) FY2020-24; FY2025 per-share data incomplete in Webull after the 2025 move to holding company Grupo Cibest [Inference].
+  ROE 1.0% (2020), 13.2-18.4% (2021-24), 8.9% (2025). Valuation in USD (Webull book $77.05, FY EPS $4.85, TTM $5.70). Normal EPS $8.00 (about 10-11% of book) and sustainable ROE 12% [Inference]. 2019 book
+  set equal to 2020.
+market:
+  price: 80.73
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 240.5
+history:
+- year: 2020
+  net_income: 1148.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 234850.0
+- year: 2021
+  net_income: 16996.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 285182.0
+- year: 2022
+  net_income: 28211.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 345826.0
+- year: 2023
+  net_income: 25439.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 336984.0
+- year: 2024
+  net_income: 26291.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 385227.0
+financial:
+  bvps: 77.05
+  sustainable_roe: 0.12
+  retention: 0.5
+  eps_normalized: 8.0
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

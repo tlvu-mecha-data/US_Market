@@ -7107,3 +7107,9 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — VIPS (Vipshop ADS): Watch at $11.87 (price just below)
 - Price $11.50 (Dec 21 close), ~3% below buy, ~29%/yr expected (mostly payouts). High risk, MOS 40%. Fails retained earnings test (8.4c), but pays out ~all profit.
 - Checked vs Q3 2026 6-K (5 ADS = 1 share, 477.2M ADS). Owner earnings ~RMB5.5B, shrinking 2%/yr. Duet consumer lane (row 92f).
+## 2026-12-22 — CIB (Grupo Cibest S.A. (Bancolombia) (ADR)) — Watch at $56.70 (Duet)
+
+- Decision: Watch. Buy price $56.70. Price $80.73; ~10.8/yr expected.
+- Why: Near book, 8.5% yield; 2025 profit drop; ~11% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
