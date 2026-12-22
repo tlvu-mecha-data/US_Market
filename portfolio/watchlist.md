@@ -1291,6 +1291,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LYTS](../industries/tech_hardware/LYTS/research.md) | tech_hardware | neutral | $13.55 | 2026-12-22 | $11.82 | **$2.65** | 410.7% above | 0.8% | — | -5.6% | EV/OE 16.3x | 2026-12-22 |
 |  | [IFF](../industries/materials/IFF/research.md) | materials | neutral | $79.08 | 2026-12-21 | $35.70 | **$15.42** | 412.7% above | -2.8% | — | — | EV/OE 27.3x | 2026-12-22 |
 |  | [CAE](../industries/tech_hardware/CAE/research.md) | tech_hardware | tailwind | $29.69 | 2026-12-22 | $13.98 | **$5.77** | 414.2% above | -5.8% | — | 36.7% | EV/OE 30.0x | 2026-12-22 |
+|  | [VSTS](../industries/business_services/VSTS/research.md) | business_services | neutral | $16.83 | 2026-12-21 | $10.41 | **$3.27** | 415.0% above | 1.3% | — | -38.6% | EV/OE 17.0x | 2026-12-22 |
 |  | [BOX](../industries/software/BOX/research.md) | software | neutral | $45.92 | 2026-12-22 | $12.94 | **$8.75** | 424.8% above | -9.9% | — | — | EV/OE 68.6x | 2026-12-22 |
 |  | [CCK](../industries/materials/CCK/research.md) | materials | neutral | $118.41 | 2026-12-21 | $78.79 | **$22.48** | 426.8% above | 2.9% | 15.9% | — | EV/OE 19.7x | 2026-12-21 |
 |  | [SMG](../industries/materials/SMG/research.md) | materials | neutral | $52.57 | 2026-12-21 | $35.85 | **$9.86** | 433.0% above | 4.0% | -43.3% | — | EV/OE 16.3x | 2026-12-21 |

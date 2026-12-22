@@ -625,7 +625,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-166 | ~~GEF~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.94 (price $58.77, ~4.1%/yr). Industrial drums and IBCs after selling containerboard (2025); ~14x owner earnings | 2026-12-22 |
 | IM-167 | ~~KWR~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.77 (price $142.90, ~1.3%/yr). Industrial fluids; profit flat since 2021, write-offs 2022 and 2025; ~18x owner earnings | 2026-12-22 |
 | IM-168 | ~~ALGT~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $0 for now (rule price negative; intrinsic $51.07; price $86.60, ~-5.2%/yr). Leisure airline, merged with Sun Country 2026; losses 2020, 2024, 2025 | 2026-12-22 |
-| IM-169 | VSTS | business_services | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-169 | ~~VSTS~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $3.27 (price $16.83, ~1.3%/yr). Uniform rental spun off from Aramark 2023; revenue and margin falling; debt ~$1.2B | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |

@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "VSTS"
+name: "Vestis Corporation"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # turnaround after the 2023 spin-off from Aramark: revenue falling, profit near zero, debt ~$1.2B; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (fiscal year ends ~1 Oct), FY2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Uniform and workplace supplies rental, spun off from Aramark Sep 2023 with ~$1.5B of new debt (FY2023 financing). Revenue $2.83B (FY2023) -> $2.65B (FY2026); operating income $218M -> $125M; net income $213M -> $23M; dividend stopped in 2025. Debt paid down $370M (FY2024) and $148M (FY2026). Shares 132M."
+
+market:
+  price: 16.83
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 133.7
+
+balance_sheet:
+  period: "FY2026 year-end (2 Oct 2026)"
+  short_term_debt: 35
+  long_term_debt: 1047
+  lease_liabilities: 118
+  cash: 92
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2687, net_income: 142, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 134, capex: 76, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2023, revenue: 2825, net_income: 213, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 137, capex: 78, sbc: , interest_expense: -52, other_adjustments: 9}
+  - {year: 2024, revenue: 2806, net_income: 21, dividends: 14, buybacks_net: 0, equity_end: , d_and_a: 141, capex: 79, sbc: , interest_expense: 127, other_adjustments: 5}
+  - {year: 2025, revenue: 2735, net_income: -40, dividends: 14, buybacks_net: 0, equity_end: , d_and_a: 143, capex: 58, sbc: , interest_expense: 95, other_adjustments: 19}
+  - {year: 2026, revenue: 2646, net_income: 23, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 136, capex: 65, sbc: , interest_expense: 83, other_adjustments: 8}
+
+assumptions:
+  normalized_owner_earnings: 200   # UNLEVERED. [Inference] FY2026 cash from operations $266M (helped ~$77M by working capital) - capex
+                                   # $65M ≈ $125M normal levered free cash; + after-tax interest ~$62M; + some margin recovery toward
+                                   # the pre-spin ~8% operating margin (FY2026 4.7%), less stock pay ~$15M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] uniform rental: UniFirst ~13-16x; Cintas far higher on much better margins
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
