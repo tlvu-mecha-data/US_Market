@@ -1050,7 +1050,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-231 | ~~LPG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: LPG carriers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-232 | ~~NESR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oilfield services, losses 2021-22, late restated accounts; no deep dive | 2026-12-22 |
 | IMS-233 | ~~FLOC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: 2024 merger listed Jan 2025, short record in oilfield equipment; no deep dive | 2026-12-22 |
-| IMS-234 | ~~KMT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price \$6.19 (price \$24.84, ~2.3%/yr; tungsten windfall left out) | 2026-12-22 |
+| IMS-234 | ~~KMT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $6.19 (price $24.84, ~2.3%/yr; tungsten windfall left out) | 2026-12-22 |
 | IMS-235 | IOSP | materials | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Innospec Inc, $1.87B | 2026-12-22 |
 | IMS-236 | PRLB | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Proto Labs Inc, $1.83B | 2026-12-22 |
 | IMS-237 | GRC | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Gorman Rupp Co, $1.79B | 2026-12-22 |
