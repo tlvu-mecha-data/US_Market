@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FCNCA
+name: First Citizens BancShares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $195.17. 2023 EPS $784.55 includes a ~$9.8B one-time gain on buying failed Silicon Valley Bank; history uses Webull's normalised $173.49 for 2023. ROE on start-of-year book 10.7-14.1% 2017-22,
+  12.9% 2024, 10.2% 2025. Shares cut from 15.5m (2022) to 13.0m (2025).
+market:
+  price: 1953.84
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 13.0
+history:
+- year: 2016
+  revenue: null
+  net_income: 18.77
+  dividends: null
+  buybacks_net: null
+  equity_end: 250.82
+- year: 2017
+  revenue: null
+  net_income: 26.96
+  dividends: null
+  buybacks_net: null
+  equity_end: 277.6
+- year: 2018
+  revenue: null
+  net_income: 33.53
+  dividends: null
+  buybacks_net: null
+  equity_end: 300.04
+- year: 2019
+  revenue: null
+  net_income: 41.05
+  dividends: null
+  buybacks_net: null
+  equity_end: 337.38
+- year: 2020
+  revenue: null
+  net_income: 47.5
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 430.84
+- year: 2021
+  revenue: null
+  net_income: 53.88
+  dividends: 1.88
+  buybacks_net: null
+  equity_end: 482.58
+- year: 2022
+  revenue: null
+  net_income: 67.4
+  dividends: 1.88
+  buybacks_net: null
+  equity_end: 666.06
+- year: 2023
+  revenue: null
+  net_income: 173.49
+  dividends: 4.64
+  buybacks_net: null
+  equity_end: 1463.83
+- year: 2024
+  revenue: null
+  net_income: 189.37
+  dividends: 6.87
+  buybacks_net: null
+  equity_end: 1620.4
+- year: 2025
+  revenue: null
+  net_income: 165.28
+  dividends: 7.95
+  buybacks_net: null
+  equity_end: 1831.92
+financial:
+  bvps: 1941.85
+  sustainable_roe: 0.105
+  retention: 0.4
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

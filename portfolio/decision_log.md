@@ -2895,3 +2895,9 @@ Format:
 ## 2026-12-22 — IBM — Watch, buy price $83.02
 - Biggest risk: Debt and slow growth; growth bought with acquisitions
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — FCNCA (First Citizens BancShares) — Watch, buy price $1,446.53 (Duet)
+- Price $1,953.84 (Webull close 2026-12-19), book $1,941.85/share, P/B 1.0x. Expected ~12%/yr at today's price.
+- Sustainable ROE 10.5% (2025/TTM level; 2017-22 10.7-14.1%). 2023 profit included ~$9.8B one-time gain on buying SVB.
+- 20c test passes on paper (23c) but driven by the CIT and SVB deals. Main risk: SVB venture deposits and tech lending.
+- Numbers: Webull copy of 10-K figures (SEC EDGAR blocked here). Write-up: industries/banks/FCNCA/.

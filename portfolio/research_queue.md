@@ -860,8 +860,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M66 | FLEX | tech_hardware | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; FLEX LTD., $32.3B | 2026-12-22 |
 | M67 | ALAB | semiconductors | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Astera Labs, Inc., $39.2B | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
-| FM-02 | FCNCA | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Citizens BancShares, bank (bought SVB), 21.6B | 2026-12-22 |
-| FM-03 | LPLA | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): LPL Financial, independent adviser broker, 19.3B | 2026-12-22 |
+| FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
+| FM-03 | LPLA | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): LPL Financial, independent adviser broker, 19.3B | 2026-12-22 |
 | FM-04 | SOFI | consumer_finance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SoFi, online bank/lender, 16.9B | 2026-12-22 |
 | FM-05 | RGA | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Reinsurance Group of America, life reinsurer, 16.0B | 2026-12-22 |
 | FM-06 | JLL | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Jones Lang LaSalle, real estate services, 15.9B | 2026-12-22 |

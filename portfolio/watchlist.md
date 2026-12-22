@@ -55,6 +55,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SFM](../industries/retail/SFM/research.md) | retail | neutral | $47.36 | 2026-12-17 | $61.92 | **$35.58** | 33.1% above | 12.8% | 30.5% | 37.3% | EV/OE 12.7x | 2026-12-18 |
 |  | [COLM](../industries/apparel_luxury/COLM/research.md) | apparel_luxury | neutral | $67.15 | 2026-12-18 | $82.76 | **$50.23** | 33.7% above | 12.0% | 13.9% | — | EV/OE 12.6x | 2026-12-21 |
 |  | [PHM](../industries/homebuilders/PHM/research.md) | homebuilders | neutral | $112.00 | 2026-12-21 | $149.85 | **$83.71** | 33.8% above | 12.2% | 27.3% | 7.6% | EV/OE 10.7x | 2026-12-21 |
+|  | [FCNCA](../industries/banks/FCNCA/research.md) | banks | neutral | $1,953.84 | 2026-12-19 | $2,080.55 | **$1,446.53** | 35.1% above | 12.1% | 15.1% | 22.9% | P/B 1.01x | 2026-12-22 |
 |  | [TOL](../industries/homebuilders/TOL/research.md) | homebuilders | neutral | $128.60 | 2026-12-21 | $171.80 | **$94.28** | 36.4% above | 12.0% | 19.2% | 4.7% | EV/OE 10.8x | 2026-12-21 |
 |  | [TRS](../industries/materials/TRS/research.md) | materials | headwind | $38.16 | 2026-12-21 | $39.93 | **$27.95** | 36.5% above | 9.3% | 9.5% | — | EV/OE 13.5x | 2026-12-21 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
