@@ -587,7 +587,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-128 | ~~PAAS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): silver/gold miner, price taker; losses 2022-23, $0.98B profit in 2025 only because metal prices rose; no deep dive | 2026-12-22 |
 | IM-129 | ~~PAC~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $63.68 (price $222.86, ~-2%/yr) | 2026-12-22 |
 | IM-130 | ~~CX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.74 (price $9.06, ~8.9%/yr) | 2026-12-22 |
-| IM-131 | KEP | utilities | neutral | Duet | to do | Large lane, no write-up yet: Korea Electric Power, $12.5B; from IMS-168 (Webull 2026-12-22) | 2026-12-22 |
+| IM-131 | ~~KEP~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (regulation): state-controlled; government sets power prices, so profit follows politics and fuel costs: KRW 24.5T loss in 2022, losses 2019 and 2021-23, KRW 8.5T profit in 2025; no deep dive | 2026-12-22 |
 | IM-132 | AGI | materials | neutral | Duet | to do | Large lane, no write-up yet: Alamos Gold (Canada), $11.5B; from IMS-169 (Webull 2026-12-22) | 2026-12-22 |
 | IM-133 | BEP | utilities | neutral | Duet | to do | Large lane, no write-up yet: Brookfield Renewable Partners, $11.2B; from IMS-170 (Webull 2026-12-22) | 2026-12-22 |
 | IM-134 | FRO | transportation | neutral | Duet | to do | Large lane, no write-up yet: Frontline (tankers), $11.1B; from IMS-171 (Webull 2026-12-22) | 2026-12-22 |
