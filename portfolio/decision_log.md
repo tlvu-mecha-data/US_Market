@@ -11670,3 +11670,8 @@ Read Q3 2026 results release (8-K Ex. 99.1). Finance arm now small after KKR/PIM
 
 ## 2026-12-22 — CALY — second look, Too hard to Watch at $7.80 (Duet)
 Callaway Golf. Q3 2026 release shows net cash ($433.5M cash, $76M debt) and a $195M kept investment after the Topgolf split. Mid-cycle owner earnings ~$145M (operating profit ~$190M x 0.76). Intrinsic $12.99, buy price $7.80 (margin of safety binds), price $16.96. Details: industries/restaurants_leisure/CALY/.
+
+## 2026-12-22 — GDYN (Grid Dynamics) — Watch, buy price $7.50 (Duet)
+- Price $15.65 (Webull 2026-12-22). Second look: digital engineering and AI consulting at ~29.1x owner earnings (was Too hard). Expected ~-1%/yr.
+- Main risk: AI tools cutting the hours clients pay for.
+- Write-up: industries/it_services/GDYN/.
