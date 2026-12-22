@@ -1045,8 +1045,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-67 | ~~ANIP~~ | pharma_biotech | neutral | Duet | done | Watch: buy $52.83 vs $76.60 (~12%/yr); Cortrophin dependence | 2026-12-22 |
 | HCS-68 | ~~INVA~~ | pharma_biotech | neutral | Duet | done | Watch: buy $17.37 vs $18.12 (~4% above); royalties fading, Armata stake | 2026-12-22 |
 | HCS-69 | ~~IMKTA~~ | retail | neutral | Duet | done | Watch: buy $35.08 vs $70.90; profit down 2/3 since 2022 | 2026-12-22 |
-| HCS-70 | ANDE | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Andersons, Inc., agribusiness, public float $1.2B | 2026-12-22 |
-| HCS-71 | CNMD | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Conmed Corp, medical devices and supplies, public float $1.2B | 2026-12-22 |
+| HCS-70 | ~~ANDE~~ | food_household | headwind | Duet | done | Watch: buy $13.67 vs $43.01; commodity and tax-credit driven | 2026-12-22 |
+| HCS-71 | CNMD | medical_devices | tailwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Conmed Corp, medical devices and supplies, public float $1.2B | 2026-12-22 |
 | HCS-72 | JJSF | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: J&J Snack Foods Corp, packaged food, public float $1.2B | 2026-12-22 |
 | HCS-73 | ENR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Energizer Holdings, Inc., household and personal products, public float $1.1B | 2026-12-22 |
 | HCS-74 | HLF | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Herbalife Ltd., household and personal products, public float $0.8B | 2026-12-22 |
