@@ -3936,3 +3936,10 @@ Format:
 - Price $42.49 (Webull close 2026-12-19), TTM EPS $3.92 (10.8x), 5.2% yield, book $27.50/share. Expected ~11.8%/yr.
 - Normal EPS $4.6 (~16% ROE); GAAP EPS swings with F&G marks and housing. 20c test fails per share 2020-25.
 - Main risk: home sales volumes and F&G annuity credit risk. Write-up: industries/insurance/FNF/.
+## 2026-12-22 — TTC (Toro) — Watch at $41.19 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $41.19 (20%-a-year price; intrinsic $66.15). Price $90.77 (2026-12-19); ~2.5%/yr expected.
+- Why: professional turf, irrigation, Ditch Witch, home mowers; ROE 21-36%, big buybacks; but no growth since FY2022 (EPS $4.20 ->
+  $4.00), 20c fails (-9c).
+- Method: EV/owner earnings ~$450M; EV $9.4B = 20.8x; growth 4%, exit 15x, MOS 30%. Webull FY2020-26.
+- Review on: Q1 FY2027 results (early Mar 2027).
