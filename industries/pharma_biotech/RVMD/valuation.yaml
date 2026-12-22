@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "RVMD"
+name: "Revolution Medicines"
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow"
+risk: high                 # first drug just approved; losses ~$1.1B a year; value rests on launch and RAS pipeline; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2023-2025, Q3 2026 balance sheet; Revolution Medicines press releases (Phase 3 RASolute 302 result, FDA approval of Rasonque/daraxonrasib) found by search; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Makes RAS-blocking cancer pills. Phase 3 RASolute 302 in previously treated metastatic pancreatic cancer met all main goals, roughly doubling survival (ASCO 2026 plenary) [Reference: search results]. FDA approved daraxonrasib as Rasonque [Reference: company release title; date not checked]. No revenue in 2024-2025; net loss $1.13B (2025). Receivables $231M at Q3 2026 suggest sales have started [Inference]. Cash and investments $3.65B, convertible/term debt $1.06B. Market value ~$37B at $174.10 (Dec 21). What-if: $1.5B owner earnings growing 15% a year."
+
+market:
+  price: 174.10
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 216
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1060
+  lease_liabilities: 0
+  cash: 616
+  short_term_investments: 3035
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 12, net_income: -436, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: -600, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: -1131, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500   # WHAT-IF ONLY [Inference]: profit a few years into the launch; today it loses ~$1.1B a year.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

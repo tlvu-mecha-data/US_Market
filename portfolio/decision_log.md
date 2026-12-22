@@ -6884,3 +6884,7 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: Close: ~18% above buy price, ~16% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — RVMD (Revolution Medicines) — Too hard (Duet)
+- Decision: Too hard (just launched, no profit). What-if intrinsic ~$207 vs $174.10 (Dec 21 close) if launch reaches $1.5B owner earnings.
+- Why: losses ~$1.1B a year; launch size unknown.
+- Review on: first full year of Rasonque sales.
