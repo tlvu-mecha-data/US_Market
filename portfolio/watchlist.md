@@ -26,10 +26,10 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.34 | 2026-12-21 | $23.02 | **$14.44** | 7.6% below | 22.9% | 17.6% | -13.5% | EV/OE 6.8x | 2026-12-22 |
 | ✅ | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.44 | 2026-12-22 | $5.07 | **$2.59** | 5.9% below | 21.7% | 12.7% | 8.8% | P/B 0.72x | 2026-12-22 |
 | ✅ | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.26 | 2026-12-21 | $36.08 | **$22.79** | 2.3% below | 20.9% | 14.2% | -1.6% | EV/OE 7.6x | 2026-12-22 |
-|  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.88 | 2026-12-19 | $101.24 | **$62.59** | 0.5% above | 19.9% | 17.4% | 12.2% | P/B 0.89x | 2026-12-22 |
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $6.03 | 2026-12-22 | $9.96 | **$5.98** | 0.9% above | 27.8% | — | 21.0% | EV/OE 3.6x | 2026-12-22 |
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.18 | 2026-12-21 | $16.72 | **$10.03** | 1.5% above | 24.7% | 11.8% | 107.7% | EV/OE 8.6x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $58.14 | 2026-12-17 | $91.34 | **$56.79** | 2.4% above | 19.4% | 17.7% | 42.8% | EV/OE 10.1x | 2026-12-18 |
+|  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $61.98 | 2026-12-22 | $97.34 | **$60.18** | 3.0% above | 19.3% | 17.4% | 12.2% | P/B 0.91x | 2026-12-22 |
 |  | [VIPS](../industries/internet_platforms/VIPS/research.md) | internet_platforms | headwind | $11.50 | 2026-12-21 | $18.51 | **$11.10** | 3.6% above | 26.4% | — | 8.4% | EV/OE 4.5x | 2026-12-22 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.70 | 2026-12-18 | $111.76 | **$72.64** | 4.2% above | 19.3% | 38.9% | 47.4% | EV/OE 11.5x | 2026-12-21 |
 |  | [INVA](../industries/pharma_biotech/INVA/research.md) | pharma_biotech | headwind | $18.12 | 2026-12-21 | $26.72 | **$17.37** | 4.3% above | 35.3% | — | 5.2% | EV/OE 3.3x | 2026-12-22 |
