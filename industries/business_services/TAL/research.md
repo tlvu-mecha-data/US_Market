@@ -30,6 +30,12 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 - Intrinsic value ~$20.8; with 40% MOS **buy price $12.45**. At $9.97, ~35%/yr expected on these assumptions.
 - If growth were only 3% and exit 10×, the buy price would be ~$8.68 (price ~15% above it; ~18%/yr expected).
 
+## Second check (2026-12-22, coordinator request)
+- [Fact, FY2026 results release, Apr 2026] FY2026 operating income $276.0M (non-GAAP $319.1M); SBC $43.1M; other income $390.2M from investment fair-value changes; impairment on long-term investments $42.8M; deferred revenue $882.2M (Feb 2026); FY2026 diluted ADS 578.8M (now 551.9M after buybacks); 3 ADS = 1 share.
+- [Fact] Cash + short-term investments fell from $3,239.3M (Feb 2026) to $2,748.5M (Aug 2026) while long-term investments rose from $828.2M to $1,803.4M (and $305.1M a year earlier). So about $1B moved from cash into long-term investments in six months, plus fair-value gains. What they are is not stated in the releases. TODO: 20-F note on long-term investments (we could not open the 20-F here).
+- Owner earnings stay at ~$360M (operating profit only; investment gains and losses left out). Free cash after prepaid tuition: $2,748.5M − $930.4M = $1,818M.
+- Buy price $12.45 holds. With no credit at all for the long-term investments it would be $11.47; with no credit and low growth (3%, exit 10×) $7.70.
+
 ## Risks
 - China policy (the 2021 ban cut revenue by three-quarters).
 - Earnings quality: large investment gains/losses; growth depends on devices and enrichment courses.
