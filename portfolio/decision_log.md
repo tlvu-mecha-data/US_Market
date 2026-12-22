@@ -5431,3 +5431,11 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
 - Review on: Q4 2026 results (Feb 2027).
 ## 2026-12-22 — ENR (Energizer) — Too hard (Duet)
 - Price $26.34 (close 2026-12-21). Debt $3.25B (~8x owner earnings ~$280m), no sales growth since FY2021, charges every year; tool value ~$0 at no growth.
+
+## 2026-12-22 — SHAK (Shake Shack) — Watch at $29.75 (Duet)
+
+- Decision: Watch. Buy price $29.75 (20%-a-year price; intrinsic $44.65 less 30% is $31.25). Price $65.96 (2026-12-21); ~2%/yr expected.
+- Why: sales growing ~15%/yr and margins improving, net cash; but net income only ~$45M, ~37x owner earnings.
+- Method: EV/owner earnings ~$75M unlevered (growth capex excluded); EV $2.78B = 37.1x; growth 12%/8%, exit 22x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

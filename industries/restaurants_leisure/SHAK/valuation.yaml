@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SHAK"
+name: "Shake Shack Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~350 company-run burger restaurants in the US plus ~250 licensed abroad and at airports/stadiums [Reference]
+tailwind: neutral          # new restaurants (drive-thrus, suburbs) vs pressure on restaurant spending and beef costs [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Debt = $249M 0% convertible notes due 2028 (issued 2021). Cash $319M. Operating leases (~$900M other liabilities) treated as rent. 2024 had $36M of charges (closing Big Apple/Shacks, write-downs). Up-C structure: a small minority interest. Net income first steady in 2025."
+
+market:
+  price: 65.96             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 42.0   # Q3 2026 diluted 41.9M; 42.8M total incl. LLC units
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 249
+  lease_liabilities: 0
+  cash: 319
+  short_term_investments: 0
+  operating_cash_needed: 50   # [Inference]
+  minority_interest: 31
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 595, net_income: 20, dividends: 0, buybacks_net: -9, equity_end: 299, d_and_a: 40, capex: 107, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 523, net_income: -42, dividends: 0, buybacks_net: -153, equity_end: 407, d_and_a: 49, capex: 69, sbc: , interest_expense: 0, other_adjustments: 10}
+  - {year: 2021, revenue: 740, net_income: -5, dividends: 0, buybacks_net: -7, equity_end: 410, d_and_a: 59, capex: 101, sbc: , interest_expense: 2, other_adjustments: 2}
+  - {year: 2022, revenue: 900, net_income: -21, dividends: 0, buybacks_net: 0, equity_end: 412, d_and_a: 73, capex: 143, sbc: , interest_expense: 1, other_adjustments: 2}
+  - {year: 2023, revenue: 1088, net_income: 20, dividends: 0, buybacks_net: -1, equity_end: 443, d_and_a: 91, capex: 146, sbc: , interest_expense: 0, other_adjustments: 6}
+  - {year: 2024, revenue: 1253, net_income: 10, dividends: 0, buybacks_net: -2, equity_end: 470, d_and_a: 102, capex: 135, sbc: , interest_expense: 1, other_adjustments: 36}
+  - {year: 2025, revenue: 1445, net_income: 46, dividends: 0, buybacks_net: 0, equity_end: 525, d_and_a: 107, capex: 166, sbc: , interest_expense: 2, other_adjustments: 5}
+
+assumptions:
+  normalized_owner_earnings: 75    # UNLEVERED [Inference]. Net income ~$48M (TTM $44M; 2025 $46M) + D&A ~$125M - maintenance capex ~$50M
+                                   # (~3.5% of sales; the rest of ~$170M capex builds new restaurants) - stock pay ~$20M - after-tax interest income ~$10M
+                                   # (cash counted in EV) - share of minority ~$4M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.12                 # [Inference] ~10% more company restaurants a year plus margin gains
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30               # no dividend; most cash goes into new restaurants
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
