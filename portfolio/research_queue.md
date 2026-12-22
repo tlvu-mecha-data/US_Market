@@ -1884,12 +1884,12 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-129 | ~~APAM~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $32.65; price $31.25 is below it (~21%/yr) | 2026-12-22 |
 | FM-130 | UE | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-131 | FCPT | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-132 | PFS | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-133 | CUBI | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-134 | BANC | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-135 | BOH | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-132 | ~~PFS~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.12 (~12.4%/yr at $19.08) | 2026-12-22 |
+| FM-133 | ~~CUBI~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $51.24 (~12.6%/yr at $70.55) | 2026-12-22 |
+| FM-134 | BANC | banks | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-135 | ~~BOH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.76 (~6.2%/yr at $58.46) | 2026-12-22 |
 | FM-136 | SHO | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-137 | TRMK | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-137 | ~~TRMK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $23.72 (~8.8%/yr at $37.34) | 2026-12-22 |
 | FM-138 | HMN | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-139 | TBBK | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-140 | HTH | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |

@@ -11414,3 +11414,12 @@ CATO (The Cato Corporation). Too hard: operating losses every year FY2024-2026 (
 
 ## 2026-12-22 — CUBI (Customers Bancorp) — Watch, buy $51.24 (Duet)
 - Price $70.55 (Webull close 2026-12-19), book $65.77/share (no preferred left), ROE ~13% 2016-25, no dividend; under a Fed enforcement action since 2024. ~12.6% a year at today's price. Write-up: industries/banks/CUBI/.
+
+## 2026-12-22 — BOH (Bank of Hawaii) — Watch, buy $33.76 (Duet)
+- Price $58.46 (Webull close 2026-12-19). Common book $37.78/share after removing ~$345m preferred (Webull's $46.57 included it). ROE 15-18% before 2023, 10-12% since; assumes 12% on common book. ~6.2% a year at today's price. Write-up: industries/banks/BOH/.
+
+## 2026-12-22 — PFS (Provident Financial Services) — Watch, buy $14.12 (Duet)
+- Price $19.08 (Webull close 2026-12-19), book $21.96/share (no preferred), ROE ~8.3% 2016-25 (10.7% in 2025 after the Lakeland merger). ~12.4% a year at today's price. Write-up: industries/banks/PFS/.
+
+## 2026-12-22 — TRMK (Trustmark) — Watch, buy $23.72 (Duet)
+- Price $37.34 (Webull close 2026-12-19), book $36.21/share (no preferred), ROE ~9% 2016-25. ~8.8% a year at today's price. Write-up: industries/banks/TRMK/.
