@@ -7220,3 +7220,10 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — ZGN (Zegna): Watch at $1.58
 - Price $9.91 (Dec 21 close), intrinsic ~$6.40, ~-2%/yr expected. Medium risk, MOS 30%. Op. margin ~7%, sales flat since 2023.
 - Unlevered owner earnings ~EUR135M after lease payments [Inference]. Duet consumer lane (row 92j).
+
+## 2026-12-22 — RH: Too hard
+
+- Decision: **Too hard** (leverage). Price $56.53 (Dec 21 close); no positive value on today's earnings.
+- Why: operating profit $898M (FY2022) to ~$240M TTM; ~$2.0B buybacks funded with debt; debt $3.28B vs equity $116M; interest ~$214M a year.
+- Would look again: debt below ~$1.5B or operating profit back above ~$600M.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

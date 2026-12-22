@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RH"
+name: "RH"
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Debt-funded buybacks left $3.28B of debt and $116M of equity; owner earnings ~$180M cannot carry the ~$4.3B enterprise value; 20%-a-year price below zero"
+risk: high                 # luxury home furniture sold through large "Galleries" with restaurants, catalogs (Sourcebooks) and online;
+                           # founder-CEO Gary Friedman controls strategy; expanding into Europe and hospitality [Reference]
+tailwind: negative         # high-end furniture tied to home sales, weak since 2022; tariffs on imports [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end ~Jan 31) and quarters to Q3 2026 (Oct 31, 2026); Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Debt $3.28B including ~$880M of finance leases (Webull), raised mostly for ~$2.0B of buybacks in FY2023-24; equity only $116M. Q2 2026 had a $41M one-off gain (Webull unusual). Interest ~$214M a year. GAAP operating profit is after stock-based pay."
+
+market:
+  price: 56.53             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 18.9   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (31 Oct 2026)"
+  short_term_debt: 48
+  long_term_debt: 3235
+  lease_liabilities: 0
+  cash: 104
+  short_term_investments: 0
+  operating_cash_needed: 50   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 2647, net_income: 220, dividends: 0, buybacks_net: 173, equity_end: , d_and_a: 101, capex: 94, sbc: , interest_expense: 87, other_adjustments: 6}
+  - {year: 2021, revenue: 2849, net_income: 272, dividends: 0, buybacks_net: -14, equity_end: , d_and_a: 100, capex: 111, sbc: , interest_expense: 69, other_adjustments: 20}
+  - {year: 2022, revenue: 3759, net_income: 689, dividends: 0, buybacks_net: -32, equity_end: , d_and_a: 96, capex: 185, sbc: , interest_expense: 65, other_adjustments: 29}
+  - {year: 2023, revenue: 3590, net_income: 529, dividends: 0, buybacks_net: 769, equity_end: , d_and_a: 109, capex: 174, sbc: , interest_expense: 110, other_adjustments: 165}
+  - {year: 2024, revenue: 3029, net_income: 128, dividends: 0, buybacks_net: 1241, equity_end: , d_and_a: 119, capex: 269, sbc: , interest_expense: 199, other_adjustments: 9}
+  - {year: 2025, revenue: 3181, net_income: 72, dividends: 0, buybacks_net: -19, equity_end: , d_and_a: 130, capex: 231, sbc: , interest_expense: 234, other_adjustments: -9}
+  - {year: 2026, revenue: 3440, net_income: 125, dividends: 0, buybacks_net: -4, equity_end: , d_and_a: 149, capex: 203, sbc: , interest_expense: 220, other_adjustments: -3}
+
+assumptions:
+  normalized_owner_earnings: 180   # UNLEVERED [Inference]. TTM operating profit $290M less $48M one-off gains = ~$242M x 0.75 = ~$182M
+                                   # + D&A ~$150M - upkeep capex ~$150M (total capex ~$200M incl. new Galleries); after stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06                 # [Inference] new Galleries and Europe
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50               # no dividend; cash to new Galleries and debt
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
