@@ -8581,3 +8581,7 @@ Transocean (offshore deepwater drilling rigs). Too hard: deep-cycle business wit
 
 ## 2026-12-22 — WLK — Watch, buy price $26.40 (Duet, large industrials/materials/energy/utilities lane)
 Westlake (PVC, caustic soda, polyethylene plus housing products; Chao family ~74%). Buy price $26.40 vs $56.75 (Dec 21 close), expected ~6.8%/yr if profit returns to mid-cycle. ~11x mid-cycle unlevered owner earnings of ~$0.87B (net income ~$750M + after-tax interest). Deep trough: 2025 loss $1.5B after $1.37B write-downs, 2026 near break-even. Lean pass on Webull only. Medium risk, MOS 35%, exit 9x.
+## 2026-12-22 — ACCO (ACCO) — Watch, buy price $1.36 (Duet)
+- Price $4.80 (Webull 2026-12-22). Owner earnings ~$120M; EV ~$1.2B (~10x); buy price = safety-margin price because of the debt. Expected ~1%/yr.
+- Main risk: shrinking office-supply demand with $878M of debt.
+- Write-up: industries/media_entertainment/ACCO/.

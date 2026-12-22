@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "ACCO"
+name: "ACCO Brands Corporation"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # office and school supplies (Swingline, Five Star, Mead, AT-A-GLANCE, Kensington) and gaming
+                           # accessories (PowerA); sales shrinking; heavy debt
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements and cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B; filed under media by the repo's industry map). Revenue $1.95B (2022) -> $1.52B (2025), ~$1.57B TTM. GAAP operating profit swings with write-downs and restructuring ($35M, $50M, -$37M, $92M, ~$123M TTM). Debt $878M vs cash $175M. Cash from operations $148M (2024), $69M (2025). Dividend $0.30 a year."
+
+market:
+  price: 4.80              # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 96.0
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 41.3
+  long_term_debt: 836.8
+  lease_liabilities: 0
+  cash: 174.7
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1947.6, net_income: -13.2, dividends: 28.5, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1832.8, net_income: -21.8, dividends: 28.6, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1666.2, net_income: -101.6, dividends: 28.4, buybacks_net: 15.0, d_and_a: 73.1, capex: 15.9, sbc: , interest_expense: 49.4, other_adjustments: 0}
+  - {year: 2025, revenue: 1524.7, net_income: 41.3, dividends: 27.0, buybacks_net: 15.1, d_and_a: 72.8, capex: 17.9, sbc: , interest_expense: 43.3, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 120 # UNLEVERED. TTM operating profit ~$123M + ~$45M acquired amortization ≈ $168M × (1 − 25% tax)
+                                 # ≈ $126M; cross-check: unlevered free cash flow ~$169M (2024) and ~$83M (2025); use $120M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: -0.03              # [Inference] office supplies shrinking
+  growth_6_10: -0.02
+  terminal_growth: -0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 7                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override: 1.36        # MOS price (intrinsic $2.26 × 0.6); the 20%-a-year price is negative because of the debt
