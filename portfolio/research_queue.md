@@ -1069,8 +1069,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-78 | ~~HCSG~~ | healthcare_services | neutral | Duet | done | Watch: buy $12.09 vs $25.40; nursing home customers | 2026-12-22 |
 | HCS-79 | ~~PNTG~~ | healthcare_services | neutral | Duet | done | Watch: buy $8.95 vs $34.71; ~33x | 2026-12-22 |
 | HCS-80 | ~~EPC~~ | food_household | headwind | Duet | done | Too hard: shrinking profit, $1.28B debt | 2026-12-22 |
-| HCS-81 | WMK | retail | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Weis Markets Inc, grocery, public float $0.7B | 2026-12-22 |
-| HCS-82 | UVV | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Universal Corp /Va/, industrial and other distribution, public float $1.4B | 2026-12-22 |
+| HCS-81 | ~~WMK~~ | retail | neutral | Duet | done | Watch: buy $32.31 vs $70.82; shrinking margin | 2026-12-22 |
+| HCS-82 | UVV | business_services | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Universal Corp /Va/, industrial and other distribution, public float $1.4B | 2026-12-22 |
 | HCS-83 | USPH | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: U S Physical Therapy Inc /Nv, physician and outpatient services, public float $0.7B | 2026-12-22 |
 | HCS-84 | AMPH | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Amphastar Pharmaceuticals, Inc., pharma and biotech, public float $0.6B | 2026-12-22 |
 | HCS-85 | PAHC | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Phibro Animal Health Corp, pharma and biotech, public float $0.8B | 2026-12-22 |

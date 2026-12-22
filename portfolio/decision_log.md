@@ -5627,3 +5627,5 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 ## 2026-12-22 — MDB — Too hard, reference buy price $132.65
 - Biggest risk: Stock pay; cloud provider competition
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — WMK (Weis Markets) — Watch at $32.31 (Duet mid/small lane)
+- Price $70.82 (close 2026-12-21); about −3%/yr. No debt, but operating income down from $163m (2020) to $114m (2025). EV ~19x owner earnings ~$80m. Fails 20c.
