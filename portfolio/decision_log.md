@@ -7679,3 +7679,7 @@ Watch, buy price $25.91 vs $66.55 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — ALG — Watch $97.98 vs $144.15; ~13.6x usual owner earnings; ~10%/yr; 20c ~9c (fails)
 - Biggest risk: weak farm and mowing demand; Q3 2026 exit charges (~$33M)
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — NLY (Annaly Capital Management, Inc.) — Too hard (Duet)
+- Price $18.11 (Webull close 2026-12-19), TTM EPS $1.42, book $20.16 (P/B 0.90x).
+- Owner earnings depend on interest-rate spreads and hedging, not on a business we can judge; book value per share has fallen by more than half since 2016. Write-up: industries/real_estate/NLY/.
