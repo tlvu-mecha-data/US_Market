@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] mid-cycle operating profit for the business kept (Europe being sold) ~250 (reported incl. Europe
+# 2022-25: 536, 403, 444, 238; 2026 continuing about 9-month net income 117 vs 160 a year before) x (1-0.27) = ~183
+# - stock pay ~15 (est.) - capex above depreciation counted as maintenance ~20 (capex ~210 vs D&A ~150-180; part is the
+# Riverdale mill conversion) = ~150.
+ticker: SLVM
+name: Sylvamo Corp.
+industry: materials
+type: operating
+status: too_hard
+too_hard_reason: shrinking paper market, profit down by half, net debt about 6x owner earnings, 20%-a-year price below zero
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Q3 2026 10-Q (sec.gov stored copy), Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Uncoated printing paper (office and commercial) and pulp in North
+  America and Brazil; spun off from International Paper in 2021 [Fact]. Q3 2026 wrote down the Europe mills by 275 net and plans to
+  hand them to a buyer for a share of future payouts, expected by end of Q1 2027 [Fact]. No buybacks in 2026. Paper demand shrinks
+  each year [Inference].
+market:
+  price: 34.99
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 39.8
+balance_sheet:
+  short_term_debt: 139
+  long_term_debt: 861
+  lease_liabilities: 0
+  cash: 93
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2828, net_income: 227, dividends: 0, buybacks_net: 0, equity_end: 400, d_and_a: 126, capex: 160, sbc: 0}
+- {year: 2022, revenue: 3628, net_income: 336, dividends: 10, buybacks_net: 80, equity_end: 640, d_and_a: 125, capex: 190, sbc: 0}
+- {year: 2023, revenue: 3721, net_income: 253, dividends: 57, buybacks_net: 70, equity_end: 850, d_and_a: 143, capex: 230, sbc: 0}
+- {year: 2024, revenue: 3773, net_income: 302, dividends: 62, buybacks_net: 69, equity_end: 860, d_and_a: 159, capex: 221, sbc: 0}
+- {year: 2025, revenue: 3351, net_income: 132, dividends: 73, buybacks_net: 82, equity_end: 1000, d_and_a: 179, capex: 224, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 150
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: -0.01
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

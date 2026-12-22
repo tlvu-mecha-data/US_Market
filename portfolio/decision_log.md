@@ -7814,3 +7814,6 @@ Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$
 ## 2026-12-22 — TEO — Too hard (Duet)
 - TEO: Too hard (hyperinflation accounts). Peso figures restated for inflation; profit swings.
 - Revisit: Two years of low inflation in Argentina and steady dollar-equivalent profit.
+## 2026-12-22 — SLVM — Too hard; shrinking paper demand, profit down by half, net debt ~6x owner earnings; 20%-a-year price below zero ($34.99)
+- Europe mills written down $275M and being handed to a buyer for a share of future payouts (Q3 2026 10-Q).
+- Write-up: see the company folder (Duet mid/small cap lane).
