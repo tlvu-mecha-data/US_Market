@@ -5390,3 +5390,10 @@ Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026
 - Price $26.24 (Webull 2026-12-22). Owner earnings ~$60M; EV ~$1.64B (~27x). Expected ~3%/yr.
 - Growth ~7%, GAAP operating margin ~5.5% TTM but rising; $668M convertible notes. Main risk: slow growth and AI.
 - Write-up: industries/software/BL/.
+## 2026-12-22 — GXO (GXO Logistics) — Watch at $6.51 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $6.51 (20%-a-year price; intrinsic $27.18). Price $56.15 (2026-12-19); ~-4%/yr expected.
+- Why: contract warehousing with sticky contracts but ~3% margins, yearly one-off costs, $2.8B debt after Wincanton; net income
+  $229M (2023) -> $32M (2025), retained test fails.
+- Method: EV/owner earnings ~$350M; EV ~$9.1B = ~26x; growth 5%, exit 13x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

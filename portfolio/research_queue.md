@@ -704,8 +704,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-060 | ~~CHRD~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $66.51 (price $121.99, ~5.3%/yr mid-cycle) | 2026-12-22 |
 | IMS-061 | ~~MTDR~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1.28 (price $43.87, ~2.4%/yr) | 2026-12-22 |
 | IMS-062 | ~~UFPI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.88 (price $71.27, ~13.1%/yr mid-cycle) | 2026-12-22 |
-| IMS-063 | GXO | transportation | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: GXO Logistics, Inc., public float $5.5B | 2026-12-22 |
-| IMS-064 | FLS | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: FLOWSERVE CORP, public float $5.5B | 2026-12-22 |
+| IMS-063 | ~~GXO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.51 (price $56.15, ~-4%/yr) | 2026-12-22 |
+| IMS-064 | FLS | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: FLOWSERVE CORP, public float $5.5B | 2026-12-22 |
 | IMS-065 | VNT | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Vontier Corp, public float $5.4B | 2026-12-22 |
 | IMS-066 | SWX | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Southwest Gas Holdings, Inc., public float $5.4B | 2026-12-22 |
 | IMS-067 | ROAD | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Construction Partners, Inc., public float $5.3B | 2026-12-22 |
