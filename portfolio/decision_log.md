@@ -3745,3 +3745,11 @@ Format:
 - Method: EV/owner earnings ~$390M; EV $9.3B = 23.9x; growth 12%, 30% paid out, exit 18x, MOS 30%. Webull only.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — OVV (Ovintiv) — Watch at $29.32 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $29.32 (20%-a-year price; intrinsic $59.51 at mid-cycle prices). Price $56.24 (2026-12-19); ~6.6%/yr.
+- Why: Permian/Anadarko/Montney producer; FCF $1.4-2.0B a year 2021-25, debt down to $3.7B, buybacks; commodity price taker
+  (2020 $6.1B loss, EPS $14.08 in 2022 vs $4.21 in 2024).
+- Method: owner earnings = FCF after all capex at mid-cycle + after-tax interest ~$1.75B; EV $18.8B = 10.7x; growth 1%, exit 9x,
+  MOS 40% (high risk). Webull FY2020-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).

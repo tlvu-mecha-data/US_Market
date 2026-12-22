@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] shale producer: owner earnings = cash from operations - all capex (energy study rule): 2021 1,610, 2022
+# 2,035, 2023 1,423, 2024 1,418, 2025 1,505; mid-cycle ~1,450, + after-tax interest ~300 for an EV basis = ~1,750.
+ticker: OVV
+name: Ovintiv Inc.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Oil and gas producer in the Permian and Anadarko (US) and Montney
+  (Canada); formerly Encana; moved to the US in 2020 [Reference]. Q3 2026 debt 3,698 incl. leases, cash 176; 270.3M shares out.
+  Equity history not loaded (2020 write-down of $5.7B).
+market:
+  price: 56.24
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 270
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3588
+  lease_liabilities: 110
+  cash: 176
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 6087, net_income: -6097, dividends: 97, buybacks_net: 0, equity_end: null, d_and_a: 1834, capex: 1736, sbc: 0}
+- {year: 2021, revenue: 8658, net_income: 1416, dividends: 122, buybacks_net: 111, equity_end: null, d_and_a: 1190, capex: 1519, sbc: 0}
+- {year: 2022, revenue: 12464, net_income: 3637, dividends: 239, buybacks_net: 719, equity_end: null, d_and_a: 1113, capex: 1831, sbc: 0}
+- {year: 2023, revenue: 10883, net_income: 2085, dividends: 307, buybacks_net: 426, equity_end: null, d_and_a: 1825, capex: 2744, sbc: 0}
+- {year: 2024, revenue: 9152, net_income: 1125, dividends: 316, buybacks_net: 597, equity_end: null, d_and_a: 2290, capex: 2303, sbc: 0}
+- {year: 2025, revenue: 8908, net_income: 1242, dividends: 308, buybacks_net: 307, equity_end: null, d_and_a: 2179, capex: 2147, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 1750
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01
+  growth_6_10: null
+  terminal_growth: 0.01
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
