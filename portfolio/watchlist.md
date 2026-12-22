@@ -324,6 +324,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IX](../industries/conglomerates/IX/research.md) | conglomerates | neutral | $32.87 | 2026-12-22 | $28.16 | **$18.41** | 78.5% above | 5.5% | — | — | P/B 1.09x | 2026-12-22 |
 |  | [BNY](../industries/asset_managers_brokers/BNY/research.md) | asset_managers_brokers | neutral | $140.05 | 2026-12-22 | $120.34 | **$78.28** | 78.9% above | 5.5% | 9.4% | 16.4% | P/B 2.40x | 2026-12-22 |
 |  | [BRC](../industries/industrial_machinery/BRC/research.md) | industrial_machinery | neutral | $76.66 | 2026-12-19 | $72.32 | **$42.82** | 79.0% above | 9.5% | 16.6% | 22.8% | EV/OE 14.1x | 2026-12-22 |
+|  | [CTRN](../industries/retail/CTRN/research.md) | retail | neutral | $36.53 | 2026-12-21 | $36.44 | **$20.40** | 79.1% above | 3.3% | 11.7% | — | EV/OE 13.9x | 2026-12-22 |
 |  | [VMI](../industries/industrial_machinery/VMI/research.md) | industrial_machinery | tailwind | $407.67 | 2026-12-19 | $376.17 | **$227.54** | 79.2% above | 6.8% | 20.1% | 62.2% | EV/OE 18.8x | 2026-12-22 |
 |  | [TTEK](../industries/business_services/TTEK/research.md) | business_services | neutral | $34.23 | 2026-12-19 | $29.87 | **$19.08** | 79.4% above | 6.8% | 21.0% | 38.1% | EV/OE 19.8x | 2026-12-22 |
 |  | [GD](../industries/aerospace_defense/GD/research.md) | aerospace_defense | tailwind | $359.28 | 2026-12-17 | $304.91 | **$200.19** | 79.5% above | 6.2% | 18.9% | 23.4% | EV/OE 21.7x | 2026-12-18 |
@@ -527,6 +528,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PM](../industries/food_household/PM/research.md) | food_household | headwind | $178.92 | 2026-12-17 | $128.67 | **$83.36** | 114.6% above | 4.6% | — | — | EV/OE 23.6x | 2026-12-18 |
 |  | [VC](../industries/autos/VC/research.md) | autos | neutral | $84.79 | 2026-12-21 | $75.80 | **$39.49** | 114.7% above | 1.7% | 32.5% | — | EV/OE 14.8x | 2026-12-22 |
 |  | [JBSS](../industries/food_household/JBSS/research.md) | food_household | neutral | $57.58 | 2026-12-21 | $53.86 | **$26.80** | 114.9% above | 4.0% | — | 0.8% | EV/OE 13.5x | 2026-12-22 |
+|  | [TRN](../industries/industrial_machinery/TRN/research.md) | industrial_machinery | neutral | $27.40 | 2026-12-19 | $20.09 | **$12.75** | 114.9% above | 1.2% | 15.4% | 174.0% | P/B 1.92x | 2026-12-22 |
 |  | [EQNR](../industries/energy/EQNR/research.md) | energy | neutral | $38.15 | 2026-12-21 | $29.77 | **$17.74** | 115.0% above | 2.7% | — | — | EV/OE 13.6x | 2026-12-22 |
 |  | [QTWO](../industries/software/QTWO/research.md) | software | neutral | $59.11 | 2026-12-22 | $41.24 | **$27.48** | 115.1% above | 1.3% | — | — | EV/OE 35.1x | 2026-12-22 |
 |  | [ICFI](../industries/business_services/ICFI/research.md) | business_services | neutral | $78.35 | 2026-12-21 | $92.94 | **$36.41** | 115.2% above | 6.0% | 9.7% | 21.5% | EV/OE 12.3x | 2026-12-22 |
