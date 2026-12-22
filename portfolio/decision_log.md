@@ -6559,3 +6559,8 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
 - Decision: Too hard (no steady profit). What-if intrinsic ~$79 vs $245.66 (Dec 21 close), assuming $1B profit growing 15%.
 - Why: losses every year since 2023; price rests on an unapproved cancer vaccine shared with Merck after the Aug 2026 Phase 3 result.
 - Review on: approval decision and first sales.
+
+## 2026-12-22 — BKTI (BK Technologies) — Watch, buy price $32.07 (Duet)
+- Price $60.42 (Webull 2026-12-22). Owner earnings ~$12.5M; EV ~$0.22B (~17x); no debt. Expected ~3%/yr.
+- Main risk: losing agency orders to Motorola Solutions.
+- Write-up: industries/tech_hardware/BKTI/.

@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BKTI"
+name: "BK Technologies Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # two-way radios for firefighters, police, forestry and federal agencies; tiny company; competes with
+                           # Motorola Solutions; government orders are lumpy; lost money in 2022-23
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Turned from losses (2022-23) to ~17% GAAP operating margin TTM on new multi-band radios and cost cuts [Reference]. 2024 net income lifted by a small tax benefit. No debt."
+
+market:
+  price: 60.42             # Webull 2026-12-22 (52-week range $53.90-$104.55)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 4.03   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 29.2
+  short_term_investments: 0
+  operating_cash_needed: 5
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 51.0, net_income: -11.6, dividends: 1.5, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 74.1, net_income: -2.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 76.6, net_income: 8.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 86.1, net_income: 13.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12.5 # UNLEVERED. TTM GAAP operating profit ~$15.8M (17% of ~$91.5M) x (1 - 21% tax) = ~$12.5M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.07               # [Inference] new multi-band radio replacing older models; revenue +~19%/yr 2022-25
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3              # some buybacks; cash builds
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
