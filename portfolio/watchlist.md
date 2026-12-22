@@ -144,6 +144,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CFR](../industries/banks/CFR/research.md) | banks | neutral | $129.90 | 2026-12-18 | $119.63 | **$80.55** | 61.3% above | 8.1% | 15.6% | 21.4% | P/B 2.03x | 2026-12-19 |
 |  | [CRUS](../industries/semiconductors/CRUS/research.md) | semiconductors | tailwind | $108.25 | 2026-12-18 | $111.83 | **$67.10** | 61.3% above | 8.7% | 18.1% | 63.1% | EV/OE 12.8x | 2026-12-18 |
 |  | [CHKP](../industries/software/CHKP/research.md) | software | tailwind | $166.93 | 2026-12-17 | $147.28 | **$103.10** | 61.9% above | 5.4% | 28.9% | — | EV/OE 19.4x | 2026-12-18 |
+|  | [SPSC](../industries/software/SPSC/research.md) | software | neutral | $75.94 | 2026-12-22 | $75.43 | **$46.88** | 62.0% above | 7.3% | 11.5% | 27.2% | EV/OE 20.1x | 2026-12-22 |
 |  | [SNA](../industries/industrial_machinery/SNA/research.md) | industrial_machinery | tailwind | $339.24 | 2026-12-17 | $300.62 | **$209.37** | 62.0% above | 7.5% | 21.1% | 20.4% | EV/OE 17.6x | 2026-12-18 |
 |  | [SEB](../industries/conglomerates/SEB/research.md) | conglomerates | neutral | $3,532.51 | 2026-12-21 | $3,700.29 | **$2,179.76** | 62.1% above | 8.9% | 9.0% | 19.4% | P/B 0.61x | 2026-12-21 |
 |  | [MSFT](../industries/software/MSFT/research.md) | software | tailwind | $439.20 | 2026-12-17 | $387.70 | **$269.20** | 63.1% above | 8.1% | 42.9% | 38.7% | EV/OE 25.0x | 2026-12-18 |
@@ -504,6 +505,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IBP](../industries/building_construction/IBP/research.md) | building_construction | tailwind | $209.39 | 2026-12-17 | $140.99 | **$80.55** | 160.0% above | 0.8% | 43.2% | 45.4% | EV/OE 23.2x | 2026-12-18 |
 |  | [DDS](../industries/retail/DDS/research.md) | retail | neutral | $458.92 | 2026-12-21 | $294.10 | **$176.46** | 160.1% above | -2.7% | 46.8% | — | EV/OE 14.5x | 2026-12-22 |
 |  | [AVY](../industries/materials/AVY/research.md) | materials | neutral | $172.46 | 2026-12-21 | $137.22 | **$66.23** | 160.4% above | 4.3% | 34.9% | 12.9% | EV/OE 19.6x | 2026-12-21 |
+|  | [ITRI](../industries/electrical_equipment/ITRI/research.md) | electrical_equipment | tailwind | $100.95 | 2026-12-19 | $69.27 | **$38.76** | 160.4% above | 1.7% | 7.5% | — | EV/OE 22.5x | 2026-12-22 |
 |  | [OGE](../industries/utilities/OGE/research.md) | utilities | tailwind | $49.73 | 2026-12-19 | $25.44 | **$19.08** | 160.6% above | 4.9% | 13.2% | — | P/B 1.97x | 2026-12-22 |
 |  | [PGNY](../industries/healthcare_services/PGNY/research.md) | healthcare_services | tailwind | $38.32 | 2026-12-21 | $22.36 | **$14.70** | 160.7% above | -3.9% | — | — | EV/OE 32.0x | 2026-12-22 |
 |  | [MA](../industries/payments/MA/research.md) | payments | tailwind | $642.64 | 2026-12-16 | $351.54 | **$246.07** | 161.2% above | 1.2% | 189.9% | — | EV/OE 39.5x | 2026-12-17 |
