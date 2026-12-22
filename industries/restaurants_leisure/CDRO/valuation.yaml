@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (EUR figures converted at 1.17 USD per EUR). Price: USD per share. Shares: millions, diluted.
+
+ticker: "CDRO"
+name: "Codere Online Luxembourg, S.A."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "Reporting and control: the 2023 annual report came out only in May 2025 and the 2024 one in June 2025; Webull shows no quarterly results since 2021; thin profit (EUR 1.3M net in 2025); controlled by a Codere parent that has restructured its debt"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 (EUR) with publish dates, balance sheets 2022-2025, price. 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Online sports betting and casino in Spain, Mexico, Colombia, Panama and Argentina, majority-owned by the Codere gaming group [Reference]. Revenue EUR 80M (2021) to EUR 210M (2025); operating profit EUR -71M (2021), -54M (2022), -11M (2023), 13M (2024, incl. 8.8M one-off income), 9M (2025, incl. 3.2M); net income EUR 3.9M (2024), 1.3M (2025) [Fact, Webull]. Annual reports for 2023 and 2024 were published 1 May 2025 and 2 June 2025 [Fact, Webull publish dates]. Cash EUR 59.6M, debt EUR 3.9M incl. leases, equity EUR 28.7M (Dec 2025); much of the cash is likely owed to players [Inference]."
+
+market:
+  price: 7.72              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 45.9   # 2025 diluted average
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), EUR x 1.17"
+  short_term_debt: 2.7
+  long_term_debt: 0
+  lease_liabilities: 1.9
+  cash: 58.5
+  short_term_investments: 11.3
+  operating_cash_needed: 35    # [Inference] player balances and payment float
+  minority_interest: 0.2
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 135.4, net_income: -54.3, dividends: 0, buybacks_net: 0, equity_end: 28.7, d_and_a: 0.7, capex: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 189.1, net_income: -2.8, dividends: 0, buybacks_net: 0, equity_end: 24.9, d_and_a: 0.1, capex: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 234.8, net_income: 4.6, dividends: 0, buybacks_net: 0, equity_end: 28.3, d_and_a: 0.5, capex: , interest_expense: 0, other_adjustments: -10.2}
+  - {year: 2025, revenue: 246.2, net_income: 1.5, dividends: 0, buybacks_net: 0, equity_end: 33.6, d_and_a: 0.8, capex: , interest_expense: 0, other_adjustments: -3.8}
+
+assumptions:
+  normalized_owner_earnings: 6     # UNLEVERED [Inference], reference only. Operating profit before one-off income ~EUR 5-6M
+                                   # (2024 EUR 4.6M, 2025 EUR 5.8M) x 1.17, low tax from past losses.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.10
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -8631,3 +8631,10 @@ Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles
 ## 2026-12-22 — TOYO — Too hard (Duet)
 - TOYO: Too hard. A solar-panel maker whose profit fell from $36M to $5M a quarter within 2026; results hinge on US trade and tax rules.
 - Revisit: after two years of steady margins under settled US solar trade rules.
+
+
+## 2026-12-22 — CDRO: Too hard
+
+- Decision: **Too hard** (late annual reports, controlling parent). Price $7.72 (Dec 21 close). Reference buy price $1.80.
+- Why: 2023 and 2024 annual reports more than a year late; net income only EUR 1.3M in 2025; ~54x owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).
