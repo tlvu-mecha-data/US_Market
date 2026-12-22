@@ -6868,3 +6868,5 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — ICHR — Too hard (Duet)
 - Price $28.54 (Webull 2026-12-22). GAAP EPS $0.04 TTM, P/E ~690.
 - Revisit: GAAP operating margin above ~8% for a full year.
+## 2026-12-22 — HLN (Haleon) — Watch at $3.24 (Duet foreign lane)
+- Price $9.27; ~20x owner earnings ~$2.6bn; sales flat in GBP; fails 20c. ~2.2%/yr.
