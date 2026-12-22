@@ -7163,3 +7163,5 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Why: ROE ~10%, profit per share falling; ~4% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — LEU — Too hard (unpredictable): uranium enrichment reseller and plant build; depends on Russian-supply waivers and government funding
+- No deep dive (Duet mid/small cap lane).
