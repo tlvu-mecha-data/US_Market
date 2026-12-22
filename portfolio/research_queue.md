@@ -1055,7 +1055,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M113 | ~~PDFS~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M114 | ~~RPD~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M115 | ~~BAND~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M116 | CXM | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.4); Sprinklr, Inc., $1.37B | 2026-12-22 |
+| M116 | ~~CXM~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M117 | SBGI | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 13.3); Sinclair, Inc., $1.34B | 2026-12-22 |
 | M118 | ~~GDYN~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M119 | CRSR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 31.0); Corsair Gaming, Inc., $1.27B | 2026-12-22 |
