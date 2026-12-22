@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FROG"
+name: "JFrog Ltd"
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP operating losses every year 2021-2025 and near break-even in 2026; owner earnings after stock pay (~$165M a year) close to zero; price about 22x sales"
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, quarters to Q3 2026 and Sep 2026 balance sheet (USD); Nasdaq close 2026-12-22"
+notes: "Revenue ($m) 2021-25: 207, 280, 350, 428, 532; 2026 quarters 154, 164, 179. Operating loss -68, -90, -76, -91, -92; 2026 quarters -13, -13, -2. Operating cash 28, 21, 74, 111, 146; 2026 quarters 38, 57, 69; capex ~3-5 a year. Non-cash items (mostly stock pay) 69, 80, 97, 134, 160; ~41 a quarter in 2026. Interest income ~26 in 2025. Sep 2026: cash 75, short-term investments 806, no debt, goodwill 372, equity 1,010; 124.6m shares (129.5m diluted Q3)."
+
+market:
+  price: 115.78
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 129.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 75
+  short_term_investments: 806
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 207, net_income: -64, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 9, capex: 5, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 280, net_income: -90, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 15, capex: 5, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 350, net_income: -61, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 15, capex: 2, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 428, net_income: -69, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 21, capex: 3, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 532, net_income: -72, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 25, capex: 3, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 60
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.25
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

@@ -876,7 +876,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T120 | ~~VRNS~~ | software | see industry | Duet | done | Software; losses every year |  |
 | T121 | ~~GIB~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy price $48.63 (intrinsic $94.02; price $84.31, 14.0x OE ~$1.46B, ~8%/yr). Steady IT services, buys back ~3% a year; 20c ~17c fails narrowly |  |
 | T122 | ~~NTSK~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (losses every year, TTM operating loss -$383M, stock pay ~half of revenue; ref buy $6.65 vs $38.89) |  |
-| T123 | FROG | software | see industry | Duet | in progress | JFrog: developer software, ~$14B; losses (added 2026-12-22) |  |
+| T123 | ~~FROG~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (losses to 2025, break-even Q3 2026, owner earnings after stock pay near zero; ref buy $14.56 vs $115.78) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
