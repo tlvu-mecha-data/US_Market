@@ -1,2 +1,3 @@
 # YALA reading log
 - 2026-12-22: Webull annual statements FY2022-2025, quarters Q4 2025-Q3 2026 and the Q3 2026 balance sheet; Yalla Q3 2026 earnings release (via Webull news, 2026-11-17); snapshot $6.03. Buy $5.98, ~28%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (Mar 9, 2026; same figures as the 20-F): operating income $122.2M, no borrowings (leases $1.5M), diluted shares 180.1M for FY2025 and 178.1M in Q4, falling to 173.6M by Q3 2026 after $56.6M of 2025 buybacks. Model's TTM operating profit (~$95M) is lower than FY2025 because 2026 is weaker, which is the more careful base. Long-term investments ($82M at FY2025, $140M at Q3 2026) still counted at zero. Buy price $5.98 held.

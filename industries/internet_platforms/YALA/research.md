@@ -51,3 +51,7 @@ See valuation.md. EV ~$0.33B (diluted market value ~$1.05B − ~$722M excess cas
 **Watch (at buy price).** Very cash-rich and still highly profitable, priced at our buy level; the risk is that profit keeps slipping. Main risk: falling profit as growth stalls, and dependence on a few apps in one region.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Mar 9, 2026; same figures as the 20-F): operating income $122.2M, no borrowings (leases $1.5M), diluted shares 180.1M for FY2025 and 178.1M in Q4, falling to 173.6M by Q3 2026 after $56.6M of 2025 buybacks. Model's TTM operating profit (~$95M) is lower than FY2025 because 2026 is weaker, which is the more careful base. Long-term investments ($82M at FY2025, $140M at Q3 2026) still counted at zero. Buy price $5.98 held.
