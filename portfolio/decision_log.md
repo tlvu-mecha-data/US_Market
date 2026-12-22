@@ -8288,3 +8288,7 @@ Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemal
 
 ## 2026-12-22 — PAC — Watch, buy price $63.68 (Duet, large industrials/materials/energy/utilities lane)
 Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy price $63.68 vs $222.86 (Dec 21 close), expected ~-2%/yr. ~31x owner earnings of ~$503m (run-rate operating profit MXN 20.2B after tax, partners and half of excess capex). May 2026 merger for the last 25% of CBX and the technical-assistance services issued 89.7m new shares (+18%). Q2 2026 traffic -5.6% (Hurricane Melissa, Puerto Vallarta). Medium risk, MOS 30%, exit 17x as ASR.
+## 2026-12-22 — VIST — Too hard; Argentine shale oil, lost money in 2020, oil price and Argentina rules ($50.41); no deep dive
+## 2026-12-22 — SBSW — Too hard; miner with net losses 2023-2025 after write-downs ($7.70 ADS); no deep dive
+## 2026-12-22 — BVN — Too hard; Peruvian miner with losses 2020-22, profit rides metal prices ($20.83 ADS); no deep dive
+- Same rule as other commodity producers with losses in recent years (Duet mid/small cap lane, foreign list).

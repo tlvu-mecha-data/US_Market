@@ -988,10 +988,10 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-188 | ~~TFPM~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.62 (price $30.48, ~4%/yr) | 2026-12-22 |
 | IMS-189 | ~~UGP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.15 (price $5.67, ~5%/yr) | 2026-12-22 |
 | IMS-190 | ~~ENIC~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.39 (price $4.23, ~7%/yr) | 2026-12-22 |
-| IMS-191 | VIST | energy | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Vista Energy (Argentina, oil), $5.7B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-192 | SBSW | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Sibanye Stillwater (South Africa), $5.4B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-193 | BVN | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Buenaventura (Peru, mining), $5.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-194 | OMAB | transportation | tailwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario Centro Norte (Mexico), $4.8B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-191 | ~~VIST~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine shale oil, loss 2020; no deep dive | 2026-12-22 |
+| IMS-192 | ~~SBSW~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: miner, losses 2023-25; no deep dive | 2026-12-22 |
+| IMS-193 | ~~BVN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: Peruvian miner, losses 2020-22; no deep dive | 2026-12-22 |
+| IMS-194 | OMAB | transportation | tailwind | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario Centro Norte (Mexico), $4.8B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-195 | SSRM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: SSR Mining (gold), $4.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-196 | WFG | materials | headwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: West Fraser Timber (Canada), $4.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-197 | HAFN | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Hafnia (tankers), $4.7B (Webull 2026-12-22) | 2026-12-22 |
