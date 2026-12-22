@@ -605,7 +605,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-146 | ~~QXO~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Too hard (no record): roll-up of building products distributors started 2024 (Beacon 2025, more in 2026); net loss every quarter, goodwill and intangibles $25.3B; value rests on future deals; no deep dive | 2026-12-22 |
 | IM-147 | ~~RIG~~ | energy | headwind | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow / debt): offshore driller with a net loss every year 2019-25 (-$2.9B in 2025 after $3.0B write-downs); shares 612m to ~2.2B; no deep dive | 2026-12-22 |
 | IM-148 | ~~WLK~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $26.40 (price $56.75, ~6.8%/yr if profit recovers) | 2026-12-22 |
-| IM-149 | MSA | industrial_machinery | neutral | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: MSA Safety (safety equipment), $7.2B (Webull 2026-12-22) | 2026-12-22 |
+| IM-149 | ~~MSA~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Watch, buy price $88.07 (price $183.06, ~4.9%/yr) | 2026-12-22 |
 | IM-150 | AVAV | aerospace_defense | tailwind | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: AeroVironment (drones, loitering munitions, space), $7.1B (Webull 2026-12-22) | 2026-12-22 |
 | IM-151 | CWEN | utilities | tailwind | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: Clearway Energy (contracted renewables yieldco), $6.6B (Webull 2026-12-22) | 2026-12-22 |
 | IM-152 | JBTM | industrial_machinery | neutral | Duet | to do | Large lane (US $5-15B, then over $15B), no write-up yet: JBT Marel (food processing machinery), $6.5B (Webull 2026-12-22) | 2026-12-22 |

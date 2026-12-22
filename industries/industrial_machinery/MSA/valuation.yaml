@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions. Price: USD per share. Shares: millions, diluted.
+ticker: "MSA"
+name: "MSA Safety Incorporated"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # safety gear required by regulation (breathing apparatus, gas detection, helmets); steady; MOS 25%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Webull trailing EPS. No company release read this pass; numbers not checked against the 10-K."
+notes: "Lean deep dive 2026-12-22 (Duet large lane, US $5-15B list). Fire service breathing apparatus (SCBA), fixed and portable gas detection, industrial head protection. Legacy product-liability (coal dust/cumulative trauma) charges in 2021 ($185M) and 2023 ($140M, transfer of the liabilities to a third party). A 2026 acquisition lifted goodwill+intangibles from $1.03B to $1.60B and debt from $0.58B to $1.12B (Sep 2026) [Fact: Webull; deal not identified, TODO]. Trailing EPS $7.78."
+
+market:
+  price: 183.06            # USD per share, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 39.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 33
+  long_term_debt: 1088
+  lease_liabilities: 0     # TODO: need operating lease liabilities from the 10-K
+  cash: 187
+  short_term_investments: 0
+  operating_cash_needed: 40   # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual. other_adjustments add back the legacy product-liability charges (2021, 2023).
+history:
+  - {year: 2019, revenue: 1402, net_income: 138, dividends: 64, buybacks_net: 5, equity_end: 726, d_and_a: 38, capex: 37, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2020, revenue: 1348, net_income: 124, dividends: 67, buybacks_net: 16, equity_end: 839, d_and_a: 40, capex: 49, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2021, revenue: 1400, net_income: 21, dividends: 69, buybacks_net: 0, equity_end: 834, d_and_a: 50, capex: 49, sbc: , interest_expense: 9, other_adjustments: 185}
+  - {year: 2022, revenue: 1528, net_income: 180, dividends: 71, buybacks_net: 29, equity_end: 924, d_and_a: 56, capex: 44, sbc: , interest_expense: 21, other_adjustments: 0}
+  - {year: 2023, revenue: 1788, net_income: 59, dividends: 73, buybacks_net: 2, equity_end: 967, d_and_a: 61, capex: 43, sbc: , interest_expense: 47, other_adjustments: 140}
+  - {year: 2024, revenue: 1808, net_income: 285, dividends: 79, buybacks_net: 35, equity_end: 1143, d_and_a: 64, capex: 54, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2025, revenue: 1875, net_income: 279, dividends: 82, buybacks_net: 87, equity_end: 1367, d_and_a: 72, capex: 68, sbc: , interest_expense: 32, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 345   # UNLEVERED. [Inference] trailing net income ~$300M (EPS $7.78) + D&A ~$80M - capex ~$75M
+                                   # = ~$305M, + after-tax interest ~$40M on the larger 2026 debt.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06                 # [Inference] revenue +4.9%/yr 2019-25; fire service upgrade cycles; 2026 deal
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.09
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess] steady safety franchise; below today's ~23x
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

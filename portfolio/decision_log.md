@@ -8592,3 +8592,6 @@ Westlake (PVC, caustic soda, polyethylene plus housing products; Chao family ~74
 - Price $6.85 (Webull 2026-12-22). Set aside: thin margin, shrinking sales, value about equal to debt; fair value ~$1.93. Expected —.
 - Main risk: print volumes keep falling faster than costs can be cut, with debt still owed.
 - Write-up: industries/media_entertainment/QUAD/.
+
+## 2026-12-22 — MSA — Watch, buy price $88.07 (Duet, large industrials/materials/energy/utilities lane)
+MSA Safety (firefighter breathing apparatus, gas detection, head protection). Buy price $88.07 vs $183.06 (Dec 21 close), expected ~4.9%/yr. ~23x unlevered owner earnings of ~$345m. Revenue $1.40B to $1.87B, net income ~$140M to $279M 2019-25; passes the retained earnings test (68c); legacy liability claims moved off the books in 2023. A 2026 acquisition doubled debt to $1.12B (deal not checked). Low risk, MOS 25%, exit 18x.
