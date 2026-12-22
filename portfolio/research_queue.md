@@ -1390,8 +1390,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M-note7 | — | — | — | Duet | note | Added 2026-12-22 18:35 UTC (coordinator: profitable US tech/comm under $5B still missing). Checked every remaining US name in data/company_industries.csv: the only ones still profitable on Webull TTM are under ~$0.1B (NTWK, WFCF, WETH and smaller), so this list gives quick verdicts to the larger names that turned loss-making. DOCS ($5.4B) left to the health care lane; IRDM not on Webull. | 2026-12-22 |
 | M253 | ~~NMRK~~ | real_estate | see industry | Duet | done | Watch, buy $4.03 vs $10.57 (~3%/yr) | 2026-12-22 |
 | M254 | ~~GTY~~ | real_estate | see industry | Duet | done | Watch, buy $11.82 vs $28.25 (~9%/yr) | 2026-12-22 |
-| M255 | RLJ | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; RLJ Lodging Trust, $1.79B | 2026-12-22 |
-| M256 | EFC | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Ellington Financial Inc., $1.51B | 2026-12-22 |
+| M255 | ~~RLJ~~ | real_estate | see industry | Duet | done | Watch, buy $3.53 vs $11.74 (~0%/yr) | 2026-12-22 |
+| M256 | EFC | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Ellington Financial Inc., $1.51B | 2026-12-22 |
 | M257 | CBL | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CBL & ASSOCIATES PROPERTIES INC, $1.49B | 2026-12-22 |
 | M258 | UMH | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; UMH PROPERTIES, INC., $1.24B | 2026-12-22 |
 | M259 | ALX | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; ALEXANDERS INC, $1.24B | 2026-12-22 |

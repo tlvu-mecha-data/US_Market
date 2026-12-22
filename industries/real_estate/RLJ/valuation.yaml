@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "RLJ"
+name: "RLJ Lodging Trust"
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # hotel REIT (~95 select-service and compact full-service hotels, mostly Marriott and
+                           # Hilton brands); hotel profits swing with travel demand and labor costs
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, cash flow quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $1.19B (2022), 1.33B, 1.37B, 1.35B (2025). Cash from operations $257M (2022), 315M, 285M, 244M (2025), TTM $273M; interest paid ~$104-112M; capex $126-184M a year. Debt $2.20B, preferred $367M (counted as debt), cash $448M. Profits falling since 2023 as hotel costs rise faster than room rates."
+
+market:
+  price: 11.735
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 152.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2563     # $2,196M debt + $367M preferred stock
+  lease_liabilities: 0
+  cash: 448
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 13
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1194, net_income: 17, dividends: 38, buybacks_net: 61, d_and_a: 185, capex: 184, sbc: , interest_expense: 87, other_adjustments: 0}
+  - {year: 2023, revenue: 1326, net_income: 51, dividends: 75, buybacks_net: 80, d_and_a: 179, capex: 132, sbc: , interest_expense: 90, other_adjustments: 0}
+  - {year: 2024, revenue: 1369, net_income: 42, dividends: 95, buybacks_net: 31, d_and_a: 179, capex: 136, sbc: , interest_expense: 104, other_adjustments: 0}
+  - {year: 2025, revenue: 1350, net_income: 2, dividends: 117, buybacks_net: 58, d_and_a: 186, capex: 126, sbc: , interest_expense: 104, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 245 # UNLEVERED. Cash from operations + interest paid − capex: $273M (2023), 253M (2024),
+                                  # 222M (2025), ~$275M TTM with lighter capex; use ~$245M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.02               # [Inference] room rates barely keep up with wages
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess] hotel REIT
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override: 3.53       # MOS price (intrinsic $5.88 × 0.6); the 20%-a-year price is negative because of debt
