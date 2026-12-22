@@ -3595,3 +3595,8 @@ Format:
 - Method: forward unlevered OE ~$6.8B after stock pay; EV $95.5B = 14.1x; growth 6%/2%, exit 13x, MOS 30%. Webull + Q3 2026 8-K.
 - Review on: Q4 2026 results (early Feb 2027); buy below ~$750.
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — GWRE (Guidewire) — Watch, buy price $54 (Duet)
+- Price: $133.13  Buy price: $54  Intrinsic value: $77
+- Thesis: core systems for P&C insurers, very sticky, cloud shift lifting revenue (+23%) and margins.
+- Biggest risk: ~67x owner earnings after stock pay (~15% of revenue).
+- Write-up: industries/software/GWRE/research.md (Duet mid/small cap tech lane).

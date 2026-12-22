@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GWRE"
+name: "Guidewire Software, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # core software for property and casualty insurers (policies, billing, claims); very sticky; moving
+                           # customers to its cloud cut margins for years; GAAP profitable only since FY2025
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (year to July 31), quarters Q2 FY2026-Q1 FY2027 and Q1 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Fiscal year ends July 31. Debt = $679M convertible notes. Buybacks $579M over Q2-Q4 FY2026. Q1 FY2027 cash from operations -$76M is seasonal (annual billing)."
+
+market:
+  price: 133.13            # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 83.0   # Q1 FY2027 diluted average (Webull)
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 679.0
+  lease_liabilities: 0
+  cash: 1070.7
+  short_term_investments: 33.2
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 59.8   # long-term investments
+
+history:
+  - {year: 2025, revenue: 1202.5, net_income: 69.8, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1475.4, net_income: 139.3, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 160 # UNLEVERED. GAAP operating profit (after ~$220M a year of stock pay) TTM $163M, FY2026 $150M;
+                                 # run rate ~$200M x (1 - 21% tax) = ~$160M. Cross-check: TTM cash from operations $381M - capex
+                                 # $28M - stock pay ~$220M = ~$133M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.18               # [Inference] revenue +23% FY2026, +~15% TTM; margins widen as cloud customers mature
+  growth_6_10: 0.10
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 25                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
