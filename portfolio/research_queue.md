@@ -1623,7 +1623,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M361 | ~~NMAX~~ | media_entertainment | see industry | Duet | done | Watch, buy $1.44 vs $6.80 (~-22%/yr) | 2026-12-22 |
 | M362 | ~~XMAX~~ | internet_platforms | see industry | Duet | done | Too hard: tiny revenue, rich price | 2026-12-22 |
 | M363 | ~~KVHI~~ | telecom_cable | see industry | Duet | done | Too hard: about break-even | 2026-12-22 |
-| M364 | ~~PXLW~~ | media_entertainment | see industry | Duet | done | Too hard: one-off profit, shrinking | 2026-12-22 |
+| M364 | ~~PXLW~~ | media_entertainment | see industry | Duet | done | Too hard: one-off profit, shrinking Second look 2026-12-22: Pixelworks: TTM GAAP earnings $10.98 a share against a latest-quarter loss of $4.08; the TTM figure is a one-off gain. No steady owner earnings to value. Stays Too hard. | 2026-12-22 |
 | M365 | ~~SWAG~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, thin profit | 2026-12-22 |
 | M366 | ~~TOON~~ | media_entertainment | see industry | Duet | done | Too hard: micro cap, one-off profit | 2026-12-22 |
 | M367 | ~~WBTN~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |

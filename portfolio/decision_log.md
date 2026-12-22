@@ -11794,3 +11794,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — ATNI — second look, stays Too hard (Duet)
 
 - ATN International: TTM GAAP earnings $11.20 a share against a latest-quarter loss of $1.38; the TTM figure is a one-off gain. No steady owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — PXLW — second look, stays Too hard (Duet)
+
+- Pixelworks: TTM GAAP earnings $10.98 a share against a latest-quarter loss of $4.08; the TTM figure is a one-off gain. No steady owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
