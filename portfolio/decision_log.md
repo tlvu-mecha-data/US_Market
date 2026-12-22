@@ -3391,3 +3391,7 @@ Format:
   cyclical; ~62x mid-cycle owner earnings.
 - Method: EV/owner earnings ~$500M mid-cycle; EV $31.2B = 62x; growth 7%, exit 15x, MOS 40% (high risk). Webull FY2019-25.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — CDNS — Watch, buy price $106.58
+- Biggest risk: Price; China export limits
+- Write-up: see the company folder (Duet tech lane).

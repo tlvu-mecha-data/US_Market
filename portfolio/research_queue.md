@@ -531,11 +531,11 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T10 | ~~APP~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $400.35 (intrinsic $667.24; close $496.16, ~33x OE ~$5.0B, ~17%/yr if 25%/yr growth holds, needs ~19% fall). AI ad engine, 78% operating margin, revenue +~45%; buybacks exceed earnings; data-practice questions [Reference]; high risk, 40% MOS. Claude Doc pending. `industries/internet_platforms/APP/` | 2026-12-22 |
 | T11 | ~~INTC~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Too hard (losses since 2024, foundry turnaround unpredictable). Reference buy price $9.14 (if owner earnings recover to ~$5B) vs close $59.20. Cash $54B, debt $50B; shares +23% after 2025 stock sales. Claude Doc pending. `industries/semiconductors/INTC/` | 2026-12-22 |
 | T12 | ~~DASH~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $90.97 (intrinsic $152; price $175.56, ~49x EV/OE ~$1.5B, ~7%/yr; profitable only since 2024, heavy stock pay). Research: industries/internet_platforms/DASH/ | 2026-12-22 |
-| T13 | CDNS | software | see industry | Duet | in progress | S&P 500; no deep dive yet; CADENCE DESIGN SYSTEMS INC | 2026-12-22 |
+| T13 | ~~CDNS~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $106.58 (intrinsic $142.11; close $322.41, ~62x OE ~$1.45B, ~-3.5%/yr). Chip-design software duopoly with Synopsys; ROE 22-34%; 20c passes 2022-25 (~24c) but ~12c per share since 2018; low risk, 25% MOS. Claude Doc pending. `industries/software/CDNS/` | 2026-12-22 |
 | T14 | CIEN | tech_hardware | see industry | Duet | open | S&P 500 membership to check; no deep dive yet; CIENA CORP | 2026-12-22 |
 | T15 | SNOW | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Snowflake Inc. | 2026-12-22 |
 | T16 | RBLX | media_entertainment | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Roblox Corp | 2026-12-22 |
-| T17 | STX | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; Seagate Technology Holdings plc | 2026-12-22 |
+| T17 | STX | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; Seagate Technology Holdings plc | 2026-12-22 |
 | T18 | ADSK | software | see industry | Duet | open | S&P 500; no deep dive yet; Autodesk, Inc. | 2026-12-22 |
 | T19 | MRVL | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Marvell Technology, Inc. | 2026-12-22 |
 | T20 | ROP | software | see industry | Duet | open | S&P 500; no deep dive yet; ROPER TECHNOLOGIES INC | 2026-12-22 |

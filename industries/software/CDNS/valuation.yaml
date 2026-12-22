@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CDNS"
+name: "Cadence Design Systems, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $5.03; Webull close 2026-12-21"
+notes: "TTM EPS 5.03 (Webull) x ~276m diluted shares = net income ~1,388. 2025: operating cash 1,729, capex 142, buybacks 779. Q3 2026: cash 1,543, debt 2,633, goodwill 4,927, intangibles 1,792."
+
+market:
+  price: 322.41
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 276
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 649
+  long_term_debt: 1984
+  lease_liabilities: 0
+  cash: 1452
+  short_term_investments: 91
+  operating_cash_needed: 400
+  minority_interest: 0
+  non_operating_assets: 145
+
+history:
+  - {year: 2022, revenue: 3561, net_income: 849, dividends: 0, buybacks_net: 945, equity_end: 2740, d_and_a: 132, capex: 124, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4089, net_income: 1041, dividends: 0, buybacks_net: 567, equity_end: 3410, d_and_a: 145, capex: 103, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4641, net_income: 1055, dividends: 0, buybacks_net: 346, equity_end: 4670, d_and_a: 197, capex: 143, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5296, net_income: 1109, dividends: 0, buybacks_net: 779, equity_end: 5500, d_and_a: 228, capex: 142, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1450
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.13
+  growth_6_10: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
