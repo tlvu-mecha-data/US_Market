@@ -5612,3 +5612,8 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Price $83.48 (Webull 2026-12-22). Mid-cycle owner earnings ~$1.15B; EV ~$34.8B (~30x); $5.2B debt. Expected ~-5%/yr.
 - ~5% operating margin; data-centre power/cooling growth. Main risk: AI spending slowdown. High risk, 40% MOS.
 - Write-up: industries/tech_hardware/FLEX/.
+
+## 2026-12-22 — FAF (First American Financial) — Watch, buy price $43.60 (Duet)
+- Price $58.96 (Webull close 2026-12-19), TTM EPS $7.10 (8.3x), book $52.71/share (1.12x), 4.2% yield. Expected ~12.3%/yr.
+- ROE ~11.5% through the cycle (3-23%); 20c test fails 2020-25 (housing slump).
+- Main risk: home sales volumes and cyber incidents (2023). Write-up: industries/insurance/FAF/.

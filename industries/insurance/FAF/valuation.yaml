@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FAF
+name: First American Financial Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $7.10 (8.3x), book $52.71/share (1.12x), dividend ~$2.20 (4.2%). ROE on start-of-year book 2.7-23% 2016-25 (~11.5% average): high in the 2020-21 housing boom, 3-5% in 2022-24 (housing slump;
+  2024 also a loss on selling low-yield bonds). Normal ROE 11.5%.'
+market:
+  price: 58.96
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 102
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.09
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 27.36
+- year: 2017
+  revenue: null
+  net_income: 3.76
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 31.37
+- year: 2018
+  revenue: null
+  net_income: 4.19
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 33.56
+- year: 2019
+  revenue: null
+  net_income: 6.22
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 39.3
+- year: 2020
+  revenue: null
+  net_income: 6.16
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 44.49
+- year: 2021
+  revenue: null
+  net_income: 11.14
+  dividends: 1.92
+  buybacks_net: null
+  equity_end: 52.57
+- year: 2022
+  revenue: null
+  net_income: 2.45
+  dividends: 2.04
+  buybacks_net: null
+  equity_end: 45.2
+- year: 2023
+  revenue: null
+  net_income: 2.07
+  dividends: 2.1
+  buybacks_net: null
+  equity_end: 47.02
+- year: 2024
+  revenue: null
+  net_income: 1.26
+  dividends: 2.14
+  buybacks_net: null
+  equity_end: 47.66
+- year: 2025
+  revenue: null
+  net_income: 6.0
+  dividends: 2.18
+  buybacks_net: null
+  equity_end: 53.92
+financial:
+  bvps: 52.71
+  sustainable_roe: 0.115
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
