@@ -341,6 +341,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EPAC](../industries/industrial_machinery/EPAC/research.md) | industrial_machinery | tailwind | $34.21 | 2026-12-19 | $30.44 | **$19.51** | 75.3% above | 6.2% | 19.7% | 29.0% | EV/OE 18.5x | 2026-12-22 |
 |  | [HUBS](../industries/software/HUBS/research.md) | software | headwind | $160.94 | 2026-12-21 | $141.14 | **$91.74** | 75.4% above | 7.3% | -5.1% | — | EV/OE 27.5x | 2026-12-22 |
 |  | [MCFT](../industries/restaurants_leisure/MCFT/research.md) | restaurants_leisure | neutral | $21.16 | 2026-12-21 | $23.15 | **$12.05** | 75.6% above | 4.6% | 21.7% | -46.8% | EV/OE 11.6x | 2026-12-22 |
+|  | [TX](../industries/materials/TX/research.md) | materials | neutral | $51.96 | 2026-12-21 | $56.21 | **$29.56** | 75.8% above | 5.5% | 15.6% | -7.5% | EV/OE 11.3x | 2026-12-22 |
 |  | [STT](../industries/asset_managers_brokers/STT/research.md) | asset_managers_brokers | neutral | $155.83 | 2026-12-22 | $133.03 | **$88.64** | 75.8% above | 5.7% | 10.2% | 6.7% | P/B 1.65x | 2026-12-22 |
 |  | [OMAB](../industries/transportation/OMAB/research.md) | transportation | tailwind | $98.70 | 2026-12-19 | $80.10 | **$56.07** | 76.0% above | 8.6% | 52.2% | 18.6% | EV/OE 19.3x | 2026-12-22 |
 |  | [PLNT](../industries/restaurants_leisure/PLNT/research.md) | restaurants_leisure | neutral | $53.76 | 2026-12-21 | $63.64 | **$30.50** | 76.3% above | 11.7% | — | — | EV/OE 17.2x | 2026-12-21 |

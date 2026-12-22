@@ -8418,3 +8418,5 @@ Suzano (Brazil, eucalyptus pulp). Watch, not buyable: the 20%-a-year price is be
 - Decision: **Watch**, buy price $16.17 (20%/yr price; intrinsic $41.14, 30% MOS $28.80). Price $39.76 (Dec 21 close), ~4%/yr expected.
 - Why: South Florida restaurants and liquor stores; owns property; ROE ~8-13%; fails retained earnings test (17c); tiny and illiquid.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — TX — Watch, buy price $29.56 (Duet, large industrials/materials/energy/utilities lane)
+Ternium (Techint flat steel: Mexico, Argentina, Usiminas in Brazil; ADS = 10 shares). Buy price $29.56 vs $51.96 (Dec 21 close), expected ~5.5%/yr. ~11x mid-cycle owner earnings of ~$0.95B (Ternium share; trailing ~$0.96B, 2019-25 avg $1.14B with the 2021 boom). Net debt ~0. Fails the retained earnings test (-7.5c): kept $4.7B 2020-25 while profit fell; capex $2.5B in 2025 for Pesquería. Lean pass on Webull only. High risk, MOS 40%, exit 8x, 11% discount.

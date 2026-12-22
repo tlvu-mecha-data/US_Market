@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions. Price: USD per ADS (1 ADS = 10 shares). Shares: millions of ADS.
+ticker: "TX"
+name: "Ternium S.A."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cyclical steel; Mexico (tariffs, USMCA review), Argentina and Brazil (Usiminas); Techint control; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Webull trailing EPS. No company release read this pass; numbers not checked against the 20-F."
+notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Controlled by Techint (San Faustin), like Tenaris. Consolidates Usiminas since mid-2023 (minority interest $4.5B). Sep 2026: debt $3.32B incl. leases, cash and short-term investments $3.11B, plus ~$0.73B long-term notes receivable. Big capex 2024-26 ($1.87B, $2.50B) for the Pesquería (Mexico) steel shop and rolling projects. Webull trailing EPS $4.88 per ADS (~$0.96B) vs $2.17 for 2025."
+
+market:
+  price: 51.96             # USD per ADS, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 196.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 836
+  long_term_debt: 2306
+  lease_liabilities: 176
+  cash: 3113               # cash 1,353 + short-term investments 1,760
+  short_term_investments: 0
+  operating_cash_needed: 300  # ~2% of sales
+  minority_interest: 0     # owner earnings below are Ternium's share only, so minorities are left out of EV [Inference]
+  non_operating_assets: 0
+
+# history: Webull annual; net income attributable to Ternium; equity_end attributable. 2023 includes a ~$1.15B loss on taking
+# control of Usiminas (other items). 2024 attributable loss after Usiminas and Argentina charges.
+history:
+  - {year: 2019, revenue: 10193, net_income: 564, dividends: 236, buybacks_net: 0, equity_end: 6612, d_and_a: 661, capex: 1052, sbc: , interest_expense: 101, other_adjustments: 0}
+  - {year: 2020, revenue: 8735, net_income: 778, dividends: 0, buybacks_net: 0, equity_end: 7286, d_and_a: 631, capex: 560, sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2021, revenue: 16091, net_income: 3825, dividends: 569, buybacks_net: 0, equity_end: 10535, d_and_a: 592, capex: 524, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2022, revenue: 16414, net_income: 1768, dividends: 530, buybacks_net: 0, equity_end: 11846, d_and_a: 616, capex: 581, sbc: , interest_expense: 43, other_adjustments: 0}
+  - {year: 2023, revenue: 17610, net_income: 676, dividends: 569, buybacks_net: 0, equity_end: 12419, d_and_a: 658, capex: 1461, sbc: , interest_expense: 134, other_adjustments: 0}
+  - {year: 2024, revenue: 17649, net_income: -54, dividends: 609, buybacks_net: 0, equity_end: 11968, d_and_a: 742, capex: 1865, sbc: , interest_expense: 195, other_adjustments: 0}
+  - {year: 2025, revenue: 15609, net_income: 425, dividends: 530, buybacks_net: 0, equity_end: 11944, d_and_a: 788, capex: 2501, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950   # Ternium's share, roughly unlevered (net debt ~0). [Inference] mid-cycle: attributable net income
+                                   # averaged ~$1.14B 2019-25 incl. the 2021-22 boom and ~$0.57B excluding it; trailing ~$0.96B;
+                                   # maintenance capex taken as ~D&A, growth capex (Pesquería) left out.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8                    # [Guess] more cyclical than Tenaris (10x)
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
