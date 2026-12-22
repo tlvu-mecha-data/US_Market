@@ -11822,3 +11822,7 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 ## 2026-12-22 — GDS — second look, stays Too hard (Duet)
 
 - GDS Holdings: operating profit RMB0.91B, 0.44B and 0.38B in Q1-Q3 2026 (after a RMB1.26B loss in Q4 2025 with RMB1.6B of write-downs) is eaten by ~RMB0.37B a quarter of interest. TTM earnings come from RMB4.3B of income from affiliates (its DayOne stake), not data-centre operations. Debt-heavy; no steady owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+## 2026-12-22 — XP, CG, OWL — filing check (Duet)
+
+- Buy prices held: XP $13.95 (Q3 2026 adjusted ROAE 21.7%, inflows slowing), CG $30.82 and OWL $7.90 (already built on Q3 2026 releases with stock pay deducted).
+

@@ -31,3 +31,9 @@ Financial model: book $10.05, sustainable ROE 20%, normal EPS $1.85, growth 6% i
 
 ## 6. Decision
 Watch at $13.95. High-return platform at 8x earnings; needs about a 12% fall. Main risk is Brazil.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results release (FinancialContent copy of Business Wire, Nov 16, 2026): adjusted net income R$1,382M, adjusted diluted EPS R$2.69; adjusted ROAE 21.7% (ROTE 26.2%); equity R$26.2B; R$254M of buybacks in the quarter and a new R$1.5B programme; R$1.3B of new dividends; client assets R$1.574T; net inflows R$22B (down 26% on a year ago).
+- [Inference] Our 20% ROE and $1.85 normalised EPS (Q3 x 4 = R$10.76, about $2.0 at ~5.3 BRL per USD) stay a little below run-rate. Slowing inflows are the thing to watch.
+- Result: buy price **$13.95 held**; ~16.5% a year at $15.95. Still Watch.

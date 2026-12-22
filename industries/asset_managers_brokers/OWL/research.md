@@ -31,3 +31,7 @@ Operating model: owner earnings $1,000M (distributable earnings ~$1.5B less ~$0.
 
 ## 6. Decision
 Watch at $7.90. Stock is down about 35% from its high on private-credit worries; it needs a further ~17% fall to reach the buy price. Main risk is credit losses in its lending funds.
+
+## Filing check (2026-12-22, Duet)
+
+- [Inference] The valuation already rests on Q3 2026 distributable earnings (~$1.54B a year) with a large deduction for stock pay (owner earnings $1,000M). No newer report since. Buy price **$7.90 held**; ~17.6% a year at $9.53. Same manager-confidence worries as OBDC (see that write-up).

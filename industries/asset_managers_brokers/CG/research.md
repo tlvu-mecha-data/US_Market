@@ -31,3 +31,7 @@ Operating model: owner earnings $1,000M (fee earnings after tax plus a cautious 
 
 ## 6. Decision
 Watch at $30.82. Cheap for a big alternative manager after a ~40% fall, but its core fee earnings are shrinking; needs about a 17% further drop.
+
+## Filing check (2026-12-22, Duet)
+
+- [Inference] The valuation already rests on Q3 2026 fee-related earnings (~$1,170M a year), with tax, a cautious $300M of performance fees and ~$240M of stock pay taken off (owner earnings ~$1,000M). No newer report since. Buy price **$30.82 held**; ~15% a year at $37.15.
