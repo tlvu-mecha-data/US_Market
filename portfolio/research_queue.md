@@ -467,3 +467,96 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T38 | TTD | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Trade Desk, Inc. | 2026-12-22 |
 | T39 | CRDO | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
 | T40 | HUBS | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; HUBSPOT INC | 2026-12-22 |
+| T1 | ORCL | software | see industry | Duet | in progress | No deep dive yet; ORACLE CORP | 2026-12-22 |
+| T2 | PLTR | software | see industry | Duet | open | No deep dive yet; Palantir Technologies Inc. | 2026-12-22 |
+| T3 | IBM | software | see industry | Duet | open | No deep dive yet; INTERNATIONAL BUSINESS MACHINES CORP | 2026-12-22 |
+| T4 | AMD | semiconductors | see industry | Duet | open | No deep dive yet; ADVANCED MICRO DEVICES INC | 2026-12-22 |
+| T5 | UBER | internet_platforms | see industry | Duet | open | No deep dive yet; Uber Technologies, Inc | 2026-12-22 |
+| T6 | NOW | software | see industry | Duet | open | No deep dive yet; ServiceNow, Inc. | 2026-12-22 |
+| T7 | SHOP | software | see industry | Duet | open | No deep dive yet; SHOPIFY INC. | 2026-12-22 |
+| T8 | PANW | software | see industry | Duet | open | No deep dive yet; Palo Alto Networks Inc | 2026-12-22 |
+| T9 | CRWD | software | see industry | Duet | open | No deep dive yet; CrowdStrike Holdings, Inc. | 2026-12-22 |
+| T10 | APP | internet_platforms | see industry | Duet | open | No deep dive yet; AppLovin Corp | 2026-12-22 |
+| T11 | INTC | semiconductors | see industry | Duet | open | No deep dive yet; INTEL CORP | 2026-12-22 |
+| T12 | DASH | internet_platforms | see industry | Duet | open | No deep dive yet; DoorDash, Inc. | 2026-12-22 |
+| T13 | CDNS | software | see industry | Duet | open | No deep dive yet; CADENCE DESIGN SYSTEMS INC | 2026-12-22 |
+| T14 | CIEN | tech_hardware | see industry | Duet | open | No deep dive yet; CIENA CORP | 2026-12-22 |
+| T15 | SNOW | software | see industry | Duet | open | No deep dive yet; Snowflake Inc. | 2026-12-22 |
+| T16 | RBLX | media_entertainment | see industry | Duet | open | No deep dive yet; Roblox Corp | 2026-12-22 |
+| T17 | STX | tech_hardware | see industry | Duet | open | No deep dive yet; Seagate Technology Holdings plc | 2026-12-22 |
+| T18 | ADSK | software | see industry | Duet | open | No deep dive yet; Autodesk, Inc. | 2026-12-22 |
+| T19 | MRVL | semiconductors | see industry | Duet | open | No deep dive yet; Marvell Technology, Inc. | 2026-12-22 |
+| T20 | ROP | software | see industry | Duet | open | No deep dive yet; ROPER TECHNOLOGIES INC | 2026-12-22 |
+| T21 | SNPS | software | see industry | Duet | open | No deep dive yet; SYNOPSYS INC | 2026-12-22 |
+| T22 | TEL | tech_hardware | see industry | Duet | open | No deep dive yet; TE Connectivity plc | 2026-12-22 |
+| T23 | FTNT | software | see industry | Duet | open | No deep dive yet; Fortinet, Inc. | 2026-12-22 |
+| T24 | WDAY | software | see industry | Duet | open | No deep dive yet; Workday, Inc. | 2026-12-22 |
+| T25 | WDC | tech_hardware | see industry | Duet | open | No deep dive yet; WESTERN DIGITAL CORP | 2026-12-22 |
+| T26 | TTWO | media_entertainment | see industry | Duet | open | No deep dive yet; TAKE TWO INTERACTIVE SOFTWARE INC | 2026-12-22 |
+| T27 | GLW | tech_hardware | see industry | Duet | open | No deep dive yet; CORNING INC /NY | 2026-12-22 |
+| T28 | DDOG | software | see industry | Duet | open | No deep dive yet; Datadog, Inc. | 2026-12-22 |
+| T29 | SNDK | tech_hardware | see industry | Duet | open | No deep dive yet; Sandisk Corp | 2026-12-22 |
+| T30 | CRWV | software | see industry | Duet | open | No deep dive yet; CoreWeave, Inc. | 2026-12-22 |
+| T31 | DELL | tech_hardware | see industry | Duet | open | No deep dive yet; Dell Technologies Inc. | 2026-12-22 |
+| T32 | HPE | tech_hardware | see industry | Duet | open | No deep dive yet; Hewlett Packard Enterprise Co | 2026-12-22 |
+| T33 | NET | software | see industry | Duet | open | No deep dive yet; Cloudflare, Inc. | 2026-12-22 |
+| T34 | COHR | tech_hardware | see industry | Duet | open | No deep dive yet; COHERENT CORP. | 2026-12-22 |
+| T35 | EBAY | internet_platforms | see industry | Duet | open | No deep dive yet; EBAY INC | 2026-12-22 |
+| T36 | MCHP | semiconductors | see industry | Duet | open | No deep dive yet; MICROCHIP TECHNOLOGY INC | 2026-12-22 |
+| T37 | CSGP | internet_platforms | see industry | Duet | open | No deep dive yet; COSTAR GROUP, INC. | 2026-12-22 |
+| T38 | TTD | internet_platforms | see industry | Duet | open | No deep dive yet; Trade Desk, Inc. | 2026-12-22 |
+| T39 | CRDO | semiconductors | see industry | Duet | open | No deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
+| T40 | HUBS | software | see industry | Duet | open | No deep dive yet; HUBSPOT INC | 2026-12-22 |
+
+## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
+
+Murphy asked on 2026-12-22 to keep researching any company not done yet. This lane takes only S&P 500 names in financials and real estate; a separate Duet lane takes S&P 400 and small caps in these sectors. Biggest first (by market value, Webull 2026-12-22). Already in the too hard pile and left out: C, TFC, KEY, MET, PRU, AIG, APO, BEN, IVZ, FIS, GPN, CPAY, XYZ, FDS, CSGP, ARE, BXP. EQR, AVB and MKTX not found on Webull under those tickers; checked later.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| 82-1 | WELL | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Welltower, senior housing REIT, $187B | 2026-12-22 |
+| 82-2 | BNY | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: BNY (Bank of New York Mellon), custody bank, $94B | 2026-12-22 |
+| 82-3 | KKR | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: KKR, private markets + Global Atlantic, $84B | 2026-12-22 |
+| 82-4 | AON | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Aon, insurance broker, $68B | 2026-12-22 |
+| 82-5 | HOOD | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Robinhood, retail broker, $68B | 2026-12-22 |
+| 82-6 | DLR | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Digital Realty, data centre REIT, $65B | 2026-12-22 |
+| 82-7 | ALL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Allstate, personal auto/home insurer, $64B | 2026-12-22 |
+| 82-8 | AFL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Aflac, supplemental health (Japan/US), $56B | 2026-12-22 |
+| 82-9 | VTR | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Ventas, senior housing/medical REIT, $48B | 2026-12-22 |
+| 82-10 | ARES | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Ares Management, private credit, $44B | 2026-12-22 |
+| 82-11 | STT | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: State Street, custody bank, $42B | 2026-12-22 |
+| 82-12 | FITB | banks | neutral | Duet | open | S&P 500, no deep dive yet: Fifth Third, regional bank, $42B | 2026-12-22 |
+| 82-13 | AMP | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Ameriprise, advice + asset mgmt, $41B | 2026-12-22 |
+| 82-14 | CBRE | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: CBRE, real estate services, $39B | 2026-12-22 |
+| 82-15 | CCI | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Crown Castle, tower REIT, $38B | 2026-12-22 |
+| 82-16 | HIG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Hartford, P&C + group benefits, $34B | 2026-12-22 |
+| 82-17 | IRM | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Iron Mountain, records + data centres, $33B | 2026-12-22 |
+| 82-18 | WTW | insurance | neutral | Duet | open | S&P 500, no deep dive yet: WTW, insurance broker/consulting, $32B | 2026-12-22 |
+| 82-19 | RJF | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Raymond James, wealth broker, $29B | 2026-12-22 |
+| 82-20 | NTRS | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Northern Trust, custody/wealth bank, $28B | 2026-12-22 |
+| 82-21 | CINF | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Cincinnati Financial, P&C insurer, $27B | 2026-12-22 |
+| 82-22 | MTB | banks | neutral | Duet | open | S&P 500, no deep dive yet: M&T Bank, regional bank, $27B | 2026-12-22 |
+| 82-23 | WRB | insurance | neutral | Duet | open | S&P 500, no deep dive yet: W. R. Berkley, specialty insurer, $27B | 2026-12-22 |
+| 82-24 | HBAN | banks | neutral | Duet | open | S&P 500, no deep dive yet: Huntington, regional bank, $27B | 2026-12-22 |
+| 82-25 | VICI | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: VICI Properties, casino net-lease REIT, $26B | 2026-12-22 |
+| 82-26 | FISV | payments | neutral | Duet | open | S&P 500, no deep dive yet: Fiserv, payments/bank software, $26B (ticker now FISV) | 2026-12-22 |
+| 82-27 | COIN | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Coinbase, crypto exchange, $26B | 2026-12-22 |
+| 82-28 | CFG | banks | neutral | Duet | open | S&P 500, no deep dive yet: Citizens Financial, regional bank, $23B | 2026-12-22 |
+| 82-29 | PFG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Principal Financial, retirement/asset mgmt, $21B | 2026-12-22 |
+| 82-30 | RF | banks | neutral | Duet | open | S&P 500, no deep dive yet: Regions Financial, regional bank, $20B | 2026-12-22 |
+| 82-31 | SBAC | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: SBA Communications, tower REIT, $20B | 2026-12-22 |
+| 82-32 | ESS | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Essex, West Coast apartment REIT, $17B | 2026-12-22 |
+| 82-33 | KIM | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Kimco, shopping centre REIT, $16B | 2026-12-22 |
+| 82-34 | HST | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Host Hotels, hotel REIT, $16B | 2026-12-22 |
+| 82-35 | INVH | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Invitation Homes, single-family rental REIT, $16B | 2026-12-22 |
+| 82-36 | AIZ | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Assurant, specialty insurer, $15B | 2026-12-22 |
+| 82-37 | EG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Everest Group, reinsurer, $14B | 2026-12-22 |
+| 82-38 | DOC | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Healthpeak, healthcare REIT, $14B | 2026-12-22 |
+| 82-39 | MAA | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Mid-America Apartment, Sunbelt apartment REIT, $14B | 2026-12-22 |
+| 82-40 | WY | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Weyerhaeuser, timber REIT, $13B | 2026-12-22 |
+| 82-41 | ERIE | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Erie Indemnity, insurance manager, $13B | 2026-12-22 |
+| 82-42 | REG | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Regency Centers, grocery centre REIT, $13B | 2026-12-22 |
+| 82-43 | UDR | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: UDR, apartment REIT, $12B | 2026-12-22 |
+| 82-44 | GL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Globe Life, life/health insurer, $11B | 2026-12-22 |
+| 82-45 | CPT | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Camden, Sunbelt apartment REIT, $10B | 2026-12-22 |
+| 82-46 | FRT | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Federal Realty, shopping centre REIT, $9B | 2026-12-22 |
