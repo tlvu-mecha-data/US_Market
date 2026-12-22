@@ -330,6 +330,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IR](../industries/industrial_machinery/IR/research.md) | industrial_machinery | tailwind | $85.04 | 2026-12-21 | $67.86 | **$43.08** | 97.4% above | 5.6% | — | — | EV/OE 24.4x | 2026-12-22 |
 |  | [ALSN](../industries/autos/ALSN/research.md) | autos | headwind | $121.36 | 2026-12-21 | $151.84 | **$61.38** | 97.7% above | 8.1% | 62.9% | 40.4% | EV/OE 12.9x | 2026-12-21 |
 |  | [ZWS](../industries/industrial_machinery/ZWS/research.md) | industrial_machinery | tailwind | $45.16 | 2026-12-19 | $33.07 | **$22.82** | 97.9% above | 3.8% | 9.7% | — | EV/OE 23.7x | 2026-12-22 |
+|  | [HAL](../industries/energy/HAL/research.md) | energy | neutral | $30.06 | 2026-12-21 | $30.44 | **$15.17** | 98.1% above | 6.9% | — | — | EV/OE 14.1x | 2026-12-22 |
 |  | [WSO](../industries/building_construction/WSO/research.md) | building_construction | tailwind | $276.32 | 2026-12-17 | $198.42 | **$139.42** | 98.2% above | 3.1% | 27.1% | 31.4% | EV/OE 24.4x | 2026-12-18 |
 |  | [VTR](../industries/real_estate/VTR/research.md) | real_estate | neutral | $90.31 | 2026-12-22 | $70.04 | **$45.53** | 98.4% above | 8.8% | — | 484.2% | EV/OE 26.4x | 2026-12-22 |
 |  | [SBH](../industries/retail/SBH/research.md) | retail | neutral | $16.64 | 2026-12-21 | $19.90 | **$8.39** | 98.4% above | 8.6% | 43.0% | -5.6% | EV/OE 9.9x | 2026-12-22 |
