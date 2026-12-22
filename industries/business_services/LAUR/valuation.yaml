@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LAUR"
+name: "Laureate Education, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # all profit from private universities in Mexico and Peru: peso/sol swings, local education rules and politics; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Q3 2026 results and FY2026 guidance from Laureate's 8-K ex. 99.1 (Oct 29, 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). 9M 2026: revenue $1,373.6M (+18% reported, +8% constant currency), net income $216.7M incl. $25.4M one-time tax benefit, adj. EBITDA $395.1M (+26%; FX added $31.5M), adj. EPS $1.33; SBC $10.6M; CFO $324.6M, capex $63.4M. New enrollments +9% (Mexico +8%, Peru +10%); total 539,600 (+6%). FY2026 guide: revenue $1.92-1.93B, adj. EBITDA $593-599M (+8-9% constant currency), adj. EPS $2.04-2.10 on ~139M shares. Buybacks ~$256M in 9M 2026; ~$225M authorization left after +$150M (Oct 29). Cash $189.9M, debt $204.2M (30 Sep 2026)."
+
+market:
+  price: 34.17             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 137.0  # 135.7M outstanding (30 Sep 2026) plus ~1.3M dilution; FY2026 guide assumes ~139M average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 18
+  long_term_debt: 186
+  lease_liabilities: 0     # campus operating leases left out: rent is inside owner earnings. TODO: amount from the 10-K
+  cash: 190
+  short_term_investments: 0
+  operating_cash_needed: 100   # seasonal tuition cycles in two countries [Inference]
+  minority_interest: 1
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1025, net_income: -613, dividends: 0, buybacks_net: 74, equity_end: 2266, d_and_a: 144, capex: 75, sbc: , interest_expense: 121, other_adjustments: 0}
+  - {year: 2021, revenue: 1087, net_income: 192, dividends: 1375, buybacks_net: 377, equity_end: 1141, d_and_a: 101, capex: 50, sbc: , interest_expense: 63, other_adjustments: 0}
+  - {year: 2022, revenue: 1242, net_income: 70, dividends: 253, buybacks_net: 269, equity_end: 776, d_and_a: 59, capex: 53, sbc: , interest_expense: 17, other_adjustments: 0}
+  - {year: 2023, revenue: 1484, net_income: 108, dividends: 112, buybacks_net: -2, equity_end: 950, d_and_a: 70, capex: 56, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2024, revenue: 1567, net_income: 296, dividends: 2, buybacks_net: 102, equity_end: 960, d_and_a: 68, capex: 72, sbc: , interest_expense: 17, other_adjustments: 0}
+  - {year: 2025, revenue: 1702, net_income: 282, dividends: 0, buybacks_net: 215, equity_end: 1188, d_and_a: 74, capex: 103, sbc: , interest_expense: 9, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 320   # UNLEVERED, after SBC and rent. FY2026E adj. EBITDA ~$596M - SBC ~$14M - D&A ~$95M = EBIT ~$487M; tax ~30%
+                                   # (Mexico, Peru) -> ~$341M; capex ~ D&A. Strong peso/sol added ~$31M EBITDA in 9M 2026, so trim to ~$320M
+                                   # for currency. Cross-check: 9M 2026 CFO $325M less capex $63M = ~$262M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.07                 # [Inference] constant-currency adj. EBITDA +8-9% in 2026, enrollments +4-6%; in USD, currency can swing either way
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Fact-based] buybacks ~$215M 2025 and ~$256M 9M 2026, about all free cash flow
+  holding_years: 5
+  exit_ev_oe: 12                   # [Inference] emerging-market schools; ~15x today
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

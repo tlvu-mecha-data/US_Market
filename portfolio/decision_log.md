@@ -2701,3 +2701,15 @@ Format:
 ## 2026-12-22 — SDHC — Watch, buy $4.56 (Duet)
 - Price $6.88 (Webull close 2026-12-21), at its 52-week low. Intrinsic $11; 20%-a-year price $4.56 (MOS 40%); ~11.5%/yr on normal OE $45M, ~-2.6% if $25M.
 - 92% of lots optioned, debt 18.8% of capital, but 9M 2026 pretax only $9.5M; founder control via Class B; IPO 2024. Research: `industries/homebuilders/SDHC/`.
+
+## 2026-12-22 — LAUR (Laureate Education) — Watch at $22.51 (Duet)
+
+- Decision: Watch. Buy price $22.51 (20%-a-year price with a 12x exit; intrinsic $39.34 less 40% is $23.60). Price $34.17
+  (2026-12-21); ~9.3%/yr expected (~13.4% if 15x holds).
+- Why: private universities in Mexico and Peru; 539,600 students (+6%), adj. EBITDA margin ~31%, FY2026 adj. EBITDA guide $593-599M
+  (+8-9% constant currency); ROE ~30% 2024-25; net debt only $14M; buys back about all free cash flow (shares 206M -> 136M since 2020).
+  20c test n/a (paid out asset-sale cash). Risks: peso/sol (FX added ~$31.5M EBITDA in 9M 2026), local rules; one-time $25.4M tax gain in 2026.
+- Method: EV/owner earnings ~$320M unlevered; EV $4.80B = 15.0x; growth 7% then 5%, 90% paid out, exit 12x, MOS 40% (high risk).
+  Webull FY2020-25 + Q3 2026 8-K.
+- Review on: FY2026 results (Feb 2027), currency; buy below ~$22-24.
+- Plain-English doc: https://claude.ai/artifact/6x1HSKx1Gweb9DNdBpRo12
