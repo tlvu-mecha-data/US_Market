@@ -3147,3 +3147,9 @@ Format:
   $4.75B minority interest and Medicaid extra-payment cuts from 2028. EV/OE ~13x.
 - Method: unlevered OE ~$3.0B (EBIT before one-offs, after tax, + D&A − capex, less 10%). Webull.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — LOGI (Logitech) — Watch, buy price $51 (Duet)
+- Price: $97.21  Buy price: $51  Intrinsic value: $73
+- Thesis: debt-free accessory brand, ROE ~27-33%, returns nearly all profit; ~19.5x owner earnings.
+- Biggest risk: slow growth and swings in consumer demand; tariffs squeezed gross margin to 41% in Q2 FY2027.
+- Write-up: industries/tech_hardware/LOGI/research.md (Duet mid/small cap tech lane).
