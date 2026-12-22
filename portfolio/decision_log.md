@@ -8728,3 +8728,6 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 
 ## 2026-12-22 — ALNT — Watch, buy price $35.00 (Duet)
 - Price $84.23 (Dec 19 close), ~1.5%/yr. Firm owner earnings ~$63M vs EV ~$1.56B (~25x); ROE 5-10%; fails 20c. Details: `industries/industrial_machinery/ALNT/`.
+
+## 2026-12-22 — PLPC — Watch, buy price $134.51 (Duet)
+- Price $269.59 (Dec 19 close), ~2.5%/yr. Owner earnings ~$55M vs EV ~$1.29B (~23x); fails 20c; almost no net debt. Details: `industries/building_construction/PLPC/`.
