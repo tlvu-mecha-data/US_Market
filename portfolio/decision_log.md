@@ -8120,3 +8120,6 @@ Too hard (hard to understand). Brookfield Infrastructure Partners: Q3 2026 FFO $
 - Decision: **Watch**, buy price $1.32 (20%/yr price; intrinsic $6.55, 40% MOS $3.93). Price $6.73 (Dec 21 close), ~4%/yr expected.
 - Why: premium parkas, revenue up 69% in five years but profit flat; DTC comparable sales -7.5%; ~CAD 780M net debt with leases at the seasonal low point.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — SBS — Watch, buy price $1.69 (Duet, large industrials/materials/energy/utilities lane)
+Watch, buy price $1.69 vs $4.91 (Dec 21 close, per ADR). P/B-ROE: BVPS $2.578, recurring ROE 12%, EPS ~$0.30, growth 7%/yr, exit 1.5x book, MOS 35%, discount 12%. Intrinsic $2.60. Expected ~5.0%/yr. 3Q26 adjusted EBITDA +14%, capex R$12B in 9M.

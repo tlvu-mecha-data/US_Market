@@ -1,0 +1,44 @@
+# Input for tools/valuation.py. Units: USD millions unless noted (history in BRL millions). Price: USD per share. Shares: millions.
+# 1 SBS ADR = 1 share; ~3,507M shares (after a 5-for-1 split, judging by Webull's share history). BRL converted at ~5.17 per USD
+# (implied by Webull BVPS $2.578 vs equity BRL 46.72B / 3,506.7M shares). Privatised July 2024: Equatorial ~15%, São Paulo state ~18% [Reference].
+ticker: "SBS"
+name: "Companhia de Saneamento Básico do Estado de São Paulo - Sabesp (ADR)"
+industry: "utilities"
+type: financial            # regulated water and sewage utility: P/B-ROE, two-stage EPS
+status: watch
+too_hard_reason: ""
+risk: high                 # Brazil: regulator (ARSESP), tariff politics, BRL; concession to 2060 with universal-service targets by 2029-30
+                           # needing ~R$70B of capex; R$12.3B contingent liabilities; MOS 35%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (BRL); Webull snapshot and close 2026-12-21; 3Q26 results summary (Panabee, Nov 2026, AI-generated; key lines to check in the 6-K). Foreign filer; SEC EDGAR not used."
+notes: "3Q26 net income ~R$1.1B (-14% y/y; 3Q25 had a R$1.5B one-off court-claim gain), adjusted EBITDA ~R$3.6B (+14%); capex R$12B in 9M 2026 (+15%); total debt R$46.4B (+R$6.3B YTD); equity R$46.7B; dividends/JCP ~R$2.6B declared Nov 2026. 2025 net income R$8.46B included one-offs; 2024 R$9.58B included privatisation-related gains. Universalisation targets 2029-30 met ahead (118% water, 103% sewage connections 2024-26)."
+
+market:
+  price: 4.91
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 3507
+
+history:   # BRL millions
+  - {year: 2019, revenue: 17984, net_income: 3368, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2020, revenue: 17798, net_income: 973, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2021, revenue: 19491, net_income: 2306, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2022, revenue: 22056, net_income: 3121, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2023, revenue: 25572, net_income: 3524, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2024, revenue: 36145, net_income: 9580, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2025, revenue: 38092, net_income: 8462, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+
+financial:
+  bvps: 2.578               # [Fact] Webull snapshot BVPS (USD per ADR)
+  sustainable_roe: 0.12     # [Inference] recurring net income ~R$5.5B a year (3Q26 R$1.1B; 2025-26 one-offs removed) on R$46.7B book ≈ 12%
+  retention: 0.6            # [Inference] dividends/JCP ~40% of profit (2025 dps R$0.76 vs EPS R$2.40)
+  eps_normalized: 0.30      # [Inference] ~R$1.57 per share recurring ≈ $0.30 at 5.17
+  growth_1_5: 0.07          # [Inference] regulated asset base grows fast with ~R$15B/yr capex; tariff resets; dilution not expected
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.12
+  exit_pb: 1.5              # [Inference] trades ~1.9x book, ~16x recurring EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35
