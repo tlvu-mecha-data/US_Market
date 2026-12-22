@@ -5145,3 +5145,11 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 - Price $42.99 (Webull 2026-12-22, down 6.6% on the day). Mid-cycle owner earnings ~$56M [Inference]; EV ~$2.2B = ~39x. Growth 7%/5%, exit 16x, MOS 30%: intrinsic $22, about −7%/yr expected.
 - Main risk: deep consumer-electronics cycle and Chinese rivals; margin 28% (2022) to ~2% (2025).
 - Write-up: `industries/semiconductors/POWI/`.
+## 2026-12-22 — ABG (Asbury Automotive) — Watch at $33.10 (Duet)
+
+- Decision: Watch. Buy price $33.10 (20%-a-year price with a 12x exit; intrinsic $231.34 less 40% is $138.80). Price $206.58
+  (2026-12-21); ~5.7%/yr expected.
+- Why: ~8x earnings, ~0.9x book, buybacks; but ~$3.4B non-vehicle debt, net income $997M (2022) -> ~$470M, retained test fails (8.8c).
+- Method: EV/owner earnings ~$550M unlevered (floor plan excluded); EV $7.1B = 12.9x; growth 3%, exit 12x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
