@@ -6906,3 +6906,7 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $2.62; ~10x owner earnings ~$3.5bn; net cash; currency risk (MOS 35%). ~10.6%/yr in USD if the real holds.
 ## 2026-12-22 — NE — Too hard (unpredictable): offshore driller, 2020 bankruptcy, profit falling (TTM EPS $0.32 vs $2.96 in 2024)
 - No deep dive (Duet mid/small cap lane).
+
+## 2026-12-22 — BAND — Too hard (Duet)
+- Price $43.26 (Webull 2026-12-22). GAAP EPS $0.23 TTM, P/E ~186.
+- Revisit: Two years of GAAP operating margin above ~8%.

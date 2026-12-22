@@ -1009,7 +1009,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M112 | WOLF | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 1.0); WOLFSPEED, INC., $1.47B | 2026-12-22 |
 | M113 | PDFS | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 90.7); PDF SOLUTIONS INC, $1.45B | 2026-12-22 |
 | M114 | RPD | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 100.1); Rapid7, Inc., $1.40B | 2026-12-22 |
-| M115 | BAND | software | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 186.0); Bandwidth Inc., $1.40B | 2026-12-22 |
+| M115 | ~~BAND~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M116 | CXM | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.4); Sprinklr, Inc., $1.37B | 2026-12-22 |
 | M117 | SBGI | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 13.3); Sinclair, Inc., $1.34B | 2026-12-22 |
 | M118 | ~~GDYN~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
@@ -1021,7 +1021,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M124 | CARS | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.6); Cars.com Inc., $0.88B | 2026-12-22 |
 | M125 | IBEX | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); IBEX Ltd, $0.83B | 2026-12-22 |
 | M126 | GTN | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.3); GRAY MEDIA, INC, $0.81B | 2026-12-22 |
-| M127 | VREX | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 211.0); Varex Imaging Corp, $0.77B | 2026-12-22 |
+| M127 | VREX | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 211.0); Varex Imaging Corp, $0.77B | 2026-12-22 |
 | M128 | MCS | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 30.8); MARCUS CORP, $0.77B | 2026-12-22 |
 | M129 | OOMA | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.8); OOMA INC, $0.71B | 2026-12-22 |
 | M130 | LZ | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 35.2); LEGALZOOM.COM, INC., $0.68B | 2026-12-22 |
