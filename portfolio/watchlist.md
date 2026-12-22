@@ -654,6 +654,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MPC](../industries/energy/MPC/research.md) | energy | neutral | $362.50 | 2026-12-21 | $179.65 | **$43.93** | 725.2% above | -7.9% | 34.2% | — | EV/OE 22.8x | 2026-12-21 |
 |  | [T](../industries/telecom_cable/T/research.md) | telecom_cable | headwind | $23.57 | 2026-12-21 | $15.31 | **$2.83** | 734.2% above | 5.3% | 10.7% | — | EV/OE 16.1x | 2026-12-21 |
 |  | [KMI](../industries/energy/KMI/research.md) | energy | neutral | $33.10 | 2026-12-21 | $15.53 | **$3.56** | 829.6% above | -3.2% | 8.1% | — | EV/OE 23.1x | 2026-12-21 |
+|  | [PBH](../industries/food_household/PBH/research.md) | food_household | neutral | $49.17 | 2026-12-21 | $31.72 | **$1.45** | 3287.5% above | 2.1% | — | 4.0% | EV/OE 16.7x | 2026-12-22 |
 |  | [SON](../industries/materials/SON/research.md) | materials | headwind | $43.75 | 2026-12-21 | $40.26 | **$1.21** | 3504.4% above | 3.7% | 18.7% | — | EV/OE 13.7x | 2026-12-21 |
 
 ### Held or tracked without a buy price

@@ -4452,3 +4452,6 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 - Price $29.42 (Webull close 2026-12-19), 4.3% yield. Owner earnings ~$700m before interest after leasing costs, EV/OE ~20x. Expected ~3.4%/yr.
 - Cash flow per share barely grew 2016-25 ($1.86 to $2.13); dividend cut 2020. Past management left in 2016 over a smoothed metric [Reference].
 - Main risk: tenant bankruptcies and $5.3bn debt. Write-up: industries/real_estate/BRX/.
+## 2026-12-22 — PBH (Prestige Consumer Healthcare) — Watch, buy price $1.45 (Duet)
+- Price $49.17 (close 2026-12-21). Unlevered owner earnings ~$265m [Inference], EV/OE ~16.6x. Intrinsic ~$31.72. Expected ~2%/yr.
+- Fails 20-cent test (~9c). Main risk: debt doubled to $2.1B for a 2026 brand purchase; slow growth.

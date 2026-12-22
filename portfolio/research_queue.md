@@ -994,8 +994,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-38 | ~~FRPT~~ | food_household | headwind | Duet | done | Watch, buy $30.38 vs $62.40 | 2026-12-22 |
 | HCS-39 | ~~FLO~~ | food_household | headwind | Duet | done | Too hard (profit collapsing, $1.68B debt, dividend halved); price $4.56 | 2026-12-22 |
 | HCS-40 | ~~MZTI~~ | food_household | headwind | Duet | done | Watch, buy $53.45 vs $108.93 | 2026-12-22 |
-| HCS-41 | PBH | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Prestige Consumer Healthcare Inc., pharma and biotech, public float $3.0B | 2026-12-22 |
-| HCS-42 | TGTX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Tg Therapeutics, Inc., pharma and biotech, public float $2.5B | 2026-12-22 |
+| HCS-41 | ~~PBH~~ | pharma_biotech | neutral | Duet | done | Watch, buy $1.45 vs $49.17 (fair ~$31.72) | 2026-12-22 |
+| HCS-42 | TGTX | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Tg Therapeutics, Inc., pharma and biotech, public float $2.5B | 2026-12-22 |
 | HCS-43 | OGN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Organon & Co., pharma and biotech, public float $2.5B | 2026-12-22 |
 | HCS-44 | NVST | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Envista Holdings Corp, medical devices and supplies, public float $2.5B | 2026-12-22 |
 | HCS-45 | IPAR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Interparfums Inc, household and personal products, public float $2.4B | 2026-12-22 |
