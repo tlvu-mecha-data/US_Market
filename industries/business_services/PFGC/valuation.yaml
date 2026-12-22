@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PFGC"
+name: "Performance Food Group Company"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # thin margins (op. margin ~1.4%); debt $6.8B incl. truck finance leases after Cheney Brothers/José Santiago deals (FY2025);
+                           # convenience-store distribution (Core-Mark) tied to tobacco volumes
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (June year end) and quarters to Q1 FY2027 (Sep 2026); data.sec.gov structured data blocked for scripts; Webull price. TODO: check deal amortization and lease additions against the 10-K"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane; consumer staples by GICS). Three segments: Foodservice, Vistar (vending/theaters/candy), Convenience (Core-Mark, bought 2021 with shares). Owner earnings add back deal amortization (~$0.3B [Inference]) and deduct truck finance-lease additions (~$0.25B [Inference]) as well as capex."
+
+market:
+  price: 111.01            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 157.5  # Q1 FY2027 diluted average
+
+balance_sheet:
+  period: "FY2026 (27 Jun 2026)"
+  short_term_debt: 265
+  long_term_debt: 6544     # incl. $1,537m finance leases
+  lease_liabilities: 0
+  cash: 92
+  short_term_investments: 0
+  operating_cash_needed: 600
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 25086, net_income: -114, dividends: 0, buybacks_net: -828, equity_end: 2011, d_and_a: 276, capex: 158, sbc: , interest_expense: 102, other_adjustments: 0}
+  - {year: 2021, revenue: 30399, net_income: 41, dividends: 0, buybacks_net: -31, equity_end: 2106, d_and_a: 339, capex: 189, sbc: , interest_expense: 139, other_adjustments: 0}
+  - {year: 2022, revenue: 50894, net_income: 113, dividends: 0, buybacks_net: -27, equity_end: 3300, d_and_a: 463, capex: 216, sbc: , interest_expense: 152, other_adjustments: 0}
+  - {year: 2023, revenue: 57255, net_income: 397, dividends: 0, buybacks_net: -20, equity_end: 3746, d_and_a: 497, capex: 270, sbc: , interest_expense: 219, other_adjustments: 0}
+  - {year: 2024, revenue: 58281, net_income: 436, dividends: 0, buybacks_net: 60, equity_end: 4127, d_and_a: 557, capex: 396, sbc: , interest_expense: 242, other_adjustments: 0}
+  - {year: 2025, revenue: 63299, net_income: 340, dividends: 0, buybacks_net: 14, equity_end: 4472, d_and_a: 718, capex: 506, sbc: , interest_expense: 344, other_adjustments: 0}
+  - {year: 2026, revenue: 67840, net_income: 359, dividends: 0, buybacks_net: -42, equity_end: 4899, d_and_a: 814, capex: 394, sbc: , interest_expense: 399, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 850   # UNLEVERED. TTM op. income $933m + deal amortization ~$0.3B = ~$1.23B x (1 - 26%) = $0.91B + depreciation
+                                   # ~$0.52B - capex ~$0.40B - truck finance-lease additions ~$0.25B = ~$0.78B; FY2027 growth ~$0.85B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.09                 # [Inference] volume + deals; adjusted EBITDA grew double digits 2022-2026
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.10          # [Inference] ROE ~8-10%
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

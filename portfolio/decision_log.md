@@ -3229,3 +3229,9 @@ Format:
 - Why: premium aerospace alloys at peak (op. margin 22% FY2026 vs losses FY2021-22, ~10% FY2019); low debt; priced for the peak.
 - Method: EV/owner earnings ~$450M mid-cycle; EV $16.7B = 37x; growth 6%, exit 15x, MOS 40% (high risk). Webull FY2019-26.
 - Review on: Q2 FY2027 results (late Jan 2027).
+## 2026-12-22 — PFGC (Performance Food Group) — Watch at $18.88 (Duet)
+
+- Decision: Watch. Buy price $18.88 (20%-a-year price; intrinsic ~$69). Price $111.01; ~0%/yr.
+- Why: deal-built #3 food distributor; ROE ~9%, profit flat FY2023-26 while debt rose to $6.8B; EV/OE ~29x.
+- Method: unlevered OE ~$850m; growth 9%/6%; exit 18x; reinvestment return 10%. Webull.
+- Review on: Q2 FY2027 results (Feb 2027).

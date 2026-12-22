@@ -962,8 +962,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-07 | ~~THC~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.04 (price $304.07, ~6%/yr) | 2026-12-22 |
 | HCS-08 | ~~BJ~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $58.80 (price $93.54, ~9%/yr) | 2026-12-22 |
 | HCS-09 | ~~USFD~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $37.48 (price $109.36, ~2%/yr) | 2026-12-22 |
-| HCS-10 | PFGC | business_services | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Performance Food Group Co, industrial and other distribution, public float $11.8B | 2026-12-22 |
-| HCS-11 | PEN | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Penumbra Inc, medical devices and supplies, public float $9.7B | 2026-12-22 |
+| HCS-10 | ~~PFGC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.88 (price $111.01, ~0%/yr) | 2026-12-22 |
+| HCS-11 | PEN | medical_devices | tailwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Penumbra Inc, medical devices and supplies, public float $9.7B | 2026-12-22 |
 | HCS-12 | NBIX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Neurocrine Biosciences Inc, pharma and biotech, public float $9.5B | 2026-12-22 |
 | HCS-13 | EXEL | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Exelixis, Inc., pharma and biotech, public float $9.4B | 2026-12-22 |
 | HCS-14 | ILMN | life_science_tools | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Illumina, Inc., life science tools, public float $9.2B | 2026-12-22 |
