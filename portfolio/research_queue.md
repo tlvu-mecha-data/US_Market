@@ -1698,7 +1698,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M440 | ~~TTAN~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M441 | ~~PI~~ | tech_hardware | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M442 | ~~BRZE~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
-| M443 | ~~SYNA~~ | semiconductors | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
+| M443 | ~~SYNA~~ | semiconductors | see industry | Duet | done | Too hard: loss-making on Webull TTM. Second look 2026-12-22: the big FY2026 loss is a $423M tax write-off, but operating profit is negative every quarter too (-$13M to -$16M); only ~$55M a year before acquired amortization, against a ~$5.2B EV (~100x). Stays Too hard. | 2026-12-22 |
 | M444 | ~~MXL~~ | semiconductors | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M445 | ~~MBLY~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M446 | ~~LION~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |

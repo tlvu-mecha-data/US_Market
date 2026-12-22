@@ -11302,3 +11302,6 @@ SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and s
 - SHG: buy $43.46 held; reported ROE 11.9% above our 8.5%, book basis still unconfirmed (6-K blocked).
 - CIB: buy $56.70 held; Q3 2026 profit down on higher provisions, our 12% ROE stays conservative.
 
+
+## 2026-12-22 — SYNA — second look, stays Too hard (Duet)
+- FY2026 net loss -$491M is mostly a $423M tax write-off (Q4 FY2026), but operating profit is negative each quarter (-$15M, -$13M, -$16M, -$13M) after stock pay; ~$55M a year before acquired amortization vs EV ~$5.2B. Cash from operations $142-149M a year, capex $36-48M. Webull 2026-12-22.
