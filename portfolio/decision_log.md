@@ -11269,3 +11269,6 @@ FOXF (Fox Factory Holding Corp.). Too hard: $571M of write-downs and a $545M los
 
 ## 2026-12-22 — REAL — Too hard (Duet, mid/small consumer)
 REAL (The RealReal, Inc.). Too hard: net losses every year 2023-2025 and equity below zero. Not valued. Source: Webull. Details: industries/retail/REAL/.
+
+## 2026-12-22 — CWH — Too hard (Duet, mid/small consumer)
+CWH (Camping World Holdings, Inc.). Too hard: RV dealer with net losses in 2024-2025, interest ~$200-235M a year against operating profit of $145-265M, and an Up-C structure with founder control. Not valued. Source: Webull. Details: industries/retail/CWH/.
