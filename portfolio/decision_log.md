@@ -3401,3 +3401,10 @@ Format:
 - Why: growth came largely from compounded GLP-1 drugs now under FDA action and a Novo Nordisk lawsuit (Feb 2026); losses every
   quarter of 2026. Earnings five years out can't be estimated.
 - Review on: two years of profit from clearly legal products.
+## 2026-12-22 — CCI (Crown Castle) — Watch at $28.08 (Duet)
+
+- Decision: Watch. Buy price $28.08 (20%-a-year price; intrinsic $46.41 less 30% is $32.49). Price $89.96; ~3.3%/yr expected.
+- Why: now towers only after selling fiber/small cells; near-monopoly sites with rent escalators; but 3% growth, only three
+  carriers, EchoStar churn risk, $17.8B debt, negative equity; 22x EV/OE.
+- Method: EV/owner earnings ~$2.4B before interest, growth 3%, 95% paid out, exit 18x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).

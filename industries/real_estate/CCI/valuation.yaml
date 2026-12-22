@@ -1,0 +1,145 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: net income $283M + 85% of D&A $180M ($153M) + interest $174M = $610M/quarter = ~$2.4B a year before interest.
+ticker: CCI
+name: Crown Castle Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q2-Q3 2026 income and Q3 2026 balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Now towers only (~40,000 US towers) after selling fiber and small cells (Q2 2026 shows a $205M loss on discontinued items). Equity is negative (-$3.4B)
+  after years of paying more than profit; ROE not meaningful. $2.25B long-term note receivable (sale proceeds) treated as non-operating [Inference].
+market:
+  price: 89.96
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 426
+balance_sheet:
+  short_term_debt: 2238
+  long_term_debt: 15558
+  lease_liabilities: 0
+  cash: 133
+  short_term_investments: 0
+  operating_cash_needed: 133
+  minority_interest: 0
+  non_operating_assets: 2253
+history:
+- year: 2015
+  revenue: 3663.9
+  net_income: 1521.0
+  dividends: 1116.4
+  buybacks_net: 29.7
+  equity_end: 7089.2
+  d_and_a: 1036.2
+  capex: 908.9
+  sbc: 60.8
+- year: 2016
+  revenue: 3921.0
+  net_income: 357.0
+  dividends: 1239.0
+  buybacks_net: -1300.9
+  equity_end: 7222.0
+  d_and_a: 1109.0
+  capex: 874.0
+  sbc: 79.0
+- year: 2017
+  revenue: 4255.0
+  net_income: 444.6
+  dividends: -1509.0
+  buybacks_net: -23.0
+  equity_end: 11925.0
+  d_and_a: 1241.0
+  capex: -1217.0
+  sbc: 92.0
+- year: 2018
+  revenue: 5370.0
+  net_income: 509.0
+  dividends: 1782.0
+  buybacks_net: 34.0
+  equity_end: 11571.0
+  d_and_a: 1527.0
+  capex: 1739.0
+  sbc: 103.0
+- year: 2019
+  revenue: 5763.0
+  net_income: 747.0
+  dividends: 1912.0
+  buybacks_net: 44.0
+  equity_end: 10489.0
+  d_and_a: 1572.0
+  capex: 2057.0
+  sbc: 117.0
+- year: 2020
+  revenue: 5840.0
+  net_income: 999.0
+  dividends: 2105.0
+  buybacks_net: 76.0
+  equity_end: 9461.0
+  d_and_a: 1608.0
+  capex: 1624.0
+  sbc: 138.0
+- year: 2021
+  revenue: 6340.0
+  net_income: 1096.0
+  dividends: 2373.0
+  buybacks_net: 70.0
+  equity_end: 8258.0
+  d_and_a: 1644.0
+  capex: 1229.0
+  sbc: 129.0
+- year: 2022
+  revenue: 6986.0
+  net_income: 1675.0
+  dividends: -2602.0
+  buybacks_net: -65.0
+  equity_end: 7449.0
+  d_and_a: 1707.0
+  capex: 1310.0
+  sbc: 156.0
+- year: 2023
+  revenue: 4734.0
+  net_income: 1502.0
+  dividends: -2723.0
+  buybacks_net: -30.0
+  equity_end: 6381.0
+  d_and_a: 787.0
+  capex: 243.0
+  sbc: 102.0
+- year: 2024
+  revenue: 4460.0
+  net_income: -3903.0
+  dividends: -2729.0
+  buybacks_net: -33.0
+  equity_end: -133.0
+  d_and_a: 736.0
+  capex: 176.0
+  sbc: 84.0
+- year: 2025
+  revenue: 4264.0
+  net_income: 444.0
+  dividends: -2080.0
+  buybacks_net: -23.0
+  equity_end: -1635.0
+  d_and_a: 690.0
+  capex: 182.0
+  sbc: 73.0
+assumptions:
+  normalized_owner_earnings: 2400
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
