@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PRGS"
+name: "Progress Software Corporation"
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # buys mature software products (Chef, MOVEit, MarkLogic, ShareFile, Nuclia) and runs them for cash;
+                           # little organic growth; $1.23B debt (~4.4x EBITDA); MOVEit data-breach lawsuits from 2023
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 (years end Nov 30), quarters Q4 FY2025-Q3 FY2026 and Q3 FY2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Revenue jumped in FY2025 from the ShareFile purchase (Oct 2024). ~$104M/yr amortization of acquired intangibles added back, but buying new products is how Progress keeps revenue from shrinking, so owner earnings are set below the full add-back. Dividend stopped in 2025; cash goes to debt and buybacks."
+
+market:
+  price: 30.14             # Webull intraday 2026-12-22 (52-week range $23.82-$47.25)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 41.5   # diluted average Q3 FY2026
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Aug 2026)"
+  short_term_debt: 0
+  long_term_debt: 1232.6
+  lease_liabilities: 0
+  cash: 113.7
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 531.3, net_income: 78.4, dividends: 31, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 602.0, net_income: 95.1, dividends: 31, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 694.4, net_income: 70.2, dividends: 31, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 753.4, net_income: 68.4, dividends: 31, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 977.8, net_income: 73.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 200 # UNLEVERED. TTM GAAP operating profit $177M + ~$10M of the ~$17M one-offs + ~$100M acquired
+                                 # amortization = ~$287M x 0.79 = ~$227M; trimmed to $200M because new purchases are needed to
+                                 # hold revenue (amortization is partly a real cost here) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02               # [Inference] organic growth ~0-3%; revenue TTM ~$1.0B vs $978M FY2025
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # debt paydown and buybacks
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

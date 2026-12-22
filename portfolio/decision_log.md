@@ -5478,3 +5478,8 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 - Method: EV/owner earnings ~$250M unlevered; EV $3.38B = 13.5x; growth 1%/0%, exit 9x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — PRGS (Progress Software) — Watch, buy price $7.13 (Duet)
+- Price $30.14 (Webull 2026-12-22). Owner earnings ~$200M; EV ~$2.37B (~12x) with $1.23B debt. Expected ~6%/yr.
+- Buys mature software and runs it for cash; little organic growth. Main risk: revenue fading while debt is high.
+- Write-up: industries/software/PRGS/.
