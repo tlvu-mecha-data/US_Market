@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BIDU"
+name: "Baidu, Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in CNY, converted at ~7.0 CNY per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); ADR close 2026-12-21 (1 ADS = 8 Class A shares; ~340m ADS)"
+notes: "Revenue (CNY bn) 2021-25: 124.5, 123.7, 134.6, 133.1, 129.1. Net income to Baidu: 9.9, 7.0, 19.6, 23.2, 4.7 (2025 after CNY 16.2bn of unusual charges; Webull normalised EPS CNY 6.49 per share). 2025 operating cash -3.0 (working capital -42.0), capex 13.4, buybacks 5.4, new debt 20.3. Sep 2026 (CNY bn): cash and short investments 186.3, long-term investments 90.5, debt 105.1, minority 21.9, equity 273.5. ADR 52-week range $60.12-165.30."
+
+market:
+  price: 63.15
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 340
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from CNY at 7.0"
+  short_term_debt: 4488
+  long_term_debt: 10533
+  lease_liabilities: 0
+  cash: 4430
+  short_term_investments: 22190
+  operating_cash_needed: 10000
+  minority_interest: 3132
+  non_operating_assets: 6463
+
+history:
+  - {year: 2021, revenue: 17785, net_income: 1411, dividends: 0, buybacks_net: -1902, equity_end: 30690, d_and_a: 3223, capex: 1606, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 17668, net_income: 995, dividends: 0, buybacks_net: 71, equity_end: 31960, d_and_a: 2869, capex: 1199, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 19228, net_income: 2800, dividends: 0, buybacks_net: 171, equity_end: 34740, d_and_a: 3065, capex: 1614, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 19018, net_income: 3310, dividends: 0, buybacks_net: 891, equity_end: 37370, d_and_a: 2932, capex: 1180, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 18440, net_income: 666, dividends: 0, buybacks_net: 778, equity_end: 37630, d_and_a: 3050, capex: 1917, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.0
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

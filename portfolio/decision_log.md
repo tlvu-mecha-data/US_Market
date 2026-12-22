@@ -6538,3 +6538,6 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 - Price $65.25 (Webull 2026-12-22). Owner earnings ~$8.4M; EV ~$0.19B (~23x); $97.5M cash, no debt. Expected ~-1%/yr.
 - Main risk: defense program delays; use of the new cash.
 - Write-up: industries/tech_hardware/MPTI/.
+## 2026-12-22 — BIDU — Watch $52.97 vs $63.15 (~14%/yr, after haircut on China cash); fails 20c (-8c)
+- Biggest risk: regulation, VIE, cash kept, 2025 negative cash flow
+- Write-up: see the company folder (Duet tech lane).
