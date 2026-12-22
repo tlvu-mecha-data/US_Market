@@ -11731,3 +11731,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — ZETA — second look, stays Too hard (Duet)
 
 - Zeta Global: TTM GAAP earnings $0.15 a share vs price $38.05 (P/E ~255); latest quarter a loss (-$0.14). Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — ALGM — second look, stays Too hard (Duet)
+
+- Allegro MicroSystems: TTM GAAP earnings $0.16 a share vs price $33.43 (P/E ~205); latest quarter a loss. Chip cycle still near the bottom; profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
