@@ -7314,3 +7314,10 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 
 ## 2026-12-22 — GLBE (Global-e): Watch at $19.42
 - Price $38.54 (Dec 21 close), ~3.9%/yr expected. Medium risk, MOS 30%. First GAAP profit in 2025; owner earnings ~$185M; no debt; Shopify dependence. Duet consumer lane (row 92l).
+
+## 2026-12-22 — BLMN: Too hard
+
+- Decision: **Too hard** (leverage, shrinking profit). Price $10.61 (Dec 21 close); intrinsic ~$7.19; no price returns 20% a year.
+- Why: Outback owner; operating profit before one-offs down from ~$390M (FY2021) to ~$136M TTM on flat sales; dividend suspended; $777M debt plus ~$1.1B leases.
+- Revisit: profit before one-offs back above ~$300M for two years, or debt below ~$400M.
+- Plain-English doc: pending (Claude Docs daily limit).
