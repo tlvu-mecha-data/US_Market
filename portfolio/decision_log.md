@@ -4634,3 +4634,7 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 ## 2026-12-22 — CON (Concentra) — Watch, buy price $10.90 (Duet)
 - Price $44.54 (close 2026-12-21). Unlevered owner earnings ~$290m [Inference], EV/OE ~24.5x. Intrinsic ~$27.15. Expected ~−1%/yr.
 - Main risk: work injuries and hiring fall in a slowdown; $1.52B of spin-off and deal debt.
+
+## 2026-12-22 — AVPT (AvePoint) — Too hard (Duet)
+- Price $19.09 (Webull 2026-12-22). Revenue $488M TTM (+~27%) but GAAP operating profit only $49M (~10%) after stock pay; ~100x owner earnings; GAAP profitable only since 2025; built on Microsoft 365.
+- Revisit if GAAP operating margin passes ~20% while growth stays above ~15%.
