@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NATL"
+name: "NCR Atleos Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ATMs, ATM servicing and ATM-as-a-service for banks, plus the Allpoint/cardtronics ATM network;
+                           # cash use slowly falling; debt ~$2.5B (~3x cash profit) from the 2023 split from NCR
+tailwind: headwind         # fewer cash withdrawals over time
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Spun off from NCR in Oct 2023 with ~$2.9B debt. Q3 2026 operating costs unusually low ($92M vs ~$150M) — check for a one-off gain. Pension obligations sit in other liabilities (not added; TODO size)."
+
+market:
+  price: 49.87             # Webull intraday 2026-12-22 (52-week range $35.94-$50.46)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 76.1   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 89
+  long_term_debt: 2455
+  lease_liabilities: 0
+  cash: 311
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 4305, net_income: 80, dividends: 0, buybacks_net: -4, equity_end: 0, d_and_a: 287, capex: 139, sbc: , interest_expense: 321, other_adjustments: 0}
+  - {year: 2025, revenue: 4354, net_income: 162, dividends: 0, buybacks_net: 17, equity_end: 0, d_and_a: 277, capex: 156, sbc: , interest_expense: 274, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400 # UNLEVERED. Operating profit ~$500M (FY2025 $450M + $28M one-offs; TTM $561M incl. a low-cost Q3)
+                                 # + acquired amortization ~$60M = ~$560M x (1 - 25% tax) = ~$420M; capex (~$156M) below other
+                                 # depreciation, but ATM fleet must be replaced; ~$400M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03               # [Inference] revenue +2%/yr 2023-25; shift to recurring ATM-as-a-service
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # debt paydown ($203M in 2025) and buybacks
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

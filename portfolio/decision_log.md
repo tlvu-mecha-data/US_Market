@@ -4718,3 +4718,7 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 
 - American Airlines and Alaska Air (airlines) and Knight-Swift (truckload) were put in Too hard by the transportation industry
   study; no new deep dive.
+## 2026-12-22 — NATL (NCR Atleos) — Watch, buy price $10.93 (Duet)
+- Price $49.87 (Webull 2026-12-22, near 52-week high). Owner earnings ~$400M unlevered [Inference]; EV ~$6.2B = ~15.4x. Growth 3%/2%, exit 11x, MOS 30%: intrinsic $35, ~3%/yr expected.
+- Main risk: ~$2.5B debt on a business tied to falling cash use.
+- Write-up: `industries/tech_hardware/NATL/`.

@@ -847,8 +847,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M34 | ~~ACIW~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $18 vs $43.82 (~2.5%/yr) | 2026-12-22 |
 | M35 | ~~AVPT~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (~10% GAAP margin after stock pay; ~100x owner earnings) | 2026-12-22 |
 | M36 | ~~DIOD~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy $35 vs $79.78 (~0%/yr) | 2026-12-22 |
-| M37 | NATL | tech_hardware | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; NCR Atleos Corp, $3.7B | 2026-12-22 |
-| M38 | ATEN | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; A10 Networks, Inc., $3.6B | 2026-12-22 |
+| M37 | ~~NATL~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy $11 vs $49.87 (~3%/yr) | 2026-12-22 |
+| M38 | ATEN | tech_hardware | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; A10 Networks, Inc., $3.6B | 2026-12-22 |
 | M39 | QTWO | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Q2 Holdings, Inc., $3.6B | 2026-12-22 |
 | M40 | GRND | internet_platforms | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Grindr Inc., $3.3B | 2026-12-22 |
 | M41 | LIF | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Life360, Inc., $3.3B | 2026-12-22 |
