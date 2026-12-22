@@ -1311,6 +1311,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [O](../industries/real_estate/O/research.md) | real_estate | neutral | $58.23 | 2026-12-21 | $38.01 | **$14.05** | 314.6% above | 2.7% | 3.0% | 5.3% | EV/OE 19.0x | 2026-12-21 |
 |  | [EVCM](../industries/software/EVCM/research.md) | software | neutral | $5.97 | 2026-12-22 | $3.97 | **$1.44** | 315.9% above | 0.3% | — | — | EV/OE 18.8x | 2026-12-22 |
 |  | [MRK](../industries/pharma_biotech/MRK/research.md) | pharma_biotech | neutral | $136.02 | 2026-12-18 | $72.01 | **$32.67** | 316.4% above | -6.4% | 35.1% | 84.8% | EV/OE 25.1x | 2026-12-21 |
+|  | [OUT](../industries/real_estate/OUT/research.md) | real_estate | neutral | $33.99 | 2026-12-22 | $20.92 | **$8.16** | 316.7% above | 1.1% | — | — | EV/OE 19.1x | 2026-12-22 |
 |  | [RPRX](../industries/pharma_biotech/RPRX/research.md) | pharma_biotech | neutral | $66.81 | 2026-12-21 | $34.67 | **$16.01** | 317.3% above | -2.6% | — | 3.2% | EV/OE 27.3x | 2026-12-22 |
 |  | [DEA](../industries/real_estate/DEA/research.md) | real_estate | headwind | $20.71 | 2026-12-22 | $8.25 | **$4.95** | 318.4% above | 1.3% | — | — | EV/OE 16.5x | 2026-12-22 |
 |  | [AM](../industries/energy/AM/research.md) | energy | neutral | $20.98 | 2026-12-19 | $11.85 | **$5.01** | 319.1% above | -1.5% | 17.2% | — | EV/OE 20.2x | 2026-12-22 |
