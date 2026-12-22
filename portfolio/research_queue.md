@@ -704,6 +704,16 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T105 | ~~GRAB~~ | internet_platforms | see industry | Duet | done | SE Asia super app; just profitable |  |
 | T106 | ~~TIMB~~ | telecom_cable | see industry | Duet | done | Brazil #3 mobile; profit rising; high payout |  |
 | T107 | ~~GTLB~~ | software | see industry | Duet | done | DevOps software; losses, stock pay |  |
+| T108 | VSAT | telecom_cable | see industry | Duet | in progress | Viasat (~$8.8B) |  |
+| T109 | KT | telecom_cable | see industry | Duet | to do | KT Corp (~$8.3B) |  |
+| T110 | GLBE | internet_platforms | see industry | Duet | to do | Global-e Online (~$6.4B) |  |
+| T111 | LUMN | telecom_cable | see industry | Duet | to do | Lumen Technologies (~$5.3B) |  |
+| T112 | IREN | software | see industry | Duet | to do | IREN, AI cloud and bitcoin mining (~$5.2B) |  |
+| T113 | BILI | internet_platforms | see industry | Duet | to do | Bilibili (~$5.2B) |  |
+| T114 | NICE | software | see industry | Duet | to do | NICE Ltd (~$5.2B) |  |
+| T115 | WULF | software | see industry | Duet | to do | TeraWulf (~$4.9B) |  |
+| T116 | LBTYA | telecom_cable | see industry | Duet | to do | Liberty Global (~$4.1B) |  |
+| T117 | RGTI | tech_hardware | see industry | Duet | to do | Rigetti Computing (~$4.0B) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
