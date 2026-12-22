@@ -3569,3 +3569,9 @@ Format:
 ## 2026-12-22 — EMR (Emerson Electric) — Watch at $71.73 (Duet)
 - Price $162.60 (Webull close 2026-12-21). FY2026 adjusted EPS $6.59, margin 28.2%, FCF $3.54B; FY2027 guide adjusted EPS ~$7.25, GAAP ~$5.70, FCF $3.8-3.9B (release). 20c borderline (~19c GAAP per share).
 - Owner earnings ~$3.95B unlevered; EV ~$101B = 25.7x; growth 6%/5%, exit 18x, MOS 30%: intrinsic $106.72, buy price $71.73, ~3%/yr. Research: `industries/electrical_equipment/EMR/`.
+
+## 2026-12-22 — BSY (Bentley Systems) — Watch, buy price $18 (Duet)
+- Price: $37.51  Buy price: $18  Intrinsic value: $25
+- Thesis: standard infrastructure engineering software, ~90% recurring, margins rising; public infrastructure tailwind.
+- Biggest risk: ~37x owner earnings; $1.16B convertible debt; family-controlled.
+- Write-up: industries/software/BSY/research.md (Duet mid/small cap tech lane).
