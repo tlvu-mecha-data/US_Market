@@ -6976,3 +6976,7 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — GIL (Gildan): Watch at $6.05
 - Price $34.46 (Dec 21 close), ~2.6%/yr expected. High risk, MOS 40%. Fails retained earnings test (standalone NI $607M 2021 -> $399M 2025).
 - HanesBrands deal: debt $4.29B, shares 153M -> 185M. Unlevered owner earnings ~$700M [Inference]. Duet consumer lane (row 92d).
+## 2026-12-22 — CCC (CCC Intelligent Solutions) — Watch, buy price $2.82 (Duet)
+- Price $7.75 (Webull 2026-12-22). Owner earnings ~$210M; EV ~$5.8B (~27x); $1.32B debt. Expected ~3%/yr.
+- Main risk: slower growth as accident and repair volumes change, with $1.32B of debt.
+- Write-up: industries/software/CCC/.

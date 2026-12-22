@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CCC"
+name: "CCC Intelligent Solutions Holdings Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # software network that links US car insurers, repair shops, parts suppliers and carmakers to handle
+                           # accident claims; deep entrenchment; private-equity owner Advent has been selling down [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). D&A ~$74M/yr is mostly amortization of intangibles from the 2017 Advent buyout and is added back. GAAP operating margin rose to ~18% TTM. Shares 733M (Q4 2025, diluted) -> 593M (Q3 2026) after big buybacks from the owner [Inference]."
+
+market:
+  price: 7.75              # Webull 2026-12-22 (52-week range $4.08-$8.68)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 593.4  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 44.2
+  long_term_debt: 1274.8
+  lease_liabilities: 0
+  cash: 202.9
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 10.2
+
+history:
+  - {year: 2022, revenue: 782.4, net_income: 38.4, dividends: 0, buybacks_net: 0, d_and_a: 72.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 866.4, net_income: -92.5, dividends: 0, buybacks_net: 0, d_and_a: 72.0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 944.8, net_income: 26.1, dividends: 0, buybacks_net: 0, d_and_a: 71.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1057.0, net_income: 0.4, dividends: 0, buybacks_net: 0, d_and_a: 74.0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 210 # UNLEVERED. TTM GAAP operating profit ~$204M (18% of ~$1.14B) + ~$70M acquired amortization = ~$274M
+                                 # x (1 - 23% tax) = ~$211M; capitalized software ~ depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.10               # [Inference] revenue +~10%/yr 2022-2026 with rising margins
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8              # buybacks
+  holding_years: 5
+  exit_ev_oe: 16                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
