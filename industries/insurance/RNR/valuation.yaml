@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: RNR
+name: RenaissanceRe Holdings Ltd.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $34.78 (P/E 9.2). ROE on start-of-year book 2017-25: -5.2%, 4.5%, 13.6%, 11.3%, -1.1%, -17.1%, 42.9%, 19.6%, 26.6% (average ~10.6%). Recent years are a hard (high-price) reinsurance market;
+  normal ROE 12%. Book per share $118 (2016) to $264 (2025), partly from shares issued for Validus (2023).'
+market:
+  price: 320.48
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 48
+history:
+- year: 2016
+  revenue: null
+  net_income: 11.43
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 118.16
+- year: 2017
+  revenue: null
+  net_income: -6.15
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 109.72
+- year: 2018
+  revenue: null
+  net_income: 4.91
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 119.53
+- year: 2019
+  revenue: null
+  net_income: 16.29
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 135.26
+- year: 2020
+  revenue: null
+  net_income: 15.31
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 148.79
+- year: 2021
+  revenue: null
+  net_income: -1.57
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 149.05
+- year: 2022
+  revenue: null
+  net_income: -25.5
+  dividends: 1.48
+  buybacks_net: null
+  equity_end: 121.81
+- year: 2023
+  revenue: null
+  net_income: 52.27
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 179.43
+- year: 2024
+  revenue: null
+  net_income: 35.21
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 210.72
+- year: 2025
+  revenue: null
+  net_income: 56.03
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 264.06
+financial:
+  bvps: 277.97
+  sustainable_roe: 0.12
+  retention: 0.85
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.15
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

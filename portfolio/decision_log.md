@@ -3647,3 +3647,8 @@ Format:
 - Method: unlevered OE ~$3.0B; EV $69.2B; growth 9%/6%, exit 16x, MOS 30%. Webull FY2019-26 + Q1 FY2027 8-K.
 - Review on: Q2 FY2027 results (early Feb 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+
+## 2026-12-22 — RNR (RenaissanceRe) — Watch, buy price $226.49 (Duet)
+- Price $320.48 (Webull close 2026-12-19), TTM EPS $34.78 (9.2x), book $277.97/share (1.15x). Expected ~11.7%/yr.
+- Through-cycle ROE ~10.6% (three loss years since 2017), 20-43% in 2023-25 hard market; normal 12% used. High risk, 35% margin.
+- Main risk: a big catastrophe year and softening reinsurance prices. Write-up: industries/insurance/RNR/.
