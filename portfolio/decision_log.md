@@ -5763,3 +5763,8 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 - Method: unlevered owner earnings ~$580M, EV/OE 16x, growth 5%, exit 16x, MOS 30%.
 - Review on: 2026 results (late Jan/Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — UBSI (United Bankshares) — Watch, buy price $25.80 (Duet)
+- Price $40.96 (Webull close 2026-12-19), TTM EPS $3.69 (11.1x), book $40.14/share (1.02x), 3.7% yield. Expected ~8.5%/yr.
+- Very conservative; ROE ~8% on total book (goodwill); 20c test fails (~14c).
+- Main risk: DC-area commercial real estate and slow growth. Write-up: industries/banks/UBSI/.
