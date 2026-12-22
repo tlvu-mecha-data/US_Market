@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ARKO"
+name: "ARKO Corp."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "~$826M debt plus $100M preferred and large store leases against ~$105M operating profit; interest takes most of it; intrinsic value about $0.32 a share; no price returns 20% a year"
+risk: high                 # thin margins; ~$826M debt plus large store leases; $100M preferred; fuel volumes falling
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance sheet Q3 2026, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 8). One of the largest US convenience-store and fuel operators (GPM Investments; ~1,300 company stores plus fuel supply to dealers) built by buying chains with debt [Reference]. Listed via SPAC in 2020. Revenue swings with fuel prices: $9.4B (2023) to $7.6B (2025). Operating profit $80-167M, interest $58-92M a year, net income to common $10-66M [Fact, Webull]. Debt $826M incl. $195M finance leases; $100M redeemable preferred; minority interest $66M (2026) [Fact, Webull]. Store operating leases are off the debt line (US accounting) and large (other liabilities $1.65B) [Fact, Webull; Inference on contents]."
+
+market:
+  price: 3.26              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 115.8  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 22.7
+  long_term_debt: 608.6
+  lease_liabilities: 194.9
+  cash: 183.8
+  short_term_investments: 8.3
+  operating_cash_needed: 60   # [Inference] cash in store tills and fuel payments
+  minority_interest: 166.2    # $66.2M minority interest + $100M redeemable preferred
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 7417.4, net_income: 53.5, dividends: 5.9, buybacks_net: 0, equity_end: , d_and_a: 97.2, capex: 226.5, sbc: , interest_expense: 51.5, other_adjustments: 0}
+  - {year: 2022, revenue: 9142.8, net_income: 66.0, dividends: 16.6, buybacks_net: 40.0, equity_end: , d_and_a: 101.8, capex: 98.8, sbc: , interest_expense: 57.7, other_adjustments: 13.9}
+  - {year: 2023, revenue: 9412.7, net_income: 28.6, dividends: 20.0, buybacks_net: 43.5, equity_end: , d_and_a: 127.6, capex: 111.2, sbc: , interest_expense: 82.5, other_adjustments: 15.3}
+  - {year: 2024, revenue: 8732.0, net_income: 15.1, dividends: 19.8, buybacks_net: 32.0, equity_end: , d_and_a: 132.4, capex: 113.9, sbc: , interest_expense: 92.1, other_adjustments: 12.0}
+  - {year: 2025, revenue: 7643.5, net_income: 17.0, dividends: 19.4, buybacks_net: 28.0, equity_end: , d_and_a: 134.5, capex: 127.4, sbc: , interest_expense: 87.3, other_adjustments: -13.5}
+
+assumptions:
+  normalized_owner_earnings: 80    # UNLEVERED [Inference]. Operating profit ~$105M before one-offs (TTM ~$97M; 2023-25 $94-118M) x 0.76 after tax
+                                   # = ~$80M; D&A ~$134M (incl. finance-lease amortisation) about equal to capex ~$120-127M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.01                 # [Inference]
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

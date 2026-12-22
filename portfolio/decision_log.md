@@ -8473,3 +8473,9 @@ Hudbay Minerals (Canada; copper and gold mines in Peru, Manitoba, British Columb
 
 ## 2026-12-22 — SEI — Too hard; power rental build-out funded by debt ($71.93); no deep dive
 - Revenue $313M to $622M in 2025 as it rents gas turbines to data centers, but capex $647M vs cash from operations $209M and debt $2.61B; losses in 2020-21 in the old oilfield business; owner earnings negative so far (Duet mid/small lane, US small-float list).
+
+## 2026-12-22 — ARKO: Too hard
+
+- Decision: **Too hard** (debt). Price $3.26 (Dec 21 close); intrinsic ~$0.32.
+- Why: convenience stores and fuel; ~$826M debt plus preferred and leases vs ~$105M operating profit; interest ~$87M.
+- Plain-English doc: pending (Claude Docs daily limit).
