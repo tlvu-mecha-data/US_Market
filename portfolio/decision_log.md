@@ -11620,3 +11620,8 @@ OPLN (OPENLANE, Inc. (formerly KAR Auction Services)). Too hard: online used-car
 
 - Second look: Q3 2026 GAAP loss $1.1B (-$1.78 a share) from unrealized losses on Athene investments as rates rose, vs adjusted net income $2.07 a share; fee related earnings $802M. Athene's balance sheet still decides the result, and the first verdict's test (two clean years) is not met.
 
+
+## 2026-12-22 — C, JEF, IVZ, TPG, BEN — second look, kept Too hard (Duet)
+
+- C: consent orders still open (reported to run past 2026). JEF: ROE mostly 3-8%, not cheap at 0.87x book. IVZ: losses FY2023 and FY2025, shrinking active funds. TPG: no clean earnings record, Up-C book. BEN: Western Asset probe unresolved.
+
