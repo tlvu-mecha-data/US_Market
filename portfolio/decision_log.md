@@ -8454,3 +8454,10 @@ Gerdau (Brazil/US long steel, preferred ADS). Buy price $2.86 vs $4.33 (Dec 21 c
 - Price $40.59 (Webull 2026-12-22). Owner earnings ~$860M; EV ~$7.9B (~9x); profit falling ~7%/yr assumed. Expected ~-5%/yr.
 - Main risk: cord-cutting shrinking cable fees faster than costs can be cut.
 - Write-up: industries/media_entertainment/VSNT/.
+
+
+## 2026-12-22 — DIN: Too hard
+
+- Decision: **Too hard** (debt). Price $37.22 (Dec 21 close).
+- Why: ~$1.22B debt vs ~$125M profit before interest and falling; negative equity; dividend cut; intrinsic value below zero on our numbers. Activist pushing for a sale.
+- Plain-English doc: pending (Claude Docs daily limit).

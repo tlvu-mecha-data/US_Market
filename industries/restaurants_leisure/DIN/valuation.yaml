@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DIN"
+name: "Dine Brands Global, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "~$1.22B debt against ~$125M profit before interest and falling; intrinsic value below zero on our numbers; no price returns 20% a year"
+risk: high                 # ~$1.22B securitised debt, negative equity, Applebee's traffic weak, profit falling since 2022
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters Q3 2025, Q4 2025, Q1 2026, Q3 2026 (Q2 2026 not returned), balance sheet Q3 2026, price, news. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 8). Franchisor of Applebee's, IHOP and Fuzzy's Taco Shop; almost all restaurants are run by franchisees, but it has been taking some back [Reference]. Webull puts interest inside the operating line, so profit before interest = operating profit + interest: ~$188M (2023), ~$168M (2024), ~$144M (2025, before $40M one-offs), ~$30M a quarter in 2026 [Fact, Webull; Inference on the add-back]. Debt $1.22B incl. $28M finance leases; equity -$293M after years of buybacks [Fact, Webull]. Dividend cut from $0.51 to $0.19 a quarter in late 2025 [Fact, Webull DPS]. A new activist is pushing for a sale (Bloomberg via Benzinga, 21 Dec 2026) [Reference]."
+
+market:
+  price: 37.22             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 12.2   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 6.4
+  long_term_debt: 1190.1
+  lease_liabilities: 28.2
+  cash: 91.1
+  short_term_investments: 0
+  operating_cash_needed: 40   # [Inference] part of cash is restricted for the securitisation
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 689.3, net_income: -104.4, dividends: 23.9, buybacks_net: 9.3, equity_end: , d_and_a: 42.8, capex: 10.9, sbc: , interest_expense: 69.2, other_adjustments: 134.7}
+  - {year: 2021, revenue: 896.2, net_income: 95.6, dividends: 0, buybacks_net: -21.1, equity_end: , d_and_a: 39.9, capex: 16.8, sbc: , interest_expense: 65.2, other_adjustments: 7.5}
+  - {year: 2022, revenue: 909.4, net_income: 78.9, dividends: 30.8, buybacks_net: 120.2, equity_end: , d_and_a: 38.0, capex: 35.3, sbc: , interest_expense: 64.6, other_adjustments: 0.5}
+  - {year: 2023, revenue: 831.1, net_income: 94.9, dividends: 31.7, buybacks_net: 22.3, equity_end: , d_and_a: 35.6, capex: 37.2, sbc: , interest_expense: 74.0, other_adjustments: 6.0}
+  - {year: 2024, revenue: 812.3, net_income: 63.0, dividends: 31.3, buybacks_net: 12.1, equity_end: , d_and_a: 39.2, capex: 14.1, sbc: , interest_expense: 79.2, other_adjustments: 6.1}
+  - {year: 2025, revenue: 879.3, net_income: 16.0, dividends: 31.0, buybacks_net: 60.7, equity_end: , d_and_a: 42.9, capex: 35.6, sbc: , interest_expense: 83.7, other_adjustments: 40.4}
+
+assumptions:
+  normalized_owner_earnings: 95    # UNLEVERED [Inference]. Profit before interest and one-offs ~$125M (2026 run-rate ~$30M a quarter; was
+                                   # ~$170-190M in 2022-24) x 0.75 after tax = ~$94M; D&A ~$43M a bit above upkeep capex ~$35M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0                  # [Inference] Applebee's and IHOP sales shrinking
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
