@@ -7623,3 +7623,6 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — MYRG — Watch $105.09 vs $315.02; ~32x owner earnings; ~-4%/yr; 20c ~16c (36c TTM)
 - Biggest risk: record contractor margins may fall; job losses as in 2024
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — ZIP — Too hard (Duet)
+- ZIP: Too hard. Profit came from a one-off gain; revenue halved since 2022.
+- Revisit: Two years of GAAP operating margin above ~10% without one-off gains.
