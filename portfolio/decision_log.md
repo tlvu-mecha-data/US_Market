@@ -11511,3 +11511,6 @@ NDLS (Noodles & Company). Too hard: losses last year and TTM, equity below zero.
 
 ## 2026-12-22 — RRGB — Too hard (Duet, mid/small consumer)
 RRGB (Red Robin Gourmet Burgers, Inc.). Too hard: losses last year and TTM, equity below zero, heavy leases and debt. Not valued. Source: Webull. Details: industries/restaurants_leisure/RRGB/.
+
+## 2026-12-22 — PLBY — Too hard (Duet, mid/small consumer)
+PLBY (Playboy, Inc.). Too hard: loss last year; TTM profit is near zero. Not valued. Source: Webull. Details: industries/apparel_luxury/PLBY/.
