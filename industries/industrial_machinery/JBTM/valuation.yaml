@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions. Price: USD per share. Shares: millions, diluted.
+ticker: "JBTM"
+name: "JBT Marel Corporation"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # big 2025 merger (JBT + Marel, Iceland) still being integrated; food makers' capex cycle; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, 2025-2026 quarterly cash flow and Q3 2026 balance sheet. No company release read this pass; numbers not checked against the 10-K."
+notes: "Lean deep dive 2026-12-22 (Duet large lane, US $5-15B list). Food processing machinery (poultry, meat, fish, fruit, liquid foods) plus aftermarket parts and service; JBT bought Marel in Jan 2025 for cash and shares (shares 32m -> 52m). 2025 net loss -$50M after deal costs and amortization. Trailing four quarters (Q4 2025-Q3 2026): operating cash flow $437M, capex $111M, net income $195M; buybacks $120M in 2026. Sep 2026: debt $1.69B, cash $98M; goodwill and intangibles $5.3B."
+
+market:
+  price: 129.55            # USD per share, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 52.0
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7
+  long_term_debt: 1687
+  lease_liabilities: 0     # TODO: need operating lease liabilities from the 10-K
+  cash: 98
+  short_term_investments: 0
+  operating_cash_needed: 75   # ~2% of sales
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual. 2023 includes a $453M gain from selling AeroTech (other_adjustments removes it). equity_end blank.
+history:
+  - {year: 2019, revenue: 1946, net_income: 129, dividends: 13, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1728, net_income: 109, dividends: 13, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1401, net_income: 119, dividends: 13, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1590, net_income: 137, dividends: 13, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1664, net_income: 583, dividends: 13, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: -453}
+  - {year: 2024, revenue: 1716, net_income: 85, dividends: 13, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3798, net_income: -51, dividends: 21, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 360   # UNLEVERED. [Inference] trailing operating cash flow $437M - capex $111M = $326M, - SBC ~$30M,
+                                   # + after-tax interest ~$65M (~$85M x 0.77) = ~$360M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.07                 # [Inference] merger cost savings, aftermarket growth, food automation
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] industrial machinery with a large aftermarket
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

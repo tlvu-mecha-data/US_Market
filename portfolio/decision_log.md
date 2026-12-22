@@ -8638,3 +8638,8 @@ Kratos Defense (target and attack drones like Valkyrie, hypersonic test vehicles
 - Decision: **Too hard** (late annual reports, controlling parent). Price $7.72 (Dec 21 close). Reference buy price $1.80.
 - Why: 2023 and 2024 annual reports more than a year late; net income only EUR 1.3M in 2025; ~54x owner earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — CWEN — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Clearway Energy (contracted wind, solar and gas plants; Class A and Class C shares; sponsor Clearway Energy Group, owned by GIP and TotalEnergies). Too hard like the Brookfield entities: consolidated profit after tax was negative every year 2020-25 (-$62M to -$231M) except 2022 (+$1.06B from selling the Thermal business); the Class A profit ($25M-$169M) comes from tax-equity partners being allocated the losses ('minority interest' -$87M to -$400M) (Webull). Dividend ($1.77 in 2025) exceeds GAAP earnings and is funded by project cash flow and new capital; growth comes from buying sponsor projects. Price $32.78 (Dec 21 close), ~$6.6B.
+
+## 2026-12-22 — JBTM — Watch, buy price $56.58 (Duet, large industrials/materials/energy/utilities lane)
+JBT Marel (food processing machinery, parts and service; JBT bought Marel in Jan 2025). Buy price $56.58 vs $129.55 (Dec 21 close), expected ~5.1%/yr. ~23x unlevered owner earnings of ~$360m (trailing operating cash flow $437M less capex and SBC, plus after-tax interest). Merger doubled the company (shares 32m to 52m), 2025 loss, goodwill and intangibles $5.3B; standalone JBT profit was flat 2019-24. Lean pass on Webull only. Medium risk, MOS 30%, exit 17x.
