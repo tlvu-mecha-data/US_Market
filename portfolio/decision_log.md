@@ -11567,3 +11567,7 @@ VUZI (Vuzix Corporation). Too hard: losses every year; tiny revenue. Not valued.
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — PRPL — Too hard (Duet, mid/small consumer)
 PRPL (Purple Innovation, Inc.). Too hard: losses last year and TTM, equity below zero. Not valued. Source: Webull. Details: industries/retail/PRPL/.
+## 2026-12-22 — DCBO (Docebo) — Watch, buy price $6.78 (Duet)
+- Price $38.71 (Webull 2026-12-22). Second look: online learning software for companies at ~50.6x owner earnings (was Too hard). Expected ~-12%/yr.
+- Main risk: growth slowing as AI changes corporate training.
+- Write-up: industries/software/DCBO/.
