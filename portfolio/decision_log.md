@@ -4093,3 +4093,7 @@ Format:
 ## 2026-12-22 — ADMA (ADMA Biologics) — Watch, buy price $7.15 (Duet)
 - Price $12.91 (close 2026-12-21). Unlevered owner earnings ~$150m [Inference], EV/OE ~20x. Intrinsic ~$13.10. Expected ~7%/yr. High risk, 35% MOS.
 - No 20-cent test (losses to 2023). Main risk: two products from plasma, profit only since 2024, cash lagging profit.
+
+## 2026-12-22 — SRE (Sempra) — Watch at $38.18 (Duet)
+- Price $78.05 (Webull close 2026-12-21), 1.53x book. 2026 adjusted EPS high end of $4.80-5.30; 2027 $5.10-5.70; 7-9% growth; $64.9B capex 2026-30; 45% of Sempra Infrastructure sold to KKR (Q3 8-K). ROE ~10%; fails 20c.
+- P/B-ROE: BVPS $50.96, ROE 10%, growth 7%/5%, exit 1.5x, MOS 30%: intrinsic $54.54, buy price $38.18, ~7.8%/yr. Research: `industries/utilities/SRE/`.

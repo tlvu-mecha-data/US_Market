@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SRE"
+name: "Sempra"
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # California regulation and wildfire risk (SDG&E, SoCalGas), 80% of Oncor (Texas), LNG/infrastructure stake being sold; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Sempra Q3 2026 results (8-K Ex. 99.1, sec.gov, Nov 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $1.34, adjusted $1.40. 2026 adjusted EPS guide $4.80-5.30 (high end); GAAP $7.41-8.41 incl. SI Partners gain. 2027 adjusted EPS $5.10-5.70 (lower half possible on California outcomes). Long-term EPS growth 7-9%. 2026-2030 capital plan $64.9B (Texas utilities $38.2B, California $23.5B, Infrastructure $3.2B); Oncor 2027-31 plan ~+20%. Selling 45% of Sempra Infrastructure Partners to KKR affiliates (gain $2.0-2.4B, closing ~Nov 2026); Ecogas Mexico sold Aug 2026."
+
+market:
+  price: 78.05
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 655
+
+history:
+  - {year: 2019, revenue: 10817, net_income: 2055, dividends: , buybacks_net: , equity_end: , d_and_a: 1569, capex: }
+  - {year: 2020, revenue: 11370, net_income: 3764, dividends: , buybacks_net: , equity_end: , d_and_a: 1666, capex: }
+  - {year: 2021, revenue: 12857, net_income: 1254, dividends: , buybacks_net: , equity_end: , d_and_a: 1855, capex: }
+  - {year: 2022, revenue: 14439, net_income: 2094, dividends: , buybacks_net: , equity_end: , d_and_a: 2019, capex: }
+  - {year: 2023, revenue: 16720, net_income: 3030, dividends: , buybacks_net: , equity_end: , d_and_a: 2227, capex: }
+  - {year: 2024, revenue: 13185, net_income: 2817, dividends: , buybacks_net: , equity_end: , d_and_a: 2437, capex: }
+  - {year: 2025, revenue: 13702, net_income: 1796, dividends: , buybacks_net: , equity_end: , d_and_a: 2563, capex: }
+
+financial:
+  bvps: 50.96               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.10     # [Inference] 2026 adjusted EPS ~$5.25 on start-2026 BVPS ~$48 = ~11%; GAAP ROE 4-11% 2021-25; California risk
+  retention: 0.49           # [Fact-based] dividend ~$2.66 vs EPS ~$5.25
+  eps_normalized: 5.25      # [Fact] high end of 2026 adjusted guide $4.80-5.30
+  growth_1_5: 0.07          # [Fact] 7-9% target; 2027 guide may land in the lower half
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.5              # [Inference] ~14-15x year-5 EPS; trades 1.53x book, ~14.9x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

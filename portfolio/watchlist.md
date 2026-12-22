@@ -237,6 +237,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CAMT](../industries/semiconductors/CAMT/research.md) | semiconductors | tailwind | $92.46 | 2026-12-18 | $75.55 | **$45.33** | 104.0% above | 4.2% | 25.3% | 35.2% | EV/OE 30.2x | 2026-12-18 |
 |  | [BR](../industries/financial_data_exchanges/BR/research.md) | financial_data_exchanges | tailwind | $190.98 | 2026-12-17 | $138.67 | **$93.62** | 104.0% above | 5.5% | 35.0% | 48.7% | EV/OE 22.9x | 2026-12-17 |
 |  | [MWA](../industries/industrial_machinery/MWA/research.md) | industrial_machinery | tailwind | $22.01 | 2026-12-17 | $17.54 | **$10.78** | 104.2% above | 2.4% | 17.3% | 52.6% | EV/OE 20.8x | 2026-12-18 |
+|  | [SRE](../industries/utilities/SRE/research.md) | utilities | tailwind | $78.05 | 2026-12-21 | $54.54 | **$38.18** | 104.5% above | 7.8% | — | -15.2% | P/B 1.53x | 2026-12-22 |
 |  | [FOXA](../industries/media_entertainment/FOXA/research.md) | media_entertainment | headwind | $71.76 | 2026-12-21 | $69.41 | **$35.09** | 104.5% above | 3.5% | 14.3% | -42.1% | EV/OE 15.2x | 2026-12-21 |
 |  | [MCD](../industries/restaurants_leisure/MCD/research.md) | restaurants_leisure | neutral | $282.60 | 2026-12-18 | $183.96 | **$137.97** | 104.8% above | 7.0% | — | 101.1% | EV/OE 23.7x | 2026-12-21 |
 |  | [BSY](../industries/software/BSY/research.md) | software | tailwind | $37.51 | 2026-12-22 | $24.94 | **$18.25** | 105.5% above | 4.7% | 36.1% | 14.7% | EV/OE 37.0x | 2026-12-22 |
