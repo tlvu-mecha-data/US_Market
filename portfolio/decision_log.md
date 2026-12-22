@@ -5312,3 +5312,5 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 - Revisit if GAAP operating margin passes ~12% for a full year.
 ## 2026-12-22 — INVA (Innoviva) — Watch at $17.37 (Duet mid/small lane)
 - Price $18.12 (close 2026-12-21), about 4% above the buy price. Cash $590m and stakes $527m vs $259m notes leave EV ~3x owner earnings ~$145m, but GSK royalties fall ~9%/yr and stake values swing (Armata). Fails 20c.
+
+Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026 operating EPS ~$7.2 (high end), growth >9%/yr target to 2031 (8% used). Fair P/B 1.37x, intrinsic $83.17, MOS 30%. Expected ~3.7%/yr. 20-cent test fails. Data centers: Oracle 1.4 GW, Google 1 GW.

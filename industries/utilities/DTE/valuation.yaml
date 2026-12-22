@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DTE"
+name: "DTE Energy Company"
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP, EXC, PEG, XEL, ETR, ED (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Michigan electric and gas utility; $44B five-year capex for data centers (Oracle 1.4 GW, Google 1 GW) funded with ~$1B/yr new shares; Michigan regulators
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; DTE Q3 2026 earnings call highlights (Nasdaq, Oct 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 operating EPS $2.30. 2026 operating EPS at the high end of guidance (range not in the source read; ~$7.2 used) [Inference]. Pro forma 2027 baseline $7.59-7.73 (assumes Vantage sale); growth >9% a year to 2031. Capital plan ~$44B over five years (~$39B at DTE Electric). Data-center contracts 2.4 GW (Oracle 1.4 GW, Google 1 GW), 5-6 GW pipeline. Equity ~$1B a year 2027-31. DT Midstream spun off July 2021."
+
+market:
+  price: 133.11
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 208
+
+history:
+  - {year: 2019, revenue: 12168, net_income: 953, dividends: , buybacks_net: , equity_end: , d_and_a: 1169, capex: }
+  - {year: 2020, revenue: 11423, net_income: 1052, dividends: , buybacks_net: , equity_end: , d_and_a: 1292, capex: }
+  - {year: 2021, revenue: 14964, net_income: 794, dividends: , buybacks_net: , equity_end: , d_and_a: 1377, capex: }
+  - {year: 2022, revenue: 19228, net_income: 1080, dividends: , buybacks_net: , equity_end: , d_and_a: 1468, capex: }
+  - {year: 2023, revenue: 12745, net_income: 1394, dividends: , buybacks_net: , equity_end: , d_and_a: 1606, capex: }
+  - {year: 2024, revenue: 12457, net_income: 1401, dividends: , buybacks_net: , equity_end: , d_and_a: 1732, capex: }
+  - {year: 2025, revenue: 15814, net_income: 1475, dividends: , buybacks_net: , equity_end: , d_and_a: 1841, capex: }
+
+financial:
+  bvps: 60.85               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.115    # [Inference] 2026 operating EPS ~$7.2 / start-2026 BVPS ~$59 = 12.2%; GAAP ~11-12% 2023-25; trimmed for new shares
+  retention: 0.35           # [Fact-based] dividend ~$4.66 vs EPS ~$7.2
+  eps_normalized: 7.20      # [Inference] high end of 2026 operating guidance (range not read)
+  growth_1_5: 0.08          # [Fact] company target >9%/yr to 2031 from the 2027 baseline; trimmed for ~$1B/yr equity
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.8              # [Inference] ~16x year-5 EPS; trades ~2.19x book, ~18.5x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

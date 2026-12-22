@@ -401,6 +401,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |
 |  | [META](../industries/internet_platforms/META/research.md) | internet_platforms | tailwind | $703.80 | 2026-12-17 | $481.29 | **$308.10** | 128.4% above | 0.8% | 30.8% | 52.7% | EV/OE 30.4x | 2026-12-18 |
 |  | [BYD](../industries/restaurants_leisure/BYD/research.md) | restaurants_leisure | neutral | $77.02 | 2026-12-21 | $84.00 | **$33.70** | 128.5% above | 7.0% | — | — | EV/OE 12.4x | 2026-12-21 |
+|  | [DTE](../industries/utilities/DTE/research.md) | utilities | tailwind | $133.11 | 2026-12-21 | $83.17 | **$58.22** | 128.6% above | 3.7% | — | 7.4% | P/B 2.19x | 2026-12-22 |
 |  | [Q](../industries/semiconductors/Q/research.md) | semiconductors | tailwind | $114.50 | 2026-12-21 | $79.04 | **$50.04** | 128.8% above | 3.6% | 6.4% | — | EV/OE 32.3x | 2026-12-22 |
 |  | [EXPE](../industries/internet_platforms/EXPE/research.md) | internet_platforms | tailwind | $233.66 | 2026-12-17 | $205.86 | **$102.04** | 129.0% above | 3.5% | 43.3% | — | EV/OE 19.5x | 2026-12-18 |
 |  | [RACE](../industries/autos/RACE/research.md) | autos | headwind | $404.47 | 2026-12-21 | $235.33 | **$176.50** | 129.2% above | 3.3% | 46.4% | 50.5% | EV/OE 37.1x | 2026-12-21 |
