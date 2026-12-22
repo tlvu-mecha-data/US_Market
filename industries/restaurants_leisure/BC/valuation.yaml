@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BC"
+name: "Brunswick Corporation"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # recreational boats and engines (Mercury Marine outboards, Sea Ray, Boston Whaler, Bayliner) plus marine
+                           # electronics (Navico) and parts; deeply cyclical with interest rates and consumer wealth; debt ~$2.0B
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (3 Oct 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. 2025 net loss -$137M from $349M of unusual charges (goodwill write-down, mostly Navico electronics [Inference]). Webull 'normalised' EPS $1.96 (2025), $4.36 (2024), $7.45 (2023), $9.44 (2022 peak). TTM to Q3 2026 net income $211M; recovery under way (Q2-Q3 2026 $171M)."
+
+market:
+  price: 69.51             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 65.1   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 195
+  long_term_debt: 1806
+  lease_liabilities: 0
+  cash: 258
+  short_term_investments: 11
+  operating_cash_needed: 150   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 4121, net_income: 265, dividends: 68, buybacks_net: 75, equity_end: 1583, d_and_a: 150, capex: 193, sbc: , interest_expense: 34, other_adjustments: 74}
+  - {year: 2019, revenue: 4108, net_income: -131, dividends: 73, buybacks_net: 400, equity_end: 1301, d_and_a: 139, capex: 233, sbc: , interest_expense: 67, other_adjustments: 314}
+  - {year: 2020, revenue: 4348, net_income: 373, dividends: 78, buybacks_net: 118, equity_end: 1510, d_and_a: 153, capex: 182, sbc: , interest_expense: 62, other_adjustments: 5}
+  - {year: 2021, revenue: 5846, net_income: 593, dividends: 99, buybacks_net: 120, equity_end: 1914, d_and_a: 178, capex: 267, sbc: , interest_expense: 62, other_adjustments: 9}
+  - {year: 2022, revenue: 6812, net_income: 677, dividends: 109, buybacks_net: 450, equity_end: 2042, d_and_a: 231, capex: 388, sbc: , interest_expense: 88, other_adjustments: 25}
+  - {year: 2023, revenue: 6401, net_income: 420, dividends: 112, buybacks_net: 275, equity_end: 2087, d_and_a: 273, capex: 289, sbc: , interest_expense: 114, other_adjustments: 55}
+  - {year: 2024, revenue: 5237, net_income: 130, dividends: 112, buybacks_net: 200, equity_end: 1892, d_and_a: 289, capex: 167, sbc: , interest_expense: 105, other_adjustments: 134}
+  - {year: 2025, revenue: 5363, net_income: -137, dividends: 113, buybacks_net: 80, equity_end: 1626, d_and_a: 293, capex: 166, sbc: , interest_expense: 98, other_adjustments: 349}
+
+assumptions:
+  normalized_owner_earnings: 390   # UNLEVERED. Mid-cycle net income ~$320M (adjusted ~$290M in 2024, ~$500M in 2023, ~$130M in 2025 trough;
+                                   # 2018-19 ~$250-300M) + after-tax interest (~$90M pre-tax, ~$69M after). D&A (~$290M, incl. ~$70M
+                                   # amortisation of acquired intangibles) is above capex (~$165M), so no extra upkeep deduction.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                 # [Inference] recovery from the 2024-25 boating downturn
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # dividend $1.76/yr + buybacks; debt paydown
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

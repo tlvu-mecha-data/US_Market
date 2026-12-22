@@ -5014,3 +5014,14 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — SHC (Sotera Health) — Watch at $3.08 (Duet mid/small lane)
 - Price $17.09 (close 2026-12-21); about −1%/yr on our numbers. Strong sterilization niche, 33% operating margin, but $2.24B debt and ethylene oxide lawsuits. EV ~23x owner earnings ~$300m. Fails 20c.
+
+
+## 2026-12-22 — BC (Brunswick) — Watch at $18.18 (Duet)
+
+- Decision: Watch. Buy price $18.18 (20%-a-year price with a 12x exit; intrinsic $56.68 less 40% is $34.01). Price $69.51 (2026-12-21),
+  ~3.8x; ~2%/yr expected.
+- Why: Mercury franchise, 2026 recovery; but deep boating cycle (net income $677M in 2022 -> -$137M in 2025 after $349M write-downs),
+  debt ~$2.0B, retained test fails.
+- Method: EV/owner earnings ~$390M mid-cycle unlevered; EV $6.4B = 16.4x; growth 4%/3%/2%, exit 12x, MOS 40%.
+- Review on: Q4 2026 results (Jan 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
