@@ -9022,3 +9022,9 @@ KWR (Quaker Houghton, metalworking fluids). Buy $44.77 vs $142.90 (Dec 21 close)
 
 ## 2026-12-22 — MRTN — Watch, buy price $7.48 (Duet)
 - Price $11.77 (Dec 19 close), ~7%/yr if profit returns to mid-cycle. No debt; profit down from $110M (2022) to $17M (2025). Details: `industries/transportation/MRTN/`.
+
+## 2026-12-22 — ODD: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $12.12 (Dec 21 close). Reference buy price $5.44.
+- Why: profit collapsed in 2026 as sales fell; depends on paid online ads; borrowed $538M.
+- Plain-English doc: pending (Claude Docs daily limit).

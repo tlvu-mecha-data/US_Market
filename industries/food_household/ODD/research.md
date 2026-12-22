@@ -1,112 +1,27 @@
-# ODD — ODDITY Tech Ltd.
+# ODDITY Tech (ODD): research
 
-| | |
-|---|---|
-| Industry | food_household |
-| Exchange | TODO (NYSE / Nasdaq) |
-| Updated | 2026-12-22 |
-| Status | Researching  <!-- Watch / Hold / Too hard / Rejected --> |
-| Intrinsic value (USD/share) | TODO |
-| Buy price (USD/share) | TODO |
-| Risk / margin of safety | TODO (low 25% / medium 30% / high 40%) |
-| ROE on start-of-year equity (5y avg) | TODO |
-| $ earned per $1 retained (5y) | TODO (hurdle $0.20) |
+Updated: 2026-12-22 · Analyst: Duet (staples group) · Outcome: **Too hard** (unpredictable; price $12.12)
 
-> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+## 1. The business
+- [Reference] Israel-based online beauty and wellness company that sells its own brands direct to shoppers: Il Makiage (makeup), SpoiledChild (wellness), METHODIQ (skin care). Uses data and online advertising to find customers.
+- [Inference] Sales depend on paid ads on social media; when ad costs rise or a brand cools, profit can disappear fast.
 
-## 0. Thesis summary (write last, ≤ 10 lines)
-
-- How it makes money:
-- Why it is a great business (vs peers):
-- Management:
-- Biggest risk:
-- Valuation and buy price:
-
-## 1. How the business makes money
-
-### 1.1 Products, customers, channels
-### 1.2 Revenue and operating profit by segment (5–10 years)
-
-| Segment | 20XX | 20XX | 20XX | Operating margin | Source |
-|---|---|---|---|---|---|
-
-### 1.3 Revenue drivers (volume × price) and cost structure
-### 1.4 Capital needs: working capital, maintenance vs growth capex
-
-## 2. Industry and competitive position
-
-### 2.1 Industry structure, size, growth, regulation; tailwind or headwind
-### 2.2 Peers (from `../_industry.md`)
-
-| Metric (5y avg) | ODD | Peer 1 | Peer 2 | Peer 3 |
-|---|---|---|---|---|
-| Gross margin | | | | |
-| Operating margin | | | | |
-| ROIC | | | | |
-| ROE (start-of-year equity) | | | | |
-| $ per $1 retained | | | | |
-| Net debt / EBITDA | | | | |
-| CFO / net income | | | | |
-| SBC / revenue | | | | |
-| Industry KPI | | | | |
-
-### 2.3 Moat and the numbers that prove it
-### 2.4 (Cyclicals) Cost position, results in bad years
-
-## 3. Management and capital allocation
-
-### 3.1 Ownership, board, insiders' stake (proxy statement)
-### 3.2 Honesty: guidance vs results
-
-| Year | Guidance | Actual | Hit? | Company's explanation |
-|---|---|---|---|---|
-
-### 3.3 Capital allocation, 10 years (where the cash went)
-
-| Period | Operating cash flow | Capex | Acquisitions | Dividends | Buybacks (net of issuance) | SBC | Change in debt |
-|---|---|---|---|---|---|---|---|
-
-### 3.4 Pay, SBC, related parties, insider trades
-
-## 4. Financials and owner earnings
-
-### 4.1 10-year summary (USD millions)
-
-| Year | Revenue | Net income | CFO | D&A | Capex | SBC | Owner earnings | Equity (end) | ROE (start equity) | Diluted shares (m) | OE/share |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-
-### 4.2 Earnings quality, one-offs, GAAP vs adjusted
-### 4.3 Balance sheet, debt, ability to survive bad years
-
-## 5. Invert: what makes this investment fail?
-
-1.
-2.
-3.
-4.
-5.
-
-### Red flags checked (`methodology/04_red_flags.md`)
-
-- [ ] No serious (★) red flag found
-- Notes:
-
-## 6. Valuation
-
-- Normalised owner earnings: ... USD m (method: ...)
-- EV now: ... → EV/OE ...x (history: low ... / median ... / high ...; industry: ...)
-- Assumptions: growth ...%, reinvestment ROIC ...%, exit EV/OE ...x, discount rate ...%
-- Intrinsic value: ... USD/share; margin of safety ...% → ... USD/share
-- Highest price for 20% a year: ... USD/share
-- **Buy price: ... USD/share** (details: `valuation.md`)
-
-## 7. Decision and what would change it
-
-- Decision:
-- What to watch each quarter:
-- What would prove the thesis wrong (sell / reject):
-
-## Sources read
-
-| Document | Year | Link / file | Notes |
+## 2. Numbers (USD millions)
+| Year | Revenue | Operating profit | Net income |
 |---|---|---|---|
+| 2021 | 223 | 20 | 14 |
+| 2022 | 325 | 28 | 22 |
+| 2023 | 509 | 74 | 59 |
+| 2024 | 647 | 116 | 101 |
+| 2025 | 810 | 119 | 111 |
+| Last 4 quarters to Sep 2026 | 676 | -15 | 9 |
+
+[Fact] Source: Webull. 2026 quarterly sales: $198M, $181M, $145M.
+- [Fact] Debt $538M, cash and short-term investments $198M, long-term investments $362M, equity $258M (30 Sep 2026). Diluted shares fell from 61M to 48M in 2026. [Inference] It borrowed to buy back stock.
+
+## 3. Valuation (reference only)
+- If it settles at a ~7% operating margin, owner earnings would be ~$40M [Inference]; EV / owner earnings ~15x.
+- Intrinsic ~$11.21; buy price $5.44; at $12.12, about 1% a year.
+
+## 4. Verdict
+**Too hard.** A fast grower whose profit vanished in 2026, with no clear view of where margins settle. Revisit after four quarters of steady sales and operating margin above 10%. TODO: need the 2025 annual report and 2026 quarterly reports for the cause of the decline and the debt terms.
