@@ -4994,3 +4994,10 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 - Price $31.96 (Webull 2026-12-22). Owner earnings ~$165M unlevered after stock pay [Inference]; EV ~$2.8B = ~17x. Growth −2%/0%, exit 9x, MOS 40% (high risk): intrinsic $18, about −7%/yr expected. Webull P/E ~7 is flattered by a $359M one-off gain in Q1 2026.
 - Main risk: customers moving to Snowflake, Databricks and cloud providers.
 - Write-up: `industries/software/TDC/`.
+## 2026-12-22 — R (Ryder System) — Watch at $96.85 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $96.85 (intrinsic $148.99 less 35%). Price $270.63 (2026-12-19); ~0.7%/yr expected.
+- Why: truck leasing, logistics and dedicated trucking; EPS up, big buybacks; but $7.2B debt on a $10.8B fleet, used-truck price
+  swings (losses 2019-20), 3.5x book.
+- Method: P/B-ROE: book $77.90, ROE 15%, EPS $12.00, growth 5%/4%, exit 2.0x book, MOS 35%. Webull FY2019-25.
+- Review on: Q4 2026 results (Feb 2027).

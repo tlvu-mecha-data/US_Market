@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Valued on book value and ROE (type financial), like a lessor: the business is a $10.8B truck fleet funded with $7.2B of debt, so
+# EV / owner earnings is dominated by fleet spending. 2022 profit included large gains on used-truck sales.
+ticker: R
+name: Ryder System, Inc.
+industry: transportation
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Truck leasing and rental (Fleet Management), outsourced warehousing and
+  logistics (Supply Chain) and dedicated trucks with drivers [Reference]. Losses in 2019-20 from lower used-truck values [Fact].
+  Shares cut from ~53M (2021) to ~38M through buybacks [Fact]. Q3 2026 debt 7,205, cash 198.
+market:
+  price: 270.63
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 39
+balance_sheet:
+  short_term_debt: 1668
+  long_term_debt: 5537
+  lease_liabilities: 0
+  cash: 198
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 8420, net_income: -123, dividends: 119, buybacks_net: 29, equity_end: 2200, d_and_a: 2143, capex: 1147, sbc: 0}
+- {year: 2021, revenue: 9663, net_income: 517, dividends: 122, buybacks_net: 26, equity_end: 2780, d_and_a: 1786, capex: 1941, sbc: 0}
+- {year: 2022, revenue: 12011, net_income: 862, dividends: 123, buybacks_net: 543, equity_end: 2970, d_and_a: 1713, capex: 2631, sbc: 0}
+- {year: 2023, revenue: 11783, net_income: 406, dividends: 128, buybacks_net: 335, equity_end: 3110, d_and_a: 1712, capex: 3234, sbc: 0}
+- {year: 2024, revenue: 12636, net_income: 486, dividends: 135, buybacks_net: 311, equity_end: 3100, d_and_a: 1694, capex: 2683, sbc: 0}
+- {year: 2025, revenue: 12665, net_income: 496, dividends: 145, buybacks_net: 531, equity_end: 3070, d_and_a: 1703, capex: 2135, sbc: 0}
+financial:
+  bvps: 77.90               # [Fact] equity $2,977m at Sep 30, 2026 / 38.2m shares
+  sustainable_roe: 0.15     # [Inference] ROE 13.5-16% in 2023-25 (30% in 2022 with used-truck gains; losses 2019-20)
+  retention: 0.72           # [Fact] dividend $3.44 vs normal EPS ~$12
+  eps_normalized: 12.0      # [Inference] EPS $8.73 (2023), $10.99 (2024), $11.87 (2025), TTM $13.08
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.0              # [Inference] ~13x year-5 EPS at 15% ROE; trades at 3.5x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # high: used-truck prices and freight cycle, $7.2B debt
