@@ -7778,3 +7778,7 @@ Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $19.92 (40% MOS on intrinsic $33.20; 20%/yr price $21.35). Price $24.54 (Dec 21 close), ~14%/yr expected if margins recover to ~5%.
 - Why: debt-free with $127M cash; strong fishing-electronics brands; but losses before one-offs for three years and Q4 FY2026 sales -23%.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — DSGX (Descartes) — Watch, buy price $44.21 (Duet)
+- Price $88.86 (Webull 2026-12-22). Owner earnings ~$242M; EV ~$7.4B (~30x); no debt. Expected ~3.5%/yr.
+- Main risk: paying too much for purchases, or growth slowing with world trade.
+- Write-up: industries/software/DSGX/.
