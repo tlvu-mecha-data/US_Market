@@ -432,7 +432,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91g | ~~JD~~ | internet_platforms | see industry | Duet | done | Watch $25.71 (price $26.25) | 2026-12-22 |
 | 91h | ~~SN~~ | building_construction | see industry | Duet | done | Watch $58.10 (price $253.36) | 2026-12-22 |
 | 91i | ~~CPNG~~ | internet_platforms | see industry | Duet | done | Too hard (thin, unpredictable profit; data leak fallout) | 2026-12-22 |
-| 91j | ~~TCOM~~ | internet_platforms | see industry | Duet | done | Watch $38.89 (interest fix; was $42.19) (price $42.29, at buy) | 2026-12-22 |
+| 91j | ~~TCOM~~ | internet_platforms | see industry | Duet | done | Watch $38.89 (interest fix; was $42.19) (price $42.29, ~9% above buy) | 2026-12-22 |
 | 91k | ~~RIVN~~ | autos | see industry | Duet | done | Too hard (never profitable) | 2026-12-22 |
 | 91l | ~~HTHT~~ | restaurants_leisure | see industry | Duet | done | Watch $32.43 (price $52.57) | 2026-12-22 |
 | 91m | ~~LI~~ | autos | see industry | Duet | done | Too hard (EV price war, losses) | 2026-12-22 |
@@ -445,11 +445,11 @@ below are free for whichever worker runs out first (rule 5).
 | 91t | ~~ARMK~~ | restaurants_leisure | see industry | Duet | done | Watch $8.41 (price $60.52) | 2026-12-22 |
 | 91u | ~~MGA~~ | autos | see industry | Duet | done | Watch $23.05 (price $60.42) | 2026-12-22 |
 | 92a | ~~VFS~~ | autos | see industry | Duet | done | Too hard (sells below cost, negative equity) | 2026-12-22 |
-| 92b | ~~EDU~~ | business_services | see industry | Duet | done | Watch $40.99 (interest fix; was $45.43) (price $45.15, just below buy; checked vs 6-K) | 2026-12-22 |
+| 92b | ~~EDU~~ | business_services | see industry | Duet | done | Watch $40.99 (interest fix; was $45.43) (price $45.15, ~10% above buy; checked vs 6-K) | 2026-12-22 |
 | 92c | ~~NIO~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 92d | ~~GIL~~ | apparel_luxury | see industry | Duet | done | Watch $6.05 (price $34.46) | 2026-12-22 |
 | 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $11.55 (interest fix; was $12.45) (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
-| 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, below buy; checked vs 6-K) | 2026-12-22 |
+| 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, ~4% above buy; checked vs 6-K) | 2026-12-22 |
 | 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $28.95 (interest fix; was $29.70) (price $38.02) | 2026-12-22 |
 | 92h | ~~BIRK~~ | apparel_luxury | see industry | Duet | done | Watch $18.49 (price $26.92) | 2026-12-22 |
 | 92i | ~~MNSO~~ | retail | see industry | Duet | done | Watch $8.71 (price $9.76) | 2026-12-22 |
