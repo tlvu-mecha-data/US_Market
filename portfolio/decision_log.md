@@ -5047,3 +5047,10 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 ## 2026-12-22 — ZBRA — Watch, buy price $112.56
 - Biggest risk: Customer spending cycles; near-term debt
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — DG (Dollar General) — Watch at $67.22 (Duet)
+- Decision: Watch. Buy price $67.22 vs $138.99 (Dec 21 close); ~4.9% a year; intrinsic ~$129.
+- Why: turnaround working (Q3 EPS +16%), but EPS ~$7.70 vs ~$10.60 in 2021-23; price assumes more recovery; ROE ~28%; 20c n/a (pays out nearly all).
+- Method: unlevered owner earnings ~$1.65B, EV/OE 20.6x, growth 8%/5%, exit 15x, MOS 30%.
+- Review on: Q4 results (Mar 2027).
+- Plain-English doc: TODO (Doc limit).

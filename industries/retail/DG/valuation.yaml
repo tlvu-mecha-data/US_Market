@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DG"
+name: "Dollar General Corporation"
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~20,600 small-town stores; margins fell from ~9% to ~5% (theft, wages, store neglect) and are recovering; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end late Jan/early Feb) and Q3 2026 balance sheet (30 Oct 2026); Dollar General Q3 2026 8-K exhibit 99 (Dec 3, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Webull 'FY2026' = year to 30 Jan 2026 (company fiscal 2025): sales $42.7B, net income $1.51B, EPS $6.85. Q3 fiscal 2026: sales +4.5%, same-store +3.1% (traffic +1.4%), operating profit +11.9%, EPS $1.49 (+16%) [Reference]. Fiscal 2026 guide: EPS $7.90-8.00 incl ~$0.25 tariff refund, capex ~$1.5B, buybacks up to $700M [Reference]. Fiscal 2027 plan: ~450 new US stores, ~4,250 remodels [Reference]. Operating margin ~5.2% now vs ~10.5% in fiscal 2020. Debt $4.6B, cash $1.5B. Operating leases (~$11B) left out of EV, as for other retailers."
+
+market:
+  price: 138.99
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 220
+
+balance_sheet:
+  period: "Q3 fiscal 2026 (30 Oct 2026)"
+  short_term_debt: 13
+  long_term_debt: 4555
+  lease_liabilities: 0
+  cash: 1493
+  short_term_investments: 0
+  operating_cash_needed: 400
+  minority_interest: 0
+  non_operating_assets: 0
+
+# year = calendar year the fiscal year ends in; equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 25625, net_income: 1589, dividends: 307, buybacks_net: 1007, equity_end: 6530, d_and_a: 454, capex: 734, sbc: , interest_expense: 98, other_adjustments: 0}
+  - {year: 2020, revenue: 27754, net_income: 1713, dividends: 328, buybacks_net: 1200, equity_end: 6730, d_and_a: 505, capex: 785, sbc: , interest_expense: 100, other_adjustments: 0}
+  - {year: 2021, revenue: 33747, net_income: 2655, dividends: 356, buybacks_net: 2466, equity_end: 6640, d_and_a: 574, capex: 1028, sbc: , interest_expense: 128, other_adjustments: 0}
+  - {year: 2022, revenue: 34220, net_income: 2399, dividends: 392, buybacks_net: 2550, equity_end: 6260, d_and_a: 641, capex: 1070, sbc: , interest_expense: 160, other_adjustments: 0}
+  - {year: 2023, revenue: 37845, net_income: 2416, dividends: 494, buybacks_net: 2748, equity_end: 5540, d_and_a: 725, capex: 1561, sbc: , interest_expense: 195, other_adjustments: 0}
+  - {year: 2024, revenue: 38692, net_income: 1661, dividends: 518, buybacks_net: 0, equity_end: 6750, d_and_a: 849, capex: 1700, sbc: , interest_expense: 352, other_adjustments: 0}
+  - {year: 2025, revenue: 40612, net_income: 1125, dividends: 519, buybacks_net: 0, equity_end: 7400, d_and_a: 972, capex: 1310, sbc: , interest_expense: 337, other_adjustments: 0}
+  - {year: 2026, revenue: 42724, net_income: 1512, dividends: 520, buybacks_net: 0, equity_end: 8500, d_and_a: 1046, capex: 1241, sbc: , interest_expense: 290, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1650   # UNLEVERED [Inference]. Fiscal 2026 EPS ~$7.70 ex tariff refund x 220m = ~$1.69B; + after-tax interest ~$0.14B;
+                                    # less ~$0.2B because much of the ~$1.5B capex (remodels) is upkeep above depreciation.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.245
+  growth_1_5: 0.08                  # [Inference] ~2% store growth, comps +2-3%, margin recovery
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # dividend ~$2.36/share + buybacks restarted
+  holding_years: 5
+  exit_ev_oe: 15                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
