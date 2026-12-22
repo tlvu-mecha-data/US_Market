@@ -2809,3 +2809,15 @@ Format:
   MOS 40%. Webull FY2019-25 + Q3 2026 8-K.
 - Review on: FY2026 results (early 2027), new-campus returns; buy below ~$10-13.
 - Plain-English doc: https://claude.ai/artifact/RX2uL59AA2AEthZahEK5vp
+
+## 2026-12-22 — TNET (TriNet) — Watch at $26.92 (Duet)
+
+- Decision: Watch. Buy price $26.92 (20%-a-year price with a 13x exit; intrinsic $47.44 less 40% is $28.46). Price $60.57
+  (2026-12-21); ~4.5%/yr expected.
+- Why: PEO for small and mid-size firms; strong free cash flow (9M 2026 $243M) and buybacks (shares 71M -> ~46M since 2019), but
+  worksite employees -11% and revenue -5% in 2026, profit swings with health-claims costs (net income $375M 2023 -> $155M 2025), $1.1B
+  debt-funded buyback in 2023 left equity ~$0.1B and debt $896M; 20c fails (EPS $2.99 -> $3.16).
+- Method: EV/owner earnings ~$220M unlevered; EV $3.50B = 15.9x; growth 2% then 3%, 95% paid out, exit 13x, MOS 40%. Webull FY2019-25
+  + Q3 2026 8-K.
+- Review on: Q4 2026 results (Feb 2027); buy below ~$27.
+- Plain-English doc: https://claude.ai/artifact/W8MhoJpnn4X4e6JJmrEL1f

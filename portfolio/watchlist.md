@@ -203,6 +203,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FTDR](../industries/business_services/FTDR/research.md) | business_services | neutral | $88.46 | 2026-12-21 | $65.17 | **$39.50** | 124.0% above | 3.0% | 1027.3% | 52.0% | EV/OE 20.7x | 2026-12-21 |
 |  | [BROS](../industries/restaurants_leisure/BROS/research.md) | restaurants_leisure | neutral | $32.51 | 2026-12-17 | $26.30 | **$14.51** | 124.0% above | 3.9% | 9.3% | — | EV/OE 41.6x | 2026-12-18 |
 |  | [DIS](../industries/media_entertainment/DIS/research.md) | media_entertainment | headwind | $130.73 | 2026-12-21 | $109.44 | **$58.18** | 124.7% above | 4.5% | 6.5% | 49.0% | EV/OE 21.5x | 2026-12-21 |
+|  | [TNET](../industries/business_services/TNET/research.md) | business_services | neutral | $60.57 | 2026-12-21 | $47.44 | **$26.92** | 125.0% above | 4.5% | 118.2% | — | EV/OE 15.9x | 2026-12-22 |
 |  | [VRTX](../industries/pharma_biotech/VRTX/research.md) | pharma_biotech | neutral | $524.96 | 2026-12-18 | $333.26 | **$233.28** | 125.0% above | 1.6% | 21.4% | 14.7% | EV/OE 33.4x | 2026-12-21 |
 |  | [TMUS](../industries/telecom_cable/TMUS/research.md) | telecom_cable | headwind | $168.55 | 2026-12-21 | $148.56 | **$74.89** | 125.0% above | 7.6% | 11.1% | — | EV/OE 16.1x | 2026-12-21 |
 |  | [DRI](../industries/restaurants_leisure/DRI/research.md) | restaurants_leisure | neutral | $245.37 | 2026-12-18 | $174.23 | **$108.93** | 125.3% above | 3.8% | 44.8% | — | EV/OE 23.4x | 2026-12-21 |

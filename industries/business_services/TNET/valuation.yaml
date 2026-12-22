@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TNET"
+name: "TriNet Group, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # PEO: profit swings with health-insurance claims costs (insurance cost ratio 86-90%+); worksite employees -11% in 2026 after price rises; debt $896M; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Q3 2026 results and FY2026 guidance from TriNet's 8-K ex. 99.1 (Oct 29, 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $1,175M (-5%), professional services $157M (-7%), insurance $1,005M, insurance cost ratio 89%, WSEs 295,494 (-11%), net income $31M, EPS $0.65 (adj. $0.94), adj. EBITDA $89M (7.6%). 9M 2026: revenue $3,579M (-5%), net income $173M, EPS $3.70, ICR 86% (vs 90%), FCF $243M, SBC $50M, buybacks $94M, dividends $40M. FY2026 guide: revenue $4.75-4.90B, GAAP EPS $2.85-3.35 (expects high end), adj. EPS $4.50-5.10, ICR 88.5-89.5%. Cash $328M + ST investments $50M (corporate), debt $896M, equity $133M (30 Sep 2026)."
+
+market:
+  price: 60.57             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 46.8   # 45.8M outstanding (Webull Q3 2026) plus ~1.0M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 896
+  lease_liabilities: 0     # office leases left out: rent is inside owner earnings
+  cash: 328
+  short_term_investments: 50
+  operating_cash_needed: 150   # corporate cash buffer for payroll timing [Inference]; restricted client funds ($1.28B) excluded entirely
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3856, net_income: 212, dividends: 0, buybacks_net: 129, equity_end: 475, d_and_a: 46, capex: 45, sbc: , interest_expense: 19, other_adjustments: 0}
+  - {year: 2020, revenue: 4034, net_income: 272, dividends: 0, buybacks_net: 168, equity_end: 607, d_and_a: 47, capex: 36, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2021, revenue: 4540, net_income: 338, dividends: 0, buybacks_net: 83, equity_end: 881, d_and_a: 47, capex: 40, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2022, revenue: 4907, net_income: 355, dividends: 0, buybacks_net: 512, equity_end: 775, d_and_a: 64, capex: 56, sbc: , interest_expense: 18, other_adjustments: 0}
+  - {year: 2023, revenue: 4994, net_income: 375, dividends: 0, buybacks_net: 1107, equity_end: 78, d_and_a: 72, capex: 75, sbc: , interest_expense: 25, other_adjustments: 0}
+  - {year: 2024, revenue: 5053, net_income: 173, dividends: 37, buybacks_net: 171, equity_end: 69, d_and_a: 75, capex: 78, sbc: , interest_expense: 59, other_adjustments: 0}
+  - {year: 2025, revenue: 5010, net_income: 155, dividends: 52, buybacks_net: 172, equity_end: 54, d_and_a: 66, capex: 69, sbc: 65, interest_expense: 52, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 220   # UNLEVERED, after stock pay. 2026E net income ~$157M (EPS ~$3.35) with capex ~ D&A, plus after-tax interest ~$42M
+                                   # = ~$200M; mid-cycle insurance margins (2020-23 net income $272-375M were helped by low claims) argue for a bit
+                                   # more, shrinking worksite employees for less. Use $220M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.02                 # [Inference] WSEs -11% in 2026 after repricing; small-business hiring weak
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact-based] dividends + buybacks > 100% of profit 2022-25; $1.1B tender in 2023 with debt
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] PEO, capital-light but insurance-exposed
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
