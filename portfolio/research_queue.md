@@ -1218,8 +1218,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-108 | ~~AZN~~ | pharma_biotech | neutral | Duet | done | Watch: buy $69.53 vs $173.85 | 2026-12-22 |
 | HCS-109 | ~~NVO~~ | pharma_biotech | neutral | Duet | done | Watch: buy $16.71 vs $38.14; profit falling | 2026-12-22 |
 | HCS-110 | ~~BUD~~ | beverages | headwind | Duet | done | Watch: buy $15.46 vs $75.06; $64bn net debt | 2026-12-22 |
-| HCS-111 | UL | food_household | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Unilever (ADR) | 2026-12-22 |
-| HCS-112 | SNY | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Sanofi (ADR) | 2026-12-22 |
+| HCS-111 | ~~UL~~ | food_household | neutral | Duet | done | Watch: buy $21.09 vs $64.23; fails 20c | 2026-12-22 |
+| HCS-112 | SNY | pharma_biotech | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: Sanofi (ADR) | 2026-12-22 |
 | HCS-113 | BTI | food_household | headwind | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: British American Tobacco (ADR) | 2026-12-22 |
 | HCS-114 | GSK | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: GSK (ADR) | 2026-12-22 |
 | HCS-115 | TAK | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Takeda (ADR) | 2026-12-22 |
