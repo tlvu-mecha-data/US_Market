@@ -5516,3 +5516,9 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
 - Price $18.91 (Webull 2026-12-22), down ~40% on 2026-12-09 after weak guidance. Owners' owner earnings ~$85M; EV ~$0.69B (~8x); no debt. Expected ~11%/yr.
 - Main risk: chip/display downturn while capex stays high; partners own ~30% of profit.
 - Write-up: industries/semiconductors/PLAB/.
+## 2026-12-22 — SOLV (Solventum) — Watch at $26.07 (Duet)
+- Decision: Watch. Buy price $26.07 vs $87.78 (Dec 21 close); ~2.4% a year; intrinsic ~$81.
+- Why: 3M spin-off with flat sales (~$8.2B for five years), $5.3B debt, 2026 FCF only $0.2-0.3B; fails 20c (2c, short record).
+- Method: unlevered owner earnings ~$1.25B, EV/OE 16.2x, growth 4%, exit 13x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

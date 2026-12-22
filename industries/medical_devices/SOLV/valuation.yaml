@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SOLV"
+name: "Solventum Corporation"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # 3M health care spin-off (Apr 2024); steady wound care, sterilization and dental products; heavy separation costs and weak cash flow so far; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Q3 2026 balance sheet; Solventum Q3 2026 8-K exhibit 99.1 (Nov 5, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Spun off from 3M Apr 1, 2024 with ~$8B of debt; sold Purification & Filtration (2025, ~$4.1B) and repaid ~$3.1B [Reference/Inference from cash flow]. Revenue ~$8.1-8.3B for five years (flat). 2025 net income $1.56B includes the P&F sale gain. Q3 2026: sales -7% (organic -2.8%, ERP order timing), adjusted EPS $1.45 [Reference]. 2026 guide: organic +2.5-3.0%, adjusted EPS $7.20-7.30, free cash flow only $200-300M because of ~$0.6B a year of 3M separation costs and restructuring [Reference]. Bought Acera Surgical (Dec 2025). Plans to separate Health Information Systems [Reference]. Debt $5.3B, cash $0.45B. Equity left blank (carve-out years before 2024)."
+
+market:
+  price: 87.78
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 172
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 507
+  long_term_debt: 4561
+  lease_liabilities: 206
+  cash: 451
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+# 2021-2023 are 3M carve-out figures (no interest, no own buybacks); equity left blank.
+history:
+  - {year: 2021, revenue: 8171, net_income: 1460, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 597, capex: 277, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 8130, net_income: 1343, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 578, capex: 251, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 8197, net_income: 1346, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 561, capex: 290, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 8254, net_income: 479, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 555, capex: 380, sbc: , interest_expense: 287, other_adjustments: 0}
+  - {year: 2025, revenue: 8325, net_income: 1556, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 489, capex: 379, sbc: , interest_expense: 442, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1250   # UNLEVERED [Inference]. 2026 adjusted EPS ~$7.25 x 172m = ~$1.25B; less ~$0.1B restructuring that recurs and a little
+                                    # deal amortization; + after-tax interest ~$0.24B; trimmed for weak cash conversion (FCF $0.2-0.3B in 2026,
+                                    # expected to rise as separation costs end).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.04                  # [Inference] organic ~3%, cost savings
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40                # no dividend; debt paydown and buybacks
+  holding_years: 5
+  exit_ev_oe: 13                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
