@@ -4070,3 +4070,7 @@ Format:
   bought back, little net debt; 20c passes (56c). Lighting volumes flat, growth leans on controls and deals.
 - Method: EV/owner earnings ~$600M; EV $9.8B = 16.3x; growth 6%, exit 15x, MOS 30%. Webull FY2020-26.
 - Review on: Q1 FY2027 results (early Jan 2027).
+
+## 2026-12-22 — WDC — Watch, buy price $63.36
+- Biggest risk: Storage cycle turns from a record peak
+- Write-up: see the company folder (Duet tech lane).

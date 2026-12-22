@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "WDC"
+name: "Western Digital Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late June/early July; continuing operations after the Feb 2025 Sandisk spin-off), Q1 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "FY2026: net income 9,424 includes ~5,341 of non-cash gains (mostly on the retained Sandisk stake); operating cash 3,929, capex 418, buybacks 2,528, dividends 184. TTM EPS 25.74 includes gains. Q1 FY2027: cash 1,314, debt 789, equity 9,348, 374m shares."
+
+market:
+  price: 366.45
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 378
+
+balance_sheet:
+  period: "Q1 FY2027 (2 Oct 2026)"
+  short_term_debt: 789
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1314
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 6318, net_income: -798, dividends: 0, buybacks_net: -75, equity_end: 10630, d_and_a: 568, capex: 487, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 9521, net_income: 1889, dividends: 44, buybacks_net: 72, equity_end: 5590, d_and_a: 451, capex: 412, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 12918, net_income: 9424, dividends: 184, buybacks_net: 2528, equity_end: 8840, d_and_a: 375, capex: 418, sbc: , interest_expense: , other_adjustments: -5341}
+
+assumptions:
+  normalized_owner_earnings: 2300
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
