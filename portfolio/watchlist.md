@@ -235,6 +235,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SKY](../industries/homebuilders/SKY/research.md) | homebuilders | neutral | $92.28 | 2026-12-21 | $77.66 | **$53.73** | 71.8% above | 4.4% | 26.1% | 11.3% | EV/OE 20.9x | 2026-12-22 |
 |  | [FITB](../industries/banks/FITB/research.md) | banks | neutral | $46.69 | 2026-12-22 | $54.18 | **$27.18** | 71.8% above | 6.3% | 12.3% | 17.1% | P/B 2.12x | 2026-12-22 |
 |  | [BURL](../industries/retail/BURL/research.md) | retail | neutral | $221.60 | 2026-12-21 | $237.79 | **$128.92** | 71.9% above | 8.8% | 51.2% | — | EV/OE 21.0x | 2026-12-22 |
+|  | [CM](../industries/banks/CM/research.md) | banks | neutral | $103.68 | 2026-12-22 | $84.93 | **$60.07** | 72.6% above | 6.6% | 12.9% | 10.6% | P/B 1.93x | 2026-12-22 |
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
 |  | [YOU](../industries/software/YOU/research.md) | software | neutral | $57.14 | 2026-12-22 | $47.96 | **$32.80** | 74.2% above | 5.6% | — | — | EV/OE 29.3x | 2026-12-22 |
@@ -276,6 +277,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HD](../industries/retail/HD/research.md) | retail | neutral | $330.11 | 2026-12-17 | $261.03 | **$179.20** | 84.2% above | 7.5% | 642.3% | -25.6% | EV/OE 22.7x | 2026-12-18 |
 |  | [TPB](../industries/food_household/TPB/research.md) | food_household | neutral | $55.27 | 2026-12-21 | $61.13 | **$30.00** | 84.2% above | 6.6% | — | 12.8% | EV/OE 18.2x | 2026-12-22 |
 |  | [OLLI](../industries/retail/OLLI/research.md) | retail | positive | $98.18 | 2026-12-21 | $95.75 | **$53.20** | 84.5% above | 4.5% | 12.1% | -0.3% | EV/OE 23.0x | 2026-12-22 |
+|  | [BNS](../industries/banks/BNS/research.md) | banks | neutral | $79.03 | 2026-12-22 | $61.09 | **$42.76** | 84.8% above | 5.8% | 10.6% | 1.4% | P/B 1.54x | 2026-12-22 |
 |  | [LHX](../industries/aerospace_defense/LHX/research.md) | aerospace_defense | tailwind | $272.31 | 2026-12-21 | $240.64 | **$147.28** | 84.9% above | 7.7% | — | 7.2% | EV/OE 19.1x | 2026-12-22 |
 |  | [EVR](../industries/asset_managers_brokers/EVR/research.md) | asset_managers_brokers | neutral | $279.52 | 2026-12-19 | $215.62 | **$150.93** | 85.2% above | 6.3% | 31.8% | 15.2% | P/B 5.46x | 2026-12-22 |
 |  | [AIT](../industries/business_services/AIT/research.md) | business_services | neutral | $290.85 | 2026-12-18 | $237.00 | **$156.94** | 85.3% above | 5.4% | 26.0% | 27.8% | EV/OE 24.4x | 2026-12-21 |
@@ -912,6 +914,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [O](../industries/real_estate/O/research.md) | real_estate | neutral | $58.23 | 2026-12-21 | $38.01 | **$14.05** | 314.6% above | 2.7% | 3.0% | 5.3% | EV/OE 19.0x | 2026-12-21 |
 |  | [MRK](../industries/pharma_biotech/MRK/research.md) | pharma_biotech | neutral | $136.02 | 2026-12-18 | $72.01 | **$32.67** | 316.4% above | -6.4% | 35.1% | 84.8% | EV/OE 25.1x | 2026-12-21 |
 |  | [RPRX](../industries/pharma_biotech/RPRX/research.md) | pharma_biotech | neutral | $66.81 | 2026-12-21 | $34.67 | **$16.01** | 317.3% above | -2.6% | — | 3.2% | EV/OE 27.3x | 2026-12-22 |
+|  | [CCSI](../industries/software/CCSI/research.md) | software | headwind | $35.59 | 2026-12-22 | $29.67 | **$8.49** | 319.3% above | 3.4% | — | -7.0% | EV/OE 10.4x | 2026-12-22 |
 |  | [MOH](../industries/healthcare_services/MOH/research.md) | healthcare_services | headwind | $220.09 | 2026-12-21 | $230.95 | **$52.38** | 320.2% above | -0.2% | 27.3% | -9.0% | EV/OE 16.5x | 2026-12-22 |
 |  | [PRGS](../industries/software/PRGS/research.md) | software | neutral | $30.14 | 2026-12-22 | $33.52 | **$7.13** | 322.7% above | 6.4% | — | -2.8% | EV/OE 12.0x | 2026-12-22 |
 |  | [DOW](../industries/materials/DOW/research.md) | materials | headwind | $26.11 | 2026-12-21 | $29.55 | **$6.17** | 322.9% above | 5.9% | — | -28.0% | EV/OE 12.4x | 2026-12-22 |
