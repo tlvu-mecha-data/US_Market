@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (EUR at ~1.17 USD per EUR [Inference; TODO exact rate]). Price: USD per share. Shares: millions, diluted.
+
+ticker: "STLA"
+name: "Stellantis N.V."
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "cyclical with a weakening balance sheet, which our rules exclude: net loss EUR22.4B in 2025 (EUR10.4B of charges, EV reset) and losses again in Q3 2026; industrial free cash flow -EUR4B in Q3 2026; total debt up from EUR45.9B (end 2025) to EUR56.0B (Sep 2026); Moody's outlook cut to negative on 7 Dec 2026 and S&P at BBB- negative [Reference]; plant idling in North America and weak European pricing. Normal earnings cannot be estimated while the turnaround is unproven."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 (EUR), quarterly Q1 and Q3 2026, balance sheet 30 Sep 2026; Dec 2026 context [Reference: 24/7 Wall St, 9 Dec 2026]. No annual report read in this lean pass. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue EUR149.4B (2021), 179.6B (2022), 189.5B (2023), 156.9B (2024), 153.5B (2025). Net income EUR14.2B, 16.8B, 18.6B, 5.5B, -22.4B. 2026: Q1 net EUR0.39B, Q3 net -EUR0.47B (Q2 not fetched). Cash EUR29.7B, debt EUR56.0B (incl. finance arm), equity EUR61.3B (30 Sep 2026). Shares ~2,902M. Market value ~$9B: 0.13x book. No reference value: cash is being burnt."
+
+market:
+  price: 3.09              # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 2902
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), EUR converted at ~1.17"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 174820, net_income: 16614, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 210123, net_income: 19655, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 221766, net_income: 21757, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 183547, net_income: 6403, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 179604, net_income: -26171, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 0     # no reference: industrial cash flow negative
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 6
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

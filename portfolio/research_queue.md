@@ -427,7 +427,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91m | ~~LI~~ | autos | see industry | Duet | done | Too hard (EV price war, losses) | 2026-12-22 |
 | 91n | ~~FLUT~~ | restaurants_leisure | see industry | Duet | done | Too hard (leverage, regulation) | 2026-12-22 |
 | 91o | ~~ONON~~ | apparel_luxury | see industry | Duet | done | Watch $25.90 (price $28.50) | 2026-12-22 |
-| 91p | STLA | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; Stellantis, ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
+| 91p | ~~STLA~~ | autos | see industry | Duet | done | Too hard (cash burn, rising debt) | 2026-12-22 |
 | 91q | DKNG | restaurants_leisure | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; DraftKings, ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | 91r | XPEV | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; XPeng ADR, ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | IM-01 | ~~BA~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard (reference 20%/yr price $50.13 vs $161.18 12-21, ~1%/yr). Losses 2019-2024 and 9M 2026; 2025 profit only from ~$9.7B asset-sale gain; debt $45.9B vs cash $20.7B; output set by FAA, 777X 2027. Research in industries/aerospace_defense/BA | 2026-12-22 |

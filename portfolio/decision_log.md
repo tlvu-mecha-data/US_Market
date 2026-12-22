@@ -6581,3 +6581,7 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
   write-downs; ~28x owner earnings.
 - Method: EV/owner earnings ~$225M; EV ~$6.25B; growth 8%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — STLA (Stellantis): Too hard
+- 2025 net loss EUR22.4B; Q3 2026 industrial FCF -EUR4B; debt EUR45.9B -> 56.0B; Moody's outlook negative, S&P BBB- negative. Cyclical without a strong balance sheet.
+- Price $3.09 (~0.13x book); no reference value. Duet consumer discretionary lane (row 91p).
