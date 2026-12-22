@@ -1406,8 +1406,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-80 | ~~XPEL~~ | autos | neutral | Duet | done | Watch: buy $25.59 vs $35.43; ~12.3%/yr, high ROE, 17.5c | 2026-12-22 |
 | CDS-81 | ~~BLMN~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
 | CDS-82 | ~~SWBI~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $5.06 | 2026-12-22 |
-| CDS-83 | RGR | restaurants_leisure | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Sturm, Ruger (firearms) | 2026-12-22 |
-| CDS-84 | MOV | apparel_luxury | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Movado (watches) | 2026-12-22 |
+| CDS-83 | ~~RGR~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $22.23 | 2026-12-22 |
+| CDS-84 | MOV | apparel_luxury | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Movado (watches) | 2026-12-22 |
 | CDS-85 | PZZA | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Papa John's | 2026-12-22 |
 | CDS-86 | CSV | business_services | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Carriage Services (funeral homes) | 2026-12-22 |
 | CDS-87 | MCFT | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: MasterCraft (ski boats) | 2026-12-22 |

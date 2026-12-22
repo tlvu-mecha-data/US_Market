@@ -7411,3 +7411,9 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — WULF — Too hard (ref buy $3.63)
 - Biggest risk: dilution, technology, debt
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — RGR: Watch at $22.23
+
+- Decision: **Watch**, buy price $22.23 (20%/yr price; intrinsic $34.69, 35% MOS $22.55). Price $51.53 (Dec 21 close), below 0%/yr expected.
+- Why: debt-free firearms maker that pays out most profit; margins shrinking since 2021; owner earnings ~$38M over the cycle vs EV ~$760M (~20x).
+- Plain-English doc: pending (Claude Docs daily limit).

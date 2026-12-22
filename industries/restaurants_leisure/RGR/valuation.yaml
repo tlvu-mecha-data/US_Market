@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RGR"
+name: "Sturm, Ruger & Company, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # firearms demand cycle and gun-law risk, but no debt and ~$100M cash and investments [Inference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026, price snapshot and news. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Cyclical: operating profit $119M/$203M/$103M in the 2020-22 boom vs $32-52M in normal years and -$12M in 2025 (charges). Dividend policy pays ~40% of profit (Webull dps swings with profit). No debt in any year. 2025-26 one-off costs ~$9M in the first three quarters of 2026 (Webull unusual). Buybacks $34M (2024), $26M (2025)."
+
+market:
+  price: 51.53             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 16.3   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 24
+  short_term_investments: 77
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 411, net_income: 32, dividends: 14, buybacks_net: 2, equity_end: 285, d_and_a: 29, capex: 20, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 569, net_income: 90, dividends: 114, buybacks_net: 0, equity_end: 265, d_and_a: 28, capex: 53, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 731, net_income: 156, dividends: 59, buybacks_net: 0, equity_end: 364, d_and_a: 26, capex: 29, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 596, net_income: 88, dividends: 43, buybacks_net: 0, equity_end: 317, d_and_a: 26, capex: 28, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 544, net_income: 48, dividends: 111, buybacks_net: 12, equity_end: 332, d_and_a: 22, capex: 16, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 536, net_income: 31, dividends: 12, buybacks_net: 34, equity_end: 320, d_and_a: 22, capex: 21, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 546, net_income: -4, dividends: 10, buybacks_net: 26, equity_end: 284, d_and_a: 23, capex: 31, sbc: , interest_expense: 0, other_adjustments: 21}
+
+assumptions:
+  normalized_owner_earnings: 38    # UNLEVERED, over the cycle [Inference]. Normal-year operating profit ~$40M (2019, 2023-24)
+                                   # plus some credit for demand surges (2020-22 averaged ~$140M) = ~$50M; x 0.77 after tax = ~38,
+                                   # + D&A ~$23M - capex ~$23M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
