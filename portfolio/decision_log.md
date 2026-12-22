@@ -11727,3 +11727,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — LSCC — second look, stays Too hard (Duet)
 
 - Lattice Semiconductor: TTM GAAP earnings $0.32 a share vs price $187.38 (P/E ~590, ~33x sales); Q3 2026 EPS $0.02. Profits too thin to value; the price prices in a long AI-driven boom. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — ZETA — second look, stays Too hard (Duet)
+
+- Zeta Global: TTM GAAP earnings $0.15 a share vs price $38.05 (P/E ~255); latest quarter a loss (-$0.14). Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.

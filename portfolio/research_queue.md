@@ -1343,7 +1343,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M88 | ~~LSCC~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value, business changing shape Second look 2026-12-22: Lattice Semiconductor: TTM GAAP earnings $0.32 a share vs price $187.38 (P/E ~590, ~33x sales); Q3 2026 EPS $0.02. Profits too thin to value; the price prices in a long AI-driven boom. Stays Too hard. | 2026-12-22 |
 | M89 | ~~IONQ~~ | tech_hardware | see industry | Duet | done | Too hard: unpredictable cash flow | 2026-12-22 |
 | M90 | ~~SITM~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: SiTime bought a large timing business in 2026: revenue jumped from ~$113M a quarter to $299M in Q3, with $21M of deal charges. Q3 operating profit $8M (~$30M before charges, ~$120M a year). Market value ~$14.8B, over 100x that. Too soon to judge the combined business. Stays Too hard. | 2026-12-22 |
-| M91 | ~~ZETA~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M91 | ~~ZETA~~ | software | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Zeta Global: TTM GAAP earnings $0.15 a share vs price $38.05 (P/E ~255); latest quarter a loss (-$0.14). Profits too thin to value. Stays Too hard. | 2026-12-22 |
 | M92 | ~~VIAV~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M93 | ~~NXST~~ | media_entertainment | see industry | Duet | done | Watch, buy $53.57 vs $207.91 (~1.5%/yr) | 2026-12-22 |
 | M94 | ~~ALGM~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
