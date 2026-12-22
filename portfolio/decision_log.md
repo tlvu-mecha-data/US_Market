@@ -5786,3 +5786,5 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
   2020; retained test fails.
 - Method: mid-cycle EV/owner earnings ~$500M; EV ~$7.3B = ~14.6x; growth 3%, exit 10x, MOS 40%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — SENEA (Seneca Foods) — Watch at $9.53 (Duet mid/small lane)
+- Price $35.94 (close 2026-12-21); about −5%/yr on average profit (P/E ~10 on peak FY2026). Operating income swings $21m-$181m; EV ~19x average owner earnings ~$75m. Fails 20c.
