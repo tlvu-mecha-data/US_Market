@@ -256,6 +256,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ROP](../industries/software/ROP/research.md) | software | tailwind | $450.68 | 2026-12-21 | $369.13 | **$230.43** | 95.6% above | 7.0% | 8.5% | 6.6% | EV/OE 23.5x | 2026-12-22 |
 |  | [LII](../industries/building_construction/LII/research.md) | building_construction | tailwind | $343.69 | 2026-12-17 | $266.34 | **$175.28** | 96.1% above | 5.6% | 416.9% | 45.7% | EV/OE 20.7x | 2026-12-18 |
 |  | [CMG](../industries/restaurants_leisure/CMG/research.md) | restaurants_leisure | neutral | $35.73 | 2026-12-18 | $25.91 | **$18.13** | 97.0% above | 8.0% | 43.1% | 68.4% | EV/OE 31.1x | 2026-12-21 |
+|  | [IR](../industries/industrial_machinery/IR/research.md) | industrial_machinery | tailwind | $85.04 | 2026-12-21 | $67.86 | **$43.08** | 97.4% above | 5.6% | — | — | EV/OE 24.4x | 2026-12-22 |
 |  | [ALSN](../industries/autos/ALSN/research.md) | autos | headwind | $121.36 | 2026-12-21 | $151.84 | **$61.38** | 97.7% above | 8.1% | 62.9% | 40.4% | EV/OE 12.9x | 2026-12-21 |
 |  | [ZWS](../industries/industrial_machinery/ZWS/research.md) | industrial_machinery | tailwind | $45.16 | 2026-12-19 | $33.07 | **$22.82** | 97.9% above | 3.8% | 9.7% | — | EV/OE 23.7x | 2026-12-22 |
 |  | [WSO](../industries/building_construction/WSO/research.md) | building_construction | tailwind | $276.32 | 2026-12-17 | $198.42 | **$139.42** | 98.2% above | 3.1% | 27.1% | 31.4% | EV/OE 24.4x | 2026-12-18 |

@@ -5168,3 +5168,5 @@ Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner ear
 ## 2026-12-22 — SWKS — Too hard, reference buy price $25.44
 - Biggest risk: Apple share losses; merger integration and debt
 - Write-up: see the company folder (Duet tech lane).
+
+Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlevered (2026 adjusted EPS $3.58-3.70 less stock pay + after-tax interest); EV ~$37.3B = 24.4x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~5.6%/yr. 20-cent test fails. Risks: serial deals, goodwill $8.6B, modest organic growth.

@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "IR"
+name: "Ingersoll Rand Inc."
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # compressors, pumps, vacuum and blowers; serial acquirer: goodwill + intangibles $12.6B of $18.6B assets; ILC Dover loss in 2025 (insurance recovering it); MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Ingersoll Rand Q3 2026 results (8-K Ex. 99.1, Oct 29, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $2.07B (+6%, organic ~+4%), orders $2.35B (+18% organic), adjusted EBITDA $584M (28.3%; $552M ex tariff refunds), GAAP EPS $1.73 (incl. $380M ILC Dover recovery gain), adjusted $1.07; FCF $623M. 2026 guide: revenue +5.5-7%, adjusted EBITDA $2.13-2.19B, adjusted EPS $3.58-3.70 (adds back deal amortization and stock pay). Buybacks $689M in nine months; new $2B authorization. Net leverage 1.6x. 2020: Gardner Denver merged with Ingersoll-Rand Industrial (shares ~doubled)."
+
+market:
+  price: 85.04
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 395
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 700
+  long_term_debt: 4036
+  lease_liabilities: 0
+  cash: 1343
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 65
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2018, net_income: 159, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3973, net_income: -33, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5152, net_income: 563, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5916, net_income: 605, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6876, net_income: 779, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7235, net_income: 839, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7651, net_income: 581, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1530  # [Inference] unlevered. 2026 adjusted EPS ~$3.64 x 395M = $1.44B, less ~$0.08B after-tax stock pay
+                                   # (company adds it back) + ~$0.17B after-tax interest. FCF runs ~95-100% of adjusted profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.23
+  growth_1_5: 0.08                 # [Inference] organic +low-mid single digits, bolt-on deals, buybacks; orders +18% in Q3
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
