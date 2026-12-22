@@ -1,0 +1,63 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Enbridge reports in CAD; converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17, same rate as CNI).
+ticker: "ENB"
+name: "Enbridge Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~98% regulated or cost-of-service/take-or-pay cash flow [Reference]; very high debt (C$114B, 5.1x
+                           # debt/EBITDA); growth funded by debt and new shares; Line 5 legal fight in Michigan; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Enbridge Q3 2026 results (6 Nov 2026, via BOE Report); Webull close 2026-12-21. FX 1.4449 CAD/USD. Foreign filer (10-K filer in US GAAP, CAD); SEC EDGAR companyfacts not used."
+notes: "Q3 2026 adjusted EBITDA C$4.43B, DCF C$2.69B; 9M DCF C$9.49B. 2026 guide: EBITDA C$20.2-20.8B, DCF/share C$5.70-6.10. Debt/EBITDA 5.1x (above 4.5-5.0x target). Secured backlog ~C$38B; C$10-11B/yr growth capex; ~5%/yr growth outlook. C$3.0B equity sold Sept 2026 (44.7M shares) for Tallgrass/Salt Creek deals. Dividend C$0.97/qtr (C$3.88/yr) > adjusted EPS (~C$2.85)."
+
+market:
+  price: 48.26
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 2229
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CAD converted at 1.4449"
+  short_term_debt: 6187
+  long_term_debt: 72907
+  lease_liabilities: 4719          # preferred shares (C$6.8B), treated as debt-like
+  cash: 3390
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 2861
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 34652, net_income: 3948, dividends: , buybacks_net: , equity_end: , d_and_a: 2347, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 27052, net_income: 2327, dividends: 4803, buybacks_net: , equity_end: , d_and_a: 2569, capex: 3890, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 32577, net_income: 4283, dividends: 4937, buybacks_net: , equity_end: , d_and_a: 2666, capex: 5601, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 36895, net_income: 2078, dividends: 5056, buybacks_net: , equity_end: , d_and_a: 2988, capex: 3337, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 30209, net_income: 4285, dividends: 5279, buybacks_net: , equity_end: , d_and_a: 3193, capex: 3375, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 37008, net_income: 3766, dividends: 5718, buybacks_net: , equity_end: , d_and_a: 3576, capex: 4796, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 45120, net_income: 5184, dividends: 5979, buybacks_net: , equity_end: , d_and_a: 3918, capex: 6343, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 8000  # [Inference] unlevered, whole company (same method as OKE): 2026 adjusted earnings ~C$6.3B to
+                                   # common + ~C$0.4B preferred + ~C$0.3B minorities + after-tax interest ~C$3.7B (C$4.9B paid x 0.75)
+                                   # ≈ C$10.7B ≈ US$7.4B. DCF (C$13B) is higher because maintenance capex (~C$1B) is far below
+                                   # D&A (C$5.7B); we do not count all of that gap as free. Cross-check: EBIT ~C$14.8B x 0.8 tax ≈
+                                   # C$11.8B ≈ US$8.2B. Use US$8.0B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Inference] company outlook ~5%/yr EBITDA and DCF/share; needs C$10-11B/yr growth capex
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override: 0          # rule gives -$0.41: with ~US$79B of net debt and preferreds, no share price returns 20%/yr on
+                                   # mid-cycle owner earnings. Shown as $0 (not buyable on our rules); intrinsic ~$23.5

@@ -7466,3 +7466,5 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — NICE — Watch $62.44 vs $89.54 (IV $100.94, ~10%/yr); passes 20c
 - Biggest risk: AI seat loss, competition
 - Write-up: see the company folder (Duet tech lane).
+
+Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 21 close). Unlevered owner earnings ~US$8.0B. EV US$192B incl. preferreds, 24.0x. Exit 15x, MOS 30%. Intrinsic $23.54. Expected ~0%/yr. Debt/EBITDA 5.1x; dividend exceeds EPS; 20-cent test n/a.
