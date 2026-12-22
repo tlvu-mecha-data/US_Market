@@ -9290,3 +9290,9 @@ Talos Energy (offshore Gulf of Mexico oil and gas, Zama discovery stake in Mexic
 - Price $13.06 (Webull 2026-12-22). Hotel REIT, ~15x owner earnings with little growth. Expected ~1%/yr.
 - Main risk: a travel slowdown while wages rise.
 - Write-up: industries/real_estate/CLDT/.
+
+## 2026-12-22 — DDL: Too hard
+
+- Decision: **Too hard** (business being sold). Price $1.86 per ADS (Dec 21 close). Not valued.
+- Why: selling its China business to Meituan for up to $717M; what's left is cash whose payout to shareholders is unclear.
+- Plain-English doc: pending (Claude Docs daily limit).
