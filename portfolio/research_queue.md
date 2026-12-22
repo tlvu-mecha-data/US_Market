@@ -1388,6 +1388,52 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M251 | ~~SSTK~~ | it_services | see industry | Duet | done | Too hard: loss-making; business changing shape | 2026-12-22 |
 | M252 | ~~RFIL~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M-note7 | — | — | — | Duet | note | Added 2026-12-22 18:35 UTC (coordinator: profitable US tech/comm under $5B still missing). Checked every remaining US name in data/company_industries.csv: the only ones still profitable on Webull TTM are under ~$0.1B (NTWK, WFCF, WETH and smaller), so this list gives quick verdicts to the larger names that turned loss-making. DOCS ($5.4B) left to the health care lane; IRDM not on Webull. | 2026-12-22 |
+| M253 | NMRK | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; NEWMARK GROUP, INC., $1.90B | 2026-12-22 |
+| M254 | GTY | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; GETTY REALTY CORP /MD/, $1.90B | 2026-12-22 |
+| M255 | RLJ | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; RLJ Lodging Trust, $1.79B | 2026-12-22 |
+| M256 | EFC | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Ellington Financial Inc., $1.51B | 2026-12-22 |
+| M257 | CBL | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CBL & ASSOCIATES PROPERTIES INC, $1.49B | 2026-12-22 |
+| M258 | UMH | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; UMH PROPERTIES, INC., $1.24B | 2026-12-22 |
+| M259 | ALX | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; ALEXANDERS INC, $1.24B | 2026-12-22 |
+| M260 | IIPR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; INNOVATIVE INDUSTRIAL PROPERTIES INC, $1.23B | 2026-12-22 |
+| M261 | AAT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; American Assets Trust, Inc., $1.18B | 2026-12-22 |
+| M262 | LADR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Ladder Capital Corp, $1.16B | 2026-12-22 |
+| M263 | CSR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CENTERSPACE, $0.98B | 2026-12-22 |
+| M264 | DEA | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Easterly Government Properties, Inc., $0.98B | 2026-12-22 |
+| M265 | IRS | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; IRSA INVESTMENTS & REPRESENTATIONS INC, $0.97B | 2026-12-22 |
+| M266 | ORC | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Orchid Island Capital, Inc., $0.97B | 2026-12-22 |
+| M267 | MMI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Marcus & Millichap, Inc., $0.83B | 2026-12-22 |
+| M268 | PSTL | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Postal Realty Trust, Inc., $0.76B | 2026-12-22 |
+| M269 | CTO | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CTO Realty Growth, Inc., $0.73B | 2026-12-22 |
+| M270 | PMT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; PennyMac Mortgage Investment Trust, $0.72B | 2026-12-22 |
+| M271 | BFS | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; SAUL CENTERS, INC., $0.68B | 2026-12-22 |
+| M272 | CLDT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Chatham Lodging Trust, $0.61B | 2026-12-22 |
+| M273 | SAFE | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Safehold Inc., $0.60B | 2026-12-22 |
+| M274 | FPH | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Five Point Holdings, LLC, $0.60B | 2026-12-22 |
+| M275 | CRESY | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; CRESUD INC, $0.59B | 2026-12-22 |
+| M276 | UHT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; UNIVERSAL HEALTH REALTY INCOME TRUST, $0.52B | 2026-12-22 |
+| M277 | TRTX | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; TPG RE Finance Trust, Inc., $0.51B | 2026-12-22 |
+| M278 | XRN | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Chiron Real Estate Inc., $0.50B | 2026-12-22 |
+| M279 | OLP | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; ONE LIBERTY PROPERTIES INC, $0.45B | 2026-12-22 |
+| M280 | CHCT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Community Healthcare Trust Inc, $0.45B | 2026-12-22 |
+| M281 | GOOD | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; GLADSTONE COMMERCIAL CORP, $0.42B | 2026-12-22 |
+| M282 | TRC | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; TEJON RANCH CO, $0.42B | 2026-12-22 |
+| M283 | FPI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Farmland Partners Inc., $0.41B | 2026-12-22 |
+| M284 | BRSP | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; BrightSpire Capital, Inc., $0.40B | 2026-12-22 |
+| M285 | TCI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; TRANSCONTINENTAL REALTY INVESTORS INC, $0.39B | 2026-12-22 |
+| M286 | ARL | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; AMERICAN REALTY INVESTORS INC, $0.32B | 2026-12-22 |
+| M287 | PINE | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Alpine Income Property Trust, Inc., $0.30B | 2026-12-22 |
+| M288 | ALCO | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; ALICO, INC., $0.26B | 2026-12-22 |
+| M289 | REFI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Chicago Atlantic Real Estate Finance, Inc., $0.23B | 2026-12-22 |
+| M290 | ACRE | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Ares Commercial Real Estate Corp, $0.21B | 2026-12-22 |
+| M291 | AIV | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; APARTMENT INVESTMENT & MANAGEMENT CO, $0.18B | 2026-12-22 |
+| M292 | SEVN | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Seven Hills Realty Trust, $0.16B | 2026-12-22 |
+| M293 | CHCI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Comstock Holding Companies, Inc., $0.15B | 2026-12-22 |
+| M294 | SUNS | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Sunrise Realty Trust, Inc., $0.15B | 2026-12-22 |
+| M295 | DOUG | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Douglas Elliman Inc., $0.13B | 2026-12-22 |
+| M296 | AXR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; AMREP CORP., $0.10B | 2026-12-22 |
+| M297 | NLOP | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Net Lease Office Properties, $0.10B | 2026-12-22 |
+| M-note8 | — | — | — | Duet | note | Added 2026-12-22 19:05 UTC (coordinator: tech is finished, switch to US-listed REITs and real estate under $2B with no verdict, profitable first, biggest first). The financials & REITs mid/small lane (FM rows) had no open rows on any of these names when added. Left out: VMET (mineral royalties, not real estate), loss-makers (later list). Mortgage REITs kept in size order. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |
