@@ -7656,3 +7656,6 @@ Watch, buy price $45.93 vs $79.74 (Dec 21 close, per ADR). P/B-ROE: BVPS $52.49,
 - Price $6.28 (Webull 2026-12-22). Owner earnings ~$35M; EV ~$0.25B (~7x); price ~5% above buy. Expected ~17.6%/yr.
 - Main risk: growth stalling as Amazon and others sell streaming ads to small businesses.
 - Write-up: industries/media_entertainment/MNTN/.
+## 2026-12-22 — BSM — Watch $5.43 vs $13.02; ~12.5x owner earnings incl. preferred; ~2%/yr; pays out all
+- Biggest risk: gas prices and drilling on its land; depleting reserves
+- Write-up: see the company folder (Duet mid/small cap lane).

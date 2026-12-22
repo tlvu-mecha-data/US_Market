@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/unit; units millions diluted.
+# OE basis: [Inference] mineral and royalty owner, no drilling capex. Operating profit 308 (2025), ~250 TTM (EPS $1.01 vs $1.28);
+# a partnership, so no company tax. Depletion (~37-45 a year) is treated as the cost of replacing reserves. ~260 used, before the
+# preferred payout (preferred 300 counted as debt below).
+ticker: BSM
+name: Black Stone Minerals, L.P.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Owns mineral and royalty rights under ~20M acres, mostly natural gas
+  (Haynesville, Permian and others); others drill and it takes a share of output [Reference]. Profitable every year 2020-2025, but
+  income swings with gas prices. Debt 195 and preferred units 300 at Q3 2026. Pays out more than it earns (~10.7% yield).
+market:
+  price: 13.02
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 211.7
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 495
+  lease_liabilities: 0
+  cash: 5
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 359, net_income: 161, dividends: 186, buybacks_net: 0, equity_end: 900, d_and_a: 61, capex: 0, sbc: 0}
+- {year: 2022, revenue: 664, net_income: 455, dividends: 392, buybacks_net: 0, equity_end: 950, d_and_a: 48, capex: 0, sbc: 0}
+- {year: 2023, revenue: 592, net_income: 401, dividends: 428, buybacks_net: 0, equity_end: 930, d_and_a: 46, capex: 0, sbc: 0}
+- {year: 2024, revenue: 434, net_income: 242, dividends: 316, buybacks_net: 0, equity_end: 860, d_and_a: 45, capex: 0, sbc: 0}
+- {year: 2025, revenue: 470, net_income: 270, dividends: 270, buybacks_net: 0, equity_end: 820, d_and_a: 37, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 260
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.0
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
