@@ -76,6 +76,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PGR](../industries/insurance/PGR/research.md) | insurance | neutral | $225.81 | 2026-12-17 | $223.31 | **$156.31** | 44.5% above | 11.4% | 26.8% | 35.6% | P/B 3.79x | 2026-12-18 |
 |  | [PNC](../industries/banks/PNC/research.md) | banks | neutral | $199.09 | 2026-12-18 | $198.37 | **$137.62** | 44.7% above | 10.5% | 10.9% | 29.6% | P/B 1.27x | 2026-12-19 |
 |  | [BAC](../industries/banks/BAC/research.md) | banks | neutral | $46.56 | 2026-12-18 | $46.88 | **$31.93** | 45.8% above | 10.2% | 10.2% | 13.2% | P/B 1.09x | 2026-12-19 |
+|  | [HIG](../industries/insurance/HIG/research.md) | insurance | neutral | $125.59 | 2026-12-22 | $154.80 | **$86.01** | 46.0% above | 10.1% | 17.0% | 23.3% | P/B 1.79x | 2026-12-22 |
 |  | [COF](../industries/consumer_finance/COF/research.md) | consumer_finance | headwind | $170.37 | 2026-12-21 | $207.84 | **$116.35** | 46.4% above | 10.0% | 11.2% | -1.7% | P/B 1.66x | 2026-12-21 |
 |  | [BBSI](../industries/business_services/BBSI/research.md) | business_services | neutral | $28.42 | 2026-12-21 | $29.24 | **$19.37** | 46.7% above | 8.9% | 24.3% | 51.3% | EV/OE 14.3x | 2026-12-22 |
 |  | [HLI](../industries/asset_managers_brokers/HLI/research.md) | asset_managers_brokers | neutral | $128.20 | 2026-12-18 | $125.38 | **$86.87** | 47.6% above | 9.5% | 21.6% | 16.6% | EV/OE 20.1x | 2026-12-19 |
