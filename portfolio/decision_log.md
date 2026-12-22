@@ -9262,3 +9262,14 @@ Planet Labs (fleet of small Earth-imaging satellites selling daily imagery and d
 - Price $27.56 (Webull 2026-12-22). DC shopping-center REIT; value ~$13.71; debt makes the 20% price negative. Expected ~4%/yr.
 - Main risk: refinancing debt at higher rates while new apartments fill slowly.
 - Write-up: industries/real_estate/BFS/.
+## 2026-12-22 — PTEN — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Patterson-UTI Energy (US land drilling rigs and frac fleets; NexTier merger Sep 2023). Too hard: net income 2020-25 was -$804M, -$655M, +$155M, +$246M, -$968M, -$94M (Webull); shares about doubled from stock-paid deals. Profit only at the top of the drilling cycle. Price $10.49 (Dec 21 close), ~$4.0B.
+
+## 2026-12-22 — HP — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Helmerich & Payne (US and international land drilling rigs; bought KCA Deutag in early 2025). Too hard: net income FY2020-26 was -$494M, -$326M, +$7M, +$434M, +$344M, -$164M, -$569M (Webull); FY2026 includes ~$618M of unusual charges after the debt-funded KCA Deutag deal. Price $35.33 (Dec 21 close), ~$3.5B.
+
+## 2026-12-22 — SDRL — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Seadrill Ltd (offshore drillships and rigs; Bermuda-registered, Houston-run). Too hard: net loss -$587M (2021) during bankruptcy, a $3.9B accounting gain on emerging (2022), +$300M (2023), +$446M (2024 incl. ~$210M one-off gains), -$77M (2025) (Webull). Offshore rig day-rates swing hard and the company has failed twice since 2017. Price $45.45 (Dec 21 close), ~$2.8B.
+
+## 2026-12-22 — CECO — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+CECO Environmental (industrial air quality and fluid handling equipment). Too hard for now: revenue $316M (2020) to $774M (2025) and net income $1-50M a year (2025 includes a ~$50M gain); in Q2 2026 a large stock-paid merger lifted shares from ~36M to ~59M and goodwill plus intangibles to ~$2.5B (Webull Q3 2026), with small losses in 2026. At ~$3.8B ($67.00, Dec 21 close) the price assumes the combined company earns several times what CECO ever has. Wait for a year or two of combined results.
