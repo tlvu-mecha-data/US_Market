@@ -6741,3 +6741,9 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 - Write-up: see the company folder (Duet tech lane).
 
 Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner earnings ~$760M (2026 adjusted EPS ~$6.45). EV $18.8B, 24.8x. Exit 18x, MOS 30%. Intrinsic $95.56. Expected ~3.3%/yr. Pending RXO purchase ($17.25 cash + 0.0856 share per RXO share, ~$5.8B). Fails 20-cent test (~4c).
+## 2026-12-22 — CRL (Charles River Laboratories) — Watch at $92.03 (Duet)
+- Decision: Watch. Buy price $92.03 vs $350.07 (Dec 21 close); ~-3% a year at today's price; intrinsic ~$168.
+- Why: recovering (non-GAAP EPS guide $11.35-11.55) but price ~32x owner earnings; GAAP profit near zero 2024-25; fails 20c test (-31c).
+- Method: unlevered owner earnings ~$620M, growth 6% then 5%, exit 18x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

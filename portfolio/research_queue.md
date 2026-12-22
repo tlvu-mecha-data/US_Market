@@ -392,7 +392,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-53 | ~~LW~~ | food_household | headwind | Duet | done | Done 2026-12-22: Watch, buy $2.78 vs $50.07, ~-2%/yr; intrinsic ~$28; fries overcapacity, $3.9B debt | 2026-12-22 |
 | 90-54 | ~~MRNA~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (no steady profit); what-if intrinsic ~$79 vs $245.66; cancer vaccine not yet approved | 2026-12-22 |
 | 90-55 | ~~VTRS~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (debt plus shrinking generics); ref intrinsic ~$9.60 vs $19.59 | 2026-12-22 |
-| 90-56 | CRL | life_science_tools | neutral | Duet | in progress | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
+| 90-56 | ~~CRL~~ | life_science_tools | neutral | Duet | done | Done 2026-12-22: Watch, buy $92.03 vs $350.07, ~-3%/yr; intrinsic ~$168; price ~32x owner earnings | 2026-12-22 |
 | 90-57 | ~~MDT~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy $42.13 vs $92.70, ~4.6%/yr | 2026-12-22 |
 | 90a | ~~TSLA~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (price rests on robotaxi/robots/AI; car profit shrinking, capex >$25B; generous-case reference buy $46.86 vs $391.54, ~-19%/yr). Research: industries/autos/TSLA/ | 2026-12-22 |
 | 90b | ~~LOW~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.49 (intrinsic $161; price $215.68, 19.8x EV/OE ~$7.8B, ~6%/yr; $37.5B debt, negative equity, flat sales). Research: industries/retail/LOW/ | 2026-12-22 |
