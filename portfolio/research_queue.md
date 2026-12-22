@@ -1207,8 +1207,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M171 | ~~VTEX~~ | software | see industry | Duet | done | Watch, buy $2.43 vs $3.135 (~16%/yr) | 2026-12-22 |
 | M172 | ~~GRVY~~ | it_services | see industry | Duet | done | Watch (close to buy price), buy $68.99 vs $72.98 (~33%/yr) | 2026-12-22 |
 | M173 | ~~ALLT~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
-| M174 | GILT | tech_hardware | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GILAT SATELLITE NETWORKS LTD, $0.39B | 2026-12-22 |
-| M175 | CINT | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CI&T Inc, $0.39B | 2026-12-22 |
+| M174 | ~~GILT~~ | tech_hardware | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
+| M175 | CINT | it_services | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CI&T Inc, $0.39B | 2026-12-22 |
 | M176 | TRVG | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; trivago N.V., $0.37B | 2026-12-22 |
 | M177 | API | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Agora, Inc., $0.34B | 2026-12-22 |
 | M178 | SOHU | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Sohu.com Ltd, $0.31B | 2026-12-22 |

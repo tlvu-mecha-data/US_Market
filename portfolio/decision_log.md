@@ -8340,3 +8340,7 @@ Cemex (Mexico, cement; ADS = 10 CPOs). Buy price $4.74 vs $9.06 (Dec 21 close), 
 
 ## 2026-12-22 — KEP — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Korea Electric Power (state-controlled ~51% via government and KDB; ADS = 1/2 share). Too hard: the government sets the power tariff and has held it below cost when fuel prices rose, so profit swings with politics: net income KRW -2.3T (2019), 2.0T (2020), -5.3T (2021), -24.5T (2022), -4.8T (2023), 3.5T (2024), 8.5T (2025) (Webull). Debt built up in 2021-23 (tens of trillions of won). Looks cheap (P/B ~0.35) but minority holders come after policy goals, as with Ecopetrol. Price $10.04 (Dec 21 close), ~$12.5B.
+
+## 2026-12-22 — GILT — Too hard (Duet)
+- GILT: Too hard. A large pending acquisition (Comtech) will change the business and its debt; revenue guidance was cut and a big customer went bankrupt.
+- Revisit: once two full years of results after the Comtech deal are out.
