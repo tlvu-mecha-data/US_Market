@@ -4172,3 +4172,7 @@ Format:
   2020 loss and cut, NGL sale and Epic purchase make the new profit base unclear.
 - Method: EV/owner earnings ~$2.1B before interest; EV $30.3B = 14.4x; growth 3%, exit 11x, MOS 35%. Webull FY2020-25.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — SAIC (Science Applications International) — Watch, buy price $55.52 (Duet)
+- Price $150.32 (Webull 2026-12-22). Owner earnings ~$530M unlevered [Inference]; EV ~$8.8B = ~16.6x. Growth 3%/3%, exit 13x, MOS 30%: intrinsic $114, ~4%/yr expected.
+- ROE ~22% (shrunken equity); pays out more than it earns. Main risk: flat revenue plus ~$2.5B debt; federal budget cuts and recompetes.
+- Write-up: `industries/it_services/SAIC/`.

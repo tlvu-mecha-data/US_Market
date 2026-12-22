@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SAIC"
+name: "Science Applications International Corporation"
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # IT and engineering services for US government (Army, Navy, NASA, civil agencies); contract recompetes;
+                           # federal budget cuts; debt ~3x EBITDA
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (Jan year-end), quarters Q4 FY2026-Q3 FY2027 and Q3 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Shares cut from 58.7m (FY2021) to 42.7m with buybacks. FY2024 profit lifted by a $216M gain on selling a business. Acquired-intangible amortization (~$90M/yr) added back."
+
+market:
+  price: 150.32            # Webull intraday 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 42.7   # diluted average Q3 FY2027
+
+balance_sheet:
+  period: "Q3 FY2027 (30 Oct 2026)"
+  short_term_debt: 39
+  long_term_debt: 2439
+  lease_liabilities: 0
+  cash: 195
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 7394, net_income: 277, dividends: 86, buybacks_net: 210, equity_end: 1619, d_and_a: 165, capex: 36, sbc: , interest_expense: 105, other_adjustments: 0}
+  - {year: 2023, revenue: 7704, net_income: 300, dividends: 83, buybacks_net: 251, equity_end: 1694, d_and_a: 157, capex: 25, sbc: , interest_expense: 120, other_adjustments: 0}
+  - {year: 2024, revenue: 7444, net_income: 477, dividends: 79, buybacks_net: 365, equity_end: 1785, d_and_a: 142, capex: 27, sbc: , interest_expense: 120, other_adjustments: 0}
+  - {year: 2025, revenue: 7479, net_income: 362, dividends: 75, buybacks_net: 538, equity_end: 1577, d_and_a: 140, capex: 36, sbc: , interest_expense: 126, other_adjustments: 0}
+  - {year: 2026, revenue: 7262, net_income: 358, dividends: 70, buybacks_net: 423, equity_end: 1500, d_and_a: 149, capex: 32, sbc: , interest_expense: 128, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 530 # UNLEVERED. Operating profit TTM ~$605M (excl. a $13M gain) + acquired amortization ~$90M = ~$695M
+                                 # x (1 - 24% tax) = ~$530M; capex (~$32M) below depreciation. Cross-check: FY2026 cash from operations
+                                 # $609M - capex $32M + after-tax interest ~$100M = ~$675M (helped by deferred tax) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03               # [Inference] revenue flat ~$7.0-7.7B for five years; Q3 FY2027 up ~3%
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # dividend $1.48/share + heavy buybacks
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
