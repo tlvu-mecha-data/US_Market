@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CNP"
+name: "CenterPoint Energy, Inc."
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Houston electric wires (fast load growth) plus gas utilities in TX, MN, IN; hurricane exposure (Beryl 2024 outages and political fallout); rate base +14%/yr needs new shares
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; CenterPoint Q3 2026 results (8-K Ex. 99.1, Oct 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $0.50, non-GAAP $0.53. 2026 non-GAAP EPS guide raised to $1.90-1.92 (~+9%); 2027 $2.07-2.09 (~+9%); growth at mid-to-high end of 7-9% through 2030. 10-year capital plan $70.7B; rate base growth >14%/yr to 2030. New debt and equity dilution cut Q3 EPS by $0.04. Ohio gas utility sale closed Oct 1, 2026. 2020 loss from Enable Midstream write-down."
+
+market:
+  price: 39.88
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 663
+
+history:
+  - {year: 2019, revenue: 7564, net_income: 398, dividends: , buybacks_net: , equity_end: , d_and_a: 1225, capex: }
+  - {year: 2020, revenue: 7418, net_income: 307, dividends: , buybacks_net: , equity_end: , d_and_a: 1189, capex: }
+  - {year: 2021, revenue: 8352, net_income: 573, dividends: , buybacks_net: , equity_end: , d_and_a: 1316, capex: }
+  - {year: 2022, revenue: 9321, net_income: 1008, dividends: , buybacks_net: , equity_end: , d_and_a: 1288, capex: }
+  - {year: 2023, revenue: 8696, net_income: 867, dividends: , buybacks_net: , equity_end: , d_and_a: 1401, capex: }
+  - {year: 2024, revenue: 8643, net_income: 1019, dividends: , buybacks_net: , equity_end: , d_and_a: 1439, capex: }
+  - {year: 2025, revenue: 9357, net_income: 1052, dividends: , buybacks_net: , equity_end: , d_and_a: 1530, capex: }
+
+financial:
+  bvps: 17.71               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.105    # [Inference] 2026 non-GAAP EPS ~$1.91 / start-2026 BVPS ~$17.0 = 11.2%; GAAP ~9-10%; trimmed for dilution
+  retention: 0.51           # [Fact-based] dividend ~$0.94 vs EPS ~$1.91
+  eps_normalized: 1.91      # [Fact] midpoint of raised 2026 guidance $1.90-1.92
+  growth_1_5: 0.08          # [Fact] 2027 guide ~+9%; 7-9% through 2030 at the mid-to-high end; trimmed
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.8              # [Inference] ~16-17x year-5 EPS; trades ~2.25x book, ~21x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

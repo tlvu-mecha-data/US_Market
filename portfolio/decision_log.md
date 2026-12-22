@@ -5597,3 +5597,4 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 ## 2026-12-22 — TEAM — Too hard, reference buy price $63.60
 - Biggest risk: Stock pay; AI reducing seats
 - Write-up: see the company folder (Duet tech lane).
+Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 non-GAAP EPS $1.90-1.92 (raised), 2027 $2.07-2.09. Fair P/B 1.17x, intrinsic $20.64, MOS 30%. Expected ~3.2%/yr. 20-cent test passes on paper (low 2019 base, dilution).
