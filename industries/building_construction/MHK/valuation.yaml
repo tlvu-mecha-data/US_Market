@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MHK"
+name: "Mohawk Industries, Inc."
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # world's largest flooring maker, low debt, trades near book; but cyclical (housing/remodeling), low returns, big write-downs 2022-23; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 3 Oct 2026. No release read in this lean pass (TODO: segment margins, restructuring, Q4 guidance). SEC EDGAR companyfacts not used. GICS consumer discretionary (household durables); repo folder building_construction."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $11.21B, op. income $622M (after $161M of unusual items), net income $518M, EPS ~$8.55. Q3 2026: revenue $2.79B, EPS $2.72. 2022-23 goodwill/intangible write-downs ($832M, $1.10B). Debt $1.78B, cash $0.82B, equity $8.30B (3 Oct 2026). 58.5M shares (74.8M in 2018). No dividend."
+
+market:
+  price: 134.43            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 59
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 622
+  long_term_debt: 1161
+  lease_liabilities: 0
+  cash: 817
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 4
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 9984, net_income: 858, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 9971, net_income: 744, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 9552, net_income: 516, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 11201, net_income: 1033, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 11737, net_income: 25, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 11135, net_income: -440, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 10837, net_income: 518, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 10785, net_income: 370, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700   # UNLEVERED. Op. income before unusual items: ~$0.81B (2024), ~$0.71B (2025), ~$0.78B TTM; mid-cycle
+                                   # with some housing recovery ~$0.9B x (1 - 21% tax) = ~$0.71B; capex (~$0.45-0.5B) a little below
+                                   # D&A (~$0.6B) [Reference]; restructuring recurs. 2018-25 net income averaged ~$0.45B incl. write-downs. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7                # buybacks (shares 74.8M -> 58.5M); no dividend
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

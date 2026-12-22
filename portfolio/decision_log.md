@@ -4522,3 +4522,10 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 - Price $32.77 (Webull 2026-12-22; 52-week low $10.82). Owner earnings ~$105M unlevered after stock pay [Inference]; EV ~$5.2B = ~50x. Growth 13%/7%, exit 18x, MOS 30%: intrinsic $16, about −5%/yr expected.
 - Main risk: a few big streaming partners; ad cycles; price already tripled.
 - Write-up: `industries/internet_platforms/MGNI/`.
+
+## 2026-12-22 — MHK (Mohawk Industries) — Watch at $71.24 (Duet)
+
+- Price $134.43 (Webull close 2026-12-21; 52-week low $92.99). Mid-cycle owner earnings ~$0.7B unlevered; EV ~$8.9B = ~12.7x. Growth 3%,
+  70% returned via buybacks, exit 11x, MOS 30% → intrinsic $146.06, buy price $71.24, ~6%/yr expected.
+- Largest flooring maker, low debt, ~0.95x book, but ROE ~5–7%, revenue flat since 2018, $1.9B of write-downs in 2022–23; 20c fails.
+- Review on: Q4 2026 results (Feb 2027). Research: `industries/building_construction/MHK/`.
