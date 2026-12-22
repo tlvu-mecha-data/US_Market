@@ -3955,3 +3955,13 @@ Format:
 ## 2026-12-22 — PWR (Quanta Services) — Watch at $276.46 (Duet)
 - Price $662.64 (Webull close 2026-12-21). Backlog $63.7B; FY2026 guide revenue $41.3-41.6B, GAAP EPS $12.57-12.97, adjusted $17.90-18.30, FCF $2.5-3.0B (Q3 8-K). Thin margins; acquisitions partly paid in stock.
 - Owner earnings ~$2.7B unlevered; EV ~$105B = 39.4x; growth 12%/7%, exit 22x, MOS 30%: intrinsic $395.79, buy price $276.46, ~1.5%/yr. Research: `industries/building_construction/PWR/`.
+
+## 2026-12-22 — DDS (Dillard's) — Watch at $176.46 (Duet)
+
+- Decision: Watch. Buy price $176.46 (intrinsic $294.10 less 40%; 20%-a-year price $218.09 with a 9x exit). Price $458.92
+  (2026-12-21); about -2.7%/yr expected if profit drifts down.
+- Why: best-run department store, net cash ~$1.0B, owns most stores, returns ~100% (specials + buybacks); but sales flat-to-down,
+  margins far above pre-COVID, shrinking channel, family control.
+- Method: EV/owner earnings ~$450M (normal); EV $6.5B = 14.5x; growth -2%, exit 9x, MOS 40%. Webull only.
+- Review on: Q4 FY2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

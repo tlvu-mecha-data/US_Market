@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DDS"
+name: "Dillard's, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # department stores (~270 stores, mostly owned [Reference]) in a shrinking channel; margins jumped after COVID
+                           # (gross ~40% vs ~33% before) and may fade; Dillard family controls via Class B
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (FY2025 = year to 31 Jan 2026) and quarters to Q3 FY2026 (31 Oct 2026); data.sec.gov not used; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Net income $111M (FY2019), loss FY2020, $862-892M (FY2021-22), $571M (FY2025); TTM $683M incl. a ~$104M pre-tax gain in Q1 FY2026. Normal net income taken at ~$450M [Inference]. Shares 24.2M (FY2019) -> 15.6M; large special dividends ($25/share in FY2024 and FY2025 [Reference]). Most stores owned: real estate value not counted."
+
+market:
+  price: 458.92            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 15.62
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 80
+  long_term_debt: 346
+  lease_liabilities: 0
+  cash: 1385               # cash $897M + short-term investments $489M (holiday inventory build $1.78B ahead)
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 6343, net_income: 111, dividends: 12, buybacks_net: 131, equity_end: 1623, d_and_a: 224, capex: 103, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 4433, net_income: -72, dividends: 14, buybacks_net: 103, equity_end: 1441, d_and_a: 216, capex: 60, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6624, net_income: 862, dividends: 305, buybacks_net: 545, equity_end: 1451, d_and_a: 201, capex: 104, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 6996, net_income: 892, dividends: 271, buybacks_net: 453, equity_end: 1599, d_and_a: 190, capex: 120, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 6874, net_income: 739, dividends: 339, buybacks_net: 281, equity_end: 1697, d_and_a: 181, capex: 133, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 6590, net_income: 593, dividends: 414, buybacks_net: 121, equity_end: 1796, d_and_a: 180, capex: 105, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 6563, net_income: 570, dividends: 485, buybacks_net: 108, equity_end: 1779, d_and_a: 181, capex: 93, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 450   # [Inference] normal net income ~$450M (gross margin slipping toward ~38%); net interest ~0. Capex
+                                   # ($93-133M) is below D&A (~$180M) as stores age; maintenance capex taken at D&A to be safe.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: -0.02                # [Inference] shrinking department-store sales
+  growth_6_10: -0.02
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0                # [Fact-based] pays out ~100% (buybacks + special dividends)
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

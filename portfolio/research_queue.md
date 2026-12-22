@@ -1064,8 +1064,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-10 | ~~EAT~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $77.71 (price $219.67, below 0%/yr if margins normalise); Chili turnaround at peak margins | 2026-12-22 |
 | CDS-11 | ~~MUSA~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $176.68 (price $480.50, ~2.1%/yr); low-cost fuel chain priced on high 2026 fuel margins | 2026-12-22 |
 | CDS-12 | ~~ANF~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $87.30 (price $179.52, ~0.7%/yr); fashion turnaround at peak margins, no debt | 2026-12-22 |
-| CDS-13 | DDS | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Dillard's | 2026-12-22 |
-| CDS-14 | GAP | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GAP INC | 2026-12-22 |
+| CDS-13 | ~~DDS~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $176.46 (price $458.92, about -2.7%/yr); cash-rich department store at post-COVID peak margins | 2026-12-22 |
+| CDS-14 | GAP | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: GAP INC | 2026-12-22 |
 | CDS-15 | CROX | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Crocs, Inc. | 2026-12-22 |
 | CDS-16 | CAVA | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CAVA GROUP, INC. | 2026-12-22 |
 | CDS-17 | LAD | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: LITHIA MOTORS INC | 2026-12-22 |
