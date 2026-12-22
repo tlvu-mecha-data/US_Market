@@ -853,8 +853,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M39 | ~~QTWO~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $27.48 vs $59.11 (~1%/yr) | 2026-12-22 |
 | M40 | ~~GRND~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy $9.74 vs $18.73 (~6%/yr) | 2026-12-22 |
 | M41 | ~~LIF~~ | it_services | see industry | Duet | done | Done 2026-12-22: Too hard (GAAP op margin ~1.5% after stock pay) | 2026-12-22 |
-| M42 | ALRM | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Alarm.com Holdings, Inc., $3.1B | 2026-12-22 |
-| M43 | OSIS | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; OSI SYSTEMS INC, $3.1B | 2026-12-22 |
+| M42 | ~~ALRM~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $31 vs $64.15 (~1.5%/yr) | 2026-12-22 |
+| M43 | OSIS | tech_hardware | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; OSI SYSTEMS INC, $3.1B | 2026-12-22 |
 | M44 | AGYS | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AGILYSYS INC, $3.0B | 2026-12-22 |
 | M45 | KN | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Knowles Corp, $3.0B | 2026-12-22 |
 | M46 | TDC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; TERADATA CORP /DE/, $2.9B | 2026-12-22 |

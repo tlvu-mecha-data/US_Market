@@ -4869,3 +4869,7 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 ## 2026-12-22 — BRBR (BellRing Brands) — Watch, buy price $6.33 (Duet)
 - Price $17.24 (close 2026-12-21). Unlevered owner earnings ~$218m [Inference], EV/OE ~14x. Intrinsic ~$18.39. Expected ~6%/yr. High risk, 35% MOS.
 - Main risk: shrinking margins from rival shakes and protein costs; $1.05B debt.
+## 2026-12-22 — ALRM (Alarm.com) — Watch, buy price $31.00 (Duet)
+- Price $64.15 (Webull 2026-12-22). Owner earnings ~$125M unlevered [Inference]; EV ~$3.1B = ~25x. Growth 7%/5%, exit 16x, MOS 30%: intrinsic $48, ~1.5%/yr expected.
+- ROE ~15%; 20-cent test passes (61 cents). Main risk: slowing growth; depends on security dealers.
+- Write-up: `industries/software/ALRM/`.
