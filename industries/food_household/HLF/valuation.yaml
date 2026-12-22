@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HLF"
+name: "Herbalife Ltd."
+industry: "food_household"
+type: operating
+status: watch
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Nutrition shakes and supplements sold through independent distributors (multi-level marketing). Sales $5.80B (2021) down to $5.04B (2025), ~$5.28B TTM. Operating income $709m (2021) to $481m (2025); 2026 quarters $128-139m. Owner earnings ~$390m unlevered = ~$520m operating income after 25% tax [Inference]. Debt $1.93B, cash $409m, equity negative (-$404m) after years of debt-funded buybacks. No dividend."
+
+market:
+  price: 18.27             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 107.3  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 12
+  long_term_debt: 1917
+  lease_liabilities: 0
+  cash: 409
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 6
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 5542, net_income: 373, dividends: 0, buybacks_net: , equity_end: , d_and_a: 81, capex: , sbc: , interest_expense: 124, other_adjustments: 0}
+  - {year: 2021, revenue: 5803, net_income: 447, dividends: 0, buybacks_net: , equity_end: , d_and_a: 89, capex: , sbc: , interest_expense: 149, other_adjustments: 0}
+  - {year: 2022, revenue: 5204, net_income: 321, dividends: 0, buybacks_net: , equity_end: , d_and_a: 94, capex: , sbc: , interest_expense: 133, other_adjustments: 0}
+  - {year: 2023, revenue: 5062, net_income: 142, dividends: 0, buybacks_net: , equity_end: , d_and_a: 89, capex: , sbc: , interest_expense: 154, other_adjustments: 0}
+  - {year: 2024, revenue: 4993, net_income: 254, dividends: 0, buybacks_net: , equity_end: , d_and_a: 97, capex: , sbc: , interest_expense: 206, other_adjustments: 0}
+  - {year: 2025, revenue: 5038, net_income: 228, dividends: 0, buybacks_net: , equity_end: , d_and_a: 99, capex: , sbc: , interest_expense: 206, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 390
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.11
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

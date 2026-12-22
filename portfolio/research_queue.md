@@ -1049,8 +1049,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-71 | ~~CNMD~~ | medical_devices | tailwind | Duet | done | Watch: buy $14.76 vs $43.96 (~6.7%/yr); debt, flat sales | 2026-12-22 |
 | HCS-72 | ~~JJSF~~ | food_household | headwind | Duet | done | Watch: buy $36.50 vs $90.67; ~25x, sales dipped | 2026-12-22 |
 | HCS-73 | ~~ENR~~ | food_household | headwind | Duet | done | Too hard: debt $3.25B ~8x owner earnings, no growth | 2026-12-22 |
-| HCS-74 | HLF | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Herbalife Ltd., household and personal products, public float $0.8B | 2026-12-22 |
-| HCS-75 | COLL | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Collegium Pharmaceutical, Inc, pharma and biotech, public float $0.9B | 2026-12-22 |
+| HCS-74 | ~~HLF~~ | food_household | headwind | Duet | done | Watch: buy $6.94 vs $18.27; debt, MLM risk | 2026-12-22 |
+| HCS-75 | COLL | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Collegium Pharmaceutical, Inc, pharma and biotech, public float $0.9B | 2026-12-22 |
 | HCS-76 | NHC | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: National Healthcare Corp, hospitals and care facilities, public float $0.9B | 2026-12-22 |
 | HCS-77 | MD | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pediatrix Medical Group, Inc., hospitals and care facilities, public float $0.9B | 2026-12-22 |
 | HCS-78 | HCSG | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Healthcare Services Group Inc, hospitals and care facilities, public float $0.9B | 2026-12-22 |

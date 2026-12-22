@@ -5450,3 +5450,5 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
 - Price $26.58 (Webull 2026-12-22). AppLovin binding cash offer $27.50 (2026-12-16, Benzinga [Reference]); close mid-2027 if agreed.
 - Standalone: owner earnings ~$110M mid-cycle, EV ~$1.13B (~10x), revenue shrinking; ~6%/yr. Main risk: deal fails and business keeps shrinking.
 - Write-up: industries/media_entertainment/CRTO/.
+## 2026-12-22 — HLF (Herbalife) — Watch at $6.94 (Duet mid/small lane)
+- Price $18.27 (close 2026-12-21); ~8%/yr on our numbers. EV ~9x owner earnings ~$390m, but sales shrinking since 2021, debt $1.93B, negative equity, MLM regulatory risk; MOS 40%. Fails 20c.
