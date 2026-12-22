@@ -11379,3 +11379,6 @@ CLAR (Clarus Corporation). Too hard: outdoor gear maker with operating losses ev
 
 ## 2026-12-22 — VRA — Too hard (Duet, mid/small consumer)
 VRA (Vera Bradley, Inc.). Too hard: operating losses in FY2025-2026 (Jan years) and sales down by a third since FY2024. Not valued. Source: Webull. Details: industries/apparel_luxury/VRA/.
+
+## 2026-12-22 — DLTH — Too hard (Duet, mid/small consumer)
+DLTH (Duluth Holdings Inc.). Too hard: operating losses every year FY2024-2026 (Jan years); the founder controls the voting shares. Not valued. Source: Webull. Details: industries/retail/DLTH/.
