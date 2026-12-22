@@ -8650,3 +8650,11 @@ JBT Marel (food processing machinery, parts and service; JBT bought Marel in Jan
 - Price $41.55 (Webull 2026-12-22). Owner earnings ~$8.3M; EV ~$0.10B (~12x). Expected ~7%/yr.
 - Main risk: lumpy defense orders at a very small company.
 - Write-up: industries/tech_hardware/ESP/.
+## 2026-12-22 — MRCY — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Mercury Systems (processing boards, RF and secure computing modules for defense primes; fiscal year ends June/July). Too hard: net income $86M (FY2020), $62M (FY2021), $11M (FY2022), then losses: -$28M (FY2023), -$138M (FY2024), -$38M (FY2025), -$30M (FY2026) after cost overruns on fixed-price development programs and a management change (Webull). Revenue ~$0.8-1.0B and flat since FY2021. A turnaround, not a business whose earnings we can estimate yet. Price $92.89 (Dec 21 close), ~$5.5B.
+
+## 2026-12-22 — LB — Too hard (Duet, large industrials/materials/energy/utilities lane)
+LandBridge (owns ~270,000 surface acres in the Delaware Basin; earns easement, water, sand and lease income; listed July 2024; Five Point Energy sponsor, which also backs WaterBridge, a large customer). Too hard: only about two years of public numbers; revenue run-rate ~$280M (Q3 2026 $71M) and operating profit ~$48M a quarter (Webull); price ~$6.3B for all units, ~36x owner earnings. Income depends on Permian drilling and water volumes and on deals with a related party. Price $81.25 (Dec 21 close).
+
+## 2026-12-22 — PAGP — Skipped (covered by PAA) (Duet, large industrials/materials/energy/utilities lane)
+Plains GP Holdings (owns Plains All American units and the general partner; files a 1099 instead of a K-1). Skipped: each PAGP Class A share is backed by about one PAA unit, so it shares PAA's economics (PAA: Watch, buy price $5.01 vs $24.01, ~4.7%/yr, mid/small lane). PAGP $25.62 (Dec 21 close), ~$5.2B. Use the PAA write-up; PAGP adds corporate tax and a small premium.
