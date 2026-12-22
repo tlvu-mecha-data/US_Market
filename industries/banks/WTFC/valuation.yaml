@@ -1,0 +1,89 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WTFC
+name: Wintrust Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $13.04 (10x), book $108.04/share (1.21x). ROE on start-of-year book 8.2-12.2% 2016-25, rising (11.8-12.2% 2023-25). EPS $3.66 (2016) to $11.40 (2025), 12% a year. Normal ROE 12%.
+market:
+  price: 130.65
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 67.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.66
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 51.96
+- year: 2017
+  revenue: null
+  net_income: 4.4
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 53.19
+- year: 2018
+  revenue: null
+  net_income: 5.86
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 57.93
+- year: 2019
+  revenue: null
+  net_income: 6.03
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 63.84
+- year: 2020
+  revenue: null
+  net_income: 4.68
+  dividends: 1.12
+  buybacks_net: null
+  equity_end: 72.5
+- year: 2021
+  revenue: null
+  net_income: 7.58
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 78.85
+- year: 2022
+  revenue: null
+  net_income: 8.02
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 78.9
+- year: 2023
+  revenue: null
+  net_income: 9.58
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 88.16
+- year: 2024
+  revenue: null
+  net_income: 10.31
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 95.41
+- year: 2025
+  revenue: null
+  net_income: 11.4
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 108.38
+financial:
+  bvps: 108.04
+  sustainable_roe: 0.12
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -4513,3 +4513,8 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 ## 2026-12-22 — TGTX (TG Therapeutics) — Watch, buy price $23.03 (Duet)
 - Price $65.23 (close 2026-12-21). Unlevered owner earnings ~$260m [Inference], EV/OE ~40x. Intrinsic ~$38.81. Expected ~−2%/yr. High risk, 40% MOS.
 - Main risk: one multiple sclerosis drug against big rivals.
+
+## 2026-12-22 — WTFC (Wintrust Financial) — Watch, buy price $97.24 (Duet)
+- Price $130.65 (Webull close 2026-12-19), TTM EPS $13.04 (10x), book $108.04/share (1.21x). Expected ~13.1%/yr.
+- EPS +12%/yr 2016-25; ROE rising to ~12%; 20c test passes per share 2020-25 (~20c).
+- Main risk: Chicago commercial real estate and rate cuts. Write-up: industries/banks/WTFC/.
