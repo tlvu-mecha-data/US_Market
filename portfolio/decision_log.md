@@ -6589,3 +6589,6 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
 - Price $75.06; EV ~20x owner earnings ~$10.5bn; net debt ~$64bn; sales flat since 2022. ~0%/yr.
 
 Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$660M (2026 FCF ~$0.64B). EV $18.5B, 28x. 2026 adjusted EPS raised to $8.91-8.96, orders +13%. Exit 20x, MOS 30%. Intrinsic $147.62. Expected ~3.5%/yr. Fails 20-cent test (~3-8c).
+
+## 2026-12-22 — DKNG (DraftKings): Too hard
+- Losses 2022-24, break-even 2025, $515M net loss in 9M 2026 ($493M op. loss in Q3); debt $2.19B vs $0.18B equity; profit set by state taxes. Price $17.41, no reference value. Duet consumer discretionary lane (row 91q).

@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DKNG"
+name: "DraftKings Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "no proven earnings: net losses every year 2022-2024 ($1.38B, $0.80B, $0.51B), break-even in 2025 ($4M), and losses again in 2026 ($515M in nine months, $493M operating loss in Q3 2026 alone); accumulated deficit $6.95B; $2.19B of debt against only $180M of book equity; profit depends on state betting taxes and licences and on sports results. We cannot say what it earns in 5-10 years."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarterly to Q3 2026, balance sheet 30 Sep 2026. No 10-K read in this lean pass (TODO: reason for the Q3 2026 loss, SBC, state tax changes, prediction-market products). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $2.24B (2022) -> $6.05B (2025); 2026 Q1-Q3 $1.65B / $1.44B / $1.33B. Net income 2025 $3.7M; 2026 Q1-Q3 $21M / -$68M / -$469M. Cash $1.66B (part customer funds [Inference]), debt $2.19B, equity $0.18B (30 Sep 2026). Diluted shares ~497M. No reference value."
+
+market:
+  price: 17.41             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 497
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2193
+  lease_liabilities: 0
+  cash: 1658
+  short_term_investments: 0
+  operating_cash_needed: 1200    # [Inference] customer balances
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2240, net_income: -1378, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3665, net_income: -802, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4768, net_income: -507, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 6055, net_income: 4, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 0     # no reference: no proven earnings
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
