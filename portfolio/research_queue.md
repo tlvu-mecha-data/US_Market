@@ -874,8 +874,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M57 | ~~FIVN~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (GAAP op margin ~4% after stock pay) | 2026-12-22 |
 | M58 | ~~CTS~~ | tech_hardware | see industry | Duet | done | Watch, buy $30.82 vs $58.87 (~3%/yr) | 2026-12-22 |
 | M59 | ~~BL~~ | software | see industry | Duet | done | Watch, buy $11.03 vs $26.24 (~3%/yr) | 2026-12-22 |
-| M60 | PD | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; PagerDuty, Inc., $1.3B | 2026-12-22 |
-| M61 | CRTO | media_entertainment | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Criteo S.A., $1.3B | 2026-12-22 |
+| M60 | ~~PD~~ | software | see industry | Duet | done | Too hard: GAAP-profitable only since FY2026, ~7% margin, growth ~1-5% | 2026-12-22 |
+| M61 | CRTO | media_entertainment | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Criteo S.A., $1.3B | 2026-12-22 |
 | M62 | PRGS | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PROGRESS SOFTWARE CORP /MA, $1.2B | 2026-12-22 |
 | M63 | PLAB | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PHOTRONICS INC, $1.2B | 2026-12-22 |
 | M64 | ZM | software | see industry | Duet | open | large, not in S&P 500 (as far as checked): last in this lane; no deep dive yet; Zoom Communications, Inc., $25.6B | 2026-12-22 |

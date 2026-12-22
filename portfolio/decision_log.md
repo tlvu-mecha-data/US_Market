@@ -5407,3 +5407,7 @@ Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 ## 2026-12-22 — JJSF (J&J Snack Foods) — Watch at $36.50 (Duet mid/small lane)
 - Price $90.67 (close 2026-12-21); about −3%/yr. No debt, passes 20c (~32c), but sales fell 4% in FY2026 and EV is ~25x owner earnings ~$65m.
+
+## 2026-12-22 — PD (PagerDuty) — Too hard (Duet)
+- Price $16.84 (Webull 2026-12-22). Revenue ~$496M TTM, growth ~1-5%; GAAP operating profit only since FY2026, ~7% TTM after stock pay; FY2026 profit mostly a $153M tax benefit.
+- Revisit after two full years of GAAP operating margin above ~12%.
