@@ -530,6 +530,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SPGI](../industries/financial_data_exchanges/SPGI/research.md) | financial_data_exchanges | tailwind | $453.98 | 2026-12-17 | $240.80 | **$168.56** | 169.3% above | 0.9% | 41.6% | — | EV/OE 33.7x | 2026-12-17 |
 |  | [ESS](../industries/real_estate/ESS/research.md) | real_estate | neutral | $271.48 | 2026-12-22 | $165.28 | **$100.79** | 169.4% above | 5.0% | 9.6% | — | EV/OE 21.1x | 2026-12-22 |
 |  | [CDW](../industries/it_services/CDW/research.md) | it_services | neutral | $180.30 | 2026-12-17 | $131.48 | **$66.85** | 169.7% above | 3.0% | 80.2% | 25.6% | EV/OE 19.8x | 2026-12-18 |
+|  | [SPB](../industries/food_household/SPB/research.md) | food_household | headwind | $69.34 | 2026-12-21 | $49.00 | **$25.70** | 169.8% above | 2.2% | — | — | EV/OE 14.6x | 2026-12-22 |
 |  | [PLD](../industries/real_estate/PLD/research.md) | real_estate | neutral | $128.76 | 2026-12-21 | $67.58 | **$47.72** | 169.8% above | 4.0% | 7.6% | 111.7% | EV/OE 25.9x | 2026-12-21 |
 |  | [IDA](../industries/utilities/IDA/research.md) | utilities | tailwind | $135.61 | 2026-12-17 | $67.00 | **$50.25** | 169.9% above | 5.4% | 9.7% | 10.8% | P/B 1.93x | 2026-12-18 |
 |  | [SBAC](../industries/real_estate/SBAC/research.md) | real_estate | neutral | $188.45 | 2026-12-22 | $141.52 | **$69.63** | 170.6% above | 7.6% | — | — | EV/OE 18.4x | 2026-12-22 |

@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SPB"
+name: "Spectrum Brands Holdings, Inc."
+industry: "food_household"
+type: operating
+status: watch
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (Sept year end), quarters FY2026, FY2026 year-end balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Pet care (aquariums, dog and cat products), home and garden (Spectracide, Hot Shot) and small kitchen appliances. Sold hardware (HHI) in 2023 and used the cash to cut shares from ~43m to ~23m. Sales fell from $3.13B (FY2022) to $2.85B (FY2026). FY2026 operating income $111m after $74m one-time charges; owner earnings ~$139m = $185m before charges after 25% tax [Inference: charges keep coming most years]. Debt $614m, cash $340m."
+
+market:
+  price: 69.34             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 23.2   # Q4 FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 year end (30 Sep 2026)"
+  short_term_debt: 12
+  long_term_debt: 602
+  lease_liabilities: 0
+  cash: 340
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 69
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2998, net_income: 15, dividends: 73, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 117, other_adjustments: 0}
+  - {year: 2022, revenue: 3133, net_income: -77, dividends: 69, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 99, other_adjustments: 0}
+  - {year: 2023, revenue: 2919, net_income: -234, dividends: 83, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 89, other_adjustments: 0}
+  - {year: 2024, revenue: 2964, net_income: 99, dividends: 53, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2025, revenue: 2809, net_income: 100, dividends: 49, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 26, other_adjustments: 0}
+  - {year: 2026, revenue: 2852, net_income: 51, dividends: 44, buybacks_net: , equity_end: 1872, d_and_a: , capex: , sbc: , interest_expense: 24, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 139
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
