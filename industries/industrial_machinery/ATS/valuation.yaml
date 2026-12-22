@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions (converted from CAD at 1.4418 per USD, FRED Dec 18 2026); price USD/share.
+# OE basis: [Inference] mid-cycle operating profit before one-offs ~CAD 260 (FY2023-24: ~253, ~336; FY2025 ~75; last four
+# quarters ~175, all before one-off charges) x (1-0.26 tax) = ~192 + deal amortisation after tax ~45 - stock pay ~15 = ~CAD 222
+# = ~$154m. Capex close to depreciation.
+ticker: ATS
+name: ATS Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (March years, CAD), FY2027 Q1-Q2 and Sep 2026 balance sheet, Webull price; FRED USD/CAD
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Canadian builder of automated production lines for life
+  sciences (drug and device makers), food, transport (EV batteries) and energy (nuclear) [Reference]. Profit fell after an EV
+  battery customer dispute; net losses FY2025 and the last two quarters with one-off charges [Fact]. Debt CAD 1.42B.
+market:
+  price: 18.28
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 97.5
+balance_sheet:
+  short_term_debt: 27
+  long_term_debt: 884
+  lease_liabilities: 76
+  cash: 160
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 1
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: 1788, net_income: 88, dividends: 0, buybacks_net: 0, equity_end: 1050, d_and_a: 57, capex: 60, sbc: 0}
+- {year: 2024, revenue: 2104, net_income: 134, dividends: 0, buybacks_net: 0, equity_end: 1200, d_and_a: 59, capex: 60, sbc: 0}
+- {year: 2025, revenue: 1757, net_income: -19, dividends: 0, buybacks_net: 0, equity_end: 1150, d_and_a: 61, capex: 50, sbc: 0}
+- {year: 2026, revenue: 2062, net_income: 50, dividends: 0, buybacks_net: 0, equity_end: 1200, d_and_a: 59, capex: 50, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 154
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

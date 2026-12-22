@@ -8420,3 +8420,6 @@ Suzano (Brazil, eucalyptus pulp). Watch, not buyable: the 20%-a-year price is be
 - Plain-English doc: pending (Claude Docs daily limit).
 ## 2026-12-22 — TX — Watch, buy price $29.56 (Duet, large industrials/materials/energy/utilities lane)
 Ternium (Techint flat steel: Mexico, Argentina, Usiminas in Brazil; ADS = 10 shares). Buy price $29.56 vs $51.96 (Dec 21 close), expected ~5.5%/yr. ~11x mid-cycle owner earnings of ~$0.95B (Ternium share; trailing ~$0.96B, 2019-25 avg $1.14B with the 2021 boom). Net debt ~0. Fails the retained earnings test (-7.5c): kept $4.7B 2020-25 while profit fell; capex $2.5B in 2025 for Pesquería. Lean pass on Webull only. High risk, MOS 40%, exit 8x, 11% discount.
+## 2026-12-22 — ATS — Watch $6.58 vs $18.28; ~17x mid-cycle owner earnings; ~5.5%/yr; recent losses after EV customer dispute
+- Biggest risk: profit not recovering; debt CAD 1.42B
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).

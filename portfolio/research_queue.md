@@ -1012,7 +1012,7 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-212 | ~~FSM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold and silver miner, losses 2022-23; no deep dive | 2026-12-22 |
 | IMS-213 | ~~ERO~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: copper miner, loss 2024; no deep dive | 2026-12-22 |
 | IMS-214 | ~~CEPU~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine power, loss 2021; no deep dive | 2026-12-22 |
-| IMS-215 | ATS | industrial_machinery | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: ATS Corporation (Canada, automation), $1.7B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-215 | ~~ATS~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.58 (price $18.28, ~5.5%/yr) | 2026-12-22 |
 | IMS-216 | ~~CMRE~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container and dry bulk ships, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-217 | ~~NAT~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: crude tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-218 | ~~SVM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: silver miner in China, loss FY2026; no deep dive | 2026-12-22 |
