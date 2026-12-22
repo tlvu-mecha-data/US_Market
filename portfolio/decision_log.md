@@ -8873,3 +8873,75 @@ EE (Excelerate Energy, floating LNG import terminals). Buy $15.58 vs $42.85 (Dec
 
 ## 2026-12-22 — SHLS — Watch, buy price $2.16 (Duet)
 - Price $7.05 (Dec 19 close), ~-2.6%/yr. Firm owner earnings ~$47M vs EV ~$1.34B (~28x); warranty repairs and patent disputes; fails 20c. Details: `industries/electrical_equipment/SHLS/`.
+
+## 2026-12-22 — APPN — Too hard (Duet)
+- APPN: Too hard. About break-even on a GAAP basis yet valued at ~5x sales.
+- Revisit: after a year of GAAP operating margin above ~10%.
+
+## 2026-12-22 — VERX — Too hard (Duet)
+- VERX: Too hard. Good subscription business, but GAAP losses and a high price.
+- Revisit: after a year of steady GAAP profit, or at ~20x owner earnings.
+
+## 2026-12-22 — IBTA — Too hard (Duet)
+- IBTA: Too hard. Back to losses after a slowdown with its largest retail partner [Reference].
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — HLIT — Too hard (Duet)
+- HLIT: Too hard. Lumpy cable-equipment orders turned it to a loss.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — UNIT — Too hard (Duet)
+- UNIT: Too hard. Highly indebted fiber company that lost money after the Windstream merger.
+- Revisit: after debt is cut and profits return.
+
+## 2026-12-22 — TDAY — Too hard (Duet)
+- TDAY: Too hard. Shrinking newspaper business carrying heavy debt.
+- Revisit: if digital growth outweighs print decline and debt falls.
+
+## 2026-12-22 — BKSY — Too hard (Duet)
+- BKSY: Too hard. Satellite imaging company still losing money while it launches new satellites.
+- Revisit: after a year of profit.
+
+## 2026-12-22 — VPG — Too hard (Duet)
+- VPG: Too hard. Profit turned to a loss while the price ran up.
+- Revisit: after a year of profit, or a lower price.
+
+## 2026-12-22 — KOPN — Too hard (Duet)
+- KOPN: Too hard. No real profit yet, priced at ~10x sales.
+- Revisit: when it earns a steady profit.
+
+## 2026-12-22 — AMCX — Too hard (Duet)
+- AMCX: Too hard. Shrinking cable-network business with heavy debt and write-downs.
+- Revisit: if cash flow holds up while debt is paid down.
+
+## 2026-12-22 — GOGO — Too hard (Duet)
+- GOGO: Too hard. Back to a loss, carrying acquisition debt, facing Starlink competition.
+- Revisit: after a year of profit with debt falling.
+
+## 2026-12-22 — SPIR — Too hard (Duet)
+- SPIR: Too hard. Profit came from an asset sale; the remaining business loses money.
+- Revisit: after a year of operating profit.
+
+## 2026-12-22 — AVNW — Too hard (Duet)
+- AVNW: Too hard. Thin-margin carrier equipment maker at about break-even.
+- Revisit: after a year of operating margin above ~6%.
+
+## 2026-12-22 — ANGI — Too hard (Duet)
+- ANGI: Too hard. Shrinking marketplace with large write-downs.
+- Revisit: after a year of profit and stable revenue.
+
+## 2026-12-22 — DDD — Too hard (Duet)
+- DDD: Too hard. 3D-printer maker still losing money.
+- Revisit: after a year of operating profit.
+
+## 2026-12-22 — AIOT — Too hard (Duet)
+- AIOT: Too hard. Loss-making after a debt-funded merger.
+- Revisit: after a year of profit with debt falling.
+
+## 2026-12-22 — SSTK — Too hard (Duet)
+- SSTK: Too hard. Large write-downs, AI disruption, and a pending merger.
+- Revisit: after the Getty merger closes and results are clear.
+
+## 2026-12-22 — RFIL — Too hard (Duet)
+- RFIL: Too hard. Thin profit at ~41x earnings.
+- Revisit: after margins improve or at a lower price.
