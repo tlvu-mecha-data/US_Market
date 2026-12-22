@@ -6656,3 +6656,6 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 ## 2026-12-22 — IONQ — Too hard (Duet)
 - Price $33.48 (Webull 2026-12-22). Operating loss ~$1.27B TTM; net profit only from non-operating gains.
 - Revisit: A full year of positive GAAP operating profit.
+## 2026-12-22 — VOD — Watch $2.49 vs $16.07 (IV $14.35, ~2.6%/yr); 20c n/a
+- Biggest risk: Germany, debt, currencies
+- Write-up: see the company folder (Duet tech lane).

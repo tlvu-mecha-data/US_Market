@@ -629,8 +629,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T86 | ~~BIDU~~ | internet_platforms | see industry | Duet | done | China search + AI cloud; huge cash pile; ads shrinking | 2026-12-22 |
 | T87 | ~~GFS~~ | semiconductors | see industry | Duet | done | Mature-node foundry, Mubadala controlled; revenue flat | 2026-12-22 |
 | T88 | ~~CHT~~ | telecom_cable | see industry | Duet | done | Taiwan's top telecom; stable, net cash, pays out all profit |  |
-| T89 | VOD | telecom_cable | see industry | Duet | in progress | Vodafone (~$37.3B) |  |
-| T90 | U | software | see industry | Duet | to do | Unity Software (~$23.4B) |  |
+| T89 | ~~VOD~~ | telecom_cable | see industry | Duet | done | European telecom; write-downs, high debt; owner earnings estimated |  |
+| T90 | U | software | see industry | Duet | in progress | Unity Software (~$23.4B) |  |
 | T91 | WIT | it_services | see industry | Duet | to do | Wipro (~$21.0B) |  |
 | T92 | RCI | telecom_cable | see industry | Duet | to do | Rogers Communications (~$20.3B) |  |
 | T93 | VIV | telecom_cable | see industry | Duet | to do | Telefonica Brasil (~$20.1B) |  |

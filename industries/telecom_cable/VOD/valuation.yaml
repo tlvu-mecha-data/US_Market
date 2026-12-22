@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VOD"
+name: "Vodafone Group Plc"
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year to March; reported in EUR, converted at ~1.17 USD per EUR; approximate, TODO check against the annual report) and March 2026 balance sheet (latest Webull has); ADR close 2026-12-21 (1 ADS = 10 shares; ~2,317m ADS)"
+notes: "Revenue (EUR bn) FY22-26: 37.0, 37.7, 36.7, 37.4, 40.5. Net income: 2.2, 11.8 (Vantage Towers/other gains), 1.1, -4.2 (EUR 5.0bn unusual charges), -0.4. FY2026: operating cash 14.3, capex 7.3, interest paid 2.3, dividends 1.1, buybacks 2.0, debt repaid 6.3. March 2026 (EUR bn): cash 6.5, short investments 9.3, long-term investments 8.6, borrowings 37.6 plus leases 9.6, minority 3.7, equity 54.4. ADR 52-week range $12.38-17.39."
+
+market:
+  price: 16.07
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2317
+
+balance_sheet:
+  period: "FY2026 year end (31 Mar 2026), converted from EUR at 1.17; leases left out of debt because lease payments are deducted from owner earnings"
+  short_term_debt: 8342
+  long_term_debt: 42025
+  lease_liabilities: 0
+  cash: 7582
+  short_term_investments: 10848
+  operating_cash_needed: 1500
+  minority_interest: 4366
+  non_operating_assets: 10037
+
+history:
+  - {year: 2022, revenue: 43302, net_income: 2617, dividends: 2895, buybacks_net: 2442, equity_end: 62130, d_and_a: 16199, capex: 10600, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 44076, net_income: 13850, dividends: 2906, buybacks_net: 2187, equity_end: 74200, d_and_a: 15933, capex: 10779, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 42959, net_income: 1334, dividends: 2843, buybacks_net: 573, equity_end: 69940, d_and_a: 12184, capex: 8026, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 43814, net_income: -4878, dividends: 2091, buybacks_net: 2182, equity_end: 61810, d_and_a: 12641, capex: 7838, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 47339, net_income: -465, dividends: 1279, buybacks_net: 2386, equity_end: 59240, d_and_a: 14571, capex: 8562, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4800
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
