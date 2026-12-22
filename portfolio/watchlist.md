@@ -32,7 +32,6 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $61.98 | 2026-12-22 | $97.34 | **$60.18** | 3.0% above | 19.3% | 17.4% | 12.2% | P/B 0.91x | 2026-12-22 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.60 | 2026-12-21 | $31.11 | **$18.98** | 3.3% above | 19.0% | 17.8% | 10.3% | EV/OE 8.7x | 2026-12-21 |
 |  | [VIPS](../industries/internet_platforms/VIPS/research.md) | internet_platforms | headwind | $11.50 | 2026-12-21 | $18.51 | **$11.10** | 3.6% above | 26.4% | — | 8.4% | EV/OE 4.5x | 2026-12-22 |
-|  | [CAAS](../industries/autos/CAAS/research.md) | autos | neutral | $4.43 | 2026-12-21 | $16.46 | **$4.26** | 4.1% above | 19.3% | 8.7% | — | EV/OE 5.2x | 2026-12-22 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.70 | 2026-12-18 | $111.76 | **$72.64** | 4.2% above | 19.3% | 38.9% | 47.4% | EV/OE 11.5x | 2026-12-21 |
 |  | [INVA](../industries/pharma_biotech/INVA/research.md) | pharma_biotech | headwind | $18.12 | 2026-12-21 | $26.72 | **$17.37** | 4.3% above | 35.3% | — | 5.2% | EV/OE 3.3x | 2026-12-22 |
 |  | [MNTN](../industries/media_entertainment/MNTN/research.md) | media_entertainment | tailwind | $6.28 | 2026-12-22 | $10.07 | **$5.96** | 5.4% above | 17.6% | — | — | EV/OE 8.0x | 2026-12-22 |
@@ -1230,6 +1229,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UMH](../industries/real_estate/UMH/research.md) | real_estate | tailwind | $14.46 | 2026-12-22 | $10.25 | **$4.02** | 259.3% above | 7.9% | — | — | EV/OE 19.6x | 2026-12-22 |
 |  | [RDY](../industries/pharma_biotech/RDY/research.md) | pharma_biotech | tailwind | $14.61 | 2026-12-21 | $8.01 | **$4.06** | 259.9% above | -8.1% | — | 13.0% | EV/OE 36.5x | 2026-12-22 |
 |  | [AMGN](../industries/pharma_biotech/AMGN/research.md) | pharma_biotech | neutral | $475.54 | 2026-12-18 | $273.91 | **$132.00** | 260.3% above | -3.4% | 108.1% | — | EV/OE 24.5x | 2026-12-21 |
+|  | [CAAS](../industries/autos/CAAS/research.md) | autos | neutral | $4.43 | 2026-12-21 | $7.94 | **$1.22** | 261.8% above | 4.0% | 8.7% | — | EV/OE 9.5x | 2026-12-22 |
 |  | [HASI](../industries/energy/HASI/research.md) | energy | tailwind | $36.69 | 2026-12-21 | $15.60 | **$10.14** | 261.8% above | -3.5% | 8.0% | 17.2% | P/B 1.79x | 2026-12-22 |
 |  | [PFE](../industries/pharma_biotech/PFE/research.md) | pharma_biotech | neutral | $26.11 | 2026-12-21 | $20.25 | **$7.20** | 262.6% above | -0.4% | 19.1% | -5.3% | EV/OE 13.3x | 2026-12-22 |
 |  | [SOBO](../industries/energy/SOBO/research.md) | energy | neutral | $36.16 | 2026-12-21 | $22.96 | **$9.97** | 262.7% above | 3.7% | — | -0.6% | EV/OE 14.7x | 2026-12-22 |
