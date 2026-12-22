@@ -4241,3 +4241,7 @@ Format:
 ## 2026-12-22 — LHX (L3Harris) — Watch at $147.28 (Duet)
 - Price $272.31 (Webull close 2026-12-21). Q3 2026 orders $19.3B (book-to-bill 3.2x), backlog $53.2B; FY2026 GAAP EPS $12.25-12.35, FCF $3.0B; subsidiary preferred $973M, MSL IPO planned (Q3 8-K).
 - Owner earnings ~$3.2B unlevered; EV ~$61B = 19.1x; growth 6%/4%, exit 16x, MOS 30%: intrinsic $240.64, buy price $147.28, ~7.7%/yr. Research: `industries/aerospace_defense/LHX/`.
+
+## 2026-12-22 — CALM (Cal-Maine Foods) — Watch, buy price $40.78 (Duet)
+- Price $63.44 (close 2026-12-21). Mid-cycle owner earnings ~$180m [Inference], EV/OE ~12x. Intrinsic ~$74.58. Expected ~4%/yr. High risk, 35% MOS.
+- Fails 20-cent test on mid-cycle profit (~10c). Main risk: egg prices falling after the bird-flu boom (operating loss in the Aug 2026 quarter).

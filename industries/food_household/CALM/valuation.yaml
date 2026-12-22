@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CALM"
+name: "Cal-Maine Foods, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # largest US egg producer; profit swings with egg prices, which spike when bird flu kills flocks
+                           # and collapse after; founder family controls the vote [Reference]; no debt
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end late May/early June) and quarters to Aug 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Boom-bust: net income $2m (FY2021) to $1,220m (FY2025) to $317m (FY2026), operating loss -$82m in the Aug 2026 quarter as egg prices fell. Owner earnings are a mid-cycle guess. Variable dividend (~1/3 of profit)."
+
+market:
+  price: 63.44             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 46.7   # Aug 2026 quarter diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (29 Aug 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 768                # cash $114m + short-term investments $654m
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 10
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1352, net_income: 18, dividends: 0, buybacks_net: 1, equity_end: , d_and_a: 58, capex: 124, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1349, net_income: 2, dividends: 2, buybacks_net: 1, equity_end: , d_and_a: 59, capex: 95, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 1777, net_income: 133, dividends: 6, buybacks_net: 1, equity_end: , d_and_a: 68, capex: 72, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3146, net_income: 758, dividends: 252, buybacks_net: 2, equity_end: , d_and_a: 72, capex: 137, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2024, revenue: 2326, net_income: 274, dividends: 92, buybacks_net: 2, equity_end: , d_and_a: 80, capex: 147, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4262, net_income: 1220, dividends: 330, buybacks_net: 54, equity_end: , d_and_a: 94, capex: 161, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 2912, net_income: 317, dividends: 232, buybacks_net: 131, equity_end: , d_and_a: 124, capex: 176, sbc: , interest_expense: 0, other_adjustments: 0}
+  # years are fiscal years ending ~end of May; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 180   # UNLEVERED [Inference], mid-cycle: operating income ~$250m in a normal egg year
+                                   # (FY2022 $144m, FY2024 $312m) x (1 - 24%) = ~$190m + depreciation ~$125m - capex ~$135m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess] commodity producer
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
