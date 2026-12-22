@@ -4874,3 +4874,7 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 - ROE ~15%; 20-cent test passes (61 cents). Main risk: slowing growth; depends on security dealers.
 - Write-up: `industries/software/ALRM/`.
 Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlevered (FY2027 adjusted EPS $14.50-15.50; FY2026 FCF $1.70B); EV ~$47.7B = 27.3x. Growth 8%/6%, exit 18x, MOS 30%. Expected ~3.6%/yr. 20-cent test fails/borderline. Risks: automation cycle, competition, small equity after buybacks.
+
+## 2026-12-22 — NTAP — Watch, buy price $97.49
+- Biggest risk: Storage price cycle; cloud providers building their own
+- Write-up: see the company folder (Duet tech lane).
