@@ -4447,3 +4447,8 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 ## 2026-12-22 — TTD — Watch, buy price $8.51
 - Biggest risk: Amazon DSP price war; slowing growth
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — BRX (Brixmor Property Group) — Watch, buy price $6.86 (Duet)
+- Price $29.42 (Webull close 2026-12-19), 4.3% yield. Owner earnings ~$700m before interest after leasing costs, EV/OE ~20x. Expected ~3.4%/yr.
+- Cash flow per share barely grew 2016-25 ($1.86 to $2.13); dividend cut 2020. Past management left in 2016 over a smoothed metric [Reference].
+- Main risk: tenant bankruptcies and $5.3bn debt. Write-up: industries/real_estate/BRX/.

@@ -1,0 +1,105 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BRX
+name: Brixmor Property Group Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $1.38 (21x), dividend ~$1.25 (4.3% yield). Owner earnings [Inference] ~$700m before interest = operating cash flow $652m (FY2025) + $220m interest paid - ~$200m of recurring tenant improvements,
+  leasing costs and upkeep (part of the $741m capital spending; the rest is redevelopment), nudged up for 2026.
+market:
+  price: 29.42
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 307
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.91
+  dividends: 0.98
+  buybacks_net: null
+  equity_end: 9.6
+- year: 2017
+  revenue: null
+  net_income: 0.98
+  dividends: 1.03
+  buybacks_net: null
+  equity_end: 9.55
+- year: 2018
+  revenue: null
+  net_income: 1.21
+  dividends: 1.11
+  buybacks_net: null
+  equity_end: 9.5
+- year: 2019
+  revenue: null
+  net_income: 0.92
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 9.21
+- year: 2020
+  revenue: null
+  net_income: 0.41
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 9.04
+- year: 2021
+  revenue: null
+  net_income: 0.9
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 9.15
+- year: 2022
+  revenue: null
+  net_income: 1.17
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 9.55
+- year: 2023
+  revenue: null
+  net_income: 1.01
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 9.48
+- year: 2024
+  revenue: null
+  net_income: 1.11
+  dividends: 1.09
+  buybacks_net: null
+  equity_end: 9.77
+- year: 2025
+  revenue: null
+  net_income: 1.25
+  dividends: 1.17
+  buybacks_net: null
+  equity_end: 9.83
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 5323
+  lease_liabilities: 0
+  cash: 164
+  short_term_investments: 0
+  minority_interest: 31
+assumptions:
+  normalized_owner_earnings: 700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.035
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
