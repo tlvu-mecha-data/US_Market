@@ -4130,3 +4130,9 @@ Format:
 ## 2026-12-22 — PSMT (PriceSmart) — Watch, buy price $73.83 (Duet)
 - Price $166.99 (close 2026-12-21). Unlevered owner earnings ~$165m [Inference], EV/OE ~30x. Intrinsic ~$144. Expected ~1.7%/yr.
 - Fails 20-cent test narrowly (~16c). Main risk: currencies and politics in its small Latin American markets.
+## 2026-12-22 — FISV (Fiserv) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings, turnaround). Price $48.72; ~6.7x 2026 adjusted EPS guide, but earnings shrinking.
+- Why: organic revenue flat/down, margins down 6 points, $6.45B goodwill impairment, FCF down ~30%, debt $27B; questions over
+  past disclosures. Reference intrinsic ~$41 if owner earnings stay flat at ~$3.9B.
+- Review when: two years of stable growth and margins.

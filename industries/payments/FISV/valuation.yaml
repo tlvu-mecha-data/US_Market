@@ -1,0 +1,49 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Free cash flow ~$2.8B a year (9M 2026 $2.04B) + after-tax interest ~$1.1B = ~$3.9B before interest, held flat.
+ticker: FISV
+name: Fiserv, Inc.
+industry: payments
+type: operating
+status: too_hard
+too_hard_reason: 'Turnaround after the 2025 guidance collapse: organic revenue flat to down in 2026, adjusted operating margin 37% -> 31%, adjusted EPS -14% in Q3 2026, $6.45B goodwill impairment (Q3 2026),
+  free cash flow down ~30%; credibility of past Clover growth disclosures questioned [Reference]. Cannot estimate 5-10 year earnings with confidence.'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull Q4 2025-Q3 2026 income and Q3 2026 balance sheet; Q3 2026 results coverage (finviz/StockStory); Webull price
+notes: Reference valuation only (status too_hard). Ticker changed from FI to FISV (Nasdaq) in 2025.
+market:
+  price: 48.72
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 532
+balance_sheet:
+  short_term_debt: 1254
+  long_term_debt: 24001
+  lease_liabilities: 1808
+  cash: 1258
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 24
+  non_operating_assets: 0
+history:
+- year: 2026  # TTM Q4 2025-Q3 2026 (Webull)
+  revenue: 20799.0
+  net_income: -3932.0
+assumptions:
+  normalized_owner_earnings: 3900
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
