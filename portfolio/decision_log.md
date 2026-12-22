@@ -3217,3 +3217,8 @@ Format:
   default risk, dividend above ARI.
 - Method: EV/owner earnings = ARI ~$1.8B, net claims 0, growth 15%/10%, 90% paid out, exit 22x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — RGA (Reinsurance Group of America) — Watch, buy price $162.43 (Duet)
+- Price $246.37 (Webull close 2026-12-19), TTM EPS $25.93 (9.5x), GAAP book $178.90/share (1.38x). Expected ~10%/yr.
+- Normal EPS $22, sustainable ROE 12%; 5-yr ROE on start-of-year book 8.6%. 20c test passes 2020-25 off a COVID low, fails over 10 years.
+- Main risk: mortality shocks and long-dated reserves that are hard to check. Write-up: industries/insurance/RGA/.
