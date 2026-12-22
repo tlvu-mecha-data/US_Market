@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CAVA"
+name: "CAVA Group, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # young fast-growing chain (500 restaurants, +20%/yr); value rests on growth 5-10 years out; restaurant margin
+                           # slipping (23.4% Q3 2026, -120bp); food-safety scare (Cyclospora) in 2026; price ~150x earnings
+tailwind: positive
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 and quarters to Q3 2026 (4 Oct 2026); CAVA Q3 2026 release (SEC 8-K, 4 Nov 2026): SRS, margins, units, FY2026 guidance; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. No debt; cash+investments $428M. FY2026 guide: 76-78 net new restaurants, SRS 6-7%, adjusted EBITDA $184-189M. YTD capex $144.5M, YTD free cash flow $37M. 2024 net income includes a $70M tax benefit (valuation allowance release)."
+
+market:
+  price: 54.99             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 118.3  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (4 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 298
+  short_term_investments: 130
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 564, net_income: -59, dividends: 0, buybacks_net: 0, equity_end: 227, d_and_a: 43, capex: 130, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 729, net_income: 13, dividends: 0, buybacks_net: -344, equity_end: 571, d_and_a: 47, capex: 139, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 964, net_income: 130, dividends: 0, buybacks_net: -5, equity_end: 696, d_and_a: 60, capex: 108, sbc: , interest_expense: 0, other_adjustments: -70}
+  - {year: 2025, revenue: 1180, net_income: 64, dividends: 0, buybacks_net: -5, equity_end: 780, d_and_a: 74, capex: 159, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 80    # UNLEVERED, excludes interest income on cash. FY2026 adjusted EBITDA ~$186M - D&A ~$85M - stock pay ~$25M
+                                   # = ~$76M pre-tax, ~$57M after 25% tax; add back ~$22M after-tax pre-opening costs (growth spending) = ~$80M.
+                                   # Maintenance capex taken at D&A; the rest of capex (~$100M+) builds new restaurants.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.22                 # [Inference] ~16% unit growth + 3-5% SRS + some margin leverage
+  growth_6_10: 0.12
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0                # all cash reinvested in new restaurants
+  holding_years: 5
+  exit_ev_oe: 25                   # still growing at year 5
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

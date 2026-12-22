@@ -4176,3 +4176,14 @@ Format:
 - Price $150.32 (Webull 2026-12-22). Owner earnings ~$530M unlevered [Inference]; EV ~$8.8B = ~16.6x. Growth 3%/3%, exit 13x, MOS 30%: intrinsic $114, ~4%/yr expected.
 - ROE ~22% (shrunken equity); pays out more than it earns. Main risk: flat revenue plus ~$2.5B debt; federal budget cuts and recompetes.
 - Write-up: `industries/it_services/SAIC/`.
+
+
+## 2026-12-22 — CAVA (CAVA Group) — Watch at $20.97 (Duet)
+
+- Decision: Watch. Buy price $20.97 (intrinsic $34.95 less 40%; 20%-a-year price $21.14). Price $54.99 (2026-12-21), ~162% above;
+  ~-3%/yr expected.
+- Why: fast growth (+22% revenue, 500 units, no debt) but ~77x owner earnings; Q3 2026 SRS +3.1%, restaurant margin down 120bp;
+  produce scare in 2026.
+- Method: EV/owner earnings ~$80M (adjusted EBITDA less D&A and stock pay, taxed, plus pre-opening); growth 22%/12%/4%, exit 25x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
