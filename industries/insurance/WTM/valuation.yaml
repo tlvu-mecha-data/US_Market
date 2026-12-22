@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WTM
+name: White Mountains Insurance Group, Ltd.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $377.70 (5.3x), book $2,242.77/share (0.89x), dividend $1 a year. A holding company run to grow book value per share, not earnings: it buys, builds and sells insurance and financial businesses
+  (Ark/Outrigger specialty reinsurance, HG Global/Build America Mutual municipal bond insurance, Kudu, and others) and buys back stock below book. Book per share rose from $785 (2016) to $2,188 (2025),
+  ~12% a year, helped by big gains on sales (OneBeacon 2017, Sirius 2021, NSM 2022). ROE on start-of-year book -7% to 21% (~11% average). Normal ROE 10%.'
+market:
+  price: 1986.07
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 2.39
+history:
+- year: 2016
+  revenue: null
+  net_income: 80.12
+  dividends: 1
+  buybacks_net: null
+  equity_end: 785.02
+- year: 2017
+  revenue: null
+  net_income: 146.07
+  dividends: 1
+  buybacks_net: null
+  equity_end: 931.29
+- year: 2018
+  revenue: null
+  net_income: -41.74
+  dividends: 1
+  buybacks_net: null
+  equity_end: 896.0
+- year: 2019
+  revenue: null
+  net_income: 130.28
+  dividends: 1
+  buybacks_net: null
+  equity_end: 1023.91
+- year: 2020
+  revenue: null
+  net_income: 226.91
+  dividends: 1
+  buybacks_net: null
+  equity_end: 1259.18
+- year: 2021
+  revenue: null
+  net_income: -89.47
+  dividends: 1
+  buybacks_net: null
+  equity_end: 1175.74
+- year: 2022
+  revenue: null
+  net_income: 280.98
+  dividends: 1
+  buybacks_net: null
+  equity_end: 1456.71
+- year: 2023
+  revenue: null
+  net_income: 198.63
+  dividends: 1
+  buybacks_net: null
+  equity_end: 1656.15
+- year: 2024
+  revenue: null
+  net_income: 89.8
+  dividends: 1
+  buybacks_net: null
+  equity_end: 1745.89
+- year: 2025
+  revenue: null
+  net_income: 430.14
+  dividends: 1
+  buybacks_net: null
+  equity_end: 2187.94
+financial:
+  bvps: 2242.77
+  sustainable_roe: 0.1
+  retention: 0.99
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

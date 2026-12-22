@@ -6204,3 +6204,8 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — IRWD (Ironwood) — Too hard (Duet small cap lane)
 - One drug (Linzess); Medicare price from 2027, generics reported from 2029; negative equity, $325m debt. Price $6.50.
+
+## 2026-12-22 — WTM (White Mountains Insurance) — Watch, buy price $1,308.40 (Duet)
+- Price $1,986.07 (Webull close 2026-12-19), book $2,242.77/share (0.89x). Expected ~10.4%/yr.
+- Book per share compounded ~12%/yr 2016-25 through sales gains and buybacks below book; EPS too lumpy to use.
+- Main risk: catastrophe and investment losses, and deals that don't work. Write-up: industries/insurance/WTM/.
