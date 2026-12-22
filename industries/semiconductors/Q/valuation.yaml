@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "Q"
+name: "Qnity Electronics, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 (carve-out years as a DuPont business), quarterly statements Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull close 2026-12-21"
+notes: "Spun off from DuPont (first full public year 2026). Pro forma EPS 2022-25 $3.70, 2.42, 3.31, 3.30; GAAP TTM $2.65, adjusted TTM ~$3.14. Revenue Q4 2025 to Q3 2026: 1,190, 1,315, 1,429, 1,556. 2025: borrowed 4,100 and paid ~4,340 to DuPont at the spin. Q3 2026: cash 1,124, debt 4,019, equity 7,591, 209m shares."
+
+market:
+  price: 114.5
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 209.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 23
+  long_term_debt: 3996
+  lease_liabilities: 0
+  cash: 1124
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 298
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 4030, net_income: 506, dividends: 628, buybacks_net: 0, equity_end: 10915, d_and_a: 403, capex: 231, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4330, net_income: 692, dividends: 848, buybacks_net: 0, equity_end: 10630, d_and_a: 394, capex: 200, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4740, net_income: 690, dividends: 4351, buybacks_net: 0, equity_end: 7085, d_and_a: 376, capex: 285, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 850
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

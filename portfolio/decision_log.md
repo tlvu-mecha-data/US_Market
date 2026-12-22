@@ -4768,3 +4768,7 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
 ## 2026-12-22 — HAE (Haemonetics) — Watch, buy price $27.36 (Duet)
 - Price $134.36 (close 2026-12-21). Unlevered owner earnings ~$205m [Inference], EV/OE ~35x. Intrinsic ~$68.75. Expected ~−6%/yr.
 - Fails 20-cent test on GAAP. Main risk: plasma customer concentration after a big share price run.
+
+## 2026-12-22 — Q — Watch, buy price $50.04
+- Biggest risk: Chip-cycle downturn; customer concentration; spin-off costs
+- Write-up: see the company folder (Duet tech lane).
