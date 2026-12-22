@@ -3432,3 +3432,9 @@ Format:
   (Alani Nu), PepsiCo preferred $1.76B ahead of common. EV/OE ~21x.
 - Method: unlevered OE ~$500m; growth 10%/6%; exit 16x; MOS 35%. Webull.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — NCLH (Norwegian Cruise Line) — Too hard (Duet)
+
+- Price $19.24 (Webull close 2026-12-21). Debt $15.1B (~5.5x EBITDA ~$2.6B, ~64% of EV), equity $3.15B, shares 216M (2019) → 460M.
+  Owner earnings ~$1.55B unlevered, EV $23.7B = 15.3x, intrinsic ~$18; on an 11x exit no positive price returns 20% a year.
+- Revisit when debt is below ~3.5x EBITDA. Research: `industries/restaurants_leisure/NCLH/`.
