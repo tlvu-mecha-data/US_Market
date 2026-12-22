@@ -6336,3 +6336,8 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — CPNG (Coupang): Too hard
 - Best normal year 2025 net income $208M on $34.5B revenue; Q1-Q3 2026 net loss $1.34B after the 33.7M-account data leak, ~$409M privacy fine, $248M warehouse fire and Taiwan losses (up to ~$1.1B in 2026). Founder voting control.
 - Reference value $4.39 vs price $18.46. Duet consumer discretionary lane (row 91i).
+
+## 2026-12-22 — KRG (Kite Realty Group) — Watch, buy price $6.17 (Duet)
+- Price $23.92 (Webull close 2026-12-19), 4.6% yield. EV ~$7.6bn is ~17x owner earnings (~$440m before interest, inferred). Expected ~4.5%/yr.
+- Sun Belt open-air shopping centers; selling weaker centers and buying back stock.
+- Main risk: big-box tenant bankruptcies and slow growth. Write-up: industries/real_estate/KRG/.
