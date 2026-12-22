@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BA"
+name: "The Boeing Company"
+industry: "aerospace_defense"
+type: operating
+status: too_hard
+too_hard_reason: "Net losses every year 2019-2024 and again in 9M 2026 (2025 profit only from a ~$9.6B gain on selling Jeppesen/digital units); $45.9B debt; recovery depends on the FAA letting 737 output rise and 777X certification. We can't say within a reasonable range what it earns in 2030"
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, Q4 2025-Q3 2026 quarters, Q3 2026 balance sheet; Boeing Q3 2026 earnings release (Oct 27, 2026, boeing.mediaroom.com); Webull close 2026-12-21"
+notes: "Q3 2026: revenue $24.2B (+4%), GAAP EPS -$0.26, core EPS -$0.34, operating cash flow $1.5B, free cash flow $0.46B; backlog $745B incl. >6,300 airplanes; 737 moving to 47/month, 737-7 and 737-10 certified (Oct 2026); 787 at 8/month; 777-9 first delivery still 2027; 9M 2026 reach-forward losses $86M vs $5.1B in 9M 2025. Cash and securities $20.7B, debt $45.9B. No dividend since 2020; $23.9B equity raised in 2024 (common + mandatory convertible preferred)."
+
+market:
+  price: 161.18
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 830     # 791.9M common (30 Sep 2026) + ~38M for the 2024 mandatory convertible preferred [Inference]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4569
+  long_term_debt: 41351
+  lease_liabilities: 0
+  cash: 9498
+  short_term_investments: 11216
+  operating_cash_needed: 8000   # [Inference] Boeing keeps a large liquidity buffer
+  minority_interest: 15
+  non_operating_assets: 0
+
+# history: Webull. Equity was negative 2019-2024, so ROE is not meaningful; equity_end left blank.
+history:
+  - {year: 2018, revenue: 101127, net_income: 10460, dividends: 3946, buybacks_net: 8919, equity_end: , d_and_a: 2114, capex: 1791, sbc: , interest_expense: 474, other_adjustments: 0}
+  - {year: 2019, revenue: 84818, net_income: -636, dividends: 4630, buybacks_net: 2593, equity_end: , d_and_a: 2271, capex: 1961, sbc: , interest_expense: 722, other_adjustments: 0}
+  - {year: 2020, revenue: 58656, net_income: -11873, dividends: 1158, buybacks_net: -36, equity_end: , d_and_a: 2246, capex: 1303, sbc: , interest_expense: 2156, other_adjustments: 0}
+  - {year: 2021, revenue: 62286, net_income: -4202, dividends: 0, buybacks_net: -42, equity_end: , d_and_a: 2144, capex: 980, sbc: , interest_expense: 2714, other_adjustments: 0}
+  - {year: 2022, revenue: 66608, net_income: -4935, dividends: 0, buybacks_net: -50, equity_end: , d_and_a: 1979, capex: 1222, sbc: , interest_expense: 2561, other_adjustments: 0}
+  - {year: 2023, revenue: 77794, net_income: -2222, dividends: 0, buybacks_net: -45, equity_end: , d_and_a: 1861, capex: 1527, sbc: , interest_expense: 2459, other_adjustments: 0}
+  - {year: 2024, revenue: 66517, net_income: -11817, dividends: 0, buybacks_net: -23857, equity_end: , d_and_a: 1836, capex: 2318, sbc: , interest_expense: 2725, other_adjustments: 0}
+  - {year: 2025, revenue: 89463, net_income: 2235, dividends: 331, buybacks_net: 0, equity_end: , d_and_a: 1953, capex: 2951, sbc: , interest_expense: 2771, other_adjustments: -9672}
+
+assumptions:
+  normalized_owner_earnings: 6000  # [Inference] reference only, unlevered: revenue ~$105B by 2029-30 at ~7% operating margin, after tax
+                                   # and stock pay, ~$6B. Pre-2019 Boeing earned $8-10B on ~$95-100B revenue. TTM is a loss.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.15
+  growth_1_5: 0.08                 # [Inference] recovery as 737/787 rates rise and 777X delivers
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                # [Inference] cash goes first to cutting debt
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

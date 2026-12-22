@@ -2843,3 +2843,7 @@ Format:
   but ~48x unlevered owner earnings. Capex doubled since FY2021 (automation, stores).
 - Method: unlevered OE ~$21.5B; EV ~$1,032B; growth 9%/7%, exit 25x, MOS 25% (low risk). Webull FY2019-26 + Q3 FY2027.
 - Review on: Q4 FY2027 results (Feb 2027).
+
+## 2026-12-22 — BA (Boeing) — Too hard (Duet)
+- Price $161.18 (Webull close 2026-12-21). Net losses 2019-2024 (~$35B) and again in 9M 2026 (-$564M); 2025's $2.2B profit came from a ~$9.7B gain on selling digital units. Debt $45.9B vs cash $20.7B; $23.9B equity raised in 2024.
+- Recovery case (~$6B unlevered OE, +8%, exit 18x): intrinsic ~$100, 20%-a-year price $50.13, ~1%/yr from here. Revisit after two years of real profit and free cash flow with 737 at 42+/month. Research: `industries/aerospace_defense/BA/`.
