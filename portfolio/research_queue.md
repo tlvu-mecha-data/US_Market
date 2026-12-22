@@ -594,7 +594,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-135 | ~~EQX~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): gold miner, price taker; losses or tiny profit 2022-23 and 2025 continuing ops; shares 304m to ~1.2B since 2022 (Calibre, Greenstone deals); no deep dive | 2026-12-22 |
 | IM-136 | ~~SUZ~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, not buyable (buy price $0; intrinsic $8.75; price $8.44, ~5.9%/yr) | 2026-12-22 |
 | IM-137 | ~~TX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $29.56 (price $51.96, ~5.5%/yr) | 2026-12-22 |
-| IM-138 | STN | business_services | neutral | Duet | to do | Large lane, no write-up yet: Stantec (Canada, engineering design), $10.0B; from IMS-175 (Webull 2026-12-22) | 2026-12-22 |
+| IM-138 | ~~STN~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $53.47 (price $90.67, ~9.0%/yr) | 2026-12-22 |
 | IM-139 | IAG | materials | neutral | Duet | to do | Large lane, no write-up yet: IAMGOLD (Canada), $9.5B; from IMS-177 (Webull 2026-12-22) | 2026-12-22 |
 | IM-140 | GGB | materials | neutral | Duet | to do | Large lane, no write-up yet: Gerdau (Brazil, steel), $9.0B; from IMS-178 (Webull 2026-12-22) | 2026-12-22 |
 | IM-141 | HMY | materials | neutral | Duet | to do | Large lane, no write-up yet: Harmony Gold (South Africa), $8.9B; from IMS-179 (Webull 2026-12-22) | 2026-12-22 |

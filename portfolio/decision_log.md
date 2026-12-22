@@ -8434,3 +8434,6 @@ Ternium (Techint flat steel: Mexico, Argentina, Usiminas in Brazil; ADS = 10 sha
 - Price $168.945 (Webull 2026-12-22). Owner earnings ~$340M; EV ~$8.0B (~23x). Expected ~8%/yr.
 - Main risk: the chip-equipment cycle turning down after the AI build-out.
 - Write-up: industries/semiconductors/ONTO/.
+
+## 2026-12-22 — STN — Watch, buy price $53.47 (Duet, large industrials/materials/energy/utilities lane)
+Stantec (Canada, engineering and design consulting, ~60% US). Buy price $53.47 vs $90.67 (Dec 21 close), expected ~9.0%/yr. ~22x unlevered owner earnings of ~US$519m (operating cash flow less capex and lease principal, plus after-tax interest). Revenue C$3.7B to C$6.5B and net income C$194M to C$479M 2019-25; passes the retained earnings test (28c). Growth partly by acquisition (goodwill ~ equity). Medium risk, MOS 30%, exit 18x.
