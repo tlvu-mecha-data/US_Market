@@ -1254,8 +1254,8 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-13 | ~~BNS~~ | banks | neutral | Duet | done | Large Canadian bank. | 2026-12-22 |
 | 83-14 | ~~CM~~ | banks | neutral | Duet | done | Large Canadian bank. | 2026-12-22 |
 | 83-15 | ~~ING~~ | banks | neutral | Duet | done | Large Dutch bank listed in the US. | 2026-12-22 |
-| 83-16 | BAM | asset_managers_brokers | neutral | Duet | in progress | Large US-listed, no deep dive yet: Brookfield Asset Management, $82B | 2026-12-22 |
-| 83-17 | BCS | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Barclays (UK, ADR), $69B | 2026-12-22 |
+| 83-16 | ~~BAM~~ | asset_managers_brokers | neutral | Duet | done | Largest alternative manager outside the S&P 500. | 2026-12-22 |
+| 83-17 | BCS | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Barclays (UK, ADR), $69B | 2026-12-22 |
 | 83-18 | LYG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Lloyds Banking Group (UK, ADR), $67B | 2026-12-22 |
 | 83-19 | MFC | insurance | neutral | Duet | open | Large US-listed, no deep dive yet: Manulife (Canada), $66B | 2026-12-22 |
 | 83-20 | NU | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Nu Holdings (Brazil digital bank), $63B | 2026-12-22 |

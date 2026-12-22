@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Fact] LTM distributable earnings $2,939M ($1.82/share), FRE $3,311M ($2.05/share), Q3 2026 release. [Inference] Owner earnings set at $2,800M after a deduction for stock pay.
+ticker: BAM
+name: Brookfield Asset Management Ltd.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Q3 2026 press release (bam.brookfield.com, Nov 6, 2026); Webull annual income statement FY2022-25 and Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Alternative manager (renewables, infrastructure, real estate, private equity, credit via Oaktree), fee-bearing capital $682B (Sep 30, 2026,
+  +13% y/y) [Fact, Q3 2026 release]. Became the corporation holding the whole asset manager in 2025 (before that BAM owned ~27%), so GAAP figures before 2025 are not comparable. LTM net income $5,372M includes
+  a $2.0B non-cash gain on consolidating Oaktree [Fact]. Valued on distributable earnings. Net claims set to 0: TODO need corporate debt and cash from the Q3 2026 10-Q; assumed roughly offset by balance-sheet
+  investments [Inference].'
+market:
+  price: 51.39
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 1620
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2025
+  revenue: 4662.0
+  net_income: 2485.0
+assumptions:
+  normalized_owner_earnings: 2800
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.12
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -6424,3 +6424,9 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: no debt, ~60% gross margin, pays out nearly all profit (plus $3.25 special dividends in Aug-Sep 2026); EV ~7x normalized owner earnings.
 - Main risk: sales down five years and Q1 FY2027 adjusted margin 2.2% with new tariffs; if profit stays at today's level the 20%/yr price is ~$10.63 (~12%/yr from $13.34).
 - Numbers from Webull plus the Q1 FY2027 release (Nov 9, 2026); 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — BAM (Brookfield Asset Management Ltd.) — Watch at $30.43 (Duet)
+
+- Decision: Watch. Buy price $30.43. Price $51.39; ~12.0/yr expected.
+- Why: Quality fee business, ~12% a year at today's price; 40% above buy price.
+- Method: EV / distributable earnings, 5-year hold
+- Review on: next annual results (early 2027).
