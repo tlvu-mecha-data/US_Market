@@ -539,8 +539,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T18 | ~~ADSK~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $106.95 (intrinsic $165.31; close $215.97, ~29x OE ~$1.7B after stock pay, ~4.3%/yr). Design software standard (AutoCAD, Revit); revenue +~10%; 20c passes (small amount kept); medium risk, 30% MOS. Claude Doc pending. `industries/software/ADSK/` | 2026-12-22 |
 | T19 | MRVL | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Marvell Technology, Inc. | 2026-12-22 |
 | T20 | ~~ROP~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $230.43 (intrinsic $369.13; close $450.68, ~24x OE ~$2.3B, ~7%/yr). Buys niche software businesses; FCF ~$2.4B; ROE 8-10% on $21.6B goodwill; 20c fails (~7-9c); debt $9.7B; medium risk, 25% MOS. Claude Doc pending. `industries/software/ROP/` | 2026-12-22 |
-| T21 | SNPS | software | see industry | Duet | in progress | S&P 500; no deep dive yet; SYNOPSYS INC | 2026-12-22 |
-| T22 | TEL | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; TE Connectivity plc | 2026-12-22 |
+| T21 | ~~SNPS~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $185.55 (intrinsic $253.38; close $472.57, ~41x OE ~$2.4B after stock pay, ~0.4%/yr). Chip-design software leader; Ansys bought 2025 (~$35B, goodwill $26.8B, debt $10.0B); ROE 3% after the deal; medium risk, 25% MOS. Claude Doc pending. `industries/software/SNPS/` | 2026-12-22 |
+| T22 | TEL | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; TE Connectivity plc | 2026-12-22 |
 | T23 | FTNT | software | see industry | Duet | open | S&P 500; no deep dive yet; Fortinet, Inc. | 2026-12-22 |
 | T24 | WDAY | software | see industry | Duet | open | S&P 500; no deep dive yet; Workday, Inc. | 2026-12-22 |
 | T25 | WDC | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; WESTERN DIGITAL CORP | 2026-12-22 |

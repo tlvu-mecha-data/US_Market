@@ -3965,3 +3965,6 @@ Format:
 - Method: EV/owner earnings ~$450M (normal); EV $6.5B = 14.5x; growth -2%, exit 9x, MOS 40%. Webull only.
 - Review on: Q4 FY2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — SNPS — Watch, buy price $185.55
+- Biggest risk: Ansys integration and debt; price
+- Write-up: see the company folder (Duet tech lane).

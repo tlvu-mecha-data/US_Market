@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SNPS"
+name: "Synopsys, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 Oct), FY2026 balance sheet; Webull close 2026-12-21"
+notes: "FY2026: operating cash 3,294, capex 258, D&A 1,822 (mostly Ansys deal amortization), net income 789, stock issued 1,094, debt repaid 3,475. FY2025 Webull 'capex' of 16,851 is really the Ansys cash payment (left out). FY2026 year-end: debt 10,029, cash 3,599, goodwill 26,824, intangibles 11,053, equity 30,609, 190.5m shares."
+
+market:
+  price: 472.57
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 192
+
+balance_sheet:
+  period: "FY2026 (31 Oct 2026)"
+  short_term_debt: 1021
+  long_term_debt: 9008
+  lease_liabilities: 0
+  cash: 3598
+  short_term_investments: 1
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 6053, net_income: 2236, dividends: 0, buybacks_net: -232, equity_end: 9040, d_and_a: 295, capex: 280, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7058, net_income: 1333, dividends: 0, buybacks_net: -228, equity_end: 28180, d_and_a: 660, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 9765, net_income: 789, dividends: 0, buybacks_net: -1094, equity_end: 30530, d_and_a: 1822, capex: 258, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
