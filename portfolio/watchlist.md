@@ -217,6 +217,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PAYX](../industries/software/PAYX/research.md) | software | tailwind | $107.84 | 2026-12-17 | $85.67 | **$58.77** | 83.5% above | 6.6% | 46.5% | 68.1% | EV/OE 20.3x | 2026-12-18 |
 |  | [VIRT](../industries/asset_managers_brokers/VIRT/research.md) | asset_managers_brokers | neutral | $52.21 | 2026-12-19 | $46.61 | **$28.36** | 84.1% above | 4.6% | 39.9% | -0.3% | P/B 4.03x | 2026-12-22 |
 |  | [HD](../industries/retail/HD/research.md) | retail | neutral | $330.11 | 2026-12-17 | $261.03 | **$179.20** | 84.2% above | 7.5% | 642.3% | -25.6% | EV/OE 22.7x | 2026-12-18 |
+|  | [TPB](../industries/food_household/TPB/research.md) | food_household | neutral | $55.27 | 2026-12-21 | $61.13 | **$30.00** | 84.2% above | 6.6% | — | 12.8% | EV/OE 18.2x | 2026-12-22 |
 |  | [OLLI](../industries/retail/OLLI/research.md) | retail | positive | $98.18 | 2026-12-21 | $95.75 | **$53.20** | 84.5% above | 4.5% | 12.1% | -0.3% | EV/OE 23.0x | 2026-12-22 |
 |  | [LHX](../industries/aerospace_defense/LHX/research.md) | aerospace_defense | tailwind | $272.31 | 2026-12-21 | $240.64 | **$147.28** | 84.9% above | 7.7% | — | 7.2% | EV/OE 19.1x | 2026-12-22 |
 |  | [EVR](../industries/asset_managers_brokers/EVR/research.md) | asset_managers_brokers | neutral | $279.52 | 2026-12-19 | $215.62 | **$150.93** | 85.2% above | 6.3% | 31.8% | 15.2% | P/B 5.46x | 2026-12-22 |

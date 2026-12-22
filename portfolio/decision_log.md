@@ -5237,3 +5237,5 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 ## 2026-12-22 — IT — Watch, buy price $102.63
 - Biggest risk: AI replacing paid research; slower contract sales
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — TPB (Turning Point Brands) — Watch at $30.00 (Duet mid/small lane)
+- Price $55.27 (close 2026-12-21); ~6.6%/yr. Zig-Zag and Stoker's steady, pouch launch spending cut TTM operating income to $53m. EV ~18x owner earnings ~$65m; no net debt; 20c 12.8c fails.
