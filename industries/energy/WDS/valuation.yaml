@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# 1 WDS ADR = 1 ordinary share. Reports in USD. BHP Petroleum merger June 2022 (2019-2021 are Woodside alone).
+ticker: "WDS"
+name: "Woodside Energy Group Ltd (ADR)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Australian LNG (North West Shelf, Pluto, Scarborough from Q4 2026) + Gulf of Mexico oil; very large
+                           # Louisiana LNG build (28% done) and Trion (Mexico); LNG prices partly oil-linked; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and FY2025 balance sheet; Woodside half-year 2026 report (25 Aug 2026, via Motley Fool AU summary); Webull close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "H1 2026 underlying NPAT US$1.33B (+7%), reported US$1.67B, revenue US$7.45B, EBITDA US$4.65B, FCF US$0.35B; production 86.5 MMboe (-13%, turnarounds, cyclones); gearing 20.6% (target 10-20%). Interim dividend 57c (80% payout). Scarborough 98% complete, first LNG Q4 2026; Trion 64%; Louisiana LNG 28%. Cost cuts US$350M/yr from 2028. Net debt approximated from gearing (~US$9.3B incl. leases); TODO exact."
+
+market:
+  price: 20.98
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 1901
+
+balance_sheet:
+  period: "FY2025 balance sheet, debt adjusted to H1 2026 gearing 20.6% (net debt ~US$9.3B)"
+  short_term_debt: 941
+  long_term_debt: 14299
+  lease_liabilities: 0
+  cash: 5941
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 3929          # mainly Louisiana LNG partners (Stonepeak and others) [Reference]
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 4873, net_income: 343, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3600, net_income: -4028, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 6962, net_income: 1983, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 16817, net_income: 6498, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 13994, net_income: 1660, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 13179, net_income: 3573, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 12984, net_income: 2718, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3400  # [Inference] mid-cycle (~$70 Brent), unlevered: underlying NPAT ~US$2.5-3.0B (2025 normalized EPS
+                                   # $1.29 x 1.91B ≈ $2.5B; H1 2026 $1.33B with production down 13%) + Scarborough from 2027 +
+                                   # ~US$0.4B after-tax interest ≈ US$3.4B. Louisiana LNG spending treated as growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.30
+  growth_1_5: 0.05                 # [Inference] Scarborough (2027 full year), Trion (2028), Louisiana LNG (2029+), cost cuts
+  growth_6_10: 0.02
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

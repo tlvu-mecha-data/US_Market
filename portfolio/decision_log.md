@@ -7845,3 +7845,5 @@ Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnin
 - Price $11.88 (Webull 2026-12-22). Owner earnings ~$63M; EV ~$2.5B (~40x); no debt. Expected ~-1.8%/yr.
 - Main risk: government budget cuts or rules limiting phone-unlocking tools.
 - Write-up: industries/software/CLBT/.
+
+Watch, buy price $6.48 vs $20.98 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$3.4B. EV $53B, 15.6x. Exit 10x, MOS 30%. Intrinsic $16.24. Expected ~1.7%/yr. H1 2026 underlying NPAT $1.33B; gearing 20.6%; Scarborough first LNG Q4 2026.
