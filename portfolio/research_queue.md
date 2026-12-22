@@ -968,8 +968,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-13 | ~~EXEL~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.87 (price $68.01, ~-1%/yr) | 2026-12-22 |
 | HCS-14 | ~~ILMN~~ | life_science_tools | neutral | Duet | done | Done 2026-12-22: Watch, buy price $62.60 (price $237.82, ~-7%/yr) | 2026-12-22 |
 | HCS-15 | ~~HIMS~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Too hard (losses in 2026, compounded GLP-1 legal risk) | 2026-12-22 |
-| HCS-16 | CELH | beverages | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Celsius Holdings, Inc., beverages, public float $9.7B | 2026-12-22 |
-| HCS-17 | ACI | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Albertsons Companies, Inc., grocery, public float $7.8B | 2026-12-22 |
+| HCS-16 | ~~CELH~~ | beverages | neutral | Duet | done | Done 2026-12-22: Watch, buy price $16.81 (price $34.06, ~7%/yr) | 2026-12-22 |
+| HCS-17 | ACI | retail | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Albertsons Companies, Inc., grocery, public float $7.8B | 2026-12-22 |
 | HCS-18 | CHE | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Chemed Corp, home health and other health services, public float $7.0B | 2026-12-22 |
 | HCS-19 | BMRN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Biomarin Pharmaceutical Inc, pharma and biotech, public float $6.7B | 2026-12-22 |
 | HCS-20 | GMED | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Globus Medical Inc, medical devices and supplies, public float $6.6B | 2026-12-22 |

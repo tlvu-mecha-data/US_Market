@@ -191,6 +191,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BX](../industries/asset_managers_brokers/BX/research.md) | asset_managers_brokers | neutral | $113.67 | 2026-12-18 | $86.57 | **$56.27** | 102.0% above | 6.8% | 40.5% | — | EV/OE 25.5x | 2026-12-19 |
 |  | [CVCO](../industries/homebuilders/CVCO/research.md) | homebuilders | neutral | $650.08 | 2026-12-21 | $477.14 | **$321.72** | 102.1% above | 1.3% | 21.3% | 13.5% | EV/OE 23.9x | 2026-12-21 |
 |  | [ISRG](../industries/medical_devices/ISRG/research.md) | medical_devices | tailwind | $410.22 | 2026-12-17 | $289.74 | **$202.82** | 102.3% above | 5.5% | 15.9% | 27.2% | EV/OE 43.2x | 2026-12-18 |
+|  | [CELH](../industries/beverages/CELH/research.md) | beverages | neutral | $34.06 | 2026-12-21 | $35.27 | **$16.81** | 102.7% above | 7.0% | -13.9% | — | EV/OE 21.1x | 2026-12-22 |
 |  | [ABT](../industries/medical_devices/ABT/research.md) | medical_devices | tailwind | $103.69 | 2026-12-17 | $97.84 | **$51.16** | 102.7% above | 6.1% | 20.9% | 15.3% | EV/OE 21.0x | 2026-12-18 |
 |  | [GGG](../industries/industrial_machinery/GGG/research.md) | industrial_machinery | tailwind | $69.30 | 2026-12-17 | $48.69 | **$34.08** | 103.3% above | 4.0% | 26.1% | 14.3% | EV/OE 23.5x | 2026-12-18 |
 |  | [WINA](../industries/retail/WINA/research.md) | retail | neutral | $245.41 | 2026-12-17 | $171.99 | **$120.39** | 103.8% above | 6.9% | 239.6% | — | EV/OE 23.0x | 2026-12-18 |

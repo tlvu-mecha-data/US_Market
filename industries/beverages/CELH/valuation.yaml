@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CELH"
+name: "Celsius Holdings, Inc."
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # fashion-driven energy drinks; depends on PepsiCo for distribution (PepsiCo also holds $1.76B of preferred);
+                           # Monster and Red Bull far larger; growth now mostly from deals (Alani Nu 2025, Rockstar US rights)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21). TODO: preferred terms and deal amortization from the 10-K"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). PepsiCo's redeemable convertible preferred ($1,760m) is treated like debt in EV (it takes ~$100m a year of preferred dividends). Operating income before one-offs (distributor-change and deal costs ~$162m TTM) and deal amortization."
+
+market:
+  price: 34.06             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 254.9  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7
+  long_term_debt: 668
+  lease_liabilities: 0
+  cash: 701
+  short_term_investments: 0
+  operating_cash_needed: 130
+  minority_interest: 1760  # PepsiCo redeemable preferred, treated as a claim ahead of common
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 314, net_income: 4, dividends: 0, buybacks_net: , equity_end: 217, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 654, net_income: -199, dividends: 12, buybacks_net: , equity_end: 865, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1318, net_income: 182, dividends: 45, buybacks_net: , equity_end: 1089, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1356, net_income: 107, dividends: 38, buybacks_net: , equity_end: 1224, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2515, net_income: 64, dividends: 44, buybacks_net: 48, equity_end: 2941, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500   # UNLEVERED. TTM op. income $412m + one-offs ~$162m + deal amortization ~$80m [Inference] = ~$650m
+                                   # x (1 - 22%) = ~$507m; capex small
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.10                 # [Inference] energy-drink category +6-8%, share gains uncertain
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.20
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

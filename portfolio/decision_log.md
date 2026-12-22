@@ -3424,3 +3424,11 @@ Format:
   social inflation, profits above normal (TTM EPS $16.53 vs normal ~$12).
 - Method: P/B-ROE, book $70.33, normal ROE 17%, EPS ~$12 growing 5%, exit 1.6x, MOS 30%.
 - Review on: Q4 2026 results (Jan/Feb 2027).
+
+## 2026-12-22 — CELH (Celsius) — Watch at $16.81 (Duet)
+
+- Decision: Watch. Buy price $16.81 (20%-a-year price; intrinsic ~$35). Price $34.06; ~7%/yr.
+- Why: fast-growing energy-drink brand with PepsiCo distribution, but choppy profits (2022 loss, flat 2024), growth now bought
+  (Alani Nu), PepsiCo preferred $1.76B ahead of common. EV/OE ~21x.
+- Method: unlevered OE ~$500m; growth 10%/6%; exit 16x; MOS 35%. Webull.
+- Review on: FY2026 results (Feb 2027).
