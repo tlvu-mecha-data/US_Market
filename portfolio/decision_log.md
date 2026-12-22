@@ -5372,3 +5372,5 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 - Method: EV/owner earnings ~$520M unlevered (floor plan excluded); EV $6.24B = 12.0x; growth 4%/3%, exit 11x, MOS 40%.
 - Review on: Q4 2026 results (Jan 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — CNMD (CONMED) — Watch at $14.76 (Duet mid/small lane)
+- Price $43.96 (close 2026-12-21); ~6.7%/yr. Surgical tools, sales flat in 2026, dividend stopped, debt $816m. EV ~14x owner earnings ~$150m. Fails 20c.
