@@ -1093,8 +1093,8 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-264 | ~~MRTN~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.48 (price $11.77, ~7%/yr at mid-cycle) | 2026-12-22 |
 | IMS-265 | ~~MLKN~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Too hard: losses FY2022 and FY2025, debt $1.29B; no deep dive | 2026-12-22 |
 | IMS-266 | ~~DEC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas wells, losses 2021, 2022 and 2024; no deep dive | 2026-12-22 |
-| IMS-267 | APOG | materials | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Apogee Enterprises, Inc, $0.89B | 2026-12-22 |
-| IMS-268 | MTW | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Manitowoc Co Inc, $0.85B | 2026-12-22 |
+| IMS-267 | ~~APOG~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.61 (price $42.92, ~6.6%/yr) | 2026-12-22 |
+| IMS-268 | MTW | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Manitowoc Co Inc, $0.85B | 2026-12-22 |
 | IMS-269 | PLOW | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Douglas Dynamics, Inc, $0.85B | 2026-12-22 |
 | IMS-270 | ASTE | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Astec Industries Inc, $0.84B | 2026-12-22 |
 | IMS-271 | TTI | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Tetra Technologies Inc, $0.83B | 2026-12-22 |

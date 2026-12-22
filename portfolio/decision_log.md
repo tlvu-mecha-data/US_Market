@@ -9077,3 +9077,6 @@ ALGT (Allegiant Travel, now with Sun Country). Watch with no buy price for now: 
 - Price $48.23 (Webull 2026-12-22). Mall REIT; value ~$19.80 vs price; debt makes the 20% price negative. Expected ~-2%/yr.
 - Main risk: store closings and refinancing the debt at higher rates.
 - Write-up: industries/real_estate/CBL/.
+
+## 2026-12-22 — APOG — Watch, buy price $19.61 (Duet)
+- Price $42.92 (Dec 19 close), ~6.6%/yr. Firm owner earnings ~$87M vs EV ~$1.21B; profit down from ~$100M to $54M; debt $336M. Details: `industries/materials/APOG/`.
