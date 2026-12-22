@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "UMH"
+name: "UMH Properties, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # REIT owning ~140 manufactured-home communities in the Northeast and Midwest; also
+                           # sells and rents homes and holds a small portfolio of other REIT shares
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, cash flow quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $196M (2022), 221M, 241M, 262M (2025). Cash from operations $120M (2023), 82M, 82M (2025), TTM $83M, after building up homes for sale and rent; interest paid ~$31-39M. Spends $140-170M a year buying communities and rental homes, paid with new shares and debt. Debt $850M, preferred $340M (counted as debt), cash $38M, REIT securities $60M (non-operating)."
+
+market:
+  price: 14.46
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 86
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1190     # $850M debt + $340M preferred stock
+  lease_liabilities: 0
+  cash: 38
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 1
+  non_operating_assets: 60  # marketable REIT securities
+
+history:
+  - {year: 2022, revenue: 196, net_income: -36, dividends: 65, buybacks_net: 128, d_and_a: 49, capex: 108, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2023, revenue: 221, net_income: -9, dividends: 66, buybacks_net: -209, d_and_a: 56, capex: 162, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2024, revenue: 241, net_income: 2, dividends: 78, buybacks_net: -259, d_and_a: 60, capex: 141, sbc: , interest_expense: 31, other_adjustments: 0}
+  - {year: 2025, revenue: 262, net_income: 6, dividends: 92, buybacks_net: -48, d_and_a: 67, capex: 173, sbc: , interest_expense: 32, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 120 # UNLEVERED. Cash from operations + interest paid ≈ $122M TTM, ~$135M before the build-up
+                                  # of homes for sale; less ~$15M upkeep capex; use $120M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.06               # [Inference] rent increases ~5% plus filling empty sites with rental homes
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 17                 # [Guess] manufactured-housing REIT
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

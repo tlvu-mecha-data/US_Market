@@ -9082,3 +9082,7 @@ ALGT (Allegiant Travel, now with Sun Country). Watch with no buy price for now: 
 - Price $42.92 (Dec 19 close), ~6.6%/yr. Firm owner earnings ~$87M vs EV ~$1.21B; profit down from ~$100M to $54M; debt $336M. Details: `industries/materials/APOG/`.
 ## 2026-12-22 — VSTS — Watch, buy price $3.27 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 VSTS (Vestis, uniform and workplace supplies rental, Aramark spin-off 2023). Buy $3.27 vs $16.83 (Dec 21 close), expected ~1.3%/yr. EV ~$3.3B on ~$200M unlevered owner earnings that assumes some margin recovery; revenue $2.83B to $2.65B and net income $213M to $23M since the spin-off; dividend stopped 2025; debt ~$1.2B. Lean pass on Webull only. High risk, MOS 40%.
+## 2026-12-22 — UMH (UMH Properties) — Watch, buy price $4.02 (Duet)
+- Price $14.46 (Webull 2026-12-22). Manufactured-housing REIT, ~19x owner earnings. Expected ~8%/yr.
+- Main risk: growth that keeps needing new shares, so value per share rises slowly.
+- Write-up: industries/real_estate/UMH/.

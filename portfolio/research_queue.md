@@ -1401,8 +1401,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M255 | ~~RLJ~~ | real_estate | see industry | Duet | done | Watch, buy $3.53 vs $11.74 (~0%/yr) | 2026-12-22 |
 | M256 | ~~EFC~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and credit investor | 2026-12-22 |
 | M257 | ~~CBL~~ | real_estate | see industry | Duet | done | Watch, buy $11.88 vs $48.23 (~-2%/yr) | 2026-12-22 |
-| M258 | UMH | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; UMH PROPERTIES, INC., $1.24B | 2026-12-22 |
-| M259 | ALX | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; ALEXANDERS INC, $1.24B | 2026-12-22 |
+| M258 | ~~UMH~~ | real_estate | see industry | Duet | done | Watch, buy $4.02 vs $14.46 (~8%/yr) | 2026-12-22 |
+| M259 | ALX | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; ALEXANDERS INC, $1.24B | 2026-12-22 |
 | M260 | IIPR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; INNOVATIVE INDUSTRIAL PROPERTIES INC, $1.23B | 2026-12-22 |
 | M261 | AAT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; American Assets Trust, Inc., $1.18B | 2026-12-22 |
 | M262 | LADR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Ladder Capital Corp, $1.16B | 2026-12-22 |
