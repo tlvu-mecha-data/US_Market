@@ -7432,3 +7432,7 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Price $51.71 (Webull 2026-12-22). Owner earnings ~$172M; EV ~$3.1B (~18x); buy price set to the MOS price. Expected ~-1.4%/yr.
 - Main risk: $1.7B of debt on a ~6% margin if small-business spending slows.
 - Write-up: industries/media_entertainment/CMPR/.
+
+## 2026-12-22 — VYX — Too hard (Duet)
+- VYX: Too hard (changing shape). Revenue falling, ~2% GAAP margin.
+- Revisit: Two years of steady revenue on the new software-led model and GAAP operating margin above ~8%.
