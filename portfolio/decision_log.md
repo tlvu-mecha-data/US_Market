@@ -11667,3 +11667,6 @@ Read Q3 2026 results release (8-K Ex. 99.1). Finance arm now small after KKR/PIM
 
 - Second look: owner earnings ~$1.6B, EV ~$22B; reference value ~$24 vs $38.85 and no 20%-a-year price because of $12.9B debt and $3.6B partner stakes. Revisit after two stable years of occupancy.
 
+
+## 2026-12-22 — CALY — second look, Too hard to Watch at $7.80 (Duet)
+Callaway Golf. Q3 2026 release shows net cash ($433.5M cash, $76M debt) and a $195M kept investment after the Topgolf split. Mid-cycle owner earnings ~$145M (operating profit ~$190M x 0.76). Intrinsic $12.99, buy price $7.80 (margin of safety binds), price $16.96. Details: industries/restaurants_leisure/CALY/.
