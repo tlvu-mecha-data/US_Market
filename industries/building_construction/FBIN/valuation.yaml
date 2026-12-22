@@ -2,7 +2,7 @@
 # OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit before the "unusual" line (restructuring,
 # write-downs) was 595, 824, 801, 703, 779, 675 in 2020-25 (continuing business, cabinets spun off Dec 2022); TTM to Sep 2026
 # ~642. Normal ~720 after ~40/yr of recurring restructuring x (1-0.24) = ~547 + amortisation of deal intangibles after tax
-# ~57 = ~600. Stock pay is inside GAAP operating profit. Capex (110-260) vs depreciation (~120).
+# ~57 = ~600; cut to 540 after the Q3 2026 release (2026 guidance implies ~470). Stock pay is inside GAAP operating profit. Capex (110-260) vs depreciation (~120).
 ticker: FBIN
 name: Fortune Brands Innovations, Inc.
 industry: building_construction
@@ -12,7 +12,7 @@ too_hard_reason: ''
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements FY2019-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read; ; Q3 2026 results release (8-K Ex. 99.1, sec.gov, Oct 2026)
 notes: Duet revisit of a Too hard name (2026-12-22). Moen faucets and showers, Therma-Tru and Fiberon doors and decking, Master
   Lock and Yale/August smart locks. Net income 2020-22 includes the cabinets business spun off in Dec 2022 (extra items
   174, 213, 147). Charges of 240 (Q2 2026) and 141 (Q3 2026). Debt 2.30B, cash 0.23B (Sep 2026).
@@ -38,7 +38,7 @@ history:
 - {year: 2024, revenue: 4609, net_income: 472, dividends: 120, buybacks_net: 239, equity_end: 2422, d_and_a: 194, capex: 193, sbc: 0}
 - {year: 2025, revenue: 4463, net_income: 299, dividends: 121, buybacks_net: 252, equity_end: 2389, d_and_a: 194, capex: 112, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 600
+  normalized_owner_earnings: 540
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
