@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BL"
+name: "BlackLine, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # finance-close and accounts-receivable software for big companies; slowing growth, AI may change
+                           # how accounting teams work; $668M of convertible notes; stock fell from $59.57 to ~$26
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). GAAP operating profit TTM ~$41M (5.5%) after stock pay and ~$14M of restructuring/one-offs. 2024 net income inflated by a $43M tax benefit and a gain. Convertible notes counted as debt, so basic shares plus options used, not the diluted count that adds convert shares."
+
+market:
+  price: 26.24             # Webull intraday 2026-12-22 (52-week range $23.63-$59.57)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 60.0   # 57.4M basic at Q3 2026 + ~2.6M options/RSUs [Inference]; convert shares excluded (notes counted as debt)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 668.0
+  lease_liabilities: 2.3
+  cash: 211.5
+  short_term_investments: 320.4
+  operating_cash_needed: 60
+  minority_interest: 25.0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 425.7, net_income: -115.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 522.9, net_income: -29.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 590.0, net_income: 52.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 653.3, net_income: 161.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 700.4, net_income: 24.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 60  # UNLEVERED. TTM GAAP operating profit ~$41M + ~$14M one-offs + ~$20M acquired amortization = ~$75M
+                                 # x (1 - 21% tax) = ~$59M; stock pay (~$80M/yr [Reference]) left in as a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10               # [Inference] revenue +7%/yr plus margin gains (Q3 2026 operating margin 8.6% vs ~1% a year earlier)
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8              # buybacks (shares 73.5M diluted 2024 -> 57.4M basic now)
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

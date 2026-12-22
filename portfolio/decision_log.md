@@ -5385,3 +5385,8 @@ Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026
 - Price $109.60 (Webull close 2026-12-19), TTM EPS $5.46 (20x). Owner earnings ~$540m before interest (range $480-590m) on 82.5m economic shares incl. Amundi's convertible preferred; EV/OE ~18x. Expected ~4%/yr.
 - Strong acquisition-and-cost-cutting model, ROE 18-34%; 20c test fails per share (~9c).
 - Main risk: outflows from active funds; Amundi US integration. Write-up: industries/asset_managers_brokers/VCTR/.
+
+## 2026-12-22 — BL (BlackLine) — Watch, buy price $11.03 (Duet)
+- Price $26.24 (Webull 2026-12-22). Owner earnings ~$60M; EV ~$1.64B (~27x). Expected ~3%/yr.
+- Growth ~7%, GAAP operating margin ~5.5% TTM but rising; $668M convertible notes. Main risk: slow growth and AI.
+- Write-up: industries/software/BL/.
