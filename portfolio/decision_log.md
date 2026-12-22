@@ -6071,3 +6071,10 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Price $25.44 (Webull close 2026-12-19), TTM EPS $2.44 (10.4x), book $22.74/share (1.12x), 3.3% yield. Expected ~12.5%/yr.
 - ROA ~2%, one of the most efficient US banks; ROE ~11% on goodwill-heavy book. 20c test borderline (~20c from a low 2020 base).
 - Main risk: commercial real estate concentration and founder-CEO succession. Write-up: industries/banks/HOMB/.
+
+## 2026-12-22 — CVNA (Carvana) — Too hard (Duet)
+
+- Price $81.05 (Webull close 2026-12-21). Family control (Class B), related-party loan sales and services (DriveTime/Bridgecrest),
+  2025 short-seller allegations [Reference, unverified], 2022 near-failure; profit leans on loan-sale gains. ~51x unlevered owner
+  earnings (~$1.8B); generous-case intrinsic ~$76, reference buy ~$46.
+- Research: `industries/retail/CVNA/`.

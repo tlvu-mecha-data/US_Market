@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions (Class A + Class B, Up-C structure).
+
+ticker: "CVNA"
+name: "Carvana Co."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "management/governance and unpredictable cash flow: the founding Garcia family controls the company through high-vote Class B units; Carvana sells most of its car loans, partly to and through parties linked to the family (DriveTime/Bridgecrest), and a 2025 short-seller report alleged loan-quality and related-party problems [Reference, unverified]; it nearly failed in 2022 and restructured its debt in 2023. Profit depends heavily on gains from selling loans. Even on a generous growth case the price is far above a 20%-a-year price."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026. No 10-K/10-Q read in this lean pass (TODO: related-party notes, loan-sale gains, retail units). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $27.45B, op. income $2.35B (8.5%), net income to Class A $1.71B incl. a Q4 2025 tax benefit; Q3 2026 revenue $8.04B, op. income $661M. 2025: revenue $20.3B (+49%), a $2.25B non-operating charge and $2.78B tax benefit in Q4 2025 [Inference: tax receivable agreement / valuation allowance release]. Debt $5.23B, cash+ST inv $3.61B, minority (Class B) $1.30B book (30 Sep 2026). 1,102M total shares. No dividend."
+
+market:
+  price: 81.05             # USD per share, Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 1103
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 354
+  long_term_debt: 4874
+  lease_liabilities: 0
+  cash: 3049
+  short_term_investments: 557
+  operating_cash_needed: 500
+  minority_interest: 0      # Class B counted in the share total instead
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 5587, net_income: -171, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 12814, net_income: -135, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 13604, net_income: -1587, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 10771, net_income: 450, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 13673, net_income: 210, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 20322, net_income: 1407, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+# 2023 net income includes a ~$0.9B gain on debt exchange; 2025 includes a large tax benefit
+
+assumptions:
+  normalized_owner_earnings: 1800  # UNLEVERED, all shareholders. TTM op. income $2.35B x (1 - 24% normal tax) = ~$1.79B. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.25                 # [Inference] generous: revenue grew ~45% TTM
+  growth_6_10: 0.12
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
