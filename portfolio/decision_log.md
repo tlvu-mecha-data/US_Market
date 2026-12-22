@@ -3235,3 +3235,6 @@ Format:
 - Why: deal-built #3 food distributor; ROE ~9%, profit flat FY2023-26 while debt rose to $6.8B; EV/OE ~29x.
 - Method: unlevered OE ~$850m; growth 9%/6%; exit 18x; reinvestment return 10%. Webull.
 - Review on: Q2 FY2027 results (Feb 2027).
+## 2026-12-22 — CRWD — Too hard (reference $16.81)
+- Biggest risk: Stock pay eats nearly all cash flow
+- Write-up: see the company folder (Duet tech lane).
