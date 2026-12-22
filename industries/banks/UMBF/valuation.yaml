@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: UMBF
+name: UMB Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $13.20 (8.7x), book $103.39/share (1.11x). ROE on start-of-year book 8.2-14.9% 2016-25, rising (12.1-14.9% 2022-25). Bought Heartland Financial in 2025 with new shares (book per share jumped
+  to $101). Normal ROE 12.5%.
+market:
+  price: 114.77
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 76
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.22
+  dividends: 0.97
+  buybacks_net: null
+  equity_end: 39.51
+- year: 2017
+  revenue: null
+  net_income: 4.96
+  dividends: 1.01
+  buybacks_net: null
+  equity_end: 43.72
+- year: 2018
+  revenue: null
+  net_income: 3.93
+  dividends: 1.17
+  buybacks_net: null
+  equity_end: 45.37
+- year: 2019
+  revenue: null
+  net_income: 4.96
+  dividends: 1.21
+  buybacks_net: null
+  equity_end: 53.09
+- year: 2020
+  revenue: null
+  net_income: 5.93
+  dividends: 1.25
+  buybacks_net: null
+  equity_end: 62.84
+- year: 2021
+  revenue: null
+  net_income: 7.24
+  dividends: 1.31
+  buybacks_net: null
+  equity_end: 64.95
+- year: 2022
+  revenue: null
+  net_income: 8.86
+  dividends: 1.45
+  buybacks_net: null
+  equity_end: 55.2
+- year: 2023
+  revenue: null
+  net_income: 7.18
+  dividends: 1.53
+  buybacks_net: null
+  equity_end: 63.85
+- year: 2024
+  revenue: null
+  net_income: 8.99
+  dividends: 1.57
+  buybacks_net: null
+  equity_end: 71.02
+- year: 2025
+  revenue: null
+  net_income: 9.29
+  dividends: 1.62
+  buybacks_net: null
+  equity_end: 101.28
+financial:
+  bvps: 103.39
+  sustainable_roe: 0.125
+  retention: 0.85
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

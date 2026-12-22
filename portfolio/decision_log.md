@@ -4638,3 +4638,8 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 ## 2026-12-22 — AVPT (AvePoint) — Too hard (Duet)
 - Price $19.09 (Webull 2026-12-22). Revenue $488M TTM (+~27%) but GAAP operating profit only $49M (~10%) after stock pay; ~100x owner earnings; GAAP profitable only since 2025; built on Microsoft 365.
 - Revisit if GAAP operating margin passes ~20% while growth stays above ~15%.
+
+## 2026-12-22 — UMBF (UMB Financial) — Watch, buy price $96.40 (Duet)
+- Price $114.77 (Webull close 2026-12-19), TTM EPS $13.20 (8.7x), book $103.39/share (1.11x). Expected ~15.8%/yr.
+- EPS +12.5%/yr 2016-25; ROE rising to 12-15%; low-cost deposits from fee businesses. 20c test fails per share (~11c, merger costs).
+- Main risk: Heartland merger integration. Write-up: industries/banks/UMBF/.

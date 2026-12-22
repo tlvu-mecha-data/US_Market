@@ -907,8 +907,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-27 | ~~BRX~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.86 (~3.4%/yr at $29.42) | 2026-12-22 |
 | FM-28 | ~~WTFC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $97.24 (~13.1%/yr at $130.65) | 2026-12-22 |
 | FM-29 | ~~RHP~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.66 (~5%/yr at $127.32) | 2026-12-22 |
-| FM-30 | UMBF | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): UMB Financial, regional bank, 8.7B | 2026-12-22 |
-| FM-31 | SSB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SouthState, regional bank, 8.4B | 2026-12-22 |
+| FM-30 | ~~UMBF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $96.40 (~15.8%/yr at $114.77) | 2026-12-22 |
+| FM-31 | SSB | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SouthState, regional bank, 8.4B | 2026-12-22 |
 | FM-32 | BPOP | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Popular, Puerto Rico bank, 8.1B | 2026-12-22 |
 | FM-33 | VIRT | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Virtu Financial, market maker, 8.1B | 2026-12-22 |
 | FM-34 | ONB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Old National, Midwest regional bank, 8.0B | 2026-12-22 |
