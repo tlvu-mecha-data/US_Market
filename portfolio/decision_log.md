@@ -8450,3 +8450,7 @@ Harmony Gold (South Africa, deep-level gold mines plus copper projects; fiscal y
 
 ## 2026-12-22 — GGB — Watch, buy price $2.86 (Duet, large industrials/materials/energy/utilities lane)
 Gerdau (Brazil/US long steel, preferred ADS). Buy price $2.86 vs $4.33 (Dec 21 close), expected ~10.3%/yr if profit returns to mid-cycle. ~9x mid-cycle unlevered owner earnings of ~$1.06B (net income ~BRL 4.5B + after-tax interest). Low debt, ~0.8x book, buybacks; but profit fell every year from BRL 15.5B (2021) to 1.4B (2025) while capex rose to 6.7B. Lean pass on Webull only. High risk, MOS 40%, exit 8x, 11% discount.
+## 2026-12-22 — VSNT (Versant) — Watch, buy price $7.95 (Duet)
+- Price $40.59 (Webull 2026-12-22). Owner earnings ~$860M; EV ~$7.9B (~9x); profit falling ~7%/yr assumed. Expected ~-5%/yr.
+- Main risk: cord-cutting shrinking cable fees faster than costs can be cut.
+- Write-up: industries/media_entertainment/VSNT/.

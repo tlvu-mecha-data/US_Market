@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "VSNT"
+name: "Versant Media Group, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cable TV networks spun off from Comcast (USA Network, CNBC, MSNBC/MS NOW, E!, Golf Channel,
+                           # Syfy, Oxygen) plus Fandango and GolfNow [Reference]; pay-TV subscribers falling every year
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2025 (carve-out), quarters Q3 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue $7.45B (2023), $7.06B (2024), $6.69B (2025), ~$6.54B TTM. GAAP operating profit $2.07B, $1.84B, $1.27B, ~$1.12B TTM (Q3 2026 only $110M). Debt $2.93B taken on at the spin-off; cash $1.05B. Dividend $0.375 a quarter; shares down from 145.8M to 136.6M."
+
+market:
+  price: 40.59             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 138.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 113
+  long_term_debt: 2813
+  lease_liabilities: 0
+  cash: 1051
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 110
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 7445, net_income: 1539, dividends: 0, buybacks_net: 0, d_and_a: 991, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 7062, net_income: 1363, dividends: 0, buybacks_net: 0, d_and_a: 989, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 6688, net_income: 930, dividends: 0, buybacks_net: 0, d_and_a: 1010, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 860 # UNLEVERED. TTM GAAP operating profit ~$1,118M × (1 − 23% tax) ≈ $860M; ~$1B a year of
+                                 # depreciation and amortization left in as a cost because much of it is likely content
+                                 # and rights spending [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: -0.07              # [Inference] operating profit fell ~18% a year 2023-2025 as cable homes shrink
+  growth_6_10: -0.05
+  terminal_growth: -0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 5                  # [Guess] declining linear TV
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

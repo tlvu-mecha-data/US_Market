@@ -1216,8 +1216,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M-note4 | — | — | — | Duet | note | Added 2026-12-22 21:00 UTC: foreign tech and communication companies listed in the US (20-F filers in the industry file), profitable on Webull TTM, ~$0.2-15B market value, biggest first. Left out as losses on Webull TTM: KC, IQ, VNET, SIFY, PSQL, LSPD, SSYS, LPL, IHS, TSAT, PONY, WRD, SMWB, HUYA, PERI, DQ, LAES, SILC, ARQQ, CRNT, POET, SOPH, MFI, HQ; WPP (loss, left to media lane if wanted); under ~$0.2B: RDCM and smaller. | 2026-12-22 |
 | M180 | ~~ONTO~~ | semiconductors | see industry | Duet | done | Watch, buy $103.61 vs $168.945 (~8%/yr) | 2026-12-22 |
 | M181 | ~~TTMI~~ | tech_hardware | see industry | Duet | done | Watch, buy $31.22 vs $69.25 (~4%/yr) | 2026-12-22 |
-| M182 | VSNT | media_entertainment | see industry | Duet | in progress | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; Versant Media Group, Inc., $5.55B | 2026-12-22 |
-| M183 | NOVT | tech_hardware | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; NOVANTA INC, $5.27B | 2026-12-22 |
+| M182 | ~~VSNT~~ | media_entertainment | see industry | Duet | done | Watch, buy $7.95 vs $40.59 (~-5%/yr) | 2026-12-22 |
+| M183 | NOVT | tech_hardware | see industry | Duet | in progress | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; NOVANTA INC, $5.27B | 2026-12-22 |
 | M184 | SIMO | semiconductors | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Silicon Motion Technology CORP, $5.24B | 2026-12-22 |
 | M185 | OLED | tech_hardware | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; UNIVERSAL DISPLAY CORP \PA\, $3.34B | 2026-12-22 |
 | M186 | AD | telecom_cable | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; ARRAY DIGITAL INFRASTRUCTURE, INC., $3.29B | 2026-12-22 |
