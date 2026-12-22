@@ -1,2 +1,3 @@
 # MMI reading log
 - 2026-12-22: Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 earnings release (finviz copy of the 8-K); snapshot $21.82. Buy $18.12, ~16%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (Feb 13, 2026; same figures as the 10-K): revenue $755.2M, operating loss $13.7M after $24.2M stock pay, adjusted EBITDA $24.6M; cash and marketable securities ~$387M excluding restricted cash, no debt; 38.4M shares at year end after $26.9M of buybacks (38.3M used). Owner earnings stay on the 2019-2025 cycle-average operating profit (~$55-60M x 0.75 = $45M), as 2025 was still near the bottom. Buy price $18.12 held.

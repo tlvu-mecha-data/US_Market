@@ -10596,3 +10596,6 @@ These write-ups were already built from the latest company results filings, and 
 ## 2026-12-22 — AMTM — note (Duet, industrials/materials/energy/utilities quality check)
 Our filing check found the FY2026 figures matched (buy $12.31). The mid/small lane's stock pay fix, merged at the same time, raised owner earnings 780 → 820 and the buy price to $13.63; that later figure stands.
 
+
+## 2026-12-22 — MMI — annual-report check (Duet)
+- Checked against the FY2025 annual results (Feb 13, 2026; same figures as the 10-K): revenue $755.2M, operating loss $13.7M after $24.2M stock pay, adjusted EBITDA $24.6M; cash and marketable securities ~$387M excluding restricted cash, no debt; 38.4M shares at year end after $26.9M of buybacks (38.3M used). Owner earnings stay on the 2019-2025 cycle-average operating profit (~$55-60M x 0.75 = $45M), as 2025 was still near the bottom. Buy price $18.12 held.

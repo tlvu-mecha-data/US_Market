@@ -52,3 +52,7 @@ See valuation.md. EV ~$520M (38.3M shares × $21.82 − $186M spare cash − $12
 **Watch.** A debt-free cyclical at a low point; about 20% above the buy price. Main risk: rates staying high so property sales stay slow for years.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 13, 2026; same figures as the 10-K): revenue $755.2M, operating loss $13.7M after $24.2M stock pay, adjusted EBITDA $24.6M; cash and marketable securities ~$387M excluding restricted cash, no debt; 38.4M shares at year end after $26.9M of buybacks (38.3M used). Owner earnings stay on the 2019-2025 cycle-average operating profit (~$55-60M x 0.75 = $45M), as 2025 was still near the bottom. Buy price $18.12 held.
