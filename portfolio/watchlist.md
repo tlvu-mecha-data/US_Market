@@ -166,6 +166,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [L](../industries/conglomerates/L/research.md) | conglomerates | neutral | $103.92 | 2026-12-21 | $77.65 | **$54.35** | 91.2% above | 5.9% | 8.4% | — | P/B 1.15x | 2026-12-21 |
 |  | [ENSG](../industries/healthcare_services/ENSG/research.md) | healthcare_services | neutral | $194.11 | 2026-12-17 | $168.29 | **$100.98** | 92.2% above | 6.8% | 20.3% | 16.5% | EV/OE 29.0x | 2026-12-19 |
 |  | [NWSA](../industries/media_entertainment/NWSA/research.md) | media_entertainment | headwind | $26.42 | 2026-12-21 | $20.69 | **$13.70** | 92.9% above | 4.2% | 6.8% | 24.5% | EV/OE 21.0x | 2026-12-21 |
+|  | [DASH](../industries/internet_platforms/DASH/research.md) | internet_platforms | tailwind | $175.56 | 2026-12-21 | $151.62 | **$90.97** | 93.0% above | 7.3% | — | — | EV/OE 49.8x | 2026-12-22 |
 |  | [DKS](../industries/retail/DKS/research.md) | retail | neutral | $129.50 | 2026-12-21 | $137.57 | **$67.00** | 93.3% above | 7.4% | 45.4% | 22.3% | EV/OE 13.6x | 2026-12-22 |
 |  | [TJX](../industries/retail/TJX/research.md) | retail | neutral | $138.80 | 2026-12-17 | $102.44 | **$71.71** | 93.6% above | 5.2% | 63.4% | 271.4% | EV/OE 27.1x | 2026-12-18 |
 |  | [SYK](../industries/medical_devices/SYK/research.md) | medical_devices | tailwind | $290.88 | 2026-12-17 | $289.58 | **$150.20** | 93.7% above | 6.4% | 16.4% | 23.9% | EV/OE 22.1x | 2026-12-18 |
@@ -374,7 +375,6 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VEEV](../industries/software/VEEV/research.md) | software | tailwind | $265.42 | 2026-12-17 | $133.63 | **$93.54** | 183.7% above | -7.2% | 16.1% | 18.7% | EV/OE 49.0x | 2026-12-18 |
 |  | [IBKR](../industries/asset_managers_brokers/IBKR/research.md) | asset_managers_brokers | neutral | $81.37 | 2026-12-18 | $40.92 | **$28.64** | 184.1% above | 7.8% | 19.4% | 39.6% | P/B 5.93x | 2026-12-19 |
 |  | [ABNB](../industries/internet_platforms/ABNB/research.md) | internet_platforms | tailwind | $182.45 | 2026-12-17 | $92.07 | **$63.99** | 185.1% above | -7.0% | 35.2% | — | EV/OE 44.3x | 2026-12-18 |
-|  | [DASH](../industries/internet_platforms/DASH/research.md) | internet_platforms | tailwind | $175.56 | 2026-12-21 | $95.74 | **$61.48** | 185.6% above | -5.2% | 6.8% | — | EV/OE 74.7x | 2026-12-22 |
 |  | [RCL](../industries/restaurants_leisure/RCL/research.md) | restaurants_leisure | neutral | $318.11 | 2026-12-21 | $243.20 | **$111.13** | 186.2% above | 2.6% | — | — | EV/OE 21.9x | 2026-12-21 |
 |  | [WCN](../industries/business_services/WCN/research.md) | business_services | neutral | $169.62 | 2026-12-18 | $94.38 | **$59.23** | 186.4% above | 1.7% | 10.7% | 91.5% | EV/OE 32.4x | 2026-12-21 |
 |  | [CCL](../industries/restaurants_leisure/CCL/research.md) | restaurants_leisure | neutral | $31.09 | 2026-12-21 | $27.44 | **$10.85** | 186.7% above | 5.5% | 24.2% | — | EV/OE 15.5x | 2026-12-22 |
