@@ -36,3 +36,9 @@ exit, expected return ~8.8% a year.
 
 ## 6. Decision
 **Watch, buy price $203.69.** Cheaper than AON on EV/OE, but slower growth.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results release (finviz copy): revenue $2.46B, up 8% (4% organic); diluted EPS $3.24, adjusted $3.63 (nine months $8.76 and $10.70); adjusted operating margin 21.9%; nine-month free cash flow $1.064B (Q4 is the seasonally biggest quarter); $220M of buybacks in Q3, 2026 buybacks above $1.0B; 94M diluted shares; bought Newfront (~$250M revenue) and Cushon.
+- [Inference] Our ~$1.9B owner earnings fit a full-year adjusted EPS near $18 and free cash flow near $1.6-1.8B less bolt-on deals. Inputs hold.
+- Result: buy price **$203.69 held**; ~8.8% a year at $348.54. Still Watch.
