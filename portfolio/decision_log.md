@@ -7100,3 +7100,6 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Decision: Too hard (losing ~$420M a year). What-if intrinsic ~$103 vs $177.04 (Dec 21 close).
 - Why: losses barely shrinking; negative equity; ~24x sales.
 - Review on: first year of positive free cash flow.
+## 2026-12-22 — MGEE — Watch $33.02 vs $74.73; 1.9x book at ~10.5% ROE; ~4.8%/yr; 20c ~14c (fails)
+- Biggest risk: price; rate approvals
+- Write-up: see the company folder (Duet mid/small cap lane).

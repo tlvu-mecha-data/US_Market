@@ -1,0 +1,46 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: MGEE
+name: MGE Energy, Inc.
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated electric and gas utility for Madison, Wisconsin and nearby
+  counties [Reference]. EPS up every year 2020-2025 ($2.60 to $3.72), TTM $4.33. Q3 2026 debt 934, equity 1,481, 37.8M shares.
+market:
+  price: 74.73
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 36.9
+balance_sheet:
+  short_term_debt: 56
+  long_term_debt: 878
+  lease_liabilities: 0
+  cash: 11
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 607, net_income: 106, dividends: 55, buybacks_net: 0, equity_end: 1050, d_and_a: 77, capex: 0, sbc: 0}
+- {year: 2022, revenue: 715, net_income: 111, dividends: 58, buybacks_net: 0, equity_end: 1110, d_and_a: 86, capex: 0, sbc: 0}
+- {year: 2023, revenue: 690, net_income: 118, dividends: 60, buybacks_net: 0, equity_end: 1170, d_and_a: 100, capex: 0, sbc: 0}
+- {year: 2024, revenue: 677, net_income: 121, dividends: 64, buybacks_net: 0, equity_end: 1230, d_and_a: 109, capex: 0, sbc: 0}
+- {year: 2025, revenue: 744, net_income: 136, dividends: 68, buybacks_net: 0, equity_end: 1380, d_and_a: 114, capex: 0, sbc: 0}
+financial:
+  bvps: 39.17               # [Fact] equity $1,481m at 30 Sep 2026 / 37.82m shares (Webull)
+  sustainable_roe: 0.105    # [Inference] ROE on start-of-year equity ~10-11% in 2021-25, ~11.7% TTM
+  retention: 0.55           # [Fact] dividend ~$1.90 a year vs EPS ~$4.10
+  eps_normalized: 4.10      # [Inference] 2025 EPS $3.72, TTM $4.33 (a strong year)
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.6              # [Inference] ~15x year-5 EPS at ~10.5% ROE; trades at ~1.9x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated, one service area)
