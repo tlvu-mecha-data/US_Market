@@ -6911,3 +6911,9 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $43.26 (Webull 2026-12-22). GAAP EPS $0.23 TTM, P/E ~186.
 - Revisit: Two years of GAAP operating margin above ~8%.
 Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$620M (2026 adjusted EBITDA ~$1.0B). EV $14.7B, 23.7x. Data-center backlog ~$4.5B incl. Amazon ~$2.4B 2027-28. Growth 10% yrs 1-5, exit 18x, MOS 35% (high risk). Intrinsic $207.90. Expected ~8.3%/yr. Fails 20-cent test.
+
+## 2026-12-22 — RKT (Rocket Companies) — Too hard (Duet)
+
+- Decision: Too hard (rule 8, cannot normalise a cyclical). Price $15.68, ~$44.5B market value.
+- Why: pre-tax profit swung from $9.5B (2020) to losses (2023, 2025); bought Redfin and Mr. Cooper in 2025, so normal earnings are unknown; 2022-25 average pre-tax ~$0.2B.
+- Review when: two full years of combined results with servicing profit through a slow mortgage year.
