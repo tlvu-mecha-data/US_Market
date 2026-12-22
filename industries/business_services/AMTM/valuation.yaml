@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends ~Oct 1.
+# OE basis: [Inference] FY2026 operating profit 627 + 21 one-offs = 648 x (1-0.22) = 505 + ~330 deal amortisation (cash-flow D&A 409,
+# little equipment) - ~40 stock pay = ~795; cross-check CFO 627 - capex 44 + after-tax interest ~196 = ~780. Use 780.
+ticker: AMTM
+name: Amentum Holdings, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2022-2026 (fiscal years end ~Oct 1), FY2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Government services contractor (engineering, nuclear and environmental
+  cleanup, space, intelligence, military logistics) formed in Sept 2024 by merging Amentum with Jacobs' government services unit
+  [Reference]. Losses FY2022-24 under heavy deal debt; debt cut from ~$4.7B to 3,531 [Fact; Reference]. Goodwill and intangibles
+  7,277 of 11,162 assets. Cash 521. Revenue -4% in FY2026 after a divestiture [Fact; Reference].
+market:
+  price: 25.04
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 245
+balance_sheet:
+  short_term_debt: 53
+  long_term_debt: 3478
+  lease_liabilities: 0
+  cash: 521
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 92
+  non_operating_assets: 0
+history:
+- {year: 2024, revenue: 8388, net_income: -82, dividends: 0, buybacks_net: 0, equity_end: 4500, d_and_a: 251, capex: 11, sbc: 0}
+- {year: 2025, revenue: 14393, net_income: 66, dividends: 0, buybacks_net: 0, equity_end: 4600, d_and_a: 519, capex: 27, sbc: 0}
+- {year: 2026, revenue: 13825, net_income: 338, dividends: 0, buybacks_net: 0, equity_end: 4880, d_and_a: 409, capex: 44, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 780
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

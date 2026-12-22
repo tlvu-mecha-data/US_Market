@@ -4858,3 +4858,10 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 - Price $52.21 (Webull close 2026-12-19), TTM EPS $6.82 (7.7x, high-volatility year). Normal EPS ~$3.6. Expected ~4.6%/yr on normal earnings.
 - Profit swings with market volatility; 20c test not meaningful. High risk, 35% margin.
 - Main risk: quiet markets and rules on retail order routing. Write-up: industries/asset_managers_brokers/VIRT/.
+## 2026-12-22 — AMTM (Amentum) — Watch at $12.31 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $12.31 (20%-a-year price; intrinsic $29.70). Price $25.04 (2026-12-19); ~9.1%/yr expected.
+- Why: government services contractor, ~12x owner earnings, debt falling; but thin margins, federal budget and re-bid risk, short
+  record since the 2024 merger, $3.5B debt, goodwill-heavy.
+- Method: EV/owner earnings ~$780M; EV $9.4B = 12.0x; growth 3%, exit 11x, MOS 35%. Webull FY2022-26.
+- Review on: Q1 FY2027 results (Feb 2027).
