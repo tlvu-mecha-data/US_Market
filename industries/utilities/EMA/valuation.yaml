@@ -1,0 +1,44 @@
+# Input for tools/valuation.py. Units: USD millions unless noted (history in CAD millions). Price: USD per share. Shares: millions.
+# Emera reports in CAD; per-share book and EPS converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17).
+ticker: "EMA"
+name: "Emera Incorporated"
+industry: "utilities"
+type: financial            # valued like other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # ~95% regulated (Tampa Electric ~60%+ of earnings, Nova Scotia Power, Peoples Gas, New Mexico Gas);
+                           # all-share merger with Canadian Utilities/ATCO pending (close H2 2027); Nova Scotia regulation and
+                           # affordability pressure; heavy equity issuance; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (CAD) and Q3 2026 balance sheet; Emera Q3 2026 results (6 Nov 2026) and Canadian Utilities/ATCO merger release (6 Oct 2026), 6-K exhibits on sec.gov; Finviz summary of Q3 call. Webull close 2026-12-21. Foreign filer (40-F/6-K); SEC EDGAR companyfacts not used."
+notes: "Q3 2026 adjusted EPS C$0.85 (C$0.88 a year ago); YTD C$2.90 (C$2.94). EPS growth guide 5-7%/yr off 2024; rate base growth raised to 7.5-8.5%; capital plan C$21.5B 2027-31, ~82% Florida. Dividend raised ~1%. ~C$600M/yr new equity 2027-29. Merger: 0.755 Emera shares per CU Class A, 0.819 per Class B, 0.865 per ATCO share + New ATCO; Emera holders ~60% after; close Q3/Q4 2027. Common equity Q3 2026 C$12,939M (total 14,361 less C$1,422M preferred) / 308.24M shares."
+
+market:
+  price: 50.84
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 308
+
+history:   # CAD millions; net income to common; equity_end = common equity (total less preferred)
+  - {year: 2019, revenue: 6111, net_income: 663, dividends: , buybacks_net: , equity_end: 7562, d_and_a: 903, capex: }
+  - {year: 2020, revenue: 5506, net_income: 938, dividends: , buybacks_net: , equity_end: 8200, d_and_a: 881, capex: }
+  - {year: 2021, revenue: 5765, net_income: 510, dividends: , buybacks_net: , equity_end: 8694, d_and_a: 902, capex: }
+  - {year: 2022, revenue: 7588, net_income: 945, dividends: , buybacks_net: , equity_end: 10005, d_and_a: 952, capex: }
+  - {year: 2023, revenue: 7563, net_income: 978, dividends: , buybacks_net: , equity_end: 10652, d_and_a: 1049, capex: }
+  - {year: 2024, revenue: 7200, net_income: 494, dividends: , buybacks_net: , equity_end: 11855, d_and_a: 1162, capex: }
+  - {year: 2025, revenue: 8776, net_income: 1014, dividends: , buybacks_net: , equity_end: 11960, d_and_a: 1294, capex: }
+
+financial:
+  bvps: 29.05               # [Fact-based] common equity C$12,939M / 308.24M shares = C$41.98 at 1.4449
+  sustainable_roe: 0.09     # [Inference] 2026 adjusted EPS ~C$3.58 / start-2026 book C$39.6 ≈ 9.0%; GAAP 4-9% in 2021-25
+  retention: 0.18           # [Fact-based] dividend ~C$2.93 vs adjusted EPS ~C$3.58
+  eps_normalized: 2.48      # [Inference] 2026 adjusted EPS ~C$3.58 (YTD C$2.90 + Q4 ~C$0.68) at 1.4449
+  growth_1_5: 0.05          # [Inference] guide 5-7%, low end likely with ~C$600M/yr new shares
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.09
+  exit_pb: 1.6              # [Inference] trades ~1.75x common book, ~14x adjusted EPS; FTS 1.7x
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

@@ -806,6 +806,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SNPS](../industries/software/SNPS/research.md) | software | tailwind | $472.57 | 2026-12-21 | $253.38 | **$185.55** | 154.7% above | 0.4% | 8.8% | -35.9% | EV/OE 40.7x | 2026-12-22 |
 |  | [HPQ](../industries/tech_hardware/HPQ/research.md) | tech_hardware | headwind | $31.09 | 2026-12-21 | $29.72 | **$12.20** | 154.9% above | 2.3% | — | — | EV/OE 12.8x | 2026-12-22 |
 |  | [JBHT](../industries/transportation/JBHT/research.md) | transportation | neutral | $219.34 | 2026-12-17 | $135.86 | **$85.95** | 155.2% above | 0.4% | 21.8% | 6.6% | EV/OE 31.3x | 2026-12-18 |
+|  | [EMA](../industries/utilities/EMA/research.md) | utilities | tailwind | $50.84 | 2026-12-21 | $28.43 | **$19.90** | 155.4% above | 4.2% | 8.0% | 2.0% | P/B 1.75x | 2026-12-22 |
 |  | [WELL](../industries/real_estate/WELL/research.md) | real_estate | neutral | $255.56 | 2026-12-22 | $166.72 | **$100.03** | 155.5% above | 5.6% | 2.3% | — | EV/OE 41.6x | 2026-12-22 |
 |  | [AMKR](../industries/semiconductors/AMKR/research.md) | semiconductors | neutral | $32.41 | 2026-12-22 | $30.43 | **$12.66** | 155.9% above | 0.2% | 16.3% | 1.7% | EV/OE 17.0x | 2026-12-22 |
 |  | [DUK](../industries/utilities/DUK/research.md) | utilities | tailwind | $125.64 | 2026-12-21 | $70.12 | **$49.08** | 156.0% above | 7.6% | 7.7% | — | P/B 1.77x | 2026-12-22 |

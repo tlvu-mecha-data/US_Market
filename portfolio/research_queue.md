@@ -582,7 +582,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-123 | ~~PKX~~ | materials | neutral | Duet | done | Lean pass Duet 2026-12-22: Watch, buy $17.51 vs $51.66 per ADR (~8.4%/yr; P/B 0.39 but ROE ~1-2% in 2024-25; fails 20c). Risk: Chinese steel exports, money-losing battery materials | 2026-12-22 |
 | IM-124 | ~~YPF~~ | energy | neutral | Duet | done | Done Duet 2026-12-22: Too hard (unpredictable cash flow / regulation): Argentine state 51%, losses in 2020, 2023 and 2025 (ARS 1.09T loss in 2025 after write-downs), ARS inflation makes history unreadable, fuel-price and FX controls; Vaca Muerta growth real but 5-10 year profit not estimable | 2026-12-22 |
 | IM-125 | ~~GFL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $15.62 (price $38.45, ~6.3%/yr) | 2026-12-22 |
-| IM-126 | EMA | utilities | tailwind | Duet | to do | Large lane, no write-up yet: Emera (Canada, utilities incl. Tampa Electric), $15.7B (Webull 2026-12-22) | 2026-12-22 |
+| IM-126 | ~~EMA~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $19.90 (price $50.84, ~4.2%/yr); re-value after the Canadian Utilities/ATCO merger closes | 2026-12-22 |
 | IM-127 | SQM | materials | neutral | Duet | to do | Large lane, no write-up yet: SQM (Chile, lithium, iodine, fertilizer), $13.9B; from IMS-164 (Webull 2026-12-22) | 2026-12-22 |
 | IM-128 | PAAS | materials | neutral | Duet | to do | Large lane, no write-up yet: Pan American Silver (Canada), $13.7B; from IMS-165 (Webull 2026-12-22) | 2026-12-22 |
 | IM-129 | PAC | transportation | tailwind | Duet | to do | Large lane, no write-up yet: Grupo Aeroportuario del Pacifico (Mexico, airports), $13.3B; from IMS-166 (Webull 2026-12-22) | 2026-12-22 |

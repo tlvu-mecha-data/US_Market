@@ -8249,3 +8249,6 @@ GFL Environmental (Canada, solid waste). Buy price $15.62 vs $38.45 (Dec 21 clos
 ## 2026-12-22 — TFPM — Watch $11.62 vs $30.48; ~29x owner earnings at a lower gold price; ~4%/yr
 - Biggest risk: gold price falling from near a record
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+
+## 2026-12-22 — EMA — Watch, buy price $19.90 (Duet, large industrials/materials/energy/utilities lane)
+Emera (Canada, regulated utilities, mostly Tampa Electric). Buy price $19.90 vs $50.84 (Dec 21 close), expected ~4.2%/yr. 1.75x common book for ~9% ROE (2026 adjusted EPS ~C$3.58). All-share merger with Canadian Utilities and ATCO announced Oct 2026 (Emera holders ~60%, close H2 2027); valued standalone, re-value after close. Pays ~80% of EPS, shares +25% since 2019. Medium risk, MOS 30%.
