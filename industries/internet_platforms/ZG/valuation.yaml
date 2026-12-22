@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ZG"
+name: "Zillow Group, Inc."
+industry: "internet_platforms"
+type: operating
+status: too_hard
+too_hard_reason: "No steady GAAP profit (losses 2021-24, tiny profit 2025, TTM EPS -$0.52); cash flow positive only after adding back ~$0.4B stock pay; stock fell from ~$71 to ~$28 in a year (TODO: cause, possibly legal or industry-rule changes). Reference price only."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, Q3 2026 balance sheet, snapshot TTM EPS -$0.52; Webull close 2026-12-21"
+notes: "EPS 2021-25 -$2.11, -0.42, -0.68, -0.48, 0.09; TTM -$0.52. Revenue ~2.6B in 2025 (approximate). 2025: operating cash 368, capex 267, buybacks 482. Q3 2026: cash and investments 707, debt 392 (short-term), equity 4,229 (goodwill 2,823), 225.6m shares. 52-week range $26.73-71.13."
+
+market:
+  price: 28.22
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 225.6
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 392
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 602
+  short_term_investments: 105
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1957, net_income: -101, dividends: 0, buybacks_net: 901, equity_end: 4687, d_and_a: 157, capex: 140, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1946, net_income: -158, dividends: 0, buybacks_net: 352, equity_end: 4539, d_and_a: 187, capex: 165, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2236, net_income: -112, dividends: 0, buybacks_net: 89, equity_end: 4718, d_and_a: 240, capex: 171, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2584, net_income: 23, dividends: 0, buybacks_net: 482, equity_end: 4875, d_and_a: 264, capex: 267, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

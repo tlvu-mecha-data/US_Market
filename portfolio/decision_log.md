@@ -5815,3 +5815,7 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 - Why: $16.7B debt and $1.6B minority after Viterra; adjusted EPS swings widely; fails 20c test (-6.7c).
 - Method: unlevered owner earnings ~$2.2B, EV/OE 15x, growth 3%, exit 11x, MOS 40%. Counting half of marketable inventories as cash gives intrinsic ~$111, buy ~$27.
 - Review on: 2026 results (Feb 2027).
+
+## 2026-12-22 — ZG — Too hard, reference buy price $22.67
+- Biggest risk: Agent commission rules; lawsuits; housing slump
+- Write-up: see the company folder (Duet tech lane).
