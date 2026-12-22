@@ -3119,3 +3119,10 @@ Format:
 - Price $13.06 (Webull close 2026-12-19), TTM EPS $0.54 (P/E 24), book $8.71/share (P/B 1.5x).
 - Profitable only 2024-25 (ROE 6-8%), operating cash flow negative every year, steady share issuance. Paper buy price $4.48 (~9%/yr at today's price).
 - Main risk: unsecured personal loans not yet tested by a recession. Write-up: industries/consumer_finance/SOFI/.
+## 2026-12-22 — AFL (Aflac) — Watch at $60.21 (Duet)
+
+- Decision: Watch. Buy price $60.21 (intrinsic $86.02 less 30%; 20%-a-year price $66.02). Price $113.91; ~6.3%/yr expected.
+- Why: #1 Japanese cancer insurer, steady claims, big buybacks; but slow growth, yen and Japanese-rate exposure;
+  ~15.6x normal EPS.
+- Method: P/B-ROE, book $59.08, normal ROE 13% (EPS ~$7.30), growth 5%, exit 1.7x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).

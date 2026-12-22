@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: AFL
+name: Aflac Incorporated
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, US_Market insurance study); Webull Dec 22 snapshot (book value, TTM EPS, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Supplemental cancer/medical insurance, ~2/3 of profit from Japan (yen). Book value swings with unrealized bond gains/losses (2021 equity halved on
+  accounting, not losses). GAAP EPS includes investment gains; adjusted EPS ~$7.3 [Inference: GAAP 2023-25 avg $8.08, TTM $6.86].'
+market:
+  price: 113.91
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 535
+history:
+- year: 2015
+  net_income: 2533.0
+  dividends: 656.0
+  buybacks_net: 0
+  equity_end: 17708.0
+- year: 2016
+  net_income: 2659.0
+  dividends: 658.0
+  buybacks_net: 0
+  equity_end: 20482.0
+- year: 2017
+  net_income: 4604.0
+  dividends: 661.0
+  buybacks_net: 0
+  equity_end: 24598.0
+- year: 2018
+  net_income: 2920.0
+  dividends: 793.0
+  buybacks_net: 0
+  equity_end: 23462.0
+- year: 2019
+  net_income: 3304.0
+  dividends: 771.0
+  buybacks_net: 0
+  equity_end: 28959.0
+- year: 2020
+  net_income: 4778.0
+  dividends: 769.0
+  buybacks_net: 0
+  equity_end: 33559.0
+- year: 2021
+  net_income: 4231.0
+  dividends: 855.0
+  buybacks_net: 0
+  equity_end: 17031.0
+- year: 2022
+  net_income: 4418.0
+  dividends: 979.0
+  buybacks_net: 0
+  equity_end: 20140.0
+- year: 2023
+  net_income: 4659.0
+  dividends: 966.0
+  buybacks_net: 0
+  equity_end: 21985.0
+- year: 2024
+  net_income: 5443.0
+  dividends: 1087.0
+  buybacks_net: 0
+  equity_end: 26098.0
+- year: 2025
+  net_income: 3646.0
+  dividends: 1198.0
+  buybacks_net: 0
+  equity_end: 29490.0
+financial:
+  bvps: 59.08
+  sustainable_roe: 0.13
+  retention: 0.3
+  eps_normalized: 7.3
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.7
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
