@@ -6553,3 +6553,5 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 - Price $28.50 (Dec 21 close), ~10% above buy, ~17.5%/yr expected. Medium risk, MOS 30%. Passes 20-cent test (38.5c).
 - Owner earnings ~CHF420M (~$525M); growth 15% then 8%, exit 18x. Net cash. Duet consumer discretionary lane (row 91o).
 Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900M (2026 adjusted EPS $4.65-4.75). EV $18.2B, 20x. Exit 16x, MOS 30%. Intrinsic $60.16. Expected ~4.7%/yr. Sales down from $8.7B (2022) to $7.6B (2025); buybacks $852M in 9 months; negative book equity. Fails 20-cent test (~11c).
+## 2026-12-22 — NVO (Novo Nordisk) — Watch at $16.71 (Duet foreign lane)
+- Price $38.14; ~17x owner earnings ~$10.8bn assumed flat; profit falling in 2026 on US prices and Lilly. High risk, MOS 35%. ~1.4%/yr.

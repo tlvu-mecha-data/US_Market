@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 1 B share).
+# history: DKK millions (ratios only). FX used: 1 DKK = 0.1545 USD [Inference: Webull's USD book value per ADR vs DKK book value].
+
+ticker: "NVO"
+name: "Novo Nordisk A/S (ADR)"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (DKK) income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2023-2025; Webull snapshot (pre_close = close 2026-12-21). TODO: need 2026 guidance and Q1 2026 one-off from company reports."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Q1 2026 operating profit DKK 59.6bn looks boosted by a one-off; Q2-Q3 2026 run at ~DKK 25bn a quarter vs ~DKK 32bn in Q4 2025. Owner earnings ~DKK 70bn (~$10.8bn): half-year run-rate net income ~DKK 76bn, cut for further price pressure; D&A taken as maintenance capex, the rest of the DKK 90bn capex is new capacity [Inference]. Novo Nordisk Foundation controls the votes via A shares."
+
+market:
+  price: 38.14
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 4404
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), DKK x 0.1545"
+  short_term_debt: 2586       # DKK 16.7bn
+  long_term_debt: 18191       # DKK 117.7bn
+  lease_liabilities: 0
+  cash: 7161                  # DKK 46.4bn
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 126946, net_income: 42138, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 140800, net_income: 47757, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 176954, net_income: 55525, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 232261, net_income: 83683, dividends: 31767, buybacks_net: 29924, equity_end: , d_and_a: 9413, capex: 38896, sbc: , interest_expense: 491, other_adjustments: 0}
+  - {year: 2024, revenue: 290403, net_income: 100988, dividends: 44140, buybacks_net: 20181, equity_end: , d_and_a: 19107, capex: 51309, sbc: , interest_expense: 612, other_adjustments: 0}
+  - {year: 2025, revenue: 309064, net_income: 102434, dividends: 51763, buybacks_net: 1388, equity_end: , d_and_a: 21982, capex: 90113, sbc: , interest_expense: 3419, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10800   # DKK 70bn x 0.1545 [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.0
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

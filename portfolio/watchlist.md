@@ -512,6 +512,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [POR](../industries/utilities/POR/research.md) | utilities | tailwind | $43.66 | 2026-12-19 | $25.58 | **$19.18** | 127.6% above | 7.8% | 9.1% | 46.0% | P/B 1.20x | 2026-12-22 |
 |  | [KBH](../industries/homebuilders/KBH/research.md) | homebuilders | neutral | $37.70 | 2026-12-21 | $59.49 | **$16.56** | 127.6% above | 10.2% | 18.4% | 5.0% | EV/OE 10.8x | 2026-12-21 |
 |  | [WES](../industries/energy/WES/research.md) | energy | neutral | $41.90 | 2026-12-19 | $46.12 | **$18.36** | 128.2% above | 7.9% | 35.3% | — | EV/OE 12.7x | 2026-12-22 |
+|  | [NVO](../industries/pharma_biotech/NVO/research.md) | pharma_biotech | tailwind | $38.14 | 2026-12-21 | $26.98 | **$16.71** | 128.2% above | 1.4% | — | 29.5% | EV/OE 17.0x | 2026-12-22 |
 |  | [COCO](../industries/beverages/COCO/research.md) | beverages | tailwind | $55.22 | 2026-12-21 | $38.72 | **$24.19** | 128.2% above | -0.1% | — | 23.3% | EV/OE 32.5x | 2026-12-22 |
 |  | [AEIS](../industries/tech_hardware/AEIS/research.md) | tech_hardware | tailwind | $231.38 | 2026-12-22 | $153.68 | **$101.37** | 128.2% above | 0.7% | 13.7% | 4.3% | EV/OE 32.6x | 2026-12-22 |
 |  | [CME](../industries/financial_data_exchanges/CME/research.md) | financial_data_exchanges | tailwind | $306.66 | 2026-12-17 | $191.80 | **$134.26** | 128.4% above | 3.3% | 13.2% | — | EV/OE 29.1x | 2026-12-17 |
