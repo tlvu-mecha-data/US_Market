@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "RBLX"
+name: "Roblox Corporation"
+industry: "media_entertainment"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year (2025 loss $1.07B, TTM EPS -$1.37); cash flow positive only after adding back ~$1.1B+ of stock pay and prepaid Robux; child-safety lawsuits. Reference price only."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, Q3 2026 balance sheet, snapshot TTM EPS -$1.37; Webull close 2026-12-21"
+notes: "EPS 2020-25 -$0.46, -0.84, -1.55, -1.87, -1.44, -1.54; TTM -$1.37. 2025: operating cash 1,796 (incl. working-capital inflow 1,454 from prepaid Robux), capex 443. Q3 2026: cash and investments 3,196 plus long-term investments 3,042, debt 1,009, deferred revenue ~5.3B, equity about zero, 715.7m shares."
+
+market:
+  price: 78.08
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 715.7
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1009
+  lease_liabilities: 0
+  cash: 1093
+  short_term_investments: 2103
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 3042
+
+history:
+  - {year: 2022, revenue: 2249, net_income: -934, dividends: 0, buybacks_net: -46, equity_end: 304, d_and_a: 130, capex: 428, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2816, net_income: -1159, dividends: 0, buybacks_net: -53, equity_end: 75, d_and_a: 208, capex: 334, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3622, net_income: -941, dividends: 0, buybacks_net: -70, equity_end: 216, d_and_a: 226, capex: 181, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4920, net_income: -1072, dividends: 0, buybacks_net: -89, equity_end: 384, d_and_a: 226, capex: 443, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
