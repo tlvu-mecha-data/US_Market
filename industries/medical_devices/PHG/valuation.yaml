@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 1 share).
+# history: EUR millions (ratios only). FX used: 1 EUR = 1.174 USD [Inference: implied from Webull data for UL and SNY].
+
+ticker: "PHG"
+name: "Koninklijke Philips N.V. (ADR)"
+industry: "medical_devices"
+type: operating
+status: too_hard
+too_hard_reason: "Respironics sleep-apnea device recall (2021) led to losses in 2022-2024 (EUR -1.6bn, -0.47bn, -0.70bn), a US consent decree that limits US sales of new sleep devices, a ~$1.1bn injury settlement and open investigations. Free cash flow only ~EUR 0.5bn in 2025. Too many open legal and quality questions to forecast owner earnings"
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2023-2025; Webull snapshot (pre_close = close 2026-12-21). Recall, consent decree and settlement from company releases as reported [Reference; TODO: need 20-F legal note]."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Too hard. Reference only: owner earnings ~EUR 1.4bn (~$1.64bn) if adjusted margins hold [Inference]."
+
+market:
+  price: 28.65
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 948
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), EUR x 1.174"
+  short_term_debt: 1173
+  long_term_debt: 7107
+  lease_liabilities: 889
+  cash: 3280
+  short_term_investments: 0
+  operating_cash_needed: 600
+  minority_interest: 38
+  non_operating_assets: 1000
+
+history:
+  - {year: 2020, revenue: 17313, net_income: 991, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 17156, net_income: 608, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 17827, net_income: -1621, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 18169, net_income: -456, dividends: 2, buybacks_net: 662, equity_end: , d_and_a: 1261, capex: 644, sbc: , interest_expense: 250, other_adjustments: 0}
+  - {year: 2024, revenue: 18021, net_income: -844, dividends: 1, buybacks_net: 411, equity_end: , d_and_a: 1390, capex: 676, sbc: , interest_expense: 261, other_adjustments: 0}
+  - {year: 2025, revenue: 17834, net_income: 899, dividends: 328, buybacks_net: -13, equity_end: 10958, d_and_a: 1125, capex: 668, sbc: , interest_expense: 253, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1640   # reference only [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

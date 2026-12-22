@@ -6969,3 +6969,5 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — UNF — Too hard (special situation): Cintas deal worth ~$328 vs $186.91 price, FTC outcome decides; ~25x standalone
 - No deep dive (Duet mid/small cap lane).
+## 2026-12-22 — PHG (Philips) — Too hard (Duet foreign lane)
+- Respironics recall: losses 2022-24, US consent decree, injury settlement; free cash flow ~EUR 0.5bn. Price $28.65.
