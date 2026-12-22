@@ -5651,3 +5651,7 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
 - Write-up: industries/semiconductors/ALAB/.
 ## 2026-12-22 — UVV (Universal Corp) — Watch at $14.68 (Duet mid/small lane)
 - Price $34.82 (close 2026-12-21); ~7%/yr mostly dividend. Leaf tobacco, profit falling, dividend $3.28 > EPS $1.30. EV ~11x owner earnings ~$135m. Fails 20c.
+
+## 2026-12-22 — TWLO — Watch, buy price $59.29
+- Biggest risk: Thin new margins; carrier fees
+- Write-up: see the company folder (Duet tech lane).

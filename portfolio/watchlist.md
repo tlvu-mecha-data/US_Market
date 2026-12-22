@@ -404,6 +404,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ELV](../industries/healthcare_services/ELV/research.md) | healthcare_services | neutral | $378.87 | 2026-12-21 | $455.06 | **$168.95** | 124.2% above | 7.1% | 16.0% | 10.1% | EV/OE 16.2x | 2026-12-22 |
 |  | [IPGP](../industries/semiconductors/IPGP/research.md) | semiconductors | headwind | $66.39 | 2026-12-22 | $49.34 | **$29.60** | 124.3% above | -2.7% | — | -58.1% | EV/OE 22.4x | 2026-12-22 |
 |  | [DIS](../industries/media_entertainment/DIS/research.md) | media_entertainment | headwind | $130.73 | 2026-12-21 | $109.44 | **$58.18** | 124.7% above | 4.5% | 6.5% | 49.0% | EV/OE 21.5x | 2026-12-21 |
+|  | [ALAB](../industries/semiconductors/ALAB/research.md) | semiconductors | tailwind | $206.28 | 2026-12-22 | $153.00 | **$91.80** | 124.7% above | 2.8% | — | — | EV/OE 61.2x | 2026-12-22 |
 |  | [TNET](../industries/business_services/TNET/research.md) | business_services | neutral | $60.57 | 2026-12-21 | $47.44 | **$26.92** | 125.0% above | 4.5% | 118.2% | — | EV/OE 15.9x | 2026-12-22 |
 |  | [VRTX](../industries/pharma_biotech/VRTX/research.md) | pharma_biotech | neutral | $524.96 | 2026-12-18 | $333.26 | **$233.28** | 125.0% above | 1.6% | 21.4% | 14.7% | EV/OE 33.4x | 2026-12-21 |
 |  | [TMUS](../industries/telecom_cable/TMUS/research.md) | telecom_cable | headwind | $168.55 | 2026-12-21 | $148.56 | **$74.89** | 125.0% above | 7.6% | 11.1% | — | EV/OE 16.1x | 2026-12-21 |
@@ -679,6 +680,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TGT](../industries/retail/TGT/research.md) | retail | neutral | $159.19 | 2026-12-21 | $113.98 | **$53.13** | 199.6% above | -0.2% | 32.5% | — | EV/OE 21.8x | 2026-12-22 |
 |  | [ETR](../industries/utilities/ETR/research.md) | utilities | tailwind | $103.65 | 2026-12-21 | $49.27 | **$34.49** | 200.6% above | 2.0% | — | 5.3% | P/B 2.46x | 2026-12-22 |
 |  | [MGRC](../industries/business_services/MGRC/research.md) | business_services | neutral | $123.83 | 2026-12-21 | $97.16 | **$41.18** | 200.7% above | 0.9% | 15.8% | 13.5% | EV/OE 20.8x | 2026-12-21 |
+|  | [TWLO](../industries/software/TWLO/research.md) | software | neutral | $178.33 | 2026-12-21 | $84.70 | **$59.29** | 200.8% above | -8.4% | -3.5% | — | EV/OE 47.9x | 2026-12-22 |
 |  | [FWONA](../industries/media_entertainment/FWONA/research.md) | media_entertainment | headwind | $106.96 | 2026-12-21 | $53.00 | **$35.50** | 201.3% above | -0.9% | 3.0% | — | EV/OE 37.6x | 2026-12-21 |
 |  | [ITT](../industries/industrial_machinery/ITT/research.md) | industrial_machinery | tailwind | $229.67 | 2026-12-19 | $132.13 | **$76.22** | 201.3% above | -0.4% | 17.4% | 66.0% | EV/OE 29.5x | 2026-12-22 |
 |  | [CDNS](../industries/software/CDNS/research.md) | software | tailwind | $322.41 | 2026-12-21 | $142.11 | **$106.58** | 202.5% above | -3.5% | 30.9% | 23.9% | EV/OE 62.3x | 2026-12-22 |
