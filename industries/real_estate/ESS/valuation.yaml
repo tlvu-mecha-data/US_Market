@@ -1,0 +1,144 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: net income $98M + minority $6M + 85% of D&A $153M ($130M) + interest $54M = ~$287M a quarter = ~$1.15B a year before interest.
+ticker: ESS
+name: Essex Property Trust, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~62,000 apartments in coastal California and Seattle; supply-constrained markets.
+market:
+  price: 271.48
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 64.3
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 6606
+  lease_liabilities: 0
+  cash: 72
+  short_term_investments: 0
+  operating_cash_needed: 72
+  minority_interest: 187
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 1194.4
+  net_income: 232.1
+  dividends: 378.7
+  buybacks_net: -332.1
+  equity_end: 6237.7
+  d_and_a: 453.4
+  capex: 99.3
+  sbc: 6.1
+- year: 2016
+  revenue: 1294.0
+  net_income: 415.0
+  dividends: 419.2
+  buybacks_net: 1.4
+  equity_end: 6192.2
+  d_and_a: 441.7
+  capex: null
+  sbc: 9.8
+- year: 2017
+  revenue: 1363.9
+  net_income: 433.1
+  dividends: 461.4
+  buybacks_net: -89.1
+  equity_end: 6277.4
+  d_and_a: 468.9
+  capex: null
+  sbc: 9.3
+- year: 2018
+  revenue: 1400.1
+  net_income: 390.2
+  dividends: 491.1
+  buybacks_net: 52.2
+  equity_end: 6267.1
+  d_and_a: 479.9
+  capex: null
+  sbc: 7.1
+- year: 2019
+  revenue: 1460.2
+  net_income: 439.3
+  dividends: 514.1
+  buybacks_net: -15.6
+  equity_end: 6220.4
+  d_and_a: 483.8
+  capex: null
+  sbc: 7.0
+- year: 2020
+  revenue: 1495.7
+  net_income: 568.9
+  dividends: 542.3
+  buybacks_net: 269.6
+  equity_end: 6000.4
+  d_and_a: 525.5
+  capex: null
+  sbc: 8.2
+- year: 2021
+  revenue: 1440.6
+  net_income: 488.6
+  dividends: 544.2
+  buybacks_net: 9.6
+  equity_end: 5993.6
+  d_and_a: 520.1
+  capex: null
+  sbc: 7.3
+- year: 2022
+  revenue: 1606.8
+  net_income: 408.3
+  dividends: 571.7
+  buybacks_net: 190.0
+  equity_end: 5716.4
+  d_and_a: 539.3
+  capex: null
+  sbc: 7.2
+- year: 2023
+  revenue: 1669.4
+  net_income: 405.8
+  dividends: 593.2
+  buybacks_net: 96.0
+  equity_end: 5422.7
+  d_and_a: 548.4
+  capex: null
+  sbc: 8.0
+- year: 2024
+  revenue: 1774.5
+  net_income: 741.5
+  dividends: 629.6
+  buybacks_net: 0.3
+  equity_end: 5537.0
+  d_and_a: 580.2
+  capex: null
+  sbc: 7.2
+- year: 2025
+  revenue: 1887.3
+  net_income: 669.7
+  dividends: 662.2
+  buybacks_net: 0.4
+  equity_end: 5541.4
+  d_and_a: 607.5
+  capex: null
+  sbc: 9.6
+assumptions:
+  normalized_owner_earnings: 1150
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

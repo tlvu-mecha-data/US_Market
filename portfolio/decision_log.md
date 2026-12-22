@@ -4325,3 +4325,17 @@ Format:
   ~$2.5B precast deals.
 - Method: mid-cycle EV/owner earnings ~$650M; EV $9.1B = 14.1x; growth 3%, exit 11x, MOS 40%. Webull FY2017-26.
 - Review on: Q1 FY2027 results (early Jan 2027).
+
+## 2026-12-22 — ESS (Essex Property Trust) — Watch at $100.79 (Duet)
+
+- Decision: Watch. Buy price $100.79 (20%-a-year price; intrinsic $165.28 less 25% is $123.96). Price $271.48; ~5.0%/yr expected.
+- Why: West Coast apartments with little new supply, low debt; but 21x EV/OE, 3.5% growth, California rent politics.
+- Method: EV/owner earnings ~$1.15B before interest, growth 3.5%, 90% paid out, exit 18x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — MAA (Mid-America Apartment) — Watch at $56.21 (Duet)
+
+- Decision: Watch. Buy price $56.21 (20%-a-year price; intrinsic $95.99 less 25% is $71.99). Price $118.34; ~8.4%/yr expected.
+- Why: Sun Belt apartments, 17.4x EV/OE, conservative debt; rents held back by record new supply (now falling).
+- Method: EV/owner earnings ~$1.13B before interest, growth 3.5%, 90% paid out, exit 17x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).

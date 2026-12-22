@@ -1,0 +1,144 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: net income $84M + minority $2M + 85% of D&A $167M ($142M) + interest $56M = ~$284M a quarter = ~$1.13B a year before interest.
+ticker: MAA
+name: Mid-America Apartment Communities, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~104,000 apartments across the Sun Belt; rents pressured in 2024-26 by record new supply, which is now falling.
+market:
+  price: 118.34
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 116
+balance_sheet:
+  short_term_debt: 750
+  long_term_debt: 5089
+  lease_liabilities: 0
+  cash: 26
+  short_term_investments: 0
+  operating_cash_needed: 26
+  minority_interest: 144
+  non_operating_assets: 0
+history:
+- year: 2011
+  revenue: 430.8
+  net_income: 48.8
+  dividends: 92.0
+  buybacks_net: -233.2
+  equity_end: 718.3
+  d_and_a: 119.3
+  capex: 46.9
+  sbc: 5.5
+- year: 2012
+  revenue: 497.2
+  net_income: 105.2
+  dividends: 107.7
+  buybacks_net: -194.3
+  equity_end: 914.1
+  d_and_a: 132.2
+  capex: 47.2
+  sbc: 2.2
+- year: 2017
+  revenue: 1529.0
+  net_income: 328.4
+  dividends: 395.3
+  buybacks_net: 0.0
+  equity_end: 6573.9
+  d_and_a: 494.5
+  capex: 343.9
+  sbc: 10.6
+- year: 2018
+  revenue: 1571.3
+  net_income: 222.9
+  dividends: 419.8
+  buybacks_net: 0.0
+  equity_end: 6149.8
+  d_and_a: 491.0
+  capex: 254.7
+  sbc: 12.4
+- year: 2019
+  revenue: 1641.0
+  net_income: 353.8
+  dividends: 437.7
+  buybacks_net: 0.0
+  equity_end: 6068.6
+  d_and_a: 497.8
+  capex: 190.2
+  sbc: 13.7
+- year: 2020
+  revenue: 1678.0
+  net_income: 255.0
+  dividends: 457.4
+  buybacks_net: 0.0
+  equity_end: 5871.6
+  d_and_a: 511.7
+  capex: 225.5
+  sbc: 14.3
+- year: 2021
+  revenue: 1778.1
+  net_income: 533.8
+  dividends: 470.4
+  buybacks_net: -0.6
+  equity_end: 5965.2
+  d_and_a: 534.4
+  capex: 279.6
+  sbc: 16.7
+- year: 2022
+  revenue: 2019.9
+  net_income: 637.4
+  dividends: 539.6
+  buybacks_net: -1.1
+  equity_end: 6005.1
+  d_and_a: 544.0
+  capex: 296.2
+  sbc: 18.8
+- year: 2023
+  revenue: 2148.5
+  net_income: 552.8
+  dividends: 651.7
+  buybacks_net: -205.1
+  equity_end: 6094.1
+  d_and_a: 565.9
+  capex: 341.2
+  sbc: 15.7
+- year: 2024
+  revenue: 2191.0
+  net_income: 527.5
+  dividends: 686.9
+  buybacks_net: -1.2
+  equity_end: 5942.1
+  d_and_a: 586.4
+  capex: 322.4
+  sbc: 15.8
+- year: 2025
+  revenue: 2209.1
+  net_income: 446.9
+  dividends: 709.0
+  buybacks_net: 25.8
+  equity_end: 5662.9
+  d_and_a: 623.0
+  capex: 360.2
+  sbc: 16.8
+assumptions:
+  normalized_owner_earnings: 1130
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

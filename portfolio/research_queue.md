@@ -598,14 +598,14 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-29 | ~~PFG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $60.90 (intrinsic $130; price $96.58, ~11x normal EPS ~$8.50, ~9.3%/yr). Retirement + benefits; life-insurer risk, GAAP swings | 2026-12-22 |
 | 82-30 | ~~RF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.49 (intrinsic $30; price $24.09, ~1.9x tangible book ~$12.60, ~11.7%/yr). Sun Belt deposits; through-cycle ROE ~11-12%, retained test fails | 2026-12-22 |
 | 82-31 | ~~SBAC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $69.63 (intrinsic $142; price $188.45, 18x EV/OE ~$1.77B, ~7.6%/yr). Towers US+LatAm; $12.9B debt, 4% growth | 2026-12-22 |
-| 82-32 | ESS | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Essex, West Coast apartment REIT, $17B | 2026-12-22 |
-| 82-33 | KIM | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Kimco, shopping centre REIT, $16B | 2026-12-22 |
-| 82-34 | HST | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Host Hotels, hotel REIT, $16B | 2026-12-22 |
+| 82-32 | ~~ESS~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $100.79 (intrinsic $165; price $271.48, 21x EV/OE ~$1.15B, ~5%/yr). West Coast apartments, low supply | 2026-12-22 |
+| 82-33 | KIM | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Kimco, shopping centre REIT, $16B | 2026-12-22 |
+| 82-34 | HST | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Host Hotels, hotel REIT, $16B | 2026-12-22 |
 | 82-35 | INVH | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Invitation Homes, single-family rental REIT, $16B | 2026-12-22 |
 | 82-36 | AIZ | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Assurant, specialty insurer, $15B | 2026-12-22 |
 | 82-37 | EG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Everest Group, reinsurer, $14B | 2026-12-22 |
 | 82-38 | DOC | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Healthpeak, healthcare REIT, $14B | 2026-12-22 |
-| 82-39 | MAA | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Mid-America Apartment, Sunbelt apartment REIT, $14B | 2026-12-22 |
+| 82-39 | ~~MAA~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $56.21 (intrinsic $96; price $118.34, 17.4x EV/OE ~$1.13B, ~8.4%/yr). Sun Belt apartments, supply wave easing | 2026-12-22 |
 | 82-40 | WY | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Weyerhaeuser, timber REIT, $13B | 2026-12-22 |
 | 82-41 | ERIE | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Erie Indemnity, insurance manager, $13B | 2026-12-22 |
 | 82-42 | REG | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Regency Centers, grocery centre REIT, $13B | 2026-12-22 |
