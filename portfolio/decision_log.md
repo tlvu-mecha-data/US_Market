@@ -6472,3 +6472,8 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Method: unlevered owner earnings ~$560M, EV/OE 20x, growth 3%, exit 12x, MOS 30%.
 - Review on: Q2 FY2027 results (7 Jan 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — EPR (EPR Properties) — Watch, buy price $10.93 (Duet)
+- Price $58.80 (Webull close 2026-12-19), 6.2% yield. EV ~$8.1bn (incl. preferred) is ~15x owner earnings (~$540m before interest, inferred). Expected ~4.9%/yr.
+- Experiential net lease (theaters ~1/3 of rent); cash flow per share flat since 2019.
+- Main risk: movie-theater decline and weak tenants, with high leverage. Write-up: industries/real_estate/EPR/.

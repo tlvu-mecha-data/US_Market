@@ -1015,8 +1015,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-66 | ~~KRG~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.17 (~4.5%/yr at $23.92) | 2026-12-22 |
 | FM-67 | ~~CNO~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $28.76 (~5.4%/yr at $51.00) | 2026-12-22 |
 | FM-68 | ~~RDN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $26.14 (~11.4%/yr at $36.64) | 2026-12-22 |
-| FM-69 | EPR | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): EPR Properties, experiential REIT, 4.5B | 2026-12-22 |
-| FM-70 | HLNE | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Hamilton Lane, private markets manager, 4.3B | 2026-12-22 |
+| FM-69 | ~~EPR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.93 (~4.9%/yr at $58.80) | 2026-12-22 |
+| FM-70 | HLNE | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Hamilton Lane, private markets manager, 4.3B | 2026-12-22 |
 | FM-71 | HWC | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Hancock Whitney, Gulf Coast bank, 4.1B | 2026-12-22 |
 | FM-72 | KRC | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Kilroy Realty, West Coast office REIT, 3.9B | 2026-12-22 |
 | FM-73 | PIPR | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Piper Sandler, investment bank, 3.9B | 2026-12-22 |
