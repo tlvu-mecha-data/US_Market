@@ -8443,3 +8443,7 @@ IAMGOLD (Canada; Côté, Westwood, Essakane in Burkina Faso). Too hard: gold pri
 
 ## 2026-12-22 — HMY — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Harmony Gold (South Africa, deep-level gold mines plus copper projects; fiscal year ends June). Too hard like the other gold miners: net income ZAR 5.1B (FY2021), -1.1B (FY2022), 4.8B (FY2023), 8.6B (FY2024), 14.4B (FY2025), 29.3B (FY2026), driven by the rand gold price (Webull). Deep, ageing mines, South African power and safety risk. Price $14.39 (Dec 21 close), ~$8.9B.
+## 2026-12-22 — TTMI (TTM) — Watch, buy price $31.22 (Duet)
+- Price $69.25 (Webull 2026-12-22). Owner earnings ~$420M; EV ~$8.4B (~20x); buy price set by the 20%-a-year test. Expected ~4%/yr.
+- Main risk: an AI hardware downturn hitting a debt-carrying, capital-heavy manufacturer.
+- Write-up: industries/tech_hardware/TTMI/.

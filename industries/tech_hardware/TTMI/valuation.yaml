@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "TTMI"
+name: "TTM Technologies, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # printed circuit boards and radio-frequency parts for AI data centers, networking,
+                           # aerospace & defense, autos; capital-heavy, cyclical, plants in China and Asia
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements and cash flow FY2023-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue $2.23B (2023), $2.44B (2024), $2.91B (2025), ~$3.83B TTM; Q3 2026 $1.20B. GAAP operating profit ~$424M TTM (~11%), up from $42M in 2023. Capex $293M in 2025 vs depreciation ~$120M (new plants in Malaysia and the US). Debt $1.66B vs cash $0.88B."
+
+market:
+  price: 69.25             # Webull 2026-12-22 (52-week range $52.66-$223.83)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 107.7
+
+balance_sheet:
+  period: "Q3 2026 (28 Sep 2026)"
+  short_term_debt: 184.0
+  long_term_debt: 1474.8
+  lease_liabilities: 0
+  cash: 876.3
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 2232.6, net_income: -18.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2442.8, net_income: 56.3, dividends: 0, buybacks_net: 34.5, d_and_a: 150.1, capex: 185.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2906.3, net_income: 177.4, dividends: 0, buybacks_net: 17.6, d_and_a: 147.2, capex: 292.6, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 420 # UNLEVERED. TTM operating profit ~$424M + ~$28M acquired amortization ≈ $452M × (1 − 20% tax)
+                                 # ≈ $362M; Q3 2026 run rate ≈ $540M; use $420M (cyclical peak risk) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.10               # [Inference] AI and defense demand
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3              # heavy capex for new plants
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
