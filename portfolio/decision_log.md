@@ -8015,3 +8015,5 @@ Too hard (unpredictable cash flow). Gold Fields (South Africa, Australia, Ghana,
 - Price $7.66 (Webull 2026-12-22). Book $10.10/share, ROE ~13-14%; price ~0.76x book; ~6.5% above buy. Expected ~18%/yr.
 - Main risk: Brazil's interest rates and currency, and price wars in payments.
 - Write-up: industries/it_services/PAGS/.
+## 2026-12-22 — TS — Watch, buy price $29.55 (Duet, large industrials/materials/energy/utilities lane)
+Watch, buy price $29.55 vs $60.64 (Dec 21 close, per ADR). Through-cycle owner earnings ~$1.75B. EV $27B (net cash $3.8B), 15.5x. Exit 10x, MOS 35%. Intrinsic $45.45. Expected ~0.4%/yr. Q3 2026 net income $521M; 9M FCF $1.17B.

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# 1 TS ADR = 2 ordinary shares. 1,009.6M shares at 30 Sep 2026 = ~505M ADRs. Techint group (Rocca family, via San Faustin) ~60% [Reference].
+ticker: "TS"
+name: "Tenaris S.A. (ADR)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # world leader in oil country tubular goods (OCTG) and line pipe; cyclical with drilling; low-cost global
+                           # mills + US plants; net cash; controlled by Techint; past Brazil/Petrobras bribery case (Rocca); MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet; Tenaris Q3 2026 results (6-K on sec.gov, Nov 2026); Webull close 2026-12-21. Foreign filer; SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $3.10B (+4%), EBITDA $756M (24.4%), net income $521M ($1.01/ADS), FCF $268M; 9M net income $1.58B ($3.02/ADS), FCF $1.17B. Net cash $3.8B. Q4 2026 and 2027 outlook up on North American OCTG prices and offshore. Dividend $606M paid May 2026; buybacks $90M in 9M 2026 (after $1.4B in each of 2024 and 2025). US tariff costs higher in 2026."
+
+market:
+  price: 60.64
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 505
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 388
+  long_term_debt: 0
+  lease_liabilities: 97
+  cash: 806
+  short_term_investments: 3379     # current investments $2.15B + part of long-term bond holdings, set so net cash = $3.8B [Fact: Q3 release]
+  operating_cash_needed: 0
+  minority_interest: 268
+  non_operating_assets: 0          # stakes in Ternium and Usiminas (in long-term investments) not added (TODO)
+
+history:
+  - {year: 2019, revenue: 7294, net_income: 743, dividends: 484, buybacks_net: , equity_end: , d_and_a: 540, capex: 350, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 5147, net_income: -634, dividends: 83, buybacks_net: , equity_end: , d_and_a: 679, capex: 194, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 6521, net_income: 1100, dividends: 319, buybacks_net: , equity_end: , d_and_a: 595, capex: 245, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 11763, net_income: 2553, dividends: 531, buybacks_net: , equity_end: , d_and_a: 608, capex: 397, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 14869, net_income: 3918, dividends: 637, buybacks_net: 214, equity_end: , d_and_a: 549, capex: 619, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 12524, net_income: 2036, dividends: 758, buybacks_net: 1440, equity_end: , d_and_a: 633, capex: 704, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 11981, net_income: 1933, dividends: 900, buybacks_net: 1362, equity_end: , d_and_a: 616, capex: 617, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1750  # [Inference] through the cycle: net income 2019-2026 averaged ~$1.7B (loss in 2020, peak $3.9B in
+                                   # 2023, ~$2.0B in 2024-26); mid-cycle ~$1.9B less ~$0.15B after-tax interest income on the net cash
+                                   # (counted separately) ≈ $1.75B. Capex ≈ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  growth_6_10: 0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
