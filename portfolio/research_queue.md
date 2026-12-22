@@ -1024,8 +1024,8 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-221 | ~~LOMA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine cement, peso inflation accounting; no deep dive | 2026-12-22 |
 | IMS-222 | ~~SEI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: power-rental build-out funded by debt, owner earnings negative so far; no deep dive | 2026-12-22 |
 | IMS-223 | ~~SNDR~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.50 (price $27.67, ~2.4%/yr) | 2026-12-22 |
-| IMS-224 | FA | business_services | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; First Advantage Corp, $3.61B | 2026-12-22 |
-| IMS-225 | PARR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Par Pacific Holdings, Inc, $3.22B | 2026-12-22 |
+| IMS-224 | ~~FA~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1.87 (price $20.90, ~-2.5%/yr) | 2026-12-22 |
+| IMS-225 | PARR | energy | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Par Pacific Holdings, Inc, $3.22B | 2026-12-22 |
 | IMS-226 | ATRO | aerospace_defense | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Astronics Corp, $3.19B | 2026-12-22 |
 | IMS-227 | DKL | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Delek Logistics Partners, Lp, $2.97B | 2026-12-22 |
 | IMS-228 | CENX | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Century Aluminum Co, $2.68B | 2026-12-22 |

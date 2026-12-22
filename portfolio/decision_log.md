@@ -8499,3 +8499,5 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 - Price $74.20 (Webull 2026-12-22). Owner earnings ~$185M; EV ~$2.5B (~14x). Expected ~13%/yr.
 - Main risk: flat sales and dependence on a few screen makers, with key patents aging.
 - Write-up: industries/tech_hardware/OLED/.
+## 2026-12-22 — FA — Watch, buy price $1.87 (Duet)
+- Price $20.90 (Dec 19 close), ~-2.5%/yr. Owner earnings ~$180M vs EV ~$5.4B; $1.99B debt from the Sterling deal; GAAP losses 2024-25; fails 20c. Details: `industries/business_services/FA/`.
