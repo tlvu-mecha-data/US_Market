@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PTC"
+name: "PTC Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year ends Sep 30), FY2026 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2019-26 -$0.23, 1.12, 4.03, 2.65, 2.06, 3.12, 6.08, 8.93. FY2026 net income 1,033 likely includes a gain on selling a business (investing inflow 445, non-cash items -178); TODO confirm. FY2026: operating cash 899, capex 26, buybacks 1,599. FY2026 year end: debt 1,610, cash 233, equity 3,412, 109m shares."
+
+market:
+  price: 196.57
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 108.6
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 25
+  long_term_debt: 1585
+  lease_liabilities: 0
+  cash: 233
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1933, net_income: 313, dividends: 0, buybacks_net: 104, equity_end: 2299, d_and_a: 88, capex: 26, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2097, net_income: 246, dividends: 0, buybacks_net: -22, equity_end: 2677, d_and_a: 105, capex: 25, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2299, net_income: 376, dividends: 0, buybacks_net: -26, equity_end: 3210, d_and_a: 108, capex: 18, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2739, net_income: 734, dividends: 0, buybacks_net: 274, equity_end: 3834, d_and_a: 103, capex: 11, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 2734, net_income: 1033, dividends: 0, buybacks_net: 1599, equity_end: 3412, d_and_a: 99, capex: 26, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 720
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.09
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

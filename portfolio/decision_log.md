@@ -4912,3 +4912,6 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 - Price $193.06 (Webull 2026-12-22). Owner earnings ~$165M unlevered after working-capital drag [Inference]; EV ~$3.9B = ~24x. Growth 6%/5%, exit 14x, MOS 30%: intrinsic $132, about −1%/yr expected.
 - ROE ~16%; 20-cent test fails (14 cents). Main risk: profit outrunning cash on big government contracts; ~$1.0B convertible debt.
 - Write-up: `industries/tech_hardware/OSIS/`.
+## 2026-12-22 — PTC — Watch, buy price $87.13
+- Biggest risk: Manufacturing slowdown; heavy stock pay
+- Write-up: see the company folder (Duet tech lane).
