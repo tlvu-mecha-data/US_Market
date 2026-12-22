@@ -597,8 +597,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-28 | ~~CFG~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.04 (intrinsic $47; price $54.95, 1.58x tangible book $34.74, ~5.7%/yr). ROE ~8% for a decade, retained test fails, gate 3 fails | 2026-12-22 |
 | 82-29 | ~~PFG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $60.90 (intrinsic $130; price $96.58, ~11x normal EPS ~$8.50, ~9.3%/yr). Retirement + benefits; life-insurer risk, GAAP swings | 2026-12-22 |
 | 82-30 | ~~RF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.49 (intrinsic $30; price $24.09, ~1.9x tangible book ~$12.60, ~11.7%/yr). Sun Belt deposits; through-cycle ROE ~11-12%, retained test fails | 2026-12-22 |
-| 82-31 | SBAC | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: SBA Communications, tower REIT, $20B | 2026-12-22 |
-| 82-32 | ESS | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Essex, West Coast apartment REIT, $17B | 2026-12-22 |
+| 82-31 | ~~SBAC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $69.63 (intrinsic $142; price $188.45, 18x EV/OE ~$1.77B, ~7.6%/yr). Towers US+LatAm; $12.9B debt, 4% growth | 2026-12-22 |
+| 82-32 | ESS | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Essex, West Coast apartment REIT, $17B | 2026-12-22 |
 | 82-33 | KIM | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Kimco, shopping centre REIT, $16B | 2026-12-22 |
 | 82-34 | HST | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Host Hotels, hotel REIT, $16B | 2026-12-22 |
 | 82-35 | INVH | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Invitation Homes, single-family rental REIT, $16B | 2026-12-22 |

@@ -4286,3 +4286,11 @@ Format:
 ## 2026-12-22 — KRYS (Krystal Biotech) — Watch, buy price $116.61 (Duet)
 - Price $348.37 (close 2026-12-21). Unlevered owner earnings ~$225m [Inference], EV/OE ~42x. Intrinsic ~$194. Expected ~−3%/yr. High risk, 40% MOS.
 - Main risk: one rare-disease product; pipeline unproven.
+
+## 2026-12-22 — SBAC (SBA Communications) — Watch at $69.63 (Duet)
+
+- Decision: Watch. Buy price $69.63 (20%-a-year price; intrinsic $141.52 less 30% is $99.06). Price $188.45; ~7.6%/yr expected.
+- Why: tower near-monopoly economics, best margins, buybacks; but 4% growth, $12.9B debt (~$3.6B due within a year),
+  carrier churn, Latin American currency risk; 18x EV/OE.
+- Method: EV/owner earnings ~$1.77B before interest, growth 4%, 90% paid out, exit 17x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).

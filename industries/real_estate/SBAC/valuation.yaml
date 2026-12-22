@@ -1,0 +1,145 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026 operating income $348M + one-offs $42M + D&A $84M = ~$474M EBITDA a quarter (~$1.9B a year) less maintenance capex and cash taxes ~$0.15B = ~$1.75B; cross-check AFFO ~$12.8/share x 105.7M + ~$0.43B interest = ~$1.78B.
+ticker: SBAC
+name: SBA Communications Corporation
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~40,000 towers (US ~17,500 plus Brazil, Central America, South Africa). Equity -$4.8B after buybacks with debt; ROE not meaningful. Debt $12.9B (incl.
+  $3.56B due within a year).
+market:
+  price: 188.45
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 105.7
+balance_sheet:
+  short_term_debt: 3557
+  long_term_debt: 9338
+  lease_liabilities: 0
+  cash: 444
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 93
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 1638.5
+  net_income: -175.7
+  dividends: null
+  buybacks_net: 424.7
+  equity_end: -1706.1
+  d_and_a: 660.0
+  capex: 208.7
+  sbc: 28.7
+- year: 2016
+  revenue: 1633.1
+  net_income: 76.2
+  dividends: null
+  buybacks_net: 518.3
+  equity_end: -1995.9
+  d_and_a: 638.2
+  capex: 140.0
+  sbc: 32.9
+- year: 2017
+  revenue: 1727.7
+  net_income: 103.7
+  dividends: null
+  buybacks_net: 798.0
+  equity_end: -2599.1
+  d_and_a: 643.1
+  capex: 147.0
+  sbc: 38.2
+- year: 2018
+  revenue: 1865.7
+  net_income: 47.5
+  dividends: null
+  buybacks_net: 720.9
+  equity_end: -3376.8
+  d_and_a: 672.1
+  capex: 149.8
+  sbc: 42.3
+- year: 2019
+  revenue: 2014.6
+  net_income: 147.0
+  dividends: 83.4
+  buybacks_net: 331.0
+  equity_end: -3667.0
+  d_and_a: 697.1
+  capex: 154.2
+  sbc: 73.2
+- year: 2020
+  revenue: 2083.1
+  net_income: 24.1
+  dividends: 207.7
+  buybacks_net: 716.8
+  equity_end: -4824.4
+  d_and_a: 722.0
+  capex: 128.6
+  sbc: 68.9
+- year: 2021
+  revenue: 2308.8
+  net_income: 237.6
+  dividends: 253.6
+  buybacks_net: 502.3
+  equity_end: -5283.4
+  d_and_a: 700.2
+  capex: 133.7
+  sbc: 84.4
+- year: 2022
+  revenue: 2633.5
+  net_income: 461.4
+  dividends: 306.8
+  buybacks_net: 400.1
+  equity_end: -5276.3
+  d_and_a: 707.6
+  capex: 214.4
+  sbc: 99.9
+- year: 2023
+  revenue: 2711.6
+  net_income: 501.8
+  dividends: 370.0
+  buybacks_net: 61.4
+  equity_end: -5170.9
+  d_and_a: 716.3
+  capex: 236.7
+  sbc: 87.9
+- year: 2024
+  revenue: 2679.6
+  net_income: 749.5
+  dividends: 424.2
+  buybacks_net: 170.6
+  equity_end: -5109.9
+  d_and_a: 269.5
+  capex: 228.1
+  sbc: 74.4
+- year: 2025
+  revenue: 2815.1
+  net_income: 1053.6
+  dividends: 479.0
+  buybacks_net: 449.8
+  equity_end: -4853.5
+  d_and_a: 292.3
+  capex: 224.8
+  sbc: 75.7
+assumptions:
+  normalized_owner_earnings: 1770
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
