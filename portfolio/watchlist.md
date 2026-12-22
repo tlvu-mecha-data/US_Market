@@ -699,6 +699,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SCI](../industries/business_services/SCI/research.md) | business_services | neutral | $72.58 | 2026-12-17 | $63.57 | **$32.49** | 123.4% above | 8.4% | 34.7% | — | EV/OE 18.6x | 2026-12-18 |
 |  | [UTMD](../industries/medical_devices/UTMD/research.md) | medical_devices | neutral | $69.59 | 2026-12-17 | $47.90 | **$31.13** | 123.5% above | -3.5% | 12.9% | 2.8% | EV/OE 16.1x | 2026-12-18 |
 |  | [CBT](../industries/materials/CBT/research.md) | materials | headwind | $62.87 | 2026-12-19 | $64.84 | **$28.12** | 123.6% above | 5.6% | 23.0% | 0.7% | EV/OE 12.5x | 2026-12-22 |
+|  | [WLDN](../industries/business_services/WLDN/research.md) | business_services | tailwind | $76.80 | 2026-12-19 | $52.64 | **$34.34** | 123.7% above | 1.4% | — | — | EV/OE 24.3x | 2026-12-22 |
 |  | [QSR](../industries/restaurants_leisure/QSR/research.md) | restaurants_leisure | neutral | $78.68 | 2026-12-18 | $54.10 | **$35.16** | 123.8% above | 7.6% | 33.5% | — | EV/OE 23.1x | 2026-12-21 |
 |  | [CLBT](../industries/software/CLBT/research.md) | software | tailwind | $11.88 | 2026-12-22 | $8.17 | **$5.31** | 123.8% above | -1.8% | — | — | EV/OE 40.1x | 2026-12-22 |
 |  | [FTDR](../industries/business_services/FTDR/research.md) | business_services | neutral | $88.46 | 2026-12-21 | $65.17 | **$39.50** | 124.0% above | 3.0% | 1027.3% | 52.0% | EV/OE 20.7x | 2026-12-21 |
@@ -777,6 +778,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CUBE](../industries/real_estate/CUBE/research.md) | real_estate | neutral | $43.29 | 2026-12-19 | $31.05 | **$18.40** | 135.3% above | 6.2% | 12.3% | — | EV/OE 19.1x | 2026-12-22 |
 |  | [MATX](../industries/transportation/MATX/research.md) | transportation | neutral | $194.88 | 2026-12-17 | $148.76 | **$82.79** | 135.4% above | -0.0% | 42.0% | 14.1% | EV/OE 17.8x | 2026-12-18 |
 |  | [MNST](../industries/beverages/MNST/research.md) | beverages | neutral | $43.81 | 2026-12-17 | $26.58 | **$18.61** | 135.4% above | 6.3% | 23.7% | 29.1% | EV/OE 38.3x | 2026-12-18 |
+|  | [WFRD](../industries/energy/WFRD/research.md) | energy | neutral | $82.47 | 2026-12-19 | $77.14 | **$35.00** | 135.6% above | 1.1% | — | — | EV/OE 13.5x | 2026-12-22 |
 |  | [REG](../industries/real_estate/REG/research.md) | real_estate | neutral | $72.56 | 2026-12-22 | $53.41 | **$30.78** | 135.8% above | 6.6% | 6.7% | — | EV/OE 19.2x | 2026-12-22 |
 |  | [DY](../industries/building_construction/DY/research.md) | building_construction | tailwind | $181.07 | 2026-12-19 | $203.72 | **$76.80** | 135.8% above | 7.8% | 17.9% | 81.2% | EV/OE 16.2x | 2026-12-22 |
 |  | [DVA](../industries/healthcare_services/DVA/research.md) | healthcare_services | neutral | $162.87 | 2026-12-17 | $114.35 | **$69.00** | 136.0% above | 7.3% | 189.4% | — | EV/OE 15.0x | 2026-12-18 |
@@ -1159,6 +1161,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CASY](../industries/retail/CASY/research.md) | retail | neutral | $752.97 | 2026-12-17 | $355.19 | **$237.40** | 217.2% above | -2.4% | 19.0% | 22.8% | EV/OE 40.7x | 2026-12-18 |
 |  | [COP](../industries/energy/COP/research.md) | energy | neutral | $132.37 | 2026-12-21 | $90.87 | **$41.69** | 217.5% above | -4.6% | 24.4% | — | EV/OE 19.5x | 2026-12-21 |
 |  | [MDLN](../industries/medical_devices/MDLN/research.md) | medical_devices | tailwind | $41.15 | 2026-12-21 | $25.41 | **$12.96** | 217.6% above | 0.3% | 7.0% | 64.5% | EV/OE 31.9x | 2026-12-22 |
+|  | [TWIN](../industries/industrial_machinery/TWIN/research.md) | industrial_machinery | neutral | $22.56 | 2026-12-19 | $14.40 | **$7.09** | 218.1% above | -3.7% | — | 59.3% | EV/OE 21.3x | 2026-12-22 |
 |  | [MDU](../industries/utilities/MDU/research.md) | utilities | tailwind | $18.14 | 2026-12-19 | $7.60 | **$5.70** | 218.2% above | 4.9% | 6.9% | — | P/B 1.30x | 2026-12-22 |
 |  | [TPL](../industries/energy/TPL/research.md) | energy | neutral | $276.13 | 2026-12-21 | $123.93 | **$86.75** | 218.3% above | -4.5% | 52.5% | 51.7% | EV/OE 39.9x | 2026-12-21 |
 |  | [CP](../industries/transportation/CP/research.md) | transportation | neutral | $87.98 | 2026-12-17 | $42.07 | **$27.63** | 218.4% above | 0.8% | 15.4% | 14.0% | EV/OE 32.0x | 2026-12-18 |
@@ -1380,6 +1383,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VSNT](../industries/media_entertainment/VSNT/research.md) | media_entertainment | headwind | $40.59 | 2026-12-22 | $21.60 | **$7.95** | 410.5% above | -4.9% | — | -21.0% | EV/OE 9.1x | 2026-12-22 |
 |  | [LYTS](../industries/tech_hardware/LYTS/research.md) | tech_hardware | neutral | $13.55 | 2026-12-22 | $11.82 | **$2.65** | 410.7% above | 0.8% | — | -5.6% | EV/OE 16.3x | 2026-12-22 |
 |  | [FIGS](../industries/apparel_luxury/FIGS/research.md) | apparel_luxury | neutral | $22.61 | 2026-12-22 | $7.37 | **$4.42** | 411.4% above | -17.9% | 6.4% | — | EV/OE 67.7x | 2026-12-22 |
+|  | [CWST](../industries/business_services/CWST/research.md) | business_services | tailwind | $95.28 | 2026-12-19 | $24.80 | **$18.60** | 412.3% above | -1.6% | — | -2.9% | EV/OE 45.1x | 2026-12-22 |
 |  | [IFF](../industries/materials/IFF/research.md) | materials | neutral | $79.08 | 2026-12-21 | $35.70 | **$15.42** | 412.7% above | -2.8% | — | — | EV/OE 27.3x | 2026-12-22 |
 |  | [CAE](../industries/tech_hardware/CAE/research.md) | tech_hardware | tailwind | $29.69 | 2026-12-22 | $13.98 | **$5.77** | 414.2% above | -5.8% | — | 36.7% | EV/OE 30.0x | 2026-12-22 |
 |  | [VSTS](../industries/business_services/VSTS/research.md) | business_services | neutral | $16.83 | 2026-12-21 | $10.41 | **$3.27** | 415.0% above | 1.3% | — | -38.6% | EV/OE 17.0x | 2026-12-22 |
@@ -1450,6 +1454,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FA](../industries/business_services/FA/research.md) | business_services | neutral | $20.90 | 2026-12-19 | $7.83 | **$1.87** | 1016.2% above | -2.5% | -1.3% | -340.0% | EV/OE 30.1x | 2026-12-22 |
 |  | [GIS](../industries/food_household/GIS/research.md) | food_household | headwind | $30.07 | 2026-12-21 | $18.54 | **$2.67** | 1027.5% above | 2.1% | 20.0% | — | EV/OE 15.0x | 2026-12-22 |
 |  | [RRR](../industries/restaurants_leisure/RRR/research.md) | restaurants_leisure | positive | $47.77 | 2026-12-21 | $35.05 | **$4.13** | 1057.7% above | 2.2% | 426.0% | — | EV/OE 17.6x | 2026-12-22 |
+|  | [HLMN](../industries/industrial_machinery/HLMN/research.md) | industrial_machinery | neutral | $7.11 | 2026-12-19 | $4.67 | **$0.59** | 1104.3% above | 0.2% | — | — | EV/OE 17.0x | 2026-12-22 |
 |  | [UAL](../industries/transportation/UAL/research.md) | transportation | neutral | $106.51 | 2026-12-21 | $74.71 | **$8.80** | 1110.9% above | -3.1% | — | — | EV/OE 17.8x | 2026-12-22 |
 |  | [CUZ](../industries/real_estate/CUZ/research.md) | real_estate | neutral | $29.26 | 2026-12-19 | $13.62 | **$2.37** | 1135.8% above | 1.7% | 2.7% | — | EV/OE 20.0x | 2026-12-22 |
 |  | [KE](../industries/tech_hardware/KE/research.md) | tech_hardware | neutral | $18.37 | 2026-12-22 | $14.95 | **$1.48** | 1139.3% above | -3.7% | — | -2.7% | EV/OE 15.7x | 2026-12-22 |
