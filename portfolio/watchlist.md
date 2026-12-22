@@ -285,6 +285,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [APEI](../industries/business_services/APEI/research.md) | business_services | neutral | $46.59 | 2026-12-21 | $47.50 | **$27.58** | 69.0% above | 5.0% | -3.8% | — | EV/OE 15.7x | 2026-12-22 |
 |  | [GNRC](../industries/electrical_equipment/GNRC/research.md) | electrical_equipment | tailwind | $228.43 | 2026-12-21 | $207.90 | **$135.14** | 69.0% above | 8.3% | — | -10.7% | EV/OE 23.7x | 2026-12-22 |
 |  | [THO](../industries/autos/THO/research.md) | autos | negative | $65.06 | 2026-12-21 | $82.69 | **$38.46** | 69.1% above | 9.1% | 13.3% | -25.7% | EV/OE 10.9x | 2026-12-22 |
+|  | [AAP](../industries/retail/AAP/research.md) | retail | positive | $35.65 | 2026-12-21 | $42.51 | **$21.06** | 69.3% above | 9.9% | — | — | EV/OE 11.6x | 2026-12-22 |
 |  | [AFG](../industries/insurance/AFG/research.md) | insurance | neutral | $145.09 | 2026-12-19 | $114.24 | **$85.68** | 69.3% above | 8.4% | 21.7% | 12.7% | P/B 2.54x | 2026-12-22 |
 |  | [SAIA](../industries/transportation/SAIA/research.md) | transportation | neutral | $308.14 | 2026-12-17 | $285.48 | **$181.74** | 69.5% above | 7.5% | 21.6% | 8.0% | EV/OE 24.2x | 2026-12-18 |
 |  | [MLI](../industries/materials/MLI/research.md) | materials | neutral | $52.36 | 2026-12-21 | $47.51 | **$30.88** | 69.6% above | 5.4% | 40.8% | 29.9% | EV/OE 15.3x | 2026-12-21 |
