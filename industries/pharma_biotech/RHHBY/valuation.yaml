@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 1/8 Roche share).
+# history: CHF millions (ratios only). FX used: 1 CHF = 1.20 USD [Inference: Webull's USD book value per ADR vs CHF book value].
+
+ticker: "RHHBY"
+name: "Roche Holding AG (ADR)"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: low
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (CHF) income, balance sheet, cash flow 2023-2025; Webull snapshot 2026-12-22 (pre_close = close 2026-12-21). Foreign filer: annual report not yet checked (TODO: need Roche Annual Report 2025 core EPS and FCF)."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~CHF 13.1bn = between free cash flow (CHF 11-15bn, 2023-25) and core profit (~CHF 15.4bn) less the Chugai minority share (~CHF 0.9bn) [Inference]. Shares: 803m ordinary-equivalent (bearer + non-voting) = 6,424m ADR equivalents; Webull's snapshot counts only the non-voting part."
+
+market:
+  price: 58.27
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 6424
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), CHF x 1.20"
+  short_term_debt: 5421      # CHF 4,517m
+  long_term_debt: 32916      # CHF 27,430m
+  lease_liabilities: 1493    # CHF 1,244m
+  cash: 18571                # CHF 15,476m cash and short-term investments
+  short_term_investments: 0
+  operating_cash_needed: 3000
+  minority_interest: 0       # Chugai minority handled by taking its share out of owner earnings
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 58323, net_income: 14295, dividends: , buybacks_net: , equity_end: 36341, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 62801, net_income: 13930, dividends: , buybacks_net: , equity_end: 24489, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 63281, net_income: 12421, dividends: , buybacks_net: , equity_end: 27992, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 58716, net_income: 11498, dividends: 7926, buybacks_net: , equity_end: 29315, d_and_a: 3464, capex: 4649, sbc: , interest_expense: 770, other_adjustments: 0}
+  - {year: 2024, revenue: 60495, net_income: 8277, dividends: 8043, buybacks_net: , equity_end: 31767, d_and_a: 3423, capex: 5009, sbc: , interest_expense: 1145, other_adjustments: 0}
+  - {year: 2025, revenue: 61516, net_income: 12880, dividends: 8385, buybacks_net: , equity_end: 33802, d_and_a: 3386, capex: 7946, sbc: , interest_expense: 1189, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 15720   # CHF 13.1bn x 1.20 [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

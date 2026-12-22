@@ -6456,3 +6456,5 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Why: Low-return bank at 0.68x book; ~17% a year; 18% above buy price.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — RHHBY (Roche) — Watch at $20.79 per ADR (Duet foreign lane)
+- Price $58.27; ~25x owner earnings ~$15.7bn; profit flat to lower since 2020; fails 20c. ~-2%/yr.

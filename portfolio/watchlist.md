@@ -727,6 +727,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [R](../industries/transportation/R/research.md) | transportation | neutral | $270.63 | 2026-12-19 | $148.99 | **$96.85** | 179.4% above | 0.7% | 20.0% | — | P/B 3.47x | 2026-12-22 |
 |  | [FTNT](../industries/software/FTNT/research.md) | software | tailwind | $195.13 | 2026-12-21 | $99.75 | **$69.83** | 179.5% above | -3.6% | 123.5% | 254.7% | EV/OE 61.0x | 2026-12-22 |
 |  | [SHW](../industries/materials/SHW/research.md) | materials | headwind | $336.50 | 2026-12-17 | $171.82 | **$120.28** | 179.8% above | 3.6% | 69.4% | — | EV/OE 32.9x | 2026-12-19 |
+|  | [RHHBY](../industries/pharma_biotech/RHHBY/research.md) | pharma_biotech | tailwind | $58.27 | 2026-12-21 | $36.31 | **$20.79** | 180.3% above | -1.9% | 39.8% | -3.2% | EV/OE 25.4x | 2026-12-22 |
 |  | [AMD](../industries/semiconductors/AMD/research.md) | semiconductors | tailwind | $504.94 | 2026-12-21 | $299.89 | **$179.93** | 180.6% above | 1.1% | 4.0% | — | EV/OE 97.8x | 2026-12-22 |
 |  | [ADI](../industries/semiconductors/ADI/research.md) | semiconductors | tailwind | $362.86 | 2026-12-17 | $184.57 | **$129.20** | 180.8% above | -1.7% | 8.4% | — | EV/OE 36.7x | 2026-12-18 |
 |  | [MCHP](../industries/semiconductors/MCHP/research.md) | semiconductors | tailwind | $64.93 | 2026-12-21 | $44.91 | **$23.11** | 180.9% above | -0.2% | 10.8% | -190.3% | EV/OE 26.5x | 2026-12-22 |
