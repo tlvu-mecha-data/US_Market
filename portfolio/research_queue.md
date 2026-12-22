@@ -1818,6 +1818,11 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-143 | ~~MAMA~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $3.20 | 2026-12-22 |
 | CDS-144 | ~~LWAY~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $5.28 | 2026-12-22 |
 | CDS-145 | ~~NATR~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $9.50 | 2026-12-22 |
+| CDS-146 | NOMD | food_household | neutral | Duet | to do | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Nomad Foods (European frozen foods: Birds Eye, Findus, iglo), $1.65B | 2026-12-22 |
+| CDS-147 | DOLE | food_household | neutral | Duet | to do | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Dole plc (fresh fruit and vegetables), $1.31B | 2026-12-22 |
+| CDS-148 | AGRO | food_household | neutral | Duet | to do | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Adecoagro (South American farming, sugar and ethanol, dairy), $1.24B | 2026-12-22 |
+| CDS-149 | AVO | food_household | neutral | Duet | to do | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Mission Produce (avocados), $0.98B | 2026-12-22 |
+| CDS-150 | VFF | food_household | neutral | Duet | to do | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Village Farms (greenhouse produce and cannabis, Canada), $0.26B | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
