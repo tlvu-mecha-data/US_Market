@@ -11770,3 +11770,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — ICHR — second look, stays Too hard (Duet)
 
 - Ichor Holdings: TTM GAAP earnings $0.04 a share vs price $28.86 (P/E ~700); latest quarter a loss (-$1.54). Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — VREX — second look, stays Too hard (Duet)
+
+- Varex Imaging: TTM GAAP earnings $0.09 a share vs price $18.35 (P/E ~210). Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
