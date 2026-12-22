@@ -10302,3 +10302,6 @@ Checked against the Q3 2026 results release (8-K): 134.4M shares; debt and cash 
 
 ## 2026-12-22 — CX — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
 Already built from the Q3 2026 6-K; nothing differs. Buy price $4.74 → $4.74.
+
+## 2026-12-22 — JD — annual-report check (Duet)
+- Checked against the FY2025 annual results (Mar 5, 2026; same figures as the 20-F): operating income RMB2.8B (FY2024 RMB38.7B), JD Retail RMB51.4B, New Businesses loss RMB46.6B; free cash flow RMB6.5B; debt RMB74B in all (matches); 2,742M shares at year end after US$3.0B of 2025 buybacks, 2,816M diluted in Q3 2026 (matches). 2026 operating income is recovering slowly (RMB3.8B, 4.5B, 5.1B in Q1-Q3). The old owner earnings (~RMB32B) used net income, which includes interest on cash the model already counts, and assumed a full return to 2024. Cut to ~RMB24B unlevered, midway between the 2026 run-rate and 2024. Buy price changed from $25.71 to $20.66 (intrinsic $38.38, ~11%/yr at $26.25).

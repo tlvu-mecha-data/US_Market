@@ -40,7 +40,7 @@ history:
 # RMB / 7.10 [Inference]. FY2020 net income includes large investment gains.
 
 assumptions:
-  normalized_owner_earnings: 4507  # ~RMB32B: between FY2025 (RMB19.6B, food-delivery losses) and FY2024 (RMB41.4B); 2026 Q2-Q3 run-rate ~RMB27B.
+  normalized_owner_earnings: 3380  # ~RMB24B unlevered (annual-report check 2026-12-22): midway between the 2026 run-rate (op. income RMB3.8B/4.5B/5.1B in Q1-Q3, ~RMB20B a year x 0.8 = ~RMB16B) and FY2024 (op. income RMB38.7B x 0.8 = ~RMB31B). Was RMB32B, which took net income (includes interest income on cash the model already counts) and assumed a full recovery.
                                    # GAAP net income already deducts SBC; capex (RMB6-11B) ~ D&A (RMB8-10B). [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
