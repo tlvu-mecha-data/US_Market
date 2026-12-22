@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PII"
+name: "Polaris Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # deep cycle in powersports, dealer stock cuts, tariffs on parts, $1.6B debt, 2025 loss from write-downs
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, quarters Q1-Q3 2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Off-road vehicles (RZR, Ranger), snowmobiles, Slingshot and boats (Bennington). Revenue $7.4B (2021), $8.6B, $8.9B, $7.2B, $7.2B (2025); operating profit before one-off lines $712M, $805M, $701M, $300M, $88M (2025 GAAP -$398M after $486M of one-off charges) [Fact, Webull]. 2026 quarters, operating profit before one-off lines: -$7.5M, $72.4M, $68.8M [Fact, Webull]. Debt $1,628M, cash $302M at Sep 2026; dividend $2.68 a share a year [Fact, Webull]."
+
+market:
+  price: 58.93             # Webull 2026-12-22 close
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 58.5   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 35
+  long_term_debt: 1593
+  lease_liabilities: 0
+  cash: 302
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 4
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 7439.2, net_income: 493.9, dividends: 153.4, buybacks_net: 305.5, equity_end: 1224.3, d_and_a: 237.1, capex: 298.3, sbc: , interest_expense: 44.2, other_adjustments: 0}
+  - {year: 2022, revenue: 8589.0, net_income: 447.1, dividends: 150.0, buybacks_net: 470.9, equity_end: 1099.0, d_and_a: 232.8, capex: 306.6, sbc: , interest_expense: 71.7, other_adjustments: 0}
+  - {year: 2023, revenue: 8934.4, net_income: 502.8, dividends: 147.3, buybacks_net: 125.8, equity_end: 1418.4, d_and_a: 258.9, capex: 412.6, sbc: , interest_expense: 125.0, other_adjustments: 0}
+  - {year: 2024, revenue: 7175.4, net_income: 110.8, dividends: 147.7, buybacks_net: 76.7, equity_end: 1289.9, d_and_a: 286.3, capex: 324.4, sbc: , interest_expense: 137.0, other_adjustments: 0}
+  - {year: 2025, revenue: 7152.0, net_income: -465.5, dividends: 150.3, buybacks_net: -1.3, equity_end: 828.4, d_and_a: 286.5, capex: 182.9, sbc: , interest_expense: 131.4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300   # UNLEVERED, over the cycle [Inference]. Operating profit before one-off lines averaged ~$520M in 2021-25,
+                                   # but 2021-23 was a pandemic boom; mid-cycle ~$400M x 0.77 after tax = ~$308M. Capex ($183-413M) runs at
+                                   # or above depreciation ($233-287M), so upkeep is taken as equal to depreciation. Stock pay is already inside
+                                   # operating profit. Starting figure: GAAP operating profit plus one-off lines (write-downs and sale gains).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

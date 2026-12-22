@@ -10900,3 +10900,5 @@ U-Haul Holding: truck and trailer rental, self-storage, and its own insurers; ~$
 - Why: BDC at 0.74x NAV with falling earnings and manager worries
 - Method: P/B tied to sustainable ROE (financial)
 - Review on: next annual results (early 2027).
+## 2026-12-22 — PII — Watch at $12.66 (Duet, mid/small consumer)
+Polaris. Mid-cycle owner earnings ~$300M (operating profit before one-offs ~$400M x 0.77; stock pay inside). Intrinsic $40.09, 20% price $12.66, price $58.93 (~16x mid-cycle). ROE 13.5%; paid out more than earned 2021-25. High risk: cycle, $1.6B debt. Source: Webull. Details: industries/autos/PII/.
