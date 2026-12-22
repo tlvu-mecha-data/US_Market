@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ANF"
+name: "Abercrombie & Fitch Co."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # fashion apparel (Abercrombie, Hollister): profit swung from ~$3M (FY2022) to ~$587M TTM; brand heat can fade;
+                           # tariffs (sourcing in Asia); no debt
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) and quarters to Q3 FY2026 (31 Oct 2026); data.sec.gov not used; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Operating margin 2-4% FY2018-20, 9% FY2021, 2.5% FY2022, 11-15% FY2023-25. Valued on normal net income ~$420M (op margin ~11%) below TTM $587M [Inference]. No debt since FY2024; buybacks large (shares 66.2M FY2018 -> 41.7M)."
+
+market:
+  price: 179.52            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 42.5   # 41.7M outstanding 31 Oct 2026; Q3 diluted 43.0M
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 734
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 15
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 3590, net_income: 75, dividends: 54, buybacks_net: 69, equity_end: 1209, d_and_a: 178, capex: 152, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 3623, net_income: 39, dividends: 52, buybacks_net: 64, equity_end: 1059, d_and_a: 174, capex: 203, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 3125, net_income: -114, dividends: 13, buybacks_net: 15, equity_end: 937, d_and_a: 166, capex: 102, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3713, net_income: 263, dividends: 0, buybacks_net: 377, equity_end: 826, d_and_a: 144, capex: 97, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3698, net_income: 3, dividends: 0, buybacks_net: 126, equity_end: 695, d_and_a: 132, capex: 165, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 4281, net_income: 328, dividends: 0, buybacks_net: 0, equity_end: 1035, d_and_a: 141, capex: 158, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4949, net_income: 566, dividends: 0, buybacks_net: 230, equity_end: 1336, d_and_a: 154, capex: 183, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5266, net_income: 507, dividends: 0, buybacks_net: 451, equity_end: 1404, d_and_a: 155, capex: 241, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400   # UNLEVERED, no debt. Normal net income ~$420M (op margin ~11% on ~$5.7B sales) vs TTM $587M; less
+                                   # after-tax interest income (~$20M; cash in EV). Capex ~ D&A plus stores.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # [Fact-based] buybacks ~$450M in FY2025, more in 2026; no dividend since 2020
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] fashion retail through the cycle
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

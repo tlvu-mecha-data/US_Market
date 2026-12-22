@@ -3899,3 +3899,12 @@ Format:
 ## 2026-12-22 — AEP (American Electric Power) — Watch at $51.74 (Duet)
 - Price $124.05 (Webull close 2026-12-21), 2.06x book. 2026 operating EPS at or above $6.55; 2027 $6.75-7.05; 9-11% growth to 2031 on a $100B capital plan (Q3 8-K). ROE ~11%; debt $49B.
 - P/B-ROE: BVPS $60.33, ROE 11%, growth 9.5%/5%, exit 2.0x, MOS 30%: intrinsic $73.92, buy price $51.74, ~7%/yr. Research: `industries/utilities/AEP/`.
+## 2026-12-22 — ANF (Abercrombie & Fitch) — Watch at $87.30 (Duet)
+
+- Decision: Watch. Buy price $87.30 (intrinsic $145.50 less 40%; 20%-a-year price $89.79 with an 11x exit). Price $179.52
+  (2026-12-21); ~0.7%/yr expected.
+- Why: brand turnaround (op margin 2-4% -> 13-15%), no debt, heavy buybacks, EPS $1.08 -> $10.46; but fashion risk (FY2022 profit $3M),
+  tariffs, teen spending.
+- Method: EV/owner earnings ~$400M (normal margins); EV $7.2B = 17.9x; growth 4%, 90% paid out, exit 11x, MOS 40%. Webull only.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
