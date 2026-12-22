@@ -4662,3 +4662,17 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 - Method: unlevered owner earnings ~$3.7B, EV/OE 12.8x, growth 4%, exit 10x, MOS 40%; insurer cash treated as operating.
 - Review on: 2026 results and 2027 guide (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — GL (Globe Life) — Watch at $104.05 (Duet)
+
+- Decision: Watch. Buy price $104.05 (20%-a-year price; intrinsic $182.76 less 30% is $127.93). Price $140.37; ~12.2%/yr expected.
+- Why: high-return seller of small life/health policies, ~9.4x TTM EPS, DOJ and SEC probes closed without action (July 2025);
+  agent-practice reputation risk; retained test fails on this data.
+- Method: P/B-ROE, book $87.01, normal ROE 16% (EPS ~$14), growth 6%, exit 1.6x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — CPT (Camden Property Trust) — Watch at $38.44 (Duet)
+
+- Decision: Watch. Buy price $38.44 (20%-a-year price; intrinsic $67.50 less 25% is $50.62). Price $97.73; ~5.9%/yr expected.
+- Why: strong Sun Belt operator with low debt; 19x EV/OE; supply waves cap rents; MAA cheaper in the same markets.
+- Method: EV/owner earnings ~$0.74B before interest (core run-rate), growth 3.5%, exit 17x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).

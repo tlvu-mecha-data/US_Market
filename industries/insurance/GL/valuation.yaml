@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: GL
+name: Globe Life Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metrics); Webull Dec 22 snapshot (book $87.01, TTM EPS $14.95, price); July 2025 8-K and coverage (DOJ and SEC investigations closed)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Small-face life and supplemental health policies sold to middle-income families (American Income Life union channel, direct mail, Liberty National,
+  Family Heritage). Book value includes large unrealized bond losses (AOCI). 10-yr ROE avg 20.7%, worst 10.0%. Normal EPS ~$14 (16% on book) [Inference].
+market:
+  price: 140.37
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 82.5
+history:
+- year: 2015
+  net_income: 527.1
+  dividends: 66.9
+  buybacks_net: 0
+  equity_end: 4055.6
+- year: 2016
+  net_income: 549.8
+  dividends: 66.9
+  buybacks_net: 0
+  equity_end: 4566.9
+- year: 2017
+  net_income: 1454.5
+  dividends: 68.8
+  buybacks_net: 0
+  equity_end: 6231.4
+- year: 2018
+  net_income: 701.5
+  dividends: 71.4
+  buybacks_net: 0
+  equity_end: 5415.2
+- year: 2019
+  net_income: 760.8
+  dividends: 74.2
+  buybacks_net: 0
+  equity_end: 7294.3
+- year: 2020
+  net_income: 731.8
+  dividends: 78.2
+  buybacks_net: 0
+  equity_end: 8771.1
+- year: 2021
+  net_income: 1031.1
+  dividends: 80.0
+  buybacks_net: 0
+  equity_end: 2003.8
+- year: 2022
+  net_income: 894.4
+  dividends: 80.5
+  buybacks_net: 0
+  equity_end: 3949.6
+- year: 2023
+  net_income: 970.8
+  dividends: 84.1
+  buybacks_net: 0
+  equity_end: 4486.8
+- year: 2024
+  net_income: 1070.8
+  dividends: 85.5
+  buybacks_net: 0
+  equity_end: 5305.5
+- year: 2025
+  net_income: 1161.2
+  dividends: 86.1
+  buybacks_net: 0
+  equity_end: 5974.6
+financial:
+  bvps: 87.01
+  sustainable_roe: 0.16
+  retention: 0.4
+  eps_normalized: 14.0
+  growth_1_5: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

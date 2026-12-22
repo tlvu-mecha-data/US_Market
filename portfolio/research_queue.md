@@ -628,9 +628,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-41 | ~~ERIE~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $156.60 (intrinsic $209; price $256.55, 23x EV/OE ~$540M, ~8.3%/yr). 25% fee on Erie Exchange, ROE ~28%, 20c passes; family control | 2026-12-22 |
 | 82-42 | ~~REG~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $30.78 (intrinsic $53; price $72.555, 19.2x EV/OE ~$0.97B, ~6.6%/yr). Grocery centres in wealthy suburbs, low debt | 2026-12-22 |
 | 82-43 | ~~UDR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.68 (intrinsic $21; price $37.19, 21x EV/OE ~$0.88B, ~3.8%/yr). Apartments coastal + Sun Belt | 2026-12-22 |
-| 82-44 | GL | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Globe Life, life/health insurer, $11B | 2026-12-22 |
-| 82-45 | CPT | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Camden, Sunbelt apartment REIT, $10B | 2026-12-22 |
-| 82-46 | FRT | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Federal Realty, shopping centre REIT, $9B | 2026-12-22 |
+| 82-44 | ~~GL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $104.05 (intrinsic $183; price $140.37, 1.6x book, ~9.4x EPS, ~12.2%/yr). DOJ/SEC probes closed 2025; agent-practice risk | 2026-12-22 |
+| 82-45 | ~~CPT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.44 (intrinsic $68; price $97.73, 19.4x EV/OE ~$0.74B, ~5.9%/yr). Sun Belt apartments, low debt | 2026-12-22 |
+| 82-46 | FRT | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Federal Realty, shopping centre REIT, $9B | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap industrials, materials, energy and utilities with no deep dive yet (added 2026-12-22)
 

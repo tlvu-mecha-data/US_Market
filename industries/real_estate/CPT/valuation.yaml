@@ -1,0 +1,145 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026 core: revenue $381M - property costs $150M - G&A $18M - other ~$5M = ~$208M EBITDA a quarter, less 15% of D&A ($24M) = ~$184M = ~$0.74B a year before interest; core FFO ~$6.80/share less recurring capex plus interest = ~$0.76B.
+ticker: CPT
+name: Camden Property Trust
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~55,000 Sun Belt apartments (Houston, Dallas, Atlanta, Florida, Phoenix). Q3 2026 net income $900M is almost all a $974M gain on property sales; also
+  $86M of one-off charges.
+market:
+  price: 97.73
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 104
+balance_sheet:
+  short_term_debt: 499
+  long_term_debt: 3729
+  lease_liabilities: 0
+  cash: 169
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 81
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: null
+  net_income: 249.3
+  dividends: 253.1
+  buybacks_net: 0.0
+  equity_end: 2816.6
+  d_and_a: 240.9
+  capex: null
+  sbc: 17.7
+- year: 2016
+  revenue: 876.4
+  net_income: 819.8
+  dividends: 663.4
+  buybacks_net: 0.0
+  equity_end: 3014.9
+  d_and_a: 250.1
+  capex: null
+  sbc: 20.1
+- year: 2017
+  revenue: 8.2
+  net_income: 196.4
+  dividends: 280.8
+  buybacks_net: -445.0
+  equity_end: 3405.4
+  d_and_a: 264.0
+  capex: null
+  sbc: 17.5
+- year: 2018
+  revenue: 7.2
+  net_income: 156.1
+  dividends: 298.0
+  buybacks_net: 0.0
+  equity_end: 3311.4
+  d_and_a: 300.9
+  capex: null
+  sbc: 16.7
+- year: 2019
+  revenue: 8.7
+  net_income: 219.6
+  dividends: 317.3
+  buybacks_net: -353.2
+  equity_end: 3628.7
+  d_and_a: 336.3
+  capex: null
+  sbc: 15.2
+- year: 2020
+  revenue: 10.8
+  net_income: 123.9
+  dividends: 333.4
+  buybacks_net: 0.0
+  equity_end: 3444.9
+  d_and_a: 367.2
+  capex: null
+  sbc: 13.9
+- year: 2021
+  revenue: 10.5
+  net_income: 303.9
+  dividends: 343.0
+  buybacks_net: -759.2
+  equity_end: 4197.5
+  d_and_a: 420.7
+  capex: null
+  sbc: 15.4
+- year: 2022
+  revenue: 5.2
+  net_income: 653.6
+  dividends: 396.8
+  buybacks_net: -516.8
+  equity_end: 4986.6
+  d_and_a: 577.0
+  capex: null
+  sbc: 12.8
+- year: 2023
+  revenue: 3.5
+  net_income: 403.3
+  dividends: 434.9
+  buybacks_net: 0.0
+  equity_end: 4980.8
+  d_and_a: 574.8
+  capex: null
+  sbc: 14.5
+- year: 2024
+  revenue: 7.1
+  net_income: 163.3
+  dividends: 451.0
+  buybacks_net: 50.0
+  equity_end: 4675.2
+  d_and_a: 582.0
+  capex: null
+  sbc: 15.2
+- year: 2025
+  revenue: 13.0
+  net_income: 384.5
+  dividends: 460.9
+  buybacks_net: 270.7
+  equity_end: 4362.5
+  d_and_a: 611.0
+  capex: null
+  sbc: 17.0
+assumptions:
+  normalized_owner_earnings: 740
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.035
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
