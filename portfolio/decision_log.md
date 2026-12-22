@@ -7156,3 +7156,10 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Price $26.92 (Dec 21 close), ~13.7%/yr expected. Medium risk, MOS 30%. Passes 20-cent test (22c).
 - Unlevered owner earnings ~EUR411M; debt EUR1.9B after debt-funded buybacks. Duet consumer lane (row 92h).
 Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-China ~$500M (2026 adjusted EPS ex-China $3.42-3.52). EV $8.5B net of ~$450M China value, 17x. Exit 16x, MOS 30%. Intrinsic $58.81. Expected ~8.8%/yr. China 81% sale to CPE (~$400M) closes 1H 2027. Fails 20-cent test narrowly (~14c).
+
+## 2026-12-22 — BSBR (Banco Santander (Brasil) S.A. (ADR)) — Watch at $2.46 (Duet)
+
+- Decision: Watch. Buy price $2.46. Price $4.715; ~3.9/yr expected.
+- Why: ROE ~10%, profit per share falling; ~4% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
