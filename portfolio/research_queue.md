@@ -1399,8 +1399,8 @@ Murphy said "Continue" (2026-12-22); next group after rows 83-*. US-listed names
 | 84-4 | ~~IX~~ | conglomerates | neutral | Duet | done | Large Japanese financial group listed in the US. | 2026-12-22 |
 | 84-5 | ~~PUK~~ | insurance | neutral | Duet | done | Large Asia-focused life insurer listed in the US. | 2026-12-22 |
 | 84-6 | ~~SHG~~ | banks | neutral | Duet | done | Large Korean bank listed in the US. | 2026-12-22 |
-| 84-7 | BAP | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Credicorp (Peru), $27B | 2026-12-22 |
-| 84-8 | NMR | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Nomura Holdings (Japan), $25B | 2026-12-22 |
+| 84-7 | ~~BAP~~ | banks | neutral | Duet | done | Largest Peruvian bank group, US-listed. | 2026-12-22 |
+| 84-8 | NMR | asset_managers_brokers | neutral | Duet | in progress | Large US-listed, no deep dive yet: Nomura Holdings (Japan), $25B | 2026-12-22 |
 | 84-9 | CIB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Grupo Cibest / Bancolombia (Colombia), $19B | 2026-12-22 |
 | 84-10 | BCH | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Banco de Chile, $19B | 2026-12-22 |
 | 84-11 | BSBR | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Banco Santander Brasil, $18B | 2026-12-22 |

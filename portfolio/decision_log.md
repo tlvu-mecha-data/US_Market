@@ -7050,3 +7050,10 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 ## 2026-12-22 — WOLF — Too hard (Duet)
 - Price $27.38 (Webull 2026-12-22). EPS inflated by restructuring gain; operating losses.
 - Revisit: A full year of positive GAAP operating profit after the restructuring.
+
+## 2026-12-22 — BAP (Credicorp Ltd.) — Watch at $177.13 (Duet)
+
+- Decision: Watch. Buy price $177.13. Price $345.07; ~3.8/yr expected.
+- Why: High-return bank at 2.4x book; ~4% a year.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
