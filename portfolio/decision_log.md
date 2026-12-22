@@ -8156,3 +8156,9 @@ Watch, buy price $15.68 vs $20.23 (Dec 21 close, per ADS). Owner earnings ~$1.49
 Watch, buy price $17.51 vs $51.66 (Dec 21 close, per ADR). P/B-ROE: BVPS $129.96, normal ROE 4%, EPS ~$4.5, growth 2%, exit 0.4x book, MOS 40%, discount 11%. Intrinsic $29.19. Expected ~8.4%/yr. Net income fell from KRW 1.8T (2019) to 0.66T (2025); fails 20-cent test.
 ## 2026-12-22 — LTM — Too hard; airline that went bankrupt in 2020-22, debt and leases ~$9.2B vs equity ~$2.2B ($51.09 ADS); no deep dive
 - Same rule as other companies with bankruptcy or losses in 2020-22 (Duet mid/small cap lane, foreign list).
+
+## 2026-12-22 — HBB: Watch at $18.30
+
+- Decision: **Watch**, buy price $18.30 (20%/yr price; intrinsic $31.20, 30% MOS $21.84). Price $28.69 (Dec 21 close), ~6%/yr expected.
+- Why: small kitchen appliances; operating profit flat at $31-39M a year since 2020; fails retained earnings test; almost no debt; Q2 2026 lifted by a likely one-off.
+- Plain-English doc: pending (Claude Docs daily limit).

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HBB"
+name: "Hamilton Beach Brands Holding Company"
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # small appliances made in China; tariffs; Walmart/Amazon concentration [Reference]; Rankin family control
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance sheets, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Small kitchen appliances (Hamilton Beach, Proctor Silex) and commercial food-service blenders; Rankin family control via Class B shares [Reference]. Very steady: operating profit $31-39M every year 2020-2025 [Fact, Webull]. Q2 2026 gross margin 54% (normally ~25%) and operating profit $43.2M look one-off, probably tariff refunds; TODO: need 10-Q. Debt cut to $25M, cash $92.5M at 30 Sep 2026 [Fact, Webull]. Filed under building_construction with the other home goods makers (no consumer durables folder)."
+
+market:
+  price: 28.69             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 13.46  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 25.0
+  lease_liabilities: 0
+  cash: 92.5
+  short_term_investments: 0
+  operating_cash_needed: 30   # [Inference] seasonal working capital (inventory peaks before the holidays)
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 603.7, net_income: 46.3, dividends: 5.1, buybacks_net: 0, equity_end: 80.1, d_and_a: 3.9, capex: 3.3, sbc: , interest_expense: 2.0, other_adjustments: 0}
+  - {year: 2021, revenue: 658.4, net_income: 21.3, dividends: 5.5, buybacks_net: 0, equity_end: 102.3, d_and_a: 4.9, capex: 11.8, sbc: , interest_expense: 2.9, other_adjustments: 0}
+  - {year: 2022, revenue: 640.9, net_income: 25.3, dividends: 5.8, buybacks_net: 3.0, equity_end: 124.5, d_and_a: 4.9, capex: 2.3, sbc: , interest_expense: 4.6, other_adjustments: 0}
+  - {year: 2023, revenue: 625.6, net_income: 25.2, dividends: 6.1, buybacks_net: 3.1, equity_end: 147.3, d_and_a: 4.4, capex: 3.4, sbc: , interest_expense: 3.0, other_adjustments: 0.5}
+  - {year: 2024, revenue: 654.7, net_income: 30.8, dividends: 6.3, buybacks_net: 14.1, equity_end: 165.9, d_and_a: 4.8, capex: 3.2, sbc: , interest_expense: 0.6, other_adjustments: 8.3}
+  - {year: 2025, revenue: 606.9, net_income: 26.5, dividends: 6.4, buybacks_net: 9.0, equity_end: 182.8, d_and_a: 5.9, capex: 2.8, sbc: , interest_expense: 0.7, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 30    # UNLEVERED [Inference]. Operating profit ~$37M (2020-2025 range $31-39M; 2026's one-off Q2 left out)
+                                   # x 0.75 after tax = ~$28M + D&A ~$5M - capex ~$3M. Stock pay in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference] sales flat at ~$600-660M since 2019
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
