@@ -7057,3 +7057,6 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 - Why: High-return bank at 2.4x book; ~4% a year.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+## 2026-12-22 — ATNI — Too hard (Duet)
+- Price $30.30 (Webull 2026-12-22). One-time gain behind TTM profit; thin operating margin.
+- Revisit: A full year of GAAP operating margin above ~10% without one-time gains.

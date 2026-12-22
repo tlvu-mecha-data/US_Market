@@ -1040,7 +1040,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M133 | TBLA | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 4.4); Taboola.com Ltd., $0.52B | 2026-12-22 |
 | M134 | MNTN | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 8.3); MNTN, Inc., $0.48B | 2026-12-22 |
 | M135 | FAC | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 17.7); Factorial Energy Inc., $0.47B | 2026-12-22 |
-| M136 | ATNI | telecom_cable | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 2.7); ATN International, Inc., $0.47B | 2026-12-22 |
+| M136 | ~~ATNI~~ | telecom_cable | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
 | M137 | KE | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.2ONDS); Kimball Electronics, Inc., $0.44B | 2026-12-22 |
 | M138 | ~~CLFD~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M139 | PMTS | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 20.5); CPI Card Group Inc., $0.33B | 2026-12-22 |
