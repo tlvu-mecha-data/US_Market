@@ -3140,4 +3140,10 @@ Format:
 - Why: Ritchie Bros equipment auctions + IAA salvage car auctions; strong marketplace, but the share-funded IAA deal left ROE ~7%,
   per-share profit growth slow since 2020 (20c fails per share, 22.5c company level); debt $3.2B + $482M preferred.
 - Method: EV/owner earnings ~$850M; EV $20.3B = 23.9x; growth 6%, exit 18x, MOS 30%. Webull FY2020-25 + Q3 2026.
+## 2026-12-22 — THC (Tenet Healthcare) — Watch at $98 (Duet)
+
+- Decision: Watch. Buy price $98.04 (20%-a-year price; intrinsic ~$355). Price $304.07; ~6%/yr.
+- Why: surgery centers (USPI) drive profit; debt down, shares bought back (104m → 81m); passes 20c (~23c). But $13.2B debt,
+  $4.75B minority interest and Medicaid extra-payment cuts from 2028. EV/OE ~13x.
+- Method: unlevered OE ~$3.0B (EBIT before one-offs, after tax, + D&A − capex, less 10%). Webull.
 - Review on: FY2026 results (Feb 2027).

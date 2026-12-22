@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "THC"
+name: "Tenet Healthcare Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # $13.2B debt; Medicaid extra payments (state-directed payments, provider taxes) cut by the 2025 federal law from 2028;
+                           # hospital labor costs; partners own big slices of surgery centers (minority interest $4.75B)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price. TODO: check Q3 2026 lines and one-off gains against the 10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Two businesses: USPI ambulatory surgery centers (high margin, growing) and ~50 acute-care hospitals (Conifer revenue-cycle unit too). EBIT excludes one-off items (2026 gains of $1.1B in 9M; 2024 gain ~$2.5B from selling hospitals). Minority interest at book value in EV."
+
+market:
+  price: 304.07            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 80.6   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025); TODO Q3 2026 balance sheet"
+  short_term_debt: 79
+  long_term_debt: 13092
+  lease_liabilities: 0
+  cash: 2883
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 4753
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 18479, net_income: -215, dividends: 0, buybacks_net: -12, equity_end: -417, d_and_a: 850, capex: 670, sbc: , interest_expense: 946, other_adjustments: 0}
+  - {year: 2020, revenue: 17640, net_income: 399, dividends: 0, buybacks_net: -23, equity_end: 28, d_and_a: 857, capex: 540, sbc: , interest_expense: 962, other_adjustments: 0}
+  - {year: 2021, revenue: 19485, net_income: 914, dividends: 0, buybacks_net: 0, equity_end: 1028, d_and_a: 855, capex: 658, sbc: , interest_expense: 937, other_adjustments: 0}
+  - {year: 2022, revenue: 19174, net_income: 411, dividends: 0, buybacks_net: 250, equity_end: 1142, d_and_a: 841, capex: 762, sbc: , interest_expense: 848, other_adjustments: 0}
+  - {year: 2023, revenue: 20564, net_income: 611, dividends: 0, buybacks_net: 200, equity_end: 1608, d_and_a: 870, capex: 751, sbc: , interest_expense: 882, other_adjustments: 0}
+  - {year: 2024, revenue: 20675, net_income: 3200, dividends: 0, buybacks_net: 672, equity_end: 4171, d_and_a: 818, capex: 931, sbc: , interest_expense: 851, other_adjustments: 0}
+  - {year: 2025, revenue: 21310, net_income: 1407, dividends: 0, buybacks_net: 1386, equity_end: 4220, d_and_a: 863, capex: 1010, sbc: , interest_expense: 865, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3000  # UNLEVERED, incl. partners' share (minority interest is in EV). TTM EBIT before one-offs ~$4.5B x (1-23%)
+                                   # = $3.47B + D&A $0.89B - capex ~$1.0B = $3.36B; cut ~10% for Medicaid extra payments at a peak
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                 # [Inference] surgery centers +6-8%, hospitals flat; Medicaid cuts from 2028
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.15          # [Inference]
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess] hospital groups trade ~8-12x
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
