@@ -7241,3 +7241,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Price $15.27 (Webull close 2026-12-19), 4.6% yield. EV ~$6.1bn is ~19x owner earnings (~$315m before interest, inferred). Expected ~4.8%/yr.
 - Sun Belt middle-income apartments; cash flow per share flat since the 2021 merger.
 - Main risk: new apartment supply holding rents down. Write-up: industries/real_estate/IRT/.
+
+## 2026-12-22 — TIMB — Watch $16.09 vs $19.22 (~15%/yr); passes 20c (39c)
+- Biggest risk: BRL, controlling owner
+- Write-up: see the company folder (Duet tech lane).
