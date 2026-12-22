@@ -9166,3 +9166,11 @@ CDRE (Cadre Holdings, Safariland body armor, holsters, bomb disposal gear). Buy 
 - Decision: **Too hard** (debt). Price $11.65 (Dec 21 close). Intrinsic $12.30; 20%-a-year price below zero.
 - Why: ~4x EBITDA of net debt, flat sales, restructuring charges every year.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — INR — Too hard; gas producer listed Jan 2025, short record; no deep dive (Duet)
+
+## 2026-12-22 — WLKP — Watch, buy price $10.94 (Duet)
+- Price $19.64 (Dec 19 close), ~5.7%/yr mostly payout. 22.8% of a cost-plus ethylene business; payout above earnings. Details: `industries/materials/WLKP/`.
+
+## 2026-12-22 — DAKT — Watch, buy price $10.04 (Duet)
+- Price $14.16 (Dec 19 close), ~8.5%/yr. Net cash $140M; owner earnings ~$42M vs EV ~$0.54B. Details: `industries/industrial_machinery/DAKT/`.

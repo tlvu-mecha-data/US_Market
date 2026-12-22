@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] net income FY2024 35, FY2025 -10 (a ~$38M non-cash charge on a convertible note, in other income),
+# FY2026 45; normal ~40 + depreciation ~19 - capex ~17 = ~42. Net cash $140M.
+ticker: DAKT
+name: Daktronics, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-26 (April/May years), Oct 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). LED video boards and scoreboards for stadiums,
+  arenas, schools and roadside and transit signs [Reference]. Thin profit FY2021-23 [Fact]. $150M cash, $10M debt [Fact].
+market:
+  price: 14.16
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 49.4
+balance_sheet:
+  short_term_debt: 1
+  long_term_debt: 9
+  lease_liabilities: 0
+  cash: 150
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 24
+history:
+- {year: 2022, revenue: 611, net_income: 1, dividends: 0, buybacks_net: 0, equity_end: 200, d_and_a: 16, capex: 0, sbc: 0}
+- {year: 2023, revenue: 754, net_income: 7, dividends: 0, buybacks_net: 0, equity_end: 210, d_and_a: 17, capex: 25, sbc: 0}
+- {year: 2024, revenue: 818, net_income: 35, dividends: 0, buybacks_net: -1, equity_end: 255, d_and_a: 19, capex: 17, sbc: 0}
+- {year: 2025, revenue: 756, net_income: -10, dividends: 0, buybacks_net: 24, equity_end: 270, d_and_a: 20, capex: 19, sbc: 0}
+- {year: 2026, revenue: 839, net_income: 45, dividends: 0, buybacks_net: 24, equity_end: 300, d_and_a: 19, capex: 15, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 42
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

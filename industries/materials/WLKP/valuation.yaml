@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/unit; units millions.
+# OE basis (to unitholders only): [Inference] the partnership owns 22.8% of an ethylene business (OpCo) that sells most of its
+# output to Westlake under a cost-plus contract [Reference]; Westlake's 77% shows as minority interest. Net income to
+# unitholders 2021-25: 83, 64, 54, 62, 49; normal ~55 with its share of depreciation about equal to its share of capex. The
+# consolidated $400M debt is OpCo's and its interest is already deducted before unitholders' income, so debt is left out
+# here and the value is set at the equity level [Inference].
+ticker: WLKP
+name: Westlake Chemical Partners LP
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Pays out more than it earns ($1.89 a unit vs
+  EPS $1.38-1.82 in 2022-25) [Fact]; controlled by Westlake, which buys its ethylene [Reference].
+market:
+  price: 19.64
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 35.2
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1215, net_income: 83, dividends: 66, buybacks_net: 0, equity_end: 260, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2022, revenue: 1593, net_income: 64, dividends: 83, buybacks_net: 0, equity_end: 255, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2023, revenue: 1191, net_income: 54, dividends: 66, buybacks_net: 0, equity_end: 250, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2024, revenue: 1136, net_income: 62, dividends: 66, buybacks_net: 0, equity_end: 255, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2025, revenue: 1167, net_income: 49, dividends: 66, buybacks_net: 0, equity_end: 255, d_and_a: 0, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 55
+  normalize_years: 1
+  maintenance_capex_factor: 0.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.0
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
