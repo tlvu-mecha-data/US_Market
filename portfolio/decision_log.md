@@ -3708,3 +3708,7 @@ Format:
   little profit 2021-23), 2019 bribery settlement on the Technip side [Reference]; TTM EPS near the top of its history.
 - Method: EV/owner earnings ~$1.15B normal year; EV $23.8B = 20.7x; growth 5%, exit 13x, MOS 40% (high risk). Webull FY2020-25.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — CORT (Corcept Therapeutics) — Watch, buy price $29.06 (Duet)
+- Price $83.99 (close 2026-12-21). Unlevered owner earnings ~$300m [Inference], EV/OE ~32x. Intrinsic ~$48. Expected ~−3.5%/yr. High risk, 40% MOS.
+- Fails 20-cent test on reported profit (~9c). Main risk: two drugs on one mechanism; Korlym generics and the Cushing's FDA decision (moved to March 2027).

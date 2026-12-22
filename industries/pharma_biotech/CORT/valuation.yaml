@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CORT"
+name: "Corcept Therapeutics Incorporated"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # two drugs on one mechanism (cortisol blocking): Korlym (Cushing's, has an authorized generic and
+                           # generic rivals) and Lifyorli/relacorilant (ovarian cancer, launched 2026); FDA decision on relacorilant
+                           # for Cushing's pushed to March 2027 [Reference: news headline, not verified]
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Q3 2026 press release (revenue split, guidance, cash); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Q3 2026 revenue $340.5m = Korlym and authorized generic $249.1m + Lifyorli $91.4m. FY2026 guidance $1.1-1.2B. No debt; cash and investments $662m."
+
+market:
+  price: 83.99             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 123.2  # Q3 2026 diluted average (basic shares out 109.4m)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 662                # cash $98.7m + short-term $272.0m + long-term investments $291.6m
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 306, net_income: 94, dividends: 0, buybacks_net: 23, equity_end: 371, d_and_a: 1, capex: 1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 354, net_income: 106, dividends: 0, buybacks_net: -13, equity_end: 523, d_and_a: 1, capex: 1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 366, net_income: 113, dividends: 0, buybacks_net: 280, equity_end: 376, d_and_a: 1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 402, net_income: 101, dividends: 0, buybacks_net: -4, equity_end: 502, d_and_a: 1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 482, net_income: 106, dividends: 0, buybacks_net: 140, equity_end: 507, d_and_a: 1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 675, net_income: 141, dividends: 0, buybacks_net: 12, equity_end: 680, d_and_a: 1, capex: 2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 761, net_income: 100, dividends: 0, buybacks_net: 157, equity_end: 648, d_and_a: 1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300   # UNLEVERED [Inference]. Q3 2026 run-rate revenue ~$1.36B; op. margin ~25% after heavy launch
+                                   # and R&D spend (Q3 34%, 9M 2026 14%) = ~$340m pre-tax x (1 - 21%) = ~$270m; plus some growth credit
+                                   # to ~$300m. TTM operating income only ~$111m. Stock pay is a real cost already inside opex.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12                 # [Inference] Lifyorli launch, Europe approval; offset by Korlym generic erosion
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic: 0.20
+  holding_years: 5
+  exit_ev_oe: 14                   # [Guess] patent cliffs on a two-drug company
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
