@@ -10684,3 +10684,6 @@ FOR: interest earned on $657M cash was inside the net margin used; owner earning
 
 ## 2026-12-22 — UPWK — annual-report check (Duet)
 - Checked against the FY2025 annual results (Feb 9, 2026; same figures as the 10-K): revenue $787.8M, GAAP operating profit $129.3M after $65.4M stock pay, net income $115.4M with a normal $37.8M tax charge, operating cash flow $248.3M; cash $294.4M and securities $378.4M against $359.8M of debt due in 2026, which was repaid by Q3 2026 (cash and securities $304.3M, no debt, as modelled); diluted shares 140.7M for FY2025, 128.3M at Q3 2026 after buybacks (used). Buy price $5.11 held.
+
+## 2026-12-22 — VTEX — annual-report check (Duet)
+- Checked against the FY2025 annual results (Feb 26, 2026; same figures as the 20-F): revenue $240.5M, GAAP operating profit $18.1M after ~$18M stock pay, net income $20.0M, free cash flow $32.3M; cash and short-term investments $192.1M, no borrowings (leases $2.9M); ~173M shares at year end after $59.1M of buybacks, 170.1M diluted at Q3 2026 (used). Owner earnings use the higher TTM operating profit (~$34M) x 0.8. Buy price $2.43 held.
