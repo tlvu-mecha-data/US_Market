@@ -1223,7 +1223,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
 | M1 | ~~ENTG~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $45 (price $156.83, ~-3%/yr; 20-cent test fails after the 2022 CMC deal) | 2026-12-22 |
-| M2 | ~~RDDT~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $106 (price $113.44, ~19%/yr; risk: US users falling as Google sends fewer visitors) | 2026-12-22 |
+| M2 | ~~RDDT~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $106 (price $113.44, ~19%/yr; risk: US users falling as Google sends fewer visitors) Annual-report check 12-22: buy $106.01 held. | 2026-12-22 |
 | M3 | ~~SSNC~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $41 (price $81.28, ~8%/yr; $7.4B debt, slow growth) | 2026-12-22 |
 | M4 | ~~DT~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $25 (price $51.57, ~3%/yr; stock pay ~15% of revenue) | 2026-12-22 |
 | M5 | ~~LOGI~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $51 (price $97.21, ~3%/yr; slow growth, tariffs) | 2026-12-22 |
@@ -1252,7 +1252,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M28 | ~~WAY~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy $15 vs $27.73 (~8%/yr) | 2026-12-22 |
 | M29 | ~~PLXS~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy $59 vs $192.22 (~-6%/yr) | 2026-12-22 |
 | M30 | ~~OTEX~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $4.63 vs $21.36 (~6%/yr; debt) | 2026-12-22 |
-| M31 | ~~PATH~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $6.18 vs $8.98 (~10%/yr) | 2026-12-22 |
+| M31 | ~~PATH~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $6.18 vs $8.98 (~10%/yr) Annual-report check 12-22: buy $6.18 held. | 2026-12-22 |
 | M32 | ~~MGNI~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy $9.62 vs $32.77 (~-5%/yr) | 2026-12-22 |
 | M33 | ~~CNK~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch, buy $6.33 vs $38.22 (~-4%/yr) | 2026-12-22 |
 | M34 | ~~ACIW~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $18 vs $43.82 (~2.5%/yr) | 2026-12-22 |
