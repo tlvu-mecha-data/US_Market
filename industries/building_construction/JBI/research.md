@@ -1,0 +1,42 @@
+# JBI — Janus International Group
+
+| | |
+|---|---|
+| Industry | building_construction (self-storage doors and building systems) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $4.89 |
+| Buy price (USD/share) | **$1.39** (20%-a-year price; close $3.60 on 2026-12-19) |
+| Risk / margin of safety | Medium / 35% |
+| ROE on start-of-year equity | ~25% 2023, ~13% 2024, ~10% 2025 (equity approximate) |
+| $ earned per $1 retained | Not meaningful: goodwill-heavy balance sheet from its 2021 listing |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+
+## 0. Thesis summary
+
+- **How it makes money:** makes roll-up doors, hallway systems and smart locks for self-storage buildings, plus doors for trucks and trailers [Reference].
+- **What is good:** turns profit into cash well: 2025 cash from operations $140M vs capex $26M [Fact].
+- **What holds it back:** sales fell from $1.07B (2023) to $0.88B (2025) as self-storage building slowed, and 2026 profit is near zero after an $18M charge in Q3 [Fact]; debt $514M vs cash $100M [Fact].
+- **Valuation:** owner earnings to the whole firm ~$80M, 3% growth, 11x exit, minus ~$434M net debt: intrinsic $4.89, 20%-a-year price **$1.39**; ~9.7% a year at $3.60 [Inference].
+
+## 1. Numbers
+
+| Year | Revenue $M | Net income $M | EPS |
+|---|---|---|---|
+| 2021 | 750 | 44 | 0.40 |
+| 2022 | 1,020 | 108 | 0.73 |
+| 2023 | 1,066 | 136 | 0.92 |
+| 2024 | 964 | 70 | 0.49 |
+| 2025 | 884 | 54 | 0.38 |
+
+Source: Webull annual statements and latest quarter [Fact]; figures rounded.
+
+## 2. Valuation
+
+See `valuation.md` (operating type; assumptions in `valuation.yaml`).
+
+## 3. Verdict
+
+**Watch.** Cheap on cash flow, but the debt makes the buy price very low; a small change in profit moves the share value a lot. The Q3 2026 charge was not checked.

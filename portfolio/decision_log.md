@@ -9309,3 +9309,22 @@ Talos Energy (offshore Gulf of Mexico oil and gas, Zama discovery stake in Mexic
 - Price $37.11 (Webull 2026-12-22). Medical-office REIT, ~16x owner earnings with flat cash flow. Expected ~4%/yr.
 - Main risk: UHS renegotiating hospital rents lower when leases come up.
 - Write-up: industries/real_estate/UHT/.
+## 2026-12-22 — SD — Too hard; oil and gas producer, 2020 loss, profits lifted by tax benefits; no deep dive (Duet)
+
+## 2026-12-22 — GNE — Watch, buy price $14.11 (Duet)
+- Price $18.64 (Dec 19 close), ~9%/yr. Details: `industries/energy/GNE/`.
+
+## 2026-12-22 — JBI — Watch, buy price $1.39 (Duet)
+- Price $3.60 (Dec 19 close), ~9.7%/yr. Details: `industries/building_construction/JBI/`.
+
+## 2026-12-22 — IIIN — Watch, buy price $16.84 (Duet)
+- Price $24.22 (Dec 19 close), ~9.9%/yr. Details: `industries/materials/IIIN/`.
+
+## 2026-12-22 — CWCO — Watch, buy price $13.94 (Duet)
+- Price $24.89 (Dec 19 close), ~3.3%/yr. Details: `industries/utilities/CWCO/`.
+
+## 2026-12-22 — ERII — Watch, buy price $4.05 (Duet)
+- Price $7.43 (Dec 19 close), ~6.4%/yr. Details: `industries/industrial_machinery/ERII/`.
+
+## 2026-12-22 — CLB — Watch, buy price $2.88 (Duet)
+- Price $8.25 (Dec 19 close), ~2.2%/yr. Details: `industries/energy/CLB/`.

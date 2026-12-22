@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] continuing-ops profit 2021-25 $3M, 8, 31, 18, 19 (2023 boosted by large projects, 2024 had a $10M gain on discontinued items); TTM EPS $0.80. Taken as ~$15M.
+ticker: CWCO
+name: Consolidated Water Co. Ltd.
+industry: utilities
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Runs desalination plants and water supply in the Cayman Islands and Bahamas, plus design-build water projects in the US; project revenue is lumpy [Inference]. No debt, $129M cash [Fact]."
+market:
+  price: 24.89
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 16.0
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 129
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 4.7
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 67, net_income: 3, dividends: 5, buybacks_net: 0, equity_end: , d_and_a: 5, capex: 3, sbc: 0}
+- {year: 2022, revenue: 94, net_income: 8, dividends: 5, buybacks_net: 0, equity_end: , d_and_a: 5, capex: 3, sbc: 0}
+- {year: 2023, revenue: 180, net_income: 31, dividends: 6, buybacks_net: 0, equity_end: , d_and_a: 6, capex: 5, sbc: 0}
+- {year: 2024, revenue: 134, net_income: 18, dividends: 6, buybacks_net: 0, equity_end: , d_and_a: 6, capex: 5, sbc: 0}
+- {year: 2025, revenue: 132, net_income: 19, dividends: 8, buybacks_net: 0, equity_end: 225, d_and_a: 6, capex: 5, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 15
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] continuing-ops profit 2021-25 $16M, 55, 46, 38, 28 (EPS before discontinued items $0.60, 2.10, 1.75, 1.41, 1.06); TTM EPS $1.07. Taken as ~$30M. $60M of cash held back for collateral and customer deposits.
+ticker: GNE
+name: Genie Energy Ltd.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Sells electricity and gas to homes and small businesses in deregulated US states, plus a solar arm; profit swings with wholesale power prices [Inference]. Has Class A and B shares."
+market:
+  price: 18.64
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 26.2
+balance_sheet:
+  short_term_debt: 0.4
+  long_term_debt: 6.3
+  lease_liabilities: 0
+  cash: 185
+  short_term_investments: 20
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 323, net_income: 16, dividends: 6, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 2, sbc: 0}
+- {year: 2022, revenue: 316, net_income: 55, dividends: 4, buybacks_net: 5, equity_end: , d_and_a: 3, capex: 2, sbc: 0}
+- {year: 2023, revenue: 429, net_income: 46, dividends: 8, buybacks_net: 10, equity_end: , d_and_a: 3, capex: 5, sbc: 0}
+- {year: 2024, revenue: 425, net_income: 38, dividends: 8, buybacks_net: 10, equity_end: , d_and_a: 3, capex: 5, sbc: 0}
+- {year: 2025, revenue: 502, net_income: 28, dividends: 8, buybacks_net: 10, equity_end: 255, d_and_a: 3, capex: 5, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 30
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

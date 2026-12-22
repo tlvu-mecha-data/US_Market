@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. 2025 cash from operations $140M less capex $26M = $114M; TTM operating profit before one-offs ~$73M. Taken as ~$80M (after-tax profit before interest, with acquired-intangible amortization added back).
+ticker: JBI
+name: Janus International Group
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes roll-up doors and hallway systems for self-storage buildings and trailers; sales fell from $1.07B (2023) to $0.88B (2025) as self-storage building slowed [Fact]. Q3 2026 had an $18M one-off charge (reason not checked)."
+market:
+  price: 3.6
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 132
+balance_sheet:
+  short_term_debt: 6
+  long_term_debt: 508
+  lease_liabilities: 0
+  cash: 100
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 750, net_income: 44, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 35, capex: 10, sbc: 0}
+- {year: 2022, revenue: 1020, net_income: 108, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 37, capex: 15, sbc: 0}
+- {year: 2023, revenue: 1066, net_income: 136, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 39, capex: 19, sbc: 0}
+- {year: 2024, revenue: 964, net_income: 70, dividends: 0, buybacks_net: 79, equity_end: , d_and_a: 44, capex: 20, sbc: 0}
+- {year: 2025, revenue: 884, net_income: 54, dividends: 0, buybacks_net: 17, equity_end: 545, d_and_a: 46, capex: 26, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 80
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] profit 2020-25 $26M, 14, 24, 22, 23, 23 but TTM ~$4M; share pay (~$10M a year) counted as a cost. Taken as ~$15M, below 2022-25 because of the 2026 drop.
+ticker: ERII
+name: Energy Recovery Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes ceramic pressure exchangers that cut energy use in seawater desalination plants; also sells them for refrigeration and wastewater [Reference]. No debt, $83M cash and short-term investments [Fact]. TTM EPS fell to $0.08 from $0.42 in 2025 and the price is down from a $16.30 high (reason not checked)."
+market:
+  price: 7.43
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 51
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 42.5
+  short_term_investments: 40.6
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 104, net_income: 14, dividends: 0, buybacks_net: 10, equity_end: , d_and_a: 5, capex: 3, sbc: 9}
+- {year: 2022, revenue: 126, net_income: 24, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 5, capex: 3, sbc: 10}
+- {year: 2023, revenue: 128, net_income: 22, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 5, capex: 3, sbc: 11}
+- {year: 2024, revenue: 145, net_income: 23, dividends: 0, buybacks_net: 50, equity_end: , d_and_a: 5, capex: 3, sbc: 12}
+- {year: 2025, revenue: 135, net_income: 23, dividends: 0, buybacks_net: 100, equity_end: , d_and_a: 5, capex: 3, sbc: 10}
+assumptions:
+  normalized_owner_earnings: 15
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

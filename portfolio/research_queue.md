@@ -1147,13 +1147,13 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-282 | ~~CAPL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: debt $722M vs negative equity, payout above earnings 2023-25; no deep dive | 2026-12-22 |
 | IMS-283 | ~~PKE~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy $12.88 vs $25.28, ~0%/yr | 2026-12-22 |
 | IMS-284 | ~~YORW~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $10.78 vs $30.44, ~3.4%/yr | 2026-12-22 |
-| IMS-285 | GNE | utilities | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Genie Energy Ltd., $0.49B | 2026-12-22 |
-| IMS-286 | JBI | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Janus International Group, Inc, $0.48B | 2026-12-22 |
-| IMS-287 | IIIN | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Insteel Industries Inc, $0.47B | 2026-12-22 |
-| IMS-288 | SD | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Sandridge Energy Inc, $0.41B | 2026-12-22 |
-| IMS-289 | CWCO | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Consolidated Water Co. Ltd., $0.40B | 2026-12-22 |
-| IMS-290 | ERII | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Energy Recovery, Inc, $0.38B | 2026-12-22 |
-| IMS-291 | CLB | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Core Laboratories Inc /De/, $0.37B | 2026-12-22 |
+| IMS-285 | ~~GNE~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $14.11 vs $18.64, ~9%/yr | 2026-12-22 |
+| IMS-286 | ~~JBI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy $1.39 vs $3.60, ~9.7%/yr | 2026-12-22 |
+| IMS-287 | ~~IIIN~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy $16.84 vs $24.22, ~9.9%/yr | 2026-12-22 |
+| IMS-288 | ~~SD~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas producer, $277M loss in 2020, profit lifted by tax credits; no deep dive | 2026-12-22 |
+| IMS-289 | ~~CWCO~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $13.94 vs $24.89, ~3.3%/yr | 2026-12-22 |
+| IMS-290 | ~~ERII~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy $4.05 vs $7.43, ~6.4%/yr | 2026-12-22 |
+| IMS-291 | ~~CLB~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy $2.88 vs $8.25, ~2.2%/yr | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap tech and communication companies with no deep dive yet (added 2026-12-22)
 
