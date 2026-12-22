@@ -1485,13 +1485,13 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M297 | ~~NLOP~~ | real_estate | see industry | Duet | done | Too hard: in wind-down | 2026-12-22 |
 | M-note8 | — | — | — | Duet | note | Added 2026-12-22 19:05 UTC (coordinator: tech is finished, switch to US-listed REITs and real estate under $2B with no verdict, profitable first, biggest first). The financials & REITs mid/small lane (FM rows) had no open rows on any of these names when added. Left out: VMET (mineral royalties, not real estate), loss-makers (later list). Mortgage REITs kept in size order. | 2026-12-22 |
 | M298 | ~~STRW~~ | real_estate | see industry | Duet | done | Watch, buy $3.21 vs $12.29 (~9%/yr) | 2026-12-22 |
-| M299 | LPA | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM, under $0.2B; Logistic Properties of the Americas, $0.07B | 2026-12-22 |
-| M300 | IOR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM, under $0.2B; INCOME OPPORTUNITY REALTY INVESTORS INC /TX/, $0.07B | 2026-12-22 |
-| M301 | SELF | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM, under $0.2B; Global Self Storage, Inc., $0.05B | 2026-12-22 |
-| M302 | INTG | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM, under $0.2B; INTERGROUP CORP, $0.05B | 2026-12-22 |
-| M303 | LOAN | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM, under $0.2B; MANHATTAN BRIDGE CAPITAL, INC, $0.04B | 2026-12-22 |
-| M304 | MDRR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM, under $0.2B; Medalist Diversified, Inc., $0.02B | 2026-12-22 |
-| M305 | BXMT | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; BLACKSTONE MORTGAGE TRUST, INC., $1.79B | 2026-12-22 |
+| M299 | ~~LPA~~ | real_estate | see industry | Duet | done | Too hard: tiny float, Latin America | 2026-12-22 |
+| M300 | ~~IOR~~ | real_estate | see industry | Duet | done | Too hard: controlled company, tiny float | 2026-12-22 |
+| M301 | ~~SELF~~ | real_estate | see industry | Duet | done | Too hard: micro cap | 2026-12-22 |
+| M302 | ~~INTG~~ | real_estate | see industry | Duet | done | Too hard: controlled company, negative equity | 2026-12-22 |
+| M303 | ~~LOAN~~ | real_estate | see industry | Duet | done | Too hard: micro-cap lender | 2026-12-22 |
+| M304 | ~~MDRR~~ | real_estate | see industry | Duet | done | Too hard: micro cap, sale gains | 2026-12-22 |
+| M305 | BXMT | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; BLACKSTONE MORTGAGE TRUST, INC., $1.79B | 2026-12-22 |
 | M306 | ARR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Armour Residential REIT, Inc., $1.77B | 2026-12-22 |
 | M307 | DEI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Douglas Emmett Inc, $1.64B | 2026-12-22 |
 | M308 | ESBA | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, loss-making on Webull TTM, so a quick check; Empire State Realty OP, L.P., $1.50B | 2026-12-22 |

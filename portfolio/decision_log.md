@@ -9466,3 +9466,27 @@ CLW (Clearwater Paper Corporation). Too hard: Paperboard losses before interest 
 
 ## 2026-12-22 — ENLT — Watch, no buy price for now (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
 ENLT (Enlight Renewable Energy, solar, wind and storage in Israel, Europe and the US). Watch with no buy price for now: intrinsic $14.97 vs $81.05 (Dec 21 close); the 20%-a-year price is negative, expected ~-8.1%/yr. EV ~$17.5B on ~$300M unlevered owner earnings from running plants (~58x) with 15% growth assumed; capex ~$1.8B a year vs ~$0.28B cash from operations; debt ~$6.6B. Lean pass on Webull only. High risk, MOS 40%.
+
+## 2026-12-22 — LPA — Too hard (Duet)
+- LPA: Too hard. Very small float and foreign-currency warehouses; hard to buy and to judge.
+- Revisit: if the free float grows and two years of results show steady cash flow.
+
+## 2026-12-22 — IOR — Too hard (Duet)
+- IOR: Too hard. Controlled company whose assets are loans to related parties.
+- Revisit: no revisit planned; same call as TCI and ARL.
+
+## 2026-12-22 — SELF — Too hard (Duet)
+- SELF: Too hard (size). Micro-cap storage owner; left at a quick look.
+- Revisit: no revisit planned unless it grows past ~$0.1B.
+
+## 2026-12-22 — INTG — Too hard (Duet)
+- INTG: Too hard. Highly levered single hotel with negative equity and almost no float.
+- Revisit: no revisit planned.
+
+## 2026-12-22 — LOAN — Too hard (Duet)
+- LOAN: Too hard. Tiny property lender; loan book can't be judged.
+- Revisit: no revisit planned; same call as the other property lenders.
+
+## 2026-12-22 — MDRR — Too hard (Duet)
+- MDRR: Too hard. Tiny REIT whose profit came from selling buildings.
+- Revisit: no revisit planned.
