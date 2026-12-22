@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# 1 BP ADR = 6 ordinary shares. 15,705.7M ordinary shares at 30 Sep 2026 = 2,617.6M ADR equivalents.
+ticker: "BP"
+name: "BP p.l.c. (ADR)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # integrated major with the weakest balance sheet of the majors (gearing ~50% end-2025), repeated strategy
+                           # reversals (2020 green pivot, 2025 reset, Dec 2026 update), CEO turnover, Deepwater Horizon payments; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; bp Q3 2026 results (30 Oct 2026, bp.com); bp strategy and outlook update (15 Dec 2026, bp.com); Webull close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "Q3 2026 underlying RC profit $8.5B, OCF $14.8B, capex $3.0B, net debt $13.9B (from $22.3B in Q2); 9M 2026 underlying RC profit $17.4B on ~$100 Brent (Middle East conflict). Castrol sale (~$6B) closing. Dec 2026 plan at $70 Brent: sustaining capex ~$12B/yr + growth $1-3B, opex down to ~$16B by 2030, production +2%/yr 2027-30, dividend +4%/yr, buybacks restart (min $2B/yr) once adjusted gearing 15-25% (expected end-2027). Financial obligations (net debt, hybrids, leases, Gulf settlement) $57.8B end-2025, ~$34-36B expected end-2026. Hybrids are booked in minority interest."
+
+market:
+  price: 42.65
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 2618
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8988
+  long_term_debt: 49391
+  lease_liabilities: 11237        # lease liabilities (Webull capital_lease_obligations)
+  cash: 43053
+  short_term_investments: 0
+  operating_cash_needed: 8000      # trading business needs working cash
+  minority_interest: 17420         # includes perpetual hybrid bonds (~$12B, TODO: exact split from 20-F) and true minorities
+  non_operating_assets: 6000       # Castrol sale proceeds (~$6B, closing per Q3 release); Rosneft 19.75% stake not counted (sanctions)
+
+history:
+  - {year: 2019, revenue: 159307, net_income: 4026, dividends: , buybacks_net: , equity_end: , d_and_a: 17780, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 105944, net_income: -20305, dividends: 6340, buybacks_net: 776, equity_end: , d_and_a: 14889, capex: 12306, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 157739, net_income: 7565, dividends: 4304, buybacks_net: 3151, equity_end: , d_and_a: 14805, capex: 10887, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 241392, net_income: -2487, dividends: 4358, buybacks_net: 9996, equity_end: , d_and_a: 14318, capex: 12069, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 210130, net_income: 15239, dividends: 4809, buybacks_net: 7918, equity_end: , d_and_a: 15928, capex: 14285, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 189185, net_income: 381, dividends: 5003, buybacks_net: 7127, equity_end: , d_and_a: 16622, capex: 15297, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 189335, net_income: 55, dividends: 5059, buybacks_net: 4486, equity_end: , d_and_a: 17822, capex: 13221, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10500 # [Inference] mid-cycle (~$70 Brent), unlevered: underlying RC profit 2025 ~$7.5B at ~$69 Brent
+                                   # (9M 2025 $5.9B [Fact]) + ~$2B of the planned cost cuts reaching profit + ~$1.5B after-tax
+                                   # interest, less ~$0.8B hybrid coupons. Cross-check: OCF before working capital ~$27B at $70 less
+                                   # ~$12B sustaining capex, ~$1.2B minority dividends, Gulf payments ~ $12B. Reported net income
+                                   # near zero 2024-25 because of write-downs.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.45
+  growth_1_5: 0.04                 # [Inference] cost cuts + 2%/yr production + buybacks; company targets >10%/yr EPS growth 2025-30
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

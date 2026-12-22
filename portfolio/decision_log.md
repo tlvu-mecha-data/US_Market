@@ -7417,3 +7417,4 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $22.23 (20%/yr price; intrinsic $34.69, 35% MOS $22.55). Price $51.53 (Dec 21 close), below 0%/yr expected.
 - Why: debt-free firearms maker that pays out most profit; margins shrinking since 2021; owner earnings ~$38M over the cycle vs EV ~$760M (~20x).
 - Plain-English doc: pending (Claude Docs daily limit).
+Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$10.5B (~$70 Brent, after planned cost cuts). EV $158B incl. hybrids and Castrol proceeds, 15.0x. Exit 10x, MOS 35% (high risk). Intrinsic $34.89. Expected ~2.4%/yr. Q3 2026 underlying RC profit $8.5B at ~$100 Brent; net debt $13.9B. 20-cent test n/a (payouts exceeded income).

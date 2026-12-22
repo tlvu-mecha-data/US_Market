@@ -981,6 +981,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DAL](../industries/transportation/DAL/research.md) | transportation | neutral | $82.21 | 2026-12-21 | $72.05 | **$24.59** | 234.3% above | -0.5% | — | — | EV/OE 15.8x | 2026-12-22 |
 |  | [ICE](../industries/financial_data_exchanges/ICE/research.md) | financial_data_exchanges | tailwind | $173.97 | 2026-12-17 | $87.38 | **$52.01** | 234.5% above | 0.4% | 10.8% | 1.5% | EV/OE 29.0x | 2026-12-18 |
 |  | [GTX](../industries/autos/GTX/research.md) | autos | negative | $22.80 | 2026-12-21 | $14.97 | **$6.80** | 235.4% above | -0.8% | — | 23.3% | EV/OE 12.9x | 2026-12-22 |
+|  | [BP](../industries/energy/BP/research.md) | energy | neutral | $42.65 | 2026-12-21 | $34.89 | **$12.70** | 235.7% above | 2.4% | — | — | EV/OE 15.0x | 2026-12-22 |
 |  | [AROC](../industries/energy/AROC/research.md) | energy | neutral | $27.93 | 2026-12-19 | $25.78 | **$8.30** | 236.5% above | 3.6% | 14.7% | — | EV/OE 16.0x | 2026-12-22 |
 |  | [SOLV](../industries/medical_devices/SOLV/research.md) | medical_devices | neutral | $87.78 | 2026-12-21 | $80.98 | **$26.07** | 236.8% above | 2.4% | — | 2.1% | EV/OE 16.2x | 2026-12-22 |
 |  | [PSA](../industries/real_estate/PSA/research.md) | real_estate | neutral | $320.59 | 2026-12-21 | $147.85 | **$94.76** | 238.3% above | 0.6% | 26.0% | 6.3% | EV/OE 25.3x | 2026-12-21 |
