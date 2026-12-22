@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "JJSF"
+name: "J&J Snack Foods Corp."
+industry: "food_household"
+type: operating
+status: watch
+risk: low
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (Sept year end), FY2026 year-end balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). SuperPretzel soft pretzels, ICEE frozen drinks, churros and frozen desserts sold to stadiums, schools, theaters and stores. Sales $1.14B (FY2021) to $1.52B (FY2026), down 4% in FY2026. Operating income $89m in FY2026 before a $5m gain (peak $118m FY2024). Owner earnings ~$65m: net income ~$70m less ~$5-10m of capital spending above depreciation (ICEE machines) [Inference]. No debt, $90m cash. Pays out most profit as dividends ($3.20 a share)."
+
+market:
+  price: 90.67             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 18.9   # FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 year end (26 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 1
+  lease_liabilities: 0
+  cash: 90
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1145, net_income: 56, dividends: 45, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1381, net_income: 47, dividends: 49, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1559, net_income: 79, dividends: 68, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2024, revenue: 1575, net_income: 87, dividends: 58, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1583, net_income: 66, dividends: 61, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1521, net_income: 71, dividends: 61, buybacks_net: , equity_end: 912, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 65
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.09
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
