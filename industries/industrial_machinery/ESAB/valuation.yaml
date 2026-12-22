@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 348 + 57 one-offs (restructuring, deal costs) = 405 x (1-0.23) = 312
+# + ~70 deal amortisation - ~25 stock pay - ~6 to minority holders = ~350. Capex ~50 vs depreciation ~45.
+ticker: ESAB
+name: ESAB Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Welding and cutting equipment and consumables, plus gas control
+  (regulators, medical gas) [Reference]. Spun off from Colfax (now Enovis) in April 2022 [Reference]. Debt rose to 2,329 at Q3 2026
+  after 2025-26 purchases [Fact]; preferred 171, minority 46, cash 189. Goodwill and intangibles 4,091 of 6,495 assets.
+market:
+  price: 76.99
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 62.4
+balance_sheet:
+  short_term_debt: 180   # 9 debt + 171 preferred
+  long_term_debt: 2320
+  lease_liabilities: 0
+  cash: 189
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 46
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2428, net_income: 235, dividends: 0, buybacks_net: 0, equity_end: 2000, d_and_a: 76, capex: 36, sbc: 0}
+- {year: 2022, revenue: 2593, net_income: 222, dividends: 6, buybacks_net: 0, equity_end: 1550, d_and_a: 66, capex: 40, sbc: 0}
+- {year: 2023, revenue: 2775, net_income: 204, dividends: 13, buybacks_net: 0, equity_end: 1700, d_and_a: 75, capex: 48, sbc: 0}
+- {year: 2024, revenue: 2741, net_income: 263, dividends: 17, buybacks_net: 0, equity_end: 1880, d_and_a: 67, capex: 52, sbc: 0}
+- {year: 2025, revenue: 2843, net_income: 226, dividends: 22, buybacks_net: 0, equity_end: 2390, d_and_a: 84, capex: 47, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 350
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

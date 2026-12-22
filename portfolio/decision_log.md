@@ -4592,3 +4592,10 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 - Price $127.32 (Webull close 2026-12-19), 3.9% yield. Owner earnings ~$760m before interest (range $690-820m), EV/OE ~17.9x. Expected ~5%/yr.
 - Unique Gaylord convention resorts + Opry; losses 2020-21. High risk (debt $4.7bn, cyclical), 35% margin.
 - Write-up: industries/real_estate/RHP/.
+## 2026-12-22 — ESAB (ESAB Corp) — Watch at $21.31 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $21.31 (20%-a-year price; intrinsic $53.64). Price $76.99 (2026-12-19); ~3.6%/yr expected.
+- Why: welding consumables and equipment; profit flat since 2021, 20c fails (-1c), debt doubled to $2.3B for deals, margin down in
+  2026.
+- Method: EV/owner earnings ~$350M; EV $7.2B = 20.7x; growth 5%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
