@@ -741,6 +741,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BRBR](../industries/food_household/BRBR/research.md) | food_household | neutral | $17.24 | 2026-12-21 | $18.39 | **$6.33** | 172.5% above | 6.1% | — | — | EV/OE 14.0x | 2026-12-22 |
 |  | [ESI](../industries/materials/ESI/research.md) | materials | neutral | $32.77 | 2026-12-19 | $22.36 | **$12.02** | 172.7% above | 2.6% | 7.7% | -4.2% | EV/OE 24.9x | 2026-12-22 |
 |  | [JNJ](../industries/pharma_biotech/JNJ/research.md) | pharma_biotech | neutral | $254.11 | 2026-12-18 | $153.92 | **$93.09** | 173.0% above | -1.9% | 32.2% | 46.9% | EV/OE 26.3x | 2026-12-21 |
+|  | [DEO](../industries/beverages/DEO/research.md) | beverages | neutral | $96.66 | 2026-12-21 | $87.33 | **$35.37** | 173.3% above | 3.0% | — | -26.9% | EV/OE 16.2x | 2026-12-22 |
 |  | [IA](../industries/it_services/IA/research.md) | it_services | tailwind | $27.71 | 2026-12-22 | $22.76 | **$10.14** | 173.4% above | -0.0% | — | 44.5% | EV/OE 23.1x | 2026-12-22 |
 |  | [YUM](../industries/restaurants_leisure/YUM/research.md) | restaurants_leisure | neutral | $165.65 | 2026-12-18 | $86.44 | **$60.51** | 173.8% above | 3.1% | — | — | EV/OE 29.4x | 2026-12-21 |
 |  | [PINS](../industries/internet_platforms/PINS/research.md) | internet_platforms | tailwind | $20.46 | 2026-12-22 | $12.45 | **$7.47** | 173.8% above | -0.7% | 15.8% | — | EV/OE 39.1x | 2026-12-22 |

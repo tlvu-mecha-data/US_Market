@@ -6785,3 +6785,5 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Why: Steady REIT, ~6% a year; dividend cut 2023.
 - Method: EV / owner earnings (REIT)
 - Review on: next annual results (early 2027).
+## 2026-12-22 — DEO (Diageo) — Watch at $35.37 (Duet foreign lane)
+- Price $96.66; ~16x owner earnings ~$4.3bn; profit falling, dividend cut; net debt ~$20bn. ~3%/yr.
