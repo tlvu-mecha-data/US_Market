@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Sep 2026 operating profit 212 + one-offs 20 = ~232 x (1-0.24) = ~176 + deal amortisation ~65 (est.,
+# intangibles 873 after the FY2026 deals) - stock pay ~15 (est.) = ~226; ~245 used with a full year of the deals. Capex tiny (~17).
+ticker: CSW
+name: CSW Industrials, Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (years end 31 Mar), quarters to Sep 2026, Sep 2026 balance sheet, Webull price; equity approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Parts and chemicals sold through distributors to heating, air-conditioning
+  and plumbing contractors (drain pans, condensate pumps, line sets, refrigerant chemicals), plus engineered building products
+  [Reference]. Spent ~$1.0B on deals in FY2026, funded with ~$870M of new debt [Fact, Webull cash flow]. Debt 765 vs cash 37 at Sep 2026.
+market:
+  price: 283.88
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 16.33
+balance_sheet:
+  short_term_debt: 29
+  long_term_debt: 735
+  lease_liabilities: 0
+  cash: 37
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 20
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 419, net_income: 40, dividends: 8, buybacks_net: 9, equity_end: 480, d_and_a: 23, capex: 9, sbc: 0}
+- {year: 2022, revenue: 626, net_income: 66, dividends: 9, buybacks_net: 18, equity_end: 530, d_and_a: 37, capex: 16, sbc: 0}
+- {year: 2023, revenue: 758, net_income: 96, dividends: 11, buybacks_net: 39, equity_end: 590, d_and_a: 36, capex: 14, sbc: 0}
+- {year: 2024, revenue: 793, net_income: 102, dividends: 12, buybacks_net: 15, equity_end: 670, d_and_a: 38, capex: 17, sbc: 0}
+- {year: 2025, revenue: 878, net_income: 137, dividends: 15, buybacks_net: -320, equity_end: 1110, d_and_a: 43, capex: 16, sbc: 0}
+- {year: 2026, revenue: 1083, net_income: 112, dividends: 18, buybacks_net: 133, equity_end: 1080, d_and_a: 67, capex: 17, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 245
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

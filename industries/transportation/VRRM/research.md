@@ -14,7 +14,7 @@
 
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025, quarters to Q3 2026 and Q3 2026 balance sheet; news headlines from Webull's feed
-> (data.sec.gov blocked from Duet) [Fact/Reference].
+> and the Q3 2026 10-Q on sec.gov [Fact/Reference].
 
 ## 0. Thesis summary
 
@@ -24,6 +24,12 @@
   July the two agreed a new framework on terms "materially less favorable", with Avis able to do some work itself; the CEO left in
   June and the CFO in November; the company still affirmed 2026 adjusted EPS guidance of $1.11-1.17 on Oct 30 [Reference, news
   headlines]. The stock fell from $23.40 to ~$1.60 [Fact].
+- **From the Q3 2026 10-Q (filed 30 Oct 2026):** 152.0M shares outstanding at 27 Oct 2026; Verra itself chose on 2 Oct 2026 to
+  end the repriced contract with one large rental customer (effective 30 Jan 2027) after that customer cut fleet volume sharply;
+  a second large customer renewed for five years on less favorable terms; a third is coming up for renewal. Debt: term loan
+  ~$682M due Oct 2032 (5.9%) and $350M of notes; no going-concern or covenant warning seen in the part read [Fact, 10-Q].
+- **Price check:** Webull live quote $1.61 bid / $1.62 ask on 22 Dec 2026, matching the $1.60 close; analyst targets median $3
+  (range $3-9) [Fact/Reference]. Price and share count are right.
 - **Why too hard:** at $1.60 the market values the shares at under 1.5x the company's own adjusted EPS guidance, which means it
   expects much worse than the guidance (for example more contract losses, a hard debt refinancing or worse news not yet public).
   We can't see enough to judge what normal profit will be [Inference]. Debt $1.03B vs a market value of ~$0.25B [Fact].
