@@ -11480,3 +11480,5 @@ KOSS (Koss Corporation). Too hard: losses last year and TTM; tiny headphone make
 
 ## 2026-12-22 — SHO (Sunstone Hotel Investors) — Rejected (Duet)
 - Price $12.28 (Webull close 2026-12-19). Cash flow per share down from $1.31 (2016) to $0.96 (2025); heavy renovation capex; $228m preferred. Low return at a sober multiple. Write-up: industries/real_estate/SHO/.
+## 2026-12-22 — TTSH — Too hard (Duet, mid/small consumer)
+TTSH (Tile Shop Holdings, Inc.). Too hard: losses last year and TTM; tile stores hit by a weak housing market. Not valued. Source: Webull. Details: industries/retail/TTSH/.
