@@ -4510,3 +4510,6 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 ## 2026-12-22 — CIEN — Watch, buy price $38.55
 - Biggest risk: AI optical orders fall back; cyclical
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — TGTX (TG Therapeutics) — Watch, buy price $23.03 (Duet)
+- Price $65.23 (close 2026-12-21). Unlevered owner earnings ~$260m [Inference], EV/OE ~40x. Intrinsic ~$38.81. Expected ~−2%/yr. High risk, 40% MOS.
+- Main risk: one multiple sclerosis drug against big rivals.

@@ -498,6 +498,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BRO](../industries/insurance/BRO/research.md) | insurance | neutral | $71.37 | 2026-12-17 | $49.95 | **$25.38** | 181.2% above | 3.3% | 16.9% | 19.9% | EV/OE 21.5x | 2026-12-18 |
 |  | [EAT](../industries/restaurants_leisure/EAT/research.md) | restaurants_leisure | neutral | $219.67 | 2026-12-21 | $132.06 | **$77.71** | 182.7% above | -3.5% | 556.7% | 47.9% | EV/OE 22.1x | 2026-12-22 |
 |  | [LECO](../industries/industrial_machinery/LECO/research.md) | industrial_machinery | tailwind | $256.41 | 2026-12-17 | $143.77 | **$90.54** | 183.2% above | -2.1% | 43.4% | 68.9% | EV/OE 28.0x | 2026-12-18 |
+|  | [TGTX](../industries/pharma_biotech/TGTX/research.md) | pharma_biotech | tailwind | $65.23 | 2026-12-21 | $38.81 | **$23.03** | 183.3% above | -1.8% | — | — | EV/OE 40.0x | 2026-12-22 |
 |  | [VEEV](../industries/software/VEEV/research.md) | software | tailwind | $265.42 | 2026-12-17 | $133.63 | **$93.54** | 183.7% above | -7.2% | 16.1% | 18.7% | EV/OE 49.0x | 2026-12-18 |
 |  | [IBKR](../industries/asset_managers_brokers/IBKR/research.md) | asset_managers_brokers | neutral | $81.37 | 2026-12-18 | $40.92 | **$28.64** | 184.1% above | 7.8% | 19.4% | 39.6% | P/B 5.93x | 2026-12-19 |
 |  | [WTRG](../industries/utilities/WTRG/research.md) | utilities | tailwind | $45.92 | 2026-12-19 | $21.49 | **$16.12** | 184.9% above | 5.3% | 9.4% | 14.0% | P/B 1.84x | 2026-12-22 |

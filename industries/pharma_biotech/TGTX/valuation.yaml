@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TGTX"
+name: "TG Therapeutics, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # one product: Briumvi (anti-CD20 infusion for multiple sclerosis) [Reference], competing with
+                           # Ocrevus and Kesimpta; profitable since 2023
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2025 net income $447m includes a ~$365m tax benefit (valuation allowance release, Q3 2025). Q2 2026 R&D $95m vs ~$50m other quarters (TODO one-off?). Debt $746m; cash and investments $561m."
+
+market:
+  price: 65.23             # close 2026-12-21 (Webull pre_close $65.225)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 155.9  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 746
+  lease_liabilities: 0
+  cash: 561                # cash $429m + short-term $75m + long-term investments $56m
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 3, net_income: -224, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 234, net_income: 13, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 329, net_income: 23, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 616, net_income: 447, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  # TODO cash flow and equity history
+
+assumptions:
+  normalized_owner_earnings: 260   # UNLEVERED [Inference]. Q3 2026 operating income $86m x 4 = ~$344m x (1 - 24%) = ~$261m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.18                 # [Inference] Briumvi share gains (revenue +61% Q3 2026 vs Q3 2025 [Fact: Webull])
+  growth_6_10: 0.06
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess] single product, patent life
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
