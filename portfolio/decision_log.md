@@ -6178,3 +6178,7 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 ## 2026-12-22 — VISN (former CommScope) — Too hard for now (Duet)
 - Price $4.49 (Webull 2026-12-22). Sold most of the company in 2025-26; remaining business has 2 quarters of history, operating profit near zero, unclear share count. No debt, ~$683M cash vs ~$0.8-0.9B market value, so possibly cheap.
 - Revisit after the first full-year report of the remaining business.
+
+## 2026-12-22 — INFY — Watch $7.80 vs $12.13 (~7%/yr); passes 20c (47c)
+- Biggest risk: AI, visas, rupee
+- Write-up: see the company folder (Duet tech lane).

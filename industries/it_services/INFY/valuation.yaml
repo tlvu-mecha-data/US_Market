@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "INFY"
+name: "Infosys Limited"
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year to March, reported in INR, converted at ~93 INR per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F) and Sep 2026 balance sheet; ADR close 2026-12-21 (1 ADS = 1 share)"
+notes: "Net income (INR bn) FY22-26: 221.5, 241.1, 262.5, 267.5, 294.7; net margin 16-19%; ROE 27-32%. FY2026 (INR bn): operating cash 339.9, capex 27.3, dividends 186.5, buyback 180.6. Sep 2026: cash and investments 381.4 + long-term investments 84.3, lease debt 85.3, no borrowings; 4,050m shares. ADR 52-week range $9.90-18.94."
+
+market:
+  price: 12.13
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 4050
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026), converted from INR at 93"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 917
+  cash: 2571
+  short_term_investments: 1531
+  operating_cash_needed: 500
+  minority_interest: 50
+  non_operating_assets: 906
+
+history:
+  - {year: 2022, revenue: 13098, net_income: 2381, dividends: 1360, buybacks_net: 1194, equity_end: 8116, d_and_a: 374, capex: 232, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 15787, net_income: 2592, dividends: 1466, buybacks_net: 1233, equity_end: 8115, d_and_a: 454, capex: 277, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 16534, net_income: 2822, dividends: 1580, buybacks_net: -1, equity_end: 9475, d_and_a: 503, capex: 237, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 17549, net_income: 2876, dividends: 2181, buybacks_net: -1, equity_end: 10319, d_and_a: 517, capex: 241, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 19231, net_income: 3169, dividends: 2006, buybacks_net: 1941, equity_end: 9992, d_and_a: 527, capex: 293, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
