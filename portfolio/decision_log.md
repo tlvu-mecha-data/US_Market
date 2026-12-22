@@ -6763,3 +6763,8 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 ## 2026-12-22 — BILL — Too hard (Duet)
 - Price $61.61 (Webull 2026-12-22). GAAP EPS $0.50 TTM, P/E ~124.
 - Revisit: Two years of GAAP operating margin above ~12%.
+
+## 2026-12-22 — PIPR (Piper Sandler) — Watch, buy price $21.05 (Duet)
+- Price $55.25 (Webull close 2026-12-19), TTM EPS $4.25 (13.0x), book $20.61/share (2.68x). Expected ~2.4%/yr on a through-cycle ROE of 14% (TTM ROE is above 20%, near a peak).
+- Mid-market investment bank; pays out most profit; history starts 2020 (split not restated earlier in Webull's data).
+- Main risk: a deal-market slump. Write-up: industries/asset_managers_brokers/PIPR/.
