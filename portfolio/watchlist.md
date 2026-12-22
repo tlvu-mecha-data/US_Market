@@ -369,6 +369,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SBH](../industries/retail/SBH/research.md) | retail | neutral | $16.64 | 2026-12-21 | $19.90 | **$8.39** | 98.4% above | 8.6% | 43.0% | -5.6% | EV/OE 9.9x | 2026-12-22 |
 |  | [GS](../industries/asset_managers_brokers/GS/research.md) | asset_managers_brokers | neutral | $822.92 | 2026-12-18 | $592.20 | **$414.54** | 98.5% above | 4.6% | 13.3% | 33.1% | P/B 1.90x | 2026-12-19 |
 |  | [JCI](../industries/building_construction/JCI/research.md) | building_construction | tailwind | $141.57 | 2026-12-21 | $108.73 | **$71.29** | 98.6% above | 5.3% | — | 18.3% | EV/OE 26.3x | 2026-12-22 |
+|  | [FELE](../industries/electrical_equipment/FELE/research.md) | electrical_equipment | tailwind | $99.78 | 2026-12-19 | $79.88 | **$50.19** | 98.8% above | 5.0% | 15.4% | -1.4% | EV/OE 21.4x | 2026-12-22 |
 |  | [CAH](../industries/healthcare_services/CAH/research.md) | healthcare_services | neutral | $270.18 | 2026-12-21 | $241.57 | **$135.80** | 99.0% above | 5.1% | — | — | EV/OE 23.1x | 2026-12-22 |
 |  | [WRLD](../industries/consumer_finance/WRLD/research.md) | consumer_finance | headwind | $125.65 | 2026-12-21 | $105.19 | **$63.11** | 99.1% above | 3.3% | 13.9% | -126.2% | P/B 1.68x | 2026-12-21 |
 |  | [POOL](../industries/business_services/POOL/research.md) | business_services | neutral | $199.25 | 2026-12-17 | $156.52 | **$99.97** | 99.3% above | 6.0% | 55.8% | 5.1% | EV/OE 21.5x | 2026-12-18 |
