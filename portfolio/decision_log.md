@@ -10612,3 +10612,5 @@ Checked owner earnings, debt, cash and share counts against the latest filings (
 
 ## 2026-12-22: filing check of consumer Watch names near their buy price (Duet)
 - EDU $40.99, TAL $11.55, VIPS $11.10, PDD $82.39, SE $55.06, HTHT $32.43, LAD $136.58, CROX $93.37: all hold after checking the latest 20-F/10-K and quarterly filings. No change.
+## 2026-12-22 — ERIC — annual-report check (Duet)
+- Checked against the FY2025 annual report figures (Q4 2025 report, Jan 23, 2026): net sales SEK236.7B, reported EBIT SEK38.6B (17.3% adjusted) including the gain on selling iconectiv (~SEK5.3B per Webull's unusual items), net income SEK28.7B, free cash flow before M&A SEK26.8B, net cash SEK61.2B (the model's cash, investments and debt net to ~SEK63.6B at Q3 2026); SEK15B buyback proposed. Unlevered check: EBIT ex-gain ~SEK33B x 0.79 = ~SEK26B, above the SEK24B (~$2.6B) used, so the owner earnings are not inflated. Buy price $8.23 held.

@@ -37,3 +37,7 @@ See `valuation.md`: intrinsic $12.73, buy price $8.23, expected return 12.1%, EV
 
 ## 9. Verdict
 Watch. Cheap on normalised profit with net cash, but a shrinking market and a poor record on capital allocation and compliance.
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual report figures (Q4 2025 report, Jan 23, 2026): net sales SEK236.7B, reported EBIT SEK38.6B (17.3% adjusted) including the gain on selling iconectiv (~SEK5.3B per Webull's unusual items), net income SEK28.7B, free cash flow before M&A SEK26.8B, net cash SEK61.2B (the model's cash, investments and debt net to ~SEK63.6B at Q3 2026); SEK15B buyback proposed. Unlevered check: EBIT ex-gain ~SEK33B x 0.79 = ~SEK26B, above the SEK24B (~$2.6B) used, so the owner earnings are not inflated. Buy price $8.23 held.
