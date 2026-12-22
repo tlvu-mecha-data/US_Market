@@ -946,3 +946,102 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-85 | NLY | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Annaly, mortgage REIT, 14.3B | 2026-12-22 |
 | FM-86 | AGNC | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AGNC, mortgage REIT, 10.4B | 2026-12-22 |
 | FM-87 | STWD | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Starwood Property, commercial mortgage REIT, 4.0B | 2026-12-22 |
+## Duet lane: mid and small cap health care and staples with no deep dive yet (added 2026-12-22)
+
+S&P 400 and good small caps in health care and consumer staples, plus a few bigger names no other lane listed (foreign filers, new
+listings). Order: biggest public float first. Owner Duet (this lane's thread). Loss-making and pre-revenue biotech left out.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| HCS-01 | TEVA | pharma_biotech | neutral | Duet | in progress | Health care and staples mid/small lane, no deep dive yet: Teva Pharmaceutical Industries Ltd; not in S&P 500 or 400 (foreign filer), no lane had it | 2026-12-22 |
+| HCS-02 | PODD | medical_devices | tailwind | Duet | open | Health care and staples mid/small lane, no deep dive yet: Insulet Corp; S&P 500 but not on the S&P 500 lane list, so taken here | 2026-12-22 |
+| HCS-03 | MDLN | medical_devices | tailwind | Duet | open | Health care and staples mid/small lane, no deep dive yet: Medline Inc.; 2025 IPO, not on the S&P 500 lane list | 2026-12-22 |
+| HCS-04 | ONC | pharma_biotech | neutral | Duet | open | Health care and staples mid/small lane, no deep dive yet: Beone Medicines Ltd.; not in S&P 500 or 400, no lane had it | 2026-12-22 |
+| HCS-05 | RPRX | pharma_biotech | neutral | Duet | open | Health care and staples mid/small lane, no deep dive yet: Royalty Pharma Plc; not in S&P 500 or 400, no lane had it | 2026-12-22 |
+| HCS-06 | ICLR | life_science_tools | neutral | Duet | open | Health care and staples mid/small lane, no deep dive yet: Icon Plc; foreign filer, not in S&P 500 or 400, no lane had it | 2026-12-22 |
+| HCS-07 | THC | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Tenet Healthcare Corp, hospitals and care facilities, public float $12.2B | 2026-12-22 |
+| HCS-08 | BJ | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Bj'S Wholesale Club Holdings, Inc., warehouse clubs and general merchandise, public float $14.5B | 2026-12-22 |
+| HCS-09 | USFD | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Us Foods Holding Corp., industrial and other distribution, public float $19.7B | 2026-12-22 |
+| HCS-10 | PFGC | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Performance Food Group Co, industrial and other distribution, public float $11.8B | 2026-12-22 |
+| HCS-11 | PEN | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Penumbra Inc, medical devices and supplies, public float $9.7B | 2026-12-22 |
+| HCS-12 | NBIX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Neurocrine Biosciences Inc, pharma and biotech, public float $9.5B | 2026-12-22 |
+| HCS-13 | EXEL | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Exelixis, Inc., pharma and biotech, public float $9.4B | 2026-12-22 |
+| HCS-14 | ILMN | life_science_tools | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Illumina, Inc., life science tools, public float $9.2B | 2026-12-22 |
+| HCS-15 | HIMS | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Hims & Hers Health, Inc., physician and outpatient services, public float $10.1B | 2026-12-22 |
+| HCS-16 | CELH | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Celsius Holdings, Inc., beverages, public float $9.7B | 2026-12-22 |
+| HCS-17 | ACI | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Albertsons Companies, Inc., grocery, public float $7.8B | 2026-12-22 |
+| HCS-18 | CHE | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Chemed Corp, home health and other health services, public float $7.0B | 2026-12-22 |
+| HCS-19 | BMRN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Biomarin Pharmaceutical Inc, pharma and biotech, public float $6.7B | 2026-12-22 |
+| HCS-20 | GMED | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Globus Medical Inc, medical devices and supplies, public float $6.6B | 2026-12-22 |
+| HCS-21 | COKE | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Coca-Cola Consolidated, Inc., beverages, public float $6.5B | 2026-12-22 |
+| HCS-22 | CORT | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Corcept Therapeutics Inc, pharma and biotech, public float $6.1B | 2026-12-22 |
+| HCS-23 | RGEN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Repligen Corp, pharma and biotech, public float $6.0B | 2026-12-22 |
+| HCS-24 | DAR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Darling Ingredients Inc., packaged food, public float $6.0B | 2026-12-22 |
+| HCS-25 | MMSI | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Merit Medical Systems Inc, medical devices and supplies, public float $5.4B | 2026-12-22 |
+| HCS-26 | OPCH | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Option Care Health, Inc., home health and other health services, public float $5.3B | 2026-12-22 |
+| HCS-27 | ELF | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: E.L.F. Beauty, Inc., household and personal products, public float $5.2B | 2026-12-22 |
+| HCS-28 | ALKS | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Alkermes Plc., pharma and biotech, public float $4.7B | 2026-12-22 |
+| HCS-29 | HALO | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Halozyme Therapeutics, Inc., pharma and biotech, public float $4.5B | 2026-12-22 |
+| HCS-30 | TMDX | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Transmedics Group, Inc., medical devices and supplies, public float $4.4B | 2026-12-22 |
+| HCS-31 | LNTH | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Lantheus Holdings, Inc., pharma and biotech, public float $4.3B | 2026-12-22 |
+| HCS-32 | ADMA | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Adma Biologics, Inc., pharma and biotech, public float $4.2B | 2026-12-22 |
+| HCS-33 | PSMT | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pricesmart Inc, warehouse clubs and general merchandise, public float $4.1B | 2026-12-22 |
+| HCS-34 | POST | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Post Holdings, Inc., packaged food, public float $3.9B | 2026-12-22 |
+| HCS-35 | INSP | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Inspire Medical Systems, Inc., medical devices and supplies, public float $3.8B | 2026-12-22 |
+| HCS-36 | CALM | materials | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Cal-Maine Foods Inc, agriculture, public float $3.8B | 2026-12-22 |
+| HCS-37 | KRYS | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Krystal Biotech, Inc., pharma and biotech, public float $3.5B | 2026-12-22 |
+| HCS-38 | FRPT | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Freshpet, Inc., packaged food, public float $3.3B | 2026-12-22 |
+| HCS-39 | FLO | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Flowers Foods Inc, packaged food, public float $3.2B | 2026-12-22 |
+| HCS-40 | MZTI | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Marzetti Co, packaged food, public float $3.2B | 2026-12-22 |
+| HCS-41 | PBH | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Prestige Consumer Healthcare Inc., pharma and biotech, public float $3.0B | 2026-12-22 |
+| HCS-42 | TGTX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Tg Therapeutics, Inc., pharma and biotech, public float $2.5B | 2026-12-22 |
+| HCS-43 | OGN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Organon & Co., pharma and biotech, public float $2.5B | 2026-12-22 |
+| HCS-44 | NVST | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Envista Holdings Corp, medical devices and supplies, public float $2.5B | 2026-12-22 |
+| HCS-45 | IPAR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Interparfums Inc, household and personal products, public float $2.4B | 2026-12-22 |
+| HCS-46 | CON | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Concentra Group Holdings Parent, Inc., home health and other health services, public float $2.4B | 2026-12-22 |
+| HCS-47 | BTSG | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Brightspring Health Services, Inc., home health and other health services, public float $2.3B | 2026-12-22 |
+| HCS-48 | ACAD | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Acadia Pharmaceuticals Inc, pharma and biotech, public float $2.3B | 2026-12-22 |
+| HCS-49 | CHEF | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Chefs' Warehouse, Inc., industrial and other distribution, public float $2.3B | 2026-12-22 |
+| HCS-50 | HAE | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Haemonetics Corp, medical devices and supplies, public float $2.2B | 2026-12-22 |
+| HCS-51 | PGNY | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Progyny, Inc., home health and other health services, public float $1.9B | 2026-12-22 |
+| HCS-52 | BCRX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Biocryst Pharmaceuticals Inc, pharma and biotech, public float $1.9B | 2026-12-22 |
+| HCS-53 | PPC | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pilgrims Pride Corp, packaged food, public float $1.9B | 2026-12-22 |
+| HCS-54 | BRBR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Bellring Brands, Inc., packaged food, public float $1.9B | 2026-12-22 |
+| HCS-55 | SUPN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Supernus, Inc., pharma and biotech, public float $1.8B | 2026-12-22 |
+| HCS-56 | PRVA | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Privia Health Group, Inc., physician and outpatient services, public float $1.8B | 2026-12-22 |
+| HCS-57 | SHC | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Sotera Health Co, home health and other health services, public float $1.7B | 2026-12-22 |
+| HCS-58 | VCYT | life_science_tools | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Veracyte, Inc., diagnostics labs, public float $1.7B | 2026-12-22 |
+| HCS-59 | COCO | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Vita Coco Company, Inc., beverages, public float $1.7B | 2026-12-22 |
+| HCS-60 | AMRX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Amneal Pharmaceuticals, Inc., pharma and biotech, public float $1.7B | 2026-12-22 |
+| HCS-61 | SPB | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Spectrum Brands Holdings, Inc., household and personal products, public float $1.6B | 2026-12-22 |
+| HCS-62 | LGND | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ligand Pharmaceuticals Inc, pharma and biotech, public float $1.6B | 2026-12-22 |
+| HCS-63 | SAM | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Boston Beer Co Inc, beverages, public float $1.6B | 2026-12-22 |
+| HCS-64 | VITL | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Vital Farms, Inc., packaged food, public float $1.4B | 2026-12-22 |
+| HCS-65 | HRMY | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Harmony Biosciences Holdings, Inc., pharma and biotech, public float $1.3B | 2026-12-22 |
+| HCS-66 | TPB | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Turning Point Brands, Inc., tobacco, public float $1.3B | 2026-12-22 |
+| HCS-67 | ANIP | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ani Pharmaceuticals Inc, pharma and biotech, public float $1.3B | 2026-12-22 |
+| HCS-68 | INVA | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Innoviva, Inc., pharma and biotech, public float $1.3B | 2026-12-22 |
+| HCS-69 | IMKTA | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ingles Markets Inc, grocery, public float $1.3B | 2026-12-22 |
+| HCS-70 | ANDE | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Andersons, Inc., agribusiness, public float $1.2B | 2026-12-22 |
+| HCS-71 | CNMD | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Conmed Corp, medical devices and supplies, public float $1.2B | 2026-12-22 |
+| HCS-72 | JJSF | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: J&J Snack Foods Corp, packaged food, public float $1.2B | 2026-12-22 |
+| HCS-73 | ENR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Energizer Holdings, Inc., household and personal products, public float $1.1B | 2026-12-22 |
+| HCS-74 | HLF | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Herbalife Ltd., household and personal products, public float $0.8B | 2026-12-22 |
+| HCS-75 | COLL | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Collegium Pharmaceutical, Inc, pharma and biotech, public float $0.9B | 2026-12-22 |
+| HCS-76 | NHC | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: National Healthcare Corp, hospitals and care facilities, public float $0.9B | 2026-12-22 |
+| HCS-77 | MD | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pediatrix Medical Group, Inc., hospitals and care facilities, public float $0.9B | 2026-12-22 |
+| HCS-78 | HCSG | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Healthcare Services Group Inc, hospitals and care facilities, public float $0.9B | 2026-12-22 |
+| HCS-79 | PNTG | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pennant Group, Inc., physician and outpatient services, public float $1.0B | 2026-12-22 |
+| HCS-80 | EPC | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Edgewell Personal Care Co, household and personal products, public float $1.0B | 2026-12-22 |
+| HCS-81 | WMK | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Weis Markets Inc, grocery, public float $0.7B | 2026-12-22 |
+| HCS-82 | UVV | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Universal Corp /Va/, industrial and other distribution, public float $1.4B | 2026-12-22 |
+| HCS-83 | USPH | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: U S Physical Therapy Inc /Nv, physician and outpatient services, public float $0.7B | 2026-12-22 |
+| HCS-84 | AMPH | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Amphastar Pharmaceuticals, Inc., pharma and biotech, public float $0.6B | 2026-12-22 |
+| HCS-85 | PAHC | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Phibro Animal Health Corp, pharma and biotech, public float $0.8B | 2026-12-22 |
+| HCS-86 | TR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Tootsie Roll Industries Inc, packaged food, public float $0.6B | 2026-12-22 |
+| HCS-87 | JBSS | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Sanfilippo John B & Son Inc, packaged food, public float $0.6B | 2026-12-22 |
+| HCS-88 | SENEA | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Seneca Foods Corp, packaged food, public float $0.3B | 2026-12-22 |
+| HCS-89 | NUS | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Nu Skin Enterprises, Inc., household and personal products, public float $0.4B | 2026-12-22 |
+| HCS-90 | CENT | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Central Garden & Pet Co, industrial and other distribution, public float $0.0B | 2026-12-22 |
+| HCS-91 | SMPL | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Simply Good Foods Co, packaged food, public float $0.0B | 2026-12-22 |
+| HCS-92 | PTCT | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ptc Therapeutics, Inc., pharma and biotech, public float $0.0B | 2026-12-22 |
