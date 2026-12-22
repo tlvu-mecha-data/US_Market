@@ -1458,13 +1458,13 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M284 | ~~BRSP~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
 | M285 | ~~TCI~~ | real_estate | see industry | Duet | done | Too hard: controlled company, tiny float | 2026-12-22 |
 | M286 | ~~ARL~~ | real_estate | see industry | Duet | done | Too hard: controlled company, tiny float | 2026-12-22 |
-| M287 | PINE | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Alpine Income Property Trust, Inc., $0.30B | 2026-12-22 |
+| M287 | ~~PINE~~ | real_estate | see industry | Duet | done | Watch, buy $4.52 vs $16.50 (~2%/yr) | 2026-12-22 |
 | M288 | ~~ALCO~~ | real_estate | see industry | Duet | done | Too hard: business in transition | 2026-12-22 |
 | M289 | ~~REFI~~ | real_estate | see industry | Duet | done | Too hard: lender to cannabis companies | 2026-12-22 |
 | M290 | ~~ACRE~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
 | M291 | ~~AIV~~ | real_estate | see industry | Duet | done | Too hard: in liquidation | 2026-12-22 |
 | M292 | ~~SEVN~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
-| M293 | CHCI | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Comstock Holding Companies, Inc., $0.15B | 2026-12-22 |
+| M293 | CHCI | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Comstock Holding Companies, Inc., $0.15B | 2026-12-22 |
 | M294 | ~~SUNS~~ | real_estate | see industry | Duet | done | Too hard: commercial real estate lender, too new | 2026-12-22 |
 | M295 | DOUG | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Douglas Elliman Inc., $0.13B | 2026-12-22 |
 | M296 | AXR | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; AMREP CORP., $0.10B | 2026-12-22 |

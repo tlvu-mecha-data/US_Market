@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "PINE"
+name: "Alpine Income Property Trust, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # externally managed (by CTO Realty Growth) net-lease REIT, ~130 single-tenant stores plus
+                           # a growing book of commercial property loans
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Cash from operations ~$25-26M a year (2022-2025); TTM $15M after ~$24M of working-capital drag (likely loan interest earned but not yet paid in cash) [Inference]. Interest paid $8M (2022) to $18M TTM. Debt $415M, preferred ~$62M (2.49M shares at $25; counted as debt), cash $12M. Shares 17.9M plus ~1.2M partnership units."
+
+market:
+  price: 16.50
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 19.1
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 477      # $415M debt + ~$62M preferred stock
+  lease_liabilities: 0
+  cash: 12
+  short_term_investments: 0
+  operating_cash_needed: 3
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 0, net_income: 34, dividends: 15, buybacks_net: -36, d_and_a: 24, capex: 189, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2023, revenue: 0, net_income: 3, dividends: 17, buybacks_net: 2, d_and_a: 26, capex: 84, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2024, revenue: 0, net_income: 2, dividends: 17, buybacks_net: -18, d_and_a: 26, capex: 75, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2025, revenue: 0, net_income: -3, dividends: 18, buybacks_net: -52, d_and_a: 27, capex: 109, sbc: , interest_expense: 15, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 48  # UNLEVERED. Cash from operations without working-capital swings (~$32M) + interest (~$18M),
+                                  # less ~$1-2M upkeep [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.02               # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess] externally managed net-lease REIT
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override: 4.52       # MOS price (intrinsic $7.54 × 0.6); the 20%-a-year price is negative because of debt

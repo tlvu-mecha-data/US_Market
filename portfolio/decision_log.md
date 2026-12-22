@@ -9428,3 +9428,8 @@ RES (RPC Inc., US oilfield services). Buy $2.38 vs $5.27 (Dec 21 close), expecte
 - Price $9.78 (Webull 2026-12-22). Farmland REIT; cash yield too low for our method; price rests on land value. Expected ~1%/yr.
 - Main risk: farm values falling with lower crop prices or higher rates.
 - Write-up: industries/real_estate/FPI/.
+
+## 2026-12-22 — PINE (Alpine Income) — Watch, buy price $4.52 (Duet)
+- Price $16.50 (Webull 2026-12-22). Externally managed net-lease REIT; value ~$7.54; debt makes the 20% price negative. Expected ~2%/yr.
+- Main risk: loan losses and refinancing costs.
+- Write-up: industries/real_estate/PINE/.
