@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 1 share).
+# history: INR billions (ratios only). FX used: USD/INR 96.2 [Inference: Webull's USD trailing EPS and book value per ADR vs INR figures].
+
+ticker: "RDY"
+name: "Dr. Reddy's Laboratories Limited (ADR)"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (March year end, INR) income, quarters to Sept 2026, Sept 2026 balance sheet; Webull snapshot (pre_close = close 2026-12-21). TODO: need 20-F check of cash flow, capex and the generic Revlimid contribution."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). FY2025-26 profit was lifted by US sales of generic lenalidomide (Revlimid), which ended in early 2026 [Reference]. Last four quarters operating profit ~INR 32bn vs INR 72bn in FY2025. Owner earnings ~INR 32bn (~$0.33bn): between today's level after tax and a partial recovery from new generics such as semaglutide outside the US [Inference]."
+
+market:
+  price: 14.61
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 833.3
+
+balance_sheet:
+  period: "30 Sep 2026, INR / 96.2"
+  short_term_debt: 630      # INR 60.6bn
+  long_term_debt: 0
+  lease_liabilities: 122    # INR 11.7bn
+  cash: 790                 # INR 76.0bn cash and short-term investments
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 33
+  non_operating_assets: 169 # INR 16.3bn long-term investments
+
+history:
+  - {year: 2021, revenue: 189.7, net_income: 17.2, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 214.4, net_income: 23.6, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 245.9, net_income: 45.1, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 279.2, net_income: 55.7, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 325.5, net_income: 56.5, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 335.9, net_income: 42.9, dividends: , buybacks_net: , equity_end: 386.2, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 333    # INR 32bn / 96.2 [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

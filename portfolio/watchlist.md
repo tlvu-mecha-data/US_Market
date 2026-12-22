@@ -978,6 +978,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SMP](../industries/autos/SMP/research.md) | autos | neutral | $39.86 | 2026-12-21 | $33.04 | **$11.18** | 256.4% above | 2.9% | 8.5% | -20.3% | EV/OE 15.0x | 2026-12-22 |
 |  | [HUBB](../industries/electrical_equipment/HUBB/research.md) | electrical_equipment | tailwind | $428.01 | 2026-12-17 | $235.07 | **$119.82** | 257.2% above | -1.2% | 26.6% | 31.2% | EV/OE 27.7x | 2026-12-18 |
 |  | [SKYW](../industries/transportation/SKYW/research.md) | transportation | neutral | $79.63 | 2026-12-19 | $80.01 | **$22.21** | 258.6% above | 4.4% | 8.6% | — | EV/OE 14.2x | 2026-12-22 |
+|  | [RDY](../industries/pharma_biotech/RDY/research.md) | pharma_biotech | tailwind | $14.61 | 2026-12-21 | $8.01 | **$4.06** | 259.9% above | -8.1% | — | 13.0% | EV/OE 36.5x | 2026-12-22 |
 |  | [AMGN](../industries/pharma_biotech/AMGN/research.md) | pharma_biotech | neutral | $475.54 | 2026-12-18 | $273.91 | **$132.00** | 260.3% above | -3.4% | 108.1% | — | EV/OE 24.5x | 2026-12-21 |
 |  | [ESAB](../industries/industrial_machinery/ESAB/research.md) | industrial_machinery | neutral | $76.99 | 2026-12-19 | $53.64 | **$21.31** | 261.3% above | 3.6% | 12.9% | -1.0% | EV/OE 20.7x | 2026-12-22 |
 |  | [PFE](../industries/pharma_biotech/PFE/research.md) | pharma_biotech | neutral | $26.11 | 2026-12-21 | $20.25 | **$7.20** | 262.6% above | -0.4% | 19.1% | -5.3% | EV/OE 13.3x | 2026-12-22 |

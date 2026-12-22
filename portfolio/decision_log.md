@@ -7169,3 +7169,5 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — SLG (SL Green Realty) — Too hard (Duet)
 - Price $51.20 (Webull close 2026-12-19), TTM EPS -$2.06, book $52.20/share. Operating cash flow per share fell from $8.09 (2020) to $1.17 (2025).
 - Value sits mostly in joint ventures with debt we can't see; Manhattan office outlook too uncertain. Write-up: industries/real_estate/SLG/.
+## 2026-12-22 — RDY (Dr. Reddy's) — Watch at $4.06 (Duet foreign lane)
+- Price $14.61; ~37x owner earnings ~$0.33bn after the Revlimid windfall ended; roughly net cash. ~-8%/yr.
