@@ -6436,3 +6436,7 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Price $36.64 (Webull close 2026-12-19), TTM EPS $4.08 (9.0x), book $35.78/share (1.02x). Expected ~11.4%/yr.
 - Mortgage insurer at peak-cycle returns (ROE ~14%), normalized to 12%; 20c test fails (~16c). Buying Inigo (Lloyd's) adds catastrophe risk.
 - Main risk: a housing downturn, plus the new Lloyd's business. Write-up: industries/insurance/RDN/.
+
+## 2026-12-22 — HTHT (H World ADS): Watch at $32.43
+- Price $52.57 (Dec 21 close), ~7%/yr expected. High risk, MOS 40%.
+- Owner earnings ~RMB5.6B (TTM net income RMB5.37B); net cash ~RMB7.7B; pays out ~90% of profit. Duet consumer discretionary lane (row 91l).

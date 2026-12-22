@@ -423,7 +423,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91i | ~~CPNG~~ | internet_platforms | see industry | Duet | done | Too hard (thin, unpredictable profit; data leak fallout) | 2026-12-22 |
 | 91j | ~~TCOM~~ | internet_platforms | see industry | Duet | done | Watch $42.19 (price $42.29, at buy) | 2026-12-22 |
 | 91k | ~~RIVN~~ | autos | see industry | Duet | done | Too hard (never profitable) | 2026-12-22 |
-| 91l | HTHT | restaurants_leisure | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; H World hotels (China) ADR, ~$17B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
+| 91l | ~~HTHT~~ | restaurants_leisure | see industry | Duet | done | Watch $32.43 (price $52.57) | 2026-12-22 |
 | 91m | LI | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; Li Auto ADR, ~$13B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | 91n | FLUT | restaurants_leisure | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; Flutter (FanDuel), ~$12B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
 | 91o | ONON | apparel_luxury | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (incl. foreign ADRs), no deep dive yet; On Holding (shoes), ~$9B (Duet S&P 500 consumer lane, part 2; S&P 400 and small caps stay with the mid/small consumer lane) | 2026-12-22 |
