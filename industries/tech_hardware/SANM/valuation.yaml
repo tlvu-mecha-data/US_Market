@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SANM"
+name: "Sanmina Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # contract manufacturer (EMS): thin margins (4-6%), customers can move work; FY2026 bought ZT Systems'
+                           # AI server-rack factories (from AMD), doubling revenue and adding $1.8B debt; a few hyperscale customers
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year to ~Oct 1), Q3-Q4 FY2026 and FY2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2026 revenue $14.5B vs $8.1B as the ZT Systems manufacturing business joined (deal ~$3B incl. contingent payments [Reference, TODO 8-K]); FY2026 operating profit $682M after ~$276M of deal and restructuring costs. Minority interest = partner stake in the Reliance (India) JV."
+
+market:
+  price: 183.08            # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 55.0   # Q4 FY2026 diluted average (Webull)
+
+balance_sheet:
+  period: "FY2026 (3 Oct 2026)"
+  short_term_debt: 172.0
+  long_term_debt: 1915.5
+  lease_liabilities: 0
+  cash: 1675.6
+  short_term_investments: 0
+  operating_cash_needed: 600   # EMS needs working cash (~4% of sales)
+  minority_interest: 208.7
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 8233.9, net_income: 141.5, dividends: 0, buybacks_net: -0.9, equity_end: 1642.6, d_and_a: 116.9, capex: 134.7, sbc: , interest_expense: 30.1, other_adjustments: 0}
+  - {year: 2020, revenue: 6960.4, net_income: 139.7, dividends: 0, buybacks_net: 171.2, equity_end: 1629.9, d_and_a: 114.2, capex: 66.0, sbc: , interest_expense: 20.5, other_adjustments: 0}
+  - {year: 2021, revenue: 6738.4, net_income: 249.5, dividends: 0, buybacks_net: 61.1, equity_end: 1878.6, d_and_a: 109.7, capex: 73.3, sbc: , interest_expense: 15.3, other_adjustments: 0}
+  - {year: 2022, revenue: 7919.6, net_income: 240.4, dividends: 0, buybacks_net: 328.7, equity_end: 1819.5, d_and_a: 108.8, capex: 138.6, sbc: , interest_expense: 18.2, other_adjustments: 0}
+  - {year: 2023, revenue: 8935.0, net_income: 310.0, dividends: 0, buybacks_net: 103.7, equity_end: 2169.0, d_and_a: 118.2, capex: 191.4, sbc: , interest_expense: 32.5, other_adjustments: 0}
+  - {year: 2024, revenue: 7568.3, net_income: 222.5, dividends: 0, buybacks_net: 248.1, equity_end: 2196.6, d_and_a: 122.4, capex: 111.2, sbc: , interest_expense: 26.1, other_adjustments: 0}
+  - {year: 2025, revenue: 8128.4, net_income: 245.9, dividends: 0, buybacks_net: 113.8, equity_end: 2353.9, d_and_a: 119.5, capex: 147.4, sbc: , interest_expense: 16.6, other_adjustments: 0}
+  - {year: 2026, revenue: 14525.0, net_income: 378.0, dividends: 0, buybacks_net: 394.6, equity_end: 2584.3, d_and_a: 181.4, capex: 403.7, sbc: , interest_expense: 109.9, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600 # UNLEVERED. Normal revenue ~$15B (Q4 FY2026 $3.86B x 4) x ~5.5% operating margin (FY2021-25
+                                 # 4.0-5.1%; FY2026 6.6% before one-offs) = ~$825M; x (1 - 22% tax) = ~$645M; less the JV partner's
+                                 # share (~$35M) -> ~$610M; rounded to $600M. Maintenance capex ~ D&A; FY2026 capex $404M partly growth [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07               # [Inference] AI rack demand strong but lumpy; legacy EMS ~3-5%
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70             # buybacks + debt paydown; working capital grows with sales
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess] EMS peers trade ~10-15x owner earnings in normal times
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

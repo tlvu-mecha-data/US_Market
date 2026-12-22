@@ -3696,3 +3696,8 @@ Format:
 - Price $85.13 (Webull close 2026-12-19), book $96.76/share (0.88x), TTM EPS $7.46 with merger costs. Expected ~15.5%/yr.
 - Normal ROE 10.5% on combined book (old Pinnacle 6.7-10.4%, goodwill-heavy). 20c test fails per share (~15c).
 - Main risk: Synovus merger integration and Southeast commercial real estate. Write-up: industries/banks/PNFP/.
+## 2026-12-22 — SANM (Sanmina) — Watch, buy price $79 (Duet)
+- Price: $183.08  Buy price: $79  Intrinsic value: $160
+- Thesis: conservative contract manufacturer with buybacks (20-cent test passes); ZT Systems AI racks doubled revenue.
+- Biggest risk: thin margins, lumpy AI rack demand from a few customers, $2.1B new debt.
+- Write-up: industries/tech_hardware/SANM/research.md (Duet mid/small cap tech lane).
