@@ -11322,3 +11322,5 @@ SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and s
 - TRI: buy $61.09 held; FY2026 free cash flow outlook ~$2.1B, net debt $2.75B match our inputs.
 - BAM: buy $30.43 held; already built on the Q3 2026 release with stock pay deducted.
 
+## 2026-12-22 — WRBY — Too hard (Duet, mid/small consumer)
+WRBY (Warby Parker Inc.). Too hard: operating losses 2023-2025 ($-72M to $-5M); TTM profit is near zero against a $2.3B market value. Not valued. Source: Webull. Details: industries/retail/WRBY/.
