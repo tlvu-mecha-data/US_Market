@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PGNY"
+name: "Progyny, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # fertility and family-building benefits sold to large employers, run through a network of
+                           # fertility clinics; a few big employer clients are a large share of revenue [Reference]
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Stock pay is large (~$140m a year of non-cash charges); treated as a real cost (already inside operating income). Buybacks ~$380m 2024-2025 cut shares from ~100m to ~75m. No debt."
+
+market:
+  price: 38.32             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 81.2   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 196                # cash $117m + short-term investments $79m (TODO long-term investments)
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 345, net_income: 46, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 501, net_income: 66, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 787, net_income: 30, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1089, net_income: 62, dividends: 0, buybacks_net: -5, equity_end: , d_and_a: 2, capex: 4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1167, net_income: 54, dividends: 0, buybacks_net: 299, equity_end: , d_and_a: 3, capex: 5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1289, net_income: 59, dividends: 0, buybacks_net: 82, equity_end: , d_and_a: 5, capex: 18, sbc: , interest_expense: 0, other_adjustments: 0}
+  # 2020-2021 net income includes tax benefits; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 92    # UNLEVERED [Inference]. TTM operating income $126m + one-off $8m = ~$134m x (1 - 25%) = ~$100m
+                                   # + D&A ~$6m - capex ~$15m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

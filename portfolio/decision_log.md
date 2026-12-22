@@ -4801,3 +4801,6 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 - Method: EV/owner earnings ~$300M unlevered (floor plan excluded); EV $5.5B = 18.3x; growth 4%/3%/2%, exit 12x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — PGNY (Progyny) — Watch, buy price $14.70 (Duet)
+- Price $38.32 (close 2026-12-21). Unlevered owner earnings ~$92m (stock pay as cost) [Inference], EV/OE ~31.5x. Intrinsic ~$22.36. Expected ~−4%/yr.
+- Main risk: losing a large employer client; heavy stock pay.
