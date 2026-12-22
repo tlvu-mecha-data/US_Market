@@ -3316,3 +3316,6 @@ Format:
 - GAAP profit far below adjusted for years (2018–25 GAAP total $20.5B incl. ~$9B Rivian gain; 2025 loss $8.2B on EV write-downs).
   20c fails. FY2026 adj. EBIT guide $10.5–11.0B.
 - Review on: Q4 2026 results (Feb 2027). Research: `industries/autos/F/`.
+## 2026-12-22 — INTC — Too hard (reference $9.14)
+- Biggest risk: Foundry turnaround may never earn a return
+- Write-up: see the company folder (Duet tech lane).

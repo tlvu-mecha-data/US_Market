@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "INTC"
+name: "Intel Corporation"
+industry: "semiconductors"
+type: operating
+status: too_hard
+too_hard_reason: "Losing money (2024 loss $19.2B, TTM EPS -$2.39); the foundry turnaround and its returns on ~$15-25B a year of capex cannot be predicted. Reference price only."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS; Webull close 2026-12-21"
+notes: "Q3 2026: cash and investments 54,005, long-term investments 8,798, debt 50,134, minority interest 16,642 (partners in fabs, Mobileye minority), equity 131,556; 5,310m shares (up from ~4.3B in 2024 after stock sales in 2025). 2025: operating cash 9,697, capex 14,646, stock issued 14,398. 2025 net income: Webull EPS -$0.06 (net income attributable ~-267)."
+
+market:
+  price: 59.2
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 5350
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 3817
+  long_term_debt: 46317
+  lease_liabilities: 0
+  cash: 21846
+  short_term_investments: 32159
+  operating_cash_needed: 8000
+  minority_interest: 16642
+  non_operating_assets: 8798
+
+history:
+  - {year: 2022, revenue: 63076, net_income: 8017, dividends: 5997, buybacks_net: -2009, equity_end: 101500, d_and_a: 13035, capex: 25050, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 53859, net_income: 1675, dividends: 3088, buybacks_net: -4001, equity_end: 105600, d_and_a: 9602, capex: 25750, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 54454, net_income: -19233, dividends: 1599, buybacks_net: -987, equity_end: 99300, d_and_a: 11379, capex: 23944, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 52000, net_income: -267, dividends: 0, buybacks_net: -14398, equity_end: 114400, d_and_a: 11706, capex: 14646, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
