@@ -5298,3 +5298,6 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 ## 2026-12-22 — PBI (Pitney Bowes) — Too hard (Duet)
 - Price $15.28 (Webull 2026-12-22). Shrinking mail-equipment business with its own bank funding ~$1.26B of leases; debt ~$1.9B plus deposits; negative equity. Rough value ~$1-5 a share depending on how the bank's debt is counted, so too uncertain to set a buy price from Webull data.
 - Revisit with a 10-K split of the bank and lease book.
+## 2026-12-22 — ENPH — Watch, buy price $13.31
+- Biggest risk: US home solar demand without tax credits
+- Write-up: see the company folder (Duet tech lane).
