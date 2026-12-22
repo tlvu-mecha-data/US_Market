@@ -1,2 +1,3 @@
 # CINT reading log
 - 2026-12-22: Webull annual statements FY2023-2025 (BRL then USD), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; snapshot $2.86. Buy $1.84, ~11%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual figures (6-K with FY2025 statements, IFRS, US$): net revenue $489.7M, operating profit $65.6M after $5.0M stock pay, net profit $40.6M; cash $47.9M; loans $122.6M plus $5.2M owed for acquisitions ($127.2M used); diluted shares 133.5M (134.6M used). Acquired amortization was $8.2M, a little under the ~$10M guessed, which would trim owner earnings by about $1M (2%), too small to move the buy price. Buy price $1.84 held.

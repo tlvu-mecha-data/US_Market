@@ -50,3 +50,7 @@ See valuation.md. EV ~$0.48B (market value ~$0.38B + $127M debt − ~$33M excess
 **Watch.** Growing and profitable, but carries acquisition debt and faces AI pressure on coding work; fair value ~$5, buy price $1.84. Main risk: AI tools shrinking demand for outsourced coding, plus $85M of debt due within a year.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual figures (6-K with FY2025 statements, IFRS, US$): net revenue $489.7M, operating profit $65.6M after $5.0M stock pay, net profit $40.6M; cash $47.9M; loans $122.6M plus $5.2M owed for acquisitions ($127.2M used); diluted shares 133.5M (134.6M used). Acquired amortization was $8.2M, a little under the ~$10M guessed, which would trim owner earnings by about $1M (2%), too small to move the buy price. Buy price $1.84 held.
