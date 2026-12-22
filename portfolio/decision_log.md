@@ -8017,3 +8017,6 @@ Too hard (unpredictable cash flow). Gold Fields (South Africa, Australia, Ghana,
 - Write-up: industries/it_services/PAGS/.
 ## 2026-12-22 — TS — Watch, buy price $29.55 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $29.55 vs $60.64 (Dec 21 close, per ADR). Through-cycle owner earnings ~$1.75B. EV $27B (net cash $3.8B), 15.5x. Exit 10x, MOS 35%. Intrinsic $45.45. Expected ~0.4%/yr. Q3 2026 net income $521M; 9M FCF $1.17B.
+## 2026-12-22 — CSTM — Watch $3.50 vs $21.48 (mid-cycle); ~16x mid-cycle owner earnings, ~5x peak 2026 profit; ~3%/yr
+- Biggest risk: profit swings with aluminium prices and demand; 2026 likely near a peak
+- Write-up: see the company folder (Duet mid/small cap lane).

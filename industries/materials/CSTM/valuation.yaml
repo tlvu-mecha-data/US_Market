@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] mid-cycle operating profit before one-offs ~490 (2023-25: 357, 238, 446; last four quarters 836,
+# lifted by metal price effects; average of the four ~470 plus one-offs) x (1-0.28) = ~353 - stock pay ~25 (est.) = ~330. Capex ~330-410 vs D&A ~300-330, close enough.
+# Pension and other employee obligations ~400 (est. from other liabilities 582) treated as debt.
+ticker: CSTM
+name: Constellium SE
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2022-2025 (USD), 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rolls and shapes aluminium for drink cans, aircraft and cars in the US
+  and Europe [Reference]. Profit swings with metal prices and demand; 2026 is far above its past. No dividend; buys back shares
+  (diluted shares 148M in 2023 to 139M) [Fact].
+market:
+  price: 21.48
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 139.0
+balance_sheet:
+  short_term_debt: 39
+  long_term_debt: 2178
+  lease_liabilities: 0
+  cash: 158
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 7
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: 7826, net_income: 152, dividends: 0, buybacks_net: 0, equity_end: 900, d_and_a: 300, capex: 366, sbc: 0}
+- {year: 2024, revenue: 7335, net_income: 56, dividends: 0, buybacks_net: 79, equity_end: 950, d_and_a: 304, capex: 413, sbc: 0}
+- {year: 2025, revenue: 8449, net_income: 273, dividends: 0, buybacks_net: 115, equity_end: 1100, d_and_a: 330, capex: 330, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 330
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

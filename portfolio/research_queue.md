@@ -927,9 +927,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-147 | ~~TGLS~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $24.85 (price $55.94, ~2%/yr) | 2026-12-22 |
 | IMS-148 | ~~KGS~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.85 (price $46.75, ~1%/yr) | 2026-12-22 |
 | IMS-149 | ~~LBRT~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: fracking services, losses in 2020 and 2021; no deep dive | 2026-12-22 |
-| IMS-150 | CSTM | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: CONSTELLIUM SE, public float $1.8B | 2026-12-22 |
+| IMS-150 | ~~CSTM~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $3.50 on mid-cycle profit (price $21.48, ~3%/yr) | 2026-12-22 |
 | IMS-151 | ~~INSW~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: tanker shipping, ROE -18% to 35% (as in the transportation study); no deep dive | 2026-12-22 |
-| IMS-152 | HTO | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: H2O AMERICA, public float $1.8B | 2026-12-22 |
+| IMS-152 | HTO | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: H2O AMERICA, public float $1.8B | 2026-12-22 |
 | IMS-153 | WOR | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: WORTHINGTON ENTERPRISES, INC., public float $1.8B | 2026-12-22 |
 | IMS-154 | ~~ARCB~~ | transportation | neutral | Duet | done | Done 2026-12-22: Skipped: already Too hard in the transportation study (margin 2%, retained test ~0c); no deep dive | 2026-12-22 |
 | IMS-155 | GBX | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: GREENBRIER COMPANIES INC, public float $1.7B | 2026-12-22 |
