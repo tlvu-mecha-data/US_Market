@@ -1,0 +1,45 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: ARTNA
+name: Artesian Resources
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet $0.3-1B screen). Regulated water and wastewater utility in Delaware, plus Maryland and Pennsylvania [Reference]. Debt 185, equity 260 at Q3 2026 [Fact]. EPS 2020-25 $1.79, 1.79, 1.90, 1.67, 1.98, 2.21; TTM $2.27 [Fact].
+market:
+  price: 31.41
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 10.33
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 185
+  lease_liabilities: 0
+  cash: 12
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 91, net_income: 17, dividends: 10, buybacks_net: 0, equity_end: 190, d_and_a: 12, capex: 0, sbc: 0}
+- {year: 2022, revenue: 99, net_income: 18, dividends: 11, buybacks_net: 0, equity_end: 200, d_and_a: 12, capex: 0, sbc: 0}
+- {year: 2023, revenue: 99, net_income: 17, dividends: 11, buybacks_net: -37, equity_end: 240, d_and_a: 13, capex: 0, sbc: 0}
+- {year: 2024, revenue: 108, net_income: 20, dividends: 12, buybacks_net: 0, equity_end: 248, d_and_a: 14, capex: 0, sbc: 0}
+- {year: 2025, revenue: 113, net_income: 23, dividends: 13, buybacks_net: 0, equity_end: 256, d_and_a: 14, capex: 0, sbc: 0}
+financial:
+  bvps: 25.15               # [Fact] equity $259.8m / 10.33m shares at 30 Sep 2026 (Webull)
+  sustainable_roe: 0.088    # [Inference] EPS ~$2.2 on ~$25 book
+  retention: 0.44           # [Fact] dividend ~$1.25 vs EPS ~$2.25
+  eps_normalized: 2.20      # [Inference] 2025 $2.21, TTM $2.27
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.3              # [Inference] trades at ~1.25x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated water)

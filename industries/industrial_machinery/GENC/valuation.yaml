@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] fiscal (Sep) profit 2021-26 $6M, -0.4, 15, 15, 16, 18, but ~$6-8M a year of that is investment income on its securities, which are counted separately as cash. Operating owner earnings taken as ~$11M. Cash from operations was -$2M in FY2026 from an inventory build.
+ticker: GENC
+name: Gencor Industries
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes asphalt plants, pavers and industrial combustion systems for road building [Reference]. No debt; $160M of cash and marketable securities, more than half the market value [Fact]."
+market:
+  price: 19.9
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 14.7
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 22
+  short_term_investments: 137.6
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 85, net_income: 6, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 1, sbc: 0}
+- {year: 2022, revenue: 104, net_income: 0, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 1, sbc: 0}
+- {year: 2023, revenue: 105, net_income: 15, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 1, sbc: 0}
+- {year: 2024, revenue: 113, net_income: 15, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 1, sbc: 0}
+- {year: 2025, revenue: 115, net_income: 16, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 2, capex: 2, sbc: 0}
+- {year: 2026, revenue: 119, net_income: 18, dividends: 0, buybacks_net: 0, equity_end: 229, d_and_a: 2, capex: 2, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 11
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

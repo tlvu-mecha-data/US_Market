@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] fiscal (June) profit 2021-26 $23M, 45, 21, 8, 17, 19 (2022 was a freight boom); depreciation and amortization ~$14-18M vs capex $4-15M, much of it amortization of bought offices. Taken as ~$22M.
+ticker: RLGT
+name: Radiant Logistics
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Asset-light freight forwarding, truck brokerage and customs brokerage across North America, run through a network of agent-owned offices it often buys [Reference]. About no net debt [Fact]."
+market:
+  price: 9.35
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 47.0
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 26
+  lease_liabilities: 0
+  cash: 28
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 2
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 900, net_income: 23, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 18, capex: 3, sbc: 0}
+- {year: 2022, revenue: 1459, net_income: 45, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 18, capex: 4, sbc: 0}
+- {year: 2023, revenue: 1086, net_income: 21, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 18, capex: 5, sbc: 0}
+- {year: 2024, revenue: 802, net_income: 8, dividends: 0, buybacks_net: 4, equity_end: , d_and_a: 18, capex: 15, sbc: 0}
+- {year: 2025, revenue: 903, net_income: 17, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 18, capex: 5, sbc: 0}
+- {year: 2026, revenue: 934, net_income: 19, dividends: 0, buybacks_net: 3, equity_end: 250, d_and_a: 14, capex: 4, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 22
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

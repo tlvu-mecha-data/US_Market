@@ -10195,3 +10195,18 @@ Checked against the FY2026 results release: cash, debt and profit match; $18M of
 
 ## 2026-12-22 — CIG — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
 Checked against the 4Q25 results release: 2025 adjusted profit R$4.15B vs reported R$4.90B (one-off pension gain), so normal EPS cut to BRL 1.45. Buy price $1.49 → $1.44.
+
+## 2026-12-22 — ROCK, KOP, BXC, FSTR — Too hard (Duet)
+- ROCK: debt $1.24B after a 2026 purchase. KOP: debt $888M, $216M charge. BXC: profit set by wood prices. FSTR: thin, unsteady profit.
+
+## 2026-12-22 — RLGT — Watch, buy price $3.78 (Duet)
+- Price $9.35 (Dec 19 close), ~-1.5%/yr. No net debt; freight-rate swings. Details: `industries/transportation/RLGT/`.
+
+## 2026-12-22 — SGU — Watch, buy price $6.48 (Duet)
+- Price $12.84 (Dec 19 close), ~8.1%/yr. Heating oil, shrinking market, K-1. Details: `industries/energy/SGU/`.
+
+## 2026-12-22 — ARTNA — Watch, buy price $15.71 (Duet)
+- Price $31.41 (Dec 19 close), ~8.6%/yr. Delaware water; fails 20c. Details: `industries/utilities/ARTNA/`.
+
+## 2026-12-22 — GENC — Watch, buy price $14.37 (Duet)
+- Price $19.90 (Dec 19 close), ~8.1%/yr. No debt, $160M cash and securities. Details: `industries/industrial_machinery/GENC/`.

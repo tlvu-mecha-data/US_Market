@@ -964,3 +964,7 @@ by the screening code; move one here when a person has looked at it.
 | CSAI | internet_platforms | 2026-12-22 | micro cap, losses | ~$2M, EPS TTM -$20.02. Webull snapshot 2026-12-22 (Duet small-cap lane). | no revisit planned |
 | OBAI | telecom_cable | 2026-12-22 | micro cap, losses | ~$1M, negative book value. Webull snapshot 2026-12-22 (Duet small-cap lane). | no revisit planned |
 | IPDN | internet_platforms | 2026-12-22 | micro cap, losses | ~$1M, EPS TTM -$30.55. Webull snapshot 2026-12-22 (Duet small-cap lane). | no revisit planned |
+| ROCK | building_construction | 2026-12-22 | Leverage after a 2026 purchase | Gibraltar Industries: debt $1.24B (from about none) and goodwill $940M after a 2026 deal; $98M losses on discontinued businesses in four quarters (Webull, Duet) | A year of results after the deal and debt falling |
+| KOP | materials | 2026-12-22 | Leverage | Koppers: debt $888M vs equity $403M; profit 2021-25 $85M, 63, 89, 52, 56; $216M one-off charge in Q2 2026 (Webull, Duet) | Debt below ~3x owner earnings |
+| BXC | building_construction | 2026-12-22 | Commodity-driven profit | BlueLinx: building products distributor; profit 2020-25 $81M, 296, 296, 49, 53, 0.2; TTM loss (Webull, Duet) | Not for this method |
+| FSTR | industrial_machinery | 2026-12-22 | Thin, unsteady profit | L.B. Foster: rail and infrastructure products; profit 2020-25 $8M, 4, -46, 3, 44, 8 on ~$500-540M sales (Webull, Duet) | Margins above ~5% for several years |

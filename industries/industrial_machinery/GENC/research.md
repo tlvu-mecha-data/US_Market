@@ -1,0 +1,43 @@
+# GENC — Gencor Industries
+
+| | |
+|---|---|
+| Industry | industrial_machinery (asphalt plants and road-building equipment) |
+| Exchange | NYSE American [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $20.53 |
+| Buy price (USD/share) | **$14.37** (20%-a-year price; close $19.90 on 2026-12-19) |
+| Risk / margin of safety | Low / 30% |
+| ROE on start-of-year equity | ~7% FY2023-26 (equity approximate; held down by the cash pile) |
+| $ earned per $1 retained | Low: most of the money kept sits in securities |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+
+## 0. Thesis summary
+
+- **How it makes money:** builds asphalt mixing plants, pavers and industrial burners for road builders [Reference].
+- **What is good:** no debt and $160M of cash and securities, over half the market value [Fact]; road spending has support from the 2021 federal infrastructure law [Reference].
+- **What holds it back:** a small, family-controlled firm with slow profit growth; FY2026 cash from operations was -$2M from an inventory build [Fact].
+- **Valuation:** operating owner earnings ~$11M (investment income left out), 4% growth, 12x exit, plus the cash and securities: intrinsic $20.53, 20%-a-year price **$14.37**; ~8.1% a year at $19.90 [Inference].
+
+## 1. Numbers
+
+| Fiscal year (Sep) | Revenue $M | Net income $M | EPS |
+|---|---|---|---|
+| FY2021 | 85 | 6 | 0.39 |
+| FY2022 | 104 | 0 | -0.03 |
+| FY2023 | 105 | 15 | 1.00 |
+| FY2024 | 113 | 15 | 1.00 |
+| FY2025 | 115 | 16 | 1.07 |
+| FY2026 | 119 | 18 | 1.20 |
+
+Source: Webull annual statements and latest quarter [Fact]; figures rounded.
+
+## 2. Valuation
+
+See `valuation.md` (operating type; assumptions in `valuation.yaml`).
+
+## 3. Verdict
+
+**Watch.** Trading at about our value, with cash covering half the price. It would need about a 28% fall to reach the buy price.

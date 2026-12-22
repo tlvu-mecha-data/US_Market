@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Fiscal (Sep) profit 2021-26 $88M, 35, 32, 35, 74, 113 (~$63M average); cash from operations less capex ~$55-100M a year 2024-26. Equity owner earnings taken as ~$55M plus after-tax interest ~$9M.
+ticker: SGU
+name: Star Group LP
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Delivers home heating oil and propane and services heating and cooling equipment for ~400,000 customers in the US Northeast; a partnership that issues K-1 tax forms [Reference]. Customer numbers tend to shrink as homes switch to gas and heat pumps [Inference]. Profit swings with winter weather and hedges [Inference]."
+market:
+  price: 12.84
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 33.1
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 170
+  lease_liabilities: 0
+  cash: 20
+  short_term_investments: 0
+  operating_cash_needed: 25
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1497, net_income: 88, dividends: 18, buybacks_net: 0, equity_end: , d_and_a: 30, capex: 10, sbc: 0}
+- {year: 2022, revenue: 2007, net_income: 35, dividends: 20, buybacks_net: 10, equity_end: , d_and_a: 30, capex: 10, sbc: 0}
+- {year: 2023, revenue: 1953, net_income: 32, dividends: 24, buybacks_net: 10, equity_end: , d_and_a: 32, capex: 10, sbc: 0}
+- {year: 2024, revenue: 1766, net_income: 35, dividends: 25, buybacks_net: 11, equity_end: , d_and_a: 33, capex: 11, sbc: 0}
+- {year: 2025, revenue: 1784, net_income: 74, dividends: 26, buybacks_net: 16, equity_end: , d_and_a: 36, capex: 15, sbc: 0}
+- {year: 2026, revenue: 1958, net_income: 113, dividends: 27, buybacks_net: 6, equity_end: 379, d_and_a: 35, capex: 18, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 64
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
