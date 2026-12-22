@@ -4367,3 +4367,8 @@ Format:
   20c fails on GAAP.
 - Method: P/B-ROE: book $24.03, ROE 12.5%, EPS $3.00, growth 3%, exit 1.2x book, MOS 35%. Webull FY2020-26.
 - Review on: Q1 FY2027 results (early Feb 2027).
+
+## 2026-12-22 — ORI (Old Republic International) — Watch, buy price $25.84 (Duet)
+- Price $37.92 (Webull close 2026-12-19), TTM EPS $4.44 (8.5x), book $24.50/share (1.55x). Expected ~10%/yr.
+- ROE ~13.5% average; pays most profit out (specials). Intrinsic $38.50, about today's price.
+- Main risk: commercial auto/liability claim inflation and the housing cycle for title. Write-up: industries/insurance/ORI/.

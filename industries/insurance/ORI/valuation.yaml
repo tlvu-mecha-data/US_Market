@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ORI
+name: Old Republic International Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $4.44 (8.5x), book $24.50/share (1.55x). ROE on start-of-year book 7.5-23% 2016-25, ~13.5% average (lumpy from stock-market gains run through profit). Pays regular plus special dividends;
+  normal ROE 14%.
+market:
+  price: 37.92
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 245
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.58
+  dividends: 0.75
+  buybacks_net: null
+  equity_end: 17.02
+- year: 2017
+  revenue: null
+  net_income: 1.92
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 17.58
+- year: 2018
+  revenue: null
+  net_income: 1.23
+  dividends: 0.78
+  buybacks_net: null
+  equity_end: 17.0
+- year: 2019
+  revenue: null
+  net_income: 3.51
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 19.76
+- year: 2020
+  revenue: null
+  net_income: 1.87
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 20.34
+- year: 2021
+  revenue: null
+  net_income: 5.05
+  dividends: 3.88
+  buybacks_net: null
+  equity_end: 22.41
+- year: 2022
+  revenue: null
+  net_income: 2.26
+  dividends: 2.92
+  buybacks_net: null
+  equity_end: 20.77
+- year: 2023
+  revenue: null
+  net_income: 2.1
+  dividends: 1.98
+  buybacks_net: null
+  equity_end: 23.03
+- year: 2024
+  revenue: null
+  net_income: 3.24
+  dividends: 3.06
+  buybacks_net: null
+  equity_end: 22.58
+- year: 2025
+  revenue: null
+  net_income: 3.72
+  dividends: 3.66
+  buybacks_net: null
+  equity_end: 24.01
+financial:
+  bvps: 24.5
+  sustainable_roe: 0.14
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
