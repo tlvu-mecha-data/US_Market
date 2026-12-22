@@ -6829,3 +6829,7 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Main risk: state gaming tax rises and rules; short profit record.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
 Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$720M (FCF guide $1.2-1.3B for 2026-27). EV $15.0B, 20.9x. Exit 15x, MOS 30%. Intrinsic $275.21. Expected ~4.8%/yr. Awards $43.1B YTD, ~90% of shipbuilding revenue to 2030 secured; shipbuilding margin 6-6.5%. Fails 20-cent test (~3c).
+## 2026-12-22 — RNG (RingCentral) — Watch, buy price $8.73 (Duet)
+- Price $69.22 (Webull 2026-12-22). Owner earnings ~$175M; EV ~$7.2B (~41x); Webull P/E inflated by a $542M tax benefit. Expected ~-10%/yr.
+- Main risk: Teams and Zoom bundling squeezing prices while growth stays slow.
+- Write-up: industries/software/RNG/.

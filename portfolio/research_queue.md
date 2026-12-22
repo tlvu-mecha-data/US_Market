@@ -989,11 +989,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M92 | ~~VIAV~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M93 | ~~NXST~~ | media_entertainment | see industry | Duet | done | Watch, buy $53.57 vs $207.91 (~1.5%/yr) | 2026-12-22 |
 | M94 | ~~ALGM~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M95 | RNG | software | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 9.2); RingCentral, Inc., $5.84B | 2026-12-22 |
+| M95 | ~~RNG~~ | software | see industry | Duet | done | Watch, buy $8.73 vs $69.22 (~-10%/yr) | 2026-12-22 |
 | M96 | ~~TENB~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M97 | ~~KVYO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M98 | ~~BILL~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M99 | CCC | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 63.0); CCC Intelligent Solutions Holdings Inc., $4.58B | 2026-12-22 |
+| M99 | CCC | software | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 63.0); CCC Intelligent Solutions Holdings Inc., $4.58B | 2026-12-22 |
 | M100 | EXTR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 83.3); EXTREME NETWORKS INC, $4.26B | 2026-12-22 |
 | M101 | VSH | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 40.8); VISHAY INTERTECHNOLOGY INC, $3.86B | 2026-12-22 |
 | M102 | WK | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 55.3); WORKIVA INC, $3.38B | 2026-12-22 |
