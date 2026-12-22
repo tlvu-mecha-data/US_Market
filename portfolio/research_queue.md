@@ -1131,8 +1131,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-93 | ~~TFX~~ | medical_devices | neutral | Duet | done | Watch: buy $45.82 vs $162.71; mid-breakup, ~23x | 2026-12-22 |
 | HCS-94 | ~~LIVN~~ | medical_devices | neutral | Duet | done | Watch: buy $29.01 vs $95.47; ~36x, legal claim | 2026-12-22 |
 | HCS-95 | ~~CRVL~~ | healthcare_services | neutral | Duet | done | Watch: buy $41.71 vs $84.14; quality but ~38x | 2026-12-22 |
-| HCS-96 | ICUI | medical_devices | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: ICU Medical | 2026-12-22 |
-| HCS-97 | UNFI | business_services | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: United Natural Foods | 2026-12-22 |
+| HCS-96 | ~~ICUI~~ | medical_devices | neutral | Duet | done | Watch: buy $38.37 vs $168.50; deal not paying off | 2026-12-22 |
+| HCS-97 | UNFI | business_services | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: United Natural Foods | 2026-12-22 |
 | HCS-98 | ATRC | medical_devices | tailwind | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: AtriCure | 2026-12-22 |
 | HCS-99 | OMCL | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Omnicell | 2026-12-22 |
 | HCS-100 | IRWD | pharma_biotech | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: Ironwood Pharmaceuticals | 2026-12-22 |

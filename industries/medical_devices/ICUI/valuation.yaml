@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ICUI"
+name: "ICU Medical, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). IV pumps, IV sets and connectors, and critical care products; bought Smiths Medical in 2022 with debt, moved IV solutions into a venture with Otsuka (stake shown as long-term investment). Revenue $1.27B (2020) to $2.23B (2025). Operating income fell from $123m (2021) to losses, back to $110m TTM (~$175m before $65m of one-time costs). Owner earnings ~$190m unlevered = ~$175m plus ~$65m net amortization of bought products, after 21% tax [Inference]. Debt $1.16B, cash $302m."
+
+market:
+  price: 168.50            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 25.1   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 21
+  long_term_debt: 1133
+  lease_liabilities: 6
+  cash: 302
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 129
+
+history:
+  - {year: 2020, revenue: 1271, net_income: 87, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2021, revenue: 1316, net_income: 103, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2280, net_income: -74, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 72, other_adjustments: 0}
+  - {year: 2023, revenue: 2259, net_income: -30, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 101, other_adjustments: 0}
+  - {year: 2024, revenue: 2382, net_income: -118, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 106, other_adjustments: 0}
+  - {year: 2025, revenue: 2231, net_income: 1, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 79, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 190
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

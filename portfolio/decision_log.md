@@ -6049,3 +6049,5 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Why: Japan's #2 bank, best megabank returns; ROE ~10% now, P/B 1.36x
 - Method: P/B-ROE per ADR, book $16.04, normal ROE 10% (EPS ~$1.60), growth 4%, exit 1.0x, MOS 30%
 - Review on: next annual results (early 2027).
+## 2026-12-22 — ICUI (ICU Medical) — Watch at $38.37 (Duet small cap / foreign lane)
+- Price $168.50 (close 2026-12-21); about −4%/yr. Smiths Medical deal still not paying off; EV ~26x owner earnings ~$190m; debt $1.16B. Fails 20c.
