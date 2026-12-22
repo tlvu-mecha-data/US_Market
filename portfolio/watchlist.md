@@ -922,6 +922,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KRYS](../industries/pharma_biotech/KRYS/research.md) | pharma_biotech | tailwind | $348.37 | 2026-12-21 | $194.35 | **$116.61** | 198.8% above | -3.2% | — | — | EV/OE 42.6x | 2026-12-22 |
 |  | [SONO](../industries/tech_hardware/SONO/research.md) | tech_hardware | neutral | $20.88 | 2026-12-21 | $10.73 | **$6.98** | 199.3% above | -6.2% | 25.4% | — | EV/OE 34.3x | 2026-12-22 |
 |  | [TGT](../industries/retail/TGT/research.md) | retail | neutral | $159.19 | 2026-12-21 | $113.98 | **$53.13** | 199.6% above | -0.2% | 32.5% | — | EV/OE 21.8x | 2026-12-22 |
+|  | [MYRG](../industries/building_construction/MYRG/research.md) | building_construction | tailwind | $315.02 | 2026-12-19 | $175.00 | **$105.09** | 199.8% above | -4.1% | 14.7% | 19.3% | EV/OE 32.3x | 2026-12-22 |
 |  | [ETR](../industries/utilities/ETR/research.md) | utilities | tailwind | $103.65 | 2026-12-21 | $49.27 | **$34.49** | 200.6% above | 2.0% | — | 5.3% | P/B 2.46x | 2026-12-22 |
 |  | [WDFC](../industries/materials/WDFC/research.md) | materials | neutral | $228.13 | 2026-12-19 | $101.18 | **$75.89** | 200.6% above | -2.3% | 33.6% | 29.4% | EV/OE 38.9x | 2026-12-22 |
 |  | [MGRC](../industries/business_services/MGRC/research.md) | business_services | neutral | $123.83 | 2026-12-21 | $97.16 | **$41.18** | 200.7% above | 0.9% | 15.8% | 13.5% | EV/OE 20.8x | 2026-12-21 |
