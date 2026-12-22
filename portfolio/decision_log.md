@@ -4949,3 +4949,9 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 ## 2026-12-22 — VRSN — Watch, buy price $102.10
 - Biggest risk: Limits on .com price rises; flat name count
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CHD (Church & Dwight) — Watch at $47.18 (Duet)
+- Decision: Watch. Buy price $47.18 vs $110.34 (Dec 21 close); ~2% a year; intrinsic ~$69.
+- Why: well-run, organic +5%, little debt, but ~27x owner earnings; fails 20c (write-downs on bought brands).
+- Method: unlevered owner earnings ~$1.05B, EV/OE 27.2x, growth 6%/5%, exit 20x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CHD"
+name: "Church & Dwight Co., Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # steady household brands, ~70% US; grows by buying brands, some of which flop (Hero, TheraBreath fine; vitamins sold); MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Church & Dwight Q3 2026 8-K exhibit 99.1 (Oct 30, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Brands: Arm & Hammer, OxiClean, Trojan, TheraBreath, Hero acne patches, Batiste, Waterpik, Touchland (bought 2025). Sold vitamins (VMS) and exited other small lines in 2025. Q3 2026: organic sales +5.1% (volume +4.6%), gross margin 46.8% (+1.7 points), adjusted EPS $0.92 (+13.6%) [Reference]. 2026 guide: organic ~+5%, adjusted EPS ~+7% (~$3.76), operating cash ~$1.175B, capex ~$125M [Reference]. Debt $2.2B, cash $0.45B; new $1B buyback approval. Write-downs in 2022 (Waterpik) and 2024 (vitamins) cut reported profit."
+
+market:
+  price: 110.34
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 242
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 425
+  long_term_debt: 1782
+  lease_liabilities: 0
+  cash: 447
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 12
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 4146, net_income: 569, dividends: 213, buybacks_net: 123, equity_end: 2450, d_and_a: 141, capex: 60, sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2019, revenue: 4358, net_income: 616, dividends: 224, buybacks_net: 197, equity_end: 2670, d_and_a: 176, capex: 74, sbc: , interest_expense: 71, other_adjustments: 0}
+  - {year: 2020, revenue: 4896, net_income: 786, dividends: 237, buybacks_net: 207, equity_end: 3030, d_and_a: 190, capex: 99, sbc: , interest_expense: 59, other_adjustments: 0}
+  - {year: 2021, revenue: 5190, net_income: 828, dividends: 248, buybacks_net: 401, equity_end: 3240, d_and_a: 219, capex: 119, sbc: , interest_expense: 52, other_adjustments: 0}
+  - {year: 2022, revenue: 5376, net_income: 414, dividends: 255, buybacks_net: -26, equity_end: 3480, d_and_a: 219, capex: 179, sbc: , interest_expense: 86, other_adjustments: 0}
+  - {year: 2023, revenue: 5868, net_income: 756, dividends: 267, buybacks_net: 188, equity_end: 3890, d_and_a: 225, capex: 224, sbc: , interest_expense: 112, other_adjustments: 0}
+  - {year: 2024, revenue: 6107, net_income: 585, dividends: 277, buybacks_net: -143, equity_end: 4350, d_and_a: 239, capex: 180, sbc: , interest_expense: 94, other_adjustments: 0}
+  - {year: 2025, revenue: 6203, net_income: 737, dividends: 287, buybacks_net: 864, equity_end: 4060, d_and_a: 247, capex: 122, sbc: , interest_expense: 95, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050   # UNLEVERED [Inference]. 2026 adjusted EPS ~$3.76 x ~245m = ~$0.92B; + after-tax interest ~$0.07B;
+                                    # capex (~$125M) is well below D&A (~$250M, about half of it brand amortization), so + ~$0.06B.
+                                    # Cross-check: operating cash $1.175B - capex $0.125B + interest = ~$1.12B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06                  # [Inference] organic 3-5% plus bolt-on brands
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.55                # dividend ~$1.24/share + buybacks; rest to brand deals
+  holding_years: 5
+  exit_ev_oe: 20                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
