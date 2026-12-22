@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] copper miner valued at mid-cycle copper prices: net income 2018-25 ranged $1.5-4.3B (avg ~$2.6B); TTM ~$6.7B
+# (TTM EPS $7.50 x 894M shares) at record copper. Mid-cycle net income ~$3.0B + after-tax interest ~$0.25B = ~3,250 on an EV basis;
+# maintenance capex ~ depreciation.
+ticker: SCCO
+name: Southern Copper Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2018-2025, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane; not in the S&P 500 because only ~11% floats). Copper, molybdenum, zinc
+  and silver mines in Mexico and Peru; ~89% owned by Grupo Mexico [Reference]. Q3 2026 debt 7,996, cash and short-term
+  investments 8,063; 894.0M shares out (share dividends in 2025-26 [Reference]). Equity history not loaded.
+market:
+  price: 142.96
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 894
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 7996
+  lease_liabilities: 0
+  cash: 4824
+  short_term_investments: 3239
+  operating_cash_needed: 500
+  minority_interest: 79
+  non_operating_assets: 169
+history:
+- {year: 2018, revenue: 7097, net_income: 1543, dividends: 1082, buybacks_net: 0, equity_end: null, d_and_a: 674, capex: 674, sbc: 0}
+- {year: 2019, revenue: 7286, net_income: 1486, dividends: 1237, buybacks_net: 0, equity_end: null, d_and_a: 764, capex: 764, sbc: 0}
+- {year: 2020, revenue: 7985, net_income: 1570, dividends: 1160, buybacks_net: 0, equity_end: null, d_and_a: 776, capex: 592, sbc: 0}
+- {year: 2021, revenue: 10934, net_income: 3397, dividends: 2474, buybacks_net: 0, equity_end: null, d_and_a: 806, capex: 892, sbc: 0}
+- {year: 2022, revenue: 10048, net_income: 2639, dividends: 2706, buybacks_net: 0, equity_end: null, d_and_a: 796, capex: 949, sbc: 0}
+- {year: 2023, revenue: 9896, net_income: 2425, dividends: 3092, buybacks_net: 0, equity_end: null, d_and_a: 834, capex: 1009, sbc: 0}
+- {year: 2024, revenue: 11433, net_income: 3377, dividends: 1637, buybacks_net: 0, equity_end: null, d_and_a: 846, capex: 1027, sbc: 0}
+- {year: 2025, revenue: 13420, net_income: 4335, dividends: 2485, buybacks_net: 0, equity_end: null, d_and_a: 868, capex: 1325, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 3250
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.35
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

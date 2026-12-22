@@ -3887,3 +3887,11 @@ Format:
 - Price $74.77 (Webull close 2026-12-19), book $68.90/share (1.09x). Core EPS ~$8 (GAAP cut by LTC transfer losses). Expected ~11.7%/yr.
 - ROE on start-of-year book ~11% average 2017-25. 20c test fails on GAAP 2020-25 (2025 LTC charges). High risk, 35% margin.
 - Main risk: long-term care reserves. Write-up: industries/insurance/UNM/.
+## 2026-12-22 — SCCO (Southern Copper) — Watch at $30.93 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $30.93 (intrinsic $51.55 less 40%; 20%-a-year price $37.15). Price $142.96 (2026-12-19); strongly
+  negative expected return at mid-cycle copper.
+- Why: low-cost, long-life copper mines (Mexico, Peru), net cash about zero, high payout; profit follows copper (NI $1.5B 2019-20 vs
+  ~$6.7B TTM); ~89% owned by Grupo Mexico; Peru permit and political risk.
+- Method: EV/owner earnings ~$3.25B mid-cycle; EV $128B = 39x; growth 4%, exit 15x, MOS 40% (high risk). Webull FY2018-25.
+- Review on: FY2026 results (late Jan 2027).

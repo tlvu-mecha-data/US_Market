@@ -643,8 +643,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-022 | ~~RRC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (same profile as AR/CNX in the energy study: 10y ROE 2%, worst -42%); added to too_hard.md | 2026-12-22 |
 | IMS-023 | ~~CR~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $81.97 (price $227.12, negative return) | 2026-12-22 |
 | IMS-024 | ~~MOG-A~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $116.14 (price $339.58, negative return) | 2026-12-22 |
-| IMS-025 | SCCO | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: SOUTHERN COPPER CORP/, public float $9.0B | 2026-12-22 |
-| IMS-026 | TTC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TORO CO, public float $9.0B | 2026-12-22 |
+| IMS-025 | ~~SCCO~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $30.93 (price $142.96, mid-cycle copper) | 2026-12-22 |
+| IMS-026 | TTC | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: TORO CO, public float $9.0B | 2026-12-22 |
 | IMS-027 | OGE | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: OGE ENERGY CORP., public float $8.9B | 2026-12-22 |
 | IMS-028 | AYI | electrical_equipment | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ACUITY INC. (DE), public float $8.9B | 2026-12-22 |
 | IMS-029 | NFG | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: NATIONAL FUEL GAS CO, public float $8.8B | 2026-12-22 |
