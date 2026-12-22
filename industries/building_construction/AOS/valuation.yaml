@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AOS"
+name: "A. O. Smith Corporation"
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # US water heaters and boilers (mostly replacement demand), water treatment; China business being sold (81% to CPE, close 1H 2027); Leonard Valve bought Jan 2026 on a term loan; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; A. O. Smith Q3 2026 results (8-K Ex. 99.1, Oct 29 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $940.5M (flat): North America +3% (boilers +13%, residential water heaters lower), Rest of World -7% (China -17% local). GAAP and adjusted EPS $0.93. 2026 guide excluding China: sales $3.27-3.29B, adjusted EPS $3.42-3.52. 9-month FCF $396M. Buybacks ~$300M in 2026. Leonard Valve bought Jan 2026 (acquisitions $470M YTD); debt up to $673M. China sale: ~$400M cash-free value for 81% (total value >$500M with licensing), ~$80M cash repatriated; proceeds to buybacks; China becomes discontinued from Q4 2026. Valued ex-China with ~$450M of China value as non-operating (Inference)."
+
+market:
+  price: 60.45
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 139
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 41
+  long_term_debt: 632
+  lease_liabilities: 0
+  cash: 235
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 450      # [Inference] China business sale value plus 19% stake, net of tax
+
+history:
+  - {year: 2019, revenue: 2993, net_income: 370, dividends: , buybacks_net: , equity_end: , d_and_a: 78, capex: 64, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2895, net_income: 345, dividends: , buybacks_net: , equity_end: , d_and_a: 80, capex: 57, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3539, net_income: 487, dividends: , buybacks_net: , equity_end: , d_and_a: 78, capex: 75, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 3754, net_income: 236, dividends: , buybacks_net: , equity_end: , d_and_a: 77, capex: 70, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3853, net_income: 557, dividends: , buybacks_net: , equity_end: , d_and_a: 78, capex: 73, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 3818, net_income: 534, dividends: , buybacks_net: , equity_end: , d_and_a: 79, capex: 108, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3830, net_income: 546, dividends: , buybacks_net: , equity_end: , d_and_a: 85, capex: 71, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500   # [Inference] unlevered, excluding China. 2026 adjusted EPS ex-China ~$3.47 × ~139M ≈ $0.48B + ~$0.03B after-tax
+                                   # interest − ~$0.01B stock pay; FCF has run close to net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.235
+  growth_1_5: 0.05                 # [Inference] replacement demand, boilers, Leonard Valve, buybacks with China proceeds
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

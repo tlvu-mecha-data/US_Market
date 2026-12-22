@@ -544,7 +544,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-88 | ~~PPL~~ | utilities | tailwind | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $13.46 vs $32.83 (~4.5%/yr; P/B 1.62x on ~9.5% ROE). Risk: ~$3B new shares, $25B capex, PJM data-center politics | 2026-12-22 |
 | IM-89 | ~~FDX~~ | transportation | neutral | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $69.07 vs $303.07 (~-0.7%/yr; EV ~22x owner earnings incl. leases; fails 20c). Risk: flat EPS for years, adjusted vs GAAP gap, parcel competition | 2026-12-22 |
 | IM-90 | ~~CTRA~~ | energy | neutral | Duet | skipped | Skipped 2026-12-22: Coterra merged into Devon in 2026 (see industries/energy/DVN); no separate deep dive | 2026-12-22 |
-| IM-91 | AOS | building_construction | tailwind | Duet | to do | S&P 500 lane (Industrials, Materials, Energy, Utilities), Duet 2026-12-22: no deep dive yet; biggest first. Mid/small caps in these sectors belong to the second Duet lane | 2026-12-22 |
+| IM-91 | ~~AOS~~ | building_construction | tailwind | Duet | done | Deep dive done Duet 2026-12-22: Watch, buy $38.70 vs $60.45 (~8.8%/yr; EV ~17x owner earnings ex-China; 20c narrow fail ~14c). Risk: housing, flat profit, China sale timing | 2026-12-22 |
 | IM-92 | ~~AES~~ | utilities | tailwind | Duet | skipped | Skipped 2026-12-22: AES was taken private by a GIP and EQT group in 2026 and is no longer listed | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
