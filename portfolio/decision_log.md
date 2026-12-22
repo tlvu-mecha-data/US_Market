@@ -5223,3 +5223,9 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 - Price $99.12 (Webull close 2026-12-19), TTM EPS $13.08 (7.6x), book $87.39/share (1.13x). Expected ~11.9%/yr.
 - Weak 10-year record (ROE ~7.6% average, three loss/zero years) but 16-19% in 2024-25 after exiting reinsurance; normal 12%. High risk, 35% margin.
 - Main risk: the turnaround not lasting; catastrophes. Write-up: industries/insurance/AXS/.
+## 2026-12-22 — BIIB (Biogen) — Watch at $46.58 (Duet)
+- Decision: Watch, high risk. Buy price $46.58 vs $297.38 (Dec 21 close); model return about -9% a year; intrinsic ~$114 (~24x on company non-GAAP profit).
+- Why: profit fell from $5.9B (2019) to $1.3B (2025) as MS drugs lost patents; replacing them by buying companies; fails 20c.
+- Method: unlevered owner earnings ~$1.5B (non-GAAP less recurring cost of buying drugs), EV/OE 33x, growth 5%/4%, exit 15x, MOS 40%.
+- Review on: 2026 results (Feb 2027) and lupus Phase 3 data.
+- Plain-English doc: TODO (Doc limit).

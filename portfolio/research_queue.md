@@ -367,7 +367,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-28 | ~~DG~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $67.22 vs $138.99, ~4.9%/yr; intrinsic ~$129; margin recovery | 2026-12-22 |
 | 90-29 | ~~CLX~~ | food_household | headwind | Duet | done | Done 2026-12-22: Watch, buy $27.03 vs $104.45, ~1.5%/yr; intrinsic ~$64; GOJO debt | 2026-12-22 |
 | 90-30 | ~~MKC~~ | food_household | headwind | Duet | done | Done 2026-12-22: Too hard (Unilever Foods deal pending, closes mid-2027); ref buy $15.50 vs $45.56 alone | 2026-12-22 |
-| 90-31 | BIIB | pharma_biotech | neutral | Duet | in progress | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
+| 90-31 | ~~BIIB~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $46.58 vs $297.38; model ~-9%/yr; intrinsic ~$114; MS patent losses | 2026-12-22 |
 | 90-32 | ZBH | medical_devices | tailwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-33 | TSN | food_household | headwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-34 | MOH | healthcare_services | neutral | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
