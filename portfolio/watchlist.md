@@ -593,6 +593,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ADM](../industries/food_household/ADM/research.md) | food_household | headwind | $61.19 | 2026-12-21 | $67.32 | **$24.40** | 150.8% above | 4.4% | 11.9% | -23.0% | EV/OE 13.2x | 2026-12-22 |
 |  | [CLH](../industries/business_services/CLH/research.md) | business_services | neutral | $285.27 | 2026-12-18 | $183.22 | **$113.69** | 150.9% above | 2.4% | 19.0% | 20.6% | EV/OE 28.8x | 2026-12-21 |
 |  | [OMC](../industries/media_entertainment/OMC/research.md) | media_entertainment | headwind | $87.50 | 2026-12-21 | $107.85 | **$34.86** | 151.0% above | 5.0% | 33.7% | -72.0% | EV/OE 11.9x | 2026-12-21 |
+|  | [LNT](../industries/utilities/LNT/research.md) | utilities | tailwind | $69.59 | 2026-12-21 | $39.57 | **$27.70** | 151.2% above | 4.7% | — | 5.8% | P/B 2.31x | 2026-12-22 |
 |  | [KFRC](../industries/business_services/KFRC/research.md) | business_services | headwind | $51.76 | 2026-12-21 | $36.05 | **$20.59** | 151.4% above | 0.4% | 33.8% | — | EV/OE 18.8x | 2026-12-22 |
 |  | [XEL](../industries/utilities/XEL/research.md) | utilities | tailwind | $78.22 | 2026-12-21 | $44.42 | **$31.10** | 151.5% above | 4.9% | — | 6.4% | P/B 1.95x | 2026-12-22 |
 |  | [CL](../industries/food_household/CL/research.md) | food_household | headwind | $94.53 | 2026-12-21 | $53.73 | **$37.51** | 152.0% above | 1.4% | — | — | EV/OE 26.7x | 2026-12-22 |

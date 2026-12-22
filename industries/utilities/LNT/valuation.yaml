@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LNT"
+name: "Alliant Energy Corporation"
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Iowa (IPL) and Wisconsin (WPL) electric and gas utility; 3.4 GW contracted data-center demand (QTS, Google and others); capex $15.9B 2027-30 needs new debt and shares
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Alliant Energy Q3 2026 results (8-K Ex. 99.1, Oct 29 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP and ongoing EPS $1.52. 2026 ongoing EPS narrowed to $3.41-3.46; 2027 $3.63-3.73 (~+8%). Capex 2027-2030 $15.9B (+19% vs prior plan), 2026 $2.86B. 3.4 GW contracted data-center demand. 2027 dividend target $2.25 (from $2.14). Long-term growth target and equity needs not in the release (TODO). Income tax credits (wind/solar) lift GAAP net income (negative tax 2024-25)."
+
+market:
+  price: 69.59
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 259
+
+history:
+  - {year: 2019, revenue: 3648, net_income: 557, dividends: , buybacks_net: , equity_end: , d_and_a: 567, capex: }
+  - {year: 2020, revenue: 3416, net_income: 614, dividends: , buybacks_net: , equity_end: , d_and_a: 615, capex: }
+  - {year: 2021, revenue: 3669, net_income: 659, dividends: , buybacks_net: , equity_end: , d_and_a: 657, capex: }
+  - {year: 2022, revenue: 4205, net_income: 686, dividends: , buybacks_net: , equity_end: , d_and_a: 671, capex: }
+  - {year: 2023, revenue: 4027, net_income: 703, dividends: , buybacks_net: , equity_end: , d_and_a: 676, capex: }
+  - {year: 2024, revenue: 3981, net_income: 690, dividends: , buybacks_net: , equity_end: , d_and_a: 772, capex: }
+  - {year: 2025, revenue: 4362, net_income: 810, dividends: , buybacks_net: , equity_end: , d_and_a: 846, capex: }
+
+financial:
+  bvps: 30.10               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.115    # [Inference] 2026 ongoing EPS ~$3.44 / start-2026 BVPS ~$29 = ~11.9%; trimmed
+  retention: 0.38           # [Fact-based] dividend target $2.14 vs EPS ~$3.44
+  eps_normalized: 3.44      # [Fact] midpoint of 2026 ongoing guidance $3.41-3.46
+  growth_1_5: 0.075         # [Fact] 2027 guide ~+8% at midpoint vs original 2026; capex +19%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 2.0              # [Inference] ~17x year-5 EPS; trades ~2.31x book, ~20.2x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

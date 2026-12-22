@@ -6258,3 +6258,4 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
   45X tax credits that phase down after 2029 (only partly counted); 20c passes (28c).
 - Method: EV/owner earnings ~$395M; EV ~$5.6B = ~14x; growth 5%, exit 12x, MOS 30%. Webull FY2021-26 and TTM.
 - Review on: Q3 FY2027 results (Feb 2027).
+Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 ongoing EPS $3.41-3.46, 2027 $3.63-3.73, capex $15.9B 2027-30, 3.4 GW data-center contracts. Fair P/B 1.31x, intrinsic $39.57, MOS 30%. Expected ~4.7%/yr. Fails 20-cent test (~12-14c).
