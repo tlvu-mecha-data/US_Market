@@ -4159,3 +4159,6 @@ Format:
 - Decision: Too hard (unpredictable earnings). Price $96.83, TTM loss, 1.8x book.
 - Why: profit swings with crypto prices (-$2.6B in 2022 to +$2.6B in 2024); dilution +30% since 2021; new crypto rules.
 - Review when: five profitable years including a crypto downturn.
+## 2026-12-22 — DDOG — Too hard (reference $32.63)
+- Biggest risk: Stock pay eats nearly all cash flow
+- Write-up: see the company folder (Duet tech lane).
