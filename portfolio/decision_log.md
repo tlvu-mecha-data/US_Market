@@ -5857,3 +5857,7 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 - Method: unlevered owner earnings ~$610M, EV/OE 24.6x, growth 5% then 4%, exit 14x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — IOT — Watch, buy price $11.35
+- Biggest risk: Valuation; stock pay
+- Write-up: see the company folder (Duet tech lane).
