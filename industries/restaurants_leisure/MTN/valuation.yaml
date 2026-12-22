@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MTN"
+name: "Vail Resorts, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # owns ~40 ski resorts (Vail, Whistler, Park City, Breckenridge etc.) sold mainly through the Epic Pass;
+                           # weather and snow; falling skier visits and pass units [Reference]; debt $3.1B; pays out more than it earns
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 Jul) and quarters to Q1 FY2027 (31 Oct 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. FY2026 (to Jul 2026) revenue $2.84B (-4%), operating income $421M (-25%), net income $148M (-47%). Dividend $8.88/share (~$317M a year) exceeded net income in FY2024-26. Shareholders' equity now negative (-$47M). Seasonal: Aug-Oct quarters lose money."
+
+market:
+  price: 125.97            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 35.8   # FY2026 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 83
+  long_term_debt: 3041
+  lease_liabilities: 0
+  cash: 269
+  short_term_investments: 36
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 301
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2272, net_income: 301, dividends: 261, buybacks_net: 112, equity_end: 1501, d_and_a: 218, capex: 192, sbc: , interest_expense: 77, other_adjustments: 0}
+  - {year: 2020, revenue: 1964, net_income: 99, dividends: 213, buybacks_net: 66, equity_end: 1317, d_and_a: 250, capex: 172, sbc: , interest_expense: 107, other_adjustments: 27}
+  - {year: 2021, revenue: 1910, net_income: 128, dividends: 0, buybacks_net: 39, equity_end: 1595, d_and_a: 253, capex: 115, sbc: , interest_expense: 136, other_adjustments: 18}
+  - {year: 2022, revenue: 2526, net_income: 348, dividends: 226, buybacks_net: 112, equity_end: 1612, d_and_a: 252, capex: 193, sbc: , interest_expense: 145, other_adjustments: -38}
+  - {year: 2023, revenue: 2889, net_income: 266, dividends: 314, buybacks_net: 505, equity_end: 1004, d_and_a: 269, capex: 315, sbc: , interest_expense: 134, other_adjustments: 8}
+  - {year: 2024, revenue: 2885, net_income: 231, dividends: 324, buybacks_net: 156, equity_end: 710, d_and_a: 279, capex: 211, sbc: , interest_expense: 149, other_adjustments: 11}
+  - {year: 2025, revenue: 2964, net_income: 280, dividends: 328, buybacks_net: 278, equity_end: 424, d_and_a: 296, capex: 235, sbc: , interest_expense: 158, other_adjustments: -30}
+  - {year: 2026, revenue: 2838, net_income: 148, dividends: 317, buybacks_net: 49, equity_end: 241, d_and_a: 306, capex: 232, sbc: , interest_expense: 194, other_adjustments: -6}
+
+assumptions:
+  normalized_owner_earnings: 380   # UNLEVERED. Normal operating income ~$495M (FY2023-26 $421-560M) x (1 - 25% tax) = ~$371M, less ~$20M
+                                   # for minority partners (Whistler, Andermatt etc.), plus ~$30M because capex (~$230M) runs below D&A (~$300M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference] price increases offset falling visits and pass units
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # dividend ~$317M a year + buybacks
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

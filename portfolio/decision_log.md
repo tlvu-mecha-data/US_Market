@@ -4969,3 +4969,13 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Review on: Q4 2026 results (Feb 2027).
 
 Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevered (adjusted EPS ~$2.85 with Chart + after-tax interest); EV ~$62.0B = 18.2x. Growth 6%/4%, exit 13x, MOS 30%. Expected ~5.0%/yr. Record IET backlog $39.4B. Risks: Chart debt, oilfield cycle, GE-era write-offs.
+
+## 2026-12-22 — MTN (Vail Resorts) — Watch at $1.40 (Duet)
+
+- Decision: Watch. Buy price $1.40 (20%-a-year price with a 13x exit; intrinsic $45.39 less 40% is $27.23). Price $125.97 (2026-12-21);
+  intrinsic well below the price; ~-1%/yr expected.
+- Why: unique mountains, but FY2026 operating income -25% and net income -47%; debt $3.12B (doubled since FY2019); dividend above profit
+  for three years; equity negative.
+- Method: EV/owner earnings ~$380M unlevered; EV $7.7B = 20.3x; growth 2%, exit 13x, MOS 40%.
+- Review on: Q2 FY2027 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
