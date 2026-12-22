@@ -1074,8 +1074,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M122 | ~~ICHR~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M123 | ~~EVC~~ | media_entertainment | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
 | M124 | ~~CARS~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.94 vs $16.99 (~4.5%/yr) | 2026-12-22 |
-| M125 | IBEX | it_services | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); IBEX Ltd, $0.83B | 2026-12-22 |
-| M126 | GTN | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.3); GRAY MEDIA, INC, $0.81B | 2026-12-22 |
+| M125 | ~~IBEX~~ | it_services | see industry | Duet | done | Watch, buy $25.58 vs $61.78 (~-1.7%/yr) | 2026-12-22 |
+| M126 | GTN | media_entertainment | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.3); GRAY MEDIA, INC, $0.81B | 2026-12-22 |
 | M127 | ~~VREX~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M128 | MCS | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 30.8); MARCUS CORP, $0.77B | 2026-12-22 |
 | M129 | OOMA | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.8); OOMA INC, $0.71B | 2026-12-22 |

@@ -7506,3 +7506,7 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Price $64.99 (Webull close 2026-12-19), TTM EPS $7.06 (9.2x), book $122.92/share (0.53x). Expected ~14.7%/yr.
 - Modest ROE (~8%) but buybacks far below book grew book per share ~10%/yr since 2016; book-value test passes.
 - Main risk: a large municipal or infrastructure default. Write-up: industries/insurance/AGO/.
+## 2026-12-22 — IBEX (IBEX) — Watch, buy price $25.58 (Duet)
+- Price $61.78 (Webull 2026-12-22). Owner earnings ~$46M; EV ~$0.81B (~17.5x); no debt. Expected ~-1.7%/yr.
+- Main risk: AI chat agents taking over customer-service work.
+- Write-up: industries/it_services/IBEX/.
