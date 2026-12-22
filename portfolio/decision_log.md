@@ -4208,3 +4208,6 @@ Format:
 - Method: unlevered owner earnings ~$6.7B, EV/OE 20x, growth 6%/5%, exit 15x, MOS 30%.
 - Review on: FY2027 results (May 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — SNDK — Watch, buy price $34.75
+- Biggest risk: Flash prices fall from a record peak
+- Write-up: see the company folder (Duet tech lane).

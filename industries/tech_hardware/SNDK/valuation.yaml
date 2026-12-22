@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SNDK"
+name: "Sandisk Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (fiscal years end early July; spun off from Western Digital Feb 2025), quarterly Q2 FY2026-Q1 FY2027, Q1 FY2027 balance sheet; Webull prior close 2026-12-21 ($91.85; market open at time of writing)"
+notes: "TTM to Q1 FY2027 (2 Oct 2026): revenue 28,971, operating income 20,993, net income 19,422 (record NAND prices). Q1 FY2027 alone: revenue 11,031, net income 8,101. FY2023-25 were losses. Q1 FY2027: cash 5,136, long-term investments 2,289, no debt, equity 18,134; shares out 1,152m (diluted 1,232m), buybacks ~9.6B in treasury stock."
+
+market:
+  price: 91.85
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1232
+
+balance_sheet:
+  period: "Q1 FY2027 (2 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 5136
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 0
+  non_operating_assets: 2289
+
+history:
+  - {year: 2025, revenue: 7395, net_income: -1650, dividends: 0, buybacks_net: 0, equity_end: 9230, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 20413, net_income: 11525, dividends: 0, buybacks_net: , equity_end: 16840, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

@@ -418,6 +418,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MEDP](../industries/life_science_tools/MEDP/research.md) | life_science_tools | neutral | $626.19 | 2026-12-18 | $366.76 | **$238.39** | 162.7% above | -0.2% | 49.7% | — | EV/OE 38.5x | 2026-12-21 |
 |  | [EME](../industries/building_construction/EME/research.md) | building_construction | tailwind | $681.35 | 2026-12-17 | $412.60 | **$259.23** | 162.8% above | -3.4% | 30.6% | 137.8% | EV/OE 29.2x | 2026-12-18 |
 |  | [FCN](../industries/business_services/FCN/research.md) | business_services | neutral | $206.66 | 2026-12-21 | $118.84 | **$78.37** | 163.7% above | 0.7% | 14.8% | 8.2% | EV/OE 24.6x | 2026-12-21 |
+|  | [SNDK](../industries/tech_hardware/SNDK/research.md) | tech_hardware | neutral | $91.85 | 2026-12-21 | $67.63 | **$34.75** | 164.3% above | -5.9% | 124.9% | — | EV/OE 26.8x | 2026-12-22 |
 |  | [BWXT](../industries/aerospace_defense/BWXT/research.md) | aerospace_defense | tailwind | $133.09 | 2026-12-17 | $71.88 | **$50.32** | 164.5% above | 0.8% | 36.1% | 7.6% | EV/OE 34.8x | 2026-12-18 |
 |  | [LINC](../industries/business_services/LINC/research.md) | business_services | neutral | $26.61 | 2026-12-21 | $21.65 | **$10.04** | 165.0% above | -0.8% | 15.7% | -24.2% | EV/OE 21.8x | 2026-12-22 |
 |  | [CRM](../industries/software/CRM/research.md) | software | tailwind | $159.24 | 2026-12-17 | $131.79 | **$59.95** | 165.6% above | 3.3% | 6.7% | — | EV/OE 20.3x | 2026-12-18 |

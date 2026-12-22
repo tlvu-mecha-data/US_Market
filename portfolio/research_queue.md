@@ -548,9 +548,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T26 | ~~TTWO~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Too hard (losses FY2023-26 after Zynga; next years hinge on GTA VI). Reference buy price $81.30 (if owner earnings reach ~$1.5B) vs close $209.97. Claude Doc pending. `industries/media_entertainment/TTWO/` | 2026-12-22 |
 | T27 | ~~GLW~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $22.49 (intrinsic $41.82; close $110.73, ~52x OE ~$2.0B, ~-11%/yr). Specialty glass and optical fibre (AI data centres); ROE under 10% 2018-24; capex-heavy; pays out more than it earns so 20c n/a; medium risk, 30% MOS. Claude Doc pending. `industries/tech_hardware/GLW/` | 2026-12-22 |
 | T28 | ~~DDOG~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (owner earnings after stock pay near zero). Reference buy price $32.63 vs close $204.14. Cloud monitoring, revenue +~25%, net cash ~$4.2B. Claude Doc pending. `industries/software/DDOG/` | 2026-12-22 |
-| T29 | SNDK | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; Sandisk Corp | 2026-12-22 |
+| T29 | ~~SNDK~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $34.75 (intrinsic $67.63; close $91.85, ~27x mid-cycle OE ~$4B, ~-6%/yr). NAND flash at a record peak (TTM net income $19.4B, P/E ~6x) after three loss years; no debt; high risk, 40% MOS. Claude Doc pending. `industries/tech_hardware/SNDK/` | 2026-12-22 |
 | T30 | CRWV | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; CoreWeave, Inc. | 2026-12-22 |
-| T31 | DELL | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; Dell Technologies Inc. | 2026-12-22 |
+| T31 | DELL | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; Dell Technologies Inc. | 2026-12-22 |
 | T32 | HPE | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; Hewlett Packard Enterprise Co | 2026-12-22 |
 | T33 | NET | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Cloudflare, Inc. | 2026-12-22 |
 | T34 | COHR | tech_hardware | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; COHERENT CORP. | 2026-12-22 |
