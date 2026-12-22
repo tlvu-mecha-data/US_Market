@@ -10461,3 +10461,9 @@ Checked against the Q3 2026 results release: $303M of leases (mostly offices and
 
 ## 2026-12-22 — TNC — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
 Checked against the Q3 2026 filing: $36M of leases added, 17.2M shares. Buy price $38.76 → $36.89.
+## 2026-12-22 — INFY, WIT, NICE — buy price corrected (Duet tech lane, stock pay check)
+- Owner earnings started from net income, which already counts stock pay as a cost, and then took stock pay off again. Second subtraction removed.
+- INFY: owner earnings $3.0B → $3.1B; buy price $7.80 → $8.03 (price $12.06). Still Watch.
+- WIT: owner earnings $1.4B → $1.55B; buy price $1.42 → $1.55 (price $2.12). Still Watch.
+- NICE: owner earnings $380M → $480M; buy price $62.44 → $78.20 (price $89.55); expected return 16.2% a year at today's price. Still Watch, ~15% above buy.
+- Checked the other 116 write-ups in this lane: they start from operating cash or free cash flow (stock pay subtracted once, correctly) or from GAAP profit with no second subtraction; left unchanged.

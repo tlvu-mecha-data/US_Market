@@ -36,7 +36,7 @@ history:
   - {year: 2025, revenue: 2945, net_income: 612, dividends: 0, buybacks_net: 488, equity_end: , d_and_a: 199, capex: 94, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 380
+  normalized_owner_earnings: 480
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -1,9 +1,9 @@
 # Infosys (INFY) — research
 
-Updated: 2026-12-22 · Industry: IT services (neutral) · Outcome: **Watch, buy price $7.80** (ADR price $12.13, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: IT services (neutral) · Outcome: **Watch, buy price $8.03** (ADR price $12.13, Webull close 2026-12-21)
 
 ## 1. The answer
-Infosys is India's second-largest IT services firm. It earns 16-19% net margins and 27-32% on equity, has no borrowings, and pays out nearly everything as dividends and buybacks. The worry is AI: coding assistants and agents could shrink the billable hours that drive its revenue, and the ADR fell from about $19 to $12 this year. At about 15.2x owner earnings, the expected return is about 7.3% a year. Buy price $7.80.
+Infosys is India's second-largest IT services firm. It earns 16-19% net margins and 27-32% on equity, has no borrowings, and pays out nearly everything as dividends and buybacks. The worry is AI: coding assistants and agents could shrink the billable hours that drive its revenue, and the ADR fell from about $19 to $12 this year. At about 14.7x owner earnings, the expected return is about 8.1% a year. Buy price $8.03.
 
 ## 2. Business
 - [Reference] IT consulting, application development and maintenance, outsourcing for large global clients, mostly US and Europe (20-F).
@@ -20,7 +20,7 @@ Infosys is India's second-largest IT services firm. It earns 16-19% net margins 
 Revenue = net income / net margin (approximate). Source: Webull (SEC data site blocked). TODO: check against the 20-F; stock pay not split out (TODO).
 
 ## 4. Owner earnings
-- [Inference] Net income ~$3.2B plus depreciation above capex, less stock pay and working capital growth: I use $3.0B. Growth 4% for 5 years, then 3%; exit 13x (AI uncertainty).
+- [Inference] Net income ~$3.2B plus depreciation above capex (~$3.4B), less working capital growth (receivables): I use $3.1B. Stock pay is already a cost in net income, so it is not taken off again (corrected 2026-12-22; the first version also subtracted stock pay and used $3.0B). Growth 4% for 5 years, then 3%; exit 13x (AI uncertainty).
 
 ## 5. Retained earnings test
 - [Inference] Infosys keeps little: most profit goes back to owners. Tool result: passes, about 47 cents of extra yearly profit per $1 kept (FY2022-FY2026, in rupee terms).
@@ -32,7 +32,7 @@ Revenue = net income / net margin (approximate). Source: Webull (SEC data site b
 - AI cutting demand for labor-based IT work; US visa and tax rules; client spending cuts; rupee moves (ADR in USD).
 
 ## 8. Valuation
-See `valuation.md`: intrinsic $12.25, buy price $7.80, expected return 7.3%, EV/OE 15.2x. Medium risk, 30% margin of safety.
+See `valuation.md`: intrinsic $12.63, buy price $8.03, expected return 8.1%, EV/OE 14.7x. Medium risk, 30% margin of safety.
 
 ## 9. Verdict
 Watch. A clean, cash-rich business at a modest price; the open question is whether AI shrinks the industry.
