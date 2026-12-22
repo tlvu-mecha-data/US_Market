@@ -4529,3 +4529,6 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
   70% returned via buybacks, exit 11x, MOS 30% → intrinsic $146.06, buy price $71.24, ~6%/yr expected.
 - Largest flooring maker, low debt, ~0.95x book, but ROE ~5–7%, revenue flat since 2018, $1.9B of write-downs in 2022–23; 20c fails.
 - Review on: Q4 2026 results (Feb 2027). Research: `industries/building_construction/MHK/`.
+## 2026-12-22 — TYL — Watch, buy price $168.23
+- Biggest risk: Price; government budgets
+- Write-up: see the company folder (Duet tech lane).

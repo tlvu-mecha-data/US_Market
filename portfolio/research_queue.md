@@ -560,8 +560,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T38 | ~~TTD~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $8.51 (intrinsic $14.18; close $15.29, ~19x OE ~$0.32B after stock pay, ~6%/yr). Largest independent ad-buying platform; shares down from $40.90 high as growth slows and Amazon competes; no debt, $1.65B cash; high risk, 40% MOS. Claude Doc pending. `industries/internet_platforms/TTD/` | 2026-12-22 |
 | T39 | CRDO | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
 | T40 | HUBS | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; HUBSPOT INC | 2026-12-22 |
-| T41 | TYL | software | see industry | Duet | in progress | S&P 500; no deep dive yet; TYLER TECHNOLOGIES INC | 2026-12-22 |
-| T42 | GDDY | software | see industry | Duet | open | S&P 500; no deep dive yet; GoDaddy Inc. | 2026-12-22 |
+| T41 | ~~TYL~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $168.23 (intrinsic $243.25; close $404.27, ~38x OE ~$0.48B, ~0.4%/yr). US state/local government software, very sticky, revenue +~10%; ROE 6-12%; 20c mixed (7c since 2018, 28c 2023-25); low risk, 25% MOS. Claude Doc pending. `industries/software/TYL/` | 2026-12-22 |
+| T42 | GDDY | software | see industry | Duet | in progress | S&P 500; no deep dive yet; GoDaddy Inc. | 2026-12-22 |
 | T43 | LYV | media_entertainment | see industry | Duet | open | S&P 500; no deep dive yet; Live Nation Entertainment, Inc. | 2026-12-22 |
 | T44 | JBL | tech_hardware | see industry | Duet | open | S&P 500; no deep dive yet; JABIL INC | 2026-12-22 |
 | T45 | ON | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; ON SEMICONDUCTOR CORP | 2026-12-22 |
