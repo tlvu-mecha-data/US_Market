@@ -31,3 +31,8 @@ Financial model: book $51.34 (USD), sustainable ROE 11%, normal EPS $5.65, growt
 
 ## 6. Decision
 Watch at $42.76. Canadian bank whose foreign arms have held returns near 10% for years.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference] Webull Q4 FY2026 balance sheet: C$9.9B of preferred and other equity left out, common book C$63.53; Q4 diluted EPS C$2.15. Sustainable ROE 11.5% on common book.
+- Correction: Webull's book per share included preferred shares; the model now uses common book only.
+  **Buy price changed from $42.76 to $40.02.** Still far above today's price; no change to the verdict.

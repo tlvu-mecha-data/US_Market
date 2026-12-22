@@ -31,3 +31,8 @@ Financial model: book $53.78 (USD), sustainable ROE 13.5%, normal EPS $7.26, gro
 
 ## 6. Decision
 Watch at $60.07. Returns now the best since 2021, but at 1.9x book the price already counts on it.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference] CIBC Q4 2026 release: book value per share C$65.11, C$9.0B of preferred and other equity left out, diluted EPS C$10.63, ROE 16.6%. Sustainable ROE raised from 13.5% to 15%.
+- Correction: Webull's book per share included preferred shares; the model now uses common book only.
+  **Buy price changed from $60.07 to $54.83.** Still far above today's price; no change to the verdict.

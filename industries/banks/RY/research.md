@@ -31,3 +31,8 @@ Canadian housing and household debt, trade tariffs, capital markets cycle.
 
 ## 6. Decision
 **Watch, buy price $101.30.** Best Canadian bank; priced at a premium.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference] RBC Q4 2026 release: common book C$97.23 a share (C$12.2B of preferred and other equity left out), fiscal 2026 diluted EPS C$16.18, ROE 17.4%. Sustainable ROE raised from 15% to 16% on the smaller common book.
+- Correction: Webull's book per share included preferred shares; the model now uses common book only.
+  **Buy price changed from $101.30 to $95.82.** Still far above today's price; no change to the verdict.

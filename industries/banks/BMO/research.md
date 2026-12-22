@@ -31,3 +31,8 @@ Financial model: book $89.60 (USD), sustainable ROE 11.5%, normal EPS $9.40, gro
 
 ## 6. Decision
 Watch at $77.69. Solid Canadian bank, but its big US purchase keeps returns near 10-11%.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference] BMO Q4 2026 release: book value per share C$112.04, diluted EPS C$12.70 (C$14.85 adjusted), ROE 11.3% (13.3% adjusted). Sustainable ROE 12% on common book.
+- Correction: Webull's book per share included preferred shares; the model now uses common book only.
+  **Buy price changed from $77.69 to $76.24.** Still far above today's price; no change to the verdict.

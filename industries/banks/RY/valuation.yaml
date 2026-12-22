@@ -1,5 +1,3 @@
-# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
-# Duet large non-S&P 500 lane, 2026-12-22.
 ticker: RY
 name: Royal Bank of Canada
 industry: banks
@@ -10,8 +8,10 @@ risk: low
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual indicators FY2021-FY2026 (CAD) and Dec 22 snapshot (USD)
-notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in CAD per share (fiscal years end Oct 31); valuation in USD (Webull snapshot book $75.92, TTM EPS $11.58 USD). ROE 13.1-17.3% FY2021-26.
-  Bought HSBC Canada (2024). 2020 book set equal to 2021 (no data).
+notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in CAD per share (fiscal years end Oct 31); valuation in USD (Webull snapshot book $75.92, TTM EPS $11.58 USD). ROE 13.1-17.3% FY2021-26.
+  Bought HSBC Canada (2024). 2020 book set equal to 2021 (no data). Filing check 2026-12-22 (Duet): RBC Q4 2026 release (rbc.com): fiscal 2026 diluted EPS C$16.18 (adjusted C$16.40), ROE 17.4%; total shareholders''
+  equity C$146,012M includes C$12,201M of preferred shares and other equity instruments; common equity C$133,811M on 1,376.2M shares = C$97.23 per share [calculated]. Webull''s book ($75.92) included preferred;
+  common book converted at Webull''s rate = ~$69.57. Sustainable ROE on common book 16%.'
 market:
   price: 180.08
   price_date: '2026-12-22'
@@ -49,8 +49,8 @@ history:
   buybacks_net: 0
   equity_end: 106.1
 financial:
-  bvps: 75.92
-  sustainable_roe: 0.15
+  bvps: 69.57
+  sustainable_roe: 0.16
   retention: 0.45
   eps_normalized: 11.4
   growth_1_5: 0.05

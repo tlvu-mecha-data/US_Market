@@ -27,24 +27,24 @@ Retained earnings test 2021–2026: retained 58, net income grew 5 → **8.9% pe
 | Item | Value |
 |---|---|
 | Price | $180.08 |
-| Book value per share | $75.92 → P/B 2.37x |
-| Sustainable ROE / retention | 15.0% / 45% → book value growth 6.8% |
+| Book value per share | $69.57 → P/B 2.59x |
+| Sustainable ROE / retention | 16.0% / 45% → book value growth 7.2% |
 | Discount rate / terminal growth | 10.0% / 3.0% |
 | Normalised EPS / growth yrs 1–5 / yrs 6–10 | $11.40 / 5.0% / 4.0% (payout each year = 1 − growth ÷ ROE) |
-| Fair P/B (two-stage earnings model) | 1.86x |
-| Cross-check: one-stage P/B = (ROE − g) / (r − g) | 1.71x → $130.15 |
-| Intrinsic value per share | $141.54 |
-| After 25% margin of safety | $106.16 |
-| Highest price for 20% a year (hold 5 years, exit P/B 1.90x) | $101.30 |
-| **Buy price** | **$101.30** (price is 77.8% above the buy price) |
-| Expected return at today's price | 5.9% |
+| Fair P/B (two-stage earnings model) | 2.08x |
+| Cross-check: one-stage P/B = (ROE − g) / (r − g) | 1.86x → $129.20 |
+| Intrinsic value per share | $144.47 |
+| After 25% margin of safety | $108.35 |
+| Highest price for 20% a year (hold 5 years, exit P/B 1.90x) | $95.82 |
+| **Buy price** | **$95.82** (price is 87.9% above the buy price) |
+| Expected return at today's price | 4.6% |
 
 ## Sensitivity: highest price for 20% a year
 
 | ROE \ exit P/B | 1.5x | 1.7x | 1.9x | 2.1x | 2.3x |
 |---|---|---|---|---|---|
-| 11% | $73.17 | $80.94 | $88.71 | $96.48 | $104.25 |
-| 13% | $78.69 | $86.80 | $94.91 | $103.01 | $111.12 |
-| 15% | $84.38 | $92.84 | $101.30 | $109.76 | $118.21 |
-| 17% | $90.25 | $99.07 | $107.89 | $116.71 | $125.53 |
-| 19% | $96.30 | $105.49 | $114.69 | $123.89 | $133.08 |
+| 12% | $69.56 | $76.83 | $84.11 | $91.38 | $98.66 |
+| 14% | $74.69 | $82.28 | $89.87 | $97.46 | $105.05 |
+| 16% | $79.99 | $87.91 | $95.82 | $103.74 | $111.65 |
+| 18% | $85.45 | $93.70 | $101.96 | $110.21 | $118.47 |
+| 20% | $91.08 | $99.68 | $108.29 | $116.89 | $125.49 |
