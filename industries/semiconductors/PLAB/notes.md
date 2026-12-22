@@ -1,2 +1,3 @@
 # PLAB reading log
 - 2026-12-22: Webull income and cash flow FY2022-26 + 4 quarters, Q4 FY26 balance sheet, snapshot ($18.91, range $18.73-$56.00). Webull news: Q4 beat but weak Q1 FY27 guide, stock -40% on 2026-12-09. Buy $15.53, ~11%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2026 annual results (Dec 2026; same figures as the 10-K): revenue $871.4M, operating profit $188.0M, depreciation $82.0M, capex $257.6M (mostly growth), operating cash flow $302.2M; cash $512.1M and short-term investments $127.8M, debt $3.9M; diluted shares 58.6M, no buybacks in FY2026. Partners took $55.4M of $178.1M net income (31%), close to the 28% assumed. Q1 FY2027 guidance (14-18% operating margin) supports the lower $170M mid-cycle base. Buy price $15.53 held.
