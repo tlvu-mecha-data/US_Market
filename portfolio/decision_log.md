@@ -9389,3 +9389,5 @@ Nabors Industries (international and US land drilling rigs, drilling tech; bough
 
 ## 2026-12-22 — JBLU — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 JetBlue Airways. Too hard: net loss every year since 2020 (EPS -$1.66 last fiscal year, TTM -$2.68, Webull snapshot), heavy debt after pandemic borrowing, failed Spirit merger (2024). Price $3.41 (Dec 21 close), ~$1.3B.
+## 2026-12-22 — WEST — Too hard (Duet, loss-making staples pass)
+WEST (Westrock Coffee Company). Too hard: Losses every year since listing; 06M debt plus 73M preferred; interest more than its best operating profit. Not valued. Source: Webull. Details: industries/beverages/WEST/.
