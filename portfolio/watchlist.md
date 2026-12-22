@@ -1116,6 +1116,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VRSN](../industries/software/VRSN/research.md) | software | neutral | $332.69 | 2026-12-21 | $137.71 | **$102.10** | 225.8% above | -5.3% | — | — | EV/OE 36.4x | 2026-12-22 |
 |  | [PLXS](../industries/tech_hardware/PLXS/research.md) | tech_hardware | neutral | $192.22 | 2026-12-22 | $128.89 | **$58.95** | 226.1% above | -5.7% | 12.2% | 18.4% | EV/OE 27.4x | 2026-12-22 |
 |  | [BTI](../industries/food_household/BTI/research.md) | food_household | headwind | $56.87 | 2026-12-21 | $30.79 | **$17.40** | 226.8% above | 0.5% | — | — | EV/OE 14.7x | 2026-12-22 |
+|  | [SHLS](../industries/electrical_equipment/SHLS/research.md) | electrical_equipment | tailwind | $7.05 | 2026-12-19 | $3.91 | **$2.16** | 227.1% above | -2.6% | 6.2% | -56.3% | EV/OE 28.8x | 2026-12-22 |
 |  | [POWL](../industries/electrical_equipment/POWL/research.md) | electrical_equipment | tailwind | $165.72 | 2026-12-17 | $84.36 | **$50.62** | 227.4% above | -9.5% | 27.6% | 65.4% | EV/OE 37.4x | 2026-12-18 |
 |  | [SXT](../industries/materials/SXT/research.md) | materials | tailwind | $125.11 | 2026-12-19 | $58.77 | **$38.20** | 227.5% above | -2.2% | 13.0% | 12.3% | EV/OE 32.6x | 2026-12-22 |
 |  | [CACI](../industries/it_services/CACI/research.md) | it_services | neutral | $696.85 | 2026-12-17 | $492.05 | **$212.31** | 228.2% above | 1.9% | 13.5% | 7.8% | EV/OE 24.0x | 2026-12-18 |
