@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "KLIC"
+name: "Kulicke and Soffa Industries, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # machines that connect and package chips (wire bonders, advanced packaging); orders swing hard with
+                           # the chip cycle (operating profit $470M in FY2022, a loss in FY2024); much of the business in Asia
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (years end ~Oct 1), quarters FY2026 and Q4 FY2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Strong FY2026 recovery: quarterly revenue $200M -> $410M. Owner earnings set at mid-cycle (~$180M operating profit), between the FY2022 peak and the FY2024-25 trough. No debt; $517M cash and investments. Pays $0.82 a year and buys back stock (61M diluted shares in FY2022 -> 53M)."
+
+market:
+  price: 56.12             # Webull 2026-12-22 (52-week range $45.02-$135.00)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 54.2   # diluted average Q4 FY2026
+
+balance_sheet:
+  period: "Q4 FY2026 (3 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 276.0
+  short_term_investments: 241.0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 23.3
+
+history:
+  - {year: 2022, revenue: 1503.6, net_income: 433.5, dividends: 42, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 742.5, net_income: 57.1, dividends: 44, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 706.2, net_income: -69.0, dividends: 44, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 654.1, net_income: 0.2, dividends: 44, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1182.9, net_income: 182.6, dividends: 44, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 145 # UNLEVERED. Mid-cycle GAAP operating profit ~$180M (~15% on ~$1.0B revenue) x (1 - 20% tax) = ~$144M;
+                                 # capex ~ depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.05               # [Inference] advanced packaging for AI chips is growing; wire bonding is mature
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # dividend plus buybacks
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

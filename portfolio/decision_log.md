@@ -7174,3 +7174,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — PCOR — Too hard (ref buy $22.85 vs $74.56)
 - Biggest risk: construction cycle, dilution
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — KLIC (Kulicke and Soffa) — Watch, buy price $29.51 (Duet)
+- Price $56.12 (Webull 2026-12-22). Mid-cycle owner earnings ~$145M; EV ~$2.6B (~18x); no debt. Expected ~2%/yr.
+- Main risk: the next chip downturn cutting orders as sharply as in FY2023-25.
+- Write-up: industries/semiconductors/KLIC/.
