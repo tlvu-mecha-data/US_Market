@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "IT"
+name: "Gartner, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $14.03; Webull close 2026-12-21"
+notes: "EPS 2018-25 $1.33, 2.56, 2.96, 9.21, 9.96, 11.08, 16.00 (tax benefit), 9.65; TTM $14.03. 2025: operating cash 1,290, capex 115, buybacks 1,959. Q3 2026: debt 2,981, cash 1,633, equity -35, 63.6m shares. Stock 52-week range $124-256."
+
+market:
+  price: 170.57
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 63.6
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2981
+  lease_liabilities: 0
+  cash: 1633
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 4734, net_income: 794, dividends: 0, buybacks_net: 1637, equity_end: 378, d_and_a: 212, capex: 60, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5476, net_income: 808, dividends: 0, buybacks_net: 1022, equity_end: 227, d_and_a: 192, capex: 108, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 5907, net_income: 882, dividends: 0, buybacks_net: 581, equity_end: 678, d_and_a: 191, capex: 103, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6268, net_income: 1254, dividends: 0, buybacks_net: 707, equity_end: 1353, d_and_a: 202, capex: 102, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6499, net_income: 729, dividends: 0, buybacks_net: 1959, equity_end: 316, d_and_a: 200, capex: 115, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

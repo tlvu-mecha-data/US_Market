@@ -578,8 +578,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T56 | ~~AKAM~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $14.50 (intrinsic $36.52; close $119.34, ~38x OE ~$550M, ~-10%/yr). Content delivery, web security and edge cloud; EPS $3.93 (2021) to $2.58 TTM; capex ~$850M a year; 20c n/a/not passed; medium risk, 30% MOS. Claude Doc pending. `industries/software/AKAM/` | 2026-12-22 |
 | T57 | ~~SWKS~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $25.44 at ~$1.2B rough combined owner earnings; close $79.30). Phone radio chips; Qorvo merger closed (no combined record yet); stand-alone EPS $7.81 (FY22) to $1.14 (FY26). `industries/semiconductors/SWKS/` | 2026-12-22 |
 | T58 | ~~MTCH~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $13.77 (intrinsic $31.86; close $43.97, ~17x OE ~$750M after stock pay, ~0.8%/yr). Tinder and Hinge; revenue flat ~$3.5B since 2023; pays out all cash; $3.55B debt; 20c n/a; medium risk, 30% MOS. Claude Doc pending. `industries/internet_platforms/MTCH/` | 2026-12-22 |
-| T59 | IT | it_services | see industry | Duet | in progress | S&P 500; no deep dive yet; Gartner, Inc. | 2026-12-22 |
-| T60 | FSLR | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; First Solar, Inc. | 2026-12-22 |
+| T59 | ~~IT~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy price $102.63 (intrinsic $184.65; close $170.57, ~13x OE ~$950M, ~8.8%/yr). Research subscriptions; stock down from $500+ on AI fears and slower sales; TTM EPS $14.03; returns all cash via buybacks; 20c n/a; high risk, 35% MOS. Claude Doc pending. `industries/it_services/IT/` | 2026-12-22 |
+| T60 | FSLR | semiconductors | see industry | Duet | in progress | S&P 500; no deep dive yet; First Solar, Inc. | 2026-12-22 |
 | T61 | ENPH | semiconductors | see industry | Duet | open | S&P 500 membership to check; no deep dive yet; Enphase Energy, Inc. | 2026-12-22 |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)

@@ -5234,3 +5234,6 @@ Watch, buy price $24.59 vs $82.21 (Dec 21 close). Mid-cycle owner earnings ~$4.3
 - Price $46.54 (Webull 2026-12-22). Owner earnings ~$250M unlevered [Inference]; EV ~$3.7B = ~14.9x. Growth 2%/2%, exit 12x, MOS 30%: intrinsic $36, ~4%/yr expected.
 - Main risk: low growth plus ~$1.36B debt; repeated one-off charges; open access and AI changing journal economics.
 - Write-up: `industries/media_entertainment/WLY/`.
+## 2026-12-22 — IT — Watch, buy price $102.63
+- Biggest risk: AI replacing paid research; slower contract sales
+- Write-up: see the company folder (Duet tech lane).
