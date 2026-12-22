@@ -5503,3 +5503,4 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — NHC (National HealthCare) — Watch at $50.01 (Duet mid/small lane)
 - Price $185.00 (close 2026-12-21); about −5%/yr. Owns its nursing homes, operating income up to $155m TTM, debt $502m since White Oak. EV ~27x owner earnings ~$116m.
+Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0B unlevered; EV ~$53.3B incl. ~$5B leases = 17.8x. Growth 4%/3%, exit 9x, MOS 35%. Intrinsic $74.71 but debt takes most of the value at a 9x exit. Expected ~-3%/yr. 20-cent test fails.
