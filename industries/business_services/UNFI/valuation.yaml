@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "UNFI"
+name: "United Natural Foods, Inc."
+industry: "business_services"
+type: operating
+status: too_hard
+too_hard_reason: "Operating margin under 1% on $31B of sales, losses in FY2024-25, $1.56B of debt plus large leases, and one customer (Whole Foods) taking a big share; the tool gives a negative 20%-a-year price"
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (July/Aug year end), Q1 FY2027 balance sheet (Oct 2026) (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Wholesale grocery distributor to natural food stores, independent grocers and Whole Foods (largest customer), plus a few retail stores. Revenue ~$31B with operating margin under 1%. Operating income before charges: $357m (FY2022), $158m, $153m, $178m, $310m (FY2026); average ~$230m. Owner earnings ~$173m unlevered = ~$230m after 25% tax [Inference]. Debt $1.56B, cash $42m; leases are large and not counted here."
+
+market:
+  price: 55.77             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 62.8   # FY2026 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 5
+  long_term_debt: 1546
+  lease_liabilities: 10
+  cash: 42
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 26950, net_income: 149, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 174, other_adjustments: 0}
+  - {year: 2022, revenue: 28928, net_income: 248, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 148, other_adjustments: 0}
+  - {year: 2023, revenue: 30272, net_income: 24, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 141, other_adjustments: 0}
+  - {year: 2024, revenue: 30980, net_income: -112, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 152, other_adjustments: 0}
+  - {year: 2025, revenue: 31784, net_income: -118, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 142, other_adjustments: 0}
+  - {year: 2026, revenue: 31152, net_income: 84, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 124, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 173
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

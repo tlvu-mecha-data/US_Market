@@ -6085,3 +6085,5 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 ## 2026-12-22 — NTES — Watch, buy price $94.90 (close to buy)
 - Biggest risk: China game rules; VIE structure; US-China tension
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — UNFI (United Natural Foods) — Too hard (Duet)
+- Price $55.77 (close 2026-12-21). Margin under 1% on $31B, losses FY2024-25, debt $1.56B plus leases; tool gives a negative 20%-a-year price.
