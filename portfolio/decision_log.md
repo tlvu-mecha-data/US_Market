@@ -4043,3 +4043,7 @@ Format:
 - Method: unlevered OE ~$3.8B; EV $76.2B; growth 8%/6%, exit 16x, MOS 30%. Webull + Q4 FY2026 8-K.
 - Review on: Q1 FY2027 results (early Feb 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+
+## 2026-12-22 — WDAY — Watch, buy price $79.52
+- Biggest risk: AI may cut headcount-based pricing; stock pay
+- Write-up: see the company folder (Duet tech lane).
