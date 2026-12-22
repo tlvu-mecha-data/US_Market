@@ -7029,3 +7029,7 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 ongoing EPS $1.92-1.96, growth raised to 7-9% through 2030, capex $25B 2027-30, 11.4 GW signed data-center load in PA. Fair P/B 0.95x, intrinsic $19.22, MOS 30%. Expected ~4.5%/yr. 20-cent test not comparable (UK sale 2021).
 ## 2026-12-22 — GEO — Too hard (unpredictable): detention demand set by federal policy; ~21x estimated owner earnings at today's peak
 - No deep dive (Duet mid/small cap lane).
+
+## 2026-12-22 — RPD — Too hard (Duet)
+- Price $20.40 (Webull 2026-12-22). GAAP EPS $0.20 TTM, P/E ~100.
+- Revisit: Two years of GAAP operating margin above ~10%.
