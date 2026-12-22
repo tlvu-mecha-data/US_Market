@@ -10593,3 +10593,6 @@ These write-ups were already built from the latest company results filings, and 
 ## 2026-12-22 — $1-8B gap names: 6 Watch, 3 too hard (Duet)
 - ALH Watch $7.09 ($27.10), MDA Watch $6.70 ($33.59), ECG Watch $53.22 ($92.64, ~7.4%), DCO Watch $42.27 ($153.85), TTAM Watch $4.75 ($9.83, ~6.7%), MBC Watch $2.45 ($5.43, ~11%, high risk).
 - Too hard: ELPC (data out of date), NSP (profit collapsed), GOLD (bullion dealer).
+## 2026-12-22 — AMTM — note (Duet, industrials/materials/energy/utilities quality check)
+Our filing check found the FY2026 figures matched (buy $12.31). The mid/small lane's stock pay fix, merged at the same time, raised owner earnings 780 → 820 and the buy price to $13.63; that later figure stands.
+
