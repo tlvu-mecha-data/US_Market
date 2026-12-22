@@ -3500,3 +3500,10 @@ Format:
 ## 2026-12-22 — UPS (United Parcel Service) — Watch at $41.90 (Duet)
 - Price $112.34 (Webull close 2026-12-21). FY2026 outlook: adjusted EPS ~$7.28, adjusted FCF ~$6.1B, dividends ~$5.4B (Q3 8-K). EPS down from $13.20 (2022); fails 20c; debt $26.1B plus pension.
 - Owner earnings ~$6.5B unlevered; EV ~$124B = 19.1x; growth 4%/3%, exit 14x, MOS 30%: intrinsic $75.90, buy price $41.90, ~3.3%/yr. Research: `industries/transportation/UPS/`.
+## 2026-12-22 — BAH (Booz Allen Hamilton) — Watch at $31.21 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $31.21 (20%-a-year price; intrinsic $63.30). Price $107.32 (2026-12-19); ~1%/yr expected.
+- Why: US government consulting; strong cash flow returned to holders, but civil cuts (FY2026 revenue -6%, TTM EPS $6.45 vs $7.25),
+  debt $4.4B; 20c test n/a (pays out more than it earns).
+- Method: EV/owner earnings ~$800M; EV $17.1B = 21.3x; growth 3%, exit 15x, MOS 30%. Webull FY2021-26 + Q2 FY2027.
+- Review on: Q3 FY2027 results (late Jan 2027).
