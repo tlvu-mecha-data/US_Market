@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "DOCS"
+name: "Doximity, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual FY2022-FY2026 (March year end) income, quarters to Sept 2026, Sept 2026 balance sheet, cash flow FY2025-26; Webull snapshot (pre_close = close 2026-12-21). TODO: need 10-Q check of stock pay and client renewals."
+notes: "Deep dive 2026-12-22 (Duet lane). Online network for US doctors, paid by drug makers and hospitals for marketing and hiring. Owner earnings ~$140m = operating income ~$174m over the last four quarters (stock pay already a cost in it) after 23% tax, D&A ~ capex [Inference]. Interest earned on $713m cash (~$30m) is left out because the cash is counted separately. Founder Jeff Tangney controls the vote through Class B shares [Reference]."
+
+market:
+  price: 30.24
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 187.8
+
+balance_sheet:
+  period: "30 Sep 2026"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 713
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 344, net_income: 155, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 419, net_income: 113, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 475, net_income: 148, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 570, net_income: 223, dividends: 0, buybacks_net: 97, equity_end: , d_and_a: 11, capex: 7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 645, net_income: 196, dividends: 0, buybacks_net: 418, equity_end: , d_and_a: 14, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 140
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.10
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.20
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

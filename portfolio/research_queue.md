@@ -2036,8 +2036,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-note2 | — | — | — | Duet | note | Added 2026-12-22 16:58 UTC: foreign US-listed health care and staples ~$2-15B (Webull snapshot). Skipped as losses on Webull TTM: BLCO, BHC; HCM barely profitable (TTM EPS $0.10). Under $2B: NOMD, CCU, DOLE, AGRO. Over $15B and not in range: GMAB, ARGX, ASND, BNTX (loss). Also checked 17:05 UTC: ALVO, IMCR (losses), ODD (<$1B). List finished. | 2026-12-22 |
 | HCS-130 | ~~BIO~~ | life_science_tools | neutral | Duet | done | Watch: buy $236.53 vs $358.75 | 2026-12-22 |
 | HCS-131 | ~~LFST~~ | healthcare_services | neutral | Duet | done | Watch: buy $3.09 vs $15.16 | 2026-12-22 |
-| HCS-132 | DOCS | healthcare_services | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: Doximity (~$5.4B) | 2026-12-22 |
-| HCS-133 | ASTH | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Astrana Health (~$1.6B) | 2026-12-22 |
+| HCS-132 | ~~DOCS~~ | healthcare_services | neutral | Duet | done | Watch: buy $13.66 vs $30.24 | 2026-12-22 |
+| HCS-133 | ASTH | healthcare_services | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: Astrana Health (~$1.6B) | 2026-12-22 |
 | HCS-134 | ALHC | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Alignment Healthcare (~$1.45B) | 2026-12-22 |
 | HCS-135 | MLAB | life_science_tools | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Mesa Laboratories (~$0.86B) | 2026-12-22 |
 | HCS-136 | RIGL | pharma_biotech | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Rigel Pharmaceuticals (~$0.71B) | 2026-12-22 |

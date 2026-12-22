@@ -680,6 +680,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BELFA](../industries/tech_hardware/BELFA/research.md) | tech_hardware | neutral | $196.60 | 2026-12-22 | $146.20 | **$89.31** | 120.1% above | -1.4% | — | 20.4% | EV/OE 27.0x | 2026-12-22 |
 |  | [NMR](../industries/asset_managers_brokers/NMR/research.md) | asset_managers_brokers | neutral | $8.69 | 2026-12-22 | $6.07 | **$3.95** | 120.1% above | 2.7% | 6.6% | 24.5% | P/B 1.05x | 2026-12-22 |
 |  | [RES](../industries/energy/RES/research.md) | energy | neutral | $5.27 | 2026-12-21 | $4.04 | **$2.38** | 121.2% above | -2.4% | — | — | EV/OE 13.4x | 2026-12-22 |
+|  | [DOCS](../industries/healthcare_services/DOCS/research.md) | healthcare_services | tailwind | $30.24 | 2026-12-21 | $20.24 | **$13.66** | 121.4% above | -2.1% | — | 7.6% | EV/OE 35.8x | 2026-12-22 |
 |  | [EW](../industries/medical_devices/EW/research.md) | medical_devices | tailwind | $105.85 | 2026-12-21 | $68.28 | **$47.80** | 121.5% above | 3.7% | 30.9% | 4.7% | EV/OE 37.2x | 2026-12-22 |
 |  | [BWA](../industries/autos/BWA/research.md) | autos | headwind | $49.49 | 2026-12-21 | $45.16 | **$22.34** | 121.5% above | 2.6% | — | -9.9% | EV/OE 12.7x | 2026-12-22 |
 |  | [SHAK](../industries/restaurants_leisure/SHAK/research.md) | restaurants_leisure | neutral | $65.96 | 2026-12-21 | $44.65 | **$29.75** | 121.7% above | 2.0% | 2.1% | — | EV/OE 37.1x | 2026-12-22 |
