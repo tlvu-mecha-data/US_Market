@@ -6317,3 +6317,7 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.2B (adjusted EPS ~$2.4). EV $31.1B, 14.1x. Exit 12x, MOS 35% (high risk). Intrinsic $30.44. Expected ~6.9%/yr. YTD FCF $947M, buybacks $558M; North America falling, international growing.
 ## 2026-12-22 — INMD (InMode) — Watch at $10.51 (Duet small cap lane)
 - Price $12.14, ~15% above buy. $513m net cash vs ~$700m market value; profit down from 2023 peak; fails 20c. High risk (Israel, cosmetic demand).
+
+## 2026-12-22 — ERIC — Watch $8.23 vs $10.49 (~12%/yr); 20c n/a (paid out more than earned)
+- Biggest risk: 5G spend cuts, governance
+- Write-up: see the company folder (Duet tech lane).

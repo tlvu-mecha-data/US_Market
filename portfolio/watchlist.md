@@ -64,6 +64,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SSB](../industries/banks/SSB/research.md) | banks | neutral | $86.68 | 2026-12-19 | $100.19 | **$68.88** | 25.8% above | 14.3% | 9.8% | 30.0% | P/B 0.93x | 2026-12-22 |
 |  | [ACN](../industries/it_services/ACN/research.md) | it_services | neutral | $213.98 | 2026-12-17 | $250.28 | **$169.43** | 26.3% above | 14.0% | 29.7% | — | EV/OE 14.2x | 2026-12-18 |
 |  | [STRT](../industries/autos/STRT/research.md) | autos | headwind | $57.78 | 2026-12-21 | $75.61 | **$45.37** | 27.4% above | 11.9% | 5.5% | -3.4% | EV/OE 9.1x | 2026-12-21 |
+|  | [ERIC](../industries/tech_hardware/ERIC/research.md) | tech_hardware | neutral | $10.49 | 2026-12-21 | $12.73 | **$8.23** | 27.4% above | 12.1% | 6.9% | — | EV/OE 11.4x | 2026-12-22 |
 |  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $202.45 | 2026-12-17 | $264.15 | **$158.49** | 27.7% above | 15.0% | 38.3% | — | EV/OE 12.0x | 2026-12-18 |
 |  | [USB](../industries/banks/USB/research.md) | banks | neutral | $52.40 | 2026-12-18 | $59.21 | **$40.99** | 27.8% above | 13.6% | 12.1% | 15.8% | P/B 1.23x | 2026-12-19 |
 |  | [BLBD](../industries/autos/BLBD/research.md) | autos | neutral | $36.70 | 2026-12-21 | $59.79 | **$28.69** | 27.9% above | 13.4% | 715.1% | — | EV/OE 8.2x | 2026-12-22 |

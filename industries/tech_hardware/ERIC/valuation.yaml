@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ERIC"
+name: "Telefonaktiebolaget LM Ericsson"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual income statements and cash flows 2021-2025 and Sep 2026 balance sheet (reported in SEK, converted at ~9.22 SEK per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the annual report); ADR close 2026-12-21 (1 ADS = 1 B share)"
+notes: "Revenue (SEK bn) 2021-25: 232.3, 271.5, 263.4, 247.9, 236.7. Net income: 22.7, 18.7, -26.4 (impairments, mostly Vonage), 0.02, 28.4 (incl. SEK 5.3bn unusual gains). Normalised EPS (Webull) SEK 7.07, 6.65, -0.28, 3.67, 7.39. 2025: operating cash 33.0, capex 3.8, dividends 9.5. Sep 2026 (SEK bn): cash 51.1, short investments 7.7, long-term investments 50.1, debt 45.3 incl leases, equity 111.3. ADR 52-week range $8.94-13.55."
+
+market:
+  price: 10.49
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 3330
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from SEK at 9.22"
+  short_term_debt: 1220
+  long_term_debt: 3017
+  lease_liabilities: 680
+  cash: 5541
+  short_term_investments: 835
+  operating_cash_needed: 1500
+  minority_interest: 84
+  non_operating_assets: 5430
+
+history:
+  - {year: 2021, revenue: 25197, net_income: 2461, dividends: 722, buybacks_net: 0, equity_end: 11797, d_and_a: 939, capex: 502, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 29452, net_income: 2031, dividends: 903, buybacks_net: 0, equity_end: 14620, d_and_a: 1137, capex: 672, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 28563, net_income: -2868, dividends: 975, buybacks_net: 0, equity_end: 10702, d_and_a: 1299, capex: 593, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 26885, net_income: 2, dividends: 976, buybacks_net: 0, equity_end: 10219, d_and_a: 1087, capex: 395, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 25670, net_income: 3083, dividends: 1030, buybacks_net: 0, equity_end: 11866, d_and_a: 966, capex: 409, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
