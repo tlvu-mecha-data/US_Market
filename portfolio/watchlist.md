@@ -290,6 +290,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GBX](../industries/industrial_machinery/GBX/research.md) | industrial_machinery | headwind | $32.17 | 2026-12-19 | $30.83 | **$20.04** | 60.5% above | 14.5% | 9.2% | 10.7% | P/B 0.63x | 2026-12-22 |
 |  | [LYG](../industries/banks/LYG/research.md) | banks | neutral | $4.71 | 2026-12-22 | $4.86 | **$2.93** | 60.6% above | 8.0% | 9.3% | 20.9% | P/B 1.27x | 2026-12-22 |
 |  | [YUMC](../industries/restaurants_leisure/YUMC/research.md) | restaurants_leisure | neutral | $51.56 | 2026-12-21 | $54.46 | **$32.09** | 60.7% above | 7.0% | 13.1% | 5.2% | EV/OE 16.8x | 2026-12-22 |
+|  | [PJT](../industries/asset_managers_brokers/PJT/research.md) | asset_managers_brokers | neutral | $129.19 | 2026-12-19 | $117.67 | **$80.28** | 60.9% above | 8.2% | 61.4% | 13.8% | EV/OE 20.4x | 2026-12-22 |
 |  | [CFR](../industries/banks/CFR/research.md) | banks | neutral | $129.90 | 2026-12-18 | $119.63 | **$80.55** | 61.3% above | 8.1% | 15.6% | 21.4% | P/B 2.03x | 2026-12-19 |
 |  | [CRUS](../industries/semiconductors/CRUS/research.md) | semiconductors | tailwind | $108.25 | 2026-12-18 | $111.83 | **$67.10** | 61.3% above | 8.7% | 18.1% | 63.1% | EV/OE 12.8x | 2026-12-18 |
 |  | [RSI](../industries/restaurants_leisure/RSI/research.md) | restaurants_leisure | positive | $13.60 | 2026-12-21 | $14.00 | **$8.40** | 61.9% above | 9.8% | — | — | EV/OE 23.6x | 2026-12-22 |
