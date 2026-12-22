@@ -9141,3 +9141,6 @@ Genesis Energy LP (offshore Gulf of Mexico oil pipelines, marine barges and tank
 - Price $19.18 (Webull 2026-12-22). Office-heavy West Coast REIT; value ~$6.69; debt makes the 20% price negative. Expected ~0%/yr.
 - Main risk: office vacancies and refinancing at higher rates.
 - Write-up: industries/real_estate/AAT/.
+
+## 2026-12-22 — SCL — Watch, buy price $9.17 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+SCL (Stepan, surfactants and polyols). Buy $9.17 vs $61.90 (Dec 21 close), expected ~-2.2%/yr. EV ~$1.95B on ~$105M unlevered owner earnings (~19x). Net income $127-147M (2020-22) to $40-50M (2023-25), TTM EPS $0.18, after ~$1.1B of capex; fails the retained earnings test; $292M debt due within a year. Lean pass on Webull only. Medium risk, MOS 35%.

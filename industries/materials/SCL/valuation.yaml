@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "SCL"
+name: "Stepan Company"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # surfactants and polyols; profit fell by two-thirds after 2022 while capex stayed high; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Net income $127-147M (2020-22) -> $40-50M (2023-25); TTM EPS $0.18. Capex $198M, $302M, $260M in 2021-23 (new Pasadena, Texas plant). Dividend raised every year (~$1.55, 2025). Debt $634M, of which $292M due within a year (Sep 2026)."
+
+market:
+  price: 61.90
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 22.9
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 292
+  long_term_debt: 342
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 98
+  short_term_investments: 0
+  operating_cash_needed: 45
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1870, net_income: 127, dividends: 25, buybacks_net: 12, equity_end: , d_and_a: 82, capex: 128, sbc: , interest_expense: -1, other_adjustments: 1}
+  - {year: 2021, revenue: 2346, net_income: 138, dividends: 28, buybacks_net: 16, equity_end: , d_and_a: 91, capex: 198, sbc: , interest_expense: 0, other_adjustments: 2}
+  - {year: 2022, revenue: 2773, net_income: 147, dividends: 31, buybacks_net: 24, equity_end: , d_and_a: 95, capex: 302, sbc: , interest_expense: 19, other_adjustments: 1}
+  - {year: 2023, revenue: 2326, net_income: 40, dividends: 33, buybacks_net: -3, equity_end: , d_and_a: 105, capex: 260, sbc: , interest_expense: 11, other_adjustments: 14}
+  - {year: 2024, revenue: 2180, net_income: 50, dividends: 34, buybacks_net: -1, equity_end: , d_and_a: 112, capex: 123, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 2332, net_income: 47, dividends: 35, buybacks_net: 0, equity_end: , d_and_a: 126, capex: 123, sbc: , interest_expense: 19, other_adjustments: -10}
+
+assumptions:
+  normalized_owner_earnings: 105   # UNLEVERED. [Inference] mid-cycle net income ~$80M (2020-25 average $92M, but 2023-26 run-rate far
+                                   # lower) + D&A ~$120M - maintenance capex ~$105M - stock pay ~$10M, + after-tax interest ~$20M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03                 # [Inference] new Texas plant should lift volumes
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

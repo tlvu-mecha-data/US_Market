@@ -629,7 +629,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-170 | ~~NGVT~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $16.60 (price $55.33, ~4.0%/yr). Car fuel-vapor carbon (shrinks with EVs) and pine chemicals; ~$1.0B write-offs 2023-25; debt ~$1.1B | 2026-12-22 |
 | IM-171 | ~~AIN~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Watch, buy price $24.63 (price $61.87, ~3.3%/yr). Paper-machine fabrics and aerospace composites; 2025 loss from composites charges; profit flat since 2020 | 2026-12-22 |
 | IM-172 | ~~GEL~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no profit for common holders, heavy debt): Gulf of Mexico pipelines and marine transport MLP; net loss to common units every year 2020-25 except a tiny 2023 profit; sold soda ash 2025 with a ~$424M loss; debt $3.5B vs negative common equity; no deep dive | 2026-12-22 |
-| IM-173 | SCL | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-173 | ~~SCL~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.17 (price $61.90, ~-2.2%/yr). Surfactants; profit down two-thirds since 2022 after heavy capex; fails 20c | 2026-12-22 |
 | IM-174 | CDRE | aerospace_defense | tailwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-175 | SPH | utilities | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-176 | XPRO | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
