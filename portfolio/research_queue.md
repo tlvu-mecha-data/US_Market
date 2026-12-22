@@ -991,8 +991,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-35 | ~~INSP~~ | medical_devices | tailwind | Duet | done | Too hard (losses again 2026, demand at risk from weight-loss drugs) | 2026-12-22 |
 | HCS-36 | ~~CALM~~ | materials | headwind | Duet | done | Watch, buy $40.78 vs $63.44 | 2026-12-22 |
 | HCS-37 | ~~KRYS~~ | pharma_biotech | neutral | Duet | done | Watch, buy $116.61 vs $348.37 | 2026-12-22 |
-| HCS-38 | FRPT | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Freshpet, Inc., packaged food, public float $3.3B | 2026-12-22 |
-| HCS-39 | FLO | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Flowers Foods Inc, packaged food, public float $3.2B | 2026-12-22 |
+| HCS-38 | ~~FRPT~~ | food_household | headwind | Duet | done | Watch, buy $30.38 vs $62.40 | 2026-12-22 |
+| HCS-39 | FLO | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Flowers Foods Inc, packaged food, public float $3.2B | 2026-12-22 |
 | HCS-40 | MZTI | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Marzetti Co, packaged food, public float $3.2B | 2026-12-22 |
 | HCS-41 | PBH | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Prestige Consumer Healthcare Inc., pharma and biotech, public float $3.0B | 2026-12-22 |
 | HCS-42 | TGTX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Tg Therapeutics, Inc., pharma and biotech, public float $2.5B | 2026-12-22 |

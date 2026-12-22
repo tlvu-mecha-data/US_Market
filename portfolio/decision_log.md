@@ -4315,3 +4315,6 @@ Format:
 ## 2026-12-22 — EBAY — Watch, buy price $31.07
 - Biggest risk: Shrinking buyer base; Amazon and Temu
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — FRPT (Freshpet) — Watch, buy price $30.38 (Duet)
+- Price $62.40 (close 2026-12-21). Unlevered owner earnings ~$130m [Inference], EV/OE ~24x. Intrinsic ~$57.63. Expected ~4.5%/yr. High risk, 35% MOS.
+- Main risk: short profit record and slowing growth for a premium pet food after heavy plant spending.

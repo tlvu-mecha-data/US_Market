@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FRPT"
+name: "Freshpet, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # refrigerated fresh dog and cat food sold from its own store fridges; heavy plant building
+                           # 2021-2024; profitable only since 2024; growth slowing [Inference]
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2025 net income $139m includes a $68m tax benefit. Q1 2026 has a $58m non-operating gain (TODO what). Shares 48.3m out at Q3 2026 (diluted 54.7m counts convertible notes, which are in debt here). Owner earnings leave out growth capex."
+
+market:
+  price: 62.40             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 48.3   # shares outstanding 30 Sep 2026 (converts counted as debt)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2
+  long_term_debt: 399
+  lease_liabilities: 26
+  cash: 346
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 246, net_income: -1, dividends: 0, buybacks_net: , equity_end: , d_and_a: 9, capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2020, revenue: 319, net_income: -3, dividends: 0, buybacks_net: , equity_end: , d_and_a: 12, capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 425, net_income: -30, dividends: 0, buybacks_net: , equity_end: , d_and_a: 14, capex: , sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2022, revenue: 595, net_income: -59, dividends: 0, buybacks_net: , equity_end: , d_and_a: 14, capex: , sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2023, revenue: 767, net_income: -34, dividends: 0, buybacks_net: 62, equity_end: , d_and_a: 59, capex: 239, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2024, revenue: 975, net_income: 47, dividends: 0, buybacks_net: -9, equity_end: , d_and_a: 74, capex: 187, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2025, revenue: 1102, net_income: 139, dividends: 0, buybacks_net: -2, equity_end: , d_and_a: 90, capex: 148, sbc: , interest_expense: 12, other_adjustments: 0}
+  # interest_expense = interest paid; TODO equity history and 2019-2022 capex
+
+assumptions:
+  normalized_owner_earnings: 130   # UNLEVERED [Inference]. Operating income ~$130m in a normal year (TTM $106m, Q3 2026 $35m)
+                                   # x (1 - 24%) = ~$99m + D&A ~$95m - maintenance capex ~$65m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.10                 # [Inference] sales +10-15%, margins rising as new plants fill
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
