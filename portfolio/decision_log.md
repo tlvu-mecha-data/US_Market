@@ -9201,3 +9201,10 @@ Expro Group (oilfield services in ~60 countries; merged with Frank's Internation
 - Decision: **Watch**, buy price $3.66 (intrinsic $14.87). Price $13.74 (Dec 21 close), ~2% a year expected.
 - Why: trading near intrinsic value; thin produce margins, ROE ~8%, debt now down to $0.78B.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+
+## 2026-12-22 — AGRO: Too hard
+
+- Decision: **Too hard** (business changed shape). Price $8.55 (Dec 21 close). Not valued.
+- Why: Profertil purchase, ~40% more shares, $2.8B debt, commodity and Argentina exposure, new controlling owner.
+- Plain-English doc: pending (Claude Docs daily limit).
