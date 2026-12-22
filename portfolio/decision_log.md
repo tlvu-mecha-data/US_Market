@@ -11514,3 +11514,7 @@ RRGB (Red Robin Gourmet Burgers, Inc.). Too hard: losses last year and TTM, equi
 
 ## 2026-12-22 — PLBY — Too hard (Duet, mid/small consumer)
 PLBY (Playboy, Inc.). Too hard: loss last year; TTM profit is near zero. Not valued. Source: Webull. Details: industries/apparel_luxury/PLBY/.
+## 2026-12-22 — GILT (Gilat) — Watch, buy price $3.54 (Duet)
+- Price $5.17 (Webull 2026-12-22). Second look: satellite ground equipment at ~10x owner earnings (was Too hard). Expected ~6%/yr.
+- Main risk: whatever caused the 2026 collapse (contract loss or guidance cut) getting worse.
+- Write-up: industries/tech_hardware/GILT/.

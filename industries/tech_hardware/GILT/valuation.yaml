@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GILT"
+name: "Gilat Satellite Networks Ltd."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # satellite ground equipment, in-flight connectivity terminals and defence satellite communications (Israel); lumpy contracts; shares fell ~75% from the 52-week high (cause not checked)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier as changing shape). Revenue ~$486M TTM (quarters $137M, $110M, $123M, $116M). GAAP operating profit $13.0M, $4.4M, $4.7M, $7.9M, TTM ~$30M (~6%). Cash $260M, debt $98M (borrowed for the Stellar Blu purchase [Reference]), goodwill and intangibles $217M. Diluted shares 67.4M (Q4 2025) -> 78.8M (Q3 2026), new shares issued in 2026. Stock $5.17 vs a 52-week high of $20.93. TODO: why the shares fell."
+
+market:
+  price: 5.17             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 78.8   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2
+  long_term_debt: 96.2
+  lease_liabilities: 0
+  cash: 260.3
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2026, revenue: , net_income: 22.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 30  # UNLEVERED. TTM operating profit ~$30M plus ~$6M of acquired amortization [Guess] = ~$36M x (1 - 17% tax) = ~$30M; interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.02               # [Inference] defence and in-flight demand vs lumpy contracts
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 9                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 
