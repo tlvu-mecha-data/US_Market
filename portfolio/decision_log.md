@@ -10945,3 +10945,7 @@ Marriott Vacations Worldwide. Timeshare lender: $5.4B debt, $731M of 2025 write-
 
 ## 2026-12-22 — HOG — Too hard (Duet, mid/small consumer)
 HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consumer lender that Webull data can't split; sales down three years; TTM loss. Not valued. Source: Webull. Details: industries/autos/HOG/.
+## 2026-12-22 — EVTC (Evertec) — Watch, buy price $6.20 (Duet)
+- Price $29.56 (Webull 2026-12-22). Puerto Rico payment network at ~15x owner earnings with $1.3B debt. Expected ~4%/yr.
+- Main risk: losing or repricing the Popular contract, or a weaker Brazilian real.
+- Write-up: industries/it_services/EVTC/.

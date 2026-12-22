@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EVTC"
+name: "EVERTEC, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # card processing and payment networks in Puerto Rico and Latin America (ATH network); Popular Inc. is its biggest customer; Brazil acquisitions add currency risk
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2023-FY2025 cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $590M (2021), $618M, $695M, $845M, $932M (2025), ~$1,051M TTM (Brazil deals: Sinqia 2023, Grupo Nexxo [Reference]). Operating profit $197M, $293M (2022 incl. a ~$118M gain), $136M, $166M, $186M, ~$192M TTM after ~$157M a year of D&A, much of it acquired amortization. Cash from operations $224M, $260M, $227M; capex ~$85-92M. Debt $1.28B, cash $284M (part is settlement money), minority $85M. Diluted shares 72.9M (2021) -> 60.4M (Q3 2026)."
+
+market:
+  price: 29.56             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 60.4   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 63
+  long_term_debt: 1214
+  lease_liabilities: 0
+  cash: 284.1
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 85.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 589.8, net_income: 161.1, dividends: 15, buybacks_net: 0, d_and_a: 75, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 618.4, net_income: 239.0, dividends: 13, buybacks_net: 0, d_and_a: 79, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 694.7, net_income: 79.7, dividends: 13, buybacks_net: 36, d_and_a: 94, capex: 85, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 845.5, net_income: 112.6, dividends: 13, buybacks_net: 82, d_and_a: 128, capex: 88, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 931.8, net_income: 141.6, dividends: 13, buybacks_net: 69, d_and_a: 122, capex: 92, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 200  # UNLEVERED. TTM operating profit ~$192M plus ~$60M of acquired amortization [Guess], less ~$10M of capex above depreciation = ~$240M x (1 - 15% tax; Puerto Rico tax deal) = ~$205M; use ~$200M. Stock pay already a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.06               # [Inference] Latin American payments growth plus acquisitions
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 
