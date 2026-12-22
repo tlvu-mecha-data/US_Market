@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: OBDC
+name: Blue Owl Capital Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2021-25 financial indicators, Dec 22 snapshot
+notes: Lean deep dive 2026-12-22 (Duet fifth group). BDC managed by Blue Owl; lends mostly first-lien loans to private-equity-owned US companies; merged with sister fund OBDE in January 2025 [Reference].
+  NAV per share $15.08 (FY2021) to $14.81 (FY2025), down to $14.32 at Sep 2026; EPS $1.59, $1.18, $2.03, $1.53, $1.24; TTM $0.68 [Fact, Webull]. Normalised ROE 9% [Inference].
+market:
+  price: 10.6
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 490.0
+history:
+- year: 2021
+  net_income: 1.59
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.08
+- year: 2022
+  net_income: 1.18
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.99
+- year: 2023
+  net_income: 2.03
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.45
+- year: 2024
+  net_income: 1.53
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.26
+- year: 2025
+  net_income: 1.24
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.81
+financial:
+  bvps: 14.32
+  sustainable_roe: 0.09
+  retention: 0.1
+  eps_normalized: 1.29
+  growth_1_5: 0.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

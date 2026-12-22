@@ -10893,3 +10893,10 @@ U-Haul Holding: truck and trailer rental, self-storage, and its own insurers; ~$
 
 ## 2026-12-22 — MMYT (MakeMyTrip): Watch, buy price $14.33
 - India's top online travel agent; bookings +21% in constant currency, TTM GAAP op. income $162M, unlevered owner earnings ~$135M; debt-funded ~$1.47B buyback left equity negative. Price $56.13 is ~47x EV/owner earnings, ~-3%/yr. Research: industries/restaurants_leisure/MMYT/research.md.
+
+## 2026-12-22 — OBDC (Blue Owl Capital Corporation) — Watch at $7.67 (Duet)
+
+- Decision: Watch. Buy price $7.67. Price $10.60; ~~14%/yr expected.
+- Why: BDC at 0.74x NAV with falling earnings and manager worries
+- Method: P/B tied to sustainable ROE (financial)
+- Review on: next annual results (early 2027).
