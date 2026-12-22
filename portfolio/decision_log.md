@@ -9906,3 +9906,6 @@ MICC (Magnum Ice Cream, demerged from Unilever Dec 2025). Buy $6.07 vs $20.08, e
 ## 2026-12-22 — OMSW — Too hard (Duet)
 - OMSW: Too hard. Collapsed micro cap.
 - Revisit: no revisit planned.
+
+## 2026-12-22 — Screen of $0.3-1B names: 100 too hard, no deep dives (Duet)
+- Rows IMS-292 onward in the queue give each name's reason (losses in 2+ of 6 years, TTM loss, short record, or commodity producer). Tickers: CYRX, SB, FET, HPK, ITG, RJET, GPRE, SBR, SXC, CNL, IE, FTK, CMP, BV, ADSE, PUMP, SLSR, HSLV, KRO, FWRD, NEWP, TATT, SCZM, XTND, HTLD, NWCL, AESI, TBN, SMC, AEBI, MTUS, NVRI, TXO, GRNT, MAKO, MG, UMAC, ACDC, PANL, OI, HMH, NRGV, BW, MATV, OGG, YSS, CMCO, DC, VTS, FMC, VHI, EOSE, CRML, EGY, BBCP, TITN, SATL, RMIX, WNC, GSM, HNRG, CMDB, IPX, LAC, WTI, ASPN, ISOU, OIS, METC, GEVO, SRTA, ELVR, NGS, KELYA, UAMY, EVGO, EMAT, TBI, PCT, AUXX, PNRG, FIP, PUSA, NL, RCAT, NNBR, CHPT, ASIX, NB, GFUZ, ELRY, HTZ, HYLN, RYAM, VGZ, LZM, HY, FTW, TWIN, CTGO.
