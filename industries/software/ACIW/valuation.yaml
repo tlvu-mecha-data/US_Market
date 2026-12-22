@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ACIW"
+name: "ACI Worldwide, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # payments software for banks and merchants (real-time payments, card switching, fraud) and bill-pay
+                           # for billers; licence revenue is lumpy (Q4 heavy); some legacy mainframe products
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and balance sheets (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Licence sales make quarters lumpy (Q4 2025 operating profit $109M vs ~$50M in Q1-Q3 2026). Acquired-intangible amortization ~$35M/yr added back. Cash includes some client settlement money."
+
+market:
+  price: 43.82             # Webull intraday 2026-12-22 (52-week range $38.05-$63.10)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 101.3  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 41.0
+  long_term_debt: 776.0
+  lease_liabilities: 0
+  cash: 218.8
+  short_term_investments: 0
+  operating_cash_needed: 120
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1370.6, net_income: 127.8, dividends: 0, buybacks_net: 109.9, equity_end: 1244.8, d_and_a: 133.4, capex: 45.4, sbc: , interest_expense: 34.8, other_adjustments: 0}
+  - {year: 2022, revenue: 1421.9, net_income: 142.2, dividends: 0, buybacks_net: 205.4, equity_end: 1193.2, d_and_a: 127.3, capex: 39.9, sbc: , interest_expense: 35.7, other_adjustments: 0}
+  - {year: 2023, revenue: 1452.6, net_income: 121.5, dividends: 0, buybacks_net: 23.2, equity_end: 1324.3, d_and_a: 122.4, capex: 37.8, sbc: , interest_expense: 64.3, other_adjustments: 0}
+  - {year: 2024, revenue: 1594.3, net_income: 203.1, dividends: 0, buybacks_net: 131.5, equity_end: 1424.3, d_and_a: 111.0, capex: 45.1, sbc: , interest_expense: 56.5, other_adjustments: 0}
+  - {year: 2025, revenue: 1759.8, net_income: 226.7, dividends: 0, buybacks_net: 219.6, equity_end: 1519.1, d_and_a: 96.9, capex: 33.4, sbc: , interest_expense: 22.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 250 # UNLEVERED. Operating profit ~$300M (FY2025 $329M, TTM $263M; lumpy licences) + acquired amortization
+                                 # ~$35M = ~$335M x (1 - 24% tax) = ~$255M; capex incl. software ~ other D&A [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05               # [Inference] revenue +5%/yr 2020-25 (+10% in 2025), flat TTM
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # buybacks ($220M in 2025) + debt paydown
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

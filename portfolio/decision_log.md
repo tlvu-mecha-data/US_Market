@@ -4627,3 +4627,7 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 ## 2026-12-22 — LYV — Too hard (reference $8.85)
 - Biggest risk: Ticketmaster antitrust case
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ACIW (ACI Worldwide) — Watch, buy price $18.20 (Duet)
+- Price $43.82 (Webull 2026-12-22). Owner earnings ~$250M unlevered [Inference]; EV ~$5.2B = ~20.7x. Growth 5%/4%, exit 14x, MOS 30%: intrinsic $34, ~2.5%/yr expected.
+- ROE ~13%; 20-cent test passes (79 cents). Main risk: slow growth and lumpy licence sales.
+- Write-up: `industries/software/ACIW/`.
