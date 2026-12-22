@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ED"
+name: "Consolidated Edison, Inc."
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP, EXC, PEG, XEL, ETR (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: low                  # New York City and Westchester wires, gas and steam (CECONY) plus Orange & Rockland; very stable but low allowed ROE (~9.25%) and political pressure on NY bills; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Con Edison Q3 2026 results (8-K Ex. 99.1, Nov 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP and adjusted EPS $2.07 (vs $1.90 adjusted). 2026 adjusted EPS guide tightened to $6.05-6.15. New shares cut EPS by $0.14 in the first nine months. Sold its Mountain Valley Pipeline stake (gain $0.37/share, excluded). Steam investment plan agreed, awaiting approval. Dividend raised every year for 50+ years [Reference]. 2023 GAAP includes the gain on selling Con Edison Clean Energy Businesses."
+
+market:
+  price: 114.75
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 377
+
+history:
+  - {year: 2019, revenue: 12574, net_income: 1343, dividends: , buybacks_net: , equity_end: , d_and_a: 1684, capex: }
+  - {year: 2020, revenue: 12246, net_income: 1101, dividends: , buybacks_net: , equity_end: , d_and_a: 1920, capex: }
+  - {year: 2021, revenue: 13676, net_income: 1346, dividends: , buybacks_net: , equity_end: , d_and_a: 2032, capex: }
+  - {year: 2022, revenue: 15670, net_income: 1660, dividends: , buybacks_net: , equity_end: , d_and_a: 2056, capex: }
+  - {year: 2023, revenue: 14663, net_income: 2519, dividends: , buybacks_net: , equity_end: , d_and_a: 2031, capex: }
+  - {year: 2024, revenue: 15256, net_income: 1820, dividends: , buybacks_net: , equity_end: , d_and_a: 2155, capex: }
+  - {year: 2025, revenue: 16918, net_income: 2023, dividends: , buybacks_net: , equity_end: , d_and_a: 2321, capex: }
+
+financial:
+  bvps: 70.88               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.088    # [Inference] 2026 adjusted EPS ~$6.10 / start-2026 BVPS ~$69 = 8.8%; GAAP ~8-9% normal years
+  retention: 0.43           # [Fact-based] dividend ~$3.48 vs EPS ~$6.10
+  eps_normalized: 6.10      # [Fact] midpoint of 2026 adjusted guidance $6.05-6.15
+  growth_1_5: 0.055         # [Inference] company has guided 5-7% EPS growth; new shares keep diluting
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.35             # [Inference] ~15x year-5 EPS; trades ~1.62x book, ~18.8x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

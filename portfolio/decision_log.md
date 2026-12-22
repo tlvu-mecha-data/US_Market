@@ -5086,3 +5086,4 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Price $10.92 (Webull 2026-12-22). Owner earnings ~$70M unlevered after stock pay [Inference]; EV ~$2.4B = ~34x. Growth 12%/7%, exit 18x, MOS 30%: intrinsic $8.26, ~2%/yr expected. Webull P/E ~15 is a 2025 tax-asset release.
 - Main risk: profit only just positive and swinging; AI could cut paid help-desk seats.
 - Write-up: `industries/software/FRSH/`.
+Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 adjusted EPS $6.05-6.15, growth ~5.5%. Fair P/B 0.82x, intrinsic $57.82, MOS 30% (low risk). Expected ~3.4%/yr. 20-cent test fails. Risks: low ROE, New York politics, new shares.
