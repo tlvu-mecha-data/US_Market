@@ -37,10 +37,10 @@ history:
   - {year: 2025, revenue: 9255, net_income: 343, dividends: 3296, buybacks_net: 0, equity_end: 731, d_and_a: 395, capex: 421, sbc: , interest_expense: 149, other_adjustments: 408}
 
 assumptions:
-  normalized_owner_earnings: 690   # UNLEVERED [Inference]. Adjusted EBIT ~EUR 950M (EUR 866M 2023, 965M 2024, ~917M 2025,
+  normalized_owner_earnings: 725   # UNLEVERED [Inference]. Adjusted EBIT ~EUR 950M (EUR 866M 2023, 965M 2024, ~917M 2025,
                                    # H1 2026 +7.5%) less ~EUR 100M a year of continuing restructuring = EUR 850M x 0.73 after tax
-                                   # = EUR 620M; D&A ~EUR 340M about equal to capex; less ~EUR 30M stock-based pay (estimate;
-                                   # TODO: need annual report) = ~EUR 590M = ~USD 690M. 2024-25 "dividends" are cash and debt paid to Unilever in the split.
+                                   # = EUR 620M; D&A ~EUR 340M about equal to capex; stock-based pay already inside adjusted EBIT
+                                   # (corrected 2026-12-22, it was deducted twice before) = ~EUR 620M = ~USD 725M. 2024-25 "dividends" are cash and debt paid to Unilever in the split.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

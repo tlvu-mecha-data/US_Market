@@ -6,7 +6,7 @@ name: "Grocery Outlet Holding Corp."
 industry: "retail"
 type: operating
 status: too_hard
-too_hard_reason: "Profit too thin for the price: about $40M of owner earnings against a ~$1.5B EV (39x); two goodwill write-downs ($309M FY2025, $176M Q1 FY2026); 20%-a-year price below zero"
+too_hard_reason: "Profit too thin for the price: about $65M of owner earnings against a ~$1.5B EV (24x); two goodwill write-downs ($309M FY2025, $176M Q1 FY2026); 20%-a-year price below zero"
 risk: high                 # two goodwill write-downs in a row, thin margins, profit falling
 tailwind: neutral
 updated: "2026-12-22"
@@ -38,9 +38,8 @@ history:
   - {year: 2025, revenue: 4688.8, net_income: -224.9, dividends: 0, buybacks_net: -0.7, equity_end: 983.7, d_and_a: 130.4, capex: 198.3, sbc: , interest_expense: 27.5, other_adjustments: 308.7}
 
 assumptions:
-  normalized_owner_earnings: 40    # UNLEVERED [Inference]. Operating profit before one-time charges ~$75M (FY2021-25 average ~$94M,
-                                   # last four quarters ~$67M) x 0.75 after tax = $56M, plus D&A ~$130M minus ~$120M of upkeep capex,
-                                   # less ~$25M stock-based pay (estimate; TODO: need 10-K) = ~$40M.
+  normalized_owner_earnings: 65    # UNLEVERED [Inference]. Operating profit before one-time charges ~$75M (FY2021-25 average ~$94M,
+                                   # last four quarters ~$67M) x 0.75 after tax = $56M, plus D&A ~$130M minus ~$120M of upkeep capex (stock-based pay is already inside operating profit; corrected 2026-12-22, it was deducted twice before) = ~$40M.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

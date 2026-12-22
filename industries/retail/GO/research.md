@@ -1,6 +1,6 @@
 # Grocery Outlet (GO): research
 
-Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Too hard** (reference: intrinsic $1.06 vs price $10.88; 20%-a-year price below zero)
+Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Too hard** (reference: intrinsic $4.73 vs price $10.88; 20%-a-year price below zero)
 
 ## 1. The business
 - [Reference] Discount grocer with about 550 stores, mostly in California and the West, run by independent operators. It buys closeouts and overstock cheaply and resells them.
@@ -22,8 +22,9 @@ Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **To
 - Average ROE over 4 years: -0.5%. Retained earnings test FY2021-25: **fails**.
 
 ## 3. Valuation (reference only)
-- Owner earnings ~$40M a year [Inference; stock-based pay estimated at $25M, TODO: need 10-K]. EV ~$1.5B, about 39x owner earnings.
-- Intrinsic value $1.06 a share; the price that would return 20% a year is below zero.
+- Owner earnings ~$65M a year [Inference; stock-based pay is already inside operating profit]. EV ~$1.5B, about 24x owner earnings.
+- Corrected 2026-12-22: stock-based pay had been subtracted a second time from operating profit (it is already a cost inside it); owner earnings raised accordingly.
+- Intrinsic value $4.73 a share; the price that would return 20% a year is below zero.
 
 ## 4. Verdict
-**Too hard.** Even before the write-downs it earned only ~5-7% on equity, and two large write-downs in a row say the acquisitions it paid for did not work. At ~39x owner earnings there is no margin of safety. Revisit only if operating profit gets back above ~$150M.
+**Too hard.** Even before the write-downs it earned only ~5-7% on equity, and two large write-downs in a row say the acquisitions it paid for did not work. At ~24x owner earnings there is no margin of safety. Revisit only if operating profit gets back above ~$150M.

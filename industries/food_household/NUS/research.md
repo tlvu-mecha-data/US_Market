@@ -1,6 +1,6 @@
 # Nu Skin Enterprises (NUS): research
 
-Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Too hard** (reference: intrinsic $2.37 vs price $5.20; 20%-a-year price $0.40)
+Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Too hard** (reference: intrinsic $4.86 vs price $5.20; 20%-a-year price $1.72)
 
 ## 1. The business
 - [Reference] Skin care devices and products and nutrition supplements sold through independent distributors (direct selling), mostly in Asia (Mainland China, South Korea, Japan and others).
@@ -20,8 +20,9 @@ Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **To
 - Average ROE 4 years: 4.8%.
 
 ## 3. Valuation (reference only)
-- Owner earnings ~$25M a year [Inference; stock-based pay estimated, TODO: need 10-K]. EV ~$340M, about 14x.
-- Intrinsic value $2.37 a share; 20%-a-year price $0.40; expected return at $5.20 about -10% a year.
+- Owner earnings ~$40M a year [Inference; stock-based pay is already inside operating profit]. EV ~$340M, about 8.5x.
+- Corrected 2026-12-22: stock-based pay had been subtracted a second time from operating profit (it is already a cost inside it); owner earnings raised accordingly.
+- Intrinsic value $4.86 a share; 20%-a-year price $1.72; expected return at $5.20 about 1% a year.
 
 ## 4. Verdict
 **Too hard.** Sales have halved in five years and are still falling about 11% a year, and profit before one-time items is close to zero, so we can't say what it will earn in five years. Revisit if sales stop falling for a full year.

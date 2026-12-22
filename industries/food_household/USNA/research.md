@@ -1,6 +1,6 @@
 # USANA Health Sciences (USNA): research
 
-Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Watch**, buy price **$9.61** (price $18.24)
+Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Watch**, buy price **$13.19** (price $18.24)
 
 ## 1. The business
 - [Reference] Vitamins and nutrition products sold through independent distributors (direct selling), mostly in Asia, with China its largest market. In late 2024 it bought 78.8% of Hiya, which sells children's vitamins online.
@@ -21,12 +21,13 @@ Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Wa
 - Average ROE 4 years: 10.7%. Retained earnings test FY2021-25: **fails** (profit fell while it kept $68M).
 
 ## 3. Valuation
-- Owner earnings ~$24M a year [Inference; stock-based pay estimated, TODO: need 10-K]. EV ~$260M (counting $60M of cash as needed to run the business and Hiya's minority owners), about 11x.
-- Intrinsic value $16.02; after 40% margin of safety $9.61; 20%-a-year price $10.80. **Buy price $9.61.**
-- At $18.24 the expected return is about 0% a year.
+- Owner earnings ~$36M a year [Inference; stock-based pay is already inside operating profit]. EV ~$260M (counting $60M of cash as needed to run the business and Hiya's minority owners), about 7x.
+- Corrected 2026-12-22: stock-based pay had been subtracted a second time from operating profit (it is already a cost inside it); owner earnings raised accordingly.
+- Intrinsic value $21.98; after 40% margin of safety $13.19; 20%-a-year price $14.16. **Buy price $13.19.**
+- At $18.24 the expected return is about 10% a year.
 
 ## 4. Risks
 - Distributor sales in China and Asia keep falling; direct-selling rules; high tax rate; Hiya has to make up for the decline.
 
 ## 5. Verdict
-**Watch** at $9.61. The cash and no debt give a floor, but profit has fallen by about 85% since FY2021 and is near zero in 2026.
+**Watch** at $13.19. The cash and no debt give a floor, but profit has fallen by about 85% since FY2021 and is near zero in 2026.

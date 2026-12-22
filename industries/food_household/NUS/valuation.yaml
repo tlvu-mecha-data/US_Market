@@ -6,7 +6,7 @@ name: "Nu Skin Enterprises, Inc."
 industry: "food_household"
 type: operating
 status: too_hard
-too_hard_reason: "Sales halved since 2021 and still falling ~11% a year; operating profit near zero before charges; $187M tax charge in Q2 2026; reference intrinsic $2.37 vs $5.20"
+too_hard_reason: "Sales halved since 2021 and still falling ~11% a year; operating profit near zero before charges; $187M tax charge in Q2 2026; reference intrinsic $4.86 vs $5.20"
 risk: high                 # direct-selling sales halved since 2021, China and Asia exposure, write-downs
 tailwind: neutral
 updated: "2026-12-22"
@@ -38,9 +38,8 @@ history:
   - {year: 2025, revenue: 1485.2, net_income: 160.2, dividends: 11.8, buybacks_net: 22.0, equity_end: 805.2, d_and_a: 52.3, capex: 34.3, sbc: , interest_expense: 42.0, other_adjustments: -151.0}
 
 assumptions:
-  normalized_owner_earnings: 25    # UNLEVERED [Inference]. Operating profit before one-time items ~$50M over the last four quarters
-                                   # x 0.70 after tax = $35M, plus D&A ~$50M minus ~$40M upkeep capex, less ~$15M stock-based pay
-                                   # (estimate; TODO: need 10-K), less ~$5M for sales still falling = ~$25M.
+  normalized_owner_earnings: 40    # UNLEVERED [Inference]. Operating profit before one-time items ~$50M over the last four quarters
+                                   # x 0.70 after tax = $35M, plus D&A ~$50M minus ~$40M upkeep capex (stock-based pay is already inside operating profit; corrected 2026-12-22, it was deducted twice before), less ~$5M for sales still falling = ~$25M.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

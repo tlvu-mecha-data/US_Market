@@ -1,6 +1,6 @@
 # LifeVantage (LFVN): research
 
-Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Watch**, buy price **$1.56** (price $3.21)
+Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Watch**, buy price **$2.48** (price $3.21)
 
 ## 1. The business
 - [Reference] Small direct seller of supplements (Protandim) and skin care through independent distributors in the US and Asia (mainly Japan).
@@ -20,9 +20,10 @@ Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Wa
 - Average ROE 4 years: 17.2%. Retained earnings test: n/a (paid out more than it earned).
 
 ## 3. Valuation
-- Owner earnings ~$2.5M a year [Inference; stock-based pay estimated, TODO: need 10-K]. EV ~$33M, about 13x.
-- Intrinsic value $2.59; after 40% margin of safety $1.56; 20%-a-year price $1.65. **Buy price $1.56.**
-- At $3.21 the expected return is about -4% a year.
+- Owner earnings ~$4.5M a year [Inference; stock-based pay is already inside operating profit]. EV ~$33M, about 7x.
+- Corrected 2026-12-22: stock-based pay had been subtracted a second time from operating profit (it is already a cost inside it); owner earnings raised accordingly.
+- Intrinsic value $4.17; after 40% margin of safety $2.50; 20%-a-year price $2.48. **Buy price $2.48.**
+- At $3.21 the expected return is about 11% a year.
 
 ## 4. Verdict
-**Watch** at $1.56. Debt-free and returns its cash, but profit is a thin 2-3% of sales and sales are falling fast this year.
+**Watch** at $2.48. Debt-free and returns its cash, but profit is a thin 2-3% of sales and sales are falling fast this year.

@@ -38,9 +38,8 @@ history:
   - {year: 2025, revenue: 759.4, net_income: 66.3, dividends: 0, buybacks_net: -5.6, equity_end: 351.3, d_and_a: 14.5, capex: 82.0, sbc: , interest_expense: 0.8, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 24    # UNLEVERED [Inference], over the egg-price cycle. Operating margin ~5% (2021-22 ~0%, 2023-25 7-12%,
-                                   # 2026 negative) on ~$780M sales = ~$39M x 0.75 = $29M, plus D&A ~$20M minus ~$15M upkeep capex,
-                                   # less ~$10M stock-based pay (estimate; TODO: need 10-K) = ~$24M.
+  normalized_owner_earnings: 34    # UNLEVERED [Inference], over the egg-price cycle. Operating margin ~5% (2021-22 ~0%, 2023-25 7-12%,
+                                   # 2026 negative) on ~$780M sales = ~$39M x 0.75 = $29M, plus D&A ~$20M minus ~$15M upkeep capex (stock-based pay is already inside operating profit; corrected 2026-12-22, it was deducted twice before) = ~$24M.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

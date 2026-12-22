@@ -38,9 +38,8 @@ history:
   - {year: 2026, revenue: 182.6, net_income: 5.1, dividends: 2.3, buybacks_net: 1.8, equity_end: 33.6, d_and_a: 2.8, capex: 3.6, sbc: , interest_expense: 0, other_adjustments: 0.2}
 
 assumptions:
-  normalized_owner_earnings: 2.5   # UNLEVERED [Inference]. Operating profit ~$5M (FY2022-26 average $6.5M, last four quarters $3.7M)
-                                   # x 0.78 after tax = $3.9M, plus D&A ~$3M minus ~$2.5M upkeep capex, less ~$2M stock-based pay
-                                   # (estimate; TODO: need 10-K) = ~$2.5M.
+  normalized_owner_earnings: 4.5   # UNLEVERED [Inference]. Operating profit ~$5M (FY2022-26 average $6.5M, last four quarters $3.7M)
+                                   # x 0.78 after tax = $3.9M, plus D&A ~$3M minus ~$2.5M upkeep capex (stock-based pay is already inside operating profit; corrected 2026-12-22, it was deducted twice before) = ~$2.5M.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

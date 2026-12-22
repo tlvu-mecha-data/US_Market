@@ -1,6 +1,6 @@
 # The Magnum Ice Cream Company (MICC): research
 
-Updated: 2026-12-22 · Analyst: Duet (foreign staples $2-15B pass) · Outcome: **Watch**, buy price **$6.07** (price $20.08)
+Updated: 2026-12-22 · Analyst: Duet (foreign staples $2-15B pass) · Outcome: **Watch**, buy price **$6.70** (price $20.08)
 
 ## 1. The business
 - [Reference] The world's largest ice cream maker (Magnum, Ben & Jerry's, Wall's/Heartbrand, Cornetto, Breyers), split off from Unilever in December 2025 and listed in Amsterdam, London and New York.
@@ -19,12 +19,13 @@ Updated: 2026-12-22 · Analyst: Duet (foreign staples $2-15B pass) · Outcome: *
 - [Fact] Equity is only EUR 625M (Dec 2025) because about EUR 3B of debt was taken on and paid to Unilever in the split, so ROE and the retained earnings test (fails, -25 cents) are distorted by the separation.
 
 ## 3. Valuation (USD, EUR at 1.17)
-- Owner earnings ~$690M a year [Inference: adjusted EBIT ~EUR 950M less ~EUR 100M of continuing restructuring, after 27% tax; stock-based pay estimated, TODO: need annual report]. EV ~$16.1B, about 23x.
-- Intrinsic value $14.51; after 30% margin of safety $10.16; 20%-a-year price $6.07. **Buy price $6.07.**
-- At $20.08 the expected return is about 2% a year.
+- Owner earnings ~$725M a year [Inference: adjusted EBIT ~EUR 950M less ~EUR 100M of continuing restructuring, after 27% tax; stock-based pay is already inside adjusted EBIT]. EV ~$16.1B, about 22x.
+- Corrected 2026-12-22: stock-based pay had been subtracted a second time from operating profit (it is already a cost inside it); owner earnings raised accordingly.
+- Intrinsic value $15.57; after 30% margin of safety $10.90; 20%-a-year price $6.70. **Buy price $6.70.**
+- At $20.08 the expected return is about 3% a year.
 
 ## 4. Risks
 - Separation costs and a new stand-alone setup; EUR 3.3B of debt; weather; Turkish competition rules; cocoa and dairy costs.
 
 ## 5. Verdict
-**Watch** at $6.07. A good brand portfolio, but at about 23x owner earnings the price already assumes the cost savings arrive.
+**Watch** at $6.70. A good brand portfolio, but at about 22x owner earnings the price already assumes the cost savings arrive.

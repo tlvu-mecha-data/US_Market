@@ -10274,3 +10274,5 @@ Already built from the FY2026 10-K and results 8-K; nothing differs. Buy price $
 
 ## 2026-12-22 — PNR — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
 Already built from the Q3 2026 8-K with the $1.4B Taco debt; completion on Oct 1 confirmed. Buy price $40.92 → $40.92.
+## 2026-12-22 — Correction: GO, VITL, USNA, NUS, LFVN, MICC owner earnings (Duet)
+Stock-based pay had been subtracted a second time from operating profit (it is already a cost inside operating profit; methodology/03_valuation.md). Owner earnings raised and revalued: VITL buy $3.59 -> $5.67 (~9%/yr at $9.52); USNA $9.61 -> $13.19 (~10%/yr at $18.24); LFVN $1.56 -> $2.48 (~11%/yr at $3.21); MICC $6.07 -> $6.70 (~3%/yr). Still Too hard: GO (reference intrinsic $1.06 -> $4.73, 20%-a-year price still below zero) and NUS ($2.37 -> $4.86; business still shrinking).

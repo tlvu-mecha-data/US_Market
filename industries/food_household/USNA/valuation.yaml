@@ -38,10 +38,9 @@ history:
   - {year: 2025, revenue: 925.3, net_income: 10.8, dividends: 0, buybacks_net: 27.5, equity_end: 533.1, d_and_a: 32.6, capex: 13.8, sbc: , interest_expense: 0.7, other_adjustments: 13.4}
 
 assumptions:
-  normalized_owner_earnings: 24    # UNLEVERED [Inference]. Operating profit ~$35M (FY2024 $66M, FY2025 $51M before charges,
+  normalized_owner_earnings: 36    # UNLEVERED [Inference]. Operating profit ~$35M (FY2024 $66M, FY2025 $51M before charges,
                                    # last four quarters ~$25M before charges, still falling) x 0.60 after its ~40% tax rate = $21M,
-                                   # plus ~$18M amortization of Hiya intangibles (D&A $33M vs ~$14M upkeep capex), less ~$12M
-                                   # stock-based pay (estimate; TODO: need 10-K), less ~$3M for Hiya's minority owners = ~$24M.
+                                   # plus ~$18M amortization of Hiya intangibles (D&A $33M vs ~$14M upkeep capex) (stock-based pay is already inside operating profit; corrected 2026-12-22, it was deducted twice before), less ~$3M for Hiya's minority owners = ~$24M.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

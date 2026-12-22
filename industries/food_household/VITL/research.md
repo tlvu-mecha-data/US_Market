@@ -1,6 +1,6 @@
 # Vital Farms (VITL): research
 
-Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Watch**, buy price **$3.59** (price $9.52)
+Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Watch**, buy price **$5.67** (price $9.52)
 
 ## 1. The business
 - [Reference] The leading US brand of pasture-raised eggs, sold through grocers such as Whole Foods, Kroger and Walmart. Eggs come from about 500 contracted family farms and are packed at its own plant in Missouri, with a second plant being built.
@@ -22,12 +22,13 @@ Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Wa
 - Average ROE 2022-25: 17.3%. Retained earnings test 2021-25: **passes** (63 cents per $1), but 2026 has given much of it back.
 
 ## 3. Valuation
-- Owner earnings over the egg cycle ~$24M a year [Inference: ~5% operating margin on ~$780M sales; stock-based pay estimated, TODO: need 10-K]. EV ~$450M, about 19.5x.
-- Intrinsic value $7.83; after 40% margin of safety $4.70; 20%-a-year price $3.59. **Buy price $3.59.**
-- At $9.52 the expected return is about 2% a year.
+- Owner earnings over the egg cycle ~$34M a year [Inference: ~5% operating margin on ~$780M sales; stock-based pay is already inside operating profit]. EV ~$450M, about 14x.
+- Corrected 2026-12-22: stock-based pay had been subtracted a second time from operating profit (it is already a cost inside it); owner earnings raised accordingly.
+- Intrinsic value $11.67; after 40% margin of safety $7.00; 20%-a-year price $5.67. **Buy price $5.67.**
+- At $9.52 the expected return is about 9% a year.
 
 ## 4. Risks
 - Egg prices and supply; contracted farms it must keep buying from; a costly second plant; first losses since listing.
 
 ## 5. Verdict
-**Watch** at $3.59. A good brand that grew fast, but 2023-25 profits were helped by the egg shortage, and the price still assumes they come back.
+**Watch** at $5.67. A good brand that grew fast, but 2023-25 profits were helped by the egg shortage, and the price still assumes they come back.
