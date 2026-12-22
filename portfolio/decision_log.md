@@ -10550,3 +10550,5 @@ Interest and investment income on cash was inside the trailing net income while 
 
 ## 2026-12-22 — CRDO — annual-report check (Duet)
 - Checked against the FY2026 annual results (June 1, 2026; same figures as the 10-K): revenue $1,335M, GAAP operating profit $445M after $183M stock pay, net income $472M with only $3.2M of tax, cash and short-term investments $1,443M, no debt, diluted shares 188M. Since then an acquisition lifted goodwill and intangibles to ~$1.35B, cash fell to $873M and diluted shares rose to 195M (as modelled). The old owner earnings ($520M) came from net income, which includes interest on the cash the model counts. Restated unlevered on TTM operating profit $570M at a 15% tax, ~$490M. Buy price changed from $60.57 to $57.22 (intrinsic $88.03, ~9%/yr at $100.83).
+## 2026-12-22 — ABEV (Ambev) — filing check: buy price $1.90 -> $1.93
+- 3Q26 release: normalized EBIT and net cash BRL 19.2bn match; share count corrected to 15,417m; no interest double count.

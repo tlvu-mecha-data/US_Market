@@ -1870,7 +1870,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-117 | ~~CCEP~~ | beverages | neutral | Duet | done | Watch: buy $25.84 vs $113.86 | 2026-12-22 |
 | HCS-118 | ~~FMX~~ | beverages | neutral | Duet | done | Watch: buy $30.49 vs $120.90 | 2026-12-22 |
 | HCS-119 | ~~HLN~~ | food_household | neutral | Duet | done | Watch: buy $3.24 vs $9.27 | 2026-12-22 |
-| HCS-120 | ~~ABEV~~ | beverages | neutral | Duet | done | Watch: buy $1.90 vs $2.62; net cash, BRL risk | 2026-12-22 |
+| HCS-120 | ~~ABEV~~ | beverages | neutral | Duet | done | Watch: buy $1.93 vs $2.62 (filing check); net cash, BRL risk | 2026-12-22 |
 | HCS-121 | ~~ALC~~ | medical_devices | neutral | Duet | done | Watch: buy $30.00 vs $76.80 | 2026-12-22 |
 | HCS-122 | ~~PHG~~ | medical_devices | neutral | Duet | done | Too hard: recall, consent decree | 2026-12-22 |
 | HCS-123 | ~~KOF~~ | beverages | neutral | Duet | done | Watch: buy $44.10 vs $112.10 | 2026-12-22 |

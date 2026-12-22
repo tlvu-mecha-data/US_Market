@@ -17,7 +17,7 @@ market:
   price: 2.62
   price_date: "2026-12-21"
   price_source: "Webull close"
-  diluted_shares_m: 15684
+  diluted_shares_m: 15417   # outstanding 30 Sep 2026 (15,484.7m less 68.2m treasury) [Fact: 3Q26 release]
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026), BRL / 5.168"

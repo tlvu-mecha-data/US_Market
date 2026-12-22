@@ -6,8 +6,8 @@
 | Listing | NYSE ADR; main listing São Paulo |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$1.90** (intrinsic $2.93 × (1 − 35%)) vs $2.62 (Webull close 2026-12-21) |
-| Expected return at today's price | about 10.6%/yr in USD if the real holds |
+| Buy price | **$1.93** (intrinsic $2.98 × (1 − 35%); was $1.90 before the filing check) vs $2.62 (Webull close 2026-12-21) |
+| Expected return at today's price | about 11%/yr in USD if the real holds |
 | Risk | High (currency and Brazil) |
 
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
@@ -35,3 +35,11 @@ Owner earnings ~BRL 18.3bn (~$3.5bn); EV ~$37bn is about 10x, cheap next to othe
 
 The Brazilian real: earnings are in reais, so a weaker real cuts the USD value; also beer volumes are flat and Brazil
 taxes change often [Inference].
+
+## Filing check (2026-12-22, 3Q26 results release, 6-K 29 Oct 2026)
+
+- Normalized operating profit BRL 16.4bn for 9M26 (+4.7%); trailing year ~BRL 22.8bn, as used [Fact: 3Q26 release].
+- Net cash BRL 19.2bn: cash BRL 19.2bn plus investments BRL 2.7bn less debt BRL 2.7bn [Fact: release]. Matches.
+- Interest income (BRL 1.8bn in 9M26) is below operating profit, so cash is not counted twice.
+- Shares 15,417m outstanding (we had 15,684m diluted); buy price up slightly to $1.93 [Fact: release].
+- New buyback of up to 190m shares (~BRL 2.9bn) approved 28 Oct 2026 [Fact: release].
