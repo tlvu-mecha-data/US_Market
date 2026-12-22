@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AEE"
+name: "Ameren Corporation"
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP, EXC, PEG, XEL, ETR, ED, DTE (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # regulated electric and gas in Missouri and Illinois (Illinois regulators tough); rate base +13%/yr to 2031 needs debt and new shares; data-center load
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Ameren Q3 2026 results (8-K Ex. 99.1, Nov 5, 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP and adjusted EPS $2.42 (vs adjusted $2.17). 2026 EPS guide raised to $5.35-5.55; 2027 $5.70-5.90; long-term EPS growth 8-10% a year 2027-31 from $5.80. $38.1B infrastructure plan; rate base +13.3%/yr 2026-31. Dividend payout 45-55%. Missouri electric rate review filed June 2026; Illinois gas rate order under appeal; large-load (data-center) service agreements signed in Missouri. Shares 277M vs 247M in 2019."
+
+market:
+  price: 107.18
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 277
+
+history:
+  - {year: 2019, revenue: 5910, net_income: 828, dividends: , buybacks_net: , equity_end: , d_and_a: 995, capex: }
+  - {year: 2020, revenue: 5794, net_income: 871, dividends: , buybacks_net: , equity_end: , d_and_a: 1075, capex: }
+  - {year: 2021, revenue: 6394, net_income: 990, dividends: , buybacks_net: , equity_end: , d_and_a: 1146, capex: }
+  - {year: 2022, revenue: 7957, net_income: 1074, dividends: , buybacks_net: , equity_end: , d_and_a: 1289, capex: }
+  - {year: 2023, revenue: 7500, net_income: 1152, dividends: , buybacks_net: , equity_end: , d_and_a: 1387, capex: }
+  - {year: 2024, revenue: 7623, net_income: 1182, dividends: , buybacks_net: , equity_end: , d_and_a: 1590, capex: }
+  - {year: 2025, revenue: 8799, net_income: 1456, dividends: , buybacks_net: , equity_end: , d_and_a: 1568, capex: }
+
+financial:
+  bvps: 51.31               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.105    # [Inference] 2026 EPS ~$5.45 / start-2026 BVPS ~$50 = 10.9%; GAAP ~10% 2021-25
+  retention: 0.45           # [Fact-based] dividend ~$3.00 vs EPS ~$5.45 (payout target 45-55%)
+  eps_normalized: 5.45      # [Fact] midpoint of raised 2026 guidance $5.35-5.55
+  growth_1_5: 0.08          # [Fact] 2027 guide +6.4% on 2026 mid; long-term 8-10%; trimmed for new shares
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.75             # [Inference] ~16-17x year-5 EPS; trades ~2.09x book, ~19.7x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

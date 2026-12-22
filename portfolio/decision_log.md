@@ -5374,3 +5374,5 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 ## 2026-12-22 — CNMD (CONMED) — Watch at $14.76 (Duet mid/small lane)
 - Price $43.96 (close 2026-12-21); ~6.7%/yr. Surgical tools, sales flat in 2026, dividend stopped, debt $816m. EV ~14x owner earnings ~$150m. Fails 20c.
+
+Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026 EPS $5.35-5.55 (raised), 2027 $5.70-5.90, long-term 8-10%. Fair P/B 1.15x, intrinsic $58.91, MOS 30%. Expected ~4.0%/yr. 20-cent test borderline fail (~18c).
