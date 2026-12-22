@@ -2218,7 +2218,7 @@ Added 2026-12-22 night (IMS-292 onward): US-listed companies in Webull's industr
 | IMS-365 | ~~ASPN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$22M), 2021 (-$37M), 2022 (-$83M), 2023 (-$46M), 2025 (-$390M); TTM EPS -1.5744; no deep dive | 2026-12-22 |
 | IMS-366 | ~~ISOU~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: uranium explorer; losses 2020 (CAD -$9.5M), 2021 (CAD -$16M), 2022 (CAD -$7.4M), 2023 (CAD -$19M), 2024 (CAD -$42M), 2025 (CAD -$1.1M); TTM EPS -0.0851; no deep dive | 2026-12-22 |
 | IMS-367 | ~~OIS~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$468M), 2021 (-$64M), 2022 (-$9.5M), 2024 (-$11M), 2025 (-$109M); TTM EPS -1.8651; no deep dive | 2026-12-22 |
-| IMS-368 | ~~SGU~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy $6.48 vs $12.84, ~8.1%/yr Filing check 12-22: buy $6.48 → $6.48. | 2026-12-22 |
+| IMS-368 | ~~SGU~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy $4.40 vs $12.84, ~5.9%/yr Filing check 12-22: buy $6.48 → $6.48. | 2026-12-22 |
 | IMS-369 | ~~METC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: met coal miner; losses 2020 (-$4.9M), 2025 (-$51M); TTM EPS -1.0256; no deep dive | 2026-12-22 |
 | IMS-370 | ~~GEVO~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: renewable fuels; losses 2020 (-$40M), 2021 (-$59M), 2022 (-$98M), 2023 (-$66M), 2024 (-$79M), 2025 (-$34M); TTM EPS -0.7704; no deep dive | 2026-12-22 |
 | IMS-371 | ~~SRTA~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$20M), 2021 (-$40M), 2022 (-$27M), 2023 (-$56M), 2024 (-$27M); TTM EPS -0.2887; no deep dive | 2026-12-22 |
@@ -2337,7 +2337,7 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 | IMS-479 | ~~ELE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: metals royalty; losses 2020-24; no deep dive | 2026-12-22 |
 | IMS-480 | ~~FEIM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses FY2022, FY2023, FY2026; no deep dive | 2026-12-22 |
 | IMS-481 | ~~GOLD~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: bullion dealer, EPS $0.71-8.90 with metal demand, $1.1B short-term debt; no deep dive | 2026-12-22 |
-| IMS-482 | ~~MBC~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $2.45 vs $5.43, ~11%/yr (high risk) | 2026-12-22 |
+| IMS-482 | ~~MBC~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $1.35 vs $5.43, ~9.1%/yr (high risk) | 2026-12-22 |
 | IMS-483 | ~~GNK~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk ship owner; no deep dive | 2026-12-22 |
 | IMS-484 | ~~IMC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: rare-earth developer; losses; no deep dive | 2026-12-22 |
 | IMS-485 | ~~KOS~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer; losses 2020, 2021, 2025; no deep dive | 2026-12-22 |

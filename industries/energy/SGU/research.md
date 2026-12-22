@@ -47,3 +47,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 [Reference] FY2026 results summary (Panabee, an AI summary of the company release; company 10-K not read): net income $112.7M including a $56.4M gain on hedges, adjusted EBITDA $152.4M, debt $169.7M (we use $170M). Our owner earnings leave out the hedge gain. No change; TODO: confirm against the 10-K.
 
 Result: buy price $6.48 → $6.48 (intrinsic $16.86 → $16.86; return at today's price 8.1% → 8.1%).
+
+## Filing check (2026-12-22, Duet)
+
+Filing check 2026-12-22: FY2026 release shows operating lease liabilities $93M ($20M current + $74M long-term) not in the debt line; added as debt, with ~$4M after-tax lease interest added back. The $81M non-current asset is captive insurance collateral, so it is not counted as spare cash. Units 32.8M plus 0.33M general-partner units [Reference: FY2026 release].
+
+Result: buy price $6.48 → $4.40 (intrinsic $16.86 → $15.43; return at today's price 8.1% → 5.9%).

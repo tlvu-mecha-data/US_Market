@@ -24,7 +24,7 @@ Retained earnings test 2020–2025: retained 763, net income grew -119 → **-15
 | 2024 | 2,700 | 126 | 77 | 81 | 77 | 0 | 0 | 0 | **126** | 122 |
 | 2025 | 2,735 | 27 | 94 | 78 | 94 | 0 | 0 | 0 | **27** | 43 |
 
-Normalized owner earnings: **250.0** (manual override).
+Normalized owner earnings: **260.0** (manual override).
 
 ## Enterprise value now
 
@@ -33,12 +33,12 @@ Normalized owner earnings: **250.0** (manual override).
 | Price (2026-12-19) | $5.43 |
 | Diluted shares (m) | 203.5 |
 | Market cap | 1,105 |
-| + Debt and leases | 1,231 |
+| + Debt and leases | 1,519 |
 | − Excess cash | 100 |
 | + Minority interest | 0 |
 | − Non-operating assets | 0 |
-| **EV** | **2,236** |
-| **EV/OE** | **8.9x** (OE yield 11.2%) |
+| **EV** | **2,524** |
+| **EV/OE** | **9.7x** (OE yield 10.3%) |
 
 ## Assumptions
 
@@ -51,19 +51,19 @@ Normalized owner earnings: **250.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $10.11 |
-| After 35% margin of safety | $6.57 |
-| Highest price for 20% a year | $2.45 |
-| **Buy price** | **$2.45** |
-| Price now | $5.43: price is 122.0% above the buy price |
-| Expected return at today's price | 11.2% |
+| Intrinsic value per share | $9.32 |
+| After 35% margin of safety | $6.06 |
+| Highest price for 20% a year | $1.35 |
+| **Buy price** | **$1.35** |
+| Price now | $5.43: price is 301.9% above the buy price |
+| Expected return at today's price | 9.1% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 3x | 6x | 9x | 12x | 15x |
 |---|---|---|---|---|---|
-| -2% | $-1.43 | $-0.09 | $1.25 | $2.59 | $3.92 |
-| 0% | $-1.14 | $0.34 | $1.82 | $3.31 | $4.79 |
-| 2% | $-0.82 | $0.81 | $2.45 | $4.08 | $5.72 |
-| 4% | $-0.49 | $1.31 | $3.11 | $4.92 | $6.72 |
-| 6% | $-0.14 | $1.85 | $3.83 | $5.81 | $7.79 |
+| -2% | $-2.68 | $-1.29 | $0.10 | $1.50 | $2.89 |
+| 0% | $-2.38 | $-0.84 | $0.70 | $2.25 | $3.79 |
+| 2% | $-2.05 | $-0.35 | $1.35 | $3.05 | $4.75 |
+| 4% | $-1.70 | $0.17 | $2.04 | $3.92 | $5.79 |
+| 6% | $-1.33 | $0.73 | $2.79 | $4.85 | $6.91 |

@@ -10604,3 +10604,8 @@ Our filing check found the FY2026 figures matched (buy $12.31). The mid/small la
 Checked owner earnings, debt, cash and share counts against the latest filings (Q3 2026, or fiscal year end) for RMD, ADUS, INGR, COO, ENSG, ELV, DVA, UHS, CVS (ALGN done earlier; HCS-lane names left to that lane). Two small fixes for interest on cash counted twice: ResMed owner earnings $1,550M -> $1,510M (buy $148.01 -> $144.28, -2.5%); CVS $12,300M -> $12,213M (buy $28.46 -> $27.94, -1.8%). All others held. None at or below its buy price.
 ## 2026-12-22 — CHCI — annual-report check (Duet)
 - Checked against the FY2025 annual results (Mar 16, 2026; 10-K filed Mar 17): revenue $62.9M, operating profit $11.9M after $1.1M stock pay, net income $17.1M lifted by a $4.2M tax benefit (deferred tax assets now $18.9M, counted at zero); cash $31.3M, no debt; diluted shares 10.47M, no buybacks. Owner earnings $10M (operating profit ~$12M, trimmed for tax later) match. Buy price $11.81 held.
+
+## 2026-12-22 — Filing check: MBC, GENC, SGU, ARTNA (Duet)
+- MBC: $288M of operating leases added to debt; buy price $2.45 → $1.35 (price $5.43, ~9.1%/yr). Net debt 4.3x EBITDA per management.
+- SGU: $93M of operating leases added; $81M captive insurance collateral is not spare cash; buy price $6.48 → $4.40 (price $12.84, ~5.9%/yr).
+- GENC and ARTNA: debt, cash and share count match the latest quarter; no change.

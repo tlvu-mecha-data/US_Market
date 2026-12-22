@@ -1,5 +1,6 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions.
 # OE basis: [Inference] owner earnings to the whole firm. Fiscal (Sep) profit 2021-26 $88M, 35, 32, 35, 74, 113 (~$63M average); cash from operations less capex ~$55-100M a year 2024-26. Equity owner earnings taken as ~$55M plus after-tax interest ~$9M.
+# Filing check 2026-12-22: FY2026 release shows operating lease liabilities $93M ($20M current + $74M long-term) not in the debt line; added as debt, with ~$4M after-tax lease interest added back. The $81M non-current asset is captive insurance collateral, so it is not counted as spare cash. Units 32.8M plus 0.33M general-partner units [Reference: FY2026 release].
 ticker: SGU
 name: Star Group LP
 industry: energy
@@ -19,7 +20,7 @@ market:
 balance_sheet:
   short_term_debt: 0
   long_term_debt: 170
-  lease_liabilities: 0
+  lease_liabilities: 93
   cash: 20
   short_term_investments: 0
   operating_cash_needed: 25
@@ -33,7 +34,7 @@ history:
 - {year: 2025, revenue: 1784, net_income: 74, dividends: 26, buybacks_net: 16, equity_end: , d_and_a: 36, capex: 15, sbc: 0}
 - {year: 2026, revenue: 1958, net_income: 113, dividends: 27, buybacks_net: 6, equity_end: 379, d_and_a: 35, capex: 18, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 64
+  normalized_owner_earnings: 68
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

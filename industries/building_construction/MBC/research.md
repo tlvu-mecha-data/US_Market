@@ -41,3 +41,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** Cheap if the merger works and housing recovers, but debt is high and the figures after the merger are only two quarters old. High risk.
+
+## Filing check (2026-12-22, Duet)
+
+Filing check 2026-12-22: Q3 2026 release shows operating lease liabilities $288M ($56M current + $232M long-term) not in the debt line; added as debt, with ~$10M after-tax lease interest added back to owner earnings. Management gives net debt $1,091M, 4.3x adjusted EBITDA; synergy target over $100M a year by year three [Reference: Q3 2026 release].
+
+Result: buy price $2.45 → $1.35 (intrinsic $10.11 → $9.32; return at today's price 11.2% → 9.1%).
