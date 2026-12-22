@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NI"
+name: "NiSource Inc."
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Gas utilities in six states (Columbia Gas) plus NIPSCO electric/gas in Indiana; big data-center buildout via GenCo; 19.9% of NIPSCO sold to Blackstone (minority interest); new shares for capex
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; NiSource Q3 2026 results (8-K Ex. 99.1, Oct 28 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP and adjusted EPS $0.27 (vs $0.19-0.20). YTD adjusted $1.49 vs $1.38. 2026 adjusted EPS upper half of $2.02-2.07; 2027 $2.22-2.30. Base plan EPS growth 6-8% through 2033; with data-center (GenCo) investment 10-11% CAGR 2027-2033. Capex $40B 2027-2033 ($32B base + $8B data center). New Microsoft agreement for GenCo. Equity needs not in release (TODO). 2020 loss from Greater Lawrence gas explosion costs and Columbia of Massachusetts sale."
+
+market:
+  price: 42.91
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 481
+
+history:
+  - {year: 2019, revenue: 5209, net_income: 328, dividends: , buybacks_net: , equity_end: , d_and_a: 717, capex: }
+  - {year: 2020, revenue: 4682, net_income: -73, dividends: , buybacks_net: , equity_end: , d_and_a: 726, capex: }
+  - {year: 2021, revenue: 4900, net_income: 530, dividends: , buybacks_net: , equity_end: , d_and_a: 748, capex: }
+  - {year: 2022, revenue: 5851, net_income: 749, dividends: , buybacks_net: , equity_end: , d_and_a: 821, capex: }
+  - {year: 2023, revenue: 5505, net_income: 661, dividends: , buybacks_net: , equity_end: , d_and_a: 908, capex: }
+  - {year: 2024, revenue: 5455, net_income: 738, dividends: , buybacks_net: , equity_end: , d_and_a: 1043, capex: }
+  - {year: 2025, revenue: 6642, net_income: 927, dividends: , buybacks_net: , equity_end: , d_and_a: 1168, capex: }
+
+financial:
+  bvps: 19.96               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.105    # [Inference] 2026 adjusted EPS ~$2.06 / start-2026 BVPS ~$19.3 = ~10.7%; trimmed
+  retention: 0.42           # [Fact-based] dividend ~$1.20 vs EPS ~$2.06
+  eps_normalized: 2.06      # [Fact] upper half of 2026 adjusted guidance $2.02-2.07
+  growth_1_5: 0.09          # [Fact] 2027 guide ~+10%; 10-11% CAGR with data centers, 6-8% base; trimmed
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.9              # [Inference] ~17x year-5 EPS; trades ~2.15x book, ~20.8x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

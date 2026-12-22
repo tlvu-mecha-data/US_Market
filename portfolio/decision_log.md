@@ -5833,3 +5833,4 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 - Price $18.37 (Webull close 2026-12-19). EV ~$7.0bn is ~22x owner earnings (~$320m before interest, inferred from 2026 cash flow after the PotlatchDeltic merger). 5.7% dividend yield. Expected ~3.4%/yr.
 - Timberland is a durable asset but returns on it are low; the merger adds lumber mills.
 - Main risk: lumber and log prices tied to housing starts, plus lumpy land sales. Write-up: industries/real_estate/RYN/.
+Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 adjusted EPS upper half of $2.02-2.07, 2027 $2.22-2.30, 6-8% base growth / 10-11% with data centers, $40B capex 2027-33. Fair P/B 1.12x, intrinsic $22.32, MOS 30%. Expected ~4.8%/yr. 20-cent test borderline (share count up ~28% since 2019).
