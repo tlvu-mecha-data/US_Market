@@ -7712,3 +7712,6 @@ Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.
 ## 2026-12-22 — CQP — Watch $20.77 vs $61.13; ~14.7x owner earnings; ~4.6%/yr; pays out all
 - Biggest risk: $14.4B debt; GP incentive share; controlled by Cheniere
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — RBBN — Too hard (Duet)
+- RBBN: Too hard. Operating losses in 2026; 2025 profit was a tax benefit.
+- Revisit: Two years of GAAP operating profit above ~8% of revenue without tax benefits.
