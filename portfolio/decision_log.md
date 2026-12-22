@@ -6251,3 +6251,10 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
 - Price $26.25 (Dec 21 close), ~2% above buy, ~19%/yr expected. High risk, MOS 40%.
 - Owner earnings ~RMB32B (2025 RMB19.6B hit by food-delivery war; 2024 RMB41.4B). Net cash RMB204.5B less debt RMB73.7B, keeping RMB60B for supplier needs. At run-rate ~RMB27B, buy ~$22.56.
 - Duet consumer discretionary lane (row 91g).
+## 2026-12-22 — ENS (EnerSys) — Watch at $81.09 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $81.09 (20%-a-year price; intrinsic $159.05). Price $136.43 (2026-12-19); ~8.3%/yr expected.
+- Why: industrial and backup-power batteries, margin ~7% -> ~15%, ~13x earnings, buybacks, low debt; ~1/4 of operating profit is
+  45X tax credits that phase down after 2029 (only partly counted); 20c passes (28c).
+- Method: EV/owner earnings ~$395M; EV ~$5.6B = ~14x; growth 5%, exit 12x, MOS 30%. Webull FY2021-26 and TTM.
+- Review on: Q3 FY2027 results (Feb 2027).

@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Oct 2026 operating profit 515 + one-off costs 58 = ~573 (15% margin). That includes US factory tax
+# credits (45X), roughly $150M a year [Reference], which phase down after 2029, so only about a fifth is counted: ~450 x (1-0.20)
+# = ~360 + deal amortisation ~35 (est.) = ~395. Capex (~80-120) about equals depreciation.
+ticker: ENS
+name: EnerSys
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (years end 31 Mar), quarters to Oct 2026, Oct 2026 balance sheet, Webull price; equity approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Industrial batteries and chargers for forklifts, backup power for telecom
+  networks and data centres, and batteries for defence and aerospace [Reference]. Profit includes US factory tax credits (45X) that
+  step down from 2030 [Reference]. Debt 815 vs cash 276 at Oct 2026; shares 43M (FY2021) to ~37M.
+market:
+  price: 136.43
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 37
+balance_sheet:
+  short_term_debt: 29
+  long_term_debt: 786
+  lease_liabilities: 0
+  cash: 276
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 4
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2978, net_income: 143, dividends: 30, buybacks_net: -9, equity_end: 1700, d_and_a: 94, capex: 70, sbc: 0}
+- {year: 2022, revenue: 3357, net_income: 144, dividends: 29, buybacks_net: 155, equity_end: 1650, d_and_a: 96, capex: 74, sbc: 0}
+- {year: 2023, revenue: 3709, net_income: 176, dividends: 29, buybacks_net: 19, equity_end: 1750, d_and_a: 91, capex: 89, sbc: 0}
+- {year: 2024, revenue: 3582, net_income: 269, dividends: 34, buybacks_net: 85, equity_end: 1850, d_and_a: 92, capex: 86, sbc: 0}
+- {year: 2025, revenue: 3618, net_income: 364, dividends: 37, buybacks_net: 145, equity_end: 1950, d_and_a: 101, capex: 121, sbc: 0}
+- {year: 2026, revenue: 3751, net_income: 294, dividends: 38, buybacks_net: 329, equity_end: 1900, d_and_a: 114, capex: 80, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 395
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
