@@ -732,8 +732,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-075 | ~~NOV~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.72 (price $17.64, ~1.5%/yr) | 2026-12-22 |
 | IMS-076 | ~~HXL~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $33.86 (price $81.22, ~2.7%/yr) | 2026-12-22 |
 | IMS-077 | ~~TKR~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $52.64 (price $108.13, ~6.3%/yr) | 2026-12-22 |
-| IMS-078 | SARO | aerospace_defense | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: StandardAero, Inc., public float $4.5B | 2026-12-22 |
-| IMS-079 | POR | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: PORTLAND GENERAL ELECTRIC CO /OR/, public float $4.4B | 2026-12-22 |
+| IMS-078 | ~~SARO~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $13.22 (price $29.23, ~5.7%/yr) | 2026-12-22 |
+| IMS-079 | POR | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: PORTLAND GENERAL ELECTRIC CO /OR/, public float $4.4B | 2026-12-22 |
 | IMS-080 | SR | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: SPIRE INC, public float $4.4B | 2026-12-22 |
 | IMS-081 | ST | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Sensata Technologies Holding plc, public float $4.3B | 2026-12-22 |
 | IMS-082 | HRI | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: HERC HOLDINGS INC, public float $4.3B | 2026-12-22 |

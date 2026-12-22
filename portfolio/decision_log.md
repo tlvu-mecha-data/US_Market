@@ -5844,3 +5844,10 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 ## 2026-12-22 — RBRK — Too hard, reference buy price $49.24
 - Biggest risk: Losses; stock pay; valuation
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — SARO (StandardAero) — Watch at $13.22 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $13.22 (20%-a-year price; intrinsic $25.18). Price $29.23 (2026-12-19); ~5.7%/yr expected.
+- Why: engine overhaul with steady, growing demand; ~10% margin, cash flow well below profit as receivables rise, $2.5B debt,
+  listed Oct 2024 with Carlyle still selling.
+- Method: EV/owner earnings ~$545M; EV ~$12.0B = ~22x; growth 8%, exit 16x, MOS 30%. Webull FY2022-25 and TTM.
+- Review on: Q4 2026 results (Feb-Mar 2027).
