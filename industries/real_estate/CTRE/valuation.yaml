@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Run-rate pre-interest owner earnings: TTM net income ~$407M (EPS $1.58 x 257M) less ~$30M gains + 85% of D&A (~$130M run-rate, $110M) + interest (~$80M) = ~$560M.
+ticker: CTRE
+name: CareTrust REIT, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet fifth group). Healthcare REIT owning skilled-nursing and senior-housing buildings leased to operators on long triple-net leases, plus mortgage loans to operators;
+  expanded into the UK (Care REIT, 2025) [Reference]. Grew fast by issuing shares: diluted shares 97M (2022) to 257M (Sep 2026) [Fact, Webull]. Revenue $196M (2022) to $476M (2025); net income -$8M to $320M
+  (2025 incl. $32M sale gains). Debt $2,070M, cash $480M, notes receivable $557M at Sep 30, 2026 [Fact, Webull].'
+market:
+  price: 39.25
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 258
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2070
+  lease_liabilities: 0
+  cash: 480
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 40
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: 196.1
+  net_income: -7.5
+  d_and_a: 50.3
+  dividends: 106.0
+- year: 2023
+  revenue: 217.8
+  net_income: 53.7
+  d_and_a: 51.2
+  dividends: 119.0
+- year: 2024
+  revenue: 296.3
+  net_income: 125.1
+  d_and_a: 56.8
+  dividends: 180.0
+- year: 2025
+  revenue: 476.4
+  net_income: 320.5
+  d_and_a: 92.9
+  dividends: 274.0
+assumptions:
+  normalized_owner_earnings: 560
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.07
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

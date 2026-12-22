@@ -10718,3 +10718,9 @@ H1 2026 6-K: operating income $43.3M, double H1 2025. Normal operating profit se
 
 ## 2026-12-22 — BDC filing check (Duet)
 - $114M operating leases added, shares 39.45M; buy price $52.73 → $50.85 (price $105.56, ~10.3%/yr).
+## 2026-12-22 — CTRE (CareTrust REIT, Inc.) — Watch at $21.82 (Duet)
+
+- Decision: Watch. Buy price $21.82. Price $39.25; ~~8%/yr expected.
+- Why: Low-debt healthcare REIT, but priced for growth
+- Method: EV / owner earnings, REIT version
+- Review on: next annual results (early 2027).

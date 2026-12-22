@@ -2507,8 +2507,8 @@ Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (We
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| 86-1 | CTRE | real_estate | neutral | Duet | in progress | No write-up yet: CareTrust REIT (skilled nursing and senior housing), $10.1B | 2026-12-22 |
-| 86-2 | MAC | real_estate | neutral | Duet | open | No write-up yet: Macerich (mall REIT), $6.5B | 2026-12-22 |
+| 86-1 | ~~CTRE~~ | real_estate | neutral | Duet | done | 86-1 | 2026-12-22 |
+| 86-2 | MAC | real_estate | neutral | Duet | in progress | No write-up yet: Macerich (mall REIT), $6.5B | 2026-12-22 |
 | 86-3 | OUT | real_estate | neutral | Duet | open | No write-up yet: OUTFRONT Media (billboard REIT), $6.0B | 2026-12-22 |
 | 86-4 | ACT | insurance | neutral | Duet | open | No write-up yet: Enact Holdings (mortgage insurer, ~81% Genworth), $5.6B | 2026-12-22 |
 | 86-5 | MAIN | asset_managers_brokers | neutral | Duet | open | No write-up yet: Main Street Capital (internally managed BDC), $5.5B | 2026-12-22 |
