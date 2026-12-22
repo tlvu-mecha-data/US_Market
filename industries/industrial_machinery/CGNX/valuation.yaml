@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] cyclical (factory automation and logistics spending): operating margin 15.6% (2023) to 30% (2021), 25% TTM.
+# Mid-cycle ~22% x ~1,100 revenue = ~242 x (1-0.18) = ~198 + deal amortisation ~15 (est.) = ~213; stock pay (~$50M, est.) is
+# already in operating profit and not taken off again. Capex tiny (~$10-20M) below depreciation.
+ticker: CGNX
+name: Cognex Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Machine vision cameras, barcode readers and software for factories and
+  warehouses [Reference]. No debt; cash and investments 696 short term plus 150 long term at Q3 2026.
+market:
+  price: 50.24
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 170
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 696
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 150
+history:
+- {year: 2020, revenue: 811, net_income: 176, dividends: 391, buybacks_net: -75, equity_end: 1500, d_and_a: 27, capex: 13, sbc: 0}
+- {year: 2021, revenue: 1037, net_income: 280, dividends: 43, buybacks_net: 98, equity_end: 1650, d_and_a: 20, capex: 15, sbc: 0}
+- {year: 2022, revenue: 1006, net_income: 216, dividends: 46, buybacks_net: 194, equity_end: 1620, d_and_a: 20, capex: 20, sbc: 0}
+- {year: 2023, revenue: 838, net_income: 113, dividends: 49, buybacks_net: 77, equity_end: 1620, d_and_a: 22, capex: 23, sbc: 0}
+- {year: 2024, revenue: 915, net_income: 106, dividends: 52, buybacks_net: 66, equity_end: 1570, d_and_a: 33, capex: 15, sbc: 0}
+- {year: 2025, revenue: 994, net_income: 114, dividends: 55, buybacks_net: 152, equity_end: 1560, d_and_a: 31, capex: 9, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 213
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

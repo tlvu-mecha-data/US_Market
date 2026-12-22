@@ -709,8 +709,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-065 | ~~VNT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $17.94 (price $42.95, ~4.7%/yr) | 2026-12-22 |
 | IMS-066 | ~~SWX~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $22.43 (price $81.73, ~3.9%/yr) | 2026-12-22 |
 | IMS-067 | ~~ROAD~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.54 (price $74.23, ~0.3%/yr) | 2026-12-22 |
-| IMS-068 | CGNX | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: COGNEX CORP, public float $5.3B | 2026-12-22 |
-| IMS-069 | ORA | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ORMAT TECHNOLOGIES, INC., public float $5.1B | 2026-12-22 |
+| IMS-068 | ~~CGNX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $18.86 (price $50.24, ~0.8%/yr) | 2026-12-22 |
+| IMS-069 | ORA | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: ORMAT TECHNOLOGIES, INC., public float $5.1B | 2026-12-22 |
 | IMS-070 | HESM | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Hess Midstream LP, public float $5.0B | 2026-12-22 |
 | IMS-071 | AAON | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: AAON, INC., public float $5.0B | 2026-12-22 |
 | IMS-072 | MIR | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Mirion Technologies, Inc., public float $4.8B | 2026-12-22 |

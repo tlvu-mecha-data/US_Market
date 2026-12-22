@@ -5566,3 +5566,10 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Method: unlevered owner earnings ~$0.90B, EV/OE 15.3x, growth 5%, exit 14x, MOS 30%.
 - Review on: Q1 FY27 results (Mar 2027) and CEO hire.
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — CGNX (Cognex) — Watch at $18.86 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $18.86 (intrinsic $29.02 mid-cycle less 35%). Price $50.24 (2026-12-19); ~0.8%/yr expected.
+- Why: machine vision with ~67% gross margin, no debt, ~$850M cash; sales cyclical (2021 peak, 2023 trough), net income below 2021;
+  nothing retained to test (paid out more than earned).
+- Method: mid-cycle EV/owner earnings ~$213M; EV ~$7.8B = ~37x; growth 8%, exit 22x, MOS 35%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
