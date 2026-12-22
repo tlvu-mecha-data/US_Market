@@ -6450,3 +6450,9 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
   guidance means the market expects much worse; debt $1.03B vs ~$0.25B market value.
 - Method: reference EV/owner earnings ~$220M, no growth, exit 8x, MOS 50%.
 - Look again when: Q4 2026 results and the new CEO's plan, with contract terms and debt maturities clear.
+## 2026-12-22 — BCS (Barclays PLC (ADR)) — Watch at $17.53 (Duet)
+
+- Decision: Watch. Buy price $17.53. Price $20.675; ~16.6/yr expected.
+- Why: Low-return bank at 0.68x book; ~17% a year; 18% above buy price.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
