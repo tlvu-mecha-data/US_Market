@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RICK"
+name: "RCI Hospitality Holdings, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "Management integrity: CEO and other executives indicted by the New York Attorney General (Sep 2025) for an alleged ~$8M sales-tax fraud and bribery of a state tax auditor; plus yearly write-offs"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end 30 Sep), quarters FY2026, balance sheets, price, news; NY Attorney General press release (Sep 2025). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Adult nightclubs (Rick's Cabaret and others) and Bombshells sports-bar restaurants [Reference]. NY Attorney General indicted RCI and executives incl. CEO Eric Langan for an alleged multimillion-dollar sales-tax fraud and bribery scheme (Sep 2025) [Fact: ag.ny.gov press release]. One-off charges (mostly write-downs) every year: $10.5M, $7.9M, $0.7M, $15.6M, $36.6M, $5.9M, $12.4M FY2020-26 [Fact, Webull]. Debt $233M (Sep 2026). Valuation run for reference only."
+
+market:
+  price: 22.235            # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 7.64   # Q4 FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 24.6
+  long_term_debt: 208.4
+  lease_liabilities: 0
+  cash: 24.1
+  short_term_investments: 0
+  operating_cash_needed: 10   # [Inference]
+  minority_interest: 2.6
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 195.3, net_income: 30.3, dividends: 1.4, buybacks_net: 1.8, equity_end: 179.8, d_and_a: 8.2, capex: 13.5, sbc: , interest_expense: 10.4, other_adjustments: 7.9}
+  - {year: 2022, revenue: 267.6, net_income: 46.0, dividends: 1.8, buybacks_net: 15.1, equity_end: 241.3, d_and_a: 12.4, capex: 24.0, sbc: , interest_expense: 11.2, other_adjustments: 0.7}
+  - {year: 2023, revenue: 293.8, net_income: 29.2, dividends: 2.1, buybacks_net: 2.2, equity_end: 281.6, d_and_a: 15.2, capex: 40.4, sbc: , interest_expense: 15.2, other_adjustments: 15.6}
+  - {year: 2024, revenue: 295.6, net_income: 3.0, dividends: 2.3, buybacks_net: 20.6, equity_end: 263.4, d_and_a: 15.4, capex: 24.6, sbc: , interest_expense: 16.2, other_adjustments: 36.6}
+  - {year: 2025, revenue: 279.4, net_income: 10.8, dividends: 2.5, buybacks_net: 11.9, equity_end: 261.1, d_and_a: 15.1, capex: 14.5, sbc: , interest_expense: 15.8, other_adjustments: 5.9}
+  - {year: 2026, revenue: 284.9, net_income: 2.1, dividends: 2.4, buybacks_net: 13.3, equity_end: 235.0, d_and_a: 17.4, capex: 8.4, sbc: , interest_expense: 17.1, other_adjustments: 12.4}
+
+assumptions:
+  normalized_owner_earnings: 34    # UNLEVERED [Inference]. Operating profit before write-downs ~$44M (FY2026) less ~$4M for write-downs that recur
+                                   # = ~$40M x 0.77 after tax = ~$31M; D&A ~$17M above upkeep capex ~$14M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

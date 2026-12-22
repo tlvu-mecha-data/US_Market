@@ -8271,3 +8271,10 @@ Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemal
 - Price $10.17 (Webull 2026-12-22). Owner earnings ~$48M; EV ~$0.51B (~10.5x). Expected ~14%/yr.
 - Main risk: thin GAAP profit and dependence on one TV-platform partner in a crowded ad-tech market.
 - Write-up: industries/internet_platforms/NEXN/.
+
+
+## 2026-12-22 — RICK: Too hard
+
+- Decision: **Too hard** (management integrity). Price $22.24 (Dec 21 close).
+- Why: NY Attorney General indicted the CEO and other executives (Sep 2025) over an alleged sales-tax fraud and bribery scheme; write-downs every year; debt $233M.
+- Plain-English doc: pending (Claude Docs daily limit).
