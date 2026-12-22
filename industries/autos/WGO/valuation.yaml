@@ -11,7 +11,7 @@ risk: high                 # recreational vehicles (Winnebago, Grand Design towa
                            # sold through dealers [Reference]; very cyclical, demand fell by about half after the 2021-22 boom
 tailwind: negative         # RV demand weak since 2023 with high interest rates; dealers cutting stock [Inference]
 updated: "2026-12-22"
-source: "Webull annual statements FY2019-FY2026 (fiscal years end late August) and Q1 FY2027 (Nov 2026); Webull price. Company 10-K not read (lean pass)"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late August) and Q1 FY2027 (Nov 2026); Webull price. Q1 FY2027 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Cyclical: valued on owner earnings normalized over the cycle, not the FY2021-22 peak ($583M operating profit in FY2022) or the trough. FY2024 included $63M of one-off charges (Webull unusual; reason not read). Q1 FY2027 (reported Dec 18, 2026) was a $6M loss. Debt cut from $706M (FY2024) to $444M. Dividend $1.44/yr is more than the last year's profit."
 
 market:

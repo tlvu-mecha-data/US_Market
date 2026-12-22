@@ -68,3 +68,7 @@ From FY2019 to FY2026 the company kept ~$600M of profit (net of dividends and bu
 
 ## Correction (2026-12-22)
 - Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $35.25 -> $40.85, buy price $12.95 -> $16.00. Owner earnings now ~$117M; expected return at the current price ~14.4% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.
+
+## Filing check (2026-12-22)
+- [Fact] Q1 FY2027 results (8-K exhibit 99.1, Dec 2026, quarter to Nov 28 2026): revenue $633.1M (-9.9%), operating loss $2.4M, net loss $6.2M, stock pay $4.6M, D&A $15.2M, cash $101.8M, debt $443.8M net ($450M gross), diluted shares 28.5M, buybacks $1.7M. FY2027 guide: revenue $2.55-2.70B, GAAP EPS $0.55-1.15.
+- Starting figure: mid-cycle operating profit (~$150M on ~$3.0B sales, after stock pay); debt, cash and shares match. **Buy price holds at $16.00**, but FY2027 is a trough year (guided GAAP net income only ~$16-33M), so the price rests on RV demand returning to mid-cycle.
