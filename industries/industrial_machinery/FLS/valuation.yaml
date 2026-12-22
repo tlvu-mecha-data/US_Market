@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] 2026 run rate: Q1-Q3 2026 operating profit 417 + one-off costs 90 = 507 for nine months, ~680 a year
+# (~14.5% margin) x (1-0.22) = ~530 + deal amortisation ~35 (est.) - stock pay ~30 (est.) = ~535. Capex (71 in 2025) is
+# below depreciation (~95); maintenance set to depreciation. 2025 net income includes a ~$250M one-off gain (other income).
+ticker: FLS
+name: Flowserve Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years before 2026 approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Pumps, valves and seals for oil and gas, chemicals, power and water,
+  with a large spare-parts and repair business [Reference]. Debt 2,057 vs cash 742 at Q3 2026.
+market:
+  price: 82.75
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 128
+balance_sheet:
+  short_term_debt: 10
+  long_term_debt: 2047
+  lease_liabilities: 0
+  cash: 742
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 72
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 3728, net_income: 130, dividends: 104, buybacks_net: 32, equity_end: 1950, d_and_a: 101, capex: 57, sbc: 0}
+- {year: 2021, revenue: 3541, net_income: 126, dividends: 105, buybacks_net: 18, equity_end: 2000, d_and_a: 100, capex: 55, sbc: 0}
+- {year: 2022, revenue: 3615, net_income: 189, dividends: 105, buybacks_net: 0, equity_end: 1850, d_and_a: 91, capex: 76, sbc: 0}
+- {year: 2023, revenue: 4321, net_income: 187, dividends: 105, buybacks_net: 0, equity_end: 2000, d_and_a: 84, capex: 67, sbc: 0}
+- {year: 2024, revenue: 4558, net_income: 283, dividends: 110, buybacks_net: 20, equity_end: 2200, d_and_a: 86, capex: 81, sbc: 0}
+- {year: 2025, revenue: 4729, net_income: 346, dividends: 110, buybacks_net: 255, equity_end: 2250, d_and_a: 95, capex: 71, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 535
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
