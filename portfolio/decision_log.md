@@ -11584,3 +11584,6 @@ Good Times Restaurants. Owner earnings ~$1.3M (FY2022-25 operating profit before
 - Price $17.83 (Webull 2026-12-22). Second look: cloud loan and account-opening software for banks at ~39.9x owner earnings (was Too hard). Expected ~-9%/yr.
 - Main risk: bank tech budgets tightening, or Salesforce platform changes.
 - Write-up: industries/software/NCNO/.
+
+## 2026-12-22 — ARW — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Arrow: Q3 2026 release read; record sales $10.7B and Q4 guided higher (near a cycle peak), Q3 operating cash -$441M from working capital; mid-cycle owner earnings held. Buy price $90.85 → $90.85.

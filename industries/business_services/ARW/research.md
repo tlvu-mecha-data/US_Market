@@ -57,3 +57,9 @@ Chip inventory cycles (2023-24 glut), suppliers cutting distributors out, China 
 ## 5. Valuation
 
 See `valuation.yaml` and `valuation.md`. ~$11.5B EV on ~$990M mid-cycle unlevered owner earnings (~11.6x). Intrinsic $227.89; buy price **$90.85**; expected **~7.9%/yr** at $172.88. **Watch.**
+
+## Filing check (2026-12-22, Duet): Q3 2026 results release
+
+[Fact: 8-K Ex. 99.1] Q3 2026 sales $10,718M (+39%); operating income $430.3M GAAP, $436.1M non-GAAP; EPS $6.17 GAAP. Q4 2026 guidance: sales $11.55-12.15B, EPS $6.25-6.45 GAAP. Operating cash flow -$441.4M in Q3 (working capital build), +$576.7M in nine months. Buybacks $174.5M in nine months. Restructuring and integration $65.8M in nine months; intangible amortization only ~$19M a year. Debt ~$2,752M, cash $215.6M. [Inference] The company is near a cycle peak (run rate ~$1.7-1.9B of operating profit vs ~$1.25B mid-cycle); mid-cycle owner earnings held at $990M. Working capital needs in an upswing eat cash, as Q3 shows.
+
+Result: buy price $90.85 → $90.85 (intrinsic $227.89 → $227.89; return at today's price 7.9% → 7.9%).
