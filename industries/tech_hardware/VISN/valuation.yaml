@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VISN"
+name: "Vistance Networks, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # what is left of CommScope after selling its cable and connectivity arm to Amphenol (Jan 2026): RUCKUS Wi-Fi and switching, and Aurora cable-TV access equipment; only three quarters of history in this shape
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and snapshot; CommScope closing release (Jan 12, 2026, via Nasdaq) (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier for having just sold most of the business). CommScope sold its Connectivity and Cable Solutions arm to Amphenol, repaid all debt and the Carlyle preferred, renamed itself Vistance Networks (Jan 14, 2026) and said it would pay out at least $10 a share [Reference: company release]. The rest: revenue ~$320M a quarter (Q2-Q3 2026; Q1 $472M incl. part of the sold arm [Inference]); operating profit -$9M (Q2, after $8M of charges) and $23M (Q3) after ~$19M a quarter of D&A, mostly acquired amortization. Cash $683M, no debt, equity $2.23B (intangibles $0.93B). Share count unclear on Webull: 173.3M (balance sheet), 194.5M (outstanding), 203.6M (total, used)."
+
+market:
+  price: 4.65             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 203.6   # Webull total shares, the largest count shown (balance sheet 173.3M)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 683.1
+  short_term_investments: 0
+  operating_cash_needed: 120
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2026, revenue: , net_income: 299, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 55  # UNLEVERED. Operating profit before charges and acquired amortization ~$18M (Q2) and ~$37M (Q3) = ~$110M a year, less ~$20M capex = ~$90M x (1 - 21% tax) = ~$70M; cut to ~$55M because there are only two clean quarters [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02               # [Inference] Wi-Fi 7 upgrades vs cable-TV spending cycles
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 8                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

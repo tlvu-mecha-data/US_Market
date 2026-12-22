@@ -11327,3 +11327,7 @@ WRBY (Warby Parker Inc.). Too hard: operating losses 2023-2025 ($-72M to $-5M); 
 
 ## 2026-12-22 — KRUS — Too hard (Duet, mid/small consumer)
 KRUS (Kura Sushi USA, Inc.). Too hard: operating losses every year FY2024-2026 (Aug years) while it opens restaurants; Japanese parent controls it. Not valued. Source: Webull. Details: industries/restaurants_leisure/KRUS/.
+## 2026-12-22 — VISN (Vistance) — Watch, buy price $3.88 (Duet)
+- Price $4.65 (Webull 2026-12-22). Second look: ex-CommScope with $683M cash and ~$55M owner earnings at ~7x EV. Expected ~16%/yr.
+- Main risk: losses in the remaining units eating the cash, or the share count being higher than shown.
+- Write-up: industries/tech_hardware/VISN/.
