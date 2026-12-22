@@ -34,3 +34,9 @@ Office and multifamily CRE losses; deposit costs; Buffett-era culture continuing
 
 ## 5. Decision
 **Watch, buy price $134.02.** One of the better-run regionals at a fair price; buy below ~$134.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 earnings release (finviz copy): net income $775M, $732M to common; diluted EPS $5.04 ($5.08 on a tangible basis); return on average tangible common equity 17.3%; tangible equity per common share $115.88; common equity per share $174.95; preferred stock $3,017M; CET1 10.16%; net charge-offs 0.35%; nonaccrual loans 0.90% of loans. No regulatory order mentioned; small Visa litigation loss-sharing cost.
+- [Inference] Our tangible common book of $115.77 matches the reported $115.88 and already leaves out preferred stock. Normalised EPS $17.4 (vs Q3 annualised ~$20) and 15% ROE (vs 17.3% reported) stay conservative.
+- Result: buy price **$134.02 held**; ~11% a year at $188.05. Still Watch.

@@ -11237,3 +11237,7 @@ ADNT (Adient plc). Too hard: car-seat maker with ~2% operating margin and net lo
 
 ## 2026-12-22 — COUR — Too hard (Duet, mid/small consumer)
 COUR (Coursera, Inc.). Too hard: operating losses every year 2023-2025; online learning priced against free AI tools. Not valued. Source: Webull. Details: industries/business_services/COUR/.
+## 2026-12-22 — MTB — filing check (Duet)
+
+- Buy $134.02 held. Q3 2026 tangible equity per share $115.88 matches our $115.77 (preferred already excluded); earnings above our normalised figure. Still Watch.
+
