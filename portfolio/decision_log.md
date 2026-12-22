@@ -11843,3 +11843,7 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 ## 2026-12-22 — ZIP — second look, stays Too hard (Duet)
 
 - ZipRecruiter: TTM GAAP operating profit ($4.0M, -$1.5M, $63.4M, $11.6M) includes a $59M one-off gain in Q2 2026; without it, ~$18M on ~$462M revenue. Equity below zero after buybacks and debt. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — NLST — second look, stays Too hard (Duet)
+
+- Netlist: one strong quarter (Q3 2026 operating profit $40.6M, gross margin jumping from ~21% to ~66%, plus a $44M tax benefit) after years of losses; earlier 2026 quarters made $1-9M. Looks like a one-off payment [Inference], not steady earnings. No owner earnings to value yet. Stays Too hard. Source: Webull quarters and latest balance sheet.
