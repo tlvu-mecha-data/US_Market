@@ -11402,3 +11402,5 @@ TDUP (ThredUp Inc.). Too hard: operating losses every year 2023-2025. Not valued
 
 ## 2026-12-22 — ACM — Too hard kept, reference buy price added (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
 AECOM: still Too hard after a first deep dive. Normal operating profit before charges is ~$1.0B (FY2024-25 ran $0.93-1.09B), but project losses keep coming back (gross loss in the Jun 2026 quarter; charges in FY2020 and FY2023). Reference: ~$12.2B EV on ~$700M unlevered owner earnings after an allowance for project losses (~17x); intrinsic $71.50, buy price $35.84 vs $81.55 (Dec 22), ~4.5%/yr. Debt $2.72B, cash $1.24B (Sep 2026). Webull only; 10-K TODO.
+## 2026-12-22 — CATO — Too hard (Duet, mid/small consumer)
+CATO (The Cato Corporation). Too hard: operating losses every year FY2024-2026 (Jan years) with sales falling; the dividend was stopped. Not valued. Source: Webull. Details: industries/retail/CATO/.
