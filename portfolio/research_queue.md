@@ -1075,8 +1075,8 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-246 | ~~ALNT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $35.00 (price $84.23, ~1.5%/yr) | 2026-12-22 |
 | IMS-247 | ~~DMLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.29 (price $25.54, ~3.3%/yr) | 2026-12-22 |
 | IMS-248 | ~~PLPC~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $134.51 (price $269.59, ~2.5%/yr) | 2026-12-22 |
-| IMS-249 | TNC | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Tennant Co, $1.22B | 2026-12-22 |
-| IMS-250 | MNR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Mach Natural Resources Lp, $1.22B | 2026-12-22 |
+| IMS-249 | ~~TNC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $38.76 (price $71.82, ~8%/yr if profit recovers) | 2026-12-22 |
+| IMS-250 | MNR | energy | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Mach Natural Resources Lp, $1.22B | 2026-12-22 |
 | IMS-251 | VTOL | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Bristow Group Inc, $1.17B | 2026-12-22 |
 | IMS-252 | WLDN | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Willdan Group, Inc, $1.16B | 2026-12-22 |
 | IMS-253 | AMRC | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Ameresco, Inc, $1.15B | 2026-12-22 |

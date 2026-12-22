@@ -8852,3 +8852,6 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 - Decision: **Too hard** (debt). Price $1.35 (Dec 21 close).
 - Why: $1.4B of debt; interest about equal to operating profit; intrinsic ~$0.50; 20%-a-year price below zero.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — TNC — Watch, buy price $38.76 (Duet)
+- Price $71.82 (Dec 19 close), ~8%/yr if profit returns to normal. Profit fell from $110M (2023) to $44M (2025), TTM EPS $1.35; debt $359M; fails 20c. Details: `industries/industrial_machinery/TNC/`.
