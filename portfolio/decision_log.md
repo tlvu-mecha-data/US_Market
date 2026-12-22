@@ -9565,3 +9565,6 @@ SOBO (South Bow, Keystone crude pipeline, spun off from TC Energy 2024). Buy $9.
 
 ## 2026-12-22 — BRCC — Too hard (Duet, loss-making staples pass)
 BRCC (BRC Inc.). Too hard: Losses every year since listing; sales flat since 2023; founders hold most units. Not valued. Source: Webull. Details: industries/beverages/BRCC/.
+
+## 2026-12-22 — LMNR — Too hard (Duet, loss-making staples pass)
+LMNR (Limoneira Company). Too hard: Farming loses money most years; value rests on land, water and housing sales we can't forecast. Not valued. Source: Webull. Details: industries/food_household/LMNR/.
