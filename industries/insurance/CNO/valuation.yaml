@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CNO
+name: CNO Financial Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $4.38 (11.6x). GAAP book $25.34/share (2.0x) is pushed down by unrealized bond losses and 2023 accounting changes (LDTI); book excluding those [Inference, from the company's reported 'book
+  value per diluted share excluding AOCI', not checked in this pass] is ~$37 (1.4x), used here. ROE on GAAP start-of-year book -8% to 18% 2016-25; on ex-AOCI book roughly 9-12%. Diluted shares cut from
+  ~178m (2016) to ~91m (2026) by buybacks. Normal ROE 11.5% on ex-AOCI book.
+market:
+  price: 51.0
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 91
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.01
+  dividends: 0.31
+  buybacks_net: null
+  equity_end: 25.82
+- year: 2017
+  revenue: null
+  net_income: 1.02
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 29.05
+- year: 2018
+  revenue: null
+  net_income: -1.9
+  dividends: 0.39
+  buybacks_net: null
+  equity_end: 20.78
+- year: 2019
+  revenue: null
+  net_income: 2.61
+  dividends: 0.43
+  buybacks_net: null
+  equity_end: 31.58
+- year: 2020
+  revenue: null
+  net_income: 2.11
+  dividends: 0.47
+  buybacks_net: null
+  equity_end: 40.54
+- year: 2021
+  revenue: null
+  net_income: 4.35
+  dividends: 0.51
+  buybacks_net: null
+  equity_end: 43.69
+- year: 2022
+  revenue: null
+  net_income: 5.36
+  dividends: 0.55
+  buybacks_net: null
+  equity_end: 15.47
+- year: 2023
+  revenue: null
+  net_income: 2.4
+  dividends: 0.59
+  buybacks_net: null
+  equity_end: 20.26
+- year: 2024
+  revenue: null
+  net_income: 3.89
+  dividends: 0.63
+  buybacks_net: null
+  equity_end: 24.59
+- year: 2025
+  revenue: null
+  net_income: 2.3
+  dividends: 0.67
+  buybacks_net: null
+  equity_end: 27.92
+financial:
+  bvps: 37.0
+  sustainable_roe: 0.115
+  retention: 0.35
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

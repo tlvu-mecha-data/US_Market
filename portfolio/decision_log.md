@@ -6374,3 +6374,8 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Write-up: industries/media_entertainment/SCHL/.
 
 Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earnings ~$2.2B (EPS ex items ~$6). EV $25.6B, 11.6x. Exit 10x, MOS 40% (high risk). Intrinsic $55.01. Expected ~6.4%/yr. Q3 2026 EPS ex items $2.54; European assets sold May 2026; dividend about halved. Fails 20-cent test.
+
+## 2026-12-22 — CNO (CNO Financial) — Watch, buy price $28.76 (Duet)
+- Price $51.00 (Webull close 2026-12-19), TTM EPS $4.38 (11.6x), book ex-unrealized losses ~$37/share (1.4x; inferred). Expected ~5.4%/yr.
+- Middle-income life and health insurer; growth per share mostly from buybacks; 20c test weak.
+- Main risk: long-term-care claims and credit losses in the bond portfolio. Write-up: industries/insurance/CNO/.
