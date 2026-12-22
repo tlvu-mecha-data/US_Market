@@ -5752,3 +5752,6 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
   $1.55B debt after Strata; ROE ~13%; retained test fails (4c).
 - Method: EV/owner earnings ~$250M at a normal margin; EV ~$4.3B = ~17x; growth 5%, exit 14x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — LITE — Watch, buy price $216.25
+- Biggest risk: AI optics cycle; valuation; dilution
+- Write-up: see the company folder (Duet tech lane).

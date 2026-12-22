@@ -86,6 +86,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [REGN](../industries/pharma_biotech/REGN/research.md) | pharma_biotech | neutral | $1,029.86 | 2026-12-21 | $1,094.94 | **$748.04** | 37.7% above | 10.2% | 29.7% | 5.4% | EV/OE 14.1x | 2026-12-22 |
 |  | [RF](../industries/banks/RF/research.md) | banks | neutral | $24.09 | 2026-12-22 | $29.74 | **$17.49** | 37.8% above | 11.7% | 12.4% | 16.9% | P/B 1.91x | 2026-12-22 |
 |  | [LPLA](../industries/asset_managers_brokers/LPLA/research.md) | asset_managers_brokers | neutral | $247.39 | 2026-12-19 | $286.94 | **$178.96** | 38.2% above | 11.8% | 42.4% | 11.4% | P/B 3.33x | 2026-12-22 |
+|  | [ESNT](../industries/insurance/ESNT/research.md) | insurance | neutral | $63.42 | 2026-12-19 | $80.46 | **$45.72** | 38.7% above | 11.7% | 16.1% | 11.3% | P/B 1.01x | 2026-12-22 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
 |  | [AXS](../industries/insurance/AXS/research.md) | insurance | neutral | $99.12 | 2026-12-19 | $112.36 | **$71.24** | 39.1% above | 11.9% | 11.7% | — | P/B 1.13x | 2026-12-22 |
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $78.40 | 2026-12-18 | $84.64 | **$56.10** | 39.8% above | 11.3% | 11.7% | 31.7% | P/B 1.34x | 2026-12-19 |
@@ -495,6 +496,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TYL](../industries/software/TYL/research.md) | software | tailwind | $404.27 | 2026-12-21 | $243.25 | **$168.23** | 140.3% above | 0.4% | 9.1% | 27.9% | EV/OE 37.6x | 2026-12-22 |
 |  | [PEP](../industries/beverages/PEP/research.md) | beverages | neutral | $136.47 | 2026-12-17 | $87.32 | **$56.76** | 140.4% above | 6.1% | 52.5% | 18.4% | EV/OE 22.1x | 2026-12-18 |
 |  | [ACIW](../industries/software/ACIW/research.md) | software | neutral | $43.82 | 2026-12-22 | $33.70 | **$18.20** | 140.7% above | 2.5% | 13.2% | 79.4% | EV/OE 20.6x | 2026-12-22 |
+|  | [ARHS](../industries/retail/ARHS/research.md) | retail | negative | $11.17 | 2026-12-21 | $7.13 | **$4.64** | 141.0% above | -2.5% | 139.0% | 15.1% | EV/OE 32.8x | 2026-12-22 |
 |  | [D](../industries/utilities/D/research.md) | utilities | tailwind | $65.48 | 2026-12-21 | $38.80 | **$27.16** | 141.1% above | 3.1% | — | — | P/B 1.95x | 2026-12-22 |
 |  | [FN](../industries/tech_hardware/FN/research.md) | tech_hardware | neutral | $393.01 | 2026-12-17 | $271.60 | **$162.96** | 141.2% above | -0.2% | 20.2% | 34.8% | EV/OE 36.3x | 2026-12-18 |
 |  | [LEVI](../industries/apparel_luxury/LEVI/research.md) | apparel_luxury | neutral | $21.65 | 2026-12-18 | $18.03 | **$8.97** | 141.2% above | 2.4% | 25.9% | — | EV/OE 19.3x | 2026-12-21 |
@@ -728,6 +730,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MDLN](../industries/medical_devices/MDLN/research.md) | medical_devices | tailwind | $41.15 | 2026-12-21 | $25.41 | **$12.96** | 217.6% above | 0.3% | 7.0% | 64.5% | EV/OE 31.9x | 2026-12-22 |
 |  | [TPL](../industries/energy/TPL/research.md) | energy | neutral | $276.13 | 2026-12-21 | $123.93 | **$86.75** | 218.3% above | -4.5% | 52.5% | 51.7% | EV/OE 39.9x | 2026-12-21 |
 |  | [CP](../industries/transportation/CP/research.md) | transportation | neutral | $87.98 | 2026-12-17 | $42.07 | **$27.63** | 218.4% above | 0.8% | 15.4% | 14.0% | EV/OE 32.0x | 2026-12-18 |
+|  | [LITE](../industries/tech_hardware/LITE/research.md) | tech_hardware | tailwind | $688.78 | 2026-12-21 | $332.69 | **$216.25** | 218.5% above | -3.8% | -218.3% | — | EV/OE 69.7x | 2026-12-22 |
 |  | [COKE](../industries/beverages/COKE/research.md) | beverages | neutral | $218.85 | 2026-12-21 | $147.67 | **$68.65** | 218.8% above | -1.1% | 43.7% | 42.1% | EV/OE 26.9x | 2026-12-22 |
 |  | [EBAY](../industries/internet_platforms/EBAY/research.md) | internet_platforms | tailwind | $99.05 | 2026-12-21 | $58.80 | **$31.07** | 218.8% above | -5.0% | 34.7% | — | EV/OE 23.7x | 2026-12-22 |
 |  | [UNP](../industries/transportation/UNP/research.md) | transportation | neutral | $278.78 | 2026-12-17 | $135.89 | **$87.33** | 219.2% above | -0.6% | 45.6% | — | EV/OE 31.2x | 2026-12-18 |

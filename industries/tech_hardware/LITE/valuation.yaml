@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LITE"
+name: "Lumentum Holdings Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (year ends late Jun), quarterly Q2 FY2026-Q1 FY2027, Q1 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2020-26 $1.75, 5.07, 2.68, -1.93, -8.12, 0.37, -92.96 (Q4 FY2026 one-time charge of $7.76B, TODO cause). Revenue by quarter: 666, 808, 1,006, 1,263 (Q1 FY2027). Operating profit excluding the charge ~911 TTM; Q1 FY2027 alone 360. FY2026: operating cash 751, capex 451, stock issued/converted 1,915. Q1 FY2027: cash and investments 1,980, debt 1,400 (convertibles 1,360 due within a year), equity 4,573, 90.6m shares (101.7m diluted). 52-week range $317-1,143."
+
+market:
+  price: 688.78
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 101.7
+
+balance_sheet:
+  period: "Q1 FY2027 (26 Sep 2026)"
+  short_term_debt: 1360
+  long_term_debt: 39
+  lease_liabilities: 0
+  cash: 1272
+  short_term_investments: 707
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 1767, net_income: -132, dividends: 0, buybacks_net: 161, equity_end: 1389, d_and_a: 256, capex: 129, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1359, net_income: -547, dividends: 0, buybacks_net: -14, equity_end: 959, d_and_a: 290, capex: 137, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1650, net_income: 26, dividends: 0, buybacks_net: -16, equity_end: 1122, d_and_a: 257, capex: 231, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 3014, net_income: -6935, dividends: 0, buybacks_net: -1915, equity_end: 4190, d_and_a: 267, capex: 451, sbc: , interest_expense: , other_adjustments: 7400}
+
+assumptions:
+  normalized_owner_earnings: 1000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
