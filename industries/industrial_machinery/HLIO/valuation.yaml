@@ -19,7 +19,7 @@ market:
   price: 45.95
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 33.3
+  diluted_shares_m: 33.1
 balance_sheet:
   short_term_debt: 0
   long_term_debt: 328

@@ -10421,3 +10421,20 @@ Owner earnings began from GAAP operating profit, which already counts stock pay,
 
 ## 2026-12-22 — BIDU — annual-report check (Duet)
 - Checked against the FY2025 annual results (same figures as the 20-F): revenue RMB129.1B, GAAP operating loss RMB5.8B after a RMB16.2B write-down of the core search assets, so RMB10.4B before it; stock pay RMB3.6B (already a cost); operating cash flow -RMB3.0B; debt RMB89.6B at year end, RMB105.1B at Q3 2026 as modelled; diluted shares ~2.74B ordinary (343M ADS) vs 340M used. 2026 operating profit has kept falling (RMB3.2B, 3.0B, 0.6B in Q1-Q3; TTM RMB8.3B). The old owner earnings ($2.0B) came from normalised net income, which includes interest and investment income on the cash and stakes the model already counts. Restated unlevered at ~$1.05B. Buy price changed from $52.97 to $31.94 (intrinsic $53.24); at $63.15 it no longer earns a return.
+## 2026-12-22 — HLIO — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): debt and cash match, 33.1M shares. Buy price $26.88 → $27.04.
+
+## 2026-12-22 — WLFC — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): book value and debt match. Buy price $21.95 → $21.95.
+
+## 2026-12-22 — EXP — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q2 FY2027 results (8-K): debt $1,774M, 30.75M diluted shares. Buy price $94.47 → $93.08.
+
+## 2026-12-22 — BRC — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q1 FY2027 results (8-K): $81M of leases added; owner earnings fit the FY2027 guide. Buy price $47.79 → $46.08.
+
+## 2026-12-22 — ENIC — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against Q3 2026 results: profit pace above our normal EPS; P/B method unaffected by the higher debt figure. Buy price $2.39 → $2.39.
+
+## 2026-12-22 — OMAB — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the 3Q26 BMV filing: cash Ps.3.95B (not 5.1B), shares match. Buy price $56.07 → $55.22.

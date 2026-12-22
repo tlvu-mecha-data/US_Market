@@ -46,3 +46,9 @@ See valuation.md.
 
 **Watch.** A good valve business inside a bought-up group with low returns; fair price only if the recovery holds. Buy price
 $26.88.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1, quarter to Oct 3, 2026): nine-month net income $59.2M, diluted EPS $1.79 on 33.1M shares; cash $72.6M; debt $327.5M ($101.3M revolver + $226.2M term debt); nine-month operating cash flow $105.7M, capex $25.5M, stock pay $6.1M; 2026 guide sales $895-902M, adjusted EPS $3.08-3.15. Debt and cash match. Change: shares 33.3 → 33.1. Stock pay is not subtracted twice here.
+
+Result: buy price $26.88 → $27.04 (intrinsic $47.64 → $47.93; return at today's price 8.8% → 8.9%).

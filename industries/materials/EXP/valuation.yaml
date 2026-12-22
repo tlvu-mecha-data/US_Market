@@ -9,7 +9,7 @@ status: watch
 too_hard_reason: ""
 risk: medium               # US cement (heartland), wallboard and paperboard; housing and construction cycle
 tailwind: tailwind
-updated: "2026-12-21"
+updated: '2026-12-22'
 source: "Webull annual statements FY2017-FY2026 (March year-ends) and quarters to Q2 FY2027 (Sept 2026) (data.sec.gov blocked); Webull price"
 notes: "Deep dive 2026-12-21 (Duet thread). Net income before discontinued items (FY2019-20 oil-and-gas proppants write-offs; FY2018 tax reform) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]. Capex jumped to $417M in FY2026 (plant expansions/modernization [Reference])."
 
@@ -17,12 +17,12 @@ market:
   price: 168.24             # Webull close 2026-12-21
   price_date: "2026-12-21"
   price_source: "Webull close"
-  diluted_shares_m: 30.51   # shares outstanding 30 Sep 2026 (Webull)
+  diluted_shares_m: 30.75   # shares outstanding 30 Sep 2026 (Webull)
 
 balance_sheet:
   period: "Q2 FY2027 (30 Sep 2026)"
   short_term_debt: 15
-  long_term_debt: 1739
+  long_term_debt: 1759
   lease_liabilities: 0
   cash: 241
   short_term_investments: 0

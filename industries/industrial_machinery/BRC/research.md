@@ -60,3 +60,9 @@ quarters show what the Honeywell business really earns.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$370M x 0.79 = $292M + ~$80M deal amortisation = ~$370M (was $345M).
 
 Result: buy price $42.82 → $47.79 (intrinsic $72.32 → $79.43; return at today's price 9.5% → 11.2%).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q1 FY2027 results (8-K Ex. 99.1, quarter to Oct 31, 2026): net income $59.0M, diluted EPS $1.24, adjusted $1.60, on 47.46M shares; cash $459.4M; debt $75.7M current + $1,524.4M long-term; operating leases $81.4M; Q1 one-offs: $37.9M inventory step-up, $32.0M deal costs, $37.2M gain on a business sale; FY2027 guide adjusted EPS $6.25-6.75 (amortisation ~$130M, capex ~$40M). Our debt, cash and shares match; change: leases 0 → 81. Guide x 47.5M shares + after-tax interest gives ~$370M, the same as our owner earnings.
+
+Result: buy price $47.79 → $46.08 (intrinsic $79.43 → $77.72; return at today's price 11.2% → 10.8%).

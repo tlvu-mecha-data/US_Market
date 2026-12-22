@@ -22,8 +22,8 @@ market:
 balance_sheet:
   short_term_debt: 87
   long_term_debt: 652
-  lease_liabilities: 5
-  cash: 254
+  lease_liabilities: 7
+  cash: 197
   short_term_investments: 0
   operating_cash_needed: 20
   minority_interest: 9

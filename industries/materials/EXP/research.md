@@ -53,3 +53,9 @@ safety → intrinsic $188, 20%-a-year price **$94.47**.
 (late January 2027).
 
 Plain-English doc: https://claude.ai/artifact/3Dc9EQbiwd3ah84fgaAfin
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q2 FY2027 results (8-K Ex. 99.1, quarter to Sep 30, 2026): six-month net earnings $213.7M, diluted EPS $6.91 on 30.92M shares (Q2 30.75M); cash $241.2M; debt $1,773.8M ($15M current + $258.8M term loan + $744.0M 2031 notes + $736.2M 2036 notes, nothing drawn on the revolver); 711K shares bought back in the half for ~$146M. Changes: long-term debt 1,739 → 1,759, shares 30.51 (outstanding) → 30.75 (diluted average). Operating leases not split out: TODO.
+
+Result: buy price $94.47 → $93.08 (intrinsic $187.92 → $185.80; return at today's price 9.1% → 8.9%).

@@ -46,3 +46,9 @@ See valuation.md.
 
 **Watch.** A cyclical, highly borrowed lessor whose profit is now falling; buy only well below book-based value. Buy price
 $21.95.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): nine-month net income to common $62.6M, diluted EPS $2.86 on 21.9M shares, including $55.4M of gains on engine sales (a normal part of the business); cash $11.1M plus $122.6M restricted; debt $2,524.7M; redeemable preferred $98.0M; equity to Willis shareholders $729.5M. Our book value ($729.5M / 22.8M = $32.0) and debt match. No change.
+
+Result: buy price $21.95 → $21.95 (intrinsic $37.38 → $37.38; return at today's price 7.2% → 7.2%).

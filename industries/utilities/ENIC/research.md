@@ -41,3 +41,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A decent dividend, but profit depends on rain and returns on book are modest. Buy price $2.39.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (company release via Kalkine summary [Reference]): nine-month net income to shareholders $390M (+10.7%), EBITDA $1,021M; gross financial debt $3,795M, cash $371M. A full year at this pace is ~$520M, above our normal ~$480M ($0.35 per ADS). Our debt line ($2.89B from Webull) is below the company's $3.8B, but this write-up uses book value and return on equity, not debt, so the buy price is unaffected. No change.
+
+Result: buy price $2.39 → $2.39 (intrinsic $3.42 → $3.42; return at today's price 6.9% → 6.9%).

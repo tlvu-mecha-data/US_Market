@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A growing, high-return airport group; closer to a buy price than ASR. Buy price $56.07.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] OMA 3Q26 results (BMV filing, Oct 27, 2026): 9M26 net income to OMA Ps.4,248M (Ps.11.00 a share, US$4.87 per ADS); cash Ps.3,953M (we had Ps.5.1B from Webull); bank loans and notes Ps.14,783M plus finance leases Ps.146M; 386.17M shares (48.27M ADS, matches). Changes at 20.06 MXN per USD: cash $254M → $197M, leases $5M → $7M.
+
+Result: buy price $56.07 → $55.22 (intrinsic $80.10 → $78.88; return at today's price 8.6% → 8.3%).

@@ -1020,7 +1020,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-099 | ~~CRC~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
 | IMS-100 | ~~BCO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.58 (price $125.16, ~1%/yr) | 2026-12-22 |
 | IMS-101 | ~~KAI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $141.58 (price $275.55, ~6%/yr) | 2026-12-22 |
-| IMS-102 | ~~BRC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $42.82 (price $76.66, ~9.5%/yr) Stock pay fix 12-22: buy $42.82 → $47.79. | 2026-12-22 |
+| IMS-102 | ~~BRC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $42.82 (price $76.66, ~9.5%/yr) Stock pay fix 12-22: buy $42.82 → $47.79. Filing check 12-22: buy $47.79 → $46.08. | 2026-12-22 |
 | IMS-103 | ~~CNX~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
 | IMS-104 | ~~DRS~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.57 (price $38.41, ~1%/yr) | 2026-12-22 |
 | IMS-105 | ~~NE~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: offshore driller, 2020 bankruptcy, profit swings with day rates; no deep dive | 2026-12-22 |
@@ -1108,11 +1108,11 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-187 | ~~BTG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner, $630M loss 2024, Mali disputes; no deep dive | 2026-12-22 |
 | IMS-188 | ~~TFPM~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.62 (price $30.48, ~4%/yr) | 2026-12-22 |
 | IMS-189 | ~~UGP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.15 (price $5.67, ~5%/yr) | 2026-12-22 |
-| IMS-190 | ~~ENIC~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.39 (price $4.23, ~7%/yr) | 2026-12-22 |
+| IMS-190 | ~~ENIC~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.39 (price $4.23, ~7%/yr) Filing check 12-22: buy $2.39 → $2.39. | 2026-12-22 |
 | IMS-191 | ~~VIST~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine shale oil, loss 2020; no deep dive | 2026-12-22 |
 | IMS-192 | ~~SBSW~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: miner, losses 2023-25; no deep dive | 2026-12-22 |
 | IMS-193 | ~~BVN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: Peruvian miner, losses 2020-22; no deep dive | 2026-12-22 |
-| IMS-194 | ~~OMAB~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.07 (price $98.70, ~9%/yr) | 2026-12-22 |
+| IMS-194 | ~~OMAB~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.07 (price $98.70, ~9%/yr) Filing check 12-22: buy $56.07 → $55.22. | 2026-12-22 |
 | IMS-195 | ~~SSRM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner, losses 2023-24 (Copler accident); no deep dive | 2026-12-22 |
 | IMS-196 | ~~WFG~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: lumber, losses 2023-25; no deep dive | 2026-12-22 |
 | IMS-197 | ~~HAFN~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
@@ -1162,7 +1162,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-241 | ~~TILE~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $17.70 (price $28.26, ~8.5%/yr) Filing check 12-22: buy $17.70 → $16.48. | 2026-12-22 |
 | IMS-242 | ~~NRP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: coal royalties, loss 2020, profit follows coal prices; no deep dive | 2026-12-22 |
 | IMS-243 | ~~INVX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: oilfield tools, 2024 Dril-Quip merger, losses 2021-22; no deep dive | 2026-12-22 |
-| IMS-244 | ~~HLIO~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $26.88 (price $45.95, ~8.8%/yr) | 2026-12-22 |
+| IMS-244 | ~~HLIO~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $26.88 (price $45.95, ~8.8%/yr) Filing check 12-22: buy $26.88 → $27.04. | 2026-12-22 |
 | IMS-245 | ~~HLMN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: losses 2021-23, thin profit, debt; no deep dive | 2026-12-22 |
 | IMS-246 | ~~ALNT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $35.00 (price $84.23, ~1.5%/yr) | 2026-12-22 |
 | IMS-247 | ~~DMLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.29 (price $25.54, ~3.3%/yr) | 2026-12-22 |
@@ -1193,7 +1193,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-272 | ~~NWPX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.37 (price $86.68, ~3.7%/yr) | 2026-12-22 |
 | IMS-273 | ~~CVLG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.08 (price $32.15, ~-2%/yr) | 2026-12-22 |
 | IMS-274 | ~~REPX~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer, loss FY2021, 2025 helped by a sale gain; no deep dive | 2026-12-22 |
-| IMS-275 | ~~WLFC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.95 (price $37.95, ~7%/yr) | 2026-12-22 |
+| IMS-275 | ~~WLFC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.95 (price $37.95, ~7%/yr) Filing check 12-22: buy $21.95 → $21.95. | 2026-12-22 |
 | IMS-276 | ~~NPKI~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: sold fluids business 2024, short record as a mats company; no deep dive | 2026-12-22 |
 | IMS-277 | ~~INR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas producer listed Jan 2025, short record; no deep dive | 2026-12-22 |
 | IMS-278 | ~~WLKP~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.94 (price $19.64, ~5.7%/yr mostly payout) | 2026-12-22 |
