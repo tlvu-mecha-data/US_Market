@@ -6390,3 +6390,10 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $8.16 (Webull 2026-12-22). Owner earnings ~$50M; EV ~$0.48B (~10x); no debt. Expected ~11%/yr.
 - Main risk: AI search answers cutting its traffic. High risk, 40% MOS.
 - Write-up: industries/it_services/NRDS/.
+
+## 2026-12-22 — ING (ING Groep N.V. (ADR)) — Watch at $16.80 (Duet)
+
+- Decision: Watch. Buy price $16.80. Price $28.875; ~6.5/yr expected.
+- Why: ROE ~12%, rate-dependent; 1.45x book.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
