@@ -4696,3 +4696,7 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 ## 2026-12-22 — ON — Watch, buy price $29.88
 - Biggest risk: Slow EV demand; silicon carbide price war
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — ACAD (Acadia Pharmaceuticals) — Watch, buy price $12.45 (Duet)
+- Price $18.37 (close 2026-12-21). Unlevered owner earnings ~$170m [Inference], EV/OE ~13x. Intrinsic ~$19.15. Expected ~6%/yr. High risk, 35% MOS.
+- Main risk: two drugs and their patent lives; profit only since 2024.

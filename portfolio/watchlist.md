@@ -100,6 +100,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BBSI](../industries/business_services/BBSI/research.md) | business_services | neutral | $28.42 | 2026-12-21 | $29.24 | **$19.37** | 46.7% above | 8.9% | 24.3% | 51.3% | EV/OE 14.3x | 2026-12-22 |
 |  | [ORI](../industries/insurance/ORI/research.md) | insurance | neutral | $37.92 | 2026-12-19 | $38.50 | **$25.84** | 46.8% above | 10.0% | 15.1% | 100.5% | P/B 1.55x | 2026-12-22 |
 |  | [GMED](../industries/medical_devices/GMED/research.md) | medical_devices | tailwind | $79.20 | 2026-12-21 | $90.84 | **$53.76** | 47.3% above | 10.0% | 8.6% | 91.0% | EV/OE 16.1x | 2026-12-22 |
+|  | [ACAD](../industries/pharma_biotech/ACAD/research.md) | pharma_biotech | neutral | $18.37 | 2026-12-21 | $19.15 | **$12.45** | 47.6% above | 6.3% | — | — | EV/OE 13.8x | 2026-12-22 |
 |  | [HLI](../industries/asset_managers_brokers/HLI/research.md) | asset_managers_brokers | neutral | $128.20 | 2026-12-18 | $125.38 | **$86.87** | 47.6% above | 9.5% | 21.6% | 16.6% | EV/OE 20.1x | 2026-12-19 |
 |  | [CACC](../industries/consumer_finance/CACC/research.md) | consumer_finance | headwind | $454.08 | 2026-12-21 | $575.55 | **$307.45** | 47.7% above | 9.9% | 25.5% | — | P/B 3.31x | 2026-12-21 |
 |  | [PCAR](../industries/autos/PCAR/research.md) | autos | headwind | $103.51 | 2026-12-21 | $108.38 | **$69.93** | 48.0% above | 8.4% | 23.7% | 13.3% | EV/OE 15.1x | 2026-12-21 |
