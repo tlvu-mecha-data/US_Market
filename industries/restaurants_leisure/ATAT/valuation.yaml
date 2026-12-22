@@ -10,7 +10,7 @@ too_hard_reason: ""
 risk: high                 # China travel cycle and hotel oversupply, Cayman/China structure; MOS 40%
 tailwind: neutral
 updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025 (RMB), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2023-25. No 20-F or results release read in this lean pass (TODO: ADS ratio, hotel count, retail (sleep products) share of profit, SBC, lease liabilities). SEC EDGAR companyfacts not used."
+source: "Webull annual statements FY2021-FY2025 (RMB), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2023-25. Q3 2026 results 6-K checked 2026-12-22; 20-F not read (TODO: ADS ratio, hotel count, retail (sleep products) share of profit, SBC, lease liabilities). SEC EDGAR companyfacts not used."
 notes: "Deep dive 2026-12-22 (Duet). Revenue RMB2.15B (2021) -> 2.26B -> 4.67B -> 7.25B -> 9.79B (2025); TTM RMB12.5B. Op. income RMB0.20B (2021) -> 2.31B (2025); TTM RMB2.80B. Net income RMB1.62B (2025), TTM RMB1.94B. Cash + ST investments RMB6.26B, debt RMB0.24B (30 Sep 2026). Dividends RMB0.77B + buybacks RMB0.31B in 2025. ~409M diluted ordinary shares = ~136.5M ADS."
 
 market:
@@ -39,7 +39,9 @@ history:
 # RMB / 7.10 [Inference]
 
 assumptions:
-  normalized_owner_earnings: 273   # ~RMB1.94B TTM net income; capex ~ D&A (both tiny); GAAP deducts SBC. [Inference]
+  normalized_owner_earnings: 265   # ~RMB1.88B [Inference]: TTM net income RMB1.94B less ~RMB55M after-tax interest and investment income
+                                   # (RMB81M pre-tax over the last four quarters, Webull), because the cash and investments that earn it are counted in EV;
+                                   # capex ~ D&A (both tiny); GAAP deducts SBC (RMB167M in Q3 2026). Was 273 before the filing check on 2026-12-22.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -10469,3 +10469,5 @@ Checked against the Q3 2026 filing: $36M of leases added, 17.2M shares. Buy pric
 - Checked the other 116 write-ups in this lane: they start from operating cash or free cash flow (stock pay subtracted once, correctly) or from GAAP profit with no second subtraction; left unchanged.
 ## 2026-12-22 — OLED — annual-report check (Duet)
 - Checked against the FY2025 annual results (same figures as the 10-K): revenue $650.6M, operating profit $248.6M after $28.2M stock pay, operating cash flow $210.8M, capex $56.5M (new plant, above depreciation); cash and investments $979.4M including $377M of long-term investments, no debt; diluted shares 47.7M for FY2025, down to 45.8M in Q3 2026 after buybacks (matches). 2026 operating profit is running ~$54M a quarter (~$215M a year), a little under the $225M base, so owner earnings would be ~5% lower on the run-rate alone. Within the margin, so buy price $59.77 held.
+## 2026-12-22 — ATAT — filing check, buy price $29.70 -> $28.95 (Duet)
+Interest and investment income on cash was inside the trailing net income while the cash was also counted in EV; owner earnings $273M -> $265M. ~12%/yr at $38.02. Source: Q3 2026 6-K.
