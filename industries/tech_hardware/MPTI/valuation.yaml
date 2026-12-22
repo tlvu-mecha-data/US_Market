@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MPTI"
+name: "M-tron Industries, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # radio-frequency filters, oscillators and crystals mainly for defense radar, missiles and avionics;
+                           # tiny company (~$60M revenue) tied to US defense programs; spun off from LGL Group in 2022
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Share count rose from ~3.3M to ~4.35M in 2025-26 after an equity raise (rights offering/warrants) [Inference], lifting cash to $97.5M with no debt. Owner earnings exclude interest on that cash."
+
+market:
+  price: 65.25             # Webull 2026-12-22 (52-week range $49.67-$104.85)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 4.35   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 97.5
+  short_term_investments: 0
+  operating_cash_needed: 5
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 31.8, net_income: 1.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 41.2, net_income: 3.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 49.0, net_income: 7.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 54.4, net_income: 8.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 8.4 # UNLEVERED. TTM GAAP operating profit ~$10.7M (18% of ~$60M) x (1 - 21% tax) = ~$8.4M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08               # [Inference] defense electronics demand; revenue +~20%/yr 2022-25, slower in 2026
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.2              # no dividend or buybacks; cash builds
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

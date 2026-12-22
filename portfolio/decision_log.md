@@ -6534,3 +6534,7 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 - Why: no debt, ROE ~40%, buybacks; but Q3 2026 sales -8.3%, full-year guide cut to $475-490M, tariff costs; stock fell ~35% on Dec 3.
 - Main risk: sales keep falling after the post-pandemic boom.
 - Webull numbers plus Benzinga news; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — MPTI (M-tron Industries) — Watch, buy price $38.11 (Duet)
+- Price $65.25 (Webull 2026-12-22). Owner earnings ~$8.4M; EV ~$0.19B (~23x); $97.5M cash, no debt. Expected ~-1%/yr.
+- Main risk: defense program delays; use of the new cash.
+- Write-up: industries/tech_hardware/MPTI/.
