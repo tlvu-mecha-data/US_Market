@@ -917,8 +917,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-36 | ~~VOYA~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $54.84 (~8%/yr at $87.93) | 2026-12-22 |
 | FM-37 | ~~PRI~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $198.80 (~13.1%/yr at $258.07) | 2026-12-22 |
 | FM-38 | ~~THG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $107.23 (~5.6%/yr at $225.09) | 2026-12-22 |
-| FM-39 | REXR | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Rexford Industrial, LA industrial REIT, 7.6B | 2026-12-22 |
-| FM-40 | FR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Industrial, industrial REIT, 7.4B | 2026-12-22 |
+| FM-39 | ~~REXR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.93 (~7.8%/yr at $36.06) | 2026-12-22 |
+| FM-40 | FR | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Industrial, industrial REIT, 7.4B | 2026-12-22 |
 | FM-41 | PB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Prosperity Bancshares, Texas bank, 7.4B | 2026-12-22 |
 | FM-42 | AXS | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AXIS Capital, specialty insurer, 7.1B | 2026-12-22 |
 | FM-43 | STAG | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): STAG Industrial, industrial REIT, 7.1B | 2026-12-22 |

@@ -5117,3 +5117,8 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
   commercial-building exposure, ROE ~10% on merger-inflated equity.
 - Method: EV/owner earnings ~$330M; EV $7.8B = 23.7x; growth 6%, exit 17x, MOS 30%. Webull FY2021-25 and TTM.
 - Review on: Q4 2026 results (early Feb 2027).
+
+## 2026-12-22 — REXR (Rexford Industrial) — Watch, buy price $17.93 (Duet)
+- Price $36.06 (Webull close 2026-12-19). Owner earnings ~$620m before interest, EV/OE ~17x. Expected ~7.8%/yr.
+- Cash flow per share +11%/yr 2020-25 but mostly from share-funded buying; TTM GAAP loss from write-downs (TODO check).
+- Main risk: falling Southern California industrial rents. Write-up: industries/real_estate/REXR/.

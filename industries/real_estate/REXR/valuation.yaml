@@ -1,0 +1,81 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: REXR
+name: Rexford Industrial Realty, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS -$2.11 (write-downs in 2026; TODO: check 10-Q for which properties). Owner earnings [Inference] ~$620m before interest = operating cash flow $542m (FY2025) + $95m interest paid - ~$40m recurring
+  capex, nudged up for 2026. Shares include ~9m operating partnership units; $156m preferred counted as debt. Operating cash flow per share $1.39 (2020) to $2.34 (2025).'
+market:
+  price: 36.06
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 224
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.51
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 24.69
+- year: 2021
+  revenue: null
+  net_income: 0.8
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 29.81
+- year: 2022
+  revenue: null
+  net_income: 0.92
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 34.67
+- year: 2023
+  revenue: null
+  net_income: 1.12
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 36.58
+- year: 2024
+  revenue: null
+  net_income: 1.2
+  dividends: 1.67
+  buybacks_net: null
+  equity_end: 36.95
+- year: 2025
+  revenue: null
+  net_income: 0.86
+  dividends: 1.72
+  buybacks_net: null
+  equity_end: 36.53
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2923
+  lease_liabilities: 0
+  cash: 424
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 620
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
