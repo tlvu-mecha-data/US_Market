@@ -132,6 +132,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EZPW](../industries/consumer_finance/EZPW/research.md) | consumer_finance | headwind | $23.38 | 2026-12-21 | $34.90 | **$13.69** | 70.8% above | 8.9% | — | 62.3% | EV/OE 12.4x | 2026-12-21 |
 |  | [SLGN](../industries/materials/SLGN/research.md) | materials | neutral | $37.42 | 2026-12-21 | $31.27 | **$21.89** | 70.9% above | 3.2% | 19.5% | -2.1% | EV/OE 16.1x | 2026-12-21 |
 |  | [ALV](../industries/autos/ALV/research.md) | autos | headwind | $117.09 | 2026-12-21 | $145.68 | **$68.43** | 71.1% above | 8.9% | 22.1% | 196.4% | EV/OE 12.8x | 2026-12-21 |
+|  | [WTW](../industries/insurance/WTW/research.md) | insurance | neutral | $348.54 | 2026-12-22 | $298.34 | **$203.69** | 71.1% above | 8.8% | 15.3% | 11.3% | EV/OE 20.0x | 2026-12-22 |
 |  | [ULTA](../industries/retail/ULTA/research.md) | retail | neutral | $620.21 | 2026-12-17 | $520.59 | **$362.02** | 71.3% above | 7.0% | 59.0% | — | EV/OE 22.0x | 2026-12-18 |
 |  | [SKY](../industries/homebuilders/SKY/research.md) | homebuilders | neutral | $92.28 | 2026-12-21 | $77.66 | **$53.73** | 71.8% above | 4.4% | 26.1% | 11.3% | EV/OE 20.9x | 2026-12-22 |
 |  | [FITB](../industries/banks/FITB/research.md) | banks | neutral | $46.69 | 2026-12-22 | $54.18 | **$27.18** | 71.8% above | 6.3% | 12.3% | 17.1% | P/B 2.12x | 2026-12-22 |
@@ -188,6 +189,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [POOL](../industries/business_services/POOL/research.md) | business_services | neutral | $199.25 | 2026-12-17 | $156.52 | **$99.97** | 99.3% above | 6.0% | 55.8% | 5.1% | EV/OE 21.5x | 2026-12-18 |
 |  | [SSNC](../industries/software/SSNC/research.md) | software | tailwind | $81.28 | 2026-12-22 | $82.76 | **$40.68** | 99.8% above | 8.2% | 11.8% | 17.0% | EV/OE 17.6x | 2026-12-22 |
 |  | [MS](../industries/asset_managers_brokers/MS/research.md) | asset_managers_brokers | neutral | $168.21 | 2026-12-18 | $120.25 | **$84.18** | 99.8% above | 4.4% | 12.8% | 16.6% | P/B 2.25x | 2026-12-19 |
+|  | [LAMR](../industries/real_estate/LAMR/research.md) | real_estate | neutral | $151.74 | 2026-12-19 | $109.01 | **$75.69** | 100.5% above | 6.7% | 39.0% | — | EV/OE 20.3x | 2026-12-22 |
 |  | [CMCSA](../industries/telecom_cable/CMCSA/research.md) | telecom_cable | headwind | $26.23 | 2026-12-21 | $35.37 | **$13.03** | 101.3% above | 10.6% | 16.6% | — | EV/OE 9.0x | 2026-12-21 |
 |  | [ELS](../industries/real_estate/ELS/research.md) | real_estate | neutral | $61.98 | 2026-12-21 | $41.96 | **$30.77** | 101.4% above | 7.2% | 23.3% | 29.8% | EV/OE 22.3x | 2026-12-21 |
 |  | [BX](../industries/asset_managers_brokers/BX/research.md) | asset_managers_brokers | neutral | $113.67 | 2026-12-18 | $86.57 | **$56.27** | 102.0% above | 6.8% | 40.5% | — | EV/OE 25.5x | 2026-12-19 |
