@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WYNN"
+name: "Wynn Resorts, Limited"
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "leverage: debt $10.7B is ~6x EBITDA (~$1.7B), equity is negative, ~28% of the Macau profits belong to Wynn Macau minority holders, and a UAE resort is being built with more debt. Intrinsic (10% discount) ~$78 vs $81.34, but the 20%-a-year price is only ~$3. Macau also carries China policy risk (concessions renewed to 2032)."
+risk: high                 # luxury casinos in Macau (~72% owned via Wynn Macau) and Las Vegas; $10.7B debt, negative equity, UAE project under construction; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026. No release or 10-Q read in this lean pass (TODO: property EBITDA by segment, UAE (Wynn Al Marjan) funding, Macau concession terms). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $7.27B, op. income $1.03B, D&A $0.65B, net income to Wynn $378M, EPS ~$3.65. Q3 2026: revenue $1.69B, op. income $173M, EPS $0.17. Debt $10.73B, cash+ST inv $1.79B, LT investments $1.26B (incl. the UAE joint venture [Inference]); total equity -$0.99B incl. minority -$0.77B (30 Sep 2026). 102.8M shares (113.8M in 2021). Dividend $0.25 a quarter."
+
+market:
+  price: 81.34             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 103
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1160
+  long_term_debt: 9575
+  lease_liabilities: 0
+  cash: 1642
+  short_term_investments: 150
+  operating_cash_needed: 300     # casino cage cash [Inference]
+  minority_interest: 1100        # [Inference] ~28% public stake in Wynn Macau Ltd at market value ~$4B; TODO
+  non_operating_assets: 1255     # long-term investments (UAE JV) at book
+
+history:
+  - {year: 2019, revenue: 6611, net_income: 123, dividends: 401, buybacks_net: , equity_end: , d_and_a: 625, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2096, net_income: -2067, dividends: 107, buybacks_net: , equity_end: , d_and_a: 726, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3764, net_income: -756, dividends: 0, buybacks_net: , equity_end: , d_and_a: 716, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3757, net_income: -424, dividends: 0, buybacks_net: , equity_end: , d_and_a: 692, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 6532, net_income: 730, dividends: 85, buybacks_net: , equity_end: , d_and_a: 687, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 7128, net_income: 501, dividends: 110, buybacks_net: , equity_end: , d_and_a: 659, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 7138, net_income: 327, dividends: 104, buybacks_net: , equity_end: , d_and_a: 621, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+# dividends = Webull DPS x diluted shares [Inference]
+
+assumptions:
+  normalized_owner_earnings: 1150  # UNLEVERED, before minority. TTM op. income $1.03B + D&A $0.65B = EBITDA ~$1.68B (2025: $1.74B);
+                                   # less maintenance capex ~$0.45B and cash tax ~$0.1B = ~$1.15B. Minority (~28% of Macau) handled in EV. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.08
+  growth_1_5: 0.05                 # [Inference] UAE resort (opening ~2027) adds, Macau flat-to-up, Las Vegas mature
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

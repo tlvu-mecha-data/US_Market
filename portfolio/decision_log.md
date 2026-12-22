@@ -3675,3 +3675,9 @@ Format:
   but 1.68x book, catastrophes, market swings (ROE -3.8% in 2022).
 - Method: P/B-ROE, book $105.42, normal ROE 12% (EPS ~$12.65), growth 6%, exit 1.5x, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — WYNN (Wynn Resorts) — Too hard (Duet)
+
+- Price $81.34 (Webull close 2026-12-21). Debt $10.7B (~6x EBITDA ~$1.7B), negative equity, ~28% of Macau owned by Wynn Macau minority
+  holders, UAE resort under construction. Owner earnings ~$1.15B unlevered, EV ~$17.4B = ~15x; intrinsic ~$78, 20%-a-year price ~$3.
+- Revisit after the UAE opening and debt below ~4x EBITDA. Research: `industries/restaurants_leisure/WYNN/`.
