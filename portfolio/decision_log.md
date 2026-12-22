@@ -9028,3 +9028,38 @@ KWR (Quaker Houghton, metalworking fluids). Buy $44.77 vs $142.90 (Dec 21 close)
 - Decision: **Too hard** (unpredictable). Price $12.12 (Dec 21 close). Reference buy price $5.44.
 - Why: profit collapsed in 2026 as sales fell; depends on paid online ads; borrowed $538M.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — EFC — Too hard (Duet)
+- EFC: Too hard. Levered bet on mortgage credit and rates; the loan book cannot be judged from outside.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — ORC — Too hard (Duet)
+- ORC: Too hard. Levered agency mortgage fund whose book shrinks over time.
+- Revisit: no revisit planned; same call as NLY and AGNC.
+
+## 2026-12-22 — PMT — Too hard (Duet)
+- PMT: Too hard. Profit swings with rates and servicing-rights values; external manager.
+- Revisit: no revisit planned; same call as NLY and STWD.
+
+## 2026-12-22 — TRTX — Too hard (Duet)
+- TRTX: Too hard. Levered commercial property lender; loan losses can't be judged.
+- Revisit: no revisit planned; same call as STWD.
+
+## 2026-12-22 — BRSP — Too hard (Duet)
+- BRSP: Too hard. Levered lender with problem office loans.
+- Revisit: no revisit planned; same call as STWD.
+
+## 2026-12-22 — REFI — Too hard (Duet)
+- REFI: Too hard. High-yield loans to one legally gray industry; externally managed.
+- Revisit: if federal cannabis law changes and loan losses stay low.
+
+## 2026-12-22 — ACRE — Too hard (Duet)
+- ACRE: Too hard. Levered lender; earnings near zero after loan losses.
+- Revisit: no revisit planned; same call as STWD.
+
+## 2026-12-22 — SEVN — Too hard (Duet)
+- SEVN: Too hard. Small levered lender with an outside manager.
+- Revisit: no revisit planned; same call as STWD.
+
+## 2026-12-22 — SUNS — Too hard (Duet)
+- SUNS: Too hard. Young lender; loan losses can't be judged yet.
+- Revisit: after three years of results with low loan losses.
