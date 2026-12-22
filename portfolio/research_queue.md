@@ -616,6 +616,16 @@ below are free for whichever worker runs out first (rule 5).
 | IM-157 | ~~BE~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Too hard (no record of profit): fuel cells; net loss every year 2020-25 (-$29M to -$302M); first profits only in 2026; ~125x trailing earnings on the AI data-center power story; no deep dive | 2026-12-22 |
 | IM-158 | ~~RKLB~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard (no record of profit): launch and spacecraft; net loss every year (-$117M to -$198M, 2021-25), Neutron rocket still in development; ~$35.6B, ~59x 2025 revenue; no deep dive | 2026-12-22 |
 | IM-159 | ~~AER~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $103.42 (price $172.04, ~7.3%/yr) | 2026-12-22 |
+| IM-160 | HASI | energy | tailwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-161 | EE | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-162 | CNR | energy | headwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-163 | USAC | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-164 | DK | energy | headwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-165 | ARIS | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-166 | GEF | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-167 | KWR | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-168 | ALGT | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-169 | VSTS | business_services | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
