@@ -38,7 +38,7 @@ Lean deep dive (Duet, consumer discretionary lane). Numbers: Webull statements (
 
 ## Annual-report check (2026-12-22)
 
-Checked against Trip.com's FY2025 annual results (same figures as the 20-F; prnasia copy): income from operations RMB15.77B (owner earnings ~RMB14.5B rests on this), stock pay RMB2.27B already in it; cash + restricted cash + short-term investments RMB78.5B; debt RMB19.3B short + RMB11.4B long = RMB30.8B (Q3 2026 RMB30.6B used); 2025 net income RMB33.3B included a RMB19.9B investment gain, which we leave out; diluted shares 698M in 2025, ~640-645M by Q3 2026. The 'Investments' line includes RMB27.3B of held-to-maturity deposits, so our 70% haircut on long-term investments is conservative. Inputs hold; buy price $42.19 unchanged.
+Checked against Trip.com's FY2025 annual results (same figures as the 20-F; prnasia copy): income from operations RMB15.77B (owner earnings ~RMB14.5B rests on this), stock pay RMB2.27B already in it; cash + restricted cash + short-term investments RMB78.5B; debt RMB19.3B short + RMB11.4B long = RMB30.8B (Q3 2026 RMB30.6B used); 2025 net income RMB33.3B included a RMB19.9B investment gain, which we leave out; diluted shares 698M in 2025, ~640-645M by Q3 2026. The 'Investments' line includes RMB27.3B of held-to-maturity deposits, so our 70% haircut on long-term investments is conservative. Inputs hold. Buy price later set to $38.89 by the consumer lane the same day, which took interest on cash out of owner earnings; that fix is right and stands.
 
 
 ## Correction 2026-12-22 (interest on cash counted twice)
