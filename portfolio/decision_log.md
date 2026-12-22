@@ -11376,3 +11376,6 @@ CLAR (Clarus Corporation). Too hard: outdoor gear maker with operating losses ev
 
 - Buy $86.01 → $83.54 (diluted book $68.31 at Q3 2026). Q3 net income boosted by a one-time asbestos cover gain; core earnings flat. Still Watch.
 
+
+## 2026-12-22 — VRA — Too hard (Duet, mid/small consumer)
+VRA (Vera Bradley, Inc.). Too hard: operating losses in FY2025-2026 (Jan years) and sales down by a third since FY2024. Not valued. Source: Webull. Details: industries/apparel_luxury/VRA/.
