@@ -6246,3 +6246,8 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
 - Why: cyclical RV maker, operating profit $583M at the FY2022 peak vs $65M in FY2026 and a Q1 FY2027 loss; fails the 20-cent retained test; debt cut to $444M.
 - Main risk: RV slump lasts; dividend ($1.44) now above earnings.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — JD (JD.com ADS): Watch at $25.71
+- Price $26.25 (Dec 21 close), ~2% above buy, ~19%/yr expected. High risk, MOS 40%.
+- Owner earnings ~RMB32B (2025 RMB19.6B hit by food-delivery war; 2024 RMB41.4B). Net cash RMB204.5B less debt RMB73.7B, keeping RMB60B for supplier needs. At run-rate ~RMB27B, buy ~$22.56.
+- Duet consumer discretionary lane (row 91g).
