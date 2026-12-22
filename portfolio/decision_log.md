@@ -9916,3 +9916,8 @@ Checked against company results releases for FY2025 and Q3 2026: cash 77M (not 2
 
 ## 2026-12-22 — AMR — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
 Checked against the FY2025 10-K and the company's Dec 31, 2025 balance sheet: mine closing, black lung, workers comp and pension liabilities total ~$505M; we had counted ~$280M. Buy price $111.24 → $92.56.
+
+## 2026-12-22 — GLIBA (GCI Liberty) — Watch, buy price $5.37 (Duet)
+- Price $23.65 (Webull 2026-12-22). Alaska telecom; heavy capex leaves little owner cash; value ~$8.95. Expected ~-4%/yr.
+- Main risk: cuts to federal rural subsidies.
+- Write-up: industries/telecom_cable/GLIBA/.
