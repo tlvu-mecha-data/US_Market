@@ -4987,3 +4987,5 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 - Price $87.93 (Webull close 2026-12-19), TTM EPS $6.22 (14x), book $42.48/share (2.07x). Normal EPS $7.5. Expected ~8%/yr.
 - Retirement recordkeeping + benefits; shares nearly halved since 2016 by buybacks. 20c test not meaningful (GAAP book swings).
 - Main risk: stop-loss claims and fee pressure. Write-up: industries/insurance/VOYA/.
+## 2026-12-22 — PRVA (Privia Health) — Watch at $7.65 (Duet mid/small lane)
+- Price $27.18 (close 2026-12-21); about −10%/yr on our numbers. Revenue ~21%/yr but operating margin 2-3%; owner earnings ~$48m vs EV ~$3.2B (~66x). No debt.
