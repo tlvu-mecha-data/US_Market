@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BRSL"
+name: "Brightstar Lottery PLC"
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "Lottery operator (formerly International Game Technology) living on time-limited government licences: $4.4B debt, $1.1B of outside partners in the Italian lotto, a $2.6B licence payment on the books, and 2025 cash flow that was negative before the gaming sale; the 20% price is near zero"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025, quarters Q1-Q3 2026, balance sheets, cash flow, price. 10-K and 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Formerly International Game Technology; sold the slot-machine and digital gaming business in 2025 and kept the lottery business (Italy Lotto, US state lotteries) [Fact, Webull: discontinued items in 2022-2025]. Revenue $2.60B (2022), $2.53B, $2.51B, $2.51B (2025); operating profit $1,008M, $747M, $686M, $633M [Fact, Webull]. 2026 quarters: operating profit $127M, $115M, $123M; outside owners took $23-26M a quarter [Fact, Webull]. Sep 2026: debt $4,385M, cash $538M, minority interest $1,133M, long-term 'receivable' $2,584M (likely the Italian lotto licence payment, TODO: need 20-F) [Fact, Webull]. 2025 dividends paid $770M, including a special dividend from the gaming sale [Fact, Webull]."
+
+market:
+  price: 8.85              # Webull 2026-12-22 close
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 185.0  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 227
+  long_term_debt: 4158
+  lease_liabilities: 0
+  cash: 538
+  short_term_investments: 0
+  operating_cash_needed: 200   # [Inference] lottery prize and retailer cash in transit
+  minority_interest: 1133      # book value; the market value of the partners' stake is likely higher
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2597, net_income: 275, dividends: 161, buybacks_net: 115, equity_end: 1429, d_and_a: 492, capex: 317, sbc: , interest_expense: 233, other_adjustments: 0}
+  - {year: 2023, revenue: 2529, net_income: 157, dividends: 160, buybacks_net: 0, equity_end: 1442, d_and_a: 523, capex: 399, sbc: , interest_expense: 251, other_adjustments: 0}
+  - {year: 2024, revenue: 2512, net_income: 349, dividends: 161, buybacks_net: 0, equity_end: 1652, d_and_a: 204, capex: 149, sbc: , interest_expense: 154, other_adjustments: 0}
+  - {year: 2025, revenue: 2511, net_income: 146, dividends: 770, buybacks_net: 271, equity_end: 875, d_and_a: 221, capex: 316, sbc: , interest_expense: 296, other_adjustments: 0}
+  # 2022-2023 D&A and capex include the gaming business sold in 2025.
+
+assumptions:
+  normalized_owner_earnings: 330   # UNLEVERED reference only [Inference]. 2026 operating profit run rate ~$490M (three quarters $365M) x 0.70
+                                   # after Italian and US tax = ~$343M; capex has run above depreciation, so upkeep is taken as equal to
+                                   # depreciation and ~$13M more is held back. Stock pay is already inside operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

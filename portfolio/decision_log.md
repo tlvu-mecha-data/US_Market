@@ -11625,3 +11625,5 @@ OPLN (OPENLANE, Inc. (formerly KAR Auction Services)). Too hard: online used-car
 
 - C: consent orders still open (reported to run past 2026). JEF: ROE mostly 3-8%, not cheap at 0.87x book. IVZ: losses FY2023 and FY2025, shrinking active funds. TPG: no clean earnings record, Up-C book. BEN: Western Asset probe unresolved.
 
+## 2026-12-22 — BRSL — Too hard (Duet, mid/small consumer)
+Brightstar Lottery (formerly IGT). Lottery licences, $4.4B debt, $1.1B outside partners in Italy, 2025 cash flow negative. Reference owner earnings ~$330M; 20% price below zero. Source: Webull. Details: industries/restaurants_leisure/BRSL/.
