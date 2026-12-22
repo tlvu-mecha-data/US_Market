@@ -9415,3 +9415,5 @@ WEST (Westrock Coffee Company). Too hard: Losses every year since listing; 06M d
 ## 2026-12-22 — ARL — Too hard (Duet)
 - ARL: Too hard. Holding company on top of TCI; same related-party and float problems.
 - Revisit: no revisit planned; minority holders have little say.
+## 2026-12-22 — DNUT — Too hard (Duet, loss-making staples pass)
+DNUT (Krispy Kreme, Inc.). Too hard: Net losses in 4 of 5 years; operating loss in 2026; 68M debt; 37M charges in 2025. Not valued. Source: Webull. Details: industries/food_household/DNUT/.
