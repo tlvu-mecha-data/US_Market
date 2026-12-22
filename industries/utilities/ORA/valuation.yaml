@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Valued like a utility (type financial, P/B-ROE, two-stage EPS): plants are built with new debt and tax-credit money, capex
+# (~$600M a year) far above depreciation, so EV / owner earnings misleads. History: Webull; equity approximate before 2026.
+ticker: ORA
+name: Ormat Technologies, Inc.
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Owns and runs geothermal power plants (US, Kenya, Guatemala and others),
+  sells most power under long contracts, also builds geothermal equipment and battery storage [Reference]. Earnings lean on US tax
+  credits (negative tax most years). Q3 2026 debt 3,297 vs cash 348; equity 2,633 plus minority 143.
+market:
+  price: 91.14
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 62.2
+balance_sheet:
+  short_term_debt: 780
+  long_term_debt: 2517
+  lease_liabilities: 0
+  cash: 348
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 143
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 705, net_income: 85, dividends: 22, buybacks_net: -339, equity_end: 2050, d_and_a: 157, capex: 321, sbc: 0}
+- {year: 2021, revenue: 663, net_income: 62, dividends: 27, buybacks_net: 0, equity_end: 2090, d_and_a: 183, capex: 419, sbc: 0}
+- {year: 2022, revenue: 734, net_income: 66, dividends: 27, buybacks_net: 18, equity_end: 2120, d_and_a: 199, capex: 563, sbc: 0}
+- {year: 2023, revenue: 829, net_income: 124, dividends: 28, buybacks_net: -342, equity_end: 2380, d_and_a: 225, capex: 618, sbc: 0}
+- {year: 2024, revenue: 880, net_income: 124, dividends: 29, buybacks_net: 0, equity_end: 2450, d_and_a: 263, capex: 488, sbc: 0}
+- {year: 2025, revenue: 990, net_income: 124, dividends: 29, buybacks_net: 0, equity_end: 2530, d_and_a: 292, capex: 620, sbc: 0}
+financial:
+  bvps: 42.82               # [Fact] equity $2,633m at 30 Sep 2026 / 61.5m shares (Webull)
+  sustainable_roe: 0.06     # [Inference] ROE ~5% on start-of-year equity in 2023-25 and TTM
+  retention: 0.78           # [Fact] dividend $0.48 a year vs EPS ~$2.16
+  eps_normalized: 2.16      # [Fact] TTM EPS
+  growth_1_5: 0.055
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.5              # [Inference] ~20x year-5 EPS at ~6-7% ROE; trades at ~2.1x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30    # medium risk: tax-credit policy, debt, contract prices

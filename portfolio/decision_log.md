@@ -5598,3 +5598,10 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Biggest risk: Stock pay; AI reducing seats
 - Write-up: see the company folder (Duet tech lane).
 Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 non-GAAP EPS $1.90-1.92 (raised), 2027 $2.07-2.09. Fair P/B 1.17x, intrinsic $20.64, MOS 30%. Expected ~3.2%/yr. 20-cent test passes on paper (low 2019 base, dilution).
+## 2026-12-22 — ORA (Ormat Technologies) — Watch at $8.86 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $8.86 (intrinsic $12.66 less 30%). Price $91.14 (2026-12-19); ~-1.7%/yr expected.
+- Why: geothermal plants under long contracts; capex ~$600M/yr vs CFO ~$335M, $3.3B debt, relies on tax credits; ROE ~5%;
+  ~42x earnings.
+- Method: P/B-ROE (type financial): ROE 6%, EPS $2.16, growth 5.5%/4.5%, exit 1.5x book, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
