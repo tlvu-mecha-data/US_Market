@@ -4018,3 +4018,6 @@ Format:
 ## 2026-12-22 — LNG (Cheniere Energy) — Watch at $215.34 (Duet)
 - Price $315.28 (Webull close 2026-12-21). FY2026 guide adjusted EBITDA $8.75-9.25B, DCF $6.05-6.55B; Train 7 done, Trains 8-9 in 2028; ~$1.8B buybacks 9M (Q3 8-K). GAAP too noisy (hedge marks).
 - Levered: normalised DCF ~$5.3B; market value ~$65B = 12.3x; growth 5%/3%, exit 11x, MOS 30%: intrinsic $360.88, buy price $215.34, ~9.9%/yr. Research: `industries/energy/LNG/`.
+## 2026-12-22 — FTNT — Watch, buy price $69.83
+- Biggest risk: Firewall refresh cycle; price after a big run
+- Write-up: see the company folder (Duet tech lane).
