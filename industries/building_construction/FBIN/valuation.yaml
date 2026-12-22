@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit before the "unusual" line (restructuring,
+# write-downs) was 595, 824, 801, 703, 779, 675 in 2020-25 (continuing business, cabinets spun off Dec 2022); TTM to Sep 2026
+# ~642. Normal ~720 after ~40/yr of recurring restructuring x (1-0.24) = ~547 + amortisation of deal intangibles after tax
+# ~57 = ~600. Stock pay is inside GAAP operating profit. Capex (110-260) vs depreciation (~120).
+ticker: FBIN
+name: Fortune Brands Innovations, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+notes: Duet revisit of a Too hard name (2026-12-22). Moen faucets and showers, Therma-Tru and Fiberon doors and decking, Master
+  Lock and Yale/August smart locks. Net income 2020-22 includes the cabinets business spun off in Dec 2022 (extra items
+  174, 213, 147). Charges of 240 (Q2 2026) and 141 (Q3 2026). Debt 2.30B, cash 0.23B (Sep 2026).
+market:
+  price: 44.89
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 119.3
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2297
+  lease_liabilities: 0
+  cash: 231
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 3621, net_income: 553, dividends: 133, buybacks_net: 133, equity_end: 2776, d_and_a: 164, capex: 151, sbc: 0}
+- {year: 2021, revenue: 4801, net_income: 772, dividends: 143, buybacks_net: 419, equity_end: 3065, d_and_a: 189, capex: 214, sbc: 0}
+- {year: 2022, revenue: 4723, net_income: 687, dividends: 146, buybacks_net: 606, equity_end: 2087, d_and_a: 192, capex: 246, sbc: 0}
+- {year: 2023, revenue: 4626, net_income: 405, dividends: 117, buybacks_net: 147, equity_end: 2293, d_and_a: 169, capex: 257, sbc: 0}
+- {year: 2024, revenue: 4609, net_income: 472, dividends: 120, buybacks_net: 239, equity_end: 2422, d_and_a: 194, capex: 193, sbc: 0}
+- {year: 2025, revenue: 4463, net_income: 299, dividends: 121, buybacks_net: 252, equity_end: 2389, d_and_a: 194, capex: 112, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
