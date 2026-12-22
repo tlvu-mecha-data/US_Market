@@ -5,12 +5,12 @@
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $112.36 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$71.24** (price $99.12 on 2026-12-19; 20%-a-year price $71.24) |
+| Intrinsic value (USD/share) | $102.55 (10% discount rate, normal-cycle ROE 12.0%) |
+| Buy price (USD/share) | **$65.02** (price $99.12 on 2026-12-19; 20%-a-year price $65.02) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 11.7% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not measured for 2020-25 (start year is a loss); over 2016-25 EPS rose from $5.08 to $12.35 on ~$40 kept per share, ~18c, below 20c. DPS approximate. |
-| Expected return at today's price | 11.9% a year |
+| Expected return at today's price | 9.8% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
@@ -28,7 +28,7 @@
 [Inference] Catastrophes, casualty reserve inflation, softening specialty prices; reversion to its weak history. 35% margin of safety.
 
 ## 5. Valuation
-P/B tied to ROE: sustainable ROE 12%, keeps 75%, exit P/B 1.15x. Expected return at today's price: 11.9% a year, against the 20% target.
+P/B tied to ROE: sustainable ROE 12%, keeps 75%, exit P/B 1.15x. Expected return at today's price: 9.8% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $71.24** (price $99.12 is 39% above).
+**Watch, buy price $65.02** (price $99.12 is 52% above).

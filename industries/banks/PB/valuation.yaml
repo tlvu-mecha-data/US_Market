@@ -11,12 +11,14 @@ tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
 notes: 'TTM EPS $5.51 (11.2x), book $81.52/share (0.76x), dividend ~$2.48 (4.1%). ROE on start-of-year book only 6.1-8.7% 2016-25 because book carries ~$3.5bn of goodwill from many acquisitions [Inference:
-  ROE on tangible book ~12-14%]. ROA 1.1-1.6%, very low losses. Normal ROE 7.5% on total book.'
+  ROE on tangible book ~12-14%]. ROA 1.1-1.6%, very low losses. Normal ROE 7.5% on total book. Checked against the Sept 2026 10-Q: book $81.53/share on 119.7m shares after buying Stellar Bancorp (19.4m
+  shares), American Bank Holding (4.4m) and Southwest Bancshares (4.1m); goodwill now $4.7bn; 9-month EPS $3.99 after $113m of merger costs; no credit provision; held-to-maturity bonds ~$1.29bn (~$10.74
+  a share) below cost, not in book.'
 market:
   price: 61.61
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 95
+  diluted_shares_m: 119.7
 history:
 - year: 2016
   revenue: null

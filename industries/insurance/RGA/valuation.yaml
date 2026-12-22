@@ -10,8 +10,9 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $25.93 (P/E 9.5), Webull normalised 2025 EPS $19.78. GAAP book swings with bond prices (fell from $194 to $106/share in 2022). ROE on start-of-year book 3-11% 2018-24, 10.8% 2025. Normal
-  EPS $22 (about 12% on today's book).
+notes: 'TTM EPS $25.93 (P/E 9.5), Webull normalised 2025 EPS $19.78. GAAP book swings with bond prices (fell from $194 to $106/share in 2022). ROE on start-of-year book 3-11% 2018-24, 10.8% 2025. Normal
+  EPS $22 (about 12% on today''s book). Checked against the Sept 2026 10-Q: book $178.90/share on 65.0m shares (down from $13.5bn to $11.6bn of equity in 2026 as bond prices fell); 9-month EPS $18.91; $175m
+  of buybacks.'
 market:
   price: 246.37
   price_date: '2026-12-19'

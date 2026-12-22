@@ -5,12 +5,12 @@
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $60.44 (10% discount rate, normal-cycle ROE 13.5%) |
-| Buy price (USD/share) | **$42.30** (price $64.39 on 2026-12-19; 20%-a-year price $45.68) |
+| Intrinsic value (USD/share) | $53.59 (10% discount rate, normal-cycle ROE 13.5%) |
+| Buy price (USD/share) | **$37.52** (price $64.39 on 2026-12-19; 20%-a-year price $40.51) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 11.6% |
 | $ earned per $1 retained (per share, last 5y) | 9.6% — fails per share 2020-25 (~10c: EPS $2.77 to $3.92 on ~$12 kept). DPS approximate; per-share figures split-adjusted by Webull. |
-| Expected return at today's price | 11.5% a year |
+| Expected return at today's price | 8.7% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
@@ -28,7 +28,7 @@
 [Inference] Lower interest rates cut bank and cash-sweep income; investment-banking cycles; adviser and legal claims.
 
 ## 5. Valuation
-P/B tied to ROE: sustainable ROE 13.5%, keeps 60%, exit P/B 1.6x. Expected return at today's price: 11.5% a year, against the 20% target.
+P/B tied to ROE: sustainable ROE 13.5%, keeps 60%, exit P/B 1.6x. Expected return at today's price: 8.7% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $42.30** (price $64.39 is 52% above).
+**Watch, buy price $37.52** (price $64.39 is 72% above).

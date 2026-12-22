@@ -10,13 +10,14 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $5.77 (11.2x), book $40.29/share (1.6x). 2025 EPS $3.92 was cut by legal costs [Inference; TODO check 10-K]. ROE on start-of-year book 13-17.8% 2018-22, 9.8% 2023, 13.3% 2024, 11.7% 2025.
-  Normal ROE 13.5%. Figures adjusted for the 2020 3-for-2 split.
+notes: 'TTM EPS $5.77 (11.2x), book $40.29/share (1.6x). 2025 EPS $3.92 was cut by legal costs [Inference; TODO check 10-K]. ROE on start-of-year book 13-17.8% 2018-22, 9.8% 2023, 13.3% 2024, 11.7% 2025.
+  Normal ROE 13.5%. Figures adjusted for the 2020 and February 2026 3-for-2 splits. Checked against the Sept 2026 10-Q: common book is $35.73/share after $685m preferred stock (Webull''s $40.29 included
+  it) on ~150m shares; 9-month EPS $4.23 including a $44m gain on selling Stifel Independent Advisors; $390m of buybacks in 2026.'
 market:
   price: 64.39
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 106
+  diluted_shares_m: 150
 history:
 - year: 2016
   revenue: null
@@ -79,7 +80,7 @@ history:
   buybacks_net: null
   equity_end: 39.2
 financial:
-  bvps: 40.29
+  bvps: 35.73
   sustainable_roe: 0.135
   retention: 0.6
   terminal_growth: 0.03

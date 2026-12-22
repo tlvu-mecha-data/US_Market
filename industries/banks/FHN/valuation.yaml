@@ -10,8 +10,9 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $1.39 (14.6x), book $18.64/share (1.09x). ROE on start-of-year book 4.5-12.6% 2016-25 (~10% average). EPS about flat for a decade ($1.65 in 2018, $1.87 in 2025) after share-issuing mergers
-  (Capital Bank 2017, IBERIABANK 2020). Normal ROE 10.5%.
+notes: 'TTM EPS $1.39 (14.6x), book $18.64/share (1.09x). ROE on start-of-year book 4.5-12.6% 2016-25 (~10% average). EPS about flat for a decade ($1.65 in 2018, $1.87 in 2025) after share-issuing mergers
+  (Capital Bank 2017, IBERIABANK 2020). Normal ROE 10.5%. Checked against the Sept 2026 10-Q: common book is $17.20/share after $682m preferred stock (Webull''s $18.64 included it) on 473.8m shares (bought
+  back 14.7m in 2026); Q3 2026 loss of $0.20 a share from a $473m loss on a pending sale of mortgage loans; 9-month EPS $0.88.'
 market:
   price: 20.23
   price_date: '2026-12-19'
@@ -79,7 +80,7 @@ history:
   buybacks_net: null
   equity_end: 18.25
 financial:
-  bvps: 18.64
+  bvps: 17.2
   sustainable_roe: 0.105
   retention: 0.5
   terminal_growth: 0.03

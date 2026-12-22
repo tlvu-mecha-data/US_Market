@@ -30,22 +30,22 @@ Retained earnings test 2020–2025: retained 15, net income grew 14 → **n/a**:
 | Item | Value |
 |---|---|
 | Price | $99.12 |
-| Book value per share | $87.39 → P/B 1.13x |
+| Book value per share | $79.76 → P/B 1.24x |
 | Sustainable ROE / retention | 12.0% / 75% → book value growth 9.0% |
 | Discount rate / terminal growth | 10.0% / 3.0% |
 | Fair P/B | 1.29x |
-| Intrinsic value per share | $112.36 |
-| After 35% margin of safety | $73.03 |
-| Highest price for 20% a year (hold 5 years, exit P/B 1.15x) | $71.24 |
-| **Buy price** | **$71.24** (price is 39.1% above the buy price) |
-| Expected return at today's price | 11.9% |
+| Intrinsic value per share | $102.55 |
+| After 35% margin of safety | $66.66 |
+| Highest price for 20% a year (hold 5 years, exit P/B 1.15x) | $65.02 |
+| **Buy price** | **$65.02** (price is 52.4% above the buy price) |
+| Expected return at today's price | 9.8% |
 
 ## Sensitivity: highest price for 20% a year
 
 | ROE \ exit P/B | 0.7x | 0.9x | 1.1x | 1.3x | 1.5x |
 |---|---|---|---|---|---|
-| 8% | $41.02 | $50.42 | $59.82 | $69.22 | $78.62 |
-| 10% | $45.21 | $55.29 | $65.38 | $75.46 | $85.54 |
-| 12% | $49.62 | $60.43 | $71.24 | $82.05 | $92.85 |
-| 14% | $54.27 | $65.85 | $77.42 | $88.99 | $100.56 |
-| 16% | $59.17 | $71.55 | $83.93 | $96.30 | $108.68 |
+| 8% | $37.44 | $46.02 | $54.60 | $63.17 | $71.75 |
+| 10% | $41.26 | $50.46 | $59.67 | $68.87 | $78.08 |
+| 12% | $45.29 | $55.15 | $65.02 | $74.88 | $84.75 |
+| 14% | $49.54 | $60.10 | $70.66 | $81.22 | $91.78 |
+| 16% | $54.00 | $65.30 | $76.60 | $87.90 | $99.19 |

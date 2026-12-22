@@ -10,8 +10,9 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $13.20 (8.7x), book $103.39/share (1.11x). ROE on start-of-year book 8.2-14.9% 2016-25, rising (12.1-14.9% 2022-25). Bought Heartland Financial in 2025 with new shares (book per share jumped
-  to $101). Normal ROE 12.5%.
+notes: 'TTM EPS $13.20 (8.7x), common book $99.52/share (1.15x) after $294m preferred stock (Webull''s $103.39 included it; checked against the Sept 2026 10-Q: 9-month EPS $10.46, ROE ~14% annualized; held-to-maturity
+  bonds sit ~$0.8bn (~$10.60 a share) below cost, not in book). ROE on start-of-year book 8.2-14.9% 2016-25, rising (12.1-14.9% 2022-25). Bought Heartland Financial in 2025 with new shares (book per share
+  jumped to $101). Normal ROE 12.5%.'
 market:
   price: 114.77
   price_date: '2026-12-19'
@@ -79,7 +80,7 @@ history:
   buybacks_net: null
   equity_end: 101.28
 financial:
-  bvps: 103.39
+  bvps: 99.52
   sustainable_roe: 0.125
   retention: 0.85
   terminal_growth: 0.03

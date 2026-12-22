@@ -11,7 +11,8 @@ tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
 notes: 'TTM EPS $3.23 (8.0x), book $24.06/share (1.08x), dividend ~$0.60 (2.3%). ROE on start-of-year book 10-20% 2016-25, all in a benign housing-credit period with reserve releases (losses only ~20-25%
-  of premiums lately). Huge buybacks: diluted shares 432m (2016) to ~199m (2026). Nearly failed in 2008-11 and needed heavy dilution. Normal ROE 12% to allow for a credit cycle, as for Essent.'
+  of premiums lately). Huge buybacks: diluted shares 432m (2016) to ~199m (2026). Nearly failed in 2008-11 and needed heavy dilution. Normal ROE 12% to allow for a credit cycle, as for Essent. Checked against
+  the Sept 2026 10-Q: book $24.06/share on 201.5m shares (198.9m by Oct 30 after $529m of buybacks in 2026); 9-month EPS $2.47; losses incurred rising from very low levels ($68m vs $18m).'
 market:
   price: 25.91
   price_date: '2026-12-19'

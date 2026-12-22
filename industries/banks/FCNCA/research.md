@@ -5,12 +5,12 @@
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $2,080.55 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$1,446.53** (price $1,953.84 on 2026-12-19; 20%-a-year price $1,446.53) |
+| Intrinsic value (USD/share) | $1,881.86 (10% discount rate, normal-cycle ROE 10.5%) |
+| Buy price (USD/share) | **$1,308.39** (price $1,953.84 on 2026-12-19; 20%-a-year price $1,308.39) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 15.1% |
 | $ earned per $1 retained (per share, last 5y) | 22.9% — passes on paper, but the 2022 CIT merger and the 2023 SVB deal (bought below book) drive most of the gain, not ordinary retained profit. |
-| Expected return at today's price | 12.1% a year |
+| Expected return at today's price | 9.7% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
@@ -28,7 +28,7 @@
 [Inference] SVB's venture deposits can leave fast and tech lending is cyclical; loan loss provisions jumped to $1.4B in 2023 and were $514m in 2025. Falling interest rates squeeze margins. Some of the SVB gain came from an FDIC loss-share deal that runs off.
 
 ## 5. Valuation
-P/B tied to ROE: sustainable ROE 10.5% (2025 and TTM level), keeps 40% (rest is dividends and buybacks), exit P/B 1.1x. At 1.0x book it is fairly priced for a ~10.5% ROE bank, not cheap enough for 20% a year. Expected return at today's price: 12.1% a year, against the 20% target.
+P/B tied to ROE: sustainable ROE 10.5% (2025 and TTM level), keeps 40% (rest is dividends and buybacks), exit P/B 1.1x. At 1.0x book it is fairly priced for a ~10.5% ROE bank, not cheap enough for 20% a year. Expected return at today's price: 9.7% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $1,446.53** (price $1,953.84 is 35% above).
+**Watch, buy price $1,308.39** (price $1,953.84 is 49% above).

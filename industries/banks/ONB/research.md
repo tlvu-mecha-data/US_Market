@@ -5,12 +5,12 @@
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $23.47 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$15.60** (price $21.18 on 2026-12-19; 20%-a-year price $15.60) |
+| Intrinsic value (USD/share) | $22.84 (10% discount rate, normal-cycle ROE 10.5%) |
+| Buy price (USD/share) | **$15.18** (price $21.18 on 2026-12-19; 20%-a-year price $15.18) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 9.3% |
 | $ earned per $1 retained (per share, last 5y) | 8.0% — fails per share 2020-25 (~8c: EPS $1.36 to $1.79 on ~$5.4 kept); mergers diluted owners. DPS approximate. |
-| Expected return at today's price | 12.3% a year |
+| Expected return at today's price | 11.6% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
@@ -28,7 +28,7 @@
 [Inference] Bremer integration (agricultural lending in the Upper Midwest); Chicago commercial real estate; rate cuts.
 
 ## 5. Valuation
-P/B tied to ROE: sustainable ROE 10.5%, keeps 60%, exit P/B 1.05x. Expected return at today's price: 12.3% a year, against the 20% target.
+P/B tied to ROE: sustainable ROE 10.5%, keeps 60%, exit P/B 1.05x. Expected return at today's price: 11.6% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $15.60** (price $21.18 is 36% above).
+**Watch, buy price $15.18** (price $21.18 is 40% above).

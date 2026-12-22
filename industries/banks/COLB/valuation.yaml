@@ -10,8 +10,9 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $2.89 (8.8x), book $25.62/share (1.0x), dividend $1.44 (6% yield). ROE on start-of-year book 6.8-10.6% 2016-25 (~9% average). Merged with Umpqua in 2023 and bought Pacific Premier in 2025
-  with shares; Webull history before 2023 is the legacy company's. Normal ROE 10%.
+notes: 'TTM EPS $2.89 (8.8x), book $25.62/share (1.0x), dividend $1.44 (6% yield). ROE on start-of-year book 6.8-10.6% 2016-25 (~9% average). Merged with Umpqua in 2023 and bought Pacific Premier in 2025
+  with shares; Webull history before 2023 is the legacy company''s. Normal ROE 10%. Checked against the Sept 2026 10-Q: book $25.62/share on 276.3m shares (bought back 20.3m in 2026); 9-month EPS $2.16
+  (~11% ROE annualized); no preferred stock.'
 market:
   price: 25.51
   price_date: '2026-12-19'

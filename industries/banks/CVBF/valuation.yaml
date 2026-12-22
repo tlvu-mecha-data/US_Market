@@ -10,14 +10,14 @@ risk: low
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $1.51 (12.9x), book $17.84/share (1.10x), dividend $0.80 (4.1%). ROE on start-of-year book 8.9-11.7% every year 2016-25 (~10.4% average); ROA 1.3-1.8%. EPS $0.94 (2016) to $1.52 (2025), flat
-  since 2021. Share count ~137m (2025) rising to ~170m in 2026 [Inference from Webull's total share count; likely a share-funded bank purchase, not checked]. 196 straight quarters of profit [Reference].
-  Normal ROE 10.5%.
+notes: 'TTM EPS $1.51 (12.9x), book $17.84/share (1.10x), dividend $0.80 (4.1%). ROE on start-of-year book 8.9-11.7% every year 2016-25 (~10.4% average); ROA 1.3-1.8%. EPS $0.94 (2016) to $1.52 (2025),
+  flat since 2021. Share count ~137m (2025) to ~175m in 2026: checked against the Sept 2026 10-Q, CVB bought Heritage Commerce Corp (Bay Area) on April 17, 2026 for 40.6m new shares ($845m); book $17.84/share;
+  9-month EPS $1.11 after $41m of merger costs; almost no credit losses. 196 straight quarters of profit [Reference]. Normal ROE 10.5%.'
 market:
   price: 19.54
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 170
+  diluted_shares_m: 175.5
 history:
 - year: 2016
   revenue: null

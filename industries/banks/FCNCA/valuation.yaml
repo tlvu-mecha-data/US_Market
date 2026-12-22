@@ -10,13 +10,14 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $195.17. 2023 EPS $784.55 includes a ~$9.8B one-time gain on buying failed Silicon Valley Bank; history uses Webull's normalised $173.49 for 2023. ROE on start-of-year book 10.7-14.1% 2017-22,
-  12.9% 2024, 10.2% 2025. Shares cut from 15.5m (2022) to 13.0m (2025).
+notes: 'TTM EPS $195.17. 2023 EPS $784.55 includes a ~$9.8B one-time gain on buying failed Silicon Valley Bank; history uses Webull''s normalised $173.49 for 2023. ROE on start-of-year book 10.7-14.1% 2017-22,
+  12.9% 2024, 10.2% 2025. Shares cut from 15.5m (2022) to 13.0m (2025) and 11.1m (Sept 2026). Checked against the Sept 2026 10-Q: common book is $1,756/share after $2.06bn of preferred stock (Webull''s
+  $1,941.85 included it); 9-month EPS $149.14 (~11% ROE annualized); bought back $2.1bn of stock in 2026 and 138 BMO branches; held-to-maturity bonds sit ~$1.5bn (~$136 a share) below cost, not in book.'
 market:
   price: 1953.84
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 13.0
+  diluted_shares_m: 11.1
 history:
 - year: 2016
   revenue: null
@@ -79,7 +80,7 @@ history:
   buybacks_net: null
   equity_end: 1831.92
 financial:
-  bvps: 1941.85
+  bvps: 1756.4
   sustainable_roe: 0.105
   retention: 0.4
   terminal_growth: 0.03

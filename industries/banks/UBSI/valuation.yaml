@@ -10,13 +10,13 @@ risk: low
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $3.69 (11.1x), book $40.14/share (1.02x), dividend ~$1.51 (3.7%). ROE on start-of-year book 5.5-8.9% 2016-25 (~7.9% average), held down by goodwill from many acquisitions. EPS $1.99 (2016)
-  to $3.28 (2025). Normal ROE 9%.
+notes: 'TTM EPS $3.69 (11.1x), book $40.14/share (1.02x), dividend ~$1.51 (3.7%). ROE on start-of-year book 5.5-8.9% 2016-25 (~7.9% average), held down by goodwill from many acquisitions. EPS $1.99 (2016)
+  to $3.28 (2025). Normal ROE 9%. Filing check (Sept 2026 10-Q): no preferred; book $5.41bn on 134.9m shares = $40.14; 5.4m shares bought back in 2026; 9-month ROE ~9.5%.'
 market:
   price: 40.96
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 142
+  diluted_shares_m: 134.9
 history:
 - year: 2016
   revenue: null

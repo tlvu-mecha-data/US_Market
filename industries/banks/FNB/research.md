@@ -5,12 +5,12 @@
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $18.03 (10% discount rate, normal-cycle ROE 9.5%) |
-| Buy price (USD/share) | **$12.08** (price $15.03 on 2026-12-19; 20%-a-year price $12.08) |
+| Intrinsic value (USD/share) | $16.65 (10% discount rate, normal-cycle ROE 9.0%) |
+| Buy price (USD/share) | **$11.80** (price $15.03 on 2026-12-19; 20%-a-year price $11.80) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 8.1% |
 | $ earned per $1 retained (per share, last 5y) | 20.4% — per share 2020-25: EPS $0.85 to $1.56 on ~$3.5 kept (~20c, borderline pass); 2020 was a provision year, so the true figure is lower. Dividend flat at $0.48 since 2016. |
-| Expected return at today's price | 14.5% a year |
+| Expected return at today's price | 14.0% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
@@ -28,7 +28,7 @@
 [Inference] Commercial real estate loans; more share-issuing deals; Mid-Atlantic economy.
 
 ## 5. Valuation
-P/B tied to ROE: sustainable ROE 9.5%, keeps 70%, exit P/B 0.95x. Expected return at today's price: 14.5% a year, against the 20% target.
+P/B tied to ROE: sustainable ROE 9.5%, keeps 70%, exit P/B 0.95x. Expected return at today's price: 14.0% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $12.08** (price $15.03 is 24% above).
+**Watch, buy price $11.80** (price $15.03 is 27% above).

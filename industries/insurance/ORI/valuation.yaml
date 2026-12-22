@@ -10,8 +10,9 @@ risk: low
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $4.44 (8.5x), book $24.50/share (1.55x). ROE on start-of-year book 7.5-23% 2016-25, ~13.5% average (lumpy from stock-market gains run through profit). Pays regular plus special dividends;
-  normal ROE 14%.
+notes: 'TTM EPS $4.44 (8.5x), book $24.50/share (1.55x). ROE on start-of-year book 7.5-23% 2016-25, ~13.5% average (lumpy from stock-market gains run through profit). Pays regular plus special dividends;
+  normal ROE 14%. Checked against the Sept 2026 10-Q: book $24.50/share on 239.8m shares; 9-month EPS $3.62 including $294m of investment gains and a $125m one-time gain on buying ECM Insurance Group (July
+  2026); $335m of buybacks in 2026.'
 market:
   price: 37.92
   price_date: '2026-12-19'

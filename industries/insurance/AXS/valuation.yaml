@@ -11,7 +11,8 @@ tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
 notes: 'TTM EPS $13.08 (7.6x), book $87.39/share (1.13x). ROE on start-of-year book -6.4% to 19.1% 2016-25 (~7.6% average): losses or near-zero in 2017, 2018, 2020; 16-19% in 2024-25 after a turnaround.
-  Normal ROE 12%, between the poor record and the new level.'
+  Normal ROE 12%, between the poor record and the new level. Checked against the Sept 2026 10-Q: common book is $79.76/share after $550m preferred stock (Webull''s $87.39 included it) on 72.1m shares; 9-month
+  EPS $9.42; Q3 combined ratio 94.0 with small favorable reserve development; $290m of buybacks in 2026.'
 market:
   price: 99.12
   price_date: '2026-12-19'
@@ -79,7 +80,7 @@ history:
   buybacks_net: null
   equity_end: 85.74
 financial:
-  bvps: 87.39
+  bvps: 79.76
   sustainable_roe: 0.12
   retention: 0.75
   terminal_growth: 0.03

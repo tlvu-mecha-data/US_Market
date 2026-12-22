@@ -10,8 +10,10 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $2.44 (10.4x), book $22.74/share (1.12x), dividend ~$0.84 (3.3%). ROA 1.4-2.1% 2016-25, among the best of any US bank; ROE on start-of-year book 7.7-14% (~11% average), held down by goodwill
-  from acquisitions (Happy Bancshares 2022). EPS $1.26 (2016) to $2.41 (2025). Normal ROE 11.5%.
+notes: 'TTM EPS $2.44 (10.4x), book $22.74/share (1.12x), dividend ~$0.84 (3.3%). ROA 1.4-2.1% 2016-25, among the best of any US bank; ROE on start-of-year book 7.7-14% (~11% average), held down by goodwill
+  from acquisitions (Happy Bancshares 2022). EPS $1.26 (2016) to $2.41 (2025). Normal ROE 11.0%: checked against the Sept 2026 10-Q (book $22.74/share on 199.2m shares, 9-month EPS $1.84, ~11% ROE annualized;
+  2021-25 average ~10.8%), so the earlier 11.5% was a little generous. Bought Mountain Commerce Bancorp (Tennessee) for ~5.4m new shares in April 2026; bought back 3.3m shares; credit costs very low ($6.7m
+  in 9 months).'
 market:
   price: 25.44
   price_date: '2026-12-19'
@@ -80,7 +82,7 @@ history:
   equity_end: 21.88
 financial:
   bvps: 22.74
-  sustainable_roe: 0.115
+  sustainable_roe: 0.11
   retention: 0.65
   terminal_growth: 0.03
   discount_rate: 0.1

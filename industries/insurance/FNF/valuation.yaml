@@ -11,7 +11,8 @@ tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
 notes: 'TTM EPS $3.92 (10.8x), dividend ~$2.08 (5.2% yield), book $27.50/share (1.54x). GAAP EPS swings with F&G''s investment marks: $9.75 (2021 housing boom), $1.91 (2023), $2.21 (2025). ROE on start-of-year
-  book 6.9-31% (average ~16%). Normal EPS $4.6 (~16-17% on book) through the housing cycle.'
+  book 6.9-31% (average ~16%). Normal EPS $4.6 (~16-17% on book) through the housing cycle. Checked against the Sept 2026 10-Q: FNF shareholders'' book $7.37bn = $27.50/share on 268m shares; 9-month EPS
+  $4.34 including $284m of investment gains; unrealized losses (mostly at F&G) of $2.4bn are already in book.'
 market:
   price: 42.49
   price_date: '2026-12-19'

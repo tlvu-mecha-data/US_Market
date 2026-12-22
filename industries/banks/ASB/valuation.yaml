@@ -10,13 +10,15 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $2.90 (8.8x), book $29.49/share (0.87x), dividend ~$0.96 (3.8%). ROE on start-of-year book 2.8-9.9% 2016-25 (~7.5% average); 2023-24 were cut by losses on selling low-yield bonds and a December
-  2024 share sale to fund the clean-up, after which 2025 ROE was ~10%. EPS $1.26 (2016) to $2.77 (2025). Normal ROE 9.5% on the repositioned balance sheet. Preferred stock (~$190m) excluded from book.
+notes: 'TTM EPS $2.90 (8.8x), book $29.49/share (0.87x), dividend ~$0.96 (3.8%). ROE on start-of-year book 2.8-9.9% 2016-25 (~7.5% average); 2023-24 were cut by losses on selling low-yield bonds and a December
+  2024 share sale to fund the clean-up, after which 2025 ROE was ~10%. EPS $1.26 (2016) to $2.77 (2025). Normal ROE 9.5% on the repositioned balance sheet. Checked against the Sept 2026 10-Q: common book
+  is $28.44/share (Webull''s $29.49 was out of date) on 185.7m shares after buying American National (Omaha) on April 1, 2026 for ~23.0m new shares ($594m); $194m preferred excluded; 9-month EPS $2.09 (~9.8%
+  ROE annualized).'
 market:
   price: 25.56
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 166
+  diluted_shares_m: 185.7
 history:
 - year: 2016
   revenue: null
@@ -79,7 +81,7 @@ history:
   buybacks_net: null
   equity_end: 29.98
 financial:
-  bvps: 29.49
+  bvps: 28.44
   sustainable_roe: 0.095
   retention: 0.65
   terminal_growth: 0.03

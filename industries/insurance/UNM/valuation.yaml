@@ -11,7 +11,9 @@ tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
 notes: 'TTM EPS $1.41 and 2025 EPS $4.27 are cut by losses on moving long-term care (LTC) blocks to reinsurers [Inference; TODO: confirm in 10-Q]. Core earning power ~$8/share (2024 EPS $9.46). ROE on start-of-year
-  book 5.7-17.3% 2017-25 (average ~11%). Normal 12% on today''s GAAP book.'
+  book 5.7-17.3% 2017-25 (average ~11%). Normal 12% on today''s GAAP book. Checked against the Sept 2026 10-Q: book $68.90/share on ~156m shares (bought back $807m in 2026); Q3 2026 net loss of $420m came
+  from $853m of realized investment and transaction losses; on Nov 3, 2026 the company cut 2026 adjusted EPS guidance to $8.30-8.50 from $8.60-8.90 after a jump in long-term disability claims [Reference:
+  news report]. Normal EPS $8.0 stays below that guidance.'
 market:
   price: 74.77
   price_date: '2026-12-19'

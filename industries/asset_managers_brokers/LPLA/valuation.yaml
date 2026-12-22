@@ -10,8 +10,9 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $17.42 (P/E 14.2). 2025 EPS $10.92 after $504m of deal and one-off costs (Webull normalised $13.46). ROE on start-of-year book 37-60% 2018-24, but book doubled in 2025 from shares issued
-  for the Commonwealth deal; ~24% now. Asset-light, goodwill-heavy, so P/B is high.
+notes: 'TTM EPS $17.42 (P/E 14.2). 2025 EPS $10.92 after $504m of deal and one-off costs (Webull normalised $13.46). ROE on start-of-year book 37-60% 2018-24, but book doubled in 2025 from shares issued
+  for the Commonwealth deal; ~24% now. Asset-light, goodwill-heavy, so P/B is high. Checked against the Sept 2026 10-Q: 9-month EPS $13.68 after $193m of acquisition costs and $211m of intangible amortization;
+  77.9m shares after $610m of buybacks; corporate debt $7.8bn. Book value per share not re-checked (balance sheet not in the part read).'
 market:
   price: 247.39
   price_date: '2026-12-19'

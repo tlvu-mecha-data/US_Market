@@ -10,9 +10,11 @@ risk: high
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $4.08 (9.0x), book $35.78/share (1.02x), dividend ~$1.04 (2.8%). ROE on start-of-year book 9.5-19% 2019-25 (~14%), in a benign housing-credit period with reserve releases (losses near zero
-  in 2022-25). Diluted shares ~197m (2020) to ~126m (2026). FY2025 includes losses from businesses being exited (title, mortgage conduit). [Reference, not checked] Agreed in 2025 to buy Inigo, a Lloyd's
-  specialty insurer, for ~$1.7bn, adding catastrophe-exposed business. Normal ROE 12%, as for MGIC and Essent.
+notes: 'TTM EPS $4.08 (9.0x), book $35.78/share (1.02x), dividend ~$1.04 (2.8%). ROE on start-of-year book 9.5-19% 2019-25 (~14%), in a benign housing-credit period with reserve releases (losses near zero
+  in 2022-25). Diluted shares ~197m (2020) to ~126m (2026). FY2025 includes losses from businesses being exited (title, mortgage conduit). [Reference, not checked] Agreed in 2025 to buy Inigo, a Lloyd''s
+  specialty insurer, for ~$1.7bn, adding catastrophe-exposed business. Checked against the Sept 2026 10-Q: book $35.78/share on 129.9m shares (126.4m by Nov 4 after $264m of buybacks); Inigo closed Feb
+  2, 2026 for $1.67bn mostly cash (no new shares), adding ~$411m of goodwill and intangibles; loss provision rose to $480m for 9 months (vs $45m) as Inigo''s insurance losses are now included; continuing
+  EPS $3.07 for 9 months (~11.5% ROE annualized); title and real-estate services being sold. Normal ROE 12%, as for MGIC and Essent.'
 market:
   price: 36.64
   price_date: '2026-12-19'
