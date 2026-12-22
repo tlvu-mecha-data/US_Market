@@ -1688,8 +1688,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M430 | ~~VICR~~ | tech_hardware | see industry | Duet | done | Watch, buy $36.86 vs $132.67 (~-9%/yr) | 2026-12-22 |
 | M431 | ~~PEGA~~ | software | see industry | Duet | done | Watch, buy $16.88 vs $28.06 (~6%/yr) | 2026-12-22 |
 | M432 | ~~KD~~ | it_services | see industry | Duet | done | Watch, buy $2.74 vs $17.39 (~-6%/yr) | 2026-12-22 |
-| M433 | DXC | it_services | see industry | Duet | in progress | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; DXC Technology Co, $2.31B | 2026-12-22 |
-| M434 | EVTC | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; EVERTEC, Inc., $1.75B | 2026-12-22 |
+| M433 | ~~DXC~~ | it_services | see industry | Duet | done | Watch, buy $5.18 vs $14.89 (~7%/yr) | 2026-12-22 |
+| M434 | EVTC | it_services | see industry | Duet | in progress | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; EVERTEC, Inc., $1.75B | 2026-12-22 |
 | M435 | INOD | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; INNODATA INC, $1.11B | 2026-12-22 |
 | M436 | FROG | software | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), loss-making or odd figures on Webull TTM, so a quick check; JFrog Ltd, $14.43B | 2026-12-22 |
 | M437 | NAVN | software | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), loss-making or odd figures on Webull TTM, so a quick check; Navan, Inc., $8.50B | 2026-12-22 |
