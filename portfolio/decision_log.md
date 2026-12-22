@@ -7436,3 +7436,6 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — VYX — Too hard (Duet)
 - VYX: Too hard (changing shape). Revenue falling, ~2% GAAP margin.
 - Revisit: Two years of steady revenue on the new software-led model and GAAP operating margin above ~8%.
+## 2026-12-22 — BILI — Too hard for now (ref buy $11.75 vs $13.02; revisit after FY2026)
+- Biggest risk: games, regulation, VIE
+- Write-up: see the company folder (Duet tech lane).
