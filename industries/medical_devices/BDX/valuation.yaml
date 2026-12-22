@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BDX"
+name: "Becton, Dickinson and Company"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # needles, syringes, IV pumps, catheters: steady hospital demand; low growth, repeated product problems (Alaris pumps), $16B debt; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end 30 Sept) and 30 Sep 2026 balance sheet; Q4 FY2026 earnings release (PR Newswire via Morningstar, Nov 5, 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). FY2026 (continuing operations, after the Biosciences & Diagnostics unit was combined with Waters on Feb 9, 2026): revenue 19.46B (+4.9%, +3.9% FXN), GAAP EPS $5.06 continuing ($4.09 incl. discontinued), adjusted EPS $12.70 (+6.7%). Cash from the Waters deal $3.92B; debt repaid $2.70B; buybacks $2.43B; FCF $2.93B (CFO 3.61B, capex 0.67B). FY2027 guide: revenue growth low single digits, adjusted EPS $13.10-13.30. 30 Sep 2026: debt 16.35B, cash 0.73B, goodwill 25.9B."
+
+market:
+  price: 207.25
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 277     # 271.5m outstanding 30 Sep 2026 plus dilution
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 2923
+  long_term_debt: 13422
+  lease_liabilities: 0
+  cash: 733
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull; net income to common incl. discontinued (Embecta spun 2022, Biosciences & Diagnostics to Waters 2026). equity_end ~ BVPS x shares.
+history:
+  - {year: 2019, revenue: 17290, net_income: 1082, dividends: 984, buybacks_net: 0, equity_end: 21100, d_and_a: 2253, capex: 957, sbc: , interest_expense: 658, other_adjustments: 0}
+  - {year: 2020, revenue: 16074, net_income: 767, dividends: 995, buybacks_net: -2917, equity_end: 23800, d_and_a: 2115, capex: 769, sbc: , interest_expense: 515, other_adjustments: 0}
+  - {year: 2021, revenue: 19131, net_income: 2002, dividends: 1048, buybacks_net: 1750, equity_end: 23700, d_and_a: 2230, capex: 1194, sbc: , interest_expense: 474, other_adjustments: 0}
+  - {year: 2022, revenue: 18870, net_income: 1689, dividends: 1082, buybacks_net: 500, equity_end: 25300, d_and_a: 2229, capex: 973, sbc: , interest_expense: 390, other_adjustments: 0}
+  - {year: 2023, revenue: 19372, net_income: 1424, dividends: 1114, buybacks_net: 0, equity_end: 25800, d_and_a: 2288, capex: 874, sbc: , interest_expense: 452, other_adjustments: 0}
+  - {year: 2024, revenue: 16820, net_income: 1705, dividends: 1100, buybacks_net: 500, equity_end: 25900, d_and_a: 2110, capex: 667, sbc: , interest_expense: 473, other_adjustments: 0}
+  - {year: 2025, revenue: 18544, net_income: 1678, dividends: 1196, buybacks_net: 1000, equity_end: 25500, d_and_a: 2289, capex: 715, sbc: , interest_expense: 628, other_adjustments: 0}
+  - {year: 2026, revenue: 19457, net_income: 1145, dividends: 1161, buybacks_net: 2433, equity_end: 24700, d_and_a: 2238, capex: 672, sbc: , interest_expense: 590, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3800   # UNLEVERED [Inference]. FY2027 adjusted EPS guide ~$13.20 x 277m = ~$3.66B; less ~$0.35B of restructuring
+                                    # and product-remediation costs that recur nearly every year; + after-tax interest ~$0.5B. Adjusted EPS leaves
+                                    # out amortization of bought intangibles (~$1.6B pre-tax; not a cash cost). Capex ~ D&A ex amortization.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.05                  # [Inference] revenue +2-4%, margin gains, before buybacks
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                # dividends ~$1.2B + buybacks
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference] slow-growing medical supplies with debt; now ~19x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

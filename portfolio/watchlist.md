@@ -411,6 +411,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SITE](../industries/business_services/SITE/research.md) | business_services | neutral | $111.42 | 2026-12-18 | $72.23 | **$41.93** | 165.7% above | 0.6% | 16.9% | 2.8% | EV/OE 23.2x | 2026-12-21 |
 |  | [AMRZ](../industries/materials/AMRZ/research.md) | materials | headwind | $43.34 | 2026-12-19 | $34.00 | **$16.27** | 166.4% above | 3.3% | 12.9% | 2.3% | EV/OE 19.9x | 2026-12-22 |
 |  | [ATO](../industries/utilities/ATO/research.md) | utilities | tailwind | $162.72 | 2026-12-17 | $87.26 | **$61.08** | 166.4% above | 5.7% | 9.8% | 12.6% | P/B 1.79x | 2026-12-18 |
+|  | [BDX](../industries/medical_devices/BDX/research.md) | medical_devices | tailwind | $207.25 | 2026-12-21 | $168.55 | **$77.76** | 166.5% above | 3.4% | 6.1% | — | EV/OE 19.3x | 2026-12-22 |
 |  | [KTB](../industries/apparel_luxury/KTB/research.md) | apparel_luxury | neutral | $72.56 | 2026-12-18 | $63.66 | **$27.14** | 167.4% above | 3.0% | 122.4% | 64.4% | EV/OE 17.2x | 2026-12-21 |
 |  | [UPS](../industries/transportation/UPS/research.md) | transportation | neutral | $112.34 | 2026-12-21 | $75.90 | **$41.90** | 168.1% above | 3.3% | — | 11.1% | EV/OE 19.1x | 2026-12-22 |
 |  | [NUE](../industries/materials/NUE/research.md) | materials | neutral | $265.70 | 2026-12-21 | $183.56 | **$98.90** | 168.7% above | -1.0% | 31.7% | 10.8% | EV/OE 18.6x | 2026-12-21 |

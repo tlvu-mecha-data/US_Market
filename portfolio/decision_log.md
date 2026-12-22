@@ -4081,3 +4081,11 @@ Format:
   exit 14x, MOS 40% → intrinsic $31.95, buy price $18.42, ~−2%/yr expected.
 - Profit $1.15B (FY2021) → $0.25B (FY2025), ~$0.31B TTM; Carvana share gains; CAF credit losses. 20c fails (EPS $4.79 → ~$2.20, no dividend).
 - Research: `industries/retail/KMX/`.
+## 2026-12-22 — BDX (Becton Dickinson) — Watch at $77.76 (Duet)
+
+- Decision: Watch. Buy price $77.76 (20%-a-year price; intrinsic $168.55 less 30% is $117.98). Price $207.25 (2026-12-21); ~3.4%/yr expected.
+- Why: steady hospital supplies, FY2027 adjusted EPS guide $13.10-13.30, Waters deal cash used for buybacks and debt; but GAAP ROE ~6%
+  on deal goodwill, adjusted EPS ~+1%/yr since FY2019, 20c n/a (pays out more than it earns), $16.35B debt, Alaris recall history.
+- Method: unlevered OE ~$3.8B; EV $73.5B = 19.3x; growth 5%/4%, exit 14x, MOS 30%. Webull + Q4 FY2026 release.
+- Review on: Q1 FY2027 results (early Feb 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
