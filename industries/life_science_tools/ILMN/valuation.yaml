@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ILMN"
+name: "Illumina, Inc."
+industry: "life_science_tools"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # revenue flat since 2021; China put Illumina on its unreliable-entity list (2025) [Reference]; cheaper rival sequencers;
+                           # past capital misallocation (GRAIL, ~$8B, later spun off)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21). TODO: D&A and capex from the 10-Q cash flow; China revenue"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). GRAIL bought 2021 (~$8B), written down ~$4.5B (2022) and more, spun off 2024; retained earnings fell from $4.07B (2019) to -$0.39B (2025)."
+
+market:
+  price: 237.82            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 154    # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1789
+  lease_liabilities: 0
+  cash: 1634               # cash $1,289m + short-term $48m + long-term investments $297m
+  short_term_investments: 0
+  operating_cash_needed: 230
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3543, net_income: 1002, dividends: 0, buybacks_net: , equity_end: 4613, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3239, net_income: 656, dividends: 0, buybacks_net: , equity_end: 4694, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 4526, net_income: 762, dividends: 0, buybacks_net: , equity_end: 10740, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4584, net_income: -4404, dividends: 0, buybacks_net: , equity_end: 6599, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4504, net_income: -1161, dividends: 0, buybacks_net: , equity_end: 5745, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4372, net_income: -1223, dividends: 0, buybacks_net: , equity_end: 2373, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4343, net_income: 850, dividends: 0, buybacks_net: , equity_end: 2723, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 820   # UNLEVERED. TTM op. income $960m x (1 - 19%) = $778m; D&A a bit above capex [Inference] -> ~$0.82B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.19
+  growth_1_5: 0.07                 # [Inference] revenue ~flat to +3%, margins and buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

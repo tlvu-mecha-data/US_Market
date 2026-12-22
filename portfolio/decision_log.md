@@ -3360,3 +3360,10 @@ Format:
 - Method: unlevered OE ~$4.2B; EV $100B; growth 5%/4%, exit 16x, MOS 30%. Webull FY2018-25, Q2 2026 8-K outlook.
 - Review on: Q4 2026 results and 2027 outlook (early Feb 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+## 2026-12-22 — ILMN (Illumina) — Watch at $62.60 (Duet)
+
+- Decision: Watch. Buy price $62.60 (intrinsic ~$96 less 35%). Price $237.82; ~−7%/yr.
+- Why: dominant sequencing franchise with recurring consumables, but revenue flat since 2021, GRAIL wiped out ~$4.5B of retained
+  earnings (fails 20c), China listing; EV/OE ~45x after the stock doubled.
+- Method: unlevered OE ~$820m; growth 7%/5%; exit 20x. Webull.
+- Review on: FY2026 results (Feb 2027).

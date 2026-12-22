@@ -451,6 +451,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HEI](../industries/aerospace_defense/HEI/research.md) | aerospace_defense | tailwind | $344.27 | 2026-12-17 | $131.18 | **$91.83** | 274.9% above | -3.7% | 18.0% | 31.3% | EV/OE 50.9x | 2026-12-18 |
 |  | [CVX](../industries/energy/CVX/research.md) | energy | neutral | $204.29 | 2026-12-21 | $104.52 | **$53.89** | 279.1% above | -7.6% | 14.0% | — | EV/OE 27.0x | 2026-12-21 |
 |  | [FNV](../industries/materials/FNV/research.md) | materials | neutral | $251.72 | 2026-12-21 | $110.45 | **$66.27** | 279.8% above | -7.7% | 9.2% | 78.8% | EV/OE 43.7x | 2026-12-21 |
+|  | [ILMN](../industries/life_science_tools/ILMN/research.md) | life_science_tools | neutral | $237.82 | 2026-12-21 | $96.30 | **$62.60** | 279.9% above | -7.3% | -5.6% | — | EV/OE 45.1x | 2026-12-22 |
 |  | [WPM](../industries/materials/WPM/research.md) | materials | neutral | $134.14 | 2026-12-21 | $58.41 | **$35.04** | 282.8% above | -5.8% | 11.9% | 50.8% | EV/OE 41.5x | 2026-12-21 |
 |  | [XPO](../industries/transportation/XPO/research.md) | transportation | neutral | $188.44 | 2026-12-19 | $88.85 | **$48.28** | 290.3% above | -4.3% | 21.1% | 25.6% | EV/OE 39.1x | 2026-12-22 |
 |  | [STRL](../industries/building_construction/STRL/research.md) | building_construction | tailwind | $318.27 | 2026-12-17 | $143.04 | **$80.14** | 297.2% above | -10.9% | 32.0% | 46.2% | EV/OE 41.3x | 2026-12-18 |
