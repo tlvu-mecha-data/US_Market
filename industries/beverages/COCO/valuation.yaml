@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "COCO"
+name: "The Vita Coco Company, Inc."
+industry: "beverages"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Coconut water brand, made by partner plants in Asia and Latin America [Inference]; asset-light (PP&E $35m). Revenue $311m (2020) to $610m (2025), ~$768m TTM. TTM operating income $152m (20% margin) vs $83m in 2025 (13.5%). Owner earnings normalized to ~$100m, between 2025 and TTM after 23% tax, because 2026 margins may not last [Inference]. No debt, $152m cash."
+
+market:
+  price: 55.22             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 60.8   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 152
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 311, net_income: 33, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1, capex: , sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2021, revenue: 380, net_income: 19, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 428, net_income: 8, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 494, net_income: 47, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 516, net_income: 56, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 610, net_income: 71, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 100
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.10
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.20
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

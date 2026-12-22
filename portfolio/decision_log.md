@@ -5075,3 +5075,5 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Price $225.09 (Webull close 2026-12-19), TTM EPS $20.89 (10.8x, strong year), book $97.22/share (2.32x). Normal EPS $13. Expected ~5.6%/yr.
 - ROE ~11% average, 1.5-20.7% range; 20c test passes only off strong 2025.
 - Main risk: storms and auto repair inflation. Write-up: industries/insurance/THG/.
+## 2026-12-22 — COCO (Vita Coco) — Watch at $24.19 (Duet mid/small lane)
+- Price $55.22 (close 2026-12-21); ~0%/yr on normalized profit. No debt, passes 20c, but margins swing with coconut and shipping costs (2022 op income $3m). EV ~32x owner earnings ~$100m.
