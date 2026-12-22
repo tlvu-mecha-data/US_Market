@@ -8375,3 +8375,6 @@ Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: 
 - Decision: **Watch**, buy price $6.29 (intrinsic $10.49 after 40% MOS; 20%/yr price $7.48). Price $11.78 (Dec 21 close), ~2%/yr expected.
 - Why: furniture importer/maker; sales $611M to $278M; operating profit ~$1.3M a quarter; no debt; dividend above profit.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — PAM — Too hard; Argentine energy, loss 2020, peso inflation accounting ($72.18 ADS); no deep dive
+## 2026-12-22 — TGS — Too hard; Argentine gas pipelines, government-set tariffs, peso inflation accounting ($23.91 ADS); no deep dive
+## 2026-12-22 — KEN — Too hard; holding company with profit driven by stake sales and write-downs ($66.40); no deep dive

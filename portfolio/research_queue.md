@@ -1001,11 +1001,11 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-201 | ~~STNG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-202 | ~~CAAP~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $13.57 (price $24.69, ~6%/yr) | 2026-12-22 |
 | IMS-203 | ~~ZIM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container shipping, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
-| IMS-204 | PAM | utilities | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Pampa Energia (Argentina), $3.9B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-204 | ~~PAM~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine energy, loss 2020, peso inflation accounting; no deep dive | 2026-12-22 |
 | IMS-205 | ~~TRMD~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: product tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
-| IMS-206 | TGS | energy | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Transportadora de Gas del Sur (Argentina), $3.7B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-207 | CIG | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Cemig (Brazil), $3.7B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-208 | KEN | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Kenon Holdings (Israel, power), $3.5B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-206 | ~~TGS~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine pipelines, government-set tariffs; no deep dive | 2026-12-22 |
+| IMS-207 | CIG | utilities | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Cemig (Brazil), $3.7B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-208 | ~~KEN~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: holding company, profit from stake sales; no deep dive | 2026-12-22 |
 | IMS-209 | ~~SBLK~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: dry bulk ships, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-210 | ~~TNK~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-211 | ~~DAC~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container ship leasing, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
