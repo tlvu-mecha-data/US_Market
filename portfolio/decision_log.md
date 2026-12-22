@@ -7450,3 +7450,7 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Decision: Too hard (rule 2). Price $18.89, ~$21.5B, ~23x TTM earnings.
 - Why: profit tied to China's housing market (losses 2021-22, operating profit halved 2023-25); offshore VIE structure.
 - Review when: two stable years of China home sales and operating profit above CNY 5B.
+
+## 2026-12-22 — EVC — Too hard (Duet)
+- EVC: Too hard (changing shape). Losses 2023-2025; 2026 profit leans on election-year ads.
+- Revisit: Two years of profit, including an off-election year, after the digital sales are finished.

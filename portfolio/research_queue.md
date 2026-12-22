@@ -1072,8 +1072,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M120 | ~~CMPR~~ | media_entertainment | see industry | Duet | done | Watch, buy $17.65 (margin-of-safety price; debt makes the 20% formula negative) vs $51.71 (~-1.4%/yr) | 2026-12-22 |
 | M121 | ~~VYX~~ | tech_hardware | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
 | M122 | ~~ICHR~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M123 | EVC | media_entertainment | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 36.1); ENTRAVISION COMMUNICATIONS CORP, $1.01B | 2026-12-22 |
-| M124 | CARS | internet_platforms | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.6); Cars.com Inc., $0.88B | 2026-12-22 |
+| M123 | ~~EVC~~ | media_entertainment | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
+| M124 | CARS | internet_platforms | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 22.6); Cars.com Inc., $0.88B | 2026-12-22 |
 | M125 | IBEX | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.9); IBEX Ltd, $0.83B | 2026-12-22 |
 | M126 | GTN | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 26.3); GRAY MEDIA, INC, $0.81B | 2026-12-22 |
 | M127 | ~~VREX~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
