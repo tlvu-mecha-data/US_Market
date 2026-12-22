@@ -11847,3 +11847,8 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 ## 2026-12-22 — NLST — second look, stays Too hard (Duet)
 
 - Netlist: one strong quarter (Q3 2026 operating profit $40.6M, gross margin jumping from ~21% to ~66%, plus a $44M tax benefit) after years of losses; earlier 2026 quarters made $1-9M. Looks like a one-off payment [Inference], not steady earnings. No owner earnings to value yet. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — EVC (Entravision) — Watch, buy price $2.35 (Duet)
+- Price $10.24 (Webull 2026-12-22). Second look: Spanish-language TV, radio and digital advertising at ~21.3x owner earnings (was Too hard). Expected ~-8%/yr.
+- Main risk: ad sales falling back in 2027 after the election.
+- Write-up: industries/media_entertainment/EVC/.

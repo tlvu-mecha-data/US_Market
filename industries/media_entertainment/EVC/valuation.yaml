@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EVC"
+name: "Entravision Communications Corporation"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # Spanish-language TV and radio stations plus digital ad services; 2026 is an election year that lifts ad sales; family-controlled
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flows and price (data.sec.gov blocked from Duet)"
+notes: "Second look 2026-12-22 (Duet, mid/small comm lane; was Too hard as too expensive to value). Revenue ~$785M TTM (quarters $134M, $197M, $228M, $226M; 2026 lifted by election ads). GAAP operating profit -$20.7M (after $25.6M of charges), $20.7M, $30.0M, $28.3M. Cash from operations $9.8M, $21.8M, $23.8M, $16.1M (~$71M TTM), capex ~$11M. Debt $152M, cash $90M, equity $102M. Diluted shares 91M -> 104M. Dividend $0.20 a year."
+
+market:
+  price: 10.24             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 104.5   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20.0
+  long_term_debt: 132.3
+  lease_liabilities: 0
+  cash: 89.7
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2026, revenue: , net_income: 32.9, dividends: 18.4, buybacks_net: 0, d_and_a: 12, capex: 11, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 55  # UNLEVERED. Run-rate operating profit ~$80M a year in election-year 2026; trim to ~$70M for an ordinary year [Guess] x (1 - 25% tax) = ~$53M; ~$55M with cash D&A above capex [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02               # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 
