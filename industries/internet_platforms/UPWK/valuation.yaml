@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "UPWK"
+name: "Upwork Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # online marketplace for freelancers (writing, design, coding); AI tools are replacing a lot of that
+                           # small-job work; revenue has started to shrink; stock fell ~69% from its 52-week high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). 2024 net income lifted by a $125M tax benefit. Convertible notes now repaid (no debt). Client escrow funds (~$165M) sit in other current assets with a matching liability and are left out. Buying back stock: diluted shares 143M (2024) -> 128M."
+
+market:
+  price: 7.19              # Webull intraday 2026-12-22 (52-week range $6.79-$22.84)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 128.3  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 228.0
+  short_term_investments: 76.3
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 502.8, net_income: -56.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 618.3, net_income: -89.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 689.1, net_income: 46.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 769.3, net_income: 215.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 787.8, net_income: 115.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 95  # UNLEVERED. TTM GAAP operating profit ~$124M (16% of ~$771M) + ~$6M one-offs = ~$130M x 0.79
+                                 # = ~$102M; trimmed to $95M for a shrinking market [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.03              # [Inference] Q3 2026 revenue ~6% below the 2025 quarterly average as AI replaces simple freelance jobs
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # buybacks
+  holding_years: 5
+  exit_ev_oe: 8                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

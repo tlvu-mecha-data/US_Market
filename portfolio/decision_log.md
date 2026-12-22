@@ -6225,3 +6225,7 @@ Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 a
 - Why: Return ~10% vs 15% bar; Swiss capital rule pending.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+## 2026-12-22 — UPWK (Upwork) — Watch, buy price $5.11 (Duet)
+- Price $7.19 (Webull 2026-12-22), ~69% below 52-week high. Owner earnings ~$95M; EV ~$0.67B (~7x); no debt. Expected ~11%/yr even with revenue shrinking 3%/yr.
+- Main risk: AI replacing freelance work. High risk, 40% MOS.
+- Write-up: industries/internet_platforms/UPWK/.
