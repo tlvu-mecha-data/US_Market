@@ -134,6 +134,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BURL](../industries/retail/BURL/research.md) | retail | neutral | $221.60 | 2026-12-21 | $237.79 | **$128.92** | 71.9% above | 8.8% | 51.2% | — | EV/OE 21.0x | 2026-12-22 |
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $128.40 | 2026-12-21 | $148.59 | **$74.22** | 73.0% above | 7.7% | 14.5% | 20.5% | EV/OE 16.2x | 2026-12-21 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $357.07 | 2026-12-17 | $382.10 | **$205.99** | 73.3% above | 6.2% | 36.3% | 44.9% | EV/OE 29.1x | 2026-12-18 |
+|  | [STT](../industries/asset_managers_brokers/STT/research.md) | asset_managers_brokers | neutral | $155.83 | 2026-12-22 | $133.03 | **$88.64** | 75.8% above | 5.7% | 10.2% | 6.7% | P/B 1.65x | 2026-12-22 |
 |  | [PLNT](../industries/restaurants_leisure/PLNT/research.md) | restaurants_leisure | neutral | $53.76 | 2026-12-21 | $63.64 | **$30.50** | 76.3% above | 11.7% | — | — | EV/OE 17.2x | 2026-12-21 |
 |  | [UAN](../industries/materials/UAN/research.md) | materials | neutral | $92.81 | 2026-12-21 | $112.18 | **$52.50** | 76.8% above | 9.9% | 40.6% | — | EV/OE 9.8x | 2026-12-21 |
 |  | [EXP](../industries/materials/EXP/research.md) | materials | tailwind | $168.24 | 2026-12-21 | $187.92 | **$94.47** | 78.1% above | 9.1% | 34.9% | 20.4% | EV/OE 14.5x | 2026-12-21 |
