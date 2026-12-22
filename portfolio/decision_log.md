@@ -6568,3 +6568,9 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
 ## 2026-12-22 — GFS — Watch $16.43 vs $39.38; 20c n/a (window starts in loss)
 - Biggest risk: flat revenue, China, controlling owner
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — DB (Deutsche Bank) — Too hard (Duet)
+
+- Decision: Too hard (bank gate 1). Price $32.21, 0.66x book.
+- Why: BaFin order of Sep 2026 sets new deadlines to fix anti-money-laundering monitoring; Frankfurt prosecutor raid Jan 2026; ROE 4-9%.
+- Review when: BaFin orders closed and probe ended, ROE above 10% for two years.
