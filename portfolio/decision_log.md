@@ -5682,3 +5682,9 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 ## 2026-12-22 — ZS — Too hard, reference buy price $120.08
 - Biggest risk: Stock pay; bundled competition
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — INCY (Incyte) — Watch at $38.03 (Duet)
+- Decision: Watch, high risk. Buy price $38.03 vs $116.26 (Dec 21 close); model ~-13% a year; intrinsic ~$63.
+- Why: no debt, $3.9B cash, but Jakafi (~60% of sales) faces generics around 2028; keeps buying drugs (Escient, Vega); 20c n/a.
+- Method: unlevered owner earnings ~$0.85B, EV/OE 24x, growth -3% then 5%, exit 12x, MOS 40%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

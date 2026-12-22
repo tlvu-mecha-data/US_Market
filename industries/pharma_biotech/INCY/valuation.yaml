@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "INCY"
+name: "Incyte Corporation"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Jakafi (~60% of sales, very profitable) faces generics around 2028; replacement depends on Opzelura, newer drugs and deals; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Incyte Q3 2026 8-K exhibit 99.1 (Oct 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). 2025: revenue $5.14B, net income $1.29B. Q3 2026: revenue $1.56B (+14%); Jakafi $827M (+4%), Opzelura $255M (+36%), other hematology/oncology $235M (+38%), royalties $191M; GAAP loss from a $1.23B in-process R&D charge for buying Vega Therapeutics ($1.25B, July 2026) [Reference]. 2026 guide: product sales $5.21-5.30B; Jakafi $3.22-3.27B; Opzelura $1.10-1.12B incl one-time $246M Medicaid rebate settlement [Reference]. Jakafi US patent protection ends around 2028 [Inference: widely reported, not in the release]. No debt; cash and securities $3.9B. Bought back ~$2B of stock in 2024. Pharma rule: deduct the recurring cost of buying drugs (Escient 2024 ~$750M, Vega 2026 $1.25B)."
+
+market:
+  price: 116.26
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 204
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4
+  long_term_debt: 0
+  lease_liabilities: 28
+  cash: 3276
+  short_term_investments: 579
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 91
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 1882, net_income: 109, dividends: 0, buybacks_net: -30, equity_end: 1920, d_and_a: 55, capex: 73, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 2159, net_income: 447, dividends: 0, buybacks_net: -63, equity_end: 2580, d_and_a: 55, capex: 78, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2667, net_income: -296, dividends: 0, buybacks_net: -110, equity_end: 2590, d_and_a: 52, capex: 187, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 2986, net_income: 949, dividends: 0, buybacks_net: -59, equity_end: 3750, d_and_a: 58, capex: 181, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3395, net_income: 341, dividends: 0, buybacks_net: -61, equity_end: 4370, d_and_a: 68, capex: 78, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3696, net_income: 598, dividends: 0, buybacks_net: -36, equity_end: 5180, d_and_a: 83, capex: 32, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4241, net_income: 33, dividends: 0, buybacks_net: 1955, equity_end: 3440, d_and_a: 89, capex: 86, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5141, net_income: 1287, dividends: 0, buybacks_net: -222, equity_end: 5100, d_and_a: 93, capex: 59, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 850    # UNLEVERED [Inference]. 2025 net income ~$1.29B less ~$0.15B after-tax interest income on cash (cash is taken off EV)
+                                    # less ~$0.3B a year for the recurring cost of buying drugs (~$2B over 2024-26 after tax beyond what is already expensed).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.03                 # [Inference] Jakafi generics around 2028 outweigh Opzelura and new drugs for a few years
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40                # no dividend; buybacks and deals
+  holding_years: 5
+  exit_ev_oe: 12                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

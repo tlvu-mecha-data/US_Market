@@ -376,7 +376,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-37 | ~~SOLV~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy $26.07 vs $87.78, ~2.4%/yr; intrinsic ~$81; weak cash flow | 2026-12-22 |
 | 90-38 | ~~COO~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy $30.88 vs $57.99, ~8%/yr; intrinsic ~$66; no CEO yet | 2026-12-22 |
 | 90-39 | ~~RVTY~~ | life_science_tools | neutral | Duet | done | Done 2026-12-22: Watch, buy $53.34 vs $158.39, ~-1%/yr; intrinsic ~$84; ~33x | 2026-12-22 |
-| 90-40 | INCY | life_science_tools | neutral | Duet | in progress | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
+| 90-40 | ~~INCY~~ | life_science_tools | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $38.03 vs $116.26; model ~-13%/yr; Jakafi patent cliff ~2028; files under pharma_biotech | 2026-12-22 |
 | 90-41 | ALGN | medical_devices | tailwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-42 | BG | food_household | headwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-43 | HSIC | healthcare_services | neutral | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |

@@ -694,6 +694,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ELF](../industries/food_household/ELF/research.md) | food_household | headwind | $101.29 | 2026-12-21 | $60.00 | **$33.20** | 205.1% above | -1.6% | 16.0% | 7.1% | EV/OE 30.9x | 2026-12-22 |
 |  | [DELL](../industries/tech_hardware/DELL/research.md) | tech_hardware | neutral | $355.68 | 2026-12-21 | $241.76 | **$116.55** | 205.2% above | -3.5% | — | — | EV/OE 27.5x | 2026-12-22 |
 |  | [MCO](../industries/financial_data_exchanges/MCO/research.md) | financial_data_exchanges | tailwind | $465.82 | 2026-12-17 | $217.82 | **$152.48** | 205.5% above | -2.2% | 63.3% | 35.7% | EV/OE 38.9x | 2026-12-17 |
+|  | [INCY](../industries/pharma_biotech/INCY/research.md) | pharma_biotech | neutral | $116.26 | 2026-12-21 | $63.38 | **$38.03** | 205.7% above | -13.3% | 19.5% | — | EV/OE 23.9x | 2026-12-22 |
 |  | [WH](../industries/restaurants_leisure/WH/research.md) | restaurants_leisure | neutral | $75.54 | 2026-12-21 | $50.38 | **$24.70** | 205.8% above | 4.8% | 31.3% | — | EV/OE 19.8x | 2026-12-22 |
 |  | [IDXX](../industries/pharma_biotech/IDXX/research.md) | pharma_biotech | neutral | $710.73 | 2026-12-18 | $309.58 | **$232.18** | 206.1% above | -1.3% | 96.3% | 44.2% | EV/OE 47.5x | 2026-12-21 |
 |  | [VRSK](../industries/financial_data_exchanges/VRSK/research.md) | financial_data_exchanges | tailwind | $204.88 | 2026-12-17 | $102.51 | **$66.63** | 207.5% above | 0.5% | 314.1% | — | EV/OE 34.5x | 2026-12-17 |
