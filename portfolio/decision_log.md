@@ -3476,4 +3476,11 @@ Format:
 - Why: enclosures, grounding and data-centre liquid cooling; revenue doubled 2020-25 helped by deals; ROE ~12% on goodwill-heavy
   equity; Thermal Management sold 2025 (cash used for debt and buybacks); ~32x owner earnings.
 - Method: EV/owner earnings ~$660M; EV $20.9B = 31.7x; growth 9%, exit 20x, MOS 30%. Webull FY2020-25 + Q3 2026.
+
+## 2026-12-22 — CHE (Chemed) — Watch at $212.15 (Duet)
+
+- Decision: Watch. Buy price $212.15 (20%-a-year price; intrinsic ~$346). Price $502.74; ~0%/yr.
+- Why: VITAS hospice + Roto-Rooter, no debt, big buybacks, ROE ~31%; but profit flat since 2020 (fails 20c) and Medicare
+  dependence. EV/OE ~22x.
+- Method: unlevered OE ~$295m; growth 5%/4%; exit 15x. Webull.
 - Review on: FY2026 results (Feb 2027).

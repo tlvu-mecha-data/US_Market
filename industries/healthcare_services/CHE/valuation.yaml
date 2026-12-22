@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CHE"
+name: "Chemed Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # VITAS hospice is paid by Medicare (rate and per-patient cap rules); Roto-Rooter plumbing demand soft; profit flat since 2020
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Two unrelated businesses: VITAS (hospice, ~60% of revenue) and Roto-Rooter (plumbing/drain) [Inference: public descriptions]. Almost no debt; big buybacks (shares 16.5m 2019 -> 13.1m Q3 2026)."
+
+market:
+  price: 502.74            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 13.135 # Q3 2026 diluted average
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025); TODO Q3 2026 balance sheet"
+  short_term_debt: 11
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 75
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1939, net_income: 220, dividends: 20, buybacks_net: 58, equity_end: 727, d_and_a: 45, capex: 53, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2020, revenue: 2080, net_income: 319, dividends: 21, buybacks_net: 125, equity_end: 901, d_and_a: 57, capex: 59, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2021, revenue: 2139, net_income: 269, dividends: 22, buybacks_net: 540, equity_end: 623, d_and_a: 59, capex: 59, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 2135, net_income: 250, dividends: 22, buybacks_net: 70, equity_end: 799, d_and_a: 59, capex: 57, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2023, revenue: 2264, net_income: 273, dividends: 24, buybacks_net: -34, equity_end: 1108, d_and_a: 61, capex: 57, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2024, revenue: 2431, net_income: 302, dividends: 27, buybacks_net: 305, equity_end: 1119, d_and_a: 63, capex: 50, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2025, revenue: 2530, net_income: 265, dividends: 32, buybacks_net: 404, equity_end: 979, d_and_a: 65, capex: 63, sbc: , interest_expense: 1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 295   # UNLEVERED. TTM op. income $371m + one-offs ~$21m = $392m x (1 - 25.5%) = $292m + D&A $68m - capex $63m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.255
+  growth_1_5: 0.05                 # [Inference] hospice demand from ageing; Medicare rate rises ~3%/yr; Roto-Rooter flat
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
