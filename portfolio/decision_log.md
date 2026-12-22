@@ -11429,3 +11429,6 @@ CATO (The Cato Corporation). Too hard: operating losses every year FY2024-2026 (
 - Why: Second look at a Too hard life insurer: value bracketed on adjusted book
 - Method: P/B tied to sustainable ROE (financial)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — SRI — Too hard (Duet, mid/small consumer)
+SRI (Stoneridge, Inc.). Too hard: losses last year and TTM; car and truck electronics with thin margins. Not valued. Source: Webull. Details: industries/autos/SRI/.
