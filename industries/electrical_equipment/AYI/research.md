@@ -51,3 +51,9 @@ the 20%-a-year price → **$213.74**.
 
 **Watch.** A well-run, cash-rich leader with good capital allocation, about 32% above the buy price. Review on Q1 FY2027 results
 (early Jan 2027).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2026 results release (8-K Ex. 99.1, year to Aug 31, 2026): net sales $4,641.8M, operating profit $713.7M, net income $531.3M, diluted EPS $17.05 on 31.15M shares; cash $636.3M, debt $200.0M current + $497.4M long-term (matches); operating cash flow $825.6M, capex $77.7M, stock pay $49.5M (we had guessed ~$35M), deal amortisation $93.1M (we had ~$75M), buybacks $287.2M, dividends $23.8M. Changes: owner earnings 600 → 590 ($714M x 0.78 + $93M amortisation x 0.78 - $49.5M stock pay x 0.78), diluted shares 30.5 → 31.15 (the year's diluted average, as our rules ask).
+
+Result: buy price $213.74 → $205.68 (intrinsic $337.59 → $324.92; return at today's price 10.3% → 9.4%).

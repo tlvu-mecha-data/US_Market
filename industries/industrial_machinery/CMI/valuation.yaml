@@ -7,7 +7,7 @@ status: watch
 too_hard_reason: ""
 risk: medium               # truck engines are cyclical; 2026 margin a record on data-center generator demand; Accelera (hydrogen/electric) still loses money; MOS 30%
 tailwind: tailwind
-updated: "2026-12-22"
+updated: '2026-12-22'
 source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Cummins Q3 2026 results release (8-K Ex. 99.1, Nov 5, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
 notes: "Q3 2026: revenue $9.44B (+13%), EBITDA $1.79B (record 18.9%), GAAP EPS $8.25 incl. $0.54 tax benefit. Power Systems sales $2.3B (+15%), EBITDA 25.4%. 2026 guide: revenue ~+10%, EBITDA ~18.2% excl. fuel-cell charges ($199M Q1 charge on selling low-pressure fuel cell unit). YTD op. cash $3.21B, capex $741M, buybacks $827M, dividends $854M; dividend raised to $2.20/qtr. 2024 net income includes Atmus split-off gain."
 

@@ -56,3 +56,9 @@ Coal prices, faster power plant closures, Centurion start-up problems, mine acci
 ## 5. Valuation
 
 See `valuation.yaml` and `valuation.md`. ~$2.4B EV (counting ~$0.6B of closing and retiree liabilities as debt) on ~$350M normalized unlevered owner earnings (~7x). Intrinsic $19.45; buy price **$10.66**; expected **~10.2%/yr** at $16.36. **Watch.**
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q4 2025 results release (Dec 31, 2025 balance sheet): debt $336.4M ($15.2M current + $321.2M long-term); mine closing obligations (ARO) $692.8M long-term (10-K: $476.4M US + $278.5M Australia in total); retiree health $109.2M; other long-term liabilities $145.8M; operating leases $87.5M; cash $575.3M; non-controlling interests $45.8M; 2025 diluted shares 121.8M. 10-K cover: 121,747,873 shares at Feb 13, 2026. The Anglo American coal deal was terminated in 2025 ($78.9M of costs). Changes: debt-like obligations ~$600M (our 60% estimate) → $802M (mine closing + retiree health; the $146M of other liabilities left out), leases 0 → 88. Shares 122M matched.
+
+Result: buy price $10.66 → $8.28 (intrinsic $19.45 → $17.08; return at today's price 10.2% → 7.2%).

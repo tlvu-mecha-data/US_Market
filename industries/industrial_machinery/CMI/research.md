@@ -76,3 +76,9 @@ Atmus split-off gain. 2025 includes Accelera charges.]
 
 - Webull statements and snapshot (2026-12-21).
 - Cummins Q3 2026 results (8-K Ex. 99.1): https://www.sec.gov/Archives/edgar/data/0000026172/000002617226000035/cmi2026q38-kex99.htm
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] This write-up was already built from Cummins' Q3 2026 results release (8-K Ex. 99.1, Nov 5, 2026) for debt ($885M short-term + $6,634M long-term), cash ($3,571M + $614M investments), non-controlling interests ($1,015M) and 137M diluted shares; re-read against our file, nothing differs. No change. The 10-K itself was not opened here.
+
+Result: buy price $290.80 → $290.80 (intrinsic $475.64 → $475.64; return at today's price 10.5% → 10.5%).

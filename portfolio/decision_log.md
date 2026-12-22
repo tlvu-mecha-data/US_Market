@@ -10228,3 +10228,26 @@ Checked against the 4Q25 results release: 2025 adjusted profit R$4.15B vs report
 
 ## 2026-12-22 — VIPS — annual-report check (Duet)
 - Checked against Vipshop's FY2025 annual results (same figures as the 20-F; prnasia copy of the Feb 2026 release): income from operations RMB8.14B, operating cash RMB7.45B, capex RMB2.07B, free cash RMB5.35B (~$754M) vs our owner earnings ~RMB5.5B ($775M); cash RMB23.0B + ST investments RMB5.8B, short-term loans RMB5.8B at YE2025 (Q3 2026: RMB6.9B, used here); diluted ADS 512M average in 2025, 477M by Q3 2026 after buybacks. Inputs hold; buy price $11.87 unchanged.
+## 2026-12-22 — IIIN — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2026 results release (8-K): shares, cash and no debt all matched. Buy price $16.84 → $16.84.
+
+## 2026-12-22 — LNG — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): shares ~206M and the raised 2026 cash flow guide; normal cash flow kept. Buy price $215.34 → $215.34.
+
+## 2026-12-22 — AYI — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2026 results release (8-K): stock pay $49.5M (not ~$35M), 31.15M diluted shares. Buy price $213.74 → $205.68.
+
+## 2026-12-22 — ALG — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): $158.7M Econ purchase after the quarter, paid with borrowed money; debt raised, ~$10M of Econ profit assumed. Buy price $97.98 → $92.55.
+
+## 2026-12-22 — CMI — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Already built from the Q3 2026 results release; nothing differs. Buy price $290.80 → $290.80.
+
+## 2026-12-22 — GGB — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the 3Q26 results (6-K): debt, cash and shares match; R$0.35B of short-term investments added. Buy price $2.86 → $2.89.
+
+## 2026-12-22 — VNOM — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): debt and units match; pending Buckhorn deal ($280M cash + 1.8M shares) added. Buy price $25.66 → $25.27.
+
+## 2026-12-22 — BTU — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2025 results balance sheet: mine closing $693M + retiree health $109M (we had ~$600M), plus $88M leases. Buy price $10.66 → $8.28.

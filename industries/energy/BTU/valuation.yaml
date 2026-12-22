@@ -8,8 +8,8 @@ status: watch
 too_hard_reason: ""
 risk: high                 # coal prices; thermal coal decline; reclamation liabilities; Anglo American met coal deal called off in 2025; MOS 40%
 tailwind: headwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+updated: '2026-12-22'
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read.; checked 2026-12-22 against the FY2025 results release balance sheet and the FY2025 10-K cover"
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). US thermal coal (Powder River Basin, Illinois Basin), Australian thermal and met coal, Centurion met mine (Queensland) ramping up. 2020 loss -$1.87B (write-downs); profit 2021-24; 2025 loss -$53M. Debt only $297M vs cash $434M (Sep 2026), but other long-term liabilities ~$0.99B (mine closing, retiree costs) not counted as debt here: TODO. Shares 98M (2020) -> 157M (2022, debt swaps) -> 122M after buybacks."
 
 market:
@@ -21,8 +21,8 @@ market:
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 49
-  long_term_debt: 848       # $248M debt + ~$600M counted for mine closing and retiree liabilities (~60% of the $0.99B other long-term liabilities) [Inference; TODO: exact from 10-K]
-  lease_liabilities: 0     # TODO: leases from the 10-K
+  long_term_debt: 1050      # $248M debt (Q3 2026) + $802M long-dated obligations: mine closing (ARO) $692.8M + retiree health $109.2M (Dec 31, 2025 balance sheet) [Fact]
+  lease_liabilities: 88    # operating leases $87.5M long-term, Dec 31, 2025 [Fact]
   cash: 434
   short_term_investments: 0
   operating_cash_needed: 100

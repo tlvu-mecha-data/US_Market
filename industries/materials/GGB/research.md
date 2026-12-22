@@ -64,3 +64,9 @@ See valuation.md. 3% growth, exit 8x (as Ternium), 11% discount rate, 40% margin
 ## 6. Verdict
 
 **Watch, buy price $2.86 vs $4.33.** Expected ~10%/yr only if profit recovers to mid-cycle; it has fallen four years in a row.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] 3Q26 results (6-K Ex. 99.1, Oct 2026): gross debt R$13.73B, cash R$5.70B plus R$0.35B short-term investments, net debt R$7.69B; 1,961.7M shares outstanding (716.8M common + 1,245.0M preferred, after treasury); 9M26 adjusted net income R$4.00B (3Q26 R$1.52B), adjusted EBITDA R$10.16B; 9M26 capex R$3.1-3.3B (66% of the year's plan); 17.9M shares bought back for R$344M. Our debt, cash and shares matched; we add the R$0.35B (~$69M) of short-term investments we had left out. Mid-cycle profit of ~R$4.5B a year kept: this year is running at ~R$5.3B.
+
+Result: buy price $2.86 → $2.89 (intrinsic $5.83 → $5.87; return at today's price 10.3% → 10.5%).

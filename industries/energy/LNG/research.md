@@ -68,3 +68,9 @@
 
 - Webull statements and snapshot (2026-12-21).
 - Cheniere Q3 2026 results (8-K Ex. 99.1): https://www.sec.gov/Archives/edgar/data/0000003570/000000357026000040/cei20263rdqtrerex991.htm
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (8-K Ex. 99.1): 2026 guidance raised to consolidated adjusted EBITDA $8.75-9.25B and distributable cash flow to Cheniere $6.05-6.55B (nine months $4.07B); 7.7M shares bought back in 2026 to Q3 for ~$1.8B; Q3 diluted shares 206.9M, about 205.1M outstanding (279.6M issued less 74.5M treasury); debt ~$23.9B. Our 206M shares and normal distributable cash flow of $5.3B (below this year's guide, which has unusually high marketing margins) still stand. No change.
+
+Result: buy price $215.34 → $215.34 (intrinsic $360.88 → $360.88; return at today's price 9.9% → 9.9%).

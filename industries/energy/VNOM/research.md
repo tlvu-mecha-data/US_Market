@@ -62,3 +62,9 @@ See valuation.md. 2% growth then 1%, exit 12x, 9% discount rate, 35% margin of s
 ## 6. Verdict
 
 **Watch, buy price $25.66 vs $38.99.** Expected ~10.7%/yr at today's oil prices.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (8-K Ex. 99.1): debt $2.41B ($2,394M net), including $810M on the revolver; cash $10M; 193.04M Class A + 168.55M Class B shares (361.6M, matches); Q3 royalty income $656M, net income to Viper $140M. McElroy Ranch (~$529M) closed in September, paid mostly in cash; Buckhorn ($280M cash + ~1.8M Class A shares) was due to close in Q4 2026, funded with cash and the revolver. Changes: debt 2,394 → 2,674 and shares 361.6 → 363.4 for Buckhorn; owner earnings 1,430 → 1,453, adding ~$23M for Buckhorn [Inference: price / 12, its profit is not given]. We have not confirmed that Buckhorn closed: TODO.
+
+Result: buy price $25.66 → $25.27 (intrinsic $42.55 → $42.35; return at today's price 10.7% → 10.5%).

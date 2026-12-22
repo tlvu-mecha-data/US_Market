@@ -7,8 +7,8 @@ status: watch
 too_hard_reason: ""
 risk: high                 # cyclical long steel, Brazil (cheap Chinese imports), BRL; North America is the profit engine; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2019-FY2025 (BRL) and Q3 2026 balance sheet. No company release read this pass; numbers not checked against the 20-F."
+updated: '2026-12-22'
+source: "Webull annual statements FY2019-FY2025 (BRL) and Q3 2026 balance sheet. No company release read this pass; numbers not checked against the 20-F.; checked 2026-12-22 against the 3Q26 results (6-K Ex. 99.1)"
 notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Long steel (rebar, beams, special bar) in Brazil, US/Canada and South America; controlled by the Gerdau Johannpeter family. Sep 2026: debt BRL 14.4B + current 1.1B (incl. leases 1.2B), cash 6.0B, investments in JVs 3.5B, equity BRL 54.7B (~0.8x book). Profit fell from BRL 15.5B (2021) to 1.4B (2025, incl. ~BRL 2.0B one-off charges). Buys back ~BRL 1.2B a year (shares 2.14B -> 1.96B)."
 
 market:
@@ -23,7 +23,7 @@ balance_sheet:
   long_term_debt: 2534
   lease_liabilities: 239
   cash: 1162
-  short_term_investments: 0
+  short_term_investments: 69
   operating_cash_needed: 260  # ~2% of sales
   minority_interest: 37
   non_operating_assets: 678   # BRL 3.5B investments in joint ventures and associates

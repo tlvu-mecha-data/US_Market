@@ -41,3 +41,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** A clean, debt-free cyclical near fair value. It would need about a 30% fall to reach the buy price; a better time is usually after a weak year like 2024.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2026 results release (8-K, year to Oct 3, 2026): net sales $739.5M, net earnings $29.5M, diluted EPS $1.51 on 19.52M shares; cash $37.5M, no debt, nothing drawn on the $100M revolver; operating cash flow $36.6M, capex $11.8M, stock pay $3.5M, buybacks $3.2M, dividends $21.7M; FY2027 capex guide ~$30M (above ~$18M depreciation, for new equipment). Everything we used matched (shares 19.5M, cash $37.5M, no debt). No change.
+
+Result: buy price $16.84 → $16.84 (intrinsic $27.20 → $27.20; return at today's price 9.9% → 9.9%).

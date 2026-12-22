@@ -10,7 +10,7 @@ too_hard_reason: ''
 risk: medium
 tailwind: tailwind
 updated: '2026-12-22'
-source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate; checked 2026-12-22 against the Q3 2026 results release (8-K Ex. 99.1)
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Roadside mowers, street sweepers, vacuum trucks, snow equipment and farm
   mowing and tillage gear [Reference]. Q3 2026 operating profit ~3 after ~33 of charges to sell and wind down mowing brands (Conver, Brooms, Dixie Chopper, Boxer) [Fact, 10-Q]; ~37 underlying. Bought Petersen (grapple loaders) for ~164 in Jan 2026.
   Debt 232 vs cash 231.
@@ -21,7 +21,7 @@ market:
   diluted_shares_m: 12.07
 balance_sheet:
   short_term_debt: 5
-  long_term_debt: 227
+  long_term_debt: 386
   lease_liabilities: 0
   cash: 231
   short_term_investments: 0
@@ -35,7 +35,7 @@ history:
 - {year: 2024, revenue: 1629, net_income: 116, dividends: 13, buybacks_net: 0, equity_end: 1040, d_and_a: 16, capex: 0, sbc: 0}
 - {year: 2025, revenue: 1604, net_income: 104, dividends: 15, buybacks_net: 0, equity_end: 1130, d_and_a: 17, capex: 0, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 132
+  normalized_owner_earnings: 142
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

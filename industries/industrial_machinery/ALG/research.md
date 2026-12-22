@@ -49,3 +49,9 @@ See valuation.md. OE = usual operating profit ~160 x (1 - 25% tax) + deal amorti
 
 **Watch.** One of the closer names in the lane: ~10% a year at today's price if the clean-up works and farm demand recovers. Buy
 price $97.98, about 32% below today.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (8-K Ex. 99.1): Q3 net income $2.0M after $33.3M of pre-tax divestiture charges and $2.6M restructuring; nine-month net income $62.2M, diluted EPS $5.14 on 12.10M shares; cash $230.7M, debt $5.1M current + $227.3M long-term; nine-month operating cash flow $83.2M, capex $16.1M, stock pay $4.9M. [Fact] After the quarter (Oct 27, 2026) Alamo bought Econ Engineering (UK roadway maintenance trucks) for £120M ($158.7M), paid with its revolving credit line. Changes: debt 227 → 386 (adds the $158.7M borrowed for Econ); owner earnings 132 → 142, adding ~$10M for Econ [Inference: about 1/15 of the price; Econ's profit is not given, TODO from the 10-K]. Shares 12.07M matched.
+
+Result: buy price $97.98 → $92.55 (intrinsic $166.32 → $166.07; return at today's price 10.1% → 9.8%).

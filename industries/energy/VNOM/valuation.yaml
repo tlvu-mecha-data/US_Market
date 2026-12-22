@@ -9,20 +9,20 @@ status: watch
 too_hard_reason: ""
 risk: medium               # oil and gas price taker with no drilling costs; controlled by Diamondback (FANG); buys royalties with new shares; MOS 35%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025, quarterly 2025-2026 and Q3 2026 balance sheet. No company release read this pass; numbers not checked against the 10-K."
+updated: '2026-12-22'
+source: "Webull annual statements FY2020-FY2025, quarterly 2025-2026 and Q3 2026 balance sheet. No company release read this pass; numbers not checked against the 10-K.; checked 2026-12-22 against the Q3 2026 results release (8-K Ex. 99.1)"
 notes: "Lean deep dive 2026-12-22 (Duet large lane, US $5-15B list). Owns mineral and royalty interests, mostly under Diamondback-operated Permian acreage; bought Sitio Royalties (2025, mostly in shares) and Diamondback drop-downs. 2025 net loss after an $800M impairment. Revenue Q1-Q3 2026: $511M, $677M, $661M. Sep 2026: debt $2.39B, cash $10M; total units 361.6m. Pays out most cash (2025 dividends $689M)."
 
 market:
   price: 38.99             # USD per share, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
   price_date: "2026-12-21"
   price_source: "Webull close"
-  diluted_shares_m: 361.6  # all Class A + Class B units (Webull total shares)
+  diluted_shares_m: 363.4   # all Class A + Class B units (Webull total shares)
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 2394
+  long_term_debt: 2674
   lease_liabilities: 0
   cash: 10
   short_term_investments: 0
@@ -41,7 +41,7 @@ history:
   - {year: 2025, revenue: 1395, net_income: -206, dividends: , buybacks_net: , equity_end: , d_and_a: 607, capex: , sbc: , interest_expense: 49, other_adjustments: 800}
 
 assumptions:
-  normalized_owner_earnings: 1430  # UNLEVERED. [Inference] run-rate revenue ~$2.67B (Q2-Q3 2026 x 2) - production taxes and costs
+  normalized_owner_earnings: 1453   # UNLEVERED. [Inference] run-rate revenue ~$2.67B (Q2-Q3 2026 x 2) - production taxes and costs
                                    # ~$0.22B - cash taxes ~$0.20B - depletion ~$0.82B, counted as the cost of buying new royalties
                                    # to replace what is produced = ~$1.43B. At 2026 oil and gas prices; not adjusted to mid-cycle.
   normalize_years: 1
