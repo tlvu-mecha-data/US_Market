@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RVLV"
+name: "Revolve Group, Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # online fashion retailer for young women (REVOLVE and FWRD luxury site); uses influencers; ~half of sales are its own
+                           # brands [Reference]; high return rates [Inference]; founders control the vote via Class B shares [Reference]
+tailwind: neutral          # online share of fashion rising vs. heavy discounting and tariffs [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. No debt; cash $285M. Very little capex. Stock pay ~$10M a year [Inference from non-cash items]. Interest income on cash ~$10M a year before tax (in other income) taken out because cash is counted in EV."
+
+market:
+  price: 19.88             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 72.0   # Q3 2026 diluted 71.9M; 71.1M total shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 285
+  short_term_investments: 0
+  operating_cash_needed: 75   # [Inference]
+  minority_interest: 2
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 601, net_income: 36, dividends: 0, buybacks_net: -17, equity_end: 131, d_and_a: 4, capex: 12, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 581, net_income: 57, dividends: 0, buybacks_net: -9, equity_end: 200, d_and_a: 5, capex: 2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 891, net_income: 100, dividends: 0, buybacks_net: -13, equity_end: 317, d_and_a: 5, capex: 2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1101, net_income: 59, dividends: 0, buybacks_net: -1, equity_end: 380, d_and_a: 5, capex: 5, sbc: , interest_expense: 0, other_adjustments: 6}
+  - {year: 2023, revenue: 1069, net_income: 28, dividends: 0, buybacks_net: 30, equity_end: 385, d_and_a: 5, capex: 4, sbc: , interest_expense: 0, other_adjustments: 5}
+  - {year: 2024, revenue: 1130, net_income: 50, dividends: 0, buybacks_net: 5, equity_end: 438, d_and_a: 5, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1226, net_income: 62, dividends: 0, buybacks_net: 1, equity_end: 513, d_and_a: 6, capex: 15, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45    # UNLEVERED [Inference]. Net income ~$66M (TTM) - after-tax interest income ~$7.5M + D&A ~$7M - capex ~$15M
+                                   # - stock pay ~$10M - minority ~$1M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.07                 # [Inference] sales growing ~8%; margins slowly recovering
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # no dividend; cash builds up, small buybacks
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

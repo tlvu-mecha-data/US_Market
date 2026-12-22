@@ -5861,3 +5861,11 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 ## 2026-12-22 — IOT — Watch, buy price $11.35
 - Biggest risk: Valuation; stock pay
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — RVLV (Revolve Group) — Watch at $9.87 (Duet)
+
+- Decision: Watch. Buy price $9.87 (20%-a-year price; intrinsic $14.49 less 30% is $10.14). Price $19.88 (2026-12-21); about −1%/yr expected.
+- Why: no debt, $285M cash, sales growing; but net income flat since 2020, retained test fails (1.8c), ~27x owner earnings.
+- Method: EV/owner earnings ~$45M; EV $1.22B = 27.2x; growth 7%/5%, exit 16x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
