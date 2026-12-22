@@ -11241,3 +11241,6 @@ COUR (Coursera, Inc.). Too hard: operating losses every year 2023-2025; online l
 
 - Buy $134.02 held. Q3 2026 tangible equity per share $115.88 matches our $115.77 (preferred already excluded); earnings above our normalised figure. Still Watch.
 
+
+## 2026-12-22 — FUN — Too hard (Duet, mid/small consumer)
+FUN (Six Flags Entertainment Corporation). Too hard: $1.6B of write-downs and a $1.6B loss in 2025 after the Cedar Fair and Six Flags merger; equity below zero; interest ~$360M a year. Not valued. Source: Webull. Details: industries/restaurants_leisure/FUN/.
