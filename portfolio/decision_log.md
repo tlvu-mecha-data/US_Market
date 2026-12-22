@@ -2987,3 +2987,6 @@ Format:
 - Thesis: debt-free ad platform, revenue +53% in Q3 2026, 40% free cash flow margin, ~25x run-rate owner earnings.
 - Biggest risk: US users falling as Google search sends fewer visitors; profitable under two years (40% margin of safety).
 - Write-up: industries/internet_platforms/RDDT/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — UBER — Watch, buy price $52.63 (close)
+- Biggest risk: Driverless cars could cut Uber out or squeeze its share
+- Write-up: see the company folder (Duet tech lane).

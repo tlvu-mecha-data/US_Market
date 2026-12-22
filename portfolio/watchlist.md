@@ -33,6 +33,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,121.24 | 2026-12-21 | $1,444.67 | **$985.07** | 13.8% above | 14.7% | 8.4% | -0.7% | EV/OE 10.0x | 2026-12-21 |
 |  | [BKE](../industries/retail/BKE/research.md) | retail | neutral | $39.81 | 2026-12-17 | $56.15 | **$34.88** | 14.1% above | 15.6% | 60.2% | — | EV/OE 9.0x | 2026-12-18 |
 |  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $36.96 | 2026-12-21 | $54.92 | **$32.29** | 14.5% above | 16.5% | 10.1% | -44.8% | P/B 0.90x | 2026-12-21 |
+|  | [UBER](../industries/internet_platforms/UBER/research.md) | internet_platforms | tailwind | $60.42 | 2026-12-21 | $88.66 | **$52.63** | 14.8% above | 16.0% | 54.6% | — | EV/OE 18.8x | 2026-12-22 |
 |  | [BFH](../industries/consumer_finance/BFH/research.md) | consumer_finance | headwind | $85.14 | 2026-12-21 | $153.43 | **$73.87** | 15.3% above | 16.1% | 24.6% | 15.8% | P/B 1.27x | 2026-12-21 |
 |  | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.21 | 2026-12-21 | $30.01 | **$13.17** | 15.5% above | 16.0% | 31.5% | — | P/B 1.43x | 2026-12-21 |
 |  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $99.71 | 2026-12-17 | $137.66 | **$85.89** | 16.1% above | 16.3% | 21.3% | 25.2% | P/B 1.42x | 2026-12-18 |
