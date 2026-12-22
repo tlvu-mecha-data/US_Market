@@ -11505,3 +11505,6 @@ BARK (BARK, Inc.). Too hard: losses last year and TTM; dog toy and treat subscri
 CHGG (Chegg, Inc.). Too hard: losses last year and TTM; student help service hurt by free AI tools. Not valued. Source: Webull. Details: industries/business_services/CHGG/.
 ## 2026-12-22 — MNDY — annual-report check (Duet)
 - Checked against the Q3 2026 results (Nov 9, 2026; 6-K): revenue $377.5M (+19% y/y), GAAP operating profit $31.2M after $30.2M stock pay ($100.7M in nine months, plus $18M granted to its foundation) and $10M of restructuring; net dollar retention 108%; cash and securities ~$1.10B, no debt; $735M of buybacks in the first nine months, a new $500M program announced later; diluted shares 43.8M (used). FY2026 guide: revenue ~$1.47B (+20%), non-GAAP operating profit ~$269M. Q3 operating cash flow was only $20.4M (timing). Owner earnings on GAAP operating profit (~$100M) stand. Buy price $54.64 held.
+
+## 2026-12-22 — NDLS — Too hard (Duet, mid/small consumer)
+NDLS (Noodles & Company). Too hard: losses last year and TTM, equity below zero. Not valued. Source: Webull. Details: industries/restaurants_leisure/NDLS/.
