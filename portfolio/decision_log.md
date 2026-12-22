@@ -6910,3 +6910,4 @@ Watch, buy price $17.21 vs $55.48 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — BAND — Too hard (Duet)
 - Price $43.26 (Webull 2026-12-22). GAAP EPS $0.23 TTM, P/E ~186.
 - Revisit: Two years of GAAP operating margin above ~8%.
+Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$620M (2026 adjusted EBITDA ~$1.0B). EV $14.7B, 23.7x. Data-center backlog ~$4.5B incl. Amazon ~$2.4B 2027-28. Growth 10% yrs 1-5, exit 18x, MOS 35% (high risk). Intrinsic $207.90. Expected ~8.3%/yr. Fails 20-cent test.

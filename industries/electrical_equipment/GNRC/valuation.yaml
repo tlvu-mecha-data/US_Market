@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GNRC"
+name: "Generac Holdings Inc."
+industry: "electrical_equipment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # home standby generators (demand jumps after storms and outages), large generators for data centers (new, Amazon deal), failed solar/battery push (warranty charges, class actions); MOS 35%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Generac Q3 2026 results (8-K Ex. 99.1, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $1.29B (+16%, record): residential +9% ($743M), C&I +28% ($552M). GAAP EPS $1.83, adjusted $2.54; adjusted EBITDA margin 19.8%. FCF $132M Q3, $285M YTD. 2026 guide: sales growth mid-to-high teens, adjusted EBITDA margin 20.5-21%. Data-center backlog ~$4.5B; Amazon agreement ~$2.4B combined 2027-28. No buybacks in 2026. Clean-energy warranty charge $14.3M and class action costs in Q3. Net debt ~$0.94B. No dividend."
+
+market:
+  price: 228.43
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 59.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 90
+  long_term_debt: 1244
+  lease_liabilities: 0
+  cash: 396
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2204, net_income: 253, dividends: , buybacks_net: , equity_end: , d_and_a: 61, capex: 61, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2485, net_income: 349, dividends: , buybacks_net: , equity_end: , d_and_a: 69, capex: 62, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3737, net_income: 533, dividends: , buybacks_net: , equity_end: , d_and_a: 92, capex: 110, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4565, net_income: 350, dividends: , buybacks_net: , equity_end: , d_and_a: 156, capex: 86, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4023, net_income: 203, dividends: , buybacks_net: , equity_end: , d_and_a: 167, capex: 129, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4296, net_income: 325, dividends: , buybacks_net: , equity_end: , d_and_a: 172, capex: 137, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4209, net_income: 160, dividends: , buybacks_net: , equity_end: , d_and_a: 195, capex: 170, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 620   # [Inference] unlevered. 2026 adjusted EBITDA ~$1.0B (sales ~$4.9B × ~20.75%) − capex ~$0.2B −
+                                   # cash tax ~$0.17B − stock pay and recurring warranty/legal ~$0.08B + ~$0.06B after-tax interest.
+                                   # FCF was ~$0.6B in 2024, ~$0.27B in 2025.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.10                 # [Inference] data-center generators ($4.5B backlog, Amazon $2.4B 2027-28); residential tied to outages
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

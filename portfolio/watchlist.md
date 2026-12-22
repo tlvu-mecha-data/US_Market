@@ -243,6 +243,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ENS](../industries/electrical_equipment/ENS/research.md) | electrical_equipment | tailwind | $136.43 | 2026-12-19 | $159.05 | **$81.09** | 68.2% above | 8.3% | 13.9% | 27.9% | EV/OE 14.4x | 2026-12-22 |
 |  | [BAM](../industries/asset_managers_brokers/BAM/research.md) | asset_managers_brokers | neutral | $51.39 | 2026-12-22 | $43.47 | **$30.43** | 68.9% above | 12.0% | — | — | EV/OE 29.7x | 2026-12-22 |
 |  | [APEI](../industries/business_services/APEI/research.md) | business_services | neutral | $46.59 | 2026-12-21 | $47.50 | **$27.58** | 69.0% above | 5.0% | -3.8% | — | EV/OE 15.7x | 2026-12-22 |
+|  | [GNRC](../industries/electrical_equipment/GNRC/research.md) | electrical_equipment | tailwind | $228.43 | 2026-12-21 | $207.90 | **$135.14** | 69.0% above | 8.3% | — | -10.7% | EV/OE 23.7x | 2026-12-22 |
 |  | [THO](../industries/autos/THO/research.md) | autos | negative | $65.06 | 2026-12-21 | $82.69 | **$38.46** | 69.1% above | 9.1% | 13.3% | -25.7% | EV/OE 10.9x | 2026-12-22 |
 |  | [AFG](../industries/insurance/AFG/research.md) | insurance | neutral | $145.09 | 2026-12-19 | $114.24 | **$85.68** | 69.3% above | 8.4% | 21.7% | 12.7% | P/B 2.54x | 2026-12-22 |
 |  | [SAIA](../industries/transportation/SAIA/research.md) | transportation | neutral | $308.14 | 2026-12-17 | $285.48 | **$181.74** | 69.5% above | 7.5% | 21.6% | 8.0% | EV/OE 24.2x | 2026-12-18 |
