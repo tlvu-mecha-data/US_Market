@@ -5504,3 +5504,10 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 ## 2026-12-22 — NHC (National HealthCare) — Watch at $50.01 (Duet mid/small lane)
 - Price $185.00 (close 2026-12-21); about −5%/yr. Owns its nursing homes, operating income up to $155m TTM, debt $502m since White Oak. EV ~27x owner earnings ~$116m.
 Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0B unlevered; EV ~$53.3B incl. ~$5B leases = 17.8x. Growth 4%/3%, exit 9x, MOS 35%. Intrinsic $74.71 but debt takes most of the value at a 9x exit. Expected ~-3%/yr. 20-cent test fails.
+## 2026-12-22 — YETI (YETI Holdings) — Watch at $19.83 (Duet)
+
+- Decision: Watch. Buy price $19.83 (20%-a-year price; intrinsic $31.28 less 30% is $21.90). Price $32.61 (2026-12-21); ~7.6%/yr expected.
+- Why: strong brand, ~57% gross margin, no real debt, big buybacks; but profit flat since 2021, tariffs, retained test fails (1.8c).
+- Method: EV/owner earnings ~$150M; EV $2.48B = 16.6x; growth 5%/4%, exit 14x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
