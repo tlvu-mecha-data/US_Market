@@ -10842,3 +10842,8 @@ SG (Sweetgreen, Inc.). Too hard: operating losses every year 2022-2025 ($-193M t
 
 ## 2026-12-22 — W — Too hard (Duet, mid/small consumer)
 W (Wayfair Inc.). Too hard: operating losses every year 2022-2025 and equity below zero (-$20.56 a share). Not valued. Source: Webull. Details: industries/retail/W/.
+
+## 2026-12-22 — INFY, UMC — filing check, interest on cash counted once (Duet tech lane)
+- Infosys buy $8.03 → $7.57: owner earnings now start from operating profit; net income held ~INR 35B a year of other income on its cash and investments, which the value also adds.
+- UMC buy $9.21 → $8.58: mid-cycle operating profit after tax (~TWD 52B) in place of mid-cycle net income, which included interest and investment income on the cash and stakes also added.
+- Held after check: Telkom Indonesia (interest already added back with debt subtracted), Gartner (net debt; interest is a cost).
