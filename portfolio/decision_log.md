@@ -5186,3 +5186,6 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 - Price $61.61 (Webull close 2026-12-19), TTM EPS $5.51 (11.2x), book $81.52/share (0.76x), 4.1% yield. Expected ~10.9%/yr.
 - Excellent credit and costs, but ROE on total book 6-9% (goodwill) and EPS flat since 2020; 20c test fails (0c).
 - Main risk: Texas cycles, growth only through stock-paid deals. Write-up: industries/banks/PB/.
+## 2026-12-22 — MTCH — Watch, buy price $13.77
+- Biggest risk: Tinder paying users falling; app store fees
+- Write-up: see the company folder (Duet tech lane).
