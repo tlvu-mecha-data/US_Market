@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from EUR at ~1.17 USD per EUR [Inference; TODO exact rate]). Price: USD per Class A share. Shares: millions, diluted (economic; Class B shares carry 1/10 of the economics [Reference]).
+
+ticker: "SRAD"
+name: "Sportradar Group AG"
+industry: "media_entertainment"
+type: operating
+status: too_hard
+too_hard_reason: "serious unresolved red flag: in April 2026 short sellers Muddy Waters and Callisto Research alleged that 20-40% of revenue comes from unregulated or illegal sportsbooks, including parties they linked to organised crime [Reference: CDC Gaming, 23 Apr 2026]; we have not seen these claims disproved in company filings (TODO 20-F/6-K response). On top, GAAP profit is thin (net income EUR100M in 2025, near zero in H1 2026) because sports-rights costs (NBA, NHL, MLB, ATP etc. [Reference]) take most of the cash; founder controls the vote through Class B shares."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 (EUR), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2023-25; short-seller report summary [Reference: CDC Gaming]. No 20-F read in this lean pass. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue EUR561M (2021) -> 730M -> 878M -> 1,107M -> 1,290M (2025); 2026 Q1-Q3 EUR347M / 378M / 363M. Op. income EUR116M (2025); net income EUR100M (2025), 2026 Q1-Q3 -6M / -4M / +27M. CFO EUR403M minus capex (mostly rights) EUR228M = EUR175M FCF (2025). Debt EUR59M, cash EUR190M; other liabilities EUR1.21B (mostly sports-rights obligations [Inference]). Shares fell ~45% from the 52-week high ($24.17)."
+
+market:
+  price: 13.58             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 296
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), EUR converted at ~1.17"
+  short_term_debt: 12
+  long_term_debt: 57
+  lease_liabilities: 0
+  cash: 222
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 44       # LT investments EUR63M at 60%
+
+history:
+  - {year: 2021, revenue: 657, net_income: 15, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 854, net_income: 13, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1027, net_income: 41, dividends: 0, buybacks_net: 9, equity_end: , d_and_a: 253, capex: 234, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1295, net_income: 40, dividends: 0, buybacks_net: 34, equity_end: , d_and_a: 333, capex: 266, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1509, net_income: 117, dividends: 0, buybacks_net: 123, equity_end: , d_and_a: 394, capex: 267, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 175   # reference only: ~EUR150M, FCF after rights payments (EUR175M in 2025) less SBC [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.10
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

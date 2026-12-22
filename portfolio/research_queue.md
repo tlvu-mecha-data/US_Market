@@ -454,7 +454,7 @@ below are free for whichever worker runs out first (rule 5).
 | 92h | ~~BIRK~~ | apparel_luxury | see industry | Duet | done | Watch $18.49 (price $26.92) | 2026-12-22 |
 | 92i | ~~MNSO~~ | retail | see industry | Duet | done | Watch $8.71 (price $9.76) | 2026-12-22 |
 | 92j | ~~ZGN~~ | apparel_luxury | see industry | Duet | done | Watch $1.58 (price $9.91) | 2026-12-22 |
-| 92k | SRAD | media_entertainment | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Sportradar sports data and betting services (Switzerland), ~$15.2B (Duet consumer lane, part 4) | 2026-12-22 |
+| 92k | ~~SRAD~~ | media_entertainment | see industry | Duet | done | Too hard (short-seller claims on illegal-market revenue) | 2026-12-22 |
 | 92l | GLBE | internet_platforms | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Global-e cross-border e-commerce (Israel), ~$6.4B (Duet consumer lane, part 4) | 2026-12-22 |
 | 92m | SGHC | restaurants_leisure | see industry | Duet | to do | Foreign consumer discretionary listed in the US, ~$2-15B, no deep dive yet; Super Group online betting (Betway, Spin; Guernsey), ~$5.7B (Duet consumer lane, part 4) | 2026-12-22 |
 | IM-01 | ~~BA~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard (reference 20%/yr price $50.13 vs $161.18 12-21, ~1%/yr). Losses 2019-2024 and 9M 2026; 2025 profit only from ~$9.7B asset-sale gain; debt $45.9B vs cash $20.7B; output set by FAA, 777X 2027. Research in industries/aerospace_defense/BA | 2026-12-22 |

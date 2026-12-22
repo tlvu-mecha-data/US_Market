@@ -7283,3 +7283,7 @@ Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered ow
 - Why: BDC near NAV; ~11% a year mostly dividend.
 - Method: P/B-ROE two-stage (NAV)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — SRAD (Sportradar): Too hard
+- April 2026 short-seller claims (Muddy Waters, Callisto) that 20-40% of revenue comes from unregulated/illegal sportsbooks; unresolved in what we read. Thin GAAP profit; founder control.
+- Reference $6.89 vs price $13.58. Duet consumer lane (row 92k).
