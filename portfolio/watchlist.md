@@ -409,6 +409,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PR](../industries/energy/PR/research.md) | energy | neutral | $19.99 | 2026-12-19 | $19.72 | **$10.70** | 86.9% above | 6.5% | — | — | EV/OE 12.0x | 2026-12-22 |
 |  | [DJCO](../industries/conglomerates/DJCO/research.md) | conglomerates | neutral | $475.42 | 2026-12-21 | $423.79 | **$254.27** | 87.0% above | 6.9% | — | 77.1% | EV/OE 39.2x | 2026-12-21 |
 |  | [NSSC](../industries/tech_hardware/NSSC/research.md) | tech_hardware | neutral | $30.72 | 2026-12-17 | $23.47 | **$16.43** | 87.0% above | 3.6% | 26.1% | 30.6% | EV/OE 26.7x | 2026-12-18 |
+|  | [HOFT](../industries/building_construction/HOFT/research.md) | building_construction | neutral | $11.78 | 2026-12-21 | $10.49 | **$6.29** | 87.2% above | 1.9% | — | — | EV/OE 15.0x | 2026-12-22 |
 |  | [BMO](../industries/banks/BMO/research.md) | banks | neutral | $145.61 | 2026-12-22 | $103.59 | **$77.69** | 87.4% above | 6.4% | 11.4% | 1.9% | P/B 1.63x | 2026-12-22 |
 |  | [SONY](../industries/media_entertainment/SONY/research.md) | media_entertainment | neutral | $26.23 | 2026-12-21 | $22.07 | **$13.97** | 87.7% above | 4.4% | — | 0.0% | EV/OE 20.4x | 2026-12-22 |
 |  | [COO](../industries/medical_devices/COO/research.md) | medical_devices | neutral | $57.99 | 2026-12-21 | $66.34 | **$30.88** | 87.8% above | 8.1% | 5.3% | -58.3% | EV/OE 15.3x | 2026-12-22 |
