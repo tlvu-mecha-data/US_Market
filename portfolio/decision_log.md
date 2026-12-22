@@ -4278,3 +4278,7 @@ Format:
   debt excluded) = 11.9x; growth 4%/3%/2%, exit 12x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — HPE — Watch, buy price $15.99
+- Biggest risk: Thin server margins; Juniper integration
+- Write-up: see the company folder (Duet tech lane).

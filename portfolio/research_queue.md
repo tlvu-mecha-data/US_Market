@@ -551,10 +551,10 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T29 | ~~SNDK~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $34.75 (intrinsic $67.63; close $91.85, ~27x mid-cycle OE ~$4B, ~-6%/yr). NAND flash at a record peak (TTM net income $19.4B, P/E ~6x) after three loss years; no debt; high risk, 40% MOS. Claude Doc pending. `industries/tech_hardware/SNDK/` | 2026-12-22 |
 | T30 | CRWV | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; CoreWeave, Inc. | 2026-12-22 |
 | T31 | ~~DELL~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $116.55 (intrinsic $241.76; close $355.68, ~27x normal OE ~$9B, ~-3.5%/yr). AI server boom (Q3 FY2027 revenue $54.9B, net income $5.7B; TTM EPS $23.78) on thin hardware margins; equity negative; high risk, 40% MOS. Claude Doc pending. `industries/tech_hardware/DELL/` | 2026-12-22 |
-| T32 | HPE | tech_hardware | see industry | Duet | in progress | S&P 500; no deep dive yet; Hewlett Packard Enterprise Co | 2026-12-22 |
+| T32 | ~~HPE~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $15.99 (intrinsic $33.69; close $48.46, ~24x OE ~$3.2B, ~-2%/yr). Servers, storage and networking (Juniper bought 2025); ROE ~10%; 20c weak; debt $18.6B; high risk, 35% MOS. Claude Doc pending. `industries/tech_hardware/HPE/` | 2026-12-22 |
 | T33 | NET | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Cloudflare, Inc. | 2026-12-22 |
 | T34 | COHR | tech_hardware | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; COHERENT CORP. | 2026-12-22 |
-| T35 | EBAY | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; EBAY INC | 2026-12-22 |
+| T35 | EBAY | internet_platforms | see industry | Duet | in progress | S&P 500; no deep dive yet; EBAY INC | 2026-12-22 |
 | T36 | MCHP | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; MICROCHIP TECHNOLOGY INC | 2026-12-22 |
 | T37 | CSGP | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; COSTAR GROUP, INC. | 2026-12-22 |
 | T38 | TTD | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Trade Desk, Inc. | 2026-12-22 |
