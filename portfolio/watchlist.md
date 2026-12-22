@@ -182,6 +182,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CI](../industries/healthcare_services/CI/research.md) | healthcare_services | neutral | $253.76 | 2026-12-17 | $374.49 | **$166.95** | 52.0% above | 12.8% | 11.7% | — | EV/OE 12.0x | 2026-12-18 |
 |  | [MKL](../industries/insurance/MKL/research.md) | insurance | neutral | $1,838.85 | 2026-12-19 | $1,726.67 | **$1,208.67** | 52.1% above | 10.5% | 12.4% | 20.5% | P/B 1.22x | 2026-12-22 |
 |  | [SF](../industries/asset_managers_brokers/SF/research.md) | asset_managers_brokers | neutral | $64.39 | 2026-12-19 | $60.44 | **$42.30** | 52.2% above | 11.5% | 11.6% | 9.6% | P/B 1.60x | 2026-12-22 |
+|  | [ALNY](../industries/pharma_biotech/ALNY/research.md) | pharma_biotech | neutral | $173.27 | 2026-12-21 | $197.98 | **$113.75** | 52.3% above | 10.1% | — | — | EV/OE 24.8x | 2026-12-22 |
 |  | [UGI](../industries/utilities/UGI/research.md) | utilities | neutral | $31.53 | 2026-12-19 | $33.55 | **$20.67** | 52.5% above | 9.3% | 6.2% | -175.7% | P/B 1.31x | 2026-12-22 |
 |  | [HMC](../industries/autos/HMC/research.md) | autos | headwind | $34.96 | 2026-12-21 | $46.63 | **$22.87** | 52.8% above | 6.1% | — | -27.3% | EV/OE 8.1x | 2026-12-22 |
 |  | [FSLR](../industries/semiconductors/FSLR/research.md) | semiconductors | neutral | $153.15 | 2026-12-21 | $190.58 | **$100.09** | 53.0% above | 7.0% | 13.0% | 41.6% | EV/OE 10.2x | 2026-12-22 |

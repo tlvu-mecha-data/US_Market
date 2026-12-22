@@ -7196,3 +7196,10 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — MNSO (MINISO ADS): Watch at $8.71
 - Price $9.76 (Dec 21 close), ~12% above buy, ~17.7%/yr expected. High risk, MOS 40%.
 - Core unlevered owner earnings ~RMB2.5B; debt-funded ~29% Yonghui stake is a capital-allocation red flag (net income halved in 2025). Duet consumer lane (row 92i).
+
+## 2026-12-22 — ALNY (Alnylam Pharmaceuticals) — Watch at $113.75 (Duet)
+- Decision: Watch, high risk. Buy price $113.75 vs $173.27 (Dec 21 close); ~10% a year at today's price; intrinsic ~$198.
+- Why: revenue +33%, operating profit rising; shares -60% in 2026 after the TTR outlook cut; profit depends on one drug family.
+- Method: unlevered owner earnings ~$950M, EV/OE 25x, growth 15% then 8%, exit 20x, MOS 40%.
+- Review on: 2026 results and 2027 guidance (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

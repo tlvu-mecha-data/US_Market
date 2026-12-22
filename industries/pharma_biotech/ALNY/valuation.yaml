@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ALNY"
+name: "Alnylam Pharmaceuticals"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # just turned profitable; most profit from the TTR drugs (Amvuttra); 2026 TTR outlook cut; Medicare price and competition; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarterly statements Q4 2025-Q3 2026 and Q3 2026 balance sheet; news on the 2026 Amvuttra outlook cut (Fierce Pharma, BioPharma Dive headlines; Simply Wall St note via Webull); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). RNAi medicines: Amvuttra and Onpattro (TTR amyloidosis, incl. heart disease since 2025), Givlaari, Oxlumo; royalties from Leqvio (Novartis). Quarterly revenue $1.10B (Q4 2025) -> $1.17B -> $1.29B -> $1.46B (Q3 2026, ~+33% y/y); operating income $128M -> $346M. Q3 2026 net income $2.17B includes a ~$1.87B one-time tax benefit (release of tax allowance) [Inference]. Shares fell from ~$473 to ~$173 in 2026 after the company trimmed its 2026 TTR guidance (Feb 2026, -29% that day) plus Medicare access worries and pipeline delays [Reference: headlines]. Cash and investments $3.59B, convertible debt $2.75B. Royalty owed to Blackstone on Leqvio/Amvuttra [Inference]."
+
+market:
+  price: 173.27
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 138
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 634
+  long_term_debt: 2114
+  lease_liabilities: 0
+  cash: 1754
+  short_term_investments: 1833
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: 3900, net_income: 300, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950    # UNLEVERED [Inference]. Operating income run-rate ~$1.2B a year (Q1-Q3 2026: $846M, after stock pay) x (1-0.20) normal tax = ~$0.96B;
+                                    # capex small; interest on convertibles added back (debt in EV). 2025 history row is approximate.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.15                  # [Inference] sales +25-30% now, slowing; margins rising
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
