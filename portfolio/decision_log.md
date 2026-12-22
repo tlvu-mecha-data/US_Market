@@ -6009,3 +6009,8 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Why: equipment rental; bought H&E in 2025 mostly with debt; debt $8.1B vs equity $2.0B, interest ~$510M vs ~$650M operating profit.
 - Method: EV/owner earnings ~$620M before interest; EV ~$13.1B = ~21x; growth 5%, exit 12x, MOS 40%.
 - Look again when: debt below ~3x operating profit before depreciation.
+
+## 2026-12-22 — GBCI (Glacier Bancorp) — Watch, buy price $23.36 (Duet)
+- Price $38.92 (Webull close 2026-12-19), TTM EPS $2.67 (14.6x), book $33.33/share (1.17x), 3.4% yield. Expected ~7.3%/yr.
+- ROE fell from 10-13% to 6-8% after 2022 (long bonds bought in 2021); 20c test fails (EPS below 2020).
+- Main risk: slow margin recovery and integrating the 2025 Texas acquisition. Write-up: industries/banks/GBCI/.
