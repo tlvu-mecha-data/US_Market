@@ -7344,3 +7344,9 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 
 ## 2026-12-22 — SGHC (Super Group): Watch at $7.35
 - Price $11.23 (Dec 21 close), ~8.8%/yr expected. High risk, MOS 40%. Owner earnings ~$390M; little debt; Africa-heavy betting exposure. Duet consumer lane (row 92m).
+
+## 2026-12-22 — FUTU (Futu Holdings) — Too hard (Duet)
+
+- Decision: Too hard (rule 7 regulatory red flag; rule 2 boom earnings). Price $90.98, 2.4x book, 9x 2025 EPS.
+- Why: China's regulator (Dec 2022) called its cross-border service to mainland clients illegal; 2025 profit doubled in a trading boom.
+- Review when: legal path for mainland clients, and results through a quiet market.
