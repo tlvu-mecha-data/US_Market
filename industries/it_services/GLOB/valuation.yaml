@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GLOB"
+name: "Globant S.A."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Luxembourg-based, Argentina-founded software and digital-services firm with engineers mostly in Latin
+                           # America [Reference]; growth stalled in 2025-2026; AI may shrink custom-coding work
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $1.30B (2021) -> $2.45B (2025) with many purchases; flat since (~$2.45B TTM). GAAP operating profit TTM ~$158M after ~$72M of restructuring and other one-offs (2025: $80M); half of the one-offs kept as recurring cost. Acquired intangibles $296M; amortization estimated ~$60M a year."
+
+market:
+  price: 40.53             # Webull 2026-12-22 (52-week range $27.56-$71.46)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 43.2   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 43.9
+  long_term_debt: 458.4
+  lease_liabilities: 0
+  cash: 161.8
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 61.5
+  non_operating_assets: 29
+
+history:
+  - {year: 2021, revenue: 1297.1, net_income: 96.1, dividends: 0, buybacks_net: 0, d_and_a: 66.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1780.2, net_income: 148.9, dividends: 0, buybacks_net: 0, d_and_a: 84.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2095.9, net_income: 158.5, dividends: 0, buybacks_net: 0, d_and_a: 111.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2415.7, net_income: 165.7, dividends: 0, buybacks_net: 0, d_and_a: 126.7, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2454.9, net_income: 102.9, dividends: 0, buybacks_net: 0, d_and_a: 143.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 192 # UNLEVERED. TTM operating profit ~$158M + half of one-offs ~$36M + ~$60M acquired amortization
+                                 # = ~$254M x (1 - 22% tax) ≈ $198M, less ~$6M minority ≈ $192M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03               # [Inference] revenue flat in 2025-2026 after years of purchases; AI pressure on coding work
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # buybacks and debt paydown
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

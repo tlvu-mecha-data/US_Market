@@ -8037,3 +8037,7 @@ Watch, buy price $20.65 vs $58.18 (Dec 21 close). P/B-ROE: common BVPS US$30.27,
 ## 2026-12-22 — HTO — Watch $15.92 vs $54.31; ~6.5%/yr mostly dividend; ROE ~6-7%; 20c ~19c (fails narrowly); a third more shares in 2026
 - Biggest risk: low allowed returns and repeated share sales
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — GLOB (Globant) — Watch, buy price $17.41 (Duet)
+- Price $40.53 (Webull 2026-12-22). Owner earnings ~$192M; EV ~$2.2B (~11.5x); growth stalled. Expected ~4.9%/yr.
+- Main risk: AI tools cutting demand for outsourced software work.
+- Write-up: industries/it_services/GLOB/.
