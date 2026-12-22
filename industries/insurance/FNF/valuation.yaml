@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FNF
+name: Fidelity National Financial, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $3.92 (10.8x), dividend ~$2.08 (5.2% yield), book $27.50/share (1.54x). GAAP EPS swings with F&G''s investment marks: $9.75 (2021 housing boom), $1.91 (2023), $2.21 (2025). ROE on start-of-year
+  book 6.9-31% (average ~16%). Normal EPS $4.6 (~16-17% on book) through the housing cycle.'
+market:
+  price: 42.49
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 272
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.86
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 17.71
+- year: 2017
+  revenue: null
+  net_income: 2.23
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 16.2
+- year: 2018
+  revenue: null
+  net_income: 2.26
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 16.81
+- year: 2019
+  revenue: null
+  net_income: 3.83
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 19.53
+- year: 2020
+  revenue: null
+  net_income: 4.99
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 28.65
+- year: 2021
+  revenue: null
+  net_income: 9.75
+  dividends: 1.54
+  buybacks_net: null
+  equity_end: 33.17
+- year: 2022
+  revenue: null
+  net_income: 4.67
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 22.46
+- year: 2023
+  revenue: null
+  net_income: 1.91
+  dividends: 1.83
+  buybacks_net: null
+  equity_end: 25.28
+- year: 2024
+  revenue: null
+  net_income: 4.65
+  dividends: 1.92
+  buybacks_net: null
+  equity_end: 28.2
+- year: 2025
+  revenue: null
+  net_income: 2.21
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 27.39
+financial:
+  bvps: 27.5
+  sustainable_roe: 0.16
+  retention: 0.35
+  eps_normalized: 4.6
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -3931,3 +3931,8 @@ Format:
   the rent (Caesars heavily indebted), 3-4% growth, rate-sensitive.
 - Method: EV/owner earnings ~$3.45B before interest (AFFO + interest), growth 3.5%, 75% paid out, exit 15x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — FNF (Fidelity National Financial) — Watch, buy price $31.15 (Duet)
+- Price $42.49 (Webull close 2026-12-19), TTM EPS $3.92 (10.8x), 5.2% yield, book $27.50/share. Expected ~11.8%/yr.
+- Normal EPS $4.6 (~16% ROE); GAAP EPS swings with F&G marks and housing. 20c test fails per share 2020-25.
+- Main risk: home sales volumes and F&G annuity credit risk. Write-up: industries/insurance/FNF/.
