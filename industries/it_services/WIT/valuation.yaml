@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "WIT"
+name: "Wipro Limited"
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year to March; reported in INR, converted at ~93 INR per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F) and Sep 2026 balance sheet; ADR close 2026-12-21 (1 ADS = 1 share)"
+notes: "Revenue (INR bn) FY22-26: 790.9, 904.9, 897.6, 890.9, 926.2; net income 122.2, 113.5, 110.5, 131.4, 132.0; net margin 12-15%; ROE 14-20%. FY2026: operating cash 149.3, capex 15.6, dividends 115.2. FY2024 buyback INR 145.2bn. Sep 2026 (INR bn): cash 95.0, short investments 340.5, long-term investments 30.0, short-term borrowings 183.0, leases 38.0, equity 796.6; 9,893m shares. ADR 52-week range $1.59-2.97."
+
+market:
+  price: 2.12
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 9894
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026), converted from INR at 93"
+  short_term_debt: 2092
+  long_term_debt: 0
+  lease_liabilities: 285
+  cash: 1022
+  short_term_investments: 3662
+  operating_cash_needed: 500
+  minority_interest: 19
+  non_operating_assets: 322
+
+history:
+  - {year: 2022, revenue: 8505, net_income: 1314, dividends: 59, buybacks_net: 0, equity_end: 7094, d_and_a: 332, capex: 217, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9730, net_income: 1220, dividends: 353, buybacks_net: 0, equity_end: 8411, d_and_a: 359, capex: 160, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 9652, net_income: 1188, dividends: 56, buybacks_net: 1561, equity_end: 8072, d_and_a: 366, capex: 113, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 9579, net_income: 1412, dividends: 675, buybacks_net: 0, equity_end: 8915, d_and_a: 318, capex: 158, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 9960, net_income: 1419, dividends: 1239, buybacks_net: 0, equity_end: 9524, d_and_a: 313, capex: 168, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

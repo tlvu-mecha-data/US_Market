@@ -152,6 +152,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PODD](../industries/medical_devices/PODD/research.md) | medical_devices | tailwind | $142.37 | 2026-12-21 | $161.37 | **$95.60** | 48.9% above | 11.0% | 24.9% | 19.2% | EV/OE 26.1x | 2026-12-22 |
 |  | [IDT](../industries/telecom_cable/IDT/research.md) | telecom_cable | headwind | $79.14 | 2026-12-21 | $90.98 | **$53.00** | 49.3% above | 9.0% | 26.3% | -4.4% | EV/OE 19.3x | 2026-12-21 |
 |  | [DHI](../industries/homebuilders/DHI/research.md) | homebuilders | neutral | $128.23 | 2026-12-21 | $157.93 | **$85.77** | 49.5% above | 10.0% | 21.5% | -6.1% | EV/OE 11.6x | 2026-12-21 |
+|  | [WIT](../industries/it_services/WIT/research.md) | it_services | neutral | $2.12 | 2026-12-21 | $2.30 | **$1.42** | 49.7% above | 7.8% | 16.2% | 4.3% | EV/OE 13.5x | 2026-12-22 |
 |  | [LYG](../industries/banks/LYG/research.md) | banks | neutral | $4.71 | 2026-12-22 | $4.62 | **$3.14** | 49.9% above | 9.8% | 9.3% | 20.9% | P/B 1.11x | 2026-12-22 |
 |  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $103.72 | 2026-12-21 | $101.64 | **$68.94** | 50.4% above | 8.1% | 21.9% | 39.9% | EV/OE 20.5x | 2026-12-21 |
 |  | [SDHC](../industries/homebuilders/SDHC/research.md) | homebuilders | neutral | $6.88 | 2026-12-21 | $11.11 | **$4.56** | 50.9% above | 11.5% | — | -23.4% | EV/OE 10.0x | 2026-12-22 |

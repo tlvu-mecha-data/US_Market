@@ -6736,3 +6736,6 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — CBT — Watch $25.33 vs $62.87; ~13x mid-cycle owner earnings; ~4%/yr; 20c ~0c (fails)
 - Biggest risk: tire-cycle profit swings; FY2026 profit down; per-share profit flat 5 years
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — WIT — Watch $1.42 vs $2.12 (~8%/yr); fails 20c (4c)
+- Biggest risk: AI, share loss, rupee
+- Write-up: see the company folder (Duet tech lane).
