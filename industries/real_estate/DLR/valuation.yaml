@@ -1,0 +1,146 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026 annualized: net income $195M less gains/other income ~$20M = $175M, + 85% of D&A $539M ($458M) + interest $112M = $745M/quarter = ~$3.0B; cross-check core FFO ~$7.40/share x 380M less ~$0.3B recurring capex + $0.46B interest = ~$2.95B.
+ticker: DLR
+name: Digital Realty Trust, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull quarterly statements Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Second-largest data centre landlord (after Equinix). Preferred stock ($0.73B) counted as debt. Share of debt in unconsolidated joint ventures not added
+  (TODO).
+market:
+  price: 172.42
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 380
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 19495
+  lease_liabilities: 732
+  cash: 803
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 2128
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 1763.3
+  net_income: 296.7
+  dividends: 468.6
+  buybacks_net: -918.9
+  equity_end: 4500.1
+  d_and_a: 570.5
+  capex: null
+  sbc: null
+- year: 2016
+  revenue: 2142.2
+  net_income: 426.2
+  dividends: 521.6
+  buybacks_net: -1085.4
+  equity_end: 5096.0
+  d_and_a: 699.3
+  capex: null
+  sbc: null
+- year: 2017
+  revenue: 2457.9
+  net_income: 248.3
+  dividends: 646.4
+  buybacks_net: -405.4
+  equity_end: 10349.1
+  d_and_a: 842.5
+  capex: null
+  sbc: null
+- year: 2018
+  revenue: 3046.5
+  net_income: 331.2
+  dividends: 849.5
+  buybacks_net: -5.9
+  equity_end: 9858.6
+  d_and_a: 1186.9
+  capex: null
+  sbc: null
+- year: 2019
+  revenue: 3209.2
+  net_income: 579.8
+  dividends: 921.8
+  buybacks_net: -5.5
+  equity_end: 9879.3
+  d_and_a: 1163.8
+  capex: null
+  sbc: null
+- year: 2020
+  revenue: 3903.6
+  net_income: 356.4
+  dividends: 1162.8
+  buybacks_net: -6.5
+  equity_end: 17717.7
+  d_and_a: 1366.4
+  capex: null
+  sbc: null
+- year: 2021
+  revenue: 4427.9
+  net_income: 1709.3
+  dividends: 1379.2
+  buybacks_net: 0.0
+  equity_end: 18004.6
+  d_and_a: 1486.6
+  capex: null
+  sbc: null
+- year: 2022
+  revenue: 4691.8
+  net_income: 377.7
+  dividends: 1450.6
+  buybacks_net: 0.0
+  equity_end: 17583.3
+  d_and_a: 1577.9
+  capex: null
+  sbc: null
+- year: 2023
+  revenue: 5477.1
+  net_income: 948.8
+  dividends: 1520.6
+  buybacks_net: 0.0
+  equity_end: 19117.5
+  d_and_a: 1694.9
+  capex: null
+  sbc: null
+- year: 2024
+  revenue: 5555.0
+  net_income: 602.5
+  dividends: 1633.2
+  buybacks_net: 0.0
+  equity_end: 21340.4
+  d_and_a: 1771.8
+  capex: null
+  sbc: null
+- year: 2025
+  revenue: 6112.7
+  net_income: 1308.6
+  dividends: 1728.5
+  buybacks_net: 0.0
+  equity_end: 22925.7
+  d_and_a: 1894.6
+  capex: null
+  sbc: null
+assumptions:
+  normalized_owner_earnings: 3000
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.09
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -3033,3 +3033,10 @@ Format:
   no retained profits to test (deficit −$7.5B). EV/OE ~38x.
 - Method: unlevered OE ~$1.3B; growth 20%/10%; exit 20x; MOS 35%. Webull.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — DLR (Digital Realty) — Watch at $70.79 (Duet)
+
+- Decision: Watch. Buy price $70.79 (20%-a-year price; intrinsic $106.91 less 30% is $74.84). Price $172.42; ~6.0%/yr expected.
+- Why: data centre demand from AI and cloud, sticky interconnection customers; but 29x EV/OE, growth funded with new shares
+  (+32% in 5y) and debt, oversupply and power-cost risk; GAAP ROE ~5%.
+- Method: EV/owner earnings ~$3.0B before interest (Q3 2026 run-rate), growth 9%/6%, exit 22x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
