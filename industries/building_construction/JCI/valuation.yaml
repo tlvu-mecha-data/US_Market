@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "JCI"
+name: "Johnson Controls International plc"
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical big-project orders (data centers), goodwill $16.6B, AFFF litigation tail; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end 30 Sep) and FY2026 balance sheet; JCI Q4/FY2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 27, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "FY2026: sales $25.7B (+9%, organic +8%), GAAP EPS $4.68 ($4.72 continuing), adjusted EPS $5.16 (vs $3.76), adjusted segment EBITA margin 18.8% (vs 17.1%), FCF $3.4B (adjusted $3.2B), buybacks $1.5B. Q4 orders +44% organic; backlog $23.0B (+43% organic). FY2027 guide: organic +11-12%, adjusted EPS $6.15-6.30, adjusted FCF conversion ~95%. FY2026 adjusting items: restructuring/impairment $311M, transformation $292M, AFFF insurance recoveries $149M. Residential & light commercial HVAC sold July 2025 (discontinued)."
+
+market:
+  price: 141.57
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 605
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 1744
+  long_term_debt: 7533
+  lease_liabilities: 0
+  cash: 618
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 35
+  non_operating_assets: 0
+
+# history: Webull; net_income = continuing operations to common (excl. discontinued items); fiscal years end 30 Sep.
+history:
+  - {year: 2020, revenue: 22317, net_income: 631, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 23668, net_income: 1513, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 20637, net_income: 1279, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 22331, net_income: 1562, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 22952, net_income: 1407, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 23596, net_income: 1721, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 25666, net_income: 2880, dividends: , buybacks_net: , equity_end: 13611, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3600  # [Inference] unlevered, FY2027 basis: adjusted EPS ~$6.22 x 605M = ~$3.76B, less ~$0.35B after-tax recurring
+                                   # restructuring/transformation, plus ~$0.2B after-tax interest. FY2026 adjusted FCF $3.2B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.15
+  growth_1_5: 0.09                 # [Inference] backlog +43%, FY2027 organic +11-12%, fading after the data-center build
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

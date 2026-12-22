@@ -15,6 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, S&P 500 industrials lane. Webull FY2019–25 and Q3 2026 balance sheet; 3M Q3 2026
 > earnings release (8-K). SEC EDGAR companyfacts not used.
+> Claude Doc not made (daily Doc limit reached 2026-12-22); TODO.
 
 ## 0. Thesis summary
 

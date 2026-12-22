@@ -3467,3 +3467,6 @@ Format:
   payout above GAAP profit, questions about AFFO/recurring capex [Reference].
 - Method: EV/owner earnings ~$2.35B before interest, growth 10%/6%, exit 18x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — JCI (Johnson Controls) — Watch at $71.29 (Duet)
+- Price $141.57 (Webull close 2026-12-21). FY2026: organic +8%, adjusted EPS $5.16, margin 18.8%, FCF $3.4B; Q4 orders +44%, backlog $23.0B; FY2027 guide adjusted EPS $6.15-6.30 (8-K). Passes 20c per share; restructuring costs every year; AFFF settlement tail.
+- Owner earnings ~$3.6B unlevered (FY2027); EV ~$94B = 26.3x; growth 9%/6%, exit 18x, MOS 30%: intrinsic $108.73, buy price $71.29, ~5.3%/yr. Research: `industries/building_construction/JCI/`.
