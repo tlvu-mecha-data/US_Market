@@ -11397,3 +11397,5 @@ DLTH (Duluth Holdings Inc.). Too hard: operating losses every year FY2024-2026 (
 
 ## 2026-12-22 — APAM (Artisan Partners) — Watch, buy $32.65, price below buy (Duet)
 - Price $31.25 (Webull close 2026-12-19), ~4% below the buy price. Owner earnings ~$300m (operating income taxed, excluding seed-investment gains; TTM operating income ~$421m); 81.1m shares incl. units; debt $189m offset by cash. EV ~8.4x; ~21% a year at today's price. Risk: active-fund outflows and market falls cut fees at once. Write-up: industries/asset_managers_brokers/APAM/.
+## 2026-12-22 — TDUP — Too hard (Duet, mid/small consumer)
+TDUP (ThredUp Inc.). Too hard: operating losses every year 2023-2025. Not valued. Source: Webull. Details: industries/retail/TDUP/.
