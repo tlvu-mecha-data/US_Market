@@ -965,8 +965,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-10 | ~~PFGC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.88 (price $111.01, ~0%/yr) | 2026-12-22 |
 | HCS-11 | ~~PEN~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $105.75 (price $325.60, ~-3%/yr) | 2026-12-22 |
 | HCS-12 | ~~NBIX~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $86.43 (price $162.92, ~4%/yr) | 2026-12-22 |
-| HCS-13 | EXEL | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Exelixis, Inc., pharma and biotech, public float $9.4B | 2026-12-22 |
-| HCS-14 | ILMN | life_science_tools | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Illumina, Inc., life science tools, public float $9.2B | 2026-12-22 |
+| HCS-13 | ~~EXEL~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.87 (price $68.01, ~-1%/yr) | 2026-12-22 |
+| HCS-14 | ILMN | life_science_tools | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Illumina, Inc., life science tools, public float $9.2B | 2026-12-22 |
 | HCS-15 | HIMS | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Hims & Hers Health, Inc., physician and outpatient services, public float $10.1B | 2026-12-22 |
 | HCS-16 | CELH | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Celsius Holdings, Inc., beverages, public float $9.7B | 2026-12-22 |
 | HCS-17 | ACI | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Albertsons Companies, Inc., grocery, public float $7.8B | 2026-12-22 |

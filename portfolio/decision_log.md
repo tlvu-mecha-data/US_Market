@@ -3326,3 +3326,11 @@ Format:
   debt to $3.5B and added new shares; TTM EPS $4.85 vs $6.11; ~47x TTM EPS.
 - Method: EV/owner earnings ~$800M incl. SPX FLOW (estimate); EV $23.6B = 29.5x; growth 7%, exit 18x, MOS 30%. Webull FY2020-25.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — EXEL (Exelixis) — Watch at $31.87 (Duet)
+
+- Decision: Watch. Buy price $31.87 (20%-a-year price; intrinsic ~$50). Price $68.01; ~−1%/yr.
+- Why: 40% operating margin, no debt, $2B buybacks 2023-25; but cabozantinib is nearly all revenue with US generics expected
+  ~2031. EV/OE ~20x.
+- Method: unlevered OE ~$790m; growth 6% then 0%; exit 11x. Webull.
+- Review on: FY2026 results (Feb 2027); zanzalintinib approval.

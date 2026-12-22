@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EXEL"
+name: "Exelixis, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # one drug (cabozantinib) is nearly all revenue; US generics expected ~2031 under patent settlements [Reference];
+                           # zanzalintinib must replace it
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21). TODO: patent settlement dates and Q3 2026 cash from the 10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). No debt. Big buybacks: diluted shares 325m (2022) -> 256m (Q3 2026). Stock pay is in operating costs."
+
+market:
+  price: 68.01             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 255.8  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025); TODO Q3 2026 cash after buybacks"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1663               # cash $482m + short-term $577m + long-term investments $604m
+  short_term_investments: 0
+  operating_cash_needed: 120
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 988, net_income: 112, dividends: 0, buybacks_net: -25, equity_end: 1879, d_and_a: 9, capex: 30, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1435, net_income: 231, dividends: 0, buybacks_net: -24, equity_end: 2211, d_and_a: 14, capex: 64, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1611, net_income: 182, dividends: 0, buybacks_net: -1, equity_end: 2488, d_and_a: 21, capex: 28, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1830, net_income: 208, dividends: 0, buybacks_net: 517, equity_end: 2264, d_and_a: 26, capex: 40, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2169, net_income: 521, dividends: 0, buybacks_net: 590, equity_end: 2244, d_and_a: 29, capex: 28, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2320, net_income: 783, dividends: 0, buybacks_net: 898, equity_end: 2161, d_and_a: 29, capex: 8, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 790   # UNLEVERED. TTM op. income $1,003m x (1 - 21%) = $792m; D&A ~ capex
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06                 # [Inference] cabozantinib growth slowing; zanzalintinib launch later
+  growth_6_10: 0.00                # [Inference] cabozantinib generics ~2031 offset by new drugs, uncertain
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.20
+  holding_years: 5
+  exit_ev_oe: 11                   # [Guess] patent cliff in view at year 5
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
