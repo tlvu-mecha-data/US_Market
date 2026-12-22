@@ -836,8 +836,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-104 | ~~DRS~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.57 (price $38.41, ~1%/yr) | 2026-12-22 |
 | IMS-105 | ~~NE~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: offshore driller, 2020 bankruptcy, profit swings with day rates; no deep dive | 2026-12-22 |
 | IMS-106 | ~~MDU~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $5.70 (price $18.14, ~5%/yr) | 2026-12-22 |
-| IMS-107 | UNF | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: UNIFIRST CORP, public float $3.4B | 2026-12-22 |
-| IMS-108 | AZZ | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: AZZ INC, public float $3.3B | 2026-12-22 |
+| IMS-107 | ~~UNF~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: Cintas takeover (~$328/share) hangs on FTC; ~25x standalone; no deep dive | 2026-12-22 |
+| IMS-108 | AZZ | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: AZZ INC, public float $3.3B | 2026-12-22 |
 | IMS-109 | GEO | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: GEO GROUP INC, public float $3.3B | 2026-12-22 |
 | IMS-110 | AIR | aerospace_defense | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: AAR CORP, public float $3.2B | 2026-12-22 |
 | IMS-111 | MGEE | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: MGE ENERGY INC, public float $3.2B | 2026-12-22 |

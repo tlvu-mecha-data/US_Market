@@ -6967,3 +6967,5 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Why: ROE ~10%, 1.1x book.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — UNF — Too hard (special situation): Cintas deal worth ~$328 vs $186.91 price, FTC outcome decides; ~25x standalone
+- No deep dive (Duet mid/small cap lane).
