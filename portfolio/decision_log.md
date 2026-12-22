@@ -10747,3 +10747,6 @@ Symbotic: warehouse robots, mostly for Walmart; ~$20.6B on all share classes. Lo
 
 ## 2026-12-22 — VECO — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
 Veeco: chip and thin-film equipment; ~$2.2B; profit fell to EPS TTM $0.40 (P/E ~90; Webull) and it agreed an all-stock merger with Axcelis [Reference]. Too hard until the combined company reports. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — MSGE — Watch at $10.82 (Duet, mid/small consumer)
+Madison Square Garden Entertainment. Owner earnings ~$110M (operating profit before one-offs ~$145M x 0.75, stock pay inside). Intrinsic $21.78, 20% price $10.82, price $79.93 (~37x). High risk: Dolan control, related-party arena deal, $571M debt. Source: Webull. Details: industries/media_entertainment/MSGE/.

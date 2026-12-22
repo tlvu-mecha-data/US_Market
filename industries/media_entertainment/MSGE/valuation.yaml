@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted. Fiscal year ends June 30 (FY2026 = July 2025 - June 2026).
+
+ticker: "MSGE"
+name: "Madison Square Garden Entertainment Corp."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Dolan family control through Class B shares, related-party arena deal with MSG Sports, hit-driven live events, $571M debt
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (June years), Q4 FY2026 and Q1 FY2027 (Sep 2026) quarters, balance sheet, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Owns and runs Madison Square Garden, Radio City Music Hall, the Beacon and Chicago Theatre, and the Christmas Spectacular. Revenue $851M (FY2023), $959M, $943M, $1,061M (FY2026); operating profit $105M, $112M, $116M, $142M [Fact, Webull]. Equity was below zero until FY2026 ($45.8M) because of the 2023 spin-off debt; debt $571M, cash $294M at June 2026, much of it advance ticket money [Fact, Webull]. Q1 FY2027 (Sep 2026): revenue $217M, operating profit $9.7M [Fact, Webull]."
+
+market:
+  price: 79.93             # Webull 2026-12-22 close
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 48.0   # Q1 FY2027 diluted average
+
+balance_sheet:
+  period: "FY2026 (30 Jun 2026)"
+  short_term_debt: 30
+  long_term_debt: 540
+  lease_liabilities: 0
+  cash: 294
+  short_term_investments: 0
+  operating_cash_needed: 250   # [Inference] deferred revenue and ticket advances (other current liabilities $474M) sit in cash
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 851.5, net_income: 76.6, dividends: 0, buybacks_net: 25.0, equity_end: -69.5, d_and_a: 60.5, capex: 15.2, sbc: , interest_expense: 28.6, other_adjustments: 0}
+  - {year: 2024, revenue: 959.3, net_income: 144.3, dividends: 0, buybacks_net: 50.9, equity_end: -23.2, d_and_a: 53.9, capex: 24.2, sbc: , interest_expense: 56.1, other_adjustments: 0}
+  - {year: 2025, revenue: 942.7, net_income: 37.4, dividends: 0, buybacks_net: 39.7, equity_end: -13.3, d_and_a: 57.8, capex: 22.2, sbc: , interest_expense: 48.1, other_adjustments: 0}
+  - {year: 2026, revenue: 1060.8, net_income: 66.2, dividends: 0, buybacks_net: 25.0, equity_end: 45.8, d_and_a: 56.1, capex: 28.3, sbc: , interest_expense: 32.9, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 110   # UNLEVERED [Inference]. Operating profit before one-off costs ~$145M a year (FY2024 $130M, FY2025 $134M,
+                                   # FY2026 $169M) x 0.75 after tax = ~$109M. Capex ($15-28M) runs below depreciation ($54-60M), but the
+                                   # Garden needs a large renovation every 10-15 years, so no credit is taken for the gap. Stock pay is
+                                   # already inside operating profit, so it is not subtracted again. Starting figure: GAAP operating profit
+                                   # plus the one-off line; no interest income included.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

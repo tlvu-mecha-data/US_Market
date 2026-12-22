@@ -2218,6 +2218,16 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-169 | ~~MICC~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $6.07 | 2026-12-22 |
 | CDS-170 | ~~TBBB~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (priced for growth) | 2026-12-22 |
 | CDS-171 | ~~CHA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $10.63 | 2026-12-22 |
+| CDS-172 | ~~MSGE~~ | media_entertainment | neutral | Duet | done | done 2026-12-22, Watch $10.82 | 2026-12-22 |
+| CDS-173 | IMAX | media_entertainment | neutral | Duet | in progress | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-174 | FIGS | apparel_luxury | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-175 | SG | restaurants_leisure | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-176 | PII | autos | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-177 | HOG | autos | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-178 | VAC | restaurants_leisure | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-179 | W | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-180 | PENN | restaurants_leisure | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-181 | NWL | food_household | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
