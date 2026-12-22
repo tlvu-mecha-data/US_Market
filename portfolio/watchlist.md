@@ -597,6 +597,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TNET](../industries/business_services/TNET/research.md) | business_services | neutral | $60.57 | 2026-12-21 | $47.44 | **$26.92** | 125.0% above | 4.5% | 118.2% | — | EV/OE 15.9x | 2026-12-22 |
 |  | [VRTX](../industries/pharma_biotech/VRTX/research.md) | pharma_biotech | neutral | $524.96 | 2026-12-18 | $333.26 | **$233.28** | 125.0% above | 1.6% | 21.4% | 14.7% | EV/OE 33.4x | 2026-12-21 |
 |  | [TMUS](../industries/telecom_cable/TMUS/research.md) | telecom_cable | headwind | $168.55 | 2026-12-21 | $148.56 | **$74.89** | 125.0% above | 7.6% | 11.1% | — | EV/OE 16.1x | 2026-12-21 |
+|  | [TGLS](../industries/building_construction/TGLS/research.md) | building_construction | neutral | $55.94 | 2026-12-19 | $43.32 | **$24.85** | 125.1% above | 1.8% | 34.5% | 18.8% | EV/OE 22.2x | 2026-12-22 |
 |  | [DRI](../industries/restaurants_leisure/DRI/research.md) | restaurants_leisure | neutral | $245.37 | 2026-12-18 | $174.23 | **$108.93** | 125.3% above | 3.8% | 44.8% | — | EV/OE 23.4x | 2026-12-21 |
 |  | [GRMN](../industries/tech_hardware/GRMN/research.md) | tech_hardware | neutral | $273.16 | 2026-12-17 | $166.41 | **$121.22** | 125.3% above | -1.0% | 19.5% | 22.4% | EV/OE 31.6x | 2026-12-18 |
 |  | [CLS](../industries/tech_hardware/CLS/research.md) | tech_hardware | tailwind | $224.70 | 2026-12-22 | $173.72 | **$99.70** | 125.4% above | -1.6% | — | 79.0% | EV/OE 27.9x | 2026-12-22 |
