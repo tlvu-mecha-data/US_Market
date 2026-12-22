@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MDGL"
+name: "Madrigal Pharmaceuticals"
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow"
+risk: high                 # one drug (Rezdiffra); first profitable quarter only in Q3 2026; GLP-1 drugs may compete in MASH; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull quarterly statements Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Single drug Rezdiffra (resmetirom) for MASH, a fatty-liver disease; approved in the US in March 2024 and in Europe later [Inference: from memory, not checked]. Quarterly revenue $321M (Q4 2025) -> $311M -> $364M -> $431M (Q3 2026); first operating profit $56M in Q3 2026 after losses. Cash and investments $0.96B, debt $0.34B. Shares: 23.2M common plus ~2.4M preferred (convertible) plus options; ~26M used here [Inference]. Market value ~$12B at $459.97 (Dec 21). Semaglutide (Wegovy) also approved for MASH in 2025 [Inference]. What-if only: $500M owner earnings growing 20%."
+
+market:
+  price: 459.97
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 26
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 341
+  lease_liabilities: 0
+  cash: 515
+  short_term_investments: 446
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: 1100, net_income: -300, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500    # WHAT-IF ONLY [Inference]: profit as Rezdiffra matures; Q3 2026 operating profit was $56M (~$220M a year). 2025 history row approximate.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.20
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

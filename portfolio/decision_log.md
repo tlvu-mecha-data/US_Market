@@ -7421,3 +7421,7 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — RGTI — Too hard (ref buy $4.63)
 - Biggest risk: dilution, technology, debt
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — MDGL (Madrigal Pharmaceuticals) — Too hard (Duet)
+- Decision: Too hard (one drug, first profitable quarter only). What-if intrinsic ~$681 vs $459.97 (Dec 21 close).
+- Why: single product; profit only in Q3 2026; weight-loss drugs also approved for MASH.
+- Review on: Q4 2026 and Q1 2027 results; recheck first among the phase 2b names.
