@@ -6632,3 +6632,5 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 ## 2026-12-22 — LSCC — Too hard (Duet)
 - Price $184.21 (Webull 2026-12-22), near its 52-week high. Big acquisition in Q3 2026; ~8% GAAP margin; over 100x owner earnings.
 - Revisit: A full year including the acquired business, and a price under ~40x owner earnings.
+## 2026-12-22 — SNY (Sanofi) — Watch at $29.08 (Duet foreign lane)
+- Price $52.29; ~14.5x owner earnings ~$9.0bn; Dupixent-led growth; low net debt. ~6.6%/yr.

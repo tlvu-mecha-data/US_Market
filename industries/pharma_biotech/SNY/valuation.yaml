@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 0.5 share).
+# history: EUR millions (ratios only). FX used: 1 EUR = 1.173 USD [Inference: Webull's USD book value per ADR vs EUR book value].
+
+ticker: "SNY"
+name: "Sanofi (ADR)"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2023-2025; Webull snapshot 2,396m ADRs (pre_close = close 2026-12-21). TODO: need 20-F check of business net income and the Opella stake value."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Consumer health (Opella) half sold in 2025 (EUR 2.9bn extra item). Owner earnings ~EUR 7.7bn (~$9.0bn): Webull's adjusted EPS EUR 6.30 x 1,226m shares (amortisation of bought drug rights added back) cross-checked with free cash flow EUR 7.4bn in 2025 [Inference]. Long-term investments (EUR 6.9bn, incl. the remaining Opella stake) treated as non-operating."
+
+market:
+  price: 52.29
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2396
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), EUR x 1.173"
+  short_term_debt: 5398     # EUR 4,602m
+  long_term_debt: 16713     # EUR 14,248m
+  lease_liabilities: 1721   # EUR 1,467m
+  cash: 9932                # EUR 8,467m
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 392
+  non_operating_assets: 8048  # EUR 6,861m long-term investments
+
+history:
+  - {year: 2020, revenue: 37369, net_income: 12294, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 39175, net_income: 6223, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 45389, net_income: 8371, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 41618, net_income: 5400, dividends: 4454, buybacks_net: 398, equity_end: , d_and_a: 4429, capex: 2906, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 44286, net_income: 5560, dividends: 4704, buybacks_net: 115, equity_end: , d_and_a: 3586, capex: 3195, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 46716, net_income: 7813, dividends: 4772, buybacks_net: 4853, equity_end: 71376, d_and_a: 5678, capex: 3538, sbc: , interest_expense: 485, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 9000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.19
+  growth_1_5: 0.05
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
