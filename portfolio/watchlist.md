@@ -282,6 +282,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AMAT](../industries/semiconductors/AMAT/research.md) | semiconductors | tailwind | $326.57 | 2026-12-17 | $252.14 | **$149.34** | 118.7% above | 1.3% | 47.9% | 49.3% | EV/OE 30.7x | 2026-12-18 |
 |  | [LOW](../industries/retail/LOW/research.md) | retail | neutral | $215.68 | 2026-12-21 | $160.52 | **$98.49** | 119.0% above | 6.0% | — | — | EV/OE 19.9x | 2026-12-22 |
 |  | [ORLY](../industries/retail/ORLY/research.md) | retail | neutral | $87.10 | 2026-12-17 | $56.67 | **$39.67** | 119.6% above | 4.0% | 529.9% | — | EV/OE 27.1x | 2026-12-18 |
+|  | [MDT](../industries/medical_devices/MDT/research.md) | medical_devices | tailwind | $92.70 | 2026-12-21 | $80.80 | **$42.13** | 120.0% above | 4.6% | 8.7% | — | EV/OE 20.0x | 2026-12-22 |
 |  | [TTC](../industries/industrial_machinery/TTC/research.md) | industrial_machinery | tailwind | $90.77 | 2026-12-19 | $66.15 | **$41.19** | 120.4% above | 2.5% | 26.9% | -9.4% | EV/OE 20.8x | 2026-12-22 |
 |  | [EW](../industries/medical_devices/EW/research.md) | medical_devices | tailwind | $105.85 | 2026-12-21 | $68.28 | **$47.80** | 121.5% above | 3.7% | 30.9% | 4.7% | EV/OE 37.2x | 2026-12-22 |
 |  | [DXCM](../industries/medical_devices/DXCM/research.md) | medical_devices | tailwind | $79.50 | 2026-12-17 | $59.61 | **$35.76** | 122.3% above | 2.0% | 24.3% | 87.7% | EV/OE 31.3x | 2026-12-18 |

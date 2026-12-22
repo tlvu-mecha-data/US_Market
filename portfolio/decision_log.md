@@ -4202,3 +4202,9 @@ Format:
 - Price $20.23 (Webull close 2026-12-19), book $18.64/share (1.09x). Expected ~10.3%/yr.
 - ROE ~10% average; EPS flat for eight years after dilutive mergers; 20c test fails (0c).
 - Main risk: commercial real estate and margin squeeze from rate cuts. Write-up: industries/banks/FHN/.
+## 2026-12-22 — MDT (Medtronic) — Watch at $42.13 (Duet)
+- Decision: Watch. Buy price $42.13 vs $92.70 (Dec 21 close); ~4.6% a year at today's price.
+- Why: profit flat for 8 years, ROE ~9% (fails 15%), paid out more than it earned so 20c test n/a; ablation growing fast.
+- Method: unlevered owner earnings ~$6.7B, EV/OE 20x, growth 6%/5%, exit 15x, MOS 30%.
+- Review on: FY2027 results (May 2027).
+- Plain-English doc: TODO (Doc limit).

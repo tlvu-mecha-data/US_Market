@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MDT"
+name: "Medtronic plc"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest device maker, broad portfolio; slow growth for a decade, low ROE on Covidien goodwill; pulsed-field ablation now growing fast; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end late April) and Q2 FY2027 balance sheet (30 Oct 2026); Q2 FY2027 results as reported by Medical Device Network (Nov 24, 2026) [Reference]; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). FY2026 (to Apr 2026): revenue 36,364 (+8.4%), net income 4,800, EPS $3.73. Q2 FY2027: revenue ~9.4B (+4.5%); Cardiovascular ~3.8B (+10.2%), cardiac ablation +58%; Neuroscience ~2.7B (+5.1%); Medical Surgical ~2.2B (+3.9%) [Reference]. FY2027 guide kept: growth 7.25-7.75%, non-GAAP EPS $5.94-6.00 [Reference]. MiniMed (diabetes) listed on Nasdaq after a $560M IPO in March 2026 [Reference]; shares outstanding fell to 1,225m (Webull) from ~1,283m, so a share exchange appears to have completed [Inference; TODO confirm in the 10-Q]. 30 Oct 2026: cash and short-term investments 7.73B, debt 27.36B, goodwill 40.9B. Dividend ~$2.84/yr."
+
+market:
+  price: 92.70
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1230    # 1,225m outstanding 30 Oct 2026
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Oct 2026)"
+  short_term_debt: 2155
+  long_term_debt: 25156
+  lease_liabilities: 50
+  cash: 7732                # cash 866 + short-term investments 6,866
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 254
+  non_operating_assets: 1571   # long-term investments (Webull)
+
+# history: Webull; fiscal years end late April of the year shown. equity_end ~ BVPS x shares.
+history:
+  - {year: 2019, revenue: 30557, net_income: 4631, dividends: 2693, buybacks_net: 1885, equity_end: 50100, d_and_a: 2659, capex: 1134, sbc: , interest_expense: 973, other_adjustments: 0}
+  - {year: 2020, revenue: 28913, net_income: 4789, dividends: 2894, buybacks_net: 664, equity_end: 50700, d_and_a: 2663, capex: 1213, sbc: , interest_expense: 643, other_adjustments: 0}
+  - {year: 2021, revenue: 30117, net_income: 3606, dividends: 3120, buybacks_net: 178, equity_end: 51400, d_and_a: 2702, capex: 1355, sbc: , interest_expense: 582, other_adjustments: 0}
+  - {year: 2022, revenue: 31686, net_income: 5039, dividends: 3383, buybacks_net: 2115, equity_end: 52600, d_and_a: 2707, capex: 1368, sbc: , interest_expense: 540, other_adjustments: 0}
+  - {year: 2023, revenue: 31227, net_income: 3758, dividends: 3616, buybacks_net: 337, equity_end: 51400, d_and_a: 2697, capex: 1459, sbc: , interest_expense: 606, other_adjustments: 0}
+  - {year: 2024, revenue: 32364, net_income: 3676, dividends: 3666, buybacks_net: 1854, equity_end: 49700, d_and_a: 2647, capex: 1587, sbc: , interest_expense: 826, other_adjustments: 0}
+  - {year: 2025, revenue: 33537, net_income: 4662, dividends: 3589, buybacks_net: 2727, equity_end: 48000, d_and_a: 2861, capex: 1859, sbc: , interest_expense: 762, other_adjustments: 0}
+  - {year: 2026, revenue: 36364, net_income: 4801, dividends: 3639, buybacks_net: -19, equity_end: 49600, d_and_a: 2958, capex: 1904, sbc: , interest_expense: 774, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 6700   # UNLEVERED [Inference]. FY2027 non-GAAP EPS guide ~$5.97 x 1,235m = ~$7.37B; less ~$0.45B of restructuring and
+                                    # other charges that recur every year; less ~$0.6B of capex above D&A ex amortization; + after-tax interest
+                                    # ~$0.65B; less ~$0.25B after-tax interest income on the cash pile (taken off EV instead).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.06                  # [Inference] revenue +5-7% (ablation, renal denervation, Hugo robot), some margin gain
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75                # dividend ~$3.6B + buybacks
+  holding_years: 5
+  exit_ev_oe: 15                    # [Inference] big diversified device maker; now ~20x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
