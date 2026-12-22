@@ -3836,3 +3836,14 @@ Format:
 - Price $46.22 (Webull close 2026-12-19). Owner earnings ~$800m before interest (GAAP EPS hidden by deal amortisation), EV/OE ~19.6x. Expected ~11%/yr with 10% growth.
 - Founder-controlled wholesale broker; 20c test not meaningful (tiny book, Up-C).
 - Main risk: softening E&S prices and debt from acquisitions. Write-up: industries/insurance/RYAN/.
+
+
+## 2026-12-22 — MUSA (Murphy USA) — Watch at $176.68 (Duet)
+
+- Decision: Watch. Buy price $176.68 (20%-a-year price with a 13x exit; intrinsic $312.21 less 30% is $218.55). Price $480.50
+  (2026-12-21); ~2.1%/yr expected.
+- Why: lowest-cost fuel/convenience chain, never a loss, shares 32M -> 18M by buybacks; but profit swings with fuel margins (2026
+  high), slow decline of gasoline demand, debt $2.2B.
+- Method: EV/owner earnings ~$580M unlevered (normal margins); EV $10.8B = 18.8x; growth 4%, 85% paid out, exit 13x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

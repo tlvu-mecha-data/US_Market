@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MUSA"
+name: "Murphy USA Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # low-cost fuel and convenience chain (~1,800 small stores, many next to Walmart; QuickChek in the Northeast);
+                           # fuel margins per gallon swing a lot; long-term decline in gasoline demand (EVs); debt ~$2.2B
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov not used); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Net income $155M (2019) -> $673M (2022 peak) -> $471M (2025); TTM $663M on high 2026 fuel prices and margins (revenue Q2-Q3 2026 ~$6.8-6.9B a quarter vs ~$4.8B). Normal net income taken at ~$500M. Shares 32.3M (2018) -> 18.1M: buybacks above 100% of profit, partly with debt."
+
+market:
+  price: 480.50            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 18.3   # 18.1M outstanding 30 Sep 2026; Q3 diluted 18.36M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 2167     # notes + term loan + finance leases
+  lease_liabilities: 0
+  cash: 196
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 14363, net_income: 214, dividends: 0, buybacks_net: 144, equity_end: 807, d_and_a: 134, capex: 204, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 14035, net_income: 155, dividends: 0, buybacks_net: 166, equity_end: 803, d_and_a: 152, capex: 205, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 11264, net_income: 386, dividends: 7, buybacks_net: 400, equity_end: 784, d_and_a: 161, capex: 231, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 17361, net_income: 397, dividends: 27, buybacks_net: 355, equity_end: 807, d_and_a: 213, capex: 275, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 23446, net_income: 673, dividends: 30, buybacks_net: 806, equity_end: 641, d_and_a: 220, capex: 305, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 21529, net_income: 557, dividends: 33, buybacks_net: 333, equity_end: 829, d_and_a: 229, capex: 336, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 20244, net_income: 503, dividends: 37, buybacks_net: 446, equity_end: 840, d_and_a: 248, capex: 458, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 19384, net_income: 471, dividends: 42, buybacks_net: 650, equity_end: 624, d_and_a: 277, capex: 440, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 580   # UNLEVERED. Normal net income ~$500M (2023-25 average $510M; TTM $663M on 2026 fuel margins), add
+                                   # after-tax interest ~$85M; maintenance capex ~ D&A (~$290M); the rest of capex builds ~40-50 new
+                                   # stores a year. Stock pay in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04                 # [Inference] ~2-3% more stores a year, in-store sales growth, falling gallons per store
+  growth_6_10: 0.03
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact-based] buybacks + dividends ~95-140% of profit 2022-25
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

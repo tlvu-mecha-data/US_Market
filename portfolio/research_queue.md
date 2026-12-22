@@ -1062,8 +1062,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-08 | ~~LTH~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.48 (price $43.48, ~3.2%/yr); premium clubs, capital heavy (capex ~$1.1B/yr), COVID losses | 2026-12-22 |
 | CDS-09 | ~~FIVE~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $111.09 (price $182.93, ~7.4%/yr); debt-free grower, passes 20c (25c), tariff risk | 2026-12-22 |
 | CDS-10 | ~~EAT~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $77.71 (price $219.67, below 0%/yr if margins normalise); Chili turnaround at peak margins | 2026-12-22 |
-| CDS-11 | MUSA | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Murphy USA Inc. | 2026-12-22 |
-| CDS-12 | ANF | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ABERCROMBIE & FITCH CO /DE/ | 2026-12-22 |
+| CDS-11 | ~~MUSA~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $176.68 (price $480.50, ~2.1%/yr); low-cost fuel chain priced on high 2026 fuel margins | 2026-12-22 |
+| CDS-12 | ANF | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: ABERCROMBIE & FITCH CO /DE/ | 2026-12-22 |
 | CDS-13 | DDS | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Dillard's | 2026-12-22 |
 | CDS-14 | GAP | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GAP INC | 2026-12-22 |
 | CDS-15 | CROX | apparel_luxury | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Crocs, Inc. | 2026-12-22 |
