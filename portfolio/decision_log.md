@@ -4101,3 +4101,6 @@ Format:
 - Price $225.25 (Webull 2026-12-22). Owner earnings ~$215M unlevered (op profit + acquired amortization, after tax) [Inference]; EV ~$5.83B = ~27x. Growth 9%/6%, exit 18x, MOS 30%: intrinsic $173, ~3%/yr expected.
 - ROE ~9%, 20-cent test at the hurdle. Main risk: growth bought with acquisitions at low returns; Navy budget timing.
 - Write-up: `industries/tech_hardware/ESE/`.
+## 2026-12-22 — TTWO — Too hard (reference $81.30)
+- Biggest risk: GTA VI timing and sales
+- Write-up: see the company folder (Duet tech lane).

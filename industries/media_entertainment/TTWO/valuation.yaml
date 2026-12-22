@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TTWO"
+name: "Take-Two Interactive Software, Inc."
+industry: "media_entertainment"
+type: operating
+status: too_hard
+too_hard_reason: "Losses for four years (Zynga write-downs); earnings now hinge on the timing and success of one game (GTA VI), which cannot be forecast. Reference price only."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 March), quarterly Q3 FY2026-Q2 FY2027, Q2 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "TTM to Q2 FY2027 (30 Sep 2026): revenue 6,410, operating income -181, net income -240. FY2026: operating cash 624, capex 163, D&A 1,282 (mostly software and deal amortization), stock issued 1,248. Q2 FY2027: cash and investments 1,674, debt 2,520, intangibles 3,839, goodwill 1,060, equity 3,674."
+
+market:
+  price: 209.97
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 187
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 629
+  long_term_debt: 1891
+  lease_liabilities: 0
+  cash: 1149
+  short_term_investments: 524
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 5350, net_income: -3744, dividends: 0, buybacks_net: -39, equity_end: 5640, d_and_a: 1160, capex: 142, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5634, net_income: -4479, dividends: 0, buybacks_net: -77, equity_end: 2125, d_and_a: 1157, capex: 169, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 6656, net_income: -298, dividends: 0, buybacks_net: -1248, equity_end: 3500, d_and_a: 1282, capex: 163, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
