@@ -5536,3 +5536,7 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
 - Main risk: energy-loan cycles. Write-up: industries/banks/BOKF/.
 ## 2026-12-22 — MD (Pediatrix Medical) — Watch at $13.32 (Duet mid/small lane)
 - Price $28.49 (close 2026-12-21); ~3%/yr. Flat revenue ~$1.9-2.0B, profit back after 2023-24 practice exits; EV ~14x owner earnings ~$172m. Fails 20c.
+
+## 2026-12-22 — CRDO — Watch, buy price $60.57
+- Biggest risk: Customer concentration; optics replacing copper
+- Write-up: see the company folder (Duet tech lane).

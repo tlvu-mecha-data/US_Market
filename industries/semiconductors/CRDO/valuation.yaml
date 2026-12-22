@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CRDO"
+name: "Credo Technology Group Holding Ltd"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year ends early May), quarterly Q3 FY2026-Q2 FY2027, Q2 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2022-26 -$0.25, -0.11, -0.18, 0.29, 2.51; TTM $3.16. TTM revenue 1,863 (Q2 FY2027 alone 540), TTM net income ~613, tax rate near zero. FY2026: operating cash 464, capex 57, new shares 743. Q2 FY2027: cash and investments 873, no debt, goodwill 987 and intangibles 364 (recent acquisition, TODO), equity 2,980, 189m shares (195m diluted). 52-week range $84-309."
+
+market:
+  price: 100.83
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 195
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 549
+  short_term_investments: 324
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 184, net_income: -17, dividends: 0, buybacks_net: -6, equity_end: 346, d_and_a: 10, capex: 22, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 193, net_income: -28, dividends: 0, buybacks_net: -180, equity_end: 526, d_and_a: 14, capex: 16, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 437, net_income: 52, dividends: 0, buybacks_net: -8, equity_end: 677, d_and_a: 22, capex: 36, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 1335, net_income: 472, dividends: 0, buybacks_net: -743, equity_end: 2003, d_and_a: 35, capex: 57, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 520
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
