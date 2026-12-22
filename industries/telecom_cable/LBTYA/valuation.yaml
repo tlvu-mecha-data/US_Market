@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LBTYA"
+name: "Liberty Global Ltd."
+industry: "telecom_cable"
+type: operating
+status: too_hard
+too_hard_reason: "Complex, leveraged holding structure: consolidated Telenet and other cable assets plus 50% joint ventures (Virgin Media O2, VodafoneZiggo) held as investments; $20.6B of consolidated debt vs a ~$4B market value; results swing with investment gains and losses (2025 net loss $7.1B, 2024 profit $1.6B); hard to estimate owner earnings for shareholders"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Q3 2026 balance sheet (USD); Nasdaq close 2026-12-21 (Class A)"
+notes: "Revenue ($m) 2021-25: 10,311 (before deconsolidating UK and Netherlands JVs), 4,018, 4,116, 4,342, 4,879. Net income 13,427 (JV gains), 1,473, -4,052, 1,588, -7,138; operating income 2025 -43. 2025: operating cash 1,211, capex 1,343, interest paid 470, buybacks 192. Sep 2026: debt 20,588, cash 2,047, investments 5,051 (incl. JV stakes), minority 807, equity 10,411; 332m shares. 52-week range $7.36-13.52."
+
+market:
+  price: 12.3
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 332.4
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1786
+  long_term_debt: 18802
+  lease_liabilities: 0
+  cash: 2047
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 807
+  non_operating_assets: 5051
+
+history:
+  - {year: 2021, revenue: 10311, net_income: 13427, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4018, net_income: 1473, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4116, net_income: -4052, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4342, net_income: 1588, dividends: 0, buybacks_net: 690, equity_end: , d_and_a: 1002, capex: 909, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4879, net_income: -7138, dividends: 0, buybacks_net: 192, equity_end: , d_and_a: 1039, capex: 1343, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.0
+  growth_6_10: 0.01
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
