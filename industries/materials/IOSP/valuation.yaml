@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] normal net income ~150 (adjusted EPS ~$6.0-6.2 in 2023-25 x 25M shares; 2024 GAAP had a $155M
+# one-off charge, 2025 $43M) + depreciation ~44 - upkeep capex ~55 (capex 62-77 in 2023-25 includes plant expansion)
+# = ~140, close to TTM EPS $5.66 x 25M. No debt, so firm and shareholder earnings are about the same.
+ticker: IOSP
+name: Innospec Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Specialty chemicals in three parts, fuel
+  additives, personal care and home care ingredients, and oilfield chemicals [Reference]. No debt and $252M cash (Sep 2026)
+  [Fact]. Oilfield sales are the swing part.
+market:
+  price: 76.51
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 25.0
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 252
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 7
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1483, net_income: 93, dividends: 29, buybacks_net: -9, equity_end: 1080, d_and_a: 43, capex: 39, sbc: 0}
+- {year: 2022, revenue: 1964, net_income: 133, dividends: 32, buybacks_net: 4, equity_end: 1180, d_and_a: 40, capex: 42, sbc: 0}
+- {year: 2023, revenue: 1949, net_income: 139, dividends: 35, buybacks_net: 0, equity_end: 1290, d_and_a: 39, capex: 77, sbc: 0}
+- {year: 2024, revenue: 1845, net_income: 36, dividends: 39, buybacks_net: -1, equity_end: 1290, d_and_a: 44, capex: 62, sbc: 0}
+- {year: 2025, revenue: 1778, net_income: 117, dividends: 42, buybacks_net: 23, equity_end: 1340, d_and_a: 44, capex: 76, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 140
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

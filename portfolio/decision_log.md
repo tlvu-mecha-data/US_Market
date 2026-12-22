@@ -8572,3 +8572,6 @@ QXO (Brad Jacobs' roll-up of building products distribution; bought Beacon Roofi
 - Price $18.76 (Webull 2026-12-22). Owner earnings ~$39M; EV ~$0.44B (~11x). Expected ~4%/yr.
 - Main risk: steady decline in demand for printed business forms.
 - Write-up: industries/media_entertainment/EBF/.
+
+## 2026-12-22 — IOSP — Watch, buy price $59.74 (Duet)
+- Price $76.51 (Dec 19 close), ~12.5%/yr, ~22% above the buy price. Owner earnings ~$140M vs EV ~$1.63B; no debt; 20c borderline (21c adjusted). Details: `industries/materials/IOSP/`.
