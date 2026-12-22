@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CVS"
+name: "CVS Health Corporation"
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # PBM reform (Caremark), Medicare Advantage rates (Aetna), shrinking drugstores, opioid and Omnicare liabilities, $60.7B debt; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Nov 4, 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 108.4B (+5.4%), GAAP EPS $1.68 (vs -$3.13 after a $5.7B Health Care Delivery goodwill write-down), adjusted $2.09 (vs $1.60), adjusted operating income 4.19B (+21%). Aetna AOI 912M (vs 314M), MBR 91.3% (92.8%); Caremark AOI 2.1B (+2.7%), revenue 54.0B (+9.5%); Pharmacy & Consumer Wellness AOI 1.64B (+10.6%), revenue 35.5B (-2.0%). 2026 guide raised: GAAP EPS at least $6.98, adjusted at least $8.20, CFO at least $15.5B, revenue at least $420B. 9M: debt repaid 4.06B (debt 60.7B), dividends 2.58B ($2.66/yr), no buybacks. Omnicare guarantee charge $193M in Q3."
+
+market:
+  price: 79.11
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1285    # 1,280m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3457
+  long_term_debt: 57223
+  lease_liabilities: 0      # store leases left out (rent inside owner earnings)
+  cash: 14887               # cash 11,738 + short-term investments 3,149
+  short_term_investments: 0
+  operating_cash_needed: 12000  # [Inference] most cash sits in Aetna's regulated insurers
+  minority_interest: 192
+  non_operating_assets: 0       # long-term investments ($34.1B) back insurance reserves, not counted
+
+# history: Webull; 2018 Aetna deal ($70B, Nov 2018). equity_end ~ BVPS x shares.
+history:
+  - {year: 2018, revenue: 194579, net_income: -597, dividends: 2038, buybacks_net: -242, equity_end: 58300, d_and_a: , capex: 2037, sbc: , interest_expense: 2803, other_adjustments: 0}
+  - {year: 2019, revenue: 256776, net_income: 6634, dividends: 2603, buybacks_net: -210, equity_end: 63800, d_and_a: , capex: 2457, sbc: , interest_expense: 2954, other_adjustments: 0}
+  - {year: 2020, revenue: 268706, net_income: 7179, dividends: 2624, buybacks_net: -264, equity_end: 69400, d_and_a: , capex: 2437, sbc: , interest_expense: 2904, other_adjustments: 0}
+  - {year: 2021, revenue: 292111, net_income: 8001, dividends: 2625, buybacks_net: -549, equity_end: 75000, d_and_a: , capex: 2520, sbc: , interest_expense: 2469, other_adjustments: 0}
+  - {year: 2022, revenue: 322467, net_income: 4311, dividends: 2907, buybacks_net: 2949, equity_end: 72000, d_and_a: , capex: 2727, sbc: , interest_expense: 2239, other_adjustments: 0}
+  - {year: 2023, revenue: 357776, net_income: 8344, dividends: 3132, buybacks_net: 1735, equity_end: 74800, d_and_a: , capex: 3031, sbc: , interest_expense: 2418, other_adjustments: 0}
+  - {year: 2024, revenue: 372809, net_income: 4614, dividends: 3373, buybacks_net: 2662, equity_end: 75600, d_and_a: , capex: 2781, sbc: , interest_expense: 2909, other_adjustments: 0}
+  - {year: 2025, revenue: 402067, net_income: 1768, dividends: 3397, buybacks_net: -394, equity_end: 75200, d_and_a: , capex: 2832, sbc: , interest_expense: 2991, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12300  # UNLEVERED [Inference]. 2026 adjusted EPS guide >= $8.20 x 1,285m = ~$10.5B; less ~$0.5B for charges that
+                                    # recur (opioid, store closures, restructuring) -> ~$10.0B after interest; + after-tax interest ~$2.3B
+                                    # ($3.0B paid). Adjusted EPS leaves out amortization of Aetna/Signify/Oak Street intangibles (not a cash cost).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05                  # [Inference] Aetna margin repair, Caremark volume vs PBM reform, fewer stores
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # dividend ~$3.4B; rest paying down debt
+  holding_years: 5
+  exit_ev_oe: 11                    # [Inference] insurer + PBM + drugstore, political risk; now ~13x
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

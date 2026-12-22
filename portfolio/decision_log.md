@@ -3408,3 +3408,12 @@ Format:
   carriers, EchoStar churn risk, $17.8B debt, negative equity; 22x EV/OE.
 - Method: EV/owner earnings ~$2.4B before interest, growth 3%, 95% paid out, exit 18x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — CVS (CVS Health) — Watch at $28.46 (Duet)
+
+- Decision: Watch. Buy price $28.46 (20%-a-year price; intrinsic $101.81 less 40% is $61.09). Price $79.11 (2026-12-21); ~6.8%/yr expected.
+- Why: Aetna recovering (Q3 MBR 91.3%), 2026 adjusted EPS guide raised to >= $8.20, debt coming down; but ROE ~7.5% average (2.3% in
+  2025), 20c fails (-48c) after Aetna/Signify/Oak Street, $85.5B goodwill, PBM reform and opioid/Omnicare overhangs.
+- Method: unlevered OE ~$12.3B; EV $160B = 13.0x; growth 5%/4%, exit 11x, MOS 40%. Webull + Q3 2026 8-K Ex. 99.1.
+- Review on: Q4 2026 results and 2027 guide (Feb 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
