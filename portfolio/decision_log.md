@@ -5547,3 +5547,10 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Price $87.72 (Webull 2026-12-22). Owner earnings ~$960M (operations only); EV ~$15.5B (~16x) after ~$10.6B cash and investments. Expected ~6%/yr.
 - Growth ~4%; GAAP margin ~24%; reported profit inflated by investment gains. Main risk: Teams bundling and AI pressure on prices.
 - Write-up: industries/software/ZM/.
+## 2026-12-22 — SHOO (Steven Madden) — Watch at $16.45 (Duet)
+
+- Decision: Watch. Buy price $16.45 (20%-a-year price; intrinsic $28.39 less 35% is $18.46). Price $30.73 (2026-12-21); ~5.3%/yr expected.
+- Why: good ROE and buybacks, ~2.7% dividend; but tariffs cut 2025 net income to $45M, Kurt Geiger bought partly with debt.
+- Method: EV/owner earnings ~$155M unlevered; EV $2.38B = 15.4x; growth 4%/3%, exit 12x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

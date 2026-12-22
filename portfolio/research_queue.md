@@ -1117,8 +1117,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-40 | ~~SHAK~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $29.75 vs $65.96 (~2%/yr) | 2026-12-22 |
 | CDS-41 | ~~PHIN~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy $22.55 vs $69.64 (~1%/yr) | 2026-12-22 |
 | CDS-42 | ~~YETI~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $19.83 vs $32.61 (~7.6%/yr) | 2026-12-22 |
-| CDS-43 | SHOO | apparel_luxury | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: STEVEN MADDEN, LTD. | 2026-12-22 |
-| CDS-44 | VC | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: VISTEON CORP | 2026-12-22 |
+| CDS-43 | ~~SHOO~~ | apparel_luxury | neutral | Duet | done | Done 2026-12-22: Watch, buy $16.45 vs $30.73 (~5.3%/yr) | 2026-12-22 |
+| CDS-44 | VC | autos | headwind | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: VISTEON CORP | 2026-12-22 |
 | CDS-45 | DAN | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: DANA Inc | 2026-12-22 |
 | CDS-46 | WEN | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Wendy's Co | 2026-12-22 |
 | CDS-47 | SAH | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: SONIC AUTOMOTIVE INC | 2026-12-22 |

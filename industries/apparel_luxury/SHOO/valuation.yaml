@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SHOO"
+name: "Steven Madden, Ltd."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # fashion shoes, handbags and accessories (Steve Madden, Dolce Vita, Betsey Johnson, Kurt Geiger) sold mostly to
+                           # department stores and online retailers [Reference]; most goods made in China and other Asian countries
+tailwind: negative         # US tariffs on imported shoes; weak department-store channel [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Bought Kurt Geiger (UK) in 2025 for ~$360M cash, funded partly with $240M of new debt (first debt in years); debt $120M at Q3 2026. Q1 2026 included a $52.8M one-off gain; 2025 had $31M of charges (Webull unusual). Minority interest $33M (joint ventures)."
+
+market:
+  price: 30.73             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 72.6   # Q3 2026 diluted 72.6M; 73.2M total shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 120
+  lease_liabilities: 0
+  cash: 71
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 33
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1787, net_income: 141, dividends: 48, buybacks_net: 96, equity_end: 829, d_and_a: 21, capex: 18, sbc: , interest_expense: 0, other_adjustments: 4}
+  - {year: 2020, revenue: 1202, net_income: -18, dividends: 12, buybacks_net: 45, equity_end: 777, d_and_a: 17, capex: 7, sbc: , interest_expense: 0, other_adjustments: 88}
+  - {year: 2021, revenue: 1866, net_income: 191, dividends: 49, buybacks_net: 113, equity_end: 812, d_and_a: 15, capex: 7, sbc: , interest_expense: 0, other_adjustments: 4}
+  - {year: 2022, revenue: 2122, net_income: 216, dividends: 66, buybacks_net: 148, equity_end: 832, d_and_a: 21, capex: 18, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1982, net_income: 172, dividends: 63, buybacks_net: 141, equity_end: 830, d_and_a: 16, capex: 19, sbc: , interest_expense: 0, other_adjustments: 7}
+  - {year: 2024, revenue: 2283, net_income: 169, dividends: 61, buybacks_net: 97, equity_end: 848, d_and_a: 20, capex: 26, sbc: , interest_expense: 0, other_adjustments: 24}
+  - {year: 2025, revenue: 2534, net_income: 45, dividends: 61, buybacks_net: 13, equity_end: 866, d_and_a: 33, capex: 43, sbc: , interest_expense: 3, other_adjustments: 31}
+
+assumptions:
+  normalized_owner_earnings: 155   # UNLEVERED [Inference]. Normal net income ~$155M (TTM $175M incl. $53M gain, ~$149M without; 2022-24 average
+                                   # $186M before tariffs) + D&A ~$35M - capex ~$45M + after-tax interest ~$8M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # [Inference] Kurt Geiger and international growth vs tariffs
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # dividend $0.84/yr (~2.7%) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
