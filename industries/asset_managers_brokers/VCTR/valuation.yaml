@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VCTR
+name: Victory Capital Holdings, Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $5.46 (20x). Shares = 62.5m diluted common + 20.0m convertible preferred issued to Amundi for Amundi US (2025), which share in profit. Owner earnings [Inference] ~$540m before interest:
+  between ~$480m (Q3 2026 net income $91m x 4 + ~$60m after-tax amortisation of bought client contracts and deal costs + ~$43m after-tax interest) and ~$590m on company-style adjusted earnings [Reference].'
+market:
+  price: 109.6
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 82.5
+history:
+- year: 2018
+  revenue: null
+  net_income: 0.9
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.74
+- year: 2019
+  revenue: null
+  net_income: 1.26
+  dividends: 0.05
+  buybacks_net: null
+  equity_end: 7.95
+- year: 2020
+  revenue: null
+  net_income: 2.88
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 10.48
+- year: 2021
+  revenue: null
+  net_income: 3.75
+  dividends: 0.85
+  buybacks_net: null
+  equity_end: 13.54
+- year: 2022
+  revenue: null
+  net_income: 3.81
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 15.82
+- year: 2023
+  revenue: null
+  net_income: 3.12
+  dividends: 1.29
+  buybacks_net: null
+  equity_end: 16.39
+- year: 2024
+  revenue: null
+  net_income: 4.38
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 17.62
+- year: 2025
+  revenue: null
+  net_income: 4.07
+  dividends: 1.86
+  buybacks_net: null
+  equity_end: 37.8
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 966
+  lease_liabilities: 0
+  cash: 208
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 540
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
