@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RPRX"
+name: "Royalty Pharma plc"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # royalties run off as patents expire, so cash must be reinvested every year; returns depend on deal prices;
+                           # biggest royalties (Vertex cystic fibrosis, Trelegy, Tremfya, Evrysdi) carry patent and competition risk
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price. TODO: check portfolio receipts and royalty list against the 10-K/10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). Not in S&P 500/400 (UK plc). Up-C-like: legacy holders' units are minority interest; Webull total shares 574m count them, so minority interest is set to 0 and earnings before minority interest are used. 'Capex' in the cash flow is royalty purchases (growth investment), not upkeep. Revenue is income from royalty assets after the asset runs down (effective interest), so GAAP profit already charges the decay."
+
+market:
+  price: 66.81             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 574    # Class A + legacy units (Webull total shares 573.6m)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 997
+  long_term_debt: 7591
+  lease_liabilities: 0
+  cash: 545
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0     # units counted in shares
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2289, net_income: 1241, dividends: 285, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 130, other_adjustments: 0}
+  - {year: 2022, revenue: 2237, net_income: 230, dividends: 333, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 170, other_adjustments: 0}
+  - {year: 2023, revenue: 2355, net_income: 1700, dividends: 358, buybacks_net: 305, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 169, other_adjustments: 0}
+  - {year: 2024, revenue: 2264, net_income: 1331, dividends: 376, buybacks_net: 230, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 160, other_adjustments: 0}
+  - {year: 2025, revenue: 2378, net_income: 1324, dividends: 378, buybacks_net: 1227, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 276, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1700  # UNLEVERED. Earnings before minority interest averaged ~$1.4B 2023-2025 (no tax: UK plc) + interest
+                                   # ~$0.3B. Cash receipts are higher (~$3.0B CFO TTM) but part of that is the asset running off.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.06                 # [Inference] company aims for high-single-digit growth in receipts by buying ~$2-3B of royalties a year
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.11          # [Inference] royalty deals priced for ~high-single to low-double-digit returns
+  holding_years: 5
+  exit_ev_oe: 16                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -3059,3 +3059,11 @@ Format:
 - Method: EV/owner earnings ~$900M unlevered (floor plan as working capital); EV $16.4B = 18x; growth 5%, 65% paid out, exit 13x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — RPRX (Royalty Pharma) — Watch at $16.01 (Duet)
+
+- Decision: Watch. Buy price $16.01 (20%-a-year price; intrinsic ~$35). Generous case $23.11. Price $66.81; ~−2.6%/yr.
+- Why: biggest drug-royalty buyer, no tax, small staff; but royalties run off and new money earns ~10-12%, so the 20c test
+  fails by design. EV/OE ~27x on GAAP earnings before minority interest.
+- Method: unlevered OE ~$1.7B; growth 6%/5%; exit 16x. Webull.
+- Review on: FY2026 results (Feb 2027).

@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | 9% (2025, first profitable year); TTM ~21% ($916m on $4.36B) |
 | $ earned per $1 retained | **n/a**: losses every year to 2024; accumulated deficit −$8.3B (2025), −$7.5B (Q3 2026) |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/SqhYuMZWuCXLT4zkEcedsr
+
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive in Duet (2026-12-22), lean pass. Numbers: Webull annual 2022-2025 and quarters to Q3 2026, all per ADS here.
 > Not in the S&P 500 or 400. TODO: check against the Q3 2026 10-Q.

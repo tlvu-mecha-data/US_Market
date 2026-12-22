@@ -957,8 +957,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-02 | ~~PODD~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $95.60 (price $142.37, ~11%/yr) | 2026-12-22 |
 | HCS-03 | ~~MDLN~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $12.96 (price $41.15, ~0%/yr) | 2026-12-22 |
 | HCS-04 | ~~ONC~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $262.27 per ADS (price $447.76, ~6.5%/yr) | 2026-12-22 |
-| HCS-05 | RPRX | pharma_biotech | neutral | Duet | in progress | Health care and staples mid/small lane, no deep dive yet: Royalty Pharma Plc; not in S&P 500 or 400, no lane had it | 2026-12-22 |
-| HCS-06 | ICLR | life_science_tools | neutral | Duet | open | Health care and staples mid/small lane, no deep dive yet: Icon Plc; foreign filer, not in S&P 500 or 400, no lane had it | 2026-12-22 |
+| HCS-05 | ~~RPRX~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $16.01 (generous $23.11; price $66.81) | 2026-12-22 |
+| HCS-06 | ICLR | life_science_tools | neutral | Duet | in progress | Health care and staples mid/small lane, no deep dive yet: Icon Plc; foreign filer, not in S&P 500 or 400, no lane had it | 2026-12-22 |
 | HCS-07 | THC | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Tenet Healthcare Corp, hospitals and care facilities, public float $12.2B | 2026-12-22 |
 | HCS-08 | BJ | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Bj'S Wholesale Club Holdings, Inc., warehouse clubs and general merchandise, public float $14.5B | 2026-12-22 |
 | HCS-09 | USFD | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Us Foods Holding Corp., industrial and other distribution, public float $19.7B | 2026-12-22 |
