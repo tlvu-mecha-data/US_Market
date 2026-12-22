@@ -9435,3 +9435,6 @@ RES (RPC Inc., US oilfield services). Buy $2.38 vs $5.27 (Dec 21 close), expecte
 - Write-up: industries/real_estate/PINE/.
 ## 2026-12-22 — VITL — Watch, buy price $3.59 (Duet, loss-making staples pass)
 VITL (Vital Farms). Buy $3.59 vs $9.52, expected ~2%/yr. Owner earnings ~$24M over the egg cycle, EV ~$450M (19.5x). Passes the retained earnings test 2021-25 (63c) but lost money in 2026 after egg prices fell >35% and oversupply (Q2 gross margin 6.6%). Source: Webull; Q2 2026 8-K ex. 99.1. Details: industries/food_household/VITL/.
+
+## 2026-12-22 — OTLY — Too hard (Duet, loss-making staples pass)
+OTLY (Oatly Group AB). Too hard: Losses every year; negative equity; $365M of its $551M debt due within a year. Not valued. Source: Webull. Details: industries/food_household/OTLY/.
