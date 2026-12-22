@@ -56,3 +56,6 @@ Texas concentration; owned land; margins falling 3-4 points a year; prices cut 1
 ## 10. Peers
 MHO $101 (~17%), GRBK $36.48 (~14%), MTH $38 (~13%), TOL $94 (~12%), PHM $84 (~12%), NVR $3,455 (~11%), DHI $86 (~10%),
 KBH $16.56 (~10%), LEN $34 (~8%).
+
+## Filing check (2026-12-22)
+- Starting figure: a net margin to Green Brick on revenue; cash is only $100M, so interest earned is negligible; minority interests and preferred stock ($123M) are counted as claims; shares 42.43M match the Q3 2026 8-K used in the write-up. **Buy price holds at $36.48.**

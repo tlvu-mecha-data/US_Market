@@ -1,12 +1,12 @@
 # Forestar Group Inc. (FOR) — research
 
-Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $14.77** (price $19.08, Webull close 2026-12-21)
+Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $13.74** (price $19.08, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/RbWj2ZCvUMegvWi5175aXY
 
 ## 1. The answer
 Half of book value (0.51x) and 6.9x earnings with almost no net debt, but it is controlled by D.R. Horton, which buys about
 86% of its lots, so outside shareholders depend on the prices DHI pays. Returns on equity are low (8% in FY2026) and the
-20-cent test fails. About 14%/yr on normal earnings at $19.08; buy price $14.77 (MOS 40%, high risk).
+20-cent test fails. About 14%/yr on normal earnings at $19.08; buy price $13.74 (MOS 40%, high risk).
 
 ## 2. Business
 - [Fact] Buys raw land and develops finished residential lots, sold mainly to D.R. Horton and other builders; FY2026 sold
@@ -50,7 +50,7 @@ Source: Webull (SEC data site blocked); equity approximated as BVPS x shares. TO
 - Normal owner earnings $150M [Inference]: ~10% net margin on ~$1.5B revenue; net income used as owner earnings (land is
   working capital).
 - Growth 3%, terminal 2.5%, discount 10%, exit 8x, MOS 40%.
-- Intrinsic $36.80; after MOS $22.08; 20%-a-year price $14.77 → **buy $14.77**. Expected ~14%/yr at $19.08.
+- Intrinsic $36.80; after MOS $22.08; 20%-a-year price $13.74 → **buy $13.74**. Expected ~14%/yr at $19.08.
 - Sensitivity: OE $120M → buy ~$10.89, ~8%/yr.
 
 ## 9. Risks
@@ -58,3 +58,7 @@ DHI control and pricing; land write-downs in a deep downturn; low ROE even in go
 
 ## 10. Peers
 Lot developer, not a builder; cheapest on book in the group. DHI (its parent) buy $86.
+
+## Filing check (2026-12-22)
+- [Fact] FY2026 (Webull, matching the Q4 FY2026 8-K used in the write-up): revenue $1,635.1M, operating income $181.4M, non-operating (mostly interest) income $10.7M, net income $142.6M, diluted shares 51.2M.
+- Starting figure: a 10% net margin, which includes the interest earned on the $657M cash that is also counted in EV. Corrected: owner earnings $150M -> $142M. **Buy price changed from $14.77 to $13.74** (intrinsic $34.59; ~13%/yr at $19.08).
