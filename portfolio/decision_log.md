@@ -7726,3 +7726,6 @@ Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.
 ## 2026-12-22 — STWD (Starwood Property Trust, Inc.) — Too hard (Duet)
 - Price $11.08 (Webull close 2026-12-19), TTM EPS -$0.67, book $16.03 (P/B 0.69x).
 - A large, levered commercial real estate lender whose loan losses in office and multifamily are still being worked through; we cannot judge credit quality loan by loan. Write-up: industries/real_estate/STWD/.
+## 2026-12-22 — ACLS — Watch $59.33 vs $105.15; ~19x mid-cycle owner earnings; ~5%/yr; 20c ~9-18c (fails in slump)
+- Biggest risk: chip-equipment cycle; silicon carbide and China demand
+- Write-up: see the company folder (Duet mid/small cap lane).
