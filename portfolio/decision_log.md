@@ -9938,3 +9938,5 @@ Checked against the FY2025 10-K and the company's Dec 31, 2025 balance sheet: mi
 - Price $6.80 (Webull 2026-12-22). News network at ~60x owner earnings. Expected ~-22%/yr.
 - Main risk: cable carriage losses and new lawsuits.
 - Write-up: industries/media_entertainment/NMAX/.
+## 2026-12-22 — CHA — Watch, buy price $10.63 (Duet, foreign restaurant)
+CHA (Chagee, Chinese tea chain). Buy $10.63 vs $14.17, expected ~11%/yr. Owner earnings ~$215M, EV ~$1.85B after ~$0.8B net cash (9.5x); special dividend ~$1.95 paid Dec 2026, 50%+ payout policy 2027-29; China same-store GMV +2.1%; new CEO Nov 30 2026. Source: Webull; Q3 2026 release. Details: industries/restaurants_leisure/CHA/.

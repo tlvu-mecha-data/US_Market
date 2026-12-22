@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (CNY figures converted at 6.75 CNY per USD, the rate implied by Webull's USD EPS). Price: USD per share. Shares: millions, diluted.
+
+ticker: "CHA"
+name: "Chagee Holdings Limited"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # China consumer and price war in tea drinks, Cayman holding company over Chinese operations, new CEO Nov 2026
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 (CNY), quarters Q4 2025-Q3 2026, balance sheets, cash flow, price; Q3 2026 results release (GlobeNewswire via Morningstar, Nov 30 2026). 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, foreign restaurant). Premium fresh-milk tea chain (CHAGEE / Bawang Chaji), mostly franchised, 7,702 teahouses at Sep 2026 (7,264 in Greater China, 438 overseas) [Fact, Q3 2026 release]. Revenue CNY 0.49B (2022), 4.64B, 12.41B, 12.91B (2025); operating profit CNY -116M, 1,074M, 2,887M, 1,347M (2025, including IPO stock pay) [Fact, Webull]. 2026 quarters: operating profit CNY 547M, 525M, 606M [Fact, Webull]. Q3 2026: revenue +25.1%, GMV +12.0%, same-store GMV Greater China +2.1%, overseas -2.7%; stock pay CNY 38.7M; US$80M of ADSs bought back; special dividend ~US$1.95 a share paid ~Dec 4 2026; policy to pay at least 50% of prior-year net income for 2027-29; COO Dengfeng Yin became CEO Nov 30 2026, founder Junjie Zhang stays Chairman [Fact, Q3 2026 release]. Sep 2026: cash, deposits and investments ~CNY 8.9B; short-term borrowings CNY 742M."
+
+market:
+  price: 14.165            # Webull 2026-12-22 intraday (1 ADS = 1 share)
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 190.8  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), less the special dividend paid Dec 2026"
+  short_term_debt: 110     # CNY 742M short-term borrowings
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 949                # CNY 8,919M cash, deposits and investments = $1,321M, less ~$372M special dividend
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Inference] franchisee deposits and payables held as cash
+  minority_interest: 32
+  non_operating_assets: 0
+
+history:
+  # 2022 D&A and capex: TODO: need 20-F (not in Webull pull)
+  - {year: 2022, revenue: 72.8, net_income: -13.4, dividends: 0, buybacks_net: 0, equity_end: 6.7, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 687.4, net_income: 118.7, dividends: 0, buybacks_net: -49.1, equity_end: 189.7, d_and_a: 1.5, capex: 4.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1837.9, net_income: 372.8, dividends: 0, buybacks_net: 31.1, equity_end: 531.5, d_and_a: 9.0, capex: 35.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1912.2, net_income: 173.5, dividends: 182.7, buybacks_net: -471.4, equity_end: 1087.7, d_and_a: 21.7, capex: 67.0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 215   # UNLEVERED [Inference]. Operating profit ~CNY 2.0B a year (2026 quarters CNY 525-606M; Q4 is weaker;
+                                   # 2024 peak CNY 2.9B before the 2025 delivery price war) x 0.77 after tax = CNY 1.54B, less ~CNY 0.1B
+                                   # of capex above depreciation for upkeep = ~CNY 1.45B = ~USD 215M. Stock pay already inside operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
