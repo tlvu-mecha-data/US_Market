@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 64 (one-offs ~1) x (1-0.25) = ~48 + deal amortisation ~95 (est., D&A ~138
+# less depreciation ~40) - stock pay ~30 (est.) = ~115. Capex (~36-49) about equals depreciation.
+ticker: MIR
+name: Mirion Technologies, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021 (June year) and FY2022-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Radiation detection and measurement for nuclear plants, hospitals
+  (radiation therapy and imaging), labs and defence [Reference]. Listed through a SPAC in 2021; losses until 2025; raised ~$425M of
+  new shares and ~$510M of debt in 2025 for a deal. Debt 1,202 vs cash 416 at Q3 2026.
+market:
+  price: 20.43
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 275
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1202
+  lease_liabilities: 0
+  cash: 416
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 50
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 718, net_income: -277, dividends: 0, buybacks_net: 0, equity_end: 1450, d_and_a: 175, capex: 34, sbc: 0}
+- {year: 2023, revenue: 801, net_income: -97, dividends: 0, buybacks_net: -150, equity_end: 1500, d_and_a: 163, capex: 37, sbc: 0}
+- {year: 2024, revenue: 861, net_income: -36, dividends: 0, buybacks_net: 0, equity_end: 1480, d_and_a: 150, capex: 49, sbc: 0}
+- {year: 2025, revenue: 925, net_income: 29, dividends: 0, buybacks_net: -425, equity_end: 1950, d_and_a: 138, capex: 36, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 115
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.1
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

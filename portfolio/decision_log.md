@@ -5695,3 +5695,10 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 - Main risk: nursing-home operators and Medicaid. Write-up: industries/real_estate/SBRA/.
 ## 2026-12-22 — AMPH (Amphastar) — Watch at $14.46 (Duet mid/small lane)
 - Price $29.46 (close 2026-12-21); ~7.5%/yr. Injectables and Baqsimi; operating income $140m after $205m in 2024; EV ~12x owner earnings ~$142m; debt $613m.
+## 2026-12-22 — MIR (Mirion Technologies) — Watch at $3.49 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $3.49 (intrinsic $5.82 less 40%). Price $20.43 (2026-12-19); ~-6.5%/yr expected.
+- Why: radiation detection for nuclear, medical, defence; SPAC-listed 2021 roll-up, losses until 2025, ~6% operating margin,
+  $1.2B debt; price ~56x owner earnings on nuclear hopes.
+- Method: EV/owner earnings ~$115M (incl. ~$95M deal amortisation added back); EV ~$6.4B; growth 10%, exit 22x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
