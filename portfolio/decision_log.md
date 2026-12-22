@@ -4587,3 +4587,8 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 ## 2026-12-22 — IPAR (Inter Parfums) — Watch, buy price $64.82 (Duet)
 - Price $124.63 (close 2026-12-21). Unlevered owner earnings ~$205m [Inference], EV/OE ~20x. Intrinsic ~$126.48. Expected ~5%/yr.
 - Passes 20-cent test (~33c). Main risk: losing big perfume licenses; profit flat since 2024.
+
+## 2026-12-22 — RHP (Ryman Hospitality Properties) — Watch, buy price $38.66 (Duet)
+- Price $127.32 (Webull close 2026-12-19), 3.9% yield. Owner earnings ~$760m before interest (range $690-820m), EV/OE ~17.9x. Expected ~5%/yr.
+- Unique Gaylord convention resorts + Opry; losses 2020-21. High risk (debt $4.7bn, cyclical), 35% margin.
+- Write-up: industries/real_estate/RHP/.
