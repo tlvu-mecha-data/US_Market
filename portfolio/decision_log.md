@@ -7501,3 +7501,8 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — WFRD — Too hard (unpredictable): 2019 bankruptcy, losses 2020-21, sales falling in 2025; ~14x earnings
 - No deep dive (Duet mid/small cap lane).
+
+## 2026-12-22 — AGO (Assured Guaranty) — Watch, buy price $52.27 (Duet)
+- Price $64.99 (Webull close 2026-12-19), TTM EPS $7.06 (9.2x), book $122.92/share (0.53x). Expected ~14.7%/yr.
+- Modest ROE (~8%) but buybacks far below book grew book per share ~10%/yr since 2016; book-value test passes.
+- Main risk: a large municipal or infrastructure default. Write-up: industries/insurance/AGO/.
