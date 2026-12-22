@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ADMA"
+name: "ADMA Biologics, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # plasma-derived immune globulin (Asceniv, Bivigam) from its own plasma centers; few products;
+                           # profitable only since 2024; inventory and receivables soak up cash
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2024 net income $198m includes a $72m tax benefit. 2025 operating cash flow only $50m because working capital grew $140m (inventory, receivables). Losses every year 2020-2023."
+
+market:
+  price: 12.91             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 225.8  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4
+  long_term_debt: 192
+  lease_liabilities: 0
+  cash: 125
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 42, net_income: -76, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 81, net_income: -72, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 154, net_income: -66, dividends: 0, buybacks_net: -65, equity_end: , d_and_a: 7, capex: 14, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2023, revenue: 258, net_income: -28, dividends: 0, buybacks_net: -1, equity_end: , d_and_a: 8, capex: 5, sbc: , interest_expense: 18, other_adjustments: 0}
+  - {year: 2024, revenue: 426, net_income: 198, dividends: 0, buybacks_net: -7, equity_end: , d_and_a: 8, capex: 9, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 510, net_income: 147, dividends: 0, buybacks_net: 29, equity_end: , d_and_a: 8, capex: 23, sbc: , interest_expense: 9, other_adjustments: 0}
+  # buybacks_net negative = shares issued; interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 150   # UNLEVERED [Inference]. TTM op. income $241m less $8m one-off gain = ~$233m x (1 - 24%) = ~$177m
+                                   # + D&A ~$9m - capex ~$25m - working capital for growth ~$10-40m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.12                 # [Inference] immune globulin demand, more plasma supply and yield gains
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.11
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 15                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

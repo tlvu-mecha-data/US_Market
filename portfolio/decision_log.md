@@ -4089,3 +4089,7 @@ Format:
 - Method: unlevered OE ~$3.8B; EV $73.5B = 19.3x; growth 5%/4%, exit 14x, MOS 30%. Webull + Q4 FY2026 release.
 - Review on: Q1 FY2027 results (early Feb 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+
+## 2026-12-22 — ADMA (ADMA Biologics) — Watch, buy price $7.15 (Duet)
+- Price $12.91 (close 2026-12-21). Unlevered owner earnings ~$150m [Inference], EV/OE ~20x. Intrinsic ~$13.10. Expected ~7%/yr. High risk, 35% MOS.
+- No 20-cent test (losses to 2023). Main risk: two products from plasma, profit only since 2024, cash lagging profit.
