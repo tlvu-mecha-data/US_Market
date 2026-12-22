@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "APPF"
+name: "AppFolio, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # property-management software for US small and mid landlords; payments revenue tied to rent volume
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Founder-era dual class (Class B). FY2024 net income lifted by a $54M tax benefit; FY2020-21 by gains from selling a business."
+
+market:
+  price: 209.90            # Webull intraday 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 35.6   # 35.46m outstanding Q3 2026; diluted average 35.58m
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 307.3
+  short_term_investments: 87.7   # long-term investments (bonds) held beside cash
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 620.4, net_income: 2.7, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 29.0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 950.8, net_income: 140.9, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 22.7, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 170 # UNLEVERED. Operating profit (after stock pay) TTM $205M, Q3 2026 x 4 = $230M; ~$215M
+                                 # x (1 - 21% tax) = ~$170M. Capex + capitalized software ~ D&A (~$20M). Interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15               # [Inference] revenue +20% FY2025, ~+18% y/y in Q3 2026; margins still rising
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # buybacks ($124M in Q1 2026)
+  holding_years: 5
+  exit_ev_oe: 22                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

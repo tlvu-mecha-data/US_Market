@@ -4056,3 +4056,7 @@ Format:
 ## 2026-12-22 — OKE (ONEOK) — Watch at $15.91 (Duet)
 - Price $91.18 (Webull close 2026-12-21). FY2026 guide: EPS $6.30, adjusted EBITDA $8.55B, capex ~$3.5B; $9B minority stake sold, ~$5.5B debt retired (Q3 8-K). Debt $28.5B; shares 415M → 630M via deals; dividends ≈ all profit.
 - Owner earnings ~$5.1B unlevered; EV ~$95B = 18.7x; growth 4%/3%, exit 13x, MOS 30%: intrinsic $55.84, 20%-a-year price $15.91 (thin equity slice), ~2.5%/yr. Research: `industries/energy/OKE/`.
+## 2026-12-22 — APPF (AppFolio) — Watch, buy price $101.72 (Duet)
+- Price $209.90 (Webull 2026-12-22). Owner earnings ~$170M unlevered [Inference]; EV ~$7.1B = ~42x. Growth 15%/8%, exit 22x, MOS 30%: intrinsic $145, ~3%/yr expected.
+- Main risk: short profit record (profitable only since 2023); payments revenue tied to rent volumes.
+- Write-up: `industries/software/APPF/`.
