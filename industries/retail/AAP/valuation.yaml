@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AAP"
+name: "Advance Auto Parts, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # turnaround after years of falling margins; well behind AutoZone and O'Reilly
+tailwind: positive         # older cars on US roads need more repairs [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters to Q3 2026 (10 Oct 2026), balance sheet Q3 2026, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Auto parts stores (Advance, Carquest) for both DIY buyers and repair shops [Reference]. Sold Worldpac in 2024 (~$1.5B investing inflow; gain in discontinued items) and closed a large number of stores in 2025 (one-off charges $309M 2024, $258M 2025) [Reference]. Borrowed ~$1.65B in 2025 (Webull) and holds ~$3.1B cash against $3.4B debt. Operating margin fell from ~7.5% (2021) to ~4% before one-offs (TTM). Dividend cut from $6.00 (2022) to $1.00. Leases (~$1.9B other liabilities) treated as rent. Equity history not pulled (blank)."
+
+market:
+  price: 35.65             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 60.9   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (10 Oct 2026)"
+  short_term_debt: 349
+  long_term_debt: 3039
+  lease_liabilities: 0
+  cash: 3085
+  short_term_investments: 0
+  operating_cash_needed: 300  # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 9709, net_income: 487, dividends: 17, buybacks_net: 495, equity_end: , d_and_a: 238, capex: 472, sbc: , interest_expense: 42, other_adjustments: 77}
+  - {year: 2020, revenue: 10106, net_income: 493, dividends: 56, buybacks_net: 466, equity_end: , d_and_a: 250, capex: 268, sbc: , interest_expense: 54, other_adjustments: 98}
+  - {year: 2021, revenue: 10998, net_income: 597, dividends: 161, buybacks_net: 906, equity_end: , d_and_a: 260, capex: 290, sbc: , interest_expense: 39, other_adjustments: 0}
+  - {year: 2022, revenue: 9149, net_income: 464, dividends: 336, buybacks_net: 618, equity_end: , d_and_a: 284, capex: 426, sbc: , interest_expense: 55, other_adjustments: 7}
+  - {year: 2023, revenue: 9209, net_income: 30, dividends: 209, buybacks_net: 15, equity_end: , d_and_a: 306, capex: 242, sbc: , interest_expense: 95, other_adjustments: 16}
+  - {year: 2024, revenue: 9094, net_income: -336, dividends: 60, buybacks_net: 7, equity_end: , d_and_a: 292, capex: 181, sbc: , interest_expense: 87, other_adjustments: 309}
+  - {year: 2025, revenue: 8601, net_income: 44, dividends: 60, buybacks_net: 0, equity_end: , d_and_a: 272, capex: 252, sbc: , interest_expense: 139, other_adjustments: 258}
+
+assumptions:
+  normalized_owner_earnings: 240   # UNLEVERED [Inference]. Operating profit before one-offs ~$350M (TTM $262M + ~$87M one-offs; ~4% margin)
+                                   # x 0.76 after tax = ~266, + D&A ~$272M - capex ~$300M (store upkeep and new stores). Stock pay included.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] margin recovery plan
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

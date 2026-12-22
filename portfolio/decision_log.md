@@ -7992,3 +7992,10 @@ Watch, buy price $6.48 vs $20.98 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 - Write-up: see the company folder (Duet mid/small cap lane).
 ## 2026-12-22 — GFI — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Too hard (unpredictable cash flow). Gold Fields (South Africa, Australia, Ghana, Peru, Chile): net income ~$0.7-0.8B a year 2020-23, $1.2B in 2024, $3.6B in 2025 as gold rose; ~895M shares, ADR ~$36.26 (Dec 21). Profit is set by the gold price, as for the other gold miners already in too_hard.md. Webull FY2020-25.
+
+
+## 2026-12-22 — AAP: Watch at $21.06
+
+- Decision: **Watch**, buy price $21.06 (20%/yr price; intrinsic $42.51, 40% MOS $25.51). Price $35.65 (Dec 21 close), ~10%/yr expected if margins recover.
+- Why: auto parts is a good industry, but Advance's margin fell from ~7.5% to ~4%; Worldpac sold, stores closed; debt $3.39B vs cash $3.09B.
+- Plain-English doc: pending (Claude Docs daily limit).
