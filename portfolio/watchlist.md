@@ -411,6 +411,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LAD](../industries/retail/LAD/research.md) | retail | neutral | $292.71 | 2026-12-21 | $399.29 | **$136.58** | 114.3% above | 10.7% | 22.2% | 7.0% | EV/OE 11.9x | 2026-12-22 |
 |  | [MUFG](../industries/banks/MUFG/research.md) | banks | neutral | $18.77 | 2026-12-22 | $13.43 | **$8.75** | 114.4% above | 1.5% | 8.7% | 29.0% | P/B 1.45x | 2026-12-22 |
 |  | [FERG](../industries/business_services/FERG/research.md) | business_services | neutral | $239.01 | 2026-12-17 | $174.84 | **$111.45** | 114.5% above | 4.4% | 36.8% | — | EV/OE 24.3x | 2026-12-21 |
+|  | [STM](../industries/semiconductors/STM/research.md) | semiconductors | tailwind | $47.11 | 2026-12-21 | $33.78 | **$21.95** | 114.6% above | 0.5% | 21.6% | -19.6% | EV/OE 25.6x | 2026-12-22 |
 |  | [HSY](../industries/food_household/HSY/research.md) | food_household | headwind | $167.93 | 2026-12-21 | $137.38 | **$78.24** | 114.6% above | 4.5% | 51.0% | -14.5% | EV/OE 18.9x | 2026-12-22 |
 |  | [PM](../industries/food_household/PM/research.md) | food_household | headwind | $178.92 | 2026-12-17 | $128.67 | **$83.36** | 114.6% above | 4.6% | — | — | EV/OE 23.6x | 2026-12-18 |
 |  | [VC](../industries/autos/VC/research.md) | autos | neutral | $84.79 | 2026-12-21 | $75.80 | **$39.49** | 114.7% above | 1.7% | 32.5% | — | EV/OE 14.8x | 2026-12-22 |

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "STM"
+name: "STMicroelectronics N.V."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 (USD) and Q3 2026 balance sheet; NYSE close 2026-12-21"
+notes: "Net income ($m) 2021-25: 2,006, 3,966, 4,222, 1,565, 180; net margin 1-25%; ROE 36% (2022) to 1% (2025). Capex $4.2B in 2023 down to $2.2B in 2025. TTM EPS $0.56. Sep 2026: cash and short investments $5.3B, debt $3.2B, minority $0.4B; 896m shares. 52-week range $25.69-81.00."
+
+market:
+  price: 47.11
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 896
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 309
+  long_term_debt: 2897
+  lease_liabilities: 0
+  cash: 2612
+  short_term_investments: 2700
+  operating_cash_needed: 600
+  minority_interest: 407
+  non_operating_assets: 111
+
+history:
+  - {year: 2021, revenue: 12802, net_income: 2006, dividends: 205, buybacks_net: 485, equity_end: 9215, d_and_a: 1045, capex: 1927, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 16155, net_income: 3966, dividends: 212, buybacks_net: 346, equity_end: 12735, d_and_a: 1216, capex: 3615, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 17332, net_income: 4222, dividends: 223, buybacks_net: 346, equity_end: 16750, d_and_a: 1561, capex: 4216, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 13342, net_income: 1565, dividends: 288, buybacks_net: 359, equity_end: 17525, d_and_a: 1760, capex: 3181, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 12766, net_income: 180, dividends: 321, buybacks_net: 367, equity_end: 17953, d_and_a: 1854, capex: 2204, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

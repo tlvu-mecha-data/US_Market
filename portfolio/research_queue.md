@@ -619,8 +619,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T79 | ~~ASX~~ | semiconductors | see industry | Duet | done | Biggest chip packager; AI capex boom; cyclical, debt rising | 2026-12-22 |
 | T80 | ~~INFY~~ | it_services | see industry | Duet | done | Indian IT services; no debt, pays out most profit; AI risk to billable hours | 2026-12-22 |
 | T81 | ~~NOK~~ | tech_hardware | see industry | Duet | done | Telecom gear + patents; net cash; profit flat-to-down since 2021 | 2026-12-22 |
-| T82 | STM | semiconductors | see industry | Duet | in progress | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; STMicroelectronics N.V. (tech lane claims it) | 2026-12-22 |
-| T83 | ERIC | tech_hardware | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Ericsson (ADR) (tech lane claims it) | 2026-12-22 |
+| T82 | ~~STM~~ | semiconductors | see industry | Duet | done | Auto/industrial chips; profit 4.2B to 0.18B; net cash | 2026-12-22 |
+| T83 | ERIC | tech_hardware | see industry | Duet | in progress | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Ericsson (ADR) (tech lane claims it) | 2026-12-22 |
 | T84 | UMC | semiconductors | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; United Microelectronics (ADR) (tech lane claims it) | 2026-12-22 |
 | T85 | NBIS | software | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Nebius Group N.V. (tech lane claims it) | 2026-12-22 |
 | T86 | BIDU | internet_platforms | see industry | Duet | open | large US-listed (foreign or ADR), not in S&P 500; no deep dive yet; Baidu, Inc. (ADR) (tech lane claims it) | 2026-12-22 |

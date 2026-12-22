@@ -6275,3 +6275,6 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 - Price $43.30 (Webull close 2026-12-19), TTM EPS $5.96 (7.3x), common book ~$53.50/share (0.81x), 4.2% yield. Expected ~16.7%/yr.
 - ROA ~2%, ROE ~12-14%; 20c test passes (~23c). One of the closest names in this lane.
 - Main risk: concentration in large construction loans (offices, condos, apartments) in a property downturn. Write-up: industries/banks/OZK/.
+## 2026-12-22 — STM — Watch $21.95 vs $47.11; fails 20c peak to trough; ~26x mid-cycle owner earnings
+- Biggest risk: cycle, China competition, fab spending
+- Write-up: see the company folder (Duet tech lane).
