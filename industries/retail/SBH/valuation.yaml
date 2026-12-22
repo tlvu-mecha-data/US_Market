@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SBH"
+name: "Sally Beauty Holdings, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Sally Beauty stores (hair colour and care for consumers) and Beauty Systems Group/CosmoProf (supplies for salons and
+                           # stylists); ~4,400 stores in the US, Canada, UK, Mexico and Chile [Reference]
+tailwind: neutral          # steady repeat buying of hair colour and salon supplies vs. online and mass-market competition [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end 30 September); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal year ends 30 Sep (FY2026 = year to Sep 2026, already reported). Debt cut from $1.80B (FY2020) to $788M; cash $158M. No dividend; buybacks (shares 112M -> 91.6M). Operating leases treated as rent. Revenue flat ~$3.7-3.9B since FY2021."
+
+market:
+  price: 16.64             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 93.0   # Q4 FY2026 diluted 97.1M before recent buybacks; 91.6M total shares Dec 2026
+
+balance_sheet:
+  period: "FY2026 year end (30 Sep 2026)"
+  short_term_debt: 4
+  long_term_debt: 784
+  lease_liabilities: 0
+  cash: 158
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 3514, net_income: 113, dividends: 0, buybacks_net: 59, equity_end: 15, d_and_a: 107, capex: 111, sbc: , interest_expense: 99, other_adjustments: 16}
+  - {year: 2021, revenue: 3875, net_income: 240, dividends: 0, buybacks_net: -4, equity_end: 281, d_and_a: 102, capex: 74, sbc: , interest_expense: 94, other_adjustments: 5}
+  - {year: 2022, revenue: 3816, net_income: 184, dividends: 0, buybacks_net: 123, equity_end: 294, d_and_a: 100, capex: 99, sbc: , interest_expense: 77, other_adjustments: 44}
+  - {year: 2023, revenue: 3728, net_income: 185, dividends: 0, buybacks_net: 14, equity_end: 509, d_and_a: 102, capex: 91, sbc: , interest_expense: 71, other_adjustments: 13}
+  - {year: 2024, revenue: 3717, net_income: 153, dividends: 0, buybacks_net: 59, equity_end: 629, d_and_a: 110, capex: 101, sbc: , interest_expense: 75, other_adjustments: 2}
+  - {year: 2025, revenue: 3701, net_income: 196, dividends: 0, buybacks_net: 52, equity_end: 794, d_and_a: 100, capex: 102, sbc: , interest_expense: 63, other_adjustments: 6}
+  - {year: 2026, revenue: 3735, net_income: 200, dividends: 0, buybacks_net: 113, equity_end: 889, d_and_a: 101, capex: 112, sbc: , interest_expense: 56, other_adjustments: 1}
+
+assumptions:
+  normalized_owner_earnings: 230   # UNLEVERED [Inference]. Net income ~$200M (FY2025-26) + after-tax interest ~$42M - capex above D&A ~$11M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.01                 # [Inference] flat sales; small margin gains
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # buybacks and debt paydown
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

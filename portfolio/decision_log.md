@@ -5768,3 +5768,10 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 - Price $40.96 (Webull close 2026-12-19), TTM EPS $3.69 (11.1x), book $40.14/share (1.02x), 3.7% yield. Expected ~8.5%/yr.
 - Very conservative; ROE ~8% on total book (goodwill); 20c test fails (~14c).
 - Main risk: DC-area commercial real estate and slow growth. Write-up: industries/banks/UBSI/.
+## 2026-12-22 — SBH (Sally Beauty) — Watch at $8.39 (Duet)
+
+- Decision: Watch. Buy price $8.39 (20%-a-year price; intrinsic $19.90 less 35% is $12.94). Price $16.64 (2026-12-21); ~8.6%/yr expected.
+- Why: ~10x owner earnings, debt halved, buybacks; but sales flat for five years and retained test fails (−5.6c).
+- Method: EV/owner earnings ~$230M unlevered; EV $2.28B = 9.9x; growth 1%, exit 9x, MOS 35%.
+- Review on: Q1 FY2027 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
