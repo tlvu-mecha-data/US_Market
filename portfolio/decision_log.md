@@ -3753,3 +3753,6 @@ Format:
 - Method: owner earnings = FCF after all capex at mid-cycle + after-tax interest ~$1.75B; EV $18.8B = 10.7x; growth 1%, exit 9x,
   MOS 40% (high risk). Webull FY2020-25 + Q3 2026.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — RGEN (Repligen) — Watch, buy price $44.95 (Duet)
+- Price $180.95 (close 2026-12-21). Owner earnings ~$100m TTM, ~$150m mid-cycle [Inference]; EV/OE ~66x mid-cycle. Intrinsic ~$68. Expected ~−10%/yr.
+- Fails 20-cent test (growth paid for by issuing shares). Main risk: price assumes a full return to 2022 margins.

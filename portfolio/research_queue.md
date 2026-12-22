@@ -975,8 +975,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-20 | ~~GMED~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $53.76 (price $79.20, ~10%/yr) | 2026-12-22 |
 | HCS-21 | ~~COKE~~ | beverages | neutral | Duet | done | Watch, buy $68.65 vs $218.85 | 2026-12-22 |
 | HCS-22 | ~~CORT~~ | pharma_biotech | neutral | Duet | done | Watch, buy $29.06 vs $83.99 | 2026-12-22 |
-| HCS-23 | RGEN | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Repligen Corp, pharma and biotech, public float $6.0B | 2026-12-22 |
-| HCS-24 | DAR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Darling Ingredients Inc., packaged food, public float $6.0B | 2026-12-22 |
+| HCS-23 | ~~RGEN~~ | pharma_biotech | neutral | Duet | done | Watch, buy $44.95 vs $180.95 | 2026-12-22 |
+| HCS-24 | DAR | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Darling Ingredients Inc., packaged food, public float $6.0B | 2026-12-22 |
 | HCS-25 | MMSI | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Merit Medical Systems Inc, medical devices and supplies, public float $5.4B | 2026-12-22 |
 | HCS-26 | OPCH | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Option Care Health, Inc., home health and other health services, public float $5.3B | 2026-12-22 |
 | HCS-27 | ELF | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: E.L.F. Beauty, Inc., household and personal products, public float $5.2B | 2026-12-22 |
