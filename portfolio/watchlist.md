@@ -575,6 +575,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SMG](../industries/materials/SMG/research.md) | materials | neutral | $52.57 | 2026-12-21 | $35.85 | **$9.86** | 433.0% above | 4.0% | -43.3% | — | EV/OE 16.3x | 2026-12-21 |
 |  | [MU](../industries/semiconductors/MU/research.md) | semiconductors | tailwind | $859.81 | 2026-12-17 | $305.01 | **$156.17** | 450.6% above | -23.2% | 37.1% | 383.9% | EV/OE 60.0x | 2026-12-18 |
 |  | [TEVA](../industries/pharma_biotech/TEVA/research.md) | pharma_biotech | neutral | $39.70 | 2026-12-21 | $22.29 | **$7.08** | 461.0% above | -3.9% | -4.5% | — | EV/OE 21.6x | 2026-12-22 |
+|  | [OKE](../industries/energy/OKE/research.md) | energy | neutral | $91.18 | 2026-12-21 | $55.84 | **$15.91** | 473.3% above | 2.5% | — | 29.2% | EV/OE 18.7x | 2026-12-22 |
 |  | [ICL](../industries/materials/ICL/research.md) | materials | neutral | $4.52 | 2026-12-21 | $3.92 | **$0.77** | 486.7% above | 1.3% | 18.1% | 12.5% | EV/OE 14.6x | 2026-12-21 |
 |  | [PFGC](../industries/business_services/PFGC/research.md) | business_services | neutral | $111.01 | 2026-12-21 | $69.16 | **$18.88** | 488.1% above | -0.2% | 9.1% | 23.9% | EV/OE 28.6x | 2026-12-22 |
 |  | [CSX](../industries/transportation/CSX/research.md) | transportation | neutral | $47.20 | 2026-12-17 | $16.18 | **$7.88** | 498.8% above | -6.0% | 28.2% | — | EV/OE 40.4x | 2026-12-18 |

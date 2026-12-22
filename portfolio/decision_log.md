@@ -4052,3 +4052,7 @@ Format:
 - Price $42.24 (Webull close 2026-12-19), book $46.65/share (0.91x). Expected ~8.2%/yr.
 - ROE ~7% average on start-of-year book (below our 12% bar); 20c test fails (~2c). High risk, 35% margin.
 - Main risk: trading/credit losses (2025 First Brands exposure in its Point Bonita fund [Reference]). Write-up: industries/asset_managers_brokers/JEF/.
+
+## 2026-12-22 — OKE (ONEOK) — Watch at $15.91 (Duet)
+- Price $91.18 (Webull close 2026-12-21). FY2026 guide: EPS $6.30, adjusted EBITDA $8.55B, capex ~$3.5B; $9B minority stake sold, ~$5.5B debt retired (Q3 8-K). Debt $28.5B; shares 415M → 630M via deals; dividends ≈ all profit.
+- Owner earnings ~$5.1B unlevered; EV ~$95B = 18.7x; growth 4%/3%, exit 13x, MOS 30%: intrinsic $55.84, 20%-a-year price $15.91 (thin equity slice), ~2.5%/yr. Research: `industries/energy/OKE/`.
