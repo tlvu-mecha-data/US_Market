@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BKR"
+name: "Baker Hughes Company"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # half oilfield services (cyclical), half gas/LNG turbines and compressors (IET, record backlog); debt tripled to $18.3B for the ~$14B Chart purchase; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Baker Hughes Q3 2026 results (8-K Ex. 99.1, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $8.03B (+14%, Chart from Jul 16), orders $10.76B (book-to-bill 1.3), adjusted EBITDA $1.415B, GAAP EPS $0.41, adjusted $0.70; FCF $769M. IET RPO record $39.4B; total RPO $46.4B. Chart bought all-cash (Q3 acquisitions cash $14.15B); debt $18.26B vs $6.09B at end 2025; no buybacks in 2026; dividend $0.23/qtr. Horizon 2 (2026-28) IET orders target $50B+. 2025 net income includes gains; 2020 had a $15B goodwill write-off."
+
+market:
+  price: 48.08
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 993
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 788
+  long_term_debt: 17476
+  lease_liabilities: 0
+  cash: 4068
+  short_term_investments: 1335
+  operating_cash_needed: 1000
+  minority_interest: 428
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 23838, net_income: 128, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 20705, net_income: -9940, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 20502, net_income: -219, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 21156, net_income: -601, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 25506, net_income: 1943, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 27829, net_income: 2979, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 27733, net_income: 2588, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3400  # [Inference] unlevered. Adjusted EPS run-rate ~$2.85 with a full year of Chart x 993M = ~$2.8B (adds back
+                                   # Chart amortization) + ~$0.65B after-tax interest on $18.3B; trimmed for the oilfield half being mid-cycle.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.06                 # [Inference] IET backlog and LNG/gas power demand; OFSE flat; debt paydown
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

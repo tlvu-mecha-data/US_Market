@@ -4967,3 +4967,5 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Why: fixed-fee gathering for Antero Resources, 4.3% dividend; but one customer (Too hard), $3.2B debt, ~21x owner earnings.
 - Method: EV/owner earnings ~$630M before interest (taxed); EV $13.1B = 20.8x; growth 3%, exit 12x, MOS 35%. Webull FY2020-25.
 - Review on: Q4 2026 results (Feb 2027).
+
+Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevered (adjusted EPS ~$2.85 with Chart + after-tax interest); EV ~$62.0B = 18.2x. Growth 6%/4%, exit 13x, MOS 30%. Expected ~5.0%/yr. Record IET backlog $39.4B. Risks: Chart debt, oilfield cycle, GE-era write-offs.
