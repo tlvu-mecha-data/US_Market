@@ -7700,3 +7700,7 @@ Watch, buy price $12.97 vs $51.75 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — IMMR — Too hard (Duet)
 - IMMR: Too hard (changing shape). Now mostly a college-bookstore business through Barnes & Noble Education.
 - Revisit: Two full years of steady results after the bookstore purchase, with clear figures for each business.
+
+## 2026-12-22 — EGHT — Too hard (Duet)
+- EGHT: Too hard. ~3% GAAP margin, flat revenue.
+- Revisit: Two years of GAAP operating margin above ~8% with revenue growing again.

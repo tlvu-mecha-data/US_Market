@@ -1093,8 +1093,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M138 | ~~CLFD~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M139 | ~~PMTS~~ | media_entertainment | see industry | Duet | done | Watch, buy $2.97 vs $27.78 (~1.7%/yr) | 2026-12-22 |
 | M140 | ~~IMMR~~ | tech_hardware | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
-| M141 | EGHT | it_services | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 36.7); 8X8 INC /DE/, $0.27B | 2026-12-22 |
-| M142 | RBBN | it_services | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.2); Ribbon Communications Inc., $0.23B | 2026-12-22 |
+| M141 | ~~EGHT~~ | it_services | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M142 | RBBN | it_services | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 18.2); Ribbon Communications Inc., $0.23B | 2026-12-22 |
 | M-note3 | — | — | — | Duet | note | Added 2026-12-22 18:10 UTC (coordinator relay: any profitable US-listed tech/comm over ~$0.2B not in the queue, biggest first; then foreign listings under ~$15B). Left to other lanes by sector: HNGE (health care), SHLS, ACCO, QUAD, FA (industrials). | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
