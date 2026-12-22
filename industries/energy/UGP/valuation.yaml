@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions (converted from BRL at 5.73 per USD, FRED Dec 11 2026); price USD per ADS (1 share).
+# OE basis: [Inference] mid-cycle operating profit ~BRL 5.5B (2023-25: 4.6, 5.0, 5.6; last four quarters 10.3, lifted by a very
+# strong Q3 2026 of 4.1) x (1-0.30 tax) = ~3.85B - partners' share ~0.1B - upkeep above depreciation (station bonuses) ~0.35B =
+# ~BRL 3.4B = ~$593m. Long-term investments BRL 3.35B (~$584m) treated as non-operating; partners' stake BRL 2.1B (~$367m).
+ticker: UGP
+name: Ultrapar Participacoes S.A.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025 and 2026 quarters (BRL), Sep 2026 balance sheet, Webull price; FRED USD/BRL
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Brazilian fuel distribution (Ipiranga stations), LPG
+  (Ultragaz) and liquid-bulk terminals (Ultracargo), plus a stake in barge operator Hidrovias do Brasil [Reference]. Thin margins on
+  BRL 142B of sales [Fact]. Q3 2026 operating profit BRL 4.1B was unusually high [Fact].
+market:
+  price: 5.67
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 1090.0
+balance_sheet:
+  short_term_debt: 1011
+  long_term_debt: 2226
+  lease_liabilities: 246
+  cash: 1104
+  short_term_investments: 0
+  operating_cash_needed: 262
+  minority_interest: 367
+  non_operating_assets: 584
+history:
+- {year: 2022, revenue: 25067, net_income: 314, dividends: 19, buybacks_net: 0, equity_end: 2700, d_and_a: 260, capex: 270, sbc: 0}
+- {year: 2023, revenue: 21998, net_income: 426, dividends: 123, buybacks_net: 0, equity_end: 2950, d_and_a: 270, capex: 280, sbc: 0}
+- {year: 2024, revenue: 23298, net_income: 412, dividends: 149, buybacks_net: 0, equity_end: 3150, d_and_a: 280, capex: 300, sbc: 0}
+- {year: 2025, revenue: 24846, net_income: 428, dividends: 249, buybacks_net: 0, equity_end: 3300, d_and_a: 290, capex: 330, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 593
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -8264,3 +8264,6 @@ SQM (Chile, lithium, iodine, specialty fertilizer). Too hard: lithium prices swi
 
 ## 2026-12-22 — PAAS — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemala). Too hard like the other precious-metal miners: price taker; net income $178M (2020), $97M (2021), -$342M (2022), -$104M (2023, Yamana assets bought with shares), $112M (2024), $978M (2025) (Webull). Shares up from 210m to 382m since 2021. Escobal mine in Guatemala still shut. Price $33.65 (Dec 21 close), ~$13.7B.
+## 2026-12-22 — UGP — Watch $2.15 vs $5.67 (ADS); ~14.5x mid-cycle owner earnings; ~5%/yr; 20c ~32c (passes)
+- Biggest risk: thin margins, Brazil and the real; Q3 2026 unusually strong
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).
