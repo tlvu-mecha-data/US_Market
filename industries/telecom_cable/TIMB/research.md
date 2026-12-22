@@ -36,3 +36,7 @@ See `valuation.md`: intrinsic $29.94, buy price $15.95, expected return 14.7%, E
 
 ## 9. Verdict
 Watch. Improving carrier at a modest multiple; currency is the main risk.
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 10-11, 2026; same figures as the 20-F): net income R$4.3B, capex R$4.54B, operating cash flow after leases and capex (EBITDAaL minus capex) R$6.03B before tax, net cash excluding leases R$3.39B (R$11.1B net debt with leases, which the owner earnings already pay for), R$4.7B returned to holders, 28.7M treasury shares cancelled. Owner earnings of ~R$5.5B ($1.0B) sit between the after-tax 2025 figure (~R$5.1B) and 2026's higher run-rate. The R$950M purchase of the rest of I-Systems is still pending. Buy price $16.09 held.
