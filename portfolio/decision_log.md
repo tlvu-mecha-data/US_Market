@@ -6386,3 +6386,7 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 - Key risk: antitrust remedies on commissions. Duet consumer discretionary lane (row 91j).
 ## 2026-12-22 — VLGEA (Village Super Market) — Watch at $32.25 (Duet small cap lane)
 - Price $34.71, ~7.6% above buy; ~17%/yr. Net cash plus Wakefern notes ~$220m; passes 20c (24c); ROE ~11%.
+## 2026-12-22 — NRDS (NerdWallet) — Watch, buy price $6.04 (Duet)
+- Price $8.16 (Webull 2026-12-22). Owner earnings ~$50M; EV ~$0.48B (~10x); no debt. Expected ~11%/yr.
+- Main risk: AI search answers cutting its traffic. High risk, 40% MOS.
+- Write-up: industries/it_services/NRDS/.

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NRDS"
+name: "NerdWallet, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # personal-finance comparison site paid by banks, card issuers, insurers and lenders for referrals;
+                           # depends on Google search traffic, which AI answers are cutting; ad budgets swing with credit cycles
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Folder per company_industries.csv. GAAP operating profit only ~$1-4M in 2023-24, $65M in 2025, ~$73M TTM (8%). 2024 net income lifted by a $25M tax benefit. Buying back heavily: diluted shares 78.9M (2024) -> 64.7M. No real debt."
+
+market:
+  price: 8.16              # Webull intraday 2026-12-22 (52-week range $6.90-$14.61)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 64.7   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3.7
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 73.5
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 379.6, net_income: -42.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 538.9, net_income: -10.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 599.4, net_income: -11.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 687.6, net_income: 30.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 836.6, net_income: 48.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 50  # UNLEVERED. TTM GAAP operating profit ~$73M (8.3% of ~$885M) x (1 - 25% tax) = ~$55M, trimmed for
+                                 # the thin record (near zero in 2023-24) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02               # [Inference] revenue +~18%/yr 2021-25 but Q3 2026 vs Q4 2025 shows slowing; search traffic at risk
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # buybacks
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
