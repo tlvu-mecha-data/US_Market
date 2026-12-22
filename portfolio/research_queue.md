@@ -984,8 +984,8 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-184 | ~~SSL~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: Sasol, ZAR 44B loss FY2024, commodity and rand swings; no deep dive | 2026-12-22 |
 | IMS-185 | ~~OR~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.40 (price $34.45, ~2%/yr) | 2026-12-22 |
 | IMS-186 | ~~CPA~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $86.83 (price $156.43, ~8%/yr) | 2026-12-22 |
-| IMS-187 | BTG | materials | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: B2Gold (Canada), $6.3B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-188 | TFPM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Triple Flag Precious Metals (Canada, royalties), $6.2B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-187 | ~~BTG~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner, $630M loss 2024, Mali disputes; no deep dive | 2026-12-22 |
+| IMS-188 | TFPM | materials | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Triple Flag Precious Metals (Canada, royalties), $6.2B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-189 | UGP | energy | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Ultrapar (Brazil, fuel distribution), $6.0B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-190 | ENIC | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Enel Chile, $5.8B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-191 | VIST | energy | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Vista Energy (Argentina, oil), $5.7B (Webull 2026-12-22) | 2026-12-22 |

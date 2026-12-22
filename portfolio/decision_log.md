@@ -8233,3 +8233,4 @@ GFL Environmental (Canada, solid waste). Buy price $15.62 vs $38.45 (Dec 21 clos
 ## 2026-12-22 — CPA — Watch $86.83 vs $156.43; ~14x owner earnings; ~8%/yr; lost money only in 2020
 - Biggest risk: airline swings (fuel, fares, Latin American currencies)
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+## 2026-12-22 — BTG — Too hard; gold miner, $630M loss in 2024, Mali disputes, profit rides gold price ($4.83); no deep dive
