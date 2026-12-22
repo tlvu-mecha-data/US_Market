@@ -4104,3 +4104,8 @@ Format:
 ## 2026-12-22 — TTWO — Too hard (reference $81.30)
 - Biggest risk: GTA VI timing and sales
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — CUBE (CubeSmart) — Watch, buy price $18.40 (Duet)
+- Price $43.29 (Webull close 2026-12-19), 4.9% yield. Owner earnings ~$700m before interest, EV/OE ~19.1x. Expected ~6.2%/yr.
+- Cash flow per share +7%/yr 2016-25; 20c test not meaningful (REIT). Main risk: new storage supply and slow home sales.
+- Write-up: industries/real_estate/CUBE/.
