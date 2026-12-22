@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: YORW
+name: The York Water Company
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2021-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Regulated water and sewer utility in south-
+  central Pennsylvania, paying dividends since 1816 [Reference]. Q3 2026 debt 195, equity 299 [Fact]. EPS 2021-25 $1.30,
+  1.40, 1.66, 1.42, 1.39; TTM $1.65 [Fact].
+market:
+  price: 30.44
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 16.3
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 195
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 55, net_income: 17, dividends: 10, buybacks_net: 0, equity_end: 210, d_and_a: 9, capex: 0, sbc: 0}
+- {year: 2022, revenue: 60, net_income: 20, dividends: 11, buybacks_net: 0, equity_end: 225, d_and_a: 10, capex: 0, sbc: 0}
+- {year: 2023, revenue: 71, net_income: 24, dividends: 12, buybacks_net: 0, equity_end: 250, d_and_a: 12, capex: 0, sbc: 0}
+- {year: 2024, revenue: 75, net_income: 20, dividends: 12, buybacks_net: 0, equity_end: 270, d_and_a: 13, capex: 0, sbc: 0}
+- {year: 2025, revenue: 77, net_income: 20, dividends: 13, buybacks_net: 0, equity_end: 285, d_and_a: 14, capex: 0, sbc: 0}
+financial:
+  bvps: 18.40               # [Fact] equity $298.8m at 30 Sep 2026 / 16.24m shares (Webull)
+  sustainable_roe: 0.085    # [Inference] 2023-25 EPS ~$1.49 average, TTM $1.65, on ~$17-18 book
+  retention: 0.43           # [Fact] dividend ~$0.90 a year vs EPS ~$1.55
+  eps_normalized: 1.55      # [Inference] between 2024-25 ($1.39-1.42) and TTM ($1.65)
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.4              # [Inference] trades at ~1.65x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated water)

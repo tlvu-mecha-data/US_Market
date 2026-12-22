@@ -1144,10 +1144,10 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-279 | ~~DAKT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $10.04 (price $14.16, ~8.5%/yr) | 2026-12-22 |
 | IMS-280 | ~~LEGH~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $18.50 (price $26.97, ~9%/yr) | 2026-12-22 |
 | IMS-281 | ~~PKOH~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: losses 2020-22, debt $667M; no deep dive | 2026-12-22 |
-| IMS-282 | CAPL | business_services | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Crossamerica Partners Lp, $0.59B | 2026-12-22 |
-| IMS-283 | PKE | aerospace_defense | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Park Aerospace Corp, $0.55B | 2026-12-22 |
-| IMS-284 | YORW | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; York Water Co, $0.50B | 2026-12-22 |
-| IMS-285 | GNE | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Genie Energy Ltd., $0.49B | 2026-12-22 |
+| IMS-282 | ~~CAPL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: debt $722M vs negative equity, payout above earnings 2023-25; no deep dive | 2026-12-22 |
+| IMS-283 | ~~PKE~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy $12.88 vs $25.28, ~0%/yr | 2026-12-22 |
+| IMS-284 | ~~YORW~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $10.78 vs $30.44, ~3.4%/yr | 2026-12-22 |
+| IMS-285 | GNE | utilities | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Genie Energy Ltd., $0.49B | 2026-12-22 |
 | IMS-286 | JBI | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Janus International Group, Inc, $0.48B | 2026-12-22 |
 | IMS-287 | IIIN | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Insteel Industries Inc, $0.47B | 2026-12-22 |
 | IMS-288 | SD | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Sandridge Energy Inc, $0.41B | 2026-12-22 |

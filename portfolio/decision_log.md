@@ -9233,3 +9233,10 @@ RXO (truck freight brokerage, spun off from XPO Nov 2022; bought UPS's Coyote Lo
 
 ## 2026-12-22 — CRGY — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 Crescent Energy (US oil and gas producer, Eagle Ford and Uinta; built by acquisitions, KKR affiliate manages it). Too hard: net income to Class A 2021-25 was -$359M, +$97M, +$68M, -$115M, +$133M (Webull), with ~$150-300M of unusual items most years; share count up about tenfold (~42M to ~422M incl. Class B) from stock-paid deals. Per-share results are too unsteady to estimate. Price $10.07 (Dec 21 close), ~$4.3B.
+## 2026-12-22 — CAPL — Too hard; debt $722M with negative equity, payout above earnings; no deep dive (Duet)
+
+## 2026-12-22 — PKE — Watch, buy price $12.88 (Duet)
+- Price $25.28 (Dec 19 close), ~0%/yr. No debt, $115M cash; ~39x owner earnings. Details: `industries/aerospace_defense/PKE/`.
+
+## 2026-12-22 — YORW — Watch, buy price $10.78 (Duet)
+- Price $30.44 (Dec 19 close), ~3.4%/yr. Regulated water; ROE ~8.5%; fails 20c. Details: `industries/utilities/YORW/`.

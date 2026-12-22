@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] net income FY2022-26 (Feb/Mar years): 8, 11, 7, 6, 11; TTM ~14 (EPS $0.70 x 20.1M). Depreciation and
+# upkeep capex both small (~$1-2M); taken as ~13. No debt and $115M cash and short-term investments.
+ticker: PKE
+name: Park Aerospace Corp.
+industry: aerospace_defense
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-26, Aug 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes composite materials (pre-pregs) and
+  parts for jet engine nacelles, missiles, drones and satellites; a large share of sales goes to one engine-maker supply chain
+  [Reference]. No debt [Fact].
+market:
+  price: 25.28
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 20.1
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 98
+  short_term_investments: 16
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 54, net_income: 8, dividends: 8, buybacks_net: 0, equity_end: 120, d_and_a: 1, capex: 0, sbc: 0}
+- {year: 2023, revenue: 54, net_income: 11, dividends: 8, buybacks_net: 1, equity_end: 120, d_and_a: 1, capex: 0, sbc: 0}
+- {year: 2024, revenue: 56, net_income: 7, dividends: 10, buybacks_net: 4, equity_end: 115, d_and_a: 1, capex: 0, sbc: 0}
+- {year: 2025, revenue: 62, net_income: 6, dividends: 10, buybacks_net: 2, equity_end: 110, d_and_a: 1, capex: 0, sbc: 0}
+- {year: 2026, revenue: 73, net_income: 11, dividends: 10, buybacks_net: 0, equity_end: 160, d_and_a: 2, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 13
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
