@@ -655,8 +655,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T91 | ~~WIT~~ | it_services | see industry | Duet | done | Indian IT services laggard; flat revenue; net cash |  |
 | T92 | ~~RCI~~ | telecom_cable | see industry | Duet | done | Canada wireless + cable; heavy debt after Shaw |  |
 | T93 | ~~VIV~~ | telecom_cable | see industry | Duet | done | Brazil's top mobile carrier; low bank debt; pays out profit |  |
-| T94 | BCE | telecom_cable | see industry | Duet | in progress | BCE (~$19.5B) |  |
-| T95 | TME | media_entertainment | see industry | Duet | to do | Tencent Music (~$16.4B) |  |
+| T94 | ~~BCE~~ | telecom_cable | see industry | Duet | done | Bell Canada; flat, heavy debt, dividend cut |  |
+| T95 | TME | media_entertainment | see industry | Duet | in progress | Tencent Music (~$16.4B) |  |
 | T96 | TU | telecom_cable | see industry | Duet | to do | TELUS (~$15.6B) |  |
 | T97 | TSEM | semiconductors | see industry | Duet | to do | Tower Semiconductor (~$15.1B) |  |
 

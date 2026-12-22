@@ -6833,3 +6833,7 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 - Price $69.22 (Webull 2026-12-22). Owner earnings ~$175M; EV ~$7.2B (~41x); Webull P/E inflated by a $542M tax benefit. Expected ~-10%/yr.
 - Main risk: Teams and Zoom bundling squeezing prices while growth stays slow.
 - Write-up: industries/software/RNG/.
+
+## 2026-12-22 — BCE — Too hard (leverage; no positive buy, IV $11.87 vs $20.88)
+- Biggest risk: debt, regulation
+- Write-up: see the company folder (Duet tech lane).

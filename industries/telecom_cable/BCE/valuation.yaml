@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BCE"
+name: "BCE Inc."
+industry: "telecom_cable"
+type: operating
+status: too_hard
+too_hard_reason: "Leverage: about CAD 41.5B of debt and leases plus CAD 3.2B of preferred shares against ~CAD 4.6B of debt-free owner earnings; flat revenue and a 2025 dividend cut; no positive buy price"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in CAD, converted at ~1.372 CAD per USD; approximate, TODO check against the annual report); NYSE close 2026-12-21"
+notes: "Revenue (CAD bn) 2021-25: 23.4, 24.2, 24.7, 24.4, 24.5 (flat). Net income to common 2.71, 2.72, 2.08, 0.16 (CAD 2.6bn unusual charges), 6.31 (CAD 3.5bn non-operating gains). Dividend per share cut from CAD 3.96 (2024) to 1.75 (2025). 2025: operating cash 7.0 (after 1.8 interest), capex 3.7, dividends 2.2. Sep 2026 (CAD bn): debt 41.5 incl leases, preferred shares 3.2, cash 0.65, equity 24.5. 52-week range $18.30-25.26."
+
+market:
+  price: 20.88
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 932
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from CAD at 1.372; preferred shares added to minority line"
+  short_term_debt: 4523
+  long_term_debt: 25735
+  lease_liabilities: 0
+  cash: 476
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 2589
+  non_operating_assets: 1154
+
+history:
+  - {year: 2021, revenue: 17091, net_income: 1975, dividends: 2374, buybacks_net: 26, equity_end: 16425, d_and_a: 3359, capex: 3525, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 17619, net_income: 1980, dividends: 2513, buybacks_net: 152, equity_end: 16166, d_and_a: 3442, capex: 3741, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 17983, net_income: 1513, dividends: 2673, buybacks_net: 251, equity_end: 14738, d_and_a: 3585, capex: 3472, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 17791, net_income: 119, dividends: 2770, buybacks_net: 238, equity_end: 12439, d_and_a: 3674, capex: 3227, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 17834, net_income: 4595, dividends: 1587, buybacks_net: 290, equity_end: 16771, d_and_a: 3818, capex: 2699, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3350
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
