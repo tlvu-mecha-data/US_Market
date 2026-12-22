@@ -1,9 +1,9 @@
 # Palo Alto Networks (PANW) — research
 
-Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $96.67** (price $493.26, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $87.49** (price $493.26, Webull close 2026-12-21)
 
 ## 1. The answer
-The largest pure cybersecurity company, now bigger after buying CyberArk (identity security) mostly with shares. The business is sticky and growing, but at about 136.0x owner earnings (after stock pay) the price assumes many years of fast growth; expected return about -12.8% a year. Buy price $96.67.
+The largest pure cybersecurity company, now bigger after buying CyberArk (identity security) mostly with shares. The business is sticky and growing, but at about 151.2x owner earnings (after stock pay) the price assumes many years of fast growth; expected return about -14.6% a year. Buy price $87.49.
 
 ## 2. Business
 - [Fact] Network security (firewalls, SASE), cloud security (Prisma Cloud/Cortex Cloud), security operations (Cortex XSIAM) and, since FY2026, identity security (CyberArk) (10-K FY2026).
@@ -32,9 +32,9 @@ FY2024 profit was lifted by a $2.0B deferred tax benefit; FY2026 cut by CyberArk
 - [Inference] CEO Nikesh Arora since 2018, deal-heavy strategy. TODO: proxy.
 
 ## 8. Valuation (tools/valuation.py → valuation.md)
-- Normal owner earnings $3.0B [Inference]: revenue run-rate ~$13.8B at a ~37% cash margin (FY2026 operating cash less capex $4.1B on $11.5B), less ~$2.2B of stock pay.
+- Normal owner earnings $3.0B [Inference]: revenue run-rate ~$13.8B at a ~37% cash margin (FY2026 operating cash less capex $4.1B on $11.5B), less ~$2.2B of stock pay. Filing check 2026-12-22: operating cash flow includes ~$0.33B a year of pre-tax interest income on cash and investments that the value also adds (~$0.28B after tax); taken out, so I now use $2.70B (was $3.00B).
 - Growth 20% then 12%, exit 25x, MOS 35%.
-- Intrinsic $148.73; buy price **$96.67**; expected return at $493.26: -12.8% a year.
+- Intrinsic $134.59; buy price **$87.49**; expected return at $493.26: -14.6% a year.
 
 ## 9. Risks
 Price; integrating CyberArk; heavy stock pay; competition from Microsoft, CrowdStrike, Zscaler, Fortinet.

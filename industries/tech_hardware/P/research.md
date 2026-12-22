@@ -1,9 +1,9 @@
 # Everpure (P) — research
 
-Updated: 2026-12-22 · Industry: tech hardware (tailwind) · Outcome: **Watch, buy price $16.51** (price $137.17, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: tech hardware (tailwind) · Outcome: **Watch, buy price $14.78** (price $137.17, Webull close 2026-12-21)
 
 ## 1. The answer
-Everpure sells all-flash storage systems and storage-as-a-subscription. [Inference] Its financial history matches the former Pure Storage (TODO confirm the name change). Sales are rising fast with AI and cloud demand (TTM ~$4.8B; the latest quarter $1.46B), but GAAP margins are thin (TTM operating profit ~$0.32B, ~7%) because of heavy stock pay and sales costs. The stock is worth ~$46B, about 150x TTM earnings. On owner earnings of about $300M it costs about 157.4x, and the expected return is about -23.6% a year. Buy price $16.51.
+Everpure sells all-flash storage systems and storage-as-a-subscription. [Inference] Its financial history matches the former Pure Storage (TODO confirm the name change). Sales are rising fast with AI and cloud demand (TTM ~$4.8B; the latest quarter $1.46B), but GAAP margins are thin (TTM operating profit ~$0.32B, ~7%) because of heavy stock pay and sales costs. The stock is worth ~$46B, about 150x TTM earnings. On owner earnings of about $300M it costs about 178.2x, and the expected return is about -25.5% a year. Buy price $14.78.
 
 ## 2. Business
 - [Reference] Flash storage arrays, Evergreen subscriptions and Portworx software (10-K; TODO check segment names).
@@ -21,7 +21,7 @@ Everpure sells all-flash storage systems and storage-as-a-subscription. [Inferen
 Revenue before TTM = net income / net margin (approximate). Source: Webull (SEC data site blocked). TODO: check against the 10-K.
 
 ## 4. Owner earnings
-- [Inference] Free cash flow (~$0.6B in FY2026) adds back ~$0.4B of stock pay; GAAP net income is ~$0.3B TTM. I use $300M. Growth 15% for 5 years, then 6%; exit 18x.
+- [Inference] Free cash flow (~$0.6B in FY2026) adds back ~$0.4B of stock pay; GAAP net income is ~$0.3B TTM. I use $300M. Growth 15% for 5 years, then 6%; exit 18x. Filing check 2026-12-22: TTM net income includes ~$0.045B pre-tax of interest on cash the value also adds; taken out, so I now use $265M (was $300M).
 
 ## 5. Retained earnings test
 - [Inference] Short profitable record; window starts in a loss year. Tool result: n/a.
@@ -33,7 +33,7 @@ Revenue before TTM = net income / net margin (approximate). Source: Webull (SEC 
 - Valuation far ahead of profit; flash memory price swings; competition.
 
 ## 8. Valuation
-See `valuation.md`: intrinsic $25.39, buy price $16.51, expected return -23.6%, EV/OE 157.4x. High risk, 35% margin of safety.
+See `valuation.md`: intrinsic $22.74, buy price $14.78, expected return -25.5%, EV/OE 178.2x. High risk, 35% margin of safety.
 
 ## 9. Verdict
 Watch. Fast growth, but the price is many times what current profit supports.

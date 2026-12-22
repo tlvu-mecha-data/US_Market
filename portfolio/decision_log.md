@@ -10921,3 +10921,9 @@ Polaris. Mid-cycle owner earnings ~$300M (operating profit before one-offs ~$400
 - Price $17.39 (Webull 2026-12-22). Shrinking IT services firm at ~17x owner earnings with $4.1B debt. Expected ~-6%/yr.
 - Main risk: contract losses while $4B of debt remains, plus whatever caused the 2026 fall.
 - Write-up: industries/it_services/KD/.
+
+## 2026-12-22 — PLTR, FTNT, SPOT, ARM, TTD, HUBS, DOCU, PANW, FFIV, TSEM, P, IOT — interest on cash counted once (Duet tech lane)
+- These Watch write-ups built owner earnings from net income, pre-tax profit or operating cash flow that include interest on cash and investments, while the value also adds that cash. Interest taken out.
+- New buy prices: Palantir $42.05 → $37.74, Fortinet $69.83 → $65.52, Spotify $328.44 → $266.40 (also a one-time tax benefit), Arm $27.67 → $22.61, Trade Desk $8.51 → $8.08, HubSpot $91.74 → $76.27, DocuSign $27.20 → $25.67, Palo Alto $96.67 → $87.49, F5 $176.48 → $170.11, Tower $69.40 → $62.33, Everpure $16.51 → $14.78, Samsara $11.35 → $9.06.
+- All still far above their buy prices; Spotify's expected return falls from ~8% to ~2.7% a year and HubSpot's from ~7.3% to ~2.2%.
+- Reviewed Too hard names (SWKS, BILI, GRAB, TTWO, LYV and the loss-makers): none can be valued with more work yet; each waits on an event (first combined Skyworks-Qorvo quarter, Bilibili FY2026 results, GTA VI sales).

@@ -1,9 +1,9 @@
 # Samsara (IOT) — research
 
-Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $11.35** (price $42.84, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $9.06** (price $42.84, Webull close 2026-12-21)
 
 ## 1. The answer
-Samsara sells sensors, cameras and software that let fleets, construction firms and factories track vehicles, drivers and equipment. Revenue grows ~30% a year (TTM ~$2.0B) and the company just turned GAAP profitable (TTM net income ~$137M, helped by interest on cash). The stock is worth ~$25B, about 180x TTM earnings. On owner earnings of about $220M it costs about 110.6x, and the expected return is about -7.4% a year. Buy price $11.35.
+Samsara sells sensors, cameras and software that let fleets, construction firms and factories track vehicles, drivers and equipment. Revenue grows ~30% a year (TTM ~$2.0B) and the company just turned GAAP profitable (TTM net income ~$137M, helped by interest on cash). The stock is worth ~$25B, about 180x TTM earnings. On owner earnings of about $170M it costs about 143.1x, and the expected return is about -12.2% a year. Buy price $9.06.
 
 ## 2. Business
 - [Reference] Connected Operations Cloud: video safety, vehicle telematics, equipment monitoring, sold as subscriptions with hardware (10-K).
@@ -20,7 +20,7 @@ Samsara sells sensors, cameras and software that let fleets, construction firms 
 Revenue before TTM = net income / net margin (approximate). Source: Webull (SEC data site blocked).
 
 ## 4. Owner earnings
-- [Inference] Latest-quarter operating profit runs ~$0.18B a year plus ~$0.06B interest; after tax ~$0.2B. I use $220M. Growth 25% for 5 years, then 8%; exit 22x.
+- [Inference] Latest-quarter operating profit runs ~$0.18B a year plus ~$0.06B interest; after tax ~$0.2B. I use $220M. Growth 25% for 5 years, then 8%; exit 22x. Filing check 2026-12-22: the first figure added ~$0.06B of interest on cash that the value also adds; taken out, so I now use $170M (was $220M).
 
 ## 5. Retained earnings test
 - [Inference] Not applicable: losses until this year. Tool result: n/a.
@@ -32,7 +32,7 @@ Revenue before TTM = net income / net margin (approximate). Source: Webull (SEC 
 - Valuation; stock pay; competition; freight and construction cycles.
 
 ## 8. Valuation
-See `valuation.md`: intrinsic $17.46, buy price $11.35, expected return -7.4%, EV/OE 110.6x. High risk, 35% margin of safety.
+See `valuation.md`: intrinsic $13.94, buy price $9.06, expected return -12.2%, EV/OE 143.1x. High risk, 35% margin of safety.
 
 ## 9. Verdict
 Watch. Good growth and just profitable, but the price is far ahead of earnings.

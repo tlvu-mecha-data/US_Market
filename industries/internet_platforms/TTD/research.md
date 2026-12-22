@@ -1,9 +1,9 @@
 # The Trade Desk (TTD) — research
 
-Updated: 2026-12-22 · Industry: internet_platforms (tailwind) · Outcome: **Watch, buy price $8.51** (price $15.29, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: internet_platforms (tailwind) · Outcome: **Watch, buy price $8.08** (price $15.29, Webull close 2026-12-21)
 
 ## 1. The answer
-The Trade Desk is the largest independent platform for buying digital ads (outside Google, Meta and Amazon). The share price has collapsed (52-week high $40.90, now $15.29) as growth slowed and Amazon's ad platform competes on price. It has no debt and $1.6B of cash, but stock pay is large, so owners earn ~$0.3B a year. At about 18.7x owner earnings the expected return is about 6.0% a year with modest growth. Buy price $8.51.
+The Trade Desk is the largest independent platform for buying digital ads (outside Google, Meta and Amazon). The share price has collapsed (52-week high $40.90, now $15.29) as growth slowed and Amazon's ad platform competes on price. It has no debt and $1.6B of cash, but stock pay is large, so owners earn ~$0.3B a year. At about 20.0x owner earnings the expected return is about 4.5% a year with modest growth. Buy price $8.08.
 
 ## 2. Business
 - [Fact] Self-service software (Kokai, OpenPath, Unified ID 2.0) that agencies use to buy ads across the open internet, connected TV and retail media; paid a share of ad spend (10-K 2025).
@@ -31,9 +31,9 @@ TTM EPS $0.69 (falling). Source: Webull (SEC data site blocked); revenue = net i
 - [Inference] Founder-CEO Jeff Green controls the vote. TODO: proxy; check reasons for the 2025-26 price fall in 10-Q.
 
 ## 8. Valuation (tools/valuation.py → valuation.md)
-- Normal owner earnings $0.32B [Inference]: TTM net income ~$0.33B; 2025 free cash flow $0.78B less stock pay ~$0.5B.
+- Normal owner earnings $0.32B [Inference]: TTM net income ~$0.33B; 2025 free cash flow $0.78B less stock pay ~$0.5B. Filing check 2026-12-22: TTM net income includes ~$0.05B pre-tax of interest on cash the value also adds; taken out, so I now use $300M (was $320M).
 - Growth 5% then 5%, exit 15x, MOS 40% (high risk: Amazon, slowing growth).
-- Intrinsic $14.18; buy price **$8.51**; expected return at $15.29: 6.0% a year.
+- Intrinsic $13.47; buy price **$8.08**; expected return at $15.29: 4.5% a year.
 
 ## 9. Risks
 Amazon DSP price war; Google privacy changes; agency consolidation; stock pay.

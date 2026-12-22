@@ -1,10 +1,10 @@
 # Palantir Technologies Inc. (PLTR) — research
 
-Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $42.05** (price $207.04, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $37.74** (price $207.04, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/X1LqiKSbiw9cRw19gJqCUx
 
 ## 1. The answer
-A truly fast-growing, very profitable software company with no debt, but the price already assumes many years of very high growth: about 177.3x owner earnings (after a normal 21% tax). Even with 30% a year growth for five years, the expected return is about -10.5% a year. Buy price $42.05.
+A truly fast-growing, very profitable software company with no debt, but the price already assumes many years of very high growth: about 198.8x owner earnings (after a normal 21% tax). Even with 30% a year growth for five years, the expected return is about -12.6% a year. Buy price $37.74.
 
 ## 2. Business
 - [Fact] Data and AI software (Gotham for governments, Foundry and AIP for companies); US government and US commercial are the main customers (10-K 2025).
@@ -33,9 +33,9 @@ Quarterly revenue: Q4 2025 1,407; Q1 2026 1,633; Q2 1,935; Q3 2,313. Source: Web
 - [Inference] Founder-led (Karp, Thiel) with super-voting shares; heavy stock pay (2,574m diluted vs 2,409m basic shares). TODO: proxy.
 
 ## 8. Valuation (tools/valuation.py → valuation.md)
-- Normal owner earnings $2.95B [Inference]: TTM pre-tax $3.74B taxed at 21%.
+- Normal owner earnings $2.95B [Inference]: TTM pre-tax $3.74B taxed at 21%. Filing check 2026-12-22: the first figure was TTM pre-tax profit, which includes ~$0.41B of interest and other income on its ~$10B of cash and investments that the value also adds; TTM operating profit $3.33B taxed at 21% is ~$2.63B, so I now use $2.63B (was $2.95B).
 - Growth 30% for 5 years, 12% for the next 5, exit 25x, MOS 40% (high risk: price, government concentration, stock dilution).
-- Intrinsic $70.09; buy price **$42.05**; expected return at $207.04: -10.5% a year.
+- Intrinsic $62.90; buy price **$37.74**; expected return at $207.04: -12.6% a year.
 
 ## 9. Risks
 Valuation: any slowdown would cut the price hard; US government budgets; tax rate will rise toward normal; stock-based pay dilutes owners.
