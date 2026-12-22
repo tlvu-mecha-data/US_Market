@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PNR"
+name: "Pentair plc"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # pool equipment (~1/3 of sales, now shrinking), water treatment and pumps; $1.4B Taco hydronics deal closed Oct 1 2026 on debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Pentair Q3 2026 results (8-K Ex. 99.1, Oct 2026); Taco deal announcement (Jul 28, 2026, Reference via press); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $976M (-4%, core -5%); Pool -18% (segment income -38%) on finished inventory cut by big channel partners; Flow +4%, Water Solutions +1%. GAAP EPS $0.91, adjusted $1.18. 2026 adjusted EPS ~$4.70 reaffirmed, GAAP ~$3.76; sales ~-3%; Q4 sales +7-9%. YTD FCF $620M (vs $719M). Buybacks $350M YTD. Taco Group Holdings ($1.4B, hydronic heating and cooling incl. data centers) closed Oct 1, 2026, after the Q3 balance sheet: debt added here as +$1.4B (Inference: debt-funded). Stock 52-week range $50.88-107.49."
+
+market:
+  price: 65.63
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 162
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), plus $1.4B Taco purchase on Oct 1"
+  short_term_debt: 0
+  long_term_debt: 2884
+  lease_liabilities: 0
+  cash: 74
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2957, net_income: 356, dividends: , buybacks_net: , equity_end: , d_and_a: 80, capex: 59, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3018, net_income: 359, dividends: , buybacks_net: , equity_end: , d_and_a: 75, capex: 62, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3765, net_income: 553, dividends: , buybacks_net: , equity_end: , d_and_a: 78, capex: 60, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4122, net_income: 481, dividends: , buybacks_net: , equity_end: , d_and_a: 107, capex: 85, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4105, net_income: 623, dividends: , buybacks_net: , equity_end: , d_and_a: 115, capex: 76, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4083, net_income: 625, dividends: , buybacks_net: , equity_end: , d_and_a: 115, capex: 74, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4176, net_income: 654, dividends: , buybacks_net: , equity_end: , d_and_a: 118, capex: 69, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 870   # [Inference] unlevered. 2026 adjusted EPS ~$4.70 × ~164M ≈ $0.77B (FCF ~$0.75-0.8B) + ~$0.06B
+                                   # after-tax interest − ~$0.03B stock pay + ~$0.07B from Taco (guess, TODO: Taco EBITDA).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.16
+  growth_1_5: 0.05                 # [Inference] pool recovers after inventory cut; Taco data-center cooling; buybacks
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

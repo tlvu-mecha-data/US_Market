@@ -6114,3 +6114,4 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Price $26.76 (Webull 2026-12-22), near 52-week high after ~tripling; no news on Webull. Owner earnings ~$36M; EV ~$1.0B (~28x). Expected ~-7.5%/yr.
 - Flat revenue; main risk: hardware tokens fading faster than software grows.
 - Write-up: industries/it_services/OSPN/.
+Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870M (2026 adjusted EPS ~$4.70, plus Taco guess). EV $13.5B incl. $1.4B Taco debt, 15.5x. Exit 16x, MOS 30%. Intrinsic $70.95. Expected ~11%/yr. Pool -18% in Q3 on distributor inventory cut. 20-cent test borderline fail (~12-15c).
