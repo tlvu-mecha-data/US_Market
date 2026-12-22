@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WAFD
+name: WaFd, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $3.21 (7.3x), common book $36.49/share (0.65x) after taking out $300m of preferred stock (Webull's $40.54 includes it), dividend ~$1.08 (4.6%). Fiscal year ends September 30. ROE on start-of-year
+  book 7.4-11.0% FY2017-26 (~9.3%); FY2024-25 near 7.5% after the Luther Burbank deal (shares rose from ~64m to ~81m in 2024, then buybacks). Price down 39% from a 52-week high of $38.81; I found no news
+  explaining the fall.
+market:
+  price: 23.57
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 74.0
+history:
+- year: 2017
+  revenue: null
+  net_income: 1.94
+  dividends: 0.59
+  buybacks_net: null
+  equity_end: 23.0
+- year: 2018
+  revenue: null
+  net_income: 2.4
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 24.14
+- year: 2019
+  revenue: null
+  net_income: 2.61
+  dividends: 0.81
+  buybacks_net: null
+  equity_end: 25.79
+- year: 2020
+  revenue: null
+  net_income: 2.26
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 26.61
+- year: 2021
+  revenue: null
+  net_income: 2.39
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 32.64
+- year: 2022
+  revenue: null
+  net_income: 3.39
+  dividends: 0.97
+  buybacks_net: null
+  equity_end: 34.81
+- year: 2023
+  revenue: null
+  net_income: 3.72
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 37.48
+- year: 2024
+  revenue: null
+  net_income: 2.5
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 36.94
+- year: 2025
+  revenue: null
+  net_income: 2.63
+  dividends: 1.07
+  buybacks_net: null
+  equity_end: 38.88
+- year: 2026
+  revenue: null
+  net_income: 3.21
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 40.54
+financial:
+  bvps: 36.49
+  sustainable_roe: 0.09
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.95
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

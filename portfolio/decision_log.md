@@ -11441,3 +11441,15 @@ Fortune Brands Innovations: moved from Too hard to Watch (high risk) after a fir
 
 ## 2026-12-22 — MPAA — Too hard (Duet, mid/small consumer)
 MPAA (Motorcar Parts of America, Inc.). Too hard: TTM loss; remanufactured car parts with thin, unsteady margins. Not valued. Source: Webull. Details: industries/autos/MPAA/.
+
+## 2026-12-22 — BANC (Banc of California) — Watch, buy $8.35 (Duet)
+- Price $14.55 (Webull close 2026-12-19). Common book $17.99/share after removing $499m preferred (Webull's $21.13 included it). Post-PacWest merger record is short (2023 loss -$11.53/share); assumes 8% ROE. ~10.7% a year at today's price. Write-up: industries/banks/BANC/.
+
+## 2026-12-22 — TBBK (The Bancorp) — Watch, buy $29.12 (Duet)
+- Price $44.76 (Webull close 2026-12-19), book $16.83/share (no preferred), ROE 25-31% 2023-25 from fintech card-program deposits; heavy buybacks. ~8.9% a year at today's price. Write-up: industries/banks/TBBK/.
+
+## 2026-12-22 — HTH (Hilltop Holdings) — Watch, buy $19.82 (Duet)
+- Price $30.95 (Webull close 2026-12-19), book $36.99/share (no preferred), ROE ~8.6% 2016-25 with mortgage-cycle swings. ~11.0% a year at today's price. Write-up: industries/banks/HTH/.
+
+## 2026-12-22 — WAFD (WaFd) — Watch, buy $22.30 (Duet)
+- Price $23.57 (Webull close 2026-12-19), ~6% above the buy price. Common book $36.49/share after removing $300m preferred (Webull's $40.54 included it); ROE ~9.3% FY2017-26; trades at 0.65x common book after a 39% fall with no news found. ~18.6% a year at today's price. Write-up: industries/banks/WAFD/.

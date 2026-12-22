@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HTH
+name: Hilltop Holdings Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $2.39 (12.9x), book $36.99/share (0.84x; no preferred stock), dividend ~$0.88 (2.8%). ROE on start-of-year book 4.9-20% 2016-25 (~8.6%); 2020-21 lifted by a mortgage refinancing boom at PrimeLending,
+  2022-24 near 5% as mortgage volumes collapsed.
+market:
+  price: 30.95
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 56.8
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.48
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 18.98
+- year: 2017
+  revenue: null
+  net_income: 1.36
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 19.92
+- year: 2018
+  revenue: null
+  net_income: 1.28
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 20.83
+- year: 2019
+  revenue: null
+  net_income: 2.44
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 23.2
+- year: 2020
+  revenue: null
+  net_income: 5.01
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 28.28
+- year: 2021
+  revenue: null
+  net_income: 4.61
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 31.95
+- year: 2022
+  revenue: null
+  net_income: 1.6
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 31.49
+- year: 2023
+  revenue: null
+  net_income: 1.69
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 32.58
+- year: 2024
+  revenue: null
+  net_income: 1.74
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 33.71
+- year: 2025
+  revenue: null
+  net_income: 2.64
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 36.42
+financial:
+  bvps: 36.99
+  sustainable_roe: 0.08
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.95
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

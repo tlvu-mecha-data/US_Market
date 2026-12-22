@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TBBK
+name: The Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $5.66 (7.9x), book $16.83/share (2.66x; no preferred stock), no dividend; returns most profit through buybacks (shares down from ~58m in 2021 to ~40m). ROE on start-of-year book 15-31% 2018-25,
+  rising every year since 2019; EPS $0.39 (2017) to $4.92 (2025).
+market:
+  price: 44.76
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 39.9
+history:
+- year: 2016
+  revenue: null
+  net_income: -2.17
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.4
+- year: 2017
+  revenue: null
+  net_income: 0.39
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.81
+- year: 2018
+  revenue: null
+  net_income: 1.55
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.22
+- year: 2019
+  revenue: null
+  net_income: 0.9
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.52
+- year: 2020
+  revenue: null
+  net_income: 1.37
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.1
+- year: 2021
+  revenue: null
+  net_income: 1.88
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.37
+- year: 2022
+  revenue: null
+  net_income: 2.27
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.46
+- year: 2023
+  revenue: null
+  net_income: 3.49
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.17
+- year: 2024
+  revenue: null
+  net_income: 4.29
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.69
+- year: 2025
+  revenue: null
+  net_income: 4.92
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.29
+financial:
+  bvps: 16.83
+  sustainable_roe: 0.22
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
