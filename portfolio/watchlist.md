@@ -1542,6 +1542,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CUZ](../industries/real_estate/CUZ/research.md) | real_estate | neutral | $29.26 | 2026-12-19 | $13.62 | **$2.37** | 1135.8% above | 1.7% | 2.7% | — | EV/OE 20.0x | 2026-12-22 |
 |  | [KE](../industries/tech_hardware/KE/research.md) | tech_hardware | neutral | $18.37 | 2026-12-22 | $14.95 | **$1.48** | 1139.3% above | -3.7% | — | -2.7% | EV/OE 15.7x | 2026-12-22 |
 |  | [HSIC](../industries/healthcare_services/HSIC/research.md) | healthcare_services | neutral | $86.10 | 2026-12-21 | $42.13 | **$6.09** | 1313.7% above | -1.9% | 13.7% | -0.8% | EV/OE 24.6x | 2026-12-22 |
+|  | [RPD](../industries/software/RPD/research.md) | software | neutral | $20.19 | 2026-12-22 | $2.37 | **$1.42** | 1321.8% above | -22.7% | — | — | EV/OE 55.4x | 2026-12-22 |
 |  | [CSV](../industries/business_services/CSV/research.md) | business_services | positive | $32.61 | 2026-12-21 | $32.12 | **$2.10** | 1449.9% above | 4.8% | 22.8% | — | EV/OE 14.3x | 2026-12-22 |
 |  | [CCU](../industries/beverages/CCU/research.md) | beverages | neutral | $9.55 | 2026-12-21 | $7.36 | **$0.59** | 1523.1% above | -0.6% | 10.7% | — | EV/OE 15.9x | 2026-12-22 |
 |  | [VEON](../industries/telecom_cable/VEON/research.md) | telecom_cable | neutral | $75.71 | 2026-12-22 | $119.55 | **$4.21** | 1698.6% above | 0.6% | — | — | EV/OE 11.5x | 2026-12-22 |

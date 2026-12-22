@@ -11631,3 +11631,8 @@ Brightstar Lottery (formerly IGT). Lottery licences, $4.4B debt, $1.1B outside p
 - Price $25.76 (Webull 2026-12-22). Second look: internet phone service for homes and small businesses at ~52.3x owner earnings (was Too hard). Expected ~-17%/yr.
 - Main risk: customers dropping home and office phone lines.
 - Write-up: industries/telecom_cable/OOMA/.
+
+## 2026-12-22 — RPD (Rapid7) — Watch, buy price $1.42 (Duet)
+- Price $20.19 (Webull 2026-12-22). Second look: cyber-security detection and vulnerability software at ~55.4x owner earnings (was Too hard). Expected ~-23%/yr.
+- Main risk: refinancing the notes while growth is flat.
+- Write-up: industries/software/RPD/.
