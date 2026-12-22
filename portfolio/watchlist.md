@@ -488,6 +488,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IPGP](../industries/semiconductors/IPGP/research.md) | semiconductors | headwind | $66.39 | 2026-12-22 | $49.34 | **$29.60** | 124.3% above | -2.7% | — | -58.1% | EV/OE 22.4x | 2026-12-22 |
 |  | [DIS](../industries/media_entertainment/DIS/research.md) | media_entertainment | headwind | $130.73 | 2026-12-21 | $109.44 | **$58.18** | 124.7% above | 4.5% | 6.5% | 49.0% | EV/OE 21.5x | 2026-12-21 |
 |  | [ALAB](../industries/semiconductors/ALAB/research.md) | semiconductors | tailwind | $206.28 | 2026-12-22 | $153.00 | **$91.80** | 124.7% above | 2.8% | — | — | EV/OE 61.2x | 2026-12-22 |
+|  | [MAS](../industries/building_construction/MAS/research.md) | building_construction | neutral | $77.24 | 2026-12-21 | $60.16 | **$34.35** | 124.9% above | 4.7% | — | -9.7% | EV/OE 20.2x | 2026-12-22 |
 |  | [TNET](../industries/business_services/TNET/research.md) | business_services | neutral | $60.57 | 2026-12-21 | $47.44 | **$26.92** | 125.0% above | 4.5% | 118.2% | — | EV/OE 15.9x | 2026-12-22 |
 |  | [VRTX](../industries/pharma_biotech/VRTX/research.md) | pharma_biotech | neutral | $524.96 | 2026-12-18 | $333.26 | **$233.28** | 125.0% above | 1.6% | 21.4% | 14.7% | EV/OE 33.4x | 2026-12-21 |
 |  | [TMUS](../industries/telecom_cable/TMUS/research.md) | telecom_cable | headwind | $168.55 | 2026-12-21 | $148.56 | **$74.89** | 125.0% above | 7.6% | 11.1% | — | EV/OE 16.1x | 2026-12-21 |

@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MAS"
+name: "Masco Corporation"
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Delta and Hansgrohe faucets, Behr paint (sold at Home Depot); repair-and-remodel demand; negative book equity from buybacks; Home Depot concentration; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Masco Q3 2026 results (8-K Ex. 99, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 sales $1,966M (+3%), GAAP EPS $1.17, adjusted $1.19 (+23%). Plumbing margin 19.1% adjusted (from 15.9%), Decorative 20.1%. 2026 adjusted EPS raised to $4.65-4.75 (GAAP $4.51-4.61). Buybacks $852M in 9 months (vs $354M). Bristan sold ($60M). Net debt ~$2.64B. Minority interest $256M (Hansgrohe minority). Shareholders' equity negative (-$449M) after years of buybacks."
+
+market:
+  price: 77.24
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 195
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2
+  long_term_debt: 3245
+  lease_liabilities: 0
+  cash: 610
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 256
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 6707, net_income: 929, dividends: , buybacks_net: , equity_end: , d_and_a: 171, capex: 162, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 7188, net_income: 1215, dividends: , buybacks_net: , equity_end: , d_and_a: 135, capex: 114, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 8375, net_income: 406, dividends: , buybacks_net: , equity_end: , d_and_a: 151, capex: 128, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 8680, net_income: 842, dividends: , buybacks_net: , equity_end: , d_and_a: 145, capex: 224, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 7967, net_income: 908, dividends: , buybacks_net: , equity_end: , d_and_a: 149, capex: 243, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7828, net_income: 822, dividends: , buybacks_net: , equity_end: , d_and_a: 150, capex: 168, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 7562, net_income: 810, dividends: , buybacks_net: , equity_end: , d_and_a: 148, capex: 156, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 900   # [Inference] unlevered. 2026 adjusted EPS ~$4.70 × ~195M ≈ $0.92B (FCF 2025 $0.87B) + ~$0.08B after-tax
+                                   # interest − ~$0.05B stock pay − ~$0.05B for a normal remodel year (margins at a high).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.24
+  growth_1_5: 0.05                 # [Inference] remodel demand flat to low growth, pricing, buybacks
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
