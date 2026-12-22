@@ -7321,3 +7321,9 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 - Why: Outback owner; operating profit before one-offs down from ~$390M (FY2021) to ~$136M TTM on flat sales; dividend suspended; $777M debt plus ~$1.1B leases.
 - Revisit: profit before one-offs back above ~$300M for two years, or debt below ~$400M.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — JAZZ (Jazz Pharmaceuticals) — Watch at $84.96 (Duet)
+- Decision: Watch, high risk. Buy price $84.96 vs $239.32 (Dec 21 close); ~1.6% a year at today's price; intrinsic ~$207.
+- Why: ~$1.4B operating cash flow, but frequent debt-funded drug deals, sleep franchise generics, GAAP losses in 3 of 5 years; fails 20c test.
+- Method: unlevered owner earnings ~$1.2B, EV/OE 15x, growth 3%, exit 12x, MOS 40%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

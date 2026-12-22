@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "JAZZ"
+name: "Jazz Pharmaceuticals"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # sleep franchise (Xywav/Xyrem) faces generics; keeps buying drugs with debt; GAAP results swing with deal charges; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, indicators and Q3 2026 balance sheet; Jazz Q3 2026 results (Nov 2026, via StockStory summary); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Irish-domiciled, US-run. Products: Xywav and Xyrem (sleep disorders; Xyrem generics already selling), Epidiolex (epilepsy, from the $7.2B GW Pharma deal in 2021), oncology (Rylaze, Zepzelca, Ziihera, Modeyso from the 2025 Chimerix deal) [Inference: product list from memory]. Revenue $2.16B (2019) -> $4.27B (2025); GAAP net loss $356M in 2025 after $948M of charges. Operating cash flow ~$1.36-1.40B a year (2024-2025). Q3 2026: revenue $1.24B (+10%); adjusted EPS -$3.88, which points to a large in-process R&D charge from a deal [Inference]; 2026 revenue guide raised to ~$4.81B midpoint [Reference]. Debt $5.57B, cash and investments $2.86B."
+
+market:
+  price: 239.32
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 64
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1017
+  long_term_debt: 4552
+  lease_liabilities: 0
+  cash: 2036
+  short_term_investments: 820
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 2162, net_income: 523, dividends: 0, buybacks_net: 244, equity_end: 3131, d_and_a: 370, capex: 182, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2364, net_income: 239, dividends: 0, buybacks_net: 47, equity_end: 3681, d_and_a: 278, capex: 379, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3094, net_income: -330, dividends: 0, buybacks_net: -135, equity_end: 3937, d_and_a: 552, capex: 46, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3659, net_income: -224, dividends: 0, buybacks_net: -98, equity_end: 3075, d_and_a: 629, capex: 498, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3834, net_income: 415, dividends: 0, buybacks_net: 223, equity_end: 3782, d_and_a: 639, capex: 43, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4069, net_income: 560, dividends: 0, buybacks_net: 291, equity_end: 4119, d_and_a: 660, capex: 48, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4268, net_income: -356, dividends: 0, buybacks_net: 17, equity_end: 4288, d_and_a: 696, capex: 210, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1200   # UNLEVERED [Inference]. Operating cash flow ~$1.4B less capex ~$0.1B less ~$0.3B a year for the drugs it keeps buying (pharma rule) = ~$1.0B;
+                                    # plus after-tax interest ~$0.2B (debt in EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.03                  # [Inference] oncology growth vs oxybate generics
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 12                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
