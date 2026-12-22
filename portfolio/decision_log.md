@@ -5093,3 +5093,13 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — AMRX (Amneal) — Watch at $1.97 (Duet mid/small lane)
 - Price $21.84 (close 2026-12-21); about −4%/yr. Generic drugs, $3.19B debt (~5x operating income), GAAP profit thin, fails 20c. EV ~22x owner earnings ~$500m.
+
+## 2026-12-22 — VVV (Valvoline) — Watch at $8.62 (Duet)
+
+- Decision: Watch. Buy price $8.62 (20%-a-year price with a 16x exit; intrinsic $25.00 less 30% is $17.50). Price $37.76 (2026-12-21);
+  intrinsic below price; ~1.5%/yr expected.
+- Why: steady quick-lube growth (revenue $1.04B FY2021 -> $2.06B FY2026 with Breeze); but ~24x owner earnings, debt ~$2.0B after the Breeze
+  purchase, FY2026 GAAP income $86M after one-offs, long-term EV risk.
+- Method: EV/owner earnings ~$285M unlevered; EV $6.7B = 23.7x; growth 8%/5%/2%, exit 16x, MOS 30%.
+- Review on: Q1 FY2027 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

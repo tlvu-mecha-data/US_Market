@@ -1103,8 +1103,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-29 | ~~MTN~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1.40 (price $125.97; intrinsic $45.39, ~-1%/yr); falling profit, debt, payout above earnings | 2026-12-22 |
 | CDS-30 | ~~BC~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.18 (price $69.51; intrinsic $56.68, ~2%/yr); boating cycle, write-downs | 2026-12-22 |
 | CDS-31 | ~~GTX~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy price $6.80 (price $22.80; intrinsic $14.97, ~-1%/yr); EV shift, debt | 2026-12-22 |
-| CDS-32 | VVV | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Valvoline | 2026-12-22 |
-| CDS-33 | ABG | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: ASBURY AUTOMOTIVE GROUP INC | 2026-12-22 |
+| CDS-32 | ~~VVV~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.62 (price $37.76; intrinsic $25.00, ~1.5%/yr); 24x, debt after Breeze | 2026-12-22 |
+| CDS-33 | ABG | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: ASBURY AUTOMOTIVE GROUP INC | 2026-12-22 |
 | CDS-34 | SIG | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: SIGNET JEWELERS LTD | 2026-12-22 |
 | CDS-35 | ASO | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Academy Sports & Outdoors, Inc. | 2026-12-22 |
 | CDS-36 | THO | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: THOR INDUSTRIES INC | 2026-12-22 |

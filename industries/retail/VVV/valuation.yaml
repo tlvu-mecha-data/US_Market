@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VVV"
+name: "Valvoline Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # quick-lube service shops (Valvoline Instant Oil Change, ~2,000+ company and ~1,000+ franchised [Reference],
+                           # plus Breeze Autocare bought in FY2026); fewer oil changes as cars go electric over time; debt ~$2.0B
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 30 Sep) and quarters to Q4 FY2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Sold the Global Products (lubricants) business in FY2023 for ~$2.65B [Reference] and bought back ~$1.5B of stock; now pure retail services. FY2026: revenue $2.06B (+21%, Breeze purchase ~$600M in investing cash flow), net income $86M after one-off charges (Q1 tax and other charges, Q4 ~$36M). Debt rose to ~$1.97B incl. $330M finance leases."
+
+market:
+  price: 37.76             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 128.3  # FY2026 diluted average
+
+balance_sheet:
+  period: "Q4 FY2026 (30 Sep 2026)"
+  short_term_debt: 21
+  long_term_debt: 1944     # incl. $330M finance leases
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 163
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1037, net_income: 200, dividends: 91, buybacks_net: 127, equity_end: 135, d_and_a: 92, capex: 144, sbc: , interest_expense: 108, other_adjustments: 0}
+  - {year: 2022, revenue: 1236, net_income: 109, dividends: 89, buybacks_net: 143, equity_end: 307, d_and_a: 71, capex: 132, sbc: , interest_expense: 69, other_adjustments: 21}
+  - {year: 2023, revenue: 1444, net_income: 199, dividends: 22, buybacks_net: 1525, equity_end: 203, d_and_a: 89, capex: 181, sbc: , interest_expense: 38, other_adjustments: 33}
+  - {year: 2024, revenue: 1619, net_income: 215, dividends: 0, buybacks_net: 227, equity_end: 186, d_and_a: 106, capex: 224, sbc: , interest_expense: 72, other_adjustments: 0}
+  - {year: 2025, revenue: 1710, net_income: 215, dividends: 0, buybacks_net: 77, equity_end: 339, d_and_a: 119, capex: 259, sbc: , interest_expense: 74, other_adjustments: 0}
+  - {year: 2026, revenue: 2064, net_income: 88, dividends: 0, buybacks_net: 0, equity_end: 427, d_and_a: 149, capex: 228, sbc: , interest_expense: 114, other_adjustments: 71}
+
+assumptions:
+  normalized_owner_earnings: 285   # UNLEVERED. Normal operating income ~$380M including Breeze (FY2026 $289M + ~$71M one-off charges; FY2025 $390M
+                                   # incl. refranchising gains) x (1 - 25% tax). Net income history is continuing operations. Capex above D&A
+                                   # (~$80M) opens new shops [Inference]; upkeep taken at D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] ~6-8% new shops + same-store sales growth, minus some decline as EVs spread
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30               # no dividend since FY2023; buybacks paused in FY2026 while paying down Breeze debt
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
