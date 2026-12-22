@@ -1059,8 +1059,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M107 | ~~ATEX~~ | telecom_cable | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M108 | ~~NLST~~ | semiconductors | see industry | Duet | done | Too hard: unpredictable cash flow | 2026-12-22 |
 | M109 | ~~NCNO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M110 | UCTT | semiconductors | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 64.7); Ultra Clean Holdings, Inc., $1.76B | 2026-12-22 |
-| M111 | DBD | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 23.7); DIEBOLD NIXDORF, Inc, $1.70B | 2026-12-22 |
+| M110 | ~~UCTT~~ | semiconductors | see industry | Duet | done | Watch, buy $4.45 vs $36.73 (~-6%/yr) | 2026-12-22 |
+| M111 | DBD | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 23.7); DIEBOLD NIXDORF, Inc, $1.70B | 2026-12-22 |
 | M112 | ~~WOLF~~ | semiconductors | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
 | M113 | ~~PDFS~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M114 | ~~RPD~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |

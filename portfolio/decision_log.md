@@ -7288,3 +7288,8 @@ Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered ow
 - April 2026 short-seller claims (Muddy Waters, Callisto) that 20-40% of revenue comes from unregulated/illegal sportsbooks; unresolved in what we read. Thin GAAP profit; founder control.
 - Reference $6.89 vs price $13.58. Duet consumer lane (row 92k).
 Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4.4B (2026 adjusted EBITDA ~$6.6B), not the $16-17B FCF boosted by deposits. EV $222B, 50x. Growth 18% yrs 1-5, 8% yrs 6-10, exit 25x, MOS 30%. Intrinsic $522.96. Expected ~5.1%/yr. Backlog $197B; Trench ~$9B pending.
+
+## 2026-12-22 — UCTT (Ultra Clean) — Watch, buy price $4.45 (Duet)
+- Price $36.73 (Webull 2026-12-22). Mid-cycle owner earnings ~$90M; EV ~$2.2B (~24x); $635M debt. Expected ~-6%/yr.
+- Main risk: chip-equipment makers cutting orders or bringing work in-house.
+- Write-up: industries/semiconductors/UCTT/.
