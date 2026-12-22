@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] after 2026 purchases (Q3 2026 sales 541 vs 301 in Q4 2025; goodwill now 1,854). Q3 2026 operating profit 77
+# + one-offs 1 + amortisation ~23 = ~101 before amortisation; ~90 a quarter assumed = ~360 a year, x (1-0.25) = ~270 - stock pay
+# ~15 (est.) = ~255. Shares 31.8M diluted (28.1M outstanding; difference not checked).
+ticker: VSEC
+name: VSE Corporation
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Aircraft parts distribution and engine and component repair for business,
+  general and commercial aviation [Reference]. Sold its fleet and government units in 2024-2025. Grows by buying businesses paid with new
+  shares and debt (shares ~12.6M in 2021 to ~31.8M diluted). Debt 960 vs cash 66; inventory 893.
+market:
+  price: 206.54
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 31.8
+balance_sheet:
+  short_term_debt: 32
+  long_term_debt: 928
+  lease_liabilities: 0
+  cash: 66
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 669, net_income: 28, dividends: 5, buybacks_net: 0, equity_end: 480, d_and_a: 16, capex: 0, sbc: 0}
+- {year: 2023, revenue: 544, net_income: 39, dividends: 6, buybacks_net: 0, equity_end: 750, d_and_a: 12, capex: 0, sbc: 0}
+- {year: 2024, revenue: 786, net_income: 15, dividends: 7, buybacks_net: 0, equity_end: 980, d_and_a: 18, capex: 0, sbc: 0}
+- {year: 2025, revenue: 1112, net_income: 12, dividends: 8, buybacks_net: 0, equity_end: 1500, d_and_a: 26, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 255
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.10
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

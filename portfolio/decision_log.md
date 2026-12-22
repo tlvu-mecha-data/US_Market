@@ -7599,3 +7599,6 @@ Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Price $4.12 (Webull 2026-12-22). Owner earnings ~$37M; EV ~$0.54B (~14.5x); no debt. Expected ~5.5%/yr.
 - Main risk: AI tools and cheaper rivals taking new-business filings.
 - Write-up: industries/it_services/LZ/.
+## 2026-12-22 — VSEC — Watch $92.37 vs $206.54; ~29x estimated owner earnings; ~4%/yr; 20c not meaningful (share-funded growth)
+- Biggest risk: price; growth funded by new shares and debt; 2026 purchases not yet proven
+- Write-up: see the company folder (Duet mid/small cap lane).
