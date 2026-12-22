@@ -31,3 +31,12 @@ Financial model: book $30.58 per ADR, sustainable ROE 9%, normal EPS $2.75, grow
 
 ## 6. Decision
 Watch at $17.53. Not a great bank, but cheap: 0.68x book, about 18% above the buy price. Closest name in this lane so far.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Fact, Webull Q3 2026 balance sheet] Shareholders' equity £77.1B including £12.0B of other equity instruments (AT1);
+  13,379M shares; common book about 486p a share ($25.82 per ADR) [Inference].
+- [Reference: Grafa, investegate summary] Q3 2026 pre-tax profit £2.3B (+12%), EPS 12.3p, RoTE 11.7% (13.8% for nine months),
+  CET1 14.2%, new £500M buyback; motor-finance provision raised by £235M [Reference: AJ Bell].
+- Correction: the model now uses common book ($25.82) with ROE 10.5% on it (was $30.58 and 9%).
+  **Buy price changed from $17.53 to $16.48**; price $20.745 (Dec 22), 26% above; ~14% a year.
+- What could go wrong: investment-bank trading losses, US card credit, more motor-finance costs, UK rate cuts.

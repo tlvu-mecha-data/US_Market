@@ -31,3 +31,13 @@ Financial model: book $14.58 per ADR, sustainable ROE 13%, normal EPS $1.85, gro
 
 ## 6. Decision
 Watch at $12.79. Returns are now the best of the UK banks, and the price is about 1x book, so it needs only a ~15% fall.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Fact: NatWest financial review 2025, company PDF] TNAV 384p per share; owners' equity £42,599M; 7,995M shares; profit to
+  ordinary holders £5,479M (68.5p a share); RoTE 19.2%; paid-in equity (AT1) coupons £352M.
+- [Reference: Q3 2026 via kalkine] Attributable profit £1,532M, EPS 19.3p, RoTE 21.6% (20.2% for nine months), CET1 13.5%,
+  loan impairments 21bp.
+- Correction: Webull's book per ADR ($14.58) includes the AT1 bonds; common book is about $12.70 per ADR [Inference: ~£5B AT1
+  from the coupon]. On that book the return is about 15%, so sustainable ROE raised from 13% to 15%.
+  **Buy price changed from $12.79 to $12.02**; price $15.05 (Dec 22), 25% above; ~14% a year.
+- What could go wrong: Bank of England rate cuts squeeze margins, UK housing and business credit, bank taxes.
