@@ -1,0 +1,63 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DKS"
+name: "Dick's Sporting Goods, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US sporting goods chain; bought Foot Locker (closed Sept 2025 [Reference]) whose sales and margins
+                           # are weak; debt-funded buyback in 2026 (debt $1.9B -> $2.9B, shares ~91M -> 82.6M); Nike dependence
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) and quarters to Q3 FY2026 (31 Oct 2026); data.sec.gov not used; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. FY2025 includes Foot Locker for part of the year: revenue $13.4B -> $17.2B, net income $1,165M -> $849M (one-off costs $164M pre-tax). TTM net income $925M; Q3 FY2026 net income $161M vs $315M in Q2. Treasury stock +$1.05B Jan-Oct 2026 while debt rose $0.99B. TODO: Q3 release for Foot Locker trends and guidance."
+
+market:
+  price: 129.50            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 84.0   # 82.6M outstanding 31 Oct 2026 (Q3 diluted average 86.2M, falling with buybacks)
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 2895
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 464
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 8437, net_income: 320, dividends: 89, buybacks_net: 323, equity_end: 1904, d_and_a: 244, capex: 198, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 8751, net_income: 297, dividends: 98, buybacks_net: 397, equity_end: 1732, d_and_a: 270, capex: 217, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 9584, net_income: 530, dividends: 107, buybacks_net: -143, equity_end: 2340, d_and_a: 326, capex: 224, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 12293, net_income: 1520, dividends: 603, buybacks_net: 1118, equity_end: 2102, d_and_a: 323, capex: 308, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 12368, net_income: 1043, dividends: 163, buybacks_net: 435, equity_end: 2525, d_and_a: 365, capex: 364, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 12984, net_income: 1047, dividends: 351, buybacks_net: 633, equity_end: 2617, d_and_a: 394, capex: 587, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 13443, net_income: 1165, dividends: 362, buybacks_net: 245, equity_end: 3198, d_and_a: 400, capex: 803, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 17215, net_income: 849, dividends: 414, buybacks_net: 346, equity_end: 5540, d_and_a: 489, capex: 1137, sbc: , interest_expense: 0, other_adjustments: 120}  # ~$164M pre-tax deal/one-off costs added back
+  # FY2025 equity jump: shares issued for Foot Locker [Inference from APIC +$2.2B]
+
+assumptions:
+  normalized_owner_earnings: 1000  # UNLEVERED. TTM net income $925M incl. one-off costs (~$100M pre-tax in Q1 FY2026); normal ~$950M
+                                   # with Foot Locker still weak; add after-tax interest ~$60M; maintenance capex ~ D&A (~$560M);
+                                   # capex above that ($0.5B+) builds House of Sport stores.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.04                 # [Inference] House of Sport stores and Foot Locker turnaround vs weak footwear demand
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.75               # [Fact-based] dividend $5.00/yr (~$415M) + buybacks
+  holding_years: 5
+  exit_ev_oe: 12                   # [Inference] specialty retail through the cycle
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

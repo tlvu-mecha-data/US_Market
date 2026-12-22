@@ -161,6 +161,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ENSG](../industries/healthcare_services/ENSG/research.md) | healthcare_services | neutral | $194.11 | 2026-12-17 | $168.29 | **$100.98** | 92.2% above | 6.8% | 20.3% | 16.5% | EV/OE 29.0x | 2026-12-19 |
 |  | [NWSA](../industries/media_entertainment/NWSA/research.md) | media_entertainment | headwind | $26.42 | 2026-12-21 | $20.69 | **$13.70** | 92.9% above | 4.2% | 6.8% | 24.5% | EV/OE 21.0x | 2026-12-21 |
 |  | [DASH](../industries/internet_platforms/DASH/research.md) | internet_platforms | tailwind | $175.56 | 2026-12-21 | $151.62 | **$90.97** | 93.0% above | 7.3% | — | — | EV/OE 49.8x | 2026-12-22 |
+|  | [DKS](../industries/retail/DKS/research.md) | retail | neutral | $129.50 | 2026-12-21 | $137.57 | **$67.00** | 93.3% above | 7.4% | 45.4% | 22.3% | EV/OE 13.6x | 2026-12-22 |
 |  | [TJX](../industries/retail/TJX/research.md) | retail | neutral | $138.80 | 2026-12-17 | $102.44 | **$71.71** | 93.6% above | 5.2% | 63.4% | 271.4% | EV/OE 27.1x | 2026-12-18 |
 |  | [SYK](../industries/medical_devices/SYK/research.md) | medical_devices | tailwind | $290.88 | 2026-12-17 | $289.58 | **$150.20** | 93.7% above | 6.4% | 16.4% | 23.9% | EV/OE 22.1x | 2026-12-18 |
 |  | [ODFL](../industries/transportation/ODFL/research.md) | transportation | neutral | $167.68 | 2026-12-17 | $123.63 | **$86.54** | 93.8% above | 7.8% | 30.9% | 30.4% | EV/OE 28.8x | 2026-12-18 |

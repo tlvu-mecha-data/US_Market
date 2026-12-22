@@ -3238,3 +3238,12 @@ Format:
 ## 2026-12-22 — CRWD — Too hard (reference $16.81)
 - Biggest risk: Stock pay eats nearly all cash flow
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — DKS (Dick's Sporting Goods) — Watch at $67.00 (Duet)
+
+- Decision: Watch. Buy price $67.00 (20%-a-year price with a 12x exit; intrinsic $137.57 less 30% is $96.30). Price $129.50
+  (2026-12-21); ~7.4%/yr expected.
+- Why: leading US sporting goods chain, EPS tripled since FY2019, passes 20c (22c); but Foot Locker (bought 2025) dragging profit,
+  2026 buyback funded with debt ($1.9B -> $2.9B), capex $1.1B a year.
+- Method: EV/owner earnings ~$1.0B unlevered; EV $13.5B = 13.6x; growth 4%, 75% paid out, exit 12x, MOS 30%. Webull only.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
