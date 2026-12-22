@@ -6135,3 +6135,10 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Review on: Q4 2026 results (Feb 2027).
 ## 2026-12-22 — OMCL (Omnicell) — Watch at $19.14 (Duet small cap / foreign lane)
 - Price $32.75 (close 2026-12-21); ~4.6%/yr. Profit recovering from near zero (2022-25); net cash; EV ~16x owner earnings ~$80m. Fails 20c.
+
+## 2026-12-22 — EL (The Estee Lauder Companies) — Watch at $25.57 (Duet)
+- Decision: Watch. Buy price $25.57 vs $104.33 (Dec 21 close); ~-3% a year at today's price; intrinsic ~$50.
+- Why: recovery under way (organic +6%, FY2027 adjusted EPS guide $3.20-3.45) but price ~35x owner earnings; ROE ~9%; 20c n/a.
+- Method: unlevered owner earnings ~$1.3B, growth 8% then 5%, exit 18x, MOS 30%.
+- Review on: Q2 FY2027 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EL"
+name: "The Estee Lauder Companies"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # prestige beauty leader recovering from China/travel-retail slump; margins half of past levels; restructuring every year; Lauder family controls votes; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (June years), indicators and Q1 FY2027 balance sheet; Estee Lauder Q1 FY2027 results release (2 Nov 2026, company site); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Filed under food_household (household and personal products). FY2022 peak: revenue $17.7B, net income $2.39B. FY2025 net loss $1.13B (write-downs, restructuring); FY2026 revenue $15.05B, net income $182M, adjusted EPS ~$1.76 (Webull normalized). Q1 FY2027 (Sep 2026): net sales $3.72B (+6% organic); Asia/Pacific +10%, China +9%; adjusted operating margin 12.1%; adjusted EPS $0.72 [Reference]. FY2027 guide raised: organic sales +4-5.5%, adjusted operating margin 12.9-13.7%, adjusted EPS $3.20-3.45; restructuring ~$0.44-0.50 a share excluded [Reference]. Dividend cut to $0.35/quarter in 2025. Debt $7.25B, cash $3.20B."
+
+market:
+  price: 104.33
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 366
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 503
+  long_term_debt: 6748
+  lease_liabilities: 1800        # [Inference] operating leases (stores and offices), not split out by Webull
+  cash: 3198
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 14863, net_income: 1785, dividends: 609, buybacks_net: 1363, equity_end: 4495, d_and_a: 557, capex: 744, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 14294, net_income: 684, dividends: 503, buybacks_net: 713, equity_end: 4005, d_and_a: 611, capex: 623, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 16215, net_income: 2870, dividends: 753, buybacks_net: 518, equity_end: 6160, d_and_a: 651, capex: 637, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 17737, net_income: 2390, dividends: 840, buybacks_net: 2158, equity_end: 5715, d_and_a: 727, capex: 1040, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 15937, net_income: 1006, dividends: 925, buybacks_net: 183, equity_end: 5640, d_and_a: 744, capex: 1100, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 15609, net_income: 390, dividends: 947, buybacks_net: -5, equity_end: 5350, d_and_a: 825, capex: 919, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 14323, net_income: -1133, dividends: 618, buybacks_net: 20, equity_end: 3866, d_and_a: 829, capex: 602, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 15049, net_income: 182, dividends: 508, buybacks_net: 17, equity_end: 3840, d_and_a: 796, capex: 457, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1300   # UNLEVERED [Inference]. FY2027 adjusted EPS ~$3.33 x 365m = ~$1.22B; less ~half of the restructuring that keeps recurring (~$85M);
+                                    # plus after-tax net interest ~$0.18B (debt in EV, cash taken off); capex ~4% of sales, below D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                  # [Inference] sales +4-5% plus margin recovery toward ~15%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50                # dividend $1.40/share (~40% of adjusted profit)
+  holding_years: 5
+  exit_ev_oe: 18                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
