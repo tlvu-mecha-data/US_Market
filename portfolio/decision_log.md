@@ -8044,3 +8044,8 @@ Watch, buy price $20.65 vs $58.18 (Dec 21 close). P/B-ROE: common BVPS US$30.27,
 ## 2026-12-22 — WOR — Watch $33.36 vs $66.61; ~20x owner earnings; ~4%/yr; ~60% of pre-tax profit from joint ventures
 - Biggest risk: reliance on joint ventures; slow building demand
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — STNE (StoneCo) — Watch (at buy price), buy price $7.24 (Duet)
+- Price $7.29 (Webull 2026-12-22). Book $7.76/share, sustainable ROE ~18%; price within 1% of buy. Expected ~20%/yr.
+- Main risk: Brazil's interest rates and currency, and price wars in payments.
+- Write-up: industries/it_services/STNE/.
