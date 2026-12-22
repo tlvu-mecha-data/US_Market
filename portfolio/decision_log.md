@@ -6555,3 +6555,7 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900M (2026 adjusted EPS $4.65-4.75). EV $18.2B, 20x. Exit 16x, MOS 30%. Intrinsic $60.16. Expected ~4.7%/yr. Sales down from $8.7B (2022) to $7.6B (2025); buybacks $852M in 9 months; negative book equity. Fails 20-cent test (~11c).
 ## 2026-12-22 — NVO (Novo Nordisk) — Watch at $16.71 (Duet foreign lane)
 - Price $38.14; ~17x owner earnings ~$10.8bn assumed flat; profit falling in 2026 on US prices and Lilly. High risk, MOS 35%. ~1.4%/yr.
+## 2026-12-22 — MRNA (Moderna) — Too hard (Duet)
+- Decision: Too hard (no steady profit). What-if intrinsic ~$79 vs $245.66 (Dec 21 close), assuming $1B profit growing 15%.
+- Why: losses every year since 2023; price rests on an unapproved cancer vaccine shared with Merck after the Aug 2026 Phase 3 result.
+- Review on: approval decision and first sales.
