@@ -8041,3 +8041,6 @@ Watch, buy price $20.65 vs $58.18 (Dec 21 close). P/B-ROE: common BVPS US$30.27,
 - Price $40.53 (Webull 2026-12-22). Owner earnings ~$192M; EV ~$2.2B (~11.5x); growth stalled. Expected ~4.9%/yr.
 - Main risk: AI tools cutting demand for outsourced software work.
 - Write-up: industries/it_services/GLOB/.
+## 2026-12-22 — WOR — Watch $33.36 vs $66.61; ~20x owner earnings; ~4%/yr; ~60% of pre-tax profit from joint ventures
+- Biggest risk: reliance on joint ventures; slow building demand
+- Write-up: see the company folder (Duet mid/small cap lane).

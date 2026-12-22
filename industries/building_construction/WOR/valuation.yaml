@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] last four quarters operating profit ~88 + one-offs ~5 + share of joint-venture profit ~139 (WAVE ceilings,
+# ClarkDietrich; paid out in cash) = ~232 pre-tax x (1-0.24) = ~176 + deal amortisation ~20 - stock pay ~20 = ~176.
+# Capex ~56 vs D&A ~57.
+ticker: WOR
+name: Worthington Enterprises, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (May years), FY2027 Q1-Q2 quarters and Nov 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Building products (water heater and HVAC tanks, ceiling and metal framing
+  joint ventures) and consumer products (propane cylinders, camping and tools) [Reference]. Split off its steel business in Dec 2023,
+  so years before FY2024 are not comparable [Reference]. About 60% of pre-tax profit comes from joint ventures [Fact].
+market:
+  price: 66.61
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 49.2
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 299
+  lease_liabilities: 0
+  cash: 76
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2025, revenue: 1154, net_income: 96, dividends: 34, buybacks_net: 35, equity_end: 960, d_and_a: 48, capex: 51, sbc: 0}
+- {year: 2026, revenue: 1381, net_income: 156, dividends: 37, buybacks_net: 50, equity_end: 1040, d_and_a: 57, capex: 56, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 176
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

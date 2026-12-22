@@ -930,9 +930,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-150 | ~~CSTM~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $3.50 on mid-cycle profit (price $21.48, ~3%/yr) | 2026-12-22 |
 | IMS-151 | ~~INSW~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: tanker shipping, ROE -18% to 35% (as in the transportation study); no deep dive | 2026-12-22 |
 | IMS-152 | ~~HTO~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.92 (price $54.31, ~6.5%/yr) | 2026-12-22 |
-| IMS-153 | WOR | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: WORTHINGTON ENTERPRISES, INC., public float $1.8B | 2026-12-22 |
+| IMS-153 | ~~WOR~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $33.36 (price $66.61, ~4%/yr) | 2026-12-22 |
 | IMS-154 | ~~ARCB~~ | transportation | neutral | Duet | done | Done 2026-12-22: Skipped: already Too hard in the transportation study (margin 2%, retained test ~0c); no deep dive | 2026-12-22 |
-| IMS-155 | GBX | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: GREENBRIER COMPANIES INC, public float $1.7B | 2026-12-22 |
+| IMS-155 | GBX | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: GREENBRIER COMPANIES INC, public float $1.7B | 2026-12-22 |
 | IMS-156 | MTRN | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: MATERION Corp, public float $1.7B | 2026-12-22 |
 | IMS-157 | HNI | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: HNI CORP, public float $1.7B | 2026-12-22 |
 | IMS-158 | NWN | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Northwest Natural Holding Co, public float $1.6B | 2026-12-22 |
