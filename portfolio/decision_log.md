@@ -4312,3 +4312,6 @@ Format:
 - Price $27.73 (Webull 2026-12-22). Owner earnings ~$290M unlevered, acquired amortization added back [Inference]; EV ~$6.7B = ~23x. Growth 10%/7%, exit 18x, MOS 30%: intrinsic $27, ~8%/yr expected.
 - Main risk: buyout debt ~$1.46B and private-equity owners selling; growth partly bought.
 - Write-up: `industries/it_services/WAY/`.
+## 2026-12-22 — EBAY — Watch, buy price $31.07
+- Biggest risk: Shrinking buyer base; Amazon and Temu
+- Write-up: see the company folder (Duet tech lane).

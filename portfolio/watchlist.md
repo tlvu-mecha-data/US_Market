@@ -538,6 +538,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TPL](../industries/energy/TPL/research.md) | energy | neutral | $276.13 | 2026-12-21 | $123.93 | **$86.75** | 218.3% above | -4.5% | 52.5% | 51.7% | EV/OE 39.9x | 2026-12-21 |
 |  | [CP](../industries/transportation/CP/research.md) | transportation | neutral | $87.98 | 2026-12-17 | $42.07 | **$27.63** | 218.4% above | 0.8% | 15.4% | 14.0% | EV/OE 32.0x | 2026-12-18 |
 |  | [COKE](../industries/beverages/COKE/research.md) | beverages | neutral | $218.85 | 2026-12-21 | $147.67 | **$68.65** | 218.8% above | -1.1% | 43.7% | 42.1% | EV/OE 26.9x | 2026-12-22 |
+|  | [EBAY](../industries/internet_platforms/EBAY/research.md) | internet_platforms | tailwind | $99.05 | 2026-12-21 | $58.80 | **$31.07** | 218.8% above | -5.0% | 34.7% | — | EV/OE 23.7x | 2026-12-22 |
 |  | [UNP](../industries/transportation/UNP/research.md) | transportation | neutral | $278.78 | 2026-12-17 | $135.89 | **$87.33** | 219.2% above | -0.6% | 45.6% | — | EV/OE 31.2x | 2026-12-18 |
 |  | [HALO](../industries/pharma_biotech/HALO/research.md) | pharma_biotech | tailwind | $101.73 | 2026-12-21 | $78.34 | **$31.81** | 219.8% above | 0.1% | — | 80.0% | EV/OE 15.9x | 2026-12-22 |
 |  | [KMX](../industries/retail/KMX/research.md) | retail | neutral | $58.92 | 2026-12-21 | $31.95 | **$18.42** | 219.9% above | -2.2% | — | -14.9% | EV/OE 22.8x | 2026-12-22 |

@@ -554,8 +554,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T32 | ~~HPE~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $15.99 (intrinsic $33.69; close $48.46, ~24x OE ~$3.2B, ~-2%/yr). Servers, storage and networking (Juniper bought 2025); ROE ~10%; 20c weak; debt $18.6B; high risk, 35% MOS. Claude Doc pending. `industries/tech_hardware/HPE/` | 2026-12-22 |
 | T33 | NET | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Cloudflare, Inc. | 2026-12-22 |
 | T34 | COHR | tech_hardware | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; COHERENT CORP. | 2026-12-22 |
-| T35 | EBAY | internet_platforms | see industry | Duet | in progress | S&P 500; no deep dive yet; EBAY INC | 2026-12-22 |
-| T36 | MCHP | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; MICROCHIP TECHNOLOGY INC | 2026-12-22 |
+| T35 | ~~EBAY~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $31.07 (intrinsic $58.80; close $99.05, ~24x OE ~$2.0B, ~-5%/yr). Mature marketplace, little growth, returns ~all profit via buybacks/dividends; ROE 34-48%; medium risk, 30% MOS. Claude Doc pending. `industries/internet_platforms/EBAY/` | 2026-12-22 |
+| T36 | MCHP | semiconductors | see industry | Duet | in progress | S&P 500; no deep dive yet; MICROCHIP TECHNOLOGY INC | 2026-12-22 |
 | T37 | CSGP | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; COSTAR GROUP, INC. | 2026-12-22 |
 | T38 | TTD | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Trade Desk, Inc. | 2026-12-22 |
 | T39 | CRDO | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |

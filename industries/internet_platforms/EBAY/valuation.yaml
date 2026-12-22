@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EBAY"
+name: "eBay Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $4.58; Webull close 2026-12-21"
+notes: "2025: net income 2,031, operating cash 1,959 (after 1,457 of tax paid), capex 525, dividends 531, buybacks 2,359. TTM EPS 4.58. Q3 2026: debt 6,733, cash and investments 1,975 + long-term investments 2,171 (non-operating), equity 4,412, 440m shares."
+
+market:
+  price: 99.05
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 448
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1599
+  long_term_debt: 5134
+  lease_liabilities: 0
+  cash: 1166
+  short_term_investments: 809
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 2171
+
+history:
+  - {year: 2023, revenue: 10113, net_income: 2767, dividends: 528, buybacks_net: 1318, equity_end: 6430, d_and_a: 403, capex: 456, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 10281, net_income: 1975, dividends: 533, buybacks_net: 3057, equity_end: 5260, d_and_a: 324, capex: 458, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 11098, net_income: 2031, dividends: 531, buybacks_net: 2359, equity_end: 4680, d_and_a: 407, capex: 525, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2000
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
