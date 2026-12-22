@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SCHL"
+name: "Scholastic Corporation"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # children's books (Harry Potter, Hunger Games, Dog Man in the US), school book fairs and clubs,
+                           # education materials and kids' TV (9 Story); margins have collapsed since FY2023
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (years end May 31), quarters Q2 FY2026-Q1 FY2027 and Q1 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Very seasonal: summer quarter (Jun-Aug) always loses money. FY2026 net income includes ~$100M gain from selling buildings (sale-leaseback) [Inference from 'gain on sale of assets']. Shares cut from 35.6M (FY2022) to 18.9M with buybacks. Owner earnings use a FY2022-26 average because FY2024-26 operating margins (~1%) look depressed."
+
+market:
+  price: 34.39             # Webull intraday 2026-12-22 (52-week range $26.29-$47.46)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 18.9   # diluted average Q1 FY2027
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Aug 2026)"
+  short_term_debt: 29.1
+  long_term_debt: 175.0
+  lease_liabilities: 0
+  cash: 106.8
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1642.9, net_income: 80.6, dividends: 21, buybacks_net: 0, d_and_a: 56.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1704.0, net_income: 86.3, dividends: 33, buybacks_net: 0, d_and_a: 54.7, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1589.7, net_income: 12.1, dividends: 24, buybacks_net: 0, d_and_a: 57.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1625.5, net_income: -1.9, dividends: 22, buybacks_net: 0, d_and_a: 65.7, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1581.9, net_income: 56.7, dividends: 19, buybacks_net: 0, d_and_a: 58.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 48  # UNLEVERED. Average GAAP operating profit FY2022-26 ~$50M + ~$15M acquired amortization (9 Story)
+                                 # = ~$65M x (1 - 26% tax) = ~$48M; new rent after the building sale is a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.01               # [Inference] revenue $1.58-1.70B for five years
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9              # $0.80 dividend plus buybacks
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

@@ -6368,3 +6368,7 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Review on: 2026 results (Feb 2027).
 ## 2026-12-22 — NGVC (Natural Grocers) — Watch at $16.07 (Duet small cap lane)
 - Price $27.88; ~6.9%/yr. Passes 20c (35c), ROE ~20%, little debt; margins at a record, profit flat in FY2026.
+## 2026-12-22 — SCHL (Scholastic) — Watch, buy price $9.42 (Duet)
+- Price $34.39 (Webull 2026-12-22), near book value ~$36. Owner earnings ~$48M (FY2022-26 average); EV ~$0.75B (~16x). Expected ~-2%/yr.
+- GAAP operating margin ~1% for three years. Main risk: margins not recovering.
+- Write-up: industries/media_entertainment/SCHL/.
