@@ -4825,3 +4825,6 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
   earnings, building-cycle exposure.
 - Method: EV/owner earnings ~$460M; EV $11.4B = 24.8x; growth 7%/5%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — PPC (Pilgrim's Pride) — Watch, buy price $5.74 (Duet)
+- Price $29.20 (close 2026-12-21). Mid-cycle owner earnings ~$600m [Inference], EV/OE ~16x. Intrinsic ~$24. Expected ~−1%/yr. High risk, 35% MOS.
+- Fails 20-cent test. Main risk: chicken down-cycle; JBS control.

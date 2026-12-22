@@ -1025,8 +1025,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-50 | ~~HAE~~ | medical_devices | tailwind | Duet | done | Watch, buy $27.36 vs $134.36 | 2026-12-22 |
 | HCS-51 | ~~PGNY~~ | healthcare_services | neutral | Duet | done | Watch, buy $14.70 vs $38.32 | 2026-12-22 |
 | HCS-52 | ~~BCRX~~ | pharma_biotech | neutral | Duet | skipped | Skipped: losing money (Webull TTM EPS -$1.42, negative book value); lane rule skips unprofitable names | 2026-12-22 |
-| HCS-53 | PPC | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Pilgrims Pride Corp, packaged food, public float $1.9B | 2026-12-22 |
-| HCS-54 | BRBR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Bellring Brands, Inc., packaged food, public float $1.9B | 2026-12-22 |
+| HCS-53 | ~~PPC~~ | food_household | headwind | Duet | done | Watch, buy $5.74 vs $29.20 | 2026-12-22 |
+| HCS-54 | BRBR | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Bellring Brands, Inc., packaged food, public float $1.9B | 2026-12-22 |
 | HCS-55 | SUPN | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Supernus, Inc., pharma and biotech, public float $1.8B | 2026-12-22 |
 | HCS-56 | PRVA | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Privia Health Group, Inc., physician and outpatient services, public float $1.8B | 2026-12-22 |
 | HCS-57 | SHC | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Sotera Health Co, home health and other health services, public float $1.7B | 2026-12-22 |

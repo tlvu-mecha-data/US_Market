@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PPC"
+name: "Pilgrim's Pride Corporation"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # second-largest US chicken producer plus UK/Europe (Moy Park) and Mexico; profit swings with the
+                           # chicken and feed-grain cycle; ~82% owned by JBS [Reference], so outside holders have little say;
+                           # past price-fixing settlements [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Cyclical: operating income $187m (2021) to $1,613m (2025), $624m TTM. Mid-cycle uses the 2019-2025 average (~$849m). Paid ~$1.99B of special dividends in 2025 (~$8.40 a share [Inference])."
+
+market:
+  price: 29.20             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 239.0  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 3405
+  lease_liabilities: 0
+  cash: 936
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 12
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 11409, net_income: 456, dividends: 1, buybacks_net: 3, equity_end: , d_and_a: 287, capex: 348, sbc: , interest_expense: 131, other_adjustments: 0}
+  - {year: 2020, revenue: 12092, net_income: 95, dividends: 0, buybacks_net: 110, equity_end: , d_and_a: 337, capex: 355, sbc: , interest_expense: 131, other_adjustments: 0}
+  - {year: 2021, revenue: 14777, net_income: 31, dividends: 0, buybacks_net: 1, equity_end: , d_and_a: 381, capex: 382, sbc: , interest_expense: 119, other_adjustments: 0}
+  - {year: 2022, revenue: 17468, net_income: 746, dividends: 0, buybacks_net: 202, equity_end: , d_and_a: 403, capex: 487, sbc: , interest_expense: 156, other_adjustments: 0}
+  - {year: 2023, revenue: 17362, net_income: 322, dividends: 0, buybacks_net: 2, equity_end: , d_and_a: 420, capex: 544, sbc: , interest_expense: 131, other_adjustments: 0}
+  - {year: 2024, revenue: 17878, net_income: 1086, dividends: 0, buybacks_net: -1, equity_end: , d_and_a: 434, capex: 476, sbc: , interest_expense: 182, other_adjustments: 0}
+  - {year: 2025, revenue: 18498, net_income: 1082, dividends: 1994, buybacks_net: 0, equity_end: , d_and_a: 456, capex: 711, sbc: , interest_expense: 155, other_adjustments: 0}
+  # interest_expense = interest paid; 2021 includes antitrust settlement charges [Reference]; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 600   # UNLEVERED [Inference], mid-cycle: average operating income 2019-2025 ~$849m x (1 - 25%) = ~$637m
+                                   # + D&A ~$460m - maintenance capex ~$500m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.095
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 10                   # [Guess] commodity protein
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
