@@ -3831,3 +3831,8 @@ Format:
   liability-reserve risk; Mitsui Sumitomo stake-building supports price.
 - Method: P/B-ROE, book $25.87, normal ROE 19% (EPS ~$4.60), growth 8%, exit 2.4x, MOS 25%.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — RYAN (Ryan Specialty) — Watch, buy price $28.00 (Duet)
+- Price $46.22 (Webull close 2026-12-19). Owner earnings ~$800m before interest (GAAP EPS hidden by deal amortisation), EV/OE ~19.6x. Expected ~11%/yr with 10% growth.
+- Founder-controlled wholesale broker; 20c test not meaningful (tiny book, Up-C).
+- Main risk: softening E&S prices and debt from acquisitions. Write-up: industries/insurance/RYAN/.

@@ -873,8 +873,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-12 | ~~PNFP~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $71.54 (~15.5%/yr at $85.13) | 2026-12-22 |
 | FM-13 | ~~AFG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $85.68 (~8.4%/yr at $145.09) | 2026-12-22 |
 | FM-14 | ~~AMH~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.87 (~6.6%/yr at $33.02) | 2026-12-22 |
-| FM-15 | RYAN | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Ryan Specialty, wholesale insurance broker, 11.6B | 2026-12-22 |
-| FM-16 | UNM | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Unum, disability/group benefits insurer, 11.6B | 2026-12-22 |
+| FM-15 | ~~RYAN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $28.00 (~11%/yr at $46.22) | 2026-12-22 |
+| FM-16 | UNM | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Unum, disability/group benefits insurer, 11.6B | 2026-12-22 |
 | FM-17 | FNF | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Fidelity National Financial, title insurer + F&G annuities, 11.4B | 2026-12-22 |
 | FM-18 | GLPI | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Gaming and Leisure Properties, casino net-lease REIT, 10.8B | 2026-12-22 |
 | FM-19 | EVR | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Evercore, advisory investment bank, 10.6B | 2026-12-22 |
