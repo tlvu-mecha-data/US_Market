@@ -11743,3 +11743,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — KVYO — second look, stays Too hard (Duet)
 
 - Klaviyo: TTM GAAP earnings $0.03 a share vs price $19.22 (P/E ~750); latest quarter a loss. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — BILL — second look, stays Too hard (Duet)
+
+- BILL Holdings: TTM GAAP earnings $0.50 a share vs price $61.66 (P/E ~125), much of it interest on customer funds; latest quarter a loss. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
