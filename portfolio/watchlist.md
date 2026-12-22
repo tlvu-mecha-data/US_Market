@@ -1334,6 +1334,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GIL](../industries/apparel_luxury/GIL/research.md) | apparel_luxury | neutral | $34.46 | 2026-12-21 | $32.18 | **$6.05** | 469.8% above | 2.6% | — | — | EV/OE 14.9x | 2026-12-22 |
 |  | [OKE](../industries/energy/OKE/research.md) | energy | neutral | $91.18 | 2026-12-21 | $55.84 | **$15.91** | 473.3% above | 2.5% | — | 29.2% | EV/OE 18.7x | 2026-12-22 |
 |  | [WDC](../industries/tech_hardware/WDC/research.md) | tech_hardware | neutral | $366.45 | 2026-12-21 | $117.79 | **$63.36** | 478.3% above | -18.5% | 93.2% | — | EV/OE 60.2x | 2026-12-22 |
+|  | [UHT](../industries/real_estate/UHT/research.md) | real_estate | neutral | $37.10 | 2026-12-22 | $23.09 | **$6.40** | 480.2% above | 3.7% | — | — | EV/OE 16.2x | 2026-12-22 |
 |  | [MIR](../industries/industrial_machinery/MIR/research.md) | industrial_machinery | tailwind | $20.43 | 2026-12-19 | $5.82 | **$3.49** | 484.9% above | -6.5% | -2.4% | — | EV/OE 57.0x | 2026-12-22 |
 |  | [ICL](../industries/materials/ICL/research.md) | materials | neutral | $4.52 | 2026-12-21 | $3.92 | **$0.77** | 486.7% above | 1.3% | 18.1% | 12.5% | EV/OE 14.6x | 2026-12-21 |
 |  | [PFGC](../industries/business_services/PFGC/research.md) | business_services | neutral | $111.01 | 2026-12-21 | $69.16 | **$18.88** | 488.1% above | -0.2% | 9.1% | 23.9% | EV/OE 28.6x | 2026-12-22 |

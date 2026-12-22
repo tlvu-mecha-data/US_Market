@@ -9304,3 +9304,8 @@ Talos Energy (offshore Gulf of Mexico oil and gas, Zama discovery stake in Mexic
 ## 2026-12-22 — FPH — Too hard (Duet)
 - FPH: Too hard. California land developer; earnings come in big uneven sales.
 - Revisit: after three years of steady land sales and cash returned to owners.
+
+## 2026-12-22 — UHT (Universal Health Realty) — Watch, buy price $6.40 (Duet)
+- Price $37.11 (Webull 2026-12-22). Medical-office REIT, ~16x owner earnings with flat cash flow. Expected ~4%/yr.
+- Main risk: UHS renegotiating hospital rents lower when leases come up.
+- Write-up: industries/real_estate/UHT/.
