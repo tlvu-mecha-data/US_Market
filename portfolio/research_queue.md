@@ -425,14 +425,14 @@ below are free for whichever worker runs out first (rule 5).
 | 90r | ~~MHK~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy price $71.24 (intrinsic $146; price $134.43, ~12.7x EV/OE ~$0.7B, ~6%/yr; low debt but ROE ~5-7%, flat sales). Research: industries/building_construction/MHK/ | 2026-12-22 |
 | 91a | ~~BABA~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Too hard (AI capex race, FCF -RMB79B in 6 months, new shares issued, quick-commerce war, VIE risk; reference 20%/yr price ~$47.80 (interest fix; was $50.54) vs $84.72). Research: industries/internet_platforms/BABA/ | 2026-12-22 |
 | 91b | ~~SONY~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch, buy price $13.97 (intrinsic $22; price $26.23, ~20x EV/OE ~$7.4B, ~4.4%/yr; strong franchises, ~no net debt). Research: industries/media_entertainment/SONY/ | 2026-12-22 |
-| 91c | ~~PDD~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $82.39 (intrinsic $148; price $87.74, ~6.5% above, ~7x EV/OE ~$11.5B, ~17%/yr; passes 20c; China/VIE, Temu trade rules, no payouts). Research: industries/internet_platforms/PDD/ | 2026-12-22 |
+| 91c | ~~PDD~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $82.39 (intrinsic $148; price $87.74, ~6.5% above, ~7x EV/OE ~$11.5B, ~17%/yr; passes 20c; China/VIE, Temu trade rules, no payouts). Research: industries/internet_platforms/PDD/ Annual-report check 12-22: buy $82.39 held. | 2026-12-22 |
 | 91d | ~~CVNA~~ | retail | see industry | Duet | done | Done 2026-12-22: Too hard (family control, related-party loan sales, 2022 near-failure; ~51x OE; generous-case reference buy ~$46 vs $81.05). Research: industries/retail/CVNA/ | 2026-12-22 |
-| 91e | ~~SE~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $55.06 (intrinsic $92; price $75.74, ~23x EV/OE ~$1.85B, ~12%/yr; young profit, TikTok Shop competition, fintech credit risk). Research: industries/internet_platforms/SE/ | 2026-12-22 |
+| 91e | ~~SE~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $55.06 (intrinsic $92; price $75.74, ~23x EV/OE ~$1.85B, ~12%/yr; young profit, TikTok Shop competition, fintech credit risk). Research: industries/internet_platforms/SE/ Annual-report check 12-22: buy $55.06 held. | 2026-12-22 |
 | 91f | ~~HMC~~ | autos | see industry | Duet | done | Watch $22.87 (price $34.96) | 2026-12-22 |
-| 91g | ~~JD~~ | internet_platforms | see industry | Duet | done | Watch $25.71 (price $26.25) | 2026-12-22 |
+| 91g | ~~JD~~ | internet_platforms | see industry | Duet | done | Watch $25.71 (price $26.25) Annual-report check 12-22: buy $25.71 → $20.66. | 2026-12-22 |
 | 91h | ~~SN~~ | building_construction | see industry | Duet | done | Watch $58.10 (price $253.36) | 2026-12-22 |
 | 91i | ~~CPNG~~ | internet_platforms | see industry | Duet | done | Too hard (thin, unpredictable profit; data leak fallout) | 2026-12-22 |
-| 91j | ~~TCOM~~ | internet_platforms | see industry | Duet | done | Watch $38.89 (interest fix; was $42.19) (price $42.29, ~9% above buy) | 2026-12-22 |
+| 91j | ~~TCOM~~ | internet_platforms | see industry | Duet | done | Watch $38.89 (interest fix; was $42.19) (price $42.29, ~9% above buy) Annual-report check 12-22: buy $42.19 held. | 2026-12-22 |
 | 91k | ~~RIVN~~ | autos | see industry | Duet | done | Too hard (never profitable) | 2026-12-22 |
 | 91l | ~~HTHT~~ | restaurants_leisure | see industry | Duet | done | Watch $32.43 (price $52.57) | 2026-12-22 |
 | 91m | ~~LI~~ | autos | see industry | Duet | done | Too hard (EV price war, losses) | 2026-12-22 |
@@ -449,7 +449,7 @@ below are free for whichever worker runs out first (rule 5).
 | 92c | ~~NIO~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 92d | ~~GIL~~ | apparel_luxury | see industry | Duet | done | Watch $6.05 (price $34.46) | 2026-12-22 |
 | 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $11.55 (interest fix; was $12.45) (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
-| 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, ~4% above buy; checked vs 6-K) | 2026-12-22 |
+| 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, ~4% above buy; checked vs 6-K) Annual-report check 12-22: buy $11.87 held. | 2026-12-22 |
 | 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $28.95 (interest fix; was $29.70) (price $38.02) | 2026-12-22 |
 | 92h | ~~BIRK~~ | apparel_luxury | see industry | Duet | done | Watch $18.49 (price $26.92) | 2026-12-22 |
 | 92i | ~~MNSO~~ | retail | see industry | Duet | done | Watch $8.71 (price $9.76) | 2026-12-22 |
@@ -772,7 +772,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T36 | ~~MCHP~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $23.11 (intrinsic $44.91; close $64.93, ~27x mid-cycle OE ~$1.6B, ~0%/yr). Microcontrollers; deep inventory bust FY2025-26 (EPS ~0), recovering (TTM $1.32); dividend above earnings; debt $5.5B; high risk, 35% MOS. Claude Doc pending. `industries/semiconductors/MCHP/` | 2026-12-22 |
 | T37 | ~~CSGP~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Too hard (profit ~0 from open-ended Homes.com spending). Reference buy price $22.00 (if core owner earnings ~$0.8B) vs close $33.13 (~10%/yr in that case). Claude Doc pending. `industries/internet_platforms/CSGP/` | 2026-12-22 |
 | T38 | ~~TTD~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $8.51 (intrinsic $14.18; close $15.29, ~19x OE ~$0.32B after stock pay, ~6%/yr). Largest independent ad-buying platform; shares down from $40.90 high as growth slows and Amazon competes; no debt, $1.65B cash; high risk, 40% MOS. Claude Doc pending. `industries/internet_platforms/TTD/` | 2026-12-22 |
-| T39 | ~~CRDO~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $60.57 (intrinsic $93.18; close $100.83, ~36x OE ~$520M, ~10%/yr). AI data-center cables and connectivity chips; revenue ~$190M (FY24) to $1.86B TTM; stock down from $309; no debt; few customers; 20c n/a; high risk, 35% MOS. Claude Doc pending. `industries/semiconductors/CRDO/` | 2026-12-22 |
+| T39 | ~~CRDO~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $60.57 (intrinsic $93.18; close $100.83, ~36x OE ~$520M, ~10%/yr). AI data-center cables and connectivity chips; revenue ~$190M (FY24) to $1.86B TTM; stock down from $309; no debt; few customers; 20c n/a; high risk, 35% MOS. Claude Doc pending. `industries/semiconductors/CRDO/` Annual-report check 12-22: buy $60.57 → $57.22. | 2026-12-22 |
 | T40 | ~~HUBS~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $91.74 (intrinsic $141.14; close $160.94, ~28x OE ~$250M, ~7.3%/yr). CRM and marketing software for small firms; revenue +18% (TTM $3.6B), thin GAAP profit; stock down from $407 on AI fears; bought back ~10% of shares; no debt; high risk, 35% MOS. Claude Doc pending. `industries/software/HUBS/` | 2026-12-22 |
 | T41 | ~~TYL~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $168.23 (intrinsic $243.25; close $404.27, ~38x OE ~$0.48B, ~0.4%/yr). US state/local government software, very sticky, revenue +~10%; ROE 6-12%; 20c mixed (7c since 2018, 28c 2023-25); low risk, 25% MOS. Claude Doc pending. `industries/software/TYL/` | 2026-12-22 |
 | T42 | ~~GDDY~~ | software | see industry | Duet | done | Done 2026-12-22: Watch (close), buy price $84.31 (intrinsic $156.00; close $101.27, ~12x OE ~$1.25B after stock pay, ~16%/yr, needs ~17% fall). Largest domain registrar + small-business websites; FCF ~$1.6B; buys back ~10% of shares a year; equity ~0, debt $3.8B; AI site-builder risk; medium risk, 30% MOS. Claude Doc pending. `industries/software/GDDY/` | 2026-12-22 |
@@ -811,15 +811,15 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T75 | ~~SAP~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $125.53 (intrinsic $179.33; ADR close $201.15, ~24x OE ~$9.5B, ~10%/yr). ERP software leader moving to cloud; 2025 net income ~EUR 7.3B, TTM EPS ~$7.85; net cash; EUR figures converted at 1.17; 20c passes (43c); medium risk, 30% MOS. Claude Doc pending. `industries/software/SAP/` | 2026-12-22 |
 | T76 | ~~ARM~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $27.67 (intrinsic $42.57; ADR close $197.20, ~208x OE ~$1.0B, ~-14%/yr). Chip architecture licences and royalties; TTM EPS $0.87; no debt; SoftBank holds most shares; 20c borderline pass (23c); high risk, 35% MOS. Claude Doc pending. `industries/semiconductors/ARM/` | 2026-12-22 |
 | T77 | ~~SPOT~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch, buy price $328.44 (intrinsic $469.20; close $611.14, ~36x OE ~$3.3B, ~8%/yr). Audio streaming; profitable since 2024 (TTM EPS ~$16); ~$11.6B cash and investments, no borrowings; EUR figures converted at 1.17; medium risk, 30% MOS. Claude Doc pending. `industries/media_entertainment/SPOT/` | 2026-12-22 |
-| T78 | ~~NTES~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch (close), buy price $94.90 (intrinsic $158.17; ADR close $107.09, ~9x OE ~$4.9B after ~$26B net cash, ~19.6%/yr, needs ~11% fall). Chinese online games; ~30% net margins; 20c passes (56c); China, VIE and game-rule risk; high risk, 40% MOS. Claude Doc pending. `industries/media_entertainment/NTES/` | 2026-12-22 |
+| T78 | ~~NTES~~ | media_entertainment | see industry | Duet | done | Done 2026-12-22: Watch (close), buy price $94.90 (intrinsic $158.17; ADR close $107.09, ~9x OE ~$4.9B after ~$26B net cash, ~19.6%/yr, needs ~11% fall). Chinese online games; ~30% net margins; 20c passes (56c); China, VIE and game-rule risk; high risk, 40% MOS. Claude Doc pending. `industries/media_entertainment/NTES/` Annual-report check 12-22: buy $94.90 → $88.90. | 2026-12-22 |
 | T79 | ~~ASX~~ | semiconductors | see industry | Duet | done | Biggest chip packager; AI capex boom; cyclical, debt rising | 2026-12-22 |
 | T80 | ~~INFY~~ | it_services | see industry | Duet | done | Indian IT services; no debt, pays out most profit; AI risk to billable hours | 2026-12-22 |
 | T81 | ~~NOK~~ | tech_hardware | see industry | Duet | done | Telecom gear + patents; net cash; profit flat-to-down since 2021 | 2026-12-22 |
 | T82 | ~~STM~~ | semiconductors | see industry | Duet | done | Auto/industrial chips; profit 4.2B to 0.18B; net cash | 2026-12-22 |
-| T83 | ~~ERIC~~ | tech_hardware | see industry | Duet | done | Mobile network gear; net cash; sales down since 2022; bribery history | 2026-12-22 |
+| T83 | ~~ERIC~~ | tech_hardware | see industry | Duet | done | Mobile network gear; net cash; sales down since 2022; bribery history Annual-report check 12-22: buy $8.23 held. | 2026-12-22 |
 | T84 | ~~UMC~~ | semiconductors | see industry | Duet | done | Mature-node foundry; net cash, high payout; profit halved since 2022 | 2026-12-22 |
 | T85 | ~~NBIS~~ | software | see industry | Duet | done | AI cloud, too young and capital hungry to value | 2026-12-22 |
-| T86 | ~~BIDU~~ | internet_platforms | see industry | Duet | done | China search + AI cloud; huge cash pile; ads shrinking | 2026-12-22 |
+| T86 | ~~BIDU~~ | internet_platforms | see industry | Duet | done | China search + AI cloud; huge cash pile; ads shrinking Annual-report check 12-22: buy $52.97 → $31.94. | 2026-12-22 |
 | T87 | ~~GFS~~ | semiconductors | see industry | Duet | done | Mature-node foundry, Mubadala controlled; revenue flat | 2026-12-22 |
 | T88 | ~~CHT~~ | telecom_cable | see industry | Duet | done | Taiwan's top telecom; stable, net cash, pays out all profit |  |
 | T89 | ~~VOD~~ | telecom_cable | see industry | Duet | done | European telecom; write-downs, high debt; owner earnings estimated |  |
@@ -828,7 +828,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T92 | ~~RCI~~ | telecom_cable | see industry | Duet | done | Canada wireless + cable; heavy debt after Shaw |  |
 | T93 | ~~VIV~~ | telecom_cable | see industry | Duet | done | Brazil's top mobile carrier; low bank debt; pays out profit |  |
 | T94 | ~~BCE~~ | telecom_cable | see industry | Duet | done | Bell Canada; flat, heavy debt, dividend cut |  |
-| T95 | ~~TME~~ | media_entertainment | see industry | Duet | done | China music streaming; profit tripled since 2021; net cash |  |
+| T95 | ~~TME~~ | media_entertainment | see industry | Duet | done | China music streaming; profit tripled since 2021; net cash Annual-report check 12-22: buy $9.34 → $10.03. |  |
 | T96 | ~~TU~~ | telecom_cable | see industry | Duet | done | Canada #3 telecom; dividend above free cash; heavy debt |  |
 | T97 | ~~TSEM~~ | semiconductors | see industry | Duet | done | Specialty foundry; photonics boom in 2026; net cash |  |
 | T98 | ~~MSTR~~ | software | see industry | Duet | done | Bitcoin vehicle, not valued on earnings |  |
@@ -839,7 +839,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T103 | ~~GSAT~~ | telecom_cable | see industry | Duet | done | Satellite operator tied to Apple; losses |  |
 | T104 | ~~PCOR~~ | software | see industry | Duet | done | Construction software; losses, stock pay |  |
 | T105 | ~~GRAB~~ | internet_platforms | see industry | Duet | done | SE Asia super app; just profitable |  |
-| T106 | ~~TIMB~~ | telecom_cable | see industry | Duet | done | Brazil #3 mobile; profit rising; high payout |  |
+| T106 | ~~TIMB~~ | telecom_cable | see industry | Duet | done | Brazil #3 mobile; profit rising; high payout Annual-report check 12-22: buy $16.09 held. |  |
 | T107 | ~~GTLB~~ | software | see industry | Duet | done | DevOps software; losses, stock pay |  |
 | T108 | ~~VSAT~~ | telecom_cable | see industry | Duet | done | Satellite broadband + defense; losses, debt |  |
 | T109 | ~~KT~~ | telecom_cable | see industry | Duet | done | Korea #2 telecom; steady, low returns |  |
@@ -1284,7 +1284,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M60 | ~~PD~~ | software | see industry | Duet | done | Too hard: GAAP-profitable only since FY2026, ~7% margin, growth ~1-5% | 2026-12-22 |
 | M61 | ~~CRTO~~ | media_entertainment | see industry | Duet | done | Watch, buy $17.56 vs $26.58 (~6%/yr standalone); AppLovin cash offer $27.50 pending | 2026-12-22 |
 | M62 | ~~PRGS~~ | software | see industry | Duet | done | Watch, buy $7.13 vs $30.14 (~6%/yr, high debt) | 2026-12-22 |
-| M63 | ~~PLAB~~ | semiconductors | see industry | Duet | done | Watch, close to buy: buy $15.53 vs $18.91 (~11%/yr) | 2026-12-22 |
+| M63 | ~~PLAB~~ | semiconductors | see industry | Duet | done | Watch, close to buy: buy $15.53 vs $18.91 (~11%/yr) Annual-report check 12-22: buy $15.53 held. | 2026-12-22 |
 | M64 | ~~ZM~~ | software | see industry | Duet | done | Watch, buy $57.26 vs $87.72 (~6%/yr) | 2026-12-22 |
 | M65 | ~~CLS~~ | tech_hardware | see industry | Duet | done | Watch, buy $99.70 vs $224.70 (~-2%/yr) | 2026-12-22 |
 | M66 | ~~FLEX~~ | tech_hardware | see industry | Duet | done | Watch, buy $21.83 vs $83.48 (~-5%/yr) | 2026-12-22 |
@@ -1297,12 +1297,12 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M73 | ~~OSPN~~ | it_services | see industry | Duet | done | Watch, buy $8.70 vs $26.76 (~-7.5%/yr) | 2026-12-22 |
 | M74 | ~~TASK~~ | it_services | see industry | Duet | done | Watch, buy $4.81 vs $10.08 (~7.5%/yr) | 2026-12-22 |
 | M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | Too hard for now: just sold most of the business; remaining unit has 2 quarters of history; possibly cheap (cash ~$683M vs ~$0.85B value) | 2026-12-22 |
-| M76 | ~~UPWK~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.11 vs $7.19 (~11%/yr) | 2026-12-22 |
+| M76 | ~~UPWK~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.11 vs $7.19 (~11%/yr) Annual-report check 12-22: buy $5.11 held. | 2026-12-22 |
 | M77 | ~~MITK~~ | tech_hardware | see industry | Duet | done | Watch, buy $7.41 vs $17.57 (~-3%/yr) | 2026-12-22 |
 | M78 | ~~YEXT~~ | it_services | see industry | Duet | done | Too hard: flat revenue, GAAP-profitable only since FY2026 (~10% margin) | 2026-12-22 |
 | M79 | ~~CCSI~~ | software | see industry | Duet | done | Watch, buy $8.49 vs $35.59 (~3%/yr, debt) | 2026-12-22 |
 | M80 | ~~SCHL~~ | media_entertainment | see industry | Duet | done | Watch, buy $9.42 vs $34.39 (~-2%/yr) | 2026-12-22 |
-| M81 | ~~NRDS~~ | it_services | see industry | Duet | done | Watch, buy $6.04 vs $8.16 (~11%/yr) | 2026-12-22 |
+| M81 | ~~NRDS~~ | it_services | see industry | Duet | done | Watch, buy $6.04 vs $8.16 (~11%/yr) Annual-report check 12-22: buy $6.04 held. | 2026-12-22 |
 | M82 | ~~IIIV~~ | software | see industry | Duet | done | Too hard: GAAP operating loss TTM after selling merchant arm; debt | 2026-12-22 |
 | M-note | — | — | — | Duet | note | Added 2026-12-22 16:30 UTC: profitable small caps ~$0.5-2.5B (Webull). Left to other lanes by sector: DOCS, HSTM, GDRX (health care), SN (consumer), DLX, EBF, LYTS (industrials). Left out as losses on Webull TTM: GTM, AIOT, SSTK, BYRN, ANGI, UNIT. | 2026-12-22 |
 | M83 | ~~EVCM~~ | software | see industry | Duet | done | Watch, buy $1.44 vs $5.97 (~0%/yr, debt) | 2026-12-22 |
@@ -1357,7 +1357,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M131 | ~~DSP~~ | internet_platforms | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M132 | ~~ZIP~~ | internet_platforms | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
 | M133 | ~~TBLA~~ | internet_platforms | see industry | Duet | done | Watch, buy $1.11 vs $1.95 (~4.8%/yr) | 2026-12-22 |
-| M134 | ~~MNTN~~ | media_entertainment | see industry | Duet | done | Watch (close to buy), buy $5.96 vs $6.28 (~17.6%/yr) | 2026-12-22 |
+| M134 | ~~MNTN~~ | media_entertainment | see industry | Duet | done | Watch (close to buy), buy $5.96 vs $6.28 (~17.6%/yr) Annual-report check 12-22: buy $5.96 held. | 2026-12-22 |
 | M135 | ~~FAC~~ | tech_hardware | see industry | Duet | done | Too hard: no operating history | 2026-12-22 |
 | M136 | ~~ATNI~~ | telecom_cable | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
 | M137 | ~~KE~~ | tech_hardware | see industry | Duet | done | Watch, buy $1.48 vs $18.37 (~-3.7%/yr) | 2026-12-22 |
@@ -1370,10 +1370,10 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M143 | ~~YMM~~ | software | see industry | Duet | done | Watch (close to buy), buy $8.51 vs $9.20 (~16%/yr) | 2026-12-22 |
 | M144 | ~~CAE~~ | tech_hardware | see industry | Duet | done | Watch, buy $5.77 vs $29.69 (~-5.8%/yr) | 2026-12-22 |
 | M145 | ~~DSGX~~ | software | see industry | Duet | done | Watch, buy $44.21 vs $88.86 (~3.5%/yr) | 2026-12-22 |
-| M146 | ~~BZ~~ | internet_platforms | see industry | Duet | done | Watch, buy $12.22 vs $15.38 (~14.8%/yr) | 2026-12-22 |
+| M146 | ~~BZ~~ | internet_platforms | see industry | Duet | done | Watch, buy $12.22 vs $15.38 (~14.8%/yr) Annual-report check 12-22: buy $12.22 held. | 2026-12-22 |
 | M147 | ~~VEON~~ | telecom_cable | see industry | Duet | done | Watch, buy $4.21 vs $75.71 (~0.6%/yr) | 2026-12-22 |
 | M148 | ~~TEO~~ | telecom_cable | see industry | Duet | done | Too hard: hyperinflation accounts | 2026-12-22 |
-| M149 | ~~JOYY~~ | it_services | see industry | Duet | done | Watch, buy $53.94 vs $86.22 (~10%/yr) | 2026-12-22 |
+| M149 | ~~JOYY~~ | it_services | see industry | Duet | done | Watch, buy $53.94 vs $86.22 (~10%/yr) Annual-report check 12-22: buy $53.94 → $51.98. | 2026-12-22 |
 | M150 | ~~TKC~~ | telecom_cable | see industry | Duet | done | Too hard: hyperinflation accounts | 2026-12-22 |
 | M151 | ~~PHI~~ | telecom_cable | see industry | Duet | done | Watch, buy $10.90 (margin-of-safety price; debt makes the 20% formula negative) vs $14.92 (~2.6%/yr) | 2026-12-22 |
 | M152 | ~~CLBT~~ | software | see industry | Duet | done | Watch, buy $5.31 vs $11.88 (~-1.8%/yr) | 2026-12-22 |
@@ -1387,19 +1387,19 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M160 | ~~HIMX~~ | semiconductors | see industry | Duet | done | Watch, buy $4.70 vs $7.62 (~3.9%/yr) | 2026-12-22 |
 | M161 | ~~IMOS~~ | semiconductors | see industry | Duet | done | Watch, buy $6.79 vs $37.50 (~-10%/yr) | 2026-12-22 |
 | M162 | ~~WB~~ | internet_platforms | see industry | Duet | done | Watch, buy $2.72 vs $5.27 (~0%/yr); revised from $5.51 after checking the 20-F: investment stakes counted at zero | 2026-12-22 |
-| M163 | ~~OPRA~~ | software | see industry | Duet | done | Watch, buy $13.38 vs $14.45 (~17%/yr) | 2026-12-22 |
+| M163 | ~~OPRA~~ | software | see industry | Duet | done | Watch, buy $13.38 vs $14.45 (~17%/yr) Annual-report check 12-22: buy $13.38 held. | 2026-12-22 |
 | M164 | ~~DCBO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M165 | ~~TUYA~~ | software | see industry | Duet | done | Watch (close to buy; price below its cash), buy $1.40 vs $1.51 (high if the cash is returned) | 2026-12-22 |
-| M166 | ~~YALA~~ | internet_platforms | see industry | Duet | done | Watch (at buy price), buy $5.98 vs $6.03 (~28%/yr) | 2026-12-22 |
+| M165 | ~~TUYA~~ | software | see industry | Duet | done | Watch (close to buy; price below its cash), buy $1.40 vs $1.51 (high if the cash is returned) Annual-report check 12-22: buy $1.40 held. | 2026-12-22 |
+| M166 | ~~YALA~~ | internet_platforms | see industry | Duet | done | Watch (at buy price), buy $5.98 vs $6.03 (~28%/yr) Annual-report check 12-22: buy $5.98 held. | 2026-12-22 |
 | M167 | ~~DDI~~ | it_services | see industry | Duet | done | Too hard (being bought out at $16.25), buy $17.97 vs $16.22 (~0.2% to the deal price) | 2026-12-22 |
 | M168 | ~~CGNT~~ | software | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M169 | ~~MOMO~~ | software | see industry | Duet | done | Buy (price below buy price), buy $5.48 vs $4.085 (above 20%/yr (EV is negative, so the tool gives no figure)) | 2026-12-22 |
-| M170 | ~~NEXN~~ | internet_platforms | see industry | Duet | done | Watch, buy $8.28 vs $10.17 (~14%/yr) | 2026-12-22 |
-| M171 | ~~VTEX~~ | software | see industry | Duet | done | Watch, buy $2.43 vs $3.135 (~16%/yr) | 2026-12-22 |
-| M172 | ~~GRVY~~ | it_services | see industry | Duet | done | Watch (close to buy price), buy $68.99 vs $72.98 (~33%/yr) | 2026-12-22 |
+| M170 | ~~NEXN~~ | internet_platforms | see industry | Duet | done | Watch, buy $8.28 vs $10.17 (~14%/yr) Annual-report check 12-22: buy $8.28 held. | 2026-12-22 |
+| M171 | ~~VTEX~~ | software | see industry | Duet | done | Watch, buy $2.43 vs $3.135 (~16%/yr) Annual-report check 12-22: buy $2.43 held. | 2026-12-22 |
+| M172 | ~~GRVY~~ | it_services | see industry | Duet | done | Watch (close to buy price), buy $68.99 vs $72.98 (~33%/yr) Annual-report check 12-22: buy $68.99 held. | 2026-12-22 |
 | M173 | ~~ALLT~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M174 | ~~GILT~~ | tech_hardware | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
-| M175 | ~~CINT~~ | it_services | see industry | Duet | done | Watch, buy $1.84 vs $2.86 (~11%/yr) | 2026-12-22 |
+| M175 | ~~CINT~~ | it_services | see industry | Duet | done | Watch, buy $1.84 vs $2.86 (~11%/yr) Annual-report check 12-22: buy $1.84 held. | 2026-12-22 |
 | M176 | ~~TRVG~~ | it_services | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M177 | ~~API~~ | software | see industry | Duet | done | Too hard: core business loses money | 2026-12-22 |
 | M178 | ~~SOHU~~ | it_services | see industry | Duet | done | Too hard: profit from one-offs; core business loses money | 2026-12-22 |
@@ -1410,9 +1410,9 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M182 | ~~VSNT~~ | media_entertainment | see industry | Duet | done | Watch, buy $7.95 vs $40.59 (~-5%/yr) | 2026-12-22 |
 | M183 | ~~NOVT~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple; buying companies | 2026-12-22 |
 | M184 | ~~SIMO~~ | semiconductors | see industry | Duet | done | Watch, buy $68.82 vs $154.555 (~3%/yr) | 2026-12-22 |
-| M185 | ~~OLED~~ | tech_hardware | see industry | Duet | done | Watch, buy $59.77 vs $74.20 (~13%/yr) | 2026-12-22 |
+| M185 | ~~OLED~~ | tech_hardware | see industry | Duet | done | Watch, buy $59.77 vs $74.20 (~13%/yr) Annual-report check 12-22: buy $59.77 held. | 2026-12-22 |
 | M186 | ~~AD~~ | telecom_cable | see industry | Duet | done | Too hard: profit from one-offs; business changing shape | 2026-12-22 |
-| M187 | ~~XZO~~ | software | see industry | Duet | done | Watch, buy $10.84 vs $14.01 (~11%/yr) | 2026-12-22 |
+| M187 | ~~XZO~~ | software | see industry | Duet | done | Watch, buy $10.84 vs $14.01 (~11%/yr) Annual-report check 12-22: buy $10.84 held. | 2026-12-22 |
 | M188 | ~~DLX~~ | media_entertainment | see industry | Duet | done | Watch, buy $3.34 vs $21.55 (~0%/yr) | 2026-12-22 |
 | M189 | ~~GDRX~~ | internet_platforms | see industry | Duet | done | Too hard (accounting restatement), buy $1.88 vs $2.09 (—) | 2026-12-22 |
 | M190 | ~~LYTS~~ | tech_hardware | see industry | Duet | done | Watch, buy $2.65 vs $13.55 (~1%/yr) | 2026-12-22 |
@@ -1425,7 +1425,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M197 | ~~TOYO~~ | semiconductors | see industry | Duet | done | Too hard: profits depend on trade policy; margins collapsing | 2026-12-22 |
 | M198 | ~~ESP~~ | tech_hardware | see industry | Duet | done | Watch, buy $26.93 vs $41.55 (~7%/yr) | 2026-12-22 |
 | M199 | ~~EGAN~~ | software | see industry | Duet | done | Watch, buy $2.75 vs $4.695 (~6%/yr) | 2026-12-22 |
-| M200 | ~~TRAK~~ | it_services | see industry | Duet | done | Watch, buy $3.83 vs $5.365 (~11%/yr) | 2026-12-22 |
+| M200 | ~~TRAK~~ | it_services | see industry | Duet | done | Watch, buy $3.83 vs $5.365 (~11%/yr) Annual-report check 12-22: buy $3.83 held. | 2026-12-22 |
 | M201 | ~~MWC~~ | it_services | see industry | Duet | done | Too hard: new listing, tiny float, can't check | 2026-12-22 |
 | M202 | ~~CCLD~~ | software | see industry | Duet | done | Too hard: turnaround, preferred stock ahead of common | 2026-12-22 |
 | M-note5 | — | — | — | Duet | note | Added 2026-12-22 18:00 UTC: tech and comm companies with no deep dive, from data/company_industries.csv checked against Webull (market value 2026-12-22). Mid caps first (missed by earlier lists), then US companies under $1B, biggest first, down to ~$0.1B. Left out as loss-making on Webull TTM: TDAY, KOPN, VPG, BKSY, AIOT, ANGI, SSTK, SPIR, TBCH, AVNW, DDD, AMCX, THRY, IBTA, HLIT, APPN; blank-check companies; and names under ~$0.1B. | 2026-12-22 |
@@ -1494,7 +1494,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M264 | ~~DEA~~ | real_estate | see industry | Duet | done | Watch, buy $4.95 vs $20.71 (~1%/yr) | 2026-12-22 |
 | M265 | ~~IRS~~ | real_estate | see industry | Duet | done | Too hard: Argentina, inflation-adjusted accounts | 2026-12-22 |
 | M266 | ~~ORC~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage-rate bet | 2026-12-22 |
-| M267 | ~~MMI~~ | real_estate | see industry | Duet | done | Watch, buy $18.12 vs $21.82 (~16%/yr) | 2026-12-22 |
+| M267 | ~~MMI~~ | real_estate | see industry | Duet | done | Watch, buy $18.12 vs $21.82 (~16%/yr) Annual-report check 12-22: buy $18.12 held. | 2026-12-22 |
 | M268 | ~~PSTL~~ | real_estate | see industry | Duet | done | Watch, buy $8.40 vs $22.68 (~5%/yr) | 2026-12-22 |
 | M269 | ~~CTO~~ | real_estate | see industry | Duet | done | Watch, buy $6.86 vs $18.92 (~3%/yr) | 2026-12-22 |
 | M270 | ~~PMT~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and servicing-rights bet | 2026-12-22 |
@@ -1520,7 +1520,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M290 | ~~ACRE~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
 | M291 | ~~AIV~~ | real_estate | see industry | Duet | done | Too hard: in liquidation | 2026-12-22 |
 | M292 | ~~SEVN~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
-| M293 | ~~CHCI~~ | real_estate | see industry | Duet | done | Watch, buy $11.81 vs $14.91 (~11%/yr) | 2026-12-22 |
+| M293 | ~~CHCI~~ | real_estate | see industry | Duet | done | Watch, buy $11.81 vs $14.91 (~11%/yr) Annual-report check 12-22: buy $11.81 held. | 2026-12-22 |
 | M294 | ~~SUNS~~ | real_estate | see industry | Duet | done | Too hard: commercial real estate lender, too new | 2026-12-22 |
 | M295 | ~~DOUG~~ | real_estate | see industry | Duet | done | Too hard: loss-making except one-off gains | 2026-12-22 |
 | M296 | ~~AXR~~ | real_estate | see industry | Duet | done | Too hard: lumpy land sales | 2026-12-22 |
