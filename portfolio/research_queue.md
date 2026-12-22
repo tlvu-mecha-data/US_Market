@@ -593,8 +593,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-24 | ~~HBAN~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.21 (intrinsic $18; price $13.34, 1.49x tangible book $8.95, ~13%/yr). Two stock-paid deals; per-share 20c fails | 2026-12-22 |
 | 82-25 | ~~VICI~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.76 (intrinsic $31; price $23.52, 12.7x EV/OE ~$3.45B, ~12.7%/yr). Casino net leases, 7.8% dividend; Caesars/MGM concentration | 2026-12-22 |
 | 82-26 | ~~FISV~~ | payments | neutral | Duet | done | Done 2026-12-22: Too hard (turnaround). Organic revenue flat/down, margin 37%->31%, $6.45B impairment, debt $27B; reference intrinsic ~$41 at flat earnings; price $48.72 | 2026-12-22 |
-| 82-27 | COIN | asset_managers_brokers | neutral | Duet | in progress | S&P 500, no deep dive yet: Coinbase, crypto exchange, $26B | 2026-12-22 |
-| 82-28 | CFG | banks | neutral | Duet | open | S&P 500, no deep dive yet: Citizens Financial, regional bank, $23B | 2026-12-22 |
+| 82-27 | ~~COIN~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable earnings). Net income -$2.6B to +$3.6B with crypto cycle, TTM loss, shares +30% since 2021 | 2026-12-22 |
+| 82-28 | CFG | banks | neutral | Duet | in progress | S&P 500, no deep dive yet: Citizens Financial, regional bank, $23B | 2026-12-22 |
 | 82-29 | PFG | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Principal Financial, retirement/asset mgmt, $21B | 2026-12-22 |
 | 82-30 | RF | banks | neutral | Duet | open | S&P 500, no deep dive yet: Regions Financial, regional bank, $20B | 2026-12-22 |
 | 82-31 | SBAC | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: SBA Communications, tower REIT, $20B | 2026-12-22 |

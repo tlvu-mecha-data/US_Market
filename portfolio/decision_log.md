@@ -4154,3 +4154,8 @@ Format:
 - Price $64.39 (Webull close 2026-12-19), TTM EPS $5.77 (11.2x), book $40.29/share (1.6x). Expected ~11.5%/yr.
 - ROE 10-18% every year 2018-25; normal 13.5%. 20c test fails per share 2020-25 (~10c).
 - Main risk: lower rates cut bank and cash income; deal cycles; adviser legal claims. Write-up: industries/asset_managers_brokers/SF/.
+## 2026-12-22 — COIN (Coinbase) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings). Price $96.83, TTM loss, 1.8x book.
+- Why: profit swings with crypto prices (-$2.6B in 2022 to +$2.6B in 2024); dilution +30% since 2021; new crypto rules.
+- Review when: five profitable years including a crypto downturn.
