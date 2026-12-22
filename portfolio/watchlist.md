@@ -303,6 +303,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CINF](../industries/insurance/CINF/research.md) | insurance | neutral | $177.13 | 2026-12-22 | $146.33 | **$107.01** | 65.5% above | 7.8% | 15.5% | 20.7% | P/B 1.68x | 2026-12-22 |
 |  | [IT](../industries/it_services/IT/research.md) | it_services | headwind | $170.57 | 2026-12-21 | $184.65 | **$102.63** | 66.2% above | 8.8% | 210.3% | — | EV/OE 13.2x | 2026-12-22 |
 |  | [SAN](../industries/banks/SAN/research.md) | banks | neutral | $11.22 | 2026-12-22 | $10.60 | **$6.75** | 66.2% above | 7.3% | 12.3% | — | P/B 1.26x | 2026-12-22 |
+|  | [AER](../industries/business_services/AER/research.md) | business_services | tailwind | $172.04 | 2026-12-21 | $162.40 | **$103.42** | 66.3% above | 7.3% | 12.2% | — | P/B 1.40x | 2026-12-22 |
 |  | [INGR](../industries/food_household/INGR/research.md) | food_household | headwind | $84.42 | 2026-12-17 | $110.73 | **$50.73** | 66.4% above | 9.1% | 15.5% | 42.3% | EV/OE 11.2x | 2026-12-18 |
 |  | [CRDO](../industries/semiconductors/CRDO/research.md) | semiconductors | tailwind | $100.83 | 2026-12-21 | $93.18 | **$60.57** | 66.5% above | 10.3% | 23.8% | — | EV/OE 36.3x | 2026-12-22 |
 |  | [SPOK](../industries/telecom_cable/SPOK/research.md) | telecom_cable | headwind | $10.91 | 2026-12-21 | $9.36 | **$6.55** | 66.5% above | 3.8% | 6.0% | — | EV/OE 8.7x | 2026-12-21 |

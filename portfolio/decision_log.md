@@ -8697,3 +8697,6 @@ Rocket Lab (Electron small launch, Neutron medium rocket in development, spacecr
 ## 2026-12-22 — MWC — Too hard (Duet)
 - MWC: Too hard. A new listing with little trading history, a tiny free float and wild price swings; too little data to value it.
 - Revisit: after two years of results as a listed company.
+
+## 2026-12-22 — AER — Watch, buy price $103.42 (Duet, large industrials/materials/energy/utilities lane)
+AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price $103.42 vs $172.04 (Dec 21 close), expected ~7.3%/yr. 1.40x book ($122.62) for ~12-13% normalized ROE (normalized EPS ~$14, excluding insurance recoveries). Shares cut ~40% since the 2021 GECAS deal; debt $43B (~2.3x equity); Russia write-off 2022. Lean pass on Webull only. Medium risk, MOS 30%, exit 1.2x book, 10% discount.

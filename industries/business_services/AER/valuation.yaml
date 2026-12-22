@@ -1,0 +1,42 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# AerCap is a lessor funded mostly by debt (~$43B), so it is valued like a lender: price to book tied to sustainable ROE.
+ticker: "AER"
+name: "AerCap Holdings N.V."
+industry: "business_services"
+type: financial
+status: watch
+too_hard_reason: ""
+risk: medium               # world's largest aircraft lessor; ~2.3x debt to equity; airline credit risk; Russia write-off 2022 now mostly recovered; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, 2025-2026 quarterly income and Q3 2026 balance sheet. Foreign filer (20-F/6-K); no company release read this pass."
+notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign US-listed over $15B). Bought GECAS in Nov 2021 (shares ~130m -> ~245m); bought back ~40% since (151.9m shares, Sep 2026). 2022 loss after ~$2.7B Russia write-off; 2023 and 2025 profits include insurance recoveries (unusual gains $1.2B and $1.4B). Quarterly 2026 EPS $4.96, $4.59, $6.17 incl. aircraft sale gains ($0.22-0.35B a quarter); Webull normalized EPS $3.29-4.38 a quarter. Sep 2026: equity $18.62B, debt $43.27B, cash $2.53B."
+
+market:
+  price: 172.04
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 154
+
+history:
+  - {year: 2019, revenue: 4749, net_income: 1146, dividends: , buybacks_net: , equity_end: 9315, d_and_a: , capex: }
+  - {year: 2020, revenue: 4404, net_income: -299, dividends: , buybacks_net: , equity_end: 8864, d_and_a: , capex: }
+  - {year: 2021, revenue: 5135, net_income: 1001, dividends: , buybacks_net: , equity_end: 16571, d_and_a: , capex: }
+  - {year: 2022, revenue: 6785, net_income: -726, dividends: , buybacks_net: , equity_end: 16118, d_and_a: , capex: }
+  - {year: 2023, revenue: 7091, net_income: 3136, dividends: , buybacks_net: , equity_end: 16589, d_and_a: , capex: }
+  - {year: 2024, revenue: 7346, net_income: 2099, dividends: , buybacks_net: , equity_end: 17185, d_and_a: , capex: }
+  - {year: 2025, revenue: 7697, net_income: 3751, dividends: , buybacks_net: , equity_end: 18323, d_and_a: , capex: }
+
+financial:
+  bvps: 122.62              # [Fact-based] equity $18,622M / 151.86M shares (Sep 2026)
+  sustainable_roe: 0.12     # [Inference] normalized EPS ~$14 (sum of Webull normalized EPS, Q4 2025-Q3 2026: $13.67) / start-2026 book ~$110 ≈ 12.7%; long-run lessor ROE ~10-12%
+  retention: 0.5            # [Inference] dividend ~$1.60 is small, but buybacks above book do not add to book per share
+  eps_normalized: 14.0      # [Inference] see above; excludes insurance recoveries, includes normal aircraft sale gains
+  growth_1_5: 0.07          # [Inference] lease rates rising with aircraft shortages, buybacks shrink the share count
+  growth_6_10: 0.05
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  exit_pb: 1.2              # [Inference] has traded ~0.7-1.4x book over the cycle
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30
