@@ -2260,7 +2260,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-202 | ~~SRI~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-203 | ~~MPAA~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-204 | ~~PRTS~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
-| CDS-205 | UEIC | tech_hardware | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-205 | ~~UEIC~~ | tech_hardware | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-206 | KOSS | tech_hardware | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 | CDS-207 | TTSH | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 | CDS-208 | PETS | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
