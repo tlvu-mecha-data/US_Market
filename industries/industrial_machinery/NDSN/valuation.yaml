@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NDSN"
+name: "Nordson Corporation"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # precision dispensing, coating and inspection equipment plus medical fluid components; high margins; growth now mostly from acquisitions (ARAG 2023, Atrion 2024, Contrinex 2026); MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (year ends Oct 31), FY2026 Q4 balance sheet; Nordson FY2026 Q4 results (8-K Ex. 99.1, Dec 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "FY2026 sales $3,076M (+10%, organic +9.6%), GAAP EPS $10.42, adjusted $12.00 (+17%), FCF $760M (126% of net income). FY2027 guide: sales $3,245-3,365M, adjusted EPS $12.85-13.55; Q1 $2.65-2.85; backlog ~$815M (+36%). Q4: Advanced Technology Solutions +33% (electronics dispense, test and inspection), Medical and Fluid +9%, Industrial Precision +6%. Buybacks $225M FY2026. Net debt ~$1.68B (~1.7x EBITDA). Contrinex bought Oct 2026 (~$55M sales). Webull 2019 row not returned; history starts FY2020."
+
+market:
+  price: 328.12
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 56
+
+balance_sheet:
+  period: "FY2026 Q4 (31 Oct 2026)"
+  short_term_debt: 265
+  long_term_debt: 1542
+  lease_liabilities: 0
+  cash: 123
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 2121, net_income: 250, dividends: , buybacks_net: , equity_end: , d_and_a: 113, capex: 51, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 2362, net_income: 454, dividends: , buybacks_net: , equity_end: , d_and_a: 104, capex: 38, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2590, net_income: 513, dividends: , buybacks_net: , equity_end: , d_and_a: 100, capex: 51, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2629, net_income: 487, dividends: , buybacks_net: , equity_end: , d_and_a: 112, capex: 35, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2690, net_income: 467, dividends: , buybacks_net: , equity_end: , d_and_a: 136, capex: 64, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2792, net_income: 484, dividends: , buybacks_net: , equity_end: , d_and_a: 151, capex: 58, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 3076, net_income: 584, dividends: , buybacks_net: , equity_end: , d_and_a: 146, capex: 59, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 790   # [Inference] unlevered. FY2026 FCF $760M + ~$0.07B after-tax interest − ~$0.04B stock pay.
+                                   # Cross-check: FY2027 adjusted EPS ~$13.2 × 56M ≈ $0.74B levered (adds back amortization).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.19
+  growth_1_5: 0.07                 # [Inference] FY2027 guide ~+7% EPS; backlog +36%; bolt-on deals
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

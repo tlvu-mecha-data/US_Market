@@ -6162,3 +6162,4 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 - Price $10.08 (Webull 2026-12-22). Owner earnings ~$115M; EV ~$1.24B (~11x); $486M debt. Expected ~7.5%/yr.
 - Main risk: AI replacing outsourced support work; one big client. High risk, 40% MOS.
 - Write-up: industries/it_services/TASK/.
+Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$790M (FY2026 FCF $760M). EV $20.1B, 25.5x. FY2026 adjusted EPS $12.00, FY2027 guide $12.85-13.55, backlog +36%. Exit 20x, MOS 30%. Intrinsic $230.27. Expected ~5.6%/yr. Fails 20-cent test (~7-11c).
