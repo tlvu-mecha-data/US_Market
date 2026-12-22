@@ -1,0 +1,64 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings: 2025 net income -$100M + 85% of D&A ($895M) $761M + interest $243M + half of $98M one-off items = ~$950M.
+ticker: LINE
+name: Lineage, Inc.
+industry: real_estate
+type: operating
+status: rejected
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: Lean deep dive 2026-12-22 (Duet fourth group). World's largest cold-storage warehouse REIT (temperature-controlled warehouses and logistics for food makers and grocers); IPO July 2024 at $78, now
+  $29.35 [Reference; Webull]. Revenue flat at ~$5.3B 2023-25; net losses every year (2024 -$664M incl. IPO stock awards) [Fact, Webull]. Debt $8,084M (incl. $1,183M leases), cash $59M, minority interest
+  $952M at Sep 30, 2026 [Fact, Webull].
+market:
+  price: 29.35
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 228
+balance_sheet:
+  short_term_debt: 88
+  long_term_debt: 7996
+  lease_liabilities: 0
+  cash: 59
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 952
+  non_operating_assets: 133
+history:
+- year: 2022
+  revenue: 4928.3
+  net_income: -62.7
+  d_and_a: 677.2
+- year: 2023
+  revenue: 5341.5
+  net_income: -77.4
+  d_and_a: 759.7
+- year: 2024
+  revenue: 5340.0
+  net_income: -664.0
+  d_and_a: 876.0
+- year: 2025
+  revenue: 5355.0
+  net_income: -100.0
+  d_and_a: 895.0
+  dividends: 481.0
+assumptions:
+  normalized_owner_earnings: 950
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

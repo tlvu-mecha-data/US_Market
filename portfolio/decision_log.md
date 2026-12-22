@@ -7615,3 +7615,8 @@ Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered o
 - Revisit: Two years of GAAP operating margin above ~10%.
 
 Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$6.05B (~US$66 WTI). EV US$103B, 17.0x. Exit 10x, MOS 30%. Intrinsic $31.76. Expected ~-1.4%/yr. Q3 2026 adjusted earnings C$3.43B at US$85.7 WTI; net debt C$12.1B, 100% of FCF to buybacks. 20-cent test n/a (2020 loss).
+## 2026-12-22 — LINE (Lineage) — Rejected (Duet)
+
+- Decision: Rejected (poor returns, heavy debt). Price $29.35; intrinsic value ~$18.80.
+- Why: revenue flat at ~$5.3B since 2023, net losses every year, $8.1B debt; ~6% pre-interest return on enterprise value.
+- Review when: debt below 5x owner earnings and occupancy recovering.

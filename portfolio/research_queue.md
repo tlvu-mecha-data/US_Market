@@ -1490,6 +1490,6 @@ Murphy's standing plan (keep studying every company not done yet). Foreign and U
 | 85-11 | ~~AHR~~ | real_estate | neutral | Duet | done | Large healthcare REIT, listed 2024. | 2026-12-22 |
 | 85-12 | ~~CHYM~~ | consumer_finance | neutral | Duet | done | Too hard: see too_hard.md | 2026-12-22 |
 | 85-13 | ~~CRCL~~ | payments | neutral | Duet | done | Too hard: see too_hard.md | 2026-12-22 |
-| 85-14 | LINE | real_estate | neutral | Duet | in progress | US-listed, no deep dive yet: Lineage (cold-storage REIT, IPO 2024), $6.7B | 2026-12-22 |
+| 85-14 | ~~LINE~~ | real_estate | neutral | Duet | done | Rejected: losses, debt, value below price | 2026-12-22 |
 | 85-15 | ~~KLAR~~ | consumer_finance | neutral | Duet | done | Too hard: see too_hard.md | 2026-12-22 |
 | 85-16 | ~~FIGR~~ | consumer_finance | neutral | Duet | done | Too hard: see too_hard.md | 2026-12-22 |
