@@ -5585,3 +5585,11 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Write-up: industries/tech_hardware/CLS/.
 ## 2026-12-22 — PNTG (Pennant Group) — Watch at $8.95 (Duet mid/small lane)
 - Price $34.71 (close 2026-12-21); about −1%/yr. Fast growth by acquisition, 5.8% operating margin, EV ~33x owner earnings ~$45m.
+
+## 2026-12-22 — VC (Visteon) — Watch at $39.49 (Duet)
+
+- Decision: Watch. Buy price $39.49 (20%-a-year price; intrinsic $75.80 less 40% is $45.48). Price $84.79 (2026-12-21); ~1.7%/yr expected.
+- Why: net cash, buybacks, new dividend; but Q3 2026 net income $5M on a ~5% gross margin, revenue drifting down, capex above D&A.
+- Method: EV/owner earnings ~$150M unlevered; EV $2.22B = 14.8x; growth 3%/2%, exit 10x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
