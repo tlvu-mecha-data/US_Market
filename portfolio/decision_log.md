@@ -5559,3 +5559,10 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 ## 2026-12-22 — HUBS — Watch, buy price $91.74
 - Biggest risk: AI agents cutting seats; thin GAAP margins
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — COO (Cooper Companies) — Watch at $30.88 (Duet)
+- Decision: Watch. Buy price $30.88 vs $57.99 (Dec 21 close); ~8% a year; intrinsic ~$66 (price ~13% below it).
+- Why: steady lens and fertility cash ($2.5B FCF target FY27-29), big buybacks, but lens growth ~2%, no CEO yet, ROE ~5%; 20c fails (distorted by 2021 tax gain).
+- Method: unlevered owner earnings ~$0.90B, EV/OE 15.3x, growth 5%, exit 14x, MOS 30%.
+- Review on: Q1 FY27 results (Mar 2027) and CEO hire.
+- Plain-English doc: TODO (Doc limit).

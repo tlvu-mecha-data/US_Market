@@ -245,6 +245,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PR](../industries/energy/PR/research.md) | energy | neutral | $19.99 | 2026-12-19 | $19.72 | **$10.70** | 86.9% above | 6.5% | — | — | EV/OE 12.0x | 2026-12-22 |
 |  | [DJCO](../industries/conglomerates/DJCO/research.md) | conglomerates | neutral | $475.42 | 2026-12-21 | $423.79 | **$254.27** | 87.0% above | 6.9% | — | 77.1% | EV/OE 39.2x | 2026-12-21 |
 |  | [NSSC](../industries/tech_hardware/NSSC/research.md) | tech_hardware | neutral | $30.72 | 2026-12-17 | $23.47 | **$16.43** | 87.0% above | 3.6% | 26.1% | 30.6% | EV/OE 26.7x | 2026-12-18 |
+|  | [COO](../industries/medical_devices/COO/research.md) | medical_devices | neutral | $57.99 | 2026-12-21 | $66.34 | **$30.88** | 87.8% above | 8.1% | 5.3% | -58.3% | EV/OE 15.3x | 2026-12-22 |
 |  | [APTV](../industries/autos/APTV/research.md) | autos | headwind | $37.59 | 2026-12-21 | $56.87 | **$19.95** | 88.4% above | 9.2% | — | -21.5% | EV/OE 10.1x | 2026-12-22 |
 |  | [NBIX](../industries/pharma_biotech/NBIX/research.md) | pharma_biotech | neutral | $162.92 | 2026-12-21 | $139.90 | **$86.43** | 88.5% above | 4.0% | 13.5% | 5.8% | EV/OE 22.8x | 2026-12-22 |
 |  | [MHK](../industries/building_construction/MHK/research.md) | building_construction | neutral | $134.43 | 2026-12-21 | $146.06 | **$71.24** | 88.7% above | 6.0% | — | -8.8% | EV/OE 12.7x | 2026-12-22 |

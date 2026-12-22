@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "COO"
+name: "The Cooper Companies, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # #3 in contact lenses (CooperVision) plus fertility and women's health (CooperSurgical); CEO search and strategic review; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end Oct 31) and FY2026 year-end balance sheet; Cooper FY2026 Q4 8-K press release (Dec 3, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue $4.25B (+4%, organic +3%): CooperVision $2.84B (+2% organic), CooperSurgical $1.41B (+4%); non-GAAP EPS $4.54 (+10%); GAAP $3.08; free cash flow $710M after $266M of litigation payments [Reference]. Target: ~$2.5B of free cash flow over FY2027-29 [Reference]. Bought back $611M of stock in FY2026 (avg $66.76); $1.4B left [Reference]. Board's top priority is hiring a new CEO; strategic review costs $12.9M [Reference]. Debt $2.76B. FY2021 net income ($2.9B) is a one-time tax benefit. Contact lens growth slowed from high single digits to ~2%."
+
+market:
+  price: 57.99
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 190
+
+balance_sheet:
+  period: "FY2026 year end (31 Oct 2026)"
+  short_term_debt: 601
+  long_term_debt: 2160
+  lease_liabilities: 0
+  cash: 118
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+# fiscal years end Oct 31; shares split-adjusted (4:1 in 2024); equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 2653, net_income: 467, dividends: 3, buybacks_net: 156, equity_end: 3620, d_and_a: 281, capex: 292, sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2020, revenue: 2431, net_income: 238, dividends: 3, buybacks_net: 45, equity_end: 3840, d_and_a: 287, capex: 310, sbc: , interest_expense: 47, other_adjustments: 0}
+  - {year: 2021, revenue: 2923, net_income: 2945, dividends: 3, buybacks_net: 19, equity_end: 6930, d_and_a: 309, capex: 214, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2022, revenue: 3308, net_income: 386, dividends: 3, buybacks_net: 71, equity_end: 7170, d_and_a: 346, capex: 242, sbc: , interest_expense: 49, other_adjustments: 0}
+  - {year: 2023, revenue: 3593, net_income: 294, dividends: 3, buybacks_net: -8, equity_end: 7550, d_and_a: 368, capex: 393, sbc: , interest_expense: 118, other_adjustments: 0}
+  - {year: 2024, revenue: 3895, net_income: 392, dividends: 0, buybacks_net: -8, equity_end: 8060, d_and_a: 375, capex: 421, sbc: , interest_expense: 135, other_adjustments: 0}
+  - {year: 2025, revenue: 4092, net_income: 375, dividends: 0, buybacks_net: 280, equity_end: 8290, d_and_a: 377, capex: 362, sbc: , interest_expense: 115, other_adjustments: 0}
+  - {year: 2026, revenue: 4246, net_income: 597, dividends: 0, buybacks_net: 606, equity_end: 8290, d_and_a: 380, capex: 326, sbc: , interest_expense: 109, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 900    # UNLEVERED [Inference]. Non-GAAP EPS $4.54 x 190m = ~$0.86B; FCF target ~$0.83B a year (FY27-29); + after-tax interest
+                                    # ~$0.09B. Non-GAAP leaves out ~$0.2B of deal amortization; lenses rarely need big deals now.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.05                  # [Inference] organic ~3-4%, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70                # no dividend; large buybacks
+  holding_years: 5
+  exit_ev_oe: 14                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
