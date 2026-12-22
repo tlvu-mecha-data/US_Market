@@ -6609,3 +6609,6 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 
 ## 2026-12-22 — XPEV (XPeng ADS): Too hard
 - Losses every year (RMB4.0B in 9M 2026); debt RMB40.8B vs cash RMB32.9B; China EV price war. Price $10.08, no reference value. Duet consumer discretionary lane (row 91r).
+## 2026-12-22 — ECHO — Too hard (Duet)
+- Price ~$99 (Webull 2026-12-22). Spectrum sales and deconsolidation make past results useless; value depends on stakes and cash, not on an operating business we can measure.
+- Revisit: A full year of results after the asset sales, with the value of the stakes it holds disclosed.
