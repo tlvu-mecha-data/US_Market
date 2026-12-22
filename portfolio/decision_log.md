@@ -8299,3 +8299,6 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 - Decision: **Watch**, buy price $11.73 (20%/yr price; intrinsic $16.99, 30% MOS $11.89). Price $19.33 (Dec 21 close), ~2%/yr expected.
 - Why: Virginia furniture maker and retailer; no debt, $53M cash; operating profit swings between losses and ~$35M; ROE ~10%.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — OMAB — Watch $56.07 vs $98.70 (ADS); ~19x owner earnings; ~9%/yr; profit up every year since 2020
+- Biggest risk: regulated fees and concession end; required airport building
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).

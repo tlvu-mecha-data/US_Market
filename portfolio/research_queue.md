@@ -991,8 +991,8 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-191 | ~~VIST~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine shale oil, loss 2020; no deep dive | 2026-12-22 |
 | IMS-192 | ~~SBSW~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: miner, losses 2023-25; no deep dive | 2026-12-22 |
 | IMS-193 | ~~BVN~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: Peruvian miner, losses 2020-22; no deep dive | 2026-12-22 |
-| IMS-194 | OMAB | transportation | tailwind | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario Centro Norte (Mexico), $4.8B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-195 | SSRM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: SSR Mining (gold), $4.7B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-194 | ~~OMAB~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.07 (price $98.70, ~9%/yr) | 2026-12-22 |
+| IMS-195 | SSRM | materials | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: SSR Mining (gold), $4.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-196 | WFG | materials | headwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: West Fraser Timber (Canada), $4.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-197 | HAFN | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Hafnia (tankers), $4.7B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-198 | GLNG | energy | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Golar LNG (floating LNG), $4.6B (Webull 2026-12-22) | 2026-12-22 |

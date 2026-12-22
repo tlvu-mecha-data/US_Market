@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions (converted from MXN at 20.06 per USD, FRED Dec 18 2026); price USD per ADS (8 shares).
+# OE basis: [Inference] last four quarters operating profit MXN 9.2B x (1-0.30 tax) = ~6.44B - required airport investment above
+# depreciation counted as upkeep ~0.9B (capex 2.7B vs D&A 0.9B; half treated as upkeep, as for ASR) = ~5.5B MXN = ~$274m.
+ticker: OMAB
+name: Grupo Aeroportuario del Centro Norte
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025 and 2026 quarters (MXN), Sep 2026 balance sheet, Webull price; FRED USD/MXN
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Runs 13 airports in central and northern Mexico led by
+  Monterrey, under concessions to about 2048 [Reference]. Profit grew every year since 2020; pays out most of it [Fact]. Debt
+  MXN 14.9B vs cash 5.1B (Sep 2026).
+market:
+  price: 98.70
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 48.27
+balance_sheet:
+  short_term_debt: 87
+  long_term_debt: 652
+  lease_liabilities: 5
+  cash: 254
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 9
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: 721, net_income: 250, dividends: 200, buybacks_net: 0, equity_end: 480, d_and_a: 32, capex: 120, sbc: 0}
+- {year: 2024, revenue: 751, net_income: 246, dividends: 210, buybacks_net: 0, equity_end: 500, d_and_a: 38, capex: 136, sbc: 0}
+- {year: 2025, revenue: 796, net_income: 266, dividends: 223, buybacks_net: 0, equity_end: 520, d_and_a: 44, capex: 135, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 274
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
