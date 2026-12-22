@@ -1096,6 +1096,44 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M141 | ~~EGHT~~ | it_services | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M142 | ~~RBBN~~ | it_services | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
 | M-note3 | — | — | — | Duet | note | Added 2026-12-22 18:10 UTC (coordinator relay: any profitable US-listed tech/comm over ~$0.2B not in the queue, biggest first; then foreign listings under ~$15B). Left to other lanes by sector: HNGE (health care), SHLS, ACCO, QUAD, FA (industrials). | 2026-12-22 |
+| M143 | YMM | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Full Truck Alliance Co. Ltd., $9.54B | 2026-12-22 |
+| M144 | CAE | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CAE INC, $9.48B | 2026-12-22 |
+| M145 | DSGX | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; DESCARTES SYSTEMS GROUP INC, $7.60B | 2026-12-22 |
+| M146 | BZ | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Kanzhun Ltd, $7.24B | 2026-12-22 |
+| M147 | VEON | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; VEON Ltd., $5.15B | 2026-12-22 |
+| M148 | TEO | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TELECOM ARGENTINA SA, $5.06B | 2026-12-22 |
+| M149 | JOYY | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; JOYY Inc., $4.12B | 2026-12-22 |
+| M150 | TKC | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TURKCELL ILETISIM HIZMETLERI A S, $3.51B | 2026-12-22 |
+| M151 | PHI | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; PLDT Inc., $3.22B | 2026-12-22 |
+| M152 | CLBT | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Cellebrite DI Ltd., $2.99B | 2026-12-22 |
+| M153 | MNDY | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; monday.com Ltd., $2.84B | 2026-12-22 |
+| M154 | ATHM | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Autohome Inc., $2.65B | 2026-12-22 |
+| M155 | GDS | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GDS Holdings Ltd, $2.65B | 2026-12-22 |
+| M156 | PAGS | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; PagSeguro Digital Ltd., $2.11B | 2026-12-22 |
+| M157 | KARO | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Karooooo Ltd., $1.79B | 2026-12-22 |
+| M158 | GLOB | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Globant S.A., $1.75B | 2026-12-22 |
+| M159 | STNE | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; StoneCo Ltd., $1.66B | 2026-12-22 |
+| M160 | HIMX | semiconductors | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Himax Technologies, Inc., $1.33B | 2026-12-22 |
+| M161 | IMOS | semiconductors | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CHIPMOS TECHNOLOGIES INC, $1.31B | 2026-12-22 |
+| M162 | WB | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; WEIBO Corp, $1.29B | 2026-12-22 |
+| M163 | OPRA | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Opera Ltd, $1.26B | 2026-12-22 |
+| M164 | DCBO | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Docebo Inc., $0.95B | 2026-12-22 |
+| M165 | TUYA | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Tuya Inc., $0.93B | 2026-12-22 |
+| M166 | YALA | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Yalla Group Ltd, $0.92B | 2026-12-22 |
+| M167 | DDI | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; DoubleDown Interactive Co., Ltd., $0.80B | 2026-12-22 |
+| M168 | CGNT | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Cognyte Software Ltd., $0.62B | 2026-12-22 |
+| M169 | MOMO | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Hello Group Inc., $0.59B | 2026-12-22 |
+| M170 | NEXN | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Nexxen International Ltd., $0.57B | 2026-12-22 |
+| M171 | VTEX | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; VTEX, $0.51B | 2026-12-22 |
+| M172 | GRVY | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GRAVITY Co., Ltd., $0.51B | 2026-12-22 |
+| M173 | ALLT | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Allot Ltd., $0.47B | 2026-12-22 |
+| M174 | GILT | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GILAT SATELLITE NETWORKS LTD, $0.39B | 2026-12-22 |
+| M175 | CINT | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CI&T Inc, $0.39B | 2026-12-22 |
+| M176 | TRVG | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; trivago N.V., $0.37B | 2026-12-22 |
+| M177 | API | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Agora, Inc., $0.34B | 2026-12-22 |
+| M178 | SOHU | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Sohu.com Ltd, $0.31B | 2026-12-22 |
+| M179 | AUDC | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; AUDIOCODES LTD, $0.23B | 2026-12-22 |
+| M-note4 | — | — | — | Duet | note | Added 2026-12-22 21:00 UTC: foreign tech and communication companies listed in the US (20-F filers in the industry file), profitable on Webull TTM, ~$0.2-15B market value, biggest first. Left out as losses on Webull TTM: KC, IQ, VNET, SIFY, PSQL, LSPD, SSYS, LPL, IHS, TSAT, PONY, WRD, SMWB, HUYA, PERI, DQ, LAES, SILC, ARQQ, CRNT, POET, SOPH, MFI, HQ; WPP (loss, left to media lane if wanted); under ~$0.2B: RDCM and smaller. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |
