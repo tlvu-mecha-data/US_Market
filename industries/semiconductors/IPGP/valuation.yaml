@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "IPGP"
+name: "IPG Photonics Corporation"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # fiber lasers for cutting and welding metal; Chinese rivals (Raycus, Max) cut prices and took share;
+                           # sales tied to factory spending; operating margin fell from 25% (2021) to ~2% (TTM)
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). 2024 loss from $217M write-downs (Russia exit, goodwill). 2026 had ~$41M of restructuring/one-off charges. Huge net cash ($926M, no debt) = ~1/3 of market value. Founder Valentin Gapontsev died 2021."
+
+market:
+  price: 66.39             # Webull intraday 2026-12-22 (52-week range $56.55-$155.82)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 42.8   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 710.7
+  short_term_investments: 215.3
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1460.9, net_income: 278.4, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1429.5, net_income: 109.9, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1287.4, net_income: 218.9, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 977.1, net_income: -181.5, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1003.8, net_income: 31.1, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 90  # UNLEVERED, mid-cycle. Revenue ~$1.1B x ~11% operating margin (between today's ~5% before one-offs and the
+                                 # 18-25% of 2021-23, which Chinese price cuts have likely ended) = ~$120M x (1 - 24% tax) = ~$90M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.04               # [Inference] revenue $1.46B (2021) -> $1.0B (2025) -> $1.1B TTM; ~+5% y/y in Q3 2026
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # buybacks (shares 54M -> 43M since 2021)
+  holding_years: 5
+  exit_ev_oe: 13                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40         # high risk: margins broken by Chinese competition
+  buy_price_override:

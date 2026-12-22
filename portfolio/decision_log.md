@@ -5030,3 +5030,7 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Price $258.07 (Webull close 2026-12-19), TTM EPS $25.32 (10.2x), book $92.67/share (2.78x). Expected ~13.1%/yr.
 - ROE 18.5-32% every year 2016-25; EPS +19%/yr; 20c test passes per share (~26c). Intrinsic $321 above price.
 - Main risk: agent recruiting and scrutiny of its sales model. Write-up: industries/insurance/PRI/.
+## 2026-12-22 — IPGP (IPG Photonics) — Watch, buy price $29.60 (Duet)
+- Price $66.39 (Webull 2026-12-22). Mid-cycle owner earnings ~$90M unlevered [Inference]; EV ~$2.0B (after $826M excess cash) = ~22x. Growth 4%/3%, exit 13x, MOS 40% (high risk): intrinsic $49, about −3%/yr expected.
+- Main risk: Chinese laser makers broke its margins (25% in 2021 to ~2% TTM).
+- Write-up: `industries/semiconductors/IPGP/`.
