@@ -41,3 +41,9 @@ Watch; price ($87.87) is about 8% below the buy price of $95.33. An outstanding 
   **buy price unchanged at $95.33** (it is set by the 20%-a-year price, which the growth change does not move).
 - What could go wrong: Kazakhstan politics and the tenge; consumer-lending rules tightening; Türkiye losses lasting longer;
   the Russia-links claims or the lawsuit producing a fine or a governance finding.
+
+## Legal check (2026-12-22, Duet)
+
+- [Fact, Stanford Securities Class Action Clearinghouse] The US securities class action (filed Dec 19, 2024; Judge R. Gary Klausner) against Kaspi.kz and two officers, which repeated a Sep 2024 short-seller report's claims (business with Russian clients after 2022 and sanctions risk, undisclosed related-party deals, alleged ties between executives and criminals), was voluntarily dismissed by the lead plaintiff around Apr 9, 2025.
+- [Inference] A dismissal by the plaintiff is not a court finding that the claims were false, but no case is now pending. The short-seller claims stay a governance risk, which is why KSPI keeps a high-risk margin of safety. No new US legal action found in this pass.
+- Result: Watch, buy price $95.33 held; price $87.87 is below it.

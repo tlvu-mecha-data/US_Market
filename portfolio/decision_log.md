@@ -11889,3 +11889,8 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 - Buy price held; Q3 2026 four-quarter RoTE 14.8%, EPS run-rate ~€2.40 consistent with our inputs.
 
+
+## 2026-12-22 — KSPI — legal check (Duet)
+
+- US class action (Dec 2024) voluntarily dismissed by the lead plaintiff around Apr 9, 2025 (Stanford SCAC). Short-seller claims remain a governance risk; buy $95.33 held, price $87.87 below it.
+
