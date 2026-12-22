@@ -4960,3 +4960,10 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Price $34.06 (Webull 2026-12-22). Owner earnings ~$100M unlevered [Inference]; EV ~$3.1B = ~31x. Growth 8%/5%, exit 15x, MOS 30%: intrinsic $21, about −3%/yr expected.
 - Main risk: history of value-destroying bets (2022 write-downs, 2024 sale loss); cyclical industrial demand.
 - Write-up: `industries/tech_hardware/KN/`.
+## 2026-12-22 — AM (Antero Midstream) — Watch at $4.65 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $4.65 (20%-a-year price; intrinsic $11.28, $15.56 if cash taxes stay near zero). Price $20.98
+  (2026-12-19); ~-2.2%/yr expected (~+2.6% with no tax).
+- Why: fixed-fee gathering for Antero Resources, 4.3% dividend; but one customer (Too hard), $3.2B debt, ~21x owner earnings.
+- Method: EV/owner earnings ~$630M before interest (taxed); EV $13.1B = 20.8x; growth 3%, exit 12x, MOS 35%. Webull FY2020-25.
+- Review on: Q4 2026 results (Feb 2027).

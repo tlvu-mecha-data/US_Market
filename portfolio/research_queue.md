@@ -687,8 +687,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-046 | ~~AMTM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.31 (price $25.04, ~9.1%/yr) | 2026-12-22 |
 | IMS-047 | ~~SSD~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $101.18 (price $181.94, ~4.8%/yr) | 2026-12-22 |
 | IMS-048 | ~~VMI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $227.54 (price $407.67, ~6.8%/yr) | 2026-12-22 |
-| IMS-049 | AM | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Antero Midstream Corp, public float $6.4B | 2026-12-22 |
-| IMS-050 | R | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: RYDER SYSTEM INC, public float $6.3B | 2026-12-22 |
+| IMS-049 | ~~AM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.65 (price $20.98, ~-2%/yr) | 2026-12-22 |
+| IMS-050 | R | transportation | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: RYDER SYSTEM INC, public float $6.3B | 2026-12-22 |
 | IMS-051 | KEX | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: KIRBY CORP, public float $6.3B | 2026-12-22 |
 | IMS-052 | GPK | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: GRAPHIC PACKAGING HOLDING CO, public float $6.2B | 2026-12-22 |
 | IMS-053 | ZWS | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Zurn Elkay Water Solutions Corp, public float $6.0B | 2026-12-22 |

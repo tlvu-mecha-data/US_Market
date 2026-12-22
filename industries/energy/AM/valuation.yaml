@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] 2025 operating profit 638 + 94 one-off write-downs = 732 x (1-0.21; little cash tax paid today because of
+# deferred taxes, but taxed at a normal rate here) = ~578 + ~70 amortisation of customer contracts - ~20 stock pay = ~630 before
+# interest. Capex 162 (2025) vs depreciation ~135.
+ticker: AM
+name: Antero Midstream Corporation
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Gathering, compression and fresh-water pipes in the Marcellus and Utica,
+  almost all for Antero Resources (AR, in our Too hard list) under long fixed-fee contracts [Reference]. A corporation (Form 1099,
+  no K-1) [Reference]. Dividend $0.90 a year (~4.3%). Q3 2026 debt 3,154, no cash.
+market:
+  price: 20.98
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 474
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3154
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 901, net_income: -123, dividends: 590, buybacks_net: 25, equity_end: 2300, d_and_a: 179, capex: 197, sbc: 0}
+- {year: 2021, revenue: 898, net_income: 331, dividends: 472, buybacks_net: 0, equity_end: 2200, d_and_a: 179, capex: 233, sbc: 0}
+- {year: 2022, revenue: 920, net_income: 326, dividends: 433, buybacks_net: 0, equity_end: 2100, d_and_a: 202, capex: 516, sbc: 0}
+- {year: 2023, revenue: 1042, net_income: 371, dividends: 435, buybacks_net: 0, equity_end: 2080, d_and_a: 207, capex: 184, sbc: 0}
+- {year: 2024, revenue: 1106, net_income: 400, dividends: 438, buybacks_net: 29, equity_end: 2080, d_and_a: 211, capex: 242, sbc: 0}
+- {year: 2025, revenue: 1188, net_income: 413, dividends: 440, buybacks_net: 135, equity_end: 2100, d_and_a: 205, capex: 162, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 630
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
