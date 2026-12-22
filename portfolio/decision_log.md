@@ -10837,3 +10837,5 @@ FIGS (medical scrubs). Owner earnings ~$60M (trailing operating profit $80.8M x 
 
 ## 2026-12-22 — SG — Too hard (Duet, mid/small consumer)
 SG (Sweetgreen, Inc.). Too hard: operating losses every year 2022-2025 ($-193M to $-139M); TTM profit comes from a one-off gain. Not valued. Source: Webull. Details: industries/restaurants_leisure/SG/.
+## 2026-12-22 — ALHC (Alignment Healthcare) — Too hard (Duet lane)
+- Price $6.94; Medicare Advantage plan near break-even after years of losses; can't forecast; reference 20%-a-year price $0.62.

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "ALHC"
+name: "Alignment Healthcare, Inc."
+industry: "healthcare_services"
+type: operating
+status: too_hard
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull snapshot (close 2026-12-22). TODO: need 10-Q/8-K reading on why the price fell ~70% in 2026 (star ratings or 2027 Medicare rates)."
+notes: "Deep dive 2026-12-22 (Duet lane). Too hard: Medicare Advantage insurer with losses every year 2021-2024, about break-even since; results hinge on government rates, star ratings and medical cost trends. Reference only: owner earnings ~$30m (operating income ~$44m over the last four quarters, little tax because of past losses). Cash is mostly held against claims owed, so only part counts as spare [Inference]."
+
+market:
+  price: 6.94
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 215.0
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 324
+  lease_liabilities: 0
+  cash: 743
+  short_term_investments: 0
+  operating_cash_needed: 650
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1168, net_income: -195, dividends: 0, buybacks_net: , equity_end: , d_and_a: 16, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1434, net_income: -150, dividends: 0, buybacks_net: , equity_end: , d_and_a: 17, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1824, net_income: -148, dividends: 0, buybacks_net: , equity_end: , d_and_a: 21, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2704, net_income: -128, dividends: 0, buybacks_net: , equity_end: , d_and_a: 26, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3949, net_income: -1, dividends: 0, buybacks_net: , equity_end: , d_and_a: 30, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 30
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

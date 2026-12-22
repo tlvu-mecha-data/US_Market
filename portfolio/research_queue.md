@@ -2038,8 +2038,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-131 | ~~LFST~~ | healthcare_services | neutral | Duet | done | Watch: buy $3.09 vs $15.16 | 2026-12-22 |
 | HCS-132 | ~~DOCS~~ | healthcare_services | neutral | Duet | done | Watch: buy $13.66 vs $30.24 | 2026-12-22 |
 | HCS-133 | ~~ASTH~~ | healthcare_services | neutral | Duet | done | Watch: buy $5.86 vs $29.29 | 2026-12-22 |
-| HCS-134 | ALHC | healthcare_services | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: Alignment Healthcare (~$1.45B) | 2026-12-22 |
-| HCS-135 | MLAB | life_science_tools | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Mesa Laboratories (~$0.86B) | 2026-12-22 |
+| HCS-134 | ~~ALHC~~ | healthcare_services | neutral | Duet | done | Too hard: thin Medicare Advantage margin | 2026-12-22 |
+| HCS-135 | MLAB | life_science_tools | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: Mesa Laboratories (~$0.86B) | 2026-12-22 |
 | HCS-136 | RIGL | pharma_biotech | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Rigel Pharmaceuticals (~$0.71B) | 2026-12-22 |
 | HCS-137 | TCMD | medical_devices | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Tactile Systems Technology (~$0.65B) | 2026-12-22 |
 | HCS-138 | NRC | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: National Research Corp (~$0.56B) | 2026-12-22 |
