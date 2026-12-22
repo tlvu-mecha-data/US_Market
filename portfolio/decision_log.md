@@ -3614,3 +3614,11 @@ Format:
 ## 2026-12-22 — EQH (Equitable Holdings) — Too hard (Duet)
 - Price $49.58 (Webull close 2026-12-19), TTM EPS $5.22, book -$6.72/share. GAAP profit and book swing with annuity hedges and rates.
 - Can't value with P/B-ROE or owner earnings. Write-up: industries/insurance/EQH/.
+## 2026-12-22 — PR (Permian Resources) — Watch at $10.70 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $10.70 (20%-a-year price; intrinsic $19.72 at mid-cycle oil). Price $19.99 (2026-12-19); ~6.5%/yr.
+- Why: low-cost Delaware Basin oil producer; FCF $1.3-1.6B (2024-25), debt $3.1B; commodity price taker (2020 loss), grown by
+  share-funded deals (shares 277M -> 840M).
+- Method: owner earnings = FCF after all capex at mid-cycle oil + after-tax interest ~$1.65B; EV $19.8B = 12x; growth 2%, exit
+  10x, MOS 40% (high risk). Webull FY2020-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).

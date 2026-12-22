@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] shale wells decline fast, so owner earnings = cash from operations - all capex (the energy study's rule):
+# 2024 1,338, 2025 1,628 at ~$65-75 WTI; mid-cycle ~1,450, + after-tax interest ~200 to put it on an EV basis = ~1,650. Net
+# income to common below; minority interest (old Earthstone/Centennial holders) folded into common shares by 2026.
+ticker: PR
+name: Permian Resources Corporation
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Delaware Basin oil and gas producer (Centennial + Colgate merger 2022,
+  Earthstone 2023, Barilla Draw 2024) [Reference]. Q3 2026 debt 3,063, cash 95; 838.6M shares out. Equity history not loaded
+  (share count tripled through deals, so ROE and the 20c test are not comparable year to year).
+market:
+  price: 19.99
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 840
+balance_sheet:
+  short_term_debt: 394
+  long_term_debt: 2653
+  lease_liabilities: 16
+  cash: 95
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 580, net_income: -683, dividends: 0, buybacks_net: 0, equity_end: null, d_and_a: 359, capex: 320, sbc: 0}
+- {year: 2021, revenue: 1030, net_income: 138, dividends: 0, buybacks_net: 0, equity_end: null, d_and_a: 289, capex: 321, sbc: 0}
+- {year: 2022, revenue: 2131, net_income: 515, dividends: 14, buybacks_net: 0, equity_end: null, d_and_a: 445, capex: 775, sbc: 0}
+- {year: 2023, revenue: 3121, net_income: 476, dividends: 142, buybacks_net: 0, equity_end: null, d_and_a: 1008, capex: 1559, sbc: 0}
+- {year: 2024, revenue: 5001, net_income: 985, dividends: 467, buybacks_net: 0, equity_end: null, d_and_a: 1777, capex: 2074, sbc: 0}
+- {year: 2025, revenue: 5065, net_income: 935, dividends: 448, buybacks_net: 0, equity_end: null, d_and_a: 2033, capex: 1980, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 1650
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.01
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
