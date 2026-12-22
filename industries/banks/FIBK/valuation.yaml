@@ -9,12 +9,14 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $3.20 (9.6x), book $33.74/share (0.91x; no preferred stock), dividend $1.88 (6.1%). ROE on start-of-year book 6.9-10.3% 2016-25 (~8.7%). Webull's 2019-21 book per share is not on the same
-  basis as later years (after the 2022 Great Western deal), so those years are left out.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $3.20 (9.6x), book $33.74/share (0.91x; no preferred stock), dividend $1.88 (6.1%). ROE on start-of-year book 6.9-10.3% 2016-25 (~8.7%). Webull''s 2019-21 book per share is not on the same
+  basis as later years (after the 2022 Great Western deal), so those years are left out. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $2.13 vs $1.87; sold branches for a $19.5m gain; bought back
+  6.5m shares for $234m (shares 101.1m to 92.6m); equity $3.16bn, no preferred; goodwill and intangibles $1.14bn (tangible book ~$21.7/share); unrealized bond losses $314m (from $178m). Book per share here
+  uses shares issued, slightly conservative. Buy price unchanged.'
 market:
   price: 30.81
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 92.6
 history:

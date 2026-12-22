@@ -11755,3 +11755,6 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 
 - Buy $47.88 held; Q3 2026 book $25.87 and operating ROE 18.8% match our inputs.
 
+
+## 2026-12-22 — FIBK, HTH, BKU — filing checks: buy prices unchanged (Duet)
+- First Interstate: EPS +14%, sold branches, big buybacks. Hilltop: nine-month EPS down 12% on weaker mortgage gains. BankUnited: EPS +6%, $209m buybacks; bond losses widened. Prices: Webull close 2026-12-22.
