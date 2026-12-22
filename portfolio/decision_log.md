@@ -3108,3 +3108,9 @@ Format:
 - Method: EV/owner earnings ~$750M unlevered; EV $15.8B = 21x; growth 10%, 40% paid out, exit 18x, MOS 30%. Webull only.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — ICLR (ICON) — Too hard (Duet)
+
+- Decision: Too hard (accounting). Reference 20%-a-year price $50.63 (intrinsic ~$116) vs $214.85 (2026-12-21).
+- Why: audit committee found improper revenue adjustments 2023-2024 and material weaknesses; FY2025 10-K filed late (May 2026);
+  ROE ~6%, profit lower than 2020 despite $1.8B retained; 2026 adjusted EPS guided down to $10-11.
+- Review on: two clean audited years (FY2026 and FY2027 10-Ks).

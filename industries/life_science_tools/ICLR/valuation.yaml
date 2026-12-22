@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ICLR"
+name: "ICON plc"
+industry: "life_science_tools"
+type: operating
+status: too_hard
+too_hard_reason: "Audit committee found improper revenue adjustments Q3 2023-Q4 2024 (revenue overstated $65m in 2023, $93m in 2024), errors into 2025, material weaknesses in controls; FY2025 10-K filed ~3 months late (May 2026). Books we can't rely on yet"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2019-2025 (FY2025 as restated, filed 2026-05-27) and quarters to Q3 2026; investigation findings and 2026 guidance from Nasdaq.com coverage [Reference]; Webull price"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Reference valuation only. Owner earnings: operating income before one-offs and acquisition amortization (PRA Health 2021), after ~17% tax, + depreciation - capex."
+
+market:
+  price: 214.85
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 77.4
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025); TODO Q3 2026 balance sheet"
+  short_term_debt: 530
+  long_term_debt: 2873
+  lease_liabilities: 0
+  cash: 647
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 2797, net_income: 332, dividends: 0, buybacks_net: 162, equity_end: 1850, d_and_a: 66, capex: 51, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2021, revenue: 5481, net_income: 153, dividends: 0, buybacks_net: -119, equity_end: 8067, d_and_a: 315, capex: 94, sbc: , interest_expense: 106, other_adjustments: 0}
+  - {year: 2022, revenue: 7741, net_income: 505, dividends: 0, buybacks_net: 64, equity_end: 8498, d_and_a: 570, capex: 142, sbc: , interest_expense: 211, other_adjustments: 0}
+  - {year: 2023, revenue: 8055, net_income: 554, dividends: 0, buybacks_net: -51, equity_end: 9211, d_and_a: 586, capex: 141, sbc: , interest_expense: 318, other_adjustments: 0}
+  - {year: 2024, revenue: 8189, net_income: 739, dividends: 0, buybacks_net: 464, equity_end: 9441, d_and_a: 489, capex: 168, sbc: , interest_expense: 197, other_adjustments: 0}
+  - {year: 2025, revenue: 8251, net_income: 229, dividends: 0, buybacks_net: 740, equity_end: 9193, d_and_a: 383, capex: 174, sbc: , interest_expense: 193, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 820   # UNLEVERED. TTM op. income $426m + one-offs $387m + amortization ~$300m = ~$1.11B x (1-17%) = $0.92B
+                                   # + depreciation ~$0.07B - capex ~$0.17B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.04
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
