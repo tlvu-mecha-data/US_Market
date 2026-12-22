@@ -1930,8 +1930,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-160 | ~~NUS~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (business shrinking) | 2026-12-22 |
 | CDS-161 | ~~BRCC~~ | beverages | neutral | Duet | done | done 2026-12-22, Too hard (losses) | 2026-12-22 |
 | CDS-162 | ~~LMNR~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (business) | 2026-12-22 |
-| CDS-163 | BYND | food_household | neutral | Duet | in progress | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
-| CDS-164 | MED | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-163 | ~~BYND~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (losses) | 2026-12-22 |
+| CDS-164 | MED | food_household | neutral | Duet | in progress | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
 | CDS-165 | ZVIA | beverages | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
 | CDS-166 | LFVN | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
 | CDS-167 | SOWG | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |

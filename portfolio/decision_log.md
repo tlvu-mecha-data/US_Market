@@ -9603,3 +9603,6 @@ Seabridge Gold (KSM and other large undeveloped gold-copper projects in British 
 
 ## 2026-12-22 — NG — Too hard (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
 NovaGold Resources (stake in the Donlin gold project in Alaska, not yet built). Too hard: no revenue and losses (EPS -$0.25 last fiscal year, Webull snapshot); value depends on a very large mine being financed and built. Price $5.29 (Dec 21 close), ~$2.1B.
+
+## 2026-12-22 — BYND — Too hard (Duet, loss-making staples pass)
+BYND (Beyond Meat, Inc.). Too hard: Sales falling since 2021; operating losses before a $448M 2025 debt-exchange gain; negative equity. Not valued. Source: Webull. Details: industries/food_household/BYND/.

@@ -718,3 +718,4 @@ by the screening code; move one here when a person has looked at it.
 | SKE | materials | 2026-12-22 | no revenue | Skeena Resources: gold mine developer; no production yet (Webull snapshot, Duet) | after the mine runs through a gold cycle |
 | SA | materials | 2026-12-22 | no revenue | Seabridge Gold: undeveloped gold-copper deposits, no production (Webull snapshot, Duet) | not expected |
 | NG | materials | 2026-12-22 | no revenue | NovaGold: undeveloped Donlin gold project, no revenue (Webull snapshot, Duet) | not expected |
+| BYND | food_household | 2026-12-22 | losses | Sales falling since 2021; operating losses before a $448M 2025 debt-exchange gain; negative equity (Duet). Details: `industries/food_household/BYND/` | revisit after a profitable year |
