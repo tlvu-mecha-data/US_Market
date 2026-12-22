@@ -962,6 +962,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RCKY](../industries/apparel_luxury/RCKY/research.md) | apparel_luxury | neutral | $45.51 | 2026-12-21 | $39.99 | **$15.47** | 194.2% above | 2.8% | 8.2% | 1.6% | EV/OE 14.0x | 2026-12-22 |
 |  | [APA](../industries/energy/APA/research.md) | energy | neutral | $40.82 | 2026-12-21 | $36.26 | **$13.87** | 194.2% above | 3.6% | — | — | EV/OE 13.1x | 2026-12-22 |
 |  | [CQP](../industries/energy/CQP/research.md) | energy | neutral | $61.13 | 2026-12-19 | $48.73 | **$20.77** | 194.4% above | 4.6% | 293.6% | — | EV/OE 14.8x | 2026-12-22 |
+|  | [PKX](../industries/materials/PKX/research.md) | materials | headwind | $51.66 | 2026-12-21 | $29.19 | **$17.51** | 195.0% above | 8.4% | — | -6.7% | P/B 0.40x | 2026-12-22 |
 |  | [XOM](../industries/energy/XOM/research.md) | energy | neutral | $155.90 | 2026-12-21 | $97.40 | **$52.79** | 195.3% above | -4.2% | — | — | EV/OE 22.9x | 2026-12-21 |
 |  | [AHR](../industries/real_estate/AHR/research.md) | real_estate | neutral | $64.55 | 2026-12-22 | $31.15 | **$21.80** | 196.1% above | 0.8% | — | — | EV/OE 47.9x | 2026-12-22 |
 |  | [RVTY](../industries/life_science_tools/RVTY/research.md) | life_science_tools | neutral | $158.39 | 2026-12-21 | $84.22 | **$53.34** | 196.9% above | -0.8% | 9.9% | -22.1% | EV/OE 32.9x | 2026-12-22 |

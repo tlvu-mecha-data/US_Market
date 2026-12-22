@@ -1,0 +1,44 @@
+# Input for tools/valuation.py. Units: USD millions unless noted (history in KRW billions). Price: USD per share. Shares: millions.
+# 1 PKX ADR = 1/4 common share (Webull 302.5M ADR-equivalents ≈ 75.6M shares x 4). Valued on book and return on equity
+# (P/B-ROE), because profit has been far below book value for years; Webull BVPS $129.96 per ADR.
+ticker: "PKX"
+name: "POSCO Holdings Inc. (ADR)"
+industry: "materials"
+type: financial            # P/B-ROE used for a steel holding company earning well below its cost of capital
+status: watch
+too_hard_reason: ""
+risk: high                 # Korea's largest steelmaker (POSCO) + POSCO International (trading, gas) + battery materials and lithium
+                           # (POSCO Future M, Argentina brine, Australia hydroxide) losing money; Chinese steel exports; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (KRW) and Webull snapshot (BVPS, P/B 0.39) and close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used. 2026 quarterly results not read (TODO)."
+notes: "Net income to POSCO Holdings KRW 1.83T (2019), 1.60T (2020), 6.62T (2021), 3.14T (2022), 1.70T (2023), 1.09T (2024), 0.66T (2025): ROE fell from ~13% to ~1-2% on ~KRW 55-60T of equity. Dividend KRW 10,000 per share (~KRW 0.76T) above 2025 profit. P/B 0.39, Webull TTM EPS $2.70 per ADR."
+
+market:
+  price: 51.66
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 302
+
+history:   # KRW billions, profit to POSCO Holdings shareholders
+  - {year: 2019, revenue: 64367, net_income: 1835, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2020, revenue: 57793, net_income: 1602, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2021, revenue: 76332, net_income: 6617, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2022, revenue: 84750, net_income: 3144, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2023, revenue: 77127, net_income: 1698, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2024, revenue: 72688, net_income: 1095, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2025, revenue: 69095, net_income: 658, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+
+financial:
+  bvps: 129.96              # [Fact] Webull snapshot BVPS (USD per ADR)
+  sustainable_roe: 0.04     # [Inference] 2019-25 average ~4.5% incl. the 2021 boom; ~1-3% in 2023-25
+  retention: 0.3            # [Inference] dividend ~KRW 10,000/share (~$1.75/ADR) is most of normal profit
+  eps_normalized: 4.5       # [Inference] ~3.5% on book; TTM $2.70
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.11
+  exit_pb: 0.4              # [Inference] trades ~0.39x book
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.40
