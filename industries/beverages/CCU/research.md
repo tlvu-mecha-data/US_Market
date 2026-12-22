@@ -25,7 +25,7 @@ Updated: 2026-12-22 · Analyst: Duet (staples group) · Outcome: **Watch**, buy 
 ## 3. Valuation (USD at 910 CLP)
 - Owner earnings ~$180M a year [Inference]; EV ~$2.9B; EV / owner earnings 15.9x.
 - Intrinsic value $7.36 per ADS; after 40% margin of safety $4.42; 20%-a-year price $0.59. **Buy price $0.59.**
-- At $9.55 the expected return is about -0.6% a year.
+- At $9.55 the expected return is about -0.6% a year. [Note, rechecked 2026-12-22] Units are per ADS throughout (184.75M ADS, price per ADS). Both the -0.6% and the $0.59 come from `tools/valuation.py`, which measures the return on the whole business value (EV), not on the shares alone: the 20%-a-year price is the EV that returns 20% a year, minus ~$1.1B of debt and other claims, divided by ADS. Because claims are about 40% of EV, a small change in EV moves the share price a lot.
 
 ## 4. Risks
 - Argentina currency and inflation; Chilean beer volumes and costs; debt taken on in 2022.

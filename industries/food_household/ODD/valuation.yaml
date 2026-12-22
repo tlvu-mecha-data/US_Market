@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ODD"
+name: "ODDITY Tech Ltd."
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: operating profit fell from $119M (2025) to about -$15M over the last four quarters as sales dropped through 2026; sales depend on paid online advertising; we can't tell what it will earn in 5-10 years"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, news, price. 20-F/10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, staples group). Israel-based online beauty and wellness company selling its own brands direct to consumers (Il Makiage, SpoiledChild, METHODIQ) [Reference]. Revenue $223M (2021) to $810M (2025); operating profit $20M, $28M, $74M, $116M, $119M (2025) [Fact, Webull]. 2026 quarters: revenue $198M, $181M, $145M; operating profit -$25.5M, -$1.3M, $10.1M [Fact, Webull]. Debt $538M, cash and short-term investments $198M, long-term investments $362M, equity $258M (Sep 2026); diluted shares fell from 61M to 48M during 2026 [Fact, Webull; Inference: debt-funded buyback]. JP Morgan cut its target to $15 on 11 Dec 2026 [Reference: Benzinga via Webull]."
+
+market:
+  price: 12.12             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 48.2   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 538.0
+  lease_liabilities: 0
+  cash: 168.3
+  short_term_investments: 30.1
+  operating_cash_needed: 30    # [Inference]
+  minority_interest: 0
+  non_operating_assets: 362.2  # long-term investments [Fact, Webull; Inference: marketable securities]
+
+history:
+  - {year: 2022, revenue: 324.5, net_income: 21.7, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 508.7, net_income: 58.5, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 17.4}
+  - {year: 2024, revenue: 647.0, net_income: 101.5, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 17.4}
+  - {year: 2025, revenue: 809.8, net_income: 110.7, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 40    # UNLEVERED [Inference], reference only. Assumes a ~7% operating margin on ~$650M of sales,
+                                   # between 2023-25 (~15-18%) and 2026 (~-2%), x 0.85 after tax.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
