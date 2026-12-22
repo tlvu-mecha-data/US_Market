@@ -4165,3 +4165,10 @@ Format:
 
 ## 2026-12-22 — POST (Post Holdings) — Too hard, leverage (Duet)
 - Price $74.21 (close 2026-12-21). Net debt ~$7.3B (~5.3x EBITDA); tool's 20%-a-year price is below zero; ~6%/yr expected. Equity cash yield ~17% only if the debt holds.
+## 2026-12-22 — PAA (Plains All American) — Watch at $5.01 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $5.01 (20%-a-year price; intrinsic $21.20). Price $24.01 (2026-12-19); ~4.7%/yr expected.
+- Why: Permian crude pipelines, 6.8% distribution; but debt $9.9B, $0.8B preferred and $3.2B partner interests ahead of common,
+  2020 loss and cut, NGL sale and Epic purchase make the new profit base unclear.
+- Method: EV/owner earnings ~$2.1B before interest; EV $30.3B = 14.4x; growth 3%, exit 11x, MOS 35%. Webull FY2020-25.
+- Review on: FY2026 results (Feb 2027).
