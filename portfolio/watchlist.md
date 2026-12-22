@@ -1428,6 +1428,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ENB](../industries/energy/ENB/research.md) | energy | neutral | $48.26 | 2026-12-21 | $23.54 | **$0.00** | target ≤ 0 | -0.2% | — | — | EV/OE 24.0x | 2026-12-22 |
 |  | [SUZ](../industries/materials/SUZ/research.md) | materials | neutral | $8.44 | 2026-12-21 | $8.75 | **$0.00** | target ≤ 0 | 5.9% | 68.5% | — | EV/OE 12.0x | 2026-12-22 |
 |  | [ALGT](../industries/transportation/ALGT/research.md) | transportation | neutral | $86.60 | 2026-12-21 | $51.07 | **$0.00** | target ≤ 0 | -5.2% | — | — | EV/OE 16.9x | 2026-12-22 |
+|  | [ENLT](../industries/utilities/ENLT/research.md) | utilities | tailwind | $81.05 | 2026-12-21 | $14.97 | **$0.00** | target ≤ 0 | -8.1% | — | 15.1% | EV/OE 57.2x | 2026-12-22 |
 
 ### Held or tracked without a buy price
 

@@ -9463,3 +9463,6 @@ CLW (Clearwater Paper Corporation). Too hard: Paperboard losses before interest 
 - Price $12.29 (Webull 2026-12-22). Nursing-home REIT, ~11x owner earnings but heavy debt and related-party tenants. Expected ~9%/yr.
 - Main risk: Medicaid cuts hurting tenants, plus currency swings on the shekel bonds.
 - Write-up: industries/real_estate/STRW/.
+
+## 2026-12-22 — ENLT — Watch, no buy price for now (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+ENLT (Enlight Renewable Energy, solar, wind and storage in Israel, Europe and the US). Watch with no buy price for now: intrinsic $14.97 vs $81.05 (Dec 21 close); the 20%-a-year price is negative, expected ~-8.1%/yr. EV ~$17.5B on ~$300M unlevered owner earnings from running plants (~58x) with 15% growth assumed; capex ~$1.8B a year vs ~$0.28B cash from operations; debt ~$6.6B. Lean pass on Webull only. High risk, MOS 40%.

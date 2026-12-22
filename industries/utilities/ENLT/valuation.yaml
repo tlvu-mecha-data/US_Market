@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Fast-growing renewable power developer and owner: spends far more than it earns on new plants, so owner earnings are
+# estimated from the plants already running plus growth.
+ticker: "ENLT"
+name: "Enlight Renewable Energy Ltd."
+industry: "utilities"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # debt ~$6.6B and rising; capex ~$1.8B a year funded by debt and new shares; Israel, US and Europe projects; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. Foreign filer (20-F, also listed in Tel Aviv); no filing read."
+notes: "Lean deep dive 2026-12-22 (Duet sixth pass, foreign US-listed $2-15B). Solar, wind and storage in Israel, Europe and the US (Clenera). Revenue $102M (2021) -> $582M (2025); net income to owners $11M -> $132M (2025 incl. ~$96M one-off gains); TTM EPS $0.66. Capex $453M -> $1,813M a year; debt raised $1.46B and new shares $0.29B in 2025. Debt $6.63B, cash $0.74B (Sep 2026). Shares 98M (2021) -> 140M."
+
+market:
+  price: 81.05
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 140
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 723
+  long_term_debt: 5635
+  lease_liabilities: 273
+  cash: 736
+  short_term_investments: 5
+  operating_cash_needed: 50
+  minority_interest: 277
+  non_operating_assets: 411  # long-term investments
+
+history:
+  - {year: 2021, revenue: 102, net_income: 11, dividends: 0, buybacks_net: -175, equity_end: , d_and_a: 21, capex: 453, sbc: , interest_expense: 5, other_adjustments: 7}
+  - {year: 2022, revenue: 192, net_income: 25, dividends: 0, buybacks_net: -207, equity_end: , d_and_a: 42, capex: 639, sbc: , interest_expense: 36, other_adjustments: 0}
+  - {year: 2023, revenue: 261, net_income: 71, dividends: 0, buybacks_net: -266, equity_end: , d_and_a: 66, capex: 731, sbc: , interest_expense: 29, other_adjustments: -10}
+  - {year: 2024, revenue: 399, net_income: 44, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 109, capex: 899, sbc: , interest_expense: 90, other_adjustments: -1}
+  - {year: 2025, revenue: 582, net_income: 132, dividends: 0, buybacks_net: -291, equity_end: , d_and_a: 150, capex: 1813, sbc: , interest_expense: 110, other_adjustments: -96}
+
+assumptions:
+  normalized_owner_earnings: 300   # UNLEVERED. [Inference] running plants: 2025 net income to owners ~$90M without one-off gains +
+                                   # after-tax interest ~$90M + minority share ~$30M, lifted ~$90M by plants finished in 2025-26;
+                                   # maintenance capex for solar and wind is small next to D&A, offset by stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.15                 # [Inference] large pipeline under construction; growth funded by debt and new shares
+  growth_6_10: 0.07
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.2
+  holding_years: 5
+  exit_ev_oe: 18                   # [Inference] contracted renewable owners ~14-20x
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override: 0          # the 20%-a-year price is negative (net debt ~$6.5B vs ~$0.3B owner earnings); no buy price for now
