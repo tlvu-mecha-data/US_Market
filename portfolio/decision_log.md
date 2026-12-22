@@ -8362,3 +8362,9 @@ Brookfield Renewable Partners (LP units; BEPC is the corporate twin). Too hard l
 - Price $2.86 (Webull 2026-12-22). Owner earnings ~$48M; EV ~$0.48B (~10x); buy price set by the 20%-a-year test. Expected ~11%/yr.
 - Main risk: AI tools shrinking demand for outsourced coding, plus $85M of debt due within a year.
 - Write-up: industries/it_services/CINT/.
+
+## 2026-12-22 — FRO — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Frontline (Fredriksen-controlled crude and product tankers). Too hard: earns mostly spot charter rates set by oil trade, sanctions and fleet supply, so profit swings: net income $140M (2019), $413M (2020), -$15M (2021), $476M (2022), $656M (2023), $496M (2024), $379M (2025) (Webull); Webull trailing EPS ~$9.38 in Dec 2026 vs $1.70 for 2025 after a rate spike. Pays out nearly all profit, so the price follows the current rate. Price $48.39 (Dec 21 close), ~$11.1B.
+
+## 2026-12-22 — EQX — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: gold price taker and a serial share issuer: net income $555M (2021, investment gains), -$106M (2022), $29M (2023), $339M (2024), -$19M continuing ops in 2025 (+$240M from sold assets) (Webull); diluted shares 334m (2021) to ~1.2B (Dec 2026). Price $9.39 (Dec 21 close), ~$10.9B.
