@@ -1376,3 +1376,22 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-27 | ~~OWL~~ | asset_managers_brokers | neutral | Duet | done | Large alternative manager not in the S&P 500. | 2026-12-22 |
 | 83-28 | ~~WPC~~ | real_estate | neutral | Duet | done | Large net-lease REIT not in the S&P 500. | 2026-12-22 |
 | 83-29 | ~~CG~~ | asset_managers_brokers | neutral | Duet | done | Large alternative manager not in the S&P 500. | 2026-12-22 |
+
+## Duet lane (third group): more large US-listed financials and REITs, about $15B and up (added 2026-12-22)
+
+Murphy said "Continue" (2026-12-22); next group after rows 83-*. US-listed names (mostly foreign banks, insurers and lenders) worth about $15B or more that no queue row or industry folder covered yet. Biggest first (market value, Webull 2026-12-22). BN and TPG skipped (already too hard).
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| 84-1 | NWG | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: NatWest Group (UK), $59B | 2026-12-22 |
+| 84-2 | RKT | consumer_finance | neutral | Duet | open | Large US-listed, no deep dive yet: Rocket Companies (mortgages, owns Mr. Cooper), $44B | 2026-12-22 |
+| 84-3 | KB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: KB Financial (Korea), $37B | 2026-12-22 |
+| 84-4 | IX | conglomerates | neutral | Duet | open | Large US-listed, no deep dive yet: ORIX (Japan, leasing and financial group), $35B | 2026-12-22 |
+| 84-5 | PUK | insurance | neutral | Duet | open | Large US-listed, no deep dive yet: Prudential plc (Asia and Africa life insurance), $30B | 2026-12-22 |
+| 84-6 | SHG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Shinhan Financial (Korea), $29B | 2026-12-22 |
+| 84-7 | BAP | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Credicorp (Peru), $27B | 2026-12-22 |
+| 84-8 | NMR | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Nomura Holdings (Japan), $25B | 2026-12-22 |
+| 84-9 | CIB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Grupo Cibest / Bancolombia (Colombia), $19B | 2026-12-22 |
+| 84-10 | BCH | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Banco de Chile, $19B | 2026-12-22 |
+| 84-11 | BSBR | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Banco Santander Brasil, $18B | 2026-12-22 |
+| 84-12 | WF | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Woori Financial (Korea), $16B | 2026-12-22 |
