@@ -4818,3 +4818,10 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 - Price $18.73 (Webull 2026-12-22, at 52-week high). Owner earnings ~$115M unlevered at a normal ~27% margin [Inference]; EV ~$3.6B = ~31x. Growth 14%/7%, exit 18x, MOS 35% (medium-high risk): intrinsic $15, ~6%/yr expected.
 - Main risk: controlling holders/take-private history and an unexplained Q3 2026 cost jump (op profit $4M).
 - Write-up: `industries/internet_platforms/GRND/`.
+## 2026-12-22 — WTS (Watts Water) — Watch at $184.56 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $184.56 (intrinsic $263.66 less 30%). Price $349.15 (2026-12-19); ~4.8%/yr expected.
+- Why: code-driven plumbing and water products, margin 12% -> 21%, EPS ~4x since 2020, net cash, 20c passes (31c); but ~25x owner
+  earnings, building-cycle exposure.
+- Method: EV/owner earnings ~$460M; EV $11.4B = 24.8x; growth 7%/5%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
