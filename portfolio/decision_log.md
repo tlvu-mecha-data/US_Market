@@ -7529,3 +7529,6 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $2.10 (20%/yr price; intrinsic $32.12, 35% MOS $20.88). Price $32.61 (Dec 21 close), ~5%/yr expected.
 - Why: steady funeral business, but debt ~$530M (~4x EBITDA) takes most of the value; 2026 guidance cut twice on weak cemetery sales.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — CXT — Watch $21.14 vs $52.61; ~16.4x owner earnings; ~5.5%/yr; 20c negative (fails)
+- Biggest risk: shrinking cash use; debt-funded purchases not lifting EPS
+- Write-up: see the company folder (Duet mid/small cap lane).
