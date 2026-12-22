@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Metallurgical coal producer: value on owner earnings normalized over the coal cycle, never on peak years.
+ticker: "AMR"
+name: "Alpha Metallurgical Resources, Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # met coal price swings with steel demand in Asia; underground mining risk; mine closing liabilities; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Central Appalachian met coal (for steelmaking), mostly exported. Paid off nearly all debt in 2021-22 and cut shares from ~18.9M to ~12.7M with ~$1.2B of buybacks (2022-25). 2020 loss -$447M; profit 2021-24 (peak $1.45B in 2022); 2025 loss -$62M with weak met coal prices. Debt $11M, cash $334M (Sep 2026). Other long-term liabilities ~$0.47B (mine closing, black lung): TODO."
+
+market:
+  price: 142.33
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 12.7
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3
+  long_term_debt: 287       # $7M debt + ~$280M counted for mine closing and black lung liabilities (~60% of the $0.47B other long-term liabilities) [Inference; TODO: exact from 10-K]
+  lease_liabilities: 0     # TODO: leases from the 10-K
+  cash: 334
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1416, net_income: -447, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 149, capex: , sbc: , interest_expense: 71, other_adjustments: 280}
+  - {year: 2021, revenue: 2259, net_income: 289, dividends: 0, buybacks_net: 1, equity_end: , d_and_a: 123, capex: 83, sbc: , interest_expense: 73, other_adjustments: 19}
+  - {year: 2022, revenue: 4102, net_income: 1449, dividends: 13, buybacks_net: 516, equity_end: , d_and_a: 127, capex: 164, sbc: , interest_expense: 33, other_adjustments: 9}
+  - {year: 2023, revenue: 3471, net_income: 722, dividends: 113, buybacks_net: 536, equity_end: , d_and_a: 145, capex: 245, sbc: , interest_expense: 13, other_adjustments: 3}
+  - {year: 2024, revenue: 2957, net_income: 188, dividends: 3, buybacks_net: 122, equity_end: , d_and_a: 174, capex: 199, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2025, revenue: 2129, net_income: -62, dividends: 0, buybacks_net: 45, equity_end: , d_and_a: 180, capex: 127, sbc: , interest_expense: 12, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 280   # UNLEVERED. [Inference] cash from operations 2021-25 averaged ~$647M (2022 boom $1.48B, 2025 trough
+                                   # $145M); excluding 2022 ~$438M; less maintenance capex ~$160M; no debt.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 6
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

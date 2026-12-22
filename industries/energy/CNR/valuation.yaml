@@ -21,7 +21,7 @@ market:
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 52
-  long_term_debt: 403
+  long_term_debt: 1053      # $403M debt + ~$650M counted for mine closing and pension liabilities (~60% of the $1.09B other long-term liabilities) [Inference; TODO: exact from 10-K]; added 2026-12-22 for consistency with BTU and AMR
   lease_liabilities: 0     # TODO: need lease liabilities from the 10-K
   cash: 428
   short_term_investments: 0

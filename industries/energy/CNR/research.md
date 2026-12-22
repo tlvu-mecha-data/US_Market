@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $77.06 |
-| Buy price (USD/share) | **$46.24** (price $77.17, Webull close 2026-12-21) |
+| Intrinsic value (USD/share) | $63.93 |
+| Buy price (USD/share) | **$34.19** (price $77.17, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% (coal cycle, mine fire, closing-cost liabilities) |
 | ROE on start-of-year equity | CONSOL before the merger: ~2% (2021), ~35-45% (2022-23), ~15% (2024); 2025 loss [Inference from Webull] |
 | $ earned per $1 retained | Not meaningful across the merger; CONSOL mostly paid out cash and bought back stock (shares ~35M to ~30M before the deal) [Fact: Webull] |
@@ -26,7 +26,7 @@
   - Coal is a headwind industry: power plants keep closing; steel demand drives met coal prices. [Inference]
   - 2025 loss after the Leer South mine fire and weak prices. [Fact: Webull; Reference]
   - ~$1.1B of other long-term liabilities (mine closing, pensions) behave like debt. [Fact: Webull; Inference]
-- **Valuation:** ~$3.8B EV on ~$480M normalized unlevered owner earnings (~8x). Intrinsic $77.06; buy price **$46.24**; expected **~6.3%/yr** at $77.17. **Watch.**
+- **Valuation:** ~$4.4B EV (counting ~$0.65B of mine closing and pension liabilities as debt) on ~$480M normalized unlevered owner earnings (~9x). Intrinsic $63.93; buy price **$34.19**; expected **~2.4%/yr** at $77.17. **Watch.** (Revised the same day from $46.24 when those liabilities were added.)
 
 ## 1. Numbers (US$ millions)
 
@@ -55,4 +55,4 @@ Coal prices, mine accidents, power plant closures, steel demand in Asia, rules o
 
 ## 5. Valuation
 
-See `valuation.yaml` and `valuation.md`. ~$3.8B EV on ~$480M normalized unlevered owner earnings (~8x). Intrinsic $77.06; buy price **$46.24**; expected **~6.3%/yr** at $77.17. **Watch.**
+See `valuation.yaml` and `valuation.md`. ~$4.4B EV (counting ~$0.65B of mine closing and pension liabilities as debt) on ~$480M normalized unlevered owner earnings (~9x). Intrinsic $63.93; buy price **$34.19**; expected **~2.4%/yr** at $77.17. **Watch.** (Revised the same day from $46.24 when those liabilities were added.)

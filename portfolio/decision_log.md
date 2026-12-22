@@ -9328,3 +9328,11 @@ Talos Energy (offshore Gulf of Mexico oil and gas, Zama discovery stake in Mexic
 
 ## 2026-12-22 — CLB — Watch, buy price $2.88 (Duet)
 - Price $8.25 (Dec 19 close), ~2.2%/yr. Details: `industries/energy/CLB/`.
+## 2026-12-22 — CNR — Watch, buy price revised to $34.19 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Correction the same day: counted ~$0.65B (about 60% of the $1.09B other long-term liabilities: mine closing and pensions) as debt, to match how Peabody and Alpha Metallurgical were valued. Buy price $46.24 -> $34.19; intrinsic $77.06 -> $63.93; expected ~2.4%/yr at $77.17. TODO: exact figures from the 10-K.
+
+## 2026-12-22 — BTU — Watch, buy price $10.66 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+BTU (Peabody Energy, largest US coal miner). Buy $10.66 vs $16.36 (Dec 21 close), expected ~10.2%/yr. EV ~$2.4B counting ~$0.6B of mine closing and retiree liabilities as debt, on ~$350M normalized unlevered owner earnings (~7x); exit 6x, discount 11%. 2025 loss -$53M; little financial debt. Lean pass on Webull only. High risk, MOS 40%.
+
+## 2026-12-22 — AMR — Watch, buy price $111.24 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+AMR (Alpha Metallurgical Resources, Appalachian met coal). Buy $111.24 vs $142.33 (Dec 21 close), expected ~12.6%/yr. EV ~$1.75B counting ~$0.28B of closing liabilities as debt, on ~$280M normalized unlevered owner earnings (~6x); exit 6x, discount 11%. No debt; ~$1.2B buybacks 2022-25 cut shares from ~18.9M to ~12.7M; 2025 loss -$62M with weak met coal prices. Lean pass on Webull only. High risk, MOS 40%.

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Coal producer: value on owner earnings normalized over the coal cycle, never on peak years.
+ticker: "BTU"
+name: "Peabody Energy Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # coal prices; thermal coal decline; reclamation liabilities; Anglo American met coal deal called off in 2025; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). US thermal coal (Powder River Basin, Illinois Basin), Australian thermal and met coal, Centurion met mine (Queensland) ramping up. 2020 loss -$1.87B (write-downs); profit 2021-24; 2025 loss -$53M. Debt only $297M vs cash $434M (Sep 2026), but other long-term liabilities ~$0.99B (mine closing, retiree costs) not counted as debt here: TODO. Shares 98M (2020) -> 157M (2022, debt swaps) -> 122M after buybacks."
+
+market:
+  price: 16.36
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 122
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 49
+  long_term_debt: 848       # $248M debt + ~$600M counted for mine closing and retiree liabilities (~60% of the $0.99B other long-term liabilities) [Inference; TODO: exact from 10-K]
+  lease_liabilities: 0     # TODO: leases from the 10-K
+  cash: 434
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 45
+  non_operating_assets: 122  # equity-method stakes and long-term investments
+
+history:
+  - {year: 2020, revenue: 2881, net_income: -1870, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 346, capex: , sbc: , interest_expense: 130, other_adjustments: 1533}
+  - {year: 2021, revenue: 3318, net_income: 360, dividends: 0, buybacks_net: -268, equity_end: , d_and_a: 309, capex: 183, sbc: , interest_expense: 177, other_adjustments: -56}
+  - {year: 2022, revenue: 4982, net_income: 1297, dividends: 0, buybacks_net: -219, equity_end: , d_and_a: 318, capex: 222, sbc: , interest_expense: 122, other_adjustments: 43}
+  - {year: 2023, revenue: 4947, net_income: 760, dividends: 31, buybacks_net: 361, equity_end: , d_and_a: 321, capex: 348, sbc: , interest_expense: -17, other_adjustments: -1}
+  - {year: 2024, revenue: 4237, net_income: 371, dividends: 38, buybacks_net: 187, equity_end: , d_and_a: 343, capex: 401, sbc: , interest_expense: -24, other_adjustments: -105}
+  - {year: 2025, revenue: 3862, net_income: -53, dividends: 37, buybacks_net: 1, equity_end: , d_and_a: 385, capex: 411, sbc: , interest_expense: -12, other_adjustments: 61}
+
+assumptions:
+  normalized_owner_earnings: 350   # UNLEVERED. [Inference] cash from operations over 2021-25 averaged ~$714M (2022 boom $1.17B, 2025
+                                   # trough $334M); excluding 2022, ~$600M; less maintenance capex ~$300M (capex 2024-25 lifted by the
+                                   # Centurion build); little interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.0
+  growth_6_10: -0.02
+  terminal_growth: -0.02
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 6
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
