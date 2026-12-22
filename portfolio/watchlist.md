@@ -839,6 +839,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RCL](../industries/restaurants_leisure/RCL/research.md) | restaurants_leisure | neutral | $318.11 | 2026-12-21 | $243.20 | **$111.13** | 186.2% above | 2.6% | — | — | EV/OE 21.9x | 2026-12-21 |
 |  | [WCN](../industries/business_services/WCN/research.md) | business_services | neutral | $169.62 | 2026-12-18 | $94.38 | **$59.23** | 186.4% above | 1.7% | 10.7% | 91.5% | EV/OE 32.4x | 2026-12-21 |
 |  | [CCL](../industries/restaurants_leisure/CCL/research.md) | restaurants_leisure | neutral | $31.09 | 2026-12-21 | $27.44 | **$10.85** | 186.7% above | 5.5% | 24.2% | — | EV/OE 15.5x | 2026-12-22 |
+|  | [QGEN](../industries/life_science_tools/QGEN/research.md) | life_science_tools | neutral | $48.59 | 2026-12-21 | $34.63 | **$16.94** | 186.8% above | -1.3% | — | 4.5% | EV/OE 23.9x | 2026-12-22 |
 |  | [ARCO](../industries/restaurants_leisure/ARCO/research.md) | restaurants_leisure | neutral | $6.39 | 2026-12-17 | $8.39 | **$2.23** | 186.9% above | 7.1% | 42.7% | — | EV/OE 12.2x | 2026-12-18 |
 |  | [TXN](../industries/semiconductors/TXN/research.md) | semiconductors | tailwind | $288.60 | 2026-12-18 | $143.55 | **$100.49** | 187.2% above | -2.4% | 43.9% | 11.3% | EV/OE 38.0x | 2026-12-18 |
 |  | [ETN](../industries/electrical_equipment/ETN/research.md) | electrical_equipment | tailwind | $331.68 | 2026-12-17 | $179.98 | **$115.49** | 187.2% above | 0.8% | 18.1% | 118.6% | EV/OE 30.6x | 2026-12-18 |

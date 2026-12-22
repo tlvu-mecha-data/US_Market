@@ -7206,3 +7206,5 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — WDFC — Watch $75.89 vs $228.13; ~39x owner earnings; ~-2%/yr; 20c ~11c (fails, pays out most)
 - Biggest risk: price; slow profit growth
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — QGEN (QIAGEN) — Watch at $16.94 (Duet foreign lane)
+- Price $48.59; ~22.5x owner earnings ~$480m; profit flat since 2021; fails 20c. ~-1%/yr.
