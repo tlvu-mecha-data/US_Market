@@ -54,3 +54,7 @@
 - Same-store sales growing again and net income back above $450M → higher owner earnings and buy price.
 - Price near $38–45 → buy candidate.
 - New stores earning less than older ones, or debt rising to fund buybacks → raise MOS.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 FY2026 results (8-K exhibit 99.1, Dec 2026): year to date sales $4,534M (+4.6%), operating income $414.7M, net interest $25.3M, net income $264.9M (after a $61.8M non-cash loss on selling tariff refund claims; tariff refunds also lifted gross margin), stock pay $28.9M (inside net income), D&A $93.4M, operating cash flow $407.6M, capex $191.3M, cash $200.0M, long-term debt $494.7M, diluted shares 62.7M in Q3, buybacks $252.8M, new $1B buyback approved Dec 3 2026. FY2026 guide: GAAP net income $390-415M, diluted shares 63.9M, capex $200-220M.
+- Starting figure: normal GAAP net income (~$340M, below the FY2026 guide because that includes one-off tariff refunds) plus after-tax interest; cash is small, so no interest double count. **Buy price holds at $37.86.**

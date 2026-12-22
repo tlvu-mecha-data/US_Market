@@ -11,7 +11,7 @@ risk: medium               # ~300+ big-box sporting goods stores in the South an
                            # footwear, apparel) [Reference]; private label ~20% of sales [Reference]
 tailwind: neutral          # new stores in growing Sun Belt states vs weak spending on discretionary gear and tariff costs [Inference]
 updated: "2026-12-22"
-source: "Webull annual statements FY2019-FY2025 (fiscal years end ~31 Jan of the next year) and quarters to Q3 FY2026 (1 Nov 2026); Webull price. Company release not read (lean pass)"
+source: "Webull annual statements FY2019-FY2025 (fiscal years end ~31 Jan of the next year) and quarters to Q3 FY2026 (1 Nov 2026); Webull price. Q3 FY2026 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). IPO Oct 2020 (KKR). Debt $495M notes; cash $200M at Q3 (holiday stock build), $330M at year end. Operating leases (~$1.3B) treated as rent. Q2 FY2026 had a one-off gain (~$64M after tax by Webull's normalized EPS) [Inference]."
 
 market:

@@ -73,3 +73,6 @@
 
 - Webull statements and snapshot (2026-12-21/22).
 - Q3 2026 release: https://www.sec.gov/Archives/edgar/data/0001023128/000102312826000057/a2026q3exx99earningsrelease.htm
+
+## Filing check (2026-12-22)
+- Already checked against the Q3 2026 8-K (Oct 21 2026) in the original write-up. Starting figure: GAAP net income plus after-tax interest on non-vehicle debt only (floor-plan interest stays a cost, as it should for a car dealer); cash is only $108M, so no interest double count; diluted shares 22.0M vs 21.6M outstanding. **Buy price holds at $136.58.**
