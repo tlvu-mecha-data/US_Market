@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SAH"
+name: "Sonic Automotive, Inc."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "leverage: ~$2.2B non-vehicle debt (plus $2.3B floor plan) against ~$285M owner earnings; the 20%-a-year price is below zero"
+risk: high                 # US car dealer group (franchised dealerships, EchoPark used-car stores, RideNow powersports) [Reference];
+                           # Smith family controls the vote through Class B shares [Reference]
+tailwind: neutral          # parts and service steady; new-car margins normalising; EchoPark still small profit [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Floor plan ($2.29B, notes_st_debt) excluded from EV. Non-vehicle debt = long-term debt $1.56B + finance leases $0.29B + current portion $0.31B (includes real estate mortgages). Cash $11M. Charges: $320M (2022, EchoPark/RideNow write-downs), $79M (2023), $174M (2025). Bought RideNow powersports (2021) with debt. Total shares 31.6M (Class A + Class B)."
+
+market:
+  price: 57.91             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 31.8   # Q3 2026 diluted 32.2M; 31.6M total shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 314
+  long_term_debt: 1842
+  lease_liabilities: 0
+  cash: 11
+  short_term_investments: 0
+  operating_cash_needed: 11
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 10454, net_income: 144, dividends: 15, buybacks_net: 2, equity_end: 945, d_and_a: 90, capex: 126, sbc: , interest_expense: 101, other_adjustments: 21}
+  - {year: 2020, revenue: 9767, net_income: -51, dividends: 17, buybacks_net: 72, equity_end: 815, d_and_a: 88, capex: 127, sbc: , interest_expense: 68, other_adjustments: 270}
+  - {year: 2021, revenue: 12396, net_income: 349, dividends: 18, buybacks_net: 86, equity_end: 1076, d_and_a: 94, capex: 298, sbc: , interest_expense: 64, other_adjustments: 0}
+  - {year: 2022, revenue: 14001, net_income: 89, dividends: 35, buybacks_net: 253, equity_end: 895, d_and_a: 114, capex: 227, sbc: , interest_expense: 124, other_adjustments: 320}
+  - {year: 2023, revenue: 14372, net_income: 178, dividends: 40, buybacks_net: 165, equity_end: 892, d_and_a: 124, capex: 204, sbc: , interest_expense: 182, other_adjustments: 79}
+  - {year: 2024, revenue: 14224, net_income: 216, dividends: 41, buybacks_net: 29, equity_end: 1062, d_and_a: 130, capex: 187, sbc: , interest_expense: 204, other_adjustments: 4}
+  - {year: 2025, revenue: 15154, net_income: 119, dividends: 49, buybacks_net: 82, equity_end: 1068, d_and_a: 141, capex: 150, sbc: , interest_expense: 194, other_adjustments: 174}
+
+assumptions:
+  normalized_owner_earnings: 285   # UNLEVERED [Inference]. Normal net income ~$210M (TTM $206M; 2024 $216M; 2025 before charges ~$250M)
+                                   # + after-tax non-vehicle interest ~$75M (floor plan interest stays as operating cost); capex ~= D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03                 # [Inference] dealership purchases, EchoPark recovery
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # dividend ~$1.64/yr (~2.8%) plus buybacks
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

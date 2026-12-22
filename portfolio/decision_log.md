@@ -5706,3 +5706,11 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
 ## 2026-12-22 — MTSI — Watch, buy price $75.46
 - Biggest risk: AI demand cycle; valuation
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — SAH (Sonic Automotive) — Too hard (Duet)
+
+- Decision: Too hard (leverage). No buy price: the 20%-a-year price is below zero; reference intrinsic ~$51.40. Price $57.91 (2026-12-21).
+- Why: ~$2.2B non-vehicle debt plus $2.3B floor plan, $11M cash; big write-downs 2022 and 2025; family control.
+- Method: reference EV/owner earnings ~$285M unlevered (floor plan excluded); EV $4.0B = 14.0x; growth 3%/2%, exit 10x, MOS 40%.
+- Review on: non-vehicle debt below ~$1.2B.
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
