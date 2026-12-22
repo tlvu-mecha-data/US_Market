@@ -908,8 +908,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-128 | ~~KRMN~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard: 2025 listing, short record, ~100x earnings; no deep dive | 2026-12-22 |
 | IMS-129 | ~~VSEC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $92.37 (price $206.54, ~4%/yr) | 2026-12-22 |
 | IMS-130 | ~~HUBG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Skipped: already Too hard in the transportation study (restated 2023-24 reports, Nasdaq notice); no deep dive | 2026-12-22 |
-| IMS-131 | MYRG | building_construction | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: MYR GROUP INC., public float $2.4B | 2026-12-22 |
-| IMS-132 | MUR | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: MURPHY OIL CORP, public float $2.4B | 2026-12-22 |
+| IMS-131 | ~~MYRG~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $105.09 (price $315.02, ~-4%/yr) | 2026-12-22 |
+| IMS-132 | MUR | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: MURPHY OIL CORP, public float $2.4B | 2026-12-22 |
 | IMS-133 | ABM | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: ABM INDUSTRIES INC /DE/, public float $2.4B | 2026-12-22 |
 | IMS-134 | BSM | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Black Stone Minerals, L.P., public float $2.3B | 2026-12-22 |
 | IMS-135 | ALG | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ALAMO GROUP INC, public float $2.2B | 2026-12-22 |

@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 264 (6.1% of 4,315 sales, a record margin) x (1-0.27) = ~193 + amortisation ~20
+# - stock pay ~10 (est.) - capex above depreciation ~25 = ~178; at a more usual ~5% margin OE is ~140. ~160 used.
+ticker: MYRG
+name: MYR Group Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Electrical contractor building power lines and substations for utilities
+  and wiring for data centers, factories and other buildings [Reference]. Goodwill and intangibles rose in Q3 2026 (a purchase, terms
+  not read). Debt 218 vs cash 26; receivables and contract assets ~1,131.
+market:
+  price: 315.02
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 15.72
+balance_sheet:
+  short_term_debt: 18
+  long_term_debt: 200
+  lease_liabilities: 0
+  cash: 26
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2498, net_income: 85, dividends: 0, buybacks_net: 3, equity_end: 480, d_and_a: 46, capex: 52, sbc: 0}
+- {year: 2022, revenue: 3009, net_income: 83, dividends: 0, buybacks_net: 37, equity_end: 540, d_and_a: 58, capex: 77, sbc: 0}
+- {year: 2023, revenue: 3644, net_income: 91, dividends: 0, buybacks_net: 3, equity_end: 620, d_and_a: 59, capex: 85, sbc: 0}
+- {year: 2024, revenue: 3362, net_income: 30, dividends: 0, buybacks_net: 75, equity_end: 600, d_and_a: 65, capex: 76, sbc: 0}
+- {year: 2025, revenue: 3658, net_income: 118, dividends: 0, buybacks_net: 75, equity_end: 650, d_and_a: 67, capex: 94, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 160
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

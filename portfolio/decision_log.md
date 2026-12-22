@@ -7620,3 +7620,6 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: Rejected (poor returns, heavy debt). Price $29.35; intrinsic value ~$18.80.
 - Why: revenue flat at ~$5.3B since 2023, net losses every year, $8.1B debt; ~6% pre-interest return on enterprise value.
 - Review when: debt below 5x owner earnings and occupancy recovering.
+## 2026-12-22 — MYRG — Watch $105.09 vs $315.02; ~32x owner earnings; ~-4%/yr; 20c ~16c (36c TTM)
+- Biggest risk: record contractor margins may fall; job losses as in 2024
+- Write-up: see the company folder (Duet mid/small cap lane).
