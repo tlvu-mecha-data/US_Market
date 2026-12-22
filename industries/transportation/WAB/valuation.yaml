@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "WAB"
+name: "Westinghouse Air Brake Technologies Corporation (Wabtec)"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # locomotives and rail parts: big lumpy international locomotive orders; goodwill + intangibles $14.7B of $23.1B assets (GE Transportation 2019); MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Wabtec Q3 2026 results (8-K Ex. 99.1, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $3.12B (+8.1%), GAAP EPS $2.42, adjusted $2.83 (+22%), adjusted op. margin 22.9%; op. cash $455M (YTD $1.10B, conversion 69%). Backlog: 12-month $8.99B, total $31.4B. 2026 guide: sales $12.3-12.6B, adjusted EPS $10.85-11.05 (raised). Q3 buybacks $305M, dividends $52M. Debt $6.38B. Bought Frauscher and Dellner Couplers. Adjusted EPS adds back deal amortization."
+
+market:
+  price: 284.15
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 171
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1714
+  long_term_debt: 4665
+  lease_liabilities: 0
+  cash: 478
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 31
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 8200, net_income: 326, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 7556, net_income: 413, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 7822, net_income: 556, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 8362, net_income: 633, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9677, net_income: 815, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 10387, net_income: 1056, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 11167, net_income: 1170, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1950  # [Inference] unlevered. 2026 adjusted EPS ~$10.95 x 171M = $1.87B (adds back deal amortization); cash
+                                   # conversion running below 100% this year; + ~$0.19B after-tax interest; trimmed slightly.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] $31B backlog, international locomotive demand, bolt-on deals, buybacks
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

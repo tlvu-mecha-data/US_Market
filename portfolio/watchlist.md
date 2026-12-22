@@ -435,6 +435,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HURN](../industries/business_services/HURN/research.md) | business_services | neutral | $179.22 | 2026-12-21 | $133.12 | **$75.15** | 138.5% above | 4.9% | 15.3% | — | EV/OE 23.2x | 2026-12-22 |
 |  | [DPZ](../industries/restaurants_leisure/DPZ/research.md) | restaurants_leisure | neutral | $361.44 | 2026-12-17 | $232.38 | **$151.37** | 138.8% above | 6.5% | — | — | EV/OE 22.3x | 2026-12-19 |
 |  | [COST](../industries/retail/COST/research.md) | retail | neutral | $1,019.70 | 2026-12-17 | $569.26 | **$426.95** | 138.8% above | 0.4% | 31.8% | 43.6% | EV/OE 49.7x | 2026-12-18 |
+|  | [WAB](../industries/transportation/WAB/research.md) | transportation | tailwind | $284.15 | 2026-12-21 | $191.94 | **$118.97** | 138.8% above | 2.5% | — | 21.8% | EV/OE 28.1x | 2026-12-22 |
 |  | [RSG](../industries/business_services/RSG/research.md) | business_services | neutral | $240.87 | 2026-12-17 | $147.88 | **$100.85** | 138.8% above | 3.7% | 17.6% | 36.6% | EV/OE 28.3x | 2026-12-21 |
 |  | [EGP](../industries/real_estate/EGP/research.md) | real_estate | neutral | $196.61 | 2026-12-21 | $122.84 | **$82.28** | 138.9% above | 2.7% | 10.2% | 8.4% | EV/OE 26.0x | 2026-12-21 |
 |  | [HST](../industries/real_estate/HST/research.md) | real_estate | neutral | $23.85 | 2026-12-22 | $21.02 | **$9.98** | 139.0% above | 4.0% | — | — | EV/OE 16.3x | 2026-12-22 |
