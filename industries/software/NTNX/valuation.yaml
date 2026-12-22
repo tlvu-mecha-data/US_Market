@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NTNX"
+name: "Nutanix, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # subscription software that runs companies' own data centres and private clouds; gains customers
+                           # leaving VMware after Broadcom's price rises; stock pay ~13% of revenue; profitable (GAAP) only since FY2025
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (year to July 31), quarters Q2 FY2026-Q1 FY2027 and Q1 FY2027 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Fiscal year ends July 31. FY2026 net income $1.51B includes a ~$1.19B release of the tax valuation allowance (non-cash). Equity was negative until FY2026 (years of losses), so ROE is not meaningful. Debt = convertible notes ($500M current + $851M)."
+
+market:
+  price: 50.61             # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 294.6  # Q1 FY2027 diluted average (Webull), includes convertible and option shares
+
+balance_sheet:
+  period: "Q1 FY2027 (31 Oct 2026)"
+  short_term_debt: 500.3
+  long_term_debt: 851.2
+  lease_liabilities: 0
+  cash: 762.4              # cash 441.8 + cash equivalents 320.6
+  short_term_investments: 1705.4
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 1862.9, net_income: -254.6, dividends: 0, buybacks_net: -46.5, equity_end: -707.4, d_and_a: 76.4, capex: 65.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2148.8, net_income: -124.8, dividends: 0, buybacks_net: 79.6, equity_end: -728.1, d_and_a: 73.2, capex: 75.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2537.9, net_income: 188.4, dividends: 0, buybacks_net: 239.0, equity_end: -694.5, d_and_a: 72.7, capex: 71.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 2853.5, net_income: 1506.8, dividends: 0, buybacks_net: 272.1, equity_end: 702.6, d_and_a: 70.6, capex: 76.0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 380 # UNLEVERED. GAAP operating profit (after ~$390M a year of stock pay): TTM $367M, Q1 FY2027 x 4 =
+                                 # $570M; ~$480M run rate x (1 - 21% tax) = ~$380M. Cross-check: TTM cash from operations $940M -
+                                 # capex $64M - stock pay ~$400M = ~$475M, helped by upfront billing [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15               # [Inference] revenue +12% FY2026, +~13% TTM; margins rising as stock pay falls as a share of sales
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85             # little capital needed; cash goes to buybacks (~$270M a year)
+  holding_years: 5
+  exit_ev_oe: 22                 # [Guess] infrastructure software growing ~8% by year 5
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -3247,3 +3247,8 @@ Format:
 - Method: EV/owner earnings ~$1.0B unlevered; EV $13.5B = 13.6x; growth 4%, 75% paid out, exit 12x, MOS 30%. Webull only.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — NTNX (Nutanix) — Watch, buy price $28 (Duet)
+- Price: $50.61  Buy price: $28  Intrinsic value: $40
+- Thesis: hybrid-cloud software winning VMware customers; cash-rich; GAAP margin rising to ~18%.
+- Biggest risk: ~37x owner earnings after stock pay (~13% of revenue); profitable only since FY2025.
+- Write-up: industries/software/NTNX/research.md (Duet mid/small cap tech lane).

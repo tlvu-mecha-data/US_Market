@@ -797,8 +797,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M3 | ~~SSNC~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $41 (price $81.28, ~8%/yr; $7.4B debt, slow growth) | 2026-12-22 |
 | M4 | ~~DT~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $25 (price $51.57, ~3%/yr; stock pay ~15% of revenue) | 2026-12-22 |
 | M5 | ~~LOGI~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $51 (price $97.21, ~3%/yr; slow growth, tariffs) | 2026-12-22 |
-| M6 | NTNX | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Nutanix, Inc., $13.8B | 2026-12-22 |
-| M7 | MANH | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; MANHATTAN ASSOCIATES INC, $13.4B | 2026-12-22 |
+| M6 | ~~NTNX~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $28 (price $50.61, ~7%/yr; stock pay ~13% of revenue) | 2026-12-22 |
+| M7 | MANH | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; MANHATTAN ASSOCIATES INC, $13.4B | 2026-12-22 |
 | M8 | PINS | internet_platforms | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PINTEREST, INC., $11.7B | 2026-12-22 |
 | M9 | BSY | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BENTLEY SYSTEMS INC, $11.3B | 2026-12-22 |
 | M10 | GWRE | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Guidewire Software, Inc., $11.0B | 2026-12-22 |
