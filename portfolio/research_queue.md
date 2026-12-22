@@ -401,7 +401,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-62 | ~~GH~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Too hard (losses); what-if ~$103 vs $177.04 | 2026-12-22 |
 | 90-63 | ~~ALNY~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $113.75 vs $173.27, ~10%/yr; intrinsic ~$198; TTR outlook cut | 2026-12-22 |
 | 90-64 | ~~SMMT~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (one unapproved drug); what-if ~$36 vs $22.51 | 2026-12-22 |
-| 90-65 | BBIO | pharma_biotech | neutral | Duet | in progress | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$17B market value, Dec 22); biggest first | 2026-12-22 |
+| 90-65 | ~~BBIO~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (not yet profitable, heavy debt); what-if ~$130 vs $88.71 | 2026-12-22 |
 | 90-66 | JAZZ | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$15B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-67 | TEM | healthcare_services | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$13B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-68 | MDGL | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$10B market value, Dec 22); biggest first | 2026-12-22 |

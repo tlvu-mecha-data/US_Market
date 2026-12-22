@@ -7272,3 +7272,7 @@ Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered ow
 ## 2026-12-22 — CXM — Too hard (Duet)
 - Price $5.89 (Webull 2026-12-22). Flat revenue, ~5.5% GAAP operating margin.
 - Revisit: Two years of GAAP operating margin above ~12% with revenue growing again.
+## 2026-12-22 — BBIO (BridgeBio Pharma) — Too hard (Duet)
+- Decision: Too hard (not yet profitable, heavy debt). What-if intrinsic ~$130 vs $88.71 (Dec 21 close).
+- Why: near break-even; $3.4B debt plus $0.9B preferred; competes with Pfizer and Alnylam.
+- Review on: 2026 results (Feb 2027); revisit once operating profit is steady.

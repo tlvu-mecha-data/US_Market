@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "BBIO"
+name: "BridgeBio Pharma"
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow"
+risk: high                 # first big drug still ramping; not yet profitable; $3.4B debt plus $0.9B preferred; negative equity; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull quarterly statements Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Main drug Attruby (acoramidis) for TTR heart amyloidosis, competing with Pfizer's Vyndaqel and Alnylam's Amvuttra; pipeline in rare genetic diseases [Inference: from memory, not checked]. Quarterly revenue $154M (Q4 2025) -> $195M -> $244M -> $353M (Q3 2026); operating loss narrowed from $140M to $12M. Debt $3.36B (convertibles and term loan), redeemable preferred $0.94B, cash $1.54B; shareholders' equity -$1.66B. Market value ~$17B at $88.71 (Dec 21). What-if only: $1.0B owner earnings growing 15%."
+
+market:
+  price: 88.71
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 195
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 548
+  long_term_debt: 2813
+  lease_liabilities: 0
+  cash: 1533
+  short_term_investments: 5
+  operating_cash_needed: 300
+  minority_interest: 951            # redeemable preferred $942M + minority $9M
+  non_operating_assets: 48
+
+history:
+  - {year: 2025, revenue: 600, net_income: -700, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000   # WHAT-IF ONLY [Inference]: profit if Attruby takes a solid share of TTR heart disease; Q3 2026 operating loss $12M. 2025 history row approximate.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
