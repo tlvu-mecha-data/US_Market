@@ -6599,3 +6599,8 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 - Why: Great subscription business at ~23x free cash flow; ~10% a year.
 - Method: EV / owner earnings (FCF)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — HLNE (Hamilton Lane) — correction: Watch, buy price $66.01 (was $84.12) (Duet)
+- Checked against the 10-Q for the quarter to Sept 30, 2026. The first pass counted profit that belongs to outside holders of consolidated funds and a year of unusually high carried interest.
+- Split: fee profit ~$185m after tax (management fees $656m a year at the current rate, up 18%), normal carried interest ~$85m after staff share, fund-stake returns less interest and tax-receivable payments; total ~$280m. Fully exchanged shares ~57.1m (44.0m Class A = 77.0% of the partnership).
+- Price $76.65 is ~16% above the new buy price; expected ~16%/yr. Now Watch, not in the buy zone.

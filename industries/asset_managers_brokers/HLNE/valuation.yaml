@@ -11,15 +11,17 @@ tailwind: neutral
 updated: '2026-12-22'
 source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
   are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
-notes: 'TTM EPS $6.74 (11.4x); FY2026 (March) EPS $5.92 on ~54.5m diluted shares including partnership units. Owner earnings [Inference] ~$350m after tax, with little capital needed: operating income $325m
-  (mostly management and advisory fees) taxed at ~20% = ~$260m, plus a normal level of carried interest and returns on its own fund stakes (~$90m; FY2026 had $136m of such income). Operating cash flow $425m
-  FY2026. Shares include ~16m partnership units held by insiders (Up-C structure); $1.69bn of its own fund investments on the balance sheet not separately valued (a margin of safety). Stock fell from ~$151
-  to ~$77 in the past year.'
+notes: 'TTM EPS $6.74 (11.4x) on ~54m diluted shares. Checked against the 10-Q for the quarter to Sept 30, 2026 (read via a stored copy of the SEC filing): management and advisory fees $164m in the quarter
+  ($325m for 6 months, up 18% a year); incentive fees (carried interest) $40m in the quarter but $154m for 6 months, well above normal. Owner earnings [Inference from those figures] ~$280m a year after
+  tax for all owners: fee profit ~$235m before tax (fees ~$656m a year at the current rate less ~$420m of non-carry costs, including ~$55m equity-based pay) = ~$185m after tax; normal carried interest ~$175m
+  a year less ~35% paid to staff = ~$85m after tax; returns on its own fund stakes ~$45m after tax; less interest and tax-receivable payments to insiders (~$32m a year). Share count fully exchanged ~57.1m:
+  44.0m Class A shares are 77.0% of the partnership, so ~13.1m partnership units are held by insiders (Class B shares, 11.8m, carry votes only). Net income attributable to holders of consolidated funds
+  ($40m in the quarter) is excluded. $1.69bn of fund investments on the balance sheet, part of it owned by consolidated funds, not separately valued. Stock fell from ~$151 to ~$77 in the past year.'
 market:
   price: 76.65
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 55.8
+  diluted_shares_m: 57.1
 history:
 - year: 2019
   revenue: null
@@ -77,7 +79,7 @@ balance_sheet:
   short_term_investments: 0
   minority_interest: 0
 assumptions:
-  normalized_owner_earnings: 350
+  normalized_owner_earnings: 280
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
