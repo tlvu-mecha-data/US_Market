@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 131 + one-offs 72 = ~203 (15.7%) x (1-0.23) = ~156 + deal amortisation ~65 (est.)
+# - stock pay ~15 (est.) = ~206; Q3 2026 alone runs at ~246 a year. ~225 used. Capex (~48) below depreciation.
+ticker: NPO
+name: Enpro Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Sealing products for heavy trucks, chemical, food and aerospace (Sealing
+  Technologies) and coatings, cleaning and parts for semiconductor equipment (Advanced Surface Technologies) [Reference]. Sold older
+  businesses in 2020-22 (one-off gains in those years) [Fact]. Debt 521 vs cash 83 at Q3 2026.
+market:
+  price: 271.73
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 21.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 521
+  lease_liabilities: 0
+  cash: 83
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 840, net_income: 57, dividends: 22, buybacks_net: -10, equity_end: 1300, d_and_a: 64, capex: 15, sbc: 0}
+- {year: 2022, revenue: 1099, net_income: 7, dividends: 23, buybacks_net: 0, equity_end: 1420, d_and_a: 103, capex: 29, sbc: 0}
+- {year: 2023, revenue: 1059, net_income: 11, dividends: 24, buybacks_net: 0, equity_end: 1420, d_and_a: 95, capex: 34, sbc: 0}
+- {year: 2024, revenue: 1049, net_income: 73, dividends: 25, buybacks_net: 0, equity_end: 1460, d_and_a: 100, capex: 33, sbc: 0}
+- {year: 2025, revenue: 1143, net_income: 41, dividends: 26, buybacks_net: 0, equity_end: 1530, d_and_a: 103, capex: 48, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 225
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
