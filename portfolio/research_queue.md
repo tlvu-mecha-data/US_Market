@@ -673,8 +673,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-033 | ~~CMC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $22.70 (price $58.21, ~5.2%/yr mid-cycle) | 2026-12-22 |
 | IMS-034 | ~~UGI~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $20.67 (price $31.53, ~9.3%/yr) | 2026-12-22 |
 | IMS-035 | ~~TTEK~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.08 (price $34.23, ~6.8%/yr) | 2026-12-22 |
-| IMS-036 | DINO | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: HF Sinclair Corp, public float $7.7B | 2026-12-22 |
-| IMS-037 | SPXC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: SPX Technologies, Inc., public float $7.6B | 2026-12-22 |
+| IMS-036 | ~~DINO~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $52.18 (price $87.28, ~6.9%/yr mid-cycle) | 2026-12-22 |
+| IMS-037 | SPXC | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: SPX Technologies, Inc., public float $7.6B | 2026-12-22 |
 | IMS-038 | ESAB | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ESAB Corp, public float $7.6B | 2026-12-22 |
 | IMS-039 | DY | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: DYCOM INDUSTRIES INC, public float $7.6B | 2026-12-22 |
 | IMS-040 | AXTA | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Axalta Coating Systems Ltd., public float $7.5B | 2026-12-22 |

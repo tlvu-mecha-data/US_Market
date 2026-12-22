@@ -4477,3 +4477,11 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 - Method: unlevered owner earnings ~$2.35B, EV/OE 18.6x, growth 7%/5%, exit 16x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — DINO (HF Sinclair) — Watch at $52.18 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $52.18 (intrinsic $86.97 mid-cycle less 40%). Price $87.28 (2026-12-19); ~6.9%/yr expected at
+  mid-cycle profit.
+- Why: inland refiner, net cash after a boom 2026 (TTM EPS $19.72, ~4.4x); but operating profit swings from -$0.7B to $4.7B, fuel
+  demand in long decline.
+- Method: mid-cycle EV/owner earnings ~$1.45B before interest; EV $15.5B = 10.6x; growth 1%, exit 9x, MOS 40%. Webull FY2016-26.
+- Review on: Q4 2026 results (Feb 2027).
