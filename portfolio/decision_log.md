@@ -11714,3 +11714,7 @@ OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed d
 
 - Second look: adjusted ROAE 12.1% in Q3 2026, operating EPS $1.22, but GAAP results swing with Fortitude Re derivative marks and a merger with Equitable Holdings (negative book) is pending. Revisit once the deal terms settle.
 
+
+## 2026-12-22 — SITM — second look, stays Too hard (Duet)
+
+- SiTime bought a large timing business in 2026: revenue jumped from ~$113M a quarter to $299M in Q3, with $21M of deal charges. Q3 operating profit $8M (~$30M before charges, ~$120M a year). Market value ~$14.8B, over 100x that. Too soon to judge the combined business. Stays Too hard. Source: Webull quarters and latest balance sheet.
