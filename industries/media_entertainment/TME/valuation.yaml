@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TME"
+name: "Tencent Music Entertainment Group"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in CNY, converted at ~7.0 CNY per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); NYSE ADR close 2026-12-21 (1 ADS = 2 Class A shares; ~1,574m ADS)"
+notes: "Revenue (CNY bn) 2021-25: 31.2, 28.3, 27.8, 28.4, 32.9; net income 3.0, 3.7, 4.9, 6.6, 11.1 (2025 includes CNY 2.3bn unusual gains; Webull normalised EPS CNY 2.93 per share). Net margin 10% (2021) to 34% (2025). 2025: operating cash 10.2, capex 1.2, dividends 2.0. Sep 2026 (CNY bn): cash 22.6, short investments 12.8, long-term investments 22.4, debt 22.1, minority 2.8, equity 80.6. 52-week range $7.66-18.24."
+
+market:
+  price: 10.18
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1574
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from CNY at 7.0; long-term investments counted at half"
+  short_term_debt: 854
+  long_term_debt: 2273
+  lease_liabilities: 29
+  cash: 3233
+  short_term_investments: 1825
+  operating_cash_needed: 300
+  minority_interest: 406
+  non_operating_assets: 1599
+
+history:
+  - {year: 2021, revenue: 4463, net_income: 433, dividends: 0, buybacks_net: 480, equity_end: 7081, d_and_a: 143, capex: 394, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4048, net_income: 525, dividends: 0, buybacks_net: 435, equity_end: 6487, d_and_a: 166, capex: 150, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 3965, net_income: 703, dividends: 0, buybacks_net: 163, equity_end: 7400, d_and_a: 143, capex: 166, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4057, net_income: 949, dividends: 215, buybacks_net: 253, equity_end: 9764, d_and_a: 140, capex: 147, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4700, net_income: 1579, dividends: 283, buybacks_net: -6, equity_end: 11441, d_and_a: 196, capex: 170, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1300
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
