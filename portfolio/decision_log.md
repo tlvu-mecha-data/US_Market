@@ -10724,3 +10724,5 @@ H1 2026 6-K: operating income $43.3M, double H1 2025. Normal operating profit se
 - Why: Low-debt healthcare REIT, but priced for growth
 - Method: EV / owner earnings, REIT version
 - Review on: next annual results (early 2027).
+## 2026-12-22 — BIO (Bio-Rad) — Watch at $236.53 (Duet lane)
+- Price $358.75; Sartorius stake ~$5.2bn after tax covers over half the value; core ~18x owner earnings ~$230m; margins falling. ~2%/yr.

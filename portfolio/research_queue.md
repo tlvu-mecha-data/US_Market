@@ -2030,8 +2030,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-128 | ~~QGEN~~ | life_science_tools | neutral | Duet | done | Watch: buy $16.94 vs $48.59 | 2026-12-22 |
 | HCS-129 | ~~GRFS~~ | pharma_biotech | neutral | Duet | done | Too hard: accounting questions, debt | 2026-12-22 |
 | HCS-note2 | — | — | — | Duet | note | Added 2026-12-22 16:58 UTC: foreign US-listed health care and staples ~$2-15B (Webull snapshot). Skipped as losses on Webull TTM: BLCO, BHC; HCM barely profitable (TTM EPS $0.10). Under $2B: NOMD, CCU, DOLE, AGRO. Over $15B and not in range: GMAB, ARGX, ASND, BNTX (loss). Also checked 17:05 UTC: ALVO, IMCR (losses), ODD (<$1B). List finished. | 2026-12-22 |
-| HCS-130 | BIO | life_science_tools | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: Bio-Rad Laboratories (~$9.5B) | 2026-12-22 |
-| HCS-131 | LFST | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: LifeStance Health (~$5.6B) | 2026-12-22 |
+| HCS-130 | ~~BIO~~ | life_science_tools | neutral | Duet | done | Watch: buy $236.53 vs $358.75 | 2026-12-22 |
+| HCS-131 | LFST | healthcare_services | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: LifeStance Health (~$5.6B) | 2026-12-22 |
 | HCS-132 | DOCS | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Doximity (~$5.4B) | 2026-12-22 |
 | HCS-133 | ASTH | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Astrana Health (~$1.6B) | 2026-12-22 |
 | HCS-134 | ALHC | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Alignment Healthcare (~$1.45B) | 2026-12-22 |

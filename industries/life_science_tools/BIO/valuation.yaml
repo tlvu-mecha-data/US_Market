@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "BIO"
+name: "Bio-Rad Laboratories, Inc. (Class A)"
+industry: "life_science_tools"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2023-2025; Webull snapshot (pre_close = close 2026-12-21). TODO: need 10-K check of the Sartorius stake value, stock pay and amortisation."
+notes: "Deep dive 2026-12-22 (Duet lane). Net income swings by billions with the market value of its ~38% Sartorius stake, so we ignore it. Owner earnings ~$230m: operating profit before one-offs ~$246m over the last four quarters after 22% tax (~$192m) plus amortisation and depreciation above capex; cross-check free cash flow $374m (2025) less stock pay, interest earned on cash and Sartorius dividends ~$260m [Inference]. Interest earned on cash is left out because the cash is counted separately. The Sartorius stake ($6.27bn) is counted net of ~$1.05bn deferred tax as a non-operating asset. Schwartz family controls the vote through Class B shares."
+
+market:
+  price: 358.75
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 26.9
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 401
+  long_term_debt: 795
+  lease_liabilities: 8
+  cash: 1664
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 5220   # Sartorius stake $6.27bn less ~$1.05bn deferred tax [Inference]
+
+history:
+  - {year: 2020, revenue: 2546, net_income: 3814, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 2923, net_income: 4254, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2802, net_income: -3628, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2671, net_income: -637, dividends: 0, buybacks_net: 410, equity_end: , d_and_a: , capex: 157, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2567, net_income: -1844, dividends: 0, buybacks_net: 184, equity_end: , d_and_a: , capex: 189, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2583, net_income: 760, dividends: 0, buybacks_net: 280, equity_end: , d_and_a: , capex: 158, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 230
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

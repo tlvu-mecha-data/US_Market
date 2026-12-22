@@ -224,6 +224,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CRTO](../industries/media_entertainment/CRTO/research.md) | media_entertainment | headwind | $26.58 | 2026-12-22 | $29.49 | **$17.56** | 51.3% above | 6.3% | — | 3.3% | EV/OE 10.4x | 2026-12-22 |
 |  | [CMI](../industries/industrial_machinery/CMI/research.md) | industrial_machinery | tailwind | $440.11 | 2026-12-21 | $475.64 | **$290.80** | 51.3% above | 10.5% | — | 25.4% | EV/OE 17.3x | 2026-12-22 |
 |  | [RNR](../industries/insurance/RNR/research.md) | insurance | neutral | $320.48 | 2026-12-19 | $333.77 | **$211.53** | 51.5% above | 10.1% | 14.2% | 59.6% | P/B 1.23x | 2026-12-22 |
+|  | [BIO](../industries/life_science_tools/BIO/research.md) | life_science_tools | neutral | $358.75 | 2026-12-21 | $337.90 | **$236.53** | 51.7% above | 2.2% | — | -223.7% | EV/OE 18.1x | 2026-12-22 |
 |  | [RGA](../industries/insurance/RGA/research.md) | insurance | neutral | $246.37 | 2026-12-19 | $258.48 | **$162.43** | 51.7% above | 10.0% | 8.6% | 29.3% | P/B 1.38x | 2026-12-22 |
 |  | [WTM](../industries/insurance/WTM/research.md) | insurance | neutral | $1,986.07 | 2026-12-19 | $2,242.77 | **$1,308.40** | 51.8% above | 10.4% | 12.1% | 29.0% | P/B 0.89x | 2026-12-22 |
 |  | [LAUR](../industries/business_services/LAUR/research.md) | business_services | neutral | $34.17 | 2026-12-21 | $39.34 | **$22.51** | 51.8% above | 9.3% | 17.8% | — | EV/OE 15.0x | 2026-12-22 |
