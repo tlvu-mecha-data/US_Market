@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ETSY"
+name: "Etsy, Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # online marketplace for handmade, vintage and craft goods; earns fees and ads from ~5M sellers [Reference];
+                           # buyer numbers and gross sales flat to falling since 2021; heavy stock-based pay; convertible debt
+tailwind: neutral          # [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. 10-K and 10-Q not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). In 2026 Webull shows large items below continuing profit (Q1 -$35M, Q2 -$161M, Q3 +$740M), consistent with selling Depop and Reverb and reporting them as discontinued [Inference; TODO: need 10-Q to confirm]; owner earnings use continuing operations only. GAAP operating profit is after stock-based pay. Debt $3.08B is mostly convertible notes ($1.30B due within a year); diluted average shares (117M) count shares from the converts, so EV uses ~90M shares plus the full debt. Equity is negative after ~$3B of buybacks 2021-25."
+
+market:
+  price: 74.30             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 90     # 87.9M shares out at Sep 30, 2026 plus ~2M for stock awards [Inference]; converts kept as debt
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1299
+  long_term_debt: 1780
+  lease_liabilities: 0
+  cash: 2066
+  short_term_investments: 245
+  operating_cash_needed: 300  # [Inference] seller payouts in transit
+  minority_interest: 0
+  non_operating_assets: 150   # long-term investments
+
+history:
+  - {year: 2020, revenue: 1726, net_income: 349, dividends: 0, buybacks_net: 243, equity_end: 742, d_and_a: 58, capex: 8, sbc: , interest_expense: 41, other_adjustments: 17}
+  - {year: 2021, revenue: 2329, net_income: 494, dividends: 0, buybacks_net: 280, equity_end: 629, d_and_a: 74, capex: 30, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2566, net_income: -694, dividends: 0, buybacks_net: 411, equity_end: -547, d_and_a: 97, capex: 37, sbc: , interest_expense: 3, other_adjustments: 1045}
+  - {year: 2023, revenue: 2748, net_income: 308, dividends: 0, buybacks_net: 563, equity_end: -544, d_and_a: 91, capex: 40, sbc: , interest_expense: 0, other_adjustments: 97}
+  - {year: 2024, revenue: 2808, net_income: 303, dividends: 0, buybacks_net: 720, equity_end: -759, d_and_a: 108, capex: 43, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2884, net_income: 163, dividends: 0, buybacks_net: 759, equity_end: -1098, d_and_a: 102, capex: 55, sbc: , interest_expense: 14, other_adjustments: 107}
+
+assumptions:
+  normalized_owner_earnings: 430   # UNLEVERED [Inference]. Continuing operating profit 9M 2026 $356M (+$34M one-off charge) -> ~$540M a year
+                                   # with the strong Q4 (already after stock-based pay) x 0.79 = ~$427M + D&A ~$80M - capex ~$50M - cushion.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03                 # [Inference] gross sales flat; take rate rising
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # no dividend; buybacks
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

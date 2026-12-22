@@ -6659,3 +6659,11 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 ## 2026-12-22 — VOD — Watch $2.49 vs $16.07 (IV $14.35, ~2.6%/yr); 20c n/a
 - Biggest risk: Germany, debt, currencies
 - Write-up: see the company folder (Duet tech lane).
+
+
+## 2026-12-22 — ETSY (Etsy): Watch at $34.88
+
+- Decision: **Watch**, buy price $34.88 (20%/yr price; intrinsic $57.51, 30% MOS $40.26). Price $74.30 (Dec 21 close), ~4%/yr expected.
+- Why: asset-light marketplace, ~$430M continuing owner earnings after stock pay, but little growth; debt $3.08B of converts vs $2.46B cash; negative equity after big buybacks; Depop/Reverb apparently sold in 2026.
+- Main risk: buyers moving to Amazon, Temu and social shopping.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
