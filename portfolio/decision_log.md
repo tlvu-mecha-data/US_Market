@@ -3756,3 +3756,8 @@ Format:
 ## 2026-12-22 — RGEN (Repligen) — Watch, buy price $44.95 (Duet)
 - Price $180.95 (close 2026-12-21). Owner earnings ~$100m TTM, ~$150m mid-cycle [Inference]; EV/OE ~66x mid-cycle. Intrinsic ~$68. Expected ~−10%/yr.
 - Fails 20-cent test (growth paid for by issuing shares). Main risk: price assumes a full return to 2022 margins.
+## 2026-12-22 — AEIS (Advanced Energy) — Watch, buy price $101 (Duet)
+- Price: $231.38  Buy price: $101  Intrinsic value: $154
+- Thesis: precision power for chip tools and AI data centres; record Q3 2026; net cash.
+- Biggest risk: double cycle (chip tools + data centres) at a peak; 20-cent test fails across FY2020-25.
+- Write-up: industries/tech_hardware/AEIS/research.md (Duet mid/small cap tech lane).

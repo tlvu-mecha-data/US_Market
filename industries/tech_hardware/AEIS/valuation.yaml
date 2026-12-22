@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AEIS"
+name: "Advanced Energy Industries, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # precision power supplies for chip-making tools (plasma power), AI data-centre servers, industrial and
+                           # medical gear; follows the chip-equipment and data-centre cycles
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Debt $1.27B is mostly convertible notes (2028 converts in current portion; new notes 2026, TODO 10-Q). Q3 2026 revenue $696M with a 20.6% operating margin, a record; Q2 2026 had $33M of one-off charges."
+
+market:
+  price: 231.38            # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 41.4   # Q3 2026 diluted average (Webull), includes some convert shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 136.4
+  long_term_debt: 1129.5
+  lease_liabilities: 0
+  cash: 1424.6
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 718.9, net_income: 147.0, dividends: 0, buybacks_net: 95.1, equity_end: 606.8, d_and_a: 13.6, capex: 20.3, sbc: , interest_expense: 0.2, other_adjustments: 0}
+  - {year: 2019, revenue: 788.9, net_income: 64.9, dividends: 0, buybacks_net: 0, equity_end: 676.7, d_and_a: 26.1, capex: 25.2, sbc: , interest_expense: 3.5, other_adjustments: 0}
+  - {year: 2020, revenue: 1415.8, net_income: 134.7, dividends: 0, buybacks_net: 11.6, equity_end: 814.7, d_and_a: 47.8, capex: 36.5, sbc: , interest_expense: 5.3, other_adjustments: 0}
+  - {year: 2021, revenue: 1456.0, net_income: 134.7, dividends: 15.4, buybacks_net: 78.1, equity_end: 870.9, d_and_a: 52.9, capex: 31.9, sbc: , interest_expense: 4.0, other_adjustments: 0}
+  - {year: 2022, revenue: 1845.4, net_income: 199.7, dividends: 15.2, buybacks_net: 26.6, equity_end: 1066.3, d_and_a: 60.3, capex: 58.9, sbc: , interest_expense: 6.6, other_adjustments: 0}
+  - {year: 2023, revenue: 1655.8, net_income: 128.3, dividends: 15.2, buybacks_net: 155.0, equity_end: 1144.2, d_and_a: 66.5, capex: 61.0, sbc: , interest_expense: 14.4, other_adjustments: 0}
+  - {year: 2024, revenue: 1482.0, net_income: 54.2, dividends: 15.4, buybacks_net: 1.8, equity_end: 1203.2, d_and_a: 68.5, capex: 56.8, sbc: , interest_expense: 17.3, other_adjustments: 0}
+  - {year: 2025, revenue: 1798.8, net_income: 148.4, dividends: 15.6, buybacks_net: 30.2, equity_end: 1362.8, d_and_a: 62.0, capex: 107.4, sbc: , interest_expense: 14.7, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 295 # UNLEVERED. Normal revenue ~$2.4B (TTM $2.27B; Q3 2026 alone $696M) x ~14% operating margin
+                                 # after stock pay (FY2020 12.4%, FY2022 13.1%, TTM ~16% before one-offs, Q3 2026 20.6%) = ~$336M
+                                 # + ~$25M amortisation of acquired intangibles = ~$360M pre-tax x (1 - 18% tax) = ~$295M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.10               # [Inference] AI data-centre power and chip-tool demand; FY2019-25 revenue CAGR ~15% incl. Artesyn deal
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70             # small dividend, buybacks; capex rising for new factories
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess] cyclical industrial-tech supplier
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

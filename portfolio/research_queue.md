@@ -805,8 +805,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M11 | ~~RMBS~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $48 (price $96.78, ~3%/yr; cyclical, ~37x) | 2026-12-22 |
 | M12 | ~~DOCN~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (GPU cloud capex and leases leave ~no free cash flow; ~50x profit at $83.59) | 2026-12-22 |
 | M13 | ~~SANM~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $79 (price $183.08, ~3%/yr; thin margins, AI rack bet) | 2026-12-22 |
-| M14 | AEIS | tech_hardware | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; ADVANCED ENERGY INDUSTRIES INC, $9.4B | 2026-12-22 |
-| M15 | ESTC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Elastic N.V., $8.5B | 2026-12-22 |
+| M14 | ~~AEIS~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $101 (price $231.38, ~1%/yr; cyclical peak) | 2026-12-22 |
+| M15 | ESTC | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Elastic N.V., $8.5B | 2026-12-22 |
 | M16 | DUOL | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Duolingo, Inc., $8.4B | 2026-12-22 |
 | M17 | QLYS | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; QUALYS, INC., $8.2B | 2026-12-22 |
 | M18 | AMKR | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AMKOR TECHNOLOGY, INC., $8.0B | 2026-12-22 |
