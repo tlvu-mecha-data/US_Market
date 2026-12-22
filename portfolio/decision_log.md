@@ -3968,3 +3968,8 @@ Format:
 ## 2026-12-22 — SNPS — Watch, buy price $185.55
 - Biggest risk: Ansys integration and debt; price
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — GLPI (Gaming and Leisure Properties) — Watch, buy price $20.38 (Duet)
+- Price $37.22 (Webull close 2026-12-19), 8.7% yield. Owner earnings ~$1,550m before interest, EV/OE ~12.4x. Intrinsic $48.94 (above price) but expected only ~11.7%/yr vs the 20% target; buy price set by the 20% test.
+- ROE 14-27% every year 2016-25; tenants are licensed local casinos. 20c test not meaningful (REIT).
+- Main risk: tenant concentration (PENN ~1/3 of rent, Bally's leverage) and $8.1bn debt. Write-up: industries/real_estate/GLPI/.
