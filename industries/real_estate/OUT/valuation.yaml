@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings FY2025: net income $147M + one-off charges $18M + 85% of D&A $136M + interest $146M = ~$447M; use $445M.
+ticker: OUT
+name: OUTFRONT Media Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet fifth group). Billboard and transit advertising REIT in the US (sold its Canadian business in 2024 [Reference]). Revenue flat: $1,772M (FY2022), $1,821M, $1,831M,
+  $1,832M (FY2025). Net income $143M, -$425M (FY2023, $529M impairment, mostly New York MTA transit deal), $258M (FY2024 incl. Canada sale gain), $147M (FY2025) [Fact, Webull]. Debt $2,530M vs $74M cash
+  at Sep 30, 2026.'
+market:
+  price: 33.99
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 176
+balance_sheet:
+  short_term_debt: 100
+  long_term_debt: 2430
+  lease_liabilities: 0
+  cash: 74
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 28
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: 1772.1
+  net_income: 142.7
+  d_and_a: 150.7
+  dividends: 200.0
+- year: 2023
+  revenue: 1820.6
+  net_income: -425.2
+  d_and_a: 160.5
+  dividends: 205.0
+- year: 2024
+  revenue: 1830.9
+  net_income: 258.2
+  d_and_a: 151.5
+  dividends: 160.0
+- year: 2025
+  revenue: 1831.7
+  net_income: 147.0
+  d_and_a: 160.2
+  dividends: 205.0
+assumptions:
+  normalized_owner_earnings: 445
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.025
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

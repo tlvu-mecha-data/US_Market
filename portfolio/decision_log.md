@@ -10803,3 +10803,10 @@ Arrow Electronics: Watch, buy price $90.85 vs $172.88 (Dec 21), ~7.9%/yr. ~$11.5
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — ELAN (Elanco): Watch, high risk (Duet)
 Buy price $9.60 vs $26.85 (Dec 22), ~2.6%/yr; intrinsic ~$16.48. Owner earnings ~$580M before interest (adjusted EPS guide $1.17-1.20, less recurring charges and product buying). Net debt $3.0B (2.9x EBITDA); fails the 20-cent test (accumulated deficit, GAAP losses 4 of 6 years). New pet drugs growing fast.
+
+## 2026-12-22 — OUT (OUTFRONT Media Inc.) — Watch at $8.16 (Duet)
+
+- Decision: Watch. Buy price $8.16. Price $33.99; ~~1%/yr expected.
+- Why: Billboard REIT with flat sales and heavy debt; priced for growth
+- Method: EV / owner earnings, REIT version
+- Review on: next annual results (early 2027).
