@@ -1004,7 +1004,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M97 | ~~KVYO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M98 | ~~BILL~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M99 | ~~CCC~~ | software | see industry | Duet | done | Watch, buy $2.82 vs $7.75 (~3%/yr) | 2026-12-22 |
-| M100 | EXTR | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 83.3); EXTREME NETWORKS INC, $4.26B | 2026-12-22 |
+| M100 | ~~EXTR~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M101 | VSH | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 40.8); VISHAY INTERTECHNOLOGY INC, $3.86B | 2026-12-22 |
 | M102 | WK | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 55.3); WORKIVA INC, $3.38B | 2026-12-22 |
 | M103 | KLIC | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 16.4); KULICKE & SOFFA INDUSTRIES INC, $2.97B | 2026-12-22 |
@@ -1017,7 +1017,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M110 | UCTT | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 64.7); Ultra Clean Holdings, Inc., $1.76B | 2026-12-22 |
 | M111 | DBD | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 23.7); DIEBOLD NIXDORF, Inc, $1.70B | 2026-12-22 |
 | M112 | WOLF | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 1.0); WOLFSPEED, INC., $1.47B | 2026-12-22 |
-| M113 | PDFS | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 90.7); PDF SOLUTIONS INC, $1.45B | 2026-12-22 |
+| M113 | PDFS | software | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 90.7); PDF SOLUTIONS INC, $1.45B | 2026-12-22 |
 | M114 | RPD | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 100.1); Rapid7, Inc., $1.40B | 2026-12-22 |
 | M115 | ~~BAND~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M116 | CXM | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 54.4); Sprinklr, Inc., $1.37B | 2026-12-22 |

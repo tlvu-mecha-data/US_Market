@@ -6998,3 +6998,6 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — AZZ — Watch $69.77 vs $126.71; ~18.6x owner earnings; ~7%/yr; 20c not meaningful (deal and JV sale)
 - Biggest risk: construction and steel cycle; zinc costs
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — EXTR — Too hard (Duet)
+- Price $32.48 (Webull 2026-12-22). GAAP operating margin ~5.6% TTM, P/E ~83.
+- Revisit: Two years of GAAP operating margin above ~10%.
