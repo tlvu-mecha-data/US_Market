@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FFIV"
+name: "F5, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (year ends Sep 30), FY2026 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2019-26 $7.08, 5.01, 5.34, 5.27, 6.55, 9.55, 11.80, 12.52. FY2026: operating cash 959, capex 91, buybacks 541, no dividend. FY2026 year end: cash 1,591, no debt, equity 4,005, 56.8m shares."
+
+market:
+  price: 453.54
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 56.8
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1591
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2696, net_income: 322, dividends: 0, buybacks_net: 435, equity_end: 2496, d_and_a: 116, capex: 34, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2813, net_income: 395, dividends: 0, buybacks_net: 290, equity_end: 2814, d_and_a: 113, capex: 54, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2816, net_income: 567, dividends: 0, buybacks_net: 445, equity_end: 3157, d_and_a: 107, capex: 30, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3088, net_income: 692, dividends: 0, buybacks_net: 443, equity_end: 3581, d_and_a: 92, capex: 43, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 3416, net_income: 722, dividends: 0, buybacks_net: 541, equity_end: 4005, d_and_a: 97, capex: 91, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 750
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

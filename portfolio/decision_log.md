@@ -4979,3 +4979,6 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 - Method: EV/owner earnings ~$380M unlevered; EV $7.7B = 20.3x; growth 2%, exit 13x, MOS 40%.
 - Review on: Q2 FY2027 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — FFIV — Watch, buy price $176.48
+- Biggest risk: Hardware refresh fading; cloud-native competition
+- Write-up: see the company folder (Duet tech lane).
