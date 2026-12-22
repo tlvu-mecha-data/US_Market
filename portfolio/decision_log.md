@@ -9717,3 +9717,6 @@ BYND (Beyond Meat, Inc.). Too hard: Sales falling since 2021; operating losses b
 ## 2026-12-22 — BHR — Too hard (Duet)
 - BHR: Too hard. Hotel REIT, heavy losses.
 - Revisit: no revisit planned.
+
+## 2026-12-22 — MED — Too hard (Duet, loss-making staples pass)
+MED (Medifast, Inc.). Too hard: Sales down ~80% since 2022 and still losing money; trades below its ~$173M cash, but value depends on what management does with it. Not valued. Source: Webull. Details: industries/food_household/MED/.
