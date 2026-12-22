@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PINS"
+name: "Pinterest, Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # ad-funded visual search and shopping site; GAAP profit thin and swinging; heavy stock pay;
+                           # depends on Meta/Google-style ad budgets and on Apple/Google privacy rules
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2024 net income $1.86B includes a $1.57B tax valuation-allowance release. Q1 2026: bought back $1.95B of stock, partly with $985M of new debt; diluted shares 677m (Q4 2025) -> 583m (Q3 2026). Goodwill rose $100M -> $475M in 2026 (an acquisition; TODO which). Q1-Q2 2026 GAAP operating losses (restructuring/other charges, TODO)."
+
+market:
+  price: 20.46             # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 582.7  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 982.1
+  lease_liabilities: 0
+  cash: 654.3
+  short_term_investments: 815.7
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1692.7, net_income: -128.3, dividends: 0, buybacks_net: 0, equity_end: 2242.4, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 2578.0, net_income: 316.4, dividends: 0, buybacks_net: 0, equity_end: 3038.7, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2802.6, net_income: -96.0, dividends: 0, buybacks_net: 0, equity_end: 3281.7, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3055.1, net_income: -35.6, dividends: 0, buybacks_net: 0, equity_end: 3090.7, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3646.2, net_income: 1862.1, dividends: 0, buybacks_net: 0, equity_end: 4751.2, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4221.8, net_income: 416.9, dividends: 0, buybacks_net: 0, equity_end: 4745.2, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 550 # UNLEVERED. TTM free cash flow: cash from operations $1,328M - capex $66M = $1,262M; less stock
+                                 # pay ~$650M a year (TODO exact; non-cash items are larger in 2026 because of one-off charges) and
+                                 # a normal tax on profit (~$60M more than the ~$20M it pays now) -> ~$550M. GAAP operating profit
+                                 # TTM is only $196M after 2026 charges; FY2025 $320M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10               # [Inference] revenue +16% FY2025, ~+11% TTM Q3 2026; ad prices and international users growing
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85             # little capital needed; buybacks
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
