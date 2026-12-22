@@ -4109,3 +4109,10 @@ Format:
 - Price $43.29 (Webull close 2026-12-19), 4.9% yield. Owner earnings ~$700m before interest, EV/OE ~19.1x. Expected ~6.2%/yr.
 - Cash flow per share +7%/yr 2016-25; 20c test not meaningful (REIT). Main risk: new storage supply and slow home sales.
 - Write-up: industries/real_estate/CUBE/.
+## 2026-12-22 — NFG (National Fuel Gas) — Watch at $43.49 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $43.49 (20%-a-year price; intrinsic $70.31). Price $68.63 (2026-12-19); ~8.8%/yr expected.
+- Why: gas utility, pipelines and storage plus Seneca gas production; EPS $3.97 -> $7.02 FY2021-26, 20c passes (30c); but gas price
+  write-downs in FY2020 and FY2024, small free cash flow, debt-funded Ohio utility purchase.
+- Method: P/B-ROE: book $41.95, mid-cycle ROE 14%, EPS $5.80, growth 5%/4%, exit 1.4x book, MOS 35%. Webull FY2020-26.
+- Review on: Q1 FY2027 results (early Feb 2027).

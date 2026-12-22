@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends Sep 30.
+# Valued on book value and mid-cycle ROE (type financial), like the other utilities: about half the profit is regulated (gas utility,
+# pipelines and storage) and half is Seneca's Appalachian gas production, whose free cash flow after capex is small.
+ticker: NFG
+name: National Fuel Gas Company
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2026 (September years), Sep 30 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Seneca Resources gas production (Marcellus/Utica), gathering, Supply
+  pipeline and storage, and gas utilities in western New York and Pennsylvania [Reference]. FY2026 it raised ~$1.1B debt and ~$0.33B
+  of new shares, likely for the Ohio gas utility bought from CenterPoint [Reference; TODO confirm]. Gas price write-downs in FY2020
+  ($449M) and FY2024 ($516M) [Fact, Webull unusual items]. Sep 30, 2026 debt 3,948, cash 39.
+market:
+  price: 68.63
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 95.1
+balance_sheet:
+  short_term_debt: 680
+  long_term_debt: 3268
+  lease_liabilities: 0
+  cash: 39
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1546, net_income: -124, dividends: 153, buybacks_net: -162, equity_end: 1973, d_and_a: 306, capex: 716, sbc: 0}
+- {year: 2021, revenue: 1743, net_income: 364, dividends: 163, buybacks_net: 0, equity_end: 1787, d_and_a: 335, capex: 752, sbc: 0}
+- {year: 2022, revenue: 2186, net_income: 566, dividends: 168, buybacks_net: 0, equity_end: 2083, d_and_a: 370, capex: 812, sbc: 0}
+- {year: 2023, revenue: 2174, net_income: 477, dividends: 176, buybacks_net: 0, equity_end: 2969, d_and_a: 410, capex: 1010, sbc: 0}
+- {year: 2024, revenue: 1945, net_income: 78, dividends: 184, buybacks_net: 68, equity_end: 2861, d_and_a: 457, capex: 931, sbc: 0}
+- {year: 2025, revenue: 2278, net_income: 519, dividends: 188, buybacks_net: 59, equity_end: 3099, d_and_a: 457, capex: 913, sbc: 0}
+- {year: 2026, revenue: 2515, net_income: 665, dividends: 203, buybacks_net: -332, equity_end: 3988, d_and_a: 484, capex: 1091, sbc: 0}
+financial:
+  bvps: 41.95               # [Fact] equity $3,988m at Sep 30, 2026 / 95.06m shares
+  sustainable_roe: 0.14     # [Inference] ROE on start-of-year equity ~17-21% in good gas years, 2-3% in write-down years; mid-cycle ~14%
+  retention: 0.62           # [Fact] dividend $2.18 vs mid-cycle EPS ~$5.80
+  eps_normalized: 5.80      # [Inference] FY2023-26 EPS before write-downs $5.17, $5.86, $6.89, $7.02 at gas prices above mid-cycle
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.4              # [Inference] ~10x year-5 EPS at 14% ROE; mix of utility (~1.8x) and gas producer (~1.1x)
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # medium-high risk: half the profit follows gas prices
