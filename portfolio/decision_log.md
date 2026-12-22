@@ -10942,3 +10942,6 @@ Marriott Vacations Worldwide. Timeshare lender: $5.4B debt, $731M of 2025 write-
 - Price $14.89 (Webull 2026-12-22). Shrinking IT outsourcer at ~7x owner earnings. Expected ~7%/yr.
 - Main risk: revenue declines speeding up while debt stays.
 - Write-up: industries/it_services/DXC/.
+
+## 2026-12-22 — HOG — Too hard (Duet, mid/small consumer)
+HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consumer lender that Webull data can't split; sales down three years; TTM loss. Not valued. Source: Webull. Details: industries/autos/HOG/.

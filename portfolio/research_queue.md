@@ -2228,7 +2228,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-174 | ~~FIGS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $4.42 | 2026-12-22 |
 | CDS-175 | ~~SG~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-176 | ~~PII~~ | autos | neutral | Duet | done | done 2026-12-22, Watch $12.66 | 2026-12-22 |
-| CDS-177 | HOG | autos | neutral | Duet | in progress | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-177 | ~~HOG~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-178 | ~~VAC~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
 | CDS-179 | ~~W~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-180 | ~~PENN~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
