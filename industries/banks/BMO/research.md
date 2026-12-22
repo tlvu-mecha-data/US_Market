@@ -1,0 +1,33 @@
+# BMO — Bank of Montreal
+
+| | |
+|---|---|
+| Industry | banks |
+| Updated | 2026-12-22 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $103.59 (10% discount rate) |
+| Buy price (USD/share) | **$77.69** (price $145.61 on 2026-12-22) |
+| Risk / margin of safety | low, 25 |
+| ROE on start-of-year equity | ROE (Webull, CAD): FY2021 13.6%, FY2022 21.1% (hedge gain), FY2023 6.0% (hedge reversal, deal costs), FY2024 9.1%, FY2025 10.1%, FY2026 10.8%. Underlying about 10-12%. |
+| $ earned per $1 retained | Fails: book per share rose CAD 36 since FY2021, much of it from shares sold to pay for Bank of the West, while EPS rose about CAD 1. The test is distorted, but returns have clearly not improved since the deal [Inference]. |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet large non-S&P 500 lane). Sources: Webull annual financial indicators FY2021-26 (CAD per share) and Dec 22, 2026 snapshot (USD). 40-F not read: SEC site blocked.. Peers: RY (buy $101.30), TD (too hard), BNS and CM next..
+
+## 1. Business
+Canada's third-largest bank by assets: Canadian retail and business banking, BMO US (Chicago-based BMO Harris plus Bank of the West, bought Feb 2023), wealth management, and capital markets [Reference].
+
+## 2. Moat
+Canadian banking is a protected oligopoly of five big banks, which gives steady returns [Inference]. The US arm is a mid-size regional bank with no special edge; US returns have lagged.
+
+## 3. Management and red flags
+CEO Darryl White since 2017. The Bank of the West deal (US$16.3B) has so far earned below its cost of capital; buybacks restarted 2024 [Reference].
+
+## 4. Cycle and risks
+US commercial real estate and US returns; Canadian housing and consumer debt; trade tension between Canada and the US [Reference].
+
+## 5. Valuation
+Financial model: book $89.60 (USD), sustainable ROE 11.5%, normal EPS $9.40, growth 4%, exit P/B 1.4x, margin of safety 25% (low risk). Intrinsic value $103.59, buy price $77.69 vs $145.61; ~6.4% a year. Expected return at today's price: 6.4 a year.
+
+## 6. Decision
+Watch at $77.69. Solid Canadian bank, but its big US purchase keeps returns near 10-11%.

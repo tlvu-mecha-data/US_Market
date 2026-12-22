@@ -6280,3 +6280,10 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — HSTM (HealthStream) — Watch at $10.99 (Duet small cap lane)
 - Price $25.52; ~27x owner earnings ~$26m; no debt; fails 20c (6.9c). Expected ~-1%/yr at today's price.
+
+## 2026-12-22 — BMO (Bank of Montreal) — Watch at $77.69 (Duet)
+
+- Decision: Watch. Buy price $77.69. Price $145.61; ~6.4/yr expected.
+- Why: ROE ~11% after the Bank of the West purchase; 1.6x book.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
