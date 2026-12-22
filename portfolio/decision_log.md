@@ -5882,3 +5882,6 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 - Review on: Q4 2026 results (Feb 2027).
 
 Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevered (credit EBITDA ~$2.1B less capex, tax, restructuring). EV $25.9B, 27x. 2026 continuing guide: sales $7.5-7.6B, adjusted EBITDA $1.55-1.60B. Exit 16x, MOS 35% (high risk). Intrinsic $35.70. Expected ~-2.8%/yr. Fails 20-cent test (EPS $4.00 in 2019 to -$1.41 in 2025). Food Ingredients sale due by Q2 2027.
+## 2026-12-22 — SNAP — Too hard, reference buy price $3.56
+- Biggest risk: Ad competition; stock pay
+- Write-up: see the company folder (Duet tech lane).

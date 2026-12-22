@@ -611,7 +611,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T71 | ~~ZG~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $22.67 at ~$0.4B future owner earnings; close $28.22). Real-estate site; GAAP losses or ~zero profit every year after stock pay; stock down ~60% in a year (cause to check). `industries/internet_platforms/ZG/` | 2026-12-22 |
 | T72 | ~~RBRK~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $49.24 at ~$0.5B future owner earnings; close $139.40). Backup and ransomware recovery software growing ~48%; big GAAP losses, negative equity. `industries/software/RBRK/` | 2026-12-22 |
 | T73 | ~~IOT~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $11.35 (intrinsic $17.46; close $42.84, ~111x OE ~$220M, ~-7%/yr). Fleet and equipment sensors plus software; revenue +30% (TTM ~$2.0B); just turned GAAP profitable; no debt; high risk, 35% MOS. Claude Doc pending. `industries/software/IOT/` | 2026-12-22 |
-| T74 | SNAP | internet_platforms | see industry | Duet | in progress | large, not in S&P 500; no deep dive yet; Snap Inc. (tech lane claims it to avoid double work) | 2026-12-22 |
+| T74 | ~~SNAP~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Too hard (reference buy price $3.56 at ~$0.6B future owner earnings; close $5.81). Snapchat ads; GAAP losses every year after ~$1B stock pay; losses narrowing. `industries/internet_platforms/SNAP/` | 2026-12-22 |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 

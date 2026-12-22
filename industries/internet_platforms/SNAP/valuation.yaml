@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SNAP"
+name: "Snap Inc."
+industry: "internet_platforms"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year since listing (2025 loss $460M, TTM EPS -$0.09); positive cash flow only after adding back ~$1B of stock pay; owners have never earned a profit. Reference price only."
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, Q3 2026 balance sheet, snapshot TTM EPS -$0.09; Webull close 2026-12-21"
+notes: "EPS 2021-25 -$0.31, -0.89, -0.82, -0.42, -0.27; TTM -$0.09. Revenue ~5.9B in 2025 (approximate). 2025: operating cash 656, capex 219, buybacks 750. Q3 2026: cash and investments 2,771 plus long-term 184, convertible debt 3,486, equity 2,230, 1,718m shares. 52-week range $3.81-9.07."
+
+market:
+  price: 5.81
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1717.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 106
+  long_term_debt: 3380
+  lease_liabilities: 0
+  cash: 1019
+  short_term_investments: 1751
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 184
+
+history:
+  - {year: 2022, revenue: 4601, net_income: -1430, dividends: 0, buybacks_net: 997, equity_end: 2640, d_and_a: 202, capex: 129, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4606, net_income: -1322, dividends: 0, buybacks_net: 188, equity_end: 2410, d_and_a: 168, capex: 212, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 5360, net_income: -698, dividends: 0, buybacks_net: 236, equity_end: 2436, d_and_a: 158, capex: 195, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5934, net_income: -460, dividends: 0, buybacks_net: 750, equity_end: 2266, d_and_a: 164, capex: 219, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
