@@ -6649,3 +6649,7 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 - Price $50.64 (Webull close 2026-12-19), TTM EPS $4.98 (10.2x; ~$6.40 run rate without 2026 bond-sale loss and merger costs, per the Sept 2026 10-Q), book $53.27/share (0.95x), 3.9% yield. Expected ~14.7%/yr.
 - ROE 11-15% since 2021; 20c test weak (~11c from 2019). Bought One Florida Bank for cash in 2026; buying back stock.
 - Main risk: Gulf Coast hurricanes, energy-loan cycles and rate swings. Write-up: industries/banks/HWC/.
+
+## 2026-12-22 — AS (Amer Sports): Watch at $12.67
+- Price $30.50 (Dec 21 close), ~28x owner earnings, ~1%/yr expected. Medium risk, MOS 30%.
+- Owner earnings ~$600M (TTM net income $643M); growth 12% then 8%, exit 18x. Debt only leases after the 2024 IPO. Duet consumer lane (row 91s).

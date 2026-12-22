@@ -430,7 +430,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91p | ~~STLA~~ | autos | see industry | Duet | done | Too hard (cash burn, rising debt) | 2026-12-22 |
 | 91q | ~~DKNG~~ | restaurants_leisure | see industry | Duet | done | Too hard (no proven earnings) | 2026-12-22 |
 | 91r | ~~XPEV~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
-| 91s | AS | apparel_luxury | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (over ~$15B), no deep dive yet; Amer Sports (Arc'teryx, Salomon, Wilson), ~$17.7B (Duet consumer lane, part 3) | 2026-12-22 |
+| 91s | ~~AS~~ | apparel_luxury | see industry | Duet | done | Watch $12.67 (price $30.50) | 2026-12-22 |
 | 91t | ARMK | restaurants_leisure | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (over ~$15B), no deep dive yet; Aramark food and facilities services, ~$15.9B (Duet consumer lane, part 3) | 2026-12-22 |
 | 91u | MGA | autos | see industry | Duet | to do | Large US-listed consumer discretionary outside the S&P 500 (over ~$15B), no deep dive yet; Magna International auto parts, ~$15.6B (Duet consumer lane, part 3) | 2026-12-22 |
 | IM-01 | ~~BA~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard (reference 20%/yr price $50.13 vs $161.18 12-21, ~1%/yr). Losses 2019-2024 and 9M 2026; 2025 profit only from ~$9.7B asset-sale gain; debt $45.9B vs cash $20.7B; output set by FAA, 777X 2027. Research in industries/aerospace_defense/BA | 2026-12-22 |
