@@ -8253,3 +8253,9 @@ GFL Environmental (Canada, solid waste). Buy price $15.62 vs $38.45 (Dec 21 clos
 
 ## 2026-12-22 — EMA — Watch, buy price $19.90 (Duet, large industrials/materials/energy/utilities lane)
 Emera (Canada, regulated utilities, mostly Tampa Electric). Buy price $19.90 vs $50.84 (Dec 21 close), expected ~4.2%/yr. 1.75x common book for ~9% ROE (2026 adjusted EPS ~C$3.58). All-share merger with Canadian Utilities and ATCO announced Oct 2026 (Emera holders ~60%, close H2 2027); valued standalone, re-value after close. Pays ~80% of EPS, shares +25% since 2019. Medium risk, MOS 30%.
+
+## 2026-12-22 — SGC: Watch at $3.16
+
+- Decision: **Watch**, buy price $3.16 (20%/yr price; intrinsic $9.10, 30% MOS $6.37). Price $13.78 (Dec 21 close), ~-2%/yr expected.
+- Why: uniforms, promo products and call centres; operating profit $51M (2020) down to $13M (2025); fails retained earnings test; ~17x owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).
