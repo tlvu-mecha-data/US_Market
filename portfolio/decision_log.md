@@ -4493,3 +4493,17 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 - EV-related write-downs $747M (2024) and $925M (2025); GAAP EPS $4.44 (2018) → $1.28 (2025); 20c fails. Net debt ~$1.4B.
 - Review on: Q4 2026 results (Feb 2027). Research: `industries/autos/BWA/`.
 Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 split. BVPS $29.11, ROE ~10%, 2026 adjusted EPS $2.85-2.91, growth near top of 5-7%. Fair P/B 1.03x, intrinsic $29.90, MOS 30%. Expected ~7.6%/yr. 20-cent test borderline (~23c since split). Risks: low allowed ROEs, regulators, $53B debt.
+## 2026-12-22 — EG (Everest Group) — Watch at $300.09 (Duet)
+
+- Decision: Watch. Buy price $300.09 (20%-a-year price; intrinsic $512 less 35% is $333.02). Price $391.17; ~13.2%/yr expected.
+- Why: reinsurer near book (1.03x), retained test 27.9c passes; but casualty reserve charges 2024-25, catastrophe risk,
+  10-yr ROE ~10%, softening reinsurance prices.
+- Method: P/B-ROE, book $381.07, normal ROE 12% (EPS ~$45.70), growth 4%, exit 1.1x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — DOC (Healthpeak) — Watch at $2.69 (Duet)
+
+- Decision: Watch. Buy price $2.69 (20%-a-year price; intrinsic $11.92 less 35% is $7.75). Price $20.34; ~4%/yr expected.
+- Why: medical offices are sticky, but lab oversupply, 2% growth, debt $9.4B plus $2.9B minority interest; GAAP profit ~0.
+- Method: EV/owner earnings ~$1.45B before interest, growth 2%, 90% paid out, exit 15x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).

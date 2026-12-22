@@ -621,11 +621,11 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-34 | ~~HST~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.98 (intrinsic $21; price $23.85, 16.3x EV/OE ~$1.25B, ~4%/yr). Luxury hotels, low debt, cyclical | 2026-12-22 |
 | 82-35 | ~~INVH~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.96 (intrinsic $21; price $27.12, 18.4x EV/OE ~$1.35B, ~7.7%/yr). Single-family rentals; FTC 2024 fee settlement | 2026-12-22 |
 | 82-36 | ~~AIZ~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $170.21 (intrinsic $262; price $300.49, 2.47x book, ~5.8%/yr). Device protection/warranties; customer concentration | 2026-12-22 |
-| 82-37 | EG | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Everest Group, reinsurer, $14B | 2026-12-22 |
-| 82-38 | DOC | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Healthpeak, healthcare REIT, $14B | 2026-12-22 |
+| 82-37 | ~~EG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $300.09 (intrinsic $512; price $391.17, 1.03x book, ~13.2%/yr). Reinsurer; reserve charges 2024-25, cat risk; 20c passes | 2026-12-22 |
+| 82-38 | ~~DOC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.69 (intrinsic $12; price $20.34, 17.9x EV/OE ~$1.45B, ~4%/yr). Medical office + lab glut; debt + $2.9B minority interest | 2026-12-22 |
 | 82-39 | ~~MAA~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $56.21 (intrinsic $96; price $118.34, 17.4x EV/OE ~$1.13B, ~8.4%/yr). Sun Belt apartments, supply wave easing | 2026-12-22 |
-| 82-40 | WY | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Weyerhaeuser, timber REIT, $13B | 2026-12-22 |
-| 82-41 | ERIE | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Erie Indemnity, insurance manager, $13B | 2026-12-22 |
+| 82-40 | WY | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Weyerhaeuser, timber REIT, $13B | 2026-12-22 |
+| 82-41 | ERIE | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: Erie Indemnity, insurance manager, $13B | 2026-12-22 |
 | 82-42 | REG | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Regency Centers, grocery centre REIT, $13B | 2026-12-22 |
 | 82-43 | UDR | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: UDR, apartment REIT, $12B | 2026-12-22 |
 | 82-44 | GL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Globe Life, life/health insurer, $11B | 2026-12-22 |

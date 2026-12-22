@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: EG
+name: Everest Group, Ltd.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metrics); Webull Dec 22 snapshot (book $381.07, TTM EPS $47.31, price)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Bermuda reinsurer (property cat, casualty, specialty); sold its retail commercial insurance renewal rights to AIG in 2025 after large casualty reserve
+  charges [Reference]. 10-yr ROE avg 9.7%, worst -1.5%; 2025 11.5%. Normal ROE 12% x book = ~$45.70 [Inference].
+market:
+  price: 391.17
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 37
+history:
+- year: 2015
+  net_income: 977.9
+  dividends: 175.1
+  buybacks_net: 0
+  equity_end: 7608.6
+- year: 2016
+  net_income: 792.4
+  dividends: 195.4
+  buybacks_net: 0
+  equity_end: 8075.4
+- year: 2017
+  net_income: 272.6
+  dividends: 207.2
+  buybacks_net: 0
+  equity_end: 8340.7
+- year: 2018
+  net_income: -125.8
+  dividends: 216.2
+  buybacks_net: 0
+  equity_end: 7860.8
+- year: 2019
+  net_income: 766.4
+  dividends: 234.3
+  buybacks_net: 0
+  equity_end: 9132.9
+- year: 2020
+  net_income: 262.0
+  dividends: 249.0
+  buybacks_net: 0
+  equity_end: 9726.0
+- year: 2021
+  net_income: 1379.0
+  dividends: 247.0
+  buybacks_net: 0
+  equity_end: 10139.0
+- year: 2022
+  net_income: 597.0
+  dividends: 255.0
+  buybacks_net: 0
+  equity_end: 8441.0
+- year: 2023
+  net_income: 2517.0
+  dividends: 288.0
+  buybacks_net: 0
+  equity_end: 13202.0
+- year: 2024
+  net_income: 1373.0
+  dividends: 334.0
+  buybacks_net: 0
+  equity_end: 13875.0
+- year: 2025
+  net_income: 1591.0
+  dividends: 335.0
+  buybacks_net: 0
+  equity_end: 15461.0
+financial:
+  bvps: 381.07
+  sustainable_roe: 0.12
+  retention: 0.6
+  eps_normalized: 45.7
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

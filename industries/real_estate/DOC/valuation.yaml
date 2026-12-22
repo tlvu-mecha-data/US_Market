@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: net income $17M + minority $19M + 85% of D&A $299M ($254M) + interest $84M = ~$374M a quarter = ~$1.50B; AFFO ~$1.55/share x 690M + ~$0.34B interest = ~$1.41B. Used $1.45B.
+ticker: DOC
+name: Healthpeak Properties, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull Q3 2026 income and balance sheet; Webull price (no SEC cache under ticker DOC)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Healthcare REIT: outpatient medical buildings (merged with Physicians Realty 2024), life-science lab campuses (Boston, San Francisco, San Diego), senior-living
+  CCRCs. Minority interest $2.94B (DownREIT/OP units) counted at book in EV.'
+market:
+  price: 20.34
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 690
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 9382
+  lease_liabilities: 0
+  cash: 514
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 2939
+  non_operating_assets: 0
+history:
+- year: 2026  # Q3 2026 x 4 (Webull), rough
+  revenue: 3284.0
+  net_income: 68.0
+  d_and_a: 1196.0
+assumptions:
+  normalized_owner_earnings: 1450
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
