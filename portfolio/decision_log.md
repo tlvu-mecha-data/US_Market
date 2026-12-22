@@ -3869,3 +3869,9 @@ Format:
 ## 2026-12-22 — OPCH (Option Care Health) — Watch, buy price $10.59 (Duet)
 - Price $31.49 (close 2026-12-21). Unlevered owner earnings ~$260m [Inference], EV/OE ~21.5x. Intrinsic ~$23.41. Expected ~1%/yr.
 - Borderline pass on 20-cent test (~22c from 2021). Main risk: gross margin sliding (~23% to ~19%) as drug mix shifts.
+
+## 2026-12-22 — QLYS (Qualys) — Watch, buy price $100 (Duet)
+- Price: $233.96  Buy price: $100  Intrinsic value: $133
+- Thesis: debt-free security software with 34% margins after stock pay; all cash to buybacks; EPS up ~4x since 2018.
+- Biggest risk: ~38x owner earnings for ~8-10% growth; bundling by bigger platforms.
+- Write-up: industries/software/QLYS/research.md (Duet mid/small cap tech lane).

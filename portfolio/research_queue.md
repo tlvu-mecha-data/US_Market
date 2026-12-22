@@ -808,8 +808,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M14 | ~~AEIS~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy price $101 (price $231.38, ~1%/yr; cyclical peak) | 2026-12-22 |
 | M15 | ~~ESTC~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (no owner earnings after stock pay ~24% of revenue) | 2026-12-22 |
 | M16 | ~~DUOL~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $55 (price $177.41, ~-5%/yr; growth slowing, AI risk) | 2026-12-22 |
-| M17 | QLYS | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; QUALYS, INC., $8.2B | 2026-12-22 |
-| M18 | AMKR | semiconductors | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; AMKOR TECHNOLOGY, INC., $8.0B | 2026-12-22 |
+| M17 | ~~QLYS~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $100 (price $233.96, ~-1%/yr; ~38x for ~9% growth) | 2026-12-22 |
+| M18 | AMKR | semiconductors | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; AMKOR TECHNOLOGY, INC., $8.0B | 2026-12-22 |
 | M19 | BB | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BLACKBERRY Ltd, $7.8B | 2026-12-22 |
 | M20 | YOU | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Clear Secure, Inc., $7.5B | 2026-12-22 |
 | M21 | CVLT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; COMMVAULT SYSTEMS INC, $7.4B | 2026-12-22 |
