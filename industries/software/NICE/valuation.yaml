@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NICE"
+name: "NICE Ltd."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, 2026 quarters and Q3 2026 balance sheet (USD); Nasdaq ADR close 2026-12-21 (1 ADS = 1 share)"
+notes: "Revenue ($m) 2021-25: 1,921, 2,181, 2,378, 2,735, 2,945; 2026 quarters 769, 782, 791. Net income 200, 265, 337, 439, 612; 2026 quarters 47 (large tax charge), 83, 95. Operating income 2026 quarters 127, 104, 121 vs ~161 average in 2025. 2025: operating cash 717, capex 94, buybacks 488, convertible debt repaid 460. Sep 2026: cash 351, no debt, goodwill 2,438, equity 3,846; 58.4m shares. 52-week range $83.10-135.55."
+
+market:
+  price: 89.54
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 59.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 312
+  short_term_investments: 39
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1921, net_income: 200, dividends: 0, buybacks_net: 69, equity_end: , d_and_a: 184, capex: 67, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2181, net_income: 265, dividends: 0, buybacks_net: 144, equity_end: , d_and_a: 177, capex: 82, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2378, net_income: 337, dividends: 0, buybacks_net: 286, equity_end: , d_and_a: 167, capex: 84, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2735, net_income: 439, dividends: 0, buybacks_net: 366, equity_end: , d_and_a: 205, capex: 100, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2945, net_income: 612, dividends: 0, buybacks_net: 488, equity_end: , d_and_a: 199, capex: 94, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 380
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

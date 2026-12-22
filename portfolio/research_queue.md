@@ -710,9 +710,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T111 | ~~LUMN~~ | telecom_cable | see industry | Duet | done | Shrinking legacy telecom; negative equity |  |
 | T112 | ~~IREN~~ | software | see industry | Duet | done | Speculative; losses |  |
 | T113 | ~~BILI~~ | internet_platforms | see industry | Duet | done | China video community; first profit 2025 |  |
-| T114 | NICE | software | see industry | Duet | in progress | NICE Ltd (~$5.2B) |  |
+| T114 | ~~NICE~~ | software | see industry | Duet | done | Contact-center software; profitable, no debt; AI threat |  |
 | T115 | ~~WULF~~ | software | see industry | Duet | done | Speculative; losses |  |
-| T116 | LBTYA | telecom_cable | see industry | Duet | to do | Liberty Global (~$4.1B) |  |
+| T116 | LBTYA | telecom_cable | see industry | Duet | in progress | Liberty Global (~$4.1B) |  |
 | T117 | ~~RGTI~~ | tech_hardware | see industry | Duet | done | Speculative; losses |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
