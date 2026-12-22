@@ -8527,3 +8527,9 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 - Price $21.55 (Webull 2026-12-22). Owner earnings ~$220M; EV ~$3.0B (~14x); buy price = safety-margin price because of the debt. Expected ~0%/yr.
 - Main risk: heavy debt on a business whose largest product, checks, is shrinking.
 - Write-up: industries/media_entertainment/DLX/.
+
+## 2026-12-22 — TLYS: Too hard
+
+- Decision: **Too hard** (unpredictable). Price $2.67 (Dec 21 close). Reference buy price $1.44.
+- Why: three straight loss years; earnings can't be estimated 5-10 years out; no debt is the one strength.
+- Plain-English doc: pending (Claude Docs daily limit).

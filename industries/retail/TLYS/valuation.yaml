@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TLYS"
+name: "Tilly's, Inc."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: lost money in FY2021, FY2024, FY2025 and FY2026 (about $98M in total over the last three years); only back to a small profit in 2026; we can't estimate earnings 5-10 years out"
+risk: high                 # teen apparel mall retailer, losses 3 straight years, sales down from $776M to $554M
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026, quarters Q4 FY2026-Q3 FY2027, balance sheets, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 8). West-coast teen apparel, shoes and accessories retailer, ~240 mall and outlet stores plus online [Reference]. Revenue $776M (FY2022) to $554M (FY2026); operating profit $88M (FY2022), then -$31M, -$50M, -$19M; last four quarters about +$5.5M [Fact, Webull]. No debt, cash and investments $54M (Oct 2026); store leases are the main liability (~$113M non-current other liabilities) [Fact, Webull; Inference that most is leases]."
+
+market:
+  price: 2.67              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 31.03  # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0       # store leases treated as operating costs (rent is in SG&A)
+  cash: 34.6
+  short_term_investments: 19.7
+  operating_cash_needed: 20  # [Inference] seasonal inventory build
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 531.3, net_income: -1.1, dividends: 29.7, buybacks_net: 0, equity_end: 160.6, d_and_a: 19.1, capex: 8.5, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2022, revenue: 775.7, net_income: 64.2, dividends: 61.6, buybacks_net: -9.6, equity_end: 174.7, d_and_a: 16.8, capex: 13.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 672.3, net_income: 9.7, dividends: 0, buybacks_net: 10.7, equity_end: 176.8, d_and_a: 14.1, capex: 15.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 623.1, net_income: -34.5, dividends: 0, buybacks_net: -0.4, equity_end: 144.9, d_and_a: 12.8, capex: 14.0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 569.5, net_income: -46.2, dividends: 0, buybacks_net: -0.3, equity_end: 100.9, d_and_a: 12.8, capex: 8.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 553.6, net_income: -17.5, dividends: 0, buybacks_net: 0, equity_end: 85.1, d_and_a: 10.6, capex: 4.7, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4.0   # UNLEVERED [Inference]. Operating profit over FY2021-TTM averages about zero; we assume a
+                                   # recovered ~$5M after tax-loss carryforwards, with capex about equal to D&A. Reference only.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.00
+  growth_6_10: 0.00
+  terminal_growth: 0.00
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

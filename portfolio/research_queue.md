@@ -1685,8 +1685,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-125 | ~~ARKO~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
 | CDS-126 | ~~ELA~~ | retail | neutral | Duet | done | done 2026-12-22, Watch $4.70 | 2026-12-22 |
 | CDS-127 | ~~LE~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (new structure) | 2026-12-22 |
-| CDS-128 | TLYS | apparel_luxury | neutral | Duet | in progress | Next group 8 (added 2026-12-22, coordinator note: US under $1B profitable, not in queue; skipped under ~$50M: CRWS, RAVE, GTIM): Tilly's (teen apparel stores), $0.08B | 2026-12-22 |
-| CDS-129 | CPHC | restaurants_leisure | neutral | Duet | to do | Next group 8 (added 2026-12-22, coordinator note: US under $1B profitable, not in queue; skipped under ~$50M: CRWS, RAVE, GTIM): Canterbury Park (racetrack, card casino, land), $0.08B | 2026-12-22 |
+| CDS-128 | ~~TLYS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
+| CDS-129 | CPHC | restaurants_leisure | neutral | Duet | in progress | Next group 8 (added 2026-12-22, coordinator note: US under $1B profitable, not in queue; skipped under ~$50M: CRWS, RAVE, GTIM): Canterbury Park (racetrack, card casino, land), $0.08B | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
