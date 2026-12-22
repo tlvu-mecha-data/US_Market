@@ -52,3 +52,7 @@ See valuation.md. EV ~$1.0B (market value ~$1.26B + $7M debt − ~$80M excess ca
 **Watch.** A cheap, growing, cash-rich browser business; close to the buy price but tied to search-partner deals. Main risk: losing or renegotiating search-partner deals.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 20-F): revenue $614.8M, operating profit $90.1M after $31.3M stock pay, free cash flow $97.7M; cash $155.5M, no borrowings (leases $8.4M); OPay stake carried at $294.6M (model counts 60% of the Q3 2026 $308M); diluted shares 91.0M for FY2025 vs 90.5M used. Owner earnings rest on the higher TTM operating profit (~$118M) as revenue grew ~16%; on FY2025 alone they would be ~$81M, so the price leans on 2026 holding up. Buy price $13.38 held.
