@@ -3781,3 +3781,8 @@ Format:
 ## 2026-12-22 — ESTC (Elastic) — Too hard (Duet)
 - Price: $80.70. Reason: no owner earnings after stock pay (~24% of revenue); GAAP operating profit ~zero; FY2026 profit was a tax release.
 - Look again: GAAP operating margin above ~10% with stock pay below ~15% of revenue.
+
+## 2026-12-22 — AMH (American Homes 4 Rent) — Watch, buy price $13.87 (Duet)
+- Price $33.02 (Webull close 2026-12-19). Owner earnings ~$950m before interest, EV/OE ~19.8x. Expected ~6.6%/yr.
+- Cash flow per share +8.3%/yr 2016-25; 20c test not meaningful (REIT). FTC fee settlement 2024 [Reference].
+- Main risk: laws against large investors owning houses; insurance and tax costs. Write-up: industries/real_estate/AMH/.
