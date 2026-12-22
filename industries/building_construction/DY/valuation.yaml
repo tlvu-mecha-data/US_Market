@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends late January.
+# OE basis: [Inference] FY2027 (to Jan 2027) operating profit ~600 (503 in the first nine months + ~100 guided Q4) + ~120 deal
+# amortisation = ~720 x (1-0.24) = ~547 - ~40 stock pay = ~510; trimmed to ~480 because management guides fiber-to-the-home
+# revenue down more than 10% in FY2028 [Reference]. Capex (~250) about equals depreciation before deal amortisation.
+ticker: DY
+name: Dycom Industries, Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2026 (January years), quarters to Q3 FY2027, Oct 31 2026 balance sheet, Webull price and news; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds and maintains telecom networks (fiber to homes, long-haul fiber,
+  data-center links, wireless) for AT&T, Lumen, Verizon, Comcast, Charter and others [Reference]. Borrowed ~$1.9B in FY2026 for a
+  purchase [Fact]. Q3 FY2027 revenue $2.056B (+42%); stock fell from a 52-week high of $566 to ~$178 after soft Q4 guidance, an
+  FY2028 fiber-to-home slowdown and weak Q3 operating cash flow ($14M) [Reference, Benzinga via Webull, Nov 24-30 2026].
+  Oct 31, 2026 debt 2,819, cash 203.
+market:
+  price: 181.07
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 30.2
+balance_sheet:
+  short_term_debt: 48
+  long_term_debt: 2771
+  lease_liabilities: 0
+  cash: 203
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 3199, net_income: 34, dividends: 0, buybacks_net: 101, equity_end: 860, d_and_a: 176, capex: 58, sbc: 0}
+- {year: 2022, revenue: 3131, net_income: 49, dividends: 0, buybacks_net: 105, equity_end: 810, d_and_a: 153, capex: 157, sbc: 0}
+- {year: 2023, revenue: 3808, net_income: 142, dividends: 0, buybacks_net: 44, equity_end: 920, d_and_a: 144, capex: 201, sbc: 0}
+- {year: 2024, revenue: 4176, net_income: 219, dividends: 0, buybacks_net: 49, equity_end: 1110, d_and_a: 163, capex: 218, sbc: 0}
+- {year: 2025, revenue: 4702, net_income: 233, dividends: 0, buybacks_net: 74, equity_end: 1310, d_and_a: 199, capex: 250, sbc: 0}
+- {year: 2026, revenue: 5546, net_income: 281, dividends: 0, buybacks_net: 32, equity_end: 1640, d_and_a: 270, capex: 241, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 480
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
