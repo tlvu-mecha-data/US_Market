@@ -1,0 +1,49 @@
+# VNT — Vontier Corporation
+
+| | |
+|---|---|
+| Industry | industrial_machinery (fuel dispensers, mechanics' tools, car-wash and fleet software) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $37.73 |
+| Buy price (USD/share) | **$17.94** (20%-a-year price; intrinsic less 30% is $26.41; close $42.95 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity | ~48% (small equity after the 2020 debt-funded spin-off payout; equity years approximate) |
+| $ earned per $1 retained | Fails: net income flat at ~$400M since 2021; EPS grew only through buybacks |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2020-2025, quarters to Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** fuel dispensers and gas-station payment software (Gilbarco), tools sold to mechanics from vans (Matco),
+  car-wash and fleet software [Reference].
+- **What is good:** steady ~19% operating margin, little capex (~$70M a year), cash spent on buybacks: shares ~170M (2021) to
+  ~135M [Fact].
+- **What holds it back:** revenue flat at ~$3.0B since 2021 and net income flat at ~$400M; fuel dispensing faces a slow shift to
+  electric cars; $1.9B debt vs $0.26B cash [Fact/Inference].
+- **Valuation:** owner earnings ~$465M; EV ~$7.4B = ~16x. At 3% growth and a 13x exit: intrinsic $37.73, 20%-a-year price
+  **$17.94**; expected return at $42.95 is ~4.7% a year [Inference].
+
+## 1. Numbers
+
+| Year | Revenue | Operating profit | Net income | EPS | CFO | Capex |
+|---|---|---|---|---|---|---|
+| 2021 | 2,991 | 586 | 413 | 2.43 | 481 | 48 |
+| 2022 | 3,184 | 578 | 401 | 2.49 | 321 | 60 |
+| 2023 | 3,095 | 578 | 377 | 2.42 | 455 | 60 |
+| 2024 | 2,979 | 574 | 422 | 2.75 | 428 | 83 |
+| 2025 | 3,076 | 565 | 406 | 2.76 | 511 | 70 |
+| TTM Q3 2026 | 3,053 | 507 | 344 | 2.44 | | |
+
+[Fact: Webull; USD millions except per share. TTM operating profit is after $74M of one-off costs in Q2 2026.]
+
+## 2. Valuation (detail in `valuation.md`)
+
+EV/owner earnings: OE ~$465M; growth 3%; exit 13x; buy price = lower of intrinsic less 30% and the 20%-a-year price → **$17.94**.
+
+## 3. Verdict
+
+**Watch.** A cash-generating but flat business priced at ~16x owner earnings; buybacks lift EPS but there is no growth underneath.
+Review on Q4 2026 results (Feb 2027).

@@ -5454,3 +5454,10 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
 - Price $18.27 (close 2026-12-21); ~8%/yr on our numbers. EV ~9x owner earnings ~$390m, but sales shrinking since 2021, debt $1.93B, negative equity, MLM regulatory risk; MOS 40%. Fails 20c.
 
 Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unlevered (2026 adjusted EPS $4.49-4.52; FCF >105% of GAAP); EV ~$29.9B = 26.0x. Growth 7%/6%, exit 18x, MOS 30% (low risk). Expected ~3.2%/yr. 20-cent test too short (spun Oct 2023).
+## 2026-12-22 — VNT (Vontier) — Watch at $17.94 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $17.94 (20%-a-year price; intrinsic $37.73). Price $42.95 (2026-12-19); ~4.7%/yr expected.
+- Why: fuel dispensers, Matco tools, car-wash software; ~19% margin, low capex, heavy buybacks; revenue and net income flat since
+  2021, retained test fails; $1.9B debt.
+- Method: EV/owner earnings ~$465M; EV ~$7.4B = ~16x; growth 3%, exit 13x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

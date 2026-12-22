@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 507 + one-off costs 74 = ~581 x (1-0.24) = ~441 + deal amortisation
+# ~55 (est., D&A 125 less depreciation ~70) - stock pay ~30 (est.) = ~465. Capex (~70) about equals depreciation.
+ticker: VNT
+name: Vontier Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years before 2026 approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Fuel dispensers and station software (Gilbarco), mechanics' tools sold
+  from vans (Matco), car-wash and fleet software [Reference]. Spun off from Fortive in 2020 with debt. Debt 1,901 vs cash 258 at Q3 2026;
+  shares 170M (2021) to ~135M.
+market:
+  price: 42.95
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 135
+balance_sheet:
+  short_term_debt: 306
+  long_term_debt: 1595
+  lease_liabilities: 0
+  cash: 258
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 6
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2991, net_income: 413, dividends: 13, buybacks_net: -8, equity_end: 650, d_and_a: 88, capex: 48, sbc: 0}
+- {year: 2022, revenue: 3184, net_income: 401, dividends: 16, buybacks_net: 326, equity_end: 700, d_and_a: 119, capex: 60, sbc: 0}
+- {year: 2023, revenue: 3095, net_income: 377, dividends: 16, buybacks_net: 64, equity_end: 1000, d_and_a: 125, capex: 60, sbc: 0}
+- {year: 2024, revenue: 2979, net_income: 422, dividends: 15, buybacks_net: 208, equity_end: 1150, d_and_a: 127, capex: 83, sbc: 0}
+- {year: 2025, revenue: 3076, net_income: 406, dividends: 15, buybacks_net: 290, equity_end: 1250, d_and_a: 125, capex: 70, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 465
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
