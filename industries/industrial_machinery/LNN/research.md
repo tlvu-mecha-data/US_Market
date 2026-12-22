@@ -45,3 +45,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch, close.** A sound, cash-rich niche leader at a fair price; buy at $69.30 or below.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] FY2026 results release (year to Aug 31, 2026): revenue $635.9M, net earnings $55.7M, diluted EPS $5.33 on 10.44M shares; cash $189.8M, long-term debt $114.8M, none current; operating leases $18.1M long-term; operating cash flow $74.9M, capex $40.2M, stock pay $5.6M, buybacks $80.7M, dividends $15.4M. About $70M of an $80M one-off Middle East project was delivered in FY2026. Changes: leases 0 → 18 counted as debt, shares 10.3 → 10.4. Owner earnings $68M kept (normal net income ~$65M over FY2022-26 already includes stock pay).
+
+Result: buy price $69.30 → $66.90 (intrinsic $107.32 → $104.56; return at today's price 12.4% → 11.6%).

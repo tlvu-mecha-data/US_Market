@@ -42,3 +42,9 @@ See valuation.md (USD at 5.73 BRL).
 ## 3. Verdict
 
 **Watch.** Cheap on earnings and book, with Brazil state-control risk. Buy price $1.49 (about 24% below today).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Cemig 4Q25 results release: 2025 net profit R$4.90B (matches Webull), but adjusted net profit only R$4.15B; the gap is mostly a R$1.27B one-off gain from remeasuring post-employment (pension and health) obligations, plus gains on asset sales. Gross debt R$19.47B, cash and securities R$2.66B, net debt R$16.80B (2.3x adjusted EBITDA). Capex R$6.63B in 2025 and R$6.73B planned for 2026 (R$43.7B for 2026-30), far above depreciation, so growth is funded by debt and retained profit. 2025 payout R$3.51B. Changes: normal EPS BRL 1.75 → 1.45 (R$4.15B / 2,860.7M shares; $0.305 → $0.253 at 5.73), sustainable ROE 15% → 14%. The 20-F itself was not opened here.
+
+Result: buy price $1.49 → $1.44 (intrinsic $3.59 → $2.92; return at today's price 11.9% → 10.9%).

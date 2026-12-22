@@ -10184,3 +10184,14 @@ CHA (Chagee, Chinese tea chain). Buy $10.63 vs $14.17, expected ~11%/yr. Owner e
 ## 2026-12-22 — IPDN — Too hard (Duet)
 - IPDN: Too hard. Loss-making micro cap under $0.1B.
 - Revisit: no revisit planned.
+## 2026-12-22 — IOSP — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results release (8-K): no debt, cash $252M, but $47M of leases now counted; 24.8M shares. Buy price $59.74 → $58.32.
+
+## 2026-12-22 — ZTO — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (6-K): cash, investments, bank loans and convertible bonds match; $30M of leases added; share count kept at 763M because the converts are counted as debt. Buy price $15.68 → $15.64.
+
+## 2026-12-22 — LNN — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the FY2026 results release: cash, debt and profit match; $18M of leases added; 10.4M shares. Buy price $69.30 → $66.90.
+
+## 2026-12-22 — CIG — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the 4Q25 results release: 2025 adjusted profit R$4.15B vs reported R$4.90B (one-off pension gain), so normal EPS cut to BRL 1.45. Buy price $1.49 → $1.44.

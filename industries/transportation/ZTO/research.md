@@ -61,3 +61,9 @@ See valuation.md. 11% discount rate and 40% margin of safety for China and struc
 ## 6. Verdict
 
 **Watch, buy price $15.68 vs $20.23.** Expected ~11.9%/yr; needs a ~22% fall to reach the buy price.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (6-K Ex. 99.1, Nov 2026; RMB6.7045 per US$): cash RMB8.65B, short-term investments RMB19.18B, long-term investments RMB8.62B (not counted), short-term bank loans RMB9.31B, convertible bonds RMB10.07B, operating leases RMB0.20B, non-controlling interests RMB0.11B; 763.4M shares issued, 748.9M outstanding; Q3 basic shares 757.3M, diluted 807.2M (the extra ~50M are the convertible bonds, which we already count as debt, so we keep 763M); nine-month adjusted net income RMB8.03B, stock pay RMB0.22B; US$1.5B buyback to Mar 2028 with US$1.1B left. Change: leases 0 → $30M counted as debt. Everything else matched.
+
+Result: buy price $15.68 → $15.64 (intrinsic $27.27 → $27.23; return at today's price 11.9% → 11.9%).

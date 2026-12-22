@@ -45,3 +45,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch, close.** A debt-free niche chemical maker at a fair price; buy at $59.74 or below.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release (8-K Ex. 99.1, Nov 2026): cash $251.9M, no debt, operating leases $47.3M ($13.5M current + $33.8M long-term), equity $1,380M; diluted shares 24.74M in Q3 (24.80M for nine months); nine-month net income $93.0M, stock pay $5.2M, capex $42.4M plus $5.1M software, buybacks $13.5M, dividends $22.7M; no acquisitions. Nine-month operating cash flow was only $42.2M, which we will watch [Inference: working capital]. Changes: leases 0 → 47 now counted as debt, shares 25.0 → 24.8. Owner earnings $140M kept. The 10-K itself was not opened (SEC site blocked here); the 8-K exhibit was read.
+
+Result: buy price $59.74 → $58.32 (intrinsic $94.73 → $93.60; return at today's price 12.5% → 12.1%).

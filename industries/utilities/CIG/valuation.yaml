@@ -9,7 +9,7 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements 2020-2025 (BRL), Sep 2026 balance sheet, Webull price; FRED USD/BRL
+source: Webull annual statements 2020-2025 (BRL), Sep 2026 balance sheet, Webull price; FRED USD/BRL; checked 2026-12-22 against the company 4Q25 results release (ri.cemig.com.br)
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Electricity distribution, generation (mostly hydro) and
   transmission in Minas Gerais, Brazil; controlled by the state of Minas Gerais [Reference]. Profitable every year 2020-2025 and pays
   out most of its profit [Fact]. Q3 2026 debt BRL 25.4B, equity 30.7B.
@@ -34,9 +34,9 @@ history:
 - {year: 2025, revenue: 7461, net_income: 855, dividends: 836, buybacks_net: 0, equity_end: 5200, d_and_a: 210, capex: 0, sbc: 0}
 financial:
   bvps: 1.874               # [Fact] equity BRL 30,718m at 30 Sep 2026 / 2,860.7m shares / 5.73
-  sustainable_roe: 0.15     # [Inference] ROE on start-of-year equity ~17-26% 2023-25 incl. gains; ~15% without them
+  sustainable_roe: 0.14   # [Inference] ROE on start-of-year equity ~17-26% 2023-25 incl. gains; ~15% without them
   retention: 0.2            # [Fact] dividends BRL ~1.68 vs EPS 1.71 in 2025; most profit paid out
-  eps_normalized: 0.305     # [Inference] EPS ~BRL 1.75 / 5.73
+  eps_normalized: 0.253   # [Inference] EPS ~BRL 1.75 / 5.73
   growth_1_5: 0.03
   growth_6_10: 0.03
   terminal_growth: 0.03
