@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (CNY figures converted at 7.0 CNY per USD, the rate implied by Webull's USD EPS).
+# Price: USD per ADS. Shares: millions of ADS-equivalents (1 ADS = 1 Class A share), diluted.
+
+ticker: "DAO"
+name: "Youdao, Inc."
+industry: "business_services"
+type: operating
+status: too_hard
+too_hard_reason: "Unpredictable: operating losses 2020-2023 (CNY 0.5-1.0B a year), small profit only since 2024; Chinese rules on paid tutoring changed the business in 2021; negative equity and loans from controlling owner NetEase"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 (CNY), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, price. 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 10). Chinese learning services (online courses, Youdao Dictionary), smart learning devices and online advertising; majority-owned by NetEase [Reference]. Revenue CNY 2.5B (2020) to 5.9B (2025); operating profit CNY -800M (2020), -958M, -786M, -511M (2023), then 147M (2024), 195M (2025); last four quarters CNY 263M (~$38M) [Fact, Webull]. Debt CNY 1.56B (Webull; mostly short- and long-term loans [Inference: from NetEase]), cash and investments CNY 0.60B, equity CNY -1.77B (Sep 2026) [Fact, Webull]."
+
+market:
+  price: 16.31             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 121.1  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CNY / 7.0"
+  short_term_debt: 106.9
+  long_term_debt: 115.3
+  lease_liabilities: 0
+  cash: 50.1
+  short_term_investments: 34.9
+  operating_cash_needed: 30    # [Inference]
+  minority_interest: 4.0
+  non_operating_assets: 6.4    # long-term investments CNY 45M
+
+history:
+  - {year: 2021, revenue: 573.7, net_income: -142.2, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 716.2, net_income: -103.9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 3.7, other_adjustments: 0}
+  - {year: 2023, revenue: 769.9, net_income: -78.6, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 8.1, other_adjustments: 6.3}
+  - {year: 2024, revenue: 803.7, net_income: 11.7, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 11.6, other_adjustments: 0}
+  - {year: 2025, revenue: 844.1, net_income: 15.3, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 12.5, other_adjustments: 3.8}
+
+assumptions:
+  normalized_owner_earnings: 40    # UNLEVERED [Inference], reference only. Operating profit last four quarters ~$38M, little tax;
+                                   # assumes slow improvement. D&A about equal to capex (TODO: need cash flow).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.10
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
