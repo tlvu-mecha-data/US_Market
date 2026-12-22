@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] GAAP operating profit before the "unusual" line (write-downs,
+# losses on businesses sold, restructuring) was 1,456, 1,805, 1,450, 1,713, 1,609 in 2021-25; TTM to Sep 2026 ~1,140 as
+# roofing and doors weakened. Normal ~1,400 x (1-0.25) = ~1,050 + amortisation of deal intangibles after tax ~110 (Masonite)
+# - capex above depreciation ~100 = ~1,060, rounded to 1,050. Stock pay is inside GAAP operating profit.
+ticker: OC
+name: Owens Corning
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+notes: Duet revisit of a Too hard name (2026-12-22). Roofing shingles, insulation and (since the 2024 Masonite deal) doors;
+  sold most of its glass-fiber reinforcement business in 2025. Charges 1,028 (2020), 1,249 (2025), 441 (Q3 2026). Debt 4.89B,
+  cash 0.18B (Sep 2026). Shares cut from 109M (2020) to 77M.
+market:
+  price: 128.92
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 78.7
+balance_sheet:
+  short_term_debt: 641
+  long_term_debt: 4250
+  lease_liabilities: 0
+  cash: 179
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 38
+  non_operating_assets: 0
+history:
+- {year: 2019, revenue: 7160, net_income: 405, dividends: 95, buybacks_net: 61, equity_end: 4631, d_and_a: 457, capex: 447, sbc: 0}
+- {year: 2020, revenue: 7055, net_income: -383, dividends: 104, buybacks_net: 318, equity_end: 3901, d_and_a: 493, capex: 307, sbc: 0}
+- {year: 2021, revenue: 8498, net_income: 995, dividends: 108, buybacks_net: 570, equity_end: 4296, d_and_a: 502, capex: 416, sbc: 0}
+- {year: 2022, revenue: 9761, net_income: 1241, dividends: 136, buybacks_net: 795, equity_end: 4575, d_and_a: 531, capex: 446, sbc: 0}
+- {year: 2023, revenue: 8372, net_income: 1196, dividends: 188, buybacks_net: 657, equity_end: 5166, d_and_a: 609, capex: 526, sbc: 0}
+- {year: 2024, revenue: 9851, net_income: 647, dividends: 208, buybacks_net: 491, equity_end: 5077, d_and_a: 677, capex: 647, sbc: 0}
+- {year: 2025, revenue: 10103, net_income: -522, dividends: 232, buybacks_net: 815, equity_end: 3853, d_and_a: 694, capex: 824, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 1050
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

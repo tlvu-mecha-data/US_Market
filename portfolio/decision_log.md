@@ -11349,3 +11349,9 @@ MNRO (Monro, Inc.). Too hard: operating profit fell from $71M (FY2024) to $13-20
 
 ## 2026-12-22 — PRK (Park National) — Watch, buy $98.29 (Duet)
 - Price $155.20 (Webull close 2026-12-19), book $94.83/share (no preferred), ROE 11-14% every year 2016-25. ~8.5% a year at today's price. Write-up: industries/banks/PRK/.
+## 2026-12-22 — OC — Too hard → Watch (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
+Owens Corning: moved from Too hard to Watch (high risk) after a revisit. Operating profit before charges was $1.45-1.81B a year in 2021-25 (roofing is an oligopoly); the 2025 loss came from $1.25B of charges, mostly on businesses sold. Charges recur ($1,028M 2020, $1,249M 2025, $441M Q3 2026), so risk is high and the margin of safety 40%. ~$14.7B EV on ~$1.05B normal unlevered owner earnings (~14x); intrinsic $133.68, buy price $50.82 vs $128.92 (Dec 22), ~6.3%/yr. Debt $4.89B, cash $0.18B (Sep 2026). Webull only; 10-K TODO.
+
+
+## 2026-12-22 — AGCO — Too hard → Watch (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
+AGCO: moved from Too hard to Watch (high risk) after a revisit. Rule 8: a cyclical can be valued on normalized earnings when the balance sheet holds; AGCO stayed profitable before charges in the 2019-20 low and debt ($2.68B) is ~3x mid-cycle operating profit. ~$8.8B EV on ~$700M mid-cycle unlevered owner earnings (~12.5x); intrinsic $114.32, buy price $39.11 vs $97.25 (Dec 22), ~4.7%/yr; passes the retained test (26c). Webull only; 10-K TODO.

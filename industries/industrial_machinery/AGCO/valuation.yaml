@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] farm machinery is cyclical: GAAP operating profit before the
+# "unusual" line 2018-25 was 501, 534, 639, 1,017, 1,308, 1,716, 927, 699 (average ~918); TTM to Sep 2026 ~645. Mid-cycle
+# ~900 x (1-0.23) = ~690, rounded to 700. Income from the finance joint ventures is left out because the JV stakes
+# (lt_invest ~497) are counted as non-operating assets. Stock pay is inside GAAP operating profit. Capex ~ D&A.
+ticker: AGCO
+name: AGCO Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2018-2025, quarters to Q3 2026, Sep 2026 balance sheet, Webull close Dec 22; no 10-K read
+notes: Duet revisit of a Too hard name (2026-12-22). Tractors, combines and sprayers (Fendt, Massey Ferguson, Valtra) and
+  precision-farming tech (PTx with Trimble since 2024, ~15% minority). 2024 loss came from ~$1.18B of charges (mostly the
+  Grain & Protein sale and write-downs). Debt 2.68B, cash 0.42B (Sep 2026). Shares cut to ~69M in 2026.
+market:
+  price: 97.25
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 69.5
+balance_sheet:
+  short_term_debt: 536
+  long_term_debt: 2141
+  lease_liabilities: 0
+  cash: 415
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 290
+  non_operating_assets: 497
+history:
+- {year: 2019, revenue: 9041, net_income: 125, dividends: 48, buybacks_net: 130, equity_end: 2854, d_and_a: 272, capex: 273, sbc: 0}
+- {year: 2020, revenue: 9150, net_income: 427, dividends: 48, buybacks_net: 55, equity_end: 2980, d_and_a: 272, capex: 270, sbc: 0}
+- {year: 2021, revenue: 11138, net_income: 897, dividends: 359, buybacks_net: 135, equity_end: 3416, d_and_a: 282, capex: 270, sbc: 0}
+- {year: 2022, revenue: 12651, net_income: 890, dividends: 404, buybacks_net: 0, equity_end: 3882, d_and_a: 270, capex: 388, sbc: 0}
+- {year: 2023, revenue: 14412, net_income: 1171, dividends: 457, buybacks_net: 53, equity_end: 4657, d_and_a: 288, capex: 518, sbc: 0}
+- {year: 2024, revenue: 11662, net_income: -425, dividends: 273, buybacks_net: 22, equity_end: 3743, d_and_a: 332, capex: 393, sbc: 0}
+- {year: 2025, revenue: 10082, net_income: 727, dividends: 87, buybacks_net: 250, equity_end: 4274, d_and_a: 328, capex: 248, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

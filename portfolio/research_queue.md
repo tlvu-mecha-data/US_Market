@@ -739,6 +739,8 @@ below are free for whichever worker runs out first (rule 5).
 | IM-276 | ~~ROG~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $46.47 vs $119.74 (Dec 21), ~-5%/yr (intrinsic $74.78) | 2026-12-22 |
 | IM-277 | ~~VECO~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard (big merger); Veeco: chip and thin-film equipment; no deep dive | 2026-12-22 |
 | IM-278 | ~~SOC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (distress); Sable Offshore: restarting an offshore California oil field; no deep dive | 2026-12-22 |
+| IM-279 | ~~OC~~ | building_construction | neutral | Duet | done | Done 2026-12-22 (Too hard revisit): moved to Watch (high risk), buy price $50.82 vs $128.92 (Dec 22), ~6.3%/yr; ~14x EV on ~$1.05B normal unlevered owner earnings; big charges in 2020, 2025 and Q3 2026 | 2026-12-22 |
+| IM-280 | ~~AGCO~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22 (Too hard revisit): moved to Watch (high risk), buy price $39.11 vs $97.25 (Dec 22), ~4.7%/yr; ~12.5x EV on ~$700M mid-cycle unlevered owner earnings; passes the retained test (26c) | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
 | later | LMT, NOC | aerospace_defense | tailwind | Duet | moved | Moved 2026-12-22 to rows IM-03 and IM-10 (the Jan 2026 event has passed). Was: Good, not great (retained test 5–11c); wait until it is clear who the Jan 2026 dividend/buyback order flags | 2026-12-18 |
