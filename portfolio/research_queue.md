@@ -555,8 +555,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T33 | NET | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Cloudflare, Inc. | 2026-12-22 |
 | T34 | COHR | tech_hardware | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; COHERENT CORP. | 2026-12-22 |
 | T35 | ~~EBAY~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $31.07 (intrinsic $58.80; close $99.05, ~24x OE ~$2.0B, ~-5%/yr). Mature marketplace, little growth, returns ~all profit via buybacks/dividends; ROE 34-48%; medium risk, 30% MOS. Claude Doc pending. `industries/internet_platforms/EBAY/` | 2026-12-22 |
-| T36 | MCHP | semiconductors | see industry | Duet | in progress | S&P 500; no deep dive yet; MICROCHIP TECHNOLOGY INC | 2026-12-22 |
-| T37 | CSGP | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; COSTAR GROUP, INC. | 2026-12-22 |
+| T36 | ~~MCHP~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $23.11 (intrinsic $44.91; close $64.93, ~27x mid-cycle OE ~$1.6B, ~0%/yr). Microcontrollers; deep inventory bust FY2025-26 (EPS ~0), recovering (TTM $1.32); dividend above earnings; debt $5.5B; high risk, 35% MOS. Claude Doc pending. `industries/semiconductors/MCHP/` | 2026-12-22 |
+| T37 | CSGP | internet_platforms | see industry | Duet | in progress | S&P 500; no deep dive yet; COSTAR GROUP, INC. | 2026-12-22 |
 | T38 | TTD | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Trade Desk, Inc. | 2026-12-22 |
 | T39 | CRDO | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
 | T40 | HUBS | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; HUBSPOT INC | 2026-12-22 |

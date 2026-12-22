@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MCHP"
+name: "Microchip Technology Incorporated"
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 March), Q2 FY2027 balance sheet, snapshot TTM EPS $1.32; Webull close 2026-12-21"
+notes: "Cyclical: EPS FY2020-26 $1.11, $0.65, $2.27, $4.02, $3.48, -$0.01, $0.22 (deep inventory correction FY2025-26); TTM $1.32. FY2026: operating cash 962, capex 91, D&A 689 (incl. deal amortization), dividends 1,093 (more than earnings). FY2025: ~1,258 raised mostly via mandatory convertible preferred (1.485m preferred shares; ~25m common-equivalent added to share count). Q2 FY2027: debt 5,517, cash 457, goodwill 6,703, intangibles 1,921, equity 6,641."
+
+market:
+  price: 64.93
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 570
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 5517
+  lease_liabilities: 0
+  cash: 457
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 8438, net_income: 2238, dividends: 695, buybacks_net: 864, equity_end: 6540, d_and_a: 998, capex: 486, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 7634, net_income: 1907, dividends: 912, buybacks_net: 900, equity_end: 6700, d_and_a: 880, capex: 285, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4400, net_income: -1, dividends: 976, buybacks_net: -1258, equity_end: 7100, d_and_a: 750, capex: 126, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 4713, net_income: 230, dividends: 1093, buybacks_net: 6, equity_end: 6410, d_and_a: 689, capex: 91, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

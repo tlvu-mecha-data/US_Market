@@ -4349,3 +4349,6 @@ Format:
 - Method: EV/owner earnings ~$350M unlevered (normal adjusted operating income ~$480M); EV $7.5B; growth 4%/2%, exit 11x, MOS 40%.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — MCHP — Watch, buy price $23.11
+- Biggest risk: Slow recovery from the chip inventory bust
+- Write-up: see the company folder (Duet tech lane).

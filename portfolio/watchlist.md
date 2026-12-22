@@ -477,6 +477,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SHW](../industries/materials/SHW/research.md) | materials | headwind | $336.50 | 2026-12-17 | $171.82 | **$120.28** | 179.8% above | 3.6% | 69.4% | — | EV/OE 32.9x | 2026-12-19 |
 |  | [AMD](../industries/semiconductors/AMD/research.md) | semiconductors | tailwind | $504.94 | 2026-12-21 | $299.89 | **$179.93** | 180.6% above | 1.1% | 4.0% | — | EV/OE 97.8x | 2026-12-22 |
 |  | [ADI](../industries/semiconductors/ADI/research.md) | semiconductors | tailwind | $362.86 | 2026-12-17 | $184.57 | **$129.20** | 180.8% above | -1.7% | 8.4% | — | EV/OE 36.7x | 2026-12-18 |
+|  | [MCHP](../industries/semiconductors/MCHP/research.md) | semiconductors | tailwind | $64.93 | 2026-12-21 | $44.91 | **$23.11** | 180.9% above | -0.2% | 10.8% | -190.3% | EV/OE 26.5x | 2026-12-22 |
 |  | [GILD](../industries/pharma_biotech/GILD/research.md) | pharma_biotech | neutral | $156.56 | 2026-12-18 | $107.28 | **$55.72** | 181.0% above | -1.2% | 25.8% | — | EV/OE 23.0x | 2026-12-21 |
 |  | [BRO](../industries/insurance/BRO/research.md) | insurance | neutral | $71.37 | 2026-12-17 | $49.95 | **$25.38** | 181.2% above | 3.3% | 16.9% | 19.9% | EV/OE 21.5x | 2026-12-18 |
 |  | [EAT](../industries/restaurants_leisure/EAT/research.md) | restaurants_leisure | neutral | $219.67 | 2026-12-21 | $132.06 | **$77.71** | 182.7% above | -3.5% | 556.7% | 47.9% | EV/OE 22.1x | 2026-12-22 |
