@@ -8658,3 +8658,10 @@ LandBridge (owns ~270,000 surface acres in the Delaware Basin; earns easement, w
 
 ## 2026-12-22 — PAGP — Skipped (covered by PAA) (Duet, large industrials/materials/energy/utilities lane)
 Plains GP Holdings (owns Plains All American units and the general partner; files a 1099 instead of a K-1). Skipped: each PAGP Class A share is backed by about one PAA unit, so it shares PAA's economics (PAA: Watch, buy price $5.01 vs $24.01, ~4.7%/yr, mid/small lane). PAGP $25.62 (Dec 21 close), ~$5.2B. Use the PAA write-up; PAGP adds corporate tax and a small premium.
+
+
+## 2026-12-22 — TBCH: Watch at $1.90
+
+- Decision: **Watch**, buy price $1.90 (intrinsic $8.03). Price $15.18 (Dec 21 close), ~-6% a year expected.
+- Why: cyclical gaming-accessory maker; losses in 2022-23 and H1 2026; $80M debt from the PDP purchase; priced for a full recovery.
+- Plain-English doc: pending (Claude Docs daily limit).

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TBCH"
+name: "Turtle Beach Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # profit swings with game-console cycles and hit games; lost money 2022-23 and in H1 2026; debt $80M
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Gaming headsets, controllers and accessories for consoles and PC (Turtle Beach, ROCCAT, PDP after a 2024 purchase) [Reference]. Revenue $235M (2019), $360M (2020), $366M (2021), $240M (2022), $258M (2023), $373M (2024, PDP added), $320M (2025); operating profit $11M, $51M, $20M, -$51M, -$16M, $20M (incl. $10.8M one-offs), $26M (incl. $6.1M one-off gain); last four quarters ~$8M with H1 2026 losses [Fact, Webull]. Debt $80M, cash $11M (Sep 2026). Bought back ~$24M of stock in 2024 and ~$17M in 2025 [Fact, Webull cash flow]."
+
+market:
+  price: 15.18             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 18.2   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4.3
+  long_term_debt: 75.7
+  lease_liabilities: 0
+  cash: 11.2
+  short_term_investments: 0
+  operating_cash_needed: 15    # [Inference] holiday inventory build
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 360.1, net_income: 38.7, dividends: 0, buybacks_net: -8.2, equity_end: 116.4, d_and_a: 5.2, capex: 5.7, sbc: , interest_expense: 0.5, other_adjustments: -1.7}
+  - {year: 2021, revenue: 366.4, net_income: 17.7, dividends: 0, buybacks_net: 0.1, equity_end: 141.4, d_and_a: 5.3, capex: 5.6, sbc: , interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2022, revenue: 240.2, net_income: -59.5, dividends: 0, buybacks_net: -0.7, equity_end: 88.9, d_and_a: 5.8, capex: 3.5, sbc: , interest_expense: 1.2, other_adjustments: 1.9}
+  - {year: 2023, revenue: 258.1, net_income: -17.7, dividends: 0, buybacks_net: -1.3, equity_end: 85.1, d_and_a: 4.8, capex: 2.2, sbc: , interest_expense: 0.5, other_adjustments: 0}
+  - {year: 2024, revenue: 372.8, net_income: 16.2, dividends: 0, buybacks_net: 24.4, equity_end: 120.6, d_and_a: 11.4, capex: 4.9, sbc: , interest_expense: 8.1, other_adjustments: 10.8}
+  - {year: 2025, revenue: 319.9, net_income: 15.7, dividends: 0, buybacks_net: 17.0, equity_end: 128.5, d_and_a: 12.4, capex: 1.4, sbc: , interest_expense: 7.9, other_adjustments: -6.1}
+
+assumptions:
+  normalized_owner_earnings: 17    # UNLEVERED [Inference]. Operating profit before one-offs over 2019-2025 averaged ~$9M on the
+                                   # smaller pre-PDP business; with PDP ~$20M through a console cycle x 0.79 after tax = ~$16M,
+                                   # plus ~$1M for amortization of bought intangibles above capex.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
