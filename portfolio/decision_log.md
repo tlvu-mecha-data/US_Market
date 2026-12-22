@@ -11834,3 +11834,8 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 - Price $1.92 (Webull 2026-12-22). Second look: cloud phone and contact-centre software at ~21.1x owner earnings (was Too hard). Expected ~-8%/yr.
 - Main risk: refinancing debt while customers drift to Microsoft and Zoom.
 - Write-up: industries/software/EGHT/.
+
+## 2026-12-22 — PFG — filing check (Duet)
+
+- Buy $60.90 held; Q3 2026 operating EPS $2.49 excluding variances, above our $8.50 normal year.
+

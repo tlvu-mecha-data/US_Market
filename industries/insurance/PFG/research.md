@@ -37,3 +37,9 @@ Stock and bond markets (fees on assets, investment portfolio incl. commercial mo
 
 ## 6. Decision
 **Watch, buy price $60.90.** Cheap-looking, but life-insurance-style risk justifies the wide margin.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results release (finviz copy): net income $2.91 a diluted share; operating EPS $2.22 ($2.49 excluding significant variances); book value $55.53 a share ($57.63 excluding bond-price swings and the funds-withheld derivative); $250M of buybacks and $179M of dividends; 212.8M shares (217.4M at end-2025); actuarial review cost $0.02 a share.
+- [Inference] Our normal EPS of $8.50 stays below the ~$9-10 operating run-rate, so it holds. Share count is ~2% lower than the 222M we used, which would lift value a little; left as is for safety.
+- Result: buy price **$60.90 held**; ~9.3% a year at $96.58. Still Watch.
