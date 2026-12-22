@@ -5012,3 +5012,5 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 ## 2026-12-22 — GEN — Watch, buy price $11.60
 - Biggest risk: High debt; built-in OS security
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — SHC (Sotera Health) — Watch at $3.08 (Duet mid/small lane)
+- Price $17.09 (close 2026-12-21); about −1%/yr on our numbers. Strong sterilization niche, 33% operating margin, but $2.24B debt and ethylene oxide lawsuits. EV ~23x owner earnings ~$300m. Fails 20c.

@@ -736,6 +736,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CCK](../industries/materials/CCK/research.md) | materials | neutral | $118.41 | 2026-12-21 | $78.79 | **$22.48** | 426.8% above | 2.9% | 15.9% | — | EV/OE 19.7x | 2026-12-21 |
 |  | [SMG](../industries/materials/SMG/research.md) | materials | neutral | $52.57 | 2026-12-21 | $35.85 | **$9.86** | 433.0% above | 4.0% | -43.3% | — | EV/OE 16.3x | 2026-12-21 |
 |  | [MU](../industries/semiconductors/MU/research.md) | semiconductors | tailwind | $859.81 | 2026-12-17 | $305.01 | **$156.17** | 450.6% above | -23.2% | 37.1% | 383.9% | EV/OE 60.0x | 2026-12-18 |
+|  | [SHC](../industries/healthcare_services/SHC/research.md) | healthcare_services | neutral | $17.09 | 2026-12-21 | $11.20 | **$3.08** | 454.3% above | -1.0% | — | — | EV/OE 22.8x | 2026-12-22 |
 |  | [TEVA](../industries/pharma_biotech/TEVA/research.md) | pharma_biotech | neutral | $39.70 | 2026-12-21 | $22.29 | **$7.08** | 461.0% above | -3.9% | -4.5% | — | EV/OE 21.6x | 2026-12-22 |
 |  | [OKE](../industries/energy/OKE/research.md) | energy | neutral | $91.18 | 2026-12-21 | $55.84 | **$15.91** | 473.3% above | 2.5% | — | 29.2% | EV/OE 18.7x | 2026-12-22 |
 |  | [WDC](../industries/tech_hardware/WDC/research.md) | tech_hardware | neutral | $366.45 | 2026-12-21 | $117.79 | **$63.36** | 478.3% above | -18.5% | 93.2% | — | EV/OE 60.2x | 2026-12-22 |
