@@ -7386,3 +7386,10 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — SBGI — Too hard (Duet)
 - SBGI: Too hard (leverage). Debt ~$4.0B vs owner earnings ~$330M; on our numbers worth less than its debt.
 - Revisit: Debt below ~$3B, or a merger closes that clearly lifts cash flow.
+
+## 2026-12-22 — BSAC (Banco Santander-Chile (ADR)) — Watch at $16.76 (Duet)
+
+- Decision: Watch. Buy price $16.76. Price $30.73; ~5.2/yr expected.
+- Why: ROE ~20% at 2.9x book; ~5% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).

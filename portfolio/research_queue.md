@@ -1479,4 +1479,4 @@ Murphy's standing plan (keep studying every company not done yet). Foreign and U
 | 85-3 | ~~FUTU~~ | asset_managers_brokers | neutral | Duet | done | Too hard: China regulator red flag, boom earnings | 2026-12-22 |
 | 85-4 | ~~CNA~~ | insurance | neutral | Duet | done | Watch at $31.25 | 2026-12-22 |
 | 85-5 | ~~AEG~~ | insurance | neutral | Duet | done | US-listed life insurer (Transamerica). | 2026-12-22 |
-| 85-6 | BSAC | banks | neutral | Duet | in progress | US-listed, no deep dive yet: Banco Santander Chile, $14.5B | 2026-12-22 |
+| 85-6 | ~~BSAC~~ | banks | neutral | Duet | done | Large Chilean bank, US-listed. | 2026-12-22 |
