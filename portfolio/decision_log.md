@@ -4063,3 +4063,10 @@ Format:
 ## 2026-12-22 — LNTH (Lantheus) — Watch, buy price $36.93 (Duet)
 - Price $102.44 (close 2026-12-21). Unlevered owner earnings ~$285m [Inference], EV/OE ~24x. Intrinsic ~$57. Expected ~−4%/yr. High risk, 35% MOS.
 - Passes 20-cent test (~30c). Main risk: Pylarify losing share and price to rival prostate cancer scans.
+## 2026-12-22 — AYI (Acuity) — Watch at $213.74 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $213.74 (20%-a-year price; intrinsic $337.59). Price $313.27 (2026-12-19); ~10.3%/yr expected.
+- Why: lighting leader plus building controls and QSC audio-video; operating margin 10.6% -> 15.4% since FY2020, ~25% of shares
+  bought back, little net debt; 20c passes (56c). Lighting volumes flat, growth leans on controls and deals.
+- Method: EV/owner earnings ~$600M; EV $9.8B = 16.3x; growth 6%, exit 15x, MOS 30%. Webull FY2020-26.
+- Review on: Q1 FY2027 results (early Jan 2027).
