@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PECO
+name: Phillips Edison & Company, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $1.43 (28x), dividend ~$1.33 (3.4%). Owner earnings ~$420m before interest [Inference] = FY2025 operating cash flow ~$350m + interest ~$110m, less ~$65m of leasing and upkeep capex, nudged
+  up for 2026 rent growth (revenue $727m in 2025, up 10%). Shares include ~13.5m operating partnership units, so their minority interest is not added again. Sept 2026: debt $2.52bn, cash $9m.'
+market:
+  price: 39.49
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 142.4
+history:
+- year: 2018
+  revenue: null
+  net_income: 0.49
+  dividends: 2.01
+  buybacks_net: null
+  equity_end: 21.42
+- year: 2019
+  revenue: null
+  net_income: -0.22
+  dividends: 0.0
+  buybacks_net: null
+  equity_end: 18.83
+- year: 2020
+  revenue: null
+  net_income: 0.04
+  dividends: 0.08
+  buybacks_net: null
+  equity_end: 18.12
+- year: 2021
+  revenue: null
+  net_income: 0.15
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 18.99
+- year: 2022
+  revenue: null
+  net_income: 0.42
+  dividends: 0.91
+  buybacks_net: null
+  equity_end: 19.09
+- year: 2023
+  revenue: null
+  net_income: 0.48
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 18.93
+- year: 2024
+  revenue: null
+  net_income: 0.51
+  dividends: 1.19
+  buybacks_net: null
+  equity_end: 18.54
+- year: 2025
+  revenue: null
+  net_income: 0.89
+  dividends: 1.25
+  buybacks_net: null
+  equity_end: 18.18
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2521
+  lease_liabilities: 0
+  cash: 9
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 420
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ABCB
+name: Ameris Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $5.72 (12.0x), book $61.46/share (1.12x; no preferred stock), dividend $0.80 (1.2%). ROE on start-of-year book 8.1-13.4% 2016-25 (~10.5%); goodwill from deals (Fidelity Southern 2019) makes
+  tangible returns higher. EPS $2.08 (2016) to $6.00 (2025). Credit losses: provision $154m in 2023 (equipment finance and office loans) fell to $47m in 2025.'
+market:
+  price: 68.84
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 67.0
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.08
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 18.51
+- year: 2017
+  revenue: null
+  net_income: 1.98
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 21.59
+- year: 2018
+  revenue: null
+  net_income: 2.8
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 30.66
+- year: 2019
+  revenue: null
+  net_income: 2.75
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 35.53
+- year: 2020
+  revenue: null
+  net_income: 3.77
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 38.06
+- year: 2021
+  revenue: null
+  net_income: 5.4
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 42.62
+- year: 2022
+  revenue: null
+  net_income: 4.99
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 46.09
+- year: 2023
+  revenue: null
+  net_income: 3.89
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 49.62
+- year: 2024
+  revenue: null
+  net_income: 5.19
+  dividends: 0.65
+  buybacks_net: null
+  equity_end: 54.32
+- year: 2025
+  revenue: null
+  net_income: 6.0
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 59.92
+financial:
+  bvps: 61.46
+  sustainable_roe: 0.1
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

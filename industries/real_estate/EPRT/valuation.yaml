@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: EPRT
+name: Essential Properties Realty Trust, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $1.23 (23x), dividend ~$1.24 (4.4%). Owner earnings ~$540m before interest [Inference] = FY2025 operating cash flow ~$360m + interest ~$106m (~$466m), nudged up for 2026 investments (revenue
+  grew 25% in 2025 to $561m). Tenants pay property costs under triple-net leases. Sept 2026: debt $2.97bn, cash $25m, 220.3m shares, debt 39% of assets.'
+market:
+  price: 28.48
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 220.3
+history:
+- year: 2018
+  revenue: null
+  net_income: 0.25
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 12.85
+- year: 2019
+  revenue: null
+  net_income: 0.63
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 14.26
+- year: 2020
+  revenue: null
+  net_income: 0.44
+  dividends: 0.93
+  buybacks_net: null
+  equity_end: 14.81
+- year: 2021
+  revenue: null
+  net_income: 0.82
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 16.34
+- year: 2022
+  revenue: null
+  net_income: 0.99
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 17.48
+- year: 2023
+  revenue: null
+  net_income: 1.24
+  dividends: 1.12
+  buybacks_net: null
+  equity_end: 18.09
+- year: 2024
+  revenue: null
+  net_income: 1.15
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 19.0
+- year: 2025
+  revenue: null
+  net_income: 1.28
+  dividends: 1.21
+  buybacks_net: null
+  equity_end: 20.03
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2965
+  lease_liabilities: 0
+  cash: 25
+  short_term_investments: 0
+  minority_interest: 43
+assumptions:
+  normalized_owner_earnings: 540
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

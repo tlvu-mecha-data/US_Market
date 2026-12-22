@@ -10902,3 +10902,18 @@ U-Haul Holding: truck and trailer rental, self-storage, and its own insurers; ~$
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — PII — Watch at $12.66 (Duet, mid/small consumer)
 Polaris. Mid-cycle owner earnings ~$300M (operating profit before one-offs ~$400M x 0.77; stock pay inside). Intrinsic $40.09, 20% price $12.66, price $58.93 (~16x mid-cycle). ROE 13.5%; paid out more than earned 2021-25. High risk: cycle, $1.6B debt. Source: Webull. Details: industries/autos/PII/.
+
+## 2026-12-22 — EPRT (Essential Properties Realty Trust) — Watch, buy $12.84 (Duet)
+- Price $28.48 (Webull close 2026-12-19). Owner earnings ~$540m before interest; debt $2.97bn, cash $25m, 220.3m shares (Sept 2026 balance sheet). EV ~17.1x owner earnings; ~8.3% a year at today's price. Middle-market sale-leaseback net lease; growth funded with new shares. Write-up: industries/real_estate/EPRT/.
+
+## 2026-12-22 — PECO (Phillips Edison) — Watch, buy $12.78 (Duet)
+- Price $39.49 (Webull close 2026-12-19). Owner earnings ~$420m before interest; debt $2.52bn, 142.4m shares incl. OP units (Sept 2026). EV ~19.4x owner earnings; ~4.4% a year at today's price. Grocery-anchored centers. Write-up: industries/real_estate/PECO/.
+
+## 2026-12-22 — ABCB (Ameris Bancorp) — Watch, buy $44.21 (Duet)
+- Price $68.84 (Webull close 2026-12-19), book $61.46/share (no preferred), ROE ~10% over 2016-25, 20c test ~10c. ~9.4% a year at today's price. Write-up: industries/banks/ABCB/.
+
+## 2026-12-22 — AUB (Atlantic Union Bankshares) — Watch, buy $22.78 (Duet)
+- Price $32.10 (Webull close 2026-12-19). Common book $34.78/share after removing ~$166m preferred (Webull's $35.96 included it). ROE ~8% 2016-25; Sandy Spring deal (2025) costs held 2025 EPS to $2.03; assumes 9.5% ROE after savings. ~11.4% a year at today's price. Write-up: industries/banks/AUB/.
+
+## 2026-12-22 — AX (Axos Financial) — Watch, buy $64.63 (Duet)
+- Price $79.13 (Webull close 2026-12-19), book $57.92/share (no preferred), ROE 15-21% every year FY2017-26, no dividend; 20c test ~16c. ~15.1% a year at today's price. Write-up: industries/banks/AX/.

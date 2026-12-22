@@ -1840,14 +1840,14 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-88 | ~~JXN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (variable-annuity hedge marks swing profit and book; paper buy $76.58) | 2026-12-22 |
 | FM-89 | ~~LNC~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (annuity and life guarantees; profit and book swing with marks; paper buy $25.45) | 2026-12-22 |
 | FM-90 | ~~TRNO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $28.64 (~3.3%/yr at $64.21) | 2026-12-22 |
-| FM-91 | MAC | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-92 | EPRT | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-93 | ACT | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-94 | PECO | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-95 | RITM | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-96 | ABCB | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-97 | AUB | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-98 | AX | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-91 | ~~MAC~~ | real_estate | neutral | Duet | done | Done 2026-12-22: covered by row 86-2 (another Duet lane): Rejected | 2026-12-22 |
+| FM-92 | ~~EPRT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.84 (~8.3%/yr at $28.48) | 2026-12-22 |
+| FM-93 | ~~ACT~~ | insurance | neutral | Duet | done | Done 2026-12-22: covered by row 86-4 (another Duet lane): Watch, buy $27.98 | 2026-12-22 |
+| FM-94 | ~~PECO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.78 (~4.4%/yr at $39.49) | 2026-12-22 |
+| FM-95 | RITM | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-96 | ~~ABCB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.21 (~9.4%/yr at $68.84) | 2026-12-22 |
+| FM-97 | ~~AUB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.78 (~11.4%/yr at $32.10) | 2026-12-22 |
+| FM-98 | ~~AX~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $64.63 (~15.1%/yr at $79.13) | 2026-12-22 |
 | FM-99 | SNEX | asset_managers_brokers | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-100 | BWIN | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-101 | APLE | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
