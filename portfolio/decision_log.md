@@ -8601,3 +8601,6 @@ MSA Safety (firefighter breathing apparatus, gas detection, head protection). Bu
 - Decision: **Too hard** (debt). Price $3.76 per ADS (Dec 21 close).
 - Why: $7.1B of debt and negative equity; intrinsic ~$0.06 per ADS; 20%-a-year price below zero; sales falling in 2026; Macau licence ends 2032.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — MKTW — Too hard (Duet)
+- MKTW: Too hard. Sales and profits are shrinking, most of the profit goes to the founders' units, and the company has spent customers' prepaid subscriptions.
+- Revisit: if subscriber numbers stop falling and the ownership structure is simplified.
