@@ -1,0 +1,105 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SKT
+name: Tanger Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $1.10 (33x), dividend ~$1.23 (3.3%). Owner earnings ~$330m before interest [Inference] = FY2025 operating cash flow ~$288m + interest ~$70m, less ~$50m of tenant allowances and upkeep capex,
+  nudged up for 2026 rent growth. Shares include ~4.7m operating partnership units, so their minority interest is not added again. Sept 2026: debt $1.66bn, cash $12m.'
+market:
+  price: 36.75
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 119.6
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.12
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 6.97
+- year: 2017
+  revenue: null
+  net_income: 0.71
+  dividends: 1.37
+  buybacks_net: null
+  equity_end: 6.15
+- year: 2018
+  revenue: null
+  net_income: 0.45
+  dividends: 1.39
+  buybacks_net: null
+  equity_end: 5.11
+- year: 2019
+  revenue: null
+  net_income: 0.93
+  dividends: 1.42
+  buybacks_net: null
+  equity_end: 4.66
+- year: 2020
+  revenue: null
+  net_income: -0.4
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 3.65
+- year: 2021
+  revenue: null
+  net_income: 0.08
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 4.59
+- year: 2022
+  revenue: null
+  net_income: 0.77
+  dividends: 0.82
+  buybacks_net: null
+  equity_end: 4.7
+- year: 2023
+  revenue: null
+  net_income: 0.92
+  dividends: 0.99
+  buybacks_net: null
+  equity_end: 5.21
+- year: 2024
+  revenue: null
+  net_income: 0.88
+  dividends: 1.07
+  buybacks_net: null
+  equity_end: 5.79
+- year: 2025
+  revenue: null
+  net_income: 0.99
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 6.14
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1664
+  lease_liabilities: 0
+  cash: 12
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 330
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

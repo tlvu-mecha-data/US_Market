@@ -11251,3 +11251,15 @@ FUN (Six Flags Entertainment Corporation). Too hard: $1.6B of write-downs and a 
 - Write-up: industries/internet_platforms/TRIP/.
 ## 2026-12-22 — FOXF — Too hard (Duet, mid/small consumer)
 FOXF (Fox Factory Holding Corp.). Too hard: $571M of write-downs and a $545M loss in 2025; profit fell from $121M (2023) to near zero before that; debt from acquisitions. Not valued. Source: Webull. Details: industries/autos/FOXF/.
+
+## 2026-12-22 — SKT (Tanger) — Watch, buy $10.43 (Duet)
+- Price $36.75 (Webull close 2026-12-19). Owner earnings ~$330m before interest; debt $1.66bn, 119.6m shares incl. OP units (Sept 2026). Cash flow per share back to 2016 levels but no higher; ~2.0% a year at today's price. Write-up: industries/real_estate/SKT/.
+
+## 2026-12-22 — LAZ (Lazard) — Watch, buy $20.67 (Duet)
+- Price $34.02 (Webull close 2026-12-19). Owner earnings ~$380m (cycle-average profit plus after-tax interest); debt $2.06bn, ~$0.7bn of cash counted (rest is accrued bonuses), ~110m diluted shares. ~11.2% a year at today's price. Write-up: industries/asset_managers_brokers/LAZ/.
+
+## 2026-12-22 — CATY (Cathay General Bancorp) — Watch, buy $38.31 (Duet)
+- Price $53.81 (Webull close 2026-12-19), book $46.26/share (no preferred), ROE ~11.7% 2016-25; 20c test ~11c. ~11.7% a year at today's price. Write-up: industries/banks/CATY/.
+
+## 2026-12-22 — WSFS (WSFS Financial) — Watch, buy $45.87 (Duet)
+- Price $68.15 (Webull close 2026-12-19), book $51.58/share (no preferred), ROE ~11% 2016-25, a third of revenue from trust, wealth and cash services; 20c test ~14c. ~10.5% a year at today's price. Write-up: industries/banks/WSFS/.

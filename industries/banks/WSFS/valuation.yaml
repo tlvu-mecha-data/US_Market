@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WSFS
+name: WSFS Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $6.35 (10.7x), book $51.58/share (1.32x; no preferred stock), dividend ~$0.80 (1.2%). ROE on start-of-year book 6.3-17.4% 2016-25 (~11%; 2021 lifted by reserve releases). About a third of
+  revenue is fees: wealth and trust (corporate trustee and custody), and Cash Connect (ATM cash services).'
+market:
+  price: 68.15
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 50.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.06
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 21.9
+- year: 2017
+  revenue: null
+  net_income: 1.56
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 23.05
+- year: 2018
+  revenue: null
+  net_income: 4.19
+  dividends: 0.42
+  buybacks_net: null
+  equity_end: 26.17
+- year: 2019
+  revenue: null
+  net_income: 3.0
+  dividends: 0.47
+  buybacks_net: null
+  equity_end: 35.88
+- year: 2020
+  revenue: null
+  net_income: 2.27
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 37.52
+- year: 2021
+  revenue: null
+  net_income: 5.69
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 40.73
+- year: 2022
+  revenue: null
+  net_income: 3.49
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 35.79
+- year: 2023
+  revenue: null
+  net_income: 4.4
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 40.93
+- year: 2024
+  revenue: null
+  net_income: 4.41
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 44.15
+- year: 2025
+  revenue: null
+  net_income: 5.09
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 51.27
+financial:
+  bvps: 51.58
+  sustainable_roe: 0.115
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

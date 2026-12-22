@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CATY
+name: Cathay General Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $5.42 (9.9x), book $46.26/share (1.16x; no preferred stock), dividend ~$1.52 (2.8%). ROE on start-of-year book 9.3-14.7% 2016-25 (~11.7%); EPS $2.19 (2016) to $4.54 (2025). Buys back shares
+  most years.
+market:
+  price: 53.81
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 65.7
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.19
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 22.97
+- year: 2017
+  revenue: null
+  net_income: 2.17
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 24.39
+- year: 2018
+  revenue: null
+  net_income: 3.33
+  dividends: 1.03
+  buybacks_net: null
+  equity_end: 26.36
+- year: 2019
+  revenue: null
+  net_income: 3.48
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 28.78
+- year: 2020
+  revenue: null
+  net_income: 2.87
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 30.41
+- year: 2021
+  revenue: null
+  net_income: 3.8
+  dividends: 1.27
+  buybacks_net: null
+  equity_end: 32.29
+- year: 2022
+  revenue: null
+  net_income: 4.83
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 34.01
+- year: 2023
+  revenue: null
+  net_income: 4.86
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 37.66
+- year: 2024
+  revenue: null
+  net_income: 3.95
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 40.16
+- year: 2025
+  revenue: null
+  net_income: 4.54
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 43.53
+financial:
+  bvps: 46.26
+  sustainable_roe: 0.115
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
