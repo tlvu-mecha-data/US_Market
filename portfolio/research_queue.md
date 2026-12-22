@@ -632,7 +632,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-173 | ~~SCL~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.17 (price $61.90, ~-2.2%/yr). Surfactants; profit down two-thirds since 2022 after heavy capex; fails 20c | 2026-12-22 |
 | IM-174 | ~~CDRE~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $8.43 (price $32.26, ~-1.2%/yr). Safariland armor and holsters; EPS flat since 2020, growth bought with shares and debt; ~28x owner earnings | 2026-12-22 |
 | IM-175 | ~~SPH~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.85 (price $17.62, ~5.3%/yr). Retail propane MLP; ~11.5x owner earnings, debt ~$1.2B; volumes drifting down | 2026-12-22 |
-| IM-176 | XPRO | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-176 | ~~XPRO~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (thin, unsteady profit): oilfield services (well construction, flow testing, subsea); net loss 2020-23, ~$52M profit 2024-25, near zero TTM; no deep dive | 2026-12-22 |
 | IM-177 | ECVT | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |

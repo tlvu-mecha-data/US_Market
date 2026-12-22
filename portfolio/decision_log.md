@@ -9188,3 +9188,5 @@ SPH (Suburban Propane Partners, retail propane MLP). Buy $2.85 vs $17.62 (Dec 21
 ## 2026-12-22 — CRESY — Too hard (Duet)
 - CRESY: Too hard. Argentine farm and property holding company; same problems as IRSA plus a holding-company layer.
 - Revisit: after several years of stable peso and inflation under ~20%.
+## 2026-12-22 — XPRO — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Expro Group (oilfield services in ~60 countries; merged with Frank's International in 2021). Too hard: net income 2020-25 was -$156M, -$132M, -$20M, -$23M, +$52M, +$52M (Webull) and TTM EPS ~$0.01 on $1.6B revenue; profit too thin and unsteady to estimate through the oil cycle. Price $10.84 (Dec 21 close), ~$1.2B.
