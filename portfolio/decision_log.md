@@ -3153,3 +3153,13 @@ Format:
 - Thesis: debt-free accessory brand, ROE ~27-33%, returns nearly all profit; ~19.5x owner earnings.
 - Biggest risk: slow growth and swings in consumer demand; tariffs squeezed gross margin to 41% in Q2 FY2027.
 - Write-up: industries/tech_hardware/LOGI/research.md (Duet mid/small cap tech lane).
+
+## 2026-12-22 — SGI (Somnigroup, ex-Tempur Sealy) — Watch at $17.02 (Duet)
+
+- Decision: Watch. Buy price $17.02 (20%-a-year price with a 13x exit; intrinsic $41.40 less 40% is $24.84). Price $58.93
+  (2026-12-21); ~1.7%/yr expected.
+- Why: top mattress brands, now also Mattress Firm stores and Leggett & Platt components (all-stock, closed 26 Aug 2026); but debt
+  ~$5.4B, shares +33% for L&P, legacy sales -6% in Q3 2026, ERP trouble at Dreams, GAAP EPS flat-to-down since 2021 (~9c per share kept).
+- Method: EV/owner earnings ~$950M unlevered (rough, post-deal); EV $18.6B = 19.6x; growth 5%, exit 13x, MOS 40%.
+- Review on: FY2026 10-K (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SGI"
+name: "Somnigroup International Inc."
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # serial debt- and stock-funded deals (Mattress Firm Feb 2025, Leggett & Platt Aug 2026); debt ~$5.4B;
+                           # mattress demand tied to housing turnover; legacy sales falling (TSNA -5.8%, Mattress Firm -5.8% in Q3 2026);
+                           # ERP disruption at Dreams (UK)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov not used); Q3 2026 results via business-news-today.com summary of the company release (adjusted EPS, outlook, debt, segment trends, L&P close date); Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), lean pass. Formerly Tempur Sealy (TPX). Bought Mattress Firm (closed Feb 2025) and Leggett & Platt (all-stock, closed 26 Aug 2026; LEG no longer trades). Q3 2026 net income $163.5M, EPS $0.74, adjusted EPS $1.04; FY2026 adjusted EPS guide $2.85-2.95; leverage 2.69x. Equity tiny or negative before 2025 from buybacks, so ROE is not meaningful."
+
+market:
+  price: 58.93             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 232    # 230.2M outstanding 30 Sep 2026 after the L&P shares; small dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 105
+  long_term_debt: 5276
+  lease_liabilities: 0     # operating leases (Mattress Firm stores) treated as rent
+  cash: 612
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 8
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 2703, net_income: 101, dividends: 0, buybacks_net: 0, equity_end: 215, d_and_a: 87, capex: 74, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 3106, net_income: 190, dividends: 0, buybacks_net: 88, equity_end: 360, d_and_a: 90, capex: 88, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 3677, net_income: 349, dividends: 0, buybacks_net: 325, equity_end: 504, d_and_a: 98, capex: 111, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 4931, net_income: 625, dividends: 63, buybacks_net: 801, equity_end: 286, d_and_a: 113, capex: 123, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 4921, net_income: 456, dividends: 71, buybacks_net: 667, equity_end: -22, d_and_a: 127, capex: 307, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 4925, net_income: 368, dividends: 78, buybacks_net: 33, equity_end: 323, d_and_a: 135, capex: 185, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4931, net_income: 384, dividends: 93, buybacks_net: 43, equity_end: 559, d_and_a: 165, capex: 97, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 7477, net_income: 384, dividends: 127, buybacks_net: 83, equity_end: 3108, d_and_a: 250, capex: 167, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950   # UNLEVERED, full year with L&P. [Inference] FY2026 adjusted EPS guide ~$2.90 on ~212M shares before
+                                   # L&P = ~$615M; L&P adds ~$120-150M after tax (and synergies later); adjusted figures add back
+                                   # amortization of acquired intangibles (non-cash) but we deduct stock pay ~$50M. Levered ~$720M;
+                                   # add after-tax interest ~$230M ($5.4B x ~5.6% x 75%). Rough; TODO 10-K and Q4 release.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Inference] synergies and housing recovery vs falling legacy sales
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # [Inference] dividend + debt paydown/buybacks; little capex need
+  holding_years: 5
+  exit_ev_oe: 13                   # [Inference] levered, cyclical consumer durables
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

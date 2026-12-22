@@ -410,6 +410,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IBM](../industries/software/IBM/research.md) | software | tailwind | $281.44 | 2026-12-21 | $146.32 | **$83.02** | 239.0% above | -2.4% | 27.3% | — | EV/OE 27.2x | 2026-12-22 |
 |  | [CAT](../industries/industrial_machinery/CAT/research.md) | industrial_machinery | tailwind | $569.64 | 2026-12-17 | $275.47 | **$165.28** | 244.7% above | -6.0% | 49.7% | 133.9% | EV/OE 33.5x | 2026-12-18 |
 |  | [MSCI](../industries/financial_data_exchanges/MSCI/research.md) | financial_data_exchanges | tailwind | $630.51 | 2026-12-17 | $260.50 | **$182.35** | 245.8% above | -1.5% | 111.1% | — | EV/OE 45.0x | 2026-12-17 |
+|  | [SGI](../industries/building_construction/SGI/research.md) | building_construction | neutral | $58.93 | 2026-12-21 | $41.40 | **$17.02** | 246.2% above | 1.7% | 113.6% | — | EV/OE 19.6x | 2026-12-22 |
 |  | [A](../industries/life_science_tools/A/research.md) | life_science_tools | neutral | $184.58 | 2026-12-18 | $76.74 | **$53.23** | 246.8% above | -6.4% | 22.5% | 27.1% | EV/OE 39.8x | 2026-12-21 |
 |  | [ENTG](../industries/semiconductors/ENTG/research.md) | semiconductors | tailwind | $156.83 | 2026-12-22 | $74.23 | **$45.21** | 246.9% above | -2.6% | 12.5% | -5.3% | EV/OE 39.0x | 2026-12-22 |
 |  | [MPWR](../industries/semiconductors/MPWR/research.md) | semiconductors | tailwind | $1,483.59 | 2026-12-18 | $656.97 | **$427.03** | 247.4% above | -0.7% | 26.6% | 118.4% | EV/OE 88.1x | 2026-12-18 |

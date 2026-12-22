@@ -1056,8 +1056,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-02 | ~~H~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $65.25 (price $180.69, ~2%/yr); fee-based brands at ~32x owner earnings, debt $4.4B | 2026-12-22 |
 | CDS-03 | ~~PAG~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $85.38 (price $213.41, ~2.4%/yr); steady dealer at ~18x owner earnings, 20c test 14c | 2026-12-22 |
 | CDS-04 | ~~BURL~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $128.92 (price $221.60, ~8.8%/yr); off-price grower at ~21x owner earnings, passes 20c narrowly | 2026-12-22 |
-| CDS-05 | SGI | building_construction | tailwind | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: SOMNIGROUP INTERNATIONAL INC. | 2026-12-22 |
-| CDS-06 | DKS | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: DICK'S SPORTING GOODS, INC. | 2026-12-22 |
+| CDS-05 | ~~SGI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $17.02 (price $58.93, ~1.7%/yr); levered roll-up (Mattress Firm, Leggett & Platt), legacy sales falling | 2026-12-22 |
+| CDS-06 | DKS | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: DICK'S SPORTING GOODS, INC. | 2026-12-22 |
 | CDS-07 | GME | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: GameStop Corp. | 2026-12-22 |
 | CDS-08 | LTH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Life Time Group Holdings, Inc. | 2026-12-22 |
 | CDS-09 | FIVE | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: FIVE BELOW, INC | 2026-12-22 |
