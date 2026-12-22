@@ -619,8 +619,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| IMS-001 | AMRZ | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Amrize Ltd, public float $27.4B | 2026-12-22 |
-| IMS-002 | RBA | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: RB GLOBAL INC., public float $19.4B | 2026-12-22 |
+| IMS-001 | ~~AMRZ~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $16.27 (price $43.34, ~3%/yr) | 2026-12-22 |
+| IMS-002 | RBA | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: RB GLOBAL INC., public float $19.4B | 2026-12-22 |
 | IMS-003 | MPLX | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: MPLX LP, public float $19.1B | 2026-12-22 |
 | IMS-004 | CW | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: CURTISS WRIGHT CORP, public float $16.4B | 2026-12-22 |
 | IMS-005 | CRS | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: CARPENTER TECHNOLOGY CORP, public float $15.7B | 2026-12-22 |

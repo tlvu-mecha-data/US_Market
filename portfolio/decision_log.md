@@ -2930,3 +2930,10 @@ Format:
 ## 2026-12-22 — LMT (Lockheed Martin) — Watch at $285.32 (Duet)
 - Price $609.81 (Webull close 2026-12-21). Record backlog $292B; FY2026 outlook EPS $30.35-30.75, FCF $7.8-8.0B (Q3 release). EPS flat 2019-25 ($21.95 → $21.49) after $1.6B+ program losses; 20c ~10c per share. No buybacks in 9M 2026; F-35 Lot 20 costs ahead of funding.
 - Owner earnings ~$7.4B unlevered; EV ~$163B = 22.0x; growth 5%/4%, exit 17x, MOS 30%: intrinsic $436.45, buy price $285.32, ~4.5%/yr from here. Research: `industries/aerospace_defense/LMT/`.
+## 2026-12-22 — AMRZ (Amrize) — Watch at $16.27 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $16.27 (20%-a-year price; intrinsic $34.00). Price $43.34 (2026-12-19); ~3%/yr expected.
+- Why: largest North American cement maker (Holcim spin-off, June 2025); steady cash flow but profit flat 2022-TTM, ROE 9-14%
+  on goodwill-heavy equity, net debt ~$6.0B. Retained test not meaningful (carve-out accounts).
+- Method: EV/owner earnings ~$1.5B unlevered; EV $29.9B = 19.9x; growth 5%, exit 15x, MOS 30%. Webull FY2022-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).

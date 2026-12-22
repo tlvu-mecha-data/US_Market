@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM Q3 2026 operating profit 1,903 x (1-0.22) = 1,484 + ~100 intangible amortisation, less ~50 stock pay
+# ~= 1,530; maintenance capex taken equal to depreciation (2025 capex 788 vs D&A 914). Normal year rounded to 1,500.
+ticker: AMRZ
+name: Amrize Ltd
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2022-2025 and quarters to Q3 2026 (data.sec.gov blocked from Duet); Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). North American cement, aggregates and roofing; spun off from Holcim
+  in June 2025 [Reference]. Figures before the spin are carve-out accounts. Q3 2026 debt 6,335 incl. leases, cash 299; 794 of
+  shares bought back in 2026.
+market:
+  price: 43.34
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 545.5
+balance_sheet:
+  short_term_debt: 1737
+  long_term_debt: 4236
+  lease_liabilities: 362
+  cash: 299
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 9
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 10726, net_income: 1108, dividends: 0, buybacks_net: 0, equity_end: null, d_and_a: 788, capex: 488, sbc: 0}
+- {year: 2023, revenue: 11677, net_income: 956, dividends: 0, buybacks_net: 0, equity_end: 9203, d_and_a: 851, capex: 630, sbc: 0}
+- {year: 2024, revenue: 11704, net_income: 1274, dividends: 0, buybacks_net: 0, equity_end: 9914, d_and_a: 889, capex: 642, sbc: 0}
+- {year: 2025, revenue: 11815, net_income: 1185, dividends: 0, buybacks_net: 0, equity_end: 13258, d_and_a: 914, capex: 788, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 1500
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
