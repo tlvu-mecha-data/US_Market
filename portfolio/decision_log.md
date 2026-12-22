@@ -11656,3 +11656,6 @@ LUCK (Lucky Strike Entertainment Corporation). Too hard: losses last year and TT
 - Price $25.04 (Webull 2026-12-22). Second look: movie theatres and hotels at ~20.2x owner earnings (was Too hard). Expected ~-6%/yr.
 - Main risk: a weak film slate or more films going straight to streaming.
 - Write-up: industries/media_entertainment/MCS/.
+
+## 2026-12-22 — HOG — second look, stays Too hard (Duet)
+Read Q3 2026 results release (8-K Ex. 99.1). Finance arm now small after KKR/PIMCO deal; motorcycle operating income guided at $25-55M for 2026. Reason updated to the motorcycle profit collapse. Cash $2.08B, debt $2.34B, equity $3.05B at Sep 2026.

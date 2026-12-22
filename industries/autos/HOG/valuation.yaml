@@ -7,7 +7,7 @@ name: "Harley-Davidson, Inc."
 industry: "autos"
 type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
 status: too_hard
-too_hard_reason: "motorcycle maker joined to a large consumer lender that Webull data can't split; sales down three years; TTM loss"
+too_hard_reason: "Motorcycle profit near zero (2026 operating income guided at $25-55M on ~$4B revenue), unit sales falling, new CEO; mid-cycle level unclear without 10-K segment history. The finance arm is now small after the KKR and PIMCO deal."
 risk: medium               # low (25% MOS) | medium (30%) | high (40%)
 tailwind: headwind          # tailwind | neutral | headwind (copy from the industry file)
 updated: "2026-12-22"
