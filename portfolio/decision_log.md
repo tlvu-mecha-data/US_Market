@@ -11692,3 +11692,6 @@ OPENLANE. Q3 2026 release splits corporate debt ($534M) from AFC's loan-backed d
 
 - Second look: owner earnings ~$1.75B, EV ~$27B, debt ~9.7x; reference value ~$42 vs $62.72, no 20%-a-year price.
 
+
+## 2026-12-22 — CASH (Pathward Financial) — filing check: Watch, buy $50.36 unchanged (Duet)
+- FY2026 10-K: 94% of deposits from payments partners; net charge-offs ~1.4% of loans; no preferred beyond $13.7m trust preferred. Amended FY2024 reports filed Aug-Sep 2025 (reason not read). Price $63.86 (Webull close 2026-12-22). Write-up: industries/banks/CASH/.
