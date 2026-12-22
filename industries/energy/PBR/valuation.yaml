@@ -1,0 +1,63 @@
+# Input for tools/valuation.py. Units: USD millions unless noted (history in BRL millions). Price: USD per share. Shares: millions.
+# 1 PBR ADR = 2 common shares (PBR-A ADR = 2 preferred shares). ~12.89B shares (common + preferred) = ~6,444M ADR equivalents,
+# all valued at the PBR (common) price. Balance sheet BRL converted at ~5.2 BRL per USD (Q3 2026 rate implied by the company's
+# own BRL/USD figures: BRL 39.8B = US$7.7B). Brazilian government controls ~50.3% of common shares [Reference].
+ticker: "PBR"
+name: "Petróleo Brasileiro S.A. - Petrobras (ADR)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # state-controlled: fuel pricing, dividend policy, capex choices and CEO set by Brasília; past corruption
+                           # scandal (Lava Jato, 2014); but world-class low-cost pre-salt deepwater; BRL currency; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (BRL); Petrobras Q3 2026 results (Nov 2026, via Brazil Energy Insight); Webull close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "Q3 2026 net income BRL 39.8B (US$7.7B), ex one-offs BRL 47.9B (US$9.3B, +68%); adjusted EBITDA BRL 85.8B; OCF BRL 61.8B (US$12B); capex BRL 33B (US$6.4B). Gross debt US$70B, net debt US$57.8B (both incl. FPSO leases). Record production 3.51M boe/d operated; 2026 guidance raised to 3.3-3.4M boe/d. Dividends BRL 15.3B for Q3. Webull: lease liabilities BRL 178B (mostly FPSO charters)."
+
+market:
+  price: 16.41
+  price_date: "2026-12-21"
+  price_source: "Webull close (PBR common ADR; PBR-A preferred ADR not on Webull)"
+  diluted_shares_m: 6444
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), BRL converted at 5.2"
+  short_term_debt: 11319
+  long_term_debt: 24224
+  lease_liabilities: 34169
+  cash: 6840
+  short_term_investments: 5205
+  operating_cash_needed: 2000
+  minority_interest: 179
+  non_operating_assets: 0          # pension deficits (Petros) and decommissioning provisions not counted (TODO)
+
+history:   # BRL millions
+  - {year: 2019, revenue: 302245, net_income: 40137, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 272069, net_income: 7108, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 452668, net_income: 106668, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 641256, net_income: 188328, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 511994, net_income: 124606, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 490829, net_income: 36606, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 497549, net_income: 110129, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 18500 # [Inference] mid-cycle (~$70 Brent), unlevered: net income ex one-offs ~US$16-17B (2025 BRL 110B,
+                                   # normalized EPS BRL 9.17 ≈ BRL 118B ≈ US$21B at ~5.6 BRL/USD on ~$69 Brent, but 2024 only BRL 37B
+                                   # after FX losses and one-offs) + ~US$2.5B after-tax interest (incl. FPSO lease interest).
+                                   # Capex ~US$20B+/yr includes new FPSOs for growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.34
+  growth_1_5: 0.03                 # [Inference] production growth from new FPSOs (2026 +~8%), then flat-to-up
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.12
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

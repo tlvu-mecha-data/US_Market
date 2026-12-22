@@ -492,6 +492,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PPG](../industries/materials/PPG/research.md) | materials | headwind | $115.92 | 2026-12-18 | $92.46 | **$55.94** | 107.2% above | 6.5% | 20.0% | 24.6% | EV/OE 19.0x | 2026-12-21 |
 |  | [HAS](../industries/restaurants_leisure/HAS/research.md) | restaurants_leisure | neutral | $105.07 | 2026-12-21 | $84.22 | **$50.70** | 107.2% above | 5.1% | -4.5% | — | EV/OE 19.2x | 2026-12-21 |
 |  | [EXC](../industries/utilities/EXC/research.md) | utilities | tailwind | $43.38 | 2026-12-21 | $29.90 | **$20.93** | 107.3% above | 7.6% | — | 10.5% | P/B 1.49x | 2026-12-22 |
+|  | [PBR](../industries/energy/PBR/research.md) | energy | neutral | $16.41 | 2026-12-21 | $17.69 | **$7.92** | 107.3% above | 9.1% | — | 22.2% | EV/OE 9.0x | 2026-12-22 |
 |  | [SCHW](../industries/asset_managers_brokers/SCHW/research.md) | asset_managers_brokers | neutral | $92.78 | 2026-12-18 | $63.89 | **$44.72** | 107.5% above | 5.4% | 14.0% | 46.9% | P/B 3.11x | 2026-12-19 |
 |  | [PEG](../industries/utilities/PEG/research.md) | utilities | tailwind | $73.77 | 2026-12-21 | $50.76 | **$35.53** | 107.6% above | 6.0% | — | 3.1% | P/B 2.12x | 2026-12-22 |
 |  | [WDAY](../industries/software/WDAY/research.md) | software | tailwind | $165.43 | 2026-12-21 | $122.60 | **$79.52** | 108.0% above | 2.6% | 7.1% | -61.2% | EV/OE 33.8x | 2026-12-22 |
