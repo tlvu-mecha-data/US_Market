@@ -45,6 +45,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.20 | 2026-12-22 | $14.18 | **$8.51** | 8.1% above | 16.2% | — | — | EV/OE 8.9x | 2026-12-22 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.60 | 2026-12-21 | $29.58 | **$18.09** | 8.4% above | 17.5% | 17.8% | 10.3% | EV/OE 9.1x | 2026-12-21 |
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.97 | 2026-12-21 | $57.74 | **$26.73** | 8.4% above | 17.8% | 15.8% | 23.3% | P/B 0.77x | 2026-12-21 |
+|  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.25 | 2026-12-21 | $17.22 | **$10.33** | 8.9% above | 21.7% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.18 | 2026-12-21 | $15.57 | **$9.34** | 8.9% above | 19.9% | 11.8% | 107.7% | EV/OE 10.2x | 2026-12-22 |
 |  | [ONON](../industries/apparel_luxury/ONON/research.md) | apparel_luxury | neutral | $28.50 | 2026-12-21 | $46.14 | **$25.90** | 10.1% above | 17.5% | — | 38.5% | EV/OE 17.1x | 2026-12-22 |
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $34.65 | 2026-12-18 | $44.75 | **$31.32** | 10.6% above | 18.7% | 18.3% | 12.5% | P/B 1.86x | 2026-12-19 |
@@ -244,6 +245,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UBSI](../industries/banks/UBSI/research.md) | banks | neutral | $40.96 | 2026-12-19 | $34.41 | **$25.80** | 58.7% above | 8.5% | 8.3% | 13.6% | P/B 1.02x | 2026-12-22 |
 |  | [BJ](../industries/retail/BJ/research.md) | retail | neutral | $93.54 | 2026-12-21 | $94.40 | **$58.80** | 59.1% above | 9.2% | 66.2% | 9.4% | EV/OE 18.4x | 2026-12-22 |
 |  | [LZ](../industries/it_services/LZ/research.md) | it_services | neutral | $4.12 | 2026-12-22 | $3.97 | **$2.58** | 59.8% above | 5.5% | — | — | EV/OE 15.0x | 2026-12-22 |
+|  | [JOYY](../industries/it_services/JOYY/research.md) | it_services | neutral | $86.22 | 2026-12-22 | $89.91 | **$53.94** | 59.8% above | 10.4% | — | 31.8% | EV/OE 15.4x | 2026-12-22 |
 |  | [GM](../industries/autos/GM/research.md) | autos | headwind | $91.43 | 2026-12-21 | $124.99 | **$57.18** | 59.9% above | 7.3% | 13.5% | -19.3% | EV/OE 8.9x | 2026-12-21 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
 |  | [SAP](../industries/software/SAP/research.md) | software | tailwind | $201.15 | 2026-12-21 | $179.33 | **$125.53** | 60.2% above | 10.1% | 10.7% | 43.3% | EV/OE 24.4x | 2026-12-22 |
@@ -899,6 +901,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LNTH](../industries/pharma_biotech/LNTH/research.md) | pharma_biotech | neutral | $102.44 | 2026-12-21 | $56.97 | **$36.93** | 177.4% above | -3.9% | — | — | EV/OE 24.5x | 2026-12-22 |
 |  | [FAST](../industries/business_services/FAST/research.md) | business_services | neutral | $51.84 | 2026-12-17 | $25.77 | **$18.66** | 177.8% above | -3.6% | 35.1% | 41.1% | EV/OE 43.2x | 2026-12-19 |
 |  | [MOS](../industries/materials/MOS/research.md) | materials | neutral | $21.98 | 2026-12-21 | $13.19 | **$7.91** | 177.9% above | -1.6% | 13.0% | -4.0% | EV/OE 16.5x | 2026-12-21 |
+|  | [OR](../industries/materials/OR/research.md) | materials | neutral | $34.45 | 2026-12-19 | $17.71 | **$12.40** | 177.9% above | 2.3% | 16.5% | — | EV/OE 31.3x | 2026-12-22 |
 |  | [CVS](../industries/healthcare_services/CVS/research.md) | healthcare_services | neutral | $79.11 | 2026-12-21 | $101.81 | **$28.46** | 177.9% above | 6.8% | 7.5% | -48.1% | EV/OE 13.0x | 2026-12-22 |
 |  | [GEN](../industries/software/GEN/research.md) | software | neutral | $32.26 | 2026-12-21 | $28.39 | **$11.60** | 178.0% above | 4.3% | 33.7% | 22.0% | EV/OE 16.3x | 2026-12-22 |
 |  | [ORCL](../industries/software/ORCL/research.md) | software | tailwind | $120.98 | 2026-12-21 | $95.93 | **$43.50** | 178.1% above | 3.5% | 324.4% | — | EV/OE 28.0x | 2026-12-22 |
