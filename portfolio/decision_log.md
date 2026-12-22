@@ -11778,3 +11778,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — CLFD — second look, stays Too hard (Duet)
 
 - Clearfield: TTM GAAP earnings $0.13 a share vs price $27.04 (P/E ~205). Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — PDFS — second look, stays Too hard (Duet)
+
+- PDF Solutions: TTM GAAP earnings $0.38 a share vs price $34.11 (P/E ~90); latest quarter a small loss. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
