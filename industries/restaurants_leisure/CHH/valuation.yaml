@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CHH"
+name: "Choice Hotels International, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # asset-light hotel franchisor (Comfort, Quality, Econo Lodge, Cambria, Radisson Americas [Reference]);
+                           # economy/midscale US travel; debt $2.18B and rising; spends on key money and Cambria development
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. 2025 net income $370M includes ~$107M of other (non-operating) income [Fact: Webull; nature not checked]. Q3 2026 includes $33.5M of unusual charges. Shareholders' equity only $132M (buybacks $2.7B cumulative). Founder Bainum family owns a large stake [Reference]."
+
+market:
+  price: 114.87            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 45.1   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2177
+  lease_liabilities: 0
+  cash: 171
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 1041, net_income: 216, dividends: 49, buybacks_net: 107, equity_end: -184, d_and_a: 14, capex: 53, sbc: , interest_expense: 44, other_adjustments: 0}
+  - {year: 2019, revenue: 1115, net_income: 223, dividends: 48, buybacks_net: 29, equity_end: -24, d_and_a: 19, capex: 233, sbc: , interest_expense: 46, other_adjustments: 0}
+  - {year: 2020, revenue: 774, net_income: 75, dividends: 25, buybacks_net: 45, equity_end: -6, d_and_a: 26, capex: 35, sbc: , interest_expense: 57, other_adjustments: 31}
+  - {year: 2021, revenue: 1069, net_income: 289, dividends: 25, buybacks_net: 2, equity_end: 266, d_and_a: 25, capex: 78, sbc: , interest_expense: 58, other_adjustments: 0}
+  - {year: 2022, revenue: 1379, net_income: 332, dividends: 53, buybacks_net: 431, equity_end: 155, d_and_a: 30, capex: 94, sbc: , interest_expense: 35, other_adjustments: 0}
+  - {year: 2023, revenue: 1544, net_income: 259, dividends: 56, buybacks_net: 356, equity_end: 36, d_and_a: 76, capex: 118, sbc: , interest_expense: 53, other_adjustments: 96}
+  - {year: 2024, revenue: 1585, net_income: 300, dividends: 55, buybacks_net: 363, equity_end: -45, d_and_a: 71, capex: 146, sbc: , interest_expense: 66, other_adjustments: 18}
+  - {year: 2025, revenue: 1597, net_income: 370, dividends: 53, buybacks_net: 131, equity_end: 181, d_and_a: 79, capex: 146, sbc: , interest_expense: 99, other_adjustments: -107}
+
+assumptions:
+  normalized_owner_earnings: 350   # UNLEVERED. Normal net income ~$290M (2024 $300M; 2025 $370M less ~$80M after-tax non-operating gain;
+                                   # 2026 TTM ~$232M after one-offs) + after-tax interest (~$120M pre-tax, ~$92M after) - ~$30M for key money
+                                   # and development spending beyond D&A [Inference].
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                 # [Inference] room growth (Radisson Americas, international), US RevPAR flat
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # dividend $1.15/yr + buybacks
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

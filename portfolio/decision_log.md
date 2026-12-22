@@ -4676,3 +4676,14 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
 - Why: strong Sun Belt operator with low debt; 19x EV/OE; supply waves cap rents; MAA cheaper in the same markets.
 - Method: EV/owner earnings ~$0.74B before interest (core run-rate), growth 3.5%, exit 17x, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027).
+
+
+## 2026-12-22 — CHH (Choice Hotels) — Watch at $37.04 (Duet)
+
+- Decision: Watch. Buy price $37.04 (20%-a-year price with a 16x exit; intrinsic $73.57 less 30% is $51.50). Price $114.87 (2026-12-21),
+  ~3x; ~3.5%/yr expected.
+- Why: asset-light franchisor with ~28% operating margin and long buyback record; but weak 2026 (TTM net income ~$206M incl. one-offs),
+  debt up to $2.18B, ~21x owner earnings. ROE and retained test not meaningful (equity ~0).
+- Method: EV/owner earnings ~$350M unlevered; EV $7.2B; growth 4%/3%/3%, exit 16x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
