@@ -6846,3 +6846,11 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 - Review on: first year of GAAP profit.
 ## 2026-12-22 — FMX (FEMSA) — Watch at $30.49 (Duet foreign lane)
 - Price $120.90; ~28x owner earnings ~$1.66bn (own share); own-share profit fell in 2024-25. ~-4%/yr.
+
+
+## 2026-12-22 — HGV (Hilton Grand Vacations): Too hard
+
+- Decision: **Too hard** (hidden leverage, debt-funded deals). Price $37.73 (Dec 21 close).
+- Why: timeshare seller that lends to buyers; $7.78B debt, $3.56B goodwill and intangibles; free cash flow $154-237M a year vs buybacks $351-572M; net income $81M in 2025.
+- Would look again: 10-K showing modest company debt after netting customer loans, and free cash flow near profit.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

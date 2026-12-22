@@ -1333,8 +1333,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-67 | ~~GOLF~~ | restaurants_leisure | neutral | Duet | done | Watch: buy $31.66 vs $82.35; ~1.6%/yr, ~24x owner earnings | 2026-12-22 |
 | CDS-68 | ~~TNL~~ | restaurants_leisure | neutral | Duet | done | Too hard: lends to timeshare buyers, $6.1B debt, negative equity | 2026-12-22 |
 | CDS-69 | ~~RSI~~ | restaurants_leisure | neutral | Duet | done | Watch: buy $8.40 vs $13.60; ~9.8%/yr, profitable since 2024, tax risk | 2026-12-22 |
-| CDS-70 | HGV | restaurants_leisure | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Hilton Grand Vacations (timeshares) | 2026-12-22 |
-| CDS-71 | BBWI | retail | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Bath & Body Works | 2026-12-22 |
+| CDS-70 | ~~HGV~~ | restaurants_leisure | neutral | Duet | done | Too hard: timeshare lender, $7.8B debt, deals; FCF below buybacks | 2026-12-22 |
+| CDS-71 | BBWI | retail | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Bath & Body Works | 2026-12-22 |
 | CDS-72 | PATK | autos | headwind | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Patrick Industries (RV and boat parts) | 2026-12-22 |
 | CDS-73 | SONO | tech_hardware | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Sonos (home speakers) | 2026-12-22 |
 | CDS-74 | WWW | apparel_luxury | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Wolverine World Wide (Merrell, Saucony) | 2026-12-22 |

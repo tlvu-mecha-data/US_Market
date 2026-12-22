@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HGV"
+name: "Hilton Grand Vacations Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "Timeshare seller that lends to buyers and grew by debt-funded deals: $7.8B debt (company vs loan-backed split not checked), $3.6B goodwill and intangibles, free cash flow far below profit; cannot value with confidence without the 10-K"
+risk: high                 # timeshares under Hilton, Diamond and Bluegreen brands, with loans to buyers [Reference]
+tailwind: neutral          # [Inference]
+updated: "2026-12-22"
+source: "Webull annual income and cash flow 2019-2025, quarters to Q3 2026, balance sheet Sep 30, 2026; Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Bought Diamond Resorts (2021) and Bluegreen (2024) with debt (Webull investing outflows ~$1.6B and ~$1.4B). Customer loans (long-term notes receivable) $3.68B and timeshare inventory $2.39B at Sep 2026. Free cash flow (CFO - capex) was $154M (2025), $183M (2024), $237M (2023) while buybacks were $351-572M a year. Reference value only; no buy price."
+
+market:
+  price: 37.73             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 78.6   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 7776
+  lease_liabilities: 0
+  cash: 227
+  short_term_investments: 0
+  operating_cash_needed: 100  # [Inference]
+  minority_interest: 162
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2335, net_income: 176, dividends: 0, buybacks_net: -14, equity_end: , d_and_a: 126, capex: 39, sbc: , interest_expense: 95, other_adjustments: 108}
+  - {year: 2022, revenue: 3835, net_income: 352, dividends: 0, buybacks_net: 265, equity_end: , d_and_a: 244, capex: 97, sbc: , interest_expense: 129, other_adjustments: 84}
+  - {year: 2023, revenue: 3978, net_income: 313, dividends: 0, buybacks_net: 351, equity_end: , d_and_a: 213, capex: 75, sbc: , interest_expense: 166, other_adjustments: 71}
+  - {year: 2024, revenue: 4981, net_income: 47, dividends: 0, buybacks_net: 413, equity_end: , d_and_a: 268, capex: 126, sbc: , interest_expense: 311, other_adjustments: 239}
+  - {year: 2025, revenue: 5047, net_income: 81, dividends: 0, buybacks_net: 572, equity_end: , d_and_a: 273, capex: 146, sbc: , interest_expense: 292, other_adjustments: 101}
+
+assumptions:
+  normalized_owner_earnings: 370   # UNLEVERED reference only [Inference]: free cash flow ~$190M (2023-25 average CFO - capex)
+                                   # - SBC ~$40M [Inference, not shown] + after-tax interest ~$220M ($297M paid 2025 x 0.75).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
