@@ -1209,8 +1209,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M173 | ~~ALLT~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M174 | ~~GILT~~ | tech_hardware | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
 | M175 | ~~CINT~~ | it_services | see industry | Duet | done | Watch, buy $1.84 vs $2.86 (~11%/yr) | 2026-12-22 |
-| M176 | TRVG | it_services | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; trivago N.V., $0.37B | 2026-12-22 |
-| M177 | API | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Agora, Inc., $0.34B | 2026-12-22 |
+| M176 | ~~TRVG~~ | it_services | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
+| M177 | API | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Agora, Inc., $0.34B | 2026-12-22 |
 | M178 | SOHU | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Sohu.com Ltd, $0.31B | 2026-12-22 |
 | M179 | AUDC | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; AUDIOCODES LTD, $0.23B | 2026-12-22 |
 | M-note4 | — | — | — | Duet | note | Added 2026-12-22 21:00 UTC: foreign tech and communication companies listed in the US (20-F filers in the industry file), profitable on Webull TTM, ~$0.2-15B market value, biggest first. Left out as losses on Webull TTM: KC, IQ, VNET, SIFY, PSQL, LSPD, SSYS, LPL, IHS, TSAT, PONY, WRD, SMWB, HUYA, PERI, DQ, LAES, SILC, ARQQ, CRNT, POET, SOPH, MFI, HQ; WPP (loss, left to media lane if wanted); under ~$0.2B: RDCM and smaller. | 2026-12-22 |

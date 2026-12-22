@@ -8378,3 +8378,6 @@ Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: 
 ## 2026-12-22 — PAM — Too hard; Argentine energy, loss 2020, peso inflation accounting ($72.18 ADS); no deep dive
 ## 2026-12-22 — TGS — Too hard; Argentine gas pipelines, government-set tariffs, peso inflation accounting ($23.91 ADS); no deep dive
 ## 2026-12-22 — KEN — Too hard; holding company with profit driven by stake sales and write-downs ($66.40); no deep dive
+## 2026-12-22 — TRVG — Too hard (Duet)
+- TRVG: Too hard. Profit is near zero because it spends almost all revenue on advertising; it depends on Google traffic and on Expedia and Booking as both owners and customers.
+- Revisit: after two years of operating margin above ~8%.
