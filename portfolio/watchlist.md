@@ -929,6 +929,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KNF](../industries/materials/KNF/research.md) | materials | neutral | $51.56 | 2026-12-19 | $46.71 | **$17.63** | 192.5% above | 5.5% | 13.0% | 4.3% | EV/OE 17.6x | 2026-12-22 |
 |  | [PNW](../industries/utilities/PNW/research.md) | utilities | tailwind | $98.85 | 2026-12-21 | $48.28 | **$33.80** | 192.5% above | 3.9% | — | 3.1% | P/B 1.60x | 2026-12-22 |
 |  | [DOCU](../industries/software/DOCU/research.md) | software | neutral | $79.60 | 2026-12-21 | $38.85 | **$27.20** | 192.7% above | -7.0% | 21.6% | — | EV/OE 35.9x | 2026-12-22 |
+|  | [VALE](../industries/materials/VALE/research.md) | materials | neutral | $9.81 | 2026-12-21 | $8.96 | **$3.35** | 192.7% above | 3.5% | — | -19.8% | EV/OE 10.8x | 2026-12-22 |
 |  | [FANG](../industries/energy/FANG/research.md) | energy | neutral | $171.13 | 2026-12-21 | $154.61 | **$58.44** | 192.8% above | 3.3% | — | — | EV/OE 13.7x | 2026-12-22 |
 |  | [CMPR](../industries/media_entertainment/CMPR/research.md) | media_entertainment | neutral | $51.71 | 2026-12-22 | $27.16 | **$17.65** | 193.0% above | -1.4% | — | — | EV/OE 17.9x | 2026-12-22 |
 |  | [NVDA](../industries/semiconductors/NVDA/research.md) | semiconductors | tailwind | $137.77 | 2026-12-17 | $85.18 | **$46.85** | 194.1% above | -3.4% | 105.9% | 172.4% | EV/OE 29.2x | 2026-12-18 |

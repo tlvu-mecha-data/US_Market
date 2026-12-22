@@ -7825,3 +7825,5 @@ Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$
 - Same rule as other producers with losses in 2020-22 (Duet mid/small cap lane).
 ## 2026-12-22 — OII — Too hard; offshore oil services, losses in 2020 and 2021, work follows oil spending ($33.41); no deep dive
 - Same rule as other oil services with losses in 2020-22 (Duet mid/small cap lane).
+
+Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$5.5B. EV US$59B incl. expanded net debt US$16.4B, 10.8x. Exit 8x, MOS 40%, discount 11%. Intrinsic $8.96. Expected ~3.5%/yr. Q3 2026 pro forma EBITDA US$3.5B (-20%). Fails 20-cent test.

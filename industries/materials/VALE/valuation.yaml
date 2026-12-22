@@ -1,0 +1,64 @@
+# Input for tools/valuation.py. Units: USD millions unless noted (history in BRL millions). Price: USD per share. Shares: millions.
+# 1 VALE ADR = 1 common share. Vale reports in USD in its press releases (IFRS statements on Webull are in BRL).
+# Net claims use the company's "expanded net debt" (debt + leases + Brumadinho/Samarco obligations - cash) of US$16.4B at 30 Sep 2026.
+ticker: "VALE"
+name: "Vale S.A. (ADR)"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # iron ore (China), two deadly dam collapses (Mariana 2015, Brumadinho 2019) with settlement payments
+                           # for years; government pressure on CEO choice; but lowest-cost high-grade ore (Carajás) and a growing
+                           # copper/nickel unit (VBM, 10% sold to Manara); MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (BRL); Vale Q3 2026 results (Oct 2026, via Nasdaq call highlights; 6-K on sec.gov); Webull close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "Q3 2026 pro forma EBITDA US$3.5B (-20% y/y, lower iron ore prices), FCF US$2.2B, capex US$1.25B; 2026 capex toward low end of US$5.4-5.7B. Expanded net debt US$16.4B (target US$10-20B). Iron ore C1 cost US$23.1/t, all-in US$60.4/t; Base Metals EBITDA US$1.1B (+60%), copper all-in cost negative. Dividends US$1.7B paid Sept 2026; extraordinary dividend unlikely; buybacks considered. ~4.27B shares (down from ~5.13B in 2020)."
+
+market:
+  price: 9.81
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 4270
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), company expanded net debt in USD"
+  short_term_debt: 0
+  long_term_debt: 16400            # expanded net debt (net of cash) [Fact: Q3 call]
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 950           # BRL 4.96B at 5.2 [Fact: Webull]
+  non_operating_assets: 0          # 90% of Vale Base Metals is inside the operating earnings; equity stakes (Samarco 50%, MRS, others)
+                                   # not added (TODO)
+
+history:   # BRL millions
+  - {year: 2019, revenue: 144635, net_income: -6672, dividends: 695, buybacks_net: , equity_end: , d_and_a: 13814, capex: 13822, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 206098, net_income: 26713, dividends: 18709, buybacks_net: , equity_end: , d_and_a: 16597, capex: 21720, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 293524, net_income: 121228, dividends: 73287, buybacks_net: 29121, equity_end: , d_and_a: 16379, capex: 27301, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 226508, net_income: 95924, dividends: 34157, buybacks_net: 30640, equity_end: , d_and_a: 16386, capex: 28184, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 208066, net_income: 39940, dividends: 27967, buybacks_net: 13593, equity_end: , d_and_a: 15300, capex: 29446, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 206005, net_income: 31592, dividends: 20663, buybacks_net: 2054, equity_end: , d_and_a: 16525, capex: 35098, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 213595, net_income: 13814, dividends: 19971, buybacks_net: 0, equity_end: , d_and_a: 17306, capex: 33390, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5500  # [Inference] mid-cycle (~US$90-100/t iron ore), unlevered: underlying net income ~US$4.8B (2025
+                                   # normalized EPS BRL 6.21 x 4.27B ≈ BRL 26.5B at ~5.5) + ~US$1.2B after-tax interest, less ongoing
+                                   # dam settlement payments not in underlying profit (~US$0.5B net of tax) ≈ US$5.5B. Pro forma
+                                   # EBITDA run-rate ~US$14B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.30
+  growth_1_5: 0.02                 # [Inference] copper growth offsets softer iron ore as Simandou adds supply
+  growth_6_10: 0.01
+  terminal_growth: 0.0
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
