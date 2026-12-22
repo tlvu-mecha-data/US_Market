@@ -6695,3 +6695,6 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — ARMK (Aramark): Watch at $8.41
 - Price $60.52 (Dec 21 close), ~33x levered owner earnings; negative expected return. Medium risk, MOS 30%. ROE ~12%.
 - Unlevered owner earnings ~$720M; debt $5.23B. Duet consumer lane (row 91t).
+## 2026-12-22 — ESI — Watch $12.02 vs $32.77; ~25x owner earnings; ~2.6%/yr; 20c borderline (15-21c)
+- Biggest risk: price; $2.1B debt; 2026 sales jump not explained (purchase or metal prices)
+- Write-up: see the company folder (Duet mid/small cap lane).

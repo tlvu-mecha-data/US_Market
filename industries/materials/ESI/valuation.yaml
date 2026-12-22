@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 408 (Q3 2026 alone 114, ~456 a year) x (1-0.24) = ~310
+# + deal amortisation ~100 (est., D&A 151 in 2025) - stock pay ~30 (est.) = ~380; Q3 run-rate ~425. ~400 used.
+ticker: ESI
+name: Element Solutions Inc
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price and profile; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Specialty chemicals for circuit boards, chip packaging and electronics
+  assembly (MacDermid Alpha) and for plating, energy and industrial uses (Element Specialties) [Reference]. Quarterly sales jumped from
+  676 (Q4 2025) to 840-995 in 2026 while gross margin fell from ~41% to ~34%; likely metal prices passed through and a business bought,
+  not confirmed. Sold a business in 2025 (~348 inflow). Debt 2,082 vs cash 225 at Q3 2026.
+market:
+  price: 32.77
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 243.7
+balance_sheet:
+  short_term_debt: 28
+  long_term_debt: 2054
+  lease_liabilities: 0
+  cash: 225
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 15
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2400, net_income: 203, dividends: 62, buybacks_net: 20, equity_end: 2400, d_and_a: 164, capex: 46, sbc: 0}
+- {year: 2022, revenue: 2549, net_income: 187, dividends: 78, buybacks_net: 151, equity_end: 2300, d_and_a: 161, capex: 48, sbc: 0}
+- {year: 2023, revenue: 2333, net_income: 118, dividends: 77, buybacks_net: 0, equity_end: 2400, d_and_a: 167, capex: 53, sbc: 0}
+- {year: 2024, revenue: 2457, net_income: 244, dividends: 78, buybacks_net: 0, equity_end: 2450, d_and_a: 158, capex: 68, sbc: 0}
+- {year: 2025, revenue: 2551, net_income: 191, dividends: 78, buybacks_net: 25, equity_end: 2650, d_and_a: 151, capex: 62, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
