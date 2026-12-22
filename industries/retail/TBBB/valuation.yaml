@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (MXN figures converted at 18.1 MXN per USD). Price: USD per share. Shares: millions, diluted.
+
+ticker: "TBBB"
+name: "BBB Foods Inc."
+industry: "retail"
+type: operating
+status: too_hard
+too_hard_reason: "Priced for many years of fast growth and much wider margins: ~280x current owner earnings; heavy stock-based pay and dilution; reference intrinsic $12.07 vs $64.52"
+risk: high                 # very fast store growth, thin margin, heavy stock-based pay and share dilution, peso risk
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 (MXN), quarters Q4 2025-Q3 2026, Sep 2026 balance sheet, cash flow, price. Annual report (20-F) not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, foreign staples $2-15B pass). Tiendas 3B, a Mexican hard-discount grocer (small stores, mostly own brands, low prices), listed in New York in 2024 [Reference]. Revenue MXN 32.6B (2022), 44.1B, 57.4B, 78.2B (2025); last four quarters MXN 99.3B (Q3 2026 MXN 28.4B) [Fact, Webull]. Operating profit MXN 520M, 794M, 1,329M, -675M (2025); last four quarters ~MXN 530M [Fact, Webull]. Non-cash items in operating cash flow jumped to MXN 4.9B in 2025, mostly stock-based pay [Inference, TODO: need 20-F]. Diluted shares 162.5M in Q3 2026 vs 115M in 2025 [Fact, Webull]. Capex MXN 3.6B in 2025, mainly new stores. Sep 2026: cash and investments MXN 7.3B; debt MXN 17.1B, of which MXN 16.8B is lease liabilities [Fact, Webull]."
+
+market:
+  price: 64.52             # Webull 2026-12-22 intraday
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 162.5  # Q3 2026 diluted average (Webull total shares 126.5M)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 184     # MXN 3,326M current debt and leases
+  long_term_debt: 759      # MXN 13,731M, mostly leases (IFRS 16: rent sits below operating profit)
+  lease_liabilities: 0
+  cash: 403                # MXN 7,295M cash and investments
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference] till cash across ~3,000 stores
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  # history in USD at 18.1 MXN, from Webull annual statements (2024 shares issued at the IPO: MXN 4.54B)
+  - {year: 2022, revenue: 1800, net_income: -31, dividends: 0, buybacks_net: 0, equity_end: -260, d_and_a: 43, capex: 62, sbc: , interest_expense: 49, other_adjustments: 0}
+  - {year: 2023, revenue: 2435, net_income: -17, dividends: 0, buybacks_net: 0, equity_end: -256, d_and_a: 60, capex: 99, sbc: , interest_expense: 45, other_adjustments: 0}
+  - {year: 2024, revenue: 3173, net_income: 18, dividends: 0, buybacks_net: -251, equity_end: 223, d_and_a: 84, capex: 135, sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2025, revenue: 4318, net_income: -157, dividends: 0, buybacks_net: 0, equity_end: 228, d_and_a: 105, capex: 197, sbc: , interest_expense: 96, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 40    # UNLEVERED [Inference]. Operating profit over the last four quarters ~MXN 530M after stock-based pay,
+                                   # x 0.70 after tax = MXN 370M; plus depreciation of stores and leases (~MXN 2.2B) minus upkeep
+                                   # capex and lease payments of about the same, plus a little = ~MXN 0.7B = ~USD 40M. Growth below
+                                   # assumes margins widen as stores mature.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.35
+  growth_6_10: 0.15
+  terminal_growth: 0.03
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.20
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

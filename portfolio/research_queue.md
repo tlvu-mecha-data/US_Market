@@ -1990,7 +1990,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-167 | ~~SOWG~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (no business) | 2026-12-22 |
 | CDS-168 | ~~HAIN~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (debt, distress) | 2026-12-22 |
 | CDS-169 | ~~MICC~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $6.07 | 2026-12-22 |
-| CDS-170 | TBBB | retail | neutral | Duet | in progress | Foreign staples $2-15B pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-170 | ~~TBBB~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (priced for growth) | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
