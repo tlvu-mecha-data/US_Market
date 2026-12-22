@@ -32,3 +32,10 @@ P/B tied to ROE: sustainable ROE 11.5%, keeps 55%, exit P/B 1.2x. Expected retur
 
 ## 6. Decision
 **Watch, buy price $43.60** (price $58.96 is 35% above).
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Q3 2026 release via InsuranceNewsNet] EPS $1.72 ($1.78 adjusted); revenue $2.08B (+5%); title pre-tax margin
+  12.4% (12.7% adjusted); stockholders' equity $5,387M on ~102.7M shares (~$52.5 a share, matching the model's $52.71);
+  title claims provision $45M incl. an $11M release for older years. CEO expects home-loan volume to stay low for longer.
+- At ~$7.10 a year the return on book is ~13.5%, above the 11.5% normal used. **Buy price held at $43.60.**
+- What could go wrong: home sales and refinancing stay weak, commercial real-estate deals slow, a cyber or claims event.
