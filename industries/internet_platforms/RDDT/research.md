@@ -83,3 +83,7 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A.
 earnings; the gap to the buy price is small, but the US user decline is the thing to watch. Review on Q4 2026 results (Feb 2027).
 
 Plain-English doc: https://claude.ai/artifact/BT9bt3C9tWcVpYt3Yepp2i
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 5, 2026; same figures as the 10-K): revenue $2,203M (+69%), GAAP operating profit $442M after $343M stock pay, net income $530M with almost no tax, free cash flow $684M; cash and marketable securities $2,477M, no debt; diluted shares 202.1M for FY2025 and 202.9M in Q4 (201.9M used); $1B buyback approved. Owner earnings take the Q3 2026 operating profit x 4 (~$1,046M) taxed at 23%, ~$800M. On TTM operating profit ($908M) they would be ~$700M, so the buy price leans on growth holding up. Buy price $106.01 held.
