@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] mid-cycle operating profit before one-offs ~575 (FY2023-26: 529, 614, 621, 549) x (1-0.27) = ~420
+# - partners' share ~35 (minority interests take ~8-12% of profit) - capex above depreciation ~40 (capex 207-274 vs D&A 144-191)
+# - stock pay ~20 (est.) = ~325. ~330 used, net of minorities (so minority_interest set 0 below).
+ticker: CBT
+name: Cabot Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (September years), FY2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Carbon black for tires and plastics, specialty carbons, battery conductive
+  additives and other performance materials [Reference]. Cyclical; FY2026 (to Sept) operating profit 477 after ~72 one-off charges,
+  down from 621. Debt 1,252 vs cash 254. Partners own part of some plants (book minority 136).
+market:
+  price: 62.87
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 52.2
+balance_sheet:
+  short_term_debt: 72
+  long_term_debt: 1180
+  lease_liabilities: 0
+  cash: 254
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 4321, net_income: 209, dividends: 84, buybacks_net: 47, equity_end: 1300, d_and_a: 146, capex: 211, sbc: 0}
+- {year: 2023, revenue: 3931, net_income: 445, dividends: 88, buybacks_net: 94, equity_end: 1550, d_and_a: 144, capex: 244, sbc: 0}
+- {year: 2024, revenue: 3994, net_income: 380, dividends: 93, buybacks_net: 152, equity_end: 1600, d_and_a: 151, capex: 241, sbc: 0}
+- {year: 2025, revenue: 3713, net_income: 331, dividends: 96, buybacks_net: 160, equity_end: 1700, d_and_a: 154, capex: 274, sbc: 0}
+- {year: 2026, revenue: 3744, net_income: 213, dividends: 97, buybacks_net: 133, equity_end: 1635, d_and_a: 191, capex: 207, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 330
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

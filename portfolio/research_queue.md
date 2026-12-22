@@ -796,9 +796,9 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-095 | ~~FELE~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $50.19 (price $99.78, ~5%/yr) | 2026-12-22 |
 | IMS-096 | ~~HL~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: silver/gold miner, losses 2020, 2022-23 (as in the materials study); no deep dive | 2026-12-22 |
 | IMS-097 | ~~ESI~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $12.02 (price $32.77, ~2.6%/yr) | 2026-12-22 |
-| IMS-098 | CBT | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: CABOT CORP, public float $3.9B | 2026-12-22 |
+| IMS-098 | ~~CBT~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $25.33 (price $62.87, ~4%/yr) | 2026-12-22 |
 | IMS-099 | ~~CRC~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
-| IMS-100 | BCO | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: BRINKS CO, public float $3.7B | 2026-12-22 |
+| IMS-100 | BCO | transportation | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: BRINKS CO, public float $3.7B | 2026-12-22 |
 | IMS-101 | KAI | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: KADANT INC, public float $3.7B | 2026-12-22 |
 | IMS-102 | BRC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: BRADY CORP, public float $3.6B | 2026-12-22 |
 | IMS-103 | ~~CNX~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit); no deep dive | 2026-12-22 |
