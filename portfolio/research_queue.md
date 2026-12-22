@@ -1110,8 +1110,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M154 | ~~ATHM~~ | it_services | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
 | M155 | ~~GDS~~ | internet_platforms | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
 | M156 | ~~PAGS~~ | it_services | see industry | Duet | done | Watch (close to buy), buy $7.19 vs $7.66 (~18%/yr) | 2026-12-22 |
-| M157 | KARO | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Karooooo Ltd., $1.79B | 2026-12-22 |
-| M158 | GLOB | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Globant S.A., $1.75B | 2026-12-22 |
+| M157 | ~~KARO~~ | software | see industry | Duet | done | Watch, buy $31.33 vs $57.80 (~6%/yr) | 2026-12-22 |
+| M158 | GLOB | it_services | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Globant S.A., $1.75B | 2026-12-22 |
 | M159 | STNE | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; StoneCo Ltd., $1.66B | 2026-12-22 |
 | M160 | HIMX | semiconductors | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Himax Technologies, Inc., $1.33B | 2026-12-22 |
 | M161 | IMOS | semiconductors | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CHIPMOS TECHNOLOGIES INC, $1.31B | 2026-12-22 |

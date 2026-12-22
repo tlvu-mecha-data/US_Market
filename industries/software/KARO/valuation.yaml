@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from South African rand at ~17.5 ZAR per USD [Assumption]). Price: USD per share.
+# Shares: millions, diluted.
+
+ticker: "KARO"
+name: "Karooooo Ltd."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Singapore-listed-in-US owner of Cartrack: vehicle tracking and fleet software sold by subscription,
+                           # mainly in South Africa [Reference]; earnings in rand; founder owns most shares
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (February years), cash flow FY2025-FY2026 and Q2 FY2027 balance sheet, in ZAR (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Fiscal year ends February. Revenue ZAR 2.75B (FY2022) -> 5.48B (FY2026), +19% a year; GAAP operating profit ZAR 1.41B (FY2026, ~26%). Capex ZAR 1.22B (tracking devices fitted in customers' vehicles) runs above D&A (ZAR 1.01B) because subscriber growth needs new devices; capex equal to D&A treated as upkeep. TTM estimated at ~10% above FY2026. High payout of dividends."
+
+market:
+  price: 57.80             # Webull 2026-12-22 (52-week range $41.14-$68.80)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 30.9
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Aug 2026)"
+  short_term_debt: 51      # ZAR 895M incl. leases / 17.5
+  long_term_debt: 30       # ZAR 531M incl. leases / 17.5
+  lease_liabilities: 0
+  cash: 37                 # ZAR 649M / 17.5
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 2.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 157, net_income: 25.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 200, net_income: 34.1, dividends: 19.5, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 240, net_income: 42.2, dividends: 28.9, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 261, net_income: 52.6, dividends: 35.6, buybacks_net: 0, d_and_a: 43.6, capex: 61.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 313, net_income: 56.8, dividends: 35.1, buybacks_net: 0, d_and_a: 57.7, capex: 69.7, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 65  # UNLEVERED. FY2026 operating profit ZAR 1.41B x ~1.1 for TTM ≈ ZAR 1.55B x (1 - 25% tax)
+                                 # ≈ ZAR 1.16B, less ~ZAR 0.02B minority ≈ ZAR 1.14B ≈ $65M; upkeep capex = D&A [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.13               # [Inference] revenue +19% a year in rand FY2022-FY2026; rand tends to weaken
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # pays most profit as dividends
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

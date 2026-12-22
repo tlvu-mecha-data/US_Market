@@ -8020,3 +8020,8 @@ Watch, buy price $29.55 vs $60.64 (Dec 21 close, per ADR). Through-cycle owner e
 ## 2026-12-22 — CSTM — Watch $3.50 vs $21.48 (mid-cycle); ~16x mid-cycle owner earnings, ~5x peak 2026 profit; ~3%/yr
 - Biggest risk: profit swings with aluminium prices and demand; 2026 likely near a peak
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — KARO (Karooooo (Cartrack)) — Watch, buy price $31.33 (Duet)
+- Price $57.80 (Webull 2026-12-22). Owner earnings ~$65M; EV ~$1.85B (~28x). Expected ~6%/yr.
+- Main risk: rand weakness and slower subscriber growth.
+- Write-up: industries/software/KARO/.
