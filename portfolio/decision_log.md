@@ -4060,3 +4060,6 @@ Format:
 - Price $209.90 (Webull 2026-12-22). Owner earnings ~$170M unlevered [Inference]; EV ~$7.1B = ~42x. Growth 15%/8%, exit 22x, MOS 30%: intrinsic $145, ~3%/yr expected.
 - Main risk: short profit record (profitable only since 2023); payments revenue tied to rent volumes.
 - Write-up: `industries/software/APPF/`.
+## 2026-12-22 — LNTH (Lantheus) — Watch, buy price $36.93 (Duet)
+- Price $102.44 (close 2026-12-21). Unlevered owner earnings ~$285m [Inference], EV/OE ~24x. Intrinsic ~$57. Expected ~−4%/yr. High risk, 35% MOS.
+- Passes 20-cent test (~30c). Main risk: Pylarify losing share and price to rival prostate cancer scans.

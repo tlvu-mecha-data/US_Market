@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LNTH"
+name: "Lantheus Holdings, Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # diagnostic imaging agents: Pylarify (PSMA PET scan for prostate cancer) and Definity (heart ultrasound);
+                           # Pylarify faces rival PSMA agents and price pressure; 2025 deals added Alzheimer's PET tracers [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters Q3 2025-Q2 2026 (Webull had no Q3 2026 quarter yet; data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). TTM = Q3 2025-Q2 2026. Q1 2026 includes a $51.5m one-off gain (Webull 'unusual'). Debt = convertible notes ~$571m. TODO: add Q3 2026 when available; size of deal amortization."
+
+market:
+  price: 102.44            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 67.5   # Q2 2026 diluted average
+
+balance_sheet:
+  period: "Q2 2026 (30 Jun 2026)"
+  short_term_debt: 1
+  long_term_debt: 570
+  lease_liabilities: 0
+  cash: 593
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 347, net_income: 32, dividends: 0, buybacks_net: -2, equity_end: , d_and_a: 13, capex: 22, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2020, revenue: 339, net_income: -13, dividends: 0, buybacks_net: -1, equity_end: , d_and_a: 25, capex: 12, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2021, revenue: 425, net_income: -71, dividends: 0, buybacks_net: -6, equity_end: , d_and_a: 42, capex: 12, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2022, revenue: 935, net_income: 28, dividends: 0, buybacks_net: 66, equity_end: , d_and_a: 48, capex: 18, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2023, revenue: 1296, net_income: 327, dividends: 0, buybacks_net: -6, equity_end: , d_and_a: 60, capex: 92, sbc: , interest_expense: 15, other_adjustments: 0}
+  - {year: 2024, revenue: 1534, net_income: 312, dividends: 0, buybacks_net: 93, equity_end: , d_and_a: 65, capex: 80, sbc: , interest_expense: 15, other_adjustments: 0}
+  - {year: 2025, revenue: 1542, net_income: 234, dividends: 0, buybacks_net: 289, equity_end: , d_and_a: 70, capex: 36, sbc: , interest_expense: 15, other_adjustments: 0}
+  # 2020 Progenics deal paid in shares (shares 40m -> 67m); interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 285   # UNLEVERED [Inference]. TTM op. income $362m less one-off gain, plus one-off costs = ~$321m
+                                   # + deal amortization ~$60m = ~$381m x (1 - 23%) = ~$293m + depreciation ~$25m - capex ~$35m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.03                 # [Inference] Pylarify pressure offset by new tracers
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 14                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

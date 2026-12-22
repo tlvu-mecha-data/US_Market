@@ -983,8 +983,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-28 | ~~ALKS~~ | pharma_biotech | neutral | Duet | done | Too hard (pipeline and debt-funded deal); ref $6.23 vs $66.60 | 2026-12-22 |
 | HCS-29 | ~~HALO~~ | pharma_biotech | neutral | Duet | done | Watch, buy $31.81 vs $101.73 | 2026-12-22 |
 | HCS-30 | ~~TMDX~~ | medical_devices | tailwind | Duet | done | Watch, buy $21.43 vs $95.54 | 2026-12-22 |
-| HCS-31 | LNTH | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Lantheus Holdings, Inc., pharma and biotech, public float $4.3B | 2026-12-22 |
-| HCS-32 | ADMA | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Adma Biologics, Inc., pharma and biotech, public float $4.2B | 2026-12-22 |
+| HCS-31 | ~~LNTH~~ | pharma_biotech | neutral | Duet | done | Watch, buy $36.93 vs $102.44 | 2026-12-22 |
+| HCS-32 | ADMA | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Adma Biologics, Inc., pharma and biotech, public float $4.2B | 2026-12-22 |
 | HCS-33 | PSMT | retail | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Pricesmart Inc, warehouse clubs and general merchandise, public float $4.1B | 2026-12-22 |
 | HCS-34 | POST | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Post Holdings, Inc., packaged food, public float $3.9B | 2026-12-22 |
 | HCS-35 | INSP | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Inspire Medical Systems, Inc., medical devices and supplies, public float $3.8B | 2026-12-22 |
