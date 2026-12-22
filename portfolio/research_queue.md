@@ -942,8 +942,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M81 | ~~NRDS~~ | it_services | see industry | Duet | done | Watch, buy $6.04 vs $8.16 (~11%/yr) | 2026-12-22 |
 | M82 | ~~IIIV~~ | software | see industry | Duet | done | Too hard: GAAP operating loss TTM after selling merchant arm; debt | 2026-12-22 |
 | M-note | — | — | — | Duet | note | Added 2026-12-22 16:30 UTC: profitable small caps ~$0.5-2.5B (Webull). Left to other lanes by sector: DOCS, HSTM, GDRX (health care), SN (consumer), DLX, EBF, LYTS (industrials). Left out as losses on Webull TTM: GTM, AIOT, SSTK, BYRN, ANGI, UNIT. | 2026-12-22 |
-| M83 | EVCM | software | see industry | Duet | in progress | Small cap outside S&P 500/400, profitable on Webull TTM; no deep dive yet; EverCommerce Inc., $1.05B | 2026-12-22 |
-| M84 | IA | it_services | see industry | Duet | open | Small cap outside S&P 500/400, profitable on Webull TTM; no deep dive yet; INNOVATIVE SOLUTIONS & SUPPORT INC, $0.50B | 2026-12-22 |
+| M83 | ~~EVCM~~ | software | see industry | Duet | done | Watch, buy $1.44 vs $5.97 (~0%/yr, debt) | 2026-12-22 |
+| M84 | IA | it_services | see industry | Duet | in progress | Small cap outside S&P 500/400, profitable on Webull TTM; no deep dive yet; INNOVATIVE SOLUTIONS & SUPPORT INC, $0.50B | 2026-12-22 |
 | M85 | MPTI | tech_hardware | see industry | Duet | open | Small cap outside S&P 500/400, profitable on Webull TTM; no deep dive yet; M-tron Industries, Inc., $0.28B | 2026-12-22 |
 | M86 | BKTI | tech_hardware | see industry | Duet | open | Small cap outside S&P 500/400, profitable on Webull TTM; no deep dive yet; BK Technologies Corp, $0.23B | 2026-12-22 |
 | M-note2 | — | — | — | Duet | note | Added 2026-12-22 17:45 UTC: next tier down. Left out as losses on Webull TTM: AMCX, TBCH, DDD, TZOO; under ~$0.2B: ESP, TRAK, EGAN; HBB (consumer); KOPN, PAAI (odd figures). | 2026-12-22 |

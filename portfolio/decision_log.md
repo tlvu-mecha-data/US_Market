@@ -6458,3 +6458,7 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — RHHBY (Roche) — Watch at $20.79 per ADR (Duet foreign lane)
 - Price $58.27; ~25x owner earnings ~$15.7bn; profit flat to lower since 2020; fails 20c. ~-2%/yr.
+## 2026-12-22 — EVCM (EverCommerce) — Watch, buy price $1.44 (Duet)
+- Price $5.97 (Webull 2026-12-22). Owner earnings ~$78M; EV ~$1.47B (~19x); $520M debt; fair value ~$4. Expected ~0%/yr.
+- Main risk: slow growth with high debt; PE-controlled.
+- Write-up: industries/software/EVCM/.

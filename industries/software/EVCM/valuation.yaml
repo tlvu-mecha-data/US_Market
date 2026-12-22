@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EVCM"
+name: "EverCommerce Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # software and payments for small service businesses (home services, fitness, wellness); built from
+                           # many acquisitions; $520M of debt; controlled by private-equity owners [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). GAAP operating losses 2022-23; ~$56M TTM (9%) after stock pay. ~$45M/yr of acquired-intangible amortization added back (D&A ~$63M). Sold its marketing-technology unit in 2024 (loss in discontinued items). Only ~99M of ~176M shares trade freely [Webull]."
+
+market:
+  price: 5.97              # Webull intraday 2026-12-22 (52-week range $5.20-$13.02)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 177.1  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5.5
+  long_term_debt: 514.2
+  lease_liabilities: 0
+  cash: 139.0
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 620.7, net_income: -59.8, dividends: 0, buybacks_net: 0, d_and_a: 110.8, capex: 0, sbc: , interest_expense: 33.9, other_adjustments: 0}
+  - {year: 2023, revenue: 534.9, net_income: -45.6, dividends: 0, buybacks_net: 0, d_and_a: 94.9, capex: 0, sbc: , interest_expense: 46.4, other_adjustments: 0}
+  - {year: 2024, revenue: 562.2, net_income: -41.1, dividends: 0, buybacks_net: 0, d_and_a: 80.7, capex: 0, sbc: , interest_expense: 35.6, other_adjustments: 0}
+  - {year: 2025, revenue: 588.9, net_income: 17.6, dividends: 0, buybacks_net: 0, d_and_a: 67.2, capex: 0, sbc: , interest_expense: 38.1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 78  # UNLEVERED. TTM GAAP operating profit ~$56M + ~$45M acquired amortization = ~$101M x (1 - 23% tax)
+                                 # = ~$78M; capitalized software ~ depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04               # [Inference] revenue +~4-5%/yr 2023-2026
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8              # debt paydown and buybacks
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
