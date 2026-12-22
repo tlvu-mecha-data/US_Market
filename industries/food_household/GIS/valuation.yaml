@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GIS"
+name: "General Mills"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # strong brands (Cheerios, Blue Buffalo, Pillsbury) but volumes and profit falling; ~$13B debt (~4.8x adjusted operating profit); MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late May), indicators and Q2 FY2027 balance sheet; General Mills Q2 FY2027 8-K exhibit 99 (17 Dec 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). FY2026 (May 2026): net sales $18.4B, GAAP net loss $88M after ~$2.0B of charges (brand write-downs, yogurt and other exits), adjusted EPS ~$3.49 (Webull normalized). Sold US yogurt to Lactalis (FY2026, $1.05B gain) and Brazil (FY2027). Q2 FY2027 (Nov 2026): net sales $4.66B (-2% organic), adjusted operating profit $726M (-14%), adjusted EPS $1.06, GAAP EPS $1.57 incl $391M tax benefit [Reference]. FY2027 guide: organic sales -1.5% to +0.5%, adjusted operating profit -13% to -8% (toward low end), adjusted EPS $3.00-3.20 (toward low end); free cash flow ~95% of adjusted profit [Reference]. No buybacks in first half; dividend $2.44/share kept. Bought back $929M of notes for $750M in Q2. Debt $13.1B, cash $557M."
+
+market:
+  price: 30.07
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 536
+
+balance_sheet:
+  period: "Q2 FY2027 (29 Nov 2026)"
+  short_term_debt: 1845          # notes payable $861M + current long-term debt $984M
+  long_term_debt: 11225
+  lease_liabilities: 400         # [Inference] operating leases, not split out by Webull
+  cash: 557
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 10
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 16865, net_income: 1753, dividends: 1182, buybacks_net: -240, equity_end: 7067, d_and_a: 620, capex: 538, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 17627, net_income: 2181, dividends: 1196, buybacks_net: -260, equity_end: 8078, d_and_a: 595, capex: 461, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 18127, net_income: 2340, dividends: 1246, buybacks_net: 227, equity_end: 9535, d_and_a: 601, capex: 531, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 18993, net_income: 2707, dividends: 1245, buybacks_net: 715, equity_end: 10595, d_and_a: 570, capex: 569, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 20094, net_income: 2594, dividends: 1288, buybacks_net: 1171, equity_end: 10437, d_and_a: 547, capex: 690, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 19857, net_income: 2497, dividends: 1363, buybacks_net: 1977, equity_end: 9497, d_and_a: 553, capex: 774, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 19487, net_income: 2295, dividends: 1339, buybacks_net: 1413, equity_end: 9260, d_and_a: 539, capex: 625, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 18425, net_income: -88, dividends: 1315, buybacks_net: 500, equity_end: 7416, d_and_a: 555, capex: 540, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1950   # UNLEVERED [Inference]. FY2027 adjusted EPS ~$3.00 x 535m = ~$1.6B; plus after-tax interest ~$0.42B (debt in EV);
+                                    # less ~$60M after tax for restructuring that recurs; capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.00                  # [Inference] input costs high, volumes soft
+  growth_6_10: 0.025
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # dividend ~80% of adjusted profit plus some buybacks
+  holding_years: 5
+  exit_ev_oe: 12                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -6087,3 +6087,9 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — UNFI (United Natural Foods) — Too hard (Duet)
 - Price $55.77 (close 2026-12-21). Margin under 1% on $31B, losses FY2024-25, debt $1.56B plus leases; tool gives a negative 20%-a-year price.
+## 2026-12-22 — GIS (General Mills) — Watch at $2.67 (Duet)
+- Decision: Watch. Buy price $2.67 vs $30.07 (Dec 21 close); ~2% a year at today's price; intrinsic ~$19.
+- Why: strong brands but adjusted operating profit -8 to -13% in FY2027, buybacks stopped, $13.1B debt; 20c n/a (pays out ~all profit).
+- Method: unlevered owner earnings ~$1.95B, EV/OE 15x, growth 0% then 2.5%, exit 12x, MOS 30%.
+- Review on: Q3 FY2027 results (Mar 2027).
+- Plain-English doc: TODO (Doc limit).
