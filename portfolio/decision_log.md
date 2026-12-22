@@ -8183,3 +8183,9 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 - Price $6.03 (Webull 2026-12-22). Owner earnings ~$87M; EV ~$0.33B (~3.5x); investments counted at zero; price within 1% of buy. Expected ~28%/yr.
 - Main risk: falling profit as growth stalls, and dependence on a few apps in one region.
 - Write-up: industries/internet_platforms/YALA/.
+
+## 2026-12-22 — ESCA: Watch at $9.14
+
+- Decision: **Watch**, buy price $9.14 (20%/yr price; intrinsic $16.37, 30% MOS $11.46). Price $19.59 (Dec 21 close), ~1%/yr expected.
+- Why: home sporting goods; sales down 24% since 2021-22; fails retained earnings test; debt cut to $13M; ~16x owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).
