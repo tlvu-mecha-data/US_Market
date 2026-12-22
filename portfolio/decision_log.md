@@ -7311,3 +7311,6 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 ## 2026-12-22 — VSAT — Watch $14.70 vs $64.20 (IV $57.39, ~2.6%/yr)
 - Biggest risk: Starlink, debt
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — GLBE (Global-e): Watch at $19.42
+- Price $38.54 (Dec 21 close), ~3.9%/yr expected. Medium risk, MOS 30%. First GAAP profit in 2025; owner earnings ~$185M; no debt; Shopify dependence. Duet consumer lane (row 92l).
