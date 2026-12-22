@@ -7672,3 +7672,7 @@ Watch, buy price $25.91 vs $66.55 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $10.29 (20%/yr price; intrinsic $25.49, 40% MOS $15.29). Price $23.56 (Dec 21 close), ~4%/yr expected.
 - Why: Tommy Bahama and Lilly Pulitzer owner; adjusted EPS guidance cut to $0.80-1.00 (Dec 2026) from ~$10 at the FY2023 peak; ~$2.80 dividend well above earnings.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — KE (Kimball Electronics) — Watch, buy price $1.48 (Duet)
+- Price $18.37 (Webull 2026-12-22). Mid-cycle owner earnings ~$42M; EV ~$0.60B (~14x). Expected ~-3.7%/yr.
+- Main risk: car-electronics orders falling again while margins stay thin.
+- Write-up: industries/tech_hardware/KE/.
