@@ -10251,3 +10251,6 @@ Checked against the Q3 2026 results release (8-K): debt and units match; pending
 
 ## 2026-12-22 — BTU — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
 Checked against the FY2025 results balance sheet: mine closing $693M + retiree health $109M (we had ~$600M), plus $88M leases. Buy price $10.66 → $8.28.
+
+## 2026-12-22 — TCOM — annual-report check (Duet)
+- Checked against Trip.com's FY2025 annual results (same figures as the 20-F; prnasia copy): income from operations RMB15.77B (owner earnings ~RMB14.5B rests on this), stock pay RMB2.27B already in it; cash + restricted cash + short-term investments RMB78.5B; debt RMB19.3B short + RMB11.4B long = RMB30.8B (Q3 2026 RMB30.6B used); 2025 net income RMB33.3B included a RMB19.9B investment gain, which we leave out; diluted shares 698M in 2025, ~640-645M by Q3 2026. The 'Investments' line includes RMB27.3B of held-to-maturity deposits, so our 70% haircut on long-term investments is conservative. Inputs hold; buy price $42.19 unchanged.
