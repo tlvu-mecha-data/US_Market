@@ -3470,3 +3470,10 @@ Format:
 ## 2026-12-22 — JCI (Johnson Controls) — Watch at $71.29 (Duet)
 - Price $141.57 (Webull close 2026-12-21). FY2026: organic +8%, adjusted EPS $5.16, margin 18.8%, FCF $3.4B; Q4 orders +44%, backlog $23.0B; FY2027 guide adjusted EPS $6.15-6.30 (8-K). Passes 20c per share; restructuring costs every year; AFFF settlement tail.
 - Owner earnings ~$3.6B unlevered (FY2027); EV ~$94B = 26.3x; growth 9%/6%, exit 18x, MOS 30%: intrinsic $108.73, buy price $71.29, ~5.3%/yr. Research: `industries/building_construction/JCI/`.
+## 2026-12-22 — NVT (nVent Electric) — Watch at $52.31 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $52.31 (20%-a-year price; intrinsic $77.45). Price $121.46 (2026-12-19); ~2%/yr expected.
+- Why: enclosures, grounding and data-centre liquid cooling; revenue doubled 2020-25 helped by deals; ROE ~12% on goodwill-heavy
+  equity; Thermal Management sold 2025 (cash used for debt and buybacks); ~32x owner earnings.
+- Method: EV/owner earnings ~$660M; EV $20.9B = 31.7x; growth 9%, exit 20x, MOS 30%. Webull FY2020-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).

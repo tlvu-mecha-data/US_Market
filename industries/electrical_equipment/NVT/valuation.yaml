@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] continuing operating profit FY2025 617 + 22 one-offs = 639; TTM ~750 on data-centre growth (estimate) x
+# (1-0.22) = 585 + ~100 non-cash amortisation of acquired intangibles - ~25 stock pay = ~660. Capex (93) below depreciation.
+# Net income below is from continuing operations (Thermal Management sold in 2025; gains of 107/91/282 in 2023-25 excluded).
+ticker: NVT
+name: nVent Electric plc
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Electrical enclosures, fastening and grounding, and liquid cooling
+  for data centres; Irish-domiciled; sold its Thermal Management unit in 2025 [Reference]. Q3 2026 debt 2,181, cash 1,122.
+market:
+  price: 121.46
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 162.5
+balance_sheet:
+  short_term_debt: 14
+  long_term_debt: 2168
+  lease_liabilities: 0
+  cash: 1122
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 1999, net_income: -47, dividends: 119, buybacks_net: 36, equity_end: 2430, d_and_a: 103, capex: 40, sbc: 0}
+- {year: 2021, revenue: 2462, net_income: 273, dividends: 118, buybacks_net: 92, equity_end: 2550, d_and_a: 108, capex: 40, sbc: 0}
+- {year: 2022, revenue: 2295, net_income: 293, dividends: 117, buybacks_net: 58, equity_end: 2781, d_and_a: 114, capex: 46, sbc: 0}
+- {year: 2023, revenue: 2669, net_income: 460, dividends: 117, buybacks_net: 59, equity_end: 3201, d_and_a: 141, capex: 71, sbc: 0}
+- {year: 2024, revenue: 3006, net_income: 241, dividends: 127, buybacks_net: 97, equity_end: 3300, d_and_a: 146, capex: 74, sbc: 0}
+- {year: 2025, revenue: 3893, net_income: 429, dividends: 130, buybacks_net: 238, equity_end: 3797, d_and_a: 208, capex: 93, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 660
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.09
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

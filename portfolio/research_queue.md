@@ -631,8 +631,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-010 | ~~ATI~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $26.73 (price $216.01, peak-cycle profit) | 2026-12-22 |
 | IMS-011 | ~~AR~~ | energy | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the energy industry study (one commodity, erratic profit: losses 2019-21, EPS $5.69 2022 then $0.19 2024); no deep dive | 2026-12-22 |
 | IMS-012 | ~~RGLD~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $71.99 (price $256.34, mid-cycle gold) | 2026-12-22 |
-| IMS-013 | NVT | electrical_equipment | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: nVent Electric plc, public float $11.7B | 2026-12-22 |
-| IMS-014 | BAH | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Booz Allen Hamilton Holding Corp, public float $11.5B | 2026-12-22 |
+| IMS-013 | ~~NVT~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $52.31 (price $121.46, ~2%/yr) | 2026-12-22 |
+| IMS-014 | BAH | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Booz Allen Hamilton Holding Corp, public float $11.5B | 2026-12-22 |
 | IMS-015 | DTM | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: DT Midstream, Inc., public float $11.0B | 2026-12-22 |
 | IMS-016 | ~~ACM~~ | business_services | neutral | Duet | done | Skipped 2026-12-22: already Too hard in the building_construction industry study; no deep dive | 2026-12-22 |
 | IMS-017 | WMS | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ADVANCED DRAINAGE SYSTEMS, INC., public float $10.7B | 2026-12-22 |
