@@ -184,6 +184,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FOXA](../industries/media_entertainment/FOXA/research.md) | media_entertainment | headwind | $71.76 | 2026-12-21 | $69.41 | **$35.09** | 104.5% above | 3.5% | 14.3% | -42.1% | EV/OE 15.2x | 2026-12-21 |
 |  | [MCD](../industries/restaurants_leisure/MCD/research.md) | restaurants_leisure | neutral | $282.60 | 2026-12-18 | $183.96 | **$137.97** | 104.8% above | 7.0% | — | 101.1% | EV/OE 23.7x | 2026-12-21 |
 |  | [GOOGL](../industries/internet_platforms/GOOGL/research.md) | internet_platforms | tailwind | $279.92 | 2026-12-17 | $209.39 | **$136.20** | 105.5% above | 2.1% | 32.6% | 117.3% | EV/OE 29.8x | 2026-12-18 |
+|  | [DT](../industries/software/DT/research.md) | software | tailwind | $51.57 | 2026-12-22 | $35.83 | **$25.08** | 105.6% above | 3.1% | 10.6% | 9.6% | EV/OE 49.1x | 2026-12-22 |
 |  | [WSM](../industries/retail/WSM/research.md) | retail | neutral | $180.30 | 2026-12-17 | $129.04 | **$87.43** | 106.2% above | 1.1% | 59.1% | 45.9% | EV/OE 22.4x | 2026-12-18 |
 |  | [PPG](../industries/materials/PPG/research.md) | materials | headwind | $115.92 | 2026-12-18 | $92.46 | **$55.94** | 107.2% above | 6.5% | 20.0% | 24.6% | EV/OE 19.0x | 2026-12-21 |
 |  | [HAS](../industries/restaurants_leisure/HAS/research.md) | restaurants_leisure | neutral | $105.07 | 2026-12-21 | $84.22 | **$50.70** | 107.2% above | 5.1% | -4.5% | — | EV/OE 19.2x | 2026-12-21 |
