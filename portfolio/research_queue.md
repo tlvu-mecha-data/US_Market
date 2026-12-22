@@ -1723,7 +1723,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M465 | ~~EVLV~~ | tech_hardware | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M466 | ~~COUR~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M467 | ~~NABL~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
-| M468 | ~~TRIP~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
+| M468 | ~~TRIP~~ | internet_platforms | see industry | Duet | done | Second look 2026-12-22: Watch, buy $1.77 vs $7.50 (~-7%/yr). The loss is mainly a $374M write-down; cash flow is real (was Too hard: loss-making on Webull TTM). | 2026-12-22 |
 | M469 | ~~PAR~~ | tech_hardware | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M470 | ~~BBAI~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
 | M471 | ~~AI~~ | software | see industry | Duet | done | Too hard: loss-making on Webull TTM | 2026-12-22 |
