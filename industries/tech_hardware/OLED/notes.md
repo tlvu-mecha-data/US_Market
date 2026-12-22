@@ -1,2 +1,3 @@
 # OLED reading log
 - 2026-12-22: Webull annual statements FY2022-2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; snapshot $74.20. Buy $59.77, ~13%/yr.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (same figures as the 10-K): revenue $650.6M, operating profit $248.6M after $28.2M stock pay, operating cash flow $210.8M, capex $56.5M (new plant, above depreciation); cash and investments $979.4M including $377M of long-term investments, no debt; diluted shares 47.7M for FY2025, down to 45.8M in Q3 2026 after buybacks (matches). 2026 operating profit is running ~$54M a quarter (~$215M a year), a little under the $225M base, so owner earnings would be ~5% lower on the run-rate alone. Within the margin, so buy price $59.77 held.

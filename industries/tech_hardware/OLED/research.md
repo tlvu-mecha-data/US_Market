@@ -51,3 +51,7 @@ See valuation.md. EV ~$2.5B (market value ~$3.4B − ~$0.85B excess cash and inv
 **Watch.** A high-margin, debt-free company priced a little under fair value; it needs to fall about 19% to reach the buy price. Main risk: flat sales and dependence on a few screen makers, with key patents aging.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 10-K): revenue $650.6M, operating profit $248.6M after $28.2M stock pay, operating cash flow $210.8M, capex $56.5M (new plant, above depreciation); cash and investments $979.4M including $377M of long-term investments, no debt; diluted shares 47.7M for FY2025, down to 45.8M in Q3 2026 after buybacks (matches). 2026 operating profit is running ~$54M a quarter (~$215M a year), a little under the $225M base, so owner earnings would be ~5% lower on the run-rate alone. Within the margin, so buy price $59.77 held.

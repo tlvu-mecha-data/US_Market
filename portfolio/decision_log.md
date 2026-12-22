@@ -10467,3 +10467,5 @@ Checked against the Q3 2026 filing: $36M of leases added, 17.2M shares. Buy pric
 - WIT: owner earnings $1.4B → $1.55B; buy price $1.42 → $1.55 (price $2.12). Still Watch.
 - NICE: owner earnings $380M → $480M; buy price $62.44 → $78.20 (price $89.55); expected return 16.2% a year at today's price. Still Watch, ~15% above buy.
 - Checked the other 116 write-ups in this lane: they start from operating cash or free cash flow (stock pay subtracted once, correctly) or from GAAP profit with no second subtraction; left unchanged.
+## 2026-12-22 — OLED — annual-report check (Duet)
+- Checked against the FY2025 annual results (same figures as the 10-K): revenue $650.6M, operating profit $248.6M after $28.2M stock pay, operating cash flow $210.8M, capex $56.5M (new plant, above depreciation); cash and investments $979.4M including $377M of long-term investments, no debt; diluted shares 47.7M for FY2025, down to 45.8M in Q3 2026 after buybacks (matches). 2026 operating profit is running ~$54M a quarter (~$215M a year), a little under the $225M base, so owner earnings would be ~5% lower on the run-rate alone. Within the margin, so buy price $59.77 held.
