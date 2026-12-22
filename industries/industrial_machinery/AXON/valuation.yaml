@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AXON"
+name: "Axon Enterprise, Inc."
+industry: "industrial_machinery"
+type: operating
+status: too_hard
+too_hard_reason: "Value rests on 10+ years of fast growth: after stock pay (~$580M a year, ~16% of sales) owner earnings are ~$0.3B on a $36B company, GAAP operating loss in 2025 and negative free cash flow in 9M 2026. Earnings 5-10 years out can't be pinned to a reasonable range"
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, cash flow FY2022-25, Q3 2026 balance sheet; Axon Q3 2026 results (8-K Ex. 99.1, sec.gov, Nov 5, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $908.6M (+28%), GAAP net income $57.0M ($0.68/share), adjusted EBITDA $235.7M (25.9%), stock-based compensation $156.4M (9M $435.1M). 9M operating cash flow $8.2M, FCF -$74.5M. FY2026 guide: revenue $3.61-3.63B (~+30%), adjusted EBITDA $924-929M. ARR $1.75B (+40%); future contracted bookings $15.8B (+39%). Convertible debt $2.87B; cash and investments $1.66B short-term + $0.92B long-term (30 Sep 2026)."
+
+market:
+  price: 447.47
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 84
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2868
+  lease_liabilities: 0
+  cash: 1459
+  short_term_investments: 196
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 925     # long-term investments
+
+history:
+  - {year: 2019, revenue: 531, net_income: 1, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 681, net_income: -2, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 863, net_income: -60, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1187, net_income: 147, dividends: 0, buybacks_net: , equity_end: , d_and_a: 24, capex: 56, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1561, net_income: 176, dividends: 0, buybacks_net: , equity_end: , d_and_a: 33, capex: 60, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2083, net_income: 377, dividends: 0, buybacks_net: , equity_end: , d_and_a: 48, capex: 79, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2780, net_income: 125, dividends: 0, buybacks_net: , equity_end: , d_and_a: 83, capex: 136, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300   # [Inference] reference only: 2026 adjusted EBITDA ~$926M less stock pay ~$580M, capex ~$0.15B, tax; ~$0.3B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.30                 # [Inference] bookings +39%, ARR +40%; margins widen as stock pay falls relative to sales
+  growth_6_10: 0.15
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 30
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

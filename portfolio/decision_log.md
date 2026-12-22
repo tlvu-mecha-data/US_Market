@@ -3720,3 +3720,7 @@ Format:
 - Method: unlevered OE ~$3.3B; EV $57.2B = 17.3x; growth 3%, exit 13x, MOS 30%. Webull + Q3 FY2026 8-K.
 - Review on: Q4 FY2026 results (early Mar 2027).
 - Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
+
+## 2026-12-22 — AXON (Axon Enterprise) — Too hard (Duet)
+- Price $447.47 (Webull close 2026-12-21). FY2026 guide revenue $3.61-3.63B (+30%), adjusted EBITDA ~$926M; stock pay $435M in 9M 2026; FCF -$75M in 9M (Q3 8-K).
+- After stock pay owner earnings ~$0.3B on a $36B company; generous growth case gives intrinsic ~$249, 20%-a-year price ~$164. Revisit when FCF after stock pay passes ~$1B. Research: `industries/industrial_machinery/AXON/`.
