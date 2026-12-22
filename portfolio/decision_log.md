@@ -4989,3 +4989,8 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
 - Main risk: stop-loss claims and fee pressure. Write-up: industries/insurance/VOYA/.
 ## 2026-12-22 — PRVA (Privia Health) — Watch at $7.65 (Duet mid/small lane)
 - Price $27.18 (close 2026-12-21); about −10%/yr on our numbers. Revenue ~21%/yr but operating margin 2-3%; owner earnings ~$48m vs EV ~$3.2B (~66x). No debt.
+
+## 2026-12-22 — TDC (Teradata) — Watch, buy price $11.06 (Duet)
+- Price $31.96 (Webull 2026-12-22). Owner earnings ~$165M unlevered after stock pay [Inference]; EV ~$2.8B = ~17x. Growth −2%/0%, exit 9x, MOS 40% (high risk): intrinsic $18, about −7%/yr expected. Webull P/E ~7 is flattered by a $359M one-off gain in Q1 2026.
+- Main risk: customers moving to Snowflake, Databricks and cloud providers.
+- Write-up: `industries/software/TDC/`.

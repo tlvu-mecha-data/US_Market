@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TDC"
+name: "Teradata Corporation"
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # data-warehouse software for big companies; losing ground to Snowflake, Databricks and cloud
+                           # providers; revenue shrinking ~4-5% a year
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Q1 2026 included a $359M one-off gain and a $79M discontinued-operations loss (cause not checked); excluded. Term debt appears repaid (only ~$89M leases left). Stock pay ~$110M/yr counted as a cost."
+
+market:
+  price: 31.96             # Webull intraday 2026-12-22 (52-week range $23.86-$41.78)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 95.5   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 46
+  long_term_debt: 0
+  lease_liabilities: 43
+  cash: 432
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1917, net_income: 147, dividends: 0, buybacks_net: 244, equity_end: 0, d_and_a: 149, capex: 31, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2022, revenue: 1795, net_income: 33, dividends: 0, buybacks_net: 387, equity_end: 0, d_and_a: 134, capex: 16, sbc: , interest_expense: 39, other_adjustments: 0}
+  - {year: 2023, revenue: 1833, net_income: 62, dividends: 0, buybacks_net: 308, equity_end: 0, d_and_a: 116, capex: 20, sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2024, revenue: 1750, net_income: 114, dividends: 0, buybacks_net: 215, equity_end: 0, d_and_a: 100, capex: 26, sbc: , interest_expense: 30, other_adjustments: 0}
+  - {year: 2025, revenue: 1663, net_income: 130, dividends: 0, buybacks_net: 140, equity_end: 0, d_and_a: 90, capex: 20, sbc: , interest_expense: 16, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 165 # UNLEVERED. Normal quarterly operating profit ~$52M (Q4 2025-Q3 2026 ex the Q1 one-off) -> ~$210M x
+                                 # (1 - 24% tax) = ~$160M; D&A (~$90M) above capex + capitalized software; ~$165M. Cross-check
+                                 # FY2025 free cash $285M less stock pay ~$110M = ~$175M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: -0.02              # [Inference] revenue $1.92B (2021) -> $1.67B TTM; cloud growth not enough to offset on-premise decline
+  growth_6_10: 0.00
+  terminal_growth: 0.00
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95             # buybacks (~$140-390M a year)
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40         # high risk: shrinking against cloud rivals
+  buy_price_override:
