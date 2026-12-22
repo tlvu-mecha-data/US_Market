@@ -7,7 +7,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch (near buy price) |
 | Intrinsic value (USD/share) | $29.58 (10% discount rate) |
-| Buy price (USD/share) | **$18.09** (20%/yr price; intrinsic less 30% is $20.71; price $19.60, Webull close 2026-12-21) |
+| Buy price (USD/share) | **$18.98** (20%/yr price; intrinsic less 30% is $20.71; price $19.60, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 15.7–21.0% 2021–25, average ~17.8% |
 | $ earned per $1 retained | ~1.5c per share 2019–25 (EPS $1.62 → $1.74); 10c company level (tool). Fails, but Gentex now pays out ~90-100% of earnings |
@@ -27,7 +27,7 @@
 - **What worries:** no growth: net income $438M (2018) → $385M (2025), EPS $1.62 → $1.74; margins squeezed (gross margin 34% vs ~37%
   in 2018–19); automotive sales −1.3% in 9M 2026; car production flat; tariffs; customer concentration; VOXX is a lower-quality consumer
   business. 20-cent test fails. [Fact: Webull; release]
-- **Valuation:** owner earnings ~$400M unlevered; EV ~$3.66B = **9.1x**. Intrinsic ~$30; buy price **$18.09**; expected **~17.5%/yr**
+- **Valuation:** owner earnings ~$400M unlevered; EV ~$3.66B = **9.1x**. Intrinsic ~$30; buy price **$18.98**; expected **~17.5%/yr**
   at $19.60 with an 11x exit (mostly from the 11% cash yield). **Watch, about 8% above the buy price.**
 
 ## 1. Business and numbers (USD millions)
@@ -78,7 +78,7 @@ from Webull $0.60 likely includes a timing difference; regular dividend $0.12 a 
   ($100–105M). Net income 2023–25 was $385–428M. [Inference]
 - EV: 206M × $19.60 = $4.04B − cash and investments $0.38B = **$3.66B → 9.1x**, 10.9% yield.
 - Growth 4% for 5 years, 3% years 6–10, terminal 2%, discount 10% → intrinsic **$29.58**; after 30% MOS $20.71.
-- 20%-a-year price (5-year hold, exit 11x, 90% paid out): **$18.09**. Buy price **$18.09** (−8% from $19.60).
+- 20%-a-year price (5-year hold, exit 11x, 90% paid out): **$18.98**. Buy price **$18.98** (−8% from $19.60).
 - Expected return at $19.60: **~17.5%/yr** (11% cash yield mostly paid out + ~4% growth, exit 11x). With 0% growth and an 8x exit the
   20%-price falls to $13.31. [Inference]
 - Retained earnings test: per share 2019–25 kept $7.82 (EPS $11.27 − DPS $3.45), EPS +$0.12 (2018 $1.62 → 2025 $1.74) = **~1.5c**;
@@ -87,7 +87,7 @@ from Webull $0.60 likely includes a timing difference; regular dividend $0.12 a 
 
 ## 7. Decision
 
-**Watch, buy price $18.09, about 8% below today's $19.60 — the closest name in autos.** A dominant, debt-free niche business priced like
+**Watch, buy price $18.98, about 8% below today's $19.60 — the closest name in autos.** A dominant, debt-free niche business priced like
 a no-growth company (~9x owner earnings, ~11% cash yield). The catch is real: earnings have not grown in seven years, margins are
 lower, and car production is flat. Buy only near $18 or below, and only if 2027 shows revenue near the $2.80-2.90B guide without
 further margin loss. Review on Q4 2026 results (~early Feb 2027): 2027 guide, gross margin, VOXX profit, buyback pace.
@@ -97,3 +97,7 @@ further margin loss. Review on Q4 2026 results (~early Feb 2027): 2027 guide, gr
 - Webull annual statements 2018–25 and Q3 2026 balance sheet; price snapshot 2026-12-21.
 - [Gentex Q3 2026 results, 8-K ex. 99.1 (sec.gov)](https://www.sec.gov/Archives/edgar/data/0000355811/000035581126000060/exhibit99109302026.htm), 23 Oct 2026.
 - Industry: `industries/autos/_study_autos.md`.
+
+## Filing check (2026-12-22)
+- Starting figure: GAAP EBIT (gross margin less operating expenses, from the company's FY2026 guidance in the Q3 2026 8-K, Oct 23 2026), which already includes stock pay, but ~$22M of stock pay was then subtracted again. Corrected: owner earnings $400M -> $422M. Interest earned on cash and investments is below EBIT, so it is not double counted. Webull FY2025: operating income $459.8M, net income $384.8M, diluted shares 217.8M (205.3M outstanding Q3 2026), no debt.
+- **Buy price changed from $18.09 to $18.98** (intrinsic $31.11; ~19%/yr at $19.60, about 3% above the buy price).

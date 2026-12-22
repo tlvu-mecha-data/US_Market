@@ -41,8 +41,8 @@ history:
   - {year: 2025, revenue: 2534, net_income: 385, dividends: 107, buybacks_net: 301, equity_end: 2516, d_and_a: 104, capex: 131, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 400   # UNLEVERED. FY2026E revenue ~$2.65B x GM ~34.25% = $908M - opex ~$402M = EBIT ~$505M x (1 - 16.25% tax) = ~$423M,
-                                   # less SBC ~$22M [TODO 10-K]; capex ~= D&A. Net income 2023-25 $385-428M.
+  normalized_owner_earnings: 422   # UNLEVERED. FY2026E revenue ~$2.65B x GM ~34.25% = $908M - opex ~$402M = EBIT ~$505M x (1 - 16.25% tax) = ~$423M,
+                                   # (SBC ~$22M already inside opex, so not subtracted again; corrected 2026-12-22, was 400); capex ~= D&A. Net income 2023-25 $385-428M.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

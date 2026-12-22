@@ -10620,3 +10620,5 @@ Checked owner earnings, debt, cash and share counts against the latest filings (
 - Changed: ServiceNow buy $57.90 → $50.91 (2025 free cash flow included ~$0.34B after-tax interest on cash that the value also adds). Wipro $1.55 → $1.44 (now from operating profit; net income held ~INR 16B of net finance income on its cash). SAP $125.53 → $122.65 (2025 net income held EUR 0.7B of financial income; shares 1,150m). GoDaddy $84.31 → $82.97 (shares 126m). TIM Brasil $16.09 → $15.95 (shares 479m ADS).
 - Held: NICE $78.20 (interest income small and cash now $0.35B), Uber $52.63 (from operating profit), AppLovin $400.35 (net interest is a cost), Ericsson $8.23 (net financial income ~SEK 0.3B, covered by the $0.1B cut).
 - Already checked today by the other tech session: Tencent Music, NetEase, Baidu, Credo.
+## 2026-12-22 — GNTX, MHO — filing check (Duet)
+GNTX: stock pay was subtracted again from GAAP EBIT; owner earnings $400M -> $422M, buy $18.09 -> $18.98 (~19%/yr at $19.60). MHO: interest earned on $621M cash was inside the net margin used; owner earnings $360M -> $345M, buy $101.04 -> $96.61 (~16%/yr at $112.44).

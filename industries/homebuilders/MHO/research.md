@@ -46,7 +46,7 @@ Source: Webull (SEC data site blocked); equity approximated as BVPS x diluted sh
 ## 8. Valuation (tools/valuation.py → valuation.md)
 - Normal owner earnings $360M [Inference]: ~8.5% net margin on ~$4.25B revenue.
 - Growth 3%, terminal 2.5%, discount 10%, exit 10x, MOS 30%.
-- Intrinsic $193.86; after MOS $135.70; 20%-a-year price $101.04 → **buy $101**. Expected ~17%/yr at $112.44.
+- Intrinsic $193.86; after MOS $135.70; 20%-a-year price $96.61 → **buy $101**. Expected ~17%/yr at $112.44.
 - Sensitivity: OE $275M (today's level) → buy ~$76, ~10%/yr.
 
 ## 9. Risks
@@ -55,3 +55,7 @@ Margins still falling; small company in a cyclical industry; no dividend, so ret
 ## 10. Peers
 TOL $94 (~12%), PHM $84 (~12%), DHI $86 (~10%), NVR $3,455 (~11%), MTH $38 (~13%), KBH $16.56 (~10%), LEN $34 (~8%),
 MHO $101 (~17%) — best value in the group.
+
+## Filing check (2026-12-22)
+- Starting figure: a normal net margin (~8.5%) on revenue; net income includes ~$20-28M a year of interest earned (Webull non-operating income: $27.5M 2024, $20.0M 2025), while the $621M cash is also counted in EV. Corrected: owner earnings $360M -> $345M. Shares (25.03M at Sep 30 2026) and senior notes ($697M) match the Q3 2026 8-K used in the write-up.
+- **Buy price changed from $101.04 to $96.61** (intrinsic $185.55; ~16%/yr at $112.44).

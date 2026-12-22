@@ -40,7 +40,7 @@ history:
   - {year: 2025, revenue: 4418, net_income: 403, dividends: 0, buybacks_net: , equity_end: 3360, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 360   # [Inference] ~8.5% net margin on ~$4.25B revenue (2018-19 4.7-5.1%, 2021-24 10.6-12.5%, 2025 9.1%, TTM ~6.5%).
+  normalized_owner_earnings: 345   # [Inference] ~8.5% net margin on ~$4.25B revenue, less ~$15M after-tax interest earned on the $621M cash counted in EV (Webull non-operating income $20-28M a year; corrected 2026-12-22, was 360) (2018-19 4.7-5.1%, 2021-24 10.6-12.5%, 2025 9.1%, TTM ~6.5%).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
