@@ -1106,8 +1106,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M150 | ~~TKC~~ | telecom_cable | see industry | Duet | done | Too hard: hyperinflation accounts | 2026-12-22 |
 | M151 | ~~PHI~~ | telecom_cable | see industry | Duet | done | Watch, buy $10.90 (margin-of-safety price; debt makes the 20% formula negative) vs $14.92 (~2.6%/yr) | 2026-12-22 |
 | M152 | ~~CLBT~~ | software | see industry | Duet | done | Watch, buy $5.31 vs $11.88 (~-1.8%/yr) | 2026-12-22 |
-| M153 | MNDY | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; monday.com Ltd., $2.84B | 2026-12-22 |
-| M154 | ATHM | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Autohome Inc., $2.65B | 2026-12-22 |
+| M153 | ~~MNDY~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M154 | ATHM | it_services | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Autohome Inc., $2.65B | 2026-12-22 |
 | M155 | GDS | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GDS Holdings Ltd, $2.65B | 2026-12-22 |
 | M156 | PAGS | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; PagSeguro Digital Ltd., $2.11B | 2026-12-22 |
 | M157 | KARO | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Karooooo Ltd., $1.79B | 2026-12-22 |

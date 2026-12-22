@@ -7854,3 +7854,6 @@ Watch, buy price $6.48 vs $20.98 (Dec 21 close, per ADR). Mid-cycle unlevered ow
 - Decision: **Watch**, buy price $2.69 (20%/yr price; intrinsic $4.80, 40% MOS $2.88). Price $5.93 (Dec 21 close), ~2%/yr expected.
 - Why: cost cuts made it profitable (TTM operating profit ~$236M) and cash $1.34B covers $1.30B debt, but sales still shrink ~2% a year and profit is only three quarters old.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — MNDY — Too hard (Duet)
+- MNDY: Too hard. ~4% GAAP margin after stock pay; ~44x owner earnings.
+- Revisit: Two years of GAAP operating margin above ~12% with revenue still growing over ~15%.
