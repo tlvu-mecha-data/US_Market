@@ -1477,6 +1477,6 @@ Murphy's standing plan (keep studying every company not done yet). Foreign and U
 | 85-1 | ~~ARCC~~ | asset_managers_brokers | neutral | Duet | done | Largest business development company. | 2026-12-22 |
 | 85-2 | ~~BBD~~ | banks | neutral | Duet | done | Large Brazilian bank, US-listed. | 2026-12-22 |
 | 85-3 | FUTU | asset_managers_brokers | neutral | Duet | in progress | US-listed, no deep dive yet: Futu Holdings (online broker, Hong Kong), $13B | 2026-12-22 |
-| 85-4 | CNA | insurance | neutral | Duet | open | US-listed, no deep dive yet: CNA Financial (commercial insurer, 92% Loews), $12.5B | 2026-12-22 |
+| 85-4 | ~~CNA~~ | insurance | neutral | Duet | done | Large US commercial insurer, mostly owned by Loews. | 2026-12-22 |
 | 85-5 | AEG | insurance | neutral | Duet | open | US-listed, no deep dive yet: Aegon (Transamerica), $12B | 2026-12-22 |
 | 85-6 | BSAC | banks | neutral | Duet | open | US-listed, no deep dive yet: Banco Santander Chile, $14.5B | 2026-12-22 |

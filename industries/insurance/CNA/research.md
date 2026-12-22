@@ -1,0 +1,33 @@
+# CNA — CNA Financial Corporation
+
+| | |
+|---|---|
+| Industry | insurance |
+| Updated | 2026-12-22 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $47.85 (10% discount rate) |
+| Buy price (USD/share) | **$31.25** (price $46.105 on 2026-12-22) |
+| Risk / margin of safety | low, 25 |
+| ROE on start-of-year equity | ROE (Webull): 2020 5.5%, 2021 9.3%, 2022 6.4%, 2023 13.1%, 2024 9.4%, 2025 11.6%; average 10.1%. |
+| $ earned per $1 retained | Fails by this rough per-share measure (12.5 cents), which leaves out dividends; CNA pays out most of its profit (regular plus special dividends), mainly to Loews [Inference]. |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet large non-S&P 500 lane). Sources: Webull annual financial indicators FY2020-25 and Dec 22, 2026 snapshot. 10-K not read: SEC site blocked.. Peers: L (Loews, $54), TRV, CINF ($107.01), WRB ($47.88)..
+
+## 1. Business
+US commercial property-casualty insurer: specialty (professional liability, management liability), commercial (middle-market property, casualty, workers' comp) and international (Lloyd's). Also has a closed long-term-care book in run-off [Reference].
+
+## 2. Moat
+Long-standing agent relationships and specialty know-how; combined ratios in the low-to-mid 90s in recent years [Reference; Inference]. No strong cost edge.
+
+## 3. Management and red flags
+Loews (Tisch family) owns ~92%; CEO Doug Worman since 2025 [Reference]. Conservative balance sheet, high payout.
+
+## 4. Cycle and risks
+Catastrophe losses; reserve increases for older casualty years (social inflation); long-term-care reserves; tiny public float [Inference].
+
+## 5. Valuation
+Financial model: book $37.80, sustainable ROE 11.5%, normal EPS $4.40, growth 3%, exit P/B 1.2x, margin of safety 25% (low risk). Intrinsic value $47.85, buy price $31.25 vs $46.105; ~10% a year. Expected return at today's price: 10.1 a year.
+
+## 6. Decision
+Watch at $31.25. Steady insurer, fairly priced; Loews (buy $54) gives the same exposure plus other businesses.

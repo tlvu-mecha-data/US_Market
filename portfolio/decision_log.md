@@ -7332,3 +7332,9 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — KT — Watch $6.26 vs $17.47 (IV $19.36, ~6.5%/yr); passes 20c (28c)
 - Biggest risk: government influence, regulation
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CNA (CNA Financial Corporation) — Watch at $31.25 (Duet)
+
+- Decision: Watch. Buy price $31.25. Price $46.105; ~10.1/yr expected.
+- Why: ROE ~10%; ~10% a year; 92% owned by Loews.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
