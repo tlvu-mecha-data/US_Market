@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 1 share).
+# history: GBP millions (ratios only). FX used: 1 GBP = 1.347 USD [Inference: Webull's USD book value per ADR vs GBP book value].
+
+ticker: "BTI"
+name: "British American Tobacco p.l.c. (ADR)"
+industry: "food_household"
+type: operating
+status: watch
+risk: medium
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 (GBP) income, FY2025 balance sheet, cash flow 2023-2025; Webull snapshot (pre_close = close 2026-12-21). TODO: need annual report check of adjusted operating profit and Canada settlement payments."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). 2023 loss from a GBP 27.6bn write-down of US cigarette brands; 2024 included ~GBP 6.9bn of one-offs (Canada settlement charge). Owner earnings ~GBP 8.3bn (~$11.2bn) = operating profit ~GBP 10bn after 23% tax plus non-cash brand amortisation above capex [Inference]. The ITC stake is held at book value only."
+
+market:
+  price: 56.87
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2179
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025), GBP x 1.347"
+  short_term_debt: 3760     # GBP 2,791m
+  long_term_debt: 42204     # GBP 31,332m
+  lease_liabilities: 506    # GBP 376m
+  cash: 5177                # GBP 3,843m
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 295
+  non_operating_assets: 2497  # GBP 1,854m long-term investments at book (ITC stake worth more) [Inference]
+
+history:
+  - {year: 2020, revenue: 25776, net_income: 6400, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 25684, net_income: 6801, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 27655, net_income: 6666, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 27283, net_income: -14367, dividends: 5055, buybacks_net: 110, equity_end: , d_and_a: , capex: 601, sbc: , interest_expense: 1771, other_adjustments: 0}
+  - {year: 2024, revenue: 25867, net_income: 3068, dividends: 5213, buybacks_net: 792, equity_end: , d_and_a: , capex: 608, sbc: , interest_expense: 1796, other_adjustments: 0}
+  - {year: 2025, revenue: 25610, net_income: 7764, dividends: 5238, buybacks_net: 1173, equity_end: 47926, d_and_a: 2547, capex: 704, sbc: , interest_expense: 1725, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 11200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: -0.01
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -6672,3 +6672,5 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — SITM — Too hard (Duet)
 - Price $161.38 (Webull 2026-12-22). GAAP EPS $0.32 TTM, P/E ~508.
 - Revisit: GAAP operating margin above ~15% for a full year and a price under ~40x owner earnings.
+## 2026-12-22 — BTI (British American Tobacco) — Watch at $17.40 (Duet foreign lane)
+- Price $56.87; ~14.5x owner earnings ~$11.2bn, flat; net debt ~$41bn; tobacco volume decline. ~0.5%/yr.

@@ -1223,8 +1223,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-110 | ~~BUD~~ | beverages | headwind | Duet | done | Watch: buy $15.46 vs $75.06; $64bn net debt | 2026-12-22 |
 | HCS-111 | ~~UL~~ | food_household | neutral | Duet | done | Watch: buy $21.09 vs $64.23; fails 20c | 2026-12-22 |
 | HCS-112 | ~~SNY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $29.08 vs $52.29 | 2026-12-22 |
-| HCS-113 | BTI | food_household | headwind | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: British American Tobacco (ADR) | 2026-12-22 |
-| HCS-114 | GSK | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: GSK (ADR) | 2026-12-22 |
+| HCS-113 | ~~BTI~~ | food_household | headwind | Duet | done | Watch: buy $17.40 vs $56.87 | 2026-12-22 |
+| HCS-114 | GSK | pharma_biotech | neutral | Duet | in progress | Large foreign company listed in the US, health care or staples, no deep dive yet: GSK (ADR) | 2026-12-22 |
 | HCS-115 | TAK | pharma_biotech | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Takeda (ADR) | 2026-12-22 |
 | HCS-116 | DEO | beverages | headwind | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Diageo (ADR) | 2026-12-22 |
 | HCS-117 | CCEP | beverages | neutral | Duet | to do | Large foreign company listed in the US, health care or staples, no deep dive yet: Coca-Cola Europacific Partners | 2026-12-22 |
