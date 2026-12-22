@@ -10855,3 +10855,6 @@ PENN (PENN Entertainment, Inc.). Too hard: losses 2023-2025, $786M of write-down
 - Why: Low-cost BDC at 1.7x NAV
 - Method: P/B tied to sustainable ROE (financial)
 - Review on: next annual results (early 2027).
+## 2026-12-22 — Too hard names revisited (Duet)
+- Now Watch: WFRD $35.00 ($82.47, ~1%/yr), CWST $18.60 ($95.28), HLMN $0.59 ($7.11), WLDN $34.34 ($76.80), TWIN $7.09 ($22.56). Their too_hard.md rows removed.
+- Still too hard: MTW and NGS (negative buy price from debt), BV ($512M redeemable preferred on top of $931M debt), MG (cash buyout at $20.35 by H.I.G. Capital).

@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm from cash flow. 2025 cash from operations $330M less upkeep capex ~$220M (total capex $246M includes landfill growth) = ~$110M; add after-tax interest ~$40M and a little for 2026 growth, less ~$15M of stock pay (added back in cash from operations) = ~$165M.
+ticker: CWST
+name: Casella Waste Systems
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Collects, recycles and landfills solid waste in the US Northeast and Mid-Atlantic; grows by buying smaller haulers [Reference]. GAAP profit is small because of large amortisation of landfills and acquired contracts [Fact/Inference]."
+market:
+  price: 95.28
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 63.64
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1382
+  lease_liabilities: 0
+  cash: 12
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 889, net_income: 41, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 100, capex: 110, sbc: 0}
+- {year: 2022, revenue: 1085, net_income: 53, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 126, capex: 131, sbc: 0}
+- {year: 2023, revenue: 1265, net_income: 25, dividends: 0, buybacks_net: -496, equity_end: , d_and_a: 171, capex: 155, sbc: 0}
+- {year: 2024, revenue: 1557, net_income: 14, dividends: 0, buybacks_net: -497, equity_end: , d_and_a: 235, capex: 204, sbc: 0}
+- {year: 2025, revenue: 1837, net_income: 8, dividends: 0, buybacks_net: 0, equity_end: 1579, d_and_a: 307, capex: 246, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 165
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

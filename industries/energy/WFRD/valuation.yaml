@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Operating profit 2023-25 $815M, 938, 717; last four quarters ~$550M plus ~$74M of one-offs. Mid-cycle set at ~$650M x (1-0.25) = ~$490M; capex runs at or below depreciation.
+ticker: WFRD
+name: Weatherford International
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Oilfield services: drilling and well construction, completions, production and well intervention in ~75 countries [Reference]. Went through bankruptcy in 2019 and lost money 2020-21; profitable since 2022, with debt cut from ~$2.9B to $1.48B [Fact/Inference]. Agreed in Dec 2026 to buy InflowControl (Norway) [Reference: Webull news]."
+market:
+  price: 82.47
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 72.5
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1480
+  lease_liabilities: 0
+  cash: 1161
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 36
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 3645, net_income: -450, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 350, capex: 70, sbc: 0}
+- {year: 2022, revenue: 4331, net_income: 26, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 349, capex: 132, sbc: 0}
+- {year: 2023, revenue: 5135, net_income: 417, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 327, capex: 209, sbc: 0}
+- {year: 2024, revenue: 5513, net_income: 506, dividends: 56, buybacks_net: 99, equity_end: , d_and_a: 343, capex: 299, sbc: 0}
+- {year: 2025, revenue: 4918, net_income: 431, dividends: 72, buybacks_net: 101, equity_end: 1992, d_and_a: 267, capex: 226, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 490
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
