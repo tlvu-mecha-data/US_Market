@@ -10222,3 +10222,6 @@ Checked against the 4Q25 results release: 2025 adjusted profit R$4.15B vs report
 ## 2026-12-22 — LILA — Too hard (Duet)
 - LILA: Too hard. Loss-making Latin American telecom with heavy debt.
 - Revisit: after Puerto Rico losses stop and debt falls.
+## 2026-12-22 — JBI and ERII — follow-up checks (Duet)
+- JBI: Q3 2026 charge was an $18.3M non-cash write-down of goodwill and brand names; 2026 EBITDA guidance cut 23% to ~$130M. Verdict unchanged (Watch $1.39).
+- ERII: Q3 2026 revenue -65% to $11.2M, nine-month loss $21.8M; company blamed the war in Iran for lost desalination projects. Verdict unchanged (Watch $4.05), which assumes those orders come back.

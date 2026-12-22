@@ -39,4 +39,4 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 
 ## 3. Verdict
 
-**Watch.** Cheap on cash flow, but the debt makes the buy price very low; a small change in profit moves the share value a lot. The Q3 2026 charge was not checked.
+**Watch.** Cheap on cash flow, but the debt makes the buy price very low; a small change in profit moves the share value a lot. The Q3 2026 loss came from an $18.3M non-cash write-down of goodwill and brand names (BETCO, Kiwi II, DBCI, ACT), and management cut 2026 adjusted EBITDA guidance by 23% to about $130M as self-storage repair and renovation demand stayed weak (core self-storage revenue -10.6%) [Reference: Panabee summary of the Q3 2026 release].

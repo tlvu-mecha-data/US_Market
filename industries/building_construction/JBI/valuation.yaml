@@ -10,7 +10,7 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
-notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes roll-up doors and hallway systems for self-storage buildings and trailers; sales fell from $1.07B (2023) to $0.88B (2025) as self-storage building slowed [Fact]. Q3 2026 had an $18M one-off charge (reason not checked)."
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes roll-up doors and hallway systems for self-storage buildings and trailers; sales fell from $1.07B (2023) to $0.88B (2025) as self-storage building slowed [Fact]. Q3 2026 had an $18.3M non-cash write-down of goodwill and brand names, and 2026 adjusted EBITDA guidance was cut 23% to about $130M [Reference]."
 market:
   price: 3.6
   price_date: '2026-12-19'

@@ -10,7 +10,7 @@ risk: medium
 tailwind: tailwind
 updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
-notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes ceramic pressure exchangers that cut energy use in seawater desalination plants; also sells them for refrigeration and wastewater [Reference]. No debt, $83M cash and short-term investments [Fact]. TTM EPS fell to $0.08 from $0.42 in 2025 and the price is down from a $16.30 high (reason not checked)."
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes ceramic pressure exchangers that cut energy use in seawater desalination plants; also sells them for refrigeration and wastewater [Reference]. No debt, $83M cash and short-term investments [Fact]. TTM EPS fell to $0.08 from $0.42 in 2025 and the price is down from a $16.30 high (Q3 2026 revenue -65% to $11.2M, nine-month loss $21.8M; the company blamed the war in Iran)."
 market:
   price: 7.43
   price_date: '2026-12-19'

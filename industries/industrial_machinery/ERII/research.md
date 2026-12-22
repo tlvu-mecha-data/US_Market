@@ -18,7 +18,7 @@
 
 - **How it makes money:** sells ceramic pressure exchangers that recover energy in seawater desalination plants, and is trying to sell them for refrigeration (CO2 systems) and wastewater [Reference].
 - **What is good:** no debt, $83M cash and short-term investments; high gross margins (~65%) [Fact].
-- **What holds it back:** sales depend on a few big desalination projects; TTM EPS fell to $0.08 from $0.42 in 2025 and the price fell from $16.30 to $7.43 (reason not checked) [Fact].
+- **What holds it back:** sales depend on a few big desalination projects; TTM EPS fell to $0.08 from $0.42 in 2025 and the price fell from $16.30 to $7.43 (the company blamed the war in Iran for lost desalination orders) [Fact/Reference].
 - **Valuation:** owner earnings ~$15M (share pay counted as a cost), 5% growth, 18x exit, plus net cash: intrinsic $5.78, 20%-a-year price **$4.05**; ~6.4% a year at $7.43 [Inference].
 
 ## 1. Numbers
@@ -40,4 +40,4 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 
 ## 3. Verdict
 
-**Watch.** Profit has been flat for years and dropped in 2026. Look again once the 2026 drop is explained and profit recovers.
+**Watch.** Profit has been flat for years and turned to a loss in 2026: Q3 2026 revenue fell 65% to $11.2M and the nine-month loss was $21.8M; the company blamed the war in Iran, and big desalination project sales fell 95% [Reference: Q3 2026 release via Morningstar/Business Wire]. Our ~$15M owner earnings assumes those projects come back. Look again once orders recover.
