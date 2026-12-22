@@ -1470,8 +1470,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-103 | ~~WEYS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $27.64 | 2026-12-22 |
 | CDS-104 | ~~CPRI~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $3.81 | 2026-12-22 |
 | CDS-105 | ~~AFYA~~ | business_services | neutral | Duet | done | done 2026-12-22, Watch $10.28 | 2026-12-22 |
-| CDS-106 | GOOS | apparel_luxury | neutral | Duet | in progress | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Canada Goose (parkas); foreign (Canada), $0.6B | 2026-12-22 |
-| CDS-107 | BWMX | retail | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Betterware de Mexico (direct-sold household goods); foreign (Mexico), $0.5B | 2026-12-22 |
+| CDS-106 | ~~GOOS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $1.32 | 2026-12-22 |
+| CDS-107 | BWMX | retail | neutral | Duet | in progress | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Betterware de Mexico (direct-sold household goods); foreign (Mexico), $0.5B | 2026-12-22 |
 | CDS-108 | FNKO | restaurants_leisure | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Funko (collectible figures); US, $0.4B | 2026-12-22 |
 | CDS-109 | HBB | building_construction | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Hamilton Beach Brands (small kitchen appliances); US, $0.4B | 2026-12-22 |
 | CDS-110 | JAKK | restaurants_leisure | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): JAKKS Pacific (toys, costumes); US, $0.36B | 2026-12-22 |

@@ -8113,3 +8113,10 @@ Too hard (hard to understand). Brookfield Infrastructure Partners: Q3 2026 FFO $
 ## 2026-12-22 — LMB — Watch $24.36 vs $57.80; ~23x owner earnings; ~4%/yr; 20c ~31c (passes)
 - Biggest risk: 2026 profit dip; buying companies
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+
+## 2026-12-22 — GOOS: Watch at $1.32
+
+- Decision: **Watch**, buy price $1.32 (20%/yr price; intrinsic $6.55, 40% MOS $3.93). Price $6.73 (Dec 21 close), ~4%/yr expected.
+- Why: premium parkas, revenue up 69% in five years but profit flat; DTC comparable sales -7.5%; ~CAD 780M net debt with leases at the seasonal low point.
+- Plain-English doc: pending (Claude Docs daily limit).

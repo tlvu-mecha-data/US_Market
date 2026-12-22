@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Canada Goose reports in Canadian dollars (CAD). CAD figures converted at 1.41 CAD per USD, the rate implied by Webull's
+# own USD per-share figures (book value per share $3.36 vs CAD 4.76; TTM EPS $0.295 vs CAD 0.418) [Inference].
+
+ticker: "GOOS"
+name: "Canada Goose Holdings Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # one product (down parkas), China and weather dependent, DTC same-store sales falling, controlled by Bain Capital and founder
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (CAD, years end ~late Mar), quarters to Q2 FY2027 (27 Sep 2026), balance sheets, price; Q2 FY2027 press release (6-K, SEC). Annual report not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Q2 FY2027: revenue CAD 274.0M (+5.9%), DTC comparable sales -7.5%, operating loss CAD 21.6M; Baffin footwear sold (closed 10 Aug 2026, net proceeds CAD 15.1M), shown as discontinued [Fact: 6-K]. FY2027 outlook: revenue up low single digits, adjusted EBIT margin 11-12% incl ~1 point tariff hit [Fact: 6-K]. Very seasonal: most profit in Oct-Dec quarter; cash peaks in March and is lowest in September, so the balance sheet below is the average of 29 Mar 2026 and 27 Sep 2026. Buybacks: 3.49M shares at avg CAD 11.30 in the Nov 2025-Nov 2026 program; new program up to 3.16M shares [Fact: 6-K]. Leases on the balance sheet (IFRS 16), counted as debt."
+
+market:
+  price: 6.73              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 96.5   # 95.6M shares out (27 Sep 2026) plus small dilution [Inference]
+
+balance_sheet:
+  period: "Average of 29 Mar 2026 and 27 Sep 2026 (seasonal), CAD converted at 1.41"
+  short_term_debt: 80.7    # includes current lease liabilities
+  long_term_debt: 291.9
+  lease_liabilities: 213.6
+  cash: 175.7
+  short_term_investments: 0
+  operating_cash_needed: 40   # [Inference]
+  minority_interest: 12.9
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 640.9, net_income: 49.8, dividends: 0, buybacks_net: -2.8, equity_end: 409.6, d_and_a: 54.9, capex: 19.1, sbc: , interest_expense: 14.9, other_adjustments: 2.1}
+  - {year: 2022, revenue: 779.0, net_income: 67.1, dividends: 0, buybacks_net: 174.5, equity_end: 370.4, d_and_a: 67.9, capex: 25.5, sbc: , interest_expense: 22.9, other_adjustments: 12.3}
+  - {year: 2023, revenue: 863.1, net_income: 51.6, dividends: 0, buybacks_net: 18.9, equity_end: 333.0, d_and_a: 77.4, capex: 33.6, sbc: , interest_expense: 22.8, other_adjustments: 1.6}
+  - {year: 2024, revenue: 946.0, net_income: 41.4, dividends: 0, buybacks_net: 100.2, equity_end: 295.7, d_and_a: 89.4, capex: 39.6, sbc: , interest_expense: 30.1, other_adjustments: 1.8}
+  - {year: 2025, revenue: 956.3, net_income: 67.2, dividends: 0, buybacks_net: -0.4, equity_end: 383.8, d_and_a: 92.7, capex: 12.7, sbc: , interest_expense: 27.5, other_adjustments: 2.0}
+  - {year: 2026, revenue: 1083.8, net_income: 16.0, dividends: 0, buybacks_net: -0.4, equity_end: 431.5, d_and_a: 93.3, capex: 30.2, sbc: , interest_expense: 26.3, other_adjustments: 6.0}
+
+assumptions:
+  normalized_owner_earnings: 80    # UNLEVERED [Inference]. Operating profit ~CAD 150M (outlook ~CAD 175M adjusted; GAAP has small
+                                   # one-offs; FY2023-26 GAAP average ~CAD 128M) x 0.73 after tax = ~CAD 110M; D&A excluding
+                                   # leases (~CAD 50M) a bit above capex (~CAD 45M) = ~CAD 115M = ~$80M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03                 # [Inference] low single digits, as guided
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
