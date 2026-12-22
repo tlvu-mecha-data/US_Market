@@ -307,6 +307,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MAA](../industries/real_estate/MAA/research.md) | real_estate | neutral | $118.34 | 2026-12-22 | $95.99 | **$56.21** | 110.5% above | 8.4% | 9.0% | — | EV/OE 17.4x | 2026-12-22 |
 |  | [MELI](../industries/internet_platforms/MELI/research.md) | internet_platforms | tailwind | $1,445.32 | 2026-12-17 | $1,344.33 | **$680.10** | 112.5% above | 4.9% | 39.7% | — | EV/OE 28.0x | 2026-12-18 |
 |  | [PLMR](../industries/insurance/PLMR/research.md) | insurance | neutral | $167.52 | 2026-12-17 | $131.29 | **$78.77** | 112.7% above | 9.5% | 19.7% | 63.4% | P/B 4.47x | 2026-12-18 |
+|  | [OTIS](../industries/industrial_machinery/OTIS/research.md) | industrial_machinery | neutral | $69.71 | 2026-12-21 | $54.25 | **$32.77** | 112.7% above | 6.7% | — | 7.4% | EV/OE 19.9x | 2026-12-22 |
 |  | [ADP](../industries/software/ADP/research.md) | software | tailwind | $306.51 | 2026-12-17 | $199.01 | **$143.99** | 112.9% above | 2.2% | 85.2% | — | EV/OE 26.7x | 2026-12-18 |
 |  | [PG](../industries/food_household/PG/research.md) | food_household | headwind | $171.90 | 2026-12-17 | $126.33 | **$80.64** | 113.2% above | 3.1% | 31.5% | — | EV/OE 26.7x | 2026-12-18 |
 |  | [EXEL](../industries/pharma_biotech/EXEL/research.md) | pharma_biotech | neutral | $68.01 | 2026-12-21 | $49.91 | **$31.87** | 113.4% above | -1.3% | 17.4% | 340.6% | EV/OE 20.1x | 2026-12-22 |

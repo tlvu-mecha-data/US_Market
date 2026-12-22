@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "OTIS"
+name: "Otis Worldwide Corporation"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # stable service base, but new-equipment sales falling in China; negative equity (-$5.2B) from the 2020 spin-off debt and buybacks; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, Q3 2026 balance sheet; Otis Q3 2026 results (8-K Ex. 99, Oct 28, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $3.91B (+6% organic); Service $2.62B (+7% organic; modernization +20%), margin 24.2%; New Equipment $1.30B (+3%), margin 3.2%; China new-equipment sales down >20%, orders down low teens. GAAP EPS $1.08, adjusted $1.05 (flat). 2026 outlook: sales $15.1-15.3B, adjusted op. profit ~$2.4B, adjusted EPS $4.01-4.05, adjusted FCF ~$1.5B. YTD buybacks ~$800M, dividends ~$500M."
+
+market:
+  price: 69.71
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 386
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1224
+  long_term_debt: 7051
+  lease_liabilities: 0
+  cash: 866
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 272
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 12756, net_income: 906, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 14298, net_income: 1246, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 13685, net_income: 1253, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 14209, net_income: 1406, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 14261, net_income: 1645, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 14431, net_income: 1384, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1750  # [Inference] unlevered. 2026 adjusted EPS ~$4.03 x 386M = $1.56B; adjusted FCF ~$1.5B; + ~$0.2B
+                                   # after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.05                 # [Inference] service +mid single digits, buybacks; China new equipment shrinking
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

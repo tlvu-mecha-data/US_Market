@@ -4915,3 +4915,4 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 ## 2026-12-22 — PTC — Watch, buy price $87.13
 - Biggest risk: Manufacturing slowdown; heavy stock pay
 - Write-up: see the company folder (Duet tech lane).
+Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlevered (2026 adjusted EPS $4.01-4.05, adjusted FCF ~$1.5B); EV ~$34.9B = 19.9x. Growth 5%/4%, exit 17x, MOS 30%. Expected ~6.7%/yr. 20-cent test fails (~14c). Risks: China, thin new-equipment margins, negative equity.
