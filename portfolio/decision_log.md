@@ -8394,3 +8394,9 @@ Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: 
 - Revisit: after a full year of operating profit, or if management commits to returning the cash.
 ## 2026-12-22 — SUZ — Watch, not buyable (buy price $0) (Duet, large industrials/materials/energy/utilities lane)
 Suzano (Brazil, eucalyptus pulp). Watch, not buyable: the 20%-a-year price is below zero (-$0.66) because net debt ~US$16B exceeds the ~$10.4B market value; intrinsic ~$8.75 (intrinsic less 40% $5.25) vs $8.44 (Dec 21 close), expected ~5.9%/yr. ~12x mid-cycle unlevered owner earnings of ~$2.3B (EBITDA ~BRL 22.7B less sustaining capex, tax, leases). Lowest-cost producer, but reported profit swings with BRL on dollar debt. Lean pass on Webull only; TODO read 20-F. High risk, MOS 40%, exit 9x, 11% discount.
+
+## 2026-12-22 — LOVE: Too hard
+
+- Decision: **Too hard** (accounting red flag). Price $5.76 (Dec 21 close). Reference: 20%/yr price ~$6.50 if operating profit recovers to ~$15M.
+- Why: SEC settlement (Nov 2024) over hidden expenses; sales falling, big Q3 FY2027 loss, plan reset.
+- Plain-English doc: pending (Claude Docs daily limit).
