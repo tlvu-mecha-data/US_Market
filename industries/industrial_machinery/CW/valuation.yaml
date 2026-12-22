@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM Q3 2026 operating profit ~720 (FY2025 634; TTM EPS $14.99 vs $12.87 FY2025) x (1-0.22) = 562 + ~50
+# non-cash amortisation of acquired intangibles = ~610; capex (90) below depreciation. Normal year 600.
+ticker: CW
+name: Curtiss-Wright Corporation
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Defense electronics, naval nuclear pumps and valves (US Navy
+  submarines and carriers), commercial nuclear and industrial controls [Reference]. Q3 2026 debt 957, cash 281.
+market:
+  price: 509.75
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 36.8
+balance_sheet:
+  short_term_debt: 200
+  long_term_debt: 757
+  lease_liabilities: 0
+  cash: 281
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2391, net_income: 201, dividends: 28, buybacks_net: 189, equity_end: 1835, d_and_a: 116, capex: 47, sbc: 0}
+- {year: 2021, revenue: 2501, net_income: 263, dividends: 29, buybacks_net: 333, equity_end: 1928, d_and_a: 114, capex: 41, sbc: 0}
+- {year: 2022, revenue: 2557, net_income: 294, dividends: 29, buybacks_net: 47, equity_end: 2001, d_and_a: 112, capex: 38, sbc: 0}
+- {year: 2023, revenue: 2845, net_income: 355, dividends: 30, buybacks_net: 40, equity_end: 2348, d_and_a: 116, capex: 45, sbc: 0}
+- {year: 2024, revenue: 3121, net_income: 405, dividends: 32, buybacks_net: 239, equity_end: 2497, d_and_a: 108, capex: 61, sbc: 0}
+- {year: 2025, revenue: 3498, net_income: 484, dividends: 35, buybacks_net: 452, equity_end: 2587, d_and_a: 125, capex: 90, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 600
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

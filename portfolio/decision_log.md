@@ -3188,3 +3188,10 @@ Format:
   oversupply, occupancy/wage cycle; 26x EV/OE.
 - Method: EV/owner earnings ~$2.25B before interest, growth 10%/6%, exit 22x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — CW (Curtiss-Wright) — Watch at $209.61 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $209.61 (intrinsic $299.45 less 30%; 20%-a-year price $219.54). Price $509.75 (2026-12-19); ~1%/yr.
+- Why: naval nuclear, defense electronics and power equipment on long programmes; revenue up every year 2020-25, EPS $4.80 →
+  $12.87, 20c passes (54c), buybacks, low debt. Priced at ~33x owner earnings.
+- Method: EV/owner earnings ~$600M; EV $19.5B = 32.6x; growth 8%, exit 20x, MOS 30%. Webull FY2020-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).
