@@ -2785,3 +2785,15 @@ Format:
   Webull FY2018-25 + Q3 2026 8-K.
 - Review on: Q4 2026 results and 2027 outlook (Feb 2027).
 - Plain-English doc: https://claude.ai/artifact/JZviizAW8t8TGbr55YSPpU
+
+## 2026-12-22 — APEI (American Public Education) — Watch at $27.58 (Duet)
+
+- Decision: Watch. Buy price $27.58 (20%-a-year price with a 12x exit; intrinsic $47.50 less 40% is $28.50). Price $46.59
+  (2026-12-21); ~5%/yr expected.
+- Why: APUS (military, online) plus Rasmussen and Hondros nursing schools; recovering (2026 net income guide $48.5-53.2M vs losses
+  2022-23), $216M cash vs $86M debt, new $50M buyback. But the 2021 Rasmussen deal was largely written off ($146M + $67M), ROE
+  -3.8% avg 2021-25, 20c n/a/fails, military tuition-assistance and federal aid policy risk.
+- Method: EV/owner earnings ~$50M unlevered; EV $0.78B = 15.7x; growth 6% then 4%, 60% paid out, exit 12x, MOS 40%. Webull FY2019-25
+  + Q3 2026 release.
+- Review on: FY2026 results (Mar 2027); buy below ~$28.
+- Plain-English doc: https://claude.ai/artifact/8cT6GmQyE1rHDAhQXBaYK9

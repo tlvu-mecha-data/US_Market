@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "APEI"
+name: "American Public Education, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # for-profit schools: military tuition assistance and federal student aid rules; Rasmussen deal written down ($146M 2022, $67M 2023); recovering; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Q3 2026 results and raised FY2026 guidance from APEI's release (Nov 2026, via Finviz). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $169.1M (+3.6%); Health+ (Rasmussen, Hondros) $86.4M (+9.0%), enrollment 19,100 (+2.5%); Military+ (APUS) $82.7M (-0.5%; ~$6.0M shifted to Q4), course registrations 103,800 (+3.8%); net income to common $5.9M, EPS $0.32; adj. EBITDA $17.5M. 9M 2026 EPS $1.78. FY2026 guide (raised): revenue $695-701M, net income $48.5-53.2M, adj. EBITDA $98-105M, EPS $2.59-2.84, capex $23-26M. Cash and investments $216.4M, debt $86.2M (30 Sep 2026). $50M buyback approved Mar 2026; 274k shares bought in 9M. Preferred stock redeemed in 2025."
+
+market:
+  price: 46.59             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 18.7   # Q3 2026 diluted average (release)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 6
+  long_term_debt: 80
+  lease_liabilities: 0     # campus leases left out: rent is inside owner earnings
+  cash: 123
+  short_term_investments: 91
+  operating_cash_needed: 40    # tuition received ahead [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 286, net_income: 10, dividends: 0, buybacks_net: 41, equity_end: 297, d_and_a: 16, capex: 7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 322, net_income: 19, dividends: 0, buybacks_net: 16, equity_end: 307, d_and_a: 13, capex: 5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 419, net_income: 18, dividends: 0, buybacks_net: -83, equity_end: 416, d_and_a: 18, capex: 12, sbc: , interest_expense: 4, other_adjustments: 0}
+  - {year: 2022, revenue: 606, net_income: -115, dividends: 0, buybacks_net: -38, equity_end: 350, d_and_a: 32, capex: 16, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2023, revenue: 601, net_income: -47, dividends: 6, buybacks_net: 11, equity_end: 292, d_and_a: 28, capex: 14, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2024, revenue: 625, net_income: 16, dividends: 6, buybacks_net: 4, equity_end: 304, d_and_a: 19, capex: 21, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 649, net_income: 32, dividends: 3, buybacks_net: 46, equity_end: 295, d_and_a: 16, capex: 16, sbc: , interest_expense: 10, other_adjustments: 0}
+  # dividends 2023-25 are preferred dividends; buybacks 2025 include redeeming the preferred stock; -83/-38 = shares and preferred issued for Rasmussen (2021-22)
+
+assumptions:
+  normalized_owner_earnings: 50    # UNLEVERED, after stock pay. FY2026E adj. EBITDA ~$101M less stock pay ~$8M (TODO: check in 10-K) and capex ~$24.5M
+                                   # = ~$69M pre-tax, ~$51M after 26% tax; FY2026E net income $48.5-53.2M. Interest paid ~$10M vs interest on
+                                   # ~$216M cash roughly offset. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.06                 # [Inference] Health+ +9%, Military+ flat; FY2026 revenue ~+7%
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # [Inference] new $50M buyback; no common dividend
+  holding_years: 5
+  exit_ev_oe: 12                   # [Inference] for-profit school
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
