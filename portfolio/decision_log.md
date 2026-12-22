@@ -11305,3 +11305,15 @@ SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and s
 
 ## 2026-12-22 — SYNA — second look, stays Too hard (Duet)
 - FY2026 net loss -$491M is mostly a $423M tax write-off (Q4 FY2026), but operating profit is negative each quarter (-$15M, -$13M, -$16M, -$13M) after stock pay; ~$55M a year before acquired amortization vs EV ~$5.2B. Cash from operations $142-149M a year, capex $36-48M. Webull 2026-12-22.
+
+## 2026-12-22 — PJT (PJT Partners) — Watch, buy $80.28 (Duet)
+- Price $129.19 (Webull close 2026-12-19). Owner earnings ~$260m for all holders (mid-cycle); no debt; cash about matched by accrued pay; ~41m shares incl. units. EV ~20.4x; ~8.2% a year at today's price. Write-up: industries/asset_managers_brokers/PJT/.
+
+## 2026-12-22 — PK (Park Hotels & Resorts) — Rejected (Duet)
+- Price $16.13 (Webull close 2026-12-19). Cash flow per share below 2016-19 levels, book per share down 44% since 2017, debt $3.92bn. About -1% a year at a sober multiple. Write-up: industries/real_estate/PK/.
+
+## 2026-12-22 — INDB (Independent Bank Corp) — Watch, buy $47.10 (Duet)
+- Price $69.34 (Webull close 2026-12-19), book $73.54/share (no preferred), ROE ~8.6% 2016-25; 20c test ~6c. ~10.4% a year at today's price. Write-up: industries/banks/INDB/.
+
+## 2026-12-22 — HIW (Highwoods Properties) — Rejected (Duet)
+- Price $28.73 (Webull close 2026-12-19). Office cash flow per share flat for ten years, heavy leasing costs, debt $3.51bn. About -5% a year at a sober multiple. Write-up: industries/real_estate/HIW/.

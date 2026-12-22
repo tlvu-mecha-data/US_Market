@@ -1,0 +1,106 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PK
+name: Park Hotels & Resorts Inc.
+industry: real_estate
+type: operating
+status: rejected
+too_hard_reason: 'Poor per-share economics: operating cash flow per share ($1.99 in 2025) is below 2016-19 levels, book per share fell from $28 to $15.66, losses in four of six years since 2020, and $3.9bn
+  of debt; at a sober multiple the stock returns little.'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS -$0.83 (impairments on hotels it is selling), dividend ~$1.00 (6.2%). Owner earnings ~$380m before interest [Inference] = FY2025 operating cash flow ~$400m + interest ~$220m, less ~$240m
+  of hotel renovation capex. Sept 2026: debt $3.92bn, cash $295m, 202.1m shares. Handed back the $725m defaulted loan on two San Francisco hotels in 2023.'
+market:
+  price: 16.13
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 202.1
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.67
+  dividends: 0.43
+  buybacks_net: null
+  equity_end: 19.59
+- year: 2017
+  revenue: null
+  net_income: 12.23
+  dividends: 1.72
+  buybacks_net: null
+  equity_end: 27.98
+- year: 2018
+  revenue: null
+  net_income: 2.3
+  dividends: 2.15
+  buybacks_net: null
+  equity_end: 27.99
+- year: 2019
+  revenue: null
+  net_income: 1.44
+  dividends: 1.9
+  buybacks_net: null
+  equity_end: 27.14
+- year: 2020
+  revenue: null
+  net_income: -6.1
+  dividends: 0.45
+  buybacks_net: null
+  equity_end: 20.74
+- year: 2021
+  revenue: null
+  net_income: -1.94
+  dividends: 0.01
+  buybacks_net: null
+  equity_end: 18.83
+- year: 2022
+  revenue: null
+  net_income: 0.71
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 19.37
+- year: 2023
+  revenue: null
+  net_income: 0.45
+  dividends: 1.67
+  buybacks_net: null
+  equity_end: 18.16
+- year: 2024
+  revenue: null
+  net_income: 1.01
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 18.0
+- year: 2025
+  revenue: null
+  net_income: -1.42
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 15.66
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3923
+  lease_liabilities: 0
+  cash: 295
+  short_term_investments: 0
+  minority_interest: -58
+assumptions:
+  normalized_owner_earnings: 380
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

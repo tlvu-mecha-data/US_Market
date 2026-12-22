@@ -1,0 +1,106 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HIW
+name: Highwoods Properties, Inc.
+industry: real_estate
+type: operating
+status: rejected
+too_hard_reason: 'Poor value for the risk: office cash flow per share has been flat for ten years while leasing costs stay high, and with $3.5bn of debt the shares are worth less than today''s price at
+  a sober multiple (expected about -5% a year; paper buy price below zero).'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $1.69 (17x, includes property-sale gains), dividend $2.00 (7.0%). Owner earnings ~$350m before interest [Inference] = FY2025 operating cash flow ~$353m + interest ~$150m, less ~$150m of
+  tenant improvements and leasing costs that office buildings need. Sept 2026: debt $3.51bn, cash $279m, 110.3m shares; minority interest $253m plus $27m preferred counted as claims ahead of common.'
+market:
+  price: 28.73
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 110.3
+history:
+- year: 2016
+  revenue: null
+  net_income: 5.15
+  dividends: 1.7
+  buybacks_net: null
+  equity_end: 21.01
+- year: 2017
+  revenue: null
+  net_income: 1.73
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 21.5
+- year: 2018
+  revenue: null
+  net_income: 1.59
+  dividends: 1.85
+  buybacks_net: null
+  equity_end: 21.7
+- year: 2019
+  revenue: null
+  net_income: 1.26
+  dividends: 1.9
+  buybacks_net: null
+  equity_end: 20.74
+- year: 2020
+  revenue: null
+  net_income: 3.23
+  dividends: 1.92
+  buybacks_net: null
+  equity_end: 22.48
+- year: 2021
+  revenue: null
+  net_income: 2.98
+  dividends: 1.97
+  buybacks_net: null
+  equity_end: 23.62
+- year: 2022
+  revenue: null
+  net_income: 1.49
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 23.54
+- year: 2023
+  revenue: null
+  net_income: 1.39
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 23.02
+- year: 2024
+  revenue: null
+  net_income: 0.94
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 21.94
+- year: 2025
+  revenue: null
+  net_income: 1.45
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 21.65
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3512
+  lease_liabilities: 0
+  cash: 279
+  short_term_investments: 0
+  minority_interest: 280
+assumptions:
+  normalized_owner_earnings: 350
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

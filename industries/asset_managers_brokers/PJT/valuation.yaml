@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PJT
+name: PJT Partners Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $7.09 (18x), dividend $1.00 (0.8%), plus buybacks. Owner earnings ~$260m for all holders [Inference]: profit after tax including partnership units was $146-238m 2020-24 and $310m in 2025
+  as revenue rose from $0.58bn (2018) to $1.71bn (2025); mid-cycle set below 2025. Shares ~41m including partnership units (Class A 25.2m; minority interest not added again). Sept 2026: no debt; cash and
+  investments ~$0.77bn are about matched by ~$0.78bn of accrued pay, so none is counted. Price down from a 52-week high of $194.'
+market:
+  price: 129.19
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 41
+history:
+- year: 2018
+  revenue: null
+  net_income: 1.16
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: -1.17
+- year: 2019
+  revenue: null
+  net_income: 1.21
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 1.36
+- year: 2020
+  revenue: null
+  net_income: 4.4
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 6.48
+- year: 2021
+  revenue: null
+  net_income: 3.99
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 4.94
+- year: 2022
+  revenue: null
+  net_income: 3.51
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 7.56
+- year: 2023
+  revenue: null
+  net_income: 3.12
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 10.12
+- year: 2024
+  revenue: null
+  net_income: 4.92
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 7.89
+- year: 2025
+  revenue: null
+  net_income: 6.68
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 12.68
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 260
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

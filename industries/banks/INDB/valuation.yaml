@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: INDB
+name: Independent Bank Corp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $6.75 (10.3x), book $73.54/share (0.94x; no preferred stock), dividend ~$2.56 (3.7%). ROE on start-of-year book 5.1-12.1% 2016-25 (~8.6%; 2021 and 2024-25 held down by deal costs for Meridian
+  and Enterprise Bancorp). Goodwill from deals is large, so tangible returns are higher.
+market:
+  price: 69.34
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 46.3
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.9
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 32.02
+- year: 2017
+  revenue: null
+  net_income: 3.19
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 34.38
+- year: 2018
+  revenue: null
+  net_income: 4.4
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 38.23
+- year: 2019
+  revenue: null
+  net_income: 5.03
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 49.69
+- year: 2020
+  revenue: null
+  net_income: 3.64
+  dividends: 1.84
+  buybacks_net: null
+  equity_end: 51.65
+- year: 2021
+  revenue: null
+  net_income: 3.47
+  dividends: 1.92
+  buybacks_net: null
+  equity_end: 63.75
+- year: 2022
+  revenue: null
+  net_income: 5.69
+  dividends: 2.04
+  buybacks_net: null
+  equity_end: 63.25
+- year: 2023
+  revenue: null
+  net_income: 5.42
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 67.53
+- year: 2024
+  revenue: null
+  net_income: 4.52
+  dividends: 2.28
+  buybacks_net: null
+  equity_end: 70.43
+- year: 2025
+  revenue: null
+  net_income: 4.44
+  dividends: 2.36
+  buybacks_net: null
+  equity_end: 72.41
+financial:
+  bvps: 73.54
+  sustainable_roe: 0.09
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
