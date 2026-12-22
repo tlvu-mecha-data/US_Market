@@ -5091,3 +5091,5 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 ## 2026-12-22 — SMCI — Too hard, reference buy price $5.79
 - Biggest risk: Profits not turning into cash; accounting history
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — AMRX (Amneal) — Watch at $1.97 (Duet mid/small lane)
+- Price $21.84 (close 2026-12-21); about −4%/yr. Generic drugs, $3.19B debt (~5x operating income), GAAP profit thin, fails 20c. EV ~22x owner earnings ~$500m.

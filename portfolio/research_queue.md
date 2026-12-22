@@ -1032,8 +1032,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-57 | ~~SHC~~ | healthcare_services | neutral | Duet | done | Watch: buy $3.08 vs $17.09; $2.2B debt, ethylene oxide suits | 2026-12-22 |
 | HCS-58 | ~~VCYT~~ | life_science_tools | neutral | Duet | done | Watch: buy $20.16 vs $36.37; ~29x, payer risk | 2026-12-22 |
 | HCS-59 | ~~COCO~~ | beverages | neutral | Duet | done | Watch: buy $24.19 vs $55.22; margin swings | 2026-12-22 |
-| HCS-60 | AMRX | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Amneal Pharmaceuticals, Inc., pharma and biotech, public float $1.7B | 2026-12-22 |
-| HCS-61 | SPB | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Spectrum Brands Holdings, Inc., household and personal products, public float $1.6B | 2026-12-22 |
+| HCS-60 | ~~AMRX~~ | pharma_biotech | neutral | Duet | done | Watch: buy $1.97 vs $21.84; $3.2B debt | 2026-12-22 |
+| HCS-61 | SPB | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Spectrum Brands Holdings, Inc., household and personal products, public float $1.6B | 2026-12-22 |
 | HCS-62 | LGND | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ligand Pharmaceuticals Inc, pharma and biotech, public float $1.6B | 2026-12-22 |
 | HCS-63 | SAM | beverages | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Boston Beer Co Inc, beverages, public float $1.6B | 2026-12-22 |
 | HCS-64 | VITL | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Vital Farms, Inc., packaged food, public float $1.4B | 2026-12-22 |
