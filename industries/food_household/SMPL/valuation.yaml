@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SMPL"
+name: "The Simply Good Foods Company"
+industry: "food_household"
+type: operating
+status: watch
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (Aug year end), FY2026 quarters, FY2026 year-end balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Quest protein bars and chips, Atkins low-carb foods, OWYN protein shakes (bought 2024). Sales $1.01B (FY2021) to $1.45B (FY2025), down to $1.36B in FY2026. FY2026 had $364m of write-downs (mostly Q2-Q3, likely Atkins brand value) for a net loss. Operating income before charges: ~$221m (FY2024), $240m (FY2025), $184m (FY2026). Owner earnings ~$115m unlevered: FY2026 ~$190m operating income before charges cut ~20% for FY2027 guidance (sales down 13-17%, Q1 adjusted EBITDA down 28-33%, per a results article on finviz) plus amortization, after 24% tax [Inference]. Debt $347m, cash $138m. Buybacks cut shares from 101m to 88.5m in FY2026."
+
+market:
+  price: 12.98             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 88.5   # Q4 FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 year end (29 Aug 2026)"
+  short_term_debt: 0
+  long_term_debt: 347
+  lease_liabilities: 0
+  cash: 138
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1006, net_income: 41, dividends: 0, buybacks_net: , equity_end: , d_and_a: 17, capex: , sbc: , interest_expense: 98, other_adjustments: 0}
+  - {year: 2022, revenue: 1169, net_income: 109, dividends: 0, buybacks_net: , equity_end: , d_and_a: 17, capex: , sbc: , interest_expense: 52, other_adjustments: 0}
+  - {year: 2023, revenue: 1243, net_income: 134, dividends: 0, buybacks_net: , equity_end: , d_and_a: 17, capex: , sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2024, revenue: 1331, net_income: 139, dividends: 0, buybacks_net: , equity_end: , d_and_a: 17, capex: , sbc: , interest_expense: 21, other_adjustments: 0}
+  - {year: 2025, revenue: 1451, net_income: 104, dividends: 0, buybacks_net: , equity_end: , d_and_a: 17, capex: , sbc: , interest_expense: 21, other_adjustments: 0}
+  - {year: 2026, revenue: 1356, net_income: -156, dividends: 0, buybacks_net: , equity_end: 1452, d_and_a: 18, capex: , sbc: , interest_expense: 19, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 115   # cut for FY2027 guidance: sales -13% to -17%, Q1 adj. EBITDA -28% to -33% [Reference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.0
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

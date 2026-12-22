@@ -5819,3 +5819,5 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 ## 2026-12-22 — ZG — Too hard, reference buy price $22.67
 - Biggest risk: Agent commission rules; lawsuits; housing slump
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — SMPL (Simply Good Foods) — Watch at $6.29 (Duet mid/small lane)
+- Price $12.98 (close 2026-12-21); ~5%/yr. $364m FY2026 write-downs; Atkins down ~23%/yr; FY2027 sales guided −13% to −17% [Reference]. EV ~12x lowered owner earnings ~$115m.

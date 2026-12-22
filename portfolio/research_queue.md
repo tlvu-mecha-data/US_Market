@@ -1079,8 +1079,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-88 | ~~SENEA~~ | food_household | headwind | Duet | done | Watch: buy $9.53 vs $35.94; profit swings, FY2026 peak | 2026-12-22 |
 | HCS-89 | NUS | food_household | headwind | Duet | skipped | Skipped: loss-making (TTM EPS -$4.83, Webull) and small (~$250m value) | 2026-12-22 |
 | HCS-90 | ~~CENT~~ | business_services | neutral | Duet | done | Watch: buy $21.01 vs $35.05 (~8%/yr); shrinking sales | 2026-12-22 |
-| HCS-91 | SMPL | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Simply Good Foods Co, packaged food, public float $0.0B | 2026-12-22 |
-| HCS-92 | PTCT | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Ptc Therapeutics, Inc., pharma and biotech, public float $0.0B | 2026-12-22 |
+| HCS-91 | ~~SMPL~~ | food_household | headwind | Duet | done | Watch: buy $6.29 vs $12.98; Atkins shrinking, FY27 sales down | 2026-12-22 |
+| HCS-92 | PTCT | pharma_biotech | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Ptc Therapeutics, Inc., pharma and biotech, public float $0.0B | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
 

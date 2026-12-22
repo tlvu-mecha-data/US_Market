@@ -344,6 +344,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GOOGL](../industries/internet_platforms/GOOGL/research.md) | internet_platforms | tailwind | $279.92 | 2026-12-17 | $209.39 | **$136.20** | 105.5% above | 2.1% | 32.6% | 117.3% | EV/OE 29.8x | 2026-12-18 |
 |  | [DT](../industries/software/DT/research.md) | software | tailwind | $51.57 | 2026-12-22 | $35.83 | **$25.08** | 105.6% above | 3.1% | 10.6% | 9.6% | EV/OE 49.1x | 2026-12-22 |
 |  | [ANF](../industries/retail/ANF/research.md) | retail | neutral | $179.52 | 2026-12-21 | $145.50 | **$87.30** | 105.6% above | 0.7% | 33.7% | — | EV/OE 17.9x | 2026-12-22 |
+|  | [SMPL](../industries/food_household/SMPL/research.md) | food_household | headwind | $12.98 | 2026-12-21 | $12.40 | **$6.29** | 106.2% above | 5.0% | — | -37.4% | EV/OE 12.2x | 2026-12-22 |
 |  | [WSM](../industries/retail/WSM/research.md) | retail | neutral | $180.30 | 2026-12-17 | $129.04 | **$87.43** | 106.2% above | 1.1% | 59.1% | 45.9% | EV/OE 22.4x | 2026-12-18 |
 |  | [APPF](../industries/software/APPF/research.md) | software | neutral | $209.90 | 2026-12-22 | $145.32 | **$101.72** | 106.3% above | 2.9% | — | — | EV/OE 41.9x | 2026-12-22 |
 |  | [DG](../industries/retail/DG/research.md) | retail | neutral | $138.99 | 2026-12-21 | $129.32 | **$67.22** | 106.8% above | 4.9% | 28.4% | — | EV/OE 20.6x | 2026-12-22 |
