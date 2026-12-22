@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TFX"
+name: "Teleflex Incorporated"
+industry: "medical_devices"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters to Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Q3 2026 results release (finviz copy) for divestitures, outlook and buybacks; Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Hospital devices: vascular and interventional access, surgical tools, and the vascular intervention business bought from Biotronik in 2025. Sold OEM unit Aug 2026 for $1.5B ($1.25B after tax); Acute Care and Urology sale to Intersurgical pending (close late 2026 or 2027, price not counted here). Continuing revenue ~$2.27B a year (Q3 2026 $568m). Company guides ~20% adjusted operating margin. Owner earnings ~$335m unlevered = ~$454m adjusted operating profit less ~$30m stock pay, after 21% tax [Inference]. Debt $1.62B, cash $430m (Q3 2026). Bought back 2.7m shares for $350m since July 2026."
+
+market:
+  price: 162.71            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 40.5   # shares outstanding Q3 2026 after buybacks
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 88
+  long_term_debt: 1531
+  lease_liabilities: 0
+  cash: 430
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0   # pending Acute Care sale proceeds not counted (TODO: need price)
+
+history:
+  - {year: 2020, revenue: 2537, net_income: 336, dividends: 64, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 65, other_adjustments: 0}
+  - {year: 2021, revenue: 2810, net_income: 485, dividends: 64, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 56, other_adjustments: 0}
+  - {year: 2022, revenue: 2791, net_income: 363, dividends: 64, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2023, revenue: 1712, net_income: 144, dividends: 64, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 73, other_adjustments: 0}
+  - {year: 2024, revenue: 1700, net_income: 57, dividends: 64, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 77, other_adjustments: 0}
+  - {year: 2025, revenue: 1993, net_income: 59, dividends: 61, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 94, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 335
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

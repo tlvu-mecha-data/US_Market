@@ -5916,3 +5916,5 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 - Why: Asia-focused global bank, ROE 11-12.5% recently, P/B 1.35x; China/HK property risk, fine history, 2026 charges
 - Method: P/B-ROE per ADR, book $57.13, normal ROE 11% (EPS ~$6.30), growth 4%, exit 1.1x, MOS 30%
 - Review on: next annual results (early 2027).
+## 2026-12-22 — TFX (Teleflex) — Watch at $45.82 (Duet small cap / foreign lane)
+- Price $162.71 (close 2026-12-21); about −2%/yr. Selling units (OEM sold $1.5B, Acute Care pending), ~20% adjusted margin on ~$2.27B; EV ~23x owner earnings ~$335m. Fails 20c.

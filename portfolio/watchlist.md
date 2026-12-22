@@ -800,6 +800,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MTSI](../industries/semiconductors/MTSI/research.md) | semiconductors | tailwind | $265.71 | 2026-12-21 | $116.09 | **$75.46** | 252.1% above | -5.7% | 9.9% | -22.9% | EV/OE 62.5x | 2026-12-22 |
 |  | [AMZN](../industries/internet_platforms/AMZN/research.md) | internet_platforms | tailwind | $259.43 | 2026-12-17 | $124.43 | **$73.28** | 254.0% above | -6.4% | 22.2% | 41.5% | EV/OE 44.4x | 2026-12-18 |
 |  | [CNM](../industries/business_services/CNM/research.md) | business_services | neutral | $37.53 | 2026-12-17 | $33.11 | **$10.58** | 254.9% above | 6.2% | 27.3% | 45.7% | EV/OE 17.8x | 2026-12-18 |
+|  | [TFX](../industries/medical_devices/TFX/research.md) | medical_devices | neutral | $162.71 | 2026-12-21 | $94.73 | **$45.82** | 255.1% above | -1.7% | — | -26.0% | EV/OE 23.5x | 2026-12-22 |
 |  | [PRVA](../industries/healthcare_services/PRVA/research.md) | healthcare_services | tailwind | $27.18 | 2026-12-21 | $12.07 | **$7.65** | 255.4% above | -10.5% | — | — | EV/OE 70.2x | 2026-12-22 |
 |  | [RGLD](../industries/materials/RGLD/research.md) | materials | headwind | $256.34 | 2026-12-19 | $102.85 | **$71.99** | 256.1% above | -7.2% | 11.6% | 43.2% | EV/OE 41.5x | 2026-12-22 |
 |  | [BLKB](../industries/software/BLKB/research.md) | software | neutral | $48.07 | 2026-12-22 | $34.74 | **$13.49** | 256.2% above | 2.9% | — | — | EV/OE 16.9x | 2026-12-22 |
