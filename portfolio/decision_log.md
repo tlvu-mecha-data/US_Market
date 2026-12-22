@@ -5286,3 +5286,11 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
 Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlevered (between adjusted profit ~$1.27B and FCF ~$0.91B); EV ~$25.0B = 20.3x. Growth 6%/5%, exit 17x, MOS 30%. Expected ~6.7%/yr. 20-cent test borderline (13-20c). Risks: flat 2026 sales, divestitures, utility project delays.
+## 2026-12-22 — MTDR (Matador Resources) — Watch at $1.28 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $1.28 (20%-a-year price; intrinsic $24.92). Price $43.87 (2026-12-19); ~2.4%/yr expected.
+- Why: fast-growing Delaware Basin producer, 0.9x book; but cash after all drilling ~$0.5-0.7B vs $5.0B debt and $0.4B partner
+  interests; oil-price exposure.
+- Method: EV/owner earnings ~$755M before interest (CFO - all capex + after-tax interest); EV $10.8B = 14.3x; growth 2%, exit 10x,
+  MOS 40%. Webull FY2020-25.
+- Review on: Q4 2026 results (Feb 2027).

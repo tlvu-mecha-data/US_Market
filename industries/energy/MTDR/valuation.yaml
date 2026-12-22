@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] shale wells decline fast, so owner earnings = CFO - all capex (energy study rule), at ~mid-cycle oil:
+# 506 (2023), 735 (2024), 581 (2025) -> ~600, + ~155 after-tax interest = ~755 before interest (includes the San Mateo midstream
+# partner's share, carried below as minority interest).
+ticker: MTDR
+name: Matador Resources Company
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Delaware Basin (Permian) oil and gas producer with a controlled midstream
+  arm (San Mateo, partly owned by Five Point [Reference]); bought Ameredev for ~$1.9B in 2024 with debt and shares [Reference; Fact
+  for 2024 debt +$1.1B and shares +$0.34B]. Q3 2026 debt 4,968, cash 12, minority 365.
+market:
+  price: 43.87
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 124
+balance_sheet:
+  short_term_debt: 647
+  long_term_debt: 4321
+  lease_liabilities: 0
+  cash: 12
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 365
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 862, net_income: -593, dividends: 0, buybacks_net: 0, equity_end: 1100, d_and_a: 362, capex: 708, sbc: 0}
+- {year: 2021, revenue: 1663, net_income: 585, dividends: 15, buybacks_net: -1, equity_end: 1700, d_and_a: 345, capex: 495, sbc: 0}
+- {year: 2022, revenue: 3058, net_income: 1214, dividends: 35, buybacks_net: 0, equity_end: 2900, d_and_a: 466, capex: 853, sbc: 0}
+- {year: 2023, revenue: 2807, net_income: 846, dividends: 77, buybacks_net: 0, equity_end: 3800, d_and_a: 717, capex: 1362, sbc: 0}
+- {year: 2024, revenue: 3505, net_income: 885, dividends: 105, buybacks_net: -345, equity_end: 5200, d_and_a: 974, capex: 1512, sbc: 0}
+- {year: 2025, revenue: 3696, net_income: 759, dividends: 163, buybacks_net: 56, equity_end: 5800, d_and_a: 1195, capex: 1844, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 755
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
