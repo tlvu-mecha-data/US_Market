@@ -8709,3 +8709,9 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 - Decision: **Too hard** (unpredictable). Price $2.67 (Dec 21 close). Reference buy price $0.50.
 - Why: losses every year to 2025; profit only from lumpy 2026 licensing; dividend not covered by cash flow; cash down to $7M.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — INVX, HLMN — Too hard; no deep dive (Duet)
+- INVX ($21.74): oilfield tools, Dril-Quip merger 2024, losses 2021-22. HLMN ($7.11): losses 2021-23, thin profit, debt.
+
+## 2026-12-22 — HLIO — Watch, buy price $26.88 (Duet)
+- Price $45.95 (Dec 19 close), ~8.8%/yr. Firm owner earnings ~$120M vs EV ~$1.8B; ROE 4-5%; fails 20c (12c); debt $328M. Details: `industries/industrial_machinery/HLIO/`.
