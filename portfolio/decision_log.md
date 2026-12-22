@@ -4460,3 +4460,14 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
 - Price $8.98 (Webull 2026-12-22, near 52-week low $8.84). Owner earnings ~$175M unlevered on GAAP profit (stock pay as cost) [Inference]; EV ~$3.7B = ~21x. Growth 9%/6%, exit 18x, MOS 30%: intrinsic $8.82, ~10%/yr expected.
 - Main risk: AI agents from bigger rivals making simple automation cheap; founder voting control.
 - Write-up: `industries/software/PATH/`.
+
+
+## 2026-12-22 — OLLI (Ollie's Bargain Outlet) — Watch at $53.20 (Duet)
+
+- Decision: Watch. Buy price $53.20 (20%-a-year price with a 16x exit; intrinsic $95.75 less 30% is $67.02). Price $98.18 (2026-12-21),
+  ~85% above; ~4.5%/yr expected.
+- Why: debt-free closeout retailer growing stores ~10%/yr, revenue +20% in 9M FY2026, buybacks; but ~23x owner earnings and retained
+  test fails (~12c from FY2018; EPS $2.05 -> $3.89).
+- Method: EV/owner earnings ~$240M unlevered; EV $5.5B = 23x; growth 10%/7%/3%, exit 16x, MOS 30%.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

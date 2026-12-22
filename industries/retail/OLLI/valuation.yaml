@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OLLI"
+name: "Ollie's Bargain Outlet Holdings, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # closeout discount retailer; buys brand-name overstock cheaply; growing stores ~10% a year; no debt;
+                           # depends on supply of closeout deals; profit dipped in FY2022 on freight costs
+tailwind: positive         # trade-down shoppers; competitor closures (Big Lots, 99 Cents Only) freed stores and customers [Reference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (fiscal years end ~31 Jan of the next year) and quarters to Q3 FY2026 (31 Oct 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). No debt; cash and investments ~$399M (incl. $295M long-term). Q2 FY2026 had a $29.4M unusual gain (excluded). Goodwill and trade name $675M from the 2013 buyout keep ROE low."
+
+market:
+  price: 98.18             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 59.3   # Q3 FY2026 diluted average
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 1
+  long_term_debt: 1
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 32
+  short_term_investments: 367    # $72M short-term + $295M long-term investments
+  operating_cash_needed: 100     # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 1241, net_income: 135, dividends: 0, buybacks_net: -10, equity_end: 943, d_and_a: 14, capex: 74, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2019, revenue: 1408, net_income: 141, dividends: 0, buybacks_net: 31, equity_end: 1059, d_and_a: 18, capex: 77, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1809, net_income: 243, dividends: 0, buybacks_net: -28, equity_end: 1335, d_and_a: 22, capex: 31, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1753, net_income: 157, dividends: 0, buybacks_net: 211, equity_end: 1288, d_and_a: 25, capex: 35, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1827, net_income: 103, dividends: 0, buybacks_net: 38, equity_end: 1362, d_and_a: 29, capex: 52, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2103, net_income: 181, dividends: 0, buybacks_net: 46, equity_end: 1508, d_and_a: 35, capex: 124, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2272, net_income: 200, dividends: 0, buybacks_net: 29, equity_end: 1695, d_and_a: 44, capex: 121, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2649, net_income: 241, dividends: 0, buybacks_net: 55, equity_end: 1888, d_and_a: 55, capex: 102, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 240   # UNLEVERED. TTM net income $275M less the $29.4M Q2 gain (after tax ~$22M) = ~$253M; less after-tax
+                                   # interest income (~$14M; cash counted in EV) = ~$240M. Capex above D&A builds new stores.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.10                 # [Inference] ~10% new stores a year + low single-digit comps
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40               # no dividend; buybacks ~$205M in 9M FY2026
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

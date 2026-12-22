@@ -1090,8 +1090,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-17 | ~~LAD~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $136.58 (price $292.71, ~114% above, ~10.7%/yr); debt 3.07x EBITDA, fails 20c | 2026-12-22 |
 | CDS-18 | ~~VSXY~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.76 (price $77.94, ~4x, ~-6%/yr); turnaround priced in | 2026-12-22 |
 | CDS-19 | ~~URBN~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $47.31 (price $68.06, ~44% above, ~9%/yr); no debt, fashion swings | 2026-12-22 |
-| CDS-20 | OLLI | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Ollie's Bargain Outlet Holdings, Inc. | 2026-12-22 |
-| CDS-21 | AN | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: AUTONATION, INC. | 2026-12-22 |
+| CDS-20 | ~~OLLI~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $53.20 (price $98.18, ~85% above, ~4.5%/yr); good grower, 23x | 2026-12-22 |
+| CDS-21 | AN | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: AUTONATION, INC. | 2026-12-22 |
 | CDS-22 | WH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: WYNDHAM HOTELS & RESORTS, INC. | 2026-12-22 |
 | CDS-23 | CHH | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: CHOICE HOTELS INTERNATIONAL INC /DE | 2026-12-22 |
 | CDS-24 | RRR | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Red Rock Resorts, Inc. | 2026-12-22 |
