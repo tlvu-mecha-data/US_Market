@@ -378,6 +378,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ATMU](../industries/autos/ATMU/research.md) | autos | headwind | $51.95 | 2026-12-21 | $47.02 | **$24.00** | 116.4% above | 4.6% | 99.1% | — | EV/OE 18.6x | 2026-12-21 |
 |  | [WM](../industries/business_services/WM/research.md) | business_services | neutral | $235.20 | 2026-12-17 | $161.94 | **$108.44** | 116.9% above | 6.1% | 32.4% | — | EV/OE 25.5x | 2026-12-19 |
 |  | [AWI](../industries/building_construction/AWI/research.md) | building_construction | tailwind | $176.81 | 2026-12-17 | $120.29 | **$81.42** | 117.2% above | 2.6% | 41.4% | — | EV/OE 23.7x | 2026-12-18 |
+|  | [TR](../industries/food_household/TR/research.md) | food_household | neutral | $34.29 | 2026-12-21 | $21.43 | **$15.77** | 117.4% above | -5.9% | — | 16.0% | EV/OE 27.2x | 2026-12-22 |
 |  | [NYT](../industries/media_entertainment/NYT/research.md) | media_entertainment | headwind | $77.05 | 2026-12-21 | $47.74 | **$35.38** | 117.7% above | -1.2% | 15.4% | 48.7% | EV/OE 33.7x | 2026-12-21 |
 |  | [ODC](../industries/materials/ODC/research.md) | materials | neutral | $68.96 | 2026-12-21 | $53.22 | **$31.66** | 117.8% above | 1.5% | 18.6% | 57.4% | EV/OE 21.5x | 2026-12-21 |
 |  | [NOC](../industries/aerospace_defense/NOC/research.md) | aerospace_defense | tailwind | $566.83 | 2026-12-21 | $405.25 | **$259.96** | 118.0% above | 4.7% | — | 4.7% | EV/OE 22.7x | 2026-12-22 |

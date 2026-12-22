@@ -5733,3 +5733,5 @@ Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 re
 - Price $63.42 (Webull close 2026-12-19), TTM EPS $7.32 (8.7x), book $62.58/share (1.01x). Expected ~11.7%/yr.
 - ROE 12-23% every year 2016-25 but never through a housing bust; normal 12%. 20c test fails per share (~11c). High risk, 35% margin.
 - Main risk: a recession with falling house prices; Fannie/Freddie changes. Write-up: industries/insurance/ESNT/.
+## 2026-12-22 — TR (Tootsie Roll) — Watch at $15.77 (Duet mid/small lane)
+- Price $34.29 (close 2026-12-21); about −6%/yr. Flat ~$101m operating income, $529m cash and investments, no debt; EV ~27x owner earnings ~$76m. 20c 16c fails.

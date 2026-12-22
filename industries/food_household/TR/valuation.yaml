@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TR"
+name: "Tootsie Roll Industries, Inc."
+industry: "food_household"
+type: operating
+status: watch
+risk: low
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, Q3 2026 balance sheet, snapshot TTM EPS (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Tootsie Rolls, Tootsie Pops, Charleston Chew, Dubble Bubble, Andes and other candy; family controlled through Class B. Sales $471m (2020) to $733m (2025). Operating income ~$101-111m each year 2022-2025. Owner earnings ~$76m = ~$101m operating income after 25% tax; depreciation about equals plant spending [Inference]. No real debt; cash and investments $529m (incl. $397m long-term investments). Pays a small cash dividend plus a 3% stock dividend each year."
+
+market:
+  price: 34.29             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 74.6   # shares outstanding Q3 2026 (all classes)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 8
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 132
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 397
+
+history:
+  - {year: 2020, revenue: 471, net_income: 59, dividends: 24, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 571, net_income: 65, dividends: 24, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 687, net_income: 76, dividends: 25, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 769, net_income: 92, dividends: 25, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 723, net_income: 87, dividends: 25, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 733, net_income: 100, dividends: 26, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 76
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
