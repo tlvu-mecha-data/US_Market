@@ -3882,3 +3882,8 @@ Format:
   5.5c fails, gate 3 borderline.
 - Method: P/B-ROE on tangible book $8.95, normal ROTCE 16% (EPS ~$1.43), growth 5%, exit 1.5x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — UNM (Unum Group) — Watch, buy price $54.48 (Duet)
+- Price $74.77 (Webull close 2026-12-19), book $68.90/share (1.09x). Core EPS ~$8 (GAAP cut by LTC transfer losses). Expected ~11.7%/yr.
+- ROE on start-of-year book ~11% average 2017-25. 20c test fails on GAAP 2020-25 (2025 LTC charges). High risk, 35% margin.
+- Main risk: long-term care reserves. Write-up: industries/insurance/UNM/.
