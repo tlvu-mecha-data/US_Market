@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AMN"
+name: "AMN Healthcare Services, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # healthcare staffing after the COVID boom: revenue $5.2B (2022) -> $2.7B (2025), write-downs, 2026 profit lifted by nurse-strike staffing that ends in Q4; debt $750M; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results and Q4 guidance from AMN's 8-K ex. 99.1 (Nov 5, 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $717.3M (+13%); Nurse and Allied $460.0M (+27%), Physician and Leadership $171.2M (-4%), Technology and Workforce $86.1M (-9%); labor-disruption (strike) revenue $59M; net income $33.4M, EPS $0.83 (adj. $1.16); adj. EBITDA $93.6M (13.0%). 9M 2026: net income $116.7M, EPS $2.93, adj. EBITDA $333.1M, operating cash flow $285.0M, SBC $28.3M. Q4 guide: revenue $655-670M (-10-12%), operating margin -0.1% to 0.5%, adj. EBITDA 5.8-6.3%, strike revenue ~$5M (vs $124M Q4 2025). Cash $256M, debt $750M, credit-agreement leverage 1.3x (30 Sep 2026)."
+
+market:
+  price: 31.91             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 38.9   # 38.5M outstanding (Webull Q3 2026) plus ~0.4M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 750
+  lease_liabilities: 0     # office leases left out: rent is inside owner earnings
+  cash: 256
+  short_term_investments: 0
+  operating_cash_needed: 50    # payroll float [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2222, net_income: 114, dividends: 0, buybacks_net: 19, equity_end: 737, d_and_a: 59, capex: 36, sbc: , interest_expense: 28, other_adjustments: 0}
+  - {year: 2020, revenue: 2394, net_income: 71, dividends: 0, buybacks_net: 0, equity_end: 820, d_and_a: 94, capex: 39, sbc: , interest_expense: 58, other_adjustments: 0}
+  - {year: 2021, revenue: 3984, net_income: 327, dividends: 0, buybacks_net: 3, equity_end: 1162, d_and_a: 104, capex: 54, sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2022, revenue: 5243, net_income: 444, dividends: 0, buybacks_net: 577, equity_end: 1044, d_and_a: 137, capex: 81, sbc: , interest_expense: 40, other_adjustments: 0}
+  - {year: 2023, revenue: 3789, net_income: 211, dividends: 0, buybacks_net: 425, equity_end: 831, d_and_a: 161, capex: 105, sbc: , interest_expense: 54, other_adjustments: 0}
+  - {year: 2024, revenue: 2984, net_income: -147, dividends: 0, buybacks_net: 0, equity_end: 707, d_and_a: 174, capex: 81, sbc: , interest_expense: 70, other_adjustments: 0}
+  - {year: 2025, revenue: 2730, net_income: -96, dividends: 0, buybacks_net: 0, equity_end: 642, d_and_a: 157, capex: 36, sbc: , interest_expense: 46, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 120   # UNLEVERED, NORMALIZED, after stock pay. Normal adj. EBITDA ~9% x ~$2.7B = ~$243M (2026 is ~11% only because of strike
+                                   # work; Q4 guide ~6%), less SBC ~$35M and capex ~$40M = ~$168M pre-tax, ~$124M after 26% tax. Pre-COVID
+                                   # (2018-19) net income was $114-142M on $2.1-2.2B revenue. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.03                 # [Inference] nurse shortages persist but hospitals cut agency use; tech/VMS segment shrinking
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # [Inference] no dividend; cash goes to paying down debt and some buybacks
+  holding_years: 5
+  exit_ev_oe: 10                   # [Inference] cyclical healthcare staffing
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

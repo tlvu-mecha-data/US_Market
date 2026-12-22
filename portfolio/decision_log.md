@@ -2773,3 +2773,15 @@ Format:
   Webull FY2018-25 + Q3 2026 8-K.
 - Review on: Q4 2026 results (Feb 2027); buy below ~$21.
 - Plain-English doc: https://claude.ai/artifact/78EFDvmQFGcWv95FDvzWVf
+
+## 2026-12-22 — AMN (AMN Healthcare) — Watch at $6.38 (Duet)
+
+- Decision: Watch. Buy price $6.38 (20%-a-year price with a 10x exit; intrinsic $28.27 on normalized earnings less 40% is $16.96).
+  Price $31.91 (2026-12-21), above even full intrinsic value; ~0%/yr expected.
+- Why: healthcare staffing boom and bust (revenue $5.2B 2022 -> $2.7B 2025, losses 2024-25 with write-downs); 2026 profit ($116.7M
+  9M) leaned on nurse-strike work that drops to ~$5M in Q4 (operating margin ~0%); bought ~$1.0B of stock at the peak; debt $750M;
+  20c fails.
+- Method: EV/owner earnings normalized ~$120M unlevered; EV $1.79B = 14.9x; growth 3%, 60% paid out, exit 10x, MOS 40%.
+  Webull FY2018-25 + Q3 2026 8-K.
+- Review on: Q4 2026 results and 2027 outlook (Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/JZviizAW8t8TGbr55YSPpU
