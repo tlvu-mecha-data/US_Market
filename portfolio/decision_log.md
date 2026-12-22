@@ -6020,3 +6020,9 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Method: unlevered owner earnings ~$3.0B, EV/OE 15x, growth -1% then 2%, exit 11x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — MUFG (Mitsubishi UFJ Financial Group (ADR)) — Watch at $8.75 (Duet)
+
+- Decision: Watch. Buy price $8.75. Price $18.765; ~1.5%/yr expected.
+- Why: Japan's largest bank; ROE up from 4.5% to ~11% with higher rates, P/B 1.45x; recovery priced in
+- Method: P/B-ROE per ADR, book $12.96, normal ROE 10% (EPS ~$1.30), growth 4%, exit 1.0x, MOS 30%
+- Review on: next annual results (early 2027).
