@@ -4779,3 +4779,8 @@ Watch, buy price $99.08 vs $241.49 (Dec 21 close). Owner earnings ~$2.15B unleve
   earnings.
 - Method: EV/owner earnings ~$133M; EV $4.6B = 34.2x; growth 8%/6%, exit 22x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (late Jan 2027).
+
+## 2026-12-22 — QTWO (Q2 Holdings) — Watch, buy price $27.48 (Duet)
+- Price $59.11 (Webull 2026-12-22). Owner earnings ~$105M unlevered after stock pay [Inference]; EV ~$3.7B = ~35x. Growth 12%/7%, exit 18x, MOS 30%: intrinsic $41, ~1%/yr expected.
+- Main risk: GAAP profitable only since 2025; small-bank mergers shrink the customer base.
+- Write-up: `industries/software/QTWO/`.
