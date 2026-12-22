@@ -1267,6 +1267,11 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-123 | ~~KOF~~ | beverages | neutral | Duet | done | Watch: buy $44.10 vs $112.10 | 2026-12-22 |
 | HCS-124 | ~~SNN~~ | medical_devices | neutral | Duet | done | Watch: buy $12.15 vs $31.60 | 2026-12-22 |
 | HCS-125 | ~~FMS~~ | healthcare_services | neutral | Duet | done | Watch: buy $0.77 vs $21.24; intrinsic $14.10 | 2026-12-22 |
+| HCS-126 | JBS | food_household | neutral | Duet | in progress | Foreign company listed in the US, health care or staples, ~$2-15B, no deep dive yet: JBS N.V., meat (~$14.6B) | 2026-12-22 |
+| HCS-127 | RDY | pharma_biotech | neutral | Duet | queued | Foreign company listed in the US, health care or staples, ~$2-15B, no deep dive yet: Dr. Reddy's Laboratories (~$12.2B) | 2026-12-22 |
+| HCS-128 | QGEN | life_science_tools | neutral | Duet | queued | Foreign company listed in the US, health care or staples, ~$2-15B, no deep dive yet: QIAGEN N.V. (~$10.0B) | 2026-12-22 |
+| HCS-129 | GRFS | pharma_biotech | neutral | Duet | queued | Foreign company listed in the US, health care or staples, ~$2-15B, no deep dive yet: Grifols S.A. (~$4.6B) | 2026-12-22 |
+| HCS-note2 | — | — | — | Duet | note | Added 2026-12-22 16:58 UTC: foreign US-listed health care and staples ~$2-15B (Webull snapshot). Skipped as losses on Webull TTM: BLCO, BHC; HCM barely profitable (TTM EPS $0.10). Under $2B: NOMD, CCU, DOLE, AGRO. Over $15B and not in range: GMAB, ARGX, BNTX (loss). | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
 
