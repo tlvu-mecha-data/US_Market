@@ -184,6 +184,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PATH](../industries/software/PATH/research.md) | software | neutral | $8.98 | 2026-12-22 | $8.82 | **$6.18** | 45.4% above | 10.3% | — | — | EV/OE 21.3x | 2026-12-22 |
 |  | [BIRK](../industries/apparel_luxury/BIRK/research.md) | apparel_luxury | neutral | $26.92 | 2026-12-21 | $46.02 | **$18.49** | 45.6% above | 13.7% | — | 22.2% | EV/OE 13.4x | 2026-12-22 |
 |  | [BAC](../industries/banks/BAC/research.md) | banks | neutral | $46.56 | 2026-12-18 | $46.88 | **$31.93** | 45.8% above | 10.2% | 10.2% | 13.2% | P/B 1.09x | 2026-12-19 |
+|  | [LEGH](../industries/building_construction/LEGH/research.md) | building_construction | neutral | $26.97 | 2026-12-19 | $30.33 | **$18.50** | 45.8% above | 9.3% | 13.0% | -3.6% | EV/OE 11.9x | 2026-12-22 |
 |  | [HIG](../industries/insurance/HIG/research.md) | insurance | neutral | $125.59 | 2026-12-22 | $154.80 | **$86.01** | 46.0% above | 10.1% | 17.0% | 23.3% | P/B 1.79x | 2026-12-22 |
 |  | [FHN](../industries/banks/FHN/research.md) | banks | neutral | $20.23 | 2026-12-19 | $19.97 | **$13.83** | 46.2% above | 10.3% | 10.3% | -0.4% | P/B 1.09x | 2026-12-22 |
 |  | [LNG](../industries/energy/LNG/research.md) | energy | neutral | $315.28 | 2026-12-21 | $360.88 | **$215.34** | 46.4% above | 9.9% | — | — | EV/OE 12.3x | 2026-12-22 |
