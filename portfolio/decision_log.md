@@ -6669,3 +6669,6 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
 
 Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split June 2026). Unlevered owner earnings ~$1.05B (2026 FCF ~$1.05-1.1B). EV $21.4B, 20.4x. 2026 adjusted EPS raised to $7.47-7.52. Exit 16x, MOS 35% (PFAS). Intrinsic $120.29. Expected ~4.6%/yr. Aramids sold Apr 2026, Qnity spun Nov 2025.
+## 2026-12-22 — SITM — Too hard (Duet)
+- Price $161.38 (Webull 2026-12-22). GAAP EPS $0.32 TTM, P/E ~508.
+- Revisit: GAAP operating margin above ~15% for a full year and a price under ~40x owner earnings.
