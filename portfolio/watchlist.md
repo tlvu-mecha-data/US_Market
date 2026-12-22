@@ -435,6 +435,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CTS](../industries/tech_hardware/CTS/research.md) | tech_hardware | neutral | $58.87 | 2026-12-22 | $52.01 | **$30.82** | 91.0% above | 3.4% | 11.9% | — | EV/OE 18.8x | 2026-12-22 |
 |  | [NVST](../industries/medical_devices/NVST/research.md) | medical_devices | neutral | $23.43 | 2026-12-21 | $24.29 | **$12.26** | 91.1% above | 6.0% | — | — | EV/OE 14.2x | 2026-12-22 |
 |  | [L](../industries/conglomerates/L/research.md) | conglomerates | neutral | $103.92 | 2026-12-21 | $77.65 | **$54.35** | 91.2% above | 5.9% | 8.4% | — | P/B 1.15x | 2026-12-21 |
+|  | [CX](../industries/materials/CX/research.md) | materials | neutral | $9.06 | 2026-12-21 | $10.91 | **$4.74** | 91.3% above | 8.9% | 7.1% | — | EV/OE 11.1x | 2026-12-22 |
 |  | [OVV](../industries/energy/OVV/research.md) | energy | neutral | $56.24 | 2026-12-19 | $59.51 | **$29.32** | 91.8% above | 6.6% | — | — | EV/OE 10.7x | 2026-12-22 |
 |  | [BSBR](../industries/banks/BSBR/research.md) | banks | neutral | $4.71 | 2026-12-22 | $3.92 | **$2.46** | 92.0% above | 3.9% | 12.3% | -9.1% | P/B 1.52x | 2026-12-22 |
 |  | [ENSG](../industries/healthcare_services/ENSG/research.md) | healthcare_services | neutral | $194.11 | 2026-12-17 | $168.29 | **$100.98** | 92.2% above | 6.8% | 20.3% | 16.5% | EV/OE 29.0x | 2026-12-19 |

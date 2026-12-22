@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions (Cemex reports in US$). Price: USD per ADS (1 ADS = 10 CPOs = 30 shares).
+ticker: "CX"
+name: "CEMEX, S.A.B. de C.V."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cyclical cement, Mexico ~half of EBITDA, near-bankruptcy 2009-2017 and no dividend 2018-2023; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Cemex Q3 2026 results (6-K exhibit 1, 26 Oct 2026, sec.gov); redemption/issue notices for subordinated notes (Apr 2025, Oct 2025, via TipRanks/Investing.com). SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $4,590M (+8%), operating EBITDA $990M (+12%), margin 21.6%; 9M EBITDA $2,802M (+22%), 9M FCF from operations ~$1.4B; Mexico margin 37%, US EBITDA -5% YTD. Asset sales (Atlanta ready-mix done; SE France with Vicat in talks). 9.125% $1B subordinated notes redeemed Apr 2025; new $1B perpetual subordinated notes Oct 2025 (in equity under IFRS, treated as debt here). TODO: whether the 2021 5.125% $1B subordinated notes are still outstanding; maintenance capex for 2026."
+
+market:
+  price: 9.06              # USD per ADS, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1450.8 # 43,525M shares / 30 per ADS (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 446
+  long_term_debt: 4897
+  lease_liabilities: 1732  # leases 732 + $1,000 perpetual subordinated notes (Oct 2025) treated as debt
+  cash: 945                # cash 652 + short-term investments 293
+  short_term_investments: 0
+  operating_cash_needed: 160  # ~1% of sales
+  minority_interest: 306
+  non_operating_assets: 905   # investments in associates (Webull long-term investments)
+
+# history: Webull annual. 2025 includes $566M gain from discontinued operations (Philippines, Dominican Republic, etc.),
+# removed in other_adjustments. 2020 loss includes $1.5B goodwill write-down.
+history:
+  - {year: 2019, revenue: 13130, net_income: 143, dividends: 150, buybacks_net: 233, equity_end: 9321, d_and_a: 1045, capex: 651, sbc: , interest_expense: 694, other_adjustments: 0}
+  - {year: 2020, revenue: 12814, net_income: -1467, dividends: 0, buybacks_net: 794, equity_end: 8075, d_and_a: 1110, capex: 589, sbc: , interest_expense: 703, other_adjustments: 0}
+  - {year: 2021, revenue: 14379, net_income: 753, dividends: 0, buybacks_net: 0, equity_end: 9827, d_and_a: 1120, capex: 968, sbc: , interest_expense: 548, other_adjustments: 0}
+  - {year: 2022, revenue: 15577, net_income: 858, dividends: 0, buybacks_net: 111, equity_end: 10501, d_and_a: 1120, capex: 1060, sbc: , interest_expense: 544, other_adjustments: 0}
+  - {year: 2023, revenue: 17388, net_income: 182, dividends: 0, buybacks_net: 0, equity_end: 11764, d_and_a: 1233, capex: 1175, sbc: , interest_expense: 701, other_adjustments: 0}
+  - {year: 2024, revenue: 16200, net_income: 939, dividends: 90, buybacks_net: 0, equity_end: 12176, d_and_a: 1250, capex: 1296, sbc: , interest_expense: 764, other_adjustments: 0}
+  - {year: 2025, revenue: 16132, net_income: 960, dividends: 127, buybacks_net: 0, equity_end: 13330, d_and_a: 1291, capex: 1212, sbc: , interest_expense: 545, other_adjustments: -566}
+
+assumptions:
+  normalized_owner_earnings: 1700  # UNLEVERED. research.md §2: mid-cycle operating EBITDA ~$3.4B (2026 run-rate ~$3.75B at a 21%
+                                   # margin, near past peaks) - maintenance and needed strategic capex ~$1.0B - cash taxes ~$0.45B
+                                   # - lease payments ~$0.25B = ~$1.7B. 2026 FCF from operations (after interest) is running
+                                   # ~$1.9B+ (9M $1.4B), so this is a cautious mid-cycle figure. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.04                 # [Inference] price + volume in Mexico and US, asset sales shrink the base
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9                    # [Guess] cyclical, Mexico-heavy; CRH and Vulcan trade far higher
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

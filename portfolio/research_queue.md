@@ -586,7 +586,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-127 | ~~SQM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): lithium price taker, net income $0.16B (2020) to $3.9B (2022) to a $0.40B loss (2024, Chile tax charge) and $0.59B (2025); Codelco partnership from 2025 cuts its Atacama share after 2030; no deep dive | 2026-12-22 |
 | IM-128 | ~~PAAS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): silver/gold miner, price taker; losses 2022-23, $0.98B profit in 2025 only because metal prices rose; no deep dive | 2026-12-22 |
 | IM-129 | ~~PAC~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $63.68 (price $222.86, ~-2%/yr) | 2026-12-22 |
-| IM-130 | CX | materials | neutral | Duet | to do | Large lane, no write-up yet: Cemex (Mexico, cement), $13.2B; from IMS-167 (Webull 2026-12-22) | 2026-12-22 |
+| IM-130 | ~~CX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.74 (price $9.06, ~8.9%/yr) | 2026-12-22 |
 | IM-131 | KEP | utilities | neutral | Duet | to do | Large lane, no write-up yet: Korea Electric Power, $12.5B; from IMS-168 (Webull 2026-12-22) | 2026-12-22 |
 | IM-132 | AGI | materials | neutral | Duet | to do | Large lane, no write-up yet: Alamos Gold (Canada), $11.5B; from IMS-169 (Webull 2026-12-22) | 2026-12-22 |
 | IM-133 | BEP | utilities | neutral | Duet | to do | Large lane, no write-up yet: Brookfield Renewable Partners, $11.2B; from IMS-170 (Webull 2026-12-22) | 2026-12-22 |

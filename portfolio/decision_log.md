@@ -8321,3 +8321,6 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 ## 2026-12-22 — GLNG — Too hard; floating LNG, losses 2020 and 2023, big swings ($45.19); no deep dive
 ## 2026-12-22 — AQN — Too hard; utility restructuring, losses 2022 and 2024, dividend cut ($5.77); no deep dive
 - Same rule as other companies with losses in recent years (Duet mid/small cap lane, foreign list).
+
+## 2026-12-22 — CX — Watch, buy price $4.74 (Duet, large industrials/materials/energy/utilities lane)
+Cemex (Mexico, cement; ADS = 10 CPOs). Buy price $4.74 vs $9.06 (Dec 21 close), expected ~8.9%/yr. ~11x a cautious mid-cycle unlevered owner earnings of ~$1.7B (EBITDA ~$3.4B less capex, cash tax, leases); 9M 2026 EBITDA +22%, FCF from operations ~$1.4B. Debt cut from $11.2B (2019) to $6.1B; $1B perpetual notes treated as debt. Cyclical, Mexico-heavy, long history of over-borrowing. High risk, MOS 40%, exit 9x, 11% discount.
