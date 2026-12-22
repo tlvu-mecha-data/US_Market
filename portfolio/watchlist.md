@@ -655,6 +655,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AEP](../industries/utilities/AEP/research.md) | utilities | tailwind | $124.05 | 2026-12-21 | $73.92 | **$51.74** | 139.7% above | 7.2% | 11.3% | 35.2% | P/B 2.06x | 2026-12-22 |
 |  | [GFS](../industries/semiconductors/GFS/research.md) | semiconductors | tailwind | $39.38 | 2026-12-21 | $25.60 | **$16.43** | 139.7% above | -3.3% | 8.5% | — | EV/OE 24.4x | 2026-12-22 |
 |  | [HXL](../industries/materials/HXL/research.md) | materials | tailwind | $81.22 | 2026-12-19 | $52.64 | **$33.86** | 139.8% above | 2.7% | 6.1% | — | EV/OE 28.4x | 2026-12-22 |
+|  | [BDC](../industries/materials/BDC/research.md) | materials | tailwind | $105.56 | 2026-12-19 | $123.89 | **$44.01** | 139.9% above | 8.7% | 19.4% | 9.6% | EV/OE 15.0x | 2026-12-22 |
 |  | [TYL](../industries/software/TYL/research.md) | software | tailwind | $404.27 | 2026-12-21 | $243.25 | **$168.23** | 140.3% above | 0.4% | 9.1% | 27.9% | EV/OE 37.6x | 2026-12-22 |
 |  | [PEP](../industries/beverages/PEP/research.md) | beverages | neutral | $136.47 | 2026-12-17 | $87.32 | **$56.76** | 140.4% above | 6.1% | 52.5% | 18.4% | EV/OE 22.1x | 2026-12-18 |
 |  | [WWW](../industries/apparel_luxury/WWW/research.md) | apparel_luxury | neutral | $23.26 | 2026-12-21 | $20.30 | **$9.67** | 140.5% above | 4.2% | — | — | EV/OE 16.6x | 2026-12-22 |
