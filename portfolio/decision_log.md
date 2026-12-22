@@ -5461,3 +5461,10 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
   2021, retained test fails; $1.9B debt.
 - Method: EV/owner earnings ~$465M; EV ~$7.4B = ~16x; growth 3%, exit 13x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — WST (West Pharmaceutical) — Watch at $154.32 (Duet)
+- Decision: Watch. Buy price $154.32 vs $377.83 (Dec 21 close); ~2% a year; intrinsic ~$220.
+- Why: near-monopoly in high-end injectable components, organic +12%, no debt, ROE ~24%, but ~40x owner earnings; 20c fails (14c from Covid peak).
+- Method: unlevered owner earnings ~$0.66B, EV/OE 40x, growth 10%/8%, exit 25x, MOS 30%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

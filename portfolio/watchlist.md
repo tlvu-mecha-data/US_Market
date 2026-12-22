@@ -478,6 +478,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ATR](../industries/materials/ATR/research.md) | materials | neutral | $132.52 | 2026-12-21 | $94.28 | **$54.37** | 143.8% above | 3.2% | 14.0% | 21.6% | EV/OE 23.3x | 2026-12-21 |
 |  | [GATX](../industries/transportation/GATX/research.md) | transportation | neutral | $175.11 | 2026-12-17 | $110.38 | **$71.75** | 144.1% above | 3.6% | 10.8% | 34.9% | P/B 2.19x | 2026-12-18 |
 |  | [RBA](../industries/business_services/RBA/research.md) | business_services | neutral | $90.56 | 2026-12-19 | $61.54 | **$37.06** | 144.4% above | 3.6% | 14.4% | 22.5% | EV/OE 23.9x | 2026-12-22 |
+|  | [WST](../industries/medical_devices/WST/research.md) | medical_devices | tailwind | $377.83 | 2026-12-21 | $220.46 | **$154.32** | 144.8% above | 2.1% | 23.7% | 13.7% | EV/OE 40.1x | 2026-12-22 |
 |  | [V](../industries/payments/V/research.md) | payments | tailwind | $418.96 | 2026-12-16 | $243.58 | **$170.50** | 145.7% above | 2.6% | 50.5% | — | EV/OE 35.5x | 2026-12-17 |
 |  | [LLY](../industries/pharma_biotech/LLY/research.md) | pharma_biotech | neutral | $1,315.00 | 2026-12-18 | $946.79 | **$534.30** | 146.1% above | 0.3% | 92.1% | 155.5% | EV/OE 40.2x | 2026-12-21 |
 |  | [GWRE](../industries/software/GWRE/research.md) | software | tailwind | $133.13 | 2026-12-22 | $77.15 | **$54.00** | 146.5% above | -0.8% | — | — | EV/OE 67.0x | 2026-12-22 |

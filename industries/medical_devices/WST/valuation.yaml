@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "WST"
+name: "West Pharmaceutical Services, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # near-monopoly in high-end vial stoppers and plungers for injectable drugs; customers rarely switch; demand swings (Covid boom, destocking); MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; West Q3 2026 8-K exhibit 99.1 (Oct 29, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $1.72B (2018) -> $3.07B (2025); EPS $2.74 -> $6.79 (peak $8.67 in 2021 Covid). Q3 2026: sales +8.7% (organic +11.9%), high-value components +20%, adjusted EPS $2.66 (+36%) [Reference]. 2026 guide raised: sales $3.41-3.42B, organic +11.3-11.6%, adjusted EPS $9.38-9.48, capex $215-220M [Reference]. Buybacks $685M YTD; dividend $0.26 a quarter [Reference]. Almost no debt ($0.2B); cash $0.46B. GLP-1 weight-loss injectables are a known driver of high-value components [Inference: not in the release]."
+
+market:
+  price: 377.83
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 71
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 203
+  lease_liabilities: 8
+  cash: 464
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 216
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 1717, net_income: 207, dividends: 42, buybacks_net: 39, equity_end: 1390, d_and_a: 104, capex: 105, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2019, revenue: 1840, net_income: 242, dividends: 45, buybacks_net: 53, equity_end: 1570, d_and_a: 103, capex: 126, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2020, revenue: 2147, net_income: 346, dividends: 48, buybacks_net: 87, equity_end: 1850, d_and_a: 109, capex: 174, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2021, revenue: 2832, net_income: 662, dividends: 51, buybacks_net: 115, equity_end: 2330, d_and_a: 122, capex: 253, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2022, revenue: 2887, net_income: 586, dividends: 54, buybacks_net: 194, equity_end: 2680, d_and_a: 121, capex: 285, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2023, revenue: 2950, net_income: 593, dividends: 57, buybacks_net: 400, equity_end: 2880, d_and_a: 137, capex: 362, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2024, revenue: 2893, net_income: 493, dividends: 59, buybacks_net: 534, equity_end: 2690, d_and_a: 155, capex: 377, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2025, revenue: 3074, net_income: 494, dividends: 61, buybacks_net: 119, equity_end: 3180, d_and_a: 171, capex: 286, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 660    # UNLEVERED [Inference]. 2026 adjusted EPS ~$9.43 x 71m = ~$0.67B; capex (~$220M) a bit above depreciation (~$180M),
+                                    # treated as growth; less a little interest income on cash.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.10                  # [Inference] high-value components +15-20%, rest slower
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # small dividend + big buybacks
+  holding_years: 5
+  exit_ev_oe: 25                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
