@@ -11615,3 +11615,8 @@ OPLN (OPENLANE, Inc. (formerly KAR Auction Services)). Too hard: online used-car
 - Price $62.17 (Webull 2026-12-22). Second look: cloud financial-reporting software at ~76.1x owner earnings (was Too hard). Expected ~-11%/yr.
 - Main risk: growth slowing before margins catch up.
 - Write-up: industries/software/WK/.
+
+## 2026-12-22 — APO (Apollo) — kept Too hard (Duet)
+
+- Second look: Q3 2026 GAAP loss $1.1B (-$1.78 a share) from unrealized losses on Athene investments as rates rose, vs adjusted net income $2.07 a share; fee related earnings $802M. Athene's balance sheet still decides the result, and the first verdict's test (two clean years) is not met.
+
