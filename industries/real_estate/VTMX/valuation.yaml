@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (Vesta reports in US dollars). Price: USD per ADS (1 ADS = 10 shares).
+
+ticker: "VTMX"
+name: "Corporación Inmobiliaria Vesta, S.A.B. de C.V."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Mexican developer and landlord of modern industrial parks and warehouses (Bajío, north and
+                           # central Mexico), leased mostly in US dollars to manufacturers and logistics firms
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, foreign real estate). Revenue $178M (2022), 214M, 252M, 283M (2025). Operating profit $142M (2022) to $219M (2025). Net income includes large property revaluation gains (IFRS fair value). Cash from operations $65M (2022), 145M, 130M, 207M (2025); interest paid ~$42-46M; cash taxes $40-75M. Spends ~$220-340M a year building new parks. Debt $1.07B, cash $240M. 928M shares = 92.8M ADS."
+
+market:
+  price: 36.04
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 92.8   # ADS equivalents
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 1072
+  lease_liabilities: 0
+  cash: 240
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 178, net_income: 244, dividends: 57, buybacks_net: 16, d_and_a: 1, capex: 262, sbc: , interest_expense: 45, other_adjustments: 0}
+  - {year: 2023, revenue: 214, net_income: 317, dividends: 60, buybacks_net: -594, d_and_a: 2, capex: 223, sbc: , interest_expense: 45, other_adjustments: 0}
+  - {year: 2024, revenue: 252, net_income: 223, dividends: 64, buybacks_net: 44, d_and_a: 1, capex: 227, sbc: , interest_expense: 42, other_adjustments: 0}
+  - {year: 2025, revenue: 283, net_income: 242, dividends: 68, buybacks_net: 36, d_and_a: 2, capex: 336, sbc: , interest_expense: 46, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 190 # UNLEVERED. Operating profit $219M (2025) less ~$30M cash tax on operations and ~$10M
+                                  # upkeep; new parks are growth spending [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.08               # [Inference] new parks filling plus dollar rent increases; slower under US tariff risk
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.4
+  holding_years: 5
+  exit_ev_oe: 16                 # [Guess] Mexican industrial landlord
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

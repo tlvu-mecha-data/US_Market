@@ -971,6 +971,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [JNJ](../industries/pharma_biotech/JNJ/research.md) | pharma_biotech | neutral | $254.11 | 2026-12-18 | $153.92 | **$93.09** | 173.0% above | -1.9% | 32.2% | 46.9% | EV/OE 26.3x | 2026-12-21 |
 |  | [DEO](../industries/beverages/DEO/research.md) | beverages | neutral | $96.66 | 2026-12-21 | $87.33 | **$35.37** | 173.3% above | 3.0% | — | -26.9% | EV/OE 16.2x | 2026-12-22 |
 |  | [IA](../industries/it_services/IA/research.md) | it_services | tailwind | $27.71 | 2026-12-22 | $22.76 | **$10.14** | 173.4% above | -0.0% | — | 44.5% | EV/OE 23.1x | 2026-12-22 |
+|  | [VTMX](../industries/real_estate/VTMX/research.md) | real_estate | tailwind | $36.04 | 2026-12-22 | $30.42 | **$13.17** | 173.6% above | 3.5% | — | -0.2% | EV/OE 22.1x | 2026-12-22 |
 |  | [YUM](../industries/restaurants_leisure/YUM/research.md) | restaurants_leisure | neutral | $165.65 | 2026-12-18 | $86.44 | **$60.51** | 173.8% above | 3.1% | — | — | EV/OE 29.4x | 2026-12-21 |
 |  | [PINS](../industries/internet_platforms/PINS/research.md) | internet_platforms | tailwind | $20.46 | 2026-12-22 | $12.45 | **$7.47** | 173.8% above | -0.7% | 15.8% | — | EV/OE 39.1x | 2026-12-22 |
 |  | [POWI](../industries/semiconductors/POWI/research.md) | semiconductors | neutral | $42.99 | 2026-12-22 | $22.39 | **$15.67** | 174.3% above | -7.1% | — | -33.6% | EV/OE 39.4x | 2026-12-22 |

@@ -9873,3 +9873,8 @@ Vizsla Silver: silver developer in Mexico, no production; ~$1.15B. Too hard: no 
 - Write-up: industries/real_estate/CIGI/.
 ## 2026-12-22 — MICC — Watch, buy price $6.07 (Duet, foreign staples $2-15B pass)
 MICC (Magnum Ice Cream, demerged from Unilever Dec 2025). Buy $6.07 vs $20.08, expected ~2%/yr. Owner earnings ~$690M (adjusted EBIT ~EUR 950M less ongoing restructuring), EV ~$16.1B with EUR 3.3B net debt (23x). ROE and retained earnings test distorted by the split. Source: Webull; H1 2026 6-K. Details: industries/food_household/MICC/.
+
+## 2026-12-22 — VTMX (Vesta) — Watch, buy price $13.17 (Duet)
+- Price $36.04 (Webull 2026-12-22). Mexican industrial landlord, ~22x owner earnings. Expected ~4%/yr.
+- Main risk: US trade policy turning against Mexican factories.
+- Write-up: industries/real_estate/VTMX/.
