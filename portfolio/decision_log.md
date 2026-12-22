@@ -5421,3 +5421,4 @@ Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026
 - Method: unlevered owner earnings ~$1.15B, EV/OE 17.8x, growth 4%, exit 12x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.9B unlevered (~$70 oil, incl. Viper minority); EV ~$67.1B = 13.7x. Growth 2%, exit 10x, MOS 35% (like COP). Expected ~3.3%/yr. Q3 2026 realized oil $87.30. 20-cent test borderline (~19c).

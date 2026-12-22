@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FANG"
+name: "Diamondback Energy, Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Permian oil producer: profits follow oil prices; 2024 Endeavor deal paid largely in shares (Endeavor owners ~40%); MOS 35% like COP
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Diamondback Q3 2026 results (8-K Ex. 99.1, Nov 2, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: net income to FANG $1.60B ($5.69/share), adjusted $1.65B ($5.86); adjusted FCF $2.15B; oil 525 MBO/d, total 1,034 MBOE/d; realized oil $87.30/bbl (elevated by Middle East supply shock). Net debt $12.8B (incl. $2.4B at Viper). Q3 buybacks $251M; base dividend raised 7.3% to $1.18/qtr. 2026 capex $3.95-4.00B. Impairments $1.4B in 2026 YTD; asset sales $723M YTD; acquisitions $1.16B in Q3. Minority = public holders of Viper Energy."
+
+market:
+  price: 171.13
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 279
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1548
+  long_term_debt: 11682
+  lease_liabilities: 0
+  cash: 558
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 6167
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3964, net_income: 240, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2813, net_income: -4517, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 6797, net_income: 2182, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 9643, net_income: 4386, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 8412, net_income: 3143, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 11066, net_income: 3338, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 15026, net_income: 1664, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4900  # [Inference] mid-cycle (~$70 oil), unlevered, whole company incl. Viper minority: Q3 adjusted net income
+                                   # ~$6.6B a year at $87 oil, less ~$2.5B after tax for $17/bbl lower oil on ~192M bbl/yr = ~$4.1B to FANG
+                                   # + ~$0.35B Viper minority + ~$0.47B after-tax interest. Capex ~$4B a year is below D&A (deal write-ups).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
