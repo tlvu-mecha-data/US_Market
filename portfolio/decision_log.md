@@ -5623,3 +5623,7 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Method: unlevered owner earnings ~$0.62B, EV/OE 33x, growth 7%/6%, exit 20x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — MDB — Too hard, reference buy price $132.65
+- Biggest risk: Stock pay; cloud provider competition
+- Write-up: see the company folder (Duet tech lane).

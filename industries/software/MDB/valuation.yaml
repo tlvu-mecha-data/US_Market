@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MDB"
+name: "MongoDB, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP operating profit about zero (TTM ~$38M on ~$2.9B revenue) after ~$0.5B+ of stock pay; small TTM net income comes from interest on cash. Reference price only."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year ends Jan 31), quarterly Q4 FY2026-Q3 FY2027, Q3 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2022-26 -$4.75, -5.03, -2.48, -1.73, -0.88; TTM $1.48. TTM revenue 2,936, TTM operating profit ~38, net income ~122 (interest income ~105). FY2026: operating cash 505, capex 5, buybacks 356. Q3 FY2027: cash and investments 2,440, no debt beyond leases, equity 2,974, 80.6m shares (82.4m diluted)."
+
+market:
+  price: 277.38
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 82.4
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 8
+  long_term_debt: 18
+  lease_liabilities: 0
+  cash: 900
+  short_term_investments: 1484
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 56
+
+history:
+  - {year: 2023, revenue: 1284, net_income: -345, dividends: 0, buybacks_net: -35, equity_end: 730, d_and_a: 20, capex: 7, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1683, net_income: -177, dividends: 0, buybacks_net: -44, equity_end: 1058, d_and_a: 23, capex: 6, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2007, net_income: -129, dividends: 0, buybacks_net: -38, equity_end: 2628, d_and_a: 16, capex: 30, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 2462, net_income: -71, dividends: 0, buybacks_net: 356, equity_end: 2971, d_and_a: 26, capex: 5, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
