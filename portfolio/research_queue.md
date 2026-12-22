@@ -794,8 +794,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 |---|---|---|---|---|---|---|---|
 | M1 | ~~ENTG~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $45 (price $156.83, ~-3%/yr; 20-cent test fails after the 2022 CMC deal) | 2026-12-22 |
 | M2 | ~~RDDT~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $106 (price $113.44, ~19%/yr; risk: US users falling as Google sends fewer visitors) | 2026-12-22 |
-| M3 | SSNC | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; SS&C Technologies Holdings Inc, $19.1B | 2026-12-22 |
-| M4 | DT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Dynatrace, Inc., $14.8B | 2026-12-22 |
+| M3 | ~~SSNC~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $41 (price $81.28, ~8%/yr; $7.4B debt, slow growth) | 2026-12-22 |
+| M4 | DT | software | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Dynatrace, Inc., $14.8B | 2026-12-22 |
 | M5 | LOGI | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; LOGITECH INTERNATIONAL S.A., $13.8B | 2026-12-22 |
 | M6 | NTNX | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Nutanix, Inc., $13.8B | 2026-12-22 |
 | M7 | MANH | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; MANHATTAN ASSOCIATES INC, $13.4B | 2026-12-22 |

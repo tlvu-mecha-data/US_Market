@@ -3040,3 +3040,8 @@ Format:
   (+32% in 5y) and debt, oversupply and power-cost risk; GAAP ROE ~5%.
 - Method: EV/owner earnings ~$3.0B before interest (Q3 2026 run-rate), growth 9%/6%, exit 22x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — SSNC (SS&C Technologies) — Watch, buy price $41 (Duet)
+- Price: $81.28  Buy price: $41  Intrinsic value: $83
+- Thesis: sticky fund administration and financial software, ~95% recurring, buybacks shrink shares; ~17.6x owner earnings.
+- Biggest risk: $7.4B debt from acquisitions and only ~4-7% growth; 20-cent test fails narrowly (17c).
+- Write-up: industries/software/SSNC/research.md (Duet mid/small cap tech lane).

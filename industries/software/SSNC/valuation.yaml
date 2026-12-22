@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SSNC"
+name: "SS&C Technologies Holdings, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # sticky software and fund administration for asset managers and health plans (recurring ~95%);
+                           # $7.4B debt from roll-up acquisitions; founder-CEO Bill Stone runs it
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Built by acquisitions (DST Systems 2018 for ~$5.4B, Advent 2015). D&A ~$700M a year is mostly amortisation of acquired intangibles; capex (incl. capitalised software) ~$300M. Q3 2026 non-operating cost $156M vs ~$95-100M earlier quarters (TODO: check one-off)."
+
+market:
+  price: 81.28             # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 240.6  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 260.0
+  long_term_debt: 7189.5
+  lease_liabilities: 0
+  cash: 525.4
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 69.0
+  non_operating_assets: 418.6  # long-term investments
+
+history:
+  - {year: 2018, revenue: 3421.1, net_income: 103.2, dividends: 70.9, buybacks_net: -1484.0, equity_end: 4580.0, d_and_a: 518.5, capex: 89.1, sbc: , interest_expense: 249.8, other_adjustments: 0}
+  - {year: 2019, revenue: 4632.9, net_income: 438.5, dividends: 107.7, buybacks_net: -65.4, equity_end: 5116.1, d_and_a: 775.2, capex: 130.4, sbc: , interest_expense: 353.7, other_adjustments: 0}
+  - {year: 2020, revenue: 4667.9, net_income: 625.2, dividends: 136.1, buybacks_net: 38.0, equity_end: 5716.5, d_and_a: 725.3, capex: 106.4, sbc: , interest_expense: 236.2, other_adjustments: 0}
+  - {year: 2021, revenue: 5051.0, net_income: 800.0, dividends: 174.0, buybacks_net: 290.2, equity_end: 6165.4, d_and_a: 667.4, capex: 136.6, sbc: , interest_expense: 192.5, other_adjustments: 0}
+  - {year: 2022, revenue: 5283.0, net_income: 650.2, dividends: 203.1, buybacks_net: 384.3, equity_end: 6044.2, d_and_a: 671.6, capex: 208.3, sbc: , interest_expense: 298.0, other_adjustments: 0}
+  - {year: 2023, revenue: 5502.8, net_income: 607.1, dividends: 220.9, buybacks_net: 356.2, equity_end: 6339.6, d_and_a: 670.4, capex: 251.5, sbc: , interest_expense: 461.8, other_adjustments: 0}
+  - {year: 2024, revenue: 5882.0, net_income: 760.5, dividends: 244.9, buybacks_net: 382.4, equity_end: 6534.9, d_and_a: 680.1, capex: 255.7, sbc: , interest_expense: 452.4, other_adjustments: 0}
+  - {year: 2025, revenue: 6272.2, net_income: 796.9, dividends: 253.8, buybacks_net: 610.5, equity_end: 6887.6, d_and_a: 703.8, capex: 302.7, sbc: , interest_expense: 427.8, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500  # UNLEVERED. TTM operating profit $1,591M (after stock pay) + D&A ~$710M - capex incl.
+                                   # capitalised software ~$310M = ~$1,990M pre-tax; x (1 - 23% tax) = ~$1,530M; rounded down
+                                   # to $1,500M. Treats acquired-intangible amortisation (~$400M) as non-cash [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06               # [Inference] revenue +7% FY2025, +~4% TTM Q3 2026 y/y organic-ish; plus small deals
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85             # dividend ~$260M + buybacks ~$600M+ a year; little capital needed
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess] steady 5-7% grower with debt; today ~17x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
