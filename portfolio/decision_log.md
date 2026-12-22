@@ -10775,3 +10775,6 @@ DoorDash agreed in Oct 2026 to buy Instacart for ~$65 a share (at least 75% cash
 
 ## 2026-12-22 — TRNO (Terreno Realty) — Watch, buy $28.64 (Duet)
 - Price $64.21 (Webull close 2026-12-19). Owner earnings ~$330m before interest; debt $893m, cash $88m, 109.7m shares (Sept 2026 balance sheet). EV ~23.8x owner earnings; ~3.3% a year at today's price. Coastal infill industrial, low debt, growth funded with new shares. Write-up: industries/real_estate/TRNO/.
+## 2026-12-22 — GIB — Watch at $48.63 vs $84.31 (~8%/yr)
+- Biggest risk: AI cutting billable hours; US federal budget cuts
+- Write-up: see the company folder (Duet tech lane).

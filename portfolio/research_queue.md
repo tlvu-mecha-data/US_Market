@@ -872,8 +872,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T118 | ~~SAIL~~ | software | see industry | Duet | done | Software; losses every year |  |
 | T119 | ~~S~~ | software | see industry | Duet | done | Software; losses every year |  |
 | T120 | ~~VRNS~~ | software | see industry | Duet | done | Software; losses every year |  |
-| T121 | GIB | it_services | see industry | Duet | in progress | CGI: Canadian IT services; profitable (added 2026-12-22, unstudied large cap) |  |
-| T122 | NTSK | software | see industry | Duet | queued | Netskope: security software, ~$16B; losses (added 2026-12-22) |  |
+| T121 | ~~GIB~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy price $48.63 (intrinsic $94.02; price $84.31, 14.0x OE ~$1.46B, ~8%/yr). Steady IT services, buys back ~3% a year; 20c ~17c fails narrowly |  |
+| T122 | NTSK | software | see industry | Duet | in progress | Netskope: security software, ~$16B; losses (added 2026-12-22) |  |
 | T123 | FROG | software | see industry | Duet | queued | JFrog: developer software, ~$14B; losses (added 2026-12-22) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)

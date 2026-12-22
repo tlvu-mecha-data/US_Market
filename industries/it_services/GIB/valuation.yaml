@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GIB"
+name: "CGI Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (year to 30 Sep, CAD) converted at 1.372 CAD per USD; NYSE close 2026-12-22"
+notes: "CAD millions FY2022-26 (Sep year end): revenue 12,867, 14,296, 14,676, 15,913, 16,574; net income 1,466, 1,631, 1,693, 1,658, 1,813; operating cash 1,865, 2,112, 2,205, 2,234, 2,479; capex 378, 409, 361, 368, 385; D&A 467, 507, 537, 614, 623 (includes right-of-use and acquired-intangible amortization); buybacks 942, 774, 925, 1,226, 1,571; dividends 0, 0, 0, 135, 144; interest paid 152 in FY2026; restructuring 109 in FY2026, 293 in FY2025. Sep 2026: cash 502, debt 3,956 incl. leases ~600, goodwill 11,932, equity 10,445; 206.7m shares out, 211.3m diluted average FY2026."
+
+market:
+  price: 84.31
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 209
+
+balance_sheet:
+  period: "FY2026 year end (30 Sep 2026), converted from CAD at 1.372; leases counted as debt"
+  short_term_debt: 342
+  long_term_debt: 2541
+  lease_liabilities: 0
+  cash: 360
+  short_term_investments: 6
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: , dividends: 0, buybacks_net: , equity_end: 5092, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 9378, net_income: 1069, dividends: 0, buybacks_net: 687, equity_end: 5301, d_and_a: 340, capex: 276, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 10420, net_income: 1189, dividends: 0, buybacks_net: 564, equity_end: 6057, d_and_a: 370, capex: 298, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 10697, net_income: 1234, dividends: 0, buybacks_net: 674, equity_end: 6872, d_and_a: 391, capex: 263, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 11598, net_income: 1209, dividends: 98, buybacks_net: 894, equity_end: 7494, d_and_a: 448, capex: 269, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 12080, net_income: 1321, dividends: 105, buybacks_net: 1145, equity_end: 7613, d_and_a: 454, capex: 281, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1460
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
