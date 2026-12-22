@@ -1,0 +1,43 @@
+# Input for tools/valuation.py. Units: USD millions unless noted (history in CAD millions). Price: USD per share. Shares: millions.
+# Fortis reports in CAD; per-share book and EPS converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17).
+ticker: "FTS"
+name: "Fortis Inc."
+industry: "utilities"
+type: financial            # valued like other regulated utilities (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: low                  # ~99% regulated: ITC (US transmission), Tucson Electric, Central Hudson, FortisBC, FortisAlberta and others;
+                           # 53 years of dividend increases; ROE held down by ~C$12.5B goodwill from ITC and UNS purchases; MOS 25%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (CAD); Fortis Q3 2026 results and 2027-2031 capital plan (Nov 2026, via Finviz; 6-K on sec.gov); Webull close 2026-12-21. Foreign filer (40-F/6-K); SEC EDGAR not used."
+notes: "Q3 2026 EPS C$0.92 (adjusted C$0.92 vs C$0.87); YTD adjusted EPS C$2.69. 2027-2031 capital plan C$32.2B (+C$3.4B); rate base C$45.3B (2026) to C$63.9B (2031), 7.5%/yr. Dividend C$0.665/qtr (+4%), 4-6%/yr growth guided to 2031. Equity mainly from the DRIP; C$260M ATM shares in Q3 2026; new ATM in 2027. Shares up from 437M (2019) to ~515M."
+
+market:
+  price: 58.18
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 515
+
+history:   # CAD millions
+  - {year: 2019, revenue: 8783, net_income: 1655, dividends: , buybacks_net: , equity_end: 16908, d_and_a: 1350, capex: }
+  - {year: 2020, revenue: 8935, net_income: 1209, dividends: , buybacks_net: , equity_end: 17074, d_and_a: 1428, capex: }
+  - {year: 2021, revenue: 9448, net_income: 1231, dividends: , buybacks_net: , equity_end: 17665, d_and_a: 1505, capex: }
+  - {year: 2022, revenue: 11043, net_income: 1330, dividends: , buybacks_net: , equity_end: 19407, d_and_a: 1668, capex: }
+  - {year: 2023, revenue: 11517, net_income: 1506, dividends: , buybacks_net: , equity_end: 19882, d_and_a: 1773, capex: }
+  - {year: 2024, revenue: 11508, net_income: 1606, dividends: , buybacks_net: , equity_end: 22185, d_and_a: 1927, capex: }
+  - {year: 2025, revenue: 12170, net_income: 1714, dividends: , buybacks_net: , equity_end: 22187, d_and_a: 2057, capex: }
+
+financial:
+  bvps: 30.27               # [Fact-based] common equity (total less C$1.62B preferred) C$22.19B / 507.3M shares = C$43.73 at 1.4449
+  sustainable_roe: 0.085    # [Inference] 2026 adjusted EPS ~C$3.60 / start-2026 book C$43.7 ≈ 8.2%; 7.6-8.4% in 2023-25
+  retention: 0.28           # [Fact-based] dividend ~C$2.62 vs EPS ~C$3.60
+  eps_normalized: 2.49      # [Inference] 2026 adjusted EPS ~C$3.60 (YTD C$2.69 + Q4 ~C$0.91) at 1.4449
+  growth_1_5: 0.05          # [Inference] rate base +7.5%/yr less share issuance (DRIP, ATM)
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.09
+  exit_pb: 1.7              # [Inference] trades ~1.9x common book, ~16x EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25

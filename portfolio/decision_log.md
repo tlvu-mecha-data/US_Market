@@ -8032,3 +8032,5 @@ Watch, buy price $29.55 vs $60.64 (Dec 21 close, per ADR). Through-cycle owner e
 - Decision: **Watch**, buy price $27.64 (20%/yr price; intrinsic $39.17, 25% MOS $29.38). Price $42.80 (Dec 21 close), ~5%/yr expected.
 - Why: Florsheim, Nunn Bush, BOGS; no debt, $93M cash; flat profit ~$21-30M a year; 2026 lifted by a likely tariff refund.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — FTS — Watch, buy price $20.65 (Duet, large industrials/materials/energy/utilities lane)
+Watch, buy price $20.65 vs $58.18 (Dec 21 close). P/B-ROE: common BVPS US$30.27, ROE 8.5%, EPS ~US$2.49 (C$3.60), growth 5%/yr, exit 1.7x book, MOS 25% (low risk), discount 9%. Intrinsic $27.53. Expected ~3.2%/yr. Fails 20-cent test (~7c).
