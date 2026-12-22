@@ -1,0 +1,144 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: operating income $191M + 85% of D&A $156M added back ($133M) + share of JV operating profit ~$40M (excluding gains) = ~$364M a quarter = ~$1.46B; property-sale gains $89M excluded. Used $1.42B (FFO ~$1.80/share less recurring capex, plus interest).
+ticker: KIM
+name: Kimco Realty Corporation
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~560 open-air, mostly grocery-anchored shopping centres in US Sun Belt and coastal suburbs (bought RPT 2024, Weingarten 2021).
+market:
+  price: 24.46
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 669
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 8472
+  lease_liabilities: 0
+  cash: 544
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 161
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 1166.8
+  net_income: 894.1
+  dividends: 455.8
+  buybacks_net: -18.7
+  equity_end: 5046.3
+  d_and_a: 344.5
+  capex: 166.7
+  sbc: 18.5
+- year: 2016
+  revenue: 1170.8
+  net_income: 378.9
+  dividends: 474.0
+  buybacks_net: -21.1
+  equity_end: 5256.1
+  d_and_a: 355.3
+  capex: 143.5
+  sbc: 19.1
+- year: 2017
+  revenue: 1200.8
+  net_income: 426.1
+  dividends: 506.2
+  buybacks_net: -1.5
+  equity_end: 5394.2
+  d_and_a: 360.8
+  capex: 206.8
+  sbc: 21.6
+- year: 2018
+  revenue: 1164.8
+  net_income: 497.8
+  dividends: 529.8
+  buybacks_net: 74.5
+  equity_end: 5333.8
+  d_and_a: 310.4
+  capex: 290.9
+  sbc: 18.2
+- year: 2019
+  revenue: 1158.9
+  net_income: 410.6
+  dividends: 531.6
+  buybacks_net: -3.9
+  equity_end: 4864.9
+  d_and_a: 277.9
+  capex: null
+  sbc: 20.2
+- year: 2020
+  revenue: 1057.9
+  net_income: 1000.8
+  dividends: 379.9
+  buybacks_net: -1.0
+  equity_end: 5608.0
+  d_and_a: 289.0
+  capex: null
+  sbc: 23.7
+- year: 2021
+  revenue: 1364.6
+  net_income: 844.1
+  dividends: 382.1
+  buybacks_net: -6.1
+  equity_end: 9899.4
+  d_and_a: 395.3
+  capex: null
+  sbc: 23.1
+- year: 2022
+  revenue: 1727.7
+  net_income: 126.0
+  dividends: 544.7
+  buybacks_net: -4.2
+  equity_end: 9515.5
+  d_and_a: 505.0
+  capex: null
+  sbc: 26.6
+- year: 2023
+  revenue: 1783.4
+  net_income: 654.3
+  dividends: 657.5
+  buybacks_net: -3.7
+  equity_end: 9525.5
+  d_and_a: 507.3
+  capex: null
+  sbc: 33.1
+- year: 2024
+  revenue: 2037.0
+  net_income: 410.8
+  dividends: 682.8
+  buybacks_net: 0.0
+  equity_end: 10652.5
+  d_and_a: 603.7
+  capex: null
+  sbc: 34.9
+- year: 2025
+  revenue: 2140.1
+  net_income: 584.7
+  dividends: 711.7
+  buybacks_net: 120.3
+  equity_end: 10391.8
+  d_and_a: 627.1
+  capex: 18.4
+  sbc: 33.2
+assumptions:
+  normalized_owner_earnings: 1420
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

@@ -4372,3 +4372,16 @@ Format:
 - Price $37.92 (Webull close 2026-12-19), TTM EPS $4.44 (8.5x), book $24.50/share (1.55x). Expected ~10%/yr.
 - ROE ~13.5% average; pays most profit out (specials). Intrinsic $38.50, about today's price.
 - Main risk: commercial auto/liability claim inflation and the housing cycle for title. Write-up: industries/insurance/ORI/.
+## 2026-12-22 — KIM (Kimco Realty) — Watch at $9.76 (Duet)
+
+- Decision: Watch. Buy price $9.76 (20%-a-year price; intrinsic $18.99 less 25% is $14.24). Price $24.46; ~6.9%/yr expected.
+- Why: grocery-anchored centres resist e-commerce; but 3% growth, 17x EV/OE, growth via stock-paid mergers.
+- Method: EV/owner earnings ~$1.42B before interest, growth 3%, 90% paid out, exit 16x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — HST (Host Hotels & Resorts) — Watch at $9.98 (Duet)
+
+- Decision: Watch. Buy price $9.98 (20%-a-year price; intrinsic $21.02 less 35% is $13.67). Price $23.85; ~4.0%/yr expected.
+- Why: prime luxury hotels and low debt; but hotel profits follow the economy, heavy renovation capex, Q3 2026 profit fell.
+- Method: EV/owner earnings ~$1.25B before interest (70% of D&A as maintenance), growth 3%, exit 13x, MOS 35%.
+- Review on: Q4 2026 results (Feb 2027).

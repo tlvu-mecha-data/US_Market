@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] TTM net income $936M less ~$249M gain = $687M + 30% of D&A $778M ($233M) + interest $161M = ~$1.08B; EBITDA $1.70B less ~$0.45B of FF&E/renovation capex = ~$1.25B. Used $1.25B.
+ticker: HST
+name: Host Hotels & Resorts, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull quarterly income Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webull price (no SEC cache for HST)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Largest US lodging REIT: ~80 luxury and upper-upscale hotels (Marriott, Hyatt, Four Seasons brands). Hotels need heavy reinvestment, so 70% of D&A
+  is treated as maintenance capex (not the 15% used for other REITs) [Inference]. TTM net income $936M includes a ~$249M gain in Q1 2026.'
+market:
+  price: 23.85
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 687
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 5084
+  lease_liabilities: 0
+  cash: 1649
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 215
+  non_operating_assets: 0
+history:
+- year: 2026  # TTM Q4 2025-Q3 2026 (Webull)
+  revenue: 6235.0
+  net_income: 936.0
+  d_and_a: 778.0
+assumptions:
+  normalized_owner_earnings: 1250
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
