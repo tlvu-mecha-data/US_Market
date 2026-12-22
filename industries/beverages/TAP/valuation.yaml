@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TAP"
+name: "Molson Coors Beverage"
+industry: "beverages"
+type: operating
+status: too_hard
+too_hard_reason: "leverage"
+risk: high                 # beer volumes falling 3-5% a year; profit guide cut twice in 2026; $3.98B write-downs in 2025; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance sheet; Molson Coors Q3 2026 results (Nov 2026, via Finviz report); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Brands: Coors Light, Miller Lite, Coors Banquet, Blue Moon, Carling, Staropramen; Fever-Tree and other non-beer bets. 2024: net sales $11.6B, net income $1.12B, underlying EPS ~$6.05 [Inference: company figure from memory, not checked]. 2025: net loss $2.14B after $3.98B of write-downs. Q3 2026: net sales $2.93B (-1.6%), financial volume -3.0%, brand volume -4.9%; underlying pretax income $349M (-17%); underlying EPS $1.46 [Reference]. 2026 guide cut again: net sales -1% to -2%, underlying EPS -16% to -19%, underlying free cash flow ~$1.0B +/-10% [Reference]. Debt $6.0B, cash $602M, minority $277M. Coors and Molson families control voting Class A."
+
+market:
+  price: 36.48
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 187
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 330
+  long_term_debt: 5665
+  lease_liabilities: 150        # [Inference] operating leases, not split out by Webull
+  cash: 602
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 277
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 10770, net_income: 1117, dividends: 354, buybacks_net: -16, equity_end: 13540, d_and_a: 858, capex: 652, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 10579, net_income: 242, dividends: 424, buybacks_net: -2, equity_end: 13460, d_and_a: 859, capex: 594, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 9654, net_income: -949, dividends: 125, buybacks_net: -4, equity_end: 12380, d_and_a: 922, capex: 575, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 10280, net_income: 1006, dividends: 148, buybacks_net: -5, equity_end: 13450, d_and_a: 786, capex: 523, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 10701, net_income: -175, dividends: 329, buybacks_net: 48, equity_end: 12730, d_and_a: 685, capex: 661, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 11702, net_income: 949, dividends: 355, buybacks_net: 198, equity_end: 13240, d_and_a: 683, capex: 672, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 11627, net_income: 1122, dividends: 369, buybacks_net: 643, equity_end: 13270, d_and_a: 759, capex: 674, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11141, net_income: -2140, dividends: 376, buybacks_net: 648, equity_end: 10456, d_and_a: 711, capex: 717, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000   # UNLEVERED [Inference]. 2026 underlying free cash flow ~$1.0B (after capex ~ D&A and interest) and underlying EPS ~$4.3 x 186m = ~$0.8B;
+                                    # take ~$0.85B levered plus after-tax interest ~$0.17B (debt in EV), less a little for recurring charges.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: -0.02                 # [Inference] volumes -3% a year, some price
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # dividend ~45% plus buybacks
+  holding_years: 5
+  exit_ev_oe: 9                     # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

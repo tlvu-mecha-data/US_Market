@@ -6361,3 +6361,8 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
   full quarter; profit follows oil; retained test fails.
 - Method: E&P OE (CFO - all capex, before interest) scaled for the deal, ~$720M at mid-cycle oil; EV ~$7.7B; growth 0, exit 7x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — TAP (Molson Coors Beverage) — Too hard (Duet)
+- Decision: Too hard (shrinking volumes with debt). Reference intrinsic ~$21 vs $36.48 (Dec 21 close); 20%-a-year price below zero.
+- Why: beer volumes -3% to -5%; 2026 underlying EPS guide cut twice (-16% to -19%); $4.0B write-downs 2025; $6.0B debt; average ROE ~1%.
+- Method: unlevered owner earnings ~$1.0B, EV/OE 13x, growth -2% then 1%, exit 9x, MOS 40%.
+- Review on: 2026 results (Feb 2027).
