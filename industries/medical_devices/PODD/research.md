@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | 1% (2021), 1%, 43%, 57% (tax benefit), 20% (2025); TTM ~28%; 5-yr avg 25% |
 | $ earned per $1 retained | **~25c on retained profits 2020-2025 → passes** (retained earnings −$666m → +$287m; net income +$240m); tool 19c (counts the 2020 share sale) |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/J6Ryxm775aBtcCEYB3uUNj
+
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive in Duet (2026-12-22), lean pass. Numbers: Webull annual 2019-2025 and quarters to Q3 2026. S&P 500 member that
 > the S&P 500 lane did not list, so done in the mid/small lane. TODO: check Q3 2026 lines against the 10-Q.

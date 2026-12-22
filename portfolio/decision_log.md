@@ -2990,3 +2990,10 @@ Format:
 ## 2026-12-22 — UBER — Watch, buy price $52.63 (close)
 - Biggest risk: Driverless cars could cut Uber out or squeeze its share
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — MDLN (Medline) — Watch at $12.96 (Duet)
+
+- Decision: Watch. Buy price $12.96 (20%-a-year price; intrinsic ~$25 less 30% = $17.79). Price $41.15 (2026-12-21); ~0%/yr.
+- Why: biggest US medical-supply maker-distributor, revenue ~9-10%/yr, but thin margins, $12.6B buyout debt, ROE ~7%, ~32x OE.
+- Method: unlevered OE ~$2.0B (op. income before one-offs and buyout amortization, after tax, + depreciation − capex). Webull.
+- Review on: FY2026 results (Feb 2027); buyout owners' share sales.

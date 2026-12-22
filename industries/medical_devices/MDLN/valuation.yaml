@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MDLN"
+name: "Medline Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # thin-margin distribution of medical supplies; $12.6B debt from the 2021 buyout; private-equity owners will sell down;
+                           # tariffs on supplies made in Asia
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price. TODO: check against the Q3 2026 10-Q and the IPO prospectus"
+notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). IPO Dec 2025 (Up-C: pre-IPO owners hold units shown as minority interest; diluted shares 1,316m count them, so minority interest is set to 0 here). Owner earnings add back amortization of buyout intangibles (~$0.65B/yr) and IPO-related charges; depreciation ~$0.37B, capex ~$0.48B."
+
+market:
+  price: 41.15             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1316   # Q3 2026 diluted average (Class A + units)
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 29
+  long_term_debt: 12551
+  lease_liabilities: 0
+  cash: 3608               # incl. $1,287m short-term investments
+  short_term_investments: 0
+  operating_cash_needed: 600   # [Guess] ~2% of revenue
+  minority_interest: 0     # units counted in diluted shares
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 23231, net_income: 234, dividends: 0, buybacks_net: 0, equity_end: 16977, d_and_a: 951, capex: 275, sbc: , interest_expense: 1126, other_adjustments: 0}
+  - {year: 2024, revenue: 25507, net_income: 1200, dividends: 0, buybacks_net: 0, equity_end: 16524, d_and_a: 977, capex: 354, sbc: , interest_expense: 1022, other_adjustments: 0}
+  - {year: 2025, revenue: 28432, net_income: 1159, dividends: 0, buybacks_net: -5045, equity_end: 19286, d_and_a: 1011, capex: 447, sbc: , interest_expense: 944, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2000  # UNLEVERED. TTM operating income $1,719m + one-off/IPO charges $546m + buyout amortization ~$650m
+                                   # = ~$2.9B; x (1 - 24%) = $2.2B + depreciation ~$0.37B - capex ~$0.48B = ~$2.1B; less ~$0.1B
+                                   # extra stock pay in a normal year = ~$2.0B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.09                 # [Inference] revenue +8-10%/yr 2022-2026, small margin gains
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12          # [Inference] ROE ~7% on buyout equity; no clean retained test yet
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
