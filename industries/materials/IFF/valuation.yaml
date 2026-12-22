@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "IFF"
+name: "International Flavors & Fragrances Inc."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # $26B DuPont N&B merger (2021) destroyed value: ~$5B+ goodwill write-downs 2022-23, dividend cut, many divestitures still under way; fragrance price-fixing investigations; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; IFF Q3 2026 results (8-K Ex. 99.1, Nov 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 continuing sales $1.94B (+5% currency neutral comparable), adjusted EBITDA $403M (20.8%), adjusted EPS ex amortization $0.83, GAAP -$0.50 (loss on assets held for sale). 2026 guide continuing: sales $7.5-7.6B, adjusted EBITDA $1.55-1.60B. Food Ingredients sale (discontinued) expected to close by end Q2 2027. Net debt $5.79B, 2.75x credit EBITDA incl. discontinued. YTD FCF $371M after $449M capex; $584M buybacks YTD (completed $500M ASR). Regulatory costs $115M YTD for fragrance investigations. 2019-20 figures are pre-merger (113M shares)."
+
+market:
+  price: 79.08
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 251
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1538
+  long_term_debt: 4735
+  lease_liabilities: 0
+  cash: 519
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 31
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 5140, net_income: 453, dividends: , buybacks_net: , equity_end: , d_and_a: 323, capex: 242, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 5084, net_income: 360, dividends: , buybacks_net: , equity_end: , d_and_a: 325, capex: 192, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 11656, net_income: 268, dividends: , buybacks_net: , equity_end: , d_and_a: 1156, capex: 397, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 12440, net_income: -1868, dividends: , buybacks_net: , equity_end: , d_and_a: 1179, capex: 506, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 11479, net_income: -2589, dividends: , buybacks_net: , equity_end: , d_and_a: 1142, capex: 503, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 11484, net_income: 263, dividends: , buybacks_net: , equity_end: , d_and_a: 1015, capex: 468, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 10890, net_income: -361, dividends: , buybacks_net: , equity_end: , d_and_a: 962, capex: 596, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950   # [Inference] unlevered, whole company incl. Food Ingredients until sold. Credit EBITDA ~$2.1B
+                                   # (net debt / 2.75x) less capex ~$0.6B, cash tax ~$0.33B, ongoing restructuring/regulatory ~$0.2B.
+                                   # Cross-check: 2026 FCF ~$0.6-0.7B levered + ~$0.2B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.04                 # [Inference] comparable sales +3-4%, EBITDA +5-8%, buybacks; offset by stranded costs after sales
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
