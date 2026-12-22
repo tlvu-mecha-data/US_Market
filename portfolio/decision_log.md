@@ -3507,3 +3507,11 @@ Format:
   debt $4.4B; 20c test n/a (pays out more than it earns).
 - Method: EV/owner earnings ~$800M; EV $17.1B = 21.3x; growth 3%, exit 15x, MOS 30%. Webull FY2021-26 + Q2 FY2027.
 - Review on: Q3 FY2027 results (late Jan 2027).
+## 2026-12-22 — CL (Colgate-Palmolive) — Watch at $37.51 (Duet)
+
+- Decision: Watch. Buy price $37.51 (20%-a-year price; intrinsic $53.73 less 25% is $40.29). Price $94.53 (2026-12-21); ~1.4%/yr expected.
+- Why: toothpaste leader and Hill's, 60% gross margin, base EPS +5-7% in 2026, pays out ~everything; ROE and 20c not measurable
+  (equity ~$0.3B); ~27x unlevered owner earnings.
+- Method: unlevered OE ~$3.2B; EV $85.5B (minority valued ~$3B); growth 5%/4%, exit 18x, MOS 25%. Webull + Q3 2026 8-K tables.
+- Review on: Q4 2026 results and 2027 guide (late Jan 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

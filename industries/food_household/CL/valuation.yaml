@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CL"
+name: "Colgate-Palmolive Company"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # global toothpaste leader (~40% share) plus Hill's pet food; very steady demand; MOS 25%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release tables (8-K, sec.gov stored copy, Oct 30, 2026); Webull close 2026-12-21. Equity left blank: ~$0.3B of shareholders' equity after decades of buybacks, so ROE is not meaningful."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: net sales 5,369 (+4.6%), organic +3.6% (volume +1.7%, price +2.0%), GAAP EPS $0.94, Base Business EPS $0.97 (+7%), gross margin 60.2%. Hill's sales 1,205 (+5.6%), operating profit 267. 9M 2026: net sales 16,055 (+6.0%), organic +3.0%, GAAP EPS $2.61, base $2.94 (+7%), CFO 2,913, FCF 2,513, dividends 1,308, buybacks 927; restructuring (Strategic Growth and Productivity Program) 327. 2026 guide: net sales +4-5%, base EPS +5-7%, GAAP EPS double-digit growth. 2025 GAAP included ~$1.07B of charges (Webull unusual items). 30 Sep 2026: debt 7,716, cash 1,612, shareholders' equity 288, minority interest 352 (book)."
+
+market:
+  price: 94.53
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 800     # 794.9m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 532
+  long_term_debt: 7184
+  lease_liabilities: 0
+  cash: 1612
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 3000     # [Inference] market value of outside holders of listed subsidiaries (mainly ~49% of Colgate-Palmolive India); book only $352M
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 15544, net_income: 2400, dividends: 1591, buybacks_net: 909, equity_end: , d_and_a: 511, capex: 436, sbc: , interest_expense: 194, other_adjustments: 0}
+  - {year: 2019, revenue: 15693, net_income: 2367, dividends: 1614, buybacks_net: 704, equity_end: , d_and_a: 519, capex: 335, sbc: , interest_expense: 185, other_adjustments: 0}
+  - {year: 2020, revenue: 16471, net_income: 2695, dividends: 1654, buybacks_net: 602, equity_end: , d_and_a: 539, capex: 410, sbc: , interest_expense: 188, other_adjustments: 0}
+  - {year: 2021, revenue: 17421, net_income: 2166, dividends: 1679, buybacks_net: 896, equity_end: , d_and_a: 556, capex: 567, sbc: , interest_expense: 194, other_adjustments: 0}
+  - {year: 2022, revenue: 17967, net_income: 1785, dividends: 1691, buybacks_net: 890, equity_end: , d_and_a: 545, capex: 696, sbc: , interest_expense: 151, other_adjustments: 0}
+  - {year: 2023, revenue: 19457, net_income: 2300, dividends: 1749, buybacks_net: 748, equity_end: , d_and_a: 567, capex: 705, sbc: , interest_expense: 280, other_adjustments: 0}
+  - {year: 2024, revenue: 20101, net_income: 2889, dividends: 1789, buybacks_net: 1101, equity_end: , d_and_a: 605, capex: 561, sbc: , interest_expense: 302, other_adjustments: 0}
+  - {year: 2025, revenue: 20382, net_income: 2132, dividends: 1823, buybacks_net: 1109, equity_end: , d_and_a: 630, capex: 564, sbc: , interest_expense: 270, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3200   # UNLEVERED [Inference]. 2026 Base Business EPS ~$3.91 (2025 ~$3.69 [Inference from 9M $2.74 + Q4], +6%)
+                                    # x 800m = ~$3.13B after minorities; less ~$0.1B of restructuring that keeps coming back; + after-tax
+                                    # interest ~$0.2B. Capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05                  # [Inference] organic +3-4%, steady margins
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95                # dividends ~$1.8B + buybacks ~$1.1B of ~$3.1B
+  holding_years: 5
+  exit_ev_oe: 18                    # [Inference] best-in-class staples; now ~27x
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:
