@@ -3724,3 +3724,10 @@ Format:
 ## 2026-12-22 — AXON (Axon Enterprise) — Too hard (Duet)
 - Price $447.47 (Webull close 2026-12-21). FY2026 guide revenue $3.61-3.63B (+30%), adjusted EBITDA ~$926M; stock pay $435M in 9M 2026; FCF -$75M in 9M (Q3 8-K).
 - After stock pay owner earnings ~$0.3B on a $36B company; generous growth case gives intrinsic ~$249, 20%-a-year price ~$164. Revisit when FCF after stock pay passes ~$1B. Research: `industries/industrial_machinery/AXON/`.
+
+## 2026-12-22 — BBY (Best Buy) — Watch at $51.09 (Duet)
+
+- Price $91.88 (Webull close 2026-12-21; 52-week low $53.26). Owner earnings ~$1.4B unlevered (TTM op. income $1.97B, 25% tax, trimmed);
+  EV ~$19.7B = ~14x. Growth 2%, 95% paid out, exit 11x, MOS 30% → intrinsic $78.47, buy price $51.09, ~5%/yr expected.
+- Debt-light, pays out ~everything (shares 281M → 209M), but revenue $51.8B (FY2021) → $41.7B (FY2025), op. margin 3–5%; 20c fails (~7c).
+- Review on: Q4 FY2026 results (Mar 2027). Research: `industries/retail/BBY/`.

@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BBY"
+name: "Best Buy Co., Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US electronics retailer, little debt, high payout; but sales falling since FY2022, Amazon/Walmart/Costco competition, tariffs; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (Best Buy fiscal years end ~1 Feb; Webull labels by end year), quarterly Q4 FY2025-Q3 FY2026, balance sheet 31 Oct 2026. No release read in this lean pass (TODO: FY2026 guidance, comps, 10-Q leases). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Years are Best Buy fiscal years (FY2025 = year to 31 Jan 2026). TTM to Q3 FY2026 (31 Oct 2026): revenue $42.77B, op. income $1.97B (4.6%), net income $1.49B, EPS ~$7.02. Q3 FY2026: revenue $10.24B (+? y/y, TODO), EPS $1.66. FY2025: revenue $41.69B, EPS $5.04 after $388M of charges. Debt $1.16B, cash $1.99B, equity $3.23B (31 Oct 2026). Shares 281M (FY2018) -> 209M. Dividend $0.96 a quarter."
+
+market:
+  price: 91.88             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 212.5
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 10
+  long_term_debt: 1149
+  lease_liabilities: 0     # rent is in operating costs; operating leases ~$2.8B [Reference] left out
+  cash: 1990
+  short_term_investments: 0
+  operating_cash_needed: 1000    # [Inference] holiday inventory build; Q3 cash is seasonally low anyway
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 42879, net_income: 1464, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 43638, net_income: 1541, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 47262, net_income: 1798, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 51761, net_income: 2454, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 46298, net_income: 1419, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 43452, net_income: 1241, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 41528, net_income: 927, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 41691, net_income: 1069, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1400  # UNLEVERED. TTM op. income $1.97B x (1 - 25%) = ~$1.48B; capex (~$0.7B) a bit below D&A (~$0.85B
+                                   # [Reference]); SBC (~$0.15B) already expensed; trim for TTM including a strong holiday quarter
+                                   # and lower charges than usual. 5-year average net income ~$1.4B. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02                 # [Inference] electronics demand cyclical (AI PCs/phones upgrade cycle), share flat at best
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # [Fact-based] dividend ~$0.82B + buybacks ~all of free cash flow
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
