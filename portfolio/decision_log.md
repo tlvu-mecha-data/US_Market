@@ -9137,3 +9137,7 @@ Genesis Energy LP (offshore Gulf of Mexico oil pipelines, marine barges and tank
 - Decision: **Watch**, buy price $9.50 (intrinsic $16.09). Price $10.37 (Dec 21 close), about 9% above; ~16% a year expected.
 - Why: debt-free, ~7x owner earnings, steady buybacks; but flat profit, fails the 20-cent test, 2026 sales falling in Asia.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — AAT (American Assets Trust) — Watch, buy price $4.01 (Duet)
+- Price $19.18 (Webull 2026-12-22). Office-heavy West Coast REIT; value ~$6.69; debt makes the 20% price negative. Expected ~0%/yr.
+- Main risk: office vacancies and refinancing at higher rates.
+- Write-up: industries/real_estate/AAT/.
