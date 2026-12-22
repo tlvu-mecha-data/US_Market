@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "IREN"
+name: "IREN Limited"
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Fast-changing business: bitcoin miner turning into an AI cloud (GPU) provider; FY2026 loss of $703M incl. $786M of unusual charges; $10.2B of debt against $12.4B of new data-center assets; earnings 5-10 years out cannot be estimated"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (year to June) and Sep 2026 balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) FY23-26: 76, 187, 501, 707; net income -172, -29, 87, -703. Diluted shares 55m (FY23) to 316m (FY26); 407m now. Sep 2026: cash 3,522, PP&E 12,351, debt 10,208, equity 5,116. 52-week range $11.07-70.71."
+
+market:
+  price: 13.5
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 406.9
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 1129
+  long_term_debt: 9079
+  lease_liabilities: 0
+  cash: 3522
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 76, net_income: -172, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 187, net_income: -29, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 501, net_income: 87, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 707, net_income: -703, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

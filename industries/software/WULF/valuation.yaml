@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "WULF"
+name: "TeraWulf Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Bitcoin miner turning AI data-center landlord: 2025 loss of $661M (incl. large financing losses), $5.2B of debt against $0.87B of equity, shares up ~4.5x since 2022; earnings cannot be estimated"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 and Q3 2026 balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) 2022-25: 15, 69, 140, 168; net income -91, -73, -72, -661. Diluted shares 111m (2022) to 398m (2025); 501m now. Sep 2026: cash 1,604, PP&E 4,801, debt 5,233, equity 871. 52-week range $8.26-29.84."
+
+market:
+  price: 10.38
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 501.4
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 573
+  long_term_debt: 4660
+  lease_liabilities: 0
+  cash: 1602
+  short_term_investments: 2
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 15, net_income: -91, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 69, net_income: -73, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 140, net_income: -72, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 168, net_income: -661, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
