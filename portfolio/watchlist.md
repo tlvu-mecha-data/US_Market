@@ -327,6 +327,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VMC](../industries/materials/VMC/research.md) | materials | tailwind | $279.10 | 2026-12-21 | $145.05 | **$101.54** | 174.9% above | 1.3% | 11.9% | 20.9% | EV/OE 31.0x | 2026-12-21 |
 |  | [ITW](../industries/industrial_machinery/ITW/research.md) | industrial_machinery | tailwind | $271.24 | 2026-12-17 | $148.14 | **$98.63** | 175.0% above | -0.5% | 94.5% | — | EV/OE 27.9x | 2026-12-18 |
 |  | [CSL](../industries/building_construction/CSL/research.md) | building_construction | tailwind | $397.48 | 2026-12-17 | $241.13 | **$144.18** | 175.7% above | 0.6% | 30.7% | — | EV/OE 25.0x | 2026-12-18 |
+|  | [H](../industries/restaurants_leisure/H/research.md) | restaurants_leisure | neutral | $180.69 | 2026-12-21 | $99.33 | **$65.25** | 176.9% above | 1.8% | 9.3% | — | EV/OE 32.0x | 2026-12-22 |
 |  | [FAST](../industries/business_services/FAST/research.md) | business_services | neutral | $51.84 | 2026-12-17 | $25.77 | **$18.66** | 177.8% above | -3.6% | 35.1% | 41.1% | EV/OE 43.2x | 2026-12-19 |
 |  | [MOS](../industries/materials/MOS/research.md) | materials | neutral | $21.98 | 2026-12-21 | $13.19 | **$7.91** | 177.9% above | -1.6% | 13.0% | -4.0% | EV/OE 16.5x | 2026-12-21 |
 |  | [ORCL](../industries/software/ORCL/research.md) | software | tailwind | $120.98 | 2026-12-21 | $95.93 | **$43.50** | 178.1% above | 3.5% | 324.4% | — | EV/OE 28.0x | 2026-12-22 |

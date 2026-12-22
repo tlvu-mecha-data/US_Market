@@ -1053,8 +1053,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
 | CDS-01 | ~~YUMC~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $32.09 (price $51.56, ~7%/yr); China risk, same-store sales falling, bought Pizza Hut China brand Aug 2026 | 2026-12-22 |
-| CDS-02 | H | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Hyatt Hotels Corp | 2026-12-22 |
-| CDS-03 | PAG | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: PENSKE AUTOMOTIVE GROUP, INC. | 2026-12-22 |
+| CDS-02 | ~~H~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $65.25 (price $180.69, ~2%/yr); fee-based brands at ~32x owner earnings, debt $4.4B | 2026-12-22 |
+| CDS-03 | PAG | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: PENSKE AUTOMOTIVE GROUP, INC. | 2026-12-22 |
 | CDS-04 | BURL | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Burlington Stores, Inc. | 2026-12-22 |
 | CDS-05 | SGI | building_construction | tailwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: SOMNIGROUP INTERNATIONAL INC. | 2026-12-22 |
 | CDS-06 | DKS | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: DICK'S SPORTING GOODS, INC. | 2026-12-22 |

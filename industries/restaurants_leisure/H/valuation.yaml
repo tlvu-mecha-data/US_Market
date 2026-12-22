@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "H"
+name: "Hyatt Hotels Corporation"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # now mostly fee-based (management/franchise fees $1.32-1.34B guide 2026), but debt $4.4B (~3.7x adj. EBITDA),
+                           # all-inclusive Mexico demand soft, many deals (ALG 2021, Playa 2025); GAAP profit buried in asset-sale gains
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.sec.gov not used); Hyatt Q3 2026 results release (investors.hyatt.com, stored copy 29 Oct 2026): adjusted EBITDA, fees, 2026 outlook, debt, buybacks; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). GAAP net income swings with asset-sale gains (2024 +$1.25B) and charges; valued on Hyatt's adjusted free cash flow guide ($580-630M 2026), made unlevered and charged for stock pay. Equity flat since 2018 (~$3.2-3.7B): profits went to buybacks and acquisitions. The travel & leisure study (row 70) had it on 'watch, not now'."
+
+market:
+  price: 180.69            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 96.0   # Q3 2026 diluted average 96.3M; 93.4M Class A + B outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 755
+  long_term_debt: 3675
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 495
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 314
+  non_operating_assets: 1000   # [Inference] JV equity investments $1,977M + notes receivable $473M; part earns fees already in
+                               # adjusted FCF, so only ~$1.0B counted
+
+history:
+  - {year: 2018, revenue: 4454, net_income: 769, dividends: 68, buybacks_net: 946, equity_end: 3670, d_and_a: 327, capex: 297, sbc: , interest_expense: 0, other_adjustments: -580}
+  - {year: 2019, revenue: 5020, net_income: 766, dividends: 80, buybacks_net: 421, equity_end: 3962, d_and_a: 329, capex: 369, sbc: , interest_expense: 0, other_adjustments: -550}
+  - {year: 2020, revenue: 2066, net_income: -703, dividends: 20, buybacks_net: 69, equity_end: 3211, d_and_a: 310, capex: 122, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3028, net_income: -222, dividends: 0, buybacks_net: -575, equity_end: 3563, d_and_a: 310, capex: 111, sbc: , interest_expense: 0, other_adjustments: -310}
+  - {year: 2022, revenue: 5891, net_income: 455, dividends: 0, buybacks_net: 369, equity_end: 3699, d_and_a: 426, capex: 201, sbc: , interest_expense: 0, other_adjustments: -200}
+  - {year: 2023, revenue: 6667, net_income: 220, dividends: 47, buybacks_net: 453, equity_end: 3564, d_and_a: 397, capex: 208, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 6648, net_income: 1296, dividends: 60, buybacks_net: 1190, equity_end: 3547, d_and_a: 333, capex: 170, sbc: , interest_expense: 0, other_adjustments: -950}  # ~$1.25B pre-tax asset-sale gains
+  - {year: 2025, revenue: 7101, net_income: -52, dividends: 57, buybacks_net: 293, equity_end: 3334, d_and_a: 325, capex: 220, sbc: , interest_expense: 0, other_adjustments: 0}
+  # other_adjustments: rough after-tax removal of asset-sale gains [Inference from Webull 'gain on sale' lines]
+
+assumptions:
+  normalized_owner_earnings: 650   # UNLEVERED. 2026 adjusted free cash flow guide $580-630M (Hyatt definition, after interest and
+                                   # tax, before stock pay) -> ~$600M; add after-tax net interest ~$135M; deduct stock pay ~$80M
+                                   # [Inference: TODO 10-K]. Total ~$655M, taken as $650M. Adjusted EBITDA guide $1,170-1,200M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] net rooms +4%/yr, pipeline 158k rooms (+12%), fees +10-15% in 2026
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact-based] $375-425M returned in 2026 plus debt paydown; key money and JV loans need some cash
+  holding_years: 5
+  exit_ev_oe: 20                   # [Inference] fee-based hotel brands trade ~20-25x; Hyatt carries more owned assets and debt
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

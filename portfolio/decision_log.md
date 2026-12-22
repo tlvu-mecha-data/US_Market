@@ -3002,3 +3002,13 @@ Format:
 - Decision: Too hard (unpredictable earnings). Price $75.05, ~35x TTM EPS $2.17.
 - Why: losses 2021-23, profit only since 2024; results tied to crypto prices, options volumes and rates; regulatory risk.
 - Review when: five profitable years including a trading downturn.
+
+## 2026-12-22 — H (Hyatt Hotels) — Watch at $65.25 (Duet)
+
+- Decision: Watch. Buy price $65.25 (20%-a-year price with a 20x exit; intrinsic $99.33 less 30% is $69.53). Price $180.69
+  (2026-12-21); ~2%/yr expected.
+- Why: mostly fee-based luxury/upscale brands, fees +15% in Q3 2026, pipeline +12%; but debt $4.4B, large deals (ALG, Playa), weak
+  Mexico all-inclusive, GAAP profit driven by asset sales; equity flat since 2018 so the 20c test is not meaningful.
+- Method: EV/owner earnings ~$650M (adj. FCF guide + after-tax interest - stock pay); EV $20.8B = 32x; growth 8%, exit 20x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: https://claude.ai/artifact/UvPQrv7EXWgWCtrFPaca6v
