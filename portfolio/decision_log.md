@@ -3951,3 +3951,7 @@ Format:
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — ALKS (Alkermes) — Too hard (Duet)
 - Price $66.60 (close 2026-12-21). Value rests on a late-stage narcolepsy drug and the debt-funded Avadel purchase; TTM operating profit $64m. Reference 20%-a-year price $6.23.
+
+## 2026-12-22 — PWR (Quanta Services) — Watch at $276.46 (Duet)
+- Price $662.64 (Webull close 2026-12-21). Backlog $63.7B; FY2026 guide revenue $41.3-41.6B, GAAP EPS $12.57-12.97, adjusted $17.90-18.30, FCF $2.5-3.0B (Q3 8-K). Thin margins; acquisitions partly paid in stock.
+- Owner earnings ~$2.7B unlevered; EV ~$105B = 39.4x; growth 12%/7%, exit 22x, MOS 30%: intrinsic $395.79, buy price $276.46, ~1.5%/yr. Research: `industries/building_construction/PWR/`.

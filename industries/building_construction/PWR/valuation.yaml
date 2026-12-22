@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PWR"
+name: "Quanta Services, Inc."
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # contractor margins (~5-6%), acquisition-driven growth, big-project concentration (data centers, transmission); MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Quanta Q3 2026 results (8-K Ex. 99.1, sec.gov, Oct 29, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $12.01B (vs $7.63B), GAAP EPS $4.55 (vs $2.24), adjusted EPS $6.06 (vs $3.33), adjusted EBITDA $1.45B, FCF $1.20B. Backlog $63.7B (30 Sep 2026). FY2026 guide: revenue $41.3-41.6B, GAAP EPS $12.57-12.97, adjusted EPS $17.90-18.30, FCF $2.5-3.0B. Five acquisitions in 9M 2026, two more announced (~$245M, ~60% paid in stock). Debt $7.0B, cash $2.3B (30 Sep 2026). Adjusted EPS mainly adds back acquired-intangible amortization."
+
+market:
+  price: 662.64
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 152
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 639
+  long_term_debt: 6352
+  lease_liabilities: 0
+  cash: 2315
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 86
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 12112, net_income: 402, dividends: , buybacks_net: , equity_end: , d_and_a: 62, capex: , sbc: , interest_expense: 66, other_adjustments: 0}
+  - {year: 2020, revenue: 11203, net_income: 446, dividends: , buybacks_net: , equity_end: , d_and_a: 77, capex: , sbc: , interest_expense: 43, other_adjustments: 0}
+  - {year: 2021, revenue: 12980, net_income: 486, dividends: , buybacks_net: , equity_end: , d_and_a: 165, capex: , sbc: , interest_expense: 66, other_adjustments: 0}
+  - {year: 2022, revenue: 17074, net_income: 491, dividends: , buybacks_net: , equity_end: , d_and_a: 354, capex: , sbc: , interest_expense: 191, other_adjustments: 0}
+  - {year: 2023, revenue: 20882, net_income: 745, dividends: , buybacks_net: , equity_end: , d_and_a: 289, capex: , sbc: , interest_expense: 175, other_adjustments: 0}
+  - {year: 2024, revenue: 23673, net_income: 905, dividends: , buybacks_net: , equity_end: , d_and_a: 383, capex: , sbc: , interest_expense: 175, other_adjustments: 0}
+  - {year: 2025, revenue: 28480, net_income: 1028, dividends: , buybacks_net: , equity_end: , d_and_a: 499, capex: , sbc: , interest_expense: 255, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2700  # [Inference] unlevered: 2026 adjusted EPS ~$18.10 x 152M = ~$2.75B less ~$0.25B stock pay, plus ~$0.2B
+                                   # after-tax interest. GAAP net income ~$1.95B; FCF guide $2.5-3.0B after working-capital growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.12                 # [Inference] backlog $63.7B, grid and data-center build; part bought with stock
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
