@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "IPAR"
+name: "Inter Parfums, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # makes and sells perfumes under licenses (Montblanc, Jimmy Choo, Coach, Lacoste and others) plus a few
+                           # owned brands [Reference]; licenses expire and can be lost; ~27% of the Paris unit is public (minority)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Minority interest $224m (public holders of Interparfums SA) is added to EV; owner earnings are for the whole group. Founder-managed [Reference]."
+
+market:
+  price: 124.63            # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 32.04  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 47
+  long_term_debt: 147
+  lease_liabilities: 0
+  cash: 240                # cash $132m + short-term investments $108m
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 224
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 714, net_income: 60, dividends: 35, buybacks_net: -4, equity_end: , d_and_a: 9, capex: 11, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2020, revenue: 539, net_income: 38, dividends: 21, buybacks_net: -3, equity_end: , d_and_a: 9, capex: 12, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 880, net_income: 87, dividends: 32, buybacks_net: -5, equity_end: , d_and_a: 10, capex: 143, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2022, revenue: 1087, net_income: 121, dividends: 64, buybacks_net: -6, equity_end: , d_and_a: 14, capex: 133, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2023, revenue: 1318, net_income: 153, dividends: 80, buybacks_net: 7, equity_end: , d_and_a: 17, capex: 53, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2024, revenue: 1452, net_income: 164, dividends: 96, buybacks_net: -7, equity_end: , d_and_a: 28, capex: 22, sbc: , interest_expense: 7, other_adjustments: 0}
+  - {year: 2025, revenue: 1489, net_income: 168, dividends: 103, buybacks_net: 6, equity_end: , d_and_a: 25, capex: 48, sbc: , interest_expense: 7, other_adjustments: 0}
+  # dividends = all cash dividends incl. to minority holders; 2021-2022 capex includes Paris head office purchase [Reference]; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 205   # UNLEVERED, whole group [Inference]. TTM op. income $268m x (1 - 23%) = ~$207m + D&A ~$26m
+                                   # - capex ~$30m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06                 # [Inference] new licenses (e.g. Lacoste from 2024 [Reference]) and price
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.09
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

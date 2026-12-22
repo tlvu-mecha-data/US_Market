@@ -4583,3 +4583,7 @@ Watch, buy price $399.63 vs $1,107.24 (Dec 21 close). Owner earnings ~$3.5B unle
 ## 2026-12-22 — GDDY — Watch, buy price $84.31 (close)
 - Biggest risk: AI website builders; debt
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — IPAR (Inter Parfums) — Watch, buy price $64.82 (Duet)
+- Price $124.63 (close 2026-12-21). Unlevered owner earnings ~$205m [Inference], EV/OE ~20x. Intrinsic ~$126.48. Expected ~5%/yr.
+- Passes 20-cent test (~33c). Main risk: losing big perfume licenses; profit flat since 2024.
