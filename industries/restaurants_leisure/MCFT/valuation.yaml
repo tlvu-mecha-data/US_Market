@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MCFT"
+name: "MasterCraft Boat Holdings, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # recreational boats: very cyclical (rates, dealer stock, consumer confidence); new merger to integrate
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end 30 June), quarter Q1 FY2027 (4 Oct 2026), price; Marine Products deal terms from the company's 8-K exhibit 99.1 (15 May 2026). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Ski/wake boats (MasterCraft) and, since 15 May 2026, Marine Products (Chaparral, Robalo) bought for $2.43 cash plus 0.232 MCFT share per MPX share (8-K). Shares went from 16.4M to 24.4M; goodwill and intangibles from $60M to $216M. Pontoon business (Crest) sold earlier (discontinued items FY2023-25). No debt; cash $42M. FY2022-23 boom earned $116-121M operating profit on $610-640M sales; FY2025 trough $11M on $284M."
+
+market:
+  price: 21.16             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 24.3   # Q1 FY2027 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (4 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 42
+  short_term_investments: 0
+  operating_cash_needed: 15   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 363, net_income: -24, dividends: 0, buybacks_net: 0, equity_end: 49, d_and_a: 11, capex: 14, sbc: , interest_expense: 5, other_adjustments: 56}
+  - {year: 2021, revenue: 466, net_income: 56, dividends: 0, buybacks_net: 0, equity_end: 108, d_and_a: 12, capex: 28, sbc: , interest_expense: 3, other_adjustments: 1}
+  - {year: 2022, revenue: 642, net_income: 58, dividends: 0, buybacks_net: 25, equity_end: 144, d_and_a: 14, capex: 16, sbc: , interest_expense: 1, other_adjustments: 1}
+  - {year: 2023, revenue: 610, net_income: 69, dividends: 0, buybacks_net: 23, equity_end: 192, d_and_a: 11, capex: 30, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2024, revenue: 322, net_income: 8, dividends: 0, buybacks_net: 16, equity_end: 184, d_and_a: 11, capex: 16, sbc: , interest_expense: 3, other_adjustments: 2}
+  - {year: 2025, revenue: 284, net_income: 7, dividends: 0, buybacks_net: 10, equity_end: 183, d_and_a: 10, capex: 9, sbc: , interest_expense: 1, other_adjustments: 1}
+  - {year: 2026, revenue: 349, net_income: -2, dividends: 0, buybacks_net: 2, equity_end: 381, d_and_a: 14, capex: 8, sbc: , interest_expense: 0, other_adjustments: 10}
+
+assumptions:
+  normalized_owner_earnings: 42    # UNLEVERED, mid-cycle [Inference]. Combined sales ~$600M at a ~9% mid-cycle operating margin = ~$55M
+                                   # (boom 19%, trough 4%) x 0.77 after tax = ~42, + D&A ~$14M - capex ~$14M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

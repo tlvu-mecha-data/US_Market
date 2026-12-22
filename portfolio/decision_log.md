@@ -7563,3 +7563,10 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — VRNS — Too hard (ref buy $19.49)
 - Biggest risk: losses, dilution
 - Write-up: see the company folder (Duet tech lane).
+
+
+## 2026-12-22 — MCFT: Watch at $12.05
+
+- Decision: **Watch**, buy price $12.05 (20%/yr price; intrinsic $23.15, 40% MOS $13.89). Price $21.16 (Dec 21 close), ~5%/yr expected.
+- Why: debt-free premium boat maker, now merged with Marine Products (May 2026, mostly in shares); very cyclical; mid-cycle owner earnings ~$42M vs EV ~$490M.
+- Plain-English doc: pending (Claude Docs daily limit).
