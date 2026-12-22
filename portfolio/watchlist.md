@@ -537,6 +537,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CLS](../industries/tech_hardware/CLS/research.md) | tech_hardware | tailwind | $224.70 | 2026-12-22 | $173.72 | **$99.70** | 125.4% above | -1.6% | — | 79.0% | EV/OE 27.9x | 2026-12-22 |
 |  | [CRH](../industries/materials/CRH/research.md) | materials | tailwind | $87.12 | 2026-12-21 | $87.01 | **$38.63** | 125.5% above | 6.2% | 14.8% | — | EV/OE 17.1x | 2026-12-21 |
 |  | [PTC](../industries/software/PTC/research.md) | software | tailwind | $196.57 | 2026-12-21 | $124.48 | **$87.13** | 125.6% above | 3.1% | 18.6% | 53.8% | EV/OE 31.7x | 2026-12-22 |
+|  | [SKM](../industries/telecom_cable/SKM/research.md) | telecom_cable | neutral | $30.47 | 2026-12-21 | $29.81 | **$13.50** | 125.7% above | 4.5% | — | -156.3% | EV/OE 13.9x | 2026-12-22 |
 |  | [CBRE](../industries/real_estate/CBRE/research.md) | real_estate | neutral | $135.37 | 2026-12-22 | $112.00 | **$59.97** | 125.7% above | 5.2% | — | 19.4% | EV/OE 24.3x | 2026-12-22 |
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [PSMT](../industries/retail/PSMT/research.md) | retail | tailwind | $166.99 | 2026-12-21 | $144.11 | **$73.83** | 126.2% above | 1.7% | 12.1% | 21.9% | EV/OE 30.7x | 2026-12-22 |

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SKM"
+name: "SK Telecom Co., Ltd."
+industry: "telecom_cable"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual and quarterly statements 2021-Q3 2026 and Sep 2026 balance sheet (reported in KRW, converted at ~1,430 KRW per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); NYSE ADR close 2026-12-21 (~383.5m ADS; about 0.556 ordinary share per ADS)"
+notes: "Revenue (KRW trn) 2021-25: 16.75, 17.30, 17.61, 17.94, 17.10. Net income to common (ex 2021 spin-off gain): 1.20, 0.90, 1.08, 1.23, 0.39. 2026 quarters 0.32, 0.47, 0.41. Dividend per share KRW 3,540 (2024) cut to 1,660 (2025). 2025: operating cash 3.92, capex 2.32, dividends 0.63. Sep 2026 (KRW trn): cash and short investments 2.29, long-term investments 7.75, debt 9.86 incl leases, equity 15.50. 52-week range $19.09-46.19."
+
+market:
+  price: 30.47
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 383.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from KRW at 1,430; long-term investments counted at half"
+  short_term_debt: 1717
+  long_term_debt: 4520
+  lease_liabilities: 657
+  cash: 1099
+  short_term_investments: 500
+  operating_cash_needed: 300
+  minority_interest: 39
+  non_operating_assets: 2708
+
+history:
+  - {year: 2021, revenue: 11712, net_income: 841, dividends: 719, buybacks_net: 53, equity_end: , d_and_a: 2877, capex: 2314, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 12101, net_income: 628, dividends: 632, buybacks_net: 0, equity_end: , d_and_a: 2626, capex: 2130, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 12314, net_income: 753, dividends: 541, buybacks_net: 200, equity_end: , d_and_a: 2623, capex: 2154, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 12546, net_income: 860, dividends: 562, buybacks_net: 11, equity_end: , d_and_a: 2587, capex: 1790, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 11958, net_income: 272, dividends: 439, buybacks_net: 0, equity_end: , d_and_a: 2511, capex: 1625, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1050
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

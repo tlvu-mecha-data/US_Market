@@ -7076,3 +7076,6 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 - Revisit: A full year of positive GAAP operating profit.
 ## 2026-12-22 — FMS (Fresenius Medical Care) — Watch at $0.77 (Duet foreign lane)
 - Price $21.24; ~15x owner earnings ~$1.35bn; net debt incl. leases ~$10.5bn; flat sales; fails 20c. ~1%/yr; intrinsic $14.10.
+## 2026-12-22 — SKM — Watch $13.50 vs $30.47 (IV $29.81, ~4.5%/yr)
+- Biggest risk: breach costs, regulation
+- Write-up: see the company folder (Duet tech lane).
