@@ -512,6 +512,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PM](../industries/food_household/PM/research.md) | food_household | headwind | $178.92 | 2026-12-17 | $128.67 | **$83.36** | 114.6% above | 4.6% | — | — | EV/OE 23.6x | 2026-12-18 |
 |  | [VC](../industries/autos/VC/research.md) | autos | neutral | $84.79 | 2026-12-21 | $75.80 | **$39.49** | 114.7% above | 1.7% | 32.5% | — | EV/OE 14.8x | 2026-12-22 |
 |  | [JBSS](../industries/food_household/JBSS/research.md) | food_household | neutral | $57.58 | 2026-12-21 | $53.86 | **$26.80** | 114.9% above | 4.0% | — | 0.8% | EV/OE 13.5x | 2026-12-22 |
+|  | [EQNR](../industries/energy/EQNR/research.md) | energy | neutral | $38.15 | 2026-12-21 | $29.77 | **$17.74** | 115.0% above | 2.7% | — | — | EV/OE 13.6x | 2026-12-22 |
 |  | [QTWO](../industries/software/QTWO/research.md) | software | neutral | $59.11 | 2026-12-22 | $41.24 | **$27.48** | 115.1% above | 1.3% | — | — | EV/OE 35.1x | 2026-12-22 |
 |  | [ICFI](../industries/business_services/ICFI/research.md) | business_services | neutral | $78.35 | 2026-12-21 | $92.94 | **$36.41** | 115.2% above | 6.0% | 9.7% | 21.5% | EV/OE 12.3x | 2026-12-22 |
 |  | [TTE](../industries/energy/TTE/research.md) | energy | neutral | $83.24 | 2026-12-21 | $79.06 | **$38.56** | 115.9% above | 4.6% | — | — | EV/OE 13.1x | 2026-12-22 |

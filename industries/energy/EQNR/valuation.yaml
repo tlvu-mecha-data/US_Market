@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# 1 Equinor ADR = 1 ordinary share. Norwegian state owns ~67% [Reference]. Reports in USD.
+ticker: "EQNR"
+name: "Equinor ASA (ADR)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Norwegian shelf oil and Europe's biggest gas supplier; profit swings with European gas prices; 78%
+                           # marginal tax on Norway; renewables (Empire Wind, Ørsted stake) have lost money; state controls; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Equinor Q3 2026 results (28 Oct 2026, equinor.com); Webull close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "Q3 2026 adjusted operating income $12.35B, adjusted net income $2.86B ($1.20/share), CFFO after tax $8.14B, organic capex $3.28B, net debt ratio 3.8%. Realised liquids $92.3/bbl, European gas $20.0/mmBtu (Middle East conflict). 2026 production growth ~4%; buybacks up to $3B in 2026 (cut from $5B in 2025); dividend $0.39/qtr. Shares down from 3.33B (2019) to 2.37B."
+
+market:
+  price: 38.15
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 2370
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5704
+  long_term_debt: 21130
+  lease_liabilities: 2828
+  cash: 6304
+  short_term_investments: 17691
+  operating_cash_needed: 3000
+  minority_interest: 81
+  non_operating_assets: 0          # Ørsted stake and other equity holdings not counted separately (TODO)
+
+history:
+  - {year: 2019, revenue: 62911, net_income: 1843, dividends: , buybacks_net: , equity_end: , d_and_a: 9914, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 45753, net_income: -5510, dividends: , buybacks_net: , equity_end: , d_and_a: 9529, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 88744, net_income: 8562, dividends: , buybacks_net: , equity_end: , d_and_a: 10410, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 149004, net_income: 28746, dividends: 5380, buybacks_net: 3315, equity_end: , d_and_a: 8879, capex: 8611, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 106848, net_income: 11885, dividends: 10906, buybacks_net: 5589, equity_end: , d_and_a: 9374, capex: 10575, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 102502, net_income: 8806, dividends: 8578, buybacks_net: 6013, equity_end: , d_and_a: 9765, capex: 12177, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 105828, net_income: 5043, dividends: 4791, buybacks_net: 5916, equity_end: , d_and_a: 9837, capex: 13994, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7300  # [Inference] mid-cycle (~$70 Brent, ~$10 European gas), unlevered: adjusted net income ~$7B
+                                   # (2025 reported $5.0B after impairments; Q3 2026 adjusted $2.86B at $92 liquids/$20 gas ≈ $11.4B a
+                                   # year) + ~$0.3B after-tax interest. Capex ~$13-14B vs D&A ~$10B includes growth (Johan Castberg,
+                                   # Bacalhau, US onshore gas).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.78
+  growth_1_5: 0.02                 # [Inference] production +4% in 2026, then Norwegian decline offset by new fields; buybacks
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
