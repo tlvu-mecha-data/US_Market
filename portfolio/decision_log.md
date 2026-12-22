@@ -5397,3 +5397,11 @@ Watch, buy price $41.24 vs $107.18 (Dec 21 close). BVPS $51.31, ROE ~10.5%, 2026
   $229M (2023) -> $32M (2025), retained test fails.
 - Method: EV/owner earnings ~$350M; EV ~$9.1B = ~26x; growth 5%, exit 13x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — OSW (OneSpaWorld) — Watch at $13.11 (Duet)
+
+- Decision: Watch. Buy price $13.11 (intrinsic $18.73 less 30%; 20%-a-year price $14.02). Price $30.99 (2026-12-21); ~1.6%/yr expected.
+- Why: light business riding cruise growth, debt cut to $70M; but ~34x owner earnings, depends on a few cruise lines.
+- Method: EV/owner earnings ~$95M unlevered; EV $3.23B = 34.0x; growth 9%/6%, exit 20x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

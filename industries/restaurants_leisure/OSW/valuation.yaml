@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "OSW"
+name: "OneSpaWorld Holdings Limited"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # runs spas, fitness and wellness on ~200 cruise ships and some resorts [Reference]; contracts with a few big cruise
+                           # lines; cruise shutdowns (2020-21) wiped out revenue
+tailwind: positive         # cruise capacity and passengers growing; more spending per passenger on wellness [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Listed 2019 via SPAC (Haymaker) after Steiner Leisure spin. Intangibles $499M (cruise line contracts, brands). Debt $70.5M (cut from $230M in 2021); cash $32M. Very low tax (Bahamas). Shares issued in 2020-21 to survive the cruise shutdown; buybacks since 2025."
+
+market:
+  price: 30.99             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 102.0  # Q3 2026 diluted 101.9M; 100.1M total shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 70.5
+  lease_liabilities: 0
+  cash: 32.1
+  short_term_investments: 0
+  operating_cash_needed: 30   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 444, net_income: -35, dividends: 0, buybacks_net: -123, equity_end: 638, d_and_a: 20, capex: 3, sbc: , interest_expense: 13, other_adjustments: 20}
+  - {year: 2020, revenue: 121, net_income: -288, dividends: 2, buybacks_net: -79, equity_end: 321, d_and_a: 24, capex: 2, sbc: , interest_expense: 16, other_adjustments: 191}
+  - {year: 2021, revenue: 144, net_income: -69, dividends: 0, buybacks_net: -27, equity_end: 294, d_and_a: 22, capex: 3, sbc: , interest_expense: 13, other_adjustments: 4}
+  - {year: 2022, revenue: 546, net_income: 53, dividends: 0, buybacks_net: 0, equity_end: 366, d_and_a: 22, capex: 5, sbc: , interest_expense: 16, other_adjustments: -54}
+  - {year: 2023, revenue: 794, net_income: -3, dividends: 0, buybacks_net: 7, equity_end: 434, d_and_a: 22, capex: 5, sbc: , interest_expense: 21, other_adjustments: 40}
+  - {year: 2024, revenue: 895, net_income: 73, dividends: 8, buybacks_net: -33, equity_end: 554, d_and_a: 24, capex: 7, sbc: , interest_expense: 8, other_adjustments: 1}
+  - {year: 2025, revenue: 961, net_income: 72, dividends: 17, buybacks_net: 75, equity_end: 543, d_and_a: 25, capex: 15, sbc: , interest_expense: 5, other_adjustments: 6}
+
+assumptions:
+  normalized_owner_earnings: 95    # UNLEVERED [Inference]. TTM net income $85M (Q4 2025-Q3 2026), growing; + amortization of contract
+                                   # intangibles ~$12M + interest ~$4M - stock pay ~$12M (Webull non-cash items) - capex above depreciation ~$4M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.03
+  growth_1_5: 0.09                 # [Inference] cruise capacity ~5%/yr plus higher spend per guest
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # little capex; dividend plus buybacks
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
