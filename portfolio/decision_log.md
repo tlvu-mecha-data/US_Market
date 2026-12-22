@@ -6747,3 +6747,7 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 - Method: unlevered owner earnings ~$620M, growth 6% then 5%, exit 18x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — KVYO — Too hard (Duet)
+- Price $19.31 (Webull 2026-12-22). GAAP EPS $0.03 TTM, P/E ~757.
+- Revisit: Two years of GAAP operating margin above ~12%.
