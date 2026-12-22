@@ -11873,7 +11873,9 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 ## 2026-12-22 — CURB (Curbline Properties) — second look: Watch, buy $11.15 (was Too hard) (Duet)
 - Valued on owner earnings (~$160m a year from the Sept quarter run rate, after upkeep) instead of book; growth 4%, exit 18x. EV ~25x owner earnings, ~1%/yr at $29.42 (Webull close 2026-12-22). Write-up: industries/real_estate/CURB/.
-## 2026-12-22 — GTN (Gray Media) — Watch, buy price $-3.14 (Duet)
+## 2026-12-22 — GTN (Gray Media) — second look, stays Too hard (Duet)
+
+- Debt ($5.8B) plus preferred ($0.6B) is worth more than the business (owner value negative, -$5.23 a share); stays Too hard. Write-up kept for the record.
 - Price $8.01 (Webull 2026-12-22). Second look: local TV stations at ~14.1x owner earnings (was Too hard). Expected ~-5%/yr.
 - Main risk: refinancing the debt while the TV audience shrinks.
 - Write-up: industries/media_entertainment/GTN/.

@@ -5,7 +5,7 @@
 | Industry | media_entertainment (local TV stations) |
 | Exchange | NYSE [Reference] |
 | Updated | 2026-12-22 |
-| Status | **Watch** |
+| Status | **Too hard** |
 | Intrinsic value (USD/share) | $-5.23 |
 | Buy price (USD/share) | **$-3.14** (price $8.01 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
@@ -50,3 +50,6 @@ See valuation.md. EV/OE 14.1x on 100.0M diluted shares × $8.01.
 **Watch.** Now valued; the price is well above the buy price. Main risk: refinancing the debt while the TV audience shrinks.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+
+Update 2026-12-22 (Duet): debt plus preferred stock is worth more than the business on these numbers, so the verdict is Too hard, not Watch. No buy price.

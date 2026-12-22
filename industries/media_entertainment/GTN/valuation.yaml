@@ -5,7 +5,7 @@ ticker: "GTN"
 name: "Gray Media, Inc."
 industry: "media_entertainment"
 type: operating
-status: watch
+status: too_hard
 too_hard_reason: ""
 risk: high               # local TV station owner; profits swing with election years; $5.8B of debt plus $0.6B of preferred stock; cord-cutting cuts retransmission fees over time
 tailwind: headwind

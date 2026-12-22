@@ -1378,7 +1378,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M123 | ~~EVC~~ | media_entertainment | see industry | Duet | done | Second look 2026-12-22: Watch, buy $2.35 vs $10.24 (~-8%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M124 | ~~CARS~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.94 vs $16.99 (~4.5%/yr) | 2026-12-22 |
 | M125 | ~~IBEX~~ | it_services | see industry | Duet | done | Watch, buy $25.58 vs $61.78 (~-1.7%/yr) | 2026-12-22 |
-| M126 | ~~GTN~~ | media_entertainment | see industry | Duet | done | Second look 2026-12-22: Watch, buy $-3.14 vs $8.01 (~-5%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
+| M126 | ~~GTN~~ | media_entertainment | see industry | Duet | done | Too hard: leverage. Second look 2026-12-22: valued on election-cycle average cash flow (~$500M owner earnings vs ~$7.0B EV incl. $0.6B preferred), but the $5.8B of debt plus preferred is worth more than the business; stays Too hard. | 2026-12-22 |
 | M127 | ~~VREX~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Varex Imaging: TTM GAAP earnings $0.09 a share vs price $18.35 (P/E ~210). Profits too thin to value. Stays Too hard. | 2026-12-22 |
 | M128 | ~~MCS~~ | media_entertainment | see industry | Duet | done | Second look 2026-12-22: Watch, buy $5.66 vs $25.04 (~-6%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M129 | ~~OOMA~~ | it_services | see industry | Duet | done | Second look 2026-12-22: Watch, buy $3.52 vs $25.76 (~-17%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
