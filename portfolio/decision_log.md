@@ -11638,3 +11638,9 @@ Brightstar Lottery (formerly IGT). Lottery licences, $4.4B debt, $1.1B outside p
 - Write-up: industries/software/RPD/.
 ## 2026-12-22 — LUCK — Too hard (Duet, mid/small consumer)
 LUCK (Lucky Strike Entertainment Corporation). Too hard: losses last year and TTM, equity below zero, debt and sale-leasebacks from buying bowling centers, founder control. Not valued. Source: Webull. Details: industries/restaurants_leisure/LUCK/.
+
+## 2026-12-22 — APAM (Artisan Partners) — filing check: Watch, buy $31.36 (was $32.65) (Duet)
+- Q3 2026 10-Q and call: AUM -8% to $169bn on $10.6bn outflows ($7.8bn one-off: U.S. Value wind-down, Global Value rebalancing). Run-rate fees ~5% below TTM; ~$395m operating income still supports ~$300m owner earnings. Growth cut 3% to 2%. Price $31.25 (Webull close 2026-12-22) is just below the new buy price (~20%/yr). Write-up: industries/asset_managers_brokers/APAM/.
+
+## 2026-12-22 — WAFD (WaFd) — filing check: Too hard (was Watch, buy $22.30) (Duet)
+- FY2026 10-K shows a pending all-stock merger with EverBank: ~107.3m new WaFd shares, today's holders ~41% of the combined bank. Per-share value depends on EverBank's numbers, which I couldn't read. Standalone paper buy $22.30; price $23.57 (Webull close 2026-12-22). Write-up: industries/banks/WAFD/.

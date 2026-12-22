@@ -9,14 +9,18 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22; owner earnings: see notes (USD millions). History rows
   are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
 notes: 'TTM EPS $4.23 (7.4x), dividend ~$3.52 (11.3%; pays out about all profit, part as a year-end special). Owner earnings ~$300m for all holders [Inference] = FY2025 operating income $400m taxed at ~24%,
   leaving out gains on seed investments and consolidated funds. Shares 81.1m include the founders'' partnership units (minority interest not added again; its $142m figure is mostly outside investors in
-  consolidated funds). Sept 2026: debt $189m, cash $378m (about matched by accrued pay), so only cash equal to debt is counted. Price down from a 52-week high of $43.26.'
+  consolidated funds). Sept 2026: debt $189m, cash $378m (about matched by accrued pay), so only cash equal to debt is counted. Price down from a 52-week high of $43.26. Filing check (Q3 2026 10-Q and earnings
+  call transcript, Dec 22): AUM fell 8% in Q3 to $169bn on $10.6bn net outflows, $7.8bn of it from two one-off events (U.S. Value team wind-down $1.9bn, Global Value client rebalancing $5.9bn); credit and
+  alternatives took in $1.1bn. Q3 revenue $312.5m, adjusted operating margin 35.5% (about 33% year to date), cash $352m, borrowings $189m. Run-rate check: ~$166bn after the year-end fund distribution at
+  ~70bp is ~$1.17bn of fees plus ~$30m performance fees, about 5% below TTM revenue of $1.26bn; at a 33% margin that is ~$395m of operating income, so owner earnings of ~$300m still hold. Growth cut from
+  3% to 2% because equity strategies keep losing money to index funds. GAAP 9-month operating income $289m vs $268m a year earlier.'
 market:
   price: 31.25
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 81.1
 history:
@@ -93,7 +97,7 @@ assumptions:
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.03
+  growth_1_5: 0.02
   growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1

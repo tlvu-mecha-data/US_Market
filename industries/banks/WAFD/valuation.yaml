@@ -4,18 +4,22 @@ ticker: WAFD
 name: WaFd, Inc.
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Has agreed an all-stock merger with EverBank (owned by funds including Bayview Asset Management): WaFd would issue about 107.3m new shares, so today''s holders would own about 41% of the
+  combined bank. The value of a share now depends on EverBank''s book value and earnings, which I could not read in the filings available here. The paper buy price below is for WaFd on its own.'
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $3.21 (7.3x), common book $36.49/share (0.65x) after taking out $300m of preferred stock (Webull's $40.54 includes it), dividend ~$1.08 (4.6%). Fiscal year ends September 30. ROE on start-of-year
-  book 7.4-11.0% FY2017-26 (~9.3%); FY2024-25 near 7.5% after the Luther Burbank deal (shares rose from ~64m to ~81m in 2024, then buybacks). Price down 39% from a 52-week high of $38.81; I found no news
-  explaining the fall.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $3.21 (7.3x), common book $36.49/share (0.65x) after taking out $300m of preferred stock (Webull''s $40.54 includes it), dividend ~$1.08 (4.6%). Fiscal year ends September 30. ROE on start-of-year
+  book 7.4-11.0% FY2017-26 (~9.3%); FY2024-25 near 7.5% after the Luther Burbank deal (shares rose from ~64m to ~81m in 2024, then buybacks). Price down 39% from a 52-week high of $38.81. Filing check (FY2026
+  10-K, filed Nov 18, 2026): the 10-K describes a pending all-stock merger with EverBank (about 107.3m WaFd shares to be issued; WaFd holders ~40.8%, EverBank holders ~59.2%; $101m termination fee payable
+  by WaFd in some cases; needs WaFd shareholder vote and Fed, OCC and Washington approvals; WaFd says it expects the deal to add to EPS but warns it could dilute). That is the most likely reason for the
+  fall [Inference]. Other FY2026 points: net loans down 5% to $19.0bn as it stopped making consumer home loans; fiscal Q4 provision $20m vs $3-11m in earlier quarters and non-interest expense up to $123m
+  (deal costs likely [Inference]); shares down from 79.7m (Mar 31) to 74.0m (Nov 16) on buybacks; preferred $300m; tangible common book ~$30.5/share.'
 market:
   price: 23.57
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 74.0
 history:

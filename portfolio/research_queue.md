@@ -1883,7 +1883,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-126 | ~~SBCF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.65 (~7.9%/yr at $27.32) | 2026-12-22 |
 | FM-127 | ~~BKU~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.64 (~10.8%/yr at $37.25) | 2026-12-22 |
 | FM-128 | ~~SFNC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.18 (~10.6%/yr at $17.75) | 2026-12-22 |
-| FM-129 | ~~APAM~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $32.65; price $31.25 is below it (~21%/yr) | 2026-12-22 |
+| FM-129 | ~~APAM~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.36 after Q3 filing check (AUM down 8%, growth cut to 2%); price $31.25 on Dec 22 is just below it (~20%/yr) | 2026-12-22 |
 | FM-130 | ~~UE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.36 (~2.0%/yr at $20.00) | 2026-12-22 |
 | FM-131 | ~~FCPT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.35 (~8.5%/yr at $22.65) | 2026-12-22 |
 | FM-132 | ~~PFS~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.12 (~12.4%/yr at $19.08) | 2026-12-22 |
@@ -1895,7 +1895,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-138 | ~~HMN~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy $26.33 (~7%/yr at $45.88) | 2026-12-22 |
 | FM-139 | ~~TBBK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $29.12 (~8.9%/yr at $44.76) | 2026-12-22 |
 | FM-140 | ~~HTH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.82 (~11.0%/yr at $30.95) | 2026-12-22 |
-| FM-141 | ~~WAFD~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.30 (~18.6%/yr at $23.57; 6% above buy) | 2026-12-22 |
+| FM-141 | ~~WAFD~~ | banks | neutral | Duet | done | Done 2026-12-22: Too hard after filing check (pending all-stock merger with EverBank; holders would own ~41%). Standalone paper buy $22.30 vs $23.57 on Dec 22 | 2026-12-22 |
 | FM-142 | ~~WD~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (earnings collapsed, large charges; paper buy $29.81) | 2026-12-22 |
 | FM-143 | ~~BHF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (variable annuities; paper buy $20.58) | 2026-12-22 |
 | FM-144 | ~~GSHD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (negative book; needs owner-earnings study) | 2026-12-22 |
