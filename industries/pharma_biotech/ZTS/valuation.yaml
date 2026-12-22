@@ -136,7 +136,7 @@ history:
   capex: 621.0
   sbc: 83.0
 assumptions:
-  normalized_owner_earnings: 2700
+  normalized_owner_earnings: 2675   # 2026-12-22 filing check: less ~$25M after-tax interest earned on the excess cash, which is taken off EV (was counted twice)
   normalize_years: 2
   maintenance_capex_factor: 1.1
   add_back_interest: false

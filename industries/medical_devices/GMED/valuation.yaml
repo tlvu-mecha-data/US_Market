@@ -21,15 +21,15 @@ market:
   diluted_shares_m: 136.0  # Q3 2026 diluted average
 
 balance_sheet:
-  period: "FY2025 (31 Dec 2025); TODO Q3 2026 balance sheet"
+  period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 1
   lease_liabilities: 0
-  cash: 629                # cash $526m + short-term $31m + long-term investments $72m
-  short_term_investments: 0
+  cash: 441 # Q3 2026 cash; rechecked 2026-12-22 (filing check)
+  short_term_investments: 76
   operating_cash_needed: 150
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 354 # long-term investments, Q3 2026
 
 history:
   - {year: 2019, revenue: 785, net_income: 155, dividends: 0, buybacks_net: , equity_end: 1402, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
