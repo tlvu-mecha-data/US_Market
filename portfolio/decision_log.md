@@ -11355,3 +11355,5 @@ Owens Corning: moved from Too hard to Watch (high risk) after a revisit. Operati
 
 ## 2026-12-22 — AGCO — Too hard → Watch (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
 AGCO: moved from Too hard to Watch (high risk) after a revisit. Rule 8: a cyclical can be valued on normalized earnings when the balance sheet holds; AGCO stayed profitable before charges in the 2019-20 low and debt ($2.68B) is ~3x mid-cycle operating profit. ~$8.8B EV on ~$700M mid-cycle unlevered owner earnings (~12.5x); intrinsic $114.32, buy price $39.11 vs $97.25 (Dec 22), ~4.7%/yr; passes the retained test (26c). Webull only; 10-K TODO.
+## 2026-12-22 — PLAY — Too hard (Duet, mid/small consumer)
+PLAY (Dave & Buster's Entertainment, Inc.). Too hard: net loss in FY2025 (Feb 2026), operating profit down from $291M to $86M, interest $154M a year, equity near zero. Not valued. Source: Webull. Details: industries/restaurants_leisure/PLAY/.
