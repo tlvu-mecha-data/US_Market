@@ -4792,3 +4792,12 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 - Method: unlevered owner earnings ~$2.2B, EV/OE 15.1x, growth 2%/3%, exit 13x, MOS 30%.
 - Review on: Q3 FY27 results (early Jan 2027).
 - Plain-English doc: TODO (Doc limit).
+## 2026-12-22 — RUSHA (Rush Enterprises) — Watch at $16.38 (Duet)
+
+- Decision: Watch. Buy price $16.38 (20%-a-year price with a 12x exit; intrinsic $33.20 less 30% is $23.24). Price $43.15 Class A
+  (2026-12-21), ~164% above; ~-1%/yr expected.
+- Why: largest US truck dealer, low non-vehicle debt, aftermarket strength; but net income down from $392M (2022) to $266M (2025),
+  ~18x owner earnings, retained test fails (~13-17c).
+- Method: EV/owner earnings ~$300M unlevered (floor plan excluded); EV $5.5B = 18.3x; growth 4%/3%/2%, exit 12x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

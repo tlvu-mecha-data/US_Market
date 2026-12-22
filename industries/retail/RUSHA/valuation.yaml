@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RUSHA"
+name: "Rush Enterprises, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # largest US commercial truck dealer network (Peterbilt, International, Isuzu and others); truck sales are
+                           # cyclical (Class 8 orders weak in 2025-26); parts and service ~2/3 of gross profit [Reference]; Rush family control
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 2026); Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Two share classes: RUSHA $43.15 and RUSHB (more votes) $51.56; valued at the Class A price on all ~120M diluted shares. Debt 30 Sep 2026 $1.34B = floor plan $965M (truck inventory, working capital) + ~$380M other debt and finance leases (counted in EV; includes debt on the truck leasing fleet). Share counts before 2020 are not split-adjusted in Webull."
+
+market:
+  price: 43.15             # Webull close 2026-12-21 (Class A)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 120.5  # Q3 2026 diluted average, both classes
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 29
+  long_term_debt: 351      # long-term debt $270M + finance leases $81M; floor plan excluded
+  lease_liabilities: 0
+  cash: 219
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 24
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 5506, net_income: 139, dividends: 9, buybacks_net: 117, equity_end: 1067, d_and_a: 185, capex: 238, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2019, revenue: 5810, net_income: 142, dividends: 18, buybacks_net: 50, equity_end: 1159, d_and_a: 175, capex: 293, sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2020, revenue: 4736, net_income: 115, dividends: 22, buybacks_net: 4, equity_end: 1268, d_and_a: 177, capex: 136, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2021, revenue: 5126, net_income: 241, dividends: 41, buybacks_net: 23, equity_end: 1467, d_and_a: 169, capex: 167, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2022, revenue: 7102, net_income: 392, dividends: 45, buybacks_net: 80, equity_end: 1744, d_and_a: 199, capex: 243, sbc: , interest_expense: 19, other_adjustments: 0}
+  - {year: 2023, revenue: 7925, net_income: 348, dividends: 51, buybacks_net: 194, equity_end: 1871, d_and_a: 221, capex: 369, sbc: , interest_expense: 53, other_adjustments: 0}
+  - {year: 2024, revenue: 7805, net_income: 305, dividends: 56, buybacks_net: -10, equity_end: 2142, d_and_a: 236, capex: 433, sbc: , interest_expense: 71, other_adjustments: 0}
+  - {year: 2025, revenue: 7434, net_income: 266, dividends: 58, buybacks_net: 179, equity_end: 2203, d_and_a: 253, capex: 400, sbc: , interest_expense: 46, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300   # UNLEVERED. Normal net income ~$290M (2022-25 $266-392M; TTM to Q3 2026 $276M near a truck-cycle low)
+                                   # + after-tax interest on non-vehicle debt (~$15M). Capex above D&A (~$150M) grows dealerships and the
+                                   # lease/rental fleet [Inference]; upkeep taken at D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.04                 # [Inference] truck cycle recovery, aftermarket parts and service growth
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50               # dividend ~$0.56/yr + buybacks
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
