@@ -4485,3 +4485,10 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
   demand in long decline.
 - Method: mid-cycle EV/owner earnings ~$1.45B before interest; EV $15.5B = 10.6x; growth 1%, exit 9x, MOS 40%. Webull FY2016-26.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — BWA (BorgWarner) — Watch at $22.34 (Duet)
+
+- Price $49.49 (Webull close 2026-12-21). Owner earnings ~$0.9B unlevered after minority (op. income before unusual items ~$1.5B less
+  ~$0.25B recurring charges, 24% tax); EV ~$11.4B = ~12.7x. Growth 2%, exit 9x, MOS 40% → intrinsic $45.16, buy price $22.34, ~2.6%/yr.
+- EV-related write-downs $747M (2024) and $925M (2025); GAAP EPS $4.44 (2018) → $1.28 (2025); 20c fails. Net debt ~$1.4B.
+- Review on: Q4 2026 results (Feb 2027). Research: `industries/autos/BWA/`.
