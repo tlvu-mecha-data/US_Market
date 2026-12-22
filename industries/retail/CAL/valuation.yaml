@@ -41,9 +41,9 @@ history:
   - {year: 2026, revenue: 2758, net_income: -7, dividends: 9, buybacks_net: 9, equity_end: 602, d_and_a: 65, capex: 68, sbc: , interest_expense: 18, other_adjustments: 23}
 
 assumptions:
-  normalized_owner_earnings: 70    # UNLEVERED [Inference]. Normal operating profit ~$100M (FY2023-25 $150-214M, FY2026 ~$29M before charges;
+  normalized_owner_earnings: 80    # UNLEVERED [Inference]. Normal operating profit ~$100M (FY2023-25 $150-214M, FY2026 ~$29M before charges;
                                    # company adjusted EPS guide $1.50-1.65 implies ~$85M) x 0.75 = $75M + D&A ~$65M - capex ~$55M
-                                   # - SBC ~$10M [Inference, not shown separately] - cushion. Tariff refunds excluded.
+                                   # (SBC ~$10M already inside operating profit; was deducted twice, corrected 2026-12-22) - cushion. Tariff refunds excluded.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

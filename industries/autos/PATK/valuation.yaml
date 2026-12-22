@@ -40,8 +40,8 @@ history:
   - {year: 2025, revenue: 3951, net_income: 135, dividends: 55, buybacks_net: 32, equity_end: 1184, d_and_a: 170, capex: 83, sbc: , interest_expense: 75, other_adjustments: 24}
 
 assumptions:
-  normalized_owner_earnings: 250   # UNLEVERED standalone reference [Inference]. TTM operating profit $249M + $15M one-off = ~$264M x 0.75
-                                   # = ~$198M + D&A ~$170M - capex ~$80M - SBC ~$20M [Inference] - cushion for the cycle.
+  normalized_owner_earnings: 270   # UNLEVERED standalone reference [Inference]. TTM operating profit $249M + $15M one-off = ~$264M x 0.75
+                                   # = ~$198M + D&A ~$170M - capex ~$80M (SBC ~$20M already inside operating profit; was deducted twice, corrected 2026-12-22) - cushion for the cycle.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

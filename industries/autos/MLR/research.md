@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Intrinsic value (USD/share) | $44.86 (normalized over the cycle) |
-| Buy price (USD/share) | **$25.67** (20%/yr price; 30% margin of safety gives $31.40) |
+| Intrinsic value (USD/share) | $47.24 (normalized over the cycle) |
+| Buy price (USD/share) | **$26.95** (20%/yr price; 30% margin of safety gives $33.07) |
 | Price | $42.11 (Webull close 2026-12-21), ~64% above buy price, ~5.9%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 11.3% (range 5.7% to 19.9%) |
@@ -23,7 +23,7 @@
 - **Balance sheet:** debt $3.5M, cash $60M at Sep 2026 [Fact: Webull].
 - **Capital allocation:** steady $0.72-0.84 dividend; little buyback; mostly kept profit to fund working capital and plants. Shares flat at ~11.4M since 2019 [Fact: Webull].
 - **Biggest risk:** sales fell 37% in 2025 (from $1.26B to $790M) as distributors cut stock [Fact: Webull sales; cause Inference]; TTM operating profit only ~$26M.
-- **Valuation:** cycle-average owner earnings ~$35M (unlevered) [Inference]; EV ~$447M, ~13x. Buy price $25.67 vs $42.11.
+- **Valuation:** cycle-average owner earnings ~$37M (unlevered) [Inference]; EV ~$447M, ~13x. Buy price $26.95 vs $42.11.
 
 ## 1. Numbers (USD millions)
 
@@ -48,7 +48,7 @@
 
 - Owner earnings $35M (unlevered): average operating profit 2019-2025 ~$48M × 0.77 = ~$37M, + D&A ~$15M − capex ~$15M − SBC ~$2M [Inference].
 - EV = $484M market cap + $3.5M debt − ($60M − $20M) cash = ~$447M; ~13x.
-- Growth 3%, exit 11x after 5 years → 20%/yr price **$25.67**; intrinsic $44.86, with 30% margin of safety $31.40. Buy price is the lower: **$25.67**.
+- Growth 3%, exit 11x after 5 years → 20%/yr price **$26.95**; intrinsic $47.24, with 30% margin of safety $33.07. Buy price is the lower: **$26.95**.
 
 ## 4. Open questions
 
@@ -56,4 +56,7 @@
 
 ## Outcome
 
-**Watch, buy price $25.67** (price $42.11, ~5.9%/yr expected).
+**Watch, buy price $26.95** (price $42.11, ~5.9%/yr expected).
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $44.86 -> $47.24, buy price $25.67 -> $26.95. Owner earnings now ~$37M; expected return at the current price ~7.2% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

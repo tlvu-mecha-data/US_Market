@@ -42,9 +42,9 @@ history:
   - {year: 2026, revenue: 2704, net_income: 35, dividends: 40, buybacks_net: 2, equity_end: 1237, d_and_a: 60, capex: 24, sbc: , interest_expense: 21, other_adjustments: 1}
 
 assumptions:
-  normalized_owner_earnings: 105   # UNLEVERED [Inference]. Mid-cycle sales ~$3.0B x ~5% operating margin = ~$150M (FY2019-FY2026 average
+  normalized_owner_earnings: 117   # UNLEVERED [Inference]. Mid-cycle sales ~$3.0B x ~5% operating margin = ~$150M (FY2019-FY2026 average
                                    # before charges ~$228M, but inflated by the FY2021-22 boom; FY2025-26 ~$60M) x 0.76 = ~$114M
-                                   # + D&A ~$60M - capex ~$50M - SBC ~$12M [Inference, not shown separately] - ~$7M cushion.
+                                   # + D&A ~$60M - capex ~$50M (SBC ~$12M already inside operating profit; was deducted twice, corrected 2026-12-22) - ~$7M cushion.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Intrinsic value (USD/share) | $30.87 |
-| Buy price (USD/share) | **$19.79** (20%/yr price; 30% margin of safety gives $21.61) |
+| Intrinsic value (USD/share) | $36.08 |
+| Buy price (USD/share) | **$22.79** (20%/yr price; 30% margin of safety gives $25.26) |
 | Price | $22.26 (Webull close 2026-12-21), 12.5% above buy price, ~15.7%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 14.2% (19.4% FY2022 falling to 10.0% FY2026) |
@@ -22,7 +22,7 @@
 - **Quality:** strong US brand and a debt-free balance sheet with $251M cash [Fact: Webull Q2 FY2027]. But profit has fallen from $151M (FY2023) to $102M (FY2026) and ~$71M over the last four quarters [Fact: Webull], and ROE fell from 19% to 10%.
 - **Capital allocation:** pays out about 70% of profit as dividends ($0.97/yr, ~4.4% yield) and buybacks; shares down from 45.9M (FY2020) to 39.4M [Fact: Webull]. The ~$250M kept since FY2021 went into stores and plants, and profit is lower than in FY2021, so it fails the retained earnings test.
 - **Biggest risk:** furniture demand follows home sales, which have been weak since 2022; repeated "one-off" charges (~$20M a year for three years) [Fact: Webull unusual items, reasons not read].
-- **Valuation:** normalized owner earnings ~$75M (unlevered) [Inference]; EV ~$676M, ~9x. Buy price $19.79 vs $22.26.
+- **Valuation:** normalized owner earnings ~$90M (unlevered) [Inference]; EV ~$676M, ~9x. Buy price $22.79 vs $22.26.
 
 ## 1. Numbers (USD millions; fiscal years end late April)
 
@@ -52,7 +52,7 @@ FY2021-FY2026 net income $731M, dividends $180M, net buybacks $288M → about $2
 
 - Normalized owner earnings $75M (unlevered): operating profit before charges ~$130M × 0.75 = ~$97M, + D&A ~$48M − capex ~$60M − SBC ~$15M [Inference].
 - EV = $877M market cap − ($251M cash − $50M operating cash) + $12M minority = ~$688M; ~9x owner earnings.
-- Growth 3% a year, exit 11x after 5 years, 85% paid out → 20%/yr price **$19.79**; intrinsic value $30.87 with 30% margin of safety → $21.61. Buy price is the lower: **$19.79**.
+- Growth 3% a year, exit 11x after 5 years, 85% paid out → 20%/yr price **$22.79**; intrinsic value $36.08 with 30% margin of safety → $25.26. Buy price is the lower: **$22.79**.
 - At $22.26 the expected return is ~15.7% a year, so it is one of the closest names in this lane.
 
 ## 5. Red flags / open questions
@@ -63,4 +63,7 @@ FY2021-FY2026 net income $731M, dividends $180M, net buybacks $288M → about $2
 
 ## Outcome
 
-**Watch, buy price $19.79** (price $22.26 on 2026-12-21, ~12.5% above; ~15.7%/yr expected). Fails the retained earnings test, so it should keep paying out most of its profit.
+**Watch, buy price $22.79** (price $22.26 on 2026-12-21, ~12.5% above; ~15.7%/yr expected). Fails the retained earnings test, so it should keep paying out most of its profit.
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $30.87 -> $36.08, buy price $19.79 -> $22.79. Owner earnings now ~$90M; expected return at the current price ~20.9% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

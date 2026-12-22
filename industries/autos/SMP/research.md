@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Intrinsic value (USD/share) | $33.04 |
-| Buy price (USD/share) | **$11.18** (20%/yr price; 30% margin of safety gives $23.13) |
+| Intrinsic value (USD/share) | $38.83 |
+| Buy price (USD/share) | **$14.54** (20%/yr price; 30% margin of safety gives $27.18) |
 | Price | $39.86 (Webull close 2026-12-21), ~3.6x the buy price, ~2.9%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 8.5% |
@@ -22,7 +22,7 @@
 - **Quality:** operating margin ~8.5% TTM [Fact: Webull], but net profit is cut every year by a charge below continuing profit ($8-38M a year after tax) [Fact: Webull "extra items"]; most likely old asbestos claims [Inference]. Net income was $91M in 2021 and $41M in 2025.
 - **Capital allocation:** dividend $1.32/yr (~3.3%). Took on ~$390M of debt for Nissens; debt $487M at Sep 2026 vs $10M at end-2020 [Fact: Webull].
 - **Biggest risk:** a few retail chains buy most of its output, so they hold the pricing power; asbestos charges keep coming; slow shift to electric cars reduces engine parts over time [Inference].
-- **Valuation:** normalized owner earnings ~$90M (unlevered) [Inference]; EV ~$1.31B, ~14.6x. Buy price $11.18 vs $39.86.
+- **Valuation:** normalized owner earnings ~$100M (unlevered) [Inference]; EV ~$1.31B, ~14.6x. Buy price $14.54 vs $39.86.
 
 ## 1. Numbers (USD millions)
 
@@ -52,7 +52,7 @@
 
 - Normalized owner earnings $90M (unlevered): TTM operating profit $157M × 0.74 = $116M, + D&A ~$46M − capex ~$40M − SBC ~$10M [Inference] − discontinued/asbestos ~$22M.
 - EV = $916M market cap + $487M debt − ($105M cash − $40M) + $15M minority = ~$1.35B; ~15x owner earnings.
-- Growth 3% then 2%, exit 11x after 5 years → 20%/yr price **$11.18**; intrinsic $33.04, with 30% margin of safety $23.13. Buy price is the lower: **$11.18**.
+- Growth 3% then 2%, exit 11x after 5 years → 20%/yr price **$14.54**; intrinsic $38.83, with 30% margin of safety $27.18. Buy price is the lower: **$14.54**.
 
 ## 5. Red flags / open questions
 
@@ -62,4 +62,7 @@
 
 ## Outcome
 
-**Watch, buy price $11.18** (price $39.86, ~2.9%/yr expected). Not close.
+**Watch, buy price $14.54** (price $39.86, ~2.9%/yr expected). Not close.
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $33.04 -> $38.83, buy price $11.18 -> $14.54. Owner earnings now ~$100M; expected return at the current price ~5.4% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

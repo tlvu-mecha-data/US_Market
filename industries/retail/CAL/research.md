@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Intrinsic value (USD/share) | $15.76 |
-| Buy price (USD/share) | **$5.53** (20%/yr price; 40% margin of safety gives $9.46) |
+| Intrinsic value (USD/share) | $19.17 |
+| Buy price (USD/share) | **$7.47** (20%/yr price; 40% margin of safety gives $11.50) |
 | Price | $8.97 (Webull close 2026-12-21), ~62% above buy price, ~13.6%/yr expected |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 5y avg 35% is distorted by the rebound from the FY2021 write-offs; 17-41% FY2022-25, about 0% FY2026 |
@@ -25,7 +25,7 @@
 - **Balance sheet:** revolver borrowings $266M, cash $37M at Oct 31, 2026 [Fact: Webull]; plus ~$500M of store leases.
 - **Capital allocation:** bought back ~$230M of stock FY2020-25 (shares 40.4M → 32.9M) [Fact: Webull], then borrowed to buy Stuart Weitzman.
 - **Biggest risk:** Famous Footwear keeps losing sales and profit; tariffs; debt on a thin margin [Inference].
-- **Valuation:** normalized owner earnings ~$70M (unlevered) [Inference]; EV ~$562M, ~8x. Buy price $5.53 vs $8.97.
+- **Valuation:** normalized owner earnings ~$80M (unlevered) [Inference]; EV ~$562M, ~8x. Buy price $7.47 vs $8.97.
 
 ## 1. Numbers (USD millions)
 
@@ -46,7 +46,7 @@
 
 - Normalized owner earnings $70M (unlevered): operating profit ~$100M (guide implies ~$85M this year; $150-214M in FY2023-25) × 0.75, + D&A ~$65M − capex ~$55M − SBC ~$10M [Inference].
 - EV = $295M market cap + $266M debt − ($37M − $30M) + $8M minority = ~$562M; ~8x.
-- Growth 1%, exit 9x after 5 years, 40% margin of safety → 20%/yr price **$5.53**; intrinsic $15.76 × 0.6 = $9.46. Buy price is the lower: **$5.53**.
+- Growth 1%, exit 9x after 5 years, 40% margin of safety → 20%/yr price **$7.47**; intrinsic $19.17 × 0.6 = $11.50. Buy price is the lower: **$7.47**.
 
 ## 3. Red flags / open questions
 
@@ -55,4 +55,7 @@
 
 ## Outcome
 
-**Watch, buy price $5.53** (price $8.97, ~13.6%/yr expected if operating profit gets back to ~$100M).
+**Watch, buy price $7.47** (price $8.97, ~13.6%/yr expected if operating profit gets back to ~$100M).
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $15.76 -> $19.17, buy price $5.53 -> $7.47. Owner earnings now ~$80M; expected return at the current price ~17.3% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

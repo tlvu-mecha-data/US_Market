@@ -40,8 +40,8 @@ history:
   - {year: 2025, revenue: 1791, net_income: 41, dividends: 27, buybacks_net: 0, equity_end: 684, d_and_a: 44, capex: 39, sbc: , interest_expense: 33, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 90    # UNLEVERED [Inference]. TTM operating profit $157M (sales $1,846M) x 0.74 = ~$116M + D&A ~$46M
-                                   # - capex ~$40M - SBC ~$10M [Inference, not shown separately] - asbestos/discontinued ~$22M after tax.
+  normalized_owner_earnings: 100    # UNLEVERED [Inference]. TTM operating profit $157M (sales $1,846M) x 0.74 = ~$116M + D&A ~$46M
+                                   # - capex ~$40M (SBC ~$10M already inside operating profit; was deducted twice, corrected 2026-12-22) - asbestos/discontinued ~$22M after tax.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

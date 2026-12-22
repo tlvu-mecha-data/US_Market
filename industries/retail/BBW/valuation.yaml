@@ -40,8 +40,8 @@ history:
   - {year: 2026, revenue: 530, net_income: 52, dividends: 12, buybacks_net: 29, equity_end: 155, d_and_a: 15, capex: 26, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 27    # UNLEVERED [Inference]. Operating profit ~$45M (FY2023-26 $62-67M; this year likely ~$40M on the cut
-                                   # guide, before $13M of one-off gains) x 0.76 = ~$34M + D&A ~$16M - upkeep capex ~$18M - SBC ~$5M [Inference].
+  normalized_owner_earnings: 32    # UNLEVERED [Inference]. Operating profit ~$45M (FY2023-26 $62-67M; this year likely ~$40M on the cut
+                                   # guide, before $13M of one-off gains) x 0.76 = ~$34M + D&A ~$16M - upkeep capex ~$18M (SBC ~$5M already inside operating profit; was deducted twice, corrected 2026-12-22).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

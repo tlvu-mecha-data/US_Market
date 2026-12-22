@@ -40,8 +40,8 @@ history:
   - {year: 2026, revenue: 2127, net_income: 102, dividends: 38, buybacks_net: 51, equity_end: 1050, d_and_a: 47, capex: 76, sbc: , interest_expense: 0, other_adjustments: 17}
 
 assumptions:
-  normalized_owner_earnings: 75    # UNLEVERED [Inference]. Operating profit before one-off charges ~$130M (TTM $129M, FY2026 $147M)
-                                   # x 0.75 tax = ~$97M, + D&A ~$48M - capex ~$60M (FY2026 $76M incl. new stores) - SBC ~$15M [Inference].
+  normalized_owner_earnings: 90    # UNLEVERED [Inference]. Operating profit before one-off charges ~$130M (TTM $129M, FY2026 $147M)
+                                   # x 0.75 tax = ~$97M, + D&A ~$48M - capex ~$60M (FY2026 $76M incl. new stores) (SBC ~$15M already inside operating profit; was deducted twice, corrected 2026-12-22).
                                    # Interest income on cash (~$11M a year) left out (cash counted in EV).
   normalize_years: 1
   maintenance_capex_factor: 1.0

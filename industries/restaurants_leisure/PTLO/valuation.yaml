@@ -38,8 +38,8 @@ history:
   - {year: 2025, revenue: 732, net_income: 19, dividends: 0, buybacks_net: 0, equity_end: 468, d_and_a: 29, capex: 90, sbc: , interest_expense: 23, other_adjustments: 12}
 
 assumptions:
-  normalized_owner_earnings: 25    # UNLEVERED [Inference]. TTM operating profit ~$40M (+ ~$4M one-off charges) x 0.75 = ~$33M
-                                   # + D&A ~$34M - upkeep capex ~$34M (total capex ~$90M is mostly new restaurants) - SBC ~$8M [Inference].
+  normalized_owner_earnings: 33    # UNLEVERED [Inference]. TTM operating profit ~$40M (+ ~$4M one-off charges) x 0.75 = ~$33M
+                                   # + D&A ~$34M - upkeep capex ~$34M (total capex ~$90M is mostly new restaurants) (SBC ~$8M already inside operating profit; was deducted twice, corrected 2026-12-22).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

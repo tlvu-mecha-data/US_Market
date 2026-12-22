@@ -1,3 +1,5 @@
 # LZB — reading log
 
 - 2026-12-22 (Duet): Webull annual income, balance sheet and cash flow FY2020-FY2026; quarterly income to Q2 FY2027 (Oct 24, 2026); balance sheet Oct 2026; snapshot price $22.26 (Dec 21 close, 52-week range $21.99-$44.13). Webull news list only showed a pre-market mover item (Benzinga, Dec 1) [Reference], nothing on results. Company 10-K and releases not read.
+
+- 2026-12-22: corrected double-counted stock-based pay in owner earnings and revalued.

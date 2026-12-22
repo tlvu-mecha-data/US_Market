@@ -41,8 +41,8 @@ history:
   - {year: 2025, revenue: 790, net_income: 23, dividends: 9, buybacks_net: 6, equity_end: 421, d_and_a: 15, capex: 14, sbc: , interest_expense: 0, other_adjustments: 3}
 
 assumptions:
-  normalized_owner_earnings: 35    # UNLEVERED [Inference]. Operating profit averaged 2019-2025 ~$48M (range $24-84M; TTM $26M) x 0.77
-                                   # = ~$37M + D&A ~$15M - capex ~$15M - SBC ~$2M [Inference, not shown separately].
+  normalized_owner_earnings: 37    # UNLEVERED [Inference]. Operating profit averaged 2019-2025 ~$48M (range $24-84M; TTM $26M) x 0.77
+                                   # = ~$37M + D&A ~$15M - capex ~$15M (SBC ~$2M already inside operating profit; was deducted twice, corrected 2026-12-22).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

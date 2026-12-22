@@ -6,7 +6,7 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-22 |
 | Status | **Too hard** (leverage, thin profit) |
-| Reference intrinsic value (USD/share) | ~$1.02 |
+| Reference intrinsic value (USD/share) | ~$2.82 |
 | Buy price (USD/share) | none (20%-a-year price below zero) |
 | Price | $5.24 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
@@ -40,10 +40,13 @@
 
 ## 2. Valuation (reference only)
 
-- Owner earnings ~$25M (unlevered): TTM operating profit before charges ~$44M × 0.75 = ~$33M, + D&A ~$34M − upkeep capex ~$34M − SBC ~$8M [Inference].
+- Owner earnings ~$33M (unlevered): TTM operating profit before charges ~$44M × 0.75 = ~$33M, + D&A ~$34M − upkeep capex ~$34M − SBC ~$8M [Inference].
 - EV = $385M market cap + $325M debt − ($25M − $10M) + $30M minority = ~$725M; ~29x owner earnings.
-- Growth 6% then 4%, exit 15x: intrinsic ~$1.02 per share; the 20%-a-year price is below zero, so there is no buy price.
+- Growth 6% then 4%, exit 15x: intrinsic ~$2.82 per share; the 20%-a-year price is below zero, so there is no buy price.
 
 ## Outcome
 
 **Too hard.** Profit too thin for the debt and the building plan. Would look again after two years of operating profit above ~$75M with debt falling, or new-market restaurants proving they earn like the Chicago ones.
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $1.02 -> $2.82. Owner earnings now ~$33M; expected return at the current price ~1.0% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Intrinsic value (USD/share) | $35.25 (normalized over the cycle) |
-| Buy price (USD/share) | **$12.95** (20%/yr price; 40% margin of safety gives $21.15) |
+| Intrinsic value (USD/share) | $40.85 (normalized over the cycle) |
+| Buy price (USD/share) | **$16.00** (20%/yr price; 40% margin of safety gives $24.51) |
 | Price | $22.61 (Webull close 2026-12-21), ~75% above buy price, ~11.6%/yr expected |
 | Risk / margin of safety | High (cyclical) / 40% |
 | ROE on start-of-year equity | 34% at the FY2022 peak, 1-3% in FY2024-26; 5y avg 12.0% |
@@ -23,7 +23,7 @@
 - **Balance sheet:** debt cut from $706M (FY2024) to $444M; cash $102M [Fact: Webull]. Goodwill and intangibles $914M from the Grand Design (2016) and Barletta (2021) deals [Fact: Webull; Reference on dates].
 - **Capital allocation:** bought back ~$400M of stock in FY2021-25 near the top of the cycle; shares down from 33.6M (FY2020) to 28.4M [Fact: Webull]. Dividend $1.44/yr is now more than a year's profit [Fact: Webull dps vs EPS].
 - **Biggest risk:** RV demand depends on interest rates and consumer confidence; a longer slump could force a dividend cut or more write-downs [Inference].
-- **Valuation:** mid-cycle owner earnings ~$105M (unlevered) [Inference]; EV ~$1.04B, ~10x. Buy price $12.95 vs $22.61.
+- **Valuation:** mid-cycle owner earnings ~$117M (unlevered) [Inference]; EV ~$1.04B, ~10x. Buy price $16.00 vs $22.61.
 
 ## 1. Numbers (USD millions; fiscal years end late August)
 
@@ -54,7 +54,7 @@ From FY2019 to FY2026 the company kept ~$600M of profit (net of dividends and bu
 
 - Mid-cycle owner earnings $105M (unlevered): ~$3.0B sales × ~5% operating margin ≈ $150M × 0.76, + D&A ~$60M − capex ~$50M − SBC ~$12M [Inference].
 - EV = $644M market cap + $444M debt − ($102M − $50M) cash = ~$1.04B; ~10x mid-cycle owner earnings.
-- Growth 3% then 2%, exit 10x after 5 years, 40% margin of safety (high risk) → 20%/yr price **$12.95**; intrinsic $35.25 × 0.6 = $21.15. Buy price is the lower: **$12.95**.
+- Growth 3% then 2%, exit 10x after 5 years, 40% margin of safety (high risk) → 20%/yr price **$16.00**; intrinsic $40.85 × 0.6 = $24.51. Buy price is the lower: **$16.00**.
 - At $22.61, ~11.6%/yr if earnings get back to mid-cycle; if they stay at FY2026 levels the return is far lower [Inference].
 
 ## 5. Red flags / open questions
@@ -64,4 +64,7 @@ From FY2019 to FY2026 the company kept ~$600M of profit (net of dividends and bu
 
 ## Outcome
 
-**Watch, buy price $12.95** (price $22.61, ~11.6%/yr expected on mid-cycle earnings).
+**Watch, buy price $16.00** (price $22.61, ~11.6%/yr expected on mid-cycle earnings).
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $35.25 -> $40.85, buy price $12.95 -> $16.00. Owner earnings now ~$117M; expected return at the current price ~14.4% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

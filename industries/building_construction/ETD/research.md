@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch (at buy price)** |
-| Intrinsic value (USD/share) | $21.52 (normalized over the cycle) |
-| Buy price (USD/share) | **$13.56** (20%/yr price; 30% margin of safety gives $15.06) |
+| Intrinsic value (USD/share) | $23.02 (normalized over the cycle) |
+| Buy price (USD/share) | **$14.44** (20%/yr price; 30% margin of safety gives $16.12) |
 | Price | $13.34 (Webull close 2026-12-21), ~2% below buy price, ~20.6%/yr expected on normalized earnings |
 | Downside case | if owner earnings stay at today's level (~$28M): 20%/yr price ~$10.63, ~12%/yr from $13.34 |
 | Risk / margin of safety | Medium / 30% |
@@ -23,7 +23,7 @@
 - **Quality:** no debt for years; pays out about all profit as regular dividends ($0.39 a quarter) and frequent special dividends, including $3.25 a share in Aug-Sep 2026 [Fact: Q1 FY2027 release]. Shares flat at ~25M [Fact: Webull].
 - **Problem:** sales fell five years in a row, from $818M (FY2022) to $579M (FY2026), and Q1 FY2027 sales were -11.8% with an adjusted operating margin of 2.2% [Fact: release]. New 10-12.5% tariffs from Jul 24, 2026 squeeze margins [Fact: release].
 - **Biggest risk:** the weak furniture market lasts and profit stays near today's ~$37M operating level; then the fair price is nearer $10-11 [Inference].
-- **Valuation:** normalized owner earnings ~$38M (unlevered) [Inference]; EV ~$277M, ~7x. Buy price $13.56 vs $13.34.
+- **Valuation:** normalized owner earnings ~$41M (unlevered) [Inference]; EV ~$277M, ~7x. Buy price $14.44 vs $13.34.
 
 ## 1. Numbers (USD millions; fiscal years end June 30)
 
@@ -54,7 +54,7 @@ It keeps little: FY2021-FY2026 profit $425M, dividends ~$283M, small buybacks, s
 
 - Normalized owner earnings $38M (unlevered): operating profit ~$55M (FY2020-26 average $79M including the boom; FY2026 $45M) × 0.75 = ~$41M, + D&A ~$15M − capex ~$13M − SBC ~$3M [Inference].
 - EV = $339M market cap − ($92M cash − $30M) = ~$277M; ~7x.
-- Growth 2%, exit 10x after 5 years, ~95% paid out → 20%/yr price **$13.56**; intrinsic $21.52 × 0.7 = $15.06. Buy price is the lower: **$13.56**.
+- Growth 2%, exit 10x after 5 years, ~95% paid out → 20%/yr price **$14.44**; intrinsic $23.02 × 0.7 = $16.12. Buy price is the lower: **$14.44**.
 - Downside check: with owner earnings flat at ~$28M (today's level), intrinsic ~$16.50, 20%/yr price ~$10.63, expected return ~12%/yr at $13.34.
 
 ## 5. Red flags / open questions
@@ -65,8 +65,11 @@ It keeps little: FY2021-FY2026 profit $425M, dividends ~$283M, small buybacks, s
 
 ## Outcome
 
-**Watch, buy price $13.56; price $13.34 is at the buy price** (~20%/yr only if profit returns to a normal ~$55M operating level; ~12%/yr if it stays where it is). The first name in this list at its buy price, but it rests on a recovery.
+**Watch, buy price $14.44; price $13.34 is at the buy price** (~20%/yr only if profit returns to a normal ~$55M operating level; ~12%/yr if it stays where it is). The first name in this list at its buy price, but it rests on a recovery.
 
 ## Filing check (2026-12-22)
 - [Fact] FY2026 results (8-K, Jul 29 2026): sales $579.5M, operating income $45.0M, net income $39.9M, diluted shares 25.58M, capex $11.0M, no debt, cash and investments $187.5M, operating lease liabilities $120.4M (rent is inside operating profit, so leases stay out of EV), dividends $46.3M, buybacks $4.8M. FY2025 10-K: D&A $15.5M, capex $11.3M, diluted shares 25.63M; cover shares 25.44M (Aug 15 2025).
-- All match the Webull figures used. Stock-based pay is still an estimate (~$3M; not found in the parts read). **Buy price holds at $13.56.**
+- All match the Webull figures used. Stock-based pay is still an estimate (~$3M; not found in the parts read). Buy price would have held at $13.56 on these numbers; after the stock-pay correction below it is **$14.44**.
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $21.52 -> $23.02, buy price $13.56 -> $14.44. Owner earnings now ~$41M; expected return at the current price ~22.9% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

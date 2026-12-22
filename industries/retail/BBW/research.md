@@ -6,8 +6,8 @@
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Intrinsic value (USD/share) | $26.93 |
-| Buy price (USD/share) | **$14.47** (20%/yr price; 40% margin of safety gives $16.16) |
+| Intrinsic value (USD/share) | $31.92 |
+| Buy price (USD/share) | **$17.15** (20%/yr price; 40% margin of safety gives $19.15) |
 | Price | $19.69 (Webull close 2026-12-21), ~36% above buy price, ~11.3%/yr expected |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 37-51% FY2022-FY2026 (equity kept small by buybacks) |
@@ -24,7 +24,7 @@
 - **Turn down:** Q3 2026 sales -8.3% to $112.5M, net income $2.8M vs $8.1M; full-year sales guide cut to $475-490M (FY2026: $530M); tariff costs $10-11M [Reference: Benzinga via Webull, Dec 3, 2026]. The stock fell ~35% that day, and the CEO bought 12K shares at $20.28 on Dec 9 [Reference].
 - **Cash:** only $9.3M at Oct 31, 2026 after buybacks [Fact: Webull].
 - **Biggest risk:** the post-pandemic boom in its business was partly a fad and sales keep falling; tariffs; mall traffic [Inference].
-- **Valuation:** normalized owner earnings ~$27M (unlevered) [Inference]; EV ~$242M, ~9x. Buy price $14.47 vs $19.69.
+- **Valuation:** normalized owner earnings ~$32M (unlevered) [Inference]; EV ~$242M, ~9x. Buy price $17.15 vs $19.69.
 
 ## 1. Numbers (USD millions)
 
@@ -45,7 +45,7 @@
 
 - Normalized owner earnings $27M (unlevered): operating profit ~$45M (FY2023-26 $62-67M; this year likely ~$40M before one-off gains) × 0.76, + D&A ~$16M − upkeep capex ~$18M − SBC ~$5M [Inference].
 - EV = $241M market cap; cash $9M is about what the stores need; no debt. ~9x.
-- Growth 1% then 2%, exit 9x after 5 years, 40% margin of safety → 20%/yr price **$14.47**; intrinsic $26.93 × 0.6 = $16.16. Buy price is the lower: **$14.47**.
+- Growth 1% then 2%, exit 9x after 5 years, 40% margin of safety → 20%/yr price **$17.15**; intrinsic $31.92 × 0.6 = $19.15. Buy price is the lower: **$17.15**.
 
 ## 3. Open questions
 
@@ -53,4 +53,7 @@
 
 ## Outcome
 
-**Watch, buy price $14.47** (price $19.69, ~11.3%/yr expected).
+**Watch, buy price $17.15** (price $19.69, ~11.3%/yr expected).
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $26.93 -> $31.92, buy price $14.47 -> $17.15. Owner earnings now ~$32M; expected return at the current price ~16.0% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.

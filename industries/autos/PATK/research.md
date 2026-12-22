@@ -6,7 +6,7 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-22 |
 | Status | **Too hard** (pending merger with LCI Industries; standalone values for reference only) |
-| Reference intrinsic value (standalone) | $63.03; 20%-a-year price $17.29 |
+| Reference intrinsic value (standalone) | $71.41; 20%-a-year price $22.01 |
 | Price | $78.31 (Webull close 2026-12-21), ~2%/yr expected standalone |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity (5y avg) | 24.6% (range 13.2% to 42.7%) |
@@ -39,10 +39,13 @@
 
 ## 2. Reference valuation (standalone)
 
-- Owner earnings ~$250M (unlevered): operating profit ~$264M before one-offs × 0.75, + D&A ~$170M − capex ~$80M − SBC ~$20M, less a cushion for the cycle [Inference].
+- Owner earnings ~$270M (unlevered): operating profit ~$264M before one-offs × 0.75, + D&A ~$170M − capex ~$80M − SBC ~$20M, less a cushion for the cycle [Inference].
 - EV = $2.56B market cap + $1.38B debt − $16M cash = ~$3.92B; ~15.7x.
-- Intrinsic ~$63; 20%-a-year price ~$17.29; ~2%/yr at $78.31.
+- Intrinsic ~$63; 20%-a-year price ~$22.01; ~2%/yr at $78.31.
 
 ## Outcome
 
 **Too hard** until the LCI merger closes; then research Patrick LCI as one company from its first combined 10-K.
+
+## Correction (2026-12-22)
+- Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $63.03 -> $71.41, buy price $17.29 -> $22.01. Owner earnings now ~$270M; expected return at the current price ~3.7% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.
