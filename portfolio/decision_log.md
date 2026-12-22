@@ -11362,3 +11362,6 @@ PLAY (Dave & Buster's Entertainment, Inc.). Too hard: net loss in FY2025 (Feb 20
 - CNA: buy $31.25 → $30.63; Q3 2026 core income halved, underlying combined ratio up ~3 points, long-term care charge.
 - PUK: buy $16.44 held; HY2026 operating profit above our normalised earnings.
 
+
+## 2026-12-22 — CPS — Too hard (Duet, mid/small consumer)
+CPS (Cooper-Standard Holdings Inc.). Too hard: car-seal maker with net losses in 2023-2025, equity below zero, interest ~$115-134M a year against operating profit of up to $97M. Not valued. Source: Webull. Details: industries/autos/CPS/.

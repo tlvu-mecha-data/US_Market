@@ -2249,7 +2249,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-193 | ~~KRUS~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-194 | ~~MNRO~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-195 | ~~PLAY~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
-| CDS-196 | CPS | autos | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-196 | ~~CPS~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
 | CDS-197 | CLAR | restaurants_leisure | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 | CDS-198 | VRA | apparel_luxury | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 | CDS-199 | DLTH | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
