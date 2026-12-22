@@ -8381,3 +8381,7 @@ Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: 
 ## 2026-12-22 — TRVG — Too hard (Duet)
 - TRVG: Too hard. Profit is near zero because it spends almost all revenue on advertising; it depends on Google traffic and on Expedia and Booking as both owners and customers.
 - Revisit: after two years of operating margin above ~8%.
+
+## 2026-12-22 — API — Too hard (Duet)
+- API: Too hard. The software business still loses money; profit comes only from interest on its cash. Net cash (~$225M) is about two-thirds of the price.
+- Revisit: after a full year of operating profit, or if the price falls well below net cash.
