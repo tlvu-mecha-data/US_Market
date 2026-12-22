@@ -7151,3 +7151,7 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Why: car seat comfort leader but thin margins, restructuring charges every year, net income $18M in 2025; EV ~17x owner earnings.
 - Main risk: carmaker price pressure and weak car output.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — BIRK (Birkenstock): Watch at $18.49
+- Price $26.92 (Dec 21 close), ~13.7%/yr expected. Medium risk, MOS 30%. Passes 20-cent test (22c).
+- Unlevered owner earnings ~EUR411M; debt EUR1.9B after debt-funded buybacks. Duet consumer lane (row 92h).
