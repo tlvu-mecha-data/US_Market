@@ -9147,3 +9147,9 @@ SCL (Stepan, surfactants and polyols). Buy $9.17 vs $61.90 (Dec 21 close), expec
 ## 2026-12-22 — LADR — Too hard (Duet)
 - LADR: Too hard. Best-run of the small property lenders, but its value rests on loan losses outsiders can't check.
 - Revisit: if it trades well below book (~P/B 0.6) with loan losses still low.
+
+## 2026-12-22 — REPX, NPKI — Too hard; no deep dive (Duet)
+- REPX ($36.55): oil producer, loss FY2021, 2025 helped by a sale gain. NPKI ($8.93): sold fluids business 2024, short record as a mats company.
+
+## 2026-12-22 — WLFC — Watch, buy price $21.95 (Duet)
+- Price $37.95 (Dec 19 close), ~7%/yr. Engine lessor, debt $2.52B vs ~$730M common equity; profit falling in 2026; price halved since June. Details: `industries/business_services/WLFC/`.

@@ -1108,10 +1108,10 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-271 | ~~TTI~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oilfield chemicals, losses 2020-21, thin profit; no deep dive | 2026-12-22 |
 | IMS-272 | ~~NWPX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.37 (price $86.68, ~3.7%/yr) | 2026-12-22 |
 | IMS-273 | ~~CVLG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.08 (price $32.15, ~-2%/yr) | 2026-12-22 |
-| IMS-274 | REPX | energy | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Riley Exploration Permian, Inc, $0.80B | 2026-12-22 |
-| IMS-275 | WLFC | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Willis Lease Finance Corp, $0.79B | 2026-12-22 |
-| IMS-276 | NPKI | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Npk International Inc, $0.74B | 2026-12-22 |
-| IMS-277 | INR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Infinity Natural Resources, Inc, $0.72B | 2026-12-22 |
+| IMS-274 | ~~REPX~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer, loss FY2021, 2025 helped by a sale gain; no deep dive | 2026-12-22 |
+| IMS-275 | ~~WLFC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.95 (price $37.95, ~7%/yr) | 2026-12-22 |
+| IMS-276 | ~~NPKI~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: sold fluids business 2024, short record as a mats company; no deep dive | 2026-12-22 |
+| IMS-277 | INR | energy | neutral | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Infinity Natural Resources, Inc, $0.72B | 2026-12-22 |
 | IMS-278 | WLKP | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Westlake Chemical Partners Lp, $0.69B | 2026-12-22 |
 | IMS-279 | DAKT | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Daktronics Inc /Sd/, $0.67B | 2026-12-22 |
 | IMS-280 | LEGH | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Legacy Housing Corp, $0.64B | 2026-12-22 |

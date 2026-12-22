@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage, as for the railcar lessors TRN and GBX).
+ticker: WLFC
+name: Willis Lease Finance Corporation
+industry: business_services
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Leases jet engines and aircraft to airlines
+  and runs engine repair, parts and consulting; founder family controls it [Reference]. Profit to common rose from ~$0 (2021)
+  to $108M (2025); TTM EPS $3.37 [Fact]. Debt $2.52B vs common equity ~$730M (after $98M of preferred) [Fact].
+market:
+  price: 37.95
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 22.8
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2525
+  lease_liabilities: 0
+  cash: 11
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 3
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 274, net_income: 0, dividends: 3, buybacks_net: 0, equity_end: 440, d_and_a: 91, capex: 0, sbc: 0}
+- {year: 2022, revenue: 312, net_income: 2, dividends: 3, buybacks_net: 0, equity_end: 440, d_and_a: 88, capex: 0, sbc: 0}
+- {year: 2023, revenue: 419, net_income: 40, dividends: 3, buybacks_net: 0, equity_end: 480, d_and_a: 91, capex: 0, sbc: 0}
+- {year: 2024, revenue: 569, net_income: 104, dividends: 4, buybacks_net: 0, equity_end: 590, d_and_a: 92, capex: 0, sbc: 0}
+- {year: 2025, revenue: 730, net_income: 108, dividends: 8, buybacks_net: 0, equity_end: 690, d_and_a: 112, capex: 0, sbc: 0}
+financial:
+  bvps: 32.0                # [Fact] equity $827.5m less $98m preferred, at 30 Sep 2026 / 22.8m shares (Webull)
+  sustainable_roe: 0.11     # [Inference] 2024-25 ~16-18% at a strong engine-leasing market; 2020-22 ~0-1%; TTM ~11%
+  retention: 0.85           # [Fact] small dividend
+  eps_normalized: 3.40      # [Fact] TTM
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.0              # [Inference] trades at ~1.2x common book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # high risk (leverage ~3.5x common equity, airline cycle)
