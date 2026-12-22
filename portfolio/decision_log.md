@@ -9180,3 +9180,11 @@ CDRE (Cadre Holdings, Safariland body armor, holsters, bomb disposal gear). Buy 
 - Write-up: industries/real_estate/DEA/.
 ## 2026-12-22 — SPH — Watch, buy price $2.85 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 SPH (Suburban Propane Partners, retail propane MLP). Buy $2.85 vs $17.62 (Dec 21 close), expected ~5.3%/yr, mostly the ~7.5% distribution. EV ~$2.4B on ~$205M unlevered owner earnings (~11.5x); debt ~$1.2B; volumes drifting down; units sold to fund renewable gas projects. Lean pass on Webull only. Medium risk, MOS 30%.
+
+## 2026-12-22 — IRS — Too hard (Duet)
+- IRS: Too hard. Argentine landlord; peso and inflation-restated accounts make owner earnings unknowable.
+- Revisit: after several years of stable peso and inflation under ~20%.
+
+## 2026-12-22 — CRESY — Too hard (Duet)
+- CRESY: Too hard. Argentine farm and property holding company; same problems as IRSA plus a holding-company layer.
+- Revisit: after several years of stable peso and inflation under ~20%.
