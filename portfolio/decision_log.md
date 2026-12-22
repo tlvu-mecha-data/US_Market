@@ -3293,4 +3293,10 @@ Format:
 - Why: fire and safety inspection and service, grown by deals (Chubb 2022) paid with new shares and debt ($3.9B); preferred stock
   paid in new shares left net income to common negative 2023-25; ~30x owner earnings.
 - Method: EV/owner earnings ~$780M; EV $23.4B = 30x; growth 8%, exit 18x, MOS 30%. Webull FY2021-25 + Q3 2026.
+## 2026-12-22 — NBIX (Neurocrine Biosciences) — Watch at $86.43 (Duet)
+
+- Decision: Watch. Buy price $86.43 (20%-a-year price; intrinsic ~$140). Price $162.92; ~4%/yr.
+- Why: Ingrezza-led, no debt, EPS $0.39 → $6.74 since 2019, passes 20c (~28c from 2019); one-drug risk and a ~$2.2B 2026
+  acquisition. EV/OE ~23x.
+- Method: unlevered OE ~$720m; growth 10%/5%; exit 15x. Webull.
 - Review on: FY2026 results (Feb 2027).
