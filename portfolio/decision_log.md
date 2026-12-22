@@ -11601,3 +11601,5 @@ CALY (Callaway Golf Company (formerly Topgolf Callaway Brands)). Too hard: Topgo
 - Price $32.96 (Webull 2026-12-22). Second look: enterprise network switches and Wi-Fi at ~68.8x owner earnings (was Too hard). Expected ~-20%/yr.
 - Main risk: an IT spending slowdown hitting orders.
 - Write-up: industries/tech_hardware/EXTR/.
+## 2026-12-22 — DCH — Too hard (Duet, mid/small consumer)
+DCH (Dauch Corporation (formerly American Axle & Manufacturing)). Too hard: axle and driveline maker with ~2% operating margin, net losses in 2023 and 2025, interest $108-177M a year, and the large Dowlais purchase adding debt. Not valued. Source: Webull. Details: industries/autos/DCH/.
