@@ -3259,4 +3259,10 @@ Format:
 - Why: clot-removal leader growing ~19%/yr, no debt; but operating margin ~12%, ROE avg 5%, growth funded partly by new shares;
   EV/OE ~89x.
 - Method: unlevered OE ~$140m; growth 20%/12%; exit 30x. Webull.
+## 2026-12-22 — XPO (XPO, Inc.) — Watch at $48.28 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $48.28 (20%-a-year price; intrinsic $88.85). Price $188.44 (2026-12-19); negative expected return.
+- Why: LTL carrier improving margins (op. profit $258M 2021 → $650M 2025, TTM EPS $4.25), 20c passes (25.6c); but ~39x owner
+  earnings, debt $3.1B before leases, cyclical freight.
+- Method: EV/owner earnings ~$650M; EV $25.4B = 39x; growth 9%, exit 18x, MOS 30%. Webull FY2021-25 + Q3 2026.
 - Review on: FY2026 results (Feb 2027).
