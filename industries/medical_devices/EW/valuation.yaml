@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EW"
+name: "Edwards Lifesciences Corporation"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # leader in heart valves (TAVR ~72% of sales), net cash; competition (Medtronic, Abbott, Boston Sci) and trial-driven growth; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov stored copy, Oct 2026); Webull close 2026-12-21 (pre_close in the 2026-12-22 snapshot). Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: sales 1.72B (+10.5%, +11.2% cc); TAVR 1.24B (+8.0%), TMTT (mitral/tricuspid: PASCAL, EVOQUE, SAPIEN M3) 207M (+44%), Surgical 264M (+2.5%). GAAP EPS $0.53, adjusted $0.80 (+19%). 2026 guide raised: sales growth ~11.5%, TAVR +9.0-9.5%, TMTT $780-790M, adjusted EPS $2.97-3.05. Buybacks ~$700M through Q3, $1.3B authorization left. 30 Sep 2026: cash and short-term investments 4.64B, long-term investments 0.26B, debt 0.6B. Critical Care sold to BD in Sept 2024 (gain ~$2.8B in 2024 net income)."
+
+market:
+  price: 105.85
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 580     # 575.6m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 599
+  lease_liabilities: 0
+  cash: 4645                # cash 3,111 + short-term investments 1,534
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 100
+  non_operating_assets: 263
+
+# history: Webull. 2024 includes the Critical Care sale gain (~$2.8B, discontinued). equity_end ~ BVPS x shares.
+history:
+  - {year: 2018, revenue: 3723, net_income: 722, dividends: 0, buybacks_net: 649, equity_end: 3200, d_and_a: 77, capex: 242, sbc: , interest_expense: 30, other_adjustments: 0}
+  - {year: 2019, revenue: 4348, net_income: 1047, dividends: 0, buybacks_net: 103, equity_end: 4200, d_and_a: 89, capex: 278, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2020, revenue: 4386, net_income: 823, dividends: 0, buybacks_net: 485, equity_end: 4600, d_and_a: 107, capex: 407, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2021, revenue: 5233, net_income: 1503, dividends: 0, buybacks_net: 354, equity_end: 5900, d_and_a: 135, capex: 330, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2022, revenue: 4464, net_income: 1522, dividends: 0, buybacks_net: 1581, equity_end: 6000, d_and_a: 140, capex: 265, sbc: , interest_expense: 19, other_adjustments: 0}
+  - {year: 2023, revenue: 5010, net_income: 1402, dividends: 0, buybacks_net: 710, equity_end: 6700, d_and_a: 145, capex: 266, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2024, revenue: 5440, net_income: 4175, dividends: 0, buybacks_net: 980, equity_end: 10200, d_and_a: 155, capex: 282, sbc: , interest_expense: 20, other_adjustments: 0}
+  - {year: 2025, revenue: 6068, net_income: 1074, dividends: 0, buybacks_net: 719, equity_end: 10400, d_and_a: 157, capex: 260, sbc: , interest_expense: 20, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1550   # UNLEVERED [Inference]. 2026 adjusted EPS guide ~$3.01 x 590m = ~$1.78B; less ~$0.1B of charges that recur
+                                    # (litigation, deal costs), ~$0.1B capex above D&A, and ~$0.15B after-tax interest income on the ~$4.9B of
+                                    # cash and investments (taken off EV instead). Stock pay stays inside adjusted EPS.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.10                  # [Inference] TAVR +8-9% (asymptomatic and moderate AS indications), TMTT +30-40%
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60                # buybacks ~$0.7-1.0B a year, no dividend
+  holding_years: 5
+  exit_ev_oe: 25                    # [Inference] category leader growing ~10%; now ~37x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -3770,3 +3770,11 @@ Format:
 ## 2026-12-22 — HON, MMM — status corrected to Too hard (Duet)
 - Both were already in the too hard pile from the 2026-12-18 machinery study (HON: three-way split, history not comparable; MMM: PFAS liabilities). Today's deep dives agree on the reasons, so they stay Too hard; the reference buy prices ($95.05 HON, $66.44 MMM) are kept in their research.
 - Also skipped (already too hard from 2026-12-18 studies, no new deep dive): CARR, BLDR, SWK, PCG, FE, EIX. BA's old too-hard row replaced by the 2026-12-22 deep-dive row.
+## 2026-12-22 — EW (Edwards Lifesciences) — Watch at $47.80 (Duet)
+
+- Decision: Watch. Buy price $47.80 (intrinsic $68.28 less 30%; 20%-a-year price $55.86). Price $105.85 (2026-12-21); ~3.7%/yr expected.
+- Why: TAVR leader, TMTT +44%, net cash, 2026 adjusted EPS guide $2.97-3.05; but ~37x unlevered owner earnings and 20c fails
+  (5c tool, ~8c per share) as cash from the Critical Care sale sits idle.
+- Method: unlevered OE ~$1.55B; EV $57.7B; growth 10%/8%, exit 25x, MOS 30%. Webull + Q3 2026 8-K Ex. 99.1.
+- Review on: Q4 2026 results and 2027 guide (early Feb 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).
