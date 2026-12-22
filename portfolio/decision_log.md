@@ -10778,3 +10778,9 @@ DoorDash agreed in Oct 2026 to buy Instacart for ~$65 a share (at least 75% cash
 ## 2026-12-22 — GIB — Watch at $48.63 vs $84.31 (~8%/yr)
 - Biggest risk: AI cutting billable hours; US federal budget cuts
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — HSAI (Hesai Group): Too hard
+- Lidar maker; profit thin and recent (TTM op. income ~RMB158M), price per unit falling ~25% a year, Chinese car-maker customers, US DoD 1260H listing (case sent back on appeal Aug 2026). Reference buy $6.15 vs price $17.39. Research: industries/autos/HSAI/research.md.
+
+## 2026-12-22 — MBLY (Mobileye Global): Too hard
+- No owner earnings once ~$385M of stock pay and the non-cash R&D incentive are counted; revenue flat since 2022; goodwill write-downs; Intel control. Reference value ~net cash $1.59 vs price $4.77. Research: industries/autos/MBLY/research.md.

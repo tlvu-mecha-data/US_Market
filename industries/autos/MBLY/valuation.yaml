@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MBLY"
+name: "Mobileye Global Inc. (Class A)"
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "no owner earnings once stock pay is counted: 2026 adjusted operating income guide $380-420M excludes ~$385M of stock pay and includes ~$190M of Israeli R&D incentive that is not paid in cash until 2028, so real earnings are about zero or negative; GAAP loss every year since 2021 (2024 and Q1 2026 include $2.7B and $3.8B goodwill write-downs); price per system falling ($49.1 vs $51.7) as China export volumes grow; revenue flat since 2022 (~$1.9-2.0B); Intel controls the company through high-vote Class B shares [Inference, TODO check proxy]."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 26 Sep 2026, cash flow FY2022-25. Q3 2026 results and 2026 guide via a securities.io summary of the Oct 29, 2026 release [Reference; TODO read the 8-K and 10-Q]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $1.39B (2021) -> 1.87B -> 2.08B -> 1.65B -> 1.89B (2025); 2026 guide $1.995-2.02B. GAAP op. income -$440M (2025) incl. ~$450M amortization of acquired intangibles; 2026 GAAP op. loss guide ~$4.1B incl. $3.788B goodwill write-down. Operating cash flow $602M (2025) and $303M (9M 2026) are before stock pay. Capex ~$80-100M/yr. Cash + securities $1.50B, no debt (26 Sep 2026). 850M shares, 824M diluted (Q3 2026). Buyback $33M since Apr 2026."
+
+market:
+  price: 4.77              # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 850
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1499
+  short_term_investments: 0
+  operating_cash_needed: 150      # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1386, net_income: -75, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 90, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1869, net_income: -82, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 567, capex: 111, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2079, net_income: -27, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 513, capex: 98, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1654, net_income: -3090, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 506, capex: 81, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1894, net_income: -392, dividends: 0, buybacks_net: 100, equity_end: , d_and_a: 517, capex: 79, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 0    # adjusted op. income ~$400M less ~$190M non-cash R&D incentive less ~$385M stock pay = about -$175M; set to 0 for reference. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

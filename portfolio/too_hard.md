@@ -1055,3 +1055,5 @@ by the screening code; move one here when a person has looked at it.
 | SYM | industrial_machinery | 2026-12-22 | thin profit, short record | Symbotic: warehouse robots, mostly for Walmart (Duet, Webull) | revisit after three profitable years |
 | VECO | industrial_machinery | 2026-12-22 | big merger | Veeco: chip and thin-film equipment (Duet, Webull) | revisit after the merger closes |
 | CART | retail | 2026-12-22 | hard to understand | Instacart: agreed Oct 2026 to be bought by DoorDash for ~$65 a share, close late 2027 or 1H 2028; price trades on the deal; standalone reference ~$47 (Webull, Q3 2026 release, Duet) | Deal dropped, then value standalone |
+| HSAI | autos | 2026-12-22 | unpredictable earnings | Hesai lidar: thin, recent profit (TTM op. income ~RMB158M), price per unit falling ~25%/yr, Chinese car-maker customers, US DoD 1260H list (appeal sent case back Aug 2026). Reference buy $6.15 vs $17.39 |
+| MBLY | autos | 2026-12-22 | no owner earnings | Mobileye: ~$385M stock pay and non-cash R&D incentive wipe out adjusted profit; revenue flat since 2022; $6.5B of goodwill write-downs; Intel control. Reference value ~net cash $1.59 vs $4.77 |

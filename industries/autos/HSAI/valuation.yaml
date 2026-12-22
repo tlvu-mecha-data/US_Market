@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS.
+
+ticker: "HSAI"
+name: "Hesai Group (ADS)"
+industry: "autos"
+type: operating
+status: too_hard
+too_hard_reason: "can't predict earnings: lidar is a young, fast-changing product whose price per unit falls each year (lidar revenue per unit ~RMB1,334 in Q3 2026 vs ~RMB1,790 a year earlier, our calculation from the 6-K); profit is thin and mostly interest and one-off income (TTM operating income ~RMB158M on ~RMB3.6B revenue); sells mainly to Chinese car makers in a price war; on the US Defense Department's 1260H 'Chinese military company' list since 2024 (appeals court reversed and sent the case back on Aug 18, 2026, but did not order removal) [Reference]."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025 (RMB), quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026, cash flow FY2023-25. Checked against the Q3 2026 results release (Nov 2026): revenue, operating income, SBC, shipments, cash, borrowings, diluted shares, 8-for-1 share split (Jul 2026). DoD case: D.C. Circuit No. 25-5256, Aug 18, 2026 (Leagle, Global Times summary) [Reference]. No 20-F read. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue RMB0.72B (2021) -> 1.20B -> 1.88B -> 2.08B -> 3.03B (2025); Q3 2026 RMB1.07B (+34%), gross margin 41.0%. Operating income -RMB572M (2023), -205M (2024), +169M (2025); TTM ~RMB158M. Net income 2025 RMB436M incl. RMB185M one-off and RMB113M interest. SBC ~RMB38M a quarter. Lidar shipments 729,673 in Q3 2026 (+65%). Cash + ST investments RMB6.99B, borrowings RMB915M + notes payable RMB277M (30 Sep 2026). Raised ~RMB4.3B in 2025 (Hong Kong listing). 1,305M diluted ordinary shares; ~163M ADS if 8 shares per ADS after the Jul 2026 split [Inference, TODO confirm ADS ratio]."
+
+market:
+  price: 17.39             # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 163.1
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 133            # short-term borrowings RMB668M + notes payable RMB277M
+  long_term_debt: 35              # RMB247M
+  lease_liabilities: 0
+  cash: 985                       # cash RMB3,135M + ST investments RMB3,858M
+  short_term_investments: 0
+  operating_cash_needed: 50       # [Inference]
+  minority_interest: 0
+  non_operating_assets: 8         # LT investments RMB60M
+
+history:
+  - {year: 2021, revenue: 102, net_income: -34, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 169, net_income: -42, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 264, net_income: -67, dividends: 0, buybacks_net: , equity_end: , d_and_a: 12, capex: 58, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 293, net_income: -14, dividends: 0, buybacks_net: , equity_end: , d_and_a: 19, capex: 38, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 426, net_income: 61, dividends: 0, buybacks_net: , equity_end: , d_and_a: 17, capex: 48, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 20   # reference only: TTM operating income ~RMB158M (~$22M, after SBC), low tax, capex above D&A; interest income excluded because cash is added. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.25
+  growth_6_10: 0.10
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
