@@ -9073,3 +9073,7 @@ ALGT (Allegiant Travel, now with Sun Country). Watch with no buy price for now: 
 - Decision: **Too hard** (unpredictable). Price $4.55 (Dec 21 close).
 - Why: never had an operating profit as a public company; 2026 net profit is a one-off tax credit; sales falling in 2026.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — CBL (CBL Properties) — Watch, buy price $11.88 (Duet)
+- Price $48.23 (Webull 2026-12-22). Mall REIT; value ~$19.80 vs price; debt makes the 20% price negative. Expected ~-2%/yr.
+- Main risk: store closings and refinancing the debt at higher rates.
+- Write-up: industries/real_estate/CBL/.

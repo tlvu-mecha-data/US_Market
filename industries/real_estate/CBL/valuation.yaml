@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "CBL"
+name: "CBL & Associates Properties, Inc."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # owner of ~90 enclosed malls, outlets and open-air centers in mid-size US towns;
+                           # left bankruptcy in Nov 2021; mall traffic shrinking over time
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, cash flow quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $563M (2022), 535M, 516M, 578M (2025, after buying four malls). Cash from operations $208M (2022), 184M, 202M, 250M (2025), TTM $305M including ~$90M from working capital; interest paid ~$124-136M a year. Normal capex $36-45M (2022-2024); 2025 capex $238M includes mall purchases. Consolidated debt $2.03B; its share of joint-venture debt is extra and not in this figure. Cash $61M. Pays ~$1.65 a share plus specials and buys back stock."
+
+market:
+  price: 48.23
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 31.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2025
+  lease_liabilities: 0
+  cash: 61
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 563, net_income: -96, dividends: 24, buybacks_net: 0, d_and_a: 256, capex: 45, sbc: , interest_expense: 124, other_adjustments: 0}
+  - {year: 2023, revenue: 535, net_income: 5, dividends: 118, buybacks_net: 1, d_and_a: 191, capex: 43, sbc: , interest_expense: 136, other_adjustments: 0}
+  - {year: 2024, revenue: 516, net_income: 58, dividends: 50, buybacks_net: 36, d_and_a: 141, capex: 36, sbc: , interest_expense: 131, other_adjustments: 0}
+  - {year: 2025, revenue: 578, net_income: 134, dividends: 77, buybacks_net: 18, d_and_a: 165, capex: 238, sbc: , interest_expense: 136, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 280 # UNLEVERED. Cash from operations + interest paid − working-capital swings − normal capex:
+                                  # ~$277M (2023), 297M (2024), ~282M (2025); use $280M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: -0.01              # [Inference] malls slowly losing tenants and traffic; offset partly by buying malls cheaply
+  growth_6_10: -0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 8                  # [Guess] mall REIT
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override: 11.88      # MOS price (intrinsic $19.80 × 0.6); the 20%-a-year price is negative because of debt
