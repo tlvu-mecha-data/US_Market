@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CLVT"
+name: "Clarivate Plc"
+industry: "it_services"
+type: operating
+status: too_hard
+too_hard_reason: "debt ($4.1B) is larger than the value of its shrinking cash flow on careful assumptions"
+risk: high               # research, patent and life-science data (Web of Science, Derwent, ProQuest); $4.1B debt; years of write-downs; selling units
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2023-FY2025 cash flows (data.sec.gov blocked from Duet); Webull price"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier the same day as loss-making). Net losses -$911M, -$637M, -$201M (2023-2025) come from goodwill and intangible write-downs and ~$0.7B a year of amortization. Cash from operations $744M, $647M, $629M (2023-2025, after ~$260M a year of interest), capex $248M, $321M, $263M. Quarterly revenue fell from $617M (Q4 2025) to $482M (Q3 2026) with a unit sold (discontinued operations [Inference]). Debt $4.14B, cash $246M. Diluted shares ~654M -> 640M."
+
+market:
+  price: 2.12             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 639.7   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2
+  long_term_debt: 4137
+  lease_liabilities: 0
+  cash: 246.3
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: , net_income: -911.2, dividends: 76, buybacks_net: 100, d_and_a: 708, capex: 248, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: -636.7, dividends: 38, buybacks_net: 200, d_and_a: 727, capex: 321, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: -201.1, dividends: 0, buybacks_net: 225, d_and_a: 757, capex: 263, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400  # UNLEVERED. Cash from operations ~$630M (2025) + after-tax interest ~$200M - capex ~$260M - stock pay ~$70M = ~$500M; cut to ~$400M because quarterly revenue is ~20% lower after the unit sale [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.02               # [Inference] academic and patent data flat to shrinking; AI may help or hurt
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

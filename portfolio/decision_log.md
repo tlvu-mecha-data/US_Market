@@ -11278,3 +11278,8 @@ Carrier: still Too hard after a revisit. The HVAC-only business made ~$2.4B a ye
 
 ## 2026-12-22 — BLDR — Too hard kept, reference buy price added (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
 Builders FirstSource: still Too hard after a revisit, but now close to a fair price on mid-cycle earnings. Price $46.57 (Dec 22) is ~10.7x EV on ~$900M mid-cycle unlevered owner earnings (6.5% margin on ~$15.5B sales); intrinsic $70.47, reference buy price $20.91 (40% margin of safety; the 20%-a-year price is lower because of the debt), ~10.6%/yr if mid-cycle margins return. Kept Too hard because 2026 margins (1.7-3.3%) are below the pre-boom 5.4% and debt is ~5x trailing EBITDA after $8.1B of buybacks in 2021-25. Webull only; 10-K TODO.
+
+## 2026-12-22 — CLVT (Clarivate) — Too hard, buy price $n/a (Duet)
+- Price $2.12 (Webull 2026-12-22). Second look: data business whose debt exceeds the value of its cash flow; stays Too hard. Expected n/a.
+- Main risk: falling revenue while $4.1B of debt comes due.
+- Write-up: industries/it_services/CLVT/.
