@@ -4004,3 +4004,9 @@ Format:
   debt (~6–7x EBITDAR); Q3 2026 net loss; Macau shared with MGM China minority holders. Owner earnings ~$0.8B, EV ~$11.8B = ~15x,
   intrinsic ~$32, 20%-a-year price ~$12.
 - Revisit on steady GAAP profit and a stable Las Vegas. Research: `industries/restaurants_leisure/MGM/`.
+## 2026-12-22 — OGE (OGE Energy) — Watch at $19.08 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $19.08 (intrinsic $25.44 less 25%). Price $49.73 (2026-12-19); ~4.9%/yr expected.
+- Why: regulated Oklahoma/Arkansas electric utility, ROE ~9.5-10%, EPS growth 5-7% target, growth funded with debt.
+- Method: P/B-ROE like WEC: book $25.25, ROE 10%, EPS $2.45, growth 6%/5%, exit 1.8x book, MOS 25%. Webull FY2018-26.
+- Review on: FY2026 results (Feb 2027).
