@@ -8267,3 +8267,7 @@ Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemal
 ## 2026-12-22 — UGP — Watch $2.15 vs $5.67 (ADS); ~14.5x mid-cycle owner earnings; ~5%/yr; 20c ~32c (passes)
 - Biggest risk: thin margins, Brazil and the real; Q3 2026 unusually strong
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+## 2026-12-22 — NEXN (Nexxen) — Watch, buy price $8.28 (Duet)
+- Price $10.17 (Webull 2026-12-22). Owner earnings ~$48M; EV ~$0.51B (~10.5x). Expected ~14%/yr.
+- Main risk: thin GAAP profit and dependence on one TV-platform partner in a crowded ad-tech market.
+- Write-up: industries/internet_platforms/NEXN/.

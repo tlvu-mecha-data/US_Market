@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share (Nasdaq ordinary shares since the ADS program ended [Reference]).
+
+ticker: "NEXN"
+name: "Nexxen International Ltd."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Israel-based video and connected-TV ad-tech (demand- and supply-side platforms, data);
+                           # depends on an exclusive deal with Hisense's VIDAA smart-TV system [Reference]
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements and cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue $335M (2022) -> $365M (2025), ~$391M TTM; GAAP operating profit ~$25M TTM (Q1 2026 loss). D&A ~$67M a year vs capex ~$30M, the rest being amortization of acquired intangibles and VIDAA rights. 2025 cash from operations $110M, capex $30M, other investing (VIDAA payments) $19M, buybacks $101M; shares cut from ~69M to ~56M."
+
+market:
+  price: 10.17             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 57.9   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 15.7    # leases
+  long_term_debt: 23.6     # leases
+  lease_liabilities: 0
+  cash: 152.9
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0  # $60M long-term investment counted at zero
+
+history:
+  - {year: 2022, revenue: 335.3, net_income: 22.7, dividends: 0, buybacks_net: 0, d_and_a: 42.7, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 332.0, net_income: -21.5, dividends: 0, buybacks_net: 0, d_and_a: 78.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 365.5, net_income: 35.4, dividends: 0, buybacks_net: 59.6, d_and_a: 58.7, capex: 23.5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 364.8, net_income: 25.0, dividends: 0, buybacks_net: 101.3, d_and_a: 63.1, capex: 29.7, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 48  # UNLEVERED. Cross-check two ways [Inference]: (a) TTM operating profit ~$25M + ~$35M
+                                 # amortization above capex = $60M × (1 − 20% tax) = $48M; (b) 2025 cash from operations
+                                 # $110M − capex $30M − VIDAA payments $19M − stock pay ~$20M ≈ $41M
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.05               # [Inference] CTV growing; revenue +7% TTM
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0              # all free cash used for buybacks
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
