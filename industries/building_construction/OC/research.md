@@ -58,3 +58,9 @@ Housing and remodeling slowdown, asphalt costs, more write-downs on the doors bu
 ## 5. Valuation
 
 See `valuation.yaml` and `valuation.md`. ~$14.7B EV on ~$1.05B normal unlevered owner earnings (~14x). Intrinsic $133.68; buy price **$50.82**; expected **~6.3%/yr** at $128.92. **Watch, high risk.**
+
+## Filing check (2026-12-22, Duet): Q3 2026 results release
+
+[Fact: Q3 2026 release] Net sales $2,489M (-7%); adjusted EBITDA $489M (Roofing $299M, Insulation $215M, Doors $25M); GAAP operating loss $(152)M after $476M of non-cash impairments tied to the Doors business (goodwill $366M, intangibles $77M, investments $33M). 2026 outlook: capex ~$800M, D&A ~$680M, interest $255-265M; Q4 adjusted EBITDA margin ~10-12%. Nine-month free cash flow $434M; buybacks $506M and dividends $189M in nine months. Glass Reinforcements sale brought $364M. Debt $4,891M, cash $179M, net leverage 2.5x. [Inference] 2026 adjusted operating profit looks like ~$1.0B, a trough year (weak storms, housing); normal ~$1.4B kept, with capex above D&A already deducted. Owner earnings held at $1,050M. TODO: leases from the 10-K.
+
+Result: buy price $50.82 → $50.82 (intrinsic $133.68 → $133.68; return at today's price 6.3% → 6.3%).

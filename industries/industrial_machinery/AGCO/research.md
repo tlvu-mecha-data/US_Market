@@ -58,3 +58,9 @@ Long farm downturn, Deere price competition, tariffs and currency, more charges.
 ## 5. Valuation
 
 See `valuation.yaml` and `valuation.md`. ~$8.8B EV on ~$700M mid-cycle unlevered owner earnings (~12.5x). Intrinsic $114.32; buy price **$39.11**; expected **~4.7%/yr** at $97.25. **Watch, high risk.**
+
+## Filing check (2026-12-22, Duet): Q3 2026 results release
+
+[Fact: 8-K Ex. 99.1] Q3 2026 net sales $2,262.5M (-8.6%); operating income $116.1M GAAP, $137.0M adjusted; EPS $0.75 GAAP, $1.05 adjusted. 2026 outlook: net sales $9.8-10.0B, adjusted operating margin ~7%, adjusted EPS ~$5.50. Restructuring $27.7M and impairments $2.1M in nine months. Buybacks $403.7M in nine months. Debt $2,676.8M, cash $415.1M (Sep 30, 2026). North American demand expected to stay below mid-cycle and Western Europe challenged for the rest of 2026. [Inference] 2026 adjusted operating profit ~$690M is a trough-year figure; mid-cycle ~$900M kept. Owner earnings held at $700M.
+
+Result: buy price $39.11 → $39.11 (intrinsic $114.32 → $114.32; return at today's price 4.7% → 4.7%).

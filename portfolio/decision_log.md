@@ -11571,3 +11571,9 @@ PRPL (Purple Innovation, Inc.). Too hard: losses last year and TTM, equity below
 - Price $38.71 (Webull 2026-12-22). Second look: online learning software for companies at ~50.6x owner earnings (was Too hard). Expected ~-12%/yr.
 - Main risk: growth slowing as AI changes corporate training.
 - Write-up: industries/software/DCBO/.
+
+## 2026-12-22 — OC — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Owens Corning: Q3 2026 release read; $476M Doors impairment confirmed, 2026 a trough year (~$1.0B adjusted operating profit vs ~$1.4B normal); held. Buy price $50.82 → $50.82.
+
+## 2026-12-22 — AGCO — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+AGCO: Q3 2026 release read; 2026 adjusted margin ~7% (~$690M operating profit) is a trough year vs ~$900M mid-cycle; $404M of buybacks in nine months; held. Buy price $39.11 → $39.11.
