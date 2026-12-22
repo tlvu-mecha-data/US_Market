@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OZK
+name: Bank OZK
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $5.96 (7.3x), common book ~$53.50/share after ~$350m preferred (0.81x; Webull shows $56.72 including it), dividend ~$1.80 (4.2%). ROE on start-of-year book 6.9-14% 2016-25 (~12% average);
+  ROA ~1.8-2.2%, near the top of US banks. EPS $2.58 (2016) to $6.18 (2025). Normal ROE 11.5% with a larger allowance for construction-loan losses.
+market:
+  price: 43.3
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 110
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.58
+  dividends: 0.63
+  buybacks_net: null
+  equity_end: 23.02
+- year: 2017
+  revenue: null
+  net_income: 3.35
+  dividends: 0.71
+  buybacks_net: null
+  equity_end: 26.98
+- year: 2018
+  revenue: null
+  net_income: 3.24
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 29.32
+- year: 2019
+  revenue: null
+  net_income: 3.3
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 32.19
+- year: 2020
+  revenue: null
+  net_income: 2.26
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 33.03
+- year: 2021
+  revenue: null
+  net_income: 4.47
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 38.55
+- year: 2022
+  revenue: null
+  net_income: 4.54
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 40.02
+- year: 2023
+  revenue: null
+  net_income: 5.87
+  dividends: 1.42
+  buybacks_net: null
+  equity_end: 45.42
+- year: 2024
+  revenue: null
+  net_income: 6.14
+  dividends: 1.58
+  buybacks_net: null
+  equity_end: 50.29
+- year: 2025
+  revenue: null
+  net_income: 6.18
+  dividends: 1.74
+  buybacks_net: null
+  equity_end: 55.53
+financial:
+  bvps: 53.5
+  sustainable_roe: 0.115
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
