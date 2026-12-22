@@ -11453,3 +11453,5 @@ MPAA (Motorcar Parts of America, Inc.). Too hard: TTM loss; remanufactured car p
 
 ## 2026-12-22 — WAFD (WaFd) — Watch, buy $22.30 (Duet)
 - Price $23.57 (Webull close 2026-12-19), ~6% above the buy price. Common book $36.49/share after removing $300m preferred (Webull's $40.54 included it); ROE ~9.3% FY2017-26; trades at 0.65x common book after a 39% fall with no news found. ~18.6% a year at today's price. Write-up: industries/banks/WAFD/.
+## 2026-12-22 — PRTS — Too hard (Duet, mid/small consumer)
+PRTS (CarParts.com, Inc.). Too hard: losses last year and TTM. Not valued. Source: Webull. Details: industries/retail/PRTS/.
