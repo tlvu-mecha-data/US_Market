@@ -1,5 +1,3 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
 ticker: WTFC
 name: Wintrust Financial Corporation
 industry: banks
@@ -10,11 +8,13 @@ risk: medium
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $13.04 (10x), book $108.04/share (1.21x). ROE on start-of-year book 8.2-12.2% 2016-25, rising (11.8-12.2% 2023-25). EPS $3.66 (2016) to $11.40 (2025), 12% a year. Normal ROE 12%.
+notes: 'TTM EPS $13.04 (10x), book $108.04/share (1.21x). ROE on start-of-year book 8.2-12.2% 2016-25, rising (11.8-12.2% 2023-25). EPS $3.66 (2016) to $11.40 (2025), 12% a year. Normal ROE 12%. Filing
+  check 2026-12-22 (Duet): Q3 2026 earnings release (company PDF): book value per common share $101.74, tangible $88.18 (Webull $108.04 included $425M preferred). Q3 diluted EPS $3.37 (record), ROE 12.8%,
+  ROTCE 14.9%, net charge-offs 0.15%, NPA 0.25% of assets, CET1 10.5%.'
 market:
-  price: 130.65
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 129.612
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
   diluted_shares_m: 67.5
 history:
 - year: 2016
@@ -78,7 +78,7 @@ history:
   buybacks_net: null
   equity_end: 108.38
 financial:
-  bvps: 108.04
+  bvps: 101.74
   sustainable_roe: 0.12
   retention: 0.8
   terminal_growth: 0.03

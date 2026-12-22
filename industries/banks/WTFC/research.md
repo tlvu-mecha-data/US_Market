@@ -32,3 +32,11 @@ P/B tied to ROE: sustainable ROE 12%, keeps 80%, exit P/B 1.3x. Expected return 
 
 ## 6. Decision
 **Watch, buy price $97.24** (price $130.65 is 34% above).
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Fact: Q3 2026 earnings release, company PDF] Record net income $239.1M, $3.37 per diluted share; ROE 12.8%, ROTCE 14.9%;
+  book value per common share $101.74, tangible $88.18; net charge-offs 0.15%; non-performing assets 0.25% of assets;
+  CET1 10.5%; $425M of preferred stock; 67.5M common shares.
+- Correction: Webull's book ($108.04) included preferred stock; model now uses $101.74. **Buy price changed from $97.24 to
+  $91.57**; price $129.61 (Dec 22), 42% above; ~12% a year.
+- What could go wrong: premium-finance and commercial loan credit in a downturn, deposit costs, Chicago-area concentration.

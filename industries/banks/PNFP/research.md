@@ -32,3 +32,12 @@ P/B tied to ROE: sustainable ROE 10.5% on the combined book, keeps 60%, exit P/B
 
 ## 6. Decision
 **Watch, buy price $71.54** (price $85.13 is 19% above).
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Q3 2026 earnings release via finviz] Net income to common $364M ($2.40 diluted; $2.69 adjusted for $56M of
+  merger costs). Adjusted ROE 11.5%, ROTCE 18.3% adjusted. Net charge-offs 0.23%, non-performing assets 0.50%, CET1 10.0%.
+  Total equity $14,610M includes $781M of preferred stock; 151M common shares.
+- Correction: Webull's book ($96.76) included preferred stock; common book is about $91.58. Sustainable ROE kept at 10.5%.
+  **Buy price changed from $71.54 to $67.71**; price $84.645 (Dec 22), 25% above; ~14% a year.
+- What could go wrong: the Synovus merger costs and staff losses run longer, the margin keeps drifting lower, and Southeast
+  commercial real estate.
