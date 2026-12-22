@@ -11267,3 +11267,5 @@ FOXF (Fox Factory Holding Corp.). Too hard: $571M of write-downs and a $545M los
 
 - Buy $12.76 held. Q3 2026 NAV $19.31 and core EPS $0.46 match our inputs; dividend now above core earnings, non-accruals up, MFIC purchase pending. Still Watch.
 
+## 2026-12-22 — REAL — Too hard (Duet, mid/small consumer)
+REAL (The RealReal, Inc.). Too hard: net losses every year 2023-2025 and equity below zero. Not valued. Source: Webull. Details: industries/retail/REAL/.
