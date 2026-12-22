@@ -6,8 +6,8 @@
 | Exchange | Nasdaq (ADS) [Reference] |
 | Updated | 2026-12-22 |
 | Status | **Watch (price under buy price only if its investments hold value)** |
-| Intrinsic value (USD/share) | $9.19 |
-| Buy price (USD/share) | **$5.51** (price $5.27 on 2026-12-22) |
+| Intrinsic value (USD/share) | $6.20 |
+| Buy price (USD/share) | **$2.72** (price $5.27 on 2026-12-22; revised from $5.51 the same day) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~8-11% on ~$4.1B equity [Inference from Webull] |
 | $ earned per $1 retained | Weak: net income $86M (2022) to $449M (2025) but revenue shrinking and 2026 profit much lower |
@@ -21,6 +21,13 @@
 - **Why good:** cash $2.31B and long-term investments $1.63B against $1.87B debt; ~16-17% operating margin; has paid large dividends [Fact; release].
 - **What could go wrong:** revenue falling (Q3 2026 −7% y/y, −13% in constant currency; Alibaba ads −33%); cash used in operations in Q3 2026; offshore (VIE) structure; value depends on investment stakes that can't be checked [Fact; release; Inference].
 - **Valuation:** owner earnings ~$225M at the Q3 2026 run rate. Counting the investment stakes at half their book value, EV is only ~$0.6B (~2.5x). At −6% a year and a 5x exit, fair value is ~$9.19 and the buy price is **$5.51**, about 4% above the $5.27 price (~26% a year). If the stakes are worth nothing, the buy price falls to $2.72 and the expected return to ~0%. **Watch**: the margin of safety rests on assets I can't value.
+
+## Revision 2026-12-22 (checked against the FY2025 20-F and the Q3 2026 release)
+
+- Long-term investments were $1.66B at end-2025 ($1.20B in non-VIE subsidiaries, $0.46B inside the VIEs) [Fact; 20-F]. The parts of the filing I could read give no breakdown, named holdings or fair values, so I now count them at **zero** instead of half their book value.
+- Of $2.30B cash at end-2025, about $1.46B sat in the VIE entities in China, and $728M of China net assets are restricted from being sent abroad [Fact; 20-F].
+- Debt: $797M of long-term loans are all due within a year (Q3 2026 balance sheet); 1.375% convertible notes ($326M) due 2030; $746M unsecured senior notes, maturity not in what I read [Fact; release, 20-F].
+- Change: buy price moves from $5.51 to **$2.72**; expected return at $5.27 falls to about 0%. If the stakes prove to be worth something, the buy price rises (about $5.51 at half of book).
 
 ## 1. Numbers ($M)
 

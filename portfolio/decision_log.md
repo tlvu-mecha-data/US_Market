@@ -8132,3 +8132,5 @@ Watch, buy price $1.69 vs $4.91 (Dec 21 close, per ADR). P/B-ROE: BVPS $2.578, r
 - Decision: **Watch**, buy price $7.30 (20%/yr price; intrinsic $26.49, 40% MOS $15.89). Price $13.80 (Dec 21 close), ~11%/yr expected.
 - Why: catalogue seller networks in Mexico (Betterware, Jafra, now Tupperware Latam, closed June 2026); pays nearly all profit as dividends; net debt 1.65x EBITDA; Jafra shrinking.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — WB (Weibo) — revised: Watch, buy price $2.72 (was $5.51) (Duet)
+- Checked the FY2025 20-F and Q3 2026 release: $1.66B long-term investments have no breakdown or fair values in what I could read, so counted at zero; ~$1.46B of cash sits in China VIEs; $797M of loans due within a year. Price $5.27, ~0%/yr expected.

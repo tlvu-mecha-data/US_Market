@@ -31,9 +31,9 @@ Normalized owner earnings: **225.0** (manual override).
 | + Debt and leases | 1,869 |
 | − Excess cash | 2,009 |
 | + Minority interest | 76 |
-| − Non-operating assets | 814 |
-| **EV** | **556** |
-| **EV/OE** | **2.5x** (OE yield 40.4%) |
+| − Non-operating assets | 0 |
+| **EV** | **1,370** |
+| **EV/OE** | **6.1x** (OE yield 16.4%) |
 
 ## Assumptions
 
@@ -46,19 +46,19 @@ Normalized owner earnings: **225.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $9.19 |
-| After 40% margin of safety | $5.51 |
-| Highest price for 20% a year | $5.71 |
-| **Buy price** | **$5.51** |
-| Price now | $5.27: price is 4.4% below the buy price |
-| Expected return at today's price | 26.5% |
+| Intrinsic value per share | $6.20 |
+| After 40% margin of safety | $3.72 |
+| Highest price for 20% a year | $2.72 |
+| **Buy price** | **$2.72** |
+| Price now | $5.27: price is 93.9% above the buy price |
+| Expected return at today's price | 0.3% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 1x | 2x | 5x | 8x | 11x |
 |---|---|---|---|---|---|
-| -10% | $4.56 | $4.75 | $5.34 | $5.93 | $6.52 |
-| -8% | $4.64 | $4.86 | $5.52 | $6.18 | $6.83 |
-| -6% | $4.73 | $4.98 | $5.71 | $6.44 | $7.17 |
-| -4% | $4.83 | $5.10 | $5.91 | $6.73 | $7.54 |
-| -2% | $4.93 | $5.23 | $6.13 | $7.04 | $7.94 |
+| -10% | $1.57 | $1.76 | $2.35 | $2.94 | $3.53 |
+| -8% | $1.65 | $1.87 | $2.53 | $3.18 | $3.84 |
+| -6% | $1.74 | $1.99 | $2.72 | $3.45 | $4.18 |
+| -4% | $1.84 | $2.11 | $2.92 | $3.74 | $4.55 |
+| -2% | $1.94 | $2.24 | $3.14 | $4.04 | $4.95 |

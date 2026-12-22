@@ -1115,7 +1115,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M159 | ~~STNE~~ | it_services | see industry | Duet | done | Watch, buy $6.40 vs $7.29 (~16%/yr); revised from $7.24 after checking the 3Q26 6-K | 2026-12-22 |
 | M160 | ~~HIMX~~ | semiconductors | see industry | Duet | done | Watch, buy $4.70 vs $7.62 (~3.9%/yr) | 2026-12-22 |
 | M161 | ~~IMOS~~ | semiconductors | see industry | Duet | done | Watch, buy $6.79 vs $37.50 (~-10%/yr) | 2026-12-22 |
-| M162 | ~~WB~~ | internet_platforms | see industry | Duet | done | Watch (price under buy price only if its investments hold value), buy $5.51 vs $5.27 (~26%/yr (0% if investments are worth nothing)) | 2026-12-22 |
+| M162 | ~~WB~~ | internet_platforms | see industry | Duet | done | Watch, buy $2.72 vs $5.27 (~0%/yr); revised from $5.51 after checking the 20-F: investment stakes counted at zero | 2026-12-22 |
 | M163 | OPRA | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Opera Ltd, $1.26B | 2026-12-22 |
 | M164 | DCBO | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Docebo Inc., $0.95B | 2026-12-22 |
 | M165 | TUYA | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Tuya Inc., $0.93B | 2026-12-22 |
