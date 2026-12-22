@@ -6945,3 +6945,10 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 ## 2026-12-22 — MDU — Watch $5.70 vs $18.14; 1.3x book at ~7% ROE; ~5%/yr
 - Biggest risk: low earned return vs price; debt and spending ahead
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — KB (KB Financial Group Inc. (ADR)) — Watch at $69.87 (Duet)
+
+- Decision: Watch. Buy price $69.87. Price $104.61; ~9.5/yr expected.
+- Why: ROE ~9%, 0.86x book; ~9.5% a year.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
