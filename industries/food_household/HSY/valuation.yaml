@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HSY"
+name: "The Hershey Company"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~45% of US chocolate; cocoa price swings and weight-loss drugs hit volume; MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Hershey Q3 2026 8-K exhibit 99.1 (Oct 29, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Adjusted EPS: 2023 ~$9.84, 2024 ~$9.86, 2025 ~$5.9 (cocoa peak) [Inference from Webull and press]; 2026 guide $8.58-8.74 incl. ~$0.25 one-time tariff refunds [Reference]. Q3 2026: net sales +3.0%, price +11 points, volume/mix -10 points; adjusted gross margin 42.7% (+10.9 points) [Reference]. Debt $5.1B, cash $0.7B, interest ~$200M a year. Bought LesserEvil (2025) and Sour Strips. Controlled by the Hershey Trust through Class B shares. Shares: ~203m total (Class A ~146m + Class B ~57m)."
+
+market:
+  price: 167.93
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 203
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 634
+  long_term_debt: 4423
+  lease_liabilities: 70
+  cash: 677
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 169
+
+# equity_end ~ BVPS x ~203-210m total shares (Webull).
+history:
+  - {year: 2018, revenue: 7791, net_income: 1178, dividends: 563, buybacks_net: 184, equity_end: 1400, d_and_a: 295, capex: 329, sbc: , interest_expense: 132, other_adjustments: 0}
+  - {year: 2019, revenue: 7986, net_income: 1150, dividends: 610, buybacks_net: 286, equity_end: 1740, d_and_a: 292, capex: 318, sbc: , interest_expense: 140, other_adjustments: 0}
+  - {year: 2020, revenue: 8150, net_income: 1279, dividends: 641, buybacks_net: 186, equity_end: 2230, d_and_a: 295, capex: 442, sbc: , interest_expense: 151, other_adjustments: 0}
+  - {year: 2021, revenue: 8971, net_income: 1478, dividends: 686, buybacks_net: 425, equity_end: 2760, d_and_a: 315, capex: 496, sbc: , interest_expense: 128, other_adjustments: 0}
+  - {year: 2022, revenue: 10419, net_income: 1645, dividends: 775, buybacks_net: 355, equity_end: 3300, d_and_a: 379, capex: 519, sbc: , interest_expense: 132, other_adjustments: 0}
+  - {year: 2023, revenue: 11165, net_income: 1862, dividends: 889, buybacks_net: 239, equity_end: 4100, d_and_a: 420, capex: 771, sbc: , interest_expense: 161, other_adjustments: 0}
+  - {year: 2024, revenue: 11202, net_income: 2221, dividends: 1085, buybacks_net: 480, equity_end: 4710, d_and_a: 455, capex: 606, sbc: , interest_expense: 180, other_adjustments: 0}
+  - {year: 2025, revenue: 11693, net_income: 883, dividends: 1085, buybacks_net: -21, equity_end: 4640, d_and_a: 504, capex: 528, sbc: , interest_expense: 196, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2050   # UNLEVERED [Inference]. Normal adjusted EPS ~$9.50 (2023-24 level; cocoa has eased from its 2025 peak)
+                                    # x 203m = ~$1.93B; + after-tax interest ~$0.16B; less a little for recurring deal and restructuring costs.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.04                  # [Inference] price-led; volumes soft (GLP-1 drugs, high chocolate prices)
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.65                # dividend ~$5.50/share
+  holding_years: 5
+  exit_ev_oe: 16                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

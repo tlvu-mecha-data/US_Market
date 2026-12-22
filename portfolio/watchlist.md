@@ -305,6 +305,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LMT](../industries/aerospace_defense/LMT/research.md) | aerospace_defense | tailwind | $609.81 | 2026-12-21 | $436.45 | **$285.32** | 113.7% above | 4.5% | 77.9% | — | EV/OE 22.0x | 2026-12-22 |
 |  | [LAD](../industries/retail/LAD/research.md) | retail | neutral | $292.71 | 2026-12-21 | $399.29 | **$136.58** | 114.3% above | 10.7% | 22.2% | 7.0% | EV/OE 11.9x | 2026-12-22 |
 |  | [FERG](../industries/business_services/FERG/research.md) | business_services | neutral | $239.01 | 2026-12-17 | $174.84 | **$111.45** | 114.5% above | 4.4% | 36.8% | — | EV/OE 24.3x | 2026-12-21 |
+|  | [HSY](../industries/food_household/HSY/research.md) | food_household | headwind | $167.93 | 2026-12-21 | $137.38 | **$78.24** | 114.6% above | 4.5% | 51.0% | -14.5% | EV/OE 18.9x | 2026-12-22 |
 |  | [PM](../industries/food_household/PM/research.md) | food_household | headwind | $178.92 | 2026-12-17 | $128.67 | **$83.36** | 114.6% above | 4.6% | — | — | EV/OE 23.6x | 2026-12-18 |
 |  | [QTWO](../industries/software/QTWO/research.md) | software | neutral | $59.11 | 2026-12-22 | $41.24 | **$27.48** | 115.1% above | 1.3% | — | — | EV/OE 35.1x | 2026-12-22 |
 |  | [ICFI](../industries/business_services/ICFI/research.md) | business_services | neutral | $78.35 | 2026-12-21 | $92.94 | **$36.41** | 115.2% above | 6.0% | 9.7% | 21.5% | EV/OE 12.3x | 2026-12-22 |

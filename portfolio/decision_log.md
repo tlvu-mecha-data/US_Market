@@ -4844,3 +4844,9 @@ Watch, buy price $31.10 vs $78.22 (Dec 21 close). BVPS $40.15, ROE ~10.5%, 2026 
 - Method: EV/owner earnings ~$670M unlevered; EV $7.3B = 10.9x; growth 2%, exit 9x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — HSY (Hershey) — Watch at $78.24 (Duet)
+- Decision: Watch. Buy price $78.24 vs $167.93 (Dec 21 close); ~4.5% a year; intrinsic ~$137.
+- Why: dominant brand, ROE ~51%, but price assumes full recovery from the cocoa spike; volumes down ~10 points; 20c fails on 2025 trough (passes ~43c ending 2024).
+- Method: unlevered owner earnings ~$2.05B (normal EPS ~$9.50), EV/OE 18.9x, growth 4%, exit 16x, MOS 30%.
+- Review on: 2026 results and 2027 guide (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
