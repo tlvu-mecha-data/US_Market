@@ -6506,3 +6506,10 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Debt $12.3B vs 2026 adj. EBITDA guide $2.49B (cut three times); $873M Brazil impairment; GAAP losses 3 of last 4 years; profit set by tax/licensing decisions.
 - Reference $34.44 vs price $71.74. Duet consumer discretionary lane (row 91n).
 Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950M (2026 manufacturing cash flow before pension $0.8-0.9B). EV $16.4B, 17.3x. 2026 adjusted EPS raised to $6.55-6.65. Exit 15x, MOS 30%. Intrinsic $79.02. Expected ~7.2%/yr. Fails 20-cent test (~7c; buyback-driven).
+
+## 2026-12-22 — MFC (Manulife Financial Corporation) — Watch at $21.05 (Duet)
+
+- Decision: Watch. Buy price $21.05. Price $40.17; ~6.5/yr expected.
+- Why: ROE ~11%, profit per share flat; 1.7x book.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
