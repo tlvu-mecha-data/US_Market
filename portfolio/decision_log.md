@@ -2857,3 +2857,10 @@ Format:
   20c test fails (7.6c company level 2020–25; EPS $1.63 in 2021 → $0.91 TTM). Net cash ~$36B.
 - Numbers: Webull, Q3 2026 details from Electrek's report of the Q3 letter [Reference]. TODO: check against the 10-Q.
 - Review on: several years of reported profit from robotaxi or energy, or a price near the reference.
+## 2026-12-22 — WELL (Welltower) — Watch at $100.03 (Duet)
+
+- Decision: Watch. Buy price $100.03 (intrinsic $166.72 less 40%; 20%-a-year price $126.26). Price $255.56 (2026-12-22); ~5.6%/yr expected.
+- Why: senior housing boom (SHOP same-store NOI +21%, FFO/share +25% in Q3 2026), low debt (3.0x), but EV/OE ~42x and growth
+  funded by issuing shares (+63% in 5 years); GAAP ROE ~2-3%; occupancy and labour-cost cycle.
+- Method: EV/owner earnings ~$5.1B (2026 FFO guide less recurring capex, before interest); growth 15%/8%, exit 25x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).

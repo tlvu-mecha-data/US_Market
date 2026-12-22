@@ -566,8 +566,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| 82-1 | WELL | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Welltower, senior housing REIT, $187B | 2026-12-22 |
-| 82-2 | BNY | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: BNY (Bank of New York Mellon), custody bank, $94B | 2026-12-22 |
+| 82-1 | ~~WELL~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $100.03 (intrinsic $167; price $255.56, EV/OE ~42x, ~5.6%/yr). Senior housing boom, FFO/share +25%, but growth funded by new shares (+63% in 5y) | 2026-12-22 |
+| 82-2 | BNY | asset_managers_brokers | neutral | Duet | in progress | S&P 500, no deep dive yet: BNY (Bank of New York Mellon), custody bank, $94B | 2026-12-22 |
 | 82-3 | KKR | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: KKR, private markets + Global Atlantic, $84B | 2026-12-22 |
 | 82-4 | AON | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Aon, insurance broker, $68B | 2026-12-22 |
 | 82-5 | HOOD | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Robinhood, retail broker, $68B | 2026-12-22 |

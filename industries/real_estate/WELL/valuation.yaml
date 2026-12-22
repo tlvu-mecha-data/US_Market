@@ -1,0 +1,145 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] 2026 normalized FFO guide $6.50/share x 755M diluted shares = $4.9B, less recurring capex ~$0.6B (TTM capex $1.7B incl. development), plus interest ~$0.77B (Q3 x4) = ~$5.1B before interest.
+ticker: WELL
+name: Welltower Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull quarterly statements Q4 2025-Q3 2026 and Q3 2026 balance sheet; Q3 2026 press release (8-K); Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Senior housing landlord that now mostly owns and shares the operating profit (SHOP); growing by buying with new shares.
+market:
+  price: 255.56
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 755
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 19195
+  lease_liabilities: 477
+  cash: 2275
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 1282
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 3859.8
+  net_income: 818.3
+  dividends: 1144.7
+  buybacks_net: -1755.7
+  equity_end: 14590.6
+  d_and_a: 826.2
+  capex: 187.8
+  sbc: 30.8
+- year: 2016
+  revenue: 4281.2
+  net_income: 1012.4
+  dividends: 1233.5
+  buybacks_net: -534.2
+  equity_end: 14806.4
+  d_and_a: 901.2
+  capex: 219.1
+  sbc: 28.9
+- year: 2017
+  revenue: 4316.6
+  net_income: 463.6
+  dividends: 1277.3
+  buybacks_net: -622.0
+  equity_end: 14423.1
+  d_and_a: 921.7
+  capex: 250.3
+  sbc: 19.1
+- year: 2018
+  revenue: 4700.5
+  net_income: 758.2
+  dividends: 1300.1
+  buybacks_net: -789.6
+  equity_end: 14632.3
+  d_and_a: 950.5
+  capex: 266.2
+  sbc: 27.6
+- year: 2019
+  revenue: 5121.3
+  net_income: 1232.4
+  dividends: 1405.0
+  buybacks_net: -1056.1
+  equity_end: 15540.4
+  d_and_a: 1027.1
+  capex: 328.8
+  sbc: 25.0
+- year: 2020
+  revenue: 4606.0
+  net_income: 978.8
+  dividends: 1120.2
+  buybacks_net: -587.7
+  equity_end: 15972.7
+  d_and_a: 1038.4
+  capex: 245.0
+  sbc: 28.3
+- year: 2021
+  revenue: 4742.1
+  net_income: 336.1
+  dividends: 1037.2
+  buybacks_net: -2348.2
+  equity_end: 17636.0
+  d_and_a: 1037.6
+  capex: 282.6
+  sbc: 17.8
+- year: 2022
+  revenue: 5860.6
+  net_income: 141.2
+  dividends: 1133.2
+  buybacks_net: -0.2
+  equity_end: 20294.8
+  d_and_a: 1310.4
+  capex: 476.0
+  sbc: 26.1
+- year: 2023
+  revenue: 6638.0
+  net_income: 340.1
+  dividends: 1259.7
+  buybacks_net: -0.3
+  equity_end: 25404.4
+  d_and_a: 1401.1
+  capex: 517.7
+  sbc: 37.2
+- year: 2024
+  revenue: 7991.1
+  net_income: 951.7
+  dividends: 1546.3
+  buybacks_net: -1.3
+  equity_end: 31956.2
+  d_and_a: 1632.1
+  capex: 857.5
+  sbc: 75.8
+- year: 2025
+  revenue: 10838.0
+  net_income: 936.8
+  dividends: 1877.3
+  buybacks_net: -2.7
+  equity_end: 42129.5
+  d_and_a: 2084.9
+  capex: 1050.3
+  sbc: 1556.7
+assumptions:
+  normalized_owner_earnings: 5100
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.15
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
