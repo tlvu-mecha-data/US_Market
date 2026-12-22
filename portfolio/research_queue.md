@@ -396,7 +396,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-57 | ~~MDT~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy $42.13 vs $92.70, ~4.6%/yr | 2026-12-22 |
 | 90-58 | ~~NTRA~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Too hard (no profit yet); what-if ~$132 vs $325.06 | 2026-12-22 |
 | 90-59 | ~~RVMD~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (just launched); what-if ~$207 vs $174.10 | 2026-12-22 |
-| 90-60 | INSM | pharma_biotech | neutral | Duet | in progress | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$37B market value, Dec 22); biggest first | 2026-12-22 |
+| 90-60 | ~~INSM~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (fast launch, no profit); what-if ~$194 vs $170.12 | 2026-12-22 |
 | 90-61 | ROIV | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$31B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-62 | GH | healthcare_services | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$24B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-63 | ALNY | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$23B market value, Dec 22); biggest first | 2026-12-22 |

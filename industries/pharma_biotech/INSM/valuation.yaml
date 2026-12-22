@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "INSM"
+name: "Insmed"
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow"
+risk: high                 # fast drug launch but still losing money; value rests on how big Brinsupri gets; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull quarterly statements Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Lung disease drugs: Arikayce (rare lung infection) and Brinsupri (brensocatib, for bronchiectasis, approved Aug 2025 [Inference: from memory, not checked]). Quarterly revenue $264M (Q4 2025) -> $306M -> $425M -> $524M (Q3 2026); quarterly loss $328M -> $100M. Cash and investments $1.15B, debt $0.72B (convertible notes). Market value ~$37B at $170.12 (Dec 21), ~18x annualized sales. What-if: $1.5B owner earnings growing 15% a year."
+
+market:
+  price: 170.12
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 220
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 14
+  long_term_debt: 709
+  lease_liabilities: 0
+  cash: 397
+  short_term_investments: 750
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: 264, net_income: -328, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500   # WHAT-IF ONLY [Inference]: profit once Brinsupri matures; Q3 2026 still a $100M loss.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

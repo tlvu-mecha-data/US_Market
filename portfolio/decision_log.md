@@ -6935,3 +6935,8 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 ## 2026-12-22 — CLFD — Too hard (Duet)
 - Price $27.30 (Webull 2026-12-22). GAAP EPS $0.13 TTM, P/E ~209.
 - Revisit: GAAP operating margin back above ~10%.
+
+## 2026-12-22 — INSM (Insmed) — Too hard (Duet)
+- Decision: Too hard (fast launch, no profit). What-if intrinsic ~$194 vs $170.12 (Dec 21 close).
+- Why: still losing money; drug size unknown.
+- Review on: 2026 results (Feb 2027).
