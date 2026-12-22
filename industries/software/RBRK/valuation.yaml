@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "RBRK"
+name: "Rubrik, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "Large GAAP losses every year (FY2026 net loss $349M on ~$1.3B revenue, TTM EPS -$1.17) and negative equity; positive cash flow only from prepaid subscriptions and added-back stock pay. Reference price only."
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (year ends Jan 31), Q3 FY2027 balance sheet, snapshot TTM EPS -$1.17; Webull close 2026-12-21"
+notes: "EPS FY2023-26 -$1.58, -2.01, -7.48 (IPO-year stock pay), -1.78; TTM -$1.17. Revenue ~1.3B in FY2026 (approximate). FY2026: operating cash 283, capex 45, borrowed ~1.04B (convertible notes). Q3 FY2027: cash and investments 1,776, debt 1,134, equity -507, 209m shares. 52-week range $42-140."
+
+market:
+  price: 139.4
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 209.2
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 1134
+  lease_liabilities: 0
+  cash: 435
+  short_term_investments: 1341
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 628, net_income: -354, dividends: 0, buybacks_net: -3, equity_end: -705, d_and_a: 24, capex: 20, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 887, net_income: -1155, dividends: 0, buybacks_net: -835, equity_end: -450, d_and_a: 29, capex: 27, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 1316, net_income: -349, dividends: 0, buybacks_net: -33, equity_end: -504, d_and_a: 37, capex: 45, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

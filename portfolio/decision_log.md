@@ -5841,3 +5841,6 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 - Method: reference EV/owner earnings ~$230M unlevered; EV $3.71B = 16.1x; growth 2%, exit 10x, MOS 40%.
 - Review on: debt below $1.5B or attendance growth.
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — RBRK — Too hard, reference buy price $49.24
+- Biggest risk: Losses; stock pay; valuation
+- Write-up: see the company folder (Duet tech lane).
