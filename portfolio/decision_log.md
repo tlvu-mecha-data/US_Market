@@ -5181,3 +5181,8 @@ Watch, buy price $43.08 vs $85.04 (Dec 21 close). Owner earnings ~$1.53B unlever
 - Method: unlevered owner earnings ~$1.03B (alone), EV/OE 17.2x, growth 4%, exit 15x, MOS 40%.
 - Review on: deal close (mid-2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — PB (Prosperity Bancshares) — Watch, buy price $39.30 (Duet)
+- Price $61.61 (Webull close 2026-12-19), TTM EPS $5.51 (11.2x), book $81.52/share (0.76x), 4.1% yield. Expected ~10.9%/yr.
+- Excellent credit and costs, but ROE on total book 6-9% (goodwill) and EPS flat since 2020; 20c test fails (0c).
+- Main risk: Texas cycles, growth only through stock-paid deals. Write-up: industries/banks/PB/.

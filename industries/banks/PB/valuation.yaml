@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PB
+name: Prosperity Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $5.51 (11.2x), book $81.52/share (0.76x), dividend ~$2.48 (4.1%). ROE on start-of-year book only 6.1-8.7% 2016-25 because book carries ~$3.5bn of goodwill from many acquisitions [Inference:
+  ROE on tangible book ~12-14%]. ROA 1.1-1.6%, very low losses. Normal ROE 7.5% on total book.'
+market:
+  price: 61.61
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 95
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.94
+  dividends: 1.15
+  buybacks_net: null
+  equity_end: 52.41
+- year: 2017
+  revenue: null
+  net_income: 3.92
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 55.03
+- year: 2018
+  revenue: null
+  net_income: 4.61
+  dividends: 1.48
+  buybacks_net: null
+  equity_end: 58.02
+- year: 2019
+  revenue: null
+  net_income: 4.52
+  dividends: 1.67
+  buybacks_net: null
+  equity_end: 63.02
+- year: 2020
+  revenue: null
+  net_income: 5.68
+  dividends: 1.87
+  buybacks_net: null
+  equity_end: 66.23
+- year: 2021
+  revenue: null
+  net_income: 5.6
+  dividends: 2.02
+  buybacks_net: null
+  equity_end: 69.73
+- year: 2022
+  revenue: null
+  net_income: 5.73
+  dividends: 2.12
+  buybacks_net: null
+  equity_end: 73.37
+- year: 2023
+  revenue: null
+  net_income: 4.51
+  dividends: 2.23
+  buybacks_net: null
+  equity_end: 75.54
+- year: 2024
+  revenue: null
+  net_income: 5.05
+  dividends: 2.3
+  buybacks_net: null
+  equity_end: 78.07
+- year: 2025
+  revenue: null
+  net_income: 5.72
+  dividends: 2.38
+  buybacks_net: null
+  equity_end: 81.84
+financial:
+  bvps: 81.52
+  sustainable_roe: 0.075
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

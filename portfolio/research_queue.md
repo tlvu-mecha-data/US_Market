@@ -919,8 +919,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-38 | ~~THG~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $107.23 (~5.6%/yr at $225.09) | 2026-12-22 |
 | FM-39 | ~~REXR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $17.93 (~7.8%/yr at $36.06) | 2026-12-22 |
 | FM-40 | ~~FR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.98 (~5.4%/yr at $55.69) | 2026-12-22 |
-| FM-41 | PB | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Prosperity Bancshares, Texas bank, 7.4B | 2026-12-22 |
-| FM-42 | AXS | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AXIS Capital, specialty insurer, 7.1B | 2026-12-22 |
+| FM-41 | ~~PB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $39.30 (~10.9%/yr at $61.61) | 2026-12-22 |
+| FM-42 | AXS | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): AXIS Capital, specialty insurer, 7.1B | 2026-12-22 |
 | FM-43 | STAG | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): STAG Industrial, industrial REIT, 7.1B | 2026-12-22 |
 | FM-44 | COLB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Columbia Banking, Northwest regional bank, 7.0B | 2026-12-22 |
 | FM-45 | VNO | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Vornado, NYC office REIT, 7.0B | 2026-12-22 |
