@@ -1293,8 +1293,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M183 | ~~NOVT~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple; buying companies | 2026-12-22 |
 | M184 | ~~SIMO~~ | semiconductors | see industry | Duet | done | Watch, buy $68.82 vs $154.555 (~3%/yr) | 2026-12-22 |
 | M185 | ~~OLED~~ | tech_hardware | see industry | Duet | done | Watch, buy $59.77 vs $74.20 (~13%/yr) | 2026-12-22 |
-| M186 | AD | telecom_cable | see industry | Duet | in progress | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; ARRAY DIGITAL INFRASTRUCTURE, INC., $3.29B | 2026-12-22 |
-| M187 | XZO | software | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; Exzeo Group, Inc., $1.25B | 2026-12-22 |
+| M186 | ~~AD~~ | telecom_cable | see industry | Duet | done | Too hard: profit from one-offs; business changing shape | 2026-12-22 |
+| M187 | XZO | software | see industry | Duet | in progress | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; Exzeo Group, Inc., $1.25B | 2026-12-22 |
 | M188 | DLX | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; DELUXE CORP, $0.99B | 2026-12-22 |
 | M189 | GDRX | internet_platforms | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; GoodRx Holdings, Inc., $0.72B | 2026-12-22 |
 | M190 | LYTS | tech_hardware | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; LSI INDUSTRIES INC, $0.51B | 2026-12-22 |

@@ -8501,3 +8501,7 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 - Write-up: industries/tech_hardware/OLED/.
 ## 2026-12-22 — FA — Watch, buy price $1.87 (Duet)
 - Price $20.90 (Dec 19 close), ~-2.5%/yr. Owner earnings ~$180M vs EV ~$5.4B; $1.99B debt from the Sterling deal; GAAP losses 2024-25; fails 20c. Details: `industries/business_services/FA/`.
+
+## 2026-12-22 — AD — Too hard (Duet)
+- AD: Too hard. Its profits come from one-time spectrum sales while it winds down into a tower company; what holders get depends on sale prices and payouts the controlling owner decides.
+- Revisit: after the spectrum sales finish and the company says what it will keep and pay out.
