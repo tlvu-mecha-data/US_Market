@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CROX"
+name: "Crocs, Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # one product (the clog) is most of profit; fashion/fad risk; HEYDUDE (bought 2022 for ~$2.05B) written
+                           # down $737M in 2025; tariffs on Vietnam/Asia sourcing; debt $1.29B; nearly all cash goes to buybacks
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 2026); Crocs Q3 2026 release (SEC 8-K exhibit, 29 Oct 2026): brand sales, adjusted EPS, FY2026 outlook, tariff refunds, buybacks, free cash flow; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. FY2026 adjusted EPS guide $14.45-14.65 (raised 3 times); includes ~$40M net tariff benefit (IEEPA refunds). GAAP 2025 loss came from $737M HEYDUDE impairments. Equity is small ($1.35B) because of $3.56B of buybacks, so ROE looks very high."
+
+market:
+  price: 144.07            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 46.5   # 45.7M total shares (Webull, Dec 2026); Q3 diluted 48.0M before Q3 buybacks
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1289
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 163
+  short_term_investments: 0
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1231, net_income: 119, dividends: 0, buybacks_net: 149, equity_end: 132, d_and_a: 30, capex: 50, sbc: , interest_expense: 9, other_adjustments: 0}
+  - {year: 2020, revenue: 1386, net_income: 313, dividends: 0, buybacks_net: 171, equity_end: 291, d_and_a: 28, capex: 42, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2021, revenue: 2313, net_income: 726, dividends: 0, buybacks_net: 1020, equity_end: 14, d_and_a: 32, capex: 56, sbc: , interest_expense: 21, other_adjustments: 0}
+  - {year: 2022, revenue: 3555, net_income: 540, dividends: 0, buybacks_net: 11, equity_end: 818, d_and_a: 39, capex: 80, sbc: , interest_expense: 132, other_adjustments: 0}
+  - {year: 2023, revenue: 3962, net_income: 793, dividends: 0, buybacks_net: 192, equity_end: 1454, d_and_a: 54, capex: 116, sbc: , interest_expense: 160, other_adjustments: 0}
+  - {year: 2024, revenue: 4102, net_income: 950, dividends: 0, buybacks_net: 561, equity_end: 1836, d_and_a: 70, capex: 69, sbc: , interest_expense: 113, other_adjustments: 0}
+  - {year: 2025, revenue: 4041, net_income: -81, dividends: 0, buybacks_net: 587, equity_end: 1293, d_and_a: 79, capex: 51, sbc: , interest_expense: 77, other_adjustments: 737}
+
+assumptions:
+  normalized_owner_earnings: 720   # UNLEVERED. FY2026 adjusted EPS guide ~$14.55 x ~48.5M avg shares = ~$705M, less ~$33M after-tax tariff
+                                   # refund benefit = ~$672M; add back after-tax interest (~$65M) = ~$737M; trimmed to $720M for stock pay.
+                                   # Capex ($50-80M) is close to D&A (~$80M). 2022 capex excludes the $2.05B HEYDUDE purchase.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.03                 # [Inference] FY2026 sales ~+3%; Crocs brand international growing, North America and HEYDUDE flat
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95               # nearly all free cash flow goes to buybacks and debt repayment
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40           # high risk: fad product
+  buy_price_override:

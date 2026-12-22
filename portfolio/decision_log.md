@@ -4116,3 +4116,14 @@ Format:
   write-downs in FY2020 and FY2024, small free cash flow, debt-funded Ohio utility purchase.
 - Method: P/B-ROE: book $41.95, mid-cycle ROE 14%, EPS $5.80, growth 5%/4%, exit 1.4x book, MOS 35%. Webull FY2020-26.
 - Review on: Q1 FY2027 results (early Feb 2027).
+
+## 2026-12-22 — CROX (Crocs) — Watch at $93.37 (Duet)
+
+- Decision: Watch. Buy price $93.37 (20%-a-year price with a 10x exit; intrinsic $179.58 less 40% is $107.75). Price $144.07
+  (2026-12-21), ~54% above; ~10%/yr expected.
+- Why: ~22.5% adjusted operating margin, ~$700M free cash flow, ~10% of shares bought back a year, FY2026 adjusted EPS guide $14.45-14.65;
+  but one fad-prone product, North America Crocs sales falling, HEYDUDE written down $737M in 2025, debt $1.29B.
+- Method: EV/owner earnings ~$720M unlevered (adjusted EPS guide less tariff refunds); EV $7.9B = 11.0x; growth 3%/2%, exit 10x, MOS 40%.
+  Retained test per share ~25c (passes, buyback-aided).
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
