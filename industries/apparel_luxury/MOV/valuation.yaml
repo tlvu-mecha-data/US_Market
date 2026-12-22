@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MOV"
+name: "Movado Group, Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # fashion watches losing ground to smartwatches; much of sales are licensed brands that can be taken back [Inference]
+tailwind: negative
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end 31 Jan), quarters to Q3 FY2027 (31 Oct 2026), price and news. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Watches and jewelry: own brands (Movado, Olivia Burton, MVMT, Ebel) and licensed fashion brands [Reference]. FY2021 loss from a $169M write-off (goodwill gone). No debt since FY2022. Dividend $1.40 a year (FY2024-26) is more than FY2025-26 earnings per share; FY2024 included a special dividend (Webull cash flow $53M). Leases (~$112M other liabilities) treated as rent. TTM to Q3 FY2027 EPS $1.94 (Webull)."
+
+market:
+  price: 26.91             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 23.1   # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 207
+  short_term_investments: 0
+  operating_cash_needed: 40   # [Inference] seasonal stock build before the holidays
+  minority_interest: 2
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 701, net_income: 43, dividends: 18, buybacks_net: 5, equity_end: 527, d_and_a: 16, capex: 13, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 506, net_income: -112, dividends: 0, buybacks_net: 0, equity_end: 425, d_and_a: 14, capex: 3, sbc: , interest_expense: 2, other_adjustments: 169}
+  - {year: 2022, revenue: 732, net_income: 92, dividends: 22, buybacks_net: 22, equity_end: 473, d_and_a: 12, capex: 6, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2023, revenue: 744, net_income: 90, dividends: 31, buybacks_net: 31, equity_end: 508, d_and_a: 11, capex: 7, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2024, revenue: 664, net_income: 41, dividends: 53, buybacks_net: 3, equity_end: 506, d_and_a: 10, capex: 8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 653, net_income: 18, dividends: 31, buybacks_net: 4, equity_end: 481, d_and_a: 9, capex: 8, sbc: , interest_expense: 0, other_adjustments: 4}
+  - {year: 2026, revenue: 671, net_income: 27, dividends: 31, buybacks_net: 4, equity_end: 509, d_and_a: 9, capex: 5, sbc: , interest_expense: 0, other_adjustments: 15}
+
+assumptions:
+  normalized_owner_earnings: 44    # UNLEVERED [Inference]. Operating profit ~$55M (TTM $52M, ~$63M before one-offs; FY2024 $48M)
+                                   # x 0.75 after tax = ~41, + D&A ~$9M - capex ~$7M. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.01                 # [Inference]
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

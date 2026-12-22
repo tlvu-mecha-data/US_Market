@@ -7439,3 +7439,9 @@ Watch, buy price $12.70 vs $42.65 (Dec 21 close, per ADR). Mid-cycle unlevered o
 ## 2026-12-22 — BILI — Too hard for now (ref buy $11.75 vs $13.02; revisit after FY2026)
 - Biggest risk: games, regulation, VIE
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — MOV: Watch at $17.11
+
+- Decision: **Watch**, buy price $17.11 (40% MOS on intrinsic $28.52; 20%/yr price $19.65). Price $26.91 (Dec 21 close), ~7%/yr expected.
+- Why: no debt, $207M cash, ~5% dividend; but fashion watches are shrinking, many brands are licensed, and ROE is 4-9% recently. EV ~$455M is ~10x owner earnings of ~$44M.
+- Plain-English doc: pending (Claude Docs daily limit).
