@@ -21,6 +21,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $9.97 | 2026-12-21 | $20.75 | **$12.45** | 19.9% below | 35.2% | — | — | EV/OE 7.8x | 2026-12-22 |
+| ✅ | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.44 | 2026-12-22 | $5.07 | **$2.59** | 5.9% below | 21.7% | 12.7% | 8.8% | P/B 0.72x | 2026-12-22 |
 | ✅ | [VIPS](../industries/internet_platforms/VIPS/research.md) | internet_platforms | headwind | $11.50 | 2026-12-21 | $19.78 | **$11.87** | 3.1% below | 29.4% | — | 8.4% | EV/OE 4.1x | 2026-12-22 |
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.34 | 2026-12-21 | $21.52 | **$13.56** | 1.6% below | 20.6% | 17.6% | -13.5% | EV/OE 7.3x | 2026-12-22 |
 | ✅ | [EDU](../industries/business_services/EDU/research.md) | business_services | neutral | $45.15 | 2026-12-21 | $75.71 | **$45.43** | 0.6% below | 25.4% | — | — | EV/OE 8.4x | 2026-12-22 |
@@ -134,6 +135,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UPWK](../industries/internet_platforms/UPWK/research.md) | internet_platforms | headwind | $7.19 | 2026-12-22 | $8.51 | **$5.11** | 40.8% above | 11.4% | — | — | EV/OE 7.0x | 2026-12-22 |
 |  | [RNR](../industries/insurance/RNR/research.md) | insurance | neutral | $320.48 | 2026-12-19 | $357.39 | **$226.49** | 41.5% above | 11.7% | 14.2% | 59.6% | P/B 1.15x | 2026-12-22 |
 |  | [BPOP](../industries/banks/BPOP/research.md) | banks | neutral | $130.23 | 2026-12-19 | $141.30 | **$91.85** | 41.8% above | 11.5% | 15.2% | 17.1% | P/B 1.32x | 2026-12-22 |
+|  | [ARCC](../industries/asset_managers_brokers/ARCC/research.md) | asset_managers_brokers | neutral | $18.14 | 2026-12-22 | $18.61 | **$12.76** | 42.2% above | 11.0% | 12.7% | 6.6% | P/B 0.94x | 2026-12-22 |
 |  | [CIB](../industries/banks/CIB/research.md) | banks | neutral | $80.73 | 2026-12-22 | $89.69 | **$56.70** | 42.4% above | 10.8% | 8.1% | 35.0% | P/B 1.05x | 2026-12-22 |
 |  | [SHG](../industries/banks/SHG/research.md) | banks | neutral | $62.08 | 2026-12-22 | $72.84 | **$43.46** | 42.8% above | 10.7% | 8.5% | 8.1% | P/B 0.69x | 2026-12-22 |
 |  | [EPAM](../industries/it_services/EPAM/research.md) | it_services | neutral | $149.23 | 2026-12-17 | $174.00 | **$104.46** | 42.9% above | 9.9% | 15.7% | 2.9% | EV/OE 14.8x | 2026-12-18 |
