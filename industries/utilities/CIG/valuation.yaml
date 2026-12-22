@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a utility). USD per ADS (1 preferred share), converted from
+# BRL at 5.73 per USD (FRED Dec 11 2026). Per-share figures use all ~2,861m common and preferred shares.
+ticker: CIG
+name: Companhia Energetica de Minas Gerais (Cemig)
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025 (BRL), Sep 2026 balance sheet, Webull price; FRED USD/BRL
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Electricity distribution, generation (mostly hydro) and
+  transmission in Minas Gerais, Brazil; controlled by the state of Minas Gerais [Reference]. Profitable every year 2020-2025 and pays
+  out most of its profit [Fact]. Q3 2026 debt BRL 25.4B, equity 30.7B.
+market:
+  price: 1.97
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 2860.7
+balance_sheet:
+  short_term_debt: 517
+  long_term_debt: 3924
+  lease_liabilities: 0
+  cash: 950
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 1
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 6014, net_income: 714, dividends: 550, buybacks_net: 0, equity_end: 4100, d_and_a: 180, capex: 0, sbc: 0}
+- {year: 2023, revenue: 6431, net_income: 1006, dividends: 416, buybacks_net: 0, equity_end: 4500, d_and_a: 190, capex: 0, sbc: 0}
+- {year: 2024, revenue: 6949, net_income: 1242, dividends: 741, buybacks_net: 0, equity_end: 5000, d_and_a: 200, capex: 0, sbc: 0}
+- {year: 2025, revenue: 7461, net_income: 855, dividends: 836, buybacks_net: 0, equity_end: 5200, d_and_a: 210, capex: 0, sbc: 0}
+financial:
+  bvps: 1.874               # [Fact] equity BRL 30,718m at 30 Sep 2026 / 2,860.7m shares / 5.73
+  sustainable_roe: 0.15     # [Inference] ROE on start-of-year equity ~17-26% 2023-25 incl. gains; ~15% without them
+  retention: 0.2            # [Fact] dividends BRL ~1.68 vs EPS 1.71 in 2025; most profit paid out
+  eps_normalized: 0.305     # [Inference] EPS ~BRL 1.75 / 5.73
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 0.9              # [Inference] trades at ~0.93x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.3     # medium risk (state control, Brazil, currency)

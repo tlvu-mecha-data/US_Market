@@ -8385,3 +8385,6 @@ Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: 
 ## 2026-12-22 — API — Too hard (Duet)
 - API: Too hard. The software business still loses money; profit comes only from interest on its cash. Net cash (~$225M) is about two-thirds of the price.
 - Revisit: after a full year of operating profit, or if the price falls well below net cash.
+## 2026-12-22 — CIG — Watch $1.49 vs $1.97 (ADS); ~12%/yr, mostly dividends; ~6.5x earnings, below book
+- Biggest risk: state control and Brazilian politics; the real
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).
