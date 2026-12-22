@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: HSBC
+name: HSBC Holdings plc (ADR)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual indicators FY2021-FY2025 (EPS, book per ADR, ROE) and Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Per ADR (1 ADR = 5 ordinary shares). Asia-focused global bank; Hong Kong ~40% of profit [Reference]. ROE 6.9% (2021) -> 12.5% (2023-24) ->
+  11.2% (2025); TTM EPS .07 lower on 2026 charges [Inference: Hang Seng Bank privatisation costs, TODO check]. 2020 book set equal to 2021 (no data).'
+market:
+  price: 77.12
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 3421.0
+history:
+- year: 2021
+  net_income: 3.1
+  dividends: null
+  buybacks_net: 0
+  equity_end: 46.54
+- year: 2022
+  net_income: 3.59
+  dividends: null
+  buybacks_net: 0
+  equity_end: 44.53
+- year: 2023
+  net_income: 5.72
+  dividends: null
+  buybacks_net: 0
+  equity_end: 48.11
+- year: 2024
+  net_income: 6.2
+  dividends: null
+  buybacks_net: 0
+  equity_end: 51.53
+- year: 2025
+  net_income: 6.01
+  dividends: null
+  buybacks_net: 0
+  equity_end: 57.71
+financial:
+  bvps: 57.13
+  sustainable_roe: 0.11
+  retention: 0.4
+  eps_normalized: 6.3
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

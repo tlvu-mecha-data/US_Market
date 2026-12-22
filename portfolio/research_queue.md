@@ -1239,8 +1239,8 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| 83-1 | HSBC | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: HSBC Holdings (UK/Hong Kong bank, ADR), $264B | 2026-12-22 |
-| 83-2 | RY | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Royal Bank of Canada, $249B | 2026-12-22 |
+| 83-1 | ~~HSBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $43.45 (intrinsic $68; price $77.12, 1.35x book, ~5.5%/yr). Asia-focused; ROE 11-12.5%, China/HK risk | 2026-12-22 |
+| 83-2 | RY | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Royal Bank of Canada, $249B | 2026-12-22 |
 | 83-3 | MUFG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Mitsubishi UFJ Financial (Japan, ADR), $211B | 2026-12-22 |
 | 83-4 | TD | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Toronto-Dominion Bank, $175B | 2026-12-22 |
 | 83-5 | SAN | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Banco Santander (Spain, ADR), $161B | 2026-12-22 |

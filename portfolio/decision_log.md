@@ -5909,3 +5909,10 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 ## 2026-12-22 — STEP (StepStone Group) — Too hard (Duet)
 - Price $42.83 (Webull close 2026-12-19), TTM EPS -$3.93, book -$7.73/share.
 - Up-C structure, carried-interest and staff-award accounting make owner earnings unreadable from the data available. Write-up: industries/asset_managers_brokers/STEP/.
+
+## 2026-12-22 — HSBC (HSBC Holdings plc (ADR)) — Watch at $43.45 (Duet)
+
+- Decision: Watch. Buy price $43.45. Price $77.12; ~5.5%/yr expected.
+- Why: Asia-focused global bank, ROE 11-12.5% recently, P/B 1.35x; China/HK property risk, fine history, 2026 charges
+- Method: P/B-ROE per ADR, book $57.13, normal ROE 11% (EPS ~$6.30), growth 4%, exit 1.1x, MOS 30%
+- Review on: next annual results (early 2027).
