@@ -9494,3 +9494,71 @@ ENLT (Enlight Renewable Energy, solar, wind and storage in Israel, Europe and th
 NUS (Nu Skin). Too hard: sales $2.70B (2021) to $1.32B (last 4 quarters), still falling ~11%/yr; operating profit near zero before one-time items; $187M tax charge Q2 2026. Reference intrinsic $2.37, 20%-a-year price $0.40 vs $5.20. Source: Webull. Details: industries/food_household/NUS/.
 ## 2026-12-22 — SOBO — Watch, buy price $9.97 (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
 SOBO (South Bow, Keystone crude pipeline, spun off from TC Energy 2024). Buy $9.97 vs $36.16 (Dec 21 close), expected ~3.7%/yr, mostly the ~5.5% dividend. EV ~$12.4B on ~$800M unlevered owner earnings (~15x); debt ~$5.4B; spill risk. Lean pass on Webull only. Medium risk, MOS 30%.
+
+## 2026-12-22 — BXMT — Too hard (Duet)
+- BXMT: Too hard. Levered commercial real estate lender; same call as NLY, AGNC and STWD.
+- Revisit: after two years of falling problem loans.
+
+## 2026-12-22 — ARR — Too hard (Duet)
+- ARR: Too hard. Levered mortgage-rate bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — MFA — Too hard (Duet)
+- MFA: Too hard. Levered mortgage and credit bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — IVR — Too hard (Duet)
+- IVR: Too hard. Levered mortgage-rate bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — CIM — Too hard (Duet)
+- CIM: Too hard. Levered mortgage and credit bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — FBRT — Too hard (Duet)
+- FBRT: Too hard. Levered commercial real estate lender; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — ADAM — Too hard (Duet)
+- ADAM: Too hard. Levered mortgage and credit bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — RWT — Too hard (Duet)
+- RWT: Too hard. Levered mortgage and credit bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — KREF — Too hard (Duet)
+- KREF: Too hard. Levered commercial real estate lender; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — CMTG — Too hard (Duet)
+- CMTG: Too hard. Levered commercial real estate lender with big losses; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — ABR — Too hard (Duet)
+- ABR: Too hard. Levered apartment-loan lender in distress; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — MITT — Too hard (Duet)
+- MITT: Too hard. Levered mortgage and credit bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — ACR — Too hard (Duet)
+- ACR: Too hard. Levered commercial real estate lender with big losses; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — NREF — Too hard (Duet)
+- NREF: Too hard. Levered property lender, external manager; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — EARN — Too hard (Duet)
+- EARN: Too hard. Levered credit fund; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — AOMR — Too hard (Duet)
+- AOMR: Too hard. Levered mortgage and credit bet; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
+
+## 2026-12-22 — LFT — Too hard (Duet)
+- LFT: Too hard. Levered apartment-loan lender with big losses; same call as NLY, AGNC and STWD.
+- Revisit: no revisit planned; same call as NLY, AGNC and STWD.
