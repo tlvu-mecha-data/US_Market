@@ -5790,3 +5790,7 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 - Price $35.94 (close 2026-12-21); about −5%/yr on average profit (P/E ~10 on peak FY2026). Operating income swings $21m-$181m; EV ~19x average owner earnings ~$75m. Fails 20c.
 
 Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed mid-2026). Mid-cycle owner earnings ~$5.3B unlevered; EV ~$58.7B = 11.1x. Growth 3%/2%, exit 10x, MOS 35%. Expected ~9.6%/yr (rough; Q3 from a press summary, check 10-Q). Buybacks $8B program, synergies >=$1B by 2027.
+
+## 2026-12-22 — DOCU — Watch, buy price $27.20
+- Biggest risk: E-signature bundled by others; stock pay
+- Write-up: see the company folder (Duet tech lane).
