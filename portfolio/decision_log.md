@@ -8539,3 +8539,7 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 
 ## 2026-12-22 — VVX — Watch, buy price $38.06 (Duet)
 - Price $77.92 (Dec 19 close), ~7.5%/yr. Firm owner earnings ~$235M vs EV ~$3.2B; debt $1.05B from the 2022 merger; fails 20c. Details: `industries/business_services/VVX/`.
+## 2026-12-22 — GDRX (GoodRx) — Too hard (accounting restatement), buy price $1.88 (Duet)
+- Price $2.09 (Webull 2026-12-22). Set aside: restatement and material weaknesses; on reported numbers buy price would be $1.88. Expected —.
+- Main risk: the accounts may not be reliable, and the core coupon business is shrinking.
+- Write-up: industries/internet_platforms/GDRX/.
