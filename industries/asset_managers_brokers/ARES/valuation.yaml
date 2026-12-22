@@ -1,0 +1,146 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026 ARI $449.6M ($1.26/share) x 4 = ~$1.8B on ~357M ARI shares (Class A + units).
+ticker: ARES
+name: Ares Management Corporation
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached yearly CSV); Q3 2026 earnings release (8-K, via Morningstar/PR Newswire); Webull price
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Private credit-led alternative manager, ~$691B AUM. Valued on after-tax realized income (ARI, company measure); GAAP EPS is small ($0.21 in Q3 2026)
+  because of the Up-C structure, deal amortisation and fund consolidation. Net claims set to 0: corporate debt roughly offset by balance-sheet investments [Inference].'
+market:
+  price: 131.76
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 357
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 814.4
+  net_income: 19.4
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 246.9
+  d_and_a: 6.9
+  capex: 10.7
+  sbc: 32.2
+- year: 2016
+  revenue: 964.8
+  net_income: 111.8
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 292.9
+  d_and_a: 8.2
+  capex: 11.9
+  sbc: 39.1
+- year: 2017
+  revenue: 1085.0
+  net_income: 76.2
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 1460.3
+  d_and_a: 12.6
+  capex: 33.2
+  sbc: 69.7
+- year: 2018
+  revenue: 1218.2
+  net_income: 57.0
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 587.9
+  d_and_a: 16.1
+  capex: 18.4
+  sbc: 89.7
+- year: 2019
+  revenue: 1433.1
+  net_income: 148.9
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 768.3
+  d_and_a: 17.1
+  capex: null
+  sbc: 97.7
+- year: 2020
+  revenue: 1753.7
+  net_income: 152.1
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 1193.7
+  d_and_a: 19.0
+  capex: null
+  sbc: 123.0
+- year: 2021
+  revenue: 2288.9
+  net_income: 408.8
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 1825.2
+  d_and_a: 22.1
+  capex: null
+  sbc: 237.2
+- year: 2022
+  revenue: 2880.0
+  net_income: 167.5
+  dividends: null
+  buybacks_net: 0.0
+  equity_end: 1589.2
+  d_and_a: 26.2
+  capex: null
+  sbc: 200.4
+- year: 2023
+  revenue: 3236.3
+  net_income: 474.3
+  dividends: 1128.9
+  buybacks_net: 0.0
+  equity_end: 1893.4
+  d_and_a: 31.4
+  capex: null
+  sbc: 256.0
+- year: 2024
+  revenue: 3690.7
+  net_income: 463.7
+  dividends: 1457.4
+  buybacks_net: 0.0
+  equity_end: 3543.6
+  d_and_a: 32.2
+  capex: null
+  sbc: 352.9
+- year: 2025
+  revenue: 4755.6
+  net_income: 527.4
+  dividends: 2600.1
+  buybacks_net: 0.0
+  equity_end: 4275.5
+  d_and_a: 45.2
+  capex: null
+  sbc: 740.5
+assumptions:
+  normalized_owner_earnings: 1800
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.15
+  growth_6_10: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

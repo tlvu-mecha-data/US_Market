@@ -3209,3 +3209,11 @@ Format:
 - Record FY2026 (adj. net income $3.13B, debt cut $3.6B to $23.1B, dividend restored and raised), but EPS $2.16 vs $4.32 in FY2019 as
   shares doubled in the 2020–22 rescue; 20c fails; slow capacity growth (+0.5% in 2027).
 - Review on: Q1 FY2027 results (late Mar 2027). Research: `industries/restaurants_leisure/CCL/`.
+## 2026-12-22 — ARES (Ares Management) — Watch at $91.80 (Duet)
+
+- Decision: Watch. Buy price $91.80 (intrinsic $153 less 40%; 20%-a-year price $109.67). Price $131.76; ~15%/yr expected if
+  ARI grows 15% a year.
+- Why: largest US direct lender, fast growth, sticky fees; but 26x after-tax realized income, GAAP thin, private-credit
+  default risk, dividend above ARI.
+- Method: EV/owner earnings = ARI ~$1.8B, net claims 0, growth 15%/10%, 90% paid out, exit 22x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).

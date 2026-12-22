@@ -575,8 +575,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-7 | ~~ALL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $153.82 (intrinsic $264; price $257.79, 2.0x book, 12.4x normal EPS ~$20.80, ~6.8%/yr). Peak profits now (TTM EPS $44); ROE -5% to 48% in 5y | 2026-12-22 |
 | 82-8 | ~~AFL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $60.21 (intrinsic $86; price $113.91, 1.9x book, ~15.6x normal EPS ~$7.30, ~6.3%/yr). Japan cancer insurer, slow growth, yen risk | 2026-12-22 |
 | 82-9 | ~~VTR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $45.53 (intrinsic $70; price $90.31, 26x EV/OE ~$2.25B, ~8.8%/yr). Senior housing + medical office; GAAP profit near zero, shares +34% since 2021 | 2026-12-22 |
-| 82-10 | ARES | asset_managers_brokers | neutral | Duet | in progress | S&P 500, no deep dive yet: Ares Management, private credit, $44B | 2026-12-22 |
-| 82-11 | STT | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: State Street, custody bank, $42B | 2026-12-22 |
+| 82-10 | ~~ARES~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $91.80 (intrinsic $153; price $131.76, 26x after-tax realized income ~$1.8B, ~15%/yr if 15% growth). Private credit leader; GAAP thin, credit risk | 2026-12-22 |
+| 82-11 | STT | asset_managers_brokers | neutral | Duet | in progress | S&P 500, no deep dive yet: State Street, custody bank, $42B | 2026-12-22 |
 | 82-12 | FITB | banks | neutral | Duet | open | S&P 500, no deep dive yet: Fifth Third, regional bank, $42B | 2026-12-22 |
 | 82-13 | AMP | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Ameriprise, advice + asset mgmt, $41B | 2026-12-22 |
 | 82-14 | CBRE | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: CBRE, real estate services, $39B | 2026-12-22 |
