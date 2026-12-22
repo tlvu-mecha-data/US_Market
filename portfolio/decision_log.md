@@ -2879,3 +2879,10 @@ Format:
 ## 2026-12-22 — HON (Honeywell) — Watch at $95.05 (Duet)
 - Price $229.60 (Webull close 2026-12-21). After the Solstice (Oct 2025) and Aerospace (2026) spin-offs, an automation company with ~$20B run-rate sales; Q3 2026 organic +7%, segment profit +23%, adjusted EPS $2.27, FY2026 guide $8.40-8.45 [Reference].
 - Owner earnings ~$2.9B unlevered; EV $81.6B = 28.1x; growth 6%/5%, exit 20x, MOS 30%: intrinsic $135.78, buy price $95.05, ~2.9%/yr from here. Whole-company profit flat 2019-25 (fails 20c). Review on FY2026 10-K. Research: `industries/industrial_machinery/HON/`.
+## 2026-12-22 — BNY (Bank of New York Mellon) — Watch at $78.28 (Duet)
+
+- Decision: Watch. Buy price $78.28 (20%-a-year price; intrinsic $120.34 less 30% is $84.23). Price $140.05; ~5.5%/yr expected.
+- Why: largest custodian, sticky clients, margins and ROE rising (ROE 15% in 2025, ROTCE 29% Q3 2026), steady buybacks;
+  but fee pressure and rate sensitivity; 10-yr ROE avg ~11%; retained test 16c (fails 20c).
+- Method: P/B-ROE on common book $58.43; normal ROE 15%, EPS $9.00 growing 8%/5%, exit 2.0x book, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).

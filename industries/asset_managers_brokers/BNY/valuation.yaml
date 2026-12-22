@@ -1,0 +1,88 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: BNY
+name: The Bank of New York Mellon Corporation (BNY)
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV); Webull Q4 2025-Q3 2026 income and Q3 2026 balance sheet; Q3 2026 results coverage (Grafa); Webull price
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Custody bank valued on COMMON book: equity $43.58B less preferred $4.26B = $39.32B / 672.9m shares = $58.43 (Q3 2026, Webull). TTM EPS $9.05; ROE on
+  start-of-year common equity 15% (2025), 10-yr avg ~11%, worst 6.7% (2022).'
+market:
+  price: 140.05
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 687
+history:
+- year: 2015
+  net_income: 3158.0
+  dividends: 760.0
+  buybacks_net: 0
+  equity_end: 38037.0
+- year: 2016
+  net_income: 3547.0
+  dividends: 778.0
+  buybacks_net: 0
+  equity_end: 38811.0
+- year: 2017
+  net_income: 4090.0
+  dividends: 901.0
+  buybacks_net: 0
+  equity_end: 41251.0
+- year: 2018
+  net_income: 4266.0
+  dividends: 1052.0
+  buybacks_net: 0
+  equity_end: 40638.0
+- year: 2019
+  net_income: 4441.0
+  dividends: 1120.0
+  buybacks_net: 0
+  equity_end: 41483.0
+- year: 2020
+  net_income: 3617.0
+  dividends: 1117.0
+  buybacks_net: 0
+  equity_end: 45801.0
+- year: 2021
+  net_income: 3759.0
+  dividends: 1126.0
+  buybacks_net: 0
+  equity_end: 43034.0
+- year: 2022
+  net_income: 2556.0
+  dividends: 1165.0
+  buybacks_net: 0
+  equity_end: 40734.0
+- year: 2023
+  net_income: 3302.0
+  dividends: 1262.0
+  buybacks_net: 0
+  equity_end: 40770.0
+- year: 2024
+  net_income: 4530.0
+  dividends: 1348.0
+  buybacks_net: 0
+  equity_end: 41318.0
+- year: 2025
+  net_income: 5549.0
+  dividends: 1447.0
+  buybacks_net: 0
+  equity_end: 44313.0
+financial:
+  bvps: 58.43
+  sustainable_roe: 0.15
+  retention: 0.3
+  eps_normalized: 9.0
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
