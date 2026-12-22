@@ -6815,3 +6815,9 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Losses every year (RMB15.6B in 2025); equity down to RMB4.1B; shares up ~50% since 2022; payables exceed cash. Price $2.75, no reference value. Duet consumer lane (row 92c).
 ## 2026-12-22 — CCEP (Coca-Cola Europacific) — Watch at $25.84 (Duet foreign lane)
 - Price $113.86; ~25x owner earnings ~$2.5bn; passes 20c (33c, bought growth); net debt ~$11bn. ~-3%/yr.
+## 2026-12-22 — CG (The Carlyle Group Inc.) — Watch at $30.82 (Duet)
+
+- Decision: Watch. Buy price $30.82. Price $37.15; ~15.1/yr expected.
+- Why: Close: ~17% above buy price, ~15% a year; fee earnings falling.
+- Method: EV / owner earnings (fees + cautious performance fees)
+- Review on: next annual results (early 2027).

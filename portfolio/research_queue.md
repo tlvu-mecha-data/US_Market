@@ -1375,4 +1375,4 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-26 | ~~SOFI~~ | consumer_finance | neutral | Duet | done | Already done earlier the same day under row FM-04 (Too hard); that write-up kept. | 2026-12-22 |
 | 83-27 | ~~OWL~~ | asset_managers_brokers | neutral | Duet | done | Large alternative manager not in the S&P 500. | 2026-12-22 |
 | 83-28 | ~~WPC~~ | real_estate | neutral | Duet | done | Large net-lease REIT not in the S&P 500. | 2026-12-22 |
-| 83-29 | CG | asset_managers_brokers | neutral | Duet | in progress | Large US-listed, no deep dive yet: Carlyle Group, $13B | 2026-12-22 |
+| 83-29 | ~~CG~~ | asset_managers_brokers | neutral | Duet | done | Large alternative manager not in the S&P 500. | 2026-12-22 |

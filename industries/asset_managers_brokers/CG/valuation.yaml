@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] FRE ~$1,170M a year (Q3 x 4) less ~20% tax = ~$940M, plus a cautious ~$300M of normal net performance fees, less ~$240M of stock pay = ~$1,000M.
+ticker: CG
+name: The Carlyle Group Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2021-25 income statement and Dec 22 snapshot; Q3 2026 results via Quartr summary (Reference, check against 8-K)
+notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Private equity, credit, and secondaries (AlpInvest) manager; AUM $478.5B [Reference: Quartr Q3 2026]. GAAP profit swings with fund marks:
+  net income $2,975M (2021), $1,225M, -$608M (2023), $1,020M, $809M (2025) [Fact, Webull]. Q3 2026 DE $432.5M ($1.12/share after tax); FRE $292.6M, down 6% y/y [Reference]. Net claims set to 0: corporate
+  debt assumed covered by balance-sheet investments and cash [Inference; TODO: check 10-Q].'
+market:
+  price: 37.15
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 370
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2021
+  revenue: 8782.1
+  net_income: 2974.7
+  dividends: 362.0
+- year: 2022
+  revenue: 4438.7
+  net_income: 1225.0
+  dividends: 475.0
+- year: 2023
+  revenue: 2963.9
+  net_income: -608.4
+  dividends: 506.0
+- year: 2024
+  revenue: 5425.8
+  net_income: 1020.4
+  dividends: 515.0
+- year: 2025
+  revenue: 4779.8
+  net_income: 808.7
+  dividends: 519.0
+assumptions:
+  normalized_owner_earnings: 1000
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
