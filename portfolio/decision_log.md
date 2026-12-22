@@ -3823,3 +3823,11 @@ Format:
 ## 2026-12-22 — MMSI (Merit Medical) — Watch, buy price $35.06 (Duet)
 - Price $87.06 (close 2026-12-21). Unlevered owner earnings ~$205m [Inference], EV/OE ~27x. Intrinsic ~$72. Expected ~1%/yr.
 - Passes 20-cent test (~34c, low 2019 base). Main risk: hospital price pressure on disposables.
+
+## 2026-12-22 — WRB (W. R. Berkley) — Watch at $47.88 (Duet)
+
+- Decision: Watch. Buy price $47.88 (20%-a-year price; intrinsic $67.98 less 25% is $50.99). Price $72.69; ~9.7%/yr expected.
+- Why: specialty underwriter, ROE 20% (5y), retained test 28.6c passes, family-led; but 2.8x book, softening E&S prices,
+  liability-reserve risk; Mitsui Sumitomo stake-building supports price.
+- Method: P/B-ROE, book $25.87, normal ROE 19% (EPS ~$4.60), growth 8%, exit 2.4x, MOS 25%.
+- Review on: Q4 2026 results (Jan 2027).

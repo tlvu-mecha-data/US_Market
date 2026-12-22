@@ -588,8 +588,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-20 | ~~NTRS~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $76.49 (intrinsic $119; price $153.96, 2.2x common book, ~2.7%/yr). Wealth + custody; ROE ~13%, retained test fails | 2026-12-22 |
 | 82-21 | ~~CINF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $107.01 (intrinsic $146; price $177.13, 1.68x book, ~7.8%/yr). Agent-sold P&C + stock portfolio; 20c passes (20.7c) | 2026-12-22 |
 | 82-22 | ~~MTB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $134.02 (intrinsic $216; price $188.05, 1.62x tangible book $115.77, ~11.3%/yr). Conservative lender, CRE-heavy; ROTCE ~16.6% | 2026-12-22 |
-| 82-23 | WRB | insurance | neutral | Duet | in progress | S&P 500, no deep dive yet: W. R. Berkley, specialty insurer, $27B | 2026-12-22 |
-| 82-24 | HBAN | banks | neutral | Duet | open | S&P 500, no deep dive yet: Huntington, regional bank, $27B | 2026-12-22 |
+| 82-23 | ~~WRB~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $47.88 (intrinsic $68; price $72.69, 2.8x book, ~9.7%/yr). Specialty underwriter, ROE 20% 5y, 20c passes (28.6c) | 2026-12-22 |
+| 82-24 | HBAN | banks | neutral | Duet | in progress | S&P 500, no deep dive yet: Huntington, regional bank, $27B | 2026-12-22 |
 | 82-25 | VICI | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: VICI Properties, casino net-lease REIT, $26B | 2026-12-22 |
 | 82-26 | FISV | payments | neutral | Duet | open | S&P 500, no deep dive yet: Fiserv, payments/bank software, $26B (ticker now FISV) | 2026-12-22 |
 | 82-27 | COIN | asset_managers_brokers | neutral | Duet | open | S&P 500, no deep dive yet: Coinbase, crypto exchange, $26B | 2026-12-22 |

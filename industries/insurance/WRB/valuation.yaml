@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: WRB
+name: W. R. Berkley Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metrics); Webull Dec 22 snapshot (book $25.87, TTM EPS $4.73, price)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Specialty commercial P&C (excess & surplus, professional liability, workers' comp) run as ~60 small units; Berkley family led. 10-yr ROE avg 15.9%,
+  worst 8.7%; 2025 21.2%. Normal ROE 19% [Inference]. Mitsui Sumitomo agreed in 2025 to buy ~15% in the market [Reference].
+market:
+  price: 72.69
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 380
+history:
+- year: 2015
+  net_income: 503.7
+  dividends: 58.0
+  buybacks_net: 0
+  equity_end: 4600.2
+- year: 2016
+  net_income: 601.9
+  dividends: 184.0
+  buybacks_net: 0
+  equity_end: 5047.2
+- year: 2017
+  net_income: 549.1
+  dividends: 188.2
+  buybacks_net: 0
+  equity_end: 5411.3
+- year: 2018
+  net_income: 640.7
+  dividends: 255.0
+  buybacks_net: 0
+  equity_end: 5437.9
+- year: 2019
+  net_income: 681.9
+  dividends: 308.2
+  buybacks_net: 0
+  equity_end: 6074.9
+- year: 2020
+  net_income: 530.7
+  dividends: 84.1
+  buybacks_net: 0
+  equity_end: 6310.8
+- year: 2021
+  net_income: 1022.5
+  dividends: 355.7
+  buybacks_net: 0
+  equity_end: 6653.0
+- year: 2022
+  net_income: 1381.1
+  dividends: 235.2
+  buybacks_net: 0
+  equity_end: 6748.3
+- year: 2023
+  net_income: 1381.4
+  dividends: 501.5
+  buybacks_net: 0
+  equity_end: 7455.4
+- year: 2024
+  net_income: 1756.1
+  dividends: 532.0
+  buybacks_net: 0
+  equity_end: 8395.1
+- year: 2025
+  net_income: 1779.4
+  dividends: 700.3
+  buybacks_net: 0
+  equity_end: 9700.8
+financial:
+  bvps: 25.87
+  sustainable_roe: 0.19
+  retention: 0.5
+  eps_normalized: 4.6
+  growth_1_5: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
