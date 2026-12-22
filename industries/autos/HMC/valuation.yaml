@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from JPY at ~155 per USD [Inference; TODO exact rate]). Price: USD per ADS (1 ADS = 3 ordinary shares). Shares: millions of ADS.
+
+ticker: "HMC"
+name: "Honda Motor Co., Ltd. (ADS)"
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # world #1 motorcycle maker + #2 Japanese carmaker; EV write-downs (Q4 FY2025 op. loss JPY1.0T), China collapse, US tariffs; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025 (years end 31 Mar, JPY), quarterly Q3 FY2025-Q2 FY2026 (to 30 Sep 2026), balance sheet 30 Sep 2026. No results release or 20-F read in this lean pass (TODO: segment profit — motorcycles, autos, financial services; automobile net cash; EV charges). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Years labelled by the March they end (FY2026 = year to 31 Mar 2026). FY2026: revenue JPY21.80T, op. loss JPY414B after a Q4 op. loss of JPY1,006B (EV-related write-downs and charges [Reference]); net loss JPY424B. H1 FY2027: op. income JPY649B, net income JPY517B (EPS JPY133 per share). FY2022-25 net income JPY651-1,107B. Debt JPY13.91T (mostly financial services funding its JPY6.79T long-term and part of JPY4.18T short-term receivables), cash JPY5.69T, LT investments JPY2.15T, equity JPY12.04T (30 Sep 2026). 3,893M shares (5,180M in FY2021) = 1,298M ADS. Dividend JPY70 per share (FY2026)."
+
+market:
+  price: 34.96             # USD per ADS, Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 1298
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026), equity approach: finance-arm debt left with its loans"
+  short_term_debt: 0
+  long_term_debt: 0        # [Inference] consolidated debt JPY13.9T mostly funds Honda Finance loans; auto-only debt TODO
+  lease_liabilities: 0
+  cash: 0                  # conservative: no credit for auto-business net cash until verified (TODO 20-F; if ~JPY2.3T net cash, buy price ~$34.4)
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 1645  # JPY255B book
+  non_operating_assets: 8300   # LT investments JPY2.15T (~$13.9B) at 60% [Inference]
+
+history:
+  - {year: 2021, revenue: 84971, net_income: 4241, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 93888, net_income: 4562, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 109082, net_income: 4203, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 131799, net_income: 7143, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 139928, net_income: 5393, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 140623, net_income: -2735, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+# JPY / 155 [Inference]
+
+assumptions:
+  normalized_owner_earnings: 4800  # LEVERED (equity approach; finance arm included). Normal net income ~JPY750B. H1 FY2027 op. profit JPY649B after JPY485B EV losses [Reference: Just Auto]; FY2027 guide op. JPY780B.
+                                   # JPY825B; H1 FY2027 JPY517B annualises to ~JPY1.0T before H2 seasonality) / 155. Capex ~ D&A. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.3
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6                # [Fact-based] dividend JPY70/share (~JPY270B) + large buybacks (shares 5.18B -> 3.89B)
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

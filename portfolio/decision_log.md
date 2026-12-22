@@ -6190,3 +6190,8 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Why: steady replacement-parts business, but ROE ~8.5%, fails the 20-cent retained test, yearly asbestos-type charges, debt up to ~$487M after the Nissens deal.
 - Main risk: big parts chains hold pricing power; asbestos charges; slow shift to electric cars.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — HMC (Honda Motor ADS): Watch at $22.87
+- Price $34.96 (Dec 21 close), ~6%/yr expected. High risk, MOS 40%. Fails 20-cent test.
+- Normalised net income ~JPY750B (equity approach, finance debt left with loans). EV losses JPY1.0T in Q4 FY2026 and JPY485B in H1 FY2027.
+- If the car/motorcycle business holds ~JPY2.3T net cash (TODO verify), buy price ~$34.4. Duet consumer discretionary lane (row 91f).
