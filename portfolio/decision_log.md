@@ -4955,3 +4955,8 @@ Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlever
 - Method: unlevered owner earnings ~$1.05B, EV/OE 27.2x, growth 6%/5%, exit 20x, MOS 30%.
 - Review on: 2026 results (Feb 2027).
 - Plain-English doc: TODO (Doc limit).
+
+## 2026-12-22 — KN (Knowles) — Watch, buy price $11.79 (Duet)
+- Price $34.06 (Webull 2026-12-22). Owner earnings ~$100M unlevered [Inference]; EV ~$3.1B = ~31x. Growth 8%/5%, exit 15x, MOS 30%: intrinsic $21, about −3%/yr expected.
+- Main risk: history of value-destroying bets (2022 write-downs, 2024 sale loss); cyclical industrial demand.
+- Write-up: `industries/tech_hardware/KN/`.
