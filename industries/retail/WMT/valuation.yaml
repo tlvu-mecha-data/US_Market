@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "WMT"
+name: "Walmart Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: low                  # biggest grocer and retailer in the US, steady through cycles, A-rated balance sheet; MOS 25%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end 31 Jan) and Q3 FY2027 (31 Oct 2026) statements; Webull close 2026-12-21. SEC EDGAR not used (data site blocked for earlier threads)."
+notes: "Deep dive 2026-12-22 (Duet). Q3 FY2027 (Aug-Oct 2026): revenue 188,835 (+5.2% on 179.5B a year earlier), operating income 7,770, net income 4,945, EPS $0.62. TTM net income 20,878 incl. gains/losses on equity investments (Q2 had a ~2.9B gain). FY2026: revenue 713,163 (+4.7%), operating income 29,825, net income 21,893, EPS $2.73, CFO 41,565, capex 26,642, dividends 7,507, buybacks 8,088. 31 Oct 2026: cash 13,432, debt 64,292 incl. 5,939 finance leases. Dividend $0.99/yr."
+
+market:
+  price: 121.66
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 7952    # Q3 FY2027 diluted average; 7,922m outstanding 31 Oct 2026
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 16391    # 12,277 short-term borrowings + 4,114 current long-term debt and leases
+  long_term_debt: 41962
+  lease_liabilities: 5939   # finance leases; operating leases left out (rent is inside owner earnings)
+  cash: 13432
+  short_term_investments: 0
+  operating_cash_needed: 7000   # [Inference] ~1% of sales for stores and payments
+  minority_interest: 6538
+  non_operating_assets: 0
+
+# history: fiscal years end 31 Jan of the year shown (2026 = Feb 2025-Jan 2026). Net income attributable to Walmart.
+history:
+  - {year: 2019, revenue: 514405, net_income: 6670, dividends: 6102, buybacks_net: 7410, equity_end: 72496, d_and_a: 10678, capex: 10344, sbc: , interest_expense: 2348, other_adjustments: 0}
+  - {year: 2020, revenue: 523964, net_income: 14881, dividends: 6048, buybacks_net: 5717, equity_end: 74669, d_and_a: 10987, capex: 10705, sbc: , interest_expense: 2464, other_adjustments: 0}
+  - {year: 2021, revenue: 559151, net_income: 13510, dividends: 6116, buybacks_net: 2625, equity_end: 80925, d_and_a: 11152, capex: 10264, sbc: , interest_expense: 2216, other_adjustments: 0}
+  - {year: 2022, revenue: 572754, net_income: 13673, dividends: 6152, buybacks_net: 9787, equity_end: 83253, d_and_a: 10658, capex: 13106, sbc: , interest_expense: 2237, other_adjustments: 0}
+  - {year: 2023, revenue: 611289, net_income: 11680, dividends: 6114, buybacks_net: 9920, equity_end: 76693, d_and_a: 10945, capex: 16857, sbc: , interest_expense: 2051, other_adjustments: 0}
+  - {year: 2024, revenue: 648125, net_income: 15511, dividends: 6140, buybacks_net: 2779, equity_end: 83861, d_and_a: 11853, capex: 20606, sbc: , interest_expense: 2519, other_adjustments: 0}
+  - {year: 2025, revenue: 680985, net_income: 19436, dividends: 6688, buybacks_net: 4494, equity_end: 91013, d_and_a: 12973, capex: 23783, sbc: , interest_expense: 2739, other_adjustments: 0}
+  - {year: 2026, revenue: 713163, net_income: 21893, dividends: 7507, buybacks_net: 8088, equity_end: 99617, d_and_a: 14203, capex: 26642, sbc: , interest_expense: 2793, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 21500  # UNLEVERED [Inference]. Underlying net income ~$21.5B (TTM GAAP 20.9B swings with gains/losses on
+                                    # equity stakes) + after-tax net interest ~$1.8B, less ~$2B of capex above depreciation treated as
+                                    # upkeep (tech and store refreshes); the rest of the ~$12B capex above D&A is growth (automation, new
+                                    # stores, e-commerce). Stock pay already inside net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.09                  # [Inference] sales +4-5%, higher-margin ads and membership income lift profit faster
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70                # dividends ~$7.5B + buybacks ~$8B of ~$22B profit
+  holding_years: 5
+  exit_ev_oe: 25                    # [Inference] premium for the best US retailer; now ~48x
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

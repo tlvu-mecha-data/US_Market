@@ -2836,3 +2836,10 @@ Format:
 ## 2026-12-22 — ORCL — Watch, buy price $43.50
 - Biggest risk: Debt-funded AI capex with few large customers
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — WMT (Walmart) — Watch at $37.54 (Duet)
+
+- Decision: Watch. Buy price $37.54 (intrinsic $50.05 less 25%; 20%-a-year price $40.85). Price $121.66 (2026-12-21); ~-2%/yr expected.
+- Why: best big US retailer and grocer; ROE 20-24%, 20c passes (65c tool, ~27c per share); ads and membership lift margins;
+  but ~48x unlevered owner earnings. Capex doubled since FY2021 (automation, stores).
+- Method: unlevered OE ~$21.5B; EV ~$1,032B; growth 9%/7%, exit 25x, MOS 25% (low risk). Webull FY2019-26 + Q3 FY2027.
+- Review on: Q4 FY2027 results (Feb 2027).
