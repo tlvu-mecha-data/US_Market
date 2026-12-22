@@ -1320,7 +1320,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M72 | ~~EVER~~ | internet_platforms | see industry | Duet | done | Watch, buy $19.39 vs $28.67 (~7%/yr) | 2026-12-22 |
 | M73 | ~~OSPN~~ | it_services | see industry | Duet | done | Watch, buy $8.70 vs $26.76 (~-7.5%/yr) | 2026-12-22 |
 | M74 | ~~TASK~~ | it_services | see industry | Duet | done | Watch, buy $4.81 vs $10.08 (~7.5%/yr) | 2026-12-22 |
-| M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | Too hard for now: just sold most of the business; remaining unit has 2 quarters of history; possibly cheap (cash ~$683M vs ~$0.85B value) | 2026-12-22 |
+| M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | Second look 2026-12-22: Watch, buy $3.88 vs $4.65 (~16%/yr; ~20% above buy). Was Too hard for now: just sold most of the business. | 2026-12-22 |
 | M76 | ~~UPWK~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.11 vs $7.19 (~11%/yr) Annual-report check 12-22: buy $5.11 held. | 2026-12-22 |
 | M77 | ~~MITK~~ | tech_hardware | see industry | Duet | done | Watch, buy $7.41 vs $17.57 (~-3%/yr) | 2026-12-22 |
 | M78 | ~~YEXT~~ | it_services | see industry | Duet | done | Too hard: flat revenue, GAAP-profitable only since FY2026 (~10% margin) | 2026-12-22 |
