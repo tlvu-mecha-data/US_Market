@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "IBM"
+name: "International Business Machines Corporation"
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Webull close 2026-12-21"
+notes: "Q3 2026: total debt 63,817 (part funds IBM Financing receivables), cash and investments 11,058 + 1,950 long-term, goodwill 74,916, intangibles 13,603, equity 36,206. 2025 operating cash 13,193, capex 1,738. Non-operating assets 10,000 = [Inference] financing receivables that back financing debt."
+
+market:
+  price: 281.44
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 955
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7013
+  long_term_debt: 56804
+  lease_liabilities: 0
+  cash: 9233
+  short_term_investments: 1825
+  operating_cash_needed: 3000
+  minority_interest: 669
+  non_operating_assets: 11950
+
+history:
+  - {year: 2020, revenue: 55180, net_income: 5590, dividends: 5797, buybacks_net: 0, equity_end: 20580, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 57350, net_income: 5743, dividends: 5869, buybacks_net: 0, equity_end: 18860, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 60480, net_income: 1639, dividends: 5948, buybacks_net: 407, equity_end: 21940, d_and_a: 4802, capex: 1972, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 61847, net_income: 7502, dividends: 6040, buybacks_net: 402, equity_end: 22530, d_and_a: 4396, capex: 1810, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 62740, net_income: 6023, dividends: 6147, buybacks_net: -94, equity_end: 27330, d_and_a: 4667, capex: 1685, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 67557, net_income: 10593, dividends: 6255, buybacks_net: 308, equity_end: 32580, d_and_a: 5021, capex: 1738, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 11500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

@@ -2891,3 +2891,7 @@ Format:
 - Thesis: chip-making consumables tied to wafer starts; record Q3 2026 on AI demand; debt falling from the CMC deal.
 - Biggest risk: price assumes a long boom (39x owner earnings); 20-cent test fails after the debt-funded CMC deal.
 - Write-up: industries/semiconductors/ENTG/research.md (Duet mid/small cap tech lane).
+
+## 2026-12-22 — IBM — Watch, buy price $83.02
+- Biggest risk: Debt and slow growth; growth bought with acquisitions
+- Write-up: see the company folder (Duet tech lane).
