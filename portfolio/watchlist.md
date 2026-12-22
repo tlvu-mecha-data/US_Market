@@ -1214,6 +1214,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MIR](../industries/industrial_machinery/MIR/research.md) | industrial_machinery | tailwind | $20.43 | 2026-12-19 | $5.82 | **$3.49** | 484.9% above | -6.5% | -2.4% | — | EV/OE 57.0x | 2026-12-22 |
 |  | [ICL](../industries/materials/ICL/research.md) | materials | neutral | $4.52 | 2026-12-21 | $3.92 | **$0.77** | 486.7% above | 1.3% | 18.1% | 12.5% | EV/OE 14.6x | 2026-12-21 |
 |  | [PFGC](../industries/business_services/PFGC/research.md) | business_services | neutral | $111.01 | 2026-12-21 | $69.16 | **$18.88** | 488.1% above | -0.2% | 9.1% | 23.9% | EV/OE 28.6x | 2026-12-22 |
+|  | [FNKO](../industries/restaurants_leisure/FNKO/research.md) | restaurants_leisure | neutral | $6.89 | 2026-12-21 | $5.24 | **$1.16** | 491.8% above | -1.4% | — | — | EV/OE 16.4x | 2026-12-22 |
 |  | [OKTA](../industries/software/OKTA/research.md) | software | neutral | $224.23 | 2026-12-21 | $54.09 | **$37.86** | 492.2% above | -20.6% | -0.8% | — | EV/OE 96.3x | 2026-12-22 |
 |  | [KGS](../industries/energy/KGS/research.md) | energy | neutral | $46.75 | 2026-12-19 | $31.03 | **$7.85** | 495.6% above | 1.2% | 3.8% | -12.0% | EV/OE 20.3x | 2026-12-22 |
 |  | [CSX](../industries/transportation/CSX/research.md) | transportation | neutral | $47.20 | 2026-12-17 | $16.18 | **$7.88** | 498.8% above | -6.0% | 28.2% | — | EV/OE 40.4x | 2026-12-18 |
