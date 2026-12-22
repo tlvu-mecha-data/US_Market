@@ -928,6 +928,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [P](../industries/tech_hardware/P/research.md) | tech_hardware | tailwind | $137.17 | 2026-12-21 | $25.39 | **$16.51** | 731.1% above | -23.6% | 9.7% | — | EV/OE 157.4x | 2026-12-22 |
 |  | [T](../industries/telecom_cable/T/research.md) | telecom_cable | headwind | $23.57 | 2026-12-21 | $15.31 | **$2.83** | 734.2% above | 5.3% | 10.7% | — | EV/OE 16.1x | 2026-12-21 |
 |  | [GXO](../industries/transportation/GXO/research.md) | transportation | neutral | $56.15 | 2026-12-19 | $27.18 | **$6.51** | 762.4% above | -3.8% | 5.4% | -17.0% | EV/OE 26.0x | 2026-12-22 |
+|  | [KHC](../industries/food_household/KHC/research.md) | food_household | headwind | $23.54 | 2026-12-21 | $13.77 | **$2.67** | 783.0% above | -0.4% | 1.3% | — | EV/OE 15.1x | 2026-12-22 |
 |  | [KMI](../industries/energy/KMI/research.md) | energy | neutral | $33.10 | 2026-12-21 | $15.53 | **$3.56** | 829.6% above | -3.2% | 8.1% | — | EV/OE 23.1x | 2026-12-21 |
 |  | [ORA](../industries/utilities/ORA/research.md) | utilities | tailwind | $91.14 | 2026-12-19 | $12.66 | **$8.86** | 928.6% above | -1.7% | 4.5% | 3.9% | P/B 2.13x | 2026-12-22 |
 |  | [AMRX](../industries/pharma_biotech/AMRX/research.md) | pharma_biotech | neutral | $21.84 | 2026-12-21 | $12.72 | **$1.97** | 1006.2% above | -3.6% | — | — | EV/OE 21.7x | 2026-12-22 |

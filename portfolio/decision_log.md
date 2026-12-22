@@ -6014,3 +6014,9 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Price $38.92 (Webull close 2026-12-19), TTM EPS $2.67 (14.6x), book $33.33/share (1.17x), 3.4% yield. Expected ~7.3%/yr.
 - ROE fell from 10-13% to 6-8% after 2022 (long bonds bought in 2021); 20c test fails (EPS below 2020).
 - Main risk: slow margin recovery and integrating the 2025 Texas acquisition. Write-up: industries/banks/GBCI/.
+## 2026-12-22 — KHC (The Kraft Heinz Company) — Watch at $2.67 (Duet)
+- Decision: Watch, high risk. Buy price $2.67 vs $23.54 (Dec 21 close); ~0% a year at today's price; intrinsic ~$14.
+- Why: ~$2.5B adjusted profit but $18B debt; volumes slipping, adjusted operating income -16-18% in 2026, $7.4B write-downs, split paused; 20c n/a (paid out more than earned).
+- Method: unlevered owner earnings ~$3.0B, EV/OE 15x, growth -1% then 2%, exit 11x, MOS 40%.
+- Review on: 2026 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "KHC"
+name: "The Kraft Heinz Company"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # brands losing volume, $7.4B write-downs in 2026, $18B debt, split into two companies paused; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance sheet; Kraft Heinz Q3 2026 results release (via Webull news, Oct 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). 2025: net sales $24.9B, net loss $5.85B ($9.4B write-downs). Q3 2026: net sales $6.10B (-1.1% organic, volume -1.1); adjusted operating income $939M (-15%); adjusted EPS $0.53; GAAP EPS $0.46; YTD free cash flow $2.4B [Reference]. 2026 guide: organic sales -0.5% to -1.25%, adjusted operating income -16% to -18% (includes ~$700M more spending on brands), adjusted EPS $2.07-2.13, interest ~$890M [Reference]. Write-downs 2026 YTD $7.44B. Separation into two public companies announced 2025 is paused [Reference]. No buybacks in 2026; dividend $1.60/share. Berkshire Hathaway owns ~27% [Inference: public filings, not checked here]."
+
+market:
+  price: 23.54
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1186
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 918
+  long_term_debt: 17085
+  lease_liabilities: 600        # [Inference] operating leases, not split out by Webull
+  cash: 1888
+  short_term_investments: 16
+  operating_cash_needed: 500
+  minority_interest: 115
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull). Big write-downs in 2018 ($16.4B), 2020, 2024, 2025 and 2026.
+history:
+  - {year: 2018, revenue: 26268, net_income: -10192, dividends: 3183, buybacks_net: 0, equity_end: 51655, d_and_a: 983, capex: 826, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 24977, net_income: 1935, dividends: 1953, buybacks_net: 0, equity_end: 51666, d_and_a: 994, capex: 768, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 26185, net_income: 356, dividends: 1958, buybacks_net: 0, equity_end: 50147, d_and_a: 969, capex: 596, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 26042, net_income: 1012, dividends: 1959, buybacks_net: 0, equity_end: 49300, d_and_a: 910, capex: 905, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 26485, net_income: 2363, dividends: 1960, buybacks_net: 0, equity_end: 48720, d_and_a: 933, capex: 916, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 26640, net_income: 2855, dividends: 1965, buybacks_net: 455, equity_end: 49605, d_and_a: 961, capex: 1013, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 25846, net_income: 2744, dividends: 1931, buybacks_net: 988, equity_end: 49720, d_and_a: 948, capex: 1164, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 24942, net_income: -5846, dividends: 1898, buybacks_net: 436, equity_end: 41700, d_and_a: 968, capex: 801, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3000   # UNLEVERED [Inference]. 2026 adjusted EPS ~$2.10 x 1,186m = ~$2.49B; plus after-tax interest ~$0.68B (debt in EV);
+                                    # less ~$0.15B for restructuring that recurs; capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: -0.01                 # [Inference] volumes slipping, more brand spending
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # dividend ~75% of adjusted profit plus some buybacks
+  holding_years: 5
+  exit_ev_oe: 11                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
