@@ -11856,3 +11856,6 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 - Buy $69.87 held; company ROE 13.9% (nine months 2026) vs our ~9-10% means Webull book likely includes hybrid capital; book basis still unconfirmed.
 
+
+## 2026-12-22 — GSHD (Goosehead Insurance) — second look: Watch, buy $17.86 (was Too hard) (Duet)
+- Valued on owner earnings (~$60m for all holders after stock pay, normal tax and growth capex) instead of negative book; growth 10%, exit 20x. EV ~30x owner earnings; ~5%/yr at $40.06 (Webull close 2026-12-22). Write-up: industries/insurance/GSHD/.

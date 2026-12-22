@@ -3,19 +3,22 @@
 ticker: GSHD
 name: Goosehead Insurance, Inc.
 industry: insurance
-type: financial
-status: too_hard
-too_hard_reason: Book value is negative after a debt-funded special dividend, so the bank and insurer method doesn't apply; it is a fast-growing franchise insurance agency whose reported EPS is cut by an
-  Up-C structure and big stock pay, and its value rests on how long franchise renewals keep growing. Needs an owner-earnings study from its filings before a buy price.
+type: operating
+status: watch
+too_hard_reason: ''
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
 notes: '2025 diluted EPS $1.04 (38x), operating cash flow per share $2.51 (16x), book -$3.16/share per Webull snapshot. Operating cash flow per share rose every year: $0.59 (2019) to $2.51 (2025). Debt
-  was more than total assets at end-2025 (Webull debt-to-assets 1.39).'
+  was more than total assets at end-2025 (Webull debt-to-assets 1.39). Second look (Dec 22): valued on owner earnings instead of book. Operating income for the four quarters to June 2026 was ~$94m (after
+  stock pay) on revenue of ~$402m; taxed at a normal ~25% that is ~$70m, less ~$10m of capex above depreciation, so owner earnings ~$60m for all holders [Inference]. Shares 37.5m include the founders''
+  partnership units (diluted average 35.7-38.0m in recent quarters) [Inference]. June 2026: debt $317m, cash $24m; it borrowed ~$205m in 2025 and paid a $146m special dividend. EV ~$1.8bn is ~30x owner
+  earnings.'
 market:
   price: 40.06
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 37.5
 history:
@@ -61,13 +64,27 @@ history:
   dividends: 0
   buybacks_net: null
   equity_end: -2.61
-financial:
-  bvps: 0.5
-  sustainable_roe: 0.2
-  retention: 0.5
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 317
+  lease_liabilities: 0
+  cash: 24
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 60
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 2.0
+  reinvestment_roic: null
+  payout_ratio: 0.8
   holding_years: 5
+  exit_ev_oe: 20
   target_return: 0.2
-  margin_of_safety: 0.4
+  margin_of_safety: 0.3
+  buy_price_override: null

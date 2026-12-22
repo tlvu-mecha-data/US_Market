@@ -1898,7 +1898,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-141 | ~~WAFD~~ | banks | neutral | Duet | done | Done 2026-12-22: Too hard after filing check (pending all-stock merger with EverBank; holders would own ~41%). Standalone paper buy $22.30 vs $23.57 on Dec 22 | 2026-12-22 |
 | FM-142 | ~~WD~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (earnings collapsed, large charges; paper buy $29.81) | 2026-12-22 |
 | FM-143 | ~~BHF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (variable annuities; paper buy $20.58) | 2026-12-22 |
-| FM-144 | ~~GSHD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Too hard (negative book; needs owner-earnings study) | 2026-12-22 |
+| FM-144 | ~~GSHD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy $17.86 after second look on owner earnings (~5%/yr at $40.06 on Dec 22); was Too hard | 2026-12-22 |
 | FM-145 | ~~CASH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy $50.36 (~13.7%/yr at $63.86 on Dec 22); filing check of FY2026 10-K: no change, but 2025 amended reports to look into | 2026-12-22 |
 | FM-146 | ~~HAFC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.35 (~10%/yr at $27.35 on Dec 22); filing check found no change | 2026-12-22 |
 | FM-147 | ~~AMSF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy $12.80 (~12%/yr at $17.55 on Dec 22, down 9.4% that day with no news) | 2026-12-22 |

@@ -4,13 +4,13 @@
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
-| Status | Too hard |
-| Intrinsic value (USD/share) | $1.21 (10% discount rate, normal-cycle ROE 20.0%) |
-| Buy price (USD/share) | **$0.73** (price $40.06 on 2026-12-19; 20%-a-year price $0.82) |
-| Risk / margin of safety | high, 40% |
+| Status | Watch |
+| Intrinsic value (USD/share) | $27.48 (10% discount rate, owner earnings $60m, exit 20x EV/OE) |
+| Buy price (USD/share) | **$17.86** (price $40.06 on 2026-12-22; 20%-a-year price $17.86) |
+| Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 99.4% |
-| $ earned per $1 retained (per share, last 5y) | 22.7% — not meaningful: negative book; special dividends funded with debt. |
-| Expected return at today's price | -46.5% a year |
+| $ earned per $1 retained (per share, last 5y) | 22.7% — not meaningful on book: negative after debt-funded payouts. Operating cash flow per share grew from $0.59 (2019) to $2.51 (2025). |
+| Expected return at today's price | 4.9% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
@@ -28,7 +28,7 @@
 [Inference] Carrier pullbacks; franchise churn; debt taken on for payouts; heavy stock pay.
 
 ## 5. Valuation
-Too hard for now; the paper buy price in valuation.md comes from placeholder inputs and means nothing. Expected return at today's price: -46.5% a year, against the 20% target.
+EV / owner earnings: ~$60m, growth 10% a year (franchise renewals and new agents; quarterly revenue rose from $90m to $113m between Sept 2025 and June 2026), exit 20x, 80% returned, 30% margin of safety. Expected return at today's price: 4.9% a year, against the 20% target.
 
 ## 6. Decision
-**Too hard**: Book value is negative after a debt-funded special dividend, so the bank and insurer method doesn't apply; it is a fast-growing franchise insurance agency whose reported EPS is cut by an Up-C structure and big stock pay, and its value rests on how long franchise renewals keep growing. Needs an owner-earnings study from its filings before a buy price.
+**Watch, buy price $17.86** (price $40.06 is 124% above).
