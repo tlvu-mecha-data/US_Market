@@ -1362,6 +1362,6 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-24 | ~~ITUB~~ | banks | neutral | Duet | done | Largest Brazilian bank listed in the US. | 2026-12-22 |
 | 83-25 | ~~AFRM~~ | consumer_finance | neutral | Duet | done | Too hard: unpredictable, first profit FY2026 | 2026-12-22 |
 | 83-26 | ~~SOFI~~ | consumer_finance | neutral | Duet | done | Already done earlier the same day under row FM-04 (Too hard); that write-up kept. | 2026-12-22 |
-| 83-27 | OWL | asset_managers_brokers | neutral | Duet | in progress | Large US-listed, no deep dive yet: Blue Owl Capital, $15B | 2026-12-22 |
-| 83-28 | WPC | real_estate | neutral | Duet | open | Large US-listed, no deep dive yet: W. P. Carey (net-lease REIT), $15B | 2026-12-22 |
+| 83-27 | ~~OWL~~ | asset_managers_brokers | neutral | Duet | done | Large alternative manager not in the S&P 500. | 2026-12-22 |
+| 83-28 | WPC | real_estate | neutral | Duet | in progress | Large US-listed, no deep dive yet: W. P. Carey (net-lease REIT), $15B | 2026-12-22 |
 | 83-29 | CG | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Carlyle Group, $13B | 2026-12-22 |

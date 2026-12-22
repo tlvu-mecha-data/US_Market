@@ -6753,3 +6753,10 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 - Revisit: Two years of GAAP operating margin above ~12%.
 ## 2026-12-22 — TAK (Takeda) — Watch at $3.27 (Duet foreign lane)
 - Price $21.23; ~20x owner earnings ~$4.7bn; FY2026 loss after write-offs; net debt ~$26bn. ~-4%/yr.
+
+## 2026-12-22 — OWL (Blue Owl Capital Inc.) — Watch at $7.90 (Duet)
+
+- Decision: Watch. Buy price $7.90. Price $9.53; ~17.6/yr expected.
+- Why: Close: ~17% above buy price, ~18% a year; private-credit risk.
+- Method: EV / distributable earnings less stock pay
+- Review on: next annual results (early 2027).
