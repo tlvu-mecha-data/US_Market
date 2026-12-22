@@ -1,0 +1,82 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HR
+name: Healthcare Realty Trust Incorporated
+industry: real_estate
+type: operating
+status: rejected
+too_hard_reason: 'Poor per-share economics: cash flow per share down ~27% since 2020, value-destroying 2022 merger, heavy leasing capital; even on generous owner earnings the stock returns ~1% a year (paper
+  buy price $2.68).'
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS -$0.14 (write-downs). Owner earnings [Inference] ~$560m before interest = adjusted FFO after recurring capex of roughly $1.15 a share [Reference] x ~344m shares and units + ~$177m interest
+  paid. A cash-flow check (operating cash flow $457m + interest $177m - ~$180m leasing capital) gives only ~$450m, so this is generous.77 (2020) to $1.30 (2025). Dividend cut in 2025 [Reference].
+market:
+  price: 20.21
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 344
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.24
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 14.52
+- year: 2021
+  revenue: null
+  net_income: 0.44
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 14.23
+- year: 2022
+  revenue: null
+  net_income: 0.15
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 19.89
+- year: 2023
+  revenue: null
+  net_income: -0.74
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 17.91
+- year: 2024
+  revenue: null
+  net_income: -1.81
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 14.93
+- year: 2025
+  revenue: null
+  net_income: -0.71
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 13.13
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 4324
+  lease_liabilities: 0
+  cash: 17
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 560
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
