@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FNB
+name: F.N.B. Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $1.69 (8.9x), book $19.42/share (0.77x), dividend $0.48 (3.2%). ROE on start-of-year book 5.7-8.7% 2016-25 (~7.8% average), held down by goodwill from many share-issuing acquisitions (Yadkin
+  2017, Howard 2022, UB Bancorp 2022). EPS $0.78 (2016) to $1.56 (2025), $1.69 TTM. Price near its 52-week low ($14.64). Normal ROE 9.5% given 2025-26 improvement.
+market:
+  price: 15.03
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 351
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.78
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 12.18
+- year: 2017
+  revenue: null
+  net_income: 0.63
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 13.63
+- year: 2018
+  revenue: null
+  net_income: 1.12
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 14.21
+- year: 2019
+  revenue: null
+  net_income: 1.16
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 15.02
+- year: 2020
+  revenue: null
+  net_income: 0.85
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 15.42
+- year: 2021
+  revenue: null
+  net_income: 1.23
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 16.15
+- year: 2022
+  revenue: null
+  net_income: 1.22
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 15.68
+- year: 2023
+  revenue: null
+  net_income: 1.31
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 16.86
+- year: 2024
+  revenue: null
+  net_income: 1.27
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 17.52
+- year: 2025
+  revenue: null
+  net_income: 1.56
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 18.92
+financial:
+  bvps: 19.42
+  sustainable_roe: 0.095
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.95
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

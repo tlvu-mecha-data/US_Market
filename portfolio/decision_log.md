@@ -5869,3 +5869,8 @@ Watch, buy price $15.62 vs $42.91 (Dec 21 close). BVPS $19.96, ROE ~10.5%, 2026 
 - Method: EV/owner earnings ~$45M; EV $1.22B = 27.2x; growth 7%/5%, exit 16x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — FNB (F.N.B. Corporation) — Watch, buy price $12.08 (Duet)
+- Price $15.03 (Webull close 2026-12-19), TTM EPS $1.69 (8.9x), book $19.42/share (0.77x), 3.2% yield. Expected ~14.5%/yr.
+- ROE ~8-9% on goodwill-heavy book; 20c test borderline pass (~20c). Near its 52-week low.
+- Main risk: commercial real estate loans and more share-issuing acquisitions. Write-up: industries/banks/FNB/.
