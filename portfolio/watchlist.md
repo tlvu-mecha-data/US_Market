@@ -761,6 +761,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ALC](../industries/medical_devices/ALC/research.md) | medical_devices | tailwind | $76.80 | 2026-12-21 | $58.42 | **$30.00** | 156.0% above | 0.7% | — | — | EV/OE 23.6x | 2026-12-22 |
 |  | [CMC](../industries/materials/CMC/research.md) | materials | headwind | $58.21 | 2026-12-19 | $54.67 | **$22.70** | 156.5% above | 5.2% | 21.3% | 12.1% | EV/OE 14.1x | 2026-12-22 |
 |  | [DCI](../industries/industrial_machinery/DCI/research.md) | industrial_machinery | tailwind | $86.19 | 2026-12-17 | $54.92 | **$33.56** | 156.8% above | 0.8% | 29.6% | 42.4% | EV/OE 24.5x | 2026-12-18 |
+|  | [SU](../industries/energy/SU/research.md) | energy | neutral | $66.55 | 2026-12-21 | $42.84 | **$25.91** | 156.9% above | -1.7% | — | — | EV/OE 17.5x | 2026-12-22 |
 |  | [FFIV](../industries/tech_hardware/FFIV/research.md) | tech_hardware | neutral | $453.54 | 2026-12-21 | $252.12 | **$176.48** | 157.0% above | -4.1% | 19.5% | 110.2% | EV/OE 32.5x | 2026-12-22 |
 |  | [AGX](../industries/building_construction/AGX/research.md) | building_construction | tailwind | $380.25 | 2026-12-19 | $227.48 | **$147.86** | 157.2% above | -4.9% | 21.2% | 80.6% | EV/OE 35.1x | 2026-12-22 |
 |  | [FWRG](../industries/restaurants_leisure/FWRG/research.md) | restaurants_leisure | neutral | $14.32 | 2026-12-21 | $18.63 | **$5.57** | 157.3% above | 5.6% | 3.2% | — | EV/OE 18.3x | 2026-12-22 |

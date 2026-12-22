@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Suncor reports in CAD; converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17, same rate as CNQ, ENB, CNI).
+ticker: "SU"
+name: "Suncor Energy Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # integrated oil sands (mining, upgrading, in-situ) + four refineries + Petro-Canada stations; 2020-22
+                           # safety and reliability problems turned around under CEO Rich Kruger (2023-); oil price and cracks; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Suncor Q3 2026 results (3 Nov 2026, via Finviz; 6-K on sec.gov); Webull close 2026-12-21. FX 1.4449 CAD/USD."
+notes: "Q3 2026 adjusted operating earnings C$4.63B (C$3.97/share), record adjusted funds from operations C$6.71B, free funds flow C$5.20B, capex C$1.51B; YTD AFFO C$16.1B. Company net debt C$1.75B at 30 Sep 2026 (from C$6.34B at end-2025); Webull debt incl. leases C$14.4B less cash C$8.0B = C$6.4B used here (conservative; TODO reconcile). Buybacks C$750M/month from Oct 2026 (~C$5.5B in 2026); dividend +10% to C$0.66/qtr. Upstream 852.5 kbbl/d; refinery utilisation 95%. Offshore (East Coast) sale with C$1.08B impairment. Shares down from 1.56B (2019) to 1.16B."
+
+market:
+  price: 66.55
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 1158
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CAD converted at 1.4449"
+  short_term_debt: 879
+  long_term_debt: 6361
+  lease_liabilities: 2752
+  cash: 5537
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0          # asset retirement provisions (~C$11B in other liabilities) not counted (TODO)
+
+history:
+  - {year: 2019, revenue: 26537, net_income: 2006, dividends: 1809, buybacks_net: 1512, equity_end: , d_and_a: 4384, capex: 3847, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 17068, net_income: -2989, dividends: 1156, buybacks_net: 192, equity_end: , d_and_a: 5056, capex: 2717, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 27083, net_income: 2851, dividends: 1073, buybacks_net: 1589, equity_end: , d_and_a: 4165, capex: 3152, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 40374, net_income: 6282, dividends: 1797, buybacks_net: 3211, equity_end: , d_and_a: 6081, capex: 3543, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 33976, net_income: 5741, dividends: 1903, buybacks_net: 1416, equity_end: , d_and_a: 4454, capex: 4108, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 35081, net_income: 4164, dividends: 1940, buybacks_net: 1746, equity_end: , d_and_a: 4813, capex: 4487, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 33849, net_income: 4096, dividends: 1944, buybacks_net: 2040, equity_end: , d_and_a: 4786, capex: 4053, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4650  # [Inference] mid-cycle (~US$66 WTI, normal cracks), unlevered: net income 2024-25 ~C$6.0B at
+                                   # US$65-76 WTI (Webull normalized EPS C$4.82-4.92) + ~C$0.7B after-tax interest ≈ C$6.7B ≈ US$4.65B.
+                                   # Capex ~C$6B vs D&A ~C$6.9B. Q3 2026 run-rate (~C$18B/yr) reflects ~$85 WTI and wide cracks.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.03                 # [Inference] lower costs, refinery capacity +10%, buybacks; little volume growth
+  growth_6_10: 0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
