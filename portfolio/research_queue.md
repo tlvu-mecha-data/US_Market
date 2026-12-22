@@ -648,18 +648,18 @@ below are free for whichever worker runs out first (rule 5).
 | IM-189 | ~~DNOW~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard for now (big recent merger): pipe, valve and fitting distributor for energy; merged with MRC Global in 2025 (shares ~107M to ~180M); 2025 loss (-$89M incl. ~$211M charges); profitable 2022-24; no deep dive | 2026-12-22 |
 | IM-190 | ~~TALO~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (poor record, heavy issuance): Gulf of Mexico oil producer; net loss in 4 of 6 years 2020-25 incl. -$494M (2025 write-downs); shares ~68M to ~175M; no deep dive | 2026-12-22 |
 | IM-191 | ~~BTU~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.66 (price $16.36, ~10.2%/yr). Coal (US thermal, Australian met); ~7x normalized owner earnings after counting closing liabilities; headwind | 2026-12-22 |
-| IM-192 | NGL | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-193 | ULCC | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-192 | ~~NGL~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (poor record, negative equity): crude, water and liquids logistics partnership; net loss in the last fiscal year (EPS -$2.93) and TTM (-$3.38); book value negative; ~$1.9B; no deep dive | 2026-12-22 |
+| IM-193 | ~~ULCC~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (losses, thin equity): ultra-low-cost airline Frontier; net loss last year (EPS -$0.60) and TTM (-$1.80); book value $0.16 a share; ~$1.9B; no deep dive | 2026-12-22 |
 | IM-194 | ~~AMR~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $111.24 (price $142.33, ~12.6%/yr). Met coal; no debt, shares cut by a third since 2022; ~6x normalized owner earnings | 2026-12-22 |
 | IM-195 | ~~WKC~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.40 (price $35.03, ~1.8%/yr). Fuel distributor on ~0.2-0.3% margins; 2025 loss from ~$758M write-downs; ~14x owner earnings | 2026-12-22 |
-| IM-196 | DNN | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-197 | NEXT | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-196 | ~~DNN~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue yet): Canadian uranium developer (Wheeler River, Phoenix project); losses every year, ~600x sales; ~$1.8B; no deep dive | 2026-12-22 |
+| IM-197 | ~~NEXT~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue yet): LNG export terminal under construction (Rio Grande LNG, Texas); losses, heavy project debt; ~$1.8B equity; no deep dive | 2026-12-22 |
 | IM-198 | ~~MTX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.97 (price $55.03, ~2.1%/yr). Industrial minerals; 2025 loss from a ~$215M talc claims charge; ~14x owner earnings | 2026-12-22 |
 | IM-199 | CC | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-200 | UUUU | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-200 | ~~UUUU~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no record of profit): uranium, vanadium and rare-earth producer and developer; losses (EPS TTM -$0.47), ~13.5x sales; ~$1.6B; no deep dive | 2026-12-22 |
 | IM-201 | WERN | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-202 | JBLU | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-203 | SMR | electrical_equipment | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-203 | ~~SMR~~ | electrical_equipment | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue to speak of): small modular nuclear reactor designer; losses every year, ~440x sales; ~$1.2B; no deep dive | 2026-12-22 |
 | IM-204 | NBR | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | IM-205 | RES | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |

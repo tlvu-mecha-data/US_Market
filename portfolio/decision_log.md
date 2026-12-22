@@ -9356,3 +9356,20 @@ WKC (World Kinect, formerly World Fuel Services; aviation, marine and land fuel 
 - Price $15.75 (Webull 2026-12-22). Small medical-office REIT, ~13x owner earnings; dividend cut Q3 2026. Expected ~6%/yr.
 - Main risk: more tenants failing to pay.
 - Write-up: industries/real_estate/CHCT/.
+## 2026-12-22 — NGL — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+NGL Energy Partners (crude oil logistics, produced-water disposal in the Permian, liquids marketing). Too hard: losses to common units (EPS -$2.93 last fiscal year, TTM -$3.38, Webull snapshot) after preferred distributions; common equity negative (-$0.22 a unit); heavy debt. Price $15.70 (Dec 21 close), ~$1.9B.
+
+## 2026-12-22 — ULCC — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Frontier Group (ultra-low-cost airline). Too hard: losses (EPS -$0.60 last fiscal year, TTM -$1.80, Webull snapshot) and almost no equity (book $0.16 a share, price ~50x book); heavy aircraft lease commitments. Price $8.33 (Dec 21 close), ~$1.9B.
+
+## 2026-12-22 — DNN — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Denison Mines (Saskatchewan uranium; Phoenix in-situ project at Wheeler River in development). Too hard: no meaningful revenue and losses every year (EPS -$0.18 last fiscal year, Webull snapshot); value rests on a mine not yet built and on uranium prices. Price $1.98 (Dec 21 close), ~$1.8B.
+
+## 2026-12-22 — NEXT — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+NextDecade (building the Rio Grande LNG export terminal in Brownsville, Texas). Too hard: no operating revenue yet and losses (EPS -$1.17 last fiscal year, Webull snapshot); returns depend on finishing a multi-billion-dollar project on time and on partners' shares of the cash. Price $6.49 (Dec 21 close), ~$1.8B.
+
+## 2026-12-22 — UUUU — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Energy Fuels (US uranium mills and mines, rare-earth processing, heavy-mineral sands projects). Too hard: losses (EPS -$0.38 last fiscal year, TTM -$0.47, Webull snapshot); price ~13.5x sales. Price $5.82 (Dec 21 close), ~$1.6B.
+
+## 2026-12-22 — SMR — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+NuScale Power (small modular nuclear reactor design; no plant yet built). Too hard: tiny revenue (~440x sales) and losses every year (EPS -$2.17 last fiscal year, Webull snapshot); value depends on first orders and on building the first plants. Price $3.01 (Dec 21 close), ~$1.2B.
