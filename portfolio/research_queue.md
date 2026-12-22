@@ -1041,7 +1041,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-120 | ~~HAYW~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $8.14 (price $14.92, ~7%/yr) Stock pay fix 12-22: buy $8.14 → $8.88. Filing check 12-22: buy $8.88 → $8.88. | 2026-12-22 |
 | IMS-121 | ~~AGX~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $156.91 (price $380.25, ~-5%/yr) | 2026-12-22 |
 | IMS-122 | ~~CPK~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $46.26 (price $130.94, ~4.5%/yr) | 2026-12-22 |
-| IMS-123 | ~~BDC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $44.01 (price $105.56, ~8.7%/yr; Ruckus deal) Stock pay fix 12-22: buy $44.01 → $52.73. | 2026-12-22 |
+| IMS-123 | ~~BDC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $44.01 (price $105.56, ~8.7%/yr; Ruckus deal) Stock pay fix 12-22: buy $44.01 → $50.85. | 2026-12-22 |
 | IMS-124 | ~~ARLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: coal miner, loss 2020, profit swings; no deep dive | 2026-12-22 |
 | IMS-125 | ~~WFRD~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: 2019 bankruptcy, losses 2020-21, sales falling; no deep dive | 2026-12-22 |
 | IMS-126 | ~~NOG~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas stakes, losses 2020 and TTM, write-downs; no deep dive | 2026-12-22 |

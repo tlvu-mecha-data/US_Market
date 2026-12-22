@@ -56,3 +56,9 @@ cheap, with integration risk. Buy price $44.01; re-check after two more quarters
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction is removed: ~$640M x 0.79 = ~$506M, ~$495M used with the same small haircut as before (was $460M).
 
 Result: buy price $44.01 → $52.73 (intrinsic $123.89 → $138.68; return at today's price 8.7% → 10.6%).
+
+## Filing check (2026-12-22, Duet)
+
+Filing check 2026-12-22: the Q3 2026 release shows $114M of long-term operating lease liabilities (current part not shown) outside the debt line; added as debt, with ~$6M after-tax lease interest added back. Debt $3,050M and cash $381M match. Adjusted diluted shares 39.45M (was 39.1M). Q4 2026 guidance: adjusted EPS $2.20-2.35 (Q3 $2.26), revenue $960-980M [Reference: Q3 2026 release via Earnings Whispers].
+
+Result: buy price $52.73 → $50.85 (intrinsic $138.68 → $137.08; return at today's price 10.6% → 10.3%).

@@ -10715,3 +10715,6 @@ H1 2026 6-K: operating income $43.3M, double H1 2025. Normal operating profit se
 
 ## 2026-12-22 — PATH — annual-report check (Duet)
 - Checked against the FY2026 annual results (year to Jan 31, 2026; Mar 11, 2026; same figures as the 10-K): revenue $1,611M, GAAP operating profit $57M after $291M stock pay, net income $282M lifted by interest and a tax benefit, free cash flow $372M; cash and marketable securities $1.69B, no debt; diluted shares 544.9M for FY2026, 530.2M in Q3 FY2027 after $329M of buybacks (used). TTM GAAP operating profit to Oct 2026 is $219.8M (80.3, 28.0, 31.6, 79.9 by quarter), as modelled. Buy price $6.18 held.
+
+## 2026-12-22 — BDC filing check (Duet)
+- $114M operating leases added, shares 39.45M; buy price $52.73 → $50.85 (price $105.56, ~10.3%/yr).
