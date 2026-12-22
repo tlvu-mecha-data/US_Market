@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ALAB"
+name: "Astera Labs, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # chips that link AI processors, memory and switches inside servers (PCIe/CXL retimers, switches);
+                           # public since 2024; very fast growth tied to a few hyperscalers and Nvidia platforms
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). GAAP losses in 2023-24 (IPO-year stock pay), profitable since 2025. Q3 2026 GAAP operating margin 30.6% after stock pay; revenue +~116% y/y TTM. Owner earnings use the Q3 2026 run-rate, not the TTM, because growth is so fast. Q2 2026 net income includes a $50M tax benefit."
+
+market:
+  price: 206.28            # Webull intraday 2026-12-22 (down 8.1% on the day; 52-week range $97.89-$499.48)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 184.1  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 209.4
+  short_term_investments: 1168.8
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 115.8, net_income: -26.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 396.3, net_income: -83.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 852.5, net_income: 219.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600 # UNLEVERED. Q3 2026 GAAP operating profit $179M x 4 = ~$716M x (1 - 15% tax) = ~$610M;
+                                 # capex about equal to depreciation [Inference]. TTM would be ~$340M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.25               # [Inference] AI server connectivity demand; revenue more than doubled in 2025 and again TTM
+  growth_6_10: 0.10
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3              # no buybacks or dividend yet; reinvesting
+  holding_years: 5
+  exit_ev_oe: 22                 # [Guess] still-growing chip company in year 5
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

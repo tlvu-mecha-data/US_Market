@@ -5645,3 +5645,7 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
   as Chevron slows drilling; $3.6B debt, equity near zero after buybacks.
 - Method: EV/owner earnings ~$830M on all 206M shares and units; EV ~$9.8B = ~11.8x; growth 2%, exit 10x, MOS 35%.
 - Review on: Q4 2026 results (Jan 2027).
+## 2026-12-22 — ALAB (Astera Labs) — Watch, buy price $91.80 (Duet)
+- Price $206.28 (Webull 2026-12-22). Run-rate owner earnings ~$600M; EV ~$36.7B (~61x); net cash. Expected ~3%/yr even at 25% growth.
+- Main risk: AI server orders slowing or customers designing their own parts. High risk, 40% MOS.
+- Write-up: industries/semiconductors/ALAB/.
