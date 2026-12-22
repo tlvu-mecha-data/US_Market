@@ -9391,3 +9391,27 @@ Nabors Industries (international and US land drilling rigs, drilling tech; bough
 JetBlue Airways. Too hard: net loss every year since 2020 (EPS -$1.66 last fiscal year, TTM -$2.68, Webull snapshot), heavy debt after pandemic borrowing, failed Spirit merger (2024). Price $3.41 (Dec 21 close), ~$1.3B.
 ## 2026-12-22 — WEST — Too hard (Duet, loss-making staples pass)
 WEST (Westrock Coffee Company). Too hard: Losses every year since listing; 06M debt plus 73M preferred; interest more than its best operating profit. Not valued. Source: Webull. Details: industries/beverages/WEST/.
+
+## 2026-12-22 — AIV — Too hard (Duet)
+- AIV: Too hard. Being liquidated; worth only its remaining payouts, which outsiders can't pin down.
+- Revisit: no revisit; company is winding up.
+
+## 2026-12-22 — NLOP — Too hard (Duet)
+- NLOP: Too hard. Office wind-down vehicle; value is future sale prices.
+- Revisit: no revisit; set up to sell itself off.
+
+## 2026-12-22 — TRC — Too hard (Duet)
+- TRC: Too hard. Land company whose value rests on approvals and building decades away.
+- Revisit: if its housing communities start selling lots on a steady basis.
+
+## 2026-12-22 — ALCO — Too hard (Duet)
+- ALCO: Too hard. Citrus grower turning landowner; earnings come from uneven land sales.
+- Revisit: after two years of results under the new land plan.
+
+## 2026-12-22 — TCI — Too hard (Duet)
+- TCI: Too hard. Controlled company with heavy related-party dealings and almost no float.
+- Revisit: no revisit planned; minority holders have little say.
+
+## 2026-12-22 — ARL — Too hard (Duet)
+- ARL: Too hard. Holding company on top of TCI; same related-party and float problems.
+- Revisit: no revisit planned; minority holders have little say.
