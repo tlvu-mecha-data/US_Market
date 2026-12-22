@@ -1345,8 +1345,8 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-20 | ~~NU~~ | banks | neutral | Duet | done | Largest Latin American digital bank, US-listed. | 2026-12-22 |
 | 83-21 | ~~DB~~ | banks | neutral | Duet | done | Too hard: open BaFin AML order, prosecutor probe | 2026-12-22 |
 | 83-22 | ~~TRI~~ | financial_data_exchanges | neutral | Duet | done | Large data and software company, US-listed, not in the S&P 500. | 2026-12-22 |
-| 83-23 | SLF | insurance | neutral | Duet | in progress | Large US-listed, no deep dive yet: Sun Life (Canada), $38B | 2026-12-22 |
-| 83-24 | ITUB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Itau Unibanco (Brazil, ADR) | 2026-12-22 |
+| 83-23 | ~~SLF~~ | insurance | neutral | Duet | done | Large Canadian life insurer. | 2026-12-22 |
+| 83-24 | ITUB | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Itau Unibanco (Brazil, ADR) | 2026-12-22 |
 | 83-25 | AFRM | consumer_finance | neutral | Duet | open | Large US-listed, no deep dive yet: Affirm (buy now pay later), $23B | 2026-12-22 |
 | 83-26 | SOFI | consumer_finance | neutral | Duet | open | Large US-listed, no deep dive yet: SoFi Technologies, $17B | 2026-12-22 |
 | 83-27 | OWL | asset_managers_brokers | neutral | Duet | open | Large US-listed, no deep dive yet: Blue Owl Capital, $15B | 2026-12-22 |

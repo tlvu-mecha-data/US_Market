@@ -6612,3 +6612,10 @@ Watch, buy price $103.34 vs $232.15 (Dec 21 close). Unlevered owner earnings ~$6
 ## 2026-12-22 — ECHO — Too hard (Duet)
 - Price ~$99 (Webull 2026-12-22). Spectrum sales and deconsolidation make past results useless; value depends on stakes and cash, not on an operating business we can measure.
 - Revisit: A full year of results after the asset sales, with the value of the stakes it holds disclosed.
+
+## 2026-12-22 — SLF (Sun Life Financial Inc.) — Watch at $38.67 (Duet)
+
+- Decision: Watch. Buy price $38.67. Price $67.715; ~6.3/yr expected.
+- Why: ROE ~14%; 2x book.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
