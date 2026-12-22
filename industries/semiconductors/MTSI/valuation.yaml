@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MTSI"
+name: "MACOM Technology Solutions Holdings, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (year ends early Oct), FY2026 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2020-26 -$0.69, 0.54, 6.18 (tax benefit), 1.28, 1.04, -0.73, 4.31. FY2026 net margin ~25% on ~$1.33B revenue, tax rate low. FY2026: operating cash 357, capex 75, repaid 164 of debt. FY2026 year end: cash and investments 792 plus long-term 122, debt 408 (convertibles 341 due within a year), equity 1,697, 76.4m shares."
+
+market:
+  price: 265.71
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 76.8
+
+balance_sheet:
+  period: "FY2026 (2 Oct 2026)"
+  short_term_debt: 341
+  long_term_debt: 66
+  lease_liabilities: 0
+  cash: 112
+  short_term_investments: 680
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 122
+
+history:
+  - {year: 2022, revenue: 675, net_income: 440, dividends: 0, buybacks_net: 28, equity_end: 837, d_and_a: 57, capex: 27, sbc: , interest_expense: , other_adjustments: -200}
+  - {year: 2023, revenue: 649, net_income: 92, dividends: 0, buybacks_net: 27, equity_end: 942, d_and_a: 52, capex: 25, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 730, net_income: 77, dividends: 0, buybacks_net: 8, equity_end: 1123, d_and_a: 67, capex: 22, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 968, net_income: -54, dividends: 0, buybacks_net: 33, equity_end: 1319, d_and_a: 63, capex: 82, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 1328, net_income: 335, dividends: 0, buybacks_net: 45, equity_end: 1697, d_and_a: 63, capex: 75, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 320
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

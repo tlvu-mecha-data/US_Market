@@ -5702,3 +5702,7 @@ Watch, buy price $46.09 vs $151.50 (Dec 21 close). Standalone: BVPS $59.92, ROE 
   $1.2B debt; price ~56x owner earnings on nuclear hopes.
 - Method: EV/owner earnings ~$115M (incl. ~$95M deal amortisation added back); EV ~$6.4B; growth 10%, exit 22x, MOS 40%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — MTSI — Watch, buy price $75.46
+- Biggest risk: AI demand cycle; valuation
+- Write-up: see the company folder (Duet tech lane).
