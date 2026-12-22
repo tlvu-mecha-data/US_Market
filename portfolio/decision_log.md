@@ -5077,3 +5077,8 @@ Watch, buy price $80.17 vs $308.51 (Dec 21 close). Owner earnings ~$3.35B unleve
 - Main risk: storms and auto repair inflation. Write-up: industries/insurance/THG/.
 ## 2026-12-22 — COCO (Vita Coco) — Watch at $24.19 (Duet mid/small lane)
 - Price $55.22 (close 2026-12-21); ~0%/yr on normalized profit. No debt, passes 20c, but margins swing with coconut and shipping costs (2022 op income $3m). EV ~32x owner earnings ~$100m.
+## 2026-12-22 — GPK (Graphic Packaging) — Too hard (Duet mid/small cap lane)
+
+- Price $10.04 (2026-12-19). Reason: leverage: $5.5B debt vs ~$3.0B market value while TTM EPS fell to $0.25; mid-cycle value
+  ~$8.90, 20%-a-year price below zero.
+- Look again: debt well below 3x normal operating profit and earnings recovering.

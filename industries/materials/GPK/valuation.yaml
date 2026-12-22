@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] profit has fallen hard (TTM operating profit 371 + 110 one-offs = 481, ~5.6% margin); operating margin was
+# 5.7% to 12.7% in 2020-25. Mid-cycle ~9% x ~8.6B = ~775 x (1-0.25) = ~580 + ~70 deal amortisation - ~30 stock pay = ~620.
+# Capex (922 in 2025, 1,203 in 2024 for the new Waco mill) is far above depreciation (~470); maintenance set to depreciation.
+ticker: GPK
+name: Graphic Packaging Holding Company
+industry: materials
+type: operating
+status: too_hard
+too_hard_reason: 'leverage: $5.5B debt vs ~$3.0B market value while profit collapsed (TTM EPS $0.25); 20%-a-year price is below zero'
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Paperboard cartons and cups for food, drink and consumer brands, with its
+  own recycled and virgin paperboard mills; finished a large new recycled-board mill in Waco, Texas [Reference]. Profit fell from
+  EPS $2.34 (2023) to $0.25 TTM as volumes and prices weakened [Fact]. Q3 2026 debt 5,499, cash 337.
+market:
+  price: 10.04
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 297
+balance_sheet:
+  short_term_debt: 854
+  long_term_debt: 4645
+  lease_liabilities: 0
+  cash: 337
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 1
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 6560, net_income: 167, dividends: 103, buybacks_net: 325, equity_end: 2100, d_and_a: 476, capex: 646, sbc: 0}
+- {year: 2021, revenue: 7156, net_income: 204, dividends: 92, buybacks_net: 15, equity_end: 2350, d_and_a: 489, capex: 802, sbc: 0}
+- {year: 2022, revenue: 9440, net_income: 522, dividends: 92, buybacks_net: 46, equity_end: 2650, d_and_a: 553, capex: 549, sbc: 0}
+- {year: 2023, revenue: 9428, net_income: 723, dividends: 123, buybacks_net: 76, equity_end: 2900, d_and_a: 619, capex: 804, sbc: 0}
+- {year: 2024, revenue: 8807, net_income: 658, dividends: 122, buybacks_net: 225, equity_end: 3020, d_and_a: 557, capex: 1203, sbc: 0}
+- {year: 2025, revenue: 8617, net_income: 444, dividends: 128, buybacks_net: 184, equity_end: 3200, d_and_a: 536, capex: 922, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 620
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

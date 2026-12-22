@@ -690,8 +690,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-049 | ~~AM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.65 (price $20.98, ~-2%/yr) | 2026-12-22 |
 | IMS-050 | ~~R~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $96.85 (price $270.63, ~0.7%/yr) | 2026-12-22 |
 | IMS-051 | ~~KEX~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $36.15 (price $125.84, ~-3%/yr) | 2026-12-22 |
-| IMS-052 | GPK | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: GRAPHIC PACKAGING HOLDING CO, public float $6.2B | 2026-12-22 |
-| IMS-053 | ZWS | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Zurn Elkay Water Solutions Corp, public float $6.0B | 2026-12-22 |
+| IMS-052 | ~~GPK~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard (leverage; debt $5.5B vs ~$3.0B market value, EPS $0.25 TTM) | 2026-12-22 |
+| IMS-053 | ZWS | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Zurn Elkay Water Solutions Corp, public float $6.0B | 2026-12-22 |
 | IMS-054 | ITRI | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ITRON, INC., public float $5.9B | 2026-12-22 |
 | IMS-055 | TXNM | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TXNM ENERGY INC, public float $5.9B | 2026-12-22 |
 | IMS-056 | TREX | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: TREX CO INC, public float $5.8B | 2026-12-22 |
