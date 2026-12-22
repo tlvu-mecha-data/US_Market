@@ -10390,3 +10390,5 @@ Owner earnings began from GAAP operating profit, which already counts stock pay,
 
 ## 2026-12-22 — TME — annual-report check (Duet)
 - Checked against the FY2025 annual results (same figures as the 20-F) and the Q3 2026 release: FY2025 operating profit RMB13.36B included ~RMB2.4B of one-off gains (UMG shares from a deemed disposal); TTM operating profit ~RMB11.2B. Debt now RMB21.8B (RMB11.7B bank loans plus US$1B of notes issued Sept 2026), matching the model. Non-current term deposits of RMB16.14B were left out of cash before and are now added. Owner earnings restated on an unlevered basis at ~$1.27B (was $1.3B from net income, which includes interest on cash). Diluted ADS ~1.58B vs 1,574M used; US$300M of buybacks in Q3 2026. Buy price changed from $9.34 to $10.03 (intrinsic $16.72), just under the $10.18 price.
+## 2026-12-22 — MNSO — filing check, buy price $8.71 -> $8.46 (Duet)
+Q3 2026 release: operating profit basis confirmed (stock pay inside); diluted ADS 295M -> 303.5M. Intrinsic $22.38; ~17%/yr at $9.76.
