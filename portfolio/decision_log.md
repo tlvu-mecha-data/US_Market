@@ -8368,3 +8368,10 @@ Frontline (Fredriksen-controlled crude and product tankers). Too hard: earns mos
 
 ## 2026-12-22 — EQX — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Equinox Gold (Canada; Greenstone, Valentine, Mesquite, Brazil mines). Too hard: gold price taker and a serial share issuer: net income $555M (2021, investment gains), -$106M (2022), $29M (2023), $339M (2024), -$19M continuing ops in 2025 (+$240M from sold assets) (Webull); diluted shares 334m (2021) to ~1.2B (Dec 2026). Price $9.39 (Dec 21 close), ~$10.9B.
+
+
+## 2026-12-22 — HOFT: Watch at $6.29
+
+- Decision: **Watch**, buy price $6.29 (intrinsic $10.49 after 40% MOS; 20%/yr price $7.48). Price $11.78 (Dec 21 close), ~2%/yr expected.
+- Why: furniture importer/maker; sales $611M to $278M; operating profit ~$1.3M a quarter; no debt; dividend above profit.
+- Plain-English doc: pending (Claude Docs daily limit).

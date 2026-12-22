@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "HOFT"
+name: "Hooker Furnishings Corporation"
+industry: "building_construction"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # sales fell by half since FY2020; one-offs and discontinued units most years; dividend above profit
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (years end ~1 Feb), quarters to Q3 FY2027 (1 Nov 2026), balance sheet Q3 FY2027, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Imports and makes home furniture (Hooker, Bradington-Young, Sam Moore); sold or closed parts of its Home Meridian unit, shown as discontinued (FY2024-26) [Reference; Fact: Webull extra items]. Revenue $611M (FY2020) to $278M (FY2026, continuing); operating profit ~$1.3M a quarter in FY2027 [Fact, Webull]. No debt, cash $20M; other long-term assets $73M (likely company-owned life insurance and deferred tax) [Fact, Webull; Inference on contents]. Equity history not pulled (blank)."
+
+market:
+  price: 11.78             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 10.66  # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "Q3 FY2027 (1 Nov 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 20.3
+  short_term_investments: 0
+  operating_cash_needed: 10   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 25    # [Inference] part of $73M other long-term assets (life insurance cash value), TODO: need 10-K
+  
+history:
+  - {year: 2021, revenue: 540.1, net_income: -10.4, dividends: 7.8, buybacks_net: 0, equity_end: , d_and_a: 6.8, capex: 1.2, sbc: , interest_expense: 0.4, other_adjustments: 44.3}
+  - {year: 2022, revenue: 593.6, net_income: 11.7, dividends: 8.8, buybacks_net: 0, equity_end: , d_and_a: 7.8, capex: 6.7, sbc: , interest_expense: 0, other_adjustments: 2.6}
+  - {year: 2023, revenue: 583.1, net_income: -4.3, dividends: 9.6, buybacks_net: 13.3, equity_end: , d_and_a: 8.8, capex: 4.2, sbc: , interest_expense: 0.6, other_adjustments: 28.8}
+  - {year: 2024, revenue: 344.6, net_income: 9.9, dividends: 9.7, buybacks_net: 11.7, equity_end: , d_and_a: 7.7, capex: 5.2, sbc: , interest_expense: 1.4, other_adjustments: 0}
+  - {year: 2025, revenue: 317.4, net_income: -12.5, dividends: 9.9, buybacks_net: 0, equity_end: , d_and_a: 7.8, capex: 3.1, sbc: , interest_expense: 1.3, other_adjustments: 1.1}
+  - {year: 2026, revenue: 278.1, net_income: -27.0, dividends: 8.8, buybacks_net: 0, equity_end: , d_and_a: 7.1, capex: 3.2, sbc: , interest_expense: 0.7, other_adjustments: 15.6}
+
+assumptions:
+  normalized_owner_earnings: 6     # UNLEVERED [Inference]. Operating profit ~$7M (FY2027 run-rate ~$5M after cost cuts, some recovery)
+                                   # x 0.77 after tax = ~$5.4M; D&A ~$2-3M about equal to capex.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02                 # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
