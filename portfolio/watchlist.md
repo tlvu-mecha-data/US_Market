@@ -1114,6 +1114,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PNTG](../industries/healthcare_services/PNTG/research.md) | healthcare_services | tailwind | $34.71 | 2026-12-21 | $24.28 | **$8.95** | 287.9% above | -1.1% | — | 22.6% | EV/OE 33.6x | 2026-12-22 |
 |  | [NXST](../industries/media_entertainment/NXST/research.md) | media_entertainment | headwind | $207.91 | 2026-12-22 | $89.29 | **$53.57** | 288.1% above | 1.5% | — | -33.9% | EV/OE 11.5x | 2026-12-22 |
 |  | [XPO](../industries/transportation/XPO/research.md) | transportation | neutral | $188.44 | 2026-12-19 | $88.85 | **$48.28** | 290.3% above | -4.3% | 21.1% | 25.6% | EV/OE 39.1x | 2026-12-22 |
+|  | [MTRN](../industries/materials/MTRN/research.md) | materials | tailwind | $214.74 | 2026-12-19 | $84.68 | **$54.44** | 294.5% above | -6.6% | 8.0% | 1.4% | EV/OE 44.2x | 2026-12-22 |
 |  | [FMX](../industries/retail/FMX/research.md) | retail | tailwind | $120.90 | 2026-12-21 | $60.62 | **$30.49** | 296.5% above | -3.9% | — | — | EV/OE 28.5x | 2026-12-22 |
 |  | [OSIS](../industries/tech_hardware/OSIS/research.md) | tech_hardware | neutral | $193.06 | 2026-12-22 | $131.56 | **$48.69** | 296.5% above | -1.4% | 16.4% | 13.8% | EV/OE 23.8x | 2026-12-22 |
 |  | [STRL](../industries/building_construction/STRL/research.md) | building_construction | tailwind | $318.27 | 2026-12-17 | $143.04 | **$80.14** | 297.2% above | -10.9% | 32.0% | 46.2% | EV/OE 41.3x | 2026-12-18 |
