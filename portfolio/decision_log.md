@@ -6195,3 +6195,10 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Price $34.96 (Dec 21 close), ~6%/yr expected. High risk, MOS 40%. Fails 20-cent test.
 - Normalised net income ~JPY750B (equity approach, finance debt left with loans). EV losses JPY1.0T in Q4 FY2026 and JPY485B in H1 FY2027.
 - If the car/motorcycle business holds ~JPY2.3T net cash (TODO verify), buy price ~$34.4. Duet consumer discretionary lane (row 91f).
+
+## 2026-12-22 — HDB (HDFC Bank Limited (ADR)) — Watch at $11.26 (Duet)
+
+- Decision: Watch. Buy price $11.26. Price $28.185; ~6.1/yr expected.
+- Why: High quality but 19x earnings; US GAAP ROE ~8% after the HDFC Ltd merger.
+- Method: P/B-ROE two-stage, per ADR, US GAAP
+- Review on: next annual results (early 2027).

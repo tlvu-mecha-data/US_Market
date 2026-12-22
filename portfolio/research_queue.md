@@ -1244,9 +1244,9 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-3 | ~~MUFG~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.75 (intrinsic $13.43; price $18.765, 1.45x book, ~1.5%/yr). ROE ~11% now, ~9% avg | 2026-12-22 |
 | 83-4 | ~~TD~~ | banks | neutral | Duet | done | Done 2026-12-22: Too hard (bank gate 1). 2024 US AML guilty plea (~$3B), US asset cap and monitorship; price $107.67 | 2026-12-22 |
 | 83-5 | ~~SAN~~ | banks | neutral | Duet | done | Largest euro-area bank listed in the US as an ADR. | 2026-12-22 |
-| 83-6 | HDB | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: HDFC Bank (India, ADR), $145B | 2026-12-22 |
+| 83-6 | ~~HDB~~ | banks | neutral | Duet | done | Largest Indian bank listed in the US. | 2026-12-22 |
 | 83-7 | ~~SMFG~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.83 (intrinsic $16.53; price $21.865, 1.36x book, ~2.8%/yr). Best megabank; ROE ~10% now | 2026-12-22 |
-| 83-8 | UBS | banks | neutral | Duet | open | Large US-listed, no deep dive yet: UBS Group (Switzerland), $133B | 2026-12-22 |
+| 83-8 | UBS | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: UBS Group (Switzerland), $133B | 2026-12-22 |
 | 83-9 | IBN | banks | neutral | Duet | open | Large US-listed, no deep dive yet: ICICI Bank (India, ADR), $132B | 2026-12-22 |
 | 83-10 | ~~BBVA~~ | banks | neutral | Duet | done | Large euro-area bank listed in the US as an ADR. | 2026-12-22 |
 | 83-11 | ~~MFG~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.00 (intrinsic $6.10; price $9.255, 1.56x book, ~0%/yr). Weakest megabank | 2026-12-22 |

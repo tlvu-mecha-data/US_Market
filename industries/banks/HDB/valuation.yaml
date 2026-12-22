@@ -1,0 +1,63 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: HDB
+name: HDFC Bank Limited (ADR)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual financial indicators FY2021-26 (INR), Dec 22 snapshot (USD)
+notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in INR per ADR (1 ADR = 3 shares), US GAAP from the 20-F via Webull; fiscal year ends March (FY2026 = year to Mar 2026). Book jumped
+  in FY2024 when HDFC Ltd merged in (Jul 2023) and US GAAP purchase accounting added goodwill, so US GAAP ROE (~9%) is well below the ~14% the bank reports under Indian rules [Inference]. Sustainable ROE
+  10% on US GAAP book; growth 9% in USD (India loan growth ~12-15% less rupee weakness) [Inference]. 2020 book set equal to 2021 (no data).
+market:
+  price: 28.185
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 5131.0
+history:
+- year: 2021
+  net_income: 88.5
+  dividends: null
+  buybacks_net: 0
+  equity_end: 587.6
+- year: 2022
+  net_income: 104.1
+  dividends: null
+  buybacks_net: 0
+  equity_end: 677.5
+- year: 2023
+  net_income: 133.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 782.9
+- year: 2024
+  net_income: 131.4
+  dividends: null
+  buybacks_net: 0
+  equity_end: 1371.7
+- year: 2025
+  net_income: 131.9
+  dividends: null
+  buybacks_net: 0
+  equity_end: 1504.8
+- year: 2026
+  net_income: 137.2
+  dividends: null
+  buybacks_net: 0
+  equity_end: 1591.7
+financial:
+  bvps: 17.03
+  sustainable_roe: 0.1
+  retention: 0.5
+  eps_normalized: 1.55
+  growth_1_5: 0.09
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
