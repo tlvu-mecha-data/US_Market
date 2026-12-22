@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NTRA"
+name: "Natera"
+industry: "healthcare_services"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow"
+risk: high                 # GAAP losses every year; stock pay ~$350M+ a year; growth priced in; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, cash flow 2023-2025, Q3 2026 balance sheet; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Cell-free DNA blood tests: prenatal (Panorama), organ transplant rejection (Prospera), cancer recurrence (Signatera). Revenue $391M (2020) -> $2.31B (2025), ~+36% in 2025; net loss narrowed to $208M (2025). Operating cash flow $215M (2025) but capex $139M and large stock pay [Inference: ~$350M+, from non-cash items $370M]. Cash $1.10B, debt $80M. Market value ~$46B at $325.06 (Dec 21), ~20x 2025 sales. Not profitable on owner-earnings basis; what-if: $500M owner earnings growing 20% a year for five years."
+
+market:
+  price: 325.06
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 145
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 80
+  long_term_debt: 0
+  lease_liabilities: 100
+  cash: 1097
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 625, net_income: -472, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 820, net_income: -548, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1083, net_income: -435, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1697, net_income: -190, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2306, net_income: -208, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500    # WHAT-IF ONLY [Inference]: profit after stock pay once growth slows; today it is about zero.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.20
+  growth_6_10: 0.10
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

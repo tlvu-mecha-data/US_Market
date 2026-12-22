@@ -6840,3 +6840,7 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 ## 2026-12-22 — BRC — Watch $42.82 vs $76.66; ~14x estimated owner earnings; ~9.5%/yr; 20c ~13-17c (fails narrowly)
 - Biggest risk: $1.34B Honeywell PSS purchase (Aug 2026) on ~$1.6B new debt; its profit not yet clear
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — NTRA (Natera) — Too hard (Duet)
+- Decision: Too hard (no profit yet). What-if intrinsic ~$132 vs $325.06 (Dec 21 close).
+- Why: losses every year; ~20x sales; growth priced in.
+- Review on: first year of GAAP profit.
