@@ -1214,6 +1214,30 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M178 | ~~SOHU~~ | it_services | see industry | Duet | done | Too hard: profit from one-offs; core business loses money | 2026-12-22 |
 | M179 | ~~AUDC~~ | tech_hardware | see industry | Duet | done | Watch, buy $4.31 vs $9.975 (~0%/yr) | 2026-12-22 |
 | M-note4 | — | — | — | Duet | note | Added 2026-12-22 21:00 UTC: foreign tech and communication companies listed in the US (20-F filers in the industry file), profitable on Webull TTM, ~$0.2-15B market value, biggest first. Left out as losses on Webull TTM: KC, IQ, VNET, SIFY, PSQL, LSPD, SSYS, LPL, IHS, TSAT, PONY, WRD, SMWB, HUYA, PERI, DQ, LAES, SILC, ARQQ, CRNT, POET, SOPH, MFI, HQ; WPP (loss, left to media lane if wanted); under ~$0.2B: RDCM and smaller. | 2026-12-22 |
+| M180 | ONTO | semiconductors | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; ONTO INNOVATION INC., $8.29B | 2026-12-22 |
+| M181 | TTMI | tech_hardware | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; TTM TECHNOLOGIES INC, $7.30B | 2026-12-22 |
+| M182 | VSNT | media_entertainment | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; Versant Media Group, Inc., $5.55B | 2026-12-22 |
+| M183 | NOVT | tech_hardware | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; NOVANTA INC, $5.27B | 2026-12-22 |
+| M184 | SIMO | semiconductors | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Silicon Motion Technology CORP, $5.24B | 2026-12-22 |
+| M185 | OLED | tech_hardware | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; UNIVERSAL DISPLAY CORP \PA\, $3.34B | 2026-12-22 |
+| M186 | AD | telecom_cable | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; ARRAY DIGITAL INFRASTRUCTURE, INC., $3.29B | 2026-12-22 |
+| M187 | XZO | software | see industry | Duet | open | Mid cap missed by earlier lists, profitable on Webull TTM; no deep dive yet; Exzeo Group, Inc., $1.25B | 2026-12-22 |
+| M188 | DLX | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; DELUXE CORP, $0.99B | 2026-12-22 |
+| M189 | GDRX | internet_platforms | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; GoodRx Holdings, Inc., $0.72B | 2026-12-22 |
+| M190 | LYTS | tech_hardware | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; LSI INDUSTRIES INC, $0.51B | 2026-12-22 |
+| M191 | EBF | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ENNIS, INC., $0.47B | 2026-12-22 |
+| M192 | ACCO | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ACCO BRANDS Corp, $0.44B | 2026-12-22 |
+| M193 | QUAD | media_entertainment | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; Quad/Graphics, Inc., $0.35B | 2026-12-22 |
+| M194 | MKTW | software | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; MARKETWISE, INC., $0.31B | 2026-12-22 |
+| M195 | RDCM | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; RADCOM LTD, $0.19B | 2026-12-22 |
+| M196 | CXDO | telecom_cable | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; Crexendo, Inc., $0.16B | 2026-12-22 |
+| M197 | TOYO | semiconductors | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TOYO Co., Ltd, $0.15B | 2026-12-22 |
+| M198 | ESP | tech_hardware | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ESPEY MFG & ELECTRONICS CORP, $0.13B | 2026-12-22 |
+| M199 | EGAN | software | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; EGAIN Corp, $0.12B | 2026-12-22 |
+| M200 | TRAK | it_services | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; ReposiTrak, Inc., $0.10B | 2026-12-22 |
+| M201 | MWC | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Micware Co., Ltd., $0.10B | 2026-12-22 |
+| M202 | CCLD | software | see industry | Duet | open | US small company under $1B, profitable on Webull TTM; no deep dive yet; CareCloud, Inc., $0.10B | 2026-12-22 |
+| M-note5 | — | — | — | Duet | note | Added 2026-12-22 18:00 UTC: tech and comm companies with no deep dive, from data/company_industries.csv checked against Webull (market value 2026-12-22). Mid caps first (missed by earlier lists), then US companies under $1B, biggest first, down to ~$0.1B. Left out as loss-making on Webull TTM: TDAY, KOPN, VPG, BKSY, AIOT, ANGI, SSTK, SPIR, TBCH, AVNW, DDD, AMCX, THRY, IBTA, HLIT, APPN; blank-check companies; and names under ~$0.1B. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |
