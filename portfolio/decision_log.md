@@ -3638,3 +3638,12 @@ Format:
 - Why: value mostly cash and an eBay stake with a possible deal flagged; bitcoin bought and sold; store sales halved since FY2019 but
   now profitable (collectibles); share count doubled since 2021.
 - Review on: any eBay transaction; FY2026 10-K (Mar 2027).
+
+## 2026-12-22 — CAH (Cardinal Health) — Watch at $135.80 (Duet)
+
+- Decision: Watch. Buy price $135.80 (20%-a-year price; intrinsic $241.57 less 30% is $169.10). Price $270.18 (2026-12-21); ~5.1%/yr expected.
+- Why: drug-wholesale oligopoly, specialty growth, FY2027 non-GAAP EPS guide $12.80-13.00 (+17-19%); but negative equity (ROE and 20c
+  n/a), opioid payments for years, medical-products unit weak; ~23x unlevered owner earnings.
+- Method: unlevered OE ~$3.0B; EV $69.2B; growth 9%/6%, exit 16x, MOS 30%. Webull FY2019-26 + Q1 FY2027 8-K.
+- Review on: Q2 FY2027 results (early Feb 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

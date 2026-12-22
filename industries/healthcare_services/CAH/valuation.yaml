@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CAH"
+name: "Cardinal Health, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # one of three US drug wholesalers (oligopoly); thin margins, opioid settlement payments for years, weak medical-products unit; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end 30 June) and Q1 FY2027 balance sheet; Q1 FY2027 earnings release (8-K Ex. 99.1, sec.gov stored copy, Nov 2026); Webull close 2026-12-21. Equity left blank: negative (-$3.0B) after buybacks and write-downs, so ROE is not meaningful."
+notes: "Deep dive 2026-12-22 (Duet). Q1 FY2027 (Jul-Sep 2026): revenue 67.5B (+5%), GAAP EPS $2.38 (+27%), non-GAAP $3.26 (+28%), non-GAAP operating earnings 1.0B (+17%); Pharmaceutical and Specialty Solutions profit 783M (+17%), Global Medical Products and Distribution 33M (-28%), Other (nuclear, at-Home, OptiFreight) 193M (+16%). FY2027 non-GAAP EPS guide raised to $12.80-13.00 (+17-19% on a $10.95 FY26 baseline). Adjusted FCF 1.58B in Q1; $500M buyback finished; $338M litigation payments in Q1 FCF reconciliation. 30 Sep 2026: debt 8.8B, cash 5.26B, shareholders' equity -3.0B."
+
+market:
+  price: 270.18
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 235     # 232m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 1886
+  long_term_debt: 6929
+  lease_liabilities: 0
+  cash: 5264
+  short_term_investments: 0
+  operating_cash_needed: 2000   # [Inference] wholesaler needs cash for payables timing
+  minority_interest: 159
+  non_operating_assets: 0
+
+# history: Webull; fiscal years end 30 June of the year shown. Losses FY2020 (opioid charge ~$5.6B) and FY2022 (GMPD write-downs).
+history:
+  - {year: 2019, revenue: 145534, net_income: 1363, dividends: 577, buybacks_net: 600, equity_end: , d_and_a: 1000, capex: 328, sbc: , interest_expense: 285, other_adjustments: 0}
+  - {year: 2020, revenue: 152922, net_income: -3696, dividends: 569, buybacks_net: 350, equity_end: , d_and_a: 913, capex: 375, sbc: , interest_expense: 226, other_adjustments: 0}
+  - {year: 2021, revenue: 162467, net_income: 611, dividends: 573, buybacks_net: 200, equity_end: , d_and_a: 783, capex: 400, sbc: , interest_expense: 182, other_adjustments: 0}
+  - {year: 2022, revenue: 181326, net_income: -938, dividends: 559, buybacks_net: 1000, equity_end: , d_and_a: 692, capex: 387, sbc: , interest_expense: 153, other_adjustments: 0}
+  - {year: 2023, revenue: 204979, net_income: 330, dividends: 525, buybacks_net: 2000, equity_end: , d_and_a: 692, capex: 481, sbc: , interest_expense: 203, other_adjustments: 0}
+  - {year: 2024, revenue: 226827, net_income: 852, dividends: 499, buybacks_net: 750, equity_end: , d_and_a: 710, capex: 511, sbc: , interest_expense: 214, other_adjustments: 0}
+  - {year: 2025, revenue: 222578, net_income: 1561, dividends: 494, buybacks_net: 765, equity_end: , d_and_a: 790, capex: 547, sbc: , interest_expense: 315, other_adjustments: 0}
+  - {year: 2026, revenue: 254248, net_income: 1714, dividends: 491, buybacks_net: 1358, equity_end: , d_and_a: 956, capex: 649, sbc: , interest_expense: 406, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3000   # UNLEVERED [Inference]. FY2027 non-GAAP EPS guide ~$12.90 x 235m = ~$3.03B; less ~$0.35B a year of opioid
+                                    # settlement payments (cash, excluded from non-GAAP); + after-tax interest ~$0.3B. Non-GAAP also leaves out
+                                    # amortization of bought intangibles (not a cash cost). Capex ~ D&A ex amortization.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.09                  # [Inference] specialty drugs, GLP-1 volume, oncology/urology practice deals (MSO), nuclear
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70                # dividends ~$0.5B + buybacks ~$1B+; rest to practice acquisitions
+  holding_years: 5
+  exit_ev_oe: 16                    # [Inference] wholesaler oligopoly; now ~23x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
