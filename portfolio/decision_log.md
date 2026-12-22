@@ -7382,3 +7382,7 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: ROE ~9-10%, turnaround; ~6% a year.
 - Method: P/B-ROE two-stage
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — SBGI — Too hard (Duet)
+- SBGI: Too hard (leverage). Debt ~$4.0B vs owner earnings ~$330M; on our numbers worth less than its debt.
+- Revisit: Debt below ~$3B, or a merger closes that clearly lifts cash flow.
