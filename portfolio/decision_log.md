@@ -3522,3 +3522,11 @@ Format:
   competition. EV/OE ~20x.
 - Method: unlevered OE ~$800m; growth 8%/5%; exit 14x; MOS 35%. Webull.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — APTV (Aptiv) — Watch at $19.95 (Duet)
+
+- Price $37.59 (Webull close 2026-12-21). Continuing Aptiv after the Q2 2026 spin-off of its wire-harness business (EDS): FY2026 guide
+  revenue ~$12.7B, adj. EBITDA ~$2.34B, adj. EPS $5.60–5.80 (~6.6x), but FCF only $625–675M. Owner earnings ~$1.1B unlevered; EV ~$11.1B
+  = ~10x. Growth 3%, exit 9x, MOS 40% → intrinsic $56.87, buy price $19.95, ~9%/yr expected.
+- Risks: weak cash conversion, flat car output, Chinese competition, $5.4B debt; GAAP far below adjusted. 20c fails on history.
+- Review on: FY2026 results (Feb 2027). Research: `industries/autos/APTV/`.

@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "APTV"
+name: "Aptiv PLC"
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # car-electronics supplier just after spinning off its wiring business (EDS); weak cash flow in 2026, $5.4B debt; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (include EDS), quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026; Q3 2026 results and FY2026 continuing-Aptiv guidance [Reference: Quartr summary of the 3 Nov 2026 release]. EDS spin-off date and terms NOT read (TODO 8-K/Form 10). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Quarterly revenue fell from $5.09B (Q1 2026) to $3.27B (Q2) with discontinued items in Q2, so the EDS (wire harness) spin-off took effect in Q2 2026 [Inference]. Continuing Aptiv Q3 2026: revenue $3.199B (+2%), adj. EBITDA $567M (17.7%), adj. EPS $1.42, FCF $194M (9M: $44M). FY2026 guide: revenue $12.65-12.75B, adj. EBITDA $2.31-2.37B, adj. EPS $5.60-5.80, FCF $625-675M. Debt $5.36B, cash $0.67B, LT investments $1.34B (30 Sep 2026). 203.7M shares (279M in 2023: big buybacks 2024-25)."
+
+market:
+  price: 37.59             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 206
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 24
+  long_term_debt: 5332
+  lease_liabilities: 0
+  cash: 670
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 1336   # long-term investments (equity stakes; may include any retained interest) [Inference; TODO]
+
+history:
+  - {year: 2019, revenue: 14357, net_income: 990, dividends: 226, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 13066, net_income: 1769, dividends: 60, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 15618, net_income: 527, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 17489, net_income: 531, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 20051, net_income: 2909, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 19713, net_income: 1787, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 20398, net_income: 165, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+# history includes EDS (before the 2026 spin-off); 2020 includes a $1.4B Motional JV gain, 2023 a $1.9B tax benefit; 2025 ~$1.0B charges.
+
+assumptions:
+  normalized_owner_earnings: 1100  # UNLEVERED, continuing Aptiv. Adj. EBITDA ~$2.34B - capex ~$0.65B - cash tax ~$0.3B - recurring
+                                   # restructuring ~$0.15B - SBC ~$0.1B = ~$1.15B; FCF guide only ~$650M in 2026 (after interest and
+                                   # separation costs). We use ~$1.1B, below the ~$1.4B implied by adj. EPS $5.70 + after-tax interest. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.17
+  growth_1_5: 0.03                 # [Inference] content per vehicle rising (safety, connectors, data centre connectors) vs flat car output
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                # [Fact-based] no dividend; buybacks took ~all free cash in 2024-25
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
