@@ -5973,3 +5973,9 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Price $25.91 (Webull close 2026-12-19), TTM EPS $3.23 (8.0x), book $24.06/share (1.08x). Expected ~10%/yr.
 - Mortgage insurer at peak-cycle returns (ROE ~15%); normalized to 12%. 20c test ~19c, helped by buybacks and benign credit.
 - Main risk: a housing downturn or recession. Write-up: industries/insurance/MTG/.
+
+## 2026-12-22 — TD (Toronto-Dominion Bank) — Too hard (Duet)
+
+- Decision: Too hard (bank gate 1). Price $107.67, 1.95x book.
+- Why: 2024 US guilty plea for anti-money-laundering failures, US asset cap and monitorship still in force.
+- Review when: cap lifted and monitorship ended.

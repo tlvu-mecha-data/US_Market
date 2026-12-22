@@ -1241,8 +1241,8 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 |---|---|---|---|---|---|---|---|
 | 83-1 | ~~HSBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $43.45 (intrinsic $68; price $77.12, 1.35x book, ~5.5%/yr). Asia-focused; ROE 11-12.5%, China/HK risk | 2026-12-22 |
 | 83-2 | ~~RY~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $101.30 (intrinsic $142; price $180.08, 2.37x book, ~5.9%/yr). Canada's top bank, ROE ~15% | 2026-12-22 |
-| 83-3 | MUFG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Mitsubishi UFJ Financial (Japan, ADR), $211B | 2026-12-22 |
-| 83-4 | TD | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Toronto-Dominion Bank, $175B | 2026-12-22 |
+| 83-3 | MUFG | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Mitsubishi UFJ Financial (Japan, ADR), $211B | 2026-12-22 |
+| 83-4 | ~~TD~~ | banks | neutral | Duet | done | Done 2026-12-22: Too hard (bank gate 1). 2024 US AML guilty plea (~$3B), US asset cap and monitorship; price $107.67 | 2026-12-22 |
 | 83-5 | SAN | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Banco Santander (Spain, ADR), $161B | 2026-12-22 |
 | 83-6 | HDB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: HDFC Bank (India, ADR), $145B | 2026-12-22 |
 | 83-7 | SMFG | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Sumitomo Mitsui Financial (Japan, ADR), $138B | 2026-12-22 |
