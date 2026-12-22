@@ -8246,3 +8246,6 @@ GFL Environmental (Canada, solid waste). Buy price $15.62 vs $38.45 (Dec 21 clos
 - Price $4.085 (Webull 2026-12-22). Owner earnings ~$95M (run rate); cash counted at 70%; EV negative; price 25% below buy. Expected above 20%/yr (EV is negative, so the tool gives no figure).
 - Main risk: profits keep falling fast and the cash stays stuck in China.
 - Write-up: industries/software/MOMO/.
+## 2026-12-22 — TFPM — Watch $11.62 vs $30.48; ~29x owner earnings at a lower gold price; ~4%/yr
+- Biggest risk: gold price falling from near a record
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).
