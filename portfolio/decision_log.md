@@ -7046,3 +7046,7 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 - Why: recovering low-price optical chain (operating profit ~$104M TTM vs $59M 2025), debt down to $234M; but EV ~20x owner earnings and profit far below 2021.
 - Main risk: optometrist shortage and price competition.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — WOLF — Too hard (Duet)
+- Price $27.38 (Webull 2026-12-22). EPS inflated by restructuring gain; operating losses.
+- Revisit: A full year of positive GAAP operating profit after the restructuring.
