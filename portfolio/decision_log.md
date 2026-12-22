@@ -10415,3 +10415,6 @@ Owner earnings began from GAAP operating profit, which already counts stock pay,
 ## 2026-12-22 — BDC — Watch, buy price raised after stock pay fix (Duet, industrials/materials/energy/utilities quality check)
 Owner earnings began from GAAP operating profit, which already counts stock pay, and stock pay was subtracted again. Removed the second subtraction. Buy price $44.01 → $52.73.
 
+
+## 2026-12-22 — NTES — annual-report check (Duet)
+- Checked against the FY2025 annual results (same figures as the 20-F): revenue RMB112.6B, operating profit RMB35.8B after RMB3.6B stock pay, operating cash flow RMB50.7B, capex RMB1.1B, tax rate 14.8%; net cash RMB163.5B (RMB182.6B cash and investments less RMB11.9B loans at Q3 2026, as modelled); diluted ADS ~644M for FY2025 vs 640M used. 2026 operating profit RMB12.7B, 12.1B, 9.4B in Q1-Q3. The old owner earnings ($4.9B) came from net income, which includes interest on the cash the model already counts; restated unlevered at ~$4.5B. Buy price changed from $94.90 to $88.90 (intrinsic $148.16, ~17%/yr at $107.09).

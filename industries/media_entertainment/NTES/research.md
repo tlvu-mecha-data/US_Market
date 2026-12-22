@@ -37,3 +37,7 @@ See `valuation.md`: intrinsic $158.17, buy price $94.90, expected return 19.6%, 
 
 ## 9. Verdict
 Watch. Cheap and cash-rich; the margin of safety must cover the country risk.
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 20-F): revenue RMB112.6B, operating profit RMB35.8B after RMB3.6B stock pay, operating cash flow RMB50.7B, capex RMB1.1B, tax rate 14.8%; net cash RMB163.5B (RMB182.6B cash and investments less RMB11.9B loans at Q3 2026, as modelled); diluted ADS ~644M for FY2025 vs 640M used. 2026 operating profit RMB12.7B, 12.1B, 9.4B in Q1-Q3. The old owner earnings ($4.9B) came from net income, which includes interest on the cash the model already counts; restated unlevered at ~$4.5B. Buy price changed from $94.90 to $88.90 (intrinsic $148.16, ~17%/yr at $107.09).
