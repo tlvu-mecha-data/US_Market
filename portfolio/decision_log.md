@@ -7359,3 +7359,7 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $98.75 (Webull close 2026-12-19), TTM EPS $7.54 (13.1x), book $59.40/share (1.66x). Expected ~11.2%/yr.
 - High-quality Oklahoma community-bank franchise: ROE ~15%, EPS ~14%/yr with almost no new shares; 20c test passes (~22c).
 - Main risk: Oklahoma energy and farm cycles and falling rates. Write-up: industries/banks/BANF/.
+## 2026-12-22 — DBD (Diebold Nixdorf) — Watch, buy price $10.72 (Duet)
+- Price $50.44 (Webull 2026-12-22). Owner earnings ~$220M; EV ~$2.6B (~12x); flat sales, post-bankruptcy. Expected ~1.6%/yr.
+- Main risk: cash and bank branches keep shrinking while it carries $949M of debt.
+- Write-up: industries/tech_hardware/DBD/.

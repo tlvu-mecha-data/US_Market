@@ -1060,13 +1060,13 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M108 | ~~NLST~~ | semiconductors | see industry | Duet | done | Too hard: unpredictable cash flow | 2026-12-22 |
 | M109 | ~~NCNO~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M110 | ~~UCTT~~ | semiconductors | see industry | Duet | done | Watch, buy $4.45 vs $36.73 (~-6%/yr) | 2026-12-22 |
-| M111 | DBD | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 23.7); DIEBOLD NIXDORF, Inc, $1.70B | 2026-12-22 |
+| M111 | ~~DBD~~ | tech_hardware | see industry | Duet | done | Watch, buy $10.72 vs $50.44 (~1.6%/yr) | 2026-12-22 |
 | M112 | ~~WOLF~~ | semiconductors | see industry | Duet | done | Too hard: business changing shape | 2026-12-22 |
 | M113 | ~~PDFS~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M114 | ~~RPD~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M115 | ~~BAND~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M116 | ~~CXM~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M117 | SBGI | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 13.3); Sinclair, Inc., $1.34B | 2026-12-22 |
+| M117 | SBGI | media_entertainment | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 13.3); Sinclair, Inc., $1.34B | 2026-12-22 |
 | M118 | ~~GDYN~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M119 | CRSR | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 31.0); Corsair Gaming, Inc., $1.27B | 2026-12-22 |
 | M120 | CMPR | media_entertainment | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.3); CIMPRESS plc, $1.27B | 2026-12-22 |
