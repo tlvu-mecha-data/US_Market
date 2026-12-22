@@ -21,6 +21,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $9.97 | 2026-12-21 | $20.75 | **$12.45** | 19.9% below | 35.2% | — | — | EV/OE 7.8x | 2026-12-22 |
+| ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $87.87 | 2026-12-22 | $187.11 | **$95.33** | 7.8% below | 22.2% | 98.4% | 25.9% | P/B 2.72x | 2026-12-22 |
 | ✅ | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.44 | 2026-12-22 | $5.07 | **$2.59** | 5.9% below | 21.7% | 12.7% | 8.8% | P/B 0.72x | 2026-12-22 |
 | ✅ | [VIPS](../industries/internet_platforms/VIPS/research.md) | internet_platforms | headwind | $11.50 | 2026-12-21 | $19.78 | **$11.87** | 3.1% below | 29.4% | — | 8.4% | EV/OE 4.1x | 2026-12-22 |
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.34 | 2026-12-21 | $21.52 | **$13.56** | 1.6% below | 20.6% | 17.6% | -13.5% | EV/OE 7.3x | 2026-12-22 |
@@ -49,6 +50,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,121.24 | 2026-12-21 | $1,444.67 | **$985.07** | 13.8% above | 14.7% | 8.4% | -0.7% | EV/OE 10.0x | 2026-12-21 |
 |  | [OZK](../industries/banks/OZK/research.md) | banks | neutral | $43.30 | 2026-12-19 | $64.96 | **$37.97** | 14.0% above | 16.7% | 13.2% | 23.3% | P/B 0.81x | 2026-12-22 |
 |  | [BKE](../industries/retail/BKE/research.md) | retail | neutral | $39.81 | 2026-12-17 | $56.15 | **$34.88** | 14.1% above | 15.6% | 60.2% | — | EV/OE 9.0x | 2026-12-18 |
+|  | [XP](../industries/asset_managers_brokers/XP/research.md) | asset_managers_brokers | neutral | $15.95 | 2026-12-22 | $25.80 | **$13.95** | 14.3% above | 16.5% | 25.7% | 19.0% | P/B 1.59x | 2026-12-22 |
 |  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $36.96 | 2026-12-21 | $54.92 | **$32.29** | 14.5% above | 16.5% | 10.1% | -44.8% | P/B 0.90x | 2026-12-21 |
 |  | [UBER](../industries/internet_platforms/UBER/research.md) | internet_platforms | tailwind | $60.42 | 2026-12-21 | $88.66 | **$52.63** | 14.8% above | 16.0% | 54.6% | — | EV/OE 18.8x | 2026-12-22 |
 |  | [BFH](../industries/consumer_finance/BFH/research.md) | consumer_finance | headwind | $85.14 | 2026-12-21 | $153.43 | **$73.87** | 15.3% above | 16.1% | 24.6% | 15.8% | P/B 1.27x | 2026-12-21 |
