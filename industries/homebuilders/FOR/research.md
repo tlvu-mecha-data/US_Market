@@ -1,7 +1,7 @@
 # Forestar Group Inc. (FOR) — research
 
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $14.77** (price $19.08, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/RbWj2ZCvUMegvWi5175aXY
 
 ## 1. The answer
 Half of book value (0.51x) and 6.9x earnings with almost no net debt, but it is controlled by D.R. Horton, which buys about

@@ -1,7 +1,7 @@
 # Cavco Industries, Inc. (CVCO) — research
 
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $322** (price $650.08, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/1WJzjVC6ZunHd5uAZGPtPH
 
 ## 1. The answer
 The best-placed business in the group (factory-built homes cost far less, so demand holds up when site-built homes are

@@ -1,7 +1,7 @@
 # M/I Homes, Inc. (MHO) — research
 
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $101** (price $112.44, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/BTCro18qo6m9YdFAZM2ZxY
 
 ## 1. The answer
 The closest homebuilder to a buy so far. Strong balance sheet (net debt about 2% of capital), margins still 21%, priced at

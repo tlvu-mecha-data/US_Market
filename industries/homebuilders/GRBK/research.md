@@ -1,7 +1,7 @@
 # Green Brick Partners, Inc. (GRBK) — research
 
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $36.48** (price $47.52, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/XirQMAJsEXnk7THBtaFrRk
 
 ## 1. The answer
 The most profitable builder in the group (gross margin still 28%) with little debt, at 7.6x trailing earnings. But its

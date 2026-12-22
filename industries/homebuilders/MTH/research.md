@@ -1,7 +1,7 @@
 # Meritage Homes Corporation (MTH) — research
 
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $38** (price $54.76, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/RLgt2Ac8sv7mQJgj4td22v
 
 ## 1. The answer
 Cheap on book (0.70x) but earnings are falling fast and the 20-cent test fails badly. On a modest margin recovery

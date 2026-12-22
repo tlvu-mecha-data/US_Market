@@ -1,7 +1,7 @@
 # Labcorp Holdings Inc. (LH) — research
 
 Updated: 2026-12-21 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $132** (price $380.49, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/UkvgAY8jo3m8yi6nYash6Q
 
 ## 1. The answer
 A strong, growing lab business (2026 adjusted EPS up ~13%, guidance raised), but the stock is near its 52-week high at about

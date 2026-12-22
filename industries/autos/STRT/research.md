@@ -1,7 +1,7 @@
 # Strattec Security Corporation (STRT) — research
 
 Updated: 2026-12-21 · Industry: autos (headwind) · Outcome: **Watch, buy price $45.37** (price $57.78, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/Dtfb1ou5kbcK6YXPvEy4WE
 
 ## 1. The answer
 A small car-parts maker trading just under book value with $112M of cash and no debt, after a turnaround that lifted

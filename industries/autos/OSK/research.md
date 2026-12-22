@@ -1,7 +1,7 @@
 # Oshkosh Corporation (OSK) — research
 
 Updated: 2026-12-21 · Industry: autos (headwind) · Outcome: **Watch, buy price $68.90** (price $134.15, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/FZ5WFYMuFY9aVJT96aqmFY
 
 ## 1. The answer
 A solid maker of aerial work platforms (JLG), fire trucks, refuse trucks and military and postal vehicles, with a record

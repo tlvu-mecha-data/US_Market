@@ -1,7 +1,7 @@
 # KB Home (KBH) — research
 
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $16.56** (price $37.70, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached; to be added)
+Claude Doc: https://claude.ai/artifact/PpNyGu3vcE8ycZz16Bdv6M
 
 ## 1. The answer
 Cheapest builder on book (0.60x) but the weakest margins of the large builders and the most debt. On normal earnings of
