@@ -6501,3 +6501,7 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Price $27.71 (Webull 2026-12-22). Owner earnings ~$24M; EV ~$0.55B (~23x). Expected ~0%/yr.
 - Cockpit electronics; ~29% margin. Main risk: losing a big program in a tiny company.
 - Write-up: industries/it_services/IA/.
+
+## 2026-12-22 — FLUT (Flutter): Too hard
+- Debt $12.3B vs 2026 adj. EBITDA guide $2.49B (cut three times); $873M Brazil impairment; GAAP losses 3 of last 4 years; profit set by tax/licensing decisions.
+- Reference $34.44 vs price $71.74. Duet consumer discretionary lane (row 91n).

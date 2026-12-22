@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FLUT"
+name: "Flutter Entertainment plc"
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "leverage plus regulation we cannot forecast: debt $12.3B vs 2026 adjusted EBITDA guidance $2.49B (cut three times in 2026); GAAP losses in 2023, 2025 and 2026 ($873M Brazil impairment after its online-betting ban, Q3 2026); profits depend on state and national tax and licensing decisions (US states, UK, Italy, Brazil) and on how sports results fall. Shares down >60% in 2026 [Reference]."
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2024-25; Q3 2026 guidance [Reference: Casino.org, 4 Nov 2026]. No 10-K read in this lean pass. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $11.8B (2023), $14.0B (2024), $16.4B (2025); 2026 guide $17.61B. Q3 2026 revenue $3.87B, adj. EBITDA $360M (-25%), op. loss $1.19B incl. $873M impairment. Debt $12.3B, cash $3.8B (much of it customer balances [Inference]). Net income 2025 -$310M. Diluted shares ~176M. Reference value on levered owner earnings ~$550M (EBITDA $2.49B less capex ~$0.8B, interest ~$0.6B, tax ~$0.3B, SBC ~$0.25B) [Inference]."
+
+market:
+  price: 71.74             # Webull close 2026-12-21 (pre_close during 22 Dec session)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 176
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026); levered approach: debt already charged through interest"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 346
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 11790, net_income: -1222, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 14048, net_income: 43, dividends: 0, buybacks_net: 189, equity_end: , d_and_a: 1097, capex: 661, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 16383, net_income: -310, dividends: 0, buybacks_net: 1116, equity_end: , d_and_a: 1517, capex: 777, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 550   # levered, reference only [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
