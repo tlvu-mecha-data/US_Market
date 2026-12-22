@@ -50,3 +50,7 @@ See valuation.md. EV ~$2.0B (43.75M diluted shares × $68.17 − ~$0.95B spare c
 **Watch.** About 25% above its buy price; worth a filing check of stock pay and the buyback. Main risk: growth slowing faster, or AI tools replacing seat-based software.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the Q3 2026 results (Nov 9, 2026; 6-K): revenue $377.5M (+19% y/y), GAAP operating profit $31.2M after $30.2M stock pay ($100.7M in nine months, plus $18M granted to its foundation) and $10M of restructuring; net dollar retention 108%; cash and securities ~$1.10B, no debt; $735M of buybacks in the first nine months, a new $500M program announced later; diluted shares 43.8M (used). FY2026 guide: revenue ~$1.47B (+20%), non-GAAP operating profit ~$269M. Q3 operating cash flow was only $20.4M (timing). Owner earnings on GAAP operating profit (~$100M) stand. Buy price $54.64 held.
