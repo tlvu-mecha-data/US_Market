@@ -35,6 +35,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MNTN](../industries/media_entertainment/MNTN/research.md) | media_entertainment | tailwind | $6.28 | 2026-12-22 | $10.07 | **$5.96** | 5.4% above | 17.6% | — | — | EV/OE 8.0x | 2026-12-22 |
 |  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $62.67 | 2026-12-21 | $129.28 | **$59.15** | 6.0% above | 18.3% | 24.9% | 75.7% | P/B 1.46x | 2026-12-21 |
 |  | [PDD](../industries/internet_platforms/PDD/research.md) | internet_platforms | tailwind | $87.74 | 2026-12-21 | $147.78 | **$82.39** | 6.5% above | 16.9% | — | — | EV/OE 6.6x | 2026-12-22 |
+|  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.66 | 2026-12-22 | $14.43 | **$7.19** | 6.5% above | 18.3% | — | 18.2% | P/B 0.76x | 2026-12-22 |
 |  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | tailwind | $113.44 | 2026-12-22 | $176.68 | **$106.01** | 7.0% above | 19.1% | -5.0% | — | EV/OE 25.1x | 2026-12-22 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $52.24 | 2026-12-21 | $88.15 | **$48.69** | 7.3% above | 17.8% | 4.9% | 17.7% | EV/OE 7.5x | 2026-12-22 |
 |  | [VLGEA](../industries/retail/VLGEA/research.md) | retail | neutral | $34.71 | 2026-12-21 | $51.85 | **$32.25** | 7.6% above | 17.2% | 11.4% | 24.3% | EV/OE 8.2x | 2026-12-22 |
@@ -1151,6 +1152,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IRT](../industries/real_estate/IRT/research.md) | real_estate | neutral | $15.27 | 2026-12-19 | $9.01 | **$3.39** | 350.8% above | 4.8% | 2.3% | — | EV/OE 19.4x | 2026-12-22 |
 |  | [AM](../industries/energy/AM/research.md) | energy | neutral | $20.98 | 2026-12-19 | $11.28 | **$4.65** | 351.4% above | -2.2% | 17.2% | — | EV/OE 20.8x | 2026-12-22 |
 |  | [NATL](../industries/tech_hardware/NATL/research.md) | tech_hardware | headwind | $49.87 | 2026-12-22 | $34.63 | **$10.93** | 356.2% above | 3.1% | — | — | EV/OE 15.4x | 2026-12-22 |
+|  | [SWIM](../industries/restaurants_leisure/SWIM/research.md) | restaurants_leisure | neutral | $8.66 | 2026-12-21 | $4.36 | **$1.88** | 360.1% above | -5.1% | — | — | EV/OE 24.6x | 2026-12-22 |
 |  | [OTEX](../industries/software/OTEX/research.md) | software | neutral | $21.36 | 2026-12-22 | $21.59 | **$4.63** | 361.2% above | 6.1% | — | — | EV/OE 10.3x | 2026-12-22 |
 |  | [SCCO](../industries/materials/SCCO/research.md) | materials | headwind | $142.96 | 2026-12-19 | $51.55 | **$30.93** | 362.2% above | -10.7% | — | 118.2% | EV/OE 39.4x | 2026-12-22 |
 |  | [BTSG](../industries/healthcare_services/BTSG/research.md) | healthcare_services | tailwind | $69.55 | 2026-12-21 | $35.57 | **$14.94** | 365.6% above | -6.3% | — | — | EV/OE 39.0x | 2026-12-22 |
@@ -1194,6 +1196,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DAR](../industries/food_household/DAR/research.md) | food_household | neutral | $48.22 | 2026-12-21 | $31.50 | **$8.00** | 502.5% above | -0.1% | 13.9% | -10.7% | EV/OE 18.7x | 2026-12-22 |
 |  | [CNK](../industries/media_entertainment/CNK/research.md) | media_entertainment | neutral | $38.22 | 2026-12-22 | $17.45 | **$6.33** | 503.3% above | -3.8% | — | -10.0% | EV/OE 20.1x | 2026-12-22 |
 |  | [STX](../industries/tech_hardware/STX/research.md) | tech_hardware | neutral | $611.68 | 2026-12-21 | $193.29 | **$100.75** | 507.1% above | -18.3% | — | — | EV/OE 59.8x | 2026-12-22 |
+|  | [CSTM](../industries/materials/CSTM/research.md) | materials | neutral | $21.48 | 2026-12-19 | $16.46 | **$3.50** | 514.0% above | 2.8% | 17.5% | 93.8% | EV/OE 15.6x | 2026-12-22 |
 |  | [ABG](../industries/retail/ABG/research.md) | retail | neutral | $206.58 | 2026-12-21 | $231.34 | **$33.10** | 524.1% above | 5.7% | 30.8% | 8.8% | EV/OE 12.9x | 2026-12-22 |
 |  | [ZGN](../industries/apparel_luxury/ZGN/research.md) | apparel_luxury | neutral | $9.91 | 2026-12-21 | $6.40 | **$1.58** | 525.6% above | -2.1% | — | — | EV/OE 22.4x | 2026-12-22 |
 |  | [BIIB](../industries/pharma_biotech/BIIB/research.md) | pharma_biotech | neutral | $297.38 | 2026-12-21 | $114.27 | **$46.58** | 538.5% above | -9.1% | 14.0% | -124.9% | EV/OE 33.3x | 2026-12-22 |
