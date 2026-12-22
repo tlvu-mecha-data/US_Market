@@ -6528,3 +6528,9 @@ Watch, buy price $42.40 vs $80.27 (Dec 21 close). Unlevered owner earnings ~$950
 - Capital-light private-markets manager; ROE 17-30%; 20c test passes (~29c). Stock halved in the past year.
 - In the buy zone on paper; check fee-related earnings and carry in the 10-K before acting.
 - Main risk: a private-markets slowdown and redemptions from its evergreen funds. Write-up: industries/asset_managers_brokers/HLNE/.
+## 2026-12-22 — BBW (Build-A-Bear Workshop): Watch at $14.47
+
+- Decision: **Watch**, buy price $14.47 (20%/yr price; intrinsic $26.93, 40% MOS $16.16). Price $19.69 (Dec 21 close), ~11.3%/yr expected.
+- Why: no debt, ROE ~40%, buybacks; but Q3 2026 sales -8.3%, full-year guide cut to $475-490M, tariff costs; stock fell ~35% on Dec 3.
+- Main risk: sales keep falling after the post-pandemic boom.
+- Webull numbers plus Benzinga news; 10-K not read. Plain-English doc: pending.
