@@ -7132,3 +7132,5 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — ATAT (Atour ADS): Watch at $29.70
 - Price $38.02 (Dec 21 close), ~12.8%/yr expected. High risk, MOS 40%. Passes 20-cent test (83c).
 - Owner earnings ~RMB1.94B; net cash; pays out ~2/3 of profit. Duet consumer lane (row 92g).
+## 2026-12-22 — JBS — Too hard (Duet foreign lane)
+- Controlling family's bribery history (J&F 2017 leniency deal, 2020 US settlement, reported); cyclical; ~$21bn net debt. Price $13.30.

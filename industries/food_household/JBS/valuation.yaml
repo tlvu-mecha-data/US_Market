@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "JBS"
+name: "JBS N.V."
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Governance red flag: the controlling Batista family's holding company J&F admitted to large-scale bribery of Brazilian officials (2017 leniency deal), and JBS paid US authorities ~$256m in 2020 to settle bribery charges [Reference; TODO: need 20-F legal note]. Our rule: dishonest management goes in Too hard however cheap. Also a cyclical meat business with $21bn net debt"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 income (USD), Q3 2026 balance sheet, cash flow 2023-2025; Webull snapshot (pre_close = close 2026-12-21). Bribery history from public reports [Reference]."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Too hard. Reference only: owner earnings ~$2.9bn = 2021-25 average operating profit $4.1bn after 25% tax, less outside holders [Inference]. Listed on NYSE since June 2025."
+
+market:
+  price: 13.30
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1109
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1800
+  long_term_debt: 22311
+  lease_liabilities: 1481
+  cash: 4215
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 846
+  non_operating_assets: 266
+
+history:
+  - {year: 2020, revenue: 52331, net_income: 623, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 65043, net_income: 3811, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 72614, net_income: 2997, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 72918, net_income: -199, dividends: , buybacks_net: , equity_end: , d_and_a: 2149, capex: 1511, sbc: , interest_expense: 1288, other_adjustments: 0}
+  - {year: 2024, revenue: 77183, net_income: 1767, dividends: , buybacks_net: , equity_end: , d_and_a: 2190, capex: 1491, sbc: , interest_expense: 1487, other_adjustments: 0}
+  - {year: 2025, revenue: 86184, net_income: 2024, dividends: , buybacks_net: 600, equity_end: , d_and_a: 2309, capex: 2099, sbc: , interest_expense: 1302, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2900   # reference only [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.11
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
