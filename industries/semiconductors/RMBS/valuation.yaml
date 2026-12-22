@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RMBS"
+name: "Rambus Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # memory-interface chips for servers (DDR5 buffers, ~60% of sales) plus patent licences and
+                           # chip-design IP; few big customers (memory makers); chip cycles; no debt
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2023 net income lifted by a ~$145M deferred-tax release; FY2022 loss from a ~$96M write-off. Patent licence cash comes in fixed instalments, so revenue and cash differ (TODO 10-K)."
+
+market:
+  price: 96.78             # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 108.8  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 110.5
+  short_term_investments: 666.4
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 227.6, net_income: -86.0, dividends: 0, buybacks_net: -15.1, equity_end: 975.4, d_and_a: 40.7, capex: 6.5, sbc: , interest_expense: 2.4, other_adjustments: 0}
+  - {year: 2020, revenue: 246.3, net_income: -40.5, dividends: 0, buybacks_net: 38.6, equity_end: 912.7, d_and_a: 48.2, capex: 29.7, sbc: , interest_expense: 2.4, other_adjustments: 0}
+  - {year: 2021, revenue: 328.3, net_income: 18.3, dividends: 0, buybacks_net: 91.1, equity_end: 862.4, d_and_a: 44.3, capex: 13.8, sbc: , interest_expense: 2.4, other_adjustments: 0}
+  - {year: 2022, revenue: 454.8, net_income: -14.3, dividends: 0, buybacks_net: 163.8, equity_end: 779.3, d_and_a: 47.1, capex: 20.5, sbc: , interest_expense: 1.5, other_adjustments: 0}
+  - {year: 2023, revenue: 461.1, net_income: 333.9, dividends: 0, buybacks_net: 102.3, equity_end: 1038.1, d_and_a: 48.4, capex: 23.2, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2024, revenue: 556.6, net_income: 179.8, dividends: 0, buybacks_net: 107.8, equity_end: 1120.7, d_and_a: 42.7, capex: 30.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 707.6, net_income: 230.5, dividends: 0, buybacks_net: 0.3, equity_end: 1364.4, d_and_a: 42.0, capex: 26.8, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 265 # UNLEVERED. TTM operating profit $289M (after stock pay) + D&A ~$42M - capex ~$30M = ~$301M
+                                 # pre-tax; Q3 2026 x 4 = ~$340M. Mid ~$315M x (1 - 16% tax) = ~$265M. Interest on cash left out [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.13               # [Inference] chip revenue growing fast with DDR5 and AI servers (revenue +27% FY2025); licences flat
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 20                 # [Guess] cyclical chip supplier
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

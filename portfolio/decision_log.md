@@ -3625,3 +3625,9 @@ Format:
 ## 2026-12-22 — ADSK — Watch, buy price $106.95
 - Biggest risk: Stock pay; AI design tools; 2024 cash-flow timing finding
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — RMBS (Rambus) — Watch, buy price $48 (Duet)
+- Price: $96.78  Buy price: $48  Intrinsic value: $68
+- Thesis: DDR5 server memory-interface chips with 36% margins, no debt, revenue tripled since 2020.
+- Biggest risk: ~37x owner earnings in a cyclical industry; few powerful customers.
+- Write-up: industries/semiconductors/RMBS/research.md (Duet mid/small cap tech lane).
