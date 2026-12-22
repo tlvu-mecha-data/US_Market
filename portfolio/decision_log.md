@@ -6152,3 +6152,9 @@ Watch, buy price $40.92 vs $65.63 (Dec 21 close). Unlevered owner earnings ~$870
 ## 2026-12-22 — ASX — Watch $8.85 vs $32.99; fails 20c (-21c); capex tripled for AI packaging
 - Biggest risk: high risk, Taiwan, TSMC in-sourcing
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — BBVA (Banco Bilbao Vizcaya Argentaria (ADR)) — Watch at $12.15 (Duet)
+
+- Decision: Watch. Buy price $12.15. Price $22.945; ~4.4/yr expected.
+- Why: Good bank at 1.9x book; return ~4% at today's price; emerging-market risk.
+- Method: P/B-ROE two-stage, per ADR
+- Review on: next annual results (early 2027).
