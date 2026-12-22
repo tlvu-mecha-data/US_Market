@@ -5993,3 +5993,6 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
   = ~20x. Growth 6% then 5%, exit 16x, MOS 30% → intrinsic $22.07, buy price $13.97, ~4.4%/yr expected.
 - Strong franchises (PlayStation, music, anime), ~zero net debt, buybacks; Sony Financial spun off FY2026. Hits-driven; yen risk.
 - Review on: Q3 FY2026 results (Feb 2027). Research: `industries/media_entertainment/SONY/`.
+## 2026-12-22 — ZD (Ziff Davis) — Too hard (Duet)
+- Price $50.66 (Webull 2026-12-22). Sold a division in Q2 2026; remaining business has continuing GAAP operating losses TTM after recurring impairments/restructuring; AI search cutting ad traffic.
+- Revisit after a full clean year with GAAP operating margin above ~10%.

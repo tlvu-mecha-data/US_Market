@@ -928,8 +928,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M67 | ~~ALAB~~ | semiconductors | see industry | Duet | done | Watch, buy $91.80 vs $206.28 (~3%/yr) | 2026-12-22 |
 | M68 | ~~MH~~ | media_entertainment | see industry | Duet | done | Watch, buy $5.31 (manual) vs $12.94 (~2%/yr, high debt) | 2026-12-22 |
 | M69 | ~~ADEA~~ | telecom_cable | see industry | Duet | done | Watch, buy $8.07 vs $17.45 (~3.5%/yr) | 2026-12-22 |
-| M70 | ZD | telecom_cable | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; ZIFF DAVIS, INC., $1.68B | 2026-12-22 |
-| M71 | RDVT | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Red Violet, Inc., $1.15B | 2026-12-22 |
+| M70 | ~~ZD~~ | telecom_cable | see industry | Duet | done | Too hard: mid-breakup, continuing GAAP operating loss, AI search hitting traffic | 2026-12-22 |
+| M71 | RDVT | software | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Red Violet, Inc., $1.15B | 2026-12-22 |
 | M72 | EVER | internet_platforms | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; EverQuote, Inc., $1.02B | 2026-12-22 |
 | M73 | OSPN | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; OneSpan Inc., $0.99B | 2026-12-22 |
 | M74 | TASK | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; TaskUs, Inc., $0.92B | 2026-12-22 |
