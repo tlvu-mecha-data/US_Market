@@ -8437,3 +8437,9 @@ Ternium (Techint flat steel: Mexico, Argentina, Usiminas in Brazil; ADS = 10 sha
 
 ## 2026-12-22 — STN — Watch, buy price $53.47 (Duet, large industrials/materials/energy/utilities lane)
 Stantec (Canada, engineering and design consulting, ~60% US). Buy price $53.47 vs $90.67 (Dec 21 close), expected ~9.0%/yr. ~22x unlevered owner earnings of ~US$519m (operating cash flow less capex and lease principal, plus after-tax interest). Revenue C$3.7B to C$6.5B and net income C$194M to C$479M 2019-25; passes the retained earnings test (28c). Growth partly by acquisition (goodwill ~ equity). Medium risk, MOS 30%, exit 18x.
+
+## 2026-12-22 — IAG — Too hard (Duet, large industrials/materials/energy/utilities lane)
+IAMGOLD (Canada; Côté, Westwood, Essakane in Burkina Faso). Too hard: gold price taker with country risk (Burkina Faso): net income $43M (2020), -$254M (2021), -$70M (2022), $94M (2023), $820M (2024, incl. one-off gains), $664M (2025) (Webull); shares 476m to 582m since 2021. Price $17.08 (Dec 21 close), ~$9.5B.
+
+## 2026-12-22 — HMY — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Harmony Gold (South Africa, deep-level gold mines plus copper projects; fiscal year ends June). Too hard like the other gold miners: net income ZAR 5.1B (FY2021), -1.1B (FY2022), 4.8B (FY2023), 8.6B (FY2024), 14.4B (FY2025), 29.3B (FY2026), driven by the rand gold price (Webull). Deep, ageing mines, South African power and safety risk. Price $14.39 (Dec 21 close), ~$8.9B.
