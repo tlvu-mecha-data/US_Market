@@ -8281,3 +8281,7 @@ Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemal
 ## 2026-12-22 — ENIC — Watch $2.39 vs $4.23 (ADS); ~7%/yr with a ~4.7% dividend; ROE ~9%; profit swings with rainfall
 - Biggest risk: dry years and Chilean power rules
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+## 2026-12-22 — VTEX (VTEX) — Watch, buy price $2.43 (Duet)
+- Price $3.135 (Webull 2026-12-22). Owner earnings ~$27M; EV ~$0.37B (~13.6x). Expected ~16%/yr.
+- Main risk: slow growth against bigger global rivals, and Brazil currency swings.
+- Write-up: industries/software/VTEX/.

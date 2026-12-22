@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share (Class A).
+
+ticker: "VTEX"
+name: "VTEX"
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Brazil-born cloud e-commerce platform for brands and retailers, mostly Latin America;
+                           # dual-class founder control; BRL currency swings
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue $158M (2022) -> $241M (2025), ~$256M TTM (growth slowed to mid-single digits). GAAP operating profit from -$50M (2022) to ~$34M TTM (~13%). $185M cash and short-term investments, no debt. Shares 191M -> 163M from buybacks."
+
+market:
+  price: 3.135             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 170.1  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 185.1
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 157.6, net_income: -52.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 201.5, net_income: -13.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 226.7, net_income: 12.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 240.5, net_income: 20.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 27  # UNLEVERED. TTM GAAP operating profit ~$34M (stock pay already a cost) × (1 − 20% tax) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.08               # [Inference] revenue +6% with margins still rising
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0              # buybacks
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

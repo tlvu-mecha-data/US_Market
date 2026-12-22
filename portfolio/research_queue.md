@@ -1204,8 +1204,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M168 | ~~CGNT~~ | software | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M169 | ~~MOMO~~ | software | see industry | Duet | done | Buy (price below buy price), buy $5.48 vs $4.085 (above 20%/yr (EV is negative, so the tool gives no figure)) | 2026-12-22 |
 | M170 | ~~NEXN~~ | internet_platforms | see industry | Duet | done | Watch, buy $8.28 vs $10.17 (~14%/yr) | 2026-12-22 |
-| M171 | VTEX | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; VTEX, $0.51B | 2026-12-22 |
-| M172 | GRVY | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GRAVITY Co., Ltd., $0.51B | 2026-12-22 |
+| M171 | ~~VTEX~~ | software | see industry | Duet | done | Watch, buy $2.43 vs $3.135 (~16%/yr) | 2026-12-22 |
+| M172 | GRVY | it_services | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GRAVITY Co., Ltd., $0.51B | 2026-12-22 |
 | M173 | ALLT | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Allot Ltd., $0.47B | 2026-12-22 |
 | M174 | GILT | tech_hardware | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; GILAT SATELLITE NETWORKS LTD, $0.39B | 2026-12-22 |
 | M175 | CINT | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CI&T Inc, $0.39B | 2026-12-22 |
