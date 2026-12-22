@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: BCH
+name: Banco de Chile (ADR)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual financial indicators FY2020-25 (CLP), Dec 22 snapshot (USD)
+notes: Lean deep dive 2026-12-22 (Duet third group). History in CLP per ADR (1 ADR = 200 shares); valuation in USD (Webull book $11.53, FY2025 EPS $2.60, TTM $2.40). ROE 12.8% (2020), 20-31% since (2022
+  peak from inflation-linked assets). Sustainable ROE 20% [Inference]. 2019 book set equal to 2020.
+market:
+  price: 36.98
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 505.0
+history:
+- year: 2020
+  net_income: 917.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 7377.0
+- year: 2021
+  net_income: 1570.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8361.0
+- year: 2022
+  net_income: 2790.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 9619.0
+- year: 2023
+  net_income: 2462.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10369.0
+- year: 2024
+  net_income: 2390.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11133.0
+- year: 2025
+  net_income: 2361.0
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11482.0
+financial:
+  bvps: 11.53
+  sustainable_roe: 0.2
+  retention: 0.5
+  eps_normalized: 2.4
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
