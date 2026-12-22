@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NTES"
+name: "NetEase, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet (reported in CNY, converted at ~7.0 CNY per USD, the rate implied by Webull's USD EPS); ADR close 2026-12-21 (figures per ADS; 1 ADS = 5 ordinary shares)"
+notes: "EPS per ADS (CNY) 2018-25: 9.45, 32.67 (gain), 18.01, 25.03, 30.85, 45.23, 45.96, 52.45; TTM ~$7.47 (USD). Net margin ~28-30% since 2023. 2025 (CNY): operating cash 50,740, capex 2,052, dividends 13,826. Q3 2026 (CNY): cash and short-term investments 182,639, debt 11,877, minority 4,589, equity 178,187; ~640m ADS equivalent."
+
+market:
+  price: 107.09
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 640
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), converted from CNY at 7.0"
+  short_term_debt: 1697
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 2048
+  short_term_investments: 24044
+  operating_cash_needed: 1000
+  minority_interest: 656
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 12605, net_income: 2425, dividends: 501, buybacks_net: 1846, equity_end: 13935, d_and_a: 468, capex: 444, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 13447, net_income: 2835, dividends: 961, buybacks_net: 1194, equity_end: 15316, d_and_a: 408, capex: 378, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 14752, net_income: 4194, dividends: 1145, buybacks_net: 748, equity_end: 17972, d_and_a: 436, capex: 611, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 15327, net_income: 4322, dividends: 1595, buybacks_net: 1261, equity_end: 20075, d_and_a: 345, capex: 315, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 16581, net_income: 4971, dividends: 1975, buybacks_net: 91, equity_end: 22956, d_and_a: 321, capex: 293, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4900
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
