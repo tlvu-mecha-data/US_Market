@@ -6768,3 +6768,6 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 - Price $55.25 (Webull close 2026-12-19), TTM EPS $4.25 (13.0x), book $20.61/share (2.68x). Expected ~2.4%/yr on a through-cycle ROE of 14% (TTM ROE is above 20%, near a peak).
 - Mid-market investment bank; pays out most profit; history starts 2020 (split not restated earlier in Webull's data).
 - Main risk: a deal-market slump. Write-up: industries/asset_managers_brokers/PIPR/.
+
+## 2026-12-22 — VFS (VinFast): Too hard
+- Gross loss every year (VND40.9T on VND90.2T revenue in 2025); net loss ~$3.8B in 2025; equity -VND134T; funded by Vingroup; ~2% float. Price $3.13, no reference value. Duet consumer lane (row 92a).
