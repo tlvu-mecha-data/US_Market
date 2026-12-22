@@ -1097,8 +1097,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M142 | ~~RBBN~~ | it_services | see industry | Duet | done | Too hard: one-off profit | 2026-12-22 |
 | M-note3 | — | — | — | Duet | note | Added 2026-12-22 18:10 UTC (coordinator relay: any profitable US-listed tech/comm over ~$0.2B not in the queue, biggest first; then foreign listings under ~$15B). Left to other lanes by sector: HNGE (health care), SHLS, ACCO, QUAD, FA (industrials). | 2026-12-22 |
 | M143 | ~~YMM~~ | software | see industry | Duet | done | Watch (close to buy), buy $8.51 vs $9.20 (~16%/yr) | 2026-12-22 |
-| M144 | CAE | tech_hardware | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; CAE INC, $9.48B | 2026-12-22 |
-| M145 | DSGX | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; DESCARTES SYSTEMS GROUP INC, $7.60B | 2026-12-22 |
+| M144 | ~~CAE~~ | tech_hardware | see industry | Duet | done | Watch, buy $5.77 vs $29.69 (~-5.8%/yr) | 2026-12-22 |
+| M145 | DSGX | software | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; DESCARTES SYSTEMS GROUP INC, $7.60B | 2026-12-22 |
 | M146 | BZ | internet_platforms | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Kanzhun Ltd, $7.24B | 2026-12-22 |
 | M147 | VEON | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; VEON Ltd., $5.15B | 2026-12-22 |
 | M148 | TEO | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TELECOM ARGENTINA SA, $5.06B | 2026-12-22 |

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (converted from Canadian dollars at ~1.38 CAD per USD [Assumption]). Price: USD per share.
+# Shares: millions, diluted.
+
+ticker: "CAE"
+name: "CAE Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-high          # Canadian maker of flight simulators and provider of pilot and military training [Reference];
+                           # heavy capital spending on training centers; ~$2.3B debt
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (March years), cash flow FY2025-FY2026, quarters Q3 FY2026-Q2 FY2027 and Q2 FY2027 balance sheet, in CAD (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Fiscal year ends March 31. Revenue CAD 3.37B (FY2022) -> 4.91B (FY2026), ~4.96B TTM. GAAP operating profit TTM ~CAD 524M after ~CAD 155M of restructuring and other one-offs; FY2024 included ~CAD 729M of write-downs. Half of the one-offs kept as recurring cost. Capex CAD 361-444M a year; D&A CAD 415-460M. Equity stakes in training joint ventures (CAD 599M) counted at 80%."
+
+market:
+  price: 29.69             # Webull 2026-12-22 (52-week range $22.76-$34.24)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 321.3  # diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 387     # CAD 534M / 1.38
+  long_term_debt: 1863     # CAD 2,571M / 1.38
+  lease_liabilities: 0
+  cash: 413                # CAD 570.5M / 1.38
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 55    # CAD 75.7M / 1.38
+  non_operating_assets: 347  # CAD 598.9M joint-venture stakes / 1.38 x 80%
+
+history:
+  - {year: 2022, revenue: 2443, net_income: 103, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2906, net_income: 161, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3103, net_income: -220, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3411, net_income: 294, dividends: 0, buybacks_net: 0, d_and_a: 300, capex: 322, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 3561, net_income: 227, dividends: 0, buybacks_net: 0, d_and_a: 333, capex: 262, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 375 # UNLEVERED. TTM operating profit ~CAD 524M + half of one-offs ~CAD 78M + ~CAD 70M acquired
+                                 # amortization = ~CAD 670M x (1 - 22% tax) = ~CAD 523M ≈ $380M, less ~$5M minority ≈ $375M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06               # [Inference] revenue +10% a year FY2022-FY2026; pilot shortage and defense budgets
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.4              # debt paydown; dividend restarting [Reference]
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
