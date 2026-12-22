@@ -7096,3 +7096,7 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Price $58.98 (Webull close 2026-12-19), TTM EPS $6.74 (8.7x), book $53.70/share (1.10x). Expected ~13.2%/yr.
 - ROA ~2.5% on a very large capital cushion; 20c test passes 2020-25 (~22c) but EPS flat since 2023.
 - Main risk: falling rates and US-Mexico trade policy; founder-era CEO succession. Write-up: industries/banks/IBOC/.
+## 2026-12-22 — GH (Guardant Health) — Too hard (Duet)
+- Decision: Too hard (losing ~$420M a year). What-if intrinsic ~$103 vs $177.04 (Dec 21 close).
+- Why: losses barely shrinking; negative equity; ~24x sales.
+- Review on: first year of positive free cash flow.

@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GH"
+name: "Guardant Health"
+industry: "healthcare_services"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow"
+risk: high                 # losses ~$420M a year; negative equity; $1.5B convertibles; ~24x sales; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2022-2025 and Q3 2026 balance sheet; Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet, phase 2b). Blood tests for cancer: Guardant360 (tumour profiling), Reveal (recurrence), Shield (colon cancer screening blood test, FDA approved 2024) [Inference: from memory, not checked]. Revenue $450M (2022) -> $982M (2025, +33%); net loss $654M -> $416M. Cash $1.03B; convertible debt $1.50B; shareholders' equity -$276M. Market value ~$24B at $177.04 (Dec 21). What-if only: $400M owner earnings growing 20%."
+
+market:
+  price: 177.04
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 135
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1502
+  lease_liabilities: 150
+  cash: 1027
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 450, net_income: -655, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 564, net_income: -479, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 739, net_income: -436, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 982, net_income: -416, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400    # WHAT-IF ONLY [Inference]: profit after stock pay once Shield scales; today it loses ~$0.4B a year.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.20
+  growth_6_10: 0.10
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

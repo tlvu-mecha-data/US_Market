@@ -398,8 +398,8 @@ below are free for whichever worker runs out first (rule 5).
 | 90-59 | ~~RVMD~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (just launched); what-if ~$207 vs $174.10 | 2026-12-22 |
 | 90-60 | ~~INSM~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (fast launch, no profit); what-if ~$194 vs $170.12 | 2026-12-22 |
 | 90-61 | ~~ROIV~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Too hard (almost no sales); what-if ~$44 vs $42.00 | 2026-12-22 |
-| 90-62 | GH | healthcare_services | neutral | Duet | in progress | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$24B market value, Dec 22); biggest first | 2026-12-22 |
-| 90-63 | ALNY | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$23B market value, Dec 22); biggest first | 2026-12-22 |
+| 90-62 | ~~GH~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Too hard (losses); what-if ~$103 vs $177.04 | 2026-12-22 |
+| 90-63 | ALNY | pharma_biotech | neutral | Duet | in progress | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$23B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-64 | SMMT | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$18B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-65 | BBIO | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$17B market value, Dec 22); biggest first | 2026-12-22 |
 | 90-66 | JAZZ | pharma_biotech | neutral | Duet | open | Duet lane (health care and staples), phase 2b: US company over ~$10B not in the queue (~$15B market value, Dec 22); biggest first | 2026-12-22 |
