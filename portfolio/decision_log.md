@@ -9733,3 +9733,6 @@ LFVN (LifeVantage). Buy $1.56 vs $3.21, expected ~-4%/yr. Small debt-free direct
 
 ## 2026-12-22 — SOWG — Too hard (Duet, loss-making staples pass)
 SOWG (Sow Good Inc.). Too hard: No revenue in 2024-25; losses; negative book value. Not valued. Source: Webull. Details: industries/food_household/SOWG/.
+
+## 2026-12-22 — HAIN — Too hard (Duet, loss-making staples pass)
+HAIN (The Hain Celestial Group, Inc.). Too hard: Losses FY2023-26 with $1B of write-downs; all $586M of debt due within a year; shares at $0.13. Not valued. Source: Webull. Details: industries/food_household/HAIN/.
