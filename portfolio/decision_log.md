@@ -11807,3 +11807,6 @@ Travel + Leisure. Q3 2026 release: corporate debt $4,041M; non-recourse $2,025M 
 
 ## 2026-12-22 — HGV — second look, stays Too hard (Duet)
 Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2,891M. With the split, intrinsic ~$24.53 and 20% price -$2.58 vs price $37.73. Buybacks $410M vs adjusted free cash flow $206M in nine months. Details: industries/restaurants_leisure/HGV/.
+
+## 2026-12-22 — SFNC, WSFS, INDB — filing checks: buy prices unchanged (Duet)
+- Simmons: back to profit after the 2025 bond-sale loss. WSFS: EPS +34%, $213m buybacks; $597m unrealized bond losses in book. Independent Bank: EPS +82% as 2025 deal costs fell away. Prices: Webull close 2026-12-22.

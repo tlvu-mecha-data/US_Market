@@ -9,12 +9,13 @@ too_hard_reason: ''
 risk: low
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $6.75 (10.3x), book $73.54/share (0.94x; no preferred stock), dividend ~$2.56 (3.7%). ROE on start-of-year book 5.1-12.1% 2016-25 (~8.6%; 2021 and 2024-25 held down by deal costs for Meridian
-  and Enterprise Bancorp). Goodwill from deals is large, so tangible returns are higher.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $6.75 (10.3x), book $73.54/share (0.94x; no preferred stock), dividend ~$2.56 (3.7%). ROE on start-of-year book 5.1-12.1% 2016-25 (~8.6%; 2021 and 2024-25 held down by deal costs for Meridian
+  and Enterprise Bancorp). Goodwill from deals is large, so tangible returns are higher. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $5.23 vs $2.88 (2025 had $27m of deal costs and a $61m provision;
+  2026 $3m and $18m); bought back 2.4m shares for $198m; equity $3.45bn on 46.9m shares, no preferred; goodwill and intangibles $1.20bn (tangible book ~$48/share). Buy price unchanged.'
 market:
   price: 69.34
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 46.3
 history:

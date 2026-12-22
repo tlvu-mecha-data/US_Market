@@ -6,7 +6,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $63.03 (10% discount rate, normal-cycle ROE 9.0%) |
-| Buy price (USD/share) | **$47.10** (price $69.34 on 2026-12-19; 20%-a-year price $47.10) |
+| Buy price (USD/share) | **$47.10** (price $69.34 on 2026-12-22; 20%-a-year price $47.10) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 7.4% |
 | $ earned per $1 retained (per share, last 5y) | 6.4% — per share 2020-25: EPS $3.64 to $4.44 on ~$13.1 kept (~6c); fails the 20c bar, because deals paid in shares (Meridian 2021, Enterprise 2025) grew book faster than earnings. DPS approximate. |

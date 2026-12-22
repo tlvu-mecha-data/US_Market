@@ -9,12 +9,14 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $1.79 (9.9x), book $23.18/share (0.77x; no preferred stock), dividend ~$0.86 (4.8%). 2025 loss of -$2.96/share came from selling low-yield bonds at a loss and raising new shares in mid-2025
-  (shares up to ~144m). ROE on start-of-year book 5.7-10.0% 2016-23 (~8.3%), 4.4% in 2024.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $1.79 (9.9x), book $23.18/share (0.77x; no preferred stock), dividend ~$0.86 (4.8%). 2025 loss of -$2.96/share came from selling low-yield bonds at a loss and raising new shares in mid-2025
+  (shares up to ~144m). ROE on start-of-year book 5.7-10.0% 2016-23 (~8.3%), 4.4% in 2024. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $1.25 vs -$3.63 (2025 sold ~$3.2bn of bonds for a $626m after-tax
+  loss and issued 18.65m shares for $327m); 2026 provision $44m; equity $3.35bn, no preferred; goodwill and intangibles $1.40bn (tangible book ~$13.5/share); unrealized bond losses still $445m (from $293m).
+  Buy price unchanged.'
 market:
   price: 17.745
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 144.2
 history:

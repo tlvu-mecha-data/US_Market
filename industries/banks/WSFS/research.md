@@ -6,7 +6,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $62.63 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$45.87** (price $68.15 on 2026-12-19; 20%-a-year price $45.87) |
+| Buy price (USD/share) | **$45.87** (price $68.15 on 2026-12-22; 20%-a-year price $45.87) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.7% |
 | $ earned per $1 retained (per share, last 5y) | 16.2% — per share 2020-25: EPS $2.27 to $5.09 on ~$20.6 kept (~14c); fails the 20c bar (Bryn Mawr Trust deal in 2022 issued shares). DPS approximate. |
