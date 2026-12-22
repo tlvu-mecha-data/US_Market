@@ -6308,3 +6308,9 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
   conversion (big inventory); 20c 12c to 2025, ~29c to TTM.
 - Method: EV/owner earnings ~$188M; EV ~$6.1B; growth 6%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — SJM (The J.M. Smucker Company) — Watch at $29.39 (Duet)
+- Decision: Watch. Buy price $29.39 vs $124.48 (Dec 21 close); ~2% a year at today's price; intrinsic ~$90.
+- Why: coffee and Uncrustables earn well (~$1.1B free cash flow), but Hostess written down ~$3B, $6.7B debt, sales slipping; 20c n/a.
+- Method: unlevered owner earnings ~$1.33B, EV/OE 15x, growth 1% then 2.5%, exit 12x, MOS 30%.
+- Review on: Q3 FY2027 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
