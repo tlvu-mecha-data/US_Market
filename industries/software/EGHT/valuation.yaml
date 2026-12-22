@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EGHT"
+name: "8x8, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # cloud phone, video and contact-centre software for businesses; revenue flat; $308M of debt ($107M due within a year)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull quarters Q3 FY2026-Q2 FY2027 (years end Mar 31), Q2 FY2027 balance sheet and price (data.sec.gov blocked from Duet)"
+notes: "Second look 2026-12-22 (Duet, mid/small tech lane; was Too hard as too expensive to value). Revenue ~$752M TTM (quarters $185M, $185M, $190M, $192M; ~+3%). GAAP operating profit $9.7M, $3.3M, $4.3M, $6.9M; TTM ~$24M after stock pay. Debt $308M ($107M due within a year), cash $102M, equity $156M. Diluted shares ~146M."
+
+market:
+  price: 1.92             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 146.3   # diluted average Q2 FY2027
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 107.3
+  long_term_debt: 200.4
+  lease_liabilities: 0
+  cash: 101.7
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2027, revenue: , net_income: 7.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 25  # UNLEVERED. TTM GAAP operating profit ~$24M plus ~$8M of acquired amortization [Guess] = ~$32M x (1 - 21% tax) = ~$25M; stock pay kept as a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02               # [Inference]
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 0.4

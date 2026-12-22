@@ -11829,3 +11829,8 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 ## 2026-12-22 — SKWD, HAFC — filing checks: buy prices unchanged (Duet)
 - Skyward: bought Apollo (Lloyd's) Jan 2026; goodwill and intangibles now $469m and debt $437m; premiums +36%, combined ratio ~90%. Hanmi: nine-month EPS +28%, no preferred. Prices: Webull close 2026-12-22.
+
+## 2026-12-22 — EGHT (8x8) — Watch, buy price $0.40 (Duet)
+- Price $1.92 (Webull 2026-12-22). Second look: cloud phone and contact-centre software at ~21.1x owner earnings (was Too hard). Expected ~-8%/yr.
+- Main risk: refinancing debt while customers drift to Microsoft and Zoom.
+- Write-up: industries/software/EGHT/.
