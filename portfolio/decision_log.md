@@ -9213,3 +9213,5 @@ Expro Group (oilfield services in ~60 countries; merged with Frank's Internation
 - Price $21.82 (Webull 2026-12-22). Cyclical broker at a trough; $373M cash and securities, no debt. Expected ~16%/yr.
 - Main risk: rates staying high so property sales stay slow for years.
 - Write-up: industries/real_estate/MMI/.
+## 2026-12-22 — ECVT — Watch, buy price $2.84 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+ECVT (Ecovyst, sulfuric acid regeneration for refineries; formerly PQ Group). Buy $2.84 vs $9.98 (Dec 21 close), expected ~2.3%/yr. EV ~$1.5B on ~$90M unlevered owner earnings (~17x). Continuing net income ~$50M; reported losses 2020, 2021, 2024, 2025 from business sales; debt cut to $0.49B after the 2025 sale. Lean pass on Webull only. Medium risk, MOS 30%.
