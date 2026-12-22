@@ -1454,11 +1454,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M280 | ~~CHCT~~ | real_estate | see industry | Duet | done | Watch, buy $0.75 vs $15.75 (~6%/yr) | 2026-12-22 |
 | M281 | ~~GOOD~~ | real_estate | see industry | Duet | done | Watch, buy $2.76 vs $8.73 (~4%/yr) | 2026-12-22 |
 | M282 | ~~TRC~~ | real_estate | see industry | Duet | done | Too hard: long-dated land development | 2026-12-22 |
-| M283 | FPI | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Farmland Partners Inc., $0.41B | 2026-12-22 |
+| M283 | ~~FPI~~ | real_estate | see industry | Duet | done | Watch, buy $1.40 vs $9.78 (~1%/yr) | 2026-12-22 |
 | M284 | ~~BRSP~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |
 | M285 | ~~TCI~~ | real_estate | see industry | Duet | done | Too hard: controlled company, tiny float | 2026-12-22 |
 | M286 | ~~ARL~~ | real_estate | see industry | Duet | done | Too hard: controlled company, tiny float | 2026-12-22 |
-| M287 | PINE | real_estate | see industry | Duet | open | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Alpine Income Property Trust, Inc., $0.30B | 2026-12-22 |
+| M287 | PINE | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM; Alpine Income Property Trust, Inc., $0.30B | 2026-12-22 |
 | M288 | ~~ALCO~~ | real_estate | see industry | Duet | done | Too hard: business in transition | 2026-12-22 |
 | M289 | ~~REFI~~ | real_estate | see industry | Duet | done | Too hard: lender to cannabis companies | 2026-12-22 |
 | M290 | ~~ACRE~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender | 2026-12-22 |

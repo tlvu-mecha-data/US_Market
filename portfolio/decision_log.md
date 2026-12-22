@@ -9423,3 +9423,8 @@ WERN (Werner Enterprises, truckload carrier). Buy $2.60 vs $26.20 (Dec 21 close)
 
 ## 2026-12-22 — RES — Watch, buy price $2.38 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 RES (RPC Inc., US oilfield services). Buy $2.38 vs $5.27 (Dec 21 close), expected ~-2.4%/yr. EV ~$1.0B on ~$80M mid-cycle unlevered owner earnings (~13x). No debt, $0.18B cash; net income $218M (2022) to $32M (2025); family controls ~70%. Lean pass on Webull only. High risk, MOS 35%.
+
+## 2026-12-22 — FPI (Farmland Partners) — Watch, buy price $1.40 (Duet)
+- Price $9.78 (Webull 2026-12-22). Farmland REIT; cash yield too low for our method; price rests on land value. Expected ~1%/yr.
+- Main risk: farm values falling with lower crop prices or higher rates.
+- Write-up: industries/real_estate/FPI/.
