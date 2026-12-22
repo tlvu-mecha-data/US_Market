@@ -58,3 +58,7 @@ See valuation.md. EV ~$0.67B (market value ~$0.92B − ~$254M excess cash).
 shrinking. Main risk: AI replacing freelance jobs faster than Upwork can move to bigger, harder work.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (Feb 9, 2026; same figures as the 10-K): revenue $787.8M, GAAP operating profit $129.3M after $65.4M stock pay, net income $115.4M with a normal $37.8M tax charge, operating cash flow $248.3M; cash $294.4M and securities $378.4M against $359.8M of debt due in 2026, which was repaid by Q3 2026 (cash and securities $304.3M, no debt, as modelled); diluted shares 140.7M for FY2025, 128.3M at Q3 2026 after buybacks (used). Buy price $5.11 held.

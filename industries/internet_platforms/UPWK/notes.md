@@ -1,2 +1,3 @@
 # UPWK reading log
 - 2026-12-22: Webull income FY2021-25 + 4 quarters, Q3'26 balance sheet, snapshot ($7.19, range $6.79-$22.84). Buy $5.11, ~11%/yr even with -3%/yr growth.
+- 2026-12-22 annual-report check: Checked against the FY2025 annual results (Feb 9, 2026; same figures as the 10-K): revenue $787.8M, GAAP operating profit $129.3M after $65.4M stock pay, net income $115.4M with a normal $37.8M tax charge, operating cash flow $248.3M; cash $294.4M and securities $378.4M against $359.8M of debt due in 2026, which was repaid by Q3 2026 (cash and securities $304.3M, no debt, as modelled); diluted shares 140.7M for FY2025, 128.3M at Q3 2026 after buybacks (used). Buy price $5.11 held.
