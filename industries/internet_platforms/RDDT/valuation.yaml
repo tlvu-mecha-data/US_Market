@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RDDT"
+name: "Reddit, Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # profitable only since 2025; ads are ~90% of sales; traffic partly comes from Google search; young public company
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). IPO March 2024; 2024 loss mostly IPO stock pay. Pays almost no tax yet (old losses). Cash and securities $3.03B, no debt. Buybacks $325M in Q2-Q3 2026."
+
+market:
+  price: 113.44            # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 201.9  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1357.6
+  short_term_investments: 1675.8
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 666.7, net_income: -158.6, dividends: 0, buybacks_net: -7.0, equity_end: 1474.4, d_and_a: 8.0, capex: 6.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 804.0, net_income: -90.8, dividends: 0, buybacks_net: -8.4, equity_end: 1440.6, d_and_a: 13.7, capex: 9.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1300.2, net_income: -484.3, dividends: 0, buybacks_net: -689.0, equity_end: 2130.7, d_and_a: 15.6, capex: 6.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2202.5, net_income: 529.7, dividends: 0, buybacks_net: -25.1, equity_end: 2929.0, d_and_a: 15.9, capex: 6.7, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800 # UNLEVERED. Q3 2026 operating profit $262M x 4 = ~$1,046M (TTM $908M) taxed at a normal 23%
+                                 # (it pays ~2% now thanks to old losses) -> ~$805M. GAAP operating profit already counts stock pay
+                                 # (~$370M a year). Interest on the $3.0B cash left out (cash is taken off EV) [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.20               # [Inference] revenue +53% in Q3 2026 y/y; ads per user still a fraction of Meta's; growth slows
+  growth_6_10: 0.10
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85             # needs almost no capex; cash goes to buybacks or piles up
+  holding_years: 5
+  exit_ev_oe: 20                 # [Guess] mature ad platforms trade ~18-25x owner earnings
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -2982,3 +2982,8 @@ Format:
 ## 2026-12-22 — SO (Southern Company) — Watch at $38.65 (Duet)
 - Price $92.14 (Webull close 2026-12-21), 2.55x book, ~19.6x 2026 adjusted EPS outlook $4.70 (+9%). 21 GW large-load contracts signed; capital plan $81B+; ~$2B equity still needed; base rates frozen in Georgia and Alabama to 2029 [Reference: Q3 call].
 - P/B-ROE: BVPS $36.12, ROE 12%, growth 7%/5%, exit 2.2x, MOS 30%: intrinsic $55.22, buy price $38.65; ~5-7%/yr at today's price. Research: `industries/utilities/SO/`.
+## 2026-12-22 — RDDT (Reddit) — Watch, buy price $106 (Duet)
+- Price: $113.44  Buy price: $106  Intrinsic value: $177
+- Thesis: debt-free ad platform, revenue +53% in Q3 2026, 40% free cash flow margin, ~25x run-rate owner earnings.
+- Biggest risk: US users falling as Google search sends fewer visitors; profitable under two years (40% margin of safety).
+- Write-up: industries/internet_platforms/RDDT/research.md (Duet mid/small cap tech lane).

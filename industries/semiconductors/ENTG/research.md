@@ -85,3 +85,5 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A, pro
 
 **Watch, buy price $45** (vs $156.83). A good consumables business riding the AI chip build-out, but the CMC deal broke the
 per-share record and the price already assumes a long boom. Review on FY2026 results (February 2027).
+
+Plain-English doc: https://claude.ai/artifact/AXwBmUcHfMqA7m53HCdYAC
