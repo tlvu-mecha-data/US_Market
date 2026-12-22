@@ -8406,3 +8406,8 @@ Suzano (Brazil, eucalyptus pulp). Watch, not buyable: the 20%-a-year price is be
 ## 2026-12-22 — SVM — Too hard; silver miner in China, loss FY2026 ($6.97); no deep dive
 ## 2026-12-22 — LOMA — Too hard; Argentine cement, peso inflation accounting ($9.97 ADS); no deep dive
 - Same rules as other commodity producers and Argentine names (Duet mid/small cap lane, foreign list).
+
+## 2026-12-22 — AUDC (AudioCodes) — Watch, buy price $4.31 (Duet)
+- Price $9.975 (Webull 2026-12-22). Owner earnings ~$11M; EV ~$0.22B (~19.5x). Expected ~0%/yr.
+- Main risk: shrinking hardware sales and dependence on Microsoft.
+- Write-up: industries/tech_hardware/AUDC/.
