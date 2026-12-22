@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 520 + one-offs ~36 = ~556 (10.1% of 5,521 sales) x (1-0.30) = ~389
+# + deal amortisation ~50 (est.) - stock pay ~30 (est.) = ~409; FY2025 basis ~427. ~415 used. Capex (~203) below D&A (~291).
+ticker: BCO
+name: The Brink's Company
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Armored cash transport, ATM services and cash-handling devices for
+  retailers and banks [Reference]. Debt 4,155 vs cash 1,563 at Q3 2026; part of that cash is likely tied to customer cash handling
+  (assumed 800 needed). Equity only ~300 after buybacks. Q3 2026 had ~32 of one-off charges.
+market:
+  price: 125.16
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 41.5
+balance_sheet:
+  short_term_debt: 357
+  long_term_debt: 3798
+  lease_liabilities: 0
+  cash: 1563
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 85
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 4200, net_income: 105, dividends: 37, buybacks_net: 198, equity_end: 450, d_and_a: 240, capex: 168, sbc: 0}
+- {year: 2022, revenue: 4536, net_income: 171, dividends: 38, buybacks_net: 52, equity_end: 420, d_and_a: 246, capex: 183, sbc: 0}
+- {year: 2023, revenue: 4875, net_income: 88, dividends: 40, buybacks_net: 170, equity_end: 400, d_and_a: 276, capex: 203, sbc: 0}
+- {year: 2024, revenue: 5012, net_income: 163, dividends: 42, buybacks_net: 204, equity_end: 300, d_and_a: 293, capex: 223, sbc: 0}
+- {year: 2025, revenue: 5261, net_income: 200, dividends: 42, buybacks_net: 209, equity_end: 300, d_and_a: 291, capex: 203, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 415
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.3
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -6771,3 +6771,6 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 
 ## 2026-12-22 — VFS (VinFast): Too hard
 - Gross loss every year (VND40.9T on VND90.2T revenue in 2025); net loss ~$3.8B in 2025; equity -VND134T; funded by Vingroup; ~2% float. Price $3.13, no reference value. Duet consumer lane (row 92a).
+## 2026-12-22 — BCO — Watch $13.58 vs $125.16; ~21x owner earnings; ~1%/yr; 20c not meaningful (buybacks)
+- Biggest risk: $4.2B debt; cash use shrinking; 2026 profit slipping
+- Write-up: see the company folder (Duet mid/small cap lane).
