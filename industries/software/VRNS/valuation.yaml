@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VRNS"
+name: "Varonis Systems, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year 2021-2025 (-$129M in 2025) during a shift to SaaS, heavy stock pay; owner earnings near zero today"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements and latest quarterly balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) 2021-25: 390, 474, 499, 551, 624; operating loss -99, -121, -117, -118, -147; net loss -117, -125, -101, -96, -129. Sep 2026: cash and investments 938, convertible debt 454, equity 434; 115.3m shares. 52-week range $19.70-50.31."
+
+market:
+  price: 49.81
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 115.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 454
+  lease_liabilities: 0
+  cash: 271
+  short_term_investments: 360
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 306
+
+history:
+  - {year: 2021, revenue: 390, net_income: -117, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 474, net_income: -125, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 499, net_income: -101, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 551, net_income: -96, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 624, net_income: -129, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 120
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.18
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

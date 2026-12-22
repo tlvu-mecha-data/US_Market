@@ -714,8 +714,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T115 | ~~WULF~~ | software | see industry | Duet | done | Speculative; losses |  |
 | T116 | ~~LBTYA~~ | telecom_cable | see industry | Duet | done | Complex leveraged cable holding |  |
 | T117 | ~~RGTI~~ | tech_hardware | see industry | Duet | done | Speculative; losses |  |
-| T118 | SAIL | software | see industry | Duet | in progress | SailPoint (~$15.9B) |  |
-| T119 | S | software | see industry | Duet | to do | SentinelOne (~$11.8B) |  |
+| T118 | ~~SAIL~~ | software | see industry | Duet | done | Software; losses every year |  |
+| T119 | S | software | see industry | Duet | in progress | SentinelOne (~$11.8B) |  |
 | T120 | VRNS | software | see industry | Duet | to do | Varonis (~$5.7B) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)

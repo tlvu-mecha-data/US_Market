@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SAIL"
+name: "SailPoint, Inc."
+industry: "software"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP losses every year (-$294M to common in FY2026), heavy stock pay after the 2025 re-listing; private-equity owner (Thoma Bravo) controls about 80%; goodwill and intangibles are $6.5B of $7.6B assets"
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements and latest quarterly balance sheet (USD); Nasdaq close 2026-12-21"
+notes: "Revenue ($m) FY24-26 (year to January): 700, 862, 1,071; operating loss -333, -189, -307; net loss to common -395, -316, -294. Oct 2026: cash 368, no debt, goodwill 5,250, intangibles 1,245, equity 6,891; 575m shares, only ~112m publicly floated. 52-week range $10.30-28.90."
+
+market:
+  price: 28.73
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 575.3
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 368
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2024, revenue: 700, net_income: -395, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 862, net_income: -316, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 1071, net_income: -294, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.18
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
