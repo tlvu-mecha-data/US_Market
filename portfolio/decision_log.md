@@ -8546,3 +8546,9 @@ Elbit Systems (Israel, defense electronics, drones, munitions). Buy price $276.0
 
 ## 2026-12-22 — VNOM — Watch, buy price $25.66 (Duet, large industrials/materials/energy/utilities lane)
 Viper Energy (Permian mineral and royalty interests, Diamondback-controlled). Buy price $25.66 vs $38.99 (Dec 21 close), expected ~10.7%/yr. ~11.5x unlevered owner earnings of ~$1.43B at 2026 prices (run-rate revenue ~$2.67B less costs, cash tax and depletion as replacement cost); all 361.6m units counted. Oil price taker, grows by buying royalties with shares, related-party deals with Diamondback. Lean pass on Webull only. Medium risk, MOS 35%, exit 12x, 9% discount.
+
+## 2026-12-22 — CPHC: Watch at $9.09
+
+- Decision: **Watch**, buy price $9.09 (20%-a-year price $11.33). Price $15.26 (Dec 21 close), ~2.5% a year expected.
+- Why: debt-free racetrack and card casino with land value, but operating profit fell from $17.8M (2021) to $2.5M (2025); fails the 20-cent test.
+- Plain-English doc: pending (Claude Docs daily limit).

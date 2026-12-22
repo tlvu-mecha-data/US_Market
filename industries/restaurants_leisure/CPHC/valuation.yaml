@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CPHC"
+name: "Canterbury Park Holding Corporation"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # operating profit fell from $17.8M (2021) to $2.5M (2025); small; horse racing in long decline [Inference]
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance sheets, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 8). Canterbury Park in Shakopee, Minnesota: horse racetrack, a card casino (poker and table games), food and events, plus development of its spare land (Canterbury Commons) [Reference]. Revenue ~$60M a year since 2021; operating profit $17.8M (2021), $10.9M (2022), $11.5M (2023, incl. $6.3M one-off gain), $6.4M (2024, incl. $1.7M gain), $2.5M (2025); last four quarters ~$3.4M [Fact, Webull]. Almost no debt; cash and investments $22.3M; long-term notes receivable $29.0M (tied to the land development) and long-term investments $4.8M (Sep 2026) [Fact, Webull; Inference on what they are]."
+
+market:
+  price: 15.26             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 5.21   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0.04
+  long_term_debt: 0.05
+  lease_liabilities: 0
+  cash: 17.3
+  short_term_investments: 5.0
+  operating_cash_needed: 8     # [Inference] card casino cash on hand and seasonal racing costs
+  minority_interest: 0
+  non_operating_assets: 25.0   # [Inference] ~70% of $29.0M notes receivable from the land development (paid over many years, uncertain) + $4.8M investments
+
+history:
+  - {year: 2020, revenue: 33.1, net_income: 1.1, dividends: 0.3, buybacks_net: -0.2, equity_end: 51.3, d_and_a: 2.7, capex: 2.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 59.9, net_income: 11.8, dividends: 0, buybacks_net: -0.2, equity_end: 64.4, d_and_a: 2.8, capex: 3.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 66.8, net_income: 7.5, dividends: 1.4, buybacks_net: -0.2, equity_end: 71.2, d_and_a: 3.0, capex: 5.0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 61.4, net_income: 10.6, dividends: 1.4, buybacks_net: -0.2, equity_end: 81.8, d_and_a: 3.1, capex: 7.9, sbc: , interest_expense: 0, other_adjustments: -4.6}
+  - {year: 2024, revenue: 61.6, net_income: 2.1, dividends: 1.4, buybacks_net: -0.3, equity_end: 84.1, d_and_a: 3.6, capex: 16.2, sbc: , interest_expense: 0, other_adjustments: -1.2}
+  - {year: 2025, revenue: 59.6, net_income: -0.5, dividends: 1.4, buybacks_net: -0.2, equity_end: 83.9, d_and_a: 4.0, capex: 4.9, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3.3   # UNLEVERED [Inference]. Core operating profit ~$4.5M (2024 ex gain $4.7M, 2025 $2.5M,
+                                   # last four quarters $3.4M) x 0.73 after tax; maintenance capex about equal to D&A (~$4M).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
