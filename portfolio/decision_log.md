@@ -8461,3 +8461,6 @@ Gerdau (Brazil/US long steel, preferred ADS). Buy price $2.86 vs $4.33 (Dec 21 c
 - Decision: **Too hard** (debt). Price $37.22 (Dec 21 close).
 - Why: ~$1.22B debt vs ~$125M profit before interest and falling; negative equity; dividend cut; intrinsic value below zero on our numbers. Activist pushing for a sale.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — LPG — Too hard; LPG carriers, profit follows charter rates ($48.09); no deep dive
+- Same rule as INSW in the transportation study (Duet mid/small cap lane, US small-float list).

@@ -796,6 +796,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 
 Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in the same four sectors, worth about $1-15B (Webull market value 2026-12-22), biggest first; over $15B is left to the large lane (YPF is IM-124, CNH is already Too hard). Changed later on 2026-12-22: the large lane takes foreign names worth $8-15B, so rows above $8B not yet started are marked moved (EMBJ was already done here). Left out: loss-makers and pre-revenue miners (NXE, DNN, NG, LAC), companies under $1B (EDN, SID, BAK, AZUL), BEPC (same company as BEP) and banks. After these come profitable US companies under $1B in the same sectors.
 
+Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the same sectors that the first pass left out because their public float was under $1.5B, worth about $0.35-5.5B (Webull market value 2026-12-22), biggest first. Left out: loss-makers on Webull TTM (CRGY, COHU, HOS, NBR, RES, MBC, BV, PUMP, SMC, KOP, VTS, GRNT, HNRG, SRTA, BXC, ASIX, HDSN), names under ~$0.3B (ORN, RNGR, TG), and names that belong to other sectors' lanes (VECO semiconductor tools, CRCT consumer crafts, MLAB life science tools, TACO a blank-check company). ACCO and QUAD stay in the tech lane's rows.
+
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
 | IMS-001 | ~~AMRZ~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $16.27 (price $43.34, ~3%/yr) | 2026-12-22 |
@@ -1019,6 +1021,76 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-219 | ~~GSL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container ship leasing, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-220 | ~~FLNG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: LNG carriers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-221 | ~~LOMA~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine cement, peso inflation accounting; no deep dive | 2026-12-22 |
+| IMS-222 | SEI | industrial_machinery | tailwind | Duet | in progress | US company, profitable on Webull TTM, no deep dive yet; Solaris Energy Infrastructure, Inc, $5.50B | 2026-12-22 |
+| IMS-223 | SNDR | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Schneider National, Inc, $4.77B | 2026-12-22 |
+| IMS-224 | FA | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; First Advantage Corp, $3.61B | 2026-12-22 |
+| IMS-225 | PARR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Par Pacific Holdings, Inc, $3.22B | 2026-12-22 |
+| IMS-226 | ATRO | aerospace_defense | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Astronics Corp, $3.19B | 2026-12-22 |
+| IMS-227 | DKL | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Delek Logistics Partners, Lp, $2.97B | 2026-12-22 |
+| IMS-228 | CENX | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Century Aluminum Co, $2.68B | 2026-12-22 |
+| IMS-229 | CTRI | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Centuri Holdings, Inc, $2.55B | 2026-12-22 |
+| IMS-230 | VVX | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; V2X, Inc, $2.42B | 2026-12-22 |
+| IMS-231 | ~~LPG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: LPG carriers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
+| IMS-232 | NESR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; National Energy Services Reunited Corp., $2.08B | 2026-12-22 |
+| IMS-233 | FLOC | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Flowco Holdings Inc, $2.03B | 2026-12-22 |
+| IMS-234 | KMT | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Kennametal Inc, $1.91B | 2026-12-22 |
+| IMS-235 | IOSP | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Innospec Inc, $1.87B | 2026-12-22 |
+| IMS-236 | PRLB | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Proto Labs Inc, $1.83B | 2026-12-22 |
+| IMS-237 | GRC | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Gorman Rupp Co, $1.79B | 2026-12-22 |
+| IMS-238 | GIC | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Global Industrial Co, $1.73B | 2026-12-22 |
+| IMS-239 | KALU | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Kaiser Aluminum Corp, $1.72B | 2026-12-22 |
+| IMS-240 | KRP | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Kimbell Royalty Partners, Lp, $1.66B | 2026-12-22 |
+| IMS-241 | TILE | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Interface Inc, $1.64B | 2026-12-22 |
+| IMS-242 | NRP | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Natural Resource Partners Lp, $1.59B | 2026-12-22 |
+| IMS-243 | INVX | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Innovex International, Inc, $1.51B | 2026-12-22 |
+| IMS-244 | HLIO | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Helios Technologies, Inc, $1.48B | 2026-12-22 |
+| IMS-245 | HLMN | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Hillman Solutions Corp., $1.36B | 2026-12-22 |
+| IMS-246 | ALNT | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Allient Inc, $1.34B | 2026-12-22 |
+| IMS-247 | DMLP | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Dorchester Minerals, L.P., $1.29B | 2026-12-22 |
+| IMS-248 | PLPC | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Preformed Line Products Co, $1.26B | 2026-12-22 |
+| IMS-249 | TNC | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Tennant Co, $1.22B | 2026-12-22 |
+| IMS-250 | MNR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Mach Natural Resources Lp, $1.22B | 2026-12-22 |
+| IMS-251 | VTOL | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Bristow Group Inc, $1.17B | 2026-12-22 |
+| IMS-252 | WLDN | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Willdan Group, Inc, $1.16B | 2026-12-22 |
+| IMS-253 | AMRC | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Ameresco, Inc, $1.15B | 2026-12-22 |
+| IMS-254 | SHLS | electrical_equipment | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Shoals Technologies Group, Inc, $1.13B | 2026-12-22 |
+| IMS-255 | BKV | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Bkv Corp, $1.13B | 2026-12-22 |
+| IMS-256 | REX | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Rex American Resources Corp, $1.12B | 2026-12-22 |
+| IMS-257 | NPK | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; National Presto Industries Inc, $1.11B | 2026-12-22 |
+| IMS-258 | MSEX | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Middlesex Water Co, $1.05B | 2026-12-22 |
+| IMS-259 | MYE | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Myers Industries Inc, $1.04B | 2026-12-22 |
+| IMS-260 | UTL | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Unitil Corp, $1.00B | 2026-12-22 |
+| IMS-261 | TRNS | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Transcat Inc, $1.00B | 2026-12-22 |
+| IMS-262 | GHM | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Graham Corp, $0.95B | 2026-12-22 |
+| IMS-263 | LNN | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Lindsay Corp, $0.94B | 2026-12-22 |
+| IMS-264 | MRTN | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Marten Transport Ltd, $0.94B | 2026-12-22 |
+| IMS-265 | MLKN | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Millerknoll, Inc, $0.92B | 2026-12-22 |
+| IMS-266 | DEC | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Diversified Energy Co, $0.90B | 2026-12-22 |
+| IMS-267 | APOG | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Apogee Enterprises, Inc, $0.89B | 2026-12-22 |
+| IMS-268 | MTW | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Manitowoc Co Inc, $0.85B | 2026-12-22 |
+| IMS-269 | PLOW | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Douglas Dynamics, Inc, $0.85B | 2026-12-22 |
+| IMS-270 | ASTE | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Astec Industries Inc, $0.84B | 2026-12-22 |
+| IMS-271 | TTI | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Tetra Technologies Inc, $0.83B | 2026-12-22 |
+| IMS-272 | NWPX | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Nwpx Infrastructure, Inc, $0.82B | 2026-12-22 |
+| IMS-273 | CVLG | transportation | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Covenant Logistics Group, Inc, $0.81B | 2026-12-22 |
+| IMS-274 | REPX | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Riley Exploration Permian, Inc, $0.80B | 2026-12-22 |
+| IMS-275 | WLFC | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Willis Lease Finance Corp, $0.79B | 2026-12-22 |
+| IMS-276 | NPKI | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Npk International Inc, $0.74B | 2026-12-22 |
+| IMS-277 | INR | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Infinity Natural Resources, Inc, $0.72B | 2026-12-22 |
+| IMS-278 | WLKP | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Westlake Chemical Partners Lp, $0.69B | 2026-12-22 |
+| IMS-279 | DAKT | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Daktronics Inc /Sd/, $0.67B | 2026-12-22 |
+| IMS-280 | LEGH | building_construction | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Legacy Housing Corp, $0.64B | 2026-12-22 |
+| IMS-281 | PKOH | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Park Ohio Holdings Corp, $0.63B | 2026-12-22 |
+| IMS-282 | CAPL | business_services | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Crossamerica Partners Lp, $0.59B | 2026-12-22 |
+| IMS-283 | PKE | aerospace_defense | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Park Aerospace Corp, $0.55B | 2026-12-22 |
+| IMS-284 | YORW | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; York Water Co, $0.50B | 2026-12-22 |
+| IMS-285 | GNE | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Genie Energy Ltd., $0.49B | 2026-12-22 |
+| IMS-286 | JBI | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Janus International Group, Inc, $0.48B | 2026-12-22 |
+| IMS-287 | IIIN | materials | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Insteel Industries Inc, $0.47B | 2026-12-22 |
+| IMS-288 | SD | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Sandridge Energy Inc, $0.41B | 2026-12-22 |
+| IMS-289 | CWCO | utilities | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Consolidated Water Co. Ltd., $0.40B | 2026-12-22 |
+| IMS-290 | ERII | industrial_machinery | tailwind | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Energy Recovery, Inc, $0.38B | 2026-12-22 |
+| IMS-291 | CLB | energy | neutral | Duet | to do | US company, profitable on Webull TTM, no deep dive yet; Core Laboratories Inc /De/, $0.37B | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap tech and communication companies with no deep dive yet (added 2026-12-22)
 
