@@ -7124,3 +7124,7 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Why: ROE ~21% at 3.2x book; ~6% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — VSH (Vishay) — Watch, buy price $9.47 (Duet)
+- Price $25.15 (Webull 2026-12-22). Mid-cycle owner earnings ~$180M; EV ~$3.8B (~21x); net cash. Expected ~-4%/yr.
+- Main risk: another downturn in car and industrial demand while the plant-building programme continues.
+- Write-up: industries/tech_hardware/VSH/.

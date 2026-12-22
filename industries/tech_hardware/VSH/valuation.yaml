@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VSH"
+name: "Vishay Intertechnology, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # basic electronic parts (resistors, capacitors, power chips) for cars, factories and electronics;
+                           # deep cycles (operating profit $615M in 2022, $6M in 2024); heavy capex programme
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Recovering: quarterly operating profit $15M -> $22M -> $54M -> $92M over Q4 2025-Q3 2026. Owner earnings set at mid-cycle (2021-2025 average operating profit ~$320M), cut for capex running above depreciation. Convertible notes counted as debt, so basic shares used."
+
+market:
+  price: 25.15             # Webull 2026-12-22 (52-week range $14.28-$68.99)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 154.5  # 153.4M basic + ~1M awards; convert shares excluded (notes counted as debt)
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 735.5
+  lease_liabilities: 0
+  cash: 1139.9
+  short_term_investments: 5.3
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 3240.5, net_income: 298.0, dividends: 56, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3497.4, net_income: 428.8, dividends: 57, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3402.0, net_income: 323.8, dividends: 56, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2937.6, net_income: -31.2, dividends: 55, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3069.0, net_income: -9.0, dividends: 54, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 180 # UNLEVERED. Mid-cycle GAAP operating profit ~$300M x (1 - 28% tax) = ~$216M, less ~$35M of capex
+                                 # above depreciation = ~$180M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.05               # [Inference] recovery in auto and industrial demand; revenue ~$2.9-3.5B for five years
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.4              # $0.40 dividend; rest into plants
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

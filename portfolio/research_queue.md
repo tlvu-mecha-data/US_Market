@@ -1005,8 +1005,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M98 | ~~BILL~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M99 | ~~CCC~~ | software | see industry | Duet | done | Watch, buy $2.82 vs $7.75 (~3%/yr) | 2026-12-22 |
 | M100 | ~~EXTR~~ | tech_hardware | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M101 | VSH | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 40.8); VISHAY INTERTECHNOLOGY INC, $3.86B | 2026-12-22 |
-| M102 | WK | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 55.3); WORKIVA INC, $3.38B | 2026-12-22 |
+| M101 | ~~VSH~~ | tech_hardware | see industry | Duet | done | Watch, buy $9.47 vs $25.15 (~-4%/yr) | 2026-12-22 |
+| M102 | WK | software | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 55.3); WORKIVA INC, $3.38B | 2026-12-22 |
 | M103 | KLIC | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 16.4); KULICKE & SOFFA INDUSTRIES INC, $2.97B | 2026-12-22 |
 | M104 | ~~STGW~~ | media_entertainment | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M105 | PENG | semiconductors | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.2); Penguin Solutions, Inc., $2.36B | 2026-12-22 |
