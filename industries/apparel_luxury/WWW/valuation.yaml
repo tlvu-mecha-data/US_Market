@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WWW"
+name: "Wolverine World Wide, Inc."
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # footwear brands Saucony, Merrell, Wolverine, Chaco and others, sold to retailers and online [Reference];
+                           # turnaround after write-offs and brand sales in 2022-23; shoes made in Asia, tariffs
+tailwind: neutral          # [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (fiscal 2025 ended Jan 3, 2026) and quarters to Q3 2026; Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Turnaround: one-off charges $228M (2020), $339M (2022), $95M (2023); sold Sperry, Keds and other brands 2023-24 and paid debt down from ~$1.1B to $547M (Webull). Q3 2026 gross margin jumped to 54.6% from ~46-47% in other quarters; possibly tariff refunds like other shoe companies [Inference; TODO: need 10-Q], so ~$40M of that quarter is treated as one-off. GAAP operating profit is after stock-based pay."
+
+market:
+  price: 23.26             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 82.1   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 547
+  lease_liabilities: 0
+  cash: 148
+  short_term_investments: 0
+  operating_cash_needed: 75   # [Inference]
+  minority_interest: 20
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 2274, net_income: 126, dividends: 34, buybacks_net: 307, equity_end: , d_and_a: 33, capex: 34, sbc: , interest_expense: 30, other_adjustments: 0}
+  - {year: 2020, revenue: 1791, net_income: -138, dividends: 34, buybacks_net: 11, equity_end: , d_and_a: 33, capex: 10, sbc: , interest_expense: 44, other_adjustments: 228}
+  - {year: 2021, revenue: 2415, net_income: 68, dividends: 34, buybacks_net: 23, equity_end: , d_and_a: 33, capex: 18, sbc: , interest_expense: 37, other_adjustments: 34}
+  - {year: 2022, revenue: 2685, net_income: -189, dividends: 33, buybacks_net: 80, equity_end: , d_and_a: 35, capex: 37, sbc: , interest_expense: 47, other_adjustments: 339}
+  - {year: 2023, revenue: 2243, net_income: -40, dividends: 33, buybacks_net: 0, equity_end: , d_and_a: 35, capex: 15, sbc: , interest_expense: 64, other_adjustments: 95}
+  - {year: 2024, revenue: 1755, net_income: 46, dividends: 33, buybacks_net: -3, equity_end: , d_and_a: 26, capex: 20, sbc: , interest_expense: 43, other_adjustments: 1}
+  - {year: 2025, revenue: 1874, net_income: 93, dividends: 33, buybacks_net: 2, equity_end: , d_and_a: 26, capex: 15, sbc: , interest_expense: 33, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 145   # UNLEVERED [Inference]. TTM operating profit $220M less ~$40M possible one-off in Q3 2026 = ~$180M
+                                   # (2025: $150M) x 0.80 = $144M + D&A ~$26M - capex ~$18M, less a cushion; already after stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.05                 # [Inference] Saucony and Merrell growing
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80               # dividend $0.40/yr (~1.7%) plus debt paydown
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

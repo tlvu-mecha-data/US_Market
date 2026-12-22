@@ -7001,3 +7001,9 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — EXTR — Too hard (Duet)
 - Price $32.48 (Webull 2026-12-22). GAAP operating margin ~5.6% TTM, P/E ~83.
 - Revisit: Two years of GAAP operating margin above ~10%.
+## 2026-12-22 — WWW (Wolverine World Wide): Watch at $9.67
+
+- Decision: **Watch**, buy price $9.67 (20%/yr price; intrinsic $20.30, 35% MOS $13.19). Price $23.26 (Dec 21 close), ~4.2%/yr expected.
+- Why: turnaround working (operating profit ~$220M TTM, debt down to $547M), but long record of write-offs and losses; Q3 2026 margin may include one-off tariff refunds.
+- Main risk: shoe fashion cycles and tariffs.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
