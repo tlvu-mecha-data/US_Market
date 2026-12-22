@@ -2949,3 +2949,9 @@ Format:
 ## 2026-12-22 — AMD — Watch, buy price $179.93
 - Biggest risk: AI chip demand and Nvidia; price assumes fast growth
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — LPLA (LPL Financial) — Watch, buy price $178.96 (Duet)
+- Price $247.39 (Webull close 2026-12-19), TTM EPS $17.42 (14x), book $74.22/share. Expected ~12%/yr at today's price.
+- ROE on start-of-year book 37-60% 2018-24; ~24% now after shares issued for Commonwealth. 20c test fails per share (~11-17c).
+- Main risk: interest on client cash falls with rates and faces legal pressure. CEO replaced late 2024 over conduct [Reference].
+- Numbers: Webull copy of 10-K figures (SEC EDGAR blocked here). Write-up: industries/asset_managers_brokers/LPLA/.

@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: LPLA
+name: LPL Financial Holdings Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $17.42 (P/E 14.2). 2025 EPS $10.92 after $504m of deal and one-off costs (Webull normalised $13.46). ROE on start-of-year book 37-60% 2018-24, but book doubled in 2025 from shares issued
+  for the Commonwealth deal; ~24% now. Asset-light, goodwill-heavy, so P/B is high.
+market:
+  price: 247.39
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 80.0
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.13
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 9.19
+- year: 2017
+  revenue: null
+  net_income: 2.59
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 10.75
+- year: 2018
+  revenue: null
+  net_income: 4.85
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 11.45
+- year: 2019
+  revenue: null
+  net_income: 6.62
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 12.76
+- year: 2020
+  revenue: null
+  net_income: 5.86
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 16.55
+- year: 2021
+  revenue: null
+  net_income: 5.63
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 20.88
+- year: 2022
+  revenue: null
+  net_income: 10.4
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 27.35
+- year: 2023
+  revenue: null
+  net_income: 13.69
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 27.85
+- year: 2024
+  revenue: null
+  net_income: 14.03
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 39.25
+- year: 2025
+  revenue: null
+  net_income: 10.92
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 66.76
+financial:
+  bvps: 74.22
+  sustainable_roe: 0.24
+  retention: 0.4
+  eps_normalized: 17.42
+  growth_1_5: 0.09
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
