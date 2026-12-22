@@ -11365,3 +11365,6 @@ PLAY (Dave & Buster's Entertainment, Inc.). Too hard: net loss in FY2025 (Feb 20
 
 ## 2026-12-22 — CPS — Too hard (Duet, mid/small consumer)
 CPS (Cooper-Standard Holdings Inc.). Too hard: car-seal maker with net losses in 2023-2025, equity below zero, interest ~$115-134M a year against operating profit of up to $97M. Not valued. Source: Webull. Details: industries/autos/CPS/.
+
+## 2026-12-22 — CLAR — Too hard (Duet, mid/small consumer)
+CLAR (Clarus Corporation). Too hard: outdoor gear maker with operating losses every year 2023-2025 and $38-51M a year of write-downs. Not valued. Source: Webull. Details: industries/restaurants_leisure/CLAR/.
