@@ -11438,3 +11438,6 @@ SRI (Stoneridge, Inc.). Too hard: losses last year and TTM; car and truck electr
 - Write-up: industries/it_services/YEXT/.
 ## 2026-12-22 — FBIN — Too hard → Watch (Duet, industrials/materials/energy/utilities lane, Too hard revisit)
 Fortune Brands Innovations: moved from Too hard to Watch (high risk) after a first deep dive. The earlier reasons (retained test -63c, debt 3.6x EBITDA, housing) look weaker on a closer read: the retained test compares profit that included the cabinets business (spun off Dec 2022) with profit without it, continuing operating profit before charges held at $595-824M a year in 2020-25, and debt is ~2.7x cash operating profit now. Charges in 2026 ($240M Q2, $141M Q3) keep the risk high and the margin of safety at 40%. ~$7.4B EV on ~$600M normal unlevered owner earnings (~12.4x); intrinsic $55.43, buy price $24.91 vs $44.89 (Dec 22), ~10.1%/yr. Webull only; 10-K TODO.
+
+## 2026-12-22 — MPAA — Too hard (Duet, mid/small consumer)
+MPAA (Motorcar Parts of America, Inc.). Too hard: TTM loss; remanufactured car parts with thin, unsteady margins. Not valued. Source: Webull. Details: industries/autos/MPAA/.

@@ -1134,3 +1134,4 @@ by the screening code; move one here when a person has looked at it.
 | TDUP | retail | 2026-12-22 | unpredictable earnings | operating losses every year 2023-2025 (Duet). Details: `industries/retail/TDUP/` | two years of operating profit |
 | CATO | retail | 2026-12-22 | unpredictable earnings | operating losses every year FY2024-2026 (Jan years) with sales falling; the dividend was stopped (Duet). Details: `industries/retail/CATO/` | sales stop falling and two years of profit |
 | SRI | autos | 2026-12-22 | unpredictable earnings | losses last year and TTM; car and truck electronics with thin margins (Duet). Details: `industries/autos/SRI/` | two years of operating profit |
+| MPAA | autos | 2026-12-22 | unpredictable earnings | TTM loss; remanufactured car parts with thin, unsteady margins (Duet). Details: `industries/autos/MPAA/` | two years of operating profit |
