@@ -1540,6 +1540,16 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-111 | ~~ESCA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $9.14 | 2026-12-22 |
 | CDS-112 | ~~JILL~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $10.62 | 2026-12-22 |
 | CDS-113 | ~~ZUMZ~~ | retail | neutral | Duet | done | done 2026-12-22, Watch $10.33 | 2026-12-22 |
+| CDS-114 | HLLY | autos | neutral | Duet | in progress | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Holley (aftermarket performance car parts), $0.29B | 2026-12-22 |
+| CDS-115 | SGC | apparel_luxury | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Superior Group of Companies (uniforms, promo products, call centres), $0.22B | 2026-12-22 |
+| CDS-116 | RICK | restaurants_leisure | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): RCI Hospitality (nightclubs, Bombshells restaurants), $0.17B | 2026-12-22 |
+| CDS-117 | BSET | building_construction | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Bassett Furniture, $0.16B | 2026-12-22 |
+| CDS-118 | LCUT | building_construction | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Lifetime Brands (kitchenware), $0.15B | 2026-12-22 |
+| CDS-119 | CAAS | autos | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): China Automotive Systems (steering parts); foreign (China), $0.13B | 2026-12-22 |
+| CDS-120 | HOFT | building_construction | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Hooker Furnishings, $0.13B | 2026-12-22 |
+| CDS-121 | LOVE | retail | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Lovesac (modular sofas), $0.08B | 2026-12-22 |
+| CDS-122 | BDL | restaurants_leisure | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Flanigan's (restaurants and liquor stores), $0.07B | 2026-12-22 |
+| CDS-123 | TOUR | restaurants_leisure | neutral | Duet | to do | Next group 7 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Tuniu (China travel agency); foreign (China), $0.04B | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
