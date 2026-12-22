@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# ArcelorMittal (Luxembourg) reports in USD; NYSE shares are New York registry shares, 1 = 1 ordinary share. Mittal family ~40% [Reference].
+ticker: "MT"
+name: "ArcelorMittal S.A."
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # world's second-largest steelmaker; deeply cyclical; Europe high-cost blast furnaces facing Chinese
+                           # imports and decarbonisation costs; Ukraine (Kryvyi Rih) write-downs; 50% of AMNS India; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet; ArcelorMittal Q3 2026 results (6-K on sec.gov, Nov 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 EBITDA $2.02B ($155/t), adjusted net income $868M ($1.15/share), reported net loss $391M (Ukraine impairment); 9M adjusted EPS $2.80, FCF -$1.94B (working capital build), net debt $10.3B. Capex 2026 $4.5-5.0B incl. $1.7-1.9B strategic (Liberia mining, India, renewables); growth projects to add ~$1.8B EBITDA at 2015-20 average spreads. EU tariff rate quota and CBAM cutting imports. Diluted share count down ~39% since Sept 2020."
+
+market:
+  price: 60.10
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 761
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1715
+  long_term_debt: 11850
+  lease_liabilities: 0
+  cash: 3191
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 1928
+  non_operating_assets: 0          # equity stakes (AMNS India 60%/50%, Calvert sold to Nippon 2024; ~$10B lt investments) earn
+                                   # inside net income, so not added separately
+
+history:
+  - {year: 2019, revenue: 70615, net_income: -2454, dividends: 203, buybacks_net: 90, equity_end: , d_and_a: 3067, capex: 3572, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 53270, net_income: -733, dividends: 0, buybacks_net: , equity_end: , d_and_a: 2960, capex: 2439, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 76571, net_income: 14956, dividends: 312, buybacks_net: 5170, equity_end: , d_and_a: 2523, capex: 3008, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 79844, net_income: 9302, dividends: 332, buybacks_net: 2937, equity_end: , d_and_a: 2580, capex: 3468, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 68275, net_income: 919, dividends: 369, buybacks_net: 1208, equity_end: , d_and_a: 2675, capex: 4613, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 62441, net_income: 1339, dividends: 393, buybacks_net: 1300, equity_end: , d_and_a: 2632, capex: 4405, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 61352, net_income: 3152, dividends: 421, buybacks_net: 262, equity_end: , d_and_a: 2945, capex: 4337, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3200  # [Inference] through the cycle, unlevered: net income 2019-25 averaged ~$3.8B but swung from -$2.5B
+                                   # to $15B; adjusted EPS ~$2.9 (2025) to ~$3.7 (2026 run-rate) on ~760M shares ≈ $2.2-2.8B, plus
+                                   # ~$0.6B after-tax interest, less ~$0.3B of capex above D&A that is not growth ≈ $3.2B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.03                 # [Inference] ~$1.8B EBITDA from growth projects, India, buybacks
+  growth_6_10: 0.01
+  terminal_growth: 0.0
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

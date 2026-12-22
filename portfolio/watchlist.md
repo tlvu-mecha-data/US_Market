@@ -1209,6 +1209,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KMI](../industries/energy/KMI/research.md) | energy | neutral | $33.10 | 2026-12-21 | $15.53 | **$3.56** | 829.6% above | -3.2% | 8.1% | — | EV/OE 23.1x | 2026-12-21 |
 |  | [PMTS](../industries/media_entertainment/PMTS/research.md) | media_entertainment | neutral | $27.78 | 2026-12-22 | $29.99 | **$2.97** | 833.8% above | 1.7% | — | -1.0% | EV/OE 12.7x | 2026-12-22 |
 |  | [ORA](../industries/utilities/ORA/research.md) | utilities | tailwind | $91.14 | 2026-12-19 | $12.66 | **$8.86** | 928.6% above | -1.7% | 4.5% | 3.9% | P/B 2.13x | 2026-12-22 |
+|  | [MT](../industries/materials/MT/research.md) | materials | headwind | $60.10 | 2026-12-21 | $26.15 | **$5.70** | 954.3% above | -8.3% | — | — | EV/OE 18.6x | 2026-12-22 |
 |  | [AMRX](../industries/pharma_biotech/AMRX/research.md) | pharma_biotech | neutral | $21.84 | 2026-12-21 | $12.72 | **$1.97** | 1006.2% above | -3.6% | — | — | EV/OE 21.7x | 2026-12-22 |
 |  | [GIS](../industries/food_household/GIS/research.md) | food_household | headwind | $30.07 | 2026-12-21 | $18.54 | **$2.67** | 1027.5% above | 2.1% | 20.0% | — | EV/OE 15.0x | 2026-12-22 |
 |  | [RRR](../industries/restaurants_leisure/RRR/research.md) | restaurants_leisure | positive | $47.77 | 2026-12-21 | $35.05 | **$4.13** | 1057.7% above | 2.2% | 426.0% | — | EV/OE 17.6x | 2026-12-22 |

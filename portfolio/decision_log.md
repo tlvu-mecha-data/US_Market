@@ -7785,3 +7785,4 @@ Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — EPAC — Watch $19.51 vs $34.21; ~18.5x owner earnings; ~6%/yr; 20c ~17c (fails narrowly)
 - Biggest risk: slow growth; industrial maintenance cycle
 - Write-up: see the company folder (Duet mid/small cap lane).
+Watch, buy price $5.70 vs $60.10 (Dec 21 close). Through-cycle unlevered owner earnings ~$3.2B. EV $60B, 18.6x. Exit 8x, MOS 40%, discount 11%. Intrinsic $26.15. Expected ~-8.3%/yr. Q3 2026 EBITDA $2.02B, adjusted EPS $1.15; net debt $10.3B. Not a low-cost producer (rule 8); look again only after a downturn.
