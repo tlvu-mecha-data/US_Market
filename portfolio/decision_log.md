@@ -7086,3 +7086,4 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 - Why: operating profit $153M (FY2022) to about zero underlying in FY2026 (after a $47M gain); dividend cut to $1.00; debt $342M plus growing leases.
 - Would look again: two years of operating profit above ~$120M without one-off gains.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.4B after the Freight spin (standalone adjusted EPS ~$17). EV $96.6B incl. ~$16B leases (Inference), less $3.3B Freight stake; 21.9x. Calendar 2026 adjusted EPS $18.00-18.60. Exit 13x, MOS 30%. Intrinsic $180.09. Expected ~-0.7%/yr. Fails 20-cent test (~0c).

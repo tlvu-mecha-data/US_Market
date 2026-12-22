@@ -1030,6 +1030,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BRX](../industries/real_estate/BRX/research.md) | real_estate | neutral | $29.42 | 2026-12-19 | $17.63 | **$6.86** | 328.7% above | 3.4% | 11.6% | — | EV/OE 20.3x | 2026-12-22 |
 |  | [SN](../industries/building_construction/SN/research.md) | building_construction | neutral | $253.36 | 2026-12-21 | $118.59 | **$58.10** | 336.1% above | -10.9% | — | 37.0% | EV/OE 45.8x | 2026-12-22 |
 |  | [VVV](../industries/retail/VVV/research.md) | retail | neutral | $37.76 | 2026-12-21 | $25.00 | **$8.62** | 338.1% above | 1.5% | 78.6% | — | EV/OE 23.7x | 2026-12-22 |
+|  | [FDX](../industries/transportation/FDX/research.md) | transportation | neutral | $303.07 | 2026-12-21 | $180.09 | **$69.07** | 338.8% above | -0.7% | — | -3.7% | EV/OE 21.9x | 2026-12-22 |
 |  | [VSXY](../industries/retail/VSXY/research.md) | retail | neutral | $77.94 | 2026-12-21 | $46.56 | **$17.76** | 338.9% above | -5.7% | 60.2% | — | EV/OE 21.3x | 2026-12-22 |
 |  | [ICUI](../industries/medical_devices/ICUI/research.md) | medical_devices | neutral | $168.50 | 2026-12-21 | $83.14 | **$38.37** | 339.1% above | -4.2% | — | — | EV/OE 26.5x | 2026-12-22 |
 |  | [SHOP](../industries/software/SHOP/research.md) | software | tailwind | $173.65 | 2026-12-21 | $56.36 | **$39.45** | 340.2% above | -10.2% | 1.5% | -49.6% | EV/OE 118.4x | 2026-12-22 |

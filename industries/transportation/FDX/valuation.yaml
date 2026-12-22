@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FDX"
+name: "FedEx Corporation"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # parcel delivery and express air network; FedEx Freight spun off June 1 2026 (19.9% stake kept); heavy capex, leases and pensions; Amazon and UPS competition; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (year ended May 31, includes Freight), Q3 2026 balance sheet; FedEx results for quarter ended Sep 30 2026 (Business Wire, Oct 28, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Fiscal year changed to calendar. Sep-2026 quarter: revenue $22.9B, adjusted operating margin 5.3%, GAAP EPS $1.21, adjusted $3.74. Calendar 2026 guide: adjusted EPS $18.00-18.60 (raised), revenue ~+12%, capex $3.9B, pension contributions $475M. Freight spin done June 1 2026: kept 19.9% ($3.3B), got ~$4.1B dividend, retired ~$4.9B debt. Buybacks ~$2.0B Jun-Sep; $4.3B left. Cash $11.2B incl. ~$2.7B tariff refunds owed to customers (excluded here). Operating leases ~$16B added as debt (Inference, TODO: 10-K) with ~$0.5B after-tax lease interest added back to owner earnings."
+
+market:
+  price: 303.07
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 236
+
+balance_sheet:
+  period: "Quarter ended 30 Sep 2026"
+  short_term_debt: 2051
+  long_term_debt: 17304
+  lease_liabilities: 16000
+  cash: 8515
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 0
+  non_operating_assets: 3300     # [Fact] 19.9% FedEx Freight stake carried at $3.3B
+
+history:
+  - {year: 2020, revenue: 69217, net_income: 1284, dividends: , buybacks_net: , equity_end: , d_and_a: 3615, capex: 5868, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 83959, net_income: 5220, dividends: , buybacks_net: , equity_end: , d_and_a: 3793, capex: 5884, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 93512, net_income: 3819, dividends: , buybacks_net: , equity_end: , d_and_a: 3970, capex: 6763, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 90155, net_income: 3966, dividends: , buybacks_net: , equity_end: , d_and_a: 4176, capex: 6174, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 87693, net_income: 4325, dividends: , buybacks_net: , equity_end: , d_and_a: 4287, capex: 5176, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 87926, net_income: 4087, dividends: , buybacks_net: , equity_end: , d_and_a: 4264, capex: 4055, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 94720, net_income: 4426, dividends: , buybacks_net: , equity_end: , d_and_a: 4369, capex: 3809, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4400  # [Inference] unlevered, after the Freight spin. Standalone adjusted EPS ~$17 × 236M ≈ $4.0B, less ~$0.4B
+                                   # recurring "optimization" costs that adjusted EPS excludes, + ~$0.45B after-tax debt interest + ~$0.35B
+                                   # after-tax lease interest (leases are in EV). Capex $3.9B ≈ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.225
+  growth_1_5: 0.05                 # [Inference] Network 2.0 and DRIVE cost cuts, buybacks; parcel volumes flat to low growth
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
