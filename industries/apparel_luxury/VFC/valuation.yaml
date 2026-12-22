@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VFC"
+name: "V.F. Corporation"
+industry: "apparel_luxury"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # turnaround; Vans shrinking; ~$3.5B debt; dividend cut twice
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end ~31 Mar), quarters to Q2 FY2027 (26 Sep 2026), balance sheet Q2 FY2027, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Brands: The North Face, Vans, Timberland, plus smaller ones; Supreme sold in 2024 and other brands since (discontinued items FY2023-25) [Reference]. Debt cut from ~$6B+ to $3.54B using sale proceeds (Webull: debt repaid $2.0B FY2025, $0.59B FY2026). Dividend cut from ~$2.00/yr (FY2022) to $0.36/yr. FY2024 included $632M one-off charges and a $734M tax charge. Very seasonal: Q2-Q3 (autumn/winter) earn the year's profit. Equity history not pulled (blank)."
+
+market:
+  price: 17.60             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 399.7  # Q2 FY2027 diluted average
+
+balance_sheet:
+  period: "Q2 FY2027 (26 Sep 2026)"
+  short_term_debt: 534
+  long_term_debt: 3005
+  lease_liabilities: 0
+  cash: 443
+  short_term_investments: 0
+  operating_cash_needed: 300  # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 9239, net_income: 408, dividends: 757, buybacks_net: -54, equity_end: , d_and_a: 269, capex: 274, sbc: , interest_expense: 127, other_adjustments: 157}
+  - {year: 2022, revenue: 11842, net_income: 1387, dividends: 773, buybacks_net: 313, equity_end: , d_and_a: 267, capex: 328, sbc: , interest_expense: 131, other_adjustments: 38}
+  - {year: 2023, revenue: 11089, net_income: 119, dividends: 703, buybacks_net: 3, equity_end: , d_and_a: 262, capex: 261, sbc: , interest_expense: 144, other_adjustments: 153}
+  - {year: 2024, revenue: 9916, net_income: -969, dividends: 303, buybacks_net: 3, equity_end: , d_and_a: 319, capex: 211, sbc: , interest_expense: 166, other_adjustments: 632}
+  - {year: 2025, revenue: 9505, net_income: -190, dividends: 140, buybacks_net: 3, equity_end: , d_and_a: 260, capex: 126, sbc: , interest_expense: 149, other_adjustments: 164}
+  - {year: 2026, revenue: 9605, net_income: 255, dividends: 141, buybacks_net: -1, equity_end: , d_and_a: 281, capex: 166, sbc: , interest_expense: 149, other_adjustments: -50}
+
+assumptions:
+  normalized_owner_earnings: 600   # UNLEVERED [Inference]. Operating profit before one-offs ~$680-700M (FY2026 $653M, TTM ~$680M)
+                                   # x 0.78 after tax = ~540, + D&A ~$280M - capex ~$220M (upkeep, above recent low spending).
+                                   # Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03                 # [Inference] turnaround plan
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

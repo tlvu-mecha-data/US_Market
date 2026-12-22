@@ -1463,8 +1463,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-96 | ~~JOUT~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $19.92 | 2026-12-22 |
 | CDS-97 | ~~FLXS~~ | building_construction | neutral | Duet | done | done 2026-12-22, Watch at $36.63 | 2026-12-22 |
 | CDS-98 | ~~DBI~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
-| CDS-99 | VFC | apparel_luxury | neutral | Duet | in progress | Next group 5 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: V.F. Corporation (The North Face, Vans, Timberland) | 2026-12-22 |
-| CDS-100 | PTON | restaurants_leisure | neutral | Duet | to do | Next group 5 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Peloton Interactive (connected fitness) | 2026-12-22 |
+| CDS-99 | ~~VFC~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $4.00 | 2026-12-22 |
+| CDS-100 | PTON | restaurants_leisure | neutral | Duet | in progress | Next group 5 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Peloton Interactive (connected fitness) | 2026-12-22 |
 | CDS-101 | AAP | retail | neutral | Duet | to do | Next group 5 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Advance Auto Parts (auto parts stores) | 2026-12-22 |
 | CDS-102 | SWIM | restaurants_leisure | neutral | Duet | to do | Next group 5 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Latham Group (pool maker) | 2026-12-22 |
 | CDS-103 | WEYS | apparel_luxury | neutral | Duet | to do | Next group 5 (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Weyco Group (Florsheim, Nunn Bush shoes) | 2026-12-22 |

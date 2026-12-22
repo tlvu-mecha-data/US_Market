@@ -7831,3 +7831,10 @@ Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnin
 - Price $14.92 (Webull 2026-12-22). Owner earnings ~$724M; EV ~$8.8B (~12x); buy price set to the MOS price. Expected ~2.6%/yr.
 - Main risk: peso weakness and heavy capex while debt stays high.
 - Write-up: industries/telecom_cable/PHI/.
+
+
+## 2026-12-22 — VFC: Watch at $4.00
+
+- Decision: **Watch**, buy price $4.00 (20%/yr price; intrinsic $12.06, 40% MOS $7.24). Price $17.60 (Dec 21 close), ~2%/yr expected.
+- Why: The North Face strong, Vans shrinking; debt $3.54B after brand sales; dividend cut to $0.36; EV ~17x owner earnings of ~$600M.
+- Plain-English doc: pending (Claude Docs daily limit).
