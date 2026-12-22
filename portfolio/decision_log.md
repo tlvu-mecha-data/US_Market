@@ -6711,3 +6711,7 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 ## 2026-12-22 — VIAV — Too hard (Duet)
 - Price $33.85 (Webull 2026-12-22). GAAP EPS $0.23 TTM, P/E ~145.
 - Revisit: GAAP operating margin above ~12% for a full year.
+
+## 2026-12-22 — SOFI (SoFi Technologies) — correction (Duet)
+
+- The 16:42 UTC entry "SOFI: Watch at $4.43" duplicated the earlier FM-04 write-up (14:30 UTC, Too hard). The earlier Too hard decision stands and its files are restored; paper buy prices agree ($4.48 vs $4.43).

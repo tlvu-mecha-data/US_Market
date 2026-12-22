@@ -4,30 +4,31 @@
 |---|---|
 | Industry | consumer_finance |
 | Updated | 2026-12-22 |
-| Status | Watch |
-| Intrinsic value (USD/share) | $7.38 (10% discount rate) |
-| Buy price (USD/share) | **$4.43** (price $12.9501 on 2026-12-22) |
-| Risk / margin of safety | high, 40 |
-| ROE on start-of-year equity | ROE (Webull): 2020 -8.7%, 2021 -12.5%, 2022 -6.3%, 2023 -5.4%, 2024 8.3% (includes tax benefit), 2025 5.7%. |
-| $ earned per $1 retained | n/a: losses until 2023. Book per share grew mainly from new shares sold, not kept profit [Inference]. |
+| Status | Too hard |
+| Intrinsic value (USD/share) | $7.47 (10% discount rate, normal-cycle ROE 9.0%) |
+| Buy price (USD/share) | **$4.48** (price $13.06 on 2026-12-19; 20%-a-year price $8.08) |
+| Risk / margin of safety | high, 40% |
+| ROE on start-of-year equity (5y avg, per share) | -5.0% |
+| $ earned per $1 retained (per share, last 5y) | n/a — can't be measured: losses until 2023, and book grows mainly from new shares. |
+| Expected return at today's price | 9.0% a year |
 
-> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
-> Lean deep dive (Duet large non-S&P 500 lane). Sources: Webull annual financial indicators FY2020-25 and Dec 22, 2026 snapshot. 10-K not read: SEC site blocked.. Peers: NU ($6.88), AFRM (too hard), COF, SYF, ALLY..
+> Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
+> **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
 
 ## 1. Business
-Digital bank for younger professionals: student loan refinancing, personal loans, home loans, checking and savings, investing, plus Galileo and Technisys (software for other banks and card programs) [Reference]. Bank charter since 2022.
+[Fact] Online bank and lender (national bank charter since 2022) for younger professionals: student loan refinancing, personal loans, home loans, deposits and investing, plus the Galileo/Technisys platform it sells to other fintechs. Net margin 13% in 2025 (Webull copy of 10-K). [Reference] About 12m members, growing ~30% a year.
 
-## 2. Moat
-Fast member growth and cheap online deposits; the bank charter lets it hold loans with deposit funding [Inference]. No proven lasting cost or credit edge yet.
+## 2. Moat and record
+[Fact] ROE on start-of-year book: -8.7% 2020 to -5.4% 2023, then 7.3% 2024 and 6.5% 2025; operating cash flow negative every year 2020-25 (loans made for sale count there). [Inference] Fast member growth and low-cost deposits are real; whether it can earn a bank-like 12%+ ROE through a credit cycle is unproven.
 
 ## 3. Management and red flags
-Founder-era CEO Anthony Noto since 2018; has sold shares several times to raise capital, diluting holders [Reference].
+[Inference] CEO Anthony Noto is a strong promoter; heavy stock pay and repeated share issues (book per share rose in 2025 mainly from a capital raise). No accounting red flag found, but loan marks at fair value need care.
 
 ## 4. Cycle and risks
-Personal-loan credit losses in a downturn; depends on selling loans to outside buyers; dilution from share sales and stock pay; tech platform growth slowed [Inference].
+[Inference] Unsecured personal loans have never been through a full recession on this book; fair-value accounting of loans can flatter profit; dilution; P/E 24 needs the growth to continue.
 
 ## 5. Valuation
-Financial model: book $8.71, sustainable ROE 12% (as it matures), normal EPS $0.60, growth 10%, exit P/B 1.8x, margin of safety 40% (high risk). Intrinsic value $7.38, buy price $4.43 vs $12.95; ~13% a year only if growth and returns both come through. Expected return at today's price: 12.9 a year.
+Paper value only: P/B tied to ROE, sustainable ROE 9%, keeps all profit, exit P/B 1.5x, 40% margin of safety for a young, unproven lender. Expected return at today's price: 9.0% a year, against the 20% target.
 
 ## 6. Decision
-Watch at $4.43. Growing fast, but returns are still about 6% and the price assumes they reach the low teens.
+**Too hard**: Only two profitable years (2024-25, ROE 6-8%), 2024 profit lifted by a one-time tax benefit, operating cash flow negative every year, shares keep rising. Can't predict 5-10 year earnings yet.
