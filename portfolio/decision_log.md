@@ -8344,3 +8344,9 @@ Korea Electric Power (state-controlled ~51% via government and KDB; ADS = 1/2 sh
 ## 2026-12-22 — GILT — Too hard (Duet)
 - GILT: Too hard. A large pending acquisition (Comtech) will change the business and its debt; revenue guidance was cut and a big customer went bankrupt.
 - Revisit: once two full years of results after the Comtech deal are out.
+
+## 2026-12-22 — CAAS: Watch at $2.91
+
+- Decision: **Watch**, buy price $2.91 (20%/yr price; intrinsic $12.67, 40% MOS $7.60). Price $4.43 (Dec 21 close), ~13%/yr expected.
+- Why: Chinese power-steering maker; revenue $766M, operating profit $54M (2025); P/E ~3; China, governance and car price-war risk.
+- Plain-English doc: pending (Claude Docs daily limit).

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CAAS"
+name: "China Automotive Systems, Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # China operations, family control, thin margins as a parts supplier to Chinese carmakers, US-listing and audit risk
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025, quarters 2025, balance sheet 31 Dec 2025, price. 10-K not read (lean pass); 2026 quarters not pulled (Webull TTM EPS $1.90 implies 2026 data exist), TODO"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Makes power-steering systems for Chinese carmakers (and some exports) through joint ventures in Hubei and elsewhere; US-incorporated, Nasdaq-listed, run from China [Reference]. Revenue $418M (2020) to $766M (2025); operating profit $54M (2025) [Fact, Webull]. Cash and short-term investments $178M vs bank notes $209M; minority partners own ~$49M of equity [Fact, Webull]. Paid a one-off ~$22M dividend in 2024 [Fact, Webull]. Long-term investments $92M (affiliates), half counted as non-operating [Inference]."
+
+market:
+  price: 4.43              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 30.17
+
+balance_sheet:
+  period: "31 Dec 2025 (latest pulled)"
+  short_term_debt: 203.7
+  long_term_debt: 5.7
+  lease_liabilities: 0
+  cash: 142.0
+  short_term_investments: 35.9
+  operating_cash_needed: 40   # [Inference] parts suppliers in China carry large receivables and payables
+  minority_interest: 49.4
+  non_operating_assets: 46    # [Inference] half of $92M long-term investments in affiliates
+
+history:
+  - {year: 2020, revenue: 417.6, net_income: -5.0, dividends: 0, buybacks_net: 3.0, equity_end: 303.2, d_and_a: 22.1, capex: 16.6, sbc: , interest_expense: 2.8, other_adjustments: -3.3}
+  - {year: 2021, revenue: 498.0, net_income: 11.1, dividends: 0, buybacks_net: 0, equity_end: 321.0, d_and_a: 27.1, capex: 9.9, sbc: , interest_expense: 1.8, other_adjustments: -4.4}
+  - {year: 2022, revenue: 529.6, net_income: 21.2, dividends: 0, buybacks_net: 2.4, equity_end: 311.7, d_and_a: 25.2, capex: 20.5, sbc: , interest_expense: 1.5, other_adjustments: -1.3}
+  - {year: 2023, revenue: 576.4, net_income: 37.7, dividends: 0, buybacks_net: 0, equity_end: 344.5, d_and_a: 18.7, capex: 21.7, sbc: , interest_expense: 1.1, other_adjustments: -5.9}
+  - {year: 2024, revenue: 650.9, net_income: 30.0, dividends: 22.4, buybacks_net: 0.1, equity_end: 349.6, d_and_a: 20.2, capex: 44.5, sbc: , interest_expense: 1.8, other_adjustments: -4.3}
+  - {year: 2025, revenue: 765.7, net_income: 42.8, dividends: 2.2, buybacks_net: 0, equity_end: 401.3, d_and_a: 14.3, capex: 40.3, sbc: , interest_expense: 1.7, other_adjustments: -3.6}
+
+assumptions:
+  normalized_owner_earnings: 32    # UNLEVERED, incl. minority share [Inference]. Operating profit ~$50M before small gains x 0.82 after tax
+                                   # = ~$41M; less upkeep capex above D&A (~$20M vs ~$15M) and some cash tied up in receivables.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.04                 # [Inference]
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
