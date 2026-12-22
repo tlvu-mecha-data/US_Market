@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings FY2025: net loss -$1,430M + impairments $2,299M - sale gains $642M + 85% of D&A $1,148M + net interest $209M + minority share $213M = ~$1,800M; set at $1,600M because rent is falling as leases expire into an oversupplied market and much interest is capitalised on development.
+ticker: ARE
+name: Alexandria Real Estate Equities, Inc.
+industry: real_estate
+type: operating
+status: too_hard
+too_hard_reason: 'Heavy debt and minority stakes against falling rents in an oversupplied lab-office market; reference value $24 vs $38.85, no price returns 20% a year'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Second look 2026-12-22 (Duet; first put in Too hard: losses 2025, life-science office glut). Owns laboratory and office campuses for life-science tenants in Boston/Cambridge, San Francisco, San
+  Diego, Seattle and others. Revenue $2,669M (FY2022), $2,966M, $3,234M, $3,039M (FY2025); net income $522M, $104M, $323M, -$1,430M (FY2025, $2,299M impairments, $642M sale gains) [Fact, Webull]. Debt $12.9B,
+  cash $0.5B, minority interests $3.6B at Sep 30, 2026.'
+market:
+  price: 38.85
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 171
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 12897
+  lease_liabilities: 0
+  cash: 509
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 3611
+  non_operating_assets: 1764
+history:
+- year: 2022
+  revenue: 2669.4
+  net_income: 521.7
+  d_and_a: 1002.1
+  dividends: 500.0
+- year: 2023
+  revenue: 2966.3
+  net_income: 103.6
+  d_and_a: 1093.5
+  dividends: 770.0
+- year: 2024
+  revenue: 3233.6
+  net_income: 322.9
+  d_and_a: 1202.4
+  dividends: 860.0
+- year: 2025
+  revenue: 3038.9
+  net_income: -1429.6
+  d_and_a: 1350.5
+  dividends: 700.0
+assumptions:
+  normalized_owner_earnings: 1600
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: -0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

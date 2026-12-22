@@ -11663,3 +11663,7 @@ Read Q3 2026 results release (8-K Ex. 99.1). Finance arm now small after KKR/PIM
 ## 2026-12-22 — BAND — second look, stays Too hard (Duet)
 
 - GAAP operating profit about zero TTM (-$3.9M, $2.7M, $0.6M, $2.6M in Q4 2025-Q3 2026 on ~$870M revenue, and helped by gains in 'unusual' items). Debt $311M vs cash $176M; diluted shares jumped 32M to 40M in Q3. No owner earnings to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+## 2026-12-22 — ARE (Alexandria) — kept Too hard (Duet)
+
+- Second look: owner earnings ~$1.6B, EV ~$22B; reference value ~$24 vs $38.85 and no 20%-a-year price because of $12.9B debt and $3.6B partner stakes. Revisit after two stable years of occupancy.
+
