@@ -5511,3 +5511,8 @@ Watch, buy price $8.80 vs $106.51 (Dec 21 close). Mid-cycle owner earnings ~$3.0
 - Method: EV/owner earnings ~$150M; EV $2.48B = 16.6x; growth 5%/4%, exit 14x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+## 2026-12-22 — PLAB (Photronics) — Watch, buy price $15.53, close to buy (Duet)
+- Price $18.91 (Webull 2026-12-22), down ~40% on 2026-12-09 after weak guidance. Owners' owner earnings ~$85M; EV ~$0.69B (~8x); no debt. Expected ~11%/yr.
+- Main risk: chip/display downturn while capex stays high; partners own ~30% of profit.
+- Write-up: industries/semiconductors/PLAB/.
