@@ -40,7 +40,9 @@ history:
   - {year: 2025, revenue: 402067, net_income: 1768, dividends: 3397, buybacks_net: -394, equity_end: 75200, d_and_a: , capex: 2832, sbc: , interest_expense: 2991, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 12300  # UNLEVERED [Inference]. 2026 adjusted EPS guide >= $8.20 x 1,285m = ~$10.5B; less ~$0.5B for charges that
+  normalized_owner_earnings: 12213  # UNLEVERED [Inference]. 2026 adjusted EPS guide >= $8.20 x 1,285m = ~$10.5B; less ~$0.5B for charges that
+                                    # 2026-12-22 filing check: less ~$87M after-tax interest on the ~$2.9B of excess cash taken
+                                    # off EV (was counted twice; adjusted EPS includes that interest).
                                     # recur (opioid, store closures, restructuring) -> ~$10.0B after interest; + after-tax interest ~$2.3B
                                     # ($3.0B paid). Adjusted EPS leaves out amortization of Aetna/Signify/Oak Street intangibles (not a cash cost).
   normalize_years: 1

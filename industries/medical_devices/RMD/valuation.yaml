@@ -138,7 +138,9 @@ history:
     other_adjustments: 0
 
 assumptions:
-  normalized_owner_earnings: 1550  # UNLEVERED (net cash). FY2027E non-GAAP net income ~$1,720m (EPS ~$12.1 x 142m) at a record
+  normalized_owner_earnings: 1510  # UNLEVERED (net cash). FY2027E non-GAAP net income ~$1,720m (EPS ~$12.1 x 142m) at a record
+                                   # 2026-12-22 filing check: less ~$40M after-tax net interest income (TTM ~$62M pre-tax,
+                                   # Webull) because the cash is already taken off EV (was counted twice).
                                    # ~36% operating margin; normalised to ~27% net margin on $5.8B revenue (5y avg 24%, now ~29%)
                                    # because Philips' 2021 recall lifted share and margins; capex ~= depreciation; SBC included.
                                    # Built in research.md section 6.
