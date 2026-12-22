@@ -6264,3 +6264,9 @@ Watch, buy price $27.70 vs $69.59 (Dec 21 close). BVPS $30.10, ROE ~11.5%, 2026 
 - Price $17.57 (Webull 2026-12-22). Owner earnings ~$34M; EV ~$0.84B (~25x). Expected ~-3%/yr.
 - Main risk: falling check volumes; crowded identity market.
 - Write-up: industries/tech_hardware/MITK/.
+## 2026-12-22 — IBN (ICICI Bank Limited (ADR)) — Watch at $16.46 (Duet)
+
+- Decision: Watch. Buy price $16.46. Price $36.595; ~1.1/yr expected.
+- Why: Excellent bank at 3.2x book; ~1% a year at today's price.
+- Method: P/B-ROE two-stage, per ADR, US GAAP
+- Review on: next annual results (early 2027).
