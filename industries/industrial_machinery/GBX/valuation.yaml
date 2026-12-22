@@ -1,0 +1,48 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage, as for lessor GATX and Trinity). USD.
+# EV / owner-earnings view gave a value below zero because lease-fleet loans count as debt; see research.md.
+ticker: GBX
+name: The Greenbrier Companies, Inc.
+industry: industrial_machinery
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2026 (August years), FY2026 quarters and Aug 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds and repairs railcars in North America, Europe and Brazil and leases
+  a growing fleet [Reference]. Orders fell; FY2026 sales -24% and Q4 operating profit $25.5M [Fact]. Debt 1,837 includes lease-fleet
+  loans [Fact/Inference]. Trades at ~0.63x book.
+market:
+  price: 32.17
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 31.8
+balance_sheet:
+  short_term_debt: 345
+  long_term_debt: 1493
+  lease_liabilities: 0
+  cash: 235
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 148
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 2978, net_income: 47, dividends: 36, buybacks_net: 0, equity_end: 1330, d_and_a: 100, capex: 230, sbc: 0}
+- {year: 2023, revenue: 3944, net_income: 63, dividends: 36, buybacks_net: 0, equity_end: 1290, d_and_a: 108, capex: 330, sbc: 0}
+- {year: 2024, revenue: 3545, net_income: 160, dividends: 38, buybacks_net: 1, equity_end: 1400, d_and_a: 116, capex: 398, sbc: 0}
+- {year: 2025, revenue: 3240, net_income: 204, dividends: 40, buybacks_net: 23, equity_end: 1550, d_and_a: 122, capex: 280, sbc: 0}
+- {year: 2026, revenue: 2461, net_income: 79, dividends: 43, buybacks_net: 13, equity_end: 1574, d_and_a: 130, capex: 279, sbc: 0}
+financial:
+  bvps: 50.86               # [Fact] equity $1,573.5m excl. partners at 31 Aug 2026 / 30.94m shares (Webull)
+  sustainable_roe: 0.08     # [Inference] net income FY2022-26 avg ~$111m on ~$1.45B equity = ~7.6%
+  retention: 0.6            # [Fact] dividend $1.30 a year vs normal EPS ~$3.40
+  eps_normalized: 3.40      # [Inference] FY2022-26 EPS 1.39, 1.85, 4.95, 6.35, 2.49
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 0.8              # [Inference] trades at ~0.63x book now; ~10x year-5 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # high risk (cyclical orders, lease-fleet debt)

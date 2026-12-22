@@ -8052,3 +8052,6 @@ Watch, buy price $20.65 vs $58.18 (Dec 21 close). P/B-ROE: common BVPS US$30.27,
 
 ## 2026-12-22 — PBA — Watch, buy price $6.41 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $6.41 vs $51.44 (Dec 21 close). Unlevered owner earnings ~US$1.66B. EV US$43B incl. proportionate debt and preferreds, 25.8x. Exit 15x, MOS 30%. Intrinsic $24.64. Expected ~-2.7%/yr. 2027 adjusted EBITDA guide C$4.4-4.7B; leverage 3.8x.
+## 2026-12-22 — GBX — Watch $20.04 vs $32.17; ~0.63x book; ~14%/yr if profit returns to mid-cycle; valued on book like TRN/GATX
+- Biggest risk: railcar orders keep falling; lease-fleet debt $1.8B
+- Write-up: see the company folder (Duet mid/small cap lane).
