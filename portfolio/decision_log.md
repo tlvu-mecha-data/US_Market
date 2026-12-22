@@ -4650,3 +4650,6 @@ Watch, buy price $35.53 vs $73.77 (Dec 21 close). BVPS $34.86, ROE ~12%, 2026 op
   fiber-to-home revenue to fall >10% in FY2028, weak Q3 cash flow, debt $2.8B, few customers.
 - Method: EV/owner earnings ~$480M; EV $8.2B = 17.1x; growth 6%, exit 13x, MOS 35%. Webull FY2020-27 and news.
 - Review on: Q4 FY2027 results (late Feb 2027).
+## 2026-12-22 — JBL — Watch, buy price $90.60
+- Biggest risk: AI build orders fall; thin margins
+- Write-up: see the company folder (Duet tech lane).

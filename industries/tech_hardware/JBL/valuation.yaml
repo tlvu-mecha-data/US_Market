@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "JBL"
+name: "Jabil Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 August), Q1 FY2027 balance sheet, snapshot TTM EPS $12.31; Webull close 2026-12-21"
+notes: "FY2026: net income 1,040 (EPS 9.75), operating cash 2,002, capex 628, buybacks 986. FY2024 EPS 11.17 included a gain on selling the mobility business. TTM EPS 12.31 (AI data-centre builds). Q1 FY2027 (30 Nov 2026): cash 1,413, debt 3,381, equity 1,290; payables 19,985 vs receivables 10,858 and inventory 9,984; 102.6m shares."
+
+market:
+  price: 311.46
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 105
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Nov 2026)"
+  short_term_debt: 499
+  long_term_debt: 2882
+  lease_liabilities: 0
+  cash: 1413
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 3
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 34660, net_income: 818, dividends: 45, buybacks_net: 436, equity_end: 2840, d_and_a: 924, capex: 1030, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 28857, net_income: 1388, dividends: 42, buybacks_net: 2442, equity_end: 1790, d_and_a: 696, capex: 784, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 29864, net_income: 657, dividends: 36, buybacks_net: 938, equity_end: 1550, d_and_a: 674, capex: 468, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 35862, net_income: 1040, dividends: 35, buybacks_net: 986, equity_end: 1620, d_and_a: 681, capex: 628, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
