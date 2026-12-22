@@ -877,8 +877,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-16 | ~~UNM~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $54.48 (~11.7%/yr at $74.77) | 2026-12-22 |
 | FM-17 | ~~FNF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $31.15 (~11.8%/yr at $42.49) | 2026-12-22 |
 | FM-18 | ~~GLPI~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.38 (~11.7%/yr at $37.22; intrinsic $48.94) | 2026-12-22 |
-| FM-19 | EVR | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Evercore, advisory investment bank, 10.6B | 2026-12-22 |
-| FM-20 | JEF | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Jefferies, investment bank, 9.7B | 2026-12-22 |
+| FM-19 | ~~EVR~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $150.93 (~6.3%/yr at $279.52) | 2026-12-22 |
+| FM-20 | JEF | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Jefferies, investment bank, 9.7B | 2026-12-22 |
 | FM-21 | CUBE | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): CubeSmart, self-storage REIT, 9.7B | 2026-12-22 |
 | FM-22 | SF | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Stifel, wealth broker + investment bank, 9.6B | 2026-12-22 |
 | FM-23 | FHN | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First Horizon, regional bank, 9.5B | 2026-12-22 |

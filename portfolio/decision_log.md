@@ -4010,3 +4010,8 @@ Format:
 - Why: regulated Oklahoma/Arkansas electric utility, ROE ~9.5-10%, EPS growth 5-7% target, growth funded with debt.
 - Method: P/B-ROE like WEC: book $25.25, ROE 10%, EPS $2.45, growth 6%/5%, exit 1.8x book, MOS 25%. Webull FY2018-26.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — EVR (Evercore) — Watch, buy price $150.93 (Duet)
+- Price $279.52 (Webull close 2026-12-19), TTM EPS $18.20 (15.4x, strong M&A year), book $51.16/share. Expected ~6.3%/yr on mid-cycle EPS $14.5.
+- ROE ~27% average (14-47%); 20c test fails per share (~15c). Main risk: M&A cycles and banker pay.
+- Write-up: industries/asset_managers_brokers/EVR/.

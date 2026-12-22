@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: EVR
+name: Evercore Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $18.20 (15.4x) in a strong M&A year; EPS $6.37 (2023 trough) to $17.08 (2021 peak). ROE on start-of-year book 14-47% 2016-25, ~27% average. Normal EPS $14.5 mid-cycle. Stock pay is large
+  and already deducted in GAAP EPS.
+market:
+  price: 279.52
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 42
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.43
+  dividends: 1.27
+  buybacks_net: null
+  equity_end: 13.45
+- year: 2017
+  revenue: null
+  net_income: 2.8
+  dividends: 1.48
+  buybacks_net: null
+  equity_end: 13.91
+- year: 2018
+  revenue: null
+  net_income: 8.33
+  dividends: 1.9
+  buybacks_net: null
+  equity_end: 19.07
+- year: 2019
+  revenue: null
+  net_income: 6.89
+  dividends: 2.26
+  buybacks_net: null
+  equity_end: 22.2
+- year: 2020
+  revenue: null
+  net_income: 8.23
+  dividends: 2.38
+  buybacks_net: null
+  equity_end: 30.21
+- year: 2021
+  revenue: null
+  net_income: 17.08
+  dividends: 2.69
+  buybacks_net: null
+  equity_end: 34.84
+- year: 2022
+  revenue: null
+  net_income: 11.61
+  dividends: 2.88
+  buybacks_net: null
+  equity_end: 40.08
+- year: 2023
+  revenue: null
+  net_income: 6.37
+  dividends: 3.04
+  buybacks_net: null
+  equity_end: 41.75
+- year: 2024
+  revenue: null
+  net_income: 9.08
+  dividends: 3.16
+  buybacks_net: null
+  equity_end: 44.8
+- year: 2025
+  revenue: null
+  net_income: 14.05
+  dividends: 3.28
+  buybacks_net: null
+  equity_end: 52.74
+financial:
+  bvps: 51.16
+  sustainable_roe: 0.27
+  retention: 0.25
+  eps_normalized: 14.5
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 4.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
