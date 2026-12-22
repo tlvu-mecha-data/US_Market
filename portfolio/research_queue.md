@@ -1135,8 +1135,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-45 | ~~DAN~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (continuing business unprofitable after tax; ref ~$10 vs $21.21) | 2026-12-22 |
 | CDS-46 | ~~WEN~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Too hard (leverage; ref ~$2.19 vs $9.70) | 2026-12-22 |
 | CDS-47 | ~~SAH~~ | retail | neutral | Duet | done | Done 2026-12-22: Too hard (leverage; ref ~$51.40 vs $57.91) | 2026-12-22 |
-| CDS-48 | ARHS | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Arhaus, Inc. | 2026-12-22 |
-| CDS-49 | SBH | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Sally Beauty Holdings, Inc. | 2026-12-22 |
+| CDS-48 | ~~ARHS~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $4.64 vs $11.17 (about -2.5%/yr) | 2026-12-22 |
+| CDS-49 | SBH | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Sally Beauty Holdings, Inc. | 2026-12-22 |
 | CDS-50 | BJRI | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BJs RESTAURANTS INC | 2026-12-22 |
 | CDS-51 | PRKS | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: United Parks & Resorts Inc. | 2026-12-22 |
 | CDS-52 | RVLV | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: Revolve Group, Inc. | 2026-12-22 |

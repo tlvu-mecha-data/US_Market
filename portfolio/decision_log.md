@@ -5735,3 +5735,11 @@ Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 re
 - Main risk: a recession with falling house prices; Fannie/Freddie changes. Write-up: industries/insurance/ESNT/.
 ## 2026-12-22 — TR (Tootsie Roll) — Watch at $15.77 (Duet mid/small lane)
 - Price $34.29 (close 2026-12-21); about −6%/yr. Flat ~$101m operating income, $529m cash and investments, no debt; EV ~27x owner earnings ~$76m. 20c 16c fails.
+
+## 2026-12-22 — ARHS (Arhaus) — Watch at $4.64 (Duet)
+
+- Decision: Watch. Buy price $4.64 (20%-a-year price; intrinsic $7.13 less 30% is $4.99). Price $11.17 (2026-12-21); about −2.5%/yr expected.
+- Why: no bank debt, growing showrooms; but net income $137M (2022) -> ~$40M TTM ex one-offs, ~33x owner earnings, retained test fails (15c).
+- Method: EV/owner earnings ~$45M; EV $1.47B = 32.8x; growth 8%/6%, exit 18x, MOS 30%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

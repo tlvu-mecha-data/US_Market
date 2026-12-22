@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ARHS"
+name: "Arhaus, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # premium home furniture sold in ~100 showrooms and online [Reference]; customers pay deposits up front;
+                           # founder and early investors hold a large stake [Reference]
+tailwind: negative         # weak home sales and high mortgage rates hold back furniture spending; tariffs on imported furniture [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. Company release not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. IPO Nov 2021. No bank debt; $53M finance leases. Cash $318M, but ~$325M of customer deposits and other current liabilities sit against it [Fact: Webull], so only ~$170M counted as excess. Q2 and Q3 2026 had one-off gains ($23.8M and $12.5M pretax, Webull unusual items). Operating leases (showrooms) treated as rent. Special dividend ~$0.50 paid in 2024."
+
+market:
+  price: 11.17             # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 142.3  # Q3 2026 diluted 142.3M; 141.8M total shares
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1
+  long_term_debt: 52
+  lease_liabilities: 0
+  cash: 318
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Inference] customer deposits
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 495, net_income: 12, dividends: 0, buybacks_net: 0, equity_end: 3, d_and_a: 16, capex: 10, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2020, revenue: 507, net_income: 12, dividends: 0, buybacks_net: 25, equity_end: -36, d_and_a: 17, capex: 13, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2021, revenue: 797, net_income: 21, dividends: 62, buybacks_net: -157, equity_end: 70, d_and_a: 24, capex: 41, sbc: , interest_expense: 5, other_adjustments: 1}
+  - {year: 2022, revenue: 1229, net_income: 137, dividends: 0, buybacks_net: 0, equity_end: 210, d_and_a: 25, capex: 56, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2023, revenue: 1288, net_income: 125, dividends: 0, buybacks_net: 0, equity_end: 340, d_and_a: 29, capex: 93, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1271, net_income: 69, dividends: 70, buybacks_net: 0, equity_end: 344, d_and_a: 39, capex: 107, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1379, net_income: 67, dividends: 0, buybacks_net: 0, equity_end: 418, d_and_a: 47, capex: 78, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 45    # UNLEVERED [Inference]. Normal net income ~$55M (2024-25 ~$68M; TTM $65M incl. gains, ~$40M without)
+                                   # + D&A ~$50M - maintenance capex ~$40M (rest builds new showrooms) - stock pay ~$10M - after-tax interest
+                                   # income ~$8M (cash counted in EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.08                 # [Inference] new showrooms; recovery when home sales pick up
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
