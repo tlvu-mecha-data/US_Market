@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Coal producer (CONSOL + Arch merger, Jan 2025): value on owner earnings normalized over the coal cycle, never on peak years.
+ticker: "CNR"
+name: "Core Natural Resources, Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # coal prices swing; thermal coal in long decline; Leer South mine fire 2025; reclamation and pension liabilities; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025 (FY2020-24 are CONSOL Energy before the merger), Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). 2025: first year with Arch; net loss -$153M after the Leer South mine fire, low coal prices and ~$400M extra D&A from merger accounting. Shares 48.9M (Q3 2026), down from ~52M after buybacks. Other long-term liabilities $1.09B (mine closing costs, pensions) not counted as debt here: TODO split from 10-K."
+
+market:
+  price: 77.17
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 49.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 52
+  long_term_debt: 403
+  lease_liabilities: 0     # TODO: need lease liabilities from the 10-K
+  cash: 428
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1005, net_income: -10, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 211, capex: 86, sbc: , interest_expense: 60, other_adjustments: 0}
+  - {year: 2021, revenue: 1296, net_income: 34, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 225, capex: 133, sbc: , interest_expense: 112, other_adjustments: 0}
+  - {year: 2022, revenue: 2298, net_income: 467, dividends: 71, buybacks_net: 0, equity_end: , d_and_a: 227, capex: 172, sbc: , interest_expense: 284, other_adjustments: 0}
+  - {year: 2023, revenue: 2546, net_income: 656, dividends: 75, buybacks_net: 399, equity_end: , d_and_a: 241, capex: 168, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2024, revenue: 2164, net_income: 286, dividends: 16, buybacks_net: 71, equity_end: , d_and_a: 224, capex: 178, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2025, revenue: 4165, net_income: -153, dividends: 26, buybacks_net: 224, equity_end: , d_and_a: 621, capex: 285, sbc: , interest_expense: 14, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 480   # UNLEVERED. [Inference] combined company over a full coal cycle: cash from operations ~$800-900M
+                                   # (CONSOL alone $0.3-0.86B 2021-24; Arch similar size) less maintenance capex ~$350M; 2025 was a trough
+                                   # (CFO $306M, capex $285M, mine fire). Merger savings of $110-140M a year claimed by the company [Reference].
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.0
+  growth_6_10: -0.02               # [Inference] thermal coal shrinks; met coal flat
+  terminal_growth: -0.02
+  discount_rate: 0.11
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 6                    # [Inference] coal producers trade ~4-7x normal free cash flow
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

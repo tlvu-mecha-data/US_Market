@@ -8945,3 +8945,5 @@ EE (Excelerate Energy, floating LNG import terminals). Buy $15.58 vs $42.85 (Dec
 ## 2026-12-22 — RFIL — Too hard (Duet)
 - RFIL: Too hard. Thin profit at ~41x earnings.
 - Revisit: after margins improve or at a lower price.
+## 2026-12-22 — CNR — Watch, buy price $46.24 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+CNR (Core Natural Resources, coal; CONSOL + Arch merger Jan 2025). Buy $46.24 vs $77.17 (Dec 21 close), expected ~6.3%/yr. EV ~$3.8B on ~$480M normalized unlevered owner earnings; exit 6x, discount 11%. 2025 loss after the Leer South fire. Little debt but ~$1.1B closing-cost/pension liabilities. Lean pass on Webull only. High risk, MOS 40%.

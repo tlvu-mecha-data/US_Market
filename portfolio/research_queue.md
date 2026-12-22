@@ -618,7 +618,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-159 | ~~AER~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $103.42 (price $172.04, ~7.3%/yr) | 2026-12-22 |
 | IM-160 | ~~HASI~~ | energy | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $10.14 (price $36.69, ~-3.5%/yr). Clean-energy lender; GAAP ROE ~8-10%, ~1.8x book; dividend above GAAP profit, growth from new shares | 2026-12-22 |
 | IM-161 | ~~EE~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $15.58 (price $42.85, ~1.3%/yr). Floating LNG terminals on long charters; ~20x owner earnings; family control | 2026-12-22 |
-| IM-162 | CNR | energy | headwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-162 | ~~CNR~~ | energy | headwind | Duet | done | Done 2026-12-22: Watch, buy price $46.24 (price $77.17, ~6.3%/yr). Coal (CONSOL + Arch); valued on normalized owner earnings ~$480M; headwind industry | 2026-12-22 |
 | IM-163 | USAC | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-164 | DK | energy | headwind | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | IM-165 | ARIS | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
