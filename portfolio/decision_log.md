@@ -6932,3 +6932,6 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Standalone reference: intrinsic ~$63, 20%-a-year price ~$17, ~2%/yr; growth bought with ~$1.7B of deals; 20c test ~6c.
 - Would look again: after the merger closes, with the first combined 10-K.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — CLFD — Too hard (Duet)
+- Price $27.30 (Webull 2026-12-22). GAAP EPS $0.13 TTM, P/E ~209.
+- Revisit: GAAP operating margin back above ~10%.
