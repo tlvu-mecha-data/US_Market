@@ -7141,3 +7141,6 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — GSAT — Too hard (ref buy $20.68 vs $87.25)
 - Biggest risk: one customer, competition
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — WK — Too hard (Duet)
+- Price $61.98 (Webull 2026-12-22). GAAP operating margin ~5% TTM; ~75x owner earnings.
+- Revisit: Two years of GAAP operating margin above ~12%.
