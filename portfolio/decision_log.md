@@ -11593,3 +11593,6 @@ Arrow: Q3 2026 release read; record sales $10.7B and Q4 guided higher (near a cy
 - Why: Second look at a Too hard insurer: simpler after Corebridge exit
 - Method: P/B tied to sustainable ROE (adjusted tangible)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — CALY — Too hard (Duet, mid/small consumer)
+CALY (Callaway Golf Company (formerly Topgolf Callaway Brands)). Too hard: Topgolf was split off and shown as a discontinued business with $448M and $1.54B losses in 2025 and 2024; the remaining golf business's debt and cash after the split are not clear from Webull. Not valued. Source: Webull. Details: industries/restaurants_leisure/CALY/.
