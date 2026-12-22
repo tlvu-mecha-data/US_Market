@@ -8079,3 +8079,7 @@ Too hard (unpredictable cash flow). Cameco: uranium mining (Cigar Lake, McArthur
 ## 2026-12-22 — HNI — Watch $26.91 vs $49.98; ~14x owner earnings; ~9%/yr; 20c fails (deal charges)
 - Biggest risk: combining with Steelcase; office furniture demand
 - Write-up: see the company folder (Duet mid/small cap lane).
+## 2026-12-22 — HIMX (Himax) — Watch, buy price $4.70 (Duet)
+- Price $7.62 (Webull 2026-12-22). Mid-cycle owner earnings ~$80M; EV ~$1.07B (~13x). Expected ~3.9%/yr.
+- Main risk: another downturn in display chips.
+- Write-up: industries/semiconductors/HIMX/.
