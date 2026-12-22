@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "STX"
+name: "Seagate Technology Holdings plc"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end early July), Q1 FY2027 balance sheet, snapshot TTM EPS $19.04; Webull close 2026-12-21"
+notes: "FY2026: net income 3,184, EPS 13.90, operating cash 3,674, capex 569, dividends 634, debt paid down 1,442. TTM EPS 19.04. Q1 FY2027: cash 1,258, debt 2,351, equity 3,453 (was negative FY2023-25 after buybacks). Cyclical: EPS 7.06, 3.79, 5.36, 7.36, -2.56, 1.58, 6.77, 13.90 (FY2019-26)."
+
+market:
+  price: 611.68
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 232
+
+balance_sheet:
+  period: "Q1 FY2027 (2 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 2351
+  lease_liabilities: 0
+  cash: 1258
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 7388, net_income: -529, dividends: 582, buybacks_net: 340, equity_end: -1200, d_and_a: 513, capex: 316, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6556, net_income: 335, dividends: 585, buybacks_net: -66, equity_end: -1490, d_and_a: 264, capex: 254, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 9096, net_income: 1469, dividends: 600, buybacks_net: -72, equity_end: -450, d_and_a: 251, capex: 265, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 12194, net_income: 3184, dividends: 634, buybacks_net: 120, equity_end: 2100, d_and_a: 276, capex: 569, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
