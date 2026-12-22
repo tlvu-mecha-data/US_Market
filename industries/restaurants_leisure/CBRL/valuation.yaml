@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CBRL"
+name: "Cracker Barrel Old Country Store, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: too_hard
+too_hard_reason: "Underlying operating profit about zero after one-off gains; traffic falling; remodel spending; 20%-a-year price below zero"
+risk: high                 # ~650 company-owned family restaurants with gift shops on US highways, plus Maple Street Biscuit [Reference];
+                           # falling traffic; costly remodel plan; 2025 rebrand drew a public backlash [Reference]
+tailwind: negative         # [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end ~Aug 1) and quarters to Q1 FY2027 (Oct 30, 2026); Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Operating profit fell from $153M (FY2022) to $35M (FY2026); FY2026 included a $47M one-off gain in Q3 (Webull unusual; likely sale-leasebacks of restaurants [Inference]), so underlying operating profit was about zero. FY2021 had a $218M gain from sale-leasebacks (Webull). Dividend cut from $5.20 to $1.00 a year in FY2025 (Webull dps). Leases (~$720M other liabilities) treated as rent, as for other lean passes; sale-leasebacks raise future rent."
+
+market:
+  price: 64.19             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 22.8   # Q1 FY2027 diluted average
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 342
+  lease_liabilities: 0
+  cash: 10
+  short_term_investments: 0
+  operating_cash_needed: 10   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 3268, net_income: 132, dividends: 115, buybacks_net: 132, equity_end: , d_and_a: 104, capex: 98, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2023, revenue: 3443, net_income: 99, dividends: 116, buybacks_net: 17, equity_end: , d_and_a: 104, capex: 127, sbc: , interest_expense: 17, other_adjustments: 14}
+  - {year: 2024, revenue: 3471, net_income: 41, dividends: 116, buybacks_net: 0, equity_end: , d_and_a: 112, capex: 128, sbc: , interest_expense: 21, other_adjustments: 28}
+  - {year: 2025, revenue: 3484, net_income: 46, dividends: 23, buybacks_net: 0, equity_end: , d_and_a: 122, capex: 159, sbc: , interest_expense: 20, other_adjustments: 17}
+  - {year: 2026, revenue: 3319, net_income: 32, dividends: 23, buybacks_net: 0, equity_end: , d_and_a: 123, capex: 118, sbc: , interest_expense: 14, other_adjustments: -37}
+
+assumptions:
+  normalized_owner_earnings: 40    # UNLEVERED [Inference]. TTM operating profit $81M less ~$38M of net one-off gains = ~$44M x 0.85 (tax credits)
+                                   # = ~$37M + D&A ~$123M - capex ~$120M; already after stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.03                 # [Inference] recovery from a low base
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

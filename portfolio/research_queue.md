@@ -1349,7 +1349,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-73 | ~~SONO~~ | tech_hardware | neutral | Duet | done | Watch: buy $6.98 vs $20.88; about -6%/yr, uneven profits | 2026-12-22 |
 | CDS-74 | ~~WWW~~ | apparel_luxury | neutral | Duet | done | Watch: buy $9.67 vs $23.26; ~4.2%/yr, turnaround | 2026-12-22 |
 | CDS-75 | ~~EYE~~ | retail | neutral | Duet | done | Watch: buy $7.48 vs $18.55; ~1.8%/yr, profit recovering | 2026-12-22 |
-| CDS-76 | CBRL | restaurants_leisure | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Cracker Barrel | 2026-12-22 |
+| CDS-76 | ~~CBRL~~ | restaurants_leisure | neutral | Duet | done | Too hard: profit about zero underlying; ref ~$8.33 vs $64.19 | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 

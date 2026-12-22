@@ -7079,3 +7079,10 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 ## 2026-12-22 — SKM — Watch $13.50 vs $30.47 (IV $29.81, ~4.5%/yr)
 - Biggest risk: breach costs, regulation
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — CBRL (Cracker Barrel): Too hard
+
+- Decision: **Too hard** (profit collapse, unproven turnaround). Reference intrinsic ~$8.33 vs price $64.19 (Dec 21 close); 20%-a-year price below zero.
+- Why: operating profit $153M (FY2022) to about zero underlying in FY2026 (after a $47M gain); dividend cut to $1.00; debt $342M plus growing leases.
+- Would look again: two years of operating profit above ~$120M without one-off gains.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
