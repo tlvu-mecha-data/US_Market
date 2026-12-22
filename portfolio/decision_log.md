@@ -4245,3 +4245,9 @@ Format:
 ## 2026-12-22 — CALM (Cal-Maine Foods) — Watch, buy price $40.78 (Duet)
 - Price $63.44 (close 2026-12-21). Mid-cycle owner earnings ~$180m [Inference], EV/OE ~12x. Intrinsic ~$74.58. Expected ~4%/yr. High risk, 35% MOS.
 - Fails 20-cent test on mid-cycle profit (~10c). Main risk: egg prices falling after the bird-flu boom (operating loss in the Aug 2026 quarter).
+## 2026-12-22 — RF (Regions Financial) — Watch at $17.49 (Duet)
+
+- Decision: Watch. Buy price $17.49 (20%-a-year price; intrinsic $29.74 less 30% is $20.82). Price $24.09; ~11.7%/yr expected.
+- Why: low-cost Sun Belt deposits, TTM ROTCE ~23%; but through-cycle ROE ~11-12%, retained test fails, heavy 2008-10 losses.
+- Method: P/B-ROE on tangible book ~$12.60 (AOCI added back), normal ROTCE 18% (EPS ~$2.27), growth 5%, exit 1.8x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).

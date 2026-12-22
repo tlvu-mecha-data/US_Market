@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: RF
+name: Regions Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Webull Q3 2026 balance sheet and Dec 22 snapshot (TTM EPS $2.56, price)
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Southeast regional bank. Tangible common book: equity $17.85B less preferred $1.37B, goodwill $5.75B, intangibles $1.32B = $9.42B / 849.8m = $11.08;
+  adding back the $1.31B AOCI bond loss (recovers as bonds mature) gives ~$12.60 used here [Inference]. 10-yr ROE avg 11.4%, worst 7.3%; per-share retained test 11.9c (fails). Normal ROTCE 18% [Inference].'
+market:
+  price: 24.09
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 860
+history:
+- year: 2015
+  net_income: 1062.0
+  dividends: 304.0
+  buybacks_net: 0
+  equity_end: 16844.0
+- year: 2016
+  net_income: 1163.0
+  dividends: 317.0
+  buybacks_net: 0
+  equity_end: 16664.0
+- year: 2017
+  net_income: 1263.0
+  dividends: 346.0
+  buybacks_net: 0
+  equity_end: 16192.0
+- year: 2018
+  net_income: 1759.0
+  dividends: 452.0
+  buybacks_net: 0
+  equity_end: 15090.0
+- year: 2019
+  net_income: 1582.0
+  dividends: 577.0
+  buybacks_net: 0
+  equity_end: 16295.0
+- year: 2020
+  net_income: 1094.0
+  dividends: 595.0
+  buybacks_net: 0
+  equity_end: 18111.0
+- year: 2021
+  net_income: 2521.0
+  dividends: 608.0
+  buybacks_net: 0
+  equity_end: 18326.0
+- year: 2022
+  net_income: 2245.0
+  dividends: 663.0
+  buybacks_net: 0
+  equity_end: 15947.0
+- year: 2023
+  net_income: 2074.0
+  dividends: 787.0
+  buybacks_net: 0
+  equity_end: 17429.0
+- year: 2024
+  net_income: 1893.0
+  dividends: 890.0
+  buybacks_net: 0
+  equity_end: 17879.0
+- year: 2025
+  net_income: 2156.0
+  dividends: 912.0
+  buybacks_net: 0
+  equity_end: 19043.0
+financial:
+  bvps: 12.6
+  sustainable_roe: 0.18
+  retention: 0.4
+  eps_normalized: 2.27
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
