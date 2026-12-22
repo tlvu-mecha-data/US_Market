@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "ONTO"
+name: "Onto Innovation Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # chip-making inspection, measurement and lithography tools, strong in advanced (AI) packaging;
+                           # cyclical; customer concentration in large chipmakers
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue $1.01B (2022), $0.82B (2023), $0.99B (2024), $1.01B (2025), ~$1.31B TTM; Q3 2026 $410M (fast growth). GAAP operating profit ~$206M TTM after ~$79M acquired amortization and ~$74M other charges. Raised ~$1.47B of long-term debt in 2026 [Inference: likely convertible notes or acquisition funding]; cash and investments $1.25B short-term + $0.68B long-term."
+
+market:
+  price: 168.945           # Webull 2026-12-22 (52-week range $155-$386)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 49.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1473.2
+  lease_liabilities: 0
+  cash: 1251.5
+  short_term_investments: 678.7   # long-term investments (marketable securities) [Inference]
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1005.2, net_income: 223.3, dividends: 0, buybacks_net: 0, d_and_a: 55.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 815.9, net_income: 121.2, dividends: 0, buybacks_net: 0, d_and_a: 54.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 987.3, net_income: 201.7, dividends: 0, buybacks_net: 0, d_and_a: 49.4, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1005.3, net_income: 136.8, dividends: 0, buybacks_net: 0, d_and_a: 39.4, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 340 # UNLEVERED. TTM operating profit ~$206M + acquired amortization ~$79M + other charges ~$74M
+                                 # ≈ $359M × (1 − 15% tax) ≈ $305M; Q3 2026 run rate ≈ $390M; use $340M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.12               # [Inference] AI packaging demand; cyclical
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

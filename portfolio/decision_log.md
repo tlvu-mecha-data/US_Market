@@ -8430,3 +8430,7 @@ Ternium (Techint flat steel: Mexico, Argentina, Usiminas in Brazil; ADS = 10 sha
 - Decision: **Too hard** (unpredictable earnings). Price $3.85 per ADS (Dec 21 close), market value ~$42M.
 - Why: China packaged-tour agency; losses most years; 2025 operating profit ~zero; cash roughly covers the market value but the business rarely earns money.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — ONTO (Onto) — Watch, buy price $103.61 (Duet)
+- Price $168.945 (Webull 2026-12-22). Owner earnings ~$340M; EV ~$8.0B (~23x). Expected ~8%/yr.
+- Main risk: the chip-equipment cycle turning down after the AI build-out.
+- Write-up: industries/semiconductors/ONTO/.
