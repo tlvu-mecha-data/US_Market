@@ -5755,3 +5755,5 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 ## 2026-12-22 — LITE — Watch, buy price $216.25
 - Biggest risk: AI optics cycle; valuation; dilution
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — JBSS (John B. Sanfilippo) — Watch at $26.80 (Duet mid/small lane)
+- Price $57.58 (close 2026-12-21); ~4%/yr. Flat ~$88m operating income for 6 years; EV ~13x owner earnings ~$58m; little debt. Fails 20c.

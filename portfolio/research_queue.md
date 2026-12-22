@@ -1075,8 +1075,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-84 | ~~AMPH~~ | pharma_biotech | neutral | Duet | done | Watch: buy $14.46 vs $29.46 (~7.5%/yr); generic price pressure | 2026-12-22 |
 | HCS-85 | ~~PAHC~~ | pharma_biotech | neutral | Duet | done | Watch: buy $9.32 vs $35.75; debt-funded deal | 2026-12-22 |
 | HCS-86 | ~~TR~~ | food_household | headwind | Duet | done | Watch: buy $15.77 vs $34.29; ~27x, flat | 2026-12-22 |
-| HCS-87 | JBSS | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Sanfilippo John B & Son Inc, packaged food, public float $0.6B | 2026-12-22 |
-| HCS-88 | SENEA | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Seneca Foods Corp, packaged food, public float $0.3B | 2026-12-22 |
+| HCS-87 | ~~JBSS~~ | food_household | headwind | Duet | done | Watch: buy $26.80 vs $57.58; flat profit | 2026-12-22 |
+| HCS-88 | SENEA | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Seneca Foods Corp, packaged food, public float $0.3B | 2026-12-22 |
 | HCS-89 | NUS | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Nu Skin Enterprises, Inc., household and personal products, public float $0.4B | 2026-12-22 |
 | HCS-90 | CENT | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Central Garden & Pet Co, industrial and other distribution, public float $0.0B | 2026-12-22 |
 | HCS-91 | SMPL | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Simply Good Foods Co, packaged food, public float $0.0B | 2026-12-22 |
