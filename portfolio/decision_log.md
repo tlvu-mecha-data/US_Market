@@ -4308,3 +4308,7 @@ Format:
 - Price $71.95 (Webull close 2026-12-19). Owner earnings ~$700m before interest, EV/OE ~18.9x. Expected ~5.5%/yr.
 - Cash flow per share +6.6%/yr 2016-25, safe retail tenants; growth funded with new shares. 20c test not meaningful (REIT).
 - Main risk: a lower share price stops growth-by-issuing-shares; weaker tenants. Write-up: industries/real_estate/ADC/.
+## 2026-12-22 — WAY (Waystar) — Watch, buy price $14.95 (Duet)
+- Price $27.73 (Webull 2026-12-22). Owner earnings ~$290M unlevered, acquired amortization added back [Inference]; EV ~$6.7B = ~23x. Growth 10%/7%, exit 18x, MOS 30%: intrinsic $27, ~8%/yr expected.
+- Main risk: buyout debt ~$1.46B and private-equity owners selling; growth partly bought.
+- Write-up: `industries/it_services/WAY/`.

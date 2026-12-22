@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "WAY"
+name: "Waystar Holding Corp."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # billing and claims software for US hospitals and clinics (gets them paid by insurers); private-equity
+                           # owners still hold a large stake; debt ~$1.5B after an LBO; growth partly from acquisitions (Iodine 2025)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). IPO June 2024; losses to 2024 were from LBO interest. Acquired-intangible amortization (~$110M/yr est.) added back; capitalized software counted in capex. Goodwill + intangibles $5.2B of $5.9B assets."
+
+market:
+  price: 27.73             # Webull intraday 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 195.9  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 14.2
+  long_term_debt: 1449.5
+  lease_liabilities: 0
+  cash: 30.8
+  short_term_investments: 246.1
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 791.0, net_income: -51.3, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 176.5, capex: 0, sbc: , interest_expense: 205.9, other_adjustments: 0}
+  - {year: 2025, revenue: 1099.3, net_income: 112.1, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: 140.5, capex: 0, sbc: , interest_expense: 77.5, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 290 # UNLEVERED. Operating profit TTM $277M + acquired-intangible amortization ~$110M [Inference] = ~$387M;
+                                 # capex incl. capitalized software (~$50M) ~ other depreciation; x (1 - 24% tax) = ~$295M
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.10               # [Inference] revenue +17% FY2025, ~+20% y/y Q3 2026 with Iodine; organic ~10%
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # paying down debt; acquisitions
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
