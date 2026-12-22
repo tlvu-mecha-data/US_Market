@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "RSI"
+name: "Rush Street Interactive, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # online casino and sports betting (BetRivers) in US states and Latin America [Reference]; state tax rises
+                           # and new rules can cut profit fast; founders control through an Up-C share structure [Reference]
+tailwind: positive         # more states allowing online casino games [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026; Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Up-C structure: Class A shares (~120M diluted in Q3 2026 for the A-share count) plus founders' units; the full-exchange share count was ~236M in 2025 (Webull diluted), so shares use ~236M and the $167M minority interest is not added to EV. First profitable year 2024. 2025 had a -$108M non-operating item and an $85M tax benefit (likely the tax-receivable agreement and deferred tax release [Inference]). GAAP operating profit is after stock-based pay."
+
+market:
+  price: 13.60             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 236    # full exchange of founders' units [Inference from 2025 Webull diluted count]
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1.5
+  long_term_debt: 1.0
+  lease_liabilities: 0
+  cash: 382
+  short_term_investments: 6
+  operating_cash_needed: 100  # [Inference] player balances and state reserves
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 592, net_income: -39, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 14, capex: 28, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2023, revenue: 691, net_income: -18, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 30, capex: 31, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2024, revenue: 924, net_income: 2, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 32, capex: 32, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2025, revenue: 1134, net_income: 33, dividends: 0, buybacks_net: 7, equity_end: , d_and_a: 40, capex: 36, sbc: , interest_expense: 1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 124   # UNLEVERED [Inference]. TTM operating profit $160M (after stock-based pay) x 0.75 = $120M + D&A ~$44M
+                                   # - capex ~$40M. Whole company (all units), not just Class A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.12                 # [Inference] sales up ~25%/yr 2023-25; slowing, tax risk
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # no dividend; cash builds
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

@@ -6821,3 +6821,10 @@ Watch, buy price $33.80 vs $98.85 (Dec 21 close). BVPS $61.71, ROE ~8.8%, 2026 E
 - Why: Close: ~17% above buy price, ~15% a year; fee earnings falling.
 - Method: EV / owner earnings (fees + cautious performance fees)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — RSI (Rush Street Interactive): Watch at $8.40
+
+- Decision: **Watch**, buy price $8.40 (intrinsic $14.00 less 40%; 20%/yr price $9.41). Price $13.60 (Dec 21 close), ~9.8%/yr expected.
+- Why: online casino/sports betting, sales doubled since 2022, profitable since 2024 (TTM operating profit $160M after stock pay), no debt; EV ~24x owner earnings.
+- Main risk: state gaming tax rises and rules; short profit record.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
