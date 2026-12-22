@@ -9727,3 +9727,6 @@ ZVIA (Zevia PBC). Too hard: Losses every year since listing; sales flat since 20
 - Price $8.75 (Webull 2026-12-22). Texas apartment trust; value ~$9.88; debt makes the 20% price negative. Expected ~9%/yr.
 - Main risk: Texas rents staying soft while it refinances debt.
 - Write-up: industries/real_estate/BSRT/.
+
+## 2026-12-22 — LFVN — Watch, buy price $1.56 (Duet, loss-making staples pass)
+LFVN (LifeVantage). Buy $1.56 vs $3.21, expected ~-4%/yr. Small debt-free direct seller; owner earnings ~$2.5M, EV ~$33M (13x); sales down ~20% in Q1 FY2027. Source: Webull. Details: industries/food_household/LFVN/.
