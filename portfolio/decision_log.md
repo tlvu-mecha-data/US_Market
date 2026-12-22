@@ -3352,3 +3352,11 @@ Format:
   debt left ROE ~9% and 20c failing (11c); ~40x owner earnings.
 - Method: EV/owner earnings ~$440M; EV $17.5B = 39.7x; growth 9%, exit 20x, MOS 30%. Webull FY2020-26 + Q2 FY2027.
 - Review on: FY2027 results (May 2027).
+## 2026-12-22 — MDLZ (Mondelez) — Watch at $21.09 (Duet)
+
+- Decision: Watch. Buy price $21.09 (20%-a-year price; intrinsic $38.38 less 30% is $26.87). Price $62.71 (2026-12-21); ~1.5%/yr expected.
+- Why: global snack brands, but profit flat since 2018, cocoa squeezed 2025 gross margin to 28% (39% in 2024), average ROE 13.6%,
+  20c n/a (pays out ~all); ~24x unlevered owner earnings.
+- Method: unlevered OE ~$4.2B; EV $100B; growth 5%/4%, exit 16x, MOS 30%. Webull FY2018-25, Q2 2026 8-K outlook.
+- Review on: Q4 2026 results and 2027 outlook (early Feb 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

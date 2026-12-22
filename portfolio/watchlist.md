@@ -389,6 +389,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [USFD](../industries/business_services/USFD/research.md) | business_services | neutral | $109.36 | 2026-12-21 | $77.70 | **$37.48** | 191.8% above | 2.2% | 9.0% | — | EV/OE 27.3x | 2026-12-22 |
 |  | [NVDA](../industries/semiconductors/NVDA/research.md) | semiconductors | tailwind | $137.77 | 2026-12-17 | $85.18 | **$46.85** | 194.1% above | -3.4% | 105.9% | 172.4% | EV/OE 29.2x | 2026-12-18 |
 |  | [XOM](../industries/energy/XOM/research.md) | energy | neutral | $155.90 | 2026-12-21 | $97.40 | **$52.79** | 195.3% above | -4.2% | — | — | EV/OE 22.9x | 2026-12-21 |
+|  | [MDLZ](../industries/food_household/MDLZ/research.md) | food_household | headwind | $62.71 | 2026-12-21 | $38.38 | **$21.09** | 197.4% above | 1.5% | 13.6% | — | EV/OE 23.9x | 2026-12-22 |
 |  | [DE](../industries/industrial_machinery/DE/research.md) | industrial_machinery | tailwind | $613.52 | 2026-12-17 | $343.80 | **$206.28** | 197.4% above | -2.9% | 32.4% | -11.3% | EV/OE 28.7x | 2026-12-18 |
 |  | [MAT](../industries/restaurants_leisure/MAT/research.md) | restaurants_leisure | neutral | $13.67 | 2026-12-21 | $12.30 | **$4.58** | 198.3% above | 5.0% | 45.3% | 16.9% | EV/OE 13.1x | 2026-12-21 |
 |  | [HLT](../industries/restaurants_leisure/HLT/research.md) | restaurants_leisure | neutral | $351.77 | 2026-12-21 | $168.45 | **$117.91** | 198.3% above | 2.1% | — | — | EV/OE 36.2x | 2026-12-21 |

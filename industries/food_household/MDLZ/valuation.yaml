@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MDLZ"
+name: "Mondelez International, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # global snack brands (Oreo, Cadbury, Milka), but cocoa cost swings, GLP-1 drugs and weak volume; MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q2 2026 earnings release (8-K, sec.gov stored copy, Jul 28, 2026) for the 2026 outlook; Q3 2026 headlines [Reference]; Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). 2025: revenue 38,537 (+5.8%), gross margin 28.4% (39.1% in 2024) as cocoa costs spiked; net income 2,451, EPS $1.89. Q2 2026: revenue 9,355 (+4.1%), organic +2.2% (volume/mix +0.7 pt), adjusted EPS $0.73 (-2.7% cc), adjusted gross margin 34.0%. 2026 outlook (held in Q3 [Reference]): organic revenue at least +2%, adjusted EPS flat to +5% cc, free cash flow ~$3B. H1 2026 buybacks only $212M, dividends $1,287M. 30 Sep 2026: debt 21,743, cash 1,628, goodwill 24,025, intangibles 19,346. Q3 2026 beat on cocoa-driven margin recovery [Reference: Finviz/Zacks headlines]."
+
+market:
+  price: 62.71
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1275    # 1,270m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5392
+  long_term_debt: 16351
+  lease_liabilities: 0
+  cash: 1628
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 51
+  non_operating_assets: 694    # long-term investments (Webull)
+
+# history: Webull; net income includes equity income from JDE Peet's/KDP stakes (sold down 2020-24). equity_end ~ BVPS x shares.
+history:
+  - {year: 2018, revenue: 25938, net_income: 3317, dividends: 1359, buybacks_net: 2020, equity_end: 26200, d_and_a: 811, capex: 1095, sbc: , interest_expense: 491, other_adjustments: 0}
+  - {year: 2019, revenue: 25868, net_income: 3929, dividends: 1542, buybacks_net: 1480, equity_end: 27600, d_and_a: 1047, capex: 925, sbc: , interest_expense: 486, other_adjustments: 0}
+  - {year: 2020, revenue: 26581, net_income: 3555, dividends: 1678, buybacks_net: 1390, equity_end: 28000, d_and_a: 1116, capex: 863, sbc: , interest_expense: 413, other_adjustments: 0}
+  - {year: 2021, revenue: 28720, net_income: 4300, dividends: 1826, buybacks_net: 2110, equity_end: 28700, d_and_a: 1113, capex: 965, sbc: , interest_expense: 426, other_adjustments: 0}
+  - {year: 2022, revenue: 31496, net_income: 2717, dividends: 1985, buybacks_net: 2017, equity_end: 27300, d_and_a: 1107, capex: 906, sbc: , interest_expense: 551, other_adjustments: 0}
+  - {year: 2023, revenue: 36016, net_income: 4959, dividends: 2160, buybacks_net: 1547, equity_end: 28800, d_and_a: 1215, capex: 1112, sbc: , interest_expense: 568, other_adjustments: 0}
+  - {year: 2024, revenue: 36441, net_income: 4611, dividends: 2349, buybacks_net: 2334, equity_end: 27500, d_and_a: 1302, capex: 1387, sbc: , interest_expense: 554, other_adjustments: 0}
+  - {year: 2025, revenue: 38537, net_income: 2451, dividends: 2487, buybacks_net: 2385, equity_end: 26200, d_and_a: 1358, capex: 1279, sbc: , interest_expense: 570, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4200   # UNLEVERED [Inference]. 2026 adjusted EPS ~$3.10 (2025 ~$2.97 [Reference], guide flat to +5% cc + FX)
+                                    # x 1,280m = ~$4.0B, + after-tax interest ~$0.45B, less ~$0.25B restructuring that recurs every year.
+                                    # Capex ~ D&A. Cocoa costs eased in 2026; we do not assume a full return to 2024 margins.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05                  # [Inference] organic sales +2-4%, some margin recovery as cocoa falls
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90                # dividends ~$2.5B + buybacks (low in 2026)
+  holding_years: 5
+  exit_ev_oe: 16                    # [Inference] global snack brands, slow growth; now ~24x
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
