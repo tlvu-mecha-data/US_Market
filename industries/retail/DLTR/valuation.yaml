@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DLTR"
+name: "Dollar Tree, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # simpler business after selling Family Dollar (2025); shoppers trading down help; tariffs on Chinese goods hurt; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (years end late Jan/early Feb) and Q3 FY2026 balance sheet (31 Oct 2026); Dollar Tree Q3 FY2026 8-K exhibit 99.1 (Nov 24, 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Webull's 'FY2026' = year to 31 Jan 2026 (company's fiscal 2025). Family Dollar sold in 2025 after write-downs of $2.3B (FY24) and $4.1B (FY25) shown as discontinued items. Q3 FY2026 (to 31 Oct 2026): sales $5.1B (+6.9%), comps +4.6% (traffic +3.8%), adjusted EPS $1.16 incl $0.42 tariff-refund reinvestment cost [Reference]. Fiscal 2026 guide: sales $20.6-20.7B, comps +3.5-4.0%, adjusted EPS $8.05-8.25 incl ~$0.65 net tariff refund benefit; ~400 new stores [Reference]. 9,511 stores; ~7,400 multi-price. Debt $2.93B, cash $0.97B; buybacks $2.3B left. Operating leases (~$7B) left out of EV, as for other retailers in the repo."
+
+market:
+  price: 145.50
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 190
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 2934
+  lease_liabilities: 0
+  cash: 966
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+# year = calendar year the fiscal year ends in (late Jan/early Feb); includes Family Dollar before FY2023 (sales then ~$23-26B).
+history:
+  - {year: 2019, revenue: 22823, net_income: -1591, dividends: 0, buybacks_net: -18, equity_end: 5640, d_and_a: 621, capex: 817, sbc: , interest_expense: 383, other_adjustments: 0}
+  - {year: 2020, revenue: 23611, net_income: 827, dividends: 0, buybacks_net: 185, equity_end: 6260, d_and_a: 645, capex: 1037, sbc: , interest_expense: 170, other_adjustments: 0}
+  - {year: 2021, revenue: 25509, net_income: 1342, dividends: 0, buybacks_net: 383, equity_end: 7270, d_and_a: 687, capex: 899, sbc: , interest_expense: 153, other_adjustments: 0}
+  - {year: 2022, revenue: 26321, net_income: 1328, dividends: 0, buybacks_net: 932, equity_end: 7720, d_and_a: 716, capex: 1023, sbc: , interest_expense: 176, other_adjustments: 0}
+  - {year: 2023, revenue: 15412, net_income: 1615, dividends: 0, buybacks_net: 638, equity_end: 8740, d_and_a: 365, capex: 644, sbc: , interest_expense: 132, other_adjustments: 0}
+  - {year: 2024, revenue: 16781, net_income: -998, dividends: 0, buybacks_net: 490, equity_end: 7320, d_and_a: 401, capex: 1195, sbc: , interest_expense: 131, other_adjustments: 0}
+  - {year: 2025, revenue: 17579, net_income: -3030, dividends: 0, buybacks_net: 390, equity_end: 3980, d_and_a: 527, capex: 1301, sbc: , interest_expense: 133, other_adjustments: 0}
+  - {year: 2026, revenue: 19412, net_income: 1283, dividends: 0, buybacks_net: 1540, equity_end: 3760, d_and_a: 648, capex: 1134, sbc: , interest_expense: 125, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500   # UNLEVERED [Inference]. Underlying adjusted EPS ~$7.50 (guide ~$8.15 less ~$0.65 one-time tariff refund benefit)
+                                    # x 190m = ~$1.43B; + after-tax interest ~$0.10B. Capex above depreciation (~$0.6B) treated as growth
+                                    # (new stores, multi-price conversions).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08                  # [Inference] ~3% more stores, comps +3%, buybacks
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.30                # no dividend; buybacks; most cash to new stores
+  holding_years: 5
+  exit_ev_oe: 15                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

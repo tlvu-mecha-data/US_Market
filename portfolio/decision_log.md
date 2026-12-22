@@ -5001,3 +5001,9 @@ Watch, buy price $20.33 vs $48.08 (Dec 21 close). Owner earnings ~$3.4B unlevere
   swings (losses 2019-20), 3.5x book.
 - Method: P/B-ROE: book $77.90, ROE 15%, EPS $12.00, growth 5%/4%, exit 2.0x book, MOS 35%. Webull FY2019-25.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — DLTR (Dollar Tree) — Watch at $66.72 (Duet)
+- Decision: Watch. Buy price $66.72 vs $145.50 (Dec 21 close); ~3.8% a year; intrinsic ~$146.
+- Why: simpler after selling Family Dollar, traffic up, but ~$6B lost on Family Dollar; ROE ~4% average; 20c n/a.
+- Method: unlevered owner earnings ~$1.5B (underlying EPS ~$7.50), EV/OE 19.9x, growth 8%/6%, exit 15x, MOS 30%.
+- Review on: Q4 results (Mar 2027).
+- Plain-English doc: TODO (Doc limit).
