@@ -6751,3 +6751,5 @@ Watch, buy price $64.91 vs $144.15 (Dec 21 close). Standalone unlevered owner ea
 ## 2026-12-22 — KVYO — Too hard (Duet)
 - Price $19.31 (Webull 2026-12-22). GAAP EPS $0.03 TTM, P/E ~757.
 - Revisit: Two years of GAAP operating margin above ~12%.
+## 2026-12-22 — TAK (Takeda) — Watch at $3.27 (Duet foreign lane)
+- Price $21.23; ~20x owner earnings ~$4.7bn; FY2026 loss after write-offs; net debt ~$26bn. ~-4%/yr.

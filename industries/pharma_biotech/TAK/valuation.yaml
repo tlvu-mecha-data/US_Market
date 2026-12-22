@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: market, balance sheet and assumptions in USD millions and USD per ADR (1 ADR = 0.5 share).
+# history: JPY billions (ratios only). FX used: USD/JPY 156.3 [Inference: Webull's USD book value per ADR vs JPY book value].
+
+ticker: "TAK"
+name: "Takeda Pharmaceutical Company Limited (ADR)"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (March year end, JPY) income, cash flow FY2024-26, Sept 2026 balance sheet; Webull snapshot 3,195m ADRs (pre_close = close 2026-12-21). TODO: need core operating profit and FY2027 guidance from Takeda's reports."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Fiscal years end 31 March (FY2026 = year to Mar 2026). FY2026 net loss after JPY 657bn of write-offs. Owner earnings ~JPY 740bn (~$4.7bn) = free cash flow ~JPY 650bn (FY2025-26 average) plus after-tax interest ~JPY 90bn [Inference]."
+
+market:
+  price: 21.23
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 3195
+
+balance_sheet:
+  period: "30 Sep 2026, JPY / 156.3"
+  short_term_debt: 2565     # JPY 401bn
+  long_term_debt: 26709     # JPY 4,175bn
+  lease_liabilities: 0
+  cash: 2907                # JPY 454bn
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 6
+  non_operating_assets: 2612  # JPY 408bn long-term investments
+
+history:
+  - {year: 2021, revenue: 3198, net_income: 376, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 3569, net_income: 230, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4027, net_income: 317, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4264, net_income: 144, dividends: 287, buybacks_net: 2, equity_end: , d_and_a: 728, capex: 481, sbc: , interest_expense: 100, other_adjustments: 0}
+  - {year: 2025, revenue: 4582, net_income: 108, dividends: 302, buybacks_net: 52, equity_end: , d_and_a: 761, capex: 348, sbc: , interest_expense: 113, other_adjustments: 0}
+  - {year: 2026, revenue: 4506, net_income: -152, dividends: 312, buybacks_net: 52, equity_end: , d_and_a: 721, capex: 411, sbc: , interest_expense: 121, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4730
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.09
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
