@@ -11839,3 +11839,7 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 - Buy $60.90 held; Q3 2026 operating EPS $2.49 excluding variances, above our $8.50 normal year.
 
+
+## 2026-12-22 — ZIP — second look, stays Too hard (Duet)
+
+- ZipRecruiter: TTM GAAP operating profit ($4.0M, -$1.5M, $63.4M, $11.6M) includes a $59M one-off gain in Q2 2026; without it, ~$18M on ~$462M revenue. Equity below zero after buybacks and debt. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
