@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TEL"
+name: "TE Connectivity plc"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late September), FY2026 balance sheet; Webull close 2026-12-21"
+notes: "FY2026: net income 3,253 (EPS 11.06), operating cash 4,525, capex 1,122, dividends 869, buybacks 1,810. FY2024 EPS 10.33 included a large tax benefit; FY2025 EPS 6.16 included a tax charge. FY2026 year-end: debt 5,639, cash 1,697, goodwill 7,420, equity 13,723."
+
+market:
+  price: 217.94
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 289
+
+balance_sheet:
+  period: "FY2026 (25 Sep 2026)"
+  short_term_debt: 502
+  long_term_debt: 5137
+  lease_liabilities: 0
+  cash: 1697
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 150
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 16037, net_income: 1910, dividends: 725, buybacks_net: 902, equity_end: 11700, d_and_a: 794, capex: 732, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 15846, net_income: 3193, dividends: 760, buybacks_net: 1973, equity_end: 12560, d_and_a: 826, capex: 680, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 17263, net_income: 1842, dividends: 803, buybacks_net: 1165, equity_end: 12650, d_and_a: 838, capex: 936, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 19884, net_income: 3253, dividends: 869, buybacks_net: 1810, equity_end: 13570, d_and_a: 1033, capex: 1122, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.07
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

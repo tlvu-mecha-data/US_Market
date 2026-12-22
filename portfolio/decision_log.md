@@ -3989,3 +3989,7 @@ Format:
 ## 2026-12-22 — HALO (Halozyme) — Watch, buy price $31.81 (Duet)
 - Price $101.73 (close 2026-12-21). Unlevered owner earnings ~$930m [Inference], EV/OE ~15.7x. Intrinsic ~$78. Expected ~0%/yr. High risk, 35% MOS.
 - Passes 20-cent test (~38c). Main risk: royalties end as ENHANZE patents expire; $3.25B convertible debt.
+
+## 2026-12-22 — TEL — Watch, buy price $112.48
+- Biggest risk: Car and industrial cycle
+- Write-up: see the company folder (Duet tech lane).
