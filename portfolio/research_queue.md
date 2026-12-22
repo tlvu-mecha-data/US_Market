@@ -1878,20 +1878,20 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-122 | ~~SKWD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $34.49 (~10.5%/yr at $63.29) | 2026-12-22 |
 | FM-123 | ~~PRK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.29 (~8.5%/yr at $155.20) | 2026-12-22 |
 | FM-124 | ~~FFBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.82 (~12.8%/yr at $26.36) | 2026-12-22 |
-| FM-125 | AKR | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-125 | ~~AKR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share flat since 2016; ROE under 4%; negative paper buy) | 2026-12-22 |
 | FM-126 | ~~SBCF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.65 (~7.9%/yr at $27.32) | 2026-12-22 |
 | FM-127 | ~~BKU~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.64 (~10.8%/yr at $37.25) | 2026-12-22 |
 | FM-128 | ~~SFNC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.18 (~10.6%/yr at $17.75) | 2026-12-22 |
 | FM-129 | ~~APAM~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $32.65; price $31.25 is below it (~21%/yr) | 2026-12-22 |
-| FM-130 | UE | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-131 | FCPT | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-130 | ~~UE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.36 (~2.0%/yr at $20.00) | 2026-12-22 |
+| FM-131 | ~~FCPT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.35 (~8.5%/yr at $22.65) | 2026-12-22 |
 | FM-132 | ~~PFS~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.12 (~12.4%/yr at $19.08) | 2026-12-22 |
 | FM-133 | ~~CUBI~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $51.24 (~12.6%/yr at $70.55) | 2026-12-22 |
 | FM-134 | ~~BANC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.35 (~10.7%/yr at $14.55) | 2026-12-22 |
 | FM-135 | ~~BOH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $33.76 (~6.2%/yr at $58.46) | 2026-12-22 |
-| FM-136 | SHO | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-136 | ~~SHO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share down since 2016; heavy hotel capex) | 2026-12-22 |
 | FM-137 | ~~TRMK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $23.72 (~8.8%/yr at $37.34) | 2026-12-22 |
-| FM-138 | HMN | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-138 | HMN | insurance | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-139 | ~~TBBK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $29.12 (~8.9%/yr at $44.76) | 2026-12-22 |
 | FM-140 | ~~HTH~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.82 (~11.0%/yr at $30.95) | 2026-12-22 |
 | FM-141 | ~~WAFD~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.30 (~18.6%/yr at $23.57; 6% above buy) | 2026-12-22 |

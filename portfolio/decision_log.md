@@ -11468,3 +11468,15 @@ UEIC (Universal Electronics Inc.). Too hard: losses last year and TTM; remote co
 
 ## 2026-12-22 — KOSS — Too hard (Duet, mid/small consumer)
 KOSS (Koss Corporation). Too hard: losses last year and TTM; tiny headphone maker that earns mainly from patent cases. Not valued. Source: Webull. Details: industries/tech_hardware/KOSS/.
+
+## 2026-12-22 — AKR (Acadia Realty Trust) — Rejected (Duet)
+- Price $19.74 (Webull close 2026-12-19). Cash flow per share flat since 2016, ROE under 4%, debt $1.85bn plus fund partners. About -2.5% a year at a sober multiple. Write-up: industries/real_estate/AKR/.
+
+## 2026-12-22 — UE (Urban Edge Properties) — Watch, buy $2.36 (Duet)
+- Price $20.00 (Webull close 2026-12-19). Owner earnings ~$220m before interest; debt $1.71bn, 126.3m shares (Sept 2026). EV ~19.4x; ~2.0% a year at today's price. Write-up: industries/real_estate/UE/.
+
+## 2026-12-22 — FCPT (Four Corners Property Trust) — Watch, buy $9.35 (Duet)
+- Price $22.65 (Webull close 2026-12-19). Owner earnings ~$255m before interest; debt $1.57bn, 109.8m shares (Sept 2026). EV ~15.9x; ~8.5% a year at today's price. Restaurant net lease, half the rent from Darden brands. Write-up: industries/real_estate/FCPT/.
+
+## 2026-12-22 — SHO (Sunstone Hotel Investors) — Rejected (Duet)
+- Price $12.28 (Webull close 2026-12-19). Cash flow per share down from $1.31 (2016) to $0.96 (2025); heavy renovation capex; $228m preferred. Low return at a sober multiple. Write-up: industries/real_estate/SHO/.
