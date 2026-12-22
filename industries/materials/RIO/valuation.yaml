@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# 1 RIO ADR = 1 Rio Tinto plc share. Dual-listed (plc London + Ltd Australia); Ltd shares usually trade higher, so
+# using the ADR price for all ~1,626M shares understates market value somewhat.
+ticker: "RIO"
+name: "Rio Tinto Group (ADR)"
+industry: "materials"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cyclical miner: iron ore (~half of EBITDA historically; China steel), copper (Oyu Tolgoi), aluminium,
+                           # lithium; Simandou start-up risk in Guinea; Juukan Gorge history; low-cost producer, modest debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and 2025 balance sheet; Rio Tinto 2026 half-year results (29 Jul 2026, riotinto.com); Webull close 2026-12-21. Foreign filer (20-F/6-K); SEC EDGAR not used."
+notes: "H1 2026 revenue $31.0B (+15%), underlying EBITDA $14.8B (+28%), underlying earnings $6.85B (+43%), OCF $9.2B, capex (Rio share) $5.0B, FCF $3.8B; net debt $14.1B (30 Jun 2026). Interim dividend 211c (+43%), 50% payout. Copper, aluminium and lithium >50% of EBITDA in H1 2026. Simandou first sales April 2026; Rincon lithium ~200 ktpa by 2028. Capex 2025 $12.3B (vs D&A $6.6B) for growth projects; Arcadium lithium bought 2025 (~$7B)."
+
+market:
+  price: 78.13
+  price_date: "2026-12-21"
+  price_source: "Webull close (ADR)"
+  diluted_shares_m: 1638
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025); net debt $14.1B at 30 Jun 2026 almost the same"
+  short_term_debt: 1257
+  long_term_debt: 21198
+  lease_liabilities: 1062
+  cash: 8872
+  short_term_investments: 548
+  operating_cash_needed: 2000
+  minority_interest: 4821
+  non_operating_assets: 0          # close-down and rehabilitation provisions (~$17B in other liabilities) not counted (TODO)
+
+history:
+  - {year: 2019, revenue: 43165, net_income: 8010, dividends: 10334, buybacks_net: 1451, equity_end: , d_and_a: 4384, capex: 5488, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 44611, net_income: 9769, dividends: 6132, buybacks_net: 79, equity_end: , d_and_a: 4279, capex: 6189, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 63495, net_income: 21115, dividends: 15357, buybacks_net: , equity_end: , d_and_a: 4697, capex: 7384, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 55554, net_income: 12392, dividends: 11727, buybacks_net: , equity_end: , d_and_a: 5010, capex: 6750, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 54041, net_income: 10058, dividends: 6470, buybacks_net: , equity_end: , d_and_a: 5334, capex: 7086, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 53658, net_income: 11552, dividends: 7025, buybacks_net: , equity_end: , d_and_a: 5918, capex: 9621, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 57638, net_income: 9966, dividends: 6145, buybacks_net: , equity_end: , d_and_a: 6577, capex: 12335, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 12000 # [Inference] mid-cycle, unlevered: net income 2019-25 averaged ~$11.8B (peak $21.1B in 2021);
+                                   # H1 2026 underlying $6.85B on strong copper/aluminium prices. Mid-cycle underlying ~$11.5B +
+                                   # ~$0.6B after-tax interest. Capex above D&A is mostly growth (Simandou, Oyu Tolgoi, lithium).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.30
+  growth_1_5: 0.03                 # [Inference] Simandou ramp, Oyu Tolgoi underground, lithium; iron ore price may fall as Simandou adds supply
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

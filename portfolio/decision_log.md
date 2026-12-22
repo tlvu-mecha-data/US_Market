@@ -7570,3 +7570,4 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $12.05 (20%/yr price; intrinsic $23.15, 40% MOS $13.89). Price $21.16 (Dec 21 close), ~5%/yr expected.
 - Why: debt-free premium boat maker, now merged with Marine Products (May 2026, mostly in shares); very cyclical; mid-cycle owner earnings ~$42M vs EV ~$490M.
 - Plain-English doc: pending (Claude Docs daily limit).
+Watch, buy price $37.96 vs $78.13 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$12B. EV $149B, 12.4x. Exit 10x, MOS 30%. Intrinsic $79.14. Expected ~5.0%/yr. H1 2026 underlying earnings $6.85B; net debt $14.1B. Fails 20-cent test (~1c): profit flat 2020-25 while capex doubled.
