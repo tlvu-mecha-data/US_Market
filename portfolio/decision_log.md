@@ -6209,3 +6209,11 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Price $1,986.07 (Webull close 2026-12-19), book $2,242.77/share (0.89x). Expected ~10.4%/yr.
 - Book per share compounded ~12%/yr 2016-25 through sales gains and buybacks below book; EPS too lumpy to use.
 - Main risk: catastrophe and investment losses, and deals that don't work. Write-up: industries/insurance/WTM/.
+## 2026-12-22 — SKYW (SkyWest) — Watch at $22.21 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $22.21 (20%-a-year price; intrinsic $80.01 through-cycle). Price $79.63 (2026-12-19); ~4.4%/yr
+  through-cycle (~8-9% on today's record profit).
+- Why: contract regional airline for United, Delta, American, Alaska; ~7.7x earnings, ~1.1x book, 25% fewer shares since 2021;
+  but profit nearly vanished in 2022-23 (pilot shortage), heavy jet capex, $2.4B debt.
+- Method: EV/owner earnings ~$350M before interest; EV ~$4.9B = ~14x; growth 4%, exit 10x, MOS 40%. Webull FY2019-25 and TTM.
+- Review on: Q4 2026 results (Jan 2027).
