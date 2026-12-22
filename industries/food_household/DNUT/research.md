@@ -3,7 +3,7 @@
 Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Too hard** (not valued)
 
 ## 1. The business
-- [Reference] Doughnut maker with its own shops plus fresh deliveries to grocery and convenience stores; owns Insomnia Cookies' former stake history and runs international markets. A McDonald's delivery deal was ended in 2025.
+- [Reference] Doughnut maker with its own shops plus fresh deliveries to grocery and convenience stores. A McDonald's delivery deal was ended in 2025.
 
 ## 2. Numbers (USD millions)
 | Year | Revenue | Operating profit | Net income |

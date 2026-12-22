@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "VITL"
+name: "Vital Farms, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # egg-price cycle, oversupply after a big farm and plant build-out, losses in 2026
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, quarters Q4 2025-Q3 2026, balance sheets, cash flow, price; Q2 2026 results (8-K exhibit 99.1, Aug 6 2026). 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, loss-making staples pass; HCS-64 had skipped it). Pasture-raised eggs and butter sold under its own brand through US grocers [Reference]. Revenue $261M (2021) to $759M (2025); operating profit $0.1M, $2.1M, $33M, $64M, $88M [Fact, Webull]. 2026 so far: Q1 -$2.3M, Q2 -$40.1M, Q3 -$7.7M operating profit [Fact, Webull]. Q2 2026: gross margin 6.6% vs 38.9%; $19.5M hit from selling excess eggs cheaply to breakers and wholesale, $7.8M butter exit costs; shell egg prices down more than 35%; 2026 outlook sales $775-800M, adjusted EBITDA $0-10M, capex $70-75M; buyback ended Aug 3 2026; new $125M term loan [Fact, Q2 2026 8-K ex. 99.1]. Debt $124M, cash $84M (Sep 2026)."
+
+market:
+  price: 9.52              # Webull 2026-12-22 intraday
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 42.9   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 7.3
+  long_term_debt: 116.9
+  lease_liabilities: 0
+  cash: 84.0
+  short_term_investments: 0
+  operating_cash_needed: 20    # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 260.9, net_income: 2.4, dividends: 0, buybacks_net: -2.8, equity_end: 151.5, d_and_a: 3.5, capex: 16.7, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2022, revenue: 362.1, net_income: 1.3, dividends: 0, buybacks_net: -0.7, equity_end: 158.3, d_and_a: 5.4, capex: 10.5, sbc: , interest_expense: 0.1, other_adjustments: 0}
+  - {year: 2023, revenue: 471.9, net_income: 25.6, dividends: 0, buybacks_net: -0.7, equity_end: 192.7, d_and_a: 7.9, capex: 11.5, sbc: , interest_expense: 0.8, other_adjustments: 0}
+  - {year: 2024, revenue: 606.3, net_income: 53.4, dividends: 0, buybacks_net: -13.7, equity_end: 269.3, d_and_a: 13.1, capex: 28.6, sbc: , interest_expense: 1.0, other_adjustments: 0}
+  - {year: 2025, revenue: 759.4, net_income: 66.3, dividends: 0, buybacks_net: -5.6, equity_end: 351.3, d_and_a: 14.5, capex: 82.0, sbc: , interest_expense: 0.8, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 24    # UNLEVERED [Inference], over the egg-price cycle. Operating margin ~5% (2021-22 ~0%, 2023-25 7-12%,
+                                   # 2026 negative) on ~$780M sales = ~$39M x 0.75 = $29M, plus D&A ~$20M minus ~$15M upkeep capex,
+                                   # less ~$10M stock-based pay (estimate; TODO: need 10-K) = ~$24M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

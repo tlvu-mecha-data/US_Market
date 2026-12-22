@@ -9433,3 +9433,5 @@ RES (RPC Inc., US oilfield services). Buy $2.38 vs $5.27 (Dec 21 close), expecte
 - Price $16.50 (Webull 2026-12-22). Externally managed net-lease REIT; value ~$7.54; debt makes the 20% price negative. Expected ~2%/yr.
 - Main risk: loan losses and refinancing costs.
 - Write-up: industries/real_estate/PINE/.
+## 2026-12-22 — VITL — Watch, buy price $3.59 (Duet, loss-making staples pass)
+VITL (Vital Farms). Buy $3.59 vs $9.52, expected ~2%/yr. Owner earnings ~$24M over the egg cycle, EV ~$450M (19.5x). Passes the retained earnings test 2021-25 (63c) but lost money in 2026 after egg prices fell >35% and oversupply (Q2 gross margin 6.6%). Source: Webull; Q2 2026 8-K ex. 99.1. Details: industries/food_household/VITL/.

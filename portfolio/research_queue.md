@@ -1855,8 +1855,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-152 | ~~GO~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (39x owner earnings, write-downs) | 2026-12-22 |
 | CDS-153 | ~~WEST~~ | beverages | neutral | Duet | done | done 2026-12-22, Too hard (losses, debt) | 2026-12-22 |
 | CDS-154 | ~~DNUT~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (losses, debt) | 2026-12-22 |
-| CDS-155 | VITL | food_household | neutral | Duet | in progress | Loss-making staples pass (coordinator, Dec 22); takes over HCS-64, which skipped it | 2026-12-22 |
-| CDS-156 | OTLY | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
+| CDS-155 | ~~VITL~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $3.59 | 2026-12-22 |
+| CDS-156 | OTLY | food_household | neutral | Duet | in progress | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
 | CDS-157 | BGS | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
 | CDS-158 | USNA | food_household | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
 | CDS-159 | CLW | materials | neutral | Duet | to do | Loss-making staples pass (coordinator, Dec 22) | 2026-12-22 |
