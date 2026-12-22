@@ -1374,7 +1374,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M119 | ~~CRSR~~ | tech_hardware | see industry | Duet | done | Second look 2026-12-22: Watch, buy $2.72 vs $11.58 (~-10%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M120 | ~~CMPR~~ | media_entertainment | see industry | Duet | done | Watch, buy $17.65 (margin-of-safety price; debt makes the 20% formula negative) vs $51.71 (~-1.4%/yr) | 2026-12-22 |
 | M121 | ~~VYX~~ | tech_hardware | see industry | Duet | done | Too hard: changing shape Second look 2026-12-22: operating profit only ~$54M TTM (Q4 2025-Q3 2026: $17M, -$19M, $14M, $42M) on falling revenue ($720M -> $539M a quarter); cash from operations -$132M (2024) and -$210M (2025, incl. $316M of tax on the digital-banking sale); $1.10B debt plus $207M preferred. No reliable owner earnings yet; stays Too hard. | 2026-12-22 |
-| M122 | ~~ICHR~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
+| M122 | ~~ICHR~~ | semiconductors | see industry | Duet | done | Too hard: too expensive to value Second look 2026-12-22: Ichor Holdings: TTM GAAP earnings $0.04 a share vs price $28.86 (P/E ~700); latest quarter a loss (-$1.54). Profits too thin to value. Stays Too hard. | 2026-12-22 |
 | M123 | ~~EVC~~ | media_entertainment | see industry | Duet | done | Too hard: changing shape | 2026-12-22 |
 | M124 | ~~CARS~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.94 vs $16.99 (~4.5%/yr) | 2026-12-22 |
 | M125 | ~~IBEX~~ | it_services | see industry | Duet | done | Watch, buy $25.58 vs $61.78 (~-1.7%/yr) | 2026-12-22 |
