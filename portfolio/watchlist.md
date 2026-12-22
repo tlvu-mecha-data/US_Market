@@ -256,6 +256,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CBRE](../industries/real_estate/CBRE/research.md) | real_estate | neutral | $135.37 | 2026-12-22 | $112.00 | **$59.97** | 125.7% above | 5.2% | — | 19.4% | EV/OE 24.3x | 2026-12-22 |
 |  | [MORN](../industries/financial_data_exchanges/MORN/research.md) | financial_data_exchanges | tailwind | $221.70 | 2026-12-17 | $150.88 | **$98.07** | 126.1% above | 4.6% | 20.8% | — | EV/OE 23.9x | 2026-12-18 |
 |  | [FCFS](../industries/consumer_finance/FCFS/research.md) | consumer_finance | headwind | $178.07 | 2026-12-21 | $176.06 | **$78.72** | 126.2% above | 6.3% | — | 131.2% | EV/OE 19.3x | 2026-12-21 |
+|  | [EMR](../industries/electrical_equipment/EMR/research.md) | electrical_equipment | tailwind | $162.60 | 2026-12-21 | $106.72 | **$71.73** | 126.7% above | 3.0% | — | 13.8% | EV/OE 25.7x | 2026-12-22 |
 |  | [CHDN](../industries/restaurants_leisure/CHDN/research.md) | restaurants_leisure | neutral | $93.29 | 2026-12-21 | $118.18 | **$41.13** | 126.8% above | 9.9% | — | — | EV/OE 14.2x | 2026-12-21 |
 |  | [WCC](../industries/business_services/WCC/research.md) | business_services | neutral | $320.06 | 2026-12-18 | $321.99 | **$140.82** | 127.3% above | 6.7% | 17.3% | 30.2% | EV/OE 18.5x | 2026-12-21 |
 |  | [KBH](../industries/homebuilders/KBH/research.md) | homebuilders | neutral | $37.70 | 2026-12-21 | $59.49 | **$16.56** | 127.6% above | 10.2% | 18.4% | 5.0% | EV/OE 10.8x | 2026-12-21 |

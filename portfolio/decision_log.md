@@ -3559,3 +3559,7 @@ Format:
   new shares (2024) and debt ($3.3B); ~27x owner earnings.
 - Method: EV/owner earnings ~$600M incl. JV income; EV $16.0B = 26.6x; growth 5%, exit 14x, MOS 30%. Webull FY2020-25 + Q3 2026.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — EMR (Emerson Electric) — Watch at $71.73 (Duet)
+- Price $162.60 (Webull close 2026-12-21). FY2026 adjusted EPS $6.59, margin 28.2%, FCF $3.54B; FY2027 guide adjusted EPS ~$7.25, GAAP ~$5.70, FCF $3.8-3.9B (release). 20c borderline (~19c GAAP per share).
+- Owner earnings ~$3.95B unlevered; EV ~$101B = 25.7x; growth 6%/5%, exit 18x, MOS 30%: intrinsic $106.72, buy price $71.73, ~3%/yr. Research: `industries/electrical_equipment/EMR/`.

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EMR"
+name: "Emerson Electric Co."
+industry: "electrical_equipment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # portfolio reshaped by big deals (Climate Tech sold 2023, AspenTech and NI bought); goodwill+intangibles $26.5B of $41.8B assets; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end 30 Sep) and FY2026 balance sheet; Emerson Q4/FY2026 results release (Nov 4, 2026, via Investing News Network); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "FY2026: sales $18.98B (+5%, underlying +4%), GAAP EPS $4.79 (+20%), adjusted EPS $6.59 (+10%), adjusted segment EBITA margin 28.2%, operating cash flow $3.98B, FCF $3.54B, buybacks $1.0B, dividends $1.24B; dividend raised 7% to $0.595/quarter. Q4 underlying orders +14%, FY +9%. FY2027 outlook: underlying sales ~+5%, GAAP EPS ~$5.70, adjusted EPS ~$7.25, FCF $3.8-3.9B, buybacks ~$2.5B, dividends ~$1.3B. AspenTech minority bought out Mar 2025."
+
+market:
+  price: 162.60
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 560
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 4667
+  long_term_debt: 7508
+  lease_liabilities: 0
+  cash: 1806
+  short_term_investments: 0
+  operating_cash_needed: 800
+  minority_interest: 16
+  non_operating_assets: 675   # long-term note receivable (Copeland/Blackstone) [Inference]
+
+# history: Webull, continuing operations; FY2023 excludes the ~$10.9B gain on Climate Technologies (Copeland).
+history:
+  - {year: 2020, revenue: 16785, net_income: 1965, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 12932, net_income: 1392, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 13804, net_income: 1884, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 15165, net_income: 2280, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 17492, net_income: 1624, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 18016, net_income: 2262, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 18982, net_income: 2691, dividends: , buybacks_net: , equity_end: 20740, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3950  # [Inference] unlevered: FY2027 FCF guide $3.8-3.9B less ~$0.2B stock pay counted as cash in FCF, plus
+                                   # ~$0.3B after-tax interest. Adjusted EPS $7.25 x 560M = $4.06B adds back ~$0.7B of deal amortization.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.06                 # [Inference] underlying +5%, orders +9%, buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
