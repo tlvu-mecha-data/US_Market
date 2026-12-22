@@ -588,8 +588,8 @@ below are free for whichever worker runs out first (rule 5).
 | IM-129 | ~~PAC~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $63.68 (price $222.86, ~-2%/yr) | 2026-12-22 |
 | IM-130 | ~~CX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.74 (price $9.06, ~8.9%/yr) | 2026-12-22 |
 | IM-131 | ~~KEP~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (regulation): state-controlled; government sets power prices, so profit follows politics and fuel costs: KRW 24.5T loss in 2022, losses 2019 and 2021-23, KRW 8.5T profit in 2025; no deep dive | 2026-12-22 |
-| IM-132 | AGI | materials | neutral | Duet | to do | Large lane, no write-up yet: Alamos Gold (Canada), $11.5B; from IMS-169 (Webull 2026-12-22) | 2026-12-22 |
-| IM-133 | BEP | utilities | neutral | Duet | to do | Large lane, no write-up yet: Brookfield Renewable Partners, $11.2B; from IMS-170 (Webull 2026-12-22) | 2026-12-22 |
+| IM-132 | ~~AGI~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable cash flow): gold miner, price taker; net income $37M (2022) to $886M (2025, incl. a $227M asset-sale gain) as gold rose; no deep dive | 2026-12-22 |
+| IM-133 | ~~BEP~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard (hard to understand): Brookfield structure (LP units, BEPC shares, many partly owned funds); losses to unitholders every year 2020-25 while paying ~$1.3-2.1/unit; no deep dive | 2026-12-22 |
 | IM-134 | FRO | transportation | neutral | Duet | to do | Large lane, no write-up yet: Frontline (tankers), $11.1B; from IMS-171 (Webull 2026-12-22) | 2026-12-22 |
 | IM-135 | EQX | materials | neutral | Duet | to do | Large lane, no write-up yet: Equinox Gold (Canada), $10.9B; from IMS-172 (Webull 2026-12-22) | 2026-12-22 |
 | IM-136 | SUZ | materials | neutral | Duet | to do | Large lane, no write-up yet: Suzano (Brazil, pulp), $10.3B; from IMS-173 (Webull 2026-12-22) | 2026-12-22 |

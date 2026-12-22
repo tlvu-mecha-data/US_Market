@@ -8350,3 +8350,8 @@ Korea Electric Power (state-controlled ~51% via government and KDB; ADS = 1/2 sh
 - Decision: **Watch**, buy price $2.91 (20%/yr price; intrinsic $12.67, 40% MOS $7.60). Price $4.43 (Dec 21 close), ~13%/yr expected.
 - Why: Chinese power-steering maker; revenue $766M, operating profit $54M (2025); P/E ~3; China, governance and car price-war risk.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — AGI — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Alamos Gold (Canada; mines in Canada and Mexico). Too hard like the other gold miners: price taker; net income $144M (2020), -$67M (2021), $37M (2022), $210M (2023), $284M (2024), $886M (2025, incl. a $227M sale gain) (Webull). Low-cost and well run, with growth from Island Gold, but profit depends on the gold price. Price $27.65 (Dec 21 close), ~$11.5B.
+
+## 2026-12-22 — BEP — Too hard (Duet, large industrials/materials/energy/utilities lane)
+Brookfield Renewable Partners (LP units; BEPC is the corporate twin). Too hard like the other Brookfield entities: layered structure with partners owning most of each asset (minority interests took $749M of 2025 profit), Brookfield fees, net loss to unitholders every year 2020-25 (-$184M to -$71M) while distributions paid ~$1.3-2.1 a unit, funded by asset sales and new capital (Webull). Price $36.29 (Dec 21 close), ~$11.2B (BEP units).
