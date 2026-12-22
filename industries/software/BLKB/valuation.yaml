@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BLKB"
+name: "Blackbaud, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # fundraising, accounting and payments software for nonprofits, schools and foundations; 2020 data
+                           # breach (fines, lawsuits); flat revenue; debt ~$1.0B used for buybacks
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2024 loss from a ~$405M write-down and sale of EVERFI. Other current assets (~$428M) are mostly client donation money held, offset by matching liabilities; not counted as cash. Acquired-intangible amortization ~$30M/yr added back."
+
+market:
+  price: 48.07             # Webull intraday 2026-12-22 (52-week range $25.58-$64.64)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 45.0   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 22.7
+  long_term_debt: 1022.1
+  lease_liabilities: 0
+  cash: 35.7
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 1105.4, net_income: 1.8, dividends: 0, buybacks_net: 18.8, equity_end: 0, d_and_a: 109.5, capex: 64.1, sbc: , interest_expense: 31.1, other_adjustments: 0}
+  - {year: 2024, revenue: 1154.6, net_income: -299.5, dividends: 0, buybacks_net: 418.0, equity_end: 0, d_and_a: 121.7, capex: 67.2, sbc: , interest_expense: 45.3, other_adjustments: 0}
+  - {year: 2025, revenue: 1128.4, net_income: 115.0, dividends: 0, buybacks_net: 217.2, equity_end: 0, d_and_a: 86.2, capex: 62.0, sbc: , interest_expense: 62.9, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 190 # UNLEVERED. Operating profit (after stock pay) TTM $232M (20.6%) + acquired amortization ~$30M = ~$262M
+                                 # x (1 - 24% tax) = ~$199M; capex + capitalized software (~$62M) a little above other depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03               # [Inference] continuing revenue ~flat to +3%; price rises on nonprofit clients
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.95             # buybacks ($217M 2025, $418M 2024)
+  holding_years: 5
+  exit_ev_oe: 12                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

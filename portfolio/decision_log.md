@@ -5261,3 +5261,8 @@ Watch, buy price $118.97 vs $284.15 (Dec 21 close). Owner earnings ~$1.95B unlev
 - Price $36.66 (Webull close 2026-12-19), 4.2% yield. Owner earnings ~$580m before interest, EV/OE ~18.2x. Expected ~5.6%/yr.
 - Cash flow per share +4%/yr; ordinary buildings, steady rent. 20c test not meaningful (REIT).
 - Main risk: warehouse oversupply. Write-up: industries/real_estate/STAG/.
+
+## 2026-12-22 — BLKB (Blackbaud) — Watch, buy price $13.49 (Duet)
+- Price $48.07 (Webull 2026-12-22). Owner earnings ~$190M unlevered [Inference]; EV ~$3.2B = ~17x. Growth 3%/3%, exit 12x, MOS 30%: intrinsic $35, ~3%/yr expected.
+- Main risk: flat revenue with ~$1.0B debt used for buybacks; 2020 breach fallout.
+- Write-up: `industries/software/BLKB/`.
