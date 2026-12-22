@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions = all Class A plus Class B units (206.2M).
+# OE basis: [Inference] TTM to Q3 2026 operating profit 1,005 + depreciation 222 - capex ~250 (2025: 256) = ~977 before interest
+# and tax x (1-0.15) = ~830. Valued on the whole company (Class B units held by the sponsor included in shares).
+ticker: HESM
+name: Hess Midstream LP
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Gathers, processes and ships oil, gas and water in North Dakota's Bakken
+  under fee contracts with minimum volumes, almost all from Hess, now owned by Chevron [Reference]. Debt 3,599 vs cash 1 at Q3 2026;
+  equity near zero after years of debt-funded unit buybacks.
+market:
+  price: 30.10
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 206.2
+balance_sheet:
+  short_term_debt: 519
+  long_term_debt: 3080
+  lease_liabilities: 0
+  cash: 1
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1204, net_income: 618, dividends: 49, buybacks_net: 750, equity_end: 600, d_and_a: 166, capex: 163, sbc: 0}
+- {year: 2022, revenue: 1275, net_income: 621, dividends: 91, buybacks_net: 400, equity_end: 550, d_and_a: 181, capex: 238, sbc: 0}
+- {year: 2023, revenue: 1349, net_income: 608, dividends: 128, buybacks_net: 400, equity_end: 500, d_and_a: 193, capex: 224, sbc: 0}
+- {year: 2024, revenue: 1496, net_income: 659, dividends: 235, buybacks_net: 300, equity_end: 450, d_and_a: 203, capex: 306, sbc: 0}
+- {year: 2025, revenue: 1621, net_income: 685, dividends: 350, buybacks_net: 400, equity_end: 420, d_and_a: 214, capex: 256, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 830
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

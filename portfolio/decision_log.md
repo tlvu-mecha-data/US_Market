@@ -5638,3 +5638,10 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
 Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlevered (2026 non-GAAP EPS $25.40-25.50, GAAP $21.71-21.87); EV ~$33.4B = 28.1x. Growth 7%/6%, exit 18x, MOS 30%. Expected ~1.5%/yr. 20-cent test fails on EPS (~9c), passes on market value.
+## 2026-12-22 — HESM (Hess Midstream) — Watch at $12.47 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $12.47 (20%-a-year price; intrinsic $33.87). Price $30.10 (2026-12-19); ~7.4%/yr expected.
+- Why: Bakken fee-based gathering and processing for Hess/Chevron, ~62% operating margin, ~10% payout; one customer, growth fading
+  as Chevron slows drilling; $3.6B debt, equity near zero after buybacks.
+- Method: EV/owner earnings ~$830M on all 206M shares and units; EV ~$9.8B = ~11.8x; growth 2%, exit 10x, MOS 35%.
+- Review on: Q4 2026 results (Jan 2027).

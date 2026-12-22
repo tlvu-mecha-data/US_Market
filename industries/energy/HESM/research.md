@@ -1,0 +1,51 @@
+# HESM — Hess Midstream LP
+
+| | |
+|---|---|
+| Industry | energy (pipelines and gas processing in the Bakken) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $33.87 |
+| Buy price (USD/share) | **$12.47** (20%-a-year price; intrinsic less 35% is $22.02; close $30.10 on 2026-12-19) |
+| Risk / margin of safety | Medium (one customer, one basin) / 35% |
+| ROE | Not meaningful: equity near zero after ~$2.6B of debt-funded unit buybacks since 2021 |
+| $ earned per $1 retained | Not meaningful (pays out about all it earns); whole-company profit $485M (2020) → ~$690M TTM |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2020-2025, quarters to Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** gathers, processes and ships oil, gas and water for oil wells in North Dakota under fee contracts with
+  minimum volumes, almost all for Hess, which Chevron now owns [Reference].
+- **What is good:** ~62% operating margin, fees not tied to oil prices, minimum-volume protection; pays ~10% a year in
+  distributions [Fact/Reference].
+- **What holds it back:** one customer in one basin; Chevron has slowed Bakken drilling, so volume growth is fading [Reference];
+  debt $3.6B, about 3x operating profit before depreciation [Fact].
+- **Valuation:** owner earnings ~$830M; EV ~$9.8B = ~11.8x. At 2% growth and a 10x exit: intrinsic $33.87, 20%-a-year price
+  **$12.47**; expected return at $30.10 is ~7.4% a year, mostly the cash payout [Inference].
+
+## 1. Numbers (whole company, before the sponsor's share)
+
+| Year | Revenue | Operating profit | Profit after tax | CFO | Capex |
+|---|---|---|---|---|---|
+| 2020 | 1,092 | 577 | 485 | 642 | 301 |
+| 2021 | 1,204 | 727 | 618 | 796 | 163 |
+| 2022 | 1,275 | 791 | 621 | 861 | 238 |
+| 2023 | 1,349 | 817 | 608 | 866 | 224 |
+| 2024 | 1,496 | 919 | 659 | 940 | 306 |
+| 2025 | 1,621 | 1,008 | 685 | 984 | 256 |
+| TTM Q3 2026 | 1,603 | 1,005 | 678 | | |
+
+[Fact: Webull; USD millions.]
+
+## 2. Valuation (detail in `valuation.md`)
+
+EV/owner earnings on all 206M shares and units: OE ~$830M; growth 2%; exit 10x; buy price = lower of intrinsic less 35% and the
+20%-a-year price → **$12.47**.
+
+## 3. Verdict
+
+**Watch.** A good fee business paying ~10% a year, but growth has stalled and it depends on one customer. Review on Q4 2026 results
+(Jan 2027) and Chevron's 2027 Bakken plan.
