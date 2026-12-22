@@ -3163,3 +3163,11 @@ Format:
 - Method: EV/owner earnings ~$950M unlevered (rough, post-deal); EV $18.6B = 19.6x; growth 5%, exit 13x, MOS 40%.
 - Review on: FY2026 10-K (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — MPLX (MPLX LP) — Watch at $27.67 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $27.67 (20%-a-year price; intrinsic $60.17). Price $57.79 (2026-12-19); ~8%/yr expected, mostly the
+  ~8.5% distribution.
+- Why: fee-based midstream controlled by Marathon Petroleum; operating profit up every year 2021-25, ROE ~31%; but debt $26.6B
+  and rising (2025 growth paid with $4.1B new debt), one main customer, K-1 units. Retained test not meaningful (pays out >100%).
+- Method: EV/owner earnings ~$6.1B (no entity tax); EV $84.7B = 13.9x; growth 4%, exit 12x, MOS 30%. Webull FY2020-25 + Q3 2026.
+- Review on: FY2026 results (Feb 2027).

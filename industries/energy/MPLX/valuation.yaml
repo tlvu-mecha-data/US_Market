@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share (unit); units millions diluted.
+# OE basis: [Inference] MLP, no entity income tax (unitholders pay; K-1). 2025 operating profit 5,943 with maintenance capex set
+# equal to depreciation (1,351; company-reported maintenance capex is lower [Reference]), so OE ~ operating profit. 2025 + ~4%
+# growth in 2026 -> normal year 6,100. JV income is inside operating profit (JV stakes not added separately).
+ticker: MPLX
+name: MPLX LP
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per unit x units
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Pipelines, gathering and processing, logistics for its parent
+  Marathon Petroleum (owns ~64% of units [Reference]). Q3 2026 debt 26,608, cash 1,297. 8.5% yield; K-1 tax form.
+market:
+  price: 57.79
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 1019
+balance_sheet:
+  short_term_debt: 2
+  long_term_debt: 26606
+  lease_liabilities: 0
+  cash: 1297
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 224
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 7569, net_income: -842, dividends: 3006, buybacks_net: 33, equity_end: 12930, d_and_a: 1377, capex: 1183, sbc: 0}
+- {year: 2021, revenue: 10027, net_income: 2936, dividends: 3573, buybacks_net: 630, equity_end: 11810, d_and_a: 1287, capex: 529, sbc: 0}
+- {year: 2022, revenue: 11613, net_income: 3815, dividends: 3047, buybacks_net: 491, equity_end: 12310, d_and_a: 1230, capex: 806, sbc: 0}
+- {year: 2023, revenue: 11281, net_income: 3829, dividends: 3296, buybacks_net: 600, equity_end: 12440, d_and_a: 1213, capex: 937, sbc: 0}
+- {year: 2024, revenue: 11933, net_income: 4290, dividends: 3603, buybacks_net: 326, equity_end: 13590, d_and_a: 1283, capex: 1056, sbc: 0}
+- {year: 2025, revenue: 12998, net_income: 4912, dividends: 4024, buybacks_net: 400, equity_end: 14300, d_and_a: 1351, capex: 1808, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 6100
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
