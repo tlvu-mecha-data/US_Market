@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "GTN"
+name: "Gray Media, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # local TV station owner; profits swing with election years; $5.8B of debt plus $0.6B of preferred stock; cord-cutting cuts retransmission fees over time
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull FY2023-FY2025 income and cash flow, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and price (data.sec.gov blocked from Duet)"
+notes: "Second look 2026-12-22 (Duet, mid/small comm lane; was Too hard as too expensive to value). Revenue $3.28B, $3.64B, $3.10B (2023-2025; even years lifted by election ads); TTM ~$3.37B. GAAP operating profit $351M, $860M, $362M; TTM $535M. D&A $237-339M, capex $348M, $143M, $108M. Cash from operations $648M, $751M, $289M after interest of ~$400M a year. Debt $5.76B, preferred stock $600M, cash $154M. Diluted shares ~100M. Dividend $0.32 a year."
+
+market:
+  price: 8.01             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 100.0   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 6364
+  lease_liabilities: 0
+  cash: 154
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 3281, net_income: -128, dividends: 82, buybacks_net: 0, d_and_a: 339, capex: 348, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3644, net_income: 323, dividends: 84, buybacks_net: 0, d_and_a: 269, capex: 143, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 3095, net_income: -137, dividends: 85, buybacks_net: 0, d_and_a: 237, capex: 108, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500  # UNLEVERED, averaged over an election and non-election year. Operating profit + D&A - capex: ~$986M (2024) and ~$491M (2025) pretax, ~$740M average, ~$555M after 25% tax; trimmed to ~$500M for falling fees [Inference]. Preferred stock ($600M) counted as debt
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0               # [Inference]
+  growth_6_10: -0.01
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 8                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: -3.14
