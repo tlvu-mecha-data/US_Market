@@ -8034,3 +8034,6 @@ Watch, buy price $29.55 vs $60.64 (Dec 21 close, per ADR). Through-cycle owner e
 - Plain-English doc: pending (Claude Docs daily limit).
 ## 2026-12-22 — FTS — Watch, buy price $20.65 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $20.65 vs $58.18 (Dec 21 close). P/B-ROE: common BVPS US$30.27, ROE 8.5%, EPS ~US$2.49 (C$3.60), growth 5%/yr, exit 1.7x book, MOS 25% (low risk), discount 9%. Intrinsic $27.53. Expected ~3.2%/yr. Fails 20-cent test (~7c).
+## 2026-12-22 — HTO — Watch $15.92 vs $54.31; ~6.5%/yr mostly dividend; ROE ~6-7%; 20c ~19c (fails narrowly); a third more shares in 2026
+- Biggest risk: low allowed returns and repeated share sales
+- Write-up: see the company folder (Duet mid/small cap lane).

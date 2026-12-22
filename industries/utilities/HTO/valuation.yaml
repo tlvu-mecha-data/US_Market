@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: HTO
+name: H2O America
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Q3 2026 balance sheet, Q3 2026 10-Q (sec.gov stored copy), Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated water utility (formerly SJW Group) in San Jose California,
+  Connecticut, Maine and Texas [Reference]. Sold ~12.1M new shares in 2026 for ~$620M (March offering and forward sales) and
+  completed the Quadvest Texas water purchase [Fact]. Q3 2026 debt 2,090, cash 573, equity 2,201.
+market:
+  price: 54.31
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 48.3
+balance_sheet:
+  short_term_debt: 208
+  long_term_debt: 1881
+  lease_liabilities: 0
+  cash: 573
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 574, net_income: 60, dividends: 41, buybacks_net: 0, equity_end: 1210, d_and_a: 94, capex: 0, sbc: 0}
+- {year: 2022, revenue: 621, net_income: 74, dividends: 44, buybacks_net: 0, equity_end: 1280, d_and_a: 104, capex: 0, sbc: 0}
+- {year: 2023, revenue: 670, net_income: 85, dividends: 48, buybacks_net: 0, equity_end: 1360, d_and_a: 106, capex: 0, sbc: 0}
+- {year: 2024, revenue: 748, net_income: 94, dividends: 53, buybacks_net: 0, equity_end: 1440, d_and_a: 113, capex: 0, sbc: 0}
+- {year: 2025, revenue: 801, net_income: 103, dividends: 59, buybacks_net: 0, equity_end: 1530, d_and_a: 115, capex: 0, sbc: 0}
+financial:
+  bvps: 45.56               # [Fact] equity $2,201m at 30 Sep 2026 / 48.32m shares (Webull)
+  sustainable_roe: 0.07     # [Inference] ROE on start-of-year equity ~5-7% in 2021-25
+  retention: 0.4            # [Fact] dividend $1.76 a year vs normal EPS ~$2.90
+  eps_normalized: 2.75      # [Inference] 2025 EPS $2.92 on 35M shares; more shares now, TTM $2.55
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.2              # [Inference] trades at ~1.2x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated water)
