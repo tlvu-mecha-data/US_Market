@@ -8568,3 +8568,7 @@ Sunoco LP (fuel distribution in the US and, since the Parkland deal, Canada and 
 
 ## 2026-12-22 — QXO — Too hard (Duet, large industrials/materials/energy/utilities lane)
 QXO (Brad Jacobs' roll-up of building products distribution; bought Beacon Roofing in 2025 and more in 2026). Too hard: no record of earning money as it is now built: quarterly revenue $2.7B (Q3 2025) to $4.9B (Q3 2026) from deals, net loss to common every quarter (-$170M, -$121M, -$258M, -$109M, -$189M), goodwill and intangibles $25.3B, debt $9.2B and $4.0B preferred (Sep 2026, Webull). The case depends on deals not yet made. Jacobs has a strong record (United Rentals, XPO), but that is a bet on a person, not on earnings we can estimate. Price $10.86 (Dec 21 close), ~$10.8B.
+## 2026-12-22 — EBF (Ennis) — Watch, buy price $10.79 (Duet)
+- Price $18.76 (Webull 2026-12-22). Owner earnings ~$39M; EV ~$0.44B (~11x). Expected ~4%/yr.
+- Main risk: steady decline in demand for printed business forms.
+- Write-up: industries/media_entertainment/EBF/.

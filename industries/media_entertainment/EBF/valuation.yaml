@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "EBF"
+name: "Ennis, Inc."
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # printer of business forms, labels, envelopes, checks and tags sold through distributors;
+                           # slowly shrinking market; buys small printers
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (Feb years), quarters to Aug 2026 and Aug 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B; filed under media by the repo's industry map). Revenue $432M (FY2023) -> $392M (FY2026), ~$398M TTM. Operating profit $66M, $56M, $52M, $53M (~13%); TTM ~$50M. No debt; cash $54M. Dividend $1.00 a year (~5.3%); special dividends in past years [Reference]."
+
+market:
+  price: 18.76             # Webull 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 25.3
+
+balance_sheet:
+  period: "Q2 FY2027 (31 Aug 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 54.0
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 431.8, net_income: 47.3, dividends: 26.0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 420.1, net_income: 42.6, dividends: 26.0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 394.6, net_income: 40.2, dividends: 26.2, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 392.4, net_income: 42.6, dividends: 25.7, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 39  # UNLEVERED. Operating profit ~$53M (FY2025-FY2026 average, TTM ~$50M) × (1 − 27% tax)
+                                 # ≈ $39M; depreciation roughly equals upkeep spending [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: -0.01              # [Inference] paper forms shrinking, offset by small acquisitions
+  growth_6_10: -0.01
+  terminal_growth: -0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
