@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Aug 2026 operating profit 287 (16.5% of 1,746 sales) x (1-0.25) = ~215 + deal amortisation ~30 (est.)
+# - stock pay ~12 (est.) = ~233. Capex (~81) below D&A (~90).
+ticker: AZZ
+name: AZZ Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2022-2026 (February years), quarters to Aug 2026, Aug 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Hot-dip galvanizing of steel (Metal Coatings) and coil painting of steel and
+  aluminum (Precoat Metals, bought 2022 for ~1.3B with debt) [Reference]. FY2026 net income includes a ~154 gain from selling its stake
+  in the AVAIL electrical JV; proceeds paid debt down from ~0.9B to 514.
+market:
+  price: 126.71
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 30.12
+balance_sheet:
+  short_term_debt: 4
+  long_term_debt: 510
+  lease_liabilities: 0
+  cash: 2
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: 1324, net_income: 58, dividends: 23, buybacks_net: -2, equity_end: 1000, d_and_a: 75, capex: 57, sbc: 0}
+- {year: 2024, revenue: 1538, net_income: 87, dividends: 31, buybacks_net: -2, equity_end: 1050, d_and_a: 79, capex: 95, sbc: 0}
+- {year: 2025, revenue: 1578, net_income: 52, dividends: 23, buybacks_net: -3, equity_end: 1080, d_and_a: 82, capex: 116, sbc: 0}
+- {year: 2026, revenue: 1650, net_income: 317, dividends: 23, buybacks_net: 16, equity_end: 1320, d_and_a: 90, capex: 81, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 233
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

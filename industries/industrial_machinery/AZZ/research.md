@@ -1,0 +1,51 @@
+# AZZ — AZZ Inc.
+
+| | |
+|---|---|
+| Industry | industrial_machinery (steel galvanizing and coil coating) |
+| Exchange | NYSE [Reference] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $118.47 |
+| Buy price (USD/share) | **$69.77** (20%-a-year price; intrinsic less 30% is $82.93; close $126.71 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity | ~13% on TTM profit before the JV sale gain (~$167M on ~$1.3B); lower in FY2023-2025 with heavy interest; equity years approximate |
+| $ earned per $1 retained | Not meaningful: the 2022 Precoat purchase and the FY2026 sale of the AVAIL stake reshaped the company. Per-share profit before one-offs rose from ~$2.74 (FY2023) to ~$5.55 TTM as debt was repaid |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2022-2026 (years end February), quarters to Aug 2026 and Aug 2026 balance sheet [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** coats steel against rust by hot-dip galvanizing for construction, utilities and transport (Metal
+  Coatings), and paints steel and aluminum coils for building panels and appliances (Precoat Metals) [Reference].
+- **What is good:** operating margin ~16-17% and rising; sales up each year; debt cut from ~$0.9B to $514M using the AVAIL sale
+  money; interest cost now small (Q2 FY2027 ~$4M) [Fact].
+- **What holds it back:** tied to construction and steel volumes; zinc and paint costs swing; FY2023-2025 profit was weighed down by
+  the debt-funded Precoat purchase [Fact/Inference].
+- **Valuation:** owner earnings ~$233M; EV ~$4.3B = ~18.6x. At 6% growth and a 15x exit: intrinsic $118.47, 20%-a-year price
+  **$69.77**; expected return at $126.71 is ~7% a year [Inference].
+
+## 1. Numbers
+
+| Fiscal year | Sales $M | Op. profit $M | Net income to shares $M | Diluted EPS | Cash from ops $M | Capex $M |
+|---|---|---|---|---|---|---|
+| 2022 | 526 | 79 | 84 | 3.35 | 86 | 24 |
+| 2023 | 1,324 | 174 | -61 | -2.47 | 70 | 57 |
+| 2024 | 1,538 | 222 | 87 | 3.46 | 244 | 95 |
+| 2025 | 1,578 | 236 | 52 | 1.79 | 250 | 116 |
+| 2026 | 1,650 | 265 | 317 | 10.50 | 525 | 81 |
+| TTM Aug 2026 | 1,746 | 287 | 167 | 5.55 | n/a | n/a |
+
+[Fact] Webull. FY2023 includes a ~$119M loss from businesses sold; FY2025 includes a ~$76M charge on preferred shares; FY2026
+includes a ~$154M gain from selling the AVAIL stake [Fact/Inference].
+
+## 2. Valuation
+
+See valuation.md. OE = TTM operating profit 287 x (1 - 25% tax) + deal amortisation ~30 (est.) - stock pay ~12 (est.) = ~$233M
+[Inference]. The stock is ~22% below its $161.63 52-week high [Fact].
+
+## 3. Verdict
+
+**Watch.** Now a simpler, less indebted coatings business with good margins. At ~18.6x owner earnings it is fairly priced, not
+cheap. Buy price $69.77.

@@ -6995,3 +6995,6 @@ Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: Asian growth insurer, ~10% a year; 1.5x book.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — AZZ — Watch $69.77 vs $126.71; ~18.6x owner earnings; ~7%/yr; 20c not meaningful (deal and JV sale)
+- Biggest risk: construction and steel cycle; zinc costs
+- Write-up: see the company folder (Duet mid/small cap lane).
