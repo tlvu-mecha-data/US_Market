@@ -3114,3 +3114,8 @@ Format:
 - Why: audit committee found improper revenue adjustments 2023-2024 and material weaknesses; FY2025 10-K filed late (May 2026);
   ROE ~6%, profit lower than 2020 despite $1.8B retained; 2026 adjusted EPS guided down to $10-11.
 - Review on: two clean audited years (FY2026 and FY2027 10-Ks).
+
+## 2026-12-22 — SOFI (SoFi Technologies) — Too hard (Duet)
+- Price $13.06 (Webull close 2026-12-19), TTM EPS $0.54 (P/E 24), book $8.71/share (P/B 1.5x).
+- Profitable only 2024-25 (ROE 6-8%), operating cash flow negative every year, steady share issuance. Paper buy price $4.48 (~9%/yr at today's price).
+- Main risk: unsecured personal loans not yet tested by a recession. Write-up: industries/consumer_finance/SOFI/.

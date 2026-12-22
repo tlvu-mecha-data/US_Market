@@ -1,0 +1,66 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SOFI
+name: SoFi Technologies, Inc.
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: Only two profitable years (2024-25, ROE 6-8%), 2024 profit lifted by a one-time tax benefit, operating cash flow negative every year, shares keep rising. Can't predict 5-10 year earnings
+  yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $0.54 (P/E 24), book $8.71/share, P/B 1.5x. Losses 2020-23; ROE on start-of-year book 7.3% 2024, 6.5% 2025. No dividend; growth funded by new shares.
+market:
+  price: 13.06
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 1290
+history:
+- year: 2020
+  revenue: null
+  net_income: -0.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.84
+- year: 2021
+  revenue: null
+  net_income: -1.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.67
+- year: 2022
+  revenue: null
+  net_income: -0.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.92
+- year: 2023
+  revenue: null
+  net_income: -0.36
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.69
+- year: 2024
+  revenue: null
+  net_income: 0.44
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.96
+- year: 2025
+  revenue: null
+  net_income: 0.39
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.26
+financial:
+  bvps: 8.71
+  sustainable_roe: 0.09
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

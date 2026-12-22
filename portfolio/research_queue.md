@@ -862,8 +862,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |
-| FM-04 | SOFI | consumer_finance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): SoFi, online bank/lender, 16.9B | 2026-12-22 |
-| FM-05 | RGA | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Reinsurance Group of America, life reinsurer, 16.0B | 2026-12-22 |
+| FM-04 | ~~SOFI~~ | consumer_finance | neutral | Duet | done | Done 2026-12-22: Too hard (only 2 profitable years, ROE 6-8%); paper buy $4.48 vs $13.06 | 2026-12-22 |
+| FM-05 | RGA | insurance | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Reinsurance Group of America, life reinsurer, 16.0B | 2026-12-22 |
 | FM-06 | JLL | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Jones Lang LaSalle, real estate services, 15.9B | 2026-12-22 |
 | FM-07 | LAMR | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Lamar Advertising, billboard REIT, 15.4B | 2026-12-22 |
 | FM-08 | OHI | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Omega Healthcare, nursing home REIT, 14.6B | 2026-12-22 |
