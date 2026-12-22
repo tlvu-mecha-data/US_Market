@@ -7258,3 +7258,7 @@ Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered ow
 - Why: fast-growing, high-ROE paint protection film business with little debt; retained earnings test ~17.5c (just under 20c) as margins slipped; 2026 plant spending.
 - Main risk: car sales, supplier dependence, cheaper rival films.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+
+## 2026-12-22 — NCNO — Too hard (Duet)
+- Price $17.72 (Webull 2026-12-22). GAAP operating margin ~9% TTM; ~40x owner earnings.
+- Revisit: Two years of GAAP operating margin above ~15%.
