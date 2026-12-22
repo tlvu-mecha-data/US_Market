@@ -1406,6 +1406,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VFC](../industries/apparel_luxury/VFC/research.md) | apparel_luxury | neutral | $17.60 | 2026-12-21 | $12.06 | **$4.00** | 340.5% above | 1.8% | — | — | EV/OE 17.4x | 2026-12-22 |
 |  | [CCEP](../industries/beverages/CCEP/research.md) | beverages | neutral | $113.86 | 2026-12-21 | $63.60 | **$25.84** | 340.6% above | -3.1% | — | 33.4% | EV/OE 25.5x | 2026-12-22 |
 |  | [FIX](../industries/building_construction/FIX/research.md) | building_construction | tailwind | $1,209.93 | 2026-12-17 | $417.53 | **$273.80** | 341.9% above | -15.8% | 36.9% | 79.8% | EV/OE 58.4x | 2026-12-18 |
+|  | [MCS](../industries/media_entertainment/MCS/research.md) | media_entertainment | neutral | $25.04 | 2026-12-22 | $16.62 | **$5.66** | 342.3% above | -6.4% | — | — | EV/OE 20.2x | 2026-12-22 |
 |  | [WK](../industries/software/WK/research.md) | software | neutral | $62.17 | 2026-12-22 | $23.27 | **$13.96** | 345.4% above | -10.9% | — | — | EV/OE 76.1x | 2026-12-22 |
 |  | [TMDX](../industries/medical_devices/TMDX/research.md) | medical_devices | tailwind | $95.54 | 2026-12-21 | $37.71 | **$21.43** | 345.8% above | -5.7% | — | — | EV/OE 54.0x | 2026-12-22 |
 |  | [PENG](../industries/semiconductors/PENG/research.md) | semiconductors | tailwind | $38.95 | 2026-12-22 | $25.74 | **$8.71** | 347.3% above | -4.1% | — | — | EV/OE 22.2x | 2026-12-22 |
