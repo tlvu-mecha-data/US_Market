@@ -5578,3 +5578,8 @@ Watch, buy price $121.60 vs $197.36 (Dec 21 close). Owner earnings ~$1.47B unlev
 - Price $12.10 (Webull close 2026-12-19), TTM EPS $1.27 (9.6x), book $14.34/share (0.84x). Expected ~10.4%/yr.
 - ROE ~8% (below our 12% bar); 20c test fails (~3c). High risk, 35% margin.
 - Main risk: New York/New Jersey commercial real estate (rent-regulated apartments, offices). Write-up: industries/banks/VLY/.
+
+## 2026-12-22 — CLS (Celestica) — Watch, buy price $99.70 (Duet)
+- Price $224.70 (Webull 2026-12-22). Mid-cycle owner earnings ~$900M; EV ~$24.4B (~27x); net cash. Expected ~-2%/yr.
+- AI switch/server boom tripled revenue since 2022. Main risk: cloud customers cutting orders. High risk, 40% MOS.
+- Write-up: industries/tech_hardware/CLS/.

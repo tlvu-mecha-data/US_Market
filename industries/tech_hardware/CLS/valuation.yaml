@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CLS"
+name: "Celestica Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # builds network switches and AI servers for a handful of cloud giants; revenue tripled since 2022 on
+                           # the AI build-out; contract manufacturing margins are thin and customers can switch suppliers
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Canadian company, reports in USD. TTM revenue ~$18.2B vs $7.25B in 2022; operating margin ~8% TTM vs 3.6% in 2022. Owner earnings set at a mid-cycle level below TTM because AI-server spending is at a peak; capex is running above depreciation to add capacity (treated as growth). Same method as JBL (high risk)."
+
+market:
+  price: 224.70            # Webull intraday 2026-12-22 (down 7.7% on the day; 52-week range $169.54-$474.03)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 121.8  # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 27.3
+  long_term_debt: 714.2
+  lease_liabilities: 77.3
+  cash: 3961.3
+  short_term_investments: 0
+  operating_cash_needed: 900     # ~5% of revenue; inventory $4.5B is largely funded by $5.0B of payables
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 5634.7, net_income: 103.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 7250.0, net_income: 145.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 7961.0, net_income: 244.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 9646.0, net_income: 428.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 12390.9, net_income: 832.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 900 # UNLEVERED. Mid-cycle operating profit ~$1.1B (between 2025's $1.04B and TTM $1.5B; ~6.5% on
+                                 # ~$17B revenue) x (1 - 16% tax) = ~$925M, rounded down for capex above depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.16
+  growth_1_5: 0.10               # [Inference] AI data-centre demand still rising but lumpy; revenue +47% y/y in Q3 2026
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # buybacks; much cash goes to working capital and new capacity
+  holding_years: 5
+  exit_ev_oe: 14                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
