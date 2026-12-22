@@ -389,7 +389,7 @@ below are free for whichever worker runs out first (rule 5).
 | 90-50 | ~~SJM~~ | food_household | headwind | Duet | done | Done 2026-12-22: Watch, buy $29.39 vs $124.48, ~2%/yr; intrinsic ~$90; Hostess write-downs, $6.7B debt | 2026-12-22 |
 | 90-51 | ~~TAP~~ | beverages | neutral | Duet | done | Done 2026-12-22: Too hard (shrinking volumes with debt); ref intrinsic ~$21 vs $36.48 | 2026-12-22 |
 | 90-52 | ~~HRL~~ | food_household | headwind | Duet | done | Done 2026-12-22: Watch, buy $7.40 vs $18.41, ~4.5%/yr; intrinsic ~$15; fails 20c; volumes falling | 2026-12-22 |
-| 90-53 | LW | food_household | headwind | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
+| 90-53 | LW | food_household | headwind | Duet | in progress | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-54 | MRNA | pharma_biotech | neutral | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-55 | VTRS | pharma_biotech | neutral | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
 | 90-56 | CRL | life_science_tools | neutral | Duet | open | Duet S&P 500 lane (health care and staples): S&P 500 company with no deep dive yet; biggest first. Mid and small caps belong to the second Duet lane | 2026-12-22 |
