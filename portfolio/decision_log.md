@@ -7736,3 +7736,6 @@ Watch, buy price $0.98 vs $67.44 (Dec 21 close). Unlevered owner earnings ~US$5.
 - Why: discount apparel turnaround; nine quarters of comparable-sales growth but TTM operating profit only ~$6M; no debt, $50M cash; price assumes margins recover.
 - Plain-English doc: pending (Claude Docs daily limit).
 Watch, buy price $7.92 vs $16.41 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~US$18.5B (~$70 Brent). EV US$166B incl. FPSO leases, 9.0x. Exit 8x, MOS 40%, discount 12% (state control). Intrinsic $17.69. Expected ~9.1%/yr. Q3 2026 net income ex one-offs US$9.3B; record 3.51M boe/d.
+## 2026-12-22 — TRN — Watch $12.75 vs $27.40; 1.9x book at ~12% ROE incl. sale gains; ~1%/yr
+- Biggest risk: $5.3B debt; profit depends on railcar sale gains; builder cycle
+- Write-up: see the company folder (Duet mid/small cap lane).

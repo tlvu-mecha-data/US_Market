@@ -917,8 +917,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-137 | ~~CQP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.77 (price $61.13, ~4.6%/yr) | 2026-12-22 |
 | IMS-138 | ~~CRK~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas producer like AR/CNX/RRC, loss in 2024; no deep dive | 2026-12-22 |
 | IMS-139 | ~~ACLS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $59.33 (price $105.15, ~5%/yr) | 2026-12-22 |
-| IMS-140 | TRN | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: TRINITY INDUSTRIES INC, public float $2.2B | 2026-12-22 |
-| IMS-141 | EFOR | business_services | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Everforth Inc, public float $2.1B | 2026-12-22 |
+| IMS-140 | ~~TRN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $12.75 (price $27.40, ~1%/yr) | 2026-12-22 |
+| IMS-141 | EFOR | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Everforth Inc, public float $2.1B | 2026-12-22 |
 | IMS-142 | TDW | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: TIDEWATER INC, public float $2.1B | 2026-12-22 |
 | IMS-143 | EPAC | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ENERPAC TOOL GROUP CORP, public float $2.1B | 2026-12-22 |
 | IMS-144 | SLVM | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Sylvamo Corp, public float $2.0B | 2026-12-22 |

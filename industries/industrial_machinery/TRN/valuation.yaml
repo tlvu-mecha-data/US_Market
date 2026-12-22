@@ -1,0 +1,46 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage, as for lessor GATX). USD.
+ticker: TRN
+name: Trinity Industries, Inc.
+industry: industrial_machinery
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Leases and builds railcars (tank cars, hoppers, boxcars) in North America;
+  much of profit comes from selling leased railcars out of its fleet (gains ~58-289 a year in 2022-2025) [Fact/Inference]. Debt 5,325
+  vs equity 1,131 at Q3 2026; 78.9M shares. Treated like a lessor (P/B-ROE).
+market:
+  price: 27.40
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 82.9
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 5325
+  lease_liabilities: 0
+  cash: 158
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 3
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 1977, net_income: 86, dividends: 77, buybacks_net: 0, equity_end: 1200, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2023, revenue: 2983, net_income: 119, dividends: 87, buybacks_net: 0, equity_end: 1200, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2024, revenue: 3079, net_income: 153, dividends: 94, buybacks_net: 0, equity_end: 1100, d_and_a: 0, capex: 0, sbc: 0}
+- {year: 2025, revenue: 2157, net_income: 260, dividends: 99, buybacks_net: 0, equity_end: 1120, d_and_a: 0, capex: 0, sbc: 0}
+financial:
+  bvps: 14.30               # [Fact] equity $1,128m at 30 Sep 2026 / 78.9m shares (Webull)
+  sustainable_roe: 0.12     # [Inference] continuing EPS $1.43-3.14 (2023-25) incl. railcar sale gains; ~$0.4-1.3 without them
+  retention: 0.35           # [Fact] dividend $1.20 a year vs normal EPS ~$1.80
+  eps_normalized: 1.80      # [Inference] middle of continuing EPS with a share of sale gains
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.3              # [Inference] ~11x year-5 EPS; trades at ~1.9x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.35    # high risk (leverage ~4.7x equity, gains-dependent)
