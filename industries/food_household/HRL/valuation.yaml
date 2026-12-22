@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HRL"
+name: "Hormel Foods"
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # profit down ~25% from 2022; volumes -4%; low-margin meat processing; modest debt; Hormel Foundation controls ~47%; MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (Oct years), indicators and FY2026 year-end balance sheet; Hormel Q4 FY2026 8-K exhibit (3 Dec 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). Brands: SPAM, Hormel, Jennie-O, Planters (bought 2021 for $3.35B), Skippy, Applegate, Columbus; foodservice ~1/3 of sales. FY2026: net sales $12.1B (organic +0.4%, volume -4.0%); adjusted operating income ~$1.06B (+4%); adjusted EPS $1.44; GAAP EPS $0.92; operating cash flow $1.1B; write-downs $118.5M [Reference]. Sold Justin's, Brazil and whole-bird turkey. Bought Brakebush Brothers (chicken) in Q1 FY2027 with ~$700M term loan plus cash [Reference]; deal size not given, assumed ~$1.0B [Inference]. FY2027 guide: net sales $13.0-13.3B, organic 0-3%, adjusted EPS $1.32-1.42, capex $330-350M, interest $115-120M [Reference]. Dividend $1.18 (61st yearly raise). Debt $2.86B (+$0.7B), cash $1.0B before deal."
+
+market:
+  price: 18.41
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 551
+
+balance_sheet:
+  period: "FY2026 year end (25 Oct 2026), adjusted for Brakebush deal"
+  short_term_debt: 506
+  long_term_debt: 3050          # $2,350M + ~$700M Brakebush term loan
+  lease_liabilities: 150        # [Inference]
+  cash: 735                     # $1,035M less ~$300M cash used for Brakebush [Inference]
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 16
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2019, revenue: 9497, net_income: 979, dividends: 437, buybacks_net: 114, equity_end: 6038, d_and_a: 165, capex: 294, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 9608, net_income: 908, dividends: 487, buybacks_net: -69, equity_end: 6497, d_and_a: 206, capex: 368, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 11386, net_income: 909, dividends: 523, buybacks_net: -26, equity_end: 7034, d_and_a: 228, capex: 232, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 12459, net_income: 1000, dividends: 558, buybacks_net: -80, equity_end: 7571, d_and_a: 263, capex: 279, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 12110, net_income: 794, dividends: 593, buybacks_net: 0, equity_end: 7769, d_and_a: 253, capex: 270, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 11921, net_income: 805, dividends: 615, buybacks_net: -41, equity_end: 7999, d_and_a: 258, capex: 256, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 12106, net_income: 478, dividends: 633, buybacks_net: -22, equity_end: 7898, d_and_a: 264, capex: 311, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 12063, net_income: 506, dividends: 642, buybacks_net: 2, equity_end: 7887, d_and_a: 270, capex: 307, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 825    # UNLEVERED [Inference]. FY2027 adjusted EPS ~$1.37 x 551m = ~$755M (includes Brakebush and the MegaMex joint venture);
+                                    # plus after-tax interest ~$90M (debt in EV); less ~$20M of charges that recur; capex slightly above D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                  # [Inference] margin rebuild plus Brakebush, volumes soft
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85                # dividend ~85% of adjusted profit
+  holding_years: 5
+  exit_ev_oe: 13                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

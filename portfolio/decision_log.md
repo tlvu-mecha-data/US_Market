@@ -6404,3 +6404,10 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
   years, ~1.5x book.
 - Method: P/B-ROE (type financial): ROE 7.7%, combined EPS ~$3.85 (estimate), growth 5%/4%, exit 1.25x book, MOS 25%.
 - Review on: Q4 2026 results (Feb 2027), first combined report.
+
+## 2026-12-22 — HRL (Hormel Foods) — Watch at $7.40 (Duet)
+- Decision: Watch. Buy price $7.40 vs $18.41 (Dec 21 close); ~4.5% a year at today's price; intrinsic ~$15.
+- Why: low debt and 61 years of dividend raises, but adjusted EPS $1.82 (FY2022) -> $1.44 (FY2026), volume -4%, fails 20c test (-33c).
+- Method: unlevered owner earnings ~$825M, EV/OE 16x, growth 3%, exit 13x, MOS 30%.
+- Review on: Q1 FY2027 results (Feb 2027).
+- Plain-English doc: TODO (Doc limit).
