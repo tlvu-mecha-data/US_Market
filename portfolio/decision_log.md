@@ -8278,3 +8278,6 @@ Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemal
 - Decision: **Too hard** (management integrity). Price $22.24 (Dec 21 close).
 - Why: NY Attorney General indicted the CEO and other executives (Sep 2025) over an alleged sales-tax fraud and bribery scheme; write-downs every year; debt $233M.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — ENIC — Watch $2.39 vs $4.23 (ADS); ~7%/yr with a ~4.7% dividend; ROE ~9%; profit swings with rainfall
+- Biggest risk: dry years and Chilean power rules
+- Write-up: see the company folder (Duet mid/small cap lane, foreign list).

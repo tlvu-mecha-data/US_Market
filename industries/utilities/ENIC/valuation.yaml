@@ -1,0 +1,45 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a utility). USD per ADS (1 ADS = 50 shares).
+ticker: ENIC
+name: Enel Chile S.A.
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2022-2025 (USD), Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Chile's largest power generator (hydro, wind, solar, gas)
+  plus Santiago electricity distribution; controlled by Italy's Enel (~65%) [Reference]. Profit swings with rainfall and gas costs,
+  net income $1,224M (2022, with sale gains), $619M, $154M, $538M (2025) [Fact]. Q3 2026 debt 2,886, equity 5,372.
+market:
+  price: 4.23
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 1383.3
+balance_sheet:
+  short_term_debt: 603
+  long_term_debt: 2283
+  lease_liabilities: 0
+  cash: 372
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 383
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: 4284, net_income: 619, dividends: 367, buybacks_net: 0, equity_end: 5300, d_and_a: 248, capex: 0, sbc: 0}
+- {year: 2024, revenue: 4225, net_income: 154, dividends: 319, buybacks_net: 0, equity_end: 5100, d_and_a: 313, capex: 0, sbc: 0}
+- {year: 2025, revenue: 4663, net_income: 538, dividends: 326, buybacks_net: 0, equity_end: 5300, d_and_a: 387, capex: 0, sbc: 0}
+financial:
+  bvps: 3.88                # [Fact] equity $5,372m at 30 Sep 2026 / 1,383m ADS equivalents (Webull)
+  sustainable_roe: 0.09     # [Inference] 2023-25 average net income ~$437m on ~$5.2B equity = ~8.4%; 2025 ~10%
+  retention: 0.4            # [Inference] dividend ~$0.20-0.24 per ADS vs normal EPS ~$0.35
+  eps_normalized: 0.35      # [Inference] ~$480m / 1,383m ADS
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.0              # [Inference] trades at ~1.07x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.3     # medium risk (rainfall, Chile politics)
