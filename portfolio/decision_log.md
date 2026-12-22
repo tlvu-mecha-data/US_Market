@@ -10788,3 +10788,7 @@ DoorDash agreed in Oct 2026 to buy Instacart for ~$65 a share (at least 75% cash
 IMAX Corporation. Owner earnings ~$85M (normal-year operating profit before one-offs ~$115M x 0.75, less IMAX China outside owners; stock pay inside). Intrinsic $17.20, 20% price $9.98, price $49.30 (~37x). ROE 6.1%. High risk: film slate, China. Source: Webull. Details: industries/media_entertainment/IMAX/.
 ## 2026-12-22 — DOCS (Doximity) — Watch at $13.66 (Duet lane)
 - Price $30.24; ~36x owner earnings ~$140m; no debt; margins falling from FY2025 peak. ~-2%/yr.
+## 2026-12-22 — SMTC (Semtech) — Watch, buy price $41.07 (Duet)
+- Price $117.24 (Webull 2026-12-22). Data-centre optical chips at ~48x owner earnings. Expected ~-2%/yr.
+- Main risk: AI networking orders slowing, or another costly acquisition.
+- Write-up: industries/semiconductors/SMTC/.
