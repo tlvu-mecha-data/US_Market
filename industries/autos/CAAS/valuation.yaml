@@ -11,7 +11,7 @@ risk: high                 # China operations, family control, thin margins as a
 tailwind: neutral
 updated: "2026-12-22"
 source: "Webull annual statements 2020-2025, quarters 2025, balance sheet 31 Dec 2025, price. 20-F 2025 cover and H1 2026 6-K checked 2026-12-22 (Webull has no 2026 quarters)"
-notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Makes power-steering systems for Chinese carmakers (and some exports) through joint ventures in Hubei and elsewhere; US-incorporated, Nasdaq-listed, run from China [Reference]. Revenue $418M (2020) to $766M (2025); operating profit $54M (2025) [Fact, Webull]. Cash and short-term investments $178M vs bank notes $209M; minority partners own ~$49M of equity [Fact, Webull]. Paid a one-off ~$22M dividend in 2024 [Fact, Webull]. Long-term investments $92M (affiliates), half counted as non-operating [Inference]."
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). China-based, controlled by founder Hanlin Chen's family [Reference; TODO: need 20-F ownership table], small float: Webull shows ~10.6M of 30.2M shares freely traded [Fact, Webull]. Makes power-steering systems for Chinese carmakers (and some exports) through joint ventures in Hubei and elsewhere; US-incorporated, Nasdaq-listed, run from China [Reference]. Revenue $418M (2020) to $766M (2025); operating profit $54M (2025) [Fact, Webull]. Cash and short-term investments $178M vs bank notes $209M; minority partners own ~$49M of equity [Fact, Webull]. Paid a one-off ~$22M dividend in 2024 [Fact, Webull]. Long-term investments $92M (affiliates), half counted as non-operating [Inference]."
 
 market:
   price: 4.43              # Webull close 2026-12-21 (pre_close)
@@ -39,7 +39,7 @@ history:
   - {year: 2025, revenue: 765.7, net_income: 42.8, dividends: 2.2, buybacks_net: 0, equity_end: 401.3, d_and_a: 14.3, capex: 40.3, sbc: , interest_expense: 1.7, other_adjustments: -3.6}
 
 assumptions:
-  normalized_owner_earnings: 40    # UNLEVERED, incl. minority share [Inference]. Operating profit ~$60M (2025 $53.6M; H1 2026 $43.3M, double H1 2025; was ~$50M and OE 32 before the 2026-12-22 filing check) x 0.82 after tax
+  normalized_owner_earnings: 22    # UNLEVERED, incl. minority share [Inference]. Normal operating profit ~$34M = average of 2021-25 ($5.6M, $5.6M, $39.3M,    # $40.3M, $53.6M) and H1 2026 ($43.3M) over 5.5 years (set 2026-12-22 on the coordinator check; was ~$50M, OE 32) x 0.82 after tax
                                    # = ~$41M; less upkeep capex above D&A (~$20M vs ~$15M) and some cash tied up in receivables.
   normalize_years: 1
   maintenance_capex_factor: 1.0

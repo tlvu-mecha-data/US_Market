@@ -10698,3 +10698,5 @@ H1 2026 6-K: operating income $43.3M, double H1 2025; normal operating profit ra
 
 ## 2026-12-22 — XZO — annual-report check (Duet)
 - Checked against the FY2025 annual results (Feb 25, 2026; same figures as the 10-K): revenue $217.0M, operating profit $106.0M after only $2.6M stock pay, net income $82.7M, operating cash flow $100.3M; cash $305.4M at year end ($350M of cash and investments at Q3 2026, as modelled), no debt; diluted shares 80.2M for FY2025 vs 89.5M used, which is the more careful count. Almost all revenue still comes from HCI Group, its former parent. Buy price $10.84 held.
+## 2026-12-22 — CAAS — filing check, buy price $2.91 -> $1.22 (Duet)
+H1 2026 6-K: operating income $43.3M, double H1 2025. Normal operating profit set at the 5.5-year average (2021-25 plus H1 2026) of ~$34M, not raised on one half-year; owner earnings $32M -> $22M. ~4%/yr at $4.28. China-based, family-controlled, ~10.6M of 30.2M shares float. Now a 20-F filer (no 2026 quarters in Webull).
