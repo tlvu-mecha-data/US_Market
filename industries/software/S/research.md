@@ -16,7 +16,7 @@ SentinelOne sells AI-driven endpoint and cloud security (Singularity platform), 
 Source: Webull (SEC data site blocked). Stock pay not split out (TODO).
 
 ## 3. Retained earnings test
-- Not meaningful: losses. Tool result: ?.
+- Not meaningful: losses. Tool result: n/a.
 
 ## 4. Balance sheet
 - [Fact] Oct 2026: cash and investments $1.95B, debt $1.41B (Webull).

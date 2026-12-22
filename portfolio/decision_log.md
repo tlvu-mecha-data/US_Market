@@ -7539,3 +7539,7 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — SAIL — Too hard (ref buy $8.99)
 - Biggest risk: losses, dilution
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — S — Too hard (ref buy $11.14)
+- Biggest risk: losses, dilution
+- Write-up: see the company folder (Duet tech lane).
