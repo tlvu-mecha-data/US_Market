@@ -4532,3 +4532,6 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
 ## 2026-12-22 — TYL — Watch, buy price $168.23
 - Biggest risk: Price; government budgets
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — NVST (Envista) — Watch, buy price $12.26 (Duet)
+- Price $23.43 (close 2026-12-21). Unlevered owner earnings ~$300m [Inference], EV/OE ~13.7x. Intrinsic ~$24.29. Expected ~6%/yr.
+- Fails 20-cent test. Main risk: flat dental demand and a record of deals written down.

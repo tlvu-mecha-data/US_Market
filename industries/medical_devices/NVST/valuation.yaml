@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NVST"
+name: "Envista Holdings Corporation"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # dental products spun out of Danaher (Nobel Biocare implants, Ormco braces and Spark aligners,
+                           # DEXIS imaging) [Reference]; $1.5B of write-downs in 2023-2024; dentists' spending is cyclical
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Q3 2026 operating income includes a ~$428m one-off gain (likely a business sale, TODO confirm). Write-downs ~$293m (2023) and ~$1,194m (2024). Owner earnings strip one-offs and add back deal amortization (~$60m [Inference])."
+
+market:
+  price: 23.43             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 163.4  # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (2 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 1429
+  lease_liabilities: 0
+  cash: 1159
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 1929, net_income: 33, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 2509, net_income: 341, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2569, net_income: 243, dividends: 0, buybacks_net: -22, equity_end: , d_and_a: 138, capex: 76, sbc: , interest_expense: 38, other_adjustments: 0}
+  - {year: 2023, revenue: 2567, net_income: -100, dividends: 0, buybacks_net: -11, equity_end: , d_and_a: 136, capex: 58, sbc: , interest_expense: 63, other_adjustments: 0}
+  - {year: 2024, revenue: 2511, net_income: -1119, dividends: 0, buybacks_net: -2, equity_end: , d_and_a: 123, capex: 34, sbc: , interest_expense: 55, other_adjustments: 0}
+  - {year: 2025, revenue: 2720, net_income: 47, dividends: 0, buybacks_net: 164, equity_end: , d_and_a: 116, capex: 45, sbc: , interest_expense: 46, other_adjustments: 0}
+  # buybacks_net negative = shares issued; interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 300   # UNLEVERED [Inference]. TTM operating income before one-offs ~$332m + deal amortization ~$60m
+                                   # = ~$392m x (1 - 25%) = ~$294m + depreciation ~$55m - capex ~$45m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.095
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 13                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

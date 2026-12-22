@@ -1015,8 +1015,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-41 | ~~PBH~~ | pharma_biotech | neutral | Duet | done | Watch, buy $1.45 vs $49.17 (fair ~$31.72) | 2026-12-22 |
 | HCS-42 | ~~TGTX~~ | pharma_biotech | neutral | Duet | done | Watch, buy $23.03 vs $65.23 | 2026-12-22 |
 | HCS-43 | ~~OGN~~ | pharma_biotech | neutral | Duet | skipped | Skipped: Organon was bought by Sun Pharma for $14 a share in 2026 and left the NYSE [Reference: news reports; Webull no longer lists OGN] | 2026-12-22 |
-| HCS-44 | NVST | medical_devices | tailwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Envista Holdings Corp, medical devices and supplies, public float $2.5B | 2026-12-22 |
-| HCS-45 | IPAR | food_household | headwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Interparfums Inc, household and personal products, public float $2.4B | 2026-12-22 |
+| HCS-44 | ~~NVST~~ | medical_devices | tailwind | Duet | done | Watch, buy $12.26 vs $23.43 | 2026-12-22 |
+| HCS-45 | IPAR | food_household | headwind | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Interparfums Inc, household and personal products, public float $2.4B | 2026-12-22 |
 | HCS-46 | CON | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Concentra Group Holdings Parent, Inc., home health and other health services, public float $2.4B | 2026-12-22 |
 | HCS-47 | BTSG | healthcare_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Brightspring Health Services, Inc., home health and other health services, public float $2.3B | 2026-12-22 |
 | HCS-48 | ACAD | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Acadia Pharmaceuticals Inc, pharma and biotech, public float $2.3B | 2026-12-22 |
