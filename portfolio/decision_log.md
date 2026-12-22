@@ -8306,3 +8306,10 @@ Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy
 - Price $72.98 (Webull 2026-12-22). Owner earnings ~$45M (normalized); EV ~$0.11B (~2.4x); checked against Q3 2026 release. Expected ~33%/yr.
 - Main risk: profits swing with each Ragnarok launch, and the controlling owner decides how much cash is paid out.
 - Write-up: industries/it_services/GRVY/.
+
+
+## 2026-12-22 — LCUT: Too hard
+
+- Decision: **Too hard**. Price $6.51 (Dec 21 close); intrinsic $5.13, after 40% MOS $3.08, 20%/yr price $0.09.
+- Why: kitchenware brands; net losses five of six years; ~$148M debt; sales falling; tariffs.
+- Plain-English doc: pending (Claude Docs daily limit).
