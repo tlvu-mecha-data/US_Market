@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends June 30.
+# OE basis: [Inference] cyclical: valued on a mid-cycle operating margin of ~16% (FY2019 10%, FY2021-22 losses, FY2026 22%) on
+# ~$3.1B sales = ~500 x (1-0.22) = 390, maintenance capex = depreciation (FY2026 capex 243 includes growth). TTM-level profit
+# would give ~560; normal year set at 450, between the two.
+ticker: CRS
+name: Carpenter Technology Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: headwind
+updated: '2026-12-22'
+source: Webull annual statements FY2019-2026 (June years), Q1 FY2027 balance sheet, Webull price; equity = Webull book value per share x diluted shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Premium nickel and cobalt alloys, titanium and powder metals, ~half
+  for aerospace engines and airframes [Reference]. Sept 30, 2026 debt 691, cash 160.
+market:
+  price: 319.48
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 50.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 691
+  lease_liabilities: 0
+  cash: 160
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2181, net_income: 1, dividends: 39, buybacks_net: 0, equity_end: 1456, d_and_a: 124, capex: 100, sbc: 0}
+- {year: 2021, revenue: 1476, net_income: -230, dividends: 39, buybacks_net: -1, equity_end: 1400, d_and_a: 124, capex: 101, sbc: 0}
+- {year: 2022, revenue: 1836, net_income: -49, dividends: 39, buybacks_net: 0, equity_end: 1336, d_and_a: 131, capex: 91, sbc: 0}
+- {year: 2023, revenue: 2550, net_income: 56, dividends: 39, buybacks_net: -5, equity_end: 1412, d_and_a: 131, capex: 82, sbc: 0}
+- {year: 2024, revenue: 2760, net_income: 186, dividends: 40, buybacks_net: -41, equity_end: 1646, d_and_a: 135, capex: 97, sbc: 0}
+- {year: 2025, revenue: 2877, net_income: 376, dividends: 40, buybacks_net: 89, equity_end: 1925, d_and_a: 139, capex: 154, sbc: 0}
+- {year: 2026, revenue: 3124, net_income: 530, dividends: 40, buybacks_net: 165, equity_end: 2263, d_and_a: 147, capex: 243, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 450
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

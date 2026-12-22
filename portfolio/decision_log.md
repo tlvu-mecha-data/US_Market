@@ -3222,3 +3222,10 @@ Format:
 - Price $246.37 (Webull close 2026-12-19), TTM EPS $25.93 (9.5x), GAAP book $178.90/share (1.38x). Expected ~10%/yr.
 - Normal EPS $22, sustainable ROE 12%; 5-yr ROE on start-of-year book 8.6%. 20c test passes 2020-25 off a COVID low, fails over 10 years.
 - Main risk: mortality shocks and long-dated reserves that are hard to check. Write-up: industries/insurance/RGA/.
+## 2026-12-22 — CRS (Carpenter Technology) — Watch at $78.25 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $78.25 (20%-a-year price; intrinsic $143.84 mid-cycle). Price $319.48 (2026-12-19); negative expected
+  return on mid-cycle profit.
+- Why: premium aerospace alloys at peak (op. margin 22% FY2026 vs losses FY2021-22, ~10% FY2019); low debt; priced for the peak.
+- Method: EV/owner earnings ~$450M mid-cycle; EV $16.7B = 37x; growth 6%, exit 15x, MOS 40% (high risk). Webull FY2019-26.
+- Review on: Q2 FY2027 results (late Jan 2027).
