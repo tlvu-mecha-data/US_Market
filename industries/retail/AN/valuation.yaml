@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "AN"
+name: "AutoNation, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # US car dealer group (~$28B revenue); cyclical car margins still normalising; covenant leverage 2.71x;
+                           # fast-growing in-house auto lender (AutoNation Finance, $2.8B loans, +42% in a year) adds credit risk
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 2026); AutoNation Q3 2026 release (SEC 8-K, 30 Oct 2026): debt split, adjusted EPS, one-offs, AN Finance, buybacks; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Debt 30 Sep 2026: floor plan $4.02B (vehicle inventory, working capital), non-recourse $2.59B (funds AN Finance loans), non-vehicle $4.34B (counted in EV). Q3 adjusted EPS $5.11 (+2%) but adjusted net income -11%. Shares 32.3M (36.9M a year earlier)."
+
+market:
+  price: 177.05            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 32.5   # 32.0M total shares Dec 2026; Q3 diluted 33.3M
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 4344     # non-vehicle debt per release
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 51
+  short_term_investments: 0
+  operating_cash_needed: 51
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 21413, net_income: 396, dividends: 0, buybacks_net: 82, equity_end: 2716, d_and_a: 166, capex: 387, sbc: , interest_expense: 249, other_adjustments: 0}
+  - {year: 2019, revenue: 21336, net_income: 450, dividends: 0, buybacks_net: 32, equity_end: 3162, d_and_a: 181, capex: 269, sbc: , interest_expense: 245, other_adjustments: 0}
+  - {year: 2020, revenue: 20390, net_income: 382, dividends: 0, buybacks_net: 315, equity_end: 3236, d_and_a: 199, capex: 156, sbc: , interest_expense: 157, other_adjustments: 378}
+  - {year: 2021, revenue: 25844, net_income: 1373, dividends: 0, buybacks_net: 2264, equity_end: 2377, d_and_a: 193, capex: 216, sbc: , interest_expense: 119, other_adjustments: 0}
+  - {year: 2022, revenue: 26985, net_income: 1377, dividends: 0, buybacks_net: 1696, equity_end: 2048, d_and_a: 200, capex: 329, sbc: , interest_expense: 176, other_adjustments: 0}
+  - {year: 2023, revenue: 26949, net_income: 1021, dividends: 0, buybacks_net: 873, equity_end: 2211, d_and_a: 221, capex: 410, sbc: , interest_expense: 326, other_adjustments: 0}
+  - {year: 2024, revenue: 26765, net_income: 692, dividends: 0, buybacks_net: 460, equity_end: 2457, d_and_a: 241, capex: 329, sbc: , interest_expense: 399, other_adjustments: 0}
+  - {year: 2025, revenue: 27631, net_income: 649, dividends: 0, buybacks_net: 791, equity_end: 2341, d_and_a: 251, capex: 309, sbc: , interest_expense: 369, other_adjustments: 159}
+
+assumptions:
+  normalized_owner_earnings: 820   # UNLEVERED. Adjusted net income ~$680M a year (Q3 2026 $170M; 2025 adjusted EPS ~$18-19 [Inference]) +
+                                   # after-tax interest on $4.34B non-vehicle debt (~$240M pre-tax, ~$180M after) - ~$40M of capex above D&A for upkeep.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03                 # [Inference] aftersales and AN Finance growing; new and used car profits still drifting down
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # no dividend; buybacks take most of the cash ($668M through Oct 2026)
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

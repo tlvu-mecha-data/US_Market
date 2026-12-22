@@ -4542,3 +4542,14 @@ Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 
   (37c); but ~25x owner earnings, growth funded partly with new shares and debt, goodwill-heavy.
 - Method: EV/owner earnings ~$375M; EV $9.3B = 24.9x; growth 8%/6%, exit 18x, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (late Feb 2027).
+
+
+## 2026-12-22 — AN (AutoNation) — Watch at $76.80 (Duet)
+
+- Decision: Watch. Buy price $76.80 (20%-a-year price with a 12x exit; intrinsic $211.91 less 40% is $127.15). Price $177.05
+  (2026-12-21), ~130% above; ~9.6%/yr expected.
+- Why: big buybacks (shares 90M -> 32M), record aftersales; but net income halved from the 2022 peak, Q3 2026 adjusted net income -11%,
+  non-vehicle debt $4.34B (covenant leverage 2.71x), fast-growing in-house lender. Retained test not testable (112% paid out).
+- Method: EV/owner earnings ~$820M unlevered; EV $10.1B (floor plan and AN Finance debt excluded) = 12.3x; growth 3%, exit 12x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
