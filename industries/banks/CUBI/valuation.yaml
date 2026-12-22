@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CUBI
+name: Customers Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $8.25 (8.5x), book $65.77/share (1.07x; no preferred stock left in Sept 2026 equity), no dividend. ROE on start-of-year book 7.6-25% 2016-25 (~13%; 2021 lifted by PPP-loan fees). EPS $2.31
+  (2016) to $6.26 (2025). Sept 2026: equity $2.19bn, unrealized securities loss $103m, 33.3m shares. Under a Federal Reserve enforcement action since 2024 over risk management.'
+market:
+  price: 70.55
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 33.4
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.31
+  dividends: 0
+  buybacks_net: null
+  equity_end: 28.26
+- year: 2017
+  revenue: null
+  net_income: 1.98
+  dividends: 0
+  buybacks_net: null
+  equity_end: 29.35
+- year: 2018
+  revenue: null
+  net_income: 1.78
+  dividends: 0
+  buybacks_net: null
+  equity_end: 30.86
+- year: 2019
+  revenue: null
+  net_income: 2.05
+  dividends: 0
+  buybacks_net: null
+  equity_end: 33.6
+- year: 2020
+  revenue: null
+  net_income: 3.74
+  dividends: 0
+  buybacks_net: null
+  equity_end: 35.23
+- year: 2021
+  revenue: null
+  net_income: 8.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 41.51
+- year: 2022
+  revenue: null
+  net_income: 6.51
+  dividends: 0
+  buybacks_net: null
+  equity_end: 43.34
+- year: 2023
+  revenue: null
+  net_income: 7.32
+  dividends: 0
+  buybacks_net: null
+  equity_end: 52.11
+- year: 2024
+  revenue: null
+  net_income: 5.09
+  dividends: 0
+  buybacks_net: null
+  equity_end: 58.59
+- year: 2025
+  revenue: null
+  net_income: 6.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: 61.87
+financial:
+  bvps: 65.77
+  sustainable_roe: 0.12
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

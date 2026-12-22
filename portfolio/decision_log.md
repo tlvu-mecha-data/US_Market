@@ -11408,3 +11408,9 @@ CATO (The Cato Corporation). Too hard: operating losses every year FY2024-2026 (
 - Price $16.88 (Webull 2026-12-22). Second look: incident-alert software at ~43x owner earnings (was Too hard). Expected ~-13%/yr.
 - Main risk: growth stalling while bigger platforms bundle alerting.
 - Write-up: industries/software/PD/.
+
+
+
+
+## 2026-12-22 — CUBI (Customers Bancorp) — Watch, buy $51.24 (Duet)
+- Price $70.55 (Webull close 2026-12-19), book $65.77/share (no preferred left), ROE ~13% 2016-25, no dividend; under a Fed enforcement action since 2024. ~12.6% a year at today's price. Write-up: industries/banks/CUBI/.

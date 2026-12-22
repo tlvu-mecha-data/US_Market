@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BOH
+name: Bank of Hawaii Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $5.66 (10.3x), common book $37.78/share (1.55x) after taking out ~$345m of preferred stock issued in 2021 and 2024 (Webull's $46.57 includes it), dividend $2.80 (4.8%). ROE on start-of-year
+  book 15-18% 2016-22, then 9.7-12.5% 2023-25 as deposit costs rose and low-yield bonds held down income. Price down from a 52-week high of $84.64.
+market:
+  price: 58.46
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 39.2
+history:
+- year: 2016
+  revenue: null
+  net_income: 4.23
+  dividends: 1.89
+  buybacks_net: null
+  equity_end: 27.24
+- year: 2017
+  revenue: null
+  net_income: 4.33
+  dividends: 2.04
+  buybacks_net: null
+  equity_end: 29.05
+- year: 2018
+  revenue: null
+  net_income: 5.23
+  dividends: 2.34
+  buybacks_net: null
+  equity_end: 30.56
+- year: 2019
+  revenue: null
+  net_income: 5.56
+  dividends: 2.59
+  buybacks_net: null
+  equity_end: 32.14
+- year: 2020
+  revenue: null
+  net_income: 3.86
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 34.26
+- year: 2021
+  revenue: null
+  net_income: 6.25
+  dividends: 2.72
+  buybacks_net: null
+  equity_end: 40.04
+- year: 2022
+  revenue: null
+  net_income: 5.48
+  dividends: 2.8
+  buybacks_net: null
+  equity_end: 33.06
+- year: 2023
+  revenue: null
+  net_income: 4.14
+  dividends: 2.8
+  buybacks_net: null
+  equity_end: 35.58
+- year: 2024
+  revenue: null
+  net_income: 3.46
+  dividends: 2.8
+  buybacks_net: null
+  equity_end: 41.94
+- year: 2025
+  revenue: null
+  net_income: 4.63
+  dividends: 2.8
+  buybacks_net: null
+  equity_end: 46.6
+financial:
+  bvps: 37.78
+  sustainable_roe: 0.12
+  retention: 0.4
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

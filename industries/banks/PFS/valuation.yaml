@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PFS
+name: Provident Financial Services, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $2.38 (8.0x), book $21.96/share (0.87x; no preferred stock), dividend $0.96 (5.0%). ROE on start-of-year book 5.4-10.7% 2016-25 (~8.3%); 2024 held down by Lakeland Bancorp merger costs (shares
+  rose from ~75m to ~130m in May 2024), 2025 back to 10.7%.
+market:
+  price: 19.08
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 130.4
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.38
+  dividends: 0.77
+  buybacks_net: null
+  equity_end: 18.94
+- year: 2017
+  revenue: null
+  net_income: 1.45
+  dividends: 0.81
+  buybacks_net: null
+  equity_end: 19.52
+- year: 2018
+  revenue: null
+  net_income: 1.82
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 20.49
+- year: 2019
+  revenue: null
+  net_income: 1.74
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 21.49
+- year: 2020
+  revenue: null
+  net_income: 1.39
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 20.87
+- year: 2021
+  revenue: null
+  net_income: 2.19
+  dividends: 0.93
+  buybacks_net: null
+  equity_end: 22.05
+- year: 2022
+  revenue: null
+  net_income: 2.35
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 21.25
+- year: 2023
+  revenue: null
+  net_income: 1.71
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 22.38
+- year: 2024
+  revenue: null
+  net_income: 1.05
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 19.93
+- year: 2025
+  revenue: null
+  net_income: 2.23
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 21.69
+financial:
+  bvps: 21.96
+  sustainable_roe: 0.09
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
