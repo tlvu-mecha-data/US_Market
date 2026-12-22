@@ -1222,8 +1222,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-52 | ~~RVLV~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy $9.87 vs $19.88 (about -1%/yr) | 2026-12-22 |
 | CDS-53 | ~~CRI~~ | apparel_luxury | neutral | Duet | done | Done 2026-12-22: Watch, buy $18.27 vs $33.49 (~6.8%/yr) | 2026-12-22 |
 | CDS-54 | ~~BLBD~~ | autos | headwind | Duet | done | Done 2026-12-22: Watch, buy $28.69 vs $36.70 (~13.4%/yr) | 2026-12-22 |
-| CDS-55 | ACEL | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: Accel Entertainment, Inc. | 2026-12-22 |
-| CDS-56 | FWRG | restaurants_leisure | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: First Watch Restaurant Group, Inc. | 2026-12-22 |
+| CDS-55 | ~~ACEL~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy $2.45 vs $13.09 (about 0%/yr) | 2026-12-22 |
+| CDS-56 | FWRG | restaurants_leisure | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: First Watch Restaurant Group, Inc. | 2026-12-22 |
 | CDS-57 | LZB | building_construction | tailwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: LA-Z-BOY INC | 2026-12-22 |
 | CDS-58 | SMP | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: STANDARD MOTOR PRODUCTS, INC. | 2026-12-22 |
 | CDS-59 | WGO | autos | headwind | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: WINNEBAGO INDUSTRIES INC | 2026-12-22 |

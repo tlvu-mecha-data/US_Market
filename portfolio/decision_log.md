@@ -5979,3 +5979,10 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Decision: Too hard (bank gate 1). Price $107.67, 1.95x book.
 - Why: 2024 US guilty plea for anti-money-laundering failures, US asset cap and monitorship still in force.
 - Review when: cap lifted and monitorship ended.
+## 2026-12-22 — ACEL (Accel Entertainment) — Watch at $2.45 (Duet)
+
+- Decision: Watch. Buy price $2.45 (20%-a-year price; intrinsic $8.14 less 35% is $5.29). Price $13.09 (2026-12-21); about 0%/yr expected.
+- Why: steady route gaming cash and growth; but thin margins, $566M debt, heavy terminal capex, state tax risk; ~21x owner earnings.
+- Method: EV/owner earnings ~$75M unlevered; EV $1.56B = 20.8x; growth 5%/4%, exit 13x, MOS 35%.
+- Review on: Q4 2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
