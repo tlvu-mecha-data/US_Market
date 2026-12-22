@@ -7510,3 +7510,9 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Price $61.78 (Webull 2026-12-22). Owner earnings ~$46M; EV ~$0.81B (~17.5x); no debt. Expected ~-1.7%/yr.
 - Main risk: AI chat agents taking over customer-service work.
 - Write-up: industries/it_services/IBEX/.
+
+## 2026-12-22 — GGAL (Grupo Financiero Galicia) — Too hard (Duet)
+
+- Decision: Too hard (rule 2). Price $32.37, 1.9x book.
+- Why: Argentine inflation and currency swings; ROE 40% (2024) to 3% (2025).
+- Review when: several years of low inflation and stable peso with ROE above 15%.

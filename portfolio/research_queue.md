@@ -1483,4 +1483,4 @@ Murphy's standing plan (keep studying every company not done yet). Foreign and U
 | 85-7 | ~~BEKE~~ | real_estate | neutral | Duet | done | Too hard: China housing cycle | 2026-12-22 |
 | 85-8 | ~~KSPI~~ | banks | neutral | Duet | done | Large Kazakh payments and banking platform, Nasdaq-listed. | 2026-12-22 |
 | 85-9 | ~~XP~~ | asset_managers_brokers | neutral | Duet | done | Largest Brazilian investment platform, US-listed. | 2026-12-22 |
-| 85-10 | GGAL | banks | neutral | Duet | in progress | US-listed, no deep dive yet: Grupo Financiero Galicia (Argentina), $5.2B | 2026-12-22 |
+| 85-10 | ~~GGAL~~ | banks | neutral | Duet | done | Too hard: Argentina | 2026-12-22 |
