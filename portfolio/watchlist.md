@@ -350,6 +350,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AEP](../industries/utilities/AEP/research.md) | utilities | tailwind | $124.05 | 2026-12-21 | $73.92 | **$51.74** | 139.7% above | 7.2% | 11.3% | 35.2% | P/B 2.06x | 2026-12-22 |
 |  | [VST](../industries/utilities/VST/research.md) | utilities | tailwind | $148.67 | 2026-12-21 | $145.39 | **$61.94** | 140.0% above | 7.1% | — | 6.5% | EV/OE 15.1x | 2026-12-22 |
 |  | [PEP](../industries/beverages/PEP/research.md) | beverages | neutral | $136.47 | 2026-12-17 | $87.32 | **$56.76** | 140.4% above | 6.1% | 52.5% | 18.4% | EV/OE 22.1x | 2026-12-18 |
+|  | [D](../industries/utilities/D/research.md) | utilities | tailwind | $65.48 | 2026-12-21 | $38.80 | **$27.16** | 141.1% above | 3.1% | — | — | P/B 1.95x | 2026-12-22 |
 |  | [FN](../industries/tech_hardware/FN/research.md) | tech_hardware | neutral | $393.01 | 2026-12-17 | $271.60 | **$162.96** | 141.2% above | -0.2% | 20.2% | 34.8% | EV/OE 36.3x | 2026-12-18 |
 |  | [LEVI](../industries/apparel_luxury/LEVI/research.md) | apparel_luxury | neutral | $21.65 | 2026-12-18 | $18.03 | **$8.97** | 141.2% above | 2.4% | 25.9% | — | EV/OE 19.3x | 2026-12-21 |
 |  | [MMS](../industries/business_services/MMS/research.md) | business_services | neutral | $60.99 | 2026-12-21 | $86.66 | **$25.28** | 141.3% above | 8.2% | 16.7% | 32.3% | EV/OE 11.3x | 2026-12-21 |

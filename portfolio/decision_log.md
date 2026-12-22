@@ -4194,3 +4194,6 @@ Format:
   private-bank build-out may lift returns.
 - Method: P/B-ROE on tangible book $34.74, normal ROTCE 12% (EPS ~$4.17), growth 5%, exit 1.3x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+## 2026-12-22 — D (Dominion Energy) — Watch at $27.16 (Duet)
+- Price $65.48 (Webull close 2026-12-21), 1.95x book. 2026 operating EPS $3.45-3.69 (top half); CVOW costs partly written off; dividend $2.67 since the 2020 cut (Q3 release). Fails 20c.
+- P/B-ROE: BVPS $33.58, ROE 10.5%, growth 6%/4.5%, exit 1.6x, MOS 30%: intrinsic $38.80, buy price $27.16, ~3%/yr. Research: `industries/utilities/D/`.

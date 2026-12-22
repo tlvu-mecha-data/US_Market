@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "D"
+name: "Dominion Energy, Inc."
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP, SRE (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # Virginia data-center growth but huge capex (CVOW offshore wind), dividend cut in 2020 and frozen since; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025; Dominion Q3 2026 results (Investing News Network copy of the release, Oct 2026); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $1.30, operating EPS $1.28 (vs $1.06). 2026 operating EPS guide $3.45-3.69 (top half expected). Long-term growth guidance reaffirmed (5-7% from 2025 [Reference]). 50% partner in CVOW commercial project; $95M of CVOW costs not recoverable charged in 9M 2026. Dividend $2.67 a year, unchanged since the 2020 cut (from $3.76 annualised). Business review 2023-24 sold gas utilities and 50% of CVOW to Stonepeak [Reference]."
+
+market:
+  price: 65.48
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 879
+
+history:
+  - {year: 2019, revenue: 14401, net_income: 1341, dividends: , buybacks_net: , equity_end: , d_and_a: 2283, capex: }
+  - {year: 2020, revenue: 14172, net_income: -466, dividends: , buybacks_net: , equity_end: , d_and_a: 2332, capex: }
+  - {year: 2021, revenue: 11419, net_income: 3331, dividends: , buybacks_net: , equity_end: , d_and_a: 2117, capex: }
+  - {year: 2022, revenue: 13938, net_income: 1332, dividends: , buybacks_net: , equity_end: , d_and_a: 2442, capex: }
+  - {year: 2023, revenue: 14393, net_income: 1881, dividends: , buybacks_net: , equity_end: , d_and_a: 2580, capex: }
+  - {year: 2024, revenue: 14459, net_income: 1956, dividends: , buybacks_net: , equity_end: , d_and_a: 2345, capex: }
+  - {year: 2025, revenue: 16506, net_income: 2954, dividends: , buybacks_net: , equity_end: , d_and_a: 2387, capex: }
+
+financial:
+  bvps: 33.58               # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.105    # [Inference] 2026 operating EPS ~$3.62 on start-2026 BVPS ~$33 = ~11%; GAAP ROE lower and volatile 2019-25
+  retention: 0.26           # [Fact-based] dividend $2.67 vs EPS ~$3.62
+  eps_normalized: 3.62      # [Fact] upper half of 2026 operating guide $3.45-3.69
+  growth_1_5: 0.06          # [Reference] 5-7% long-term target, reaffirmed
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.6              # [Inference] ~15x year-5 EPS; trades 1.95x book, ~18x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30
