@@ -449,6 +449,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ICE](../industries/financial_data_exchanges/ICE/research.md) | financial_data_exchanges | tailwind | $173.97 | 2026-12-17 | $87.38 | **$52.01** | 234.5% above | 0.4% | 10.8% | 1.5% | EV/OE 29.0x | 2026-12-18 |
 |  | [PSA](../industries/real_estate/PSA/research.md) | real_estate | neutral | $320.59 | 2026-12-21 | $147.85 | **$94.76** | 238.3% above | 0.6% | 26.0% | 6.3% | EV/OE 25.3x | 2026-12-21 |
 |  | [IBM](../industries/software/IBM/research.md) | software | tailwind | $281.44 | 2026-12-21 | $146.32 | **$83.02** | 239.0% above | -2.4% | 27.3% | — | EV/OE 27.2x | 2026-12-22 |
+|  | [BAH](../industries/business_services/BAH/research.md) | business_services | neutral | $107.32 | 2026-12-19 | $63.30 | **$31.21** | 243.9% above | 1.0% | 59.6% | — | EV/OE 21.3x | 2026-12-22 |
 |  | [CAT](../industries/industrial_machinery/CAT/research.md) | industrial_machinery | tailwind | $569.64 | 2026-12-17 | $275.47 | **$165.28** | 244.7% above | -6.0% | 49.7% | 133.9% | EV/OE 33.5x | 2026-12-18 |
 |  | [MSCI](../industries/financial_data_exchanges/MSCI/research.md) | financial_data_exchanges | tailwind | $630.51 | 2026-12-17 | $260.50 | **$182.35** | 245.8% above | -1.5% | 111.1% | — | EV/OE 45.0x | 2026-12-17 |
 |  | [SGI](../industries/building_construction/SGI/research.md) | building_construction | neutral | $58.93 | 2026-12-21 | $41.40 | **$17.02** | 246.2% above | 1.7% | 113.6% | — | EV/OE 19.6x | 2026-12-22 |
