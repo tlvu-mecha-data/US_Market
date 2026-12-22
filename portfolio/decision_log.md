@@ -3610,3 +3610,7 @@ Format:
   custody costs; price 2.2x book with takeover hope (BNY approach 2025 [Reference]).
 - Method: P/B-ROE on common book ~$68.80, normal ROE 14% (EPS ~$9.60), growth 6%, exit 1.6x, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — EQH (Equitable Holdings) — Too hard (Duet)
+- Price $49.58 (Webull close 2026-12-19), TTM EPS $5.22, book -$6.72/share. GAAP profit and book swing with annuity hedges and rates.
+- Can't value with P/B-ROE or owner earnings. Write-up: industries/insurance/EQH/.
