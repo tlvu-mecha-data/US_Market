@@ -933,8 +933,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-153 | ~~WOR~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $33.36 (price $66.61, ~4%/yr) | 2026-12-22 |
 | IMS-154 | ~~ARCB~~ | transportation | neutral | Duet | done | Done 2026-12-22: Skipped: already Too hard in the transportation study (margin 2%, retained test ~0c); no deep dive | 2026-12-22 |
 | IMS-155 | ~~GBX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $20.04 (price $32.17, ~14%/yr at mid-cycle) | 2026-12-22 |
-| IMS-156 | MTRN | industrial_machinery | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: MATERION Corp, public float $1.7B | 2026-12-22 |
-| IMS-157 | HNI | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: HNI CORP, public float $1.7B | 2026-12-22 |
+| IMS-156 | ~~MTRN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $54.44 (price $214.74, ~-7%/yr) | 2026-12-22 |
+| IMS-157 | HNI | building_construction | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: HNI CORP, public float $1.7B | 2026-12-22 |
 | IMS-158 | NWN | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Northwest Natural Holding Co, public float $1.6B | 2026-12-22 |
 | IMS-159 | CWT | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Watermark Utilities, public float $1.6B | 2026-12-22 |
 | IMS-160 | LMB | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Limbach Holdings, Inc., public float $1.5B | 2026-12-22 |

@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] operating profit before one-offs ~150 (2021-25: ~76, 133, 140, 134, 113; last four quarters ~145, last two
+# ~51 a quarter) x (1-0.20 tax) = ~120 + deal amortisation ~15 - stock pay ~12 - capex above depreciation ~11 = ~112.
+ticker: MTRN
+name: Materion Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Oct 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Specialty metals and materials (beryllium alloys, precious metal targets
+  and coatings for chips, optics) [Reference]. 2024 had ~86 of one-off charges [Fact]. Share price nearly doubled from the 52-week
+  low; ~44x owner earnings [Fact/Inference].
+market:
+  price: 214.74
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 21.16
+balance_sheet:
+  short_term_debt: 20
+  long_term_debt: 390
+  lease_liabilities: 0
+  cash: 15
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1511, net_income: 72, dividends: 10, buybacks_net: 0, equity_end: 760, d_and_a: 60, capex: 70, sbc: 0}
+- {year: 2022, revenue: 1757, net_income: 86, dividends: 10, buybacks_net: 0, equity_end: 820, d_and_a: 60, capex: 120, sbc: 0}
+- {year: 2023, revenue: 1665, net_income: 96, dividends: 11, buybacks_net: 0, equity_end: 900, d_and_a: 62, capex: 120, sbc: 0}
+- {year: 2024, revenue: 1685, net_income: 6, dividends: 11, buybacks_net: 0, equity_end: 890, d_and_a: 69, capex: 81, sbc: 0}
+- {year: 2025, revenue: 1787, net_income: 75, dividends: 12, buybacks_net: 8, equity_end: 950, d_and_a: 69, capex: 80, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 112
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

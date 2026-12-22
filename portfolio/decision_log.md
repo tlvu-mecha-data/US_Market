@@ -8058,3 +8058,6 @@ Watch, buy price $6.41 vs $51.44 (Dec 21 close). Unlevered owner earnings ~US$1.
 
 ## 2026-12-22 — RYAAY — Watch, buy price $32.74 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $32.74 vs $58.31 (Dec 21 close, per ADR). Mid-cycle owner earnings ~$2.15B (PAT ~EUR 1.9B). EV $29B (net cash), 13.5x. Exit 11x, MOS 30%. Intrinsic $61.44. Expected ~4.8%/yr. H1 FY27 PAT EUR 2.15B (-15%) on fuel; EUR 800M buyback from Feb 2027.
+## 2026-12-22 — MTRN — Watch $54.44 vs $214.74; ~44x owner earnings; ~-7%/yr; 20c ~0c (fails)
+- Biggest risk: price assumes fast growth; earnings flat 2021-25
+- Write-up: see the company folder (Duet mid/small cap lane).
