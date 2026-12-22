@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ALGN"
+name: "Align Technology"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # Invisalign leads clear aligners but growth has slowed to mid single digits, prices falling slightly; cheaper rivals; no debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance sheet; Align Q3 2026 8-K exhibit 99.1 (Oct 2026); Webull close 2026-12-21."
+notes: "Deep dive 2026-12-22 (Duet). 2025: revenue $4.03B, net income $410M (restructuring and legal charges). Q3 2026: revenue $1.015B (+1.9%); clear aligner $839M (+4.2%), cases 690.6K (+6.6%); imaging/CAD-CAM $175M (-7.6%); GAAP EPS $1.90, non-GAAP $2.80; SBC $39M; restructuring $28.5M; legal $76M in 9 months incl UK VAT $43M [Reference]. FY2026 guide: revenue $4.11-4.13B, GAAP op margin ~16.2%, non-GAAP ~23.7%, capex $125-150M; ~$500M buybacks in 2026 [Reference]. No debt; cash $1.14B. 2020 net income includes a $1.4B one-time tax benefit."
+
+market:
+  price: 145.55
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 71
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 130     # [Inference] operating leases, not shown in Webull summary
+  cash: 1129
+  short_term_investments: 16
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+# equity_end ~ BVPS x shares (Webull).
+history:
+  - {year: 2018, revenue: 1966, net_income: 400, dividends: 0, buybacks_net: 283, equity_end: 1256, d_and_a: 55, capex: 223, sbc: 70, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 2407, net_income: 443, dividends: 0, buybacks_net: 382, equity_end: 1364, d_and_a: 79, capex: 150, sbc: 88, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2472, net_income: 1776, dividends: 0, buybacks_net: -20, equity_end: 3240, d_and_a: 94, capex: 155, sbc: 104, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3953, net_income: 772, dividends: 0, buybacks_net: 349, equity_end: 3640, d_and_a: 109, capex: 401, sbc: 114, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3735, net_income: 362, dividends: 0, buybacks_net: 449, equity_end: 3612, d_and_a: 126, capex: 292, sbc: 133, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3862, net_income: 445, dividends: 0, buybacks_net: 566, equity_end: 3651, d_and_a: 142, capex: 178, sbc: 153, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3999, net_income: 421, dividends: 0, buybacks_net: 328, equity_end: 3860, d_and_a: 145, capex: 116, sbc: 153, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4035, net_income: 410, dividends: 0, buybacks_net: 444, equity_end: 4057, d_and_a: 237, capex: 102, sbc: 165, interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 580    # UNLEVERED [Inference]. 2026 guide: non-GAAP op income ~$975M; less SBC (~$160M), half of recurring restructuring/legal (~$50M)
+                                    # = ~$765M pre-tax operating profit x (1-0.24) = ~$580M; capex ~ normal D&A; interest income left out (cash taken off EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.05                  # [Inference] cases +5-6%, prices slightly down, margin expansion promised
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80                # no dividend; buybacks
+  holding_years: 5
+  exit_ev_oe: 16                    # [Inference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -5757,3 +5757,9 @@ Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 ad
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — JBSS (John B. Sanfilippo) — Watch at $26.80 (Duet mid/small lane)
 - Price $57.58 (close 2026-12-21); ~4%/yr. Flat ~$88m operating income for 6 years; EV ~13x owner earnings ~$58m; little debt. Fails 20c.
+## 2026-12-22 — ALGN (Align Technology) — Watch at $99.39 (Duet)
+- Decision: Watch, medium risk. Buy price $99.39 vs $145.55 (Dec 21 close); ~9.4% a year at today's price; intrinsic ~$149.
+- Why: clear-aligner leader, no debt, steady buybacks; but profit flat since 2021, fails 20c test, growth mid single digits.
+- Method: unlevered owner earnings ~$580M, EV/OE 16x, growth 5%, exit 16x, MOS 30%.
+- Review on: 2026 results (late Jan/Feb 2027).
+- Plain-English doc: TODO (Doc limit).

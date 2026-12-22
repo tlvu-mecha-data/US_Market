@@ -109,6 +109,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FHN](../industries/banks/FHN/research.md) | banks | neutral | $20.23 | 2026-12-19 | $19.97 | **$13.83** | 46.2% above | 10.3% | 10.3% | -0.4% | P/B 1.09x | 2026-12-22 |
 |  | [LNG](../industries/energy/LNG/research.md) | energy | neutral | $315.28 | 2026-12-21 | $360.88 | **$215.34** | 46.4% above | 9.9% | — | — | EV/OE 12.3x | 2026-12-22 |
 |  | [COF](../industries/consumer_finance/COF/research.md) | consumer_finance | headwind | $170.37 | 2026-12-21 | $207.84 | **$116.35** | 46.4% above | 10.0% | 11.2% | -1.7% | P/B 1.66x | 2026-12-21 |
+|  | [ALGN](../industries/medical_devices/ALGN/research.md) | medical_devices | neutral | $145.55 | 2026-12-21 | $149.37 | **$99.39** | 46.4% above | 9.4% | 13.6% | -64.9% | EV/OE 16.6x | 2026-12-22 |
 |  | [AYI](../industries/electrical_equipment/AYI/research.md) | electrical_equipment | tailwind | $313.27 | 2026-12-19 | $337.59 | **$213.74** | 46.6% above | 10.3% | 18.1% | 56.2% | EV/OE 16.3x | 2026-12-22 |
 |  | [BBSI](../industries/business_services/BBSI/research.md) | business_services | neutral | $28.42 | 2026-12-21 | $29.24 | **$19.37** | 46.7% above | 8.9% | 24.3% | 51.3% | EV/OE 14.3x | 2026-12-22 |
 |  | [ORI](../industries/insurance/ORI/research.md) | insurance | neutral | $37.92 | 2026-12-19 | $38.50 | **$25.84** | 46.8% above | 10.0% | 15.1% | 100.5% | P/B 1.55x | 2026-12-22 |
