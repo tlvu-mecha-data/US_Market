@@ -1334,6 +1334,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CNK](../industries/media_entertainment/CNK/research.md) | media_entertainment | neutral | $38.22 | 2026-12-22 | $17.45 | **$6.33** | 503.3% above | -3.8% | — | -10.0% | EV/OE 20.1x | 2026-12-22 |
 |  | [STX](../industries/tech_hardware/STX/research.md) | tech_hardware | neutral | $611.68 | 2026-12-21 | $193.29 | **$100.75** | 507.1% above | -18.3% | — | — | EV/OE 59.8x | 2026-12-22 |
 |  | [CSTM](../industries/materials/CSTM/research.md) | materials | neutral | $21.48 | 2026-12-19 | $16.46 | **$3.50** | 514.0% above | 2.8% | 17.5% | 93.8% | EV/OE 15.6x | 2026-12-22 |
+|  | [SPH](../industries/utilities/SPH/research.md) | utilities | headwind | $17.62 | 2026-12-21 | $12.07 | **$2.85** | 517.5% above | 5.3% | — | -7.6% | EV/OE 11.6x | 2026-12-22 |
 |  | [ABG](../industries/retail/ABG/research.md) | retail | neutral | $206.58 | 2026-12-21 | $231.34 | **$33.10** | 524.1% above | 5.7% | 30.8% | 8.8% | EV/OE 12.9x | 2026-12-22 |
 |  | [ZGN](../industries/apparel_luxury/ZGN/research.md) | apparel_luxury | neutral | $9.91 | 2026-12-21 | $6.40 | **$1.58** | 525.6% above | -2.1% | — | — | EV/OE 22.4x | 2026-12-22 |
 |  | [BIIB](../industries/pharma_biotech/BIIB/research.md) | pharma_biotech | neutral | $297.38 | 2026-12-21 | $114.27 | **$46.58** | 538.5% above | -9.1% | 14.0% | -124.9% | EV/OE 33.3x | 2026-12-22 |

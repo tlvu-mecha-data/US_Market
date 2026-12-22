@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per unit. Units: millions.
+# Partnership (MLP) delivering propane and heating oil; pays out most cash.
+ticker: "SPH"
+name: "Suburban Propane Partners, L.P."
+industry: "utilities"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # propane volumes drift down and swing with winter weather; debt ~$1.2B; spending on renewable gas projects; MOS 30%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (fiscal year ends late September), FY2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Retail propane to ~1M homes and businesses in 42 states, plus renewable natural gas and renewable propane projects (part of 'other investing' $19-126M a year). Distribution $1.30-1.325 a unit (~7.5%); distributions $86M vs net income $109M (FY2026). Units 63.3M (FY2021) -> 67.5M (Sep 2026), ~$23M a year sold through an at-the-market program since FY2025."
+
+market:
+  price: 17.62
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 67.5
+
+balance_sheet:
+  period: "FY2026 year-end (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1184
+  lease_liabilities: 0     # TODO: operating leases from the 10-K
+  cash: 1
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1289, net_income: 123, dividends: 76, buybacks_net: 0, equity_end: , d_and_a: 105, capex: 30, sbc: , interest_expense: 68, other_adjustments: 16}
+  - {year: 2022, revenue: 1501, net_income: 140, dividends: 82, buybacks_net: 0, equity_end: , d_and_a: 59, capex: 44, sbc: , interest_expense: 61, other_adjustments: 0}
+  - {year: 2023, revenue: 1429, net_income: 124, dividends: 82, buybacks_net: 0, equity_end: , d_and_a: 63, capex: 45, sbc: , interest_expense: 73, other_adjustments: 0}
+  - {year: 2024, revenue: 1327, net_income: 74, dividends: 83, buybacks_net: 0, equity_end: , d_and_a: 67, capex: 59, sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2025, revenue: 1433, net_income: 107, dividends: 84, buybacks_net: -23, equity_end: , d_and_a: 72, capex: 72, sbc: , interest_expense: 100, other_adjustments: 6}
+  - {year: 2026, revenue: 1403, net_income: 109, dividends: 86, buybacks_net: -23, equity_end: , d_and_a: 67, capex: 86, sbc: , interest_expense: 101, other_adjustments: 9}
+
+assumptions:
+  normalized_owner_earnings: 205   # UNLEVERED. [Inference] net income ~$105M (FY2021-26 average $113M; warm winters lower) + D&A ~$68M
+                                   # - maintenance capex ~$55M - stock pay ~$10M, + interest ~$97M (almost no income tax as an MLP).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.02
+  growth_1_5: 0.0                  # [Inference] propane volumes fall ~1-2% a year; price rises and small deals offset
+  growth_6_10: -0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

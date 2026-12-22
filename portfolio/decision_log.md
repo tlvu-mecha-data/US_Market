@@ -9178,3 +9178,5 @@ CDRE (Cadre Holdings, Safariland body armor, holsters, bomb disposal gear). Buy 
 - Price $20.71 (Webull 2026-12-22). Government-office REIT; value ~$8.25; debt makes the 20% price negative. Expected ~1%/yr.
 - Main risk: agencies giving back space as leases end.
 - Write-up: industries/real_estate/DEA/.
+## 2026-12-22 — SPH — Watch, buy price $2.85 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+SPH (Suburban Propane Partners, retail propane MLP). Buy $2.85 vs $17.62 (Dec 21 close), expected ~5.3%/yr, mostly the ~7.5% distribution. EV ~$2.4B on ~$205M unlevered owner earnings (~11.5x); debt ~$1.2B; volumes drifting down; units sold to fund renewable gas projects. Lean pass on Webull only. Medium risk, MOS 30%.
