@@ -3815,3 +3815,8 @@ Format:
   purchase (~$1B, 2026) funded with debt; ~36x owner earnings.
 - Method: EV/owner earnings ~$390M incl. PSI (estimate); EV $14.0B = 35.8x; growth 8%, exit 20x, MOS 30%. Webull FY2021-25.
 - Review on: FY2026 results (late Jan 2027).
+## 2026-12-22 — DUOL (Duolingo) — Watch, buy price $55 (Duet)
+- Price: $177.41  Buy price: $55  Intrinsic value: $92
+- Thesis: leading learning app, no debt, cheap to serve users.
+- Biggest risk: growth slowing fast (+39% -> ~14%), margins falling, AI chatbots as substitutes; ~58x owner earnings.
+- Write-up: industries/software/DUOL/research.md (Duet mid/small cap tech lane).
