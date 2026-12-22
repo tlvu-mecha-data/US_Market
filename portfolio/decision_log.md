@@ -3045,3 +3045,6 @@ Format:
 - Thesis: sticky fund administration and financial software, ~95% recurring, buybacks shrink shares; ~17.6x owner earnings.
 - Biggest risk: $7.4B debt from acquisitions and only ~4-7% growth; 20-cent test fails narrowly (17c).
 - Write-up: industries/software/SSNC/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — NOW — Watch, buy price $57.90
+- Biggest risk: AI agents could shrink per-seat pricing; new debt-funded deals
+- Write-up: see the company folder (Duet tech lane).
