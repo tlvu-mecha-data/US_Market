@@ -312,6 +312,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SONY](../industries/media_entertainment/SONY/research.md) | media_entertainment | neutral | $26.23 | 2026-12-21 | $22.07 | **$13.97** | 87.7% above | 4.4% | — | 0.0% | EV/OE 20.4x | 2026-12-22 |
 |  | [COO](../industries/medical_devices/COO/research.md) | medical_devices | neutral | $57.99 | 2026-12-21 | $66.34 | **$30.88** | 87.8% above | 8.1% | 5.3% | -58.3% | EV/OE 15.3x | 2026-12-22 |
 |  | [FTV](../industries/industrial_machinery/FTV/research.md) | industrial_machinery | neutral | $64.38 | 2026-12-21 | $56.43 | **$34.26** | 87.9% above | 7.3% | — | -21.1% | EV/OE 20.7x | 2026-12-22 |
+|  | [BKTI](../industries/tech_hardware/BKTI/research.md) | tech_hardware | neutral | $60.42 | 2026-12-22 | $57.76 | **$32.07** | 88.4% above | 2.8% | — | — | EV/OE 17.5x | 2026-12-22 |
 |  | [APTV](../industries/autos/APTV/research.md) | autos | headwind | $37.59 | 2026-12-21 | $56.87 | **$19.95** | 88.4% above | 9.2% | — | -21.5% | EV/OE 10.1x | 2026-12-22 |
 |  | [NBIX](../industries/pharma_biotech/NBIX/research.md) | pharma_biotech | neutral | $162.92 | 2026-12-21 | $139.90 | **$86.43** | 88.5% above | 4.0% | 13.5% | 5.8% | EV/OE 22.8x | 2026-12-22 |
 |  | [NU](../industries/consumer_finance/NU/research.md) | consumer_finance | neutral | $12.97 | 2026-12-22 | $17.30 | **$6.88** | 88.6% above | 4.3% | 19.8% | — | P/B 4.38x | 2026-12-22 |
