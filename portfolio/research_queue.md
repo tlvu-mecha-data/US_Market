@@ -1355,8 +1355,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-74 | ~~WWW~~ | apparel_luxury | neutral | Duet | done | Watch: buy $9.67 vs $23.26; ~4.2%/yr, turnaround | 2026-12-22 |
 | CDS-75 | ~~EYE~~ | retail | neutral | Duet | done | Watch: buy $7.48 vs $18.55; ~1.8%/yr, profit recovering | 2026-12-22 |
 | CDS-76 | ~~CBRL~~ | restaurants_leisure | neutral | Duet | done | Too hard: profit about zero underlying; ref ~$8.33 vs $64.19 | 2026-12-22 |
-| CDS-77 | THRM | autos | headwind | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Gentherm (car seat heating and cooling) | 2026-12-22 |
-| CDS-78 | GIII | apparel_luxury | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: G-III Apparel (DKNY, Karl Lagerfeld) | 2026-12-22 |
+| CDS-77 | ~~THRM~~ | autos | headwind | Duet | done | Watch: buy $10.38 vs $28.16; ~0.4%/yr, thin margins, yearly charges | 2026-12-22 |
+| CDS-78 | GIII | apparel_luxury | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: G-III Apparel (DKNY, Karl Lagerfeld) | 2026-12-22 |
 | CDS-79 | RH | retail | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: RH (luxury home furniture) | 2026-12-22 |
 | CDS-80 | XPEL | autos | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: XPEL (car paint protection film) | 2026-12-22 |
 | CDS-81 | BLMN | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Bloomin' Brands (Outback Steakhouse) | 2026-12-22 |

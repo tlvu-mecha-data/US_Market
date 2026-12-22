@@ -7144,3 +7144,10 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 ## 2026-12-22 — WK — Too hard (Duet)
 - Price $61.98 (Webull 2026-12-22). GAAP operating margin ~5% TTM; ~75x owner earnings.
 - Revisit: Two years of GAAP operating margin above ~12%.
+
+## 2026-12-22 — THRM (Gentherm): Watch at $10.38
+
+- Decision: **Watch**, buy price $10.38 (20%/yr price; intrinsic $22.08, 35% MOS $14.35). Price $28.16 (Dec 21 close), ~0.4%/yr expected.
+- Why: car seat comfort leader but thin margins, restructuring charges every year, net income $18M in 2025; EV ~17x owner earnings.
+- Main risk: carmaker price pressure and weak car output.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
