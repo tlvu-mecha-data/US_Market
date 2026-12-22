@@ -1,0 +1,47 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: AVA
+name: Avista Corporation
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated electric and gas utility in eastern Washington, northern Idaho and
+  Oregon, plus Alaska Electric Light & Power in Juneau [Reference]. Shares grew from ~68M (2020) to ~84M to fund building. Q3 2026 debt
+  3,394, equity 2,830. Dividend ~$2.00, ~5.5% yield. Wildfire lawsuits are a regional risk [Reference].
+market:
+  price: 35.68
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 82.5
+balance_sheet:
+  short_term_debt: 331
+  long_term_debt: 3063
+  lease_liabilities: 0
+  cash: 32
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1439, net_income: 147, dividends: 118, buybacks_net: 0, equity_end: 2250, d_and_a: 232, capex: 0, sbc: 0}
+- {year: 2022, revenue: 1710, net_income: 155, dividends: 129, buybacks_net: 0, equity_end: 2380, d_and_a: 253, capex: 0, sbc: 0}
+- {year: 2023, revenue: 1752, net_income: 171, dividends: 141, buybacks_net: 0, equity_end: 2500, d_and_a: 265, capex: 0, sbc: 0}
+- {year: 2024, revenue: 1938, net_income: 180, dividends: 150, buybacks_net: 0, equity_end: 2620, d_and_a: 274, capex: 0, sbc: 0}
+- {year: 2025, revenue: 1964, net_income: 193, dividends: 159, buybacks_net: 0, equity_end: 2750, d_and_a: 289, capex: 0, sbc: 0}
+financial:
+  bvps: 33.79               # [Fact] equity $2,830m at 30 Sep 2026 / 83.76m shares (Webull)
+  sustainable_roe: 0.08     # [Inference] ROE on start-of-year equity ~6.5-7.5% in 2021-25; allowed ~9.5% [Reference]
+  retention: 0.2            # [Fact] dividend ~$2.00 a year vs normal EPS ~$2.50
+  eps_normalized: 2.50      # [Inference] 2025 EPS $2.38; TTM $2.99 likely includes one-off items
+  growth_1_5: 0.045
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.1              # [Inference] ~14x year-5 EPS at ~8% ROE; trades at ~1.06x book now
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.25    # low risk (regulated), wildfire suits noted

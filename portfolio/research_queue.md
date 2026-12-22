@@ -877,8 +877,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-113 | ~~LEU~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: uranium enrichment reseller and plant build, depends on waivers and government funding; no deep dive | 2026-12-22 |
 | IMS-114 | ~~WDFC~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $75.89 (price $228.13, ~-2%/yr) | 2026-12-22 |
 | IMS-115 | ~~GPOR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas producer, bankruptcy 2020-21, loss in 2024; no deep dive | 2026-12-22 |
-| IMS-116 | AVA | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: AVISTA CORP, public float $3.1B | 2026-12-22 |
-| IMS-117 | FUL | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: FULLER H B CO, public float $3.0B | 2026-12-22 |
+| IMS-116 | ~~AVA~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $16.68 (price $35.68, ~8%/yr mostly dividend) | 2026-12-22 |
+| IMS-117 | FUL | materials | headwind | Duet | in progress | Mid/small cap lane, no deep dive yet: FULLER H B CO, public float $3.0B | 2026-12-22 |
 | IMS-118 | WHD | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Cactus, Inc., public float $3.0B | 2026-12-22 |
 | IMS-119 | AVNT | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: AVIENT CORP, public float $3.0B | 2026-12-22 |
 | IMS-120 | HAYW | industrial_machinery | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Hayward Holdings, Inc., public float $2.9B | 2026-12-22 |

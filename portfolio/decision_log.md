@@ -7231,3 +7231,6 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Decision: Too hard (one unapproved drug, no sales). What-if intrinsic ~$36 vs $22.51 (Dec 21 close).
 - Why: binary approval risk; loses ~$1.1B a year; $630M cash.
 - Review on: FDA decision on ivonescimab.
+## 2026-12-22 — AVA — Watch $16.68 vs $35.68; 1.06x book at ~7% ROE; ~8%/yr (mostly 5.5% dividend)
+- Biggest risk: low earned returns; share sales; wildfire suits
+- Write-up: see the company folder (Duet mid/small cap lane).
