@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $118M plus ~$11M of one-offs = ~$129M x (1-0.25) = ~$96M, plus ~$40M of amortisation of acquired intangibles (D&A $139M vs capex $86M).
+ticker: CTRI
+name: Centuri Holdings
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Replaces gas pipes and builds and repairs power lines for US and Canadian utilities, plus storm work [Reference]. Carved out of Southwest Gas and listed in 2024; losses 2022-24 with write-downs [Fact]. Joined the S&P SmallCap 600 on Dec 1, 2026 [Reference: Webull news]."
+market:
+  price: 25.4
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 101.0
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 816
+  lease_liabilities: 0
+  cash: 42
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 7.3
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2159, net_income: 41, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 120, capex: 100, sbc: 0}
+- {year: 2022, revenue: 2760, net_income: -168, dividends: 0, buybacks_net: -90, equity_end: , d_and_a: 155, capex: 130, sbc: 0}
+- {year: 2023, revenue: 2899, net_income: -186, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 145, capex: 107, sbc: 0}
+- {year: 2024, revenue: 2637, net_income: -7, dividends: 0, buybacks_net: -328, equity_end: , d_and_a: 135, capex: 99, sbc: 0}
+- {year: 2025, revenue: 2983, net_income: 22, dividends: 0, buybacks_net: -251, equity_end: 905, d_and_a: 139, capex: 86, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 136
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

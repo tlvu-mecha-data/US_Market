@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $70M plus ~$54M of one-offs (mostly a Q1 2026 charge) = ~$124M x (1-0.25) = ~$93M, plus ~$20M of amortisation (D&A $61M vs capex $35M). Taken as ~$110M.
+ticker: INVX
+name: Innovex International
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes and rents wellheads, completion and production tools for oil and gas wells; formed by Innovex's reverse merger into Dril-Quip in Sept 2024, so years before 2024 are Dril-Quip's [Reference/Fact]. Net cash: $189M cash vs $24M of leases [Fact]."
+market:
+  price: 21.74
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 70.1
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 24
+  lease_liabilities: 0
+  cash: 189
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 322, net_income: -129, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 29, capex: 10, sbc: 0}
+- {year: 2022, revenue: 362, net_income: -2, dividends: 0, buybacks_net: 21, equity_end: , d_and_a: 29, capex: 19, sbc: 0}
+- {year: 2023, revenue: 424, net_income: 1, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 30, capex: 33, sbc: 0}
+- {year: 2024, revenue: 661, net_income: 140, dividends: 75, buybacks_net: 0, equity_end: , d_and_a: 31, capex: 14, sbc: 0}
+- {year: 2025, revenue: 978, net_income: 83, dividends: 0, buybacks_net: 9, equity_end: 1117, d_and_a: 61, capex: 35, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 110
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

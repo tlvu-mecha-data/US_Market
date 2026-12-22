@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $236M x (1-0.25) = ~$177M. Capex ($26-32M) is far below depreciation ($151M), but the fleet will need replacing, so depreciation is kept as the upkeep cost.
+ticker: TDW
+name: Tidewater Inc.
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Owns ~230 offshore support vessels serving oil, gas and wind projects worldwide [Reference]. Lost money 2020-22; profitable since 2023 after buying a fleet in 2023 [Fact]. New CEO from Jan 1, 2027 [Reference: Webull news]. 2025 profit included a $113M tax benefit [Fact]."
+market:
+  price: 71.48
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 49.66
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 862
+  lease_liabilities: 0
+  cash: 391
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 371, net_income: -129, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 100, capex: 15, sbc: 0}
+- {year: 2022, revenue: 648, net_income: -22, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 84, capex: 17, sbc: 0}
+- {year: 2023, revenue: 1010, net_income: 97, dividends: 0, buybacks_net: -76, equity_end: , d_and_a: 129, capex: 32, sbc: 0}
+- {year: 2024, revenue: 1346, net_income: 181, dividends: 0, buybacks_net: 91, equity_end: , d_and_a: 156, capex: 28, sbc: 0}
+- {year: 2025, revenue: 1353, net_income: 335, dividends: 0, buybacks_net: 90, equity_end: 1401, d_and_a: 151, capex: 26, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 177
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

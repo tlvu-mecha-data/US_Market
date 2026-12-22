@@ -1,0 +1,51 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $194M plus ~$18M of one-offs = ~$212M x (1-0.25) = ~$159M, plus ~$30M of amortisation of acquired intangibles. FY2027 guidance was just cut.
+ticker: MLKN
+name: MillerKnoll Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes office, healthcare and home furniture (Herman Miller, Knoll, Design Within Reach) [Reference]. Losses in FY2022 and FY2025 came with write-downs [Fact]. On Dec 16, 2026 it cut FY2027 guidance to adjusted EPS $1.65-1.85 and sales $3.76-3.86B; the shares fell ~18% [Reference: Webull news]. Store leases are not in the debt figure (not checked)."
+market:
+  price: 13.1
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 68.8
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1291
+  lease_liabilities: 0
+  cash: 168
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 52.5
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 2465, net_income: 173, dividends: 33, buybacks_net: 0, equity_end: , d_and_a: 90, capex: 60, sbc: 0}
+- {year: 2022, revenue: 3946, net_income: -27, dividends: 41, buybacks_net: 0, equity_end: , d_and_a: 150, capex: 90, sbc: 0}
+- {year: 2023, revenue: 4087, net_income: 42, dividends: 43, buybacks_net: 11, equity_end: , d_and_a: 155, capex: 83, sbc: 0}
+- {year: 2024, revenue: 3628, net_income: 82, dividends: 56, buybacks_net: 132, equity_end: , d_and_a: 155, capex: 78, sbc: 0}
+- {year: 2025, revenue: 3670, net_income: -37, dividends: 52, buybacks_net: 79, equity_end: , d_and_a: 141, capex: 108, sbc: 0}
+- {year: 2026, revenue: 3842, net_income: 92, dividends: 51, buybacks_net: 12, equity_end: 1378, d_and_a: 148, capex: 122, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 190
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

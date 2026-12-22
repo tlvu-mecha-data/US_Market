@@ -1,0 +1,49 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $151M x (1-0.25) = ~$113M. Capex ($142-255M) above depreciation ($82M) is mostly new aircraft for government contracts, treated as growth.
+ticker: VTOL
+name: Bristow Group
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Flies helicopters for offshore oil and gas crew transport and runs government search-and-rescue contracts (UK, Netherlands, Ireland) [Reference]. Lost money through 2023; profitable 2024-26 [Fact]. Started a $0.125 quarterly dividend in 2026 [Fact]."
+market:
+  price: 40.08
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 29.1
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 742
+  lease_liabilities: 0
+  cash: 233
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 1185, net_income: -16, dividends: 0, buybacks_net: 41, equity_end: , d_and_a: 87, capex: 31, sbc: 0}
+- {year: 2023, revenue: 1297, net_income: -7, dividends: 0, buybacks_net: 3, equity_end: , d_and_a: 86, capex: 82, sbc: 0}
+- {year: 2024, revenue: 1415, net_income: 95, dividends: 0, buybacks_net: 4, equity_end: , d_and_a: 83, capex: 255, sbc: 0}
+- {year: 2025, revenue: 1491, net_income: 129, dividends: 0, buybacks_net: 14, equity_end: 1096, d_and_a: 82, capex: 142, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 113
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

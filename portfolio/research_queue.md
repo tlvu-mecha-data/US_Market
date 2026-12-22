@@ -1084,7 +1084,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-139 | ~~ACLS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $64.51 (price $105.15, ~5%/yr) | 2026-12-22 |
 | IMS-140 | ~~TRN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $12.75 (price $27.40, ~1%/yr) | 2026-12-22 |
 | IMS-141 | ~~EFOR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.19 (price $37.51, ~6.6%/yr) Filing check 12-22: buy $18.19 → $18.19. | 2026-12-22 |
-| IMS-142 | ~~TDW~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: offshore vessels, losses 2020-22, short profitable record; no deep dive | 2026-12-22 |
+| IMS-142 | ~~TDW~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy $11.72 vs $71.48, ~-10%/yr (revisited; was too hard) | 2026-12-22 |
 | IMS-143 | ~~EPAC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $21.98 (price $34.21, ~6%/yr) Filing check 12-22: buy $21.98 → $19.13. | 2026-12-22 |
 | IMS-144 | ~~SLVM~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: shrinking paper demand, net debt ~6x owner earnings, 20%-a-year price below zero | 2026-12-22 |
 | IMS-145 | ~~SM~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas producer, lost $765M in 2020; no deep dive | 2026-12-22 |
@@ -1171,7 +1171,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-226 | ~~ATRO~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Too hard: losses every year 2020-24, only 2025 profitable; no deep dive | 2026-12-22 |
 | IMS-227 | ~~DKL~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.59 (price $51.33, ~9%/yr mostly payout) Filing check 12-22: buy $21.59 → $21.59. | 2026-12-22 |
 | IMS-228 | ~~CENX~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: aluminum smelter, losses 2020-23, 2024 profit a one-off gain; no deep dive | 2026-12-22 |
-| IMS-229 | ~~CTRI~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2022-24, $22M profit on $3.0B sales in 2025, debt $816M; no deep dive | 2026-12-22 |
+| IMS-229 | ~~CTRI~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $3.70 vs $25.40, ~-5%/yr (revisited; was too hard) | 2026-12-22 |
 | IMS-230 | ~~VVX~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.06 (price $77.92, ~7.5%/yr) Filing check 12-22: buy $38.30 → $38.30. | 2026-12-22 |
 | IMS-231 | ~~LPG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: LPG carriers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-232 | ~~NESR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oilfield services, losses 2021-22, late restated accounts; no deep dive | 2026-12-22 |
@@ -1185,7 +1185,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-240 | ~~KRP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas royalties, loss 2020, heavy unit issuance; no deep dive | 2026-12-22 |
 | IMS-241 | ~~TILE~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $17.70 (price $28.26, ~8.5%/yr) Filing check 12-22: buy $17.70 → $16.48. | 2026-12-22 |
 | IMS-242 | ~~NRP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: coal royalties, loss 2020, profit follows coal prices; no deep dive | 2026-12-22 |
-| IMS-243 | ~~INVX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: oilfield tools, 2024 Dril-Quip merger, losses 2021-22; no deep dive | 2026-12-22 |
+| IMS-243 | ~~INVX~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy $13.01 vs $21.74, ~5%/yr (revisited; was too hard) | 2026-12-22 |
 | IMS-244 | ~~HLIO~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $26.88 (price $45.95, ~8.8%/yr) Filing check 12-22: buy $26.88 → $27.04. | 2026-12-22 |
 | IMS-245 | ~~HLMN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy $0.59 vs $7.11, ~0%/yr (revisited; was too hard) | 2026-12-22 |
 | IMS-246 | ~~ALNT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $35.00 (price $84.23, ~1.5%/yr) | 2026-12-22 |
@@ -1193,7 +1193,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-248 | ~~PLPC~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $134.51 (price $269.59, ~2.5%/yr) | 2026-12-22 |
 | IMS-249 | ~~TNC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $38.76 (price $71.82, ~8%/yr if profit recovers) Filing check 12-22: buy $38.76 → $36.89. | 2026-12-22 |
 | IMS-250 | ~~MNR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas producer, profit follows prices, short record; no deep dive | 2026-12-22 |
-| IMS-251 | ~~VTOL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: helicopter services, losses through 2023; no deep dive | 2026-12-22 |
+| IMS-251 | ~~VTOL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy $7.17 vs $40.08, ~0%/yr (revisited; was too hard) | 2026-12-22 |
 | IMS-252 | ~~WLDN~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy $34.34 vs $76.80, ~1.4%/yr (revisited; was too hard) | 2026-12-22 |
 | IMS-253 | ~~AMRC~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Too hard: debt-funded plant building, debt $2.01B, profit leans on tax credits; no deep dive | 2026-12-22 |
 | IMS-254 | ~~SHLS~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $2.16 (price $7.05, ~-2.6%/yr) | 2026-12-22 |
@@ -1207,7 +1207,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-262 | ~~GHM~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $25.25 (price $82.61, ~-7%/yr) | 2026-12-22 |
 | IMS-263 | ~~LNN~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $69.30 (price $90.85, ~12.4%/yr) Filing check 12-22: buy $69.30 → $66.90. | 2026-12-22 |
 | IMS-264 | ~~MRTN~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.48 (price $11.77, ~7%/yr at mid-cycle) Filing check 12-22: buy $7.48 → $7.48. | 2026-12-22 |
-| IMS-265 | ~~MLKN~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Too hard: losses FY2022 and FY2025, debt $1.29B; no deep dive | 2026-12-22 |
+| IMS-265 | ~~MLKN~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy $1.26 vs $13.10, ~7%/yr (revisited; was too hard) | 2026-12-22 |
 | IMS-266 | ~~DEC~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: gas wells, losses 2021, 2022 and 2024; no deep dive | 2026-12-22 |
 | IMS-267 | ~~APOG~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.61 (price $42.92, ~6.6%/yr) | 2026-12-22 |
 | IMS-268 | ~~MTW~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard (revisited 2026-12-22): debt $478M vs ~$60M owner earnings gives a negative buy price; losses 2020 and 2022 | 2026-12-22 |
@@ -1223,7 +1223,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-278 | ~~WLKP~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.94 (price $19.64, ~5.7%/yr mostly payout) | 2026-12-22 |
 | IMS-279 | ~~DAKT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $10.04 (price $14.16, ~8.5%/yr) Filing check 12-22: buy $10.04 → $10.18. | 2026-12-22 |
 | IMS-280 | ~~LEGH~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $18.50 (price $26.97, ~9%/yr) Filing check 12-22: buy $18.50 → $18.50. | 2026-12-22 |
-| IMS-281 | ~~PKOH~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard: losses 2020-22, debt $667M; no deep dive | 2026-12-22 |
+| IMS-281 | ~~PKOH~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Too hard (revisited 2026-12-22): debt $667M vs ~$71M owner earnings gives a negative buy price | 2026-12-22 |
 | IMS-282 | ~~CAPL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: debt $722M vs negative equity, payout above earnings 2023-25; no deep dive | 2026-12-22 |
 | IMS-283 | ~~PKE~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy $12.88 vs $25.28, ~0%/yr | 2026-12-22 |
 | IMS-284 | ~~YORW~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $10.78 vs $30.44, ~3.4%/yr | 2026-12-22 |
@@ -2361,7 +2361,7 @@ Added 2026-12-22 night (IMS-292 onward): US-listed companies in Webull's industr
 | IMS-334 | ~~PANL~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk shipping; no deep dive | 2026-12-22 |
 | IMS-335 | ~~OI~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2023 (-$103M), 2024 (-$106M), 2025 (-$129M); TTM EPS -7.7972; no deep dive | 2026-12-22 |
 | IMS-336 | ~~ULH~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: $678M debt, capex above depreciation, 2025 loss of $100M; no deep dive | 2026-12-22 |
-| IMS-337 | ~~HMH~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: too hard; no deep dive | 2026-12-22 |
+| IMS-337 | ~~HMH~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: drilling equipment tied to rig activity, only 4 years of figures with a 2022 loss, most of the equity held by other owners | 2026-12-22 |
 | IMS-338 | ~~NRGV~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$24M), 2021 (-$31M), 2022 (-$78M), 2023 (-$98M), 2024 (-$136M), 2025 (-$104M); TTM EPS -0.6339; no deep dive | 2026-12-22 |
 | IMS-339 | ~~BW~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020 (-$10M), 2022 (-$23M), 2023 (-$197M), 2024 (-$60M), 2025 (-$36M); no deep dive | 2026-12-22 |
 | IMS-340 | ~~KOP~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: debt $888M vs ~$100M owner earnings, $216M Q2 2026 charge; no deep dive | 2026-12-22 |

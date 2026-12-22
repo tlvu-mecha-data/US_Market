@@ -10955,3 +10955,7 @@ HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consum
 - ARES: buy $91.80 → $73.95 (price $131.76, ~10%/yr). Realized income leaves out equity compensation ($741M in FY2025); now deducted (~$350M after tax).
 - KKR: buy $77.75 → $69.97 (price $93.78, ~13%/yr). Adjusted net income may leave out part of $722M stock pay; deducted ~$560M after tax to be safe. TODO: confirm in the 10-Q.
 - Lesson: company "adjusted" or "realized" income at alternative managers often excludes stock pay; check before using it as owner earnings.
+
+## 2026-12-22 — More too hard names revisited (Duet)
+- Now Watch: TDW $11.72 ($71.48), MLKN $1.26 ($13.10, ~7%/yr; guidance cut Dec 16), INVX $13.01 ($21.74, ~5%/yr), VTOL $7.17 ($40.08), CTRI $3.70 ($25.40). Their too_hard.md rows removed.
+- Still too hard: PKOH (negative buy price from debt). HMH reason reworded.
