@@ -9720,3 +9720,6 @@ BYND (Beyond Meat, Inc.). Too hard: Sales falling since 2021; operating losses b
 
 ## 2026-12-22 — MED — Too hard (Duet, loss-making staples pass)
 MED (Medifast, Inc.). Too hard: Sales down ~80% since 2022 and still losing money; trades below its ~$173M cash, but value depends on what management does with it. Not valued. Source: Webull. Details: industries/food_household/MED/.
+
+## 2026-12-22 — ZVIA — Too hard (Duet, loss-making staples pass)
+ZVIA (Zevia PBC). Too hard: Losses every year since listing; sales flat since 2022. Not valued. Source: Webull. Details: industries/beverages/ZVIA/.
