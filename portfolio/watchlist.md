@@ -76,6 +76,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CACC](../industries/consumer_finance/CACC/research.md) | consumer_finance | headwind | $454.08 | 2026-12-21 | $575.55 | **$307.45** | 47.7% above | 9.9% | 25.5% | — | P/B 3.31x | 2026-12-21 |
 |  | [PCAR](../industries/autos/PCAR/research.md) | autos | headwind | $103.51 | 2026-12-21 | $108.38 | **$69.93** | 48.0% above | 8.4% | 23.7% | 13.3% | EV/OE 15.1x | 2026-12-21 |
 |  | [LRN](../industries/business_services/LRN/research.md) | business_services | neutral | $83.20 | 2026-12-21 | $106.45 | **$56.03** | 48.5% above | 9.6% | 19.6% | 33.5% | EV/OE 11.5x | 2026-12-21 |
+|  | [PODD](../industries/medical_devices/PODD/research.md) | medical_devices | tailwind | $142.37 | 2026-12-21 | $161.37 | **$95.60** | 48.9% above | 11.0% | 24.9% | 19.2% | EV/OE 26.1x | 2026-12-22 |
 |  | [IDT](../industries/telecom_cable/IDT/research.md) | telecom_cable | headwind | $79.14 | 2026-12-21 | $90.98 | **$53.00** | 49.3% above | 9.0% | 26.3% | -4.4% | EV/OE 19.3x | 2026-12-21 |
 |  | [DHI](../industries/homebuilders/DHI/research.md) | homebuilders | neutral | $128.23 | 2026-12-21 | $157.93 | **$85.77** | 49.5% above | 10.0% | 21.5% | -6.1% | EV/OE 11.6x | 2026-12-21 |
 |  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $103.72 | 2026-12-21 | $101.64 | **$68.94** | 50.4% above | 8.1% | 21.9% | 39.9% | EV/OE 20.5x | 2026-12-21 |

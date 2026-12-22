@@ -2955,3 +2955,10 @@ Format:
 - ROE on start-of-year book 37-60% 2018-24; ~24% now after shares issued for Commonwealth. 20c test fails per share (~11-17c).
 - Main risk: interest on client cash falls with rates and faces legal pressure. CEO replaced late 2024 over conduct [Reference].
 - Numbers: Webull copy of 10-K figures (SEC EDGAR blocked here). Write-up: industries/asset_managers_brokers/LPLA/.
+## 2026-12-22 — PODD (Insulet) — Watch at $95.60 (Duet)
+
+- Decision: Watch. Buy price $95.60 (20%-a-year price; intrinsic ~$161 less 30% = $113). Price $142.37 (2026-12-21); ~11%/yr.
+- Why: tubeless insulin pump leader, revenue ~23%/yr, op. margin 18% and rising, passes 20c (~25c on retained profits).
+  Shares halved after the Aug 2026 guidance cut on type 2 drop-out; competition from other tubeless pumps.
+- Method: unlevered OE ~$400m (TTM op. income after tax + D&A − maintenance capex), EV $10.4B (26x). Webull.
+- Review on: Q4 2026 results and 2027 guide (Feb 2027).

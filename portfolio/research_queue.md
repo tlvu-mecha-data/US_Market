@@ -954,8 +954,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
 | HCS-01 | ~~TEVA~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.08 (high risk; generous case $14.89; price $39.70) | 2026-12-22 |
-| HCS-02 | PODD | medical_devices | tailwind | Duet | in progress | Health care and staples mid/small lane, no deep dive yet: Insulet Corp; S&P 500 but not on the S&P 500 lane list, so taken here | 2026-12-22 |
-| HCS-03 | MDLN | medical_devices | tailwind | Duet | open | Health care and staples mid/small lane, no deep dive yet: Medline Inc.; 2025 IPO, not on the S&P 500 lane list | 2026-12-22 |
+| HCS-02 | ~~PODD~~ | medical_devices | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $95.60 (price $142.37, ~11%/yr) | 2026-12-22 |
+| HCS-03 | MDLN | medical_devices | tailwind | Duet | in progress | Health care and staples mid/small lane, no deep dive yet: Medline Inc.; 2025 IPO, not on the S&P 500 lane list | 2026-12-22 |
 | HCS-04 | ONC | pharma_biotech | neutral | Duet | open | Health care and staples mid/small lane, no deep dive yet: Beone Medicines Ltd.; not in S&P 500 or 400, no lane had it | 2026-12-22 |
 | HCS-05 | RPRX | pharma_biotech | neutral | Duet | open | Health care and staples mid/small lane, no deep dive yet: Royalty Pharma Plc; not in S&P 500 or 400, no lane had it | 2026-12-22 |
 | HCS-06 | ICLR | life_science_tools | neutral | Duet | open | Health care and staples mid/small lane, no deep dive yet: Icon Plc; foreign filer, not in S&P 500 or 400, no lane had it | 2026-12-22 |

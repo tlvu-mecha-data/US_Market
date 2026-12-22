@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | 2019-2025 mostly negative (GAAP losses 6 of 7 years); 2025 26% on a shrunken $5.4B base; 5-yr avg −4.5% |
 | $ earned per $1 retained | **n/a, fails**: retained earnings fell from −$7.0B (2019) to −$13.8B (2025); nothing kept to test |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/KZ8JcBSWLzwkBpDuEBuMs5
+
 > Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
 > Deep dive in Duet (2026-12-22), lean pass. Numbers: Webull annual 2018-2025 and quarters to Q3 2026; Q3 2026 revenue,
 > debt, cash and 2026 outlook checked against Teva's Q3 2026 results release (8-K, 2026-11-03) and match.

@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PODD"
+name: "Insulet Corporation"
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # one product (Omnipod); type 2 rollout disappointed (Aug 2026 guidance cut, shares -20% in a day);
+                           # tubeless pump competition coming; reimbursement through pharmacy channel
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Q2 2026 results and guidance cut from Simply Wall St coverage (2026-08-06) [Reference]; Webull price"
+notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). S&P 500 member that the S&P 500 lane did not list. Owner earnings = after-tax operating income + D&A - maintenance capex (growth capex for new plants excluded, ~half of capex). Stock pay already a cost in operating income."
+
+market:
+  price: 142.37            # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 69.5   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 19.1
+  long_term_debt: 943.0
+  lease_liabilities: 0
+  cash: 584.4
+  short_term_investments: 0
+  operating_cash_needed: 150   # [Guess] ~5% of revenue
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 738.2, net_income: 11.6, dividends: 0, buybacks_net: 34.5, equity_end: 75.9, d_and_a: 27.9, capex: 170.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 904.4, net_income: 6.8, dividends: 0, buybacks_net: -509.2, equity_end: 603.6, d_and_a: 55.4, capex: 166.5, sbc: , interest_expense: 2.6, other_adjustments: 0}
+  - {year: 2021, revenue: 1098.8, net_income: 16.8, dividends: 0, buybacks_net: -23.5, equity_end: 556.3, d_and_a: 57.4, capex: 122.7, sbc: , interest_expense: 21.5, other_adjustments: 0}
+  - {year: 2022, revenue: 1305.3, net_income: 4.6, dividends: 0, buybacks_net: -16.3, equity_end: 476.4, d_and_a: 63.2, capex: 157.3, sbc: , interest_expense: 34.2, other_adjustments: 0}
+  - {year: 2023, revenue: 1697.1, net_income: 206.3, dividends: 0, buybacks_net: -26.9, equity_end: 732.7, d_and_a: 72.8, capex: 109.2, sbc: , interest_expense: 49.9, other_adjustments: 0}
+  - {year: 2024, revenue: 2071.6, net_income: 418.3, dividends: 0, buybacks_net: -20.1, equity_end: 1211.6, d_and_a: 80.8, capex: 134.0, sbc: , interest_expense: 47.1, other_adjustments: 0}
+  - {year: 2025, revenue: 2708.1, net_income: 247.1, dividends: 0, buybacks_net: -138.9, equity_end: 1515.2, d_and_a: 90.4, capex: 219.4, sbc: , interest_expense: 50.8, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400   # UNLEVERED. TTM Q3 2026 operating income $588m x (1 - 21% tax) = $464m + D&A $105m - maintenance
+                                   # capex ~$170m (TTM capex $299m, about half for new capacity) = ~$400m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15                 # [Inference] revenue +20-22% in 2026, slowing; margin still rising
+  growth_6_10: 0.09
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.25          # [Inference] ~25c per $1 retained 2020-2025
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess] still growing ~10% at year 5
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
