@@ -532,7 +532,6 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SSNC](../industries/software/SSNC/research.md) | software | tailwind | $81.28 | 2026-12-22 | $82.76 | **$40.68** | 99.8% above | 8.2% | 11.8% | 17.0% | EV/OE 17.6x | 2026-12-22 |
 |  | [MS](../industries/asset_managers_brokers/MS/research.md) | asset_managers_brokers | neutral | $168.21 | 2026-12-18 | $120.25 | **$84.18** | 99.8% above | 4.4% | 12.8% | 16.6% | P/B 2.25x | 2026-12-19 |
 |  | [ARTNA](../industries/utilities/ARTNA/research.md) | utilities | tailwind | $31.41 | 2026-12-19 | $20.94 | **$15.71** | 100.0% above | 8.6% | 8.9% | 9.2% | P/B 1.25x | 2026-12-22 |
-|  | [BDC](../industries/materials/BDC/research.md) | materials | tailwind | $105.56 | 2026-12-19 | $138.68 | **$52.73** | 100.2% above | 10.6% | 19.4% | 9.6% | EV/OE 13.9x | 2026-12-22 |
 |  | [WY](../industries/real_estate/WY/research.md) | real_estate | neutral | $18.72 | 2026-12-22 | $18.22 | **$9.35** | 100.3% above | 8.5% | — | -7.3% | EV/OE 15.0x | 2026-12-22 |
 |  | [PLPC](../industries/building_construction/PLPC/research.md) | building_construction | tailwind | $269.59 | 2026-12-19 | $198.62 | **$134.51** | 100.4% above | 2.5% | 12.1% | -0.7% | EV/OE 23.9x | 2026-12-22 |
 |  | [LAMR](../industries/real_estate/LAMR/research.md) | real_estate | neutral | $151.74 | 2026-12-19 | $109.01 | **$75.69** | 100.5% above | 6.7% | 39.0% | — | EV/OE 20.3x | 2026-12-22 |
@@ -598,6 +597,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SCHW](../industries/asset_managers_brokers/SCHW/research.md) | asset_managers_brokers | neutral | $92.78 | 2026-12-18 | $63.89 | **$44.72** | 107.5% above | 5.4% | 14.0% | 46.9% | P/B 3.11x | 2026-12-19 |
 |  | [FLS](../industries/industrial_machinery/FLS/research.md) | industrial_machinery | tailwind | $82.75 | 2026-12-19 | $65.29 | **$39.88** | 107.5% above | 4.9% | 11.2% | 68.4% | EV/OE 21.5x | 2026-12-22 |
 |  | [VSEC](../industries/business_services/VSEC/research.md) | business_services | tailwind | $206.54 | 2026-12-19 | $158.25 | **$99.51** | 107.6% above | 5.1% | 3.8% | -25.0% | EV/OE 27.7x | 2026-12-22 |
+|  | [BDC](../industries/materials/BDC/research.md) | materials | tailwind | $105.56 | 2026-12-19 | $137.08 | **$50.85** | 107.6% above | 10.3% | 19.4% | 9.6% | EV/OE 14.0x | 2026-12-22 |
 |  | [PEG](../industries/utilities/PEG/research.md) | utilities | tailwind | $73.77 | 2026-12-21 | $50.76 | **$35.53** | 107.6% above | 6.0% | — | 3.1% | P/B 2.12x | 2026-12-22 |
 |  | [DMLP](../industries/energy/DMLP/research.md) | energy | neutral | $25.54 | 2026-12-19 | $17.56 | **$12.29** | 107.8% above | 3.3% | 56.5% | — | EV/OE 14.7x | 2026-12-22 |
 |  | [MSA](../industries/industrial_machinery/MSA/research.md) | industrial_machinery | neutral | $183.06 | 2026-12-21 | $158.92 | **$88.07** | 107.9% above | 4.9% | 16.9% | 68.0% | EV/OE 23.6x | 2026-12-22 |
