@@ -7847,3 +7847,10 @@ Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnin
 - Write-up: industries/software/CLBT/.
 
 Watch, buy price $6.48 vs $20.98 (Dec 21 close, per ADR). Mid-cycle unlevered owner earnings ~$3.4B. EV $53B, 15.6x. Exit 10x, MOS 30%. Intrinsic $16.24. Expected ~1.7%/yr. H1 2026 underlying NPAT $1.33B; gearing 20.6%; Scarborough first LNG Q4 2026.
+
+
+## 2026-12-22 — PTON: Watch at $2.69
+
+- Decision: **Watch**, buy price $2.69 (20%/yr price; intrinsic $4.80, 40% MOS $2.88). Price $5.93 (Dec 21 close), ~2%/yr expected.
+- Why: cost cuts made it profitable (TTM operating profit ~$236M) and cash $1.34B covers $1.30B debt, but sales still shrink ~2% a year and profit is only three quarters old.
+- Plain-English doc: pending (Claude Docs daily limit).

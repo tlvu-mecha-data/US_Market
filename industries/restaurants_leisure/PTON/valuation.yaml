@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PTON"
+name: "Peloton Interactive, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # sales still shrinking; only profitable for ~3 quarters; heavy stock pay; ~$5.4B of past losses
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (years end 30 June), quarters to Q1 FY2027 (30 Sep 2026), balance sheet Q1 FY2027, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Connected-fitness bikes, treadmills and app subscriptions; most gross profit now from subscriptions [Reference]. Sales $4.0B (FY2021) to $2.45B (FY2026), still falling ~2% a year. Cost cuts turned operating profit positive in FY2026 ($161M) and $116M in Q1 FY2027 alone. Large non-cash costs (mostly stock pay, ~$300M/yr non-cash items in cash flow) are already in GAAP operating profit. Diluted average 525M in Q1 FY2027 includes convertible notes counted as shares; we use ~455M (445.6M outstanding plus options) and keep the full $1.3B debt to avoid counting the notes twice [Inference]. Equity negative (blank)."
+
+market:
+  price: 5.93              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 455    # see notes
+
+balance_sheet:
+  period: "Q1 FY2027 (30 Sep 2026)"
+  short_term_debt: 10
+  long_term_debt: 1289
+  lease_liabilities: 0
+  cash: 1342
+  short_term_investments: 0
+  operating_cash_needed: 200  # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 4022, net_income: -189, dividends: 0, buybacks_net: -58, equity_end: , d_and_a: 64, capex: 252, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2022, revenue: 3582, net_income: -2828, dividends: 0, buybacks_net: -1303, equity_end: , d_and_a: 143, capex: 337, sbc: , interest_expense: 73, other_adjustments: 753}
+  - {year: 2023, revenue: 2800, net_income: -1262, dividends: 0, buybacks_net: -80, equity_end: , d_and_a: 124, capex: 82, sbc: , interest_expense: 64, other_adjustments: 334}
+  - {year: 2024, revenue: 2701, net_income: -552, dividends: 0, buybacks_net: -41, equity_end: , d_and_a: 109, capex: 20, sbc: , interest_expense: 77, other_adjustments: 70}
+  - {year: 2025, revenue: 2491, net_income: -119, dividends: 0, buybacks_net: -8, equity_end: , d_and_a: 90, capex: 9, sbc: , interest_expense: 79, other_adjustments: 98}
+  - {year: 2026, revenue: 2446, net_income: 63, dividends: 0, buybacks_net: -4, equity_end: , d_and_a: 57, capex: 10, sbc: , interest_expense: 98, other_adjustments: 53}
+
+assumptions:
+  normalized_owner_earnings: 200   # UNLEVERED [Inference]. Operating profit ~$230M (TTM ~$236M) x 0.79 after a normal tax = ~182,
+                                   # + D&A ~$57M - capex ~$20M (above recent ~$10M) - a cushion. Stock pay already in operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.00                 # [Inference] sales still shrinking slowly
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
