@@ -6078,3 +6078,7 @@ Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B
   2025 short-seller allegations [Reference, unverified], 2022 near-failure; profit leans on loan-sale gains. ~51x unlevered owner
   earnings (~$1.8B); generous-case intrinsic ~$76, reference buy ~$46.
 - Research: `industries/retail/CVNA/`.
+## 2026-12-22 — EVER (EverQuote) — Watch, buy price $19.39 (Duet)
+- Price $28.67 (Webull 2026-12-22). Mid-cycle owner earnings ~$58M; EV ~$0.86B (~15x); no debt. Expected ~7%/yr.
+- Main risk: car insurers cutting ad budgets as in 2022-23. High risk, 40% MOS.
+- Write-up: industries/internet_platforms/EVER/.
