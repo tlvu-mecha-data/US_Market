@@ -1103,8 +1103,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M147 | ~~VEON~~ | telecom_cable | see industry | Duet | done | Watch, buy $4.21 vs $75.71 (~0.6%/yr) | 2026-12-22 |
 | M148 | ~~TEO~~ | telecom_cable | see industry | Duet | done | Too hard: hyperinflation accounts | 2026-12-22 |
 | M149 | JOYY | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; JOYY Inc., $4.12B | 2026-12-22 |
-| M150 | TKC | telecom_cable | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; TURKCELL ILETISIM HIZMETLERI A S, $3.51B | 2026-12-22 |
-| M151 | PHI | telecom_cable | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; PLDT Inc., $3.22B | 2026-12-22 |
+| M150 | ~~TKC~~ | telecom_cable | see industry | Duet | done | Too hard: hyperinflation accounts | 2026-12-22 |
+| M151 | PHI | telecom_cable | see industry | Duet | in progress | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; PLDT Inc., $3.22B | 2026-12-22 |
 | M152 | CLBT | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Cellebrite DI Ltd., $2.99B | 2026-12-22 |
 | M153 | MNDY | software | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; monday.com Ltd., $2.84B | 2026-12-22 |
 | M154 | ATHM | it_services | see industry | Duet | open | Foreign company listed in the US, profitable on Webull TTM; no deep dive yet; Autohome Inc., $2.65B | 2026-12-22 |

@@ -7817,3 +7817,7 @@ Watch, buy price $32.79 vs $60.88 (Dec 21 close). Parent-level owner earnings ~$
 ## 2026-12-22 — SLVM — Too hard; shrinking paper demand, profit down by half, net debt ~6x owner earnings; 20%-a-year price below zero ($34.99)
 - Europe mills written down $275M and being handed to a buyer for a share of future payouts (Q3 2026 10-Q).
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — TKC — Too hard (Duet)
+- TKC: Too hard (hyperinflation accounts); possibly cheap at ~8x earnings.
+- Revisit: Turkish inflation below ~15% for two years, or a filing-based dollar bridge of cash flow, capex and debt.
