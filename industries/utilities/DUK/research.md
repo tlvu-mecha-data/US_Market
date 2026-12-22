@@ -15,6 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, S&P 500 utilities lane. Valued like WEC and SO. Webull FY2019–25; Duke Q3 2026 earnings
 > release (8-K). SEC EDGAR companyfacts not used.
+> Plain-English write-up for Murphy (Claude Doc "Duke Energy (DUK) deep dive"): https://claude.ai/artifact/ATtnczQpJiK1K8dP8B9d57
 
 ## 0. Thesis summary
 

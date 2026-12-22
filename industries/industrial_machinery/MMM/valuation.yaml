@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "MMM"
+name: "3M Company"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # PFAS and earplug litigation payments for a decade, open PFAS personal-injury and state claims, low growth; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; 3M Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 20, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $6.6B (+1.0%; adjusted organic +3.3%), GAAP EPS $2.63, adjusted EPS $2.50 (+12%), adjusted operating margin 26.2%, adjusted FCF $1.2B; net pre-tax litigation/PFAS-exit cash payments ~$1.0B in Q3, $2.0B YTD. FY2026 guide raised: adjusted organic growth >3.5%, adjusted EPS $9.10-9.15, adjusted FCF ~$4.8B. Cash returned 9M 2026 $4.4B. Cash $4.8B + $0.3B securities, debt $15.0B (30 Sep 2026). Solventum (health care) spun off Apr 2024."
+
+market:
+  price: 185.23
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 525      # 516.7M outstanding + options
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2439
+  long_term_debt: 12558
+  lease_liabilities: 9000     # used for the after-tax PV of remaining PFAS water-utility and earplug settlement payments [Inference]
+  cash: 4835
+  short_term_investments: 310
+  operating_cash_needed: 1500
+  minority_interest: 1013
+  non_operating_assets: 0
+
+# history: Webull. 2019-2021 include the health care business spun off in 2024; 2023 has the $14.8B PFAS/earplug charges.
+history:
+  - {year: 2019, revenue: 32136, net_income: 4517, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 32184, net_income: 5449, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 35355, net_income: 5921, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 26161, net_income: 5777, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 24610, net_income: -6995, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 24575, net_income: 4173, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 24948, net_income: 3250, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5000  # [Inference] unlevered: adjusted EPS ~$9.12 x 525M = ~$4.8B, + after-tax interest ~$0.3B, less ~$0.1B
+                                   # recurring "special" items; FY2026 adjusted FCF ~$4.8B (before litigation payments, counted as debt).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.20
+  growth_1_5: 0.05                 # [Inference] organic +3-4% plus margin gains
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
