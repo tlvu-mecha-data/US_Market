@@ -6325,3 +6325,10 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $35.59 (Webull 2026-12-22). Owner earnings ~$110M; EV ~$1.14B (~10x); $550M debt. Expected ~3%/yr.
 - ~40% margins, flat-to-shrinking fax revenue. Main risk: faster fax decline while debt must be refinanced.
 - Write-up: industries/software/CCSI/.
+
+## 2026-12-22 — BNS (Bank of Nova Scotia) — Watch at $42.76 (Duet)
+
+- Decision: Watch. Buy price $42.76. Price $79.03; ~5.8/yr expected.
+- Why: ROE ~11%, profit flat since 2021.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
