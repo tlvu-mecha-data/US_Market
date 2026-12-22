@@ -10726,3 +10726,24 @@ H1 2026 6-K: operating income $43.3M, double H1 2025. Normal operating profit se
 - Review on: next annual results (early 2027).
 ## 2026-12-22 — BIO (Bio-Rad) — Watch at $236.53 (Duet lane)
 - Price $358.75; Sartorius stake ~$5.2bn after tax covers over half the value; core ~18x owner earnings ~$230m; margins falling. ~2%/yr.
+
+## 2026-12-22 — AA — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Alcoa: aluminum and alumina, bauxite mines; ~$9.5B at $36.11 (Dec 21). Net income summed over 2019-2025 was a loss of about $420M (-$1,125M, -$170M, +$429M, -$123M, -$651M, +$60M, +$1,157M; Webull annual statements), and 2025 profit included ~$851M of non-operating gains. Long-term liabilities other than debt (pensions, mine closing) are ~$3.3B. A producer that loses money across a cycle fails the low-cost test for cyclicals. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — NN — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+NextNav: 3D positioning and spectrum plans; ~$1.6B; almost no revenue, losses (Webull). Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — OUST — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Ouster: lidar sensors; ~$2.2B; losses every year (Webull). Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — RAL — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Ralliant: test and measurement business spun off from Fortive in mid-2025; ~$8.8B. One year as a listed company, with a ~$1.2B write-down (EPS TTM -$10.52; Webull). Too hard until there are a few annual reports of its own. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — SOC — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Sable Offshore: restarting an offshore California oil field; shares $0.64 after a collapse from $19; losses, legal and permit fights (Webull). Too hard. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — SYM — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Symbotic: warehouse robots, mostly for Walmart; ~$20.6B on all share classes. Losses or near-zero profit every year (EPS TTM $0.21, P/E ~160; Webull); one customer is most of revenue. Too hard: no record of profit to value. Market value from Webull snapshot, Dec 22, 2026.
+
+## 2026-12-22 — VECO — Too hard (Duet, industrials/materials/energy/utilities lane, eighth pass US over $1B)
+Veeco: chip and thin-film equipment; ~$2.2B; profit fell to EPS TTM $0.40 (P/E ~90; Webull) and it agreed an all-stock merger with Axcelis [Reference]. Too hard until the combined company reports. Market value from Webull snapshot, Dec 22, 2026.

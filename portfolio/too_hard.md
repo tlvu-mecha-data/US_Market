@@ -1047,3 +1047,10 @@ by the screening code; move one here when a person has looked at it.
 | ELPC | utilities | 2026-12-22 | Data out of date | Copel (Brazil): Webull figures end at Q3 2025, in reais; profit 2019-24 BRL 1.1-5.0B (Webull, Duet) | Current filings in hand |
 | NSP | business_services | 2026-12-22 | Profit collapsed | Insperity: profit 2020-25 $138M, 124, 179, 171, 91, -7; last four quarters about zero; dividend above earnings (Webull, Duet) | Profit back above ~$100M |
 | GOLD | materials | 2026-12-22 | Commodity-driven profit | Gold.com (A-Mark): EPS FY2021-26 $8.90, 5.45, 6.34, 2.84, 0.71, 3.02; $1.1B short-term debt funds bullion stock (Webull, Duet) | Not for this method |
+| AA | materials | 2026-12-22 | losses over the cycle | Alcoa: aluminum and alumina, bauxite mines (Duet, Webull) | revisit after a full cycle of profits |
+| NN | aerospace_defense | 2026-12-22 | no revenue | NextNav: 3D positioning and spectrum plans (Duet, Webull) | revisit not expected |
+| OUST | industrial_machinery | 2026-12-22 | losses | Ouster: lidar sensors (Duet, Webull) | revisit after two profitable years |
+| RAL | industrial_machinery | 2026-12-22 | short record | Ralliant: test and measurement business spun off from Fortive in mid-2025 (Duet, Webull) | revisit after 2-3 annual reports |
+| SOC | energy | 2026-12-22 | distress | Sable Offshore: restarting an offshore California oil field (Duet, Webull) | revisit not expected |
+| SYM | industrial_machinery | 2026-12-22 | thin profit, short record | Symbotic: warehouse robots, mostly for Walmart (Duet, Webull) | revisit after three profitable years |
+| VECO | industrial_machinery | 2026-12-22 | big merger | Veeco: chip and thin-film equipment (Duet, Webull) | revisit after the merger closes |
