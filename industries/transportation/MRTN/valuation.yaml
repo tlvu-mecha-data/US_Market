@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] mid-cycle net income ~60 (2020-25: 70, 85, 110, 70, 27, 17; TTM ~13) with truck and trailer
+# replacement taken as equal to depreciation (~$110-124M). No debt and $92M cash.
+ticker: MRTN
+name: Marten Transport, Ltd.
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Temperature-controlled truckload carrier
+  (food and other goods that must stay cold), plus dedicated, intermodal and brokerage [Reference]. Profit fell from $110M
+  (2022) to $17M (2025) in the freight downturn [Fact]. No debt.
+market:
+  price: 11.77
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 81.6
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 92
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 974, net_income: 85, dividends: 13, buybacks_net: 0, equity_end: 640, d_and_a: 109, capex: 0, sbc: 0}
+- {year: 2022, revenue: 1264, net_income: 110, dividends: 20, buybacks_net: 0, equity_end: 730, d_and_a: 118, capex: 0, sbc: 0}
+- {year: 2023, revenue: 1131, net_income: 70, dividends: 20, buybacks_net: 0, equity_end: 775, d_and_a: 124, capex: 0, sbc: 0}
+- {year: 2024, revenue: 964, net_income: 27, dividends: 20, buybacks_net: 0, equity_end: 775, d_and_a: 119, capex: 0, sbc: 0}
+- {year: 2025, revenue: 884, net_income: 17, dividends: 20, buybacks_net: 0, equity_end: 770, d_and_a: 112, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 60
+  normalize_years: 1
+  maintenance_capex_factor: 0.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

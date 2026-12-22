@@ -9016,3 +9016,9 @@ KWR (Quaker Houghton, metalworking fluids). Buy $44.77 vs $142.90 (Dec 21 close)
 - Price $11.74 (Webull 2026-12-22). Hotel REIT; value ~$5.88 vs price; debt makes the 20% price negative. Expected ~0%/yr.
 - Main risk: a travel slowdown while wages keep rising.
 - Write-up: industries/real_estate/RLJ/.
+
+## 2026-12-22 — MLKN, DEC — Too hard; no deep dive (Duet)
+- MLKN ($13.10): losses FY2022 and FY2025, debt $1.29B. DEC ($12.55): gas wells, losses 2021, 2022 and 2024.
+
+## 2026-12-22 — MRTN — Watch, buy price $7.48 (Duet)
+- Price $11.77 (Dec 19 close), ~7%/yr if profit returns to mid-cycle. No debt; profit down from $110M (2022) to $17M (2025). Details: `industries/transportation/MRTN/`.
