@@ -3279,3 +3279,11 @@ Format:
 ## 2026-12-22 — APP — Watch, buy price $400.35
 - Biggest risk: Ad platform rules, data-practice questions, growth must stay high
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — ELV (Elevance Health) — Watch at $168.95 (Duet)
+
+- Decision: Watch. Buy price $168.95 (20%-a-year price; intrinsic $455.06 less 40% is $273.03). Price $378.87 (2026-12-21); ~7%/yr expected.
+- Why: Blue Cross scale and Carelon growth; 2026 adjusted EPS guide raised to >= $29; but ROE down from ~17% to ~14%, 20c fails
+  (10c tool, ~8c per share), $935M CMS risk-adjustment accrual, Medicaid and Medicare Advantage members falling.
+- Method: unlevered OE ~$7.0B; EV $113B = 16.2x; growth 7%/5%, exit 13x, MOS 40% (high risk, like UNH and CI). Webull + Q3 2026 8-K.
+- Review on: Q4 2026 results and 2027 guide (late Jan 2027).
+- Plain-English doc: TODO (daily Doc limit reached 2026-12-22).

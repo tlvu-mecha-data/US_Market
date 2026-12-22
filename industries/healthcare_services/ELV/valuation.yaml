@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ELV"
+name: "Elevance Health, Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # thin insurance margins, Medicaid and Medicare Advantage rates set by government, CMS risk-adjustment claim ($935M accrual 2026), ACA subsidy changes; MOS 40% (same as UNH, CI)
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K, sec.gov stored copy, Oct 21, 2026); Webull close 2026-12-21. Equity = Webull book value per share x shares."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: operating revenue 50.4B (+0.7%), GAAP EPS $6.27 (+17.9%), adjusted $6.99 (+15.9%), benefit expense ratio 90.6% (-70 bp). 2026 guide raised: GAAP EPS at least $22.00, adjusted at least $29.00, operating cash flow at least $6.5B. Medical members 44.9M (-1.1%); Medicaid 8.2M (-4.9%), Medicare Advantage 1.9M (-15.5%), ACA 1.35M. Carelon Q3 revenue 19.3B (+5%), operating gain 0.9B (+17%). 9M 2026 includes $935M accrual on a CMS notice about historical risk-adjustment data. 9M buybacks 1.69B, dividends 1.12B. 30 Sep 2026: debt 30.8B, cash 10.3B (mostly in regulated subsidiaries), parent cash ~2.4B."
+
+market:
+  price: 378.87
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 217.6   # 216.1m outstanding 30 Sep 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 375
+  long_term_debt: 30382
+  lease_liabilities: 0
+  cash: 10348
+  short_term_investments: 0
+  operating_cash_needed: 10348  # [Inference] cash sits in regulated insurers; none counted as excess (as for UNH, CI)
+  minority_interest: 113
+  non_operating_assets: 0       # investment portfolio ($40.2B) backs medical reserves, not counted
+
+# history: Webull. equity_end ~ book value per share x diluted shares.
+history:
+  - {year: 2018, revenue: 92131, net_income: 3750, dividends: 776, buybacks_net: 261, equity_end: 28600, d_and_a: 1132, capex: 1208, sbc: , interest_expense: 728, other_adjustments: 0}
+  - {year: 2019, revenue: 104260, net_income: 4807, dividends: 818, buybacks_net: 1515, equity_end: 31900, d_and_a: 1133, capex: 1077, sbc: , interest_expense: 755, other_adjustments: 0}
+  - {year: 2020, revenue: 121867, net_income: 4572, dividends: 954, buybacks_net: 2524, equity_end: 33500, d_and_a: 1154, capex: 1021, sbc: , interest_expense: 794, other_adjustments: 0}
+  - {year: 2021, revenue: 138639, net_income: 6158, dividends: 1104, buybacks_net: 1697, equity_end: 36100, d_and_a: 1302, capex: 1087, sbc: , interest_expense: 822, other_adjustments: 0}
+  - {year: 2022, revenue: 156595, net_income: 5894, dividends: 1229, buybacks_net: 2134, equity_end: 36300, d_and_a: 1675, capex: 1152, sbc: , interest_expense: 878, other_adjustments: 0}
+  - {year: 2023, revenue: 171340, net_income: 5987, dividends: 1395, buybacks_net: 2524, equity_end: 39400, d_and_a: 1745, capex: 1296, sbc: , interest_expense: 1032, other_adjustments: 0}
+  - {year: 2024, revenue: 176810, net_income: 5980, dividends: 1508, buybacks_net: 2679, equity_end: 41400, d_and_a: 1393, capex: 1256, sbc: , interest_expense: 1239, other_adjustments: 0}
+  - {year: 2025, revenue: 199125, net_income: 5662, dividends: 1529, buybacks_net: 2526, equity_end: 44100, d_and_a: 1546, capex: 1116, sbc: , interest_expense: 1410, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7000   # UNLEVERED [Inference]. 2026 adjusted EPS guide >= $29 x 221m = ~$6.4B; less ~$0.4B for charges that recur
+                                    # (business optimization, risk-adjustment true-ups) -> ~$6.0B after interest; + after-tax interest ~$1.1B
+                                    # ($1.4-1.5B paid) = ~$7.1B; rounded to $7.0B. Capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.07                  # [Inference] premiums and Carelon growth, margin repair in Medicaid; before buybacks
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.65                # dividends ~$1.5B + buybacks ~$2.5B of ~$6B
+  holding_years: 5
+  exit_ev_oe: 13                    # [Inference] between CI (12x) and UNH (15x) exits; now ~16x
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
