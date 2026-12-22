@@ -4916,3 +4916,10 @@ Watch, buy price $189.81 vs $398.02 (Dec 21 close). Owner earnings ~$1.75B unlev
 - Biggest risk: Manufacturing slowdown; heavy stock pay
 - Write-up: see the company folder (Duet tech lane).
 Watch, buy price $32.77 vs $69.71 (Dec 21 close). Owner earnings ~$1.75B unlevered (2026 adjusted EPS $4.01-4.05, adjusted FCF ~$1.5B); EV ~$34.9B = 19.9x. Growth 5%/4%, exit 17x, MOS 30%. Expected ~6.7%/yr. 20-cent test fails (~14c). Risks: China, thin new-equipment margins, negative equity.
+## 2026-12-22 — VMI (Valmont) — Watch at $227.54 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $227.54 (20%-a-year price; intrinsic $376.17). Price $407.67 (2026-12-19); ~6.8%/yr expected.
+- Why: utility poles and structures plus irrigation; margin 7.8% -> ~14%, buybacks, 20c passes (62c); but sales flat 2022-25,
+  farm-cycle exposure.
+- Method: EV/owner earnings ~$458M; EV $8.6B = 18.8x; growth 6%, exit 15x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

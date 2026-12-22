@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 611 + 6 one-offs = 617 x (1-0.25) = ~463 + ~15 deal amortisation - ~20
+# stock pay = ~458. TTM EPS $26.95 includes a ~$60M tax benefit in Q4 2025. Capex 145 (2025) vs depreciation ~85.
+ticker: VMI
+name: Valmont Industries, Inc.
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Steel and concrete poles for power lines, lighting and traffic
+  structures, telecom towers and coatings (Infrastructure, ~3/4 of sales) and Valley center-pivot irrigation (Agriculture)
+  [Reference]. 2023 profit cut by ~$173M of write-downs [Fact]. Q3 2026 debt 756, cash 122.
+market:
+  price: 407.67
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 19.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 756
+  lease_liabilities: 0
+  cash: 122
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 9
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 2895, net_income: 141, dividends: 37, buybacks_net: 52, equity_end: 1080, d_and_a: 83, capex: 107, sbc: 0}
+- {year: 2021, revenue: 3502, net_income: 196, dividends: 41, buybacks_net: 24, equity_end: 1240, d_and_a: 93, capex: 108, sbc: 0}
+- {year: 2022, revenue: 4345, net_income: 251, dividends: 46, buybacks_net: 42, equity_end: 1380, d_and_a: 97, capex: 93, sbc: 0}
+- {year: 2023, revenue: 4175, net_income: 151, dividends: 50, buybacks_net: 358, equity_end: 1230, d_and_a: 99, capex: 97, sbc: 0}
+- {year: 2024, revenue: 4075, net_income: 348, dividends: 48, buybacks_net: 77, equity_end: 1460, d_and_a: 95, capex: 79, sbc: 0}
+- {year: 2025, revenue: 4104, net_income: 335, dividends: 52, buybacks_net: 205, equity_end: 1680, d_and_a: 89, capex: 145, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 458
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
