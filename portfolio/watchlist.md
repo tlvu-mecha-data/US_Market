@@ -920,6 +920,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NVDA](../industries/semiconductors/NVDA/research.md) | semiconductors | tailwind | $137.77 | 2026-12-17 | $85.18 | **$46.85** | 194.1% above | -3.4% | 105.9% | 172.4% | EV/OE 29.2x | 2026-12-18 |
 |  | [STZ](../industries/beverages/STZ/research.md) | beverages | neutral | $132.95 | 2026-12-21 | $113.25 | **$45.20** | 194.1% above | 4.7% | 8.7% | — | EV/OE 15.1x | 2026-12-22 |
 |  | [APA](../industries/energy/APA/research.md) | energy | neutral | $40.82 | 2026-12-21 | $36.26 | **$13.87** | 194.2% above | 3.6% | — | — | EV/OE 13.1x | 2026-12-22 |
+|  | [CQP](../industries/energy/CQP/research.md) | energy | neutral | $61.13 | 2026-12-19 | $48.73 | **$20.77** | 194.4% above | 4.6% | 293.6% | — | EV/OE 14.8x | 2026-12-22 |
 |  | [XOM](../industries/energy/XOM/research.md) | energy | neutral | $155.90 | 2026-12-21 | $97.40 | **$52.79** | 195.3% above | -4.2% | — | — | EV/OE 22.9x | 2026-12-21 |
 |  | [AHR](../industries/real_estate/AHR/research.md) | real_estate | neutral | $64.55 | 2026-12-22 | $31.15 | **$21.80** | 196.1% above | 0.8% | — | — | EV/OE 47.9x | 2026-12-22 |
 |  | [RVTY](../industries/life_science_tools/RVTY/research.md) | life_science_tools | neutral | $158.39 | 2026-12-21 | $84.22 | **$53.34** | 196.9% above | -0.8% | 9.9% | -22.1% | EV/OE 32.9x | 2026-12-22 |
