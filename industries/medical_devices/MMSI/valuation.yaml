@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MMSI"
+name: "Merit Medical Systems, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # broad line of single-use catheters, wires, sheaths, embolics and dialysis/biopsy products sold to
+                           # hospitals; margin rebuild since 2020 ("Foundations for Growth" plan); buys small product lines
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Debt = convertible notes ~$737m (2023). Owner earnings add back deal amortization (~$65m/yr [Inference], D&A $123m in 2025). TODO: split amortization from depreciation."
+
+market:
+  price: 87.06             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 60.4   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 737
+  lease_liabilities: 0
+  cash: 504
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 995, net_income: 5, dividends: 0, buybacks_net: -6, equity_end: 950, d_and_a: 92, capex: 81, sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2020, revenue: 964, net_income: -10, dividends: 0, buybacks_net: -7, equity_end: 959, d_and_a: 94, capex: 49, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2021, revenue: 1075, net_income: 48, dividends: 0, buybacks_net: -21, equity_end: 1040, d_and_a: 84, capex: 31, sbc: , interest_expense: 5, other_adjustments: 0}
+  - {year: 2022, revenue: 1151, net_income: 75, dividends: 0, buybacks_net: -20, equity_end: 1144, d_and_a: 82, capex: 45, sbc: , interest_expense: 6, other_adjustments: 0}
+  - {year: 2023, revenue: 1257, net_income: 94, dividends: 0, buybacks_net: -16, equity_end: 1202, d_and_a: 90, capex: 37, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2024, revenue: 1357, net_income: 120, dividends: 0, buybacks_net: -41, equity_end: 1379, d_and_a: 103, capex: 38, sbc: , interest_expense: 23, other_adjustments: 0}
+  - {year: 2025, revenue: 1516, net_income: 128, dividends: 0, buybacks_net: -28, equity_end: 1584, d_and_a: 123, capex: 85, sbc: , interest_expense: 21, other_adjustments: 0}
+  # buybacks_net negative = shares issued (employee stock); interest_expense = interest paid
+
+assumptions:
+  normalized_owner_earnings: 205   # UNLEVERED [Inference]. TTM op. income $218m + one-offs $14m + deal amortization ~$65m = ~$297m
+                                   # x (1 - 23%) = ~$229m + depreciation ~$58m - capex ~$80m
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.08                 # [Inference] revenue +6-8%, margin gains continuing
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 18                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

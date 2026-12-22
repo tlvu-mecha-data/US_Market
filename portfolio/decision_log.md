@@ -3820,3 +3820,6 @@ Format:
 - Thesis: leading learning app, no debt, cheap to serve users.
 - Biggest risk: growth slowing fast (+39% -> ~14%), margins falling, AI chatbots as substitutes; ~58x owner earnings.
 - Write-up: industries/software/DUOL/research.md (Duet mid/small cap tech lane).
+## 2026-12-22 — MMSI (Merit Medical) — Watch, buy price $35.06 (Duet)
+- Price $87.06 (close 2026-12-21). Unlevered owner earnings ~$205m [Inference], EV/OE ~27x. Intrinsic ~$72. Expected ~1%/yr.
+- Passes 20-cent test (~34c, low 2019 base). Main risk: hospital price pressure on disposables.
