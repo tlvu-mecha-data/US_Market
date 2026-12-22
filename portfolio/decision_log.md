@@ -6971,3 +6971,4 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - No deep dive (Duet mid/small cap lane).
 ## 2026-12-22 — PHG (Philips) — Too hard (Duet foreign lane)
 - Respironics recall: losses 2022-24, US consent decree, injury settlement; free cash flow ~EUR 0.5bn. Price $28.65.
+Watch, buy price $13.87 vs $40.82 (Dec 21 close). Mid-cycle unlevered owner earnings ~$1.5B (~$70 oil; adjusted EPS ~$3.8). EV $19.6B incl. ~$1.5B decommissioning (Inference), 13.1x. Exit 10x, MOS 35% (high risk). Intrinsic $36.26. Expected ~3.6%/yr. Q3 2026 release text not retrieved (TODO).

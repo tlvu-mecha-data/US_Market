@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "APA"
+name: "APA Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # oil and gas producer: Permian (incl. Callon, 2024), Egypt (Sinopec owns ~1/3 of the Egypt business, paid in arrears by Egypt at times), North Sea (winding down, decommissioning costs), Suriname GranMorgu with TotalEnergies; 2019-20 write-offs ~$8B; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; APA Q3 2025 results (investor site) for run-rate; Q3 2026 release not readable (TODO); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2025 at ~$67 oil: adjusted EPS $0.93, adjusted CFO $1.19B, FCF $339M, upstream capex ~$0.54-0.61B, net debt $4.01B; production ~464k boe/d reported (387k adjusted for Egypt tax barrels and minority). Q3 2026 release text not retrieved; press summaries say it beat and raised guidance for a third straight quarter, with heavier 2027 spending planned (Reference). Debt $3.30B at Q3 2026, cash $75M. Other long-term liabilities $3.78B mostly asset retirement (North Sea) - $1.5B added as debt-like (Inference). Egypt minority interest $0.93B."
+
+market:
+  price: 40.82
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 340
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3
+  long_term_debt: 3292
+  lease_liabilities: 1500         # [Inference] part of asset retirement obligations treated as debt-like (North Sea decommissioning)
+  cash: 75
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 926
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 6491, net_income: -3553, dividends: , buybacks_net: , equity_end: , d_and_a: 2680, capex: 2961, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4435, net_income: -4860, dividends: , buybacks_net: , equity_end: , d_and_a: 1772, capex: 1302, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 7985, net_income: 973, dividends: , buybacks_net: , equity_end: , d_and_a: 1360, capex: 1113, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 11075, net_income: 3674, dividends: , buybacks_net: , equity_end: , d_and_a: 1233, capex: 2398, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 8279, net_income: 2855, dividends: , buybacks_net: , equity_end: , d_and_a: 1540, capex: 2357, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 9737, net_income: 804, dividends: , buybacks_net: , equity_end: , d_and_a: 2266, capex: 2911, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8920, net_income: 1434, dividends: , buybacks_net: , equity_end: , d_and_a: 2304, capex: 2766, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500  # [Inference] mid-cycle (~$70 oil, ~$3.50 gas), unlevered: adjusted EPS ~$3.8 × 340M ≈ $1.3B (FCF ~$1.3-1.4B
+                                   # a year at Q3 2025 run-rate) + ~$0.2B after-tax interest. Already after the Egypt minority share.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.30
+  growth_1_5: 0.02                 # [Inference] Permian flat, Egypt gas growth, Suriname first oil ~2028, North Sea decline
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
