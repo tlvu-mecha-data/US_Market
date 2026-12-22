@@ -1,0 +1,105 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SUI
+name: Sun Communities, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS -$6.20 (write-downs; TODO: check Q3 2026 10-Q for the cause). Owner earnings [Inference] ~$880m before interest = ~$5.9 AFFO per unit x ~124m shares and units + ~$150m interest on the $3.8bn
+  of debt left after selling Safe Harbor Marinas in 2025. Operating cash flow per share $3.30 (2016) to $7.00 (2025).'
+market:
+  price: 119.74
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 124
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.26
+  dividends: 2.6
+  buybacks_net: null
+  equity_end: 32.27
+- year: 2017
+  revenue: null
+  net_income: 0.85
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 33.15
+- year: 2018
+  revenue: null
+  net_income: 1.29
+  dividends: 2.84
+  buybacks_net: null
+  equity_end: 36.46
+- year: 2019
+  revenue: null
+  net_income: 1.8
+  dividends: 3.0
+  buybacks_net: null
+  equity_end: 41.54
+- year: 2020
+  revenue: null
+  net_income: 1.35
+  dividends: 3.16
+  buybacks_net: null
+  equity_end: 53.53
+- year: 2021
+  revenue: null
+  net_income: 3.3
+  dividends: 3.32
+  buybacks_net: null
+  equity_end: 59.61
+- year: 2022
+  revenue: null
+  net_income: 1.97
+  dividends: 3.52
+  buybacks_net: null
+  equity_end: 64.62
+- year: 2023
+  revenue: null
+  net_income: -1.73
+  dividends: 3.72
+  buybacks_net: null
+  equity_end: 59.03
+- year: 2024
+  revenue: null
+  net_income: 0.7
+  dividends: 3.76
+  buybacks_net: null
+  equity_end: 57.63
+- year: 2025
+  revenue: null
+  net_income: 10.9
+  dividends: 8.32
+  buybacks_net: null
+  equity_end: 58.4
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3776
+  lease_liabilities: 0
+  cash: 699
+  short_term_investments: 0
+  minority_interest: 73
+assumptions:
+  normalized_owner_earnings: 880
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

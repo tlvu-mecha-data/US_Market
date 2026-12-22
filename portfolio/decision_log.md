@@ -3575,3 +3575,8 @@ Format:
 - Thesis: standard infrastructure engineering software, ~90% recurring, margins rising; public infrastructure tailwind.
 - Biggest risk: ~37x owner earnings; $1.16B convertible debt; family-controlled.
 - Write-up: industries/software/BSY/research.md (Duet mid/small cap tech lane).
+
+## 2026-12-22 — SUI (Sun Communities) — Watch, buy price $57.09 (Duet)
+- Price $119.74 (Webull close 2026-12-19). Owner earnings ~$880m before interest (estimate after the 2025 marina sale), EV/OE ~20x. Expected ~6%/yr.
+- Cash flow per share doubled 2016-25; land-lease communities are hard to copy. TTM GAAP loss from write-downs (TODO: check 10-Q).
+- Main risks: rent rules, UK/RV weakness, governance after the 2024 review and CEO change. Write-up: industries/real_estate/SUI/.
