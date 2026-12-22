@@ -677,6 +677,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CACI](../industries/it_services/CACI/research.md) | it_services | neutral | $696.85 | 2026-12-17 | $492.05 | **$212.31** | 228.2% above | 1.9% | 13.5% | 7.8% | EV/OE 24.0x | 2026-12-18 |
 |  | [RHP](../industries/real_estate/RHP/research.md) | real_estate | neutral | $127.32 | 2026-12-19 | $102.20 | **$38.66** | 229.3% above | 5.1% | 48.2% | — | EV/OE 17.9x | 2026-12-22 |
 |  | [EQT](../industries/energy/EQT/research.md) | energy | tailwind | $46.35 | 2026-12-21 | $35.38 | **$13.87** | 234.1% above | 0.4% | — | — | EV/OE 16.2x | 2026-12-22 |
+|  | [DAL](../industries/transportation/DAL/research.md) | transportation | neutral | $82.21 | 2026-12-21 | $72.05 | **$24.59** | 234.3% above | -0.5% | — | — | EV/OE 15.8x | 2026-12-22 |
 |  | [ICE](../industries/financial_data_exchanges/ICE/research.md) | financial_data_exchanges | tailwind | $173.97 | 2026-12-17 | $87.38 | **$52.01** | 234.5% above | 0.4% | 10.8% | 1.5% | EV/OE 29.0x | 2026-12-18 |
 |  | [GTX](../industries/autos/GTX/research.md) | autos | negative | $22.80 | 2026-12-21 | $14.97 | **$6.80** | 235.4% above | -0.8% | — | 23.3% | EV/OE 12.9x | 2026-12-22 |
 |  | [PSA](../industries/real_estate/PSA/research.md) | real_estate | neutral | $320.59 | 2026-12-21 | $147.85 | **$94.76** | 238.3% above | 0.6% | 26.0% | 6.3% | EV/OE 25.3x | 2026-12-21 |

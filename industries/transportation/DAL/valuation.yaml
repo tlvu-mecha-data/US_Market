@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DAL"
+name: "Delta Air Lines, Inc."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # airlines: fuel, recessions, pandemics and labor costs; 2020 loss $12.4B; heavy aircraft spending; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Delta September-quarter 2026 results (news.delta.com, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $20.2B, GAAP EPS $1.15, adjusted $1.72, adjusted pre-tax margin 8.5%. 2026 guide: adjusted EPS $5.10-5.60, FCF ~$2.5B, pre-tax ~$4.5B; fuel costs up ~$6B for the year (Middle East supply shock); demand strong. Plans >$2B debt paydown in 2026, target gross leverage ~1x. Operating leases (~$7B) not in the debt figure used here [Inference]."
+
+market:
+  price: 82.21
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 655
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3324
+  long_term_debt: 9527
+  lease_liabilities: 7000      # [Inference] operating lease liabilities, approximate (not in Webull fields)
+  cash: 3787
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 0
+  non_operating_assets: 3824   # [Fact] Webull long-term investments (stakes in LATAM, Air France-KLM, Virgin Atlantic, Joby etc.)
+
+history:
+  - {year: 2019, revenue: 47007, net_income: 4767, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 17095, net_income: -12385, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 29899, net_income: 280, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 50582, net_income: 1318, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 58048, net_income: 4609, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 61643, net_income: 3457, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 63364, net_income: 5005, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4300  # [Inference] mid-cycle, unlevered: adjusted EPS ~$6.50 in a normal-fuel year x 655M = ~$4.25B, less
+                                   # aircraft spending above depreciation (~$0.5B net of growth), + ~$0.55B after-tax interest.
+                                   # 2026 is depressed by fuel (EPS $5.10-5.60).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.23
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
