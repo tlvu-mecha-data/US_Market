@@ -1472,8 +1472,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-105 | ~~AFYA~~ | business_services | neutral | Duet | done | done 2026-12-22, Watch $10.28 | 2026-12-22 |
 | CDS-106 | ~~GOOS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $1.32 | 2026-12-22 |
 | CDS-107 | ~~BWMX~~ | retail | neutral | Duet | done | done 2026-12-22, Watch $7.30 | 2026-12-22 |
-| CDS-108 | FNKO | restaurants_leisure | neutral | Duet | in progress | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Funko (collectible figures); US, $0.4B | 2026-12-22 |
-| CDS-109 | HBB | building_construction | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Hamilton Beach Brands (small kitchen appliances); US, $0.4B | 2026-12-22 |
+| CDS-108 | ~~FNKO~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $1.16 | 2026-12-22 |
+| CDS-109 | HBB | building_construction | neutral | Duet | in progress | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Hamilton Beach Brands (small kitchen appliances); US, $0.4B | 2026-12-22 |
 | CDS-110 | JAKK | restaurants_leisure | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): JAKKS Pacific (toys, costumes); US, $0.36B | 2026-12-22 |
 | CDS-111 | ESCA | restaurants_leisure | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): Escalade (sporting goods); US, $0.27B | 2026-12-22 |
 | CDS-112 | JILL | apparel_luxury | neutral | Duet | to do | Next group 6 (added 2026-12-22, coordinator note: foreign under $2B and US under $1B, profitable, not in queue): J.Jill (women's apparel); US, $0.18B | 2026-12-22 |

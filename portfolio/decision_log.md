@@ -8141,3 +8141,10 @@ Watch, buy price $1.69 vs $4.91 (Dec 21 close, per ADR). P/B-ROE: BVPS $2.578, r
 - Write-up: industries/software/OPRA/.
 ## 2026-12-22 — ZTO — Watch, buy price $15.68 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $15.68 vs $20.23 (Dec 21 close, per ADS). Owner earnings ~$1.49B (2026 adjusted net income ~RMB10.7B less excess capex). EV $13.5B (net cash), 9.1x. Exit 9x, MOS 40%, discount 11%. Intrinsic $27.27. Expected ~11.9%/yr. Q3 2026 revenue +21%, unit price +13.7%, adjusted EPS/ADS +4.6%; US$1.5B buyback.
+
+
+## 2026-12-22 — FNKO: Watch at $1.16
+
+- Decision: **Watch**, buy price $1.16 (20%/yr price; intrinsic $5.24, 40% MOS $3.15). Price $6.89 (Dec 21 close), ~-1%/yr expected.
+- Why: Pop! figures; losses 2022-2025, small profit in 2026 (TTM operating profit ~$33M); $196M debt; ~16x owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).
