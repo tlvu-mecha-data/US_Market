@@ -1169,8 +1169,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-74 | ~~IBOC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.71 (~13.2%/yr at $58.98) | 2026-12-22 |
 | FM-75 | ~~SLG~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (joint-venture structure, falling cash flow, heavy debt) | 2026-12-22 |
 | FM-76 | ~~IRT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $3.39 (~4.8%/yr at $15.27) | 2026-12-22 |
-| FM-77 | CVBF | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): CVB Financial, California business bank, 3.4B | 2026-12-22 |
-| FM-78 | BANF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BancFirst, Oklahoma bank, 3.3B | 2026-12-22 |
+| FM-77 | ~~CVBF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.70 (~11%/yr at $19.54) | 2026-12-22 |
+| FM-78 | BANF | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BancFirst, Oklahoma bank, 3.3B | 2026-12-22 |
 | FM-79 | CNS | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Cohen & Steers, listed real asset manager, 3.2B | 2026-12-22 |
 | FM-80 | FBP | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First BanCorp, Puerto Rico bank, 3.2B | 2026-12-22 |
 | FM-81 | AGO | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Assured Guaranty, bond insurer, 2.9B | 2026-12-22 |

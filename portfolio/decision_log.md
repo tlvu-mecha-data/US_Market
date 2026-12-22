@@ -7293,3 +7293,8 @@ Watch, buy price $366.07 vs $822.17 (Dec 21 close). Unlevered owner earnings ~$4
 - Price $36.73 (Webull 2026-12-22). Mid-cycle owner earnings ~$90M; EV ~$2.2B (~24x); $635M debt. Expected ~-6%/yr.
 - Main risk: chip-equipment makers cutting orders or bringing work in-house.
 - Write-up: industries/semiconductors/UCTT/.
+
+## 2026-12-22 — CVBF (CVB Financial) — Watch, buy price $13.70 (Duet)
+- Price $19.54 (Webull close 2026-12-19), TTM EPS $1.51 (12.9x), book $17.84/share (1.10x), 4.1% yield. Expected ~11%/yr.
+- ROE ~10% every year with very cheap deposits; 20c test fails (~6c, EPS flat since 2021).
+- Main risk: slow growth and California commercial property. Write-up: industries/banks/CVBF/.
