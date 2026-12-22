@@ -390,6 +390,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IBP](../industries/building_construction/IBP/research.md) | building_construction | tailwind | $209.39 | 2026-12-17 | $140.99 | **$80.55** | 160.0% above | 0.8% | 43.2% | 45.4% | EV/OE 23.2x | 2026-12-18 |
 |  | [DDS](../industries/retail/DDS/research.md) | retail | neutral | $458.92 | 2026-12-21 | $294.10 | **$176.46** | 160.1% above | -2.7% | 46.8% | — | EV/OE 14.5x | 2026-12-22 |
 |  | [AVY](../industries/materials/AVY/research.md) | materials | neutral | $172.46 | 2026-12-21 | $137.22 | **$66.23** | 160.4% above | 4.3% | 34.9% | 12.9% | EV/OE 19.6x | 2026-12-21 |
+|  | [OGE](../industries/utilities/OGE/research.md) | utilities | tailwind | $49.73 | 2026-12-19 | $25.44 | **$19.08** | 160.6% above | 4.9% | 13.2% | — | P/B 1.97x | 2026-12-22 |
 |  | [MA](../industries/payments/MA/research.md) | payments | tailwind | $642.64 | 2026-12-16 | $351.54 | **$246.07** | 161.2% above | 1.2% | 189.9% | — | EV/OE 39.5x | 2026-12-17 |
 |  | [NTR](../industries/materials/NTR/research.md) | materials | neutral | $66.78 | 2026-12-21 | $65.95 | **$25.55** | 161.4% above | 5.6% | 12.4% | 122.2% | EV/OE 13.8x | 2026-12-21 |
 |  | [KO](../industries/beverages/KO/research.md) | beverages | neutral | $92.79 | 2026-12-17 | $50.69 | **$35.49** | 161.5% above | 4.3% | 46.1% | 67.7% | EV/OE 31.1x | 2026-12-18 |
