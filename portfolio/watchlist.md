@@ -327,6 +327,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EZPW](../industries/consumer_finance/EZPW/research.md) | consumer_finance | headwind | $23.38 | 2026-12-21 | $34.90 | **$13.69** | 70.8% above | 8.9% | — | 62.3% | EV/OE 12.4x | 2026-12-21 |
 |  | [SLGN](../industries/materials/SLGN/research.md) | materials | neutral | $37.42 | 2026-12-21 | $31.27 | **$21.89** | 70.9% above | 3.2% | 19.5% | -2.1% | EV/OE 16.1x | 2026-12-21 |
 |  | [VICI](../industries/real_estate/VICI/research.md) | real_estate | neutral | $23.52 | 2026-12-22 | $31.09 | **$13.76** | 70.9% above | 12.7% | 10.5% | 15.3% | EV/OE 12.7x | 2026-12-22 |
+|  | [EGAN](../industries/software/EGAN/research.md) | software | neutral | $4.70 | 2026-12-22 | $4.58 | **$2.75** | 71.0% above | 6.2% | — | 16.1% | EV/OE 12.6x | 2026-12-22 |
 |  | [ALV](../industries/autos/ALV/research.md) | autos | headwind | $117.09 | 2026-12-21 | $145.68 | **$68.43** | 71.1% above | 8.9% | 22.1% | 196.4% | EV/OE 12.8x | 2026-12-21 |
 |  | [WTW](../industries/insurance/WTW/research.md) | insurance | neutral | $348.54 | 2026-12-22 | $298.34 | **$203.69** | 71.1% above | 8.8% | 15.3% | 11.3% | EV/OE 20.0x | 2026-12-22 |
 |  | [OMCL](../industries/medical_devices/OMCL/research.md) | medical_devices | tailwind | $32.75 | 2026-12-21 | $33.19 | **$19.14** | 71.1% above | 4.6% | — | -27.5% | EV/OE 16.8x | 2026-12-22 |
@@ -558,6 +559,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PBR](../industries/energy/PBR/research.md) | energy | neutral | $16.41 | 2026-12-21 | $17.69 | **$7.92** | 107.3% above | 9.1% | — | 22.2% | EV/OE 9.0x | 2026-12-22 |
 |  | [SCHW](../industries/asset_managers_brokers/SCHW/research.md) | asset_managers_brokers | neutral | $92.78 | 2026-12-18 | $63.89 | **$44.72** | 107.5% above | 5.4% | 14.0% | 46.9% | P/B 3.11x | 2026-12-19 |
 |  | [PEG](../industries/utilities/PEG/research.md) | utilities | tailwind | $73.77 | 2026-12-21 | $50.76 | **$35.53** | 107.6% above | 6.0% | — | 3.1% | P/B 2.12x | 2026-12-22 |
+|  | [DMLP](../industries/energy/DMLP/research.md) | energy | neutral | $25.54 | 2026-12-19 | $17.56 | **$12.29** | 107.8% above | 3.3% | 56.5% | — | EV/OE 14.7x | 2026-12-22 |
 |  | [MSA](../industries/industrial_machinery/MSA/research.md) | industrial_machinery | neutral | $183.06 | 2026-12-21 | $158.92 | **$88.07** | 107.9% above | 4.9% | 16.9% | 68.0% | EV/OE 23.6x | 2026-12-22 |
 |  | [WDAY](../industries/software/WDAY/research.md) | software | tailwind | $165.43 | 2026-12-21 | $122.60 | **$79.52** | 108.0% above | 2.6% | 7.1% | -61.2% | EV/OE 33.8x | 2026-12-22 |
 |  | [WMS](../industries/building_construction/WMS/research.md) | building_construction | tailwind | $113.68 | 2026-12-19 | $104.47 | **$54.61** | 108.2% above | 6.3% | 33.6% | 42.5% | EV/OE 18.8x | 2026-12-22 |
@@ -1303,6 +1305,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LVS](../industries/restaurants_leisure/LVS/research.md) | restaurants_leisure | neutral | $35.58 | 2026-12-21 | $24.98 | **$4.53** | 685.5% above | 2.8% | — | — | EV/OE 18.7x | 2026-12-21 |
 |  | [RNG](../industries/software/RNG/research.md) | software | neutral | $69.22 | 2026-12-22 | $21.49 | **$8.73** | 693.0% above | -10.4% | — | — | EV/OE 41.3x | 2026-12-22 |
 |  | [LGND](../industries/pharma_biotech/LGND/research.md) | pharma_biotech | tailwind | $289.00 | 2026-12-21 | $92.98 | **$36.27** | 696.9% above | -12.7% | — | — | EV/OE 79.3x | 2026-12-22 |
+|  | [TBCH](../industries/tech_hardware/TBCH/research.md) | tech_hardware | neutral | $15.18 | 2026-12-21 | $8.03 | **$1.90** | 697.8% above | -6.3% | -2.9% | — | EV/OE 21.0x | 2026-12-22 |
 |  | [PBA](../industries/energy/PBA/research.md) | energy | neutral | $51.44 | 2026-12-21 | $24.64 | **$6.41** | 701.9% above | -2.7% | — | — | EV/OE 25.8x | 2026-12-22 |
 |  | [ATI](../industries/materials/ATI/research.md) | materials | headwind | $216.01 | 2026-12-19 | $55.73 | **$26.73** | 708.2% above | -17.6% | 30.4% | — | EV/OE 62.5x | 2026-12-22 |
 |  | [AKAM](../industries/software/AKAM/research.md) | software | neutral | $119.34 | 2026-12-21 | $36.52 | **$14.50** | 723.1% above | -10.1% | 11.1% | — | EV/OE 37.7x | 2026-12-22 |
