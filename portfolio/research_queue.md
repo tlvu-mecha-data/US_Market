@@ -1690,8 +1690,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M432 | ~~KD~~ | it_services | see industry | Duet | done | Watch, buy $2.74 vs $17.39 (~-6%/yr) | 2026-12-22 |
 | M433 | ~~DXC~~ | it_services | see industry | Duet | done | Watch, buy $5.18 vs $14.89 (~7%/yr) | 2026-12-22 |
 | M434 | ~~EVTC~~ | it_services | see industry | Duet | done | Watch, buy $6.20 vs $29.56 (~4%/yr) | 2026-12-22 |
-| M435 | INOD | it_services | see industry | Duet | in progress | Mid/small tech and comm with no verdict yet (screened only in an industry study), profitable on Webull TTM, deep dive; INNODATA INC, $1.11B | 2026-12-22 |
-| M436 | FROG | software | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), loss-making or odd figures on Webull TTM, so a quick check; JFrog Ltd, $14.43B | 2026-12-22 |
+| M435 | ~~INOD~~ | it_services | see industry | Duet | done | Watch, buy $16.44 vs $32.22 (~1.5%/yr) | 2026-12-22 |
+| M436 | FROG | software | see industry | Duet | in progress | Mid/small tech and comm with no verdict yet (screened only in an industry study), loss-making or odd figures on Webull TTM, so a quick check; JFrog Ltd, $14.43B | 2026-12-22 |
 | M437 | NAVN | software | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), loss-making or odd figures on Webull TTM, so a quick check; Navan, Inc., $8.50B | 2026-12-22 |
 | M438 | SLAB | semiconductors | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), loss-making or odd figures on Webull TTM, so a quick check; SILICON LABORATORIES INC., $7.49B | 2026-12-22 |
 | M439 | AUR | it_services | see industry | Duet | open | Mid/small tech and comm with no verdict yet (screened only in an industry study), loss-making or odd figures on Webull TTM, so a quick check; Aurora Innovation, Inc., $7.25B | 2026-12-22 |

@@ -10974,3 +10974,7 @@ HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consum
 
 ## 2026-12-22 — HHH (Howard Hughes Holdings) — Too hard (Duet)
 - Price $73.55 (Webull close 2026-12-19). Lumpy land sales, ROE 2-8%, book per share flat since 2016; Pershing Square is turning it into a holding company. Write-up: industries/real_estate/HHH/.
+## 2026-12-22 — INOD (Innodata) — Watch, buy price $16.44 (Duet)
+- Price $32.22 (Webull 2026-12-22). AI training-data services at ~26x owner earnings. Expected ~1.5%/yr.
+- Main risk: a big AI customer cutting spending or moving the work in-house.
+- Write-up: industries/it_services/INOD/.
