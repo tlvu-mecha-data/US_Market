@@ -664,3 +664,6 @@ by the screening code; move one here when a person has looked at it.
 | UUUU | energy | 2026-12-22 | no record | Energy Fuels: uranium and rare earths; losses, ~13.5x sales (Webull snapshot, Duet) | several years of profitable production |
 | SMR | electrical_equipment | 2026-12-22 | no revenue | NuScale Power: reactor designer, no plant built; losses, ~440x sales (Webull snapshot, Duet) | after paid plant orders and deliveries |
 | GO | retail | 2026-12-22 | valuation | Profit too thin for the price (~39x owner earnings), two goodwill write-downs FY2025-26; reference intrinsic $1.06 vs $10.88 (Duet). Details: `industries/retail/GO/` | revisit if operating profit > $150M |
+| CC | materials | 2026-12-22 | legal and accounting issues | Chemours: PFAS contamination claims, 2024 management probe, losses 2023 and 2025, dividend cut (Webull FY2020-25, Duet) | after PFAS costs are settled and several years of profit |
+| NBR | energy | 2026-12-22 | poor record | Nabors: land drilling; net loss to common every year 2020-24; 2025 profit from one-off gains (Webull FY2020-25, Duet) | several years of profit without one-off gains |
+| JBLU | transportation | 2026-12-22 | losses, heavy debt | JetBlue: net loss every year 2020-25; heavy debt (Webull snapshot, Duet) | several years of profit and lower debt |

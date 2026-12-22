@@ -655,12 +655,12 @@ below are free for whichever worker runs out first (rule 5).
 | IM-196 | ~~DNN~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue yet): Canadian uranium developer (Wheeler River, Phoenix project); losses every year, ~600x sales; ~$1.8B; no deep dive | 2026-12-22 |
 | IM-197 | ~~NEXT~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue yet): LNG export terminal under construction (Rio Grande LNG, Texas); losses, heavy project debt; ~$1.8B equity; no deep dive | 2026-12-22 |
 | IM-198 | ~~MTX~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.97 (price $55.03, ~2.1%/yr). Industrial minerals; 2025 loss from a ~$215M talc claims charge; ~14x owner earnings | 2026-12-22 |
-| IM-199 | CC | materials | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-199 | ~~CC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (PFAS liabilities, recent losses): titanium dioxide, refrigerants and fluoropolymers (DuPont spin-off); net loss 2023 and 2025 (-$253M, -$386M); PFAS 'forever chemical' lawsuits and a 2023-24 accounting probe; ~$1.6B; no deep dive | 2026-12-22 |
 | IM-200 | ~~UUUU~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no record of profit): uranium, vanadium and rare-earth producer and developer; losses (EPS TTM -$0.47), ~13.5x sales; ~$1.6B; no deep dive | 2026-12-22 |
 | IM-201 | WERN | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
-| IM-202 | JBLU | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-202 | ~~JBLU~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (losses every year): airline; net loss every year 2020-25; heavy debt from pandemic borrowing; ~$1.3B; no deep dive | 2026-12-22 |
 | IM-203 | ~~SMR~~ | electrical_equipment | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue to speak of): small modular nuclear reactor designer; losses every year, ~440x sales; ~$1.2B; no deep dive | 2026-12-22 |
-| IM-204 | NBR | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
+| IM-204 | ~~NBR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (poor record): land drilling rigs; net loss to common 2020-24 every year; 2025 profit came from a ~$426M gain on a sale; heavy debt; no deep dive | 2026-12-22 |
 | IM-205 | RES | energy | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, loss over the last 12 months | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |

@@ -9380,3 +9380,12 @@ GO (Grocery Outlet). Too hard: owner earnings ~$40M against EV ~$1.5B (39x); $30
 - Price $8.73 (Webull 2026-12-22). Externally managed net-lease REIT; value ~$4.60; debt makes the 20% price negative. Expected ~4%/yr.
 - Main risk: office vacancies and refinancing.
 - Write-up: industries/real_estate/GOOD/.
+
+## 2026-12-22 — CC — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Chemours (TiO2 pigment, Opteon refrigerants, Teflon fluoropolymers; spun off from DuPont 2015). Too hard: net income 2020-25 was +$219M, +$608M, +$578M, -$253M, +$69M, -$386M (Webull); exposure to PFAS water-contamination claims (shared with DuPont and Corteva) and a 2024 board probe into cash-flow targets that removed the CEO and CFO [Reference]; dividend cut from $1.00 to ~$0.51 a share in 2025. Book value only ~$1.03 a share. Price $11.11 (Dec 21 close), ~$1.6B.
+
+## 2026-12-22 — NBR — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+Nabors Industries (international and US land drilling rigs, drilling tech; bought Parker Wellbore 2025). Too hard: net loss to common shareholders every year 2020-24 (-$838M, -$582M, -$361M, -$50M, -$206M) and a 2025 profit of $247M that came from ~$426M of one-off gains (Webull). Price $77.69 (Dec 21 close), ~$1.2B.
+
+## 2026-12-22 — JBLU — Too hard (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+JetBlue Airways. Too hard: net loss every year since 2020 (EPS -$1.66 last fiscal year, TTM -$2.68, Webull snapshot), heavy debt after pandemic borrowing, failed Spirit merger (2024). Price $3.41 (Dec 21 close), ~$1.3B.
