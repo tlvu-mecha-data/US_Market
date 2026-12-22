@@ -11870,3 +11870,6 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 ## 2026-12-22 — WD (Walker & Dunlop) — second look: stays Too hard (Duet)
 - Q3 2026 10-Q: $80m of 2026 costs for repurchased or indemnified loans ($63m in Q3) and Fannie loss-sharing reserve up to $63m from $38m; causes not in the pages read. Servicing fees still growing. Paper buy updated with Sept book ($47.85). Price $47.62 (Webull close 2026-12-22). Write-up: industries/real_estate/WD/.
+
+## 2026-12-22 — CURB (Curbline Properties) — second look: Watch, buy $11.15 (was Too hard) (Duet)
+- Valued on owner earnings (~$160m a year from the Sept quarter run rate, after upkeep) instead of book; growth 4%, exit 18x. EV ~25x owner earnings, ~1%/yr at $29.42 (Webull close 2026-12-22). Write-up: industries/real_estate/CURB/.

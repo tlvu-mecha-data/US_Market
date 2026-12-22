@@ -3,18 +3,21 @@
 ticker: CURB
 name: Curbline Properties Corp.
 industry: real_estate
-type: financial
-status: too_hard
-too_hard_reason: Spun off from SITE Centers in October 2024, so there is only one full year of results; it is still putting the cash it was given into new properties, so normal owner earnings can't be seen
-  yet.
+type: operating
+status: watch
+too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $0.25 (117x), book $18.68/share (1.58x), dividend ~$0.68 (2.3%). Operating cash flow per share $1.18 in 2025. Debt only 23% of assets after its first term loan in 2025.
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $0.25 (117x), book $18.68/share (1.58x), dividend ~$0.68 (2.3%). Operating cash flow per share $1.18 in 2025. Debt only 23% of assets after its first term loan in 2025. Second look (Q3 2026
+  figures, Dec 22): valued on owner earnings instead of book. Sept quarter operating income $13.7m plus depreciation $29.7m is ~$43m, or ~$174m a year, before interest; less ~8% for upkeep and leasing costs,
+  owner earnings ~$160m for all holders [Inference]. Quarterly revenue rose from $54m to $71m in nine months as it bought centers; shares rose from ~106m to ~121m, so part of the buying was paid with new
+  shares. Sept 30: debt $596m, cash $123m. EV ~$4.05bn is ~25x owner earnings.'
 market:
   price: 29.42
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 121.4
 history:
@@ -30,13 +33,27 @@ history:
   dividends: 0.64
   buybacks_net: null
   equity_end: 18.12
-financial:
-  bvps: 18.68
-  sustainable_roe: 0.04
-  retention: 0.2
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 596
+  lease_liabilities: 0
+  cash: 123
+  short_term_investments: 0
+  minority_interest: 7
+assumptions:
+  normalized_owner_earnings: 160
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.3
+  reinvestment_roic: null
+  payout_ratio: 0.8
   holding_years: 5
+  exit_ev_oe: 18
   target_return: 0.2
-  margin_of_safety: 0.4
+  margin_of_safety: 0.3
+  buy_price_override: null

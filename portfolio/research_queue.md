@@ -1864,7 +1864,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-107 | ~~FULT~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.65 (~10.7%/yr at $19.85) | 2026-12-22 |
 | FM-108 | ~~UCB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.18 (~11.3%/yr at $30.05) | 2026-12-22 |
 | FM-109 | ~~CDP~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.42 (~3.3%/yr at $31.63) | 2026-12-22 |
-| FM-110 | ~~CURB~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (spun off Oct 2024; one year of results; paper buy $1.60) | 2026-12-22 |
+| FM-110 | ~~CURB~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy $11.15 after second look on owner earnings (~1%/yr at $29.42 on Dec 22); was Too hard | 2026-12-22 |
 | FM-111 | ~~CATY~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.31 (~11.7%/yr at $53.81 on Dec 22); filing check found no change | 2026-12-22 |
 | FM-112 | ~~JOE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $24.77 (~2.4%/yr at $62.16) | 2026-12-22 |
 | FM-113 | ~~MC~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.55 (~15.6%/yr at $44.82 on Dec 22); filing check of Q3 10-Q found no change | 2026-12-22 |
