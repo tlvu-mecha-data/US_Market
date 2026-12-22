@@ -7070,3 +7070,7 @@ Watch, buy price $13.46 vs $32.83 (Dec 21 close). BVPS $20.21, ROE ~9.5%, 2026 o
 - Why: ROE 3-10% over the cycle; ~3% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — ONDS — Too hard (Duet)
+- Price $4.88 (Webull 2026-12-22). Operating loss ~$360M TTM; profit only from one-time gains.
+- Revisit: A full year of positive GAAP operating profit.
