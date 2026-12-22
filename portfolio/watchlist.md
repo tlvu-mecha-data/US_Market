@@ -741,6 +741,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CMC](../industries/materials/CMC/research.md) | materials | headwind | $58.21 | 2026-12-19 | $54.67 | **$22.70** | 156.5% above | 5.2% | 21.3% | 12.1% | EV/OE 14.1x | 2026-12-22 |
 |  | [DCI](../industries/industrial_machinery/DCI/research.md) | industrial_machinery | tailwind | $86.19 | 2026-12-17 | $54.92 | **$33.56** | 156.8% above | 0.8% | 29.6% | 42.4% | EV/OE 24.5x | 2026-12-18 |
 |  | [FFIV](../industries/tech_hardware/FFIV/research.md) | tech_hardware | neutral | $453.54 | 2026-12-21 | $252.12 | **$176.48** | 157.0% above | -4.1% | 19.5% | 110.2% | EV/OE 32.5x | 2026-12-22 |
+|  | [AGX](../industries/building_construction/AGX/research.md) | building_construction | tailwind | $380.25 | 2026-12-19 | $227.48 | **$147.86** | 157.2% above | -4.9% | 21.2% | 80.6% | EV/OE 35.1x | 2026-12-22 |
 |  | [FWRG](../industries/restaurants_leisure/FWRG/research.md) | restaurants_leisure | neutral | $14.32 | 2026-12-21 | $18.63 | **$5.57** | 157.3% above | 5.6% | 3.2% | — | EV/OE 18.3x | 2026-12-22 |
 |  | [IESC](../industries/building_construction/IESC/research.md) | building_construction | tailwind | $183.33 | 2026-12-17 | $126.65 | **$71.17** | 157.6% above | -2.4% | 39.9% | 76.3% | EV/OE 26.9x | 2026-12-18 |
 |  | [BHP](../industries/materials/BHP/research.md) | materials | headwind | $75.62 | 2026-12-21 | $51.52 | **$29.35** | 157.7% above | -0.7% | 28.5% | — | EV/OE 18.9x | 2026-12-21 |
