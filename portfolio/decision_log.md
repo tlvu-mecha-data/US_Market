@@ -7375,3 +7375,10 @@ Watch, buy price $38.56 vs $83.24 (Dec 21 close). Mid-cycle unlevered owner earn
 - Decision: **Watch**, buy price $5.06 (20%/yr price; intrinsic $11.08, 40% MOS $6.65). Price $16.14 (Dec 21 close), about 0%/yr expected.
 - Why: firearms cycle; normal-year profit ~$25-50M and ROE 3-11%; bought Savage Arms (Oct 2026) for ~$160M mostly in shares; owner earnings ~$55M over the cycle vs EV ~$990M.
 - Plain-English doc: pending (Claude Docs daily limit).
+
+## 2026-12-22 — AEG (Aegon Ltd.) — Watch at $4.27 (Duet)
+
+- Decision: Watch. Buy price $4.27. Price $8.405; ~6.0/yr expected.
+- Why: ROE ~9-10%, turnaround; ~6% a year.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
