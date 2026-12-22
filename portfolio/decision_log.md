@@ -2997,3 +2997,8 @@ Format:
 - Why: biggest US medical-supply maker-distributor, revenue ~9-10%/yr, but thin margins, $12.6B buyout debt, ROE ~7%, ~32x OE.
 - Method: unlevered OE ~$2.0B (op. income before one-offs and buyout amortization, after tax, + depreciation − capex). Webull.
 - Review on: FY2026 results (Feb 2027); buyout owners' share sales.
+## 2026-12-22 — HOOD (Robinhood) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings). Price $75.05, ~35x TTM EPS $2.17.
+- Why: losses 2021-23, profit only since 2024; results tied to crypto prices, options volumes and rates; regulatory risk.
+- Review when: five profitable years including a trading downturn.

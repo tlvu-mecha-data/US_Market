@@ -570,8 +570,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-2 | ~~BNY~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $78.28 (intrinsic $120; price $140.05, 2.4x book, ~5.5%/yr). Largest custodian, ROE rising to 15%, retained test 16c | 2026-12-22 |
 | 82-3 | ~~KKR~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $77.75 (intrinsic $150; price $93.78, 15.8x after-tax ANI, ~15.4%/yr). AUM $804B, fee earnings +27%; insurance + carry cycle; GAAP 20c fails | 2026-12-22 |
 | 82-4 | ~~AON~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $138.17 (intrinsic $212; price $319.74, 24.4x EV/OE ~$3.9B, ~7.1%/yr). #2 broker, debt $28B after NFP, equity negative 2022-23 | 2026-12-22 |
-| 82-5 | HOOD | asset_managers_brokers | neutral | Duet | in progress | S&P 500, no deep dive yet: Robinhood, retail broker, $68B | 2026-12-22 |
-| 82-6 | DLR | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Digital Realty, data centre REIT, $65B | 2026-12-22 |
+| 82-5 | ~~HOOD~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Too hard (unpredictable earnings). Losses 2021-23, profit only since 2024, crypto/options-driven; ~35x TTM EPS | 2026-12-22 |
+| 82-6 | DLR | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Digital Realty, data centre REIT, $65B | 2026-12-22 |
 | 82-7 | ALL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Allstate, personal auto/home insurer, $64B | 2026-12-22 |
 | 82-8 | AFL | insurance | neutral | Duet | open | S&P 500, no deep dive yet: Aflac, supplemental health (Japan/US), $56B | 2026-12-22 |
 | 82-9 | VTR | real_estate | neutral | Duet | open | S&P 500, no deep dive yet: Ventas, senior housing/medical REIT, $48B | 2026-12-22 |
