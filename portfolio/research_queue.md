@@ -950,8 +950,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-53 | ~~SBRA~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.49 (~5.5%/yr at $21.91) | 2026-12-22 |
 | FM-54 | ~~ESNT~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $45.72 (~11.7%/yr at $63.42) | 2026-12-22 |
 | FM-55 | ~~UBSI~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.80 (~8.5%/yr at $40.96) | 2026-12-22 |
-| FM-56 | RYN | real_estate | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Rayonier, timber REIT, 5.4B | 2026-12-22 |
-| FM-57 | FNB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): F.N.B., Pittsburgh regional bank, 5.3B | 2026-12-22 |
+| FM-56 | ~~RYN~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.82 (~3.4%/yr at $18.37) | 2026-12-22 |
+| FM-57 | FNB | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): F.N.B., Pittsburgh regional bank, 5.3B | 2026-12-22 |
 | FM-58 | STEP | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): StepStone, private markets manager, 5.2B | 2026-12-22 |
 | FM-59 | MTG | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): MGIC, mortgage insurer, 5.2B | 2026-12-22 |
 | FM-60 | GBCI | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Glacier Bancorp, Mountain West bank, 5.1B | 2026-12-22 |

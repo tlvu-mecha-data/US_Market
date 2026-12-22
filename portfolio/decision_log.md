@@ -5828,3 +5828,8 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
   retained test fails (0.4c); ROE ~13.6%; $1.9B debt.
 - Method: EV/owner earnings ~$560M; EV ~$9.2B = ~16.5x; growth 4%, exit 14x, MOS 35%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — RYN (Rayonier) — Watch, buy price $6.82 (Duet)
+- Price $18.37 (Webull close 2026-12-19). EV ~$7.0bn is ~22x owner earnings (~$320m before interest, inferred from 2026 cash flow after the PotlatchDeltic merger). 5.7% dividend yield. Expected ~3.4%/yr.
+- Timberland is a durable asset but returns on it are low; the merger adds lumber mills.
+- Main risk: lumber and log prices tied to housing starts, plus lumpy land sales. Write-up: industries/real_estate/RYN/.

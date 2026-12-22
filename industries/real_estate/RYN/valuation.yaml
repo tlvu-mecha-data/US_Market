@@ -1,0 +1,82 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: RYN
+name: Rayonier Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Merged with PotlatchDeltic in early 2026 (share count ~160m to ~296m), and sold its New Zealand forests in 2025, so past per-share history does not describe today''s company. Owner earnings [Inference]
+  ~$320m before interest = 2026 operating cash flow run rate (~$252m for 9 months, Q1 hurt by merger costs) + ~$40m interest - ~$110m capex, plus some recurring land sales. Lumpy: Q3 2026 profit was lifted
+  by land and real-estate sales. Dividend $0.26 a quarter ($1.04 a year, ~5.7% yield). Buying back shares in 2026 (~$165m in 9 months).'
+market:
+  price: 18.37
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 296
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.27
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 10.71
+- year: 2021
+  revenue: null
+  net_income: 1.05
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 12.19
+- year: 2022
+  revenue: null
+  net_income: 0.71
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 12.67
+- year: 2023
+  revenue: null
+  net_income: 1.15
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 12.55
+- year: 2024
+  revenue: null
+  net_income: 2.36
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 11.91
+- year: 2025
+  revenue: null
+  net_income: 2.99
+  dividends: 1.09
+  buybacks_net: null
+  equity_end: 13.69
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1868
+  lease_liabilities: 0
+  cash: 361
+  short_term_investments: 0
+  minority_interest: 38
+assumptions:
+  normalized_owner_earnings: 320
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.85
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
