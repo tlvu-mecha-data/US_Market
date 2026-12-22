@@ -1532,7 +1532,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M343 | ~~MITT~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and credit bet | 2026-12-22 |
 | M344 | ~~ACR~~ | real_estate | see industry | Duet | done | Too hard: levered commercial real estate lender with big losses | 2026-12-22 |
 | M-note9 | — | — | — | Duet | note | Added 2026-12-22 20:35 UTC: rest of the US real estate folder under $2B with no verdict (small profitable names first, then loss-makers by size). No open FM rows on these. Left out as not real estate despite the csv folder: VMET (mineral royalties), MSB (iron ore royalty trust), JYNT (chiropractic clinics), APPS, IDCC, DLB. Micro caps under ~$0.02B left out. | 2026-12-22 |
-| M345 | BSRT | real_estate | see industry | Duet | in progress | US REIT/real estate under $2B with no verdict yet, profitable on Webull TTM (missed in the first two lists); BSR Real Estate Investment Trust, $0.30B | 2026-12-22 |
+| M345 | ~~BSRT~~ | real_estate | see industry | Duet | done | Watch, buy $5.93 vs $8.75 (~9%/yr) | 2026-12-22 |
 | M346 | ~~NREF~~ | real_estate | see industry | Duet | done | Too hard: levered property lender, external manager | 2026-12-22 |
 | M347 | ~~EARN~~ | real_estate | see industry | Duet | done | Too hard: levered credit fund | 2026-12-22 |
 | M348 | ~~AOMR~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and credit bet | 2026-12-22 |

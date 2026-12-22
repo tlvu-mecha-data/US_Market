@@ -9723,3 +9723,7 @@ MED (Medifast, Inc.). Too hard: Sales down ~80% since 2022 and still losing mone
 
 ## 2026-12-22 — ZVIA — Too hard (Duet, loss-making staples pass)
 ZVIA (Zevia PBC). Too hard: Losses every year since listing; sales flat since 2022. Not valued. Source: Webull. Details: industries/beverages/ZVIA/.
+## 2026-12-22 — BSRT (BSR REIT) — Watch, buy price $5.93 (Duet)
+- Price $8.75 (Webull 2026-12-22). Texas apartment trust; value ~$9.88; debt makes the 20% price negative. Expected ~9%/yr.
+- Main risk: Texas rents staying soft while it refinances debt.
+- Write-up: industries/real_estate/BSRT/.
