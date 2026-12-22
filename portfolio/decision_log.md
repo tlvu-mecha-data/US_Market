@@ -6679,3 +6679,8 @@ Watch, buy price $76.47 vs $150.61 (Dec 21 close; after 1-for-3 reverse split Ju
 - Why: ~$15B debt after Pacira; generic price erosion; Nashik plant FDA action; GAAP losses.
 - Method: unlevered owner earnings ~$2.25B, EV/OE 16x, growth 0% then 2%, exit 10x, MOS 40%.
 - Review on: 2026 results (Feb 2027).
+## 2026-12-22 — AFRM (Affirm Holdings) — Too hard (Duet)
+
+- Decision: Too hard (rule 2, unpredictable earnings). Price $66.77, 3.9x book, ~60x normal after-tax earnings.
+- Why: first real profit in FY2026 (pre-tax $493M; GAAP $1.93B incl. $1.44B tax benefit); credit book untested in a downturn at this size.
+- Review when: three clean profit years incl. a credit downturn, price 15-20x normal earnings.
