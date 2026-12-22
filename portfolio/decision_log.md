@@ -11611,3 +11611,7 @@ Valmont: Q3 2026 10-Q read; $139M of lease liabilities now counted as debt, shar
 Hess Midstream: Q3 2026 10-Q read; debt, cash and unit counts match; held. Buy price $12.47 → $12.47.
 ## 2026-12-22 — OPLN — Too hard (Duet, mid/small consumer)
 OPLN (OPENLANE, Inc. (formerly KAR Auction Services)). Too hard: online used-car auctions joined to AFC, a lender to car dealers whose interest income is inside operating profit; preferred-stock payments turned 2025 profit into a loss for common holders. Not valued. Source: Webull. Details: industries/autos/OPLN/.
+## 2026-12-22 — WK (Workiva) — Watch, buy price $13.96 (Duet)
+- Price $62.17 (Webull 2026-12-22). Second look: cloud financial-reporting software at ~76.1x owner earnings (was Too hard). Expected ~-11%/yr.
+- Main risk: growth slowing before margins catch up.
+- Write-up: industries/software/WK/.
