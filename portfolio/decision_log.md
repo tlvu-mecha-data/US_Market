@@ -5674,3 +5674,5 @@ Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlev
 - Method: reference EV/owner earnings; EV $4.36B = 16.8x; growth 1%, exit 11x, MOS 40%.
 - Review on: debt well below $2B or two years of US sales growth.
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — USPH (U.S. Physical Therapy) — Watch at $1.44 (Duet mid/small lane)
+- Price $98.89 (close 2026-12-21); about −7%/yr. Clinic partners own a big slice ($358m book); EV incl. partners ~35x owner earnings ~$59m. Fails 20c.
