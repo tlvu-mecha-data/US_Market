@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MAN"
+name: "ManpowerGroup Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # cyclical, thin-margin staffing (~1-2% net margin), mostly Europe (France is the largest market); profit fell from $466M (2019) to a loss (2025); negative free cash flow 2025-26; MOS 40%
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results from ManpowerGroup's release (Oct 15, 2026, via Finviz and RTTNews). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $4.84B (+4.4%, +5.2% constant currency), gross margin ~15.9% (vs ~16.6%), operating profit $82.3M, net earnings $34.1M, EPS $0.71 (adj. $1.01). 9M 2026: revenue $14.21B, net earnings $90.1M, EPS $1.89 (adj. $2.51); operating cash flow -$137.0M; dividends $33.5M. Q4 guide EPS $1.03-1.13 (tax rate 44%); shares fell ~17% on results. Dividend now $0.72 semiannual ($1.44/yr; was $3.08 in 2024). New CEO Becky Frankiewicz from Jan 1, 2027. Cash $233.1M, debt $1,103M (30 Sep 2026)."
+
+market:
+  price: 44.89             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 46.8   # 46.5M shares listed (Webull); ~0.3M dilution
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 541
+  long_term_debt: 563
+  lease_liabilities: 0     # branch leases left out: rent is inside owner earnings. TODO: amount from the 10-K
+  cash: 233
+  short_term_investments: 0
+  operating_cash_needed: 150   # payroll float on ~$19B revenue [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 20864, net_income: 466, dividends: 129, buybacks_net: 203, equity_end: 2743, d_and_a: 77, capex: 53, sbc: , interest_expense: 42, other_adjustments: 0}
+  - {year: 2020, revenue: 18001, net_income: 24, dividends: 129, buybacks_net: 265, equity_end: 2441, d_and_a: 76, capex: 51, sbc: , interest_expense: 41, other_adjustments: 0}
+  - {year: 2021, revenue: 20724, net_income: 382, dividends: 137, buybacks_net: 210, equity_end: 2522, d_and_a: 73, capex: 64, sbc: , interest_expense: 37, other_adjustments: 0}
+  - {year: 2022, revenue: 19828, net_income: 374, dividends: 140, buybacks_net: 278, equity_end: 2447, d_and_a: 85, capex: 76, sbc: , interest_expense: 38, other_adjustments: 0}
+  - {year: 2023, revenue: 18915, net_income: 89, dividends: 144, buybacks_net: 188, equity_end: 2223, d_and_a: 89, capex: 78, sbc: , interest_expense: 76, other_adjustments: 0}
+  - {year: 2024, revenue: 17854, net_income: 145, dividends: 146, buybacks_net: 150, equity_end: 2125, d_and_a: 87, capex: 51, sbc: , interest_expense: 85, other_adjustments: 0}
+  - {year: 2025, revenue: 17957, net_income: -13, dividends: 67, buybacks_net: 44, equity_end: 2060, d_and_a: 86, capex: 57, sbc: , interest_expense: 98, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 280   # UNLEVERED, NORMALIZED OVER THE CYCLE. Net income 2018-25 averaged ~$253M (peak $557M 2018, loss 2025); adj. EPS
+                                   # 2026E ~$3.6 (~$170M). Mid-cycle ~$19B revenue x ~1.3% net margin = ~$250M, plus after-tax interest ~$40M,
+                                   # less a little for restructuring that recurs most years. Capex ~ D&A. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.40
+  growth_1_5: 0.02                 # [Inference] from the normalized base
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.70               # [Fact-based] dividends + buybacks ~100% of profit 2019-24; dividend halved in 2025
+  holding_years: 5
+  exit_ev_oe: 10                   # [Inference] low-margin cyclical staffing
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

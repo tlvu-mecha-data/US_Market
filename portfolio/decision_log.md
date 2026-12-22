@@ -2749,3 +2749,15 @@ Format:
   Webull FY2018-25 + Q3 2026 release.
 - Review on: Q4 2026 results (Jan 2027): revenue trend, dividend; buy below ~$23-25.
 - Plain-English doc: https://claude.ai/artifact/4GqehCg4yS6oiZiat3ngo7
+
+## 2026-12-22 — MAN (ManpowerGroup) — Watch at $17.93 (Duet)
+
+- Decision: Watch. Buy price $17.93 (20%-a-year price with a 10x exit; intrinsic $54.47 on normalized earnings less 40% is $32.68).
+  Price $44.89 (2026-12-21); ~6.5%/yr expected even if profit recovers.
+- Why: global staffing, ~1-2% net margins, mostly Europe; profit $466M (2019) -> -$13M (2025); 9M 2026 EPS $1.89 (adj. $2.51),
+  revenue +5% constant currency; operating cash flow negative 2025 and 9M 2026; debt $1.10B; dividend cut $3.08 -> $1.44; ROE ~8%;
+  20c fails (EPS $7.72 -> -$0.29). New CEO from Jan 2027.
+- Method: EV/owner earnings normalized over the cycle ~$280M unlevered; EV $3.12B = 11.1x; growth 2%, 70% paid out, exit 10x, MOS 40%.
+  Webull FY2018-25 + Q3 2026 release.
+- Review on: Q4 2026 results and new CEO's plan (Jan 2027); buy below ~$18.
+- Plain-English doc: https://claude.ai/artifact/DZv5VA3GWtLjYWuAbWkwXH
