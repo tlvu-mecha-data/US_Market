@@ -4700,3 +4700,10 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
 ## 2026-12-22 — ACAD (Acadia Pharmaceuticals) — Watch, buy price $12.45 (Duet)
 - Price $18.37 (close 2026-12-21). Unlevered owner earnings ~$170m [Inference], EV/OE ~13x. Intrinsic ~$19.15. Expected ~6%/yr. High risk, 35% MOS.
 - Main risk: two drugs and their patent lives; profit only since 2024.
+
+## 2026-12-22 — FRT (Federal Realty) — Watch at $41.14 (Duet)
+
+- Decision: Watch. Buy price $41.14 (20%-a-year price; intrinsic $79.80 less 25% is $59.85). Price $108.10; ~7.2%/yr expected.
+- Why: best suburban retail locations, 55+ years of dividend raises; but 18.7x EV/OE, ~4% growth.
+- Method: EV/owner earnings ~$0.78B before interest, growth 4%, 90% paid out, exit 17x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).

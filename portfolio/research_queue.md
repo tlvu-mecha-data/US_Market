@@ -630,7 +630,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 | 82-43 | ~~UDR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.68 (intrinsic $21; price $37.19, 21x EV/OE ~$0.88B, ~3.8%/yr). Apartments coastal + Sun Belt | 2026-12-22 |
 | 82-44 | ~~GL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $104.05 (intrinsic $183; price $140.37, 1.6x book, ~9.4x EPS, ~12.2%/yr). DOJ/SEC probes closed 2025; agent-practice risk | 2026-12-22 |
 | 82-45 | ~~CPT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.44 (intrinsic $68; price $97.73, 19.4x EV/OE ~$0.74B, ~5.9%/yr). Sun Belt apartments, low debt | 2026-12-22 |
-| 82-46 | FRT | real_estate | neutral | Duet | in progress | S&P 500, no deep dive yet: Federal Realty, shopping centre REIT, $9B | 2026-12-22 |
+| 82-46 | ~~FRT~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $41.14 (intrinsic $80; price $108.10, 18.7x EV/OE ~$0.78B, ~7.2%/yr). Best suburban retail sites, low debt | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap industrials, materials, energy and utilities with no deep dive yet (added 2026-12-22)
 

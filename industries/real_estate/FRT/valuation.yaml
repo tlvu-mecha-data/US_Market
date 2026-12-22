@@ -1,0 +1,145 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Q3 2026: net income $66M + minority $3M + 85% of D&A $100M ($85M) + interest $48M = ~$202M a quarter = ~$0.81B; FFO ~$7.30/share less recurring capex plus interest = ~$0.75B. Used $0.78B.
+ticker: FRT
+name: Federal Realty Investment Trust
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~100 shopping centres and mixed-use properties (Santana Row, Pike & Rose) in the richest US suburbs (DC, Boston, NY, Bay Area, LA, Miami). Dividend
+  raised every year for 55+ years [Reference]. Preferred $160M counted as debt.
+market:
+  price: 108.1
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 86.6
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 4884
+  lease_liabilities: 173
+  cash: 110
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 256
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 744.0
+  net_income: 210.2
+  dividends: 250.4
+  buybacks_net: -110.9
+  equity_end: 1663.7
+  d_and_a: 174.8
+  capex: 46.1
+  sbc: 11.2
+- year: 2016
+  revenue: 801.6
+  net_income: 249.9
+  dividends: 274.4
+  buybacks_net: -329.1
+  equity_end: 1976.7
+  d_and_a: 193.6
+  capex: 57.6
+  sbc: 9.9
+- year: 2017
+  revenue: 857.3
+  net_income: 289.9
+  dividends: 287.0
+  buybacks_net: -118.6
+  equity_end: 2266.7
+  d_and_a: 216.1
+  capex: 77.0
+  sbc: 11.0
+- year: 2018
+  revenue: 915.4
+  net_income: 241.9
+  dividends: 297.3
+  buybacks_net: -130.9
+  equity_end: 2345.9
+  d_and_a: 244.2
+  capex: 66.1
+  sbc: 11.7
+- year: 2019
+  revenue: 935.8
+  net_income: 353.9
+  dividends: 311.0
+  buybacks_net: -143.0
+  equity_end: 2535.3
+  d_and_a: 239.8
+  capex: 82.8
+  sbc: 12.3
+- year: 2020
+  revenue: 835.5
+  net_income: 131.7
+  dividends: 320.3
+  buybacks_net: -99.2
+  equity_end: 2464.2
+  d_and_a: 255.0
+  capex: null
+  sbc: 11.9
+- year: 2021
+  revenue: 951.2
+  net_income: 261.5
+  dividends: 332.1
+  buybacks_net: -173.0
+  equity_end: 2580.6
+  d_and_a: 280.0
+  capex: null
+  sbc: 13.0
+- year: 2022
+  revenue: 1074.4
+  net_income: 385.5
+  dividends: 344.7
+  buybacks_net: -307.3
+  equity_end: 2954.0
+  d_and_a: 302.4
+  capex: null
+  sbc: 13.7
+- year: 2023
+  revenue: 1132.2
+  net_income: 237.0
+  dividends: 355.2
+  buybacks_net: -131.9
+  equity_end: 2963.5
+  d_and_a: 321.8
+  capex: null
+  sbc: 14.3
+- year: 2024
+  revenue: 1202.5
+  net_income: 295.2
+  dividends: 369.2
+  buybacks_net: -304.0
+  equity_end: 3171.6
+  d_and_a: 342.6
+  capex: null
+  sbc: 16.4
+- year: 2025
+  revenue: 1279.0
+  net_income: 411.1
+  dividends: 384.8
+  buybacks_net: -54.5
+  equity_end: 3248.7
+  d_and_a: 367.8
+  capex: null
+  sbc: 14.6
+assumptions:
+  normalized_owner_earnings: 780
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null
