@@ -49,3 +49,9 @@ See valuation.md. On today's record margin (OE ~$160M) the shares are ~31x; on a
 
 **Watch.** A clean, debt-free contractor riding the power-plant boom, with excellent returns on retained profit, but priced for the
 boom to last. Buy price $147.86.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~10) is removed: owner earnings 140 → 150.
+
+Result: buy price $147.86 → $156.91 (intrinsic $227.48 → $241.39; return at today's price -4.9% → -3.5%).

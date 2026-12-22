@@ -46,3 +46,9 @@ EV/owner earnings: OE ~$140M; growth 15% (years 1-5) and 10% (6-10); exit 25x; b
 ## 3. Verdict
 
 **Watch.** A good business model priced for many years of perfect execution. Review on FY2026 results (Mar 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 140 → 160.
+
+Result: buy price $26.68 → $31.72 (intrinsic $40.45 → $47.45; return at today's price -1.4% → 1.4%).

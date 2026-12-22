@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/unit; units millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~5) is added back: owner earnings 230 -> 235.
 # OE basis: [Inference] mid-cycle operating profit ~260 (2021-25: 142, 460, 244, 251, 232; last four quarters 354), partnership so
 # little tax (tax 0) - preferred and general-partner payouts ~26 a year - stock pay ~5 = ~230. Capex ~90-105 vs D&A ~140, so
 # depreciation covers upkeep.
@@ -37,7 +38,7 @@ history:
 - {year: 2024, revenue: 17164, net_income: 83, dividends: 122, buybacks_net: 85, equity_end: 680, d_and_a: 140, capex: 103, sbc: 0}
 - {year: 2025, revenue: 18561, net_income: 72, dividends: 127, buybacks_net: 23, equity_end: 640, d_and_a: 143, capex: 91, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 230
+  normalized_owner_earnings: 235
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

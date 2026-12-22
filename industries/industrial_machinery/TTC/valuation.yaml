@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends Oct 31.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~25) is added back: owner earnings 450 -> 475.
 # OE basis: [Inference] FY2026 operating profit 523 + 43 one-offs = 566 x (1-0.22) = 441 + ~35 amortisation - ~25 stock pay = ~450;
 # capex (83) below depreciation (~100).
 ticker: TTC
@@ -36,7 +37,7 @@ history:
 - {year: 2025, revenue: 4510, net_income: 316, dividends: 151, buybacks_net: 288, equity_end: 1482, d_and_a: 143, capex: 88, sbc: 0}
 - {year: 2026, revenue: 4850, net_income: 386, dividends: 150, buybacks_net: 375, equity_end: 1338, d_and_a: 135, capex: 83, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 450
+  normalized_owner_earnings: 475
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

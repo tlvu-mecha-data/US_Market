@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~30) is added back: owner earnings 285 -> 315.
 # OE basis: [Inference] FY2026 (to Oct) operating profit 367 + one-offs ~21 = ~388 (4.2% of 9,279 sales) x (1-0.26) = ~287
 # + deal amortisation ~55 (est.) - stock pay ~30 (est.) - capex above depreciation ~28 = ~284. ~285 used.
 ticker: ABM
@@ -35,7 +36,7 @@ history:
 - {year: 2025, revenue: 8746, net_income: 162, dividends: 66, buybacks_net: 130, equity_end: 1790, d_and_a: 106, capex: 79, sbc: 0}
 - {year: 2026, revenue: 9279, net_income: 198, dividends: 68, buybacks_net: 102, equity_end: 1848, d_and_a: 118, capex: 90, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 285
+  normalized_owner_earnings: 315
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

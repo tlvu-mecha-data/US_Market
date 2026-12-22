@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A recovery bet with debt; buy only well below today's price. Buy price $6.58.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~15) is removed: owner earnings 154 → 169.
+
+Result: buy price $6.58 → $8.08 (intrinsic $15.09 → $17.41; return at today's price 5.5% → 7.7%).

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~60) is added back: owner earnings 1150 -> 1210.
 # OE basis: [Inference] cyclical oilfield equipment: 2025 operating profit 1,320 + 73 one-offs = 1,393; TTM ~1,750 (TTM EPS $3.17 vs
 # $2.30). After 24% tax: 2025 ~1,060, TTM ~1,330; less ~60 stock pay; capex (317) below D&A (442). Losses 2020-22, so a normal
 # year is set at 1,150, between 2025 and TTM.
@@ -37,7 +38,7 @@ history:
 - {year: 2024, revenue: 9083, net_income: 843, dividends: 86, buybacks_net: 400, equity_end: null, d_and_a: 393, capex: 282, sbc: 0}
 - {year: 2025, revenue: 9933, net_income: 964, dividends: 82, buybacks_net: 918, equity_end: null, d_and_a: 442, capex: 317, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 1150
+  normalized_owner_earnings: 1210
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

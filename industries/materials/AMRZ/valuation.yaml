@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~50) is added back: owner earnings 1500 -> 1550.
 # OE basis: [Inference] TTM Q3 2026 operating profit 1,903 x (1-0.22) = 1,484 + ~100 intangible amortisation, less ~50 stock pay
 # ~= 1,530; maintenance capex taken equal to depreciation (2025 capex 788 vs D&A 914). Normal year rounded to 1,500.
 ticker: AMRZ
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 11704, net_income: 1274, dividends: 0, buybacks_net: 0, equity_end: 9914, d_and_a: 889, capex: 642, sbc: 0}
 - {year: 2025, revenue: 11815, net_income: 1185, dividends: 0, buybacks_net: 0, equity_end: 13258, d_and_a: 914, capex: 788, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 1500
+  normalized_owner_earnings: 1550
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

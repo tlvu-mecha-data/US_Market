@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Cheap on today's peak profit, fully priced on a normal year. Buy price $3.50.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~25) is removed: owner earnings 330 → 355.
+
+Result: buy price $3.50 → $4.94 (intrinsic $16.46 → $18.89; return at today's price 2.8% → 4.6%).

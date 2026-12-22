@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~10) is added back: owner earnings 160 -> 170.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 264 (6.1% of 4,315 sales, a record margin) x (1-0.27) = ~193 + amortisation ~20
 # - stock pay ~10 (est.) - capex above depreciation ~25 = ~178; at a more usual ~5% margin OE is ~140. ~160 used.
 ticker: MYRG
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 3362, net_income: 30, dividends: 0, buybacks_net: 75, equity_end: 600, d_and_a: 65, capex: 76, sbc: 0}
 - {year: 2025, revenue: 3658, net_income: 118, dividends: 0, buybacks_net: 75, equity_end: 650, d_and_a: 67, capex: 94, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 160
+  normalized_owner_earnings: 170
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

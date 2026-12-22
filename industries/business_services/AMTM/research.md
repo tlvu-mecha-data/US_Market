@@ -46,3 +46,9 @@ EV/owner earnings: OE ~$780M; growth 3%; exit 11x; buy price = lower of intrinsi
 
 **Watch.** Cheap on cash flow and paying down debt, but a thin-margin contractor with a short, messy record. Review on Q1 FY2027
 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~40) is removed: owner earnings 780 → 820.
+
+Result: buy price $12.31 → $13.63 (intrinsic $29.70 → $31.90; return at today's price 9.1% → 10.4%).

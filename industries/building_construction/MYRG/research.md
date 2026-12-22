@@ -47,3 +47,9 @@ See valuation.md. On record TTM profit (OE ~$178M) the shares are ~29x; on a usu
 ## 3. Verdict
 
 **Watch.** A good contractor in a strong market, but priced as if record margins will last. Buy price $105.09.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~10) is removed: owner earnings 160 → 170.
+
+Result: buy price $105.09 → $112.52 (intrinsic $175.00 → $186.80; return at today's price -4.1% → -2.9%).

@@ -49,3 +49,9 @@ See valuation.md. OE = mid-cycle operating profit ~575 x (1 - 27% tax) - partner
 
 **Watch.** Cheap on the cycle (~13x) and shareholder-friendly, but a cyclical commodity-like business whose per-share profit has
 not grown. Buy price $25.33; a price nearer $40 would be worth a fresh look if FY2027 profit recovers.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 330 → 350.
+
+Result: buy price $25.33 → $28.12 (intrinsic $59.95 → $64.84; return at today's price 4.2% → 5.6%).

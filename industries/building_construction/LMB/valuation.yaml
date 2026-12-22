@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~6) is added back: owner earnings 36 -> 42.
 # OE basis: [Inference] operating profit ~45 (2025 49; last four quarters 41) x (1-0.25) = ~34 + deal amortisation ~8 - stock pay
 # ~6 = ~36. Capex small and close to depreciation.
 ticker: LMB
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 519, net_income: 31, dividends: 0, buybacks_net: 0, equity_end: 150, d_and_a: 10, capex: 6, sbc: 0}
 - {year: 2025, revenue: 647, net_income: 39, dividends: 0, buybacks_net: 0, equity_end: 190, d_and_a: 15, capex: 8, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 36
+  normalized_owner_earnings: 42
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

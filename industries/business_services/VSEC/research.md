@@ -48,3 +48,9 @@ relying on this [Inference].
 
 **Watch.** A fast-growing aviation aftermarket roll-up, priced at ~29x estimated owner earnings with growth paid for by new shares.
 Buy price $92.37.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~15) is removed: owner earnings 255 → 270.
+
+Result: buy price $92.37 → $99.51 (intrinsic $147.84 → $158.25; return at today's price 3.8% → 5.1%).

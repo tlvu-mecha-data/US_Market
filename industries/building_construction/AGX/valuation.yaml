@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~10) is added back: owner earnings 140 -> 150.
 # OE basis: [Inference] TTM to Oct 2026 operating profit 214 (~15.8% of 1,350 sales, a record margin for a contractor) x (1-0.21)
 # = ~169 - stock pay ~10 (est.) = ~159. At a more normal ~10-12% margin OE is ~110-130. ~140 used. Interest on cash excluded.
 ticker: AGX
@@ -35,7 +36,7 @@ history:
 - {year: 2025, revenue: 874, net_income: 85, dividends: 19, buybacks_net: 0, equity_end: 370, d_and_a: 2, capex: 2, sbc: 0}
 - {year: 2026, revenue: 945, net_income: 138, dividends: 25, buybacks_net: 0, equity_end: 450, d_and_a: 3, capex: 3, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 140
+  normalized_owner_earnings: 150
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

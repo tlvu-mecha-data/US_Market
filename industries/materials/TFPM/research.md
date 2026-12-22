@@ -42,3 +42,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A good streaming business priced for gold staying high. Buy price $11.62.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~6) is removed: owner earnings 223 → 229.
+
+Result: buy price $11.62 → $11.94 (intrinsic $16.59 → $17.06; return at today's price 4.1% → 4.7%).

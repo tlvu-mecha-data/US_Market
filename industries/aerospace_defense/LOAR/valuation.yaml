@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~20) is added back: owner earnings 140 -> 160.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 145 + 13 one-offs = 158 x (1-0.24) = 120 + ~40 deal amortisation
 # - ~20 stock pay = ~140. Capex tiny (13 in 2025).
 ticker: LOAR
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 403, net_income: 22, dividends: 0, buybacks_net: -637, equity_end: 1080, d_and_a: 43, capex: 9, sbc: 0}
 - {year: 2025, revenue: 496, net_income: 72, dividends: 0, buybacks_net: -2, equity_end: 1150, d_and_a: 51, capex: 13, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 140
+  normalized_owner_earnings: 160
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

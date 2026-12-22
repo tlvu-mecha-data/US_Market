@@ -50,3 +50,9 @@ margin of safety → intrinsic $191.02, 20%-a-year price **$116.14**.
 
 **Watch.** A steady aerospace supplier whose profit just stepped up; priced as if the step-up is permanent. Interesting near
 $116-134. Review on Q1 FY2027 results (late Jan 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 395 → 415.
+
+Result: buy price $116.14 → $123.60 (intrinsic $191.02 → $202.26; return at today's price -1.4% → -0.4%).

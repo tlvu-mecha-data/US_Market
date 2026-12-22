@@ -48,3 +48,9 @@ of ~$1.15B. Growth 5%, exit 13x, 40% margin of safety → intrinsic $45.00, buy 
 
 **Watch.** A leader in subsea equipment with a clean balance sheet now, but priced near the top of its cycle. Interesting near
 $27-30. Review on FY2026 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~60) is removed: owner earnings 1150 → 1210.
+
+Result: buy price $27.00 → $28.38 (intrinsic $45.00 → $47.31; return at today's price 1.2% → 2.3%).

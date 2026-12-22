@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~8) is added back: owner earnings 80 -> 88.
 # OE basis: [Inference] FY2026 (to Aug) operating profit 109 (15.8% of 688 sales) x (1-0.23) = ~84 - stock pay ~8 (est.)
 # + small amortisation = ~78. ~80 used. Capex (~7) below D&A (~12).
 ticker: WDFC
@@ -34,7 +35,7 @@ history:
 - {year: 2025, revenue: 620, net_income: 91, dividends: 50, buybacks_net: 12, equity_end: 260, d_and_a: 10, capex: 5, sbc: 0}
 - {year: 2026, revenue: 688, net_income: 82, dividends: 54, buybacks_net: 30, equity_end: 273, d_and_a: 12, capex: 7, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 80
+  normalized_owner_earnings: 88
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions (converted from BRL at 5.73 per USD, FRED Dec 11 2026); price USD/share.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~30) is added back: owner earnings 400 -> 430.
 # OE basis: [Inference] last four quarters operating profit BRL 4,318m (~$754m) x (1-0.30 tax) = ~$528m - development and other
 # capex above depreciation and amortisation ~$100m (est.; capitalised development BRL ~14.9B on the balance sheet) - stock pay
 # ~$30m = ~$400m. Eve (eVTOL subsidiary) losses are inside operating profit.
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 6182, net_income: 335, dividends: 0, buybacks_net: 0, equity_end: 2900, d_and_a: 220, capex: 450, sbc: 0}
 - {year: 2025, revenue: 7309, net_income: 341, dividends: 105, buybacks_net: 0, equity_end: 3100, d_and_a: 240, capex: 480, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 400
+  normalized_owner_earnings: 430
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -41,3 +41,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A clean royalty business, priced for gold staying near its high. Buy price $12.40.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~8) is removed: owner earnings 205 → 213.
+
+Result: buy price $12.40 → $12.87 (intrinsic $17.71 → $18.39; return at today's price 2.3% → 3.1%).

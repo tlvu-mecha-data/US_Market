@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~25) is added back: owner earnings 660 -> 685.
 # OE basis: [Inference] continuing operating profit FY2025 617 + 22 one-offs = 639; TTM ~750 on data-centre growth (estimate) x
 # (1-0.22) = 585 + ~100 non-cash amortisation of acquired intangibles - ~25 stock pay = ~660. Capex (93) below depreciation.
 # Net income below is from continuing operations (Thermal Management sold in 2025; gains of 107/91/282 in 2023-25 excluded).
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 3006, net_income: 241, dividends: 127, buybacks_net: 97, equity_end: 3300, d_and_a: 146, capex: 74, sbc: 0}
 - {year: 2025, revenue: 3893, net_income: 429, dividends: 130, buybacks_net: 238, equity_end: 3797, d_and_a: 208, capex: 93, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 660
+  normalized_owner_earnings: 685
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

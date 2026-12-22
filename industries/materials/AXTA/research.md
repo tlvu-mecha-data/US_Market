@@ -49,3 +49,9 @@ EV/owner earnings: OE ~$640M; growth 3%; exit 14x; buy price = lower of intrinsi
 
 **Watch.** A good refinish franchise, but priced above our stand-alone value and about to become part of AkzoNobel. Look again at
 the combined company once the merger closes.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 640 → 670.
+
+Result: buy price $16.12 → $17.42 (intrinsic $31.69 → $33.72; return at today's price 5.5% → 6.6%).

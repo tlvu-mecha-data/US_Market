@@ -39,3 +39,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Good cash from joint ventures and little debt, but the price already reflects it. Buy price $33.36.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 176 → 196.
+
+Result: buy price $33.36 → $37.73 (intrinsic $53.98 → $60.69; return at today's price 4.3% → 6.9%).

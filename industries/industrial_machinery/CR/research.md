@@ -49,3 +49,9 @@ EV = market value $13.3B (58.6M diluted shares) + net debt $0.6B = **~$14.0B**, 
 
 **Watch.** A focused, improving niche industrial, priced at ~36x owner earnings. Interesting near $82-90. Review on FY2026 results
 (late Jan 2027), the first with PSI included.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~25) is removed: owner earnings 390 → 415.
+
+Result: buy price $81.97 → $87.95 (intrinsic $119.49 → $127.88; return at today's price -1.6% → -0.3%).

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~12) is added back: owner earnings 99 -> 111.
 # OE basis: [Inference] FY2026 (to Aug) operating profit 129 + one-offs ~3 = ~133 (20.3% of 652 sales) x (1-0.24) = ~101
 # + deal amortisation ~10 (est.) - stock pay ~12 (est.) = ~99.
 ticker: EPAC
@@ -35,7 +36,7 @@ history:
 - {year: 2025, revenue: 617, net_income: 93, dividends: 2, buybacks_net: 0, equity_end: 420, d_and_a: 0, capex: 0, sbc: 0}
 - {year: 2026, revenue: 652, net_income: 90, dividends: 2, buybacks_net: 0, equity_end: 453, d_and_a: 0, capex: 0, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 99
+  normalized_owner_earnings: 111
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

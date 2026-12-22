@@ -47,3 +47,9 @@ EV/owner earnings: OE ~$350M; growth 5%; exit 15x; buy price = lower of intrinsi
 ## 3. Verdict
 
 **Watch.** A decent franchise, but profit is flat for five years while debt doubled. Review on Q4 2026 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~25) is removed: owner earnings 350 → 375.
+
+Result: buy price $21.31 → $25.62 (intrinsic $53.64 → $60.26; return at today's price 3.6% → 5.2%).

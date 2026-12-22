@@ -44,3 +44,9 @@ See valuation.md (USD at 5.73 BRL).
 ## 3. Verdict
 
 **Watch.** A strong comeback story already priced in. Buy price $6.76.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 400 → 430.
+
+Result: buy price $6.76 → $7.40 (intrinsic $10.64 → $11.57; return at today's price -1.8% → -0.3%).

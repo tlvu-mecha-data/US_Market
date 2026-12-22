@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A good niche business priced for much faster growth than it has shown. Buy price $54.44.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~12) is removed: owner earnings 112 → 124.
+
+Result: buy price $54.44 → $62.35 (intrinsic $84.68 → $95.83; return at today's price -6.6% → -4.5%).

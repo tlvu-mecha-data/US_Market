@@ -48,3 +48,9 @@ Even counting stock pay as not a cost (OE ~$415M) the price is ~22x owner earnin
 
 **Watch.** The market prices GXO on its ~$900M of profit before depreciation, but the warehouses need ~$325M of capex a year and
 there is $2.8B of debt, so little is left for owners. Not close to a buy. Review on Q4 2026 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~65) is removed: owner earnings 350 → 415.
+
+Result: buy price $6.51 → $12.01 (intrinsic $27.18 → $36.52; return at today's price -3.8% → -0.2%).

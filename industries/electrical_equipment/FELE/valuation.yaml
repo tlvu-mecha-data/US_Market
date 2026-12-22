@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~15) is added back: owner earnings 230 -> 245.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 280 + one-offs ~15 = ~295 (13.0% of 2,264 sales) x (1-0.24) = ~224
 # + deal amortisation ~20 (est.) - stock pay ~15 (est.) = ~229. ~230 used. Capex (~45) below depreciation (~63).
 ticker: FELE
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 2021, net_income: 180, dividends: 47, buybacks_net: 54, equity_end: 1300, d_and_a: 56, capex: 42, sbc: 0}
 - {year: 2025, revenue: 2131, net_income: 147, dividends: 50, buybacks_net: 160, equity_end: 1290, d_and_a: 63, capex: 45, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 230
+  normalized_owner_earnings: 245
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~25) is added back: owner earnings 545 -> 570.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 622 x (1-0.24) = ~473 + deal amortisation ~100 (Webull dna line) - stock pay
 # ~25 (est.) = ~545. Capex (~113) a little above depreciation (~95). Cash from operations (317 in 2025) runs well below profit because
 # receivables keep growing (2,274 at Q3 2026).
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 5237, net_income: 11, dividends: 0, buybacks_net: -1203, equity_end: 2450, d_and_a: 187, capex: 123, sbc: 0}
 - {year: 2025, revenue: 6063, net_income: 277, dividends: 0, buybacks_net: 0, equity_end: 2730, d_and_a: 194, capex: 113, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 545
+  normalized_owner_earnings: 570
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

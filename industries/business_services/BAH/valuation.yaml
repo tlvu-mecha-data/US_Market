@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends March 31.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~90) is added back: owner earnings 800 -> 890.
 # OE basis: [Inference] FY2026 operating profit 1,033 + 61 one-offs = 1,094 x (1-0.24) = 831 (FY2026 tax of 11 was unusually low),
 # + ~60 amortisation - ~90 stock pay = ~800. Civil revenue is falling (FY2026 revenue -6%) and TTM EPS is $6.45, so no uplift.
 ticker: BAH
@@ -35,7 +36,7 @@ history:
 - {year: 2025, revenue: 11980, net_income: 930, dividends: 268, buybacks_net: 774, equity_end: 1030, d_and_a: 165, capex: 98, sbc: 0}
 - {year: 2026, revenue: 11217, net_income: 845, dividends: 276, buybacks_net: 553, equity_end: 1124, d_and_a: 163, capex: 90, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 800
+  normalized_owner_earnings: 890
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

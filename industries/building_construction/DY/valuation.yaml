@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends late January.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~40) is added back: owner earnings 480 -> 520.
 # OE basis: [Inference] FY2027 (to Jan 2027) operating profit ~600 (503 in the first nine months + ~100 guided Q4) + ~120 deal
 # amortisation = ~720 x (1-0.24) = ~547 - ~40 stock pay = ~510; trimmed to ~480 because management guides fiber-to-the-home
 # revenue down more than 10% in FY2028 [Reference]. Capex (~250) about equals depreciation before deal amortisation.
@@ -39,7 +40,7 @@ history:
 - {year: 2025, revenue: 4702, net_income: 233, dividends: 0, buybacks_net: 74, equity_end: 1310, d_and_a: 199, capex: 250, sbc: 0}
 - {year: 2026, revenue: 5546, net_income: 281, dividends: 0, buybacks_net: 32, equity_end: 1640, d_and_a: 270, capex: 241, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 480
+  normalized_owner_earnings: 520
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

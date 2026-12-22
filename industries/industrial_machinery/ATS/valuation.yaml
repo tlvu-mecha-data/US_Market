@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions (converted from CAD at 1.4418 per USD, FRED Dec 18 2026); price USD/share.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~15) is added back: owner earnings 154 -> 169.
 # OE basis: [Inference] mid-cycle operating profit before one-offs ~CAD 260 (FY2023-24: ~253, ~336; FY2025 ~75; last four
 # quarters ~175, all before one-off charges) x (1-0.26 tax) = ~192 + deal amortisation after tax ~45 - stock pay ~15 = ~CAD 222
 # = ~$154m. Capex close to depreciation.
@@ -35,7 +36,7 @@ history:
 - {year: 2025, revenue: 1757, net_income: -19, dividends: 0, buybacks_net: 0, equity_end: 1150, d_and_a: 61, capex: 50, sbc: 0}
 - {year: 2026, revenue: 2062, net_income: 50, dividends: 0, buybacks_net: 0, equity_end: 1200, d_and_a: 59, capex: 50, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 154
+  normalized_owner_earnings: 169
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

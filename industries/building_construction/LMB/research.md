@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A well-run turnaround that passes the 20-cent test, but still ~23x owner earnings after the fall. Buy price $24.36.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~6) is removed: owner earnings 36 → 42.
+
+Result: buy price $24.36 → $30.43 (intrinsic $46.74 → $56.54; return at today's price 3.8% → 7.4%).

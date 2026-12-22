@@ -46,3 +46,9 @@ See valuation.md. Most of the gap between intrinsic ($46) and the 20%-a-year pri
 ## 3. Verdict
 
 **Watch.** A steady, low-margin service business with too much debt to be cheap at ~17x owner earnings. Buy price $15.84.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 285 → 315.
+
+Result: buy price $15.84 → $20.54 (intrinsic $45.67 → $53.51; return at today's price 4.7% → 7.1%).

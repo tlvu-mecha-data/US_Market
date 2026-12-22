@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~25) is added back: owner earnings 505 -> 530.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 586 + one-off costs 29 = ~615 (16% margin) x (1-0.24) = ~467 + deal amortisation
 # ~65 (Webull dna line) - stock pay ~25 (est.) = ~505. Capex (~130) below depreciation (~175); maintenance set to depreciation.
 ticker: ST
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 3933, net_income: 128, dividends: 72, buybacks_net: 64, equity_end: 3000, d_and_a: 313, capex: 159, sbc: 0}
 - {year: 2025, revenue: 3705, net_income: 31, dividends: 70, buybacks_net: 121, equity_end: 2850, d_and_a: 256, capex: 131, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 505
+  normalized_owner_earnings: 530
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~30) is added back: owner earnings 400 -> 430.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 408 (Q3 2026 alone 114, ~456 a year) x (1-0.24) = ~310
 # + deal amortisation ~100 (est., D&A 151 in 2025) - stock pay ~30 (est.) = ~380; Q3 run-rate ~425. ~400 used.
 ticker: ESI
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 2457, net_income: 244, dividends: 78, buybacks_net: 0, equity_end: 2450, d_and_a: 158, capex: 68, sbc: 0}
 - {year: 2025, revenue: 2551, net_income: 191, dividends: 78, buybacks_net: 25, equity_end: 2650, d_and_a: 151, capex: 62, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 400
+  normalized_owner_earnings: 430
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

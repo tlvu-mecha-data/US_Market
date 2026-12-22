@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A well-run buyer of trucking firms in a downturn; the price already assumes recovery. Buy price $35.19.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 560 → 580.
+
+Result: buy price $35.19 → $37.68 (intrinsic $77.85 → $81.86; return at today's price 4.7% → 5.6%).

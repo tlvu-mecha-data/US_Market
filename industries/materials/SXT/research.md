@@ -46,3 +46,9 @@ EV/owner earnings: OE ~$188M; growth 6%; exit 18x; buy price = lower of intrinsi
 ## 3. Verdict
 
 **Watch.** A good niche with a real tailwind, but priced well ahead of it. Review on Q4 2026 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~10) is removed: owner earnings 188 → 198.
+
+Result: buy price $38.20 → $41.20 (intrinsic $58.77 → $62.86; return at today's price -2.2% → -1.1%).

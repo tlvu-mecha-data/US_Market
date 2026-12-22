@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~40) is added back: owner earnings 780 -> 820.
 # OE basis: [Inference] FY2025 operating profit 554 + 138 one-offs = 692 x (1-0.24) = 526 + ~228 non-cash amortisation of acquired
 # intangibles (D&A 327, depreciation ~100 = capex 96) = ~754; TTM ~10% higher; less ~40 stock pay -> normal year 780.
 # Common holders also lose value to the Series A preferred's yearly dividend paid in new shares (net income to common was
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 7018, net_income: -224, dividends: 0, buybacks_net: 142, equity_end: null, d_and_a: 302, capex: 84, sbc: 0}
 - {year: 2025, revenue: 7911, net_income: -288, dividends: 0, buybacks_net: 75, equity_end: null, d_and_a: 327, capex: 96, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 780
+  normalized_owner_earnings: 820
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

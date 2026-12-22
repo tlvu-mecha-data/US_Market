@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends ~Oct 1.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~40) is added back: owner earnings 780 -> 820.
 # OE basis: [Inference] FY2026 operating profit 627 + 21 one-offs = 648 x (1-0.22) = 505 + ~330 deal amortisation (cash-flow D&A 409,
 # little equipment) - ~40 stock pay = ~795; cross-check CFO 627 - capex 44 + after-tax interest ~196 = ~780. Use 780.
 ticker: AMTM
@@ -34,7 +35,7 @@ history:
 - {year: 2025, revenue: 14393, net_income: 66, dividends: 0, buybacks_net: 0, equity_end: 4600, d_and_a: 519, capex: 27, sbc: 0}
 - {year: 2026, revenue: 13825, net_income: 338, dividends: 0, buybacks_net: 0, equity_end: 4880, d_and_a: 409, capex: 44, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 780
+  normalized_owner_earnings: 820
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

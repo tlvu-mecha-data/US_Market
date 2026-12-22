@@ -51,3 +51,9 @@ EV = market value $19.8B (430M diluted shares) + net debt $3.6B = **~$23.4B**, 3
 
 **Watch.** A useful recurring-service business, but grown by deals, with preferred-stock dilution and a price near 30x. Only
 interesting near $15-19. Review on FY2026 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~40) is removed: owner earnings 780 → 820.
+
+Result: buy price $14.87 → $16.07 (intrinsic $27.24 → $29.07; return at today's price 0.2% → 1.2%).

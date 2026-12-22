@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~8) is added back: owner earnings 205 -> 213.
 # OE basis: [Inference] last four quarters operating profit ~293 before a 7.6 gain, taken down to ~260 because gold is near a
 # record (royalty income follows the gold price) x (1-0.17 tax) = ~216 - stock pay ~8 = ~205. Depletion of royalties is kept as
 # a cost, as new royalties must be bought to replace them.
@@ -33,7 +34,7 @@ history:
 - {year: 2024, revenue: 191, net_income: 16, dividends: 33, buybacks_net: 0, equity_end: 1250, d_and_a: 45, capex: 60, sbc: 0}
 - {year: 2025, revenue: 277, net_income: 206, dividends: 31, buybacks_net: 0, equity_end: 1420, d_and_a: 50, capex: 60, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 205
+  normalized_owner_earnings: 213
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

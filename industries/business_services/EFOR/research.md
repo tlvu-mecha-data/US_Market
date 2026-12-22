@@ -48,3 +48,9 @@ gap between intrinsic ($40) and the 20%-a-year price ($10) [Inference].
 
 **Watch.** Cheap on book and on a recovery, but profit has fallen four years in a row and AI is a real threat to IT staffing. Buy price
 $9.92; intrinsic less 30% is $28.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~40) is removed: owner earnings 200 → 240.
+
+Result: buy price $9.92 → $18.19 (intrinsic $40.14 → $54.46; return at today's price 6.6% → 11.1%).

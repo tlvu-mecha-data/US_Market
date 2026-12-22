@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~12) is added back: owner earnings 112 -> 124.
 # OE basis: [Inference] operating profit before one-offs ~150 (2021-25: ~76, 133, 140, 134, 113; last four quarters ~145, last two
 # ~51 a quarter) x (1-0.20 tax) = ~120 + deal amortisation ~15 - stock pay ~12 - capex above depreciation ~11 = ~112.
 ticker: MTRN
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 1685, net_income: 6, dividends: 11, buybacks_net: 0, equity_end: 890, d_and_a: 69, capex: 81, sbc: 0}
 - {year: 2025, revenue: 1787, net_income: 75, dividends: 12, buybacks_net: 8, equity_end: 950, d_and_a: 69, capex: 80, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 112
+  normalized_owner_earnings: 124
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

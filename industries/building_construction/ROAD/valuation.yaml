@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~20) is added back: owner earnings 236 -> 256.
 # OE basis: [Inference] FY Sep 2026 operating profit 302 (one-offs ~1) x (1-0.25) = ~226 + deal amortisation ~30 (est.)
 # - stock pay ~20 (est.) = ~236. Capex (182) about equals depreciation (~150 plus amortisation); maintenance set to depreciation.
 ticker: ROAD
@@ -36,7 +37,7 @@ history:
 - {year: 2025, revenue: 2812, net_income: 102, dividends: 0, buybacks_net: 24, equity_end: 1000, d_and_a: 148, capex: 138, sbc: 0}
 - {year: 2026, revenue: 3674, net_income: 142, dividends: 0, buybacks_net: 34, equity_end: 1127, d_and_a: 178, capex: 182, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 236
+  normalized_owner_earnings: 256
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

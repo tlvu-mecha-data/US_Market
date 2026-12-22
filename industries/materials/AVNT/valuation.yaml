@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~20) is added back: owner earnings 315 -> 335.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 330 + ~25 of Q4 2025 one-offs = ~355 (10.4% of 3,416 sales) x (1-0.25) = ~266
 # + deal amortisation ~70 (est., intangibles 1,396) - stock pay ~20 (est.) = ~316. ~315 used. Capex (~107) near depreciation.
 ticker: AVNT
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 3240, net_income: 170, dividends: 94, buybacks_net: 0, equity_end: 2350, d_and_a: 180, capex: 122, sbc: 0}
 - {year: 2025, revenue: 3260, net_income: 82, dividends: 99, buybacks_net: 0, equity_end: 2380, d_and_a: 186, capex: 107, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 315
+  normalized_owner_earnings: 335
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

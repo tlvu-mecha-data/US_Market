@@ -43,3 +43,9 @@
 
 **Too hard.** Too much debt for a business whose profit is falling; the equity is a thin slice on top. Look again when debt is
 well below 3x normal operating profit and earnings recover.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 620 → 650.
+
+Result: buy price $-2.54 → $-1.80 (intrinsic $8.90 → $10.18; return at today's price 4.0% → 5.2%).

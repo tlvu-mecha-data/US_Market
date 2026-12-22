@@ -51,3 +51,9 @@ EV = market value $8.6B (95M diluted shares) + net debt $0.7B = **~$9.4B**, 20.8
 
 **Watch.** A high-return, shareholder-friendly business that has stopped growing. Interesting near $41-46. Review on Q1 FY2027
 results (early Mar 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~25) is removed: owner earnings 450 → 475.
+
+Result: buy price $41.19 → $43.90 (intrinsic $66.15 → $70.26; return at today's price 2.5% → 3.8%).

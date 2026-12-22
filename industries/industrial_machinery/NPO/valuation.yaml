@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~15) is added back: owner earnings 225 -> 240.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 131 + one-offs 72 = ~203 (15.7%) x (1-0.23) = ~156 + deal amortisation ~65 (est.)
 # - stock pay ~15 (est.) = ~206; Q3 2026 alone runs at ~246 a year. ~225 used. Capex (~48) below depreciation.
 ticker: NPO
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 1049, net_income: 73, dividends: 25, buybacks_net: 0, equity_end: 1460, d_and_a: 100, capex: 33, sbc: 0}
 - {year: 2025, revenue: 1143, net_income: 41, dividends: 26, buybacks_net: 0, equity_end: 1530, d_and_a: 103, capex: 48, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 225
+  normalized_owner_earnings: 240
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~25) is added back: owner earnings 330 -> 355.
 # OE basis: [Inference] mid-cycle operating profit before one-offs ~490 (2023-25: 357, 238, 446; last four quarters 836,
 # lifted by metal price effects; average of the four ~470 plus one-offs) x (1-0.28) = ~353 - stock pay ~25 (est.) = ~330. Capex ~330-410 vs D&A ~300-330, close enough.
 # Pension and other employee obligations ~400 (est. from other liabilities 582) treated as debt.
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 7335, net_income: 56, dividends: 0, buybacks_net: 79, equity_end: 950, d_and_a: 304, capex: 413, sbc: 0}
 - {year: 2025, revenue: 8449, net_income: 273, dividends: 0, buybacks_net: 115, equity_end: 1100, d_and_a: 330, capex: 330, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 330
+  normalized_owner_earnings: 355
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends around Oct 1.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~20) is added back: owner earnings 395 -> 415.
 # OE basis: [Inference] FY2026 profit before interest and tax = 484 (Webull op. line is after interest) + 66 interest - 21 one-off
 # gain = ~529 x (1-0.22) = ~413; maintenance capex ~ depreciation (capex 136 vs D&A 122); less ~20 stock pay = ~395.
 # Net income is continuing operations (FY2026 excludes a 42 gain on businesses sold).
@@ -36,7 +37,7 @@ history:
 - {year: 2025, revenue: 3861, net_income: 235, dividends: 36, buybacks_net: 119, equity_end: 1912, d_and_a: 104, capex: 145, sbc: 0}
 - {year: 2026, revenue: 4523, net_income: 378, dividends: 38, buybacks_net: 134, equity_end: 2285, d_and_a: 122, capex: 136, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 395
+  normalized_owner_earnings: 415
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

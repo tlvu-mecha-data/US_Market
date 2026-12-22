@@ -44,3 +44,9 @@ See valuation.md (kept for reference).
 ## 3. Verdict
 
 **Too hard.** Look again if paper prices recover and net debt falls below about 3x owner earnings.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~15) is removed: owner earnings 150 → 165.
+
+Result: buy price $-1.45 → $0.83 (intrinsic $11.39 → $14.96; return at today's price -4.4% → -2.3%).

@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted. Fiscal year ends late March/early April.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~20) is added back: owner earnings 440 -> 460.
 # OE basis: [Inference] TTM Q2 FY2027 operating profit ~490 (FY2026 421 + one-offs; TTM EPS $11.18 vs $9.09 FY2026) x (1-0.22)
 # = 382 + ~75 non-cash amortisation of acquired intangibles (cash-flow D&A 129, capex 73) - ~20 stock pay = ~440.
 ticker: RBC
@@ -37,7 +38,7 @@ history:
 - {year: 2025, revenue: 1636, net_income: 234, dividends: 0, buybacks_net: -25, equity_end: 2829, d_and_a: 120, capex: 50, sbc: 0}
 - {year: 2026, revenue: 1871, net_income: 288, dividends: 0, buybacks_net: -10, equity_end: 3361, d_and_a: 129, capex: 73, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 440
+  normalized_owner_earnings: 460
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

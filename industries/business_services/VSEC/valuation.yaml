@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~15) is added back: owner earnings 255 -> 270.
 # OE basis: [Inference] after 2026 purchases (Q3 2026 sales 541 vs 301 in Q4 2025; goodwill now 1,854). Q3 2026 operating profit 77
 # + one-offs 1 + amortisation ~23 = ~101 before amortisation; ~90 a quarter assumed = ~360 a year, x (1-0.25) = ~270 - stock pay
 # ~15 (est.) = ~255. Shares 31.8M diluted (28.1M outstanding; difference not checked).
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 786, net_income: 15, dividends: 7, buybacks_net: 0, equity_end: 980, d_and_a: 18, capex: 0, sbc: 0}
 - {year: 2025, revenue: 1112, net_income: 12, dividends: 8, buybacks_net: 0, equity_end: 1500, d_and_a: 26, capex: 0, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 255
+  normalized_owner_earnings: 270
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

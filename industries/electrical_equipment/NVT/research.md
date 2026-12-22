@@ -49,3 +49,9 @@ EV = market value $19.7B (162.5M diluted shares) + net debt $1.2B = **~$20.9B**,
 
 **Watch.** A good position in data-centre and grid spending, priced for it. Interesting near $52-60. Review on FY2026 results
 (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~25) is removed: owner earnings 660 → 685.
+
+Result: buy price $52.31 → $54.56 (intrinsic $77.45 → $80.65; return at today's price 1.9% → 2.7%).

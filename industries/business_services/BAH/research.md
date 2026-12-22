@@ -50,3 +50,9 @@ EV = market value $12.9B (120M diluted shares) + net debt $4.2B = **~$17.1B**, 2
 
 **Watch.** A good cash generator facing a federal spending squeeze, with more debt than we like. Interesting near $31-44. Review on
 Q3 FY2027 results (late Jan 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~90) is removed: owner earnings 800 → 890.
+
+Result: buy price $31.21 → $38.63 (intrinsic $63.30 → $74.33; return at today's price 1.0% → 3.4%).

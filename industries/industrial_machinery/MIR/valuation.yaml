@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~30) is added back: owner earnings 115 -> 145.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 64 (one-offs ~1) x (1-0.25) = ~48 + deal amortisation ~95 (est., D&A ~138
 # less depreciation ~40) - stock pay ~30 (est.) = ~115. Capex (~36-49) about equals depreciation.
 ticker: MIR
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 861, net_income: -36, dividends: 0, buybacks_net: 0, equity_end: 1480, d_and_a: 150, capex: 49, sbc: 0}
 - {year: 2025, revenue: 925, net_income: 29, dividends: 0, buybacks_net: -425, equity_end: 1950, d_and_a: 138, capex: 36, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 115
+  normalized_owner_earnings: 145
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -46,3 +46,9 @@ See valuation.md. OE = FY2026 operating profit 109 x (1 - 23% tax) - stock pay ~
 ## 3. Verdict
 
 **Watch.** A wonderful little brand at a price that leaves nothing for the buyer. Buy price $75.89.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~8) is removed: owner earnings 80 → 88.
+
+Result: buy price $75.89 → $83.67 (intrinsic $101.18 → $111.56; return at today's price -2.3% → -0.3%).

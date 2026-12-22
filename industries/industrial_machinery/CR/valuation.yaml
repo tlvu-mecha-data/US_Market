@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~25) is added back: owner earnings 390 -> 415.
 # OE basis: [Inference] FY2025 operating profit 424 (continuing); with the PSI sensors business bought from Baker Hughes (closed
 # 2026, ~$1.06B, debt-funded [Reference]) TTM operating profit ~490 (estimate) x (1-0.23) = ~377 + ~40 non-cash deal amortisation
 # - ~25 stock pay = ~390. Capex (54) close to depreciation. Net income below is continuing operations (Crane NXT split 2023).
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 2131, net_income: 268, dividends: 47, buybacks_net: 1, equity_end: null, d_and_a: 51, capex: 37, sbc: 0}
 - {year: 2025, revenue: 2305, net_income: 332, dividends: 53, buybacks_net: 5, equity_end: null, d_and_a: 50, capex: 54, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 390
+  normalized_owner_earnings: 415
   normalize_years: 2
   maintenance_capex_factor: 1.0
   add_back_interest: false

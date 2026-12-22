@@ -51,3 +51,9 @@ price ($14) comes from the debt: a small change in the exit multiple moves the e
 
 **Watch.** A steady service business bought on borrowed money; at ~21x owner earnings with $4.2B of debt the shares leave no room
 for error. Buy price $13.58 (not a realistic target); intrinsic less 30% is $57.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 415 → 445.
+
+Result: buy price $13.58 → $20.62 (intrinsic $81.48 → $93.43; return at today's price 1.0% → 2.5%).

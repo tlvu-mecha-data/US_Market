@@ -51,3 +51,9 @@ See valuation.md. OE = (TTM operating profit 280 + one-offs ~15) x (1 - 24% tax)
 **Watch.** A good, steady business at a full price (~21x owner earnings) with flat sales for three years and a failing
 retained-earnings test. Buy price $50.19, about half today's price. Look again if the price nears ~$55-60 with the 2026 growth
 holding up.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~15) is removed: owner earnings 230 → 245.
+
+Result: buy price $50.19 → $54.14 (intrinsic $79.88 → $85.77; return at today's price 5.0% → 6.5%).

@@ -49,3 +49,9 @@ EV/owner earnings: OE ~$630M; growth 3%; exit 12x; buy price = lower of intrinsi
 
 **Watch.** A steady fee business tied to one gas producer, priced at ~21x owner earnings; fair for income, far from a 20%-a-year
 price. Review on Q4 2026 results (Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 630 → 650.
+
+Result: buy price $4.65 → $5.01 (intrinsic $11.28 → $11.85; return at today's price -2.2% → -1.5%).

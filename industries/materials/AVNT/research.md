@@ -49,3 +49,9 @@ See valuation.md. OE = underlying TTM operating profit ~355 x (1 - 25% tax) + de
 ## 3. Verdict
 
 **Watch.** A decent specialty-materials business with flat sales and a lot of debt, priced near fair value. Buy price $15.90.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 315 → 335.
+
+Result: buy price $15.90 → $17.92 (intrinsic $37.20 → $40.58; return at today's price 4.9% → 6.4%).

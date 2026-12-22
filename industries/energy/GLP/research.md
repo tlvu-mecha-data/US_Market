@@ -43,3 +43,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** An income vehicle with high debt in a slowly shrinking fuel market. Buy price $5.08.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~5) is removed: owner earnings 230 → 235.
+
+Result: buy price $5.08 → $6.21 (intrinsic $33.05 → $34.79; return at today's price 5.4% → 6.0%).

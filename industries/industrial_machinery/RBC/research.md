@@ -50,3 +50,9 @@ EV = market value $16.8B (31.7M diluted shares) + net debt $0.7B = **~$17.5B**, 
 
 **Watch.** A high-margin niche business, but the big Dodge deal diluted returns and the stock trades at ~40x owner earnings.
 Interesting near $180-190. Review on FY2027 results (May 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 440 → 460.
+
+Result: buy price $181.79 → $191.03 (intrinsic $267.72 → $280.86; return at today's price -2.8% → -1.9%).

@@ -46,3 +46,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** A low-cost producer whose margins have just halved, trading at ~22x owner earnings. Buy price $24.85.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~3) is removed: owner earnings 120 → 123.
+
+Result: buy price $24.85 → $25.57 (intrinsic $43.32 → $44.51; return at today's price 1.8% → 2.4%).

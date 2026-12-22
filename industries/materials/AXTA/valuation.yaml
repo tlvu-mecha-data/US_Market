@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~30) is added back: owner earnings 640 -> 670.
 # OE basis: [Inference] 2025 operating profit 733 + 25 one-offs = 758 x (1-0.23) = 584 + ~100 deal amortisation (cash-flow D&A 295
 # vs depreciation ~175) - ~30 stock pay = ~650; capex 196 about equals depreciation. Use 640.
 ticker: AXTA
@@ -37,7 +38,7 @@ history:
 - {year: 2024, revenue: 5276, net_income: 391, dividends: 0, buybacks_net: 96, equity_end: 2050, d_and_a: 280, capex: 140, sbc: 0}
 - {year: 2025, revenue: 5117, net_income: 378, dividends: 0, buybacks_net: 168, equity_end: 2350, d_and_a: 295, capex: 196, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 640
+  normalized_owner_earnings: 670
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

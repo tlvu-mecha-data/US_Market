@@ -46,3 +46,9 @@ EV/owner earnings: OE ~$330M; growth 6%; exit 17x; buy price = lower of intrinsi
 ## 3. Verdict
 
 **Watch.** A cleaner, better business than the old Rexnord, but priced for it. Review on Q4 2026 results (early Feb 2027).
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~25) is removed: owner earnings 330 → 355.
+
+Result: buy price $22.82 → $24.65 (intrinsic $33.07 → $35.68; return at today's price 3.8% → 5.5%).

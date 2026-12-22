@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~35) is added back: owner earnings 235 -> 270.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 318 x (1-0.23) = 245 + ~25 deal amortisation - ~35 stock pay = ~235.
 # Capex ~25 vs depreciation ~30.
 ticker: ITRI
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 2441, net_income: 239, dividends: 0, buybacks_net: 92, equity_end: 1450, d_and_a: 56, capex: 31, sbc: 0}
 - {year: 2025, revenue: 2367, net_income: 301, dividends: 0, buybacks_net: 93, equity_end: 1650, d_and_a: 50, capex: 23, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 235
+  normalized_owner_earnings: 270
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

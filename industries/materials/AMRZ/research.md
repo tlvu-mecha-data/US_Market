@@ -52,3 +52,9 @@ aggregate prices, infrastructure spending), exit 15x, 30% margin of safety → i
 interesting near $16-20, which would need a deep housing and construction slump. Review on FY2026 results (Feb 2027).
 
 Plain-English doc: https://claude.ai/artifact/4LVawS6aVLyVrJgcEpCZ4K
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~50) is removed: owner earnings 1500 → 1550.
+
+Result: buy price $16.27 → $17.19 (intrinsic $34.00 → $35.51; return at today's price 3.3% → 4.1%).

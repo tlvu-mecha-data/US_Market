@@ -49,3 +49,9 @@ See valuation.md. OE = (TTM operating profit 184 + one-offs ~4) x (1 - 27% tax) 
 
 **Watch.** A high-margin, parts-heavy niche leader, but it grows by buying, fails the 20-cent test and costs ~23x owner
 earnings. Buy price $141.58.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~12) is removed: owner earnings 153 → 165.
+
+Result: buy price $141.58 → $155.15 (intrinsic $208.54 → $227.36; return at today's price 5.8% → 7.5%).

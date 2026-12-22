@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~12) is added back: owner earnings 153 -> 165.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 184 + one-offs ~4 = ~188 (15.8% of 1,194 sales) x (1-0.27) = ~137
 # + deal amortisation ~28 (est.) - stock pay ~12 (est.) = ~153. Capex (~17-32) well below depreciation.
 ticker: KAI
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 1053, net_income: 112, dividends: 15, buybacks_net: -2, equity_end: 870, d_and_a: 50, capex: 21, sbc: 0}
 - {year: 2025, revenue: 1052, net_income: 102, dividends: 16, buybacks_net: -5, equity_end: 970, d_and_a: 51, capex: 17, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 153
+  normalized_owner_earnings: 165
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

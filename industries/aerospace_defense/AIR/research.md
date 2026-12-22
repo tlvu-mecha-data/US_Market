@@ -49,3 +49,9 @@ growth ~30 = ~$200M [Inference]. The stock is ~27% below its $154 52-week high [
 
 **Watch.** A growing aviation-services business, but profit turns into cash slowly and the shares cost ~26x owner earnings. Buy price
 $44.56.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 200 → 220.
+
+Result: buy price $44.56 → $50.96 (intrinsic $79.12 → $88.97; return at today's price 2.4% → 4.5%).

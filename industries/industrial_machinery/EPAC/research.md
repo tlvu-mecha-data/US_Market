@@ -48,3 +48,9 @@ See valuation.md. OE = FY2026 operating profit ~133 before one-offs x (1 - 24% t
 
 **Watch.** A high-margin, debt-light tool maker after a successful clean-up, but growth is slow and the price is fair, not cheap.
 Buy price $19.51.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~12) is removed: owner earnings 99 → 111.
+
+Result: buy price $19.51 → $21.98 (intrinsic $30.44 → $34.24; return at today's price 6.2% → 8.9%).

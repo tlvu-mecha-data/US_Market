@@ -45,3 +45,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Good contracted business, but debt and heavy capex leave little for shareholders at this price. Buy price $7.85.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~31) is removed: owner earnings 370 → 401.
+
+Result: buy price $7.85 → $10.76 (intrinsic $31.03 → $35.88; return at today's price 1.2% → 3.0%).

@@ -19,7 +19,7 @@ Average payout (dividends + net buybacks) / net income: 64%.
 | 2025 | 1,154 | 96 | 48 | 51 | 48 | 0 | 0 | 0 | **96** | 93 |
 | 2026 | 1,381 | 156 | 57 | 56 | 57 | 0 | 0 | 0 | **156** | 157 |
 
-Normalized owner earnings: **176.0** (manual override).
+Normalized owner earnings: **196.0** (manual override).
 
 ## Enterprise value now
 
@@ -33,7 +33,7 @@ Normalized owner earnings: **176.0** (manual override).
 | + Minority interest | 0 |
 | − Non-operating assets | 0 |
 | **EV** | **3,530** |
-| **EV/OE** | **20.1x** (OE yield 5.0%) |
+| **EV/OE** | **18.0x** (OE yield 5.6%) |
 
 ## Assumptions
 
@@ -46,19 +46,19 @@ Normalized owner earnings: **176.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $53.98 |
-| After 30% margin of safety | $37.78 |
-| Highest price for 20% a year | $33.36 |
-| **Buy price** | **$33.36** |
-| Price now | $66.61: price is 99.7% above the buy price |
-| Expected return at today's price | 4.3% |
+| Intrinsic value per share | $60.69 |
+| After 30% margin of safety | $42.49 |
+| Highest price for 20% a year | $37.73 |
+| **Buy price** | **$37.73** |
+| Price now | $66.61: price is 76.5% above the buy price |
+| Expected return at today's price | 6.9% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 9x | 12x | 15x | 18x | 21x |
 |---|---|---|---|---|---|
-| 1% | $18.34 | $22.87 | $27.41 | $31.94 | $36.47 |
-| 3% | $20.28 | $25.28 | $30.28 | $35.27 | $40.27 |
-| 5% | $22.35 | $27.85 | $33.36 | $38.86 | $44.37 |
-| 7% | $24.57 | $30.62 | $36.67 | $42.71 | $48.76 |
-| 9% | $26.94 | $33.58 | $40.21 | $46.85 | $53.48 |
+| 1% | $21.01 | $26.06 | $31.11 | $36.15 | $41.20 |
+| 3% | $23.16 | $28.73 | $34.30 | $39.87 | $45.44 |
+| 5% | $25.47 | $31.60 | $37.73 | $43.86 | $49.99 |
+| 7% | $27.94 | $34.68 | $41.42 | $48.15 | $54.89 |
+| 9% | $30.59 | $37.98 | $45.37 | $52.76 | $60.15 |

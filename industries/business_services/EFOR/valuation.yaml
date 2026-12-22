@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~40) is added back: owner earnings 200 -> 240.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 182 + one-offs ~31 = ~213 (5.3% of 3,987 sales) x (1-0.27) = ~155
 # + deal amortisation ~66 (est.) - stock pay ~40 (est.) = ~181; FY2022-2023 levels (operating profit ~364-410) would give ~290. ~200 used.
 ticker: EFOR
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 4100, net_income: 175, dividends: 0, buybacks_net: 0, equity_end: 1800, d_and_a: 94, capex: 0, sbc: 0}
 - {year: 2025, revenue: 3980, net_income: 114, dividends: 0, buybacks_net: 0, equity_end: 1820, d_and_a: 112, capex: 0, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 200
+  normalized_owner_earnings: 240
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

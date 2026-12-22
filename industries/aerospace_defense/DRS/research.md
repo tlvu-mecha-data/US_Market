@@ -48,3 +48,9 @@ depreciation ~30 = ~$300M [Inference]. The stock is ~24% below its $50.37 52-wee
 
 **Watch.** A growing defense-electronics business with little debt, but at ~34x owner earnings and controlled by its Italian
 parent, the price already counts on years of growth. Buy price $15.57.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 300 → 330.
+
+Result: buy price $15.57 → $17.11 (intrinsic $22.24 → $24.44; return at today's price 0.6% → 2.7%).

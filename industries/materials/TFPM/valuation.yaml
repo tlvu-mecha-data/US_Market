@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~6) is added back: owner earnings 223 -> 229.
 # OE basis: [Inference] last four quarters operating profit ~309 (sales ~502), taken down to ~260 because gold is near a record
 # x (1-0.12 tax) = ~229 - stock pay ~6 = ~223. Depletion of streams kept as a cost, as with OR Royalties.
 ticker: TFPM
@@ -34,7 +35,7 @@ history:
 - {year: 2024, revenue: 269, net_income: -23, dividends: 44, buybacks_net: 0, equity_end: 1900, d_and_a: 95, capex: 60, sbc: 0}
 - {year: 2025, revenue: 389, net_income: 240, dividends: 46, buybacks_net: 0, equity_end: 2100, d_and_a: 110, capex: 60, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 223
+  normalized_owner_earnings: 229
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

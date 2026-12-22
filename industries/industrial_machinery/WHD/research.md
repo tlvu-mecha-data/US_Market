@@ -50,3 +50,9 @@ partner's share ~25 = ~$255M [Inference]. Read the 2025 10-K and 2026 10-Qs for 
 
 **Watch.** A high-return, debt-free oilfield equipment maker, but cyclical and now carrying a new venture whose economics are not
 yet clear. At ~17x owner earnings it is not cheap for an oil-service business. Buy price $29.88.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 255 → 275.
+
+Result: buy price $29.88 → $32.04 (intrinsic $45.96 → $49.29; return at today's price 2.3% → 4.0%).

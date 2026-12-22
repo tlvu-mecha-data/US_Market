@@ -50,3 +50,9 @@ See valuation.md. OE = TTM operating profit 408 x (1 - 24% tax) + deal amortisat
 
 **Watch.** A good electronics-chemicals franchise, but at ~25x owner earnings with $2B of debt the price assumes strong growth.
 Buy price $12.02. Re-check the 2026 sales jump (purchase vs metal prices) in the 10-K before relying on the run-rate.
+
+## Stock pay fix (2026-12-22, Duet)
+
+Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 400 → 430.
+
+Result: buy price $12.02 → $13.52 (intrinsic $22.36 → $24.65; return at today's price 2.6% → 4.2%).

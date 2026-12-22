@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted (incl. Up-C units).
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~20) is added back: owner earnings 255 -> 275.
 # OE basis: [Inference] Q2-Q3 2026 operating profit ~89 a quarter = ~355 a year after the 2026 purchase of a majority stake in Baker
 # Hughes' surface pressure control business, x (1-0.22) = ~277 + deal amortisation ~25 (est.) - stock pay ~20 (est.)
 # - partner's share of the new venture ~25 (est.) = ~257. ~255 used, net of the partner (minority_interest set 0 below).
@@ -36,7 +37,7 @@ history:
 - {year: 2024, revenue: 1130, net_income: 233, dividends: 34, buybacks_net: 9, equity_end: 1360, d_and_a: 60, capex: 39, sbc: 0}
 - {year: 2025, revenue: 1079, net_income: 202, dividends: 37, buybacks_net: 6, equity_end: 1530, d_and_a: 64, capex: 39, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 255
+  normalized_owner_earnings: 275
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

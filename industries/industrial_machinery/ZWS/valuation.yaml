@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~25) is added back: owner earnings 330 -> 355.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 403 + 8 one-offs = 411; Q2 2026 gross margin (59%) looks unusually high, so
 # use ~380 x (1-0.24) = ~289 + ~58 deal amortisation (cash-flow D&A 88 vs depreciation ~30) - ~25 stock pay = ~322; use 330.
 # Capex tiny (~30).
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 1567, net_income: 160, dividends: 57, buybacks_net: 142, equity_end: 1610, d_and_a: 88, capex: 22, sbc: 0}
 - {year: 2025, revenue: 1696, net_income: 198, dividends: 64, buybacks_net: 152, equity_end: 1660, d_and_a: 89, capex: 30, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 330
+  normalized_owner_earnings: 355
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

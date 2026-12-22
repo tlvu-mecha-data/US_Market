@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~30) is added back: owner earnings 415 -> 445.
 # OE basis: [Inference] TTM to Q3 2026 operating profit 520 + one-offs ~36 = ~556 (10.1% of 5,521 sales) x (1-0.30) = ~389
 # + deal amortisation ~50 (est.) - stock pay ~30 (est.) = ~409; FY2025 basis ~427. ~415 used. Capex (~203) below D&A (~291).
 ticker: BCO
@@ -35,7 +36,7 @@ history:
 - {year: 2024, revenue: 5012, net_income: 163, dividends: 42, buybacks_net: 204, equity_end: 300, d_and_a: 293, capex: 223, sbc: 0}
 - {year: 2025, revenue: 5261, net_income: 200, dividends: 42, buybacks_net: 209, equity_end: 300, d_and_a: 291, capex: 203, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 415
+  normalized_owner_earnings: 445
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

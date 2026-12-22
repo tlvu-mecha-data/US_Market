@@ -1,4 +1,5 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~20) is added back: owner earnings 560 -> 580.
 # OE basis: [Inference] mid-cycle operating profit before gains ~700 (2021-25 excl. sale gains: ~660, ~950, ~747, ~740, ~555;
 # last four quarters ~624) x (1-0.25) = ~525 + deal amortisation after tax ~80 - stock pay ~20 - lease and equipment upkeep
 # already in depreciation = ~560 (rounded down from ~585 for freight downturn risk). Net capex ~280-400 vs equipment depreciation
@@ -37,7 +38,7 @@ history:
 - {year: 2024, revenue: 8397, net_income: 422, dividends: 134, buybacks_net: 93, equity_end: 2700, d_and_a: 582, capex: 399, sbc: 0}
 - {year: 2025, revenue: 7885, net_income: 311, dividends: 151, buybacks_net: 236, equity_end: 2650, d_and_a: 611, capex: 283, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 560
+  normalized_owner_earnings: 580
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
