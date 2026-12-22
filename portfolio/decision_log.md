@@ -6483,3 +6483,11 @@ Watch, buy price $59.57 vs $145.59 (Dec 21 close). Unlevered owner earnings ~$82
 - Why: ROE ~10%; motor-finance provisions; 1.1x book.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+
+
+## 2026-12-22 — CAL (Caleres): Watch at $5.53
+
+- Decision: **Watch**, buy price $5.53 (20%/yr price; intrinsic $15.76, 40% MOS $9.46). Price $8.97 (Dec 21 close), ~13.6%/yr expected if operating profit returns to ~$100M.
+- Why: cheap at ~8x normalized owner earnings, but Famous Footwear shrinking, adjusted margin ~3%, adjusted EPS guide $1.50-1.65 vs $3.30 in FY2025; $266M revolver debt; Q2 2026 GAAP profit boosted by $57M one-off tariff refunds.
+- Main risk: Famous Footwear decline and tariffs on a thin margin.
+- Webull numbers plus Q2 2026 8-K release; 10-K not read. Plain-English doc: pending.

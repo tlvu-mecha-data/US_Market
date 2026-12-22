@@ -1,0 +1,4 @@
+# CAL — reading log
+
+- 2026-12-22 (Duet): Webull annual income, balance sheet and cash flow FY2020-FY2026 (years to ~Jan 31); quarterly income to Q3 2026 (Oct 31, 2026) and balance sheet; snapshot price $8.97 (Dec 21 close, 52-week range $8.38-$15.00).
+- Q2 2026 release, 8-K exhibit 99.1 filed Sep 9, 2026 (sec.gov): sales $695.5M (+5.6%; -0.8% without Stuart Weitzman), Famous Footwear comps -5.9%, IEEPA tariff recoveries $55.6M in cost of goods ($57.4M pre-tax incl. interest, $1.24 EPS), adjusted operating earnings $22.1M, revolver $288M, full-year adjusted EPS guide $1.50-1.65, GAAP $2.80-2.95, capex $50-55M.

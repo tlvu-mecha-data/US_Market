@@ -1235,8 +1235,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-60 | ~~MLR~~ | autos | headwind | Duet | done | Watch: buy $25.67 vs $42.11; ~5.9%/yr, sales down 37% in 2025, no debt | 2026-12-22 |
 | CDS-61 | ~~PTLO~~ | restaurants_leisure | neutral | Duet | done | Too hard: thin profit, $325M debt; ref ~$1.02 vs $5.24 | 2026-12-22 |
 | CDS-62 | ~~ETD~~ | building_construction | tailwind | Duet | done | Watch: buy $13.56 vs $13.34 (at buy price); needs profit recovery, ~12%/yr if flat | 2026-12-22 |
-| CDS-63 | CAL | apparel_luxury | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: CALERES INC | 2026-12-22 |
-| CDS-64 | BBW | retail | neutral | Duet | to do | S&P 400 / small cap consumer discretionary, no deep dive yet: BUILD-A-BEAR WORKSHOP INC | 2026-12-22 |
+| CDS-63 | ~~CAL~~ | apparel_luxury | neutral | Duet | done | Watch: buy $5.53 vs $8.97; ~13.6%/yr, Famous Footwear shrinking, $266M debt | 2026-12-22 |
+| CDS-64 | BBW | retail | neutral | Duet | in progress | S&P 400 / small cap consumer discretionary, no deep dive yet: BUILD-A-BEAR WORKSHOP INC | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 

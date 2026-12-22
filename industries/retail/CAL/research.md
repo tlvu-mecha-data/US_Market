@@ -1,0 +1,58 @@
+# CAL — Caleres, Inc.
+
+| | |
+|---|---|
+| Industry | retail (shoe stores and shoe brands) |
+| Exchange | NYSE |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $15.76 |
+| Buy price (USD/share) | **$5.53** (20%/yr price; 40% margin of safety gives $9.46) |
+| Price | $8.97 (Webull close 2026-12-21), ~62% above buy price, ~13.6%/yr expected |
+| Risk / margin of safety | High / 40% |
+| ROE on start-of-year equity | 5y avg 35% is distorted by the rebound from the FY2021 write-offs; 17-41% FY2022-25, about 0% FY2026 |
+| $ earned per $1 retained | fails: net income $61M (FY2020) vs a loss in FY2026 and ~$52M guided for this year |
+
+> Labels: **[Fact]** with a source · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Fiscal years end around Jan 31; labelled here by the calendar year they end in (FY2026 = year to Jan 31, 2026, the company's "fiscal 2025").
+> Numbers from Webull statements plus the Q2 2026 release (8-K exhibit 99.1, Sep 9, 2026); 10-K not read.
+
+## 0. Thesis summary
+
+- **How it makes money:** two parts. Famous Footwear, family shoe stores selling Nike, Skechers and others, about half of sales and shrinking (Q2 2026 comparable sales -5.9%, operating profit $5.2M vs $18.7M) [Fact: Q2 2026 release]. Brand Portfolio (Sam Edelman, Naturalizer, Allen Edmonds, Vionic, Stuart Weitzman bought in 2025), sales +23.6% in Q2 2026, +8.2% without Stuart Weitzman [Fact: release].
+- **Quality:** low-margin business; adjusted operating margin 3.2% in Q2 2026 [Fact: release]. Company guides adjusted EPS $1.50-1.65 for the year to Jan 2027, about half of the $3.30 adjusted EPS of FY2025 [Fact: release; Webull].
+- **One-off:** $57.4M of tariff refunds in Q2 2026 lifted GAAP EPS by $1.24 [Fact: release]; excluded from owner earnings.
+- **Balance sheet:** revolver borrowings $266M, cash $37M at Oct 31, 2026 [Fact: Webull]; plus ~$500M of store leases.
+- **Capital allocation:** bought back ~$230M of stock FY2020-25 (shares 40.4M → 32.9M) [Fact: Webull], then borrowed to buy Stuart Weitzman.
+- **Biggest risk:** Famous Footwear keeps losing sales and profit; tariffs; debt on a thin margin [Inference].
+- **Valuation:** normalized owner earnings ~$70M (unlevered) [Inference]; EV ~$562M, ~8x. Buy price $5.53 vs $8.97.
+
+## 1. Numbers (USD millions)
+
+| FY (ends Jan) | Revenue | Operating profit | One-off charges | Net income | Equity end | Debt end |
+|---|---|---|---|---|---|---|
+| 2020 | 2,922 | 104 | 21 | 61 | 646 | 473 |
+| 2021 | 2,117 | -486 | 477 | -439 | 200 | 449 |
+| 2022 | 2,778 | 205 | 19 | 132 | 319 | 290 |
+| 2023 | 2,968 | 214 | 5 | 174 | 421 | 308 |
+| 2024 | 2,817 | 194 | 7 | 164 | 561 | 182 |
+| 2025 | 2,723 | 150 | 9 | 103 | 599 | 220 |
+| 2026 | 2,758 | 6 | 23 | -7 | 602 | 297 |
+| TTM Q3 2026 | 2,849 | 98 (incl. ~$57M tariff refund) | 13 | 66 | 693 | 266 |
+
+[Fact: Webull annual and quarterly statements; tariff refund from the Q2 2026 release.]
+
+## 2. Valuation
+
+- Normalized owner earnings $70M (unlevered): operating profit ~$100M (guide implies ~$85M this year; $150-214M in FY2023-25) × 0.75, + D&A ~$65M − capex ~$55M − SBC ~$10M [Inference].
+- EV = $295M market cap + $266M debt − ($37M − $30M) + $8M minority = ~$562M; ~8x.
+- Growth 1%, exit 9x after 5 years, 40% margin of safety → 20%/yr price **$5.53**; intrinsic $15.76 × 0.6 = $9.46. Buy price is the lower: **$5.53**.
+
+## 3. Red flags / open questions
+
+- Big write-offs in FY2021 ($477M) show how fast value in brands and stores can disappear [Fact: Webull].
+- TODO: need 10-K for the Stuart Weitzman price and terms, lease totals, stock-based pay, store count trend.
+
+## Outcome
+
+**Watch, buy price $5.53** (price $8.97, ~13.6%/yr expected if operating profit gets back to ~$100M).

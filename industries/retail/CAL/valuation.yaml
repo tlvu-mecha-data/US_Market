@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "CAL"
+name: "Caleres, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Famous Footwear (~850 family shoe stores, ~55% of sales, shrinking) plus Brand Portfolio (Sam Edelman,
+                           # Naturalizer, Allen Edmonds, Vionic, Stuart Weitzman) [Reference]; shoes made in Asia, tariffs; revolver debt
+tailwind: negative         # mall shoe retail losing share; tariffs on imported shoes [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 (fiscal years end ~Jan 31; Webull labels them FY2020-FY2026) and quarters to Q3 2026 (Oct 31, 2026); Q2 2026 release (8-K exhibit 99.1, Sep 9, 2026); Webull price. 10-K not read"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Year labels here follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026, the company's 'fiscal 2025'). Q2 2026 included $57.4M pre-tax of IEEPA tariff refunds ($1.24 a share), a one-off; adjusted operating earnings were $22.1M (3.2%). Company guide for fiscal 2026 (year to Jan 2027): adjusted EPS $1.50-1.65, GAAP EPS $2.80-2.95, capex $50-55M (Q2 release). Bought Stuart Weitzman in 2025 (Webull FY2026 investing outflow ~$94M other than capex; price not in the release). Operating leases sit in other liabilities (~$519M) and are treated as rent, not debt, as for other lean passes."
+
+market:
+  price: 8.97              # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 32.9   # Q3 2026 diluted average 32.9M
+
+balance_sheet:
+  period: "Q3 2026 (31 Oct 2026)"
+  short_term_debt: 266
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 37
+  short_term_investments: 0
+  operating_cash_needed: 30   # [Inference]
+  minority_interest: 8
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 2922, net_income: 61, dividends: 11, buybacks_net: 36, equity_end: 646, d_and_a: 66, capex: 50, sbc: , interest_expense: 33, other_adjustments: 21}
+  - {year: 2021, revenue: 2117, net_income: -439, dividends: 11, buybacks_net: 24, equity_end: 200, d_and_a: 61, capex: 22, sbc: , interest_expense: 48, other_adjustments: 477}
+  - {year: 2022, revenue: 2778, net_income: 132, dividends: 11, buybacks_net: 21, equity_end: 319, d_and_a: 52, capex: 24, sbc: , interest_expense: 31, other_adjustments: 19}
+  - {year: 2023, revenue: 2968, net_income: 174, dividends: 10, buybacks_net: 69, equity_end: 421, d_and_a: 49, capex: 64, sbc: , interest_expense: 14, other_adjustments: 5}
+  - {year: 2024, revenue: 2817, net_income: 164, dividends: 10, buybacks_net: 29, equity_end: 561, d_and_a: 53, capex: 50, sbc: , interest_expense: 19, other_adjustments: 7}
+  - {year: 2025, revenue: 2723, net_income: 103, dividends: 10, buybacks_net: 74, equity_end: 599, d_and_a: 56, capex: 52, sbc: , interest_expense: 14, other_adjustments: 9}
+  - {year: 2026, revenue: 2758, net_income: -7, dividends: 9, buybacks_net: 9, equity_end: 602, d_and_a: 65, capex: 68, sbc: , interest_expense: 18, other_adjustments: 23}
+
+assumptions:
+  normalized_owner_earnings: 70    # UNLEVERED [Inference]. Normal operating profit ~$100M (FY2023-25 $150-214M, FY2026 ~$29M before charges;
+                                   # company adjusted EPS guide $1.50-1.65 implies ~$85M) x 0.75 = $75M + D&A ~$65M - capex ~$55M
+                                   # - SBC ~$10M [Inference, not shown separately] - cushion. Tariff refunds excluded.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.01                 # [Inference] brands growing, Famous Footwear shrinking
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # small dividend ($0.28/yr); rest to debt paydown and buybacks
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
