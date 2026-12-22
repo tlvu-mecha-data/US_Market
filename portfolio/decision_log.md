@@ -9003,3 +9003,7 @@ GEF (Greif, industrial packaging). Buy $20.94 vs $58.77 (Dec 21 close), expected
 - Decision: **Watch**, buy price $0.59 (intrinsic $7.36 per ADS). Price $9.55 (Dec 21 close), ~-0.6% a year expected.
 - Why: strong Chilean brands, but peso profits flat since 2019, ROE ~11%, net debt ~$1.0B, Argentina risk.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — GTY (Getty Realty) — Watch, buy price $11.82 (Duet)
+- Price $28.25 (Webull 2026-12-22). Net-lease REIT, ~17x owner earnings. Expected ~9%/yr.
+- Main risk: rising rates raising its cost of new money, and the slow shift to electric cars.
+- Write-up: industries/real_estate/GTY/.

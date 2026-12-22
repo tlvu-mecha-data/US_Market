@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share.
+
+ticker: "GTY"
+name: "Getty Realty Corp."
+industry: "real_estate"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # net-lease REIT owning gas stations, convenience stores, car washes and auto service sites;
+                           # tenants pay taxes and upkeep; long-run risk from electric cars
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2025, cash flow quarters Q4 2025-Q3 2026, Q3 2026 balance sheet"
+notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $155M (2021), 166M, 186M, 203M, 222M (2025). Cash from operations $87M (2021) to $127M (2025), TTM $140M; interest paid TTM $46M. Buys ~$250-300M of property a year, paid for with new shares and debt. Debt $1.20B, cash $9M."
+
+market:
+  price: 28.25
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 67.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1197
+  lease_liabilities: 0
+  cash: 9
+  short_term_investments: 0
+  operating_cash_needed: 5
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 155, net_income: 61, dividends: 71, buybacks_net: -92, d_and_a: 36, capex: 0, sbc: , interest_expense: 24, other_adjustments: 0}
+  - {year: 2022, revenue: 166, net_income: 88, dividends: 78, buybacks_net: 0, d_and_a: 40, capex: 0, sbc: , interest_expense: 27, other_adjustments: 0}
+  - {year: 2023, revenue: 186, net_income: 58, dividends: 87, buybacks_net: -226, d_and_a: 45, capex: 0, sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2024, revenue: 203, net_income: 68, dividends: 100, buybacks_net: -31, d_and_a: 55, capex: 0, sbc: , interest_expense: 38, other_adjustments: 0}
+  - {year: 2025, revenue: 222, net_income: 76, dividends: 109, buybacks_net: -135, d_and_a: 62, capex: 0, sbc: , interest_expense: 43, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 185 # UNLEVERED. Cash from operations + interest paid: $171M (2025), ~$185M TTM; tenants pay
+                                  # upkeep, so maintenance capex is near zero; property purchases are growth [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.05               # [Inference] rent bumps ~1.5-2% plus buying with new shares and debt
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15                 # [Guess] net-lease REIT
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
