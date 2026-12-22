@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "XPEL"
+name: "XPEL, Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # clear paint protection film, window tint and ceramic coatings for cars, sold to installers and car
+                           # dealers worldwide, with design software that cuts the film to fit each model [Reference]; film bought
+                           # mostly from one outside supplier [Reference]
+tailwind: positive         # more car owners protecting paint; spread to new countries [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). No dividends; all profit reinvested (acquisitions of installers and distributors, ~$28M in 2025). Property and equipment rose from $37M (Dec 2025) to $115M (Sep 2026) and debt from ~$0 to $44M, likely building its own film production [Inference; TODO: need 10-Q]. GAAP operating profit is after stock-based pay."
+
+market:
+  price: 35.43             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 27.6   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2
+  long_term_debt: 43
+  lease_liabilities: 0
+  cash: 46
+  short_term_investments: 0
+  operating_cash_needed: 20   # [Inference]
+  minority_interest: 13
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 130, net_income: 14, dividends: 0, buybacks_net: 0, equity_end: 35, d_and_a: 2, capex: 2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 159, net_income: 18, dividends: 0, buybacks_net: 0, equity_end: 53, d_and_a: 2, capex: 2, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 259, net_income: 32, dividends: 0, buybacks_net: 0, equity_end: 84, d_and_a: 4, capex: 8, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 324, net_income: 41, dividends: 0, buybacks_net: 0, equity_end: 125, d_and_a: 8, capex: 10, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2023, revenue: 396, net_income: 53, dividends: 0, buybacks_net: 0, equity_end: 180, d_and_a: 10, capex: 8, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2024, revenue: 420, net_income: 45, dividends: 0, buybacks_net: 0, equity_end: 225, d_and_a: 12, capex: 9, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2025, revenue: 476, net_income: 51, dividends: 0, buybacks_net: 3, equity_end: 280, d_and_a: 13, capex: 6, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 62    # UNLEVERED [Inference]. TTM operating profit $73M x 0.79 = ~$58M + D&A ~$15M - upkeep capex ~$8M,
+                                   # less a cushion for the new plant's start-up; after stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.10                 # [Inference] sales up ~10-15%/yr 2023-26
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40               # no dividend; reinvests in deals and the plant
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -7250,3 +7250,11 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 - Main risk: chip-equipment customers cutting orders in the next downturn.
 - Write-up: industries/tech_hardware/BHE/.
 Watch, buy price $39.20 vs $95.28 per ADR (Dec 21 close). Mid-cycle unlevered owner earnings ~$23B (adjusted earnings ~$20B at ~$70 Brent). EV $319B incl. leases, 13.9x. Exit 10x, MOS 30%. Intrinsic $80.28. Expected ~2.2%/yr. Q3 2026 adjusted earnings $10.8B on record refining margins; ARC Resources bought ($14B). Fails 20-cent test narrowly (~14c).
+
+
+## 2026-12-22 — XPEL: Watch at $25.59
+
+- Decision: **Watch**, buy price $25.59 (20%/yr price; intrinsic $49.20, 30% MOS $34.44). Price $35.43 (Dec 21 close), ~12.3%/yr expected.
+- Why: fast-growing, high-ROE paint protection film business with little debt; retained earnings test ~17.5c (just under 20c) as margins slipped; 2026 plant spending.
+- Main risk: car sales, supplier dependence, cheaper rival films.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

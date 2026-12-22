@@ -1390,8 +1390,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-77 | ~~THRM~~ | autos | headwind | Duet | done | Watch: buy $10.38 vs $28.16; ~0.4%/yr, thin margins, yearly charges | 2026-12-22 |
 | CDS-78 | ~~GIII~~ | apparel_luxury | neutral | Duet | done | Watch: buy $18.22 vs $26.39; ~6.3%/yr, losing CK/Tommy licenses | 2026-12-22 |
 | CDS-79 | ~~RH~~ | retail | neutral | Duet | done | Too hard: $3.28B debt after buybacks; no value on today's earnings | 2026-12-22 |
-| CDS-80 | XPEL | autos | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: XPEL (car paint protection film) | 2026-12-22 |
-| CDS-81 | BLMN | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Bloomin' Brands (Outback Steakhouse) | 2026-12-22 |
+| CDS-80 | ~~XPEL~~ | autos | neutral | Duet | done | Watch: buy $25.59 vs $35.43; ~12.3%/yr, high ROE, 17.5c | 2026-12-22 |
+| CDS-81 | BLMN | restaurants_leisure | neutral | Duet | in progress | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Bloomin' Brands (Outback Steakhouse) | 2026-12-22 |
 | CDS-82 | SWBI | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Smith & Wesson (firearms) | 2026-12-22 |
 | CDS-83 | RGR | restaurants_leisure | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Sturm, Ruger (firearms) | 2026-12-22 |
 | CDS-84 | MOV | apparel_luxury | neutral | Duet | to do | Next group 3 (added 2026-12-22): US-listed, profitable, over ~$0.2B, not in queue: Movado (watches) | 2026-12-22 |
