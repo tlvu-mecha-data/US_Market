@@ -3668,3 +3668,10 @@ Format:
   shares; all-stock merger with American Water agreed in 2025 [Reference].
 - Method: P/B-ROE (like WEC): BVPS $24.89, ROE 9.5%, EPS $2.15 growing 6%/5%, exit 1.7x book, MOS 25%. Webull FY2020-25 + Q3 2026.
 - Review on: merger close or FY2026 results (Feb 2027).
+## 2026-12-22 — CINF (Cincinnati Financial) — Watch at $107.01 (Duet)
+
+- Decision: Watch. Buy price $107.01 (20%-a-year price; intrinsic $146.33 less 25% is $109.75). Price $177.13; ~7.8%/yr expected.
+- Why: loyal independent-agent P&C insurer plus stock portfolio, book ~+10%/yr over 10 years, retained test 20.7c passes;
+  but 1.68x book, catastrophes, market swings (ROE -3.8% in 2022).
+- Method: P/B-ROE, book $105.42, normal ROE 12% (EPS ~$12.65), growth 6%, exit 1.5x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).

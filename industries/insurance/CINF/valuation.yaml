@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: CINF
+name: Cincinnati Financial Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metrics); Webull Dec 22 snapshot (book $105.42, TTM EPS $17.06, price)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Regional P&C insurer sold through independent agents; holds a large stock portfolio, so GAAP profit includes market gains (ROE -3.8% in 2022, 10-yr
+  avg 14.3%). Normal ROE 12% (underwriting + long-run investment return) x book = ~$12.65 [Inference].
+market:
+  price: 177.13
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 157
+history:
+- year: 2015
+  net_income: 634.0
+  dividends: 366.0
+  buybacks_net: 0
+  equity_end: 6427.0
+- year: 2016
+  net_income: 591.0
+  dividends: 306.0
+  buybacks_net: 0
+  equity_end: 7060.0
+- year: 2017
+  net_income: 1045.0
+  dividends: 400.0
+  buybacks_net: 0
+  equity_end: 8243.0
+- year: 2018
+  net_income: 287.0
+  dividends: 336.0
+  buybacks_net: 0
+  equity_end: 7833.0
+- year: 2019
+  net_income: 1997.0
+  dividends: 355.0
+  buybacks_net: 0
+  equity_end: 9864.0
+- year: 2020
+  net_income: 1216.0
+  dividends: 375.0
+  buybacks_net: 0
+  equity_end: 10789.0
+- year: 2021
+  net_income: 2968.0
+  dividends: 395.0
+  buybacks_net: 0
+  equity_end: 12764.0
+- year: 2022
+  net_income: -487.0
+  dividends: 423.0
+  buybacks_net: 0
+  equity_end: 10562.0
+- year: 2023
+  net_income: 1843.0
+  dividends: 454.0
+  buybacks_net: 0
+  equity_end: 12098.0
+- year: 2024
+  net_income: 2292.0
+  dividends: 490.0
+  buybacks_net: 0
+  equity_end: 13935.0
+- year: 2025
+  net_income: 2393.0
+  dividends: 525.0
+  buybacks_net: 0
+  equity_end: 15911.0
+financial:
+  bvps: 105.42
+  sustainable_roe: 0.12
+  retention: 0.6
+  eps_normalized: 12.65
+  growth_1_5: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
