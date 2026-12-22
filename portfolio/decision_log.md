@@ -9220,3 +9220,8 @@ ECVT (Ecovyst, sulfuric acid regeneration for refineries; formerly PQ Group). Bu
 - Price $22.68 (Webull 2026-12-22). USPS landlord, ~21x owner earnings. Expected ~5%/yr.
 - Main risk: the Postal Service closing sites to cut its losses.
 - Write-up: industries/real_estate/PSTL/.
+## 2026-12-22 — AVO: Watch at $1.08
+
+- Decision: **Watch**, buy price $1.08 (intrinsic $6.11). Price $11.21 (Dec 21 close), ~-6% a year expected.
+- Why: avocado leader with a demand tailwind, but ROE ~1.5%, fails the 20-cent test, a large FY2026 purchase with new shares and debt.
+- Plain-English doc: pending (Claude Docs daily limit).

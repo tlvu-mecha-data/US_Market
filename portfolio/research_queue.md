@@ -1849,8 +1849,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-146 | ~~NOMD~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
 | CDS-147 | ~~DOLE~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $3.66 | 2026-12-22 |
 | CDS-148 | ~~AGRO~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (new structure) | 2026-12-22 |
-| CDS-149 | AVO | food_household | neutral | Duet | in progress | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Mission Produce (avocados), $0.98B | 2026-12-22 |
-| CDS-150 | VFF | food_household | neutral | Duet | to do | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Village Farms (greenhouse produce and cannabis, Canada), $0.26B | 2026-12-22 |
+| CDS-149 | ~~AVO~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $1.08 | 2026-12-22 |
+| CDS-150 | VFF | food_household | neutral | Duet | in progress | Staples group 2 (added 2026-12-22, coordinator note: staples under $2B with no verdict, profitable, biggest first; HCS rows checked): Village Farms (greenhouse produce and cannabis, Canada), $0.26B | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
