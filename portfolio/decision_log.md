@@ -10545,3 +10545,5 @@ Interest and investment income on cash was inside the trailing net income while 
 
 ## 2026-12-22 — PLAB — annual-report check (Duet)
 - Checked against the FY2026 annual results (Dec 2026; same figures as the 10-K): revenue $871.4M, operating profit $188.0M, depreciation $82.0M, capex $257.6M (mostly growth), operating cash flow $302.2M; cash $512.1M and short-term investments $127.8M, debt $3.9M; diluted shares 58.6M, no buybacks in FY2026. Partners took $55.4M of $178.1M net income (31%), close to the 28% assumed. Q1 FY2027 guidance (14-18% operating margin) supports the lower $170M mid-cycle base. Buy price $15.53 held.
+## 2026-12-22 — VLGEA (Village Super Market) — filing check: buy price $32.25 -> $30.08
+- 10-Q (Oct 2026): operating income -30% in the quarter; TTM $59.8m -> owner earnings $43m. Shares 14.81m confirmed; Wakefern notes $121.3m; no interest double count. Wakefern litigation noted.

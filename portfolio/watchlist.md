@@ -42,7 +42,6 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PDD](../industries/internet_platforms/PDD/research.md) | internet_platforms | tailwind | $87.74 | 2026-12-21 | $147.78 | **$82.39** | 6.5% above | 16.9% | — | — | EV/OE 6.6x | 2026-12-22 |
 |  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | tailwind | $113.44 | 2026-12-22 | $176.68 | **$106.01** | 7.0% above | 19.1% | -5.0% | — | EV/OE 25.1x | 2026-12-22 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $52.24 | 2026-12-21 | $88.15 | **$48.69** | 7.3% above | 17.8% | 4.9% | 17.7% | EV/OE 7.5x | 2026-12-22 |
-|  | [VLGEA](../industries/retail/VLGEA/research.md) | retail | neutral | $34.71 | 2026-12-21 | $51.85 | **$32.25** | 7.6% above | 17.2% | 11.4% | 24.3% | EV/OE 8.2x | 2026-12-22 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.51 | 2026-12-22 | $2.34 | **$1.40** | 7.9% above | 73.4% | — | — | EV/OE 2.0x | 2026-12-22 |
 |  | [OPRA](../industries/software/OPRA/research.md) | software | neutral | $14.45 | 2026-12-22 | $23.65 | **$13.38** | 8.0% above | 17.4% | — | — | EV/OE 10.0x | 2026-12-22 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.20 | 2026-12-22 | $14.18 | **$8.51** | 8.1% above | 16.2% | — | — | EV/OE 8.9x | 2026-12-22 |
@@ -65,6 +64,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BBW](../industries/retail/BBW/research.md) | retail | neutral | $19.69 | 2026-12-21 | $31.92 | **$17.15** | 14.8% above | 16.0% | 48.6% | — | EV/OE 7.5x | 2026-12-22 |
 |  | [BFH](../industries/consumer_finance/BFH/research.md) | consumer_finance | headwind | $85.14 | 2026-12-21 | $153.43 | **$73.87** | 15.3% above | 16.1% | 24.6% | 15.8% | P/B 1.27x | 2026-12-21 |
 |  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.76 | 2026-12-21 | $22.38 | **$8.46** | 15.3% above | 17.2% | — | — | EV/OE 10.8x | 2026-12-22 |
+|  | [VLGEA](../industries/retail/VLGEA/research.md) | retail | neutral | $34.71 | 2026-12-21 | $48.40 | **$30.08** | 15.4% above | 14.7% | 11.4% | 24.3% | EV/OE 9.0x | 2026-12-22 |
 |  | [INMD](../industries/medical_devices/INMD/research.md) | medical_devices | neutral | $12.14 | 2026-12-21 | $17.52 | **$10.51** | 15.5% above | 34.8% | — | 2.4% | EV/OE 4.2x | 2026-12-22 |
 |  | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.21 | 2026-12-21 | $30.01 | **$13.17** | 15.5% above | 16.0% | 31.5% | — | P/B 1.43x | 2026-12-21 |
 |  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $99.71 | 2026-12-17 | $137.66 | **$85.89** | 16.1% above | 16.3% | 21.3% | 25.2% | P/B 1.42x | 2026-12-18 |

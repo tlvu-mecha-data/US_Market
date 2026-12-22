@@ -1855,7 +1855,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-102 | ~~HSTM~~ | healthcare_services | neutral | Duet | done | Watch: buy $10.99 vs $25.52 | 2026-12-22 |
 | HCS-103 | ~~INMD~~ | medical_devices | neutral | Duet | done | Watch: buy $10.51 vs $12.14; mostly cash | 2026-12-22 |
 | HCS-104 | ~~NGVC~~ | retail | neutral | Duet | done | Watch: buy $16.07 vs $27.88; passes 35c | 2026-12-22 |
-| HCS-105 | ~~VLGEA~~ | retail | neutral | Duet | done | Watch: buy $32.25 vs $34.71; close | 2026-12-22 |
+| HCS-105 | ~~VLGEA~~ | retail | neutral | Duet | done | Watch: buy $30.08 vs $34.71 (10-Q check) | 2026-12-22 |
 | HCS-106 | ~~RHHBY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $20.79 vs $58.27 per ADR | 2026-12-22 |
 | HCS-107 | ~~NVS~~ | pharma_biotech | neutral | Duet | done | Watch: buy $59.98 vs $146.82 | 2026-12-22 |
 | HCS-108 | ~~AZN~~ | pharma_biotech | neutral | Duet | done | Watch: buy $69.53 vs $173.85 | 2026-12-22 |
