@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VST"
+name: "Vistra Corp."
+industry: "utilities"
+type: operating            # unregulated power producer + retail electricity: valued on owner earnings like CEG
+status: watch
+too_hard_reason: ""
+risk: high                 # merchant power prices (cyclical), Winter Storm Uri lost ~$1.6B in 2021, heavy debt, deal-driven growth; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Vistra Q3 2026 results release (investor.vistracorp.com, Nov 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: GAAP net income $1,140M (incl. $559M unrealized hedge gain), Ongoing Operations Adjusted EBITDA $2,378M (vs $1,581M). 2026 guide: adjusted EBITDA $7.1-7.5B, adjusted FCF before growth $4.3-4.7B. 2027 guide: EBITDA $7.7-8.5B, FCF before growth $4.3-5.1B. Buybacks: $2.5B authorization left to end-2028; ~$6.7B bought since Nov 2021 (shares -30% to ~339M). Hedged ~100% 2026, 98% 2027, 78% 2028. Cogentrix (~5,500 MW gas) closed Oct 2026: ~$2.2B cash + ~$1.7B assumed debt repaid; Lotus gas plants added. Liquidity $8.9B (30 Sep) → ~$5.4B pro forma."
+
+market:
+  price: 146.13
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 340
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), adjusted for Cogentrix"
+  short_term_debt: 3499
+  long_term_debt: 20169        # $18,269M + ~$1.9B net new debt/cash use for Cogentrix after quarter-end [Inference]
+  lease_liabilities: 2476      # used for the preferred stock (ranks ahead of common)
+  cash: 2743
+  short_term_investments: 0
+  operating_cash_needed: 1500
+  minority_interest: 157
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 11809, net_income: 928, dividends: , buybacks_net: , equity_end: , d_and_a: 1640, capex: , sbc: , interest_expense: 767, other_adjustments: 0}
+  - {year: 2020, revenue: 11443, net_income: 636, dividends: , buybacks_net: , equity_end: , d_and_a: 1737, capex: , sbc: , interest_expense: 613, other_adjustments: 0}
+  - {year: 2021, revenue: 12077, net_income: -1295, dividends: , buybacks_net: , equity_end: , d_and_a: 1753, capex: , sbc: , interest_expense: 350, other_adjustments: 0}
+  - {year: 2022, revenue: 13728, net_income: -1377, dividends: , buybacks_net: , equity_end: , d_and_a: 1596, capex: , sbc: , interest_expense: 321, other_adjustments: 0}
+  - {year: 2023, revenue: 14779, net_income: 1343, dividends: , buybacks_net: , equity_end: , d_and_a: 1502, capex: , sbc: , interest_expense: 593, other_adjustments: 0}
+  - {year: 2024, revenue: 17224, net_income: 2467, dividends: , buybacks_net: , equity_end: , d_and_a: 1843, capex: , sbc: , interest_expense: 775, other_adjustments: 0}
+  - {year: 2025, revenue: 17738, net_income: 752, dividends: , buybacks_net: , equity_end: 6306, d_and_a: 1986, capex: , sbc: , interest_expense: 1077, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5000  # [Inference] unlevered and normalised: 2026-27 adjusted FCF before growth ~$4.5-4.7B (after interest and
+                                   # preferred dividends) + ~$1.0B after-tax interest = ~$5.6B at today's strong power prices; trimmed ~10%
+                                   # for a normal price cycle. GAAP profit swings with hedge marks (2021-22 losses, Uri).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.05                 # [Inference] data-center demand, Cogentrix/Lotus additions; 2027 EBITDA guide +10% at midpoint
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

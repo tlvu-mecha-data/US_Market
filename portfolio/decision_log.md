@@ -3652,3 +3652,6 @@ Format:
 - Price $320.48 (Webull close 2026-12-19), TTM EPS $34.78 (9.2x), book $277.97/share (1.15x). Expected ~11.7%/yr.
 - Through-cycle ROE ~10.6% (three loss years since 2017), 20-43% in 2023-25 hard market; normal 12% used. High risk, 35% margin.
 - Main risk: a big catastrophe year and softening reinsurance prices. Write-up: industries/insurance/RNR/.
+## 2026-12-22 — VST (Vistra) — Watch at $61.94 (Duet)
+- Price $146.13 (Webull close 2026-12-21). 2026 adjusted EBITDA guide $7.1-7.5B, 2027 $7.7-8.5B; FCF before growth $4.3-5.1B; Cogentrix (5.5 GW gas) closed Oct 2026 (Q3 release). GAAP swings with hedges; 2021 Uri loss; debt ~$24B + $2.5B preferred.
+- Owner earnings ~$5.0B unlevered (normalised); EV ~$74B = 14.9x; growth 5%/3%, exit 12x, MOS 40%: intrinsic $145.39, buy price $61.94, ~7.4%/yr. Research: `industries/utilities/VST/`.
