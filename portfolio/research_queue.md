@@ -1881,6 +1881,16 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-128 | ~~QGEN~~ | life_science_tools | neutral | Duet | done | Watch: buy $16.94 vs $48.59 | 2026-12-22 |
 | HCS-129 | ~~GRFS~~ | pharma_biotech | neutral | Duet | done | Too hard: accounting questions, debt | 2026-12-22 |
 | HCS-note2 | — | — | — | Duet | note | Added 2026-12-22 16:58 UTC: foreign US-listed health care and staples ~$2-15B (Webull snapshot). Skipped as losses on Webull TTM: BLCO, BHC; HCM barely profitable (TTM EPS $0.10). Under $2B: NOMD, CCU, DOLE, AGRO. Over $15B and not in range: GMAB, ARGX, ASND, BNTX (loss). Also checked 17:05 UTC: ALVO, IMCR (losses), ODD (<$1B). List finished. | 2026-12-22 |
+| HCS-130 | BIO | life_science_tools | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: Bio-Rad Laboratories (~$9.5B) | 2026-12-22 |
+| HCS-131 | LFST | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: LifeStance Health (~$5.6B) | 2026-12-22 |
+| HCS-132 | DOCS | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Doximity (~$5.4B) | 2026-12-22 |
+| HCS-133 | ASTH | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Astrana Health (~$1.6B) | 2026-12-22 |
+| HCS-134 | ALHC | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Alignment Healthcare (~$1.45B) | 2026-12-22 |
+| HCS-135 | MLAB | life_science_tools | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Mesa Laboratories (~$0.86B) | 2026-12-22 |
+| HCS-136 | RIGL | pharma_biotech | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Rigel Pharmaceuticals (~$0.71B) | 2026-12-22 |
+| HCS-137 | TCMD | medical_devices | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Tactile Systems Technology (~$0.65B) | 2026-12-22 |
+| HCS-138 | NRC | healthcare_services | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: National Research Corp (~$0.56B) | 2026-12-22 |
+| HCS-note3 | — | — | — | Duet | note | Added 2026-12-22 22:10 UTC (Murphy: continue all studies). Skipped as losses on Webull TTM: RDNT, ATEC, EOLS, OSUR, CERT, NEOG, AZTA, PRCT, ANGO, TARS, KIDS, ESTA, AXGN, SDGR, PRGO, EVH, SIBN, CSTL, BRID; ELMD under $0.2B; PINC taken private. | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
 
