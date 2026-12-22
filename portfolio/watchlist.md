@@ -243,6 +243,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VOYA](../industries/insurance/VOYA/research.md) | insurance | neutral | $87.93 | 2026-12-19 | $95.05 | **$54.84** | 60.3% above | 8.0% | 14.8% | — | P/B 2.07x | 2026-12-22 |
 |  | [PNR](../industries/industrial_machinery/PNR/research.md) | industrial_machinery | neutral | $65.63 | 2026-12-21 | $70.95 | **$40.92** | 60.4% above | 11.0% | — | 11.2% | EV/OE 15.5x | 2026-12-22 |
 |  | [ADUS](../industries/healthcare_services/ADUS/research.md) | healthcare_services | neutral | $119.77 | 2026-12-18 | $141.22 | **$74.64** | 60.5% above | 8.5% | 9.4% | 14.4% | EV/OE 17.6x | 2026-12-21 |
+|  | [GBX](../industries/industrial_machinery/GBX/research.md) | industrial_machinery | headwind | $32.17 | 2026-12-19 | $30.83 | **$20.04** | 60.5% above | 14.5% | 9.2% | 10.7% | P/B 0.63x | 2026-12-22 |
 |  | [YUMC](../industries/restaurants_leisure/YUMC/research.md) | restaurants_leisure | neutral | $51.56 | 2026-12-21 | $54.46 | **$32.09** | 60.7% above | 7.0% | 13.1% | 5.2% | EV/OE 16.8x | 2026-12-22 |
 |  | [CFR](../industries/banks/CFR/research.md) | banks | neutral | $129.90 | 2026-12-18 | $119.63 | **$80.55** | 61.3% above | 8.1% | 15.6% | 21.4% | P/B 2.03x | 2026-12-19 |
 |  | [CRUS](../industries/semiconductors/CRUS/research.md) | semiconductors | tailwind | $108.25 | 2026-12-18 | $111.83 | **$67.10** | 61.3% above | 8.7% | 18.1% | 63.1% | EV/OE 12.8x | 2026-12-18 |
