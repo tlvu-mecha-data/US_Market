@@ -11460,3 +11460,8 @@ PRTS (CarParts.com, Inc.). Too hard: losses last year and TTM. Not valued. Sourc
 UEIC (Universal Electronics Inc.). Too hard: losses last year and TTM; remote controls for TV and pay-TV companies with falling demand. Not valued. Source: Webull. Details: industries/tech_hardware/UEIC/.
 ## 2026-12-22 — ATHM — second look, stays Too hard (Duet)
 - Autohome: operating profit ~0 TTM (Q4 2025-Q3 2026: RMB32M, -RMB109M, RMB53M, RMB23M); revenue RMB7.18B (2023) -> RMB6.45B (2025) -> ~RMB5.0B TTM. Cash + short-term investments RMB16.1B, LT investments RMB1.9B, no debt; market value ~$2.65B (115.2M ADS x $23.02). Price is mostly cash; net income comes from interest. Webull 2026-12-22.
+
+## 2026-12-22 — PRU (Prudential Financial) — kept Too hard (Duet)
+
+- Second look: adjusted book $102.39 a share would allow a valuation, but Japan's regulator suspended Prudential of Japan's new sales (Oct 13, 2026 to Jan 31, 2027) and issued improvement orders over employee fraud. Serious red flag, rule 7. Revisit after the halt lifts and sales recover.
+
