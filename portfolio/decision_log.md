@@ -11636,3 +11636,5 @@ Brightstar Lottery (formerly IGT). Lottery licences, $4.4B debt, $1.1B outside p
 - Price $20.19 (Webull 2026-12-22). Second look: cyber-security detection and vulnerability software at ~55.4x owner earnings (was Too hard). Expected ~-23%/yr.
 - Main risk: refinancing the notes while growth is flat.
 - Write-up: industries/software/RPD/.
+## 2026-12-22 — LUCK — Too hard (Duet, mid/small consumer)
+LUCK (Lucky Strike Entertainment Corporation). Too hard: losses last year and TTM, equity below zero, debt and sale-leasebacks from buying bowling centers, founder control. Not valued. Source: Webull. Details: industries/restaurants_leisure/LUCK/.
