@@ -453,6 +453,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CAH](../industries/healthcare_services/CAH/research.md) | healthcare_services | neutral | $270.18 | 2026-12-21 | $241.57 | **$135.80** | 99.0% above | 5.1% | — | — | EV/OE 23.1x | 2026-12-22 |
 |  | [WRLD](../industries/consumer_finance/WRLD/research.md) | consumer_finance | headwind | $125.65 | 2026-12-21 | $105.19 | **$63.11** | 99.1% above | 3.3% | 13.9% | -126.2% | P/B 1.68x | 2026-12-21 |
 |  | [POOL](../industries/business_services/POOL/research.md) | business_services | neutral | $199.25 | 2026-12-17 | $156.52 | **$99.97** | 99.3% above | 6.0% | 55.8% | 5.1% | EV/OE 21.5x | 2026-12-18 |
+|  | [WOR](../industries/building_construction/WOR/research.md) | building_construction | neutral | $66.61 | 2026-12-19 | $53.98 | **$33.36** | 99.7% above | 4.3% | 16.2% | — | EV/OE 20.1x | 2026-12-22 |
 |  | [SSNC](../industries/software/SSNC/research.md) | software | tailwind | $81.28 | 2026-12-22 | $82.76 | **$40.68** | 99.8% above | 8.2% | 11.8% | 17.0% | EV/OE 17.6x | 2026-12-22 |
 |  | [MS](../industries/asset_managers_brokers/MS/research.md) | asset_managers_brokers | neutral | $168.21 | 2026-12-18 | $120.25 | **$84.18** | 99.8% above | 4.4% | 12.8% | 16.6% | P/B 2.25x | 2026-12-19 |
 |  | [WY](../industries/real_estate/WY/research.md) | real_estate | neutral | $18.72 | 2026-12-22 | $18.22 | **$9.35** | 100.3% above | 8.5% | — | -7.3% | EV/OE 15.0x | 2026-12-22 |
@@ -654,6 +655,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IRM](../industries/real_estate/IRM/research.md) | real_estate | neutral | $112.17 | 2026-12-22 | $108.84 | **$48.30** | 132.2% above | 8.8% | — | — | EV/OE 22.1x | 2026-12-22 |
 |  | [HSTM](../industries/healthcare_services/HSTM/research.md) | healthcare_services | neutral | $25.52 | 2026-12-21 | $14.85 | **$10.99** | 132.2% above | -1.3% | 4.2% | 6.9% | EV/OE 27.5x | 2026-12-22 |
 |  | [KLAC](../industries/semiconductors/KLAC/research.md) | semiconductors | tailwind | $147.23 | 2026-12-18 | $99.26 | **$63.28** | 132.7% above | 0.3% | 131.7% | 109.3% | EV/OE 39.3x | 2026-12-18 |
+|  | [GLOB](../industries/it_services/GLOB/research.md) | it_services | headwind | $40.53 | 2026-12-22 | $52.21 | **$17.41** | 132.8% above | 4.9% | — | 1.2% | EV/OE 11.5x | 2026-12-22 |
 |  | [WMG](../industries/media_entertainment/WMG/research.md) | media_entertainment | headwind | $33.34 | 2026-12-21 | $26.12 | **$14.27** | 133.6% above | 5.0% | 477.4% | 108.7% | EV/OE 21.1x | 2026-12-21 |
 |  | [SAM](../industries/beverages/SAM/research.md) | beverages | headwind | $212.26 | 2026-12-21 | $129.79 | **$90.86** | 133.6% above | -2.7% | — | -20.5% | EV/OE 19.2x | 2026-12-22 |
 |  | [CHD](../industries/food_household/CHD/research.md) | food_household | neutral | $110.34 | 2026-12-21 | $69.35 | **$47.18** | 133.9% above | 2.1% | 18.8% | -3.4% | EV/OE 27.2x | 2026-12-22 |
