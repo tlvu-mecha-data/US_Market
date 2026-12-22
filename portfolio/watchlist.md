@@ -22,7 +22,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [MOMO](../industries/software/MOMO/research.md) | software | headwind | $4.08 | 2026-12-22 | $9.13 | **$5.48** | 25.4% below | — | — | -15.2% | EV/OE -1.4x | 2026-12-22 |
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $9.97 | 2026-12-21 | $20.75 | **$12.45** | 19.9% below | 35.2% | — | — | EV/OE 7.8x | 2026-12-22 |
-| ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $87.87 | 2026-12-22 | $187.11 | **$95.33** | 7.8% below | 22.2% | 98.4% | 25.9% | P/B 2.72x | 2026-12-22 |
+| ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $87.87 | 2026-12-22 | $162.41 | **$95.33** | 7.8% below | 22.2% | 98.4% | 25.9% | P/B 2.72x | 2026-12-22 |
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.34 | 2026-12-21 | $23.02 | **$14.44** | 7.6% below | 22.9% | 17.6% | -13.5% | EV/OE 6.8x | 2026-12-22 |
 | ✅ | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.44 | 2026-12-22 | $5.07 | **$2.59** | 5.9% below | 21.7% | 12.7% | 8.8% | P/B 0.72x | 2026-12-22 |
 | ✅ | [VIPS](../industries/internet_platforms/VIPS/research.md) | internet_platforms | headwind | $11.50 | 2026-12-21 | $19.78 | **$11.87** | 3.1% below | 29.4% | — | 8.4% | EV/OE 4.1x | 2026-12-22 |
