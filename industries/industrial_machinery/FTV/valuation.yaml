@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FTV"
+name: "Fortive Corporation"
+industry: "industrial_machinery"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # test and measurement, safety and software (Fluke, Tektronix spun to Ralliant 2025; Fluke, Gordian, Accruent, ASP, Censis stay); goodwill+intangibles $9.3B of $11.5B assets; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Fortive Q3 2026 results (Business Wire, Oct 28, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 revenue $1.11B (+7.8%, core +7.2%), GAAP EPS $0.57, adjusted $0.77 (+13%), FCF $284M, TTM FCF $1,062M. 2026 adjusted EPS raised to $3.10-3.14 (~+15%). Buybacks ~$1.0B YTD; ~$2.3B (~13% of shares) since the Ralliant spin in mid-2025; shares 313.4M → 298.1M. Net debt ~$3.14B. Vontier spun 2020, Ralliant 2025 (history not comparable; 2024-25 restated for continuing ops)."
+
+market:
+  price: 64.38
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 300
+
+balance_sheet:
+  period: "Q3 2026 (2 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 3514
+  lease_liabilities: 0
+  cash: 377
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 10
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 4564, net_income: 670, dividends: , buybacks_net: , equity_end: , d_and_a: 426, capex: 113, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 4634, net_income: 1544, dividends: , buybacks_net: , equity_end: , d_and_a: 384, capex: 76, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 5255, net_income: 574, dividends: , buybacks_net: , equity_end: , d_and_a: 396, capex: 50, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5826, net_income: 755, dividends: , buybacks_net: , equity_end: , d_and_a: 466, capex: 96, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6065, net_income: 866, dividends: , buybacks_net: , equity_end: , d_and_a: 457, capex: 108, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4081, net_income: 833, dividends: , buybacks_net: , equity_end: , d_and_a: 544, capex: 120, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4159, net_income: 579, dividends: , buybacks_net: , equity_end: , d_and_a: 438, capex: 105, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1090  # [Inference] unlevered. TTM FCF $1,062M + ~$0.09B after-tax interest − ~$0.06B stock pay
+                                   # (FCF does not deduct it). Cross-check: 2026 adjusted EPS ~$3.12 × ~305M = ~$0.95B levered.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.18
+  growth_1_5: 0.07                 # [Inference] core growth ~4-7% plus buybacks (~3%/yr)
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
