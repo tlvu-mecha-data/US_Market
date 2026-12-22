@@ -5794,3 +5794,5 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 ## 2026-12-22 — DOCU — Watch, buy price $27.20
 - Biggest risk: E-signature bundled by others; stock pay
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — CENT (Central Garden & Pet) — Watch at $21.01 (Duet mid/small lane)
+- Price $35.05 (close 2026-12-21); ~8%/yr. Margins up while sales shrink; small net debt ($1.19B debt vs $1.09B cash); EV ~11x owner earnings ~$210m. Fails 20c.
