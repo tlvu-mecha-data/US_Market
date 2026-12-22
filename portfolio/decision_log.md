@@ -5132,3 +5132,4 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 ## 2026-12-22 — AKAM — Watch, buy price $14.50
 - Biggest risk: Delivery shrinking; cloud capex returns
 - Write-up: see the company folder (Duet tech lane).
+Watch, buy price $13.87 vs $46.35 (Dec 21 close). Standalone mid-cycle owner earnings ~$2.35B unlevered (~$3.50 gas, incl. midstream JV minority); EV ~$38.1B = 16.2x. Growth 3%/2%, exit 10x, MOS 35% (like COP). Expected ~0.4%/yr. Pending all-stock Range deal (0.987 ratio, Range holders ~27%, close Q1 2027). 20-cent test fails. Risks: gas prices, share issuance for deals.

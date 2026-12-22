@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EQT"
+name: "EQT Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # natural-gas producer: profits follow gas prices (losses 2019-21); pending all-stock purchase of Range Resources (Range holders to own ~27%); MOS 35% like COP
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; EQT Q3 2026 results (8-K Ex. 99.1, Oct 2026); EQT/Range merger release (8-K Ex. 99.1, Oct 26, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: net income to EQT $279M, adjusted EPS $0.42, adjusted EBITDA $1.14B; FCF to EQT $283M; production 583 Bcfe; realized $2.72/Mcfe (weak gas prices, 21 Bcfe curtailed). Net debt $5.5B (from $7.7B at end 2025). 2026 guide: 2,375-2,450 Bcfe; maintenance capex $2.02-2.10B, growth $0.58-0.64B. Range deal: 0.987 EQT share per Range share; EQT holders ~73%; close Q1 2027; synergies $325M base, >$600M long-term. Minority = Blackstone's stake in EQT midstream JV. Bought Equitrans (2024)."
+
+market:
+  price: 46.35
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 626
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 5553
+  lease_liabilities: 0
+  cash: 79
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 3554
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 4416, net_income: -1222, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3059, net_income: -959, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3065, net_income: -1143, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 7498, net_income: 1771, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6909, net_income: 1735, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 5273, net_income: 231, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8644, net_income: 2039, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2350  # [Inference] mid-cycle (~$3.50 gas), unlevered, whole company incl. midstream JV minority: ~$1.9B to EQT
+                                   # (2025 was $2.04B at ~$3.5-4 gas; 2026 run-rate lower at $2.72 realized) + ~$0.25B minority share
+                                   # + ~$0.2B after-tax interest. Standalone, before the Range merger.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.03                 # [Inference] LNG and data-center gas demand; flat volumes
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
