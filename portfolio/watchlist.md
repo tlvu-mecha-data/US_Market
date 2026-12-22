@@ -510,6 +510,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LOAR](../industries/aerospace_defense/LOAR/research.md) | aerospace_defense | tailwind | $80.80 | 2026-12-19 | $40.45 | **$26.68** | 202.8% above | -1.4% | 3.6% | — | EV/OE 61.3x | 2026-12-22 |
 |  | [HPE](../industries/tech_hardware/HPE/research.md) | tech_hardware | neutral | $48.46 | 2026-12-21 | $33.69 | **$15.99** | 203.1% above | -2.1% | 9.1% | 97.5% | EV/OE 23.6x | 2026-12-22 |
 |  | [MTD](../industries/life_science_tools/MTD/research.md) | life_science_tools | neutral | $1,666.55 | 2026-12-18 | $730.79 | **$548.09** | 204.1% above | -1.2% | 840.0% | — | EV/OE 37.2x | 2026-12-21 |
+|  | [SLB](../industries/energy/SLB/research.md) | energy | neutral | $45.76 | 2026-12-21 | $27.19 | **$15.00** | 205.0% above | -1.0% | — | — | EV/OE 21.8x | 2026-12-22 |
 |  | [ELF](../industries/food_household/ELF/research.md) | food_household | headwind | $101.29 | 2026-12-21 | $60.00 | **$33.20** | 205.1% above | -1.6% | 16.0% | 7.1% | EV/OE 30.9x | 2026-12-22 |
 |  | [DELL](../industries/tech_hardware/DELL/research.md) | tech_hardware | neutral | $355.68 | 2026-12-21 | $241.76 | **$116.55** | 205.2% above | -3.5% | — | — | EV/OE 27.5x | 2026-12-22 |
 |  | [MCO](../industries/financial_data_exchanges/MCO/research.md) | financial_data_exchanges | tailwind | $465.82 | 2026-12-17 | $217.82 | **$152.48** | 205.5% above | -2.2% | 63.3% | 35.7% | EV/OE 38.9x | 2026-12-17 |

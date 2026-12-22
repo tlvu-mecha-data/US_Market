@@ -4294,3 +4294,6 @@ Format:
   carrier churn, Latin American currency risk; 18x EV/OE.
 - Method: EV/owner earnings ~$1.77B before interest, growth 4%, 90% paid out, exit 17x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — SLB (SLB/Schlumberger) — Watch at $15.00 (Duet)
+- Price $45.76 (Webull close 2026-12-21). Q3 2026 revenue $9.45B (+6%), EPS ex charges $0.64 (-7%), 9M FCF $1.52B, buybacks $1.76B, net debt $9.25B (8-K). Cyclical; 2019-20 write-offs; fails 20c.
+- Mid-cycle owner earnings ~$3.65B unlevered; EV ~$80B = 21.8x; growth 4%/3%, exit 13x, MOS 35%: intrinsic $27.19, buy price $15.00. Research: `industries/energy/SLB/`.

@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SLB"
+name: "SLB Limited (Schlumberger)"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # oilfield services follow producers' spending (2019-20 write-offs ~$25B); international and offshore mix helps; MOS 35%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; SLB Q3 2026 results (8-K Ex. 99, sec.gov, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $9.45B (+6% YoY), GAAP EPS $0.49, EPS ex charges $0.64 (-7% YoY), adjusted EBITDA $2.07B; CFO $1.51B (9M $3.36B), FCF $0.83B (9M $1.52B). 9M buybacks $1.76B (34.0M shares), dividends $1.31B; dividend $0.295/quarter. Net debt $9.25B. 2026 capital investment ~$2.5B. Shares ~1.476B after the ChampionX all-stock purchase (2025)."
+
+market:
+  price: 45.76
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1480
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1653
+  long_term_debt: 11147
+  lease_liabilities: 0
+  cash: 2621
+  short_term_investments: 930
+  operating_cash_needed: 1500
+  minority_interest: 1162
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 32815, net_income: 2138, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 32917, net_income: -10137, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 23601, net_income: -10518, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 22929, net_income: 1881, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 28091, net_income: 3441, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 33135, net_income: 4203, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 36289, net_income: 4461, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 35708, net_income: 3374, dividends: , buybacks_net: , equity_end: 26051, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3650  # [Inference] mid-cycle, unlevered: EPS ex charges ~$2.45 (2026E) to ~$3.4 (2024 peak); use ~$2.55 x 1,480M
+                                   # = ~$3.75B, less ~$0.35B stock pay, plus ~$0.25B after-tax interest. GAAP losses 2019-20 from write-offs.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.20
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
