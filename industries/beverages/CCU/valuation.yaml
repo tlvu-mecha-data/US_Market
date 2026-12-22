@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted (CLP figures converted at 910 CLP per USD, the rate implied by Webull's USD EPS per ADS;
+# past years use the same rate, so history shows CLP trends, not USD ones). Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 shares).
+
+ticker: "CCU"
+name: "Compañía Cervecerías Unidas S.A."
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Argentina and Chile currency swings, beer volumes falling in 2026, debt doubled in 2022
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 (CLP), quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 20-F not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, staples group). Chile's largest brewer and a big soft-drink, water and wine company, also in Argentina, Uruguay, Paraguay, Bolivia and (through a joint venture) Colombia; controlled by Quiñenco and Heineken [Reference]. Revenue CLP 1.82T (2019) to 2.91T (2025); operating profit CLP 234B, 175B, 330B, 219B, 240B, 263B, 193B (2025); last four quarters CLP 213B (incl. a Q2 2026 loss of CLP 20B) [Fact, Webull]. Debt CLP 1.31T, cash and investments CLP 0.35T (Sep 2026); debt went from CLP 0.59T (2021) to 1.38T (2022) [Fact, Webull]."
+
+market:
+  price: 9.55              # Webull close 2026-12-21 (pre_close), per ADS
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 184.75 # 369.5M shares / 2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CLP / 910"
+  short_term_debt: 228
+  long_term_debt: 1148
+  lease_liabilities: 59
+  cash: 301
+  short_term_investments: 84
+  operating_cash_needed: 100   # [Inference]
+  minority_interest: 143       # book value [Fact, Webull]
+  non_operating_assets: 188    # long-term investments, mostly joint ventures [Fact, Webull; Inference on what they are]
+
+history:
+  - {year: 2020, revenue: 2041, net_income: 105.7, dividends: 112.2, buybacks_net: 0.1, equity_end: 1425, d_and_a: , capex: 134.9, sbc: , interest_expense: 34.2, other_adjustments: 0}
+  - {year: 2021, revenue: 2730, net_income: 218.9, dividends: 301.2, buybacks_net: 13.4, equity_end: 1437, d_and_a: , capex: 188.9, sbc: , interest_expense: 34.4, other_adjustments: 0}
+  - {year: 2022, revenue: 2980, net_income: 129.9, dividends: 174.0, buybacks_net: -1.3, equity_end: 1445, d_and_a: , capex: 223.7, sbc: , interest_expense: 92.5, other_adjustments: 0}
+  - {year: 2023, revenue: 2819, net_income: 116.1, dividends: 72.1, buybacks_net: 0.5, equity_end: 1339, d_and_a: , capex: 142.2, sbc: , interest_expense: 134.9, other_adjustments: 0}
+  - {year: 2024, revenue: 3192, net_income: 176.9, dividends: 89.9, buybacks_net: 32.4, equity_end: 1676, d_and_a: , capex: 175.9, sbc: , interest_expense: 94.9, other_adjustments: -25.8}
+  - {year: 2025, revenue: 3197, net_income: 128.7, dividends: 86.1, buybacks_net: -0.3, equity_end: 1617, d_and_a: , capex: 172.4, sbc: , interest_expense: 71.8, other_adjustments: -5.2}
+
+assumptions:
+  normalized_owner_earnings: 180   # UNLEVERED [Inference]. Operating profit ~CLP 230B over 2019-2026 x 0.73 after Chile's 27% tax
+                                   # = CLP 168B = ~$184M; depreciation assumed about equal to maintenance capex (TODO: need D&A).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.50
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

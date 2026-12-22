@@ -8997,3 +8997,9 @@ ARIS is now Aris Mining Corp (Vancouver; Segovia and Marmato gold mines in Colom
 
 ## 2026-12-22 — GEF — Watch, buy price $20.94 (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
 GEF (Greif, industrial packaging). Buy $20.94 vs $58.77 (Dec 21 close), expected ~4.1%/yr. EV ~$3.7B on ~$260M unlevered owner earnings (~14x) for the container business left after the 2025 containerboard and timber sales; debt cut to $1.1B; FY2026 included ~$98M one-off gains. Lean pass on Webull only. Medium risk, MOS 30%.
+
+## 2026-12-22 — CCU: Watch at $0.59
+
+- Decision: **Watch**, buy price $0.59 (intrinsic $7.36 per ADS). Price $9.55 (Dec 21 close), ~-0.6% a year expected.
+- Why: strong Chilean brands, but peso profits flat since 2019, ROE ~11%, net debt ~$1.0B, Argentina risk.
+- Plain-English doc: pending (Claude Docs daily limit).
