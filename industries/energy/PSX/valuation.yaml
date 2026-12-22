@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PSX"
+name: "Phillips 66"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # refining margins swing hugely (loss 2020, record 2022 and 2026); valued on mid-cycle earnings; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Phillips 66 Q3 2026 results (Oct 28, 2026, via Investing News Network); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: earnings $5.62B ($14.08/share; adjusted the same), adjusted EBITDA $8.07B; segment pre-tax: refining $6.03B, midstream $0.70B, chemicals $0.31B, marketing $0.25B, renewables $0.19B. Operating cash flow $7.28B. Q3 returns $2.78B (buybacks $2.27B). Debt $18.53B (-$2.0B), net debt $12.68B, net debt-to-capital 26%. Sold 65% of Germany/Austria retail (Dec 2025). Target: return >50% of operating cash flow. Projects: Coastal Bend NGL expansion (2027), Western Gateway pipeline (2029), Golden Triangle and Ras Laffan polymers (CPChem, 2027)."
+
+market:
+  price: 248.60
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 392
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1045
+  long_term_debt: 17485
+  lease_liabilities: 0
+  cash: 5848
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 1172
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 111269, net_income: 5589, dividends: , buybacks_net: , equity_end: , d_and_a: 1356, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 107443, net_income: 3070, dividends: , buybacks_net: , equity_end: , d_and_a: 1341, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 64129, net_income: -3983, dividends: , buybacks_net: , equity_end: , d_and_a: 1395, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 111476, net_income: 1306, dividends: , buybacks_net: , equity_end: , d_and_a: 1605, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 169990, net_income: 11014, dividends: , buybacks_net: , equity_end: , d_and_a: 1629, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 147399, net_income: 7004, dividends: , buybacks_net: , equity_end: , d_and_a: 1977, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 143153, net_income: 2107, dividends: , buybacks_net: , equity_end: , d_and_a: 2110, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 132376, net_income: 4394, dividends: , buybacks_net: , equity_end: 34331, d_and_a: 2287, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5000  # [Inference] mid-cycle, unlevered: net income averaged ~$3.8B 2018-25 (range -$4.0B to +$11.0B); with more
+                                   # midstream and fewer shares use ~$4.3B + ~$0.7B after-tax interest. 2026 is a boom year (Q3 EPS $14.08).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

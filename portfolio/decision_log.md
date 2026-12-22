@@ -4145,3 +4145,7 @@ Format:
 - Price $75.30 (Webull 2026-12-22, down 7.6% on the day). Mid-cycle owner earnings ~$150M unlevered [Inference]; EV ~$5.6B = ~37x. Growth 10%/6%, exit 18x, MOS 30%: intrinsic $46, about −3%/yr expected.
 - ROE ~6%, 20-cent test fails (2021-25). Main risk: cyclical; the AI/HBM boom may fade.
 - Write-up: `industries/semiconductors/FORM/`.
+
+## 2026-12-22 — PSX (Phillips 66) — Watch at $62.07 (Duet)
+- Price $248.60 (Webull close 2026-12-21). Q3 2026 earnings $5.6B ($14.08/share) in a refining boom; net debt $12.7B; Q3 buybacks $2.3B (release). Net income ranged -$4.0B (2020) to $11.0B (2022); EPS flat 2018-25.
+- Mid-cycle owner earnings ~$5.0B unlevered; EV ~$114B = 22.7x; growth 3%/2%, exit 11x, MOS 40%: intrinsic $119.59, buy price $62.07. Research: `industries/energy/PSX/`.
