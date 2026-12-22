@@ -5452,3 +5452,5 @@ Watch, buy price $58.44 vs $171.13 (Dec 21 close). Mid-cycle owner earnings ~$4.
 - Write-up: industries/media_entertainment/CRTO/.
 ## 2026-12-22 — HLF (Herbalife) — Watch at $6.94 (Duet mid/small lane)
 - Price $18.27 (close 2026-12-21); ~8%/yr on our numbers. EV ~9x owner earnings ~$390m, but sales shrinking since 2021, debt $1.93B, negative equity, MLM regulatory risk; MOS 40%. Fails 20c.
+
+Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unlevered (2026 adjusted EPS $4.49-4.52; FCF >105% of GAAP); EV ~$29.9B = 26.0x. Growth 7%/6%, exit 18x, MOS 30% (low risk). Expected ~3.2%/yr. 20-cent test too short (spun Oct 2023).

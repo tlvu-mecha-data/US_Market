@@ -332,6 +332,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WDAY](../industries/software/WDAY/research.md) | software | tailwind | $165.43 | 2026-12-21 | $122.60 | **$79.52** | 108.0% above | 2.6% | 7.1% | -61.2% | EV/OE 33.8x | 2026-12-22 |
 |  | [WMS](../industries/building_construction/WMS/research.md) | building_construction | tailwind | $113.68 | 2026-12-19 | $104.47 | **$54.61** | 108.2% above | 6.3% | 33.6% | 42.5% | EV/OE 18.8x | 2026-12-22 |
 |  | [MPLX](../industries/energy/MPLX/research.md) | energy | neutral | $57.79 | 2026-12-19 | $60.17 | **$27.67** | 108.9% above | 8.1% | 31.3% | — | EV/OE 13.9x | 2026-12-22 |
+|  | [VLTO](../industries/industrial_machinery/VLTO/research.md) | industrial_machinery | tailwind | $115.68 | 2026-12-21 | $83.77 | **$55.21** | 109.5% above | 3.2% | — | 2.3% | EV/OE 26.0x | 2026-12-22 |
 |  | [ROK](../industries/industrial_machinery/ROK/research.md) | industrial_machinery | tailwind | $398.02 | 2026-12-21 | $284.03 | **$189.81** | 109.7% above | 3.6% | — | 0.9% | EV/OE 27.3x | 2026-12-22 |
 |  | [SUI](../industries/real_estate/SUI/research.md) | real_estate | neutral | $119.74 | 2026-12-19 | $85.27 | **$57.09** | 109.7% above | 5.9% | 5.4% | — | EV/OE 20.5x | 2026-12-22 |
 |  | [THG](../industries/insurance/THG/research.md) | insurance | neutral | $225.09 | 2026-12-19 | $153.19 | **$107.23** | 109.9% above | 5.6% | 11.6% | 39.8% | P/B 2.32x | 2026-12-22 |
