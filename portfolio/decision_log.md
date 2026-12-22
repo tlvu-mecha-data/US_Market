@@ -11579,3 +11579,8 @@ Owens Corning: Q3 2026 release read; $476M Doors impairment confirmed, 2026 a tr
 AGCO: Q3 2026 release read; 2026 adjusted margin ~7% (~$690M operating profit) is a trough year vs ~$900M mid-cycle; $404M of buybacks in nine months; held. Buy price $39.11 → $39.11.
 ## 2026-12-22 — GTIM — Watch at $0.50 (Duet, mid/small consumer)
 Good Times Restaurants. Owner earnings ~$1.3M (FY2022-25 operating profit before one-offs ~$1.7M x 0.75). Intrinsic $1.10, 20% price $0.50, price $1.10. ROE 10.3%, fails 20-cent test. Leases not in EV. Source: Webull. Details: industries/restaurants_leisure/GTIM/.
+
+## 2026-12-22 — NCNO (nCino) — Watch, buy price $2.90 (Duet)
+- Price $17.83 (Webull 2026-12-22). Second look: cloud loan and account-opening software for banks at ~39.9x owner earnings (was Too hard). Expected ~-9%/yr.
+- Main risk: bank tech budgets tightening, or Salesforce platform changes.
+- Write-up: industries/software/NCNO/.
