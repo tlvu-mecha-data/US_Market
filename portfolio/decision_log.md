@@ -11500,3 +11500,6 @@ BARK (BARK, Inc.). Too hard: losses last year and TTM; dog toy and treat subscri
 - Why: Second look at a Too hard bank: 2023 problems cleared
 - Method: P/B tied to sustainable ROE (tangible)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — CHGG — Too hard (Duet, mid/small consumer)
+CHGG (Chegg, Inc.). Too hard: losses last year and TTM; student help service hurt by free AI tools. Not valued. Source: Webull. Details: industries/business_services/CHGG/.

@@ -1141,3 +1141,4 @@ by the screening code; move one here when a person has looked at it.
 | TTSH | retail | 2026-12-22 | unpredictable earnings | losses last year and TTM; tile stores hit by a weak housing market (Duet). Details: `industries/retail/TTSH/` | two years of operating profit |
 | PETS | retail | 2026-12-22 | unpredictable earnings | losses last year and TTM; online pet pharmacy losing share (Duet). Details: `industries/retail/PETS/` | two years of operating profit |
 | BARK | retail | 2026-12-22 | unpredictable earnings | losses last year and TTM; dog toy and treat subscription boxes (Duet). Details: `industries/retail/BARK/` | two years of operating profit |
+| CHGG | business_services | 2026-12-22 | unpredictable earnings | losses last year and TTM; student help service hurt by free AI tools (Duet). Details: `industries/business_services/CHGG/` | two years of operating profit |
