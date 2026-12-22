@@ -5306,3 +5306,7 @@ Watch, buy price $51.76 vs $96.11 (Dec 21 close). Owner earnings ~$1.23B unlever
 - Price $25.51 (Webull close 2026-12-19), TTM EPS $2.89 (8.8x), book $25.62/share (1.0x), 6% yield. Expected ~10.1%/yr.
 - ROE ~9%; EPS flat per share since 2018 through two big mergers; 20c test fails (~2c).
 - Main risk: integrating Umpqua and Pacific Premier. Write-up: industries/banks/COLB/.
+
+## 2026-12-22 — FIVN (Five9) — Too hard (Duet)
+- Price $26.72 (Webull 2026-12-22). Revenue $1.24B TTM (+~10%) but GAAP operating profit only ~$54M (~4%) after stock pay; GAAP-profitable only since 2025; AI agents may shrink seat-based pricing.
+- Revisit if GAAP operating margin passes ~12% for a full year.
