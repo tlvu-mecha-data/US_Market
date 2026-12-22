@@ -1,0 +1,145 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] TTM EPS $44.47 x ~89M diluted shares = ~$4.0B in strong markets; normalized $3.7B (2024-25 avg $3.5B plus growth).
+ticker: AMP
+name: Ameriprise Financial, Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached yearly CSV); Webull Dec 22 snapshot (TTM EPS $44.47, shares, price)
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Financial advice (~10,000 advisers), Columbia Threadneedle asset management, RiverSource annuities/insurance, Ameriprise Bank. Valued on net income
+  as owner earnings (no capex need); insurance and bank balance sheets mean corporate debt is netted against excess cash (net claims 0) [Inference]. Diluted shares 184M (2015) -> 98M (2025).
+market:
+  price: 472.32
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 89
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 12200.0
+  net_income: 1562.0
+  dividends: 465.0
+  buybacks_net: 1725.0
+  equity_end: 7191.0
+  d_and_a: 248.0
+  capex: 133.0
+  sbc: 145.0
+- year: 2016
+  revenue: 11839.0
+  net_income: 1313.0
+  dividends: 479.0
+  buybacks_net: 1698.0
+  equity_end: 6289.0
+  d_and_a: 248.0
+  capex: 92.0
+  sbc: 134.0
+- year: 2017
+  revenue: 12180.0
+  net_income: 1480.0
+  dividends: 491.0
+  buybacks_net: 1470.0
+  equity_end: 5995.0
+  d_and_a: 234.0
+  capex: 162.0
+  sbc: 121.0
+- year: 2018
+  revenue: 12924.0
+  net_income: 2098.0
+  dividends: 506.0
+  buybacks_net: 1628.0
+  equity_end: 5588.0
+  d_and_a: 198.0
+  capex: 162.0
+  sbc: 144.0
+- year: 2019
+  revenue: 13103.0
+  net_income: 1893.0
+  dividends: 504.0
+  buybacks_net: 1940.0
+  equity_end: 5911.0
+  d_and_a: 147.0
+  capex: 143.0
+  sbc: 135.0
+- year: 2020
+  revenue: 11958.0
+  net_income: 1534.0
+  dividends: 497.0
+  buybacks_net: 1438.0
+  equity_end: 6131.0
+  d_and_a: 153.0
+  capex: 147.0
+  sbc: 146.0
+- year: 2021
+  revenue: 13389.0
+  net_income: 3417.0
+  dividends: 511.0
+  buybacks_net: 2029.0
+  equity_end: 4837.0
+  d_and_a: 144.0
+  capex: 120.0
+  sbc: 152.0
+- year: 2022
+  revenue: 14334.0
+  net_income: 3149.0
+  dividends: 534.0
+  buybacks_net: 1978.0
+  equity_end: 3803.0
+  d_and_a: 142.0
+  capex: 182.0
+  sbc: 170.0
+- year: 2023
+  revenue: 16096.0
+  net_income: 2556.0
+  dividends: 550.0
+  buybacks_net: 2127.0
+  equity_end: 4729.0
+  d_and_a: 151.0
+  capex: 184.0
+  sbc: 187.0
+- year: 2024
+  revenue: 17926.0
+  net_income: 3401.0
+  dividends: 574.0
+  buybacks_net: 2448.0
+  equity_end: 5228.0
+  d_and_a: 142.0
+  capex: 176.0
+  sbc: 193.0
+- year: 2025
+  revenue: 18911.0
+  net_income: 3563.0
+  dividends: 596.0
+  buybacks_net: 2907.0
+  equity_end: 6549.0
+  d_and_a: 151.0
+  capex: 162.0
+  sbc: 206.0
+assumptions:
+  normalized_owner_earnings: 3700
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

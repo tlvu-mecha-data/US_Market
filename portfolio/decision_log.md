@@ -3338,3 +3338,10 @@ Format:
 ## 2026-12-22 — DASH — Watch, buy price $61.48
 - Biggest risk: Thin profit after stock pay; driver-pay rules
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — AMP (Ameriprise) — Watch at $383.45 (Duet)
+
+- Decision: Watch. Buy price $383.45 (20%-a-year price; intrinsic $687 less 30% is $480.93). Price $472.32; ~14.3%/yr expected.
+- Why: sticky adviser-led wealth business, shares halved since 2015 by buybacks, 11.4x normal earnings; but profit tracks
+  market levels and rates; active asset management shrinking; annuity guarantees.
+- Method: EV/owner earnings = normalized net income ~$3.7B, net claims 0, growth 5%, 90% returned, exit 12x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027); buy below ~$383.
