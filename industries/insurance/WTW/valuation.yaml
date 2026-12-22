@@ -1,0 +1,101 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] TTM operating income $2.29B + one-offs $0.14B + deal amortisation ~$0.2B = ~$2.63B x 0.78 = $2.05B, less ~$0.15B of bolt-on deals = ~$1.9B (cross-check adjusted EPS ~$17.5 x 94M + after-tax interest).
+ticker: WTW
+name: Willis Towers Watson Public Limited Company (WTW)
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV); Webull Q4 2025-Q3 2026 income and Q3 2026 balance sheet; Webull price
+notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Insurance broker (risk and broking) plus HR, pension and benefits consulting. Sold Willis Re to Gallagher (2021) after the failed Aon merger; TRANZACT
+  write-down (2024 loss). 10-yr ROE avg 12.8%.
+market:
+  price: 348.54
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 94
+balance_sheet:
+  short_term_debt: 749
+  long_term_debt: 5783
+  lease_liabilities: 0
+  cash: 1978
+  short_term_investments: 0
+  operating_cash_needed: 600
+  minority_interest: 76
+  non_operating_assets: 0
+history:
+- year: 2015
+  revenue: 3829.0
+  net_income: 373.0
+  dividends: 277.0
+  equity_end: 2229.0
+- year: 2016
+  revenue: 7887.0
+  net_income: 420.0
+  dividends: 199.0
+  equity_end: 10065.0
+- year: 2017
+  revenue: 8202.0
+  net_income: 568.0
+  dividends: 277.0
+  equity_end: 10126.0
+- year: 2018
+  revenue: 8513.0
+  net_income: 695.0
+  dividends: 306.0
+  equity_end: 9852.0
+- year: 2019
+  revenue: 8370.0
+  net_income: 1044.0
+  dividends: 329.0
+  equity_end: 10249.0
+- year: 2020
+  revenue: 8615.0
+  net_income: 996.0
+  dividends: 346.0
+  equity_end: 10820.0
+- year: 2021
+  revenue: 8998.0
+  net_income: 4222.0
+  dividends: 374.0
+  equity_end: 13260.0
+- year: 2022
+  revenue: 8866.0
+  net_income: 1009.0
+  dividends: 369.0
+  equity_end: 10016.0
+- year: 2023
+  revenue: 9483.0
+  net_income: 1055.0
+  dividends: 352.0
+  equity_end: 9520.0
+- year: 2024
+  revenue: 9930.0
+  net_income: -98.0
+  dividends: 354.0
+  equity_end: 7940.0
+- year: 2025
+  revenue: 9708.0
+  net_income: 1605.0
+  dividends: 358.0
+  equity_end: 7976.0
+assumptions:
+  normalized_owner_earnings: 1900
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

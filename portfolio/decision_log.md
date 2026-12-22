@@ -3489,3 +3489,10 @@ Format:
 - Price $151.74 (Webull close 2026-12-19). Owner earnings ~$940m before interest (cash flow less maintenance capex), EV/OE ~20x. Expected ~6.7%/yr.
 - Cash flow per share +5.3%/yr 2016-25; local billboard monopolies. 20c test not meaningful (REIT pays out everything).
 - Main risk: ad spending cycles and interest on $3.5bn debt. Write-up: industries/real_estate/LAMR/.
+## 2026-12-22 — WTW (Willis Towers Watson) — Watch at $203.69 (Duet)
+
+- Decision: Watch. Buy price $203.69 (20%-a-year price; intrinsic $298.34 less 25% is $223.75). Price $348.54; ~8.8%/yr expected.
+- Why: capital-light broker and benefits consultant, shares -32% since 2016; but slower growth than peers, 2024 loss on
+  TRANZACT, softening insurance prices; 20x EV/OE.
+- Method: EV/owner earnings ~$1.9B, growth 6%, 90% returned, exit 18x, MOS 25%.
+- Review on: Q4 2026 results (Feb 2027).

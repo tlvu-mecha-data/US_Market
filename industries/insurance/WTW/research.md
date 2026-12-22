@@ -1,0 +1,38 @@
+# WTW — Willis Towers Watson Public Limited Company
+
+| | |
+|---|---|
+| Industry | insurance (broker + HR/benefits consulting) |
+| Updated | 2026-12-22 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $298.34 (10% discount rate) |
+| Buy price (USD/share) | **$203.69** (price $348.54 on 2026-12-22; 20%-a-year price; intrinsic less 25% $223.75) |
+| Risk / margin of safety | low, 25% |
+| ROE on start-of-year equity (5y avg) | 15.3% (10-yr 12.8%; -1% in 2024 on the TRANZACT write-down) |
+| $ earned per $1 retained | 11.3c company 2020-25 (fails; buybacks not netted in this data, so retained is overstated) |
+
+> Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
+> Lean deep dive (Duet S&P 500 financials/real estate lane). Numbers: SEC companyfacts (cached `../data/yearly_2026-12-18.csv`),
+> Webull Q4 2025-Q3 2026. Peers: MRSH, AJG, BRO, AON (this lane, Watch $138).
+
+## 1. Business
+[Fact] Corporate risk and broking (commercial insurance), and health, wealth and career consulting (pension actuarial
+work, benefits outsourcing). Revenue ~$9.7B (2025). Shares 138M (2016) → 94M (2026).
+
+## 2. Moat
+[Inference] Large-company clients with multi-year consulting relationships; pension and benefits data; capital-light.
+Smaller and slower-growing than Marsh and Aon; sold its reinsurance broker in 2021.
+
+## 3. Management and red flags
+[Fact] 2021 Aon merger blocked (got $1B break fee); 2024 loss on TRANZACT (Medicare-plan call-centre business) sale.
+[Inference] Capital returned mostly through buybacks; no legal red flags found in this lean pass.
+
+## 4. Cycle and risks
+Softening insurance prices, consulting demand in a downturn, pension risk transfer trend.
+
+## 5. Valuation
+[Inference] OE ~$1.9B (adjusted operating income after tax less bolt-ons). EV $38.0B = 20x. With 6% growth and an 18x
+exit, expected return ~8.8% a year.
+
+## 6. Decision
+**Watch, buy price $203.69.** Cheaper than AON on EV/OE, but slower growth.
