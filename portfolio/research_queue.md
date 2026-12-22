@@ -396,10 +396,10 @@ below are free for whichever worker runs out first (rule 5).
 | 90a | ~~TSLA~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (price rests on robotaxi/robots/AI; car profit shrinking, capex >$25B; generous-case reference buy $46.86 vs $391.54, ~-19%/yr). Research: industries/autos/TSLA/ | 2026-12-22 |
 | 90b | ~~LOW~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.49 (intrinsic $161; price $215.68, 19.8x EV/OE ~$7.8B, ~6%/yr; $37.5B debt, negative equity, flat sales). Research: industries/retail/LOW/ | 2026-12-22 |
 | 90c | ~~SBUX~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $39.95 (intrinsic $57; price $103.44, ~33x EV/OE ~$3.75B on FY2027 guide, ~1%/yr; turnaround comps +6%, margins still low, dividend > profit). Research: industries/restaurants_leisure/SBUX/ | 2026-12-22 |
-| 90d | DASH | internet_platforms | tailwind | Duet | to do | S&P 500 consumer discretionary with no deep dive yet (Duet lane: S&P 500 consumer discretionary; S&P 400 and small caps belong to the other Duet consumer lane), biggest first | 2026-12-22 |
+| 90d | ~~DASH~~ | internet_platforms | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $90.97 (intrinsic $152; price $175.56, ~49x EV/OE ~$1.5B, ~7%/yr; profitable only since 2024, heavy stock pay). Research: industries/internet_platforms/DASH/ | 2026-12-22 |
 | 90e | CCL | restaurants_leisure | neutral | Duet | to do | S&P 500 consumer discretionary with no deep dive yet (Duet lane: S&P 500 consumer discretionary; S&P 400 and small caps belong to the other Duet consumer lane), biggest first | 2026-12-22 |
 | 90f | F | autos | headwind | Duet | to do | S&P 500 consumer discretionary with no deep dive yet (Duet lane: S&P 500 consumer discretionary; S&P 400 and small caps belong to the other Duet consumer lane), biggest first | 2026-12-22 |
-| 90g | EBAY | internet_platforms | tailwind | Duet | to do | S&P 500 consumer discretionary with no deep dive yet (Duet lane: S&P 500 consumer discretionary; S&P 400 and small caps belong to the other Duet consumer lane), biggest first | 2026-12-22 |
+| 90g | EBAY | internet_platforms | tailwind | Duet | handed over | Also queued by the Duet tech lane (row T35); left to that lane to avoid double work | 2026-12-22 |
 | 90h | GPC | business_services | neutral | Duet | to do | S&P 500 consumer discretionary with no deep dive yet (Duet lane: S&P 500 consumer discretionary; S&P 400 and small caps belong to the other Duet consumer lane), biggest first | 2026-12-22 |
 | 90i | NCLH | restaurants_leisure | neutral | Duet | to do | S&P 500 consumer discretionary with no deep dive yet (Duet lane: S&P 500 consumer discretionary; S&P 400 and small caps belong to the other Duet consumer lane), biggest first | 2026-12-22 |
 | 90j | APTV | autos | headwind | Duet | to do | S&P 500 consumer discretionary with no deep dive yet (Duet lane: S&P 500 consumer discretionary; S&P 400 and small caps belong to the other Duet consumer lane), biggest first | 2026-12-22 |
@@ -530,7 +530,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T9 | CRWD | software | see industry | Duet | open | S&P 500; no deep dive yet; CrowdStrike Holdings, Inc. | 2026-12-22 |
 | T10 | APP | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; AppLovin Corp | 2026-12-22 |
 | T11 | INTC | semiconductors | see industry | Duet | open | S&P 500; no deep dive yet; INTEL CORP | 2026-12-22 |
-| T12 | DASH | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; DoorDash, Inc. | 2026-12-22 |
+| T12 | ~~DASH~~ | internet_platforms | see industry | Duet | done | Done 2026-12-22: Watch, buy price $90.97 (intrinsic $152; price $175.56, ~49x EV/OE ~$1.5B, ~7%/yr; profitable only since 2024, heavy stock pay). Research: industries/internet_platforms/DASH/ | 2026-12-22 |
 | T13 | CDNS | software | see industry | Duet | open | S&P 500; no deep dive yet; CADENCE DESIGN SYSTEMS INC | 2026-12-22 |
 | T14 | CIEN | tech_hardware | see industry | Duet | open | S&P 500 membership to check; no deep dive yet; CIENA CORP | 2026-12-22 |
 | T15 | SNOW | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Snowflake Inc. | 2026-12-22 |

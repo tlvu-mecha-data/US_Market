@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "DASH"
+name: "DoorDash, Inc."
+industry: "internet_platforms"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # leader in US delivery, fast growth, but profitable only since 2024, heavy SBC, debt-funded Deliveroo deal; MOS 40%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026. No release or 10-Q read in this lean pass (TODO). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $17.06B (Q3 $4.62B, +34% y/y incl. Deliveroo), op. income $896M (Q3 $442M, 9.6% margin), net income $1.06B, EPS $2.41. 2025: revenue $13.7B (+28%), op. income $723M, CFO $2.43B, capex $605M, ~$3.8B spent on acquisitions (Deliveroo), $2.0B new debt. Cash+ST inv $5.98B, LT inv $0.8B, debt $2.73B, goodwill $5.5B + intangibles $1.9B (30 Sep 2026). 436M shares."
+
+market:
+  price: 175.56            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 440
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2728
+  lease_liabilities: 0
+  cash: 5053
+  short_term_investments: 929
+  operating_cash_needed: 1500   # [Inference] customer funds owed to merchants and Dashers sit in cash (accrued/other current liabilities ~$6B)
+  minority_interest: 10
+  non_operating_assets: 805
+
+history:
+  - {year: 2020, revenue: 2886, net_income: -461, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 120, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 4888, net_income: -468, dividends: 0, buybacks_net: -32, equity_end: , d_and_a: 156, capex: 237, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 6583, net_income: -1365, dividends: 0, buybacks_net: 389, equity_end: , d_and_a: 369, capex: 346, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 8635, net_income: -558, dividends: 0, buybacks_net: 744, equity_end: , d_and_a: 509, capex: 324, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 10722, net_income: 123, dividends: 0, buybacks_net: 210, equity_end: , d_and_a: 561, capex: 330, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 13717, net_income: 935, dividends: 0, buybacks_net: -350, equity_end: , d_and_a: 747, capex: 605, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500  # UNLEVERED. Q3 2026 op. income $442M x 4 = ~$1.77B (after SBC) + ~$0.3B amortization of acquired
+                                   # intangibles (non-cash) = ~$2.0B pre-tax; tax normalised to ~21% (NOLs keep cash tax low today)
+                                   # = ~$1.6B; small haircut for capex above D&A ex-amortization. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.22                 # [Inference] revenue +20-30% a year with rising margins (delivery ads, grocery, international)
+  growth_6_10: 0.12
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3                # [Inference] mostly reinvests and buys deals; some buybacks
+  holding_years: 5
+  exit_ev_oe: 25
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

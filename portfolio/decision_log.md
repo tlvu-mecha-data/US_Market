@@ -3067,3 +3067,11 @@ Format:
   fails by design. EV/OE ~27x on GAAP earnings before minority interest.
 - Method: unlevered OE ~$1.7B; growth 6%/5%; exit 16x. Webull.
 - Review on: FY2026 results (Feb 2027).
+
+## 2026-12-22 — DASH (DoorDash) — Watch at $90.97 (Duet)
+
+- Price $175.56 (Webull close 2026-12-21). Owner earnings ~$1.5B unlevered (Q3 2026 op. income $442M × 4 plus non-cash amortization,
+  21% tax); EV ~$74B = ~49x. Growth 22% then 12%, exit 25x, MOS 40% (high risk) → intrinsic $151.62, buy price $90.97, ~7%/yr expected.
+- US delivery leader, revenue $2.9B (2020) → $17.1B TTM, profitable only since 2024; stock pay heavy, shares 319M → 440M; Deliveroo
+  (~$3.8B, 2025) partly debt-funded; gig-worker regulation risk. 20c test n/a (accumulated deficit).
+- Review on: Q4 2026 results (Feb 2027). Research: `industries/internet_platforms/DASH/`.

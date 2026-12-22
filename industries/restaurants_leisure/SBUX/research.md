@@ -15,6 +15,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass. Fiscal years end late September. FY2019–26 from Webull; FY2026 detail and FY2027
 > guidance from Starbucks' FY2026 earnings release (8-K ex. 99.1, sec.gov).
+> Plain-English write-up for Murphy (Claude Doc "Starbucks (SBUX) deep dive"): https://claude.ai/artifact/KwVaLprEzzxgrdmw8fNzLH
 
 ## 0. Thesis summary
 
