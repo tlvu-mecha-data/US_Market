@@ -1338,35 +1338,35 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M202 | ~~CCLD~~ | software | see industry | Duet | done | Too hard: turnaround, preferred stock ahead of common | 2026-12-22 |
 | M-note5 | — | — | — | Duet | note | Added 2026-12-22 18:00 UTC: tech and comm companies with no deep dive, from data/company_industries.csv checked against Webull (market value 2026-12-22). Mid caps first (missed by earlier lists), then US companies under $1B, biggest first, down to ~$0.1B. Left out as loss-making on Webull TTM: TDAY, KOPN, VPG, BKSY, AIOT, ANGI, SSTK, SPIR, TBCH, AVNW, DDD, AMCX, THRY, IBTA, HLIT, APPN; blank-check companies; and names under ~$0.1B. | 2026-12-22 |
 | M203 | ~~WPP~~ | media_entertainment | see industry | Duet | done | Watch, buy $9.70 vs $25.99 (~-2%/yr) | 2026-12-22 |
-| M204 | IHS | telecom_cable | see industry | Duet | in progress | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; IHS Holding Ltd, $2.89B | 2026-12-22 |
-| M205 | LPL | tech_hardware | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; LG Display Co., Ltd., $2.57B | 2026-12-22 |
-| M206 | KC | software | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Kingsoft Cloud Holdings Ltd, $2.20B | 2026-12-22 |
-| M207 | PSQL | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Pasqal Holding SA, $1.29B | 2026-12-22 |
-| M208 | PONY | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Pony AI Inc., $1.25B | 2026-12-22 |
-| M209 | LSPD | software | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Lightspeed Commerce Inc., $1.18B | 2026-12-22 |
-| M210 | WRD | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; WeRide Inc., $1.00B | 2026-12-22 |
-| M211 | SIFY | internet_platforms | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; SIFY TECHNOLOGIES LTD, $0.84B | 2026-12-22 |
-| M212 | TSAT | telecom_cable | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Telesat Corp, $0.83B | 2026-12-22 |
-| M213 | SMWB | internet_platforms | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; SIMILARWEB LTD., $0.78B | 2026-12-22 |
-| M214 | DQ | semiconductors | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; DAQO NEW ENERGY CORP., $0.68B | 2026-12-22 |
-| M215 | POET | semiconductors | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; POET TECHNOLOGIES INC., $0.66B | 2026-12-22 |
-| M216 | LAES | semiconductors | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; SEALSQ Corp, $0.59B | 2026-12-22 |
-| M217 | VNET | internet_platforms | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; VNET Group, Inc., $0.58B | 2026-12-22 |
-| M218 | SOPH | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; SOPHiA GENETICS SA, $0.58B | 2026-12-22 |
-| M219 | RZLV | internet_platforms | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; REZOLVE AI PLC, $0.55B | 2026-12-22 |
-| M220 | HQ | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Horizon Quantum Holdings Ltd., $0.50B | 2026-12-22 |
-| M221 | SSYS | tech_hardware | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; STRATASYS LTD., $0.46B | 2026-12-22 |
-| M222 | ARQQ | software | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Arqit Quantum Inc., $0.46B | 2026-12-22 |
-| M223 | IQ | media_entertainment | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; iQIYI, Inc., $0.46B | 2026-12-22 |
-| M224 | HUYA | internet_platforms | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; HUYA Inc., $0.44B | 2026-12-22 |
-| M225 | PERI | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Perion Network Ltd., $0.36B | 2026-12-22 |
-| M226 | ECX | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; ECARX Holdings Inc., $0.28B | 2026-12-22 |
-| M227 | SILC | tech_hardware | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; SILICOM LTD., $0.28B | 2026-12-22 |
-| M228 | GCL | software | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; GCL Global Holdings Ltd, $0.28B | 2026-12-22 |
-| M229 | CRNT | tech_hardware | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; CERAGON NETWORKS LTD, $0.21B | 2026-12-22 |
-| M230 | SY | it_services | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; So-Young International Inc., $0.20B | 2026-12-22 |
-| M231 | XNET | software | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Xunlei Ltd, $0.19B | 2026-12-22 |
-| M232 | VLN | semiconductors | see industry | Duet | open | Foreign company listed in the US with no verdict yet; loss-making on Webull TTM, so a quick check for Too hard; Valens Semiconductor Ltd., $0.14B | 2026-12-22 |
+| M204 | ~~IHS~~ | telecom_cable | see industry | Duet | done | Too hard: losses from currency swings; heavy debt | 2026-12-22 |
+| M205 | ~~LPL~~ | tech_hardware | see industry | Duet | done | Too hard: loss-making; cyclical display maker | 2026-12-22 |
+| M206 | ~~KC~~ | software | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M207 | ~~PSQL~~ | it_services | see industry | Duet | done | Too hard: loss-making; new listing | 2026-12-22 |
+| M208 | ~~PONY~~ | it_services | see industry | Duet | done | Too hard: loss-making; pre-profit technology | 2026-12-22 |
+| M209 | ~~LSPD~~ | software | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M210 | ~~WRD~~ | it_services | see industry | Duet | done | Too hard: loss-making; pre-profit technology | 2026-12-22 |
+| M211 | ~~SIFY~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making; heavy data-center spending | 2026-12-22 |
+| M212 | ~~TSAT~~ | telecom_cable | see industry | Duet | done | Too hard: loss-making; big satellite build | 2026-12-22 |
+| M213 | ~~SMWB~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M214 | ~~DQ~~ | semiconductors | see industry | Duet | done | Too hard: loss-making; commodity polysilicon | 2026-12-22 |
+| M215 | ~~POET~~ | semiconductors | see industry | Duet | done | Too hard: pre-revenue | 2026-12-22 |
+| M216 | ~~LAES~~ | semiconductors | see industry | Duet | done | Too hard: pre-profit | 2026-12-22 |
+| M217 | ~~VNET~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making; heavy debt | 2026-12-22 |
+| M218 | ~~SOPH~~ | it_services | see industry | Duet | done | Too hard: pre-profit | 2026-12-22 |
+| M219 | ~~RZLV~~ | internet_platforms | see industry | Duet | done | Too hard: pre-profit | 2026-12-22 |
+| M220 | ~~HQ~~ | it_services | see industry | Duet | done | Too hard: pre-revenue | 2026-12-22 |
+| M221 | ~~SSYS~~ | tech_hardware | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M222 | ~~ARQQ~~ | software | see industry | Duet | done | Too hard: pre-revenue | 2026-12-22 |
+| M223 | ~~IQ~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M224 | ~~HUYA~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making; shrinking | 2026-12-22 |
+| M225 | ~~PERI~~ | it_services | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M226 | ~~ECX~~ | it_services | see industry | Duet | done | Too hard: loss-making; negative equity | 2026-12-22 |
+| M227 | ~~SILC~~ | tech_hardware | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M228 | ~~GCL~~ | software | see industry | Duet | done | Too hard: loss-making; tiny float | 2026-12-22 |
+| M229 | ~~CRNT~~ | tech_hardware | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M230 | ~~SY~~ | it_services | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M231 | ~~XNET~~ | software | see industry | Duet | done | Too hard: profit from one-offs; now loss-making | 2026-12-22 |
+| M232 | ~~VLN~~ | semiconductors | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
 | M-note6 | — | — | — | Duet | note | Added 2026-12-22 18:20 UTC (coordinator: foreign tech/comm up to $15B with no verdict). Every remaining foreign name above ~$0.1B on Webull is loss-making TTM (the profitable ones were done in M143-M179), so these get a quick check, mostly for Too hard. Under ~$0.1B left out. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |

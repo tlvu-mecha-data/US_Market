@@ -8731,3 +8731,118 @@ AerCap (Ireland, world's largest aircraft lessor). Valued as a lender: buy price
 
 ## 2026-12-22 — PLPC — Watch, buy price $134.51 (Duet)
 - Price $269.59 (Dec 19 close), ~2.5%/yr. Owner earnings ~$55M vs EV ~$1.29B (~23x); fails 20c; almost no net debt. Details: `industries/building_construction/PLPC/`.
+## 2026-12-22 — IHS — Too hard (Duet)
+- IHS: Too hard. Towers earn steady rent, but dollar debt against falling African currencies keeps producing losses and has wiped out book equity.
+- Revisit: after two years of profit with stable currencies, or once dollar debt is cut.
+
+## 2026-12-22 — LPL — Too hard (Duet)
+- LPL: Too hard. A panel maker that has lost money for years in a market Chinese rivals dominate.
+- Revisit: after two years of profit through a full panel cycle.
+
+## 2026-12-22 — KC — Too hard (Duet)
+- KC: Too hard. Chinese cloud provider still losing money despite AI demand; profit depends on a few related customers.
+- Revisit: after a full year of GAAP profit.
+
+## 2026-12-22 — PSQL — Too hard (Duet)
+- PSQL: Too hard. Loss-making new listing with little history and a stock that has fallen ~75% from its high.
+- Revisit: after two years of results and a profit.
+
+## 2026-12-22 — PONY — Too hard (Duet)
+- PONY: Too hard. Self-driving developer far from profit; value rests on technology bets we can't judge.
+- Revisit: when robotaxi operations show a path to profit.
+
+## 2026-12-22 — LSPD — Too hard (Duet)
+- LSPD: Too hard. Still loses money on a GAAP basis after years of write-downs; competes with Square, Toast and Shopify.
+- Revisit: after a full year of GAAP profit.
+
+## 2026-12-22 — WRD — Too hard (Duet)
+- WRD: Too hard. Self-driving developer with large losses; value rests on technology bets we can't judge.
+- Revisit: when operations show a path to profit.
+
+## 2026-12-22 — SIFY — Too hard (Duet)
+- SIFY: Too hard. Losses while it borrows to build data centers in India.
+- Revisit: after the data-center build-out turns profitable.
+
+## 2026-12-22 — TSAT — Too hard (Duet)
+- TSAT: Too hard. Large losses and debt while building a new satellite network against SpaceX's Starlink.
+- Revisit: after Lightspeed is in service and earning.
+
+## 2026-12-22 — SMWB — Too hard (Duet)
+- SMWB: Too hard. Growing data software company that still loses money.
+- Revisit: after a full year of GAAP profit.
+
+## 2026-12-22 — DQ — Too hard (Duet)
+- DQ: Too hard. Commodity solar material in deep oversupply; losses until prices recover. Trades far below book value, which is mostly factories in China.
+- Revisit: when polysilicon prices recover and it earns a profit, or as a cash/asset play.
+
+## 2026-12-22 — POET — Too hard (Duet)
+- POET: Too hard. Pre-revenue chip technology company.
+- Revisit: when product revenue is meaningful and profitable.
+
+## 2026-12-22 — LAES — Too hard (Duet)
+- LAES: Too hard. Small revenue, large losses, valued on future quantum-security hopes.
+- Revisit: when revenue grows enough to make a profit.
+
+## 2026-12-22 — VNET — Too hard (Duet)
+- VNET: Too hard. Loss-making, debt-funded data-center build-out in China.
+- Revisit: after a full year of profit with debt under control.
+
+## 2026-12-22 — SOPH — Too hard (Duet)
+- SOPH: Too hard. Loss-making health-data software company.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — RZLV — Too hard (Duet)
+- RZLV: Too hard. Large losses relative to revenue.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — HQ — Too hard (Duet)
+- HQ: Too hard. Pre-revenue new listing with negative equity.
+- Revisit: when it has real revenue and profit.
+
+## 2026-12-22 — SSYS — Too hard (Duet)
+- SSYS: Too hard. 3D-printer maker still losing money after years of write-downs.
+- Revisit: after a full year of GAAP profit.
+
+## 2026-12-22 — ARQQ — Too hard (Duet)
+- ARQQ: Too hard. Tiny revenue, large losses.
+- Revisit: when revenue is meaningful and profitable.
+
+## 2026-12-22 — IQ — Too hard (Duet)
+- IQ: Too hard. Chinese streaming service back to losses, with content costs and debt; share price under $1.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — HUYA — Too hard (Duet)
+- HUYA: Too hard. Shrinking live-streaming business now losing money; much of the value is cash in China.
+- Revisit: after a full year of profit, or if cash is returned.
+
+## 2026-12-22 — PERI — Too hard (Duet)
+- PERI: Too hard. Lost its main search partner and now loses money; value rests on cash and an unproven ad business.
+- Revisit: after a full year of profit from the remaining ad business.
+
+## 2026-12-22 — ECX — Too hard (Duet)
+- ECX: Too hard. Loss-making with negative equity and dependence on Geely.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — SILC — Too hard (Duet)
+- SILC: Too hard. Loss-making after revenue fell from its peak; the price has already jumped on hopes of recovery.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — GCL — Too hard (Duet)
+- GCL: Too hard. Loss-making with a small free float.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — CRNT — Too hard (Duet)
+- CRNT: Too hard. Thin-margin carrier equipment maker back to a small loss.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — SY — Too hard (Duet)
+- SY: Too hard. Loss-making while it shifts into running its own clinics.
+- Revisit: after a full year of profit.
+
+## 2026-12-22 — XNET — Too hard (Duet)
+- XNET: Too hard. Profits swing on one-off gains and losses; the core business is small.
+- Revisit: after a full year of operating profit.
+
+## 2026-12-22 — VLN — Too hard (Duet)
+- VLN: Too hard. Small chip maker with large losses.
+- Revisit: after a full year of profit.
