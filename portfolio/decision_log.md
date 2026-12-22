@@ -4031,3 +4031,6 @@ Format:
 - Method: EV/owner earnings ~$840M (adjusted EPS guide); EV $6.1B = 7.2x; growth 1%, 70% paid out, exit 9x, MOS 40%.
 - Review on: Q4 FY2026 results (Mar 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — TMDX (TransMedics) — Watch, buy price $21.43 (Duet)
+- Price $95.54 (close 2026-12-21). Owner earnings ~$80m [Inference], EV/OE ~53x. Intrinsic ~$38. Expected ~−6%/yr. High risk, 40% MOS.
+- No 20-cent test (losses to 2023). Main risk: short profit record and slowing growth with heavy aircraft costs.

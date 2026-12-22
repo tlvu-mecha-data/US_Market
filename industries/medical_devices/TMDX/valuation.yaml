@@ -1,0 +1,59 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "TMDX"
+name: "TransMedics Group, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # Organ Care System keeps donor hearts, lungs and livers alive outside the body; sells a full service
+                           # incl. its own aircraft fleet; profitable only since 2024; short-seller report in 2024 [Reference]
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.gov structured data blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2025 net income $190m includes an $84m tax benefit (valuation allowance release). Debt = convertible notes $455m + lease liabilities ~$406m (aircraft). Losses every year 2020-2023."
+
+market:
+  price: 95.54             # close 2026-12-21 (Webull pre_close $95.535)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 40.8   # Q3 2026 diluted average (converts counted)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 55
+  long_term_debt: 455
+  lease_liabilities: 352
+  cash: 493
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 26, net_income: -29, dividends: 0, buybacks_net: -76, equity_end: , d_and_a: 2, capex: 0, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2021, revenue: 30, net_income: -44, dividends: 0, buybacks_net: -1, equity_end: , d_and_a: 2, capex: 4, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2022, revenue: 93, net_income: -36, dividends: 0, buybacks_net: -145, equity_end: , d_and_a: 3, capex: 12, sbc: , interest_expense: 3, other_adjustments: 0}
+  - {year: 2023, revenue: 242, net_income: -25, dividends: 0, buybacks_net: -7, equity_end: , d_and_a: 8, capex: 152, sbc: , interest_expense: 8, other_adjustments: 0}
+  - {year: 2024, revenue: 442, net_income: 35, dividends: 0, buybacks_net: -23, equity_end: , d_and_a: 20, capex: 130, sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 605, net_income: 190, dividends: 0, buybacks_net: -17, equity_end: , d_and_a: 27, capex: 59, sbc: , interest_expense: 11, other_adjustments: 0}
+  # buybacks_net negative = shares issued; interest_expense = interest paid; TODO equity history
+
+assumptions:
+  normalized_owner_earnings: 80    # UNLEVERED [Inference]. TTM op. income $86m on $728m revenue; assume ~18% margin on ~$800m
+                                   # = ~$144m x (1 - 23%) = ~$111m - capex above depreciation ~$30m. TTM on same basis ~$40-50m.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.15                 # [Inference] more transplants using its system, new organ trials
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.11
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 20                   # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
