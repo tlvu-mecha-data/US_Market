@@ -1875,13 +1875,13 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-121 | ~~FIBK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.69 (~11.2%/yr at $30.81) | 2026-12-22 |
 | FM-122 | ~~SKWD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $34.49 (~10.5%/yr at $63.29) | 2026-12-22 |
 | FM-123 | ~~PRK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.29 (~8.5%/yr at $155.20) | 2026-12-22 |
-| FM-124 | FFBC | banks | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-124 | ~~FFBC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.82 (~12.8%/yr at $26.36) | 2026-12-22 |
 | FM-125 | AKR | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-126 | SBCF | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-127 | BKU | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-128 | SFNC | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-129 | APAM | asset_managers_brokers | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-130 | UE | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-126 | ~~SBCF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $14.65 (~7.9%/yr at $27.32) | 2026-12-22 |
+| FM-127 | ~~BKU~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $25.64 (~10.8%/yr at $37.25) | 2026-12-22 |
+| FM-128 | ~~SFNC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.18 (~10.6%/yr at $17.75) | 2026-12-22 |
+| FM-129 | ~~APAM~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $32.65; price $31.25 is below it (~21%/yr) | 2026-12-22 |
+| FM-130 | UE | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-131 | FCPT | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-132 | PFS | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-133 | CUBI | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |

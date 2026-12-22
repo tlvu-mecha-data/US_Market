@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BKU
+name: BankUnited, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $3.70 (10.1x), book $40.21/share (0.93x; no preferred stock), dividend ~$1.28 (3.4%). ROE on start-of-year book 6.6-13.8% 2016-25 (~9.6%, leaving out the 2017 tax-reform gain). Share count
+  fell from ~105m (2017) to ~69m through buybacks.
+market:
+  price: 37.25
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 69.3
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.09
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 23.22
+- year: 2017
+  revenue: null
+  net_income: 5.58
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 28.32
+- year: 2018
+  revenue: null
+  net_income: 3.0
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 29.49
+- year: 2019
+  revenue: null
+  net_income: 3.13
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 31.33
+- year: 2020
+  revenue: null
+  net_income: 2.06
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 32.05
+- year: 2021
+  revenue: null
+  net_income: 4.52
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 35.47
+- year: 2022
+  revenue: null
+  net_income: 3.55
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 32.19
+- year: 2023
+  revenue: null
+  net_income: 2.38
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 34.66
+- year: 2024
+  revenue: null
+  net_income: 3.09
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 37.65
+- year: 2025
+  revenue: null
+  net_income: 3.53
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 41.19
+financial:
+  bvps: 40.21
+  sustainable_roe: 0.09
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

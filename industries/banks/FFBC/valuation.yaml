@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FFBC
+name: First Financial Bancorp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $2.85 (9.2x), book $27.39/share (0.96x; no preferred stock), dividend ~$1.00 (3.9%). ROE on start-of-year book 6.9-11.9% 2016-25 (~10%); EPS $1.43 (2016) to $2.66 (2025). Book per share rose
+  sharply in 2018 with the MainSource deal.
+market:
+  price: 26.36
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 105.2
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.43
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 13.96
+- year: 2017
+  revenue: null
+  net_income: 1.56
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 14.99
+- year: 2018
+  revenue: null
+  net_income: 1.93
+  dividends: 0.78
+  buybacks_net: null
+  equity_end: 21.23
+- year: 2019
+  revenue: null
+  net_income: 2.0
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 22.82
+- year: 2020
+  revenue: null
+  net_income: 1.59
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 23.28
+- year: 2021
+  revenue: null
+  net_income: 2.14
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 23.99
+- year: 2022
+  revenue: null
+  net_income: 2.3
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 21.51
+- year: 2023
+  revenue: null
+  net_income: 2.69
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 23.84
+- year: 2024
+  revenue: null
+  net_income: 2.4
+  dividends: 0.93
+  buybacks_net: null
+  equity_end: 25.53
+- year: 2025
+  revenue: null
+  net_income: 2.66
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 28.11
+financial:
+  bvps: 27.39
+  sustainable_roe: 0.1
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

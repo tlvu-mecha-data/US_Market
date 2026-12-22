@@ -11382,3 +11382,18 @@ VRA (Vera Bradley, Inc.). Too hard: operating losses in FY2025-2026 (Jan years) 
 
 ## 2026-12-22 — DLTH — Too hard (Duet, mid/small consumer)
 DLTH (Duluth Holdings Inc.). Too hard: operating losses every year FY2024-2026 (Jan years); the founder controls the voting shares. Not valued. Source: Webull. Details: industries/retail/DLTH/.
+
+## 2026-12-22 — FFBC (First Financial Bancorp) — Watch, buy $19.82 (Duet)
+- Price $26.36 (Webull close 2026-12-19), book $27.39/share (no preferred), ROE ~10% 2016-25. ~12.8% a year at today's price. Write-up: industries/banks/FFBC/.
+
+## 2026-12-22 — SBCF (Seacoast Banking) — Watch, buy $14.65 (Duet)
+- Price $27.32 (Webull close 2026-12-19), book $30.38/share (no preferred), ROE ~7.6% 2016-25 and falling with share-funded deals; 20c test ~3c. ~7.9% a year at today's price. Write-up: industries/banks/SBCF/.
+
+## 2026-12-22 — BKU (BankUnited) — Watch, buy $25.64 (Duet)
+- Price $37.25 (Webull close 2026-12-19), book $40.21/share (no preferred), ROE ~9.6% 2016-25, heavy buybacks. ~10.8% a year at today's price. Write-up: industries/banks/BKU/.
+
+## 2026-12-22 — SFNC (Simmons First National) — Watch, buy $11.18 (Duet)
+- Price $17.75 (Webull close 2026-12-19), book $23.18/share (no preferred). 2025 loss from a bond-sale reset and a share raise; assumes 7.5% ROE afterwards. ~10.6% a year at today's price. Write-up: industries/banks/SFNC/.
+
+## 2026-12-22 — APAM (Artisan Partners) — Watch, buy $32.65, price below buy (Duet)
+- Price $31.25 (Webull close 2026-12-19), ~4% below the buy price. Owner earnings ~$300m (operating income taxed, excluding seed-investment gains; TTM operating income ~$421m); 81.1m shares incl. units; debt $189m offset by cash. EV ~8.4x; ~21% a year at today's price. Risk: active-fund outflows and market falls cut fees at once. Write-up: industries/asset_managers_brokers/APAM/.

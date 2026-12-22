@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SFNC
+name: Simmons First National Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $1.79 (9.9x), book $23.18/share (0.77x; no preferred stock), dividend ~$0.86 (4.8%). 2025 loss of -$2.96/share came from selling low-yield bonds at a loss and raising new shares in mid-2025
+  (shares up to ~144m). ROE on start-of-year book 5.7-10.0% 2016-23 (~8.3%), 4.4% in 2024.
+market:
+  price: 17.745
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 144.2
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.56
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 18.4
+- year: 2017
+  revenue: null
+  net_income: 1.33
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 22.65
+- year: 2018
+  revenue: null
+  net_income: 2.32
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 24.33
+- year: 2019
+  revenue: null
+  net_income: 2.41
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 26.3
+- year: 2020
+  revenue: null
+  net_income: 2.31
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 27.54
+- year: 2021
+  revenue: null
+  net_income: 2.46
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 28.82
+- year: 2022
+  revenue: null
+  net_income: 2.06
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 25.73
+- year: 2023
+  revenue: null
+  net_income: 1.38
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 27.37
+- year: 2024
+  revenue: null
+  net_income: 1.21
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 28.08
+- year: 2025
+  revenue: null
+  net_income: -2.96
+  dividends: 0.85
+  buybacks_net: null
+  equity_end: 23.62
+financial:
+  bvps: 23.18
+  sustainable_roe: 0.075
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SBCF
+name: Seacoast Banking Corporation of Florida
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $1.84 (14.9x), book $30.38/share (0.90x; no preferred stock), dividend ~$0.80 (2.9%). ROE on start-of-year book 5.5-10.7% 2016-25 (~7.6%; 5.5-5.6% in 2023-25 after large share-funded deals).
+  Book per share jumped in 2025 with the Heartland and Villages Bancorporation deals.
+market:
+  price: 27.32
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 96.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.78
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.43
+- year: 2017
+  revenue: null
+  net_income: 0.99
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.7
+- year: 2018
+  revenue: null
+  net_income: 1.38
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.83
+- year: 2019
+  revenue: null
+  net_income: 1.9
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.13
+- year: 2020
+  revenue: null
+  net_income: 1.44
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.46
+- year: 2021
+  revenue: null
+  net_income: 2.18
+  dividends: 0.26
+  buybacks_net: null
+  equity_end: 22.4
+- year: 2022
+  revenue: null
+  net_income: 1.66
+  dividends: 0.65
+  buybacks_net: null
+  equity_end: 22.45
+- year: 2023
+  revenue: null
+  net_income: 1.23
+  dividends: 0.71
+  buybacks_net: null
+  equity_end: 24.84
+- year: 2024
+  revenue: null
+  net_income: 1.42
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 25.51
+- year: 2025
+  revenue: null
+  net_income: 1.63
+  dividends: 0.74
+  buybacks_net: null
+  equity_end: 31.2
+financial:
+  bvps: 30.38
+  sustainable_roe: 0.075
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
