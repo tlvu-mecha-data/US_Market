@@ -7765,3 +7765,4 @@ Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$
 - Plain-English doc: pending (Claude Docs daily limit).
 ## 2026-12-22 — TDW — Too hard (unpredictable): offshore vessels, 2017 bankruptcy, losses 2020-22, short profitable record
 - No deep dive (Duet mid/small cap lane).
+Watch, buy price $10.71 vs $26.07 (Dec 21 close). Mid-cycle unlevered owner earnings ~US$3.3B (~US$66 WTI). EV US$52B, 15.7x. Exit 10x, MOS 30%. Intrinsic $18.66. Expected ~0.4%/yr. Q3 2026 net earnings C$3.36B; net debt C$3.0B. Re-value after Athabasca deal closes.

@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Cenovus reports in CAD; converted at 1.4449 CAD per USD (Bank of Canada, 2026-12-17, same rate as CNQ, SU, IMO).
+# Husky merger Jan 2021 (2019-2020 are Cenovus alone); MEG Energy bought 2025; Athabasca Oil deal (EV ~C$5.7B, cash and
+# stock) pending, expected to close Dec 2026 - not in these numbers.
+ticker: "CVE"
+name: "Cenovus Energy Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # integrated oil sands (SAGD thermal: Foster Creek, Christina Lake, Sunrise, MEG's Christina Lake) +
+                           # US/Canadian refining (Lima, Toledo, Wood River/Borger 50%) + Asia gas + offshore; refinery reliability
+                           # problems in 2023-24; deal-driven growth; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Cenovus Q3 2026 results (Nov 2026, via StockAnalysis copy of the release); Webull close 2026-12-21. FX 1.4449 CAD/USD."
+notes: "Q3 2026 net earnings C$3.36B (C$1.83/share), adjusted funds flow C$5.02B, capex C$1.45B, free funds flow C$3.57B; net debt C$3.0B (down C$2.4B in the quarter). Returns C$1.9B in Q3 (C$1.5B buybacks, 34M shares). Upstream 1,023.5 kboe/d; refinery use 92%. New NCIB up to ~126.5M shares. Dividend C$0.22/qtr."
+
+market:
+  price: 26.07
+  price_date: "2026-12-21"
+  price_source: "Webull close (NYSE, USD)"
+  diluted_shares_m: 1817
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CAD converted at 1.4449"
+  short_term_debt: 269
+  long_term_debt: 5915
+  lease_liabilities: 1810
+  cash: 3840
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 11
+  non_operating_assets: 0          # decommissioning liabilities (~C$4B+ in other liabilities) not counted (TODO)
+
+history:
+  - {year: 2019, revenue: 13967, net_income: 1518, dividends: , buybacks_net: , equity_end: , d_and_a: 1534, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 9154, net_income: -1646, dividends: , buybacks_net: , equity_end: , d_and_a: 1628, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 32083, net_income: 406, dividends: , buybacks_net: , equity_end: , d_and_a: 2991, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 46299, net_income: 4464, dividends: , buybacks_net: , equity_end: , d_and_a: 3020, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 36130, net_income: 2844, dividends: , buybacks_net: , equity_end: , d_and_a: 3214, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 37565, net_income: 2175, dividends: , buybacks_net: , equity_end: , d_and_a: 3419, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 34394, net_income: 2720, dividends: , buybacks_net: , equity_end: , d_and_a: 3622, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3300  # [Inference] mid-cycle (~US$66 WTI, normal cracks), unlevered: net income C$3.1-4.1B in 2023-25
+                                   # at ~US$65-78 WTI; with MEG ~C$4.3B + ~C$0.45B after-tax interest ≈ C$4.75B ≈ US$3.3B.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] oil sands growth projects (Narrows Lake, Sunrise), buybacks, MEG/Athabasca synergies
+  growth_6_10: 0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
