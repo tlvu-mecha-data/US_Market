@@ -663,7 +663,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-204 | ~~NBR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (poor record): land drilling rigs; net loss to common 2020-24 every year; 2025 profit came from a ~$426M gain on a sale; heavy debt; no deep dive | 2026-12-22 |
 | IM-205 | ~~RES~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $2.38 (price $5.27, ~-2.4%/yr). US oilfield services with no debt; profit swings with drilling; Rollins family control | 2026-12-22 |
 | IM-207 | ~~ENLT~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy price $0 for now (rule price negative; intrinsic $14.97; price $81.05, ~-8.1%/yr). Renewable developer (Israel, Europe, US); capex ~$1.8B/yr on debt; ~120x earnings | 2026-12-22 |
-| IM-208 | SOBO | energy | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
+| IM-208 | ~~SOBO~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $9.97 (price $36.16, ~3.7%/yr). Keystone crude pipeline (TC Energy spin-off 2024); ~15x owner earnings; debt ~$5.4B | 2026-12-22 |
 | IM-209 | BBUC | conglomerates | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
 | IM-210 | AG | materials | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |
 | IM-211 | BEPC | utilities | neutral | Duet | to do | Sixth pass: foreign US-listed company worth $2-15B | 2026-12-22 |

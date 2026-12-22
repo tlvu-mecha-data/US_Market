@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+ticker: "SOBO"
+name: "South Bow Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # one main asset (Keystone crude pipeline); spills (2022, 2025); contract renewals; debt ~$5.4B; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2025 (2023 is carve-out data from TC Energy), Q3 2026 balance sheet, 2026-12-22 snapshot. Canadian filer; no filing read."
+notes: "Lean deep dive 2026-12-22 (Duet sixth pass, foreign US-listed $2-15B). Spun off from TC Energy in Oct 2024: Keystone pipeline (Alberta to Illinois and the US Gulf Coast), Marketlink and Grand Rapids; Blackrod connection project. Net income $442M (2023), $316M (2024 with spin-off costs), $433M (2025). Dividend $2.00 a share (~5.5%), $416M paid in 2025 vs cash from operations $717M. Debt $5.42B, cash $0.56B (Sep 2026)."
+
+market:
+  price: 36.16
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 208.8
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 590
+  long_term_debt: 4826
+  lease_liabilities: 0     # TODO: leases from the annual report
+  cash: 564
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 718  # long-term investments (equity stakes)
+
+history:
+  - {year: 2023, revenue: 2005, net_income: 442, dividends: 0, buybacks_net: 190, equity_end: , d_and_a: 244, capex: 37, sbc: , interest_expense: 188, other_adjustments: 0}
+  - {year: 2024, revenue: 2120, net_income: 316, dividends: 0, buybacks_net: -966, equity_end: , d_and_a: 246, capex: 122, sbc: , interest_expense: 376, other_adjustments: 0}
+  - {year: 2025, revenue: 1986, net_income: 433, dividends: 416, buybacks_net: -5, equity_end: , d_and_a: 247, capex: 178, sbc: , interest_expense: 290, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800   # UNLEVERED. [Inference] net income ~$430M + D&A ~$247M - maintenance capex ~$80M (2025 capex $178M
+                                   # includes the Blackrod growth project) - stock pay ~$10M + after-tax interest ~$225M; equity stakes
+                                   # counted separately as non-operating assets.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

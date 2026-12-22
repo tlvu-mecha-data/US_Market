@@ -9492,3 +9492,5 @@ ENLT (Enlight Renewable Energy, solar, wind and storage in Israel, Europe and th
 - Revisit: no revisit planned.
 ## 2026-12-22 — NUS — Too hard (Duet, loss-making staples pass)
 NUS (Nu Skin). Too hard: sales $2.70B (2021) to $1.32B (last 4 quarters), still falling ~11%/yr; operating profit near zero before one-time items; $187M tax charge Q2 2026. Reference intrinsic $2.37, 20%-a-year price $0.40 vs $5.20. Source: Webull. Details: industries/food_household/NUS/.
+## 2026-12-22 — SOBO — Watch, buy price $9.97 (Duet, industrials/materials/energy/utilities lane, sixth pass foreign $2-15B)
+SOBO (South Bow, Keystone crude pipeline, spun off from TC Energy 2024). Buy $9.97 vs $36.16 (Dec 21 close), expected ~3.7%/yr, mostly the ~5.5% dividend. EV ~$12.4B on ~$800M unlevered owner earnings (~15x); debt ~$5.4B; spill risk. Lean pass on Webull only. Medium risk, MOS 30%.
