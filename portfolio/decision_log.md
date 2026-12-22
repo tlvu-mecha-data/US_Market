@@ -11508,3 +11508,6 @@ CHGG (Chegg, Inc.). Too hard: losses last year and TTM; student help service hur
 
 ## 2026-12-22 — NDLS — Too hard (Duet, mid/small consumer)
 NDLS (Noodles & Company). Too hard: losses last year and TTM, equity below zero. Not valued. Source: Webull. Details: industries/restaurants_leisure/NDLS/.
+
+## 2026-12-22 — RRGB — Too hard (Duet, mid/small consumer)
+RRGB (Red Robin Gourmet Burgers, Inc.). Too hard: losses last year and TTM, equity below zero, heavy leases and debt. Not valued. Source: Webull. Details: industries/restaurants_leisure/RRGB/.
