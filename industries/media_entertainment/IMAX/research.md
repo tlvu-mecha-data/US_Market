@@ -1,112 +1,31 @@
-# IMAX — IMAX Corporation
+# IMAX Corporation (IMAX): research
 
-| | |
-|---|---|
-| Industry | media_entertainment |
-| Exchange | TODO (NYSE / Nasdaq) |
-| Updated | 2026-12-22 |
-| Status | Researching  <!-- Watch / Hold / Too hard / Rejected --> |
-| Intrinsic value (USD/share) | TODO |
-| Buy price (USD/share) | TODO |
-| Risk / margin of safety | TODO (low 25% / medium 30% / high 40%) |
-| ROE on start-of-year equity (5y avg) | TODO |
-| $ earned per $1 retained (5y) | TODO (hurdle $0.20) |
+Updated: 2026-12-22 (Duet, mid/small consumer lane). Outcome: **Watch, buy price $9.98** vs price $49.30.
 
-> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+## 1. The business
+- [Fact, Webull / company description] IMAX licenses its large-format cinema systems to theatre chains and remasters films for its screens. Most systems are on revenue-sharing deals, so IMAX earns a share of each ticket. It also owns about 70% of IMAX China, which is listed in Hong Kong.
+- [Inference] The brand is strong and studios now shoot films "for IMAX", so the moat has grown. But profit rides on how many big films come out each year, which IMAX does not control. That makes earnings lumpy and hard to predict within a narrow range.
 
-## 0. Thesis summary (write last, ≤ 10 lines)
-
-- How it makes money:
-- Why it is a great business (vs peers):
-- Management:
-- Biggest risk:
-- Valuation and buy price:
-
-## 1. How the business makes money
-
-### 1.1 Products, customers, channels
-### 1.2 Revenue and operating profit by segment (5–10 years)
-
-| Segment | 20XX | 20XX | 20XX | Operating margin | Source |
-|---|---|---|---|---|---|
-
-### 1.3 Revenue drivers (volume × price) and cost structure
-### 1.4 Capital needs: working capital, maintenance vs growth capex
-
-## 2. Industry and competitive position
-
-### 2.1 Industry structure, size, growth, regulation; tailwind or headwind
-### 2.2 Peers (from `../_industry.md`)
-
-| Metric (5y avg) | IMAX | Peer 1 | Peer 2 | Peer 3 |
+## 2. Numbers (USD millions)
+| Year | Revenue | Op. profit | Net income | Equity (end) |
 |---|---|---|---|---|
-| Gross margin | | | | |
-| Operating margin | | | | |
-| ROIC | | | | |
-| ROE (start-of-year equity) | | | | |
-| $ per $1 retained | | | | |
-| Net debt / EBITDA | | | | |
-| CFO / net income | | | | |
-| SBC / revenue | | | | |
-| Industry KPI | | | | |
+| 2021 | 255 | 11 | -22 | 356 |
+| 2022 | 301 | -5 | -23 | 263 |
+| 2023 | 375 | 50 | 25 | 273 |
+| 2024 | 352 | 44 | 26 | 300 |
+| 2025 | 410 | 84 | 35 | 338 |
+- [Fact, Webull] 2026 quarters: operating profit $10.0M, $20.8M, $74.9M. Q3 2026 net income $113.8M includes a $43M tax benefit.
+- [Fact, Webull] Debt $279M, cash $151M at Dec 2025.
+- [Fact, tool] Average ROE on start-of-year equity 6.1% over the last four years, well below 15%. The retained earnings test can't be scored because the window starts in a loss year.
 
-### 2.3 Moat and the numbers that prove it
-### 2.4 (Cyclicals) Cost position, results in bad years
+## 3. Valuation
+- Owner earnings ~$85M a year (unlevered): operating profit before one-offs ~$115M in a normal film year x 0.75, less the IMAX China outside owners' share, plus a little depreciation above upkeep capex. Stock pay is already inside operating profit.
+- EV at $49.30: ~$3.1B (58.0M shares, net debt ~$160M, outside IMAX China stake ~$150M). That is ~37x owner earnings.
+- Tool result: intrinsic $17.20, $10.32 after a 40% margin of safety, $9.98 for 20% a year. **Buy price $9.98.** Expected return at today's price about -9% a year.
 
-## 3. Management and capital allocation
+## 4. Risks
+- A thin film slate, a Hollywood strike or weak China box office cuts profit fast.
+- Low ROE so far; the record 2026 may be a peak year, not the new normal.
 
-### 3.1 Ownership, board, insiders' stake (proxy statement)
-### 3.2 Honesty: guidance vs results
-
-| Year | Guidance | Actual | Hit? | Company's explanation |
-|---|---|---|---|---|
-
-### 3.3 Capital allocation, 10 years (where the cash went)
-
-| Period | Operating cash flow | Capex | Acquisitions | Dividends | Buybacks (net of issuance) | SBC | Change in debt |
-|---|---|---|---|---|---|---|---|
-
-### 3.4 Pay, SBC, related parties, insider trades
-
-## 4. Financials and owner earnings
-
-### 4.1 10-year summary (USD millions)
-
-| Year | Revenue | Net income | CFO | D&A | Capex | SBC | Owner earnings | Equity (end) | ROE (start equity) | Diluted shares (m) | OE/share |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-
-### 4.2 Earnings quality, one-offs, GAAP vs adjusted
-### 4.3 Balance sheet, debt, ability to survive bad years
-
-## 5. Invert: what makes this investment fail?
-
-1.
-2.
-3.
-4.
-5.
-
-### Red flags checked (`methodology/04_red_flags.md`)
-
-- [ ] No serious (★) red flag found
-- Notes:
-
-## 6. Valuation
-
-- Normalised owner earnings: ... USD m (method: ...)
-- EV now: ... → EV/OE ...x (history: low ... / median ... / high ...; industry: ...)
-- Assumptions: growth ...%, reinvestment ROIC ...%, exit EV/OE ...x, discount rate ...%
-- Intrinsic value: ... USD/share; margin of safety ...% → ... USD/share
-- Highest price for 20% a year: ... USD/share
-- **Buy price: ... USD/share** (details: `valuation.md`)
-
-## 7. Decision and what would change it
-
-- Decision:
-- What to watch each quarter:
-- What would prove the thesis wrong (sell / reject):
-
-## Sources read
-
-| Document | Year | Link / file | Notes |
-|---|---|---|---|
+## 5. Verdict
+**Watch, buy price $9.98.** A good brand priced for record years to last. Recheck if owner earnings hold above ~$150M for two years.
