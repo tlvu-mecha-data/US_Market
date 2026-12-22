@@ -4714,3 +4714,7 @@ Watch, buy price $114.40 vs $360.98 (Dec 21 close). Mid-cycle owner earnings ~$4
   pending (EU cleared with a divestiture).
 - Method: EV/owner earnings ~$640M; EV $10.6B = 16.6x; growth 3%, exit 14x, MOS 30%. Webull FY2020-25.
 - Review on: merger close; then study the combined company.
+## 2026-12-22 — AAL, ALK, KNX — skipped, already Too hard (Duet mid/small cap lane)
+
+- American Airlines and Alaska Air (airlines) and Knight-Swift (truckload) were put in Too hard by the transportation industry
+  study; no new deep dive.
