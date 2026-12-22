@@ -6066,3 +6066,8 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Method: P/B-ROE per ADR, book $5.93, normal ROE 10% (EPS ~$0.59), growth 4%, exit 1.0x, MOS 30%
 - Review on: next annual results (early 2027).
 Watch, buy price $5.75 vs $42.20 (Dec 21 close). Unlevered owner earnings ~$1.1B (2026 adjusted EPS $2.60-2.85 less aircraft-sale gains). EV $25.9B, 23.6x. Exit 9x, MOS 35% (high risk). Intrinsic $22.70. Expected ~-8%/yr. Fails 20-cent test (EPS $4.21 in 2019, $0.79 in 2025). Multi-year targets due March 2, 2027.
+
+## 2026-12-22 — HOMB (Home BancShares) — Watch, buy price $18.82 (Duet)
+- Price $25.44 (Webull close 2026-12-19), TTM EPS $2.44 (10.4x), book $22.74/share (1.12x), 3.3% yield. Expected ~12.5%/yr.
+- ROA ~2%, one of the most efficient US banks; ROE ~11% on goodwill-heavy book. 20c test borderline (~20c from a low 2020 base).
+- Main risk: commercial real estate concentration and founder-CEO succession. Write-up: industries/banks/HOMB/.
