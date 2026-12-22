@@ -5605,3 +5605,5 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
   ~42x earnings.
 - Method: P/B-ROE (type financial): ROE 6%, EPS $2.16, growth 5.5%/4.5%, exit 1.5x book, MOS 30%. Webull FY2020-25 and TTM.
 - Review on: Q4 2026 results (Feb 2027).
+## 2026-12-22 — EPC (Edgewell) — Too hard (Duet)
+- Price $26.48 (close 2026-12-21). Profit before charges down every year since FY2023 ($289m to $149m), debt $1.28B; tool gives a negative 20%-a-year price.

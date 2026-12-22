@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "EPC"
+name: "Edgewell Personal Care Company"
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Operating profit before charges fell every year from $289m (FY2023) to $149m (FY2026) with charges every year, and $1.28B of debt leaves a negative 20%-a-year price"
+risk: high
+tailwind: headwind
+updated: "2026-12-22"
+source: "Webull annual FY2021-FY2026 (Sept year end), FY2026 year-end balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Schick and Billie razors, Banana Boat and Hawaiian Tropic sun care, grooming brands; sold its feminine care business (shown as discontinued items). Sales $2.25B (FY2023) to $2.00B (FY2026). Operating income before charges: $289m (FY2023), $196m (FY2024), $170m (FY2025), $149m (FY2026); charges every year. Owner earnings ~$125m unlevered = ~$160m after 22% tax [Inference]. Debt $1.28B, cash $376m."
+
+market:
+  price: 26.48             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 46.3   # FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 year end (30 Sep 2026)"
+  short_term_debt: 39
+  long_term_debt: 1246
+  lease_liabilities: 0
+  cash: 376
+  short_term_investments: 0
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2087, net_income: 117, dividends: 33, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 68, other_adjustments: 0}
+  - {year: 2022, revenue: 2172, net_income: 99, dividends: 32, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 79, other_adjustments: 0}
+  - {year: 2023, revenue: 2252, net_income: 115, dividends: 31, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 77, other_adjustments: 0}
+  - {year: 2024, revenue: 1970, net_income: 49, dividends: 30, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2025, revenue: 1962, net_income: 44, dividends: 29, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 75, other_adjustments: 0}
+  - {year: 2026, revenue: 1997, net_income: -2, dividends: 28, buybacks_net: , equity_end: 1472, d_and_a: , capex: , sbc: , interest_expense: 65, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 125
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: -0.01
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic: 0.08
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
