@@ -7763,3 +7763,5 @@ Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$
 - Why: ~$1.43B debt and negative equity; operating profit down from $290M to $162M; Del Taco bought with debt in 2022 and sold at a loss; dividend stopped; new CFO Jan 2027.
 - Revisit: debt below ~$900M with same-store sales growing.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — TDW — Too hard (unpredictable): offshore vessels, 2017 bankruptcy, losses 2020-22, short profitable record
+- No deep dive (Duet mid/small cap lane).
