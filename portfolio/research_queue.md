@@ -960,8 +960,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-05 | ~~RPRX~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch, buy price $16.01 (generous $23.11; price $66.81) | 2026-12-22 |
 | HCS-06 | ~~ICLR~~ | life_science_tools | neutral | Duet | done | Done 2026-12-22: Too hard (accounting probe, material weaknesses); reference 20% price $50.63 vs $214.85 | 2026-12-22 |
 | HCS-07 | ~~THC~~ | healthcare_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.04 (price $304.07, ~6%/yr) | 2026-12-22 |
-| HCS-08 | BJ | retail | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Bj'S Wholesale Club Holdings, Inc., warehouse clubs and general merchandise, public float $14.5B | 2026-12-22 |
-| HCS-09 | USFD | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Us Foods Holding Corp., industrial and other distribution, public float $19.7B | 2026-12-22 |
+| HCS-08 | ~~BJ~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $58.80 (price $93.54, ~9%/yr) | 2026-12-22 |
+| HCS-09 | USFD | business_services | neutral | Duet | in progress | Mid/small health care and staples lane, no deep dive yet: Us Foods Holding Corp., industrial and other distribution, public float $19.7B | 2026-12-22 |
 | HCS-10 | PFGC | business_services | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Performance Food Group Co, industrial and other distribution, public float $11.8B | 2026-12-22 |
 | HCS-11 | PEN | medical_devices | tailwind | Duet | open | Mid/small health care and staples lane, no deep dive yet: Penumbra Inc, medical devices and supplies, public float $9.7B | 2026-12-22 |
 | HCS-12 | NBIX | pharma_biotech | neutral | Duet | open | Mid/small health care and staples lane, no deep dive yet: Neurocrine Biosciences Inc, pharma and biotech, public float $9.5B | 2026-12-22 |

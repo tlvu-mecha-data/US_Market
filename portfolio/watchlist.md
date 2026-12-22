@@ -96,6 +96,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NEU](../industries/materials/NEU/research.md) | materials | headwind | $691.28 | 2026-12-17 | $688.18 | **$445.21** | 55.3% above | 10.3% | 37.2% | 39.2% | EV/OE 14.3x | 2026-12-18 |
 |  | [CF](../industries/materials/CF/research.md) | materials | neutral | $110.90 | 2026-12-21 | $143.58 | **$71.37** | 55.4% above | 11.0% | 41.7% | 59.0% | EV/OE 10.8x | 2026-12-21 |
 |  | [TM](../industries/autos/TM/research.md) | autos | headwind | $217.56 | 2026-12-21 | $278.91 | **$137.61** | 58.1% above | 8.1% | 12.7% | 14.4% | EV/OE 11.1x | 2026-12-21 |
+|  | [BJ](../industries/retail/BJ/research.md) | retail | neutral | $93.54 | 2026-12-21 | $94.40 | **$58.80** | 59.1% above | 9.2% | 66.2% | 9.4% | EV/OE 18.4x | 2026-12-22 |
 |  | [GM](../industries/autos/GM/research.md) | autos | headwind | $91.43 | 2026-12-21 | $124.99 | **$57.18** | 59.9% above | 7.3% | 13.5% | -19.3% | EV/OE 8.9x | 2026-12-21 |
 |  | [RMD](../industries/medical_devices/RMD/research.md) | medical_devices | tailwind | $237.10 | 2026-12-17 | $222.84 | **$148.01** | 60.2% above | 8.0% | 26.6% | 34.3% | EV/OE 21.3x | 2026-12-18 |
 |  | [ADUS](../industries/healthcare_services/ADUS/research.md) | healthcare_services | neutral | $119.77 | 2026-12-18 | $141.22 | **$74.64** | 60.5% above | 8.5% | 9.4% | 14.4% | EV/OE 17.6x | 2026-12-21 |

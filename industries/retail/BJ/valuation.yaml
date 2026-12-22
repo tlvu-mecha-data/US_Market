@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BJ"
+name: "BJ's Wholesale Club Holdings, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium-low           # membership warehouse club (fees ~ steady); competes with Costco and Sam's Club; gasoline profits swing; East Coast only
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end late Jan/early Feb; named by the calendar year they end in) and quarters to Q3 FY2027 (Oct 2026); data.sec.gov structured data blocked for scripts; Webull price. TODO: check membership fee income and gas profits against the 10-Q"
+notes: "Deep dive 2026-12-22 (Duet mid/small lane). Store leases are in operating costs (rent), so lease liabilities are left out of EV. Capex ~$0.7B a year is mostly new clubs and gas stations; maintenance ~$0.3B [Inference]."
+
+market:
+  price: 93.54             # close 2026-12-21 (Webull)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 126.8  # Q3 FY2027 diluted average
+
+balance_sheet:
+  period: "FY2026 (31 Jan 2026); TODO Q3 FY2027 balance sheet"
+  short_term_debt: 132
+  long_term_debt: 516
+  lease_liabilities: 0
+  cash: 46
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 13191, net_income: 187, dividends: 0, buybacks_net: 55, equity_end: -54, d_and_a: 157, capex: 197, sbc: , interest_expense: 97, other_adjustments: 0}
+  - {year: 2021, revenue: 15430, net_income: 421, dividends: 0, buybacks_net: 86, equity_end: 319, d_and_a: 167, capex: 218, sbc: , interest_expense: 65, other_adjustments: 0}
+  - {year: 2022, revenue: 16667, net_income: 427, dividends: 0, buybacks_net: 172, equity_end: 648, d_and_a: 181, capex: 324, sbc: , interest_expense: 45, other_adjustments: 0}
+  - {year: 2023, revenue: 19315, net_income: 513, dividends: 0, buybacks_net: 159, equity_end: 1047, d_and_a: 201, capex: 398, sbc: , interest_expense: 37, other_adjustments: 0}
+  - {year: 2024, revenue: 19969, net_income: 524, dividends: 0, buybacks_net: 146, equity_end: 1459, d_and_a: 228, capex: 467, sbc: , interest_expense: 59, other_adjustments: 0}
+  - {year: 2025, revenue: 20502, net_income: 534, dividends: 0, buybacks_net: 194, equity_end: 1847, d_and_a: 262, capex: 588, sbc: , interest_expense: 43, other_adjustments: 0}
+  - {year: 2026, revenue: 21457, net_income: 578, dividends: 0, buybacks_net: 273, equity_end: 2198, d_and_a: 289, capex: 702, sbc: , interest_expense: 32, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 680   # UNLEVERED. TTM Q3 FY2027 operating income $952m x (1 - 26%) = $705m + D&A ~$300m - maintenance capex
+                                   # ~$300m = ~$700m; trimmed for a strong gas-margin year
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.07                 # [Inference] ~5% more clubs a year + 2-3% same-club sales, buybacks on top
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.20          # [Inference] new clubs; ROE 30%+
+  holding_years: 5
+  exit_ev_oe: 17                   # [Guess] about today's level
+  target_return: 0.20
+  margin_of_safety: 0.25           # lower risk
+  buy_price_override:

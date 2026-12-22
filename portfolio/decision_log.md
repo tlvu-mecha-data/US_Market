@@ -3171,3 +3171,10 @@ Format:
   and rising (2025 growth paid with $4.1B new debt), one main customer, K-1 units. Retained test not meaningful (pays out >100%).
 - Method: EV/owner earnings ~$6.1B (no entity tax); EV $84.7B = 13.9x; growth 4%, exit 12x, MOS 30%. Webull FY2020-25 + Q3 2026.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — BJ (BJ's Wholesale) — Watch at $58.80 (Duet)
+
+- Decision: Watch. Buy price $58.80 (20%-a-year price; intrinsic ~$94 less 25% = $70.80). Price $93.54; ~9%/yr.
+- Why: membership warehouse club, EPS $1.35 → $5.16 since FY2020, ROE 30%+, debt cut; 20c test borderline (9c from FY2021,
+  ~20c from FY2020). EV/OE ~18x.
+- Method: unlevered OE ~$680m; growth 7%/5%; exit 17x; MOS 25%. Webull.
+- Review on: Q4 FY2026 results (March 2027).
