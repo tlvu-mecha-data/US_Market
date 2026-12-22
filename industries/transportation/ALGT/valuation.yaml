@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions.
+# Airline: value on owner earnings normalized over the cycle. Now includes Sun Country (merger closed ~Q2 2026; shares 18M -> 27.3M).
+ticker: "ALGT"
+name: "Allegiant Travel Company"
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # airline cycle, fuel, Boeing 737 MAX deliveries, merger integration, Sunseeker resort losses; MOS 40%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025, 2025-2026 quarters, Q3 2026 balance sheet, 2026-12-22 snapshot. Sun Country deal read from the share count and revenue jump only; no 8-K/10-Q read."
+notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Losses 2020 (-$184M), 2024 (-$240M incl. ~$368M write-offs, mostly the Sunseeker resort), 2025 (-$45M incl. ~$146M one-offs). Q2-Q3 2026 small losses with merger costs; quarterly revenue up from ~$0.73B to ~$0.96B after Sun Country joined. Debt $2.94B, cash and investments $0.89B (Sep 2026)."
+
+market:
+  price: 86.60
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 27.3
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 372
+  long_term_debt: 2567
+  lease_liabilities: 0     # TODO: aircraft operating leases from the 10-Q (Sun Country leases many aircraft)
+  cash: 339
+  short_term_investments: 553
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1841, net_income: 232, dividends: 45, buybacks_net: , equity_end: , d_and_a: 156, capex: , sbc: , interest_expense: 60, other_adjustments: 4}
+  - {year: 2020, revenue: 990, net_income: -184, dividends: , buybacks_net: , equity_end: , d_and_a: 176, capex: , sbc: , interest_expense: 51, other_adjustments: 182}
+  - {year: 2021, revenue: 1708, net_income: 152, dividends: , buybacks_net: , equity_end: , d_and_a: 181, capex: , sbc: , interest_expense: 67, other_adjustments: -188}
+  - {year: 2022, revenue: 2302, net_income: 2, dividends: , buybacks_net: , equity_end: , d_and_a: 198, capex: , sbc: , interest_expense: 87, other_adjustments: 35}
+  - {year: 2023, revenue: 2510, net_income: 118, dividends: 11, buybacks_net: , equity_end: , d_and_a: 223, capex: , sbc: , interest_expense: 61, other_adjustments: 29}
+  - {year: 2024, revenue: 2513, net_income: -240, dividends: , buybacks_net: , equity_end: , d_and_a: 258, capex: , sbc: , interest_expense: 67, other_adjustments: 368}
+  - {year: 2025, revenue: 2607, net_income: -45, dividends: , buybacks_net: , equity_end: , d_and_a: 249, capex: , sbc: , interest_expense: 83, other_adjustments: 146}
+
+assumptions:
+  normalized_owner_earnings: 270   # UNLEVERED. [Inference] combined company ~$3.8B revenue; mid-cycle net margin ~5% (~$190M; Allegiant
+                                   # 2019 12.6% was a high point, 2022-25 averaged a loss) ≈ owner earnings after fleet spending ~ D&A,
+                                   # less stock pay ~$20M, + after-tax interest ~$100M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 9                    # [Inference] airlines trade ~7-10x mid-cycle
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override: 0          # the 20%-a-year price is negative (debt too high for a 9x exit); no buy price for now

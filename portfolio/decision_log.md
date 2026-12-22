@@ -9063,3 +9063,6 @@ KWR (Quaker Houghton, metalworking fluids). Buy $44.77 vs $142.90 (Dec 21 close)
 ## 2026-12-22 — SUNS — Too hard (Duet)
 - SUNS: Too hard. Young lender; loan losses can't be judged yet.
 - Revisit: after three years of results with low loan losses.
+
+## 2026-12-22 — ALGT — Watch, no buy price for now (Duet, industrials/materials/energy/utilities lane, fifth pass $1-5B)
+ALGT (Allegiant Travel, now with Sun Country). Watch with no buy price for now: intrinsic $51.07 vs $86.60 (Dec 21 close); the 20%-a-year price is negative (-$23), expected ~-5.2%/yr. EV ~$4.4B before leases on ~$270M mid-cycle unlevered owner earnings. Losses 2020, 2024 (Sunseeker write-offs), 2025; merger closed ~Q2 2026 (shares 18M to 27.3M). Lean pass on Webull only. High risk, MOS 40%.

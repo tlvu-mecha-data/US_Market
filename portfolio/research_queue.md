@@ -624,7 +624,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-165 | ~~ARIS~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard (gold miner, single-country risk): the ARIS ticker is now Aris Mining (Canada-based, gold mines in Colombia), not Aris Water, which Western Midstream bought in 2025; same reason as other gold miners in too_hard.md; no deep dive | 2026-12-22 |
 | IM-166 | ~~GEF~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.94 (price $58.77, ~4.1%/yr). Industrial drums and IBCs after selling containerboard (2025); ~14x owner earnings | 2026-12-22 |
 | IM-167 | ~~KWR~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $44.77 (price $142.90, ~1.3%/yr). Industrial fluids; profit flat since 2021, write-offs 2022 and 2025; ~18x owner earnings | 2026-12-22 |
-| IM-168 | ALGT | transportation | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
+| IM-168 | ~~ALGT~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $0 for now (rule price negative; intrinsic $51.07; price $86.60, ~-5.2%/yr). Leisure airline, merged with Sun Country 2026; losses 2020, 2024, 2025 | 2026-12-22 |
 | IM-169 | VSTS | business_services | neutral | Duet | to do | Fifth pass: US company worth $1-5B outside the S&P 400, profitable | 2026-12-22 |
 | later | INSP, TMDX, PODD | medical_devices | tailwind | Duet | later | Only 2–5 profitable years; wait for FY2026 10-Ks (PODD −52%, cause not checked) | 2026-12-18 |
 | later | LOAR, SARO | aerospace_defense | tailwind | Duet | later | IPOs 2024: wait for 2–3 more annual reports | 2026-12-18 |
