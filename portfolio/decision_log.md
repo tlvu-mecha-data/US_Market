@@ -3441,3 +3441,8 @@ Format:
 ## 2026-12-22 — STX — Watch, buy price $100.75
 - Biggest risk: Storage cycle turns from a record peak
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — JLL (Jones Lang LaSalle) — Watch, buy price $177.93 (Duet)
+- Price $347.44 (Webull close 2026-12-19), TTM EPS $23.11 (near peak). Mid-cycle owner earnings ~$990m before interest, EV/OE 17.4x. Expected ~4.5%/yr.
+- ROE on start-of-year book ~10% average (3.6-15.6%). 20c test fails (~10-16c).
+- Main risk: deal and leasing fees swing with rates and the property cycle. Write-up: industries/real_estate/JLL/.

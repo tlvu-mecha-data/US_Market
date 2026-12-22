@@ -1,0 +1,105 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: JLL
+name: Jones Lang LaSalle Incorporated
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: TTM EPS $23.11 (15x) is a strong-year figure; 10-yr EPS $4.67 (2023) to $18.47 (2021). Normal EPS ~$18 x 47.6m shares + ~$70m acquired-intangible amortisation + after-tax interest ~$93m = owner earnings
+  ~$990m before interest. Debt excludes ~$1.4bn of warehouse lines matched by agency loans held for sale (Q3 2026 balance sheet).
+market:
+  price: 347.44
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 47.6
+history:
+- year: 2016
+  revenue: null
+  net_income: 7.23
+  dividends: 0.78
+  buybacks_net: null
+  equity_end: 61.7
+- year: 2017
+  revenue: null
+  net_income: 6.03
+  dividends: 0.82
+  buybacks_net: null
+  equity_end: 73.61
+- year: 2018
+  revenue: null
+  net_income: 10.54
+  dividends: 0.82
+  buybacks_net: null
+  equity_end: 80.96
+- year: 2019
+  revenue: null
+  net_income: 10.87
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 99.28
+- year: 2020
+  revenue: null
+  net_income: 7.7
+  dividends: 0
+  buybacks_net: null
+  equity_end: 108.03
+- year: 2021
+  revenue: null
+  net_income: 18.47
+  dividends: 0
+  buybacks_net: null
+  equity_end: 123.64
+- year: 2022
+  revenue: null
+  net_income: 13.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: 126.74
+- year: 2023
+  revenue: null
+  net_income: 4.67
+  dividends: 0
+  buybacks_net: null
+  equity_end: 132.47
+- year: 2024
+  revenue: null
+  net_income: 11.3
+  dividends: 0
+  buybacks_net: null
+  equity_end: 142.81
+- year: 2025
+  revenue: null
+  net_income: 16.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 159.82
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1035
+  lease_liabilities: 0
+  cash: 514
+  short_term_investments: 0
+  minority_interest: 144
+assumptions:
+  normalized_owner_earnings: 990
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
