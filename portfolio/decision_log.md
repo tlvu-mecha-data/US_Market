@@ -3097,3 +3097,14 @@ Format:
   narrow moat vs Progressive; retained test passes (78c, flattered by 2025).
 - Method: P/B-ROE, book $129.76, normal ROE 16% (EPS ~$20.80), growth 5%, exit 1.6x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
+
+
+## 2026-12-22 — BURL (Burlington Stores) — Watch at $128.92 (Duet)
+
+- Decision: Watch. Buy price $128.92 (20%-a-year price with an 18x exit; intrinsic $237.79 less 30% is $166.45). Price $221.60
+  (2026-12-21); ~8.8%/yr expected.
+- Why: off-price chain growing ~8% a year in stores, operating margin 4.0% -> 7.2% (FY2022-25), passes 20c narrowly (~23c); but
+  capex $0.9-1.1B a year, lower-income shoppers, tariffs, debt $1.9B, Q3 FY2026 profit dip not yet explained.
+- Method: EV/owner earnings ~$750M unlevered; EV $15.8B = 21x; growth 10%, 40% paid out, exit 18x, MOS 30%. Webull only.
+- Review on: Q4 FY2026 results (Mar 2027).
+- Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).

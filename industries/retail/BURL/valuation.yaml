@@ -1,0 +1,62 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BURL"
+name: "Burlington Stores, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # off-price apparel/home chain (~1,200+ stores), growing ~100 stores a year; heavy capex (owned stores,
+                           # distribution centres); thin equity from buybacks; tariffs and weak low-income shoppers
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025 (fiscal years end late Jan/early Feb; FY2025 = year to 31 Jan 2026) and quarters to Q3 FY2026 (31 Oct 2026); data.sec.gov not used; Webull price"
+notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named by the calendar year they mostly cover (FY2025 ends 31 Jan 2026), Webull labels them one year later. Q3 FY2026 net income $105.7M vs $184.3M in Q2 (TODO: read the Q3 release for the cause). Cash is seasonal: $395M at 31 Oct 2026 vs $1.23B at 31 Jan 2026."
+
+market:
+  price: 221.60            # Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 63.5   # Q3 FY2026 diluted average 63.45M
+
+balance_sheet:
+  period: "Q3 FY2026 (31 Oct 2026)"
+  short_term_debt: 20
+  long_term_debt: 1890     # term loan and convertible notes (Webull)
+  lease_liabilities: 0     # operating leases treated as rent
+  cash: 395
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2018, revenue: 6668, net_income: 415, dividends: 0, buybacks_net: 213, equity_end: 323, d_and_a: 218, capex: 296, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 7286, net_income: 465, dividends: 0, buybacks_net: 289, equity_end: 528, d_and_a: 211, capex: 328, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5764, net_income: -216, dividends: 0, buybacks_net: 31, equity_end: 465, d_and_a: 220, capex: 273, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 9322, net_income: 409, dividends: 0, buybacks_net: 227, equity_end: 760, d_and_a: 249, capex: 352, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 8703, net_income: 230, dividends: 0, buybacks_net: 296, equity_end: 795, d_and_a: 270, capex: 447, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 9727, net_income: 340, dividends: 0, buybacks_net: 224, equity_end: 997, d_and_a: 307, capex: 493, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 10635, net_income: 504, dividends: 0, buybacks_net: 225, equity_end: 1370, d_and_a: 348, capex: 880, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 11567, net_income: 610, dividends: 0, buybacks_net: 253, equity_end: 1807, d_and_a: 418, capex: 1060, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 750   # UNLEVERED. TTM to Q3 FY2026 net income $715M (FY2025 $610M); add after-tax interest ~$40M.
+                                   # Maintenance capex ~ D&A (~$470M TTM); capex above that ($0.6B a year) builds new stores and
+                                   # distribution centres. Stock pay already in net income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.10                 # [Inference] ~8% more stores a year plus margin gains (op margin 4.0% FY2022 -> 7.2% FY2025)
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.40               # [Fact-based] buybacks ~$225-255M a year (37-45% of profit); no dividend
+  holding_years: 5
+  exit_ev_oe: 18                   # [Inference] TJX/ROST trade ~25x; Burlington is smaller with weaker margins
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
