@@ -7838,3 +7838,6 @@ Watch, buy price $3.35 vs $9.81 (Dec 21 close). Mid-cycle unlevered owner earnin
 - Decision: **Watch**, buy price $4.00 (20%/yr price; intrinsic $12.06, 40% MOS $7.24). Price $17.60 (Dec 21 close), ~2%/yr expected.
 - Why: The North Face strong, Vans shrinking; debt $3.54B after brand sales; dividend cut to $0.36; EV ~17x owner earnings of ~$600M.
 - Plain-English doc: pending (Claude Docs daily limit).
+## 2026-12-22 — TGLS — Watch $24.85 vs $55.94; ~22x owner earnings; ~2%/yr; 20c ~16c (fails); margin fell to ~10% in Q3 2026
+- Biggest risk: margins falling (costs, tariffs); family control and related-party claims
+- Write-up: see the company folder (Duet mid/small cap lane).

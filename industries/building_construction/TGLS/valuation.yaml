@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] mid-cycle operating profit ~210 (2022-25: 226, 260, 227, 229; last four quarters 158) x (1-0.30 tax,
+# mostly Colombia) = ~147 - capex above depreciation counted as maintenance ~25 (capex 80-101 vs D&A 22-37; rest is new
+# capacity) - stock pay ~3 = ~120.
+ticker: TGLS
+name: Tecnoglass Inc.
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Makes windows, glass and aluminium facades in Colombia and sells mostly
+  to US builders, Florida above all [Reference]. Operating margin fell from ~23% (2025) to ~10% in Q3 2026 [Fact]. Founding family
+  controls the company; a 2023 short-seller report claimed undisclosed related-party dealings [Reference].
+market:
+  price: 55.94
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 44.4
+balance_sheet:
+  short_term_debt: 7
+  long_term_debt: 287
+  lease_liabilities: 0
+  cash: 101
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 55
+history:
+- {year: 2021, revenue: 497, net_income: 68, dividends: 5, buybacks_net: 0, equity_end: 330, d_and_a: 21, capex: 52, sbc: 0}
+- {year: 2022, revenue: 717, net_income: 156, dividends: 13, buybacks_net: 0, equity_end: 450, d_and_a: 20, capex: 71, sbc: 0}
+- {year: 2023, revenue: 833, net_income: 183, dividends: 16, buybacks_net: 24, equity_end: 590, d_and_a: 22, capex: 78, sbc: 0}
+- {year: 2024, revenue: 890, net_income: 161, dividends: 20, buybacks_net: 0, equity_end: 700, d_and_a: 26, capex: 80, sbc: 0}
+- {year: 2025, revenue: 984, net_income: 160, dividends: 28, buybacks_net: 118, equity_end: 740, d_and_a: 37, capex: 101, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 120
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
