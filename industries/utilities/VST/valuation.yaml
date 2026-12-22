@@ -3,8 +3,8 @@ ticker: "VST"
 name: "Vistra Corp."
 industry: "utilities"
 type: operating            # unregulated power producer + retail electricity: valued on owner earnings like CEG
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Merchant power: profits swing with power prices and hedges (losses 2021-22, Uri); debt-funded buybacks left equity small. Industry study put it in the too hard pile on 2026-12-18; this deep dive keeps a reference buy price"
 risk: high                 # merchant power prices (cyclical), Winter Storm Uri lost ~$1.6B in 2021, heavy debt, deal-driven growth; MOS 40%
 tailwind: tailwind
 updated: "2026-12-22"

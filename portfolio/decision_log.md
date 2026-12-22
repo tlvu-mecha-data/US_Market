@@ -5344,3 +5344,6 @@ Watch, buy price $58.22 vs $133.11 (Dec 21 close). BVPS $60.85, ROE ~11.5%, 2026
 ## 2026-12-22 — VNO (Vornado Realty Trust) — Too hard (Duet)
 - Price $37.48 (Webull close 2026-12-19), TTM EPS -$0.28, book $31.27/share. Paper EV/owner earnings ~25x.
 - Owner earnings hinge on Manhattan office demand, Penn District lease-up and the 350 Park tower; too wide a range. Write-up: industries/real_estate/VNO/.
+## 2026-12-22 — VST — status corrected to Too hard (Duet)
+
+- The VST deep dive earlier today marked it Watch, but the 2026-12-18 utilities industry study had already put VST and NRG in the too hard pile (merchant power, hedge swings, debt-funded buybacks). Status changed to Too hard to match; reference buy price $61.94 kept. NRG skipped (no new deep dive).

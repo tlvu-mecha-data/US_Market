@@ -5,9 +5,9 @@
 | Industry | utilities (unregulated power generation: nuclear, gas, coal, solar/batteries; retail electricity, mostly Texas) |
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
-| Status | Watch |
+| Status | **Too hard** (reference buy price kept; agrees with the 2026-12-18 industry study) |
 | Intrinsic value (USD/share) | $145.39 (10% discount rate) |
-| Buy price (USD/share) | **$61.94** (20%-a-year price; intrinsic less 40% is $87.24; price $148.67, Webull close 2026-12-21) |
+| Buy price (USD/share) | **$61.94** reference (20%-a-year price; intrinsic less 40% is $87.24; price $148.67, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful: GAAP profit swings with hedge marks (losses 2021–22), equity $6.3B after buybacks |
 | $ earned per $1 retained | n/a: buybacks (~$6.7B since 2021) exceed retained profit; EPS $1.86 (2019) → $2.18 (2025) GAAP |
@@ -27,7 +27,7 @@
   - Debt ~$23–24B after the Cogentrix purchase plus $2.5B preferred; growth bought with deals at the top of the power cycle. [Fact; Inference]
   - Today's EBITDA reflects the best power prices in years; we normalise down ~10%. [Inference]
 - **Valuation:** owner earnings ~$5.0B unlevered (normalised); EV ~$74B = **15.1x**. Intrinsic ~$145; buy price **$61.94**; expected
-  ~7.1%/yr at $148.67. **Watch.**
+  ~7.1%/yr at $148.67. **Too hard** (reference buy price kept).
 
 ## 1. Numbers (USD millions; fiscal years end 31 Dec)
 
@@ -59,7 +59,7 @@
 - EV $75.4B (340M × $148.67 + ~$23.7B debt + $2.5B preferred − cash above $1.5B) = 15.1x. Growth 5% then 3%, exit 12x, MOS 40%.
 - Intrinsic $145.39; less 40% = $87.24; 20%-a-year price **$61.94** → buy price. Expected ~7.1%/yr.
 
-## 5. Verdict: Watch at $61.94
+## 5. Verdict: Too hard (reference buy price $61.94)
 
 - Cash-rich today, but a cyclical, leveraged commodity producer at a boom-time price. Review on FY2026 results (Feb 2027) and any long
   nuclear power contract with a data-center buyer.
@@ -68,3 +68,5 @@
 
 - Webull statements and snapshot (2026-12-21).
 - Vistra Q3 2026 results: https://investor.vistracorp.com/news-events/news-releases/detail/346/vistra-reports-third-quarter-2026-results
+
+> 2026-12-22 update: status changed to Too hard to match the 2026-12-18 utilities industry study (merchant power, hedge swings, debt-funded buybacks). The reference buy price $61.94 stays.
