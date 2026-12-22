@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Valued on a LEVERED basis: owner earnings = distributable cash flow to Cheniere shareholders (after interest, maintenance capex and
+# distributions to Cheniere Partners' public unitholders), so debt, cash and minority interest are set to 0 below on purpose.
+ticker: "LNG"
+name: "Cheniere Energy, Inc."
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~80-90% of capacity under 15-20-year fixed-fee contracts [Reference]; debt $23.9B; marketing margins swing with global gas spreads; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Cheniere Q3 2026 results (8-K Ex. 99.1, sec.gov, Oct 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $6.17B, net income to Cheniere $1.17B (9M $736M, hedge marks), consolidated adjusted EBITDA $1.90B (9M $6.04B), DCF $1.23B (9M $4.07B). FY2026 guide raised: EBITDA $8.75-9.25B, DCF $6.05-6.55B. 9M buybacks ~7.7M shares / ~$1.8B; dividend raised >12% to $0.625/quarter. CCL Midscale Train 7 complete Aug 2026 (+20% capacity); Trains 8-9 (~5 mtpa) 2H 2028; SPL expansion (up to ~20 mtpa) and CCL expansion (up to ~24 mtpa) awaiting FID. Debt $23.9B (current $1.35B), liquidity $8.08B. New SPAs: QatarEnergy up to 4 mtpa, Petrobras 0.8 mtpa (22 years)."
+
+market:
+  price: 315.28
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 206
+
+balance_sheet:
+  period: "Levered basis (see header)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 9730, net_income: 648, dividends: , buybacks_net: , equity_end: , d_and_a: 794, capex: , sbc: , interest_expense: 1566, other_adjustments: 0}
+  - {year: 2020, revenue: 9358, net_income: -85, dividends: , buybacks_net: , equity_end: , d_and_a: 932, capex: , sbc: , interest_expense: 1758, other_adjustments: 0}
+  - {year: 2021, revenue: 15864, net_income: -2343, dividends: , buybacks_net: , equity_end: , d_and_a: 1011, capex: , sbc: , interest_expense: 1439, other_adjustments: 0}
+  - {year: 2022, revenue: 33428, net_income: 1428, dividends: , buybacks_net: , equity_end: , d_and_a: 1119, capex: , sbc: , interest_expense: 1404, other_adjustments: 0}
+  - {year: 2023, revenue: 20394, net_income: 9881, dividends: , buybacks_net: , equity_end: , d_and_a: 1196, capex: , sbc: , interest_expense: 930, other_adjustments: 0}
+  - {year: 2024, revenue: 15703, net_income: 3252, dividends: , buybacks_net: , equity_end: , d_and_a: 1220, capex: , sbc: , interest_expense: 821, other_adjustments: 0}
+  - {year: 2025, revenue: 19976, net_income: 5330, dividends: , buybacks_net: , equity_end: 6555, d_and_a: 1329, capex: , sbc: , interest_expense: 842, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5300  # [Inference] levered: FY2026 DCF guide $6.05-6.55B includes unusually high marketing margins; normal ~$5.3B
+                                   # (contracted fees plus modest spot), after stock pay. GAAP profit swings with derivative marks (2021 loss).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05                 # [Inference] Train 7 full year, Trains 8-9 in 2028, buybacks; expansions need FID and new debt
+  growth_6_10: 0.03
+  terminal_growth: 0.01            # [Inference] plants have long but finite lives; contracts roll off in the 2040s
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
