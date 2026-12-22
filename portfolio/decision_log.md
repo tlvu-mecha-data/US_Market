@@ -10614,3 +10614,9 @@ Checked owner earnings, debt, cash and share counts against the latest filings (
 - EDU $40.99, TAL $11.55, VIPS $11.10, PDD $82.39, SE $55.06, HTHT $32.43, LAD $136.58, CROX $93.37: all hold after checking the latest 20-F/10-K and quarterly filings. No change.
 ## 2026-12-22 — ERIC — annual-report check (Duet)
 - Checked against the FY2025 annual report figures (Q4 2025 report, Jan 23, 2026): net sales SEK236.7B, reported EBIT SEK38.6B (17.3% adjusted) including the gain on selling iconectiv (~SEK5.3B per Webull's unusual items), net income SEK28.7B, free cash flow before M&A SEK26.8B, net cash SEK61.2B (the model's cash, investments and debt net to ~SEK63.6B at Q3 2026); SEK15B buyback proposed. Unlevered check: EBIT ex-gain ~SEK33B x 0.79 = ~SEK26B, above the SEK24B (~$2.6B) used, so the owner earnings are not inflated. Buy price $8.23 held.
+
+## 2026-12-22 — NOW, WIT, SAP, GDDY, TIMB — filing check (Duet tech lane)
+- Checked owner earnings, debt, cash and shares against the Q3 2026 filings (Webull statements; SEC site blocked) for the lane's Watch names earning ~10%+ a year, looking for interest on cash counted twice.
+- Changed: ServiceNow buy $57.90 → $50.91 (2025 free cash flow included ~$0.34B after-tax interest on cash that the value also adds). Wipro $1.55 → $1.44 (now from operating profit; net income held ~INR 16B of net finance income on its cash). SAP $125.53 → $122.65 (2025 net income held EUR 0.7B of financial income; shares 1,150m). GoDaddy $84.31 → $82.97 (shares 126m). TIM Brasil $16.09 → $15.95 (shares 479m ADS).
+- Held: NICE $78.20 (interest income small and cash now $0.35B), Uber $52.63 (from operating profit), AppLovin $400.35 (net interest is a cost), Ericsson $8.23 (net financial income ~SEK 0.3B, covered by the $0.1B cut).
+- Already checked today by the other tech session: Tencent Music, NetEase, Baidu, Credo.

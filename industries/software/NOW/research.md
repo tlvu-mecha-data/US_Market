@@ -1,10 +1,10 @@
 # ServiceNow (NOW) — research
 
-Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $57.90** (price $78.59, Webull close 2026-12-21, after a 5-for-1 split)
+Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $50.91** (price $78.59, Webull close 2026-12-21, after a 5-for-1 split)
 Claude Doc: https://claude.ai/artifact/SnDFdUEA95vRasJX9UnHno
 
 ## 1. The answer
-ServiceNow runs the workflow software that big companies use for IT, HR and customer service; revenue still grows ~15-20% a year. The share price has halved from $159.50 on fears that AI agents replace per-seat software, and 2026 acquisitions added debt. At about 28.3x owner earnings (after taking out stock pay) the expected return is about 12.3% a year. Buy price $57.90.
+ServiceNow runs the workflow software that big companies use for IT, HR and customer service; revenue still grows ~15-20% a year. The share price has halved from $159.50 on fears that AI agents replace per-seat software, and 2026 acquisitions added debt. At about 32.1x owner earnings (after taking out stock pay) the expected return is about 9.3% a year. Buy price $50.91.
 
 ## 2. Business
 - [Fact] Subscription software on one platform (Now Platform): IT service management, IT operations, HR, customer service, plus AI agents; ~98% renewal rate reported by the company (10-K 2025).
@@ -34,9 +34,9 @@ ServiceNow runs the workflow software that big companies use for IT, HR and cust
 - [Inference] CEO Bill McDermott since 2019; the switch to large acquisitions in 2026 is new for the company. TODO: proxy, deal details in 10-Q.
 
 ## 8. Valuation (tools/valuation.py → valuation.md)
-- Normal owner earnings $2.9B [Inference]: 2025 free cash flow $4.5B less stock pay (~$2B, most of the $2.68B non-cash items), growing with revenue.
+- Normal owner earnings $2.55B [Inference]: 2025 free cash flow $4.5B less stock pay (~$2B, most of the $2.68B non-cash items), growing with revenue. Filing check 2026-12-22: 2025 cash flow included ~$0.43B of interest and other income on cash and investments (~$0.34B after tax), and that cash is already added to the value, so I took it out (was $2.9B). After the 2026 deals, debt of $7.5B now about equals cash and investments, and Q3 2026 net interest was slightly negative [Fact, Webull Q3 2026].
 - Growth 18% then 10%, exit 18x, MOS 35% (AI could cut seats; new debt-funded deals).
-- Intrinsic $95.10; buy price **$57.90**; expected return at $78.59: 12.3% a year.
+- Intrinsic $83.62; buy price **$50.91**; expected return at $78.59: 9.3% a year.
 
 ## 9. Risks
 AI agents could shrink per-seat pricing; acquisition integration and debt; stock pay dilution.

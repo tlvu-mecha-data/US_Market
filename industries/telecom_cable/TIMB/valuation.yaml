@@ -15,7 +15,7 @@ market:
   price: 19.22
   price_date: "2026-12-21"
   price_source: "Webull close"
-  diluted_shares_m: 475
+  diluted_shares_m: 479
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026), converted from BRL at 5.48; long-term leases left out because owner earnings deduct lease payments"

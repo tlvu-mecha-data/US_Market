@@ -1,9 +1,9 @@
 # GoDaddy Inc. (GDDY) — research
 
-Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $84.31** (price $101.27, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $82.97** (price $101.27, Webull close 2026-12-21)
 
 ## 1. The answer
-GoDaddy is the largest domain-name registrar and sells websites, email and payments to ~20 million small businesses. Customers renew year after year, free cash flow is ~$1.6B, and the company buys back about a tenth of its shares a year. The share price has fallen on fears that AI website builders hurt it. At about 12.4x owner earnings the expected return is about 16.0% a year. Buy price $84.31.
+GoDaddy is the largest domain-name registrar and sells websites, email and payments to ~20 million small businesses. Customers renew year after year, free cash flow is ~$1.6B, and the company buys back about a tenth of its shares a year. The share price has fallen on fears that AI website builders hurt it. At about 12.5x owner earnings the expected return is about 15.7% a year. Buy price $82.97.
 
 ## 2. Business
 - [Fact] Core Platform (domains, hosting, aftermarket) and Applications & Commerce (website builder, email, payments) (10-K 2025).
@@ -31,9 +31,9 @@ GoDaddy is the largest domain-name registrar and sells websites, email and payme
 - [Inference] CEO Aman Bhutani since 2019 cut costs and turned cash flow into buybacks; activist Starboard was involved in 2022. TODO: proxy.
 
 ## 8. Valuation (tools/valuation.py → valuation.md)
-- Normal owner earnings $1.25B [Inference]: 2025 free cash flow $1.58B less stock pay (~$0.3B); TTM net income ~$0.9B.
+- Normal owner earnings $1.25B [Inference]: 2025 free cash flow $1.58B less stock pay (~$0.3B); TTM net income ~$0.9B. Filing check 2026-12-22: free cash flow is after interest paid on $3.8B of debt, and interest income on $1.1B of cash is small, so no interest is counted twice; diluted shares 126m (Q3 2026 average, was 124m).
 - Growth 6% then 5%, exit 14x, MOS 30% (medium risk: AI website builders, debt).
-- Intrinsic $156.00; buy price **$84.31**; expected return at $101.27: 16.0% a year.
+- Intrinsic $153.53; buy price **$82.97**; expected return at $101.27: 15.7% a year.
 
 ## 9. Risks
 AI site builders and social commerce replace websites; domain price caps; debt $3.8B.

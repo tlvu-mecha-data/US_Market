@@ -15,7 +15,7 @@ market:
   price: 201.15
   price_date: "2026-12-21"
   price_source: "Webull close"
-  diluted_shares_m: 1166
+  diluted_shares_m: 1150
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026), converted from EUR at 1.17"
@@ -36,7 +36,7 @@ history:
   - {year: 2025, revenue: 44046, net_income: 8571, dividends: 3209, buybacks_net: 2266, equity_end: 52099, d_and_a: 1534, capex: 865, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 9500
+  normalized_owner_earnings: 9150
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -30,21 +30,21 @@ Retained earnings test 2021–2025: retained 5,263, net income grew 2,281 → **
 | 2024 | 40,323 | 3,686 | 1,498 | 932 | 1,498 | 0 | 0 | 0 | **3,686** | 4,252 |
 | 2025 | 44,046 | 8,571 | 1,534 | 865 | 1,534 | 0 | 0 | 0 | **8,571** | 9,240 |
 
-Normalized owner earnings: **9,500.0** (manual override).
+Normalized owner earnings: **9,150.0** (manual override).
 
 ## Enterprise value now
 
 | Item | Value |
 |---|---|
 | Price (2026-12-21) | $201.15 |
-| Diluted shares (m) | 1,166.0 |
-| Market cap | 234,541 |
+| Diluted shares (m) | 1,150.0 |
+| Market cap | 231,322 |
 | + Debt and leases | 12,388 |
 | − Excess cash | 10,867 |
 | + Minority interest | 600 |
 | − Non-operating assets | 5,000 |
-| **EV** | **231,662** |
-| **EV/OE** | **24.4x** (OE yield 4.1%) |
+| **EV** | **228,444** |
+| **EV/OE** | **25.0x** (OE yield 4.0%) |
 
 ## Assumptions
 
@@ -57,19 +57,19 @@ Normalized owner earnings: **9,500.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $179.33 |
-| After 30% margin of safety | $125.53 |
-| Highest price for 20% a year | $136.39 |
-| **Buy price** | **$125.53** |
-| Price now | $201.15: price is 60.2% above the buy price |
-| Expected return at today's price | 10.1% |
+| Intrinsic value per share | $175.21 |
+| After 30% margin of safety | $122.65 |
+| Highest price for 20% a year | $133.28 |
+| **Buy price** | **$122.65** |
+| Price now | $201.15: price is 64.0% above the buy price |
+| Expected return at today's price | 9.6% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 14x | 17x | 20x | 23x | 26x |
 |---|---|---|---|---|---|
-| 6% | $89.47 | $102.62 | $115.77 | $128.91 | $142.06 |
-| 8% | $96.85 | $111.28 | $125.72 | $140.15 | $154.58 |
-| 10% | $104.75 | $120.57 | $136.39 | $152.21 | $168.03 |
-| 12% | $113.21 | $130.52 | $147.83 | $165.14 | $182.45 |
-| 14% | $122.25 | $141.16 | $160.07 | $178.99 | $197.90 |
+| 6% | $87.47 | $100.31 | $113.14 | $125.98 | $138.82 |
+| 8% | $94.67 | $108.77 | $122.86 | $136.96 | $151.05 |
+| 10% | $102.39 | $117.84 | $133.28 | $148.73 | $164.18 |
+| 12% | $110.64 | $127.55 | $144.46 | $161.36 | $178.27 |
+| 14% | $119.47 | $137.94 | $156.41 | $174.88 | $193.35 |

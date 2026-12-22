@@ -1,9 +1,9 @@
 # TIM S.A. / TIM Brasil (TIMB) — research
 
-Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $16.09** (ADR price $19.22, Webull close 2026-12-21)
+Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $15.95** (ADR price $19.22, Webull close 2026-12-21)
 
 ## 1. The answer
-TIM is Brazil's third mobile carrier, controlled by Telecom Italia, and grew by buying part of Oi's mobile business in 2022. Revenue rose from BRL 18.1B (2021) to 26.6B (2025) and net income to BRL 4.3B, and it now pays out roughly all its profit. Bank debt is small; most liabilities are tower and site leases. On owner earnings of about $1.0B after lease payments it costs about 9.1x, and the expected return in dollars is about 14.9% a year. Buy price $16.09.
+TIM is Brazil's third mobile carrier, controlled by Telecom Italia, and grew by buying part of Oi's mobile business in 2022. Revenue rose from BRL 18.1B (2021) to 26.6B (2025) and net income to BRL 4.3B, and it now pays out roughly all its profit. Bank debt is small; most liabilities are tower and site leases. On owner earnings of about $1.0B after lease payments it costs about 9.1x, and the expected return in dollars is about 14.7% a year. Buy price $15.95.
 
 ## 2. Business
 - [Reference] Mobile (post-paid and pre-paid), fiber (TIM UltraFibra), B2B (20-F).
@@ -20,7 +20,7 @@ TIM is Brazil's third mobile carrier, controlled by Telecom Italia, and grew by 
 Source: Webull (SEC data site blocked).
 
 ## 4. Owner earnings
-- [Inference] Operating cash BRL 13.4B less capex 4.6B and lease payments ~1.5B leaves ~BRL 7.3B; to be cautious about interest and working capital I use ~BRL 5.5B (~$1.0B). Leases left out of debt. Growth 3%, then 2% in dollars; exit 10x.
+- [Inference] Operating cash BRL 13.4B less capex 4.6B and lease payments ~1.5B leaves ~BRL 7.3B; to be cautious about interest and working capital I use ~BRL 5.5B (~$1.0B). Filing check 2026-12-22: that cut is larger than the interest earned on its cash, so no interest is counted twice; shares 479m ADS (2,394m shares, 5 per ADS, Q3 2026; was 475m). Leases left out of debt. Growth 3%, then 2% in dollars; exit 10x.
 
 ## 5. Retained earnings test
 - [Inference] Profit grew while payout rose toward 100%. Tool result: passes, about 39 cents of extra yearly profit per $1 kept (2021-2025, in reais).
@@ -32,7 +32,7 @@ Source: Webull (SEC data site blocked).
 - Brazilian real; Telecom Italia as controlling owner (may sell its stake [Reference, unverified]); tax changes on dividends.
 
 ## 8. Valuation
-See `valuation.md`: intrinsic $30.19, buy price $16.09, expected return 14.9%, EV/OE 9.1x. High risk (currency), 35% margin of safety.
+See `valuation.md`: intrinsic $29.94, buy price $15.95, expected return 14.7%, EV/OE 9.1x. High risk (currency), 35% margin of safety.
 
 ## 9. Verdict
 Watch. Improving carrier at a modest multiple; currency is the main risk.
