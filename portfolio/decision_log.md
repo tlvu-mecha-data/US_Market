@@ -5485,3 +5485,8 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 - Write-up: industries/software/PRGS/.
 ## 2026-12-22 — COLL (Collegium) — Too hard (Duet)
 - Price $25.99 (close 2026-12-21). Owner earnings ~$200m but debt $1.20B and older pain drugs shrinking; tool gives a negative 20%-a-year price.
+
+## 2026-12-22 — WAL (Western Alliance) — Watch, buy price $62.59 (Duet) — at the buy price
+- Price $62.88 (Webull close 2026-12-19), TTM EPS $9.11 (6.9x), book $70.87/share (0.89x). Expected ~19.9%/yr: price only 0.5% above the buy price.
+- ROE 12-21% every year 2016-25; EPS +15%/yr. 20c test fails per share 2020-25 (~12c) after the 2023 drop. High risk, 35% margin.
+- Main risk: large rate-sensitive deposits (2023 scare) and credit events (Oct 2025 fraud-linked loan loss [Reference]). Write-up: industries/banks/WAL/.

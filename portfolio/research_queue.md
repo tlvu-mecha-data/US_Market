@@ -929,8 +929,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-45 | ~~VNO~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (Manhattan office transition and big developments; paper EV/OE ~25x) | 2026-12-22 |
 | FM-46 | ~~VCTR~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $53.50 (~4%/yr at $109.60) | 2026-12-22 |
 | FM-47 | ~~HR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share falling; ~1%/yr even on generous numbers) | 2026-12-22 |
-| FM-48 | WAL | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Western Alliance, regional bank, 6.8B | 2026-12-22 |
-| FM-49 | BOKF | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BOK Financial, Oklahoma bank, 6.7B | 2026-12-22 |
+| FM-48 | ~~WAL~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $62.59 (~19.9%/yr at $62.88; at the buy price) | 2026-12-22 |
+| FM-49 | BOKF | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): BOK Financial, Oklahoma bank, 6.7B | 2026-12-22 |
 | FM-50 | VLY | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Valley National, NJ regional bank, 6.7B | 2026-12-22 |
 | FM-51 | FAF | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): First American, title insurer, 6.0B | 2026-12-22 |
 | FM-52 | SIGI | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Selective Insurance, P&C, 6.0B | 2026-12-22 |

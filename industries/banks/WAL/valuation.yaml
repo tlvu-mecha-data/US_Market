@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WAL
+name: Western Alliance Bancorporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $9.11 (6.9x), book $70.87/share (0.89x). ROE on start-of-year book 12.3-21.5% every year 2016-25 (~16% average; 12-13% since the 2023 regional-bank scare). EPS $2.50 (2016) to $8.73 (2025).
+  Normal ROE 13%.
+market:
+  price: 62.88
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 110
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.0
+- year: 2017
+  revenue: null
+  net_income: 3.1
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.14
+- year: 2018
+  revenue: null
+  net_income: 4.14
+  dividends: 0
+  buybacks_net: null
+  equity_end: 24.9
+- year: 2019
+  revenue: null
+  net_income: 4.84
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 29.42
+- year: 2020
+  revenue: null
+  net_income: 5.04
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 33.85
+- year: 2021
+  revenue: null
+  net_income: 8.67
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 46.54
+- year: 2022
+  revenue: null
+  net_income: 9.71
+  dividends: 1.45
+  buybacks_net: null
+  equity_end: 49.18
+- year: 2023
+  revenue: null
+  net_income: 6.54
+  dividends: 1.46
+  buybacks_net: null
+  equity_end: 55.52
+- year: 2024
+  revenue: null
+  net_income: 7.09
+  dividends: 1.49
+  buybacks_net: null
+  equity_end: 60.94
+- year: 2025
+  revenue: null
+  net_income: 8.73
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 69.88
+financial:
+  bvps: 70.87
+  sustainable_roe: 0.13
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35
