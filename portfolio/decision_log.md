@@ -7212,3 +7212,7 @@ Watch, buy price $38.70 vs $60.45 (Dec 21 close). Unlevered owner earnings ex-Ch
 ## 2026-12-22 — GRAB — Too hard (ref buy $1.86 vs $2.69)
 - Biggest risk: competition, lending, FX
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-22 — PENG (Penguin Solutions) — Watch, buy price $8.71 (Duet)
+- Price $38.95 (Webull 2026-12-22). Mid-cycle owner earnings ~$130M; EV ~$2.7B (~21x); $789M debt + $203M preferred. Expected ~-4%/yr.
+- Main risk: lumpy AI orders from a few big customers drying up.
+- Write-up: industries/semiconductors/PENG/.

@@ -1041,8 +1041,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M102 | ~~WK~~ | software | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M103 | ~~KLIC~~ | semiconductors | see industry | Duet | done | Watch, buy $29.51 vs $56.12 (~2%/yr) | 2026-12-22 |
 | M104 | ~~STGW~~ | media_entertainment | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
-| M105 | PENG | semiconductors | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 15.2); Penguin Solutions, Inc., $2.36B | 2026-12-22 |
-| M106 | BHE | tech_hardware | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 38.5); BENCHMARK ELECTRONICS INC, $2.12B | 2026-12-22 |
+| M105 | ~~PENG~~ | semiconductors | see industry | Duet | done | Watch, buy $8.71 vs $38.95 (~-4%/yr) | 2026-12-22 |
+| M106 | BHE | tech_hardware | see industry | Duet | in progress | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 38.5); BENCHMARK ELECTRONICS INC, $2.12B | 2026-12-22 |
 | M107 | ~~ATEX~~ | telecom_cable | see industry | Duet | done | Too hard: too expensive to value | 2026-12-22 |
 | M108 | ~~NLST~~ | semiconductors | see industry | Duet | done | Too hard: unpredictable cash flow | 2026-12-22 |
 | M109 | NCNO | software | see industry | Duet | open | US-listed, not yet in any queue, GAAP-profitable on Webull TTM (P/E 58.4); nCino, Inc., $1.87B | 2026-12-22 |

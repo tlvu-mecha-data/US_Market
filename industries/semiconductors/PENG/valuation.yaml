@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "PENG"
+name: "Penguin Solutions, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # builds and runs AI computing clusters (Penguin Computing), sells specialty memory modules (SMART
+                           # Modular) and LED chips (Cree LED); lumpy AI orders, memory price cycles; debt and preferred stock
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2023-FY2026 (years end late Aug), quarters FY2026 and Q4 FY2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Formerly SGH (SMART Global). FY2026 net income lifted by a $58M tax benefit in Q4. $203M of redeemable preferred stock (sold to SK Telecom in 2024 [Reference]) treated as debt-like; basic shares used (Q4 diluted count 71.6M includes the preferred as if converted)."
+
+market:
+  price: 38.95             # Webull 2026-12-22 (52-week range $16.04-$89.86)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 61.0   # 60.2M basic + ~0.8M awards; preferred counted as debt-like instead
+
+balance_sheet:
+  period: "Q4 FY2026 (28 Aug 2026)"
+  short_term_debt: 53.4
+  long_term_debt: 735.5
+  lease_liabilities: 0
+  cash: 647.2
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 219.2         # $202.7M redeemable preferred + $16.4M minority interest
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 1441.3, net_income: -187.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1170.8, net_income: -52.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1368.8, net_income: 15.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1731.5, net_income: 151.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 130 # UNLEVERED. FY2026 GAAP operating profit $163M + ~$13M one-offs + ~$20M acquired amortization = ~$196M
+                                 # x (1 - 22% tax) = ~$153M; mid-cycle trimmed to $130M for memory and AI-order swings [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.06               # [Inference] AI cluster work growing; LED and memory cyclical
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6              # buybacks, debt paydown
+  holding_years: 5
+  exit_ev_oe: 11                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
