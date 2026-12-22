@@ -197,6 +197,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TXRH](../industries/restaurants_leisure/TXRH/research.md) | restaurants_leisure | neutral | $182.68 | 2026-12-18 | $137.62 | **$93.75** | 94.9% above | 4.1% | 30.0% | 133.8% | EV/OE 28.6x | 2026-12-21 |
 |  | [JLL](../industries/real_estate/JLL/research.md) | real_estate | neutral | $347.44 | 2026-12-19 | $329.75 | **$177.93** | 95.3% above | 4.5% | 10.3% | 15.7% | EV/OE 17.4x | 2026-12-22 |
 |  | [FIZZ](../industries/beverages/FIZZ/research.md) | beverages | neutral | $34.82 | 2026-12-17 | $25.47 | **$17.83** | 95.3% above | 6.3% | 45.2% | — | EV/OE 19.5x | 2026-12-18 |
+|  | [ROP](../industries/software/ROP/research.md) | software | tailwind | $450.68 | 2026-12-21 | $369.13 | **$230.43** | 95.6% above | 7.0% | 8.5% | 6.6% | EV/OE 23.5x | 2026-12-22 |
 |  | [LII](../industries/building_construction/LII/research.md) | building_construction | tailwind | $343.69 | 2026-12-17 | $266.34 | **$175.28** | 96.1% above | 5.6% | 416.9% | 45.7% | EV/OE 20.7x | 2026-12-18 |
 |  | [CMG](../industries/restaurants_leisure/CMG/research.md) | restaurants_leisure | neutral | $35.73 | 2026-12-18 | $25.91 | **$18.13** | 97.0% above | 8.0% | 43.1% | 68.4% | EV/OE 31.1x | 2026-12-21 |
 |  | [ALSN](../industries/autos/ALSN/research.md) | autos | headwind | $121.36 | 2026-12-21 | $151.84 | **$61.38** | 97.7% above | 8.1% | 62.9% | 40.4% | EV/OE 12.9x | 2026-12-21 |

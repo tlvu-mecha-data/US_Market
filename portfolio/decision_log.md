@@ -3946,3 +3946,6 @@ Format:
 ## 2026-12-22 — BB (BlackBerry) — Too hard (Duet)
 - Price: $13.39. Reason: years of losses and write-offs; profit only recently positive (~$84M TTM operating); ~100x owner earnings.
 - Look again: three years of steady QNX-led profit growth at a sane price.
+## 2026-12-22 — ROP — Watch, buy price $230.43
+- Biggest risk: Overpaying for deals with debt; low returns on money kept
+- Write-up: see the company folder (Duet tech lane).
