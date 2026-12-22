@@ -9438,3 +9438,8 @@ VITL (Vital Farms). Buy $3.59 vs $9.52, expected ~2%/yr. Owner earnings ~$24M ov
 
 ## 2026-12-22 — OTLY — Too hard (Duet, loss-making staples pass)
 OTLY (Oatly Group AB). Too hard: Losses every year; negative equity; $365M of its $551M debt due within a year. Not valued. Source: Webull. Details: industries/food_household/OTLY/.
+
+## 2026-12-22 — CHCI (Comstock Holding) — Watch, buy price $11.81 (Duet)
+- Price $14.91 (Webull 2026-12-22). Fee manager for CEO-owned projects; no debt; ~11x owner earnings. Expected ~11%/yr.
+- Main risk: the CEO's companies cutting fees or moving work in-house.
+- Write-up: industries/real_estate/CHCI/.
