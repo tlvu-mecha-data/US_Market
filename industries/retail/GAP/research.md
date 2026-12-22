@@ -74,3 +74,6 @@
 
 - Webull statements and snapshot (2026-12-21/22).
 - Q3 FY2026 release: https://www.morningstar.com/news/pr-newswire/20261119cl02367/gap-inc-reports-third-quarter-fiscal-2026-results
+
+## Filing check (2026-12-22)
+- Already checked against the Q3 FY2026 release (Nov 19 2026) in the original write-up. Starting figure: normal GAAP net income less after-tax net interest income (cash counted in EV), so neither stock pay nor interest is double counted; diluted shares 356M vs 352M outstanding. **Buy price holds at $15.95.**

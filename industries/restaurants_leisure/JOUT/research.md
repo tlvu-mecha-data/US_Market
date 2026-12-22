@@ -37,3 +37,7 @@ Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · 
 **Watch, buy price $19.92.** Cash-rich and debt-free, and cheap if margins recover, but the recovery has not started.
 
 Revisit if: two quarters of operating profit before one-offs, or price near $20.
+
+## Filing check (2026-12-22)
+- [Fact] FY2026 results (8-K exhibit 99.1, Dec 2026): sales $629.0M (+6%), GAAP operating profit $6.1M, which includes $15.6M of US tariff refunds (so about -$9.5M before them), net interest income $4.1M, net income $8.3M, D&A $19.8M, capex $23.7M, cash and investments $127.2M, no debt, diluted shares 10.30M (as used).
+- Starting figure: mid-cycle operating profit (~$30M, 5% margin), so interest on cash and stock pay are not double counted; numbers match. **Buy price holds at $19.92**, but it rests on a recovery: before the tariff refunds the business still lost money in FY2026.

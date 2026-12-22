@@ -10,7 +10,7 @@ too_hard_reason: ""
 risk: high                 # losses before one-offs three years running; Q4 FY2026 sales -23%; family-controlled
 tailwind: neutral
 updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2026 (years end ~1 Oct), price; Webull news (Q4 FY2026 results, 11 Dec 2026). 10-K not read (lean pass)"
+source: "Webull annual statements FY2020-FY2026 (years end ~1 Oct), price; Webull news (Q4 FY2026 results, 11 Dec 2026). FY2026 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Fishing electronics (Humminbird, Minn Kota, Cannon) is the largest part; also camping (Eureka, Jetboil), watercraft (Old Town) and diving (SCUBAPRO) [Reference]. Johnson family controls the voting Class B shares [Reference]. Q4 FY2026: sales $103.9M (-23.5%), loss $1.24/share, higher raw material and freight costs (Webull news). FY2026 operating profit $6.1M includes a ~$15.0M one-off gain; FY2025 loss includes a ~$25M tax charge (valuation allowance [Inference]). No debt; cash $127M; dividend $1.32/yr."
 
 market:
