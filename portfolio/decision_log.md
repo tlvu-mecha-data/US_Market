@@ -6644,3 +6644,8 @@ Watch, buy price $94.77 vs $180.44 (Dec 21 close). Unlevered owner earnings ~$76
 ## 2026-12-22 — FELE — Watch $50.19 vs $99.78; ~21x owner earnings; ~5%/yr; 20c ~8c (fails)
 - Biggest risk: price; sales flat 2022-2025; housing and farm demand
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — HWC (Hancock Whitney) — Watch, buy price $41.02 (Duet)
+- Price $50.64 (Webull close 2026-12-19), TTM EPS $4.98 (10.2x; ~$6.40 run rate without 2026 bond-sale loss and merger costs, per the Sept 2026 10-Q), book $53.27/share (0.95x), 3.9% yield. Expected ~14.7%/yr.
+- ROE 11-15% since 2021; 20c test weak (~11c from 2019). Bought One Florida Bank for cash in 2026; buying back stock.
+- Main risk: Gulf Coast hurricanes, energy-loan cycles and rate swings. Write-up: industries/banks/HWC/.
