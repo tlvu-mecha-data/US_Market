@@ -9,12 +9,15 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $8.95 (8.8x), book $57.92/share (1.37x; no preferred stock), no dividend (buys back shares instead). Fiscal year ends June 30. ROE on start-of-year book 15.3-21.4% every year FY2017-FY2026;
-  EPS $2.07 (FY2017) to $8.66 (FY2026), about 17% a year. Provision for credit losses rose to $101m in FY2026 from $56m.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $8.95 (8.8x), book $57.92/share (1.37x; no preferred stock), no dividend (buys back shares instead). Fiscal year ends June 30. ROE on start-of-year book 15.3-21.4% every year FY2017-FY2026;
+  EPS $2.07 (FY2017) to $8.66 (FY2026), about 17% a year. Provision for credit losses rose to $101m in FY2026 from $56m. Filing check (Q1 FY2027 10-Q and earnings call, Dec 22): quarter EPS $2.25 (+16%),
+  book $57.92/share, net interest margin 4.64%. Two business-loan charge-offs pushed net charge-offs to 1.09% of loans (annualized) and the loss reserve fell from $347m to $304m; management says reserves
+  already covered them. Bought ~$1.8bn of IRA deposits from Capital One (Sept 21) and Verdant Commercial Capital; goodwill and intangibles $272m. Buy price unchanged, but credit losses are now the thing
+  to watch.'
 market:
   price: 79.13
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 56.7
 history:

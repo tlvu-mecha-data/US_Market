@@ -11679,3 +11679,9 @@ Callaway Golf. Q3 2026 release shows net cash ($433.5M cash, $76M debt) and a $1
 ## 2026-12-22 — IMMR — second look, stays Too hard (Duet)
 
 - Immersion now owns a controlling stake in Barnes & Noble Education and consolidates it: TTM revenue ~$1.75B, operating profit swings ($5.0M, -$3.9M, -$20.0M, $53.1M) with the college-textbook season, and $283M of the equity belongs to other BNED owners. Immersion's own share of equity (~$311M) is about its ~$314M market value. Two businesses in one statement, no clean owner earnings. Stays Too hard. Source: Webull quarters and latest balance sheet.
+
+## 2026-12-22 — MC (Moelis) — filing check: Watch, buy $38.55 unchanged (Duet)
+- Q3 2026 10-Q: nine-month revenue +12%, pay ratio 66% vs 70%; TTM after-tax profit incl. partnership units ~$263m supports ~$250m owner earnings; no debt. Price $44.82 (Webull close 2026-12-22). Write-up: industries/asset_managers_brokers/MC/.
+
+## 2026-12-22 — AX (Axos Financial) — filing check: Watch, buy $64.63 unchanged (Duet)
+- Q1 FY2027 10-Q and call: EPS $2.25 (+16%), NIM 4.64%; two business-loan charge-offs (1.09% annualized), reserve down to $304m from $347m; Capital One IRA deposits ($1.8bn) added. Price $79.13 (Webull close 2026-12-22). Write-up: industries/banks/AX/.
