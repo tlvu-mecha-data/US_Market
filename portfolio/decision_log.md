@@ -11334,3 +11334,18 @@ KRUS (Kura Sushi USA, Inc.). Too hard: operating losses every year FY2024-2026 (
 
 ## 2026-12-22 — MNRO — Too hard (Duet, mid/small consumer)
 MNRO (Monro, Inc.). Too hard: operating profit fell from $71M (FY2024) to $13-20M, net loss in FY2025, interest takes most of what is left. Not valued. Source: Webull. Details: industries/retail/MNRO/.
+
+## 2026-12-22 — CWK (Cushman & Wakefield) — Watch, buy $1.50 (Duet)
+- Price $13.37 (Webull close 2026-12-19). Owner earnings ~$360m; debt $2.61bn, cash $489m, 234.7m shares (Sept 2026). EV ~14.6x; ~2.3% a year at today's price. Thin margins and heavy debt. Write-up: industries/real_estate/CWK/.
+
+## 2026-12-22 — RNST (Renasant) — Watch, buy $22.72 (Duet)
+- Price $32.96 (Webull close 2026-12-19), book $42.41/share (no preferred), ROE ~7% 2016-25; assumes 8% after the First Bancshares merger. ~11.7% a year at today's price. Write-up: industries/banks/RNST/.
+
+## 2026-12-22 — FIBK (First Interstate BancSystem) — Watch, buy $21.69 (Duet)
+- Price $30.81 (Webull close 2026-12-19), book $33.74/share (no preferred), ROE ~8.7% 2016-25, 6% dividend. ~11.2% a year at today's price. Write-up: industries/banks/FIBK/.
+
+## 2026-12-22 — SKWD (Skyward Specialty Insurance) — Watch, buy $34.49 (Duet)
+- Price $63.29 (Webull close 2026-12-19), book $28.74/share (no preferred), ROE rising to 18.9% in 2025 after a 2020 clean-up; listed 2023. ~10.5% a year at today's price. Write-up: industries/insurance/SKWD/.
+
+## 2026-12-22 — PRK (Park National) — Watch, buy $98.29 (Duet)
+- Price $155.20 (Webull close 2026-12-19), book $94.83/share (no preferred), ROE 11-14% every year 2016-25. ~8.5% a year at today's price. Write-up: industries/banks/PRK/.

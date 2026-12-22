@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: RNST
+name: Renasant Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $3.57 (9.2x), book $42.41/share (0.78x; no preferred stock), dividend ~$0.96 (2.9%). ROE on start-of-year book 3.9-8.3% 2016-25 (~7.1%); 2025 EPS $2.07 held down by costs of merging with
+  The First Bancshares (shares rose to ~90m).
+market:
+  price: 32.96
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 90.2
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.17
+  dividends: 0.71
+  buybacks_net: null
+  equity_end: 27.81
+- year: 2017
+  revenue: null
+  net_income: 1.96
+  dividends: 0.73
+  buybacks_net: null
+  equity_end: 30.72
+- year: 2018
+  revenue: null
+  net_income: 2.79
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 34.91
+- year: 2019
+  revenue: null
+  net_income: 2.88
+  dividends: 0.87
+  buybacks_net: null
+  equity_end: 37.39
+- year: 2020
+  revenue: null
+  net_income: 1.48
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 37.95
+- year: 2021
+  revenue: null
+  net_income: 3.12
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 39.63
+- year: 2022
+  revenue: null
+  net_income: 2.95
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 38.18
+- year: 2023
+  revenue: null
+  net_income: 2.56
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 40.92
+- year: 2024
+  revenue: null
+  net_income: 3.27
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 42.13
+- year: 2025
+  revenue: null
+  net_income: 2.07
+  dividends: 0.89
+  buybacks_net: null
+  equity_end: 41.05
+financial:
+  bvps: 42.41
+  sustainable_roe: 0.08
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1868,12 +1868,12 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-116 | ~~PJT~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $80.28 (~8.2%/yr at $129.19) | 2026-12-22 |
 | FM-117 | ~~INDB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $47.10 (~10.4%/yr at $69.34) | 2026-12-22 |
 | FM-118 | ~~HIW~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (office cash flow per share flat ten years; $3.5bn debt; negative paper buy) | 2026-12-22 |
-| FM-119 | CWK | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-120 | RNST | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-121 | FIBK | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-122 | SKWD | insurance | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-123 | PRK | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-124 | FFBC | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-119 | ~~CWK~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1.50 (~2.3%/yr at $13.37) | 2026-12-22 |
+| FM-120 | ~~RNST~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.72 (~11.7%/yr at $32.96) | 2026-12-22 |
+| FM-121 | ~~FIBK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.69 (~11.2%/yr at $30.81) | 2026-12-22 |
+| FM-122 | ~~SKWD~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $34.49 (~10.5%/yr at $63.29) | 2026-12-22 |
+| FM-123 | ~~PRK~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.29 (~8.5%/yr at $155.20) | 2026-12-22 |
+| FM-124 | FFBC | banks | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-125 | AKR | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-126 | SBCF | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-127 | BKU | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |

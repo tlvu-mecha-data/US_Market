@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CWK
+name: Cushman & Wakefield Ltd.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $0.29 (46x), book $8.94/share, no dividend. Owner earnings ~$360m [Inference] = FY2025 operating income $453m plus other income $46m, taxed at ~25% (capital spending is about equal to depreciation);
+  interest of $384m in 2025 included refinancing costs. Sept 2026: debt $2.61bn, cash $489m, 234.7m shares; goodwill and intangibles $2.69bn.'
+market:
+  price: 13.37
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 234.7
+history:
+- year: 2018
+  revenue: null
+  net_income: -0.86
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.28
+- year: 2019
+  revenue: null
+  net_income: 0.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.93
+- year: 2020
+  revenue: null
+  net_income: -1.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.93
+- year: 2021
+  revenue: null
+  net_income: 1.1
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.47
+- year: 2022
+  revenue: null
+  net_income: 0.86
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.36
+- year: 2023
+  revenue: null
+  net_income: -0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.38
+- year: 2024
+  revenue: null
+  net_income: 0.56
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.64
+- year: 2025
+  revenue: null
+  net_income: 0.38
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.44
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2609
+  lease_liabilities: 0
+  cash: 489
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 360
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

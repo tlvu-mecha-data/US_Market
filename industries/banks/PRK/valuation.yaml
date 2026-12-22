@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PRK
+name: Park National Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $11.39 (13.6x), book $94.83/share (1.64x; no preferred stock), dividend ~$4.28 plus specials (2.8%). ROE on start-of-year book 11.2-14.3% every year 2016-25 (~12.9%); EPS $5.59 (2016) to
+  $11.11 (2025), about 8% a year.
+market:
+  price: 155.2
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 18.1
+history:
+- year: 2016
+  revenue: null
+  net_income: 5.59
+  dividends: 3.76
+  buybacks_net: null
+  equity_end: 48.38
+- year: 2017
+  revenue: null
+  net_income: 5.47
+  dividends: 3.76
+  buybacks_net: null
+  equity_end: 49.46
+- year: 2018
+  revenue: null
+  net_income: 7.07
+  dividends: 3.84
+  buybacks_net: null
+  equity_end: 53.03
+- year: 2019
+  revenue: null
+  net_income: 6.29
+  dividends: 4.06
+  buybacks_net: null
+  equity_end: 59.28
+- year: 2020
+  revenue: null
+  net_income: 7.8
+  dividends: 4.08
+  buybacks_net: null
+  equity_end: 63.76
+- year: 2021
+  revenue: null
+  net_income: 9.37
+  dividends: 4.14
+  buybacks_net: null
+  equity_end: 68.48
+- year: 2022
+  revenue: null
+  net_income: 9.07
+  dividends: 4.16
+  buybacks_net: null
+  equity_end: 65.74
+- year: 2023
+  revenue: null
+  net_income: 7.8
+  dividends: 4.2
+  buybacks_net: null
+  equity_end: 71.06
+- year: 2024
+  revenue: null
+  net_income: 9.32
+  dividends: 4.24
+  buybacks_net: null
+  equity_end: 76.98
+- year: 2025
+  revenue: null
+  net_income: 11.11
+  dividends: 4.28
+  buybacks_net: null
+  equity_end: 84.14
+financial:
+  bvps: 94.83
+  sustainable_roe: 0.13
+  retention: 0.45
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,66 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SKWD
+name: Skyward Specialty Insurance Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $4.29 (14.8x), book $28.74/share (2.2x; no preferred stock), no dividend. ROE on start-of-year book 9.3% (2021-22), 15.9% (2023), 16.3% (2024), 18.9% (2025); EPS $1.02 (2021) to $4.07 (2025).
+  Listed January 2023; took a $100m+ reserve charge in 2020 when it exited weak lines.
+market:
+  price: 63.29
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 44.4
+history:
+- year: 2020
+  revenue: null
+  net_income: -1.99
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.47
+- year: 2021
+  revenue: null
+  net_income: 1.02
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.33
+- year: 2022
+  revenue: null
+  net_income: 0.55
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.21
+- year: 2023
+  revenue: null
+  net_income: 2.2
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.58
+- year: 2024
+  revenue: null
+  net_income: 2.87
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.79
+- year: 2025
+  revenue: null
+  net_income: 4.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 24.92
+financial:
+  bvps: 28.74
+  sustainable_roe: 0.15
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
