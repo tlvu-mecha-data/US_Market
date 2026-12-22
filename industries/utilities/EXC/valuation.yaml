@@ -1,0 +1,38 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EXC"
+name: "Exelon Corporation"
+industry: "utilities"
+type: financial            # valued like WEC, SO, DUK, AEP (P/B-ROE, two-stage EPS)
+status: watch
+too_hard_reason: ""
+risk: medium               # pure wires utility (ComEd, PECO, BGE, PHI) since the Feb 2022 Constellation split; allowed ROEs ~9.4-10%; Maryland and Illinois regulators tough on rates; $53B debt
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet; Exelon Q3 2026 earnings release (Oct 30, 2026, via Finviz); Webull snapshot (BVPS) and close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026 GAAP EPS $0.70, adjusted operating EPS $0.87 (vs $0.86). 2026 adjusted EPS guide narrowed to $2.85-2.91. Long-term operating EPS growth near top of 5-7% a year 2025-2029. Dividend $0.42/qtr. Pepco Maryland rate case: +$51M at 9.40% ROE. 2026 debt financing done. Exelon proposes ~$8B of utility-owned storage; FERC complaints on PJM capacity market. 2020-2021 figures include Constellation (generation), split off Feb 2022."
+
+market:
+  price: 43.38
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 1035
+
+history:
+  - {year: 2022, revenue: 19078, net_income: 2053, dividends: , buybacks_net: , equity_end: , d_and_a: 3394, capex: }
+  - {year: 2023, revenue: 21727, net_income: 2328, dividends: , buybacks_net: , equity_end: , d_and_a: 3506, capex: }
+  - {year: 2024, revenue: 23028, net_income: 2460, dividends: , buybacks_net: , equity_end: , d_and_a: 3594, capex: }
+  - {year: 2025, revenue: 24258, net_income: 2768, dividends: , buybacks_net: , equity_end: , d_and_a: 3640, capex: }
+
+financial:
+  bvps: 29.11               # [Fact] Webull snapshot BVPS (equity $30.13B / 1,035M shares at 30 Sep 2026)
+  sustainable_roe: 0.10     # [Inference] 2026 adjusted EPS ~$2.88 / start-2026 BVPS ~$28.3 = 10.2%; allowed ROEs ~9.4-10%
+  retention: 0.42           # [Fact-based] dividend $1.68 vs EPS ~$2.88
+  eps_normalized: 2.88      # [Fact] midpoint of 2026 adjusted guidance $2.85-2.91
+  growth_1_5: 0.065         # [Fact] target near top of 5-7%; trimmed for new shares
+  growth_6_10: 0.045
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.45             # [Inference] ~14-15x year-5 EPS; trades ~1.49x book, ~15x 2026 EPS
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30

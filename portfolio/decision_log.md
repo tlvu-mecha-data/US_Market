@@ -4492,3 +4492,4 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
   ~$0.25B recurring charges, 24% tax); EV ~$11.4B = ~12.7x. Growth 2%, exit 9x, MOS 40% → intrinsic $45.16, buy price $22.34, ~2.6%/yr.
 - EV-related write-downs $747M (2024) and $925M (2025); GAAP EPS $4.44 (2018) → $1.28 (2025); 20c fails. Net debt ~$1.4B.
 - Review on: Q4 2026 results (Feb 2027). Research: `industries/autos/BWA/`.
+Watch, buy price $20.93 vs $43.38 (Dec 21 close). Wires-only utility since 2022 split. BVPS $29.11, ROE ~10%, 2026 adjusted EPS $2.85-2.91, growth near top of 5-7%. Fair P/B 1.03x, intrinsic $29.90, MOS 30%. Expected ~7.6%/yr. 20-cent test borderline (~23c since split). Risks: low allowed ROEs, regulators, $53B debt.
