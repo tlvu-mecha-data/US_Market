@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "P"
+name: "Everpure, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2021-FY2026 (year ends early Feb), quarterly Q4 FY2026-Q3 FY2027, Q3 FY2027 balance sheet; Webull close 2026-12-21"
+notes: "EPS FY2021-26 -$1.05, -0.50, 0.22, 0.19, 0.31, 0.55; TTM $0.86. TTM revenue 4,757 (Q3 FY2027 alone 1,460, up sharply), TTM operating profit 320. FY2026: operating cash 880, capex 264, buybacks 268. Q3 FY2027: cash and investments 1,136, no debt, equity 1,695, 335m shares (351m diluted)."
+
+market:
+  price: 137.17
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 351
+
+balance_sheet:
+  period: "Q3 FY2027 (1 Nov 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 654
+  short_term_investments: 482
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 2180, net_income: -143, dividends: 0, buybacks_net: 115, equity_end: 763, d_and_a: 83, capex: 102, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 2757, net_income: 73, dividends: 0, buybacks_net: 154, equity_end: 944, d_and_a: 100, capex: 158, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2825, net_income: 61, dividends: 0, buybacks_net: 51, equity_end: 1265, d_and_a: 124, capex: 195, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 3168, net_income: 107, dividends: 0, buybacks_net: 295, equity_end: 1311, d_and_a: 127, capex: 227, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 3661, net_income: 188, dividends: 0, buybacks_net: 268, equity_end: 1445, d_and_a: 148, capex: 264, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 300
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

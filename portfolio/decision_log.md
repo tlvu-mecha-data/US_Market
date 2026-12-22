@@ -5724,3 +5724,7 @@ Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 re
   -> ~$4.72 TTM; retained test fails across the freight cycle.
 - Method: mid-cycle EV/owner earnings ~$270M; EV ~$4.85B = ~18x; growth 4%, exit 15x, MOS 35%. Webull FY2019-25 and TTM.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — P — Watch, buy price $16.51
+- Biggest risk: Valuation far ahead of profit
+- Write-up: see the company folder (Duet tech lane).
