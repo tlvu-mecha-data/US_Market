@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADR (1 ADR = 1 share). Shares: millions.
+
+ticker: "BUD"
+name: "Anheuser-Busch InBev SA/NV (ADR)"
+industry: "beverages"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual 2020-2025 income (USD), cash flow 2023-2025, H1 2026 balance sheet; Webull snapshot (pre_close = close 2026-12-21). TODO: need 20-F check of normalized EBITDA and Ambev minority."
+notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~$10.5bn = operating profit $15.4bn after 25% tax ($11.6bn) plus D&A above maintenance capex (~$1bn), less ~$2bn for outside holders of Ambev and other units [Inference]. Net debt ~$64bn."
+
+market:
+  price: 75.06
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 2018
+
+balance_sheet:
+  period: "H1 2026 (30 Jun 2026)"
+  short_term_debt: 3410
+  long_term_debt: 67302
+  lease_liabilities: 1606
+  cash: 8011
+  short_term_investments: 0
+  operating_cash_needed: 2000
+  minority_interest: 0          # handled by taking outside holders' share out of owner earnings
+  non_operating_assets: 5227    # long-term investments (stakes in associates)
+
+history:
+  - {year: 2020, revenue: 46881, net_income: 1405, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 54304, net_income: 4669, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 57786, net_income: 5968, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 59380, net_income: 5340, dividends: 3013, buybacks_net: 362, equity_end: , d_and_a: 5411, capex: 4638, sbc: , interest_expense: 3877, other_adjustments: 0}
+  - {year: 2024, revenue: 59768, net_income: 5855, dividends: 2672, buybacks_net: 937, equity_end: , d_and_a: 5544, capex: 3863, sbc: , interest_expense: 3649, other_adjustments: 0}
+  - {year: 2025, revenue: 59320, net_income: 6838, dividends: 4543, buybacks_net: 2301, equity_end: , d_and_a: 5652, capex: 3656, sbc: , interest_expense: 3348, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10500
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

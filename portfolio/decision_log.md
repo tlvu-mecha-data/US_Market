@@ -6585,3 +6585,5 @@ Watch, buy price $34.35 vs $77.24 (Dec 21 close). Unlevered owner earnings ~$900
 ## 2026-12-22 — STLA (Stellantis): Too hard
 - 2025 net loss EUR22.4B; Q3 2026 industrial FCF -EUR4B; debt EUR45.9B -> 56.0B; Moody's outlook negative, S&P BBB- negative. Cyclical without a strong balance sheet.
 - Price $3.09 (~0.13x book); no reference value. Duet consumer discretionary lane (row 91p).
+## 2026-12-22 — BUD (AB InBev) — Watch at $15.46 (Duet foreign lane)
+- Price $75.06; EV ~20x owner earnings ~$10.5bn; net debt ~$64bn; sales flat since 2022. ~0%/yr.

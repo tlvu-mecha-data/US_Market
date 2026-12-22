@@ -979,6 +979,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ROAD](../industries/building_construction/ROAD/research.md) | building_construction | tailwind | $74.23 | 2026-12-19 | $48.74 | **$15.54** | 377.8% above | 0.3% | 11.5% | 54.0% | EV/OE 25.9x | 2026-12-22 |
 |  | [PAA](../industries/energy/PAA/research.md) | energy | neutral | $24.01 | 2026-12-19 | $21.20 | **$5.01** | 379.2% above | 4.7% | 8.5% | — | EV/OE 14.4x | 2026-12-22 |
 |  | [CCS](../industries/homebuilders/CCS/research.md) | homebuilders | neutral | $41.97 | 2026-12-21 | $68.01 | **$8.72** | 381.5% above | 7.9% | 19.7% | -3.4% | EV/OE 11.1x | 2026-12-22 |
+|  | [BUD](../industries/beverages/BUD/research.md) | beverages | neutral | $75.06 | 2026-12-21 | $51.39 | **$15.46** | 385.6% above | -0.2% | — | 33.4% | EV/OE 20.2x | 2026-12-22 |
 |  | [AJG](../industries/insurance/AJG/research.md) | insurance | neutral | $275.30 | 2026-12-17 | $107.63 | **$56.33** | 388.7% above | -5.5% | 11.9% | 5.0% | EV/OE 36.2x | 2026-12-18 |
 |  | [DHR](../industries/life_science_tools/DHR/research.md) | life_science_tools | neutral | $233.17 | 2026-12-18 | $69.84 | **$47.64** | 389.5% above | -7.2% | 11.2% | -0.2% | EV/OE 45.3x | 2026-12-21 |
 |  | [OXY](../industries/energy/OXY/research.md) | energy | neutral | $50.98 | 2026-12-21 | $32.30 | **$10.40** | 390.4% above | -2.2% | — | — | EV/OE 17.4x | 2026-12-22 |
