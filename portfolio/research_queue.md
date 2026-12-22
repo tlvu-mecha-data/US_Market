@@ -768,8 +768,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-080 | ~~SR~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $27.41 (price $78.92, ~4.6%/yr) | 2026-12-22 |
 | IMS-081 | ~~ST~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.54 (price $37.70, ~5.3%/yr) | 2026-12-22 |
 | IMS-082 | ~~HRI~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard (leverage after H&E deal; price $149.29) | 2026-12-22 |
-| IMS-083 | ADT | business_services | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: ADT Inc., public float $4.3B | 2026-12-22 |
-| IMS-084 | AROC | energy | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: Archrock, Inc., public float $4.3B | 2026-12-22 |
+| IMS-083 | ~~ADT~~ | business_services | neutral | Duet | done | Skipped 2026-12-22: price jumped from ~$6.90 to ~$9.86 in the week of 30 Oct 2026 and has sat at $9.87-$9.98 since on heavy volume, which looks like a pending cash takeover near $10 a share [Inference; no deal news found in Webull's feed]; little upside left, check again if a deal fails | 2026-12-22 |
+| IMS-084 | AROC | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Archrock, Inc., public float $4.3B | 2026-12-22 |
 | IMS-085 | PRIM | building_construction | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Primoris Services Corp, public float $4.2B | 2026-12-22 |
 | IMS-086 | OGS | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: ONE Gas, Inc., public float $4.2B | 2026-12-22 |
 | IMS-087 | SKYW | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: SKYWEST INC, public float $4.2B | 2026-12-22 |
