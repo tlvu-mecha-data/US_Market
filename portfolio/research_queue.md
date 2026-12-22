@@ -1235,8 +1235,20 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-60 | ~~MLR~~ | autos | headwind | Duet | done | Watch: buy $25.67 vs $42.11; ~5.9%/yr, sales down 37% in 2025, no debt | 2026-12-22 |
 | CDS-61 | ~~PTLO~~ | restaurants_leisure | neutral | Duet | done | Too hard: thin profit, $325M debt; ref ~$1.02 vs $5.24 | 2026-12-22 |
 | CDS-62 | ~~ETD~~ | building_construction | tailwind | Duet | done | Watch: buy $13.56 vs $13.34 (at buy price); needs profit recovery, ~12%/yr if flat | 2026-12-22 |
-| CDS-63 | ~~CAL~~ | apparel_luxury | neutral | Duet | done | Watch: buy $5.53 vs $8.97; ~13.6%/yr, Famous Footwear shrinking, $266M debt | 2026-12-22 |
+| CDS-63 | ~~CAL~~ | retail | neutral | Duet | done | Watch: buy $5.53 vs $8.97; ~13.6%/yr, Famous Footwear shrinking, $266M debt | 2026-12-22 |
 | CDS-64 | ~~BBW~~ | retail | neutral | Duet | done | Watch: buy $14.47 vs $19.69; ~11.3%/yr, sales guide cut | 2026-12-22 |
+| CDS-65 | CHWY | retail | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Chewy (online pet supplies) | 2026-12-22 |
+| CDS-66 | ETSY | internet_platforms | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Etsy (online marketplace) | 2026-12-22 |
+| CDS-67 | GOLF | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Acushnet (Titleist golf) | 2026-12-22 |
+| CDS-68 | TNL | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Travel + Leisure (timeshares) | 2026-12-22 |
+| CDS-69 | RSI | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Rush Street Interactive (online betting) | 2026-12-22 |
+| CDS-70 | HGV | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Hilton Grand Vacations (timeshares) | 2026-12-22 |
+| CDS-71 | BBWI | retail | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Bath & Body Works | 2026-12-22 |
+| CDS-72 | PATK | autos | headwind | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Patrick Industries (RV and boat parts) | 2026-12-22 |
+| CDS-73 | SONO | tech_hardware | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Sonos (home speakers) | 2026-12-22 |
+| CDS-74 | WWW | apparel_luxury | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Wolverine World Wide (Merrell, Saucony) | 2026-12-22 |
+| CDS-75 | EYE | retail | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: National Vision (eyeglass stores) | 2026-12-22 |
+| CDS-76 | CBRL | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Cracker Barrel | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 
