@@ -2234,7 +2234,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-180 | ~~PENN~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
 | CDS-181 | ~~NWL~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
 | CDS-182 | ~~SPHR~~ | media_entertainment | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
-| CDS-183 | HELE | food_household | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-183 | ~~HELE~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-184 | GT | autos | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 | CDS-185 | ADNT | autos | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
 | CDS-186 | COUR | business_services | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |

@@ -10980,3 +10980,6 @@ HOG (Harley-Davidson, Inc.). Too hard: motorcycle maker joined to a large consum
 - Write-up: industries/it_services/INOD/.
 ## 2026-12-22 — SPHR — Too hard (Duet, mid/small consumer)
 SPHR (Sphere Entertainment Co.). Too hard: operating losses before one-off gains in FY2023-2025; the Las Vegas Sphere is one costly new venue; MSG Networks carries the debt. Not valued. Source: Webull. Details: industries/media_entertainment/SPHR/.
+
+## 2026-12-22 — HELE — Too hard (Duet, mid/small consumer)
+HELE (Helen of Troy Limited). Too hard: $889M of write-downs in FY2026 (Feb 2026), sales down three years, tariffs on China-made goods. Not valued. Source: Webull. Details: industries/food_household/HELE/.
