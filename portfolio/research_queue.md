@@ -776,7 +776,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet. This la
 
 Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lanes at once. This lane takes mid and small caps in Industrials, Materials, Energy and Utilities (the IM- rows take the S&P 500 names). List: every company in these industry folders of `data/company_industries.csv` with no folder under `industries/`, no queue row and no too hard entry, US filer, profitable last year, public float at least $1.5B; biggest public float first. Names that belong to other sectors (IT services, distributors of food or electronics, fintech, consumer brands) are left to their lanes.
 
-Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in the same four sectors, worth about $1-15B (Webull market value 2026-12-22), biggest first; over $15B is left to the large lane (YPF is IM-124, CNH is already Too hard). Left out: loss-makers and pre-revenue miners (NXE, DNN, NG, LAC), companies under $1B (EDN, SID, BAK, AZUL), BEPC (same company as BEP) and banks. After these come profitable US companies under $1B in the same sectors.
+Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in the same four sectors, worth about $1-15B (Webull market value 2026-12-22), biggest first; over $15B is left to the large lane (YPF is IM-124, CNH is already Too hard). Changed later on 2026-12-22: the large lane takes foreign names worth $8-15B, so rows above $8B not yet started are marked moved (EMBJ was already done here). Left out: loss-makers and pre-revenue miners (NXE, DNN, NG, LAC), companies under $1B (EDN, SID, BAK, AZUL), BEPC (same company as BEP) and banks. After these come profitable US companies under $1B in the same sectors.
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
@@ -943,24 +943,24 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-161 | ~~GLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.08 (price $43.42, ~5%/yr) | 2026-12-22 |
 | IMS-162 | ~~LTM~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: airline, bankrupt 2020-22, debt and leases ~$9.2B; no deep dive | 2026-12-22 |
 | IMS-163 | ~~EMBJ~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $6.76 (price $19.72, ~-2%/yr) | 2026-12-22 |
-| IMS-164 | SQM | materials | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Sociedad Quimica y Minera (Chile, lithium), $13.9B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-165 | PAAS | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Pan American Silver (Canada), $13.7B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-166 | PAC | transportation | tailwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario del Pacifico (Mexico), $13.3B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-167 | CX | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Cemex (Mexico), $13.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-168 | KEP | utilities | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Korea Electric Power, $12.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-169 | AGI | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Alamos Gold (Canada), $11.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-170 | BEP | utilities | tailwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Brookfield Renewable Partners, $11.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-171 | FRO | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Frontline (tankers), $11.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-172 | EQX | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Equinox Gold (Canada), $10.9B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-173 | SUZ | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Suzano (Brazil, pulp), $10.3B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-174 | TX | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Ternium (steel, Latin America), $10.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-175 | STN | business_services | tailwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Stantec (Canada, engineering), $9.9B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-176 | YMM | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Full Truck Alliance (China, freight app), $9.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-177 | IAG | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: IAMGOLD (Canada), $9.5B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-178 | GGB | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Gerdau (Brazil, steel), $9.0B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-179 | HMY | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Harmony Gold (South Africa), $8.9B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-180 | HBM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Hudbay Minerals (Canada, copper), $8.2B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-181 | ASR | transportation | tailwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario del Sureste (Mexico), $7.5B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-164 | SQM | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-165 | PAAS | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-166 | PAC | transportation | tailwind | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-167 | CX | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-168 | KEP | utilities | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-169 | AGI | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-170 | BEP | utilities | tailwind | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-171 | FRO | transportation | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-172 | EQX | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-173 | SUZ | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-174 | TX | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-175 | STN | business_services | tailwind | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-176 | YMM | transportation | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-177 | IAG | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-178 | GGB | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-179 | HMY | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-180 | HBM | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
+| IMS-181 | ASR | transportation | tailwind | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Grupo Aeroportuario del Sureste (Mexico), $7.5B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-182 | TFII | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: TFI International (Canada, trucking), $7.5B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-183 | EGO | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Eldorado Gold (Canada), $7.4B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-184 | SSL | materials | headwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Sasol (South Africa, chemicals and fuels), $7.3B (Webull 2026-12-22) | 2026-12-22 |
