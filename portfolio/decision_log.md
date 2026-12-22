@@ -8202,3 +8202,7 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 ## 2026-12-22 — TFII — Watch $35.19 vs $92.65; ~19x mid-cycle owner earnings; ~5%/yr; 20c ~3c (fails)
 - Biggest risk: freight downturn lasting; debt ~$3.0B
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+## 2026-12-22 — DDI (DoubleDown) — Too hard (being bought out at $16.25), buy price $17.97 (Duet)
+- Price $16.22 (Webull 2026-12-22). Owner earnings ~$115M; EV ~$0.29B (~2.6x); buyout at $16.25 pins the price. Expected ~0.2% to the deal price.
+- Main risk: the deal locks the price; if it fails, the stock could drop back toward its old ~$9-11 range.
+- Write-up: industries/it_services/DDI/.

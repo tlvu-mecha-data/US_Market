@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS (20 ADS = 1 common share), diluted.
+
+ticker: "DDI"
+name: "DoubleDown Interactive Co., Ltd."
+industry: "it_services"
+type: operating
+status: too_hard
+too_hard_reason: "Controlling holder DoubleU Games is buying all ADSs at $16.25 cash (agreement Nov 9, 2026; tender offer under way); price is pinned to the deal"
+risk: high                 # Korean-incorporated maker of free-to-play social casino games (DoubleDown Casino) plus real-money
+                           # online casino in Europe (SuprNation) [Reference]; majority owned by DoubleU Games; mature genre
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $321M (2022) -> $360M (2025), ~$378M TTM; GAAP operating profit ~$147M TTM (~39%). 2022 loss came from a ~$412M goodwill write-down. $582M cash and short-term investments against ~$42M debt. Acquired amortization ~$10M a year estimated (intangibles $72M). Webull reports 2.48M common shares; 1 common share = 20 ADS, so ~49.6M ADS."
+
+market:
+  price: 16.22             # Webull 2026-12-22, per ADS (52-week range $8.27-$16.25)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 49.55  # 2.4777M common shares x 20
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 2.2
+  long_term_debt: 39.8
+  lease_liabilities: 0
+  cash: 582.1
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0.2
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 321.0, net_income: -234.0, dividends: 0, buybacks_net: 0, d_and_a: 3.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 308.9, net_income: 101.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 341.3, net_income: 124.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 359.9, net_income: 102.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 115 # UNLEVERED. TTM operating profit ~$147M + ~$10M acquired amortization = ~$157M x (1 - 25% tax)
+                                 # ≈ $118M; use $115M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0                # [Inference] social casino mature; growth only from real-money iGaming
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.3              # cash piles up; little returned so far
+  holding_years: 5
+  exit_ev_oe: 6                  # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
