@@ -581,7 +581,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
-Murphy asked on 2026-12-22 to keep researching any company not done yet. This lane takes only S&P 500 names in financials and real estate; a separate Duet lane takes S&P 400 and small caps in these sectors. Biggest first (by market value, Webull 2026-12-22). Already in the too hard pile and left out: C, TFC, KEY, MET, PRU, AIG, APO, BEN, IVZ, FIS, GPN, CPAY, XYZ, FDS, CSGP, ARE, BXP. EQR, AVB and MKTX not found on Webull under those tickers; checked later.
+Murphy asked on 2026-12-22 to keep researching any company not done yet. This lane takes only S&P 500 names in financials and real estate; a separate Duet lane takes S&P 400 and small caps in these sectors. Biggest first (by market value, Webull 2026-12-22). Already in the too hard pile and left out: C, TFC, KEY, MET, PRU, AIG, APO, BEN, IVZ, FIS, GPN, CPAY, XYZ, FDS, CSGP, ARE, BXP. EQR and AVB merged into Vivmark Residential (VMRK, Aug 2026; row 82-47). MKTX was bought by ICE (2026) and is no longer listed.
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
