@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions = 267 after the Q3 2026 deal.
+# OE basis: [Inference] E&P method. Before the Q3 2026 purchase: cash from operations ~880 - all capex ~470 + after-tax interest ~25
+# = ~435 a year before interest (2024-25). The ~$2.5B purchase (paid with ~$1.17B of new shares and ~$0.94B of new debt) is assumed
+# to bring cash flow in line with its price, so pro-forma OE is scaled with enterprise value (~1.7x) to ~745, then trimmed to ~720
+# for mid-cycle oil. High uncertainty until a full quarter with the new assets is reported.
+ticker: MGY
+name: Magnolia Oil & Gas Corporation
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Oil and gas producer in South Texas (Karnes in the Eagle Ford and the
+  Giddings field), known for spending well under cash flow and buying back shares [Reference]. In Q3 2026 it paid ~$2.5B for more
+  assets, funded with ~$1.17B of new shares and ~$0.94B of new debt [Fact, Webull cash flow]; deal details not checked. Debt 1,938
+  vs cash 17 at Q3 2026.
+market:
+  price: 21.82
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 267
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1938
+  lease_liabilities: 0
+  cash: 17
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 1078, net_income: 417, dividends: 14, buybacks_net: 297, equity_end: 1700, d_and_a: 197, capex: 236, sbc: 0}
+- {year: 2022, revenue: 1694, net_income: 894, dividends: 75, buybacks_net: 352, equity_end: 2250, d_and_a: 243, capex: 465, sbc: 0}
+- {year: 2023, revenue: 1227, net_income: 388, dividends: 88, buybacks_net: 205, equity_end: 2600, d_and_a: 325, capex: 425, sbc: 0}
+- {year: 2024, revenue: 1316, net_income: 366, dividends: 98, buybacks_net: 273, equity_end: 2900, d_and_a: 414, capex: 487, sbc: 0}
+- {year: 2025, revenue: 1312, net_income: 325, dividends: 113, buybacks_net: 205, equity_end: 2950, d_and_a: 438, capex: 469, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 720
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.0
+  growth_6_10: null
+  terminal_growth: 0.0
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

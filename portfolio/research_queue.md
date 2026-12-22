@@ -775,8 +775,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-087 | ~~SKYW~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $22.21 (price $79.63, ~4.4%/yr through-cycle, ~8-9% on today's profit) | 2026-12-22 |
 | IMS-088 | ~~ENS~~ | electrical_equipment | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $81.09 (price $136.43, ~8.3%/yr) | 2026-12-22 |
 | IMS-089 | ~~SXT~~ | materials | headwind | Duet | done | Done 2026-12-22: Watch, buy price $38.20 (price $125.11, ~-2%/yr) | 2026-12-22 |
-| IMS-090 | MGY | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: Magnolia Oil & Gas Corp, public float $4.1B | 2026-12-22 |
-| IMS-091 | HZN | utilities | tailwind | Duet | to do | Mid/small cap lane, no deep dive yet: Bright Horizon Energy Corp, public float $4.1B | 2026-12-22 |
+| IMS-090 | ~~MGY~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.65 (price $21.82, ~1.6%/yr; Q3 2026 deal to re-check) | 2026-12-22 |
+| IMS-091 | HZN | utilities | tailwind | Duet | in progress | Mid/small cap lane, no deep dive yet: Bright Horizon Energy Corp, public float $4.1B | 2026-12-22 |
 | IMS-092 | VRRM | transportation | neutral | Duet | to do | Mid/small cap lane, no deep dive yet: VERRA MOBILITY Corp, public float $4.0B | 2026-12-22 |
 | IMS-093 | CSW | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: CSW INDUSTRIALS, INC., public float $4.0B | 2026-12-22 |
 | IMS-094 | NPO | materials | headwind | Duet | to do | Mid/small cap lane, no deep dive yet: Enpro Inc., public float $4.0B | 2026-12-22 |

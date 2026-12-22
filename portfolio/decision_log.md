@@ -6354,3 +6354,10 @@ Watch, buy price $15.17 vs $30.06 (Dec 21 close). Mid-cycle unlevered owner earn
 - Why: operating profit ~$40M TTM, flat since 2020 despite ~$90M a year of new-restaurant capex; debt $325M plus ~$690M of leases; ROE ~7%; fails the 20-cent retained test.
 - Would look again: two years of operating profit above ~$75M with debt falling.
 - Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.
+## 2026-12-22 — MGY (Magnolia Oil & Gas) — Watch at $7.65 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $7.65 (20%-a-year price; intrinsic $19.77). Price $21.82 (2026-12-19); ~1.6%/yr expected.
+- Why: disciplined South Texas producer, but a ~$2.5B Q3 2026 deal (new shares ~186M -> ~267M, debt -> $1.94B) not yet seen in a
+  full quarter; profit follows oil; retained test fails.
+- Method: E&P OE (CFO - all capex, before interest) scaled for the deal, ~$720M at mid-cycle oil; EV ~$7.7B; growth 0, exit 7x, MOS 40%.
+- Review on: Q4 2026 results (Feb 2027).
