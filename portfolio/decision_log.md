@@ -5892,3 +5892,9 @@ Watch, buy price $15.42 vs $79.08 (Dec 21 close). Owner earnings ~$950M unlevere
 - Method: EV/owner earnings ~$155M unlevered; EV $1.43B = 9.3x; growth 0%/1%, exit 8x, MOS 35%.
 - Review on: Q4 2026 results (Feb 2027).
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+## 2026-12-22 — BF-B (Brown-Forman) — Watch at $10.47 (Duet)
+- Decision: Watch. Buy price $10.47 vs $27.28 (Dec 21 close); ~2% a year at today's price; intrinsic ~$18.
+- Why: high-return brands, modest debt, 43 years of dividend raises; but sales and profit shrinking, fails 20c test (-11.4c), spirits slump.
+- Method: unlevered owner earnings ~$820M, EV/OE 18x, growth 1% then 3%, exit 15x, MOS 30%.
+- Review on: Q3 FY2027 results (Mar 2027).
+- Plain-English doc: TODO (Doc limit).
