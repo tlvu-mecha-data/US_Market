@@ -58,3 +58,7 @@ and competition is fierce. It traded as low as $62.39 in the last year. Review o
 ## Sources
 
 - Webull annual statements 2021–25, quarterly Q4 2025–Q3 2026, balance sheet 30 Sep 2026; price snapshot 22 Dec 2026 (prior close).
+
+## Annual-report check (2026-12-22)
+
+Checked against the FY2025 annual results (same figures as the 20-F): revenue $22.9B, operating profit $1.99B after $625M stock pay, net income $1.61B; cash $4.16B and short-term investments $6.41B, restricted cash $2.26B left out; convertible notes $1.05B (all due within a year) and other borrowings $0.79B; diluted shares 638M for FY2025 vs 630M at Q3 2026. Owner earnings use TTM operating profit $2.48B x 0.75 with interest left out, and $4B of cash is held back for the Monee lending book. Buy price $55.06 held.

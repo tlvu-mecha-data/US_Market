@@ -10440,3 +10440,6 @@ Checked against Q3 2026 results: profit pace above our normal EPS; P/B method un
 Checked against the 3Q26 BMV filing: cash Ps.3.95B (not 5.1B), shares match. Buy price $56.07 → $55.22.
 ## 2026-12-22 — AFYA — Watch to Too hard (Duet, filing check)
 Afya agreed on Sep 23 2026 to merge into Yduqs (6.408347 Yduqs shares per Afya share; B3-only listing; Nasdaq delisting; ineligible US holders cashed out via a post-closing sale; antitrust approval pending). Was Watch at $10.28 vs $11.76. Source: merger release (Business Wire, Sep 23 2026).
+
+## 2026-12-22 — SE — annual-report check (Duet)
+- Checked against the FY2025 annual results (same figures as the 20-F): revenue $22.9B, operating profit $1.99B after $625M stock pay, net income $1.61B; cash $4.16B and short-term investments $6.41B, restricted cash $2.26B left out; convertible notes $1.05B (all due within a year) and other borrowings $0.79B; diluted shares 638M for FY2025 vs 630M at Q3 2026. Owner earnings use TTM operating profit $2.48B x 0.75 with interest left out, and $4B of cash is held back for the Monee lending book. Buy price $55.06 held.
