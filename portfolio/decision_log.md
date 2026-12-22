@@ -5821,3 +5821,10 @@ Watch, buy price $25.81 vs $42.06 (Dec 21 close). Combined with Coterra (closed 
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-22 — SMPL (Simply Good Foods) — Watch at $6.29 (Duet mid/small lane)
 - Price $12.98 (close 2026-12-21); ~5%/yr. $364m FY2026 write-downs; Atkins down ~23%/yr; FY2027 sales guided −13% to −17% [Reference]. EV ~12x lowered owner earnings ~$115m.
+## 2026-12-22 — TKR (Timken) — Watch at $52.64 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $52.64 (20%-a-year price; intrinsic $98.71). Price $108.13 (2026-12-19); ~6.3%/yr expected.
+- Why: bearings and power transmission, ~14% margin before one-offs; revenue flat since 2022, net income lower despite deals;
+  retained test fails (0.4c); ROE ~13.6%; $1.9B debt.
+- Method: EV/owner earnings ~$560M; EV ~$9.2B = ~16.5x; growth 4%, exit 14x, MOS 35%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).
