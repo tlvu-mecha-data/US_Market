@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SPSC"
+name: "SPS Commerce, Inc."
+industry: "software"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # cloud network that passes orders, invoices and shipping notices between retailers and their suppliers
+                           # (EDI); sticky; growth slowed in 2026; buys smaller rivals
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and balance sheets (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Q2 2026 had a $23M one-off charge, excluded. Acquired-intangible amortization ~$40M/yr added back (several acquisitions 2023-25, e.g. Carbon6). No debt; buybacks ($150M in 2026)."
+
+market:
+  price: 75.94             # Webull intraday 2026-12-22 (52-week range $49.04-$96.54)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 36.2   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 153.8
+  short_term_investments: 29.7
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 385.3, net_income: 44.6, dividends: 0, buybacks_net: 20.4, equity_end: 484.3, d_and_a: 10.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 450.9, net_income: 55.1, dividends: 0, buybacks_net: 43.2, equity_end: 537.1, d_and_a: 11.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 536.9, net_income: 65.8, dividends: 0, buybacks_net: 0, equity_end: 667.5, d_and_a: 16.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 637.8, net_income: 77.1, dividends: 0, buybacks_net: 0, equity_end: 854.7, d_and_a: 23.5, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 751.5, net_income: 93.3, dividends: 0, buybacks_net: 78.2, equity_end: 973.9, d_and_a: 37.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 130 # UNLEVERED. Operating profit TTM $108M + $23M one-off = ~$131M + acquired amortization ~$40M = ~$171M
+                                 # x (1 - 24% tax) = ~$130M; capex + capitalized software ~ depreciation [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.08               # [Inference] revenue +19%/yr 2020-25 (part bought); ~+6% y/y Q3 2026
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.7              # buybacks; small acquisitions
+  holding_years: 5
+  exit_ev_oe: 16                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

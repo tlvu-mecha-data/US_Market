@@ -5122,3 +5122,8 @@ Watch, buy price $40.47 vs $114.75 (Dec 21 close). BVPS $70.88, ROE ~8.8%, 2026 
 - Price $36.06 (Webull close 2026-12-19). Owner earnings ~$620m before interest, EV/OE ~17x. Expected ~7.8%/yr.
 - Cash flow per share +11%/yr 2020-25 but mostly from share-funded buying; TTM GAAP loss from write-downs (TODO check).
 - Main risk: falling Southern California industrial rents. Write-up: industries/real_estate/REXR/.
+
+## 2026-12-22 — SPSC (SPS Commerce) — Watch, buy price $46.88 (Duet)
+- Price $75.94 (Webull 2026-12-22). Owner earnings ~$130M unlevered [Inference]; EV ~$2.6B = ~20x. Growth 8%/6%, exit 16x, MOS 30%: intrinsic $75, ~7%/yr expected.
+- ROE ~11.5%; 20-cent test passes (27 cents). Main risk: growth slowed to ~6% in 2026; past growth partly bought.
+- Write-up: `industries/software/SPSC/`.
