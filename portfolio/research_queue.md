@@ -559,46 +559,6 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T38 | TTD | internet_platforms | see industry | Duet | open | S&P 500; no deep dive yet; Trade Desk, Inc. | 2026-12-22 |
 | T39 | CRDO | semiconductors | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
 | T40 | HUBS | software | see industry | Duet | open | large, not in S&P 500: last; no deep dive yet; HUBSPOT INC | 2026-12-22 |
-| T1 | ~~ORCL~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy price $43.50 (intrinsic $95.93; close $120.98, 28x OE ~$18B, ~3.5%/yr). AI data-centre build: FY2026 capex $55.7B, FCF -$23.7B, debt $145B; 20c ~17c fails; high risk, 40% MOS. `industries/software/ORCL/` | 2026-12-22 |
-| T2 | PLTR | software | see industry | Duet | open | No deep dive yet; Palantir Technologies Inc. | 2026-12-22 |
-| T3 | IBM | software | see industry | Duet | open | No deep dive yet; INTERNATIONAL BUSINESS MACHINES CORP | 2026-12-22 |
-| T4 | AMD | semiconductors | see industry | Duet | open | No deep dive yet; ADVANCED MICRO DEVICES INC | 2026-12-22 |
-| T5 | UBER | internet_platforms | see industry | Duet | open | No deep dive yet; Uber Technologies, Inc | 2026-12-22 |
-| T6 | NOW | software | see industry | Duet | open | No deep dive yet; ServiceNow, Inc. | 2026-12-22 |
-| T7 | SHOP | software | see industry | Duet | open | No deep dive yet; SHOPIFY INC. | 2026-12-22 |
-| T8 | PANW | software | see industry | Duet | open | No deep dive yet; Palo Alto Networks Inc | 2026-12-22 |
-| T9 | CRWD | software | see industry | Duet | open | No deep dive yet; CrowdStrike Holdings, Inc. | 2026-12-22 |
-| T10 | APP | internet_platforms | see industry | Duet | open | No deep dive yet; AppLovin Corp | 2026-12-22 |
-| T11 | INTC | semiconductors | see industry | Duet | open | No deep dive yet; INTEL CORP | 2026-12-22 |
-| T12 | DASH | internet_platforms | see industry | Duet | open | No deep dive yet; DoorDash, Inc. | 2026-12-22 |
-| T13 | CDNS | software | see industry | Duet | open | No deep dive yet; CADENCE DESIGN SYSTEMS INC | 2026-12-22 |
-| T14 | CIEN | tech_hardware | see industry | Duet | open | No deep dive yet; CIENA CORP | 2026-12-22 |
-| T15 | SNOW | software | see industry | Duet | open | No deep dive yet; Snowflake Inc. | 2026-12-22 |
-| T16 | RBLX | media_entertainment | see industry | Duet | open | No deep dive yet; Roblox Corp | 2026-12-22 |
-| T17 | STX | tech_hardware | see industry | Duet | open | No deep dive yet; Seagate Technology Holdings plc | 2026-12-22 |
-| T18 | ADSK | software | see industry | Duet | open | No deep dive yet; Autodesk, Inc. | 2026-12-22 |
-| T19 | MRVL | semiconductors | see industry | Duet | open | No deep dive yet; Marvell Technology, Inc. | 2026-12-22 |
-| T20 | ROP | software | see industry | Duet | open | No deep dive yet; ROPER TECHNOLOGIES INC | 2026-12-22 |
-| T21 | SNPS | software | see industry | Duet | open | No deep dive yet; SYNOPSYS INC | 2026-12-22 |
-| T22 | TEL | tech_hardware | see industry | Duet | open | No deep dive yet; TE Connectivity plc | 2026-12-22 |
-| T23 | FTNT | software | see industry | Duet | open | No deep dive yet; Fortinet, Inc. | 2026-12-22 |
-| T24 | WDAY | software | see industry | Duet | open | No deep dive yet; Workday, Inc. | 2026-12-22 |
-| T25 | WDC | tech_hardware | see industry | Duet | open | No deep dive yet; WESTERN DIGITAL CORP | 2026-12-22 |
-| T26 | TTWO | media_entertainment | see industry | Duet | open | No deep dive yet; TAKE TWO INTERACTIVE SOFTWARE INC | 2026-12-22 |
-| T27 | GLW | tech_hardware | see industry | Duet | open | No deep dive yet; CORNING INC /NY | 2026-12-22 |
-| T28 | DDOG | software | see industry | Duet | open | No deep dive yet; Datadog, Inc. | 2026-12-22 |
-| T29 | SNDK | tech_hardware | see industry | Duet | open | No deep dive yet; Sandisk Corp | 2026-12-22 |
-| T30 | CRWV | software | see industry | Duet | open | No deep dive yet; CoreWeave, Inc. | 2026-12-22 |
-| T31 | DELL | tech_hardware | see industry | Duet | open | No deep dive yet; Dell Technologies Inc. | 2026-12-22 |
-| T32 | HPE | tech_hardware | see industry | Duet | open | No deep dive yet; Hewlett Packard Enterprise Co | 2026-12-22 |
-| T33 | NET | software | see industry | Duet | open | No deep dive yet; Cloudflare, Inc. | 2026-12-22 |
-| T34 | COHR | tech_hardware | see industry | Duet | open | No deep dive yet; COHERENT CORP. | 2026-12-22 |
-| T35 | EBAY | internet_platforms | see industry | Duet | open | No deep dive yet; EBAY INC | 2026-12-22 |
-| T36 | MCHP | semiconductors | see industry | Duet | open | No deep dive yet; MICROCHIP TECHNOLOGY INC | 2026-12-22 |
-| T37 | CSGP | internet_platforms | see industry | Duet | open | No deep dive yet; COSTAR GROUP, INC. | 2026-12-22 |
-| T38 | TTD | internet_platforms | see industry | Duet | open | No deep dive yet; Trade Desk, Inc. | 2026-12-22 |
-| T39 | CRDO | semiconductors | see industry | Duet | open | No deep dive yet; Credo Technology Group Holding Ltd | 2026-12-22 |
-| T40 | HUBS | software | see industry | Duet | open | No deep dive yet; HUBSPOT INC | 2026-12-22 |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
