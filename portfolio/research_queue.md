@@ -2242,7 +2242,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-188 | ~~FOXF~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-189 | ~~REAL~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 | CDS-190 | ~~CWH~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (leverage) | 2026-12-22 |
-| CDS-191 | SFIX | retail | neutral | Duet | to do | mid/small consumer, no write-up yet | 2026-12-22 |
+| CDS-191 | ~~SFIX~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable earnings) | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
 

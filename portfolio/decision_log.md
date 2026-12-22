@@ -11283,3 +11283,5 @@ Builders FirstSource: still Too hard after a revisit, but now close to a fair pr
 - Price $2.12 (Webull 2026-12-22). Second look: data business whose debt exceeds the value of its cash flow; stays Too hard. Expected n/a.
 - Main risk: falling revenue while $4.1B of debt comes due.
 - Write-up: industries/it_services/CLVT/.
+## 2026-12-22 — SFIX — Too hard (Duet, mid/small consumer)
+SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and sales lower than five years ago. Not valued. Source: Webull. Details: industries/retail/SFIX/.
