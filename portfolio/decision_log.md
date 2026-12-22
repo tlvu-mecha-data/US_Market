@@ -2725,3 +2725,15 @@ Format:
   Q3 2026 8-K.
 - Review on: Q4 2026 results (Feb 2027): 2027 outlook, enrollment; buy below $48.69.
 - Plain-English doc: https://claude.ai/artifact/PuU87xS3NVnQEBP1STiPFW
+
+## 2026-12-22 — ICFI (ICF International) — Watch at $36.41 (Duet)
+
+- Decision: Watch. Buy price $36.41 (20%-a-year price with an 11x exit; intrinsic $92.94 less 30% is $65.06). Price $78.35
+  (2026-12-21); ~6%/yr expected (~9% at 13x).
+- Why: government and utility-program consultant; backlog $3.5B, adj. EBITDA ~11.3%, non-GAAP EPS guide $7.10. But federal work
+  shrinking after 2025 cancellations, 2026 revenue ~flat ($1.87B), ROE ~10% (acquisition goodwill), per-share 20c fails (~6-9c;
+  tool 21.5c on total profit), debt $372M.
+- Method: EV/owner earnings ~$145M unlevered; EV $1.78B = 12.3x; growth 3% then 4%, 60% paid out, exit 11x, MOS 30%. Webull
+  FY2019-25 + Q3 2026 8-K.
+- Review on: FY2026 results (Feb 2027), federal awards; buy below ~$36.
+- Plain-English doc: https://claude.ai/artifact/RynoKyXcqt6FmoLy5jDt2Z

@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ICFI"
+name: "ICF International, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # ~41% US federal revenue (2025 cancellations, slower new bids); commercial is mostly utility energy-efficiency programs; moderate debt; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2025 and quarters Q4 2025-Q3 2026; Q3 2026 results and FY2026 guidance from ICF's 8-K ex. 99.1 (Nov 5, 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $470.5M (+1.1%), net income $31.7M, EPS $1.76 (non-GAAP $1.98), adj. EBITDA $54.2M (11.5%). 9M 2026: revenue $1,382.5M (-3.3%), adj. EBITDA $156.4M (11.3%), EPS $4.36 (non-GAAP $5.34), stock pay $13.3M, buybacks $33.1M. Mix Q3: US federal 40.7% (-3.5% YoY), state/local 18.7% (+7.6%), international govt 6.9% (+12%), commercial 33.8% (+1.5%; ~89% energy). Backlog $3.5B (funded $1.8B), TTM book-to-bill 1.11, pipeline $8.2B. FY2026 guide: revenue ~flat vs 2025, GAAP EPS ~$5.95, non-GAAP $7.10, CFO $135-150M. Debt $372.1M (30 Sep 2026). Dividend $0.14/qtr."
+
+market:
+  price: 78.35             # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 18.06  # Q3 2026 diluted average (Webull); 17.94M outstanding
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 372
+  lease_liabilities: 0     # office leases left out: rent is inside owner earnings. TODO: amount from the 10-K
+  cash: 5
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 1479, net_income: 69, dividends: 11, buybacks_net: 20, equity_end: 715, d_and_a: 28, capex: 27, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2020, revenue: 1507, net_income: 55, dividends: 11, buybacks_net: 32, equity_end: 747, d_and_a: 34, capex: 18, sbc: , interest_expense: 14, other_adjustments: 0}
+  - {year: 2021, revenue: 1553, net_income: 71, dividends: 11, buybacks_net: 23, equity_end: 803, d_and_a: 32, capex: 20, sbc: , interest_expense: 10, other_adjustments: 0}
+  - {year: 2022, revenue: 1780, net_income: 64, dividends: 11, buybacks_net: 24, equity_end: 853, d_and_a: 50, capex: 24, sbc: , interest_expense: 23, other_adjustments: 0}
+  - {year: 2023, revenue: 1963, net_income: 83, dividends: 11, buybacks_net: 24, equity_end: 918, d_and_a: 61, capex: 22, sbc: , interest_expense: 34, other_adjustments: 0}
+  - {year: 2024, revenue: 2020, net_income: 110, dividends: 11, buybacks_net: 53, equity_end: 982, d_and_a: 53, capex: 21, sbc: , interest_expense: 30, other_adjustments: 0}
+  - {year: 2025, revenue: 1873, net_income: 92, dividends: 10, buybacks_net: 60, equity_end: 1028, d_and_a: 58, capex: 22, sbc: , interest_expense: 29, other_adjustments: 0}
+  # buybacks_net 2020-25 = change in treasury stock (Webull); 2019 estimated [Inference]
+
+assumptions:
+  normalized_owner_earnings: 145   # UNLEVERED, after stock pay (not added back in ICF's adj. EBITDA). 2026E adj. EBITDA ~$210M (11.3% x ~$1.87B)
+                                   # less capex ~$22M = ~$188M pre-tax, ~$143M after 24% tax. Cross-check, CFO - capex + after-tax interest:
+                                   # 2023 ~$156M, 2024 ~$173M, 2025 ~$143M. Use $145M. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                 # [Inference] 2026 revenue flat; TTM book-to-bill 1.11; state/local and international growing, federal shrinking
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.60               # [Fact-based] dividend ~$10M + buybacks ~$45-60M + debt paydown; past cash also went to acquisitions
+  holding_years: 5
+  exit_ev_oe: 11                   # [Inference] government/utility consultant; ~12.3x today
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
