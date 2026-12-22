@@ -11751,3 +11751,7 @@ Marriott Vacations. Q3 2026 release splits corporate debt ($2,977M) from securit
 ## 2026-12-22 — STGW — second look, stays Too hard (Duet)
 
 - Stagwell: TTM GAAP earnings $0.04 a share vs price $10.73 (P/E ~290) with heavy acquisition debt. Profits too thin to value. Stays Too hard. Source: Webull quarters and latest balance sheet.
+## 2026-12-22 — WRB — filing check (Duet)
+
+- Buy $47.88 held; Q3 2026 book $25.87 and operating ROE 18.8% match our inputs.
+

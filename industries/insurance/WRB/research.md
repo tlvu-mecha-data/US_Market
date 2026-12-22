@@ -36,3 +36,9 @@ Social inflation in liability lines (reserve charges), softening E&S prices from
 
 ## 6. Decision
 **Watch, buy price $47.88.** Top-quality underwriter; price high because of the Mitsui Sumitomo buying.
+
+## Filing check (2026-12-22, Duet)
+
+- [Fact] Q3 2026 results (InsuranceNewsNet copy of the release): net income $1.14 a diluted share, operating income $1.17 ($456.5M); return on equity 18.4%, operating 18.8%; book value $25.87 a share; combined ratio 90.8% (88.1% before catastrophes and prior years); catastrophe losses $85.9M; $435.1M of buybacks and $728.6M returned to owners year to date.
+- [Inference] Our inputs match: book $25.87, normalised EPS $4.60 (Q3 x 4 = $4.68), ROE 19%.
+- Result: buy price **$47.88 held**; ~9.7% a year at $72.69. Still Watch.
