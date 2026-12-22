@@ -8123,3 +8123,6 @@ Too hard (hard to understand). Brookfield Infrastructure Partners: Q3 2026 FFO $
 
 ## 2026-12-22 — SBS — Watch, buy price $1.69 (Duet, large industrials/materials/energy/utilities lane)
 Watch, buy price $1.69 vs $4.91 (Dec 21 close, per ADR). P/B-ROE: BVPS $2.578, recurring ROE 12%, EPS ~$0.30, growth 7%/yr, exit 1.5x book, MOS 35%, discount 12%. Intrinsic $2.60. Expected ~5.0%/yr. 3Q26 adjusted EBITDA +14%, capex R$12B in 9M.
+## 2026-12-22 — GLP — Watch $5.08 vs $43.42; ~13x owner earnings; ~5%/yr mostly payout; pays out more than it earns
+- Biggest risk: debt ~$1.6B; shrinking fuel demand
+- Write-up: see the company folder (Duet mid/small cap lane).

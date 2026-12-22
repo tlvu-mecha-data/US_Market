@@ -938,7 +938,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, ten lan
 | IMS-158 | ~~NWN~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $18.52 (price $47.45, ~5%/yr) | 2026-12-22 |
 | IMS-159 | ~~CWT~~ | utilities | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $15.83 (price $47.41, ~5%/yr) | 2026-12-22 |
 | IMS-160 | ~~LMB~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $24.36 (price $57.80, ~4%/yr) | 2026-12-22 |
-| IMS-161 | GLP | energy | neutral | Duet | in progress | Mid/small cap lane, no deep dive yet: GLOBAL PARTNERS LP, public float $1.5B | 2026-12-22 |
+| IMS-161 | ~~GLP~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.08 (price $43.42, ~5%/yr) | 2026-12-22 |
 
 ## Duet lane: S&P 400 and small cap tech and communication companies with no deep dive yet (added 2026-12-22)
 

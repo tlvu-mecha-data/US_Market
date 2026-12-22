@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. USD millions; price USD/unit; units millions diluted.
+# OE basis: [Inference] mid-cycle operating profit ~260 (2021-25: 142, 460, 244, 251, 232; last four quarters 354), partnership so
+# little tax (tax 0) - preferred and general-partner payouts ~26 a year - stock pay ~5 = ~230. Capex ~90-105 vs D&A ~140, so
+# depreciation covers upkeep.
+ticker: GLP
+name: Global Partners LP
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, 2026 quarters and Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Distributes gasoline, diesel and heating oil from Northeast terminals
+  and runs ~1,600 gas stations and convenience stores [Reference]. A partnership; pays out more than it earns (distribution $3.01 in
+  2025 vs EPS $2.11) [Fact]. Preferred units and general-partner payouts take ~26 a year [Fact/Inference]. Fuel use may shrink with
+  electric cars [Inference].
+market:
+  price: 43.42
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 34.1
+balance_sheet:
+  short_term_debt: 99
+  long_term_debt: 1379
+  lease_liabilities: 124
+  cash: 22
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 13248, net_income: 45, dividends: 78, buybacks_net: 0, equity_end: 550, d_and_a: 100, capex: 60, sbc: 0}
+- {year: 2022, revenue: 18878, net_income: 341, dividends: 82, buybacks_net: 0, equity_end: 800, d_and_a: 105, capex: 70, sbc: 0}
+- {year: 2023, revenue: 16492, net_income: 128, dividends: 145, buybacks_net: 4, equity_end: 780, d_and_a: 110, capex: 89, sbc: 0}
+- {year: 2024, revenue: 17164, net_income: 83, dividends: 122, buybacks_net: 85, equity_end: 680, d_and_a: 140, capex: 103, sbc: 0}
+- {year: 2025, revenue: 18561, net_income: 72, dividends: 127, buybacks_net: 23, equity_end: 640, d_and_a: 143, capex: 91, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 230
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.01
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
