@@ -8106,3 +8106,7 @@ Too hard (regulation / policy). Ecopetrol: Colombian state ~88.5%; government ha
 
 ## 2026-12-22 — BIP — Too hard (Duet, large industrials/materials/energy/utilities lane)
 Too hard (hard to understand). Brookfield Infrastructure Partners: Q3 2026 FFO $717M ($0.91/unit, +10%), 9M FFO $2.70/unit; but GAAP net income to limited partners -$121M in 9M 2026 (-$0.31/unit); corporate debt $5.3B on top of large non-recourse asset-level debt; distributions to the Brookfield GP $264M in 9M; ~$1.5B of asset sales in 2026; corporate simplification closed Nov 19, 2026. 791.8M fully diluted units x $47.83 (Dec 21) ≈ $37.9B, ~18x FFO after an assumed ~15% maintenance and GP fees (~$2.6/unit). As with Brookfield Corporation (too hard 2026-12-21), the value can only be judged from the company's own FFO measure. Sources: Q3 2026 6-K (sec.gov), Q3 release (Finviz).
+## 2026-12-22 — WB (Weibo) — Watch (price under buy price only if its investments hold value), buy price $5.51 (Duet)
+- Price $5.27 (Webull 2026-12-22). Owner earnings ~$225M; EV ~$0.6B with investments at half book; buy $5.51 (or $2.72 if investments are worth nothing). Expected ~26%/yr (0% if investments are worth nothing).
+- Main risk: shrinking ad revenue and investment stakes worth less than their book value.
+- Write-up: industries/internet_platforms/WB/.
