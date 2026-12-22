@@ -9730,3 +9730,6 @@ ZVIA (Zevia PBC). Too hard: Losses every year since listing; sales flat since 20
 
 ## 2026-12-22 — LFVN — Watch, buy price $1.56 (Duet, loss-making staples pass)
 LFVN (LifeVantage). Buy $1.56 vs $3.21, expected ~-4%/yr. Small debt-free direct seller; owner earnings ~$2.5M, EV ~$33M (13x); sales down ~20% in Q1 FY2027. Source: Webull. Details: industries/food_household/LFVN/.
+
+## 2026-12-22 — SOWG — Too hard (Duet, loss-making staples pass)
+SOWG (Sow Good Inc.). Too hard: No revenue in 2024-25; losses; negative book value. Not valued. Source: Webull. Details: industries/food_household/SOWG/.

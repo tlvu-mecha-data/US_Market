@@ -749,3 +749,4 @@ by the screening code; move one here when a person has looked at it.
 | BHR | real_estate | 2026-12-22 | hotel REIT, heavy losses | Braemar Hotels & Resorts (luxury resort hotels, managed by Ashford): $1.84, P/B 0.64, EPS TTM -$4.14, ~$0.13B. Webull snapshot 2026-12-22 (Duet small-cap lane). | no revisit planned |
 | MED | food_household | 2026-12-22 | business | Sales down ~80% since 2022 and still losing money; trades below its ~$173M cash, but value depends on what management does with it (Duet). Details: `industries/food_household/MED/` | revisit if sales stabilise or cash is returned |
 | ZVIA | beverages | 2026-12-22 | losses | Losses every year since listing; sales flat since 2022 (Duet). Details: `industries/beverages/ZVIA/` | revisit after a profitable year |
+| SOWG | food_household | 2026-12-22 | no business | No revenue in 2024-25; losses; negative book value (Duet). Details: `industries/food_household/SOWG/` | revisit if a new business appears |
