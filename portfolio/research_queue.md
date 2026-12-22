@@ -1346,8 +1346,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-70 | ~~HGV~~ | restaurants_leisure | neutral | Duet | done | Too hard: timeshare lender, $7.8B debt, deals; FCF below buybacks | 2026-12-22 |
 | CDS-71 | ~~BBWI~~ | retail | neutral | Duet | done | Watch: buy $6.43 vs $13.92; ~11.7%/yr, $3.4B debt, margin pressure | 2026-12-22 |
 | CDS-72 | ~~PATK~~ | autos | headwind | Duet | done | Too hard: pending LCI merger (as LCII); standalone ref ~$17 vs $78.31 | 2026-12-22 |
-| CDS-73 | SONO | tech_hardware | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Sonos (home speakers) | 2026-12-22 |
-| CDS-74 | WWW | apparel_luxury | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Wolverine World Wide (Merrell, Saucony) | 2026-12-22 |
+| CDS-73 | ~~SONO~~ | tech_hardware | neutral | Duet | done | Watch: buy $6.98 vs $20.88; about -6%/yr, uneven profits | 2026-12-22 |
+| CDS-74 | WWW | apparel_luxury | neutral | Duet | in progress | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Wolverine World Wide (Merrell, Saucony) | 2026-12-22 |
 | CDS-75 | EYE | retail | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: National Vision (eyeglass stores) | 2026-12-22 |
 | CDS-76 | CBRL | restaurants_leisure | neutral | Duet | to do | Next group (added 2026-12-22, coordinator note): US-listed, profitable, over ~$0.2B, not in queue: Cracker Barrel | 2026-12-22 |
 

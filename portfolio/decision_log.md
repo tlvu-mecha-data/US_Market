@@ -6952,3 +6952,11 @@ Watch, buy price $135.14 vs $228.43 (Dec 21 close). Unlevered owner earnings ~$6
 - Why: ROE ~9%, 0.86x book; ~9.5% a year.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+
+
+## 2026-12-22 — SONO (Sonos): Watch at $6.98
+
+- Decision: **Watch**, buy price $6.98 (intrinsic $10.73 less 35%; 20%/yr price $7.66). Price $20.88 (Dec 21 close), about -6%/yr expected.
+- Why: no debt and back to profit in FY2026 ($90M), but losses FY2023-25, flat sales since 2020, EV ~34x normalized owner earnings.
+- Main risk: uneven hardware profits; strong rivals.
+- Lean pass on Webull numbers; 10-K not read. Plain-English doc: pending.

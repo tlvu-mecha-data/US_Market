@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SONO"
+name: "Sonos, Inc."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # wireless home speakers and soundbars, sold through retailers and online [Reference]; losses in 3 of the last
+                           # 6 years; 2024 app redesign upset customers and the CEO left [Reference]
+tailwind: neutral          # [Inference]
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2026 (fiscal years end ~Oct 1) and balance sheet FY2025-26; Webull price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). FY2026 (to Oct 3, 2026) back to profit: operating profit $90M after stock-based pay, plus $7.5M one-off charges. Losses FY2023-25 (Webull). No debt; cash and investments $227M. Buybacks ~$470M FY2022-26 (Webull). Low tax rate (past losses) [Inference]."
+
+market:
+  price: 20.88             # Webull close 2026-12-21 (pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 122.3  # FY2026 diluted average
+
+balance_sheet:
+  period: "FY2026 (3 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 178
+  short_term_investments: 49
+  operating_cash_needed: 75   # [Inference]
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2025, revenue: 1443, net_income: -61, dividends: 0, buybacks_net: 102, equity_end: 355, d_and_a: 62, capex: 29, sbc: , interest_expense: 0, other_adjustments: 33}
+  - {year: 2026, revenue: 1547, net_income: 90, dividends: 0, buybacks_net: 122, equity_end: 388, d_and_a: 47, capex: 22, sbc: , interest_expense: 0, other_adjustments: 7}
+
+assumptions:
+  normalized_owner_earnings: 70    # UNLEVERED [Inference]. Operating profit before one-offs ranged -$35M to +$159M FY2020-26 (FY2026 $97M);
+                                   # use ~$75M x 0.80 (low tax) = $60M + D&A ~$47M - capex ~$30M, less a cushion; already after stock pay.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.20
+  growth_1_5: 0.06                 # [Inference]
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.90               # no dividend; buybacks
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
