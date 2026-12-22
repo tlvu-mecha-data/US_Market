@@ -913,6 +913,22 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M65 | ~~CLS~~ | tech_hardware | see industry | Duet | done | Watch, buy $99.70 vs $224.70 (~-2%/yr) | 2026-12-22 |
 | M66 | ~~FLEX~~ | tech_hardware | see industry | Duet | done | Watch, buy $21.83 vs $83.48 (~-5%/yr) | 2026-12-22 |
 | M67 | ~~ALAB~~ | semiconductors | see industry | Duet | done | Watch, buy $91.80 vs $206.28 (~3%/yr) | 2026-12-22 |
+| M68 | MH | media_entertainment | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; McGraw Hill, Inc., $2.48B | 2026-12-22 |
+| M69 | ADEA | telecom_cable | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Adeia Inc., $1.93B | 2026-12-22 |
+| M70 | ZD | telecom_cable | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; ZIFF DAVIS, INC., $1.68B | 2026-12-22 |
+| M71 | RDVT | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Red Violet, Inc., $1.15B | 2026-12-22 |
+| M72 | EVER | internet_platforms | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; EverQuote, Inc., $1.02B | 2026-12-22 |
+| M73 | OSPN | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; OneSpan Inc., $0.99B | 2026-12-22 |
+| M74 | TASK | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; TaskUs, Inc., $0.92B | 2026-12-22 |
+| M75 | VISN | tech_hardware | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Vistance Networks, Inc., $0.91B | 2026-12-22 |
+| M76 | UPWK | internet_platforms | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; UPWORK, INC, $0.90B | 2026-12-22 |
+| M77 | MITK | tech_hardware | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; MITEK SYSTEMS INC, $0.80B | 2026-12-22 |
+| M78 | YEXT | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Yext, Inc., $0.72B | 2026-12-22 |
+| M79 | CCSI | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; Consensus Cloud Solutions, Inc., $0.63B | 2026-12-22 |
+| M80 | SCHL | media_entertainment | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; SCHOLASTIC CORP, $0.63B | 2026-12-22 |
+| M81 | NRDS | it_services | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; NERDWALLET, INC., $0.52B | 2026-12-22 |
+| M82 | IIIV | software | see industry | Duet | open | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; i3 Verticals, Inc., $0.51B | 2026-12-22 |
+| M-note | — | — | — | Duet | note | Added 2026-12-22 16:30 UTC: profitable small caps ~$0.5-2.5B (Webull). Left to other lanes by sector: DOCS, HSTM, GDRX (health care), SN (consumer), DLX, EBF, LYTS (industrials). Left out as losses on Webull TTM: GTM, AIOT, SSTK, BYRN, ANGI, UNIT. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |
