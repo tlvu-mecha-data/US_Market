@@ -5940,3 +5940,10 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
   gains, China e-commerce revenue −5%, VIE/policy risk.
 - Reference: ~$11B owner-earnings stand-in, EV ~$152B (~14x), intrinsic ~$91, 20%-a-year price ~$50.54.
 - Revisit when capex peaks and FCF turns positive. Research: `industries/internet_platforms/BABA/`.
+## 2026-12-22 — ST (Sensata Technologies) — Watch at $15.54 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $15.54 (20%-a-year price; intrinsic $32.69). Price $37.70 (2026-12-19); ~5.3%/yr expected.
+- Why: vehicle and industrial sensors, ~16% margin before one-offs; revenue shrinking, ~$960M of write-downs 2023-25, $2.4B debt;
+  retained test fails.
+- Method: EV/owner earnings ~$505M; EV ~$7.4B = ~14.7x; growth 3%, exit 12x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

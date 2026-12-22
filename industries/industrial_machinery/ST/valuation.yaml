@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 586 + one-off costs 29 = ~615 (16% margin) x (1-0.24) = ~467 + deal amortisation
+# ~65 (Webull dna line) - stock pay ~25 (est.) = ~505. Capex (~130) below depreciation (~175); maintenance set to depreciation.
+ticker: ST
+name: Sensata Technologies Holding plc
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Sensors and electrical protection parts mostly for cars, trucks and
+  off-road machines, plus industrial and aerospace [Reference]. Large one-off write-downs in 2023-25 (~$960M in total) after
+  electric-vehicle and other deals disappointed [Fact]. Debt 2,413 vs cash 553 at Q3 2026.
+market:
+  price: 37.70
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 147
+balance_sheet:
+  short_term_debt: 3
+  long_term_debt: 2393
+  lease_liabilities: 17
+  cash: 553
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2020, revenue: 3046, net_income: 164, dividends: 0, buybacks_net: 20, equity_end: 3100, d_and_a: 255, capex: 107, sbc: 0}
+- {year: 2021, revenue: 3821, net_income: 364, dividends: 0, buybacks_net: 22, equity_end: 3450, d_and_a: 259, capex: 144, sbc: 0}
+- {year: 2022, revenue: 4029, net_income: 311, dividends: 51, buybacks_net: 269, equity_end: 3400, d_and_a: 281, capex: 150, sbc: 0}
+- {year: 2023, revenue: 4054, net_income: -4, dividends: 72, buybacks_net: 83, equity_end: 3200, d_and_a: 307, capex: 185, sbc: 0}
+- {year: 2024, revenue: 3933, net_income: 128, dividends: 72, buybacks_net: 64, equity_end: 3000, d_and_a: 313, capex: 159, sbc: 0}
+- {year: 2025, revenue: 3705, net_income: 31, dividends: 70, buybacks_net: 121, equity_end: 2850, d_and_a: 256, capex: 131, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 505
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
