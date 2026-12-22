@@ -9490,3 +9490,5 @@ ENLT (Enlight Renewable Energy, solar, wind and storage in Israel, Europe and th
 ## 2026-12-22 — MDRR — Too hard (Duet)
 - MDRR: Too hard. Tiny REIT whose profit came from selling buildings.
 - Revisit: no revisit planned.
+## 2026-12-22 — NUS — Too hard (Duet, loss-making staples pass)
+NUS (Nu Skin). Too hard: sales $2.70B (2021) to $1.32B (last 4 quarters), still falling ~11%/yr; operating profit near zero before one-time items; $187M tax charge Q2 2026. Reference intrinsic $2.37, 20%-a-year price $0.40 vs $5.20. Source: Webull. Details: industries/food_household/NUS/.

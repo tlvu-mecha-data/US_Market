@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "NUS"
+name: "Nu Skin Enterprises, Inc."
+industry: "food_household"
+type: operating
+status: too_hard
+too_hard_reason: "Sales halved since 2021 and still falling ~11% a year; operating profit near zero before charges; $187M tax charge in Q2 2026; reference intrinsic $2.37 vs $5.20"
+risk: high                 # direct-selling sales halved since 2021, China and Asia exposure, write-downs
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2021-2025, quarters Q4 2025-Q3 2026, balance sheets, cash flow, price. 10-K not read (lean pass)"
+notes: "Deep dive 2026-12-22 (Duet, loss-making staples pass; HCS-89 had skipped it). Skin care and nutrition sold through independent distributors (direct selling), mostly in Asia [Reference]. Revenue $2,696M (2021) to $1,485M (2025) and $1,322M over the last four quarters [Fact, Webull]. Operating profit $234M, $111M, $48M, -$152M (after $202M of charges), $242M (including a $151M one-time gain, likely a business sale; Webull shows $205M of other investing inflows) [Fact, Webull]. 2026: Q1 $4.0M, Q2 -$59.3M after $78.9M of charges plus a $187M tax charge, Q3 $5.1M [Fact, Webull]. Debt $204M, cash $167M (Sep 2026). Dividend cut from $1.56 (2023) to $0.24 a share."
+
+market:
+  price: 5.195             # Webull 2026-12-22 intraday
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 48.7   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 20.0
+  long_term_debt: 183.7
+  lease_liabilities: 0
+  cash: 166.6
+  short_term_investments: 0
+  operating_cash_needed: 50    # [Inference] cash held across ~40 countries
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2695.7, net_income: 147.3, dividends: 76.3, buybacks_net: 66.6, equity_end: 912.8, d_and_a: 76.3, capex: 68.6, sbc: , interest_expense: 11.0, other_adjustments: 0}
+  - {year: 2022, revenue: 2225.7, net_income: 104.8, dividends: 77.0, buybacks_net: 43.0, equity_end: 897.3, d_and_a: 72.5, capex: 59.1, sbc: , interest_expense: 13.5, other_adjustments: 0}
+  - {year: 2023, revenue: 1969.1, net_income: 8.6, dividends: 77.6, buybacks_net: 8.5, equity_end: 822.0, d_and_a: 70.9, capex: 58.5, sbc: , interest_expense: 25.6, other_adjustments: 19.8}
+  - {year: 2024, revenue: 1732.1, net_income: -146.6, dividends: 11.9, buybacks_net: 2.1, equity_end: 651.5, d_and_a: 69.8, capex: 41.6, sbc: , interest_expense: 26.4, other_adjustments: 202.4}
+  - {year: 2025, revenue: 1485.2, net_income: 160.2, dividends: 11.8, buybacks_net: 22.0, equity_end: 805.2, d_and_a: 52.3, capex: 34.3, sbc: , interest_expense: 42.0, other_adjustments: -151.0}
+
+assumptions:
+  normalized_owner_earnings: 25    # UNLEVERED [Inference]. Operating profit before one-time items ~$50M over the last four quarters
+                                   # x 0.70 after tax = $35M, plus D&A ~$50M minus ~$40M upkeep capex, less ~$15M stock-based pay
+                                   # (estimate; TODO: need 10-K), less ~$5M for sales still falling = ~$25M.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: -0.05
+  growth_6_10: 0.00
+  terminal_growth: 0.00
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.80
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
