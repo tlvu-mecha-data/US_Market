@@ -1263,8 +1263,8 @@ Murphy said "Continue" (2026-12-22). Large names listed in the US (incl. foreign
 | 83-17 | ~~BCS~~ | banks | neutral | Duet | done | Large UK bank listed in the US. | 2026-12-22 |
 | 83-18 | ~~LYG~~ | banks | neutral | Duet | done | Large UK bank listed in the US. | 2026-12-22 |
 | 83-19 | ~~MFC~~ | insurance | neutral | Duet | done | Large Canadian life insurer. | 2026-12-22 |
-| 83-20 | NU | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Nu Holdings (Brazil digital bank), $63B | 2026-12-22 |
-| 83-21 | DB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Deutsche Bank, $60B | 2026-12-22 |
+| 83-20 | ~~NU~~ | banks | neutral | Duet | done | Largest Latin American digital bank, US-listed. | 2026-12-22 |
+| 83-21 | DB | banks | neutral | Duet | in progress | Large US-listed, no deep dive yet: Deutsche Bank, $60B | 2026-12-22 |
 | 83-22 | TRI | financial_data_exchanges | neutral | Duet | open | Large US-listed, no deep dive yet: Thomson Reuters, $44B | 2026-12-22 |
 | 83-23 | SLF | insurance | neutral | Duet | open | Large US-listed, no deep dive yet: Sun Life (Canada), $38B | 2026-12-22 |
 | 83-24 | ITUB | banks | neutral | Duet | open | Large US-listed, no deep dive yet: Itau Unibanco (Brazil, ADR) | 2026-12-22 |
