@@ -7626,3 +7626,8 @@ Watch, buy price $16.09 vs $44.89 (Dec 21 close). Mid-cycle unlevered owner earn
 ## 2026-12-22 — ZIP — Too hard (Duet)
 - ZIP: Too hard. Profit came from a one-off gain; revenue halved since 2022.
 - Revisit: Two years of GAAP operating margin above ~10% without one-off gains.
+
+## 2026-12-22 — CBU (Community Financial System) — Watch, buy price $33.23 (Duet)
+- Price $52.70 (Webull close 2026-12-19), TTM EPS $4.43 (11.9x), book $38.77/share (1.36x), 3.6% yield. Expected ~10.3%/yr.
+- Upstate New York bank plus benefits-administration, insurance and wealth fees; ROE ~10%; 20c test fails (~12c).
+- Main risk: slow-growth markets keep returns near 10%. Write-up: industries/banks/CBU/.
