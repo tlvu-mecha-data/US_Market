@@ -7477,3 +7477,7 @@ Watch, buy price $0 (rule gives -$0.41; no price returns 20%/yr) vs $48.26 (Dec 
 - Why: Below buy price ($87.87 vs $95.33), ~22% a year; Kazakhstan and short-report risk.
 - Method: P/B-ROE two-stage, per ADR
 - Review on: next annual results (early 2027).
+## 2026-12-22 — CARS (Cars.com) — Watch, buy price $5.94 (Duet)
+- Price $16.99 (Webull 2026-12-22). Owner earnings ~$90M; EV ~$1.29B (~14x); slow growth. Expected ~4.5%/yr.
+- Main risk: dealers cutting ad spending or moving to CarGurus.
+- Write-up: industries/internet_platforms/CARS/.
