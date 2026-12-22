@@ -7753,3 +7753,6 @@ Watch, buy price $43.64 vs $115.83 (Dec 21 close). Mid-cycle owner earnings ~US$
 - Price $9.20 (Webull 2026-12-22). Owner earnings ~$578M; EV ~$4.6B (~8x); price ~8% above buy. Expected ~16%/yr.
 - Main risk: Chinese rules or the offshore ownership structure; a slowing Chinese economy.
 - Write-up: industries/software/YMM/.
+## 2026-12-22 — EFOR — Watch $9.92 vs $37.51; ~14x owner earnings; ~6.6%/yr; 20c negative (fails)
+- Biggest risk: falling IT staffing demand (AI); $1.39B debt
+- Write-up: see the company folder (Duet mid/small cap lane).

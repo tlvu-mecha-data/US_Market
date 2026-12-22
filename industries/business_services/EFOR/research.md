@@ -1,0 +1,50 @@
+# EFOR — Everforth Inc. (formerly ASGN)
+
+| | |
+|---|---|
+| Industry | business_services (IT consulting and staffing) |
+| Exchange | NYSE [Fact, Webull profile] |
+| Updated | 2026-12-22 |
+| Status | **Watch** |
+| Intrinsic value (USD/share) | $40.14 |
+| Buy price (USD/share) | **$9.92** (20%-a-year price; intrinsic less 30% is $28.10; close $37.51 on 2026-12-19) |
+| Risk / margin of safety | Medium / 30% |
+| ROE on start-of-year equity | ~15% 2022, ~12% 2023, ~10% 2024, ~6% 2025; equity years approximate |
+| $ earned per $1 retained | Negative: EPS fell from $4.33 (2021) to $2.60 (2025) while all profit was kept and spent on buybacks and purchases. Fails |
+
+> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
+> Numbers: Webull annual statements FY2021-2025, quarters to Q3 2026 and Q3 2026 balance sheet [Fact].
+
+## 0. Thesis summary
+
+- **How it makes money:** provides IT consultants and project teams for AI and data, cloud, cybersecurity and business-software work
+  to companies and to US government agencies [Fact, Webull profile].
+- **What is good:** trades below book value (~0.84x); buys back ~4-5% of shares a year; Q3 2026 profit improving (operating profit
+  $57M vs $28M in Q1) [Fact].
+- **What holds it back:** sales down from $4.58B (2022) to ~$3.99B TTM as companies cut IT contractors; AI may reduce demand for
+  staffing; $1.39B of debt; goodwill and intangibles ~$2.86B [Fact/Inference].
+- **Valuation:** owner earnings ~$200M; EV ~$2.8B = ~14x. At 3% growth and a 12x exit: intrinsic $40.14, 20%-a-year price
+  **$9.92**; expected return at $37.51 is ~6.6% a year [Inference].
+
+## 1. Numbers
+
+| Year | Sales $M | Op. profit $M | Net income $M | Diluted EPS |
+|---|---|---|---|---|
+| 2021 | 4,010 | 351 | 232 | 4.33 |
+| 2022 | 4,581 | 410 | 267 | 5.20 |
+| 2023 | 4,451 | 364 | 219 | 4.50 |
+| 2024 | 4,100 | 304 | 175 | 3.83 |
+| 2025 | 3,980 | 230 | 114 | 2.60 |
+| TTM Q3 2026 | 3,987 | 182 | 68 | 1.63 |
+
+[Fact] Webull. The stock ranged $16.90-$54.94 over the past year [Fact].
+
+## 2. Valuation
+
+See valuation.md. If operating profit returns to ~$350M, OE would be ~$290M and the shares ~10x [Inference]. Debt explains most of the
+gap between intrinsic ($40) and the 20%-a-year price ($10) [Inference].
+
+## 3. Verdict
+
+**Watch.** Cheap on book and on a recovery, but profit has fallen four years in a row and AI is a real threat to IT staffing. Buy price
+$9.92; intrinsic less 30% is $28.

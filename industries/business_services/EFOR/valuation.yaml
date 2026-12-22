@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] TTM to Q3 2026 operating profit 182 + one-offs ~31 = ~213 (5.3% of 3,987 sales) x (1-0.27) = ~155
+# + deal amortisation ~66 (est.) - stock pay ~40 (est.) = ~181; FY2022-2023 levels (operating profit ~364-410) would give ~290. ~200 used.
+ticker: EFOR
+name: Everforth Inc. (formerly ASGN)
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2021-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price and profile; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). IT consulting and staffing for companies and the US government (AI and data,
+  cloud, cybersecurity, enterprise software), renamed from ASGN [Fact, Webull profile]. Sales fell from $4.58B (2022) to ~$3.99B TTM.
+  Debt 1,391 vs cash 148; buys back ~4-5% of shares a year, no dividend.
+market:
+  price: 37.51
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 41.1
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1391
+  lease_liabilities: 0
+  cash: 148
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 4581, net_income: 267, dividends: 0, buybacks_net: 0, equity_end: 1800, d_and_a: 90, capex: 0, sbc: 0}
+- {year: 2023, revenue: 4451, net_income: 219, dividends: 0, buybacks_net: 0, equity_end: 1800, d_and_a: 98, capex: 0, sbc: 0}
+- {year: 2024, revenue: 4100, net_income: 175, dividends: 0, buybacks_net: 0, equity_end: 1800, d_and_a: 94, capex: 0, sbc: 0}
+- {year: 2025, revenue: 3980, net_income: 114, dividends: 0, buybacks_net: 0, equity_end: 1820, d_and_a: 112, capex: 0, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
