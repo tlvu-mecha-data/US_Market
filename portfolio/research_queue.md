@@ -716,7 +716,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T117 | ~~RGTI~~ | tech_hardware | see industry | Duet | done | Speculative; losses |  |
 | T118 | ~~SAIL~~ | software | see industry | Duet | done | Software; losses every year |  |
 | T119 | ~~S~~ | software | see industry | Duet | done | Software; losses every year |  |
-| T120 | VRNS | software | see industry | Duet | in progress | Varonis (~$5.7B) |  |
+| T120 | ~~VRNS~~ | software | see industry | Duet | done | Software; losses every year |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 

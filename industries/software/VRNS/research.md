@@ -16,7 +16,7 @@ Varonis sells data security software that finds and locks down sensitive files, 
 Source: Webull (SEC data site blocked). Stock pay not split out (TODO).
 
 ## 3. Retained earnings test
-- Not meaningful: losses. Tool result: ?.
+- Not meaningful: losses. Tool result: n/a.
 
 ## 4. Balance sheet
 - [Fact] Sep 2026: cash and investments $0.94B, convertible debt $0.45B (Webull).

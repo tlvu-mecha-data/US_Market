@@ -7560,3 +7560,6 @@ Watch, buy price $17.74 vs $38.15 (Dec 21 close). Mid-cycle unlevered owner earn
 - Price $37.33 (Webull close 2026-12-19), TTM EPS $5.10 (7.3x), book $36.13/share (1.03x), no dividend. Expected ~11.2%/yr.
 - Mortgage insurer at peak-cycle returns (ROE ~17%), normalized to 12%; 20c test ~17c (fails). Never tested by a downturn.
 - Main risk: a housing downturn or recession. Write-up: industries/insurance/NMIH/.
+## 2026-12-22 — VRNS — Too hard (ref buy $19.49)
+- Biggest risk: losses, dilution
+- Write-up: see the company folder (Duet tech lane).
