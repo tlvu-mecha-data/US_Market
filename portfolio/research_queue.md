@@ -962,9 +962,9 @@ Added 2026-12-22 evening (IMS-162 onward): foreign companies listed in the US in
 | IMS-180 | HBM | materials | neutral | Duet | moved | Moved 2026-12-22: worth over $8B, left to the industrials large lane (it takes foreign names worth $8-15B) | 2026-12-22 |
 | IMS-181 | ~~ASR~~ | transportation | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $60.68 (price $249.72, ~2%/yr) | 2026-12-22 |
 | IMS-182 | ~~TFII~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $35.19 (price $92.65, ~5%/yr) | 2026-12-22 |
-| IMS-183 | EGO | materials | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: Eldorado Gold (Canada), $7.4B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-184 | SSL | materials | headwind | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Sasol (South Africa, chemicals and fuels), $7.3B (Webull 2026-12-22) | 2026-12-22 |
-| IMS-185 | OR | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: OR Royalties (Canada, gold royalties), $6.4B (Webull 2026-12-22) | 2026-12-22 |
+| IMS-183 | ~~EGO~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner, losses 2021-22; no deep dive | 2026-12-22 |
+| IMS-184 | ~~SSL~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: Sasol, ZAR 44B loss FY2024, commodity and rand swings; no deep dive | 2026-12-22 |
+| IMS-185 | OR | materials | neutral | Duet | in progress | Mid/small cap lane, foreign US-listed, no deep dive yet: OR Royalties (Canada, gold royalties), $6.4B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-186 | CPA | transportation | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Copa Holdings (Panama, airline), $6.3B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-187 | BTG | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: B2Gold (Canada), $6.3B (Webull 2026-12-22) | 2026-12-22 |
 | IMS-188 | TFPM | materials | neutral | Duet | to do | Mid/small cap lane, foreign US-listed, no deep dive yet: Triple Flag Precious Metals (Canada, royalties), $6.2B (Webull 2026-12-22) | 2026-12-22 |

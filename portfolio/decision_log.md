@@ -8206,3 +8206,6 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 - Price $16.22 (Webull 2026-12-22). Owner earnings ~$115M; EV ~$0.29B (~2.6x); buyout at $16.25 pins the price. Expected ~0.2% to the deal price.
 - Main risk: the deal locks the price; if it fails, the stock could drop back toward its old ~$9-11 range.
 - Write-up: industries/it_services/DDI/.
+## 2026-12-22 — EGO — Too hard; gold miner, net losses 2021-22, profit rides the gold price ($29.05); no deep dive
+## 2026-12-22 — SSL — Too hard; Sasol lost ZAR 44B in FY2024 after write-downs; oil, chemicals and rand swings ($11.14 ADS); no deep dive
+- Same rule as other commodity producers with losses in recent years (Duet mid/small cap lane, foreign list).
