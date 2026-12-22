@@ -95,6 +95,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SDHC](../industries/homebuilders/SDHC/research.md) | homebuilders | neutral | $6.88 | 2026-12-21 | $11.11 | **$4.56** | 50.9% above | 11.5% | — | -23.4% | EV/OE 10.0x | 2026-12-22 |
 |  | [RGA](../industries/insurance/RGA/research.md) | insurance | neutral | $246.37 | 2026-12-19 | $258.48 | **$162.43** | 51.7% above | 10.0% | 8.6% | 29.3% | P/B 1.38x | 2026-12-22 |
 |  | [LAUR](../industries/business_services/LAUR/research.md) | business_services | neutral | $34.17 | 2026-12-21 | $39.34 | **$22.51** | 51.8% above | 9.3% | 17.8% | — | EV/OE 15.0x | 2026-12-22 |
+|  | [WRB](../industries/insurance/WRB/research.md) | insurance | neutral | $72.69 | 2026-12-22 | $67.98 | **$47.88** | 51.8% above | 9.7% | 20.4% | 28.6% | P/B 2.81x | 2026-12-22 |
 |  | [CI](../industries/healthcare_services/CI/research.md) | healthcare_services | neutral | $253.76 | 2026-12-17 | $374.49 | **$166.95** | 52.0% above | 12.8% | 11.7% | — | EV/OE 12.0x | 2026-12-18 |
 |  | [MKL](../industries/insurance/MKL/research.md) | insurance | neutral | $1,838.85 | 2026-12-19 | $1,726.67 | **$1,208.67** | 52.1% above | 10.5% | 12.4% | 20.5% | P/B 1.22x | 2026-12-22 |
 |  | [LDOS](../industries/it_services/LDOS/research.md) | it_services | neutral | $134.74 | 2026-12-17 | $159.90 | **$87.62** | 53.8% above | 11.6% | 20.6% | 72.2% | EV/OE 14.4x | 2026-12-18 |
@@ -474,6 +475,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [COKE](../industries/beverages/COKE/research.md) | beverages | neutral | $218.85 | 2026-12-21 | $147.67 | **$68.65** | 218.8% above | -1.1% | 43.7% | 42.1% | EV/OE 26.9x | 2026-12-22 |
 |  | [UNP](../industries/transportation/UNP/research.md) | transportation | neutral | $278.78 | 2026-12-17 | $135.89 | **$87.33** | 219.2% above | -0.6% | 45.6% | — | EV/OE 31.2x | 2026-12-18 |
 |  | [CCI](../industries/real_estate/CCI/research.md) | real_estate | neutral | $89.96 | 2026-12-22 | $46.41 | **$28.08** | 220.4% above | 3.3% | 0.1% | -11.3% | EV/OE 22.4x | 2026-12-22 |
+|  | [DUOL](../industries/software/DUOL/research.md) | software | neutral | $177.41 | 2026-12-22 | $92.25 | **$55.35** | 220.5% above | -5.2% | — | — | EV/OE 57.8x | 2026-12-22 |
 |  | [WWD](../industries/aerospace_defense/WWD/research.md) | aerospace_defense | tailwind | $361.25 | 2026-12-17 | $160.57 | **$112.40** | 221.4% above | -2.7% | 18.3% | — | EV/OE 44.4x | 2026-12-18 |
 |  | [LXU](../industries/materials/LXU/research.md) | materials | neutral | $9.95 | 2026-12-21 | $10.67 | **$3.09** | 222.4% above | 2.9% | 13.5% | — | EV/OE 13.7x | 2026-12-21 |
 |  | [WMT](../industries/retail/WMT/research.md) | retail | neutral | $121.66 | 2026-12-21 | $50.05 | **$37.54** | 224.1% above | -2.2% | 19.7% | 64.5% | EV/OE 48.0x | 2026-12-22 |
