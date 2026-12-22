@@ -8055,3 +8055,6 @@ Watch, buy price $6.41 vs $51.44 (Dec 21 close). Unlevered owner earnings ~US$1.
 ## 2026-12-22 — GBX — Watch $20.04 vs $32.17; ~0.63x book; ~14%/yr if profit returns to mid-cycle; valued on book like TRN/GATX
 - Biggest risk: railcar orders keep falling; lease-fleet debt $1.8B
 - Write-up: see the company folder (Duet mid/small cap lane).
+
+## 2026-12-22 — RYAAY — Watch, buy price $32.74 (Duet, large industrials/materials/energy/utilities lane)
+Watch, buy price $32.74 vs $58.31 (Dec 21 close, per ADR). Mid-cycle owner earnings ~$2.15B (PAT ~EUR 1.9B). EV $29B (net cash), 13.5x. Exit 11x, MOS 30%. Intrinsic $61.44. Expected ~4.8%/yr. H1 FY27 PAT EUR 2.15B (-15%) on fuel; EUR 800M buyback from Feb 2027.
