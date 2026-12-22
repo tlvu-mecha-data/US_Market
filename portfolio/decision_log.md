@@ -5968,3 +5968,8 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Price $17.45 (Webull 2026-12-22). Owner earnings ~$150M (2023-25 avg); EV ~$2.27B (~15x). Expected ~3.5%/yr.
 - Patent licensing; lumpy settlements; 2026 revenue below 2025. Main risk: licensees not renewing.
 - Write-up: industries/telecom_cable/ADEA/.
+
+## 2026-12-22 — MTG (MGIC Investment) — Watch, buy price $17.58 (Duet)
+- Price $25.91 (Webull close 2026-12-19), TTM EPS $3.23 (8.0x), book $24.06/share (1.08x). Expected ~10%/yr.
+- Mortgage insurer at peak-cycle returns (ROE ~15%); normalized to 12%. 20c test ~19c, helped by buybacks and benign credit.
+- Main risk: a housing downturn or recession. Write-up: industries/insurance/MTG/.

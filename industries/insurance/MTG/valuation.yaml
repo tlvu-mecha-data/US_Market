@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MTG
+name: MGIC Investment Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: 'TTM EPS $3.23 (8.0x), book $24.06/share (1.08x), dividend ~$0.60 (2.3%). ROE on start-of-year book 10-20% 2016-25, all in a benign housing-credit period with reserve releases (losses only ~20-25%
+  of premiums lately). Huge buybacks: diluted shares 432m (2016) to ~199m (2026). Nearly failed in 2008-11 and needed heavy dilution. Normal ROE 12% to allow for a credit cycle, as for Essent.'
+market:
+  price: 25.91
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 199
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.86
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.48
+- year: 2017
+  revenue: null
+  net_income: 0.95
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.51
+- year: 2018
+  revenue: null
+  net_income: 1.78
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.08
+- year: 2019
+  revenue: null
+  net_income: 1.85
+  dividends: 0.12
+  buybacks_net: null
+  equity_end: 12.41
+- year: 2020
+  revenue: null
+  net_income: 1.29
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 13.88
+- year: 2021
+  revenue: null
+  net_income: 1.85
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 15.18
+- year: 2022
+  revenue: null
+  net_income: 2.79
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 15.82
+- year: 2023
+  revenue: null
+  net_income: 2.49
+  dividends: 0.43
+  buybacks_net: null
+  equity_end: 18.61
+- year: 2024
+  revenue: null
+  net_income: 2.89
+  dividends: 0.49
+  buybacks_net: null
+  equity_end: 20.82
+- year: 2025
+  revenue: null
+  net_income: 3.14
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 23.47
+financial:
+  bvps: 24.06
+  sustainable_roe: 0.12
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35
