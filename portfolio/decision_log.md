@@ -2969,3 +2969,12 @@ Format:
   insurance pricing softening in 2026; 24x EV/OE.
 - Method: EV/owner earnings ~$3.9B (adjusted operating income after tax less bolt-on deals), growth 7%, exit 20x, MOS 25%.
 - Review on: Q4 2026 results (Jan 2027).
+
+## 2026-12-22 — SBUX (Starbucks) — Watch at $39.95 (Duet)
+
+- Price $103.44 (Webull close 2026-12-21). Owner earnings ~$3.75B unlevered (FY2027 guide: non-GAAP op. margin 13.5–14% on ~$37.5B,
+  haircut for recurring restructuring, 25% tax); EV ~$125.5B = ~33x. Growth 8%, 85% paid out, exit 20x, MOS 30% → intrinsic $57.07,
+  buy price $39.95, ~1%/yr expected.
+- Turnaround working (FY2026 comps +6.2%, Q4 +7.2%) but GAAP op. margin 9.7% vs 16–18% in FY2021–23; dividend $2.8B > profit $2.5B;
+  $13.3B debt, negative equity; China 60% sold (net proceeds $2.54B). 20c test n/a (paid out more than earned; EPS below FY2019).
+- Review on: Q1 FY2027 results (late Jan 2027). Research: `industries/restaurants_leisure/SBUX/`.

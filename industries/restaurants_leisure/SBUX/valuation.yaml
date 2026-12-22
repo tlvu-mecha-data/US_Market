@@ -1,0 +1,60 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "SBUX"
+name: "Starbucks Corporation"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # global brand, turnaround under way (comps back to +6%), but margins far below 2019-23 and dividend > earnings; MOS 30%
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2019-FY2026 (fiscal years end late Sep), balance sheet 27 Sep 2026; FY2026 results and FY2027 guidance from Starbucks' 8-K ex. 99.1 (fiscal year ended 27 Sep 2026, sec.gov). SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue $37.9B (+2%), global comps +6.2% (Q4 +7.2%, US Q4 +7.7%), GAAP op. margin 9.7% (non-GAAP 11.9%), EPS $2.21 (non-GAAP $2.72); restructuring/impairments $688.6M; China JV sale: pre-tax gain $536.3M, net proceeds $2,544.2M; capex $1,263.6M; 41,607 stores (32% company-operated). FY2027 guide (53 weeks): revenue ~-1% (China deconsolidated), NA comps ~+4%, non-GAAP op. margin 13.5-14.0%, non-GAAP EPS $3.15-3.25, ~1,200 net new stores. Debt $13.3B, cash+ST inv $3.9B, LT investments $2.1B, equity -$7.7B (27 Sep 2026)."
+
+market:
+  price: 103.44            # USD per share, Webull close 2026-12-21
+  price_date: "2026-12-21"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 1143
+
+balance_sheet:
+  period: "FY2026 year end (27 Sep 2026)"
+  short_term_debt: 1499
+  long_term_debt: 11778
+  lease_liabilities: 0     # TODO: operating lease liabilities (~$9-10B) from the 10-K; left out as rent is in operating costs
+  cash: 3680
+  short_term_investments: 184
+  operating_cash_needed: 0
+  minority_interest: 7
+  non_operating_assets: 2094   # long-term investments (incl. equity-method stakes such as the retained China JV interest) [Inference]
+
+history:
+  - {year: 2020, revenue: 23518, net_income: 928, dividends: 1924, buybacks_net: 1400, equity_end: , d_and_a: 1503, capex: 1484, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 29061, net_income: 4199, dividends: 2119, buybacks_net: -246, equity_end: , d_and_a: 1524, capex: 1470, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 32250, net_income: 3282, dividends: 2263, buybacks_net: 3911, equity_end: , d_and_a: 1529, capex: 1841, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 35976, net_income: 4125, dividends: 2432, buybacks_net: 817, equity_end: , d_and_a: 1450, capex: 2334, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 36176, net_income: 3761, dividends: 2585, buybacks_net: 1159, equity_end: , d_and_a: 1592, capex: 2778, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 37184, net_income: 1856, dividends: 2771, buybacks_net: -77, equity_end: , d_and_a: 1772, capex: 2306, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 37911, net_income: 2527, dividends: 2825, buybacks_net: -66, equity_end: , d_and_a: 1595, capex: 1264, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3750  # UNLEVERED. FY2027 guide: revenue ~$37.5B x non-GAAP op. margin ~13.75% = ~$5.16B; haircut to ~$5.0B
+                                   # for recurring 'one-off' costs (restructuring every year since 2024) x (1 - 25% tax) = ~$3.75B.
+                                   # SBC (~$0.3B) in operating costs. Capex (~$1.3-2.3B) ~= D&A (~$1.6B). [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08                 # [Inference] margin recovery toward 15%+ plus ~3% store growth; 2019-23 op. margin was 16-18%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85               # [Fact-based] dividend $2.49/share (~$2.8B) alone exceeded FY2026 GAAP profit
+  holding_years: 5
+  exit_ev_oe: 20                   # [Inference] restaurant brand; trades ~33x today, 20-25x in normal times [Reference]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

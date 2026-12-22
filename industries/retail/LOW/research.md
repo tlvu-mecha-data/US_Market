@@ -16,6 +16,7 @@
 > Deep dive done in Duet (2026-12-22), lean pass. Fiscal years end late Jan/early Feb (FY2025 = year to 30 Jan 2026). FY2018–25 and
 > quarters to Q3 FY2026 from Webull; Q3 FY2026 details and FY2026 outlook from a summary of the 18 Nov 2026 release [Reference].
 > TODO: check against the Q3 10-Q.
+> Plain-English write-up for Murphy (Claude Doc "Lowe's (LOW) deep dive"): https://claude.ai/artifact/WRzE8DTvjvtXk5BpXdMaJU
 
 ## 0. Thesis summary
 
