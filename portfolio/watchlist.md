@@ -1102,6 +1102,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KEX](../industries/transportation/KEX/research.md) | transportation | neutral | $125.84 | 2026-12-19 | $73.87 | **$36.15** | 248.1% above | -3.2% | 4.7% | — | EV/OE 24.2x | 2026-12-22 |
 |  | [MSI](../industries/tech_hardware/MSI/research.md) | tech_hardware | neutral | $552.97 | 2026-12-17 | $226.57 | **$158.74** | 248.4% above | -3.9% | 460.0% | 72.0% | EV/OE 39.8x | 2026-12-18 |
 |  | [BALL](../industries/materials/BALL/research.md) | materials | neutral | $62.71 | 2026-12-21 | $45.33 | **$17.94** | 249.5% above | 3.4% | 37.2% | 12.6% | EV/OE 19.7x | 2026-12-21 |
+|  | [PAC](../industries/transportation/PAC/research.md) | transportation | tailwind | $222.86 | 2026-12-21 | $95.08 | **$63.68** | 250.0% above | -2.2% | 42.4% | — | EV/OE 31.1x | 2026-12-22 |
 |  | [MTSI](../industries/semiconductors/MTSI/research.md) | semiconductors | tailwind | $265.71 | 2026-12-21 | $116.09 | **$75.46** | 252.1% above | -5.7% | 9.9% | -22.9% | EV/OE 62.5x | 2026-12-22 |
 |  | [AMZN](../industries/internet_platforms/AMZN/research.md) | internet_platforms | tailwind | $259.43 | 2026-12-17 | $124.43 | **$73.28** | 254.0% above | -6.4% | 22.2% | 41.5% | EV/OE 44.4x | 2026-12-18 |
 |  | [CNM](../industries/business_services/CNM/research.md) | business_services | neutral | $37.53 | 2026-12-17 | $33.11 | **$10.58** | 254.9% above | 6.2% | 27.3% | 45.7% | EV/OE 17.8x | 2026-12-18 |

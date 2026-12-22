@@ -8285,3 +8285,6 @@ Pan American Silver (Canada; mines in Mexico, Peru, Bolivia, Argentina, Guatemal
 - Price $3.135 (Webull 2026-12-22). Owner earnings ~$27M; EV ~$0.37B (~13.6x). Expected ~16%/yr.
 - Main risk: slow growth against bigger global rivals, and Brazil currency swings.
 - Write-up: industries/software/VTEX/.
+
+## 2026-12-22 — PAC — Watch, buy price $63.68 (Duet, large industrials/materials/energy/utilities lane)
+Grupo Aeroportuario del Pacifico (Mexico/Jamaica airports, ADS = 10 shares). Buy price $63.68 vs $222.86 (Dec 21 close), expected ~-2%/yr. ~31x owner earnings of ~$503m (run-rate operating profit MXN 20.2B after tax, partners and half of excess capex). May 2026 merger for the last 25% of CBX and the technical-assistance services issued 89.7m new shares (+18%). Q2 2026 traffic -5.6% (Hurricane Melissa, Puerto Vallarta). Medium risk, MOS 30%, exit 17x as ASR.

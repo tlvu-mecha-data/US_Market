@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. USD millions (converted from MXN at 20.06 per USD, the rate used for ASR); price USD per ADS (10 B shares).
+# OE basis: [Inference] run-rate operating profit ~MXN 20.2B (Q2-Q3 2026 ~5.0B a quarter, CBX 100% owned from May 2026)
+# x (1 - 0.28 tax) = ~14.5B - partners' share ~0.55B - required airport investment above depreciation counted as maintenance
+# ~3.9B (2026 capex guide MXN 12.0B vs D&A ~4.2B; half treated as upkeep, as for ASR) = ~10.1B MXN = ~$503m.
+ticker: PAC
+name: Grupo Aeroportuario del Pacifico
+industry: transportation
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-22'
+source: Webull annual statements 2019-2025 and 2026 quarters (MXN), Sep 2026 balance sheet; Q2 2026 report (6-K, via StockTitan) for the CBX merger; Webull close 2026-12-21
+notes: Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Runs 12 Mexican airports (Guadalajara, Tijuana, Los Cabos, Puerto Vallarta...) under concessions to 2048, plus Montego Bay and Kingston (Jamaica). May 2026 merger brought the last 25% of Cross Border Xpress (Tijuana bridge) and the technical assistance services in-house for 89.7m new shares (505m -> 595m); goodwill MXN 30.8B. 2026 guide (revised Q2) traffic -3% to 0%, revenue +7-10%, EBITDA +10-12%, capex MXN 12.0B. Debt MXN 68.3B, cash 23.9B (Sep 2026).
+market:
+  price: 222.86
+  price_date: '2026-12-21'
+  price_source: Webull close
+  diluted_shares_m: 59.5
+balance_sheet:
+  short_term_debt: 967
+  long_term_debt: 2436
+  lease_liabilities: 3
+  cash: 1193
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 131
+  non_operating_assets: 0
+# history: MXN converted at 20.06. Revenue includes IFRIC-12 construction revenue (pass-through). Dividends include capital
+# reductions paid in cash (2021 MXN 9.0B, 2024 MXN 7.0B).
+history:
+- {year: 2019, revenue: 809, net_income: 267, dividends: 221, buybacks_net: 79, equity_end: 978, d_and_a: 89, capex: 124, sbc: 0}
+- {year: 2020, revenue: 592, net_income: 98, dividends: 0, buybacks_net: 0, equity_end: 1086, d_and_a: 100, capex: 158, sbc: 0}
+- {year: 2021, revenue: 948, net_income: 299, dividends: 449, buybacks_net: 0, equity_end: 962, d_and_a: 102, capex: 247, sbc: 0}
+- {year: 2022, revenue: 1365, net_income: 449, dividends: 365, buybacks_net: 100, equity_end: 929, d_and_a: 115, capex: 420, sbc: 0}
+- {year: 2023, revenue: 1656, net_income: 476, dividends: 374, buybacks_net: 0, equity_end: 986, d_and_a: 127, capex: 521, sbc: 0}
+- {year: 2024, revenue: 1676, net_income: 429, dividends: 349, buybacks_net: 0, equity_end: 1114, d_and_a: 153, capex: 391, sbc: 0}
+- {year: 2025, revenue: 2064, net_income: 477, dividends: 424, buybacks_net: 0, equity_end: 1120, d_and_a: 187, capex: 618, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 503
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.06       # [Inference] tariffs set to earn on MDP 2025-29 investment, traffic flat to +4%; 2026 EBITDA guide +10-12% incl. CBX
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17         # [Guess] same as ASR
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
