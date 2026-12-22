@@ -357,6 +357,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ODFL](../industries/transportation/ODFL/research.md) | transportation | neutral | $167.68 | 2026-12-17 | $123.63 | **$86.54** | 93.8% above | 7.8% | 30.9% | 30.4% | EV/OE 28.8x | 2026-12-18 |
 |  | [TEL](../industries/tech_hardware/TEL/research.md) | tech_hardware | neutral | $217.94 | 2026-12-21 | $188.53 | **$112.48** | 93.8% above | 5.0% | 22.6% | — | EV/OE 21.2x | 2026-12-22 |
 |  | [LRCX](../industries/semiconductors/LRCX/research.md) | semiconductors | tailwind | $199.65 | 2026-12-17 | $155.49 | **$102.68** | 94.4% above | 3.8% | 66.3% | 99.3% | EV/OE 33.1x | 2026-12-18 |
+|  | [KAI](../industries/industrial_machinery/KAI/research.md) | industrial_machinery | tailwind | $275.55 | 2026-12-19 | $208.54 | **$141.58** | 94.6% above | 5.8% | 15.7% | 4.7% | EV/OE 23.7x | 2026-12-22 |
 |  | [OSK](../industries/autos/OSK/research.md) | autos | headwind | $134.15 | 2026-12-21 | $129.48 | **$68.90** | 94.7% above | 5.1% | 14.8% | 18.8% | EV/OE 15.3x | 2026-12-21 |
 |  | [TXRH](../industries/restaurants_leisure/TXRH/research.md) | restaurants_leisure | neutral | $182.68 | 2026-12-18 | $137.62 | **$93.75** | 94.9% above | 4.1% | 30.0% | 133.8% | EV/OE 28.6x | 2026-12-21 |
 |  | [JEF](../industries/asset_managers_brokers/JEF/research.md) | asset_managers_brokers | neutral | $42.24 | 2026-12-19 | $33.32 | **$21.66** | 95.0% above | 8.2% | 7.6% | 1.9% | P/B 0.91x | 2026-12-22 |
