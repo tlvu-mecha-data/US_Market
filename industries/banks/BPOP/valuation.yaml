@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BPOP
+name: Popular, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
+notes: TTM EPS $15.50 (8.4x), book $98.91/share (1.32x). ROE on start-of-year book 11.4-15.6% most years 2018-25 (22% in 2022 helped by a tax benefit; 2-4% in 2016-17 after Hurricane Maria). Normal ROE
+  13%.
+market:
+  price: 130.23
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 68
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.06
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 50.08
+- year: 2017
+  revenue: null
+  net_income: 1.02
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 50.0
+- year: 2018
+  revenue: null
+  net_income: 6.07
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 54.38
+- year: 2019
+  revenue: null
+  net_income: 6.88
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 62.94
+- year: 2020
+  revenue: null
+  net_income: 5.87
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 71.56
+- year: 2021
+  revenue: null
+  net_income: 11.46
+  dividends: 1.75
+  buybacks_net: null
+  equity_end: 74.76
+- year: 2022
+  revenue: null
+  net_income: 14.63
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 56.97
+- year: 2023
+  revenue: null
+  net_income: 7.52
+  dividends: 2.48
+  buybacks_net: null
+  equity_end: 71.33
+- year: 2024
+  revenue: null
+  net_income: 8.56
+  dividends: 2.48
+  buybacks_net: null
+  equity_end: 80.03
+- year: 2025
+  revenue: null
+  net_income: 12.3
+  dividends: 2.8
+  buybacks_net: null
+  equity_end: 95.09
+financial:
+  bvps: 98.91
+  sustainable_roe: 0.13
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

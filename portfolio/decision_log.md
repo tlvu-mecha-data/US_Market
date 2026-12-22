@@ -4804,3 +4804,8 @@ Watch, buy price $10.40 vs $50.98 (Dec 21 close). Mid-cycle owner earnings ~$4.0
 ## 2026-12-22 — PGNY (Progyny) — Watch, buy price $14.70 (Duet)
 - Price $38.32 (close 2026-12-21). Unlevered owner earnings ~$92m (stock pay as cost) [Inference], EV/OE ~31.5x. Intrinsic ~$22.36. Expected ~−4%/yr.
 - Main risk: losing a large employer client; heavy stock pay.
+
+## 2026-12-22 — BPOP (Popular) — Watch, buy price $91.85 (Duet)
+- Price $130.23 (Webull close 2026-12-19), TTM EPS $15.50 (8.4x), book $98.91/share (1.32x). Expected ~11.5%/yr.
+- Dominant Puerto Rico bank; ROE 11-16% most years; 20c test fails per share (~17c). High risk, 35% margin.
+- Main risk: Puerto Rico's economy and hurricanes. Write-up: industries/banks/BPOP/.

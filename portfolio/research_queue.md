@@ -910,8 +910,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-29 | ~~RHP~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.66 (~5%/yr at $127.32) | 2026-12-22 |
 | FM-30 | ~~UMBF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $96.40 (~15.8%/yr at $114.77) | 2026-12-22 |
 | FM-31 | ~~SSB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $68.88 (~14.3%/yr at $86.68) | 2026-12-22 |
-| FM-32 | BPOP | banks | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Popular, Puerto Rico bank, 8.1B | 2026-12-22 |
-| FM-33 | VIRT | asset_managers_brokers | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Virtu Financial, market maker, 8.1B | 2026-12-22 |
+| FM-32 | ~~BPOP~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $91.85 (~11.5%/yr at $130.23) | 2026-12-22 |
+| FM-33 | VIRT | asset_managers_brokers | neutral | Duet | in progress | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Virtu Financial, market maker, 8.1B | 2026-12-22 |
 | FM-34 | ONB | banks | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Old National, Midwest regional bank, 8.0B | 2026-12-22 |
 | FM-35 | NNN | real_estate | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): NNN REIT, retail net-lease REIT, 7.9B | 2026-12-22 |
 | FM-36 | VOYA | insurance | neutral | Duet | open | S&P 400 / small cap, no deep dive yet (Duet mid/small financials lane): Voya, retirement/benefits/asset mgmt, 7.9B | 2026-12-22 |
