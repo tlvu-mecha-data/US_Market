@@ -1654,6 +1654,9 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M421 | ~~OBAI~~ | telecom_cable | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
 | M422 | ~~IPDN~~ | internet_platforms | see industry | Duet | done | Too hard: micro cap, losses | 2026-12-22 |
 | M-note11 | — | — | — | Duet | note | Added 2026-12-22 21:40 UTC (coordinator: US communication services under $2B with no verdict: media, publishing, advertising, telecom, cable, entertainment). From media_entertainment, telecom_cable and internet_platforms in data/company_industries.csv, US filers only. Left out: over $2B (LILA $2.05B, RUM, AMC, CSQR, PPLI, LION, BSP, SPCX), SPACs (BIII, TRAD, WTG), CTGG (Qwest notes). No other lane owns these rows. | 2026-12-22 |
+| M423 | ~~AMC~~ | media_entertainment | see industry | Duet | done | Too hard: loss-making, heavy debt | 2026-12-22 |
+| M424 | ~~RUM~~ | internet_platforms | see industry | Duet | done | Too hard: loss-making | 2026-12-22 |
+| M425 | ~~LILA~~ | telecom_cable | see industry | Duet | done | Too hard: loss-making, heavy debt | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |
 | FM-03 | ~~LPLA~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $178.96 (~12%/yr at $247.39) | 2026-12-22 |

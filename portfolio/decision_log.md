@@ -10210,3 +10210,15 @@ Checked against the 4Q25 results release: 2025 adjusted profit R$4.15B vs report
 
 ## 2026-12-22 — GENC — Watch, buy price $14.37 (Duet)
 - Price $19.90 (Dec 19 close), ~8.1%/yr. No debt, $160M cash and securities. Details: `industries/industrial_machinery/GENC/`.
+
+## 2026-12-22 — AMC — Too hard (Duet)
+- AMC: Too hard. Loss-making theater chain with heavy debt and repeated share dilution.
+- Revisit: after a year of GAAP profit and lower debt.
+
+## 2026-12-22 — RUM — Too hard (Duet)
+- RUM: Too hard. Loss-making video platform at ~11x sales.
+- Revisit: after a year of GAAP profit.
+
+## 2026-12-22 — LILA — Too hard (Duet)
+- LILA: Too hard. Loss-making Latin American telecom with heavy debt.
+- Revisit: after Puerto Rico losses stop and debt falls.
