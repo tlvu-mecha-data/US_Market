@@ -10557,3 +10557,36 @@ Interest and investment income on cash was inside the trailing net income while 
 - Checked against the FY2026 annual results (Sept 28, 2026; same figures as the 10-K): revenue $23.3M, operating profit $7.84M after $0.44M stock pay, operating cash flow $8.2M, capitalised software $1.0M; cash $27.3M plus $3.5M of equity securities, no bank debt (notes and leases $0.3M, Series B preferred counted as debt); diluted shares 19.0M, 18.8M used after $1.8M of buybacks. Owner earnings $5.9M (operating profit ~$7.6M x 0.78) match. Buy price $3.83 held.
 ## 2026-12-22 — BJ (BJ's Wholesale) — filing check: buy price $58.80 -> $47.04
 - 10-Q (Oct 2026): ~$240m one-off interchange settlement gain inside Q3 operating income; removed. Debt $470m, shares 126.3m confirmed.
+## 2026-12-22 — AMTM — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3/FY2026 results release: figures match. Buy price $12.31 → $12.31.
+
+## 2026-12-22 — MPLX — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3/FY2026 results release: figures match. Buy price $27.67 → $27.67.
+
+## 2026-12-22 — WES — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3/FY2026 results release: figures match. Buy price $18.36 → $18.36.
+
+## 2026-12-22 — HESM — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3/FY2026 results release: figures match. Buy price $12.47 → $12.47.
+
+## 2026-12-22 — DKL — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3/FY2026 results release: figures match. Buy price $21.59 → $21.59.
+
+## 2026-12-22 — VVX — Watch, buy price changed after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the Q3 2026 results (8-K): 31.6M diluted shares. Buy price $38.06 → $38.30.
+
+## 2026-12-22 — AVA — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the latest results release. Buy price $16.68 → $16.68.
+
+## 2026-12-22 — POR — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the latest results release. Buy price $19.18 → $19.18.
+
+## 2026-12-22 — ARTNA — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the latest results release. Buy price $15.71 → $15.71.
+
+## 2026-12-22 — SGU — Watch, buy price held after filing check (Duet, industrials/materials/energy/utilities quality check)
+Checked against the latest results release. Buy price $6.48 → $6.48.
+
+## 2026-12-22 — TRS, SNA, SAIA, ODFL, AOS, DOV, GNRC, LHX, FTV, TXT, HAL, SRE, EXC, AEP, DUK, TDG, EMN, NGG, WEC — buy prices held (Duet, industrials/materials/energy/utilities quality check)
+These write-ups were already built from the latest company results filings, and their owner earnings start from cash flow or adjusted figures, so stock pay is not counted twice. PBR and PKX are still to be checked against their own filings (TODO).
+

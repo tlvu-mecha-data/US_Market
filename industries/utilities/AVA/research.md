@@ -47,3 +47,9 @@ better [Inference].
 
 **Watch.** A high-yield utility near book value, but low earned returns and steady share sales keep it from being cheap. Buy price
 $16.68.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): nine-month GAAP EPS $2.11, utility EPS $1.76; $0.35 a share of the nine-month profit came from investment gains outside the utility; 2026 utility EPS guide $2.52-2.72. Our normal EPS of $2.50 strips out those gains and sits at the bottom of the guide. No change.
+
+Result: buy price $16.68 → $16.68 (intrinsic $22.24 → $22.24; return at today's price 8.4% → 8.4%).

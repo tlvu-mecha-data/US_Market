@@ -41,3 +41,9 @@ See `valuation.md` (financial type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** Cheaper than York Water and Middlesex on book value, but a 20%-a-year return would need the price to halve.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K): nine-month net income $19.3M, diluted EPS $1.87 (+3.3%); two temporary rate increases in place until Delaware sets permanent rates. Our normal EPS of $2.20 fits. Equity and debt are not in the release (Webull figures kept). No change.
+
+Result: buy price $15.71 → $15.71 (intrinsic $20.94 → $20.94; return at today's price 8.6% → 8.6%).

@@ -46,3 +46,9 @@ P/B-ROE method used for utilities: sustainable ROE 8%, EPS $2.90 growing 5% then
 ## 3. Verdict
 
 **Watch.** A steady payer, but low returns on equity and new shares keep per-share growth slow. Review on Q4 2026 results (Feb 2027).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): Q3 GAAP EPS $1.00, adjusted $1.06 on 118.67M shares; nine-month GAAP EPS $1.98; equity $4,332M (matches); 2026 adjusted EPS guide cut to $3.18-3.28 on mild weather. Our normal EPS of $2.90 is below the guide. No change.
+
+Result: buy price $19.18 → $19.18 (intrinsic $25.58 → $25.58; return at today's price 7.8% → 7.8%).

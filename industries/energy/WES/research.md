@@ -50,3 +50,9 @@ price → **$18.36**.
 
 **Watch.** Priced near fair value for its high payout, but far from a 20%-a-year price, and tied to one customer in one basin.
 Review on FY2026 results (Feb 2027), the first full year with Aris.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K Ex. 99.1): net income to limited partners $324.8M, adjusted EBITDA $708.3M, free cash flow $244.2M; 413.2M units outstanding (415.1M diluted); cash $44.5M; long-term debt $8,883.6M; non-controlling interests $140.0M; 2026 guide adjusted EBITDA $2.75-2.95B, free cash flow $1.10-1.30B. Everything matches. No change.
+
+Result: buy price $18.36 → $18.36 (intrinsic $46.12 → $46.12; return at today's price 7.9% → 7.9%).

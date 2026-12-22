@@ -63,3 +63,7 @@
 
 - Webull statements and snapshot (2026-12-21).
 - Sempra Q3 2026 results (8-K Ex. 99.1): https://www.sec.gov/Archives/edgar/data/0001032208/000103220826000051/ex99_1x20260930xearningsta.htm
+
+## Filing check (2026-12-22, Duet)
+
+This write-up was already built from the company's latest results filing (see `source` in valuation.yaml), so the numbers were not fetched again. Stock pay check: owner earnings start from cash flow or an adjusted figure, so nothing is counted twice. No change.

@@ -66,3 +66,7 @@ See valuation.md (P/B–ROE method, like other utilities in the repo).
 ## 6. Verdict
 
 **Watch, buy price $45.93 vs $79.74.** Expected ~8.7%/yr — one of the better expected returns among the big utilities.
+
+## Filing check (2026-12-22, Duet)
+
+This write-up was already built from the company's latest results filing (see `source` in valuation.yaml), so the numbers were not fetched again. Stock pay check: owner earnings start from cash flow or an adjusted figure, so nothing is counted twice. No change.

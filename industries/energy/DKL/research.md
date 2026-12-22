@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Steady fees, but the payout leans on debt and new units, and the sponsor is a refiner. Buy price $21.59.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results release: net income $47.4M, adjusted EBITDA $142.9M, distributable cash flow $73.0M; 57.8M units outstanding (24.3M public + 33.5M Delek); cash $49.0M; long-term debt $2,125.6M, revolver undrawn; leases $34.4M; leverage ~3.85x; 2026 adjusted EBITDA guide $530-560M; 4.6M new units sold in Aug 2026 at $50. Our debt (~$2.16B), cash and units match. No change.
+
+Result: buy price $21.59 → $21.59 (intrinsic $61.26 → $61.26; return at today's price 8.9% → 8.9%).

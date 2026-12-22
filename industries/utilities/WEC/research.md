@@ -144,3 +144,7 @@ See `valuation.yaml` / `valuation.md`. Type financial (P/B–ROE, two-stage EPS)
 - Illinois AG settlement with Peoples Gas (2026-04-30), as described in WEC filings
 - WEC 8-K on the May 2026 annual meeting
 - Webull: price, balance sheet, insider transactions
+
+## Filing check (2026-12-22, Duet)
+
+This write-up was already built from the company's latest results filing (see `source` in valuation.yaml), so the numbers were not fetched again. Stock pay check: owner earnings start from cash flow or an adjusted figure, so nothing is counted twice. No change.

@@ -62,3 +62,7 @@ See valuation.md.
 ## 6. Verdict
 
 **Watch, buy price $34.26 vs $64.38.** Expected ~7.3%/yr.
+
+## Filing check (2026-12-22, Duet)
+
+This write-up was already built from the company's latest results filing (see `source` in valuation.yaml), so the numbers were not fetched again. Stock pay check: owner earnings start from cash flow or an adjusted figure, so nothing is counted twice. No change.

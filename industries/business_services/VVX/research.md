@@ -44,3 +44,9 @@ See valuation.md.
 ## 3. Verdict
 
 **Watch.** Cash flow is better than reported profit, but margins are thin and the debt is real. Buy price $38.06.
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K, quarter to Oct 2, 2026): nine-month net income $76.5M, diluted EPS $2.42 (adjusted $4.80) on 31.56M shares; cash incl. restricted $265.1M; debt $17.6M + $1,034.2M; stock pay $11.8M; 2026 guide adjusted EBITDA $352.5-367.5M, adjusted EPS $6.15-6.55. Debt and cash match. Change: shares 31.8 → 31.6.
+
+Result: buy price $38.06 → $38.30 (intrinsic $87.85 → $88.41; return at today's price 7.5% → 7.6%).

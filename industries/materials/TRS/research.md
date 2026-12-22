@@ -93,3 +93,7 @@ $676M (~13.5x owner earnings) for a small dispensing and cylinder business whose
 fails the 20-cent test on what is left. Expected return ~9.3% a year at $38.16. It becomes interesting near $28, or sooner
 if management returns most of the cash (a large tender offer or special dividend) or the operating margin keeps rising.
 Review on FY2026 results (~Feb 2027) and on any announcement about the cash.
+
+## Filing check (2026-12-22, Duet)
+
+This write-up was already built from the company's latest results filing (see `source` in valuation.yaml), so the numbers were not fetched again. Stock pay check: owner earnings start from cash flow or an adjusted figure, so nothing is counted twice. No change.

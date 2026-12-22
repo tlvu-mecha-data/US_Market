@@ -118,3 +118,7 @@ pays for years of growth. A 20% return needs a ~60% fall, which only a crash wou
 - Operating lease liabilities; debt maturities and covenants (10-K note 10).
 - Verify DoD IG reports and refunds from the original reports.
 - Sole-source share of sales (10-K gives proprietary ~90%).
+
+## Filing check (2026-12-22, Duet)
+
+This write-up was already built from the company's latest results filing (see `source` in valuation.yaml), so the numbers were not fetched again. Stock pay check: owner earnings start from cash flow or an adjusted figure, so nothing is counted twice. No change.

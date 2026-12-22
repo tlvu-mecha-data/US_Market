@@ -65,3 +65,7 @@ See valuation.md. Higher discount rate (12%) and margin of safety (40%) for stat
 
 **Watch, buy price $7.92 vs $16.41.** Expected ~9.1%/yr: among the cheapest big oil companies on mid-cycle profit, but the
 discount reflects real government risk.
+
+## Filing check (2026-12-22, Duet)
+
+Not checked this pass: our Q3 2026 figures came from a third-party summary. TODO: read Petrobras' 3Q26 results (6-K). No change.

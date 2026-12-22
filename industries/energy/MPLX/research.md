@@ -52,3 +52,9 @@ EV = market value $58.9B (1,019M units) + debt $26.6B − spare cash $1.0B + min
 
 **Watch.** A steady toll-road business with a high payout, but debt is climbing and the price already reflects it. Fits an
 income buyer at today's price, not our 20% target. Review on FY2026 results (Feb 2027).
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Q3 2026 results (8-K): net income to MPLX $1,164M, adjusted EBITDA $1,859M, distributable cash flow $1,537M; 1,014M diluted units (647M held by MPC + 366M public); cash $1,297M; debt $26,608M carrying ($27,005M face); no preferred left. Everything matches. A $750M sale of logistics assets was due to close at the end of 2026. No change.
+
+Result: buy price $27.67 → $27.67 (intrinsic $60.17 → $60.17; return at today's price 8.1% → 8.1%).

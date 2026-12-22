@@ -113,3 +113,7 @@
 ## TODO
 
 - Operating lease liability (10-K FY2025 note). Exact stock pay (10-K cash flow statement).
+
+## Filing check (2026-12-22, Duet)
+
+This write-up was already built from the company's latest results filing (see `source` in valuation.yaml), so the numbers were not fetched again. Stock pay check: owner earnings start from cash flow or an adjusted figure, so nothing is counted twice. No change.

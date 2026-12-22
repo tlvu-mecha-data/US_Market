@@ -41,3 +41,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** Cheap on cash flow, but it serves a shrinking market and FY2026 profit was unusually high. The K-1 tax form adds work for a holder.
+
+## Filing check (2026-12-22, Duet)
+
+[Reference] FY2026 results summary (Panabee, an AI summary of the company release; company 10-K not read): net income $112.7M including a $56.4M gain on hedges, adjusted EBITDA $152.4M, debt $169.7M (we use $170M). Our owner earnings leave out the hedge gain. No change; TODO: confirm against the 10-K.
+
+Result: buy price $6.48 → $6.48 (intrinsic $16.86 → $16.86; return at today's price 8.1% → 8.1%).
