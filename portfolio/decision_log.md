@@ -3917,3 +3917,10 @@ Format:
 - Thesis: #2 chip packager, AI advanced packaging; fair value about today's price.
 - Biggest risk: capital-heavy cyclical; retained profits earned 2c per $1; Arizona plant debt.
 - Write-up: industries/semiconductors/AMKR/research.md (Duet mid/small cap tech lane).
+
+## 2026-12-22 — LKQ — Too hard (Duet)
+
+- Price $18.68 (Webull close 2026-12-21). Turnaround: Europe hit by a failed German ERP rollout (Q3 2026 revenue −10%, EBITDA margin 4.6%),
+  guidance withdrawn, CEO replaced, Alvarez & Marsal hired, Specialty sale suspended; net income $1.15B (2022) → ~$0.26B TTM.
+- Reference: owner earnings ~$0.6B, EV ~$8.0B = ~13x, intrinsic ~$17; with $3.7B debt the 20%-a-year price is ~$3.5.
+- Revisit after two stable quarters (from Q4 2026 results, Feb 2027). Research: `industries/autos/LKQ/`.
