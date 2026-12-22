@@ -5483,3 +5483,5 @@ Watch, buy price $55.21 vs $115.68 (Dec 21 close). Owner earnings ~$1.15B unleve
 - Price $30.14 (Webull 2026-12-22). Owner earnings ~$200M; EV ~$2.37B (~12x) with $1.23B debt. Expected ~6%/yr.
 - Buys mature software and runs it for cash; little organic growth. Main risk: revenue fading while debt is high.
 - Write-up: industries/software/PRGS/.
+## 2026-12-22 — COLL (Collegium) — Too hard (Duet)
+- Price $25.99 (close 2026-12-21). Owner earnings ~$200m but debt $1.20B and older pain drugs shrinking; tool gives a negative 20%-a-year price.
