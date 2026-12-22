@@ -4443,3 +4443,7 @@ Watch, buy price $290.80 vs $440.11 (Dec 21 close). Owner earnings ~$3.8B unleve
   2.47x book, retained test fails.
 - Method: P/B-ROE, book $121.88, normal ROE 16% (EPS ~$19.50), growth 7%, exit 2.0x, MOS 30%.
 - Review on: Q4 2026 results (Feb 2027).
+
+## 2026-12-22 — TTD — Watch, buy price $8.51
+- Biggest risk: Amazon DSP price war; slowing growth
+- Write-up: see the company folder (Duet tech lane).
