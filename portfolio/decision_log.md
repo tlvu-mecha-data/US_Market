@@ -8423,3 +8423,10 @@ Ternium (Techint flat steel: Mexico, Argentina, Usiminas in Brazil; ADS = 10 sha
 ## 2026-12-22 — ATS — Watch $6.58 vs $18.28; ~17x mid-cycle owner earnings; ~5.5%/yr; recent losses after EV customer dispute
 - Biggest risk: profit not recovering; debt CAD 1.42B
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+
+
+## 2026-12-22 — TOUR: Too hard
+
+- Decision: **Too hard** (unpredictable earnings). Price $3.85 per ADS (Dec 21 close), market value ~$42M.
+- Why: China packaged-tour agency; losses most years; 2025 operating profit ~zero; cash roughly covers the market value but the business rarely earns money.
+- Plain-English doc: pending (Claude Docs daily limit).
