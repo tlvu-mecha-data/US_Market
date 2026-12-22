@@ -7134,3 +7134,6 @@ Watch, buy price $69.07 vs $303.07 (Dec 21 close). Unlevered owner earnings ~$4.
 - Owner earnings ~RMB1.94B; net cash; pays out ~2/3 of profit. Duet consumer lane (row 92g).
 ## 2026-12-22 — JBS — Too hard (Duet foreign lane)
 - Controlling family's bribery history (J&F 2017 leniency deal, 2020 US settlement, reported); cyclical; ~$21bn net debt. Price $13.30.
+## 2026-12-22 — BCC — Watch $43.76 vs $54.82; ~8x mid-cycle, ~17x today; ~14%/yr if mid-cycle returns; below book
+- Biggest risk: housing slump length; wood prices
+- Write-up: see the company folder (Duet mid/small cap lane).
