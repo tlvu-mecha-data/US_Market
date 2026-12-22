@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LIVN"
+name: "LivaNova PLC"
+industry: "medical_devices"
+type: operating
+status: watch
+risk: high
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
+notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Heart-lung machines and oxygenators for heart surgery, and VNS nerve stimulators for epilepsy. Revenue $934m (2020) to $1.39B (2025), ~$1.51B TTM. Losses 2020-2023; TTM operating income $160m, ~$200m before one-time charges. Owner earnings ~$154m = ~$200m after 23% tax [Inference]. FY2025 had a $365m non-operating charge, likely the Italian SNIA environmental damages case [Inference]; we count it as a debt-like claim. Debt $299m, cash $563m."
+
+market:
+  price: 95.47             # close 2026-12-21 (Webull pre_close)
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 57.4   # Q3 2026 diluted average
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4
+  long_term_debt: 295
+  lease_liabilities: 365    # debt-like: FY2025 legal charge (SNIA case) [Inference]
+  cash: 563
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 934, net_income: -349, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 73, other_adjustments: 0}
+  - {year: 2021, revenue: 1035, net_income: -136, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 64, other_adjustments: 0}
+  - {year: 2022, revenue: 1022, net_income: -86, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1154, net_income: 18, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 12, other_adjustments: 0}
+  - {year: 2024, revenue: 1253, net_income: 63, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 11, other_adjustments: 0}
+  - {year: 2025, revenue: 1388, net_income: -242, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 56, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 154
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.08
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

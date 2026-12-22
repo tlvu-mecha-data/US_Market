@@ -1129,8 +1129,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-91 | ~~SMPL~~ | food_household | headwind | Duet | done | Watch: buy $6.29 vs $12.98; Atkins shrinking, FY27 sales down | 2026-12-22 |
 | HCS-92 | PTCT | pharma_biotech | neutral | Duet | skipped | Skipped: loss-making on operations (TTM EPS -$1.38, negative equity; 2025 profit was a one-time royalty sale gain, Webull) | 2026-12-22 |
 | HCS-93 | ~~TFX~~ | medical_devices | neutral | Duet | done | Watch: buy $45.82 vs $162.71; mid-breakup, ~23x | 2026-12-22 |
-| HCS-94 | LIVN | medical_devices | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: LivaNova | 2026-12-22 |
-| HCS-95 | CRVL | healthcare_services | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: CorVel | 2026-12-22 |
+| HCS-94 | ~~LIVN~~ | medical_devices | neutral | Duet | done | Watch: buy $29.01 vs $95.47; ~36x, legal claim | 2026-12-22 |
+| HCS-95 | CRVL | healthcare_services | neutral | Duet | in progress | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: CorVel | 2026-12-22 |
 | HCS-96 | ICUI | medical_devices | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: ICU Medical | 2026-12-22 |
 | HCS-97 | UNFI | business_services | neutral | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: United Natural Foods | 2026-12-22 |
 | HCS-98 | ATRC | medical_devices | tailwind | Duet | to do | Small cap outside S&P 500/400 or not yet listed, health care or staples, no deep dive yet: AtriCure | 2026-12-22 |

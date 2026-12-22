@@ -5952,3 +5952,5 @@ Watch, buy price $6.17 vs $26.11 (Dec 21 close). Mid-cycle unlevered owner earni
 - Why: $7.08B debt (~5.8x adjusted EBIT); FY2027 adjusted EPS guided down 17-24%; snacks volume -8%; fails 20c test (-55c).
 - Method: unlevered owner earnings ~$700M, EV/OE 19x, growth 0% then 2%, exit 11x, MOS 40%.
 - Review on: Q2 FY2027 results (Mar 2027).
+## 2026-12-22 — LIVN (LivaNova) — Watch at $29.01 (Duet small cap / foreign lane)
+- Price $95.47 (close 2026-12-21); about −5%/yr. Profitable only since 2023; ~$154m owner earnings vs EV ~$5.5B incl. a ~$365m legal claim (~36x).
