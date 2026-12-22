@@ -6,7 +6,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $41.55 (10% discount rate, normal-cycle ROE 15.0%) |
-| Buy price (USD/share) | **$25.47** (price $36.86 on 2026-12-19; 20%-a-year price $25.47) |
+| Buy price (USD/share) | **$25.47** (price $36.86 on 2026-12-22; 20%-a-year price $25.47) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 15.5% |
 | $ earned per $1 retained (per share, last 5y) | 43.7% — per share FY2021-26: EPS $0.75 to $4.13 on ~$15.2 kept (~22c); passes the 20c bar, though part of the book growth came from shares issued for R.J. O'Brien. |

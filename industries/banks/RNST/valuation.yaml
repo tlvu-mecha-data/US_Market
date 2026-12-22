@@ -9,12 +9,14 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $3.57 (9.2x), book $42.41/share (0.78x; no preferred stock), dividend ~$0.96 (2.9%). ROE on start-of-year book 3.9-8.3% 2016-25 (~7.1%); 2025 EPS $2.07 held down by costs of merging with
-  The First Bancshares (shares rose to ~90m).
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $3.57 (9.2x), book $42.41/share (0.78x; no preferred stock), dividend ~$0.96 (2.9%). ROE on start-of-year book 3.9-8.3% 2016-25 (~7.1%); 2025 EPS $2.07 held down by costs of merging with
+  The First Bancshares (shares rose to ~90m). Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $2.74 vs $1.20 (2025 had The First Bancshares merger costs of $39m and a $97m provision; 2026 provision
+  $25m, no deal costs); bought back 4.5m shares for $179m; equity $3.83bn on 90.4m shares, no preferred; goodwill and intangibles $1.55bn (tangible book ~$25.30/share); unrealized bond losses $161m. A 10-K/A
+  for 2025 was filed July 1, 2026; I could not read its reason. Buy price unchanged.'
 market:
   price: 32.96
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 90.2
 history:

@@ -9,12 +9,14 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $4.13 (8.9x), book $24.24/share (1.52x; no preferred stock), no dividend. Fiscal year ends September 30. ROE on start-of-year book 14-25% every year FY2020-26 (~18%); EPS $0.75 (FY2021) to
-  $4.13 (FY2026) on a split-adjusted basis (Webull's pre-2020 per-share figures are not adjusted for later stock splits, so they are left out). Shares rose with the 2025 R.J. O'Brien purchase.
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $4.13 (8.9x), book $24.24/share (1.52x; no preferred stock), no dividend. Fiscal year ends September 30. ROE on start-of-year book 14-25% every year FY2020-26 (~18%); EPS $0.75 (FY2021)
+  to $4.13 (FY2026) on a split-adjusted basis (Webull''s pre-2020 per-share figures are not adjusted for later stock splits, so they are left out). Shares rose with the 2025 R.J. O''Brien purchase. Filing
+  check (FY2026 10-K, filed Nov 27, 2026): 121.6m shares on Nov 23, 2026; the R.J. O''Brien purchase closed July 2025, funded partly with $625m of 6.875% secured notes due 2032; several smaller purchases
+  since (Benchmark, Octo Finances, Intercam, Plantureux). The pages I could read did not include the full-year statements. Buy price unchanged.'
 market:
   price: 36.86
-  price_date: '2026-12-19'
+  price_date: '2026-12-22'
   price_source: Webull close
   diluted_shares_m: 121.6
 history:
