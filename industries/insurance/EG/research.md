@@ -37,3 +37,11 @@ Hurricanes, earthquakes, wildfires; social inflation in casualty; falling reinsu
 
 ## 6. Decision
 **Watch, buy price $300.09.** Near book value, but the reserve history and catastrophe risk keep the margin wide.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Q3 2026 release via City AM] Operating EPS $7.62; operating ROE 7.4% (net 6.0%); combined ratio 107.1%;
+  catastrophe losses $322M; about $268M of net unfavorable prior-year development (about $600M gross casualty reserve
+  strengthening in reinsurance); book $381.04 ($414.00 excluding bond losses); $474M of buybacks in the quarter.
+- Change: reserve charges have now come in several years running, so sustainable ROE cut from 12% to 10% (its 10-year
+  average is 9.7%). See valuation.md for the new buy price.
+- What could go wrong: more casualty reserve increases, a big hurricane or quake year, softer reinsurance prices.

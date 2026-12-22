@@ -31,3 +31,9 @@ Financial model: book $3.82 per ADR, sustainable ROE 20%, normal EPS $0.78, grow
 
 ## 6. Decision
 Watch at $5.30. High-return bank at 8x earnings; about 28% above the buy price. One of the closest in this lane.
+
+## Filing check (2026-12-22, Duet large financials lane)
+- [Reference: Money Times, Nov 2026] 3Q26 recurring net income R$12.6B (+6.7% y/y), ROAE 23.6%, 90-day NPL 2.0%, cost of
+  credit R$10.4B; 2026 guidance kept (loans +5.5-9.5%), tax-rate guide lowered to 28-29%.
+- The model's 20% ROE stays below the 23-24% now earned. **Buy price held at $5.30.**
+- What could go wrong: Brazil rates and the real, higher bank taxes, a rise in bad loans from 2.0%.
