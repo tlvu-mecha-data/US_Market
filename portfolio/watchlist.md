@@ -508,6 +508,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [COKE](../industries/beverages/COKE/research.md) | beverages | neutral | $218.85 | 2026-12-21 | $147.67 | **$68.65** | 218.8% above | -1.1% | 43.7% | 42.1% | EV/OE 26.9x | 2026-12-22 |
 |  | [UNP](../industries/transportation/UNP/research.md) | transportation | neutral | $278.78 | 2026-12-17 | $135.89 | **$87.33** | 219.2% above | -0.6% | 45.6% | — | EV/OE 31.2x | 2026-12-18 |
 |  | [HALO](../industries/pharma_biotech/HALO/research.md) | pharma_biotech | tailwind | $101.73 | 2026-12-21 | $78.34 | **$31.81** | 219.8% above | 0.1% | — | 80.0% | EV/OE 15.9x | 2026-12-22 |
+|  | [KMX](../industries/retail/KMX/research.md) | retail | neutral | $58.92 | 2026-12-21 | $31.95 | **$18.42** | 219.9% above | -2.2% | — | -14.9% | EV/OE 22.8x | 2026-12-22 |
 |  | [CCI](../industries/real_estate/CCI/research.md) | real_estate | neutral | $89.96 | 2026-12-22 | $46.41 | **$28.08** | 220.4% above | 3.3% | 0.1% | -11.3% | EV/OE 22.4x | 2026-12-22 |
 |  | [DUOL](../industries/software/DUOL/research.md) | software | neutral | $177.41 | 2026-12-22 | $92.25 | **$55.35** | 220.5% above | -5.2% | — | — | EV/OE 57.8x | 2026-12-22 |
 |  | [WWD](../industries/aerospace_defense/WWD/research.md) | aerospace_defense | tailwind | $361.25 | 2026-12-17 | $160.57 | **$112.40** | 221.4% above | -2.7% | 18.3% | — | EV/OE 44.4x | 2026-12-18 |

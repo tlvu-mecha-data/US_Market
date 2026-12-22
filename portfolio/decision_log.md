@@ -4074,3 +4074,10 @@ Format:
 ## 2026-12-22 — WDC — Watch, buy price $63.36
 - Biggest risk: Storage cycle turns from a record peak
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — KMX (CarMax) — Watch at $18.42 (Duet)
+
+- Price $58.92 (Webull close 2026-12-21). Normal owner earnings ~$0.42B (EPS ~$2.8); EV excl. loan-funding debt ~$9.6B = ~23x. Growth 3%,
+  exit 14x, MOS 40% → intrinsic $31.95, buy price $18.42, ~−2%/yr expected.
+- Profit $1.15B (FY2021) → $0.25B (FY2025), ~$0.31B TTM; Carvana share gains; CAF credit losses. 20c fails (EPS $4.79 → ~$2.20, no dividend).
+- Research: `industries/retail/KMX/`.
