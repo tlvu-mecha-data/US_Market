@@ -4140,3 +4140,8 @@ Format:
 ## 2026-12-22 — GLW — Watch, buy price $22.49
 - Biggest risk: AI fibre boom could fade; low returns on capital
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-22 — FORM (FormFactor) — Watch, buy price $30.39 (Duet)
+- Price $75.30 (Webull 2026-12-22, down 7.6% on the day). Mid-cycle owner earnings ~$150M unlevered [Inference]; EV ~$5.6B = ~37x. Growth 10%/6%, exit 18x, MOS 30%: intrinsic $46, about −3%/yr expected.
+- ROE ~6%, 20-cent test fails (2021-25). Main risk: cyclical; the AI/HBM boom may fade.
+- Write-up: `industries/semiconductors/FORM/`.

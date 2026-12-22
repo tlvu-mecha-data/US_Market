@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FORM"
+name: "FormFactor, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # probe cards (test chips on the wafer) incl. for AI memory (HBM), plus probe stations; cyclical
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Revenue flat ~$750M 2021-2025, then jumped to $281M in Q3 2026 on AI/HBM demand; owner earnings set at mid-cycle, not the Q3 peak. Capex well above depreciation in 2025 ($104M vs $38M) to add capacity."
+
+market:
+  price: 75.30             # Webull intraday 2026-12-22 (down 7.6% on the day)
+  price_date: "2026-12-22"
+  price_source: "Webull"
+  diluted_shares_m: 79.4   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 1.2
+  long_term_debt: 10.2
+  lease_liabilities: 0
+  cash: 138.2
+  short_term_investments: 327.7  # 257.2 short-term + 70.5 long-term securities
+  operating_cash_needed: 80
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 769.7, net_income: 83.9, dividends: 0, buybacks_net: 13.4, equity_end: 0, d_and_a: 44.5, capex: 66.5, sbc: , interest_expense: 0.6, other_adjustments: 0}
+  - {year: 2022, revenue: 747.9, net_income: 50.7, dividends: 0, buybacks_net: 71.8, equity_end: 0, d_and_a: 38.0, capex: 65.3, sbc: , interest_expense: 0.5, other_adjustments: 0}
+  - {year: 2023, revenue: 663.1, net_income: 82.4, dividends: 0, buybacks_net: 11.0, equity_end: 0, d_and_a: 37.5, capex: 56.0, sbc: , interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2024, revenue: 763.6, net_income: 69.6, dividends: 0, buybacks_net: 43.6, equity_end: 0, d_and_a: 32.9, capex: 38.4, sbc: , interest_expense: 0.4, other_adjustments: 0}
+  - {year: 2025, revenue: 785.0, net_income: 54.4, dividends: 0, buybacks_net: 0.1, equity_end: 0, d_and_a: 37.6, capex: 103.7, sbc: , interest_expense: 0.4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 150 # UNLEVERED, mid-cycle. Revenue ~$1.0B x ~18% operating margin (after stock pay, before one-offs)
+                                 # = ~$180M x (1 - 15% tax) = ~$153M; Q3 2026 run-rate is ~2x this; 2021-2025 average was ~$70M [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.10               # [Inference] AI memory and advanced packaging test; history is flat between cycles
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5              # buybacks in some years; heavy capex now
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

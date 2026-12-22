@@ -816,8 +816,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M21 | ~~CVLT~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (revenue flat, ~7% GAAP margin after stock pay; ~90x owner earnings) | 2026-12-22 |
 | M22 | ~~APPF~~ | software | see industry | Duet | done | Done 2026-12-22: Watch, buy $102 vs $209.90 (~3%/yr) | 2026-12-22 |
 | M23 | ~~ESE~~ | tech_hardware | see industry | Duet | done | Done 2026-12-22: Watch, buy $112 vs $225.25 (~3%/yr) | 2026-12-22 |
-| M24 | FORM | semiconductors | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; FORMFACTOR INC, $6.4B | 2026-12-22 |
-| M25 | SAIC | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Science Applications International Corp, $6.3B | 2026-12-22 |
+| M24 | ~~FORM~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy $30 vs $75.30 (~-3%/yr) | 2026-12-22 |
+| M25 | SAIC | it_services | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Science Applications International Corp, $6.3B | 2026-12-22 |
 | M26 | BOX | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; BOX INC, $6.2B | 2026-12-22 |
 | M27 | PSN | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; PARSONS CORP, $6.0B | 2026-12-22 |
 | M28 | WAY | it_services | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Waystar Holding Corp., $5.3B | 2026-12-22 |
