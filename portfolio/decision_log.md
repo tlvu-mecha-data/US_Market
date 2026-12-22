@@ -6218,3 +6218,10 @@ Watch, buy price $161.19 vs $328.12 (Dec 21 close). Unlevered owner earnings ~$7
 - Method: EV/owner earnings ~$350M before interest; EV ~$4.9B = ~14x; growth 4%, exit 10x, MOS 40%. Webull FY2019-25 and TTM.
 - Review on: Q4 2026 results (Jan 2027).
 Watch, buy price $30.81 vs $82.46 (Dec 21 close). BVPS $46.95, ROE ~9.5%, 2026 adjusted EPS raised to $4.35-4.50, growth 6-8%+ through 2030. Fair P/B 0.94x, intrinsic $44.01, MOS 30%. Expected ~5.1%/yr. 20-cent test borderline (17-25c). 1.4 GW Digital Realty letter of intent.
+
+## 2026-12-22 — UBS (UBS Group AG) — Watch at $19.95 (Duet)
+
+- Decision: Watch. Buy price $19.95. Price $43.355; ~4.7/yr expected.
+- Why: Return ~10% vs 15% bar; Swiss capital rule pending.
+- Method: P/B-ROE two-stage
+- Review on: next annual results (early 2027).
