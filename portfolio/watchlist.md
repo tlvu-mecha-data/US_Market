@@ -434,6 +434,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RACE](../industries/autos/RACE/research.md) | autos | headwind | $404.47 | 2026-12-21 | $235.33 | **$176.50** | 129.2% above | 3.3% | 46.4% | 50.5% | EV/OE 37.1x | 2026-12-21 |
 |  | [UTI](../industries/business_services/UTI/research.md) | business_services | neutral | $26.13 | 2026-12-21 | $21.71 | **$11.40** | 129.2% above | 1.1% | 14.5% | 14.5% | EV/OE 24.2x | 2026-12-22 |
 |  | [QCOM](../industries/semiconductors/QCOM/research.md) | semiconductors | tailwind | $168.01 | 2026-12-17 | $122.13 | **$73.28** | 129.3% above | 2.2% | 60.5% | 63.1% | EV/OE 22.3x | 2026-12-18 |
+|  | [TDY](../industries/aerospace_defense/TDY/research.md) | aerospace_defense | tailwind | $675.84 | 2026-12-21 | $449.54 | **$294.18** | 129.7% above | 1.5% | — | 14.8% | EV/OE 28.1x | 2026-12-22 |
 |  | [NVMI](../industries/semiconductors/NVMI/research.md) | semiconductors | tailwind | $322.49 | 2026-12-18 | $215.54 | **$140.10** | 130.2% above | 0.8% | 26.1% | 35.5% | EV/OE 41.4x | 2026-12-18 |
 |  | [NNN](../industries/real_estate/NNN/research.md) | real_estate | neutral | $40.80 | 2026-12-19 | $41.02 | **$17.72** | 130.3% above | 9.0% | 8.5% | — | EV/OE 14.7x | 2026-12-22 |
 |  | [AN](../industries/retail/AN/research.md) | retail | neutral | $177.05 | 2026-12-21 | $211.91 | **$76.80** | 130.5% above | 9.6% | 41.6% | — | EV/OE 12.3x | 2026-12-22 |

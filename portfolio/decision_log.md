@@ -5636,3 +5636,5 @@ Watch, buy price $14.45 vs $39.88 (Dec 21 close). BVPS $17.71, ROE ~10.5%, 2026 
 - Method: reference EV/owner earnings ~$220M unlevered if normal; EV $3.64B = 16.6x; growth 2%/1%, exit 9x, MOS 40%.
 - Review on: two years of steady after-tax profit.
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
+
+Watch, buy price $294.18 vs $675.84 (Dec 21 close). Owner earnings ~$1.19B unlevered (2026 non-GAAP EPS $25.40-25.50, GAAP $21.71-21.87); EV ~$33.4B = 28.1x. Growth 7%/6%, exit 18x, MOS 30%. Expected ~1.5%/yr. 20-cent test fails on EPS (~9c), passes on market value.

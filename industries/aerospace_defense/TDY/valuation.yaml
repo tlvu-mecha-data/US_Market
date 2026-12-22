@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TDY"
+name: "Teledyne Technologies Incorporated"
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # digital imaging (FLIR thermal, sensors), instruments, aerospace/defense electronics; serial acquirer: goodwill+intangibles $10.6B of $15.6B assets; no dividend; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Teledyne Q3 2026 results (8-K Ex. 99, Oct 21, 2026); Webull close 2026-12-21. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $1.68B (+9.4%), GAAP EPS $5.82, non-GAAP $6.72 (+20.6%), non-GAAP op. margin 23.9%; FCF $320M. 2026 outlook raised: GAAP EPS $21.71-21.87, non-GAAP $25.40-25.50 (adds back deal amortization). Pending cash purchase of Varex Imaging (~$1.1B incl. debt), close early 2027. Buybacks $225M Sep-Oct 19 at ~$607. Net debt $1.47B, leverage 0.9x. FLIR bought 2021 for ~$8B (cash + shares)."
+
+market:
+  price: 675.84
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 47
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2028
+  lease_liabilities: 0
+  cash: 562
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3164, net_income: 402, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 3086, net_income: 402, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 4614, net_income: 445, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5459, net_income: 789, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 5636, net_income: 886, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 5670, net_income: 819, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6115, net_income: 895, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1190  # [Inference] unlevered. 2026 non-GAAP EPS ~$25.45 x 47M = $1.20B; GAAP ~$1.02B; FCF typically at or above
+                                   # GAAP net income. Use ~$1.12B levered + ~$0.07B after-tax interest.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.20
+  growth_1_5: 0.07                 # [Inference] organic mid-single digits, acquisitions (Varex), buybacks
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
