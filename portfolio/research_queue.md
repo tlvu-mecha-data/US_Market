@@ -792,8 +792,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| M1 | ENTG | semiconductors | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; ENTEGRIS INC, $24.0B | 2026-12-22 |
-| M2 | RDDT | internet_platforms | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Reddit, Inc., $21.9B | 2026-12-22 |
+| M1 | ~~ENTG~~ | semiconductors | see industry | Duet | done | Done 2026-12-22: Watch, buy price $45 (price $156.83, ~-3%/yr; 20-cent test fails after the 2022 CMC deal) | 2026-12-22 |
+| M2 | RDDT | internet_platforms | see industry | Duet | in progress | S&P 400 / small cap; no deep dive yet; Reddit, Inc., $21.9B | 2026-12-22 |
 | M3 | SSNC | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; SS&C Technologies Holdings Inc, $19.1B | 2026-12-22 |
 | M4 | DT | software | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; Dynatrace, Inc., $14.8B | 2026-12-22 |
 | M5 | LOGI | tech_hardware | see industry | Duet | open | S&P 400 / small cap; no deep dive yet; LOGITECH INTERNATIONAL S.A., $13.8B | 2026-12-22 |

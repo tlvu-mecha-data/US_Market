@@ -1,0 +1,64 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "ENTG"
+name: "Entegris, Inc."
+industry: "semiconductors"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # chip-making consumables and filters (recurring, ~70% of sales tied to wafer starts); cyclical;
+                           # $3.3B debt left from the 2022 CMC Materials deal
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
+notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). CMC Materials bought July 2022 for ~$6.5B mostly with debt; equity jumped from $1.7B to $3.2B as shares were issued. Webull D&A includes ~$185M a year of amortisation of acquired intangibles."
+
+market:
+  price: 156.83            # Webull last close before 2026-12-22 open
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 153.9  # Q3 2026 diluted average (Webull)
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 3260.6
+  lease_liabilities: 100.4
+  cash: 356.5
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+# history: Webull annual statements. buybacks_net positive = shares bought back (negative = net issued).
+history:
+  - {year: 2018, revenue: 1550.5, net_income: 240.8, dividends: 39.6, buybacks_net: 168.2, equity_end: 1012.0, d_and_a: 127.3, capex: 110.2, sbc: , interest_expense: 26.2, other_adjustments: 0}
+  - {year: 2019, revenue: 1591.1, net_income: 254.9, dividends: 40.6, buybacks_net: 73.0, equity_end: 1165.9, d_and_a: 141.4, capex: 112.4, sbc: , interest_expense: 41.7, other_adjustments: 0}
+  - {year: 2020, revenue: 1859.3, net_income: 295.0, dividends: 43.2, buybacks_net: 35.8, equity_end: 1379.5, d_and_a: 136.5, capex: 131.8, sbc: , interest_expense: 42.6, other_adjustments: 0}
+  - {year: 2021, revenue: 2298.9, net_income: 409.1, dividends: 43.5, buybacks_net: 42.4, equity_end: 1713.8, d_and_a: 138.2, capex: 210.6, sbc: , interest_expense: 46.8, other_adjustments: 0}
+  - {year: 2022, revenue: 3282.0, net_income: 208.9, dividends: 57.3, buybacks_net: -16.2, equity_end: 3218.0, d_and_a: 279.3, capex: 466.2, sbc: , interest_expense: 164.2, other_adjustments: 0}
+  - {year: 2023, revenue: 3523.9, net_income: 180.7, dividends: 60.2, buybacks_net: -50.8, equity_end: 3408.6, d_and_a: 387.2, capex: 456.8, sbc: , interest_expense: 287.8, other_adjustments: 0}
+  - {year: 2024, revenue: 3241.2, net_income: 292.8, dividends: 60.6, buybacks_net: -14.0, equity_end: 3691.5, d_and_a: 378.2, capex: 315.6, sbc: , interest_expense: 199.2, other_adjustments: 0}
+  - {year: 2025, revenue: 3196.6, net_income: 235.6, dividends: 60.8, buybacks_net: -6.7, equity_end: 3953.4, d_and_a: 389.7, capex: 299.2, sbc: , interest_expense: 185.4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700 # UNLEVERED. Normal revenue ~$3.7B (TTM $3.52B; Q3 2026 alone $1.01B) x ~23% operating margin
+                                 # before acquired-intangible amortisation (FY2025 21%, TTM 24%, Q3 2026 28%) = ~$850M, less
+                                 # ~18% tax (FY2025 7%, TTM 12%) -> ~$700M. GAAP operating profit already counts stock pay.
+                                 # Maintenance capex ~ depreciation (~$205M); capex above that ($300M FY2025) treated as growth [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.18
+  growth_1_5: 0.09               # [Inference] more steps and new materials per advanced chip; wafer starts grow mid-single digits
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.55             # dividend ~$60M + debt paydown; growth capex takes the rest
+  holding_years: 5
+  exit_ev_oe: 20                 # [Guess] pre-deal the stock traded ~25-35x; a cyclical with debt deserves less
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

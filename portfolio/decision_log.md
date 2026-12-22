@@ -2886,3 +2886,8 @@ Format:
   but fee pressure and rate sensitivity; 10-yr ROE avg ~11%; retained test 16c (fails 20c).
 - Method: P/B-ROE on common book $58.43; normal ROE 15%, EPS $9.00 growing 8%/5%, exit 2.0x book, MOS 30%.
 - Review on: Q4 2026 results (Jan 2027).
+## 2026-12-22 — ENTG (Entegris) — Watch, buy price $45 (Duet)
+- Price: $156.83  Buy price: $45  Intrinsic value: $74
+- Thesis: chip-making consumables tied to wafer starts; record Q3 2026 on AI demand; debt falling from the CMC deal.
+- Biggest risk: price assumes a long boom (39x owner earnings); 20-cent test fails after the debt-funded CMC deal.
+- Write-up: industries/semiconductors/ENTG/research.md (Duet mid/small cap tech lane).
