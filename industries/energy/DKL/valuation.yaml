@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/unit; units millions diluted.
+# OE basis (to the whole firm, since EV is used): [Inference] 2025 net income 176 + depreciation 126 - upkeep capex ~45
+# (total capex 280 includes the new gas plants) = ~257 to unitholders, + interest ~170 (paid $174M; an MLP pays no
+# income tax) = ~425, taken as 420. Partnership pays out more than it earns and sells new units.
+ticker: DKL
+name: Delek Logistics Partners, LP
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Pipelines, terminals, storage, water and gas
+  processing in the Permian and around Delek US refineries; Delek US (its sponsor) is the largest customer and owns most units
+  [Reference]. Debt $2.16B vs equity $140M; distributions above earnings every year [Fact].
+market:
+  price: 51.33
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 57.8
+balance_sheet:
+  short_term_debt: 11
+  long_term_debt: 2146
+  lease_liabilities: 0
+  cash: 49
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 701, net_income: 165, dividends: 162, buybacks_net: 0, equity_end: -120, d_and_a: 50, capex: 24, sbc: 0}
+- {year: 2022, revenue: 1036, net_income: 159, dividends: 171, buybacks_net: -3, equity_end: -130, d_and_a: 70, capex: 147, sbc: 0}
+- {year: 2023, revenue: 1020, net_income: 126, dividends: 180, buybacks_net: 0, equity_end: -180, d_and_a: 100, capex: 100, sbc: 0}
+- {year: 2024, revenue: 941, net_income: 143, dividends: 205, buybacks_net: -227, equity_end: 0, d_and_a: 101, capex: 132, sbc: 0}
+- {year: 2025, revenue: 1013, net_income: 176, dividends: 238, buybacks_net: 10, equity_end: 130, d_and_a: 126, capex: 280, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 420
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
