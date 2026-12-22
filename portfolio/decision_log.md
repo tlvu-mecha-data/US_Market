@@ -6857,3 +6857,6 @@ Watch, buy price $143.13 vs $317.98 (Dec 21 close). Unlevered owner earnings ~$7
 ## 2026-12-22 — GDYN — Too hard (Duet)
 - Price $15.78 (Webull 2026-12-22). GAAP EPS $0.10 TTM, P/E ~165.
 - Revisit: GAAP operating margin above ~10% for a full year.
+
+## 2026-12-22 — EDU (New Oriental ADS): buy price checked against the Q1 FY2027 6-K, now $45.43
+- ADS = 10 shares confirmed; ~157M diluted ADS. Cash + deposits + ST investments $5.62B less deferred revenue $2.12B = ~$3.5B free. Owner earnings $440M (TTM GAAP NI $508M + D&A - capex). Buy price $45.43 (was $45.16); price $45.15 is just below it.

@@ -10,25 +10,25 @@ too_hard_reason: ""
 risk: high                 # China education policy (2021 tutoring ban wiped out the core business), VIE structure; MOS 40%
 tailwind: neutral
 updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2026 (years end 31 May, USD), quarterly to Q1 FY2027 (31 Aug 2026), balance sheet 31 Aug 2026, cash flow FY2024-26. No 20-F read in this lean pass (TODO: segment mix - test prep, overseas study, non-academic tutoring, East Buy livestreaming; deferred revenue; SBC). SEC EDGAR companyfacts not used."
+source: "Webull annual statements FY2021-FY2026 (years end 31 May, USD), quarterly to Q1 FY2027 (31 Aug 2026), balance sheet 31 Aug 2026, cash flow FY2024-26. Checked against the Q1 FY2027 results 6-K (SEC, filed Oct 2026): ADS = 10 shares, cash/deposits, deferred revenue, SBC $26M after tax in the quarter. No 20-F read in this lean pass (TODO: segment mix - test prep, overseas study, non-academic tutoring, East Buy livestreaming; deferred revenue; SBC). SEC EDGAR companyfacts not used."
 notes: "Deep dive 2026-12-22 (Duet). Revenue $4.28B (FY2021) -> $3.11B (FY2022, after China's July 2021 ban on for-profit K-9 tutoring) -> $3.00B (FY2023) -> $4.31B -> $4.90B -> $5.66B (FY2026). Net income $334M, -$1,188M, $177M, $310M, $372M, $475M; Q1 FY2027 $273M. Cash + ST investments $5.16B, LT investments $0.85B, no debt; other current liabilities $2.40B (mostly tuition paid in advance [Inference]). Dividends ~$96M and buybacks ~$250M in FY2026. Diluted shares ~1,607M = ~161M ADS."
 
 market:
   price: 45.15             # Webull close 2026-12-21 (pre_close during 22 Dec session)
   price_date: "2026-12-21"
   price_source: "Webull snapshot"
-  diluted_shares_m: 160.7
+  diluted_shares_m: 157.0   # 6-K Q1 FY2027: $273.2M GAAP net income / $1.74 diluted EPS per ADS
 
 balance_sheet:
   period: "Q1 FY2027 (31 Aug 2026)"
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 5158
+  cash: 5619               # 6-K Q1 FY2027: cash $1,754.6M + term deposits $1,441.3M (current and non-current) + short-term investments $2,422.7M
   short_term_investments: 0
-  operating_cash_needed: 2500    # [Inference] tuition paid in advance
+  operating_cash_needed: 2121    # deferred revenue (prepaid tuition) $2,121.1M at 31 Aug 2026 [Fact, 6-K]
   minority_interest: 360
-  non_operating_assets: 511      # LT investments $852M at 60%
+  non_operating_assets: 235      # long-term investments $391.3M at 60% [6-K]
 
 history:
   - {year: 2021, revenue: 4277, net_income: 334, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
@@ -39,7 +39,7 @@ history:
   - {year: 2026, revenue: 5661, net_income: 475, dividends: 96, buybacks_net: 250, equity_end: , d_and_a: 178, capex: 247, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 480   # TTM net income $508M + D&A $178M - capex $247M ~ $440M, rising; GAAP deducts SBC. [Inference]
+  normalized_owner_earnings: 440   # TTM GAAP net income $508M (6-K: Q1 FY2027 $273.2M) + D&A $178M - capex $247M (FY2026; Q1 FY2027 capex $65.8M); GAAP deducts SBC. Not grossed up for FY2027 revenue guidance of +14-18%. [Fact-based]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
