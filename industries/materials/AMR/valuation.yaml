@@ -8,20 +8,20 @@ status: watch
 too_hard_reason: ""
 risk: high                 # met coal price swings with steel demand in Asia; underground mining risk; mine closing liabilities; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
+updated: '2026-12-22'
+source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot; checked 2026-12-22 against FY2025 10-K (cover, environmental section) and the company Dec 31, 2025 balance sheet"
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Central Appalachian met coal (for steelmaking), mostly exported. Paid off nearly all debt in 2021-22 and cut shares from ~18.9M to ~12.7M with ~$1.2B of buybacks (2022-25). 2020 loss -$447M; profit 2021-24 (peak $1.45B in 2022); 2025 loss -$62M with weak met coal prices. Debt $11M, cash $334M (Sep 2026). Other long-term liabilities ~$0.47B (mine closing, black lung): TODO."
 
 market:
   price: 142.33
   price_date: "2026-12-21"
   price_source: "Webull close"
-  diluted_shares_m: 12.7
+  diluted_shares_m: 12.8
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 3
-  long_term_debt: 287       # $7M debt + ~$280M counted for mine closing and black lung liabilities (~60% of the $0.47B other long-term liabilities) [Inference; TODO: exact from 10-K]
+  long_term_debt: 515      # $10M debt + $505M mine closing ($227M), black lung and workers comp ($191M) and pension ($87M), Dec 31, 2025 balance sheet [Fact]
   lease_liabilities: 0     # TODO: leases from the 10-K
   cash: 334
   short_term_investments: 0

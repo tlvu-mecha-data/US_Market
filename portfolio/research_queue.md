@@ -650,7 +650,7 @@ below are free for whichever worker runs out first (rule 5).
 | IM-191 | ~~BTU~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $10.66 (price $16.36, ~10.2%/yr). Coal (US thermal, Australian met); ~7x normalized owner earnings after counting closing liabilities; headwind | 2026-12-22 |
 | IM-192 | ~~NGL~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (poor record, negative equity): crude, water and liquids logistics partnership; net loss in the last fiscal year (EPS -$2.93) and TTM (-$3.38); book value negative; ~$1.9B; no deep dive | 2026-12-22 |
 | IM-193 | ~~ULCC~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard (losses, thin equity): ultra-low-cost airline Frontier; net loss last year (EPS -$0.60) and TTM (-$1.80); book value $0.16 a share; ~$1.9B; no deep dive | 2026-12-22 |
-| IM-194 | ~~AMR~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $111.24 (price $142.33, ~12.6%/yr). Met coal; no debt, shares cut by a third since 2022; ~6x normalized owner earnings | 2026-12-22 |
+| IM-194 | ~~AMR~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $111.24 (price $142.33, ~12.6%/yr). Met coal; no debt, shares cut by a third since 2022; ~6x normalized owner earnings Filing check 12-22: buy $111.24 → $92.56. | 2026-12-22 |
 | IM-195 | ~~WKC~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $11.40 (price $35.03, ~1.8%/yr). Fuel distributor on ~0.2-0.3% margins; 2025 loss from ~$758M write-downs; ~14x owner earnings | 2026-12-22 |
 | IM-196 | ~~DNN~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue yet): Canadian uranium developer (Wheeler River, Phoenix project); losses every year, ~600x sales; ~$1.8B; no deep dive | 2026-12-22 |
 | IM-197 | ~~NEXT~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard (no revenue yet): LNG export terminal under construction (Rio Grande LNG, Texas); losses, heavy project debt; ~$1.8B equity; no deep dive | 2026-12-22 |
@@ -980,7 +980,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-059 | ~~CDE~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: gold/silver miner, losses 2021-23 (as in the materials study); no deep dive | 2026-12-22 |
 | IMS-060 | ~~CHRD~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $66.51 (price $121.99, ~5.3%/yr mid-cycle) | 2026-12-22 |
 | IMS-061 | ~~MTDR~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1.28 (price $43.87, ~2.4%/yr) | 2026-12-22 |
-| IMS-062 | ~~UFPI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.88 (price $71.27, ~13.1%/yr mid-cycle) | 2026-12-22 |
+| IMS-062 | ~~UFPI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.88 (price $71.27, ~13.1%/yr mid-cycle) Filing check 12-22: buy $56.88 → $54.49. | 2026-12-22 |
 | IMS-063 | ~~GXO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $6.51 (price $56.15, ~-4%/yr) | 2026-12-22 |
 | IMS-064 | ~~FLS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $37.12 (price $82.75, ~3.7%/yr) | 2026-12-22 |
 | IMS-065 | ~~VNT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $17.94 (price $42.95, ~4.7%/yr) | 2026-12-22 |

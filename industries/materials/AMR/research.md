@@ -56,3 +56,9 @@ Met coal prices, steel slump, mine accidents, rail and port disruptions, black l
 ## 5. Valuation
 
 See `valuation.yaml` and `valuation.md`. ~$1.75B EV (counting ~$0.28B of closing liabilities as debt) on ~$280M normalized unlevered owner earnings (~6x). Intrinsic $199.17; buy price **$111.24**; expected **~12.6%/yr** at $142.33. **Watch.**
+
+## Filing check (2026-12-22, Duet)
+
+[Fact] Company balance sheet at Dec 31, 2025 (filed with the FY2025 results): debt $13.4M ($3.6M current + $9.8M long-term); workers' compensation and black lung $191.0M; pension $87.3M; asset retirement obligations $204.7M noncurrent, and the 10-K gives $227.4M of reclamation and mine closing liabilities in total ($22.6M current); cash $366.0M plus $49.6M short-term investments. [Fact] 10-K cover: 12,792,685 shares at Feb 20, 2026. Change: we had counted only ~60% (~$280M) of these long-term liabilities as debt; the filing shows ~$505M, all of it counted now. Debt-like total 287 → 515 (Q3 2026 cash $334M from Webull kept); shares 12.7 → 12.8. Stock pay not yet checked: TODO.
+
+Result: buy price $111.24 → $92.56 (intrinsic $199.17 → $179.80; return at today's price 12.6% → 9.1%).
