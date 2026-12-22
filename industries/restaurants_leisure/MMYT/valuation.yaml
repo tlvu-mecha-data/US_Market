@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted.
+
+ticker: "MMYT"
+name: "MakeMyTrip Limited"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # India's leading online travel agent; rupee falls cut USD results; convertible notes; MOS 30%
+tailwind: tailwind
+updated: "2026-12-22"
+source: "Webull annual statements FY2022-FY2026 (years end 31 Mar, USD), quarterly Q3 FY2026-Q2 FY2027 (30 Sep 2026), balance sheet 30 Sep 2026, cash flow FY2023-26. Q2 FY2027 results via an Entrackr summary [Reference; TODO read the 6-K and the FY2026 20-F: convertible note terms, Trip.com stake, segment margins]. SEC EDGAR companyfacts not used."
+notes: "Deep dive 2026-12-22 (Duet). Revenue $304M (FY2022) -> $593M -> $783M -> $978M -> $1,044M (FY2026); TTM $1,067M. GAAP op. income -$30M (FY2022), $24M, $65M, $120M, $156M (FY2026); TTM $162M. Net income FY2026 $52M after ~$106M of non-operating finance cost (mostly non-cash accretion on convertible notes; cash interest paid only $2.6M). FY2024 net income $217M included a $124M tax benefit. Q2 FY2027: revenue $235.2M (+2.5% in USD, +11.2% in constant currency; rupee down ~10%), gross bookings $2.72B (+20.9% cc), adjusted op. profit $46.2M [Reference]. In FY2026 it raised ~$1.43B of debt (convertible notes) and spent ~$1.47B buying back shares (Trip.com stake) [Fact, Webull cash flow; Inference on purpose]. Cash + ST investments $809M, debt $1.465B (30 Sep 2026); equity negative after the buyback. 94.1M shares; 98.0M diluted (Q2 FY2027)."
+
+market:
+  price: 56.13             # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 98.0
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 7
+  long_term_debt: 1458           # mostly convertible notes, counted as debt at book value [Inference]
+  lease_liabilities: 0
+  cash: 428
+  short_term_investments: 381
+  operating_cash_needed: 150     # [Inference] customer advances and supplier payables of a travel agent
+  minority_interest: 10
+  non_operating_assets: 21       # long-term investments
+
+history:
+  - {year: 2022, revenue: 304, net_income: -45, dividends: 0, buybacks_net: , equity_end: , d_and_a: 29, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 593, net_income: -11, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 27, capex: 17, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 783, net_income: 217, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 27, capex: 13, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 978, net_income: 95, dividends: 0, buybacks_net: 15, equity_end: , d_and_a: 27, capex: 12, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1044, net_income: 52, dividends: 0, buybacks_net: 1473, equity_end: , d_and_a: 28, capex: 15, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 135   # UNLEVERED. TTM GAAP op. income $162M (after stock pay) x (1 - 20% tax) = ~$130M, plus D&A above capex ~$10M (D&A includes acquired-intangible amortization); interest income and note accretion left out. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.13                 # [Inference] gross bookings +21% cc, revenue +11% cc; rupee drag in USD
+  growth_6_10: 0.08
+  terminal_growth: 0.04
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

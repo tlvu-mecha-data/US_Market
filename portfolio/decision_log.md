@@ -10890,3 +10890,6 @@ U-Haul Holding: truck and trailer rental, self-storage, and its own insurers; ~$
 - Price $28.06 (Webull 2026-12-22). Enterprise workflow software at ~17x owner earnings. Expected ~6%/yr.
 - Main risk: an adverse Appian retrial, or customers moving workflow to bigger platforms.
 - Write-up: industries/software/PEGA/.
+
+## 2026-12-22 — MMYT (MakeMyTrip): Watch, buy price $14.33
+- India's top online travel agent; bookings +21% in constant currency, TTM GAAP op. income $162M, unlevered owner earnings ~$135M; debt-funded ~$1.47B buyback left equity negative. Price $56.13 is ~47x EV/owner earnings, ~-3%/yr. Research: industries/restaurants_leisure/MMYT/research.md.
