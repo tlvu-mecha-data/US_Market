@@ -11285,3 +11285,15 @@ Builders FirstSource: still Too hard after a revisit, but now close to a fair pr
 - Write-up: industries/it_services/CLVT/.
 ## 2026-12-22 — SFIX — Too hard (Duet, mid/small consumer)
 SFIX (Stitch Fix, Inc.). Too hard: operating losses every year FY2024-2026 and sales lower than five years ago. Not valued. Source: Webull. Details: industries/retail/SFIX/.
+
+## 2026-12-22 — CDP (COPT Defense Properties) — Watch, buy $4.42 (Duet)
+- Price $31.63 (Webull close 2026-12-19). Owner earnings ~$345m before interest; debt $2.58bn, 113.4m shares (Sept 2026). EV ~18x; ~3.3% a year at today's price. Defense-base offices with sticky government tenants, slow growth. Write-up: industries/real_estate/CDP/.
+
+## 2026-12-22 — CURB (Curbline Properties) — Too hard (Duet)
+- Price $29.42 (Webull close 2026-12-19). Spun off Oct 2024; one full year of results while still investing its spin-off cash. Paper buy $1.60. Write-up: industries/real_estate/CURB/.
+
+## 2026-12-22 — JOE (St. Joe) — Watch, buy $24.77 (Duet)
+- Price $62.16 (Webull close 2026-12-19). Owner earnings ~$142m; debt $542m, cash $118m, 56.6m shares (Sept 2026). EV ~27.8x; ~2.4% a year at today's price. 20c test ~24c (passes). Write-up: industries/real_estate/JOE/.
+
+## 2026-12-22 — MC (Moelis & Company) — Watch, buy $38.55 (Duet)
+- Price $44.82 (Webull close 2026-12-19). Owner earnings ~$250m for all holders (mid-cycle); no debt; ~84m shares incl. partnership units. EV ~13.9x; ~15.6% a year at today's price. Write-up: industries/asset_managers_brokers/MC/.

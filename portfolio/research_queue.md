@@ -1858,13 +1858,13 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-106 | ~~LAZ~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.67 (~11.2%/yr at $34.02) | 2026-12-22 |
 | FM-107 | ~~FULT~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.65 (~10.7%/yr at $19.85) | 2026-12-22 |
 | FM-108 | ~~UCB~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $21.18 (~11.3%/yr at $30.05) | 2026-12-22 |
-| FM-109 | CDP | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-110 | CURB | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-109 | ~~CDP~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $4.42 (~3.3%/yr at $31.63) | 2026-12-22 |
+| FM-110 | ~~CURB~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Too hard (spun off Oct 2024; one year of results; paper buy $1.60) | 2026-12-22 |
 | FM-111 | ~~CATY~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.31 (~11.7%/yr at $53.81) | 2026-12-22 |
-| FM-112 | JOE | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
-| FM-113 | MC | asset_managers_brokers | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-112 | ~~JOE~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Watch, buy price $24.77 (~2.4%/yr at $62.16) | 2026-12-22 |
+| FM-113 | ~~MC~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $38.55 (~15.6%/yr at $44.82) | 2026-12-22 |
 | FM-114 | ~~WSFS~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $45.87 (~10.5%/yr at $68.15) | 2026-12-22 |
-| FM-115 | PK | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
+| FM-115 | PK | real_estate | neutral | Duet | in progress | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-116 | PJT | asset_managers_brokers | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-117 | INDB | banks | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
 | FM-118 | HIW | real_estate | neutral | Duet | open | Second sweep: mid/small financials and REITs still missing (biggest first) | 2026-12-22 |
