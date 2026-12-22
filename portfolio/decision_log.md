@@ -8224,3 +8224,7 @@ Too hard (unpredictable cash flow; regulation / policy). YPF: Argentine state ow
 ## 2026-12-22 — OR — Watch $12.40 vs $34.45; ~31x owner earnings at a lower gold price; ~2%/yr
 - Biggest risk: gold price falling from near a record
 - Write-up: see the company folder (Duet mid/small cap lane, foreign list).
+
+## 2026-12-22 — CGNT — Too hard (Duet)
+- CGNT: Too hard. Profit only just turned positive (~6% operating margin) and the stock is ~56x earnings; customers are governments, so sales are lumpy and politically sensitive.
+- Revisit: after two more years of operating margin above ~12%, or a price near 10x owner earnings (~).
