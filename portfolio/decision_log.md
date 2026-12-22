@@ -3300,3 +3300,10 @@ Format:
   acquisition. EV/OE ~23x.
 - Method: unlevered OE ~$720m; growth 10%/5%; exit 15x. Webull.
 - Review on: FY2026 results (Feb 2027).
+## 2026-12-22 — FITB (Fifth Third) — Watch at $27.18 (Duet)
+
+- Decision: Watch. Buy price $27.18 (20%-a-year price; intrinsic $54.18 less 30% is $37.92). Price $46.69; ~6.3%/yr expected.
+- Why: solid regional bank, Comerica bought with stock (shares +37%), adjusted ROTCE 20.6%; but merger charges ~$1B,
+  retained test fails (17c / 6c per share), 2.1x tangible book.
+- Method: P/B-ROE on tangible book $22.01, normal ROTCE 17%, EPS ~$4.20 growing 5%, exit 1.6x, MOS 30%.
+- Review on: Q4 2026 results (Jan 2027).

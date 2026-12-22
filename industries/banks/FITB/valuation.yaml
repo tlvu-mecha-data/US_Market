@@ -1,0 +1,87 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+ticker: FITB
+name: Fifth Third Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Q3 2026 results (beancount.io summary of the Oct 2026 release); Webull Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Valued on TANGIBLE book $22.01/share (Q3 2026, after the Comerica deal, with $4.9B of bond losses in AOCI). Q3 2026: GAAP EPS $0.90, adjusted $1.13,
+  ROTCE 16.6% GAAP / 20.6% adjusted, CET1 10.0%, NCO 0.31%. 10-yr ROE avg 13.3%, worst 7.3%; per-share retained test 5.8c (fails).'
+market:
+  price: 46.69
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 904
+history:
+- year: 2015
+  net_income: 1712.0
+  dividends: 422.0
+  buybacks_net: 0
+  equity_end: 15839.0
+- year: 2016
+  net_income: 1547.0
+  dividends: 402.0
+  buybacks_net: 0
+  equity_end: 16205.0
+- year: 2017
+  net_income: 2180.0
+  dividends: 430.0
+  buybacks_net: 0
+  equity_end: 16200.0
+- year: 2018
+  net_income: 2193.0
+  dividends: 467.0
+  buybacks_net: 0
+  equity_end: 16250.0
+- year: 2019
+  net_income: 2512.0
+  dividends: 660.0
+  buybacks_net: 0
+  equity_end: 21203.0
+- year: 2020
+  net_income: 1427.0
+  dividends: 858.0
+  buybacks_net: 0
+  equity_end: 23111.0
+- year: 2021
+  net_income: 2770.0
+  dividends: 897.0
+  buybacks_net: 0
+  equity_end: 22210.0
+- year: 2022
+  net_income: 2446.0
+  dividends: 927.0
+  buybacks_net: 0
+  equity_end: 17327.0
+- year: 2023
+  net_income: 2349.0
+  dividends: 1060.0
+  buybacks_net: 0
+  equity_end: 19172.0
+- year: 2024
+  net_income: 2314.0
+  dividends: 1176.0
+  buybacks_net: 0
+  equity_end: 19645.0
+- year: 2025
+  net_income: 2522.0
+  dividends: 1163.0
+  buybacks_net: 0
+  equity_end: 21724.0
+financial:
+  bvps: 22.01
+  sustainable_roe: 0.17
+  retention: 0.4
+  eps_normalized: 4.2
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
