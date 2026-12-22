@@ -6026,3 +6026,12 @@ Watch, buy price $34.26 vs $64.38 (Dec 21 close). Unlevered owner earnings ~$1.0
 - Why: Japan's largest bank; ROE up from 4.5% to ~11% with higher rates, P/B 1.45x; recovery priced in
 - Method: P/B-ROE per ADR, book $12.96, normal ROE 10% (EPS ~$1.30), growth 4%, exit 1.0x, MOS 30%
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — PDD (PDD Holdings) — Watch at $82.39, close to buy (Duet)
+
+- Price $87.74 per ADS (Webull close 2026-12-21). Owner earnings ~$11.5B unlevered (TTM op. income RMB104.7B, 20% tax, at ~7.10/USD);
+  EV ~$76B after holding back ~$22B of merchant funds = ~7x. Growth 4%, 60% of profit credited as kept cash, exit 8x, MOS 40% →
+  intrinsic $147.78, buy price $82.39, ~17%/yr expected, ~6.5% above the buy price.
+- Passes 20c (~29c 2021–25). Risks: growth slowed (FY2025 op. income −14%), Temu trade rules, no dividends/buybacks, VIE/China policy,
+  thin disclosure. Read the 20-F before acting.
+- Research: `industries/internet_platforms/PDD/`.
