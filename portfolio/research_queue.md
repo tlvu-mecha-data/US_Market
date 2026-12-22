@@ -1327,7 +1327,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | Second look 2026-12-22: Watch, buy $3.94 vs $4.65 (~13%/yr), checked against the Q3 2026 release (RUCKUS also sold; $1.50 paid Nov 6). Was Too hard for now: just sold most of the business. | 2026-12-22 |
 | M76 | ~~UPWK~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.11 vs $7.19 (~11%/yr) Annual-report check 12-22: buy $5.11 held. | 2026-12-22 |
 | M77 | ~~MITK~~ | tech_hardware | see industry | Duet | done | Watch, buy $7.41 vs $17.57 (~-3%/yr) | 2026-12-22 |
-| M78 | ~~YEXT~~ | it_services | see industry | Duet | done | Too hard: flat revenue, GAAP-profitable only since FY2026 (~10% margin) | 2026-12-22 |
+| M78 | ~~YEXT~~ | it_services | see industry | Duet | done | Second look 2026-12-22: Watch, buy $2.30 vs $7.27 (~-3%/yr). Was Too hard: flat revenue, GAAP-profitable only since FY2026. | 2026-12-22 |
 | M79 | ~~CCSI~~ | software | see industry | Duet | done | Watch, buy $8.49 vs $35.59 (~3%/yr, debt) | 2026-12-22 |
 | M80 | ~~SCHL~~ | media_entertainment | see industry | Duet | done | Watch, buy $9.42 vs $34.39 (~-2%/yr) | 2026-12-22 |
 | M81 | ~~NRDS~~ | it_services | see industry | Duet | done | Watch, buy $6.04 vs $8.16 (~11%/yr) Annual-report check 12-22: buy $6.04 held. | 2026-12-22 |
