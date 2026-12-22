@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ZBRA"
+name: "Zebra Technologies Corporation"
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-22"
+source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM EPS $12.39; Webull close 2026-12-21"
+notes: "EPS 2018-25 $7.75, 10.08, 9.35, 15.53, 8.81, 5.72, 10.18, 8.18; TTM $12.39. 2025: operating cash 917, capex 86, buybacks 587, acquisitions ~1,369. Q3 2026: debt 2,571 (2,077 due within a year), cash 182, equity 3,568, 47.2m shares."
+
+market:
+  price: 327.53
+  price_date: "2026-12-21"
+  price_source: "Webull close"
+  diluted_shares_m: 47.2
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 2077
+  long_term_debt: 494
+  lease_liabilities: 0
+  cash: 182
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 5629, net_income: 837, dividends: 0, buybacks_net: 57, equity_end: 2972, d_and_a: 187, capex: 59, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5780, net_income: 463, dividends: 0, buybacks_net: 751, equity_end: 2746, d_and_a: 204, capex: 75, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4582, net_income: 296, dividends: 0, buybacks_net: 52, equity_end: 3037, d_and_a: 176, capex: 87, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4981, net_income: 528, dividends: 0, buybacks_net: 47, equity_end: 3592, d_and_a: 172, capex: 59, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5393, net_income: 419, dividends: 0, buybacks_net: 587, equity_end: 3618, d_and_a: 185, capex: 86, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

@@ -5043,3 +5043,7 @@ Watch, buy price $34.49 vs $103.65 (Dec 21 close). BVPS $42.09, ROE ~11%, 2026 a
 - Review on: Q4 2026 results (late Jan 2027).
 ## 2026-12-22 — VCYT (Veracyte) — Watch at $20.16 (Duet mid/small lane)
 - Price $36.37 (close 2026-12-21); ~4%/yr. Cancer gene tests, profitable since 2024, TTM operating income $104m, no debt. EV ~29x owner earnings ~$90m. Main risk: test payment rates.
+
+## 2026-12-22 — ZBRA — Watch, buy price $112.56
+- Biggest risk: Customer spending cycles; near-term debt
+- Write-up: see the company folder (Duet tech lane).

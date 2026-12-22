@@ -585,6 +585,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CORT](../industries/pharma_biotech/CORT/research.md) | pharma_biotech | tailwind | $83.99 | 2026-12-21 | $48.43 | **$29.06** | 189.1% above | -3.5% | 22.4% | -3.9% | EV/OE 32.6x | 2026-12-22 |
 |  | [AVGO](../industries/semiconductors/AVGO/research.md) | semiconductors | tailwind | $389.05 | 2026-12-17 | $224.28 | **$134.57** | 189.1% above | -1.7% | 44.5% | — | EV/OE 37.2x | 2026-12-18 |
 |  | [DGX](../industries/healthcare_services/DGX/research.md) | healthcare_services | neutral | $271.81 | 2026-12-18 | $185.75 | **$94.01** | 189.1% above | 0.5% | 17.4% | -58.8% | EV/OE 24.4x | 2026-12-21 |
+|  | [ZBRA](../industries/tech_hardware/ZBRA/research.md) | tech_hardware | neutral | $327.53 | 2026-12-21 | $201.87 | **$112.56** | 191.0% above | -0.2% | 13.9% | -34.3% | EV/OE 25.7x | 2026-12-22 |
 |  | [RBC](../industries/industrial_machinery/RBC/research.md) | industrial_machinery | tailwind | $529.38 | 2026-12-19 | $267.72 | **$181.79** | 191.2% above | -2.8% | 7.2% | 11.0% | EV/OE 39.7x | 2026-12-22 |
 |  | [USFD](../industries/business_services/USFD/research.md) | business_services | neutral | $109.36 | 2026-12-21 | $77.70 | **$37.48** | 191.8% above | 2.2% | 9.0% | — | EV/OE 27.3x | 2026-12-22 |
 |  | [MOG-A](../industries/industrial_machinery/MOG-A/research.md) | industrial_machinery | tailwind | $339.58 | 2026-12-19 | $191.02 | **$116.14** | 192.4% above | -1.4% | 14.1% | 39.3% | EV/OE 31.0x | 2026-12-22 |
