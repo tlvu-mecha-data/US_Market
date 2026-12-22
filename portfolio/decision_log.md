@@ -3530,3 +3530,8 @@ Format:
   = ~10x. Growth 3%, exit 9x, MOS 40% → intrinsic $56.87, buy price $19.95, ~9%/yr expected.
 - Risks: weak cash conversion, flat car output, Chinese competition, $5.4B debt; GAAP far below adjusted. 20c fails on history.
 - Review on: FY2026 results (Feb 2027). Research: `industries/autos/APTV/`.
+
+## 2026-12-22 — OHI (Omega Healthcare Investors) — Watch, buy price $23.65 (Duet)
+- Price $48.00 (Webull close 2026-12-19), 5.6% yield. Owner earnings ~$1,120m before interest, EV/OE ~16.7x. Expected ~7%/yr.
+- Cash flow per share flat for ten years; growth funded with new shares. 20c test not meaningful (pays out more than profit).
+- Main risk: nursing-home operators failing to pay rent, Medicaid cuts. High risk, 35% margin. Write-up: industries/real_estate/OHI/.

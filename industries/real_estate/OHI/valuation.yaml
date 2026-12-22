@@ -1,0 +1,105 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OHI
+name: Omega Healthcare Investors, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $2.47 (19x), dividend $2.68 (5.6% yield). Owner earnings ~$1,120m before interest = operating cash flow $879m (FY2025, tenants pay upkeep under triple-net leases) + ~$224m interest paid,
+  nudged up for 2026 growth. Operating cash flow per share flat: $3.19 (2016), $2.97 (2025).'
+market:
+  price: 48.0
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 304
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.82
+  dividends: 2.4
+  buybacks_net: null
+  equity_end: 19.67
+- year: 2017
+  revenue: null
+  net_income: 0.49
+  dividends: 2.54
+  buybacks_net: null
+  equity_end: 17.93
+- year: 2018
+  revenue: null
+  net_income: 1.34
+  dividends: 2.64
+  buybacks_net: null
+  equity_end: 17.02
+- year: 2019
+  revenue: null
+  net_income: 1.54
+  dividends: 2.65
+  buybacks_net: null
+  equity_end: 18.25
+- year: 2020
+  revenue: null
+  net_income: 0.68
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 16.62
+- year: 2021
+  revenue: null
+  net_income: 1.71
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 16.34
+- year: 2022
+  revenue: null
+  net_income: 1.75
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 15.41
+- year: 2023
+  revenue: null
+  net_income: 1.0
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 14.57
+- year: 2024
+  revenue: null
+  net_income: 1.55
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 16.25
+- year: 2025
+  revenue: null
+  net_income: 1.94
+  dividends: 2.68
+  buybacks_net: null
+  equity_end: 17.53
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 4021
+  lease_liabilities: 0
+  cash: 196
+  short_term_investments: 0
+  minority_interest: 257
+assumptions:
+  normalized_owner_earnings: 1120
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.95
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
