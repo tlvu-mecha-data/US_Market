@@ -316,6 +316,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AIZ](../industries/insurance/AIZ/research.md) | insurance | neutral | $300.49 | 2026-12-22 | $262.29 | **$170.21** | 76.5% above | 5.8% | 15.2% | 15.9% | P/B 2.47x | 2026-12-22 |
 |  | [UAN](../industries/materials/UAN/research.md) | materials | neutral | $92.81 | 2026-12-21 | $112.18 | **$52.50** | 76.8% above | 9.9% | 40.6% | — | EV/OE 9.8x | 2026-12-21 |
 |  | [CFG](../industries/banks/CFG/research.md) | banks | neutral | $54.95 | 2026-12-22 | $47.49 | **$31.04** | 77.0% above | 5.7% | 7.9% | 15.9% | P/B 1.58x | 2026-12-22 |
+|  | [ACLS](../industries/industrial_machinery/ACLS/research.md) | industrial_machinery | tailwind | $105.15 | 2026-12-19 | $91.28 | **$59.33** | 77.2% above | 4.9% | 25.4% | 2.9% | EV/OE 19.6x | 2026-12-22 |
 |  | [CNO](../industries/insurance/CNO/research.md) | insurance | neutral | $51.00 | 2026-12-19 | $44.93 | **$28.76** | 77.3% above | 5.4% | 13.4% | 1.2% | P/B 1.38x | 2026-12-22 |
 |  | [HSBC](../industries/banks/HSBC/research.md) | banks | neutral | $77.12 | 2026-12-22 | $68.12 | **$43.45** | 77.5% above | 5.5% | 11.3% | 15.6% | P/B 1.35x | 2026-12-22 |
 |  | [RY](../industries/banks/RY/research.md) | banks | neutral | $180.08 | 2026-12-22 | $141.54 | **$101.30** | 77.8% above | 5.9% | 15.0% | 8.9% | P/B 2.37x | 2026-12-22 |
