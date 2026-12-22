@@ -9086,3 +9086,10 @@ VSTS (Vestis, uniform and workplace supplies rental, Aramark spin-off 2023). Buy
 - Price $14.46 (Webull 2026-12-22). Manufactured-housing REIT, ~19x owner earnings. Expected ~8%/yr.
 - Main risk: growth that keeps needing new shares, so value per share rises slowly.
 - Write-up: industries/real_estate/UMH/.
+
+
+## 2026-12-22 — MAMA: Watch at $3.20
+
+- Decision: **Watch**, buy price $3.20 (intrinsic $5.33). Price $9.85 (Dec 21 close), ~-15% a year expected.
+- Why: fast sales growth but thin, falling margins; fails the 20-cent test; ~57x owner earnings.
+- Plain-English doc: pending (Claude Docs daily limit).

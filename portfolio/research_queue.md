@@ -1815,8 +1815,8 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-140 | ~~CCU~~ | beverages | neutral | Duet | done | done 2026-12-22, Watch $0.59 | 2026-12-22 |
 | CDS-141 | ~~ODD~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-142 | ~~HNST~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
-| CDS-143 | MAMA | food_household | neutral | Duet | in progress | Staples group (added 2026-12-22, coordinator note: US-listed consumer staples under $2B with no verdict, profitable first; checked HCS rows first): Mama's Creations (deli prepared foods), $0.45B | 2026-12-22 |
-| CDS-144 | LWAY | food_household | neutral | Duet | to do | Staples group (added 2026-12-22, coordinator note: US-listed consumer staples under $2B with no verdict, profitable first; checked HCS rows first): Lifeway Foods (kefir), $0.29B | 2026-12-22 |
+| CDS-143 | ~~MAMA~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $3.20 | 2026-12-22 |
+| CDS-144 | LWAY | food_household | neutral | Duet | in progress | Staples group (added 2026-12-22, coordinator note: US-listed consumer staples under $2B with no verdict, profitable first; checked HCS rows first): Lifeway Foods (kefir), $0.29B | 2026-12-22 |
 | CDS-145 | NATR | food_household | neutral | Duet | to do | Staples group (added 2026-12-22, coordinator note: US-listed consumer staples under $2B with no verdict, profitable first; checked HCS rows first): Nature's Sunshine (vitamins and supplements, direct selling), $0.18B | 2026-12-22 |
 
 ## Duet lane (continued): large US-listed financials and REITs outside the S&P 500 (added 2026-12-22)
