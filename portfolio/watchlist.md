@@ -215,6 +215,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CROX](../industries/apparel_luxury/CROX/research.md) | apparel_luxury | neutral | $144.07 | 2026-12-21 | $179.58 | **$93.37** | 54.3% above | 10.3% | 852.9% | -28.8% | EV/OE 11.0x | 2026-12-22 |
 |  | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $48.08 | 2026-12-21 | $72.34 | **$31.08** | 54.7% above | 13.0% | 9.2% | 64.8% | EV/OE 11.5x | 2026-12-21 |
 |  | [WF](../industries/banks/WF/research.md) | banks | neutral | $65.63 | 2026-12-22 | $79.02 | **$42.41** | 54.8% above | 8.6% | 10.3% | 15.8% | P/B 0.67x | 2026-12-22 |
+|  | [WEYS](../industries/apparel_luxury/WEYS/research.md) | apparel_luxury | neutral | $42.80 | 2026-12-21 | $39.17 | **$27.64** | 54.8% above | 5.2% | 12.2% | — | EV/OE 12.5x | 2026-12-22 |
 |  | [BOOT](../industries/retail/BOOT/research.md) | retail | neutral | $139.87 | 2026-12-17 | $175.54 | **$90.33** | 54.8% above | 9.3% | 27.1% | 21.4% | EV/OE 18.6x | 2026-12-18 |
 |  | [RHI](../industries/business_services/RHI/research.md) | business_services | headwind | $35.39 | 2026-12-21 | $38.09 | **$22.85** | 54.9% above | 9.7% | 29.8% | — | EV/OE 12.2x | 2026-12-22 |
 |  | [BOKF](../industries/banks/BOKF/research.md) | banks | neutral | $110.91 | 2026-12-19 | $104.29 | **$71.56** | 55.0% above | 9.5% | 10.8% | 10.5% | P/B 1.14x | 2026-12-22 |
@@ -366,6 +367,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VIRT](../industries/asset_managers_brokers/VIRT/research.md) | asset_managers_brokers | neutral | $52.21 | 2026-12-19 | $46.61 | **$28.36** | 84.1% above | 4.6% | 39.9% | -0.3% | P/B 4.03x | 2026-12-22 |
 |  | [HD](../industries/retail/HD/research.md) | retail | neutral | $330.11 | 2026-12-17 | $261.03 | **$179.20** | 84.2% above | 7.5% | 642.3% | -25.6% | EV/OE 22.7x | 2026-12-18 |
 |  | [TPB](../industries/food_household/TPB/research.md) | food_household | neutral | $55.27 | 2026-12-21 | $61.13 | **$30.00** | 84.2% above | 6.6% | — | 12.8% | EV/OE 18.2x | 2026-12-22 |
+|  | [KARO](../industries/software/KARO/research.md) | software | tailwind | $57.80 | 2026-12-22 | $53.12 | **$31.33** | 84.5% above | 6.0% | — | 44.1% | EV/OE 28.4x | 2026-12-22 |
 |  | [TLK](../industries/telecom_cable/TLK/research.md) | telecom_cable | neutral | $11.60 | 2026-12-21 | $14.34 | **$6.29** | 84.5% above | 8.3% | — | -16.2% | EV/OE 11.9x | 2026-12-22 |
 |  | [OLLI](../industries/retail/OLLI/research.md) | retail | positive | $98.18 | 2026-12-21 | $95.75 | **$53.20** | 84.5% above | 4.5% | 12.1% | -0.3% | EV/OE 23.0x | 2026-12-22 |
 |  | [BNS](../industries/banks/BNS/research.md) | banks | neutral | $79.03 | 2026-12-22 | $61.09 | **$42.76** | 84.8% above | 5.8% | 10.6% | 1.4% | P/B 1.54x | 2026-12-22 |
@@ -1048,6 +1050,7 @@ _Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PSA](../industries/real_estate/PSA/research.md) | real_estate | neutral | $320.59 | 2026-12-21 | $147.85 | **$94.76** | 238.3% above | 0.6% | 26.0% | 6.3% | EV/OE 25.3x | 2026-12-21 |
 |  | [IBM](../industries/software/IBM/research.md) | software | tailwind | $281.44 | 2026-12-21 | $146.32 | **$83.02** | 239.0% above | -2.4% | 27.3% | — | EV/OE 27.2x | 2026-12-22 |
 |  | [MGNI](../industries/internet_platforms/MGNI/research.md) | internet_platforms | neutral | $32.77 | 2026-12-22 | $15.95 | **$9.62** | 240.7% above | -5.2% | — | — | EV/OE 49.5x | 2026-12-22 |
+|  | [HTO](../industries/utilities/HTO/research.md) | utilities | tailwind | $54.31 | 2026-12-19 | $21.23 | **$15.92** | 241.2% above | 6.5% | 6.7% | 33.9% | P/B 1.19x | 2026-12-22 |
 |  | [WLY](../industries/media_entertainment/WLY/research.md) | media_entertainment | neutral | $46.54 | 2026-12-22 | $36.04 | **$13.64** | 241.3% above | 4.4% | — | — | EV/OE 14.9x | 2026-12-22 |
 |  | [KR](../industries/retail/KR/research.md) | retail | neutral | $67.39 | 2026-12-21 | $47.03 | **$19.68** | 242.4% above | 2.9% | 19.3% | — | EV/OE 17.3x | 2026-12-22 |
 |  | [JBL](../industries/tech_hardware/JBL/research.md) | tech_hardware | neutral | $311.46 | 2026-12-21 | $192.83 | **$90.60** | 243.8% above | -5.2% | 50.9% | — | EV/OE 29.7x | 2026-12-22 |
