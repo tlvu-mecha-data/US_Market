@@ -940,7 +940,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M79 | ~~CCSI~~ | software | see industry | Duet | done | Watch, buy $8.49 vs $35.59 (~3%/yr, debt) | 2026-12-22 |
 | M80 | ~~SCHL~~ | media_entertainment | see industry | Duet | done | Watch, buy $9.42 vs $34.39 (~-2%/yr) | 2026-12-22 |
 | M81 | ~~NRDS~~ | it_services | see industry | Duet | done | Watch, buy $6.04 vs $8.16 (~11%/yr) | 2026-12-22 |
-| M82 | IIIV | software | see industry | Duet | in progress | Small cap outside S&P 500/400 (Murphy 2026-12-22 'Continue'); no deep dive yet; i3 Verticals, Inc., $0.51B | 2026-12-22 |
+| M82 | ~~IIIV~~ | software | see industry | Duet | done | Too hard: GAAP operating loss TTM after selling merchant arm; debt | 2026-12-22 |
 | M-note | — | — | — | Duet | note | Added 2026-12-22 16:30 UTC: profitable small caps ~$0.5-2.5B (Webull). Left to other lanes by sector: DOCS, HSTM, GDRX (health care), SN (consumer), DLX, EBF, LYTS (industrials). Left out as losses on Webull TTM: GTM, AIOT, SSTK, BYRN, ANGI, UNIT. | 2026-12-22 |
 | FM-01 | ~~MKL~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,208.67 (~10.5%/yr at $1,838.85) | 2026-12-22 |
 | FM-02 | ~~FCNCA~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1,446.53 (~12%/yr at $1,953.84) | 2026-12-22 |

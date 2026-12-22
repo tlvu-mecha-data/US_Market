@@ -6414,3 +6414,6 @@ Watch, buy price $15.69 vs $47.30 (Dec 21 close). Mid-cycle unlevered owner earn
 
 ## 2026-12-22 — RIVN (Rivian): Too hard
 - Losses every year ($3.6B 2025, $2.6B op. loss in 9M 2026); shares 913M -> 1,446M. No earnings to value. Price $13.86. Duet consumer discretionary lane (row 91k).
+## 2026-12-22 — IIIV (i3 Verticals) — Too hard (Duet)
+- Price $20.15 (Webull 2026-12-22). GAAP operating loss TTM after the 2024 sale of its merchant-payments arm; $118.5M debt vs $3.7M cash; complex holding structure with minority partners.
+- Revisit after a full year of GAAP operating margin above ~10%.
