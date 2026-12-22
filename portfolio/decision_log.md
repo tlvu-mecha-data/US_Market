@@ -5745,3 +5745,10 @@ Watch, buy price $33.82 vs $68.85 (Dec 21 close). BVPS $43.98, ROE ~10%, 2026 re
 - Plain-English doc: pending (Claude Doc daily limit reached 2026-12-22).
 
 Watch, buy price $31.68 vs $69.10 (Dec 21 close). BVPS $31.01, ROE ~12%, 2026 adjusted EPS $3.83-3.90, 2027 $4.08-4.17, growth 6-8%. Fair P/B 1.46x, intrinsic $45.26, MOS 30%. Expected ~5.0%/yr. 20-cent test passes (~24c). Q3 GAAP hit by NorthStar impairment.
+## 2026-12-22 — KNF (Knife River) — Watch at $17.63 (Duet mid/small cap lane)
+
+- Decision: Watch. Buy price $17.63 (20%-a-year price; intrinsic $46.71). Price $51.56 (2026-12-19); ~5.5%/yr expected.
+- Why: aggregates, ready-mix, asphalt and roads in central/western US; quarry reserves, but margins below peers, profit flat since 2023,
+  $1.55B debt after Strata; ROE ~13%; retained test fails (4c).
+- Method: EV/owner earnings ~$250M at a normal margin; EV ~$4.3B = ~17x; growth 5%, exit 14x, MOS 30%. Webull FY2020-25 and TTM.
+- Review on: Q4 2026 results (Feb 2027).

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# OE basis: [Inference] operating margin 11% (2023-24), 9.2% (2025), ~8.1% TTM to Q3 2026 after buying Strata. Normal ~10% x ~3,400
+# revenue = ~340 x (1-0.26) = ~250. Capex (348 in 2025) above depreciation (~194) includes new plants and quarries; maintenance
+# set to depreciation.
+ticker: KNF
+name: Knife River Corporation
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
+notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Crushed stone, sand and gravel, ready-mix concrete, asphalt and road
+  contracting in the central and western US; spun off from MDU Resources in 2023 [Reference]. Bought Strata (Minnesota and Dakotas)
+  in 2025 with debt [Reference]. Debt 1,553 vs cash 118 at Q3 2026; no dividend.
+market:
+  price: 51.56
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 56.9
+balance_sheet:
+  short_term_debt: 19
+  long_term_debt: 1534
+  lease_liabilities: 0
+  cash: 118
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 61
+history:
+- {year: 2021, revenue: 2229, net_income: 130, dividends: 0, buybacks_net: 0, equity_end: 1100, d_and_a: 101, capex: 174, sbc: 0}
+- {year: 2022, revenue: 2535, net_income: 116, dividends: 0, buybacks_net: 0, equity_end: 1150, d_and_a: 118, capex: 178, sbc: 0}
+- {year: 2023, revenue: 2830, net_income: 183, dividends: 0, buybacks_net: 0, equity_end: 1320, d_and_a: 124, capex: 124, sbc: 0}
+- {year: 2024, revenue: 2899, net_income: 202, dividends: 0, buybacks_net: 0, equity_end: 1530, d_and_a: 137, capex: 172, sbc: 0}
+- {year: 2025, revenue: 3146, net_income: 157, dividends: 0, buybacks_net: 3, equity_end: 1690, d_and_a: 194, capex: 348, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
