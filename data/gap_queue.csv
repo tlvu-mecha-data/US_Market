@@ -1074,7 +1074,7 @@ G-1072,SION,"Sionna Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq
 G-1073,LUNG,Pulmonx Corp,medical_devices,Medical devices and supplies,Nasdaq,139,under $300M,89,no,1645289,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1074,PRE,Prenetics Global Ltd,pharma_biotech,Pharma and biotech,Nasdaq,138,under $300M,201,no,2519334,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-1075,SRBK,"SR Bancorp, Inc.",banks,Banks,Nasdaq,138,under $300M,51,yes,515818,,pass,insiders 10%,False,Duet,claimed
-G-1076,PED,PEDEVCO CORP,energy,Oil and gas producers,NYSE,138,under $300M,145,no,277137,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1076,PED,PEDEVCO CORP,energy,Oil and gas producers,NYSE,138,under $300M,145,no,277137,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1077,USBC,"USBC, Inc.",banks,Specialty and consumer finance,NYSE,138,under $300M,0,no,89747,yes,,,False,Duet tech large,done: Too hard
 G-1078,MOVE,"Corvex, Inc.",it_services,IT services and systems,Nasdaq,137,under $300M,9,no,1236503,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1079,XGN,EXAGEN INC.,healthcare_services,Medical labs,Nasdaq,137,under $300M,73,no,2190739,,,losing money,False,Duet,"done (HC small lane, Too hard)"
