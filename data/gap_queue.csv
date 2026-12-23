@@ -888,7 +888,7 @@ G-0886,VOGX,"Vogenx, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,217,under $3
 G-0887,EFSI,EAGLE FINANCIAL SERVICES INC,banks,Banks,Nasdaq,217,under $300M,91,yes,1121480,,fail,dilution 14%/yr; insiders 19%,False,Duet,open
 G-0888,OFLX,"Omega Flex, Inc.",industrial_machinery,Fabricated metal products,Nasdaq,217,under $300M,98,yes,954208,,pass,insiders 41%,False,Duet,claimed (IMS lane)
 G-0889,CLPT,"ClearPoint Neuro, Inc.",medical_devices,Medical devices and supplies,Nasdaq,217,under $300M,45,no,3961752,,,losing money,False,Duet,open
-G-0890,RPGL,Republic Power Group Ltd,software,Software,Nasdaq,217,under $300M,"9,831",no,1338920,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-0890,RPGL,Republic Power Group Ltd,software,Software,Nasdaq,217,under $300M,"9,831",no,1338920,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-0891,ARCT,Arcturus Therapeutics Holdings Inc.,pharma_biotech,Pharma and biotech,Nasdaq,216,under $300M,31,no,4986501,,,losing money,False,Duet,open
 G-0892,PCYO,PURE CYCLE CORP,utilities,Water utilities,Nasdaq,216,under $300M,36,yes,1203496,,pass,insiders 6%,False,Duet,open
 G-0893,FCAP,FIRST CAPITAL INC,banks,Banks,Nasdaq,215,under $300M,56,yes,2656917,,pass,insiders 5%,False,Duet,claimed
