@@ -3861,3 +3861,6 @@ Bitcoin miner losing money (last 12 months about -$1.23 a share); price $4.57, d
 - IRDM: Too hard (hard to understand). Iridium (satellite phone and data network): Q3 2026 revenue $245.7M (+8%), operational EBITDA $135.6M, net debt $2.06B (4.2x EBITDA) after buying Aireon in July 2026 [Fact: Q3 2026 8-K press release]. Rocket Lab agreed on June 28, 2026 to buy Iridium.
 - Revisit: only if the Rocket Lab deal fails.
 
+## 2026-12-23 — XPON — Too hard (Duet tech large, gap queue)
+- XPON: Too hard (unpredictable cash flow). Expion Energy (formerly Expion360.
+- Revisit: after a year of audited results for the new business.
