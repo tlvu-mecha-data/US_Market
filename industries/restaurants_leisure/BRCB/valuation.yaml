@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions (Class A + Class B units, all economic interests).
+
+ticker: "BRCB"
+name: "Black Rock Coffee Bar, Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull quarterly income statements Q3 2025-Q3 2026, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read (SEC site blocked); TODO read the 10-Q for store counts, unit economics and the tax receivable agreement."
+notes: "Deep dive 2026-12-23 (Duet, consumer large lane, gap queue $300-600M). Drive-through coffee chain in the western and southern US, listed in 2025 [Reference]. Up-C structure: 20.0M Class A shares trade; 50.1M total economic shares; minority interest $55.2M. Revenue $51.5M (Q3 2025) -> $66.8M (Q3 2026, +30%). Operating income last four quarters $1.8M, $2.7M, $4.1M, $2.8M (~$11.4M); D&A ~$3.5-4.0M a quarter. Debt $38.1M; cash $13.6M; deferred taxes $64.6M and other liabilities $164.7M (leases and tax receivable agreement, not split on Webull). Price $24.23 high, $6.11 low in the last year."
+
+market:
+  price: 9.82              # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 50.1
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1.4
+  long_term_debt: 36.7
+  lease_liabilities: 0
+  cash: 13.6
+  short_term_investments: 0
+  operating_cash_needed: 5
+  minority_interest: 0            # already inside the 50.1M economic shares
+  non_operating_assets: 0
+
+history:
+  - {year: 2026, revenue: 238.8, net_income: 3.8, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 15.0, capex: , sbc: , interest_expense: 2.0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 10   # UNLEVERED [Inference]. TTM operating income ~$11.4M x 0.75 = ~$8.6M; D&A ~$15M roughly covers maintenance capex on ~a few hundred stands; growth capex excluded.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.20                # [Inference] new stores; revenue +30% in Q3 2026
+  growth_6_10: 0.10
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

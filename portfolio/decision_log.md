@@ -535,3 +535,4 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 
 ## 2026-12-23: consumer names $300-600M from the gap queue (Duet, consumer large lane)
 - SHOE: Watch, buy $8.63 vs $12.37 (debt-free, 0.5x book, profit falling; ~7.9%/yr)
+- BRCB: Watch, buy $3.40 vs $9.82 (~52x owner earnings)

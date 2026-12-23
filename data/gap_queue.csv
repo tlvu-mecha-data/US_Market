@@ -589,7 +589,7 @@ G-0587,ANGO,ANGIODYNAMICS INC,medical_devices,Medical devices and supplies,Nasda
 G-0588,OPRT,Oportun Financial Corp,banks,Specialty and consumer finance,Nasdaq,486,$300M-$1B,421,yes,4607196,,,,False,Duet,open
 G-0589,GLRE,"GREENLIGHT CAPITAL RE, LTD.",insurance,Property and casualty insurance,Nasdaq,486,$300M-$1B,661,yes,1777504,,,,False,Duet,open
 G-0590,ALEC,"Alector, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,485,$300M-$1B,230,yes,9478381,,,,False,Duet,open
-G-0591,BRCB,"Black Rock Coffee Bar, Inc.",restaurants_leisure,Restaurants,Nasdaq,485,$300M-$1B,239,yes,4245353,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0591,BRCB,"Black Rock Coffee Bar, Inc.",restaurants_leisure,Restaurants,Nasdaq,485,$300M-$1B,239,yes,4245353,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0592,KRNY,Kearny Financial Corp.,banks,Banks,Nasdaq,483,$300M-$1B,180,yes,4831135,,,,False,Duet,open
 G-0593,CGEM,"Cullinan Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,483,$300M-$1B,24,no,9087196,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0594,OVID,Ovid Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,480,$300M-$1B,1,no,5011923,,,,False,Duet,"done (HC small lane, Too hard)"
