@@ -3112,3 +3112,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — HTCO — Too hard (Duet tech large, gap queue micro-cap)
 - HTCO: Too hard (dilution). revenue about $339M on the gap list; gap list screen: losing money; thin trading ~$43K/day; losses (EPS TTM -2.0334); price $1.0678 vs a 52-week high of $56.59, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $9.3M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — ZTG — Too hard (Duet tech large, gap queue micro-cap)
+- ZTG: Too hard (dilution). revenue about $2M on the gap list; gap list screen: losing money; losses (EPS TTM -0.0659); price $0.3969 vs a 52-week high of $12.25, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $8.9M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
