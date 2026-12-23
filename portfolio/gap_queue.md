@@ -1701,7 +1701,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1689 | NNVC | NANOVIRICIDES, INC. | pharma_biotech | 27 | 0 | no | 224K | yes |  |  | Duet tech large | done: Too hard |
 | G-1690 | FTFT | Future FinTech Group Inc. | business_services | 27 | 2 | no | 101K |  |  | losing money | Duet | open |
 | G-1691 | ATHE | ALTERITY THERAPEUTICS LTD | pharma_biotech | 27 | 1 | no | 30K |  |  | losing money; thin trading ~$30K/day | Duet | done (HC small lane, Too hard) |
-| G-1692 | RMCO | Royalty Management Holding Corp | real_estate | 27 | 7 | no | 36K |  |  | losing money; thin trading ~$36K/day | Duet | claimed (HC large lane) |
+| G-1692 | RMCO | Royalty Management Holding Corp | real_estate | 27 | 7 | no | 36K |  |  | losing money; thin trading ~$36K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1693 | FLNA | FILANA THERAPEUTICS, INC. | pharma_biotech | 27 |  | no | 406K | yes |  |  | Duet tech large | done: Too hard |
 | G-1694 | INMB | Inmune Bio Inc. | pharma_biotech | 27 | 0 | no | 266K | yes |  |  | Duet tech large | done: Too hard |
 | G-1695 | BTCS | BTCS Inc. | banks | 27 | 16 | no | 288K |  |  | losing money | Duet | claimed (HC large lane) |

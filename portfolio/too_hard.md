@@ -2750,3 +2750,4 @@ by the screening code; move one here when a person has looked at it.
 | SLMT | banks | 2026-12-23 | unpredictable cash flow | Solmate Infrastructure: Crypto-treasury company losing money; price $2.33, down from $23.40 in a year. (Webull, Duet) | n/a |
 | HIT | insurance | 2026-12-23 | unpredictable cash flow | Health In Tech: Insurance technology firm losing money; price $0.37, below the $1 listing minimum; only 30M of 80M shares trade. (Webull, Duet) | n/a |
 | ORIO | banks | 2026-12-23 | unpredictable cash flow | Orion Digital: Losing money (last 12 months about -$0.45 a share); price $1.10. (Webull, Duet) | n/a |
+| RMCO | real_estate | 2026-12-23 | unpredictable cash flow | Royalty Management Holding: Royalty company with about $7M of revenue, losing money; trading ~$36K a day. (Webull, Duet) | n/a |
