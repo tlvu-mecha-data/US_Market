@@ -2434,3 +2434,6 @@ Losing money; price $0.89, below the $1 listing minimum. Source: Webull snapshot
 
 ## 2026-12-23 — ANTA (Antalpha Platform): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin-backed lender (2025 IPO); last-12-month profit near zero; only ~3.8M of 24M shares trade; trading ~$21K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FRMM (Forum Markets): Too hard (Duet, gap queue financial micro-caps)
+Losing money; per-share data distorted by reverse splits. Source: Webull snapshot and statements, Dec 23.
