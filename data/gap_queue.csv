@@ -1020,7 +1020,7 @@ G-1018,IFRX,InflaRx N.V.,pharma_biotech,Pharma and biotech,Nasdaq,158,under $300
 G-1019,TUSK,"MAMMOTH ENERGY SERVICES, INC.",energy,Oilfield services,Nasdaq,157,under $300M,72,yes,1312526,,pass,insiders 18%,False,Duet,open
 G-1020,GEMI,"Gemini Space Station, Inc.",banks,Specialty and consumer finance,Nasdaq,157,under $300M,199,no,3653627,,,losing money,False,Duet,open
 G-1021,IVVD,"Invivyd, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,157,under $300M,61,no,6790176,,,losing money,False,Duet,open
-G-1022,XLAB,Exascale Labs Holdings Inc.,software,Software,Nasdaq,156,under $300M,7,yes,3230289,,pass (dilution not checked),insiders 3%,False,Duet,claimed (mid/small tech lane)
+G-1022,XLAB,Exascale Labs Holdings Inc.,software,Software,Nasdaq,156,under $300M,7,yes,3230289,,pass (dilution not checked),insiders 3%,False,Duet,done: Too hard (loss-making; screen profit was blank-check trust interest)
 G-1023,ORMP,ORAMED PHARMACEUTICALS INC.,pharma_biotech,Pharma and biotech,Nasdaq,155,under $300M,2,yes,776072,,pass,insiders 29%,False,Duet,claimed (HC large lane)
 G-1024,REED,"REED'S, INC.",beverages,Beverages,NYSE,155,under $300M,71,no,533876,,,losing money,False,Duet,open
 G-1025,TONT,Graf Global Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,154,under $300M,,yes,122084,yes,fail,insiders 1%,False,Duet,open

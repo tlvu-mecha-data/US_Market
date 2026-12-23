@@ -1031,7 +1031,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1019 | TUSK | MAMMOTH ENERGY SERVICES, INC. | energy | 157 | 72 | yes | 1,313K |  | pass | insiders 18% | Duet | open |
 | G-1020 | GEMI | Gemini Space Station, Inc. | banks | 157 | 199 | no | 3,654K |  |  | losing money | Duet | open |
 | G-1021 | IVVD | Invivyd, Inc. | pharma_biotech | 157 | 61 | no | 6,790K |  |  | losing money | Duet | open |
-| G-1022 | XLAB | Exascale Labs Holdings Inc. | software | 156 | 7 | yes | 3,230K |  | pass (dilution not checked) | insiders 3% | Duet | claimed (mid/small tech lane) |
+| G-1022 | XLAB | Exascale Labs Holdings Inc. | software | 156 | 7 | yes | 3,230K |  | pass (dilution not checked) | insiders 3% | Duet | done: Too hard (loss-making; screen profit was blank-check trust interest) |
 | G-1023 | ORMP | ORAMED PHARMACEUTICALS INC. | pharma_biotech | 155 | 2 | yes | 776K |  | pass | insiders 29% | Duet | claimed (HC large lane) |
 | G-1024 | REED | REED'S, INC. | beverages | 155 | 71 | no | 534K |  |  | losing money | Duet | open |
 | G-1025 | TONT | Graf Global Corp. | restaurants_leisure | 154 |  | yes | 122K | yes | fail | insiders 1% | Duet | open |
