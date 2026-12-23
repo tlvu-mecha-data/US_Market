@@ -1964,3 +1964,6 @@ Small business-development lender; net results swing with the value of its loans
 
 ## 2026-12-23 — HUIZ (Huize Holding): Too hard (Duet, gap queue financial micro-caps)
 Online insurance broker (China); losses in 2021, 2022 and 2024, small profits in 2023 and 2025 (CNY 4M on CNY 1.58B of sales). Price $2.34 vs book $6.32; trading ~$30K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — LITS (Lite Strategy): Too hard (Duet, gap queue financial micro-caps)
+Losing money; price $0.75, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
