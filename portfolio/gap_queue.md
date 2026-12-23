@@ -1198,7 +1198,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1186 | AIRO | AIRO Group Holdings, Inc. | aerospace_defense | 103 | 118 | no | 1,316K |  |  | losing money | Duet | open |
 | G-1187 | DERM | Journey Medical Corp | pharma_biotech | 102 | 70 | no | 1,212K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1188 | APYX | Apyx Medical Corp | medical_devices | 102 | 60 | no | 184K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1189 | BMHL | Bluemount Holdings Ltd | banks | 102 | 8 | yes | 6K |  | pass | insiders 35%; data gaps: no balance sheet (empty after retry); currency HKD; thin trading ~$6K/day | Duet | claimed |
+| G-1189 | BMHL | Bluemount Holdings Ltd | banks | 102 | 8 | yes | 6K |  | pass | insiders 35%; data gaps: no balance sheet (empty after retry); currency HKD; thin trading ~$6K/day | Duet | done: Too hard, data can't be checked (Duet HC large lane) |
 | G-1190 | OKYO | OKYO Pharma Ltd | pharma_biotech | 102 |  | no | 256K | yes |  |  | Duet tech large | done: Too hard |
 | G-1191 | HTLM | HomesToLife Ltd | retail | 102 | 432 | yes | 4K |  | pass | insiders 0%; data gaps: two FY2023 rows; used USD one; thin trading ~$4K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-1192 | CODA | Coda Octopus Group, Inc. | aerospace_defense | 102 | 29 | yes | 566K |  | pass | insiders 52% | Duet | claimed (IMS lane) |

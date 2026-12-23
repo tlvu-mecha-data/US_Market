@@ -2769,3 +2769,6 @@ Small mutual fund manager (Hennessy Funds, $3.96B of assets) with $38M of net ca
 - Main risk: its main customer moving rack work elsewhere or in-house
 - Write-up: industries/business_services/TSSI/.
 ## 2026-12-23 — PXED second look: buy $17.00 (was $18.34). Federal aid 88.6% of cash revenue (90% limit), ~$37M loan-discharge recoupment risk, AI-search hit to new students; still Watch, high risk.
+
+## 2026-12-23 — BMHL (Bluemount Holdings): Too hard (Duet, gap queue financial micro-caps)
+Hong Kong financial firm; Webull has no balance sheet; only ~1.1M of 25.5M shares trade; trading ~$6K a day; P/E about 82. Source: Webull snapshot and statements, Dec 23.
