@@ -2101,7 +2101,7 @@ G-2099,EDUC,EDUCATIONAL DEVELOPMENT CORP,business_services,Industrial and other 
 G-2100,INTJ,Intelligent Group Ltd,business_services,Management consulting and services,Nasdaq,7,under $300M,2,yes,27402,,fail,dilution 16%/yr; insiders 0%; data gaps: HKD; no balance sheet (empty twice); thin trading ~$27K/day,True,Duet,"done (HC small lane, Too hard)"
 G-2101,BTCT,BTC Digital Ltd.,banks,Specialty and consumer finance,Nasdaq,6,under $300M,17,no,87295,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-2102,AMBO,Ambow Education Holding Ltd.,business_services,Education,NYSE,6,under $300M,12,no,43156,,,losing money; thin trading ~$43K/day,False,Duet tech large,done: Too hard
-G-2103,NWTG,"Newton Golf Company, Inc.",industrial_machinery,Other manufacturing,Nasdaq,6,under $300M,8,no,58156,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2103,NWTG,"Newton Golf Company, Inc.",industrial_machinery,Other manufacturing,Nasdaq,6,under $300M,8,no,58156,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2104,NAII,NATURAL ALTERNATIVES INTERNATIONAL INC,pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,133,no,15927,,,losing money; thin trading ~$16K/day,False,Duet,"done (HC small lane, Too hard)"
 G-2105,MBRX,"Moleculin Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,0,yes,256051,yes,fail,dilution 150%/yr; cash ~3 months of losses; insiders 7%,False,Duet,claimed (HC small lane)
 G-2106,NDRA,ENDRA Life Sciences Inc.,medical_devices,Medical devices and supplies,Nasdaq,6,under $300M,0,no,34224,yes,,thin trading ~$34K/day,False,Duet tech large,done: Too hard
