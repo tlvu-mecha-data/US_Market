@@ -3,8 +3,8 @@ ticker: UBCP
 name: "United Bancorp, Inc. (Ohio)"
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'leverage: thin capital (equity 5.8% of assets), unrealized bond losses $23.8M vs $52M equity'
 risk: high
 tailwind: neutral
 updated: '2026-12-23'
