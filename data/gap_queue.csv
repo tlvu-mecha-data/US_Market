@@ -430,7 +430,7 @@ G-0428,SGHT,"Sight Sciences, Inc.",medical_devices,Medical devices and supplies,
 G-0429,ARDX,"ARDELYX, INC.",pharma_biotech,Pharma and biotech,Nasdaq,808,$300M-$1B,469,no,16306650,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0430,LXRX,"LEXICON PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,808,$300M-$1B,39,no,4740182,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0431,TRON,Tron Inc.,banks,Specialty and consumer finance,Nasdaq,807,$300M-$1B,5,no,2084782,,,,False,Duet (mid/small financials lane),claimed
-G-0432,NUAI,"New ERA Energy & Digital, Inc.",energy,Oil and gas producers,Nasdaq,806,$300M-$1B,1,no,52966990,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0432,NUAI,"New ERA Energy & Digital, Inc.",energy,Oil and gas producers,Nasdaq,806,$300M-$1B,1,no,52966990,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0433,ATTO,"Attovia Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,802,$300M-$1B,0,no,7368019,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0434,VMET,Versamet Royalties Corp,real_estate,REITs and investment vehicles,Nasdaq,801,$300M-$1B,87,yes,1993457,,,,True,Duet (mid/small financials lane),claimed
 G-0435,KBDC,"Kayne Anderson BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,801,$300M-$1B,233,yes,6458006,,,,False,Duet (mid/small financials lane),claimed

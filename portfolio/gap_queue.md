@@ -441,7 +441,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0429 | ARDX | ARDELYX, INC. | pharma_biotech | 808 | 469 | no | 16,307K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0430 | LXRX | LEXICON PHARMACEUTICALS, INC. | pharma_biotech | 808 | 39 | no | 4,740K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0431 | TRON | Tron Inc. | banks | 807 | 5 | no | 2,085K |  |  |  | Duet (mid/small financials lane) | claimed |
-| G-0432 | NUAI | New ERA Energy & Digital, Inc. | energy | 806 | 1 | no | 52,967K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0432 | NUAI | New ERA Energy & Digital, Inc. | energy | 806 | 1 | no | 52,967K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0433 | ATTO | Attovia Therapeutics, Inc. | pharma_biotech | 802 | 0 | no | 7,368K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0434 | VMET | Versamet Royalties Corp | real_estate | 801 | 87 | yes | 1,993K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0435 | KBDC | Kayne Anderson BDC, Inc. | asset_managers_brokers | 801 | 233 | yes | 6,458K |  |  |  | Duet (mid/small financials lane) | claimed |

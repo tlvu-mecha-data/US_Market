@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: NUAI
+name: New ERA Energy & Digital, Inc.
+industry: energy
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: about $1M of revenue and losses (Webull EPS TTM -$0.84) for a ~$790M market value; data-center and energy story stock.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit with real revenue.
+market:
+  price: 5.63
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 140.6
