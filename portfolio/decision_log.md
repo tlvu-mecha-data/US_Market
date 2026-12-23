@@ -3785,3 +3785,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 - Decision: Too hard (unpredictable cash flow). $16.8 on 2026-12-23 (Webull).
 - Why: Core ROE 1-3%; 2025 profit lifted by a one-time insurance gain; very rate-sensitive.
 - Review when: ROE above 8% for a year.
+
+## 2026-12-23 — FSBW (FS Bancorp, Inc.): Watch, buy $28.60 (Duet, gap queue financials over $300M)
+Mountlake Terrace, Washington savings bank (1st Security Bank) with ROE 11-18% every year 2020-25, buying back stock; it closed a small purchase of Pacific West Bancorp in Aug 2026, whose merger costs cut Q3 profit. Price is about 0.9x book. Price $38.44 (Dec 23); intrinsic about $44.44; about 12.7% a year at today's price. 

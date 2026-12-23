@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet, gap queue financials over $300M, 2026-12-23). Per-share history.
+ticker: FSBW
+name: "FS Bancorp, Inc."
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: "Webull annual indicators and Dec 23 snapshot; latest company release (see research.md)"
+notes: "Deep dive 2026-12-23 (Duet, gap queue). Book per share from the latest release or Webull. Sustainable ROE 10% [Inference] from the 2020-25 record."
+market:
+  price: 38.44
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 7.88
+history:
+- year: 2020
+  net_income: 4.49
+  dividends: null
+  buybacks_net: 0
+  equity_end: 27.14
+- year: 2021
+  net_income: 4.32
+  dividends: null
+  buybacks_net: 0
+  equity_end: 30.3
+- year: 2022
+  net_income: 3.7
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.95
+- year: 2023
+  net_income: 4.56
+  dividends: null
+  buybacks_net: 0
+  equity_end: 33.91
+- year: 2024
+  net_income: 4.36
+  dividends: null
+  buybacks_net: 0
+  equity_end: 37.76
+- year: 2025
+  net_income: 4.29
+  dividends: null
+  buybacks_net: 0
+  equity_end: 40.98
+financial:
+  bvps: 43.05
+  sustainable_roe: 0.1
+  retention: 0.7
+  eps_normalized: 4.3
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
