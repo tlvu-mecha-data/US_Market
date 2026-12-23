@@ -1120,7 +1120,7 @@ G-1118,QTRX,Quanterix Corp,industrial_machinery,Measurement and test instruments
 G-1119,NXH,"NEIGHBORHOOD INTELLIGENCE, INC.",retail,E-commerce,Nasdaq,123,under $300M,"1,552",no,3865023,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1120,TISI,TEAM INC,business_services,"Business services (payments, security, other)",NYSE,122,under $300M,894,no,816324,,,losing money,False,Duet,claimed (HC small lane)
 G-1121,SES,SES AI Corp,tech_hardware,Electronic components,NYSE,122,under $300M,23,no,6809536,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
-G-1122,TORO,TORO CORP.,transportation,Water transport,Nasdaq,122,under $300M,27,no,98255,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1122,TORO,TORO CORP.,transportation,Water transport,Nasdaq,122,under $300M,27,no,98255,,,losing money,True,Duet,"done: Too hard (operating losses, related-party control)"
 G-1123,OZ,"Belpointe PREP, LLC",real_estate,Real estate services and developers,NYSE,122,under $300M,19,no,642413,,,losing money,False,Duet,open
 G-1124,SAMG,Silvercrest Asset Management Group Inc.,asset_managers_brokers,Asset managers,Nasdaq,122,under $300M,127,yes,1308563,,pass,buybacks -4%/yr; insiders 21%,False,Duet,claimed
 G-1125,USAU,U.S. GOLD CORP.,materials,Metals mining,Nasdaq,121,under $300M,,no,2407004,yes,,,False,Duet tech large,done: Too hard
