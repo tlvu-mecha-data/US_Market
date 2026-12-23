@@ -1820,7 +1820,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1808 | WSHP | WeShop Holdings Ltd | retail | 19 | 0 | no | 123K | yes |  |  | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1809 | LIVE | LIVE VENTURES Inc | retail | 19 | 428 | no | 21K |  |  | losing money; thin trading ~$21K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1810 | OPTH | Optimi Health Corp. | pharma_biotech | 19 | 5 | no | 95K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1811 | VIP | Vulcan Infrastructure & Power Inc. | banks | 19 | 45 | no | 38K |  |  | losing money; thin trading ~$38K/day | Duet | claimed (HC large lane) |
+| G-1811 | VIP | Vulcan Infrastructure & Power Inc. | banks | 19 | 45 | no | 38K |  |  | losing money; thin trading ~$38K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1812 | SEAT | Vivid Seats Inc. | restaurants_leisure | 19 | 509 | no | 580K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1813 | BANL | CBL International Ltd | business_services | 19 | 467 | yes | 69K |  | pass | insiders 3%; data gaps: no balance sheet (empty after retry); no 3m insider change g | Duet | open |
 | G-1814 | DOMH | Dominari Holdings Inc. | asset_managers_brokers | 19 | 93 | no | 91K |  |  | losing money | Duet | claimed (HC large lane) |

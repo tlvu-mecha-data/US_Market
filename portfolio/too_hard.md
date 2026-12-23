@@ -2696,3 +2696,4 @@ by the screening code; move one here when a person has looked at it.
 | CMCT | real_estate | 2026-12-23 | reverse splits | Creative Media & Community Trust: Office and hotel REIT losing money; 52-week high $592 vs $6.12 now points to huge reverse splits; heavy preferred stock and debt. (Webull, Duet) | n/a |
 | ZSTK | banks | 2026-12-23 | reverse splits | ZeroStack: Share count growing about 200% a year; 52-week high $15.04 vs $0.90 now; insiders hold 59%. (Webull, Duet) | n/a |
 | FGC | banks | 2026-12-23 | unpredictable cash flow | FG Communities Holdings: Losing money on about $2M of revenue; price $4.10, down from $16.95 in a year. (Webull, Duet) | n/a |
+| VIP | banks | 2026-12-23 | unpredictable cash flow | Vulcan Infrastructure & Power: Losing money with negative book value; price $0.55; trading ~$38K a day. (Webull, Duet) | n/a |

@@ -1985,3 +1985,6 @@ Share count growing about 200% a year; 52-week high $15.04 vs $0.90 now; insider
 
 ## 2026-12-23 — FGC (FG Communities Holdings): Too hard (Duet, gap queue financial micro-caps)
 Losing money on about $2M of revenue; price $4.10, down from $16.95 in a year. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — VIP (Vulcan Infrastructure & Power): Too hard (Duet, gap queue financial micro-caps)
+Losing money with negative book value; price $0.55; trading ~$38K a day. Source: Webull snapshot and statements, Dec 23.
