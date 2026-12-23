@@ -1839,7 +1839,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1825 | PPSI | PIONEER POWER SOLUTIONS, INC. | tech_hardware | 18 | 20 | no | 77K |  |  | losing money | Duet | open |
 | G-1826 | UTSI | UTSTARCOM HOLDINGS CORP. | tech_hardware | 18 | 8 | no | 53K |  |  | losing money | Duet | open |
 | G-1827 | ATHR | Aether Holdings, Inc. | software | 18 | 2 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | open |
-| G-1828 | SAGT | SAGTEC GLOBAL Ltd | software | 18 | 19 | yes | 143K |  | fail | dilution 16%/yr; insiders 45%; data gaps: MYR | Duet | claimed (mid/small tech lane) |
+| G-1828 | SAGT | SAGTEC GLOBAL Ltd | software | 18 | 19 | yes | 143K |  | fail | dilution 16%/yr; insiders 45%; data gaps: MYR | Duet | done: Too hard (fails the micro-cap screen: dilution 16%/yr; data gaps: MYR) |
 | G-1829 | MOGU | MOGU Inc. | business_services | 18 | 16 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | open |
 | G-1830 | MXC | MEXCO ENERGY CORP | energy | 17 | 7 | yes | 37K |  | pass | insiders 61%; thin trading ~$37K/day | Duet | open |
 | G-1831 | NYC | American Strategic Investment Co. | real_estate | 17 | 30 | no | 48K |  |  | losing money; thin trading ~$48K/day | Duet | open |
