@@ -2099,7 +2099,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2087 | IOTR | iOThree Ltd | telecom_cable | 7 | 8 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done: Too hard (loss-making) |
 | G-2088 | HUDI | Huadi International Group Co., Ltd. | materials | 7 | 58 | no | 40K |  |  | losing money; thin trading ~$40K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2089 | BRFH | BARFRESH FOOD GROUP INC. | food_household | 7 | 22 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done (HC small lane, Too hard) |
-| G-2090 | HTOO | Fusion Fuel Green PLC | industrial_machinery | 7 | 37 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2090 | HTOO | Fusion Fuel Green PLC | industrial_machinery | 7 | 37 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2091 | ALAR | Alarum Technologies Ltd. | software | 7 | 50 | no | 108K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2092 | AUST | Austin Gold Corp. | materials | 7 |  | no | 20K | yes |  | thin trading ~$20K/day | Duet tech large | done: Too hard |
 | G-2093 | UCAR | U Power Ltd | tech_hardware | 7 | 0 | no | 948K | yes |  |  | Duet tech large | done: Too hard |
