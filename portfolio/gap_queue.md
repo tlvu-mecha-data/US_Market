@@ -1050,7 +1050,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1038 | IVA | Inventiva S.A. | pharma_biotech | 151 | 0 | no | 14,304K | yes |  |  | Duet tech large | done: Too hard |
 | G-1039 | MXCT | MAXCYTE, INC. | life_science_tools | 151 | 34 | no | 2,025K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1040 | BMMX | Black Mammoth Metals Corp. | materials | 151 |  | no | 23K | yes |  | thin trading ~$23K/day | Duet tech large | done: Too hard |
-| G-1041 | CYPH | CYPHERPUNK TECHNOLOGIES INC. | banks | 150 | 10 | yes | 17,772K |  | fail | dilution 84%/yr; insiders 7% | Duet | claimed (HC large lane) |
+| G-1041 | CYPH | CYPHERPUNK TECHNOLOGIES INC. | banks | 150 | 10 | yes | 17,772K |  | fail | dilution 84%/yr; insiders 7% | Duet | done: Too hard, dilution (Duet HC large lane) |
 | G-1042 | NAK | NORTHERN DYNASTY MINERALS LTD | materials | 150 |  | no | 2,432K | yes |  |  | Duet tech large | done: Too hard |
 | G-1043 | APUR | Aperture AC | banks | 150 |  | yes | 162K |  | pass (dilution not checked) | data gaps: no insider holdings (null after retry); only 2 annual years | Duet | done |
 | G-1044 | AP | AMPCO PITTSBURGH CORP | industrial_machinery | 149 | 433 | no | 1,046K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |

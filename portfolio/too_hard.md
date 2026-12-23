@@ -3235,3 +3235,4 @@ by the screening code; move one here when a person has looked at it.
 | BAFN | banks | 2026-12-23 | unpredictable cash flow | BayFirst Financial: Florida bank with large losses (last 12 months about -$10 a share) from small-business loans. (Webull, Duet) | n/a |
 | NEN | real_estate | 2026-12-23 | leverage | New England Realty Associates: Boston apartment partnership with negative book value from borrowing to pay distributions; small loss in the last 12 months; thin float. (Webull, Duet) | n/a |
 | GEMI | banks | 2026-12-23 | unpredictable cash flow | Gemini Space Station: Crypto exchange (2025 IPO) losing money; price $1.25, down from $12.04. (Webull, Duet) | n/a |
+| CYPH | banks | 2026-12-23 | profit from investments | Cypherpunk Technologies: Crypto-treasury company; profit is crypto price gains; share count up about 84% a year. (Webull, Duet) | n/a |
