@@ -1090,7 +1090,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1078 | MOVE | Corvex, Inc. | it_services | 137 | 9 | no | 1,237K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1079 | XGN | EXAGEN INC. | healthcare_services | 137 | 73 | no | 2,191K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1080 | LOT | Lotus Technology Inc. | autos | 136 | 569 | no | 1,380K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-1081 | GSIW | Garden Stage Ltd | asset_managers_brokers | 136 | 7 | no | 267K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1081 | GSIW | Garden Stage Ltd | asset_managers_brokers | 136 | 7 | no | 267K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1082 | FOCL | EDAP TMS SA | medical_devices | 136 | 63 | no | 283K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1083 | WSBK | Winchester Bancorp, Inc./MD/ | banks | 135 | 28 | yes | 242K |  | pass | insiders 5% | Duet | claimed |
 | G-1084 | OEC | Orion S.A. | materials | 135 | 1,845 | no | 2,685K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |

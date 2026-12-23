@@ -3449,3 +3449,6 @@ Bitcoin cloud-mining firm losing money; only 17M of 167M shares trade; trading ~
 
 ## 2026-12-23 — BNC (BNB Standard): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money in the last 12 months. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — GSIW (Garden Stage): Too hard (Duet, gap queue financial micro-caps)
+Hong Kong broker losing money; only ~1.5M of 10.7M shares trade; 5.6x book. Source: Webull snapshot and statements, Dec 23.
