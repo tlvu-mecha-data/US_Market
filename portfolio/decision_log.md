@@ -2006,3 +2006,6 @@ Small insurer losing money (last 12 months about -$8.45 a share); price $4.16 vs
 
 ## 2026-12-23 — ICMB (Investcorp Credit Management BDC): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender with loan losses (last 12 months about -$1.65 a share); price $0.96 vs book $3.02; 50% dividend yield signals a cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — DRK (DarkHorse Technologies): Too hard (Duet, gap queue financial micro-caps)
+Losing money (last 12 months about -$7.56 a share); price $1.31. Source: Webull snapshot and statements, Dec 23.

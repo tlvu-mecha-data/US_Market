@@ -1924,7 +1924,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1912 | MGIH | Millennium Group International Holdings  | media_entertainment | 13 | 20 | no | 42K |  |  | losing money; thin trading ~$42K/day | Duet | done: Too hard (loss-making) |
 | G-1913 | PIII | P3 Health Partners Inc. | healthcare_services | 13 | 2,809 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet | done (HC small lane, Too hard) |
 | G-1914 | FDVS | Foodverse Holding Ltd | restaurants_leisure | 13 | 106 | no | 53K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-1915 | DRK | DarkHorse Technologies Inc. | banks | 13 | 10 | no | 140K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1915 | DRK | DarkHorse Technologies Inc. | banks | 13 | 10 | no | 140K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1916 | BOLT | Bolt Biotherapeutics, Inc. | pharma_biotech | 13 | 3 | no | 105K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1917 | COPR | Idaho Copper Corp | materials | 13 |  | no | 172K | yes |  |  | Duet tech large | done: Too hard |
 | G-1918 | SMSI | SMITH MICRO SOFTWARE, INC. | software | 13 | 18 | no | 28K |  |  | losing money; thin trading ~$28K/day | Duet | done: Too hard (loss-making) |
