@@ -996,7 +996,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0980 | LTRX | LANTRONIX INC | tech_hardware | 175 | 124 | no | 2,704K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0981 | NTH | NTH CYCLE HOLDINGS, INC. | materials | 175 |  | no | 849K | yes |  |  | Duet | open |
 | G-0982 | WHF | WhiteHorse Finance, Inc. | asset_managers_brokers | 174 | 62 | yes | 606K |  | pass | insiders 4% | Duet | open |
-| G-0983 | GLOO | Gloo Holdings, Inc. | it_services | 174 | 183 | no | 1,469K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0983 | GLOO | Gloo Holdings, Inc. | it_services | 174 | 183 | no | 1,469K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0984 | SPCE | Virgin Galactic Holdings, Inc | transportation | 174 | 1 | no | 9,301K |  |  | losing money | Duet | open |
 | G-0985 | WHWK | Whitehawk Therapeutics, Inc. | pharma_biotech | 174 | 7 | no | 1,180K |  |  | losing money | Duet | open |
 | G-0986 | MSB | MESABI TRUST | real_estate | 174 | 11 | yes | 1,548K |  | pass | insiders 0% | Duet | open |
