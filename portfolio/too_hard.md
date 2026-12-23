@@ -2744,3 +2744,4 @@ by the screening code; move one here when a person has looked at it.
 | CCG | insurance | 2026-12-23 | reverse splits | Cheche Group: Chinese auto-insurance platform losing money; price swings ($4.11 to $33.25 in a year) after a reverse split; only ~1M shares trade. (Webull, Duet) | n/a |
 | AVX | banks | 2026-12-23 | unpredictable cash flow | AVAX One Technology: Crypto-treasury company losing money; price $3.07, down from $27.12 in a year. (Webull, Duet) | n/a |
 | COHN | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Cohen & Company: Small investment bank and SPAC sponsor; profit swings with deal and trading gains; share count up about 62% a year; price $8.51 vs book $21.24. (Webull, Duet) | n/a |
+| CNF | banks | 2026-12-23 | unpredictable cash flow | CNFinance Holdings: Chinese home-equity lender losing money; price $1.52 vs book $68 a share (ADS data may not match); trading ~$21K a day. (Webull, Duet) | n/a |

@@ -2126,3 +2126,6 @@ Crypto-treasury company losing money; price $3.07, down from $27.12 in a year. S
 
 ## 2026-12-23 — COHN (Cohen & Company): Too hard (Duet, gap queue financial micro-caps)
 Small investment bank and SPAC sponsor; profit swings with deal and trading gains; share count up about 62% a year; price $8.51 vs book $21.24. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CNF (CNFinance Holdings): Too hard (Duet, gap queue financial micro-caps)
+Chinese home-equity lender losing money; price $1.52 vs book $68 a share (ADS data may not match); trading ~$21K a day. Source: Webull snapshot and statements, Dec 23.
