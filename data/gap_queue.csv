@@ -1818,7 +1818,7 @@ G-1816,QNRX,Quoin Pharmaceuticals Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,
 G-1817,IMMP,IMMUTEP Ltd,pharma_biotech,Pharma and biotech,Nasdaq,18,under $300M,101,no,87300,,,losing money,True,Duet,open
 G-1818,RVP,RETRACTABLE TECHNOLOGIES INC,medical_devices,Medical devices and supplies,NYSE,18,under $300M,38,no,17125,,,losing money; thin trading ~$17K/day,False,Duet,open
 G-1819,TLF,TANDY LEATHER FACTORY INC,apparel_luxury,Footwear and leather,Nasdaq,18,under $300M,78,yes,19602,,pass,insiders 9%; thin trading ~$20K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-1820,SNAL,"Snail, Inc.",software,Software,Nasdaq,18,under $300M,105,yes,67836,,fail,cash ~5 months of losses; insiders 3%,False,Duet,claimed (mid/small tech lane)
+G-1820,SNAL,"Snail, Inc.",software,Software,Nasdaq,18,under $300M,105,yes,67836,,fail,cash ~5 months of losses; insiders 3%,False,Duet,done: Too hard (fails the micro-cap screen: cash ~5 months of losses)
 G-1821,DRIO,DarioHealth Corp.,medical_devices,Medical devices and supplies,Nasdaq,18,under $300M,21,no,114642,,,losing money,False,Duet,open
 G-1822,ANPA,Rich Sparkle Holdings Ltd,business_services,"Business services (payments, security, other)",Nasdaq,18,under $300M,2,no,298873,,,losing money,True,Duet,open
 G-1823,EVAX,Evaxion A/S,pharma_biotech,Pharma and biotech,Nasdaq,18,under $300M,7,no,64679,,,losing money,True,Duet,open

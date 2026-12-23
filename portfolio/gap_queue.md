@@ -1831,7 +1831,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1817 | IMMP | IMMUTEP Ltd | pharma_biotech | 18 | 101 | no | 87K |  |  | losing money | Duet | open |
 | G-1818 | RVP | RETRACTABLE TECHNOLOGIES INC | medical_devices | 18 | 38 | no | 17K |  |  | losing money; thin trading ~$17K/day | Duet | open |
 | G-1819 | TLF | TANDY LEATHER FACTORY INC | apparel_luxury | 18 | 78 | yes | 20K |  | pass | insiders 9%; thin trading ~$20K/day | Duet | done (consumer large lane, 2026-12-23) |
-| G-1820 | SNAL | Snail, Inc. | software | 18 | 105 | yes | 68K |  | fail | cash ~5 months of losses; insiders 3% | Duet | claimed (mid/small tech lane) |
+| G-1820 | SNAL | Snail, Inc. | software | 18 | 105 | yes | 68K |  | fail | cash ~5 months of losses; insiders 3% | Duet | done: Too hard (fails the micro-cap screen: cash ~5 months of losses) |
 | G-1821 | DRIO | DarioHealth Corp. | medical_devices | 18 | 21 | no | 115K |  |  | losing money | Duet | open |
 | G-1822 | ANPA | Rich Sparkle Holdings Ltd | business_services | 18 | 2 | no | 299K |  |  | losing money | Duet | open |
 | G-1823 | EVAX | Evaxion A/S | pharma_biotech | 18 | 7 | no | 65K |  |  | losing money | Duet | open |
