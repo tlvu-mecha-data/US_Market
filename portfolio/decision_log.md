@@ -1073,3 +1073,4 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - NIVF (NewGen Global): trades at about $0.01 with ~54M shares changing hands a day; per-share data unusable; a 52-week high of $311,040 points to huge reverse splits.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PAGP: Watch, buy $5.01 vs $26.10 (valued as one PAA unit; PAA buy $5.01)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) SEZL: Watch, buy $70.50 vs $148.84 (equity view, ~31x)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) NIQ: Too hard (losses, PE-era debt)

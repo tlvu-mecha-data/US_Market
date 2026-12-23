@@ -95,7 +95,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0083 | NSIT | INSIGHT ENTERPRISES INC | retail | 4,885 | 8,958 | yes |  |  |  |  | Duet | done 2026-12-23: Watch $50.74 |
 | G-0084 | RDNT | RadNet, Inc. | healthcare_services | 4,864 | 2,385 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0085 | SEZL | Sezzle Inc. | business_services | 4,831 | 582 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
-| G-0086 | NIQ | NIQ Global Intelligence plc | business_services | 4,818 | 4,455 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0086 | NIQ | NIQ Global Intelligence plc | business_services | 4,818 | 4,455 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0087 | DLB | Dolby Laboratories, Inc. | real_estate | 4,779 | 1,416 | yes |  |  |  |  | Duet | open |
 | G-0088 | CAI | Caris Life Sciences, Inc. | healthcare_services | 4,766 | 1,048 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0089 | PBLS | Parabilis Medicines, Inc. | pharma_biotech | 4,757 | 2 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |

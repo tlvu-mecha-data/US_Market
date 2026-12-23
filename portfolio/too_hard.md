@@ -1961,3 +1961,4 @@ by the screening code; move one here when a person has looked at it.
 | TXMD | pharma_biotech | 2026-12-23 | not a business | TherapeuticsMD: royalties ~$3M a year, operating losses; profit from note income (Webull, Duet) | n/a |
 | CHSN | food_household | 2026-12-23 | reverse splits | Chanson International: repeated reverse splits (52-week high $33,100 vs $2.96), ~$2M market value (Webull, Duet) | n/a |
 | NIVF | healthcare_services | 2026-12-23 | reverse splits | NewGen Global: ~$0.01 price, per-share data unusable, huge reverse splits (Webull, Duet) | n/a |
+| NIQ | business_services | 2026-12-23 | unpredictable cash flow | NIQ Global Intelligence plc: consumer-data company (NielsenIQ) losing money after its 2025 listing (Webull EPS TTM -$0.46) with heavy debt from its private-equity years (Advent); only ~59M of 295M shares trade freely. (Duet, Webull). | a full year of GAAP profit |
