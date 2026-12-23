@@ -2290,7 +2290,7 @@ G-2288,ARAI,Arrive AI Inc.,business_services,Equipment rental and business servi
 G-2289,NRSN,NeuroSense Therapeutics Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,3,under $300M,,no,7729565,yes,,,True,Duet,open
 G-2290,CWD,CaliberCos Inc.,real_estate,Real estate services and developers,Nasdaq,3,under $300M,17,no,1054623,,,losing money,False,Duet,open
 G-2291,LBGJ,Li Bang International Corp Inc.,industrial_machinery,HVAC and other machinery,Nasdaq,3,under $300M,356,no,681636,,,losing money,True,Duet,open
-G-2292,CHR,"Cheer Holding, Inc.",it_services,IT services and systems,Nasdaq,3,under $300M,138,yes,20484,,fail,dilution 98%/yr; insiders 15%; thin trading ~$20K/day,True,Duet,claimed (mid/small tech lane)
+G-2292,CHR,"Cheer Holding, Inc.",it_services,IT services and systems,Nasdaq,3,under $300M,138,yes,20484,,fail,dilution 98%/yr; insiders 15%; thin trading ~$20K/day,True,Duet,done: Too hard (fails the micro-cap screen: dilution 98%/yr; thin trading ~$20K/day)
 G-2293,ENVB,"Enveric Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,3,under $300M,,no,59791,yes,,,False,Duet,open
 G-2294,FLYE,"Fly-E Group, Inc.",autos,Auto makers,Nasdaq,3,under $300M,15,no,18960,,,losing money; thin trading ~$19K/day,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2295,NCPL,Netcapital Inc.,banks,Specialty and consumer finance,Nasdaq,3,under $300M,1,no,1724181,yes,,,False,Duet,open
