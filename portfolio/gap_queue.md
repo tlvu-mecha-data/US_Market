@@ -935,7 +935,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0923 | MSC | STUDIO CITY INTERNATIONAL HOLDINGS Ltd | restaurants_leisure | 198 | 665 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-0924 | PNNT | PENNANTPARK INVESTMENT CORP | asset_managers_brokers | 198 | 100 | yes | 3,356K |  | pass | insiders 4% | Duet | done |
 | G-0925 | MFIN | MEDALLION FINANCIAL CORP | banks | 198 | 249 | yes | 786K |  | pass | insiders 33% | Duet | done |
-| G-0926 | FWDI | Forward Industries, Inc. | banks | 198 | 57 | no | 6,281K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0926 | FWDI | Forward Industries, Inc. | banks | 198 | 57 | no | 6,281K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0927 | TG | TREDEGAR CORP | materials | 197 | 794 | yes | 1,214K |  | pass | insiders 33% | Duet | done: Too hard |
 | G-0928 | IMRX | Immuneering Corp | pharma_biotech | 197 | 0 | no | 2,396K | yes |  |  | Duet tech large | done: Too hard |
 | G-0929 | FINW | Finwise Bancorp | banks | 196 | 245 | yes | 534K |  | pass | insiders 41% | Duet | done |

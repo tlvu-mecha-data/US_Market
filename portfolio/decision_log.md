@@ -3413,3 +3413,6 @@ Crypto-treasury company losing money; 383M shares; price $0.56. Source: Webull s
 
 ## 2026-12-23 — HKD (AMTD Digital): Too hard (Duet, gap queue financial micro-caps)
 Hong Kong group; balance sheet data stale (2021) and in HKD; share count up about 23% a year; price $0.63. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FWDI (Forward Industries): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money; price $2.50, down from $8.82. Source: Webull snapshot and statements, Dec 23.
