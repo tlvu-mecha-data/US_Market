@@ -743,7 +743,7 @@ G-0741,III,Information Services Group Inc.,business_services,Management consulti
 G-0742,ALIT,"Alight, Inc. / Delaware",business_services,"Business services (payments, security, other)",NYSE,299,under $300M,"2,201",no,7019190,,,losing money,False,Duet,claimed (mid/small tech lane)
 G-0743,GBLI,"Global Indemnity Group, LLC",insurance,Property and casualty insurance,Nasdaq,297,under $300M,455,yes,190090,,pass,insiders 36%,False,Duet,done
 G-0744,OPTX,"SYNTEC OPTICS HOLDINGS, INC.",industrial_machinery,Measurement and test instruments,Nasdaq,296,under $300M,31,no,3646905,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-0745,AOMC,ODYSSEY MARINE EXPLORATION INC,transportation,Water transport,Nasdaq,296,under $300M,3,no,430039,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0745,AOMC,ODYSSEY MARINE EXPLORATION INC,transportation,Water transport,Nasdaq,296,under $300M,3,no,430039,,,losing money,False,Duet,"done: Too hard (losing money, negative equity, merger just closed)"
 G-0746,CSIQ,Canadian Solar Inc.,electrical_equipment,Solar,Nasdaq,295,under $300M,"4,917",no,20424522,,,losing money,True,Duet,open
 G-0747,NODK,"NI Holdings, Inc.",insurance,Property and casualty insurance,Nasdaq,294,under $300M,258,yes,378349,,pass,insiders 7%,False,Duet,done
 G-0748,COSO,"CoastalSouth Bancshares, Inc.",banks,Banks,NYSE,294,under $300M,136,yes,1599402,,pass,insiders 16%,False,Duet,done
