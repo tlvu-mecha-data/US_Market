@@ -56,4 +56,4 @@ TOL $94 (~12%), PHM $84 (~12%), DHI $86 (~10%), NVR $3,455 (~11%), LEN $34 (~8%)
 
 ## Filing check (2026-12-23)
 - Starting figure: a normal net margin (~8.5%) on revenue. Net income includes interest earned on cash (Webull 'other' income ~$44-45M a year in 2024-25 holds that plus the mortgage and title business), while the $677M cash is also counted in EV. [Inference] About $28M a year of interest (~$20M after tax) is taken out, as for M/I Homes. Shares (64.42M at Sep 30 2026) and notes ($1,852M) match the Q3 2026 8-K used in the write-up.
-- **Buy price changed from $38 to $35.96** (intrinsic $85.00; ~12%/yr at $54.76). The Claude Doc still shows $38: TODO update it once Docs can be edited after the limit, or now if editing is allowed.
+- **Buy price changed from $38 to $35.96** (intrinsic $85.00; ~12%/yr at $54.76). The Claude Doc was updated to $35.96 the same day.
