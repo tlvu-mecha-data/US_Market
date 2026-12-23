@@ -1227,7 +1227,7 @@ G-1225,VTVT,vTv Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,91,un
 G-1226,FLWS,1 800 FLOWERS COM INC,retail,Specialty retail,Nasdaq,91,under $300M,"1,460",no,521119,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1227,STFS,Star Fashion Culture Holdings Ltd,media_entertainment,Advertising agencies,Nasdaq,91,under $300M,394,no,3728075,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1228,REA,"Rare Earths Americas, Inc.",materials,Metals mining,NYSE,91,under $300M,,no,813263,yes,,,False,Duet tech large,done: Too hard
-G-1229,LUD,Luda Technology Group Ltd,materials,Steel and primary metals,NYSE,91,under $300M,12,no,7657,,,losing money; thin trading ~$8K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1229,LUD,Luda Technology Group Ltd,materials,Steel and primary metals,NYSE,91,under $300M,12,no,7657,,,losing money; thin trading ~$8K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1230,DAVA,Endava plc,it_services,IT services,NYSE,91,under $300M,963,no,690549,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1231,CATX,"Perspective Therapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,91,under $300M,0,no,2425566,yes,,,False,Duet tech large,done: Too hard
 G-1232,OTLK,"Outlook Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,90,under $300M,1,no,1708550,,,losing money,False,Duet,"done (HC small lane, Too hard)"
