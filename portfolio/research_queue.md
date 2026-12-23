@@ -1967,11 +1967,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-187 | CSWC | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-188 | SAFT | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-189 | OCFC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-190 | DCOM | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-191 | TCBK | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-192 | DFIN | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-193 | STC | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-194 | QCRH | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-190 | DCOM | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-191 | TCBK | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-192 | DFIN | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-193 | STC | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-194 | QCRH | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
 | FM-195 | ~~HOPE~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $7.07 vs $10.64 (~12.3%/yr) | 2026-12-23 |
 | FM-196 | ~~NBHC~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $24.05 vs $30.12 (~14.3%/yr) | 2026-12-23 |
 | FM-197 | ~~CNOB~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $17.31 vs $26.20 (~9.8%/yr) | 2026-12-23 |
@@ -1982,11 +1982,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-202 | ~~TMP~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $43.86 vs $84.36 (~4.2%/yr) | 2026-12-23 |
 | FM-203 | ~~WABC~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $34.07 vs $52.22 (~9.5%/yr) | 2026-12-23 |
 | FM-204 | ~~TFIN~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Too hard (ROE 2-5% while TriumphPay is built) | 2026-12-23 |
-| FM-205 | FMBH | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-206 | CTBI | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-207 | OCSL | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-208 | HFWA | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-209 | AMTB | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-205 | FMBH | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-206 | CTBI | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-207 | OCSL | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-208 | HFWA | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
+| FM-209 | AMTB | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
 | FM-210 | HRTG | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-211 | HBNC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-212 | EGBN | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
