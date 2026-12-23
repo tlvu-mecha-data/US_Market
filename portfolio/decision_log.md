@@ -284,3 +284,5 @@ Operating losses every year 2020-2025 ($3-10M). Q3 2026 profit of $78M is a one-
 - Price $3.91 (Webull 2026-12-23). Deep dive: electronic components and RFID for defense and industry at ~8.5x owner earnings. Expected ~16%/yr.
 - Main risk: defense orders slowing, or more share sales.
 - Write-up: industries/tech_hardware/BOSC/.
+## 2026-12-23 — BLLN, CDNA, ARQT — Too hard (Duet gap queue)
+- Profit too new or from one-offs.

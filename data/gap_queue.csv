@@ -97,11 +97,11 @@ G-0095,PAY,"Paymentus Holdings, Inc.",business_services,"Business services (paym
 G-0096,MRX,Marex Group Ltd,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"4,404",over $1B,"4,757",yes,,,,,True,Duet (mid/small financials lane),claimed
 G-0097,ARX,Accelerant Holdings,insurance,Insurance brokers,NYSE,"4,357",over $1B,"1,129",yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0098,IONS,IONIS PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"4,324",over $1B,961,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0099,BLLN,"BillionToOne, Inc.",healthcare_services,Medical labs,Nasdaq,"4,283",over $1B,438,yes,,,,,False,Duet,claimed (HC small lane)
+G-0099,BLLN,"BillionToOne, Inc.",healthcare_services,Medical labs,Nasdaq,"4,283",over $1B,438,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0100,DOO,BRP Inc.,autos,Other transport equipment,Nasdaq,"4,189",over $1B,"6,838",yes,,,,,True,Duet,done 2026-12-23: Watch $17.33
 G-0101,AMLX,"Amylyx Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,140",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0102,CDNA,"CareDx, Inc.",healthcare_services,Medical labs,Nasdaq,"4,124",over $1B,498,yes,,,,,False,Duet,claimed (HC small lane)
-G-0103,ARQT,"Arcutis Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,105",over $1B,510,yes,,,,,False,Duet,claimed (HC small lane)
+G-0102,CDNA,"CareDx, Inc.",healthcare_services,Medical labs,Nasdaq,"4,124",over $1B,498,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
+G-0103,ARQT,"Arcutis Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,105",over $1B,510,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0104,NP,Neptune Insurance Holdings Inc.,insurance,Insurance brokers,NYSE,"4,081",over $1B,197,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0105,STVN,Stevanato Group S.p.A.,medical_devices,Medical devices and supplies,NYSE,"4,070",over $1B,"1,414",yes,,,,,True,Duet,claimed (HC small lane)
 G-0106,BATRA,"Atlanta Braves Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"4,070",over $1B,763,no,,,,,False,Duet,done 2026-12-23: Too hard
