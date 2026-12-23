@@ -2708,3 +2708,13 @@ Murphy said "Continue all studies" (2026-12-23, 00:23 UTC). Largest names left i
 | 87-4 | FSK | asset_managers_brokers | neutral | Duet | in progress | No write-up yet: FS KKR Capital (BDC), $3.0B | 2026-12-23 |
 | 87-5 | LTC | real_estate | neutral | Duet | open | No write-up yet: LTC Properties (senior housing REIT), $2.5B | 2026-12-23 |
 | 87-6 | PSEC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Prospect Capital (BDC), $0.7B after a big fall | 2026-12-23 |
+
+## Duet lane: mid/small tech and comm, Dec 23 additions
+
+Coordinator note 2026-12-23 00:28 UTC (Murphy: "Continue all studies"): US-listed tech and comm names under ~$10B not in the queue yet. Profitable on Webull TTM now, so they get a write-up.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| M494 | FLYW | payments | see industry | Duet | in progress | Flywire, ~$2.7B; cross-border education and healthcare payments; no write-up yet | 2026-12-23 |
+| M495 | MQ | payments | see industry | Duet | in progress | Marqeta, ~$1.7B; card-issuing platform; no write-up yet | 2026-12-23 |
+| M496 | LSAK | payments | see industry | Duet | in progress | Lesaka Technologies, ~$0.3B; South African payments and lending; no write-up yet | 2026-12-23 |
