@@ -2244,7 +2244,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2232 | SILO | Silo Pharma, Inc. | pharma_biotech | 4 | 0 | no | 135K | yes |  |  | Duet | open |
 | G-2233 | AZI | Autozi Internet Technology (Global) Ltd. | business_services | 4 | 593 | no | 784K |  |  | losing money | Duet | open |
 | G-2234 | CELZ | CREATIVE MEDICAL TECHNOLOGY HOLDINGS, IN | pharma_biotech | 4 | 0 | no | 30K | yes |  | thin trading ~$30K/day | Duet | open |
-| G-2235 | HTCR | HeartCore Enterprises, Inc. | it_services | 4 | 4 | yes | 14K |  | pass | insiders 49%; thin trading ~$14K/day | Duet | claimed (mid/small tech lane) |
+| G-2235 | HTCR | HeartCore Enterprises, Inc. | it_services | 4 | 4 | yes | 14K |  | pass | insiders 49%; thin trading ~$14K/day | Duet | done: Too hard (price spike, thin float, one-off profit) |
 | G-2236 | RVSN | Rail Vision Ltd. | aerospace_defense | 4 | 1 | no | 35K |  |  | losing money; thin trading ~$35K/day | Duet | open |
 | G-2237 | SNTI | Senti Biosciences Holdings, Inc. | pharma_biotech | 4 | 0 | no | 52K | yes |  |  | Duet | open |
 | G-2238 | BFRG | BullFrog AI Holdings, Inc. | pharma_biotech | 4 | 0 | no | 1,138K | yes |  |  | Duet | open |

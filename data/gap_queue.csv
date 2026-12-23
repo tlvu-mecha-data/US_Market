@@ -2233,7 +2233,7 @@ G-2231,ICCM,IceCure Medical Ltd.,medical_devices,Medical devices and supplies,Na
 G-2232,SILO,"Silo Pharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,134918,yes,,,False,Duet,open
 G-2233,AZI,Autozi Internet Technology (Global) Ltd.,business_services,Auto services and rental,Nasdaq,4,under $300M,593,no,784079,,,losing money,True,Duet,open
 G-2234,CELZ,"CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,29709,yes,,thin trading ~$30K/day,False,Duet,open
-G-2235,HTCR,"HeartCore Enterprises, Inc.",it_services,IT services and systems,Nasdaq,4,under $300M,4,yes,13662,,pass,insiders 49%; thin trading ~$14K/day,False,Duet,claimed (mid/small tech lane)
+G-2235,HTCR,"HeartCore Enterprises, Inc.",it_services,IT services and systems,Nasdaq,4,under $300M,4,yes,13662,,pass,insiders 49%; thin trading ~$14K/day,False,Duet,"done: Too hard (price spike, thin float, one-off profit)"
 G-2236,RVSN,Rail Vision Ltd.,aerospace_defense,"Defense, ships and missiles",Nasdaq,4,under $300M,1,no,34717,,,losing money; thin trading ~$35K/day,True,Duet,open
 G-2237,SNTI,"Senti Biosciences Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,52292,yes,,,False,Duet,open
 G-2238,BFRG,"BullFrog AI Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,1138265,yes,,,False,Duet,open
