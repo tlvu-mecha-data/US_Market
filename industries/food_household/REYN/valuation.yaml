@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "REYN"
+name: "Reynolds Consumer Products Inc."
+industry: "food_household"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2024-2025; Webull snapshot (close 2026-12-22). TODO: need 10-K check of stock pay, the Q3 2026 $32m other charge and the controlling holder's stake."
+notes: "Deep dive 2026-12-23 (Duet lane). Reynolds Wrap foil, Hefty bags and cups, store-brand trash bags and food storage. Owner earnings about $380m = operating income about $500m a year before one-off charges (2021-2025 range $414m-$549m; last four quarters $510m reported plus a $32m Q3 2026 charge), after 24% tax; capex ($161m in 2025) is a bit above depreciation ($135m) because of new plant work, so nothing added back [Inference]. Webull's 54.6m outstanding shares are the free float; we use 211.8m diluted."
+
+market:
+  price: 22.71
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 211.8
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1531
+  lease_liabilities: 0
+  cash: 25
+  short_term_investments: 0
+  operating_cash_needed: 25
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 3556, net_income: 324, dividends: 193, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 48, other_adjustments: 0}
+  - {year: 2022, revenue: 3817, net_income: 258, dividends: 193, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 76, other_adjustments: 0}
+  - {year: 2023, revenue: 3756, net_income: 298, dividends: 193, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 119, other_adjustments: 0}
+  - {year: 2024, revenue: 3695, net_income: 352, dividends: 192, buybacks_net: 0, equity_end: , d_and_a: 129, capex: 120, sbc: , interest_expense: 98, other_adjustments: 0}
+  - {year: 2025, revenue: 3721, net_income: 301, dividends: 192, buybacks_net: 0, equity_end: , d_and_a: 135, capex: 161, sbc: , interest_expense: 86, other_adjustments: 53}
+
+assumptions:
+  normalized_owner_earnings: 380
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.09
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.25
+  buy_price_override:

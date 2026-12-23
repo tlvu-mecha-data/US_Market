@@ -1152,6 +1152,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CORT](../industries/pharma_biotech/CORT/research.md) | pharma_biotech | tailwind | $83.99 | 2026-12-21 | $48.43 | **$29.06** | 189.1% above | -3.5% | 22.4% | -3.9% | EV/OE 32.6x | 2026-12-22 |
 |  | [AVGO](../industries/semiconductors/AVGO/research.md) | semiconductors | tailwind | $389.05 | 2026-12-17 | $224.28 | **$134.57** | 189.1% above | -1.7% | 44.5% | — | EV/OE 37.2x | 2026-12-18 |
 |  | [DGX](../industries/healthcare_services/DGX/research.md) | healthcare_services | neutral | $271.81 | 2026-12-18 | $185.75 | **$94.01** | 189.1% above | 0.5% | 17.4% | -58.8% | EV/OE 24.4x | 2026-12-21 |
+|  | [REYN](../industries/food_household/REYN/research.md) | food_household | neutral | $22.71 | 2026-12-22 | $18.91 | **$7.83** | 189.9% above | 2.6% | — | -5.0% | EV/OE 16.7x | 2026-12-23 |
 |  | [SBS](../industries/utilities/SBS/research.md) | utilities | tailwind | $4.91 | 2026-12-21 | $2.60 | **$1.69** | 190.4% above | 5.0% | — | 38.4% | P/B 1.90x | 2026-12-22 |
 |  | [ZBRA](../industries/tech_hardware/ZBRA/research.md) | tech_hardware | neutral | $327.53 | 2026-12-21 | $201.87 | **$112.56** | 191.0% above | -0.2% | 13.9% | -34.3% | EV/OE 25.7x | 2026-12-22 |
 |  | [USFD](../industries/business_services/USFD/research.md) | business_services | neutral | $109.36 | 2026-12-21 | $77.70 | **$37.48** | 191.8% above | 2.2% | 9.0% | — | EV/OE 27.3x | 2026-12-22 |

@@ -11998,3 +11998,5 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 - Price $21.97 (Webull 2026-12-23). Deep dive: cross-border payments for schools, hospitals and travel at ~44.2x owner earnings. Expected ~-2%/yr.
 - Main risk: tighter student-visa rules in the US, UK, Canada and Australia.
 - Write-up: industries/payments/FLYW/.
+## 2026-12-23 — REYN (Reynolds Consumer) — Watch at $7.83 (Duet lane)
+- Price $22.71; about 17x owner earnings of about $380m; flat sales, 4% dividend, $1.5bn debt. About 2.6%/yr.
