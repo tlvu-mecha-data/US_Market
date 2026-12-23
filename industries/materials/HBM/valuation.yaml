@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HBM"
+name: "Hudbay Minerals Inc."
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): copper-gold price taker, mid-cost; losses 2019-21; 2025 profit included ~$329M of one-off gains; Copper World spending ahead; this write-up adds a reference buy price"
+risk: high                 # copper and gold mines in Peru, Manitoba and British Columbia; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Free cash flow: 2021 $6M, 2022 $179M, 2023 $196M, 2024 $317M, 2025 $238M. Sep 2026: debt $1.05B, cash $0.79B, minority $0.46B, 444.2M shares."
+
+market:
+  price: 18.58
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 444
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 65
+  long_term_debt: 983
+  lease_liabilities: 0
+  cash: 789
+  operating_cash_needed: 150
+  minority_interest: 465
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: -244, dividends: , buybacks_net: , equity_end: , d_and_a: 360, capex: 377, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 70, dividends: , buybacks_net: , equity_end: , d_and_a: 339, capex: 309, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 70, dividends: , buybacks_net: , equity_end: , d_and_a: 393, capex: 281, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 68, dividends: , buybacks_net: , equity_end: , d_and_a: 428, capex: 349, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 564, dividends: , buybacks_net: , equity_end: , d_and_a: 441, capex: 470, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 380  # [Inference] unlevered: free cash flow averaged ~$0.19B in 2021-25; ~$0.33B mid-cycle copper plus after-tax interest ~$0.05B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.05  # [Inference] Copper World later in the decade
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

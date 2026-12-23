@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "IAG"
+name: "IAMGOLD Corporation"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): gold price taker; losses 2021-22; profit in 2025 only as gold rose and Cote Gold started; Burkina Faso risk; this write-up adds a reference buy price at a normal gold price"
+risk: high                 # gold miner (Cote in Ontario, Westwood, Essakane in Burkina Faso); MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Free cash flow: 2021 -$339M, 2022 -$377M, 2023 -$749M (Cote build), 2024 -$72M, 2025 $849M. Sep 2026: debt $0.55B, cash $0.77B, minority $73M, 566.7M shares outstanding (563M from market value)."
+
+market:
+  price: 17.02
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 567
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 34
+  long_term_debt: 515
+  lease_liabilities: 0
+  cash: 768
+  operating_cash_needed: 150
+  minority_interest: 73
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: -255, dividends: , buybacks_net: , equity_end: , d_and_a: 349, capex: 624, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: -36, dividends: , buybacks_net: , equity_end: , d_and_a: 242, capex: 745, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 98, dividends: , buybacks_net: , equity_end: , d_and_a: 222, capex: 907, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 848, dividends: , buybacks_net: , equity_end: , d_and_a: 275, capex: 559, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 732, dividends: , buybacks_net: , equity_end: , d_and_a: 421, capex: 294, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 500  # [Inference] mid-cycle gold with Cote at full rate; 2025 free cash flow $849M at high gold
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

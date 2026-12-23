@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EGO"
+name: "Eldorado Gold Corporation"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): gold miner in Turkey, Greece and Canada; losses in 2021-22 after write-downs; 2025 profit rides a high gold price; Skouries project spending; this write-up adds a reference buy price at a normal gold price"
+risk: high                 # gold and copper (Skouries) miner; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Free cash flow: 2021 $80M, 2022 -$79M, 2023 -$19M, 2024 $52M, 2025 -$124M (Skouries build). Sep 2026: debt $2.00B, cash $0.40B, 261.6M shares."
+
+market:
+  price: 28.52
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 262
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 154
+  long_term_debt: 1846
+  lease_liabilities: 0
+  cash: 397
+  operating_cash_needed: 150
+  minority_interest: 3
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: 11, dividends: , buybacks_net: , equity_end: , d_and_a: 203, capex: 282, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: -49, dividends: , buybacks_net: , equity_end: , d_and_a: 242, capex: 290, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 106, dividends: , buybacks_net: , equity_end: , d_and_a: 264, capex: 402, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 301, dividends: , buybacks_net: , equity_end: , d_and_a: 255, capex: 594, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 522, dividends: , buybacks_net: , equity_end: , d_and_a: 261, capex: 866, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400  # [Inference] mid-cycle gold with Skouries producing and growth capex ending; no positive free cash flow of size so far
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

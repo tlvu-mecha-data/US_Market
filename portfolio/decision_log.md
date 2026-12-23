@@ -108,3 +108,9 @@ Oaktree Specialty Lending: NAV per share $21.84 (FY2021) to $15.63 (FY2026); ear
 - CSWC (Capital Southwest): Watch $13.10 vs $23.09 (~7%/yr); internally managed BDC at 1.39x NAV.
 - STBA (S&T Bancorp): Watch $30.60 vs $43.75 (~11%/yr); steady ROE 9-12%; fails 20c.
 - HRTG (Heritage Insurance): Too hard; Florida hurricane risk, losses 2021-22; reference buy $16.53 vs $30.90.
+## 2026-12-23 — Write-ups for 4 more gold and copper miners on the Too hard pile (Duet, large lane)
+- EQX: stays Too hard; reference $3.86 vs $9.16 (intrinsic $6.43); ~19x mid-cycle; shares quadrupled through deals.
+- IAG: stays Too hard; reference $7.03 vs $17.02 (intrinsic $11.72); ~19x mid-cycle; Burkina Faso risk.
+- HBM: stays Too hard; reference $6.25 vs $18.58 (intrinsic $10.41); ~24x mid-cycle copper.
+- EGO: stays Too hard; reference $6.82 vs $28.52 (intrinsic $14.47); ~23x; Skouries still being built.
+- Not written up: QXO (owner earnings too small against debt and preferred for any positive value; no profit record yet), BEP (structure like BIP), HMY and SSL (Webull reports in rand).
