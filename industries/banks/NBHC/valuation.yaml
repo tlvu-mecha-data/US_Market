@@ -10,8 +10,15 @@ tailwind: neutral
 updated: '2026-12-23'
 source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
   figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
-notes: TTM EPS $1.26, book $36.71/share, price $30.12. Lean pass (Duet consumer mid/small
-  lane, overflow on small financials).
+notes: 'TTM EPS $1.26, book $36.71/share, price $30.12. Lean pass (Duet consumer mid/small
+  lane, overflow on small financials). Filing check 2026-12-23 (Duet mid/small financials lane):
+  2026 profit fell because of the Vista Bancshares purchase (closed Jan 7, 2026; $89m cash plus 7.3m
+  new shares, $40m of deal costs in the first nine months, goodwill now $459m, tangible book about
+  $24.94/share) and a $40.6m loan-loss provision in Q3 2026 (vs $1.5-9m a quarter before), which
+  made Q3 a $0.20 loss (adjusted EPS $0.06 vs $0.59 expected). The Q3 10-Q part I could read does
+  not name the loans behind the provision. Before those items Q2 2026 ran at about $0.89 a share a
+  quarter, about 9.7% on book, so sustainable ROE 9.5% and the buy price are kept. The price fell
+  from about $37 to $30 in early December 2026 with no news found.'
 market:
   price: 30.12
   price_date: '2026-12-22'

@@ -34,3 +34,6 @@
 ## 2026-12-23 — PFSI, AGM — causes traced from the Q3 2026 10-Qs, buy prices unchanged (Duet)
 - PFSI: Q3 net revenue fell from $633m to $469m year on year as gains on loan sales fell from $314m to $190m and net interest turned into a $43m cost; nine-month costs rose $240m (pay, technology, collection on delinquent loans). Buy stays $38.93 (ROE 8%).
 - AGM: price is back to where it was a year ago after a run to $244; it fell ~12% the week of the Q3 10-Q, which showed provisions up 49%, the loss allowance up 28% this year and a $54m unrealized bond loss. Earnings still near record. Buy stays $122.73.
+
+## 2026-12-23 — NBHC (National Bank Holdings) — filing check, buy $24.05 unchanged (Duet)
+- 2026 profit fell on Vista Bancshares deal costs ($40m pre-tax) and a $40.6m Q3 loan-loss provision (Q3 loss of $0.20 a share). Underlying earnings about $0.89 a share a quarter before those items (~9.7% on book). Loans behind the provision not named in the readable 10-Q. Price fell from ~$37 to ~$30 in early December with no news found.
