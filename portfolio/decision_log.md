@@ -11899,3 +11899,6 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 New Docs: ETD, LZB, ZUMZ, NATR, HVT, JILL (links in each research.md). Existing Docs updated to Dec 22 corrected buy prices: GNTX $18.98, MHO $96.61, FOR $13.74, STRT $39.77. Daily Doc limit (100, shared by all lanes) reached at MNSO; next in order: MNSO, ONON, ATAT, BIRK, then the Dec 22-23 Watch names (MSGE, IMAX, FIGS, PII, CALY, OPLN, TNL, VAC, GTIM, CHA, USNA, VITL, LFVN, MICC).
 ## 2026-12-23 — TCMD (Tactile Systems) — Watch at $15.43 (Duet lane)
 - Price $28.93; about 22x owner earnings of about $27m; no debt; depends on Medicare payment rules. About 2.6%/yr.
+
+## 2026-12-23 — IHG (InterContinental Hotels Group): Watch, buy price $70.05
+- Fee-based hotel brand owner (Holiday Inn, InterContinental); net rooms +5%, H1 2026 segment profit +10%; net debt $3.66B (2.6x EBITDA) after debt-funded buybacks. Unlevered owner earnings ~$850M; price $172.53 is ~34x EV/OE, ~3.4%/yr. Research: industries/restaurants_leisure/IHG/research.md. Claude Doc owed (daily limit).

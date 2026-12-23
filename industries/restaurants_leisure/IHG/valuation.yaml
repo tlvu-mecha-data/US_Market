@@ -1,0 +1,56 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per ADS (1 ADS = 1 ordinary share). Shares: millions.
+
+ticker: "IHG"
+name: "InterContinental Hotels Group PLC (ADS)"
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # fee-based hotel franchisor; travel cycle, debt-funded buybacks; MOS 30%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and cash flow FY2021-25 (USD; Webull balance sheet stale at 2020, not used). H1 2026 figures from IHG's half-year results release (ihgplc.com, Aug 11, 2026). Price Webull snapshot. SEC EDGAR companyfacts not used. TODO: FY2025 annual report (key money, System Fund, lease detail)."
+notes: "Deep dive 2026-12-23 (Duet). Revenue $2.39B (2020) -> $5.19B (2025, incl. System Fund and reimbursables). IFRS op. income -$153M (2020), $494M, $628M, $1,066M, $1,041M, $1,198M (2025). Net income $758M (2025). H1 2026: revenue from reportable segments $1,255M (+7%), operating profit from reportable segments $665M (+10%), IFRS op. profit $671M, adjusted EPS 274.7c (+13%), adjusted free cash flow $360M, net debt $3,663M = 2.63x trailing adjusted EBITDA $1,392M; RevPAR +4.1%, net system growth +5.0%, pipeline 348k rooms (33% of system). 2026 buyback $950M plus dividends, $1.2B+ returned. Shares 182M (2021) -> 145.8M (Dec 2026)."
+
+market:
+  price: 172.53            # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 146
+
+balance_sheet:
+  period: "H1 2026 (30 Jun 2026)"
+  short_term_debt: 0
+  long_term_debt: 3663     # net debt per H1 2026 release (cash already netted; incl. leases per IHG definition [Inference, TODO])
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 8
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 2907, net_income: 266, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 98, capex: 52, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3892, net_income: 375, dividends: 233, buybacks_net: 483, equity_end: , d_and_a: 68, capex: 99, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 4624, net_income: 750, dividends: 245, buybacks_net: 798, equity_end: , d_and_a: 67, capex: 82, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4923, net_income: 628, dividends: 259, buybacks_net: 831, equity_end: , d_and_a: 65, capex: 78, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5189, net_income: 758, dividends: 270, buybacks_net: 907, equity_end: , d_and_a: 67, capex: 197, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 850   # UNLEVERED. TTM IFRS op. profit ~$1,250M (FY2025 $1,198M + H1 2026 growth) x (1 - 27% tax) = ~$910M, less capex/key money above D&A (~$60M). GAAP deducts stock pay. Cross-check: adjusted free cash flow ~$0.8B a year after interest. [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: 0.09                 # [Inference] net rooms +5%, RevPAR +3-4%, some fee margin gain
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
