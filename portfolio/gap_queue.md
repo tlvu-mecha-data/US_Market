@@ -2415,7 +2415,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2403 | ELAB | PMGC Holdings Inc. | pharma_biotech | 1 | 6 | no | 59K |  |  | losing money | Duet | open |
 | G-2404 | ZCMD | Zhongchao Inc. | business_services | 1 | 497 | no | 1,891K |  |  | losing money | Duet | open |
 | G-2405 | ADGM | Adagio Medical Holdings, Inc. | medical_devices | 1 | 0 | no | 70K | yes |  |  | Duet | open |
-| G-2406 | LGCL | Lucas GC Ltd | internet_platforms | 1 | 138 | yes | 102K |  | pass | insiders 0%; data gaps: no balance sheet data | Duet | claimed (mid/small tech lane) |
+| G-2406 | LGCL | Lucas GC Ltd | internet_platforms | 1 | 138 | yes | 102K |  | pass | insiders 0%; data gaps: no balance sheet data | Duet | done: Too hard (price collapse, repeated splits likely, data gaps) |
 | G-2407 | GSUN | Golden Sun Technology Group Ltd. | business_services | 1 | 22 | no | 247K |  |  | losing money | Duet | open |
 | G-2408 | VBIO | Valion Bio, Inc. | pharma_biotech | 1 | 2 | no | 5,445K |  |  | losing money | Duet | open |
 | G-2409 | ZYN | PTL Ltd | business_services | 1 | 1,271 | no | 4,201K |  |  | losing money | Duet | open |

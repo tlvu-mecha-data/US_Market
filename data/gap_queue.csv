@@ -2404,7 +2404,7 @@ G-2402,ITP,"IT TECH PACKAGING, INC.",materials,Paper and packaging,NYSE,1,under 
 G-2403,ELAB,PMGC Holdings Inc.,pharma_biotech,Pharma and biotech,Nasdaq,1,under $300M,6,no,58532,,,losing money,False,Duet,open
 G-2404,ZCMD,Zhongchao Inc.,business_services,Education,Nasdaq,1,under $300M,497,no,1891188,,,losing money,True,Duet,open
 G-2405,ADGM,"Adagio Medical Holdings, Inc.",medical_devices,Medical devices and supplies,Nasdaq,1,under $300M,0,no,69970,yes,,,False,Duet,open
-G-2406,LGCL,Lucas GC Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,1,under $300M,138,yes,101997,,pass,insiders 0%; data gaps: no balance sheet data,True,Duet,claimed (mid/small tech lane)
+G-2406,LGCL,Lucas GC Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,1,under $300M,138,yes,101997,,pass,insiders 0%; data gaps: no balance sheet data,True,Duet,"done: Too hard (price collapse, repeated splits likely, data gaps)"
 G-2407,GSUN,Golden Sun Technology Group Ltd.,business_services,Education,Nasdaq,1,under $300M,22,no,247427,,,losing money,True,Duet,open
 G-2408,VBIO,"Valion Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,1,under $300M,2,no,5444898,,,losing money,False,Duet,open
 G-2409,ZYN,PTL Ltd,business_services,Industrial and other distribution,Nasdaq,1,under $300M,"1,271",no,4201106,,,losing money,True,Duet,open
