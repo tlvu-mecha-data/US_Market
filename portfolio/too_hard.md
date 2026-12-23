@@ -2692,3 +2692,4 @@ by the screening code; move one here when a person has looked at it.
 | LITS | banks | 2026-12-23 | unpredictable cash flow | Lite Strategy: Losing money; price $0.75, below the $1 listing minimum. (Webull, Duet) | n/a |
 | BVC | asset_managers_brokers | 2026-12-23 | hard to verify | BitVentures: About $1M of revenue; balance sheet data stale (2021); only ~0.7M of 8.5M shares trade; price down from $18.20 to $2.65 in a year. (Webull, Duet) | n/a |
 | JFU | banks | 2026-12-23 | hard to verify | 9F Inc.: Chinese online lender; Webull balance sheet stale (2020), per-share figures look broken (P/E 0.2); trading ~$9K a day. (Webull, Duet) | n/a |
+| MI | banks | 2026-12-23 | reverse splits | NFT Ltd: Losing money; 52-week high $536 vs $0.25 now; below the $1 listing minimum. (Webull, Duet) | n/a |

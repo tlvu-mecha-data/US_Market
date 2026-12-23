@@ -1973,3 +1973,6 @@ About $1M of revenue; balance sheet data stale (2021); only ~0.7M of 8.5M shares
 
 ## 2026-12-23 — JFU (9F Inc.): Too hard (Duet, gap queue financial micro-caps)
 Chinese online lender; Webull balance sheet stale (2020), per-share figures look broken (P/E 0.2); trading ~$9K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — MI (NFT Ltd): Too hard (Duet, gap queue financial micro-caps)
+Losing money; 52-week high $536 vs $0.25 now; below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
