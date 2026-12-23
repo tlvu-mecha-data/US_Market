@@ -1067,7 +1067,7 @@ G-1065,FF,FutureFuel Corp.,materials,Specialty chemicals and coatings,NYSE,142,u
 G-1066,OPAL,OPAL Fuels Inc.,utilities,Electric and gas utilities,Nasdaq,142,under $300M,387,no,463671,,,losing money,False,Duet,open
 G-1067,HYNE,"Hoyne Bancorp, Inc.",banks,Banks,Nasdaq,141,under $300M,19,yes,1448691,,pass,buybacks -4%/yr; insiders 3%; data gaps: only 3 annual years,False,Duet,claimed
 G-1068,PSFE,Paysafe Ltd,business_services,"Business services (payments, security, other)",NYSE,141,under $300M,"1,768",no,1863352,,,losing money,True,Duet,claimed (HC small lane)
-G-1069,SHMD,SCHMID Group N.V.,industrial_machinery,HVAC and other machinery,Nasdaq,141,under $300M,51,no,1561710,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1069,SHMD,SCHMID Group N.V.,industrial_machinery,HVAC and other machinery,Nasdaq,141,under $300M,51,no,1561710,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1070,WHG,WESTWOOD HOLDINGS GROUP INC,asset_managers_brokers,Asset managers,NYSE,140,under $300M,106,yes,281476,,pass,insiders 21%,False,Duet,claimed
 G-1071,LANV,Lanvin Group Holdings Ltd,apparel_luxury,Apparel and textiles,NYSE,139,under $300M,255,no,246912,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1072,SION,"Sionna Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,139,under $300M,,no,1796943,yes,,,False,Duet tech large,done: Too hard
