@@ -216,6 +216,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AYI](../industries/electrical_equipment/AYI/research.md) | electrical_equipment | tailwind | $309.51 | 2026-12-22 | $347.41 | **$220.08** | 40.6% above | 11.3% | 18.1% | 56.2% | EV/OE 15.6x | 2026-12-22 |
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $278.02 | 2026-12-22 | $329.00 | **$197.40** | 40.8% above | 11.8% | 19.3% | — | EV/OE 14.9x | 2026-12-18 |
 |  | [AUB](../industries/banks/AUB/research.md) | banks | neutral | $32.10 | 2026-12-22 | $32.30 | **$22.78** | 40.9% above | 11.4% | 7.6% | 1.4% | P/B 0.92x | 2026-12-22 |
+|  | [HBCP](../industries/banks/HBCP/research.md) | banks | neutral | $55.91 | 2026-12-22 | $60.55 | **$39.64** | 41.0% above | 11.7% | — | — | P/B 0.97x | 2026-12-23 |
 |  | [DAKT](../industries/industrial_machinery/DAKT/research.md) | industrial_machinery | neutral | $14.37 | 2026-12-22 | $14.87 | **$10.18** | 41.1% above | 8.4% | 8.2% | 440.0% | EV/OE 13.7x | 2026-12-22 |
 |  | [MTB](../industries/banks/MTB/research.md) | banks | neutral | $189.20 | 2026-12-22 | $216.04 | **$134.02** | 41.2% above | 11.1% | 10.6% | 21.9% | P/B 1.63x | 2026-12-22 |
 |  | [OPXS](../industries/aerospace_defense/OPXS/research.md) | aerospace_defense | neutral | $7.36 | 2026-12-22 | $12.38 | **$5.21** | 41.4% above | 10.3% | 23.6% | 37.1% | EV/OE 8.7x | 2026-12-23 |
@@ -394,6 +395,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FHN](../industries/banks/FHN/research.md) | banks | neutral | $20.17 | 2026-12-22 | $18.43 | **$12.76** | 58.0% above | 8.5% | 10.3% | -0.4% | P/B 1.17x | 2026-12-22 |
 |  | [NKE](../industries/apparel_luxury/NKE/research.md) | apparel_luxury | neutral | $32.62 | 2026-12-22 | $34.36 | **$20.61** | 58.2% above | 13.7% | 33.4% | — | EV/OE 14.8x | 2026-12-21 |
 |  | [TRIN](../industries/asset_managers_brokers/TRIN/research.md) | asset_managers_brokers | neutral | $16.29 | 2026-12-23 | $17.50 | **$10.29** | 58.3% above | 7.3% | 17.6% | — | P/B 1.20x | 2026-12-23 |
+|  | [PBAM](../industries/banks/PBAM/research.md) | banks | neutral | $76.81 | 2026-12-22 | $80.71 | **$48.43** | 58.6% above | 10.4% | — | — | P/B 1.51x | 2026-12-23 |
 |  | [UBSI](../industries/banks/UBSI/research.md) | banks | neutral | $40.96 | 2026-12-22 | $34.41 | **$25.80** | 58.7% above | 8.5% | 8.3% | 13.6% | P/B 1.02x | 2026-12-22 |
 |  | [SYBT](../industries/banks/SYBT/research.md) | banks | neutral | $65.24 | 2026-12-22 | $58.27 | **$41.08** | 58.8% above | 8.9% | 14.0% | 20.9% | P/B 1.60x | 2026-12-22 |
 |  | [SFNC](../industries/banks/SFNC/research.md) | banks | neutral | $17.75 | 2026-12-22 | $14.90 | **$11.18** | 58.8% above | 10.6% | 3.1% | -93.1% | P/B 0.77x | 2026-12-22 |
