@@ -2045,3 +2045,6 @@ Online Medicare insurance broker losing money; price $0.23, down from $4.69 in a
 
 ## 2026-12-23 — PTIV (Pineapple Financial): Too hard (Duet, gap queue financial micro-caps)
 Mortgage brokerage losing money; price $0.29. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BTCT (BTC Digital): Too hard (Duet, gap queue financial micro-caps)
+Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements, Dec 23.

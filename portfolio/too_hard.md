@@ -2716,3 +2716,4 @@ by the screening code; move one here when a person has looked at it.
 | BNKK | banks | 2026-12-23 | unpredictable cash flow | BONK, Inc.: Crypto-treasury company losing money; price $0.82, below the $1 listing minimum. (Webull, Duet) | n/a |
 | EHTH | insurance | 2026-12-23 | unpredictable cash flow | eHealth: Online Medicare insurance broker losing money; price $0.23, down from $4.69 in a year, below the $1 listing minimum. (Webull, Duet) | n/a |
 | PTIV | banks | 2026-12-23 | unpredictable cash flow | Pineapple Financial: Mortgage brokerage losing money; price $0.29. (Webull, Duet) | n/a |
+| BTCT | banks | 2026-12-23 | unpredictable cash flow | BTC Digital: Bitcoin miner losing money; price $0.56. (Webull, Duet) | n/a |
