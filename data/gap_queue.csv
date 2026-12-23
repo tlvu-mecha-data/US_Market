@@ -2084,7 +2084,7 @@ G-2082,TPST,"Tempest Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-2083,SLGB,Smart Logistics Global Ltd,transportation,Logistics and travel services,Nasdaq,7,under $300M,34,no,1125542,,,losing money,True,Duet tech large,done: Too hard
 G-2084,AUID,authID Inc.,software,Software,Nasdaq,7,under $300M,2,no,29011109,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
 G-2085,EXYN,"Exyn Technologies, Inc.",software,Software,Nasdaq,7,under $300M,3,no,136863,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
-G-2086,SEED,Origin Agritech LTD,materials,Agriculture,Nasdaq,7,under $300M,12,no,16379,,,losing money; thin trading ~$16K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2086,SEED,Origin Agritech LTD,materials,Agriculture,Nasdaq,7,under $300M,12,no,16379,,,losing money; thin trading ~$16K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2087,IOTR,iOThree Ltd,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,7,under $300M,8,no,13529,,,losing money; thin trading ~$14K/day,True,Duet,done: Too hard (loss-making)
 G-2088,HUDI,"Huadi International Group Co., Ltd.",materials,Steel and primary metals,Nasdaq,7,under $300M,58,no,40137,,,losing money; thin trading ~$40K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-2089,BRFH,BARFRESH FOOD GROUP INC.,food_household,Packaged food,Nasdaq,7,under $300M,22,no,14362,,,losing money; thin trading ~$14K/day,False,Duet,"done (HC small lane, Too hard)"
