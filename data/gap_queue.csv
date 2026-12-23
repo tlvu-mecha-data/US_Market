@@ -915,7 +915,7 @@ G-0913,SIGA,SIGA TECHNOLOGIES INC,pharma_biotech,Pharma and biotech,Nasdaq,203,u
 G-0914,TTEC,"TTEC Holdings, Inc.",business_services,Staffing,Nasdaq,202,under $300M,"2,017",no,2661212,,,losing money,False,Duet,open
 G-0915,YARW,"Yarrow Bioscience, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,202,under $300M,0,no,4043466,yes,,,False,Duet,open
 G-0916,CYH,COMMUNITY HEALTH SYSTEMS INC,healthcare_services,Hospitals and care facilities,NYSE,202,under $300M,"11,655",yes,3199459,,pass,insiders 16%,False,Duet,claimed (HC large lane)
-G-0917,TCX,TUCOWS INC /PA/,it_services,IT services and systems,Nasdaq,201,under $300M,397,no,2072025,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0917,TCX,TUCOWS INC /PA/,it_services,IT services and systems,Nasdaq,201,under $300M,397,no,2072025,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0918,OPBK,OP Bancorp,banks,Banks,Nasdaq,201,under $300M,102,yes,695534,,pass,insiders 26%,False,Duet,open
 G-0919,SIF,SIFCO INDUSTRIES INC,aerospace_defense,Aerospace,NYSE,199,under $300M,107,yes,1918496,,pass,insiders 53%,False,Duet,open
 G-0920,HKD,AMTD Digital Inc.,banks,Specialty and consumer finance,NYSE,199,under $300M,51,yes,220136,,fail,dilution 23%/yr; data gaps: balance sheet stale (2021) and in HKD; no insider data,True,Duet,open
