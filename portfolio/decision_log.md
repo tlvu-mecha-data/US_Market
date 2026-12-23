@@ -2968,3 +2968,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — DPU — Too hard (Duet tech large, gap queue micro-cap)
 - DPU: Too hard (unpredictable cash flow). revenue about $67M on the gap list; gap list screen: losing money; losses (EPS TTM -1345.7); Webull market value about $22M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SLND — Too hard (Duet tech large, gap queue micro-cap)
+- SLND: Too hard (unpredictable cash flow). revenue about $624M on the gap list; gap list screen: losing money; losses (EPS TTM -5.4577); negative equity; Webull market value about $24M.
+- Revisit: after two years of operating profit with a stable share count.
