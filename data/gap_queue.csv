@@ -2144,7 +2144,7 @@ G-2142,DUKR,DUKE Robotics Corp.,aerospace_defense,Aerospace,Nasdaq,5,under $300M
 G-2143,PHIO,Phio Pharmaceuticals Corp.,pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,0,no,33978,yes,,thin trading ~$34K/day,False,Duet,open
 G-2144,ARBB,ARB IOT Group Ltd,it_services,IT services and systems,Nasdaq,5,under $300M,58,no,23405,,,losing money; thin trading ~$23K/day,True,Duet,open
 G-2145,VNRX,VOLITIONRX LTD,pharma_biotech,Pharma and biotech,NYSE,5,under $300M,4,no,121965,,,losing money,False,Duet,open
-G-2146,CRE,Cre8 Enterprise Ltd,media_entertainment,Publishing and printing,Nasdaq,5,under $300M,14,yes,4239689,,pass,data gaps: no balance sheet data; no insider holdings data,True,Duet,claimed (mid/small tech lane)
+G-2146,CRE,Cre8 Enterprise Ltd,media_entertainment,Publishing and printing,Nasdaq,5,under $300M,14,yes,4239689,,pass,data gaps: no balance sheet data; no insider holdings data,True,Duet,"done: Too hard (too small, data gaps, thin trading)"
 G-2147,NMTC,NEUROONE MEDICAL TECHNOLOGIES Corp,medical_devices,Medical devices and supplies,Nasdaq,5,under $300M,11,no,53576,,,losing money,False,Duet,open
 G-2148,AMOD,"ALPHA MODUS HOLDINGS, INC.",real_estate,REITs and investment vehicles,Nasdaq,5,under $300M,0,no,4356844,yes,,,False,Duet,open
 G-2149,FMST,Foremost Clean Energy Ltd.,materials,Metals mining,Nasdaq,5,under $300M,,no,42749,yes,,thin trading ~$43K/day,True,Duet,open
