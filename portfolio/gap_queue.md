@@ -1043,7 +1043,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1019 | TUSK | MAMMOTH ENERGY SERVICES, INC. | energy | 157 | 72 | yes | 1,313K |  | pass | insiders 18% | Duet | open |
 | G-1020 | GEMI | Gemini Space Station, Inc. | banks | 157 | 199 | no | 3,654K |  |  | losing money | Duet | open |
 | G-1021 | IVVD | Invivyd, Inc. | pharma_biotech | 157 | 61 | no | 6,790K |  |  | losing money | Duet | open |
-| G-1022 | XLAB | Exascale Labs Holdings Inc. | software | 156 | 7 | yes | 3,230K |  | pass (dilution not checked) | insiders 3% | Duet | open |
+| G-1022 | XLAB | Exascale Labs Holdings Inc. | software | 156 | 7 | yes | 3,230K |  | pass (dilution not checked) | insiders 3% | Duet | claimed (mid/small tech lane) |
 | G-1023 | ORMP | ORAMED PHARMACEUTICALS INC. | pharma_biotech | 155 | 2 | yes | 776K |  | pass | insiders 29% | Duet | open |
 | G-1024 | REED | REED'S, INC. | beverages | 155 | 71 | no | 534K |  |  | losing money | Duet | open |
 | G-1025 | TONT | Graf Global Corp. | restaurants_leisure | 154 |  | yes | 122K | yes | fail | insiders 1% | Duet | open |
@@ -1058,7 +1058,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1034 | FORR | FORRESTER RESEARCH, INC. | business_services | 153 | 366 | no | 1,942K |  |  | losing money | Duet | open |
 | G-1035 | ALXO | ALX ONCOLOGY HOLDINGS INC | pharma_biotech | 152 | 4 | no | 1,506K |  |  | losing money | Duet | open |
 | G-1036 | KRRO | Korro Bio, Inc. | pharma_biotech | 152 | 1 | no | 2,179K |  |  | losing money | Duet | open |
-| G-1037 | OSS | ONE STOP SYSTEMS, INC. | tech_hardware | 151 | 30 | yes | 5,927K |  | pass | insiders 16% | Duet | open |
+| G-1037 | OSS | ONE STOP SYSTEMS, INC. | tech_hardware | 151 | 30 | yes | 5,927K |  | pass | insiders 16% | Duet | claimed (mid/small tech lane) |
 | G-1038 | IVA | Inventiva S.A. | pharma_biotech | 151 | 0 | no | 14,304K | yes |  |  | Duet | open |
 | G-1039 | MXCT | MAXCYTE, INC. | life_science_tools | 151 | 34 | no | 2,025K |  |  | losing money | Duet | open |
 | G-1040 | BMMX | Black Mammoth Metals Corp. | materials | 151 |  | no | 23K | yes |  | thin trading ~$23K/day | Duet | open |
@@ -1153,7 +1153,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1129 | GCTS | GCT Semiconductor Holding, Inc. | semiconductors | 120 | 5 | no | 1,477K |  |  | losing money | Duet | open |
 | G-1130 | RVSB | RIVERVIEW BANCORP INC | banks | 120 | 46 | no | 546K |  |  | losing money | Duet | open |
 | G-1131 | ICCC | IMMUCELL CORP /DE/ | pharma_biotech | 120 | 33 | yes | 369K |  | pass | insiders 34% | Duet | open |
-| G-1132 | GDEV | GDEV Inc. | it_services | 120 | 281 | yes | 202K |  | pass | buybacks -2%/yr; insiders 41% | Duet | open |
+| G-1132 | GDEV | GDEV Inc. | it_services | 120 | 281 | yes | 202K |  | pass | buybacks -2%/yr; insiders 41% | Duet | claimed (mid/small tech lane) |
 | G-1133 | HURC | HURCO COMPANIES INC | industrial_machinery | 120 | 183 | no | 301K |  |  | losing money | Duet | open |
 | G-1134 | LDI | loanDepot, Inc. | banks | 120 | 1,568 | no | 1,037K |  |  | losing money | Duet | open |
 | G-1135 | VANI | Vivani Medical, Inc. | medical_devices | 119 | 3 | no | 408K |  |  | losing money | Duet | open |
@@ -1333,7 +1333,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1309 | HSDT | Solana Co | banks | 77 | 15 | yes | 624K |  | fail (dilution not checked) | cash ~11 months of losses; insiders 4% | Duet | open |
 | G-1310 | DFDV | DeFi Development Corp. | banks | 77 | 13 | no | 2,493K |  |  | losing money | Duet | open |
 | G-1311 | QMLS | QumulusAI, Inc. | it_services | 77 | 30 | no | 427K |  |  | losing money | Duet | open |
-| G-1312 | FATN | Fatpipe Inc/UT | software | 77 | 21 | yes | 217K |  | pass | insiders 47% | Duet | open |
+| G-1312 | FATN | Fatpipe Inc/UT | software | 77 | 21 | yes | 217K |  | pass | insiders 47% | Duet | claimed (mid/small tech lane) |
 | G-1313 | AGPU | AXE COMPUTE INC. | banks | 76 | 11 | no | 1,377K |  |  | losing money | Duet | open |
 | G-1314 | FLYX | FLYEXCLUSIVE INC. | transportation | 75 | 429 | no | 198K |  |  | losing money | Duet | open |
 | G-1315 | LODE | Comstock Inc. | materials | 75 | 1 | no | 2,136K |  |  | losing money | Duet | open |
@@ -1373,7 +1373,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1349 | BDTX | Black Diamond Therapeutics, Inc. | pharma_biotech | 67 | 28 | no | 1,309K |  |  | losing money | Duet | open |
 | G-1350 | VYGR | Voyager Therapeutics, Inc. | pharma_biotech | 67 | 25 | no | 1,645K |  |  | losing money | Duet | open |
 | G-1351 | SOTK | SONO TEK CORP | industrial_machinery | 67 | 22 | yes | 160K |  | pass | insiders 33% | Duet | open |
-| G-1352 | WFCF | Where Food Comes From, Inc. | software | 67 | 25 | yes | 136K |  | pass | buybacks -5%/yr; insiders 87% | Duet | open |
+| G-1352 | WFCF | Where Food Comes From, Inc. | software | 67 | 25 | yes | 136K |  | pass | buybacks -5%/yr; insiders 87% | Duet | claimed (mid/small tech lane) |
 | G-1353 | NUCL | Eagle Nuclear Energy Corp. | materials | 67 |  | no | 923K | yes |  |  | Duet | open |
 | G-1354 | AIRS | Airsculpt Technologies, Inc. | healthcare_services | 67 | 148 | no | 745K |  |  | losing money | Duet | open |
 | G-1355 | APT | ALPHA PRO TECH LTD | medical_devices | 67 | 64 | yes | 255K |  | pass | buybacks -6%/yr; insiders 18% | Duet | open |
