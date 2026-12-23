@@ -781,7 +781,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0769 | EIKN | Eikon Therapeutics, Inc. | pharma_biotech | 280 |  | no | 1,801K | yes |  |  | Duet tech large | done: Too hard |
 | G-0770 | OCGN | Ocugen, Inc. | pharma_biotech | 280 | 5 | no | 13,906K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0771 | NEWT | NewtekOne, Inc. | banks | 278 | 312 | yes | 3,191K |  | pass | insiders 6% | Duet | done |
-| G-0772 | VOXR | VOX ROYALTY CORP. | materials | 278 | 35 | yes | 2,352K |  | fail | dilution 10%/yr; insiders 25% | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0772 | VOXR | VOX ROYALTY CORP. | materials | 278 | 35 | yes | 2,352K |  | fail | dilution 10%/yr; insiders 25% | Duet | done (consumer large lane, 2026-12-23) |
 | G-0773 | GASS | StealthGas Inc. | transportation | 278 | 165 | yes | 1,240K |  | pass | insiders 15% | Duet | done: Too hard |
 | G-0774 | ALT | Altimmune, Inc. | pharma_biotech | 275 | 0 | no | 6,980K | yes |  |  | Duet tech large | done: Too hard |
 | G-0775 | CLNE | Clean Energy Fuels Corp. | utilities | 275 | 449 | no | 2,990K |  |  | losing money | Duet | open |
