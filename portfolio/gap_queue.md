@@ -2451,7 +2451,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2439 | KAPA | Kairos Pharma, LTD. | pharma_biotech | 1 |  | no | 1,233K | yes |  |  | Duet tech large | done: Too hard |
 | G-2440 | OPTT | Ocean Power Technologies, Inc. | utilities | 1 | 11 | no | 2,425K |  |  | losing money | Duet | open |
 | G-2441 | STKH | Steakholder Foods Ltd. | food_household | 1 | 0 | no | 25K | yes |  | thin trading ~$25K/day | Duet tech large | done: Too hard |
-| G-2442 | PWCM | POWERCOMPUTE, INC. | banks | 1 | 8 | no | 280K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2442 | PWCM | POWERCOMPUTE, INC. | banks | 1 | 8 | no | 280K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2443 | FFAI | FARADAY FUTURE INTELLIGENT ELECTRIC INC. | autos | 1 | 4 | no | 6,753K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2444 | AIXI | Xiao-I Corp | software | 1 | 4 | no | 5,230K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-2445 | SXTC | China SXT Pharmaceuticals, Inc. | pharma_biotech | 1 | 172,384 | no | 5,790K |  |  | losing money | Duet | done (HC small lane, Too hard) |

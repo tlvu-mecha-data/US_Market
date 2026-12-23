@@ -1741,3 +1741,6 @@ REIT losing money; book value near zero; price $0.15, down from $8.80 in a year.
 
 ## 2026-12-23 — SQFT (Presidio Property Trust): Too hard (Duet, gap queue financial micro-caps)
 Office REIT losing money; price $0.41, below the $1 listing minimum; trading ~$7K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — PWCM (PowerCompute): Too hard (Duet, gap queue financial micro-caps)
+Losing money; 52-week high $91.76 vs $1.93 now; ~$0.8M market value. Source: Webull snapshot and statements, Dec 23.
