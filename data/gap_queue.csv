@@ -183,7 +183,7 @@ G-0181,CLDX,"Celldex Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-0182,PAYO,Payoneer Global Inc.,payments,Payment processors and fintech,Nasdaq,"2,463",over $1B,"1,088",yes,,,,,False,Duet tech large,done: Watch
 G-0183,BOBS,"Bob's Discount Furniture, Inc.",retail,Home and electronics retail,NYSE,"2,436",over $1B,"2,528",yes,,,,,False,Duet,left out (safety check)
 G-0184,HCM,HUTCHMED (China) Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,416",over $1B,549,yes,,,,,True,Duet,"done (HC small lane, Too hard)"
-G-0185,ALMR,"Alamar Biosciences, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"2,375",over $1B,89,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0185,ALMR,"Alamar Biosciences, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"2,375",over $1B,89,no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0186,PVLA,"PALVELLA THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"2,361",over $1B,38,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0187,NEO,NEOGENOMICS INC,life_science_tools,Research and testing services,Nasdaq,"2,335",over $1B,790,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0188,DMRA,"Damora Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,335",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"

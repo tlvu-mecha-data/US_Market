@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: ALMR
+name: Alamar Biosciences, Inc.
+industry: industrial_machinery
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: recently listed protein-analysis instrument maker losing money (Webull EPS TTM -$0.70) at ~27x sales.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026; gap-queue screen.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit after operating profit.
+market:
+  price: 34.98
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 69.5

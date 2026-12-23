@@ -194,7 +194,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0182 | PAYO | Payoneer Global Inc. | payments | 2,463 | 1,088 | yes |  |  |  |  | Duet tech large | done: Watch |
 | G-0183 | BOBS | Bob's Discount Furniture, Inc. | retail | 2,436 | 2,528 | yes |  |  |  |  | Duet | left out (safety check) |
 | G-0184 | HCM | HUTCHMED (China) Ltd | pharma_biotech | 2,416 | 549 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0185 | ALMR | Alamar Biosciences, Inc. | industrial_machinery | 2,375 | 89 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0185 | ALMR | Alamar Biosciences, Inc. | industrial_machinery | 2,375 | 89 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0186 | PVLA | PALVELLA THERAPEUTICS, INC. | pharma_biotech | 2,361 | 38 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0187 | NEO | NEOGENOMICS INC | life_science_tools | 2,335 | 790 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0188 | DMRA | Damora Therapeutics, Inc. | pharma_biotech | 2,335 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |

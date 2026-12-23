@@ -1087,3 +1087,4 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - Handed back for a full study because they do have revenue: TRIB.
 - Reasons per company are in portfolio/too_hard.md; filings risk check not done (SEC site blocked).
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) LIND: Too hard (negative book, breakeven, ship debt)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) ALMR: Too hard (losing money, ~27x sales)
