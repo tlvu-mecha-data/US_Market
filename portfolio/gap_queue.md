@@ -629,7 +629,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0617 | PEPG | PepGen Inc. | pharma_biotech | 439 |  | no | 9,710K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0618 | ASPI | ASP Isotopes Inc. | materials | 439 | 31 | no | 15,774K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0619 | RGNX | REGENXBIO Inc. | pharma_biotech | 438 | 154 | no | 8,247K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0620 | HBCP | HOME BANCORP, INC. | banks | 437 | 154 | yes | 4,393K |  |  |  | Duet | claimed (HC small lane) |
+| G-0620 | HBCP | HOME BANCORP, INC. | banks | 437 | 154 | yes | 4,393K |  |  |  | Duet | done (HC small lane, Watch $39.64) |
 | G-0621 | MASS | 908 Devices Inc. | industrial_machinery | 437 | 66 | no | 3,463K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0622 | MFI | mF International Ltd | it_services | 436 | 4 | no | 14K |  |  | thin trading ~$14K/day | Duet tech large | done: Too hard |
 | G-0623 | ASPE | Aspen Neuroscience, Inc. | pharma_biotech | 435 |  | no | 4,618K | yes |  |  | Duet | done (HC small lane, Too hard) |

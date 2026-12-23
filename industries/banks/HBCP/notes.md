@@ -1,6 +1,3 @@
-# HBCP — Reading log
+# HBCP — reading log
 
-Running notes, newest first: what was read, what changed, what it means for the thesis.
-
-| Date | Document | Key points | Effect on thesis |
-|---|---|---|---|
+- 2026-12-23: Webull annual income and balance sheets, snapshot (close 2026-12-22).
