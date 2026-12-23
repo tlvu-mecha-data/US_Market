@@ -3132,3 +3132,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — TOPS — Too hard (Duet tech large, gap queue micro-cap)
 - TOPS: Too hard (dilution). revenue about $211M on the gap list; gap list screen: losing money; losses (EPS TTM -6.079); price $2.93 vs a 52-week high of $73.999, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $7.4M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — OCG — Too hard (Duet tech large, gap queue micro-cap)
+- OCG: Too hard (dilution). revenue about $7M on the gap list; gap list screen: losing money; thin trading ~$26K/day; losses (EPS TTM -0.2953); price $1.49 vs a 52-week high of $105.169, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $6.7M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
