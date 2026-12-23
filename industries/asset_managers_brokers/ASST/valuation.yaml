@@ -1,0 +1,70 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ASST
+name: Strive, Inc.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Bitcoin treasury company: value rests on the price of the 44,350 bitcoin it holds (Benzinga, Dec 23, 2026), not on business earnings; it lost money every year since 2022 (EPS -$9.66 in
+  2025) and keeps selling new shares and preferred stock to buy more bitcoin.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS -$7.61, 2025 EPS -$9.66 (net loss $424.9m on revenue $5.7m). Sept 30, 2026: total equity $2.65bn includes $1.21bn of preferred stock; common book after taking out the preferred is $1.44bn,
+  $14.65/share on 98.01m common shares (0.74x); Webull''s snapshot book of $27.00 includes the preferred. Webull''s snapshot shows 128.9m total shares, so more shares were issued after Sept 30 [Inference].
+  Long-term investments (the bitcoin) $2.34bn, cash $336m, no debt. No dividend on common. Per-share history is distorted by the reverse merger with Asset Entities in 2025 (earlier EPS of -$34 to -$36 on
+  0.1-0.2m shares). Price $10.78 vs 52-week range $7.02-32.08. Risk screen: keeps selling Class A shares (500,000 for $4.69m in December 2026, Benzinga); short interest about 11% of float (S3 Partners via
+  Benzinga, Dec 15); renamed from Asset Entities in 2025 per the filings list; I did not read the 10-Q for preferred dividend terms, related-party deals or going-concern language.'
+market:
+  price: 10.775
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 98.01
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.0267
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.0004
+- year: 2021
+  revenue: null
+  net_income: 0.1214
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.0895
+- year: 2022
+  revenue: null
+  net_income: -6.2958
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.0182
+- year: 2023
+  revenue: null
+  net_income: -36.3176
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.3461
+- year: 2024
+  revenue: null
+  net_income: -34.0392
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.9344
+- year: 2025
+  revenue: null
+  net_income: -9.6575
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.3539
+financial:
+  bvps: 14.65
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

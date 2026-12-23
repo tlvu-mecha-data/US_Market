@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OSBC
+name: Old Second Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.13 (9.9x), book $17.78/share (1.18x; no preferred stock), dividend about $0.32 a year (1.5% Webull yield; $0.25 paid in 2025), raised 14% for Q4 2026. ROE 5.0-17.7% 2016-25 (10.2% in
+  2025, a year with deal costs: Webull normalized EPS $1.84 vs reported $1.62); TTM about 12%. Diluted shares rose from 30.2m (2020) to 45.2m (2022) and 49.7m (2025) through share-funded deals [Reference:
+  West Suburban 2021, Bancorp Financial/Evergreen Bank 2025; not checked]; 1.5m shares bought back in Q3 2026 and a $43.9m buyback approved in Jan 2026. Sept 30, 2026: assets $6.78bn, deposits $5.33bn,
+  goodwill $129.2m and intangibles $30.9m (tangible book ~$14.54/share, 1.45x), unrealized losses in equity $47.0m. Q3 2026 net interest margin 5.27% and $12.7m of net charge-offs, mostly one warehousing
+  and distribution borrower [Reference: Benzinga call summary]. Risk screen: news since Jan 2026 is earnings, a mixed shelf prospectus (Aug 2026, terms not stated), buyback, dividend rise and analyst targets
+  ($23-30); no going-concern, delisting, reverse split or regulator action seen; I did not read the 10-Q or the filings list.'
+market:
+  price: 21.03
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 49.42
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.53
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.93
+- year: 2017
+  revenue: null
+  net_income: 0.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.76
+- year: 2018
+  revenue: null
+  net_income: 1.12
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.7
+- year: 2019
+  revenue: null
+  net_income: 1.3
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.28
+- year: 2020
+  revenue: null
+  net_income: 0.92
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.47
+- year: 2021
+  revenue: null
+  net_income: 0.65
+  dividends: 0.15
+  buybacks_net: null
+  equity_end: 11.29
+- year: 2022
+  revenue: null
+  net_income: 1.49
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 10.34
+- year: 2023
+  revenue: null
+  net_income: 2.02
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 12.92
+- year: 2024
+  revenue: null
+  net_income: 1.87
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 14.95
+- year: 2025
+  revenue: null
+  net_income: 1.62
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 17.03
+financial:
+  bvps: 17.78
+  sustainable_roe: 0.12
+  retention: 0.85
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

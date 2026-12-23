@@ -1,0 +1,65 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ETOR
+name: eToro Group Ltd.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Profits ride on retail crypto and stock trading: EPS -$2.62 in 2022, $0.19 in 2023, $2.35 in 2024 and $2.27 in 2025, then quarterly EPS fell from $0.87 (Q1 2026) to $0.16 (Q3 2026) as
+  crypto trading dropped; listed only in 2025 and no full cycle to judge normal earnings.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.13 (8.2x) but falling: Q4 2025 $0.51, Q1 2026 $0.87, Q2 $0.58, Q3 $0.16. Revenue is reported gross of crypto sold to customers ($13.8bn in 2025), so revenue figures are not comparable
+  [Inference]. Book $16.70/share (1.05x); Webull shows a negative preferred line of -$252.2m, which looks like treasury stock, so no preferred was taken out [Inference]; intangibles $64.3m (tangible ~$15.92/share).
+  No dividend; a $250m buyback was announced with Q3 results (call summary [Reference]). ROE 19.4% (2025), 26.9% (2024). Sept 30, 2026: cash and short-term investments $1.22bn, debt only $33m of leases.
+  Q4 2025 diluted shares 134.8m versus 91.9m in Q3 2026 (pre-IPO share classes [Inference]). Price near the 52-week low ($16.80-43.32). Risk screen: November 2026 assets under administration $17.6bn (down
+  6% a year), crypto trades down 24% (Benzinga); pending purchases of TradeZero (~$225m, H1 2027) and LB Finanzas (Argentina); analyst targets cut to $18-45; no going-concern, delisting, reverse split or
+  auditor change seen; I did not read the filings or check regulator matters in Europe.'
+market:
+  price: 17.52
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 82.85
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.0336
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.6379
+- year: 2020
+  revenue: null
+  net_income: 1.0115
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.7132
+- year: 2023
+  revenue: null
+  net_income: 0.1863
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.2948
+- year: 2024
+  revenue: null
+  net_income: 2.3485
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.1614
+- year: 2025
+  revenue: null
+  net_income: 2.2674
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.8324
+financial:
+  bvps: 16.7
+  sustainable_roe: 0.12
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

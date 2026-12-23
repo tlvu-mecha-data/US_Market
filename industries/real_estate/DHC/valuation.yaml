@@ -1,0 +1,96 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: DHC
+name: Diversified Healthcare Trust
+industry: real_estate
+type: financial
+status: rejected
+too_hard_reason: 'Rejected: book per share fell every year from $13.47 (2016) to $6.88 (2025) and $6.31 now, operating cash flow per share fell from $1.80 (2016) to -$0.08 (2025), and it has lost money
+  in six of the last seven years; the dividend was cut from $1.56 to $0.04. Senior-living buildings it runs itself have eaten the rent it used to collect.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Healthcare equity REIT (senior living communities and medical office and life science buildings). TTM EPS -$0.63 (four quarters to Sept 2026 add up to a $152m loss), 2025 EPS -$1.19; book $6.31/share
+  (1.32x; no preferred stock or minority interest on the Sept 2026 balance sheet), dividend $0.01 a quarter or $0.04 a year (0.5%). ROE -17.2% to +8.9% 2016-25, negative in 2019-20 and 2022-25. Revenue
+  rose from $1.06bn (2016) to $1.54bn (2025) but gross profit fell from $658m to $279m, because most revenue is now from operating senior living communities rather than rent [Inference]. 2025 had $211m
+  of unusual charges (impairments [Inference]) and a $118m gain on asset sales. Interest cost $36.7m a quarter in 2026, down from $45.3m in Q4 2025. Diluted shares about flat: 237.4m (2016) to 241.0m (Q3
+  2026). Sept 30, 2026: assets $4.19bn, debt $2.40bn (about 57% of assets), cash $111m. Price is up from a 52-week low of $4.59. Risk screen: news shows a new $50m buyback (Dec 8, 2026) and a Ladenburg
+  Thalmann buy rating with a $10 target (Dec 11); filings list is the usual 10-Qs and 10-K; no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so the debt maturities
+  and the external manager''s fees were not checked.'
+market:
+  price: 8.335
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 242.56
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.6
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 13.47
+- year: 2017
+  revenue: null
+  net_income: 0.62
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 13.07
+- year: 2018
+  revenue: null
+  net_income: 1.21
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 12.72
+- year: 2019
+  revenue: null
+  net_income: -0.37
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 11.5
+- year: 2020
+  revenue: null
+  net_income: -0.59
+  dividends: 0.18
+  buybacks_net: null
+  equity_end: 10.47
+- year: 2021
+  revenue: null
+  net_income: 0.73
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 11.14
+- year: 2022
+  revenue: null
+  net_income: -0.07
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 11.01
+- year: 2023
+  revenue: null
+  net_income: -1.23
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 9.72
+- year: 2024
+  revenue: null
+  net_income: -1.55
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 8.12
+- year: 2025
+  revenue: null
+  net_income: -1.19
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 6.88
+financial:
+  bvps: 6.31
+  sustainable_roe: 0.05
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

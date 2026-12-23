@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AVAL
+name: Grupo Aval Acciones y Valores S.A.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Colombian banking holding company; accounts in COP. Price, book and shares are per ADS: Webull''s per-ADS EPS is exactly 20 times its per-share EPS, so one ADS is 20 shares, and 23,743.48m shares
+  make 1,187.17m ADS equivalents (Webull''s snapshot share count of 378.26m looks like the listed class only). TTM EPS $0.41 per ADS (8.0x), book $4.66 per ADS (0.71x, Webull snapshot in dollars; no preferred
+  stock shown, COP 16.48tn of minority interest left out), yield 5.5% per snapshot. In COP: shareholders'' equity COP 18.83tn is about COP 793 a share; TTM net income to Aval about COP 1.63tn, ~8.6% on
+  equity (my calc from four quarters); ROE 3.1-10.5% 2016-25 (5.1% in 2025, 3.1% in 2024). Minority holders take a large share of group profit (COP 1.49tn of COP 3.19tn in 2025). Loan loss provisions COP
+  4.27tn in 2025. Sept 30, 2026: assets COP 352.3tn, loans COP 198.5tn, deposits COP 224.3tn, goodwill and intangibles COP 19.1tn (more than book; tangible book is negative at the holding level on these
+  figures [Inference]). Book per share fell in 2022 when it spun off its Central American bank [Reference: BAC Holding spin-off, not checked]. Price is 46% below a 52-week high of $6.07. Risk screen: news
+  since Jan 2026 shows a Citi downgrade to neutral and a Q4 2025 miss; recent 6-Ks are a local note interest payment and an internal merger of trust subsidiaries into Aval Fiduciaria; no delisting, going-concern
+  or regulator action seen; the 20-F was not read and the cause of this year''s price fall was not found.'
+market:
+  price: 3.29
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 1187.17
+history:
+- year: 2016
+  revenue: null
+  net_income: 106.13
+  dividends: 58.8
+  buybacks_net: null
+  equity_end: 701.68
+- year: 2017
+  revenue: null
+  net_income: 97.39
+  dividends: 0
+  buybacks_net: null
+  equity_end: 728.53
+- year: 2018
+  revenue: null
+  net_income: 130.73
+  dividends: 0
+  buybacks_net: null
+  equity_end: 798.42
+- year: 2019
+  revenue: null
+  net_income: 136.19
+  dividends: 0
+  buybacks_net: null
+  equity_end: 890.92
+- year: 2020
+  revenue: null
+  net_income: 105.45
+  dividends: 0
+  buybacks_net: null
+  equity_end: 927.13
+- year: 2021
+  revenue: null
+  net_income: 106.4
+  dividends: 109.0
+  buybacks_net: null
+  equity_end: 1032.88
+- year: 2022
+  revenue: null
+  net_income: 103.11
+  dividends: 9.0
+  buybacks_net: null
+  equity_end: 693.54
+- year: 2023
+  revenue: null
+  net_income: 60.57
+  dividends: 36.0
+  buybacks_net: null
+  equity_end: 706.83
+- year: 2024
+  revenue: null
+  net_income: 42.75
+  dividends: 27.2
+  buybacks_net: null
+  equity_end: 734.98
+financial:
+  bvps: 4.66
+  sustainable_roe: 0.075
+  retention: 0.4
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.7
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: RBCAA
+name: Republic Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $6.51 (11.6x), 2025 EPS $6.63. Sept 30, 2026 book $59.31/share (no preferred stock); I take out the one-time special dividend of $5.50 per Class A share (Class B $5.00) declared Nov 18,
+  2026, record date Dec 11, paid Jan 8, 2027, so the price is already ex-dividend and book used is ~$53.81 (1.40x) [Inference]. Regular dividend raised to $0.495 a quarter, $1.98 a year (2.6%). ROE 7.4-12.6%
+  every year 2016-25 (12.5% in 2025). Sept 30, 2026: assets $7.08bn, deposits $5.59bn, goodwill $40.5m (tangible book before the special ~$57.25/share). Diluted shares fell from 21.1m (2019) to 19.8m (2025)
+  through buybacks. Webull''s 19.62m shares include Class B shares that carry more votes and a smaller dividend. Earnings are seasonal: the Tax Refund Solutions arm lends against tax refunds mainly in the
+  first quarter [Reference]. Risk screen: news since Jan 2026 is earnings, dividend raise and the special dividend; filings list shows routine 10-Q and 10-K only; no going-concern, delisting, reverse split,
+  auditor change or regulator action seen; I did not read the 10-Q or check the family control (the Trager family) and related-party leases in the proxy.'
+market:
+  price: 75.47
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 19.62
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.1907
+  dividends: 0.814
+  buybacks_net: null
+  equity_end: 28.9744
+- year: 2017
+  revenue: null
+  net_income: 2.1722
+  dividends: 0.858
+  buybacks_net: null
+  equity_end: 30.3336
+- year: 2018
+  revenue: null
+  net_income: 3.6958
+  dividends: 1.188
+  buybacks_net: null
+  equity_end: 33.0306
+- year: 2019
+  revenue: null
+  net_income: 4.3387
+  dividends: 1.056
+  buybacks_net: null
+  equity_end: 36.4919
+- year: 2020
+  revenue: null
+  net_income: 3.9511
+  dividends: 1.144
+  buybacks_net: null
+  equity_end: 39.4009
+- year: 2021
+  revenue: null
+  net_income: 4.2208
+  dividends: 1.232
+  buybacks_net: null
+  equity_end: 41.7924
+- year: 2022
+  revenue: null
+  net_income: 4.5324
+  dividends: 1.364
+  buybacks_net: null
+  equity_end: 43.3851
+- year: 2023
+  revenue: null
+  net_income: 4.5522
+  dividends: 1.496
+  buybacks_net: null
+  equity_end: 47.1516
+- year: 2024
+  revenue: null
+  net_income: 5.1364
+  dividends: 1.628
+  buybacks_net: null
+  equity_end: 51.0094
+- year: 2025
+  revenue: null
+  net_income: 6.6292
+  dividends: 1.804
+  buybacks_net: null
+  equity_end: 56.4082
+financial:
+  bvps: 53.81
+  sustainable_roe: 0.115
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

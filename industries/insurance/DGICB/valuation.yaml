@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: DGICB
+name: Donegal Group Inc. (Class B)
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'This is the Class B share. It last traded at $37.26 (Webull, last trade before Dec 23; 1,494 shares, about $56k, bid $35.25 / ask $53.01), while the Class A share (DGICA) is $17.32 on the same company:
+  both share the same book and earnings, Class B carries more votes and a smaller dividend ($0.175 a quarter versus $0.1925 for Class A, Benzinga Apr 2026). Paying 2.1x book for Class B makes no sense next
+  to Class A at 0.98x [Inference]. TTM EPS $1.84 (20.2x on Class B, 9.4x on Class A), 2025 EPS $2.15. Book $17.70/share (Webull shows redeemable preferred of 0; goodwill and intangibles only $6.6m). Class
+  B dividend $0.70 a year (1.9%). ROE swings with storms and pricing: -7.7% to 13.4% 2016-25 (13.4% in 2025, -0.4% in 2022, 0.9% in 2023); average about 6%. Book per share was $16.21 in 2016 and $17.33
+  in 2025, so little growth in a decade. Diluted shares 27.1m (2016) to 36.8m (2025) because the controlling Donegal Mutual and dividend plans keep buying new shares [Reference]. Sept 30, 2026: assets $2.47bn,
+  debt $35m. Risk screen: news since Jan 2026 is a dividend raise and KBW Market Perform targets ($18-21); filings list shows routine 10-Q and 10-K only; no going-concern, delisting, reverse split or auditor
+  change seen; I did not read the 10-K''s related-party section on the pooling agreement with Donegal Mutual. Average daily dollar volume for Class B is near the $50k flag level (one day seen).'
+market:
+  price: 37.26
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 37.37
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.1363
+  dividends: 0.5475
+  buybacks_net: null
+  equity_end: 16.2105
+- year: 2017
+  revenue: null
+  net_income: 0.2522
+  dividends: 0.5575
+  buybacks_net: null
+  equity_end: 15.9459
+- year: 2018
+  revenue: null
+  net_income: -1.1583
+  dividends: 0.5675
+  buybacks_net: null
+  equity_end: 14.0479
+- year: 2019
+  revenue: null
+  net_income: 1.6387
+  dividends: 0.5775
+  buybacks_net: null
+  equity_end: 15.6722
+- year: 2020
+  revenue: null
+  net_income: 1.7925
+  dividends: 0.595
+  buybacks_net: null
+  equity_end: 17.1301
+- year: 2021
+  revenue: null
+  net_income: 0.8117
+  dividends: 0.63
+  buybacks_net: null
+  equity_end: 16.9496
+- year: 2022
+  revenue: null
+  net_income: -0.0613
+  dividends: 0.82
+  buybacks_net: null
+  equity_end: 14.7913
+- year: 2023
+  revenue: null
+  net_income: 0.1335
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 14.39
+- year: 2024
+  revenue: null
+  net_income: 1.5038
+  dividends: 0.6725
+  buybacks_net: null
+  equity_end: 15.3616
+- year: 2025
+  revenue: null
+  net_income: 2.1547
+  dividends: 0.73
+  buybacks_net: null
+  equity_end: 17.3276
+financial:
+  bvps: 17.7
+  sustainable_roe: 0.085
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

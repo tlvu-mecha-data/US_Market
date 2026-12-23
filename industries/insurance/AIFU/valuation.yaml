@@ -1,0 +1,56 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AIFU
+name: AIFU Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: China-based insurance agency (formerly Fanhua) that lost CNY 2.28bn on CNY 557m of revenue in 2025, has shrunk revenue every year since 2019, went through reverse splits so large that Webull's
+  per-share history is unreadable, and in 2026 sold 45m new shares plus warrants for 90m more at $3 and is buying unrelated businesses (new materials, energy storage) with more $3 shares; normal earnings
+  per share can't be pinned down.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Figures are in Chinese yuan (CNY) except price, shares and Webull''s snapshot book value. TTM EPS shown by Webull as -$525 (meaningless after reverse splits). Webull''s snapshot book is $25.97/share
+  (0.52x), but the latest balance sheet Webull returns is Dec 31, 2023 (equity CNY 2.07bn, goodwill CNY 374m), so current book is not checked. Revenue CNY 3.71bn (2019), 3.27bn (2021), 2.76bn (2023), 1.33bn
+  (2024), 557m (2025); 2025 loss CNY 2.28bn included CNY 727m of unusual charges and CNY 1.55bn of other losses. Webull''s diluted shares fell from 1.07bn (2022) to 2.68m (2024) and 0.51m (2025), which
+  points to reverse splits [Inference]. Shares now 72.38m: a Sept 2026 deal sold 45m Class A shares at $3 (about $135m) with warrants for up to 90m more, leaving one investor with about 56% of shares but
+  3% of votes; an Oct 2026 deal buys Waltz Investment (Shenzhen new-materials maker) for 11.2m shares at $3 plus $11m cash; a Dec 2026 deal buys TY Management (80% of a mobile energy-storage firm) for 3.98m
+  shares at $3, closing Jan 2027 [Reference: Benzinga]. No dividend in 2023-25 on Webull. Risk screen: heavy dilution at prices far below the market, warrants, a $300m shelf and resale registration of up
+  to 103.75m shares by a selling holder (May 2026), past reverse splits, a new CFO (Aug 2026) and a pivot into unrelated businesses; I did not read the 20-F or 6-Ks, so going-concern language, auditor,
+  related-party terms of the share sales and any delisting notice are not checked.'
+market:
+  price: 13.52
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 72.38
+history:
+- year: 2023
+  revenue: null
+  net_income: 104.19
+  dividends: 0
+  buybacks_net: null
+  equity_end: 730.45
+- year: 2024
+  revenue: null
+  net_income: 169.99
+  dividends: 0
+  buybacks_net: null
+  equity_end: 899.76
+- year: 2025
+  revenue: null
+  net_income: -4491.13
+  dividends: 0
+  buybacks_net: null
+  equity_end: 712.34
+financial:
+  bvps: 25.97
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

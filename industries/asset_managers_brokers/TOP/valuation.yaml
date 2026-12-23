@@ -1,0 +1,83 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TOP
+name: TOP Financial Group Limited
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: Tiny broker (revenue $4.7m in the year to March 2026) with losses in fiscal 2025-26 and a market value of about $1.2bn against $117m of equity; Class A shares went from 5.4m to 121.7m in
+  six months through private placements at about $1.86-2.28 and 72.1m warrant shares at par, after a 1-for-5 consolidation, and most assets are now USDT-funded loans to customers for securities trading.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Fiscal year ends March 31. Trailing EPS -$0.01 (loss), book $0.95/share (10.1x; no preferred stock, $0.3m minority interest left out), no dividend. Revenue $16.9m (FY2021), $9.7m (FY2023), $3.3m
+  (FY2025), $4.7m (FY2026); net loss $5.97m (FY2025) and $1.17m (FY2026); six months to Sept 2026 revenue $3.29m and net income $0.16m (10-Q). Sept 30, 2026: assets $171.6m, of which loans receivable $99.7m
+  (up from $11.8m in March; $76.9m advanced in USDT, no allowance or borrower detail disclosed), payable to customers $49.4m, cash $8.9m. Shares: 1-for-5 consolidation effective Aug 3, 2026; then 42.9m
+  Class A shares sold for $79.9m and 72.1m issued on warrant settlement at par $0.005 (10-Q). Price fell 11% on Dec 23; 52-week range $3.06-18.00. Webull per-share history is not comparable across the consolidation
+  and the share issues. Risk screen: Webull news empty; Q3 10-Q shows the reverse split, huge share issuance and crypto-funded customer loans; going-concern, Nasdaq notices, auditor and legal items were
+  in the part not read.'
+market:
+  price: 9.6
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 123.71
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.13
+- year: 2020
+  revenue: null
+  net_income: 0.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.18
+- year: 2021
+  revenue: null
+  net_income: 0.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.96
+- year: 2022
+  revenue: null
+  net_income: 0.58
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.7
+- year: 2023
+  revenue: null
+  net_income: 0.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.14
+- year: 2024
+  revenue: null
+  net_income: 0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.47
+- year: 2025
+  revenue: null
+  net_income: -0.81
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.71
+- year: 2026
+  revenue: null
+  net_income: -0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.2
+financial:
+  bvps: 0.95
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

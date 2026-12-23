@@ -1,0 +1,71 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TRIN
+name: Trinity Capital Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Business development company lending to venture-backed growth companies and financing equipment. TTM EPS $1.85 (8.8x), NAV $13.61/share (1.20x; no preferred stock), dividend $0.51 a quarter or $2.04
+  a year (12.5%). Operating income (before gains and losses) was $39.9-49.9m a quarter over the last four quarters, about $0.52 a share in Q3 2026, roughly covering the $0.51 payout; Q1 2026 EPS $0.36 was
+  cut by a $14.7m non-operating loss (investment marks [Inference]). NAV per share $9.04 (2020), $16.40 (2021, a year of big gains), then $13.15-13.61 since 2022. ROE on NAV -6.7% to 38.6% 2020-25 (14.4-16.1%
+  in 2023-25). Shares grew fast: diluted 26.4m (2020) to 69.3m (2025) and 95.1m (Q3 2026), mostly sold above NAV [Inference]. Sept 30, 2026: investments $2.86bn, debt $1.55bn (about 53% of assets, 1.17x
+  equity), cash $21m. 2019 left out (pre-launch shell year). Risk screen: Webull news shows a Wells Fargo underweight ($16 target), a Citizens outperform ($17.50) and a new hire (Michael White), Dec 2026;
+  filings are the usual 10-Qs and 10-K plus a 10-K/A in May 2025 (reason not checked); no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so non-accrual loans
+  and portfolio concentration are not checked.'
+market:
+  price: 16.29
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 97.38
+history:
+- year: 2020
+  revenue: null
+  net_income: -0.23
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.04
+- year: 2021
+  revenue: null
+  net_income: 4.51
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 16.4
+- year: 2022
+  revenue: null
+  net_income: -0.96
+  dividends: 1.73
+  buybacks_net: null
+  equity_end: 13.15
+- year: 2023
+  revenue: null
+  net_income: 1.8
+  dividends: 1.94
+  buybacks_net: null
+  equity_end: 13.19
+- year: 2024
+  revenue: null
+  net_income: 2.04
+  dividends: 2.04
+  buybacks_net: null
+  equity_end: 13.35
+- year: 2025
+  revenue: null
+  net_income: 1.96
+  dividends: 2.04
+  buybacks_net: null
+  equity_end: 13.42
+financial:
+  bvps: 13.61
+  sustainable_roe: 0.12
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

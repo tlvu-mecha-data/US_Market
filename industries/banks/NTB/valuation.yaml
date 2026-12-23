@@ -1,0 +1,97 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NTB
+name: The Bank of N.T. Butterfield & Son Limited
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $5.74 (8.9x), 2025 EPS $5.47; book $28.26/share (1.80x; no preferred stock), dividend $1.94 in 2025 (yield 3.9% per Webull). ROE 15.1-24.1% every year 2016-25 (21.5% in 2025), helped by
+  a small equity base: book includes $270m of unrealized bond losses (Sept 30, 2026). Most profit comes from deposits placed in bonds and at other banks: loans are only $4.38bn of $14.27bn of assets, deposits
+  $12.90bn, and fee income was $243m of $607m revenue in 2025. Large buybacks: diluted shares cut from 55.7m (2018) to 42.4m (2025) and 39.55m now. Goodwill $27m and intangibles $89m (tangible book ~$25.32/share,
+  2.0x). Bermuda company with almost no income tax ($6m on $238m pre-tax in 2025). Pending deal: a May 28, 2026 6-K says it will buy CIBC''s ~91.67% holding of CIBC Caribbean Bank for 11,577,367 new Butterfield
+  shares (about 29% more shares; CIBC would own ~22.3%) plus about $1.091bn of cash, part funded by subordinated debt; Nov 2026 6-Ks show an underwriting agreement (Nov 19) and 8.363% fixed-to-floating
+  subordinated notes due 2036 (Nov 25; amount not shown in what I read). The cash part is about the size of Butterfield''s whole equity, so after closing the bank and its per-share returns will look different;
+  I value it on its own record and use a 30% margin of safety for that. Risk screen: news is analyst notes only (Wells Fargo target cut to $62 Dec 22, KBW upgrade Dec 10); filings show the CIBC Caribbean
+  deal and the debt raise above; no going-concern, delisting, reverse split or auditor change seen; I did not read the deal presentation, so the closing date, expected accretion and the new goodwill are
+  not checked.'
+market:
+  price: 50.96
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 39.55
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.18
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 13.34
+- year: 2017
+  revenue: null
+  net_income: 2.76
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 15.05
+- year: 2018
+  revenue: null
+  net_income: 3.5
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 15.94
+- year: 2019
+  revenue: null
+  net_income: 3.3
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 18.18
+- year: 2020
+  revenue: null
+  net_income: 2.9
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 19.63
+- year: 2021
+  revenue: null
+  net_income: 3.26
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 19.58
+- year: 2022
+  revenue: null
+  net_income: 4.29
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 17.2
+- year: 2023
+  revenue: null
+  net_income: 4.58
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 21.12
+- year: 2024
+  revenue: null
+  net_income: 4.71
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 23.45
+- year: 2025
+  revenue: null
+  net_income: 5.47
+  dividends: 1.94
+  buybacks_net: null
+  equity_end: 28.58
+financial:
+  bvps: 28.26
+  sustainable_roe: 0.17
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

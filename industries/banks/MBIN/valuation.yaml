@@ -1,0 +1,97 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MBIN
+name: Merchants Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $6.07 (7.1x), 2025 EPS $3.78; common book about $42.05/share (1.03x) after taking out $551.3m of preferred stock (Webull''s $54.05 includes it), dividend $0.11 a quarter or $0.44 a year
+  (1.0%). 2025 was hit by a $117.8m loan loss provision (vs $24.3m in 2024), mostly in Q4 2025 ($27.8m) and earlier quarters. Q3 2026 EPS $2.06 was helped by non-interest income of $80.8m, against $45.7-47.2m
+  in the three quarters before (I do not know the source; I treat it as partly one-off [Inference]); the other three quarters ran $1.25-1.48. Preferred dividends take about $10.3m a quarter. ROE on total
+  equity 9.7-24.7% 2016-25 (Webull), and about 12-15% on common book in the quarters without the extra fees. Diluted shares rose from 27.1m (2016) to 28.7m (2019), then 43.2m (2020) and 46.0m now; the 2019-20
+  jump is not explained in the data I saw (a stock split restated in only some years is possible), and book per share drops from $22.77 to $18.80 the same year; a $100m buyback runs through 2027. Sept 30,
+  2026: assets $20.9bn, loans $12.2bn, deposits $15.0bn, goodwill $19m and other intangibles $268m (likely mortgage servicing rights [Inference]; tangible common book ~$35.81/share, 1.21x). Operating cash
+  flow swings widely because loans held for sale run through it. Risk screen: Webull''s own news list was empty; news search since Jan 2026 shows earnings beats, analyst target changes (Piper Sandler $68,
+  Morgan Stanley $65) and a Raymond James downgrade (July 1); filings are the usual 10-Qs and 10-K; no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so the
+  cause of the 2025 losses and the Q3 2026 fee jump are not checked.'
+market:
+  price: 43.355
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 45.94
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.63
+- year: 2017
+  revenue: null
+  net_income: 2.28
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 12.81
+- year: 2018
+  revenue: null
+  net_income: 2.07
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 14.68
+- year: 2019
+  revenue: null
+  net_income: 2.37
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 22.77
+- year: 2020
+  revenue: null
+  net_income: 3.85
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 18.8
+- year: 2021
+  revenue: null
+  net_income: 4.76
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 26.76
+- year: 2022
+  revenue: null
+  net_income: 4.47
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 33.86
+- year: 2023
+  revenue: null
+  net_income: 5.64
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 39.34
+- year: 2024
+  revenue: null
+  net_income: 6.3
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 49.02
+- year: 2025
+  revenue: null
+  net_income: 3.78
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 49.7
+financial:
+  bvps: 42.05
+  sustainable_roe: 0.13
+  retention: 0.9
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

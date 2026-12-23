@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FCF
+name: First Commonwealth Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.69 (10.5x), 2025 EPS $1.47; book $15.31/share (1.16x; no preferred stock), dividend $0.14 a quarter or $0.56 a year (3.2%). Quarterly EPS $0.37-0.45 in 2026; Q3 2026 had an unusually
+  low tax charge ($5.7m on $50.7m pre-tax) and a higher loan loss provision ($14.2m). ROE 6.7-13.3% every year 2016-25 (10.3% in 2025). Book per share rose every year but 2022, from $8.43 (2016) to $15.11
+  (2025). Diluted shares rose from 88.9m (2016) to 103.6m (Q4 2025) with bank purchases, then fell to 100.1m (Q3 2026 average) and 96.9m out at Sept 30 with buybacks (another $75m authorized July 2026).
+  Sept 30, 2026: assets $12.2bn, loans $9.40bn, deposits $10.27bn, goodwill $379m and intangibles $20m (tangible book ~$11.20/share, 1.59x), unrealized bond losses $100m. 2017 EPS includes a $78.5m item
+  shown as extraordinary alongside a $127m tax charge (the 2017 tax-law change [Inference]). Price is down 19% from a 52-week high of $22.05. Risk screen: Webull''s news list was empty; news search since
+  Jan 2026 shows only the new $75m buyback; filings are the usual 10-Qs and 10-K; no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the filings, so the
+  rise in loan loss provisions is not explained.'
+market:
+  price: 17.755
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 96.93
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.67
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 8.43
+- year: 2017
+  revenue: null
+  net_income: 0.58
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 9.11
+- year: 2018
+  revenue: null
+  net_income: 1.08
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 9.9
+- year: 2019
+  revenue: null
+  net_income: 1.07
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 10.74
+- year: 2020
+  revenue: null
+  net_income: 0.75
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 11.12
+- year: 2021
+  revenue: null
+  net_income: 1.44
+  dividends: 0.455
+  buybacks_net: null
+  equity_end: 11.77
+- year: 2022
+  revenue: null
+  net_income: 1.37
+  dividends: 0.475
+  buybacks_net: null
+  equity_end: 11.27
+- year: 2023
+  revenue: null
+  net_income: 1.54
+  dividends: 0.495
+  buybacks_net: null
+  equity_end: 12.87
+- year: 2024
+  revenue: null
+  net_income: 1.4
+  dividends: 0.645
+  buybacks_net: null
+  equity_end: 13.81
+- year: 2025
+  revenue: null
+  net_income: 1.47
+  dividends: 0.54
+  buybacks_net: null
+  equity_end: 15.11
+financial:
+  bvps: 15.31
+  sustainable_roe: 0.105
+  retention: 0.67
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

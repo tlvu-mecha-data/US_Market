@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HAPN
+name: Happen, Inc. (formerly LendingClub Corporation)
+industry: consumer_finance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.79 (8.1x), 2025 EPS $1.16; book $13.81/share (1.05x; no preferred stock), no dividend. Quarterly EPS rose from $0.35 (Q4 2025) to $0.44, $0.50 and $0.50 in 2026, in line with its own
+  2026 guidance of $1.65-1.80 (Jan and Apr 2026); four-quarter profit $210.6m is about 13% on book. Lost money every year 2016-20 as a loan marketplace; profitable since buying a bank in 2021 [Reference]:
+  ROE 2.4% (2021), 28.8% (2022, lifted by a $137m tax benefit), 3.2% (2023), 4.0% (2024), 9.6% (2025). Book per share fell from $12.26 (2016) to $8.22 (2020), then rose to $13.01 (2025). Diluted shares
+  77.6m (2016) to 117.6m (Q3 2026); 115.4m out at Sept 30. Sept 30, 2026: assets $13.3bn, loans and receivables $7.80bn, securities $3.97bn, deposits and other funding shown as $11.50bn of short-term debt
+  in Webull''s layout [Inference], goodwill $76m and intangibles $5m (tangible book ~$13.10/share), accumulated deficit $33m. Renamed Happen, Inc. (ticker HAPN) on June 22, 2026. Operating cash flow is
+  negative because loans held for sale run through it. Risk screen: Webull''s news list was empty; news search since Jan 2026 shows the name change, EPS guidance and analyst targets ($22.5-26); filings
+  are the usual 10-Qs and 10-K; no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so loan loss rates and credit quality are not checked.'
+market:
+  price: 14.55
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 115.4
+history:
+- year: 2016
+  revenue: null
+  net_income: -1.88
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.26
+- year: 2017
+  revenue: null
+  net_income: -1.88
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.05
+- year: 2018
+  revenue: null
+  net_income: -1.52
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.12
+- year: 2019
+  revenue: null
+  net_income: -0.35
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.14
+- year: 2020
+  revenue: null
+  net_income: -2.41
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.22
+- year: 2021
+  revenue: null
+  net_income: 0.18
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.41
+- year: 2022
+  revenue: null
+  net_income: 2.79
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.93
+- year: 2023
+  revenue: null
+  net_income: 0.36
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.34
+- year: 2024
+  revenue: null
+  net_income: 0.45
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.83
+- year: 2025
+  revenue: null
+  net_income: 1.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.01
+financial:
+  bvps: 13.81
+  sustainable_roe: 0.11
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

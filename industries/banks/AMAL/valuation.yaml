@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AMAL
+name: Amalgamated Financial Corp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $4.07 (10.1x), 2025 EPS $3.41; book $27.99/share (1.47x; no preferred stock), dividend raised to $0.17 a quarter in Jan 2026, $0.68 a year (1.6%). ROE 9.0-16.5% 2018-25 (13.9% in 2025),
+  1.8-3.1% in 2016-17; TTM net income $123.1m on $833.6m equity is ~14.8% (my calc). Book per share rose from $10.73 (2016) to $26.64 (2025) with diluted shares steady at 30.2-32.2m; a $31.4m buyback plan
+  was announced in June 2026. Sept 30, 2026: assets $9.73bn, deposits $8.71bn, loans $5.13bn, securities and other earning assets $4.28bn, goodwill and intangibles $13.5m (tangible book ~$27.54/share),
+  unrealized losses in equity $68.7m. About $2bn of deposits are political deposits that swing with the election cycle (Q3 2026 call summary). Price is 21% below a 52-week high of $52.12. Risk screen: Webull
+  news (search) since Jan 2026 is earnings beats, a dividend raise, a buyback and price-target changes; Webull lists no filings for this ticker, so I read none; no going-concern, delisting or regulator
+  item seen.'
+market:
+  price: 41.26
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 29.78
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.33
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.73
+- year: 2017
+  revenue: null
+  net_income: 0.19
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.83
+- year: 2018
+  revenue: null
+  net_income: 1.46
+  dividends: 0.06
+  buybacks_net: null
+  equity_end: 13.82
+- year: 2019
+  revenue: null
+  net_income: 1.47
+  dividends: 0.26
+  buybacks_net: null
+  equity_end: 15.56
+- year: 2020
+  revenue: null
+  net_income: 1.48
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 17.25
+- year: 2021
+  revenue: null
+  net_income: 1.68
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 18.11
+- year: 2022
+  revenue: null
+  net_income: 2.61
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 16.57
+- year: 2023
+  revenue: null
+  net_income: 2.86
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 19.23
+- year: 2024
+  revenue: null
+  net_income: 3.44
+  dividends: 0.46
+  buybacks_net: null
+  equity_end: 23.07
+- year: 2025
+  revenue: null
+  net_income: 3.41
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 26.64
+financial:
+  bvps: 27.99
+  sustainable_roe: 0.14
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

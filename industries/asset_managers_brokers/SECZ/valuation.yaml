@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SECZ
+name: Securitize Corp.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Not a bank: a tokenized-securities platform (transfer agent, broker-dealer, trading system and fund administration) that listed in 2026 through a Cantor SPAC; it has lost money every year
+  shown (EPS -$0.14 in 2023 to -$0.31 in 2025, -$0.76 TTM), results swing with non-cash earnout charges tied to its share price, and its value rests on how fast tokenization grows.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Listed as a bank in the queue, but Webull''s profile shows a digital securities issuance and trading platform (industry: investment banking and investment services), so it is written up under asset
+  managers and brokers. TTM EPS -$0.76, book $2.04/share (3.0x; no preferred stock; $4.6m minority interest left out), no dividend. Revenue $8.2m (2023), $18.6m (2024), $62.2m (2025), $19.5m (Q1 2026) and
+  $18.6m (Q3 2026). Q3 2026 net loss $66.1m included $20.6m of unusual charges and $23.2m of other losses, mostly a non-cash charge on earnout liabilities linked to the share price [Reference: Benzinga].
+  Sept 30, 2026: cash and short-term investments $345.2m, no debt, goodwill $26.4m and intangibles $20.4m, accumulated deficit $261.3m. A $50m buyback was announced in Nov 2026 and a deal to buy River Credit
+  Labs (terms not disclosed). Price down 64% from a 52-week high of $17.01. Webull''s 2022 row is the SPAC shell (30.6m shares) and 2023-25 rows use 163.3m shares for every year, so per-share history is
+  a reconstruction [Inference]. Risk screen: news since Jan 2026 covers the listing, product launches (tokenized US stocks on Solana), MSCI small-cap index entry, buyback, a small acquisition and many Buy
+  ratings ($9.40-18 targets); no going-concern, delisting or reverse split seen; I did not read the 10-Q, so earnout terms, lockups and related-party ties to Cantor are not checked.'
+market:
+  price: 6.05
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 163.5
+history:
+- year: 2022
+  revenue: null
+  net_income: -0.0002
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.0002
+- year: 2023
+  revenue: null
+  net_income: -0.14
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.24
+- year: 2024
+  revenue: null
+  net_income: -0.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.1
+- year: 2025
+  revenue: null
+  net_income: -0.31
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.1
+financial:
+  bvps: 2.04
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

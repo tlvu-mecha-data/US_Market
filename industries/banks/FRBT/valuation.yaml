@@ -1,0 +1,50 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FRBT
+name: Forbright, Inc.
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: Listed in mid-2026 with only two years of annual figures; 2025 profit ($175.9m, 22.8% ROE) rested on about $101m of pre-tax income beyond the normal bank lines and a 6.5% tax rate, while
+  the last four quarters earned only $66.0m (about 6.7% on book) and swung from $4.1m to $20.6m a quarter; the bank is also selling its legacy branches and deposits, so normal earnings can't be pinned down
+  yet.
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM net income $66.0m (Q4 2025 $29.6m, Q1-Q3 2026 $11.6m, $4.1m, $20.6m), $1.30 per share on 50.76m shares (14.5x; Webull TTM EPS $1.33 uses 49.69m). Book $19.54/share (0.96x) using the 10-Q''s
+  33.17m Class A voting and 17.59m Class B non-voting shares at Sept 30, 2026 (Webull''s $19.96 uses 49.69m); no preferred stock; $2.9m minority interest left out; goodwill $18.5m and intangibles $16.9m
+  (tangible book ~$18.84/share, 1.00x). No dividend. Webull shows only 2024 (EPS $1.75) and 2025 (EPS $3.54) and the same 49.69m shares in every period, so per-share history is approximate. 2025 pre-tax
+  profit of $202.3m is about $101m more than revenue less expenses and provisions ($101.2m) [Inference: a one-off gain or item Webull does not label; not checked], and tax was only $13.2m; the 2026 effective
+  tax rate is 34.5% (10-Q). IPO in 2026: 8.9m voting shares issued in Jan-Sept 2026 for $160.4m gross, $147.2m net (10-Q). Sept 30, 2026: assets $9.62bn, loans $6.11bn, deposits $7.61bn, debt $151.3m; branch
+  sale (two branches and a deposit office; assets held for sale $726.8m, liabilities $749.1m) with about $750m of local deposits going to Trustar Bank for a ~$19m deposit premium, closing Q1 2027 [Reference:
+  Benzinga]. Healthcare is the largest loan concentration (10-Q). Risk screen: news since Jan 2026 is the IPO analyst starts ($21-25 targets), the branch sale and Q3 results; the 10-Q (read in part) shows
+  no going-concern language; controlling shareholder, related parties, problem loans, capital ratios and legal proceedings were not in the part I read.'
+market:
+  price: 18.83
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 50.76
+history:
+- year: 2024
+  revenue: null
+  net_income: 1.75
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.53
+- year: 2025
+  revenue: null
+  net_income: 3.54
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.55
+financial:
+  bvps: 19.54
+  sustainable_roe: 0.07
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

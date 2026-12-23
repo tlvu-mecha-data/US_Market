@@ -1,0 +1,96 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BLX
+name: Bladex, Inc. (Banco Latinoamericano de Comercio Exterior)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $6.26 (7.9x), 2025 EPS $6.11; common book about $42.40/share (1.16x) after taking out the $211.6m ''other equity'' line, which I take to be mostly the AT1 (additional tier 1) notes [Inference;
+  the Q3 2026 release mentions an AT1 issuance and ''other equity instruments'' but I did not see the amount] (Webull''s $48.08 includes it). Dividend $0.6875 a quarter or $2.75 a year (5.6%). ROE 1.1-16.2%
+  2016-25: 6-9% when rates were low (2016-21; 1.1% in 2018 after large loan write-offs [Reference]), 14.6-16.2% in 2023-25; Q3 2026 reported 14.2%, adjusted 15.0%. Q3 2026 release: profit $63.2m, loans
+  $12.3bn (+41% in a year), credit portfolio $16.6bn, impaired (Stage 3) credits $75.1m or 0.4% (up from $18.7m a year earlier), Tier 1 ratio 16.2% (18.1% a year earlier); net interest margin had a temporary
+  boost from early repayments. 2030 targets from the March 2026 investor day: adjusted ROE 16-17%. Pays no income tax (Panama). Diluted shares 39.2m (2016) to 37.2m (2025). Sept 30, 2026: assets $16.5bn,
+  deposits $7.9bn, short-term borrowings $3.4bn, long-term debt $2.8bn; intangibles $9m, no goodwill. Renamed Bladex, Inc. in June 2026. Risk screen: Webull''s news list was empty; news search since Jan
+  2026 shows only the investor-day targets; filings are regular 6-Ks (results, dividends, the name change) and the 20-F; no going-concern, delisting, reverse split or auditor change seen; I did not read
+  the 20-F, so country exposures and the AT1 amount are not checked.'
+market:
+  price: 49.34
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 37.23
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.22
+  dividends: 1.54
+  buybacks_net: null
+  equity_end: 25.83
+- year: 2017
+  revenue: null
+  net_income: 2.08
+  dividends: 1.54
+  buybacks_net: null
+  equity_end: 26.45
+- year: 2018
+  revenue: null
+  net_income: 0.28
+  dividends: 1.54
+  buybacks_net: null
+  equity_end: 25.13
+- year: 2019
+  revenue: null
+  net_income: 2.17
+  dividends: 1.54
+  buybacks_net: null
+  equity_end: 25.66
+- year: 2020
+  revenue: null
+  net_income: 1.6
+  dividends: 1.135
+  buybacks_net: null
+  equity_end: 26.16
+- year: 2021
+  revenue: null
+  net_income: 1.62
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 27.37
+- year: 2022
+  revenue: null
+  net_income: 2.54
+  dividends: 1.25
+  buybacks_net: null
+  equity_end: 29.44
+- year: 2023
+  revenue: null
+  net_income: 4.55
+  dividends: 1.25
+  buybacks_net: null
+  equity_end: 32.95
+- year: 2024
+  revenue: null
+  net_income: 5.6
+  dividends: 2.125
+  buybacks_net: null
+  equity_end: 36.35
+- year: 2025
+  revenue: null
+  net_income: 6.11
+  dividends: 2.5625
+  buybacks_net: null
+  equity_end: 45.09
+financial:
+  bvps: 42.4
+  sustainable_roe: 0.13
+  retention: 0.56
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

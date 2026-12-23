@@ -1,0 +1,98 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: APPS
+name: Digital Turbine, Inc.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Not a real estate company: a mobile app-advertising software firm. It lost money in fiscal 2024-26 (EPS -$4.16, -$0.89, -$0.33; $336.6m of unusual charges in fiscal 2024, a write-down
+  [Inference]), carries $354m of debt against $197m of equity that is all goodwill and intangibles, and delayed its latest quarterly results to finish reviewing its statements, so normal earnings can''t
+  be pinned down yet.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Listed under real estate in the queue, but Webull''s profile shows Digital Turbine, an Austin, Texas mobile growth platform for advertisers, app publishers, phone makers and carriers (industry:
+  software), so it is filed under asset managers and brokers only because no listed industry fits; it is not a financial or property company. Fiscal year ends March 31. TTM EPS -$0.03; fiscal 2026 EPS -$0.33
+  (normalized -$0.27), and the last two quarters earned $5.1m and $8.3m against a $11.3m loss in the June 2026 quarter. Book $1.62/share (5.0x) after taking out $0.1m of preferred stock; goodwill $222.7m
+  and intangibles $199.4m exceed equity of $196.9m, so tangible book is about -$1.85/share. No dividend. Revenue $747.6m (fiscal 2022), $565.3m (fiscal 2026); Q2 fiscal 2027 revenue $178.7m (+27%) and guidance
+  raised to $670-690m [Reference: Benzinga]. TTM operating cash flow $55.3m less capex $30.8m, about $24.5m of free cash flow; interest paid about $56m over the last four quarters. Sept 30, 2026: debt $353.6m,
+  cash $51.6m. Shares rose from 66.5m (fiscal 2017) to 121.7m. Price up from a 52-week low of $2.74 (high $15.34). Risk screen: news since Jan 2026 shows a one-week delay of Q2 results in Oct 2026 to finish
+  reviewing its unaudited statements, a CFO departure in June and a new CFO from Nov 30, 2026, and an automatic mixed shelf registration (Oct 2026); no going-concern, delisting or reverse split seen; I
+  did not read the 10-Q or check for an auditor change.'
+market:
+  price: 8.08
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 121.72
+history:
+- year: 2017
+  revenue: null
+  net_income: -0.36
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.93
+- year: 2018
+  revenue: null
+  net_income: -0.75
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.36
+- year: 2019
+  revenue: null
+  net_income: -0.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.45
+- year: 2020
+  revenue: null
+  net_income: 0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.89
+- year: 2021
+  revenue: null
+  net_income: 0.57
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.61
+- year: 2022
+  revenue: null
+  net_income: 0.35
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.3
+- year: 2023
+  revenue: null
+  net_income: 0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.08
+- year: 2024
+  revenue: null
+  net_income: -4.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.09
+- year: 2025
+  revenue: null
+  net_income: -0.89
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.45
+- year: 2026
+  revenue: null
+  net_income: -0.33
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.6
+financial:
+  bvps: 1.62
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

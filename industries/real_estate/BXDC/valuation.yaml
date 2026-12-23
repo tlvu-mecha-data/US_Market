@@ -1,0 +1,35 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BXDC
+name: Blackstone Digital Infrastructure Trust Inc.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: 'A blind pool with no history: listed in 2026, it holds almost only cash ($1.96bn) and has not yet bought the data centers it plans to own, so there are no earnings, rents or returns to
+  value; what it will pay for assets, how much it will borrow and the external manager''s fees decide the outcome.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Newly listed REIT (incorporated Nov 2025 per Webull) that plans to own data centers, managed by BX REIT Advisors (a Blackstone affiliate). TTM EPS $0.30 from interest on cash only (Q2 2026 $7.1m,
+  Q3 2026 $15.6m of net income; no revenue); book $19.34/share (0.80x; no preferred stock or debt), no dividend yet. Sept 30, 2026: assets $1.98bn of which cash $1.96bn (about $19.48 a share, more than
+  the share price), liabilities $31m. Shares 100.7m (diluted average 50.2m in Q2 and 100.7m in Q3 2026, so the money was raised mid-2026 [Inference]). Price is down from a 52-week high of $22.90 to near
+  its low of $14.59. Trading below cash suggests the market expects the manager to buy assets at full prices or charge rich fees [Inference]. Risk screen: Webull news shows a Barclays downgrade to equal-weight
+  with a $17 target (Dec 15, 2026); filings are only two 10-Qs; no going-concern, delisting or reverse split items seen; I did not read the filings, so the fee terms, investment pipeline and any share-sale
+  lockups are not checked.'
+market:
+  price: 15.53
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 100.69
+history: []
+financial:
+  bvps: 19.34
+  sustainable_roe: 0.05
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

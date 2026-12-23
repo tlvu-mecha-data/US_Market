@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BHRB
+name: Burke & Herbert Financial Services Corp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $6.05 (10.5x), 2025 EPS $7.72; common book $56.62/share (1.12x) after taking out $10.4m of preferred stock (1,500 shares; Webull''s $57.13 includes it), dividend $0.55 a quarter or $2.20
+  a year (3.5%). Q2 2026 EPS fell to $0.50 (non-interest expense $93.5m, merger costs [Inference]); Q3 2026 EPS $1.78 on common net income $36.2m, about 12.7% a year on common book (my calc). It merged
+  with LINKBANCORP on May 1, 2026, issuing about 5.08m shares (10-Q), so diluted shares rose from 15.1m (Q1) to 20.3m (Q3); diluted shares had already risen from about 7.5m (2016-23) to 12.4m (2024) and
+  15.1m (2025) [Reference: 2024 merger with Summit Financial Group, not checked]. ROE 4.9-14.8% 2017-25 (14.8% in 2025, 6.8% in 2024 with merger costs). Sept 30, 2026: assets $11.0bn, deposits $8.96bn,
+  loans $7.97bn, goodwill $118.3m and intangibles $74.4m (tangible common book ~$47.07/share, 1.35x), unrealized losses in equity $136.5m. Book per share fell in 2022 ($52.48 to $36.82) with bond losses.
+  Price is 14% below a 52-week high of $73.94. Risk screen: Webull news is one analyst initiation (Stephens, Dec 3); the Q3 2026 10-Q shows the LINKBANCORP deal, preferred stock and no going-concern language
+  or enforcement action; legal proceedings section not read.'
+market:
+  price: 63.55
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 20.19
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.56
+  dividends: 1.85
+  buybacks_net: null
+  equity_end: 43.01
+- year: 2017
+  revenue: null
+  net_income: 3.65
+  dividends: 1.875
+  buybacks_net: null
+  equity_end: 45.08
+- year: 2018
+  revenue: null
+  net_income: 4.57
+  dividends: 1.05
+  buybacks_net: null
+  equity_end: 45.97
+- year: 2019
+  revenue: null
+  net_income: 2.26
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 47.27
+- year: 2020
+  revenue: null
+  net_income: 3.55
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 51.67
+- year: 2021
+  revenue: null
+  net_income: 4.87
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 52.48
+- year: 2022
+  revenue: null
+  net_income: 5.89
+  dividends: 2.12
+  buybacks_net: null
+  equity_end: 36.82
+- year: 2023
+  revenue: null
+  net_income: 3.02
+  dividends: 0.53
+  buybacks_net: null
+  equity_end: 42.37
+- year: 2024
+  revenue: null
+  net_income: 2.82
+  dividends: 2.14
+  buybacks_net: null
+  equity_end: 48.78
+- year: 2025
+  revenue: null
+  net_income: 7.72
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 56.87
+financial:
+  bvps: 56.62
+  sustainable_roe: 0.105
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

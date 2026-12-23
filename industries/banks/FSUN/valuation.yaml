@@ -1,0 +1,70 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FSUN
+name: FirstSun Capital Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.97 (16.4x) versus $3.47 in 2025: Q2 2026 was a loss of $22.9m (EPS -$0.49) with a $40.4m loan-loss provision and $169.0m of non-interest expense when it closed the First Foundation merger
+  on April 1, 2026; Q3 2026 EPS $0.82 (GAAP) or $1.03 adjusted per the call summary [Reference], which annualizes to about 8.5-10% on book. Book $39.75/share (0.81x; Webull shows preferred stock of 0),
+  goodwill $102.5m and intangibles $193.6m (tangible book ~$33.24/share, 0.97x). No dividend; buying back stock under a $150m program ($50m done by Q3 per the call summary [Reference]). ROE 7.9-12.5% 2021-25
+  (8.9% in 2025). Shares out rose from about 28.3m (Q1 2026 diluted) to 45.55m (Sept 30, 2026) because the merger was paid in shares. Sept 30, 2026: assets $15.28bn, deposits $12.97bn. Price near the 52-week
+  low ($31.80-42.34). Risk screen: news since Jan 2026 is merger approvals and analyst targets ($44-48); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read
+  the 10-Q, so the size of First Foundation''s multifamily and office loans and remaining merger marks are not checked.'
+market:
+  price: 32.36
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 45.55
+history:
+- year: 2020
+  revenue: null
+  net_income: 1.9148
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.548
+- year: 2021
+  revenue: null
+  net_income: 1.7369
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.0872
+- year: 2022
+  revenue: null
+  net_income: 2.4826
+  dividends: 0
+  buybacks_net: null
+  equity_end: 31.0797
+- year: 2023
+  revenue: null
+  net_income: 4.0782
+  dividends: 0
+  buybacks_net: null
+  equity_end: 35.1432
+- year: 2024
+  revenue: null
+  net_income: 2.6945
+  dividends: 0
+  buybacks_net: null
+  equity_end: 37.5813
+- year: 2025
+  revenue: null
+  net_income: 3.4668
+  dividends: 0
+  buybacks_net: null
+  equity_end: 41.3577
+financial:
+  bvps: 39.75
+  sustainable_roe: 0.095
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

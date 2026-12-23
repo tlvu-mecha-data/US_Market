@@ -1,0 +1,74 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TWFG
+name: TWFG, Inc.
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Insurance agency with an Up-C structure: 12.91m Class A shares carry the public listing and the snapshot counts 54.08m shares in all, the rest being founder and partner units [Inference]; most profit
+  shows as minority interest (2025: $33.2m of $41.2m). Class A TTM EPS $0.59 (39x), book $3.67/share per snapshot, no dividend. Valued on owner earnings for all holders: pre-tax profit for the four quarters
+  to Sept 2026 was $58.8m (Webull quarterly income statements); taxed at a normal ~25% that is about $44m [Inference]. Operating cash flow was $53.5m in 2025 and $56.4m over the last four quarters; capex
+  of $62.3m in 2025 and $54.0m in the first half of 2026 is mostly buying agency books (intangibles rose to $174.7m) [Inference], treated as growth spending, with amortization in pre-tax profit as the cost.
+  Revenue $153.9m (2022) to $248.5m (2025); Q3 2026 operating income fell to $9.0m from $17.6m in Q2. Bought back $42.9m of stock in the first half of 2026. Sept 30, 2026: cash $77.8m, debt $2.5m. EV ~$1.16bn
+  is ~26x owner earnings. Price is 27% below a 52-week high of $31.42. Risk screen: news is two December price-target cuts (Piper Sandler downgrade to neutral, KBW); filings are routine 10-Q/10-K; no going-concern,
+  delisting or regulator item seen; I did not read the filings.'
+market:
+  price: 22.89
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 54.08
+history:
+- year: 2022
+  revenue: null
+  net_income: 1.57
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.39
+- year: 2023
+  revenue: null
+  net_income: 1.98
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.36
+- year: 2024
+  revenue: null
+  net_income: 0.18
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.99
+- year: 2025
+  revenue: null
+  net_income: 0.53
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.55
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2.5
+  lease_liabilities: 0
+  cash: 77.8
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 44
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

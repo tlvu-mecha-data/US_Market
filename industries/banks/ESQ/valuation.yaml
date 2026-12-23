@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ESQ
+name: Esquire Financial Holdings, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $6.09 (18.7x), 2025 EPS $5.87. Closed the all-stock Signature Bancorporation merger on Aug 1, 2026 (2.63 Esquire shares per Signature share, ~$348m), so shares out rose from about 8.7m (2025
+  diluted) to 12.16m and goodwill $246.9m plus intangibles $47.5m arrived: book $64.69/share (1.76x; no preferred stock), tangible book ~$40.48/share (2.81x). Q3 2026 GAAP EPS $1.57, adjusted $2.12 (call
+  summary [Reference]); management guides to ~$9 of 2027 EPS [Reference], about 14% on today''s book. Dividend $0.20 a quarter, $0.80 a year (0.7%). ROE 5.5-23.0% 2016-25 and 18.9-23.0% in 2022-25 before
+  the merger. Sept 30, 2026: assets $4.81bn, deposits $3.98bn, debt $7m. Litigation-related loans were $1.46bn, 42% of loans, per the call summary [Reference]. Price down from a 52-week high of $135.95.
+  Risk screen: news since Jan 2026 is the merger, a dividend raise and analyst targets ($120-125); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the
+  10-Q, the merger''s loan marks or the Fiserv conversion plan (April 2027).'
+market:
+  price: 113.57
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 12.16
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.4025
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.6106
+- year: 2017
+  revenue: null
+  net_income: 0.581
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.381
+- year: 2018
+  revenue: null
+  net_income: 1.1294
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.3161
+- year: 2019
+  revenue: null
+  net_income: 1.8168
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.5138
+- year: 2020
+  revenue: null
+  net_income: 1.6507
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.1771
+- year: 2021
+  revenue: null
+  net_income: 2.2556
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.7695
+- year: 2022
+  revenue: null
+  net_income: 3.472
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.2986
+- year: 2023
+  revenue: null
+  net_income: 4.9141
+  dividends: 0.475
+  buybacks_net: null
+  equity_end: 23.9574
+- year: 2024
+  revenue: null
+  net_income: 5.1441
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 28.3783
+- year: 2025
+  revenue: null
+  net_income: 5.8671
+  dividends: 0.7
+  buybacks_net: null
+  equity_end: 33.8616
+financial:
+  bvps: 64.69
+  sustainable_roe: 0.14
+  retention: 0.87
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

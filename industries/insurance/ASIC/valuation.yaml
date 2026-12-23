@@ -1,0 +1,53 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ASIC
+name: Ategrity Specialty Insurance Company Holdings
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'Only three years of figures (2023-25) since a 2025 listing, and results lean on investments run by its majority owner Zimmer: a Zimmer-managed utility fund swung Q3 2026 from profit to
+  a $17.2m investment loss and $106.5m is lent to affiliates, so normal earnings over a cycle cannot be pinned down yet.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Excess and surplus lines insurer. TTM EPS $1.98 (13.2x), 2025 EPS $1.60; book $13.72/share (1.91x; no preferred stock, $2.4m minority interest left out), no dividend. ROE 13.1% (2024) and 14.6%
+  (2025); EPS $0.21 (2023), $1.00 (2024), $1.60 (2025). Underwriting looks sound: losses 58.2% and expenses 30.1% of earned premiums in the first nine months of 2026, a combined ratio of about 88% (my calc
+  from the 10-Q), better than 91% a year earlier. Q3 2026 EPS fell to $0.29 because investments lost $17.2m, $15.6m of it from the Utility & Infrastructure fund managed by Zimmer Partners (10-Q). Sept 30,
+  2026: assets $1.68bn, no debt, investments $1.12bn, loans to affiliates $106.5m (16% of equity). Diluted shares 46.2-50.2m. Price is 10% below a 52-week high of $29.00. Risk screen: Webull news empty;
+  Q3 2026 10-Q says the company is majority owned by Zimmer Financial Services Group and lists related-party loans and fund investments; no going-concern language seen; legal proceedings and Zimmer''s exact
+  stake were in the part not read.'
+market:
+  price: 26.2
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 47.93
+history:
+- year: 2023
+  revenue: null
+  net_income: 0.21
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.83
+- year: 2024
+  revenue: null
+  net_income: 1.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.46
+- year: 2025
+  revenue: null
+  net_income: 1.6
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.78
+financial:
+  bvps: 13.72
+  sustainable_roe: 0.12
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

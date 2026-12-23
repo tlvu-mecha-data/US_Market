@@ -1,0 +1,48 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OIG
+name: Orion180 Insurance Group Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: Listed only in September 2026 with two years of figures (a small loss in 2024, $16.3m profit in 2025); it paid out $206m of dividends to pre-IPO owners in 2026, leaving book of $52m, and
+  most premiums are passed to reinsurers, so earnings depend on reinsurance terms and hurricane seasons that this short record does not show.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.21 (47.5x), book about $0.53/share counting Class A (39.12m) and Class B (59.94m) shares together, $52.3m of equity (19.3x); Webull''s $1.34 book/share uses Class A shares only. No preferred
+  stock left ($15m of preferred repurchased in Q2 2026). No dividend on Webull''s annual statements; the 10-Q shows $206.0m of common dividends to pre-IPO holders in Q2-Q3 2026 ($1.916 and $0.698 a share),
+  which turned retained earnings into a $172.0m deficit. IPO Sept 21, 2026: 20m Class A shares, $224.4m net, used with new borrowing to repay debt (debt $56.0m at Sept 30, 2026, cash $165.7m). Revenue $85.0m
+  (2024), $117.7m (2025); 9 months 2026 revenue $134.0m and net income $25.0m. In Q3 2026 about 81% of gross earned premium ($130.0m of $159.9m) was ceded to reinsurers. Q3 call: managed premiums written
+  $204m (+60%), gross loss ratio 32.8%, 14 states, ~17,000 agents [Reference: Benzinga]. Risk screen: Webull stock news empty; news since Jan 2026 is the IPO, first call and analyst starts (Goldman $13,
+  Deutsche $12.90, RBC $15, Citizens $20); the 10-Q (read in part) shows no going-concern note, a re-domicile from Florida to Texas, a 5-for-2 share combination before the IPO and a cover-page No on having
+  filed all reports for the past 12 months (new registrant); related parties and legal proceedings sections not read.'
+market:
+  price: 10.18
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 99.06
+history:
+- year: 2024
+  revenue: null
+  net_income: -0.003
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.15
+- year: 2025
+  revenue: null
+  net_income: 0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.28
+financial:
+  bvps: 0.53
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

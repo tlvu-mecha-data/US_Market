@@ -1,0 +1,53 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: JCAP
+name: Jefferson Capital, Inc.
+industry: consumer_finance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Buyer and collector of charged-off and bankrupt consumer debt. TTM EPS $2.66 (7.1x); Webull''s 2025 EPS of $5.64 uses only 30.0m average shares, while quarterly figures use 54.8-57.4m, and pre-2025
+  years all use a fixed 64.8m, so per-share history is not reliable (net income is: $22.4m in 2019, $87.6m in 2022, $128.9m in 2024, $188.0m in 2025). Book $9.02/share (2.09x; no preferred stock), dividend
+  $0.24 a quarter or $0.96 a year (5.1%). TTM net income to common $148.7m on $518.1m equity is ~28.7% (my calc); Webull ROE 37.6% (2024) and 43.8% (2025). Net income in the first nine months of 2026 was
+  $125.8m against $150.2m a year earlier (10-Q). Sept 30, 2026: receivables $2.15bn, debt $1.54bn (3.0x equity; revolver $544.7m), goodwill $57.8m and intangibles $4.7m (tangible book ~$7.93/share), deferred
+  tax liability $138.2m. J.C. Flowers affiliates own 53.1% (67.6% at end-2025) after a January 2026 follow-on offering, with the company buying back $58.9m of stock alongside it; bought the Bluestem card
+  portfolio for $196.3m in Dec 2025 (10-Q). Price is 21% below a 52-week high of $23.90. Risk screen: Webull news empty; Q3 2026 10-Q shows majority control by J.C. Flowers affiliates and the secondary
+  sale, no going-concern language; legal proceedings, regulatory matters and debt maturities were in the part not read.'
+market:
+  price: 18.89
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 57.45
+history:
+- year: 2023
+  revenue: null
+  net_income: 1.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.68
+- year: 2024
+  revenue: null
+  net_income: 1.99
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.9
+- year: 2025
+  revenue: null
+  net_income: 5.64
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 8.17
+financial:
+  bvps: 9.02
+  sustainable_roe: 0.2
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BFC
+name: Bank First Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $8.00 (14.5x), 2025 EPS $7.21; Q3 2026 net income $23.7m is about 11.5% a year on common equity. Book $74.57/share (1.56x; no preferred stock), goodwill $244.7m and intangibles $59.4m (tangible
+  book ~$47.13/share, 2.47x). Dividend raised each quarter in 2026 to $0.65, $2.60 a year (2.2%). Diluted shares rose from 9.8m (Q4 2025) to 11.2m (Q1 2026), so it bought another bank with new shares around
+  the start of 2026 [Inference; Webull data does not name it]; quarterly revenue went from $44.9m to $63.7m. ROE 10.4-15.2% every year 2016-25 (11.1% in 2025); 2023 EPS includes $58.1m of non-interest income,
+  likely a one-time gain [Inference]. Sept 30, 2026: assets $5.95bn, deposits $5.00bn, loan-loss provisions near zero. Price near the 52-week low ($114.75-157.59). Risk screen: only news is Piper Sandler
+  Neutral, target cut to $143 (Dec 15, 2026); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the filings and could not confirm the acquired bank''s name
+  or terms.'
+market:
+  price: 116.19
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 11.08
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.3973
+  dividends: 0.59
+  buybacks_net: null
+  equity_end: 20.5322
+- year: 2017
+  revenue: null
+  net_income: 2.4361
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 23.7637
+- year: 2018
+  revenue: null
+  net_income: 3.8143
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 26.3712
+- year: 2019
+  revenue: null
+  net_income: 3.8672
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 32.494
+- year: 2020
+  revenue: null
+  net_income: 5.0473
+  dividends: 0.81
+  buybacks_net: null
+  equity_end: 38.2459
+- year: 2021
+  revenue: null
+  net_income: 5.8998
+  dividends: 0.85
+  buybacks_net: null
+  equity_end: 42.3621
+- year: 2022
+  revenue: null
+  net_income: 5.5623
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 50.2237
+- year: 2023
+  revenue: null
+  net_income: 7.2643
+  dividends: 1.5
+  buybacks_net: null
+  equity_end: 59.7965
+- year: 2024
+  revenue: null
+  net_income: 6.486
+  dividends: 1.65
+  buybacks_net: null
+  equity_end: 63.8911
+- year: 2025
+  revenue: null
+  net_income: 7.2107
+  dividends: 1.85
+  buybacks_net: null
+  equity_end: 65.4663
+financial:
+  bvps: 74.57
+  sustainable_roe: 0.115
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
