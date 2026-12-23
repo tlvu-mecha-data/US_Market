@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: BGSI
+name: Boyd Group Services Inc.
+industry: business_services
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: collision-repair chain (Gerber) at roughly breakeven over the last year (EPS TTM -$0.05) with $2.03B of debt and leases; price down from $182 to $77 in a year. Canadian, newly listed in the US.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull balance sheet 30 Sep 2026 and Dec 23 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit after a year of normal profit.
+market:
+  price: 77.18
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 27.7

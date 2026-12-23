@@ -221,7 +221,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0209 | CTOS | Custom Truck One Source, Inc. | business_services | 2,154 | 2,048 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0210 | STOK | Stoke Therapeutics, Inc. | pharma_biotech | 2,151 | 28 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0211 | ~~PLGO~~ | Pelagos Insurance Capital Ltd | insurance | 2,142 | 2,661 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0212 | BGSI | Boyd Group Services Inc. | business_services | 2,133 | 3,817 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0212 | BGSI | Boyd Group Services Inc. | business_services | 2,133 | 3,817 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0213 | ~~BULL~~ | Webull Corp | asset_managers_brokers | 2,123 | 758 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0214 | TRVI | Trevi Therapeutics, Inc. | pharma_biotech | 2,119 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0215 | ~~BBAR~~ | Banco BBVA Argentina S.A. | banks | 2,111 | 3,176 | yes |  |  |  |  | Duet (mid/small financials lane) | done |

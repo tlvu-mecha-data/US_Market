@@ -215,7 +215,7 @@ G-0208,FBK,FB Financial Corp,banks,Banks,NYSE,"2,154",over $1B,694,yes,,,,,False
 G-0209,CTOS,"Custom Truck One Source, Inc.",business_services,Equipment rental and business services,NYSE,"2,154",over $1B,"2,048",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0210,STOK,"Stoke Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,151",over $1B,28,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0211,PLGO,Pelagos Insurance Capital Ltd,insurance,Property and casualty insurance,NYSE,"2,142",over $1B,"2,661",yes,,,,,True,Duet (mid/small financials lane),done
-G-0212,BGSI,Boyd Group Services Inc.,business_services,Auto services and rental,NYSE,"2,133",over $1B,"3,817",no,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0212,BGSI,Boyd Group Services Inc.,business_services,Auto services and rental,NYSE,"2,133",over $1B,"3,817",no,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0213,BULL,Webull Corp,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"2,123",over $1B,758,yes,,,,,True,Duet (mid/small financials lane),done
 G-0214,TRVI,"Trevi Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,119",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0215,BBAR,Banco BBVA Argentina S.A.,banks,Banks,NYSE,"2,111",over $1B,"3,176",yes,,,,,True,Duet (mid/small financials lane),done
@@ -2733,7 +2733,7 @@ G-0208,FBK,FB Financial Corp,banks,Banks,NYSE,"2,154",over $1B,694,yes,,,,,False
 G-0209,CTOS,"Custom Truck One Source, Inc.",business_services,Equipment rental and business services,NYSE,"2,154",over $1B,"2,048",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0210,STOK,"Stoke Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,151",over $1B,28,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0211,PLGO,Pelagos Insurance Capital Ltd,insurance,Property and casualty insurance,NYSE,"2,142",over $1B,"2,661",yes,,,,,True,Duet (mid/small financials lane),done
-G-0212,BGSI,Boyd Group Services Inc.,business_services,Auto services and rental,NYSE,"2,133",over $1B,"3,817",no,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0212,BGSI,Boyd Group Services Inc.,business_services,Auto services and rental,NYSE,"2,133",over $1B,"3,817",no,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0213,BULL,Webull Corp,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"2,123",over $1B,758,yes,,,,,True,Duet (mid/small financials lane),done
 G-0214,TRVI,"Trevi Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,119",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0215,BBAR,Banco BBVA Argentina S.A.,banks,Banks,NYSE,"2,111",over $1B,"3,176",yes,,,,,True,Duet (mid/small financials lane),done
