@@ -963,7 +963,7 @@ G-0961,KLTR,KALTURA INC,software,Software,Nasdaq,183,under $300M,185,no,373058,,
 G-0962,ECBK,"ECB Bancorp, Inc. /MD/",banks,Banks,Nasdaq,182,under $300M,41,yes,280807,,pass,insiders 11%,False,Duet,done
 G-0963,LARK,LANDMARK BANCORP INC,banks,Banks,Nasdaq,181,under $300M,76,yes,497936,,pass,insiders 29%,False,Duet,done
 G-0964,CBFV,"CB Financial Services, Inc.",banks,Banks,Nasdaq,181,under $300M,62,yes,445846,,pass,insiders 15%,False,Duet,done
-G-0965,SERV,Serve Robotics Inc. /DE/,industrial_machinery,Industrial machinery,Nasdaq,180,under $300M,10,no,11453623,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0965,SERV,Serve Robotics Inc. /DE/,industrial_machinery,Industrial machinery,Nasdaq,180,under $300M,10,no,11453623,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0966,OVBC,OHIO VALLEY BANC CORP,banks,Banks,Nasdaq,180,under $300M,72,yes,474812,,pass,insiders 14%,False,Duet,done
 G-0967,TARA,"Protara Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,180,under $300M,,no,4059584,yes,,,False,Duet tech large,done: Too hard
 G-0968,INBK,First Internet Bancorp,banks,Banks,Nasdaq,179,under $300M,170,yes,1597121,,pass,buybacks -3%/yr; insiders 13%,False,Duet,done

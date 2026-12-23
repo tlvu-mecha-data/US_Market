@@ -974,7 +974,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0962 | ECBK | ECB Bancorp, Inc. /MD/ | banks | 182 | 41 | yes | 281K |  | pass | insiders 11% | Duet | done |
 | G-0963 | LARK | LANDMARK BANCORP INC | banks | 181 | 76 | yes | 498K |  | pass | insiders 29% | Duet | done |
 | G-0964 | CBFV | CB Financial Services, Inc. | banks | 181 | 62 | yes | 446K |  | pass | insiders 15% | Duet | done |
-| G-0965 | SERV | Serve Robotics Inc. /DE/ | industrial_machinery | 180 | 10 | no | 11,454K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0965 | SERV | Serve Robotics Inc. /DE/ | industrial_machinery | 180 | 10 | no | 11,454K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0966 | OVBC | OHIO VALLEY BANC CORP | banks | 180 | 72 | yes | 475K |  | pass | insiders 14% | Duet | done |
 | G-0967 | TARA | Protara Therapeutics, Inc. | pharma_biotech | 180 |  | no | 4,060K | yes |  |  | Duet tech large | done: Too hard |
 | G-0968 | INBK | First Internet Bancorp | banks | 179 | 170 | yes | 1,597K |  | pass | buybacks -3%/yr; insiders 13% | Duet | done |
