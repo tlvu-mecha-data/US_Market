@@ -3228,3 +3228,4 @@ by the screening code; move one here when a person has looked at it.
 | ORBS | banks | 2026-12-23 | unpredictable cash flow | Eightco Holdings: Crypto-treasury company losing money; 383M shares; price $0.56. (Webull, Duet) | n/a |
 | HKD | banks | 2026-12-23 | hard to verify | AMTD Digital: Hong Kong group; balance sheet data stale (2021) and in HKD; share count up about 23% a year; price $0.63. (Webull, Duet) | n/a |
 | FWDI | banks | 2026-12-23 | unpredictable cash flow | Forward Industries: Crypto-treasury company losing money; price $2.50, down from $8.82. (Webull, Duet) | n/a |
+| LIEN | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Chicago Atlantic BDC: Lender to cannabis companies; shares more than doubled in a 2025 merger; results swing with loan values. Price $8.50 vs book $13.27; 16% yield. (Webull, Duet) | n/a |

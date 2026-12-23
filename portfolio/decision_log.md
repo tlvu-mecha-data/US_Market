@@ -3416,3 +3416,6 @@ Hong Kong group; balance sheet data stale (2021) and in HKD; share count up abou
 
 ## 2026-12-23 — FWDI (Forward Industries): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money; price $2.50, down from $8.82. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — LIEN (Chicago Atlantic BDC): Too hard (Duet, gap queue financial micro-caps)
+Lender to cannabis companies; shares more than doubled in a 2025 merger; results swing with loan values. Price $8.50 vs book $13.27; 16% yield. Source: Webull snapshot and statements, Dec 23.
