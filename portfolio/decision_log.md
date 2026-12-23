@@ -2365,3 +2365,6 @@ Connecticut bank losing money after a 2025 recapitalisation that multiplied the 
 
 ## 2026-12-23 — HSDT (Solana Co): Too hard (Duet, gap queue financial micro-caps)
 Former medical-device firm turned crypto treasury; last-12-month profit is crypto price gains; heavy share issuance. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — DFDV (DeFi Development): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money (last 12 months about -$7.80 a share). Source: Webull snapshot and statements, Dec 23.
