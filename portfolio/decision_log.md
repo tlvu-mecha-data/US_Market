@@ -1039,3 +1039,4 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 - HQY: Watch, buy $49.16 vs $100.86 (~25x owner earnings, rate-sensitive)
 - ADT: Too hard ($10 cash deal by Thrive Holdings pending)
 - TXNM: Too hard (Blackstone Infrastructure cash deal pending)
+- INGM: Too hard (1.7% margin, ~$2.9B net debt, Platinum control; 20%-a-year price ~$3.66)

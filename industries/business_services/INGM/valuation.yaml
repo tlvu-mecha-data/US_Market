@@ -1,0 +1,80 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: operating income ~$930M before one-offs x 0.70 tax + D&A ~$195M - capex ~$135M - SBC ~$40M [Inference].
+ticker: INGM
+name: Ingram Micro Holding Corp
+industry: business_services
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: thin-margin distributor (1.7% operating margin) with ~$2.9B net debt and Platinum Equity control (~two-thirds of shares); ROE ~7.5% and retained earnings failed the 20-cent test (2023-25). On owner earnings of ~$660M the price that returns 20% a year is only ~$3.66 (intrinsic ~$24.70 vs $26.76), so the debt leaves no margin of safety.'
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2022-FY2025, cash flow FY2023-25, balance sheet 26 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). World''s largest technology distributor (servers, PCs, cloud subscriptions); controlled by Platinum
+  Equity (~two-thirds of shares; free float 77M of 229M). Revenue $52.6B (2025) at a 1.7% operating margin: operating income $944M (2023), $818M (2024), $877M (2025). Debt $3.90B, cash $1.00B. Cash from operations swings with
+  working capital ($59M in 2023, $916M in 2025). ROE ~7.5%.'
+market:
+  price: 26.76
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 235.4
+balance_sheet:
+  period: Q3 2026 (26 Sep 2026)
+  short_term_debt: 1047
+  long_term_debt: 2853
+  lease_liabilities: 0
+  cash: 1004
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: 48040
+  net_income: 353
+  dividends: 0
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: 184
+  capex: 202
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 47984
+  net_income: 264
+  dividends: 6
+  buybacks_net: -204
+  equity_end: null
+  d_and_a: 189
+  capex: 143
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 52556
+  net_income: 328
+  dividends: 78
+  buybacks_net: 3
+  equity_end: 4373
+  d_and_a: 197
+  capex: 131
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 660
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.3
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

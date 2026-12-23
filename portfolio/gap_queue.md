@@ -71,7 +71,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0059 | ABVX | Abivax S.A. | pharma_biotech | 6,690 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0060 | TXNM | TXNM ENERGY INC | utilities | 6,528 | 2,320 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0061 | MANE | Veradermics, Inc | pharma_biotech | 6,516 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0062 | INGM | Ingram Micro Holding Corp | business_services | 6,141 | 58,380 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0062 | INGM | Ingram Micro Holding Corp | business_services | 6,141 | 58,380 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0063 | ARWR | ARROWHEAD PHARMACEUTICALS, INC. | pharma_biotech | 6,116 | 451 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0064 | LQDA | Liquidia Corp | pharma_biotech | 5,857 | 624 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0065 | WEX | WEX Inc. | business_services | 5,845 | 2,843 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
