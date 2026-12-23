@@ -2304,3 +2304,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — LICN — Too hard (Duet tech large, gap queue micro-cap)
 - LICN: Too hard (dilution). revenue about $54M on the gap list; gap list screen: losing money; losses (EPS TTM -192.86); price $1.19 vs a 52-week high of $949.36, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.9M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — JDZG — Too hard (Duet tech large, gap queue micro-cap)
+- JDZG: Too hard (dilution). revenue about $1M on the gap list; gap list screen: losing money; losses (EPS TTM -117.53); price $1.07 vs a 52-week high of $20299.5, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.9M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
