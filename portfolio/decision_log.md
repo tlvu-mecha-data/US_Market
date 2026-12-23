@@ -3012,3 +3012,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — ANPA — Too hard (Duet tech large, gap queue micro-cap)
 - ANPA: Too hard (dilution). revenue about $2M on the gap list; gap list screen: losing money; losses (EPS TTM -2.7947); price $1.15 vs a 52-week high of $180.639, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value about $17M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — MOGU — Too hard (Duet tech large, gap queue micro-cap)
+- MOGU: Too hard (unpredictable cash flow). revenue about $16M on the gap list; gap list screen: losing money; thin trading ~$29K/day; losses (EPS TTM -1.7167); Webull market value about $18M.
+- Revisit: after two years of operating profit with a stable share count.
