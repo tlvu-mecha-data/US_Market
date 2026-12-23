@@ -251,7 +251,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0239 | COHU | COHU INC | industrial_machinery | 1,838 | 569 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0240 | BCRX | BIOCRYST PHARMACEUTICALS INC | pharma_biotech | 1,829 | 966 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0241 | AGIO | AGIOS PHARMACEUTICALS, INC. | pharma_biotech | 1,826 | 141 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0242 | UPBD | UPBOUND GROUP, INC. | business_services | 1,821 | 4,726 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0242 | UPBD | UPBOUND GROUP, INC. | business_services | 1,821 | 4,726 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0243 | GENI | Genius Sports Ltd | restaurants_leisure | 1,820 | 1,009 | no |  |  |  |  | Duet | left out (safety check) |
 | G-0244 | RXRX | RECURSION PHARMACEUTICALS, INC. | pharma_biotech | 1,812 | 76 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0245 | MAZE | Maze Therapeutics, Inc. | pharma_biotech | 1,805 | 19 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |

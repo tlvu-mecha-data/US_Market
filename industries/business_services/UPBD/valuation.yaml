@@ -1,0 +1,18 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: UPBD
+name: Upbound Group, Inc.
+industry: business_services
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: rent-to-own and lease-to-own for weak-credit customers (Rent-A-Center, Acima) with $1.35B of debt against a ~$1.8B market value; EPS TTM $1.90 swings with credit losses and one-offs; regulatory
+  risk.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull balance sheet 30 Sep 2026 and Dec 23 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit with lower debt.
+market:
+  price: 31.65
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 58.3

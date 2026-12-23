@@ -247,8 +247,8 @@ G-0238,KRSA,"Korsana Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq
 G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0240,BCRX,BIOCRYST PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"1,829",over $1B,966,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0241,AGIO,"AGIOS PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,826",over $1B,141,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
-G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,claimed (HC small lane)
+G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
+G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0243,GENI,Genius Sports Ltd,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"1,820",over $1B,"1,009",no,,,,,True,Duet,left out (safety check)
 G-0244,RXRX,"RECURSION PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,812",over $1B,76,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0245,MAZE,"Maze Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,805",over $1B,19,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -2763,7 +2763,7 @@ G-0238,KRSA,"Korsana Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq
 G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0240,BCRX,BIOCRYST PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"1,829",over $1B,966,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0241,AGIO,"AGIOS PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,826",over $1B,141,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0243,GENI,Genius Sports Ltd,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"1,820",over $1B,"1,009",no,,,,,True,Duet,left out (safety check)
 G-0244,RXRX,"RECURSION PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,812",over $1B,76,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0245,MAZE,"Maze Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,805",over $1B,19,no,,,,,False,Duet,"done (HC small lane, Too hard)"
