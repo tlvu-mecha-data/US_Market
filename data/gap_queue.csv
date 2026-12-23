@@ -1634,7 +1634,7 @@ G-1632,IXHL,Incannex Healthcare Inc.,pharma_biotech,Pharma and biotech,Nasdaq,31
 G-1633,EHLD,Euroholdings Ltd.,transportation,Water transport,Nasdaq,31,under $300M,24,yes,26923,,pass,insiders 4%; thin trading ~$27K/day,True,Duet,open
 G-1634,CMTL,COMTECH TELECOMMUNICATIONS CORP /DE/,tech_hardware,Communications equipment,Nasdaq,31,under $300M,278,no,239956,,,losing money,False,Duet,open
 G-1635,EDSA,"Edesa Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,31,under $300M,0,no,340306,yes,,,False,Duet,open
-G-1636,TYGO,"TIGO ENERGY, INC.",semiconductors,Semiconductors,Nasdaq,31,under $300M,105,yes,515856,,pass,insiders 17%,False,Duet,claimed (mid/small tech lane)
+G-1636,TYGO,"TIGO ENERGY, INC.",semiconductors,Semiconductors,Nasdaq,31,under $300M,105,yes,515856,,pass,insiders 17%,False,Duet,done: Too hard (operating losses; profit from a one-off asset sale; price under $1)
 G-1637,PC,Premium Catering (Holdings) Ltd,restaurants_leisure,Restaurants,Nasdaq,30,under $300M,3,no,5796645,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1638,SFWL,SHENGFENG DEVELOPMENT Ltd,transportation,Trucking and ground transport,Nasdaq,30,under $300M,621,yes,52046,,pass,insiders 10%; data gaps: no balance sheet,True,Duet,open
 G-1639,STRR,"Star Equity Holdings, Inc.",business_services,Staffing,Nasdaq,30,under $300M,214,no,61702,,,losing money,False,Duet,open

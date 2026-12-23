@@ -1645,7 +1645,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1633 | EHLD | Euroholdings Ltd. | transportation | 31 | 24 | yes | 27K |  | pass | insiders 4%; thin trading ~$27K/day | Duet | open |
 | G-1634 | CMTL | COMTECH TELECOMMUNICATIONS CORP /DE/ | tech_hardware | 31 | 278 | no | 240K |  |  | losing money | Duet | open |
 | G-1635 | EDSA | Edesa Biotech, Inc. | pharma_biotech | 31 | 0 | no | 340K | yes |  |  | Duet | open |
-| G-1636 | TYGO | TIGO ENERGY, INC. | semiconductors | 31 | 105 | yes | 516K |  | pass | insiders 17% | Duet | claimed (mid/small tech lane) |
+| G-1636 | TYGO | TIGO ENERGY, INC. | semiconductors | 31 | 105 | yes | 516K |  | pass | insiders 17% | Duet | done: Too hard (operating losses; profit from a one-off asset sale; price under $1) |
 | G-1637 | PC | Premium Catering (Holdings) Ltd | restaurants_leisure | 30 | 3 | no | 5,797K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1638 | SFWL | SHENGFENG DEVELOPMENT Ltd | transportation | 30 | 621 | yes | 52K |  | pass | insiders 10%; data gaps: no balance sheet | Duet | open |
 | G-1639 | STRR | Star Equity Holdings, Inc. | business_services | 30 | 214 | no | 62K |  |  | losing money | Duet | open |
