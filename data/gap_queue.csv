@@ -990,7 +990,7 @@ G-0988,AEHL,Antelope Enterprise Holdings Ltd,telecom_cable,"Other communication 
 G-0989,ABLV,Able View Global Inc.,retail,Specialty retail,Nasdaq,173,under $300M,67,yes,143897,,pass,insiders 0%; data gaps: balance sheet stale (2023-03-31),True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0990,EPRX,EUPRAXIA PHARMACEUTICALS INC.,pharma_biotech,Pharma and biotech,Nasdaq,172,under $300M,0,no,9583310,yes,,,True,Duet,open
 G-0991,ABEO,ABEONA THERAPEUTICS INC.,pharma_biotech,Pharma and biotech,Nasdaq,172,under $300M,47,no,3240705,,,losing money,False,Duet,open
-G-0992,GIBO,GIBO HOLDINGS Ltd,software,Software,Nasdaq,171,under $300M,30,no,432892,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-0992,GIBO,GIBO HOLDINGS Ltd,software,Software,Nasdaq,171,under $300M,30,no,432892,,,losing money,True,Duet,done: Too hard (loss-making)
 G-0993,CGC,Canopy Growth Corp,pharma_biotech,Pharma and biotech,Nasdaq,170,under $300M,217,no,847910,,,losing money,False,Duet,open
 G-0994,STIM,"Neuronetics, Inc.",medical_devices,Medical devices and supplies,Nasdaq,169,under $300M,198,no,3261247,,,losing money,False,Duet,open
 G-0995,TTRX,Turn Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,168,under $300M,,no,1516768,yes,,,False,Duet,open

@@ -1003,7 +1003,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0989 | ABLV | Able View Global Inc. | retail | 173 | 67 | yes | 144K |  | pass | insiders 0%; data gaps: balance sheet stale (2023-03-31) | Duet | done (consumer large lane, 2026-12-23) |
 | G-0990 | EPRX | EUPRAXIA PHARMACEUTICALS INC. | pharma_biotech | 172 | 0 | no | 9,583K | yes |  |  | Duet | open |
 | G-0991 | ABEO | ABEONA THERAPEUTICS INC. | pharma_biotech | 172 | 47 | no | 3,241K |  |  | losing money | Duet | open |
-| G-0992 | GIBO | GIBO HOLDINGS Ltd | software | 171 | 30 | no | 433K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0992 | GIBO | GIBO HOLDINGS Ltd | software | 171 | 30 | no | 433K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0993 | CGC | Canopy Growth Corp | pharma_biotech | 170 | 217 | no | 848K |  |  | losing money | Duet | open |
 | G-0994 | STIM | Neuronetics, Inc. | medical_devices | 169 | 198 | no | 3,261K |  |  | losing money | Duet | open |
 | G-0995 | TTRX | Turn Therapeutics Inc. | pharma_biotech | 168 |  | no | 1,517K | yes |  |  | Duet | open |
