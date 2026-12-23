@@ -31,4 +31,4 @@
 Paper value only: P/B tied to ROE, sustainable ROE 8%, keeps all, exit P/B 0.4x, 40% margin of safety. Expected return at today's price: 14.6% a year, against the 20% target.
 
 ## 6. Decision
-**Too hard**: Variable-annuity and life book spun off from MetLife: GAAP profit swings by billions with hedge and reserve marks, and capital ratios have been under pressure; same treatment as Equitable, Jackson and Lincoln.
+**Too hard**: Variable-annuity and life book spun off from MetLife: GAAP profit swings by billions with hedge and reserve marks, and capital ratios have been under pressure; same treatment as Equitable, Jackson and Lincoln. Second look Dec 23: stays Too hard; at 0.30x book the price may reflect doubt about that book value, and a new sale is possible but not something to count on.

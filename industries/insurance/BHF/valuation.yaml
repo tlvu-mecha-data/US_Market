@@ -6,13 +6,16 @@ industry: insurance
 type: financial
 status: too_hard
 too_hard_reason: 'Variable-annuity and life book spun off from MetLife: GAAP profit swings by billions with hedge and reserve marks, and capital ratios have been under pressure; same treatment as Equitable,
-  Jackson and Lincoln.'
+  Jackson and Lincoln. Second look Dec 23: stays Too hard; at 0.30x book the price may reflect doubt about that book value, and a new sale is possible but not something to count on.'
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: Diluted EPS $51.30 (2022), -$18.39 (2023), $4.64 (2024), $5.71 (2025); book $87.13/share per Webull snapshot (0.30x; Webull year-end figure $118.38 may include preferred), no common dividend. ROE
-  between -21% and +36% 2017-25. Operating cash flow per share fell from $28.35 (2017) to $4.53 (2025).
+notes: 'Diluted EPS $51.30 (2022), -$18.39 (2023), $4.64 (2024), $5.71 (2025); book $87.13/share per Webull snapshot (0.30x; Webull year-end figure $118.38 may include preferred), no common dividend. ROE
+  between -21% and +36% 2017-25. Operating cash flow per share fell from $28.35 (2017) to $4.53 (2025). Second look Dec 23: on Dec 7, 2026 Brighthouse ended its agreed $70-a-share cash sale to an Aquarian
+  Capital affiliate (announced Nov 6, 2025; shareholders approved Feb 12, 2026) because Aquarian did not deliver binding financing and insurance regulators in Delaware, New York and Massachusetts had not
+  approved it; the stock fell about 20% that day, and the company restarted a sale process with Wells Fargo and Goldman Sachs, saying several parties are interested (Benzinga via Webull news, Dec 7-14).
+  Analysts cut targets to $25 (Barclays), $43 (KBW) and $50 (Morgan Stanley).'
 market:
   price: 25.94
   price_date: '2026-12-19'

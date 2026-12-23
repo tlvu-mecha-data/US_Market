@@ -24,3 +24,6 @@
 
 ## 2026-12-23 — OFG, SRCE, NBTB, TOWN — filing checks, buy prices unchanged (Duet)
 - 2026 quarterly EPS: OFG $1.26-1.39 steady; SRCE rising to $2.03 (Q3); NBTB rising to $1.11 (Q3); TOWN ~$0.88 underlying with a one-off gain in Q2 already noted. No change to buy prices.
+
+## 2026-12-23 — BHF (Brighthouse Financial) — second look, stays Too hard (Duet)
+- Dec 7, 2026: the agreed $70-a-share cash sale to an Aquarian Capital affiliate was ended (no binding financing; regulators had not approved). Stock fell ~20% that day and is $25.94, 0.30x book. A new sale process has started. Still Too hard (variable-annuity marks); paper buy unchanged.
