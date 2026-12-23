@@ -3877,3 +3877,7 @@ Bond-trading platform bought by Intercontinental Exchange for $167 a share in ca
 
 ## 2026-12-23 — AHT (Ashford Hospitality Trust): Too hard (Duet, gap queue financial micro-caps)
 Heavily indebted hotel REIT; the NYSE began delisting proceedings in 2026 over its low market value; Webull no longer lists the symbol. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — NCEW — Too hard (Duet, gap queue micro-cap)
+- NCEW: Too hard. Losing money, very thin float and trading.
+- Revisit: after a year of profit and normal trading.
