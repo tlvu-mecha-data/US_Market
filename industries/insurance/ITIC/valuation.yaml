@@ -1,0 +1,28 @@
+ticker: "ITIC"
+name: "Investors Title Company"
+industry: "insurance"
+type: financial
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, snapshot (Webull close 2026-12-22, book value per share 155.46). TODO: need 10-K for claims reserves and the investment portfolio. Risk screen of filings not done (SEC site blocked)."
+notes: "Title insurer based in North Carolina, mostly in the Southeast. Profit follows home sales and refinancing: net income $67m (2021) then $24m, $22m, $31m, $35m (2025). ROE about 9-13% since 2022; we use 12% across the housing cycle [Inference]."
+market:
+  price: 222.68
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 1.9
+history: []
+financial:
+  bvps: 155.46
+  sustainable_roe: 0.12
+  retention: 0.85
+  eps_normalized: 18.0
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

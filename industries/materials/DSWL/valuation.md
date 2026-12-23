@@ -41,36 +41,36 @@ Normalized owner earnings: **1.5** (manual override).
 | Diluted shares (m) | 15.9 |
 | Market cap | 45 |
 | + Debt and leases | 0 |
-| − Excess cash | 62 |
+| − Excess cash | 57 |
 | + Minority interest | 0 |
 | − Non-operating assets | 0 |
-| **EV** | **-17** |
-| **EV/OE** | **-11.4x** (OE yield -8.8%) |
+| **EV** | **-12** |
+| **EV/OE** | **-7.8x** (OE yield -12.8%) |
 
 ## Assumptions
 
 - Owner earnings growth: years 1–5 0.0%, years 6–10 0.0%, terminal 3.0%
 - Discount rate for intrinsic value: 10.0%
 - Hold 5 years, exit EV/OE 8.0x, share of OE paid out or kept as cash 90%
-- Target return 20% a year, margin of safety 40% (risk: high)
+- Target return 20% a year, margin of safety 45% (risk: high)
 
 ## Result
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $5.02 |
-| After 40% margin of safety | $3.01 |
-| Highest price for 20% a year | $4.46 |
-| **Buy price** | **$3.01** |
-| Price now | $2.83: price is 6.1% below the buy price |
+| Intrinsic value per share | $4.68 |
+| After 45% margin of safety | $2.57 |
+| Highest price for 20% a year | $4.12 |
+| **Buy price** | **$2.57** |
+| Price now | $2.83: price is 9.9% above the buy price |
 | Expected return at today's price | — |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 2x | 5x | 8x | 11x | 14x |
 |---|---|---|---|---|---|
-| -4% | $4.20 | $4.29 | $4.38 | $4.47 | $4.57 |
-| -2% | $4.22 | $4.32 | $4.42 | $4.52 | $4.63 |
-| 0% | $4.24 | $4.35 | $4.46 | $4.58 | $4.69 |
-| 2% | $4.26 | $4.38 | $4.51 | $4.63 | $4.76 |
-| 4% | $4.28 | $4.42 | $4.56 | $4.70 | $4.83 |
+| -4% | $3.86 | $3.95 | $4.04 | $4.13 | $4.23 |
+| -2% | $3.88 | $3.98 | $4.08 | $4.18 | $4.29 |
+| 0% | $3.90 | $4.01 | $4.12 | $4.24 | $4.35 |
+| 2% | $3.92 | $4.04 | $4.17 | $4.29 | $4.42 |
+| 4% | $3.94 | $4.08 | $4.22 | $4.36 | $4.49 |

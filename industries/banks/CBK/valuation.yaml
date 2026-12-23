@@ -1,0 +1,28 @@
+ticker: "CBK"
+name: "Commercial Bancgroup, Inc."
+industry: "banks"
+type: financial
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2023-2025 income (2023-2024 published 2025-03-31, around its listing), snapshot (Webull close 2026-12-22, book value per share 22.71). TODO: need 10-K and IPO prospectus for loan mix, ownership and credit quality. Risk screen of filings not done (SEC site blocked)."
+notes: "Community bank holding company (Commercial Bank, Tennessee and Kentucky) [Inference; TODO: 10-K]. Net income $31m (2023-2024) and $37m (2025), about 12-13% ROE on book; we use 12% [Inference]."
+market:
+  price: 29.58
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 13.7
+history: []
+financial:
+  bvps: 22.71
+  sustainable_roe: 0.12
+  retention: 0.85
+  eps_normalized: 2.9
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

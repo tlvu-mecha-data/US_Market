@@ -1,0 +1,49 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. FY2024-25 profit (~$22M) was a peak on school relief spending; FY2026 $2.6M and a loss since. Taken as ~$7M through the cycle, well below the FY2023-25 average of ~$20M.
+ticker: VIRC
+name: Virco Mfg Corp
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-1306, screened as money-losing on the last four quarters). Makes school desks, chairs and classroom furniture in California and Arkansas [Reference]. Caution checks: profit in each of the last four fiscal years (FY Jan 2023-26: $16.5M, 21.9M, 21.6M, 2.6M) but the last four quarters show a small loss; debt $3.7M vs cash $22M; shares cut from 16.2M to 15.8M; no buyout, going-concern, reverse-split or delisting items found [Reference: Webull, finviz, barchart headlines]. Revenue ~$191M over the last four quarters. FY2024-25 profit was helped by federal school relief money that has run out [Inference]."
+market:
+  price: 4.74
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 15.77
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 3.7
+  lease_liabilities: 0
+  cash: 22.2
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2023, revenue: , net_income: 16.5, dividends: 1, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: 0}
+- {year: 2024, revenue: , net_income: 21.9, dividends: 1, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: 0}
+- {year: 2025, revenue: , net_income: 21.6, dividends: 2, buybacks_net: 1, equity_end: , d_and_a: , capex: , sbc: 0}
+- {year: 2026, revenue: 191, net_income: 2.6, dividends: 2, buybacks_net: 1, equity_end: 106.5, d_and_a: , capex: , sbc: 0}
+assumptions:
+  normalized_owner_earnings: 7
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

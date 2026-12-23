@@ -645,84 +645,84 @@ G-0643,GBC,GEORGIA BANKING CO INC,banks,Banks,Nasdaq,413,$300M-$1B,71,yes,600207
 G-0644,ZOAR,Zoar Ltd,pharma_biotech,Pharma and biotech,NYSE,412,$300M-$1B,,,71084,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0645,EVEX,"Eve Holding, Inc.",aerospace_defense,Aerospace,NYSE,409,$300M-$1B,,no,1685398,yes,,,False,Duet tech large,done: Too hard
 G-0646,CBK,"Commercial Bancgroup, Inc.",banks,Banks,Nasdaq,408,$300M-$1B,96,yes,1218556,,,,False,Duet,claimed (HC small lane)
-G-0647,GLAD,GLADSTONE CAPITAL CORP,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,403,$300M-$1B,100,yes,2546542,,,,False,Duet,open
+G-0647,GLAD,GLADSTONE CAPITAL CORP,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,403,$300M-$1B,100,yes,2546542,,,,False,Duet (mid/small financials lane),claimed
 G-0648,BWAY,Brainsway Ltd.,medical_devices,Medical devices and supplies,Nasdaq,401,$300M-$1B,33,yes,1110072,,,,True,Duet,"done (HC small lane, Watch $4.47)"
 G-0649,PSNY,Polestar Automotive Holding UK PLC,autos,Auto makers,Nasdaq,399,$300M-$1B,"1,360",no,1626080,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0650,BLSM,"BlossomHill Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,397,$300M-$1B,,no,4567090,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0651,PBYI,"PUMA BIOTECHNOLOGY, INC.",pharma_biotech,Pharma and biotech,Nasdaq,394,$300M-$1B,232,yes,3113279,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0652,CRNC,Cerence Inc.,software,Software,Nasdaq,394,$300M-$1B,325,no,6588443,,,,False,Duet tech large,done: Too hard
-G-0653,WYFI,"WhiteFiber, Inc.",banks,Specialty and consumer finance,Nasdaq,391,$300M-$1B,98,no,15589403,,,,False,Duet,open
+G-0653,WYFI,"WhiteFiber, Inc.",banks,Specialty and consumer finance,Nasdaq,391,$300M-$1B,98,no,15589403,,,,False,Duet (mid/small financials lane),claimed
 G-0654,SLTE,"Fulcrum Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,389,$300M-$1B,76,no,1265817,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0655,CCCC,"C4 Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,389,$300M-$1B,32,no,11034230,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0656,NNE,Nano Nuclear Energy Inc.,utilities,Electric and gas utilities,Nasdaq,387,$300M-$1B,1,no,20555037,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0657,PRTA,PROTHENA CORP PUBLIC LTD CO,pharma_biotech,Pharma and biotech,Nasdaq,385,$300M-$1B,53,no,3212676,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0658,MPLT,"MapLight Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,385,$300M-$1B,,no,2712027,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0659,BLDP,Ballard Power Systems Inc.,electrical_equipment,Electrical equipment and grid,Nasdaq,382,$300M-$1B,96,no,3375140,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
-G-0660,VALU,VALUE LINE INC,asset_managers_brokers,Asset managers,Nasdaq,381,$300M-$1B,32,yes,154227,,,,False,Duet,open
-G-0661,AVBC,"Avidia Bancorp, Inc.",banks,Banks,NYSE,381,$300M-$1B,117,yes,3065956,,,,False,Duet,open
+G-0660,VALU,VALUE LINE INC,asset_managers_brokers,Asset managers,Nasdaq,381,$300M-$1B,32,yes,154227,,,,False,Duet (mid/small financials lane),claimed
+G-0661,AVBC,"Avidia Bancorp, Inc.",banks,Banks,NYSE,381,$300M-$1B,117,yes,3065956,,,,False,Duet (mid/small financials lane),claimed
 G-0662,NGNE,Neurogene Inc.,pharma_biotech,Pharma and biotech,Nasdaq,381,$300M-$1B,1,no,8465956,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0663,BMRC,Bank of Marin Bancorp,banks,Banks,Nasdaq,378,$300M-$1B,63,no,3188245,,,,False,Duet,open
-G-0664,FCBM,"First Carolina Financial Services, Inc.",banks,Banks,NYSE,377,$300M-$1B,191,yes,1816804,,,,False,Duet,open
+G-0663,BMRC,Bank of Marin Bancorp,banks,Banks,Nasdaq,378,$300M-$1B,63,no,3188245,,,,False,Duet (mid/small financials lane),claimed
+G-0664,FCBM,"First Carolina Financial Services, Inc.",banks,Banks,NYSE,377,$300M-$1B,191,yes,1816804,,,,False,Duet (mid/small financials lane),claimed
 G-0665,CTNM,"Contineum Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,376,$300M-$1B,46,no,3055682,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0666,MTLS,MATERIALISE NV,software,Software,Nasdaq,373,$300M-$1B,321,yes,404737,,,,True,Duet tech large,done: Too hard
 G-0667,LAW,"CS Disco, Inc.",software,Software,NYSE,370,$300M-$1B,172,no,2407022,,,,False,Duet tech large,done: Too hard
 G-0668,STLN,"Starling Oncology, Inc.",healthcare_services,Physician and outpatient services,Nasdaq,370,$300M-$1B,620,no,10831850,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0669,CCAP,"Crescent Capital BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,367,$300M-$1B,152,no,2438505,,,,False,Duet,open
+G-0669,CCAP,"Crescent Capital BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,367,$300M-$1B,152,no,2438505,,,,False,Duet (mid/small financials lane),claimed
 G-0670,ZKH,ZKH Group Ltd,retail,Home improvement retail,NYSE,365,$300M-$1B,"1,477",yes,462905,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
-G-0671,RBB,RBB Bancorp,banks,Banks,Nasdaq,362,$300M-$1B,136,yes,2162346,,,,False,Duet,open
+G-0671,RBB,RBB Bancorp,banks,Banks,Nasdaq,362,$300M-$1B,136,yes,2162346,,,,False,Duet (mid/small financials lane),claimed
 G-0672,JXG,JX Luxventure Group Inc.,business_services,Industrial and other distribution,Nasdaq,360,$300M-$1B,161,no,99204,,,,True,Duet,"done (HC small lane, Too hard)"
-G-0673,WDH,Waterdrop Inc.,insurance,Insurance brokers,NYSE,359,$300M-$1B,813,yes,247437,,,,True,Duet,open
-G-0674,PLBC,PLUMAS BANCORP,banks,Consumer and commercial lenders,Nasdaq,356,$300M-$1B,115,yes,7233393,,,,False,Duet,open
+G-0673,WDH,Waterdrop Inc.,insurance,Insurance brokers,NYSE,359,$300M-$1B,813,yes,247437,,,,True,Duet (mid/small financials lane),claimed
+G-0674,PLBC,PLUMAS BANCORP,banks,Consumer and commercial lenders,Nasdaq,356,$300M-$1B,115,yes,7233393,,,,False,Duet (mid/small financials lane),claimed
 G-0675,CV,"CapsoVision, Inc",medical_devices,Medical devices and supplies,Nasdaq,355,$300M-$1B,14,no,961357,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0676,TMCI,"TREACE MEDICAL CONCEPTS, INC.",medical_devices,Medical devices and supplies,Nasdaq,355,$300M-$1B,203,no,3041031,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0677,NECB,"NorthEast Community Bancorp, Inc./MD/",banks,Banks,Nasdaq,355,$300M-$1B,103,yes,1934295,,,,False,Duet,open
+G-0677,NECB,"NorthEast Community Bancorp, Inc./MD/",banks,Banks,Nasdaq,355,$300M-$1B,103,yes,1934295,,,,False,Duet (mid/small financials lane),claimed
 G-0678,RLMD,"RELMADA THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,353,$300M-$1B,,no,5829412,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0679,FNLC,"First Bancorp, Inc /ME/",banks,Banks,Nasdaq,352,$300M-$1B,104,yes,1061042,,,,False,Duet,open
+G-0679,FNLC,"First Bancorp, Inc /ME/",banks,Banks,Nasdaq,352,$300M-$1B,104,yes,1061042,,,,False,Duet (mid/small financials lane),claimed
 G-0680,VMD,"VIEMED HEALTHCARE, INC.",healthcare_services,Home health and other health services,Nasdaq,352,$300M-$1B,309,yes,1857485,,,,False,Duet,"done (HC small lane, Watch $3.72)"
 G-0681,CVEO,Civeo Corp,restaurants_leisure,Hotels and casinos,NYSE,352,$300M-$1B,707,no,2652398,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0682,PPHC,"Public Policy Holding Company, Inc.",business_services,Management consulting and services,Nasdaq,349,$300M-$1B,158,no,1617982,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0683,NACB,"National Capital Bancorp, Inc.",banks,Banks,Nasdaq,349,$300M-$1B,,,388385,yes,,,False,Duet tech large,done: Too hard
-G-0684,PCB,PCB BANCORP,banks,Banks,Nasdaq,348,$300M-$1B,122,yes,1491384,,,,False,Duet,open
-G-0685,AVBH,"Avidbank Holdings, Inc.",banks,Banks,Nasdaq,347,$300M-$1B,115,yes,2229570,,,,False,Duet,open
+G-0684,PCB,PCB BANCORP,banks,Banks,Nasdaq,348,$300M-$1B,122,yes,1491384,,,,False,Duet (mid/small financials lane),claimed
+G-0685,AVBH,"Avidbank Holdings, Inc.",banks,Banks,Nasdaq,347,$300M-$1B,115,yes,2229570,,,,False,Duet (mid/small financials lane),claimed
 G-0686,BRUN,Boost Run Inc.,it_services,IT services and systems,Nasdaq,347,$300M-$1B,,no,15603285,yes,,,False,Duet tech large,done: Too hard
-G-0687,NOAH,NOAH HOLDINGS LTD,asset_managers_brokers,Asset managers,NYSE,347,$300M-$1B,184,yes,2233875,,,,True,Duet,open
+G-0687,NOAH,NOAH HOLDINGS LTD,asset_managers_brokers,Asset managers,NYSE,347,$300M-$1B,184,yes,2233875,,,,True,Duet (mid/small financials lane),claimed
 G-0688,EVMN,"Evommune, Inc.",pharma_biotech,Pharma and biotech,NYSE,344,$300M-$1B,7,no,3116735,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0689,EGG,ENIGMATIG LTD,business_services,Management consulting and services,NYSE,344,$300M-$1B,1,no,6020199,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0690,ASUR,ASURE SOFTWARE INC,it_services,IT services and systems,Nasdaq,342,$300M-$1B,166,no,2835517,,,,False,Duet tech large,done: Too hard
-G-0691,CZFS,CITIZENS FINANCIAL SERVICES INC,banks,Banks,Nasdaq,342,$300M-$1B,121,yes,1874609,,,,False,Duet,open
-G-0692,BRBI,BRBI BR Partners S.A.,banks,Specialty and consumer finance,Nasdaq,337,$300M-$1B,311,yes,29300,,,thin trading ~$29K/day,True,Duet,open
-G-0693,FDBC,FIDELITY D & D BANCORP INC,banks,Banks,Nasdaq,337,$300M-$1B,103,yes,837770,,,,False,Duet,open
-G-0694,ISTR,Investar Holding Corp,banks,Banks,Nasdaq,336,$300M-$1B,132,yes,3066732,,,,False,Duet,open
+G-0691,CZFS,CITIZENS FINANCIAL SERVICES INC,banks,Banks,Nasdaq,342,$300M-$1B,121,yes,1874609,,,,False,Duet (mid/small financials lane),claimed
+G-0692,BRBI,BRBI BR Partners S.A.,banks,Specialty and consumer finance,Nasdaq,337,$300M-$1B,311,yes,29300,,,thin trading ~$29K/day,True,Duet (mid/small financials lane),claimed
+G-0693,FDBC,FIDELITY D & D BANCORP INC,banks,Banks,Nasdaq,337,$300M-$1B,103,yes,837770,,,,False,Duet (mid/small financials lane),claimed
+G-0694,ISTR,Investar Holding Corp,banks,Banks,Nasdaq,336,$300M-$1B,132,yes,3066732,,,,False,Duet (mid/small financials lane),claimed
 G-0695,CASK,"SEMPREON, INC",business_services,Industrial and other distribution,Nasdaq,335,$300M-$1B,487,no,3162671,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0696,CBNA,CHAIN BRIDGE BANCORP INC,banks,Banks,NYSE,334,$300M-$1B,75,yes,2684254,,,,False,Duet,open
+G-0696,CBNA,CHAIN BRIDGE BANCORP INC,banks,Banks,NYSE,334,$300M-$1B,75,yes,2684254,,,,False,Duet (mid/small financials lane),claimed
 G-0697,IPSC,"Century Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,333,$300M-$1B,178,no,1530740,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0698,ZJYL,Jin Medical International Ltd.,medical_devices,Medical devices and supplies,Nasdaq,333,$300M-$1B,207,yes,246121,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0699,QNC,Quantum eMotion Corp,software,Software,NYSE,330,$300M-$1B,0,no,5810094,yes,,,True,Duet tech large,done: Too hard
-G-0700,FRPH,"FRP HOLDINGS, INC.",real_estate,Real estate services and developers,Nasdaq,328,$300M-$1B,44,no,2344770,,,,False,Duet,open
+G-0700,FRPH,"FRP HOLDINGS, INC.",real_estate,Real estate services and developers,Nasdaq,328,$300M-$1B,44,no,2344770,,,,False,Duet (mid/small financials lane),claimed
 G-0701,PRLD,Prelude Therapeutics Inc,pharma_biotech,Pharma and biotech,Nasdaq,328,$300M-$1B,22,no,2444940,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0702,PKBK,"PARKE BANCORP, INC.",banks,Banks,Nasdaq,328,$300M-$1B,94,yes,1454246,,,,False,Duet,open
+G-0702,PKBK,"PARKE BANCORP, INC.",banks,Banks,Nasdaq,328,$300M-$1B,94,yes,1454246,,,,False,Duet (mid/small financials lane),claimed
 G-0703,BALY,Bally's Corp,restaurants_leisure,Hotels and casinos,NYSE,328,$300M-$1B,"3,196",no,697610,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-0704,CHMG,CHEMUNG FINANCIAL CORP,banks,Banks,Nasdaq,328,$300M-$1B,124,yes,2926405,,,,False,Duet,open
-G-0705,NWFL,NORWOOD FINANCIAL CORP,banks,Banks,Nasdaq,328,$300M-$1B,111,yes,2348744,,,,False,Duet,open
+G-0704,CHMG,CHEMUNG FINANCIAL CORP,banks,Banks,Nasdaq,328,$300M-$1B,124,yes,2926405,,,,False,Duet (mid/small financials lane),claimed
+G-0705,NWFL,NORWOOD FINANCIAL CORP,banks,Banks,Nasdaq,328,$300M-$1B,111,yes,2348744,,,,False,Duet (mid/small financials lane),claimed
 G-0706,SHOE,SHOE STATION GROUP INC,retail,Apparel retail,Nasdaq,327,$300M-$1B,"1,089",no,14165934,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0707,DRUG,BRIGHT MINDS BIOSCIENCES INC.,pharma_biotech,Pharma and biotech,Nasdaq,326,$300M-$1B,,no,6791673,yes,,,True,Duet,"done (HC small lane, Too hard)"
 G-0708,ZH,Zhihu Inc.,business_services,"Business services (payments, security, other)",NYSE,324,$300M-$1B,548,no,1067394,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0709,TJGC,TJGC GROUP Ltd,media_entertainment,Advertising agencies,Nasdaq,322,$300M-$1B,7,no,3110675,,,,True,Duet tech large,done: Too hard
-G-0710,TSBK,TIMBERLAND BANCORP INC,banks,Banks,Nasdaq,320,$300M-$1B,87,yes,1717920,,,,False,Duet,open
+G-0710,TSBK,TIMBERLAND BANCORP INC,banks,Banks,Nasdaq,320,$300M-$1B,87,yes,1717920,,,,False,Duet (mid/small financials lane),claimed
 G-0711,KYTX,"Kyverna Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,319,$300M-$1B,,no,6871957,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0712,SMTI,Sanara MedTech Inc.,medical_devices,Medical devices and supplies,Nasdaq,318,$300M-$1B,112,no,1217332,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0713,ABTC,American Bitcoin Corp.,banks,Specialty and consumer finance,Nasdaq,318,$300M-$1B,271,no,7840524,,,,False,Duet,open
-G-0714,CD,Chaince Digital Holdings Inc.,banks,Specialty and consumer finance,Nasdaq,316,$300M-$1B,"1,002",no,3518201,,,,False,Duet,open
+G-0713,ABTC,American Bitcoin Corp.,banks,Specialty and consumer finance,Nasdaq,318,$300M-$1B,271,no,7840524,,,,False,Duet (mid/small financials lane),claimed
+G-0714,CD,Chaince Digital Holdings Inc.,banks,Specialty and consumer finance,Nasdaq,316,$300M-$1B,"1,002",no,3518201,,,,False,Duet (mid/small financials lane),claimed
 G-0715,VNDA,Vanda Pharmaceuticals Inc.,pharma_biotech,Pharma and biotech,Nasdaq,315,$300M-$1B,229,no,19549490,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0716,POWW,Outdoor Holding Co,business_services,"Business services (payments, security, other)",Nasdaq,315,$300M-$1B,55,yes,3604738,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0717,FRST,Primis Financial Corp.,banks,Banks,Nasdaq,315,$300M-$1B,232,yes,2122063,,,,False,Duet,open
+G-0717,FRST,Primis Financial Corp.,banks,Banks,Nasdaq,315,$300M-$1B,232,yes,2122063,,,,False,Duet (mid/small financials lane),claimed
 G-0718,MTC,"MMTEC, INC.",asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,315,$300M-$1B,1,no,105098,yes,,,True,Duet tech large,done: Too hard
 G-0719,QTTB,Q32 Bio Inc.,pharma_biotech,Pharma and biotech,Nasdaq,312,$300M-$1B,54,yes,5384327,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0720,RPAY,Repay Holdings Corp,payments,Payment processors and fintech,Nasdaq,312,$300M-$1B,421,no,2421882,,,,False,Duet tech large,done: Too hard
 G-0721,ALOY,REALLOYS INC.,materials,Metals mining,Nasdaq,312,$300M-$1B,3,no,6645250,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0722,HCKT,"HACKETT GROUP, INC.",business_services,Management consulting and services,Nasdaq,312,$300M-$1B,284,yes,2973302,,,,False,Duet,"done (HC small lane, Watch $3.09)"
 G-0723,SUJA,"SUJA LIFE, INC.",beverages,Beverages,Nasdaq,311,$300M-$1B,357,no,1218372,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0724,USCB,"USCB FINANCIAL HOLDINGS, INC.",banks,Banks,Nasdaq,310,$300M-$1B,99,yes,2169892,,,,False,Duet,open
+G-0724,USCB,"USCB FINANCIAL HOLDINGS, INC.",banks,Banks,Nasdaq,310,$300M-$1B,99,yes,2169892,,,,False,Duet (mid/small financials lane),claimed
 G-0725,ANNX,"Annexon, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,310,$300M-$1B,,no,22078421,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0726,NPCE,NeuroPace Inc,medical_devices,Medical devices and supplies,Nasdaq,309,$300M-$1B,95,no,3298723,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0727,NAUT,"Nautilus Biotechnology, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,309,$300M-$1B,0,no,6394678,yes,,,False,Duet tech large,done: Too hard
@@ -731,11 +731,11 @@ G-0729,JLHL,Julong Holding Ltd,business_services,Engineering and construction se
 G-0730,VCRE,Vicore Pharma Holding AB,pharma_biotech,Pharma and biotech,Nasdaq,307,$300M-$1B,0,no,45998,yes,,thin trading ~$46K/day,False,Duet,"done (HC small lane, Too hard)"
 G-0731,PLX,"Protalix BioTherapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,306,$300M-$1B,87,yes,4363372,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0732,FRD,FRIEDMAN INDUSTRIES INC,materials,Steel and primary metals,Nasdaq,306,$300M-$1B,886,yes,1579428,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-0733,BRBS,"BLUE RIDGE BANKSHARES, INC.",banks,Banks,NYSE,305,$300M-$1B,79,no,965093,,,,False,Duet,open
+G-0733,BRBS,"BLUE RIDGE BANKSHARES, INC.",banks,Banks,NYSE,305,$300M-$1B,79,no,965093,,,,False,Duet (mid/small financials lane),claimed
 G-0734,AVIR,"Atea Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,305,$300M-$1B,217,no,1440995,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0735,SMRT,"SmartRent, Inc.",it_services,IT services and systems,NYSE,305,$300M-$1B,157,no,2592552,,,,False,Duet tech large,done: Too hard
-G-0736,CFFI,C & F FINANCIAL CORP,banks,Banks,Nasdaq,301,$300M-$1B,151,yes,3387226,,,,False,Duet,open
-G-0737,FSBW,"FS Bancorp, Inc.",banks,Banks,Nasdaq,301,$300M-$1B,159,yes,1656744,,,,False,Duet,open
+G-0736,CFFI,C & F FINANCIAL CORP,banks,Banks,Nasdaq,301,$300M-$1B,151,yes,3387226,,,,False,Duet (mid/small financials lane),claimed
+G-0737,FSBW,"FS Bancorp, Inc.",banks,Banks,Nasdaq,301,$300M-$1B,159,yes,1656744,,,,False,Duet (mid/small financials lane),claimed
 G-0738,INFU,"InfuSystem Holdings, Inc",medical_devices,Medical devices and supplies,NYSE,301,$300M-$1B,144,yes,2419620,,,,False,Duet,"done (HC small lane, Watch $3.80)"
 G-0739,SNDL,SNDL Inc.,pharma_biotech,Pharma and biotech,Nasdaq,299,under $300M,639,no,1774216,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0740,TWI,TITAN INTERNATIONAL INC,materials,Steel and primary metals,NYSE,299,under $300M,"1,737",no,3078513,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
@@ -1618,20 +1618,20 @@ G-1616,BLIV,BeLive Holdings,it_services,IT services and systems,Nasdaq,33,under 
 G-1617,HHS,HARTE HANKS INC,business_services,Equipment rental and business services,Nasdaq,33,under $300M,155,no,616181,,,losing money,False,Duet tech large,done: Too hard
 G-1618,ANGH,Anghami Inc,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,33,under $300M,99,no,14393,,,losing money; thin trading ~$14K/day,True,Duet,done: Too hard (loss-making)
 G-1619,MYO,"MYOMO, INC.",medical_devices,Medical devices and supplies,NYSE,32,under $300M,46,no,190089,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1620,RAVE,"RAVE RESTAURANT GROUP, INC.",business_services,Industrial and other distribution,Nasdaq,32,under $300M,13,yes,116208,,pass,buybacks -3%/yr; insiders 7%,False,Duet tech large,claimed
+G-1620,RAVE,"RAVE RESTAURANT GROUP, INC.",business_services,Industrial and other distribution,Nasdaq,32,under $300M,13,yes,116208,,pass,buybacks -3%/yr; insiders 7%,False,Duet tech large,done: Watch buy 2.42
 G-1621,CVV,CVD EQUIPMENT CORP,industrial_machinery,Industrial machinery,Nasdaq,32,under $300M,10,yes,181371,,pass,insiders 22%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1622,SRTS,"Sensus Healthcare, Inc.",medical_devices,Medical devices and supplies,Nasdaq,32,under $300M,17,no,253022,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1623,ADBT,"Advasa Holdings, Inc.",software,Software,Nasdaq,32,under $300M,20,no,141498,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-1624,PLRX,"PLIANT THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,32,under $300M,2,no,384356,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1625,IPWR,Ideal Power Inc.,semiconductors,Semiconductors,Nasdaq,32,under $300M,0,no,205381,yes,,,False,Duet tech large,done: Too hard
-G-1626,LFS,"LEIFRAS Co., Ltd.",business_services,Education,Nasdaq,32,under $300M,76,yes,29071,,pass,insiders 29%; data gaps: currency JPY; thin trading ~$29K/day,True,Duet tech large,claimed
+G-1626,LFS,"LEIFRAS Co., Ltd.",business_services,Education,Nasdaq,32,under $300M,76,yes,29071,,pass,insiders 29%; data gaps: currency JPY; thin trading ~$29K/day,True,Duet tech large,done: Watch buy 1.18
 G-1627,USEA,United Maritime Corp,transportation,Water transport,Nasdaq,32,under $300M,36,no,580209,,,losing money,True,Duet tech large,done: Too hard
 G-1628,ARBE,Arbe Robotics Ltd.,it_services,IT services and systems,Nasdaq,32,under $300M,2,no,261229,,,losing money,True,Duet,"done: Too hard (loss-making, under $1)"
 G-1629,BZAI,"Blaize Holdings, Inc.",semiconductors,Semiconductors,Nasdaq,32,under $300M,51,no,17186904,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-1630,XPL,SOLITARIO RESOURCES CORP.,materials,Metals mining,NYSE,31,under $300M,0,no,45926,yes,,thin trading ~$46K/day,False,Duet tech large,done: Too hard
 G-1631,CRBU,"Caribou Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,31,under $300M,9,no,770624,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1632,IXHL,Incannex Healthcare Inc.,pharma_biotech,Pharma and biotech,Nasdaq,31,under $300M,0,no,345135,yes,,,False,Duet tech large,done: Too hard
-G-1633,EHLD,Euroholdings Ltd.,transportation,Water transport,Nasdaq,31,under $300M,24,yes,26923,,pass,insiders 4%; thin trading ~$27K/day,True,Duet tech large,claimed
+G-1633,EHLD,Euroholdings Ltd.,transportation,Water transport,Nasdaq,31,under $300M,24,yes,26923,,pass,insiders 4%; thin trading ~$27K/day,True,Duet tech large,done: Watch buy 3.49
 G-1634,CMTL,COMTECH TELECOMMUNICATIONS CORP /DE/,tech_hardware,Communications equipment,Nasdaq,31,under $300M,278,no,239956,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
 G-1635,EDSA,"Edesa Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,31,under $300M,0,no,340306,yes,,,False,Duet tech large,done: Too hard
 G-1636,TYGO,"TIGO ENERGY, INC.",semiconductors,Semiconductors,Nasdaq,31,under $300M,105,yes,515856,,pass,insiders 17%,False,Duet,done: Too hard (operating losses; profit from a one-off asset sale; price under $1)

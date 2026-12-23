@@ -3834,3 +3834,17 @@ Bitcoin miner losing money (last 12 months about -$1.23 a share); price $4.57, d
 ## 2026-12-23 — PAL — Too hard (Duet, gap queue micro-cap)
 - PAL: Too hard. Losing money, acquisition financed with convertible bonds.
 - Revisit: after a year of operating profit.
+- 2026-12-23 (Duet, consumer large lane, gap queue) DSWL second look: buy cut $3.01 -> $2.57 vs $2.83 (about half the cash is in mainland China, listed shares haircut 15%, PFIC tax, related-party section not read; MOS 45%).
+
+## 2026-12-23 — Money-losing micro-caps, industrials/materials/energy/utilities (gap queue, Duet IMS lane)
+- 22 open rows checked for losses and dilution first. 21 Too hard (losses, dilution, negative equity, restructuring; EMP is a bond, MAGH trading halted).
+- VIRC (Virco) has profit in each of the last four fiscal years, so it got a full value: Watch, buy $3.31 ($4.74, ~10%/yr). Revenue history and capex not pulled.
+## 2026-12-23 — WTBA — Watch at $12.33 (Duet gap queue)
+- P/B on 12% sustainable ROE; about 2.9% a year at $24.77.
+## 2026-12-23 — CBK — Watch at $19.25 (Duet gap queue)
+- P/B on 12% sustainable ROE; about 9.8% a year at $29.58.
+## 2026-12-23 — ITIC — Watch at $141.26 (Duet gap queue)
+- P/B on 12% sustainable ROE; about 9.4% a year at $222.68.
+## 2026-12-23 — GBC, CSHR — Too hard (Duet gap queue)
+## 2026-12-23 — PBFS (Pioneer Bancorp) — Rejected (Duet gap queue)
+- ROE about 6% (net income $20M in 2025 on about $320M of equity, Webull) for a mutual holding company savings bank priced at 1.3x book: returns below the cost of equity.
