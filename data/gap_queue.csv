@@ -231,7 +231,7 @@ G-0229,ETON,"Eton Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-0230,FORTY,FORMULA SYSTEMS (1985) LTD,it_services,IT services,Nasdaq,"1,984",over $1B,"2,926",yes,,,,,True,Duet tech large,done: Too hard
 G-0231,ESTA,ESTABLISHMENT LABS HOLDINGS INC.,medical_devices,Medical devices and supplies,Nasdaq,"1,971",over $1B,264,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0232,AUPH,Aurinia Pharmaceuticals Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,964",over $1B,322,yes,,,,,False,Duet,"done (HC small lane, Watch $9.10)"
-G-0233,CDLR,Cadeler plc,transportation,Water transport,NYSE,"1,944",over $1B,,,,yes,,,False,Duet tech large,claimed
+G-0233,CDLR,Cadeler plc,transportation,Water transport,NYSE,"1,944",over $1B,,,,yes,,,False,Duet tech large,done: Too hard
 G-0234,RARE,Ultragenyx Pharmaceutical Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,942",over $1B,730,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0235,BHVN,Biohaven Ltd.,pharma_biotech,Pharma and biotech,NYSE,"1,941",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0236,NUVB,Nuvation Bio Inc.,pharma_biotech,Pharma and biotech,NYSE,"1,915",over $1B,201,no,,,,,False,Duet,"done (HC small lane, Too hard)"

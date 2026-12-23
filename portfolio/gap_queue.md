@@ -242,7 +242,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0230 | FORTY | FORMULA SYSTEMS (1985) LTD | it_services | 1,984 | 2,926 | yes |  |  |  |  | Duet tech large | done: Too hard |
 | G-0231 | ESTA | ESTABLISHMENT LABS HOLDINGS INC. | medical_devices | 1,971 | 264 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0232 | AUPH | Aurinia Pharmaceuticals Inc. | pharma_biotech | 1,964 | 322 | yes |  |  |  |  | Duet | done (HC small lane, Watch $9.10) |
-| G-0233 | CDLR | Cadeler plc | transportation | 1,944 |  |  |  | yes |  |  | Duet tech large | claimed |
+| G-0233 | CDLR | Cadeler plc | transportation | 1,944 |  |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-0234 | RARE | Ultragenyx Pharmaceutical Inc. | pharma_biotech | 1,942 | 730 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0235 | BHVN | Biohaven Ltd. | pharma_biotech | 1,941 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0236 | NUVB | Nuvation Bio Inc. | pharma_biotech | 1,915 | 201 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |

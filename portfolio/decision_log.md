@@ -1926,3 +1926,8 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 ## 2026-12-23 — HUBC — Too hard (Duet, gap queue micro-cap)
 - HUBC: Too hard. Loss-making (TTM EPS $-119,787,000.00); price down from a $4,200,000.00 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
 - Revisit: after a year of operating profit.
+
+## 2026-12-23 — CDLR — Too hard (Duet tech large, gap queue)
+- CDLR: Too hard (unpredictable cash flow). Cadeler (offshore wind turbine and foundation installation ships, redomiciled to Cadeler plc Nov 2026): 9M 2026 revenue EUR 663M (+94%), EBITDA EUR 321M, profit EUR 143M.
+- Revisit: after the newbuild program ends and a full year of free cash flow, with the 20-F net debt and share count.
+
