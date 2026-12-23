@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SIGA"
+name: "SIGA Technologies, Inc."
+industry: "pharma_biotech"
+type: operating
+status: too_hard
+too_hard_reason: "unpredictable cash flow: one drug (TPOXX for smallpox) sold almost only to governments in large, irregular orders; the US contract (BARDA-19C) is fully delivered and no new US award is in hand. Values below are what-if only."
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet; Q3 2026 results coverage (Earnings Whispers via finviz, Nov 2026); Webull price 2026-12-23."
+notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-0913). 9M 2026 revenue $48.6M (vs $90.8M), Q3 revenue $1.3M, Q3 loss $2.9M. Cash $116M, no debt, inventory $41.6M. $0.60 special dividend paid April 2026. Canada orders: DND up to ~$15M (deliveries from 2027) and PHAC up to $47M (Dec 2026 headline)."
+
+market:
+  price: 2.825
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 71.9
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 116.4
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 26.7, net_income: -7.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 125.0, net_income: 56.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 133.7, net_income: 69.5, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 110.8, net_income: 33.9, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 139.9, net_income: 68.1, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 138.7, net_income: 59.2, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 94.6, net_income: 23.3, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 20     # WHAT-IF ONLY [Inference]: about a third of the 2020-2025 average operating profit (~$65M) after tax,
+                                    # if governments keep reordering at a slower pace; today there is no US contract.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
