@@ -2171,3 +2171,7 @@ Wealth-management platform with thin margins (gross margin about 19%); profits s
 
 ## 2026-12-23 — YRD (Yiren Digital): Too hard (Duet, gap queue financial micro-caps)
 Chinese online lender losing money in the last 12 months; price $0.30 vs book $11.54 a share (ADS data may not match); trading ~$57K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ALIT — Too hard (Duet, gap queue micro-cap)
+- ALIT: Too hard. Heavy debt after a $3.2B write-down.
+- Revisit: after two years of profit with debt falling.
