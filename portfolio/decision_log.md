@@ -2036,3 +2036,6 @@ Losing money; 52-week high $109.60 vs $2.36 now. Source: Webull snapshot and sta
 
 ## 2026-12-23 — AMTD (AMTD IDEA Group): Too hard (Duet, gap queue financial micro-caps)
 Hong Kong group; per-share data broken, balance sheet stale (2020); share count up about 22% a year. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BNKK (BONK, Inc.): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money; price $0.82, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
