@@ -1162,7 +1162,7 @@ G-1160,KLXE,"KLX Energy Services Holdings, Inc.",energy,Oilfield services,Nasdaq
 G-1161,MF,MindForge Inc.,internet_platforms,Internet platforms and data processing,Nasdaq,111,under $300M,26,no,371345,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1162,SFBC,"Sound Financial Bancorp, Inc.",banks,Banks,Nasdaq,111,under $300M,41,yes,93883,,pass,insiders 9%,False,Duet,claimed
 G-1163,SLSN,"SOLESENCE, INC.",food_household,Household and personal products,Nasdaq,111,under $300M,61,yes,963590,,fail,dilution 14%/yr; insiders 55%,False,Duet,"done (HC small lane, Too hard)"
-G-1164,ACNT,ASCENT INDUSTRIES CO.,materials,Chemicals,Nasdaq,111,under $300M,91,no,392492,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1164,ACNT,ASCENT INDUSTRIES CO.,materials,Chemicals,Nasdaq,111,under $300M,91,no,392492,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1165,PBHC,"Pathfinder Bancorp, Inc.",banks,Banks,Nasdaq,110,under $300M,47,yes,40670,,pass,insiders 26%,False,Duet,claimed
 G-1166,RSSS,"Research Solutions, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,110,under $300M,50,yes,3323459,,pass,insiders 20%,False,Duet,claimed (HC small lane)
 G-1167,OCC,OPTICAL CABLE CORP,materials,Steel and primary metals,Nasdaq,109,under $300M,97,yes,6802749,,pass,insiders 29%,False,Duet,"done (consumer large lane, 2026-12-23)"
