@@ -2772,3 +2772,6 @@ Small mutual fund manager (Hennessy Funds, $3.96B of assets) with $38M of net ca
 
 ## 2026-12-23 — BMHL (Bluemount Holdings): Too hard (Duet, gap queue financial micro-caps)
 Hong Kong financial firm; Webull has no balance sheet; only ~1.1M of 25.5M shares trade; trading ~$6K a day; P/E about 82. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CNTN (Canton Strategic Holdings): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money on about $5M of revenue; price $1.26, down from $5.83. Source: Webull snapshot and statements, Dec 23.
