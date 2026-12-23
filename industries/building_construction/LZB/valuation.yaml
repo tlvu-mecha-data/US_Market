@@ -18,7 +18,7 @@ market:
   price: 22.23  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
-  diluted_shares_m: 39.4   # 39.4M shares out at Oct 2026; Q2 FY2027 diluted average 39.8M
+  diluted_shares_m: 39.0   # 39.4M shares out at Oct 2026; Q2 FY2027 diluted average 39.8M
 
 balance_sheet:
   period: "Q2 FY2027 (24 Oct 2026)"
@@ -40,9 +40,8 @@ history:
   - {year: 2026, revenue: 2127, net_income: 102, dividends: 38, buybacks_net: 51, equity_end: 1050, d_and_a: 47, capex: 76, sbc: , interest_expense: 0, other_adjustments: 17}
 
 assumptions:
-  normalized_owner_earnings: 90    # UNLEVERED [Inference]. Operating profit before one-off charges ~$130M (TTM $129M, FY2026 $147M)
-                                   # x 0.75 tax = ~$97M, + D&A ~$48M - capex ~$60M (FY2026 $76M incl. new stores) (SBC ~$15M already inside operating profit; was deducted twice, corrected 2026-12-22).
-                                   # Interest income on cash (~$11M a year) left out (cash counted in EV).
+  normalized_owner_earnings: 82    # UNLEVERED [Inference]. Second look 2026-12-23: operating profit before one-off charges normalized cut to ~$125M (was ~$130M):
+                                   # H1 FY2027 ~$41M vs ~$58M a year earlier (-29%), and plant-closure charges come every year. x 0.75 tax = ~$94M + D&A ~$48M - capex ~$60M. SBC inside operating profit.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

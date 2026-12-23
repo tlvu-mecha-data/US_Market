@@ -101,3 +101,17 @@ further margin loss. Review on Q4 2026 results (~early Feb 2027): 2027 guide, gr
 ## Filing check (2026-12-22)
 - Starting figure: GAAP EBIT (gross margin less operating expenses, from the company's FY2026 guidance in the Q3 2026 8-K, Oct 23 2026), which already includes stock pay, but ~$22M of stock pay was then subtracted again. Corrected: owner earnings $400M -> $422M. Interest earned on cash and investments is below EBIT, so it is not double counted. Webull FY2025: operating income $459.8M, net income $384.8M, diluted shares 217.8M (205.3M outstanding Q3 2026), no debt.
 - **Buy price changed from $18.09 to $18.98** (intrinsic $31.11; ~19%/yr at $19.60, about 3% above the buy price).
+
+## Second look (2026-12-23)
+
+Outcome: **Watch**, buy price **$18.98** stands (Dec 22 close $19.69, 3.7% above; ~18.8% a year at today's price).
+
+- **Newest 10-Q (Q3 2026, filed Nov 6)** [Fact: Webull statements; Reference: Benzinga]:
+  - Sales $647.7M (-1%). Automotive $552.5M (-4%): weaker Europe, Japan, Korea and China, a lost Volkswagen program, and delayed North American launches. Premium audio (VOXX) +27%.
+  - Gross margin 33.4% vs 34.4% (precious metals costs). Operating income $115.1M; EPS $0.43 (adjusted $0.47).
+  - FY2026 guide narrowed to ~$2.65B sales, gross margin 34-34.5% (implies ~33% in Q4). FY2027 sales guide $2.8-2.9B kept.
+- **Buybacks**: shares out fell from 210.7M to 205.3M in Q3 [Fact: Webull]; 11.6M shares for $270M so far in 2026. No debt; cash and investments ~$379M.
+- **Insiders** [Fact: Webull Form 4 list]: no open-market buys or sales in the last 90 days. The last sale was a director's 5,939 shares at $22.98 (May 2026).
+- **Analysts** [Reference]: Goldman cut to Sell ($20) on Oct 6; Deutsche Bank started at Hold ($22) on Dec 15.
+- **Biggest risk** [Inference]: car-mirror profits are flat to down, and margins keep slipping on metal costs and a weaker mix, while growth depends on new products and the VOXX audio business.
+- **Why the buy price stands**: TTM operating profit is $494M against ~$505M assumed (2% gap), and the 2027 sales guide was kept. If gross margin stays near 33%, owner earnings fall ~6% and the buy price would be about $18.

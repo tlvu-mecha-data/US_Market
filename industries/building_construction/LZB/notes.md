@@ -6,3 +6,6 @@
 
 - 2026-12-22 filing check: - Starting figure: GAAP operating profit before one-off charges (FY2026 adjusted operating income $150.7M adds back only goodwill impairment, restructuring, purchase accounting and a sale-leaseback ga
 - 2026-12-23: Claude Doc made: https://claude.ai/artifact/QUG5g1gnUaem7pXn1JmztZ
+
+## 2026-12-23 second look (Duet)
+- Read: newest 10-Q (Webull statements; ETD and LZB 10-Qs on sec.gov), news since Sep 23 (Webull/Benzinga, web), Webull insider list, buybacks. Result in research.md 'Second look (2026-12-23)'.

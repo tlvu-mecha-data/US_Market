@@ -7,7 +7,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch (at buy price)** |
 | Intrinsic value (USD/share) | $23.02 (normalized over the cycle) |
-| Buy price (USD/share) | **$14.44** (20%/yr price; 30% margin of safety gives $16.12) |
+| Buy price (USD/share) | **$12.68 (second look 2026-12-23; was $14.44)** (20%/yr price; 30% margin of safety gives $16.12) |
 | Price | $13.34 (Webull close 2026-12-21), ~2% below buy price, ~20.6%/yr expected on normalized earnings |
 | Downside case | if owner earnings stay at today's level (~$28M): 20%/yr price ~$10.63, ~12%/yr from $13.34 |
 | Risk / margin of safety | Medium / 30% |
@@ -79,3 +79,15 @@ It keeps little: FY2021-FY2026 profit $425M, dividends ~$283M, small buybacks, s
 - Cash-flow cross-check [Inference]: operating cash flow $52.5M (FY2026), $61.7M (FY2025), $80.2M (FY2024) (Webull); less capex ~$11M, stock pay ~$2M (non-cash items $34.5M are mostly $32.7M of non-cash lease cost; TODO: need 10-K for the exact figure) and ~$6M after-tax interest on cash = ~$34M on FY2026 alone, ~$46M on the 3-year average. Those give buy prices of $12.39 and $15.90; the $41M used gives **$14.44, which holds**. At $13.34 the stock is below that only if profit recovers toward the 3-year average; on FY2026 cash flow alone it is ~8% above $12.39.
 
 Plain-English write-up for Murphy (Claude Doc, 2026-12-23): https://claude.ai/artifact/WVsjL1BKoGmqpzWU1W2HKw
+
+## Second look (2026-12-23)
+
+Outcome: **Watch**, buy price cut from $14.44 to **$12.68** (Dec 22 close $13.39, 5.6% above; ~18% a year at today's price).
+
+- **Newest 10-Q (Q1 FY2027, quarter to Sep 30, 2026, filed Nov 9)** [Fact: 10-Q]: sales $129.6M vs $147.0M (-11.8%); gross margin ~59.7% vs 61.4%; operating income $1.6M vs $10.0M; EPS $0.07 vs $0.41. Dividends paid $92.2M (the $3.25 special plus the regular); no buybacks. Cash $92.2M after selling all $115M of Treasuries; no bank debt; the $125M credit line ends Jan 26, 2027 and is being extended.
+- **Regular dividend** [Fact: Webull dividend per share]: $0.20 for the quarter vs $0.39 before.
+- **Board fight** [Reference: Boardroom Alpha, Forbes, Nov 2026]: at the Nov 4 annual meeting holders did not re-elect Farooq Kathwari (CEO since 1988). Doug Bergeron (~5%) won three of five seats (Bergeron, Kristine Miller, Stephen Oblak). Bergeron proposed Stefanie Tsen Ward as interim CEO. Proxy costs $1.3M in Q1 [Fact: 10-Q]; Kathwari severance could be ~$4.3M [Reference].
+- **Insiders** [Fact: Webull Form 4 list]: open-market buys by new directors in December: Oblak 5,000 at $14.16 (Dec 10), Lindsay O'Reilly 5,000 at $14.40 (Dec 8), Adam Treanor 1,750 at $14.50 (Dec 9). Small (~$170K), but buyers, not sellers.
+- **Stock**: fell from ~$20 in early November to $13.39 (-33%).
+- **Biggest risk** [Inference]: the business is shrinking (sales down six years running and -12% last quarter) while a new board and new CEO change the plan. Operating profit may not come back to the old level.
+- **What changed in the valuation**: operating profit normalized at ~$45M (FY2026 level) instead of ~$55M, so owner earnings $35M instead of $41M. TTM operating profit is $37M. If it stays there, the 20%-a-year price is about $10.60.

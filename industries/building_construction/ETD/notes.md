@@ -9,3 +9,6 @@
 
 - 2026-12-22 filing check: - Starting figure for the stock-pay correction: GAAP operating profit (normalized), so stock pay was already a cost inside it and the correction stands.
 - 2026-12-23: Claude Doc made: https://claude.ai/artifact/WVsjL1BKoGmqpzWU1W2HKw
+
+## 2026-12-23 second look (Duet)
+- Read: newest 10-Q (Webull statements; ETD and LZB 10-Qs on sec.gov), news since Sep 23 (Webull/Benzinga, web), Webull insider list, buybacks. Result in research.md 'Second look (2026-12-23)'.

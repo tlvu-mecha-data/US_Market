@@ -41,9 +41,8 @@ history:
   - {year: 2026, revenue: 579, net_income: 40, dividends: 46, buybacks_net: 5, equity_end: 472, d_and_a: 15, capex: 11, sbc: , interest_expense: 0, other_adjustments: 1}
 
 assumptions:
-  normalized_owner_earnings: 41    # UNLEVERED [Inference]. Operating profit normalized ~$55M (FY2020-26 average $79M incl. the FY2022-23 boom;
-                                   # FY2026 $45M; TTM $37M) x 0.75 = ~$41M + D&A ~$15M - capex ~$13M (SBC ~$3M already inside operating profit; was deducted twice, corrected 2026-12-22) - cushion.
-                                   # Interest income on cash left out (cash counted in EV).
+  normalized_owner_earnings: 35    # UNLEVERED [Inference]. Second look 2026-12-23: operating profit normalized cut to ~$45M (FY2026 $45M; TTM $37M; Q1 FY2027 $1.6M on sales -11.8%;
+                                   # was ~$55M) x 0.75 = ~$34M + D&A ~$15M - capex ~$13M - cushion. SBC inside operating profit. Interest income on cash left out (cash counted in EV).
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

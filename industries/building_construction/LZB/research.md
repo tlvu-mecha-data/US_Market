@@ -7,7 +7,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $36.08 |
-| Buy price (USD/share) | **$22.79** (20%/yr price; 30% margin of safety gives $25.26) |
+| Buy price (USD/share) | **$21.40 (second look 2026-12-23; was $22.79)** (20%/yr price; 30% margin of safety gives $25.26) |
 | Price | $22.26 (Webull close 2026-12-21), 12.5% above buy price, ~15.7%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 14.2% (19.4% FY2022 falling to 10.0% FY2026) |
@@ -73,3 +73,19 @@ FY2021-FY2026 net income $731M, dividends $180M, net buybacks $288M → about $2
 - Cash-flow cross-check [Inference]: operating cash flow averaged ~$183M over FY2024-26 (Webull); less ~$50M upkeep capex (about D&A), ~$16M stock pay and ~$8M after-tax interest on cash = ~$109M, above the $90M used (would give a $26.58 buy price). **Buy price $22.79 holds** (the lower, operating-profit figure is kept).
 
 Plain-English write-up for Murphy (Claude Doc, 2026-12-23): https://claude.ai/artifact/QUG5g1gnUaem7pXn1JmztZ
+
+## Second look (2026-12-23)
+
+Outcome: **Watch**, buy price cut from $22.79 to **$21.40** (Dec 22 close $22.23, 3.9% above; ~18.6% a year at today's price).
+
+- **Newest 10-Q (Q2 FY2027, quarter to Oct 24, 2026, filed Nov 17)** [Fact: 10-Q]: sales $526.1M vs $522.5M; operating income $21.8M vs $36.2M; EPS $0.45 vs $0.70 (adjusted $0.53 vs $0.71 [Reference: Benzinga]). Six months: operating income $19.7M vs $58.2M.
+  - Charges: closing the San Luis Rio Colorado (Mexico) upholstery plant ($9.0M impairment, $3.4M severance) and moving Joybird out of Tijuana to US plants by the end of Q3 ($6.1M).
+  - Before charges, operating profit for the six months is about $41M vs $58M a year earlier (-29%) [Inference from Webull's one-off line and the 10-Q].
+  - Cash $246.7M plus $4.3M investments; no borrowings. Operating leases ~$539M are treated as rent.
+  - Buybacks $47.5M in six months (1.37M shares); dividends $19.3M. Bought 5 stores (Gulf Coast and New Orleans) for ~$22M.
+- **Guidance** [Reference: Benzinga, Nov 17]: Q3 sales $505-525M, below the $532M estimate.
+- **Dividend** [Reference: MarketBeat]: raised to $0.27 a quarter from $0.242 (paid Dec 15).
+- **Insiders** [Fact: Webull Form 4 list]: no open-market buying. Small sales: Terrence Linz 3,000 at $30.30 (Nov 25), Robert Sundy 5,000 at $30.85 (Sep 10).
+- **Stock**: fell from ~$30 at the end of November to $22.23 (-26%) with no company news that I found.
+- **Biggest risk** [Inference]: furniture demand tied to home sales stays weak, and "one-off" plant-closure charges keep coming every year (about $20M in each of FY2025, FY2026 and Q1 FY2027, plus Q2).
+- **What changed in the valuation**: operating profit before charges normalized at ~$125M instead of ~$130M, so owner earnings $82M instead of $90M; diluted shares 39.0M after buybacks.

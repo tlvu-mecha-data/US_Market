@@ -32,3 +32,9 @@ Murphy asked to continue studying; these four had been left out because Webull r
 
 - Buy $95.33 held vs $88.56 (below). Q3 pace ~$13.40/ADR vs model $11. Founder-side selling (Kim 102,801 ADS Oct; Fintech Partners plans 545,000). No new legal action.
 
+
+## 2026-12-23: second look at four names near their buy price (Duet, consumer large lane)
+- ETD: Watch, buy price $14.44 → $12.68 (price $13.39). Q1 FY2027 operating profit $1.6M, sales -11.8%, regular dividend $0.39 → $0.20, activist won board control Nov 4 and CEO Kathwari out; normalized operating profit cut to ~$45M. Directors bought shares at $14.16-14.50 in December.
+- LZB: Watch, buy price $22.79 → $21.40 (price $22.23). Profit before charges down ~29% in H1 FY2027; plant-closure charges every year; Q3 sales guide below estimates. Buybacks $47.5M in six months, dividend raised.
+- DECK: Watch, buy price $72.64 → $73.35 (price $75.24). Sales guide cut, EPS guide raised (tariff refunds); buyback $299M; owner earnings kept at $810M, shares 134.0M.
+- GNTX: Watch, buy price $18.98 stands (price $19.69). Q3 margin and sales miss; 2027 guide kept; buybacks continue.

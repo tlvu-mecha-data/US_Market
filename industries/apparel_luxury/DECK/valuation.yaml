@@ -16,7 +16,7 @@ market:
   price: 75.24  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
-  diluted_shares_m: 135.3
+  diluted_shares_m: 134.0   # 133.5M out Dec 2026 (Webull) after $299M Q2 FY2027 buyback, plus small dilution; was 135.3
 balance_sheet:
   short_term_debt: 0
   long_term_debt: 0
