@@ -2808,3 +2808,6 @@ Chiropractic clinic franchisor selling its company-owned clinics; losses in 2023
 
 ## 2026-12-23 — MGLD (Marygold Companies): Too hard (Duet, gap queue financial micro-caps)
 Small holding company (fund manager, fintech app) losing money; only ~10M of 43M shares trade. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — GHI (Greystone Housing Impact Investors): Too hard (Duet, gap queue financial micro-caps)
+Mortgage-revenue-bond partnership losing money in the last 12 months; heavy debt; 15% yield points to a payout cut. Source: Webull snapshot and statements, Dec 23.
