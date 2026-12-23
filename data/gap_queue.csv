@@ -1531,7 +1531,7 @@ G-1529,YDDL,One & one Green Technologies. INC,business_services,Industrial and o
 G-1530,WIMI,WiMi Hologram Cloud Inc.,software,Software,Nasdaq,42,under $300M,109,yes,31311985,,pass,buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY,True,Duet,done: Too hard (loss-making operations; profit from investment gains)
 G-1531,GRCE,"Grace Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,42,under $300M,0,no,248640,yes,,,False,Duet tech large,done: Too hard
 G-1532,ESYN,EnerSyn Global Inc.,healthcare_services,Medical and drug distribution,Nasdaq,42,under $300M,0,no,4980740,yes,,,False,Duet tech large,done: Too hard
-G-1533,TPCS,TECHPRECISION CORP,industrial_machinery,Fabricated metal products,Nasdaq,42,under $300M,32,no,274560,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1533,TPCS,TECHPRECISION CORP,industrial_machinery,Fabricated metal products,Nasdaq,42,under $300M,32,no,274560,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1534,OFS,OFS Capital Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,42,under $300M,31,no,161207,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1535,KTN,STRUCTURED PRODUCTS CORP CRED ENHANCE CORTS TR FOR AON CAP A,banks,Specialty and consumer finance,NYSE,42,under $300M,,no,59742,yes,,,False,Duet tech large,excluded: not common stock
 G-1536,CRDF,"Cardiff Oncology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,41,under $300M,1,no,404066,yes,,,False,Duet tech large,done: Too hard
