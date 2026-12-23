@@ -2612,3 +2612,4 @@ by the screening code; move one here when a person has looked at it.
 | YDKG | banks | 2026-12-23 | unpredictable cash flow | Yueda Digital: Losing money; price $0.54, ~$3M market value, below the $1 listing minimum. (Webull, Duet) | n/a |
 | CWD | real_estate | 2026-12-23 | leverage | CaliberCos: Real estate fund manager losing money with negative book value; price $0.24, ~$3M market value. (Webull, Duet) | n/a |
 | XGPU | insurance | 2026-12-23 | reverse splits | Reliance Global Group: Insurance agency roll-up losing money; 52-week high $25.88 vs $1.36 now; ~$2.5M market value. (Webull, Duet) | n/a |
+| DXF | banks | 2026-12-23 | unpredictable cash flow | Eason Technology: Losing money; price $0.24, ~$2M market value, below the $1 listing minimum. (Webull, Duet) | n/a |

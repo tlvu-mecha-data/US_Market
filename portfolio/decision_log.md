@@ -1714,3 +1714,6 @@ Real estate fund manager losing money with negative book value; price $0.24, ~$3
 
 ## 2026-12-23 — XGPU (Reliance Global Group): Too hard (Duet, gap queue financial micro-caps)
 Insurance agency roll-up losing money; 52-week high $25.88 vs $1.36 now; ~$2.5M market value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — DXF (Eason Technology): Too hard (Duet, gap queue financial micro-caps)
+Losing money; price $0.24, ~$2M market value, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
