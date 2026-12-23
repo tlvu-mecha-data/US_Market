@@ -675,3 +675,6 @@ Buy price $5.57 vs $6.50 (Dec 23), ~12.5%/yr; intrinsic ~$7.96. No debt, cash $2
 Buy price $1.12 vs $6.80 (Dec 23), ~1%/yr; intrinsic ~$4.79. Debt-funded roll-up of supplement brands: legacy sales -24% in Q3 2026, net debt $38.6M vs cash $0.7M, fails the 20c test. Owner earnings ~$7.5M before interest.
 ## 2026-12-23 — APMD, MGTX, AVZO, DCTH, OMDA — Too hard (Duet gap queue)
 - One-off partner payments or profits too small and new.
+
+## 2026-12-23 — UG (United-Guardian): Watch (Duet, gap queue micro-caps)
+Buy price $5.75 vs $9.02 (Dec 23), ~8%/yr (mostly dividends); intrinsic ~$8.21. No debt, profitable for decades, pays out nearly all profit; sales down from $13.6M (2019) to $10.5M (2025), better in 2026. Owner earnings ~$2.8M before interest.

@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "UG"
+name: "United-Guardian, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # tiny (sales ~$12M) but no debt, profitable for decades, pays out nearly all profit; sales fell 2019-2025; a few distributors buy most products; MOS 30%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull price 2026-12-23."
+notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-1538). Makes Lubrajel personal-care gels (sold through distributors, mainly Ashland) and Renacidin, a urology drug. 2026: Q1-Q3 sales $2.9M, $3.1M, $3.5M; operating income $0.8-1.1M a quarter. Cash and investments $8.7M, no debt. Pays dividends twice a year."
+
+market:
+  price: 9.015
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 4.594
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 1.408
+  short_term_investments: 7.337
+  operating_cash_needed: 1.0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 13.6, net_income: 4.76, dividends: 5.05, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 11.0, net_income: 3.30, dividends: 3.58, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 13.9, net_income: 4.66, dividends: 5.19, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 12.7, net_income: 2.57, dividends: 3.12, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 10.9, net_income: 2.58, dividends: 1.61, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 12.2, net_income: 3.25, dividends: 3.22, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 10.5, net_income: 2.11, dividends: 2.30, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2.8    # UNLEVERED [Inference]. Last-12-month operating income ~$3.6M (0.72 + 0.95 + 0.79 + 1.11) x (1 - 21% tax)
+                                    # = ~$2.8M; capex and D&A tiny. Interest on the cash left out (cash taken off EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01                  # [Inference] sales fell from $13.6M (2019) to $10.5M (2025), up again in 2026
+  growth_6_10: 0.01
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 1.0
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

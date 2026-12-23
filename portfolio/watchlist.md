@@ -336,6 +336,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CI](../industries/healthcare_services/CI/research.md) | healthcare_services | neutral | $261.59 | 2026-12-22 | $374.49 | **$166.95** | 56.7% above | 12.3% | 11.7% | — | EV/OE 12.3x | 2026-12-18 |
 |  | [MTH](../industries/homebuilders/MTH/research.md) | homebuilders | neutral | $56.35 | 2026-12-22 | $85.00 | **$35.96** | 56.7% above | 11.5% | 21.2% | 0.9% | EV/OE 10.3x | 2026-12-21 |
 |  | [MCHB](../industries/banks/MCHB/research.md) | banks | neutral | $12.46 | 2026-12-23 | $11.59 | **$7.95** | 56.8% above | 8.2% | 0.2% | — | P/B 1.08x | 2026-12-23 |
+|  | [UG](../industries/food_household/UG/research.md) | food_household | neutral | $9.02 | 2026-12-23 | $8.21 | **$5.75** | 56.9% above | 7.9% | — | — | EV/OE 12.0x | 2026-12-23 |
 |  | [FMBH](../industries/banks/FMBH/research.md) | banks | neutral | $42.12 | 2026-12-22 | $38.28 | **$26.78** | 57.3% above | 9.0% | 9.9% | 10.5% | P/B 1.02x | 2026-12-23 |
 |  | [CALM](../industries/food_household/CALM/research.md) | food_household | neutral | $64.13 | 2026-12-22 | $74.58 | **$40.78** | 57.3% above | 3.9% | — | 19.1% | EV/OE 13.0x | 2026-12-22 |
 |  | [TRMK](../industries/banks/TRMK/research.md) | banks | neutral | $37.34 | 2026-12-22 | $33.62 | **$23.72** | 57.4% above | 8.8% | 9.7% | 15.4% | P/B 1.03x | 2026-12-22 |
