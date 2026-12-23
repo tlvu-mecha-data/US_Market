@@ -24,7 +24,7 @@ balance_sheet:
   short_term_debt: 30
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 2749
+  cash: 2456   # DEEPEST LOOK Dec 23: $2,749M less 15% on the ~71% held in China ($1,952M), for withholding tax and limits on moving cash out (FY2026 20-F: only $14.5M paid up to the holding company that year) [Inference]. Was 2749.
   short_term_investments: 0
   operating_cash_needed: 930     # deferred revenue (prepaid tuition) $930.4M at 31 Aug 2026 [Fact, 6-K]
   minority_interest: 0
