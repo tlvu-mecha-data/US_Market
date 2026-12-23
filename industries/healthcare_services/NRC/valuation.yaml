@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "NRC"
+name: "National Research Corporation (NRC Health)"
+industry: "healthcare_services"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2024-2025; Webull snapshot (close 2026-12-22). TODO: need 10-Q Q2 2026 to explain the jump in costs (selling and admin $22.9m vs about $12-14m in other quarters)."
+notes: "Deep dive 2026-12-23 (Duet lane). Patient-experience surveys and analytics sold to US hospitals by subscription. Owner earnings about $15m = operating income normalised at about $21m (the 2025 level; the last four quarters were $16m with a Q2 2026 loss we treat as unusual, TODO above) after 25% tax, less capex about $3m above depreciation [Inference]."
+
+market:
+  price: 26.62
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 21.9
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 5
+  long_term_debt: 98
+  lease_liabilities: 0
+  cash: 4
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 148, net_income: 37, dividends: , buybacks_net: , equity_end: , d_and_a: 6, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 152, net_income: 32, dividends: , buybacks_net: , equity_end: , d_and_a: 5, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 149, net_income: 31, dividends: , buybacks_net: , equity_end: , d_and_a: 6, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 143, net_income: 25, dividends: 11, buybacks_net: 31, equity_end: , d_and_a: 6, capex: 15, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2025, revenue: 137, net_income: 12, dividends: 11, buybacks_net: 20, equity_end: , d_and_a: 8, capex: 11, sbc: , interest_expense: 4, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 15
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

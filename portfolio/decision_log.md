@@ -11913,3 +11913,5 @@ New Docs: ETD, LZB, ZUMZ, NATR, HVT, JILL (links in each research.md). Existing 
 - Why: Low-debt healthcare REIT redeploying sale cash
 - Method: EV / owner earnings, REIT version
 - Review on: next annual results (early 2027).
+## 2026-12-23 — NRC (National Research) — Watch at $1.72 (Duet lane)
+- Price $26.62; about 45x owner earnings of about $15m; operating income down five years in a row; debt $103m. About -16%/yr.
