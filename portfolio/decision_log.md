@@ -2820,3 +2820,6 @@ Spin-off holding Safehold shares and land; losing money; value depends on asset 
 
 ## 2026-12-23 — SIEB (Siebert Financial): Too hard (Duet, gap queue financial micro-caps)
 Small retail broker; small losses in the last 12 months; only ~15M of 42M shares trade; trading ~$33K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — MAYS (J.W. Mays): Too hard (Duet, gap queue financial micro-caps)
+Brooklyn commercial landlord with small losses; trading ~$39K a day. Source: Webull snapshot and statements, Dec 23.
