@@ -2509,7 +2509,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2497 | XXII | 22nd Century Group, Inc. | food_household | 0 | 25 | no | 610K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2498 | MKTX | MARKETAXESS HOLDINGS INC | asset_managers_brokers |  | 846 |  |  |  |  |  | Duet | open |
 | G-2499 | LRE | LEAD REAL ESTATE CO., LTD | homebuilders |  |  |  |  | yes |  |  | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-2500 | RPID | RAPID MICRO BIOSYSTEMS, INC. | industrial_machinery |  | 34 |  |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2500 | RPID | RAPID MICRO BIOSYSTEMS, INC. | industrial_machinery |  | 34 |  |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-2501 | LAWR | Robot Consulting Co., Ltd. | internet_platforms |  |  |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-2502 | TGHL | GrowHub Ltd | it_services |  | 0 |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-2503 | CSTE | Caesarstone Ltd. | materials |  | 397 |  |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
