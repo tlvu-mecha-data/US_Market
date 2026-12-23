@@ -1435,7 +1435,7 @@ G-1433,SERA,"SERA PROGNOSTICS, INC.",healthcare_services,Medical labs,Nasdaq,55,
 G-1434,GOSS,"Gossamer Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,55,under $300M,78,no,2970961,,,losing money,False,Duet,open
 G-1435,ECOR,"electroCore, Inc.",medical_devices,Medical devices and supplies,Nasdaq,55,under $300M,38,no,723866,,,losing money,False,Duet,open
 G-1436,CLLS,Cellectis S.A.,pharma_biotech,Pharma and biotech,Nasdaq,55,under $300M,13,no,35943,,,losing money; thin trading ~$36K/day,True,Duet,open
-G-1437,SNT,Senstar Technologies Corp,tech_hardware,Communications equipment,Nasdaq,54,under $300M,40,yes,150303,,pass,insiders 0%,True,Duet,claimed (mid/small tech lane)
+G-1437,SNT,Senstar Technologies Corp,tech_hardware,Communications equipment,Nasdaq,54,under $300M,40,yes,150303,,pass,insiders 0%,True,Duet,done: Too hard (profits too thin)
 G-1438,NAKA,Nakamoto Inc.,banks,Specialty and consumer finance,Nasdaq,54,under $300M,43,no,766656,,,losing money,False,Duet,open
 G-1439,LINK,INTERLINK ELECTRONICS INC,tech_hardware,Networking and peripherals,Nasdaq,54,under $300M,13,no,239110,,,losing money,False,Duet,open
 G-1440,AASE,Agassi Sports Entertainment Corp.,retail,Drug and specialty stores,Nasdaq,54,under $300M,,no,352216,yes,,,False,Duet,open
