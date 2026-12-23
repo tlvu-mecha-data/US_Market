@@ -1269,7 +1269,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1257 | NYXH | Nyxoah SA | medical_devices | 86 | 33 | no | 70K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1258 | MB | MASTERBEEF GROUP | restaurants_leisure | 85 | 25 | no | 1,908K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1259 | SKIN | SkinHealth Systems Inc. | medical_devices | 85 | 290 | no | 733K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1260 | RPT | Rithm Property Trust Inc. | real_estate | 85 | 53 | yes | 311K |  | fail | dilution 26%/yr; insiders 1% | Duet | claimed (HC large lane) |
+| G-1260 | RPT | Rithm Property Trust Inc. | real_estate | 85 | 53 | yes | 311K |  | fail | dilution 26%/yr; insiders 1% | Duet | done: Too hard, dilution (Duet HC large lane) |
 | G-1261 | MGN | Megan Holdings Ltd. | materials | 85 | 41 | no | 5,040K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1262 | EXOD | Exodus Movement, Inc. | banks | 85 | 111 | no | 145K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1263 | JYNT | JOINT Corp | real_estate | 85 | 59 | yes | 278K |  | pass | insiders 20% | Duet | claimed |

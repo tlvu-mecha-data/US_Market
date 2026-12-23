@@ -2796,3 +2796,6 @@ Business-development company (former Medley Capital); results swing with the val
 
 ## 2026-12-23 — FDSB (Fifth District Bancorp): Too hard (Duet, gap queue financial micro-caps)
 New Orleans savings bank that sold stock in 2024; ROE about 1.5-3%; price $16.80 vs book $24.38. Returns too thin to value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — RPT (Rithm Property Trust): Too hard (Duet, gap queue financial micro-caps)
+Mortgage REIT (former Great Ajax) rebuilding under Rithm; losses in 2024-25, share count up about 26% a year; price $10.51 vs book $36.24. Source: Webull snapshot and statements, Dec 23.
