@@ -2871,3 +2871,4 @@ by the screening code; move one here when a person has looked at it.
 | USIO | payments | 2026-12-23 | unpredictable cash flow | Usio: Payment processor with about $95M of sales, around breakeven or losing in most years; thin margins. (Webull, Duet) | n/a |
 | TCBS | banks | 2026-12-23 | unpredictable cash flow | Texas Community Bancshares: Mineola, Texas savings bank; losses in 2023 and 2024, ROE under 6% otherwise; $8.7M of foreclosed property (OREO) with write-downs in Q3 2026; small bank purchase (San Jacinto) pending, due early 2027. Price $18.01 vs book $19.05. (Webull, Duet) | n/a |
 | AMBR | banks | 2026-12-23 | unpredictable cash flow | Amber International: Crypto financial-services firm; share count up about 20% a year; price $0.59, below the $1 listing minimum. (Webull, Duet) | n/a |
+| VIVO | banks | 2026-12-23 | unpredictable cash flow | VivoPower: Losing money (about -$2.56 a share) on about $3M of revenue. (Webull, Duet) | n/a |

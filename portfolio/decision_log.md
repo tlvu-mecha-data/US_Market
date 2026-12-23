@@ -2419,3 +2419,6 @@ Mineola, Texas savings bank; losses in 2023 and 2024, ROE under 6% otherwise; $8
 
 ## 2026-12-23 — AMBR (Amber International): Too hard (Duet, gap queue financial micro-caps)
 Crypto financial-services firm; share count up about 20% a year; price $0.59, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — VIVO (VivoPower): Too hard (Duet, gap queue financial micro-caps)
+Losing money (about -$2.56 a share) on about $3M of revenue. Source: Webull snapshot and statements, Dec 23.
