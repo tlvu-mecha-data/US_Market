@@ -52,8 +52,19 @@ See valuation.md. EV/OE 8.5x on 7.21M diluted shares × $3.91.
 - **Other:** accumulated deficit $61M; two banks hold security over substantially all assets; the USD fall against the shekel squeezes margins (Q1 2026 call). 2026 target: revenue above $51M and net income about $3.6M.
 - **Effect on the valuation:** nothing new changes owner earnings (~$2.6M), so the buy price stays $3.53. The stock (~$3.91) is about 11% above it. [Inference] If more shares are sold under the program, recompute per-share value with the new count.
 
+## 4c. Deeper look (2026-12-23, HC small lane)
+- **Risk screen:** no going-concern language, reverse split or delisting notice found in the FY2025 20-F summary or news [Fact: Stock Titan 20-F summary; search 2026-12-23]. Auditor and related-party notes not read (SEC site blocked) [TODO]. Bank Beinleumi holds a floating charge on all assets, with covenants on equity, EBITDA and dividends; debt only $1.6M [Fact: 20-F via Stock Titan]. Company insurance excludes Middle East war losses [Fact: same].
+- **Dilution:** shares went from 6,186K (Sep 2025) to 7,029K (Dec 2025) and 7,065K (Sep 2026) [Fact: Q3 2026 release; 20-F]. So about 840K shares were sold in Q4 2025, roughly the whole $4M at-the-market program, and almost none in 2026 [Inference]. Equity rose $2.8M in 2026, about equal to profit [Fact: release].
+- **Q3 2026:** revenue $13.0M (+14%), net income $0.58M; nine months revenue $39.2M (+3%), net income $2.7M; Supply Chain (defense) nine months $27.3M, slightly down; RFID and robotics growing [Fact: Q3 2026 release via Finviz]. The weak dollar against the shekel added about $0.9M of costs in nine months [Fact: same].
+- **Insiders:** CEO Eyal Cohen bought 1,000 shares at $4.29 in June 2026 and holds about 41K (under 1%) [Fact: Webull insider data]. Insiders own little, so they gain little from the share price [Inference].
+- **Trading:** about 35K shares (~$136K) traded on Dec 23 [Fact: Webull]; a $20-30K position is a fraction of a day's trading, but the spread was wide ($3.47 bid, $3.89 ask) [Fact: Webull], so use limit orders [Inference].
+- **Bear case:** a ceasefire or budget cut slows Israeli defense orders (91% of revenue is Israel); thin 24% gross margin leaves no room for a stronger shekel; management may sell shares again to fund acquisitions [Inference].
+- **Decision:** buy price stays $3.53. At $3.85 it is about 9% above. **Wait** [Inference].
+
 ## 5. Verdict
 
 **Watch.** Close to its buy price. Main risk: defense orders slowing, or more share sales.
 
 Plain-English doc: TODO (Claude Doc owed; daily limit until 2026-12-24 00:00 UTC)
+
+Sources (deeper look): https://finviz.com/news/427746/bos-reports-financial-results-for-the-third-quarter-and-first-nine-months-of-2026 ; https://www.stocktitan.net/sec-filings/BOSC/20-f-bos-better-online-solutions-ltd-files-annual-report-foreign-issu-9a859013caaa.html
