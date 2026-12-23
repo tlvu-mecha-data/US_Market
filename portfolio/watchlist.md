@@ -364,6 +364,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UGI](../industries/utilities/UGI/research.md) | utilities | neutral | $32.06 | 2026-12-22 | $33.55 | **$20.67** | 55.1% above | 8.9% | 6.2% | -175.7% | P/B 1.33x | 2026-12-22 |
 |  | [OPY](../industries/asset_managers_brokers/OPY/research.md) | asset_managers_brokers | neutral | $81.06 | 2026-12-23 | $79.31 | **$52.25** | 55.1% above | 9.7% | 10.6% | 12.7% | P/B 0.88x | 2026-12-23 |
 |  | [MLR](../industries/autos/MLR/research.md) | autos | neutral | $41.81 | 2026-12-22 | $47.24 | **$26.95** | 55.1% above | 7.4% | 11.3% | -4.9% | EV/OE 12.0x | 2026-12-22 |
+|  | [QNBC](../industries/banks/QNBC/research.md) | banks | neutral | $39.20 | 2026-12-23 | $42.81 | **$25.25** | 55.2% above | 9.3% | 12.6% | 2.0% | P/B 1.08x | 2026-12-23 |
 |  | [THFF](../industries/banks/THFF/research.md) | banks | neutral | $64.90 | 2026-12-23 | $63.47 | **$41.80** | 55.3% above | 9.3% | 11.6% | 16.9% | P/B 1.17x | 2026-12-23 |
 |  | [ESP](../industries/tech_hardware/ESP/research.md) | tech_hardware | tailwind | $41.83 | 2026-12-22 | $49.37 | **$26.93** | 55.3% above | 6.3% | — | 56.8% | EV/OE 12.2x | 2026-12-22 |
 |  | [AEO](../industries/retail/AEO/research.md) | retail | neutral | $19.26 | 2026-12-22 | $22.76 | **$12.39** | 55.4% above | 8.2% | 17.6% | — | EV/OE 10.5x | 2026-12-22 |
@@ -473,6 +474,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BRC](../industries/industrial_machinery/BRC/research.md) | industrial_machinery | neutral | $77.18 | 2026-12-22 | $77.72 | **$46.08** | 67.5% above | 10.7% | 16.6% | 22.8% | EV/OE 13.4x | 2026-12-22 |
 |  | [UNM](../industries/insurance/UNM/research.md) | insurance | neutral | $75.58 | 2026-12-22 | $69.41 | **$45.12** | 67.5% above | 7.6% | 12.4% | 1.2% | P/B 0.99x | 2026-12-22 |
 |  | [LKFN](../industries/banks/LKFN/research.md) | banks | neutral | $51.50 | 2026-12-22 | $42.13 | **$30.74** | 67.6% above | 7.3% | 14.9% | 6.8% | P/B 1.75x | 2026-12-23 |
+|  | [FXNC](../industries/banks/FXNC/research.md) | banks | neutral | $25.78 | 2026-12-23 | $25.63 | **$15.38** | 67.7% above | 8.8% | 10.0% | 1.7% | P/B 1.19x | 2026-12-23 |
 |  | [IT](../industries/it_services/IT/research.md) | it_services | headwind | $172.25 | 2026-12-22 | $184.65 | **$102.63** | 67.8% above | 8.6% | 210.3% | — | EV/OE 13.3x | 2026-12-22 |
 |  | [CPHC](../industries/restaurants_leisure/CPHC/research.md) | restaurants_leisure | headwind | $15.26 | 2026-12-22 | $15.15 | **$9.09** | 67.9% above | 2.5% | 10.3% | -5.4% | EV/OE 12.2x | 2026-12-22 |
 |  | [ITRN](../industries/business_services/ITRN/research.md) | business_services | neutral | $51.55 | 2026-12-22 | $51.37 | **$30.70** | 67.9% above | 5.9% | — | — | EV/OE 16.6x | 2026-12-23 |
