@@ -32,3 +32,10 @@ Murphy asked to continue all studies. These had only a one-line Too hard reason;
 - CFFN (Capitol Federal): Watch $4.18 vs $6.86 (~8%/yr); low-ROE thrift; fails 20c.
 - CGBD (Carlyle Secured Lending): Too hard; NAV and earnings falling; reference buy $5.87 vs $11.03.
 - PWP (Perella Weinberg): Too hard; losses in 3 of 5 years, negative book; no useful reference value; price $8.06.
+
+## 2026-12-23 — SBSI, BBDC, HBNC: Watch; EGBN, ESRT: Too hard (consumer large lane, overflow)
+- SBSI (Southside Bancshares): Watch $20.98 vs $28.31 (~12%/yr); ROE 8-13%; fails 20c.
+- BBDC (Barings BDC): Watch $6.21 vs $8.24 (~15%/yr); NAV steady ~$11.
+- HBNC (Horizon Bancorp): Watch $10.66 vs $17.45 (~8%/yr); 2025 loss from securities repositioning.
+- EGBN (Eagle Bancorp): Too hard; DC office-loan losses 2024-25; reference buy $14.25 vs $28.64.
+- ESRT (Empire State Realty Trust): Too hard; net debt 6.7x EBITDA, observatory NOI falling; equity worth ~$2 on rough owner earnings vs $5.37.

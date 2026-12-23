@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: SBSI
+name: Southside Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). East Texas bank holding company (Southside Bank, Tyler TX). ROE 12.7% (2021-22), 11.4%, 11.2%,
+  8.3% (2025); TTM EPS $3.31. Book per share $28.20 (2021), $23.65 (2022 bond losses), $28.52 (2025), $28.27 now. Large securities book (bank holds many municipal bonds [Inference]). Price $28.31 = 1.00x
+  book, dividend yield ~5.2%.
+market:
+  price: 28.31
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 29.8
+history:
+- year: 2021
+  revenue: null
+  net_income: 3.469
+  dividends: null
+  buybacks_net: null
+  equity_end: 28.2
+- year: 2022
+  revenue: null
+  net_income: 3.256
+  dividends: null
+  buybacks_net: null
+  equity_end: 23.65
+- year: 2023
+  revenue: null
+  net_income: 2.817
+  dividends: null
+  buybacks_net: null
+  equity_end: 25.56
+- year: 2024
+  revenue: null
+  net_income: 2.912
+  dividends: null
+  buybacks_net: null
+  equity_end: 26.73
+- year: 2025
+  revenue: null
+  net_income: 2.289
+  dividends: null
+  buybacks_net: null
+  equity_end: 28.52
+financial:
+  bvps: 28.27
+  sustainable_roe: 0.105
+  retention: 0.5
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

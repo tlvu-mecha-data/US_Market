@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions. Price: USD per share. Shares: millions incl. OP units.
+
+ticker: "ESRT"
+name: "Empire State Realty Trust, Inc."
+industry: "real_estate"
+type: operating
+status: too_hard
+too_hard_reason: "leverage: net debt ~$2.1B is 6.7x adjusted EBITDA and about 60% of enterprise value, so on our rough owner earnings (~$240M unlevered, TODO AFFO) the shares are worth about $2 and no price returns 20% a year; Manhattan office demand and falling observatory visits (Q3 2026 observatory NOI $15.6M vs $26.5M) make the cash flow hard to forecast."
+risk: high                 # NYC office REIT, net debt 6.7x EBITDA, observatory income falling; MOS 40%
+tailwind: headwind
+updated: "2026-12-23"
+source: "Webull financial indicators FY2021-FY2025 and Dec 22 snapshot; Q3 2026 results 8-K (SEC, Nov 2, 2026). TODO: AFFO and recurring leasing capex from the supplemental package."
+notes: "Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Owns the Empire State Building (offices plus the 86th/102nd-floor observatory), other Manhattan and Greater New York offices, Manhattan retail and apartments. [Fact, 8-K] Q3 2026 core FFO $0.20 per diluted share ($0.23 a year earlier); 2026 core FFO guide $0.77-0.80; total debt ~$2.2B at 4.78%; cash $85M; net debt 6.7x adjusted EBITDA; office 91.9% occupied / 95.5% leased; observatory Q3 NOI $15.6M vs $26.5M (visits weak), 2026 framework $55M; $85.8M of buybacks at ~$4.56 since July; dividend $0.035 a quarter; ~270M diluted shares and OP units. GAAP ROE 2-3% (depreciation)."
+
+market:
+  price: 5.37              # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 270    # shares plus OP units (8-K)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 2200
+  lease_liabilities: 0
+  cash: 85
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0     # OP units counted in the share total
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: -10, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 36, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 30, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 29, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 26, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 240   # UNLEVERED. Core FFO ~$0.785 x 270M = ~$212M, plus interest ~$105M, less recurring leasing and building capex ~$80M (assumed: TODO AFFO). [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

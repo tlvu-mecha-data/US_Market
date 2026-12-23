@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: BBDC
+name: Barings BDC, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (Barings, part of MassMutual) lending senior secured loans to middle-market
+  companies in the US and Europe. NAV per share steady $11.05-11.36 since 2021, $10.92 now; ROE 8.7-10.7% except 2022 (0.5%); TTM EPS $0.84. Price $8.24 = 0.75x NAV, dividend yield ~12.6%.
+market:
+  price: 8.24
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 104.7
+history:
+- year: 2021
+  revenue: null
+  net_income: 1.189
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.36
+- year: 2022
+  revenue: null
+  net_income: 0.046
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.05
+- year: 2023
+  revenue: null
+  net_income: 1.196
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.28
+- year: 2024
+  revenue: null
+  net_income: 1.043
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.29
+- year: 2025
+  revenue: null
+  net_income: 0.969
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.09
+financial:
+  bvps: 10.92
+  sustainable_roe: 0.09
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

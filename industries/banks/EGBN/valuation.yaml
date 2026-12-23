@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: EGBN
+name: Eagle Bancorp, Inc.
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: 'office-loan losses we cannot size: a Washington, D.C.-area commercial real estate lender that lost money in 2024 and 2025 (EPS -$1.56, -$4.55) as office loans soured; ROE fell from 13.6%
+  (2021) to -11.7% (2025); the dividend was cut to almost nothing (yield 0.1%). Earlier history includes an SEC settlement over undisclosed related-party loans (2021) [Reference].'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot; SEC settlement from news reports [Reference].
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). EPS $5.52 (2021), $4.39, $3.31, -$1.56, -$4.55 (2025); TTM $1.42. Book per share $42.28 to $37.26,
+  $38.00 now. Price $28.64 = 0.75x book.
+market:
+  price: 28.64
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 30.5
+history:
+- year: 2021
+  revenue: null
+  net_income: 5.521
+  dividends: null
+  buybacks_net: null
+  equity_end: 42.28
+- year: 2022
+  revenue: null
+  net_income: 4.393
+  dividends: null
+  buybacks_net: null
+  equity_end: 39.18
+- year: 2023
+  revenue: null
+  net_income: 3.308
+  dividends: null
+  buybacks_net: null
+  equity_end: 42.58
+- year: 2024
+  revenue: null
+  net_income: -1.56
+  dividends: null
+  buybacks_net: null
+  equity_end: 40.6
+- year: 2025
+  revenue: null
+  net_income: -4.549
+  dividends: null
+  buybacks_net: null
+  equity_end: 37.26
+financial:
+  bvps: 38.0
+  sustainable_roe: 0.07
+  retention: 1.0
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

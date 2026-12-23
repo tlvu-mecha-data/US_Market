@@ -1988,11 +1988,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-208 | HFWA | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
 | FM-209 | AMTB | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
 | FM-210 | HRTG | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-211 | HBNC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-212 | EGBN | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-213 | BBDC | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-214 | ESRT | real_estate | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-215 | SBSI | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-211 | ~~HBNC~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $10.66 (price $17.45, ~8%/yr) | 2026-12-23 |
+| FM-212 | ~~EGBN~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (office-loan losses 2024-25); reference buy $14.25 vs $28.64 | 2026-12-23 |
+| FM-213 | ~~BBDC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $6.21 (price $8.24, 0.75x NAV, ~15%/yr) | 2026-12-23 |
+| FM-214 | ~~ESRT~~ | real_estate | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (leverage 6.7x, observatory falling); reference value ~$2 vs $5.37 | 2026-12-23 |
+| FM-215 | ~~SBSI~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $20.98 (price $28.31, ~12%/yr) | 2026-12-23 |
 | FM-216 | ~~CFFN~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $4.18 (price $6.86, ~8%/yr, low ROE) | 2026-12-23 |
 | FM-217 | ~~CPF~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $19.24 (price $32.35, ~7%/yr) | 2026-12-23 |
 | FM-218 | ~~PWP~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (losses 3 of 5 years, negative book); price $8.06 | 2026-12-23 |

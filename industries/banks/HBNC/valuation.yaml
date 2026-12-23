@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: HBNC
+name: Horizon Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Indiana and Michigan community bank (Horizon Bank). 2025 loss (EPS -$3.24) from selling low-yield
+  securities to reposition the balance sheet [Inference: net margin figure and recovery]; TTM EPS $2.08 after the reset. ROE 12-13% (2021-22), 4-5% (2023-24, squeezed margins). Book per share $16.51 (2021)
+  to $13.44 (2025), $13.62 now. Price $17.45 = 1.28x book. TODO: 10-K note on the 2025 securities sale.'
+market:
+  price: 17.45
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 51.3
+history:
+- year: 2021
+  revenue: null
+  net_income: 1.981
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.51
+- year: 2022
+  revenue: null
+  net_income: 2.138
+  dividends: null
+  buybacks_net: null
+  equity_end: 15.42
+- year: 2023
+  revenue: null
+  net_income: 0.638
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.3
+- year: 2024
+  revenue: null
+  net_income: 0.804
+  dividends: null
+  buybacks_net: null
+  equity_end: 17.27
+- year: 2025
+  revenue: null
+  net_income: -3.237
+  dividends: null
+  buybacks_net: null
+  equity_end: 13.44
+financial:
+  bvps: 13.62
+  sustainable_roe: 0.11
+  retention: 0.6
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.15
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
