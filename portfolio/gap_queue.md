@@ -1986,7 +1986,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1974 | WCT | Wellchange Holdings Co Ltd | software | 10 | 8 | no | 225K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-1975 | LSTA | LISATA THERAPEUTICS, INC. | pharma_biotech | 10 | 0 | no | 129K | yes |  |  | Duet tech large | done: Too hard |
 | G-1976 | MMA | MIXED MARTIAL ARTS GROUP LTD | business_services | 10 | 1 | no | 45K |  |  | losing money; thin trading ~$45K/day | Duet tech large | done: Too hard |
-| G-1977 | BRN | BARNWELL INDUSTRIES INC | energy | 10 | 12 | no | 34K |  |  | losing money; thin trading ~$34K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1977 | BRN | BARNWELL INDUSTRIES INC | energy | 10 | 12 | no | 34K |  |  | losing money; thin trading ~$34K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-1978 | WVVI | WILLAMETTE VALLEY VINEYARDS INC | beverages | 10 | 38 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | done (HC small lane, Too hard) |
 | G-1979 | IMRN | Immuron Ltd | pharma_biotech | 10 | 5 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet | done (HC small lane, Too hard) |
 | G-1980 | QNTM | Quantum Biopharma Ltd. | pharma_biotech | 10 | 0 | no | 225K | yes |  |  | Duet tech large | done: Too hard |

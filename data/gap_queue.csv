@@ -1975,7 +1975,7 @@ G-1973,ITOC,iTonic Holdings Ltd,medical_devices,Medical devices and supplies,Nas
 G-1974,WCT,Wellchange Holdings Co Ltd,software,Software,Nasdaq,10,under $300M,8,no,225282,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-1975,LSTA,"LISATA THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,10,under $300M,0,no,129082,yes,,,False,Duet tech large,done: Too hard
 G-1976,MMA,MIXED MARTIAL ARTS GROUP LTD,business_services,"Business services (payments, security, other)",NYSE,10,under $300M,1,no,44985,,,losing money; thin trading ~$45K/day,True,Duet tech large,done: Too hard
-G-1977,BRN,BARNWELL INDUSTRIES INC,energy,Oil and gas producers,NYSE,10,under $300M,12,no,34177,,,losing money; thin trading ~$34K/day,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1977,BRN,BARNWELL INDUSTRIES INC,energy,Oil and gas producers,NYSE,10,under $300M,12,no,34177,,,losing money; thin trading ~$34K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1978,WVVI,WILLAMETTE VALLEY VINEYARDS INC,beverages,Beverages,Nasdaq,10,under $300M,38,no,18086,,,losing money; thin trading ~$18K/day,False,Duet,"done (HC small lane, Too hard)"
 G-1979,IMRN,Immuron Ltd,pharma_biotech,Pharma and biotech,Nasdaq,10,under $300M,5,no,42981,,,losing money; thin trading ~$43K/day,True,Duet,"done (HC small lane, Too hard)"
 G-1980,QNTM,Quantum Biopharma Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,10,under $300M,0,no,225212,yes,,,True,Duet tech large,done: Too hard
