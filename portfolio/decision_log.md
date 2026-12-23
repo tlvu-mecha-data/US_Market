@@ -2410,3 +2410,6 @@ Bitcoin-treasury company losing money (last 12 months about -$10 a share); price
 
 ## 2026-12-23 — CANG (Cango): Too hard (Duet, gap queue financial micro-caps)
 Chinese firm turned bitcoin miner; losing money; per-share data broken; price down from $17.60 to $1.25. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — USIO (Usio): Too hard (Duet, gap queue financial micro-caps)
+Payment processor with about $95M of sales, around breakeven or losing in most years; thin margins. Source: Webull snapshot and statements, Dec 23.
