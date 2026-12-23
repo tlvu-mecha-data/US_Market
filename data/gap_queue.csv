@@ -788,7 +788,7 @@ G-0786,SSII,"SS Innovations International, Inc.",medical_devices,Medical devices
 G-0787,FVCB,"FVCBankcorp, Inc.",banks,Banks,Nasdaq,266,under $300M,76,yes,1068444,,pass,insiders 24%,False,Duet,claimed
 G-0788,ULBI,ULTRALIFE CORP,tech_hardware,Electronic components,Nasdaq,265,under $300M,192,no,1972489,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0789,ADUR,ADURO CLEAN TECHNOLOGIES INC.,materials,Chemicals,Nasdaq,264,under $300M,0,no,1592729,yes,,,True,Duet,open
-G-0790,MEI,METHODE ELECTRONICS INC,tech_hardware,Electronic components,NYSE,264,under $300M,"1,065",no,14073263,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0790,MEI,METHODE ELECTRONICS INC,tech_hardware,Electronic components,NYSE,264,under $300M,"1,065",no,14073263,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0791,RNGR,"Ranger Energy Services, Inc.",energy,Oilfield services,NYSE,264,under $300M,649,yes,2812397,,pass,insiders 7%,False,Duet,done: Watch buy 4.11
 G-0792,AUTL,Autolus Therapeutics plc,pharma_biotech,Pharma and biotech,Nasdaq,264,under $300M,16,no,3056659,,,losing money,False,Duet,open
 G-0793,CION,CION Investment Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,264,under $300M,201,no,2922101,,,losing money,False,Duet,open
