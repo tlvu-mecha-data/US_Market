@@ -3152,3 +3152,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — AMBO — Too hard (Duet tech large, gap queue micro-cap)
 - AMBO: Too hard (unpredictable cash flow). revenue about $12M on the gap list; gap list screen: losing money; thin trading ~$43K/day; losses (EPS TTM -0.1733); Webull market value only about $6.5M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — YFOR — Too hard (Duet tech large, gap queue micro-cap)
+- YFOR: Too hard (dilution). revenue about $42M on the gap list; gap list screen: losing money; losses (EPS TTM -680.996); price $0.9 vs a 52-week high of $18300, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $5.9M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
