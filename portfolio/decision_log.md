@@ -2944,3 +2944,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — CIRC — Too hard (Duet tech large, gap queue micro-cap)
 - CIRC: Too hard (dilution). revenue about $1,035M on the gap list; gap list screen: losing money; losses (EPS TTM -2.828); price $0.2373 vs a 52-week high of $4.56, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; negative equity; Webull market value about $29M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — NCT — Too hard (Duet tech large, gap queue micro-cap)
+- NCT: Too hard (dilution). revenue about $372M on the gap list; gap list screen: losing money; losses (EPS TTM -43.1567); price $7.13 vs a 52-week high of $1425, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value about $34M.
+- Revisit: after two years of operating profit with a stable share count.
