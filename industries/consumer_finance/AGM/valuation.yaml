@@ -12,8 +12,10 @@ updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
 notes: 'TTM EPS $18.88 (8.8x), common book $114.02/share (1.45x) after taking out $605m of preferred stock (Webull''s $169.72 includes it), dividend ~$6.40 (3.9%), raised every year 2016-25 ($1.04 to $6.00).
   Return on common equity about 15-17% (my estimate; Webull''s 12.9-14.9% counts the preferred as equity). Sept 30, 2026: assets $40.0bn against common equity $1.24bn (about 32x). Shares flat at ~10.9m.
-  Price is down 32% from a 52-week high of $244; cause not traced: there is no Webull news and no 8-K in Webull''s filing list, and quarterly EPS kept rising, from $4.44 (Q3 2025) to $4.75, $5.41 and $5.03
-  in 2026 with the dividend raised to $1.60 a quarter (Webull quarterly income statements, checked Dec 23).'
+  Price is down 32% from a 52-week high of $244 (Aug 2026) but about where it was a year ago ($171 in Dec 2025); the shares rose from $138 (March) to $244 (August), then fell about 12% the week the Q3 10-Q
+  came out (Nov 6) and kept sliding. The Q3 10-Q shows the provision for losses up 49% from a year earlier to $11.1m, the loss allowance up from $37.8m (Dec 2025) to $48.3m, and a $54m after-tax unrealized
+  loss on bonds in the quarter; EPS dipped to $5.03 from $5.41 in Q2 (Q1-Q3 2026: $4.75, $5.41, $5.03). Common book per share slipped from about $115 (June) to $114 (Sept). So the fall looks like the price
+  giving back a big run-up plus worry about rising credit costs, not a break in earnings (my reading; no Webull news or 8-K).'
 market:
   price: 165.87
   price_date: '2026-12-22'

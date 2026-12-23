@@ -30,3 +30,7 @@
 
 ## 2026-12-23 — Second looks at Too hard names (Duet): HHH, JXN, LNC, RITM, SOFI, BWIN stay Too hard
 - HHH: Pershing Square (~47%) is turning it into an insurance-led holding company; too new to value. JXN: a Dec 15 outside report (QVT) questions its capital-return pace. LNC, RITM, SOFI, BWIN: nothing new that changes the reasons.
+
+## 2026-12-23 — PFSI, AGM — causes traced from the Q3 2026 10-Qs, buy prices unchanged (Duet)
+- PFSI: Q3 net revenue fell from $633m to $469m year on year as gains on loan sales fell from $314m to $190m and net interest turned into a $43m cost; nine-month costs rose $240m (pay, technology, collection on delinquent loans). Buy stays $38.93 (ROE 8%).
+- AGM: price is back to where it was a year ago after a run to $244; it fell ~12% the week of the Q3 10-Q, which showed provisions up 49%, the loss allowance up 28% this year and a $54m unrealized bond loss. Earnings still near record. Buy stays $122.73.

@@ -25,7 +25,7 @@
 [Inference] Founder-led by Stanford Kurland and David Spector since 2008; good record through rate cycles.
 
 ## 4. Cycle and risks
-[Inference] Mortgage-rate swings; hedging losses; servicing-right markdowns; funding market stress; profit in mid-2026 ran at about a quarter of its 2025 level, and the cause of the revenue drop is not traced.
+[Inference] Mortgage-rate swings; hedging losses; servicing-right markdowns; funding market stress; profit in mid-2026 ran at about a quarter of its 2025 level because loan-sale margins shrank and costs grew faster than revenue; it may take several quarters to recover.
 
 ## 5. Valuation
 P/B tied to ROE: sustainable ROE 8% (lowered Dec 23 after the 2026 profit drop), keeps 90%, exit P/B 0.9x, 35% margin of safety. Expected return at today's price: 11.8% a year, against the 20% target.
