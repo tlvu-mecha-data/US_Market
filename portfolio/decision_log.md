@@ -4253,3 +4253,4 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 - STRA (Strategic Education): buy **$48.69 holds** (price $50.67). Last-four-quarter free cash flow less stock pay about $141M supports the $135M owner earnings; no news since the Nov 5 Q3 report.
 - PKBK (Parke Bancorp): buy **cut to $25.90** (from $26.68), price $27.83. Two BSA/AML consent orders (FDIC and NJ regulator) in force since Q4 2020 per the FY2025 10-K; construction plus CRE about 43% of loans; cannabis deposits $61.9M. Risk raised to high, margin of safety 40%.
 ## 2026-12-23 — BOSC deeper look (HC small lane): wait; buy $3.53 unchanged (price $3.85). Dilution ~840K shares in Q4 2025, none since; no going-concern or delisting notice found.
+## 2026-12-23 — PXED deeper look (HC small lane): wait; buy $17.00 unchanged (price $20.74). Sponsors ~68% of vote; managers sold $25-30 in 2026, no open-market buys.

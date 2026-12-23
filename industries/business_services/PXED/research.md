@@ -35,6 +35,16 @@ ads [Reference].
 - **Owners:** the October 2025 IPO was a sale of 4.9m shares at $32 by Apollo and Vistria funds; the company got none of the money [Fact: FY2025 annual report]. More sponsor sales are likely [Inference].
 - **Effect on value:** we hold back $60m more cash for the claims; buy price falls from $18.34 to $17.00.
 
+## Deeper look (2026-12-23, HC small lane)
+- **Risk screen:** no debt, $331.7m of cash and securities [Fact: FY2026 release]; no going-concern, reverse split or listing notice found [Fact: search 2026-12-23]. A $28.4m letter of credit under the revolver and an IRS review of the FY2019 deduction [Reference: Panabee FY2026 summary; TODO: 10-K]. Auditor and related-party notes not read (SEC site blocked) [TODO].
+- **Owners:** Apollo and Vistria hold about 68% of the vote, so the company is "controlled" [Reference: Panabee]. They sold 4.9m shares at $32 in the IPO [Fact: FY2025 annual report]; Webull shows 30.7m of 36.7m shares as freely traded [Fact: Webull]. More sponsor sales are likely and would weigh on the price [Inference].
+- **Insiders:** managers sold at $25-30 between May and October 2026 (CEO Christopher Lynne among them, for example 45,249 shares at $28.74 on Aug 25) [Fact: Webull insider data]. Many same-day sales at $26.15 on Oct 8 look like tax sales on vesting shares [Inference]. The Nov 1 "buys" have no price, so they look like share grants, not purchases [Inference]. No open-market buying by managers.
+- **Rules:** 90/10 at 88.6% [Fact: FY2025 annual report]; the $37m loan-discharge claim is not accrued [Fact: same]; a new earnings test for programs starts with the 2028-29 award year [Reference: Panabee]. Each can cut federal aid, which is most of the cash [Inference].
+- **Enrollment:** average degreed enrollment 83,700 in FY2026 (+2.2%), with employer-paid students 35% of the total; new consumer sign-ups fell after AI search changes [Fact: FY2026 release and Q4 call].
+- **Trading:** about 103K shares (~$2.1m) traded Dec 23 [Fact: Webull], so a $20-30K position is easy to buy and sell [Inference].
+- **Bear case:** 90/10 tips over 90% as employer students grow less than federal aid, the Department collects the $37m, sign-ups keep falling, and the sponsors sell more stock [Inference].
+- **Decision:** buy price stays $17.00. At $20.74 it is about 22% above. **Wait** [Inference].
+
 ## Valuation
 Owner earnings about $85m (FY2026 operating income after tax, cut about 8% for the guide); EV about $670m after holding back $160m of cash is about 8x.
 With no growth and an 8x exit: value $29.03, 20%-a-year price $17.00, about 18% below today's price.
