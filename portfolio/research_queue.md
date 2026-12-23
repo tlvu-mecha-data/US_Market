@@ -1992,12 +1992,12 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-218 | PWP | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-219 | TRST | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-220 | CGBD | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-221 | FDUS | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-221 | FDUS | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
 | FM-222 | ~~PSEC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-6 (another Duet lane); not repeated | 2026-12-23 |
-| FM-223 | GSBC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-224 | EIG | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-225 | VRTS | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-226 | PFLT | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-223 | GSBC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-224 | EIG | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-225 | VRTS | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-226 | PFLT | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
 | FM-227 | ~~WASH~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $19.47 (price $32.29, ~8%/yr) | 2026-12-23 |
 | FM-228 | ~~SLRC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $9.42 (price $11.08, 0.62x NAV, ~18%/yr) | 2026-12-23 |
 | FM-229 | ~~NMFC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (NAV falling, TTM loss); reference buy $4.00 vs $6.26 | 2026-12-23 |
