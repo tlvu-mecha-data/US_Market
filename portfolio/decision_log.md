@@ -2141,3 +2141,6 @@ Crypto-treasury company losing money; price $2.33, down from $23.40 in a year. S
 
 ## 2026-12-23 — HIT (Health In Tech): Too hard (Duet, gap queue financial micro-caps)
 Insurance technology firm losing money; price $0.37, below the $1 listing minimum; only 30M of 80M shares trade. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ORIO (Orion Digital): Too hard (Duet, gap queue financial micro-caps)
+Losing money (last 12 months about -$0.45 a share); price $1.10. Source: Webull snapshot and statements, Dec 23.

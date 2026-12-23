@@ -2749,3 +2749,4 @@ by the screening code; move one here when a person has looked at it.
 | KG | insurance | 2026-12-23 | unpredictable cash flow | Kestrel Group: Specialty insurance manager after a 2025 merger; losing money (last 12 months about -$6.38 a share); price $3.12 vs book $11.20. (Webull, Duet) | n/a |
 | SLMT | banks | 2026-12-23 | unpredictable cash flow | Solmate Infrastructure: Crypto-treasury company losing money; price $2.33, down from $23.40 in a year. (Webull, Duet) | n/a |
 | HIT | insurance | 2026-12-23 | unpredictable cash flow | Health In Tech: Insurance technology firm losing money; price $0.37, below the $1 listing minimum; only 30M of 80M shares trade. (Webull, Duet) | n/a |
+| ORIO | banks | 2026-12-23 | unpredictable cash flow | Orion Digital: Losing money (last 12 months about -$0.45 a share); price $1.10. (Webull, Duet) | n/a |

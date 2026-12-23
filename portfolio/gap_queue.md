@@ -1697,7 +1697,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1685 | SLMT | Solmate Infrastructure PLC | banks | 27 | 4 | no | 77K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1686 | HIT | Health In Tech, Inc. | insurance | 27 | 38 | no | 310K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1687 | VERI | Veritone, Inc. | it_services | 27 | 95 | no | 1,007K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
-| G-1688 | ORIO | Orion Digital Corp. | banks | 27 | 48 | no | 62K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1688 | ORIO | Orion Digital Corp. | banks | 27 | 48 | no | 62K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1689 | NNVC | NANOVIRICIDES, INC. | pharma_biotech | 27 | 0 | no | 224K | yes |  |  | Duet tech large | done: Too hard |
 | G-1690 | FTFT | Future FinTech Group Inc. | business_services | 27 | 2 | no | 101K |  |  | losing money | Duet | open |
 | G-1691 | ATHE | ALTERITY THERAPEUTICS LTD | pharma_biotech | 27 | 1 | no | 30K |  |  | losing money; thin trading ~$30K/day | Duet | done (HC small lane, Too hard) |
