@@ -12069,3 +12069,6 @@ BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive
 
 - Owner earnings ~$650M, EV ~$13.4B (~21x); reference value ~$12 vs $37.28; debt plus preferred ~13x owner earnings.
 
+
+## 2026-12-23 — MCY, NNI, PFSI, WSBC, FHB — dividend history corrected (Duet)
+- Replaced estimated dividends per share with the figures from Webull's annual income statements; verdicts and buy prices rechecked.

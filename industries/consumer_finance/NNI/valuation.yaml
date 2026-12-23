@@ -27,7 +27,7 @@ history:
 - year: 2017
   revenue: null
   net_income: 4.1
-  dividends: 0.58
+  dividends: 0.44
   buybacks_net: null
   equity_end: 52.67
 - year: 2018
@@ -75,7 +75,7 @@ history:
 - year: 2025
   revenue: null
   net_income: 11.58
-  dividends: 1.16
+  dividends: 1.19
   buybacks_net: null
   equity_end: 102.74
 financial:

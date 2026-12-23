@@ -10,9 +10,9 @@ risk: high
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $11.60 (6.3x), book $50.64/share (1.44x; no preferred stock), dividend $1.27 (1.7%; cut from ~$2.54 in 2023). ROE on start-of-year book swings: -28% (2022, claims inflation), 6% (2023),
-  27% (2024), 25% (2025). EPS $1.32 (2016) to $9.77 (2025). Price is down 35% from a 52-week high of $112. About half the shares are held by the founding Joseph family (Webull counts 26.6m as freely traded
-  out of 55.4m).'
+notes: 'TTM EPS $11.60 (6.3x), book $50.64/share (1.44x; no preferred stock), dividend $1.27 (1.7%; cut from $2.53 in 2021 to $1.27 in 2023). ROE on start-of-year book swings: -28% (2022, claims inflation),
+  6% (2023), 27% (2024), 25% (2025). EPS $1.32 (2016) to $9.77 (2025). Price is down 35% from a 52-week high of $112. About half the shares are held by the founding Joseph family (Webull counts 26.6m as
+  freely traded out of 55.4m).'
 market:
   price: 73.02
   price_date: '2026-12-22'
@@ -58,7 +58,7 @@ history:
 - year: 2022
   revenue: null
   net_income: -9.26
-  dividends: 1.91
+  dividends: 2.22
   buybacks_net: null
   equity_end: 27.49
 - year: 2023

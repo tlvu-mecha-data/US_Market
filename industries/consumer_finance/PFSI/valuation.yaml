@@ -70,13 +70,13 @@ history:
 - year: 2024
   revenue: null
   net_income: 5.84
-  dividends: 0.8
+  dividends: 1.0
   buybacks_net: null
   equity_end: 74.54
 - year: 2025
   revenue: null
   net_income: 9.3
-  dividends: 1.0
+  dividends: 1.5
   buybacks_net: null
   equity_end: 82.77
 financial:
