@@ -2377,3 +2377,6 @@ Washington state bank with losses in 2025 and about breakeven in the last 12 mon
 
 ## 2026-12-23 — OXSQ (Oxford Square Capital): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender with steady book-value losses; price $0.57 vs book $1.21; 31% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — GECC (Great Elm Capital): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender with loan losses (last 12 months about -$1.46 a share); price $5.00 vs book $7.40. Source: Webull snapshot and statements, Dec 23.

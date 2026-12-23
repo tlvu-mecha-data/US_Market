@@ -2857,3 +2857,4 @@ by the screening code; move one here when a person has looked at it.
 | AGPU | banks | 2026-12-23 | unpredictable cash flow | Axe Compute: Losing money (last 12 months about -$9.37 a share) on about $11M of revenue. (Webull, Duet) | n/a |
 | FNWB | banks | 2026-12-23 | unpredictable cash flow | First Northwest Bancorp: Washington state bank with losses in 2025 and about breakeven in the last 12 months; price $7.70 vs book $15.65. Revisit after a year of steady profit. (Webull, Duet) | n/a |
 | OXSQ | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Oxford Square Capital: Business-development lender with steady book-value losses; price $0.57 vs book $1.21; 31% dividend yield points to a cut. (Webull, Duet) | n/a |
+| GECC | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Great Elm Capital: Business-development lender with loan losses (last 12 months about -$1.46 a share); price $5.00 vs book $7.40. (Webull, Duet) | n/a |
