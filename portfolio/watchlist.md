@@ -21,11 +21,10 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [YB](../industries/insurance/YB/research.md) | insurance | neutral | $12.01 | 2026-12-23 | $31.00 | **$17.21** | 30.2% below | 58.4% | 78.7% | — | EV/OE 1.4x | 2026-12-23 |
-| ✅ | [WDH](../industries/insurance/WDH/research.md) | insurance | neutral | $1.00 | 2026-12-23 | $2.83 | **$1.24** | 19.3% below | 30.3% | -6.6% | — | EV/OE 4.6x | 2026-12-23 |
 | ✅ | [MOMO](../industries/software/MOMO/research.md) | software | headwind | $4.14 | 2026-12-23 | $8.39 | **$5.04** | 17.8% below | — | — | -15.2% | EV/OE -1.6x | 2026-12-23 |
-| ✅ | [FINV](../industries/consumer_finance/FINV/research.md) | consumer_finance | neutral | $2.96 | 2026-12-23 | $5.89 | **$3.53** | 16.3% below | 33.9% | 20.4% | 9.0% | P/B 0.29x | 2026-12-23 |
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $9.97 | 2026-12-23 | $17.91 | **$10.74** | 7.2% below | 25.2% | — | — | EV/OE 10.9x | 2026-12-23 |
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.89 | 2026-12-23 | $162.41 | **$95.33** | 6.8% below | 21.9% | 98.4% | 25.9% | P/B 2.75x | 2026-12-22 |
+| ✅ | [WDH](../industries/insurance/WDH/research.md) | insurance | neutral | $1.00 | 2026-12-23 | $2.09 | **$1.04** | 3.7% below | 21.9% | -6.6% | — | EV/OE 5.2x | 2026-12-23 |
 |  | [LFS](../industries/business_services/LFS/research.md) | business_services | neutral | $1.21 | 2026-12-23 | $1.98 | **$1.18** | 2.5% above | 19.0% | 55.9% | 27.1% | EV/OE 8.2x | 2026-12-23 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.37 | 2026-12-23 | $112.84 | **$73.35** | 2.8% above | 19.8% | 38.9% | 47.4% | EV/OE 11.3x | 2026-12-21 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.76 | 2026-12-23 | $97.34 | **$60.18** | 4.3% above | 19.0% | 17.4% | 12.2% | P/B 0.92x | 2026-12-22 |
@@ -61,6 +60,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $93.97 | 2026-12-23 | $125.64 | **$84.74** | 10.9% above | 16.2% | 24.0% | -23.6% | EV/OE 9.1x | 2026-12-19 |
 |  | [HVT](../industries/retail/HVT/research.md) | retail | neutral | $21.64 | 2026-12-23 | $30.55 | **$19.49** | 11.0% above | 15.9% | 20.6% | — | EV/OE 8.2x | 2026-12-22 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.60 | 2026-12-23 | $48.07 | **$28.31** | 11.6% above | 16.9% | 17.9% | — | EV/OE 9.7x | 2026-12-23 |
+|  | [FINV](../industries/consumer_finance/FINV/research.md) | consumer_finance | neutral | $2.96 | 2026-12-23 | $4.42 | **$2.65** | 11.6% above | 32.3% | 20.4% | 9.0% | P/B 0.29x | 2026-12-23 |
 |  | [BKE](../industries/retail/BKE/research.md) | retail | neutral | $39.16 | 2026-12-23 | $56.15 | **$34.88** | 12.3% above | 16.1% | 60.2% | — | EV/OE 8.9x | 2026-12-18 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $52.88 | 2026-12-23 | $68.89 | **$46.77** | 13.1% above | 17.0% | 18.1% | 23.2% | P/B 1.37x | 2026-12-23 |
 |  | [NICE](../industries/software/NICE/research.md) | software | neutral | $88.74 | 2026-12-23 | $126.83 | **$78.20** | 13.5% above | 16.4% | — | 109.6% | EV/OE 10.6x | 2026-12-22 |
