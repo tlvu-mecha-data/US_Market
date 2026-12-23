@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FDXF"
+name: "FedEx Freight Holding Company, Inc."
+industry: "transportation"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2023-FY2026 (year to 31 May, carve-out figures before the 2026 spin-off), quarters to Sep 2026 and Sep 2026 balance sheet (USD); NYSE close 2026-12-22"
+notes: "Spun off from FedEx in 2026. Revenue ($m) FY2023-26: 10,084, 9,424, 8,892, 8,795; last 4 quarters 2,297, 1,991, 2,408, 2,442. Operating income 1,894, 1,753, 1,404, 540 (FY2026 includes 492 of separation and other unusual costs); last 4 quarters 453, -6, 148, 253 (unusual 0, 126, 205, 105). Net income 1,581, 1,574, 1,346, 655. D&A 404 (FY24), 416, 449; capex 461, 437, 379. FY2026 cash flow: about $4.2B of new debt, most paid to FedEx before the spin. Sep 2026: cash 388, debt 4,421, equity -252; 150.0m shares."
+
+market:
+  price: 120.42
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 150
+
+balance_sheet:
+  period: "30 Sep 2026"
+  short_term_debt: 45
+  long_term_debt: 4376
+  lease_liabilities: 0
+  cash: 388
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 10084, net_income: 1581, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 9424, net_income: 1574, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 404, capex: 461, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8892, net_income: 1346, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 416, capex: 437, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 8795, net_income: 655, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 449, capex: 379, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1100
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

@@ -1184,6 +1184,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FTNT](../industries/software/FTNT/research.md) | software | tailwind | $195.13 | 2026-12-21 | $93.60 | **$65.52** | 197.8% above | -4.9% | 123.5% | 254.7% | EV/OE 65.3x | 2026-12-22 |
 |  | [MAT](../industries/restaurants_leisure/MAT/research.md) | restaurants_leisure | neutral | $13.67 | 2026-12-21 | $12.30 | **$4.58** | 198.3% above | 5.0% | 45.3% | 16.9% | EV/OE 13.1x | 2026-12-21 |
 |  | [HLT](../industries/restaurants_leisure/HLT/research.md) | restaurants_leisure | neutral | $351.77 | 2026-12-21 | $168.45 | **$117.91** | 198.3% above | 2.1% | — | — | EV/OE 36.2x | 2026-12-21 |
+|  | [FDXF](../industries/transportation/FDXF/research.md) | transportation | neutral | $120.42 | 2026-12-22 | $84.38 | **$40.32** | 198.7% above | 0.7% | — | -20.6% | EV/OE 20.3x | 2026-12-23 |
 |  | [KRYS](../industries/pharma_biotech/KRYS/research.md) | pharma_biotech | tailwind | $348.37 | 2026-12-21 | $194.35 | **$116.61** | 198.8% above | -3.2% | — | — | EV/OE 42.6x | 2026-12-22 |
 |  | [SONO](../industries/tech_hardware/SONO/research.md) | tech_hardware | neutral | $20.88 | 2026-12-21 | $10.73 | **$6.98** | 199.3% above | -6.2% | 25.4% | — | EV/OE 34.3x | 2026-12-22 |
 |  | [CWT](../industries/utilities/CWT/research.md) | utilities | tailwind | $47.41 | 2026-12-19 | $21.11 | **$15.83** | 199.4% above | 4.7% | 8.1% | 12.7% | P/B 1.57x | 2026-12-22 |

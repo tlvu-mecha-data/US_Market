@@ -12049,3 +12049,7 @@ Patrick Industries valued as the combined Patrick LCI (approved all-stock merger
 - Decision: Too hard (unpredictable earnings, opaque asset values). $1.28 (Webull, Dec 22), down from a 52-week high of $2.62.
 - Why: NAV per share fell from $12.24 (FY2022) to $8.78 (FY2026, June year-end) with losses in two of five years, and the market prices the stock at about 0.15x Webull's book
 - Review when: Common NAV after preferred shown clearly, two years of stable NAV and earnings covering the dividend
+
+## 2026-12-23 — FDXF — Watch at $40.32 vs $120.42 (~1%/yr)
+- Biggest risk: freight cycle with spin-off debt
+- Write-up: see the company folder (Duet tech lane).

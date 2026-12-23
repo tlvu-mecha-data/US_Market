@@ -899,7 +899,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T126 | ~~LYFT~~ | transportation | see industry | Duet | done | Done 2026-12-23: Too hard (no GAAP operating profit; 2025 profit was a tax benefit; ref buy $7.41 vs $15.56). Claude Doc owed (limit) |  |
 | T127 | ~~SUNB~~ | business_services | see industry | Duet | done | Done 2026-12-23: Watch, buy price $20.16 (intrinsic $49.04; price $81.10, 24.1x OE ~$1.75B, ~-2%/yr). Number-two US equipment rental (ex-Ashtead); cyclical, capital heavy; 20c fails (~2c). Claude Doc owed (limit) |  |
 | T128 | ~~ARXS~~ | aerospace_defense | see industry | Duet | done | Done 2026-12-23: Too hard (2026 listing built by acquisitions; record too short; ref buy $11.28 vs $55.65). Claude Doc owed (limit) |  |
-| T129 | FDXF | transportation | see industry | Duet | in progress | Overflow (Duet large tech lane): FedEx Freight spin-off, LTL trucking, ~$18B, unclaimed |  |
+| T129 | ~~FDXF~~ | transportation | see industry | Duet | done | Done 2026-12-23: Watch, buy price $40.32 (intrinsic $84.38; price $120.42, 20.3x cycle-average OE ~$1.1B, ~0.7%/yr). Largest US LTL carrier, spun from FedEx with $4.4B debt. Claude Doc owed (limit) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
