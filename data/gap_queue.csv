@@ -1259,7 +1259,7 @@ G-1257,NYXH,Nyxoah SA,medical_devices,Medical devices and supplies,Nasdaq,86,und
 G-1258,MB,MASTERBEEF GROUP,restaurants_leisure,Restaurants,Nasdaq,85,under $300M,25,no,1908160,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1259,SKIN,SkinHealth Systems Inc.,medical_devices,Medical devices and supplies,Nasdaq,85,under $300M,290,no,733137,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1260,RPT,Rithm Property Trust Inc.,real_estate,REITs and investment vehicles,NYSE,85,under $300M,53,yes,310519,,fail,dilution 26%/yr; insiders 1%,False,Duet,open
-G-1261,MGN,Megan Holdings Ltd.,materials,Agriculture,Nasdaq,85,under $300M,41,no,5040174,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1261,MGN,Megan Holdings Ltd.,materials,Agriculture,Nasdaq,85,under $300M,41,no,5040174,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1262,EXOD,"Exodus Movement, Inc.",banks,Specialty and consumer finance,NYSE,85,under $300M,111,no,145227,,,losing money,False,Duet,open
 G-1263,JYNT,JOINT Corp,real_estate,REITs and investment vehicles,Nasdaq,85,under $300M,59,yes,278395,,pass,insiders 20%,False,Duet,claimed
 G-1264,CEPL,"Capstone Energy Plus, Inc.",industrial_machinery,Engines and farm machinery,Nasdaq,85,under $300M,98,no,625593,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
