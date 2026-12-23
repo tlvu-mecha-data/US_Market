@@ -1744,3 +1744,6 @@ Office REIT losing money; price $0.41, below the $1 listing minimum; trading ~$7
 
 ## 2026-12-23 — PWCM (PowerCompute): Too hard (Duet, gap queue financial micro-caps)
 Losing money; 52-week high $91.76 vs $1.93 now; ~$0.8M market value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ENLV (Enlivex Therapeutics): Too hard (Duet, gap queue financial micro-caps)
+Clinical biotech with no revenue (filed under banks); 52-week high $316.80 vs $0.32 now; share data unusable. Source: Webull snapshot and statements, Dec 23.

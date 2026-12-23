@@ -2622,3 +2622,4 @@ by the screening code; move one here when a person has looked at it.
 | GIPR | real_estate | 2026-12-23 | unpredictable cash flow | Generation Income Properties: REIT losing money; book value near zero; price $0.15, down from $8.80 in a year. (Webull, Duet) | n/a |
 | SQFT | real_estate | 2026-12-23 | unpredictable cash flow | Presidio Property Trust: Office REIT losing money; price $0.41, below the $1 listing minimum; trading ~$7K a day. (Webull, Duet) | n/a |
 | PWCM | banks | 2026-12-23 | reverse splits | PowerCompute: Losing money; 52-week high $91.76 vs $1.93 now; ~$0.8M market value. (Webull, Duet) | n/a |
+| ENLV | banks | 2026-12-23 | reverse splits | Enlivex Therapeutics: Clinical biotech with no revenue (filed under banks); 52-week high $316.80 vs $0.32 now; share data unusable. (Webull, Duet) | n/a |
