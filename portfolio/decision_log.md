@@ -1735,3 +1735,6 @@ Greenhouse REIT losing money after tenant defaults; ~$1.4M market value; trading
 
 ## 2026-12-23 — ZBAO (Zhibao Technology): Too hard (Duet, gap queue financial micro-caps)
 Insurance broker (China) losing money; 52-week high $1,815 vs $3.42 now points to huge reverse splits. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — GIPR (Generation Income Properties): Too hard (Duet, gap queue financial micro-caps)
+REIT losing money; book value near zero; price $0.15, down from $8.80 in a year. Source: Webull snapshot and statements, Dec 23.

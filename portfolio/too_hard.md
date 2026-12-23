@@ -2619,3 +2619,4 @@ by the screening code; move one here when a person has looked at it.
 | ZNB | banks | 2026-12-23 | reverse splits | Zeta Network Group: Losing money; 52-week high $7,744 vs $1.15 now points to huge reverse splits; ~$1.4M market value. (Webull, Duet) | n/a |
 | PW | real_estate | 2026-12-23 | unpredictable cash flow | Power REIT: Greenhouse REIT losing money after tenant defaults; ~$1.4M market value; trading ~$54K a day. (Webull, Duet) | n/a |
 | ZBAO | insurance | 2026-12-23 | reverse splits | Zhibao Technology: Insurance broker (China) losing money; 52-week high $1,815 vs $3.42 now points to huge reverse splits. (Webull, Duet) | n/a |
+| GIPR | real_estate | 2026-12-23 | unpredictable cash flow | Generation Income Properties: REIT losing money; book value near zero; price $0.15, down from $8.80 in a year. (Webull, Duet) | n/a |
