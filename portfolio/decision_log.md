@@ -2760,3 +2760,6 @@ Alabama bank holding company (First US Bank, about $1.16B of assets) with profit
 
 ## 2026-12-23 — CPBI (Central Plains Bancshares, Inc.): Watch, buy $3.81 (Duet, gap queue financial micro-caps)
 Grand Island, Nebraska savings bank (Home Federal Savings and Loan) that sold stock to the public in 2023. Profitable every year but with low returns (ROE about 5%), so it is worth well under book; price is about 0.95x book. Price $20.39 (Dec 23); intrinsic about $6.36; about -0.7% a year at today's price. 
+
+## 2026-12-23 — HNNA (Hennessy Advisors, Inc.): Watch, buy $7.92 (Duet, gap queue financial micro-caps)
+Small mutual fund manager (Hennessy Funds, $3.96B of assets) with $38M of net cash, no debt and a 6% dividend; the business alone trades at about 5x its normal after-tax profit. Assets under management keep shrinking and the founder is the key person. Price $9.87 (Dec 23); intrinsic about $13.20; about 12.8% a year at today's price. 
