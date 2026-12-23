@@ -1990,7 +1990,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1978 | WVVI | WILLAMETTE VALLEY VINEYARDS INC | beverages | 10 | 38 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | done (HC small lane, Too hard) |
 | G-1979 | IMRN | Immuron Ltd | pharma_biotech | 10 | 5 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet | done (HC small lane, Too hard) |
 | G-1980 | QNTM | Quantum Biopharma Ltd. | pharma_biotech | 10 | 0 | no | 225K | yes |  |  | Duet tech large | done: Too hard |
-| G-1981 | OST | Ostin Technology Group Co., Ltd. | tech_hardware | 10 | 18 | no | 194K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1981 | OST | Ostin Technology Group Co., Ltd. | tech_hardware | 10 | 18 | no | 194K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, trading halted) |
 | G-1982 | FEMY | FEMASYS INC | medical_devices | 10 | 2 | no | 96K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1983 | FAMI | Farmmi, Inc. | food_household | 10 | 49 | no | 13,450K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1984 | ENGS | Energys Group Ltd | building_construction | 10 | 19 | yes | 126K |  | fail | dilution 20%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency GBP | Duet | open |

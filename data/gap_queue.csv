@@ -1979,7 +1979,7 @@ G-1977,BRN,BARNWELL INDUSTRIES INC,energy,Oil and gas producers,NYSE,10,under $3
 G-1978,WVVI,WILLAMETTE VALLEY VINEYARDS INC,beverages,Beverages,Nasdaq,10,under $300M,38,no,18086,,,losing money; thin trading ~$18K/day,False,Duet,"done (HC small lane, Too hard)"
 G-1979,IMRN,Immuron Ltd,pharma_biotech,Pharma and biotech,Nasdaq,10,under $300M,5,no,42981,,,losing money; thin trading ~$43K/day,True,Duet,"done (HC small lane, Too hard)"
 G-1980,QNTM,Quantum Biopharma Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,10,under $300M,0,no,225212,yes,,,True,Duet tech large,done: Too hard
-G-1981,OST,"Ostin Technology Group Co., Ltd.",tech_hardware,Electronic components,Nasdaq,10,under $300M,18,no,193676,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1981,OST,"Ostin Technology Group Co., Ltd.",tech_hardware,Electronic components,Nasdaq,10,under $300M,18,no,193676,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, trading halted)"
 G-1982,FEMY,FEMASYS INC,medical_devices,Medical devices and supplies,Nasdaq,10,under $300M,2,no,96302,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1983,FAMI,"Farmmi, Inc.",food_household,Packaged food,Nasdaq,10,under $300M,49,no,13449686,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-1984,ENGS,Energys Group Ltd,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,10,under $300M,19,yes,125501,,fail,dilution 20%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency GBP,True,Duet,open
