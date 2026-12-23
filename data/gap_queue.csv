@@ -1252,7 +1252,7 @@ G-1250,LUCD,Lucid Diagnostics Inc.,medical_devices,Medical devices and supplies,
 G-1251,DOYU,DouYu International Holdings Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,87,under $300M,521,no,75990,,,losing money,True,Duet,claimed (mid/small tech lane)
 G-1252,PZG,Paramount Gold Nevada Corp.,materials,Metals mining,NYSE,86,under $300M,0,no,438796,yes,,,False,Duet,open
 G-1253,LGL,LGL GROUP INC,tech_hardware,Electronic components,NYSE,86,under $300M,3,no,73236,,,losing money,False,Duet,done: Too hard (loss-making)
-G-1254,ATOM,Atomera Inc,semiconductors,Semiconductors,Nasdaq,86,under $300M,0,no,2206014,yes,,,False,Duet,claimed (mid/small tech lane)
+G-1254,ATOM,Atomera Inc,semiconductors,Semiconductors,Nasdaq,86,under $300M,0,no,2206014,yes,,,False,Duet,done: Too hard (loss-making with no revenue)
 G-1255,PARK,"Park Dental Partners, Inc.",healthcare_services,Home health and other health services,Nasdaq,86,under $300M,279,no,395410,,,losing money,False,Duet,open
 G-1256,LENZ,"LENZ Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,86,under $300M,12,no,1919259,,,losing money,False,Duet,open
 G-1257,NYXH,Nyxoah SA,medical_devices,Medical devices and supplies,Nasdaq,86,under $300M,33,no,69735,,,losing money,True,Duet,open
