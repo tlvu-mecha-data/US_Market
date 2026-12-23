@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: CGBD
+name: Carlyle Secured Lending, Inc.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'falling NAV and earnings: a BDC whose net asset value per share fell from $17.97 (2022-23) to $15.65 now, with EPS down from $1.58 (2023) to $1.01 (2025) and $0.52 TTM (ROE 6.8% in 2025);
+  a ~13% dividend yield at 0.70x NAV signals the market expects a cut. We cannot say where earnings settle.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (Carlyle) lending first-lien loans to middle-market companies; merged with
+  Carlyle Secured Lending III in 2025 [Reference]. ROE 17.3% (2021), 9-10% (2022-24), 6.8% (2025). Price $11.03 = 0.70x NAV.
+market:
+  price: 11.03
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 68.0
+history:
+- year: 2021
+  revenue: null
+  net_income: 2.635
+  dividends: null
+  buybacks_net: null
+  equity_end: 17.85
+- year: 2022
+  revenue: null
+  net_income: 1.429
+  dividends: null
+  buybacks_net: null
+  equity_end: 17.97
+- year: 2023
+  revenue: null
+  net_income: 1.577
+  dividends: null
+  buybacks_net: null
+  equity_end: 17.97
+- year: 2024
+  revenue: null
+  net_income: 1.514
+  dividends: null
+  buybacks_net: null
+  equity_end: 17.78
+- year: 2025
+  revenue: null
+  net_income: 1.014
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.26
+financial:
+  bvps: 15.65
+  sustainable_roe: 0.07
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

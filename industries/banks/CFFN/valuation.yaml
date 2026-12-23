@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: CFFN
+name: Capitol Federal Financial, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 (years end Sep 30) and Dec 22 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Kansas savings bank (Capitol Federal), mostly fixed-rate home mortgages; FY2023 loss from selling
+  low-yield securities and a goodwill write-off after the 2023 rate shock [Inference]. ROE 7.3% (FY2022), -9.5%, 3.7%, 6.5%, 8.4% (FY2026) as margins recover. Book per share ~$7.7-8.1. Price $6.86 = 0.85x
+  book. Low returns: a thrift that holds mortgages earns little above its cost of capital.'
+market:
+  price: 6.86
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 122.6
+history:
+- year: 2022
+  revenue: null
+  net_income: 0.622
+  dividends: null
+  buybacks_net: null
+  equity_end: 7.9
+- year: 2023
+  revenue: null
+  net_income: -0.761
+  dividends: null
+  buybacks_net: null
+  equity_end: 7.68
+- year: 2024
+  revenue: null
+  net_income: 0.291
+  dividends: null
+  buybacks_net: null
+  equity_end: 7.78
+- year: 2025
+  revenue: null
+  net_income: 0.523
+  dividends: null
+  buybacks_net: null
+  equity_end: 7.92
+- year: 2026
+  revenue: null
+  net_income: 0.687
+  dividends: null
+  buybacks_net: null
+  equity_end: 8.1
+financial:
+  bvps: 8.1
+  sustainable_roe: 0.075
+  retention: 0.5
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -25,3 +25,10 @@ Murphy asked to continue all studies. These had only a one-line Too hard reason;
 
 ## 2026-12-23 — SRCE (1st Source) — Watch, buy $50.78 (Duet)
 - Price $75.15 (Webull close 2026-12-22). Indiana bank with national equipment and aircraft lending; ROE 12-13% since 2021, no preferred, shares shrinking; close to passing the 20c test (~15c). ~10.5%/yr at today's price. Write-up: industries/banks/SRCE/.
+
+## 2026-12-23 — TRST, CPF, CFFN: Watch; CGBD, PWP: Too hard (consumer large lane, overflow)
+- TRST (TrustCo NY): Watch $26.86 vs $48.15 (~6%/yr); steady ROE 7-12%; fails 20c.
+- CPF (Central Pacific Financial): Watch $19.24 vs $32.35 (~7%/yr); ROE 10-15%; fails 20c.
+- CFFN (Capitol Federal): Watch $4.18 vs $6.86 (~8%/yr); low-ROE thrift; fails 20c.
+- CGBD (Carlyle Secured Lending): Too hard; NAV and earnings falling; reference buy $5.87 vs $11.03.
+- PWP (Perella Weinberg): Too hard; losses in 3 of 5 years, negative book; no useful reference value; price $8.06.
