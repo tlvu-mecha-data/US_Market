@@ -1053,7 +1053,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1041 | CYPH | CYPHERPUNK TECHNOLOGIES INC. | banks | 150 | 10 | yes | 17,772K |  | fail | dilution 84%/yr; insiders 7% | Duet | claimed (HC large lane) |
 | G-1042 | NAK | NORTHERN DYNASTY MINERALS LTD | materials | 150 |  | no | 2,432K | yes |  |  | Duet tech large | done: Too hard |
 | G-1043 | APUR | Aperture AC | banks | 150 |  | yes | 162K |  | pass (dilution not checked) | data gaps: no insider holdings (null after retry); only 2 annual years | Duet | done |
-| G-1044 | AP | AMPCO PITTSBURGH CORP | industrial_machinery | 149 | 433 | no | 1,046K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1044 | AP | AMPCO PITTSBURGH CORP | industrial_machinery | 149 | 433 | no | 1,046K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1045 | OBMT | Opportunity Bancorp, Inc. | banks | 148 | 97 | yes | 558K |  | pass | insiders 6% | Duet | done |
 | G-1046 | CIA | CITIZENS, INC. | insurance | 148 | 257 | yes | 436K |  | pass | insiders 4% | Duet | done |
 | G-1047 | CSBR | CHAMPIONS ONCOLOGY, INC. | pharma_biotech | 147 | 62 | no | 51K |  |  | losing money | Duet | done (HC small lane, Too hard) |
