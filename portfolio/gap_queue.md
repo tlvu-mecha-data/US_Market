@@ -730,7 +730,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0718 | MTC | MMTEC, INC. | asset_managers_brokers | 315 | 1 | no | 105K | yes |  |  | Duet tech large | done: Too hard |
 | G-0719 | QTTB | Q32 Bio Inc. | pharma_biotech | 312 | 54 | yes | 5,384K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0720 | RPAY | Repay Holdings Corp | payments | 312 | 421 | no | 2,422K |  |  |  | Duet tech large | done: Too hard |
-| G-0721 | ALOY | REALLOYS INC. | materials | 312 | 3 | no | 6,645K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0721 | ALOY | REALLOYS INC. | materials | 312 | 3 | no | 6,645K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0722 | HCKT | HACKETT GROUP, INC. | business_services | 312 | 284 | yes | 2,973K |  |  |  | Duet | open |
 | G-0723 | SUJA | SUJA LIFE, INC. | beverages | 311 | 357 | no | 1,218K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0724 | USCB | USCB FINANCIAL HOLDINGS, INC. | banks | 310 | 99 | yes | 2,170K |  |  |  | Duet | open |

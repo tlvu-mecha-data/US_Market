@@ -719,7 +719,7 @@ G-0717,FRST,Primis Financial Corp.,banks,Banks,Nasdaq,315,$300M-$1B,232,yes,2122
 G-0718,MTC,"MMTEC, INC.",asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,315,$300M-$1B,1,no,105098,yes,,,True,Duet tech large,done: Too hard
 G-0719,QTTB,Q32 Bio Inc.,pharma_biotech,Pharma and biotech,Nasdaq,312,$300M-$1B,54,yes,5384327,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0720,RPAY,Repay Holdings Corp,payments,Payment processors and fintech,Nasdaq,312,$300M-$1B,421,no,2421882,,,,False,Duet tech large,done: Too hard
-G-0721,ALOY,REALLOYS INC.,materials,Metals mining,Nasdaq,312,$300M-$1B,3,no,6645250,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0721,ALOY,REALLOYS INC.,materials,Metals mining,Nasdaq,312,$300M-$1B,3,no,6645250,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0722,HCKT,"HACKETT GROUP, INC.",business_services,Management consulting and services,Nasdaq,312,$300M-$1B,284,yes,2973302,,,,False,Duet,open
 G-0723,SUJA,"SUJA LIFE, INC.",beverages,Beverages,Nasdaq,311,$300M-$1B,357,no,1218372,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0724,USCB,"USCB FINANCIAL HOLDINGS, INC.",banks,Banks,Nasdaq,310,$300M-$1B,99,yes,2169892,,,,False,Duet,open

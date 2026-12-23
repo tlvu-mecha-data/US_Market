@@ -2685,3 +2685,4 @@ by the screening code; move one here when a person has looked at it.
 | ASPI | materials | 2026-12-23 | unpredictable cash flow | ASP Isotopes Inc.: ~$31M revenue, losses (Webull EPS TTM -$1.30), ~14x sales; isotope enrichment still early. (Duet, Webull). | with steady profit |
 | NNE | utilities | 2026-12-23 | unpredictable cash flow | Nano Nuclear Energy Inc.: no meaningful revenue (~$1M) and losses; small reactors years from sale. (Duet, Webull). | with paying customers |
 | BLDP | electrical_equipment | 2026-12-23 | unpredictable cash flow | Ballard Power Systems Inc.: hydrogen fuel-cell maker losing money for years (Webull EPS TTM -$0.23). (Duet, Webull). | after profit |
+| ALOY | materials | 2026-12-23 | unpredictable cash flow | REalloys Inc.: ~$3M revenue and losses (Webull EPS TTM -$3.39); rare-earth metals plan still early; stock $3.14-$26.90 in the last year. (Duet, Webull). | with real revenue |

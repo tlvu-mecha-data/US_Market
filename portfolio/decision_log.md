@@ -1957,3 +1957,4 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) ASPI: Too hard (losses, early)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) NNE: Too hard (no revenue)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) BLDP: Too hard (losing money)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) ALOY: Too hard (tiny revenue, losses)
