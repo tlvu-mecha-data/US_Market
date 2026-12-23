@@ -872,6 +872,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NVO](../industries/pharma_biotech/NVO/research.md) | pharma_biotech | tailwind | $38.77 | 2026-12-22 | $26.98 | **$16.71** | 132.0% above | 1.0% | — | 29.5% | EV/OE 17.2x | 2026-12-22 |
 |  | [VIK](../industries/restaurants_leisure/VIK/research.md) | restaurants_leisure | neutral | $96.52 | 2026-12-22 | $79.31 | **$41.58** | 132.1% above | 3.2% | — | — | EV/OE 29.1x | 2026-12-21 |
 |  | [RACE](../industries/autos/RACE/research.md) | autos | headwind | $409.68 | 2026-12-22 | $235.33 | **$176.50** | 132.1% above | 3.0% | 46.4% | 50.5% | EV/OE 37.5x | 2026-12-21 |
+|  | [PDEX](../industries/medical_devices/PDEX/research.md) | medical_devices | neutral | $70.26 | 2026-12-23 | $50.42 | **$30.25** | 132.2% above | 0.1% | — | 55.1% | EV/OE 23.1x | 2026-12-23 |
 |  | [SPOT](../industries/media_entertainment/SPOT/research.md) | media_entertainment | tailwind | $618.72 | 2026-12-22 | $380.57 | **$266.40** | 132.3% above | 2.4% | 21.3% | — | EV/OE 45.8x | 2026-12-22 |
 |  | [QLYS](../industries/software/QLYS/research.md) | software | tailwind | $232.23 | 2026-12-22 | $133.24 | **$99.93** | 132.4% above | -1.2% | 36.7% | — | EV/OE 37.4x | 2026-12-22 |
 |  | [CHD](../industries/food_household/CHD/research.md) | food_household | neutral | $109.65 | 2026-12-22 | $69.35 | **$47.18** | 132.4% above | 2.2% | 18.8% | -3.4% | EV/OE 27.1x | 2026-12-22 |

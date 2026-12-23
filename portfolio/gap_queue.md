@@ -886,7 +886,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0874 | MTRX | MATRIX SERVICE CO | building_construction | 227 | 882 | yes | 2,648K |  | pass | insiders 6% | Duet | open |
 | G-0875 | DTIL | PRECISION BIOSCIENCES INC | pharma_biotech | 226 | 45 | no | 3,218K |  |  | losing money | Duet | open |
 | G-0876 | SCTX | Scribe Therapeutics, Inc. | pharma_biotech | 226 | 15 | no | 3,759K |  |  | losing money | Duet | open |
-| G-0877 | PDEX | PRO DEX INC | medical_devices | 226 | 79 | yes | 2,147K |  | pass | buybacks -3%/yr; insiders 37% | Duet | claimed (HC large lane) |
+| G-0877 | PDEX | PRO DEX INC | medical_devices | 226 | 79 | yes | 2,147K |  | pass | buybacks -3%/yr; insiders 37% | Duet | done: Watch, buy $30.25 (Duet HC large lane) |
 | G-0878 | AMRN | AMARIN CORP PLC\UK | pharma_biotech | 226 | 3,529 | no | 617K |  |  | losing money | Duet | open |
 | G-0879 | RMBI | Richmond Mutual Bancorporation, Inc. | banks | 226 | 67 | yes | 1,182K |  | pass | buybacks -4%/yr; insiders 17% | Duet | claimed |
 | G-0880 | RCMT | RCM TECHNOLOGIES, INC. | business_services | 225 | 337 | yes | 1,442K |  | pass | buybacks -10%/yr; insiders 39% | Duet | open |
