@@ -1,0 +1,90 @@
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+ticker: STC
+name: Stewart Information Services Corporation
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
+  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
+notes: TTM EPS $3.98, book $54.83/share, price $45.87. Lean pass (Duet consumer mid/small
+  lane, overflow on small financials).
+market:
+  price: 45.87
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 30.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.85
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 27.37
+- year: 2017
+  revenue: null
+  net_income: 2.06
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 28.34
+- year: 2018
+  revenue: null
+  net_income: 2.01
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 28.4
+- year: 2019
+  revenue: null
+  net_income: 3.31
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 31.52
+- year: 2020
+  revenue: null
+  net_income: 6.22
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 37.6
+- year: 2021
+  revenue: null
+  net_income: 11.9
+  dividends: 1.365
+  buybacks_net: null
+  equity_end: 47.67
+- year: 2022
+  revenue: null
+  net_income: 5.94
+  dividends: 1.65
+  buybacks_net: null
+  equity_end: 50.21
+- year: 2023
+  revenue: null
+  net_income: 1.11
+  dividends: 1.85
+  buybacks_net: null
+  equity_end: 50.11
+- year: 2024
+  revenue: null
+  net_income: 2.61
+  dividends: 1.95
+  buybacks_net: null
+  equity_end: 50.5
+- year: 2025
+  revenue: null
+  net_income: 4.05
+  dividends: 2.05
+  buybacks_net: null
+  equity_end: 54.3
+financial:
+  bvps: 54.83
+  sustainable_roe: 0.09
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

@@ -1,0 +1,90 @@
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+ticker: HFWA
+name: Heritage Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
+  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
+notes: TTM EPS $2.01, book $26.71/share, price $23.69. Lean pass (Duet consumer mid/small
+  lane, overflow on small financials).
+market:
+  price: 23.69
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 40.6
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.3
+  dividends: 0.47
+  buybacks_net: null
+  equity_end: 16.08
+- year: 2017
+  revenue: null
+  net_income: 1.39
+  dividends: 0.51
+  buybacks_net: null
+  equity_end: 16.98
+- year: 2018
+  revenue: null
+  net_income: 1.49
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 20.63
+- year: 2019
+  revenue: null
+  net_income: 1.83
+  dividends: 0.74
+  buybacks_net: null
+  equity_end: 22.1
+- year: 2020
+  revenue: null
+  net_income: 1.29
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 22.85
+- year: 2021
+  revenue: null
+  net_income: 2.73
+  dividends: 0.81
+  buybacks_net: null
+  equity_end: 24.34
+- year: 2022
+  revenue: null
+  net_income: 2.31
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 22.73
+- year: 2023
+  revenue: null
+  net_income: 1.75
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 24.44
+- year: 2024
+  revenue: null
+  net_income: 1.24
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 25.4
+- year: 2025
+  revenue: null
+  net_income: 1.96
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 27.13
+financial:
+  bvps: 26.71
+  sustainable_roe: 0.075
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

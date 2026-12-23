@@ -1,0 +1,90 @@
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+ticker: CTBI
+name: Community Trust Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
+  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
+notes: TTM EPS $6.08, book $48.29/share, price $60.09. Lean pass (Duet consumer mid/small
+  lane, overflow on small financials).
+market:
+  price: 60.09
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 18.2
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.7
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 28.4
+- year: 2017
+  revenue: null
+  net_income: 2.92
+  dividends: 1.3
+  buybacks_net: null
+  equity_end: 30.0
+- year: 2018
+  revenue: null
+  net_income: 3.35
+  dividends: 1.38
+  buybacks_net: null
+  equity_end: 31.81
+- year: 2019
+  revenue: null
+  net_income: 3.64
+  dividends: 1.48
+  buybacks_net: null
+  equity_end: 34.56
+- year: 2020
+  revenue: null
+  net_income: 3.35
+  dividends: 1.53
+  buybacks_net: null
+  equity_end: 36.77
+- year: 2021
+  revenue: null
+  net_income: 4.94
+  dividends: 1.57
+  buybacks_net: null
+  equity_end: 39.13
+- year: 2022
+  revenue: null
+  net_income: 4.58
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 35.05
+- year: 2023
+  revenue: null
+  net_income: 4.36
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 39.01
+- year: 2024
+  revenue: null
+  net_income: 4.61
+  dividends: 1.86
+  buybacks_net: null
+  equity_end: 41.95
+- year: 2025
+  revenue: null
+  net_income: 5.43
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 47.26
+financial:
+  bvps: 48.29
+  sustainable_roe: 0.115
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

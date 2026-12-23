@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DFIN"
+name: "Donnelley Financial Solutions, Inc."
+industry: "asset_managers_brokers"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # capital-markets deal cycle drives a big part of revenue; print business shrinking
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2020-2025, quarters Q1-Q3 2026, Q3 2026 balance sheet, Dec 22 snapshot. 10-K not read (lean pass, Duet consumer mid/small lane overflow on the small financials list)"
+notes: "Revenue $894.5M (2020), $993.3M (2021 deal boom), $833.6M, $797.2M, $781.9M, $767.0M (2025). Operating profit plus one-off lines: $82.8M (2020), $232.9M, $159.6M, $129.1M, $143.2M, $151.5M (2025). Nine months 2026: revenue $614.7M, operating profit $137.1M (+$3.2M one-offs). 2025 net income $32.4M after an $82.8M non-operating charge [Fact, Webull; TODO need the 10-K for what it was]. Sep 30 2026: debt $127.0M, cash $27.2M; 24.5M shares outstanding, 25.0M diluted in Q3 [Fact, Webull]. Diluted shares fell from 35.2M (2021) to 25.0M through buybacks. No dividend."
+
+market:
+  price: 58.32
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 25.0
+
+balance_sheet:
+  period: "Q3 2026 (Sep 30 2026)"
+  short_term_debt: 5.8
+  long_term_debt: 121.2
+  lease_liabilities: 0
+  cash: 27.2
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 894.5, net_income: -25.9, dividends: 0, buybacks_net: , equity_end: , d_and_a: 50.9, capex: , sbc: , interest_expense: 23.8, other_adjustments: 0}
+  - {year: 2021, revenue: 993.3, net_income: 145.9, dividends: 0, buybacks_net: , equity_end: , d_and_a: 40.3, capex: , sbc: , interest_expense: 14.7, other_adjustments: 0}
+  - {year: 2022, revenue: 833.6, net_income: 102.5, dividends: 0, buybacks_net: , equity_end: , d_and_a: 46.3, capex: , sbc: , interest_expense: 6.5, other_adjustments: 0}
+  - {year: 2023, revenue: 797.2, net_income: 82.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: 56.7, capex: , sbc: , interest_expense: 8.0, other_adjustments: 0}
+  - {year: 2024, revenue: 781.9, net_income: 92.4, dividends: 0, buybacks_net: , equity_end: , d_and_a: 60.2, capex: , sbc: , interest_expense: 11.5, other_adjustments: 0}
+  - {year: 2025, revenue: 767.0, net_income: 32.4, dividends: 0, buybacks_net: , equity_end: , d_and_a: 59.3, capex: , sbc: , interest_expense: 15.2, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 120   # UNLEVERED [Inference]. Operating profit before one-off lines: ~$129-160M in 2022-2025 and ~$185M
+                                   # annualised in 2026; mid-cycle ~$160M x 0.75 after tax = $120M. Capitalised software spending taken
+                                   # as equal to depreciation (TODO need the cash flow statement). Stock pay is already inside operating profit.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

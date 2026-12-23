@@ -1,0 +1,90 @@
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+ticker: FMBH
+name: First Mid Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
+  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
+notes: TTM EPS $4.34, book $41.23/share, price $42.12. Lean pass (Duet consumer mid/small
+  lane, overflow on small financials).
+market:
+  price: 42.12
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 24.0
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.05
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 22.51
+- year: 2017
+  revenue: null
+  net_income: 2.13
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 24.32
+- year: 2018
+  revenue: null
+  net_income: 2.52
+  dividends: 0.39
+  buybacks_net: null
+  equity_end: 28.59
+- year: 2019
+  revenue: null
+  net_income: 2.87
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 31.58
+- year: 2020
+  revenue: null
+  net_income: 2.7
+  dividends: 1.21
+  buybacks_net: null
+  equity_end: 33.94
+- year: 2021
+  revenue: null
+  net_income: 2.87
+  dividends: 0.85
+  buybacks_net: null
+  equity_end: 35.06
+- year: 2022
+  revenue: null
+  net_income: 3.6
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 30.96
+- year: 2023
+  revenue: null
+  net_income: 3.15
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 33.29
+- year: 2024
+  revenue: null
+  net_income: 3.3
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 35.42
+- year: 2025
+  revenue: null
+  net_income: 3.83
+  dividends: 0.98
+  buybacks_net: null
+  equity_end: 39.97
+financial:
+  bvps: 41.23
+  sustainable_roe: 0.095
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
