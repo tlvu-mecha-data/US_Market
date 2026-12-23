@@ -1869,7 +1869,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1855 | NEUP | Neuphoria Therapeutics Inc. | pharma_biotech | 16 | 1 | no | 38K |  |  | losing money; thin trading ~$38K/day | Duet | open |
 | G-1856 | BEAT | HeartBeam, Inc. | medical_devices | 16 |  | no | 162K | yes |  |  | Duet | open |
 | G-1857 | DWTX | Dogwood Therapeutics, Inc. | pharma_biotech | 16 | 0 | no | 2,369K | yes |  |  | Duet | open |
-| G-1858 | LEDS | SemiLEDs Corp | semiconductors | 16 | 19 | yes | 15K |  | fail | dilution 19%/yr; insiders 21%; thin trading ~$15K/day | Duet | claimed (mid/small tech lane) |
+| G-1858 | LEDS | SemiLEDs Corp | semiconductors | 16 | 19 | yes | 15K |  | fail | dilution 19%/yr; insiders 21%; thin trading ~$15K/day | Duet | done: Too hard (fails the micro-cap screen: dilution 19%/yr; thin trading ~$15K/day) |
 | G-1859 | ARBK | Argo Blockchain Plc | banks | 16 | 16 | yes | 31K |  | fail | dilution 899%/yr; insiders 0%; data gaps: balance sheet stale (2024-12-31); thin trading ~$31K/day | Duet | open |
 | G-1860 | PRHI | Presurance Holdings, Inc. | insurance | 16 | 35 | no | 102K |  |  | losing money | Duet | open |
 | G-1861 | CCM | Concord Medical Services Holdings Ltd | healthcare_services | 16 | 37 | no | 42K |  |  | losing money; thin trading ~$42K/day | Duet | open |

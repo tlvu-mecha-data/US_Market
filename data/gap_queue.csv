@@ -1856,7 +1856,7 @@ G-1854,SHPH,"Shuttle Pharmaceuticals Holdings, Inc.",pharma_biotech,Pharma and b
 G-1855,NEUP,Neuphoria Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,16,under $300M,1,no,37693,,,losing money; thin trading ~$38K/day,False,Duet,open
 G-1856,BEAT,"HeartBeam, Inc.",medical_devices,Medical devices and supplies,Nasdaq,16,under $300M,,no,162362,yes,,,False,Duet,open
 G-1857,DWTX,"Dogwood Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,16,under $300M,0,no,2368598,yes,,,False,Duet,open
-G-1858,LEDS,SemiLEDs Corp,semiconductors,Semiconductors,Nasdaq,16,under $300M,19,yes,14830,,fail,dilution 19%/yr; insiders 21%; thin trading ~$15K/day,False,Duet,claimed (mid/small tech lane)
+G-1858,LEDS,SemiLEDs Corp,semiconductors,Semiconductors,Nasdaq,16,under $300M,19,yes,14830,,fail,dilution 19%/yr; insiders 21%; thin trading ~$15K/day,False,Duet,done: Too hard (fails the micro-cap screen: dilution 19%/yr; thin trading ~$15K/day)
 G-1859,ARBK,Argo Blockchain Plc,banks,Specialty and consumer finance,Nasdaq,16,under $300M,16,yes,31475,,fail,dilution 899%/yr; insiders 0%; data gaps: balance sheet stale (2024-12-31); thin trading ~$31K/day,True,Duet,open
 G-1860,PRHI,"Presurance Holdings, Inc.",insurance,Property and casualty insurance,Nasdaq,16,under $300M,35,no,102014,,,losing money,False,Duet,open
 G-1861,CCM,Concord Medical Services Holdings Ltd,healthcare_services,Physician and outpatient services,NYSE,16,under $300M,37,no,41960,,,losing money; thin trading ~$42K/day,True,Duet,open
