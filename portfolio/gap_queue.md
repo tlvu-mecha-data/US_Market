@@ -257,9 +257,9 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0245 | MAZE | Maze Therapeutics, Inc. | pharma_biotech | 1,805 | 19 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0246 | KLRA | Kailera Therapeutics, Inc. | pharma_biotech | 1,803 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0247 | SDGR | Schrodinger, Inc. | pharma_biotech | 1,791 | 269 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0248 | CNXC | Concentrix Corp | business_services | 1,789 | 9,995 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0248 | CNXC | Concentrix Corp | business_services | 1,789 | 9,995 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0249 | PRG | PROG Holdings, Inc. | business_services | 1,782 | 2,714 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
-| G-0248 | CNXC | Concentrix Corp | business_services | 1,789 | 9,995 | no |  |  |  |  | Duet | open |
+| G-0248 | CNXC | Concentrix Corp | business_services | 1,789 | 9,995 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0249 | PRG | PROG Holdings, Inc. | business_services | 1,782 | 2,714 | yes |  |  |  |  | Duet | claimed (HC small lane) |
 | G-0250 | ~~INTR~~ | Inter & Co, Inc. | banks | 1,768 | 2,038 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0251 | ZYME | Zymeworks Inc. | pharma_biotech | 1,751 | 256 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |

@@ -254,9 +254,9 @@ G-0244,RXRX,"RECURSION PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,
 G-0245,MAZE,"Maze Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,805",over $1B,19,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0246,KLRA,"Kailera Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,803",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0247,SDGR,"Schrodinger, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,791",over $1B,269,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0249,PRG,"PROG Holdings, Inc.",business_services,Equipment rental and business services,NYSE,"1,782",over $1B,"2,714",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
-G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,open
+G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0249,PRG,"PROG Holdings, Inc.",business_services,Equipment rental and business services,NYSE,"1,782",over $1B,"2,714",yes,,,,,False,Duet,claimed (HC small lane)
 G-0250,INTR,"Inter & Co, Inc.",banks,Banks,Nasdaq,"1,768",over $1B,"2,038",yes,,,,,True,Duet (mid/small financials lane),done
 G-0251,ZYME,Zymeworks Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,751",over $1B,256,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -2769,7 +2769,7 @@ G-0244,RXRX,"RECURSION PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,
 G-0245,MAZE,"Maze Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,805",over $1B,19,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0246,KLRA,"Kailera Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,803",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0247,SDGR,"Schrodinger, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,791",over $1B,269,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0249,PRG,"PROG Holdings, Inc.",business_services,Equipment rental and business services,NYSE,"1,782",over $1B,"2,714",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0250,INTR,"Inter & Co, Inc.",banks,Banks,Nasdaq,"1,768",over $1B,"2,038",yes,,,,,True,Duet (mid/small financials lane),done
 G-0251,ZYME,Zymeworks Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,751",over $1B,256,yes,,,,,False,Duet,"done (HC small lane, Too hard)"

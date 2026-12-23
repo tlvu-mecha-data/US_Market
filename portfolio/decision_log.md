@@ -1687,3 +1687,4 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) RDWR: Rejected (ROE -6% to 5% in 2021-25, ~155x earnings)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) COHU: Too hard (losing money, cyclical)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) UPBD: Too hard ($1.35B debt, subprime leasing)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CNXC: Too hard (large loss, debt, AI risk)
