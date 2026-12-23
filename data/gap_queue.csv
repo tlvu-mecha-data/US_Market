@@ -1285,7 +1285,7 @@ G-1283,ORGO,Organogenesis Holdings Inc.,pharma_biotech,Pharma and biotech,Nasdaq
 G-1284,STHO,Star Holdings,real_estate,Real estate services and developers,Nasdaq,82,under $300M,102,no,144543,,,losing money,False,Duet,open
 G-1285,IPHA,Innate Pharma SA,pharma_biotech,Pharma and biotech,Nasdaq,81,under $300M,6,no,15837,,,losing money; thin trading ~$16K/day,True,Duet,"done (HC small lane, Too hard)"
 G-1286,SIEB,SIEBERT FINANCIAL CORP,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,81,under $300M,103,no,32857,,,losing money; thin trading ~$33K/day,False,Duet,open
-G-1287,NINE,"Nine Energy Service, Inc.",energy,Oilfield services,NYSE,81,under $300M,546,yes,128269,,fail,cash ~4 months of losses; insiders 4%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1287,NINE,"Nine Energy Service, Inc.",energy,Oilfield services,NYSE,81,under $300M,546,yes,128269,,fail,cash ~4 months of losses; insiders 4%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1288,MAYS,MAYS J W INC,real_estate,Real estate services and developers,Nasdaq,81,under $300M,21,no,38628,,,losing money; thin trading ~$39K/day,False,Duet,open
 G-1289,SKYX,SKYX Platforms Corp.,tech_hardware,Appliances and consumer electronics,Nasdaq,80,under $300M,116,no,336757,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
 G-1290,AIIO,ROBO.AI INC.,autos,Auto makers,Nasdaq,80,under $300M,34,yes,2625776,,fail,cash ~0 months of losses; insiders 2%; data gaps: balance sheet stale (2022),True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
