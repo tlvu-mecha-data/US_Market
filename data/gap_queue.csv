@@ -1653,7 +1653,7 @@ G-1651,PFAI,Pinnacle Food Group Ltd,materials,Agriculture,Nasdaq,29,under $300M,
 G-1652,QTI,"QT IMAGING HOLDINGS, INC.",medical_devices,Medical devices and supplies,Nasdaq,29,under $300M,30,no,67990,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1653,CCG,Cheche Group Inc.,insurance,Insurance brokers,Nasdaq,29,under $300M,46,no,77221,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1654,DLHC,DLH Holdings Corp.,business_services,Staffing,Nasdaq,29,under $300M,210,no,118328,,,losing money,False,Duet tech large,done: Too hard
-G-1655,LGO,Largo Inc.,materials,Construction materials (aggregates),Nasdaq,29,under $300M,129,no,99549,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1655,LGO,Largo Inc.,materials,Construction materials (aggregates),Nasdaq,29,under $300M,129,no,99549,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1656,AVX,AVAX ONE TECHNOLOGY LTD.,banks,Specialty and consumer finance,Nasdaq,29,under $300M,9,no,240892,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1657,GAME,"GameSquare Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,29,under $300M,99,no,179094,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1658,SQNS,SEQUANS COMMUNICATIONS,semiconductors,Semiconductors,NYSE,29,under $300M,28,no,276964,,,losing money,True,Duet,done: Too hard (loss-making)
