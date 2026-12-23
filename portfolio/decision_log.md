@@ -2829,3 +2829,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) OPXS: Watch, buy $5.21 vs $7.36 (ROE ~21%, net cash, ~10%/yr)
 - 2026-12-23 (Duet, consumer large lane, gap queue) MXC: Watch, buy $4.14 vs $8.52 (no debt, thin trading)
 - 2026-12-23 (Duet, consumer large lane, gap queue) KEQU: Too hard (cyclical; value ~$26 vs $34.76)
+- 2026-12-23 (Duet, consumer large lane, gap queue) CPSH: Rejected (barely profitable)

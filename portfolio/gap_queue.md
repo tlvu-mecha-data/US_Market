@@ -1327,7 +1327,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1315 | LODE | Comstock Inc. | materials | 75 | 1 | no | 2,136K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1316 | RANI | Rani Therapeutics Holdings, Inc. | pharma_biotech | 75 | 7 | no | 963K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1317 | SRFM | SURF AIR MOBILITY INC. | transportation | 75 | 118 | no | 2,182K |  |  | losing money | Duet | claimed (mid/small tech lane) |
-| G-1318 | CPSH | CPS TECHNOLOGIES CORP/DE/ | materials | 75 | 33 | yes | 354K |  | pass | insiders 18% | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1318 | CPSH | CPS TECHNOLOGIES CORP/DE/ | materials | 75 | 33 | yes | 354K |  | pass | insiders 18% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1319 | LSE | Leishen Energy Holding Co., Ltd. | industrial_machinery | 75 | 21 | no | 35K |  |  | losing money; thin trading ~$35K/day | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1320 | CIGL | Concorde International Group Ltd. | business_services | 74 | 10 | no | 662K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1321 | QXL | QUANTUM X LABS INC. | software | 74 | 1 | no | 36,105K | yes |  |  | Duet | done: Too hard (loss-making with no revenue) |

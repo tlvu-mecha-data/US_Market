@@ -1316,7 +1316,7 @@ G-1314,FLYX,FLYEXCLUSIVE INC.,transportation,Airlines,NYSE,75,under $300M,429,no
 G-1315,LODE,Comstock Inc.,materials,Specialty chemicals and coatings,NYSE,75,under $300M,1,no,2135561,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1316,RANI,"Rani Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,75,under $300M,7,no,962809,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1317,SRFM,SURF AIR MOBILITY INC.,transportation,Airlines,NYSE,75,under $300M,118,no,2181865,,,losing money,False,Duet,claimed (mid/small tech lane)
-G-1318,CPSH,CPS TECHNOLOGIES CORP/DE/,materials,"Glass, cement and stone",Nasdaq,75,under $300M,33,yes,354042,,pass,insiders 18%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1318,CPSH,CPS TECHNOLOGIES CORP/DE/,materials,"Glass, cement and stone",Nasdaq,75,under $300M,33,yes,354042,,pass,insiders 18%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1319,LSE,"Leishen Energy Holding Co., Ltd.",industrial_machinery,Construction and mining machinery,Nasdaq,75,under $300M,21,no,35081,,,losing money; thin trading ~$35K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1320,CIGL,Concorde International Group Ltd.,business_services,"Business services (payments, security, other)",Nasdaq,74,under $300M,10,no,662176,,,losing money,True,Duet,claimed (HC small lane)
 G-1321,QXL,QUANTUM X LABS INC.,software,Software,Nasdaq,74,under $300M,1,no,36105285,yes,,,False,Duet,done: Too hard (loss-making with no revenue)

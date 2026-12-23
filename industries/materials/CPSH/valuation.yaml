@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: CPSH
+name: CPS Technologies Corporation
+industry: materials
+type: operating
+status: rejected
+too_hard_reason: 'Rejected: metal-matrix composites; barely profitable (EPS TTM $0.004, ~930x).'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 and Dec 23 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit if margins return.
+market:
+  price: 3.72
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 19.6
