@@ -1751,7 +1751,7 @@ G-1749,LITS,"Lite Strategy, Inc.",banks,Specialty and consumer finance,Nasdaq,23
 G-1750,GRSD,GRANDSTAND Ltd,restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,23,under $300M,165,no,209370,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1751,CVM,CEL SCI CORP,pharma_biotech,Pharma and biotech,NYSE,23,under $300M,0,no,438841,yes,,,False,Duet tech large,done: Too hard
 G-1752,AETR,AETHERION TECHNOLOGIES INC.,industrial_machinery,Engines and farm machinery,Nasdaq,23,under $300M,9,no,70267,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
-G-1753,EYPT,"EyePoint, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,23,under $300M,3,no,1162024,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1753,EYPT,"EyePoint, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,23,under $300M,3,no,1162024,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1754,QRHC,Quest Resource Holding Corp,business_services,Waste management,Nasdaq,23,under $300M,248,no,24460,,,losing money; thin trading ~$24K/day,False,Duet tech large,done: Too hard
 G-1755,XTNT,"Xtant Medical Holdings, Inc.",medical_devices,Medical devices and supplies,NYSE,22,under $300M,101,no,40886,,,losing money; thin trading ~$41K/day,False,Duet,"done (HC small lane, Too hard)"
 G-1756,BVC,BitVentures Ltd,asset_managers_brokers,Asset managers,Nasdaq,22,under $300M,1,yes,95228,,pass,buybacks -47%/yr; insiders 1%; data gaps: FY2023 and balance sheet in CNY; balance sheet stale (2021);,True,Duet,claimed
