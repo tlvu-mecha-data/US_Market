@@ -851,7 +851,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0833 | EDIT | Editas Medicine, Inc. | pharma_biotech | 247 | 50 | no | 5,621K |  |  | losing money | Duet | open |
 | G-0834 | NGEN | NERVGEN PHARMA CORP. | pharma_biotech | 245 |  | no | 2,735K | yes |  |  | Duet | open |
 | G-0835 | ENHA | Enhanced Group Inc. | restaurants_leisure | 245 |  | yes | 335K | yes | fail | buybacks -18%/yr; insiders 19% | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-0836 | RGCO | RGC RESOURCES INC | utilities | 245 | 108 | yes | 570K |  | pass | insiders 22% | Duet | claimed (IMS lane) |
+| G-0836 | RGCO | RGC RESOURCES INC | utilities | 245 | 108 | yes | 570K |  | pass | insiders 22% | Duet | done: Watch buy 9.81 |
 | G-0837 | PROF | Profound Medical Corp. | medical_devices | 244 | 24 | no | 1,100K |  |  | losing money | Duet | open |
 | G-0838 | TMQ | Trilogy Metals Inc. | materials | 244 |  | no | 2,243K | yes |  |  | Duet tech large | claimed |
 | G-0839 | BAK | BRASKEM SA | materials | 243 | 9,361 | no | 554K |  |  | losing money | Duet | open |
@@ -868,8 +868,8 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0850 | HLP | Hongli Group Inc. | industrial_machinery | 239 | 13 | yes | 181K |  | fail | dilution 83%/yr; insiders 16%; data gaps: no balance sheet (empty twice) | Duet | open |
 | G-0851 | FBLA | FB Bancorp, Inc. /MD/ | banks | 239 | 38 | no | 1,357K |  |  | losing money | Duet | open |
 | G-0852 | WNEB | Western New England Bancorp, Inc. | banks | 238 | 88 | yes | 935K |  | pass | buybacks -3%/yr; insiders 8% | Duet | done |
-| G-0853 | RELL | RICHARDSON ELECTRONICS, LTD. | business_services | 238 | 239 | yes | 2,892K |  | pass | insiders 3% | Duet | claimed (IMS lane) |
-| G-0854 | IDR | Idaho Strategic Resources, Inc. | materials | 238 | 52 | yes | 4,375K |  | pass | insiders 9% | Duet | claimed (IMS lane) |
+| G-0853 | RELL | RICHARDSON ELECTRONICS, LTD. | business_services | 238 | 239 | yes | 2,892K |  | pass | insiders 3% | Duet | done: Watch buy 6.43 |
+| G-0854 | IDR | Idaho Strategic Resources, Inc. | materials | 238 | 52 | yes | 4,375K |  | pass | insiders 9% | Duet | done: Too hard |
 | G-0855 | ANTX | AN2 Therapeutics, Inc. | pharma_biotech | 238 |  | no | 2,193K | yes |  |  | Duet | open |
 | G-0856 | SNFCA | SECURITY NATIONAL FINANCIAL CORP | banks | 237 | 326 | yes | 584K |  | pass | insiders 6% | Duet | done |
 | G-0857 | MAGH | Magnitude International Ltd | building_construction | 237 | 15 | no |  |  |  | losing money | Duet | open |
@@ -877,9 +877,9 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0859 | BMM | Blue Moon Metals Inc. | materials | 236 |  | no | 1,041K | yes |  |  | Duet tech large | claimed |
 | G-0860 | FXNC | FIRST NATIONAL CORP /VA/ | banks | 235 | 96 | yes | 934K |  | fail | dilution 13%/yr; insiders 16% | Duet | open |
 | G-0861 | KROS | Keros Therapeutics, Inc. | pharma_biotech | 234 | 40 | no | 3,342K |  |  | losing money | Duet | open |
-| G-0862 | AENT | ALLIANCE ENTERTAINMENT HOLDING CORP | business_services | 233 | 1,174 | yes | 160K |  | pass | insiders 96% | Duet | claimed (IMS lane) |
-| G-0863 | SND | Smart Sand, Inc. | materials | 233 | 452 | yes | 925K |  | pass | buybacks -2%/yr; insiders 19% | Duet | claimed (IMS lane) |
-| G-0864 | ASYS | AMTECH SYSTEMS INC | industrial_machinery | 233 | 86 | yes | 4,203K |  | pass | insiders 6% | Duet | claimed (IMS lane) |
+| G-0862 | AENT | ALLIANCE ENTERTAINMENT HOLDING CORP | business_services | 233 | 1,174 | yes | 160K |  | pass | insiders 96% | Duet | done: Too hard |
+| G-0863 | SND | Smart Sand, Inc. | materials | 233 | 452 | yes | 925K |  | pass | buybacks -2%/yr; insiders 19% | Duet | done: Too hard |
+| G-0864 | ASYS | AMTECH SYSTEMS INC | industrial_machinery | 233 | 86 | yes | 4,203K |  | pass | insiders 6% | Duet | done: Too hard |
 | G-0865 | XPOF | Xponential Fitness, Inc. | restaurants_leisure | 232 | 272 | no | 2,399K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-0866 | AZ | A2Z CUST2MATE SOLUTIONS CORP. | industrial_machinery | 231 | 24 | no | 1,728K |  |  | losing money | Duet | open |
 | G-0867 | YSG | Yatsen Holding Ltd | food_household | 231 | 661 | no | 247K |  |  | losing money | Duet | open |
@@ -889,25 +889,25 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0871 | GLSI | Greenwich LifeSciences, Inc. | pharma_biotech | 230 |  | no | 4,647K | yes |  |  | Duet | open |
 | G-0872 | TRX | TRX GOLD Corp | materials | 229 | 127 | no | 852K |  |  | losing money | Duet | open |
 | G-0873 | EFTY | ETOILES CAPITAL GROUP CO., LTD | business_services | 227 | 1 | no |  | yes |  |  | Duet tech large | claimed |
-| G-0874 | MTRX | MATRIX SERVICE CO | building_construction | 227 | 882 | yes | 2,648K |  | pass | insiders 6% | Duet | claimed (IMS lane) |
+| G-0874 | MTRX | MATRIX SERVICE CO | building_construction | 227 | 882 | yes | 2,648K |  | pass | insiders 6% | Duet | done: Too hard |
 | G-0875 | DTIL | PRECISION BIOSCIENCES INC | pharma_biotech | 226 | 45 | no | 3,218K |  |  | losing money | Duet | open |
 | G-0876 | SCTX | Scribe Therapeutics, Inc. | pharma_biotech | 226 | 15 | no | 3,759K |  |  | losing money | Duet | open |
 | G-0877 | PDEX | PRO DEX INC | medical_devices | 226 | 79 | yes | 2,147K |  | pass | buybacks -3%/yr; insiders 37% | Duet | done: Watch, buy $30.25 (Duet HC large lane) |
 | G-0878 | AMRN | AMARIN CORP PLC\UK | pharma_biotech | 226 | 3,529 | no | 617K |  |  | losing money | Duet | open |
 | G-0879 | RMBI | Richmond Mutual Bancorporation, Inc. | banks | 226 | 67 | yes | 1,182K |  | pass | buybacks -4%/yr; insiders 17% | Duet | done |
-| G-0880 | RCMT | RCM TECHNOLOGIES, INC. | business_services | 225 | 337 | yes | 1,442K |  | pass | buybacks -10%/yr; insiders 39% | Duet | claimed (IMS lane) |
+| G-0880 | RCMT | RCM TECHNOLOGIES, INC. | business_services | 225 | 337 | yes | 1,442K |  | pass | buybacks -10%/yr; insiders 39% | Duet | done: Watch buy 16.46 |
 | G-0881 | KWY | KINGSWAY Corp | insurance | 225 | 159 | no | 988K |  |  | losing money | Duet | open |
 | G-0882 | ARTV | Artiva Biotherapeutics, Inc. | pharma_biotech | 224 | 1 | no | 6,427K |  |  | losing money | Duet | open |
 | G-0883 | HTT | High Templar Tech Ltd | banks | 221 | 3 | yes | 84K |  | pass | buybacks -12%/yr; insiders 3%; data gaps: currency CNY | Duet | done |
 | G-0884 | OSG | OCTAVE SPECIALTY GROUP INC | insurance | 219 | 325 | no | 1,754K |  |  | losing money | Duet | open |
-| G-0885 | ALTO | Alto Ingredients, Inc. | materials | 218 | 960 | yes | 2,646K |  | pass | insiders 7% | Duet | claimed (IMS lane) |
+| G-0885 | ALTO | Alto Ingredients, Inc. | materials | 218 | 960 | yes | 2,646K |  | pass | insiders 7% | Duet | done: Too hard |
 | G-0886 | VOGX | Vogenx, Inc. | pharma_biotech | 217 |  | no | 2,321K | yes |  |  | Duet | open |
 | G-0887 | EFSI | EAGLE FINANCIAL SERVICES INC | banks | 217 | 91 | yes | 1,121K |  | fail | dilution 14%/yr; insiders 19% | Duet | open |
-| G-0888 | OFLX | Omega Flex, Inc. | industrial_machinery | 217 | 98 | yes | 954K |  | pass | insiders 41% | Duet | claimed (IMS lane) |
+| G-0888 | OFLX | Omega Flex, Inc. | industrial_machinery | 217 | 98 | yes | 954K |  | pass | insiders 41% | Duet | done: Watch buy 11.27 |
 | G-0889 | CLPT | ClearPoint Neuro, Inc. | medical_devices | 217 | 45 | no | 3,962K |  |  | losing money | Duet | open |
 | G-0890 | RPGL | Republic Power Group Ltd | software | 217 | 9,831 | no | 1,339K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-0891 | ARCT | Arcturus Therapeutics Holdings Inc. | pharma_biotech | 216 | 31 | no | 4,987K |  |  | losing money | Duet | open |
-| G-0892 | PCYO | PURE CYCLE CORP | utilities | 216 | 36 | yes | 1,203K |  | pass | insiders 6% | Duet | open |
+| G-0892 | PCYO | PURE CYCLE CORP | utilities | 216 | 36 | yes | 1,203K |  | pass | insiders 6% | Duet | claimed (IMS lane) |
 | G-0893 | FCAP | FIRST CAPITAL INC | banks | 215 | 56 | yes | 2,657K |  | pass | insiders 5% | Duet | done |
 | G-0894 | AMWL | American Well Corp | business_services | 214 | 212 | no | 2,378K |  |  | losing money | Duet | open |
 | G-0895 | DGXX | Digi Power X Inc. | banks | 213 | 26 | no | 6,961K |  |  | losing money | Duet | open |
@@ -925,6 +925,9 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0907 | PEBK | PEOPLES BANCORP OF NORTH CAROLINA INC | banks | 205 | 93 | yes | 1,580K |  | pass | insiders 29% | Duet | claimed |
 | G-0908 | OMSE | OMS Energy Technologies Inc. | industrial_machinery | 205 | 67 | yes | 92K |  | pass | insiders 66%; data gaps: no balance sheet (empty twice) | Duet | open |
 | G-0909 | EML | EASTERN CO | industrial_machinery | 205 | 254 | yes | 1,911K |  | pass | insiders 10% | Duet | open |
+| G-0907 | PEBK | PEOPLES BANCORP OF NORTH CAROLINA INC | banks | 205 | 93 | yes | 1,580K |  | pass | insiders 29% | Duet | open |
+| G-0908 | OMSE | OMS Energy Technologies Inc. | industrial_machinery | 205 | 67 | yes | 92K |  | pass | insiders 66%; data gaps: no balance sheet (empty twice) | Duet | claimed (IMS lane) |
+| G-0909 | EML | EASTERN CO | industrial_machinery | 205 | 254 | yes | 1,911K |  | pass | insiders 10% | Duet | claimed (IMS lane) |
 | G-0910 | FEAM | 5E Advanced Materials, Inc. | materials | 205 |  | no | 1,016K | yes |  |  | Duet tech large | claimed |
 | G-0911 | TMS | Teamshares Inc | retail | 204 |  | no | 747K | yes |  |  | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-0912 | CFBK | CF BANKSHARES INC. | banks | 203 | 63 | yes | 1,109K |  | pass | insiders 17% | Duet | claimed |
@@ -935,6 +938,8 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0917 | TCX | TUCOWS INC /PA/ | it_services | 201 | 397 | no | 2,072K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0918 | OPBK | OP Bancorp | banks | 201 | 102 | yes | 696K |  | pass | insiders 26% | Duet | claimed |
 | G-0919 | SIF | SIFCO INDUSTRIES INC | aerospace_defense | 199 | 107 | yes | 1,918K |  | pass | insiders 53% | Duet | open |
+| G-0918 | OPBK | OP Bancorp | banks | 201 | 102 | yes | 696K |  | pass | insiders 26% | Duet | open |
+| G-0919 | SIF | SIFCO INDUSTRIES INC | aerospace_defense | 199 | 107 | yes | 1,918K |  | pass | insiders 53% | Duet | claimed (IMS lane) |
 | G-0920 | HKD | AMTD Digital Inc. | banks | 199 | 51 | yes | 220K |  | fail | dilution 23%/yr; data gaps: balance sheet stale (2021) and in HKD; no insider data | Duet | open |
 | G-0921 | XYF | X Financial | banks | 199 | 825 | yes | 310K |  | pass | buybacks -8%/yr; insiders 18%; data gaps: figures in CNY | Duet | claimed |
 | G-0922 | AIOS | AIOS Tech Inc. | it_services | 198 | 14 | no | 74K |  |  | losing money | Duet | done: Too hard (loss-making) |
@@ -942,17 +947,17 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0924 | PNNT | PENNANTPARK INVESTMENT CORP | asset_managers_brokers | 198 | 100 | yes | 3,356K |  | pass | insiders 4% | Duet | claimed |
 | G-0925 | MFIN | MEDALLION FINANCIAL CORP | banks | 198 | 249 | yes | 786K |  | pass | insiders 33% | Duet | claimed |
 | G-0926 | FWDI | Forward Industries, Inc. | banks | 198 | 57 | no | 6,281K |  |  | losing money | Duet | open |
-| G-0927 | TG | TREDEGAR CORP | materials | 197 | 794 | yes | 1,214K |  | pass | insiders 33% | Duet | open |
+| G-0927 | TG | TREDEGAR CORP | materials | 197 | 794 | yes | 1,214K |  | pass | insiders 33% | Duet | claimed (IMS lane) |
 | G-0928 | IMRX | Immuneering Corp | pharma_biotech | 197 | 0 | no | 2,396K | yes |  |  | Duet | open |
 | G-0929 | FINW | Finwise Bancorp | banks | 196 | 245 | yes | 534K |  | pass | insiders 41% | Duet | claimed |
 | G-0930 | LCTX | Lineage Cell Therapeutics, Inc. | pharma_biotech | 196 | 11 | yes | 1,359K |  | fail | dilution 11%/yr; cash ~9 months of losses; insiders 9% | Duet | open |
 | G-0931 | PHOS | First Phosphate Corp. | materials | 196 |  | no | 130K | yes |  |  | Duet tech large | claimed |
-| G-0932 | GWRS | Global Water Resources, Inc. | utilities | 196 | 61 | yes | 900K |  | pass | insiders 17% | Duet | open |
+| G-0932 | GWRS | Global Water Resources, Inc. | utilities | 196 | 61 | yes | 900K |  | pass | insiders 17% | Duet | claimed (IMS lane) |
 | G-0933 | NKLR | Terra Innovatum Global N.V. | industrial_machinery | 196 |  | yes | 1,167K | yes | fail | dilution 46%/yr; insiders 36% | Duet tech large | claimed |
 | G-0934 | FTH | Faeth Therapeutics, Inc. | pharma_biotech | 194 |  | no | 5,394K | yes |  |  | Duet | open |
 | G-0935 | CADL | Candel Therapeutics, Inc. | pharma_biotech | 194 | 0 | no | 12,423K | yes |  |  | Duet | open |
 | G-0936 | ANIK | Anika Therapeutics, Inc. | medical_devices | 194 | 123 | no | 1,494K |  |  | losing money | Duet | open |
-| G-0937 | ANNA | AleAnna, Inc. | energy | 193 | 81 | yes | 295K |  | pass | buybacks -15%/yr; insiders 16% | Duet | open |
+| G-0937 | ANNA | AleAnna, Inc. | energy | 193 | 81 | yes | 295K |  | pass | buybacks -15%/yr; insiders 16% | Duet | claimed (IMS lane) |
 | G-0938 | AGXI | ACE GREEN HOLDINGS, INC. | business_services | 193 |  | no | 1,665K | yes |  |  | Duet tech large | claimed |
 | G-0939 | CUVL | Clinuvel Pharmaceuticals Ltd | pharma_biotech | 193 | 65 | yes | 81K |  | pass | data gaps: no insider holdings data | Duet | done: Watch, buy A$6.79, price below (Duet HC large lane) |
 | G-0940 | LIEN | Chicago Atlantic BDC, Inc. | asset_managers_brokers | 193 | 60 | yes | 376K |  | fail | dilution 54%/yr; insiders 1% | Duet | open |
@@ -963,7 +968,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0945 | RAIL | FreightCar America, Inc. | aerospace_defense | 189 | 380 | no | 1,609K |  |  | losing money | Duet | open |
 | G-0946 | EH | EHang Holdings Ltd | aerospace_defense | 188 | 40 | no | 3,356K |  |  | losing money | Duet | open |
 | G-0947 | NEGG | Newegg Commerce, Inc. | retail | 188 | 968 | yes | 505K |  | pass | insiders 26% | Duet | done (consumer large lane, 2026-12-23) |
-| G-0948 | TAYD | TAYLOR DEVICES, INC. | industrial_machinery | 188 | 39 | yes | 672K |  | pass | buybacks -3%/yr; insiders 4% | Duet | open |
+| G-0948 | TAYD | TAYLOR DEVICES, INC. | industrial_machinery | 188 | 39 | yes | 672K |  | pass | buybacks -3%/yr; insiders 4% | Duet | claimed (IMS lane) |
 | G-0949 | MDWD | MediWound Ltd. | pharma_biotech | 187 | 11 | no | 3,025K |  |  | losing money | Duet | open |
 | G-0950 | EMP | ENTERGY MISSISSIPPI, LLC | utilities | 186 | 1,413 | yes | 560K |  | pass (dilution not checked) | data gaps: no income statement; no balance sheet; no insider holdings | Duet | open |
 | G-0951 | BOOM | DMC Global Inc. | materials | 186 | 609 | no | 3,525K |  |  | losing money | Duet | open |
@@ -987,7 +992,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0969 | ACIU | AC Immune SA | pharma_biotech | 179 | 24 | no | 1,061K |  |  | losing money | Duet | open |
 | G-0970 | UXIN | Uxin Ltd | business_services | 179 | 634 | no | 101K |  |  | losing money | Duet | open |
 | G-0971 | DHX | DHI GROUP, INC. | business_services | 178 | 124 | yes | 1,921K |  | fail | cash ~3 months of losses; insiders 25% | Duet | open |
-| G-0972 | CMT | CORE MOLDING TECHNOLOGIES INC | materials | 177 | 296 | yes | 633K |  | pass | insiders 13% | Duet | open |
+| G-0972 | CMT | CORE MOLDING TECHNOLOGIES INC | materials | 177 | 296 | yes | 633K |  | pass | insiders 13% | Duet | claimed (IMS lane) |
 | G-0973 | LX | LexinFintech Holdings Ltd. | banks | 176 | 1,763 | no | 1,553K |  |  | losing money | Duet | open |
 | G-0974 | ELVA | Electrovaya Inc. | tech_hardware | 176 | 70 | yes | 2,210K |  | fail | dilution 15%/yr; insiders 31% | Duet | done: Too hard (fails the micro-cap screen: dilution 15%/yr) |
 | G-0975 | MRBK | Meridian Corp | banks | 176 | 127 | yes | 1,302K |  | pass | insiders 17% | Duet | claimed |
@@ -1019,6 +1024,8 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1001 | NEN | NEW ENGLAND REALTY ASSOCIATES LIMITED PA | real_estate | 166 | 96 | no | 363K |  |  | losing money | Duet | open |
 | G-1002 | SMID | SMITH MIDLAND CORP | materials | 165 | 91 | yes | 1,365K |  | pass | insiders 15% | Duet | open |
 | G-1003 | BVFL | BV Financial, Inc. | banks | 165 | 40 | yes | 382K |  | pass | insiders 16% | Duet | claimed |
+| G-1002 | SMID | SMITH MIDLAND CORP | materials | 165 | 91 | yes | 1,365K |  | pass | insiders 15% | Duet | claimed (IMS lane) |
+| G-1003 | BVFL | BV Financial, Inc. | banks | 165 | 40 | yes | 382K |  | pass | insiders 16% | Duet | open |
 | G-1004 | KRMD | KORU Medical Systems, Inc. | medical_devices | 164 | 43 | no | 1,799K |  |  | losing money | Duet | open |
 | G-1005 | PAMT | PAMT CORP | transportation | 164 | 610 | no | 281K |  |  | losing money | Duet | open |
 | G-1006 | GPJA | GEORGIA POWER CO | utilities | 163 |  | no | 930K | yes |  |  | Duet tech large | claimed |

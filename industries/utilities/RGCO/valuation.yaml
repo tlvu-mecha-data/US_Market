@@ -1,0 +1,45 @@
+# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a regulated utility).
+ticker: RGCO
+name: RGC Resources
+industry: utilities
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2021-26 (Sep year end), Sep 2026 balance sheet, Webull price and TTM EPS
+notes: "Micro-cap (gap queue G-0836). Regulated natural gas utility for Roanoke, Virginia (Roanoke Gas), plus a small stake in the Mountain Valley Pipeline [Reference]. Caution checks: Deloitte audits it (FY2026 proxy); no related-party deals FY2024-25; insiders ~7%, Anita Zucker 12.8%; small share issuance through the dividend plan and an at-the-market program; no going-concern item found; reverse-split and delisting notices not searched [Reference: stocktitan, company annual report]. Average trading ~$0.27M a day. EPS FY2021-26 $1.22, 0.45 normalized (FY2022 had a $55M pipeline write-down), 1.14, 1.16, 1.29, 1.32 [Fact]."
+market:
+  price: 23.09  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
+  diluted_shares_m: 10.44
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 158
+  lease_liabilities: 0
+  cash: 2
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 84, net_income: -32, dividends: 7, buybacks_net: -3, equity_end: 95, d_and_a: 10, capex: 25, sbc: 0}
+- {year: 2023, revenue: 97, net_income: 11, dividends: 8, buybacks_net: -3, equity_end: 103, d_and_a: 10, capex: 25, sbc: 0}
+- {year: 2024, revenue: 85, net_income: 12, dividends: 8, buybacks_net: -5, equity_end: 110, d_and_a: 11, capex: 22, sbc: 0}
+- {year: 2025, revenue: 95, net_income: 13, dividends: 9, buybacks_net: -2, equity_end: 116, d_and_a: 11, capex: 21, sbc: 0}
+- {year: 2026, revenue: 108, net_income: 14, dividends: 9, buybacks_net: -2, equity_end: 121, d_and_a: 12, capex: 22, sbc: 0}
+financial:
+  bvps: 11.59               # [Fact] equity $120.9m / 10.44m shares at 30 Sep 2026 (Webull)
+  sustainable_roe: 0.11     # [Inference] EPS ~$1.30 on ~$11.6 book
+  retention: 0.34           # [Fact] dividend ~$0.87 vs EPS ~$1.32
+  eps_normalized: 1.30      # [Inference] FY2025 $1.29, FY2026 $1.32
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  exit_pb: 1.6              # [Inference] small gas utilities ~1.5-2x book; now ~2.0x
+  holding_years: 5
+  target_return: 0.20
+  margin_of_safety: 0.30    # medium risk (single small gas utility, thin trading)

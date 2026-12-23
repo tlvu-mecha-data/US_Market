@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit ~$12M x (1-0.25) = ~$9M plus ~$1M interest on cash. Operating profit fell every year from $35M (2021) to $17M (2025).
+ticker: OFLX
+name: Omega Flex
+industry: building_construction
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0888). Makes flexible metal hose and corrugated stainless steel gas tubing (TracPipe, CounterStrike) for homes and buildings [Reference]. Caution checks: Reed family trusts control ~56%, insiders ~65%; RSM audits it but the audit committee is reviewing auditors, so a change is possible; lightning product-liability claims continue and the company now self-insures claims on product made from Sep 2025; no debt; no dilution; no going-concern item found [Reference: proxy]. Average trading ~$1M a day."
+market:
+  price: 21.5
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 10.09
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 43
+  short_term_investments: 0
+  operating_cash_needed: 8
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 130, net_income: 26, dividends: 12, buybacks_net: 0, equity_end: , d_and_a: 1, capex: 1, sbc: 0}
+- {year: 2022, revenue: 126, net_income: 24, dividends: 10, buybacks_net: 0, equity_end: , d_and_a: 1, capex: 1, sbc: 0}
+- {year: 2023, revenue: 112, net_income: 21, dividends: 13, buybacks_net: 0, equity_end: , d_and_a: 1, capex: 2, sbc: 0}
+- {year: 2024, revenue: 102, net_income: 18, dividends: 14, buybacks_net: 0, equity_end: , d_and_a: 1, capex: 2, sbc: 0}
+- {year: 2025, revenue: 98, net_income: 15, dividends: 14, buybacks_net: 0, equity_end: 81, d_and_a: 1, capex: 2, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 10
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

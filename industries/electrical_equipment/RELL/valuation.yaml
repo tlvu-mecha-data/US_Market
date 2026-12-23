@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit ~$11M (FY2023 peak $25M, FY2024-25 about zero) x (1-0.25) = ~$8M plus ~$1M interest on cash. Cash from operations has been weak because of inventory.
+ticker: RELL
+name: Richardson Electronics
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0853). Sells and makes power and microwave tubes, ultracapacitor modules for wind turbines and other green-energy uses, and replacement CT scanner tubes [Reference]. Caution checks: BDO audits it with a clean internal-control opinion (May 2026); no related-party deals; controlled by Edward Richardson (~61% of votes through Class B shares); little dilution; no going-concern item found; reverse-split and delisting notices not searched [Reference: company 10-K and proxy]. No debt; inventory $103M."
+market:
+  price: 15.84
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 14.88
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 37
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 225, net_income: 18, dividends: 3, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 4, sbc: 0}
+- {year: 2023, revenue: 263, net_income: 22, dividends: 3, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 7, sbc: 0}
+- {year: 2024, revenue: 197, net_income: 0, dividends: 3, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 4, sbc: 0}
+- {year: 2025, revenue: 209, net_income: -1, dividends: 3, buybacks_net: 0, equity_end: , d_and_a: 3, capex: 3, sbc: 0}
+- {year: 2026, revenue: 229, net_income: 6, dividends: 3, buybacks_net: 0, equity_end: 169, d_and_a: 3, capex: 4, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 9
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -1046,3 +1046,12 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 ## 2026-12-23 — VMD Watch $3.72, BWAY Watch $4.47, INFU Watch $3.80 (Duet gap queue)
 - All priced far above buy: about 25x, 45x and 30x owner earnings.
 ## 2026-12-23 — EMBC, CRMD, ALEC, PBYI, ZJYL, QTTB, PLX — Too hard (Duet gap queue)
+- PAYP: Watch, buy $4.52 vs $14.76 (P/B ~3.6, ROE ~16%)
+- TXG: Too hard (losing money)
+- HQY: Watch, buy $49.16 vs $100.86 (~25x owner earnings, rate-sensitive)
+- ADT: Too hard ($10 cash deal by Thrive Holdings pending)
+- TXNM: Too hard (Blackstone Infrastructure cash deal pending)
+
+## 2026-12-23 — Micro-caps batch 2 (gap queue, Duet)
+- Watch: RCMT $16.46 ($31.49, ~5%/yr), OFLX $11.27 ($21.50), RGCO $9.81 ($23.09, utility, book method), RELL $6.43 ($15.84). None near a buy price.
+- Too hard: IDR (gold, dilution, small auditor), AENT (going-concern history, related party, thin float), SND (weak profit, customer concentration), ASYS (losses, dilution), MTRX (operating losses every year), ALTO (losses, tax-credit profit).

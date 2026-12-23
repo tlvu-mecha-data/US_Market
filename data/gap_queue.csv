@@ -834,7 +834,7 @@ G-0832,ASLE,AerSale Corp,business_services,Industrial and other distribution,Nas
 G-0833,EDIT,"Editas Medicine, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,247,under $300M,50,no,5621122,,,losing money,False,Duet,open
 G-0834,NGEN,NERVGEN PHARMA CORP.,pharma_biotech,Pharma and biotech,Nasdaq,245,under $300M,,no,2734663,yes,,,True,Duet,open
 G-0835,ENHA,Enhanced Group Inc.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,245,under $300M,,yes,334745,yes,fail,buybacks -18%/yr; insiders 19%,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-0836,RGCO,RGC RESOURCES INC,utilities,Electric and gas utilities,Nasdaq,245,under $300M,108,yes,570434,,pass,insiders 22%,False,Duet,claimed (IMS lane)
+G-0836,RGCO,RGC RESOURCES INC,utilities,Electric and gas utilities,Nasdaq,245,under $300M,108,yes,570434,,pass,insiders 22%,False,Duet,done: Watch buy 9.81
 G-0837,PROF,Profound Medical Corp.,medical_devices,Medical devices and supplies,Nasdaq,244,under $300M,24,no,1100130,,,losing money,False,Duet,open
 G-0838,TMQ,Trilogy Metals Inc.,materials,Metals mining,NYSE,244,under $300M,,no,2243413,yes,,,False,Duet tech large,claimed
 G-0839,BAK,BRASKEM SA,materials,Specialty chemicals and coatings,NYSE,243,under $300M,"9,361",no,553891,,,losing money,True,Duet,open
@@ -851,8 +851,8 @@ G-0849,RCKT,"ROCKET PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nas
 G-0850,HLP,Hongli Group Inc.,industrial_machinery,Industrial machinery,Nasdaq,239,under $300M,13,yes,181112,,fail,dilution 83%/yr; insiders 16%; data gaps: no balance sheet (empty twice),True,Duet,open
 G-0851,FBLA,"FB Bancorp, Inc. /MD/",banks,Banks,Nasdaq,239,under $300M,38,no,1357295,,,losing money,False,Duet,open
 G-0852,WNEB,"Western New England Bancorp, Inc.",banks,Banks,Nasdaq,238,under $300M,88,yes,934800,,pass,buybacks -3%/yr; insiders 8%,False,Duet,done
-G-0853,RELL,"RICHARDSON ELECTRONICS, LTD.",business_services,Industrial and other distribution,Nasdaq,238,under $300M,239,yes,2891635,,pass,insiders 3%,False,Duet,claimed (IMS lane)
-G-0854,IDR,"Idaho Strategic Resources, Inc.",materials,Metals mining,NYSE,238,under $300M,52,yes,4375272,,pass,insiders 9%,False,Duet,claimed (IMS lane)
+G-0853,RELL,"RICHARDSON ELECTRONICS, LTD.",business_services,Industrial and other distribution,Nasdaq,238,under $300M,239,yes,2891635,,pass,insiders 3%,False,Duet,done: Watch buy 6.43
+G-0854,IDR,"Idaho Strategic Resources, Inc.",materials,Metals mining,NYSE,238,under $300M,52,yes,4375272,,pass,insiders 9%,False,Duet,done: Too hard
 G-0855,ANTX,"AN2 Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,238,under $300M,,no,2193490,yes,,,False,Duet,open
 G-0856,SNFCA,SECURITY NATIONAL FINANCIAL CORP,banks,Specialty and consumer finance,Nasdaq,237,under $300M,326,yes,583773,,pass,insiders 6%,False,Duet,done
 G-0857,MAGH,Magnitude International Ltd,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,237,under $300M,15,no,,,,losing money,True,Duet,open
@@ -860,9 +860,9 @@ G-0858,QSI,Quantum-Si Inc,industrial_machinery,Measurement and test instruments,
 G-0859,BMM,Blue Moon Metals Inc.,materials,Metals mining,Nasdaq,236,under $300M,,no,1040658,yes,,,True,Duet tech large,claimed
 G-0860,FXNC,FIRST NATIONAL CORP /VA/,banks,Banks,Nasdaq,235,under $300M,96,yes,934406,,fail,dilution 13%/yr; insiders 16%,False,Duet,open
 G-0861,KROS,"Keros Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,234,under $300M,40,no,3342170,,,losing money,False,Duet,open
-G-0862,AENT,ALLIANCE ENTERTAINMENT HOLDING CORP,business_services,Industrial and other distribution,Nasdaq,233,under $300M,"1,174",yes,160225,,pass,insiders 96%,False,Duet,claimed (IMS lane)
-G-0863,SND,"Smart Sand, Inc.",materials,Construction materials (aggregates),Nasdaq,233,under $300M,452,yes,925411,,pass,buybacks -2%/yr; insiders 19%,False,Duet,claimed (IMS lane)
-G-0864,ASYS,AMTECH SYSTEMS INC,industrial_machinery,Industrial machinery,Nasdaq,233,under $300M,86,yes,4202780,,pass,insiders 6%,False,Duet,claimed (IMS lane)
+G-0862,AENT,ALLIANCE ENTERTAINMENT HOLDING CORP,business_services,Industrial and other distribution,Nasdaq,233,under $300M,"1,174",yes,160225,,pass,insiders 96%,False,Duet,done: Too hard
+G-0863,SND,"Smart Sand, Inc.",materials,Construction materials (aggregates),Nasdaq,233,under $300M,452,yes,925411,,pass,buybacks -2%/yr; insiders 19%,False,Duet,done: Too hard
+G-0864,ASYS,AMTECH SYSTEMS INC,industrial_machinery,Industrial machinery,Nasdaq,233,under $300M,86,yes,4202780,,pass,insiders 6%,False,Duet,done: Too hard
 G-0865,XPOF,"Xponential Fitness, Inc.",restaurants_leisure,"Leisure, gaming and fitness",NYSE,232,under $300M,272,no,2399186,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0866,AZ,A2Z CUST2MATE SOLUTIONS CORP.,industrial_machinery,Industrial machinery,Nasdaq,231,under $300M,24,no,1727819,,,losing money,True,Duet,open
 G-0867,YSG,Yatsen Holding Ltd,food_household,Household and personal products,NYSE,231,under $300M,661,no,246521,,,losing money,True,Duet,open
@@ -872,25 +872,25 @@ G-0870,TE,T1 Energy Inc.,semiconductors,Semiconductors,NYSE,230,under $300M,"1,3
 G-0871,GLSI,"Greenwich LifeSciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,230,under $300M,,no,4647253,yes,,,False,Duet,open
 G-0872,TRX,TRX GOLD Corp,materials,Metals mining,NYSE,229,under $300M,127,no,852133,,,losing money,True,Duet,open
 G-0873,EFTY,"ETOILES CAPITAL GROUP CO., LTD",business_services,Management consulting and services,Nasdaq,227,under $300M,1,no,,yes,,,True,Duet tech large,claimed
-G-0874,MTRX,MATRIX SERVICE CO,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,227,under $300M,882,yes,2647633,,pass,insiders 6%,False,Duet,claimed (IMS lane)
+G-0874,MTRX,MATRIX SERVICE CO,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,227,under $300M,882,yes,2647633,,pass,insiders 6%,False,Duet,done: Too hard
 G-0875,DTIL,PRECISION BIOSCIENCES INC,pharma_biotech,Pharma and biotech,Nasdaq,226,under $300M,45,no,3218198,,,losing money,False,Duet,open
 G-0876,SCTX,"Scribe Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,226,under $300M,15,no,3759499,,,losing money,False,Duet,open
 G-0877,PDEX,PRO DEX INC,medical_devices,Medical devices and supplies,Nasdaq,226,under $300M,79,yes,2146551,,pass,buybacks -3%/yr; insiders 37%,False,Duet,claimed (HC large lane)
 G-0878,AMRN,AMARIN CORP PLC\UK,pharma_biotech,Pharma and biotech,Nasdaq,226,under $300M,"3,529",no,616505,,,losing money,False,Duet,open
 G-0879,RMBI,"Richmond Mutual Bancorporation, Inc.",banks,Banks,Nasdaq,226,under $300M,67,yes,1181677,,pass,buybacks -4%/yr; insiders 17%,False,Duet,done
-G-0880,RCMT,"RCM TECHNOLOGIES, INC.",business_services,Staffing,Nasdaq,225,under $300M,337,yes,1441608,,pass,buybacks -10%/yr; insiders 39%,False,Duet,claimed (IMS lane)
+G-0880,RCMT,"RCM TECHNOLOGIES, INC.",business_services,Staffing,Nasdaq,225,under $300M,337,yes,1441608,,pass,buybacks -10%/yr; insiders 39%,False,Duet,done: Watch buy 16.46
 G-0881,KWY,KINGSWAY Corp,insurance,Property and casualty insurance,NYSE,225,under $300M,159,no,987666,,,losing money,False,Duet,open
 G-0882,ARTV,"Artiva Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,224,under $300M,1,no,6427187,,,losing money,False,Duet,open
 G-0883,HTT,High Templar Tech Ltd,banks,Specialty and consumer finance,NYSE,221,under $300M,3,yes,83570,,pass,buybacks -12%/yr; insiders 3%; data gaps: currency CNY,True,Duet,done
 G-0884,OSG,OCTAVE SPECIALTY GROUP INC,insurance,Specialty and title insurance,NYSE,219,under $300M,325,no,1753710,,,losing money,False,Duet,open
-G-0885,ALTO,"Alto Ingredients, Inc.",materials,Specialty chemicals and coatings,Nasdaq,218,under $300M,960,yes,2646161,,pass,insiders 7%,False,Duet,claimed (IMS lane)
+G-0885,ALTO,"Alto Ingredients, Inc.",materials,Specialty chemicals and coatings,Nasdaq,218,under $300M,960,yes,2646161,,pass,insiders 7%,False,Duet,done: Too hard
 G-0886,VOGX,"Vogenx, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,217,under $300M,,no,2320611,yes,,,False,Duet,open
 G-0887,EFSI,EAGLE FINANCIAL SERVICES INC,banks,Banks,Nasdaq,217,under $300M,91,yes,1121480,,fail,dilution 14%/yr; insiders 19%,False,Duet,open
-G-0888,OFLX,"Omega Flex, Inc.",industrial_machinery,Fabricated metal products,Nasdaq,217,under $300M,98,yes,954208,,pass,insiders 41%,False,Duet,claimed (IMS lane)
+G-0888,OFLX,"Omega Flex, Inc.",industrial_machinery,Fabricated metal products,Nasdaq,217,under $300M,98,yes,954208,,pass,insiders 41%,False,Duet,done: Watch buy 11.27
 G-0889,CLPT,"ClearPoint Neuro, Inc.",medical_devices,Medical devices and supplies,Nasdaq,217,under $300M,45,no,3961752,,,losing money,False,Duet,open
 G-0890,RPGL,Republic Power Group Ltd,software,Software,Nasdaq,217,under $300M,"9,831",no,1338920,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-0891,ARCT,Arcturus Therapeutics Holdings Inc.,pharma_biotech,Pharma and biotech,Nasdaq,216,under $300M,31,no,4986501,,,losing money,False,Duet,open
-G-0892,PCYO,PURE CYCLE CORP,utilities,Water utilities,Nasdaq,216,under $300M,36,yes,1203496,,pass,insiders 6%,False,Duet,open
+G-0892,PCYO,PURE CYCLE CORP,utilities,Water utilities,Nasdaq,216,under $300M,36,yes,1203496,,pass,insiders 6%,False,Duet,claimed (IMS lane)
 G-0893,FCAP,FIRST CAPITAL INC,banks,Banks,Nasdaq,215,under $300M,56,yes,2656917,,pass,insiders 5%,False,Duet,done
 G-0894,AMWL,American Well Corp,business_services,"Business services (payments, security, other)",NYSE,214,under $300M,212,no,2377519,,,losing money,False,Duet,open
 G-0895,DGXX,Digi Power X Inc.,banks,Specialty and consumer finance,Nasdaq,213,under $300M,26,no,6960944,,,losing money,False,Duet,open
@@ -908,6 +908,9 @@ G-0906,ORBS,Eightco Holdings Inc.,banks,Specialty and consumer finance,Nasdaq,20
 G-0907,PEBK,PEOPLES BANCORP OF NORTH CAROLINA INC,banks,Banks,Nasdaq,205,under $300M,93,yes,1579555,,pass,insiders 29%,False,Duet,claimed
 G-0908,OMSE,OMS Energy Technologies Inc.,industrial_machinery,Construction and mining machinery,Nasdaq,205,under $300M,67,yes,92068,,pass,insiders 66%; data gaps: no balance sheet (empty twice),True,Duet,open
 G-0909,EML,EASTERN CO,industrial_machinery,Fabricated metal products,Nasdaq,205,under $300M,254,yes,1910763,,pass,insiders 10%,False,Duet,open
+G-0907,PEBK,PEOPLES BANCORP OF NORTH CAROLINA INC,banks,Banks,Nasdaq,205,under $300M,93,yes,1579555,,pass,insiders 29%,False,Duet,open
+G-0908,OMSE,OMS Energy Technologies Inc.,industrial_machinery,Construction and mining machinery,Nasdaq,205,under $300M,67,yes,92068,,pass,insiders 66%; data gaps: no balance sheet (empty twice),True,Duet,claimed (IMS lane)
+G-0909,EML,EASTERN CO,industrial_machinery,Fabricated metal products,Nasdaq,205,under $300M,254,yes,1910763,,pass,insiders 10%,False,Duet,claimed (IMS lane)
 G-0910,FEAM,"5E Advanced Materials, Inc.",materials,Construction materials (aggregates),Nasdaq,205,under $300M,,no,1015947,yes,,,False,Duet tech large,claimed
 G-0911,TMS,Teamshares Inc,retail,Drug and specialty stores,Nasdaq,204,under $300M,,no,747243,yes,,,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0912,CFBK,CF BANKSHARES INC.,banks,Banks,Nasdaq,203,under $300M,63,yes,1108999,,pass,insiders 17%,False,Duet,claimed
@@ -918,6 +921,8 @@ G-0916,CYH,COMMUNITY HEALTH SYSTEMS INC,healthcare_services,Hospitals and care f
 G-0917,TCX,TUCOWS INC /PA/,it_services,IT services and systems,Nasdaq,201,under $300M,397,no,2072025,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0918,OPBK,OP Bancorp,banks,Banks,Nasdaq,201,under $300M,102,yes,695534,,pass,insiders 26%,False,Duet,claimed
 G-0919,SIF,SIFCO INDUSTRIES INC,aerospace_defense,Aerospace,NYSE,199,under $300M,107,yes,1918496,,pass,insiders 53%,False,Duet,open
+G-0918,OPBK,OP Bancorp,banks,Banks,Nasdaq,201,under $300M,102,yes,695534,,pass,insiders 26%,False,Duet,open
+G-0919,SIF,SIFCO INDUSTRIES INC,aerospace_defense,Aerospace,NYSE,199,under $300M,107,yes,1918496,,pass,insiders 53%,False,Duet,claimed (IMS lane)
 G-0920,HKD,AMTD Digital Inc.,banks,Specialty and consumer finance,NYSE,199,under $300M,51,yes,220136,,fail,dilution 23%/yr; data gaps: balance sheet stale (2021) and in HKD; no insider data,True,Duet,open
 G-0921,XYF,X Financial,banks,Specialty and consumer finance,NYSE,199,under $300M,825,yes,310182,,pass,buybacks -8%/yr; insiders 18%; data gaps: figures in CNY,True,Duet,claimed
 G-0922,AIOS,AIOS Tech Inc.,it_services,IT services and systems,Nasdaq,198,under $300M,14,no,74357,,,losing money,True,Duet,done: Too hard (loss-making)
@@ -925,17 +930,17 @@ G-0923,MSC,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,restaurants_leisure,Hotels and
 G-0924,PNNT,PENNANTPARK INVESTMENT CORP,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,198,under $300M,100,yes,3355929,,pass,insiders 4%,False,Duet,claimed
 G-0925,MFIN,MEDALLION FINANCIAL CORP,banks,Specialty and consumer finance,Nasdaq,198,under $300M,249,yes,785535,,pass,insiders 33%,False,Duet,claimed
 G-0926,FWDI,"Forward Industries, Inc.",banks,Specialty and consumer finance,Nasdaq,198,under $300M,57,no,6281435,,,losing money,False,Duet,open
-G-0927,TG,TREDEGAR CORP,materials,Steel and primary metals,NYSE,197,under $300M,794,yes,1213914,,pass,insiders 33%,False,Duet,open
+G-0927,TG,TREDEGAR CORP,materials,Steel and primary metals,NYSE,197,under $300M,794,yes,1213914,,pass,insiders 33%,False,Duet,claimed (IMS lane)
 G-0928,IMRX,Immuneering Corp,pharma_biotech,Pharma and biotech,Nasdaq,197,under $300M,0,no,2395708,yes,,,False,Duet,open
 G-0929,FINW,Finwise Bancorp,banks,Banks,Nasdaq,196,under $300M,245,yes,534060,,pass,insiders 41%,False,Duet,claimed
 G-0930,LCTX,"Lineage Cell Therapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,196,under $300M,11,yes,1358721,,fail,dilution 11%/yr; cash ~9 months of losses; insiders 9%,False,Duet,open
 G-0931,PHOS,First Phosphate Corp.,materials,Construction materials (aggregates),Nasdaq,196,under $300M,,no,129734,yes,,,True,Duet tech large,claimed
-G-0932,GWRS,"Global Water Resources, Inc.",utilities,Water utilities,Nasdaq,196,under $300M,61,yes,900236,,pass,insiders 17%,False,Duet,open
+G-0932,GWRS,"Global Water Resources, Inc.",utilities,Water utilities,Nasdaq,196,under $300M,61,yes,900236,,pass,insiders 17%,False,Duet,claimed (IMS lane)
 G-0933,NKLR,Terra Innovatum Global N.V.,industrial_machinery,Fabricated metal products,Nasdaq,196,under $300M,,yes,1167117,yes,fail,dilution 46%/yr; insiders 36%,False,Duet tech large,claimed
 G-0934,FTH,"Faeth Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,194,under $300M,,no,5394060,yes,,,False,Duet,open
 G-0935,CADL,"Candel Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,194,under $300M,0,no,12422739,yes,,,False,Duet,open
 G-0936,ANIK,"Anika Therapeutics, Inc.",medical_devices,Medical devices and supplies,Nasdaq,194,under $300M,123,no,1493784,,,losing money,False,Duet,open
-G-0937,ANNA,"AleAnna, Inc.",energy,Oil and gas producers,Nasdaq,193,under $300M,81,yes,294545,,pass,buybacks -15%/yr; insiders 16%,False,Duet,open
+G-0937,ANNA,"AleAnna, Inc.",energy,Oil and gas producers,Nasdaq,193,under $300M,81,yes,294545,,pass,buybacks -15%/yr; insiders 16%,False,Duet,claimed (IMS lane)
 G-0938,AGXI,"ACE GREEN HOLDINGS, INC.",business_services,Waste management,Nasdaq,193,under $300M,,no,1665325,yes,,,False,Duet tech large,claimed
 G-0939,CUVL,Clinuvel Pharmaceuticals Ltd,pharma_biotech,Pharma and biotech,Nasdaq,193,under $300M,65,yes,81025,,pass,data gaps: no insider holdings data,True,Duet,claimed (HC large lane)
 G-0940,LIEN,"Chicago Atlantic BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,193,under $300M,60,yes,375874,,fail,dilution 54%/yr; insiders 1%,False,Duet,open
@@ -946,7 +951,7 @@ G-0944,ELMD,"Electromed, Inc.",medical_devices,Medical devices and supplies,NYSE
 G-0945,RAIL,"FreightCar America, Inc.",aerospace_defense,"Defense, ships and missiles",Nasdaq,189,under $300M,380,no,1609431,,,losing money,False,Duet,open
 G-0946,EH,EHang Holdings Ltd,aerospace_defense,Aerospace,Nasdaq,188,under $300M,40,no,3355618,,,losing money,True,Duet,open
 G-0947,NEGG,"Newegg Commerce, Inc.",retail,Specialty retail,Nasdaq,188,under $300M,968,yes,505163,,pass,insiders 26%,True,Duet,"done (consumer large lane, 2026-12-23)"
-G-0948,TAYD,"TAYLOR DEVICES, INC.",industrial_machinery,Industrial machinery,Nasdaq,188,under $300M,39,yes,671752,,pass,buybacks -3%/yr; insiders 4%,False,Duet,open
+G-0948,TAYD,"TAYLOR DEVICES, INC.",industrial_machinery,Industrial machinery,Nasdaq,188,under $300M,39,yes,671752,,pass,buybacks -3%/yr; insiders 4%,False,Duet,claimed (IMS lane)
 G-0949,MDWD,MediWound Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,187,under $300M,11,no,3025140,,,losing money,True,Duet,open
 G-0950,EMP,"ENTERGY MISSISSIPPI, LLC",utilities,Electric and gas utilities,NYSE,186,under $300M,"1,413",yes,560301,,pass (dilution not checked),data gaps: no income statement; no balance sheet; no insider holdings,False,Duet,open
 G-0951,BOOM,DMC Global Inc.,materials,Steel and primary metals,Nasdaq,186,under $300M,609,no,3525281,,,losing money,False,Duet,open
@@ -970,7 +975,7 @@ G-0968,INBK,First Internet Bancorp,banks,Banks,Nasdaq,179,under $300M,170,yes,15
 G-0969,ACIU,AC Immune SA,pharma_biotech,Pharma and biotech,Nasdaq,179,under $300M,24,no,1061218,,,losing money,True,Duet,open
 G-0970,UXIN,Uxin Ltd,business_services,"Business services (payments, security, other)",Nasdaq,179,under $300M,634,no,101116,,,losing money,True,Duet,open
 G-0971,DHX,"DHI GROUP, INC.",business_services,"Business services (payments, security, other)",NYSE,178,under $300M,124,yes,1920533,,fail,cash ~3 months of losses; insiders 25%,False,Duet,open
-G-0972,CMT,CORE MOLDING TECHNOLOGIES INC,materials,Rubber and plastics,NYSE,177,under $300M,296,yes,632883,,pass,insiders 13%,False,Duet,open
+G-0972,CMT,CORE MOLDING TECHNOLOGIES INC,materials,Rubber and plastics,NYSE,177,under $300M,296,yes,632883,,pass,insiders 13%,False,Duet,claimed (IMS lane)
 G-0973,LX,LexinFintech Holdings Ltd.,banks,Specialty and consumer finance,Nasdaq,176,under $300M,"1,763",no,1553078,,,losing money,True,Duet,open
 G-0974,ELVA,Electrovaya Inc.,tech_hardware,Electronic components,Nasdaq,176,under $300M,70,yes,2210194,,fail,dilution 15%/yr; insiders 31%,True,Duet,done: Too hard (fails the micro-cap screen: dilution 15%/yr)
 G-0975,MRBK,Meridian Corp,banks,Banks,Nasdaq,176,under $300M,127,yes,1302298,,pass,insiders 17%,False,Duet,claimed
@@ -1002,6 +1007,8 @@ G-1000,BAFN,BayFirst Financial Corp.,banks,Banks,Nasdaq,166,under $300M,43,no,72
 G-1001,NEN,NEW ENGLAND REALTY ASSOCIATES LIMITED PARTNERSHIP,real_estate,Real estate services and developers,NYSE,166,under $300M,96,no,363038,,,losing money,False,Duet,open
 G-1002,SMID,SMITH MIDLAND CORP,materials,"Glass, cement and stone",Nasdaq,165,under $300M,91,yes,1364918,,pass,insiders 15%,False,Duet,open
 G-1003,BVFL,"BV Financial, Inc.",banks,Banks,Nasdaq,165,under $300M,40,yes,382309,,pass,insiders 16%,False,Duet,claimed
+G-1002,SMID,SMITH MIDLAND CORP,materials,"Glass, cement and stone",Nasdaq,165,under $300M,91,yes,1364918,,pass,insiders 15%,False,Duet,claimed (IMS lane)
+G-1003,BVFL,"BV Financial, Inc.",banks,Banks,Nasdaq,165,under $300M,40,yes,382309,,pass,insiders 16%,False,Duet,open
 G-1004,KRMD,"KORU Medical Systems, Inc.",medical_devices,Medical devices and supplies,Nasdaq,164,under $300M,43,no,1798797,,,losing money,False,Duet,open
 G-1005,PAMT,PAMT CORP,transportation,Trucking and ground transport,Nasdaq,164,under $300M,610,no,280553,,,losing money,False,Duet,open
 G-1006,GPJA,GEORGIA POWER CO,utilities,Electric and gas utilities,NYSE,163,under $300M,,no,929855,yes,,,False,Duet tech large,claimed

@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit ~$26M x (1-0.25) = ~$19.5M; capex about equals depreciation. 2022-25 operating profit $21-29M.
+ticker: RCMT
+name: RCM Technologies
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0880). Engineering design for utilities and industry, IT and life-sciences consulting, and staffing for schools and hospitals [Reference]. Caution checks: auditor moved from WithumSmith+Brown to EisnerAmper for FY2025 (both mid-size firms); no related-party deals disclosed; insiders ~29% (Vizi 19.8%); diluted shares cut from 12.2M (2020) to 7.6M by buybacks; going-concern and internal-control items not checked; reverse-split and delisting notices not searched [Reference: boardroomalpha 10-K/A]. Receivables $91M are large against equity $53M."
+market:
+  price: 31.49
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 7.13
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 24
+  lease_liabilities: 0
+  cash: 2
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 204, net_income: 11, dividends: 0, buybacks_net: 12, equity_end: , d_and_a: 2, capex: 1, sbc: 0}
+- {year: 2022, revenue: 285, net_income: 21, dividends: 0, buybacks_net: 17, equity_end: , d_and_a: 2, capex: 2, sbc: 0}
+- {year: 2023, revenue: 263, net_income: 17, dividends: 0, buybacks_net: 25, equity_end: , d_and_a: 2, capex: 2, sbc: 0}
+- {year: 2024, revenue: 278, net_income: 13, dividends: 0, buybacks_net: 8, equity_end: , d_and_a: 2, capex: 2, sbc: 0}
+- {year: 2025, revenue: 319, net_income: 16, dividends: 0, buybacks_net: 8, equity_end: 53, d_and_a: 2, capex: 2, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 19.5
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
