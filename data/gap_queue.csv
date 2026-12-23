@@ -1245,7 +1245,7 @@ G-1243,PAL,"Proficient Auto Logistics, Inc",transportation,Logistics and travel 
 G-1244,FDSB,"Fifth District Bancorp, Inc.",banks,Banks,Nasdaq,88,under $300M,15,yes,115590,,pass,buybacks -3%/yr; insiders 11%,False,Duet,open
 G-1245,EQ,"Equillium, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,88,under $300M,4,no,555183,,,losing money,False,Duet,open
 G-1246,ADAG,Adagene Inc.,pharma_biotech,Pharma and biotech,Nasdaq,88,under $300M,9,no,1504495,,,losing money,True,Duet,open
-G-1247,NEOV,NeoVolta Inc.,tech_hardware,Electronic components,Nasdaq,87,under $300M,11,no,1395213,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1247,NEOV,NeoVolta Inc.,tech_hardware,Electronic components,Nasdaq,87,under $300M,11,no,1395213,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1248,RTSN,"Retension Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,87,under $300M,,no,887140,yes,,,False,Duet,open
 G-1249,MOLN,MOLECULAR PARTNERS AG,pharma_biotech,Pharma and biotech,Nasdaq,87,under $300M,3,no,24866,,,losing money; thin trading ~$25K/day,True,Duet,open
 G-1250,LUCD,Lucid Diagnostics Inc.,medical_devices,Medical devices and supplies,Nasdaq,87,under $300M,6,no,1325330,,,losing money,False,Duet,open

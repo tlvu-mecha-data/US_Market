@@ -1260,7 +1260,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1244 | FDSB | Fifth District Bancorp, Inc. | banks | 88 | 15 | yes | 116K |  | pass | buybacks -3%/yr; insiders 11% | Duet | open |
 | G-1245 | EQ | Equillium, Inc. | pharma_biotech | 88 | 4 | no | 555K |  |  | losing money | Duet | open |
 | G-1246 | ADAG | Adagene Inc. | pharma_biotech | 88 | 9 | no | 1,504K |  |  | losing money | Duet | open |
-| G-1247 | NEOV | NeoVolta Inc. | tech_hardware | 87 | 11 | no | 1,395K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1247 | NEOV | NeoVolta Inc. | tech_hardware | 87 | 11 | no | 1,395K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1248 | RTSN | Retension Pharmaceuticals, Inc. | pharma_biotech | 87 |  | no | 887K | yes |  |  | Duet | open |
 | G-1249 | MOLN | MOLECULAR PARTNERS AG | pharma_biotech | 87 | 3 | no | 25K |  |  | losing money; thin trading ~$25K/day | Duet | open |
 | G-1250 | LUCD | Lucid Diagnostics Inc. | medical_devices | 87 | 6 | no | 1,325K |  |  | losing money | Duet | open |
