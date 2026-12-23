@@ -11976,3 +11976,5 @@ Checked every operating company in data/company_industries.csv with profit in SE
 
 ## 2026-12-23 — FHB (First Hawaiian) — Watch, buy $15.70 (Duet)
 - Price $21.24. Hawaii's largest bank; ROE ~10%, no borrowings; fails the 20c test. ~12%/yr at today's price. Write-up: industries/banks/FHB/.
+## 2026-12-23 — Overflow: crypto miners and crypto treasury companies (Duet)
+The last operating companies in data/company_industries.csv with no verdict anywhere: MARA, CORZ, RIOT, CIFR, HUT, SBET, BTBT, HIVE. All Too hard: profit follows bitcoin or ether prices, and all lost money over the last 12 months (Webull). With BMNR and CLSK, every operating company in the list now has a verdict, a queue row or a mention in an industry study.
