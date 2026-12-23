@@ -2636,3 +2636,4 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 ## 2026-12-23 — TTEC — Too hard (Duet, gap queue micro-cap)
 - TTEC: Too hard. Losses from write-downs, debt.
 - Revisit: after two years of profit with debt falling.
+## 2026-12-23 — 28 money-losing business services / machinery micro-caps — quick Too hard (Duet gap queue)
