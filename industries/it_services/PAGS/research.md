@@ -57,7 +57,7 @@ See valuation.md. Not used for a financial; price is ~0.76x book value and ~5.4x
 
 **Watch (close to buy).** Cheap on book and earnings, with Brazil's rates and the real as the swing factors. Main risk: Brazil's interest rates and currency, and price wars in payments.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "PagSeguro (PAGS) research"): https://claude.ai/artifact/LftSk9nnfYwWwbVZcobx1R
 
 ## Annual-report check (2026-12-22)
 
