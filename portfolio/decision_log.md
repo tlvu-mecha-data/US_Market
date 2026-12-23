@@ -1304,3 +1304,5 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 ## 2026-12-23 — UTSI — Too hard (Duet, gap queue micro-cap)
 - UTSI: Too hard. Loss-making (TTM EPS $-1.01).
 - Revisit: after a year of operating profit.
+## 2026-12-23 — UCFI, AGEN, LCTX, FHTX, SLSN, ATRA, OGI, FBIO, LNSR — Too hard (Duet gap queue, screened micro-caps)
+- Profit from one-offs, interest or gains; SLSN closest (one good quarter).
