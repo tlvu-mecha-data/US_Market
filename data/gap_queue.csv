@@ -1385,7 +1385,7 @@ G-1383,GRML,Greenland Mines Ltd,pharma_biotech,Pharma and biotech,Nasdaq,62,unde
 G-1384,HERE,Here Group Ltd,retail,Specialty retail,Nasdaq,62,under $300M,84,yes,26910,,fail,dilution 16%/yr; insiders 4%; data gaps: CNY; thin trading ~$27K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1385,ASPS,ALTISOURCE PORTFOLIO SOLUTIONS S.A.,business_services,"Business services (payments, security, other)",Nasdaq,62,under $300M,193,no,65836,,,losing money,False,Duet,claimed (HC small lane)
 G-1386,FBIO,"Fortress Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,62,under $300M,71,yes,390201,,fail,dilution 68%/yr; insiders 32%,False,Duet,"done (HC small lane, Too hard)"
-G-1387,CITR,CitroTech Inc.,materials,Chemicals,NYSE,62,under $300M,2,no,96014,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1387,CITR,CitroTech Inc.,materials,Chemicals,NYSE,62,under $300M,2,no,96014,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1388,MMLP,MARTIN MIDSTREAM PARTNERS L.P.,utilities,Electric and gas utilities,Nasdaq,61,under $300M,807,no,156353,,,losing money,False,Duet,open
 G-1389,CTW,CTW,it_services,IT services and systems,Nasdaq,61,under $300M,83,no,12551,,,losing money; thin trading ~$13K/day,True,Duet,done: Too hard (loss-making)
 G-1390,AUC,ATIF Holdings Ltd,business_services,Management consulting and services,Nasdaq,61,under $300M,4,no,1448619,,,losing money,True,Duet,claimed (HC small lane)
