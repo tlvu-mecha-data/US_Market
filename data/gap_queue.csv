@@ -1408,7 +1408,7 @@ G-1406,BYRN,Byrna Technologies Inc.,tech_hardware,Electronic components,Nasdaq,5
 G-1407,NORD,Nordicus Partners Corp,pharma_biotech,Pharma and biotech,Nasdaq,58,under $300M,0,no,110931,yes,,,False,Duet tech large,done: Too hard
 G-1408,VENU,Venu Holding Corp,restaurants_leisure,"Leisure, gaming and fitness",NYSE,58,under $300M,19,no,922462,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1409,CMCM,Cheetah Mobile Inc.,software,Software,NYSE,58,under $300M,122,no,31463,,,losing money; thin trading ~$31K/day,True,Duet,done: Too hard (loss-making)
-G-1410,TGEN,TECOGEN INC.,industrial_machinery,HVAC and other machinery,NYSE,58,under $300M,25,no,1595210,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1410,TGEN,TECOGEN INC.,industrial_machinery,HVAC and other machinery,NYSE,58,under $300M,25,no,1595210,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1411,SKIL,Skillsoft Corp.,software,Software,NYSE,58,under $300M,421,no,11566530,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1412,GEG,"Great Elm Group, Inc.",software,Software,Nasdaq,57,under $300M,21,no,34024,,,losing money; thin trading ~$34K/day,False,Duet,done: Too hard (loss-making)
 G-1413,CULP,CULP INC,apparel_luxury,Apparel and textiles,Nasdaq,57,under $300M,206,yes,292317,,pass,insiders 12%,False,Duet,"done (consumer large lane, 2026-12-23)"

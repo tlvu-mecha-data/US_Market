@@ -1419,7 +1419,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1407 | NORD | Nordicus Partners Corp | pharma_biotech | 58 | 0 | no | 111K | yes |  |  | Duet tech large | done: Too hard |
 | G-1408 | VENU | Venu Holding Corp | restaurants_leisure | 58 | 19 | no | 922K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1409 | CMCM | Cheetah Mobile Inc. | software | 58 | 122 | no | 31K |  |  | losing money; thin trading ~$31K/day | Duet | done: Too hard (loss-making) |
-| G-1410 | TGEN | TECOGEN INC. | industrial_machinery | 58 | 25 | no | 1,595K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1410 | TGEN | TECOGEN INC. | industrial_machinery | 58 | 25 | no | 1,595K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1411 | SKIL | Skillsoft Corp. | software | 58 | 421 | no | 11,567K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1412 | GEG | Great Elm Group, Inc. | software | 57 | 21 | no | 34K |  |  | losing money; thin trading ~$34K/day | Duet | done: Too hard (loss-making) |
 | G-1413 | CULP | CULP INC | apparel_luxury | 57 | 206 | yes | 292K |  | pass | insiders 12% | Duet | done (consumer large lane, 2026-12-23) |
