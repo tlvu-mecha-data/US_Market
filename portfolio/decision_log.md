@@ -448,3 +448,5 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 ## 2026-12-23 — ARDT (Ardent Health) — Watch at $5.18 (Duet gap queue)
 - Price $17.77; about 18x owner earnings of about $165m after partners' share; thin hospital margins. About -2%/yr.
 ## 2026-12-23 — VCEL — Too hard; TLX, AKO-A — skipped, no Webull statements (Duet gap queue)
+## 2026-12-23 — HCM, LKFT — Too hard (Duet gap queue)
+- Profit came from one-off gains or payments.
