@@ -899,7 +899,7 @@ G-0897,ONIT,ONITY GROUP INC.,banks,Mortgage lenders,NYSE,209,under $300M,"1,135"
 G-0898,NKSH,NATIONAL BANKSHARES INC,banks,Banks,Nasdaq,209,under $300M,63,yes,1160910,,pass,insiders 4%,False,Duet,open
 G-0899,BCYC,BICYCLE THERAPEUTICS PLC,pharma_biotech,Pharma and biotech,Nasdaq,209,under $300M,84,no,1028431,,,losing money,False,Duet,open
 G-0900,KXIN,Kaixin Holdings,retail,Auto dealers and parts retail,Nasdaq,208,under $300M,1,no,1569629,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-0901,BTQ,BTQ Technologies Corp.,internet_platforms,Internet platforms and data processing,Nasdaq,207,under $300M,0,no,17225947,yes,,,True,Duet,claimed (mid/small tech lane)
+G-0901,BTQ,BTQ Technologies Corp.,internet_platforms,Internet platforms and data processing,Nasdaq,207,under $300M,0,no,17225947,yes,,,True,Duet,done: Too hard (loss-making with no revenue)
 G-0902,OPHC,"OptimumBank Holdings, Inc.",banks,Banks,NYSE,207,under $300M,71,yes,1290604,,fail,dilution 58%/yr; insiders 19%,False,Duet,open
 G-0903,ADCT,ADC Therapeutics SA,pharma_biotech,Pharma and biotech,NYSE,206,under $300M,93,no,1189585,,,losing money,False,Duet,open
 G-0904,BETR,Better Home & Finance Holding Co,banks,Mortgage lenders,Nasdaq,206,under $300M,224,no,4909946,,,losing money,False,Duet,open

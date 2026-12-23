@@ -912,7 +912,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0898 | NKSH | NATIONAL BANKSHARES INC | banks | 209 | 63 | yes | 1,161K |  | pass | insiders 4% | Duet | open |
 | G-0899 | BCYC | BICYCLE THERAPEUTICS PLC | pharma_biotech | 209 | 84 | no | 1,028K |  |  | losing money | Duet | open |
 | G-0900 | KXIN | Kaixin Holdings | retail | 208 | 1 | no | 1,570K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-0901 | BTQ | BTQ Technologies Corp. | internet_platforms | 207 | 0 | no | 17,226K | yes |  |  | Duet | claimed (mid/small tech lane) |
+| G-0901 | BTQ | BTQ Technologies Corp. | internet_platforms | 207 | 0 | no | 17,226K | yes |  |  | Duet | done: Too hard (loss-making with no revenue) |
 | G-0902 | OPHC | OptimumBank Holdings, Inc. | banks | 207 | 71 | yes | 1,291K |  | fail | dilution 58%/yr; insiders 19% | Duet | open |
 | G-0903 | ADCT | ADC Therapeutics SA | pharma_biotech | 206 | 93 | no | 1,190K |  |  | losing money | Duet | open |
 | G-0904 | BETR | Better Home & Finance Holding Co | banks | 206 | 224 | no | 4,910K |  |  | losing money | Duet | open |
