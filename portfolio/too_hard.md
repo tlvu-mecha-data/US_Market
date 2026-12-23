@@ -2756,3 +2756,4 @@ by the screening code; move one here when a person has looked at it.
 | AURE | banks | 2026-12-23 | unpredictable cash flow | Aurelion Inc.: Crypto-treasury company losing money on about $1M of revenue; price $0.70. (Webull, Duet) | n/a |
 | UPXI | banks | 2026-12-23 | unpredictable cash flow | Upexi: Crypto-treasury and consumer products company losing money; price $0.29, below the $1 listing minimum. (Webull, Duet) | n/a |
 | SACH | real_estate | 2026-12-23 | unpredictable cash flow | Sachem Capital: Real estate lender with loan losses (last 12 months about -$0.33 a share); price $0.51 vs book $3.24; below the $1 listing minimum. (Webull, Duet) | n/a |
+| BHM | real_estate | 2026-12-23 | unpredictable cash flow | Bluerock Homes Trust: Single-family rental REIT losing money; price $6.28 vs book $68 a share (book includes partners' units); trading ~$28K a day. (Webull, Duet) | n/a |

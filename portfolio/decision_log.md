@@ -2162,3 +2162,6 @@ Crypto-treasury and consumer products company losing money; price $0.29, below t
 
 ## 2026-12-23 — SACH (Sachem Capital): Too hard (Duet, gap queue financial micro-caps)
 Real estate lender with loan losses (last 12 months about -$0.33 a share); price $0.51 vs book $3.24; below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BHM (Bluerock Homes Trust): Too hard (Duet, gap queue financial micro-caps)
+Single-family rental REIT losing money; price $6.28 vs book $68 a share (book includes partners' units); trading ~$28K a day. Source: Webull snapshot and statements, Dec 23.
