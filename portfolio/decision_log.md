@@ -2292,3 +2292,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — JTAI — Too hard (Duet tech large, gap queue micro-cap)
 - JTAI: Too hard (dilution). revenue about $9M on the gap list; gap list screen: insiders 1%; data gaps: share counts look odd in source; a reported profit that, next to the collapse in the share price, most likely came from one-off gains [Inference]; price $0.2667 vs a 52-week high of $46.67, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — UK — Too hard (Duet tech large, gap queue micro-cap)
+- UK: Too hard (dilution). revenue about $31M on the gap list; gap list screen: losing money; losses (EPS TTM -20.06); price $0.2136 vs a 52-week high of $10.2, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
