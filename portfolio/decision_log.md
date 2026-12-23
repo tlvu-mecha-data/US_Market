@@ -2308,3 +2308,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — JDZG — Too hard (Duet tech large, gap queue micro-cap)
 - JDZG: Too hard (dilution). revenue about $1M on the gap list; gap list screen: losing money; losses (EPS TTM -117.53); price $1.07 vs a 52-week high of $20299.5, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.9M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — CAPS — Too hard (Duet tech large, gap queue micro-cap)
+- CAPS: Too hard (dilution). revenue about $68M on the gap list; gap list screen: losing money; thin trading ~$27K/day; losses (EPS TTM -58.2); price $0.7802 vs a 52-week high of $26.7, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.7M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
