@@ -2015,7 +2015,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2003 | FLL | FULL HOUSE RESORTS INC | restaurants_leisure | 9 | 310 | no | 153K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2004 | GYRO | Gyrodyne, LLC | real_estate | 9 |  | no | 16K | yes |  | thin trading ~$16K/day | Duet tech large | done: Too hard |
 | G-2005 | JCTC | JEWETT CAMERON TRADING CO LTD | retail | 9 | 37 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-2006 | IHT | INNSUITES HOSPITALITY TRUST | real_estate | 9 | 9 | no | 76K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2006 | IHT | INNSUITES HOSPITALITY TRUST | real_estate | 9 | 9 | no | 76K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2007 | BTBD | BT Brands, Inc. | restaurants_leisure | 9 | 13 | no | 11K |  |  | losing money; thin trading ~$11K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2008 | KYNB | KYNTRA BIO, INC. | pharma_biotech | 9 | 5 | no | 1,205K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2009 | BON | Bon Natural Life Ltd | pharma_biotech | 9 | 19 | no | 10K |  |  | losing money; thin trading ~$10K/day | Duet | done (HC small lane, Too hard) |
