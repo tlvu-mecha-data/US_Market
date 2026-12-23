@@ -2509,8 +2509,8 @@ G-2507,DRMA,"Dermata Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-2508,TRIB,TRINITY BIOTECH PLC,pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,True,Duet tech large,done: Too hard
 G-2509,AHT,ASHFORD HOSPITALITY TRUST INC,real_estate,REITs and investment vehicles,NYSE,,no quote,"1,104",,,,,,False,Duet,open
 G-2510,CHMI,Cherry Hill Mortgage Investment Corp,real_estate,REITs and investment vehicles,NYSE,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
-G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet,open
-G-2512,IRDM,Iridium Communications Inc.,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,,no quote,872,,,,,,False,Duet,open
+G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet tech large,claimed
+G-2512,IRDM,Iridium Communications Inc.,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,,no quote,872,,,,,,False,Duet tech large,claimed
 id,ticker,name,industry,sub_industry,exchange,market_cap_musd,size,revenue_musd,profitable_ttm,avg_daily_dollar_volume,no_revenue,quick_screen,risk_flags,foreign_filer,owner,status
 G-0001,SPCX,SPACE EXPLORATION TECHNOLOGIES CORP,internet_platforms,Internet platforms and data processing,Nasdaq,"2,139,493",over $1B,"32,047",no,,,,,False,Duet tech large,done: Too hard
 G-0002,ANT,"Anthropic, PBC",software,Software,Nasdaq,"2,007,570",over $1B,"35,341",no,,,,,False,Duet tech large,done: Too hard
@@ -5022,8 +5022,8 @@ G-2507,DRMA,"Dermata Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-2508,TRIB,TRINITY BIOTECH PLC,pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,True,Duet tech large,done: Too hard
 G-2509,AHT,ASHFORD HOSPITALITY TRUST INC,real_estate,REITs and investment vehicles,NYSE,,no quote,"1,104",,,,,,False,Duet,open
 G-2510,CHMI,Cherry Hill Mortgage Investment Corp,real_estate,REITs and investment vehicles,NYSE,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
-G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet,open
-G-2512,IRDM,Iridium Communications Inc.,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,,no quote,872,,,,,,False,Duet,open
+G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet tech large,claimed
+G-2512,IRDM,Iridium Communications Inc.,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,,no quote,872,,,,,,False,Duet tech large,claimed
 id,ticker,name,industry,sub_industry,exchange,market_cap_musd,size,revenue_musd,profitable_ttm,avg_daily_dollar_volume,no_revenue,quick_screen,risk_flags,foreign_filer,owner,status
 G-0001,SPCX,SPACE EXPLORATION TECHNOLOGIES CORP,internet_platforms,Internet platforms and data processing,Nasdaq,"2,139,493",over $1B,"32,047",no,,,,,False,Duet tech large,done: Too hard
 G-0002,ANT,"Anthropic, PBC",software,Software,Nasdaq,"2,007,570",over $1B,"35,341",no,,,,,False,Duet tech large,done: Too hard
@@ -7535,5 +7535,5 @@ G-2507,DRMA,"Dermata Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-2508,TRIB,TRINITY BIOTECH PLC,pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,True,Duet tech large,done: Too hard
 G-2509,AHT,ASHFORD HOSPITALITY TRUST INC,real_estate,REITs and investment vehicles,NYSE,,no quote,"1,104",,,,,,False,Duet,open
 G-2510,CHMI,Cherry Hill Mortgage Investment Corp,real_estate,REITs and investment vehicles,NYSE,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
-G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet,open
-G-2512,IRDM,Iridium Communications Inc.,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,,no quote,872,,,,,,False,Duet,open
+G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet tech large,claimed
+G-2512,IRDM,Iridium Communications Inc.,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,,no quote,872,,,,,,False,Duet tech large,claimed
