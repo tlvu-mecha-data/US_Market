@@ -3036,3 +3036,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — AIRI — Too hard (Duet tech large, gap queue micro-cap)
 - AIRI: Too hard (unpredictable cash flow). revenue about $51M on the gap list; gap list screen: losing money; losses (EPS TTM -0.1862); Webull market value about $15M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — UAVS — Too hard (Duet tech large, gap queue micro-cap)
+- UAVS: Too hard (unpredictable cash flow). revenue about $9M on the gap list; gap list screen: losing money; losses (EPS TTM -0.6561); Webull market value about $15M.
+- Revisit: after two years of operating profit with a stable share count.
