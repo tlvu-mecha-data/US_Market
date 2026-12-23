@@ -1988,3 +1988,6 @@ Losing money on about $2M of revenue; price $4.10, down from $16.95 in a year. S
 
 ## 2026-12-23 — VIP (Vulcan Infrastructure & Power): Too hard (Duet, gap queue financial micro-caps)
 Losing money with negative book value; price $0.55; trading ~$38K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — DOMH (Dominari Holdings): Too hard (Duet, gap queue financial micro-caps)
+Broker-dealer losing money (last 12 months about -$11.70 a share); price $0.77, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
