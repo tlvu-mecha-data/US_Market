@@ -2095,7 +2095,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2083 | SLGB | Smart Logistics Global Ltd | transportation | 7 | 34 | no | 1,126K |  |  | losing money | Duet tech large | done: Too hard |
 | G-2084 | AUID | authID Inc. | software | 7 | 2 | no | 29,011K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-2085 | EXYN | Exyn Technologies, Inc. | software | 7 | 3 | no | 137K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
-| G-2086 | SEED | Origin Agritech LTD | materials | 7 | 12 | no | 16K |  |  | losing money; thin trading ~$16K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2086 | SEED | Origin Agritech LTD | materials | 7 | 12 | no | 16K |  |  | losing money; thin trading ~$16K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2087 | IOTR | iOThree Ltd | telecom_cable | 7 | 8 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done: Too hard (loss-making) |
 | G-2088 | HUDI | Huadi International Group Co., Ltd. | materials | 7 | 58 | no | 40K |  |  | losing money; thin trading ~$40K/day | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-2089 | BRFH | BARFRESH FOOD GROUP INC. | food_household | 7 | 22 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done (HC small lane, Too hard) |
