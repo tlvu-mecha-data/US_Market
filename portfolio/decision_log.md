@@ -2840,3 +2840,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23: machinery, materials and energy micro-caps under 00M from the gap queue, caution checks first (Duet, consumer large lane)
 - 2026-12-23 (Duet, consumer large lane, gap queue) VOXR: Too hard (dilution; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) HLP: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) INTT: Too hard (cyclical; micro-cap caution check)

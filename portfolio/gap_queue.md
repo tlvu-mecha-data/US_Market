@@ -1068,7 +1068,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1056 | IMXI | International Money Express, Inc. | business_services | 145 | 527 | yes | 5,220K |  | pass | buybacks -8%/yr; insiders 10% | Duet | done: Too hard |
 | G-1057 | FUFU | Bitfufu Inc. | banks | 145 | 257 | no | 69K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1058 | BNC | BNB Standard Corp | banks | 145 | 29 | no | 2,652K |  |  | losing money | Duet | claimed (HC large lane) |
-| G-1059 | INTT | INTEST CORP | industrial_machinery | 145 | 137 | yes | 1,324K |  | pass | insiders 10% | Duet | done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up) |
+| G-1059 | INTT | INTEST CORP | industrial_machinery | 145 | 137 | yes | 1,324K |  | pass | insiders 10% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1060 | RNA | Atrium Therapeutics, Inc. | pharma_biotech | 144 | 51 | no | 2,259K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1061 | AMPY | Amplify Energy Corp. | energy | 144 | 194 | yes | 2,112K |  | pass | insiders 4% | Duet | done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up) |
 | G-1062 | ARQ | Arq, Inc. | materials | 144 | 127 | no | 714K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |

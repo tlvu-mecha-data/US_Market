@@ -1057,7 +1057,7 @@ G-1055,LSBK,"Lake Shore Bancorp, Inc. /MD/",banks,Banks,Nasdaq,145,under $300M,3
 G-1056,IMXI,"International Money Express, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,145,under $300M,527,yes,5219732,,pass,buybacks -8%/yr; insiders 10%,False,Duet,done: Too hard
 G-1057,FUFU,Bitfufu Inc.,banks,Specialty and consumer finance,Nasdaq,145,under $300M,257,no,69315,,,losing money,True,Duet,open
 G-1058,BNC,BNB Standard Corp,banks,Specialty and consumer finance,Nasdaq,145,under $300M,29,no,2651623,,,losing money,False,Duet,open
-G-1059,INTT,INTEST CORP,industrial_machinery,Measurement and test instruments,NYSE,145,under $300M,137,yes,1323726,,pass,insiders 10%,False,Duet,"done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up)"
+G-1059,INTT,INTEST CORP,industrial_machinery,Measurement and test instruments,NYSE,145,under $300M,137,yes,1323726,,pass,insiders 10%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1060,RNA,"Atrium Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,144,under $300M,51,no,2259439,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1061,AMPY,Amplify Energy Corp.,energy,Oil and gas producers,NYSE,144,under $300M,194,yes,2112461,,pass,insiders 4%,False,Duet,"done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up)"
 G-1062,ARQ,"Arq, Inc.",materials,Specialty chemicals and coatings,Nasdaq,144,under $300M,127,no,714189,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
