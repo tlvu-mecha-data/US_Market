@@ -955,7 +955,7 @@ G-0953,ACOG,Alpha Cognition Inc.,pharma_biotech,Pharma and biotech,Nasdaq,185,un
 G-0954,BZUN,Baozun Inc.,retail,E-commerce,Nasdaq,185,under $300M,"1,588",no,985330,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0955,AREC,American Resources Corp,energy,Coal,Nasdaq,185,under $300M,0,yes,4206348,yes,fail,insiders 2%,False,Duet tech large,done: Too hard
 G-0956,CPSS,"CONSUMER PORTFOLIO SERVICES, INC.",banks,Specialty and consumer finance,Nasdaq,185,under $300M,474,yes,395219,,pass,buybacks -3%/yr; insiders 56%,False,Duet,done
-G-0957,IMPP,Imperial Petroleum Inc./Marshall Islands,transportation,Water transport,Nasdaq,184,under $300M,270,yes,999358,,fail,dilution 62%/yr; insiders 9%,True,Duet,claimed (mid/small tech lane)
+G-0957,IMPP,Imperial Petroleum Inc./Marshall Islands,transportation,Water transport,Nasdaq,184,under $300M,270,yes,999358,,fail,dilution 62%/yr; insiders 9%,True,Duet,"done: Too hard (controlling shareholder, heavy dilution and a reverse split, despite a low price)"
 G-0958,PALI,"PALISADE BIO, INC.",pharma_biotech,Pharma and biotech,Nasdaq,183,under $300M,1,no,2531275,yes,,,False,Duet tech large,done: Too hard
 G-0959,DIBS,"1stdibs.com, Inc.",retail,E-commerce,Nasdaq,183,under $300M,92,no,783091,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0960,CGEN,COMPUGEN LTD,pharma_biotech,Pharma and biotech,Nasdaq,183,under $300M,76,yes,595580,,pass,insiders 0%,True,Duet,claimed (HC large lane)
