@@ -1319,7 +1319,7 @@ G-1317,SRFM,SURF AIR MOBILITY INC.,transportation,Airlines,NYSE,75,under $300M,1
 G-1318,CPSH,CPS TECHNOLOGIES CORP/DE/,materials,"Glass, cement and stone",Nasdaq,75,under $300M,33,yes,354042,,pass,insiders 18%,False,Duet,open
 G-1319,LSE,"Leishen Energy Holding Co., Ltd.",industrial_machinery,Construction and mining machinery,Nasdaq,75,under $300M,21,no,35081,,,losing money; thin trading ~$35K/day,True,Duet,open
 G-1320,CIGL,Concorde International Group Ltd.,business_services,"Business services (payments, security, other)",Nasdaq,74,under $300M,10,no,662176,,,losing money,True,Duet,open
-G-1321,QXL,QUANTUM X LABS INC.,software,Software,Nasdaq,74,under $300M,1,no,36105285,yes,,,False,Duet,claimed (mid/small tech lane)
+G-1321,QXL,QUANTUM X LABS INC.,software,Software,Nasdaq,74,under $300M,1,no,36105285,yes,,,False,Duet,done: Too hard (loss-making with no revenue)
 G-1322,OGI,ORGANIGRAM GLOBAL INC.,pharma_biotech,Pharma and biotech,Nasdaq,74,under $300M,238,yes,472132,,fail,dilution 22%/yr; insiders 4%,True,Duet,open
 G-1323,CING,Cingulate Inc.,pharma_biotech,Pharma and biotech,Nasdaq,74,under $300M,,no,1718741,yes,,,False,Duet tech large,claimed
 G-1324,GLBS,GLOBUS MARITIME LTD,transportation,Water transport,Nasdaq,73,under $300M,55,yes,393109,,pass,insiders 0%,True,Duet,open
