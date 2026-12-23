@@ -2469,7 +2469,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2457 | VRAX | Virax Biolabs Group Ltd | pharma_biotech | 1 | 0 | no | 188K | yes |  |  | Duet tech large | done: Too hard |
 | G-2458 | CAPS | Capstone Holding Corp. | business_services | 1 | 68 | no | 27K |  |  | losing money; thin trading ~$27K/day | Duet tech large | done: Too hard |
 | G-2459 | APVO | Aptevo Therapeutics Inc. | pharma_biotech | 1 | 0 | no | 138K | yes |  |  | Duet tech large | done: Too hard |
-| G-2460 | BRNX | BRENX LTD. | industrial_machinery | 1 | 32 | no | 1,431K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2460 | BRNX | BRENX LTD. | industrial_machinery | 1 | 32 | no | 1,431K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2461 | TRNR | Interactive Strength, Inc. | electrical_equipment | 1 | 187 | no | 1,249K |  |  | losing money | Duet tech large | done: Too hard |
 | G-2462 | SGRX | SANGRIX INC. | banks | 1 | 0 | no | 136K | yes |  |  | Duet tech large | done: Too hard |
 | G-2463 | DCX | Digital Currency X Technology Inc. | autos | 1 | 0 | yes | 5,312K | yes | fail (dilution not checked) | insiders 0%; data gaps: balance sheet stale (2023); share counts look odd | Duet | done (consumer large lane, 2026-12-23; Too hard row) |

@@ -2458,7 +2458,7 @@ G-2456,NXL,"Nexalin Technology, Inc.",medical_devices,Medical devices and suppli
 G-2457,VRAX,Virax Biolabs Group Ltd,pharma_biotech,Pharma and biotech,Nasdaq,1,under $300M,0,no,188340,yes,,,True,Duet tech large,done: Too hard
 G-2458,CAPS,Capstone Holding Corp.,business_services,Industrial and other distribution,Nasdaq,1,under $300M,68,no,26948,,,losing money; thin trading ~$27K/day,False,Duet tech large,done: Too hard
 G-2459,APVO,Aptevo Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,1,under $300M,0,no,138099,yes,,,False,Duet tech large,done: Too hard
-G-2460,BRNX,BRENX LTD.,industrial_machinery,Fabricated metal products,Nasdaq,1,under $300M,32,no,1430706,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2460,BRNX,BRENX LTD.,industrial_machinery,Fabricated metal products,Nasdaq,1,under $300M,32,no,1430706,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2461,TRNR,"Interactive Strength, Inc.",electrical_equipment,Electrical equipment and grid,Nasdaq,1,under $300M,187,no,1248590,,,losing money,False,Duet tech large,done: Too hard
 G-2462,SGRX,SANGRIX INC.,banks,Specialty and consumer finance,Nasdaq,1,under $300M,0,no,135803,yes,,,True,Duet tech large,done: Too hard
 G-2463,DCX,Digital Currency X Technology Inc.,autos,Auto makers,Nasdaq,1,under $300M,0,yes,5312367,yes,fail (dilution not checked),insiders 0%; data gaps: balance sheet stale (2023); share counts look odd,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
