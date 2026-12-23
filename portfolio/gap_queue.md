@@ -1447,7 +1447,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1435 | ECOR | electroCore, Inc. | medical_devices | 55 | 38 | no | 724K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1436 | CLLS | Cellectis S.A. | pharma_biotech | 55 | 13 | no | 36K |  |  | losing money; thin trading ~$36K/day | Duet | done (HC small lane, Too hard) |
 | G-1437 | SNT | Senstar Technologies Corp | tech_hardware | 54 | 40 | yes | 150K |  | pass | insiders 0% | Duet | done: Too hard (profits too thin) |
-| G-1438 | NAKA | Nakamoto Inc. | banks | 54 | 43 | no | 767K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1438 | NAKA | Nakamoto Inc. | banks | 54 | 43 | no | 767K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1439 | LINK | INTERLINK ELECTRONICS INC | tech_hardware | 54 | 13 | no | 239K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1440 | AASE | Agassi Sports Entertainment Corp. | retail | 54 |  | no | 352K | yes |  |  | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1441 | KBSX | FST Corp. | industrial_machinery | 54 | 39 | yes | 8K |  | pass | insiders 7%; thin trading ~$8K/day | Duet | claimed (consumer large lane, 2026-12-23) |
