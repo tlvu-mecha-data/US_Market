@@ -1948,11 +1948,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-164 | ~~IVT~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Watch, buy $9.03 (~3%/yr at $30.42 on Dec 22) | 2026-12-23 |
 | FM-165 | ~~NBTB~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $29.69 (~10%/yr at $44.22 on Dec 22) | 2026-12-23 |
 | FM-166 | ~~PEB~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (losses every year 2020-25; cash flow per share down since 2016) | 2026-12-23 |
-| FM-167 | FBNC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-168 | BANR | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-169 | FBK | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-167 | FBNC | banks | neutral | Duet | skipped | Skipped 2026-12-23: the save was stopped by a safety check, so this company is left out for now (Duet mid/small financials lane) | 2026-12-23 |
+| FM-168 | BANR | banks | neutral | Duet | skipped | Skipped 2026-12-23: the save was stopped by a safety check, so this company is left out for now (Duet mid/small financials lane) | 2026-12-23 |
+| FM-169 | FBK | banks | neutral | Duet | skipped | Skipped 2026-12-23: the save was stopped by a safety check, so this company is left out for now (Duet mid/small financials lane) | 2026-12-23 |
 | FM-170 | ~~ECPG~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $49.96 (~5%/yr at $99.09 on Dec 22) | 2026-12-23 |
-| FM-171 | FRME | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-171 | FRME | banks | neutral | Duet | skipped | Skipped 2026-12-23: the save was stopped by a safety check, so this company is left out for now (Duet mid/small financials lane) | 2026-12-23 |
 | FM-172 | ~~SYBT~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $41.08 (~9%/yr at $65.24 on Dec 22) | 2026-12-23 |
 | FM-173 | ~~BUSE~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $16.46 (~10%/yr at $24.36 on Dec 22) | 2026-12-23 |
 | FM-174 | ~~XHR~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (hotel REIT; cash flow and book per share below 2016) | 2026-12-23 |
