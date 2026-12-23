@@ -1717,3 +1717,6 @@ Insurance agency roll-up losing money; 52-week high $25.88 vs $1.36 now; ~$2.5M 
 
 ## 2026-12-23 — DXF (Eason Technology): Too hard (Duet, gap queue financial micro-caps)
 Losing money; price $0.24, ~$2M market value, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — XELB (Xcel Brands): Too hard (Duet, gap queue financial micro-caps)
+Brand licensor losing money; price $0.29, below the $1 listing minimum; trading ~$22K a day. Source: Webull snapshot and statements, Dec 23.
