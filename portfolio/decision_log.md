@@ -1042,3 +1042,4 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 - INGM: Too hard (1.7% margin, ~$2.9B net debt, Platinum control; 20%-a-year price ~$3.66)
 - WEX: Watch, buy $121.59 vs $177.04 (~10%/yr; equity view)
 - RELY: Watch, buy $15.21 vs $26.47 (~34x owner earnings)
+- ANDG: Too hard (GAAP losses, negative book after listing)

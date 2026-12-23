@@ -82,7 +82,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0070 | JMKE | Jersey Mike's Subs Inc. | restaurants_leisure | 5,654 | 821 | no |  |  |  |  | Duet | done 2026-12-23: Watch $2.11 |
 | G-0071 | RLAY | Relay Therapeutics, Inc. | pharma_biotech | 5,595 | 10 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0072 | TVTX | Travere Therapeutics, Inc. | pharma_biotech | 5,556 | 653 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0073 | ANDG | Andersen Group Inc. | business_services | 5,548 | 975 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0073 | ANDG | Andersen Group Inc. | business_services | 5,548 | 975 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0074 | OCTV | Octave Intelligence plc | software | 5,498 | 1,649 | no |  |  |  |  | Duet tech large | done: Watch |
 | G-0075 | SRRK | Scholar Rock Holding Corp | pharma_biotech | 5,422 | 1 | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0076 | ~~HGTY~~ | Hagerty, Inc. | insurance | 5,351 | 1,409 | yes |  |  |  |  | Duet (mid/small financials lane) | done |

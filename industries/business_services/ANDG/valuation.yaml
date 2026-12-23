@@ -1,0 +1,18 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: ANDG
+name: Andersen Group Inc.
+industry: business_services
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: losing money on GAAP after its 2026 listing (Webull EPS TTM -$4.46) with negative book value (-$6.37 a share); a tax and advisory partnership turning into a company, so partner pay and stock awards
+  make owner earnings unclear. ~5.6x sales; only ~19.7M of 114M shares trade freely.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026; gap-queue screen.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit after two clean years as a public company.
+market:
+  price: 48.53
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 114.1
