@@ -47,3 +47,5 @@ Buy price $30.25 vs $70.26 (Dec 23), ~0%/yr; intrinsic ~$50. Owner earnings ~$10
 
 ## 2026-12-23 — SIGA (SIGA Technologies): Too hard (Duet, gap queue micro-caps)
 One drug sold to governments in irregular orders; US contract fully delivered, no new award. Price $2.83 vs cash $1.62 a share, no debt. What-if (owner earnings $20M, no growth): ~$4.26. Revisit on a new US procurement contract.
+## 2026-12-23 — ARGX (argenx) — Watch at $564.67 (Duet gap queue)
+- Price $1,144.78; about 47x owner earnings of about $1.48bn; fast growth from one drug family; $5.2bn cash. About 2.3%/yr.
