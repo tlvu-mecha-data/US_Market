@@ -593,7 +593,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0581 | SI | SHOULDER INNOVATIONS, INC. | medical_devices | 497 | 64 | no | 5,324K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0582 | CERS | CERUS CORP | medical_devices | 495 | 252 | no | 4,137K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0583 | SFST | SOUTHERN FIRST BANCSHARES INC | banks | 493 | 139 | yes | 4,923K |  |  |  | Duet | open |
-| G-0584 | FCEL | FUELCELL ENERGY INC | electrical_equipment | 491 | 152 | no | 60,173K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0584 | FCEL | FUELCELL ENERGY INC | electrical_equipment | 491 | 152 | no | 60,173K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0585 | CRMD | CorMedix Inc. | pharma_biotech | 490 | 413 | yes | 8,362K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0586 | FOSL | Fossil Group, Inc. | industrial_machinery | 489 | 994 | no | 11,946K |  |  |  | Duet | open |
 | G-0587 | ANGO | ANGIODYNAMICS INC | medical_devices | 487 | 323 | no | 4,408K |  |  |  | Duet | done (HC small lane, Too hard) |

@@ -582,7 +582,7 @@ G-0580,PACB,"PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",industrial_machinery,Measu
 G-0581,SI,"SHOULDER INNOVATIONS, INC.",medical_devices,Medical devices and supplies,NYSE,497,$300M-$1B,64,no,5324394,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0582,CERS,CERUS CORP,medical_devices,Medical devices and supplies,Nasdaq,495,$300M-$1B,252,no,4136520,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0583,SFST,SOUTHERN FIRST BANCSHARES INC,banks,Banks,Nasdaq,493,$300M-$1B,139,yes,4923395,,,,False,Duet,open
-G-0584,FCEL,FUELCELL ENERGY INC,electrical_equipment,Electrical equipment and grid,Nasdaq,491,$300M-$1B,152,no,60172771,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0584,FCEL,FUELCELL ENERGY INC,electrical_equipment,Electrical equipment and grid,Nasdaq,491,$300M-$1B,152,no,60172771,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0585,CRMD,CorMedix Inc.,pharma_biotech,Pharma and biotech,Nasdaq,490,$300M-$1B,413,yes,8362243,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0586,FOSL,"Fossil Group, Inc.",industrial_machinery,Other manufacturing,Nasdaq,489,$300M-$1B,994,no,11945580,,,,False,Duet,open
 G-0587,ANGO,ANGIODYNAMICS INC,medical_devices,Medical devices and supplies,Nasdaq,487,$300M-$1B,323,no,4407740,,,,False,Duet,"done (HC small lane, Too hard)"
