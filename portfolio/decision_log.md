@@ -3004,3 +3004,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — BESS — Too hard (Duet tech large, gap queue micro-cap)
 - BESS: Too hard (unpredictable cash flow). revenue about $11M on the gap list; gap list screen: losing money; losses (EPS TTM -0.5423); Webull market value about $20M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — GRNQ — Too hard (Duet tech large, gap queue micro-cap)
+- GRNQ: Too hard (unpredictable cash flow). revenue about $2M on the gap list; gap list screen: losing money; losses (EPS TTM -3.3005); Webull market value about $19M.
+- Revisit: after two years of operating profit with a stable share count.
