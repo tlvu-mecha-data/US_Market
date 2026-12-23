@@ -2221,7 +2221,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2209 | CYCU | Cycurion, Inc. | it_services | 4 | 17 | no | 172K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2210 | PRZO | ParaZero Technologies Ltd. | aerospace_defense | 4 | 1 | no | 124K |  |  | losing money | Duet | open |
 | G-2211 | NHTC | NATURAL HEALTH TRENDS CORP | business_services | 4 | 34 | no | 47K |  |  | losing money; thin trading ~$47K/day | Duet | open |
-| G-2212 | OPAD | Offerpad Solutions Inc. | real_estate | 4 | 350 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | claimed (HC large lane) |
+| G-2212 | OPAD | Offerpad Solutions Inc. | real_estate | 4 | 350 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2213 | ALLR | Allarity Therapeutics, Inc. | pharma_biotech | 4 | 0 | no | 208K | yes |  |  | Duet tech large | done: Too hard |
 | G-2214 | VIVS | VivoSim Labs, INC. | pharma_biotech | 4 | 0 | no | 1,673K | yes |  |  | Duet tech large | done: Too hard |
 | G-2215 | HKPD | Cellyan Biotechnology Co., Ltd | healthcare_services | 4 | 41 | no | 79K |  |  | losing money | Duet | done (HC small lane, Too hard) |

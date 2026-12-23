@@ -2608,3 +2608,4 @@ by the screening code; move one here when a person has looked at it.
 | XHG | insurance | 2026-12-23 | unpredictable cash flow | XChange TEC: Losing money with negative book value; price $0.11, down from $10.59 in a year; below the $1 listing minimum. (Webull, Duet) | n/a |
 | OPNW | banks | 2026-12-23 | reverse splits | OpenWorld: Losing money; 52-week high $137.82 vs $3.21 now points to reverse splits; ~$5M market value. (Webull, Duet) | n/a |
 | OXBR | insurance | 2026-12-23 | unpredictable cash flow | Oxbridge Re: Tiny Cayman reinsurer with ~$2M of revenue, losing money; price $0.60, below the $1 listing minimum. (Webull, Duet) | n/a |
+| OPAD | real_estate | 2026-12-23 | unpredictable cash flow | Offerpad: Home-flipping company losing money; price $0.80, down from $26.70 in a year (reverse split likely); thin trading ~$49K a day. (Webull, Duet) | n/a |

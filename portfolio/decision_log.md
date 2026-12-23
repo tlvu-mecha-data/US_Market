@@ -1702,3 +1702,6 @@ Losing money; 52-week high $137.82 vs $3.21 now points to reverse splits; ~$5M m
 
 ## 2026-12-23 — OXBR (Oxbridge Re): Too hard (Duet, gap queue financial micro-caps)
 Tiny Cayman reinsurer with ~$2M of revenue, losing money; price $0.60, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — OPAD (Offerpad): Too hard (Duet, gap queue financial micro-caps)
+Home-flipping company losing money; price $0.80, down from $26.70 in a year (reverse split likely); thin trading ~$49K a day. Source: Webull snapshot and statements, Dec 23.
