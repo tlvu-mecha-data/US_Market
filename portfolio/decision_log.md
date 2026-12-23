@@ -2790,3 +2790,6 @@ Crypto investment-products firm; profit tied to crypto prices; share count up ab
 
 ## 2026-12-23 — RILY (BRC Group (B. Riley)): Too hard (Duet, gap queue financial micro-caps)
 Investment bank and holding company with negative book value and heavy debt after large losses and late filings in 2024-25; last-12-month profit includes one-off gains. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — PFX (PhenixFIN): Too hard (Duet, gap queue financial micro-caps)
+Business-development company (former Medley Capital); results swing with the value of its loans and stakes. Price $48.00 vs book $86.04; trading ~$91K a day. Reference only. Source: Webull snapshot and statements, Dec 23.
