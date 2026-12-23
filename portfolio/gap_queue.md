@@ -1175,8 +1175,6 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1163 | SLSN | SOLESENCE, INC. | food_household | 111 | 61 | yes | 964K |  | fail | dilution 14%/yr; insiders 55% | Duet | done (HC small lane, Too hard) |
 | G-1164 | ACNT | ASCENT INDUSTRIES CO. | materials | 111 | 91 | no | 392K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1165 | PBHC | Pathfinder Bancorp, Inc. | banks | 110 | 47 | yes | 41K |  | pass | insiders 26% | Duet | claimed |
-| G-1166 | RSSS | Research Solutions, Inc. | business_services | 110 | 50 | yes | 3,323K |  | pass | insiders 20% | Duet | claimed (HC small lane) |
-| G-1165 | PBHC | Pathfinder Bancorp, Inc. | banks | 110 | 47 | yes | 41K |  | pass | insiders 26% | Duet | open |
 | G-1166 | RSSS | Research Solutions, Inc. | business_services | 110 | 50 | yes | 3,323K |  | pass | insiders 20% | Duet | done (HC small lane, Too hard) |
 | G-1167 | OCC | OPTICAL CABLE CORP | materials | 109 | 97 | yes | 6,803K |  | pass | insiders 29% | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1168 | PRQR | ProQR Therapeutics N.V. | pharma_biotech | 109 | 23 | no | 1,410K |  |  | losing money | Duet | done (HC small lane, Too hard) |
