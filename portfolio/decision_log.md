@@ -3200,3 +3200,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — POWB — Too hard (Duet tech large, gap queue micro-cap)
 - POWB: Too hard (dilution). revenue about $25M on the gap list; gap list screen: losing money; losses (EPS TTM -8.2048); price $1.49 vs a 52-week high of $45, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $4.2M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — BGMS — Too hard (Duet tech large, gap queue micro-cap)
+- BGMS: Too hard (unpredictable cash flow). revenue about $2M on the gap list; gap list screen: losing money; thin trading ~$13K/day; losses (EPS TTM -2.3814); Webull market value only about $4.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
