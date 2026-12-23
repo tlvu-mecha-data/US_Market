@@ -1127,7 +1127,7 @@ G-1125,USAU,U.S. GOLD CORP.,materials,Metals mining,Nasdaq,121,under $300M,,no,2
 G-1126,CDXS,"CODEXIS, INC.",materials,Specialty chemicals and coatings,Nasdaq,121,under $300M,88,no,2445134,,,losing money,False,Duet,open
 G-1127,BBOT,"BridgeBio Oncology Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,121,under $300M,,no,2463882,yes,,,False,Duet,open
 G-1128,LGCY,Legacy Education Inc.,business_services,Education,NYSE,121,under $300M,81,yes,488130,,pass,insiders 16%,False,Duet,open
-G-1129,GCTS,"GCT Semiconductor Holding, Inc.",semiconductors,Semiconductors,NYSE,120,under $300M,5,no,1476946,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1129,GCTS,"GCT Semiconductor Holding, Inc.",semiconductors,Semiconductors,NYSE,120,under $300M,5,no,1476946,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1130,RVSB,RIVERVIEW BANCORP INC,banks,Banks,Nasdaq,120,under $300M,46,no,546190,,,losing money,False,Duet,open
 G-1131,ICCC,IMMUCELL CORP /DE/,pharma_biotech,Pharma and biotech,Nasdaq,120,under $300M,33,yes,369335,,pass,insiders 34%,False,Duet,claimed (HC large lane)
 G-1132,GDEV,GDEV Inc.,it_services,IT services,Nasdaq,120,under $300M,281,yes,202233,,pass,buybacks -2%/yr; insiders 41%,True,Duet,"done: Too hard (fails caution checks (2022 trading halt, 2024 reverse split, shrinking bookings, founder control))"
