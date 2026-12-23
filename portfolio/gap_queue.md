@@ -1938,7 +1938,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1926 | COSM | Cosmos Health Inc. | healthcare_services | 13 | 76 | no | 396K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1927 | LHAI | Linkhome Holdings Inc. | real_estate | 12 | 20 | no | 33K |  |  | losing money; thin trading ~$33K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1928 | CRMN | Skyline Builders Group Holding Ltd | building_construction | 12 | 46 | no | 265K |  |  | losing money | Duet | open |
-| G-1929 | SOS | SOS Ltd | asset_managers_brokers | 12 | 4,132 | no | 60K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1929 | SOS | SOS Ltd | asset_managers_brokers | 12 | 4,132 | no | 60K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-1930 | BIRD | Smartbird, Inc. | it_services | 12 | 73 | no | 268K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-1931 | SOAR | SOAR AI, Inc. | transportation | 12 | 33 | no | 1,798K |  |  | losing money | Duet | open |
 | G-1932 | BFRI | Biofrontera Inc. | pharma_biotech | 12 | 48 | no | 85K |  |  | losing money | Duet | done (HC small lane, Too hard) |
