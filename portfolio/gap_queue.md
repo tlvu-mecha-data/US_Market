@@ -1605,7 +1605,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1593 | BMEA | Biomea Fusion, Inc. | pharma_biotech | 35 |  | no | 440K | yes |  |  | Duet tech large | done: Too hard |
 | G-1594 | INVZ | Innoviz Technologies Ltd. | autos | 35 | 50 | no | 647K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1595 | VGAS | Verde Clean Fuels, Inc. | materials | 35 |  | no | 12,423K | yes |  |  | Duet tech large | done: Too hard |
-| G-1596 | CKX | CKX LANDS, INC. | energy | 35 | 1 | yes | 339K | yes | fail | insiders 15% | Duet tech large | claimed |
+| G-1596 | CKX | CKX LANDS, INC. | energy | 35 | 1 | yes | 339K | yes | fail | insiders 15% | Duet tech large | done: Too hard |
 | G-1597 | CPHI | CHINA PHARMA HOLDINGS, INC. | pharma_biotech | 35 | 4 | no | 55K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1598 | SMXT | SolarMax Technology, Inc. | building_construction | 35 | 78 | no | 749K |  |  | losing money | Duet | open |
 | G-1599 | BGSF | BGSF, INC. | business_services | 35 | 90 | no | 44K |  |  | losing money; thin trading ~$44K/day | Duet | open |

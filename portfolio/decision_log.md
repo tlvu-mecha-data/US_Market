@@ -1935,3 +1935,7 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - NACB: Too hard (hard to understand). National Capital Bancorp (Washington DC community bank): before its merger, total assets $743M, loans $504M, deposits $656M, equity $70M, ROE 7.8% for 6M 2026 (12% a year earlier), nonperforming loans 2.32% of loans and $3.6M of charge-offs in 2026 [Fact: Q2 2026 release via finanznachrichten.de]. Merged with ODNB Financial in Dec 2026 and now trades on Nasdaq at ~$19.80 with ~17.4M shares (Webull).
 - Revisit: after the first combined quarterly results (about Jan 2027): then value on P/B and sustainable ROE.
 
+## 2026-12-23 — CKX — Too hard (Duet tech large, gap queue)
+- CKX: Too hard (hard to understand). CKX Lands (Louisiana land, timber and oil and gas royalties): revenue only $0.8-1.5M a year, mostly royalties and interest on ~$18M of cash.
+- Revisit: after the deal closes and the new business has a record.
+

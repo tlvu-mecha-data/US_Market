@@ -1594,7 +1594,7 @@ G-1592,ELTK,ELTEK LTD,tech_hardware,Electronic components,Nasdaq,35,under $300M,
 G-1593,BMEA,"Biomea Fusion, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,35,under $300M,,no,439790,yes,,,False,Duet tech large,done: Too hard
 G-1594,INVZ,Innoviz Technologies Ltd.,autos,Trucks and auto parts,Nasdaq,35,under $300M,50,no,647458,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1595,VGAS,"Verde Clean Fuels, Inc.",materials,Specialty chemicals and coatings,Nasdaq,35,under $300M,,no,12422896,yes,,,False,Duet tech large,done: Too hard
-G-1596,CKX,"CKX LANDS, INC.",energy,Oil and gas producers,NYSE,35,under $300M,1,yes,338811,yes,fail,insiders 15%,False,Duet tech large,claimed
+G-1596,CKX,"CKX LANDS, INC.",energy,Oil and gas producers,NYSE,35,under $300M,1,yes,338811,yes,fail,insiders 15%,False,Duet tech large,done: Too hard
 G-1597,CPHI,"CHINA PHARMA HOLDINGS, INC.",pharma_biotech,Pharma and biotech,NYSE,35,under $300M,4,no,54525,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1598,SMXT,"SolarMax Technology, Inc.",building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,35,under $300M,78,no,749232,,,losing money,False,Duet,open
 G-1599,BGSF,"BGSF, INC.",business_services,Staffing,NYSE,35,under $300M,90,no,43601,,,losing money; thin trading ~$44K/day,False,Duet,open
