@@ -3048,3 +3048,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — VNTG — Too hard (Duet tech large, gap queue micro-cap)
 - VNTG: Too hard (unpredictable cash flow). revenue about $18M on the gap list; gap list screen: losing money; losses (EPS TTM -0.0425); Webull market value about $14M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — MOB — Too hard (Duet tech large, gap queue micro-cap)
+- MOB: Too hard (unpredictable cash flow). revenue about $1,141M on the gap list; gap list screen: losing money; losses (EPS TTM -880.274); Webull market value about $14M.
+- Revisit: after two years of operating profit with a stable share count.
