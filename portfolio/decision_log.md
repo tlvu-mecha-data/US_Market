@@ -3020,3 +3020,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — LVWR — Too hard (Duet tech large, gap queue micro-cap)
 - LVWR: Too hard (dilution). revenue about $33M on the gap list; gap list screen: losing money; losses (EPS TTM -0.3544); price $0.0831 vs a 52-week high of $4.885, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; negative equity; Webull market value about $17M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SPRU — Too hard (Duet tech large, gap queue micro-cap)
+- SPRU: Too hard (unpredictable cash flow). revenue about $108M on the gap list; gap list screen: losing money; losses (EPS TTM -0.111); Webull market value about $16M.
+- Revisit: after two years of operating profit with a stable share count.
