@@ -1742,7 +1742,7 @@ G-1740,MNY,MoneyHero Ltd,business_services,"Business services (payments, securit
 G-1741,YMT,Yimutian Inc.,it_services,IT services and systems,Nasdaq,23,under $300M,"12,493",no,30629,,,losing money; thin trading ~$31K/day,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-1742,SPPL,SIMPPLE LTD.,business_services,Management consulting and services,Nasdaq,23,under $300M,6,no,95400,,,losing money,True,Duet tech large,done: Too hard
 G-1743,HUIZ,Huize Holding Ltd,insurance,Insurance brokers,Nasdaq,23,under $300M,239,yes,29501,,pass,insiders 2%; data gaps: CNY; balance sheet dated mid-2025; thin trading ~$30K/day,True,Duet,claimed
-G-1744,RYM,"RYTHM, Inc.",materials,Agriculture,Nasdaq,23,under $300M,71,no,180788,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1744,RYM,"RYTHM, Inc.",materials,Agriculture,Nasdaq,23,under $300M,71,no,180788,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1745,HOLO,MicroCloud Hologram Inc.,internet_platforms,Internet platforms and data processing,Nasdaq,23,under $300M,32,no,1135210,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1746,KLRS,"Kalaris Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,23,under $300M,0,no,313566,yes,,,False,Duet tech large,done: Too hard
 G-1747,STKS,"ONE Group Hospitality, Inc.",restaurants_leisure,Restaurants,Nasdaq,23,under $300M,801,no,40736,,,losing money; thin trading ~$41K/day,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
