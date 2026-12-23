@@ -1,6 +1,6 @@
 # GE HealthCare (GEHC) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/71y7qBUsQz44PgXEBzTSz1
 
 ## 1. The answer
 **Watch. Buy price $36.03 vs $77.82 (Dec 21 close); about 6.3% a year at today's price.** Intrinsic value about $77.60, right at today's price. Solid scanner and imaging-agent business with a $23.7B backlog, but cash flow runs well below reported profit and the record since the 2023 spin-off is short.

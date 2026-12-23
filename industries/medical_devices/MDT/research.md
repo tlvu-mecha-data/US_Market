@@ -1,6 +1,6 @@
 # Medtronic (MDT) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/VQtPtT53HM7k1ugCCeaGYK
 
 ## 1. The answer
 **Watch. Buy price $42.13 vs $92.70 (Dec 21 close); about 4.6% a year at today's price.** Biggest pure device maker, but profit has gone nowhere for 8 years and returns on equity are only 7-10% because of the Covidien goodwill. The new pulsed-field heart ablation business is growing fast; it would take years to move a $36B company.

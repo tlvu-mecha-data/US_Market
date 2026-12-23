@@ -1,6 +1,6 @@
 # Dollar Tree (DLTR) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/Wre3vREFZ9ACA44uyze5Zf
 
 ## 1. The answer
 **Watch. Buy price $66.72 vs $145.50 (Dec 21 close); about 3.8% a year at today's price.** Intrinsic about $146, right at today's price. Now a simpler business after selling Family Dollar, with traffic growing (comps +4.6%), but the Family Dollar purchase (2015) destroyed about $6B of value, and ROE averaged ~4% over five years.

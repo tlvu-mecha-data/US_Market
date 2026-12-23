@@ -1,6 +1,6 @@
 # STERIS (STE) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/E3b7L8uGfspk8HUoxv6AB4
 
 ## 1. The answer
 **Watch. Buy price $114.06 vs $248.71 (Dec 21 close); about 3.4% a year at today's price.** Intrinsic about $199. A steady, mostly recurring business (hospital sterilization gear, consumables, contract sterilization), growing 7-8% with little debt, but the stock is ~25x owner earnings.

@@ -1,7 +1,7 @@
 # Edwards Lifesciences Corporation (EW) — research
 
 Updated: 2026-12-22 · Industry: medical_devices (tailwind) · Outcome: **Watch, buy price $47.80** (price $105.85, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/L2ksXWQE2NzdoF7282Wdqs
 
 ## 1. The answer
 The leader in catheter heart valves (TAVR) with a fast-growing mitral/tricuspid business and net cash. A very good business, but

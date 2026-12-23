@@ -1,6 +1,6 @@
 # Hershey (HSY) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/KCRmQt9UEELAHA3tRG1Kqc
 
 ## 1. The answer
 **Watch. Buy price $78.24 vs $167.93 (Dec 21 close); about 4.5% a year at today's price.** Intrinsic about $137, assuming profit gets back to its 2023-24 level (~$9.50 a share) as cocoa costs ease. A great brand with ~50% ROE, but the price already assumes the recovery, and volumes are falling (-10 points in Q3) as chocolate got expensive.

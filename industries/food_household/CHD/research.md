@@ -1,6 +1,6 @@
 # Church & Dwight (CHD) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/QyCCAtaDZBc83142LMX1MQ
 
 ## 1. The answer
 **Watch. Buy price $47.18 vs $110.34 (Dec 21 close); about 2% a year at today's price.** Intrinsic about $69. A well-run household-brands company growing organically ~5%, but it trades at ~27x owner earnings, and the money it kept since 2020 (~$1.5B, mostly spent buying brands) has not raised reported profit.

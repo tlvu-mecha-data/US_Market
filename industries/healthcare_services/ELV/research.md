@@ -1,7 +1,7 @@
 # Elevance Health, Inc. (ELV) — research
 
 Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $168.95** (price $378.87, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/RVum6LtEwXvAXnrpYTNr6w
 
 ## 1. The answer
 Second-largest US health insurer (Anthem Blue Cross plans) plus Carelon services. 2026 is a recovery year (adjusted EPS guide
