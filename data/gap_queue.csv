@@ -1112,7 +1112,7 @@ G-1110,TLSI,"TriSalus Life Sciences, Inc.",medical_devices,Medical devices and s
 G-1111,FXHO,UTime Ltd,electrical_equipment,Electrical equipment and grid,Nasdaq,126,under $300M,"4,418",no,93025,,,losing money,True,Duet,open
 G-1112,EXFY,"Expensify, Inc.",software,Software,Nasdaq,126,under $300M,136,no,1753728,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1113,GVAI,Goodvision AI Holding Ltd,it_services,IT services and systems,Nasdaq,126,under $300M,,yes,789151,yes,fail,data gaps: no insider holdings data,False,Duet,done: Too hard (fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference])
-G-1114,ABAT,AMERICAN BATTERY TECHNOLOGY Co,materials,Construction materials (aggregates),Nasdaq,125,under $300M,23,no,4218194,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1114,ABAT,AMERICAN BATTERY TECHNOLOGY Co,materials,Construction materials (aggregates),Nasdaq,125,under $300M,23,no,4218194,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1115,ATGL,Alpha Technology Group Ltd,it_services,IT services,Nasdaq,125,under $300M,1,no,60371,yes,,,True,Duet,done: Too hard (loss-making with no revenue)
 G-1116,FHTX,Foghorn Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,124,under $300M,112,yes,1661753,,fail,dilution 15%/yr; insiders 9%,False,Duet,claimed (HC small lane)
 G-1117,ENGN,enGene Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,123,under $300M,,no,1178235,yes,,,False,Duet tech large,done: Too hard
