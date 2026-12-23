@@ -51,7 +51,7 @@ See valuation.md. EV ~$1.0B (market value ~$1.26B + $7M debt − ~$80M excess ca
 
 **Watch.** A cheap, growing, cash-rich browser business; close to the buy price but tied to search-partner deals. Main risk: losing or renegotiating search-partner deals.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Opera (OPRA) research"): https://claude.ai/artifact/E3MJEJ4gUFHYWbbUokS4Zh
 
 ## Annual-report check (2026-12-22)
 
