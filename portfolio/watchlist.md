@@ -300,6 +300,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PEBK](../industries/banks/PEBK/research.md) | banks | neutral | $37.26 | 2026-12-23 | $45.37 | **$25.00** | 49.1% above | 10.4% | 13.2% | 12.7% | P/B 1.26x | 2026-12-23 |
 |  | [ACT](../industries/insurance/ACT/research.md) | insurance | neutral | $41.77 | 2026-12-22 | $51.25 | **$27.98** | 49.3% above | 9.9% | 15.6% | 7.2% | P/B 1.09x | 2026-12-22 |
 |  | [BSET](../industries/building_construction/BSET/research.md) | building_construction | neutral | $17.52 | 2026-12-22 | $16.99 | **$11.73** | 49.4% above | 4.8% | 9.6% | — | EV/OE 13.3x | 2026-12-22 |
+|  | [CODA](../industries/aerospace_defense/CODA/research.md) | aerospace_defense | neutral | $8.97 | 2026-12-19 | $8.58 | **$6.00** | 49.4% above | 8.9% | — | 6.7% | EV/OE 16.1x | 2026-12-22 |
 |  | [BIO](../industries/life_science_tools/BIO/research.md) | life_science_tools | neutral | $353.72 | 2026-12-22 | $337.90 | **$236.53** | 49.5% above | 2.9% | — | -223.7% | EV/OE 17.5x | 2026-12-22 |
 |  | [MTG](../industries/insurance/MTG/research.md) | insurance | neutral | $26.29 | 2026-12-22 | $30.93 | **$17.58** | 49.6% above | 9.9% | 15.6% | 19.5% | P/B 1.09x | 2026-12-22 |
 |  | [MCBS](../industries/banks/MCBS/research.md) | banks | neutral | $29.64 | 2026-12-23 | $31.88 | **$19.80** | 49.7% above | 10.0% | 18.7% | 15.8% | P/B 1.46x | 2026-12-23 |
