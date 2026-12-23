@@ -203,28 +203,28 @@ G-0201,SLS,"SELLAS Life Sciences Group, Inc.",pharma_biotech,Pharma and biotech,
 G-0202,RGC,Regencell Bioscience Holdings Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,192",over $1B,,no,,yes,,,True,Duet,"done (HC small lane, Too hard)"
 G-0203,COAG,"Hemab Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,190",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0204,SMA,"SmartStop Self Storage REIT, Inc.",real_estate,REITs and investment vehicles,NYSE,"2,170",over $1B,318,yes,,,,,False,Duet (mid/small financials lane),done
-G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,open
+G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0206,CLOV,"CLOVER HEALTH INVESTMENTS, CORP. /DE",healthcare_services,Health insurers and managed care,Nasdaq,"2,163",over $1B,"2,750",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0207,HAWK,"HawkEye 360, Inc.",it_services,IT services and systems,NYSE,"2,159",over $1B,159,no,,,,,False,Duet tech large,done: Too hard
 G-0208,FBK,FB Financial Corp,banks,Banks,NYSE,"2,154",over $1B,694,yes,,,,,False,Duet (left out: save stopped by a safety check on Dec 22-23),skipped
-G-0209,CTOS,"Custom Truck One Source, Inc.",business_services,Equipment rental and business services,NYSE,"2,154",over $1B,"2,048",yes,,,,,False,Duet,open
+G-0209,CTOS,"Custom Truck One Source, Inc.",business_services,Equipment rental and business services,NYSE,"2,154",over $1B,"2,048",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0210,STOK,"Stoke Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,151",over $1B,28,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0211,PLGO,Pelagos Insurance Capital Ltd,insurance,Property and casualty insurance,NYSE,"2,142",over $1B,"2,661",yes,,,,,True,Duet (mid/small financials lane),done
-G-0212,BGSI,Boyd Group Services Inc.,business_services,Auto services and rental,NYSE,"2,133",over $1B,"3,817",no,,,,,True,Duet,open
+G-0212,BGSI,Boyd Group Services Inc.,business_services,Auto services and rental,NYSE,"2,133",over $1B,"3,817",no,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0213,BULL,Webull Corp,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"2,123",over $1B,758,yes,,,,,True,Duet (mid/small financials lane),done
 G-0214,TRVI,"Trevi Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,119",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0215,BBAR,Banco BBVA Argentina S.A.,banks,Banks,NYSE,"2,111",over $1B,"3,176",yes,,,,,True,Duet (mid/small financials lane),done
 G-0216,VERA,"Vera Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,102",over $1B,10,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0217,MRVI,"MARAVAI LIFESCIENCES HOLDINGS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"2,100",over $1B,213,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0218,CNXN,PC CONNECTION INC,business_services,Industrial and other distribution,Nasdaq,"2,081",over $1B,"3,153",yes,,,,,False,Duet,open
+G-0218,CNXN,PC CONNECTION INC,business_services,Industrial and other distribution,Nasdaq,"2,081",over $1B,"3,153",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0219,TRAX,"First Tracks Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,068",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0220,AZTA,"Azenta, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,063",over $1B,625,no,,,,,False,Duet,open
+G-0220,AZTA,"Azenta, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,063",over $1B,625,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0221,FRME,FIRST MERCHANTS CORP,banks,Banks,Nasdaq,"2,055",over $1B,730,yes,,,,,False,Duet (left out: save stopped by a safety check on Dec 22-23),skipped
 G-0222,RLX,RLX Technology Inc.,food_household,Tobacco,NYSE,"2,029",over $1B,844,yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0223,DHC,DIVERSIFIED HEALTHCARE TRUST,real_estate,REITs and investment vehicles,Nasdaq,"2,018",over $1B,"1,479",no,,,,,False,Duet (mid/small financials lane),done
 G-0224,NYAX,Nayax Ltd.,software,Software,Nasdaq,"2,016",over $1B,487,yes,,,,,True,Duet tech large,done: Too hard
 G-0225,NTB,Bank of N.T. Butterfield & Son Ltd,banks,Banks,NYSE,"2,011",over $1B,637,yes,,,,,True,Duet (mid/small financials lane),done
-G-0226,RDWR,RADWARE LTD,business_services,"Business services (payments, security, other)",Nasdaq,"2,001",over $1B,327,yes,,,,,True,Duet,open
+G-0226,RDWR,RADWARE LTD,business_services,"Business services (payments, security, other)",Nasdaq,"2,001",over $1B,327,yes,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0227,SNDA,"SONIDA SENIOR LIVING, INC.",healthcare_services,Hospitals and care facilities,NYSE,"1,990",over $1B,648,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0228,MBIN,Merchants Bancorp,banks,Banks,Nasdaq,"1,989",over $1B,768,yes,,,,,False,Duet (mid/small financials lane),done
 G-0229,ETON,"Eton Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,987",over $1B,141,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -237,17 +237,17 @@ G-0235,BHVN,Biohaven Ltd.,pharma_biotech,Pharma and biotech,NYSE,"1,941",over $1
 G-0236,NUVB,Nuvation Bio Inc.,pharma_biotech,Pharma and biotech,NYSE,"1,915",over $1B,201,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0237,BLX,"BLADEX, INC.",banks,Banks,NYSE,"1,853",over $1B,374,yes,,,,,True,Duet (mid/small financials lane),done
 G-0238,KRSA,"Korsana Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,843",over $1B,1,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,open
+G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0240,BCRX,BIOCRYST PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"1,829",over $1B,966,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0241,AGIO,"AGIOS PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,826",over $1B,141,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,open
+G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0243,GENI,Genius Sports Ltd,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"1,820",over $1B,"1,009",no,,,,,True,Duet,left out (safety check)
 G-0244,RXRX,"RECURSION PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,812",over $1B,76,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0245,MAZE,"Maze Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,805",over $1B,19,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0246,KLRA,"Kailera Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,803",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0247,SDGR,"Schrodinger, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,791",over $1B,269,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,open
-G-0249,PRG,"PROG Holdings, Inc.",business_services,Equipment rental and business services,NYSE,"1,782",over $1B,"2,714",yes,,,,,False,Duet,open
+G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0249,PRG,"PROG Holdings, Inc.",business_services,Equipment rental and business services,NYSE,"1,782",over $1B,"2,714",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0250,INTR,"Inter & Co, Inc.",banks,Banks,Nasdaq,"1,768",over $1B,"2,038",yes,,,,,True,Duet (mid/small financials lane),done
 G-0251,ZYME,Zymeworks Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,751",over $1B,256,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0252,TYRA,"Tyra Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,722",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
