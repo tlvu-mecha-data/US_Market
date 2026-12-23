@@ -1426,3 +1426,5 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 
 ## 2026-12-23 — WLTH (Wealthfront) — Too hard (Duet)
 - Price $9.775 (Webull, Dec 23). Newly listed robo-adviser with a $134m loss in its listing quarter and recent profits of about $0.29 a share a year at most (~34x), mostly from interest on client cash that shrinks as rates fall; too little history to pin down normal earnings. Write-up: industries/asset_managers_brokers/WLTH/.
+## 2026-12-23 — 246 money-losing HC/staples micro-caps — quick Too hard (Duet gap queue)
+- Not profitable over the last 12 months on Webull, so owner earnings can't be forecast; screen flags (dilution, cash runway, thin trading) noted in each too_hard.md row.
