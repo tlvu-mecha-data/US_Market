@@ -57,3 +57,7 @@
 
 ## Correction (2026-12-22)
 - Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $26.93 -> $31.92, buy price $14.47 -> $17.15. Owner earnings now ~$32M; expected return at the current price ~16.0% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.
+
+## Filing check (2026-12-22)
+- [Fact] Q3 FY2026 results (8-K exhibit, Dec 3 2026, sec.gov): Q3 revenue $112.5M, pre-tax income $4.6M, net income $2.8M, diluted EPS $0.23, diluted shares 12.25M; nine months revenue $353.1M, pre-tax $40.1M incl. a $7.0M tariff refund for FY2025 costs. FY2026 guide: revenue $475-490M, pre-tax $45-53M (adjusted $38-46M after taking out ~$7M of prior-year refund), capex ~$25M, D&A ~$17M. Cash $9.7M, no revolver borrowings at Oct 31 2026. Buybacks $23.4M and dividends $8.6M in nine months; 683 locations.
+- Starting figure: operating profit (~$45M normal, stock pay inside), close to the company's adjusted pre-tax guide midpoint of ~$42M; diluted shares match. Capex of $25M is above D&A because of new stores, so upkeep capex of ~$18M stays. **Buy price holds at $17.15.**

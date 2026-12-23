@@ -4,3 +4,5 @@
 - Webull news (Benzinga, Dec 3 and Dec 9, 2026) [Reference]: Q3 sales $112.5M (-8.3%), adjusted EPS $0.27 vs $0.62, full-year sales guide cut to $475-490M from $500-525M, tariff costs $10-11M; stock -35% on Dec 3; CEO bought 12K shares at $20.28.
 
 - 2026-12-22: corrected double-counted stock-based pay in owner earnings and revalued.
+
+- 2026-12-22 filing check: - [Fact] Q3 FY2026 results (8-K exhibit, Dec 3 2026, sec.gov): Q3 revenue $112.5M, pre-tax income $4.6M, net income $2.8M, diluted EPS $0.23, diluted shares 12.25M; nine months revenue $353.1M, pre-ta
