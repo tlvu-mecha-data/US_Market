@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LYFT"
+name: "Lyft, Inc."
+industry: "transportation"
+type: operating
+status: too_hard
+too_hard_reason: "GAAP operating losses every year 2021-2025 and about -$160M over the last four quarters; 2025 profit of $2.8B was a one-time tax benefit; cash flow depends on insurance reserves and stock pay; driverless cars could change the business"
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2021-2025, quarters to Q3 2026 and Sep 2026 balance sheet (USD); Nasdaq close 2026-12-22"
+notes: "Revenue ($m) 2021-25: 3,208, 4,095, 4,404, 5,786, 6,316; 2026 quarters 1,650, 1,844, 1,822. Operating loss -1,016, -1,595, -476, -114, -188; last 4 quarters -185, -5, 48, -19. Net income -1,062, -1,585, -340, 23, 2,844 (2025 includes a $2.9B tax benefit from releasing a valuation allowance). Operating cash last 4 quarters 246, 308, 350, 328, mostly from working capital (insurance reserves) and stock pay; capex ~25 a quarter. Sep 2026: cash and short-term investments 1,905, debt 1,108, equity 2,981; 379.2m shares. Buybacks ~$530M in the last four quarters."
+
+market:
+  price: 15.56
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 379
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 82
+  long_term_debt: 1026
+  lease_liabilities: 0
+  cash: 1309
+  short_term_investments: 596
+  operating_cash_needed: 800
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 3208, net_income: -1062, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4095, net_income: -1585, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4404, net_income: -340, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 5786, net_income: 23, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 6316, net_income: 2844, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 250
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

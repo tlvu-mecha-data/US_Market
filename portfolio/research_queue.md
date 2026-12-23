@@ -896,7 +896,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T123 | ~~FROG~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (losses to 2025, break-even Q3 2026, owner earnings after stock pay near zero; ref buy $14.56 vs $115.78) |  |
 | T124 | ~~G~~ | business_services | see industry | Duet | done | Done 2026-12-23: Watch, buy price $30.95 (intrinsic $56.48; price $43.07, 13.5x OE ~$610M, ~12.3%/yr). Process and IT services; AI risk to routine back-office work; 20c ~24c passes. Claude Doc owed (limit) |  |
 | T125 | ~~EXLS~~ | business_services | see industry | Duet | done | Done 2026-12-23: Watch, buy price $23.62 (intrinsic $40.31; price $44.92, 26.1x OE ~$275M, ~5%/yr). Fast-growing analytics and operations services; price assumes years of growth. Claude Doc owed (limit) |  |
-| T126 | LYFT | transportation | see industry | Duet | in progress | Overflow (Duet large tech lane): Lyft, ride-hailing, ~$6.3B |  |
+| T126 | ~~LYFT~~ | transportation | see industry | Duet | done | Done 2026-12-23: Too hard (no GAAP operating profit; 2025 profit was a tax benefit; ref buy $7.41 vs $15.56). Claude Doc owed (limit) |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
 
