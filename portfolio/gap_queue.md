@@ -1243,7 +1243,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1227 | STFS | Star Fashion Culture Holdings Ltd | media_entertainment | 91 | 394 | no | 3,728K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-1228 | REA | Rare Earths Americas, Inc. | materials | 91 |  | no | 813K | yes |  |  | Duet | open |
 | G-1229 | LUD | Luda Technology Group Ltd | materials | 91 | 12 | no | 8K |  |  | losing money; thin trading ~$8K/day | Duet | open |
-| G-1230 | DAVA | Endava plc | it_services | 91 | 963 | no | 691K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1230 | DAVA | Endava plc | it_services | 91 | 963 | no | 691K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1231 | CATX | Perspective Therapeutics, Inc. | pharma_biotech | 91 | 0 | no | 2,426K | yes |  |  | Duet | open |
 | G-1232 | OTLK | Outlook Therapeutics, Inc. | pharma_biotech | 90 | 1 | no | 1,709K |  |  | losing money | Duet | open |
 | G-1233 | PFX | PhenixFIN Corp | asset_managers_brokers | 90 | 24 | yes | 91K |  | pass | buybacks -2%/yr; insiders 28% | Duet | open |
