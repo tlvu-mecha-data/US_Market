@@ -1,0 +1,18 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: TXNM
+name: TXNM Energy, Inc.
+industry: utilities
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: agreed to be bought for cash by Blackstone Infrastructure; closing deadline extended to May 31, 2027 for regulatory approvals [Reference: Benzinga, Jul 17, 2026]. The stock trades near the deal
+  price, so the return is the deal spread.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026; deal news (Benzinga).
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit only if the deal breaks.
+market:
+  price: 59.3
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 110.1
