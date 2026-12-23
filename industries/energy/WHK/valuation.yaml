@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: WHK
+name: WhiteHawk Minerals Corp. (WhiteHawk Income, PHX Minerals)
+industry: energy
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: natural-gas mineral royalties (Marcellus, Haynesville) with 13 staff; loss over the last year (Webull EPS TTM -$2.46) after the PHX Minerals deal; ~11x sales; payouts depend on gas prices.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot and company profile, Dec 23, 2026.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit with a full year after the merger.
+market:
+  price: 25.93
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 30.4
