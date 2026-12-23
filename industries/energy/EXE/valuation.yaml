@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EXE"
+name: "Expand Energy Corporation"
+industry: "energy"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # largest US natural gas producer (Haynesville, Marcellus/Utica); profits follow gas prices; Chesapeake went bankrupt in 2020 (old shares wiped out); MOS 35% like DVN and COP
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2021-FY2025, quarters to Q3 2026 and Q3 2026 balance sheet; Expand Energy Q3 2026 results release (8-K Ex. 99.1, Oct 27, 2026, sec.gov); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Formed Oct 2024 when Chesapeake bought Southwestern (all stock). Q3 2026: net income $519M, adjusted $338M ($1.46/share), realized gas $2.94/Mcf with hedges; free cash flow $339M; net debt $4.66B (0.8x EBITDAX); ~$900M buybacks YTD (4% of shares), $1B authorization left; base dividend $0.575/qtr. 2026 guide: 7.45-7.55 Bcfe/d, capex ~$3B. Twin Eagle (gas marketing) bought Sept 2026 for $1.395B net cash. 2021 profit includes the bankruptcy exit gain."
+
+market:
+  price: 85.89
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 231
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 4632
+  lease_liabilities: 0
+  cash: 118
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 5792, net_income: 6328, dividends: 119, buybacks_net: -602, equity_end: 5671, d_and_a: 991, capex: 735, sbc: , interest_expense: 84, other_adjustments: 0}
+  - {year: 2022, revenue: 11443, net_income: 4869, dividends: 1212, buybacks_net: 1046, equity_end: 9124, d_and_a: 1753, capex: 1823, sbc: , interest_expense: 147, other_adjustments: 0}
+  - {year: 2023, revenue: 7775, net_income: 2419, dividends: 487, buybacks_net: 355, equity_end: 10729, d_and_a: 1527, capex: 1829, sbc: , interest_expense: 104, other_adjustments: 0}
+  - {year: 2024, revenue: 4196, net_income: -714, dividends: 388, buybacks_net: 0, equity_end: 17565, d_and_a: 1729, capex: 1557, sbc: , interest_expense: 123, other_adjustments: 0}
+  - {year: 2025, revenue: 12189, net_income: 1819, dividends: 765, buybacks_net: 76, equity_end: 18578, d_and_a: 2980, capex: 2931, sbc: , interest_expense: 235, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2100  # [Inference] mid-cycle (~$3.50 Henry Hub), unlevered: 2025 FCF $1.64B (CFO 4,575 - capex 2,931) + after-tax interest ~$0.19B = ~$1.83B; TTM to Q3 2026 FCF ~$2.46B (cold Q1) + ~$0.2B = ~$2.65B; capex ~ D&A keeps output flat
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.22
+  growth_1_5: 0.03  # [Inference] LNG export and data-center gas demand
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: 

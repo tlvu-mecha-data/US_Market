@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FE"
+name: "FirstEnergy Corp."
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: too_hard
+too_hard_reason: "Ohio HB6 bribery: federal deferred prosecution agreement and $230M fine (2021); former CEO and SVP face state charges again (re-indicted June 2026 after a March 2026 mistrial). Rule 7 (management). Kept in the too hard pile with a reference buy price"
+risk: high               # HB6 scandal and trials still open (rule 7); Ohio, Pennsylvania, New Jersey regulators; MOS 40% as a reference only
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2019-FY2025 and snapshot (BVPS); FirstEnergy Q3 2026 results release (8-K Ex. 99.1, Oct 2026, sec.gov); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: GAAP EPS $0.96, core EPS $0.98 (vs $0.83). 2026 core EPS guide $2.62-2.82, expected at or slightly above the midpoint; 9M core $2.20. Long-term core EPS growth near the top of 6-8% to 2030. Energize365 capital plan $36B over five years ($4.9B spent in 9M 2026); transmission plan to rise at least 25% in the 2027-2031 roll-forward. Q3 included $0.03 a share of investigation and related costs."
+
+market:
+  price: 45.09
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 578
+
+history:
+  - {year: 2019, revenue: 11035, net_income: 908, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2020, revenue: 10790, net_income: 1079, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2021, revenue: 11132, net_income: 1283, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2022, revenue: 12459, net_income: 406, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2023, revenue: 12870, net_income: 1102, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2024, revenue: 13472, net_income: 978, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2025, revenue: 15090, net_income: 1020, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+
+financial:
+  bvps: 22.41    # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.115    # [Inference] core EPS ~$2.75 / BVPS ~$22 = 12.4%; GAAP lower; trimmed
+  retention: 0.33    # [Inference] dividend ~$1.86 a year vs core EPS ~$2.75
+  eps_normalized: 2.75    # [Fact-based] slightly above the 2026 guide midpoint, as the company expects
+  growth_1_5: 0.07    # [Fact-based] company 6-8%, near the top; new shares
+  growth_6_10: 0.05
+  exit_pb: 1.6    # [Inference] ~13x year-5 EPS; trades ~2.0x book
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4    # too hard: reference price only

@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ALB"
+name: "Albemarle Corporation"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Lithium price swings make earnings unpredictable: profit $2.7B (2022) then losses in 2024-25; Dec 2026 closure of the Kemerton plant with ~$2.1-2.3B write-offs. Kept in the too hard pile with a reference buy price"
+risk: high                 # lithium price taker; EBITDA ranges $0.9B to $4.3B on the company own lithium price cases; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Albemarle Q3 2026 results release (8-K Ex. 99.1, Nov 4, 2026, sec.gov); Kemerton closure news (StockStory, Dec 8, 2026, reference); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: sales $1,553M (+19%), net income $297M, adjusted EBITDA $646M, adjusted EPS $2.58. 9M 2026: operating cash $1,462M, capex $251M, FCF ~$1.2B. 2026 EBITDA by lithium price: ~$10/kg $0.9-1.0B; ~$20/kg $2.4-2.6B; ~$30/kg $4.2-4.4B. Capex 2026 $300-350M. Debt $1.88B, cash $1.85B. Mandatory convertible preferred $2.24B (adjusted share count 137.1M assumes conversion). Sold 51% of Ketjen (Mar 2026) and Eurecat stake. Dec 8, 2026: Kemerton (Australia) will not restart; restructuring charges ~$2.3-2.6B, mostly non-cash [Reference]."
+
+market:
+  price: 82.91
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 137
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 75
+  long_term_debt: 1807
+  lease_liabilities: 0
+  cash: 1846
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 278
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 3589, net_income: 533, dividends: 152, buybacks_net: 0, equity_end: 3932, d_and_a: 213, capex: 852, sbc: , interest_expense: 79, other_adjustments: 0}
+  - {year: 2020, revenue: 3129, net_income: 376, dividends: 162, buybacks_net: 0, equity_end: 4268, d_and_a: 232, capex: 850, sbc: , interest_expense: 68, other_adjustments: 0}
+  - {year: 2021, revenue: 3328, net_income: 124, dividends: 178, buybacks_net: -1472, equity_end: 5625, d_and_a: 254, capex: 954, sbc: , interest_expense: 61, other_adjustments: 0}
+  - {year: 2022, revenue: 7320, net_income: 2690, dividends: 184, buybacks_net: 0, equity_end: 7983, d_and_a: 301, capex: 1262, sbc: , interest_expense: 123, other_adjustments: 0}
+  - {year: 2023, revenue: 9617, net_income: 1573, dividends: 187, buybacks_net: 0, equity_end: 9412, d_and_a: 430, capex: 2155, sbc: , interest_expense: 111, other_adjustments: 0}
+  - {year: 2024, revenue: 5378, net_income: -1316, dividends: 311, buybacks_net: -2237, equity_end: 7726, d_and_a: 589, capex: 1681, sbc: , interest_expense: 238, other_adjustments: 0}
+  - {year: 2025, revenue: 5143, net_income: -677, dividends: 357, buybacks_net: 0, equity_end: 7298, d_and_a: 659, capex: 590, sbc: , interest_expense: 227, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1000  # [Inference] at ~$15/kg lithium (between the company $10 and $20 cases): EBITDA ~$1.7B - upkeep capex ~$0.4B - cash tax ~$0.25B = ~$1.0B unlevered; equity-method Talison income counted inside EBITDA
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PCG"
+name: "PG&E Corporation"
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: too_hard
+too_hard_reason: "Two bankruptcies (2001, 2019) and a guilty plea to 84 counts of involuntary manslaughter for the 2018 Camp Fire; California wildfire liability still has no lasting cap. Kept in the too hard pile with a reference buy price"
+risk: high               # California wildfire liability (inverse condemnation), state politics, heavy debt; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2019-FY2025 and snapshot (BVPS); PG&E Q3 2026 results release (Oct 2026, via Finviz); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: GAAP EPS $0.34, core EPS $0.41 (vs $0.50). Guidance reaffirmed: 2026 core EPS $1.64-1.66, 2027 $1.78-1.82. $2B cut to the 2027 capital plan. Q3 Wildfire Fund expense $141M; wildfire costs net of recoveries $14M (Dixie 2021, Kincade 2019); Zogg 2020 and Mosquito 2022 settlements. Company says California still needs a lasting wildfire liability framework."
+
+market:
+  price: 14.74
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 2202
+
+history:
+  - {year: 2019, revenue: 17129, net_income: -7656, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2020, revenue: 18469, net_income: -1318, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2021, revenue: 20642, net_income: -102, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2022, revenue: 21680, net_income: 1800, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2023, revenue: 24428, net_income: 2242, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2024, revenue: 24419, net_income: 2475, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2025, revenue: 24935, net_income: 2593, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+
+financial:
+  bvps: 15.7    # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.105    # [Inference] 2026 core EPS ~$1.65 / start-2026 BVPS ~$15.3 = 10.8%; GAAP ~9-10%
+  retention: 0.82    # [Inference] dividend ~$0.30 a year vs EPS ~$1.65
+  eps_normalized: 1.65    # [Fact] 2026 core EPS guide midpoint
+  growth_1_5: 0.08    # [Fact-based] 2027 guide midpoint +9%; trimmed
+  growth_6_10: 0.05
+  exit_pb: 1.0    # [Inference] trades ~0.94x book
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4    # too hard: reference price only

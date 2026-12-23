@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NRG"
+name: "NRG Energy, Inc."
+industry: "utilities"
+type: operating
+status: too_hard
+too_hard_reason: "Merchant power and retail electricity: profits swing with power prices (loss in 2023); debt $22.9B against equity $5.3B after the 2026 LS Power purchase. Kept in the too hard pile with a reference buy price"
+risk: high                 # merchant generation (Texas, PJM, East) plus Reliant and Direct Energy retail; heavy debt; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; NRG Q3 2026 results release (Nov 2026, via Finviz); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: GAAP net income $561M, adjusted EBITDA $2,013M, adjusted EPS $4.68. 2026 guide: adjusted EBITDA $5.33-5.83B, adjusted EPS $7.90-9.90, FCF before growth $2.8-3.3B. 2027 guide: EBITDA $5.5-6.0B, EPS $8.05-10.05, FCF before growth $2.9-3.4B (midpoint $3.15B). LS Power PJM plants and CPower bought Jan 2026; selling 4.9 GW of gas plants back to LS Power for $4B (close Q2 2027): $3B buybacks 2026-27, ~$2B debt paydown. Debt $22.9B, cash $0.15B, preferred $650M (Sep 2026)."
+
+market:
+  price: 107.82
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 210
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1079
+  long_term_debt: 21844
+  lease_liabilities: 650   # preferred stock (ranks ahead of common)
+  cash: 148
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2019, revenue: 9821, net_income: 4438, dividends: 30, buybacks_net: 0, equity_end: 1658, d_and_a: 373, capex: , sbc: , interest_expense: 411, other_adjustments: 0}
+  - {year: 2020, revenue: 9093, net_income: 510, dividends: 295, buybacks_net: 228, equity_end: 1680, d_and_a: 435, capex: 230, sbc: , interest_expense: 384, other_adjustments: 0}
+  - {year: 2021, revenue: 26989, net_income: 2187, dividends: 319, buybacks_net: 47, equity_end: 3600, d_and_a: 785, capex: 269, sbc: , interest_expense: 468, other_adjustments: 0}
+  - {year: 2022, revenue: 31543, net_income: 1221, dividends: 332, buybacks_net: 606, equity_end: 3828, d_and_a: 634, capex: 367, sbc: , interest_expense: 411, other_adjustments: 0}
+  - {year: 2023, revenue: 28823, net_income: -256, dividends: 381, buybacks_net: 537, equity_end: 2906, d_and_a: 1127, capex: 598, sbc: , interest_expense: 651, other_adjustments: 0}
+  - {year: 2024, revenue: 28130, net_income: 1058, dividends: 405, buybacks_net: 50, equity_end: 2478, d_and_a: 1071, capex: 472, sbc: , interest_expense: 631, other_adjustments: 0}
+  - {year: 2025, revenue: 30713, net_income: 797, dividends: 411, buybacks_net: 92, equity_end: 1681, d_and_a: 896, capex: 1147, sbc: , interest_expense: 730, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3500  # [Inference] unlevered: 2027 FCF before growth midpoint $3.15B (after interest) + after-tax interest ~$0.95B = ~$4.1B at today strong power prices; trimmed ~15% for a normal cycle and because company FCF excludes collateral swings (GAAP operating cash only $1.9B in 2025)
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

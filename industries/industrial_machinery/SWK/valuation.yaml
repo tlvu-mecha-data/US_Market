@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SWK"
+name: "Stanley Black & Decker, Inc."
+industry: "industrial_machinery"
+type: operating
+status: too_hard
+too_hard_reason: "Margins collapsed 2022-25 (operating margin 1-5% after charges) and profit per share fell; 2026 profit helped by one-off tariff refunds; debt still ~4.7B. Kept in the too hard pile with a reference buy price"
+risk: medium                 # tools (DeWalt, Stanley, Craftsman) and outdoor equipment; turnaround under way; MOS 30%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2021-FY2025 and Q3 2026 balance sheet; Stanley Black & Decker Q3 2026 results release (8-K Ex. 99.1, Nov 4, 2026, sec.gov); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $3.7B (-1%, +4% organic), gross margin 39.0% (+760bp; net tariff refunds added ~430bp and ~$0.67 EPS), GAAP EPS $1.83, adjusted $2.31; Q3 FCF $585M; ~2.5M shares bought for ~$250M. 2026 guide raised: GAAP EPS $5.45-5.85, adjusted $5.95-6.25, FCF $1.0-1.2B (includes the tariff refunds). CAM (aerospace) sale gain in guidance. Debt $4.70B, cash $0.74B (Oct 3, 2026)."
+
+market:
+  price: 100.36
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 150
+
+balance_sheet:
+  period: "Q3 2026 (3 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 4705
+  lease_liabilities: 0
+  cash: 741
+  short_term_investments: 0
+  operating_cash_needed: 400
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 15281, net_income: 1676, dividends: 494, buybacks_net: 653, equity_end: 11592, d_and_a: 577, capex: 519, sbc: , interest_expense: 108, other_adjustments: 0}
+  - {year: 2022, revenue: 16947, net_income: 1058, dividends: 472, buybacks_net: 2284, equity_end: 9714, d_and_a: 572, capex: 530, sbc: , interest_expense: 284, other_adjustments: 0}
+  - {year: 2023, revenue: 15781, net_income: -311, dividends: 483, buybacks_net: -3, equity_end: 9056, d_and_a: 625, capex: 339, sbc: , interest_expense: 373, other_adjustments: 0}
+  - {year: 2024, revenue: 15366, net_income: 294, dividends: 491, buybacks_net: -7, equity_end: 8720, d_and_a: 590, capex: 354, sbc: , interest_expense: 320, other_adjustments: 0}
+  - {year: 2025, revenue: 15130, net_income: 402, dividends: 501, buybacks_net: 11, equity_end: 9055, d_and_a: 512, capex: 283, sbc: , interest_expense: 318, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 950  # [Inference] unlevered: adjusted EPS without the tariff refunds ~$5.0 x 150M = ~$0.75B, + after-tax interest ~$0.25B, - recurring restructuring ~$0.05B; FCF guide $1.0-1.2B includes one-off refunds
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: 

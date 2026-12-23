@@ -1,0 +1,41 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EIX"
+name: "Edison International"
+industry: "utilities"
+type: financial            # valued like the other regulated utilities (P/B-ROE, two-stage EPS)
+status: too_hard
+too_hard_reason: "The January 2025 Eaton fire: SCE equipment is the likely cause; thousands of lawsuits and a compensation program, size of the final bill unknown; the September 2026 push for a California liability cap failed. Kept in the too hard pile with a reference buy price"
+risk: high               # California wildfire liability (Eaton fire), state politics; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2019-FY2025 and snapshot (BVPS); Edison International Q3 2026 results release (Oct 2026, via Finviz); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: GAAP EPS $1.87, core EPS $1.92. 2026 core EPS guide $5.90-6.20 reaffirmed; 5-7% core EPS growth target 2025-2030. Q3 Wildfire Fund expense $36M; wildfire claims net $8M (vs $295M a year earlier). Company wants a liquidity source and a shareholder liability cap separate from the Wildfire Fund; no law passed. Dividend raised 6% (23rd year). FY2025 GAAP EPS $11.55 includes one-off recoveries (Woolsey cost recovery)."
+
+market:
+  price: 64.06
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 386
+
+history:
+  - {year: 2019, revenue: 12347, net_income: 1284, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2020, revenue: 13578, net_income: 739, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2021, revenue: 14905, net_income: 759, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2022, revenue: 17220, net_income: 612, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2023, revenue: 16338, net_income: 1197, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2024, revenue: 17596, net_income: 1284, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+  - {year: 2025, revenue: 19317, net_income: 4457, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: }
+
+financial:
+  bvps: 46.49    # [Fact] Webull snapshot BVPS
+  sustainable_roe: 0.115    # [Inference] core EPS ~$6.05 / BVPS ~$46 = 13%; trimmed for Eaton costs not yet booked
+  retention: 0.4    # [Inference] dividend ~$3.70 a year vs core EPS ~$6.05
+  eps_normalized: 6.05    # [Fact] 2026 core EPS guide midpoint
+  growth_1_5: 0.05    # [Fact-based] company target 5-7%
+  growth_6_10: 0.04
+  exit_pb: 1.3    # [Inference] ~10x year-5 core EPS; trades ~1.38x book
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4    # too hard: reference price only

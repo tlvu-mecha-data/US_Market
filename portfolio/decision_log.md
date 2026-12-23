@@ -12053,3 +12053,12 @@ Patrick Industries valued as the combined Patrick LCI (approved all-stock merger
 ## 2026-12-23 — FDXF — Watch at $40.32 vs $120.42 (~1%/yr)
 - Biggest risk: freight cycle with spin-off debt
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-23 — Second look at 7 Too hard names with no write-up (Duet, large industrials/materials/energy/utilities lane)
+Murphy asked to continue all studies (2026-12-23). Each had only an industry-study note; now each has a write-up, valuation and reference price (Webull close 2026-12-22).
+- **EXE (Expand Energy): moved to Watch, buy price $48.78** (intrinsic $100.86; ~8.3%/yr at $85.89). Largest US gas producer, net debt 0.8x EBITDAX; valued on ~$2.1B mid-cycle owner earnings (~$3.50 gas). Rule 8 allows a low-cost cyclical with a strong balance sheet. The earlier reason (losses 2023-24) was partly wrong: only 2024 was a loss.
+- ALB: stays Too hard (lithium price; Kemerton closure, ~$2.1-2.3B write-offs). Reference $57.30 at ~$15/kg lithium.
+- SWK: stays Too hard (2026 margins lifted by one-off tariff refunds; debt $4.7B; ROE ~3%). Reference $42.32; ~5%/yr.
+- NRG: stays Too hard (debt $22.9B vs equity $5.3B; merchant power). Reference $27.22.
+- PCG: stays Too hard (wildfire liability; Camp Fire plea). Reference $10.56; ~12%/yr if no big fire.
+- EIX: stays Too hard (Eaton fire bill unknown; liability-cap bill failed). Reference $40.53.
+- FE: stays Too hard (HB6 cases open; rule 7). Reference $18.90.
