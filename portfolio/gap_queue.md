@@ -2393,7 +2393,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2381 | ZNB | Zeta Network Group | banks | 1 | 455 | no | 2,340K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2382 | SUGP | SU Group Holdings Ltd | business_services | 1 | 92 | no | 152K |  |  | losing money | Duet | open |
 | G-2383 | RCT | RedCloud Holdings plc | retail | 1 | 49 | no | 292K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-2384 | PW | Power REIT | real_estate | 1 | 3 | no | 54K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2384 | PW | Power REIT | real_estate | 1 | 3 | no | 54K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2385 | BRTX | BioRestorative Therapies, Inc. | healthcare_services | 1 | 0 | no | 15K | yes |  | thin trading ~$15K/day | Duet tech large | done: Too hard |
 | G-2386 | AMSS | AMASS BRANDS | beverages | 1 |  | no | 165K | yes |  |  | Duet tech large | done: Too hard |
 | G-2387 | KUST | KUSTOM ENTERTAINMENT, INC. | restaurants_leisure | 1 | 12 | no | 15K |  |  | losing money; thin trading ~$15K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |

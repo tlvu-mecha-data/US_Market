@@ -1729,3 +1729,6 @@ Losing money; price $0.21, down from $15.02 in a year; below the $1 listing mini
 
 ## 2026-12-23 — ZNB (Zeta Network Group): Too hard (Duet, gap queue financial micro-caps)
 Losing money; 52-week high $7,744 vs $1.15 now points to huge reverse splits; ~$1.4M market value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — PW (Power REIT): Too hard (Duet, gap queue financial micro-caps)
+Greenhouse REIT losing money after tenant defaults; ~$1.4M market value; trading ~$54K a day. Source: Webull snapshot and statements, Dec 23.
