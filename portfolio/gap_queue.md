@@ -668,7 +668,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0656 | NNE | Nano Nuclear Energy Inc. | utilities | 387 | 1 | no | 20,555K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0657 | PRTA | PROTHENA CORP PUBLIC LTD CO | pharma_biotech | 385 | 53 | no | 3,213K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0658 | MPLT | MapLight Therapeutics, Inc. | pharma_biotech | 385 |  | no | 2,712K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0659 | BLDP | Ballard Power Systems Inc. | electrical_equipment | 382 | 96 | no | 3,375K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0659 | BLDP | Ballard Power Systems Inc. | electrical_equipment | 382 | 96 | no | 3,375K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0660 | VALU | VALUE LINE INC | asset_managers_brokers | 381 | 32 | yes | 154K |  |  |  | Duet | open |
 | G-0661 | AVBC | Avidia Bancorp, Inc. | banks | 381 | 117 | yes | 3,066K |  |  |  | Duet | open |
 | G-0662 | NGNE | Neurogene Inc. | pharma_biotech | 381 | 1 | no | 8,466K |  |  |  | Duet | done (HC small lane, Too hard) |

@@ -2684,3 +2684,4 @@ by the screening code; move one here when a person has looked at it.
 | MAGN | materials | 2026-12-23 | unpredictable cash flow | Magnera Corporation: nonwovens maker (Berry spin-off merged with Glatfelter) losing money (Webull EPS TTM -$5.93) with heavy merger debt. (Duet, Webull). | after profit and lower debt |
 | ASPI | materials | 2026-12-23 | unpredictable cash flow | ASP Isotopes Inc.: ~$31M revenue, losses (Webull EPS TTM -$1.30), ~14x sales; isotope enrichment still early. (Duet, Webull). | with steady profit |
 | NNE | utilities | 2026-12-23 | unpredictable cash flow | Nano Nuclear Energy Inc.: no meaningful revenue (~$1M) and losses; small reactors years from sale. (Duet, Webull). | with paying customers |
+| BLDP | electrical_equipment | 2026-12-23 | unpredictable cash flow | Ballard Power Systems Inc.: hydrogen fuel-cell maker losing money for years (Webull EPS TTM -$0.23). (Duet, Webull). | after profit |

@@ -657,7 +657,7 @@ G-0655,CCCC,"C4 Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,389
 G-0656,NNE,Nano Nuclear Energy Inc.,utilities,Electric and gas utilities,Nasdaq,387,$300M-$1B,1,no,20555037,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0657,PRTA,PROTHENA CORP PUBLIC LTD CO,pharma_biotech,Pharma and biotech,Nasdaq,385,$300M-$1B,53,no,3212676,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0658,MPLT,"MapLight Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,385,$300M-$1B,,no,2712027,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0659,BLDP,Ballard Power Systems Inc.,electrical_equipment,Electrical equipment and grid,Nasdaq,382,$300M-$1B,96,no,3375140,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0659,BLDP,Ballard Power Systems Inc.,electrical_equipment,Electrical equipment and grid,Nasdaq,382,$300M-$1B,96,no,3375140,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0660,VALU,VALUE LINE INC,asset_managers_brokers,Asset managers,Nasdaq,381,$300M-$1B,32,yes,154227,,,,False,Duet,open
 G-0661,AVBC,"Avidia Bancorp, Inc.",banks,Banks,NYSE,381,$300M-$1B,117,yes,3065956,,,,False,Duet,open
 G-0662,NGNE,Neurogene Inc.,pharma_biotech,Pharma and biotech,Nasdaq,381,$300M-$1B,1,no,8465956,,,,False,Duet,"done (HC small lane, Too hard)"
