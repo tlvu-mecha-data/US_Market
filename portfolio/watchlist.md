@@ -122,7 +122,6 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ITUB](../industries/banks/ITUB/research.md) | banks | neutral | $6.79 | 2026-12-22 | $10.88 | **$5.30** | 28.1% above | 13.5% | 20.5% | 19.3% | P/B 1.78x | 2026-12-22 |
 |  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $113.71 | 2026-12-18 | $135.52 | **$88.70** | 28.2% above | 13.8% | 17.8% | 20.3% | P/B 1.72x | 2026-12-19 |
 |  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $32.00 | 2026-12-17 | $39.99 | **$24.91** | 28.4% above | 13.2% | 16.6% | — | EV/OE 14.7x | 2026-12-18 |
-|  | [PFSI](../industries/consumer_finance/PFSI/research.md) | consumer_finance | neutral | $63.88 | 2026-12-22 | $83.85 | **$49.57** | 28.9% above | 13.9% | 14.0% | -23.7% | P/B 0.76x | 2026-12-22 |
 |  | [XZO](../industries/software/XZO/research.md) | software | neutral | $14.01 | 2026-12-22 | $18.06 | **$10.84** | 29.3% above | 11.4% | — | — | EV/OE 11.5x | 2026-12-22 |
 |  | [VTEX](../industries/software/VTEX/research.md) | software | neutral | $3.13 | 2026-12-22 | $4.04 | **$2.43** | 29.3% above | 16.4% | — | — | EV/OE 13.6x | 2026-12-22 |
 |  | [LFVN](../industries/food_household/LFVN/research.md) | food_household | neutral | $3.21 | 2026-12-22 | $4.17 | **$2.48** | 29.3% above | 10.6% | 17.2% | — | EV/OE 7.2x | 2026-12-22 |
@@ -372,6 +371,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ERIE](../industries/insurance/ERIE/research.md) | insurance | neutral | $256.55 | 2026-12-22 | $208.80 | **$156.60** | 63.8% above | 8.3% | 28.5% | 33.1% | EV/OE 23.2x | 2026-12-22 |
 |  | [FBP](../industries/banks/FBP/research.md) | banks | neutral | $21.39 | 2026-12-19 | $21.31 | **$13.05** | 63.9% above | 7.4% | 18.6% | 35.9% | P/B 1.72x | 2026-12-22 |
 |  | [SAP](../industries/software/SAP/research.md) | software | tailwind | $201.15 | 2026-12-21 | $175.21 | **$122.65** | 64.0% above | 9.6% | 10.7% | 43.3% | EV/OE 25.0x | 2026-12-22 |
+|  | [PFSI](../industries/consumer_finance/PFSI/research.md) | consumer_finance | neutral | $63.88 | 2026-12-22 | $59.89 | **$38.93** | 64.1% above | 11.8% | 14.0% | -23.7% | P/B 0.76x | 2026-12-22 |
 |  | [CPRT](../industries/business_services/CPRT/research.md) | business_services | neutral | $32.57 | 2026-12-17 | $28.35 | **$19.85** | 64.1% above | 8.7% | 23.4% | 8.5% | EV/OE 21.3x | 2026-12-19 |
 |  | [CFFN](../industries/banks/CFFN/research.md) | banks | neutral | $6.86 | 2026-12-22 | $5.57 | **$4.18** | 64.2% above | 8.2% | 2.4% | 9.6% | P/B 0.85x | 2026-12-23 |
 |  | [ENPH](../industries/semiconductors/ENPH/research.md) | semiconductors | headwind | $21.87 | 2026-12-21 | $21.49 | **$13.31** | 64.3% above | 5.2% | 44.2% | — | EV/OE 13.2x | 2026-12-22 |
