@@ -997,7 +997,7 @@ G-0995,TTRX,Turn Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,168,
 G-0996,INGN,Inogen Inc,medical_devices,Medical devices and supplies,Nasdaq,168,under $300M,337,no,1257676,,,losing money,False,Duet,open
 G-0997,FOA,Finance of America Companies Inc.,banks,Mortgage lenders,NYSE,167,under $300M,"2,360",no,665465,,,losing money,False,Duet,open
 G-0998,DH,Definitive Healthcare Corp.,software,Software,Nasdaq,166,under $300M,228,no,948876,,,losing money,False,Duet,claimed (mid/small tech lane)
-G-0999,SANG,Sangoma Technologies Corp,internet_platforms,Internet platforms and data processing,Nasdaq,166,under $300M,198,no,516474,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-0999,SANG,Sangoma Technologies Corp,internet_platforms,Internet platforms and data processing,Nasdaq,166,under $300M,198,no,516474,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1000,BAFN,BayFirst Financial Corp.,banks,Banks,Nasdaq,166,under $300M,43,no,723719,,,losing money,False,Duet,open
 G-1001,NEN,NEW ENGLAND REALTY ASSOCIATES LIMITED PARTNERSHIP,real_estate,Real estate services and developers,NYSE,166,under $300M,96,no,363038,,,losing money,False,Duet,open
 G-1002,SMID,SMITH MIDLAND CORP,materials,"Glass, cement and stone",Nasdaq,165,under $300M,91,yes,1364918,,pass,insiders 15%,False,Duet,open
