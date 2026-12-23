@@ -853,3 +853,5 @@ Hearing protection earbuds (~94% of sales, mostly direct-to-consumer via Shopify
 
 ## 2026-12-23: over-$300M industrials and business services from the gap queue (Duet, consumer large lane)
 - INIO: Watch, buy $5.33 vs $15.19 (~31x owner earnings, PE-owned, gas engines for data centers)
+## 2026-12-23 — NEPH (Nephros): Too hard (Duet, gap queue micro-caps)
+Water filters for hospitals and commercial buildings. Losses every year 2020-2023 (up to $7.4M); small profits since: 2024 $0.1M, 2025 $1.2M, 9M 2026 $1.85M (on $16.9M of sales). Accumulated deficit $141M from earlier years. No debt, cash $4.5M. Price $3.05 (Dec 23), ~$34M market value. Revisit after two more full profitable years.
