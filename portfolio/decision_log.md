@@ -3232,3 +3232,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — RVSN — Too hard (Duet tech large, gap queue micro-cap)
 - RVSN: Too hard (unpredictable cash flow). revenue about $1M on the gap list; gap list screen: losing money; thin trading ~$35K/day; losses (EPS TTM -3.3015); Webull market value only about $3.7M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — DFNS — Too hard (Duet tech large, gap queue micro-cap)
+- DFNS: Too hard (dilution). revenue about $22M on the gap list; gap list screen: losing money; losses (EPS TTM -441.274); price $0.65 vs a 52-week high of $618.75, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.5M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
