@@ -3803,3 +3803,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 
 ## 2026-12-23 — EHLD — Watch, buy $3.49 (Duet tech large, gap queue micro-cap)
 - Small shipping company, cyclical; valued on cycle-average profit; thin trading (~$27K a day). Price $11.00.
+
+## 2026-12-23 — LFS — Watch, buy $1.18 (Duet tech large, gap queue micro-cap)
+- Japanese children's sports schools; profit fell in 2026 quarters; thin trading (~$29K a day). Price $1.25, about 6% above the buy price.
