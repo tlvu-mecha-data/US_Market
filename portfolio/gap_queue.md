@@ -762,7 +762,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0748 | COSO | CoastalSouth Bancshares, Inc. | banks | 294 | 136 | yes | 1,599K |  | pass | insiders 16% | Duet | claimed |
 | G-0749 | WSBF | Waterstone Financial, Inc. | banks | 292 | 149 | yes | 1,863K |  | pass | buybacks -7%/yr; insiders 8% | Duet | claimed |
 | G-0750 | LRMR | Larimar Therapeutics, Inc. | pharma_biotech | 292 |  | no | 4,131K | yes |  |  | Duet | open |
-| G-0751 | MRAM | EVERSPIN TECHNOLOGIES INC. | semiconductors | 292 | 69 | no | 6,062K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0751 | MRAM | EVERSPIN TECHNOLOGIES INC. | semiconductors | 292 | 69 | no | 6,062K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0752 | ORN | Orion Group Holdings Inc | building_construction | 291 | 929 | yes | 2,969K |  | pass | insiders 10% | Duet | done: Too hard |
 | G-0753 | SABS | SAB Biotherapeutics, Inc. | pharma_biotech | 291 | 0 | no | 2,649K | yes |  |  | Duet | open |
 | G-0754 | BCML | BayCom Corp | banks | 290 | 98 | yes | 2,867K |  | pass | buybacks -6%/yr; insiders 9% | Duet | claimed |

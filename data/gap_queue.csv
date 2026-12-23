@@ -749,7 +749,7 @@ G-0747,NODK,"NI Holdings, Inc.",insurance,Property and casualty insurance,Nasdaq
 G-0748,COSO,"CoastalSouth Bancshares, Inc.",banks,Banks,NYSE,294,under $300M,136,yes,1599402,,pass,insiders 16%,False,Duet,claimed
 G-0749,WSBF,"Waterstone Financial, Inc.",banks,Banks,Nasdaq,292,under $300M,149,yes,1862627,,pass,buybacks -7%/yr; insiders 8%,False,Duet,claimed
 G-0750,LRMR,"Larimar Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,292,under $300M,,no,4131438,yes,,,False,Duet,open
-G-0751,MRAM,EVERSPIN TECHNOLOGIES INC.,semiconductors,Semiconductors,Nasdaq,292,under $300M,69,no,6061599,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0751,MRAM,EVERSPIN TECHNOLOGIES INC.,semiconductors,Semiconductors,Nasdaq,292,under $300M,69,no,6061599,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0752,ORN,Orion Group Holdings Inc,building_construction,Heavy and infrastructure construction,NYSE,291,under $300M,929,yes,2969137,,pass,insiders 10%,False,Duet,done: Too hard
 G-0753,SABS,"SAB Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,291,under $300M,0,no,2648578,yes,,,False,Duet,open
 G-0754,BCML,BayCom Corp,banks,Banks,Nasdaq,290,under $300M,98,yes,2867028,,pass,buybacks -6%/yr; insiders 9%,False,Duet,claimed
