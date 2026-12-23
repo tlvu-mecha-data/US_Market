@@ -196,6 +196,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ARCC](../industries/asset_managers_brokers/ARCC/research.md) | asset_managers_brokers | neutral | $18.10 | 2026-12-22 | $18.61 | **$12.76** | 41.9% above | 11.1% | 12.7% | 6.6% | P/B 0.94x | 2026-12-22 |
 |  | [FOR](../industries/homebuilders/FOR/research.md) | homebuilders | neutral | $19.49 | 2026-12-22 | $34.59 | **$13.74** | 41.9% above | 12.2% | 13.0% | 4.0% | EV/OE 8.7x | 2026-12-21 |
 |  | [UCB](../industries/banks/UCB/research.md) | banks | neutral | $30.05 | 2026-12-22 | $29.27 | **$21.18** | 41.9% above | 11.3% | 9.1% | 10.5% | P/B 1.03x | 2026-12-22 |
+|  | [ELMD](../industries/medical_devices/ELMD/research.md) | medical_devices | neutral | $23.55 | 2026-12-23 | $27.66 | **$16.60** | 41.9% above | 10.9% | — | 43.2% | EV/OE 18.3x | 2026-12-23 |
 |  | [BPOP](../industries/banks/BPOP/research.md) | banks | neutral | $129.89 | 2026-12-22 | $140.80 | **$91.52** | 41.9% above | 11.5% | 15.2% | 17.1% | P/B 1.32x | 2026-12-22 |
 |  | [TCBK](../industries/banks/TCBK/research.md) | banks | neutral | $44.50 | 2026-12-22 | $47.50 | **$31.33** | 42.0% above | 11.3% | 11.0% | 13.5% | P/B 1.07x | 2026-12-23 |
 |  | [FIBK](../industries/banks/FIBK/research.md) | banks | neutral | $30.81 | 2026-12-22 | $28.92 | **$21.69** | 42.0% above | 11.2% | 8.5% | 22.5% | P/B 0.91x | 2026-12-22 |

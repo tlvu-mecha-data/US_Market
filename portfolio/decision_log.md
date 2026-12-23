@@ -242,3 +242,5 @@ Buy price A$6.79 vs ~A$5.80 (US$3.83 / 0.66, Dec 23); intrinsic ~A$11.31. A$252M
 - Revisit: after a year of operating profit.
 ## 2026-12-23 — PRMB (Primo Brands) — Watch at $2.27 (Duet gap queue)
 - Price $21.71; about 18x owner earnings of about $700m; $5.2bn debt and merger charges every quarter. About 0%/yr.
+## 2026-12-23 — ELMD (Electromed): Watch, high risk (Duet, gap queue micro-caps)
+Buy price $16.60 vs $23.55 (Dec 23), ~11%/yr; intrinsic ~$27.66. Owner earnings ~$10.5M before interest; no debt, buybacks, passes 20c (43c). Flags: CEO change, receivables ~5 months of sales, shrinking hospital and distributor channels.

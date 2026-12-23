@@ -953,7 +953,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0941 | CZWI | Citizens Community Bancorp Inc. | banks | 192 | 65 | yes | 888K |  | pass | insiders 18% | Duet | open |
 | G-0942 | GBFH | GBank Financial Holdings Inc. | banks | 190 | 83 | yes | 1,918K |  | pass | insiders 64% | Duet | open |
 | G-0943 | RBKB | Rhinebeck Bancorp, Inc. | banks | 190 | 55 | yes | 1,352K |  | pass | insiders 3% | Duet | open |
-| G-0944 | ELMD | Electromed, Inc. | medical_devices | 190 | 75 | yes | 1,179K |  | pass | insiders 23% | Duet | claimed (HC large lane) |
+| G-0944 | ELMD | Electromed, Inc. | medical_devices | 190 | 75 | yes | 1,179K |  | pass | insiders 23% | Duet | done: Watch, buy $16.60 (Duet HC large lane) |
 | G-0945 | RAIL | FreightCar America, Inc. | aerospace_defense | 189 | 380 | no | 1,609K |  |  | losing money | Duet | open |
 | G-0946 | EH | EHang Holdings Ltd | aerospace_defense | 188 | 40 | no | 3,356K |  |  | losing money | Duet | open |
 | G-0947 | NEGG | Newegg Commerce, Inc. | retail | 188 | 968 | yes | 505K |  | pass | insiders 26% | Duet | done (consumer large lane, 2026-12-23) |
