@@ -1207,7 +1207,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1195 | GUER | Guerrilla RF, Inc. | semiconductors | 101 | 32 | no | 938K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1196 | MNTK | Montauk Renewables, Inc. | utilities | 101 | 193 | yes | 518K |  | pass | insiders 56% | Duet | claimed (IMS lane) |
 | G-1197 | ZKIN | ZK International Group Co., Ltd. | industrial_machinery | 101 | 32 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | claimed (consumer large lane, 2026-12-23) |
-| G-1198 | KEQU | KEWAUNEE SCIENTIFIC CORP /DE/ | industrial_machinery | 101 | 272 | yes | 208K |  | pass | insiders 20% | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1198 | KEQU | KEWAUNEE SCIENTIFIC CORP /DE/ | industrial_machinery | 101 | 272 | yes | 208K |  | pass | insiders 20% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1199 | NBP | NovaBridge Biosciences | pharma_biotech | 100 |  | no | 299K | yes |  |  | Duet tech large | done: Too hard |
 | G-1200 | UPB | Upstream Bio, Inc. | pharma_biotech | 99 | 3 | no | 1,610K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1201 | LFMD | LifeMD, Inc. | healthcare_services | 99 | 149 | no | 2,094K |  |  | losing money | Duet | done (HC small lane, Too hard) |
