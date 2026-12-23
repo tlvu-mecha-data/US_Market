@@ -3407,3 +3407,6 @@ Online mortgage lender losing money (last 12 months about -$10 a share). Source:
 
 ## 2026-12-23 — HRZN (Horizon Technology Finance): Too hard (Duet, gap queue financial micro-caps)
 Venture-debt lender losing money on loan write-downs; price $3.14 vs book $5.56; 23% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ORBS (Eightco Holdings): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money; 383M shares; price $0.56. Source: Webull snapshot and statements, Dec 23.
