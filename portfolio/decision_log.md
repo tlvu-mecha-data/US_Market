@@ -2992,3 +2992,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — SPPL — Too hard (Duet tech large, gap queue micro-cap)
 - SPPL: Too hard (unpredictable cash flow). revenue about $6M on the gap list; gap list screen: losing money; losses (EPS TTM -0.507); Webull market value about $21M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — QRHC — Too hard (Duet tech large, gap queue micro-cap)
+- QRHC: Too hard (unpredictable cash flow). revenue about $248M on the gap list; gap list screen: losing money; thin trading ~$24K/day; losses (EPS TTM -0.7834); Webull market value about $24M.
+- Revisit: after two years of operating profit with a stable share count.
