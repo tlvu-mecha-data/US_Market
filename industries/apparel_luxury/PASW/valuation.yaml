@@ -1,0 +1,18 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: PASW
+name: Ping An Biomedical Co., Ltd.
+industry: apparel_luxury
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: price fell from $28.56 to as low as $0.50 in a year with only ~3.1M shares, a sign of reverse splits [Inference]; revenue ~$1M; income in yuan and no balance sheet on Webull;
+  the name (biomedical) does not match its listed industry (textiles).'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 and gap-queue screen. Filings not read.
+notes: Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). China-based [Reference]. Market value ~$3M.
+market:
+  price: 1.0
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 3.1

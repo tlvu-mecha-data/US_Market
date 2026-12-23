@@ -1,0 +1,17 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: THH
+name: TryHard Holdings Ltd
+industry: restaurants_leisure
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: price fell from ~$550 to ~$2 in a year (52-week range $0.94-$550.50); P/E ~97; Webull has no balance sheet and reports income in yen; ~2.1M shares trade freely, ~$29K a day.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 and gap-queue screen. Filings not read.
+notes: Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). Japanese leisure company, recent IPO [Reference]. Caution checks impossible on the data we have.
+market:
+  price: 2.15
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 5.0

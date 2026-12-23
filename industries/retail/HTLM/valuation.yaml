@@ -1,0 +1,19 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: HTLM
+name: HomesToLife Ltd
+industry: retail
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: trades only ~$4K a day (a $20-30K buy would take weeks); only ~11.6M of 97.2M shares trade freely; Webull shows two FY2023 rows and mixed currency, so the record can''t be checked.
+  Price ranged $0.50-$4.05 in the last year.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 and gap-queue screen (thin trading ~$4K/day). Filings not read.
+notes: Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). Foreign home-furnishing and electronics retailer; revenue ~$432M per the screen but market value ~$102M at ~13x earnings. Caution
+  checks not done beyond trading and data quality (TODO going concern, auditor, related parties).
+market:
+  price: 1.045
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 97.2

@@ -1,0 +1,19 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: NEGG
+name: Newegg Commerce, Inc.
+industry: retail
+type: operating
+status: rejected
+too_hard_reason: 'Rejected: thin-margin online electronics seller with operating losses every year 2022-2025 (-$51.8M, -$71.1M, -$51.6M, -$9.5M on $1.2-1.7B of sales) and gross margin ~12%; the TTM profit
+  is too new to count. Majority owned by Liaison Interactive; only ~1.6M of 21.0M shares trade freely; price fell from ~$59 to ~$9 in a year.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual income statements FY2022-FY2025 and Dec 23 snapshot (52-week range $7.66-$59.21, free float 1.59M shares). 20-F (Apr 28, 2026) listed but not read.
+notes: 'Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). Business: US online retailer of computer parts and electronics (Newegg.com), a foreign private issuer (files 20-F/6-K). Caution
+  checks: going-concern, auditor and related-party notes in the 20-F not read (TODO); controlling holder Liaison Interactive [Reference].'
+market:
+  price: 8.92
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 21.0

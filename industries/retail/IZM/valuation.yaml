@@ -1,0 +1,18 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: IZM
+name: ICZOOM Group Inc.
+industry: retail
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: price fell from $27.30 to as low as $0.52 in a year and only ~1.2M shares exist, a sign of reverse splits [Inference]; Webull has no balance sheet; market value ~$3M on ~$48M
+  of electronic-parts sales.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 and gap-queue screen. Filings not read.
+notes: Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). China-based B2B electronic components platform [Reference].
+market:
+  price: 2.755
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 1.2

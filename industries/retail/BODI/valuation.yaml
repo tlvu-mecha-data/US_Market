@@ -1,0 +1,18 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: BODI
+name: The Beachbody Company, Inc.
+industry: retail
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: revenue shrinking every quarter (Q4 2025 $55.5M, Q1 2026 $54.3M, Q2 $49.6M, Q3 $45.2M); operating income fell from $8.2M to $1.3M; TTM EPS lifted by other income; price down
+  from $16.87 to ~$1.84 in a year (-89%).'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull quarterly income statements Q4 2025-Q3 2026 and Dec 23 snapshot. Filings not read.
+notes: 'Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). Fitness and nutrition subscriptions (BODi). TODO: reverse split history, going concern and debt terms in the 10-Q.'
+market:
+  price: 1.84
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 7.3

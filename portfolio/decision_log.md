@@ -102,3 +102,9 @@ See industries/restaurants_leisure/BATRA/research.md.
 
 ## 2026-12-23 — MANU — Too hard (Duet, gap queue)
 See industries/restaurants_leisure/MANU/research.md.
+
+## 2026-12-23: consumer micro-caps from the gap queue, batch 1 (Duet, consumer large lane)
+Caution checks first (Murphy: small companies, high caution). 15 profitable consumer micro-caps under $300M that passed the basic screen.
+- Rejected: JRSH (ROE ~1% FY2023-26, fails 20-cent test, VF 52% of sales; reference buy $2.77 vs $6.21), NEGG (operating losses 2022-25), CULP (losses FY2022-26), HOUR (1-2% margin Amazon reseller), TLF (~1% operating margin; asset play only).
+- Too hard: CRWS (profit is tariff refunds; Walmart 44%), BODI (revenue falling every quarter), MAMO (sales falling, under $1, tariffs), ABLV (stale data, ~160x earnings), HTLM (~$4K a day), THH, JL, IZM, PASW, FMFC (price collapses, likely reverse splits, no balance sheets).
+- None at or below a buy price.

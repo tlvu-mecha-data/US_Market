@@ -1,0 +1,20 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: CRWS
+name: Crown Crafts, Inc.
+industry: apparel_luxury
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: profit now comes from tariff refunds. H1 FY2027 operating income $4.4M includes ~$5.0M of IEEPA tariff refunds booked against cost of sales, so the business itself was about
+  break-even; Q2 sales -19.7%; goods made mostly in China; Walmart 44% of sales, Amazon 16%, Target 11%; quarterly dividend cut to $0.03 from $0.08. FY2025 had a $13.8M impairment.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: '10-Q for the quarter to Sep 27, 2026 (filed Nov 12, 2026, sec.gov): sales, margins, tariff refund, debt, customers, dividend [Fact]. Webull annual statements FY2022-FY2026 and Dec 23 snapshot.'
+notes: 'Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). Infant and toddler bedding, bibs, toys (Manhattan Toy, Sassy). Revolver $1.7M + term loan $3.7M, cash $0.4M, availability $18.4M;
+  covenant met [Fact: 10-Q]. Operating income FY2022-FY2024 $6.9-12.3M, FY2026 $1.1M. Reference: at ~$4M normal operating profit the stock is ~10x owner earnings, no margin of safety for the tariff and
+  customer risk [Inference].'
+market:
+  price: 2.3
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 10.9

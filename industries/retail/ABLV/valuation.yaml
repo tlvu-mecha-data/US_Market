@@ -1,0 +1,19 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: ABLV
+name: Able View Global Inc.
+industry: retail
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: price is ~160x earnings and ~18.5x book on Webull (EPS TTM $0.02, book $0.17 a share), and Webull''s balance sheet is stale (Mar 31, 2023), so we can''t check debt, cash or dilution.
+  China-based brand management for foreign beauty and personal-care brands.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull snapshot Dec 23, 2026 and gap-queue screen (data gaps: balance sheet 2023-03-31). Filings not read.'
+notes: 'Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). Caution checks not possible on stale data: going concern, auditor, related parties, dilution (TODO). Revenue ~$67M; market value
+  ~$173M.'
+market:
+  price: 3.13
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 55.2

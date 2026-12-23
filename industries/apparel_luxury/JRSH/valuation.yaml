@@ -1,0 +1,57 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted. Fiscal years end Mar 31 (FY2026 = year to Mar 31, 2026).
+
+ticker: "JRSH"
+name: "Jerash Holdings (US), Inc."
+industry: "apparel_luxury"
+type: operating
+status: rejected
+too_hard_reason: "Rejected: low-return business. ROE on start-of-year equity averaged ~1% in FY2023-FY2026 (best 5.6%), equity fell from $69.3M to $64.8M since FY2022 while it paid ~$2.5M a year in dividends, so retained earnings earned nothing (fails the 20-cent test). One customer (VF Corp) is over half of sales with no long-term contract. Reference buy price $2.77 vs $6.21 (EV ~14x normalized owner earnings)."
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2022-FY2026, quarterly Q3 FY2026-Q2 FY2027, balance sheet 30 Sep 2026. Checked against the FY2026 10-K (filed Jun 18, 2026: customers, tariffs, dividend, capex) and the Q2 FY2027 10-Q (filed Nov 12, 2026: results, cash, debt, customer mix) on sec.gov. Auditor and related-party note not read (TODO)."
+notes: "Micro-cap deep dive 2026-12-23 (Duet, consumer large lane, gap queue). Garment maker in Jordan (sportswear and outerwear) for VF Corp brands (The North Face, Timberland; 52.3% of FY2026 sales), New Balance (13.7%) and others; no long-term contracts. Q2 FY2027 sales $50.3M (+19.8%), operating income $3.07M, EPS $0.16. TTM operating income ~$10.0M, a record since FY2022 ($10.5M); FY2024 -$0.7M, FY2025 $1.4M. Cash $16.1M, bank debt $7.3M. Dividend $0.05 a quarter. Jordan goods paid a 10-15% US tariff from Apr 2025; the Supreme Court struck down those tariffs in Feb 2026 and a 10% Section 122 tariff ran to Jul 2026 [Fact: 10-K]."
+
+market:
+  price: 6.21              # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 13.3   # 12.70M out; Q2 FY2027 diluted average 13.50M (Webull)
+
+balance_sheet:
+  period: "Q2 FY2027 (30 Sep 2026)"
+  short_term_debt: 4.7            # credit facilities $4.45M + current bank loan $0.24M
+  long_term_debt: 2.6
+  lease_liabilities: 0
+  cash: 16.9                      # cash $16.05M + restricted cash $0.82M
+  short_term_investments: 0
+  operating_cash_needed: 6        # [Inference] garment maker carries inventory and prepayments
+  minority_interest: 0.1
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 143.4, net_income: 7.9, dividends: 2.4, buybacks_net: -6.3, equity_end: 69.3, d_and_a: 2.1, capex: 3.0, sbc: , interest_expense: 0.2, other_adjustments: 0}
+  - {year: 2023, revenue: 138.1, net_income: 2.4, dividends: 2.5, buybacks_net: 1.2, equity_end: 68.2, d_and_a: 2.4, capex: 0.7, sbc: , interest_expense: 0.8, other_adjustments: 0}
+  - {year: 2024, revenue: 117.2, net_income: -2.0, dividends: 2.5, buybacks_net: 0, equity_end: 64.4, d_and_a: 2.5, capex: 1.2, sbc: , interest_expense: 1.2, other_adjustments: 0}
+  - {year: 2025, revenue: 145.8, net_income: -0.8, dividends: 2.5, buybacks_net: 0, equity_end: 62.8, d_and_a: 2.7, capex: 1.0, sbc: , interest_expense: 1.7, other_adjustments: 0}
+  - {year: 2026, revenue: 166.3, net_income: 3.5, dividends: 2.5, buybacks_net: 0, equity_end: 64.8, d_and_a: 3.1, capex: 5.1, sbc: , interest_expense: 1.6, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 5.5  # UNLEVERED [Inference]. Operating income normalized ~$6.5M (FY2022-26 average $4.4M; FY2026 $6.3M; TTM $10.0M, a cyclical high)
+                                  # x (1 - 15% tax; Jordan concessional rate 11% from Oct 2025) = ~$5.5M; D&A ~$3.3M vs maintenance capex ~$3M. SBC small, inside operating income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.04                # [Inference] brands moving orders out of China to Jordan, but VF is cutting back
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 9                   # [Inference] contract manufacturer with one big customer
+  target_return: 0.20
+  margin_of_safety: 0.40          # micro-cap, one customer over half of sales
+  buy_price_override:

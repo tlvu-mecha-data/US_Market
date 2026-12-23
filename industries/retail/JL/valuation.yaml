@@ -1,0 +1,18 @@
+# Quick verdict; not valued (see too_hard_reason). Units USD millions.
+ticker: JL
+name: J-Long Group Ltd
+industry: retail
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: Webull has no balance sheet, so cash, debt and dilution can''t be checked; ~1.5M shares trade freely, ~$39K a day; price $1.50-$8.22 in the last year. P/E ~3 on Webull is not
+  reliable without a balance sheet.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 and gap-queue screen. Filings not read.
+notes: Micro-cap screen 2026-12-23 (Duet, consumer large lane, gap queue). Hong Kong apparel retail and distribution [Reference]. Market value ~$9M.
+market:
+  price: 2.42
+  price_date: '2026-12-23'
+  price_source: Webull snapshot (intraday Dec 23)
+  diluted_shares_m: 3.6
