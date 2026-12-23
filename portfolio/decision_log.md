@@ -3806,3 +3806,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 - PAL: Too hard. Losing money, acquisition financed with convertible bonds.
 - Revisit: after a year of operating profit.
 - 2026-12-23 (Duet, consumer large lane, gap queue) DSWL second look: buy cut $3.01 -> $2.57 vs $2.83 (about half the cash is in mainland China, listed shares haircut 15%, PFIC tax, related-party section not read; MOS 45%).
+
+## 2026-12-23 — Money-losing micro-caps, industrials/materials/energy/utilities (gap queue, Duet IMS lane)
+- 22 open rows checked for losses and dilution first. 21 Too hard (losses, dilution, negative equity, restructuring; EMP is a bond, MAGH trading halted).
+- VIRC (Virco) has profit in each of the last four fiscal years, so it got a full value: Watch, buy $3.31 ($4.74, ~10%/yr). Revenue history and capex not pulled.
