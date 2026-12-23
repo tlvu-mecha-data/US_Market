@@ -1709,7 +1709,7 @@ G-1707,WTF,Waton Financial Ltd,asset_managers_brokers,"Brokers, exchanges and tr
 G-1708,ATNM,"Actinium Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,NYSE,26,under $300M,35,yes,147797,,fail,cash ~10 months of losses; insiders 5%,False,Duet,"done (HC small lane, Too hard)"
 G-1709,VERU,VERU INC.,pharma_biotech,Pharma and biotech,Nasdaq,26,under $300M,5,no,497395,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1710,WKHS,Workhorse Group Inc.,autos,Auto makers,Nasdaq,26,under $300M,27,no,592195,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1711,AGIG,"ABUNDIA GLOBAL IMPACT GROUP, INC.",energy,Oil and gas producers,NYSE,26,under $300M,5,no,128659,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1711,AGIG,"ABUNDIA GLOBAL IMPACT GROUP, INC.",energy,Oil and gas producers,NYSE,26,under $300M,5,no,128659,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1712,WATR,Air Water Ventures Ltd,beverages,Beverages,Nasdaq,25,under $300M,,yes,79392,yes,fail,cash ~0 months of losses; insiders 16%; data gaps: only 3 annual years; no 3m insider change given,True,Duet tech large,done: Too hard
 G-1713,AURE,Aurelion Inc.,banks,Specialty and consumer finance,Nasdaq,25,under $300M,1,no,1028259,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1714,NSPR,"InspireMD, Inc.",medical_devices,Medical devices and supplies,Nasdaq,25,under $300M,14,no,148982,,,losing money,False,Duet,"done (HC small lane, Too hard)"
