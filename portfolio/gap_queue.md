@@ -1233,7 +1233,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1221 | GNLX | GENELUX Corp | pharma_biotech | 92 | 0 | no | 937K | yes |  |  | Duet tech large | done: Too hard |
 | G-1222 | DEFT | Defi Technologies, Inc. | banks | 92 | 56 | yes | 649K |  | fail | dilution 28%/yr; insiders 21%; data gaps: income stmt has duplicate FY2024 (USD and CAD) | Duet | done: Too hard, dilution (Duet HC large lane) |
 | G-1223 | ALMU | Aeluma, Inc. | semiconductors | 92 | 4 | no | 2,683K |  |  | losing money | Duet | done: Too hard (loss-making) |
-| G-1224 | RILY | BRC Group Holdings, Inc. | asset_managers_brokers | 92 | 957 | yes | 1,902K |  | pass | insiders 34% | Duet | claimed |
+| G-1224 | RILY | BRC Group Holdings, Inc. | asset_managers_brokers | 92 | 957 | yes | 1,902K |  | pass | insiders 34% | Duet | done: Too hard, negative book, heavy debt (Duet HC large lane) |
 | G-1225 | VTVT | vTv Therapeutics Inc. | pharma_biotech | 91 | 37 | no | 687K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1226 | FLWS | 1 800 FLOWERS COM INC | retail | 91 | 1,460 | no | 521K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1227 | STFS | Star Fashion Culture Holdings Ltd | media_entertainment | 91 | 394 | no | 3,728K |  |  | losing money | Duet | done: Too hard (loss-making) |

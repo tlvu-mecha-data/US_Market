@@ -2787,3 +2787,6 @@ Los Angeles community bank with a large 2025 loss (about -$3.23 a share) and nea
 
 ## 2026-12-23 — DEFT (DeFi Technologies): Too hard (Duet, gap queue financial micro-caps)
 Crypto investment-products firm; profit tied to crypto prices; share count up about 28% a year; price $0.25. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — RILY (BRC Group (B. Riley)): Too hard (Duet, gap queue financial micro-caps)
+Investment bank and holding company with negative book value and heavy debt after large losses and late filings in 2024-25; last-12-month profit includes one-off gains. Source: Webull snapshot and statements, Dec 23.
