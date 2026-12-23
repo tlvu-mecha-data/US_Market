@@ -1952,7 +1952,7 @@ G-1950,IFBD,"Infobird Co., Ltd",software,Software,Nasdaq,12,under $300M,7,no,133
 G-1951,ALGS,"Aligos Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,11,under $300M,34,no,5234039,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1952,EJH,E-Home Household Service Holdings Ltd,business_services,"Business services (payments, security, other)",Nasdaq,11,under $300M,"1,339",yes,313968,,pass (dilution not checked),insiders 23%; data gaps: balance sheet stale (2020-06-30),True,Duet,"done (HC small lane, Too hard)"
 G-1953,PRT,PermRock Royalty Trust,energy,Oil and gas producers,NYSE,11,under $300M,3,yes,44312,,pass,insiders 0%; thin trading ~$44K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-1954,LOCL,Local Bounti Corporation/DE,materials,Agriculture,NYSE,11,under $300M,53,no,10942,,,losing money; thin trading ~$11K/day,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1954,LOCL,Local Bounti Corporation/DE,materials,Agriculture,NYSE,11,under $300M,53,no,10942,,,losing money; thin trading ~$11K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1955,BENF,Beneficient,banks,Specialty and consumer finance,Nasdaq,11,under $300M,-39,no,21064259,yes,,,False,Duet tech large,done: Too hard
 G-1956,VHUB,"VenHub Global, Inc.",industrial_machinery,HVAC and other machinery,Nasdaq,11,under $300M,0,no,125907,yes,,,False,Duet tech large,done: Too hard
 G-1957,MDBH,"MDB Capital Holdings, LLC",banks,Specialty and consumer finance,Nasdaq,11,under $300M,4,no,18131,,,losing money; thin trading ~$18K/day,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
