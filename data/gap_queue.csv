@@ -1274,7 +1274,7 @@ G-1272,BEEP,Mobile Infrastructure Corp,real_estate,Real estate services and deve
 G-1273,NICM,NICOLA MINING INC.,materials,Metals mining,Nasdaq,83,under $300M,0,no,35190,yes,,thin trading ~$35K/day,True,Duet tech large,done: Too hard
 G-1274,PMVP,"PMV Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,83,under $300M,,no,1172388,yes,,,False,Duet tech large,done: Too hard
 G-1275,ZURA,Zura Bio Ltd,pharma_biotech,Pharma and biotech,Nasdaq,83,under $300M,,no,1846250,yes,,,False,Duet tech large,done: Too hard
-G-1276,VELO,"Velo3D, Inc.",industrial_machinery,Industrial machinery,Nasdaq,82,under $300M,64,no,4546428,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1276,VELO,"Velo3D, Inc.",industrial_machinery,Industrial machinery,Nasdaq,82,under $300M,64,no,4546428,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1277,SWVL,Swvl Holdings Corp,business_services,"Business services (payments, security, other)",Nasdaq,82,under $300M,54,yes,110695,,fail,dilution 17%/yr; insiders 50%; data gaps: balance sheet dated 2021,True,Duet,claimed (HC small lane)
 G-1278,CNEY,CN ENERGY GROUP. INC.,materials,Specialty chemicals and coatings,Nasdaq,82,under $300M,89,no,48917874,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1279,VSA,VisionSys AI Inc,business_services,Education,Nasdaq,82,under $300M,38,no,35242,,,losing money; thin trading ~$35K/day,True,Duet,claimed (HC small lane)
